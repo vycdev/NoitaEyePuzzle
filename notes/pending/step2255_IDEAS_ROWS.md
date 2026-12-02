@@ -1,9 +1,9 @@
 # Step 2255 pending rows (lane 2) — key progression detection and small machine-state alphabets
 
 Reading-only step, three sittings (11:50–12:44, 12:43–13:12 and 13:12–13:58 UTC, 2026-12-02). Nothing was run. These are
-the **21** unrun rows from `notes/gather/GATHER_2255.md` (section *Ideas*), in the ledger's Tier 1 shape; lane 1 owns
+the **22** unrun rows from `notes/gather/GATHER_2255.md` (section *Ideas*), in the ledger's Tier 1 shape; lane 1 owns
 `notes/IDEAS.md` and should fold or strike them there. *(Correction to the first sitting's version of this file: it said
-"13" rows and omitted I2255-14; both were wrong, and the count was 19 after the second sitting and is 21 after the
+"13" rows and omitted I2255-14; both were wrong, and the count was 19 after the second sitting and is 22 after the
 third.)*
 
 | # | Idea | Hypothesis (one line) | Prediction about the published glyphs | Test | Result |
@@ -29,6 +29,7 @@ third.)*
 | 19 | I2255-19 | The eyes fail the multiple-anagramming preconditions. | Joint column scoring is needed because the top-ranked pairing is often wrong, and the eyes lack the preserved symbol multiset the method requires. | Check preconditions against published facts; measure top-1 error on synthetic transpositions. | unrun |
 | 20 | I2255-20 | A progression model has no legibility gradient; transposition does. | On the record's best near-miss keys the far-end legibility stays at chance, while a transposition control shows a long legible run — so the score gap is a cliff, not a slope, and a "nearly working" score means a wrong model. | Re-score the best existing near misses for far-end legibility; compare with a transposition control. | unrun |
 | 21 | I2255-21 | "The progression is just a moving reading window" is closeable on structure alone. | A route whose start advances one cell per letter preserves the letter counts and adjacent repeats, so it cannot produce flat counts with no adjacent repeats — the route reading fails without any language model. | Synthetic route/advance plants at the eyes' length and alphabet; check counts, adjacent repeats and relabelled windows. | unrun |
+| 22 | I2255-22 | Nine traces from one start are far fewer experiments than automata identification needs. | The nine bodies supply far fewer distinct post-opening continuations than a machine of even modest size requires, so no identification procedure can run on them at any budget — the deficit is in the experiments, not the search. | Count the distinct continuations the bodies supply and compare with the distinguishing suffixes a machine of a declared size needs (a bookkeeping count at published lengths, no evaluation at cipher parameters). | unrun |
 
 **Two-sentence summary.** The reading found that the classical manuals licence "no period found, therefore not
 periodic" only when the text is long against the key, and that every modern hidden-period detector — spectral,

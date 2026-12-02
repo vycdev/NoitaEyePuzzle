@@ -37,16 +37,18 @@ awake time coincide.
 | 13:12 – 13:16 | **screen, sitting 3**: re-read of this note, the receipts directory and the lane state in `~/eyeloop/RESEARCH_STATE.md`; the sitting-3 candidate list written before any fetch. This is reading the *record*, not sources, so it is not counted below | 4 (record) |
 | 13:16 – 13:19 | **screen and fetch, sitting 3**: one search, then four attempts — two refusals at the provider (403 HTML, and an HTML page where a PDF was offered), one body refused on the credited-body rule after it arrived, one kept | 3 (fetching) |
 | 13:19 – 13:21 | **reading, sitting 3**: S2255-20's transposition section, pp. 18–20, and verbatim verification of the five quotations used (all five matched first time) | **2** |
-| 13:21 – 13:41 | **writing, sitting 3**: the stage section, one counted and one supporting row, two ideas, the runs-theorem correction, the counts, the receipts manifest and extracts, the pending rows, the artifact check, commit and push | **20** |
+| 13:21 – 13:24 | **fetch, sitting 3**: one search and one fetch for S2255-21 (1,116,075 bytes, whole article) | 3 (fetching) |
+| 13:24 – 13:27 | **reading, sitting 3**: S2255-21 §1.1–1.2, §2.1–2.3, Theorem 6, §4.3, and verification of three quotations (one word is OCR-corrupted in the scan and is bracketed) | **3** |
+| 13:27 – 13:42 | **writing, sitting 3**: two stage sections, two counted and one supporting row, three ideas, the runs-theorem correction, the counts, the receipts manifest and extracts, the pending rows, the artifact check, commit and push | **15** |
 
-**Reading 61 minutes; writing 66 minutes**, measured as the sum of the interval column above, plus about 18 minutes of
+**Reading 64 minutes; writing 66 minutes**, measured as the sum of the interval column above, plus about 21 minutes of
 screen, fetch and record re-reading that is neither. The wall clock from the first `date -u` at 11:50:36 to closeout at
-13:41 is about 110 minutes, so the three rows are a partition of the wall time for sitting 3 but the sitting-1 and
+13:42 is about 112 minutes, so the three rows are a partition of the wall time for sitting 3 but the sitting-1 and
 sitting-2 splits were approximate when they were first written and are left as they stand rather than tidied.
 
 The **120-minute reading floor was not reached**, and the gap is recorded rather than smoothed over. Sitting 1 closed at
 48 minutes with its reachable bodies exhausted; the first continuation could add only the window between 12:43 and its
-own gate; the second continuation had a 28-minute window and spent a sixth of it on four refusals at the providers. The
+own gate; the second continuation had a 28-minute window and spent a fifth of it on five refusals at the providers. The
 clock above is what `date -u` showed, not a target. The 3-hour hard limit was never the binding constraint — the
 **110-minute wall gate the continuation set** was, and it binds before the reading floor can be met from a 13:12 start.
 
@@ -464,6 +466,40 @@ out of use", and that A5/1 "suﬀers the attacks of correlation, TMTO, guess-and
 minor 64-bit internal state, which only costs several seconds to break it with three GPUs" (F2255-50). The 1996 design goal
 (clock control to defeat regularity attacks) is not a statement about what survived twenty-five years of analysis.
 
+### Stage 5c · What "recovering the state from output" is a theorem about (sitting 3)
+
+Stage 5's bound was a counting limit (n/2) and Stage 5b's was a birthday tradeoff; both presumed an
+attacker who can look up output. The learning-theory statement is the cleanest form of the same limit, and it names
+something neither gave: the *oracle*.
+
+- **Identification is defined against a Teacher, and the Teacher has two abilities.** "It is assumed that the regular
+  set is presented by a minima[l]ly adequate Teacher, which can answer membership queries about the set and can also
+  test a conjecture and indicate whether it is equal to the unknown set and provide a counterexample if not"
+  (F2255-59). Membership queries ask *is this string in the set*; the conjecture test asks *is this whole machine the
+  machine*, and returns a counterexample when it is not.
+- **The output of the identification is a machine up to isomorphism, and only the minimal one.** Theorem 6: the learner
+  "eventually terminates and outputs an acceptor isomorphic to the minimum dfa accepting U", in time polynomial in the
+  number of states of that minimum machine and in the longest counterexample (F2255-59). So "recovered the state" means
+  *recovered the minimal machine's structure modulo renaming of states* — the same convention Zenner needed in Stage 5b,
+  arrived at as a theorem rather than a definition.
+- **The second ability is the expensive one, and the authors say why.** "This seems to require the Teacher to have a very
+  precise and explicit representation of the correct hypothesis, a common language with the Learner for the description
+  of hypotheses (rather than just examples), and appears to limit the domain to one in which equivalence of hypotheses is
+  at least a decidable question" (F2255-59). An equivalence oracle is not a bigger sample; it is a *decision procedure
+  for the hypothesis class*, and where the class has no decidable equivalence there is no such oracle at all.
+- **Dropping it costs the guarantee, not the runtime.** The approximate learner substitutes a random sampling oracle for
+  the conjecture test, so what remains is "approximately correct with high probability" **under that sampling
+  distribution** (F2255-59) — identification relative to a distribution of examples, which is a different claim from
+  identifying the machine.
+
+**Why this is the sharpest statement of the state limit in the step.** The eyes supply neither ability: there is no
+membership oracle (nothing says whether a candidate string was in the maker's set) and no equivalence oracle (nothing
+can adjudicate a candidate machine), and the only sampling distribution on offer is the nine bodies themselves. Under
+this body's own definitions that is not "state recovery is hard"; it is that the problem the bound is stated for has an
+input the puzzle does not contain. It also fixes what a *legitimate* state claim would have to exhibit — a declared
+machine class with decidable equivalence, plus experiments whose suffixes distinguish states — which is the same shape
+as I2255-11 and gives it teeth.
+
 ## Stage 6 · Further references met
 
 Three further items were kept because they decide a named claim rather than illustrate a textbook result. First, the
@@ -647,6 +683,7 @@ the Christensen handout carry Stage 2 instead. No number below includes anything
 | S2255-17 | NIST/SEMATECH, *e-Handbook of Statistical Methods* §1.3.5.12, "Autocorrelation" — [NIST](https://www.itl.nist.gov/div898/handbook/eda/section3/eda35c.htm) | the whole short page: purpose, the lag-k formula, the equi-spacing assumption, the lag-1 detection convention, the example table of lags 0–37 |
 | S2255-16 | M. Lewenstein, E. Porat, "Set Parameterized Matching via Multi-Layer Hashing", CPM 2026, LIPIcs 369:36 — [Dagstuhl](https://drops.dagstuhl.de/storage/00lipics/lipics-vol369-cpm2026/LIPIcs.CPM.2026.36/LIPIcs.CPM.2026.36.pdf) | §1–2: set-strings and where the model came from (18th-century plays with multi-character scenes), Definition 3 and Remark 4 on the bijection, the multiset offset representation and prev's "local history" limit; **supporting only, no counted item** |
 | S2255-20 | J. L. González-Santander, G. Martín González, "A Cipher Based on the Random Sequence of Digits in Irrational Numbers", *Issues in Information Systems* 17(I):14–25 (2016) — [IACIS](https://iacis.org/iis/2016/1_iis_2016_14-25.pdf) | (Sitting 3.) pp. 14 and 18–20: the abstract and introduction, and the **Transposition Algorithm** section in full (rail fence, route, columnar, and the authors' own irrational-digit transposition with its worked table); the cipher proposal itself and its security claims not used |
+| S2255-21 | D. Angluin, "Learning Regular Sets from Queries and Counterexamples", *Information and Computation* 75(2):87–106 (1987) — [UIC mirror](http://homepages.math.uic.edu/~lreyzin/papers/angluin87.pdf) | (Sitting 3.) §1.1–1.2 (the minimally adequate Teacher, and the discussion of what its two abilities cost and presuppose), §2.1–2.3 (observation tables, closed and consistent, the Learner L*), §3 Theorem 6 and its time bound, §4.3 (the approximate Learner under a random sampling oracle); §§4.1–4.2 and the context-free application screened only. The scan's text layer is OCR (it prints "minimaMy"), so the one word is bracketed below |
 
 ## Information (F2255-n)
 
@@ -699,12 +736,12 @@ Counted items are marked **c**; rows marked **s** are supporting quotations and 
 | F2255-43 | S2255-8 §6.3.3 | **s.** The Markov estimate measures dependence in chains of d samples, and states that the resulting min-entropy "is particular to d-long chains and cannot be extrapolated linearly; i.e., chains of length wd will not necessarily have w times as much min-entropy present as a d-long chain"; the standard nevertheless extrapolates per sample "although not mathematically correct". | A standards document stating that short-range structure does not scale: whatever a d-long chain shows cannot be multiplied up to a longer text, which is the same warning as the Fine–Wilf threshold in another idiom. |
 | F2255-44 | S2255-5 §3.8 | **s.** The overlapping-template test's asymptotic null is a compound Poisson (Pólya–Aeppli) law, and it is invoked "when (M − m + 1)2^{−m} → λ > 0" — a joint condition on block length, template order and the binary alphabet. | Even the null's *validity* is a regime statement coupling length and pattern order, so a pattern-count p-value computed outside the regime is not a p-value. |
 | F2255-45 | S2255-10 §§I–V | **c.** (Sitting 2.) Three structural admissions in one body: "the set of basis vectors is not specified a priori, rather, the PT finds its own 'best' set of basis elements", and the periodic subspaces "form a frame, which is a more-than-complete spanning set"; "no two subspaces … are linearly independent since … the vector 1 (the 1-periodic vector of all ones) can be expressed as the sum of the p-periodic basis vectors for every p"; "Orthogonality guarantees that the order of projection is irrelevant. This is not true for projection onto nonorthogonal subspaces such as the periodic subspaces" — which the authors then defend as "a strength". The search range and stopping rule are hand-set: "It is not particularly meaningful to look for periodicities longer than N/2 … a 'periodic' signal with length N/2 has N degrees of freedom and surely can match nearly any signal", and "if γ is chosen too small (say zero), then the decomposition will simply pick the first linear independent set …, which defeats the purpose". | A period decomposition is neither unique nor additive: the constant vector lies in every periodic subspace, so flatness cannot rank periods, and the order of removal (with its threshold) is part of the hypothesis. |
-| F2255-46 | S2255-10 §VI, incl. §VI-C | **c.** (Sitting 2.) Same data, different answers. On the Marseillaise, Small-to-Large reported 4, 16, 32, 64; Best Correlation 4, 16, 32; the two *m*-Best variants (asked for four) 8, 16, 32, 64 and 2, 4, 16, 32; Best Frequency 4, 16 and "the unexpected 5 … due to 'rounding off' of the spectrum near period 4". On the two-tone example "the *m*-Best algorithm is sometimes fooled into returning multiples of the basic periodicities (say 26 or 39 instead of 13)", Best Frequency "often becomes 'stuck' when the frequency with the largest magnitude does not closely correspond to an integer periodicity", and decomposing large-to-small "is not feasible because projections onto P_p for composite p may mask periodicities of the factors of p" (Theorem 3.2). On the Voyager data the target is not a strict period at all — "an apparent pulse rate with approximately 18 (not necessarily equal length) pulses in each 32-s segment" — significant downsampling and rms filtering precede the analysis, the reported components fall into related sets (1:7:14, 1:7, 1:2) rather than one period, and the first subspace's large norm "results from a significant DC term". The authors then name what "may be the most
+| F2255-46 | S2255-10 §VI, incl. §VI-C | **s.** (Sitting 2.) Same data, different answers. On the Marseillaise, Small-to-Large reported 4, 16, 32, 64; Best Correlation 4, 16, 32; the two *m*-Best variants (asked for four) 8, 16, 32, 64 and 2, 4, 16, 32; Best Frequency 4, 16 and "the unexpected 5 … due to 'rounding off' of the spectrum near period 4". On the two-tone example "the *m*-Best algorithm is sometimes fooled into returning multiples of the basic periodicities (say 26 or 39 instead of 13)", Best Frequency "often becomes 'stuck' when the frequency with the largest magnitude does not closely correspond to an integer periodicity", and decomposing large-to-small "is not feasible because projections onto P_p for composite p may mask periodicities of the factors of p" (Theorem 3.2). On the Voyager data the target is not a strict period at all — "an apparent pulse rate with approximately 18 (not necessarily equal length) pulses in each 32-s segment" — significant downsampling and rms filtering precede the analysis, the reported components fall into related sets (1:7:14, 1:7, 1:2) rather than one period, and the first subspace's large norm "results from a significant DC term". The authors then name what "may be the most
 severe limitation to the general applicability of the PT: When the sample interval does not correspond to a factor of some
 periodicity in the data, the decomposition of small periods from larger ones is difficult", visible as "several
 periodicities without mutual factors clustered at one time scale"; "there is no general method of ensuring a priori that a
 particular periodicity in unknown data will correspond to a multiple of the sample rate", and the paper's remedy is to
-choose a sample interval that "factors" well (it used 2520). | A published catalogue of both error directions — a period that is not there, and a true divisor hidden by its multiple — on data whose periods are known by construction. |
+choose a sample interval that "factors" well (it used 2520). | A published catalogue of both error directions — a period that is not there, and a true divisor hidden by its multiple — on data whose periods are known by construction. *(Demoted at the sitting-3 cap: same body and same point as F2255-45 — a decomposition is not unique — kept as the error catalogue behind it.)* |
 | F2255-47 | S2255-15 §§2–5 | **c.** (Sitting 2.) A recurrence plot marks times whose states are "somehow similar", and "this definition of similarity offers leeway to adopt the method to the needs of the investigation"; the worked parameters are an embedding m, delay τ, norm and threshold ("m = 5, τ = 5, ε = 7.6, L∞-norm"), and the quantification measures (recurrence rate, determinism, maximal line length, entropy of line lengths, trend) are statistics of the thresholded matrix. The choice had to be justified rather than assumed: Romano and Thiel "theoretically justified the choice of the recurrence threshold for data with observational noise and were able to analytically describe an RP for noise". | The null for a recurrence statistic is a derived noise model sharing the statistic's own threshold; a permutation null is a different object, and neither is a test for a generating period. |
 | F2255-48 | S2255-11 §3 | **c.** (Sitting 2.) "Surprisingly, defining the size of the inner state is not as trivial as it may seem": RC4's table "reduces the number of possible table states to 256! ≈ 2^1684", an easily characterised class "can never occur", so "the inner state size lies somewhere between 1684 … and 1700 …, where none of the bounds is tight"; SEAL's 32,768-bit tables come from a 160-bit key and 32-bit nonce, and one table "could be calculated as need arises, making it possible to replace a 8,192 bit table by a simple 6-bit counter". The paper's definition is the size of the *minimal* autonomous finite-state machine, noting "there exists an infinite number of AFSM describing the generator" with arbitrarily different sizes; its efficiency measure γ = σ/n̂ falls to 0.0180 for 8-bit RC4, where σ is "the most eﬃcient attack that (a) has
 been published at the moment and that (b) targets the keystream generator only", so the measure is relative to the
@@ -719,6 +756,7 @@ current attack literature rather than to the design. | "The machine had a small 
 | F2255-56 | S2255-19, abstract and Kac section | **s.** (Sitting 2, supporting.) In a constrained sequence space, correlations "make it likely that independently evolving lineages recur, approaching one another by chance long after they last shared an ancestor"; Kac's lemma gives τrec(A) ∝ 1/π(A), and the paper derives log τrec ∼ k(R)·dIN + const., so "strongly constrained (low-dimensional) families recur often and generate sequence similarity that carries no genealogical signal", which "bounds the recoverability of deep history for distance-based and likelihood methods alike". | Similarity between two passages is evidence of a shared source only if the space they live in is large enough that recurrence is unlikely; in a constrained space, resemblance is expected and carries no descent signal. |
 | F2255-57 | S2255-20 p. 20 | **c.** (Sitting 3.) Of columnar transposition: "This cipher has the property that a key close to the correct one shows long sections of legible plaintext. Therefore, it can be attacked by optimum searching algorithms such as genetic type algorithms (Matthews, 1993)." | The reason transposition is searchable is a property of the *cipher class*: a near-correct key leaves most positions correct, so the score landscape is smooth. A per-position relabelling has no such gradient — a near-correct progression is wrong at essentially every position — so published optimum-search success on transposition predicts nothing here, and a "nearly working" score on a progression model is evidence of a wrong model. |
 | F2255-58 | S2255-20 pp. 18–19 | **s.** (Sitting 3, supporting.) "A transposition cipher is essentially a permutation of the characters (or group of characters) of the plaintext"; "Since transposition does not affect the frequency of individual characters, simple transposition can be easily detected by performing a frequency analysis"; the route cipher "has many more keys than Rail Fence, but it can be attacked by anagramming (Smith, 1955, p. 96)". | States the identification rule and re-states the several-message licence of Stage 3b from a second, independent body; the eyes fail the rule, since their counts are flat. |
+| F2255-59 | S2255-21 §1.1–1.2, §3 Thm 6, §4.3 | **c.** (Sitting 3.) Identification of a machine from behaviour is defined against a "minima[l]ly adequate Teacher, which can answer membership queries about the set and can also test a conjecture and indicate whether it is equal to the unknown set and provide a counterexample if not"; the learner "eventually terminates and outputs an acceptor isomorphic to the minimum dfa accepting U" in time polynomial in the minimum machine's state count and the longest counterexample; and the second ability is conceded to be the hard one — it "seems to require the Teacher to have a very precise and explicit representation of the correct hypothesis, a common language with the Learner for the description of hypotheses (rather than just examples), and appears to limit the domain to one in which equivalence of hypotheses is at least a decidable question"; substituting a random sampling oracle for it gives only distribution-relative approximate identification. | State recovery is a theorem about an oracle the eyes do not supply: recovery means the *minimal* machine up to state renaming, it needs a membership oracle and a decision procedure for hypothesis equivalence, and without the latter the guarantee becomes a statement about a sampling distribution. Neither oracle exists here, so "the state is unrecoverable" is a statement about the problem's inputs, not about the machine. |
 
 
 
@@ -752,6 +790,7 @@ published glyphs and a rough cost. Nothing here is run, and no idea computes any
 | I2255-19 | **Multiple-anagramming precondition test.** (Sitting 2.) Check the chaining method's stated preconditions against the eyes' published facts — a filled rectangle, rows under one permutation, and a preserved symbol multiset — and, on synthetic transpositions at the eyes' body lengths, measure how often the top-ranked column pairing is wrong. | The top-ranked pairing is wrong often enough that the method must enumerate, and the eyes fail the preserved-multiset precondition outright, so the classical joint chain cannot be the eyes' maker; this is a scoping result, not a decode. | 1 h |
 | I2255-20 | **Legibility-gradient (cliff) probe.** (Sitting 3.) For every candidate progression model the record has run, take the *best* near-miss key ever scored — one step off, one swapped action, one position's move perturbed — and ask what fraction of the resulting plaintext is legible at the far end, comparing the observed fraction with the same probe on a transposition control where the gradient is known to exist (F2255-57). | On the progression models the far-end legibility is at the chance rate for every near miss, while the transposition control shows a long legible run; so the score gap the record observes is a cliff rather than a slope, and the absence of a gradient is itself the sign that the model class is wrong rather than the search. | 1–2 h, reuses existing scored outputs, no new solver |
 | I2255-21 | **One-route-versus-progressive reading order.** (Sitting 3.) A route cipher read along a route whose *start advances by one cell per letter* is a progressive system with no key at all: every letter's move is a fixed function of position (F2255-58). Ask whether such a positional rule can produce windows that match after relabelling while leaving flat counts, and whether it can produce them while leaving no adjacent repeats. | A single advancing route cannot do all three — it preserves the multiset, so counts stay unflat and adjacent repeats survive — which closes the "the progression is just a moving reading window" reading on structure alone, without any language model. | 1 h, synthetic, no cipher run |
+| I2255-22 | **Experiment count against a minimal machine.** (Sitting 3.) Automata identification needs experiments whose suffixes distinguish states (F2255-59). Count what the record actually has: nine traces from one start, sharing an opening. Ask how many *distinct* post-opening continuations those nine bodies supply, and compare that with the number of distinguishing suffixes a machine of any assumed size would need. | The nine bodies supply far fewer distinct experiments than a machine of even modest size requires, so no identification procedure can be run on them regardless of budget — the deficit is in the experiments, not the search. | 1 h, bookkeeping over published lengths and openings |
 
 ### Overlap check against the record's own facts
 
@@ -784,10 +823,11 @@ No new row repeats a run test.
 
 ## Five-line summary
 
-1. I read twenty bodies in three sittings: classical manuals on progressive keys and on chaining, modern work on
+1. I read twenty-one bodies in three sittings: classical manuals on progressive keys and on chaining, modern work on
    string periods, renaming-invariant matching and state sizes, three detection literatures (spectral, recurrence,
-   compression-based) that claim to find a hidden period in a symbolic sequence, and one transposition paper read for
-   why that class is searchable.
+   compression-based) that claim to find a hidden period in a symbolic sequence, one transposition paper read for
+   why that class is searchable, and one automata-learning paper read for what "recovering the state" is defined
+   against.
 2. The classical manual licenses "no period found, therefore not periodic" only when the text is long against the key,
    and the chaining method it teaches needs a *preserved invariant* — the character multiset — which a progressive key
    destroys; where the eyes survive as repeats, they survive only after renaming, and renaming is transitive, so a chain
@@ -855,23 +895,24 @@ No new row repeats a run test.
 
 ## Limitations
 
-Reading, not measurement. Of the twenty source rows, S2255-4 is secondary commentary on S2255-3; S2255-9 and
+Reading, not measurement. Of the twenty-one source rows, S2255-4 is secondary commentary on S2255-3; S2255-9 and
 S2255-16 are used for supporting rows only; S2255-20's transposition section restates Smith (1955), so its counted item
 F2255-57 is a *published restatement* of the gradient property and the contrast with a relabelling is mine, not the
-paper's; S2255-1 was read as page images from a scan, so a transcription risk applies
+paper's; S2255-21's text layer is OCR, so its quotations carry an OCR risk and one corrupted word is bracketed; S2255-1 was read as page images from a scan, so a transcription risk applies
 to every quotation from it; S2255-3 itself has no text layer, and its quotations come from two rendered pages I could
 read and three I could not; S2255-12 is a review, so its statements about Sprout are second-hand to the Sprout
 specification; S2255-14's theorems are quoted from the paper's own summary, not re-proved here.
 
-The counts claimed are **20 sources, 58 quoted items of which 25 are counted information items, and 21 ideas**. The
+The counts claimed are **21 sources, 59 quoted items of which 25 are counted information items, and 22 ideas**. The
 25-item cap was applied three times and is worth stating explicitly, because later sittings added counted items
 without raising the total. In sitting 1, rows that repeated a point another row already made (`F2255-2`, `-9`, `-12`,
 `-15`, `-22`, `-24`, `-25`, `-29`, `-33`), that only set context (`F2255-4`, `-18`, `-37`) or that another row already
 states (`F2255-30`, `-31`) were demoted to supporting. In sitting 2, eight more were demoted with the reason printed on
 each row — `F2255-6`, `-7`, `-13`, `-14`, `-17`, `-19`, `-27`, `-36` — and the eight new counted rows `F2255-45`…`-52`
-took their places. In sitting 3, `F2255-42` was demoted (the same length-against-alphabet design rule that `F2255-32`
-and `F2255-41` carry from the standards side) and `F2255-57` took its place, with `F2255-58` kept supporting.
-Thirty-two supporting rows are kept so that no read passage is lost, and no item is counted twice.
+took their places. In sitting 3, two were demoted — `F2255-42` (the same length-against-alphabet design rule that `F2255-32`
+and `F2255-41` carry from the standards side) and `F2255-46` (same body and same point as `F2255-45`) — and
+`F2255-57` and `F2255-59` took their places, with `F2255-58` kept supporting. Thirty-three supporting rows are kept
+so that no read passage is lost, and no item is counted twice.
 
 No counted row restates a credited body. The candidates that would have — FM 34-40-2 (S2228-6), the NIST e-Handbook
 autocorrelation page (lag-*t* definition at S2234-47), the common-factor rule (S2228-6), the Kahn chapter (S2139-31),
