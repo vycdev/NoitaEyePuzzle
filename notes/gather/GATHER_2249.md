@@ -413,16 +413,16 @@ A link collected but not opened earns nothing and is deliberately absent from th
 `date -u` samples behind the split: start **07:49:24**; Stage 0 record reads and the duplicate greps
 **07:49–07:58** (9 min reading); source retrieval, the two OCR conversions and reading of the eight bodies
 **07:58–08:12** (14 min, mixed retrieval and reading); first draft of this note **08:12–08:17** (5 min
-writing); verification of every quoted number against the PDFs and against the record's judge receipts
-**08:17–08:33** (16 min reading); receipts, pending rows and corrections **08:33–08:42** (9 min writing).
+writing); verification of every quoted number against the PDFs, the survey and the record's judge receipts
+**08:17–08:28** (11 min reading); receipts, pending rows, corrections and the commit **08:28–08:33** (5 min
+writing). Total measured span **44 minutes**: about **34 minutes reading and 10 minutes writing**.
 
-That is about **39 minutes of reading and 14 minutes of writing**, well short of the 120-minute reading floor
-in the task. The shortfall is a supply failure and is recorded rather than padded: of the sixteen bodies the
-task named, two were already-credited bodies whose further sections earn no source (Friedman, the 1993
-Ganesan–Sherman guide) and five could not be obtained at all (Sinkov, Beker–Piper, Sibun–Reynar,
-Botha–Barnard, Forsyth–Savi-Naini), so the new material was eight bodies rather than the fifteen or so the
-floor assumes. Reading was not extended with unicity, redundancy or unrelated literature, because the task
-reserves unicity and redundancy for the next lane-2 step.
+That is well short of the 120-minute reading floor in the task. The shortfall is a supply failure and is
+recorded rather than padded: of the sixteen bodies the task named, two were already-credited bodies whose
+further sections earn no source (Friedman, the 1993 Ganesan–Sherman guide) and five could not be obtained at
+all (Sinkov, Beker–Piper, Sibun–Reynar, Botha–Barnard, Forsyth–Savi-Naini), so the new material was eight
+bodies rather than the fifteen or so the floor assumes. Reading was not extended with unicity, redundancy or
+unrelated literature, because the task reserves unicity and redundancy for the next lane-2 step.
 
 The deliverables are this note, the compact receipts under `results/gather_2249_20261202/`, and the pending
 ledger rows for lane 1.
