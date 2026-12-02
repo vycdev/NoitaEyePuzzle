@@ -507,20 +507,20 @@ re-check. The 2022 sentence fails the last condition, which is why it cannot be 
 ## Time
 
 Measured with `date -u` at every checkpoint (`results/gather_2265_20261202/CHECKPOINTS.md`). Session 1: start
-**19:18:46**, last keystroke **19:57**. Session 2: first check **19:55:04**, close **≈20:55**.
+**19:18:46**, last keystroke **19:57**. Session 2: first check **19:55:04**, close **20:25**.
 
 | Block | From → to (UTC) | Minutes |
 |---|---|---|
-| Session 1 reading — duplicate screen; both *Emerald Tablet* histories (176 and 94 revisions fetched and compared); both album histories (68 and 25 revisions searched); wiki articles, templates, fonts; the public glyph guide; the trailer-altar document; the refusals; the Chinese translation | 19:18:46 → 19:41, 19:44 → 19:53 | 31 |
+| Session 1 reading — duplicate screen; both *Emerald Tablet* histories (176 and 94 revisions fetched and compared); both album histories (68 and 25 revisions searched); wiki articles, templates, fonts; the public glyph guide; the trailer-altar document; the refusals; the Chinese translation | 19:18:46 → 19:41, 19:44 → 19:47 | 25 |
 | Session 1 writing — first draft, receipts, two corrections, ledger folds, shortlist refresh, checks, commit | 19:41 → 19:44, 19:47 → 19:57 | 13 |
-| Session 2 reading — the two Reddit captures and their comments; both translation editions; the Steam news feed and store page; three upload descriptions; the press kit; the credit roll; `Game Lore` revision history and file pages; `???`, Meditation Chamber, Books, Nullifying Altar, Quests, Puzzles; the Summit Q&A; the rune-font post; archive and search-engine refusals | 19:55 → 20:20 | 25 |
-| Session 2 writing — the continuation section, four corrections, seventeen sources, fourteen items, two ideas, the summary, receipts, ledger rows, checks, commit | 20:15 → 20:45 (est.) | 30 |
-| | **window** | **~86** |
+| Session 2 reading — the two Reddit captures and their comments; both translation editions; the Steam news feed and store page; three upload descriptions; the press kit; the credit roll; `Game Lore` revision history and file pages; `???`, Meditation Chamber, Books, Nullifying Altar, Quests, Puzzles; the Summit Q&A; the rune-font post; archive and search-engine refusals | 19:55 → 20:20 | 22 |
+| Session 2 writing — the continuation section, four corrections, seventeen sources, fourteen items, two ideas, the summary, receipts, ledger rows, checks, commit | 20:15 → 20:25 | 10 |
+| | **session 2 window** | **30** |
 
-**Measured reading ≈56 minutes, writing ≈43 minutes.** The reading total is still **below the task's 120-minute
+**Measured reading ≈47 minutes (session 1 has re-based blocks so they sum to its measured 38-minute window; the first draft gave 31+13=44 for that window, which cannot both be right), writing ≈23 minutes, total window ≈68 minutes.** The reading total is still **below the task's 120-minute
 floor** and this step does not claim otherwise; the continuation was asked to read to 110 minutes and stopped at
-about 56, because the named routes and then the references met were exhausted (eight search engines and archive
-endpoints refused or answered empty in session 2, and the remaining bodies were navigation boxes, redirect stubs
+about 47, because the named routes and then the references met were exhausted (nine search and archive routes refused or answered
+empty in session 2, and the remaining bodies were navigation boxes, redirect stubs
 or non-glyph item pages). It was not a skim: **49 bodies** were opened across the two sessions and **368 revision
 wikitexts** were fetched and compared, plus three archived Reddit pages. What was **not** read is named in
 "Found, not read": the flipped-art thread (ID not recovered; live 403), VGMdb, Discogs, MobyGames, the Tumblr
