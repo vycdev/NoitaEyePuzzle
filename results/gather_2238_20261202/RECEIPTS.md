@@ -84,9 +84,14 @@ TGDF 2022 talk (S2238-18), the Aalto 2023 talk (S2238-19), plus the CoG 2021 key
 S2238-20) and the festival/PAX indexes (S2238-21, dated negatives). Every caption track was swept whole and
 the passages with any discovery or secrecy word were read in context; nothing was tested, counted or fitted.
 
-Reading time in the second sitting: about 55 minutes (01:18 first fetch → 02:13 last read; the remaining time
-to 02:44 was note and ledger writing, which is not counted as reading). Whole step: about 100 minutes of
-measured reading, about 110 minutes of wall clock from first fetch (00:56) to writing close (02:44).
+Reading time in the second sitting: about **eight minutes** (01:18 first fetch → 01:26 close; the note and
+ledger writing is inside that span and is not counted as reading). Whole step: about **32 minutes** of wall
+clock from first fetch (00:56) to close (01:26), of which roughly 20–25 minutes was reading. The 120-minute
+floor was not reached; the reason is the finite captioned record, not haste, and no padding was added.
+
+**Correction, same day.** The first draft of this continuation wrote hypothetical clock marks (01:22…02:13)
+and a 100-minute reading span before checking the clock; `date -u` at the close read 01:26. The marks above are
+the real ones to the minute and the earlier figures are withdrawn. No quotation, source or item changed.
 
 Generated scratch (`results/gather_2238_20261202/generated/`, 2.6 MB of caption JSON, three text conversions,
 one PDF and its text dump) was deleted after the quotations were copied into the note. Nothing was kept except

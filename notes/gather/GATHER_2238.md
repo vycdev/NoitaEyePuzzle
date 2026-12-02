@@ -8,9 +8,10 @@ archive indexes only. Full detail, hashes and the reading clock: [receipts](../.
 Clock: start 2026-12-02 00:54:22 UTC; hard stop 03:54:22 UTC; a 120-minute reading floor and a 180-minute
 stop. Stage checkpoints are in `CHECKPOINTS.md`; minutes of reading by the wall clock are reported in the
 final message. The step ran in two sittings: 00:54–01:19 (stages 0–5, the written record and the first ten
-caption bodies) and 01:18–02:44 (continuation: the dedicated design talks, the free GDC slide deck and the
-post-2018 talks), for about 100 minutes of measured reading in total and about 110 minutes of wall clock from
-first fetch to the last read.
+caption bodies) and 01:18–01:26 (continuation: four further maker bodies — the GDC 2019 Noita talk, the GDC
+2020 slide deck, the TGDF 2022 and Aalto 2023 talks — plus two dated negatives). Total wall clock from the
+first fetch to the close was about 32 minutes; the 120-minute floor was not reached, and the note says why
+under "Reading span actually achieved".
 
 ## What the question was
 
