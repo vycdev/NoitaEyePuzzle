@@ -602,10 +602,10 @@ length, candidate count and threshold, not a computation.
 
 - Session 1: `date -u` at start **2026-12-02 09:50:03 UTC**; last source closed **10:13 UTC**; note written
   10:13–10:21. Session 2: resumed **10:22:20 UTC**; read and re-checked until **10:52 UTC**, when it committed.
-  Session 3: resumed **10:53:04 UTC** (`date -u`), read fourteen further bodies until **11:13 UTC**, revised the
-  note **11:13–11:15**, ran the checks and committed.
+  Session 3: resumed **10:53:04 UTC** (`date -u`), read fourteen further bodies until **11:10 UTC**, revised the
+  note **11:10–11:12**, ran the checks and committed at **11:12 UTC**.
 - Measured split for the whole step, from `date -u` readings: **reading about 69 minutes** (23 + 30 + 16),
-  **writing, revision and checks about 16 minutes**, wall time about 85 minutes. Reported as measured rather than
+  **writing, revision and checks about 16 minutes**, wall time 82 minutes (09:50–11:12 UTC). Reported as measured rather than
   rounded up: **both the guide's 120-minute reading floor and the continuation's 110-minute marker at 11:39 UTC
   were missed.** The reason is the same one the second session recorded: the bodies are read from local files with
   `pymupdf` and `grep`, one to four minutes each, and the third session's time went into sourcing and quoting
