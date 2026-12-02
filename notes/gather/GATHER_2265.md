@@ -3,7 +3,7 @@
 Lane 1, gathering only. **Nothing was run**: no script, no score, no simulation, no fit, no search over any
 cipher, and nothing at all was done to the eye files. Every statement below comes from a page that was read.
 
-Start `date -u` **19:18:46 UTC**, 2026-12-02, in six sessions with idle gaps between them (see [Time](#time)). Downloads
+Start `date -u` **19:18:46 UTC**, 2026-12-02, in seven sessions with idle gaps between them (see [Time](#time)). Downloads
 are under ignored `generated/gather_2265/`; compact receipts under
 [`results/gather_2265_20261202/`](../../results/gather_2265_20261202/).
 
@@ -57,8 +57,8 @@ In one line: **the covers are a real maker artefact in the game's script carryin
 has a named author and a stated method from March 2022, but it was published as an uncertain recollection, the wiki
 copy two months later is unsourced, and no build note, gloss or maker statement about the rings exists anywhere.**
 
-> **Continuation note.** This step ran in six sessions (19:18–19:57, 19:55–20:25, 20:24–20:48, 20:48–21:05,
-> 20:57–21:06 and 21:04–21:06 UTC, 2026-12-02). The first session concluded that no community account of the reading
+> **Continuation note.** This step ran in seven sessions (19:18–19:57, 19:55–20:25, 20:24–20:48, 20:48–21:05,
+> 20:57–21:06, 21:04–21:06 and 21:08–21:13 UTC, 2026-12-02). The first session concluded that no community account of the reading
 > existed; **the second session found one**, through a Wayback capture that the first session had reported as missing,
 > and the fourth dated its first hours from earlier captures of the same thread. The sixth retried the one remaining
 > maker-adjacent route and was refused a second time. Corrections are carried in the sections
@@ -465,6 +465,16 @@ vol. 3, and its body has never been seen by this host. If it exists and discusse
 maker-adjacent gloss of the rings; until then the dated negative at F2265-23 stands and the note's answer is
 unchanged. No shape was compared, no glyph counted and no number evaluated.
 
+## Session 7 — resume after the cutoff (21:08–21:13 UTC)
+
+The step was resumed once more at **21:08:30** because the previous session had ended before its close-out, and the
+note and receipts were read first as the continuation required. The 110-minute reading cutoff, **21:08:46**, had
+arrived by the time of that first `date -u` check, so this session read **no new body** and made no request: the
+reading total is unchanged at 73 minutes. The note's tables (56 source rows, 47 items, 8 ideas), the stage-0 screen,
+the "Found, not read" list and the epoch times were re-checked against the receipts, the three repository checks
+were run, and the close-out commit was made. Nothing in the answer changed, and no shape was compared, no glyph
+counted and no number evaluated.
+
 ## Corrections to earlier rows (kept beside the original, not overwritten)
 
 - **F2265-1 and the Stage 2 verdict are superseded (session 2).** The claim's earliest public trace is **not** the
@@ -694,7 +704,8 @@ Measured with `date -u` at every checkpoint (`results/gather_2265_20261202/CHECK
 **19:18:46**, close **19:57**. Session 2: first check **19:55:04**, close **20:24** (last commit 20:23:41).
 Session 3: first check **20:24:23**, close **20:48** (last commit 20:47:50). Session 4: first check **20:48:23**,
 close **20:59**. Session 5: **20:57:49** → **21:06**. Session 6: first check **21:04:48**, close at writing
-**21:2x** — one refused request, no new body (see "Session 6").
+**21:06**. Session 7: first check **21:08:30** (after the cutoff), close **21:13** — no request, no new body
+(see "Session 7").
 
 | Block | From → to (UTC) | Minutes |
 |---|---|---|
@@ -709,10 +720,12 @@ close **20:59**. Session 5: **20:57:49** → **21:06**. Session 6: first check *
 | Session 5 reading — the second CDX attempt on the flipped-art thread (timed out, 40 s, zero bytes); the Tuonela vol. 3 review and the 2022 staff picks, searched for cover/rune/glyph; one band interview requested and refused | 20:57:57 → 21:03 | 5 |
 | Session 5 writing — this continuation, one source row, one item, the receipts, checks, commit | 21:03 → 21:06 | 3 |
 | Session 6 — one retry of the Tuonela band interview: timeout at 25 s, zero bytes, second refusal; reading cutoff reached | 21:04:48 → 21:05:24 | 1 (refused, no body) |
-| Session 6 writing — the Session 6 section, the time and receipt edits, checks, commit, push | 21:05 → 21:2x | — |
+| Session 6 writing — the Session 6 section, the time and receipt edits, checks, commit, push | 21:05 → 21:06 | 1 |
+| Session 7 — resume after the reading cutoff: note and receipts read, tables and receipts re-checked, no request, no new body | 21:08:30 → 21:10 | — |
+| Session 7 writing — the Session 7 section, time and checkpoint edits, checks, commit, push | 21:10 → 21:13 | 3 |
 
-**Measured reading 73 minutes (25 + 22 + 15 + 4 + 7), writing 38–41 minutes (13 + 10 + 9 + 3 + 3, plus this
-session's close-out), window 19:18:46 → about 21:2x (≈ 109 + close-out minutes).** The reading total is **below the
+**Measured reading 73 minutes (25 + 22 + 15 + 4 + 7), writing 42–45 minutes (13 + 10 + 9 + 3 + 3 + 1 + 3), window
+19:18:46 → 21:13 (≈ 114 minutes).** The reading total is **below the
 task's 120-minute floor** and this step does not claim otherwise; the continuation set a wall-clock reading cutoff of
 21:08, i.e. 110 minutes after the start, and the reachable new routes were exhausted at 20:56 (the archive's own text
 search would not run, every search engine on this host refused or answered a bot check, and the remaining wiki bodies

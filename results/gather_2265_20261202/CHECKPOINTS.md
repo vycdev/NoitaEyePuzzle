@@ -73,3 +73,11 @@ that closes them.
 - 21:06Z — reading cutoff (21:08, 110 min after 19:18:46) reached; no new body. Note section "Session 6",
   time rows, "Found, not read" and the continuation header updated; no counts changed (56 sources / 47 items / 8 ideas).
 - 21:0xZ — checks, commit, push.
+
+## Session 7 (resume after cutoff)
+
+- `date -u` 2026-12-02T21:08:30Z — resumed after the previous session ended early; note and receipts read first.
+- 21:08:46Z — the 110-minute reading cutoff had arrived at resume; no request made, no new body; reading total
+  unchanged at 73 minutes.
+- 21:10Z — note edited (Session 7 section, time table, continuation header); checkpoint log written.
+- 21:13Z — checks, commit, push.
