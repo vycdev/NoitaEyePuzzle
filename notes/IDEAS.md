@@ -16,14 +16,15 @@ plain letter-for-letter substitution, which is not something this reading-only s
 # Step 2265 — the soundtrack-cover ring: how a maker cipher on commercial art was built, glossed and read
 
 Reading only. Full note with links, quotations and read scope: [GATHER_2265](gather/GATHER_2265.md); receipts in
-`results/gather_2265_20261202/`. **49 source rows read — 40 new bodies and 9 credited re-reads or screens; 40
-information items (fifteen over the cap, each named as separately new in the note); 7 unrun ideas; 12 dated
-refusals.** No test, score, fit, count, shape comparison or search was run, nothing was done to the eye files, and no
-game, audio or asset was downloaded.
+`results/gather_2265_20261202/`. **54 source rows read — 44 new bodies and 10 credited re-reads or screens; 45
+information items (twenty over the cap, each named as separately new in the note); 8 unrun ideas, and the dated
+refusals listed in the note.** No test, score, fit, count, shape comparison or search was run, nothing was done to
+the eye files, and no game, audio or asset was downloaded.
 
 The answer in one line: the album rings are a real maker artefact in the game's script around a volume mark, and the
 reading of them **does** have a named author, a date and a stated method — a r/noita post of 2022-03-23 by `Kuzono`
-using the game's altar key — but it was published as an uncertain recollection, the wiki bullet that repeats it two
+using the game's altar key, with the method posted first and the phrase as his own comments within three hours — but
+it was published as an uncertain recollection, the wiki bullet that repeats it two
 months later cites nothing, and no maker has ever glossed the rings.
 
 ## Tier 1 rows (gathered — no test run)

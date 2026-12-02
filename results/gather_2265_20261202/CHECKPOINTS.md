@@ -40,5 +40,15 @@ that closes them.
 - 20:30-20:33 vgmdb.net 403, vgmdb.info 503, fandom 403
 - 20:34-20:40 wiki.gg API: search census + allimages prefixes; Language; Game Lore sections
 - 20:41-20:43 English Wikipedia Noita (video game) wikitext; coverartarchive 307
-- 20:44-20:50 search-engine and reddit-front-end attempts (all refused); tuonela timeout
-- 20:53 reading stops; 20:53-21:06 note, receipts, IDEA row, shortlist, checks, commit
+- 20:44-20:47 search-engine and reddit-front-end attempts (all refused); tuonela timeout
+- 20:47 reading stops; 20:47:50 last commit (session 3 close; the earlier "20:53/21:06" line was written
+  ahead of the clock and is corrected here)
+
+## Session 4 (continuation)
+- 20:48:23 start (date -u); read `GATHER_2265.md`, the receipts and `git log -3`
+- 20:49 archive availability answers 200 again; thread capture list fetchable
+- 20:49-20:51 post capture `20220323175003` (25 minutes old, method only, 0 comments) and comment capture
+  `20220323203040` (phrase, hedge, "Volume 3", translation link); reader's archived profile is a JS shell
+- 20:51 wiki `AllPages` check: no unused-content page; a text-filtered CDX scan for the flipped-art thread times out
+- 20:55 vol. 3 Bandcamp CDX: earliest capture 2022-03-31T16:31:25Z, release day; no pre-release capture
+- 20:56 reading stops; 20:56-20:59 note, item row, time corrections, receipts, checks, commit

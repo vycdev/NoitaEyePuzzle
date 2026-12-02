@@ -14,8 +14,9 @@ are under ignored `generated/gather_2265/`; compact receipts under
    article, summary *"Added trivia relating to the OST art."*, by IP **69.27.15.134** with no account; a Wayback
    capture of 2022-04-28 does not contain it, a capture of the same evening does (F2265-1, -2, -4). **The reading
    itself was published 48 days earlier**, on **2022-03-23 17:25 UTC**, as a r/noita post titled *"Rune Decryption
-   for the new Vault music"* by **Kuzono**, with the method stated and the phrase matched to a named translation of
-   the historical tablet (F2265-27, -28). The materials were public long before: vol. 1's cover shipped on
+   for the new Vault music"* by **Kuzono**; the archived thread shows the method in the post at 17:25, the phrase as
+   the poster's own comments by 20:30 that evening, and the translation link beside them (F2265-27, -28, -45). The
+   materials were public long before: vol. 1's cover shipped on
    2019-09-22, two days *before* Early Access, and a community key table credited to "Mills" was on the wiki by
    2021-03-23 (F2265-24, -31).
 2. **There is one record, not two.** The same edit at the same second survives in the *Fandom* wiki and in the
@@ -54,11 +55,12 @@ In one line: **the covers are a real maker artefact in the game's script carryin
 has a named author and a stated method from March 2022, but it was published as an uncertain recollection, the wiki
 copy two months later is unsourced, and no build note, gloss or maker statement about the rings exists anywhere.**
 
-> **Continuation note.** This step ran in two sessions (19:18–19:57 and 19:55–21:05 UTC, 2026-12-02). The
-> first session concluded that no community account of the reading existed; **the second session found one**,
-> through a Wayback capture that the first session had reported as missing. The correction is carried in the
-> section "Continuation — the reading found" below and in the Corrections list; the earlier wording is left in
-> place where it is merely superseded, struck through where it is wrong.
+> **Continuation note.** This step ran in four sessions (19:18–19:57, 19:55–20:25, 20:24–20:48 and 20:48–21:05 UTC,
+> 2026-12-02). The first session concluded that no community account of the reading existed; **the second session
+> found one**, through a Wayback capture that the first session had reported as missing, and the fourth dated its
+> first hours from earlier captures of the same thread. Corrections are carried in the sections
+> "Continuation — the reading found" and "Continuation 4" below and in the Corrections list; the earlier wording is
+> left in place where it is merely superseded, struck through where it is wrong.
 
 ## Stage 0 — duplicate and overlap screen (passed)
 
@@ -233,7 +235,7 @@ name (`buildings_gfx/runes.png`) and a developer's answer. For the covers it pro
 nothing else. This is the "how was it made / how was it read" answer for the record: **the altar has a reading
 history; the covers have a claim.**
 
-## Continuation — the reading found (session 2, 19:55–21:05 UTC)
+## Continuation — the reading found (session 2, 19:55–20:24 UTC)
 
 Session 1 closed Stage 2 with "nothing readable states the reading", after Reddit's live host refused with 403 and a
 Wayback availability call for two threads returned zero captures. **Session 2 retried the archive and found captures
@@ -323,7 +325,7 @@ Questions for Creators with Arvi", 2021-04-30 / 2021-03-30 listing) contains **z
 *cover*, *soundtrack*, *rune*, *glyph* or *cipher*: the community had a direct question channel to a developer and
 never asked about the rings.
 
-## Continuation 3 — the census (session 3, 20:24–20:53 UTC)
+## Continuation 3 — the census (session 3, 20:24–20:48 UTC)
 
 Session 3 could not reuse the two readable community threads (the archive that held them went offline mid-step), so
 it did the one thing sessions 1–2 had only done page by page: it asked the wiki itself how much of it carries the
@@ -381,6 +383,33 @@ temporarily offline` at 20:28, so the 2024 "album art is flipped" thread stayed 
 `r/noita` URLs; three Reddit front-ends returned 429, 410 and an empty result page. No search engine
 on this host would answer a text query today, so the flipped-art thread could not be located by name either. The
 Tumblr devlog's HTML stayed refused but its RSS did not (above); Common Crawl's index holds no `r/noita` URLs at all.
+
+## Continuation 4 — the reading's first hours (session 4, 20:48–21:05 UTC)
+
+The Internet Archive answered again at 20:49 (the availability endpoint returned 200 and the CDX index returned rows),
+so the thread's **capture list** could be read for the first time: besides the 2024-12-03 capture already used, Wayback
+holds a capture of the **post at 2022-03-23T17:50:03Z**, twenty-five minutes after it was submitted, and captures of
+the **comment permalinks from 20:30Z that evening**. Those two states date the reading's first hours.
+
+| State | Capture | What it contains |
+|---|---|---|
+| The post, 25 minutes old | `20220323175003` | The method paragraph only — "I've been using the second image's key. Just to note all of the rings contain the same text." **No phrase, no translation link, no edit line**, body behind a spoiler tag, and **0 comments**. |
+| The poster's own comment chain, that evening | `20220323203040` (comment permalink `i1u9hjg`) | The phrase appears as **comments**, not as the post: "it looks like it might be saying this but I'm not too sure", "• From One By The Meditation Of One Volume 3", "Also volume 3 might be referencing to the actual emerald tablet, as many texts in Noita do", and the `gurdjieff.org/hermes.htm` link. A second reader's comment already sits beside them: "I was reading into the real emerald tablet and i noticed that as well. I tried bringing the tablet (volume 3) to the meditation cube and no results". |
+
+So the order is: **post the method at 17:25 → post the reading as uncertain comments by 20:30 → consolidate it into the
+body as an "Edit" later** (the body seen in the 2024 capture carries the edit line). The reader read the rings against
+the real tablet's text first and the translation second, and the volume number was part of what he took the differing
+section to say. This refines F2265-28 rather than adding a new body: the same thread, an earlier state of it.
+
+Two routes closed in this session. The archive would not run a text-filtered CDX scan for the 2024 "album art is
+flipped" thread (the request timed out), so that thread stays in "Found, not read". And the reader's archived profile
+page (`20250217004129`) is a JavaScript shell with **no post list and no occurrence of "Noita", "soundtrack", "rune"
+or "album"**, so it shows nothing about whether he later stood by or withdrew the reading — it is not a source.
+
+**The eight-day gap, checked and still open.** The 2022-03-23 post predates vol. 3's release. The archive's earliest
+capture of vol. 3's Bandcamp page is **2022-03-31T16:31:25Z**, release day itself, and the CDX list for that URL holds
+no earlier capture; so the record still does not say where the poster saw the art, and the "pre-order page" guess in
+the continuation section above remains a guess (a dated negative, not a source).
 
 ## Corrections to earlier rows (kept beside the original, not overwritten)
 
@@ -445,7 +474,7 @@ screened or re-read and earn no new-source credit.
 | S2265-28 ○ | Noita Wiki (wiki.gg), [`The Cessation Cipher Quest`](https://noita.wiki.gg/wiki/The_Cessation_Cipher_Quest) (credited as S2208-13), re-read 2026-12-02 | Steps 1–8 in full: the taught clue, the settings values, the six symbols, the digit strings, the key and the plaintext. |
 | S2265-29 ○ | Noita Wiki (wiki.gg), [`Cauldron Room`](https://noita.wiki.gg/wiki/Cauldron_Room) (credited as S2208-12), re-read 2026-12-02 | The 512-bit date-indexed table, the Cessation connection and Arvi's 2021 comment. |
 | S2265-30 ▲ | Noita Wiki (Fandom, Chinese), [`翡翠石板`](https://noita.fandom.com/zh/wiki/翡翠石板) — the *Emerald Tablet* translation — with its revision list, read 2026-12-02 | The article body and its five most recent revisions. |
-| S2265-31 ▲ | r/noita, ["Rune Decryption for the new Vault music \*Spoilers Ahead!\*"](https://www.reddit.com/r/noita/comments/tl2sz4/rune_decryption_for_the_new_vault_music_spoilers/), posted 2022-03-23T17:25:18Z by `Kuzono`, read through Wayback capture [`20241203094124`](http://web.archive.org/web/20241203094124/https://www.reddit.com/r/noita/comments/tl2sz4/rune_decryption_for_the_new_vault_music_spoilers/), 2026-12-02 | Post body in full, the edit, and the whole visible comment tree (nine comments). **The reading and its method.** |
+| S2265-31 ▲ | r/noita, ["Rune Decryption for the new Vault music \*Spoilers Ahead!\*"](https://www.reddit.com/r/noita/comments/tl2sz4/rune_decryption_for_the_new_vault_music_spoilers/), posted 2022-03-23T17:25:18Z by `Kuzono`, read through Wayback captures [`20241203094124`](http://web.archive.org/web/20241203094124/https://www.reddit.com/r/noita/comments/tl2sz4/rune_decryption_for_the_new_vault_music_spoilers/), plus the same-day captures `20220323175003` (post) and `20220323203040` (comment permalink `i1u9hjg`), 2026-12-02 | Post body in full, the edit, and the whole visible comment tree (nine comments); then the post at 25 minutes old and the poster's comment chain that evening. **The reading, its method and its first hours.** |
 | S2265-32 ▲ | r/noita, ["Did anybody translate the text of the OST album covers?"](https://www.reddit.com/r/noita/comments/wvmk93/did_anybody_translate_the_text_of_the_ost_album/), posted 2022-08-23, read through Wayback captures [`20220824113533`](http://web.archive.org/web/20220824113533/https://www.reddit.com/r/noita/comments/wvmk93/did_anybody_translate_the_text_of_the_ost_album/) and the comment permalink `20220823191241`, 2026-12-02 | The post title and its single comment in full (the "Volume I/II/III" and "mirrored" recollection). |
 | S2265-33 ▲ | Gurdjieff International Review, ["The Emerald Tablet of Hermes Trismegistus"](https://www.gurdjieff.org/hermes.htm) (translation from the Latin, 1541), read 2026-12-02 | The translation's opening paragraph, the one the 2022 reader linked and quoted ("by meditation of One"). |
 | S2265-34 ▲ | Indiana University, Newton manuscript [`ALCH00017`](https://webapp1.dlib.indiana.edu/newton/mss/norm/ALCH00017), read 2026-12-02 | Newton's English ("by the mediation of one") beside the Latin ("ab uno meditatione et consilio unius"). |
@@ -537,9 +566,10 @@ One passage making one point is one item.
 | F2265-42 | S2265-51 | English Wikipedia's *Noita (video game)* names the Eye Messages as unsolved, names the Cauldron Room, says both are engine-generated and suppressed under mods, and quotes the decoded Cessation sentence — and contains no album, cover, rune or glyph discussion at all. | Reach: the widest-read summary of the game carries the unsolved script and never the album-ring claim, so the claim has not become general knowledge even where the puzzle is described. **Separately new**: a general encyclopedia article no earlier row used. |
 | F2265-43 | S2265-52, S2265-53 | MusicBrainz dates the albums as Bandcamp does (2019-09-22; 2020-10-15; 2022-03-31), adds a Steam-day vol. 2 entry (2020-06-25) and a separate "Steam" vol. 3 entry whose date reads **2022-05-12** in the search index but **2022-03-31** at the release endpoint (an index inconsistency, not a second edition), records **no artwork credit**, and points at VGMdb album 90962 (still 403); the Cover Art Archive holds the upload records but redirected into the offline archive. | An independent discography confirms the dates and shows that even a credit-oriented database records no cover artist — the store line stays the only artwork record. **Separately new**: the discographic record, never consulted in this step. |
 | F2265-44 | S2265-54 | The makers' devlog, reachable only through its RSS, holds 20 posts from 2019-06-22 to 2019-10-06 and stops there; it never mentions the soundtrack, an album, a cover, a rune or a glyph, its 2019-09-22 post (the day Bandcamp first carried vol. 1) is a kick-feature screenshotsaturday with no album word, and its 2019-09-28 thanks post ends with ten hyphen-separated five-bit groups that read A=1 to spell **BACKGROUND**. | The team's one maker-owned long-form channel ended before vols. 2–3, so no maker gloss of those covers could exist there — and in vol. 1's week the same team shipped an unglossed binary cipher on a public post, which is the nearest maker habit to the album rings anyone has published. **Separately new**: a channel closed to this step until the RSS route worked, and a string no earlier row decoded. |
+| F2265-45 | S2265-31 (the 17:50:03 and 20:30:40 captures of 2022-03-23) | The reading was posted as **comments**, not as the post's claim: at 17:50Z the post held only the method and had zero comments; by 20:30Z the poster's comments carried the phrase, the hedge "not too sure", the "Volume 3" reading and the Gurdjieff link, with a second reader already reporting the meditation-cube test. | The only published reading of a maker ring was assembled in public over about three hours, phrase last, with the source text and the hedge visible — which is why it names a key but never a glyph-by-glyph transcription. **Separately new (item 45, over the cap)**: a dated internal sequence of the thread no earlier row had, and the only evidence of how fast the reading formed. |
 
-**Item count.** Forty-four items against the task's cap of about 25. The nineteen over the cap are F2265-27 … -44 plus
--26, and each is named "separately new" above because it rests on a body the first twenty-five did not use: the two
+**Item count.** Forty-five items against the task's cap of about 25. The twenty over the cap are F2265-26 … -45,
+and each is named "separately new" above because it rests on a body the first twenty-five did not use: the two
 Reddit threads, the two translation editions, the Steam feed, the three upload descriptions, the credit roll, the
 three new glyph surfaces, the key's file history, the alchemical altar, the Summit Q&A, the rune-font post, the
 whole-wiki census, the encyclopedia article, the discography and the devlog feed. They are not restatements or later
@@ -567,7 +597,8 @@ re-check. The 2022 sentence fails the last condition, which is why it cannot be 
 ## Found, not read
 
 - r/noita, "The Noita Official Soundtrack vol. 2 album art is flipped" (2024-11-12) — 403 live; the ID was not
-  recovered, so no archive lookup was possible, and on 2026-12-02 the CDX index itself answered 503. **The one route a
+  recovered, so no archive lookup was possible; the CDX index answered 503 at 20:28 and a text-filtered CDX scan
+  timed out at 20:51 on 2026-12-02. **The one route a
   later step can still take.**
 - VGMdb album 90962 (vol. 1), the ID now known through MusicBrainz — 403.
 - Discogs release page for vol. I — 403.
@@ -596,40 +627,42 @@ re-check. The 2022 sentence fails the last condition, which is why it cannot be 
 ## Time
 
 Measured with `date -u` at every checkpoint (`results/gather_2265_20261202/CHECKPOINTS.md`). Session 1: start
-**19:18:46**, last keystroke **19:57**. Session 2: first check **19:55:04**, close **20:25**. Session 3: first
-check **20:24:23**, close **21:06**.
+**19:18:46**, close **19:57**. Session 2: first check **19:55:04**, close **20:24** (last commit 20:23:41).
+Session 3: first check **20:24:23**, close **20:48** (last commit 20:47:50). Session 4: first check **20:48:23**,
+close **20:59**.
 
 | Block | From → to (UTC) | Minutes |
 |---|---|---|
 | Session 1 reading — duplicate screen; both *Emerald Tablet* histories (176 and 94 revisions fetched and compared); both album histories (68 and 25 revisions searched); wiki articles, templates, fonts; the public glyph guide; the trailer-altar document; the refusals; the Chinese translation | 19:18:46 → 19:41, 19:44 → 19:47 | 25 |
 | Session 1 writing — first draft, receipts, two corrections, ledger folds, shortlist refresh, checks, commit | 19:41 → 19:44, 19:47 → 19:57 | 13 |
 | Session 2 reading — the two Reddit captures and their comments; both translation editions; the Steam news feed and store page; three upload descriptions; the press kit; the credit roll; `Game Lore` revision history and file pages; `???`, Meditation Chamber, Books, Nullifying Altar, Quests, Puzzles; the Summit Q&A; the rune-font post; archive and search-engine refusals | 19:55 → 20:20 | 22 |
-| Session 2 writing — the continuation section, four corrections, seventeen sources, fourteen items, two ideas, the summary, receipts, ledger rows, checks, commit | 20:15 → 20:25 | 10 |
-| | **session 2 window** | **30** |
+| Session 2 writing — the continuation section, four corrections, seventeen sources, fourteen items, two ideas, the summary, receipts, ledger rows, checks, commit | 20:15 → 20:24 | 10 |
 | Session 3 reading — the wiki census queries and file-prefix lists; `Language`; `Game Lore` miscellaneous-glyph, Magick and orb-room sections; four talk pages; English and Finnish Wikipedia; MusicBrainz release entries; Cover Art Archive; the Steam guide's comments; the devlog RSS, all 20 posts and its binary string; the two cover artists' personal sites; nine refused search, archive and discography routes | 20:24 → 20:39 | 15 |
-| Session 3 writing — the census and devlog sections, three items, one idea, six source rows, the time and summary edits, receipts, ledger row, checks, commit | 20:39 → 20:49 | 10 |
+| Session 3 writing — the census and devlog sections, three items, one idea, six source rows, the time and summary edits, receipts, ledger row, checks, commit | 20:39 → 20:48 | 9 |
+| Session 4 reading — the thread's capture list and its two same-day states (post at 25 minutes, comment chain at 20:30); the reader's archived profile shell; the wiki `AllPages` check for an unused-content page; the vol. 3 Bandcamp capture list; one timed-out CDX scan | 20:49 → 20:56 | 4 |
+| Session 4 writing — the first-hours section, one item, the source-row and time corrections, receipts, checks, commit | 20:56 → 20:59 | 3 |
 
-**Measured reading ≈62 minutes (25 + 22 + 15), writing ≈33 minutes (13 + 10 + 10), total window ≈91 minutes.** The
-reading total is still **below the task's 120-minute floor** and this step does not claim otherwise. The continuation
-asked for reading to 21:08 UTC; session 3 read from 20:24 to 20:39 and then used the remaining minutes for the
-required ledger and check work, because the routes it could reach were exhausted: nine search, archive and
-discography services refused or answered empty today (Wayback, Fandom, VGMdb twice, Cover Art Archive, Mojeek, DDG
-lite, Tuonela, three Reddit front-ends), and the remaining wiki bodies were disambiguation pages, redirect stubs or
-biome track tables. It was not a skim: **57 bodies** were opened across the three sessions, **368 revision wikitexts**
-were fetched and compared, plus three archived Reddit pages, and the last session added the first whole-wiki census.
-What was **not** read is named in "Found, not read": the flipped-art thread (ID not recovered; live 403 and the
-archive offline), VGMdb, Discogs, MobyGames, the Tumblr devlog, the two cover images posted in the 2022 thread, and
-the wiki's `Unused content` page (no such page on wiki.gg; the search returns only unused *materials*). Whether all
-three covers carry the ring, and whether the centre is a numeral or the word "volume", cannot be settled by more
-reading of this record — only by looking at the images, which is idea I2265-1/-6 and was not run.
+**Measured reading 66 minutes (25 + 22 + 15 + 4), writing 35 minutes (13 + 10 + 9 + 3), total window 100 minutes
+(19:18:46 → 20:59).** The reading total is **below the task's 120-minute floor** and this step does not claim
+otherwise; the continuation set a wall-clock reading cutoff of 21:08, i.e. 110 minutes after the start, and the
+reachable new routes were exhausted at 20:56 (the archive's own text search would not run, every search engine on
+this host refused or answered a bot check, and the remaining wiki bodies are disambiguation pages, redirect stubs or
+track tables). It was not a skim: **57 bodies** were opened, **368 revision wikitexts** were fetched and compared, plus
+five captured Reddit pages (the two threads and three same-day states), and session 3 added the first whole-wiki
+census. What was **not** read is named in "Found, not read": the flipped-art thread (a text-filtered CDX scan timed
+out; live 403), VGMdb, Discogs, MobyGames, the Tumblr devlog's HTML, the two cover images posted in the 2022 thread,
+and any unused-content page (the wiki `AllPages` list has none). Whether all three covers carry the ring, and whether
+the centre is a numeral or the word "volume", cannot be settled by more reading of this record — only by looking at
+the images, which is idea I2265-1/-6 and was not run.
 
 ## Plain summary
 
 Noita's three soundtrack covers really do carry a ring of the game's rune letters around the volume number, and
 players read that ring as the line "from one by the mediation of one" plus "volume three" or "one" or "two" in the
 middle. The reading is not anonymous after all: it was posted on the Noita subreddit on 23 March 2022 by a player
-called Kuzono, who said he used the same rune key the game shows on its altars, and who hedged that he was "not too
-sure" about the result. Six weeks later an unregistered wiki editor pasted the same claim onto the Emerald Tablet
+called Kuzono, who said he used the same rune key the game shows on its altars; the archived thread shows he posted
+the method first and the phrase itself as comments a few hours later, hedging that he was "not too sure" about the
+result. Six weeks later an unregistered wiki editor pasted the same claim onto the Emerald Tablet
 page as a trivia bullet with no source, and that bullet is what most people would find today, because the two Noita
 wikis show the same edit only because one copied the other. The makers never explained the rings anywhere: the
 composer's interview never mentions the art, the band's only art statement is a one-line credit, and the three
@@ -645,6 +678,7 @@ uploaded there, and the encyclopedia article that does describe the unsolved eye
 
 `results/gather_2265_20261202/`: `ET_REVISIONS_WIKIGG.tsv` (176 rows), `ET_REVISIONS_FANDOM.tsv` (94 rows),
 `CLAIM_TIMELINE.json` (first edit, both archives, the 2025 restyling, the editor's four edits),
+`THREAD_FIRST_STATES.json` (the post at 25 minutes, the comment chain at 20:30, the profile shell),
 `ABSENCE_CHECKS.json` (the revision scans, the release-notes scan, the page inventory, the corpus and index
-counts), and this note's counts. Bulk pages stay under ignored `generated/gather_2265/` and were deleted after
-the receipts were written (see the final message).
+counts), and this note's counts. Bulk pages stay under ignored `generated/gather_2265/` and are deleted after
+the receipts are written (see the final message).
