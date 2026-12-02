@@ -2,10 +2,11 @@
 
 Task: invented and asemic scripts — what art and fiction say about a system that looks like writing (step 2261, lane 3).
 Full note: [`notes/gather/GATHER_2261.md`](../gather/GATHER_2261.md), receipts in
-`results/gather_2261_20261202/`. Read-only gathering: 72 source rows read (the Codex Seraphinianus, Xu Bing's *Book
+`results/gather_2261_20261202/`. Read-only gathering: 77 source rows read (the Codex Seraphinianus, Xu Bing's *Book
 from the Sky*, asemic theory, Tengwar and Klingon *pIqaD*, the Indus/Vinča/pseudo-Kufic/pseudo-Hebrew/pseudo-runes
-literature, Byblos/Phaistos/Linear A/Rongorongo/Ugaritic, Enochian, Dongba, Hildegard's lingua ignota, glossolalia, Twombly and Dermisache), 174 information items, 18 unrun ideas, 12 found-not-read rows and 11 dated refusals.
-Nothing was run, fitted, scored or measured; no Eye input file was opened and no glyph was counted.
+literature, Byblos/Phaistos/Linear A/Rongorongo/Ugaritic, Enochian, Dongba, Hildegard's lingua ignota, glossolalia, Twombly and Dermisache), 197 information items, 23 unrun ideas, 12 found-not-read rows and 11 dated refusals.
+Nothing was run, fitted, scored or measured; no Eye input file was opened and no glyph was counted. The last five source
+rows (Deseret, Shavian, Mandombe, quipu, Lorem ipsum) were added in a third sitting.
 
 Two-sentence summary for the ledger: I read what makers of invented scripts and asemic writing say about meaning and
 how they built their texts — Serafini calls the Codex a Rorschach test with no meaning and a base-21 numeral system
@@ -52,3 +53,8 @@ Glozel (a corpus settled by dating, not by its ten readings), Xu Bing's readable
 own manifesto page, faux Cyrillic, the class definition of undeciphered/false writing and Goodman's notation criterion;
 the common thread is that every *used* script was revised in public and every designed one has a stated rule for what
 its inventory does not cover, so "irregular" is not a signature of fakery and "systematic" is not a signature of text.
+| I2261-19 | Allograph-versus-sign test: Deseret's case differs only in size, Shavian has none, so a cosmetic variant layer is documented; ask whether each published eye position class is a size/ornament variant or a distinct shape | Cosmetic variants inflate the inventory and force every one-shape-per-letter fit to be restated over classes | Unrun | 1.5 h, published descriptions only |
+| I2261-20 | Garbled-natural-text null: Lorem ipsum was mutated from prose to a chosen letter distribution; perturb public English/Finnish to a target profile while keeping local order and compare the record's eye statistics against it as well as against the asemic generator (I2261-1) | A third hypothesis — deliberately garbled natural text — that the record does not currently test | Unrun | 2.5 h (partly covered by I2261-1) |
+| I2261-21 | Teaching-material audit: Deseret was taught in schools and still failed, Shavian shipped a bilingual edition; enumerate whether any in-game text, manual, trailer or patch note teaches, names or transliterates an eye glyph | A script meant for players leaves a lesson somewhere; total absence is evidence for an artwork | Unrun | 1.5 h, asset/document check (gated) |
+| I2261-22 | Shape-similarity versus phonetic similarity: Mandombe's transform families carry no phonetic relation, so test whether glyphs that are shape-similar receive phonetically similar values more often than a shuffled assignment | A reading indifferent to shape is not using the visible regularity a featural design would exploit | Unrun | 2 h, needs one proposed reading |
+| I2261-23 | Non-glyph dimension audit: quipu carries information in colour, fibre, twist and attachment; enumerate the eye display's non-glyph dimensions (panel, side, row, column, spacing, colour) and ask whether any published reading assigns a role to one | Semasiographic systems rarely encode in glyph identity alone; treating the corpus as a pure glyph string is an assumption worth stating | Unrun | 1 h, record descriptions only |

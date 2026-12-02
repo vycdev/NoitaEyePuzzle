@@ -4,7 +4,7 @@ Gathering only. No test, script, score, simulation, fit, family narrowing or key
 searched; no glyph, trigram, window or panel counted or measured. All fetches were public, read-only, with a generic
 client string, a few at a time, no login, no account, no post.
 
-- `SOURCES.tsv` — the 72 source rows: URL, fetch date (all 2026-12-02), HTTP status, one short verbatim quote, and the
+- `SOURCES.tsv` — the 77 source rows: URL, fetch date (all 2026-12-02), HTTP status, one short verbatim quote, and the
   saved file under the ignored `generated/gather_2261/`.
 - Pages and conversions live in `generated/gather_2261/pages/` (about 28 MiB; not committed). PDFs were converted with
   `pypdf`; HTML with a 30-line local `html2txt.py`. Both helpers are uncommitted scratch under `generated/`.
@@ -44,3 +44,17 @@ Glozel_tablets` 404, `…/Pseudo-script` 404, `…/Emergent_writing` 404, `mitpr
 plus their `.txt` conversions (add `nushu`, `yi`) under `generated/gather_2261/pages/` (`cherokee`, `bamum`, `vai`, `pahawh`, `nko`,
 `glozel`, `asemicnet`, `swc`, `undec`, `xubing`, `fauxcyr`, `goodman`). Nothing was deleted: the scratch is 28 MiB, far
 below the 1 GiB cleanup trigger.
+
+## Third sitting (17:50–18:02 UTC, same day)
+
+Five new bodies read, all fetched at 200 with the same generic client string, one at a time: Deseret alphabet, Shavian
+alphabet, Mandombe script, Quipu, Lorem ipsum (all Wikipedia; saved as `generated/gather_2261/<name>.html`, text
+conversions alongside). Charges: Shavian gives a one-sentence design brief (48 letters, 1:1 phonemes) and a
+bi-alphabetic published edition; Deseret gives a dated 38-letter phonemic alphabet that was taught, printed and still
+failed, plus size-only case; Mandombe gives a fully regular reflection/rotation inventory explicitly *not* forming
+phonological classes; quipu gives the semasiographic middle case and non-glyph signifiers; Lorem ipsum gives a documented
+garbling of text toward English letter frequency with no meaning. No refusals this sitting. Five information items per
+body on average (F2261-175…-197) and five new ideas (I2261-19…-23); no test was run and no eye file was touched.
+
+Reading time for this sitting ≈ 6 minutes (17:51–17:57), writing ≈ 12 minutes; the reading stop was fixed at 18:02 UTC
+(110 minutes from 16:12) by the continuation instruction.

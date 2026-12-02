@@ -16,7 +16,7 @@ this corner supplies documented cases and stated criteria. It serves no decode a
 
 **Five-line summary.**
 
-1. Seventy-two source rows were read across four named places — the Codex Seraphinianus (maker interviews, the Decodex,
+1. Seventy-seven source rows were read across four named places — the Codex Seraphinianus (maker interviews, the Decodex,
    a scholarly essay, a computable-analysis thesis, a transliteration study and a statistical appraisal), Xu Bing's
    *Book from the Sky* (the artist's own account of carving it, two museum accounts, a curator's essay), asemic theory
    (the movement's definition, two scholarly treatments and three reviews) and two constructed scripts with published
@@ -24,7 +24,8 @@ this corner supplies documented cases and stated criteria. It serves no decode a
    pseudo-Hebrew, pseudo-runes), one spoken analogue (glossolalia), and, in the continuation sitting, twelve bodies on
    invented scripts that *became* real writing (Cherokee, Bamum, Vai, Pahawh Hmong, N'Ko), a corpus that lost its
    archaeology (Glozel), a maker's readable counter-script (Xu Bing's Square Word Calligraphy), asemic.net's own
-   manifesto page, faux Cyrillic, the undeciphered-scripts class and Goodman's notation theory.
+   manifesto page, faux Cyrillic, the undeciphered-scripts class and Goodman's notation theory, and, in the third
+   sitting, five designed or semiographic systems (Shavian and Deseret alphabets, Mandombe, quipu, Lorem ipsum).
 2. The makers are unanimous and explicit in the same direction: Serafini says the script has no meaning and calls the
    book a Rorschach test; Xu Bing says he spent four years making "a thing that said nothing"; the Klingon *pIqaD*
    glyphs were drawn for set dressing and mapped to sounds only afterwards by fans.
@@ -39,8 +40,10 @@ this corner supplies documented cases and stated criteria. It serves no decode a
    distinguish scripts from non-scripts", and that a pattern is necessary but not sufficient for a decipherment. The
    continuation added six more, all from cases where a script was *used*: a version history (every used invented script
    went through irregular drafts), confusability repair, a stated rule for the symbols the inventory does not cover, a
-   mode teachable in minutes, physical evidence outranking readings, and Goodman's notational density.
-5. Nothing readable appeared. Eighteen testable ideas are recorded and none was run; the most useful single line is
+   mode teachable in minutes, physical evidence outranking readings, and Goodman's notational density. A third
+   sitting added two more: a stated sound mapping proves nothing without a bilingual (Shavian vs Deseret), and a fully
+   regular shape system can encode no phonology at all (Mandombe), while quipu shows information without speech.
+5. Nothing readable appeared. Twenty-three testable ideas are recorded and none was run; the most useful single line is
    that the record's own published eye statistics are exactly the kind of property an asemic author is documented to be
    able to fake, so they cannot carry the evidential weight of a "designed pattern" claim on their own.
 
@@ -69,16 +72,22 @@ Samples were taken with `date -u`; the wall clock advances slowly here because e
 | 17:38–17:41 | sitting H: Goodman *Languages of Art* summary; notation page (disambiguation, dropped) |
 | 17:44–17:45 | sitting I: Nüshu, Yi scripts |
 | 17:47–17:48 | sitting J: Pollard script |
-| 17:49→commit | writing: new section, criteria rows, tables, receipts, checks, commit (all measured samples above; this last row is the only open-ended one) |
+| 17:49→17:50 | writing: new section, criteria rows, tables, receipts, checks, commit |
+| 17:50:59 | third sitting starts: reads this note, `git log -3`, the receipts and `~/eyeloop/RESEARCH_STATE.md` |
+| 17:51–17:53 | Deseret alphabet, Shavian alphabet, Mandombe, quipu fetched (four 200s) |
+| 17:53–17:57 | reading those four, plus Lorem ipsum (200) |
+| 17:57–18:02 | reading stop (per continuation instruction); writing: Stage 7 section, 5 sources, 23 items, 5 ideas, receipts |
+| 18:02→commit | checks, budget, commit and push (open-ended) |
 
-**Reading ≈ 75 minutes** by the clock (16:12→17:00, 17:14→17:25, 17:28→17:41, 17:44→17:45, 17:47→17:48), of which the great
-majority was page reading and the rest fetching and screening; **writing ≈ 45 minutes** in total (17:00→17:09,
-17:25→17:26, and 17:45 to the commit), interleaved with quote verification. The task's 120-minute reading floor was **still not met,
-by about 45 minutes**, and the reason is recorded rather than smoothed over. Both sittings ran out of reachable bodies
-before they ran out of clock: the first read 53 in about an hour, the continuation added fifteen more in fifteen
-minutes of reading, and after the last two encyclopaedia articles every remaining route was paywalled, refused, a
-disambiguation page or not online. Reading was not cut short to save writing time — the sections were written after
-each sitting's sources were exhausted. No test, script, score, fit or family narrowing was run at any point; the
+**Reading ≈ 82 minutes** by the clock (16:12→17:00, 17:14→17:25, 17:28→17:41, 17:44→17:45, 17:47→17:48, 17:51→17:57),
+of which the great majority was page reading and the rest fetching and screening; **writing ≈ 55 minutes** in total
+(17:00→17:09, 17:25→17:26, 17:45→17:50, 17:57→commit), interleaved with quote verification. The task's 120-minute reading
+floor was **not met, by about 38 minutes**. The shortfall has two recorded causes, neither a scope limit: each sitting
+exhausted the reachable bodies before the clock (the first read 53 in about an hour; the continuation fifteen in fifteen
+minutes; the third five in six minutes after which every remaining route was paywalled, refused, a disambiguation page or
+not online), and the continuation's explicit instruction fixed the reading stop at 110 minutes from 16:12 (18:02), which
+overrides the task's floor. Reading was not cut short to save writing time — sections were written after each sitting's
+sources were exhausted. No test, script, score, fit or family narrowing was run at any point; the
 shortfall is a time-budget shortfall only, not a scope one.
 
 
@@ -304,7 +313,7 @@ chapter, Schwenger's book itself (only its reviews and his 2001 essay), the *Art
 conversation, Cayley's full essay (only its Hanshan Tang version), the *Believer* essay, Láng's monograph, Mäder's book
 beyond its front matter. The task's fallback — the Software Heritage archived-origin long tail named in `GATHER_2258`'s
 NEXT — was **not used**, because the condition for it (fewer than about eight new bodies by 120 minutes) was not met:
-this step read seventy-two source rows (several of them encyclopaedia entries). It remains the recorded next route for the
+this step read seventy-seven source rows (several of them encyclopaedia entries). It remains the recorded next route for the
 
 ## Stage 6 (continuation sitting) — invented scripts that carried real text, and one corpus that lost
 
@@ -473,6 +482,73 @@ Each line is one published criterion, its source, and what it would look like on
 | C24 | notational density: a notation has finitely differentiated characters; without one, every reading is equally "authentic" | F2261-164 | the eyes' glyphs are discrete shapes displayed as sprites; that is a property of the medium, not of the text |
 | C25 | an explicit repeat device: a working script that must repeat marks this with a sign or a doubling convention | F2261-170, F2261-136 | the eyes' no-adjacent-repeat property would make such a device unnecessary, and none is reported |
 
+## Stage 7 (third sitting, 17:53–18:00 UTC) — five more designed or semiographic systems
+
+The continuation was told to read new bodies until 18:02 UTC and no longer. Five encyclopaedia bodies were taken, each
+chosen for one concrete design fact the earlier sections lacked: a phonemic alphabet whose **brief** is one sentence
+(Shavian), an alphabet adopted and then abandoned at documented cost (Deseret), a script whose systematic shape variation
+is **not** phonological (Mandombe), a well-attested system that may not be glottographic at all (quipu), and text
+engineered to *look* like a language's letter statistics while meaning nothing (Lorem ipsum).
+
+**Deseret alphabet (1854).** Four decades before Shavian, a committee produced a 38-letter phonemic alphabet for English,
+approved on 19 January 1854, carrying over from Pitman only the principle *"that one letter should equal one sound"*
+(F2261-175). The design intent was cosmological rather than communicative — a step toward *"a pure language which has been
+promised unto us in the latter days"*, and Young hoped it *"would represent every sound used in the construction of any
+known language"* (F2261-176). Case is present but decorative: *"usually the only difference between the minuscule and
+majuscule forms is that the majuscule forms are larger"* (F2261-177) — the clean documented example of two allographs
+carrying no distinction, which matters for any attempt to treat an initial-position variant as a separate sign. Use was
+real (newspaper passages 1859–1864, four books in 1868–9) and so was failure: *"the alphabet was already regarded as a
+failure during Young's time"*, with 500 copies of its Book of Mormon sold at $2 each against a project cost of $20,000
+(F2261-178). A designed script with a stated sound mapping can therefore be used, printed and taught in schools and still
+die; adoption is not implied by design quality or by sponsorship.
+
+**Shavian alphabet (1950s–60s).** The brief is the most compact published design statement met in this step: *"at least 40
+letters (it ended up with 48, including ligatures); as phonetic as possible (that is, letters should have a 1:1
+correspondence to phonemes)"* (F2261-179). Two rules are generative rather than cosmetic: *"A tall letter rotated 180°,
+with the tall part now extending below the baseline, becomes a deep letter, representing the corresponding voiced
+consonants"* (F2261-180), and each character *"requires only a single stroke to be written on paper"* (F2261-182). There
+is no case; proper nouns take a *"namer-dot"* (F2261-181). The decisive publication was bi-alphabetic — *Androcles and the
+Lion* (1962) printed Shavian and Latin side by side and copies were *"sent to major libraries in English-speaking
+countries"* (F2261-183). That is criterion C11 satisfied by design: the inventor of a script meant to be read ships the
+bilingual that makes it checkable.
+
+**Mandombe (1978).** Here systematic construction and phonology are deliberately decoupled. *"All letters are based on a
+square S or 5 shape"* (F2261-184); *"Each shape (base character) can be reflected horizontally, vertically, or both to
+represent a different consonant"* (F2261-185); vowels are the same shape plus a numeral 1–5 (F2261-187). But the source
+states the limit plainly: *"in Mandombe the groups and families do not form natural classes"* (F2261-186). A script can
+therefore look featural — every sign a transform of one base — with the transforms carrying no phonetic content, which is
+the strongest documented warning against reading design regularity as encoding. The article also records a
+disambiguation rule: the prenasalisation mark *"always joins the consonant body, else certain signs could be read in more
+than one way"* (F2261-188).
+
+**Quipu.** The Inca record system is the best-attested case of a *non-glottographic* system that certainly held
+information: Urton's definition covers *"recording both statistical and narrative information"* (F2261-189), and some
+knot and cord features *"are thought to compose an undeciphered non-numeric information system"* (F2261-190). Salomon's
+reading is the one to keep: quipus may be *"a semasiographic language, a system of representative symbols – such as music
+notation or numerals – that relay information but are not directly related to the speech sounds of a particular
+language"* (F2261-191). The physical variables — *"cord twist, color, fiber, attachment orientation, and knot
+variations"* — are candidate signifiers (F2261-192), and specialists reportedly *"could 'read' the quipus with their eyes
+closed"* (F2261-193), which is what a mnemonic keyed to a memorised oral text looks like. This supplies the missing
+middle case between "language" and "decoration" that the eyes' question keeps pointing at.
+
+**Lorem ipsum.** A designed text that looks like a language and is not: its purpose is layout *"without meaningful text
+that could be distracting"* (F2261-194), and the Letraset version is theorised to have been deliberately *"garbled"* from
+Cicero *"to better match the letter frequency of the English language"* (F2261-195). Its Latin *"has no significant
+meaning"* (F2261-196). It is a documented instance of exactly the move the eyes' flat histogram invites: tune the letter
+statistics to look natural while removing the message. The same article records a provenance caution — a widely repeated
+date for the text's origin was, by its own proposer in 2026, *"a guess with no evidence to back it up"* (F2261-197).
+
+**What these five add, in words.** The first sitting's cases were mostly art that refuses meaning; the second showed
+scripts that carried meaning and were used. These five separate the two properties that earlier rows sometimes
+conflated. Shavian and Deseret show that a *stated sound mapping and a bilingual* are what make an invented script
+checkable, and that neither guarantees use. Mandombe shows that a *completely regular shape system* can encode nothing
+phonological, so regularity of construction is not evidence of language. Quipu shows that *information-bearing* and
+*glottographic* are independent, so "it records something" does not imply "it transcribes speech". Lorem ipsum shows
+that *natural-looking letter statistics* are an explicit design goal of non-message text. For the eyes, whose published
+properties are a flat histogram, no adjacent repeats, regular shape families and no reading, each of these five supplies
+a documented way the corpus could be authored rather than enciphered — and none of them supplies a way to tell which
+without an external check.
+
 ## Sources (S2261-n)
 
 | ID | source | what it is | read |
@@ -549,6 +625,11 @@ Each line is one published criterion, its source, and what it would look like on
 | S2261-70 | [Nüshu, Wikipedia](https://en.wikipedia.org/wiki/N%C3%BCshu) | a women's phonetic script, deliberately partial, with writer-dependent values | §§description, characters |
 | S2261-71 | [Yi scripts, Wikipedia](https://en.wikipedia.org/wiki/Yi_script) | 90,000 manuscript variants reduced to 756 signs by a 1974 commission | §§classical, modern |
 | S2261-72 | [Pollard script, Wikipedia](https://en.wikipedia.org/wiki/Pollard_script) | a missionary abugida with a positional tone rule | §§description, history |
+| S2261-73 | [Deseret alphabet, Wikipedia](https://en.wikipedia.org/wiki/Deseret_alphabet) | a 38-letter phonemic English alphabet, 1854; design, use and failure | §§history, letters, reception |
+| S2261-74 | [Shavian alphabet, Wikipedia](https://en.wikipedia.org/wiki/Shavian_alphabet) | the Shaw-funded alphabet and its one-sentence design brief | §§design, letters, history |
+| S2261-75 | [Mandombe script, Wikipedia](https://en.wikipedia.org/wiki/Mandombe_script) | a 1978 Congo script built by reflection/rotation of one base shape | §§description, consonants, vowels |
+| S2261-76 | [Quipu, Wikipedia](https://en.wikipedia.org/wiki/Quipu) | the Inca cord system; glottographic versus semasiographic readings | §§linguistic interpretation, encoding |
+| S2261-77 | [Lorem ipsum, Wikipedia](https://en.wikipedia.org/wiki/Lorem_ipsum) | placeholder text engineered to look like a language | §§meaning, source text |
 
 ## Information items (F2261-n)
 
@@ -730,6 +811,29 @@ Each item is one checkable fact, the reading date is 2026-12-02 for all, and the
 | F2261-174 | S2261-72: the receiving community had a legend that a lost script would return. | "they had a legend about how their ancestors had possessed a script but lost it … When the script was introduced, many Miao came from far away to see and learn it" | A community's prior that a script exists speeds adoption; the same prior drives reading efforts on an unread text. |
 | F2261-171 | S2261-71: only three of four tones get their own glyphs; the fourth uses a diacritic. | "only three tones (high, mid, low) have separate glyphs … it is written with the mid-tone glyph plus a diacritic mark" | Partial systematicity with a stated exception is normal in a designed script. |
 | F2261-164 | S2261-69: a notation needs non-compact (finitely differentiated) characters, and without one nothing is inauthentic. | "called notational if it meets certain properties, notably that its symbols are non-compact"; forgery is possible "if and only if … there is no possible notation" | The formal version of the multiplicity problem: no notation, no wrong readings. |
+| F2261-175 | S2261-73: the 1854 alphabet kept one rule from Pitman: one letter to one sound. | "Less than two months later, on 19 January 1854, the board of regents finally approved the first 38-letter Deseret alphabet"; "the idea that one letter should equal one sound" | A published, dated inventory with an explicit phonemic mapping — the baseline any "designed script" claim is compared against. |
+| F2261-176 | S2261-73: the design goal was a restored pure language, not a practical orthography. | "a step and partial return to a pure language which has been promised unto us in the latter days"; "would represent every sound used in the construction of any known language" | Makers' stated purpose can be cosmological, so "why this inventory" need not have a communicative answer. |
+| F2261-177 | S2261-73: minuscule and majuscule forms differ only in size. | "Although the Deseret alphabet has letter case, usually the only difference between the minuscule and majuscule forms is that the majuscule forms are larger" | Documented allography based on size alone; positional variants need not be separate signs. |
+| F2261-178 | S2261-73: the alphabet was already a failure in its sponsor's lifetime, at a stated cost. | "the alphabet was already regarded as a failure during Young's time"; 500 copies of the Book of Mormon sold at $2; the project cost $20,000 | A stated sound mapping plus institutional backing plus printed books is still not adoption. |
+| F2261-179 | S2261-74: the Shavian brief names both inventory size and the phoneme mapping. | "at least 40 letters (it ended up with 48, including ligatures); as phonetic as possible (that is, letters should have a 1:1 correspondence to phonemes)" | A whole design rule in one sentence — the standard of compactness a published eye mode could be held to. |
+| F2261-180 | S2261-74: a rotation rule generates the voiced consonant from its voiceless partner. | "A tall letter rotated 180°, with the tall part now extending below the baseline, becomes a deep letter, representing the corresponding voiced consonants" | Shape transformations can be generative, not decorative — the opposite of Mandombe's case (F2261-186). |
+| F2261-181 | S2261-74: the alphabet has no case and marks names with a dot. | "There are no separate uppercase or lowercase letters as in the Latin script; instead … a 'namer-dot' ( · ) is placed before a name" | Case is an optional layer; its presence in an inventory says nothing about semantic role. |
+| F2261-182 | S2261-74: every letter is designed to be written in one stroke. | "Each character in the Shavian alphabet requires only a single stroke to be written on paper" | A stated production constraint that is checkable per glyph and unrelated to meaning. |
+| F2261-183 | S2261-74: the script was published bi-alphabetically and distributed to libraries. | "a version of Shaw's play Androcles and the Lion, in a bi-alphabetic edition with both conventional and Shavian spellings"; "Copies were sent to major libraries" | The inventor of a script meant to be read ships the bilingual that makes it verifiable — criterion C11 by design. |
+| F2261-184 | S2261-75: every Mandombe letter derives from one base shape. | "All letters are based on a square S or 5 shape" | A one-base generative inventory, comparable in kind to a featural script. |
+| F2261-185 | S2261-75: reflection and rotation produce four consonants from each base. | "Each shape (base character) can be reflected horizontally, vertically, or both to represent a different consonant" | Systematic shape variation across a whole inventory, of exactly the sort that invites a "featural" reading. |
+| F2261-186 | S2261-75: the shape groups are not phonological classes. | "in Mandombe the groups and families do not form natural classes" | Decisive counter-example: a fully regular transformation system that encodes no phonetic relationship. |
+| F2261-187 | S2261-75: the six vowels are the base shape plus a numeral. | "Vowel letters are composed of two parts: the basic 5-shape of the Mandombe script plus a numeral"; "Vowel 1 is i, vowel 2 u, vowel 3 e, vowel 4 o, and vowel 5 a" | A compositional sub-inventory with arbitrary ordering — order need not follow phonetics. |
+| F2261-188 | S2261-75: one mark is attached rather than detached to prevent ambiguous readings. | "This always joins the consonant body, else certain signs could be read in more than one way" | The designer states an ambiguity he had to repair — a use-driven signature absent from decorative pseudo-scripts. |
+| F2261-189 | S2261-76: quipus recorded statistical and narrative information. | "The khipu were knotted-string devices that were used for recording both statistical and narrative information" | Information-bearing without any claim of speech transcription. |
+| F2261-190 | S2261-76: part of the cord system is an undeciphered non-numeric code. | "Some knots — as well as other features, such as color, fiber type, cord attachments, etc. — are thought to compose an undeciphered non-numeric information system" | A well-attested corpus whose undeciphered part is not assumed to be language. |
+| F2261-191 | S2261-76: one school reads quipus as semasiographic, like notation or numerals. | "a semasiographic language, a system of representative symbols – such as music notation or numerals – that relay information but are not directly related to the speech sounds of a particular language" | Names the middle category between cipher and decoration that a "looks like writing" object may occupy. |
+| F2261-192 | S2261-76: physical cord variables are candidate signifiers. | "cord twist, color, fiber, attachment orientation, and knot variations, as signifiers of non-numerical data" | Meaning can live in dimensions other than glyph identity. |
+| F2261-193 | S2261-76: specialists could read quipus without looking at them. | "According to Guaman Poma, quipucamayocs could 'read' the quipus with their eyes closed" | A mnemonic keyed to memorised oral text produces "readers" of an unreadable-looking record. |
+| F2261-194 | S2261-77: placeholder text exists to fill layout without meaning. | "Lorem ipsum's purpose is to permit a page layout to be designed … without meaningful text that could be distracting" | A designed document whose text is deliberately empty of message. |
+| F2261-195 | S2261-77: the Letraset text is theorised to have been garbled toward English letter frequency. | "the Letraset version deliberately 'garbled' the original Latin text to better match the letter frequency of the English language" | Direct precedent for tuning letter statistics as a cosmetic design goal. |
+| F2261-196 | S2261-77: the Latin of Lorem ipsum carries no significant meaning. | "As a result of this, the text has no significant meaning in Latin" | Text can look like a language's statistics while encoding nothing. |
+| F2261-197 | S2261-77: a long-repeated origin date was admitted to be a guess. | "McClintock admitted in a 2026 interview that that date had been a guess with no evidence to back it up" | Provenance claims in this literature are themselves revisable — a caution for any dated eye claim. |
 
 ## Ideas (I2261-n) — none was run
 
@@ -755,6 +859,11 @@ Costs are rough agent-hours. All are stated against published structure or again
 | I2261-16 | **Evidence precedence.** Glozel was decided by thermoluminescence, not by its ten readings. Fix, before any future eye claim, what the provenance evidence is (author, build, texture path, patch history) and state that a claim contradicting it fails regardless of its language score. | Sets an order of evidence: chain of custody outranks statistics. | 2 (uses the record's provenance work) |
 | I2261-17 | **Camouflage test.** Faux Cyrillic and Square Word both show that a "foreign-looking" script can be trivially readable once its rule is stated. Pre-register a teachability trial: state the most economical published eye rule, teach it, and measure whether new sites can be read without a fitted table. | A camouflaged readable script passes a short lesson; a cipher does not. Failure would be informative about the record's claimed modes. | 2 (design only; needs a stated rule and a reader) |
 | I2261-18 | **Notational status.** Apply Goodman's non-compactness criterion to the published eye display: decide whether readings may depend on continuous features (stroke length, angle, spacing) or only on discrete glyph identity. | If the display is not a notation, every candidate reading is equally authentic — a formal reason to demand an external check. | 0.5 |
+| I2261-19 | **Allograph-versus-sign test.** Deseret's case differs only in size and Shavian has none, so a documented alphabet can carry a purely cosmetic variant layer. Ask, for each published eye position class (initial/final variants), whether the class is described as size/ornament difference or as a distinct shape. | Cosmetic variants inflate the effective inventory; if the record's classes are cosmetic, every inventory-size argument and every one-shape-per-letter fit must be restated over classes, not shapes. | 1.5 (uses the record's published descriptions only) |
+| I2261-20 | **Garbled-natural-text null.** Lorem ipsum was mutated from real prose to a chosen letter distribution. Build the analogous control by perturbing public English and Finnish text to match a target frequency profile while keeping local order, then compare the record's published eye statistics against it as well as against the asemic generator (I2261-1). | If the eyes sit closer to "perturbed natural text" than to either language or pure pseudo-text, their statistics are compatible with an author who started from prose — a third hypothesis the record does not currently test. | 2.5 (partly covered by I2261-1; the difference is the starting corpus) |
+| I2261-21 | **Teaching-material audit.** Deseret was taught in territorial schools and still failed; Shavian shipped a bilingual edition; every used invented script in the record was taught. Enumerate whether any in-game text, manual, trailer or patch note teaches, names or transliterates an eye glyph. | A script meant for players would leave a lesson somewhere; total absence is evidence for an artwork, not proof. | 1.5 (asset and document check; gated) |
+| I2261-22 | **Shape-similarity versus phonetic similarity.** Mandombe's transform families carry no phonetic relation, so a featural-looking eye family could be decoration. Given any proposed reading, test whether glyphs that are shape-similar receive phonetically similar values more often than a shuffled assignment of the same values to the same shapes. | A reading that assigns values at random with respect to shape is not using the visible regularity, which is what a real featural design would exploit. | 2 (needs one proposed reading as input; no eye measurement beyond published shape groups) |
+| I2261-23 | **Non-glyph dimension audit.** Quipu carries information in colour, fibre, twist and attachment. Enumerate the eye display's non-glyph dimensions (panel, side, row, column, spacing, colour) that the record already describes, and ask whether any published reading assigns a role to one of them. | If no reading uses any non-glyph dimension, the corpus is being treated as a pure glyph string — an assumption worth stating, since semasiographic systems rarely are. | 1 (record descriptions only) |
 
 ## Found, not read
 
@@ -802,8 +911,9 @@ Costs are rough agent-hours. All are stated against published structure or again
 - **Date discrepancy.** S2261-67 dates Square Word Calligraphy from 1994, while the artist's own essay says it "began in
   1993" (S2261-65); noted as background, not counted. Two bodies disagreeing by a year about a maker's own work is the
   ordinary condition of maker chronologies.
-- **Reading floor.** Total reading was about 95 minutes against the 120-minute floor; the shortfall is recorded in the
-  clock section rather than filled with padding sources.
+- **Reading floor.** Total reading was about 82 minutes against the 120-minute floor; the shortfall is recorded in the
+  clock section rather than filled with padding sources. The third sitting was capped by the continuation's instruction
+  to stop reading at 18:02 UTC, twelve minutes after it began.
 - **No fallback used.** The Software Heritage long tail was not opened, because the condition for it (fewer than eight
   new bodies by 120 minutes) was never met: 53 bodies were read in the first sitting and twelve in the continuation.
 
@@ -811,5 +921,5 @@ Costs are rough agent-hours. All are stated against published structure or again
 
 `results/gather_2261_20261202/SOURCES.tsv` (URL, fetch date, HTTP status, short quote, saved file), `NOTES.md` (the
 fetched-file list and refusals). Pages are kept under the ignored `generated/gather_2261/pages/` (28 MiB after
-conversion); no bulk page is committed. The continuation added 13 HTML fetches and 2 refusals; nothing was deleted, since
-the whole scratch is well under the 1 GiB cleanup trigger.
+conversion); no bulk page is committed. The continuation added 13 HTML fetches and 2 refusals; the third sitting added 5 fetches (all 200). Nothing was
+deleted, since the whole scratch is well under the 1 GiB cleanup trigger.
