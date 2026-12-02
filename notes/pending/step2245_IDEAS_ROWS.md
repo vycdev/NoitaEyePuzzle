@@ -113,3 +113,27 @@ order (1.5 h); read the doc's 2021-02-09 capture to date the "83 unique" sentenc
 the 2021 autokey/isomorph scripts with the 2025 wiki pages (2 h); trace the first search-based
 negative into the 2026 AGL closure (1 h); audit the 2023 claims for firstness (1.5 h); tabulate the
 "Pyry conditions" count and the 2026-11-11 decoupling (1 h).
+
+## Fifth sitting (still step 2245, lane 3, 2026-12-02 07:16–07:23)
+
+This sitting read the **silences** in the record: the talk pages of the pages that carry the
+pairing claim and the rune key, the two creators' earliest revisions (both hosts), the surviving
+forum threads' comment counts, and one February 2026 private repository that stops mid-investigation.
+The pairing claim turns out to be older than either Eye page and to name its source ("details from
+Mich and Metal and others in discord", 2021-03-22), no wiki talk page has ever discussed a
+structural claim, and two numbers that circulate (the "57/100" key score and the 26/37 operation
+tables) are disclaimed by the person who published them. The note now holds **94 sources, 75
+information items and 31 unrun ideas**, all recounting from the tables; nothing readable appeared.
+
+| Row | Hypothesis / record claim | Test or check | Result | Two pointers |
+| --- | --- | --- | --- | --- |
+| 2245-AN | The "two secrets" pairing starts on the Eye page. | Read the Fandom `Cauldron Room` creation revision. | **It starts 13 days earlier**: created 2021-03-22T04:24:09Z by Quiddity-wp with the Eye Messages named, summary "details from Mich and Metal and others in discord"; the Eye page's 1,149-char creation (2021-04-04T20:47:37Z) mirrors it and already lists all nine coordinates for seed 1249563923. | F2245-70; S2245-91 |
+| 2245-AO | Wiki talk pages are where claims get challenged. | Probe both hosts' talk pages for the eyes. | **Never used**: Fandom `Talk:Eye Messages` never created; `Talk:Eye` and `Talk:Mysteries and Oddities` never created; wiki.gg `Talk:Eye Messages` one typographic post (2026-07-22); `Talk:Cauldron Room` one (2026-11-28); `Talk:Game Lore` two (2020-07-11, 2021-09-22), neither naming the eyes. | F2245-71; S2245-87, S2245-88 |
+| 2245-AP | The Fandom article is anonymous. | Read its 31-revision list and creation body. | **One author, 2023-05-20**: `FortunesFavored01` (8,197 chars), whose repository starts 2023-04-22; before it a 2021-10-29 anonymous progress-doc link and a 2023-03-03 `Wikiggdirect` insert (fork advertising) reverted 2023-03-09. | F2245-72; S2245-91 |
+| 2245-AQ | The 26/37-operation witnesses have a recorded author. | Read the 2026-11-30 disclaimer wording. | **No author**: "the 26/37 tables were supplied by the community; their authorship and original construction procedure are not established"; and "57/100" is "a score against our older anchor template, not an isomorph count" (2/42 default groups, 4/100 cores). | F2245-73; S2245-92 |
+| 2245-AR | A February 2026 investigation left a conclusion. | Read the plans, the 64-file experiment list and the commit log. | **It stops silently**: three commits (2026-02-04 → 02-09); bins lift Jaccard 0.478 → 0.544/0.567 but "reduce coverage" (86/19); same-day pivot to digits (98/53, 110/51; baseline 114/24); no closing note. | F2245-75; S2245-94 |
+
+Ideas added by the fifth sitting (unrun): date the removal of Macuyiko's root README (20 min);
+sweep the nine backlink pages' talk histories for structural challenges (30 min); extract every
+coverage/accuracy pair from the 64 February experiment files and test the four plans' headline
+numbers against the files they cite (60 min, read-only).

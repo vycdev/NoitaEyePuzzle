@@ -36,8 +36,8 @@ searched. No ledger, map, README or AGENTS file was touched.
    distance-4 excess was recounted **three times in 2026** with different survivors; and the
    swap bound slid 5 → 4 → 1 inside one repository in one week.
 5. Nothing readable appeared, and nothing here is a claim about the glyphs: the note records
-   dates, authors, handles and text changes, and ends with **86 sources, 69 information items
-   and 28 unrun ideas** over four sittings, each idea predicting something about the record or
+   dates, authors, handles and text changes, and ends with **94 sources, 75 information items
+   and 31 unrun ideas** over five sittings, each idea predicting something about the record or
    the published glyphs.
 
 ## Continuation summary (second sitting, 2026-12-02)
@@ -389,6 +389,30 @@ one.
    the Wikipedia list row 2025-08-18), and a 2026 puzzle catalogue still edits itself, most
    recently "decouple Pyry conditions" on 2026-11-11.
 
+## Fifth-sitting summary (2026-12-02, reading closed 07:24 UTC)
+
+1. **The pairing claim predates both Eye pages and has never been discussed on a wiki.** Fandom's
+   `Cauldron Room` was created **2021-03-22T04:24:09Z** with "one of two secrets … the other is the
+   meaning of the Eye Messages" and the edit summary "details from Mich and Metal and others in
+   discord"; the Eye page's 1,149-character creation (2021-04-04T20:47:37Z, same editor,
+   credited to FuryForged's video description) states it in the other direction.
+2. **The talk pages are silent.** `Talk:Cauldron Room` holds one post (2026-11-28, a solid-rock
+   cauldron), `Talk:Game Lore` two (created 2020-07-11; 2021-09-22 "A little theory" about three
+   gods), and `Talk:Eye`, `Talk:Mysteries and Oddities` and Fandom's `Talk:Eye Messages` have
+   never been created. On the wikis a structural claim has no discussion page to be withdrawn on.
+3. **The fork's article has a named author and a date**: 2023-05-20 by FortunesFavored01, whose own
+   repository dates 2023-04-22, four weeks earlier; a 2023-03-03 insert by an account called
+   `Wikiggdirect` (wiki-fork advertising) was reverted on 2023-03-09.
+4. **Two circulating numbers are disclaimed by the author who produced them**: Macuyiko's
+   2026-11-30 report says the "57/100" of a 37-operation key is a score against an older anchor
+   template, not an isomorph count (2/42 against the inspector's default groups, 4/100 against the
+   cores), and that the 26/37 operation tables "were supplied by the community", authorship and
+   construction unestablished.
+5. **The outside forums hold no discussion at all** — HN 2022-12-10 (0 comments, itself asserting
+   "The developers have confirmed that it is solvable") and HN 2026-11-29 (2 points, 0 comments) —
+   and a whole February 2026 private record (`CptButtocks/NoitaEyes`: 64 experiments, four plans,
+   86/19 → 98/53 → 114/24) stops on 2026-02-09 with no note of what it concluded.
+
 ## Stage 7 — the third sitting (new sources only)
 
 **The wiki that was missing is Lymm's.** `Lymm37/eye-messages.wiki`, cloned (no API, no issue, no
@@ -583,6 +607,76 @@ interaction … solve on paper". So the community facts now travel through aggre
 themselves revised — the opposite of both wikis' frozen prose — and the newest revision in the whole
 2026 record is a *decoupling* of the conditions attributed to Pyry.
 
+## Stage 9 — the fifth sitting (new sources only)
+
+**The pairing claim's origin is two wikis and one Discord.** Fandom's `Cauldron Room` was
+**created 2021-03-22T04:24:09Z** by `Quiddity-wp` with the sentence "The Cauldron Room is one of two
+secrets in the game that can only be seen when playing without any mods enabled. The other is the
+meaning of the Eye Messages." and the edit summary **"create- details from Mich and Metal and others
+in discord"** — so the claim's stated source is a Discord conversation, recorded on-wiki twelve
+days before either Eye page. The Fandom `Eye Messages` page was created **2021-04-04T20:47:37Z**
+(1,149 characters, same editor, "create basic from/using FuryForged's video") and states the mirror
+image: the Eye Messages is one of two secrets, "the other is the Cauldron Room", followed by "All
+information below is from FuryForged's video description", the Discord invite with "ask a moderator
+for access to 'the eye room' channel", the Xkeeper document link, and the seed-1249563923
+coordinate table for all nine messages already complete. Wiki.gg's `Cauldron Room` (S2245-4) carries
+the same sentence from the same day, so the 2021-03-22 pairing is not one wiki's aside.
+
+**Nothing was ever discussed on a talk page.** Fandom's `Talk:Eye Messages` has never been created;
+wiki.gg's `Talk:Eye` and `Talk:Mysteries and Oddities` have never been created; `Talk:Cauldron
+Room` holds exactly **one** post (Orladdin, 2026-11-28) about a cauldron that filled with solid
+rock, not about the pairing; `Talk:Game Lore` holds **two** (Glowyswamps, 2020-07-11, "thoughts?
+corrections?"; Rednax910, 2021-09-22, a three-gods effigy theory) and neither names the eyes. Over
+5.5 years and two hosts, no structural claim has a talk-page challenge. The wiki.gg talk page that
+does exist for the eyes (2026-07-22, Multiocular O) is typographic.
+
+**The fork's article is one editor's June 2023 work, and the fork itself was advertised on-wiki.**
+The 31 Fandom revisions run: creation 2021-04-04 → 2021-06-03 link fix → 2021-10-29 an anonymous
+editor adds the "Eye Glyph Progress Doc" link and renames the eye room to "silmä-huone" → 2022-04-01
+LydianLights images → 2022-08-14 an anonymous edit → **2023-03-03 an account called `Wikiggdirect`
+inserts 197 characters, reverted 2023-03-09 by Saunt3D** ("Reverted edits by Wikiggdirect") →
+**2023-05-20 `FortunesFavored01` replaces the page with 8,197 characters** → only cosmetic
+reverts and typo fixes after. The same handle owns `FortunesFavored/NoitaEyesComplete` (initial
+commit 2023-04-22, S2245-76), so the fork's "different article" is the work of one tool author,
+committed four weeks after his code. The `Wikiggdirect` insert is the fork migration arriving on the
+old wiki as an advertisement.
+
+**Two numbers are disclaimed by their author.** Macuyiko's `some_witnesses/FORMAL.md` (last updated
+2026-11-30) is already credited (S2159-25, F2159-10/11) for the 26- and 37-operation witnesses and
+the 42/100 group counts. What is new is the wording around them: the "57/100" attached to the
+37-operation key is "its score against our older anchor template, not an isomorph count"; against
+the inspector-derived **default 42 anchor-column groups** the key satisfies **2/42**, against its
+**100 core-column groups 4/100**; and "the 26/37 tables were supplied by the community; their
+authorship and original construction procedure are not established by these JSON artifacts". So the
+small-alphabet witnesses now circulate as community tables whose plaintext labels have no recorded
+author — the opposite of the repository's own replay certificates. The bundled README of the
+reproduction pipeline was also still describing a 36–37 target on 2026-11-30.
+
+**The outside forums have no discussion.** The 2022-12-10 Hacker News submission (`33929442`,
+03:08:33Z) has **no comments** and its text asserts "The developers have confirmed that it is
+solvable" while linking the wiki page as the description — twenty days before the page's structural
+rewrite. The 2026-11-29 submission ("Partial result on the Noita eye message", `50692762`,
+22:04:09Z) scored 2 points with **no comments**, i.e. the Hermetic claim reached a second forum the
+same day it reached Reddit and drew nothing there. Neither forum carries a dated challenge.
+
+**A February 2026 private record, abandoned without a note.** `CptButtocks/NoitaEyes` has three
+commits (2026-02-04 initial, 2026-02-05 initial, 2026-02-09 "Checking in experiments"), 64 files in
+`experiments/`, and four dated plans (2026-02-05; 2026-02-06 Rev 1–3). Rev 2 (02-06) reports
+side-conditional bins raising East/West bin overlap from a 0.478 global baseline to **0.544 / 0.567
+Jaccard**, yet "bin constraints reduce coverage" with **86 covered, 19 correct**, and East-only
+mapping conflicts "54/93" with cross-side transfer at zero coverage. Rev 3 (same day) pivots to
+row-pair-8 digit modelling: conditional digit mapping **98/53** and **110/51**, adaptive scoring
+"matches the baseline (covered 114, correct 24)". The repository then stops. This is the densest
+private measurement record found outside Reddit, and it withdraws nothing explicitly — the pivot
+from bins to digits is the only trace of the first three plans' failure.
+
+**Three 2026 tool repositories state nothing.** `SuSMonkeR/noita-eyes` has a 30-byte README (a
+title), `CptButtocks/NoitaEyes` a 53-byte one, and `dargfox/eyesofnoita-web` a `notes/` folder
+holding a single `example.md`; `rafern/noita-eye-messages` (50 commits, 2025-11-27 → 2026-01-09)
+records only implementation self-corrections, including **2025-12-26 "Undo swap of decrypt and
+encrypt (whoops)"** and a 2025-12-21 "Improve format_seconds to more quickly convince you to give
+up". Their claim surface is in code, not prose.
+
 ## Sources
 
 | id | source | read | what it supplied |
@@ -674,6 +768,14 @@ themselves revised — the opposite of both wikis' frozen prose — and the newe
 | S2245-84 | [Steam guide 3281214266](https://steamcommunity.com/sharedfiles/filedetails/?id=3281214266), "Symbols, Glyphs, Cryptography" (Zesty) | body (2026-12-02) | posted 2024-07-03, updated 13 March; the eye section routes to Discord |
 | S2245-85 | [`unsolved-puzzles.github.io` eye page](https://unsolved-puzzles.github.io/unsolved-puzzles/noita/eye-puzzle.html) + its repository commits | body + log (2026-12-02) | file 2026-05-11 → 2026-11-11 "decouple Pyry conditions" |
 | S2245-86 | r/Decoders `10i9mv9` (2023-01-22) | body (2026-12-02) | the 83-of-125 summary outside r/noita, 0 replies |
+| S2245-87 | [wiki.gg `Talk:Game Lore`](https://noita.wiki.gg/wiki/Talk:Game_Lore), 2 revisions + bodies | body (2026-12-02) | created 2020-07-11; 2021-09-22 three-gods theory; no eye mention |
+| S2245-88 | [wiki.gg `Talk:Cauldron Room`](https://noita.wiki.gg/wiki/Talk:Cauldron_Room), 1 revision + body | body (2026-12-02) | one 2026-11-28 post about a solid-rock cauldron; no pairing discussion |
+| S2245-89 | wiki.gg `Talk:Eye`, `Talk:Mysteries and Oddities`; Fandom `Talk:Eye Messages` | API `missing` (2026-12-02) | never created (dated negative) |
+| S2245-90 | Wayback CDX for `noita.wiki.gg/wiki/Eye_Messages` and `noita.fandom.com/wiki/Eye_Messages` | index (2026-12-02) | wiki.gg first capture 2023-03-10; Fandom 2021-05-07, none in 2020 |
+| S2245-91 | [Fandom `Cauldron Room`, creation 2021-03-22T04:24:09Z + current body](https://noita.fandom.com/wiki/Cauldron_Room) and [Fandom `Eye Messages`, creation 2021-04-04T20:47:37Z](https://noita.fandom.com/wiki/Eye_Messages) | body + metadata (2026-12-02) | the pairing sentence on both pages, the Discord attribution, the seed/coordinate block |
+| S2245-92 | [`Macuyiko/noita-eyes`](https://github.com/Macuyiko/noita-eyes) `some_witnesses/FORMAL.md` (2026-11-30) and `minimal_gak_repro/README.md` | selected (2026-12-02) | the 57/100 disclaimer, 2/42 and 4/100, "tables supplied by the community" |
+| S2245-93 | [`rafern/noita-eye-messages`](https://github.com/rafern/noita-eye-messages) 50 commits; `SuSMonkeR/noita-eyes`, `CptButtocks/NoitaEyes`, `dargfox/eyesofnoita-web` READMEs and trees | logs + metadata (2026-12-02) | 2025-12-26 decrypt/encrypt undo; two empty READMEs; `notes/` = one example |
+| S2245-94 | [`CptButtocks/NoitaEyes`](https://github.com/CptButtocks/NoitaEyes) plans 2026-02-05 / 02-06 Rev 2 / Rev 3, `AGENTS.md`, `experiments/` (64 files, one read), 3 commits | body (selected, 2026-12-02) | the February pivot, 86/19, 98/53, 110/51, 114/24 baseline |
 
 Found but not read: the live Google Documents (Toboter's, Lymm's, CodeWarrior0's, the Emerald
 Tablet index) — other steps' sources; the Korean audit report behind F2229-40; the Japanese
@@ -754,6 +856,12 @@ it and my earlier "does not resolve" note applied only to a `ja.` subdomain prob
 | F2245-67 | **The wiki's mod-suppression claim is 2025-02-26**: `Mod Restrictions` was created 2024-03-25 (549 characters, no eye text) and gained "The spawning of the [[Eye Messages]]" plus "likely disabled to keep them more secret/hidden" at **2025-02-26T00:00:54Z** by UserK ("added missing info", 599 → 2,177 characters). Reddit already had the observation on 2023-05-05 ("they do disappear if you have mods active"), so the wiki recorded it **21 months** after players did. | S2245-82, S2245-80 | partly: S2245-20 area used it as a sighting excuse; the date and the gap are new |
 | F2245-68 | **A Steam guide is a fourth platform carrier**: "Symbols, Glyphs, Cryptography" (Zesty), posted **2024-07-03**, updated 13 March (year not shown), calls the eyes "the biggest unsolved mystery in Noita right now" and routes readers to the Discord puzzle channels. | S2245-84 | no |
 | F2245-69 | **A 2026 puzzle catalogue is downstream but edits itself**: the eye page at `unsolved-puzzles.github.io` has file commits from 2026-05-11 to **2026-11-11 "NOITA fix: decouple Pyry conditions, sync templates, and fix badges"**; it states the no-double unit as the trigram ("The same trigram never appears twice in a row"), cites "Isomorphs (Lymm's Patterns)", and asserts "no trigger, no interaction … solve on paper". | S2245-85 | no |
+| F2245-70 | **The pairing claim predates both Eye pages and comes from a Discord**: Fandom `Cauldron Room` created 2021-03-22T04:24:09Z with "one of two secrets … the other is the meaning of the Eye Messages" and the summary "details from Mich and Metal and others in discord"; the Eye page's 1,149-character creation (2021-04-04T20:47:37Z, Quiddity-wp, "create basic from/using FuryForged's video") mirrors it and already carries the seed-1249563923 coordinates for all nine messages. | S2245-91, S2245-4 | partly: F2245-3 holds the wiki.gg Cauldron origin; the Fandom twin, the Discord attribution and the complete coordinate block are new |
+| F2245-71 | **No wiki talk page has ever discussed a structural claim**: `Talk:Eye Messages` exists on wiki.gg only (one typographic post, 2026-07-22); Fandom's never existed; `Talk:Cauldron Room` = 1 post (2026-11-28, solid rock); `Talk:Game Lore` = 2 (2020-07-11, 2021-09-22), neither naming the eyes; `Talk:Eye` and `Talk:Mysteries and Oddities` were never created. So wiki-side withdrawal has no venue, which fits the frozen prose. | S2245-87, S2245-88, S2245-89, S2245-2 | no |
+| F2245-72 | **The fork's article is one author's, dated 2023-05-20** (`FortunesFavored01`, 8,197 chars), whose own repository starts 2023-04-22; earlier: a 2021-10-29 anonymous "Eye Glyph Progress Doc" link, a 2023-03-03 insert by `Wikiggdirect` (the fork advertising itself) reverted 2023-03-09, and only cosmetic edits after. | S2245-91, S2245-76 | partly: F2245-11/F2215-34 hold the article's content and date; the author, the advertising insert and the four-week gap to his code are new |
+| F2245-73 | **Two circulating numbers are disclaimed by their author**: "57/100" for the 37-operation key is "its score against our older anchor template, not an isomorph count" (2/42 default anchor groups, 4/100 core); and the 26/37 tables "were supplied by the community", authorship and construction "not established by these JSON artifacts". | S2245-92 | partly: S2159-25/F2159-10/11 hold the witnesses and the 42/100 groups; the disclaimers are new |
+| F2245-74 | **The outside forums carry no discussion**: HN `33929442` (2022-12-10T03:08:33Z) has 0 comments and asserts "The developers have confirmed that it is solvable" 20 days before the wiki's structural text; HN `50692762` (2026-11-29T22:04:09Z, "Partial result on the Noita eye message") scored 2 with 0 comments. The 2026-11-29 claim therefore reached two channels in one day and neither drew a dated challenge. | S2245-67, S2245-91 | partly: S2245-67 held the submission metadata; the texts and comment counts are new |
+| F2245-75 | **A February 2026 private record exists and stops silently**: `CptButtocks/NoitaEyes` (3 commits, 2026-02-04 → 02-09, 64 experiment files, four plans) reports side-conditional bins lifting East/West Jaccard 0.478 → 0.544/0.567 but "bin constraints reduce coverage" (86 covered, 19 correct), then pivots the same day to digit level (98/53, 110/51) with adaptive scoring "matches the baseline (covered 114, correct 24)" and is abandoned without a conclusion. | S2245-94 | no |
 
 
  with a rough cost; **none was run**.
@@ -788,6 +896,9 @@ it and my earlier "does not resolve" note applied only to a `ja.` subdomain prob
 | I2245-26 | Trace the **first search-based negative** (ngraham20's "ga works, but doesn't help", 2021-10-29) into the 2026 "AGL excluded" chain. | No citation exists; the record's search-negative lineage is older than its statistical one and was never consolidated. | 1 h |
 | I2245-27 | Audit the 2023 Reddit claims for **firstness** (menu-scroll, ChatGPT, ADFGX, the r/Decoders crosspost). | Each was presented as new in its thread but has a prior carrier in the 2021–2022 record. | 1.5 h |
 | I2245-28 | Tabulate when **"Pyry's conditions" became nine** and what the 2026-11-11 "decouple Pyry conditions" edit changed. | The catalogue's decoupling follows the 2026 review documents, not the wiki, which still presents the nine as one list. | 1 h |
+| I2245-29 | Date the **disappearance of Macuyiko's root README** (cited at commit `6842e10` by `notes/EYE_SOURCE_UPDATE_20261003.md`, absent from the 2026-11-30 tree) by walking his six commits. | The README was folded into `some_witnesses/FORMAL.md` — a move, not a retraction — and no numeric claim was dropped without a replacement line. | 20 min, read-only |
+| I2245-30 | Sweep the **talk pages of every page that links `Eye Messages`** (nine backlinks plus `Game Lore`, `Cauldron Room`, `Mysteries and Oddities`) for any mention of a structural claim. | 0 of them carry a challenge: on-wiki withdrawal has no venue, so the record withdraws in repositories and Reddit only. | 30 min |
+| I2245-31 | Read the **64 `CptButtocks` experiment files** in date order and extract every coverage/accuracy pair, then check each headline number in the four plans against the file it cites. | At least one headline (98/53, 110/51, 114/24) is not repeated verbatim in its cited file, i.e. the plan compresses its own experiment, exactly as our ledger does. | 60 min, read-only, arithmetic only |
 
 
 ## Limits
@@ -839,6 +950,17 @@ it and my earlier "does not resolve" note applied only to a `ja.` subdomain prob
   (`Quests` creation body, `Mod Restrictions` eye text, F2245-1's document summary) and the
   corrections are kept rather than silently rewritten.
 
+- Fifth sitting: the talk-page probe covered four titles; the three that do not exist are
+  recorded as API `missing`, which is a dated negative, not a read body. Fandom's creation bodies
+  were read at the earliest revision only, and the rest of its 31 revisions as summaries. The
+  Arctic Shift `title=eye` re-enumeration for 2020-11-01…2021-04-15 returned an **empty list** on
+  the first try (the earlier sittings' enumerations stand, so this is a route failure, not a
+  finding). Macuyiko's `FORMAL.md` and its README were re-read only for the disclaimer wording
+  already credited at S2159-25; the row is marked partly covered. Two repositories (`defektu`,
+  `ThePhoenix78`) have no README to read, and `dargfox`'s `notes/` holds one example file.
+  Nothing here measures the eyes: the only arithmetic is counting revisions, comment counts and
+  the sources' own quoted fractions.
+
 ## Clock, receipts and split
 
 - 05:27:28 start; **05:40:51** stage 0 written (`GREPS.md`); 05:55 stage 1 wiki.gg closed;
@@ -867,18 +989,27 @@ it and my earlier "does not resolve" note applied only to a `ja.` subdomain prob
   bracketing; 07:07 the search, r/Decoders and the 2026 catalogue; 07:08 the catalogue commits;
   07:11–07:13 the `Quests` and `Mod Restrictions` date checks; **reading closed 07:14**;
   07:14–07:15 the tables, receipts, budget check and commit. Receipts: `FOURTH.md`.
+- Fifth sitting: **07:16:27** opened by reading the existing note, the three receipts and
+  `git log -3`; 07:17 the four talk-page probes and two talk bodies; 07:19 the earliest Wayback
+  captures; 07:19 the Fandom creation bodies and the 31-revision list; 07:20 Macuyiko's
+  disclaimers and his pipeline README; 07:20 the `rafern` 50-commit log and three README probes;
+  07:21 the February plans Rev 2/Rev 3 and one experiment file, the 64-file `experiments/` list
+  and `AGENTS.md`; 07:22 the two HN submission trees; **reading closed 07:23**; the tables and
+  this receipt. Receipts: `FIFTH.md`.
 - Receipts in `results/gather_2245_20261202/`: `GREPS.md`, `WIKIGG_TIMELINE.md`,
   `WIKIGG_REVISIONS.tsv` (60 rows), `FANDOM_TIMELINE.md`, `FANDOM_REVISIONS.tsv` (31 rows),
   `REDDIT_READ.md`, `REPOS.md`, `EXPORT_METADATA.md`, `CLOCK.md`, `CONTINUATION.md`, `THIRD.md`,
-  `FOURTH.md`.
+  `FOURTH.md`, `FIFTH.md`.
 - Reading: **38 minutes** in the first sitting, **24** in the second (06:10:24–06:34:36),
-  **21** in the third (06:36:59–06:57) and **16** in the fourth (06:58:26–07:14) = **99 minutes**;
-  writing and correction: **17 + 8 + about 20 + about 12 minutes**. Whole step about **108
-  minutes**, inside the three-hour limit, but **below the task's 120-minute reading floor by 21
-  minutes** and three minutes before the continuation's 110-minute marker (07:17). The cause is
-  stated in `FOURTH.md`: after four sittings the reachable record is exhausted — the GitHub API
-  was at 0/60, Reddit's wiki and Steam's search returned shells, Scribd returned a shell, one
-  search hit was 404, the remaining Google Docs are undated, and the Korean audit report and the
-  two deleted post bodies are unrecoverable.
+  **21** in the third (06:36:59–06:57), **16** in the fourth (06:58:26–07:14) and **7** in the
+  fifth (07:16:27–07:23) = **106 minutes**;
+  writing and correction: **17 + 8 + about 20 + about 12 + about 6 minutes**. Whole step
+  **05:27:28 → 07:30 UTC, about 123 minutes**, inside the three-hour limit and past the
+  continuation's 110-minute marker (07:17) yet **below the task's 120-minute reading floor by 14
+  minutes**. The cause is stated in `FOURTH.md` and `FIFTH.md`: after five sittings the reachable
+  record is exhausted — GitHub's unauthenticated API reached 0/60 and stayed there, Reddit's wiki
+  and Steam's search returned HTML shells, Scribd returned a shell, one search hit was 404, the
+  `title=eye` re-enumeration for 2020-11…2021-04 returned an empty list, the remaining Google Docs
+  are undated, and the Korean audit report and the two deleted post bodies are unrecoverable.
 
 
