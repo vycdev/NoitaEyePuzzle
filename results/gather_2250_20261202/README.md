@@ -10,6 +10,7 @@ evidence for every quote in `notes/gather/GATHER_2250.md`, and 22 MB is far belo
 | --- | --- | --- | --- |
 | `fss.pdf` | Suomi–Toivanen–Ylitalo, *Finnish Sound Structure* (2008), Oulu repository bitstream via Wayback `20260116064219` | 1,774,078 | `bf244463e8a27b1884027916c06cb9ecdf29b477c8a5e67fa7abd2286a9961b4` |
 | `wordlen.pdf` | Kalimeri et al., arXiv 1401.6224v1 | 642,968 | `e9d1ccdb25f7f72944c62f79979e2975b332076565da29699b4ca7b0408c2aff` |
+| `r19_1007.pdf` | Ansari et al., ACL R19-1007 (morphological segmentation; Finnish/Czech data) | 373,298 | `e0e3d8f900228377de4550553670c732f6adb3683280ae54af45a1b16ffb0548` |
 | `ud_morph.pdf` | Hämäläinen et al., ACL W17-0418 | 204,259 | `7b9a6a8a244e0648fea296ad070ee6acf57823a4ccddf8147cdcccedcdc7a577` |
 | `seg2010.pdf` | Creutz & Lagus, ACL W10-2210 | 256,382 | `85c7b92fc89ba64b82a0522447e70b43e426543d8376d75a63e0a1baaf71a67a` |
 | `ent1606.pdf` | Bentz & Alikaniotis, arXiv 1606.06996 | 483,782 | `8b0f0c0cc0d5aef161b346e081c87a78f35594af853d7d48da5363dfd56495cc` |
