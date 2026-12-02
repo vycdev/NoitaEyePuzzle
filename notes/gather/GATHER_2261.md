@@ -93,14 +93,14 @@ Samples were taken with `date -u`; the wall clock advances slowly here because e
 | 17:57–18:02 | writing: Stage 7 section, 6 sources, 26 items, 6 ideas, receipts |
 | 18:02:21 | fourth session opens (the 110-minute reading mark had already passed at session start); re-reads this note, `git log -3`, the receipts and `~/eyeloop/RESEARCH_STATE.md` |
 | 18:03–18:23 | fourth sitting: 32 new bodies fetched and read (Adlam, Balaibalan, Tărtăria, Dispilio, Zaum, Lettrism, hypergraphy, "The Dancing Men", "The Gold-Bug", Kryptos, Dorabella, Beale, Blissymbols, Isotype, concrete poetry, lipogram, Ojibwe, Aztec, Maya, Isthmian, Ol Chiki, Osmana, Warang Citi, Sorang Sompeng, Bassa Vah, Vithkuqi, Mixtec, Kensington Runestone, Kaddare, Borama, Xu Bing 2021) |
-| 18:23–18:55 | writing: Stage 8 section, criteria C26–C41, 32 source rows, 66 items, 11 ideas, receipts |
-| 18:55→commit | checks, budget, commit and push |
+| 18:23–18:31 | writing: Stage 8 section, criteria C26–C41, 32 source rows, 66 items, 11 ideas, receipts |
+| 18:31→commit | checks, budget, commit and push |
 
-**Reading ≈ 103 minutes** by the clock (16:12→17:00, 17:14→17:25, 17:28→17:41, 17:44→17:45, 17:47→17:48, 17:51→17:59,
+**Reading ≈ 102 minutes** by the clock (16:12→17:00, 17:14→17:25, 17:28→17:41, 17:44→17:45, 17:47→17:48, 17:51→17:59,
 18:03→18:23),
-of which the great majority was page reading and the rest fetching and screening; **writing ≈ 66 minutes** in total
-(17:00→17:09, 17:25→17:26, 17:45→17:50, 17:57→18:02, 18:23→18:55), interleaved with quote verification. The task's
-120-minute reading floor is **still not met, by about 17 minutes**, and the fourth sitting deliberately ran about 21
+of which the great majority was page reading and the rest fetching and screening; **writing ≈ 36 minutes** in total
+(17:00→17:14, 17:25→17:28, 17:41→17:45, 17:48→17:51, 17:59→18:02, 18:23→18:31), interleaved with quote verification. The
+120-minute reading floor is **still not met, by about 18 minutes**, and the fourth sitting deliberately ran about 21
 minutes past the continuation's 18:02 stop mark in order to narrow that gap rather than widen it; it read no source on
 any later list. The shortfall has one recorded cause, not a scope limit: each sitting exhausted the reachable bodies
 before the clock (the first read 53 in about an hour; the continuation fifteen in fifteen minutes; the third five in six
