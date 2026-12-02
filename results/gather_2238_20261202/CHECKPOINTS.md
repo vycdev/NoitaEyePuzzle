@@ -86,3 +86,37 @@ added to reach the floor.
 Reading span: the sampled clocks give about **54 minutes** from 00:54 to the close (25 + 8 + 21), of which
 roughly 38–42 are reading and checking. The continuation's 110-minute mark was not reached; the dedicated
 record is exhausted, not skimmed. No padding was added and no test was run.
+
+## Fourth sitting (continuation 3)
+
+| Clock | Stage | What had just happened |
+| --- | --- | --- |
+| 01:50:28 | — | `date -u`; `git status --porcelain` empty; `git log -3` at `8ec79f376`; note, receipts, checkpoints and `RESEARCH_STATE.md` read; nothing already listed re-read |
+| 01:52 | 3 | GodotFest 25 talk located via pretalx/media.ccc.de and YouTube (`cfipwefB0Ac`); 849 lines swept; only dithering "hide" uses; talk never names Noita |
+| 01:54 | 3/5 | Draknek & Friends 2026 talk (`ygMbEIDIIHk`, 1,405 lines) and Teikari 2011 DIY talk (222 lines) swept; zero secrecy words in both |
+| 01:56 | 1/5 | The full seven-minute eye Q&A excerpt (`ItzQh6K3hP8`, all 191 lines) read: the Cauldron refusal, the "I do dare say" confirmation, the NetHack/Spelunky provenance |
+| 01:58 | 3 | Purho EGaDS fireside chat (`hXU4WeSA8_E`, 1,475 lines) swept; 41:00–45:50 read: "intentionally left it very cryptic", perks "give you glimpses" |
+| 02:00 | 4 | Roguelike Celebration 2021 schedule page fetched; one slot at 13:00 PDT / 22:00 CEST, no separate Q&A entry |
+| 02:01 | 3 | Cartier 2019 panel (`XftgokH4Ric`, English auto, 680 lines) swept; one construction-transparency line, no secrecy statement |
+| 02:03 | 3 | Harjola Utaplay 2013 Finnish panel (`9BLMd-6PuTI`, 1,365 fi + 1,336 en lines) swept; zero secrecy words |
+| 02:04 | 3 | Games Now! channel enumerated: found Tiihonen's 2016 "Full Spectrum Indie" (1,478 lines), swept; only "no big secrets" at 77:13 |
+| 02:05 | 3 | GameSpot Indie Mix 2019 (`vkfbQBU6Vmw`, 644 lines) swept: "very well hidden in places", "end game hidden stuff" |
+| 02:06 | 3 | GameSpot Indie Mix 2018 full stream (`wMhditoLOhc`) fetched; Purho's 17-minute Noita segment isolated (416 lines), zero secrecy words |
+| 02:07 | 3 | Nolla's 2019-09-08 narrated demo (180 lines) and both Premsela 2011 Purho parts (578 lines) swept; zero secrecy words |
+| 02:09 | 5 | Summit VOD `rmp18TsY9pA` subtitle fetch failed three times (HTTP 429) and on a client switch; recorded as blocked, not absent; AliasGaming interview identified as a modder |
+| 02:10 | 6 | consistency pass: source IDs S2238-1…45, information F2238-1…36, ideas I2238-1…14; F2238-3 corrected after F2238-36 moved the earliest withholding to 2019-03-19 |
+| 02:15 | 6 | note, receipts, checkpoints, ledger and shortlist finished; checks, commit and push |
+
+Corrections kept on purpose (this sitting):
+
+1. F2238-33 was first written as a **dating correction** ("a repeated Q&A session, so the date moves to the
+   weekend"). The official schedule lists a single slot, so the row now says the excerpt is the **live Q&A after
+   the talk**, where he re-answered questions once, and the date stands as 2021-10-16.
+2. A first draft called the GameSpot 2019 stream the "earliest spoken withholding"; it is earlier than the
+   September stream but it is a **demo interview**, not a talk, and the note says so in both F2238-36 and the
+   answer.
+3. The Cartier panel's French original track could not be fetched (`fr-orig` absent, `fr` 429 twice); only the
+   English automatic track was read, and F2238-35 marks its quotations approximate.
+
+Reading span of this sitting: 01:50:28 → close, about 25 minutes of wall clock at the sampled times, of which
+roughly 18 is reading. Whole step: about 80 minutes of wall clock from 00:54:22, and about 60 of reading.

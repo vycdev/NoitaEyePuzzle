@@ -4,9 +4,10 @@ Twenty-four untested ideas from the gathering notes, ranked by a judgment of pla
 
 ## Addendum after step 2238 (December 2, 2026)
 
-**New in this refresh — step 2238 (lane 1, the makers' spoken record).** Ten proposals from
+**New in this refresh — step 2238 (lane 1, the makers' spoken record).** Thirteen proposals from
 [GATHER_2238](gather/GATHER_2238.md#ideas) after the continuation added Purho's GDC 2019 Noita talk, Teikari's
-2022 and 2023 Baba Is You talks and his free GDC 2020 deck; none is a glyph check, and the strongest is a
+2022 and 2023 Baba Is You talks and his free GDC 2020 deck, and the fourth sitting the full seven-minute eye
+Q&A and Purho's 2020 fireside chat; none is a glyph check, and the strongest is a
 *structural* question the reading made possible rather than another page to open:
 
 - [I2238-8](gather/GATHER_2238.md#ideas) **Look for the access route, not the key.** In 2022 Teikari said he
@@ -49,6 +50,23 @@ Twenty-four untested ideas from the gathering notes, ranked by a judgment of pla
   "notice additional festive spirit" over the coming days, so these makers do ship hidden things inside live
   builds; if the eyes follow that habit their first build is mid-patch, not a version bump. About 3 hours and
   it needs dated builds.
+
+**Fourth-sitting addendum (same step, 2026-12-02).** Reading the whole seven-minute eye Q&A, Purho's October 2020
+fireside chat and GameSpot's March 2019 demo produced three further proposals; all are unrun, and only the
+first two make a claim about the panels themselves:
+
+- [I2238-12](gather/GATHER_2238.md#ideas) **Is the text terminal?** If the eyes are one of the "obscure secret
+  stuff" the makers modelled on NetHack and Spelunky, they behave like a mechanical secret and nothing in the
+  shipped game consumes what they say. A text-only search for any consumer (an unlock, an ending flag, a spawn)
+  is about 2 hours; a consumer would mean the text is a passphrase. Glyph prediction: a fixed authored string
+  needs no language structure, so a flat distribution is unremarkable.
+- [I2238-13](gather/GATHER_2238.md#ideas) **Did they enter with the glimpse systems?** Purho's "perks give you
+  glimpses into other things that you can do" plus "we've intentionally left it very cryptic overall" describes
+  a teaching mechanism that exists from 2019-09; a build bisect keyed to perk and Holy Mountain changes should
+  bracket the panels' arrival. About 3 hours, needs dated builds.
+- [I2238-14](gather/GATHER_2238.md#ideas) **World-hiding or bespoke room?** The open world was kept partly to
+  "allow us a lot of space to hide things", so the panels should sit in generated biome cells like the other
+  secret objects rather than in a hand-placed room type. About 2 hours of index work.
 
 No item in this refresh displaces the ranked twenty, and none is a glyph check under 90 minutes.
 

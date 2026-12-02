@@ -139,3 +139,49 @@ padding was added and no test was run.
 
 Generated scratch (`results/gather_2238_20261202/generated/`, about 4.4 MB of caption JSON plus text
 conversions) was deleted after the quotations and hashes above were copied out.
+
+## Continuation 3 (fourth sitting, 01:50:28 → close UTC)
+
+Started by reading this note, `RECEIPTS.md`, `CHECKPOINTS.md`, `git log -3` and `~/eyeloop/RESEARCH_STATE.md`;
+nothing already listed was re-read. Twelve new bodies plus one programme page were read. Everything is a public
+caption track or a public HTML page; no login, no paywall, no ASR, no audio.
+
+| Source | URL | HTTP | bytes / lines | sha256 (first 16) |
+| --- | --- | --- | --- | --- |
+| S2238-31 | https://www.youtube.com/watch?v=cfipwefB0Ac (GodotFest 25, Tiihonen) | 200 | 593,994 B, 849 lines | `af20da76d13ea416` |
+| S2238-32 | https://www.youtube.com/watch?v=ygMbEIDIIHk (Draknek, 2026) | 200 | 1,048,576 B, 1,405 lines | `5f40bf5c3fa63f2f` |
+| S2238-33 | https://www.youtube.com/watch?v=9edx6Eqe04Q (DIY 2011) | 200 | 148,500 B, 222 lines | `29363ec7dac85541` |
+| S2238-34 | https://www.youtube.com/watch?v=XftgokH4Ric (Cartier panel, English auto) | 200 | 528,527 B, 680 lines | `ee346ed316f3b1de` |
+| S2238-35 | https://www.youtube.com/watch?v=9BLMd-6PuTI (Utaplay 2013, fi + en) | 200 | 884,084 B fi / 967,760 B en | `1bcdee98e11da431` / `30b911049d1e053e` |
+| S2238-36 | https://www.youtube.com/watch?v=ItzQh6K3hP8 (2021 Q&A excerpt, whole) | 200 | 121,018 B, 191 lines | `a16edb956ba90129` |
+| S2238-37 | https://www.youtube.com/watch?v=hXU4WeSA8_E (EGaDS, Purho 2020) | 200 | 1,100,614 B, 1,475 lines | `6072f722f25c2949` |
+| S2238-39 | https://www.roguelike.club/event2021.html | 200 | 24,813 B page | (page only) |
+| S2238-40 | https://www.youtube.com/watch?v=iiezEowoO7k (Tiihonen, Aalto 2016) | 200 | 1,139,613 B, 1,478 lines | `f72df0447aa1d441` |
+| S2238-41 | https://www.youtube.com/watch?v=vkfbQBU6Vmw (GameSpot Indie Mix, GDC 2019) | 200 | 364,518 B, 644 lines | `ffefcdf1ad3002c4` |
+| S2238-42 | https://www.youtube.com/watch?v=wMhditoLOhc (GameSpot Indie Mix 2018, full stream) | 200 | 2,097,501 B, 2,804 lines; Noita segment 416 | `16cde8b029a1236b` |
+| S2238-43 | https://www.youtube.com/watch?v=0We8a8AFPp8 (Nolla narrated demo, 2019-09-08) | 200 | 141,731 B, 180 lines | `9ac361c3615bbbbf` |
+| S2238-45 | https://www.youtube.com/watch?v=2j-9yNVQPPM (Premsela/Morf Academy, Purho 2011) | 200 | 200,691 B, 288 lines | `f0eaa33599b279a8` |
+
+Caption fetch: `yt-dlp --skip-download --write-auto-subs --sub-langs en --sub-format json3` from the venv,
+formatted with `scripts/gather2238_caps.py`, word counts by `grep -ic`. No cookies, no account.
+
+### Dated negatives and blocked routes (this sitting)
+
+- **Pelitalon Gamedev-klubi: Petri Purho** (2012, 2,662 s): `yt-dlp` reports **no automatic captions and no
+  subtitles**, so there is no text to read without ASR, which is out of scope.
+- **"Noita Dev Interview"** (Let's Suffer Together, 4,826 s, a Noita Summit Discord stream): subtitle fetch
+  returned **HTTP 429** on three attempts and a client switch; not read. It is a community streamer's VOD, and
+  the same summit's maker Q&A is already held as S2238-10.
+- **AliasGaming 2023 "Noita pvp" interview**: the guest is Evaisa, a mod author, not a maker; excluded.
+- **Premsela / Morf Academy, Purho, 2011** (288 lines): one "puzzle" hit ("this is a puzzle game"), zero
+  secrecy words. A dated negative folded into F2238-35.
+- **FantasticArcade channel**: enumerated; only the 2018 body exists, so no 2019 session recording (S2238-44).
+- **Cartier French original track**: `fr-orig` absent and `fr` returned 429 twice; the English auto-translation
+  was read and is marked approximate.
+- **Not approached**, as before: GDC Vault purchases, EDGE April 2018, audio-only podcasts, ASR.
+
+### Scope
+
+No test, measurement, fit, glyph count or family narrowing. No Eye input file was opened or hashed. Nothing was
+posted, logged in to, purchased or transcribed. Large caption JSON and derived text under this result's ignored
+`generated/` were deleted at close-out; the hashes above and the quotations in the note are the receipts.

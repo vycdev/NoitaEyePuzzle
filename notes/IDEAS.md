@@ -26,6 +26,18 @@ entry and a community-authored procedure — a place, object or condition — ra
 what the makers' own design statements now predict.
 Detail, quotations and the reading clock: [GATHER_2238](gather/GATHER_2238.md).
 
+A fourth sitting then read the whole seven minutes around the one eye statement everyone quotes. In the October
+2021 Roguelike Celebration Q&A, Arvi Teikari says the team told him not to say more about the Cauldron and then,
+unprompted, that he "dares" confirm the eye decorations "do contain a message"; the same minutes name NetHack
+and Spelunky as the model ("we knew that we wanted to do some obscure secret stuff") and tie the hidden content
+to the open world kept partly "to allow us a lot of space to hide things". Purho gives the launch-month version
+of the same policy in an October 2020 fireside chat ("we've intentionally left it very cryptic overall but we
+try to lead players", with perks that "give you glimpses"), and GameSpot's March 2019 GDC-week demo has him
+declining twice to describe "very well hidden" changes and "end game hidden stuff", six months before the
+previous earliest instance. Three dated negatives close the rest: the third co-founder's only captioned talks
+never mention the game's hidden content, and neither Harjola's 2013 Finnish panel nor Teikari's 2026 variants
+talk uses any secrecy vocabulary. No talk still names the eyes, a glyph alphabet, a cipher or a date.
+
 | ID | Hypothesis | Prediction for the published structure | Rough cost | Status |
 | --- | --- | --- | --- | --- |
 | I2238-1 | If the eyes follow Teikari's own hide-and-hint pattern for unannounced features, a public but unindexed artefact names how to read or enable them. | A search of the makers' public surfaces (store page text, patch notes, in-game strings) for an instruction-shaped sentence about the panels should return at most a handful of candidates, and a true one should describe a procedure rather than a key. No such string anywhere means the pattern does not apply and the eyes are a different kind of secret. | 2 h, text only; shipped strings need the owner's data approval | unrun |
@@ -39,6 +51,9 @@ Detail, quotations and the reading clock: [GATHER_2238](gather/GATHER_2238.md).
 | I2238-9 | Purho's "players attribute more to the emergent system than actually might even be in there" predicts that coherent community readings are partly projected onto a generated artefact. | If the panels are an easter-egg object rather than a message, their symbol statistics should look procedural (repeated motifs, generator-shaped frequencies) when compared with the game's other decorative glyph sets; a designed near-flat histogram would argue the opposite. | 3 h; needs one other glyph set from shipped data | unrun |
 | I2238-10 | The absence of any secret in Purho's GDC 2019 Noita talk, four months after the eyes were in the build, means the panels were never part of the told design story. | If so, the panels appear in build chronology with no accompanying note, feature line or talk mention, inside a patch whose public copy is about something else; any maker sentence dating them to a named feature refutes it. | 2 h; index work over notes already read | unrun |
 | I2238-11 | The hidden Baba editor's route was found by modders and documented on Steam, so the relevant instruction for the eyes may be community-authored. | A guide, wiki page or forum post that predates the cipher work and describes a procedure at the site (where to stand, what to carry, what to do) would fit; every instruction-shaped text being post-hoc cipher theorising means the pattern does not apply. | 1 h; index only | unrun |
+| I2238-12 | If the eyes are one of the "obscure secret stuff" modelled on NetHack and Spelunky (F2238-31), their nearest analogues are mechanical secrets — a hidden level or an item condition — not a text read in place. | Then the panels are terminal content: no shipped code or data should consume what they say. A consumer (an unlock, an ending flag, a spawn) would mean the text is a passphrase. Glyph prediction: a fixed authored string needs no letter-frequency or language structure. | 2 h, text only; shipped data needs the owner's approval | unrun |
+| I2238-13 | If the panels are a "glimpse" in Purho's sense (F2238-32), they entered with the systems that teach by glimpse — perks and Holy Mountain progression — not with a lore patch. | A build bisect keyed to perk-table and Holy Mountain changes should bracket their first appearance; appearing instead in a lore/biome/endings build refutes the glimpse mechanism. Timing: no later than Early Access, since the glimpse loop is in the 2019-09 build. | 3 h; needs dated builds or asset manifests | unrun |
+| I2238-14 | F2238-31's rationale — the open world exists partly to "allow us a lot of space to hide things" — ties hidden content to the world, not to the panels' alphabet. | The panel set should sit in world cells the generator already produces (ordinary biome kinds, reachable without a special key), so a placement audit should match the other secret objects' cell kinds and the first appearance should fall in the biome/open-world build window; a bespoke hand-placed room type would refute it. | 2 h, index work over placement records already read | unrun |
 
 <!-- End folded step2238 -->
 
