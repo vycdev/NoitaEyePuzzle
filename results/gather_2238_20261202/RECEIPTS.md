@@ -200,3 +200,25 @@ negative folded into F2238-35. Neither was re-read from an earlier note.
 Three short PAX East interviews with Harjola (S2238-48, 2012-09-10, 2013-03-28, 2013-04-13; 160 + 105 + 110
 lines) were swept at 02:26: one withholding about The Swapper's story, no secrecy vocabulary otherwise. Scratch
 under `generated/g2238c/` was deleted after the quotes were copied out.
+
+## Fifth sitting (continuation 3), 02:23:40–02:47 UTC 2026-12-02
+
+Fetched text bodies (hashes prefix, bytes, path at read time; scratch deleted after this record):
+
+| sha256[0:24] | bytes | what |
+| --- | --- | --- |
+| 255f7197bcdccc2756ff22c5 | 118916 | Jubert, "The Swapper Postmortem – What Went Right", 2013-07-19 (body 20,487 chars) |
+| 84d05e9674733f921fdc3d10 | 100614 | same blog, 2013-08 archive page |
+| f8f3acd1e696018061486f22 | 124712 | same blog, 2013-09 archive page |
+| 807fece3ce56b46672fee496 | 87578 | same blog, 2013-10 archive page |
+| 4e21af632d4242a1b735cc60 | 94348 | same blog, 2013-11 archive page |
+| a24a3ecc11fe08667eeba6f2 | 63889 | Aalto Games Now! past-lectures index (2013–2021) |
+| 3126b6166afe2d36a29f065c | 5781 | IndieDB Dev Diary Part 1 (Cloudflare shell; text read from the page's own news URL body earlier via search index) |
+| 9728e1f3646fb78e3b0b34bc | 5720 | Destructoid page (shell only, 60 chars of text; quote read as a search-index extract) |
+
+Route failures kept as dated negatives: Internet Archive CDX returned "Internet Archive: Temporarily Offline"
+at 02:29 UTC; `@GamesNowAalto` channel listing returned HTTP 404 on `yt-dlp` at 02:24 UTC.
+
+Methods: one `curl` per body, regex strip of markup, then a secrecy-word sweep and a contextual read of every
+hit. No audio, no ASR, no login, no paywall, no Eye input, no measurement, no count of glyphs. Scratch directory
+`generated/g2238b/` was removed after the hashes above were recorded.

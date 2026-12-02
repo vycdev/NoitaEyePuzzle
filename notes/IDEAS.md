@@ -37,6 +37,18 @@ declining twice to describe "very well hidden" changes and "end game hidden stuf
 previous earliest instance. Three dated negatives close the rest: the third co-founder's only captioned talks
 never mention the game's hidden content, and neither Harjola's 2013 Finnish panel nor Teikari's 2026 variants
 talk uses any secrecy vocabulary. No talk still names the eyes, a glyph alphabet, a cipher or a date.
+A fifth and final sitting went back to before Noita existed, because the Harjola line had ended in negatives for
+want of a captioned design talk, and the studio's written record supplies what the talks did not. In 2013 the
+writer of The Swapper published a development diary on Facepalm Games' own page whose brief was to describe the
+work "without actually giving any of it away (and it's very much that sort of game, you know)", and when he later
+posted a postmortem, he added an edit saying Olli Harjola had asked him to hold back the promised sequel because
+discussion "so soon after release will influence players' experiences of it" — a request to delay *explanation*,
+not content, and the sequel never appeared in the following months. A March 2013 press answer shows the same
+move in Harjola's own words: he "wouldn't say exactly but he did tell me there is a narrative that will slowly
+explain things". That is exactly the shape of the 2021 eye answer, seven years earlier, so confirm-and-decline is
+company style rather than a response to this puzzle, and a refusal in the Noita record carries less information
+than it would otherwise. The Aalto lecture index was also read: in eight seasons it lists exactly two
+Nolla-maker lectures, 2014-15 and 2019-12-09, and the 2023-25 programmes add none.
 
 | ID | Hypothesis | Prediction for the published structure | Rough cost | Status |
 | --- | --- | --- | --- | --- |
@@ -54,6 +66,8 @@ talk uses any secrecy vocabulary. No talk still names the eyes, a glyph alphabet
 | I2238-12 | If the eyes are one of the "obscure secret stuff" modelled on NetHack and Spelunky (F2238-31), their nearest analogues are mechanical secrets — a hidden level or an item condition — not a text read in place. | Then the panels are terminal content: no shipped code or data should consume what they say. A consumer (an unlock, an ending flag, a spawn) would mean the text is a passphrase. Glyph prediction: a fixed authored string needs no letter-frequency or language structure. | 2 h, text only; shipped data needs the owner's approval | unrun |
 | I2238-13 | If the panels are a "glimpse" in Purho's sense (F2238-32), they entered with the systems that teach by glimpse — perks and Holy Mountain progression — not with a lore patch. | A build bisect keyed to perk-table and Holy Mountain changes should bracket their first appearance; appearing instead in a lore/biome/endings build refutes the glimpse mechanism. Timing: no later than Early Access, since the glimpse loop is in the 2019-09 build. | 3 h; needs dated builds or asset manifests | unrun |
 | I2238-14 | F2238-31's rationale — the open world exists partly to "allow us a lot of space to hide things" — ties hidden content to the world, not to the panels' alphabet. | The panel set should sit in world cells the generator already produces (ordinary biome kinds, reachable without a special key), so a placement audit should match the other secret objects' cell kinds and the first appearance should fall in the biome/open-world build window; a bespoke hand-placed room type would refute it. | 2 h, index work over placement records already read | unrun |
+| I2238-15 | These makers withhold *explanation* as well as content: Harjola delayed a postmortem so it would not colour first experiences (F2238-39) and confirmed a story existed without saying what it was (F2238-40). | If that policy governs the eyes, a maker explanation would appear only after the makers judged discovery complete, not when asked. Test: for each Noita mechanic the makers have explained publicly, measure the lag from its discovery to its explanation; if every explanation is post-discovery, the same timing should be expected for any future eye explanation, and no maker sentence about the panels should exist before a public solve. A dated maker statement explaining them before any community reading would refute it. | 1.5 h, index work only | unrun |
+| I2238-16 | The studio treats non-disclosure as a genre property ("it's very much that sort of game", F2238-38), so if the panels carry authored meaning the meaning would be documented nowhere outside the build. | Predicts the absence of any maker-side design document, patch note or interview naming the panels' content, and that every route to the meaning is inside the game. A surviving maker note, art-file caption or interview describing the panels' content would refute it. Glyph prediction: the alphabet must be self-contained in the build, with no external key table. | 1 h, index work; any shipped-file check needs owner approval | unrun |
 
 <!-- End folded step2238 -->
 

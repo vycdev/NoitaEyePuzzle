@@ -130,3 +130,29 @@ Late additions, same sitting:
 | 02:20 | 3 | Games Now! Online Jam #6 kick-off (`f5BdFV4_KgA`, 2,321 lines) swept; single "secret" is about jam visibility; negative |
 | 02:21 | 3 | UDIT masterclass (`Mc0D0COYWrg`, 2021-05-21, 2,253 lines) located and swept; 73:00–74:30 read: Purho credited with "ideas about secrets and lore" |
 | 02:26 | 6 | note, receipts, quotes, checkpoints, ledger and shortlist updated again; re-ran the map build, the map test and the artifact budget; amended commit and pushed |
+
+## Fifth sitting (continuation 3)
+
+| Clock | Stage | What had just happened |
+| --- | --- | --- |
+| 02:23:40 | — | `date -u`; `git log -3` (head `e5f8aaca6`); note, receipts and `RESEARCH_STATE.md` read; nothing re-read |
+| 02:24 | 5 | Aalto Games Now! and Roguelike Celebration channel handles probed; `@GamesNowAalto` 404 on this fetch |
+| 02:24 | 3 | Jubert's Swapper postmortem fetched (118,916 B) and its body extracted (20,487 chars); secrecy sweep; the EDIT read in full |
+| 02:25 | 3 | the blog's August–November 2013 archives fetched (four pages) to test whether the promised sequel exists — none |
+| 02:26 | 3→4 | Facepalm's Swapper news index fetched (empty render); Dev Diary Part 1 read from the IndieDB page; Destructoid's 2013-03-28 quote of Harjola read |
+| 02:25 | 5 | Aalto past-lectures index fetched (63,889 B); exactly two Nolla entries 2013–2021 |
+| 02:33–02:47 | 6 | note, receipts, IDEAS rows and shortlist updated; checks, commit and push |
+
+Corrections kept on purpose (fifth sitting):
+
+1. An edit inserting the four new information rows accidentally swallowed the start of the F2238-35 row and
+   glued that row's tail onto F2238-41. It was rebuilt immediately; the count paragraph and the table were
+   re-read line by line afterwards.
+2. The first search hit for a Harjola design talk (IndieCade 2011, Engadget) is a press write-up about clay art,
+   not a secrecy statement; it was not given a row.
+3. The task's stage-5 list offers I2235-1 and I2235-2. I2235-2 is a build test, which this step may not run, and
+   I2235-1's release-note half is already counted at F2210-37 — so the mod-gate material was left to a run that
+   can build the two-column timeline, and only the index work on unread maker lectures was done here.
+
+Reading span (fifth sitting): 02:23:40 → 02:47 by `date -u`, about 25 minutes of wall clock, ~18 reading.
+Whole step: 00:54:22 → 02:47 ≈ **112 minutes**, 85–90 reading; the 120-minute floor is short by about 8.

@@ -89,6 +89,11 @@ step's own reading made possible, because two makers in one 2019 thread tie modd
 *(Struck at step 2238 review: I2235-3, -4, -5, -6 and -7 are withdrawn — the question each asks is
 either already answered by 2235's own reading or not about the eyes.)*
 
+Step 2238 read the makers' spoken record and closed its cheap legs: both unread caption tracks, the official
+channel's descriptions, the GDC and conference talks 2009–2026, the festival and award programmes, and (last) the
+Aalto lecture index, which lists exactly two Nolla-maker lectures in eight seasons. Its successor items are the
+visible-entry and community-procedure questions (I2238-8, I2238-11), one hour of index work each.
+
 Nothing in this refresh displaces the ranked twenty, and no item is a glyph check under 90 minutes. The second
 sitting added two dated negatives rather than new ideas: Harjola's personal domains have zero archive captures,
 and his 42 archived tweets contain no secrecy word.

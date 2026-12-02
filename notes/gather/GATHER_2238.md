@@ -13,10 +13,12 @@ TGDF 2022 and Aalto 2023 talks, plus two dated negatives), 01:28–01:49 (the se
 You "Talk & Dev" talk and its spoken GDC 2020 companion, Teikari's 2015 *Environmental Station Alpha*
 post-mortem essay, the 2009 Crayon Physics postmortem recording, Purho's 2014–15 Aalto lecture, three further
 Teikari talks, a 2024 interview transcript, and the nil returns for the 2019–2020 festival and award
-programmes), and 01:50 to the close (this continuation: the full seven-minute Roguelike Celebration Q&A excerpt
+programmes), and 01:50 to 02:22 (the fourth continuation: the full seven-minute Roguelike Celebration Q&A excerpt
 behind the register's two eye lines, Purho's October 2020 fireside chat, the third co-founder's only captioned
-talk, and four further dated negatives). The 120-minute reading floor was still not reached; "Reading span
-actually achieved" below gives the sampled times and the reason.
+talk, and four further dated negatives), and 02:23–02:44 (this fifth sitting: the Swapper studio's 2013
+pre- and post-release written record, Harjola's confirm-and-decline press answer of 2013, and the Aalto lecture
+index). The 120-minute reading floor was still not reached; "Reading span actually achieved" below gives the
+sampled times and the reason.
 
 ## What the question was
 
@@ -86,6 +88,19 @@ project", with "really nice ideas about **secrets and lore**" (74:00–74:14), w
 founder's remit without naming the eye author. Nothing in this sitting names a glyph, alphabet, cipher or
 date either.
 
+The fifth sitting finally supplies the Harjola datum that stage 3 asked for, and it comes from the studio's
+*written* record rather than from a talk, because no captioned Harjola design talk exists. Four months before
+The Swapper shipped, its writer posted a development diary on Facepalm Games' own game page that says outright
+he must explain the narrative work "without actually giving any of it away (and it's very much that sort of
+game, you know)" (2013-05-14). Two months after release he added an edit: **Harjola had asked him to hold back
+the promised "What Went Wrong" sequel**, because discussion of the game "so soon after release will influence
+players' experiences of it" — and the sequel never appears in the blog's later 2013 archives. So the founder
+policed the timing of *explanation*, not only of content, seven years before Noita's "keep some of the secrets
+secret". A March 2013 press answer shows the same two-part move in Harjola's own voice: asked what the mind
+transfer does, he "wouldn't say exactly but he did tell me there is a narrative that will slowly explain
+things" — confirm it exists, decline the detail, which is exactly the shape of the 2021 eye answer. Neither
+statement is about the eyes, and neither names a cipher or a date.
+
 ## Reading span actually achieved
 
 Sampled with `date -u` at the start and close of each sitting: 00:54:22 start; first close 01:26; second
@@ -97,8 +112,13 @@ the Finnish Utaplay panel, the full seven-minute eye Q&A, the EGaDS fireside cha
 Indie Mix streams, the 2019-09-08 narrated demo, the 2021 UDIT masterclass, both 2011 Morf Academy parts and the
 2022 jam kick-off, and three short PAX interviews with Harjola — plus the 2021 schedule page, adding about
 **32 minutes** of wall clock, of which roughly 25 is reading. Total: about **88 minutes** of wall clock from
-00:54:22 to the 02:22:46 close, 70–75 of them reading, so the 120-minute floor is short by about 32 minutes and
-the continuation's 110-minute mark was not reached. The reason is not haste: the captioned maker record is
+00:54:22 to the 02:22:46 close, 70–75 of them reading. The fifth sitting (02:23:40 by `date -u`, close at
+02:47) read three new bodies and one index — the Facepalm Games development diary, Jubert's Swapper
+postmortem with its post-publication edit and the blog's four following monthly archive pages, the Destructoid
+piece quoting Harjola, and the Aalto past-lectures index with two Event Week programmes — adding about
+**25 minutes** of wall clock, of which roughly 18 is reading. Total for the whole step: about **112 minutes**
+of wall clock from 00:54:22 to the 02:47 close, 85–90 of them reading, so the 120-minute floor is short by
+about 8 minutes. The reason is not haste: the captioned maker record is
 finite and this lane had already read its principal bodies. The third and fourth sittings added every further
 captioned maker body they could locate (twenty-one new tracks or transcripts, about eight more hours of speech) and
 swept them end to end; after that the only remaining items were conference programmes, paywalled Vault pages,
@@ -165,6 +185,10 @@ touched.
 | S2238-46 | **UDIT masterclass, "About game design: from the developer of Baba Is You"**, Arvi Teikari, published 2021-05-21, 4,895 s (82 min). Read: whole 2,253-line track swept; 73:00–74:30 read in context | Public caption track, [`Mc0D0COYWrg`](https://www.youtube.com/watch?v=Mc0D0COYWrg) |
 | S2238-47 | **Games Now! Online Jam #6 kick-off show**, Arvi Teikari hosting, published 2022-03-31, 5,917 s (98 min). Read: whole 2,321-line track swept | Public caption track, [`f5BdFV4_KgA`](https://www.youtube.com/watch?v=f5BdFV4_KgA) |
 | S2238-48 | **Three PAX East 2012–13 interviews with Olli Harjola** about The Swapper (Press2Reset 2012-09-10, 320 s, 160 lines; Pixelitis 2013-03-28, 210 s, 105 lines; ThirdRateMinion 2013-04-13, 305 s, 110 lines). Read: all three swept whole; the one hit read in context | Public caption tracks, [`J8kxULvOTuw`](https://www.youtube.com/watch?v=J8kxULvOTuw), [`W47-hpHNGZw`](https://www.youtube.com/watch?v=W47-hpHNGZw), [`dx4tCd50-N4`](https://www.youtube.com/watch?v=dx4tCd50-N4) |
+| S2238-49 | **Tom Jubert, "The Swapper Postmortem – What Went Right"**, Plot is Gameplay's Bitch, 2013-07-19; 20,487 characters of body text extracted and read whole, plus the blog's August–November 2013 archive pages checked for the promised sequel | Maker-side written postmortem by the studio's narrative designer; blog text, no audio |
+| S2238-50 | **Facepalm Games' own game page**: "Designing Narrative to Fit the Gameplay Part 1: Controlling Idea", by Tom Jubert, posted on The Swapper's IndieDB page 2013-05-14/15; the opening non-disclosure section read whole | Studio-published development diary; written, not spoken |
+| S2238-51 | **Destructoid, "The Swapper deserves your attention", 2013-03-28**, by Hamza Aziz, reporting a conversation with Harjola; the narrative paragraph read | Press quoting a maker |
+| S2238-52 | **Aalto Games Now! past-lectures index** (`gamesnow.aalto.fi/lectures-2021-2022/past-lectures/`, 63,889 B, read 2026-12-02) covering 2013–2021, plus the 2023-24 and 2025 Event Week programme pages | Programme index; dated negative for unread maker lectures |
 
 ## Information
 
@@ -211,9 +235,13 @@ row earns no credit, however many words it adds.
 | F2238-34 | S2238-31 and S2238-40, **the third co-founder's two captioned bodies**: the 2025 GodotFest talk (43 min) has only rendering "hide" uses (05:02 "artifacts are hidden by low resolution and dithering"; 16:33 "the heavy post-processing, it hides a lot of artifacts"), **0** occurrences of secret, hint, easter, mystery, discover, cipher, glyph or rune, and **never names Noita** in its body although the bio lists it; the 2016 Aalto career lecture (86 min) has one secrecy line, 77:13–77:17, about an unannounced project: "it's still at the prototyping stage so I'm not gonna go into depth about it — I mean there's **no big secrets or anything like that**" | **New source, two dated negatives, and the first spoken bodies from the third co-founder.** The partner who built the game's look and many of its systems gives 43 minutes on low-fi visuals in 2025 and never mentions the game or any hidden content, and in 2016 uses "secret" only to deny one. The record therefore contains **no maker account of how the panels were authored as art** — the one route that could have dated them from the art side is closed — and the third founder's spoken corpus is, on this evidence, the least likely place for an eye statement |
 | F2238-36 | S2238-41, **GameSpot's Indie Mix live stream at GDC, 2019-03-19**, Petri Purho in conversation while playing: 04:07–04:11 "there's been a bunch of bigger changes that have been done but **they're kind of like very well hidden in places so I don't know if I should be talking about them**"; and 11:45–12:04, asked whether end-game content exists: "there are a few things in there … it's kind of also maybe a bit of the **end game hidden stuff** — that's, I'll leave that up to you if you want to divulge that stuff … it's your game". For contrast, S2238-42, GameSpot's **2018** Indie Mix stream (2018-03-20), Purho's 17-minute Noita segment (00:23–17:41, 416 lines): **0** occurrences of secret, hidden, hint, mystery, discover, spoil or puzzle | **New, and it moves the date of the withholding norm back six months.** Until this row the earliest performed withholding in the lane was the 2019-09-13 pre-release stream (F2238-3); here it is a live GDC-week interview in March 2019, in which the maker declines twice — once for "very well hidden" changes and once for "end game hidden stuff" — and the interviewer explicitly gives him permission to divulge and he declines. The 2018 body of the same show is silent, so the habit is on record in 2019 and not in 2018, which dates its first appearance to the year the hidden content shipped rather than to a lifelong manner. Limit: neither passage says what the hidden content is, and it is a demo, not a talk |
 | F2238-37 | S2238-46, **UDIT masterclass, 2021-05-21**, 73:21–74:14, dividing the Noita team's credit: "my team member Ollie … was a wizard with shaders and had very good ideas about sound design"; "**Petri**, the other team member, the one who started the game project … handled some programming things very well and **had really nice ideas about secrets and lore**, and those also helped the game a lot" [ASR] | **New, small, and about authorship by the makers' own account.** In his own division of credit Teikari assigns "secrets and lore" to Purho, the founder of the project, beside Ollie Harjola's shaders and sound. It does not name the eye author and it does not contradict the community correction that the eye *confirmation* came from a different developer than Purho (F2208-87); what it adds is a maker's dated statement that secret-and-lore design was Purho's remit on Noita |
+| F2238-38 | S2238-50, **Facepalm Games' own page, 2013-05-14**, Jubert's diary: "somehow I have to explain to you all that's happened to The Swapper's narrative over the last eleven months, **without actually giving any of it away** (and it's very much that sort of game, you know). I have to try to explain the thought that went into decisions like silent protagonist … without actually explaining exactly what happens. Wish me luck." | **New, and it closes stage 3's Harjola gap from a different direction.** The co-founder's studio published a development diary whose stated brief was to describe the work while withholding the content, and the writer treats withholding as a property of the game's genre ("that sort of game"). It is a dated, studio-hosted statement of non-disclosure policy four months before the game shipped — the same stance Noita's 2019 AMA would take in one sentence, but here framed as *genre*, not as protecting a puzzle. Written, not spoken; no eye, cipher or alphabet |
+| F2238-39 | S2238-49, **2013-07-19**, the post-publication edit: "It occurred to me about three minutes after putting this post live that I said I'd run it by Olli before posting, and I forgot to. Having now done so it's apparent that **Olli is concerned that a discussion of the game like this so soon after release will influence players' experiences of it** … I'll be delaying the 'What Went Wrong' until we're somewhat further out the gate". The blog's August–November 2013 archives contain no "What Went Wrong" post | **New, and the sharpest Harjola datum in the whole step.** The founder asked a collaborator to *delay an explanation of the game's design* so it would not colour first experiences — withholding applied to post-release interpretation, not only to content, and enforced by the maker's own request. Also a small dated negative: the promised sequel was never published in the following months. It does not mention the eyes and says nothing about ciphers; it says the studio's instinct is to control *when* understanding arrives |
+| F2238-40 | S2238-51, **Destructoid, 2013-03-28** (the article page itself returned a 60-character shell on 2026-12-02; the passage below was read from the search index's text extract of the article, so it is quoted as an extract, not from the rendered page): "Is it your soul getting transferred? Your brain? The creative director on the game, Olli Harjola, **wouldn't say exactly but he did tell me there is a narrative that will slowly explain things**." | **New, small, and about form.** Harjola's 2013 press answer has the exact two-part shape of his colleague's 2021 eye answer: confirm that an explanation exists, decline to give it, and point to gradual revelation inside the game. It shows the confirm-and-decline move predates Noita by seven years and is company style. Press quoting a conversation, not a talk; no eye, glyph or date |
+| F2238-41 | S2238-52, **Aalto Games Now! index 2013–2021**: exactly two Nolla-maker entries in eight seasons — "Petri Purho – Creativity and the Game Design Process" (2014-15) and "Making of Noita" with all three founders (2019-12-09) — and the 2023-24 and 2025 Event Week programme pages list no Nolla maker. Earlier Event Week programmes (2013–2022) were not enumerated here | **Dated negative, and a partial close of I2238-3.** The lecture series that hosted every Noita talk in the register has not, on its own index, hosted a maker since 2019; the 2023–2025 programmes add none. So the Aalto leg of "an unread post-2022 body may exist" yields nothing, and the remaining legs of that idea (Nordic Game Jam and GAMELAB channels) were already swept this step |
 | F2238-35 | S2238-32…S2238-35, S2238-45 and S2238-47, six further bodies read whole (2011–2026, about 5.4 hours): Teikari's **2011 "DIY: design and motivation"** (0 secrecy words in 222 lines); his **2026 Draknek & Friends "Anecdotes About Variants"** (0 of secret, hidden, hide, hint, easter or spoil in 1,405 lines; the only "mystery" uses are the title of his own 2024 game *Soliter*); the **2019 Fondation Cartier panel** (0 "secret"; the single hiding sentence, 25:09 "you don't want the people to see how it is made because you want them to be in the game immersion", is about transparency of construction, not hidden content); **Harjola's 2013 Utaplay panel** in Finnish (0 hits for *salaisuus*, *piilottaa*, *vihje*, *arvoitus* or *sala* in 1,365 lines; the four apparent hits are *saksalais* "German"); **Purho's 2011 Morf Academy lecture**, both parts (578 lines, one "puzzle" hit, no secrecy word); and the **2022 Games Now! jam kick-off** he hosted (2,321 lines; the single "secret" is "the secret is that more people are going to be looking at your game"); plus, for Harjola, three short PAX interviews of 2012–13 (375 lines) whose only withholding is about The Swapper's story — "it's kind of a mystery and we shouldn't be giving too much away at this point" (2013-04-13, 02:51) | **One dated negative across six bodies, at both ends of the record.** The newest maker talk (2026-07-31) and the second surviving Harjola panel (2013) add nothing to the secrecy vocabulary, and the 2011 academy lecture shows the pre-Crayon years were equally plain, which confirms the pattern is a design position stated twice in 2019–2022, not a habit visible in every talk. Also answers stage 3 for Harjola: the only two long-form bodies are the 2012 Assembly tools lecture (already read) and this 2013 Finnish process panel, and neither discusses hiding a secret |
-Information items counted: **37**, of which **30 are new** (F2238-3…F2238-10, 15, 16, 17, 18, 19, 20, 21,
-22, 23, 24, 25, 26, 28, 29, 30…37) and seven are verifications, already-covered quotations or negatives at
+Information items counted: **41**, of which **34 are new** (F2238-3…F2238-10, 15, 16, 17, 18, 19, 20, 21,
+22, 23, 24, 25, 26, 28, 29, 30…41) and seven are verifications, already-covered quotations or negatives at
 line level that add no statement (F2238-1, -2, -11, -12, -13, -14, -27). Nothing in the count
 rests on a re-read of a page already summarised for credit, except F2238-30, which re-reads a body the register
 holds only as two quoted sentences and is counted because the *surrounding minute* is new. The count is twelve
@@ -253,6 +281,13 @@ verification row precisely because it is **not** new and a future reader would o
   let the community find and document it", not "plant a breadcrumb". The 2019 talk still shows the maker
   *performing* non-disclosure, which is a real style datum, but it is not evidence that the makers left
   directions for the eyes.
+- **One confirmation, from before Noita existed (the fifth sitting).** Harjola asked the writer of The Swapper
+  to hold back a design postmortem because discussion "so soon after release will influence players'
+  experiences" (F2238-39), and he answered a press question in 2013 by confirming a narrative exists while
+  declining to say what it is (F2238-40). Both match the 2021 eye answer exactly (confirm existence, refuse
+  detail) and neither contradicts anything in [DEV_STATEMENTS](../DEV_STATEMENTS.md). What they change is the
+  *baseline*: confirm-and-decline is not a Noita-era invention, so a refusal in the Noita record carries less
+  information than it would if 2013 had been open. They still say nothing about the eyes, a glyph or a date.
 - **A tension between two maker models (the 2015 half already held)**: in 2015 Teikari says he made the *entry*
   to ESA's hidden section "a bit too easy" because he feared nobody would find it and then reworked hints
   (F2213-16, re-read as F2238-27); in 2022 he says
@@ -295,6 +330,8 @@ each names a rough cost. None was tested.
 | I2238-12 | If the eyes are one of the "obscure secret stuff" modelled on NetHack and Spelunky (F2238-31), their nearest analogues are *mechanical* secrets — a hidden level or an item condition — not a text to be read in place. | Then the panels are terminal content: nothing in the shipped game should consume what they say, and a search of shipped code and data for any reader of the panel text should return none. A genuine consumer (an unlock, an ending flag, a spawn) would mean the text is a passphrase and the mechanical model is wrong. Prediction about the glyphs: their alphabet need only be a fixed authored string, so no letter-frequency or language structure is required of it. | 2 h, text only; shipped data needs the owner's approval |
 | I2238-13 | If the panels are a "glimpse" in Purho's sense (F2238-32) — something the game nudges you toward without telling you — then they entered with the systems that teach by glimpse (perks and Holy Mountain progression), not with a lore patch. | A build bisect keyed to the perk-table and Holy Mountain changes should bracket their first appearance; if instead they appear in a build whose change list is about lore, biomes or endings, the glimpse mechanism is not what introduced them. Timing prediction: pre-Early Access at the latest, because the glimpse loop is in the 2019-09 build. | 3 h; needs dated builds or asset manifests |
 | I2238-14 | F2238-31's rationale — the open world exists partly to "allow us a lot of space to hide things" and the team assumed "people would find it" — ties the hidden content to the world, not to the panels' alphabet. | Then the panel set should sit in world locations that the open-world generator already produces (ordinary biome cells, reachable without a special key), so a placement audit should find them in cells of the same kind as the other secret objects, and their first appearance should fall in the biome/open-world build window rather than at 1.0. If the panels occupy a bespoke, hand-placed room type, the world-hiding rationale does not cover them. | 2 h, index work over the placement records already read |
+| I2238-15 | These makers withhold *explanation* as well as content: Harjola delayed a postmortem so it would not colour first experiences (F2238-39) and confirmed a story existed without saying what it was (F2238-40). | If that policy governs the eyes, a maker explanation would appear only after the makers judged discovery complete, not when asked. Test over material already read: for each Noita mechanic the makers have explained publicly, measure the lag from its discovery to its explanation; if every explanation is post-discovery and none is anticipatory, the same timing should be expected for any future eye explanation, and no maker sentence about the panels should exist before a public solve. Prediction about the panels: none about glyphs; a dated maker statement explaining them before any community reading would refute it. | 1.5 h, index work only | unrun |
+| I2238-16 | The studio treats non-disclosure as a genre property ("it's very much that sort of game", F2238-38), so if the panels carry authored meaning the meaning would be documented nowhere outside the build. | Predicts the absence of any maker-side design document, patch note or interview naming the panels' content, and that every route to the meaning is inside the game (a place, object, string or sequence). A surviving maker note, art-file caption or interview that describes the panels' content would refute it. Glyph prediction: the alphabet must be self-contained in the build, with no external key table. | 1 h, index work over material already read; any shipped-file check needs the owner's approval | unrun |
 
 A first draft of I2238-11 proposed that the eyes follow the ESA "easy entry, obtuse interior" shape. It is
 **withdrawn, not run**: [F2213-16](GATHER_2213.md#information) and [I2213-2](GATHER_2213.md#ideas) already
@@ -307,6 +344,23 @@ rules require.
 
 ## Found, not read
 
+- Tom Jubert's "Designing Narrative to Fit the Gameplay **Part 2**" (The Swapper's IndieDB page, May 2013): the
+  sequel promised at the end of S2238-50; the page's news index did not return it and the blog archive does not
+  hold it, so it stays a link. Its subject, per the part-1 trailer, is the philosophical questions, not secrecy.
+- The **Gamereactor 2012 video interview with Harjola** (`gamereactor.eu/video/48851`) and the **N4G "The Swapper
+  Interview with Olli Harjola and Tom Jubert"** (2013-05-20, video): both spoken bodies about the game, no caption
+  text fetched; marked here rather than counted.
+- **"How 3 Programmers Made Gaming's Most Complex Pixel Simulation"** (a third-party video essay that quotes
+  Purho, "There's always something new to be discovered, even for us"): a secondary compilation with no dated
+  maker appearance of its own; not counted.
+- noita.wiki.gg's "Official Interviews and Videos" page: still a JavaScript challenge directly, but a search
+  index surfaced its list on 2026-12-02; the list contains only bodies this step already holds or has already
+  refused (the 2019 lecture, the 2021 Summit Q&A, the 2021 museum interview marked "partial translation
+  available"), so it adds no route.
+- **The Internet Archive's CDX API returned "Temporarily Offline" at 02:29 UTC on 2026-12-02**, so
+  `facepalmgames.com*` (the Swapper studio's own site and any devblog it held) could not be enumerated in this
+  sitting. That is a dated route failure, not a negative about what the site contained; the studio's diary that
+  *was* read survives on the game's IndieDB page.
 - The Twitch VOD `twitch.tv/videos/480892288` named in S2238-4's description (the same 2019-09-13 stream; not
   fetched, since the YouTube copy was read).
 - `media.assembly.org/vod/2012/Seminars/1363_Good_tool_-_Bad_master.mp4`, the high-quality copy of S2238-7
@@ -369,6 +423,8 @@ rules require.
    secret stuff" — and Purho's launch-month fireside chat gives the policy in his words: "we've intentionally
    left it very cryptic overall but we try to lead players", with perks that "give you glimpses into other
    things that you can do".
-5. No readable text appeared and nothing was tested; the next step in this lane should be to look for a
-   visible entry and a community-authored procedure — a place, object or condition — rather than another key,
-   because that is what the makers' own design statements now predict.
+5. No readable text appeared and nothing was tested; the last sitting adds the studio's pre-Noita practice,
+   where Harjola asked a collaborator to hold back a design postmortem and answered a 2013 press question by
+   confirming a story existed while declining to say what it was, so the next step in this lane should be to
+   look for a visible entry and a community-authored procedure — a place, object or condition — rather than
+   another key, because that is what the makers' own design statements now predict.
