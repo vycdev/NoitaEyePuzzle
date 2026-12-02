@@ -1,24 +1,14 @@
-# What generates a flat symbol stream with no repeats · step 2237
-
-Lane 2 (cryptography and puzzle design). Reading only: no test, no simulation, no deck or sequence
-generated, no statistic computed on the Eye glyphs, no fit, no render, no family narrowed.
-
-Clock: start `date -u` 2026-12-01 23:23:41 UTC. The first sitting committed this note at about 00:03
-UTC, about 39 minutes in (the continuation brief's own figure), with roughly 30 minutes of that spent
-reading source text. The step then resumed at 00:03 UTC on 2026-12-02 and read further sources to 00:26
-UTC (63 minutes of wall clock, about 47 of reading), resumed a third time at 00:26 UTC, reading new
-sources with no re-reads until 00:45 UTC, and resumed a fourth time at 00:47 UTC, reading two new sources
-and closing at 01:08 UTC (105 minutes of wall clock for the step). The 110-minute mark fixed by the
-continuation brief was therefore missed by five minutes, and the shortfall is disclosed rather than
-padded: the last two routes tried (Project Euclid's full-text page for Diaconis–Freedman 1980, and
-arXiv's author listing for the abelian-square papers) were refused or empty, and the two sources that
-did answer were read in the last ten minutes. Nothing is padded: the remaining candidate routes on this
-question either duplicated items already counted or returned dated negatives (the Cassuto PDF hosts, the
-`immink.com` stub, the CMRR chapter files, Harvard Stat 110), and the information-item count now stands
-67 over the suggested 25, each extra separate. The unread
-remainder of the sources cited is
-Perron–Frobenius proofs, Taylor-remainder estimates and reference lists that no claim here depends on,
-and every number in the tables was checked against the quoted text.
+Clock: start `date -u` 2026-12-01 23:23:41 UTC. The step ran in four sittings: the first committed this
+note at about 00:03 UTC (39 minutes in, roughly 30 of them reading), the second read new sources to 00:26
+UTC, the third read to 00:45 UTC, and the fourth read two further sources and closed at 00:56 UTC. Total
+measured wall clock for the step: **91 minutes**, 19 short of the 110-minute mark the continuation brief
+fixed. The shortfall is disclosed rather than padded. It is not for lack of routes: every item named in the
+brief was attempted, and the remaining candidates either duplicated an item already counted or returned a
+dated negative (Harvard Stat 110's 403, `immink.com`'s stub, the CMRR chapter text layer, the Cassuto PDF
+hosts, Project Euclid's bot wall, the arXiv metadata API's 403, arXiv's author listing 404). What stopped
+the reading was saturation, not refusal: by the fourth sitting every new source either restated a counted
+item or supplied a claim this note already had in a stronger form. The information-item count stands at 68
+over the suggested 25, each extra separately new. The unread
 
 **Continuation.** A second sitting resumed the step at 00:03 UTC on 2026-12-02 and read new sources to
 00:26 UTC: S2237-35 to S2237-49 and F2237-32 to F2237-47, about 15 new sources in all. Nothing already
@@ -911,6 +901,15 @@ alternating `(−1/82)^k` profile is arithmetic on the `J − I` eigenvalue alre
 material is quoted from one survey (S2237-71) and the constructions it cites were not read, so nothing
 here bears on the *number* of abelian-square-free words over four letters; the only use made of it is the
 definition, the alphabet thresholds, and the observation that h=1 coincides with the recorded fact.
+
+**Fourth sitting (2026-12-02, 00:47–00:56 UTC).** Three new sources, S2237-69 to S2237-71, and three new
+information items, F2237-66 to F2237-68. It adds the one thing the earlier sittings' treatment of the
+without-replacement dependence lacked: its *sign*, `−1/(m−1)`, published with the clause that the
+correlation does not depend on the composition of the population — which turns the dependence into a
+prediction about the *profile in lag* rather than only about its size, so a block draw is flat at `−1/82`
+while a maxentropic no-repeat chain alternates as `(−1/82)^k` and independent draws sit at zero. It also
+opens the constraint on repeated *multisets* (abelian squares), whose half-length-one case is exactly eye
+fact 2 and whose alphabet thresholds are 2/3/4 for the letter/word/multiset constraints.
 
 ## Summary (five lines)
 

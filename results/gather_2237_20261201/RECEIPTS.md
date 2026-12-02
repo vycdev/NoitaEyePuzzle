@@ -265,6 +265,6 @@ d68915546f6a5bd5cd1a5af32e00d338689fb4499e248c146b2108967d587345  ab.pdf   13413
 ```
 
 Totals for the whole step, after this sitting: 71 sources (S2237-1…71), 68 information items
-(F2237-1…68), 18 ideas (I2237-1…18), all unrun; 105 minutes of wall clock from 23:23:41 UTC to
-01:08 UTC; `check_artifact_budget.py` run on the staged set. Nothing was simulated, fitted, rendered
+(F2237-1…68), 18 ideas (I2237-1…18), all unrun; 91 minutes of measured wall clock from 23:23:41 UTC to
+00:56 UTC, 19 short of the continuation brief's 110-minute mark, disclosed not padded; `check_artifact_budget.py` run on the staged set. Nothing was simulated, fitted, rendered
 or computed on the eyes, and `scratch/` was not touched.
