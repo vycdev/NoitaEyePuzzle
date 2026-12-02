@@ -126,7 +126,16 @@ route was a credited re-read (the Noita glyph keys, the Books page, the album cr
 Reading in the fourth sitting: **about 9 minutes**. Step reading total: **about 91 minutes**. The 110-minute mark (19:09)
 was missed by about 3 minutes because the next leads were duplicates, not because the sitting ended early for time.
 
-Writing and checks: 19:06 onward; the final split is **about 55 minutes of writing and checks** by the commit clock.
+### Sixth sitting (19:08:42 UTC) — close-out only
+
+The fifth sitting of this step opened at **19:08:42 UTC**, eighteen seconds before the continuation's reading mark
+(**19:09 UTC**, 110 minutes after 17:19). No new body was read: there was no interval before the mark and no reading after
+it. The sitting verified the note, the receipts, the folded ledger rows and the shortlist, and ran the checks below.
+
+**Final split for the step: about 91 minutes of reading** (29 + 21 + 32 + 9), **about 58 minutes of writing and checks**,
+within the 180-minute hard limit that expires at 20:19 UTC. The 110-minute reading mark was short by about 3 minutes and
+the 120-minute task floor by about 29; both are measured, not padded, and the reason is the same at every sitting: the
+named corner ran out of unread bodies before the clock ran out, and the record does not count re-reads as reading.
 
 ### Fifth sitting (19:04–19:06 UTC) — the last maker 2024 statement, a duplicate
 

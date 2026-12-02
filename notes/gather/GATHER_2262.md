@@ -432,6 +432,15 @@ spells" and "new sound for [REDACTED]" — in the very post that announces a "ne
 is a small, dated instance of the habit 2259 and 2238 record (the makers keep names back until the thing is found), and
 it says nothing about the panels.
 
+## Continuation 6 (2026-12-02 19:08 UTC): close-out only, no new body
+
+The fifth sitting opened at 19:08:42 UTC, eighteen seconds before the continuation's reading mark (19:09, 110 minutes after
+17:19), so **no new source was read in this sitting**. It re-checked the note's tables and counts against the receipts, the
+folded 2257 and 2258 rows and the aligned 2259 block in the ledger, and the refreshed shortlist, and it closed the step.
+No source row, information item or idea was added. The step's reading total therefore stands at the fourth sitting's figure,
+**about 91 minutes**, recorded in [`CHECKPOINTS.md`](../../results/gather_2262_20261202/CHECKPOINTS.md) with the shortfall
+against the 110-minute continuation mark and the 120-minute floor.
+
 ## Counts
 
 **19 source rows count new bodies** (S2262-1 … -21 and -23; -6/-7 and -14/-15/-16 are counted once each as one pack set
