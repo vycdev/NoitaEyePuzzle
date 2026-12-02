@@ -164,7 +164,7 @@ What was actually opened, so the note's quotes can be audited without re-fetchin
 
 Start `2026-12-02T08:59:56Z`; first closeout `2026-12-02T10:09:47Z`; continuation sitting 1 10:12:59–10:26;
 continuation sitting 2 10:24:53–10:39; continuation sitting 3 10:35:36–10:46. Reading ended at **106 minutes** (10:46) and the closeout
-finished at about 10:50, i.e. roughly **110 minutes** of wall time for this step — ten short of the 120-minute floor and four short of the
+finished at 10:48, i.e. **108 minutes** of wall time for this step — ten short of the 120-minute floor and four short of the
 continuation's 110-minute reading target. Both shortfalls are stated rather than padded: every time above is a `date -u` reading, the Mac's
 clock advanced slowly against the work actually done, and the remaining minutes were not filled with idle time or with reads the note does
 not need.
