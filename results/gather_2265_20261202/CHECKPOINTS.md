@@ -14,3 +14,21 @@ Times are measured with `date -u`; entries between two measurements are labelled
 | 19:40 | Wayback captures 2022-04-28 and 2022-05-10 corroborate the edit; refusals logged (DDG 202, Bing 0, VGMdb/Discogs/Tumblr 403) |
 | 19:45 | Game Lore, Mysteries and Oddities, Cessation and Cauldron pages read; two corrections recorded |
 | 19:49 | note drafted; receipts written; step-2261 and step-2260 folds written; 2262 review strikes applied; pending files deleted |
+
+## Continuation (session 2, 2026-12-02)
+
+Times are `date -u` readings taken at the moments shown; entries between two readings are placed by the reading
+that closes them.
+
+| Time | Checkpoint |
+|---|---|
+| 19:55:04 | resumed; read GATHER_2265.md and the receipts; checked `git log -3` |
+| (before 20:07) | wiki.gg answered after one challenge page; `???`, Books, Meditation Chamber, Quests, Credits, Puzzles fetched |
+| (before 20:07) | search engine found the 2022 threads; Wayback captures located |
+| (before 20:07) | r/noita `tl2sz4` (2022-03-23) decoded from the archive: the reading and its method; `wvmk93` (2022-08-23) decoded: the "Volume I/II/III" and mirroring recollection |
+| 20:07:44 | both thread captures processed; cover images inside the post located but not opened |
+| 20:09:38 | gurdjieff 1541 translation read |
+| 20:10:09 | Indiana Newton manuscript read and compared |
+| 20:11:17 | Steam news feed (101 items), three soundtrack posts and three upload descriptions read |
+| 20:17:21 | continuation section, four corrections, sources, items and ideas written into the note |
+| 20:20:27 | `Game Lore` revision history, `File:NoitaGlyphTable.png`, Bandcamp dates, press kit, credit roll read; receipts written |

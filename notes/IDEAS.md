@@ -2,43 +2,45 @@
 
 **Daily summary, 2026-12-02 (step 2265, lane 1).** I went back to the one case where these makers seem to have
 published a cipher on a commercial object — the rings of rune letters on Noita's three soundtrack covers — and read
-what the record says about how that ring was made, explained and read. The claim that the rings carry a line from the
-first Emerald Tablet turns out to be a single unsourced sentence added to the community wiki by an anonymous visitor
-in May 2022, and an archived copy of the same page from twelve days earlier does not contain it. No cover artist, no
-composer and no developer statement anywhere describes the rings, the albums' own wiki pages never mention them, and
-the players' own glyph catalogues skip them even though they list glyphs found outside the game. By contrast, for the
-makers' other rune picture outside the game world, on the trailer altar, players wrote a dated account of exactly how
-they cracked it, including a key-phrase alphabet and a direct question to a developer. So the covers really do carry
-the game's script around a numeral, but the "ciphered text" is an untested claim with no published reading and the
-numeral reading stays our inference; the next step is to check, from public cover images alone, whether the rings read
-as a plain letter-for-letter substitution of the tablet line.
+what the record says about how that ring was made, explained and read. It turned out that a player did publish the
+reading: on the Noita subreddit, on 23 March 2022, someone said he had read the rings with the same rune key the
+game shows on its altars and got a line from the first Emerald Tablet plus the words "volume three". Six weeks later
+an anonymous visitor pasted the same claim onto the community wiki as a trivia bullet with no source, and because
+one Noita wiki copied the other, that bullet looks like two sightings when it is one. No cover artist, composer or
+developer statement anywhere describes the rings, and the community's own glyph catalogues skip them, although the
+game's credit roll does not even name the cover artists. So the honest answer is that the covers really do carry the
+game's script around a volume mark, a named player did read it with a named key, and nobody has yet published a
+glyph-by-glyph transcription, so the next step is to check from public cover images alone whether the rings read as a
+plain letter-for-letter substitution, which is not something this reading-only step may run.
 
 # Step 2265 — the soundtrack-cover ring: how a maker cipher on commercial art was built, glossed and read
 
 Reading only. Full note with links, quotations and read scope: [GATHER_2265](gather/GATHER_2265.md); receipts in
-`results/gather_2265_20261202/`. **30 source rows read — 23 new bodies and 7 credited re-reads or screens; 26
-information items (one over the cap, named in the note); 5 unrun ideas; 6 dated refusals.** No test, score, fit, count, shape comparison or search was run, nothing was done to the eye files, and no
+`results/gather_2265_20261202/`. **49 source rows read — 40 new bodies and 9 credited re-reads or screens; 40
+information items (fifteen over the cap, each named as separately new in the note); 7 unrun ideas; 12 dated
+refusals.** No test, score, fit, count, shape comparison or search was run, nothing was done to the eye files, and no
 game, audio or asset was downloaded.
 
-The answer in one line: the album rings are a real maker artefact in the game's script around a numeral, but the
-"ciphered Emerald Tablet text" is one anonymous 2022 wiki bullet with no key, method or solver, never taken up by any
-readable community body, never discussed by any maker, and never transcribed glyph by glyph — so this corner is a
-claim without a reading history, unlike the trailer altar, which has both.
+The answer in one line: the album rings are a real maker artefact in the game's script around a volume mark, and the
+reading of them **does** have a named author, a date and a stated method — a r/noita post of 2022-03-23 by `Kuzono`
+using the game's altar key — but it was published as an uncertain recollection, the wiki bullet that repeats it two
+months later cites nothing, and no maker has ever glossed the rings.
 
 ## Tier 1 rows (gathered — no test run)
 
 | ID | Question | Result | One numerical line |
 | --- | --- | --- | --- |
-| T2265-1 | When did the cover-claim first enter the public record, and who wrote it? | **DATED, single anonymous edit**: trivia bullet on *Emerald Tablet*, 2022-05-10T16:02:30Z, summary "Added trivia relating to the OST art." | 1 edit; archived page of 2022-04-28 lacks it, capture of 21:00 the same day has it |
+| T2265-1 | When did the cover-claim first enter the public record, and who wrote it? | **DATED, named author**: r/noita post by `Kuzono`, 2022-03-23T17:25:18Z; the wiki bullet of 2022-05-10 is a later unsourced paraphrase | 48 days between the post and the wiki sentence |
 | T2265-2 | Are the two wikis two sightings? | **NO**: same edit at the same second; wiki.gg states pre-September-2022 pages are "adapted from the Noita Fandom wiki" | 2 wikis, 1 origin; that IP's whole history is 4 edits |
 | T2265-3 | Has the claim been cited, doubted or confirmed since? | **NOTHING**: byte-identical 2022→2025, then only restyled into the pixel-font template; no reference, tag or talk thread | 176 wiki.gg + 94 Fandom revisions scanned; 0 talk-page mentions |
-| T2265-4 | Did any maker ever describe the rings? | **NO, dated negative**: Bandcamp credit lines only; composer's interview 0 art words; Teikari's blog no post in either release month; release notes 0 occurrences of "soundtrack"/"album" | 87,453-byte release-notes scan; 5 Noita-tagged blog posts, none about art |
-| T2265-5 | Did players ever publish a reading or method? | **NO**: the albums' own articles (0/68 and 0/25 revisions), the biggest glyph guide, the master glyph catalogue (even its outside-game bonus section), the community index (0/84 rows) and the public thread corpus (321 paths) all lack the covers | 6 routes, 0 readings; Reddit 403 both threads, zero Wayback captures |
-| T2265-6 | Is the numeral part of the script? | **INFERENCE, not a source statement**: no inscription in the bounded 8-page inventory contains a digit; the record's only discussed numeral is one untranslated orb-room symbol ("likely 7") | 8 inscription pages, 0 digits; 4 documented numeral cases elsewhere in the script |
+| T2265-4 | Did any maker ever describe the rings? | **NO, dated negative**: Bandcamp credit lines and one upload description only; composer's interview 0 art words; three Steam soundtrack posts 0 art words; press kit 0 art roles; credit roll names no cover artist | 101 Steam news items; 87,453-byte release-notes scan; 5 Noita-tagged blog posts, none about art |
+| T2265-5 | Did players ever publish a reading or method? | **YES, once**: the 2022-03-23 post states the key ("shop altar, perk altar, left of tree"), the 1:1 reading, and a linked translation; nothing else in the record repeats it | 1 post + 1 comment thread + 1 later recollection; 0 glyph-by-glyph transcriptions |
+| T2265-6 | Is the centre a numeral or a word? | **READERS' RECOLLECTION**: the centre is said to say the words "Volume I / II / III"; no source statement, and no inscription in the bounded 8-page inventory contains a digit | 8 inscription pages, 0 digits; 4 documented numeral cases elsewhere in the script |
+| T2265-7 | What key did the reader use, and when was it public? | **A FAN TABLE**: `File:NoitaGlyphTable.png`, uploaded 2021-03-23 with the summary "Created by Mills"; the game also auto-translates its own tablets | 1 file page; 155 `Game Lore` revisions checked; key public 12 months before the reading |
 
-## Ideas from step 2265 (five, none run)
+## Ideas from step 2265 (seven, none run)
 
-All five are in [GATHER_2265](gather/GATHER_2265.md) with predictions and costs. None was run; none names a glyph
+All seven are in [GATHER_2265](gather/GATHER_2265.md) with predictions and costs. None was run; none names a glyph
 value; none evaluates a number at 83, at 1,027, at the window lengths or at the panel counts.
 
 | ID | Hypothesis | Prediction about the published glyphs or the record | Rough cost | Status |
@@ -48,6 +50,8 @@ value; none evaluates a number at 83, at 1,027, at the window lengths or at the 
 | I2265-3 | Three artists, one template: vol. 1 by the game's artists, vols. 2–3 by the band's regular cover artist, so the device was supplied rather than independently invented three times. | Ring glyph forms are identical across volumes, with variation confined to the centre numeral and the ring's starting point; independent hand-lettering refutes it. | 60 min, shape-only, no counts | unrun |
 | I2265-4 | Carried inscriptions quote; hidden surfaces write: in this script labels and quotations sit on objects and architecture, while the makers' original prose goes on buried wall surfaces. | A decorative ring on commercial art should resolve to a quotable existing line; new prose there would mean the makers treated it as a hidden surface, which changes what a panel crib should look for. | 60 min, reading only | unrun |
 | I2265-5 | "Signage" and "cipher-text" are different words in this record: only the Finnish orb-room set is called cipher-text, and it needs a published key. | If the covers are a designed cipher the ring contains something the published key cannot produce (a variant glyph or a digit string); if they are signage it does not. | 60 min, words only | unrun |
+| I2265-6 | The ring's centre is a phrase, not a numeral: the only published reading takes it as the words "Volume I/II/III", and the record has no numeral-bearing inscription while it does use separate symbol registers (alchemical marks, note names). | The centre should resolve to a word plus a small mark, and the ring text either side of it should be the same string on all three covers; a centre with no word-length structure, or rings differing beyond the centre, refutes it. | 45 min, public cover images, shape-only, no counts | unrun |
+| I2265-7 | The vol. 1 ring is mirrored by design: a 2022 reader recalls it as "mirrored/reversed", and these makers do mirror a mark across surfaces. | Every vol. 1 glyph should be the reversed form of its vols. 2–3 counterpart with reading order reversed; one vol. 1 glyph matching unreversed refutes a whole-ring flip. | 30 min, public cover images, shape-only | unrun |
 
 ## Folded from step 2261 (lane 3) — fifteen accepted rows, none run
 

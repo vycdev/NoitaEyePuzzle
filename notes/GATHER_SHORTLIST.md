@@ -2,12 +2,12 @@
 
 ## Step 2265 refresh — the ranked twenty (December 2, 2026)
 
-Refreshed by lane 1 after folding step 2260 (twelve accepted rows), step 2261 (fifteen) and step 2265 (five), and after
+Refreshed by lane 1 after folding step 2260 (twelve accepted rows), step 2261 (fifteen) and step 2265 (seven), and after
 the review struck five of step 2262's ten. Nothing was run; **every entry below is unrun** and none is a plan. The order is
 a subjective ranking by how cheaply a row could change a conclusion, not by how likely a solution is. Four new rows enter
 from the folds — the cover ring's font-swap reading (I2265-1), the numeral-register check (I2265-2), the in-game use audit
 (I2261-15) and the incompatible-solutions census (I2261-9) — and the four they displace (I2244-12, I2244-5, I2255-8,
-I2256-15) sit below the twenty, unrun. Step 2265's other three ideas are reading comparisons and also stay below.
+I2256-15) sit below the twenty, unrun. Step 2265's other five ideas (I2265-3 to -7) are reading comparisons and also stay below.
 
 1. **I2247-6** (unrun) — The binomial rung, all 1,600 maps of `x^n(x^{41}+a)` under one declared naming with the 4/4 gate
    (1–2 h, own freeze). Still the cheapest untested *family*.
@@ -45,7 +45,7 @@ I2256-15) sit below the twenty, unrun. Step 2265's other three ideas are reading
 
 Below the twenty and still unrun: I2257-1, -2, -5, -6, -7, -9, -11, -12, -13, -14, -15, -16, -17, -18; I2258-2; I2259-1
 to -4, -6, -8, -10, -11, -13, -15, -16, -18, -19; I2262-1, -2, -4, -5, -9 (five after the review struck -3, -6, -7, -8
-and -10); I2265-3, -4, -5; I2261-1, -5, -8, -11, -13, -18, -20, -21, -22, -25, -27, -29, -31; I2260-1, -2, -4 to -9,
+and -10); I2265-3, -4, -5, -6, -7; I2261-1, -5, -8, -11, -13, -18, -20, -21, -22, -25, -27, -29, -31; I2260-1, -2, -4 to -9,
 -11 to -14; I2256-5, -6, -7, -8; I2255-4, -10, -14, -15, -16, -17, -18, -21, -22; I2244-5, -12; I2256-15; I2255-8; and
 the 2254 corpus rows T2254-1 to T2254-20, which are coverage and provenance checks rather than experiments against the
 panels.
