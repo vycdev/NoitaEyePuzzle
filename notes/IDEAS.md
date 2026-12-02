@@ -2,25 +2,31 @@
 
 **Daily summary, 2026-12-02 (step 2247, lane 1).** I read the papers behind the one-variable "short rule" ideas —
 Carlitz rank 2, the Rédei functions, the degree-7 classification and the prime-degree group lists — and found
-that the earlier gathering step had already read every one of them in full, so this sitting was a check with
-hand arithmetic rather than a first reading. No readable text appeared, because nothing was decrypted or run. The
-useful numbers are that the rank-2 family at 83 has exactly 46,321,636 members rather than the 2^31.9 the record
-had, the Rédei family has exactly 2,624 members in two different abelian groups, and the "85 maps" of the
-degree-≤5 menu are really 85 shapes each carrying a large linear orbit, about 1.9 billion permutations in all.
-Three ledger statements are corrected: a rank-2 move fixes at most 4 labels, a Rédei move at 83 can have an
-8-cycle or even a 40-cycle, and the degree row's "6.4 bits" compares shape counts against map counts.
+that the earlier gathering step had already read every one of them in full, so the first sitting was a check
+with hand arithmetic and the second added the adjacent primaries, the GAP group-library documentation and the
+lane's Finnish statistics. No readable text appeared, because nothing was decrypted or run. The useful numbers
+are that the rank-2 family at 83 has exactly 46,321,636 members rather than the 2^31.9 the record had, the Rédei
+family has exactly 2,624 members in two different abelian groups, the "85 maps" of the degree-≤5 menu are really
+five linear orbits totalling 48,016,330 permutations, and — the new find — the permutation binomials of F_83 are
+exactly 1,600 maps (2^10.64), fifteen bits below rank 2 and the cheapest untested rung. Four ledger statements
+are corrected or extended: a rank-2 move fixes at most 4 labels, a Rédei move at 83 can have an 8-cycle or a
+40-cycle, the degree row's "6.4 bits" compares polynomial counts with map counts, and the fixed-label census
+cannot be a general short-family filter because one binomial member, `x^42+2x`, fixes 42 labels; separately, the
+rank-≤1 maps already generate the whole symmetric group. The next step should run the 1,600-map binomial rung
+under a declared naming with its own freeze, before paying for rank 2.
 
 # Step 2247 — Carlitz rank 2 and the one-variable primaries (gathering)
 
 Reading only; nothing was run, fitted or measured, and no glyph was counted. Full source, information and idea
 tables are in [GATHER_2247](gather/GATHER_2247.md); receipts under `results/gather_2247_20261202/`. Twenty rows
 folded from earlier lanes: the five 2243 rows missing from its pending file (I2243-1…-5) and 2244's accepted
-rows (I2244-1…-12, -15, -16, -18). Struck rows stay out: I2243-9; I2244-13, -14, -17. Six further rows
-(I2247-1…-6) are this step's own. None of the twenty-six was run.
+rows (I2244-1…-12, -15, -16, -18). Struck rows stay out: I2243-9; I2244-13, -14, -17. Nine further rows
+(I2247-1…-9) are this step's own; the duplicate Rédei square-branch row in the first draft was removed. None of
+the twenty-nine was run.
 
 | ID | Hypothesis | Prediction for the published structure | Rough cost | Status |
 | --- | --- | --- | --- | --- |
-| I2243-1 | Fixed-label census of the observed map words: for every closed or partly closed word the record certifies, count the fixed labels and compare with the forced counts (monomial 3, Dickson `D_3(x,1)` 3, Möbius ≤3, rank-2 ≤4 after step 2247's correction, `k`-swap ≈83−2k, random ≈1). Counts are invariant under any relabelling. | If the moves are monomial or low-rank, essentially every usable word has 1–4 fixed labels; a word with, say, 20 fixed labels refutes every short algebraic family at once. | 90 min, no solver | unrun |
+| I2243-1 | Fixed-label census of the observed map words: for every closed or partly closed word the record certifies, count the fixed labels and compare with the forced counts (monomial 3, Dickson `D_3(x,1)` 3, Möbius ≤3, rank-2 ≤4 after step 2247's correction, binomial **no small bound** — `x^42+2x` fixes 42, `k`-swap ≈83−2k, random ≈1). Counts are invariant under any relabelling. | If the moves are monomial or low-rank, essentially every usable word has 1–4 fixed labels; but step 2247 showed a 20-fixed word does **not** refute every short algebraic family, because the 1,600-map binomial rung contains a 42-fixed member. The census must be used family by family. | 90 min, no solver | unrun |
 | I2243-2 | Naming-free rank bound via `s+t`: per closed word compute the moved labels `s` and nontrivial orbits `t`; `Crk ≤ s+t`. Ask whether the words are consistent with "rank ≤ 20" or sit at the generic ≈85. | A short algebraic rule forces small `s+t` for every word; the record's long open paths and many-moved-label words would then be a contradiction. | 45 min | unrun |
 | I2243-3 | Conjugacy menu test for the degree-≤5 list: ask whether any certified word is *conjugate* to a member of the 85-shape list (a cycle-type comparison, no naming). | A degree-≤5 or closed-Dickson rule predicts every word's cycle type lies in a small explicit set; a miss removes the whole degree/closed-Dickson corner at once. | 60 min | unrun |
 | I2243-4 | The 41-cycle fingerprint: build the 1,560 quadratic orthomorphisms from the index-2 criterion and record their cycle types; ask whether any observed word has type `1^k 41^m`. | An index-2 cyclotomic rule forces every nontrivial cycle to have length 41, so a word with cycles of other lengths cannot be index-2 cyclotomic. | 75 min | unrun |
@@ -43,9 +49,12 @@ rows (I2244-1…-12, -15, -16, -18). Struck rows stay out: I2243-9; I2244-13, -1
 | I2247-1 | **Rank 2 with the corrected space.** Re-cost then run the rank-2 rung under one declared naming: `2^25.47` descriptions (not `2^31.9`), the 4/4 exact-gate preflight, and a fixed-point prefilter (≤4 fixed labels). | A real ladder dies at a *later* cell than 164 with the same kind of UNSAT; an earlier death refutes the ladder, not just the rung. | 3–4 h, needs its own freeze | unrun |
 | I2247-2 | **Two-deviation test.** With one declared naming, compute each certified word's best Möbius agreement; rank 2 predicts 81 of 83 labels, rank 1 82, rank 0 83. | Rank-2 moves should show 81/83 on every defined word; a word whose best agreement is ≤78 is not rank ≤2 at all. | 90 min, needs one declared naming | unrun |
 | I2247-3 | **Rédei capacity test.** Use the 24 cycle types at 83 (8 square + 16 non-square) as a filter on the certified words. | At most a handful of the eighteen window relabellings can be Rédei by cycle type, and 24 < 27 letters, so a Rédei reading fails on capacity rather than language. | 30 min, no naming | unrun |
-| I2247-4 | **Rédei square-branch redundancy.** Drop the square-`a` branch (cycle-for-cycle the monomial family) from future Rédei screens and keep the 984-map non-square branch. | A word matching a monomial type but not a non-square Rédei type is evidence *for* a monomial rule, which no earlier screen could state. | 45 min, no naming | unrun |
-| I2247-6 | **Rédei square-branch redundancy.** The square-`a` Rédei branch is cycle-for-cycle the monomial family plus the point at infinity, so drop it from future Rédei screens and keep only the 984-map non-square branch (24 exponents × 41 non-square `a`). | A word matching a monomial type but not a non-square Rédei type is evidence *for* a monomial rule, which no earlier screen could state. | 45 min, no naming | unrun |
+| I2247-4 | **Rédei square-branch redundancy.** Drop the square-`a` branch (cycle-for-cycle the monomial family plus the point at infinity) from future Rédei screens and keep the 984-map non-square branch (24 exponents × 41 non-square `a`). | A word matching a monomial type but not a non-square Rédei type is evidence *for* a monomial rule, which no earlier screen could state. | 45 min, no naming | unrun |
 | I2247-5 | **Degree-≤7 completion priced as maps.** Build the six linear orbits (`x`, `x³`, `x⁵`, square-`a` and non-square-`a` degree 5, `x⁷`; 48,581,228 ≈ 2^25.5 maps), then test which certified words are linearly conjugate to a member. | Monomial-type words match the `x`, `x³`, `x⁵`, `x⁷` orbits; a word with a cycle length outside the divisor sets kills the whole one-variable algebraic corner. | 2 h, needs one declared naming | unrun |
+| I2247-6 | **The binomial rung, at 1,600 maps.** Run `x^n(x^{41}+a)` (`1≤n≤40`, 40 admissible `a` each; 2^10.64) as the per-letter move under one declared naming with the 4/4 gate. **Do not** use a ≤4 fixed-point prefilter: `x^{42}+2x` fixes 42 labels. | If a short algebraic rule is right, this is the cheapest untested rung; a clean UNSAT is the first count-based exclusion below rank 2, and readable text would be the answer. | 1–2 h, needs its own freeze | unrun |
+| I2247-7 | **Rank-versus-length budget.** For each certified word of length `L`, a product of `L` rank-≤2 moves has rank ≤ `2L`; the complete-mapping ≥41 dichotomy is vacuous for `L ≥ 21`. | The 25–34-glyph windows cannot be excluded by the rank bound; only closed words of length ≤ 20 can be hit, so claimed rank-2 exclusions must use agreement or fixed points. | 30 min, no naming | unrun |
+| I2247-8 | **Finnish double-letter budget.** Count adjacent equal output letters in any candidate Finnish decode; natural Finnish gives about 86 in 1,027 letters, the eyes give 0. | Every stateless per-letter candidate fails by about 86 doubles; a viable decoder needs a stateful suppression step or a non-Finnish plaintext. | 30 min, no naming | unrun |
+| I2247-9 | **Binomial count audit (precheck).** Enumerate the 1,600 pairs `(n,a)`, check each is a permutation, and check `x^{42}+2x` has type `1^42 41^1`. | Exactly 1,600 should pass, with the 42-fixed example unique; a discrepancy means the count or parity criterion is wrong and the rung is not 2^10.64. | 30 min, no naming | unrun |
 
 <!-- Step 2241 rows, lane 1, 2026-12-02. Gathering only: no test was run, nothing was measured or fitted. -->
 

@@ -4,41 +4,45 @@
 
 Re-ranked after the 2243/2244 folds and step 2247's corrections (rank 2 costs `2^25.47` not `2^31.9`, a
 rank-2 move fixes ≤4 labels, a Rédei move at 83 can have cycles of length up to 40, the Rédei family has 2,624
-maps in 24-or-fewer cycle types, and the degree-≤5 "85 maps" are 85 polynomials in only five linear classes, worth 48,016,330 ≈ 2^25.5 permutations). Order
-is plausibility × cheapness; all are unrun, and each carries its prediction in
-[GATHER_2247](gather/GATHER_2247.md#ideas), [GATHER_2244](gather/GATHER_2244.md#ideas) or
-[GATHER_2243](gather/GATHER_2243.md#ideas).
+maps in 24-or-fewer cycle types, the degree-≤5 "85 maps" are five linear orbits totalling 48,016,330, and the
+**binomial corner is exactly 1,600 maps, 2^10.64 — the cheapest untested rung**). Order is plausibility ×
+cheapness; all are unrun, and each carries its prediction in [GATHER_2247](gather/GATHER_2247.md#ideas),
+[GATHER_2244](gather/GATHER_2244.md#ideas) or [GATHER_2243](gather/GATHER_2243.md#ideas).
 
-1. **I2244-11** Kullback period scan at 83 labels, null at 1/83, `p = 2…170` (1–2 h). The cheapest test that
+1. **I2247-9** Binomial count audit (30 min, naming-free). The precheck for the new cheapest rung; must pass
+   before the rung is priced at 2^10.64.
+2. **I2247-6** The binomial rung at 1,600 maps, one declared naming, 4/4 gate (1–2 h, own freeze). The
+   cheapest untested per-letter family; do not use a ≤4 fixed-point prefilter.
+3. **I2244-11** Kullback period scan at 83 labels, null at 1/83, `p = 2…170` (1–2 h). The cheapest test that
    can still refute a short period.
-2. **I2247-4** Rédei square-branch redundancy: drop the square-`a` branch, screen only 984 non-square maps
-   (45 min, naming-free). Cheapest family filter in the list.
-3. **I2247-3** Rédei capacity: 24-or-fewer cycle types against a 27-letter alphabet (30 min, naming-free).
-   A capacity negative, not a language test.
-4. **I2244-5** Repeat-bias existence: pair-distance distribution against a state-machine null (1 h).
-5. **I2243-1** Fixed-label census of the certified words, with the corrected rank-2 bound of 4 (90 min,
+4. **I2247-4** Rédei square-branch redundancy: drop the square-`a` branch, screen only 984 non-square maps
+   (45 min, naming-free).
+5. **I2247-3** Rédei capacity: 24-or-fewer cycle types against a 27-letter alphabet (30 min, naming-free).
+6. **I2244-5** Repeat-bias existence: pair-distance distribution against a state-machine null (1 h).
+7. **I2243-1** Fixed-label census, corrected: family by family, because a binomial member fixes 42 (90 min,
    naming-free).
-6. **I2244-2** Return-distance ("hit") profile per candidate per-letter move (1–2 h).
-7. **I2244-12** Halo test three to five glyphs past each window border (1–2 h).
-8. **I2244-15** Bit-structure audit: does any partition of the 83 labels survive all eighteen relabellings
-   (1–2 h).
-9. **I2244-9** Scoring-threshold audit (Reeds unicity at 83 labels) against the record's failed screens
-   (1–2 h).
-10. **I2244-3** Menu-rejection analogue on the 246 aligned pairs (1 h).
-11. **I2243-3** Conjugacy menu test against the 86-shape degree-≤7 list (60 min, naming-free).
-12. **I2244-16** Depth-2 uniqueness arithmetic against the T52 ladder (1 h).
-13. **I2244-7** Polish-sheet shift enumeration and chaining (1–2 h).
-14. **I2243-5** The 44/41 dichotomy as an orthomorphism filter (90 min).
-15. **I2244-6** Turing odds on equality-partition agreement (2–3 h).
-16. **I2244-1** In-depth divide-and-conquer with the deck side fixed (2–3 h).
-17. **I2247-2** Two-deviation test: best Möbius agreement per word, 81/83 for rank 2 (90 min, needs one
-    declared naming).
-18. **I2247-5** Degree-≤7 completion priced as maps (six linear orbits, 2^25.5), then a conjugacy test (2 h, needs one naming).
-19. **I2244-8** Non-injective-update state prior in crib scoring (2 h).
-20. **I2247-1** The rank-2 rung at its corrected `2^25.47` with a fixed-point prefilter (3–4 h, own freeze).
+8. **I2244-2** Return-distance ("hit") profile per candidate per-letter move (1–2 h).
+9. **I2244-12** Halo test three to five glyphs past each window border (1–2 h).
+10. **I2244-15** Bit-structure audit: does any partition of the 83 labels survive all eighteen relabellings
+    (1–2 h).
+11. **I2244-9** Scoring-threshold audit (Reeds unicity at 83 labels) against the record's failed screens
+    (1–2 h).
+12. **I2244-3** Menu-rejection analogue on the 246 aligned pairs (1 h).
+13. **I2243-3** Conjugacy menu test against the 86-shape degree-≤7 list (60 min, naming-free).
+14. **I2244-16** Depth-2 uniqueness arithmetic against the T52 ladder (1 h).
+15. **I2244-7** Polish-sheet shift enumeration and chaining (1–2 h).
+16. **I2243-5** The 44/41 dichotomy as a filter (90 min; I2247-7 shows it can bite rank 1 on the windows but
+    not rank 2).
+17. **I2247-7** Rank-versus-length budget: the 25–34-glyph windows are beyond the rank bound (30 min,
+    naming-free).
+18. **I2247-8** Finnish double-letter budget: about 86 doubles expected in 1,027 letters, 0 observed (30 min).
+19. **I2244-6** Turing odds on equality-partition agreement (2–3 h).
+20. **I2244-1** In-depth divide-and-conquer with the deck side fixed (2–3 h).
 
-Beyond twenty, in rough order: I2244-10 (alphabet splitting), I2243-2 (`s+t` rank bound), I2243-4 (41-cycle
-fingerprint), I2244-4 (83-character crib), I2244-18 (framing sweep), I2247-… none left. The 2243 rows not
+Beyond twenty, in rough order: I2247-1 (rank 2 with the corrected 2^25.47 and its own freeze, 3–4 h),
+I2247-2 (two-deviation, needs a naming), I2247-5 (degree-≤7 priced as maps), I2244-10 (alphabet splitting),
+I2243-2 (`s+t` rank bound), I2243-4 (41-cycle fingerprint), I2244-4 (83-character crib), I2244-18 (framing
+sweep). The 2243 rows not
 folded here (I2243-6…-18) stay in [GATHER_2243](gather/GATHER_2243.md#ideas); I2243-6 is superseded in cost
 by I2247-1.
 

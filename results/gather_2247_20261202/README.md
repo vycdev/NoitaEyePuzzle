@@ -20,6 +20,23 @@ arithmetic in the note, and 4 MB is far below the 1 GiB scratch limit).
 | `hulpke.html` | Hulpke, *Transitive groups of small degree* | 6,456 | regenerable: `http://www.math.colostate.edu/~hulpke/smalldeg.html` |
 | `prescribed.html` | ScienceDirect S0377042713003804 (JS shell only) | 1,209,663 | not used, no body |
 
+## Second sitting, 07:42–08:51 UTC (adjacent primaries, database, Finnish)
+
+| file | source | bytes | sha256 |
+| --- | --- | --- | --- |
+| `zieve_carlitz.pdf` | Zieve, *On a theorem of Carlitz* (2013 note) | 227,874 | `6e5a553847b789a475283bd79d1c8bcdb0ecfcab951a6cc5f6229f30314ce982` |
+| `sakzad2012.pdf` | Sakzad–Sadeghi–Panario, arXiv 1011.1539v3 | 237,540 | `9fb2ddd7334b1ae99d596f9305666a215bb080e20105672760e652a9f581b8bc` |
+| `rat2503.pdf` | Garg–Hasan–Li–Kumar–Pal, arXiv 2503.20982v3 | 586,727 | `680b538e15e1329d3dc2d13617ac2ffa5c80a337d18ed91e0e93072725285442` |
+| `primgrp.html` | GAP PrimGrp 3.4.4 manual, §1.1 | 19,700 | `e1cf38d2c2c1146e6c1b0dd914ebe2f64cf49e9c82ca6a159c00ba663925d4f8` |
+| `pc_fi.html` | Practical Cryptography Finnish page | 17,607 | `83ff08ca8f3b72b42a24b01fb169edb4df451124788ed730a904318a77544a94` |
+| `fi_bigrams.txt` | its Finnish bigram counts | 7,047 | `3af008a8aad3db52a4084ce23062e76a723887ba1bc1130825eda2630d85c7ea` |
+| `stt_fi.html` | Stefan Trost Media, Finnish digrams | 16,218 | `9c4729bf8c69e1dd1ed396681c1f34f311967a4997052bb7d424c06fa79be228` |
+| `marinus2021.pdf` | Marinus et al., *Spelling in Finnish*, CC BY | 1,694,618 | `23973b6d7c9e9fb91e915076373e326fa48f666fdc07e3d9ef59512f75c82ebd` |
+| `praeger1983.pdf` | Praeger, *Finite simple groups and finite primitive permutation groups* | 416,831 | `12819912d120f71cdcb8c710ffb0603a8426d1e68faa31b8e68faa73aac105ae` |
+| `jones_zvonkin.pdf` | Jones–Zvonkin, *Groups of prime degree…* | 353,539 | `9aea9e28bd0f9d3721f3a0357aa74b3de8b33cb8f5d23cb2999c3abd4483b4d1` |
+| `fengler2018.pdf` | Fengler, MSc thesis, RWTH Aachen | 606,186 | `a5de7b4c57a360f4e91e98c3d6691f8fae5847ec87397ff3a157dae8f9910361` |
+| `pjm_binom.pdf` | Jarali–Poojary–Bhatta, 2024 binomial survey (already-held S2243-4; Thm 2.35 read this sitting) | 384,164 | `95885ed5bec3091f880483bc32222a3eaa5f73299753620bb13dd9165dc40d4b` |
+
 Extraction command for the PDFs (pymupdf, already installed in `~/eyeloop/venv`):
 
 ```
@@ -39,6 +56,21 @@ the only paper that could publish the exact rank-2 count. Four routes, all negat
 
 Recorded under "Found, not read"; the count in the note is therefore derived, not published.
 
+Second sitting (07:42–08:51 UTC) re-tried three routes for the same paper and its survey neighbours, all
+negative on 2026-12-02:
+
+5. Sabanci EPrints record 13230 — abstract confirms "results on the enumeration of permutations of `F_q` with a
+   fixed Carlitz rank" and the keyword "Stirling numbers of the first kind"; "Full text not available".
+6. CORE search for the title — Cloudflare challenge, no results body.
+7. Sabanci EPrints record 46649 (Anbar et al., *Recent developments*, 2018) — "Full text not available";
+   Springer chapter paywalled.
+
+Other new negatives, not counted: Ito, *Transitive permutation groups of degree p=2q+1* (BAMS 1963) — Project
+Euclid served an Incapsula page and AMS a bot wall; Szőnyi, *Around Rédei's theorem* (Discrete Math. 1999) —
+ACM DL Cloudflare; Encyclopedia of Mathematics, *O'Nan–Scott theorem* — 332-byte block; Hou's 2015 survey —
+ScienceDirect shell; Topuzoğlu's 2014 survey — paywalled. The Jones–Zvonkin, Praeger and Fengler bodies were
+reachable and were read as confirmations.
+
 ## Arithmetic performed (no code, hand arithmetic on published constants)
 
 ```
@@ -56,4 +88,20 @@ orbit sizes: x, x^3, x^5, x^7 -> |G|/82 = 564,898 ; each nonzero-a degree-5 clas
 degree<=5 family = 3*564,898 + 2*23,160,818 = 48,016,330   (log2 = 25.52)
 degree<=7 family = 48,016,330 + 564,898 = 48,581,228       (log2 = 25.53)
 rank-2 class factorisation: 46,321,636 / 83 = 558,092 per affine class (83 classes, IF b_2 unique)
+```
+
+Second sitting (all hand arithmetic on published statements, no enumeration):
+
+```
+binomials per n (Oliveira-Martinez, quoted as Thm 2.35 of S2243-4):
+  a-count = (q-2+(-1)^n)/2 ; q=83 -> 40 (n odd), 41 (n even)
+  the even-n extra is a=0, the monomial x^{n+41}; genuine per n = 40
+  n = 1..40 -> 20*40 + 20*40 = 1,600 ; log2 = 10.644
+  (cross-check q=7: n=1 gives 2, n=2 gives 2 genuine, total 4 = (3-1)^2)
+fixed example x^42+2x:
+  r = (2-1)/(2+1) = 1/3 ; 3 is a square mod 83 (3^4=81=-2, 3^8=4, 3^16=16, 3^32=7, 3^41=7*4*3=84=1)
+  on N: x^41=-1, f=-x+2x=x (41 fixed); on S: f=3x (ord_83(3)=41, one 41-cycle); 0 fixed
+  cycle type 1^42 41^1 ; weight 2
+rank/length:  crk(product of L rank-2 moves) <= 2L ; L=25 -> 50 >= 41 (vacuous), L<=20 for the 44/41 filter
+Finnish:      7,448,536 / 88,871,176 = 0.08381 ; 1,026 * 0.08381 = 86.0 doubles in 1,027 letters
 ```
