@@ -63,3 +63,5 @@ note and the pending rows are kept.
 Both are counted as S2240-56 and S2240-57. The STACS body is CC-BY and its numbers are quoted as
 published (`α_2 = 1.6411649…`, `α_5 = 0.302017…`, `ν_2(0) = 0.2677868`); no arithmetic on them was
 performed for the eyes.
+
+Closing samples: `2026-12-02T03:14:29Z` (commit and push of e2488698a), `date -u` each time. Scratch `generated/g2240/` deleted before the commit; nothing else removed.
