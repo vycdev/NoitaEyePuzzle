@@ -2,6 +2,25 @@
 
 Twenty-one untested ideas from the gathering notes, ranked by a judgment of plausibility and cost. The estimates include a first check and controls. This is a reading list. Reviewed through the step 2227 note (December 1, 2026), which was reading only: no page beyond 2218's fourteen was found and no display-case photograph of a donated page exists, so the order below is unchanged and nothing new qualifies as a glyph check.
 
+## Addendum after step 2235 (December 1, 2026)
+
+**New in this refresh — step 2235 (lane 1, the makers' own channels).** Five proposals from
+[GATHER_2235](gather/GATHER_2235.md#ideas); none is a glyph check. The strongest is a *dating* test that the
+step's own reading made possible, because two makers in one 2019 thread tie modding to "the secrets" being out:
+
+- [I2235-1](gather/GATHER_2235.md#ideas) **Date the modding gate against the eye claims.** Both Purho and
+  Harjola said modding would open once the secrets were out; put the modding/Lua API's public dates against
+  every community claim of an eye reading. If the API predates all claims, "the secrets" could not have meant
+  the eyes. About 1.5 hours, release notes and the community record only. *Cheapest new item between 90 and
+  120 minutes.*
+- [I2235-2](gather/GATHER_2235.md#ideas) **"Last layer" build test.** Teikari's 2014-10-24 tweet says the final
+  content pass was "all the secrets". Check whether any dated public asset list changes after the systems the
+  panels sit on. About 2 hours, public build records only.
+- [I2235-3](gather/GATHER_2235.md#ideas) **Spoiler calculus tally.** Harjola's 2010 rule (judge spoilers by
+  audience; withhold unproven design) predicts the 2019–2020 refusals track unshipped features. About 2 hours.
+
+Nothing in this refresh displaces the ranked twenty, and no item is a glyph check under 90 minutes.
+
 ## Addendum after steps 2232, 2229, 2228 and 2226 (December 1, 2026)
 
 **New in this refresh — step 2232 (lane 1, the makers and the press).** Eight proposals from

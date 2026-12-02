@@ -1,3 +1,27 @@
+<!-- Step 2235 rows, lane 1, 2026-12-01. Gathering only: no test was run, nothing was measured or fitted. -->
+
+# Step 2235 — what the makers said in their own accounts and early posts
+
+I read the makers' personal record: Olli Harjola's removed 2009–2012 development blog as archived, his 2014 and
+2019 Reddit answers, his 2024–2026 Mastodon, Petri Purho's 141 early Kloonigames posts and the archived
+@ESAdevlog Twitter timeline. None of it contains a statement about the eye messages, a glyph alphabet or a
+cipher, and no readable text appeared. The one new policy sentence is Harjola's, from the September 2019 AMA:
+modding would open "after launch when people have found some of the game's secrets", which is the same gate
+Purho described in the same thread and which we already held in Purho's words. The clearest design remark is
+older and about a different game: in October 2014 Arvi Teikari tweeted that the "very final things to make the
+game a cohesive whole" were "all the secrets and other content", so secrets were a last layer made accessible
+at the end. What comes next is to date that modding gate against the public eye-solution claims, because the
+two quotes together make it a one-hour check with a clean prediction. Detail, exact quotations and the reading
+clock: [GATHER_2235](gather/GATHER_2235.md).
+
+| ID | Hypothesis | Test or observation | Cost | Status |
+| --- | --- | --- | --- | --- |
+| I2235-1 | Both makers tie modding to "the secrets" being out, so the phrase must name a secret they expected found within months. | Build a two-column timeline: the modding/Lua API's public dates against every community claim of an eye reading. If the API predates all claims, "the secrets" in 2019 cannot have meant the eyes. | 1.5 h | unrun |
+| I2235-2 | Secrets were added as a final content pass ("very final things … all the secrets"), so panel assets should date later than the systems they sit on. | Check the dated branch/version table for the earliest build whose notes add a candidate area and whether any dated public asset list changes after it. | 2 h | unrun |
+| I2235-3 | Harjola judges spoiler harm by audience state and withholds unproven design (2010), which predicts Noita's pre-1.0 secrecy replies are about unproven work, not a sealed puzzle. | Tally the 2019–2020 "we can't say" replies against features that later shipped; a sealed-puzzle policy predicts refusals with no shipped counterpart. | 2 h | unrun |
+| I2235-4 | His words for hidden things are "easter egg" (cross-game joke) and "hidden … TODO list" (unbuilt), never a cipher. | Screen the whole maker record for those two referents; a clean zero lets future readings treat "easter egg" mentions as noise. | 1 h | unrun |
+| I2235-5 | The 2007 "one hidden extra game" joke may point to a thirteenth public 2007 release. | Check the 2007 Kloonigames list for a lost or jam release; run only if it costs minutes. | 20 min | unrun |
+
 <!-- Step 2232 rows, lane 1, 2026-12-01. Gathering only: no test was run, nothing was measured or fitted. -->
 
 # Step 2232 — what the makers told English interviewers, and what the public build record dates
