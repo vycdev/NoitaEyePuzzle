@@ -929,6 +929,16 @@ sections, which the 1943 OCR lacks.
 - **Lanaki Lectures 10–12, 14, 16–18** — fetched and keyword-screened only; no Kryha material and no further isomorph
   statement beyond the shared bibliography.
 
+**Session 6 additions to this list.**
+
+- ***Military Cryptanalysis*, Part IV (1941)** — screened at its two "progression" passages only (its §§23 and 39,
+  transposition identical beginnings/endings and ADFGVX); zero occurrences of "isomorph" in the volume. Not read as a
+  body, no row.
+- **TM 11-485 (1944), §41 and Section XII** — §41 "Progressive-alphabet systems" exists in the text layer only as a
+  table-of-contents line, and Section XII is absent from the OCR (headings X, XI, XVI recoverable). The chapter's
+  content is nevertheless not unread: the 1935 copy of the same work prints Section XII (§§59–61) and those paragraphs
+  were read in session 4.
+
 ## Session 4 · continuation reading, 15:27–15:46 UTC
 
 Fourth session; nothing already listed above was re-read. `date -u` stamps: 15:27:17 (resume), 15:28:37, 15:29:06,
