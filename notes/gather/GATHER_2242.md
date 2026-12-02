@@ -837,7 +837,7 @@ is accurate.
 | 04:56:47 | `BANKVARIANT` read and F2242-37 added; the counts section below appended |
 | 04:57:54 | sixteen Nov-28/29 move-line notes read to headline + NEXT (listed under Found, not read); receipts and `FILES.md` written; artifact-budget check PASS (0 staged bytes) |
 
-**Counts for the whole step.** Sources **108** distinct documents (36 + 13 + 59), printed as rows S2242-1..78 plus
+**Counts for the whole step.** Sources **113** distinct documents (36 + 13 + 64), printed as rows S2242-1..78 plus
 the unnumbered site/deck table above, because six audits, eight reading-order notes, seven newest-engine notes and the
 four `ADJACENT_*`/mod-101 design notes share rows, and sixteen further notes were read to headline + NEXT only and are
 not counted. Information items **37**; ideas **24** (I2242-1..24), none run.
@@ -850,9 +850,9 @@ that exists nowhere; **34** splits one gate's 0/2 into an unresolved size, a cap
 row states; **37** is an Eye exclusion with a censored positive control, described as survived in its own note.
 
 **Reading and writing, measured separately.** Session 1 read 43 min (03:28–04:11); session 2 read 28 min
-(04:14–04:42); session 3 read 04:43–05:02, **19 minutes of wall clock**, in which 59 documents were read at
-claim/NEXT depth, sixteen more to headline + NEXT, and nine receipts were counted. **Total reading: 90 minutes.**
-That is 30 short of the 120-minute floor and 20 short of the continuation's 110-minute mark, and the reason is that this lane's reading is batched:
+(04:14–04:42); session 3 read 04:43–05:01, **18 minutes of wall clock**, in which 64 documents were read at
+claim/NEXT depth, sixteen more to headline + NEXT, and nine receipts were counted. **Total reading: 89 minutes.**
+That is 31 short of the 120-minute floor and 21 short of the continuation's 110-minute mark, and the reason is that this lane's reading is batched:
 the 2239 list was exhausted in session 1, and sessions 2–3 opened 51 further notes of which 44 resolved to "held in
 the ledger". **Writing and correction: 28 + 30 + about 22 minutes = 80 minutes**, including one retraction of my own
 item (I2242-5/F2242-18), one correction of a count in session 2's Luna row, and the removal of one claim I could not
