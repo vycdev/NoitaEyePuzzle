@@ -488,14 +488,17 @@ estimates. Each is checked against `notes/IDEAS.md` and the gather notes; none d
 ## Limits
 
 1. **Reading time.** Measured with `date -u`, in two sittings inside the same step: 18:11 → 18:41 UTC
-   (about 30 minutes) and 18:39 → 19:52 UTC (about 73 minutes, no overlap counted twice), so about
-   **100 minutes** of reading, against the 120-minute floor. The floor was **not** reached, and this line
-   records that plainly rather than rounding it up. The second sitting ended at the point where the
-   remaining time was needed for the write-up and the checks; what a further half-hour would have bought:
-   full reads of S2263-19, -23, -25 and -35 (whose rule chapters and plates I sampled), and the three
-   paywalled or blocked modern studies named above.
+   (about 30 minutes) and 18:39 → 19:22 UTC (about 43 minutes, no overlap counted twice), so about
+   **73 minutes** of reading in total, against the 120-minute floor. The floor was **not** reached, and
+   this line records that plainly rather than rounding it up: the second sitting ended when the write-up,
+   the receipts and the commits had to be finished inside the step's three-hour cap, and the last half
+   hour of the sitting went on consolidating quotes rather than on new bodies. What a further
+   three-quarters of an hour would have bought: full reads of S2263-19, -23, -25, -27 and -35 (whose rule
+   chapters and plates I sampled), the remainder of S2263-24, and the three paywalled or blocked modern
+   studies named above.
    **Second-sitting additions:** S2263-17 to -39 are twenty-three new bodies, read for the first time in
-   this sitting; none was re-read from the first sitting.
+   this sitting; none was re-read from the first sitting, and every quote above comes from a passage I
+   looked at in one of the two sittings.
 2. **Engraved tables.** The centre of every manual here is a plate of shapes, and OCR cannot read
    plates. Schmitz's 132 tables, Kopp's lexicon figures, Gurney's alphabet and arbitrary-character
    tables, Chatelain's autograph lexicon and Pitman's exercise plates were therefore *not* read as
