@@ -1,8 +1,8 @@
 # GATHER 2264 — Signs that are written and not read: determinatives, classifiers and polyvalent signs
 
 Lane 3, step 2264, 2026-12-02. Read-only gathering. No test, script, score, fit, family narrowing or key was run;
-no Eye input file was opened; nothing was fitted to the eyes. The reading window ran 18:48–20:48 UTC (120 min), including fetches and refusals, with note-drafting interleaved
-from 19:55; the note was closed 20:48–21:10 UTC.
+no Eye input file was opened; nothing was fitted to the eyes. The reading window ran 18:48–20:55 UTC (127 min), including fetches and refusals, with note-drafting
+interleaved from 19:55 and a first pass of the note written at 19:55–20:20; closeout ran 20:55–21:10 UTC.
 
 Five-line summary for a non-specialist:
 
@@ -596,5 +596,5 @@ the two Wikipedia bodies, the Egyptological article (S2264-10) and the catalogue
 | 18:58–19:25 | Egyptian bodies, cuneiform bodies, ORACC sign page, Sumerogram/Heterogram, Hittite, Linear B, Anatolian |
 | 19:25–19:55 | Chinese bodies; Maya handbook, Mora-Marín, Valencia Rivera; Indus, Linear A, Cypro-Minoan, Vinča |
 | 19:55–20:20 | first draft of the note (Stages 0–5, tables) |
-| 20:20–20:48 | Rosetta, Behistun, Japanese, Dongba, Phaistos, Byblos, Cretan, Cypriot, Hurrian/Urartian, silent letters; second pass over quotations |
-| 20:48–21:10 | counts, receipts, budget check, commit |
+| 20:20–20:55 | Rosetta, Behistun, Japanese, Dongba, Phaistos, Byblos, Cretan, Cypriot, Hurrian/Urartian, silent letters, ORACC ATF; handbook glossary and dictionaries; second pass over quotations |
+| 20:55–21:10 | counts, receipts, budget check, commit |
