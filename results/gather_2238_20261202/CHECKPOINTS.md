@@ -141,7 +141,7 @@ Late additions, same sitting:
 | 02:25 | 3 | the blog's August–November 2013 archives fetched (four pages) to test whether the promised sequel exists — none |
 | 02:26 | 3→4 | Facepalm's Swapper news index fetched (empty render); Dev Diary Part 1 read from the IndieDB page; Destructoid's 2013-03-28 quote of Harjola read |
 | 02:25 | 5 | Aalto past-lectures index fetched (63,889 B); exactly two Nolla entries 2013–2021 |
-| 02:33–02:47 | 6 | note, receipts, IDEAS rows and shortlist updated; checks, commit and push |
+| 02:33–02:38 | 6 | note, receipts, IDEAS rows and shortlist updated; checks, commit and push |
 
 Corrections kept on purpose (fifth sitting):
 
@@ -154,8 +154,8 @@ Corrections kept on purpose (fifth sitting):
    I2235-1's release-note half is already counted at F2210-37 — so the mod-gate material was left to a run that
    can build the two-column timeline, and only the index work on unread maker lectures was done here.
 
-Reading span (fifth sitting): 02:23:40 → 02:47 by `date -u`, about 25 minutes of wall clock, ~18 reading.
-Whole step: 00:54:22 → 02:47 ≈ **112 minutes**, 85–90 reading; the 120-minute floor is short by about 8.
+Reading span (fifth sitting): 02:23:40 → 02:38 by `date -u`, about 15 minutes of wall clock, ~12 reading.
+Whole step: 00:54:22 → 02:38 ≈ **104 minutes**, 85–90 reading; the 120-minute floor is short by about 16.
 
 Late correction in the fifth sitting: a search for the Dev Diary Part 2 surfaced the **"What Went Wrong" post
 itself** (2015-06-14), i.e. the sequel the note had recorded as never published. F2238-39 was corrected in place
