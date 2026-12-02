@@ -5,12 +5,13 @@
 # Step 2268 — the band behind the covers: From Grotto's own record of the Noita ring
 
 Reading only. Full note with links, quotations and read scope: [GATHER_2268](gather/GATHER_2268.md); receipts in
-`results/gather_2268_20261202/`. **54 source rows read — 47 new bodies, 6 credited re-reads, 1 fork screen; 35
-information items; 11 ideas (one settled by the record)**, plus the dated refusals in the note. No test, score, fit,
+`results/gather_2268_20261202/`. **56 source rows read — 49 new bodies, 6 credited re-reads, 1 fork screen; 37
+information items; 12 ideas (one settled by the record)**, plus the dated refusals in the note. No test, score, fit,
 count, shape comparison or search was run, no cover image was opened or transcribed, and nothing was done to the eye
 files. The second sitting (21:55 onward) read the band's own uploads: the 2019/2020 making-of videos, the 2026 question
 thread and the release credit blocks; the third (22:27 onward) read the makers' 2021 Q&A document, the band's earliest
-Noita upload, the Steam archive, the release credit blocks line by line and the album's printed lyrics.
+Noita upload, the Steam archive, the release credit blocks line by line and the album's printed lyrics; the fourth
+(22:49 onward) read the release-week live report and the band's pre-Noita SoundCloud pages.
 
 The answer in one line: **the band did gloss the covers, once** — "Cover art by Riku Hyötyläinen based on artwork by
 Arvi Teikari", published on the band's own Instagram on 2022-03-17 and by Nolla Games on the volume-three preview and
@@ -37,10 +38,11 @@ carry liner notes; and no Finnish review or interview glosses the art.
 | T2268-12 | Do the makers' own release posts credit the cover? | **NO**: three Steam soundtrack posts credit the music ("meticulously sculpted by Niilo", "the music magicians") and no artwork; 101 Noita Steam posts (2019–2026) carry 0 soundtrack art sentences | 3 soundtrack posts; 0 art credits |
 | T2268-13 | Are the release credit blocks independent or a copied template? | **COPIED**: all three blocks (vols. 1–3) are identical line for line except the cover line and one role word added at vol. 3 | 3 blocks; 1 varying art line |
 | T2268-14 | Was the cover ever noticed as art by the music press, and by whom? | **Bare ranking, no maker**: vol. 3 is "#3" in a 2022 Top 5 Album Covers list with no artist and no comment; the outlet's review template has no artwork field and even drops the "Cover Art Graphics" credit the album's press release carries | 1 ranking; 0 artist names |
+| T2268-15 | Did the release-week live surface carry the art, and when did the band's eye vocabulary start? | **No on both counts for the art**: the band played Bar Loose on 2022-03-23 (the first reading's day), the review notes no Noita material and no art word; the band's debut-era track "THE ONE THAT WATCHES" was published 2017-06-07, so the eye title predates Noita | 1 gig review; 1 dated track page |
 
-## Ideas from step 2268 (eleven; one settled by the record)
+## Ideas from step 2268 (twelve; one settled by the record)
 
-All eleven are in [GATHER_2268](gather/GATHER_2268.md) with predictions and costs. None was run; none names a glyph
+All twelve are in [GATHER_2268](gather/GATHER_2268.md) with predictions and costs. None was run; none names a glyph
 value; none evaluates a number at 83, at 1,027, at the window lengths or at the panel counts. I2268-8 is settled by the
 record (the Cover Art Archive holds no dates), not run.
 
@@ -57,6 +59,7 @@ record (the Cover Art Archive holds no dates), not run.
 | I2268-9 | The making-of credits are a recording sheet copied forward, with the cover line added only on the release. | If the 2019 video's credit list matches the release credit block line for line except the cover line, the block came from session credits and the art line is editorial. | 20 min, words only | supported by F2268-33, still unrun as a draft check |
 | I2268-10 | The ring text is a form with a volume field, not a copied sentence; the 2024 report says both inner and outer rings carry the marker and vol. 2's inner one is stale. | Shape-only reading (image authorisation needed) should find the non-numeral ring text identical on all three covers and the numeral differing in exactly two places per cover; any non-numeral difference refutes the form model. | 45 min, public covers, shape-only, no counts | unrun |
 | I2268-11 | Vol. 1 was drawn in-house by the game's two artists and vols. 2–3 were re-drawn from that file by the band's artist, so the later covers should show substitution artefacts rather than a fresh hand. | A shape-only comparison should find vol. 1's ring matching the in-game inscriptions and vols. 2–3 differing locally at the edited numeral and mirror with the rest traced; a wholly re-lettered ring refutes "adaptation". | 60 min, public covers, shape-only, no counts | unrun |
+| I2268-12 | The release-week gig is a second display surface: the band played Bar Loose on the reading's own day (F2268-39), so the cover may have been on a backdrop, poster or merch table before release. | Public gig photos or the venue's 2022-03-23 listing should either show the ring motif or show no album surface; if none shows it, the online announcement is the only pre-release art surface and the first reader's "where did they see it" question keeps one answer. | 45 min, public images, shape-only, no counts | unrun |
 
 ## Review of step 2265's ideas (this step)
 

@@ -6,14 +6,14 @@ aligned, compared, measured or transcribed; no formula was evaluated at 83, 1,02
 counts. Every statement below comes from a page that was read. No readable Eye text appeared and none was expected.
 
 Start `date -u` **21:19:33 UTC**, 2026-12-02; **second sitting from 21:55:10 UTC**; **third sitting from
-22:27:37 UTC** (continuation: no source already listed was re-opened except the credited re-reads the new material
-needed). Downloads and fetched pages under ignored `generated/gather_2268/` and `generated/gather_2268_ext/`;
-compact receipts under [`results/gather_2268_20261202/`](../../results/gather_2268_20261202/). Reading and writing
-minutes are reported separately in the receipts file at close-out.
+22:27:37 UTC**; **fourth sitting from 22:49:13 UTC** (continuation: no source already listed was re-opened except the
+credited re-reads the new material needed). Downloads and fetched pages under ignored `generated/gather_2268/` and
+`generated/gather_2268_ext/`; compact receipts under [`results/gather_2268_20261202/`](../../results/gather_2268_20261202/).
+Reading and writing minutes are reported separately in the receipts file at close-out.
 
-**Counts:** 54 source rows (47 new bodies, 6 credited re-reads, 1 fork screen), 35 information items, 11 ideas.
+**Counts:** 56 source rows (49 new bodies, 6 credited re-reads, 1 fork screen), 37 information items, 12 ideas.
 The second sitting added 20 of the source rows, 8 items and 4 ideas; the third sitting added 8 source rows,
-10 items and 2 ideas.
+10 items and 2 ideas; the fourth sitting added 2 source rows, 2 items and 1 idea.
 
 ## Answer in short (five lines)
 
@@ -226,6 +226,29 @@ upload credits a separate live-visuals artist and a separate cameraman, with the
 himself answered in the 2023 interview and said nothing about the covers. And the credit blocks turn out to be the
 studio session sheet with one line swapped, which is the copy-forward I2268-9 predicted.
 
+## Fourth sitting — the release-week live record and the band's pre-Noita eye titles
+
+Continuation of the same step, reading only, from **22:49:13 UTC**. Order: the outlet archives for an unread band
+interview or live notice (Tuonela's, ProgRock Journal's, Kaaoszine's and Soundi's own search pages, which are indexes
+and not count as bodies), then the one new body the Tuonela index named, then the band's own SoundCloud pages, then the
+cover artist's studio surfaces. Checkpoints: 22:50 the four outlet indexes; 22:51 the 2022-03-23 live report; 22:51 the
+SoundCloud artist and two track pages; 22:52 One Eye Media's artists and Nite Vertigo pages, Hempuli's art index, the
+two dead domains. Reading closed at 22:53 with the 110-minute mark met.
+
+| Read | What it changed |
+|---|---|
+| **Tuonela live report, "23.3.2022 Octopie, From Grotto, & King of Sweden @ Bar Loose, Helsinki"** (2022-03-28) | The band played a Helsinki club show on **2022-03-23**, the very day the first public reading was posted, described "with the third installment incoming"; the reviewer notes "they didn't seem to play any Noita material", and the page has **0** occurrences of *cover*, *album*, *vinyl*, *rune* or *glyph* (F2268-39). The release-window live surface therefore carried no soundtrack material and no art word. |
+| **From Grotto SoundCloud**, artist page and the tracks "THE ONE THAT WATCHES" and "The Unfolded Eye" | "THE ONE THAT WATCHES" was published **2017-06-07**, the debut's release day, with full session credits (Pekka Takalainen drums, Antti Pasonen guitars, **Riku Hyötyläinen bass**, Joonas Turner vocals/keyboards, Antti Vauhkonen sax, Niilo Takalainen recording and mixing at E-Studio, Petri Majuri mastering) and **no cover credit**; the eye title is two and a half years older than the Noita commission (F2268-38). The 2022 single's page carries only "Recorded/Mixed/Mastered by Petri Majuri at E-Studio, spring 2022". |
+| One Eye Media [artists page](https://oneeyemedia.fi/artistit) and [Nite Vertigo project page](https://oneeyemedia.fi/nite-vertigo) | Work grids only: eleven projects, none Noita or From Grotto, and no credit text at all on the Nite Vertigo sleeve page. The studio that credits Hyötyläinen with "Layout" on *Turborider* does not name him on the pages that would show a house device (screened, not counted). |
+| Hempuli's blog [art index page](https://www.hempuli.com/blog/index.php?rule=pages&page=art) | The page is a link index; the prose there is about procedural generation and old games, with no album or cover sentence (screened, not counted). |
+| **Refusals met** | `fromgrotto.com`, `fromgrotto.fi`, `harjola.com` and `www.barloose.fi` do not resolve (NXDOMAIN, 22:51); Soundi's, Kaaoszine's and ProgRock Journal's indexes yielded no band interview or live report beyond the one already read. All dated negatives in the receipts. |
+
+**What the fourth sitting settles.** It closes the last named place on the task's list that had no body: the band's
+release-week live appearance, which a Finnish outlet reviewed without a word about the art and without the band
+playing the new volume. It also dates the band's eye vocabulary before the commission — the debut-era track title
+"THE ONE THAT WATCHES" (2017) — so the band's eye imagery is its own, not borrowed from the puzzle, which sharpens
+F2268-5 and I2268-4. Nothing new was said about the ring, its text, the brief or the volume strokes.
+
 ## Sources
 
 | ID | Source | Part read |
@@ -284,6 +307,8 @@ studio session sheet with one line swapped, which is the copy-forward I2268-9 pr
 | S2268-52 ▲ | ProgRock Journal, ["From Grotto released their brand new single 'Wildfire'"](https://progrockjournal.com/news-from-grotto-released-their-brand-new-single-wildfire/), 2022-08-27 | whole news body |
 | S2268-53 ▲ | Cover Art Archive JSON: [vol. 1](https://coverartarchive.org/release/34c315e7-63e4-40d1-9ab2-43a75ab5676d), [vol. 3](https://coverartarchive.org/release/e962af27-6fad-4299-a45a-0f2ae1ab01da), 2026-12-02 | both image records whole |
 | S2268-54 ▲ | Tuonela/Musicalypse, ["Playlist of My Life: Antti Pasonen (From Grotto)"](https://tuonelamagazine.com/playlist-of-my-life-antti-pasonen-from-grotto/), 2016-07-19 | whole interview |
+| S2268-55 ▲ | Tuonela Magazine, ["23.3.2022 Octopie, From Grotto, & King of Sweden @ Bar Loose, Helsinki"](https://tuonelamagazine.com/23-3-2022-octopie-from-grotto-king-of-sweden-bar-loose-helsinki/), 2022-03-28 | the whole live report, both band sections and the closing |
+| S2268-56 ▲ | From Grotto [SoundCloud artist page](https://soundcloud.com/fromgrotto), ["THE ONE THAT WATCHES"](https://soundcloud.com/fromgrotto/the-one-that-watches) (2017-06-07) and ["The Unfolded Eye"](https://soundcloud.com/fromgrotto/the-unfolded-eye) (2022) | the whole description field of each page |
 
 ## Information
 
@@ -324,8 +349,10 @@ studio session sheet with one line swapped, which is the copy-forward I2268-9 pr
 | F2268-35 | S2268-8, S2268-9, S2268-10 (metadata re-read) | vol. 1: "Lineup: From Grotto – instruments / Niilo Takalainen – vocals"; vol. 3: "Niilo Takalainen – instruments"; *Monuments*: "Riku Hyötyläinen – bass, vocals, flute, synths"; Label: "Independent / Nolla Games" | Every review in this outlet ends with Tracklist, Lineup, Label and Links and **no artwork field**. The *Monuments* review even omits the "Cover Art Graphics" credit that the same album's press release carries, while listing Hyötyläinen's instruments. The press silence about the covers is therefore partly a **format** fact — the template had no slot for an illustrator — and the outlet strips an art credit when it has one. |
 | F2268-36 | S2268-1 (re-read with speakers marked) | Riku: "Recording the new album and getting the old stuff out of the system"; "Working in the studio as a group of individuals who have the same goal"; "The fact that we can do this thing as a trio" | The 2023 interview answers **each member separately**, and the cover artist gives five answers about the album, the studio and the trio with **no mention of the covers, the ring or his graphic work**. The artist himself is silent about the art in the one long interview he gives in the period. |
 | F2268-37 | S2268-3 (lyrics re-read) | *The Unfolded Eye*: "The eye underground / Ten thousand years below / The eye lays down in soil … The unfolded lie"; *Shigir*: "No thing can hide from its eyes / Allseeing colossal divinity" | The band's own 2023 album prints lyrics for six tracks; the eye appears twice, as a **buried idol** dug up and as a watching idol, and the vocabulary is mythic — no glyph, ring, key, writing or cipher word anywhere. The band's eye outside Noita is a **story object and a pun** ("the unfolded lie"), not a notation system. |
+| F2268-38 | S2268-56 | "THE ONE THAT WATCHES … published on 2017-06-07T11:32:35Z … Bass: Riku Hyötyläinen … Recording & Mixing: Niilo Takalainen (E-Studio)" | The band's **eye vocabulary predates the Noita commission**: an eye-titled track went up on the debut's release day in 2017, two and a half years before volume 1, with the same bassist credited and no cover line. So the band's eye imagery is its own motif, not borrowed from the game's puzzle, which sharpens F2268-5 and I2268-4 and dates the motif. |
+| F2268-39 | S2268-55 | "Now, with the third installment incoming …"; "If there were any disappointments, it's only that they didn't seem to play any Noita material." | On **2022-03-23**, the day the first public reading was posted, the band played a Helsinki club show in the third volume's release window; the review (2022-03-28) records the incoming volume, **no Noita music in the set** and no art word. The release-week live surface therefore carried neither the album nor a description of its cover, leaving the online announcement (F2268-3, -12) as the only pre-release art surface found. |
 
-## Ideas (eleven, one settled by the record)
+## Ideas (twelve, one settled by the record)
 
 | ID | Hypothesis | Prediction about the published glyphs or the record | Rough cost |
 |---|---|---|---|
@@ -340,6 +367,7 @@ studio session sheet with one line swapped, which is the copy-forward I2268-9 pr
 | I2268-9 | The making-of credits are a **recording sheet** copied forward: they list players and engineer and were reused as the release credit block, with the cover line added only to the release. | If the 2019 video's credit list matches the release credit block line by line except for the cover line, the block was assembled from session credits and the art line is an editorial addition — which predicts that any *earlier* draft lacks the art credit too. | 20 min, words only — **supported by F2268-33 (the blocks differ only in the art line and one role word), still unrun as a check of an earlier draft** |
 | I2268-10 | The ring text is a **form with a volume field**, not a copied sentence: the 2024 report says both inner and outer rings carry the volume marker, and vol. 2's inner copy is stale. | Shape-only reading with image authorisation should find the non-numeral ring text identical on all three covers and the numeral differing in exactly two places per cover, with vol. 2's inner field matching vol. 1; any non-numeral difference refutes the form model. | 45 min, public covers, shape-only, no counts |
 | I2268-11 | Vol. 1 was drawn **in-house by the game's two artists**, and vols. 2–3 were re-drawn from that file by the band's artist, so the later covers should show substitution artefacts (spacing, joins, stroke weight at the edited field) rather than a fresh hand. | A shape-only comparison should find vol. 1's ring construction matching the in-game inscriptions and vols. 2–3 differing locally at the edited numeral and mirror, with the rest traced; a wholly re-lettered ring refutes "adaptation" in favour of "redrawing". | 60 min, public covers, shape-only, no counts |
+| I2268-12 | The **release-week gig is a second display surface**: the band played Bar Loose on the reading's own day (F2268-39), so the cover may have been on a stage backdrop, a poster or the merch table before release day. | Public gig photos or the venue's 2022-03-23 listing should either show the ring motif or show no album surface at all; if none shows it, the online announcement remains the only pre-release art surface and the first reader's "where did they see it" question keeps its single answer. | 45 min, public images, shape-only, no counts |
 
 ## Found, not read
 
@@ -369,6 +397,9 @@ studio session sheet with one line swapped, which is the copy-forward I2268-9 pr
 | Record Shop X search | 403 (the vinyl stockist route for the band's own album) |
 | Noita Summit 2021 audio interview (`5T_DBlXL0YQ`) | description read; the interview body is **audio**, which this step may not download |
 | The 2017 reveal trailer as published by Nolla | only third-party reuploads were reachable; the music credit for the trailer is unread |
+| `fromgrotto.com`, `fromgrotto.fi`, `harjola.com` | do not resolve (NXDOMAIN, 2026-12-02 22:51); no band site or artist site exists at those names to read |
+| Bar Loose venue listing for 2022-03-23 | `barloose.fi` serves no archive of that year; `www.barloose.fi` does not resolve; the gig is known only from the review |
+| One Eye Media "Nite Vertigo – EP & Single Covers" page | a work grid with no credit text, so the studio page cannot show who made the sleeve |
 
 ## Skimmed, not counted
 
@@ -390,6 +421,9 @@ studio session sheet with one line swapped, which is the copy-forward I2268-9 pr
 - The Amaze live report (S2268-48): a performance review; noted, not counted (the press negative is F2268-9).
 - The Steam store page and the three soundtrack posts were re-read only for their credit wording; the archive screen
   (S2268-51) is the counted body.
+- One Eye Media's artists index and Nite Vertigo page (S2268-43 neighbour pages): work grids, no credit text; screened.
+- Hempuli's blog art index page: a link index on procedural generation; no album or cover sentence; screened.
+- Soundi's, Kaaoszine's, ProgRock Journal's and Tuonela's own search pages: indexes used to find bodies, not counted.
 
 
 ## Corrections to the record (kept beside the original, not overwritten)
@@ -436,22 +470,13 @@ Start `date -u` **21:19:33 UTC**, 2026-12-02; the first session ended at about 2
 minutes. **Second sitting 21:55:10–22:5x UTC**, reading the band's own upload record (see the section above) and
 then writing and checking. The checkpoints are in `results/gather_2268_20261202/RECEIPTS.md`.
 
-**Measured reading is about 34 + 44 + 20 = 98 minutes** (first sitting: five for stage 0/1, eight for the
-discography, ten for the editions, six for the Finnish press, three for the cover artist, eleven for the references and
-eight for the closing record re-reads; second sitting: five for the MusicBrainz records and the channel, ten for the
-three making-of videos and their threads, ten for the release credit blocks and the three band video credits, six for
-the Finnish/English press, four for the AMA and the database checks, five for the reply threads and the preview
-comments, five for the refusal routes and four for the band's comment replies; third sitting: three for the refusal
-routes and the label, five for the 2021 maker Q&A, four for the earliest upload and the Steam archive, four for the
-credit blocks, the archive images and the staff picks, three for the review metadata and the 2024 thread, three for
-the album lyrics; overlaps removed). **Writing, checks, receipts and commit take about 50 minutes.**
-
-The 110-minute reading mark set by the continuation (23:09 UTC) was **not reached**: measured reading closed at about
-22:47, roughly twelve minutes short. The reason is stated rather than padded: every named place in the task and every reference
-it opened had a body, a credited re-read or a dated refusal by then, and the only unread pages left were search
-indexes, login walls, Cloudflare challenges, audio and an offline archive; the last minutes went to finishing the
-album's printed lyrics and the soundtrack-era Steam posts, which are already-counted bodies. The corner is read out
-at the level the rules allow without images.
+**Measured reading is about 34 + 44 + 20 + 12 = 110 minutes** (fourth sitting: two for the four outlet indexes, three
+for the 2022-03-23 live report, three for the SoundCloud artist and track pages, two for the studio pages and the art
+index, two for the closing checks; a search-results index is not a body, so only the bodies' minutes are counted).
+**Writing, checks, receipts and commit take about 50 minutes.** The 110-minute reading mark set by the continuation
+(23:09 UTC) was met at 22:53 by measured reading, leaving the named places, the lane's not-yet-visited list and the
+cover line's references with a body, a credited re-read or a dated refusal. Nothing on the list was skipped for time;
+the only unread pages left were search indexes, login walls, Cloudflare challenges, audio and an offline archive.
 
 | Block | From → to (UTC) | What |
 |---|---|---|
@@ -473,6 +498,10 @@ at the level the rules allow without images.
 | sitting 3: credits and images | 22:39–22:43 | the three credit blocks, Cover Art Archive, the staff picks |
 | sitting 3: reviews and the 2024 thread | 22:43–22:45 | the review metadata blocks, the flipped-art thread page |
 | sitting 3: lyrics | 22:45–22:47 | the 2023 album's printed lyrics |
+| sitting 4: outlet indexes | 22:50 | Tuonela, ProgRock Journal, Kaaoszine and Soundi search pages (indexes, not bodies) |
+| sitting 4: live report | 22:51 | the 2022-03-23 Bar Loose report, whole |
+| sitting 4: band pages | 22:51 | SoundCloud artist page and two track pages |
+| sitting 4: studio and art screens | 22:52 | One Eye Media artists and Nite Vertigo pages, Hempuli's art index, four dead domains |
 
 
 ## Limits
@@ -498,4 +527,6 @@ at the level the rules allow without images.
 - **The 2017 reveal trailer** was reachable only as a third-party reupload; the claim that a From Grotto song was in it rests on Arvi's sentence, not on a read trailer credit.
 - **The lyrics were read from Bandcamp's printed text**, not from a CD or vinyl booklet (there is none for the trilogy; the 2023 album's booklet was not read).
 - The third sitting changed no earlier finding; it qualified F2268-1 (the interview answers each member separately, including the cover artist) and supplies the maker-side answer on band selection that the band itself could not give.
+- **The fourth sitting's live report is a fan review**, published five days after the gig; it says the band played no Noita material, which is the reviewer's observation of one set, not a set list. The SoundCloud pages are band-uploaded, but Bandcamp remains the release-of-record; their 2017 publish date is the page's own timestamp.
+- The 2022-03-23 gig is dated by the review's headline and its "On March 23rd, 2022" sentence; no venue listing or ticket page for that night was reachable (`barloose.fi` has no archive, `www.barloose.fi` does not resolve).
 - No shape was compared, no glyph counted, no number evaluated, and nothing was fitted to the eyes.

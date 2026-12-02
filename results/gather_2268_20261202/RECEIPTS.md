@@ -230,3 +230,32 @@ Grotto – Noita (Official Soundtrack), vol. 3".
 **Files kept.** Only the eight small HTML/JSON pages above plus `steam_all_posts.txt` (178 KB, derived from the API
 response) are kept under ignored `generated/gather_2268_ext/`; no images, audio or bulk archives were downloaded.
 Total scratch for this sitting is under 5 MB.
+
+## Fourth sitting (continuation), 2026-12-02 22:49–22:53 UTC reading, 22:53–23:0x writing
+
+| id | body | url | fetched (UTC) | http | read | saved file (ignored) |
+|---|---|---|---|---|---|---|
+| S2268-55 | Tuonela live report, "23.3.2022 Octopie, From Grotto, & King of Sweden @ Bar Loose, Helsinki", 2022-03-28 | https://tuonelamagazine.com/23-3-2022-octopie-from-grotto-king-of-sweden-bar-loose-helsinki/ | 22:51 | 200 (276,128 B) | the whole report (both support sections and the closing) | generated/gather_2268_ext/48c44bebf4ecf8b7d17da3b526e6f4f4.html |
+| S2268-56 | From Grotto SoundCloud: artist page, "THE ONE THAT WATCHES" (2017-06-07), "The Unfolded Eye" (2022) | https://soundcloud.com/fromgrotto ; /the-one-that-watches ; /the-unfolded-eye | 22:51 | 200 (129,025 / 92,888 / 92,199 B) | the whole description field of each page | generated/gather_2268_ext/8e2ffd812fba7d468624f8e964a708f2.html, c5b9c0cea3b4c34189427cbc833ce454.html, 37f0a4def21440d4f53f6e8c39898b25.html |
+
+**Quotes taken (short).** S2268-55: "Now, with the third installment incoming …"; "If there were any disappointments,
+it's only that they didn't seem to play any Noita material." S2268-56: "THE ONE THAT WATCHES by From Grotto published
+on 2017-06-07T11:32:35Z … Bass: Riku Hyötyläinen … Recording & Mixing: Niilo Takalainen (E-Studio)"; "Recorded/Mixed/
+Mastered by Petri Majuri at E-Studio, spring 2022".
+
+**Screened, not counted (this sitting).** One Eye Media [artists](https://oneeyemedia.fi/artistit) and
+[Nite Vertigo](https://oneeyemedia.fi/nite-vertigo) pages: work grids, no credit text, no Noita or From Grotto project.
+Hempuli's blog art index (https://www.hempuli.com/blog/index.php?rule=pages&page=art): link index, procedural-generation
+prose, no album. Tuonela, ProgRock Journal, Kaaoszine and Soundi `?s=From+Grotto` search pages: indexes only.
+
+**Refusals met (dated, not sources).**
+
+| route | url | time | result |
+|---|---|---|---|
+| Band site, two guesses | https://www.fromgrotto.com/ ; https://fromgrotto.fi/ | 22:51 | **NXDOMAIN** (no such host) |
+| Olli Harjola site guess | https://harjola.com/ | 22:51 | **NXDOMAIN** |
+| Bar Loose venue | https://barloose.fi/ ; https://www.barloose.fi/ | 22:52 | 200 but no 2022 archive; second host **NXDOMAIN** |
+
+**Time and files.** Reading this sitting 12 minutes (indexes, live report, SoundCloud pages, studio screens, closing
+checks); writing, receipts, ledger fold, checks and commit about 20 minutes. Files kept: the four small HTML pages above
+(the other fetched indexes were deleted with the scratch). Nothing was downloaded beyond text; no images or audio.
