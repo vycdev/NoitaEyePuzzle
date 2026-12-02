@@ -1,6 +1,52 @@
 # Gathering shortlist · December 2, 2026
 
-## Step 2259 refresh — the ranked twenty (December 2, 2026)
+## Step 2262 refresh — the ranked twenty (December 2, 2026)
+
+Refreshed by lane 1 after folding steps 2257 (fifteen accepted rows) and 2258 (two) and after aligning step 2259 to its
+review (thirteen). Nothing was run; **every entry below is unrun** and none is a plan. The order is a subjective ranking by
+how cheaply a row could change a conclusion, not by how likely a solution is. Two new rows enter from the fold: the
+positional-exclusion test (I2258-1) and the offset-common-factor test (I2257-10). The step-2262 reading added no experiment
+that displaces any of them; its three ideas are reading and shape comparisons and stay below the twenty.
+
+1. **I2247-6** (unrun) — The binomial rung, all 1,600 maps of `x^n(x^{41}+a)` under one declared naming with the 4/4 gate
+   (1–2 h, own freeze). Still the cheapest untested *family*.
+2. **I2246-1** (unrun) — One shared value between two letter-moves kills every Latin-square description at once (25 min).
+3. **I2246-15** (unrun) — Parker fixed-label and cycle-type census: exactly one fixed label and one shared cycle type, or
+   the whole diagonally-cyclic family dies (25–30 min).
+4. **I2258-1** (unrun) — Positional exclusion: no trigram's first two eyes are both left or both down; ten specific
+   absent trigrams are predicted if the 2023 remark holds (15 min, naming-free).
+5. **I2256-2** (unrun) — Orientation and mirror test: marks are the same upside down and mirrored, scripts are not
+   (30–45 min, shape-only).
+6. **I2247-3** (unrun) — Rédei by cycle type against a 27-letter alphabet (30 min, naming-free). Capacity, not language.
+7. **I2257-10** (unrun) — Cyclic irregular progression: the eighteen windows' pairwise offsets share a common factor if the
+   cycle has length L; coprime or scattered offsets refute it (45 min, bookkeeping).
+8. **I2244-11** (unrun) — Kullback period scan at 83 labels over `p = 2…170` with a 1/83 null (1–2 h).
+9. **I2247-4** (unrun) — Rédei non-square branch only, 984 maps (45 min, naming-free).
+10. **I2246-2** (unrun) — Ratio cycle type: under the isolinear reading every ratio is a single 83-cycle (45–60 min).
+11. **I2256-1** (unrun) — Shape-frequency profile as a system fingerprint: mark pools are skewed with a stable rank order,
+    scripts are flat (45 min, descriptive).
+12. **I2255-9** (unrun) — Nine messages as nine restarts of one state, exact-equality statistic only (1 h).
+13. **I2255-7** (unrun) — Two independent alignments implying different periods force their gcd (45 min, bookkeeping).
+14. **I2244-5** (unrun) — Repeat-bias existence test against a no-near-identity state-machine null (1 h).
+15. **I2244-2** (unrun) — Return-distance ("hit") profile per candidate move; a minimum return distance of 2–6 would
+    contradict every stateful story the record holds (1–2 h).
+16. **I2255-20** (unrun) — No legibility gradient: on the best near-miss keys the far-end legibility stays at chance
+    (1–2 h, re-scores existing near misses only).
+17. **I2256-15** (unrun) — Split-record (tally) test: two halves of one record differ like noise; a text differs
+    meaningfully (1 h, with null).
+18. **I2255-8** (unrun) — Monotone relabelling is the expensive hypothesis: survive order-preserving relabelling first and
+    the exception is a permutation rather than a shift (1 h, naming-free).
+19. **I2244-12** (unrun) — Halo test three to five glyphs past each window border (1–2 h).
+20. **I2256-3** (unrun) — Nesting test: marks form base-plus-one-stroke families; designed scripts do not (1–2 h,
+    shape-only).
+
+Below the twenty and still unrun: I2257-1, -2, -5, -6, -7, -9, -11, -12, -13, -14, -15, -16, -17, -18; I2258-2; I2259-1
+to -4, -6, -8, -10, -11, -13, -15, -16, -18, -19 (thirteen after the review); I2262-1, -2, -3; I2256-5, -6, -7, -8;
+I2255-4, -10, -14, -15, -16, -17, -18, -21, -22; and the 2254 corpus rows T2254-1 to T2254-20, which are coverage and
+provenance checks rather than experiments against the panels.
+
+
+## Step 2259 refresh — the ranked twenty (December 2, 2026) — **superseded by the step-2262 refresh above**
 
 Refreshed after the lane-1 fold of steps 2254 and 2255 and after the step-2256 review struck nine of its own rows. The
 step-2259 reading (makers' earlier-game scripts) added no new experiment, so the order changes only where a struck row

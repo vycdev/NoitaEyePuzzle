@@ -93,7 +93,8 @@ def main():
         if not OUTPUT.exists() or OUTPUT.read_text(encoding='utf-8') != html:
             raise SystemExit('research-map.html is stale; run python scripts/build_research_map.py')
     else:
-        OUTPUT.write_text(html, encoding='utf-8', newline='\n')
+        with OUTPUT.open('w', encoding='utf-8', newline='\n') as fh:
+            fh.write(html)
     print(json.dumps({'status': 'PASS', 'output': OUTPUT.name, **summary}))
 
 

@@ -1,0 +1,358 @@
+# Gather 2262 — the makers after 2019: ESA 2, Baba's later packs, Noita's official art and audio
+
+Lane 1. **Gathering only.** Nothing was fitted, scored, counted or measured against the eyes; no script, test, score,
+simulation, count or search was run; no Eye input file was opened or hashed; no glyph was counted; no game was downloaded,
+installed, launched or opened; no binary, asset or save was read; no audio was downloaded; nothing was posted, logged in or
+purchased; nobody was contacted. Every number below is either printed by a source or is a count of what I read. There is
+**no arithmetic at 83, at 1,027, at the window lengths or at the panel counts**: the one place a source prints a
+cipher-adjacent figure it is quoted as printed and labelled. No readable Eye text appeared, and none was expected from a
+reading step.
+
+**Question.** What writing, notation or eye imagery do the makers' post-2019 works carry — ESA 2, Baba Is You's later level
+packs and editor content, Noita's official soundtrack and art pages, and the makers' 2024–2026 public statements — and does
+any of it reuse or explain the eye glyphs, a key, or a puzzle device the record lacks?
+
+Clock: start **2026-12-02 17:19:55 UTC**, hard stop **20:19:55 UTC**, with a 120-minute reading floor and a 180-minute
+stop. Clock samples, the reading/writing split and the shortfall against the floor are in
+[`CHECKPOINTS.md`](../../results/gather_2262_20261202/CHECKPOINTS.md). Readings were taken one or two requests at a time
+with a generic client name and pauses; refusals are dated in [`ROUTES.md`](../../results/gather_2262_20261202/ROUTES.md).
+
+## Answer in short
+
+**1. ESA 2 has no public writing of any kind, and the record can now say so with a route.** The sequel is in development
+since 2016 and still unreleased: the community wiki page is a 38-word stub last edited 2023-02-04 ("It takes place at a
+different station around the same time as ESA 1"); the public Steam store search returns exactly three Environmental
+Station Alpha items (the game, a demo, a soundtrack) and **no sequel**; and the maker's own blog has **eleven** posts
+carrying the ESA 2 tag across the whole archive, every one of them progress news. The earliest dated expectation is a
+store post: "I had hoped to get these things handled together with the release of ESA2" (2024-02-01); the latest is
+"ESA2 trundles along and I'm even getting to the end of a new area" (2026-10-14). The only public sentence about the
+sequel's *writing* is the already-credited line that "the terminals and the bestiary concepts have appeared in ESA 2's
+iterations" ([F2259-24](GATHER_2259.md#information)). So the sequel neither extends nor bounds the script practice: it is
+undocumented, and no script, alphabet or puzzle has been shown.
+
+**2. Baba Is You after 2019 adds content but no invented writing.** The free editor update of 2021-11-17 shipped two
+official packs: **Museum** (89 levels: "cut content from the main game and previous revisions of levels … also includes
+developer commentary", already sampled at [S2259-12](GATHER_2259.md#sources)) and **New Adventures** (162 levels, "mainly
+revolves around previously unused words"). Its new words are ordinary English rule words — `SEEING`, `YOU2`, `GROUP2`,
+`3D`, `BOOM`, `PLAY`, `FOLLOW`, `NEXTTO` — and `SEEING` is defined geometrically ("active if there is a Y any number of
+spaces in front of X … in a straight line only"). What the packs hide is **rules and map structure**, not text: "The rules
+in those levels are mostly hidden" (Babarcade), and a level map carries "a `style` of hidden or visible" per path record.
+The packs' secrets are extra levels — *House House* "is unlocked by winning Treehouse" — and the editor polices the
+vocabulary: an upload "is refused outright if the level uses any sprite or name not normally in the game". A dated player
+guide describes the pack the same way: levels "which feature words or ideas that Hempuli had thought up for the original
+game but never used".
+
+**3. The find: Noita's official album art carries a cipher, and it is the rune script with a shipped key.** All three
+official soundtrack volumes (2019-09-22, 2020-10-15, 2022-03-31, 63 tracks) use the same cover device: three concentric
+rings of the game's angular rune glyphs around a small central mark, with the **volume number written inside the rings** —
+a single stroke on vol. 1, two on vol. 2, three on vol. 3. Volume 1's cover art is credited to **Arvi Teikari and Olli
+Harjola**, i.e. two of the three makers; vols. 2–3 are by Riku Hyötyläinen in the same design. The community wiki states in
+its own words that "the art for all 3 volumes of the official soundtrack contains ciphered text from the first Emerald
+Tablet: 'FROM ONE BY THE MEDIATION OF ONE'", and two dated community posts read the rings as "From one by the meditation of
+one – volume I/II/III" using the game's ordinary runic key, the same key read off shop and perk altars (2022-03-23;
+2024-11-12; both posts refused this host, so see S2262-22). This is a maker-published **cipher on commercial art**, short,
+keyed by the game itself, and read by players — the opposite of the panels. It is not the eye glyphs: the panels are a
+five-orientation mark set read in trigrams ("individual eye glyphs are in one of five orientations", already credited at
+[S2213-26](GATHER_2213.md#sources)), while these rings are the letter alphabet.
+
+**4. The audio and the 2024–2026 statements carry eye *names* but no eye writing.** Eye imagery in the published audio is
+in track titles — "All-Seeing Eye" (vol. 1, which the wiki lists with **no** in-game placement), "Kolmisilmän Koipi"
+("Three-eye's leg") and "Kolmisilmä" ("Three-eye") — and the out-take titles are Finnish words the wiki glosses one by one
+("Herkku" = treat, "Sukelletaan syvyyksiin" = let's dive into the depths). No track page carries lyrics or liner notes. On
+the statement side, the maker's Mastodon account has **no status after 2026-09-19**, the end of the window the earlier step
+already read; the official store descriptions in **Japanese, Chinese and Russian** are straight translations of the same
+English boilerplate and name neither the eyes nor any writing ("未知の謎", "未知的神秘", "неизвестных тайн" for "unknown
+mysteries"); Nolla's press kit description has no eye or writing sentence; and there is **no official merchandise** — the
+storefront that calls itself "Official Noita Merchandise Store" is a print-on-demand shop that is not Nolla's, and a 2025
+player thread reports the absence of any Nolla merchandise statement.
+
+**What this does to 2259's argument.** 2259's asymmetry was "their constructed writing is readable once found, and the one
+script shipped with a crib". This step sharpens it in one direction and leaves it intact in the other. *Intact*: the only
+makers' script that appears on a published commercial artefact is still the **rune alphabet**, and it still appears with a
+key, a known source sentence and a one-word variable — the volume number — and players still read it. *Sharpened*: the
+panels are now the only maker-published glyph system in this record that carries **no gloss anywhere** — not in the albums,
+not in the store pages, not in the art pages, not in any 2024–2026 statement. And the covers give the record something it
+did not have: a maker-authored **ring inscription whose meaning is printable in one line**, which is the natural comparison
+for any ring-like feature read into the plates.
+
+## Stage 0 — duplicate screen (passed)
+
+Bodies and rows this step did **not** re-read for credit, and where they are held:
+
+| Body / row | Held by | Status here |
+| --- | --- | --- |
+| ESA script, crib, four keys, eye lamp, maze rule | S2259-1 … -4, -28, -34, -35, -45; F2259-1 … -4, -34, -35; F2213-20 … -23 | screened; not re-read |
+| Baba letters, HIDE, Metatext, Museum of Revisions, Museum of Unused Levels, Red Dragon, editor, level data, Text Crossing | S2259-7 … -16, -53 | screened; **Museum** and **New Adventures** pack pages are new |
+| Noita devlog archive, Hempuli blog enumeration, Mastodon ranges, itch devlog index, Nolla site | S2225-2, -3, -4, -10, -11; S2222-2, -3, -20, -21 | screened; the blog's ESA 2 tag page and the 2024–2026 monthly bodies are the new read |
+| Steam news register 2018–2026, `SECRETS` redaction, store blurbs, release notes, "eye" count | S2213-1 … -9, -15, -20, -37; F2213-1 … -9, -15, -37; F2225-18; GATHER_SHORTLIST's patch-note note | screened; **no release note says "eye"** was already credited, so it is not re-counted |
+| GDC deck, ESA post-mortem, jam build, Abstractica, NamuWiki guide, Kloonigames pages | S2144-5, -8, -17, -19, -20, -21, -22, -23 | screened |
+| Soundtrack vol. 1 notes/credits, vols. 2–3 notes/credits, recording documentaries, Apple metadata | S2164-39, S2194-1, S2194-2, S2204-31, S2225-12; F2164-33, F2194-2, F2204-47, F2210-24 | screened: **the album pages were read before for credits and track lists; no earlier row describes the cover art** |
+| EMI treatment of the earthquake circle and MGICK/MAGICK ring | S2208-40; F2213-45 | screened: the *concept* of a maker glyph ring with a readable word was already credited; the album covers are a different artefact with a full sentence and a numeral |
+| Steam guide "Symbols, Glyphs, Cryptography" (eye catalogue, secret messages) | S2208-54; F2208-93 | re-read in full 2026-12-02 as a screen; **not counted again** |
+| The two makers' eye statements, the Cauldron refusal, authorship | DEV_STATEMENTS; F2238-30, -37 | screened |
+| 2026 ThinkyCon talk, NGJ 2025, 2024 Zencastr transcript | S2238-32 … -35, -29 | screened: already read at 2238, so the 2026 talk listing found today earns nothing |
+| Chinese/Japanese/Korean/Russian *community* record | S2248-*; F2248-19, -33 | screened; this step's non-English rows are the **official store descriptions**, which 2248 did not read |
+
+Screened keywords across `notes/IDEAS.md`, `notes/DEV_STATEMENTS.md`, `notes/EYE_FACTS.md`, `notes/GATHER_SHORTLIST.md` and
+every `notes/gather/*.md`: `ESA 2`, `soundtrack`, `Bandcamp`, `album`, `cover art`, `meditation of one`, `New Adventures`,
+`Babarcade`, `store description`, `Japanese`, `Russian`. The only substantive prior hits are listed above; `ESA 2` appears
+twice in the record (F2213-58 as "still working on ESA 2", F2225-14 as a 2025 spoiler-policy line and F2259-24 as the
+terminal lineage), and the album covers appear nowhere.
+
+## Stage 1 — Environmental Station Alpha 2: a dated public negative
+
+**State of the record.** In development since 2016 (the maker's own 2026-09-11 post: "When starting work on Environmental
+Station Alpha 2 in 2016…"). No store page: the public Steam store search for "environmental station alpha" returns the
+2015 game, its demo and its soundtrack, and nothing else. No official site: Nolla's pages are Noita's, and the maker's own
+site is a blog. The community wiki page is a stub of two sentences, last edited 2023-02-04, with the only content claim
+being the setting ("a different station around the same time as ESA 1").
+
+**The maker's public record is progress, not content.** The blog's own `ESA 2` tag page enumerates **eleven** posts, from
+2024-07-28 to 2026-10-14. They are monthly and yearly updates: "more action on the gamedev front! Mainly on ESA 2 and
+Planet Keke" (2024-07-28); "some long-term points of uncertainty have been cleared up" (same); "I've been getting really
+worn out by the work on ESA2 and Planet Keke" (2025-12-30); "ESA2 trundles along and I'm even getting to the end of a new
+area" (2026-10-14). None names a script, an alphabet, a language, a terminal text or a puzzle. The same 2026-10-14 post
+also records a piece of record hygiene that matters to any archive argument: the maker migrated his blog to a new host and
+"went through the blog and everything else public-facing … while also removing some dead links from older blogposts".
+
+**Two dated maker statements about timing, one about lineage.** The ESA store's own news feed carries the post that fixes
+the sequel's expected date in the maker's words: "I had hoped to get these things handled together with the release of
+ESA2, but the problems cropped up faster than expected" (2024-02-01, announcing the C++ port). The port shipped 2024-10-11;
+the latest ESA patch note is 2026-01-27 ("Version 1.C3"), and the sequel is still unreleased. The lineage sentence about
+terminals and the bestiary is the 2026-09-14 *Below the Surface, part 2* post, already credited at F2259-24.
+
+**What the record shows about ESA 2's writing: nothing.** This is a dated negative with a route, not a claim that the game
+will have no script: the sequel could ship anything, and no public page shows a glyph, a terminal text or a language. The
+one thing that *is* documented is the maker's habit of filtering progress posts for spoilers about this project (F2225-14,
+2025-12-17), which is why a script would not be expected to appear in a monthly update even if it existed.
+
+## Stage 2 — Baba Is You after 2019: more words, no new script
+
+**What shipped after 2019.** The November 2021 free update added the level editor and two official packs, both documented
+on the wiki: **Museum** (89 levels, cut and earlier-revision content with developer commentary) and **New Adventures** (162
+levels, one fewer on mobile). The wiki's levelpack page lists exactly three official packs: the base game, Museum and New
+Adventures. *Museum*'s commentary signs are the ones read at 2259 (a cut level explained as "a bit too esoteric"); the pack
+itself adds no new writing system, only more of the same first-person English design notes.
+
+**The new words are English words.** New Adventures "mainly revolves around previously unused words and words added after
+the release of the game". The hub page names them: `YOU2`, `3D`, `GROUP2`, `SEEING`, `BOOM`, plus single levels about
+`PLAY`, `FOLLOW`, colours and `NEXTTO`. `SEEING` is an infix condition with a purely geometric definition: "active if there
+is a Y any number of spaces in front of X (by facing direction; in a straight line only), unless there is a solid object …
+between the two". `YOU2` "causes an object to respond to the second set of player controls"; `BOOM` destroys the object and
+its tile; `3D` turns the camera into a third-person view. Nothing here is an invented glyph, a cipher or a notation outside
+the game's existing rule grammar.
+
+**What the packs hide is rules, paths and levels.** The Babarcade subworld "features levels that are references to various
+video games. The rules in those levels are mostly hidden." A player-written systems analysis of the game's map format says
+the same from the data side: progression "lives in a per-tile flag"; "each record in the `[paths]` section of a map's level
+file carries … a `style` of hidden or visible … Winning a level reveals adjacent hidden paths". The packs' secrets are extra
+levels: *House House* "is unlocked by winning Treehouse" and is "a harder version of Treehouse where you instead play as a
+bird" (the second half of that sentence is TV Tropes, already credited at S2259-41; the wiki gives the unlock rule). The
+one rule about what authors may write is a restriction, not a licence: an uploaded level "is refused outright if the level
+uses any sprite or name not normally in the game".
+
+**One dated community account.** A spoiler-free guide posted 2022-02-15 describes the pack exactly as the wiki does — levels
+"which feature words or ideas that Hempuli had thought up for the original game but never used" — and adds the practical
+detail that some Babarcade levels rely on rules the player cannot see ("I'm pretty sure there are hidden rules on the
+right-most edge"). That is the pack's "hidden text" in a player's words: hidden **rules**, not hidden writing.
+
+**Two small record-hygiene facts.** The wiki pages for the packs are where the content is documented, not the maker's blog;
+and the maker's own blog post about the 2026 boardgame says his contribution was "mostly visual - I did most of the 2D art
+for the components", i.e. the later Baba product's writing is the designer's (Peter C. Hayward) and the maker's share is
+art. The boardgame's own pages refused this host (BoardGameGeek's API returns 401; the publisher and Kickstarter pages
+return Cloudflare 403), so that route is a dated refusal, not a read.
+
+## Stage 3 — Noita's official soundtrack and art: a keyed cipher on the covers
+
+**The releases.** Three digital-only albums, on the composer's Bandcamp and on Steam (app 1161410): vol. 1 released
+2019-09-22 ("select tracks from the first areas … along with some sweet out takes"), vol. 2 on 2020-10-15 (23 tracks), vol.
+3 on 2022-03-31 (20 tracks); the wiki counts 63 tracks across the three. The "about" text of each is a two-sentence
+scenery blurb — "delves deeper into the Snowy Depths, Hiisi Base and more, without forgetting side biomes, **secrets** and
+more out-takes" — and the credits name the band, the engineer and the cover artist. Individual track pages carry **no lyrics
+and no notes**. Nothing in the written matter of the albums says anything about glyphs, eyes or a cipher.
+
+**The covers do.** Each cover is the same device: a boss-like central emblem inside three concentric rings of angular,
+rune-like glyphs, on a dark ground. The rings carry a **single variable**: the volume number is written inside the outermost
+ring as one, two or three vertical strokes in the same script (vol. 1 dark red on black, vol. 2 pale blue on a cave
+background, vol. 3 white on a stone doorway). Volume 1's credit line reads "Cover art by Arvi Teikari and Olli Harjola";
+vols. 2 and 3 read "Cover art by Riku Hyötyläinen".
+
+**What the community says the rings say.** The Noita wiki's Emerald Tablet page records, in its trivia, that "the art for
+all 3 volumes of the official soundtrack contains ciphered text from the first Emerald Tablet: 'FROM ONE BY THE MEDIATION
+OF ONE'". Two dated community posts supply the reading method and the full sentence: a 2022-03-23 post says the rings use
+"the same runic key as found on things like the shop altar, perk altar, left of tree" and reads them as "From One By The
+Meditation Of One Volume 3"; a 2024-11-12 post says "the glyphs translate to 'From one by the meditation of one - volume I',
+or II or III respectively" and notes that the vol. 2 ring is **mirrored** compared with vols. 1 and 3. Both Reddit bodies
+refused this host (403 on the JSON and on old.reddit; no Wayback capture exists for either thread), so they are carried as
+**found, not read** and are used only to corroborate the wiki line, which was read.
+
+**Why this matters and what it is not.** It is a **maker-published cipher**: two of the three makers drew the first cover,
+all three covers use the game's own rune alphabet, the plaintext is a sentence from an in-game object (the Emerald Tablet
+carries the same words in English when read), and the album number is part of the ciphertext. It is **not** the eye glyphs:
+the panels are a five-orientation mark set read in trigrams, while these rings are the letter-for-letter rune alphabet that
+the game also uses on altars, platforms, tablets and hidden wall messages. It is also **not** the first maker glyph ring on
+record: F2213-45 already holds the earthquake circle's "MGICK"/"MAGICK" rings. What is new is the artefact: a *commercial
+release cover*, three times over three years, carrying a full keyed sentence plus a numeral, and a community reading of it
+that dates to 2022.
+
+**Eye imagery in the audio.** The published eye imagery is in the titles, not the notes: "All-Seeing Eye" (vol. 1 track 11,
+which the wiki's in-game column leaves **blank** — an eye-named track with no listed placement), "Kolmisilmän Koipi"
+(vol. 2 track 18, "Three-eye's leg", used on the credits) and "Kolmisilmä" (vol. 3 track 20, "Three-eye", the final boss
+theme). The out-take titles are Finnish and the wiki glosses each ("Herkku" = treat/delicacy; "Sukelletaan syvyyksiin" =
+let's dive into the depths; "Sammalta" = moss; "Toiselle puolelle" = to the other side; "Orbin arvoitus" = the riddle of
+the orb; "Ei oo mitää järkeä" = it doesn't make any sense; "Kultaa jahtaan" = I'm chasing gold). No printed lyric, no
+liner essay, no glyph sheet.
+
+**Official merchandise.** There is none that this host can authenticate. A storefront at `noita.shop` calls itself the
+"Official Noita Merchandise Store" and sells "Rune Circles" shirts and posters, but its own FAQ, its San Diego/Beijing
+addresses and its print-on-demand wording show it is a third-party shop; a 2025-04-08 player thread says "I haven't seen
+any statements from Nolla regarding merch" and that the only Noita merchandise online is print-on-demand. Nolla's press
+kit lists no merchandise. The shop's existence is therefore a caution about the word "official", not an art source.
+
+## Stage 4 — 2024–2026 statements and the non-English store pages
+
+**Nothing new names the eyes, the glyphs or a key.** The maker's Mastodon account (`@Hempuli`, account created 2022-11-05)
+reports 794 statuses and `last_status_at` **2026-09-19**, which is exactly the end of the window step 2225 already read
+(582 statuses in its own count, differing by the API's reply/boost handling). There is therefore no post after the earlier
+read, and the 2025-12-17 ESA 2 spoiler line (F2225-14) remains the latest relevant statement. The official release notes
+never use the word "eye" (already credited at F2225-18 and in the shortlist's patch-note note; the 2024 Epilogue 2 entry
+announces only "New secret quest" and "a new easter egg"). Nolla's press-kit description contains no eye or writing
+sentence. The 2026 *ThinkyCon* talk and the 2025 NGJ talk were already read at 2238, so a mere listing of them today earns
+nothing.
+
+**The three non-English store pages are the same boilerplate.** Steam's Japanese, Simplified Chinese and Russian "About
+This Game" pages translate the English text item for item: the same pixel-physics, own-magic, procedural-world and
+roguelite bullets, the same three maker bios. None contains a word for eye, glyph, script, cipher or message; the only
+near-miss is the English phrase "unknown mysteries", rendered 未知の謎 / 未知的神秘 / неизвестных тайн. The pages are dated
+by their read (2026-12-02) and by the store's own translation state, not by a maker announcement. Under this step's rule
+they are **negative rows**: an official description that does not name the eyes or the writing.
+
+**ESA's own store page, read for the same question, is a sharper negative.** The official "About This Game" text for
+Environmental Station Alpha (900 characters) contains 0 occurrences of alien, language, cipher, eye or hidden, and exactly
+one "secrets" ("the player must uncover secrets"). So the maker's own store description, like Wikipedia and unlike the
+guides, omits the game's most distinctive feature — the documentation-ecology point of F2259-25, now with the store layer
+added.
+
+## Counts
+
+**19 source rows count new bodies** (S2262-1 … -21 and -23; -6/-7 and -14/-15/-16 are counted once each as one pack set
+and one cover set), **4 are already-credited, background or duplicate reads** (S2262-24 press kit is S2238-54; S2262-25 is
+S2208-54; S2262-26 and -28 are background), and **2 are dated refusals** (S2262-22 Reddit, S2262-27 boardgame).
+**18 counted information items** (F2262-1 … -18); three further readings are noted as background and not counted (the Noita
+wiki's spell and boss pages, the A Solitaire Mystery store page, and the Puzzlebyrinth 2026 summary, which duplicates
+F2259-24). **3 unrun ideas.** Nothing was measured, fitted, scored or counted on the eyes.
+
+## Sources
+
+▲ = new body counted in this pass. ○ = already credited, re-read as a screen and not counted. ✕ = refused, dated.
+
+| ID | Body, date and locator | What was read |
+| --- | --- | --- |
+| S2262-1 ▲ | [ESA Fandom, "Environmental Station Alpha 2"](https://environmental-station-alpha.fandom.com/wiki/Environmental_Station_Alpha_2), page last edited 2023-02-04, read through the wiki's own API 2026-12-02 | Whole page (38 words, wikitext): the setting sentence and a "presumably … retro-styled metroidvania" line. No writing content. |
+| S2262-2 ▲ | Hempuli's blog, the [`ESA 2` tag page](https://www.hempuli.com/blog/index.php?rule=tags&ruleid=ESA+2) and the 8 post bodies it lists (2024-07-28, 2024-09-30, 2024-12-31, 2025-04-27, 2025-12-30, 2026-02-02, 2026-08-19, 2026-10-14), read 2026-12-02 | The tag page (11 distinct post IDs: 632, 644, 651, 661, 674, 676, 683, 684, 685, 686 and one duplicate) and every listed body in full. Also checked the November and December 2026 month archives: "No posts found." |
+| S2262-3 ▲ | Steam public store search, `https://store.steampowered.com/api/storesearch/?term=environmental%20station%20alpha&l=english&cc=us`, 2026-12-02 | The served JSON: 3 items (app 350070 the game, 350400 the demo, 384720 the soundtrack), no sequel. Description-level read only; no client, no login. |
+| S2262-4 ▲ | ESA Steam news, `ISteamNews/GetNewsForApp/v2/?appid=350070&count=40&maxlength=0`, 2026-12-02 | The 40-item feed; the 2024-02-01, 2024-07-12 (both), 2024-10-11 and 2026-01-27 bodies read whole. |
+| S2262-5 ▲ | [ESA Steam store page, "About This Game"](https://store.steampowered.com/app/350070/Environmental_Station_Alpha/), read 2026-12-02 | The 900-character description; keyword scan for alien, language, cipher, secret, hidden, eye. |
+| S2262-6 ▲ | Baba Is You Wiki: ["Levelpack"](https://baba-is-you.fandom.com/wiki/Levelpack) and ["Baba Is You (levelpack)"](https://baba-is-you.fandom.com/wiki/Baba_Is_You_(levelpack)), wikitext via the API, 2026-12-02 | Both pages whole: the three official packs and the base pack's note that many words "are only present in New Adventures, a levelpack added in November 2021". |
+| S2262-7 ▲ | Baba Is You Wiki: ["New Adventures"](https://baba-is-you.fandom.com/wiki/New_Adventures) and ["New Adventures!"](https://baba-is-you.fandom.com/wiki/New_Adventures!), 2026-12-02 | Both pages whole; the pack's 162 levels, its "previously unused words", the hub's word list and level index. |
+| S2262-8 ▲ | Baba Is You Wiki, ["SEEING"](https://baba-is-you.fandom.com/wiki/SEEING), 2026-12-02 | Whole page: the geometric definition, the blocking rules, the `LEVEL SEEING` caveats. |
+| S2262-9 ▲ | Baba Is You Wiki, ["YOU2"](https://baba-is-you.fandom.com/wiki/YOU2), ["3D"](https://baba-is-you.fandom.com/wiki/3D), ["BOOM"](https://baba-is-you.fandom.com/wiki/BOOM); "GROUP2" redirects to GROUP, 2026-12-02 | Each page whole; all four are ordinary English rule words with mechanical definitions. |
+| S2262-10 ▲ | Baba Is You Wiki, ["Babarcade"](https://baba-is-you.fandom.com/wiki/Babarcade), ["Familiar Land"](https://baba-is-you.fandom.com/wiki/Familiar_Land), ["Starry_Lands"](https://baba-is-you.fandom.com/wiki/Starry_Lands), 2026-12-02 | Each hub page whole; the "rules … mostly hidden" sentence and the level inventories. |
+| S2262-11 ▲ | Baba Is You Wiki, ["House House"](https://baba-is-you.fandom.com/wiki/House_House), ["Secret Clearing"](https://baba-is-you.fandom.com/wiki/Secret_Clearing), ["Garden? What Garden?"](https://baba-is-you.fandom.com/wiki/Garden%3F_What_Garden%3F), 2026-12-02 | Each page whole, including initial rules and solutions: the secrets are extra levels reached by winning others. |
+| S2262-12 ▲ | Michael Matlock, ["Baba is Hint: A Spoiler-Free Guide – New Adventures"](https://www.keyofw.com/baba-is-blog/new-adventures), posted 2022-02-15, read 2026-12-02 | The introduction, the hubworld section and the new-rule list; the "hidden rules on the right-most edge" remark. |
+| S2262-13 ▲ | teemo.dev Game Design Lab, ["Level & World-Map Structure: Baba Is You systems"](https://teemo.dev/game-design/baba-is-you/systems/level-and-world-map-structure/), undated page, read 2026-12-02 | The sections on levelpacks, `[paths]` hidden/visible records, gates and achievements; the editor upload rule. |
+| S2262-14 ▲ | [Noita Official Soundtrack vol. 1](https://niilotakalainen.bandcamp.com/album/noita-official-soundtrack-vol-1), released 2019-09-22, read 2026-12-02, with the cover image | The album "about" text, the 22-track list and the credits; then the cover at full size. |
+| S2262-15 ▲ | [Noita Official Soundtrack vol. 2](https://niilotakalainen.bandcamp.com/album/noita-official-soundtrack-vol-2), released 2020-10-15, read 2026-12-02, with the cover image | The "about" text (the "secrets" sentence), the 26-track list, the credits and the cover. |
+| S2262-16 ▲ | [Noita Official Soundtrack vol. 3](https://niilotakalainen.bandcamp.com/album/noita-official-soundtrack-vol-3), released 2022-03-31, read 2026-12-02, with the cover image | The "about" text, the 20-track list, the credits and the cover. |
+| S2262-17 ▲ | [Noita Wiki, "Emerald Tablet"](https://noita.wiki.gg/wiki/Emerald_Tablet), read through the [2026-12-01 Wayback capture](http://web.archive.org/web/20261201041142/https://noita.wiki.gg/wiki/Emerald_Tablet) because the live wiki serves a JavaScript challenge | The tablet list (Volume I's English text), the trivia section including the soundtrack-cover sentence, and the stone-tablet section. |
+| S2262-18 ▲ | [Noita Wiki, "Noita Official Soundtrack"](https://noita.wiki.gg/wiki/Noita_Official_Soundtrack), read through the [2026-03-12 Wayback capture](http://web.archive.org/web/20260312054227/https://noita.wiki.gg/wiki/Noita_Official_Soundtrack) | The three track tables, the in-game placement column (track 11 blank), and the Finnish glosses. |
+| S2262-19 ▲ | [Steam, Noita Official Soundtrack, app 1161410](https://store.steampowered.com/app/1161410/Noita_Official_Soundtrack/), read 2026-12-02 | "About This Content" in full (63 tracks, three volumes, the studio and the two collaborators). Description-level read only. |
+| S2262-20 ▲ | Steam, Noita, "About This Game" in [English](https://store.steampowered.com/app/881100/Noita/?l=english), [Japanese](https://store.steampowered.com/app/881100/Noita/?l=japanese), [Simplified Chinese](https://store.steampowered.com/app/881100/Noita/?l=schinese) and [Russian](https://store.steampowered.com/app/881100/Noita/?l=russian), read 2026-12-02 | All four descriptions whole: the English 1,839-character text and the three translations; keyword check for eye/glyph/script/cipher/message in each. |
+| S2262-21 ▲ | [Hempuli's Mastodon account](https://mastodon.gamedev.place/@Hempuli), public account lookup, 2026-12-02 | The account record: id, creation 2022-11-05, **794 statuses**, `last_status_at` 2026-09-19. No status was re-read; this row dates the end of the window 2225 already read. |
+| S2262-22 ✕ | [r/noita, "Rune Decryption for the new Vault music"](https://www.reddit.com/r/noita/comments/tl2sz4/rune_decryption_for_the_new_vault_music_spoilers/), 2022-03-23; [r/noita, "The Noita Official Soundtrack vol. 2 album art is flipped"](https://www.reddit.com/r/noita/comments/1gpuxjc/the_noita_official_soundtrack_vol_2_album_art_is/), 2024-11-12 | **Refused 2026-12-02 17:35–17:40 UTC**: both JSON endpoints return 403 with a 189 KB "Welcome to Reddit" shell; `old.reddit` and `.rss` routes serve the same shell or 404; the Wayback availability API reports **zero** snapshots for either thread. Their visible text is known only from a search-engine extract, so both are carried as **found, not read** and earn nothing; the wiki row S2262-17 makes the same point independently. |
+| S2262-23 ▲ | `noita.shop` storefront and its posters collection, read 2026-12-02; the r/noita thread ["Offical Merchandise PLEASE!!"](https://www.reddit.com/r/noita/comments/1ju5f7i/offical_merchandise_please_take_my_money/), 2025-04-08 | The shop's front page, FAQ, address block and "Rune Circles" products (descriptive read only, nothing bought); the thread's first post is known only from the search extract and is found, not read. |
+| S2262-24 ○ | [Nolla Games press kit](https://noitagame.com/press/index.html), read 2026-12-02 | The factsheet, description, features and team sections; no eye, glyph or writing sentence. Already credited at [S2238-54](GATHER_2238.md#sources); re-read as a screen, not counted. |
+| S2262-25 ○ | Steam Community guide, "Symbols, Glyphs, Cryptography" by Zesty, posted 2024-07-03, updated 2025-03-13, read 2026-12-02 | The whole guide (common glyphs, orb-room glyphs, the eye catalogue, the earthquake circle, the secret-message table, the comments). Already credited at [S2208-54](GATHER_2208.md#sources); re-read as a screen, not counted. |
+| S2262-26 ○ | [Noita Wiki, "Mysteries and Oddities"](https://noita.wiki.gg/wiki/Mysteries_and_Oddities), read through the [2026-09-01 Wayback capture](http://web.archive.org/web/20260901204825/https://noita.wiki.gg/wiki/Mysteries_and_Oddities) | The "Runic Mysteries" section (tutorial stones, trailer altar, earthquake circle) and the biome/datamined lists. It does not mention the soundtrack covers. Background for the eye-imagery inventory, not counted. |
+| S2262-27 ✕ | `boardgamegeek.com/xmlapi2/search?query=baba is you`; `kickstarter.com/projects/bitewinggames/baba-is-you-the-board-game`; `bitewinggames.com` | **Refused 2026-12-02 17:52 UTC**: BoardGameGeek answers 401 to its own XML API without a token; the two publisher pages return 403 with a Cloudflare challenge. The 2026 boardgame's rule cards were therefore not read; only the maker's own blog sentence about his art contribution is used. |
+| S2262-28 ○ | Noita Wiki pages ["All-Seeing Eye"](https://noita.wiki.gg/wiki/All-Seeing_Eye), ["Buried Eye"](https://noita.wiki.gg/wiki/Buried_Eye), ["Kolmisilmä"](https://noita.wiki.gg/wiki/Kolmisilm%C3%A4), ["Music Machine"](https://noita.wiki.gg/wiki/Music_Machine), ["Meditation Cube"](https://noita.wiki.gg/wiki/Meditation_Cube), read through Wayback captures 2026-12-02 | Each page's opening sections: the X_RAY spell, the eye-statue portal, the three-eye boss, the music machines, the `MEDITATE` rune inscription. Background for eye imagery; the substantive facts are already credited at F2213-35, -38, -52, -53 and F2259-35. |
+
+## Information
+
+One passage making one point is one item. Two rows merge a second quotation from the same body (F2262-2 and F2262-15);
+each was counted once.
+
+| ID | Source | Short excerpt | Fact and relevance |
+| --- | --- | --- | --- |
+| F2262-1 | S2262-1, S2262-3 | "It takes place at a different station around the same time as ESA 1"; the store search returns the 2015 game, its demo and its soundtrack | **ESA 2 has no public content page at all.** The wiki is a two-sentence stub, and Steam carries no sequel app. This is the route for the dated negative, not a claim about the finished game. |
+| F2262-2 | S2262-2 | "ESA2 trundles along and I'm even getting to the end of a new area, which is neat, but the dev speed has been as ponderous as ever" (2026-10-14) | The sequel's **entire** public record is progress news: 11 tagged posts over two years, no script, terminal text, alphabet or puzzle named in any of them. The same post records that the maker migrated the blog and removed "dead links from older blogposts", a record-hygiene fact for any archive argument. |
+| F2262-3 | S2262-4 | "I had hoped to get these things handled together with the release of ESA2, but the problems cropped up faster than expected" (2024-02-01) | The maker's own dated expectation: in early 2024 the sequel was close enough that a port was to ship alongside it. It did not; the port shipped 2024-10-11 and the latest ESA patch note is 2026-01-27. Useful for dating the sequel's state, not its content. |
+| F2262-4 | S2262-5 | ESA's "About This Game": "the player must uncover secrets" | The maker's own store description contains **0** of alien, language, cipher, eye or hidden — the store layer repeats Wikipedia's omission rather than the guides' documentation (F2259-25). One "secret", uncapitalised, in 900 characters. |
+| F2262-5 | S2262-6, S2262-7 | "New Adventures … mainly revolves around previously unused words and words added after the release of the game"; the official packs are Baba Is You, Museum, New Adventures | The post-2019 Baba content is **two packs and an editor**, all built out of the game's existing vocabulary plus words that were designed for the base game and left unused. No new script, no new alphabet. |
+| F2262-6 | S2262-8, S2262-9 | "`X SEEING Y IS Z` is active if there is a Y any number of spaces in front of X … in a straight line only"; `YOU2` "responds to the second set of player controls" | The pack's new words are ordinary English words with mechanical definitions. `SEEING` is a spatial relation, not a mark; nothing in the set denotes a glyph, a cipher or a code. |
+| F2262-7 | S2262-10, S2262-12 | "The rules in those levels are mostly hidden"; "I'm pretty sure there are hidden rules on the right-most edge" | What the packs hide is **rules**, and a dated player guide says the same. This is the pack's "hidden text" and it is English rule grammar, displayed in the level's own words. |
+| F2262-8 | S2262-13 | "each record in the `[paths]` section of a map's level file carries … a `style` of hidden or visible … Winning a level reveals adjacent hidden paths" | The map format's hiding is a **path flag**, not a text. A systems analysis of the shipped data says hidden content in Baba lives in structure and rules, which is the same conclusion as F2262-7 from the file side. |
+| F2262-9 | S2262-11 | *House House* "is level Extra 3 of Familiar Land. It is unlocked by winning Treehouse" | The later packs' secret content is **extra levels** reached by winning other levels — the same shape as the base game's extra levels, with no text layer added. |
+| F2262-10 | S2262-13 | "the upload is refused outright if the level uses any sprite or name not normally in the game" | The editor **restricts** author vocabulary to the shipped sprites and names. Whatever players build, the game polices it back into the makers' own inventory — the opposite of inviting a new script. |
+| F2262-11 | S2262-14, S2262-15, S2262-16 | vol. 1 "Cover art by Arvi Teikari and Olli Harjola"; vols. 2–3 "Cover art by Riku Hyötyläinen" | **Two of the three makers drew the first cover**, and the same ring-and-emblem device runs through all three releases. This is the authorship link that makes the covers a maker artefact and not only a licensed one. |
+| F2262-12 | S2262-14, S2262-15, S2262-16 (the images) | three concentric rings of angular glyphs around a small central mark; the outermost ring carries one, two or three vertical strokes | The published covers carry a **ring inscription in the game's rune-like script with the album number written inside it**. Described in words only; no shape was compared and no glyph was counted. |
+| F2262-13 | S2262-17 | "The art for all 3 volumes of the official soundtrack contains ciphered text from the first Emerald Tablet: 'FROM ONE BY THE MEDIATION OF ONE'" | The community wiki states the covers are **ciphered text**, not decoration, and names the plaintext's source: the first Emerald Tablet, whose English text is also in the game. |
+| F2262-14 | S2262-18 | track 11 "All-Seeing Eye" with the in-game column blank; "Kolmisilmän Koipi" = "Three-eye's leg"; "Kolmisilmä" = "Three-eye"; the out-take glosses | The audio's eye imagery is in **titles**: an eye-named track the wiki cannot place in the game, and two three-eye titles that name the boss. The Finnish out-take titles are glossed word by word; none is a text. |
+| F2262-15 | S2262-14, S2262-15, S2262-16, S2262-19 | "without forgetting side biomes, secrets and more out-takes"; no track page carries lyrics or notes; the Steam blurb lists 63 tracks | The albums' **written matter** is a two-sentence scenery blurb, a track list and credits. Nothing in it mentions a glyph, an eye or a cipher, so the cover cipher is carried by the picture alone. |
+| F2262-16 | S2262-20 | 未知の謎 / 未知的神秘 / неизвестных тайн for "unknown mysteries"; no eye, glyph or script word in any of the four descriptions | The official **non-English store descriptions** are straight translations of the same boilerplate and name neither the eyes nor any writing. A negative row, as the task's rule requires. |
+| F2262-17 | S2262-21 | 794 statuses; `last_status_at` 2026-09-19 | The maker's short-form channel has **no post after the end of the window 2225 read**, so nothing in 2026-09-20…2026-12-02 exists there to read. The count differs from 2225's 582 by the API's reply/boost handling, not by new posts. |
+| F2262-18 | S2262-23, S2262-24 | "Official Noita Merchandise Store" (a print-on-demand shop with a San Diego/Beijing address block); the press kit has no merchandise section | There is **no authenticatable official merchandise** and therefore no official merch art to read; the "official" label on that storefront is not the studio's. Nolla's own press kit announces features, dates and awards only. |
+
+## Ideas (unrun; each has a prediction and a cost)
+
+None was run. Each is a reading or a bookkeeping check on *published* material; none names a glyph value, and none
+evaluates a number at 83, at 1,027, at the window lengths or at the panel counts.
+
+| ID | Hypothesis | Prediction about the published glyphs or the record | Rough cost |
+| --- | --- | --- | --- |
+| I2262-1 | The album covers put a **keyed** inscription in the makers' own script on commercial art, so the makers have published a readable ring text at least once. | If the panels' marks are the same inventory as the rune alphabet, at least one cover mark recurs among the panel marks and the three numeral forms recur as panel marks; if no cover mark appears in the panel inventory, the two scripts are distinct and the covers are a comparison, not a key. Shape-only, naming-free, no count at 83. | 45–60 min, shape-reading only |
+| I2262-2 | A ring device in these makers' hands carries exactly one variable — the volume number — and a fixed sentence around it. | If a ring-like feature is read into the plates, the device predicts an **ordering or serial marker** rather than prose: a ring with one changing element. Rings that repeat identically across bodies refute the reading. | 45 min, reading only |
+| I2262-3 | Where these makers publish invented writing, it ships with a key and a named source text (rune alphabet; Emerald Tablet), and players read it. | Predicts that any authored Eye crib would be a *sentence with a source*, not a table; the absence of any gloss for the panel marks in the albums, store pages, art pages or 2024–2026 statements is then evidence about intent, and the "no crib" asymmetry stands rather than dissolving. | 1 h, bookkeeping against the register |
+
+## Found, not read
+
+- The two Reddit posts that first read the covers (S2262-22). Reddit refuses this host on every route tried and no Wayback
+  capture exists; the wiki row S2262-17 independently states the same fact.
+- The 2025 r/noita merchandise thread's first post (S2262-23); the search extract is visible, the page is not.
+- The 2026 Baba boardgame's rules, cards and publisher pages (S2262-27): 401 and two Cloudflare challenges.
+- `noita.wiki.gg` live pages for every Noita wiki row: the live wiki serves a JavaScript challenge and refuses its own API;
+  each page was read through a dated Wayback capture, stated per row.
+- The ESA 2 entry in the 2025 "MetroidBrainia definitive list" thread and the 2022/2025/2026 r/metroidvania progress
+  threads: search extracts only, Reddit refuses; they say no more than F2262-1 and F2262-2.
+
+## What was not done
+
+No Eye input, glyph count, fit, score, test, simulation, search or family narrowing. No game downloaded, installed,
+launched or opened; no binary, asset, save or screenshot file read; no audio downloaded or listened to; no store client or
+login used (every store page was a plain public description read). No purchase, post, comment or contact. No power,
+event-log or settings change. Nothing from the private Finnish fixture and no broad recursive search over `scratch/`.
+The one comparison this note makes between scripts is stated in words (ring of rune letters vs five-orientation mark set)
+and was not measured.
+
+## Plain summary
+
+I read what the makers have published since 2019 — the unreleased sequel to Environmental Station Alpha, the two Baba Is
+You packs and editor added in 2021, all three volumes of Noita's official soundtrack with their cover art, and every
+statement and official store description I could reach from 2024 to 2026 — and I decrypted, tested and counted nothing.
+The sequel turns out to have no public writing at all: no store page, a two-sentence wiki stub, and eleven blog posts that
+only report progress. The Baba packs add words and levels, not a script: their new words are ordinary English rule words,
+and what they hide is hidden rules and hidden map paths, with extra levels as the reward. The real find is Noita's album
+art: two of the three makers drew the first soundtrack cover, and all three covers carry a ring of the game's rune letters
+that the community wiki and players read as a ciphered line from the Emerald Tablet plus the volume number, using the same
+runic key the game itself teaches — a maker-published cipher that is short, keyed and readable. Nothing readable about the
+eyes appeared, and the useful result is a sharper comparison: wherever these makers publish invented writing they ship a
+key and a source sentence, so the panels remain the one glyph system in their record with no gloss anywhere — the next
+step is to state, without comparing shapes, what a crib for them would have to look like and where in the shipped art it
+could hide.
+
+## Receipts
+
+[`results/gather_2262_20261202/`](../../results/gather_2262_20261202/): `CHECKPOINTS.md` (clock samples, the reading and
+writing split, the shortfall), `ROUTES.md` (every refusal with its timestamp and route), `QUOTES.tsv` (the counted
+quotations with links and read dates). The fetched pages and cover images are kept under the ignored
+`generated/gather_2262_20261202/` and are not committed.

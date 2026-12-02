@@ -1,3 +1,85 @@
+<!-- Step 2262 rows, lane 1, 2026-12-02. Reading only: no test, score, fit or measurement was run. -->
+
+**Daily summary, 2026-12-02 (step 2262, lane 1).** I read what the makers have published since 2019 — the unreleased
+sequel to Environmental Station Alpha, the two Baba Is You packs and level editor added in 2021, all three volumes of
+Noita's official soundtrack with their cover art, and every statement and official store description I could reach from
+2024 to 2026 — and I decrypted nothing, tested nothing and counted no glyph. The sequel turns out to have no public
+writing at all: no store page, a two-sentence community-wiki stub, and eleven blog posts that only report progress, so it
+neither extends nor limits what the makers did before. The Baba packs add words and levels rather than a script: the new
+words are ordinary English rule words, and what the packs hide is hidden rules and hidden map paths, with extra levels as
+the reward. The real find is the album art: two of the three makers drew the first Noita soundtrack cover, and all three
+covers carry a ring of the game's rune letters that the community wiki and players read as a ciphered line from the
+Emerald Tablet plus the volume number, using the same runic key the game itself teaches. Nothing readable about the eyes
+appeared, and the useful result is a sharper comparison: wherever these makers publish invented writing they ship a key
+and a source sentence, so the panels remain the one glyph system in their record with no gloss anywhere.
+
+# Step 2262 — the makers after 2019: ESA 2, Baba's later packs, and Noita's official art and audio
+
+Reading only. Full note with links, quotations and the read scope: [GATHER_2262](gather/GATHER_2262.md); receipts in
+`results/gather_2262_20261202/`. **19 new bodies counted, 4 screened or duplicate reads, 2 dated refusals; 18 counted
+information items; 3 unrun ideas.** No Eye input, no glyph count, no shape comparison, no fit, no test, no download of a
+game or of audio, no login and no contact.
+
+The answer in one line: the sequel is undocumented, the Baba packs hide rules rather than writing, and Noita's official
+album covers **do** carry a maker-published cipher — the game's rune alphabet with the volume number inside it, read by
+players with the game's own key — but it is not the eye glyphs and it says nothing about them.
+
+## Tier 1 rows (gathered — no test run)
+
+| ID | Question | Result | One numerical line |
+| --- | --- | --- | --- |
+| T2262-1 | Does Environmental Station Alpha 2 have any public writing? | **NOTHING, dated negative**: no store page, a 38-word wiki stub, 11 tagged blog posts that are all progress news; the maker's 2024-02-01 post expected a port "together with the release of ESA2" and the 2026-10-14 post still says it "trundles along". | 4 routes, 0 script pages |
+| T2262-2 | Do Baba Is You's post-2019 packs invent writing or notation? | **NOTHING**: Museum (89 levels, cut content plus commentary) and New Adventures (162 levels, unused words) use ordinary English rule words; hidden content is hidden *rules* and hidden *paths*, and the secrets are extra levels. | 2 packs, 8 new words, 0 ciphers |
+| T2262-3 | Does Noita's official art carry glyphs, eyes or a key? | **YES — the find**: all three soundtrack covers are rings of the game's rune letters with the volume number inside; vol. 1's cover is by Teikari and Harjola; the wiki records the rings as ciphered Emerald Tablet text and players read them with the game's runic key. | 3 covers, 1 wiki statement, 2 refused community posts |
+| T2262-4 | Does the audio carry liner text or eye writing? | **NOTHING but titles**: "All-Seeing Eye" (no in-game placement listed), "Kolmisilmän Koipi", "Kolmisilmä"; Finnish out-take titles glossed by the wiki; no lyrics or notes on any track page. | 63 tracks, 3 eye-named, 0 lyrics |
+| T2262-5 | Do 2024–2026 statements or non-English store pages bear on the eyes? | **NO**: no Mastodon status after 2026-09-19, the official JA/ZH/RU blurbs are the same boilerplate, and release notes never say "eye" (already credited). | 4 locales, 0 eye words |
+| T2262-6 | Is there official merchandise art to read? | **NO authenticatable official merch**: the "official" storefront is print-on-demand and not Nolla's; the press kit lists none. | 1 storefront, 0 studio statements |
+
+## Ideas from step 2262 (three, none run)
+
+All three are in [GATHER_2262](gather/GATHER_2262.md) with predictions and costs. None was run; none names a glyph
+value; none evaluates a number at 83, at 1,027, at the window lengths or at the panel counts.
+
+| ID | Hypothesis | Prediction about the published glyphs or the record | Rough cost | Status |
+| --- | --- | --- | --- | --- |
+| I2262-1 | The album covers publish a keyed inscription in the makers' own script, so a readable maker ring text exists at least once. | If the panels' marks are the same inventory as the rune alphabet, at least one cover mark recurs among the panel marks and the three numeral forms recur; if none does, the scripts are distinct and the covers are a comparison, not a key. Shape-only, no count at 83. | 45–60 min | unrun |
+| I2262-2 | A ring device in these makers' hands carries exactly one variable — the volume number — around a fixed sentence. | Predicts that a ring-like feature read into the plates is an ordering or serial marker, not prose; rings that repeat identically across bodies refute it. | 45 min | unrun |
+| I2262-3 | Where these makers publish invented writing they ship a key and a named source text, and players read it. | Predicts any authored Eye crib would be a sentence with a source, not a table; the absence of any gloss for the panels in albums, store pages, art pages and 2024–2026 statements is then evidence about intent. | 1 h | unrun |
+
+## Folded from step 2257 (lane 2) — fifteen accepted rows, none run
+
+Folded 2026-12-02 by lane 1 and the pending file deleted. Step 2257's review accepted the fifteen rows below and struck
+I2257-3 (periodic step pattern), I2257-4 (unrelated alphabets) and I2257-8 (trigger between repeats). The step also
+proposed wording corrections to F2228-23, recorded in its note; they change no row here.
+
+| ID | Hypothesis | Prediction about the published glyphs | Test and cost |
+| --- | --- | --- | --- |
+| I2257-1 | An interrupted-key progression is anchored by a trigger letter that restarts the series. | One glyph's occurrence pattern explains the offsets between windows; no single glyph matching the offsets refutes it. | Synthetic plants then read-only offset comparison; 1–2 h |
+| I2257-2 | The windows are latent repetitions enciphered at a cyclical offset. | Window gap patterns coincide exactly after an integer offset; all-distinct patterns refute it. | Bookkeeping over published alignments; 45 min |
+| I2257-5 | The maker used a dinome/frequential matrix. | Glyph pairs behave like two independent coordinates: no adjacent equality within a coordinate, different repeat profile. | Synthetic dinome plants at the eyes' length; 1 h |
+| I2257-6 | A Kryha-style fixed gear drives the progression. | Offset statistics cluster into few step classes; all-distinct offsets refute it. | Synthetic fixed-gear plants then a read-only tally; 1 h |
+| I2257-7 | A probable-word attack is defined only if one window's equality pattern matches a word exactly. | At most one or two words fit without edits; no fit kills the route for that window. | Interval-pattern matching on a declared word list; 45 min |
+| I2257-9 | A text-derived progression leaves monoalphabetic conditional distributions at exactly one interval. | Monoalphabeticity at one interval only; all intervals alike refutes it. | Conditional distributions with volume checks and nulls; 1–2 h |
+| I2257-10 | A cyclic irregular progression of cycle length L gives isomorphs only at offsets that are multiples of L. | The eighteen windows' pairwise offsets share a common factor; coprime or scattered offsets refute it. | Bookkeeping; 45 min |
+| I2257-11 | Passages at coinciding relative shifts can have columns pooled to fill each other's gaps. | A declared column-pair set pools to something clearly more monoalphabetic than random pairs. | Declared pairs with matched shuffles; 1 h |
+| I2257-12 | If the alphabets are shifted copies of one component, pooling by cumulative shift (not position) should be monoalphabetic at exactly one width and phase. | Exactly one width-and-phase beats the shuffled controls with neighbours at random. | Declared menu, phases and nulls; 1–2 h |
+| I2257-13 | A machine-like step sequence uses small integers with few repeats rather than uniform draws. | A recovered shift series concentrates on small values with repeated blocks; a uniform spread refutes it. | Synthetic fixed-gear plants then a read-only tally; 1 h |
+| I2257-14 | An invariant survives across window pairs beyond each window's own equality pattern. | Implication sets from different pairs intersect non-trivially; a matched shuffle gives none. | Bookkeeping with matched shuffles; 1 h |
+| I2257-15 | The step schedule is a keyed generator of the numeric-key/interruption/decimal kind. | One declared generator reproduces the offset multiset better than chance. | Bookkeeping on a declared menu; 1–2 h |
+| I2257-16 | A plugboard-style relabelling between two cryptoperiods makes the composed alignment map an involution. | At least one window pair yields an involutive alignment; a non-involutive map refutes it. | Bookkeeping; 1 h |
+| I2257-17 | The shared opening glyph is an *indicator* labelling a keyed schedule rather than carrying text. | One declared schedule decodes all nine bodies with the opening glyph excluded; needing different schedules refutes it. | Bookkeeping on a declared menu; 1 h |
+| I2257-18 | The maker used a Wheatstone-type device, where the step is plaintext-driven and a repeated letter is replaced by an infrequent one. | No plaintext doubles in any recovered text and every alignment map is a power of one displacement; a map outside that cyclic group refutes it. | Synthetic plants first, then bookkeeping; 1–2 h |
+
+## Folded from step 2258 (lane 3) — two accepted rows, none run
+
+Folded 2026-12-02 by lane 1 and the pending file deleted. The review accepted I2258-1 and I2258-2 and struck I2258-3
+(the provenance of the normalised reading).
+
+| ID | Hypothesis | Prediction and test | Cost |
+| --- | --- | --- | --- |
+| I2258-1 | A 2023 document reports that a trigram's first two eyes are never both left and never both down. | Check the published 83-trigram support for L-L and D-D in components 1–2, then 1–3 and 2–3; ten specific absent trigrams are predicted if true. Naming-free, no count at 83. | 15 min |
+| I2258-2 | A diamond-walk letter map pairs the 21 lattice positions of the summed direction walk with the 21 most frequent English letters. | Read all nine messages and score against 1,000 shuffles that keep the letter multiset; a designed lattice beats 95% of them. | 60–90 min |
+
 <!-- Step 2259 rows, lane 1, 2026-12-02. Reading only: no test, score, fit or measurement was run. -->
 
 **Daily summary, 2026-12-02 (step 2259, lane 1).** I read the writing the makers actually put on screen in their three
@@ -58,32 +140,33 @@ why, not to leave it bare.
 | T2259-15 | What did the studio say its writer was hired to do? | **Prose**: Facepalm's own announcement (2012-07-31) has Harjola explaining that Jubert was "developing the plotting, planning out the dialogue and even helping us write our press releases" — plotting and dialogue, with no script, language or code named in the one post where the studio describes its narrative work. | 1 studio post, 0 script mentions |
 | T2259-16 | Does the studio's dev blog document any constructed writing? | **NO (read out, not refused)**: the Wayback CDX that had refused three times answered at 17:00 UTC; the blog's Archives widget lists 22 months (Nov 2009 – May 2013) and stops at the game's release, and its 2012–2013 inventory is eleven posts of PR, art, trailers and one technical note, with one narrative-design post ("Part 1") and no "Part 2". The hidden writing is documented by players and a FAQ, not by its authors. | 22 archived months, 13 posts enumerated, 1 narrative post |
 
-## Ideas from step 2259 (nineteen, none run)
+## Ideas from step 2259 (thirteen after review, none run)
 
-All nineteen are in [GATHER_2259](gather/GATHER_2259.md) with predictions and costs; none was run. The two continuation-5 rows (T2259-15, -16) add facts but no idea: they support I2259-1 and I2259-4. None evaluates a number at
-83, at 1,027 or at the window lengths. Lane-1 note: both `notes/pending/step2257_IDEAS_ROWS.md` and
-`notes/pending/step2258_IDEAS_ROWS.md` are left in place, because steps 2257 and 2258 were still running when this step
-closed (2258's file landed during the run); neither was folded and neither was read.
+**Review of 2026-12-02 (lane 1, step 2262).** Six of the nineteen rows were removed: I2259-5 and I2259-14 are merged into
+I2259-4 (both are the same prediction — a maker explanation or hint route must exist — so the row now carries the
+rule-encoding and the text-budget precedent as its basis); I2259-12 is merged into I2259-2 (both ask what kind of symbol
+system the panels would be, so the geometric-notation precedent is folded in); and I2259-7, I2259-9 and I2259-17 are
+struck (I2259-7 is a comparison of Abstractica clue style with nothing on the panels; I2259-9 is the documentation-ecology
+caveat, already stated as F2259-25; I2259-17 is an intent argument with no read that could settle it). Thirteen remain,
+all in [GATHER_2259](gather/GATHER_2259.md) with predictions and costs, and none was run. The two continuation-5 rows
+(T2259-15, -16) add facts but no idea: they support I2259-1 and I2259-4. None evaluates a number at 83, at 1,027 or at
+the window lengths. Lane-1 note: both `notes/pending/step2257_IDEAS_ROWS.md` and `notes/pending/step2258_IDEAS_ROWS.md`
+were folded at step 2262 and deleted; `notes/pending/step2260_IDEAS_ROWS.md` is left untouched because that step is still
+running.
 
 | ID | Hypothesis | Prediction about the published glyphs or the record | Rough cost | Status |
 | --- | --- | --- | --- | --- |
 | I2259-1 | An ESA-style substitution must ship a crib somewhere. | Predicts at least one bilingual passage or labelled key: a glyph run aligned with a known-language phrase. Absence is unsupported, not excluded. | 1–2 h, reading only | unrun |
-| I2259-2 | An invented *font* substitutes letter-for-letter and keeps a bounded inventory with punctuation. | Predicts a small complete inventory with punctuation and an alphabet-sized membership; a non-linguistic stream predicts neither. Shape/bookkeeping, no count at 83. | 1–2 h, naming-free | unrun |
+| I2259-2 | An invented *font* substitutes letter-for-letter and keeps a bounded inventory with punctuation; an invented *notation* instead carries a stated geometric rule. (Merged with I2259-12.) | Predicts either a small complete inventory with punctuation and alphabet-sized membership, or a hand-workable table and a stated rule (rotation, pairing, counting); a non-linguistic stream predicts neither. Shape/bookkeeping, no count at 83. | 1–2 h, naming-free | unrun |
 | I2259-3 | Hidden-by-placement and hidden-by-substitution fail differently. | Placement-hiding predicts legibility wherever the text is visible plus a visibility trigger; substitution predicts illegibility everywhere until a mapping is found. | 30–45 min, reading only | unrun |
-| I2259-4 | The makers' practice predicts a route in, or a cut, rather than a bare puzzle. | Predicts that any claimed Eye-like puzzle has a documented hint route or a maker statement of deliberate difficulty. The eyes have one confirmatory sentence and no route. | 1 h, bookkeeping | unrun |
-| I2259-5 | Meaning-in-rules is the group's other hiding method and ships with a plain-language key. | If the eyes carry a meaning, this precedent predicts a maker explanation eventually; its absence after six years is a datum, not a proof. | 30 min, reading only | unrun |
+| I2259-4 | The makers' practice predicts a route in, or a cut, rather than a bare puzzle; and where they encode a meaning (in rules, in a script) they eventually explain it in plain language. (Merged with I2259-5 and I2259-14.) | Predicts a documented hint route, a maker statement of deliberate difficulty, or a later plain-language explanation. The eyes have one confirmatory sentence, no hint route and no explanation — a datum, not a proof. A diegetic reading also predicts a length statement, as The Swapper's 3,000-word budget supplies. | 1 h, bookkeeping | unrun |
 | I2259-6 | A coherent but wrong reading can "finish" a puzzle, and the maker knows it. | Predicts that near-miss fits will look self-consistent rather than broken, so fit alone cannot identify the intended plaintext. | 1 h, design reading | unrun |
-| I2259-7 | The maker's earlier *letter* puzzles are the right comparison class, not his symbol game. | Abstractica's cryptogram levels (already on record) predict a word answer reached from a readable clue; a symbol stream predicts no word answer. | 45 min, reading only | unrun |
 | I2259-8 | These makers avoid inventing languages when a real one will do. | Predicts that any Eye crib, if it exists, is a sentence rather than a table. | 30 min, bookkeeping | unrun |
-| I2259-9 | Public documentation is a poor sample of what shipped. | Predicts that "nobody documented X" is weak evidence about the eyes, and that any negative must name its source layer. | 20 min, bookkeeping | unrun |
 | I2259-10 | In-world maker notes are a distinguishable register from puzzle text. | A note reading predicts a first-person, past-tense, design-directed voice with optional reading. The published panels carry none of these, so a note reading needs an author voice the panels lack. | 45 min, reading only | unrun |
 | I2259-11 | The makers will make an invented script hard enough that one player cannot finish it, provided a crowd is expected to try. | A cooperative-design reading predicts a maker statement inviting collective solving and low per-player difficulty, plus an anchor; ESA shows all three, the Eye record shows the invitation and no anchor. | 45 min, reading only | unrun |
-| I2259-12 | Invented notations by these makers carry a formal or geometric twist, not a linguistic one. | A maker-made symbol system predicts a stated usable rule (rotation, pairing, counting, code that turns corners) and a hand-workable table; a natural-language cipher predicts frequency structure and an alphabet table. | 1 h, naming-free | unrun |
 | I2259-13 | The Swapper may carry longer wall texts than its one-line Watcher lines (a 2013 Steam thread claims "at least 50 words each"). | If such texts exist and are enciphered English, the makers did build a cipher and the "only prose" answer needs a caveat; if English prose, the claim collapses. Non-Steam documentation only. | 45 min, reading only | unrun |
-| I2259-14 | In-fiction maker text is budgeted short, so a diegetic reading of the panels implies a length commitment in the record. | A diegetic reading predicts a maker length statement; its absence, against the 3,000-word Swapper precedent, predicts the panels are not diegetic text. | 30 min, bookkeeping | unrun |
 | I2259-15 | The makers' key material lives in the environment, not in text (ESA's four letters are read off art, stone, wall and ruin). | An environmental-key reading predicts any Eye key is an independent non-textual feature of the shipped world (mural, altar, relief, room) that can be pointed at without decoding the panels. | 1–2 h, reading only | unrun |
 | I2259-16 | In these games an eye mark is a state indicator, not a character (it appears when a code is accepted; thirteen signs register with an eye). | Reading the panels' eye-like elements as status cues predicts they recur at fixed structural positions and pair with a count/completion display, not with sequences. | 30–45 min, reading only | unrun |
-| I2259-17 | These makers judge a hidden text by whether players discuss it (Jubert: "discussing the story at great length"; Teikari: "encourage the playerbase to cooperate"). | A designed-to-be-solved cipher predicts six years of the discussion and a maker nudge of the kind ESA got; their absence is evidence about intent, not solvability. | 30 min, bookkeeping | unrun |
 | I2259-18 | A simple font substitution is crackable from quantity alone; the crib is a shortcut, not a requirement (the 2021 ESA player who translated before meeting the eagle). | A substitution of a natural language predicts stable word-like recurrence of glyph n-grams learnable without any bilingual passage; a non-linguistic stream predicts none. Shape/bookkeeping, no count at 83 or 1,027. | 45 min, reading only | unrun |
 | I2259-19 | These makers' only glyph-level meaning modifier is a shown overlay (Baba's strikethrough), never a hidden extra symbol. | If the panels carry a mark that changes a glyph's reading, it should be a visible overlay applied by a declarable rule to an unchanged glyph, not a separate symbol in the sequence. Shape-only, naming-free, no count at 83. | 30–45 min, shape-only | unrun |
 
