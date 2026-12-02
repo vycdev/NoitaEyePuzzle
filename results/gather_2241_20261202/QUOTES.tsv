@@ -1,0 +1,31 @@
+fact	source	date	quote	note
+F2241-1	S2241-1	2019-09-21	"We'd sure love to have workshop support. What I can say is that the game will probably have at least some sort of mod support, though probably not on day one. It'd be super interesting to see what kind of mods people make!"	Harjola, NollaOlli
+F2241-2	S2241-1	2019-09-21	"Hopefully there will be modding support in the future, so people can do 'levels' that way. There probably won't be a proper level editor."	Purho, gummikana
+F2241-3	S2241-2	2019-10-23	"this update enables the experimental mod support for Noita ... To get started with making mods, see Noita/tools_modding folder"	Steam announcement prose
+F2241-3	S2241-2	2019-10-23	"FEATURE: Added a secret wormy thing" / "UPDATE: Added a secret ending"	same release notes
+F2241-4	S2241-3	2020-01-24	"MODDING: Added modding agreement"	release notes
+F2241-5	S2241-4	2020-02-24	"Noita now has Steam Workshop support! This makes installing and sharing mods much more easy."	announcement
+F2241-5	S2241-4	2020-02-24	"Guide to installing mods 1) Click on Mods in the main menu ... 6) Start a new game through the main menu"	announcement
+F2241-6	S2241-5	2026-12-02	"The Steam Workshop for Noita"	only text on the landing page
+F2241-7	S2241-6	2020-02-28	"Copy all files from Noita\tools_modding into the Noita root directory ... Run data_wak_unpack.bat ... This will unpack Noita data, so it can be edited."	Getting-started.md
+F2241-8	S2241-6	2020-02-28	"Mods ... can add and customize player characters, spells, perks, game balance, gameplay, localizations and much more."	Home.md
+F2241-9	S2241-7	2026-12-02	"Modding extra tools / wand_generator.zip (1.3 MB) / gun_generator.zip (1.3 MB)"	whole official page
+F2241-10	S2241-8	2019-10-31	"All of Noita's base assets (spritesheets, scripts, entity definitions) are packed inside Noita/data/data.wak"	wiki Modding page
+F2241-10	S2241-8	2019-10-31	"Many of the resources might be hidden. Click the 'View' button and check 'Hidden items' to see all them."	wiki Modding page
+F2241-10	S2241-8	2019-10-31	"Now you have plain access to all of Noita's Lua code, entity XML definitions and spritesheets. You can now literally go and check out any gameplay secrets"	wiki Modding page
+F2241-11	S2241-10	2024-03-25	"The spawning of the Eye Messages" / "The spawning of the Cauldron Room"	Mod Restrictions list
+F2241-11	S2241-10	2024-03-25	"The messages from the gods, Eye Messages and Cauldron Room are likely disabled to keep them more secret/hidden"	community inference
+F2241-12	S2241-12	2025-03-07	"Two Secrets eyes eyes eyes and cauldron"	Disable Mod Restrictions description
+F2241-12	S2241-13	2024-09-07	"Eyes render as circles: Change the eyes to render like the Paha Silmä, requires disable mod restrictions to be enabled."	engine patcher README, feature from 2024-09-07 commit
+F2241-13	S2241-14	2024-04-30	"MODDING: -enable_unsafe_paths command argument added, it allows the game to access all files on your hard drives"	release notes
+F2241-14	S2241-14	2024-04-08	"BUGFIX: Fixed a security vulnerability in the modding API (Thank you Dexter Castor Döpping)"	release notes
+F2241-15	S2241-15	2021-03-30	"There is also a thriving modding scene, which is producing amazing mods for the game."	Steam announcement
+F2241-16	S2241-16	2025-05-31	"READ_ME_FIRST.txt" / "Noita-ModdingAgreement-vXXX.rtf"	required reading in tools_modding
+F2241-16	S2241-16	2025-05-31	"Modding Noita is only allowed if you agree to the Modding Agreement. ... Uploaded mods will be hidden until you have agreed the Steam Workshop Legal Agreement."	uploader prompt
+F2241-17	S2241-17	2026-12-02	"Contains the virtual file tree of the game's assets, which can be extracted by passing the -wizard_unpak command-line flag to Noita."	File Formats page
+F2241-17	S2241-17	2026-12-02	"Key, IV: 'WhenYouHaveNothingLeftToSeek', 'PeopleWillRejoiceAndDance'"	Guide: Noita folders, default save encryption
+F2241-21	S2241-14	2019-12-19	"MODDING: Mods can define new game modes (see mods/nightmare for an example)" / "MODDING: Lua/BUGFIX - fixed a lua sandbox escape exploit"	release notes
+F2241-22	S2241-14	2024-04-30	"MODDING: Lua - added ModDoesFileExist" / "exposed ModTextFileGetContent and ModTextFileWhoSetContent to all lua scripts"	release notes
+F2241-22	S2241-22	2026-12-02	"Allows access only to data files and files from enabled mods. ... Can only be used on files with these extensions: .txt .csv .xml .lua .frag .vert"	ModTextFileGetContent docs
+F2241-23	S2241-22	2026-12-02	"Noita is using Lua 5.1, and restricts the API usage unless 'Unsafe mods' is set to 'Allowed'."	Lua API page
+F2241-23	S2241-22	2026-12-02	"the safe list excludes load, loadstring, require, gcinfo, collectgarbage, io and os"	Lua API page, normalised

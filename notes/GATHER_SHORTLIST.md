@@ -2,19 +2,28 @@
 
 Twenty-four untested ideas from the gathering notes, ranked by a judgment of plausibility and cost. The estimates include a first check and controls. This is a reading list. Reviewed through the step 2227 note (December 1, 2026), which was reading only: no page beyond 2218's fourteen was found and no display-case photograph of a donated page exists, so the order below is unchanged and nothing new qualifies as a glyph check.
 
+## Addendum after step 2241 (December 2, 2026)
+
+**New in this refresh — step 2241 (lane 1, the modding gate).** Five proposals from
+[GATHER_2241](gather/GATHER_2241.md#ideas); none is a glyph check, and all rest on the maker-side modding record
+rather than a new page. The strongest is a *scope* test: the Eye and Cauldron suppression appears in a generic
+“mod restrictions” list beside achievements and bones files, so the no-mod condition may be an anti-cheat flag,
+not an Eye-specific protection.
+[I2241-1](gather/GATHER_2241.md#ideas) (translation-only mod probe) is about 30 minutes with the owner's game;
+[I2241-5](gather/GATHER_2241.md#ideas) (restriction-lifting patch as an observation route) is about 1 hour.
+Neither was run, and both need the owner's game, so neither displaces the ranked twenty. The three dating ideas
+(I2241-2, -3, -4) need two builds or the shipped agreement and are 30 minutes to 3 hours. Nothing in this
+refresh is a glyph check under 90 minutes.
+
 ## Addendum after step 2238 (December 2, 2026)
 
-**New in this refresh — step 2238 (lane 1, the makers' spoken record).** Seventeen proposals from
+**New in this refresh — step 2238 (lane 1, the makers' spoken record).** Eleven accepted proposals from
 [GATHER_2238](gather/GATHER_2238.md#ideas) after the continuation added Purho's GDC 2019 Noita talk, Teikari's
 2022 and 2023 Baba Is You talks and his free GDC 2020 deck, and the fourth sitting the full seven-minute eye
-Q&A and Purho's 2020 fireside chat; none is a glyph check, and the strongest is a
-*structural* question the reading made possible rather than another page to open:
+Q&A and Purho's 2020 fireside chat. Six further proposals (I2238-2, -3, -6, -8, -10 and -16) were struck at
+review and are not listed; none of the survivors is a glyph check, and the strongest is a *structural* question
+the reading made possible rather than another page to open:
 
-- [I2238-8](gather/GATHER_2238.md#ideas) **Look for the access route, not the key.** In 2022 Teikari said he
-  wanted secret content in Baba Is You and that "how would the secret content be accessed … was a very big
-  design question that took me a long time to answer". If that policy transfers, the eyes have a place, object
-  or condition that reveals them. A shipped-string and entity-name search for an access-shaped object near the
-  panel site is text-only. About 2 hours, and the best new item of the day because a hit names a route.
 - [I2238-1](gather/GATHER_2238.md#ideas) **Look for the instruction, not the key.** Teikari's own account of
   how he hides a feature is an unannounced thing plus instructions findable by "looking around a bit" in a
   public place. If the eyes were hidden the same way, some public text describes a *procedure* for reading
@@ -23,9 +32,6 @@ Q&A and Purho's 2020 fireside chat; none is a glyph check, and the strongest is 
   to the emergent system than actually might even be in there"; if the panels are an easter-egg artefact their
   symbol statistics should look procedural beside the game's other decorative glyph sets. About 3 hours and it
   needs one other glyph set from shipped data.
-- [I2238-10](gather/GATHER_2238.md#ideas) **Date the silence.** The dedicated GDC 2019 Noita talk has no
-  secrecy vocabulary, so if the panels were never part of the told design story they should enter in a patch
-  whose public copy is about something else. About 2 hours of index work over notes already read.
 - [I2238-11](gather/GATHER_2238.md#ideas) **Look for the players' instructions, not the makers'.** The 2020
   talk says modders found the hidden Baba editor and documented it on Steam, so a community-authored
   procedure that predates the cipher work would fit the pattern. About 1 hour, index only.
@@ -33,19 +39,12 @@ Q&A and Purho's 2020 fireside chat; none is a glyph check, and the strongest is 
   the directions; the hiding was his, the documentation was the community's. A drafted "match the ESA shape"
   idea was withdrawn on review because F2213-16 and I2213-2 already hold the ease-of-entry and receipt
   arguments, so it would repeat step 2213.
-- [I2238-3](gather/GATHER_2238.md#ideas) **Enumerate 2022–2026 maker talks.** An unrelated Nordic Game Jam
-  2025 talk by Teikari appears in no lane-1 note; the same channels may hold other unread appearances, and any
-  Noita remark in them would be the first post-1.0 spoken body. About 2 hours.
 - [I2238-4](gather/GATHER_2238.md#ideas) **Deferred-hint accounting.** "Difficulty from the rules that are not
   in the level" predicts help that appears only after failure; counting gated hint strings per area separates
   deferred from absent. About 2 hours, shipped strings.
-- [I2238-2](gather/GATHER_2238.md#ideas) **Close the 2019–2020 talk window.** A complete talk list for
-  2019-01 to 2020-10 should contain zero further maker bodies. About 1.5 hours.
 - [I2238-5](gather/GATHER_2238.md#ideas) **Date the breadcrumbs.** Teikari's April 2021 "I've tried to add some
   more breadcrumbing" implies any such crumbs postdate that month; needs two builds across the window. About
   3 hours.
-- [I2238-6](gather/GATHER_2238.md#ideas) **Announcements are open, so a confirmation would be dated.** A cheap
-  index check against any community claim that "the devs confirmed it". About 1 hour.
 - [I2238-7](gather/GATHER_2238.md#ideas) **Staggered content bisect.** The Snowy-update copy says players would
   "notice additional festive spirit" over the coming days, so these makers do ship hidden things inside live
   builds; if the eyes follow that habit their first build is mid-patch, not a version bump. About 3 hours and
@@ -75,9 +74,6 @@ proposals; they rest on written maker material, not on talk captions:
   would not colour first experiences and confirmed a story existed without saying what it was, so an eye
   explanation should arrive only after the makers judge discovery complete. About 1.5 hours of index work over
   material already read; a dated maker explanation before any community reading would refute it.
-- [I2238-16](gather/GATHER_2238.md#ideas) **No external key table.** Non-disclosure treated as a genre property
-  predicts that every route to the meaning is inside the build and no maker-side document names the panels'
-  content; a surviving note or art caption describing it would refute the reading. About 1 hour, index work.
 - [I2238-17](gather/GATHER_2238.md#ideas) **No in-game gloss.** The studio chose no explanatory text at the end
   of The Swapper, so a solved panel set should have no in-game legend to check against, only readable recovered
   text plus exact re-encryption; a found legend or a cutscene that prints the meaning would refute it. About
@@ -112,7 +108,8 @@ either already answered by 2235's own reading or not about the eyes.)*
 Step 2238 read the makers' spoken record and closed its cheap legs: both unread caption tracks, the official
 channel's descriptions, the GDC and conference talks 2009–2026, the festival and award programmes, and (last) the
 Aalto lecture index, which lists exactly two Nolla-maker lectures in eight seasons. Its successor items are the
-visible-entry and community-procedure questions (I2238-8, I2238-11), one hour of index work each.
+community-procedure question (I2238-11), the terminal-text question (I2238-12) and the world-hiding test
+(I2238-14), one to two hours of index work each.
 
 Nothing in this refresh displaces the ranked twenty, and no item is a glyph check under 90 minutes. The second
 sitting added two dated negatives rather than new ideas: Harjola's personal domains have zero archive captures,
