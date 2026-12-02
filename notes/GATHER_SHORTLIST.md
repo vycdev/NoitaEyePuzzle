@@ -5,6 +5,10 @@
 Refreshed after the lane-1 fold of steps 2254 and 2255 and after the step-2256 review struck nine of its own rows. The
 step-2259 reading (makers' earlier-game scripts) added no new experiment, so the order changes only where a struck row
 leaves a gap or where a newly accepted row is cheap and decisive. Nothing was run; **every entry below is unrun**.
+Continuation 1 of 2259 added four further unrun ideas (I2259-11 to -14, in the note and the ledger): a cooperative-design
+reading check, a formal-notation shape check, the Swapper wall-text check against non-Steam documents, and a short-text
+economy bookkeeping check. None enters the twenty, because each is a reading task that depends on a body not yet
+documented rather than a decisive test of a family.
 
 The struck 2256 rows are not cited in this refresh; the earlier 2256 section below is kept as history, and its citations
 of I2256-4, -9, -10, -11, -12, -13, -14, -16 and -17 are void. The eight surviving

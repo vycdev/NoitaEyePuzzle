@@ -80,7 +80,7 @@ asymmetry is the honest thing to carry forward.
 
 ## Counts
 
-**36 new bodies** read (43 source rows: those 36, two already-credited pages re-read or identity-checked, and five dated
+**36 new bodies** read (42 source rows: those 36, two already-credited pages re-read or identity-checked, and four dated
 refusal rows), **32 counted information items**, **14 unrun ideas**. Sources that are already credited elsewhere are
 marked ▲ for new or ○ for re-read in the table. Two encyclopedia articles, several region pages, two minor maker posts and
 a review or two are noted as background and not counted. The "about 25" item guide is exceeded by seven: continuation 1
