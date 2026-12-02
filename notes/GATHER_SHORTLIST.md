@@ -8,9 +8,11 @@ leaves a gap or where a newly accepted row is cheap and decisive. Nothing was ru
 Continuation 1 of 2259 added four further unrun ideas (I2259-11 to -14, in the note and the ledger): a cooperative-design
 reading check, a formal-notation shape check, the Swapper wall-text check against non-Steam documents, and a short-text
 economy bookkeeping check. Continuation 2 added three (I2259-15 to -17): the environmental-key reading of the panels, the
-eye-as-state-indicator shape check, and the "players discuss it" intent test. None enters the twenty, because each is a
-reading or bookkeeping task rather than a decisive test of a cipher family; the twenty below is unchanged and **every
-entry is still unrun**.
+eye-as-state-indicator shape check, and the "players discuss it" intent test. Continuation 3 added two more (I2259-18,
+-19): a quantity-alone substitution check following the 2021 ESA player who cracked the script before the eagle, and a
+shape check for shown overlays versus hidden extra symbols, following Baba's strikethrough. None enters the twenty,
+because each is a reading or bookkeeping task rather than a decisive test of a cipher family; the twenty below is
+unchanged and **every entry is still unrun**.
 
 The struck 2256 rows are not cited in this refresh; the earlier 2256 section below is kept as history, and its citations
 of I2256-4, -9, -10, -11, -12, -13, -14, -16 and -17 are void. The eight surviving

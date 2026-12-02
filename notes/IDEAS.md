@@ -4,9 +4,9 @@
 earlier games — the alien-language terminals in Environmental Station Alpha, the hidden text in Baba Is You, and the
 terminal logs in The Swapper — together with the makers' own notes and five written post-mortems about them, and I decoded
 nothing, tested nothing and counted no glyph. The answer is that only Environmental Station Alpha invents a script, and it
-turns out to be a plain letter-for-letter substitution of English taught by one sentence printed in both languages,
-carrying directions to places in the game and one boss's name, and designed for a crowd of players to crack together even
-though a single careful player can work it out in days. The clearest new finding is what happened afterwards: a streamed
+turns out to be a plain letter-for-letter substitution of English taught by one sentence printed in both languages (and, one 2021 player reports, crackable even before meeting that
+sentence), carrying directions to places in the game and one boss's name, and designed for a crowd of players to crack
+together even though a single careful player can work it out in days. The clearest new finding is what happened afterwards: a streamed
 audience of more than a hundred people still needed the developer's help with the riddles that followed, and the areas were
 patched to be less cryptic; Baba Is You has no cipher at all, only English letters you push around, the maker's own English
 notes on in-game signs, a joke strategy guide, rules you can hide, and a deep secret built out of the rules themselves.
@@ -20,11 +20,11 @@ for one.
 # Step 2259 — what the makers' earlier games actually encode
 
 Reading only. Full note with links, quotations and the scope of each read: [GATHER_2259](gather/GATHER_2259.md); receipts
-in `results/gather_2259_20261202/`. **41 new bodies, three re-read/identity/background rows and six dated refusals; 37
-counted information items; 17 unrun ideas.** Continuation 1 (same step, second sitting) read the bodies the first sitting
+in `results/gather_2259_20261202/`. **43 new bodies, six already-credited or background rows and six dated refusals; 39
+counted information items; 19 unrun ideas.** Continuation 1 (same step, second sitting) read the bodies the first sitting
 had refused through Wayback captures and the maker/writer interviews; continuation 2 read the playthrough-level guide that
-supplies the key-material detail and the writer's own blog. No Eye input, no glyph count, no fit, no test, no download, no
-login, no contact.
+supplies the key-material detail and the writer's own blog; continuation 3 read a 2021 player's postgame comment and the
+Baba wiki's "Text Crossing" page. No Eye input, no glyph count, no fit, no test, no download, no login, no contact.
 
 The three bodies that mattered, in one line each: ESA's alien script is a **glyph substitution of English** cued by a
 bilingual sentence and carrying only location hints; Baba Is You's hidden writing is **English prose** (maker notes on
@@ -52,10 +52,11 @@ why, not to leave it bare.
 | T2259-11 | Do these makers invent notations or only typefaces? | **Only typefaces and formal toys**: real Cyrillic drawn in an invented font, paper-puzzle rules published with their rules and taken to solvers, a scripting toy whose code "can turn in 90 degree angles" — no invented natural-language cipher anywhere. | 3 maker posts, 0 ciphers |
 | T2259-12 | Where does ESA hide the *key material* for its script? | **In the scenery, not the text**: the alphabet is taught by one bilingual speaker, but the four password letters are read off diskette artwork, sandstone blocks, a Temple wall and a submerged ruin, and the four alien figures' hints are "optional if you already know the exact locations". An eye also appears as a *confirmation lamp* at thirteen marked spots, and the maze glyphs are read by their largest feature. | 4 scenery keys, 13 eye-confirmed signs, 0 written keys |
 | T2259-13 | Can the Swapper's claimed 124-orb cipher texts be documented outside Steam? | **NO (dated searches)**: no wiki, guide, FAQ or review prints or translates them; only the 2013 Steam thread and its excerpts mention them, and the credited 33-entry transcription has nothing of that kind. The caveat stays open, not resolved. | 4 search routes, 0 transcriptions |
+| T2259-14 | Is ESA's bilingual crib necessary to crack the script? | **NO, per one player**: a 2021-01-04 comment says "I had it translated well before I found him", i.e. the substitution was learned from in-game text without the eagle; the difficulty reported is finding the four terminals and pillars, not reading the glyphs. | 1 dated comment, 0 alternative methods printed |
 
-## Ideas from step 2259 (seventeen, none run)
+## Ideas from step 2259 (nineteen, none run)
 
-All seventeen are in [GATHER_2259](gather/GATHER_2259.md) with predictions and costs; none was run. None evaluates a number at
+All nineteen are in [GATHER_2259](gather/GATHER_2259.md) with predictions and costs; none was run. None evaluates a number at
 83, at 1,027 or at the window lengths. Lane-1 note: both `notes/pending/step2257_IDEAS_ROWS.md` and
 `notes/pending/step2258_IDEAS_ROWS.md` are left in place, because steps 2257 and 2258 were still running when this step
 closed (2258's file landed during the run); neither was folded and neither was read.
@@ -79,6 +80,8 @@ closed (2258's file landed during the run); neither was folded and neither was r
 | I2259-15 | The makers' key material lives in the environment, not in text (ESA's four letters are read off art, stone, wall and ruin). | An environmental-key reading predicts any Eye key is an independent non-textual feature of the shipped world (mural, altar, relief, room) that can be pointed at without decoding the panels. | 1–2 h, reading only | unrun |
 | I2259-16 | In these games an eye mark is a state indicator, not a character (it appears when a code is accepted; thirteen signs register with an eye). | Reading the panels' eye-like elements as status cues predicts they recur at fixed structural positions and pair with a count/completion display, not with sequences. | 30–45 min, reading only | unrun |
 | I2259-17 | These makers judge a hidden text by whether players discuss it (Jubert: "discussing the story at great length"; Teikari: "encourage the playerbase to cooperate"). | A designed-to-be-solved cipher predicts six years of the discussion and a maker nudge of the kind ESA got; their absence is evidence about intent, not solvability. | 30 min, bookkeeping | unrun |
+| I2259-18 | A simple font substitution is crackable from quantity alone; the crib is a shortcut, not a requirement (the 2021 ESA player who translated before meeting the eagle). | A substitution of a natural language predicts stable word-like recurrence of glyph n-grams learnable without any bilingual passage; a non-linguistic stream predicts none. Shape/bookkeeping, no count at 83 or 1,027. | 45 min, reading only | unrun |
+| I2259-19 | These makers' only glyph-level meaning modifier is a shown overlay (Baba's strikethrough), never a hidden extra symbol. | If the panels carry a mark that changes a glyph's reading, it should be a visible overlay applied by a declarable rule to an unchanged glyph, not a separate symbol in the sequence. Shape-only, naming-free, no count at 83. | 30–45 min, shape-only | unrun |
 
 <!-- Step 2256 rows, lane 1, 2026-12-02 (later sitting). Reading only: no test, score, fit or measurement was run. -->
 

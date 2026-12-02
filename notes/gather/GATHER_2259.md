@@ -13,12 +13,14 @@ hidden-in-plain-sight message) that bears on the eyes?
 
 Clock: start **2026-12-02 15:05:50 UTC**, hard stop 18:05:50 UTC, with a 120-minute reading floor and a 180-minute stop.
 The first sitting closed at about **15:52 UTC** after about **29 minutes of reading** and 19 of writing; **continuation 1**
-read from **15:48 to 16:20 UTC**; **continuation 2** read from **16:13 UTC** to the closing clock in
-[`CHECKPOINTS.md`](../../results/gather_2259_20261202/CHECKPOINTS.md). Reading total for the whole step: about
-**53 minutes**; writing total: about **56 minutes**, over about 1 h 45 min of wall clock. The 120-minute reading floor was
+read from **15:48 to 16:20 UTC**; **continuation 2** read from **16:13 UTC** and closed at 16:28; **continuation 3**
+(this sitting) read from **16:29 UTC** to about **16:41**, then wrote. Reading total for the whole step: about
+**61 minutes**; writing total: about **48 minutes**, over about 1 h 45 min of wall clock (the closing clock is in the
+[`CHECKPOINTS.md`](../../results/gather_2259_20261202/CHECKPOINTS.md) receipt). The 120-minute reading floor was
 still **not met**, and the shortfall and its cause are stated in the receipts rather than padded. Continuation 2's
 receipt corrects two inflated figures left by continuation 1 (22/20 minutes for a 24-minute sitting); the correction is
-recorded there, and no fetch row was edited.
+recorded there, and no fetch row was edited. Continuation 3's two counted bodies are a 2021 player comment on the ESA
+postgame and the Baba wiki's "Text Crossing" page; the rest of its route was refused (see S2259-55).
 
 ## Answer in short
 
@@ -69,6 +71,21 @@ they were made. But the asymmetry is now sharper than "they always add a crib": 
 one player cannot finish it, provided a community is expected to try — which is exactly the mode the Eye record has, and
 which is the one hypothesis this corner cannot rule out.
 
+**One 2021 correction to that habit, from a player.** A dated r/metroidvania discussion of ESA's postgame (thread 2021-01-04,
+read through a 2023-04-11 Wayback capture because Reddit serves a shell to this host) carries the missing experiment from
+the player's side: "You'll certainly encounter the cypher too without the eagle (I had it translated well before I found
+him)" (F2259-39). So the bilingual sentence is a **shortcut, not a requirement**: a player who meets enough script
+in-game can crack the substitution from quantity alone, and the friction this commenter names is *finding* the four
+terminals and pillars, "which….I don't know how you're supposed to find these?", not reading the glyphs. That tightens
+the earlier claim rather than weakening it: the makers' script is crackable without the crib precisely because it is a
+simple font substitution with lots of text; the hunt around it is what needed easing.
+
+**And the one glyph-level modifier these makers wrote.** Baba's rules cross a line of text out to negate it — "TEXT is
+crossed off whenever a rule is negated … the crossing off of text itself is done by the help of NEVER" (F2259-40,
+S2259-53). That is a mark that changes meaning without being a symbol in a stream: it is an overlay applied by a stated
+rule, visible in place, and the letters underneath stay the same letters. It is the closest thing in this corner to a
+"meaning mark" on glyphs, and it is fully legible.
+
 **Two habits continuation 2 adds, both about *where* a key lives.** First, ESA separates the two halves of a key. The
 *alphabet* is taught by a speaker — one bilingual sentence from an alien figure — but the four code letters are not given
 in text at all: "The alien-writing clues reveal the four letters: diskette artwork read at 11-14 gives M; sandstone blocks
@@ -108,11 +125,11 @@ separate those two claims.
 
 ## Counts
 
-**41 new bodies** read (51 source rows: those 41, three already-credited pages re-read or identity-checked, one background
-body, and six dated refusal rows), **37 counted information items**, **17 unrun ideas**. Sources that are already
+**43 new bodies** read (55 source rows: those 43, six already-credited, identity-checked or background rows, and six dated
+refusal rows), **39 counted information items**, **19 unrun ideas**. Sources that are already
 credited elsewhere are marked ▲ for new or ○ for re-read in the table. Two encyclopedia articles, several region pages,
 two minor maker posts, one writer's how-to post and a review or two are noted as background and not counted. The "about
-25" item guide is exceeded by twelve: continuations 1 and 2 were directed to keep reading new bodies, and every added row
+25" item guide is exceeded by fourteen: continuations 1–3 were directed to keep reading new bodies, and every added row
 makes a distinct point about how these makers cue and hide writing; one earlier pair (the typeface rows) was merged to
 keep the inflation down.
 
@@ -209,6 +226,12 @@ counting them, and a maze read by "the largest circle of each four-way symbol" a
 is a *playthrough-level* description rather than a dated player's account, so it is used only for detail that agrees with
 the earlier credited guides and with the 2022 wiki's one-line summary.
 
+**The crib is optional in practice (continuation 3).** A 2021-01-04 player comment on the r/metroidvania postgame discussion
+says the script was cracked without the eagle: "I had it translated well before I found him" (F2259-39, S2259-52). That is
+the one player-side datum this corner lacked: the bilingual sentence made the substitution fast, but the substitution was
+also learnable from the script the player already met. It is a comment, not a guide, so it is used for that single point
+and prints no method.
+
 ## Stage 2 — Baba Is You: hidden text, but no script
 
 Five separate things, all ordinary English.
@@ -245,6 +268,12 @@ Five separate things, all ordinary English.
    ending is triggered by the global rule `ALL IS DONE` (S2259-33). Secrets here are **mechanic puzzles with a stated
    reward**, and the maker is explicit that omitting a meta layer would have been a mistake — the opposite of hiding a code
    with no route.
+
+6. **The one glyph-level modifier is a strikethrough.** The wiki's "Text Crossing" page says a rule's text is crossed off
+   whenever it is negated: "the crossing off of text itself is done by the help of NEVER", and text shared by two rules is
+   "only crossed off if both are invalid" (F2259-40, S2259-53). A line through a word is a mark that changes meaning, but it
+   is an overlay produced by a stated rule on the same Latin letters — visible, local and reversible — not a symbol added
+   to a sequence. It is the nearest thing in the three games to a meaningful mark *on* glyphs, and it stays legible.
 
 The independent trope record of Baba adds three details the wiki pages made and the earlier sitting did not: the endgame
 secret worlds include **Meta**, a world "where the rules themselves are the puzzle"; a hidden map region grants the word
@@ -431,6 +460,10 @@ say which half it means.
 | S2259-49 ○ | Tom Jubert, ["How to Work With a Writer (Or a Guide to Why Your Writer is Sulking)", 2014-07-30](http://tom-jubert.blogspot.com/2014/07/how-to-work-with-writer-or-guide-to-why.html) | Whole post (6,488 characters); production advice on narrative scale and schedule. Background, not counted. |
 | S2259-50 ✕ | `web.archive.org/cdx` for `facepalmgames.com/*`; `blog.facepalmgames.com`; `ivoox.com` episode 195 page; `reddit.com/r/IAmA/comments/2css7o` (JSON and old.reddit); `esa.wiki.gg/api.php` | Refused **2026-12-02 16:20–16:39 UTC**: the Wayback CDX endpoint returned its "Internet Archive services are temporarily offline" page again (second sitting in a row); the Facepalm blog subdomain did not resolve; ivoox returned no body on two routes; Reddit served its 40-character shell; wiki.gg served its challenge page to `api.php` (407 KB). Nothing was counted from any of these. |
 | S2259-51 ○ | [Kloonigames, "20 Years of Kloonigames", 2026-09-08](https://www.kloonigames.com/blog/general/20-years-of-kloonigames); the site's `?s=secret` and `?s=cipher` result pages | The post whole (3,043 characters) and both result pages: no post about hidden content, a cipher or an alphabet; the only hits are the game pages already swept in S2259-20. Background/negative, not counted beyond this line. |
+| S2259-52 ▲ | [r/metroidvania, "Not enjoying Environmental Station Alpha's postgame", thread posted 2021-01-04, 30 comments](https://www.reddit.com/r/metroidvania/comments/kqgb7b/not_enjoying_environmental_station_alphas_postgame/), read through the [2023-04-11 Wayback capture](http://web.archive.org/web/20230411021608/https://www.reddit.com/r/metroidvania/comments/kqgb7b/not_enjoying_environmental_station_alphas_postgame/) because the live and other archived forms serve a shell | The OP's postgame complaint and the top-level comment chain: the "hint-progression", "cypher without the eagle", four-terminals and "post-game consists of" paragraphs. Thread timestamps come from the page's own JSON (`"created":1609792263`). |
+| S2259-53 ▲ | [Baba Is You Wiki, "Text Crossing"](https://baba-is-you.fandom.com/wiki/Text_Crossing), wikitext through the API, read 2026-12-02 | Whole page (2,040 bytes): the NOT/NEVER crossing rules, the shared-text exception and the WORD-object cases. |
+| S2259-54 ○ | [Hempuli, "Below the Surface, part 1", 2026-09-11, `ruleid=684`](https://www.hempuli.com/blog/index.php?rule=id&ruleid=684) | Whole post; its account of the 2009 prototype, the *Exile* and Android Arts inspiration, and "Convenience and curiosity will lead the hero, not impregnable forcefields and scripted events". Background for the ESA lineage; no writing system, so not counted (part 2 is S2259-25). |
+| S2259-55 ✕ | `reddit.com/r/metroidvania/comments/j9s72v/...` (review); `esa.wiki.gg/wiki/Alien_Language` availability and a `2025id_` fetch; `web.archive.org/cdx` for `facepalmgames.com` (two queries) | Refused **2026-12-02 16:30–16:40 UTC**: both Wayback captures of the review return a 8,593-character shell with no post text; the wiki.gg availability API reports zero snapshots and the `id_` fetch returns a 4,604-byte error page; the CDX endpoint answered one small query but returned its "Internet Archive: Temporarily Offline" page to the larger ones, and `blog.facepalmgames.com` likewise. The Facepalm blog therefore remains unread; the 2013 dev diary and both Jubert postmortems are already credited at S2238-50, -49, -53. |
 
 
 
@@ -478,6 +511,8 @@ One passage making one point is one item. Two rows merge a second quotation from
 | F2259-36 | S2259-46 | "how much of our thematic work is actually adding to the fiction, and how much of it is just creative types wanting to feel clever?" | The Swapper's writer is on record doubting that a meaning placed below the threshold of notice is received at all, using Half-Life 2's drained-sea backdrop as his example of a detail he "never would have picked up on". Against the eye reading: this group does not treat a hidden-in-plain-sight message as a reliable channel; its practice is to put the text where a player will meet it. |
 | F2259-37 | S2259-47 | "we began with an assumption of a silent protagonist, assessed it, and decided it fit nicely … questions of identity and independence are central to the narrative … one who can't / won't speak through most of the game sits well with those ideals" | The writer's theory of withheld voice, written a month before The Swapper was announced: silence is a *character* choice, and the story arrives as text and environment. It is the same posture as the game's telepathic aliens who would not "need to read this message" — withholding speech, never inventing a language. |
 | F2259-38 | S2259-50 (dated searches; the Steam thread is prior found-not-read) | searches for a non-Steam transcription of The Swapper's 124-orb "cypher texts" returned only the 2013 Steam thread and its excerpts; no guide, wiki or review prints the texts | The only claimed *second* cipher in these games cannot be documented outside Steam: no non-Steam body transcribes or translates the 124-orb Watcher texts, and the game's credited FAQ lists 33 entries with no such page. The claim therefore stays unverified (I2259-13), and this note's "only prose" answer keeps that caveat rather than gaining a counterexample. |
+| F2259-39 | S2259-52 | "You'll certainly encounter the cypher too without the eagle (I had it translated well before I found him)"; "The guide also mentions needing to find four computer terminals which activate four pillars, which….I don't know how you're supposed to find these?" | A dated player says the substitution was solved **without** the bilingual crib, so the crib is a fast route rather than a necessary one — consistent with a simple font substitution over a lot of text. The same commenter says the *hunt* (four terminals, pillars) is what she could not locate, separating "crack the code" from "find the clue" one step further. |
+| F2259-40 | S2259-53 | "TEXT is crossed off whenever a rule is negated … the crossing off of text itself is done by the help of NEVER"; "Text that is part of two rules is only crossed off if both are invalid" | The makers' one glyph-level meaning modifier is a **strikethrough**: an overlay applied by a stated rule to unchanged letters, visible and local, not a new symbol in a stream. If the panels carry marks that modify a glyph's reading, this is the precedent to compare — a shown convention, not a hidden key. |
 
 
 
@@ -505,6 +540,8 @@ about the record.
 | I2259-15 | The makers' key material lives in the environment, not in text (ESA's four letters are read off art, stone, wall and ruin). | An environmental-key reading predicts that any Eye key would be an *independent, non-textual* feature of the shipped world — a mural, altar, relief or room arrangement — that can be pointed at without decoding the panels. Test by cataloguing candidate scenery against the published plates, with no count at 83. | 1–2 h, reading only |
 | I2259-16 | In these games an eye mark is a state indicator, not a character (it appears when a code is accepted; thirteen signs register with an eye). | Reading the panels' eye-shaped elements as status cues predicts they recur at *fixed* structural positions and pair with a count or completion display, rather than participating in sequences. Check the published plates' eye placement against that shape, naming-free. | 30–45 min, reading only |
 | I2259-17 | These makers judge a hidden text by whether players *discuss* it (Jubert: "discussing the story at great length"; Teikari: designed to "encourage the playerbase to cooperate"). | If the panels were a designed-to-be-solved cipher, six years of public effort should have produced the kind of discussion the makers treat as success, plus a maker nudge of the kind ESA got. The record's absence of both is evidence about *intent*, not about solvability, and predicts that any maker statement about the eyes will be about mystery, not about a key. | 30 min, bookkeeping |
+| I2259-18 | A simple font substitution is crackable from quantity alone, so a crib is a shortcut rather than a requirement (the 2021 ESA player who translated before meeting the eagle). | If the panels are a substitution of a natural language, their own repeated glyph n-grams should recur in word-like positions often enough to learn a partial mapping *without* any external bilingual passage; a non-linguistic stream predicts no such stable word-shape regularity. Test as a shape/bookkeeping statement on the published plates, with no count at 83 or 1,027. | 45 min, reading only |
+| I2259-19 | These makers' only glyph-level meaning modifier is a shown overlay (Baba's strikethrough), never a hidden extra symbol. | If the panels contain a mark that changes a glyph's reading, it should be a visible overlay (bar, cross, dot) applied by a declarable rule to an otherwise unchanged glyph, not a separate codepoint in the sequence. Check where published glyph differences are overlays versus distinct shapes; shape-only, naming-free, no count at 83. | 30–45 min, shape-only |
 
 
 ## Found, not read
@@ -554,8 +591,8 @@ I read what the makers' three earlier games actually put on screen as writing: E
 terminals, Baba Is You's hidden text and The Swapper's terminals, plus their own notes and post-mortems about them, and I
 decrypted, tested and counted nothing.
 The answer is that only Environmental Station Alpha invents a script, and it is an ordinary letter-for-letter substitution
-of English, taught by one sentence written in both languages, carrying location hints and a boss's name, and solved by
-players within days of release.
+of English, taught by one sentence written in both languages (a 2021 player reports cracking it before meeting that
+sentence), carrying location hints and a boss's name, and solved by players within days of release.
 The clearest new finding is that the script was meant to be cracked by a crowd: its maker said the puzzles were designed to
 encourage players to cooperate, and a streamed playthrough with a hundred-plus viewers still needed the developer's help
 with the riddles, after which the areas were patched to be less cryptic.

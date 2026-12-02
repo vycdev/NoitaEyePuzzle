@@ -45,4 +45,16 @@ produced them. No body was read twice from a route already recorded above.
 | 16:22–16:24 | `giantbomb.com/wiki/Games/Environmental_Station_Alpha`; `neoseeker.com/the-swapper/`; `gamepressure.com/the-swapper/walkthrough.z3b3a`; `www.gamereactor.eu/what-is-the-swapper` | Giant Bomb: Cloudflare "Attention Required" block; Neoseeker: "Security check" page (257 characters); Gamepressure: 404; Gamereactor: served page carried only navigation chrome (2,188 characters). | None read; none cited. |
 | 16:23 | `forum.cavestory.org/threads/environmental-station-alpha.4709/` | 200, but the served page is the forum shell (4,730 characters, navigation only) and its search requires a login, which is not available and not attempted. | Not read; not cited. |
 
+## Continuation 3 (16:29–17:00 UTC)
+
+Clock read at 16:29, 16:32, 16:35, 16:36 and 16:40. One Reddit body was reached through a capture (S2259-52); everything
+below stayed refused.
+
+| When (UTC, 2026-12-02) | Route | What came back | How the body was reached, if at all |
+| --- | --- | --- | --- |
+| 16:30 and 16:36 | `web.archive.org/web/2023…/r/metroidvania/comments/j9s72v/environmental_station_alpha_review/` (the availability API named the 2023-06-15 snapshot) | Both the generic `2023` redirect and the exact timestamp serve an 8,593-character shell with no post text and no `"created"` fields. The search-engine excerpt ("The alien language… I found no fun") is not counted. | Not reached; no item. |
+| 16:33 | `archive.org/wayback/available?url=esa.wiki.gg/wiki/Alien_Language`; then `web/2025id_/https://esa.wiki.gg/wiki/Alien_Language` | Availability API: `"archived_snapshots": {}` (zero captures); the `id_` fetch returns a 4,604-byte error page. | Not reached; the ESA script is documented here only by the Fandom stub and the already-credited guides. |
+| 16:34–16:35 | `web.archive.org/cdx` for `facepalmgames.com` (domain match, two limits) and `blog.facepalmgames.com*` | The larger queries return the Archive's "Internet Archive: Temporarily Offline" page (11,832 bytes); one small `facepalmgames.com` query answered, but its rows are the studio root and well-known files, not the dev blog. | The Facepalm blog remains unread; already-credited Jubert rows were not re-read. |
+| 16:37 | `web.archive.org/cdx` for `facepalmgames.com/blog*` | Empty answer (no rows). | No blog route found. |
+
 

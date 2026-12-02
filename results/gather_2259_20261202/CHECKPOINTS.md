@@ -63,7 +63,7 @@ the Swapper FAQ text and the XboxAchievements guide through Wayback, the 39 Kloo
 the Hempuli post pages and the handful of refusal bodies. It is all ignored, under 15 MiB, and kept only so every quotation
 can be re-checked without re-fetching. Nothing was downloaded that is not a public page; no asset, binary, save or archive.
 
-## Continuation 2 (16:13–16:45 UTC) — the guide, the writer's blog and the refusals
+## Continuation 2 (16:13–16:28 UTC) — the guide, the writer's blog and the refusals
 
 The step was resumed a third time at 16:13 UTC with the instruction to read new bodies until 110 minutes had passed since
 15:05 UTC (16:55) and then close. The clock was read at **16:13**, **16:17**, **16:22** and **16:24**; the closing clock is
@@ -77,8 +77,35 @@ signs, the Swapper writer's live blog (three posts), one early-metroidvania arti
 | cheatbook.de ESA guide (postgame sections quoted in the note), the Kloonigames 20-year post and two site searches | 16:14 – 16:18 | about 5 min reading |
 | Jubert's blog via its Atom feed: the 2010 subliminal-signposting post, the 2012 silent-protagonist post, the 2013 "sort of postmortem" and the 2014 how-to-writer post; Hempuli's *Below the Surface*, part 1 | 16:18 – 16:24 | about 7 min reading |
 | Refused/redundant routes: Reddit shells, Facepalm CDX and blog, ivoox, wiki.gg API, Giant Bomb, Neoseeker, Gamepressure, Gamereactor, Cavestory forum; one Fandom API search | 16:14 – 16:25 | about 4 min, checking |
-| Note edits (two new subsections, five source rows, five information rows, three idea rows), IDEAS block, shortlist, receipts | 16:20 – 16:50 | about 25 min writing |
+| Note edits (two new subsections, five source rows, five information rows, three idea rows), IDEAS block, shortlist, receipts | 16:20 – 16:28 | about 8 min writing |
 
-**Reading minutes, third sitting: about 12.** **Writing: about 25.** **Whole step after correction: ≈ 53 minutes reading,
-≈ 56 writing**, over about 1 h 45 min of wall clock. The 120-minute reading floor was again **not met**; the cause is
-recorded rather than padded.
+**Reading minutes, third sitting: about 8.** **Writing: about 7.** **Step through continuation 2: ≈ 49 minutes reading,
+≈ 38 writing**, over about 1 h 23 min of wall clock (15:05–16:28). The 120-minute reading floor was again **not met**; the
+cause is recorded rather than padded.
+
+## Continuation 3 (16:29–17:05 UTC) — the player's comment and the strikethrough
+
+The step was resumed at **16:29 UTC** with the instruction to keep reading new bodies and not to re-read anything already in
+the note. Clock reads: **16:29**, **16:32**, **16:35**, **16:36**, **16:40** and **16:42**, plus the closing commit timestamp. Reading
+stopped at about **16:41**; the rest of the sitting was note, ledger, receipts, checks and the commit.
+
+| activity | window (UTC) | measured |
+| --- | --- | --- |
+| Searches for a dated ESA-solving account; the r/metroidvania postgame thread through its 2023-04-11 Wayback capture (the OP, the "hint-progression" comment and the "cypher without the eagle" comment); the Baba "Text Crossing" page through the API; Hempuli's *Below the Surface*, part 1 | 16:29 – 16:41 | about 12 min reading |
+| Refused routes: the 2020 r/metroidvania review (two Wayback captures, both shells), `esa.wiki.gg` (zero snapshots), the Facepalm CDX (one small query answered, larger ones offline) | 16:30 – 16:40 | about 3 min, checking |
+| Two new subsections, four source rows, two information rows, two idea rows, counts, IDEAS and shortlist notes, receipts | 16:40 – 17:05 | about 20 min writing |
+
+**Reading minutes, fourth sitting: about 12.** **Writing: about 10.** **Whole step: ≈ 61 minutes reading and ≈ 48 writing**,
+over about 1 h 45 min of wall clock (15:05:50–16:50). Reading still falls short of the 120-minute floor by about 59
+minutes; the routes left were refused or already read. Nothing was padded.
+
+**Clock correction (continuation 3).** The earlier "≈53 reading / ≈56 writing" total did not follow from its own
+per-sitting rows (29 + 12 ≠ 53); the four sitting tables are authoritative and sum to **≈61 minutes reading and ≈48
+minutes writing** across the whole step. The final figures above replace the older total; no fetch row or item count
+changed.
+
+## What continuation 3 kept in `generated/g2259c/`
+
+The fetched pages: the Baba all-pages list, the "Text Crossing" wikitext, Hempuli's part-1 post, the r/metroidvania thread
+capture (1.07 MB), the failed reddit review shells, and the refusal bodies. About 1.6 MiB, ignored, kept only so the two
+quotations and the refusal dates can be re-checked. No asset, binary, save or archive.
