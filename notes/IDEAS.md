@@ -4,7 +4,7 @@
 sequel to Environmental Station Alpha, the two Baba Is You packs and level editor added in 2021, all three volumes of
 Noita's official soundtrack with their cover art, and every statement and official store description I could reach from
 2024 to 2026 — and I decrypted nothing, tested nothing and counted no glyph. The sequel turns out to have no public
-writing at all: no store page, a two-sentence community-wiki stub, and eleven blog posts that only report progress, so it
+writing at all: no store page, a two-sentence community-wiki stub, and ten blog posts that only report progress, so it
 neither extends nor limits what the makers did before. The Baba packs add words and levels rather than a script: the new
 words are ordinary English rule words, and what the packs hide is hidden rules and hidden map paths, with extra levels as
 the reward. The real find is the album art: two of the three makers drew the first Noita soundtrack cover, and all three

@@ -14,7 +14,11 @@ any of it reuse or explain the eye glyphs, a key, or a puzzle device the record 
 
 Clock: start **2026-12-02 17:19:55 UTC**, hard stop **20:19:55 UTC**, with a 120-minute reading floor and a 180-minute
 stop. Clock samples, the reading/writing split and the shortfall against the floor are in
-[`CHECKPOINTS.md`](../../results/gather_2262_20261202/CHECKPOINTS.md). Readings were taken one or two requests at a time
+[`CHECKPOINTS.md`](../../results/gather_2262_20261202/CHECKPOINTS.md): the sitting measured **about 47 minutes of
+reading** (34 before the first commit and 13 in a continuation) and **about 21 minutes of writing and checks**, so the
+120-minute floor was **not met**. The shortfall is stated rather than padded; the reason is given in the receipt, and the
+routes that would have extended it are the duplicate bodies, refusals and technical ledger sections named below and in
+`ROUTES.md`. Readings were taken one or two requests at a time
 with a generic client name and pauses; refusals are dated in [`ROUTES.md`](../../results/gather_2262_20261202/ROUTES.md).
 
 ## Answer in short
@@ -22,8 +26,8 @@ with a generic client name and pauses; refusals are dated in [`ROUTES.md`](../..
 **1. ESA 2 has no public writing of any kind, and the record can now say so with a route.** The sequel is in development
 since 2016 and still unreleased: the community wiki page is a 38-word stub last edited 2023-02-04 ("It takes place at a
 different station around the same time as ESA 1"); the public Steam store search returns exactly three Environmental
-Station Alpha items (the game, a demo, a soundtrack) and **no sequel**; and the maker's own blog has **eleven** posts
-carrying the ESA 2 tag across the whole archive, every one of them progress news. The earliest dated expectation is a
+Station Alpha items (the game, a demo, a soundtrack) and **no sequel**; and the maker's own blog has **ten distinct posts**
+carrying the ESA 2 tag across the whole archive, every one of them progress news or a retrospective. The earliest dated expectation is a
 store post: "I had hoped to get these things handled together with the release of ESA2" (2024-02-01); the latest is
 "ESA2 trundles along and I'm even getting to the end of a new area" (2026-10-14). The only public sentence about the
 sequel's *writing* is the already-credited line that "the terminals and the bestiary concepts have appeared in ESA 2's
@@ -107,8 +111,9 @@ Station Alpha 2 in 2016…"). No store page: the public Steam store search for "
 site is a blog. The community wiki page is a stub of two sentences, last edited 2023-02-04, with the only content claim
 being the setting ("a different station around the same time as ESA 1").
 
-**The maker's public record is progress, not content.** The blog's own `ESA 2` tag page enumerates **eleven** posts, from
-2024-07-28 to 2026-10-14. They are monthly and yearly updates: "more action on the gamedev front! Mainly on ESA 2 and
+**The maker's public record is progress, not content.** The blog's own `ESA 2` tag page enumerates **ten distinct posts**, from
+2024-07-28 to 2026-10-14 (two of them, the *Below the Surface* pair of 2026-09-11/-14, are already credited at S2259-54
+and F2259-24). They are monthly and yearly updates: "more action on the gamedev front! Mainly on ESA 2 and
 Planet Keke" (2024-07-28); "some long-term points of uncertainty have been cleared up" (same); "I've been getting really
 worn out by the work on ESA2 and Planet Keke" (2025-12-30); "ESA2 trundles along and I'm even getting to the end of a new
 area" (2026-10-14). None names a script, an alphabet, a language, a terminal text or a puzzle. The same 2026-10-14 post
@@ -249,7 +254,7 @@ F2259-24). **3 unrun ideas.** Nothing was measured, fitted, scored or counted on
 | ID | Body, date and locator | What was read |
 | --- | --- | --- |
 | S2262-1 ▲ | [ESA Fandom, "Environmental Station Alpha 2"](https://environmental-station-alpha.fandom.com/wiki/Environmental_Station_Alpha_2), page last edited 2023-02-04, read through the wiki's own API 2026-12-02 | Whole page (38 words, wikitext): the setting sentence and a "presumably … retro-styled metroidvania" line. No writing content. |
-| S2262-2 ▲ | Hempuli's blog, the [`ESA 2` tag page](https://www.hempuli.com/blog/index.php?rule=tags&ruleid=ESA+2) and the 8 post bodies it lists (2024-07-28, 2024-09-30, 2024-12-31, 2025-04-27, 2025-12-30, 2026-02-02, 2026-08-19, 2026-10-14), read 2026-12-02 | The tag page (11 distinct post IDs: 632, 644, 651, 661, 674, 676, 683, 684, 685, 686 and one duplicate) and every listed body in full. Also checked the November and December 2026 month archives: "No posts found." |
+| S2262-2 ▲ | Hempuli's blog, the [`ESA 2` tag page](https://www.hempuli.com/blog/index.php?rule=tags&ruleid=ESA+2) and the 8 post bodies it lists (2024-07-28, 2024-09-30, 2024-12-31, 2025-04-27, 2025-12-30, 2026-02-02, 2026-08-19, 2026-10-14), read 2026-12-02 | The tag page (12 entries, 10 distinct post IDs: 632, 644, 651, 661, 674, 676, 683, 684, 685, 686, with 684/685 each appearing twice) and every listed body in full. Also checked the November and December 2026 month archives: "No posts found." |
 | S2262-3 ▲ | Steam public store search, `https://store.steampowered.com/api/storesearch/?term=environmental%20station%20alpha&l=english&cc=us`, 2026-12-02 | The served JSON: 3 items (app 350070 the game, 350400 the demo, 384720 the soundtrack), no sequel. Description-level read only; no client, no login. |
 | S2262-4 ▲ | ESA Steam news, `ISteamNews/GetNewsForApp/v2/?appid=350070&count=40&maxlength=0`, 2026-12-02 | The 40-item feed; the 2024-02-01, 2024-07-12 (both), 2024-10-11 and 2026-01-27 bodies read whole. |
 | S2262-5 ▲ | [ESA Steam store page, "About This Game"](https://store.steampowered.com/app/350070/Environmental_Station_Alpha/), read 2026-12-02 | The 900-character description; keyword scan for alien, language, cipher, secret, hidden, eye. |
@@ -285,7 +290,7 @@ each was counted once.
 | ID | Source | Short excerpt | Fact and relevance |
 | --- | --- | --- | --- |
 | F2262-1 | S2262-1, S2262-3 | "It takes place at a different station around the same time as ESA 1"; the store search returns the 2015 game, its demo and its soundtrack | **ESA 2 has no public content page at all.** The wiki is a two-sentence stub, and Steam carries no sequel app. This is the route for the dated negative, not a claim about the finished game. |
-| F2262-2 | S2262-2 | "ESA2 trundles along and I'm even getting to the end of a new area, which is neat, but the dev speed has been as ponderous as ever" (2026-10-14) | The sequel's **entire** public record is progress news: 11 tagged posts over two years, no script, terminal text, alphabet or puzzle named in any of them. The same post records that the maker migrated the blog and removed "dead links from older blogposts", a record-hygiene fact for any archive argument. |
+| F2262-2 | S2262-2 | "ESA2 trundles along and I'm even getting to the end of a new area, which is neat, but the dev speed has been as ponderous as ever" (2026-10-14) | The sequel's **entire** public record is progress news: 10 tagged posts across 2024–2026 (eight read here at body level), no script, terminal text, alphabet or puzzle named in any of them. The same post records that the maker migrated the blog and removed "dead links from older blogposts", a record-hygiene fact for any archive argument. |
 | F2262-3 | S2262-4 | "I had hoped to get these things handled together with the release of ESA2, but the problems cropped up faster than expected" (2024-02-01) | The maker's own dated expectation: in early 2024 the sequel was close enough that a port was to ship alongside it. It did not; the port shipped 2024-10-11 and the latest ESA patch note is 2026-01-27. Useful for dating the sequel's state, not its content. |
 | F2262-4 | S2262-5 | ESA's "About This Game": "the player must uncover secrets" | The maker's own store description contains **0** of alien, language, cipher, eye or hidden — the store layer repeats Wikipedia's omission rather than the guides' documentation (F2259-25). One "secret", uncapitalised, in 900 characters. |
 | F2262-5 | S2262-6, S2262-7 | "New Adventures … mainly revolves around previously unused words and words added after the release of the game"; the official packs are Baba Is You, Museum, New Adventures | The post-2019 Baba content is **two packs and an editor**, all built out of the game's existing vocabulary plus words that were designed for the base game and left unused. No new script, no new alphabet. |
@@ -339,7 +344,7 @@ and was not measured.
 I read what the makers have published since 2019 — the unreleased sequel to Environmental Station Alpha, the two Baba Is
 You packs and editor added in 2021, all three volumes of Noita's official soundtrack with their cover art, and every
 statement and official store description I could reach from 2024 to 2026 — and I decrypted, tested and counted nothing.
-The sequel turns out to have no public writing at all: no store page, a two-sentence wiki stub, and eleven blog posts that
+The sequel turns out to have no public writing at all: no store page, a two-sentence wiki stub, and ten blog posts that
 only report progress. The Baba packs add words and levels, not a script: their new words are ordinary English rule words,
 and what they hide is hidden rules and hidden map paths, with extra levels as the reward. The real find is Noita's album
 art: two of the three makers drew the first soundtrack cover, and all three covers carry a ring of the game's rune letters
