@@ -32,7 +32,7 @@ here with URL, byte size and the first 16 hex of SHA-256 (full hashes in the ign
 | Al-Qalqashandi, Wikipedia | https://en.wikipedia.org/wiki/Al-Qalqashandi | 200,332 | — |
 | Ibn al-Durayhim, Wikipedia | https://en.wikipedia.org/wiki/Ibn_al-Durayhim | 96,020 | — |
 
-## Session 2 additions (2026-12-02, 16:48–17:44 UTC)
+## Session 2 additions (2026-12-02, 16:48–17:12 UTC)
 
 | id | URL | bytes | sha256[:16] |
 |---|---|---|---|
@@ -57,3 +57,22 @@ here with URL, byte size and the first 16 hex of SHA-256 (full hashes in the ign
 Local extracts kept under ignored `generated/gather_2260/` (text dumps of the PDFs: `fudan.txt`, `ijcrt.txt`,
 `bansenshukai.txt`, `subh.txt`). Nothing above 1 GiB was produced; the whole directory is 44 MB and is kept so the
 citation ranges listed in the note can be re-checked without refetching.
+
+## Session 3 additions (2026-12-02, 17:13–17:20 UTC)
+
+| id | URL | bytes | sha256[:16] |
+|---|---|---|---|
+| S2260-36 Mie University, 吉丸雄哉 lecture abstract | https://www.human.mie-u.ac.jp/kenkyu/ken-prj/iga/kouza/2022/2022-12.html | 20,072 | f76508ae67194128 |
+| Mie University 2023-02-28 notice (same abstract + book citation; no row) | https://www.human.mie-u.ac.jp/event/20226325.html | (seen in search index only) | — |
+| S2260-37 中西啓, 「上杉暗号」, *HH News & Reports* | https://www.hummingheads.co.jp/reports/series/ser01/110519.html | 15,458 | 647c854e1dea2960 |
+| S2260-38 Bingöl 2025, TTK monograph (front matter + contents only) | https://www.ttk.gov.tr/karekod/osresyazs.pdf | 455,640 | 92a4f052fc24a711 |
+| Al-Kadi 1992, 2016 Wayback scan (text layer on cover only) | https://web.archive.org/web/2016id_/http://ljk.imag.fr/membres/Bernard.Ycart/mel/hm/AlKadi_cryptology.pdf | 1,669,642 | 45fbac72468d0f28 |
+| *Arthaśāstra* Sanskrit e-text (GRETIL; consulted for wording, no row) | https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/6_sastra/5_artha/kautil_u.htm | 650,084 | acac98c510b6580e |
+| *忍者研究* 7 (2024), 真田宝物館『万川集海』 翻刻 (fact only) | https://www.jstage.jst.go.jp/article/ninja/2024/7/2024_42/_pdf/-char/ja | 1,495,299 | 2e58ec041dc70bbc |
+| 佐藤義隆「暗号の世界」, *岐阜女子大学紀要* 36 (2007) — no Japanese cipher content | https://dl.ndl.go.jp/view/download/digidepo_8558771_po_SATO.pdf?contentNo=1&alternativeNo= | 43,146 | 5c7975efc3f19ab4 |
+| scholar.archive.org work record (points at the scan above) | https://scholar.archive.org/work/b280bd83-1b4e-4e83-a53f-d6154a0f139f | 7,934 | — |
+| Refusal records: wisdomlib 1.12 (HTTP 403), pdfcoffee vol. 5/6 (404, 15,364-byte error page each), CiNii OpenSearch (307, 0 bytes), `publications.kacst.edu.sa` (DNS failure) | as noted in the note's Refusals list | — | — |
+
+Local extracts from this session: `s3/alkadi.txt` (cover text only, 3,696 characters), `s3/bingol_ttk2025.txt`,
+`s3/ninja2024_42.txt`, `s3/sato2007.txt`, `s3/kautil.htm`. Nothing large was produced; the whole `generated/gather_2260/`
+tree is still under 50 MB and is kept so the quoted page ranges can be re-checked without refetching.

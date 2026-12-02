@@ -1,15 +1,15 @@
 # Step 2260 pending rows (lane 2) — ciphers outside Europe: Arabic, Ottoman, Indian, Chinese and Japanese records
 
-Reading-only step, 2026-12-02 (two sessions: 16:04–16:45 and 16:46–17:25 UTC). Nothing was run. These are the **8**
+Reading-only step, 2026-12-02 (three sessions: 16:04–16:45, 16:46–17:13 and 17:13–17:20 UTC). Nothing was run. These are the **10**
 unrun rows from `notes/gather/GATHER_2260.md` (section *Ideas*), in the ledger's Tier 1 shape; lane 1 owns
 `notes/IDEAS.md` and should fold or strike them there. The step's answer is not an idea and is not tabled here; it is a
-finding about what the bodies state, recorded in the note under "Answer to the question". The note counts **31 source
-bodies read, 28 information items and 8 ideas**.
+finding about what the bodies state, recorded in the note under "Answer to the question". The note counts **33 source
+bodies read, 31 information items and 10 ideas**.
 
 **Two-sentence summary for the ledger.** I read the Arabic cryptology manuals of al-Kindi, Ibn al-Durayhim, Ibn ʿAdlān
 and Ibn Dunaynir in English translation, four archive- and encyclopaedia-based studies of Ottoman ciphers, codebooks and
 divan numerals, the Indian *Arthaśāstra* and *Kāmasūtra* with the later commentary's methods, the Song *Wǔjīng Zǒngyào*'s
-own cipher chapters and other Chinese material, and two Japanese pre-modern sign inventories, and found that large
+own cipher chapters and other Chinese material, a Japanese lecture abstract that names the 1656 manual printing that cipher's key, ciphertext and plaintext together, and two Japanese pre-modern sign inventories, and found that large
 inventories, several substitutes per letter, nulls and even key information in the first symbol are all documented, but
 in different traditions and combinations. No body read forbids adjacent repeats — the Arabic manuals state an upper bound
 of about five repeats per word and use repeats as a solver's aid, the only adjacency ban anywhere is that a null must not
@@ -27,6 +27,8 @@ inventory-excess and first-symbol-indicator predictions.
 | 6 | I2260-6 | The labels are a syllabary whose values are permuted per message, so cross-body label equality does not imply plaintext equality. | Within-body isomorph recovery succeeds; cross-body recovery fails at the same budget. | Synthetic permuted-syllabary plants. | unrun |
 | 7 | I2260-7 | A pre-scripted 40-item code can carry only forty meanings, so message-level repetition would be high. | A 40-item plant shows heavy message-level reuse; a free-text plant does not. | Synthetic 40-item code plants; eye side is a record question only. | unrun |
 | 8 | I2260-8 | A wide sign set can be *derived* from a small base plus modifiers (divan numerals; letter-plus-diacritic key), so the inventory has internal structure. | A derived plant clusters into sign families at a rate arbitrary-label plants do not, with no plaintext needed. | Tiny synthetic plants built from a declared derivation, against arbitrary-label plants. | unrun |
+| 9 | I2260-9 | The labels may be a *coordinate table* exactly short of a grid (the Japanese 48-in-49 case), so a wide inventory can be one cell short of a rectangle. | Plants on an r×c table with k reserved cells give r·c − k labels and one never-used coordinate; free-label plants of the same size do not. | Tiny synthetic plants built with a declared table, against arbitrary-label plants. | unrun |
+| 10 | I2260-10 | Rules quoted from a tradition may constrain the *key* or the *carrier* rather than the output symbols (the no-repeat poem key; 陰書 naming the note). | Every rule quoted as an output constraint should be attached to a worked example; rules without one stay unverified. | Desk check of this note's own rule table, no eye data. | unrun |
 
 ## What this step says is already covered (for lane 1's duplicate screen)
 
