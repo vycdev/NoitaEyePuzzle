@@ -1,6 +1,6 @@
 # Step 2245 receipts — wiki.gg `Eye Messages` revision timeline
 
-Read 2026-12-02 05:28–06:05 UTC through `noita.wiki.gg/api.php` (`prop=revisions`,
+Read 2026-12-02 05:28–05:55 UTC through `noita.wiki.gg/api.php` (`prop=revisions`,
 `rvprop=ids|timestamp|user|comment|size|content`), 60 revisions, two requests of 50 + 10.
 Revision list as read: `WIKIGG_REVISIONS.tsv`. Claims tested by grepping the stored text of
 all 60 revision bodies; "first" and "last" below are first/last revision that contains the

@@ -1,6 +1,6 @@
 # Step 2245 receipts — Gamepedia/Fandom `Eye Messages` history and the split with wiki.gg
 
-Read 2026-12-02 05:30–06:10 UTC. Revision list: `noita.fandom.com/api.php`,
+Read 2026-12-02 05:47–06:02 UTC (revision list 05:30). Revision list: `noita.fandom.com/api.php`,
 31 revisions (`FANDOM_REVISIONS.tsv`). Revision bodies fetched only for the four events
 below. Wayback: `web.archive.org/cdx` for `noita.gamepedia.com/Eye_Messages` returns **0
 captures**; the earliest archived copy is on the renamed host, 2021-05-07 (read).

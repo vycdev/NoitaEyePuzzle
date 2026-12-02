@@ -1,6 +1,6 @@
 # Step 2245 receipts — tool repositories, commit histories
 
-Read 2026-12-02 05:33–06:30 UTC with the anonymous GitHub REST API
+Read 2026-12-02 05:33–06:05 UTC with the anonymous GitHub REST API
 (`/repos`, `/commits`, `/git/trees`, `raw.githubusercontent.com`). No clone, no fork, no
 issue, no star. Azertinv's `cipher_fuzzer` was excluded by the task.
 Repository discovery: `search/repositories?q=noita+eye` → 51 repositories.

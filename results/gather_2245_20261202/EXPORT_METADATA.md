@@ -1,6 +1,6 @@
 # Step 2245 receipts — the committed community export as a record with dates
 
-Read 2026-12-02 06:05–06:35 UTC: `lamia-zamia/Noita_eyes` at `6dfd9022`, its
+Read 2026-12-02 06:00–06:05 UTC: `lamia-zamia/Noita_eyes` at `6dfd9022`, its
 `corpus/manifest.md` (18,172 B) and `README.md` (10,154 B); commit list through the
 GitHub API.
 

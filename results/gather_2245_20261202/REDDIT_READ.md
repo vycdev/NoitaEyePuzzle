@@ -1,6 +1,6 @@
 # Step 2245 receipts — r/noita threads read for a first-report date or a retraction
 
-Read 2026-12-02 05:36–06:20 UTC through the public Arctic Shift API
+Read 2026-12-02 05:36–05:52 UTC through the public Arctic Shift API
 (`/api/posts/ids`, `/api/posts/search?title=`, `/api/comments/search?link_id=`).
 Live Reddit JSON and three Redlib mirrors were tried first and refused (see the dated
 negative at the end). Bodies and comment trees only; no vote, reply or account.
