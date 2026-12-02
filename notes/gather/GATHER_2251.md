@@ -16,7 +16,7 @@ The second resumed at **10:05Z** and read on to **11:21Z** (Stages 7–8, added 
 Sources table). Both sessions' own additions are marked; every earlier row is unchanged.
 **A third session** resumed at **10:31Z** and closed at **10:47Z** with Stage 9 (the coverage
 census and the one unread thread), two source rows, five information rows and three ideas.
-**A fourth session** resumed at **10:31Z** by the clock, read the note and git log, and closed
+**A fourth session** resumed at **10:47:01Z**, read the note and git log, and closed
 at **11:16Z** with Stage 10: the four-keyword Steam sweep, the guide sweep, the GitHub
 repository index, and a whole read of the Russian page the Stage-1 table had quoted one line
 from. It adds one source row, two negative/coverage rows, two information rows and one idea.
