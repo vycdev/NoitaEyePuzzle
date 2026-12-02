@@ -64,3 +64,32 @@ minutes and of the 120-minute floor by about 70. The shortfall is stated, not pa
 every remaining route in this corner was a duplicate (the Noita glyph keys, the altar document, the editor pages), a
 refusal (Reddit, Kickstarter, BGG, live wiki.gg) or a re-read of a credited body, and this record's rule is not to fill a
 clock with re-reads.
+
+
+## Third sitting (continuation 2): 2026-12-02 18:21–18:38 UTC reading, 18:41 onwards writing
+
+The continuation set the reading mark at 110 minutes after 17:19, i.e. **19:09 UTC**. This sitting opened at
+**18:21:01 UTC** (measured) and its last new body landed at **18:38:13 UTC** (file mtime). Reading therefore ran
+**about 17 minutes**, and the mark was **missed by about 31 minutes**. The shortfall is stated, not padded: by 18:38 the
+named corner was exhausted — every remaining page was a credited re-read (the Eye Messages and Game Lore wiki pages, the
+books, the Progress Document), a refusal, or a second section of a body already read here. The measured samples:
+
+| Sample | UTC | What was happening |
+| --- | --- | --- |
+| open | 18:21:01 | read the first two sittings' note, receipts, `git log -3`, pending files, shortlist and `RESEARCH_STATE.md` |
+| 17 | 18:22:18 | Nolla's own site saved and read (FAQ, links, footer) |
+| 18 | 18:23:07–18:23:43 | the ESA3 and font-bundle itch pages saved and read |
+| 19 | 18:24:13 | Bluesky profile and first feed page; the authored-post extraction begun |
+| 20 | 18:24–18:26 | the whole Bluesky feed paged back (25 pages, 498 authored posts); profile creation date checked |
+| 21 | 18:27:43 | screenshots 013/014 and the earlier 002–010 saved and read as images |
+| 22 | 18:31:03–18:31:33 | the Elastic link, Venncluster, Diffbranch and other paper-puzzle posts read; Kloonigames saved |
+| 23 | 18:32–18:35 | the 2024–2026 Kloonigames post index and two bodies read; three 2026 monthly updates and the two other makers' sites read |
+| 24 | 18:36:21–18:36:55 | the Books and Mountain Altar wiki captures fetched and screened |
+| 25 | 18:37–18:38 | the soundtrack DLC's three locales and the Museum pack's level pages read |
+| write 4 | 18:41 onwards | this block, the note, the ledger rows, the shortlist line, the budget, the map build and tests, commit and push |
+
+**Reading total for the step: about 67 minutes** (29 + 21 + 17). **Writing and checks total: about 45 minutes.** The
+120-minute task floor is short by about 53 minutes. The one difference from the earlier sittings is that the shortfall is
+now measured against a clock that was watched: the sitting did not stop early for lack of trying, it stopped when the
+routes ran out. What was kept: the 20 MB of fetched pages, the Bluesky feed JSON (for the 498-post claim) and the seven
+screenshots, all under the ignored `generated/` directory; nothing exceeded the 1 GiB scratch rule, so nothing was deleted.

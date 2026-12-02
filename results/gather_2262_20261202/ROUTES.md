@@ -40,3 +40,20 @@ same reason. No game, soundtrack, save, binary or asset was downloaded or opened
 | 18:11 | Steam Community guide 2725290821 | 200, 198 KB HTML; the guide text read in part (S2262-40). |
 | 18:12 | Kickstarter campaign page via its 2026-10-16 Wayback capture | Capture is a **1.9 KB anti-bot shell** (798 characters); the campaign body is not archived. Recorded as a refusal (S2262-44); the boardgame's rules stay unread. |
 | 18:12 | `bitewinggames.com` live | Not retried this sitting; the earlier 403 Cloudflare refusal at 17:50 stands. |
+
+## Third sitting, 2026-12-02 18:21–18:38 UTC
+
+| Time | Route | Result |
+| --- | --- | --- |
+| 18:24 | `s3.amazonaws.com/noitagame/screenshots/screenshot_00N.jpg` (four names tried) | **`NoSuchBucket`** (XML, 299–319 B). The bucket the site's older markup points at no longer exists; the live `noitagame.com/screenshots/` path served the same files. Dated route note (S2262-58). |
+| 18:24 | `public.api.bsky.app/xrpc/app.bsky.feed.getAuthorFeed?actor=hempuli.bsky.social` | **200 JSON**, no login, 30 posts per page; 25 pages returned the whole authored feed (498 posts). The account's profile record gave the creation date. No status was liked, replied to or posted. |
+| 18:24 | `web.archive.org` availability for `noita.wiki.gg/wiki/Books` and `/Mountain_Altar` | 200 with November 2026 captures; both read through those captures because the live wiki serves the JavaScript challenge recorded above. |
+| 18:27 | `noitagame.com/screenshots/screenshot_00{2,3,5,9,10,13,14}.jpg` | 200 JPEGs; read as images only, no download of a game, audio or asset. |
+| 18:31 | `kloonigames.com/blog/` and its public WordPress feed `wp-json/wp/v2/posts?after=2024-01-01` | 200; ten posts returned, three dated after 2024-01; two bodies read. The feed's `link` field points at `wordpress.kloonigames.com`, whose single-post JSON route returned non-JSON (HTML), so the site's own permalink was used. |
+| 18:35 | `baba-is-you.fandom.com/api.php?action=parse&page=…` | 200 wikitext for the Museum pages and levels; `Become`, `Facedby` and `Happy` pages do **not exist** on the wiki (missingtitle), a dated documentation gap for the 2026 update's words. |
+| 18:37 | Steam app 1161410 in `?l=japanese`, `?l=schinese`, `?l=russian` | 200 HTML; description-level reads only, no client. Vol. 3 remains in English in all three. |
+
+## Standing limits (unchanged)
+
+No login, account, client, purchase or download of a game, audio, font or asset; no post, comment or contact. Reddit,
+BoardGameGeek and the live wiki.gg stay refused as recorded above. No mirror, proxy or unnamed archive was used.

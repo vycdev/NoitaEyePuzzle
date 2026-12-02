@@ -1,30 +1,36 @@
 <!-- Step 2262 rows, lane 1, 2026-12-02. Reading only: no test, score, fit or measurement was run. -->
 
 **Daily summary, 2026-12-02 (step 2262, lane 1).** I read what the makers have published since 2019 — the unreleased
-Environmental Station Alpha 2, the Baba Is You packs, editor and 2026 final update, the later small games, Noita's three
-soundtrack covers and official screenshots and every statement and store page I could reach — and I decrypted, tested and
-counted nothing. The sequel has no public writing, the Baba packs and later games add ordinary English words and levels
-rather than a script, and the last update still adds English rule words with a checkmark and a cross as its only symbol
-objects. The find is Noita's album art, where two of the three makers drew rune rings that the wiki and players read as a
-ciphered Emerald Tablet line plus the volume number with the game's own key. A second find is the community glyph
-catalogue, which says the Eyes are "definitely not eligible" to be included, and a 2019 devlog stone that reads "TEARS IN
-THE EYE GAZING THE SKY" in the same runes — the eye is a word in readable signage, never the panel marks. Nothing
-readable about the eyes appeared; the next step is to say, without comparing shapes, what a panel crib would have to look
-like given that these makers and their players both place the panels outside the rune programme.
+Environmental Station Alpha 2, the Baba Is You packs, editor and 2026 final update, the later small games, the 2025–2026
+paper puzzles, the maker's whole Bluesky feed, Noita's three soundtrack covers and official screenshots and every
+statement and store page I could reach — and I decrypted, tested and counted nothing. The sequel has no public writing,
+the Baba packs and later games add ordinary English words, levels and design notes rather than a script, and the makers'
+live notation practice, already read at 2259, is rule systems (paper puzzles, a programming language, the game's rule grammar) with credited
+antecedents and fan-made editors. The find is Noita's album art, where two of the three makers drew rune rings that the
+wiki and players read as a ciphered Emerald Tablet line plus the volume number with the game's own key. A second find is
+the community glyph catalogue, which says the Eyes are "definitely not eligible" to be included, and a 2019 devlog stone
+that reads "TEARS IN THE EYE GAZING THE SKY" in the same runes — the eye is a word in readable signage, never the panel
+marks. Nothing readable about the eyes appeared, and the post-2019 channels (Nolla's site, the maker's 498-post Bluesky
+feed, the font shelf, the official art) are silent about the panels; the next step is to say, without comparing shapes,
+what a panel crib would have to look like given that these makers and their players both place the panels outside the
+rune programme.
 
 # Step 2262 — the makers after 2019: ESA 2, Baba's later packs, and Noita's official art and audio
 
 Reading only. Full note with links, quotations and the read scope: [GATHER_2262](gather/GATHER_2262.md); receipts in
-`results/gather_2262_20261202/`. **31 counted bodies, 9 screened, duplicate or background reads, 5 dated refusals; 29
-counted information items; 6 unrun ideas** (the four extra items above the "about 25" cap are single sentences on distinct
-later bodies). No Eye input, no glyph count, no shape comparison, no fit, no test, no download of a game or of audio, no login
-and no contact.
+`results/gather_2262_20261202/`. **34 counted bodies, 17 screened, duplicate or background reads, 6 dated refusals; 32
+counted information items; 8 unrun ideas** (the seven extra items above the "about 25" cap are single sentences on
+distinct later bodies, each with its own citation). No Eye input, no glyph count, no shape comparison, no fit, no test, no
+download of a game, audio, font or asset, no login and no contact.
 
 The answer in one line: the sequel is undocumented, the Baba packs and later games hide rules and words rather than
-writing, Noita's official album covers **do** carry a maker-published cipher — the game's rune alphabet with the volume
-number inside it, read by players with the game's own key — but the players' own glyph catalogue excludes the Eyes and the
-only eye sentence in runes is a devlog sign, so the panels sit outside the rune programme rather than being its missing
-page.
+writing, the makers' post-2019 notation is rule systems and their current short-form channel is silent about the panels,
+and Noita's official album covers **do** carry a maker-published cipher — the game's rune alphabet with the volume number
+inside it, read by players with the game's own key — but the players' own glyph catalogue excludes the Eyes and the only
+eye sentence in runes is a devlog sign, so the panels sit outside the rune programme rather than being its missing page.
+**Pending files left untouched:** `notes/pending/step2260_IDEAS_ROWS.md` (step 2260 was reviewed after this step began;
+the orchestrator's state says its 12 accepted rows go to the *next* lane-1 step) and `notes/pending/step2261_IDEAS_ROWS.md`
+(lane 3 still running).
 
 ## Tier 1 rows (gathered — no test run)
 
@@ -40,10 +46,13 @@ page.
 | T2262-8 | Does the players' own glyph catalogue treat the eye panels as glyphs? | **NO, explicitly**: "the Eyes are definitely not eligible to be put on this document" — the community catalogue of translated, undeciphered and keyed glyphs classifies the panels out. | 1 catalogue, 1 sentence |
 | T2262-9 | Is there any eye sentence in the makers' rune writing? | **YES, one**: a 2019-09-28 devlog picture's stones read "RECEIVE THY REWARD" and "TEARS IN THE EYE GAZING THE SKY"; the eye is a word in readable signage, and the catalogued rune texts are short English labels with visible misspellings. | 2 stones, 8 label texts |
 | T2262-10 | Do 2024–2026 offer any interview, Finnish blurb or official art bearing on the eyes? | **NO**: the community's official-interview list stops at 2021-03-30; Steam's Finnish page shows the English body; official art carries rune bands and the ring symbol but never the panels. | 1 list, 1 locale, 3 images |
+| T2262-11 | Does the maker's current short-form channel carry anything after the Mastodon cutoff? | **YES, but nothing on the eyes**: the Bluesky account runs 2024-09-10 … 2026-11-26 with 498 posts, none naming the eyes, the runes, a key or a cipher; the only writing-adjacent posts are an invented programming language and a non-UTF8 text engine. | 498 posts, 0 eye words |
+| T2262-12 | Is the makers' post-2019 notation a script or a rule system? | **A rule system, already credited**: 2259 read the paper puzzles and the Museum signs; this pass found five further 2025 posts of the same kind (rules image per type, credited antecedents, fan editors) and no cipher. | 5 further posts, 0 ciphers |
+| T2262-13 | Do the font shelf, the joke sequel or the official art add a glyph key? | **NO**: the font bundle and ESA3 were already read at 2161 and add no mapping; the official art shows rune letters as architecture; no panel marks, no key. | 2 re-reads, 7 images, 0 keys |
 
-## Ideas from step 2262 (six, none run)
+## Ideas from step 2262 (eight, none run)
 
-All six are in [GATHER_2262](gather/GATHER_2262.md) with predictions and costs. None was run; none names a glyph
+All eight are in [GATHER_2262](gather/GATHER_2262.md) with predictions and costs. None was run; none names a glyph
 value; none evaluates a number at 83, at 1,027, at the window lengths or at the panel counts.
 
 | ID | Hypothesis | Prediction about the published glyphs or the record | Rough cost | Status |
@@ -54,6 +63,8 @@ value; none evaluates a number at 83, at 1,027, at the window lengths or at the 
 | I2262-4 | The panel marks are a class apart from the makers' rune alphabet, as the players' catalogue implies. | If so, no published key text (album covers, altars, achievements, orb rooms) contains a panel mark, and any "all glyphs" page excludes the Eyes; one panel mark inside a keyed inscription would refute it. Reading only, no count at 83. | 45 min | unrun |
 | I2262-5 | These makers write signage, not narrative, in their invented script. | If the panels encode text at all, the plaintext would look like a label or a warning tied to a place, not a story; a long narrative plaintext would weaken the analogy. | 45 min | unrun |
 | I2262-6 | Post-2019 the makers name eyes in titles and objects but never write them. | Predicts a future maker gloss for the panels would be a title or a one-line label rather than a key table; a shipped eye alphabet would refute it. | 1 h | unrun |
+| I2262-7 | If the panel marks were a maker script, the post-2019 practice predicts an image-sheet font or a rules document, not a key table. | Predicts no maker table mapping panel marks to letters, and that any maker publication of the marks would be a PNG sheet or a rule text; a released sheet containing the panels would refute the "class apart" reading. Reading only, no count at 83. | 45 min | unrun |
+| I2262-8 | The makers' post-2019 notation is rule systems with named antecedents and community editors, and their in-game writing is signage plus design commentary. | Predicts that a panel notation would arrive with a rule statement and a credited antecedent, as the paper puzzles and `SEEING` did; the record has neither, so a "notation" reading needs a rule text the makers never published. | 30 min | unrun |
 
 ## Folded from step 2257 (lane 2) — fifteen accepted rows, none run
 
