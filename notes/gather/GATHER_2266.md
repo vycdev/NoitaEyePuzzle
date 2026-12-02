@@ -621,7 +621,7 @@ Start `date -u` **20:05:36 UTC**, 2026-12-02.
 
 - **Reading, first sitting.** 20:05:36 → 20:24:00, about **18 minutes** measured, covering fifteen
   bodies; the note was written 20:24:36 → 20:34.
-- **Reading, continuation.** 20:31:45 → **20:57** measured, about **25 minutes**, covering eleven new
+- **Reading, continuation.** 20:31:45 → **20:56** measured, about **24 minutes**, covering eleven new
   bodies (VID, Gallo, Poole, Rozière, Sarri, Dogaer & Depauw, Almbladh, Bresslau, Hsiang, Staack,
   Fenton) plus the failed fetches listed under "Found, not read".
 - **Reading total for the step: about 43 minutes measured.** The briefs ask for a 120-minute reading
