@@ -17,7 +17,7 @@ Sources table). Both sessions' own additions are marked; every earlier row is un
 **A third session** resumed at **10:31Z** and closed at **10:47Z** with Stage 9 (the coverage
 census and the one unread thread), two source rows, five information rows and three ideas.
 **A fourth session** resumed at **10:31Z** by the clock, read the note and git log, and closed
-at **11:21Z** with Stage 10: the four-keyword Steam sweep, the guide sweep, the GitHub
+at **11:16Z** with Stage 10: the four-keyword Steam sweep, the guide sweep, the GitHub
 repository index, and a whole read of the Russian page the Stage-1 table had quoted one line
 from. It adds one source row, two negative/coverage rows, two information rows and one idea.
 
@@ -520,6 +520,35 @@ Nothing new; listed under "already covered".
 **The Korean log, one HEAD.** `lumencrypt-research` is still `8a86674` at **10:52:14Z**, two hours
 after §29. No §30 exists.
 
+**The unread parts of the Ciderhelm document.** Parts 4–6 and 8–10 (the only ones no session had
+opened) were read from the plain-text export. They are design archaeology around the eye room:
+Part 4 finds the inner eye ring's 17 eyes bifurcable into "copied halves" and, rotated by "two eye
+notches", into mirrored halves — followed immediately by the author's own "I'm pretty sure this was
+the wrong interpretation". Part 9 ("The Eye Gazing the Sky") reads the room as the inside of a
+lens and adds a **second** Eastern Arabic numeral: the disc's centre carries one, and "at the base
+of the platform where our Eastern Arabic 3 is in reverse" there is another, with a Discord member
+(Fleshy) credited for noticing that a 180° rotation leaves the 3 "oriented opposite of where it
+should be". Part 10 begins from "BDMAGICK itself is using runes for the MAGICK portion" and lists
+undeciphered rune-like patterns in 3×3, 4×4, 5×5 and 7×7 shapes. None of it is a decode and none
+of it is counted as a new item; the two that sharpen an existing row are folded into F2251-34.
+
+**The wall text's own arithmetic.** Part 9 prints the inscription's grid, row-aligned, as fifteen
+cells — `W H A T ␣ ␣ Y O U ␣ D E S E R` — i.e. **12 letters and 3 blanks** (hand count), and calls
+the block "26 characters" elsewhere. The two figures are not reconciled in the text, which is the
+same looseness F2251-34 records for its "17 letter sequence" (16 letters as printed). Anyone
+quoting "26" from this document is quoting an unverified count, not a measurement of the wall. The BWIKI page `眼睛密文` (pageid 1924,
+one revision, 2024-10-29, already **S2248-28**) was fetched again to look for its comment module
+rather than its body: the served page carries `wgFlowThreadConfig` in its state — bilibili's
+FlowThread comment extension — and a posting box that says "请先登陆后发表评论" ("log in first to
+comment"). The read endpoint is not discoverable from the HTML: the page binds no `wikiId` or
+`pageId` value, and the one guess-free-shaped attempt, `api.biligame.com/comment/getCommentList?
+pageId=1924&pageType=0&sortType=1&pageSize=10`, answers **404** (5,671 bytes of HTML error page).
+One attempt was made and none repeated; the module is recorded in "found, not read" with its name
+so a later lane can query FlowThread directly. Its body is unchanged from S2248-28 (884 characters
+of readable text, the 唯二 opening, the nine coordinates, "世界宽度*2" spelled out for the 71,680
+offset, and a 最新进展 section routing to the same Tencent document and the same "silmä-huone"
+instruction as the zh Fandom page).
+
 ## Sources
 
 Read on 2026-12-02. "Body" = a text that was read; "negative" = a dated route or absence
@@ -598,7 +627,7 @@ unless the row says "hand".
 | F2251-32 ★ | **The community's first-noticed isomorph has published coordinates, and they are not in the record.** S2245-81, `Isomorphs-(Gap-Patterns)`: five sequences (one of them twice) with gap pattern `A.B.CB.AC`; "East 1: First at trigram 41, distance 28 between them; West 1: First at trigram 41 (same position and CT as East 1), distance 30; East 2: First at trigram 46, distance 35". The printed significance: the pattern has three repeated characters in a 9-character window, "1/83^3, or about 0.0002%"; "1036 − 9 × 9 = 955 opportunities"; it "occurs 6 times"; the chance of that many is "about 3 × 10^-20". The page also counts the weaker `A.B..B.A` pattern 7 times (6 of them inside the strong one, the 7th near the end of East 3) and prices a single random occurrence of it at ~13%. | The record's isomorph inventory is aggregate ("eighteen windows of 25–34 glyphs … 246 aligned pairs"). It holds no per-isomorph trigram offsets, so no later lane could check a re-extraction against the community's own anchor. It also holds no statement that E1 and W1's first occurrences are identical ciphertext at the same offset — the shared-section literature describes that overlap qualitatively. Numbers quoted, not recomputed. |
 | F2251-33 ◇ | **A conflict-rate yardstick for the candidate groups: 74% at D₁₆₆, 98.7% at the affine groups, and 37.5% is the floor over all non-commutative groups.** S2245-81, `Chaining-Conflict-Rates`: for a random isomorph triplet that is "visible" (enough repeated symbols), the chance of a non-commutation conflict is 74% for `D_166`, 98.73% for `C_83 ⋊ C_41`, 98.78% for `AGL(1,83)`, "~100%" for `A_83` and `S_83`, and "37.5% seems to be the smallest chance among all non-commutative groups". The page's own conclusion is that "commutation conflicts aren't just a once-in-a-while thing, they're pretty much the norm". | The record's exclusions of D₁₆₆ and the affine groups rest on "the eyes show chaining conflicts" (F2205/F2211 line). This turns that into a rate: at 98.7% per visible triplet almost any non-commutative candidate should show them, so *presence* is weak discrimination and *absence at a stated triplet count* is the informative direction. Quoted, not recomputed; the visibility precondition is the page's own caveat. |
 
-| F2251-34 ★ | **The room where the messages appear carries a 26-character wall inscription, a numeral at the disc's centre, and a documented ring count — none of it in the record.** S2251-13: "It wasn't until I noticed the What You Deser in the Eye Room…"; the block "showed a connection to BDMAGICK, a 17 letter sequence, and occupies **26 characters**. It suggests an alphabet at least." The inscription is not pristine: "the Tear in the Eye has removed the V and E from the rune message written above the structure we place the Sampo in", leaving WHAT‑YOU‑DESER on a grid the document prints. The author keys his three-row table on this phrase together with the tutorial stone's "Eternal.Life" ("Possibility 4: What You Deser and Eternal.Life [Strongest Standing?]"), and in his 979 tables "lop[s] off the trailing element on the top right based on it being the No Shuffle Symbol". | What is new to the record (a text search of `notes/` for "What you deser" and "Deserve" returns nothing): (a) the eye room has a **text** in it, 26 characters long, which is itself a candidate alphabet or key, and the record treats that room as geometry and background only; (b) the disc's centre carries a **numeral** — "the number 3 in Eastern Arabic … it's sort of cursive", which the author calls "quite a bit of meaning … think of it as a key"; (c) the rings: "The innermost ring consists of 24 characters, repeating MAGICK. The outermost ring consists of 32 characters, repeating MGICK", the outer ring's period-5 leaving "two repeated letters beginning in the lower right quadrant", and three eye rings of 17/20/24 = 61 eyes with one extra closed eye in that quadrant; (d) the doc's own arithmetic is off — `BDMAGICK` + `EFHJLNOP` as it prints them is **16** letters (hand count: A–P, none repeated), not the 17 it states, so the "17 letter sequence" line should not be quoted without that check. All of it is quoted from a document, not from the game; no screenshot was read here. |
+| F2251-34 ★ | **The room where the messages appear carries a 26-character wall inscription, a numeral at the disc's centre, and a documented ring count — none of it in the record.** S2251-13: "It wasn't until I noticed the What You Deser in the Eye Room…"; the block "showed a connection to BDMAGICK, a 17 letter sequence, and occupies **26 characters**. It suggests an alphabet at least." The inscription is not pristine: "the Tear in the Eye has removed the V and E from the rune message written above the structure we place the Sampo in", leaving WHAT‑YOU‑DESER on a grid the document prints. The author keys his three-row table on this phrase together with the tutorial stone's "Eternal.Life" ("Possibility 4: What You Deser and Eternal.Life [Strongest Standing?]"), and in his 979 tables "lop[s] off the trailing element on the top right based on it being the No Shuffle Symbol". | What is new to the record (a text search of `notes/` for "What you deser" and "Deserve" returns nothing): (a) the eye room has a **text** in it, 26 characters long, which is itself a candidate alphabet or key, and the record treats that room as geometry and background only; (b) the disc's centre carries a **numeral** — "the number 3 in Eastern Arabic … it's sort of cursive", which the author calls "quite a bit of meaning … think of it as a key"; (c) the rings: "The innermost ring consists of 24 characters, repeating MAGICK. The outermost ring consists of 32 characters, repeating MGICK", the outer ring's period-5 leaving "two repeated letters beginning in the lower right quadrant", and three eye rings of 17/20/24 = 61 eyes with one extra closed eye in that quadrant; (d) the doc's own arithmetic is off — `BDMAGICK` + `EFHJLNOP` as it prints them is **16** letters (hand count: A–P, none repeated), not the 17 it states, so the "17 letter sequence" line should not be quoted without that check. **Session 4 adds two corrections to this row** (Parts 9–10 read for the first time): the printed grid of the inscription is **15 cells / 12 letters / 3 blanks** (hand count of `W H A T ␣ ␣ Y O U ␣ D E S E R`), which does not reconcile with the "26 characters" the same text states — so "26" is the document's figure, not a measurement; and the room holds a **second** Eastern Arabic numeral, "at the base of the platform where our Eastern Arabic 3 is in reverse", credited in part to the Discord member "Fleshy", who noticed a 180° rotation leaves the 3 "oriented opposite of where it should be". All of it is quoted from a document, not from the game; no screenshot was read here. |
 
 | F2251-35 | **No content talk page on wiki.gg has ever been archived.** CDX prefix over `noita.wiki.gg/wiki/`, filtered to talk titles, returns only `Category_talk:*?redlink=1` edit views (11 of them, 2023–2025); `wiki/Talk:Eye` returns zero rows when queried directly (2026-12-02T10:41:32Z). | F2245-71/F2245-89 asked the live API and got `missing`; S2251-4/-5 found the Korean and Japanese talk namespace content. Nobody had asked the *archive* whether any talk page existed before the move to wiki.gg. The answer is no, so the wiki-side discussion layer is empty in the archive as well as live — a stronger statement than "missing today". |
 | F2251-36 | **The Google Docs comment and revision layer is not exportable.** S2211-30's document, 2026-12-02: `export?format=html` 200 (73,641 B) and `/mobilebasic` 200 (203,980 B) each contain **0** occurrences of the string "comment"; `/revisions` answers **404** to an anonymous reader. | `GATHER_2205` listed "Google Docs revision histories and comments … were not opened" as a limit. It is now a dated negative: the comment layer that would show the community arguing inside the documents is not reachable by any export route, so the documents' bodies are all that will ever be readable here. |
@@ -644,6 +673,7 @@ session 3 (F2251-38, -37, -39); I2251-14 from session 4 (F2251-40).
 | `noita.wiki.gg` "Talk:Eye" and the live Korean `트레일러 제단 미스터리` | both already F2251-12/F2245-89 negatives; not retried this session |
 | Reddit `search.json` and `search.rss` for r/noita | 403 "Blocked" on 2026-12-02 |
 | Disqus thread under the Ghidra post | Disqus embed; no public API key, and reading it would need a third-party call this step did not make |
+| BWIKI `眼睛密文` FlowThread comment module | the page carries `wgFlowThreadConfig` and a "请先登陆后发表评论" box, but binds no `wikiId`/`pageId`; `api.biligame.com/comment/getCommentList?pageId=1924…` answers **404** on one attempt (2026-12-02, 10:58Z). Named, not read |
 | `noita.wiki.gg` live pages | automatic block, ID `a63959841b4de4b6` |
 | Korean `트레일러 제단 미스터리` page | no Wayback capture under that prefix (`[]`), live site blocked |
 | Japanese `目のメッセージ` page capture | Wayback CDX returns `[]`; live site blocked |
@@ -686,8 +716,8 @@ session 3 (F2251-38, -37, -39); I2251-14 from session 4 (F2251-40).
   held: -29 (the Egg Order), -31 (the document's 60% self-rating), -33 (the conflict-rate
   yardstick). Fourteen ideas were written in total and none was run.
 - **The reading floor was not met, and the reason is itself a result.** The four sessions read
-  32, 25, 15 and 16 minutes (88 in total) against about 40 minutes of writing, in a step that ran
-  09:32:04 → 11:21Z. Session 3's 15 minutes went to a deliberately different question — a
+  32, 25, 15 and 26 minutes (98 in total) against about 44 minutes of writing, in a step that ran
+  09:32:04 → 11:16Z. Session 3's 15 minutes went to a deliberately different question — a
   *coverage census* of the credited Discord archive (96 threads, 10.08 MB, every one cited
   except the thread read that session; 11 `docs/` files, all read by earlier steps) — and session
   4's 16 went to closing the venues under a keyword list rather than to more bodies, because
@@ -773,11 +803,12 @@ section is named above and in `results/gather_2251_20261202/` — not duration.
 | GitHub + guides | 10:53 | repository index (51 total, 30 listed) and two guide searches |
 | Russian page | 10:52–10:55 | `api.php` wikitext, 7,892 characters read whole; checked against F2220-22, F2219-29, F2245-54 |
 | Log HEAD | 10:52:14 | `8a86674` |
-| Reading total | 10:47–10:55 | **16 minutes** |
+| Reading total | 10:47–11:05 | **26 minutes** (Steam, GitHub, ru page, BWIKI module, Ciderhelm Parts 4–10) |
 | Writing | 10:55–11:21 | Stage 10, one source row, two coverage rows, two information rows, one idea, limits, clock, `SESSION4.md`, pending rows, checks, commit |
 
-Totals across the step: reading **88 minutes** (32 + 25 + 15 + 16), writing **41 minutes**,
-elapsed **109 minutes** (09:32:04 → 11:21). Clock samples: 10:31:24, 10:38:52, 10:40:42,
+Totals across the step: reading **98 minutes** (32 + 25 + 15 + 26), writing **44 minutes**,
+elapsed **104 minutes** (09:32:04 → 11:16), the fourth session closing early because the
+material it could reach was exhausted rather than because the clock ran out. Clock samples: 10:31:24, 10:38:52, 10:40:42,
 10:41:32, 10:47:01, 10:49:24, 10:50:04, 10:52:14, 10:52:41, 10:53:26, 10:55:42.
 
 ## Receipts

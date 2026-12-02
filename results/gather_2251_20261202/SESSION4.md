@@ -98,3 +98,20 @@ using the game's wiki intended…", "Where are the bosses?", "secret?" (a link t
 (2026-10-22), `TheBlackTemple/NoMoreEyes` (2026-10-19), `FrobtheBuilder/eye-cipher-field-notes`
 (2026-10-17), `lamia-zamia/Noita_eyes` (2026-10-14) — every one already in 2245's census
 (S2245-24, -26, -30, -47, -48, -53, -55). No repository outside the census carries an eye README.
+
+## Addendum: two more reads in the same session
+
+**BWIKI `眼睛密文` (pageid 1924), 10:58Z.** Fetched for its comment module, not its body. Body
+unchanged from S2248-28 (884 characters of readable text). The page state carries
+`wgFlowThreadConfig` — bilibili's FlowThread comment extension — and a box reading
+"请先登陆后发表评论". The read endpoint could not be discovered from the HTML (no `wikiId` or
+`pageId` binding), and `api.biligame.com/comment/getCommentList?pageId=1924&pageType=0&sortType=1
+&pageSize=10` answers **404** (5,671-byte HTML error page) on the single attempt made.
+
+**Ciderhelm document, Parts 4–6 and 8–10** (`export?format=txt`, 257,308 B, one 307 redirect
+followed): the unread half of the document. Part 4's inner-ring bifurcation is flagged by its own
+author as "pretty sure… the wrong interpretation"; Part 9 adds a second Eastern Arabic 3, "at the
+base of the platform … in reverse" (Discord member "Fleshy" credited for the 180° observation);
+Part 10 lists undeciphered rune-like patterns in 3×3/4×4/5×5/7×7 shapes. Part 9 also prints the
+wall inscription's grid as fifteen cells (`W H A T ␣ ␣ Y O U ␣ D E S E R`), which does not
+reconcile with the "26 characters" the same text states.
