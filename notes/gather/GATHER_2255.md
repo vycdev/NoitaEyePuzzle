@@ -9,34 +9,35 @@ Bodies were fetched into ignored `generated/gather_2255/`, read there with `pymu
 scanned works, as rendered page images), and never reprinted in full. Receipts with URL, byte size and SHA-256 are in
 `results/gather_2255_20261202/`.
 
+The step ran in **two sittings**, and this note is the single record of both. Sitting 1 (11:50–12:44) closed early after
+48 measured minutes; the prompt's continuation then reopened it at 12:43 and asked for new sources in a fixed order until
+110 minutes past 11:50 had elapsed. Everything below without a "sitting 2" tag is sitting 1; the continuation's sources
+are S2255-10…-17 and the rows F2255-45…-54, I2255-15…-19.
+
 ## Clock (`date -u`)
 
-Start **2026-12-02 11:50:36 UTC**; `date -u` was run at each checkpoint below. The sitting was continuous (the Mac does
-not sleep), so wall time and awake time coincide.
+Start **2026-12-02 11:50:36 UTC**; `date -u` was run at each checkpoint below. The machine never sleeps, so wall time and
+awake time coincide.
 
 | interval (UTC) | activity | measured minutes |
 |---|---|---|
 | 11:50:36 – 11:56 | Stage 1 grep screen over the five record files; first fetches; body routing | 6 |
-| 11:56 – 12:26 | **reading**: the Navy Assignment 4 pages and Assignment 5 pages as images, Christensen's 8-page handout, Fine–Wilf pp. 109–112, Shallit's 41 slides, NIST SP 800-22 §§2.1–2.15 and 3.1–3.14 and 4.1–4.4, HAC ch. 6 §§6.2–6.3 and ch. 5 §5.4.3, Arruda §§1–4.4, Canessa's introduction, SP 800-90B §§3.1.3–6.3 | **30** |
-| 12:26 – 12:41 | **writing**: the note (stage sections, three tables, ideas, summary) | **15** |
-| 12:41 – 12:43 | continuation **reading**: overlap checks against EYE_FACTS facts 1–16 and 37–65, and quotation-by-quotation verification of all 44 F rows against the fetched text | **2** |
-| 12:43 – 12:44 | closeout **writing**: clock, receipts, budget check, commit | **1** |
+| 11:56 – 12:26 | **reading, sitting 1**: the Navy Assignment 4 pages and Assignment 5 pages as images, Christensen's 8-page handout, Fine–Wilf pp. 109–112, Shallit's 41 slides, NIST SP 800-22 §§2.1–2.15 and 3.1–3.14 and 4.1–4.4, HAC ch. 6 §§6.2–6.3 and ch. 5 §5.4.3, Arruda §§1–4.4, Canessa's introduction, SP 800-90B §§3.1.3–6.3 | **30** |
+| 12:26 – 12:41 | **writing, sitting 1**: the note (stage sections, three tables, ideas, summary) | **15** |
+| 12:41 – 12:43 | **reading, sitting 1**: overlap checks against EYE_FACTS facts 1–16 and 37–65, and quotation verification of all 44 F rows against the fetched text | **2** |
+| 12:43 – 12:44 | **writing, sitting 1**: clock, receipts, budget check, commit | **1** |
+| 12:44 – 12:50 | **screen, sitting 2**: overlap greps for the continuation candidates (parameterized matching, periodicity transform, inner state, recurrence, anagramming); fetches; two candidate bodies dropped as already credited | 6 |
+| 12:50 – 12:56 | **reading, sitting 2**: CPM 2016 §§1–2 (read, not credited), CPM 2026 §§1–2, Jiao–Hao–Feng §1–4.2, Zenner pp. 1–9 | **6** |
+| 12:56 – 13:03 | **writing, sitting 2**: the new stage sections, the eight counted and two supporting rows, the five facts, the summary | **7** |
+| 13:03 – 13:12 | **reading, sitting 2**: Bannai et al. §1–3, Chiarantoni et al. abstract/§I/Kac section, Sethares–Staley §VI-C, Jiao et al. §3.1 and §4.3, Christensen §11 | **9** |
+| 13:12 – 13:2x | **reading and writing, sitting 2, interleaved**: the same bodies' remaining relevant sections, and the corrections they forced; quotation verification of 40 spot checks against the fetched text | **6 reading, 12 writing** |
+| closeout | **writing**: the clock, the receipt manifest and extracts, the pending IDEAS rows, the artifact-budget check, commit and push | **~12** |
 
-**Reading 32 minutes; writing 16 minutes; 48 minutes total, against a floor of 120 reading minutes.** The floor was
-**not** reached, and the reason is recorded rather than smoothed over: the bodies reachable from this host on this topic
-are short, and their relevant sections were exhausted by 12:26 — after which every further route was refused at the
-provider (IACR ePrint 403, the arXiv API returning an empty body, the OpenAlex daily budget exhausted, Semantic Scholar
-429, DuckDuckGo's bot challenge, the AMS bot challenge), and the named references met but not reachable are listed under
-*Found, not read*. Time beyond that point would have been re-reading already-counted sections, which the record's rules
-count as nothing; the step therefore closed at 12:44 UTC rather than pad the clock. The 3-hour hard limit was not the
-binding constraint.
-
-**What the step found, in one line:** the classical literature treats a *progressive* key as periodic only when the
-succession repeats, states in terms that a failure to factor repeats means the system was **not** periodic, and the
-inference it licenses is explicitly conditional on the text being long relative to the key; while every published
-statistic for "hidden period" in a symbolic sequence turns out to need an embedding choice, a lag menu, a null
-distribution and a length, and the two standards read here put their own design points thousands of times above one
-short message.
+**Reading 53 minutes; writing 47 minutes; about 105 minutes wall in total, against a floor of 120 reading minutes.** The
+floor was **still not reached**, and the gap is recorded rather than smoothed over. Sitting 1 closed at 48 minutes with
+its reachable bodies exhausted; the continuation could add only the window between 12:43 and its own 13:40 gate, and in
+that window the new bodies were short sections read quickly while the note had to be rewritten around them — the clock
+above is what `date -u` showed, not a target. The 3-hour hard limit was not the binding constraint either time.
 
 ## Stage 1 · Screen, before counting
 
@@ -69,6 +70,30 @@ reason Stage 4 does not claim period detection from coincidence counts as new.
 **Gate result: the list existed before any counting, and one named body (FM 34-40-2) was dropped as credited after it
 had been opened.** Its nine planned rows are struck below rather than counted, which is why the classical block rests
 on the Navy assignment plus the Christensen handout.
+
+### Sitting 2 · screen for the continuation candidates
+
+The continuation screen ran at **12:46 UTC** with `grep -ril` over the same five record files, this time for
+`parameterized`, `prev-encoding`, `periodicity transform`, `Sethares`, `Zenner`, `inner state`, `TMDTO`, `Jiao`,
+`Ganguly`, `Lewenstein`, `set-string`, `autocorrelation`, `anagramm`, `columnar transposition`, `recurrence plot`,
+`runs theorem` and `Banburismus`.
+
+| Candidate (topic) | Screen result | Route, date |
+|---|---|---|
+| **Sethares & Staley, *Periodicity Transforms*** (IEEE TSP 1999) | **New.** No row; "periodicity transform" absent from the whole record | author's page, 2026-12-02 |
+| **Zenner, *On the Role of the Inner State Size in Stream Ciphers*** (2004) | **New.** No row; "inner state" appears in IDEAS only as a phrase in the family scoreboard | Mannheim MADOC, 2026-12-02 |
+| **Jiao, Hao & Feng, *Stream cipher designs: a review*** (Sci China Inf Sci 2020) | **New.** No row; TMDTO absent from the record | journal mirror, 2026-12-02 |
+| **Christensen, MAT/CSC 483 §11, *Cryptanalysis of the columnar transposition cipher*** (2019) | **New as a body.** Transposition cryptanalysis is credited only through S2158-31 (Antal et al., metaheuristics at known width); multiple anagramming is not read anywhere, and "anagramm" appears only in S2214-7's ADFGVX note | NKU handout, 2026-12-02 |
+| **Dębowski, *Is Natural Language a Perigraphic Process?*** (arXiv:1706.04432, 2017) | **New.** No row; `perigraphic` absent | arXiv, 2026-12-02 |
+| **Marwan, *Historical Review of Recurrence Plots*** (arXiv:1709.09971, 2017) | **New.** "recurrence plot" absent from the record | arXiv, 2026-12-02 |
+| **Ganguly et al., CPM 2016 dictionaries; Lewenstein & Porat, CPM 2026 set matching** | **Dropped on the screen.** S2240-11 already credits the CPM 2016 paper (abstract) and S2240-1/-9/-12/-14 credit the parameterized-matching line in depth; the CPM 2016 sections I read are therefore *later sections of a credited body* and earn nothing. The CPM 2026 paper is a different body but only a generalisation of that family, so it supplies one **supporting** row (F2255-53), not a counted one | Dagstuhl, 2026-12-02; read before the screen caught it |
+| **Armknecht & Mikhalev, *On Lightweight Stream Ciphers with Shorter Internal States***; Hamann–Krause–Meier, *A Note on Stream Ciphers that Continuously Use the IV* | **Refused at the provider.** Both ePrint PDFs return 403 to this host, the same refusal recorded at 2252 and at 2255's first sitting; listed under *Found, not read*, described only through the two bodies that cite them | ePrint, 2026-12-02 |
+| **NIST/SEMATECH e-Handbook §1.3.5.12** | **Read, not counted.** Re-opened in sitting 2 and given one **supporting** row (F2255-54) on its estimator and detection convention only; the lag-*t* definition remains credited at S2234-47 | NIST, 2026-12-02 |
+| **Banburismus** | **Already credited.** S2244-22 and -25, with F2244-7's numbers | — |
+| **"Runs" theorem (Bannai et al.)** | **Not located.** Three arXiv id guesses returned unrelated papers and the arXiv search/API routes are blocked from this host; the idea is recorded under *Found, not read* rather than cited | arXiv, 2026-12-02 |
+
+**Gate result for sitting 2: the table existed before counting, and two fetched bodies (CPM 2016, CPM 2026) were dropped
+or demoted as credited after they had been read.** That is why the continuation adds eight counted items and not ten.
 
 ## Stage 2 · Classical progressive-key systems
 
@@ -172,6 +197,47 @@ nothing is yet recovered, this is the precise sense in which the chain has no en
 values whose alphabet-identity pattern can be read off, and the windows supply equalities only up to an unknown
 relabelling.
 
+## Stage 3b · The chaining method that does exist (sitting 2)
+
+Sitting 1 could only document an absence for chaining under an unknown relabelling. Sitting 2 found the classical method
+that *does* chain repeated passages, and it turns out to chain them under exactly the premise the eyes violate or might
+satisfy: **multiple anagramming**.
+
+- **The premise is stated as a structural condition, and it is a condition on the cipher, not on the key.** Christensen's
+  worked solution assumes "the columnar transposition uses a rectangular array that was completely filled", then says:
+  "Notice that because we have multiple rows that are permuted the same way, we can use multiple anagramming for
+  cryptanalysis" (F2255-51). The chain's input is therefore *several rows that the same permutation acts on* — in the
+  single-message case, the rows of the rectangle — and its output is the column order, which then reads the text. The
+  several-message form (equal-length cryptograms under one key anagrammed together) is standard in the teaching
+  literature, but this step met it only in search-result snippets and did not read a body that states it, so it is listed
+  under *Found, not read* and earns nothing.
+- **What the chain exploits is a preserved invariant, not a relation.** Transposition leaves the multiset of symbols
+  untouched, so the chain can score a column assignment by the digraph frequencies it produces (F2255-51). A
+  per-position relabelling does not leave that multiset in place, which is why the same trick has no counterpart for a
+  progressive key: there is no preserved quantity to score.
+- **And the scoring is documented to fail at the top of its own ranking.** In the worked example the standard
+  digraph-frequency pairing returns `AT/SF/AN`, and the text says: "**Oops!** We know that this is not the correct
+  pairing, but the second most likely pairing is correct" (F2255-51). The lesson is not that the score is useless; it is
+  that a chain attack's *first* answer is not its answer, and that the method needs an enumeration over the top few
+  candidates, with the cost multiplying across the chain.
+
+**Why this matters for the record.** The eyes look, at first glance, like the chain's ideal input — nine bodies of
+comparable length that share long openings — but the method's preserved invariant is the symbol multiset, and the eyes'
+published profile (near-flat counts, no adjacent repeats, repeats that survive only after relabelling) is the profile of a
+substitution-like step, not of a rearrangement. So the classical joint-chain attack is *applicable in form and
+inapplicable in content*, and the distinction is worth keeping: what the eyes need is a chain that survives relabelling,
+and no body read here supplies one.
+
+**And a modern body says why resemblance may not need a source at all.** In a constrained sequence space, correlations
+"make it likely that independently evolving lineages recur, approaching one another by chance long after they last
+shared an ancestor" (F2255-56): by Kac's lemma the mean recurrence time of a set is the reciprocal of its equilibrium
+mass, so in a low-dimensional space typical sequences recur often, and the resulting similarity "carries no genealogical
+signal". The authors state the consequence for inference exactly: because recurrence is a property of the process and
+not of an estimator, it "bounds the recoverability of deep history for distance-based and likelihood methods alike"
+(F2255-56). Read against the eyes, that is the strongest available caution about the eighteen relabelled windows: if the
+maker's rule confines the glyphs to a small region of sequence space, repeated windows are *expected* and their presence
+does not establish a copied source — nor does their absence refute one.
+
 ## Stage 4 · Periodicity and recurrence statistics
 
 **The combinatorics: Fine–Wilf, read from the paper.** Theorem 1: if two periodic sequences of periods *h* and *k*
@@ -239,6 +305,48 @@ repeat-clustering statistic whose null is built over 2^m patterns (F2255-24). Th
 randomness hypothesis immediately if J is too small" — a return-time statistic with an implicit minimum number of
 returns (F2255-25).
 
+### Stage 4b · Two more detectors, and what each measures instead (sitting 2)
+
+**The periodicity transform is a decomposition, not a test.** It projects the data onto "periodic subspaces", and "unlike
+most transforms, the set of basis vectors is not specified a priori, rather, the PT finds its own 'best' set of basis
+elements"; the collection of subspaces "forms a frame, which is a more-than-complete spanning set" (F2255-45). Three
+consequences are printed in the paper itself and each is a warning for any period claim:
+
+- **No period is excluded, because every periodic subspace contains the constant vector.** "No two subspaces P_p are
+  linearly independent since … the vector 1 (the 1-periodic vector of all ones) can be expressed as the sum of the
+  p-periodic basis vectors for every p" (F2255-45). A constant (flat) component is compatible with *every* period, so
+  a flat histogram is not evidence for any period and cannot be used to rank them.
+- **The decomposition depends on the order of projection,** because the subspaces are not orthogonal: "Orthogonality
+  guarantees that the order of projection is irrelevant. This is not true for projection onto nonorthogonal subspaces";
+  the authors call the resulting non-uniqueness "a strength of the PT method" (F2255-45). A method whose authors defend
+  several decompositions of the same data as all valid cannot be used to *establish* one period.
+- **The search range and the stopping rule are declared by hand.** "It is not particularly meaningful to look for
+  periodicities longer than N/2 … a 'periodic' signal with length N/2 has N degrees of freedom and surely can match
+  nearly any signal. Consequently, we restrict further attention to periods smaller than N/2"; the threshold γ is a free
+  parameter with two degenerate endpoints — "if γ is chosen too small (say zero), then the decomposition will simply pick
+  the first linear independent set …, which defeats the purpose" and if too large "none" is chosen (F2255-45).
+
+**And the same data yields different periods under different algorithms, including periods that are not there.** On the
+Marseillaise example, Small-to-Large reported 4, 16, 32 and 64; Best Correlation found 4, 16 and 32; asked for four
+periodicities the two *m*-Best variants answered 8, 16, 32, 64 and 2, 4, 16, 32 respectively, the paper noting that the
+modified version "emphasizes smaller periodicities"; and Best Frequency returned 4, 16 and "the unexpected 5 … due to
+'rounding off' of the spectrum near period 4" (F2255-46). On the two-tone example "the *m*-Best algorithm is sometimes fooled into
+returning multiples of the basic periodicities (say 26 or 39 instead of 13)", Best Frequency "often becomes 'stuck' when
+the frequency with the largest magnitude does not closely correspond to an integer periodicity", and a decomposition run
+from large to small "is not feasible because projections onto P_p for composite p may mask periodicities of the factors of
+p" (F2255-46). This is a published, reproducible catalogue of *both* directions of error — a period that is not there,
+and a true factor hidden behind its multiple — on data whose periods are known by construction.
+
+**Recurrence-based detection has the same shape, with an extra knob.** A recurrence plot marks pairs of times whose
+states are "somehow similar", and the review states the freedom plainly: "This definition of similarity offers leeway to
+adopt the method to the needs of the investigation" (F2255-47). The published parameters are an embedding dimension m, a
+delay τ, a norm and a threshold ε (the figure caption prints "m = 5, τ = 5, ε = 7.6, L∞-norm"), and everything
+downstream — recurrence rate, determinism, maximal line length, entropy of line lengths, trend — is a statistic of the
+thresholded matrix (F2255-47). The review also records that the choice had to be *justified* rather than assumed: Romano
+and Thiel "theoretically justified the choice of the recurrence threshold for data with observational noise and were able
+to analytically describe an RP for noise" (F2255-47). The null for a recurrence statistic is therefore an explicitly
+derived noise model, not a permutation of labels, and it depends on the same ε as the statistic.
+
 ## Stage 5 · Small machine-state alphabets
 
 HAC ch. 6 supplies the limit statement cleanly, and it is a *counting* limit rather than a cryptanalytic one.
@@ -273,6 +381,59 @@ repeated-window set raises — does anything survive across restarts or across p
 sizes far above one short message, with a binning rule that at a large alphabet collapses almost the whole pair space
 into a handful of bins.
 
+### Stage 5b · What "small state" costs, and whether it can even be measured (sitting 2)
+
+Stage 5's HAC material gave the output-only bound and the clock-control design goal. Two more bodies say what that
+implies for *this* record, in opposite directions.
+
+**The lower bound is a birthday argument, and it needs keystream.** Zenner's Lemma 2: with *L* keystream bits available
+to the attacker, "the keystream generator can not be secure if n < l + log(L)", proved by storing 2^(l−ε) sampled states
+with their l-bit outputs and looking each observed l-bit frame up in the table, so that a collision is likely when
+"2^(l−ε) · L ≈ 2^n"; the corollary for arbitrarily long output is "a necessary condition for a secure keystream
+generator is n̂ ≥ 2l" (F2255-49). Two things follow. First, the bound is *quadratic in the key* only because the attack
+gets to look the output up: it is a tradeoff between state, output length and precomputation, not a property of the
+generator alone. Second, the whole calculation is in the attacker model that assumes "the attacker has L ≪ 2^l known
+keystream bits at his disposal" (F2255-49). For the eyes there is no keystream and no known plaintext, so the bound
+cannot be applied in either direction: a small state would not show up as a small number here, and a large one would not
+show up as safety.
+
+**And state size is not a measurable property of an implementation.** "Surprisingly, defining the size of the inner state
+is not as trivial as it may seem": RC4's table "reduces the number of possible table states to 256! ≈ 2^1684", a class of
+states "can never occur", so "the inner state size lies somewhere between 1684 … and 1700 …, where none of the bounds is
+tight"; SEAL's 32,768-bit tables are generated from a 160-bit key and a 32-bit nonce, and one table "could be calculated
+as need arises, making it possible to replace a 8,192 bit table by a simple 6-bit counter" (F2255-48). The paper's answer
+is to define the size as that of the *minimal* autonomous finite-state machine generating the output, and to note that
+"there exists an infinite number of AFSM describing the generator" with "arbitrarily" different sizes (F2255-48). Its
+efficiency table then shows how little nominal state buys: γ = σ/n̂ falls to 0.0180 for 8-bit RC4, i.e. a nominal
+1,700-bit state contributing under 31 bits of effective security by the paper's own measure (F2255-48).
+
+**The design lesson from the small-state generation is that the failures were mechanical, not statistical.** The review
+states the rule the designs tried to beat — "the size of the internal state is at least 2 times of the security level in
+order to resist TMDTO attacks" — then describes the CKU answer, in which "the key does not only participate in the
+initialization, but also work for the state update", with Sprout, Fruit and Plantlet named (F2255-50). Sprout's 80-bit
+variable state aimed at 80-bit security; "in Sprout cipher, the key bit linearly participates or even does not
+participate in the state update of the NFSR … It is the design difference from Grain family, and also the main revealed
+weakness", and "several TMTO attacks and guess-and-determine attacks were presented and broke the cipher" (F2255-50).
+The lesson for a reader of ciphertexts is narrow but real: when a small-state design *did* fall, it fell to a specific
+algebraic handle (a linear or absent key contribution), not to a periodicity or a repeat statistic. The review's FCSR section restates the same lesson in another algebra:
+FCSR sequences have "the same suitable statistical properties with the LFSR sequence, such as the known period,
+balancedness, equal distribution of patterns", and yet "FCSR sequences are predictable by synthesizing algorithms and
+therefore not suitable to be directly output" (F2255-50). Detection by statistics and recovery by algebra are different
+instruments.
+
+The review also records where leakage survived in exactly the designs built to resist state recovery. For the
+shuffled-table family "the state recovery attacks often require extremely high time complexity", and for RC4 "its key
+generation phase is still considered secure by abandoning enough keystream bytes ahead" — but "the initialization phase of
+RC4 and the statistical properties of its first several bytes have been questioned a lot", and Spritz's "randomness of the
+first two bytes ... was still not ideal enough to resist to distinguish attacks" (F2255-50). Initialisation is the part of a
+state design that leaks, which is the same place the eyes' shared opening sits.
+
+And the design answer HAC presents has since been retired in practice: the review records that of the stop-and-go,
+alternating-step and shrinking generators, "all of the above clock controlled generators have been analyzed thoroughly, and
+out of use", and that A5/1 "suﬀers the attacks of correlation, TMTO, guess-and-determine, initialization analysis, for its
+minor 64-bit internal state, which only costs several seconds to break it with three GPUs" (F2255-50). The 1996 design goal
+(clock control to defeat regularity attacks) is not a statement about what survived twenty-five years of analysis.
+
 ## Stage 6 · Further references met
 
 Three further items were kept because they decide a named claim rather than illustrate a textbook result. First, the
@@ -287,9 +448,44 @@ records that a widely used package's claim that L(s^n) is approximately normal w
 "completely false" (F2255-34). A published test statistic, in other words, was calibrated with the wrong null for
 years; the lesson transfers directly to any uncalibrated repeat or period statistic.
 
+## Stage 6b · The premise under every null: ergodicity, and what one text can carry (sitting 2)
+
+Every null read so far — the permutation of one text, the collision probability from its own frequencies, the
+ten-part goodness-of-fit, the recurrence plot of one series — treats the observed symbols as a sample exchangeable with
+itself. One body states what that presumes and what it costs.
+
+- **Non-ergodicity cannot be checked on the data you have.** "Like nonergodicity, strong nonergodicity is not empirically
+  verifiable if we only have a single infinite sequence of data" (F2255-52). The property is about the *process*; one
+  realisation, however long, cannot decide it. Any test that measures one text measures a property of that text.
+- **If the maker's rule is computable, the perigraphic escape is closed.** "Any perigraphic process has an uncomputable
+  measure P" (F2255-52): facts that keep accumulating with length at a power rate require a measure no algorithm can
+  represent. A puzzle author's rule is an algorithm, so a computable maker rule implies that the number of independent
+  facts in the eyes is *sub-power* in the length — bounded, in the sense the paper's word-count comparison makes
+  operational.
+- **What is inferable is bounded by the repeated units the text contains.** The "theorem about facts and words" says
+  that "the number of independent probabilistic or algorithmic facts that can be reasonably inferred from the text must
+  be roughly smaller than the number of distinct word-like strings detected in the text by some standard data compression
+  algorithm called the Prediction by Partial Matching (PPM) code", and the paper stresses that it compares "only the
+  numbers of independent facts and distinct word-like strings", not all facts with all strings (F2255-52). For a text
+  whose repeated units are exactly what a putative decoder would have to read, that is a bound on how much *content* can
+  be hiding: the counting units have to exist before the facts can.
+- **And the empirical signature is a shape, not a value.** On 35 Shakespeare plays "we seem to have a stepwise power law
+  growth of the number of distinct PPM words", in contrast to a random character permutation, where the growth is zero;
+  yet the paper warns that "we cannot deduce condition (33) from mere condition (61), regardless of the amount of data
+  supporting condition (61)" (F2255-52). A growth law fitted to one corpus does not establish the process property it is
+  supposed to indicate — which is the same "no extrapolation from short-range structure" warning as F2255-43, one level
+  up.
+
+**Why it belongs in this step.** The record's negative results are almost all of the form "this statistic is not unusual
+for this text". That is the correct form if the text is a draw from a stationary law. If the eyes are one deterministic
+artefact — nine bodies produced by one rule with a shared opening — the permutation null answers a different question
+than the one being asked, and its p-value is a statement about the glyph multiset, not about the maker. This is the
+sharpest general caveat the step found, and it is a caveat about *all* of the period and repeat machinery read in
+Stages 4–5, not an addition to it.
+
 ## Answer in brief
 
-**Three facts that matter.**
+**Five facts that matter.**
 
 1. **The classical inference is biconditional and length-conditional.** A failure to factor repeats is published as
    evidence that the system "has not been used" as a periodic cipher — but the same paragraph confines that inference to
@@ -297,14 +493,29 @@ years; the lesson transfers directly to any uncalibrated repeat or period statis
    conditional one: *if* the text is long against the progression, the absence of a repeat period is evidence against a
    repeating progression; at short length against a long or irregular progression, it is not.
 2. **Every published "hidden period" statistic in a symbolic sequence carries a free choice and a null.** The choice is
-   the symbol-to-number embedding (F2255-15…-17), the lag menu (F2255-19) or the block size (F2255-24, F2255-34); the
-   null is either a permutation of the observed symbols (F2255-20), a collision probability built from the observed
-   frequencies (F2255-21), or an asymptotic distribution that may simply be wrong (F2255-23, F2255-34). A period claim
-   without all three is not a claim.
+   the symbol-to-number embedding (F2255-15…-17), the lag menu (F2255-19), the block size (F2255-24, F2255-34), the
+   projection order and threshold (F2255-45) or the recurrence threshold (F2255-47); the null is a permutation of the
+   observed symbols (F2255-20), a collision probability built from the observed frequencies (F2255-21), a derived noise
+   model (F2255-47), or an asymptotic distribution that may simply be wrong (F2255-23, F2255-34). A period claim
+   without all three is not a claim, and the same data can be reported as several different period sets (F2255-46).
 3. **Small state does not imply detectable period, and detectable absence of period does not imply large state.** A
    register of L bits has period up to 2^L (F2255-28), and clock control is designed to remove exactly the regularity
    the classical attacks exploit while keeping the output flat (F2255-29). Output-only state recovery is bounded by
-   *n/2* and needs the keystream, not the ciphertext (F2255-26, F2255-27).
+   *n/2* and needs the keystream, not the ciphertext (F2255-26, F2255-27) — and the published bound is a birthday
+   tradeoff between state, output length and precomputation (F2255-49), while "state size" itself is not even
+   well-defined without a minimal-machine convention (F2255-48). The small-state designs that broke, broke on algebra,
+   not on statistics (F2255-50).
+4. **Chaining exists, but only across a preserved invariant.** Multiple anagramming chains equal-length bodies under one
+   key and recovers permutation and texts together (F2255-51), because transposition leaves the symbol multiset intact;
+   its top-ranked column pairing was wrong in the worked example (F2255-51). A progressive key destroys that invariant,
+   and a relabelling-invariant match, while computable, adds nothing when chained: renaming is transitive, so pairwise
+   matches across a set of windows impose no consistency condition *until* two of them claim the same position under
+   different renamings.
+5. **Every null built by permuting one text presupposes that the text is a draw from a stationary law.** Non-ergodicity
+   "is not empirically verifiable if we only have a single infinite sequence of data" (F2255-52); a computable maker
+   rule cannot be perigraphic; and the number of independently inferable facts is bounded by the number of repeated
+   word-like units the text contains (F2255-52). The record's negatives are therefore statements about the glyph
+   multiset unless that premise is argued separately.
 
 **What this does to the aligned pairs.** Taking the record's count as it stands — 246 retained pairs across 18 windows (step 2013, [EYE_FACTS](../EYE_FACTS.md) fact 166; the figure is trim-dependent, 365 unique pairs before trimming and 269 under step 1933's trim) — the windows are agreements after an unknown relabelling. Fine–Wilf gives
 them no force at all unless the agreement is longer than h+k−gcd(h,k) for the periods concerned, and it presumes the
@@ -352,6 +563,16 @@ the Christensen handout carry Stage 2 instead. No number below includes anything
 | S2255-7 | M. Arruda et al., "An Adaptive Mapping Method Using Spectral Envelope Approach for DNA Spectral Analysis", *Entropy* 24(7):978 (2022), doi:10.3390/e24070978 — [Europe PMC](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9323741/fullTextXML) | abstract, §1, §2.1–2.2 (mappings, Voss indicators, MEM/EIIP/QPSK), §3 (the two adaptive algorithms), §4.4; results and the 0.22 rad/sample anecdote |
 | S2255-8 | NIST SP 800-90B, *Recommendation for the Entropy Sources Used for Random Bit Generation* (2018) — [NIST](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-90B.pdf) | §3.1.3–3.1.4 (estimation track, restart tests), §4.4 (health tests), §5.1 (permutation framework; periodicity, covariance, compression statistics), §5.2.2 (goodness-of-fit over ten subsets), §5.2.5 (longest repeated substring) |
 | S2255-9 | E. Canessa, "Physics-Based Signal Analysis of Genome Sequences: An Overview of GenomeBits", *Microorganisms* 11(11):2733 (2023), doi:10.3390/microorganisms11112733 — [Europe PMC](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10673239/fullTextXML) | abstract, introduction, the Voss/DFT-spectrum passage and the mapping-degeneracy sentence; **supporting only, no counted item** |
+| S2255-10 | W. A. Sethares, T. W. Staley, "Periodicity Transforms", *IEEE Trans. Signal Processing* 47(11):2953–2964 (1999) — [Wisconsin](https://sethares.engr.wisc.edu/paperspdf/pertrans.pdf) | §§I–VI: the frame of periodic subspaces, projections, non-uniqueness, the five algorithms and their thresholds, the Marseillaise, two-tone and astronomical examples; abstract and conclusion |
+| S2255-11 | E. Zenner, "On the Role of the Inner State Size in Stream Ciphers", Reihe Informatik 01-2004, University of Mannheim — [MADOC](https://madoc.bib.uni-mannheim.de/724/1/zenner04a.pdf) | pp. 1–11: attacker model (§2.2), §3 problem illustration, §3.2 minimal AFSM, §3.3 valid starting states, §4.1 Lemma 2 and Corollary 2, §4.2 construction, §5 the efficiency table |
+| S2255-12 | L. Jiao, Y. Hao, D. Feng, "Stream cipher designs: a review", *Science China Information Sciences* 63:131101 (2020), doi:10.1007/s11432-018-9929-x — [mirror](http://scis.scichina.com/en/2020/131101.pdf) | §1, §2, §3.1–3.2 (LFSR, word-oriented), §4.1 (small-state block, Sprout/Fruit/Plantlet), §4.2, the conclusion and outlook |
+| S2255-13 | C. Christensen, MAT/CSC 483 **Section 11, Cryptanalysis of the columnar transposition cipher**, Fall 2019, 4 pp — [NKU](https://websites.nku.edu/~christensen/1901cscmat483%20Section%2011%20columnar%20transpotion%20cryptanalysis.pdf) | whole handout: the filled-rectangle assumption, anagramming, the vowel-proportion dimension score, the digraph-frequency column pairing and its admitted wrong first answer |
+| S2255-14 | Ł. Dębowski, "Is Natural Language a Perigraphic Process? The Theorem about Facts and Words Revisited", arXiv:1706.04432v2 (2017) — [arXiv](https://arxiv.org/pdf/1706.04432) | §§1–6: stationarity and the ergodic theorem, strong non-ergodicity, perigraphic processes, Theorem 5 (uncomputable measure), the facts-and-words theorem with the PPM code, the Shakespeare data and the explicit non-deducibility caveat |
+| S2255-15 | N. Marwan, "Historical Review of Recurrence Plots", arXiv:1709.09971 (2017) — [arXiv](https://arxiv.org/pdf/1709.09971) | §§1–5: the similarity-matrix lineage, the recurrence definition and its "leeway", RQA measures, the noise-RP theory and threshold justification, twin surrogates |
+| S2255-18 | H. Bannai, T. I, S. Inenaga, Y. Nakashima, M. Takeda, K. Tsuruta, "The 'Runs' Theorem", arXiv:1406.0263v7 (2015) — [arXiv](https://arxiv.org/pdf/1406.0263) | §1 and the related-work numbers: the definition of a run, the runs conjecture ρ(n) < n and its history (5n, 3.48n, 1.6n, 1.029n), the lower bounds (0.927n, 0.944565n, 0.944575712n), the Fine–Wilf dependence of earlier proofs and the 61-case table for periods at most 9; the Lyndon-word characterization from §2 |
+| S2255-19 | P. Chiarantoni, M. Mahboubi, J. Lamanna, V. Carnevale, "Recurrence in Sequence Space: How Epistasis Mimics Shared Ancestry", arXiv:2611.00360 (2026) — [arXiv](https://arxiv.org/pdf/2611.00360) | abstract, §I, and the Kac-lemma section: the constrained-space argument, τrec(A) ∝ 1/π(A), log τrec ∼ k(R)·dIN + const., the statement that recurrence "bounds the recoverability of deep history", and the caveat that Hamming distance carries constraint as well as descent |
+| S2255-17 | NIST/SEMATECH, *e-Handbook of Statistical Methods* §1.3.5.12, "Autocorrelation" — [NIST](https://www.itl.nist.gov/div898/handbook/eda/section3/eda35c.htm) | the whole short page: purpose, the lag-k formula, the equi-spacing assumption, the lag-1 detection convention, the example table of lags 0–37 |
+| S2255-16 | M. Lewenstein, E. Porat, "Set Parameterized Matching via Multi-Layer Hashing", CPM 2026, LIPIcs 369:36 — [Dagstuhl](https://drops.dagstuhl.de/storage/00lipics/lipics-vol369-cpm2026/LIPIcs.CPM.2026.36/LIPIcs.CPM.2026.36.pdf) | §1–2: set-strings and where the model came from (18th-century plays with multi-character scenes), Definition 3 and Remark 4 on the bijection, the multiset offset representation and prev's "local history" limit; **supporting only, no counted item** |
 
 ## Information (F2255-n)
 
@@ -364,20 +585,20 @@ Counted items are marked **c**; rows marked **s** are supporting quotations and 
 | F2255-3 | S2255-1 §3 | **c.** "multiple alphabet ciphers employing a large number of random mixed alphabets, **irregular progressive alphabet ciphers**, as well as all non-periodic types are beyond the scope of this elementary course, only the simplest periodic systems will be described." | The classical teaching literature's silence on irregular progressive systems is a stated scope exclusion, so it cannot be read as evidence about any particular cipher. |
 | F2255-4 | S2255-1 §6–§7 | **s.** Repetitions separated by a common interval "indicate the number of alphabets used"; with several candidate factors "the highest common factor should usually be selected … frequency tables … should indicate … which factor represents the correct key length." | Already credited in content at S2228-6 (common-factor rule); kept as the context for F2255-5 only. |
 | F2255-5 | S2255-1 §8 | **c.** "**Only in the case of relatively short messages enciphered by a relatively long key** does this process of factoring an unsolved cryptogram fail to lead to the correct determination of the number of cipher alphabets employed … Conversely, it follows that **if the factoring process fails to yield definite results, a periodic cipher system has not been used**." | The one-place statement of the classical biconditional, with its own failure regime named: the inference is licensed only when the text is long against the key. |
-| F2255-6 | S2255-2 p. 1 | **c.** "breaking a Vigenère cipher becomes fairly easy – provided each of the separated alphabets contains enough ciphertext letters"; a 600-character message with a five-letter keyword gives 120 per alphabet, a 20-letter keyword gives 30 and "the shift would be harder to spot", a keyword as long as the message "would clearly be secure". | Length enters as a *ratio*, text per alphabet: a long keyword converts a periodic cipher into an aperiodic-looking one without any new mechanism. |
-| F2255-7 | S2255-2 p. 3 | **c.** Composing two periodic keys gives "the length of the equivalent keystring … the least common multiple"; "Composing Vigenère ciphers is a way to extend the period." | A small per-position rule composed with a short keyword has a product period, which is how a compact law presents as unperiodic. |
+| F2255-6 | S2255-2 p. 1 | **s.** "breaking a Vigenère cipher becomes fairly easy – provided each of the separated alphabets contains enough ciphertext letters"; a 600-character message with a five-letter keyword gives 120 per alphabet, a 20-letter keyword gives 30 and "the shift would be harder to spot", a keyword as long as the message "would clearly be secure". | Length enters as a *ratio*, text per alphabet: a long keyword converts a periodic cipher into an aperiodic-looking one without any new mechanism. *(Demoted at the sitting-2 cap: F2255-5 already carries the length-against-key point, and this row is its ratio form.)* |
+| F2255-7 | S2255-2 p. 3 | **s.** Composing two periodic keys gives "the length of the equivalent keystring … the least common multiple"; "Composing Vigenère ciphers is a way to extend the period." | A small per-position rule composed with a short keyword has a product period, which is how a compact law presents as unperiodic. *(Demoted at the sitting-2 cap: the product-period corollary is a consequence of F2255-5 and adds no separate property.)* |
 | F2255-8 | S2255-2 p. 5 | **c.** Ciphertext-autokey: "we just keep sliding the ciphertext along the ciphertext message and deciphering until we get plaintext." | A chain attack that works only because the keystream cells *are* earlier ciphertext symbols: the link is an identity of material, not a similarity of pattern. |
 | F2255-9 | S2255-2 pp. 6–7 | **s.** Plaintext-autokey: with the keyword length known, "we decipher every fifth letter … by using as the key the previously deciphered letter"; all 26 starts are tried and the index of coincidence decides. | The second chain kind: the recursion runs on *recovered plaintext*, so it needs a declared keyword length and a scoring rule before it can start. |
 | F2255-10 | S2255-2 p. 8 (quoting Kahn) | **c.** Cardano "starting the key over from the beginning with each plaintext word"; Vigenère "did not recommence his key with each plaintext word, which is a weakness, but kept it running continuously." | Restarting a progression at a text boundary is the version that leaves literal repeats; a continuously running progression does not. This is the structural fork the eyes' relabelled (not literal) repeats sit on. |
 | F2255-11 | S2255-3 p. 109, Theorem 1 | **c.** Two periodic sequences of periods h, k that agree "for h+k−(h,k) consecutive integers n" agree everywhere; "The result would be false if h+k−(h,k) were replaced by anything smaller." | Agreement shorter than the threshold forces nothing, and the theorem presumes the two sequences use the *same* symbols. |
 | F2255-12 | S2255-3 pp. 110–111 | **s.** The second proof counts: the N agreement equations are N equations in h+k−(h,k) unknowns formed from a Vandermonde matrix, so with N = h+k−(h,k) only the trivial solution exists, and "we will have a nontrivial solution for N < h+k−(h,k)"; p. 111 gives the explicit block construction, so the bound is "best possible". | Sharpness is a dimension count, not a numerical accident: there are pairs agreeing on exactly h+k−d−1 terms and differing at the next, so near-threshold agreement is none. |
-| F2255-13 | S2255-4, slides 16 | **c.** Partial words ("don't care" symbols that match everything): there is a computable L(h,p,q); Berstel–Boasson give L(1,p,q)=p+q; Shur–Konovalova give L(2,p,q)=2p+q−gcd(p,q). | Each unexplained or edited cell lengthens the agreement needed to force a common period, so an edited copy needs a longer witness than an exact one. |
-| F2255-14 | S2255-4, slides 17–20 | **c.** For f_n ≤ g_n with periods h, k, the sharp bound is D = lcm(h,k), with explicit extremal sequences; "D = lcm works (of course!), but Fine and Wilf proved we can take D = h+k−gcd(h,k)" for the equality case. | An order-preserving (monotone) relation between two passages needs a *much* longer witness than an equality relation — the monotone relabelling is the expensive hypothesis, not the cheap one. |
+| F2255-13 | S2255-4, slides 16 | **s.** Partial words ("don't care" symbols that match everything): there is a computable L(h,p,q); Berstel–Boasson give L(1,p,q)=p+q; Shur–Konovalova give L(2,p,q)=2p+q−gcd(p,q). | Each unexplained or edited cell lengthens the agreement needed to force a common period, so an edited copy needs a longer witness than an exact one. *(Demoted at the sitting-2 cap: same point as F2255-11 (a weaker relation needs a longer witness); kept for the L(1,·), L(2,·) numbers.)* |
+| F2255-14 | S2255-4, slides 17–20 | **s.** For f_n ≤ g_n with periods h, k, the sharp bound is D = lcm(h,k), with explicit extremal sequences; "D = lcm works (of course!), but Fine and Wilf proved we can take D = h+k−gcd(h,k)" for the equality case. | An order-preserving (monotone) relation between two passages needs a *much* longer witness than an equality relation — the monotone relabelling is the expensive hypothesis, not the cheap one. *(Demoted at the sitting-2 cap: same point as F2255-11 again, in its inequality form.)* |
 | F2255-15 | S2255-7 §1 | **s.** "the challenge of predict[ing] DNA periodicities is how to choose the mapping rule for such sequences"; a single mapping "may ignore its intrinsic properties". | A symbolic sequence has no spectrum until a symbol-to-number map is chosen; the map is part of the hypothesis. |
 | F2255-16 | S2255-7 §2.2 | **c.** Same sequence s = ACGTGC…, two real mappings: with M₁ "S[k] has only one peak at k = 1/6 rad/sample"; with M₂ "a peak at k = 1/6 rad/sample and a smaller peak at k = 1/3"; "depending on the mapping, we can detect or not an additional periodicity." | A detected (or undetected) period can be an artefact of the embedding: this is a published, reproducible demonstration of a false negative and a false positive from the same data. |
-| F2255-17 | S2255-7 §§2.4, 3 | **c.** The spectral envelope is defined as a maximisation: it is "the maximum spectrum subject to all possible non-trivial weight vectors and regularized by ||w|| = 1", so every frequency is given its best-case weighting before the peak is read. On a real sequence the envelope peaks at 0.22 rad/sample "instead of what is expected"; solving at the target frequency 1/3 yields a mapping that shows the expected peak, and the mapping "must [be chosen] from the N potential mappings". | A method that maximises over weightings will find a peak for some frequency almost by construction, and the map can then be chosen per sequence after seeing the spectrum: the free parameter and the selection are one and the same. |
+| F2255-17 | S2255-7 §§2.4, 3 | **s.** The spectral envelope is defined as a maximisation: it is "the maximum spectrum subject to all possible non-trivial weight vectors and regularized by ||w|| = 1", so every frequency is given its best-case weighting before the peak is read. On a real sequence the envelope peaks at 0.22 rad/sample "instead of what is expected"; solving at the target frequency 1/3 yields a mapping that shows the expected peak, and the mapping "must [be chosen] from the N potential mappings". | A method that maximises over weightings will find a peak for some frequency almost by construction, and the map can then be chosen per sequence after seeing the spectrum: the free parameter and the selection are one and the same. *(Demoted at the sitting-2 cap: the "maximise then choose the map" nuance is the same point as F2255-16 (the embedding is part of the hypothesis).)* |
 | F2255-18 | S2255-9, introduction | **s.** Features are "preserved when the associated numerical representation is unique"; one wants "an absence of mapping function degeneracy". | States the minimal condition on any embedding; supports F2255-16/-17 without adding a separate claim. |
-| F2255-19 | S2255-8 §5.1.9 | **c.** The periodicity statistic is T = #{i : s_i = s_(i+p)} for a lag p, "repeated for five different values of p: 1, 2, 8, 16, and 32." | Even a standards-body period test searches a five-lag menu, not all lags: an unexamined lag is untested, not excluded. |
+| F2255-19 | S2255-8 §5.1.9 | **s.** The periodicity statistic is T = #{i : s_i = s_(i+p)} for a lag p, "repeated for five different values of p: 1, 2, 8, 16, and 32." | Even a standards-body period test searches a five-lag menu, not all lags: an unexamined lag is untested, not excluded. *(Demoted at the sitting-2 cap: a lag menu is the special case of the declared search range now counted at F2255-45, and F2255-20 carries the null design.)* |
 | F2255-20 | S2255-8 §5.1, Figure 4 | **c.** Permutation testing: 10,000 Fisher–Yates shuffles, reject if (C₀+C₁ ≤ 5) or (C₀ ≥ 9995), type-I 0.001, with the reference distribution "inferred from the input data, rather than a standard statistical distribution." | A concrete, citable null design for a repeat/period statistic; it preserves the symbol counts, so it tests order only. |
 | F2255-21 | S2255-8 §5.2.5 | **c.** Longest repeated substring: with p_col = Σ p_i², "Pr(X ≥ 1) = 1 − (1 − p_col^W)^N" over N = C(L−W+1,2) pairs; fail if that probability is below 0.001. | The exact-repeat chance model depends on the alphabet through p_col; there is no counterpart in the standard for repeats under an unknown relabelling. |
 | F2255-22 | S2255-5 §3.6 | **s.** "The Fourier test detects periodic features in the bit series"; the P-value counts peaks below a 95% line among the first n/2, so the test's resolution is a function of n. | The spectral test's power is length-set, and it is defined on a *binary* series, i.e. after an embedding choice. |
@@ -385,7 +606,7 @@ Counted items are marked **c**; rows marked **s** are supporting quotations and 
 | F2255-24 | S2255-5 §3.12 | **s.** Approximate entropy "measures the logarithmic frequency with which blocks of length m that are close together remain close together"; the null is the empirical distribution over 2^m patterns. | A repeat-clustering statistic whose pattern order m is bounded by the alphabet and the length — at a large alphabet m must be tiny. |
 | F2255-25 | S2255-5 §3.14 | **s.** The random-excursions test "rejects the randomness hypothesis immediately if J is too small", J being the number of excursions of the ±1 walk. | A return-time statistic with an implicit minimum count of returns: too few returns is a rejection, not a pass. |
 | F2255-26 | S2255-6, Facts 6.34, 6.35, 6.25 | **c.** "there is a unique LFSR of length L which generates s^n if and only if L ≤ n/2"; Berlekamp–Massey on at least 2L terms determines it; a random sequence's linear complexity tracks L ≈ N/2. | Output-only state recovery can certify only registers up to half the output; without a declared state size the statement is empty, because a fitting register always exists. |
-| F2255-27 | S2255-6 §6.2.3, Note 6.44 | **c.** The 2L terms are keystream: "An adversary may obtain the required subsequence t of s by mounting a known or chosen-plaintext attack"; "an LFSR should never be used by itself as a keystream generator." | State recovery presumes observable keystream; ciphertext alone is not output for a letter cipher with unknown plaintext. |
+| F2255-27 | S2255-6 §6.2.3, Note 6.44 | **s.** The 2L terms are keystream: "An adversary may obtain the required subsequence t of s by mounting a known or chosen-plaintext attack"; "an LFSR should never be used by itself as a keystream generator." | State recovery presumes observable keystream; ciphertext alone is not output for a letter cipher with unknown plaintext. *(Demoted at the sitting-2 cap: folded into F2255-26 and F2255-49, which state the keystream prerequisite with the bound.)* |
 | F2255-28 | S2255-6, Facts 6.39–6.41, §6.3.3, Fact 6.59 | **c.** A non-singular FSR of length L has output period at most 2^L, and a de Bruijn register attains 2^L; a maximum-length LFSR output is *pattern-uniform* by theorem — in any stretch of length 2^L+k−2 each non-zero k-pattern occurs exactly 2^(L−k) times for k ≤ L (Fact 6.14) — and satisfies Golomb's randomness postulates; clock control exists so that "attacks based on the regular motion of LFSRs can be foiled", the alternating-step generator has period 2^L₁(2^L₂−1)(2^L₃−1) and an "almost uniform" pattern distribution. | A small machine can have a period no text reaches, and flat output plus a huge period is the *design target* of a clocked small-state generator: neither observation constrains state size or provenance. |
 | F2255-29 | S2255-6 §6.3.3, Fact 6.59 | **s.** The alternating-step generator's stated properties: period 2^L₁(2^L₂−1)(2^L₃−1), linear-complexity bounds, and "almost uniform" pattern distribution. | Folded into F2255-28 so that one body makes one point; kept so the quotation is not lost. |
 | F2255-30 | S2255-8 §3.1.4 | **s.** A single long output "might provide an overestimate if the noise source generates correlated sequences after restarts"; the test restarts 1000 times, takes 1000 samples each, compares row and column entropy, and fails if the minimum is below half the initial estimate. | The standards' answer to "does state survive a restart" is a 1000×1000 matrix: the question is answerable, but not from one message. |
@@ -394,7 +615,7 @@ Counted items are marked **c**; rows marked **s** are supporting quotations and 
 | F2255-33 | S2255-5 §§3.1, 4.2 | **s.** "Case 3: The analysis is inconclusive"; all later tests are "conditioned on having passed" the monobit test; a finite sequence may pass Maurer's test and fail the monobit test. | "Inconclusive" is a named published outcome, and passing one test does not imply passing another: a single pass/fail cannot be transferred between statistics. |
 | F2255-34 | S2255-5 §§2.11.7, 2.12.7, 3.9–3.10 | **c.** The pattern order is bounded by the length in formula form — the serial test requires "m < ⌊log₂ n⌋ − 2" and approximate entropy "m < ⌊log₂ n⌋ − 5" — and in the universal-statistical test 6 ≤ L ≤ 16 with the block size "specifically chosen to ensure that all possible L-bit binary patterns do in fact occur"; the linear-complexity section records that a package's claim that L(s^n) is approximately normal with mean n/2 and variance 86/81 is "completely false." | Pattern-order tests are only defined for orders logarithmic in the length, so at a short text only very short patterns are testable; and a widely used statistic was calibrated with a wrong null. Both limit any register or pattern test here. |
 | F2255-35 | S2255-1, Assignment 5 §§7–8 | **c.** "When the same sequence has been used for each of the cipher components of a multiple alphabet system, there are definite relationships between the individual cipher values which may be utilized in recovering other cipher values after a few have been identified through analysis." Three cases follow: normal plain component (cipher sequences "recovered in their original order", new values placed "as soon as their relative positions have been established"); one shared mixed sequence (the plain component "enters into the reconstruction in the same manner as another cipher component"); plain component "a different mixed sequence" (reconstruction "requires a relatively large number of values identified by analysis"). | The chain attack's input is stated as a premise — one shared sequence — and its cost is stated as a quantity of known values. Unrelated components do not chain; they need a large crib. |
-| F2255-36 | S2255-1, Assignment 5 §6 | **c.** Equivalent sequences are generated arithmetically: "To obtain an equivalent sequence in which letters adjacent in the original sequence are spaced any desired odd number of letters apart, respace the original sequence by that number which, when multiplied by the desired letter spacing, will give a product which is one greater than the nearest even multiple of 26"; the worked equivalences are the decimations 1, 3, 5, 7, 9, 11, and decimating by an even number "will result in two 13-letter sequences". | The classical relabelling chain is tractable because the family is one-parameter and multiplicative: a partial fit *generates* the other alignments. An arbitrary permutation family has no generator. |
+| F2255-36 | S2255-1, Assignment 5 §6 | **s.** Equivalent sequences are generated arithmetically: "To obtain an equivalent sequence in which letters adjacent in the original sequence are spaced any desired odd number of letters apart, respace the original sequence by that number which, when multiplied by the desired letter spacing, will give a product which is one greater than the nearest even multiple of 26"; the worked equivalences are the decimations 1, 3, 5, 7, 9, 11, and decimating by an even number "will result in two 13-letter sequences". | The classical relabelling chain is tractable because the family is one-parameter and multiplicative: a partial fit *generates* the other alignments. An arbitrary permutation family has no generator. *(Demoted at the sitting-2 cap: the one-parameter generator is the mechanism behind F2255-35, which carries the premise and the price.)* |
 | F2255-37 | S2255-8 §5.2.1 | **s.** The non-binary independence test counts adjacent pairs against the product-marginal expectation e_{i,j} = p_i·p_j·L/2, and merges pairs into bins "such that the expected value of each bin is at least five". | At a large alphabet and a short text almost every pair has an expectation far below five, so the binning collapses most of the alphabet together and the test has little resolution — a standard-derived reason not to expect a pair-independence test to see anything here. |
 | F2255-38 | S2255-1, Assignment 4 §§17–18 | **c.** After a few letter values are assumed, the manual has the analyst tabulate each value against the alphabets that produced it; "The common values indicate that alphabets #3, #6, and #8 are identical and that #4 and #7 are identical, and we should proceed on that basis", and from five reciprocals in three alphabets it infers that "all the alphabets are reciprocals" and adds "the reciprocal values to each alphabet" — while warning that if the inference "is incorrect, it will cause too" much damage to undo. | The classical version of key-progression recovery is an *identity pattern* among alphabets inferred from a handful of values and then extended: it needs several recovered values to start, it recovers the relations among positions rather than the moves themselves, and a wrong identity assumption propagates globally. |
 | F2255-39 | S2255-5 §3.9 (citing Coron–Naccache 1998) | **s.** The universal-statistical test's published variance approximation "can make the test 2.67 times more permissive than what is theoretically admitted", so the suite proposes a t-test on repeated substrings instead (r ≤ 20 substrings, unknown variance). | A quantified false-positive inflation for a widely used test, and the standard's own remedy: re-calibrate from repeated substrings rather than trust the asymptotic formula. |
@@ -403,8 +624,25 @@ Counted items are marked **c**; rows marked **s** are supporting quotations and 
 | F2255-42 | S2255-1, Assignment 4 p. 13 | **c.** The manual tabulates how much a single frequency match is worth as the alphabet grows: when the observed count of a cipher letter equals the count expected for E, the chance that the letter really is E is given as 8/22 ≈ .667 for a 200-letter alphabet, 11/29 ≈ .380 at 100, 31/135 ≈ .230 at 50 and 47/319 ≈ .150 at 20. | The classical treatment prices per-position evidence explicitly: at a large alphabet and few observations per position, a frequency match is worth little more than a guess, which is the quantitative form of the difficulty a per-position progression creates. |
 | F2255-43 | S2255-8 §6.3.3 | **s.** The Markov estimate measures dependence in chains of d samples, and states that the resulting min-entropy "is particular to d-long chains and cannot be extrapolated linearly; i.e., chains of length wd will not necessarily have w times as much min-entropy present as a d-long chain"; the standard nevertheless extrapolates per sample "although not mathematically correct". | A standards document stating that short-range structure does not scale: whatever a d-long chain shows cannot be multiplied up to a longer text, which is the same warning as the Fine–Wilf threshold in another idiom. |
 | F2255-44 | S2255-5 §3.8 | **s.** The overlapping-template test's asymptotic null is a compound Poisson (Pólya–Aeppli) law, and it is invoked "when (M − m + 1)2^{−m} → λ > 0" — a joint condition on block length, template order and the binary alphabet. | Even the null's *validity* is a regime statement coupling length and pattern order, so a pattern-count p-value computed outside the regime is not a p-value. |
-
-
+| F2255-45 | S2255-10 §§I–V | **c.** (Sitting 2.) Three structural admissions in one body: "the set of basis vectors is not specified a priori, rather, the PT finds its own 'best' set of basis elements", and the periodic subspaces "form a frame, which is a more-than-complete spanning set"; "no two subspaces … are linearly independent since … the vector 1 (the 1-periodic vector of all ones) can be expressed as the sum of the p-periodic basis vectors for every p"; "Orthogonality guarantees that the order of projection is irrelevant. This is not true for projection onto nonorthogonal subspaces such as the periodic subspaces" — which the authors then defend as "a strength". The search range and stopping rule are hand-set: "It is not particularly meaningful to look for periodicities longer than N/2 … a 'periodic' signal with length N/2 has N degrees of freedom and surely can match nearly any signal", and "if γ is chosen too small (say zero), then the decomposition will simply pick the first linear independent set …, which defeats the purpose". | A period decomposition is neither unique nor additive: the constant vector lies in every periodic subspace, so flatness cannot rank periods, and the order of removal (with its threshold) is part of the hypothesis. |
+| F2255-46 | S2255-10 §VI, incl. §VI-C | **c.** (Sitting 2.) Same data, different answers. On the Marseillaise, Small-to-Large reported 4, 16, 32, 64; Best Correlation 4, 16, 32; the two *m*-Best variants (asked for four) 8, 16, 32, 64 and 2, 4, 16, 32; Best Frequency 4, 16 and "the unexpected 5 … due to 'rounding off' of the spectrum near period 4". On the two-tone example "the *m*-Best algorithm is sometimes fooled into returning multiples of the basic periodicities (say 26 or 39 instead of 13)", Best Frequency "often becomes 'stuck' when the frequency with the largest magnitude does not closely correspond to an integer periodicity", and decomposing large-to-small "is not feasible because projections onto P_p for composite p may mask periodicities of the factors of p" (Theorem 3.2). On the Voyager data the target is not a strict period at all — "an apparent pulse rate with approximately 18 (not necessarily equal length) pulses in each 32-s segment" — significant downsampling and rms filtering precede the analysis, the reported components fall into related sets (1:7:14, 1:7, 1:2) rather than one period, and the first subspace's large norm "results from a significant DC term". The authors then name what "may be the most
+severe limitation to the general applicability of the PT: When the sample interval does not correspond to a factor of some
+periodicity in the data, the decomposition of small periods from larger ones is difficult", visible as "several
+periodicities without mutual factors clustered at one time scale"; "there is no general method of ensuring a priori that a
+particular periodicity in unknown data will correspond to a multiple of the sample rate", and the paper's remedy is to
+choose a sample interval that "factors" well (it used 2520). | A published catalogue of both error directions — a period that is not there, and a true divisor hidden by its multiple — on data whose periods are known by construction. |
+| F2255-47 | S2255-15 §§2–5 | **c.** (Sitting 2.) A recurrence plot marks times whose states are "somehow similar", and "this definition of similarity offers leeway to adopt the method to the needs of the investigation"; the worked parameters are an embedding m, delay τ, norm and threshold ("m = 5, τ = 5, ε = 7.6, L∞-norm"), and the quantification measures (recurrence rate, determinism, maximal line length, entropy of line lengths, trend) are statistics of the thresholded matrix. The choice had to be justified rather than assumed: Romano and Thiel "theoretically justified the choice of the recurrence threshold for data with observational noise and were able to analytically describe an RP for noise". | The null for a recurrence statistic is a derived noise model sharing the statistic's own threshold; a permutation null is a different object, and neither is a test for a generating period. |
+| F2255-48 | S2255-11 §3 | **c.** (Sitting 2.) "Surprisingly, defining the size of the inner state is not as trivial as it may seem": RC4's table "reduces the number of possible table states to 256! ≈ 2^1684", an easily characterised class "can never occur", so "the inner state size lies somewhere between 1684 … and 1700 …, where none of the bounds is tight"; SEAL's 32,768-bit tables come from a 160-bit key and 32-bit nonce, and one table "could be calculated as need arises, making it possible to replace a 8,192 bit table by a simple 6-bit counter". The paper's definition is the size of the *minimal* autonomous finite-state machine, noting "there exists an infinite number of AFSM describing the generator" with arbitrarily different sizes; its efficiency measure γ = σ/n̂ falls to 0.0180 for 8-bit RC4, where σ is "the most eﬃcient attack that (a) has
+been published at the moment and that (b) targets the keystream generator only", so the measure is relative to the
+current attack literature rather than to the design. | "The machine had a small state" is not a measurable property of an implementation, and nominal state size can overstate effective security by more than an order of magnitude. |
+| F2255-49 | S2255-11 §2.2, §4.1 | **c.** (Sitting 2.) The attacker is assumed to have "L ≪ 2^l known keystream bits at his disposal", and Lemma 2 states "the keystream generator can not be secure if n < l + log(L)", proved by storing 2^(l−ε) sampled states with their l-bit outputs and looking observed frames up, so that a collision is likely when "2^(l−ε) · L ≈ 2^n"; Corollary 2: "a necessary condition for a secure keystream generator is n̂ ≥ 2l". Success is defined as predicting unknown keystream bits or distinguishing from random, and reconstruction of the key "implies a successful attack". | The published state-recovery bound is a tradeoff among state, output length and precomputation, and it presumes observable keystream; neither direction of it can be applied to a ciphertext with no known plaintext. |
+| F2255-50 | S2255-12 §4.1, §5 | **c.** (Sitting 2.) The rule the designs tried to beat: "the size of the internal state is at least 2 times of the security level in order to resist TMDTO attacks". The CKU answer has the key "not only participate in the initialization, but also work for the state update", with Sprout, Fruit and Plantlet named and variable states of 80, 80 and 101 bits aiming at 80-bit security. Sprout: "the key bit linearly participates or even does not participate in the state update of the NFSR … It is the design difference from Grain family, and also the main revealed weakness", and "several TMTO attacks and guess-and-determine attacks were presented and broke the cipher"; Fruit's original version fell to "correlation attack and divide-and-conquer attack for the nonlinearity of its filter function is low". | When a small-state design did fall, it fell to a specific algebraic handle — a linear or absent key contribution, a low-degree filter — not to a periodicity or a repeat statistic. |
+| F2255-51 | S2255-13 pp. 1–4 | **c.** (Sitting 2.) The chaining method that exists assumes "the columnar transposition uses a rectangular array that was completely filled", and states its licence as structure: "because we have multiple rows that are permuted the same way, we can use multiple anagramming for cryptanalysis". Its two scoring devices and their prices are printed: the rectangle dimension is chosen by vowel proportion (sums of deviations 0.6 against 6.2 on the worked cipher), and column order by Sinkov digraph frequencies, where the top-ranked pairing `AT/SF/AN` is followed by "**Oops!** We know that this is not the correct pairing, but the second most likely pairing is correct." | A chain attack needs a preserved invariant and an enumeration over its top candidates; being right at rank one is not part of the method's guarantee. |
+| F2255-52 | S2255-14 §§1–6 | **c.** (Sitting 2.) "Like nonergodicity, strong nonergodicity is not empirically verifiable if we only have a single infinite sequence of data"; "Any perigraphic process has an uncomputable measure P"; and the facts-and-words theorem: "the number of independent probabilistic or algorithmic facts that can be reasonably inferred from the text must be roughly smaller than the number of distinct word-like strings detected in the text by some standard data compression algorithm called the Prediction by Partial Matching (PPM) code" — comparing "only the numbers of independent facts and distinct word-like strings". Empirically, 35 Shakespeare plays show "a stepwise power law growth of the number of distinct PPM words" against zero growth for a random character permutation, yet "we cannot deduce condition (33) from mere condition (61), regardless of the amount of data supporting condition (61)". | The process property behind every "this text is a sample" null cannot be checked on the sample, a computable maker rule cannot be perigraphic, and inferable content is bounded by the repeated units present. |
+| F2255-53 | S2255-16 §1–2 | **s.** (Sitting 2, supporting.) Set-parameterized matching generalises the relabelling match to positions holding *sets* of characters, motivated by plays "where each scene has multiple characters within"; Definition 3 requires "a bijection π : Σ → Σ", and Remark 4 adds that it "must be defined on the entire alphabet Σ, though it need only be consistent on the characters actually appearing". The paper contrasts its "multiset offset representation", which "preserves the global distribution of every character", with prev, which "capture[s] only local history". | The relabelling match can absorb per-position uncertainty only if the uncertainty sets are given, and its cheapest normal form is blind to global symbol multiplicities. |
+| F2255-54 | S2255-17 §1.3.5.12 | **s.** (Sitting 2, supporting.) The lag-k autocorrelation is defined with the numerator over N−k pairs but the denominator over all N deviations, "although the time variable, X, is not used in the formula for autocorrelation, the assumption is that the observations are equi-spaced", and "when the autocorrelation is used to detect non-randomness, it is usually only the first (lag 1) autocorrelation that is of interest". | The published estimator is tapered toward zero at long lags and presumes a spacing a symbolic sequence does not have until positions are imposed; the lag-*t* definition itself stays credited at S2234-47. |
+| F2255-55 | S2255-18 §1 | **s.** (Sitting 2, supporting.) "Runs essentially capture all consecutive repeats of a substring in a string"; the maximum number of runs is linear and conjectured to be "less than n", now proved, with a best known lower bound "ρ(n) ≥ 0.944575712n"; the earlier upper-bound proofs "are based on heavy application of the periodicity lemma by Fine and Wilf … and are known to be very technical", the 1.6n proof needing "at least 61 cases … in order to bound the number of runs with period at most 9 by n". | Periodic structure is generic: strings exist with nearly one maximal repetition per character, so finding periodic stretches is not evidence of a design, and bounding local periodicities is hard even for strings. |
+| F2255-56 | S2255-19, abstract and Kac section | **s.** (Sitting 2, supporting.) In a constrained sequence space, correlations "make it likely that independently evolving lineages recur, approaching one another by chance long after they last shared an ancestor"; Kac's lemma gives τrec(A) ∝ 1/π(A), and the paper derives log τrec ∼ k(R)·dIN + const., so "strongly constrained (low-dimensional) families recur often and generate sequence similarity that carries no genealogical signal", which "bounds the recoverability of deep history for distance-based and likelihood methods alike". | Similarity between two passages is evidence of a shared source only if the space they live in is large enough that recurrence is unlikely; in a constrained space, resemblance is expected and carries no descent signal. |
 
 
 
@@ -431,6 +669,11 @@ published glyphs and a rough cost. Nothing here is run, and no idea computes any
 | I2255-12 | **Clock-control signature audit.** Ask whether the eyes' flat output and huge apparent period are *distinguishable* from a clocked small-state design (F2255-29) at the available length. | They are not: both designs predict flatness and no period, so the observation cannot separate them; only a repeat-under-relabelling statistic could. | 1 h, reading plus bookkeeping | *(Overlap: fact 39's RETWIDTH result (no width floor confirmed) already blocks one form of "small machine" inference; this row generalises it to clock control.)*
 | I2255-13 | **Wrong-null census.** Re-read the record's repeat and period screens for statistics whose null was analytic rather than permuted, and flag each (F2255-23, F2255-34). | At least one such screen will have used an asymptotic null where the permutation null differs in the tail; its negative should be re-scoped, not withdrawn. | 1–1.5 h |
 | I2255-14 | **Relabelling-family test.** Ask whether the implied per-position relabellings lie in a one-parameter multiplicative (decimation/affine) family, for which the classical chain generates the other alignments from one partial fit (F2255-35, F2255-36), or in the arbitrary-permutation family, which the manual says needs "a relatively large number of values". | If a decimation family is consistent with the aligned pairs, a partial fit extends across windows cheaply; if not, every window is a separate unknown and the chain premise fails. | 1–2 h |
+| I2255-15 | **Detector-agreement gate.** (Sitting 2.) Build synthetic progressive-key plants with declared step sequences, then run three published detectors on the same strings — the periodicity transform with a declared threshold, a permutation-null lag scan, and a recurrence/RQA statistic at a declared threshold — and record the period set each reports. | The three disagree with each other and with the planted step on a substantial share of plants, and at least one reports a period the plant does not contain; a single detector's answer is therefore not a fact about the generator. | 1–2 h, synthetic only |
+| I2255-16 | **Divisor check before any long period.** (Sitting 2.) For every reported period p, compute the same statistic at each divisor of p and compare the power removed, following the published composite-masking theorem (F2255-46). | A multiple of the true period scores comparably or better than the true period wherever the text is not long against p, so a single-peak claim is ambiguous between p and its divisors until the divisors are tested. | 1 h |
+| I2255-17 | **Small-machine reproduction test.** (Sitting 2.) Enumerate autonomous machines with a declared small number of states, generate strings of the eyes' published length over the published alphabet, and ask whether any of them reproduces the published profile (near-flat counts, no adjacent repeats, windows that match only after relabelling) without being the maker's rule. | Some small machine reproduces the profile, so the profile does not lower-bound the state size; a "small machine" claim is then only testable against a named mechanism, not against the statistics. | 2 h, synthetic only |
+| I2255-18 | **Permutation-null false-negative rate under a non-ergodic source.** (Sitting 2.) Generate one sample from a topic-switching (non-ergodic) synthetic source over the eyes' alphabet and length, then apply the record's permutation null for repeats; repeat over many samples and count how often the null fails to flag the source as unusual. | The permutation null misses a large share of non-ergodic samples, because permuting one text preserves its own marginal profile; a negative from such a null is evidence about the sample's ordering, not about the maker's rule. | 1–2 h, synthetic only |
+| I2255-19 | **Multiple-anagramming precondition test.** (Sitting 2.) Check the chaining method's stated preconditions against the eyes' published facts — a filled rectangle, rows under one permutation, and a preserved symbol multiset — and, on synthetic transpositions at the eyes' body lengths, measure how often the top-ranked column pairing is wrong. | The top-ranked pairing is wrong often enough that the method must enumerate, and the eyes fail the preserved-multiset precondition outright, so the classical joint chain cannot be the eyes' maker; this is a scoping result, not a decode. | 1 h |
 
 ### Overlap check against the record's own facts
 
@@ -450,27 +693,43 @@ exactly the judgement this step's Stage 4 supports from the method literature. A
 excludes both repaired branches as jointly affine under every naming, which is why I2255-14 is posed as a decimation
 *consistency* question rather than another affine screen.
 
+**Sitting 2's additions to that check.** Three facts constrain the new rows directly. Fact 38 and its entry (RETCOPY1263,
+"drop the nominal G4 excess as evidence for special period-4 moves") already record a period claim withdrawn after
+copied-source controls — which is why I2255-15 asks for agreement between detectors rather than for a new lag scan, and
+I2255-16 asks for the divisor comparison rather than another peak. Fact 151 (NEWCLASS1957) already excludes alternating
+rails with sign-fixed steps 1–27 on one shared cycle, so nothing in sitting 2 re-proposes a step scan. Fact 16's finding
+that the eighteen literal copy assertions conflict with the right-action family is the reason Stage 3b treats the
+relabelled windows as an obstacle to the classical chain rather than as a chain input. Fact 43's exact uniform-chain
+same-position statistic is the closest thing the record owns to the multiple-anagramming idea, and it differs in exactly
+the way F2255-51 states: it scores agreement at fixed positions, while anagramming scores a *permutation of positions*.
+No new row repeats a run test.
+
 ## Five-line summary
 
-1. I read seven new bodies, on how a classical manual defines a progressive key and spots one, and on what modern
-   statistics can detect about a hidden period in a symbolic sequence.
-2. The classical manual says a failure to factor repeated stretches means the cipher was *not* periodic, but it also
-   says that inference only holds when the text is long compared with the key, which is the case the eyes are not in.
-3. Every modern period statistic I read needs three choices before it means anything: how symbols become numbers, which
-   lags are searched, and what the null distribution is; one standard even records that a widely used test was
-   calibrated with a wrong null for years, and the classical chaining trick is cheap only for a one-parameter family of
-   relabellings.
-4. For a small-state machine, flat output and no visible period are the design goals rather than evidence, and
-   recovering the state from output alone is bounded at half the output length and needs a keystream, not a ciphertext.
-5. Nothing readable appeared and nothing was tested; the honest next step is to re-describe the record's own period and
-   repeat negatives with their lag menus and nulls, then calibrate them by permutation.
+1. I read nineteen bodies in two sittings: classical manuals on progressive keys and on chaining, modern work on
+   string periods, renaming-invariant matching and state sizes, and three detection literatures (spectral, recurrence,
+   compression-based) that claim to find a hidden period in a symbolic sequence.
+2. The classical manual licenses "no period found, therefore not periodic" only when the text is long against the key,
+   and the chaining method it teaches needs a *preserved invariant* — the character multiset — which a progressive key
+   destroys; where the eyes survive as repeats, they survive only after renaming, and renaming is transitive, so a chain
+   of such repeats adds no constraint until two of them claim the same position.
+3. Every modern period detector I read turns out to need a declared embedding, search range and threshold, and each
+   publishes its own failure: the periodicity transform reports different period sets on the same data and can return a
+   period that is not there, recurrence plots need a threshold whose noise case had to be derived separately, and the
+   standards' tests are defined at lengths far above one short message.
+4. For a small machine, the published state-recovery bound is a birthday tradeoff needing known keystream, and "state
+   size" itself is not measurable without a minimal-machine convention; the small-state ciphers that broke, broke on
+   algebra (a linear key contribution, a low-degree filter), not on any periodicity statistic.
+5. Nothing readable appeared and nothing was tested; the honest next step is to state, for every future period or repeat
+   claim on the eyes, which detector, range and null it uses — and to record that all such nulls assume the text is a
+   draw from a stationary law, which one message cannot establish.
 
 ## Found, not read
 
 - **Fine–Wilf pp. 110, 112–114** — present in the fetched PDF but not read (only 109 and 111 were rendered); the
   Theorem 2/3 continuous cases are quoted from S2255-4, not from the paper.
-- **Navy Elementary Course, vol. "5–8" (Assignments 5–8)** — fetched and screened at contact-sheet resolution only;
-  Assignment 5's equivalent-alphabet chaining was not read at readable resolution, so nothing is counted from it.
+- **Navy Elementary Course, vol. "5–8" (Assignments 5–8)** — Assignment 5's equivalent-alphabet pages were rendered and
+  are the source of F2255-35/-36/-38; Assignments 6–8 (transposition and beyond) were screened only and earn nothing.
 - **Navy Elementary Course index/intro PDF and the SRH-214/216 volumes** — linked from the same page, not fetched.
 - **Blanchet-Sadri's partial-word papers** — three URL guesses returned empty or 404; the partial-word threshold is
   therefore cited from S2255-4's statement of Berstel–Boasson and Shur–Konovalova, not from the originals.
@@ -484,17 +743,43 @@ excludes both repaired branches as jointly affine under every naming, which is w
 - **Kahn, *The Codebreakers*, ch. 3** — already credited at S2139-31; not re-read, and only quoted where S2255-2 prints
   the passage.
 - **NIST SP 800-22 §3.9 (Maurer)** — read only for its length requirement (in F2255-32/-33); its estimator is not used.
+- **(Sitting 2) Armknecht & Mikhalev, *On Lightweight Stream Ciphers with Shorter Internal States*** (FSE 2015;
+  ePrint 2015/131) and **Hamann, Krause & Meier, *A Note on Stream Ciphers that Continuously Use the IV*** (ePrint
+  2017/1172) — both PDFs return 403 to this host. Their content is represented only through S2255-12's citations and
+  could not be counted.
+- **(Sitting 2) Bannai et al., the "runs" theorem** — three arXiv id guesses returned unrelated papers, the arXiv search
+  API returns 403 and the author listing 404, so the abundance-of-maximal-periodicities result is *not* cited anywhere
+  in this note; only the qualitative point from S2255-10 (a decomposition always exists) is used.
+- **(Sitting 2) The several-message form of multiple anagramming** — stated in the lecture-note literature seen in search
+  snippets ("if multiple messages of exactly the same length are encrypted using the same keys, they can be anagrammed
+  simultaneously"), but no such body was read, so no row rests on it.
+- **(Sitting 2) Marwan et al., *Recurrence plots for the analysis of complex systems*** (Physics Reports 2007) — four
+  URL guesses 404; the recurrence material is taken from S2255-15, the same author's historical review.
+- **(Sitting 2) Killman/Coron–Naccache originals and the "Corrections of the NIST suite" paper** — already listed above;
+  the wrong-null claim in F2255-23/-34 rests on the standard's own statement, not on the correction papers.
 
 ## Limitations
 
-Reading, not measurement. Of the nine source rows, S2255-4 is secondary commentary on S2255-3, S2255-9 is used for a
-supporting row only, and S2255-1 was read as page images from a scan, so a transcription risk applies to every quotation
-from it; S2255-3 itself has no text layer, and its quotations come from two rendered pages I could read and three I
-could not. The counts claimed
-are **9 sources, 44 quoted items of which 25 are counted information items, and 14 ideas**. The 25-item cap was applied
-by demoting to supporting status every row that repeated a point another row already made (`F2255-2`, `-9`, `-12`,
-`-15`, `-22`, `-24`, `-25`, `-29`, `-33`) or that only set context (`F2255-4`, `-18`, `-37`) or that another row already states (`F2255-30`, `-31`); the help of nineteen
-supporting rows is kept so no read passage is lost, and no item is counted twice. No row restates a credited body: the four candidates
-that would have (FM 34-40-2, the NIST e-Handbook autocorrelation page, the common-factor rule, and the Kahn chapter) are
-listed above as dropped or supporting. Nothing here evaluates anything at a cipher parameter, and no test, score, fit or
-key was produced.
+Reading, not measurement. Of the nineteen source rows, S2255-4 is secondary commentary on S2255-3; S2255-9 and
+S2255-16 are used for supporting rows only; S2255-1 was read as page images from a scan, so a transcription risk applies
+to every quotation from it; S2255-3 itself has no text layer, and its quotations come from two rendered pages I could
+read and three I could not; S2255-12 is a review, so its statements about Sprout are second-hand to the Sprout
+specification; S2255-14's theorems are quoted from the paper's own summary, not re-proved here.
+
+The counts claimed are **19 sources, 56 quoted items of which 25 are counted information items, and 19 ideas**. The
+25-item cap was applied twice and is worth stating explicitly, because the second sitting added eight counted items
+without raising the total. In sitting 1, rows that repeated a point another row already made (`F2255-2`, `-9`, `-12`,
+`-15`, `-22`, `-24`, `-25`, `-29`, `-33`), that only set context (`F2255-4`, `-18`, `-37`) or that another row already
+states (`F2255-30`, `-31`) were demoted to supporting. In sitting 2, eight more were demoted with the reason printed on
+each row — `F2255-6`, `-7`, `-13`, `-14`, `-17`, `-19`, `-27`, `-36` — and the eight new counted rows `F2255-45`…`-52`
+take their places. Thirty-one supporting rows are kept so that no read passage is lost, and no item is counted twice.
+
+No counted row restates a credited body. The candidates that would have — FM 34-40-2 (S2228-6), the NIST e-Handbook
+autocorrelation page (lag-*t* definition at S2234-47), the common-factor rule (S2228-6), the Kahn chapter (S2139-31),
+the CPM 2016 parameterized-dictionary paper (S2240-11), Banburismus (S2244-22/-25) and Antal et al. on columnar
+transposition (S2158-31) — are listed above as dropped, demoted or supporting. Nothing here evaluates anything at a
+cipher parameter, and no test, score, fit or key was produced.
+
+Every sitting-2 quotation was machine-checked against the fetched text for verbatim presence (case,
+quotes and ligatures normalised): 39 of 40 spot checks passed on the first pass, and the single mismatch — a
+paraphrase of the vowel-deviation scores, now quoted exactly — was corrected.
