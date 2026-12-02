@@ -34,8 +34,12 @@ content and metre, Finnish puzzle and cipher history, and new maker bodies, none
 (the Finnish character-entropy gap attacked: an arXiv API query answered 403, a targeted search returned Lindemann & Bowern's
 Voynich character-entropy paper with a 311-language Wikipedia corpus, fetched and read for the Finnish and English rows and the
 length-variance experiment), 10:41–10:43 (the SuomiGameHUB 2023 exhibition notice, blocked at 39 bytes again, and the Pelit.fi site search, a homepage shell with no results),
-10:45–10:52 (one more read of the character-entropy paper for its cross-language h2 band, and the 2019 Pelit.fi launch-day notice as a Finnish-language body). Reading stopped at **112 minutes** after the
-08:59:56 start. Nine fetch attempts, two new bodies read, one new information item, one new idea, two "Found, not read" rows.
+10:44–10:46 (the character-entropy paper's cross-language h2 band, its abjad/niqqud passage and its plain-English definition of the statistic; the
+2019 and 2020 Pelit.fi notices and the 2021 Pelit.fi review as Finnish-language bodies; fi.wikipedia *Kryptologia*, which has no entropy,
+redundancy or unicity term; and a check that the Finnish Wikipedia has no developer article at all, the game being a 651-character stub). Reading stopped at **106 minutes** after the
+08:59:56 start — four short of the continuation's 110-minute reading target, stated rather than padded. Twelve fetch attempts, five new bodies
+read, one new information item, one new idea, two "Found, not read" rows, and four extensions to existing rows (F2250-14, -26, and the two
+count lines).
 
 Continuation sitting 1 (same step, after the first early session end). Clock readings: 10:12:59 (first new bodies fetched),
 10:23:59 (ten further sources read — S2250-23…-32 — note extended with one information item, one idea, four
