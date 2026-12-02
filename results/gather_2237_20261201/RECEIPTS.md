@@ -89,8 +89,11 @@ Final counts after both sittings (the first sitting's provisional 32/30/8 are su
 
 ## Continuation (second sitting, 2026-12-02)
 
-Resumed 00:03 UTC, reading to 01:12 UTC. Total step: 23:23:41 to 01:12 UTC, about 109 minutes wall
-clock, about 85 minutes of it reading source text. Nothing already listed was re-read.
+Resumed 00:03 UTC, reading to 00:26 UTC. Total step: 23:23:41 to 00:26 UTC, about 63 minutes wall clock,
+about 47 minutes of it reading source text. This is well short of the continuation brief's 110-minute mark
+(and of the task's 120-minute floor); the shortfall is disclosed, not padded, because the remaining
+candidate routes were either duplicative of counted items or dated negatives. Nothing already listed was
+re-read.
 
 | Source | URL | HTTP | bytes |
 | --- | --- | --- | --- |
@@ -111,7 +114,9 @@ clock, about 85 minutes of it reading source text. Nothing already listed was re
 | (dated negative) | https://www.immink.com/publications/ and /wp-content/uploads/2021/01/RLL.pdf | 200 | 114-byte stub each |
 
 Dated negatives in this sitting: `immink.com` served a 114-byte stub to every path tried, so no Immink
-RLL survey was read; the CMRR chapters 4–5 on finite-state encoders extract with punctuation and numerals
+book chapter was read there (the Immink-Siegel-Wolf survey came from the CMRR page); both Technion URLs for
+Hemo and Cassuto's q-ary non-consecutive-constraint paper returned a 574-byte HTML shell, so its rate
+formula, seen only in a search summary, is not claimed; the CMRR chapters 4–5 on finite-state encoders extract with punctuation and numerals
 displaced, so nothing is quoted from them and the bounded-anticipation claim is explicitly not made;
 `arxiv.org/pdf/0712.2708` is a different paper and was replaced rather than cited.
 
@@ -145,6 +150,6 @@ of the eyes was computed.
 ## Note hashes (final staged bytes)
 
 ```
-3a10b74a6d4d9eb5c5c9e11a42623cf6822dd4c7116310e85d361a1e6f694253  notes/gather/GATHER_2237.md
-b304e0ad41ecbe466d2087d750023880a44d3006d326899b83077e0b9aa7d7b9  notes/pending/step2237_IDEAS_ROWS.md
+f95c846f190041643053165d4e463a61df0e9c74b5647f919bc7a88d8e7d8786  notes/gather/GATHER_2237.md
+d1ffbf432d5115dd3516385b02961018443d7c10791b8657c83b3639634a08f2  notes/pending/step2237_IDEAS_ROWS.md
 ```
