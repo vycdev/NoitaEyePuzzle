@@ -13,9 +13,9 @@ hidden-in-plain-sight message) that bears on the eyes?
 
 Clock: start **2026-12-02 15:05:50 UTC**, hard stop 18:05:50 UTC, with a 120-minute reading floor and a 180-minute stop.
 The first sitting closed at about **15:52 UTC** after about **29 minutes of reading** and 19 of writing, and the step was
-then resumed for **continuation 1**, which read from **15:48 to 16:30 UTC** and closed at about **17:15 UTC**
+then resumed for **continuation 1**, which read from **15:48 to 16:20 UTC** and closed at about **16:20 UTC**
 (see [`CHECKPOINTS.md`](../../results/gather_2259_20261202/CHECKPOINTS.md)). Reading total for the whole step: about
-**67 minutes**; writing total: about **69 minutes**, over about 2 h 10 min of wall clock. The 120-minute reading floor was
+**51 minutes**; writing total: about **39 minutes**, over about 1 h 15 min of wall clock. The 120-minute reading floor was
 still **not met**, and the shortfall and its cause are stated in the receipts rather than padded; what the second sitting
 did instead was read the bodies the first sitting had either refused (through Wayback captures) or not reached.
 

@@ -24,24 +24,24 @@ refusals, and verification ran inside the writing block).
 **Reading minutes on sources and record bodies: about 29.** **Writing minutes: about 19** (note, receipts, the lane-1
 ledger, checks and the commit message). Total wall clock at the first close: **about 47 minutes**.
 
-## Continuation 1 (15:48–17:1x UTC) — the second sitting
+## Continuation 1 (15:48–16:20 UTC) — the second sitting
 
 The step was resumed at 15:48 after the first sitting closed early, and was directed to keep reading new bodies rather than
-re-verify old ones. The clock was read at **15:48**, **15:54**, **16:02**, **16:08**, **16:15** and at close; the table groups
-what was done between them.
+re-verify old ones. The clock was read at **15:48**, **15:54**, **16:02**, **16:08**, **16:15** and **16:18**; the table groups
+what was done between them. The whole step closed at about **16:20 UTC**, inside the 180-minute stop.
 
 | activity | window (UTC) | measured |
 | --- | --- | --- |
 | Recovering the bodies the first sitting refused: Destructoid through its Wayback capture, TV Tropes *ESA* through its capture, TV Tropes *The Swapper* after a 429, TV Tropes *Baba Is You*, and the LP Archive introduction | 15:48 – 16:00 | about 12 min reading |
 | New maker/writer bodies: the Game Developer interview (whole), Jubert's 2012 announcement and the 2014 Gameverse interview, the Eurogamer preview (whole), the Kloonigames scripting-language and paper-puzzle posts, the Baba Meta/secret/TEXT/DONE pages | 16:00 – 16:12 | about 13 min reading |
 | MCV/DEVELOP's "When We Made… Baba Is You" (alternative-solutions passage), Rock Paper Shotgun's "dictionary of Baba's most difficult words", Game Pilgrim's interview, the Eurogamer body read whole, one refused Red Bull interview | 16:12 – 16:30 | about 8 min reading |
-| Note edits, counts, the two table extensions, the ledger rows and the receipts | 16:05 – 17:1x, interleaved with the reading above | about 45 min writing |
-| Checks: artifact budget, research-map build, map test (11/11 pass), commit and push | close | about 5 min |
+| Note edits, counts, the table extensions, the ledger rows and the receipts, interleaved with the reading above | 15:48 – 16:20 | about 15 min writing |
+| Checks: artifact budget, research-map build, map test (11/11 pass), three commits and pushes | close | about 5 min |
 
-**Reading minutes, second sitting: about 38.** **Writing: about 50.** **Whole step: about 67 minutes of reading and about
-69 of writing, over 2 h 10 min of wall clock.**
+**Reading minutes, second sitting: about 22.** **Writing: about 20.** **Whole step: about 51 minutes of reading and about
+39 of writing, over 1 h 15 min of wall clock.**
 
-**The 120-minute reading floor was still not reached** (shortfall about 53 minutes), and the cause is stated rather than
+**The 120-minute reading floor was still not reached** (shortfall about 69 minutes), and the cause is stated rather than
 padded: the three games' documented bodies are finite and were consumed in the first sitting; the second sitting's job was
 to recover the ones that had refused and to read the maker and writer interviews the first sitting had skipped, and it did
 that. The routes that remain are Steam pages (excluded by this step's rule), the LP Archive's video parts (no captions, and
