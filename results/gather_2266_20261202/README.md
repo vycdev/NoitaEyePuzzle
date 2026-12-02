@@ -241,3 +241,24 @@ five routes failed.
   spaced out so as to fill up nearly the whole of the last line of the document"; the rule-book comes
   from the *Audientia Litterarum Contradictarum*, "a department of the Chancery in which … Letters were
   examined before they were registered".
+
+## Third continuation (21:24:04–21:31 UTC)
+
+Reading-only again. Four bodies, all fetched as files or pages and read from `generated/gather_2266/`:
+
+| # | Requested | Result | Read as |
+| --- | --- | --- | --- |
+| 116 | `http://www.rmoa.unina.it/6012/1/4d0ed2464571974eb47753d2c73ebc51.pdf` | 200, 262,192 B (25 pp., text layer) | S2266-38 (Sinisi) |
+| 117 | `https://hist-hh.uni-bamberg.de/hilfswiss/Urkundenformulare.html` | 200, teaching page, full text | S2266-39 |
+| 118 | `https://www.hist-hh.uni-bamberg.de/forschung/arenga.html` | 200, eight arenga examples | S2266-39 (*Arengen*) |
+| 119 | `https://www.rmoa.unina.it/5641/1/08ce388a6e6e3adb5decef20151784b5.pdf` | 200, 3,688,108 B (68 pp., text layer) | S2266-40 (Costamagna), about 20 pp. |
+| 120 | `https://www.persee.fr/doc/rbph_0035-0818_1959_num_37_3_2291_t1_0807_0000_1` | body text only via the search client's rendering | S2266-41 (review of Fichtenau) |
+
+Two searches were issued (`notarial formulary "liber formulariorum" medieval Genoa Venice open access
+study`; `Fichtenau "Arenga" Urkundenformeln full text archive.org`) and nothing else. No login, account,
+post, comment or purchase. The two PDFs were extracted with `pypdf` locally and read with `grep`/`sed -n`
+in slices of about 50 lines.
+
+Negative routes found in this sitting: Fichtenau's *Arenga* has no open full text (catalogue entry and
+review only); Sinisi 1997, Costamagna 1970, Rolandino's *Summa*, Viceti's *Formularium*, Hunger, Mazal,
+Hausmann–Gawlik and Santifaller were not fetched and are listed under "Found, not read" in the note.

@@ -1,15 +1,17 @@
 # Step 2266 pending rows (lane 2) — the fixed opening and its slots
 
-Reading-only step, 2026-12-02, measured with `date -u` in three sittings: 20:05:36–20:24:00 (fifteen
-bodies), 20:31:45–20:56 (eleven more, in five further traditions) and 20:59:31–21:18 (nine more, in five
-more traditions, plus a deepening of Poole's appendix). Nothing was run: no test, script,
+Reading-only step, 2026-12-02, measured with `date -u` in four sittings: 20:05:36–20:24:00 (fifteen
+bodies), 20:31:45–20:56 (eleven more, in five further traditions), 20:59:31–21:18 (nine more, in five
+more traditions, plus a deepening of Poole's appendix) and 21:24:04–21:31 (four more, on the notarial
+formulary and two rank- and class-rules of the frame). Nothing was run: no test, script,
 score, simulation, fit, family narrowing or key, and no eye input file was opened, hashed or searched.
-The measured reading total is about 75 minutes; the brief's 120-minute floor and the continuation's
+The measured reading total is about 83 minutes; the brief's 120-minute floor and the continuation's
 110-minute instruction were both **missed**, and `notes/gather/GATHER_2266.md` says so plainly and
-names what further reading would have bought. Sixteen ideas below (eight from the first sitting, three
-from the first continuation, five from the second); sources and the full tables are in the note.
+names what further reading would have bought. Twenty ideas below (eight from the first sitting, three
+from the first continuation, five from the second, four from the third); sources and the full tables
+are in the note.
 
-**Two-sentence summary for the ledger.** I read thirty-five works in three sittings — a 1911 encyclopaedia
+**Two-sentence summary for the ledger.** I read thirty-nine works in four sittings — a 1911 encyclopaedia
 account of diplomatics, Giry's 1894 manual, the Hamburg *Formulae – Litterae – Chartae* pages and its
 two signed notes, Marculf's *Formulae* in the 1665 Bignon edition, Alice Rio's Cambridge introduction, a
 modern article on the Austrasian letter collection, a chapter on the medieval art of letter writing, a
@@ -22,7 +24,9 @@ letter writing, the Demotic letter-formula network study, Almbladh's basmala cou
 the Anglo-Saxon writ, Frankena's paper on the Old Babylonian messenger formula, Bauden on a Mamluk
 chancery manual, Gastgeber's 2025 edition of Byzantine formularies, the *Rationes dictandi* itself,
 Visegrádi's count of Salutati's 25 state letters, Çelik on an Ottoman model book, Woodhead on Ottoman
-letter collections and Garosi on the Arabic prescript — and found that a formal document is a small set
+letter collections and Garosi on the Arabic prescript, then Sinisi's Genoese notarial formulary
+fragment, Costamagna on how a Genoese notarial act was redacted, Enzensberger's Bamberg pages and the
+review of Fichtenau's *Arenga* — and found that a formal document is a small set
 of named parts in a usually
 variable order whose *frame* (opening and closing formulas) is keyed to the document type and set by the
 office, so a shared opening is evidence of a shared producer rather than a shared message, that slots
@@ -32,7 +36,11 @@ of the two names as its free variable, with exactly three salutation *orders* by
 that a slot can be a reserved blank trimmed away at binding, or an editor's rubric in another ink, and
 that in one real parallel set only the address, salutation and petition vary while the exordium and
 conclusion are fixed; and that counted corpora range from a 221-document template with exactly three
-slots to a letter corpus where only a fifth of documents carry an opening formula at all.
+slots to a letter corpus where only a fifth of documents carry an opening formula at all; and, in the
+notarial register, the same act survives at three degrees of fullness with whole clauses standing as
+*et cetera* or a run of dots, a formula reused near-verbatim for three centuries, one formula made
+obligatory for a document class by conciliar decree, and one opening element (the *dei gratia*
+legitimation) licensed by rank.
 Nothing readable was produced because nothing was decrypted; the single best next agent-only task is a
 reading-only continuation into the *notarial* formularies of the late medieval Mediterranean (the
 Venetian and Genoese chancery formularies and the notarial *liber formulariorum*), where one seller's
@@ -41,8 +49,8 @@ whether such a register keeps its opening fixed while the body varies — the cl
 to nine texts from one desk.
 
 **New ideas for `notes/IDEAS.md`** (lane 1 folds these; the full tables with sources, predictions and
-costs are in `notes/gather/GATHER_2266.md`, rows S2266-1…-37, F2266-1…-57, I2266-1…-16). All sixteen are
-unrun predictions about the published glyphs or about how they were made; none needs a key.
+costs are in `notes/gather/GATHER_2266.md`, rows S2266-1…-41, F2266-1…-70, I2266-1…-20). All twenty
+are unrun predictions about the published glyphs or about how they were made; none needs a key.
 
 - I2266-1 — Name-slot first divergence. If the nine are a chancery series, the shared opening is the
   issuer formula and the first divergence should be the first position of a *name-like* run, drawn
@@ -99,6 +107,20 @@ unrun predictions about the published glyphs or about how they were made; none n
   register (the Salutati case), the variable stretches are the salutation and the petition: the first
   divergent stretch should be short and rank-keyed with shared material resuming, and a *second*
   divergent stretch should sit near the tail where the request is. 1.5 h, positions only.
+- I2266-17 — The pointer. If a working copy may replace a whole clause by a mark (*et cetera*, dots),
+  a text copied from it can carry a short recurring run where a long clause belongs, and such
+  positions should be shorter than a full text requires. 1.5 h, positions only.
+- I2266-18 — The stock pair. If the model is a practical notarial-type book, the parties are a fixed
+  pair of stock names, one per role, so two short runs should recur at participant positions in the
+  same order across branches, with a real filler substituted at only one of the two. 2 h, positions
+  and types.
+- I2266-19 — Order from a manual. If the nine are ordered by a rank or type table rather than by the
+  archive's sequence, sorting them by the kind of their first divergent segment should reproduce the
+  published order or reverse it. 1.5 h, positions only.
+- I2266-20 — Act-first head. If the frame is a *notitia*-type record, the head names the kind of act
+  before the parties, so the first divergent segment should be a short run from a small closed set
+  that recombines with later name-like runs; a head opening with two name-like runs in fixed order
+  fits the letter or *instrumentum* type instead. 1.5 h, positions and types.
 
 **Method notes (not ideas).** (a) A proposed reading of a formulary-derived document should differ
 from the encoded text mainly in slots (names, titles, dates), because that is where the documented
@@ -113,7 +135,11 @@ run is not by itself evidence against a protocol reading. (f) A reading must say
 Absence of slot markers is not evidence against slotting: a slot can be a reserved blank plus a margin
 note, or a rubric in another ink. (h) A real parallel set from one act varies at the salutation and the
 petition and is fixed at the exordium and conclusion, so "one act, several texts" does not by itself
-predict a fixed head.
+predict a fixed head. (i) A divergence may be an abbreviation rather than a different message, so a
+reading must say whether a branch is shorter because its text differs or because the office abbreviated
+it. (j) Every verbatim identity found is between copies of one act or between an act and its model, so
+an identical opening across the nine is compatible with nine different acts if the shape is a working
+file's; a reading must name which of the four documented homes it is in.
 
 **Housekeeping.** Nothing in `notes/IDEAS.md`, `README.md`, `AGENTS.md`, `data/research-map.json` or
 `research-map.html` was touched; `notes/pending/step2263_IDEAS_ROWS.md` was aligned to its twenty

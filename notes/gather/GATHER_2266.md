@@ -9,14 +9,17 @@ Start `date -u` **20:05:36 UTC**, 2026-12-02; the first session ended at about 2
 began at 20:31:45 on the same clock adding eleven bodies in five other traditions (its findings are in
 "What the continuation adds" and in rows S2266-18…-28, F2266-26…-38, I2266-9…-11), and a second
 continuation began at 20:59:31 and read nine more bodies (one of them the doctrine's own text) in
-five further traditions (rows S2266-29…-37, F2266-39…-57, I2266-12…-16). Downloads are
-under ignored `generated/gather_2266/`; compact receipts under
+five further traditions (rows S2266-29…-37, F2266-39…-57, I2266-12…-16), and a third continuation
+began at 21:24:04 and read four more bodies — two Genoese notarial studies and a Bamberg diplomatics
+teaching page, plus the review of Fichtenau's *Arenga* — in the notarial tradition (rows
+S2266-38…-41, F2266-58…-68, I2266-17…-19), whose findings are in "What the third continuation adds".
+Downloads are under ignored `generated/gather_2266/`; compact receipts under
 [`results/gather_2266_20261202/`](../../results/gather_2266_20261202/). The measured reading and
 writing minutes and an honest account of the 120-minute floor are in [Time](#time).
 
 **Five-line summary.**
 
-1. In three sittings I read thirty-five bodies — the fifteen of the first sitting (a 1911 encyclopaedia
+1. In four sittings I read thirty-nine bodies — the fifteen of the first sitting (a 1911 encyclopaedia
    account of diplomatics, Giry's 1894 *Manuel de
    diplomatique* (its chapter on formularies, its chapter dividing a document into protocol and
    text, and its chapters on the four opening parts and the dates), eight pages of the Hamburg
@@ -37,7 +40,10 @@ writing minutes and an honest account of the 120-minute floor are in [Time](#tim
    Byzantine and post-Byzantine formularies, the *Rationes dictandi* itself in Murphy's translation,
    Renáta Visegrádi's count of Salutati's state letters, a Hamburg catalogue note on an Ottoman
    model-letter collection, Christine Woodhead's study of Ottoman literary letter collections and Eugenio
-   Garosi's study of the Arabic prescript — to
+   Garosi's study of the Arabic prescript, and then — in the third continuation — a mid-fourteenth-century
+   Genoese notarial formulary fragment, Costamagna's study of how a Genoese notarial act was redacted,
+   Horst Enzensberger's Bamberg diplomatics pages on the parts of the charter and the date-position rule,
+   and the review of Fichtenau's *Arenga* — to
    answer what is fixed and what varies in a form.
 2. A solemn charter is twelve named parts in a usual but explicitly *variable* order, of which only
    the disposition and some validation signs never fail; the opening block (invocation, issuer's
@@ -50,7 +56,8 @@ writing minutes and an honest account of the 120-minute floor are in [Time](#tim
    strip the protocol and the date precisely because those are the parts that vary with the issuer.
    Where the physical sheet survives, the slot can also be a *reserved blank* with a margin note that
    the binder trims away (F2266-42), and in one literary corpus the addressee is known only from the
-   compiler's rubric in red ink (F2266-48).
+   compiler's rubric in red ink (F2266-48); a working notarial register replaces whole standard clauses
+   by *et cetera* and leaves a run of dots where one clause belongs (F2266-66, -67).
 4. The letter doctrine made the opening its central object: five parts, a salutation that takes more
    than half of many manuals, three ranks (superior, equal, inferior) and three styles keyed to
    relative rank, with the *order of the two names* as the only variable in an otherwise fixed
@@ -123,6 +130,14 @@ petition* while the exordium "is the same in all four" and the conclusion "remai
 versions" (F2266-54). So a shared *middle* with varying heads and tails is attested just as well as a
 shared head; the eyes' shape — shared head, divergent middle, no shared tail — is not the default shape
 of parallel documents, and a reading that assumes it is has to name its mechanism.
+
+**The third continuation's one addition to this.** A working office file supplies a fourth home for the
+shape and, with it, a *duration* and a *degree*: one act can survive at three degrees of fullness (sketch,
+register copy, charter) with the register copy converging on the charter word for word (F2266-65), the
+abbreviations can be pointers rather than words (*et cetera*, dots: F2266-66, -67), and one fixed wording
+can be reused near-verbatim for about three hundred years (F2266-59). What the record still does not
+show is a shared opening kept identical across texts of *different* content: every verbatim identity
+found is between copies of one act or between an act and its model.
 
 ## What the continuation adds
 
@@ -233,6 +248,62 @@ contrasting red ink", and where even the heading is missing "a blank line" is le
 (F2266-48). One Ottoman model book is ordered by the *rank* of the addressee, with headings such as
 "a pasha is written to like this" and "to a vizier in this manner", followed by sixteen further
 models in no order (F2266-47).
+
+
+## What the third continuation adds
+
+Four bodies, and they move the answer onto ground the earlier sittings did not reach: the *working*
+papers of a single office, where one act exists in several drafts at once, and the parts of the frame
+that are fixed by decree, by rank and by class rather than by the scribe's taste.
+
+**1. A real set of near-identical texts of one act, at three degrees of fullness.** Costamagna shows
+that after the mid-thirteenth century a Genoese notary regularly wrote an act three times: a very
+schematic *notula* in his *manuale*, a complete *imbreviatura* in the cartulary, and a parchment *charta*
+which was "not always made"; the three operations have their own verbs (*in notam recipere*,
+*imbreviare*, *in publicam formam redigere*), and earlier register copies are "somewhat more schematic"
+while later ones come to correspond "one might say word for word" to the charter (F2266-65). The
+article prints the same 1259 acknowledgement in all three states, so the *degree* of abbreviation is
+itself a dated fact about the office, not about the document.
+
+**2. The pointer and the dotted blank are working devices, not editorial ones.** In those register
+entries whole standard clauses stand as *et cetera* — after the penalty formula, after *intrare*, in
+*Renuncians etc.*, in *Privilegio fori etc.* (F2266-66) — and in the complete *imbreviatura* a long run
+of dots stands where the clause on the debtor's future conduct belongs, with marginal notes recording
+"factum in charta; item factum de mandato consulis" (F2266-67). That is the same device as Marculf's "we
+do not wish to have repeated here" and Rozière's "etc." in a capitulum, but here it occurs *inside* a
+text that was actually used, at a clause boundary.
+
+**3. Formulas fixed by decree, by rank and by class.** The Bamberg pages give three mechanisms the
+earlier sittings only implied. One formula can be *legislated*: *Quoniam ut ait apostolus* is used in
+papal indulgences and was "made virtually obligatory by the Fourth Lateran Council", and from the
+thirteenth century papal stereotyped arengas are tied to particular business (F2266-62). One element can
+be *licensed by rank*: the *dei gratia* addition to the intitulatio, which Ludolf of Hildesheim restricts
+to clergy and, among laymen, to emperor, kings, dukes, margraves and some leading counts (F2266-63). One
+part's *position* can be set by class: in notarial instruments the date stands at the head, right after
+the invocation, sometimes split between head and foot, while in diplomas it closes the document; and the
+addressee is not always the petitioner, who is named in the narratio (F2266-64). And the frame can omit
+its own verb: in privileges, as in salutations, "the verb is not put, but is understood — *concedit,
+indulget* or the like" (F2266-61, Guido Faba).
+
+**4. A notarial formulary is a shop's tool, keyed to statute and ordered by a textbook.** The Genoese
+fragment follows Rolandino's *Summa artis notariae* in its order, numbers its formulas in Roman numerals,
+separates each title from its formula by a regular space, cites the statute chapter it implements, and
+was kept in the notary's own *stacio* and handed down father to son with the professional papers
+(F2266-60). Its parties are a *fixed pair* of stock names, *Guillelmus* the creditor and *Martinus* the
+debtor, with real officials named only where they matter, and practical authors are known to have used
+their *own* name as the stock filler (F2266-58). The payoff for the question of stability is a measured
+span: a 1337–38 cartulary reproduces formula LXII "almost word for word", and Viceti's mid-seventeenth-
+century printed *Formularium* repeats a formula "for the most part coinciding" with one codified three
+centuries before (F2266-59).
+
+**What this changes.** The eyes' shape — one shared head, divergent middles, no shared close — has a
+fourth documented home besides the chancery series, the varied model and the register of parallel
+letters: the *working file of one office*, where the same act survives at several degrees of abbreviation
+and the abbreviations are pointers (*etc.*, dots) rather than words. It also supplies the one thing the
+earlier answer lacked, a *duration*: a fixed wording can be reused near-verbatim for three hundred years
+in one place. What it does not supply is any case of a shared opening being *deliberately* identical
+across texts with different content — every verbatim identity found here is between copies of one act or
+between an act and its formula.
 
 
 ---
@@ -468,7 +539,7 @@ edition of the *Formulae*, and the *Liber diurnus*.
 
 ## Sources
 
-Thirty-seven rows, each a link and a body actually read (thirty-five works).
+Forty-one rows, each a link and a body actually read (thirty-nine works).
 
 | ID | Source | What was read | Extent |
 | --- | --- | --- | --- |
@@ -510,7 +581,12 @@ Thirty-seven rows, each a link and a body actually read (thirty-five works).
 | S2266-36 | Christian Gastgeber, "Rhetorik in den Schreiben der byzantinischen Kaiserkanzlei", *Zwischen Polis, Provinz und Peripherie* (= *CIB* 2003), Sorbonne: <http://elec.enc.sorbonne.fr/CID2003/gastgeber> (read from the Internet Archive snapshot of 2026-10-13: <http://web.archive.org/web/20261013184042/http://elec.enc.sorbonne.fr/CID2003/gastgeber>) | The whole article, in particular I.2 (*Mustersammlungen* of prooimia; the rule against verbatim reuse), I.3 (when a prooimion is used at all), V.2.a (the imperial self-designation formula and its narrowing), V.2.a.4 (forgeries detected by impossible formulas), and VI.1–VI.4 (literary corpora, the revised Greek text of 1199, Justinian's dropped prooimia) | full (the live host timed out twice; the archived copy served the complete text) |
 | S2266-37 | Eugenio Garosi, "The Time of the Chancery: Normative and Discretionary Dating in 7th–8th-century Arabic Epistolography", *Der Islam* (2024): <https://doi.org/10.1515/islam-2024-0021> | The section "Formal and Formulaic Features": the prescript of "up to five formulaic parts" (invocation, internal address, salutation, doxology, transition formula), the closing greeting, the rule that shorter administrative orders carry "a shortened prescript consisting of the invocation and the internal address without opening or closing greetings", the "monumental opening", and the finding that letters are "almost invariably undated" while fiscal documents are always dated | part (the article's featured section as rendered by the search client; De Gruyter returned HTTP 202 to this client — see Limits 10) |
 
-The numbering runs S2266-1…-37. Those rows cover **thirty-five distinct works**: the Hamburg project's
+| S2266-38 | Lorenzo Sinisi, "Un frammento di formulario notarile genovese del Trecento", in *Studi in memoria di Giorgio Costamagna* (= *Atti della Società Ligure di Storia Patria*, n.s. XLIII), Genoa 2003, open PDF: <http://www.rmoa.unina.it/6012/1/4d0ed2464571974eb47753d2c73ebc51.pdf> | The whole article (pp. 1027–1048 plus plates): the fragment's date and hand, the stock names *Guillelmus*/*Martinus*, the formulas LVIII–LXV, the statute cross-reference, the Rolandino order, the marginal note on the author's own name, and the Viceti comparison | full |
+| S2266-39 | Horst Enzensberger, *Urkundenformulare* and *Arengen*, Hilfswissenschaften pages, University of Bamberg (1997, last revised 2015): <https://hist-hh.uni-bamberg.de/hilfswiss/Urkundenformulare.html> and <https://www.hist-hh.uni-bamberg.de/forschung/arenga.html> | Both pages: the two formularies side by side (royal/imperial diploma, papal privilege), the part-by-part commentary on invocation, intitulatio with its legitimation, inscriptio with salutation, arenga, promulgation, narration, disposition, sanction, corroboration, subscriptions, date and *apprecatio*, and the arenga examples with Fichtenau's bibliography | full |
+| S2266-40 | Giorgio Costamagna, "La redazione del documento notarile genovese", open PDF: <https://www.rmoa.unina.it/5641/1/08ce388a6e6e3adb5decef20151784b5.pdf> | The sections on the three redactions (*notula*, *imbreviatura*, *charta*) with the 1259 acknowledgement printed three times, the *et cetera* abbreviations in register entries, the dotted blank in the imbreviatura, and the marginal notes and extraction mandates | part (about 20 of 68 pages, the sections named) |
+| S2266-41 | Georges Despy, review of Heinrich Fichtenau, *Arenga: Spätantike und Mittelalter im Spiegel von Urkundenformeln* (1957), *Revue belge de Philologie et d'Histoire* 37/3 (1959): 807–808, Persée: <https://www.persee.fr/doc/rbph_0035-0818_1959_num_37_3_2291_t1_0807_0000_1> | The whole review: the book's plan and its chapters, the corpus of about five hundred preambles from 176–178 to 1949, the reviewer's verdict on the method and on the diplomatic use of the preamble | full (2 pp.; read through the search client's rendering — see Limits 10) |
+
+The numbering runs S2266-1…-41. Those rows cover **thirty-nine distinct works**: the Hamburg project's
 four page-groups are one work (rows -3 and -4 plus the two signed notes), and its two signed notes by
 Müller and by Álvarez Aguado are two further works (one row each), so the project contributes three
 works in five rows. Every other row is one work. That is the count used in the summary line.
@@ -577,6 +653,20 @@ works in five rows. Every other row is one work. That is the count used in the s
 | F2266-56 | S2266-31 (III) | A Cretan letter formulary (Bodleian, Barocci 216, 15th–16th c.): its models are "all derived from originals", their addressees come "consistently from the close family circle and from a monastic-clerical milieu", "there are no formularies for secular dignitaries", and "in part names and words are left in the text" — e.g. the brother-by-adoption letter is addressed to "κῦρ Γεώργιε Καλωνά" and signed by "π(α)π(ᾶς) Μανουήλ", yet inside the same letter the instruction runs "send me the so-and-so (τὸν ὁδ(εῖ)ν(α)) such-and-such and do this and that (τὸ καὶ τό)". The same codex holds a separate collection of model letters classified by kind: δεητική (petition), παραινητική (exhortation), ἀποφαντική (declaratory), σκωπτική (mockery), ὑπομνηστική (reminder), ἐγκωμιαστική (praise). | Separately new because it is a worked case where real names and a generalising "so-and-so" stand *in the same letter* — the slot marked by a phrase, with the filler left in elsewhere — and because it supplies a second taxonomy of letter types (six, by purpose) beside the doctrine's three, by rank. |
 | F2266-57 | S2266-31 (VI, VII) | The Sinai model-letter collection carries its own title, which enumerates the classes of correspondent it serves: "Ekdotarion, which with God's help contains the (writings) of the emperors and glorious lords, of the great men, also of the mesazontes as well as the four patriarchs and judges of the oikumene, but also of spiritual and most clever secretaries, holy and spiritual". It is "a locally based collection from and for the chancery service", "concrete names [were] occasionally left in the text", and one dossier (of the Christian Leon, grammarian of the Great Emir, doc. 17–19) is "exceptionally taken up in full" while the rest are excerpts. A second, later collection (Naples III B 27, early 16th c.) takes 14 of its models directly from the *Ekthesis Nea* of 1386 and adds the rest freely, and its models are titled by the *pair of ranks*: "1. How the metropolitans write to the patriarchs and metropolitans", the model then opening "παναγιώτατέ μου αὐθέντα …". | Separately new because here the *table of ranks is inside the book's own title* rather than in the text, and because it shows a model collection mixing excerpts with one complete letter — the editorial product again, now with its addressee grid printed on the cover. |
 
+| F2266-58 | S2266-38 | A working notarial formulary of mid-fourteenth-century Genoa names the parties with "the two conventional names *Guillelmus*, the creditor, and *Martinus*, the debtor", real officials being named only where they matter; and practical authors conventionally used *their own name* in their models (the article cites Guglielmo Durante's *Speculum* and Genoese sixteenth- and seventeenth-century formularies as well as Viceti's printed one). | New because F2266-27 listed banalised stock names in general; this is a *fixed role pair*, one stock name per legal role, carried through every formula of one book, plus the author's own name as a sanctioned filler. |
+| F2266-59 | S2266-38 | A span measured inside one tradition: the 1337–38 Genoese *Cartularius execucionum* "reproduces, almost word for word, the schema" of the formulary's formula LXII, and Giovanni Stefano Viceti's mid-seventeenth-century printed *Formularium instrumentorum* repeats a formula "for the most part coinciding" with one codified three centuries earlier. | New because earlier rows said only that formulas "last very long"; this gives near-verbatim reuse across about three centuries of one city's practice. |
+| F2266-60 | S2266-38 | The fragment is a shop tool, not a book: it follows the order of Rolandino's *Summa artis notariae*, numbers each formula in Roman numerals, leaves "regular spaces between the title and the individual formulas", is laid out in two columns, was kept in the notary's own *stacio*/*apotheca* and "handed down from father to son together with the professional documentation", and its text cites the statute chapter it implements. | New because it shows a model book's *order* borrowed from a textbook and its *authority* from local statute: the sequence of models is itself second-hand. |
+| F2266-61 | S2266-39 | Guido Faba's *Doctrina privilegiorum*: "in privileges as in salutations the verb is not put, but is understood — *concedit, indulget* or something similar". | New because it names a hole in the frame that is filled by nothing at all: the predicate is unwritten and supplied by the reader, which extends F2266-20's fossil grammar to a missing verb. |
+| F2266-62 | S2266-39 | One arenga formula is bound to one document class by legislation: *Quoniam ut ait apostolus* is used in papal indulgences and was "made virtually obligatory by the Fourth Lateran Council"; from the thirteenth century the papal chancery re-used stereotyped arenga patterns from its handbooks, and "as a rule particular patterns are connected with particular matters". | New because it is the mechanism by which one formula comes to *mean* a document type: prescription by decree, plus handbook patterns keyed to subject matter. |
+| F2266-63 | S2266-39 | The *dei gratia* legitimating addition to the intitulatio is rank-restricted and the doctrine states the list: Ludolf of Hildesheim (after 1240) holds that clergy use it and that of laymen only emperor, kings, dukes, margraves and some leading counts may; the popes declined any legitimation in their title, *servus servorum Dei* being its substitute. | New because here an element's *presence* is licensed by rank, with a named list of who may use it — the rank test applied to a sub-part of the opening rather than to the greeting. |
+| F2266-64 | S2266-39 | Date position follows class: in private charters, "for example notarial instruments", the dating stands "at the beginning of the document immediately after the invocation", sometimes split between head and foot, while in diplomas it closes the eschatocol; and the addressee of a charter "is not always the beneficiary or the petitioner", who is named in the narratio. | New because it gives the rule that earlier rows only gestured at (order "assez variable"): *where* a part stands is fixed by document class, and one person slot (the petitioner) can sit away from the address. |
+| F2266-65 | S2266-40 | After the mid-thirteenth century a Genoese act is regularly written three times: a very schematic *notula* in the *manuale*, a complete *imbreviatura* in the cartulary, and the parchment *charta*, "not always made"; the operations are *in notam recipere*, *imbreviare*, *in publicam formam redigere*; earlier register copies are "somewhat more schematic", later ones correspond "one might say word for word" to the charter; and a charter could be extracted even from the *notula* if the act was perfectly datable and the witnesses' intervention certain. | New because it documents the *same* act surviving at three degrees of fullness, with the direction of change named (sketch to verbatim) and the condition for extracting from the sketch. |
+| F2266-66 | S2266-40 | In real register entries whole standard clauses are replaced by *et cetera*: "sub pena dupli … et cetera", "intrare et cetera", "Renuncians etc.", "Privilegio fori etc.". | New because the pointer device is shown in the running text of a working register, not only in a compiler's capitulum (S2266-21) or a model's cross-reference (F2266-7): a whole clause stands as a word. |
+| F2266-67 | S2266-40 | In the complete *imbreviatura* printed by Costamagna a long run of dots stands where the clause on the debtor's future conduct belongs; the sheet's margin carries notes such as "factum in charta; item factum de mandato consulis civium et foritanorum", recording the document's later history outside its text. | New because it is a slot marked by typographic dots in a *used* register copy, with the act's afterlife kept in a second channel (the margin) — extends F2266-42's reserved blank from a manual to a working file. |
+| F2266-68 | S2266-41 | Fichtenau's *Arenga* is a thematic catalogue of about five hundred preambles from a Roman senatorial decree of 176–178 to a bull of 1949, arranged by issuer (imperial and royal to the Interregnum, papal to the end of the twelfth century, private acts of the early Middle Ages, late medieval, modern survivals); the reviewer judges that diplomaticians treat the preamble as "a purely formal element" whose textual criticism "produces tangible results only for the identification or provenance of the drafting", and that many of Fichtenau's textual comparisons "seem highly subjective". | New because it is the largest counted corpus of a single formula-part met in this step (about five hundred items), together with the honest limit that attributing a formula to a source is a stylistic judgement reviewers call subjective. |
+| F2266-69 | S2266-40 | Twelfth-century Genoese practice changes the *voice* of the record: the earlier *notitia* is a third-person statement of what was done ("Carta aufersionis que fecerunt Rainaldus et Aubertus …"), while the later *instrumentum* speaks in the first person ("Ego Faciolus de Mari confiteor tibi Nicolao Anioino …"); one surviving *notitia* is demonstrably the draft from which another notary drew up the charter. | New because it makes the frame's grammatical *subject* a dated variable — who the document says is speaking — where earlier rows recorded only fossils of a deleted address and a fixed third person in the papal protocol. |
+| F2266-70 | S2266-39 (*Arengen*) | The arenga is a rhetorical period, not a short formula: each of the eight printed examples (Henry II three times, William II of Sicily, Henry VI, Constance, Frederick II) opens with a general maxim ("Si rationabiles fidelium petitiones …", "Cum imperialem deceat celsitudinem omnibus iusta petentibus …") and then turns to the particular case, the whole running from one line to about ten. | New because it fixes the *size and internal shape* of the one part the note had only described functionally: a maxim plus an application, of very variable length inside one chancery. |
+
 ## Ideas
 
 None of these was run. Each predicts something about the published glyphs or about how they were
@@ -600,6 +690,10 @@ made. Where a count would be needed, the arithmetic is written and left unevalua
 | I2266-14 | If the eyes are *letters* rather than charters, the doctrine's shortening rule makes the opening the only obligatory part and the closing dispensable (F2266-45); that is the one documentary shape that predicts a shared head and no shared tail. | The nine should share nothing at the ends: after the last fixed split the branches should not reconverge on any shared run. A shared closing run would move the reading back to the charter model, where the eschatocol is a real formula (F2266-1, -2). | 1 h, positions only |
 | I2266-15 | If the makers worked under the norm that a model must not be copied verbatim but varied at least minimally (F2266-49), then nine texts with a *word-for-word identical* opening are not nine independent drafts from one model. | The shared run should be identical, not merely similar: no branch should show a single-glyph substitution at a seam inside the shared opening, which is where a "variatio minima" would be placed. A seam that every branch varies in the same way fits a copied model; a seam where one branch alone varies fits independent drafting. | 1.5 h, positions only |
 | I2266-16 | If the nine are one text issued to nine addressees from a register (F2266-54), the variable stretches are the salutation and the petition, and everything between them is one shared text. | The first divergent stretch should be short and rank-keyed (an address of the recipient), with shared material resuming at once; and there should be a *second* divergent stretch near the tail, where the request sits. A single divergent middle with no rank-keyed head fits a content template better than a register of parallel letters. | 1.5 h, positions only |
+| I2266-17 | If a working file may replace a whole standard clause by a *pointer* (*et cetera*, a dotted run: F2266-66, -67), then a text copied from such a file can carry a short mark where a long clause belongs. | At a divergence site the branches should be *shorter* than the same position in a full text, and the material there should be a short recurring run, not clause-length prose. Every position filled with clause-length material argues against pointer-abbreviation as the mechanism of divergence. | 1.5 h, positions only |
+| I2266-18 | If the model came from a practical notarial-type book, the participants are a *fixed pair* of stock names used one per role (F2266-58). | Two short glyph runs should recur at participant positions in the same order across branches, with a real filler substituted at only one of the two positions in a branch that needed it. Nine branches each carrying a different run at both participant positions argue against a stock pair and for free naming. | 2 h, positions and types |
+| I2266-19 | If the set is ordered by an external manual — a rank or type table rather than the archive's sequence (F2266-47, -57, -60) — the published order of the nine encodes something. | Sorting the nine by the *kind* of their first divergent segment (e.g. two-name formulary, one-name address, generic filler) should reproduce the published order or reverse it. An order uncorrelated with any property of that segment argues that the set is a file, not a menu. | 1.5 h, positions only |
+| I2266-20 | If the frame is a *notitia*-type record, the head names the *kind of act* before the parties (F2266-69), not an addressee. | The first divergent segment should be a short run drawn from a small closed set (act types) that recombines with later name-like runs across branches; a head that opens with two name-like runs in fixed order fits the letter or *instrumentum* type instead, and the two are distinguishable without reading either. | 1.5 h, positions and types |
 
 **Method notes (not ideas).** Two rules for judging a reading, recorded because the literature supplies
 them: (a) when a reading is proposed for a document that may be formulary-derived, the differences
@@ -631,6 +725,15 @@ the conclusion (F2266-54), so "several texts, one act" does not by itself predic
 reading that finds the fixed material at the head must say which of the documented mechanisms puts it
 there — a chancery protocol (F2266-35), a model that is varied minimally (F2266-49), or a machine
 frame rather than a human form.
+
+Two more from the third continuation. (i) A divergence may be an *abbreviation*, not a different
+message: a working copy can stand a whole clause as *et cetera* or as dots (F2266-66, -67), so a reading
+must say whether a branch is shorter because its text differs or because the office abbreviated it.
+(j) A formula's *identity* is not proof of a shared act: every verbatim identity found in this step's
+new material is between copies of one act or between an act and its model (F2266-65, -59), so an
+identical opening across the nine is compatible with nine different acts if the shape is a working
+file's, and the reading must name which of the four documented homes (series, varied model, register of
+parallel letters, office file) it is in.
 
 ## Found, not read
 
@@ -711,6 +814,24 @@ Found in the second continuation and **not read**, with the reason:
   returned HTTP 403; it was read through the search client's own rendering of the full text and is
   counted on that basis only (Limits 10).
 
+Found in the third continuation and **not read**:
+
+- Heinrich Fichtenau, *Arenga* (1957) itself — only its review (S2266-41) was read; no open full text
+  was found (the Berkeley record is a catalogue entry, the Persée item a review).
+- Lorenzo Sinisi, *Formulari e cultura giuridica notarile nell'età moderna* (Milan, 1997) and Giorgio
+  Costamagna, *Il Notaio a Genova fra prestigio e potere* (Rome, 1970) — cited by S2266-38; neither is
+  open.
+- Rolandino de' Passageri, *Summa artis notariae* — the textbook whose order the Genoese fragment
+  follows (S2266-38); no edition read.
+- Giovanni Stefano Viceti, *Formularium instrumentorum* (mid-17th c.) — quoted by S2266-38 for its
+  three-century-old formula; no edition read.
+- Herbert Hunger, *Prooimion* (1964), Otto Mazal, *Die Prooimien der byzantinischen
+  Patriarchenurkunden* (1974), Friedrich Hausmann and Alfred Gawlik, *Arengenverzeichnis* (1987), and
+  Leo Santifaller on the verbal invocation (1961) — the Bamberg pages' bibliography for the same
+  formula-part; none fetched.
+- The *Formularium Audientiae* itself — cited by S2266-39 for several alternative *narratio* models of
+  one formula ("Ea, que de bonis"); no edition or study read.
+
 ## Skimmed, not counted
 
 - Benoît Grévin, "The Forgotten Empire of Ars dictaminis", *Eranos* 112 (2021) — abstract only (the
@@ -736,11 +857,11 @@ Found in the second continuation and **not read**, with the reason:
 
 1. **No eye contact.** No eye input file was opened, hashed or searched; nothing was fitted; no
    readable plaintext was produced or expected.
-2. **The great majority of the thirty-five works are read in part only** (S2266-2 about 5% of its
+2. **The great majority of the thirty-nine works are read in part only** (S2266-2 about 5% of its
    pages; S2266-10 about a third; S2266-15 about half; S2266-19 6 pages of 98; S2266-20 four named
    chapters plus an appendix; S2266-28 the named sections of a 266-page thesis; S2266-27 about 15 of
-   27 pages). The parts read are named in the Sources table. Full reads: S2266-1, -3…-7, -11, -14,
-   -23, -24.
+   27 pages; S2266-40 about 20 of 68). The parts read are named in the Sources table. Full reads:
+   S2266-1, -3…-7, -11, -14, -23, -24, -38, -39, -41.
 3. **The 1665 Marculf is a seventeenth-century print with long *s*.** Quotations were normalised
    silently (long *s* to *s*, *u/v* left as printed, OCR's broken words rejoined). Where the OCR is
    uncertain the quotation is marked as such in the receipts.
@@ -778,15 +899,31 @@ Found in the second continuation and **not read**, with the reason:
    deliberate blank), ‑44 (extends ‑31's rendering rules to a whole clause), ‑46 (corroborates ‑18 and
    ‑23 on measured practice) and ‑47 (extends ‑40's rank taxonomy into a surviving model book). A
    reviewer enforcing the cap strictly should cut ‑47, ‑44, ‑41, ‑46 in that order, then the five
-   corroborative rows of the first continuation (‑27, ‑28, ‑32, ‑33, ‑36).
+   corroborative rows of the first continuation (‑27, ‑28, ‑32, ‑33, ‑36). The third continuation added
+   eleven more (F2266-58…-68), of which seven carry claims the record did not have and should stay if
+   the cap is enforced: **‑58** (a fixed *role pair* of stock names, and the author's own name as
+   filler), **‑59** (near-verbatim reuse measured across about three centuries), **‑62** (one formula
+   made obligatory for one class by conciliar decree), **‑63** (an opening element licensed by rank
+   with a stated list), **‑64** (part position fixed by document class, and a second person slot at a
+   different place), **‑65** (the same act at three degrees of fullness, sketch to verbatim) and
+   **‑66** (a whole clause standing as *et cetera* in a used register). The other four extend or
+   corroborate: ‑60 (a model book's order taken from a textbook), ‑61 (an unwritten predicate), ‑67
+   (dots in a working copy; extends ‑42) and ‑68 (a counted corpus of about 500 preambles with a
+   stated method limit). Two added after the first count was written are also load-bearing: **‑69**
+   (the frame's grammatical subject as a dated variable) and **‑70** (the preamble's maxim-plus-case
+   shape and its variable length).
 9. **"Form" is not "cipher".** Nothing read describes a form as a cipher; the places where the
    literature comes closest (the chrismon that lost its meaning, the placeholder that stands for a
    name, the rubric in another ink) are described as *conventions*, not as secrets.
-10. **Two bodies (S2266-35 and S2266-37) were read through the search client's rendering, not a fetched
-   copy.** The Woodhead publisher page and both Durham repository file endpoints returned HTTP 403;
-   the De Gruyter page returned HTTP 202 with no body. The passages quoted are verbatim in those
-   renderings and both rows say so; a reviewer who requires a fetched file should treat ‑48 and ‑52 as
-   *provisional* and drop them first. No other row depends on them.
+10. **Three bodies (S2266-35, -37 and -41) were read through the search client's rendering, not a
+   fetched copy.** The Woodhead publisher page and both Durham repository file endpoints returned
+   HTTP 403; the De Gruyter page returned HTTP 202 with no body; the Persée page returns only the body
+   text in the search rendering and serves no plain-text file to this client. The passages quoted are
+   verbatim in those renderings and all three rows say so; a reviewer who requires a fetched file
+   should treat ‑48, ‑52 and -68 as *provisional* and drop them first. No other row depends on them.
+   The two Italian notarial pieces (S2266-38, -40) were fetched as PDFs and their text extracted
+   locally; their OCR breaks a few words, and quotations were normalised silently (hyphenated line
+   ends rejoined; *u/v* left as printed).
 11. **Nothing in this session was measured or computed.** No count was taken over the nine messages,
    no branch length was compared, and the arithmetic written into I2266-12…-16 is left unevaluated
    with its cost, as the brief requires.
@@ -804,15 +941,22 @@ Start `date -u` **20:05:36 UTC**, 2026-12-02; the step ran across three sittings
   Gastgeber 2003 and Garosi) and deepening five already-credited bodies (Poole's appendix and its
   editorial introduction, the Gastgeber 2025 catalogue entries for collections I–VII, Bauden's chapter
   4, Visegrádi's three letter groups).
-- **Reading total for the step: about 75 minutes measured.** The brief asks for a 120-minute floor and
+- **Reading, third continuation.** 21:24:04 → **21:31**, about **8 minutes**, covering four more
+  bodies (Sinisi's Genoese formulary fragment, Costamagna on the Genoese notarial redaction,
+  Enzensberger's Bamberg pages, and Despy's review of Fichtenau) and deepening the notarial line the
+  note's own NEXT had proposed.
+- **Reading total for the step: about 83 minutes measured.** The brief asks for a 120-minute floor and
   the continuation for reading until 110 minutes had passed since 20:05 (21:55). **Neither target was
-  reached.** This is recorded plainly rather than rounded: the sources were pre-selected from the brief
+  reached**: the third sitting opened at 21:24 and closed its last body at 21:31, leaving the last
+  twenty-odd minutes of the continuation's clock unspent on reading. This is recorded plainly rather
+  than rounded: the sources were pre-selected from the brief
   and from each body's own citations, each was read in targeted slices of a few pages, and almost every
   fetch succeeded on the first attempt or through the Wayback Machine, so the wall clock advanced far
   more slowly than the material. Of the remaining wall clock, about 8 minutes went to the failed
   routes (thirteen venues, all listed), and the rest to writing and to the checks.
-- **Writing.** About 9 minutes in the first sitting (note only) and about 25 minutes of note, receipt
-  and ledger writing across the two continuations; the receipts (`TIMES.json`) carry the clock reads.
+- **Writing.** About 9 minutes in the first sitting (note only), about 25 minutes of note, receipt
+  and ledger writing across the two continuations, and about 35 minutes in the third (note sections,
+  sources, eleven items, ideas and the ledger rows); the receipts (`TIMES.json`) carry the clock reads.
 - **What further reading would buy:** Fichtenau's *Arenga* and Lanham's salutation study in full; the
   MGH Zeumer edition against the 1665 print; Constable's *Letters and Letter-Collections* through an
   OCR pass; Korkiakangas 2023, Haddad 2025 and Garosi 2024 through a client that clears the bot gates;
@@ -822,8 +966,8 @@ Start `date -u` **20:05:36 UTC**, 2026-12-02; the step ran across three sittings
 ## Housekeeping
 
 Nothing in `notes/IDEAS.md`, `README.md`, `AGENTS.md`, `data/research-map.json` or `research-map.html`
-was touched. This step's accepted ideas are in `notes/pending/step2266_IDEAS_ROWS.md` (sixteen now:
-eleven from the first two sittings, five added by the second continuation); `notes/pending/step2263_IDEAS_ROWS.md`
+was touched. This step's accepted ideas are in `notes/pending/step2266_IDEAS_ROWS.md` (twenty now:
+eleven from the first two sittings, five added by the second continuation and four by the third); `notes/pending/step2263_IDEAS_ROWS.md`
 was aligned to the twenty accepted rows as instructed and left in place (checked again in the second
 continuation: twenty rows present — -1, -2, -3, -8, -9, -10, -13…-16, -18…-24, -26, -27, -29 — the
 eight struck rows removed, the two merges noted on lines 13–18). No other pending file was edited and
