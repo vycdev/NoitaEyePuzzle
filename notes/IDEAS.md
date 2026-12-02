@@ -40,8 +40,8 @@ pending files are deleted now that their rows are here. Every row is unrun.
 | I2245-26 | Trace the first search-based negative (2021-10-29 "ga works, but doesn't help") into the 2026 "AGL excluded" chain. | No citation exists; the search-negative lineage is older than the statistical one and was never consolidated. | 1 h | unrun |
 | I2245-27 | Audit the 2023 Reddit claims for firstness (menu-scroll, ChatGPT, ADFGX, the r/Decoders crosspost). | Each was presented as new but has a prior carrier in the 2021–2022 record. | 1.5 h | unrun |
 | I2245-28 | Tabulate when "Pyry's conditions" became nine and what the 2026-11-11 "decouple Pyry conditions" edit changed. | The catalogue's decoupling follows the 2026 review documents, not the wiki, which still presents the nine as one list. | 1 h | unrun |
-| I2245-29 | Date the disappearance of Macuyiko's root README by walking his six commits. | The README was folded into `some_witnesses/FORMAL.md` — a move, not a retraction; no numeric claim was dropped without a replacement line. | 20 min | unrun |
-| I2245-31 | Read the 64 `CptButtocks` experiment files in date order, extract every coverage/accuracy pair, and check each headline number in the four plans against the file it cites. | At least one headline (98/53, 110/51, 114/24) is not repeated verbatim in its cited file, so the plan compresses its own experiment. | 60 min | unrun |
+| I2245-29 | Date the disappearance of Macuyiko's root README by walking his six commits. | The README was folded into `some_witnesses/FORMAL.md` — a move, not a retraction; no numeric claim was dropped without a replacement line. | 20 min, read-only | unrun |
+| I2245-31 | Read the 64 `CptButtocks` experiment files in date order, extract every coverage/accuracy pair, and check each headline number in the four plans against the file it cites. | At least one headline (98/53, 110/51, 114/24) is not repeated verbatim in its cited file, so the plan compresses its own experiment. | 60 min, read-only, arithmetic only | unrun |
 
 ## Folded from step 2246 (Latin squares of prime order, local permutation polynomials)
 
