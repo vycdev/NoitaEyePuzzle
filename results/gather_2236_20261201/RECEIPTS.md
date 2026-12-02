@@ -344,11 +344,22 @@ Dated negatives, this sitting:
 | --- | --- | --- |
 | `export.arxiv.org/api/query` (any query) | HTTP 403, 134-byte block page; abstract pages HTTP 200 | 00:36 |
 
-Read the clock before each stage as the task asks: 00:34:29 (start), 00:35:42 (after the API negative),
-00:38:26 (after the Defant pass), 00:40:24 (after the Nam–Nestoridi pass). Reading closed at 00:52.
+Also in this sitting, the third sitting's abstract-only body was upgraded: Krityakierne & Thanatipanonda,
+arXiv:2611.04339, 467,611 B, `c1be39fab1d3a00f44e2c34be6aa0539f13427b9327a24c5f92e6a03a8801888` (sha256
+recorded from the retained file before deletion), §1–§2 read for Theorem 1.1, Theorem 1.2 and the
+`(n−1)/2^k` spacing of the mixture components; that is F2236-67 and the "one body upgraded" paragraph of
+§8. The earlier framework paper behind that mixture, Krityakierne & Thanatipanonda, AIMS Mathematics 10(10)
+2025, 24257–24269 (doi:10.3934/math.20251075), was fetched as a PDF (633,876 B, sha256
+`2582085a631b8543c271cabfc4f71b39e84f3a359a4911fbeeca88996dbefdf8`) and searched in full: it is
+per-position only — no joint, simultaneous or two-position statement occurs anywhere in it — which
+confirms, rather than extends, this note's §3.5 negative. No new information item is claimed for it.
 
-Deleted after the note: `generated/gather2236_s4/` (two PDFs, extracted text, two HTML abstract pages,
-~0.9 MB), as the task requires for own scratch. Receipts above keep the hashes for a byte-exact refetch.
+Read the clock before each stage as the task asks: 00:34:29 (start), 00:35:42 (after the API negative),
+00:38:26 (after the Defant pass), 00:40:24 (after the Nam–Nestoridi pass), 00:43:32 (after the
+Krityakierne pass and the AIMS negative). Reading closed at 00:52.
+
+Deleted after the note: `generated/gather2236_s4/` (four PDFs, extracted text, three HTML pages,
+~2 MB), as the task requires for own scratch. Receipts above keep the hashes for a byte-exact refetch.
 Nothing was created outside `notes/` and `results/`.
 
 **Sitting wall clock: 00:34:29–00:54, about 20 minutes, of which about 17 were reading.** Step total: 39 +

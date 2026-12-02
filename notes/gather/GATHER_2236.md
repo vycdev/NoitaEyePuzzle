@@ -771,6 +771,12 @@ spectrally below rather than by the edge count; its framing of the class differe
 essentially mean-field behavior of random transpositions". The same
 paper's related-work section records Lacoin's cycle-exclusion cutoff n² log k/(8π²) with window of order
 n² (k ≤ n/2, k → ∞), and notes that Lacoin explicitly did *not* prove cutoff for the labelled case.
+Its closing questions mark where the literature stops: Question 8.1 asks whether
+t_mix(ε) = t_n + O_ε(n²) and whether lim d_n(t_n + s n²) exists for every fixed s, adding only that
+Lacoin "determined an analogous limiting total-variation profile for the simple exclusion process on the
+cycle". So for this walk the *location* is proved and the *shape* is open, which is the opposite of the
+random-transposition case, where Teyssier's profile is known and the finite-n distance at the location is
+pinned at 0.33.
 
 The mechanism is a named one-card statistic. F(σ) = Σ_{i∈Z/nZ} cos(2π(σ(i)−i)/n) starts at n, has mean
 n e^{−λ_n t} and equilibrium standard deviation of order √n, so setting n e^{−λ_n t} = √n gives exactly
@@ -809,6 +815,24 @@ not converted.
 A naming caution from the same paper (Remark 1.1): the "cyclic" in the cyclic adjacent transposition
 shuffle refers to the *update schedule*, not to a geometric cycle, so S2236-39 (a cycle graph) and
 S2236-40 (a path scanned in order) are different walks and their rows are not merged here.
+
+**One body upgraded (S2236-38).** The third sitting had only the abstract of Krityakierne &
+Thanatipanonda; the body adds the exact per-position law behind F2236-59. After k GSR riffles the label at
+position i is an equally weighted mixture of m = 2^k components, each a shifted sum of two independent
+binomials with probability generating function
+
+> F_{L_t}(x) = x (1 − t/m + (t/m)x)^{n−i} (1 − (t+1)/m + ((t+1)/m)x)^{i−1}, 0 ≤ t < m,
+
+so a_{i,j} = (1/m) Σ_t [x^j]F_{L_t}(x) (§2, (2.1)–(2.2), from their earlier paper's Theorem 3.3), and the
+optimal no-feedback guess is ⌊i/2^k⌋+1 in the top half with 2^k−1 leading guesses of 1 (§1, Theorem 1.1).
+The sentence this note needed is the one about resolution: "the component means are spaced by (n−1)/2^k".
+That is a direct statement of how finely a per-position reader can locate a card after k riffles —
+arithmetic at n = 83: about 10.4 positions at k = 3, 5.2 at k = 4, 2.6 at k = 5, 1.3 at k = 6 — against a
+uniform deck's 1/n chance of any exact hit. It does not supply the joint law of a named set (the §3.5
+negative stands, and the framework paper behind it contains no joint or two-position statement at all),
+but it is the published per-position law at general n that a letter-reader model would need, and its
+spacing shrinks by a factor 2 per shuffle, which is the sharpest published statement read here of *what is
+left* after k moves.
 
 ## Sources (S2236-n)
 
@@ -851,7 +875,7 @@ S2236-40 (a path scanned in order) are different walks and their rows are not me
 | S2236-35 | Lacoin, "Mixing time and cutoff for the adjacent transposition shuffle and the simple exclusion", *Ann. Probab.* 44 (2016) 1426–1487; arXiv:1309.3873 | Abstract, §2.1–2.2 (Theorem 2.2 TV, Theorem 2.3 separation, the history: Aldous, Wilson's bracket and conjecture) | 64 pp, first 9 pp extracted |
 | S2236-36 | Ghosh & Kumari, "Limit profile for the transpose top-2 with random shuffle", arXiv:2407.19878 (2024) | Abstract, §1 (the walk on A_n, Theorem 1.1: profile Poi(1+e^{−c}) vs Poi(1) at ⌈(n−3/2)log n+cn⌉, window O(n)) | 29 pp, first 3 pp extracted |
 | S2236-37 | Arfaee & Nestoridi, "Shuffling via sums of Jucys–Murphy elements", arXiv:2504.07918 (2025) | Abstract, §1 (the k-star interpolation, the cutoff at [(2n−(k+1))/(2(n−1))]·n log n with the same coefficient as window, the k/n→0,1 profile match) | 21 pp, first 3 pp extracted |
-| S2236-38 | Krityakierne & Thanatipanonda, "Optimal no-feedback card guessing after a fixed number of riffle shuffles", arXiv:2611.04339 (2026) | Abstract (the optimal guess ⌊i/2^k⌋+1, the expected count 2√(n/((2^k−1)π)) + O_k(1), the Poisson-binomial mixture) | abstract only |
+| S2236-38 | Krityakierne & Thanatipanonda, "Optimal no-feedback card guessing after a fixed number of riffle shuffles", arXiv:2611.04339 (2026) | Abstract; body §1 (Theorem 1.1 optimal guess, Theorem 1.2 the score, the (n−1)/2^k spacing of component means) and §2 (2.1–2.2, the marginal generating function) | 12 pp, 467,611 B; 6 pages extracted (third and fourth sittings) |
 | S2236-39 | Defant, "Cutoff for the adjacent transposition shuffle on a cycle", arXiv:2609.40076 (2026) | Abstract, §1.1 (the chain, t_n, Theorem A), §1.3–1.4 (the one-card statistic F, the gap ratio π²/n² vs 4π²/n², Lacoin's cycle exclusion n²log k/(8π²), Rem. 1.1 on the name), §1.5 (proof outline: approximate eigenfunctions, coupling) | 28 pp, 532,391 B; 3 pages extracted |
 | S2236-40 | Nam & Nestoridi, "Cutoff for the cyclic adjacent transposition shuffle", arXiv:1805.10508 (2018) | Abstract, §1 (the systematic-scan definition, Theorem 1(a)/(b), the "twice as fast" sentence, the single-directional conjecture, §1.1's statement that no eigenvalue formula is available) | 26 pp, 316,384 B; 3 pages extracted |
 
@@ -926,6 +950,8 @@ Each item is one point; no item restates another. Numbers carry their own n, wal
 | F2236-63 | S2236-40 | For a scan the spectral method is unavailable: "it seems impossible to write down the closed formula of the transition using eigenvalues and eigenfunctions, although most of the properties of the AT shuffle can be deduced by this approach", so the proof uses approximate eigenfunctions, monotone coupling and censoring (§1.1). Separately new because it is the only item that says which of this note's tools fail when the update order is deterministic: no representation-theoretic threshold applies, and the constant has to come from a comparison argument. |
 | F2236-64 | S2236-39 | The cutoff constant of the cycle walk comes from one named statistic: F(σ) = Σ_{i∈Z/nZ} cos(2π(σ(i)−i)/n) starts at n, has mean n e^{−λ_n t} and equilibrium standard deviation of order √n, so the crossing n e^{−λ_n t} = √n gives exactly t_n (§1.3–1.4); and the path-to-cycle factor 4 is the spectral-gap ratio of the one-card walks, π²/n² against 4π²/n². Arithmetic at n = 83: λ = 0.005728, log(√83)/λ = 385.7, against the transposition walk's one-card gap 2/n = 0.0241 (a factor 16.8 larger). Separately new because it is the only item that derives a mixing constant from an explicit card-displacement statistic rather than from an eigenvalue-multiplicity count, and it identifies the single number (the one-card gap) that separates the mean-field and local regimes. |
 | F2236-65 | S2236-40 | Terminology: "cyclic" in the cyclic adjacent transposition shuffle names the update *schedule* (edges visited in order, direction redrawn every n−1 steps), not a geometric cycle (Remark 1.1); so this walk is a scan of a path and is not the cycle-graph walk of S2236-39. Separately new because it is the only item that keeps two adjacent-walk rows in this note from being conflated, and it is the reason I2236-12's analogue is the scan, not the cycle. |
+| F2236-66 | S2236-39 | The cycle walk's *profile* is an open problem: Question 8.1 asks whether t_mix(ε) = t_n + O_ε(n²) and whether lim d_n(t_n + s n²) exists for every fixed s, noting only that Lacoin determined "an analogous limiting total-variation profile for the simple exclusion process on the cycle". Separately new because it is the only item where a published open question marks the edge of the literature: at n = 83 the location 385.5 is proved but no window shape is, so a claim that a local-geometry deck is "indistinguishable at 385.5 steps" has no profile behind it, unlike the random-transposition claim at 183.4 (F2236-33). |
+| F2236-67 | S2236-38 | Riffle resolution, from the body: after k GSR riffles the label at position i has the exact marginal a_{i,j} = (1/m) Σ_t [x^j]F_{L_t}(x) with F_{L_t}(x) = x(1−t/m+(t/m)x)^{n−i}(1−(t+1)/m+((t+1)/m)x)^{i−1}, m = 2^k, i.e. an equal mixture of 2^k shifted binomial sums, and "the component means are spaced by (n−1)/2^k"; the optimal no-feedback guess is ⌊i/2^k⌋+1 with 2^k−1 leading 1s (Theorem 1.1). Arithmetic at n = 83: the spacing is 10.4, 5.2, 2.6, 1.3 positions at k = 3, 4, 5, 6, so after six riffles a per-position reader still cannot separate two adjacent cards better than one-in-two. Separately new because it is the only item that quantifies how much uncertainty remains at a single site after k moves, which is the quantity a per-letter reader model consumes. |
 
 ### 7.7 The adjacent shuffle's sharp constant (Lacoin 2016)
 
@@ -1184,14 +1210,14 @@ minutes of reading**, which meets the continuation prompt's 110-minute marker (2
 still below the task's 120-minute reading floor; that residual shortfall is recorded rather than padded
 with re-reading of already-transcribed pages. The exact checkpoint list, the fetched-body pins, the
 exact-riffle output, the profile arithmetic and the audit are in
-[results/gather_2236_20261201/](../../results/gather_2236_20261201/). Item tally: 40 sources and 65
+[results/gather_2236_20261201/](../../results/gather_2236_20261201/). Item tally: 40 sources and 67
 information items and 12 ideas, of which 44 information items come from the first two sittings, 16 from
-the third and 5 from the fourth; every item past the task's "about 25" carries its own "separately new
+the third and 7 from the fourth (one of them an upgrade of S2236-38 from abstract to body); every item past the task's "about 25" carries its own "separately new
 because" clause in the table, so the overage is justified item by item rather than by volume.
 
 **Fourth sitting.** Start 00:34:29 `date -u`; the note was re-read (no source body re-read for credit)
 and two new bodies were read: Defant's cycle paper (S2236-39; abstract, Theorem A, §1.3–1.5 and Remark
 1.1) and Nam–Nestoridi's CAT paper (S2236-40; abstract, Theorem 1, §1.1). They are recorded as §8,
-F2236-61..65 and I2236-12, and add Appendix B's last two rows. Reading closed at 00:52, the 110-minute
+F2236-61..66 and I2236-12, and add Appendix B's last two rows. Reading closed at 00:52, the 110-minute
 marker. Dated negative: the arXiv API returned HTTP 403 (bulk access) at 00:36, so the only new bodies
 are the two whose abstract pages load normally.
