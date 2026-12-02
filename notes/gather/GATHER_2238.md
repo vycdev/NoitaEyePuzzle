@@ -40,9 +40,9 @@ statements sharpen the shape: on the 2019-09-13 pre-release stream Purho decline
 "just to keep some secrets", and in the same GAMELAB talk Teikari says the difficulty of a puzzle can come
 from "the rules that are **not** in the level".
 
-None of this contradicts [DEV_STATEMENTS](../DEV_STATEMENTS.md). It dates the withholding norm eight days
-earlier than the earliest written instance the register holds (2019-09-13 versus the 2019-09-21 AMA), and it
-supplies the first description of a *hint route* rather than a hint refusal — but the route is Baba Is You's
+None of this contradicts [DEV_STATEMENTS](../DEV_STATEMENTS.md). It dates a performed withholding eight days
+before the earliest written instance the register holds (2019-09-13 versus the 2019-09-21 AMA) — and the March
+2019 GameSpot demo below is earlier still — and it supplies the first description of a *hint route* rather than a hint refusal — but the route is Baba Is You's
 level editor, not Noita, and the later 2020 talk shows the directions were documented by players (the
 correction below). The eyes are never mentioned.
 
