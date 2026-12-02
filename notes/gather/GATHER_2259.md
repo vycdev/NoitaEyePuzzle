@@ -76,7 +76,10 @@ own summary line is "the mark is never a letter in a stream". This step closes t
 substitution of English that ships with a bilingual crib, and their other hidden writing is prose. Put together, nothing in
 either corner produces a symbol stream with an unknown natural language and no crib — which is exactly the shape the panels
 have. That does not make the panels unreadable; it makes them **unprecedented in their own makers' practice**, and that
-asymmetry is the honest thing to carry forward.
+asymmetry is the honest thing to carry forward. The one qualification this step adds is that the makers *do* accept a
+puzzle that a single player cannot finish: ESA's script was designed for a cooperating playerbase, and its chain needed a
+patch. So "no crib" is the anomaly, while "harder than one person can do alone" is not — and any future argument should
+separate those two claims.
 
 ## Counts
 
