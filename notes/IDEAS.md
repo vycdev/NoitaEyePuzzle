@@ -18,7 +18,7 @@ rune programme.
 # Step 2262 — the makers after 2019: ESA 2, Baba's later packs, and Noita's official art and audio
 
 Reading only. Full note with links, quotations and the read scope: [GATHER_2262](gather/GATHER_2262.md); receipts in
-`results/gather_2262_20261202/`. **38 counted bodies, 17 screened, duplicate or background reads, 7 dated refusals; 36
+`results/gather_2262_20261202/`. **38 counted bodies, 19 screened, duplicate or background reads, 7 dated refusals; 36
 counted information items; 10 unrun ideas** (the eleven extra items above the "about 25" cap are single sentences on
 distinct later bodies, each with its own citation). No Eye input, no glyph count, no shape comparison, no fit, no test, no
 download of a game, audio, font or asset, no login and no contact.
@@ -29,8 +29,10 @@ and Noita's official album covers **do** carry a maker-published cipher — the 
 inside it, read by players with the game's own key — but the players' own glyph catalogue excludes the Eyes and the only
 eye sentence in runes is a devlog sign, so the panels sit outside the rune programme rather than being its missing page.
 **Pending files left untouched:** `notes/pending/step2260_IDEAS_ROWS.md` (step 2260 was reviewed after this step began;
-the orchestrator's state says its 12 accepted rows go to the *next* lane-1 step) and `notes/pending/step2261_IDEAS_ROWS.md`
-(lane 3 still running).
+the orchestrator's state says its 12 accepted rows go to the *next* lane-1 step), `notes/pending/step2261_IDEAS_ROWS.md`
+(lane 3, reviewed 18:42; its accepted 18 rows also go to the next lane-1 step) and `notes/pending/step2263_IDEAS_ROWS.md`
+(lane 2, still running). The 2257 (fifteen rows) and 2258 (two rows) files were folded into this ledger on 2026-12-02 and
+deleted; step 2259's block was aligned to its review (thirteen rows).
 
 ## Tier 1 rows (gathered — no test run)
 

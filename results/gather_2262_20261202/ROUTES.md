@@ -64,3 +64,13 @@ BoardGameGeek and the live wiki.gg stay refused as recorded above. No mirror, pr
 - **Refused 19:00 UTC**: guessed handles `harjola.bsky.social`, `olli-harjola.bsky.social` → `Profile not found`; `mastodon.gamedev.place/@Harjola` → `Record not found`. The real channel was found by the public display-name actor search, so the guesses are a route note only.
 - **Duplicate-only search 19:02 UTC**: one web search for a post-2021 Teikari interview returned the 2024 Draknek & Friends podcast (Zencastr, 2024-11-07), already read at S2238-29, and a 2026-11-04 third-party profile page (`indiemakerlist.com`) that repeats public facts and names no eye property — background, not counted.
 - Purho's Bluesky (`petripurho.bsky.social`) is a username reservation (2024-02-07) plus a 2024-11-16 "I deleted my Twitter posts" note; no content there.
+
+## Fifth sitting — routes (2026-12-02 19:04–19:06 UTC)
+
+- **Read**: `nollagames.itch.io/noita/devlog` (12 entries, 2023-12-13 … 2025-01-25) and one body,
+  `nollagames.itch.io/noita/devlog/711710/noita-epilogue-2-update` (page metadata dates it 2024-04-08T17:08:39Z). Both
+  fetched as plain public HTML with a generic client name, saved under `generated/gather_2262_20261202/`. No refusal on
+  this route.
+- **Duplicate, not counted**: the Epilogue 2 body is the same text as the store release note credited at F2225-18. Its
+  `[REDACTED]` tokens are recorded as a background observation about the makers' redaction habit, not as an item.
+- No login, client, purchase, download of a game or audio, post or contact; no game file or asset opened.

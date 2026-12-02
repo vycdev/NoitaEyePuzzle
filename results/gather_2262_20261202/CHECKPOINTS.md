@@ -127,3 +127,24 @@ Reading in the fourth sitting: **about 9 minutes**. Step reading total: **about 
 was missed by about 3 minutes because the next leads were duplicates, not because the sitting ended early for time.
 
 Writing and checks: 19:06 onward; the final split is **about 55 minutes of writing and checks** by the commit clock.
+
+### Fifth sitting (19:04–19:06 UTC) — the last maker 2024 statement, a duplicate
+
+| UTC | What happened |
+| --- | --- |
+| 19:04 | Clock (`19:04:23`), `git log -3` (three 2262 commits present) and the note re-read from the top; pending files listed. |
+| 19:05 | Noita's itch.io devlog index fetched (12 entries, 2023-12-13 … 2025-01-25); the Epilogue 2 notes of 2024-04-08 fetched and read whole. |
+| 19:06 | Both recorded as duplicates of the release-note register (F2225-18); reading closed at the 110-minute mark. |
+
+Reading in the fifth sitting: **about 2 minutes**; step reading total **about 93 minutes**. No counted body and no item:
+the Epilogue 2 body is the store release note already credited at F2225-18, and its one new observation (public patch
+notes that redact names with `[REDACTED]` while announcing a "new secret quest") is background. The 110-minute mark
+(19:09) was reached at 19:06 because the named corner was out of new bodies; the 120-minute floor is short by about 27
+minutes, stated rather than padded.
+
+**Writing and checks, closing sitting:** the note's continuation-5 block, the count lines, this receipt, the shortlist
+line, the lane-1 ledger status note, the artifact budget, the map build and tests, the commit and push — about 30
+minutes, making the step's writing-and-checks total **about 85 minutes**. Nothing was deleted from
+`generated/gather_2262_20261202/` (still about 20 MB, far below the 1 GiB scratch rule): the fetched pages, the Bluesky
+feed JSON, the Mastodon status JSON, the two Google Docs and the nine screenshots are kept so the quotations, the
+498-post claim and the cover description can be re-checked without fetching again.

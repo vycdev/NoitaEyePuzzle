@@ -42,7 +42,7 @@ sitting and one from the fourth) are reading comparisons and stay below the twen
     shape-only).
 
 Below the twenty and still unrun: I2257-1, -2, -5, -6, -7, -9, -11, -12, -13, -14, -15, -16, -17, -18; I2258-2; I2259-1
-to -4, -6, -8, -10, -11, -13, -15, -16, -18, -19 (thirteen after the review); I2262-1 to -9; I2256-5, -6, -7, -8;
+to -4, -6, -8, -10, -11, -13, -15, -16, -18, -19 (thirteen after the review); I2262-1 to -10; I2256-5, -6, -7, -8;
 I2255-4, -10, -14, -15, -16, -17, -18, -21, -22; and the 2254 corpus rows T2254-1 to T2254-20, which are coverage and
 provenance checks rather than experiments against the panels.
 

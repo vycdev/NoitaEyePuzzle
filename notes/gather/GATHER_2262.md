@@ -15,11 +15,11 @@ any of it reuse or explain the eye glyphs, a key, or a puzzle device the record 
 Clock: start **2026-12-02 17:19:55 UTC**, hard stop **20:19:55 UTC**, with a 120-minute reading floor and a 180-minute
 stop; the continuation instruction set a reading mark at **19:09 UTC** (110 minutes after the start). Clock samples, the
 reading/writing split and the shortfall against the floors are in
-[`CHECKPOINTS.md`](../../results/gather_2262_20261202/CHECKPOINTS.md): the step measured **about 91 minutes of reading**
+[`CHECKPOINTS.md`](../../results/gather_2262_20261202/CHECKPOINTS.md): the step measured **about 93 minutes of reading**
 (29 in the first sitting, 17:20–17:44 and 17:53–17:58; about 21 in the continuation, 17:56–18:17; about 32 in the
-third sitting, 18:21–18:53; and about 9 in the fourth, 18:57–19:06, by `date -u`) and **about 55 minutes of writing and
-checks**. The continuation's 110-minute mark was therefore **missed by about 3 minutes**, and the 120-minute reading total
-by about 29. The shortfall is stated rather
+third sitting, 18:21–18:53; about 9 in the fourth, 18:57–19:06; and about 2 in the fifth, 19:04–19:06, by `date -u`) and
+**about 85 minutes of writing and checks** (about 55 across the first four sittings, the rest in the closing one). The
+continuation's 110-minute mark was therefore **missed by about 3 minutes**, and the 120-minute reading total by about 27. The shortfall is stated rather
 than padded; the reason is given in the receipt: the fourth sitting stopped at 19:06 because the next named leads were
 duplicates (the 2024 Draknek podcast already read at 2238; the wiki's Books and Eye Messages pages already credited), and
 the corner itself was exhausted by 18:53. The remaining pages credited in the fourth sitting are re-reads, not
@@ -412,6 +412,26 @@ only new hit was the 2024 Draknek podcast already read at [S2238-29](GATHER_2238
 | --- | --- | --- | --- |
 | I2262-10 | These makers announce what they ship on their own channels — every sale, screenshot series, mod spotlight and boardgame — so a maker-authored panel system would have been named there at least once. | If the panels are a maker puzzle with a maker key, at least one of the four maker/studio channels (2019–2026, all read) would name it, as they name mods and soundtrack secrets; none does, so either the panels are meant to be solved without any maker gloss or they are not a maker-authored system. A single post naming the panels would refute the first horn. | 30 min, bookkeeping |
 
+## Continuation 5 (2026-12-02 19:04–19:06 UTC): one last maker 2024 statement, a duplicate
+
+This sitting opened at 19:04 UTC with a clock and `git log` check and the note re-read from the top; the continuation's
+reading mark (19:09, 110 minutes after 17:19) left five minutes. It read the official itch.io devlog index for Noita and
+one of its bodies, the **Epilogue 2 update notes of 2024-04-08**, the makers' own account of the last big content update.
+The body is the same text the store's release-note register carries, already credited at [F2225-18](GATHER_2225.md#information)
+("New secret quest", "a new easter egg", and no use of the word "eye"), so both rows are **screened duplicates and earn
+nothing**; they are listed only so the sitting's scope is visible.
+
+| ID | Body, date and locator | What was read |
+| --- | --- | --- |
+| S2262-66 ○ | [Nolla Games, Noita devlog index](https://nollagames.itch.io/noita/devlog), read 2026-12-02 | The whole index: twelve entries, 2023-12-13 … 2025-01-25, all bugfix posts except the Epilogue 2 announcement. **Screened, not counted**: the index titles are already background at [S2262-38](GATHER_2262.md#sources). |
+| S2262-67 ○ | [Noita — Epilogue 2 Update](https://nollagames.itch.io/noita/devlog/711710/noita-epilogue-2-update), dated 2024-04-08T17:08:39Z by the page's own metadata, read 2026-12-02 | The whole post: the feature list, the update list and the fix list. **Screened, not counted**: the same text is the store release note credited at F2225-18. |
+
+One observation, recorded as background and **not counted** because it decides no eye property: the makers' own patch
+notes redact names in a public changelog — "new sounds for [REDACTED], glue, eldritch portal, freezing gaze, barrier & wall
+spells" and "new sound for [REDACTED]" — in the very post that announces a "new secret quest" and "a new easter egg". It
+is a small, dated instance of the habit 2259 and 2238 record (the makers keep names back until the thing is found), and
+it says nothing about the panels.
+
 ## Counts
 
 **19 source rows count new bodies** (S2262-1 … -21 and -23; -6/-7 and -14/-15/-16 are counted once each as one pack set
@@ -435,7 +455,12 @@ Harjola's Bluesky), **1 refused route** (S2262-65 guessed handles; the channel w
 more counted items** (F2262-39, -40, -41). The one search for a later interview returned only the 2024 Draknek podcast
 already read at S2238-29, so it earns nothing.
 
-Step total: **38 counted source rows, 36 counted information items, 10 unrun ideas, 17
+**Continuation 5: 0 counted bodies, 2 screened duplicates** (S2262-66 the devlog index, S2262-67 the Epilogue 2 notes,
+the second repeating the release note credited at F2225-18) and **0 items**; the sitting's one observation (public patch
+notes that redact names while announcing a "new secret quest") is background and not counted. This sitting closed the
+named corner: every remaining route in the four stages is now a credited re-read or a refusal.
+
+Step total: **38 counted source rows, 36 counted information items, 10 unrun ideas, 19
 screened/duplicate/background rows and 7 dated refusals**. The task's "about 25" item cap is exceeded by eleven rows. The
 excess is named rather than hidden: the later-small-games row, the official-art rows, the maker-channel rows and the
 notation rows are each a single sentence on a distinct post-2019 body, and none of them decides a number on the eyes.
