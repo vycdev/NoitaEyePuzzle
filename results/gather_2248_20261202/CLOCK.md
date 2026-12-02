@@ -35,3 +35,33 @@ The 120-minute reading floor was checked against `date -u` samples, not against 
 The three-hour limit was not exceeded. No helper process was left running: every fetch was a
 single foreground `curl` or `urllib` call, and no worker pool was used (the task allows at most two
 worker processes; this step used none).
+
+## Continuation session (same step, second executor)
+
+| Sample | UTC | What was happening |
+| --- | --- | --- |
+| start | 08:37:56 | `date -u`; read the note, receipts, `git log -3`, `RESEARCH_STATE` |
+| 1 | 08:38:23 | SEARCHES/FETCHED reviewed; five Korean DCinside posts and the author's article API list |
+| 2 | 08:41:51 | wiki.gg Cloudflare confirmed on a retry |
+| 3 | 08:43:34 | route sweep: Daum, gamerch, game8, atwiki, seesaa, wikiwiki, FC2 |
+| 4 | 08:46:25 | ru lore compendium read; Fandom en revision history for the numbering date |
+| 5 | 08:48:00 | Sogou's one answered query → the 2024 Chinese Ghidra post |
+| 6 | 08:53:05 | BWIKI revision query, DCinside subject search, wiki.gg retry, depth re-reads |
+| 7 | 08:56:38 | reading stops; writing, receipts, budget check, commit |
+
+### Reading versus writing (both sessions)
+
+- **Reading**: session 1 about **63 min** (07:32–08:35); session 2 about **22 min** (08:38–08:53), which
+  includes re-reading the Korean 2021 post whole and the Chinese column whole for depth. **Total about
+  85 min.** The continuation target was 110 min from 07:32 (09:22); the shortfall is stated in the
+  note's clock section and is due to the corpus (30 bodies, all read) and to every remaining route
+  refusing on this date.
+- **Writing and correction**: session 1 08:35–09:05; session 2 08:53 onward (this file, the note's
+  continuation, `FETCHED.md`, `SEARCHES.md`, pending rows, budget check, commit). Reported separately,
+  as the task asks.
+
+### Limits on the clock
+
+All times from `date -u`, wall clock, no sleep events. Hard limit 10:32Z not approached. No helper
+process was left running; every fetch was a single foreground `curl`/`urllib` call, at most one at a
+time, and no worker pool was used.

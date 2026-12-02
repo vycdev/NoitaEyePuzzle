@@ -6,10 +6,12 @@ Full sources, quotations and limits: [GATHER_2248](../gather/GATHER_2248.md).
 I read the Chinese-, Japanese-, Korean- and Russian-language record of the Eyes, in the players' own
 venues as well as in the four wiki editions. The earliest non-English Eye body turns out to be Chinese: a
 Bilibili column of 2021-03-12 with a full nine-panel transcription whose counts match a Korean extraction
-five months ago, while a Korean post of 2021-03-24 and a Russian page that carried a "there is already a
-solution" claim for five months fill out the rest. No readable Eye text
-appeared, and no non-English body supplies a transcription, a numbering scheme or a measurement that the
-English record lacks.
+five months ago; a 2024-07-20 Chinese Ghidra post then publishes the hard-coded arrays behind the nine
+patterns and is the only body in the four languages that cites local sources, while a Korean post of
+2021-03-24 and a Russian page that carried a "there is already a solution" claim for five months fill out
+the rest. No readable Eye text appeared, and no non-English body supplies a transcription or a measurement
+that the English record lacks outright — what it does supply is an earlier date for the direction
+numbering, one generator-side byte table, and a placement clause about panels inside walls.
 
 | # | Hypothesis | Result | One numerical line |
 | --- | --- | --- | --- |
@@ -32,3 +34,25 @@ backlinks as a reach map; I2248-5 state whether the numbering is convention-inde
 range contiguity under the two readings; I2248-7 recount the 1,761-eye direction census; I2248-8 test the
 A=36–41 bracket of the progressive feasibility screen; I2248-9 check the "transparent backgrounds count"
 clause against the nine published coordinates.
+
+## Continuation (second session, same step)
+
+Two more sources changed the picture, so four more rows and two more ideas. Everything below is
+gathering only: no decode, no measurement, no fit, no Eye input read.
+
+| # | Hypothesis | Result | One numerical line |
+| --- | --- | --- | --- |
+| 12 | The Chinese record only translates English. | **No — it cites itself**: the 2024-07-20 Ghidra post (jachinshen.github.io) links exactly two sources, both Chinese: the 2021 Bilibili column cv10245623 and the Tencent sheet, which it names 神秘眼睛密文彩蛋研究. Every ja/ko/ru page cites 0 local bodies. | 1 chain / 0 elsewhere |
+| 13 | The 0–4 direction numbering is an English wiki convention (ledger dates it 2023-05-20). | **Dated earlier, in Chinese**: the column states 中=0 上=1 右=2 下=3 左=4 on 2021-03-12, two years and two months before Fandom rev 27768. Origin still unknown, because the Progress document's header is a last-edit date. | 2 y 2 m earlier |
+| 14 | A non-English body publishes generator-side numbers. | **One does**: nine `eye_group` arrays with byte lengths 112/116/134/116/156/142/135/136/129, base-7 minus one, 5 = line break, −1 = boundary; the arrays are reported incomplete at the tail (Ghidra), and hard-coded, so "no easter egg in the code". | 9 arrays / 1 body |
+| 15 | English records where the panels may sit relative to terrain. | **Not in English**: the Korean 2021 post says the messages exist apart from the terrain so may be **inside walls**; wall/terrain appear 0 times in the English Fandom text and in the ja/ko pages. | 0 English mentions |
+
+New ideas (written, not run): **I2248-11** decode the nine published arrays and check that every 5 sits
+at a 39-digit row end and every −1 at a boundary (would show the row length is in the data, ~45 min);
+**I2248-12** align the blog's arrays 0..8 with the column's 模式1..9 and compare the first 30 values
+(would make the Chinese record internally consistent or expose a misordering, ~30 min).
+
+Read this session and not before: the Chinese Ghidra blog, the Russian lore compendium (34,259 chars,
+no Eye section), the Chinese BWIKI revision (one 2024-10-29 sync, links stripped), the two Chinese
+YouTube re-uploads (no captions), a 2026-03-22 Korean gallery post about the Buried Eye, and the Chinese
+author's 60-article list (one eye column). Nothing readable appeared.

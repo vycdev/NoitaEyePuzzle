@@ -59,3 +59,46 @@ unauthenticated, single-shot and read-only. No login, no posting, no contact.
 because the step's findings rest on wikitext and revision bodies that are cheap to re-read and
 expensive to re-fetch through Cloudflare rate limits; nothing here is near the 1 GiB deletion
 threshold, and no bulk corpus or binary archive was downloaded.
+
+## Continuation routes (second session, 2026-12-02 08:38–08:56Z)
+
+| Route | Status | Note |
+| --- | --- | --- |
+| **Sogou** (`sogou.com/web?query=`) | **200 once, then captcha** | First query `Noita 眼睛密文` answered at 08:48 and contained the 2024 Chinese Ghidra post (S2248-25). Every later query (three) redirected to `sogou.com/captcha/?m=1`. |
+| 360 search (`so.com/s`) | 200, 151 B | Empty shell. |
+| Shenma (`m.sm.cn/s`) | 200, 455 KB | Advertising/novel page; no usable results. |
+| CSDN search API (`so.csdn.net/api/v3/search`) | 200 | Three irrelevant GTK-theme results; query split wrongly. |
+| cnblogs (`zzk.cnblogs.com`) | 0 bytes | — |
+| Baidu Baike (`baike.baidu.com/item/Noita`) | 百度安全验证 | Refused. |
+| Baidu Tieba post search (`/f/search/res`) | 百度安全验证 | Refused, as on 2026-12-01. |
+| xiaoheihe API | `请升级到最新版本` | Refused (client version). |
+| Daum 통합검색 (`search.daum.net`, blog tab) | **200** | One relevant hit only: the already-recorded DCinside post 20035. Korean blog layer otherwise returns shopping/travel posts. |
+| ruliweb 통합검색 | 200, no board | "게임 게시판 결과 없음"; hits are a 2019 news item and ノイタミナ anime. |
+| arca.live (`/b/noita`) | Cloudflare challenge | Korean community not readable. |
+| Naver 지식iN search | "페이지 없음" | Endpoint invalid for a guest. |
+| Naver cafe | login | Unchanged. |
+| wiki.gg `/ko/ /ja/ /zh/ api.php` | **Cloudflare from 08:41** | 407 KB "Just a second…" on every call; the identical endpoints answered 07:34–08:35. |
+| Fandom ru API (`noita.fandom.com/ru/api.php`) | **200** | Wikitext + search + revision bodies (S2248-26). |
+| Fandom ru `Обсуждение:` talk page | "Just a moment…" | Cloudflare. |
+| Fandom en API (revisions, 500) | 200 | 31 revisions, 2021-04-04 → 2026-02-22 (used for F2248-31 dating). |
+| BWIKI `api.php` (revisions, search) | 200 / cirrus error | Revision list of 眼睛密文: one revision (S2248-28); site search backend errors. |
+| JachinShen blog + sitemap | 200 | Body read whole; one Noita post in the sitemap. |
+| `blog.livedoor.com/search` | 404 | Wrong endpoint. |
+| `search.fc2.com` | 200 | 1,720 hits for `Noita` (mostly a musician); two game posts read, 0 eye terms; `ノイタ 目 謎` returns anime posts. |
+| `gamerch.com`, `game8.jp`, `w.atwiki.jp`, `seesaawiki.jp`, `wikiwiki.jp` | no Noita wiki | Four 404/Bad Request shells, one Cloudflare. |
+| `blog.goo.ne.jp`, `oshiete.goo.ne.jp` | DNS failure | Host does not resolve from this network. |
+| Yandex search | 0 bytes | — |
+| LiveJournal rsearch | login wall | — |
+| Steam discussions search (`?q=眼睛/глаза/눈/目`) | 200, 0 topics | No rows served. |
+| Steam guide search (`searchText=секрет/秘密`) | 200 | 2 and 5 hits; all already-known IDs or non-bodies. |
+| YouTube search payloads (ja/ko/zh/ru queries) | 200 | Only already-recorded videos plus 遊戲狂人's Chinese re-uploads (S2248-30). |
+| DCinside subject search (`s_type=search_subject`) | 200, ignored | Returns the live list; gallery search needs a session. |
+| namu.moe search | 9 bytes | Dead. |
+| GitHub API (`lumencrypt-research` commits) | 200 | No commit after 2026-12-02T06:08:30Z. |
+
+### Fetch volume (continuation)
+
+88 files, 14 MB, `generated/gather2248b/` (ignored). Kept for the same reason as session 1: the
+findings rest on wikitext, revision bodies and one 16 k-character blog post that are cheap to re-read
+and expensive to re-fetch through Cloudflare/Sogou rate limits. Nowhere near the 1 GiB deletion
+threshold; no corpus, archive or image set was downloaded.
