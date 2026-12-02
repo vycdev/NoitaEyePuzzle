@@ -1,0 +1,22 @@
+Step 2236, sixth sitting — arithmetic on quoted formulas only (n = 83, log 83 = 4.4188406).
+Computed once with python3 -c; no Eye data, no simulation.
+
+n log n                    366.76
+2 n log n                  733.53
+(1/2) n log n              183.38
+(1/4) n log n               91.69
+
+Biased random transposition, (1/(2b)) n log n:
+  b = 1.00                183.38
+  b = 0.75                244.51
+  b = 0.50                366.76   (= n log n)
+
+Clay (S2236-43) critical fixed-point mean, m(c) = 1 - e^-c + e^-c/(1 - e^-c):
+  c = 1 (r = 83 moves)      1.2141
+  c = 2 (r = 166)           1.0212
+  c = 3 (r = 249)           1.0026
+  Poisson(1) limit          1.0000
+
+Nestoridi-Yan printed fixed-card mean at c = 0: 1 + 1/(2 e^0) = 1.5
+(recorded as printed; DS1981 Bell formula at (1/2) n log n gives 2, hence the
+c-convention caveat in F2236-86)
