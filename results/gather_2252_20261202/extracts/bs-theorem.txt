@@ -1,0 +1,33 @@
+Boneh-Shoup draft 0.5 (S2252-43), p. 11, Theorem 2.5, and the whole-document search counts.
+Search over the 900-page text: 'equivocation' 0 occurrences; 'unicity' 1 occurrence (IPsec sequence numbers).
+
+Theorem 2.5 (Shannon’s theorem). Let E = (E, D) be a Shannon cipher deﬁned over
+(K, M, C). If E is perfectly secure, then |K| ≥|M|.
+12
+
+[[p27]]
+Proof. Assume that |K| < |M|. We want to show that E is not perfectly secure. To this end, we
+show that there exist messages m0 and m1, and a ciphertext c, such that
+Pr[E(k, m0) = c] > 0,
+and
+(2.1)
+Pr[E(k, m1) = c] = 0.
+(2.2)
+Here, k is a random variable, uniformly distributed over K.
+To do this, choose any message m0 ∈M, and any key k0 ∈K. Let c := E(k0, m0). It is clear
+that (2.1) holds.
+Next, let
+S := {D(k1, c) : k1 ∈K}.
+Clearly,
+|S| ≤|K| < |M|,
+and so we can choose a message m1 ∈M \ S.
+To prove (2.2), we need to show that there is no key k1 such that E(k1, m1) = c. Assume to
+the contrary that E(k1, m1) = c for some k1; then for this key k1, by the correctness property for
+ciphers, we would have
+D(k1, c) = D(k1, E(k1, m1) ) = m1,
+which would imply that m1 belongs to S, which is not the case. That proves (2.2), and the theorem
+follows. 2
+2.2
+Computational ciphers and semantic security
+As we have seen in Shannon’s theorem (Theorem 2.5), the only way to achieve perfect security is
+to have keys that are as long as messages. However, this is 

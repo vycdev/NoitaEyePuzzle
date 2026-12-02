@@ -134,3 +134,18 @@ Refused in this batch: `mdpi.com/1099-4300/18/10/364/htm` and `/pdf` both return
 `mdpi-res.com` deploy path served the PDF and is what was read); `tandfonline` (Lasry–Kopal–Wacker 2016,
 Cryptologia 40(1):49–69, the short-M-209 paper itself) is a paywall, so its numbers are taken from the same
 author's open 2019 talk rather than from the paper.
+| S2252-43 | `bs.pdf` | 6709004 | 900 | `cebc99ee158adbaac81902fa0e633f62ee7928d402ba3d0ef6fac8f9100e9e5e` | <https://crypto.stanford.edu/~dabo/cryptobook/BonehShoup_0_5.pdf> |
+
+Fourth-session additions (2026-12-02). Extract committed: `bs-theorem.txt` (Theorem 2.5 plus the whole-document
+search counts). Only ch. 2 §§2.1–2.2 was read; the other ~890 pages were searched, not read.
+
+Fourth-session refusals, each a route and not an absence:
+
+- `api.openalex.org` — 429, "Insufficient budget … shared by everyone on your network's IP address" (the parallel
+  lanes share one address); `api.semanticscholar.org` — 429; `export.arxiv.org/api/query` — empty body. No new
+  candidate could be discovered by search this session.
+- `eprint.iacr.org/2025/1716.pdf` (Neal, "Beyond Shannon: Operational Perfect Secrecy…") — Cloudflare interstitial,
+  served 5,434 bytes of `text/html` ("Just a moment…") instead of a PDF; unread, and the challenge file was deleted
+  rather than kept as a fake source.
+- Naskrecki, *Elements of Cryptanalysis* ch. 13 (open course text) — seen in a search result, not fetched: a
+  re-derivation of Denning/Stinson with the item budget already full. Seen, not read.
