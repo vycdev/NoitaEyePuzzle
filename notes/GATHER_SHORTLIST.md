@@ -7,46 +7,46 @@ rung is first because it is the cheapest untested *family* at 1,600 maps. The tw
 are no longer ideas: step 2250 moved them to the record-chore note in [IDEAS](../IDEAS.md#step-2250--finnish-structure-redundancy-figures-and-the-lane-1-fold),
 because they check published numbers and predict nothing about the glyphs. Every entry is **unrun**.
 
-1. **I2247-6** — The binomial rung, all 1,600 maps of `x^n(x^{41}+a)`, under one declared naming with the 4/4 gate
+1. **I2247-6** (unrun) — The binomial rung, all 1,600 maps of `x^n(x^{41}+a)`, under one declared naming with the 4/4 gate
    (1–2 h, own freeze). Cheap enough to run whole, and a clean UNSAT is the first count-based exclusion below
    rank 2. No small fixed-point prefilter: one member fixes 42 labels.
-2. **I2246-1** — One shared value between two letter-moves kills every Latin-square description at once
+2. **I2246-1** (unrun) — One shared value between two letter-moves kills every Latin-square description at once
    (25 min, naming-free). The cheapest decisive structural check the 2246 fold produced.
-3. **I2246-15** — Parker fixed-label and cycle-type census: exactly one fixed label and one shared cycle type, or
+3. **I2246-15** (unrun) — Parker fixed-label and cycle-type census: exactly one fixed label and one shared cycle type, or
    the whole diagonally-cyclic family dies (25–30 min, naming-free). Same 25-minute price as the row above.
-4. **I2247-3** — Rédei by cycle type against a 27-letter alphabet (30 min, naming-free). Capacity, not language,
+4. **I2247-3** (unrun) — Rédei by cycle type against a 27-letter alphabet (30 min, naming-free). Capacity, not language,
    would be the refutation; cycles now known to reach 40.
-5. **I2244-11** — Kullback period scan at 83 labels over `p = 2…170` with a 1/83 null (1–2 h). The cheapest test
+5. **I2244-11** (unrun) — Kullback period scan at 83 labels over `p = 2…170` with a 1/83 null (1–2 h). The cheapest test
    that can still refute a short period.
-6. **I2247-4** — Rédei non-square branch only, 984 maps (45 min, naming-free). Cuts the Rédei screen by 62% with a
+6. **I2247-4** (unrun) — Rédei non-square branch only, 984 maps (45 min, naming-free). Cuts the Rédei screen by 62% with a
    published justification.
-7. **I2246-2** — Ratio cycle type: under the isolinear reading every ratio is a single 83-cycle (45–60 min). One
+7. **I2246-2** (unrun) — Ratio cycle type: under the isolinear reading every ratio is a single 83-cycle (45–60 min). One
    ratio with two cycles refutes isolinear without touching the naming.
-8. **I2243-1** — Fixed-label census, family by family (90 min, naming-free). A 20-fixed word does not kill every
+8. **I2243-1** (unrun) — Fixed-label census, family by family (90 min, naming-free). A 20-fixed word does not kill every
    short algebraic family, so the census must be read per family.
-9. **I2244-5** — Repeat-bias existence test against a no-near-identity state-machine null (1 h). Cheap, and it is
+9. **I2244-5** (unrun) — Repeat-bias existence test against a no-near-identity state-machine null (1 h). Cheap, and it is
    the only row that tests the no-double mechanism rather than a family.
-10. **I2244-2** — Return-distance ("hit") profile per candidate move (1–2 h). A minimum return distance of 2–6
+10. **I2244-2** (unrun) — Return-distance ("hit") profile per candidate move (1–2 h). A minimum return distance of 2–6
     would contradict every stateful story we hold.
-11. **I2247-5** — Degree-≤7 priced as maps: five degree-≤5 orbits plus `x⁷` (2 h, one naming). The conjugacy
+11. **I2247-5** (unrun) — Degree-≤7 priced as maps: five degree-≤5 orbits plus `x⁷` (2 h, one naming). The conjugacy
     comparison kills the whole one-variable algebraic corner at once.
-12. **I2244-12** — Halo test three to five glyphs past each window border (1–2 h). Tells a true shared state from
+12. **I2244-12** (unrun) — Halo test three to five glyphs past each window border (1–2 h). Tells a true shared state from
     a clocked step at the only place the two differ.
-13. **I2246-20** — Intercalate census per fit, 2×2 subrectangles (30 min per fit, naming-free). Separates a
+13. **I2246-20** (unrun) — Intercalate census per fit, 2×2 subrectangles (30 min per fit, naming-free). Separates a
     cyclic-like square from a random-like one with no naming at all.
-14. **I2244-15** — Bit-structure audit: does any partition of the 83 labels survive all eighteen relabellings
+14. **I2244-15** (unrun) — Bit-structure audit: does any partition of the 83 labels survive all eighteen relabellings
     (1–2 h). If one does, it is the first non-equality structure in the record.
-15. **I2243-3** — Conjugacy menu test against the degree-≤7 shape list (60 min, naming-free). A cycle type
+15. **I2243-3** (unrun) — Conjugacy menu test against the degree-≤7 shape list (60 min, naming-free). A cycle type
     outside the union removes that corner in one comparison.
-16. **I2246-14** — Parker θ fit from the 246 aligned pairs (3–5 h, CSP). The one compact non-isolinear family
+16. **I2246-14** (unrun) — Parker θ fit from the 246 aligned pairs (3–5 h, CSP). The one compact non-isolinear family
     that survives the 2246 reading.
-17. **I2244-16** — Depth-2 uniqueness arithmetic against the T-52 ladder (1 h). Bookkeeping that would stop a
+17. **I2244-16** (unrun) — Depth-2 uniqueness arithmetic against the T-52 ladder (1 h). Bookkeeping that would stop a
     whole class of "the windows pin the driver" claims.
-18. **I2244-7** — Polish-sheet analogue: align the eighteen windows at each relative shift and chain survivors
+18. **I2244-7** (unrun) — Polish-sheet analogue: align the eighteen windows at each relative shift and chain survivors
     (1–2 h). A fixed shift giving one cycle would be a real structure.
-19. **I2247-8** — Finnish double-letter budget: about 86 doubles expected in 1,027 letters, zero observed
+19. **I2247-8** (unrun) — Finnish double-letter budget: about 86 doubles expected in 1,027 letters, zero observed
     (30 min, no naming). A cheap denominator for every Finnish-plaintext story.
-20. **I2244-6** — Turing odds on equality-partition agreement (2–3 h). Most expensive of the twenty, but the only
+20. **I2244-6** (unrun) — Turing odds on equality-partition agreement (2–3 h). Most expensive of the twenty, but the only
     one that puts a calibrated score on the alignment count.
 
 Beyond twenty, in rough order: I2244-1 (in-depth divide-and-conquer, 2–3 h), I2247-1 (rank 2 at `2^25.47` with
