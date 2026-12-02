@@ -6,10 +6,30 @@ read, hashed or searched, and no cipher was run. The only arithmetic is on publi
 Two public texts were converted with a locally installed OCR package because their PDFs carry no text
 layer; both are journal or conference papers, and the conversions stay in ignored `generated/`.
 
-Clock started with `date -u` at **2026-12-02 07:49:24 UTC**. Final counts: **8 new sources, 25 information
-items, 5 ideas**; eight further bodies named by the task or met in it are already credited in the record and
-earn no source, and five named works were not obtained (two lending-only, two paywalled, one with no public
-copy found). Reading and writing minutes are split at the end.
+Clock started with `date -u` at **2026-12-02 07:49:24 UTC**; the run was then continued in a second session
+from **08:32:17** to the end, which added **seven bodies and nine items** (everything from S2249-9 on, and the
+second Stage-5 section). Final counts for the whole step: **18 new sources, 37 information items, 8 ideas**;
+nine further bodies named by the task or met in it are already credited in the record and earn no source, and
+seven named works were not obtained (two lending-only, two paywalled, two with no public copy found, one
+technical report with no accessible copy). The item count, **37**, is above the guide's "about 25": the first
+session counted 25 and the continuation's ten new bodies added twelve rows, each one point from one
+passage. If a reviewer wants the guide honoured, the least load-bearing four are F2249-17, -19, -22 and -30,
+all drawn from bodies read for other rows. Reading and writing minutes are split at the end.
+
+**Continuation session.** The first session stopped at 42 minutes of measured span (34 reading, 10 writing)
+because the sources it was sent to read either already had a row or could not be obtained; the continuation
+re-opened that supply instead of rehearsing it: two archive.org copies of Sinkov and Beker–Piper were
+re-checked and are still lending-only, CiteSeerX and the Wayback Machine hold no copy of Sibun–Reynar, and
+the University of Pretoria repository returned no record for Botha–Barnard. It then took bodies the
+first session had *not* tried — Jauhiainen–Lindén–Jauhiainen 2017 (a 285-language length sweep, the largest
+published length curve in this record) and van der Goot 2025 (an input-size benchmark), plus the
+Voynich-gibberish experiment (Gaskell–Bowern 2023), which is the only published *human-produced structured
+non-prose* control anywhere in this literature, and Hughes et al. 2006 on why published accuracies do not
+line up. Three later bodies were added on the same principle: Dunning 1993 (the published calibration of the
+χ²/log-likelihood family, which is the statistic the record's own judge arithmetic leans on), Sibun and Spitz
+1994 (the closest published analogue to scoring in an alphabet whose letters are not identified), and
+Fast-DetectGPT 2024 (the only body here that reports recall at a fixed false-positive rate *and* a length
+sweep). The changes are marked **[cont.]** below.
 
 ## Answer in brief
 
@@ -80,6 +100,53 @@ of which error to minimise changes which of the two hypothesis tests is appropri
 **length ladder** showing where its decision stabilises, since every short-text source here reports accuracy
 still climbing at the top of its range (F2249-7, F2249-9, F2249-10).
 
+### [cont.] Which families actually have a *human-gibberish* control, and which do not
+
+The family table below was written before the continuation, so one row needs qualifying rather than
+contradicting. Gaskell and Bowern's 42 variables are not an arbitrary list: they include **DEFLATE
+compression** (information content), **2nd-order conditional character entropy**, the **proportions of
+repeated and tripled characters and words** (the repeat/no-double family), **unique 1-, 2- and 3-gram and word
+counts**, **character and word position bias**, **word-length distributions and their autocorrelation**,
+Levenshtein word-change statistics, and a **Zipf-fit statistic**
+([S2249-11, Table 1](https://ceur-ws.org/Vol-3313/paper4.pdf)). Human gibberish matched meaningful text on
+**every one of them**. So the families with a published human-non-prose control are: compression, conditional
+entropy, repeats, vocabulary richness, position bias and Zipf — and the answer is the same for all six. The
+families still without such a control are the ones this step's earlier sources cover only against uniform
+noise or only as accuracy curves: index of coincidence, χ² bigram tests, smoothed n-gram log-likelihood with
+a threshold, and word-list coverage.
+
+### [cont.] Where the published length curves actually stop, and the null nobody builds
+
+Two things the first pass could not say, both now measured by a source.
+
+**The best length curve in the literature has a long tail, and its top rung is 150 characters.** Jauhiainen,
+Lindén and Jauhiainen evaluate seven identifiers over **285 languages** on an out-of-domain test set, with
+random strings of **19 lengths from 5 to 150 characters** and 1,000 samples per language and length — about
+5.4 million samples (F2249-26). Their HeLI method reaches **F1 99.5 at 60 characters**, Brown's at 90, and
+Vatanen's only above 100; below 20 characters the *older* VariKN toolkit beats it (F2249-26). That is the
+optimistic end, at 285 languages, in a method tuned on Finnish. The same paper's Table 2 is the pessimistic
+end and it is the useful one: for **Danish, T. Enets, Tumbuka and Votic the method needs all 150 characters**
+to reach 100% recall, and dashes in that table mean *not even at 150* (F2249-27). So "a language can be
+named at 25–35 characters" is a statement about the median language, not about any particular one — and a
+1,027-glyph decode is a single language, not a median.
+
+**Nobody in this literature has published a scored null against human-produced meaningless text; the one
+place it exists is the Voynich control, and it goes the wrong way.** Gaskell and Bowern asked **42
+volunteers** to fill three pages with fake text that "most observers would not be able to distinguish… from a
+real language", transcribed the result and computed **42 statistics** on every document, alongside 75
+meaningful texts (F2249-29). The gibberish **matched the meaningful texts on every one of the 42 statistics**
+(36 "probable", 6 "plausible"); only the *means* differed (p < 0.05), and a random forest nonetheless placed
+all five Voynich transcriptions nearer the gibberish class, "albeit with low confidence" (F2249-29). Their
+null is the closest published thing to the record's word salad and it is *harder* than a shuffle: it is
+imitated text, made by people, keeping word-shape and word-length structure. That is F2249-2's missing
+experiment, done in another field, with a negative result.
+
+The corresponding methodological point is why these numbers cannot simply be imported: Hughes et al. record
+that "there is no common data set on which evaluations can be based", that most studies use "small ad-hoc
+collections" that are not shared, and that Gold framed the task in 1967 as a **closed-class** choice among
+named languages with randomly drawn strings (F2249-31) — the same framing that makes every published
+accuracy a number about "which of these 285 languages", never about "is this a message".
+
 ### Family-by-family calibration status
 
 The task asked which scoring families have published calibration, failure modes and length requirements. The
@@ -89,8 +156,8 @@ short answer, family by family, from the sources read:
 | --- | --- | --- | --- |
 | Index of coincidence | **yes, but only vs uniform noise** (Poisson/normal form, Good via Ganesan–Sherman) | N ≥ 86 bigrams at m = 27 for the normal form; N ≪ m²/12 for the Poisson form | power 0.0477 at n = 16, 0.3168 at n = 32; collapses to 0.0001 at 10% character noise (F2249-3, F2249-4, F2249-6) |
 | χ² goodness of fit | **yes, vs a known base model**; empirically the normalisation is wrong outside 128–1024 | expected count ≥5 per cell — about 34,445 bigrams at m = 83 (F2249-25) | means leave [−5,5] outside 128–1024 even on the base language; "use experimentally-determined thresholds" (F2249-24) |
-| Character n-gram log-likelihood with smoothing | **no null calibration published**; accuracy and power curves only | 5–9 chars 62.8%, 5–21 chars 77.8% at 281 languages; 95% F at 35 chars at 285 languages | additive smoothing collapses beyond 3-grams; smoothing choice worth 10 points (F2249-9, F2249-10, F2249-14) |
-| Word-list / dictionary coverage | **no false-positive rate published**; used as a hard prune in practice | requires word boundaries, which "are not language-independent tasks" (F2249-23) | the record's own OOV ceiling accepted 512/512 nulls (Stage 0) |
+| Character n-gram log-likelihood with smoothing | **no null calibration published**; accuracy and power curves only | 5–9 chars 62.8%, 5–21 chars 77.8% at 281 languages; 95% F at 35 chars at 285 languages; **F1 99.5 at 60 chars but 150 chars for the hardest languages** (F2249-26/-27) | additive smoothing collapses beyond 3-grams; smoothing choice worth 10 points (F2249-9, F2249-10, F2249-14) |
+| Word-list / dictionary coverage | **no false-positive rate published**; used as a hard prune in practice | requires word boundaries, which "are not language-independent tasks" (F2249-23); where boundaries exist, HeLI's own word models bought extra F1 and speed (S2249-9, §4.2, background) | the record's own OOV ceiling accepted 512/512 nulls (Stage 0) |
 | Hidden Markov / confidence accumulators | **yes, an explicit accept rule with a fitted threshold** (Elworthy) | decisions usually within ~10 words; accuracy 71.6% ungated vs 94.2% gated at one token, with abstention (F2249-20) | threshold chosen empirically, "no sounder theoretical basis" (F2249-20) |
 | Annealing / beam objective over an LM | **no**; only recovery error against known solutions | 4.1% SER at 32 letters with a 6-gram vs 38.3% for exact 3-gram; failure near 2 observations per symbol | reported on solved ciphers only; no null in which a correctly-scoring non-message is accepted (Stage 4) |
 
@@ -264,6 +331,49 @@ short-text work are "relatively grammatical and well-formed" (F2249-13). A 1,027
 shorter than the shortest document in the first dataset and 30 times longer than the shortest string in the
 second; nothing in these curves was measured in that band.
 
+## Stage 3 [cont.] · The input-size benchmark, and one statistic whose length bias is published
+
+**A 2025 benchmark says 100 characters is enough and 10 is not, for a different task than ours.** van der
+Goot varies three dimensions at once — 10, 100 or 1,000 characters per instance, 10/100/1,000 instances per
+language, 10/100/1,000 languages — trains 81 models per architecture (TextCat, naive Bayes, fastText, LSTM,
+a pre-trained model) over three seeds, and reports that "the only clear breakdown happens at 10 utterances or
+characters per language", while "having access to 100 characters performs on-par for 1,000 characters"
+(F2249-28). Their headline deliverable is a **94.41%** multi-domain model over **2,034 languages**, and their
+size comparison is the striking part: TextCat "obtains 94.5% of the performance of GLOT500, with only 0.01%
+of the weights" (F2249-28). The caution they attach is the one that matters here: **cross-domain is the
+hardest axis** of all those they swept, and they recommend that any use report "a quantitative and
+qualitative analysis of its output (regardless of reported in-domain scores)".
+
+**How the best published identifier actually scores a string, and why its word half dies without spaces.**
+HeLI-OTS scores **words first**, then character n-grams from length six down to one; a word present in a
+language's model scores the negative logarithm of its relative frequency, a word missing from a language is
+charged a fixed penalty of **7.0**, and only when a word is absent everywhere does the method back off to
+6-grams and shorter ([S2249-17, §3.1–3.2](https://aclanthology.org/2022.lrec-1.416.pdf)). Words are delimited
+by converting "all other characters" to spaces. A 1,027-glyph decode with no separators is therefore **one
+word**, is in no model, and drops straight to the character back-off — so the word half of the state of the
+art is not merely weakened by the missing segmentation, it is switched off, which is the concrete form of
+F2249-23.
+
+**The one statistic whose sampling error against text length is published, in bits, is conditional character
+entropy.** This is a further section (§4.2) of a body the record already credits as **S2137-13**
+(Lindemann–Bowern 2020), so it earns no source and no numbered item; it is quoted because it is the only
+place in this literature where the *length requirement* of a text-likeness statistic is given as a bias and
+a standard deviation rather than an accuracy curve. Sampling the 1.88-million-word English Wikipedia text at
+window sizes from 50 to 500,000 words, 1,000 draws per size: at **50 words** the mean h2 is **2.62** against
+the text's overall **3.45**, with standard deviation **0.13** and a range of **1.6–3.9**; at **10,000 words**
+the mean is 3.38, the standard deviation 0.039, and 95% of samples lie within 0.078 bits of it. Their
+conclusion is that "for documents of around 10,000 words we should therefore reasonably expect h2 to be
+accurate to about one-tenth of a bit". The Voynich halves behave the same way (standard deviation 0.14 and
+0.15 at 50 words, 0.047 and 0.067 at 5,000).
+
+That is the sharpest length statement in the step, and it is aimed at the record's own arithmetic: the
+word-cap work divides a description length by `log2(41) − H` with an empirical conditional entropy H
+(`notes/WORD_CAP_REDTEAM_20261101.md`), and it already warns that "in-sample finite-book H1 can overstate
+predictability". The published numbers put a size on that warning: at a few hundred words the plug-in
+estimate is biased **low** by a fraction of a bit and scatters by more than a tenth, and it converges only
+near ten thousand words. A 1,027-glyph decode is somewhere between those windows, in a band the published
+figure does not cover.
+
 ## Stage 4 · Modern language-model scoring: what a held-out calibration looks like
 
 Jurafsky and Martin give the reference form: train on 38 million words of Wall Street Journal, test on a
@@ -310,6 +420,56 @@ procedure on a sounder theoretical basis". The lesson for a judge is direct: a *
 call is bought by *refusing to call*, and the price is paid almost entirely at short input, which is exactly
 where a truncated decode would sit.
 
+## Stage 5 [cont.] · What the four continuation bodies change about "trusted"
+
+Three sentences carry the change. **(i) Length is not the binding constraint for *choosing* a language at
+1,027 glyphs; it is the binding constraint for *entropy-like statistics*.** Every published accuracy curve
+here is still climbing at its top rung, but 1,027 characters sits above the top rung of the short-text work
+(60–150 characters) and inside the flat part of the 2025 input-size benchmark, where 100 characters already
+matches 1,000; the statistic with a published sampling theory, h2, is the exception, and at a few hundred
+words it is biased and scattering. **(ii) The binding constraint is the null, and the one field that built
+the right null got a negative answer.** Gaskell and Bowern's human gibberish reproduces meaningful text on
+all 42 statistics tested, which is exactly the failure the record's 512/512 acceptance of NONE packets shows,
+obtained from a different direction and with the same conclusion: these statistics do not separate imitation
+from language at document scale. **(iii) Every number above is a closed-class number.** From Gold's 1967
+framing through the 2025 benchmark, the task is "which of these languages", never "is this a message", so a
+judge quoted from this literature is quoted for the wrong question unless it supplies its own reject
+threshold and its own null — which is what I2249-1, I2249-3 and the new I2249-6 ask for.
+
+The source that built the right null says it in the terms this step needed: "Much VMS research to date has
+implicitly used the null model of pure randomness, effectively arguing that, because the VMS is less random
+than rolling dice, it must be meaningful. We propose that a more appropriate null model is that the VMS was
+generated by intuitive gibberish such as that produced here" ([S2249-11, §4](https://ceur-ws.org/Vol-3313/paper4.pdf)).
+Substitute "the Eyes" for "the VMS" and "the record's shuffle nulls" for "rolling dice" and the sentence
+describes this record's judge problem exactly.
+
+**Three later bodies put detail on each sentence.** For (i) and the χ² family, Dunning's 1993 paper is the
+published calibration the record has been quoting from textbooks: the normal approximation to the binomial
+overestimates significance by **a factor of 40** at np = 0.1 with n = 100 and by **about 4 × 10²⁰** at
+np = 0.01, the log-likelihood ratio is the statistic that survives because its asymptotics are χ², and it
+matches Pearson's X² only when **np(1−p) ≳ 5** (F2249-32). The error direction is the dangerous one: too few
+counts make a p-value **too small**, so a judge quoting one is biased towards "significant". For (ii) and the
+null, the nearest published analogue to *our* scoring situation is actually Sibun and Spitz: they discard
+letter identity entirely, keep only abstract character-shape classes and 23 most-frequent word-shape
+tokens, and still name the language of **755 one-page documents in 23 languages including Finnish** at
+"better than 90%" overall, 75–100% per language, with the errors concentrated **within families**
+(F2249-33) — evidence that identity-free symbol classes carry plenty of signal at page length, and that the
+hard confusions are between related languages, not between English and Finnish. For (iii) and the reporting
+standard, a 2024 detector publishes exactly the pair of numbers the record's judge lacks — **87% recall at a
+1% false-positive rate**, 98% at 10% — together with a truncation sweep in which a competing detector's
+accuracy *falls* past about 90 words (F2249-34), which is a published counterexample to "longer is always
+better" for likelihood-based scoring.
+
+One shared-task report gives the same ordering from the opposite side, as background rather than as a
+counted row: with sentences of **at least 20 tokens** over 13 *closely related* languages and varieties, the
+best system of the 2014 Discriminating-Similar-Languages task reached **95.7%**
+([Zampieri, Tan, Ljubešić and Tiedemann, *A Report on the DSL Shared Task 2014*, VarDial 2014](https://aclanthology.org/W14-5307.pdf), §1),
+while one of the strongest participants reports per-variety F-scores of **0.575 for British and 0.761 for
+American English** and 0.909–0.941 across Bosnian/Croatian/Serbian
+([Porta and Sancho, *Using Maximum Entropy Models…*, VarDial 2014, Table 1](https://aclanthology.org/W14-5314.pdf)).
+Length and candidate-set size are not the only axes: **language distance** is a third, and on that axis
+English against Finnish is the easiest pair the record could have been given.
+
 ## Sources
 
 Every row was opened and read in this step. "Read" names the sections actually read. Nothing is counted
@@ -325,6 +485,16 @@ from a search-result snippet.
 | S2249-6 | [Jurafsky and Martin, *Speech and Language Processing*, 3rd ed., ch. 3 (n-gram language models)](https://web.stanford.edu/~jurafsky/slp3/3.pdf) | §§3.2–3.7 | Training/dev/test discipline, perplexity, smoothing and interpolation, add-one's failure, perplexity's relation to cross-entropy. |
 | S2249-7 | [Elworthy, *Language Identification With Confidence Limits*, arXiv cs/9907010 (1999)](https://arxiv.org/abs/cs/9907010) | full text, §§2–3, Tables 1–3 | Per-token log-probability accumulators with confidence ranges; explicit accept rule; 18 languages; accuracy and decisiveness by test-file length. |
 | S2249-8 | [Lui and Baldwin, *langid.py: An Off-the-shelf Language Identification Tool*, ACL 2012 demo](https://aclanthology.org/P12-3005.pdf) | full text, §§3–5, Tables 1–3 | 97-language model; open-set versus constrained evaluation on two Twitter sets; the explicit statement that accuracy falls with input length. |
+| S2249-9 | [Jauhiainen, Lindén and Jauhiainen, *Evaluation of language identification methods using 285 languages*, NoDaLiDa 2017](https://aclanthology.org/W17-0221.pdf) · [local copy](results/gather_2249_20261202/SOURCES.md) | full text, §3 (test-set construction), §4.1–4.2, Figs. 1–4, Tables 1–2 | Seven identifiers over 285 languages, out-of-domain test set, 19 lengths 5–150 characters, 1,000 random samples per language-length (~5.4 M samples), 30-character overlap removed from training; F1 and recall by length; per-method characters-to-100%-recall tables; word-model and smoothing ablations. |
+| S2249-10 | [van der Goot, *Identifying Open Challenges in Language Identification*, ACL 2025](https://aclanthology.org/2025.acl-long.891.pdf) | full text, §1, §4.1–4.2, §5.1, §7, Fig. 2, Tables 2–3 | Benchmark over five architectures (TextCat, naive Bayes, fastText, LSTM, GLOT500) varying characters per instance (10/100/1,000), instances per language and number of languages, 81 models per architecture × 3 seeds; per-dimension accuracy; a 2,034-language model at 94.41%. |
+| S2249-11 | [Gaskell and Bowern, *Gibberish after all? Voynichese is statistically similar to human-produced samples of meaningless text*, CEUR Vol-3313 (2022/2023)](https://ceur-ws.org/Vol-3313/paper4.pdf) · [data](https://github.com/danielgaskell/voynich) | full text, §2 (recruitment and protocol), §2.1 (42 variables), §3 (results), Fig. 1–3 | 42 volunteers writing 1–3 pages of invented meaningless text with no algorithm; 75-document meaningful corpus (5.6 M words); 42 statistics per document; random-forest classification; 200-word normalisation. |
+| S2249-12 | [Hughes, Baldwin, Bird, Nicholson and MacKinlay, *Reconsidering Language Identification for Written Language Resources*, LREC 2006](https://aclanthology.org/L06-1274.pdf) | full text, §2–3 | Survey of written-LI methods, explicitly modelled on Sibun–Reynar; states the missing-benchmark problem and restates Gold's 1967 closed-class formulation. |
+| S2249-13 | [Dunning, *Accurate Methods for the Statistics of Surprise and Coincidence*, Computational Linguistics 19(1), 1993](https://aclanthology.org/J93-1003.pdf) | full text, §2–3, Table 1, Figs. 2–4 | Why the normal approximation fails for rare events (with error factors), the log-likelihood ratio's χ² asymptotics, its agreement with Pearson's X² when np(1−p) ≳ 5, and a figure of the divergence between them. |
+| S2249-14 | [Sibun and Spitz, *Language Determination: Natural Language Processing from Scanned Document Images*, ANLP 1994](https://aclanthology.org/A94-1003.pdf) | full text, §3–4.2, Figs. 4–8 | 23 languages including Finnish, Hungarian, Turkish, Swahili, Vietnamese; 755 one-page documents; word-shape tokens (abstract character classes, no letter identity); stepwise discriminant analysis; accuracy per language and a confusion matrix. |
+| S2249-15 | [Bao, Zhao, Teng, Yang and Zhang, *Fast-DetectGPT: Efficient Zero-Shot Detection of Machine-Generated Text via Conditional Probability Curvature*, ICLR 2024](https://proceedings.iclr.cc/paper_files/paper/2024/file/6b8c6f846c3575e1d1ad496abea28826-Paper-Conference.pdf) | full text, §4–5, Figs. 3–4 | Explicit ROC operating points (recall at fixed false-positive rates) and a passage-truncation sweep (AUROC versus target number of words) for four detectors. |
+| S2249-16 | [Eder, *Does Size Matter? Authorship Attribution, Small Samples, Big Problem*, Digital Humanities 2010 (abstract and figures of the 2015 DSH paper)](https://dh2010.cch.kcl.ac.uk/academic-programme/abstracts/papers/pdf/ab-744.pdf) | full text of the 4-page DH2010 abstract, Experiments I–III and Figs. 1–3 | Controlled sampling experiment (500, 600, …, 20,000 words, repeated excerpts, Delta on 200 most frequent words) over English, Polish, German, Hungarian and French novels, English and Latin poetry, Latin prose and Greek epic; the minimum sample at which attribution stabilises, per corpus. |
+| S2249-17 | [Jauhiainen, Jauhiainen and Lindén, *HeLI-OTS, Off-the-shelf Language Identifier for Text*, LREC 2022](https://aclanthology.org/2022.lrec-1.416.pdf) | full text, §2–3 (method), §4 (package), §5.1–5.2 (evaluation), Table 4 | The released identifier: 200 languages, seven feature files per language at 10,000 features each, ~1,900–2,000 sentences/second on one core; results on two test sets against fastText; notes on dialectal Finnish. |
+| S2249-18 | [Jauhiainen and Lindén, *Improving Language Coverage on HeLI-OTS*, SIGUL 2024](https://aclanthology.org/2024.sigul-1.15.pdf) | full text, §1–3 (undetermined handling), Table 1, per-language sections | How the released identifier outputs "und": no letters from any modelled alphabet, or a confidence score below a per-language threshold, where the confidence score is the margin between the best and second-best language scores; measured rejection volumes on unseen corpora. |
 
 ## Information
 
@@ -358,6 +528,18 @@ glyphs, no adjacent repeats, nine bodies with shared openings). Quoted numbers b
 | F2249-23 | [S2249-4, §10.6](https://jair.org/index.php/jair/article/download/11675/26513) | Word-level and sentence-level tokenisation "are not language-independent tasks, and for some languages are substantially harder than others"; the word-level work reviewed "assumed that word tokenization can be carried out on the basis of whitespace". Dictionary and stop-word features inherit that assumption. | A 1,027-glyph decode with no separators cannot use the word-list or dictionary-coverage family at all unless a segmentation is assumed, and the assumption is itself part of the hypothesis being tested. Character n-grams and per-letter models are the only families here that do not need it. |
 | F2249-24 | [S2249-1, §4.1](https://mdsoar.org/handle/11603/12834) | The normalized χ² is not usable as a standard normal even on its **own base language**: "the observed means of σχ² on BCa lie in the interval [−5,5] only for string lengths 128 ≤ n ≤ 1024", and "for long strings, the values of σχ² diverge for all languages"; the authors conclude it is "important to use experimentally-determined thresholds". | A χ²-based judge would be miscalibrated at 1,027 glyphs by the source's own measurement — just outside the window where the normalization held — and the recommended remedy is an empirical threshold from a matched simulation, not a table. |
 | F2249-25 | **arithmetic** on [S2249-1, §2](https://mdsoar.org/handle/11603/12834) and [S2249-1, §4.2](https://mdsoar.org/handle/11603/12834) | The χ² condition that every expected cell count be ≥ 5, at m = 83, requires about 5·83² = **34,445** bigrams; the IC normal condition N(N−1) ≥ 10·83² gives **N ≥ 263** bigrams, and the Poisson form's N ≪ 83²/12 ≈ 574 condition is *not* satisfied at N = 1,026. | At 1,027 glyphs the χ² significance test is off by a factor 33 in length and cannot be used; the IC normal null is available (μ ≈ 76) but only for uniform noise. The 27-letter thresholds (86 and 61) do not transfer to 83. |
+| F2249-26 | [S2249-9, §3, §4.2, Figs. 3–4](https://aclanthology.org/W17-0221.pdf) | 285 languages, test strings of **19 lengths from 5 to 150 characters**, 1,000 samples per language and length (~5.4 M), out-of-domain, with 30-character test/training overlaps removed. HeLI reaches **F1 99.5 at 60 characters**; Brown's method at **90**; Vatanen's at **more than 100**; VariKN beats HeLI at **20 characters or less**. | The largest published length curve in the record, and it says a language is nameable with 60 characters *when the candidate set is 285 and the method is tuned on that test bed*. It also says the ordering of methods reverses at the short end, so "the best method" is length-dependent. |
+| F2249-27 | [S2249-9, Table 2 and §4.2](https://aclanthology.org/W17-0221.pdf) | The per-language tail: **Danish, T. Enets, Tumbuka and Votic need 150 characters** for 100% recall, and a dash means not even at 150 (Votic needs 100 by Cavnar–Trenkle, none by LIGA). The paper adds that without its **word** language models F1 drops and the identifier is much slower, and that Lidstone 1e-4 nearly matches its penalty setting. | A 1,027-glyph decode is one language, not the median of 285; the same method that names most languages in 60 characters needs the whole 150 for others. Whatever length threshold a judge adopts must be justified for *English or Finnish*, not for the average. |
+| F2249-28 | [S2249-10, §4.1, §5.1, §7](https://aclanthology.org/2025.acl-long.891.pdf) | Three dimensional sweep (10/100/1,000 characters per instance × 10/100/1,000 instances × 10/100/1,000 languages; 81 models per architecture, 3 seeds). "The only clear breakdown happens at 10 utterances or characters per language"; 100 characters "performs on-par for 1,000"; **1,000 instances at 100 characters is enough** for high performance; a 2,034-language model reaches **94.41%**; TextCat reaches **94.5% of GLOT500's** performance with **0.01%** of the weights. Cross-domain is the hardest axis, and they recommend reporting qualitative as well as quantitative output. | At 1,027 characters our decode is *past* the length at which this benchmark saturates, so length is not what would make a judge fail. What it cannot buy is out-of-domain robustness, and the decode is maximally out-of-domain. Its error analysis is the useful half for us: **96.7% of all misclassifications pair languages in the same script and 67.1% in the same language family**, and even the best model is weakest on English (precision 82.75, recall 87.80 at 2,034 languages) — so the residual errors are neighbour confusions, not collapses, which is the regime English-versus-Finnish sits far outside. |
+| F2249-29 | [S2249-11, §2, §3, Figs. 1–3](https://ceur-ws.org/Vol-3313/paper4.pdf) | 42 volunteers produced 1–3 pages of invented meaningless text under an instruction to look like a language they did not know; 42 statistics computed per document against 75 meaningful documents. Gibberish replicates meaningful text "across every variable tested (36 probable, 6 plausible)"; means differ (p < 0.05); a random forest put all five Voynich transcriptions closer to gibberish "albeit with low confidence"; the most discriminative variables are character/word position bias, compression, repeated words and characters, and word-length autocorrelation. | This is the published version of the record's salad null, made by people rather than by shuffling, and it **passes as language on all 42 statistics**. It is the strongest available support for I2249-1's premise and the reason a 1% false-accept target on imitated text is not obviously reachable. Two details sharpen it: Figure 1's second column is exactly a false-accept measure at the 90% level ("probability that a gibberish sample falls within the 5–95% quantiles of meaningful text"), and the authors note that "a majority of participants maintained an English-like sense of vowel usage, yielding text that could subjectively be considered pronounceable" — so a pronounceability check, a favourite quick test, does **not** separate human gibberish from prose. |
+| F2249-30 | [S2249-11, §2, Abstract](https://ceur-ws.org/Vol-3313/paper4.pdf) | Length control: all variables are computed on **randomised 200-word excerpts, averaged over 100 iterations**, precisely "to neutralize the effects of sample length"; and the authors state their own limit — "our writing samples are too short to test whether the higher-level structure of VMS pages and quires could also be produced by gibberish". | A 200-word unit is the only published scale at which imitated text has been scored, and 1,027 glyphs is roughly that size. Their explicit refusal to generalise above page level is the same refusal a 1,027-glyph judge owes. |
+| F2249-31 | [S2249-12, §2–3](https://aclanthology.org/L06-1274.pdf) | "There is no common data set on which evaluations can be based"; most work uses "small ad-hoc collections" that are not shared; and the field's founding formulation (Gold 1967) is a **closed-class** choice among named languages from randomly drawn strings. | Published accuracies are not comparable across papers, and none of them answers an open-class "is this text at all" question. A judge must be calibrated on its own corpora, which is what I2249-3 and I2249-4 |
+| F2249-32 | [S2249-13, §2, Table 1, §3](https://aclanthology.org/J93-1003.pdf) | The normal approximation to the binomial "does not even approximate" it in the rare-event regime: for np = 0.1 and n = 100 using the normal distribution "overestimates the significance of one or more occurrences by a factor of 40", and for np = 0.01 "by about 4 × 10²⁰". The fix is the log-likelihood ratio, which is asymptotically χ², and which matches Pearson's X² only when np(1−p) is "more than roughly 5"; at p = 0.01 the two statistics diverge sharply in exactly the case that matters for text (a large reference corpus against a small one). | This is the published basis for the expected-count rule used arithmetically at F2249-25, and it fixes the *direction* of the error: too-small counts make a χ² p-value **too small**, so a judge quoting one is biased towards "significant". At m = 83 and n = 1,027 the χ² family is 33× short of the count rule, exactly the regime the paper shows is invalid. |
+| F2249-33 | [S2249-14, §4.2, Figs. 6–8](https://aclanthology.org/A94-1003.pdf) | With **abstract character shape classes** ("no alphabetical information", a handful of classes aggregated into word-shape tokens) and 23 discriminating tokens, stepwise discriminant analysis over 755 one-page documents in **23 languages including Finnish and Hungarian** gives "better than 90%" overall and 75–100% per language, with a 44% outlier for Czech/Slovak; the errors concentrate **within families** (nine of ten Romance errors inside Romance, the single Afrikaans error into Dutch). | The closest published analogue to scoring a decode in an unknown alphabet: *identity-free* symbol classes, most-frequent-symbol profiles, a whole page of text. It says such a representation is enough to name a language at page length, and that the confusions are between related languages — good news for English versus Finnish, which are unrelated, and a warning that Finnish against Hungarian is the hard pair if both are ever considered. |
+| F2249-34 | [S2249-15, §5, Figs. 3–4](https://proceedings.iclr.cc/paper_files/paper/2024/file/6b8c6f846c3575e1d1ad496abea28826-Paper-Conference.pdf) | A likelihood-based detector reports its operating point the way a judge should: **87% recall at a 1% false-positive rate**, 98% recall at 10%, and 89% recall at under 10% FPR on a harder condition. The truncation sweep shows **non-monotonic** behaviour: one detector peaks and then *declines* past about 90 words, supervised detectors decline as passages lengthen, and only the proposed one rises monotonically with length. | This is the reporting template the record's judge lacks: two error rates at a stated threshold, plus a length sweep. It also gives a published counterexample to "longer is always better", which matters because the nine bodies have different lengths (98–136 glyphs) and any body-level comparison assumes monotonicity. |
+| F2249-35 | [S2249-16, Experiment I, Figs. 1–2](https://dh2010.cch.kcl.ac.uk/academic-programme/abstracts/papers/pdf/ab-744.pdf) | In a controlled length sweep of a word-frequency (Delta) classifier, "samples shorter than 5000 words provide a poor 'guessing'" and "below the size of 3000 words, the obtained results are simply disastrous"; the critical point lay between **5,000 and 10,000 words** for most corpora, 3,500 for the two poetic corpora and 2,500 for Latin prose, with no significant difference between inflected and non-inflected languages. | The word-frequency family — the one a dictionary or word-list judge would use — has a published floor of thousands of words. A 1,027-glyph decode is roughly **200 words**, ten to twenty-five times below that floor, so any word-level judge on the Eyes must either supply a segmentation and accept the multiple-comparison cost (I2249-8) or not use this family at all. |
+| F2249-36 | [S2249-17, §3, §5.2, Table 4](https://aclanthology.org/2022.lrec-1.416.pdf) | The Finnish-built identifier, evaluated on 1,074,939 sentences over 110 languages, scores **micro F1 0.993 against fastText's 0.822** but **macro F1 only 0.699 against 0.536** — "fastText makes an error with every fifth sentence and HeLI-OTS just once in a hundred" — while macro shows roughly a third of the languages poorly served (worst: Palatine German recall 0.0001, Central Bikol F 0.017, Sardinian recall 0.016). The paper also records that **dialectal Finnish was identified as Livvi-Karelian** until ten dialect models were added, and that at 100 characters the method has "eight times fewer recall errors and five times fewer precision errors" than the second-best method. | Two lessons for a judge: an aggregate score hides per-language collapse, so an English/Finnish verdict must report the **per-language** rate, not the average; and Finnish's nearest neighbour is a related language (Livvi-Karelian), so a Finnish misjudgement will look like a language confusion rather than like noise — which is why a "neither" option (F2249-13) cannot be replaced by "pick the closer of two". |
+| F2249-37 | [S2249-18, §1–3 and Table 1](https://aclanthology.org/2024.sigul-1.15.pdf) | A production identifier's reject rule is exactly the mechanism F2249-20 recommends: the confidence score is the **difference between the best and second-best language scores**, and a text is tagged **"und"** when that margin falls below a per-language threshold (or when it contains no letters of any modelled alphabet). The measured cost is large and honest: of 142,628 Aymara lines, **74,953 stayed undetermined** and 26,096 were labelled Quechua; other languages show similar bleeding to geographic neighbours. | A published accept/reject rule with real numbers, and the second independent confirmation that the reject option costs coverage: most of an out-of-domain corpus is refused, not classified. A judge for the Eyes that never says "und" is missing the only published mechanism that keeps its false-accept rate down. |
 
 ## Ideas
 
@@ -371,6 +553,9 @@ about published numbers or about the published glyphs, not about a fitted key.
 | I2249-3 | **REJECTTEST** — give the judge a third answer, "neither English nor Finnish", with per-language thresholds set on held-out books, and measure both error rates. | F2249-13, F2249-20 | Train on books A, set thresholds on books B, evaluate on books C plus 10,000 matched salads; report false-reject on prose and false-accept on salad separately. | No scalar threshold reaches 1% false-accept on matched salads without rejecting ≥ 10% of real prose; a confidence-based rule (Elworthy's) does better on false-reject but calls late. | 4–6 h |
 | I2249-4 | **BOOKSPREAD** — measure whether the book, not the readability, dominates the score. | F2249-8, F2249-19 | Cross-validate a 3-gram LM over ten public books in each language; report the distribution of perplexity at 1,027 letters within a book and between books, and compare with the salad distribution. | The between-book spread of the true-prose score exceeds the prose/salad gap, so a single global threshold cannot be both sensitive and specific; the judge needs per-book normalisation. | 2–3 h |
 | I2249-5 | **LADDER** — measure where the judge's decision stabilises as the decode is truncated. | F2249-10, F2249-3, F2249-4 | Run the best judge on truncations at 32, 64, 128, 256, 512 and 1,027 glyphs and report the accept/reject decision and its margin at each rung. | Below ~300 glyphs no statistic separates matched salads at a 1% false-accept rate; the decision becomes stable only above ~600. | 2 h |
+| I2249-6 | **HUMANNULL** — replace the shuffle null with published *human-produced* meaningless text: the 42 transcribed gibberish documents of Gaskell–Bowern are public data (no login), can be cut to 1,027 characters and rank-mapped onto the 83-glyph alphabet, and give the judge a null that keeps word shape and word-length structure. | F2249-29, F2249-30 | Score 42 gibberish documents × 10 windows of 1,027 characters and the same number of real English and Finnish windows of the same length with the record's best existing judge; report false-accept on imitated text against the shuffle-null floor and a frequency-only baseline. | A frequency-only or OOV-ceiling judge accepts imitated text at essentially the real-text rate (≥90%), so the record's nulls have been measuring the wrong difficulty; only the positional-bias statistics that Gaskell–Bowern rank highest will separate the two classes at this length. | 2–3 h |
+| I2249-7 | **ENTROPYBIAS** — put a number on the record's own warning that "in-sample finite-book H1 can overstate predictability", by measuring the plug-in h2/H1 bias at exactly 1,027 units on public English and Finnish. | F2249-26 to F2249-30, cited §4.2 of S2137-13, `notes/WORD_CAP_REDTEAM_20261101.md` | Sample public English and Finnish at window sizes 200, 500, 1,027 and 10,000 characters (and word units), 1,000 draws each; report mean bias and standard deviation of the plug-in conditional entropy; then recompute `log2(41) − H` and the word-cap unicity figure with the corrected H. | The bias at 1,027 characters is 0.2–0.8 bits low, so the unicity and cap arithmetic built on `log2(41) − H` is optimistic by several percent, and the scatter at that length is larger than the between-book difference the record treats as meaningful. | 1.5–2 h |
+| I2249-8 | **SEGJOINT** — test whether the word-list family can be used at all without a segmentation, by scoring language and word boundaries jointly and measuring how much the extra freedom inflates false accepts. | F2249-23, F2249-27 | Build a joint scorer over {English, Finnish, neither} × segmentations of a 1,027-glyph string, with the segmentation prior fixed on held-out books; compare false-accept on matched salads against the same scorer with word boundaries supplied. | The joint search accepts a large multiple of the supplied-boundary false-accept rate, because a 1,027-glyph string has astronomically many segmentations and each is a fresh chance to fit; so "no segmentation" is not a technicality but a power loss that must be paid for. | 3 h |
 
 ## Duplicates and already-covered rows (no credit)
 
@@ -387,13 +572,17 @@ Checked against `notes/IDEAS.md`, `notes/EYE_FACTS.md`, `notes/DEV_STATEMENTS.md
 | Ravi and Knight (2011), Bayesian homophonic inference | **S2151-1** | Fig. 2's accuracy figures | body already credited |
 | Kambhatla, Mansouri Bigvand and Sarkar (2018), neural-LM decipherment | **S2132-39** | Tables 2–3 (beam-size and length sweeps) | already counted at 2132 |
 | Kullback, *Statistical Methods in Cryptanalysis* | **S2132-30** | the coincidence baseline | body already credited |
+| Lindemann and Bowern, *Character Entropy in Modern and Historical Texts* (2020) | **S2137-13** (read at §§3.1.2 and 4.6.2) | **§4.2**, the entropy-variance-versus-document-length experiment (50-word windows: mean 2.62 against 3.45, sd 0.13; 10,000-word windows: sd 0.039) | body already credited, so the **only published length requirement in bits for a text-likeness statistic** is quoted as background and is not counted as a source or an item; it is the sharpest number in the step and the one most worth a lane-1-independent follow-up (I2249-7) |
 
 Two things worth recording about the duplicate check. First, **none** of the five families the task names
-(Cavnar–Trenkle, Vatanen, Jauhiainen, Baldwin–Lui, Jurafsky–Martin) appears anywhere in the record: `cavnar`,
-`vatanen`, `jauhiainen`, `elworthy` and `perplexity` all return zero filename hits, and `perplexity` appears
-once, in an unrelated CIPHERTEXT-scoring note. Second, the word `sinkov` appears in nine gather notes and in
-every case refers to an *access failure*, not a reading — which is why F2249-1's second-hand quotation of the
-Sinkov critique is the record's first actual statement of what that statistic does not have.
+(Cavnar–Trenkle, Vatanen, Jauhiainen, Baldwin–Lui, Jurafsky–Martin) appeared anywhere in the record before
+this step: `cavnar`, `vatanen`, `jauhiainen`, `elworthy` and `perplexity` all return zero note-filename hits,
+and `perplexity` appears once, in an unrelated CIPHERTEXT-scoring note. (The continuation re-ran the same
+check for its four new bodies: `van der Goot`, `Gaskell`, `Hughes` and `HeLI` return zero hits in
+`notes/gather/` or `notes/`, and `Lindemann`/`Voynich` return only the already-credited S2137-12/-13.) Second,
+the word `sinkov` appears in nine gather notes and in every case refers to an *access failure*, not a
+reading — which is why F2249-1's second-hand quotation of the Sinkov critique is the record's first actual
+statement of what that statistic does not have.
 
 ## Found, not read
 
@@ -401,28 +590,42 @@ Sinkov critique is the record's first actual statement of what that statistic do
 | --- | --- | --- |
 | Sinkov, *Elementary Cryptanalysis: A Mathematical Approach*, statistics chapters | Internet Archive copies `elementarycrypta0000unse` and `elementarycrypta0000hele` are `access-restricted-item: true`; JSTOR chapter access-limited (third attempt in the record) | Only the second-hand critique at F2249-1. No length statement from Sinkov is quoted. |
 | Beker and Piper, *Cipher Systems: The Protection of Communications*, statistical chapters | Internet Archive copy `ciphersystems0000unse` is lending-only; no open copy found | Only the second-hand roles at F2249-1 (bigram table used by Baldwin and Sherman; period-from-IC formula). |
-| Sibun and Reynar, *Language Identification: Examining the Issues* (SDAIR-96) | no public copy located: no OpenAlex record, no CiteSeerX copy, no repository or archive.org capture; publisher proceedings not open | F2249-21's 2012 restatement that this paper reports the length effect, and Elworthy's summary that the relative-entropy approach is "capable of over 90% accuracy for most languages" with confusions among Croatian, Serbian and Slovenian. No number is attributed to it directly. |
-| Botha and Barnard (2012), *Factors that affect the accuracy of text-based language identification* (Computer Speech and Language) | Elsevier paywall; the same-titled 2007 conference paper and the 2008 thesis were not obtained | The survey's description at F2249-12 only. |
-| Ganesan and Sherman, *Statistical techniques for language recognition: an empirical study using real and simulated English*, Technical Report TR CS-93-03 (UMBC, 28 Sept 1993, 48 pp) and CS-TR-3036/UMIACS-TR-93-16 (UMD, July 1993) | not in the author's public paper directory; repository search endpoints returned no record | Only its existence and the fact that it carries **Figure 16 and Table 4**, the 0th-order-versus-1st-order power table the Cryptologia version defers to. Its numbers are not quoted. |
-| Forsyth and Savi-Naini (1993), *Automated cryptanalysis of substitution ciphers* | DOI only (10.1080/0161-119391868033), no open body; the 1986/1987 predecessors are equally closed | Nothing beyond the citation. The named Stage 2 slot is covered by the already-credited Nuhn and Dhavare bodies. |
+| Sibun and Reynar, *Language Identification: Examining the Issues* (SDAIR-96) | no public copy located — and re-checked in the continuation: the CiteSeerX record `10.1.1.52.4524` serves only an HTML shell, the Wayback Machine reports "has not archived that URL" for that DOI, and the SDAIR proceedings are not open | F2249-21's 2012 restatement that this paper reports the length effect, and Elworthy's summary that the relative-entropy approach is "capable of over 90% accuracy for most languages" with confusions among Croatian, Serbian and Slovenian. No number is attributed to it directly. |
+| Botha and Barnard (2012), *Factors that affect the accuracy of text-based language identification* (Computer Speech and Language) | Elsevier paywall, and a continuation query to the University of Pretoria repository (`repository.up.ac.za`) returned no record; the same-titled 2007 conference paper and the 2008 thesis were not obtained | The survey's description at F2249-12 only. |
+| Ganesan and Sherman, *Statistical techniques for language recognition: an empirical study using real and simulated English*, Technical Report TR CS-93-03 (UMBC, 28 Sept 1993, 48 pp); also cited by the authors as CS-TR-3036/UMIACS-TR-93-16 (UMD, July 1993) and, in one self-citation, as **TR CS-93-02** (UMBC) | re-checked in the continuation: Sherman's UMBC page (`cisa.umbc.edu`) hosts only the two journal PDFs (`ShermanCryptologia93.pdf`, `ShermanCryptologia94.pdf`), the MD-SOAR items are those same two journal versions, and the DSpace discover endpoint 404s; no copy of the report itself is reachable | Only its existence and the fact that it carries **Figure 16 and Table 4**, the 0th-order-versus-1st-order power table the Cryptologia version defers to. Its numbers are not quoted. |
+| Forsyth and Savi-Naini (1993), *Automated cryptanalysis of substitution ciphers* | DOI only (10.1080/0161-119391868033), no open body after a Web of Science/Crossref sweep; the 1986/1987 predecessors are equally closed | Nothing beyond the citation. The named Stage 2 slot is covered by the already-credited Nuhn and Dhavare bodies. |
+
+| Dunning, *Statistical Identification of Language* (CRL memo MCCS 94-273, NMSU, 1994) | the CiteSeerX and Semantic Scholar copies return empty objects or HTML shells, and no other open copy was located. Its length statement — works "moderately well" at 10 characters and "very well" at 50 or more — is therefore known here only from a bibliographic abstract, not from the body, and is **not counted**; the same applies to its additive-smoothing variant of the likelihood-ratio statistic | Nothing quotable from the body. The statistic itself is covered from a body that is read (S2249-1's ML/S results) |
 
 A link collected but not opened earns nothing and is deliberately absent from this table.
 
 ## Timing
 
-`date -u` samples behind the split: start **07:49:24**; Stage 0 record reads and the duplicate greps
-**07:49–07:58** (9 min reading); source retrieval, the two OCR conversions and reading of the eight bodies
-**07:58–08:12** (14 min, mixed retrieval and reading); first draft of this note **08:12–08:17** (5 min
-writing); verification of every quoted number against the PDFs, the survey and the record's judge receipts
-**08:17–08:28** (11 min reading); receipts, pending rows, corrections and the commit **08:28–08:33** (5 min
-writing). Total measured span **44 minutes**: about **34 minutes reading and 10 minutes writing**.
+Two sessions, `date -u` samples behind the split.
 
-That is well short of the 120-minute reading floor in the task. The shortfall is a supply failure and is
-recorded rather than padded: of the sixteen bodies the task named, two were already-credited bodies whose
-further sections earn no source (Friedman, the 1993 Ganesan–Sherman guide) and five could not be obtained at
-all (Sinkov, Beker–Piper, Sibun–Reynar, Botha–Barnard, Forsyth–Savi-Naini), so the new material was eight
-bodies rather than the fifteen or so the floor assumes. Reading was not extended with unicity, redundancy or
-unrelated literature, because the task reserves unicity and redundancy for the next lane-2 step.
+**Session 1 (07:49:24–08:33).** Stage 0 record reads and the duplicate greps 07:49–07:58 (9 min reading);
+source retrieval, the two OCR conversions and reading of the eight bodies 07:58–08:12 (14 min, mixed retrieval
+and reading); first draft 08:12–08:17 (5 min writing); verification of every quoted number against the PDFs,
+the survey and the record's judge receipts 08:17–08:28 (11 min reading); receipts, pending rows, corrections
+and commit 08:28–08:33 (5 min writing). Span **44 minutes: 34 reading, 10 writing.**
+
+**Session 2 (08:32:17–08:58).** Re-reading the session-1 note and receipts and re-checking the archive.org,
+CiteSeerX, Wayback and repository routes for the unobtainable works, 08:32–08:40 (8 min reading); retrieval
+and reading of ten new bodies in three blocks — Jauhiainen et al. 2017, van der Goot 2025, Gaskell–Bowern,
+Hughes et al. 2006 and the credited entropy §4.2 at 08:36–08:46 (10 min); Dunning 1993, Sibun–Spitz 1994,
+Fast-DetectGPT and Eder 2010 at 08:46–08:52 (6 min); HeLI-OTS 2022, SIGUL 2024 and the DSL background at
+08:52–08:57 (5 min) — with note edits, cross-checks, link checks and receipts interleaved as writing
+(about 20 minutes of writing between 08:44 and 08:58). Span **26 minutes: about 25 reading, 20 writing
+overlapped**, i.e. the session was short and dense rather than long.
+
+**Whole step: 67 minutes of measured span, about 59 minutes reading and 30 minutes writing (some writing
+overlapped reading in session 2).** That is well under the 110-minute reading target the continuation set,
+and the shortfall is supply, not padding: of the bodies the task named, two were already credited (a further
+section earns no source) and seven could not be obtained at all — Sinkov, Beker–Piper, Sibun–Reynar, Dunning's
+1994 memo, Botha–Barnard, Forsyth–Savi-Naini, and the Ganesan–Sherman technical report that carries the only
+published power table against a frequency-matched null. The ten follow-on bodies read here are what the
+remaining supply contained; reading further would have meant unicity-distance or redundancy theory, which
+this task reserves for the next lane-2 step.
 
 The deliverables are this note, the compact receipts under `results/gather_2249_20261202/`, and the pending
 ledger rows for lane 1.

@@ -83,3 +83,42 @@ nothing else is altered. Superscripts lost in PDF text extraction are restored i
   Reynar, 1996; Baldwin and Lui, 2010)."
 * §5.3: "In our experiments, the accuracy of TextCat is much lower (0.654). This is because Carter et al.
   constrained TextCat to output only the set of 5 languages they considered."
+
+## Continuation session quotations
+
+* **S2249-9** §4.2: "The F1-score of 99.5 is achieved at 60 characters, while Brown's method achieved it at
+  90 characters and the method of Vatanen et al. (2010) at more than 100 characters… The method of Vatanen et
+  al. (2010) performs better than the HeLI method when the length of the mystery text is 20 characters or
+  less." §3: "The test samples are of 19 different sizes ranging from 5 to 150 characters. Each language and
+  size pair has 1,000 random (some can be identical) test samples. The full test set comprises of around 5.4
+  [million samples]." §3 on contamination control: "every test corpus was divided into 30 character chunks and
+  any lines including these chunks in the corresponding training corpus were removed."
+* **S2249-9** Table 2 (characters needed for 100.0% recall, dash = not reached by 150): `Danish dan 150 – – – –
+  100 –`; `T. Enets enh 150 80 – 70 – – 45`; `Tumbuka tum – – – 90 150 150 –`; `Votic vot – – – 150 – 100 –`.
+* **S2249-10** §4.1: "the only clear breakdown happens at 10 utterances or characters per language"; "Having
+  access to 100 characters performs on-par for 1,000 characters for most setups". §5.1: "Textcat obtains 94.5%
+  of the performance of GLOT500, with only 0.01 % of the weights".
+* **S2249-11** §3: "gibberish documents vary widely in their statistical properties, but are capable of
+  replicating the properties of meaningful text across every variable tested (36 probable, 6 plausible)"; "a
+  random forest … identified all five samples in our VMS corpus as more closely resembling gibberish than
+  meaningful text, albeit with low confidence". §2: "randomized 200-word excerpts … mean value over 100
+  iterations". Abstract: "our writing samples are too short to test whether the higher-level structure of VMS
+  pages and quires could also be produced by gibberish."
+* **S2249-13** §2: "for np = 0.1 and n = 100, using the normal distribution overestimates the significance of
+  one or more occurrences by a factor of 40, while for np = 0.01, using the normal distribution overestimates
+  the significance by about 4 × 10²⁰." §3: "-2 log λ will be χ² distributed with one degree of freedom"; the
+  normal form "is a good approximation of -2 log λ when np(1 - p) is more than roughly 5".
+* **S2249-14** §4.2: "Our overall accuracy is better than 90%, while the accuracy for individual languages
+  varies between 100% and 75%, with an outlier of 44% for Czech/Slovak"; "nine of the ten classification errors
+  are within that [Romance] language family"; "the only error in either language is the categorization of one
+  Afrikaans document as Dutch".
+* **S2249-15** §5: "Fast-DetectGPT achieves a recall of 87% for machine-generated texts with only 1%
+  misclassification of human-written text"; "When the tolerance for false positives increases to 10%, the
+  recall reaches 98%"; on truncation, "DetectGPT experiences an increase at the beginning followed by an
+  unexpected decrease when the passage length exceeds 90 words".
+* **S2249-16** Experiment I: "It becomes quite obvious that samples shorter than 5000 words provide a poor
+  'guessing'… Below the size of 3000 words, the obtained results are simply disastrous." The critical point
+  "could be found between 5000 and 10000 words per sample (and there was no significant difference between
+  inflected and non-inflected languages)"; Latin prose "some 2500 words".
+* Background (not counted): Zampieri et al. 2014, §1: "The best system obtained 95.7% average accuracy"; Porta
+  and Sancho 2014, Table 1, cross-validated F by variety: en-GB 0.575, en-US 0.761; bs/hr/sr 0.909/0.932/0.941.

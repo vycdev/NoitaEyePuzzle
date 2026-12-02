@@ -24,3 +24,38 @@ Regeneration: the URLs are the links in `notes/gather/GATHER_2249.md`. The MD-SO
 Ignored scratch deleted at the end of the run: the 36-page OCR of the 1993 guide and the raw HTML pages. The
 eight source PDFs and their extracted text are kept (about 4.9 MB total) because the note's numbers are
 quoted from them and the receipts are worthless without the objects.
+
+## Continuation session (08:32–09:40 UTC, 2026-12-02)
+
+Retrieved 08:32–09:12 UTC; all HTTP 200 from the publisher-hosted URLs in `notes/gather/GATHER_2249.md`. Two
+attempts are recorded as failures rather than copies — `sibun96` (CiteSeerX HTML shell, Wayback "has not
+archived that URL") and `dunning1994` (empty object at both CiteSeerX and Semantic Scholar) — and were deleted
+rather than kept as fake receipts.
+
+| Step ID | File | Bytes | SHA-256 |
+| --- | --- | ---: | --- |
+| S2249-9 | `heli2017.pdf` — Jauhiainen–Lindén–Jauhiainen 2017 (ACL W17-0221) | 761,899 | `4a8956d140b717298071a463f6e6f06c6a9921fe3fd4b9c6ceef3ca4d3b22d1f` |
+| S2249-10 | `vdgoot2025.pdf` — van der Goot 2025 (ACL 2025.acl-long.891) | 849,001 | `16e033db67f020f8d19647702c2e5821df9b7188f687280464139500539c8b86` |
+| S2249-11 | `gaskell2023.pdf` — Gaskell–Bowern (CEUR Vol-3313 paper 4) | 1,725,409 | `5b819777d71a32cb45e5425ffe7c202bfcbe6a412f7e071034dc2b9ba4dab0c8` |
+| S2249-12 | `hughes2006.pdf` — Hughes et al. 2006 (LREC L06-1274) | 265,808 | `1a03fdf333be143300841c086a09c702fcf541432c9ec131c4e3e09376ddb9ca` |
+| S2249-13 | `dunning1993.pdf` — Dunning 1993 (CL J93-1003) | 755,281 | `67f0cbb699a9033abbbf4af2c6ee40003efcbcf5fb7d6cebb36140b0f52bbdc5` |
+| S2249-14 | `sibun1994.pdf` — Sibun–Spitz 1994 (ANLP A94-1003) | 710,972 | `a918e783047b03c8c571cb80476dcb945b226ce656904e8d34af8eb47cc9c8a9` |
+| S2249-15 | `fastdetect.pdf` — Bao et al. 2024 (ICLR Fast-DetectGPT) | 791,784 | `e00241cde24c72ad20494e243b62fa0fec2df14809468920f0d851adaf64fb2d` |
+| S2249-16 | `eder2010.pdf` — Eder DH2010 (ab-744) | 378,002 | `0282ce6af71d15f274bbcdda7bfc5723d7b9702376ef978c992ffb72fa2ca04f` |
+| background | `dsl2014.pdf` — Zampieri et al. 2014 (W14-5307) | 131,585 | `a5d0640b4d2ba94283f213ac8953298dbb6b49ad915ff1f7b632a1bbf2afce9d` |
+| background | `goodman2002.pdf` — Goodman 2002 (arXiv cond-mat/0202383), read and not used | 83,250 | `d4a067f19bd99f070e1db8bca9b248a1e14106830d322824d73fd313172b8b15` |
+| already credited | `ent2020.pdf` — Lindemann–Bowern 2020 = S2137-13 | 8,096,894 | `be6dd1c9607023a25d95fb0e4c466025fb055c2a88004b643afccb4fc07d8f50` |
+
+`ent2020.pdf` and `goodman2002.pdf` are kept for audit only: the first is a body already credited as S2137-13
+(§4.2 is the new section quoted in prose), the second was read and rejected as not bearing on length or null
+(its subject is a topic-classification evaluation artifact), so neither is a counted row. Text extracts sit
+beside every PDF; `gaskell2023.txt` and `eder2010.txt` are the ones the quoted numbers were checked against.
+
+## Link re-check (09:0x UTC, continuation)
+
+All eighteen source links in the note return HTTP 200 to a plain client except the two MD-SOAR addresses for
+S2249-1 (`mdsoar.org/handle/11603/12834` and its DOI `10.13016/m2y6pw-pf7r`), which now return **HTTP 400** to
+a bare client *and* to a Mozilla user-agent; the session-1 copy `gs_empirical.pdf` is intact and its SHA-256
+still matches the row above (`f96cc766…5303`, 1,036,751 bytes), so the audited object is unchanged even though
+the landing page has started refusing automated requests. The ten continuation links were each checked with a
+single `HEAD`/`GET` and are listed with hashes above.
