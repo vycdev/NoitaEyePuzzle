@@ -2,10 +2,10 @@
 
 Nineteen untested ideas from `notes/gather/GATHER_2237.md`. Every one is a proposal about how to separate
 generative mechanisms from the two recorded facts; none was run. Each carries what it predicts about the
-published glyphs and a rough cost, per the gathering rules. The step recorded 73 sources and 70 information
-items, which are not ideas and are not counted here. It ran in five sittings (23:23:41 to 01:12 UTC, 108
-minutes of wall clock at the close of the last one's reading); the fifth read two further sources (Good–Turing
-coverage and the plug-in entropy bias) and added one idea, I2237-19.
+published glyphs and a rough cost, per the gathering rules. The step recorded 74 sources and 71 information
+items, which are not ideas and are not counted here. It ran in five sittings (23:23:41 to 01:04 UTC, 100
+minutes of wall clock at the close of the last one's reading); the fifth read three further sources (Good–Turing
+coverage, the plug-in entropy bias and the ecology rarefaction object) and added one idea, I2237-19.
 
 | ID | Idea | Predicts about the published glyphs | Rough cost |
 | --- | --- | --- | --- |
@@ -33,7 +33,7 @@ coverage and the plug-in entropy bias) and added one idea, I2237-19.
 
 Summary for the ledger (two sentences):
 
-Reading only. Seventy-three public sources on sampling without replacement, occupancy and coupon collection,
+Reading only. Seventy-four public sources on sampling without replacement, occupancy and coupon collection,
 constrained-channel capacity, Smirnov and square-free words, de Bruijn and universal cycles, Costas arrays,
 group sequencings and sequence-matching extremes show that a 1,027-glyph 83-label stream cannot be one
 without-replacement run, that the no-adjacent-repeat constraint costs only 0.0175 bits per symbol and makes

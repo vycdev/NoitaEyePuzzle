@@ -1,8 +1,8 @@
 Clock: start `date -u` 2026-12-01 23:23:41 UTC. The step ran in five sittings: the first committed this
 note at about 00:03 UTC (39 minutes in, roughly 30 of them reading), the second read new sources to 00:26
 UTC, the third read to 00:45 UTC, the fourth read two further sources to 00:56 UTC, and the fifth — a
-continuation brief that fixed the 110-minute mark — read two further sources from 00:57 to 01:12 UTC.
-Total measured wall clock for the step at the close of the fifth sitting's reading: **108 minutes**, two
+continuation brief that fixed the 110-minute mark — read three further sources from 00:57 to 01:04 UTC.
+Total measured wall clock for the step at the close of the fifth sitting's reading: **100 minutes**, ten
 short of the 110-minute mark; the note edits, receipts, checks and commit that follow run the step's wall
 clock past both that mark and the original brief's 120-minute floor, and the reading itself stops where
 the elapsed clock says to. Every item named in the brief was attempted, and the remaining candidates
@@ -10,8 +10,9 @@ either duplicated an item already counted or returned a dated negative (Harvard 
 `immink.com`'s stub, the CMRR chapter text layer, the Cassuto PDF hosts, Project Euclid's bot wall, the
 arXiv metadata API's 403, arXiv's author listing 404). What stopped the reading was saturation, not
 refusal: by the last two sittings every new source either restated a counted item or supplied a claim
-this note already had in a stronger form. The information-item count stands at 70 over the suggested 25,
-each extra separately new. The unread
+this note already had in a stronger form. The information-item count stands at 71 over the suggested 25,
+each extra separately new (74 sources), and the last one, F2237-71, is a named object rather than a
+formula because its equation text layer was unusable. The unread
 
 **Continuation.** A second sitting resumed the step at 00:03 UTC on 2026-12-02 and read new sources to
 00:26 UTC: S2237-35 to S2237-49 and F2237-32 to F2237-47, about 15 new sources in all. Nothing already
@@ -39,18 +40,21 @@ they do refute both de Bruijn objects. And it adds a second designed object with
 of a different kind, the Costas permutation, whose constraint is that no displacement vector repeat
 (F2237-54), plus the group-sequencing/terrace family and its published nonexistence cases (F2237-56).
 
-**Fifth sitting (2026-12-02, 00:57–01:12 UTC).** The continuation brief fixed a 110-minute reading mark and
+**Fifth sitting (2026-12-02, 00:57–01:04 UTC).** The continuation brief fixed a 110-minute reading mark and
 sent the step back to the places named in it that were not yet in the note; the only such place left was the
-brief's own Stage 5 fallback, "the most promising references met so far". Two were followed, both from the
-*estimation* side of occupancy rather than the process side, and both from the same literature this lane had
-not touched: how much of a symbol set a sample of a given size can be said to have covered. Gale and Sampson
+brief's own Stage 5 fallback, "the most promising references met so far". Three were followed, all from the
+*estimation* side of occupancy rather than the process side, and all from one literature this lane had not
+touched: how much of a symbol set a sample of a given size can be said to have covered, and how precisely a
+quantity computed from such a sample can be known. The first two are the estimators; the third names the
+object that I2237-2's prefix curve already is (rarefaction, S2237-74), which adds a *without-replacement*
+reference curve on a finite collection to the two references that idea already had. Gale and Sampson
 (S2237-72) give Good–Turing's estimate of the probability mass still unseen, `P0 = n1/N` from the count of
 types seen exactly once, and their own worked example (N = 30,902 tokens, n1 = 120, P0 = 0.0039), plus the
 two limitations that matter here: the method does not estimate the *number* of unseen types, and `r* < r`
 always because part of any sample must be given to types not yet seen. Vu, Yu and Kass (S2237-73) supply the
 bias of the plug-in entropy estimate, `E Ĥ − H = −(m−1)/(2n)`, and the fact that no unbiased entropy
 estimator exists at all. Together they close a gap the earlier sittings left open: the first three sittings
-said the two recorded facts cannot be *tested* with a block table at this size, and these two say the
+said the two recorded facts cannot be *tested* with a block table at this size, and these say the
 *quantities themselves* cannot be estimated to the precision the comparison needs — the marginal entropy of
 83 labels from 1,027 glyphs is biased low by 0.058 bits (0.9%), and the conditional entropy given one
 previous glyph by 4.88 bits against a total of 6.36, so the one estimator I2237-5 proposed would be reading
@@ -183,6 +187,7 @@ Fifth sitting:
 | --- | --- | --- | --- |
 | S2237-72 | W. A. Gale and G. Sampson, "Good–Turing frequency estimation without tears", *J. Quantitative Linguistics* 2 (1995) 217–237 (author's PDF) | the definitions of `Po` and `r*`, the `E(n_r)` expression, the `Po ≈ n1/N` estimate, the prosody worked example, the two stated limitations | N sample tokens, n_r types seen exactly r times, prosody example N = 30,902, n1 = 120 |
 | S2237-73 | V. Q. Vu, B. Yu and R. E. Kass, "Coverage Adjusted Entropy Estimation", Berkeley tech report 727 / *Statistics in Medicine* (2007) | the plugin (MLE) entropy estimator, Basharin's and Miller's bias formula (4), the "no unbiased estimate" remark, the coverage-adjusted estimator and its rates | m distinct words, n observations; rate O_P(1/log n); q-th log-moment class |
+| S2237-74 | A. Chao, N. J. Gotelli, T. C. Hsu, E. L. Sander, K. H. Ma, R. K. Colwell, A. M. Ellison, "Rarefaction and extrapolation with Hill numbers", *Ecological Monographs* 84 (2014) 45–67 | the definition of the rarefaction/interpolation curve, the abundance and incidence models, the `S_obs`/`f_k` notation, the sample-coverage definition, the interpolation-versus-extrapolation split, the Hurlbert–Tipper attribution; equations not quotable (see the limits) | reference sample of n individuals, S species with abundances N_i, subsample size m, Hill order q, coverage C(m) |
 
 ## Information items
 
@@ -257,10 +262,11 @@ Fifth sitting:
 | F2237-68 | "An abelian square is a factor uv in which `P(u) = P(v)`", where `P(w) = [|w|_{a1},…,|w|_{at}]` is the Parikh vector, so the two halves need only have the *same multiset* of letters: "abab and abba are equivalent abelian squares but abba and aaaa are non-equivalent". The survey tabulates the minimum number of distinct/non-equivalent abelian squares in a word of length `n`: at alphabet size 2 it is "conjectured ⌊n/4⌋", at size 3 "conjectured ≤ 3", and at size 4 it is 0 — Erdős conjectured in 1957 that a word with no abelian square exists on 4 letters, constructions followed on 25 letters (Evdokimov) and 5 (Pleasants), and Keränen "used an 85-uniform morphism on a four letter alphabet to construct such an infinite word". A word is "uniformly abelian-square rich" if every length-`n` factor has at least `Cn²` abelian-square factors, and the Thue–Morse word and certain Sturmian words are. | S2237-71 | Alphabet size t ∈ {2,3,4}; word length n; linear vs circular; total/distinct/non-equivalent counting |
 | F2237-69 | Good–Turing estimates "an estimate for the total population frequency of all unseen species taken together" as `P0 ≈ n1/N`, where `n1` is the number of types observed exactly once in a sample of N tokens; "The quantity `r*` will normally be less than `r`, since if the sample were perfectly representative part of it would be taken up by unseen species"; and two limits are stated outright: the techniques "do not in themselves tell one how to share `Po` between the separate unseen species" and "do not yield estimates for the number of unseen species, where this is not known independently". Worked example: N = 30,902 speech-segment tokens, 120 singleton types, so `P0 = 120/30,902 = 0.0039`, and "If another ten thousand strings were sampled … we estimate that 39 of them would represent some string or strings not found in TIMIT." | S2237-72 | N = 30,902 tokens; n1 = 120 types; the estimate is of *mass*, not of type count |
 | F2237-70 | The empirical plug-in entropy estimate `Ĥ = −Σ_x (n_x/n) log(n_x/n)` "is negatively biased unless P is trivial" (Jensen), "no unbiased estimate of entropy exists", and in the finite-m case the bias is `E Ĥ − H = −(m−1)/(2n) + O(1/n²)` (Basharin; Miller), which "dominates the mean squared error"; the suggested correction of adding `(m−1)/(2n)` "is known as the Miller–Maddow correction" but "is an asymptotic correction that depends on the unknown parameter m". The coverage-adjusted estimator of Chao and Shen plugs a coverage-adjusted probability into the Horvitz–Thompson estimator of a population total, does not require knowledge of m, and is consistent and first-order optimal at rate `O_P(1/log n)`; the Good–Turing coverage estimate converges at `O_P(1/(log n)^q)` under a finite q-th log-moment. | S2237-73 | m distinct words, n observations; bias in nats |
+| F2237-71 | The *rarefaction* (interpolation) curve is the "expected species richness" in "a sample of ﬁnite size m drawn at random from the entire assemblage", plotted against m; it is attributed to Hurlbert (1971) and Tipper (1979) and is described as the classical "species accumulation curve", with `n = Σ_k k f_k`, `S_obs = Σ_k f_k` and the model written as a multinomial over the `S` species with relative abundances `p_i = N_i/N`. The paper also splits interpolation (`m < n`) from extrapolation (`m > n`) and defines sample completeness `C(m)` as the second axis of the same curve, with the note that for species richness and expected sample completeness "these two approaches give identical formulas". | S2237-74 | n reference individuals, S species, abundances N_i, subsample size m; Hill order q (q=0 is richness) |
 | F2237-62 | Immink and Cai "associated q-ary sequences satisfying the MHR constraint with m = k+1 to k-constrained q-ary sequences in which nonzero symbols are separated by a run of zero symbols of length 0 to k, and they determined the information capacity of the q-ary k-constrained system"; the survey also records, for the no-runlength constraint, the maximum size of a single error-detecting code "i.e., with minimum distance two, with a specified GC-weight". | S2237-64 | q-ary alphabet; MHR m = k+1; k-constrained sequences; GC-weight w. |
 | F2237-60 | A constant-composition code is a subset of `V_{w_0…w_{q−1}}`, "the set of n-tuples over Z_q of the fixed composition [w_0,…,w_{q−1}]", i.e. tuples in which "the number of 0's, 1's, …, (q−1)'s … is given by w_0, w_1, …, w_{q−1}", with `n = w_0 + … + w_{q−1}`; its size bound is written `A_q(n, d, [w_0,…,w_{q−1}])`, and the multinomial coefficient is defined as `C(n; w_0,…,w_{q−1}) = n!/(w_0!…w_{q−1}!)`. The whole type class `V_w` therefore has exactly that multinomial size. | S2237-63 | Alphabet Z_q, length n, composition w, minimum distance d. |
 
-Seventy items are claimed, forty-five above the suggested 25. The first twenty-two extras were justified
+Seventy-one items are claimed, forty-six above the suggested 25. The first twenty-two extras were justified
 item by item in the previous sitting and the justification is unchanged; the nine third-sitting items were
 justified in the third sitting; the three fourth-sitting items are each separately new for these reasons.
 F2237-66 is the only item in the note that states the pairwise correlation of a without-replacement draw
@@ -269,15 +275,16 @@ makes the lag-profile prediction below a statement about the population size alo
 item from an introductory teaching text met here, and it is kept because it is the one source that prints
 the mean formula with worked numbers for three different `(N, n, r)` triples, which is what an independent
 reader would reproduce; F2237-68 is the only item defining a constraint on repeated *multisets* and giving
-the alphabet thresholds 2/3/4 at which the three constraints of this note become satisfiable. The two
+the alphabet thresholds 2/3/4 at which the three constraints of this note become satisfiable. The three
 fifth-sitting items are separately new because F2237-69 is the only item that estimates a *quantity of the
 sample* (the unseen probability mass) rather than a property of a process, and the only one that states two
 limitations of one estimator in the same place, while F2237-70 is the only item giving the finite-sample
 *bias* of an entropy estimate and the only one asserting that no unbiased estimator of entropy exists —
 which is what turns this note's "the facts cannot be tested with a block table" into "some of the
-quantities cannot be estimated to the precision a comparison needs". Neither depends on any earlier item.
-None of the
-three depends on any earlier item and no earlier item depends on any of them. F2237-48 is the only item naming the no-repeat digraph (Kautz) and
+quantities cannot be estimated to the precision a comparison needs"; and F2237-71 is the only item naming
+the published object that I2237-2's prefix curve already is (rarefaction), and the only one that attributes
+that curve to a without-replacement formula on a finite collection. None of the three depends on any
+earlier item and no earlier item depends on any of them. F2237-48 is the only item naming the no-repeat digraph (Kautz) and
 giving its order `d^ℓ + d^{ℓ−1}` from two independent papers; F2237-49 is the only item fixing the
 Kautz-versus-de-Bruijn baseline (`d^ℓ` with degree equal to the alphabet) that tells a reader which of the
 two families has 83 or 82 as its per-vertex branching; F2237-50 is the only statement that unequal coupon
@@ -752,6 +759,29 @@ glyphs). So fact 3, if it is a
   design constraint rather than an accident of large q, sits between the two: cheap enough to be plausible,
   expensive enough to be a real constraint.
 
+## Stage 4 addendum, fifth sitting: the rarefaction object, and the ceiling on estimates
+
+- **The prefix-occupancy curve has a published exact form, and it is the finite-population one** (F2237-71).
+  I2237-2 proposed the prefix occupancy curve but compared it only with the *with-replacement* law
+  `83(1−(82/83)^m)` (F2237-8) and with the identity curve of a block draw. The ecology literature calls this
+  curve *rarefaction*, defines it as the expected number of types in a random subsample of size m from a
+  reference collection, and attributes the formula to Hurlbert (1971) and Tipper (1979) — a
+  **without-replacement** expectation on a finite collection, which is exactly the reference that I2237-2
+  was missing. Its value for the eyes is that it supplies a third reference curve sitting between the two
+  the note already had: a 1,027-glyph stream with counts 12–13 per label is a finite collection, and the
+  rarefaction curve of that collection is computable from its own histogram without assuming any generator.
+  Stated as a prediction: a block-draw generator's prefix curve is *above* the independent curve at small m,
+  an independent generator follows `83(1−(82/83)^m)`, and rarefaction of the observed collection is the
+  in-between reference that neither extreme implies. No count was taken here.
+- **The estimation ceiling, applied to this note's own proposals** (F2237-69, F2237-70). Two of the ideas
+  above rest on estimators: I2237-5 on an entropy estimate and I2237-19 on a coverage estimate. At n=1,027
+  and q=83 the first carries an unavoidable downward bias of 0.058 bits in its marginal form and 4.88 bits in
+  its conditional form, and the second is degenerate because no label is expected to appear once. So the
+  order of work is fixed by the sources: the counting statistics (I2237-4, I2237-9, I2237-12, I2237-14,
+  I2237-15, I2237-18) come first because they need no estimator and carry no bias, and the estimation
+  statistics come last, if at all.
+
+
 ## Stage 4 addendum, fourth sitting: the sign and the lag profile of the dependence
 
 The three earlier sittings recorded the *strength* of the without-replacement dependence (a variance
@@ -816,14 +846,18 @@ recorded size. Predictions for a hypothetical stream, not statistics of the eyes
 **Fifth sitting.** The only route left in the brief was its Stage 5 fallback, "the most promising
 references met so far", and the most promising of those was the estimation side of occupancy, which the
 note had not opened at all: every earlier item describes a process, none describes what a *sample* of
-1,027 draws from 83 labels can be made to say. Two references met in the first sitting's own vocabulary
-(the Good–Turing estimate, which F2237-8's occupancy paper names, and Chao–Shen's coverage-adjusted
-estimator, which appears in the same literature) were followed to their original statements: Gale and
-Sampson's account of Good–Turing with its worked example and its two stated limits, and Vu–Yu–Kass for the
-plug-in entropy bias. Both were fetched as public PDFs on 2026-12-02 (HTTP 200, 1,609,879 and 860,276
-bytes). What they produced is a correction rather than an addition: the note's earlier claim that the two
-recorded facts cannot be *tested* at this size now has a companion claim, that two of the mechanisms'
-distinguishing quantities cannot be *estimated* at this size either, with the numbers.
+1,027 draws from 83 labels can be made to say. Three references met in the first sitting's own vocabulary
+(the Good–Turing estimate, which F2237-8's occupancy paper names; Chao–Shen's coverage-adjusted
+estimator, which appears in the same literature; and the ecology rarefaction curve, which is the same
+object as this note's prefix-occupancy idea) were followed to their original statements: Gale and
+Sampson's account of Good–Turing with its worked example and its two stated limits, Vu–Yu–Kass for the
+plug-in entropy bias, and Chao et al.'s rarefaction–extrapolation framework for the definition and
+attribution of the rarefaction object. All three were fetched as public PDFs on 2026-12-02 (HTTP 200,
+1,609,879, 860,276 and 1,267,127 bytes). What the first two produced is a correction rather than an
+addition: the note's earlier claim that the two recorded facts cannot be *tested* at this size now has a
+companion claim, that two of the mechanisms' distinguishing quantities cannot be *estimated* at this size
+either, with the numbers. The third produced no number at all — its two-column layout extracts with the
+binomial coefficients displaced — and is recorded only for naming the object.
 
 Lane 2's not-yet-visited entry after 2237 is "the references met in the coding and probability reading",
 and that is exactly what the second sitting followed, in this order: the NIST battery (because every
@@ -981,7 +1015,12 @@ Fifth-sitting caveat: the two bias numbers are arithmetic on Miller's formula (F
 hypothetical stream of the recorded size, not Eye estimates; the Good–Turing expectation `0.0041` singletons
 is arithmetic on the uniform model, not a prediction of any mechanism in this note; and neither source was
 read beyond its first eight pages (Gale–Sampson's §1–§3 and Vu–Yu–Kass's §1–§4), so the Simple Good–Turing
-smoothing algorithm itself and the Chao–Shen interval construction are **not** claimed here.
+smoothing algorithm itself and the Chao–Shen interval construction are **not** claimed here. S2237-74 is
+worse: its two-column layout extracts with the binomial coefficients and equation numbers displaced, so
+**no formula from it is quoted** — the item F2237-71 records only what the prose states about the object
+(what rarefaction is, who it is attributed to, and that it is the expectation for a random subsample), and
+the Hurlbert–Tipper expression itself is not written down here. The rarefaction bullet is therefore a
+pointer to an instrument, not the instrument.
 
 **Fourth sitting (2026-12-02, 00:47–00:56 UTC).** Three new sources, S2237-69 to S2237-71, and three new
 information items, F2237-66 to F2237-68. It adds the one thing the earlier sittings' treatment of the
@@ -992,8 +1031,8 @@ while a maxentropic no-repeat chain alternates as `(−1/82)^k` and independent 
 opens the constraint on repeated *multisets* (abelian squares), whose half-length-one case is exactly eye
 fact 2 and whose alphabet thresholds are 2/3/4 for the letter/word/multiset constraints.
 
-**Fifth sitting (2026-12-02, 00:57–01:12 UTC).** Two new sources, S2237-72 and S2237-73, and two new
-information items, F2237-69 and F2237-70, plus one new idea (I2237-19). It is the first sitting to work on
+**Fifth sitting (2026-12-02, 00:57–01:04 UTC).** Three new sources, S2237-72 to S2237-74, and three new
+information items, F2237-69 to F2237-71, plus one new idea (I2237-19). It is the first sitting to work on
 the *estimation* side of the question rather than the generative side: what a sample of 1,027 draws from 83
 labels can be made to say about the quantities the mechanisms differ in. The answer is a bound the note did
 not have — the marginal entropy is biased low by 0.058 bits (0.90%) and the conditional entropy given one

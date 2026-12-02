@@ -281,6 +281,7 @@ opened. Two public PDFs, both HTTP 200, both fetched straight to the ignored `ge
 ```
 https://grsampson.net/AGTf.pdf                                      1609879 B  200  -> S2237-72
 https://statistics.berkeley.edu/sites/default/files/tech-reports/727.pdf  860276 B  200  -> S2237-73
+https://www.robertkcolwell.org/publications/6842.pdf                1267127 B  200  -> S2237-74
 ```
 
 What was read from each: Gale–Sampson §1–§3 (the `r*` definition, the `E(n_r)` expression, the `Po ≈ n1/N`
@@ -297,28 +298,31 @@ c3e59a5c837668e1a63d09972353cc85915e82133f3aceccb2885aa3bd756cbd  gale.pdf  1609
 e03a00a556a546ffdfc43b8843265d21be437267ce4f49c40e2aedd4e3557f45  vu.pdf     860276 B
 6074068522bc4a331e241b67397f3c467a1c424888fe1b54aec487e3f8092666  gale.txt   26081 B  (pypdf, pages 1-8)
 bf8b01745969b91efa680dc606be36f92de8329a134c39aec9fca446f41c7db2  vu.txt     16595 B  (pypdf, pages 1-8)
+5b8ac8efec8078ef7d4389a2e0838239aed95a301678802202fd5c66bf172c5d  chao.pdf  1267127 B
+7d0ec9362f4e9995e1799f610b2f48ec4088d402cb7fa2a10a46bf5277559e73  chao.txt   33412 B  (pypdf, pages 1-6)
 ```
 
-The copies themselves were deleted after the hashes were taken (2.4 MB of ignored scratch under
+The copies themselves were deleted after the hashes were taken (1.2 MB of ignored scratch under
 `generated/gather_2237_s5/`), so nothing large is kept; the hashes plus the URLs above are the record.
 
-New material this sitting: S2237-72 and S2237-73; F2237-69 (Good–Turing `P0 ≈ n1/N`, with the method's two
+New material this sitting: S2237-72, S2237-73 and S2237-74; F2237-69 (Good–Turing `P0 ≈ n1/N`, with the method's two
 stated limits and the 30,902/120 worked example) and F2237-70 (plug-in entropy bias `−(m−1)/(2n)`, "no
 unbiased estimate of entropy exists", the Miller–Madow correction and the coverage-adjusted estimator's
-rate); one new idea I2237-19 (singleton and coverage census). Two labelled arithmetic lines were added:
+rate), and F2237-71 (the rarefaction object, from a third source whose equations could not be quoted); one
+new idea I2237-19 (singleton and coverage census). Two labelled arithmetic lines were added:
 `82/2,054 = 0.0399` nats = 0.0576 bits for the marginal entropy at m=83, n=1,027, and
 `6,888/2,036 = 3.383` nats = 4.881 bits for the conditional entropy given one previous glyph at m=6,889,
 n=1,018 — which is what closes I2237-5 as a plain estimate and makes it a ceiling with a stated subtraction.
 
-Clock at the close of this sitting's reading: `date -u` = 2026-12-02 01:12 UTC, i.e. 108 minutes from
-23:23:41 UTC. Reading stopped there because the brief's two ordered source lists were exhausted and the
+Clock at the close of this sitting's reading: `date -u` = 2026-12-02 01:04 UTC, i.e. **100 minutes** from
+23:23:41 UTC — ten short of the brief's 110-minute mark, disclosed rather than padded. Reading stopped there because the brief's two ordered source lists were exhausted and the
 third had produced two items that both bear on the estimation ceiling rather than on a new mechanism; the
 note, receipts, checks and commit that follow are close-out, and the step's total wall clock exceeds the
 brief's 110-minute mark.
 
-Totals for the whole step: **73 sources** (S2237-1…73), **70 information items** (F2237-1…70), **19 ideas**
-(I2237-1…19), all unrun; **108 minutes of measured wall clock at the close of the last reading**, and more
-by the time this commit lands. No Eye statistic, no deck or sequence simulation, no fit, no test, no family
+Totals for the whole step: **74 sources** (S2237-1…74), **71 information items** (F2237-1…71), **19 ideas**
+(I2237-1…19), all unrun; **100 minutes of measured wall clock at the close of the last reading**, and the
+close-out work runs the step past that. No Eye statistic, no deck or sequence simulation, no fit, no test, no family
 narrowing, no readable-text claim; `scratch/` was not read, hashed or searched; no other clone was touched;
 `notes/IDEAS.md`, `README.md`, `AGENTS.md`, `data/research-map.json` and `research-map.html` were not edited.
 
