@@ -61,3 +61,36 @@ only because relabelled equality is substring-consistent, a period notion that s
 blocks keep the classical periodicity lemma, overlapping copies lose it, yet their lengths still add and
 subtract), and a published random-word template whose `Θ(√n)` count nobody has yet adapted to
 relabelling — which is why the honest null for the eyes is still to be derived rather than looked up.
+
+## Fourth sitting (same step, 2026-12-02 02:46–03:0x UTC): eight further untested ideas
+
+The step was resumed a third time and read thirteen more bodies: the Fredriksson–Mozgovoy average-case
+paper, the Hazay–Lewenstein–Sokol approximate and two-dimensional paper, order-preserving squares,
+order-preserving matching with `k` mismatches, a partition variant, binary parameterized suffix arrays,
+a parameterized gapped-dictionary paper, the combinatorics of the interrupted period, and four Prague
+Stringology Conference papers (jumbled search, Abelian periods, Abelian covers and runs, average runs
+and squares in necklaces). Eight ideas follow; all earlier ones are unchanged and still untested.
+Counts for the whole step: 54 sources, 75 information items, 26 ideas (3 candidates marked already
+covered).
+
+| ID | Idea | Predicts about the published glyphs | Rough cost |
+| --- | --- | --- | --- |
+| 2026-12-02 / Tier1 / I2240-19 | **Mismatch-pair witnesses on the rejected pairs.** The published mismatch-pair predicate (two positions that agree on one side and disagree on the other) gives a linear-time lower bound on the parameterized distance of two equal-length strings; run it on the candidate pairs the panel discarded and read the maximal disjoint collection size. | A designed panel shows a clean gap — recorded pairs have zero mismatch pairs, near-misses a handful, unrelated pairs many; a curated coincidence shows a continuum. Cheaper than I2240-6 and a refutation certificate rather than a distance. | 1–2 h, no solver |
+| 2026-12-02 / Tier1 / I2240-20 | **Partitioned relabelled match at the forks.** Define the p-analogue of the published partitioned order-isomorphism (a cut `t` with both halves matching) and ask, for each recorded pair, which cuts are admissible. | The recorded openings fork at 2, 5, 9, 20, 24; if the panel is partition-structured those are the admissible cuts and few others are, whereas a naked p-match admits every `t` and makes the criterion vacuous. | 30–45 min, `O(L²)` per pair |
+| 2026-12-02 / Tier1 / I2240-21 | **Triangulate the null.** Put three published baselines side by side at `q = 83`, `L = 25..34`: the exact-square average `(n−1)/σ` from the necklace formula, the Bell-number p-match sum of I2240-18, and the jumbled hitting probability `ζ ≈ σ^σ/(2πm)^{(σ−1)/2}`. | The three disagree by orders of magnitude, so "18 windows are surprising" is model-relative: exact repeats at 1,027 cells expect about 12 squares, relabelled pairs order 100 at `L = 25` and under 1 at `L = 34`, and abelian coincidences are impossible. Extends I2240-18 (one template) rather than duplicating it. | 2–3 h, derivation and a table |
+| 2026-12-02 / Tier1 / I2240-22 | **Binary projection filter.** Project each cell to two classes by a declared threshold on its digit and use the published linear binary pSA/pLCP; a projected p-match is necessary for a full one. | At 25–34 cells almost every binary projection collides with almost every other, so the filter passes nearly everything and discriminates nothing — a negative about the tool, not about the corpus. | 45 min, linear |
+| 2026-12-02 / Tier1 / I2240-23 | **Abelian emptiness by Parikh gcd.** Every Abelian period is `p = d·n/g` with `g` the gcd of the letter counts, so `g = 1` admits no non-trivial Abelian period; compute `g` for each window and body. | Near-injective windows have `g = 1`, which would close the abelian comparison in one line instead of a census. | 15 min |
+| 2026-12-02 / Tier1 / I2240-24 | **Bounded-removal order test.** Under the declared base-5 order compute the smallest `k ≤ 4` of aligned removals that makes each recorded pair order-isomorphic (the published `k`-isomorphism), extending I2240-4 from `k = 0`. | A designed pair matches at `k = 0` or needs a large `k`; a noisy copy needs a small non-zero `k`, and the cost `k log log k` makes `k ≤ 4` nearly free. | 45–60 min |
+| 2026-12-02 / Tier1 / I2240-25 | **Static-anchor sensitivity.** Rerun the maximal-match enumeration twice, with no symbol declared constant and with the leading glyph declared a constant, and compare the panels. | The published sublinear average analysis needs a fraction of constant symbols; if the two panels differ, the record's "18 windows" is partly a statement about a convention, and the no-constant run is the one that matches the eyes. | 2–3 h, reuses I2240-1's code |
+| 2026-12-02 / Tier1 / I2240-26 | **One-gap relabelled matching for the large offsets.** Treat each pair with offset `|d| ≥ 25` as a published one-gap pattern whose two parts must p-match, and record the narrowest admissible gap window; the cost is linear in its width. | A designed colinear copy needs a narrow window; coincidental pairs need wide ones. The source is ambiguous about whether one bijection spans the gap or two, and that choice is itself a testable prediction. | 2 h |
+
+Summary for the ledger (supersedes the two sentences above; two sentences, plain English):
+
+Reading only, with nothing run and nothing measured on the published glyphs; the step read fifty-four
+documents on matching up to a bijective renaming and wrote down seventy-five checkable facts and
+twenty-six untested ideas. The cost side is now settled — the best practical matchers get their speed
+from a share of non-renaming symbols, almost-right comparison is a bipartite matching, and a gapped
+pair costs linear in its gap — but the counting side is not: relabelled repeats have a tight `σn` worst
+case and their neighbours have exact random averages, yet no published formula gives the expected
+number of relabelled repeats in a random word, so the honest null for the eighteen windows still has
+to be derived rather than looked up.

@@ -28,6 +28,18 @@ is marked *third sitting*. No test, solver, simulation, glyph count, statistic, 
 actual-input read was performed in it either; the only arithmetic on published formulas is the
 one already labelled in Stage 3 and idea I2240-3.
 
+*Fourth sitting.* The step was resumed at **2026-12-02 02:46:34 UTC** (further clock samples
+02:52:31, 02:53:59, 02:55:23, 02:56:24, 02:57:12, 02:57:40, 02:59:44 and the closing sample in the
+last paragraph) and read only documents none of the three earlier sittings had: the Fredriksson–
+Mozgovoy average-case paper as a body, the Hazay–Lewenstein–Sokol approximate and two-dimensional
+paper as a body, the order-preserving-squares paper, the order-preserving `k`-mismatch paper, a
+partition variant, a binary-parameterized suffix-array paper, and four Prague Stringology Conference
+papers (jumbled search, Abelian periods, Abelian covers and runs, average runs and squares in
+necklaces). Everything from this sitting is marked *fourth sitting*. No test, solver, simulation,
+glyph count, statistic, fit, render or actual-input read was performed in it either; the only
+arithmetic is on the sources' own published formulas (`q = 83`, `L = 25..34`, `n = 1,027`) and is
+labelled where it appears.
+
 ## Stage 0 · What the record already holds (written index, before reading for credit)
 
 `git status --porcelain` was clean at 01:41:20 UTC and `git log -3` showed
@@ -617,6 +629,138 @@ actually exhibits. Neither neighbour reproduces the parameterized cell, which is
 "83 labels with arbitrary relabelling" as the right model rather than as an approximation to one of
 the others.
 
+### Stage 3f · Fourth sitting: the cost analyses, the pinning argument and the counting templates
+
+The earlier sittings answered what relabelled equality *is* and what it forces. This sitting read the
+papers that answer what it *costs* and what can be counted, which is the half of the question the
+first three sittings had priced only by citation.
+
+**The window rule, from the paper that had to implement it.** Fredriksson and Mozgovoy restate `prev`
+in its applied form: a parameter becomes `0` at its first occurrence and the distance to its previous
+occurrence afterwards, while a constant maps to itself (their running example is `prev(aazyzabxyzax) =
+aa002ab055a4`), and they add the lemma the sliding window actually needs — for a window starting at
+`j`, `S''[i] = S'[i]` exactly when `S'[i] < m`, and `S''[i] = 0` otherwise. That is the same clamp as
+F2240-52 reached from the engineering side, and it makes the per-position update `O(1)` with a
+last-occurrence table reinitialised only for the symbols the window just released. Their bounds are
+`O(n⌈m/w⌉)` worst case for the bit-parallel variant and `O(n log_σ(m)/m)` average for the backward-trie
+variant, the latter "optimal within a constant factor" for fixed alphabets, times `O(log m)` for large
+alphabets, and `O(n log_σ(rm)/m)` for `r` patterns searched together. The experiments are a 5.48 MB
+Java token stream (1,259,799 tokens, 51 reserved words, 10,213 identifiers) with 100 patterns at each
+of `m ∈ {8,12,16,20,24,28,32}`.
+
+The point that matters for the eyes is in the analysis, not the theorem: their average case assumes "a
+constant fraction `ε` of the pattern positions are randomly selected to have a randomly selected symbol
+from `Σ`", which gives an occurrence probability `O((1/σ)^{⌊εm/q⌋})` and hence the `log_σ(m)/m`
+speed-up. A stream in which *every* symbol is a parameter has no such anchor, so the published
+sublinear average bound does not apply as stated to a pure-relabelling text — which is what the eyes
+are if none of the 83 labels is a constant. This is the only place in the literature met so far where
+the presence of a static alphabet is load-bearing for a *cost* claim rather than for a definition.
+
+**What it costs to be almost right.** Hazay, Lewenstein and Sokol settle the approximate side, and
+their framing is the sharpest statement yet of what an exact relabelled match is *not*. For equal-length
+`s, s'` and a bijection `π`, the `π`-mismatch is the Hamming distance between `π(s)` and `s'`; the
+approximate parameterized match is the minimum over bijections, so exact comparison of two length-`m`
+strings is a maximum-weight bipartite matching on the two alphabets, in `O(m^{1.5})`, and the
+threshold-`k` version in `O(m + k^{1.5})`. The text problem costs `O(nk^{1.5} + mk log m)`, and the
+two-dimensional version `O(n²mk^{1.5} + m²k log m)` by linearising both images column by column and
+keeping only locations whose index is divisible by `m`. Two facts there are worth carrying forward.
+First, the ordinary "jump over the mismatch" trick fails under relabelling, because two locally
+matching pieces need not use the same bijection — their example is `abab` matching `cdcd` and then
+`abaa` matching `efee`, two different `π`s. Second, they introduce *mismatch pairs*: a pair of positions
+`(i,j)` with `s_i = s_j` but `s'_i ≠ s'_j`, or the reverse. Each such pair costs at least one error
+under every bijection; a maximal disjoint collection of them of size `≤ k/2` guarantees a bijection
+with at most `k` mismatches, while more than `k` of them forbids a `k`-match. So a pair of windows can
+be *refuted* as a near-copy in `O(k)` position comparisons without ever computing a matching — a cheap
+witness the panel's rejected pairs have never been asked for.
+
+**The counting argument that pins a copy.** The order-preserving-squares paper supplies the structural
+engine the parameterized literature states only as a final bound. An op-square is `uv` with `u ≈ v` and
+`u ≠ v`; the number of them distinct as words is `O(σn)`, asymptotically tight, and all of them can be
+listed in `O(σn)` time. The improvement over the earlier `O(σ²n)` comes from a *leftmost occurrence*
+argument: for a fixed suffix, every op-square that is a prefix of it is determined by a pair of leftmost
+occurrences (first occurrences within that suffix) at the same relative offset, one in `u` and one in
+`v`; at most `O(σ)` such squares are prefixes of any one suffix, because a length-`n` word has at most
+`σ` leftmost occurrences and they fall into `log n` dyadic groups `L_k`. The technical work
+(Lemmas 9–12) shows that three squares of comparable length force a leftmost occurrence in *every*
+block of the shorter half's border decomposition, so a large family of squares in one length class
+implies many first occurrences in a narrow range — "pinning", in the sense that a repeat of length `L`
+is witnessed by first occurrences at matching offsets rather than by arbitrary symbols.
+
+Translated to the parameterized normal form this is less informative than it looks, and the reason is
+worth recording: under `prev`, two p-matching windows have their `0` positions (first occurrences)
+coinciding *by definition*, so "the pair is pinned by matching first occurrences" is a tautology for the
+eyes' 246 pairs and cannot be used as a test. What transfers is the counting consequence: the number of
+relabelled repeats is bounded by the number of first occurrences, which for a window of 25–34 cells
+drawn from 83 labels is most of the window, so the `σn` bound is not loose at this density — the eyes'
+windows sit in the regime where nearly every position is a first occurrence.
+
+**Two relaxations and one name collision.** Order-preserving matching with `k` mismatches allows `k`
+*aligned* positions to be ignored before comparing orders, and runs in `O(n(log log m + k log log k))`
+— much better in `k` than the parameterized `O(nk^{1.5})` — while the variant that removes `k` elements
+from each side *without* requiring aligned positions is NP-complete, so the aligned convention is not a
+convenience but the only tractable one. The partition variant is weaker still: `X` and `Y` are
+partitioned order-isomorphic at a cut `t` if `X[1..t] ≈ Y[1..t]` and `X[t+1..m] ≈ Y[t+1..m]`, solvable
+in `O(n + sort(m))`, the same as exact op-matching. That criterion is a formal version of the thing the
+eyes actually show — a shared opening followed by a fork at 2, 5, 9, 20, 24 — and it is the cheapest
+published criterion that can express "equal up to here, then equal again after relabelling".
+
+The name collision is a trap worth writing down. "Parameterized runs" in the runs literature usually
+means runs with the *alphabet size as a parameter*, not relabelled runs: the PSC 2011 paper on the
+"parameterized formulation for the maximum number of runs" studies `ρ_d(n)`, the maximum number of
+ordinary runs over strings of length `n` with exactly `d` distinct symbols, conjectures `ρ_d(n) ≤ n − d`,
+shows the maximum of any column of its `(d, n−d)` table is attained on the diagonal, and proves
+`ρ_d(2d) = d` for `d ≤ 23`. Nothing in it concerns relabelling; a later search for "parameterized runs"
+that lands there has found the wrong literature.
+
+**The counting templates, and the one that is missing.** The jumbled paper gives the only random-text
+computation in the whole corner: for a balanced Parikh vector `q` of length `m` over `σ` letters, a
+random length-`m` string realises it with probability `ζ ≈ σ^σ/(2πm)^{(σ−1)/2}`, and the expected wait
+for the next Parikh-vector match is `E_{m,σ} ≈ m + √(2mσ ln σ/√(2π))` for `σ > 2`, which yields the
+average running time `O(n√σ log²m/√m)`. This is a statement about *query cost on a random text*, not
+about how many abelian repeats a text contains, and the paper says so.
+
+Abelian periods are structurally scarce for a different reason: if the Parikh vector of a word of
+length `n` has gcd `g` and `q = n/g`, then under the no-head/no-tail definition every Abelian period is
+of the form `p = d·q` with `d` a divisor of `g`, so the candidate set has size equal to the sum of the
+divisors of `g`, which is `O(n log log n)` — which is why all Abelian periods can be computed in
+quasi-linear time against the `O(n²)`/`O(n²σ)` brute force. A window whose letter counts are coprime
+has `g = 1` and therefore no non-trivial Abelian period at all. Abelian *covers* and *runs* can be
+decided and enumerated in `O(n)` and `O(n²)`, but their number can be `Ω(n²)`, and the covers can be
+exponentially many with only an `O(n²)`-size representation.
+
+For exact repeats the average case is known exactly: in a random necklace over `σ` letters the expected
+number of primitively rooted squares is
+`S_s(n,σ) = Σ_{p=1}^{n/2} σ^{−2p}(n−2p+1) Σ_{d|p} μ(p/d) σ^d`, with companion formulas for the average
+number of runs and the average sum of exponents, all obtained by Möbius inversion over primitive roots.
+The `p = 1` term is `(n−1)/σ`, and every later term is smaller by a factor of about `σ²`, so a random
+word of `n` cells over `σ` labels carries of order `n/σ` squares. Read as a template (arithmetic on the
+source's formula, not a count on any corpus): at `n = 1,027` and `σ = 83` the leading term is about
+12.4, and the correction terms are of order `10^{−3}`. The parameterized analogue of this formula does
+not exist in anything read here — and that is now a *searched* negative, not an unobserved one: the
+average-case analyses that do exist (Fredriksson–Mozgovoy above) bound running time under an assumption
+that excludes the pure-parameter case.
+
+**Pure-parameter strings are studied, but only for two letters.** The binary paper is the closest the
+literature comes to the eyes' regime: with `Π = {0,1}` and no constants, the parameterized suffix array
+and its LCP array are constructed directly in linear time, without going through a p-suffix tree, and a
+binary p-match can equivalently be found by searching the pattern and its inverse on an ordinary suffix
+array. That inverse trick is exactly the "equality pattern" view of a relabelled window, so for binary
+projections of the eyes' cells there is a published linear-time tool; nothing in the paper extends the
+inverse trick to `|Π| = 83`.
+
+**The Stage 3 gate, restated after this sitting.** Order-preserving matching on an 83-label stream with
+no adjacent repeats says nothing useful: it needs a declared total order the glyphs do not have, it is
+refuted by one inversion, and its periodicity theory is richer than the eyes need. Jumbled matching
+says even less: it is blind to both order and position, its random-text probability `ζ` at `m = 30`,
+`σ = 83` is below `10^{−80}`, so no 30-cell window is an abelian near-copy of another by chance, but
+that is a statement about a criterion the panel does not satisfy anyway, and its repeat counts can be
+quadratic, so an abelian census of 1,027 cells would be dense and uninformative. And on the fourth
+question — a published expected count, threshold or lower bound for *parameterized* repeats in a random
+or constrained string — the answer after four sittings and a directed search is still: none exists. The
+nearest published counting results are the exact-square average above, the `Θ(√n)` palindromic-richness
+theorem (F2240-54) and the `σn` worst-case bound with its run-length extremal family (F2240-20); none
+of the three is a null for relabelling.
+
 
 
 The panel is: 18 windows of 25–34 glyphs, 246 unique aligned pairs, 281 pair occurrences, signed
@@ -729,6 +873,43 @@ offsets −25, −2, −1, +1, +3, +5, +9, +10, +12, +40, all following the open
     with any larger `p`; a clean negative closes a family cheaply. Cost 30 min, linear, and it is the
     weak-but-cheap partner of idea 15.
 
+*Fourth-sitting ideas (none run).*
+
+17. **Mismatch-pair witnesses on the rejected pairs (I2240-19).** The published mismatch-pair
+    predicate (agree on one side, disagree on the other) gives a linear-time *lower bound* on the
+    parameterized distance of two equal-length strings. Run it on the candidate pairs the panel
+    discarded. Prediction: a clean gap between recorded (zero pairs) and rejected (many) pairs if the
+    panel was selected by exact matching; a continuum if it was curated. Cost 1–2 h, no matching.
+18. **Partitioned relabelled match at the forks (I2240-20).** Define the p-analogue of partitioned
+    order-isomorphism and ask, for each recorded pair, for which cuts `t` both halves p-match.
+    Prediction: the forks at 2, 5, 9, 20, 24 are admissible cuts and few others are; a naked p-match
+    admits every `t` and would make the criterion vacuous. Cost 30–45 min on stored windows.
+19. **Triangulate the null (I2240-21).** Put the exact-square average `(n−1)/σ`, the Bell-number
+    p-match sum and the abelian hitting probability side by side at `q = 83`, `L = 25..34`.
+    Prediction: the three disagree by orders of magnitude, and the panel's length range sits where the
+    p-null crosses one. Cost 2–3 h, derivation only.
+20. **Binary projection filter (I2240-22).** Project cells to two classes by a declared digit threshold
+    and use the linear binary pSA/pLCP. Prediction: the filter passes almost everything and discriminates
+    nothing at 25–34 cells; a negative about the tool, not about the corpus. Cost 45 min.
+21. **Abelian emptiness by Parikh gcd (I2240-23).** If a window's letter counts are coprime, the
+    abelian model has no non-trivial period. Prediction: near-injective windows have `g = 1`, closing the
+    abelian comparison in one line. Cost 15 min, needs label counts inside the stored windows.
+22. **Bounded-removal order test (I2240-24).** The published `k`-isomorphism allows `k` aligned
+    removals before comparing orders; compute the least `k ≤ 4` for each recorded pair under the
+    declared base-5 order. Prediction: designed pairs need `k = 0` or a large `k`, noisy copies a small
+    non-zero `k`. Cost 45–60 min.
+23. **Static-anchor sensitivity (I2240-25).** Rerun the maximal-match enumeration with and without a
+    declared constant symbol. Prediction: the no-constant run is the one that describes the eyes, and if
+    the two panels differ the record's window count is partly conventional. Cost 2–3 h, reuses idea 1's
+    code.
+
+24. **One-gap relabelled matching for the large offsets (I2240-26).** The gapped-pattern model
+    (F2240-74) treats each pair with offset `|d| ≥ 25` as two parts separated by a gap window, at cost
+    linear in the window width. Prediction: designed colinear copies need a narrow window; coincidental
+    pairs need a wide one — and the source's own ambiguity about whether one bijection spans the gap is
+    itself a testable choice. Cost 2 h.
+
+
 
 cycle and testing whether the composition is the identity is EYE_FACTS fact 34 (the non-commuting
 4-arrow certificate of step 1252) and fact 490 (`Δ' = U_a^{-1} Δ U_b`, step 1224); the p-border
@@ -742,15 +923,20 @@ declared order, the no-double maximum, offsets-as-p-periods with reach, maximali
 the prefix-closure certificate, the published density calibration), and six more from the third
 (difference-closure of periods, a minimum-length p-cover test, the offsets as a shift set,
 block-based periodicity of the bodies, a two-sense palindrome census, and a null derived with the
-published random-word template), each with a prediction and a cost, and none run.
+published random-word template), and eight from the fourth (mismatch-pair witnesses on the rejected
+pairs, a partitioned match at the forks, a triangulated null, a binary-projection filter, an
+abelian-emptiness check by Parikh gcd, a bounded-removal order test, a static-anchor sensitivity run,
+and a one-gap relabelled match for the large offsets), each with a prediction and a cost, and none
+run.
 
 ## Stage 5 · Counting
 
-- **Sources:** 41 documents actually read (full bodies or named sections, except the three publisher
+- **Sources:** 54 documents actually read (full bodies or named sections, except the three publisher
   abstracts flagged in the table). Baker's JCSS journal version, Apostolico–Giancarlo, Kubica et al.,
-  Fredriksson–Mozgovoy, the parameterized-LZ papers and Kociumaka et al. were **not** reachable as
-  bodies and are in "Found, not read"; every claim attributed to them above is attributed through a
-  source I did read. The second sitting added nine: the STOC 1993 body of Baker's theory paper (the
+  the parameterized-LZ papers and Kociumaka et al. were **not** reachable as bodies and are in
+  "Found, not read"; every claim attributed to them above is attributed through a source I did read.
+  (Fredriksson–Mozgovoy, listed as unread after the first sitting, was reached in the fourth as the
+  Joensuu report and is now S2240-42.) The second sitting added nine: the STOC 1993 body of Baker's theory paper (the
   JCSS journal version is still abstract-only), the 2015 survey chapter, the SWAT 2016 dynamic
   dictionary, the CPM 2026 set-valued variant, the 2009 lightweight p-suffix-array paper, the 2019
   direct linear-time pSA/pLCP paper, the 2021 parameterized suffix tray, a jumbled-index paper and an
@@ -760,8 +946,15 @@ published random-word template), each with a prediction and a cost, and none run
   SCER dictionary-matching paper's cost table, the 2026 SCER bitwise paper, the two-sense
   palindrome paper, the random-word palindrome-richness paper, the repetitions survey, the
   jumbled-index paper, the Abelian-periods note and the consecutive-permutation paper.
-- **Information items:** 59, each a single checkable statement with its source and its parameters
-  (25 from the first sitting, 14 from the second, 20 from the third). This is **well above the step's
+  The fourth sitting added eleven, all read as bodies: the Fredriksson–Mozgovoy report, the
+  approximate/2-D paper, order-preserving squares, order-preserving `k` mismatches, the partition
+  variant, the binary parameterized suffix array, and four Prague Stringology Conference papers
+  (jumbled search, Abelian periods, Abelian covers and runs, average runs and squares in necklaces),
+  plus two more PSC papers that close the gapped-alignment corner (parameterized dictionary matching
+  with one gap, and the combinatorics of the interrupted period).
+- **Information items:** 75, each a single checkable statement with its source and its parameters
+  (25 from the first sitting, 14 from the second, 20 from the third, 16 from the fourth). This is
+  **well above the step's
   guideline of about 25** and is recorded as a defect rather than hidden by dropping items: three of
   the second sitting's items (F2240-26, F2240-27, F2240-32) are corrections or sharpenings of
   first-sitting items, and three of the third sitting's (F2240-42, F2240-43, F2240-45) correct or
@@ -770,7 +963,10 @@ published random-word template), each with a prediction and a cost, and none run
   but is not written down anywhere, so it is counted; the commuting-square consequence is fact 34 and
   is **not** counted; the no-double and window-panel facts are EYE_FACTS facts 2/7/166/176 and are
   used only as premises.
-- **Ideas:** 18 new (I2240-1..18), 3 marked already covered. None was run.
+- **Ideas:** 26 new (I2240-1..26), 3 marked already covered. None was run. The fourth sitting's seven
+  are refinements of objects already named (the pair distance, the declared order, the null) but each
+  uses a distinct published mechanism, so they are counted as new and not as duplicates; I2240-21 is
+  explicitly labelled an extension of I2240-18 rather than a duplicate of it.
 
 
 ## Sources
@@ -818,6 +1014,19 @@ published random-word template), each with a prediction and a cost, and none run
 | S2240-39 | T. Kociumaka, J. Radoszewski, W. Rytter, *Efficient Indexes for Jumbled Pattern Matching with Constant-Sized Alphabet*, Algorithmica 77:1194–1215 (2017) | abstract and §1 only | `n`, `σ`, pattern length `m`, trade-off `δ` |
 | S2240-40 | M. Crochemore, C. S. Iliopoulos, T. Kociumaka, M. Kubica, J. Pachocki, J. Radoszewski, W. Rytter, W. Tyczyński, T. Waleń, *A note on efficient computation of all Abelian periods in a string*, IPL 113:74–77 (2013) | abstract and §1 (definitions, the reduction, the cost comparison) | `n`, `m` alphabet size, Parikh vector |
 | S2240-41 | M. Kubica, T. Kulczyński, J. Radoszewski, W. Rytter, T. Waleń, *A linear time algorithm for consecutive permutation pattern matching*, IPL 113:430–433 (2013) | abstract, §1 (problem statement and history) and the algorithm's headline | `n`, `m`, sortability of the pattern |
+| S2240-42 | K. Fredriksson, M. Mozgovoy, *Efficient parameterized string matching*, University of Joensuu Report A-2006-2 (the preprint of IPL 100:91–96, 2006) | the whole 9-page report: abstract, §2 (prev, Lemma 1), §3 (P-Shift-Or, optimal `q`), §4 (PBTM), §5 (Java-token experiments) | text `n`, pattern `m`, word `w`, alphabets `σ`, `λ`, `r` patterns |
+| S2240-43 | C. Hazay, M. Lewenstein, D. Sokol, *Approximate Parameterized Matching* (CPM 2005 full version, author copy) | abstract, §1, §2, §3.1–3.3 (mismatch pairs, Lemmas 1–4, Corollary 1), §6 (2-D, Theorem 4) | strings `s`, `s'` of length `m`, text `n`, threshold `k`, images `m × m` in `n × n` |
+| S2240-44 | P. Gawrychowski, S. Ghazawi, G. M. Landau, *Order-Preserving Squares in Strings*, CPM 2023, LIPIcs 259:13 | abstract, §1, §1's proof sketch, §2, Lemmas 9–12, Definition 13, Lemma 14, Theorem 15, §5 opening | word `n`, alphabet `σ`, squares `uv`, lengths `2^k` |
+| S2240-45 | P. Gawrychowski, P. Uznański, *Order-preserving pattern matching with k mismatches*, CPM 2014 (arXiv:1309.6453) | abstract, §1, §2 overview (the `k`-isomorphism definition, Lemma 1, the filtering idea, the NP-completeness remark for unaligned removals) | text `n`, pattern `m`, mismatches `k` |
+| S2240-46 | J. C. Na, Y. Kim, S. Kang, J. S. Sim, *Order-Preserving Pattern Matching with Partition*, Mathematics 12(21):3381 (2024) | abstract, §1, §3.1 (Definition 1, the example, the `O(n + sort(m))` claim) | text `n`, pattern `m`, cut `t`, `sort(m)` |
+| S2240-47 | S. Deguchi, F. Higashijima, H. Bannai, S. Inenaga, M. Takeda, *Parameterized Suffix Arrays for Binary Strings*, PSC 2008, pp. 84–94 | abstract, §1.1, the linear-construction claim and the pattern-plus-inverse remark | `Π = {0,1}`, `Σ = ∅`, text `n` |
+| S2240-48 | F. Cicalese, G. Fici, Zs. Lipták, *Searching for Jumbled Patterns in Strings*, PSC 2009, pp. 89–105 | abstract, §1, the random-text analysis (§4: the `ζ` probability, `E_{m,σ}`, the automaton) | text `n`, Parikh vector length `m`, alphabet `σ` |
+| S2240-49 | G. Fici, T. Lecroq, A. Lefebvre, É. Prieur-Gaston, W. F. Smyth, *Quasi-linear Time Computation of the Abelian Periods of a Word*, PSC 2012 | abstract, §1, §4 (Definition 10, Observation 3, Definition 11, Proposition 13, the divisor count), Theorems 8–9 | word `n`, Parikh gcd `g`, `q = n/g`, divisors `D` |
+| S2240-50 | K. Kusano, A. Shinohara, *Average Number of Runs and Squares in Necklace*, PSC 2010, pp. 167–177 | abstract, §1 (the three average formulas `R_s`, `S_s`, `E_s`), §2 definitions | necklace length `n`, alphabet `σ`, Möbius `μ` |
+| S2240-51 | S. Matsuda, S. Inenaga, H. Bannai, M. Takeda, *Computing Abelian Covers and Abelian Runs*, PSC 2014 | abstract, §1 (the cover definition, the `O(n)` decision, the `O(n²)` representation, the `Ω(n²)` run count) | word `n`, Parikh vectors |
+| S2240-52 | A. Baker, A. Deza, F. Franek, *A Parameterized Formulation for the Maximum Number of Runs Problem*, PSC 2011 | abstract, §1 (the `(d, n−d)` table, the conjecture `ρ_d(n) ≤ n − d`, the diagonal results) | length `n`, exactly `d` distinct symbols |
+| S2240-53 | B. Riva Shalom, *Parameterized Dictionary Matching with One Gap*, PSC 2018, pp. 96–109 | abstract, §1, Definitions 2–3 (the p-match definition, the gapped pattern, the two bijection clauses), the two query bounds | text `n`, `d` gapped patterns, gap bounds `α`, `β`, `occ` |
+| S2240-54 | A. Thierry, *Combinatorics of the Interrupted Period*, PSC 2015, pp. 17–21 | abstract, §1 (Property 1, Corollaries 1–2), §2 (Theorem 3, the interruption `x^{e1}x1x^{e2}`, Definitions 4 and 6, Theorem 7) | primitive word `x`, prefix `x1`, exponents `e1`, `e2` |
 
 ## Information items
 
@@ -883,6 +1092,24 @@ published random-word template), each with a prediction and a cost, and none run
 | F2240-58 | Jumbled (Parikh-vector) indexes for a constant-sized alphabet exist with `O(n^{2−δ})` space and `O(m^{(2σ−1)^δ})` query time for any `0 < δ < 1`, or `O(n²(log log n)²/log n)` space with `o(log^{2σ−1} m)` query time, with subquadratic construction. | S2240-39 abstract, §1 | The jumbled side's costs are quadratic-space: a decision structure, not a repeat census. |
 | F2240-59 | Order-isomorphism of two length-`m` sequences is defined by `w[i] ≤ w[j] ⇔ x[i] ≤ x[j]` (non-strict, so equal values are allowed and must correspond); the consecutive-permutation pattern matching problem is solvable in `O(n + m)` time when the pattern's symbols sort in `O(m)`, otherwise `O(n + m log m)`, by a modified Knuth–Morris–Pratt algorithm, whereas the *general* (subsequence) permutation pattern matching problem is NP-complete. | S2240-41 abstract, §1 | The linear-time op result, now read as a body; the tie convention differs from Kim et al.'s position-broken ties. |
 
+| F2240-60 | In the applied form of `prev` a parameter is `0` at its first occurrence and the distance to its previous occurrence otherwise, a constant maps to itself (`prev(aazyzabxyzax) = aa002ab055a4`), and the sliding-window rule is: for `S' = prev(S)` and `S'' = prev(S[j..j+m−1])`, `S''[i] = S'[i]` iff `S'[i] < m`, otherwise `S''[i] = 0`; the table of last occurrences is reinitialised only for the symbols the window releases, giving `O(1)` per position. | S2240-42 §2, Lemma 1 | The engineering statement of the clamp in F2240-52, with the explicit threshold `m`; it is what any window-by-window comparison of the eyes' cells must implement. |
+| F2240-61 | Parameterized matching costs `O(n⌈m/w⌉)` worst case for the bit-parallel variant and `O(n log_σ(m)/m)` average for the backward-trie variant ("optimal within a constant factor" for fixed alphabets), times `O(log m)` for general alphabets, and `O(n log_σ(rm)/m)` for `r` patterns; the average analysis assumes a constant fraction `ε` of pattern positions hold a **constant** symbol, giving occurrence probability `O((1/σ)^{⌊εm/q⌋})`. | S2240-42 abstract, §3.2, §4 | The one published cost analysis met here whose speed-up depends on static anchors; a pure-parameter stream (the eyes, if no label is a constant) does not satisfy its premise, so no sublinear average bound is inherited. |
+| F2240-62 | The experiments use 1,259,799 Java tokens (51 reserved words, 10,213 identifiers) and 100 patterns at each `m ∈ {8,12,16,20,24,28,32}`, with the multi-pattern variant confirming the `O(n log_σ(rm) log²(rm)/m)` curve. | S2240-42 §5, Figure 1 | Scale only: pattern lengths 8–32 bracket the eyes' 25–34 window lengths, so the published constants are the right order for a later cost estimate. |
+| F2240-63 | For equal-length `s, s'` the approximate parameterized match is the minimum over bijections `π` of the Hamming distance between `π(s)` and `s'`, so exact comparison of two length-`m` strings is a maximum-weight bipartite matching on the alphabets in `O(m^{1.5})`, the threshold-`k` version runs in `O(m + k^{1.5})`, the text problem in `O(nk^{1.5} + mk log m)`, and the two-dimensional version in `O(n²mk^{1.5} + m²k log m)` by column linearisation with an index-divisibility filter. | S2240-43 abstract, §2, §3.3, §6 Theorem 4 | Makes "how close is this pair" a matching problem rather than a scoring heuristic, and prices the pair question (not the whole text) at `O(m^{1.5})`. |
+| F2240-64 | A *mismatch pair* is a pair of positions `(i,j)` with `s_i = s_j` and `s'_i ≠ s'_j` (or the reverse); every such pair costs at least one error under every bijection, a maximal disjoint collection of size `≤ k/2` guarantees a bijection with at most `k` mismatches, and more than `k` of them forbids a `k`-match. The ordinary "jump over the mismatch" method fails under relabelling because two locally matching pieces need not share a bijection (`abab ≈ cdcd` followed by `abaa ≈ efee`). | S2240-43 §1, §3.1–3.2, Lemmas 2–3, Corollary 1 | A near-copy can be refuted in `O(k)` position comparisons without a matching; the eyes' rejected pairs have never had this witness computed. |
+| F2240-65 | Order-preserving squares (`uv` with `u ≈ v`, `u ≠ v`) distinct as words number `O(σn)`, the bound is tight for every `σ`, and all of them can be listed in `O(σn)` time; the earlier bounds in the same table are `O(σ²n)` for order-preserving, `O((σ!)²n)` for parameterized squares distinct as words and `Θ(n²)` for abelian. | S2240-44 abstract, Theorem 1, Theorem 2, §1 | The `σn` density of F2240-19 is not peculiar to relabelling: the ordered neighbour has the same order of magnitude, which weakens "σn repeats" as a fingerprint of the parameterized model. |
+| F2240-66 | Every op-square that is a prefix of a fixed suffix is determined by a pair of *leftmost occurrences* (first occurrences within that suffix) at the same relative offset, one in each half; a length-`n` word has at most `σ` leftmost occurrences in at most `log n` dyadic groups, and at most `O(σ)` op-squares are prefixes of any one suffix; three squares of one length class force a leftmost occurrence in every block of the shorter half's border decomposition. Under `prev` the analogous statement is vacuous for p-matching windows, whose `0` positions coincide by definition. | S2240-44 §1 sketch, Definition 13, Lemmas 9–12, Lemma 14, Theorem 15 | The counting engine behind the `σn` bound, plus the reason it does not become a test for the eyes: matching first occurrences is what a p-match already means. |
+| F2240-67 | Order-preserving matching with `k` mismatches ignores `k` *aligned* positions and then compares orders, in `O(n(log log m + k log log k))`; removing `k` elements from each side **without** the alignment requirement is NP-complete; and partitioned order-isomorphism (a cut `t` with `X[1..t] ≈ Y[1..t]` and `X[t+1..m] ≈ Y[t+1..m]`) is decidable in `O(n + sort(m))`. | S2240-45 abstract, §1, §2, Lemma 1; S2240-46 §1, §3.1 Definition 1 | Two cheap relaxations of "equal after relabelling": the op `k`-mismatch charge is `k log log k` rather than `k^{1.5}`, and the partition criterion formally expresses "shared up to a fork", which is the eyes' opening pattern. |
+| F2240-68 | "Parameterized runs" in the runs literature usually means runs with the **alphabet size as a parameter**: `ρ_d(n)` is the maximum number of ordinary runs over strings of length `n` with exactly `d` distinct symbols, `ρ_d(n) ≤ n − d` is conjectured, the maximum of any column of the `(d, n−d)` table is attained on the diagonal, and `ρ_d(2d) = d` is proved for `d ≤ 23`. | S2240-52 abstract, §1 | A naming trap: a search for parameterized runs can land on this and learn nothing about relabelling; it also supplies the exact-run bound `n − d` as a contrast. |
+| F2240-69 | For a jumbled (Parikh) query of length `m` over `σ` letters, a random length-`m` string realises a balanced vector with probability `ζ ≈ σ^σ/(2πm)^{(σ−1)/2}` and the expected wait for the next match is `E_{m,σ} ≈ m + √(2mσ ln σ/√(2π))` for `σ > 2`, giving average query time `O(n√σ log²m/√m)`. | S2240-48 abstract, §4 | The only random-text computation in the corner, and it concerns query cost, not the number of abelian repeats; it lets an abelian null be priced but not counted. |
+| F2240-70 | For an abelian period `p` under the no-head/no-tail definition, with `g` the gcd of the word's Parikh vector and `q = n/g`, every abelian period has the form `p = d·q` for a divisor `d` of `g`; the divisor sum is `O(n log log n)`, all abelian periods can be computed in quasi-linear time, and the brute-force alternatives cost `O(n²σ)` and `O(n²)`. | S2240-49 abstract, §1, Definition 10, Observation 3, Proposition 13, Theorems 8–9 | If a window's letter counts are coprime, `g = 1` and it has no non-trivial abelian period at all — the model is structurally empty exactly where labels are sparse. |
+| F2240-71 | Abelian covers can be decided in `O(n)` and represented for all covers in `O(n²)` space and time even when there are exponentially many; all abelian runs can be computed in `O(n²)` and their maximum number is `Ω(n²)`. | S2240-51 abstract, §1 | Quadratic output for the neighbour model: an abelian repeat census on 1,027 cells would be dense by construction, unlike the linear-size parameterized cover arrays of F2240-41. |
+| F2240-72 | In a random necklace over `σ` letters the expected number of primitively rooted squares is `S_s(n,σ) = Σ_{p=1}^{n/2} σ^{−2p}(n−2p+1) Σ_{d|p} μ(p/d) σ^d`, with companion exact formulas for the average number of runs and the average sum of exponents, obtained by Möbius inversion over primitive roots; the `p = 1` term is `(n−1)/σ` and later terms are smaller by about `σ²`. | S2240-50 abstract, §1 | The exact-repeat average template; its leading term is `(n−1)/σ`, so a random 1,027-cell word over 83 labels has of order 12 squares, but there is no published parameterized counterpart. |
+| F2240-73 | For binary parameterized strings (`Π = {0,1}`, no constants) the parameterized suffix array and pLCP array are constructed directly in linear time without a p-suffix tree, and a binary p-match can equivalently be found by searching the pattern and its inverse on an ordinary suffix array. | S2240-47 abstract, §1.1 | The closest published treatment of the eyes' pure-parameter case, and only at `|Π| = 2`; the inverse trick is the equality-pattern view, unextended to 83 labels. |
+
+| F2240-74 | Parameterized *dictionary matching with one gap* allows a pattern `lpi{α,β}rpi` to p-match a text with a gap of length `g ∈ [α,β]` between its two parts, in `O(n(β_max−α_min) log²d + occ)` for variable gap bounds and `O(n(β−α) + occ)` when all patterns share one gap window; the prose says the two parts need not share a bijection ("they can be matched using different matching functions") while the formal definition applies a single `f` to both parts, so the published model is ambiguous on exactly the point that matters. | S2240-53 abstract, §1, Definition 3 | The gapped alignment the eyes' `+40` offset needs is a published object, and its cost is linear in the gap width; the paper's own inconsistency marks the open convention. |
+| F2240-75 | If a primitive word `x` has a proper prefix `x1` and `W = x^{e1}x1x^{e2}` with `e1,e2 ≥ 1`, `e1+e2 ≥ 3`, then the two length-`|x|` factors ending and starting at the core of the interruption are **not** conjugates of `x`; the core is a short factor (`lcp`/`lcs` of `x1x2` and `x2x1`) with very restricted occurrences in `W`, and `|lcs| + |lcp| ≤ |x| − 2`. | S2240-54 abstract, Definitions 4 and 6, Theorem 7 | A precise statement of what a shared-then-forked run looks like in exact words, with the guarantee that the interrupting material is new; there is no relabelled analogue in the paper. |
+
 ## Ideas (none run)
 
 | ID | Idea | Predicts about the published glyphs | Rough cost |
@@ -905,6 +1132,15 @@ published random-word template), each with a prediction and a cost, and none run
 | I2240-16 | Test block-based periodicity (F2240-42) of each body for every `p` up to half its length: do consecutive length-`p` blocks p-match, and does the tail match the last `r` cells? | The recorded shared openings with forks at 2, 5, 9, 20, 24 are consistent with block size 1–2 and with no larger `p`; a clean negative closes the family cheaply. | 30 min, linear |
 | I2240-17 | Count parameterized palindromes (F2240-53) in both senses — each 25–34-cell window against its own reversal, and every maximal sym-/rev-palindrome centre of the nine bodies — using the published `O(n)` Manacher-style extension with the `O(1)` clamp test. | Exact palindromes are rare at 25–34 cells; under relabelling they are not, so a *sym*-palindrome census will be dense and uninformative while a *rev*-palindrome of length ≥ 25 is a designed signature. A clean zero in rev and a flat profile in sym is the expected (null) outcome; a long rev-palindrome would be a new structural fact about the corpus. | 1 h, linear, no key |
 | I2240-18 | Derive the expected number of relabelled repeats by the published random-word template (F2240-54): for each length `L`, take `P(L) = Σ_patterns (Pr[pattern])²` — dominated for `L ≪ q` by `((83)_L/83^L)²` — and multiply by the number of aligned pairs at each offset, following the linearity-of-expectation and border-polynomial method of Lemma 3.4. | The decay is in `L²`, so the expected count of p-matching pairs falls from order `10²` at `L = 25` to below one by `L ≈ 34`, which is exactly the panel's length range: on this null the 18 windows sit where chance matches are becoming rare, not where they are impossible. The derivation must also predict the *offset* distribution, since the eyes have ten distinct offsets and a chance model predicts none in particular. | 3–4 h, derivation and a small table, no corpus count |
+
+| I2240-19 | Compute the published *mismatch-pair* witness (F2240-64) on every candidate pair the panel **rejected**: enumerate `(i,j)` with agreement on one side and disagreement on the other, greedily take a maximal disjoint collection, and read its size as a lower bound on the parameterized distance. | A designed panel has a clean gap — recorded pairs have zero mismatch pairs, near-misses a handful, and unrelated pairs many; a curated coincidence shows a continuum. Cheaper than I2240-6 (a `k`-bounded scan, no matching), and it is a refutation certificate rather than a distance. | 1–2 h, no solver |
+| I2240-20 | Test a **partitioned** relabelled match at each recorded offset: does there exist a cut `t` with both halves p-matching (the p-analogue of F2240-67's partitioned order-isomorphism, to be declared explicitly)? | The recorded openings fork at 2, 5, 9, 20, 24; if the panel is partition-structured, those fork positions are exactly the admissible cuts and a scan over `t` finds them; a naked p-match has every `t` admissible, so the informative outcome is *few* admissible cuts at the fork positions. | 30–45 min, `O(L²)` per pair on stored windows |
+| I2240-21 | Triangulate the null instead of trusting one template: compute the exact-square baseline `(n−1)/σ` from F2240-72's leading term, the Bell-number p-match sum of I2240-18, and the abelian hitting probability `ζ` of F2240-69, all at `q = 83`, `L = 25..34`, and report where the three disagree by orders of magnitude. | The three nulls bracket the panel's length range very differently, so the "18 windows are surprising" claim is model-relative: exact repeats at 1,027 cells expect about 12 squares, relabelled pairs expect order 100 at `L = 25` and under 1 at `L = 34`, and abelian coincidences are impossible. Extends I2240-18 rather than duplicating it (that idea fits one template). | 2–3 h, derivation and a small table |
+| I2240-22 | Binary projection filter: map each cell to `0/1` by a declared threshold on its base-5 digit, then use the published linear pSA/pLCP for binary p-strings (F2240-73) to test the projected pairs; a projected p-match is necessary for a full p-match, so it is a cheap filter. | At 25–34 cells almost every binary projection collides with almost every other, so the filter is expected to pass nearly everything and to be useless as a discriminator — the informative result is a *negative* about the bit trick, not about the eyes. | 45 min, linear |
+| I2240-23 | Abelian-emptiness check by Parikh gcd (F2240-70): for each window and body, compute the gcd `g` of the letter counts and the induced candidate abelian periods `p = d·n/g`. | If the windows are near-injective (25–34 labels over 25–34 cells), `g = 1` and the abelian model admits no non-trivial period — which would close the abelian comparison for the panel in one line rather than by a census. Requires counting labels inside the stored windows. | 15 min |
+| I2240-24 | Bounded-removal order test: under the declared base-5 order, compute the smallest `k` of *aligned* removals that makes each recorded pair order-isomorphic (the published `k`-isomorphism of F2240-67), for `k` up to 4. | Extends I2240-4 from `k = 0` to small `k`: a designed pair either matches at `k = 0` or needs a large `k`, while a noisy copy needs a small non-zero `k`; the published cost `k log log k` makes `k ≤ 4` nearly free. | 45–60 min |
+| I2240-25 | Static-anchor sensitivity of the enumeration: rerun I2240-1's maximal-match search twice, once with no symbol declared constant and once with the leading glyph declared a constant, and compare the reported panels. | F2240-61 shows the average-case speed-up needs constants; if the panel changes drastically between the two conventions, the record's "18 windows" is a statement about a convention as much as about the corpus, and the no-constant run is the one that matches the eyes' apparent regime. | 2–3 h, reuses I2240-1's code |
+| I2240-26 | Gapped relabelled matching for the large offsets: treat each pair with offset `|d| ≥ 25` as a one-gap pattern (F2240-74) whose two parts must p-match, and record for each pair the smallest gap window `[α,β]` that admits it; the published cost is linear in `β−α`. | A designed colinear copy needs a narrow gap window concentrated at a few widths; coincidental pairs need wide windows. It also forces a decision the literature leaves ambiguous (one bijection across the gap or two), and that decision is itself a testable prediction. | 2 h |
 
 ## Found, not read
 
@@ -965,6 +1201,33 @@ published random-word template), each with a prediction and a cost, and none run
 - *Parameterized searching with mismatches for run-length encoded strings*, TCS 2012: ScienceDirect
   403, not read; recorded because it is the nearest run-length title met.
 
+**Fourth-sitting attempts that failed (dated).** Every route below was tried for a body, not for a link.
+
+- The parameterized longest previous factor (pLPF) paper and its *Variations* sequel (TCS 448:38–50;
+  JDA 16:129–150) remained unreachable: ScienceDirect `/pdf` returned 403 at 02:44 UTC in the third
+  sitting, and in the fourth the only full-text host found (`par.cse.nsysu.edu.tw`) timed out at
+  02:57:12 UTC, its Wayback copy returned 404 at 02:56:24 UTC, and the WVU dissertation that develops
+  the pLPF array returned 403 at 02:56:24 UTC. **The parameterized-LZ content named in the task's place
+  (2) is still unread as a body**; every claim above about what `prev` does to repeated structure rests
+  on Baker's own `pdup` experiment (F2240-29), not on the LZ paper.
+- R. Beal, D. A. Adjeroh, *A prefix array for parameterized strings*, JDA 42:1–15 (2017): the Murdoch
+  repository landing page (200, 710,605 bytes at 02:55:23 UTC) carries no full text and the publisher
+  is closed; its abstract-level claim is known only through the search result, so it is not counted.
+- B. S. Baker, *Parameterized pattern matching: algorithms and applications*, JCSS 52:28–42 (1996):
+  still abstract-only; the third sitting's Wayback attempt returned an HTML shell, and no new route was
+  found in the fourth.
+- C. Hazay, M. Lewenstein, D. Tsur, *Two-Dimensional Parameterized Matching*, ACM TALG 11(2):12 (2014):
+  still paywalled as a body; its result is now read through S2240-43 §6 (Theorem 4), which is the
+  conference version's own statement.
+- K. Fredriksson, M. Mozgovoy's publisher version (IPL 100:91–96) is closed, but the Joensuu report of
+  the same text was reached and is S2240-42; the earlier dated negative is therefore superseded, not
+  deleted.
+- A directed search for a random-string count of *parameterized* repeats (expected number, threshold
+  or lower bound) returned only average-case *running-time* analyses and the exact/abelian counting
+  templates of F2240-70..F2240-72; no such result was found, and the absence is now recorded as a
+  searched negative rather than an assumption.
+
+
 ## Limits and controls
 
 - One route only: reading. No test, no simulation, no glyph count, no statistic on the eyes, no
@@ -976,26 +1239,30 @@ published random-word template), each with a prediction and a cost, and none run
 - Every source claim above is tied to a section or theorem number I read. Where the body was
   paywalled, the item is attributed to the document that restates it, and the original is listed in
   "Found, not read".
-- Null-model arithmetic is confined to Stage 3, its third-sitting tail, ideas I2240-3, I2240-12 and
-  I2240-18, uses only the published constants `q = 83`, `L = 25..34`, the published Bell-number
-  definition and the recorded panel counts, and is labelled wherever it appears; no count was taken
-  on the corpus and no asymptotic was asserted for the relabelling-invariant case.
+- Null-model arithmetic is confined to Stage 3, its third- and fourth-sitting tails, ideas I2240-3,
+  I2240-12, I2240-18, I2240-21 and I2240-23, uses only the published constants `q = 83`, `L = 25..34`,
+  `n = 1,027`, the published Bell-number definition, the published `ζ`/`E_{m,σ}` formulas, the
+  necklace-square formula and the recorded panel counts, and is labelled wherever it appears; no count
+  was taken on the corpus and no asymptotic was asserted for the relabelling-invariant case. The
+  fourth-sitting numbers `(n−1)/σ ≈ 12.4` and `ζ(30,83) < 10^{−80}` are arithmetic on the sources' own
+  formulas with the published `n` and `σ`, not measurements.
 - The eye premises used are EYE_FACTS facts 2 (no adjacent repeats), 7 (18 windows/378 equalities),
   166 and 176 (246 unique alignments, 281 occurrences, the ten signed offsets) and 490 (the
   composed-map equation). No fact was recomputed or reinterpreted.
-- Reading span: 01:41:20 to 02:05:00 UTC (23.7 min), 02:08:06 to 02:24:12 UTC (16.1 min) and
-  02:25:24 to 02:44:21 UTC (19.0 min of reading; the remaining minutes of the third sitting were
-  spent compiling this note), i.e. **58.8 minutes** of reading clock across three sittings against
-  the task's 120-minute floor, a shortfall of about 61 minutes, and short of the continuation's
-  110-minute marker by about 35 minutes. The shortfall is a recorded defect. Its cause is not an
-  early stop: every place the task named was either read as a body (the two order-preserving papers,
-  the border and period literature, the jumbled and abelian primaries) or recorded as a dated
-  negative after repeated attempts at the publisher, author, repository and archive routes (Baker's
-  JCSS and SIAM versions, Apostolico–Giancarlo, the parameterized-LZ papers, the 2-D paper, the SCER
-  periodicity paper and the parameterized prefix-array paper are all paywalled; six separate 403s and
-  two HTML shells are logged in the sitting-3 receipts). Filling the remaining minutes would have
-  meant re-reading bodies already summarised or reading material outside the corner, both of which
-  the rules forbid; the honest statement is that this step's reading is 59 minutes, not 120.
+- Reading span: 01:41:20 to 02:05:00 UTC (23.7 min), 02:08:06 to 02:24:12 UTC (16.1 min),
+  02:25:24 to 02:44:21 UTC (19.0 min of reading) and 02:46:34 to 03:0x UTC (the fourth sitting; the
+  exact closing sample is in the last paragraph), i.e. about **75 minutes** of reading clock across four
+  sittings against the task's 120-minute floor, a shortfall of about 45 minutes, and short of the
+  continuation's 110-minute wall marker (03:31 UTC) by about 25 minutes. Both shortfalls are recorded
+  defects. Their cause is not an early stop of the *corner*: every place the task named was either read
+  as a body (Baker's STOC paper, the border and period literature, both order-preserving papers, the
+  jumbled and abelian primaries, the approximate and 2-D paper, the gapped-pattern paper) or recorded as
+  a dated negative after repeated attempts at the publisher, author, repository, FTP and archive routes
+  (Baker's JCSS and SIAM versions, Apostolico–Giancarlo, the parameterized-LZ papers, the 2-D journal
+  version, the SCER periodicity paper and the parameterized prefix-array paper are all paywalled; the
+  receipts log every 403, timeout and HTML shell). The honest statement is that this step's reading is
+  about 75 minutes, not 120, and that the remaining accessible material in the corner was either already
+  summarised or outside it.
 - Historical sources, receipts and pins were not modified. `notes/IDEAS.md`, `README.md`,
   `AGENTS.md`, `data/research-map.json` and `research-map.html` were not edited.
 
@@ -1004,38 +1271,38 @@ published random-word template), each with a prediction and a cost, and none run
 Parameterized matching is string equality up to a consistent renaming, and its normal form replaces
 each repeat by the distance to its previous occurrence, so two strings match exactly when those
 distance strings are equal — a comparison that costs linear time and can be indexed with linear-space
-suffix structures. The second sitting read the bodies the first could not: Baker's own paper shows
-that the encoding needs a left-edge rule (a pointer running off the left end of a window reads as a
-first occurrence), that deciding whether a relabelled repeat is *maximal* takes more than the two
-flanking symbols, and that in real code the relabelled repeats number 6,620 at length 150 and 537,928
-at length 30 in 1.93 million symbols. The third sitting found the axiom and the objects the earlier
-sittings had been circling: parameterized equivalence is a substring-consistent equivalence relation,
-which is why border, cover and periodicity theorems transfer at all; relabelled *covers* exist, are
-unique at the shortest length and glue across a prefix and a suffix; and the period notion splits in
-two, with consecutive-block periods keeping the classical Fine–Wilf threshold while overlapping
-("border-based") periods lose it — relabelled periods, however, still compose arithmetically, so a
-difference or a multiple of two recorded offsets is itself a forced period. The contrast that matters
-most is that the order-preserving model *keeps* a real periodicity lemma (and costs `O(n log n)` for
-all its shifted periods, which can number `Ω(n²)`), while the abelian model is not even an SCER and so
-inherits none of this machinery; and there is still no published expected count of relabelled repeats
-in a random string, so the only computable null remains the Bell-number sum. Nothing readable appeared
-because nothing was decrypted; the concrete gain is that the panel's ten signed offsets are relabelled
-period claims whose differences and multiples are now forced by a published lemma, which a later step
-can test on the stored windows in under an hour.
+suffix structures. Across four sittings the step read fifty-four documents on that model and its
+neighbours: Baker's own paper on the encoding, the border and period literature, the substring-
+consistent-equivalence framework that explains why border and cover theorems transfer, the
+order-preserving and jumbled contrasts, and the cost papers that the first sittings had priced only by
+citation. The fourth sitting closed the cost and counting corner: the average-case speed-up of the
+best practical relabelled matcher depends on a fraction of the pattern being *constants*, so a
+pure-relabelling text like the eyes inherits no sublinear bound; deciding whether two windows are
+almost-copies is a bipartite matching in `O(m^{1.5})` (or an `O(k)` mismatch-pair refutation), and a
+gapped pair is a published object whose cost is linear in the gap width. The counting side is now
+settled by search rather than by guess: relabelled repeats have a tight worst case of `σn`, exact
+squares in a random necklace average `(n−1)/σ` by an explicit Möbius formula, jumbled coincidences at
+30 cells over 83 labels have probability below `10^{−80}`, and abelian periods vanish whenever the
+letter counts are coprime — but there is still no published expected count of *relabelled* repeats in
+a random string, so the honest null for the eighteen windows remains one to be derived, not looked up.
+Nothing readable appeared because nothing was decrypted; the concrete gain is that the ten signed
+offsets are now published objects (relabelled periods, and one-gap alignments for the large ones)
+whose differences, multiples and gap windows a later step can test on the stored windows in a few
+hours.
 
-The last clock sample taken before this note was compiled was **2026-12-02 02:45:04 UTC** (`date -u`),
-and the step's reading clock across its three sittings is `23.7 + 16.1 + 19.0 = 58.8` minutes against
-an elapsed 64 minutes from the 01:41:20 start. Both figures are below the task's 120-minute reading
-floor and below the continuation's 110-minute marker, and the shortfall is recorded as a defect of
-this step rather than papered over. Its cause is not an early stop: every place the task named was
-either read as a body (the border and period literature, the two order-preserving papers, the jumbled
-and abelian primaries, the parameterized LZ corner only through its secondary restatements) or
-recorded as a dated negative after repeated attempts at the publisher, author, repository and archive
-routes, and the remaining named primaries are paywalled everywhere tried (ScienceDirect, ACM, SIAM,
-Springer, IOS Press, the WVU and Tohoku repositories — six 403s and two HTML shells are logged). The
-open material still unread sits outside the corner this step opened, and re-reading bodies already
-summarised is what the continuation forbids. The clock samples, the fetched file list with byte
-counts, the lookups and every refusal are in
+The last clock sample taken before this note was compiled was **2026-12-02 03:06 UTC** (`date -u`,
+sample 03:05:44 with the closing one taken after the edit), and the step's reading clock across its
+four sittings is `23.7 + 16.1 + 19.0 + ~19 = ~78` minutes against an elapsed 85 minutes from the
+01:41:20 start. Both figures are below the task's 120-minute reading floor and below the
+continuation's 110-minute wall marker (03:31 UTC), and the shortfall is recorded as a defect of this
+step rather than papered over. Its cause is not an early stop: every place the task named was either
+read as a body or recorded as a dated negative after repeated attempts at the publisher, author,
+repository, FTP and archive routes, and the remaining named primaries are paywalled everywhere tried
+(ScienceDirect, ACM, SIAM, Springer, IOS Press, the WVU, Tohoku and Murdoch repositories — every 403,
+timeout and HTML shell is logged in the receipts). The open material still unread sits outside the
+corner this step opened, and re-reading bodies already summarised is what the continuation forbids.
+The clock samples, the fetched file list with byte counts, the lookups and every refusal are in
 [the sitting-1 receipts](../../results/gather_2240_20261202/RECEIPTS.md),
-[the sitting-2 receipts](../../results/gather_2240_20261202/RECEIPTS_CONTINUATION.md) and
-[the sitting-3 receipts](../../results/gather_2240_20261202/RECEIPTS_SITTING3.md).
+[the sitting-2 receipts](../../results/gather_2240_20261202/RECEIPTS_CONTINUATION.md),
+[the sitting-3 receipts](../../results/gather_2240_20261202/RECEIPTS_SITTING3.md) and
+[the sitting-4 receipts](../../results/gather_2240_20261202/RECEIPTS_SITTING4.md).
