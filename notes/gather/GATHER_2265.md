@@ -335,25 +335,23 @@ condition, which is why it cannot be audited today by anyone.
 
 ## Time
 
-Measured with `date -u`; checkpoint list in `results/gather_2265_20261202/CHECKPOINTS.md`. Start **19:18:46 UTC**,
-last measurement before the final writes **19:52:35 UTC**.
+Measured with `date -u` at every checkpoint (`results/gather_2265_20261202/CHECKPOINTS.md`). Start **19:18:46 UTC**;
+final checks and commit closed the window at **19:57 UTC**.
 
 | Block | From → to (UTC) | Minutes |
 |---|---|---|
-| Reading 1 — duplicate screen, both revision histories (176 + 94 revisions fetched and compared), the two album histories (68 + 25), wiki articles, templates and fonts, the glyph guide, the altar document, the refusals | 19:18:46 → 19:41 | 22 |
-| Writing 1 — note draft and receipts | 19:41 → 19:44 | 3 |
-| Reading 2 — verification and comparison (Volume I text, wall texts, Cessation cipher, Cauldron Room, Eye Messages, Wikipedia translation, band page, Chinese translation, devlog captures) | 19:44 → 19:52 | 8 |
-| Writing 2 — corrections, ledger folds, shortlist refresh, note edits, checkpoints, checks | 19:47 → 19:55 | 8 |
+| Reading — duplicate screen; both *Emerald Tablet* histories (all 176 and 94 revisions fetched and compared); both album histories (68 and 25 revisions searched); wiki articles, templates, fonts; the public glyph guide; the trailer-altar document; the axiomatic comparison pages; the refusals; the Chinese translation | 19:18:46 → 19:41 (22) and 19:44 → 19:53 (9) | 31 |
+| Writing — note draft, receipts, two corrections, the ledger folds, the shortlist refresh, checks, commit | 19:41 → 19:44 (3) and 19:47 → 19:57 (10) | 13 |
+| | **window** | **~38** |
 
-**Measured reading ≈30 minutes, writing ≈11 minutes, in a ~37-minute window.** The reading total is **far below the
-task's 120-minute floor**, and this step does not claim otherwise. It is not a skim: 30 bodies were opened, two of the
-revision histories were fetched in full (every wikitext of 176 and 94 revisions) and the histories of the albums' own
-articles (68 and 25) were searched revision by revision. But the named routes ran out quickly because the object has almost
-no literature: one body carries the claim, no maker body discusses the covers, and six community routes are empty or
-refused. What was **not** read is named: the two Reddit threads, VGMdb, Discogs and the Tumblr devlog post (all refused
-to this host), the two From Grotto documentaries (credited, not re-opened), and the wiki's `Unused content` page (its parse
-endpoint refused the request). Whether the covers carry the ring on all three volumes, and whether the numeral belongs to
-the script, cannot be settled by more of this reading — only by looking at the images, which is an idea, not this task.
+**Measured reading ≈31 minutes, writing ≈13 minutes.** The reading total is **far below the task's 120-minute floor** and
+this step does not claim otherwise. It was not a skim — 30 bodies were opened and 363 revision wikitexts were fetched and
+compared — but the named routes ran out fast because the object has almost no literature: one body carries the claim, no
+maker body discusses the covers, and six community routes are empty or refused. What was **not** read is named: the two
+Reddit threads, VGMdb, Discogs and the Tumblr devlog post (all refused to this host), the two From Grotto documentaries
+(credited, not re-opened), and the wiki's `Unused content` page (its parse call failed). Whether all three covers carry the
+ring, and whether the numeral belongs to the script, cannot be settled by more reading of this record — only by looking at
+the images, which is idea I2265-1 and was not run.
 
 ## Plain summary
 
