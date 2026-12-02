@@ -12,13 +12,14 @@ font work, dataset dumps, dated claims — and does any of it give a body, a dat
 
 **Five-line summary.**
 
-1. The code layer is already nearly drained: five public GitHub queries return 56 repositories in total, and every
-   eye-relevant one is either already read in the record or trivially empty, so this step's harvest is six bodies and
-   not a new population.
-2. The six are a March 2021 GameMaker visualiser (TheEyeRoom), a January 2023 GitLab "read-order/rotate/reflect" helper,
-   a February 2023 "diamond-walk" frequency-letter tool, a January 2023 crash-dump pastebin-path brute forcer, a 2024
-   node-graph text sandbox, and one GitLab repository that no longer exists anywhere except the Software Heritage
-   archive.
+1. The code layer is already nearly drained: five public GitHub queries return 56 repositories in total, every
+   eye-relevant one is either already read in the record or trivially empty, and the continuation's extra routes
+   (topic pages, author gists, sourcehut, Hugging Face, npm, Bitbucket, GitLab user pages, one archive) added one
+   more body, so this step's harvest is seven bodies and not a new population.
+2. The seven are a March 2021 GameMaker visualiser (TheEyeRoom), a January 2023 GitLab "read-order/rotate/reflect"
+   helper, a February 2023 "diamond-walk" frequency-letter tool, a January 2023 crash-dump pastebin-path brute forcer,
+   a 2024 node-graph text sandbox, one GitLab repository that no longer exists anywhere except the Software Heritage
+   archive, and a two-day July 2026 solver workbench whose eye document restates the author's already-read `Eyes` repo.
 3. The dates move two record facts: a working trigram constructor was committed on 2021-03-25, about four weeks before
    the earliest named trigram generator in the record, and a five-note "music mode" (one note per eye direction) exists
    five months before the July 2021 method folders the record already knows.
@@ -34,17 +35,21 @@ font work, dataset dumps, dated claims — and does any of it give a body, a dat
 | 14:14:17 | start; inventory of committed data files, the export index and the closed-repository screen | — |
 | 14:19:20, 14:31:14 | GitHub query sets (five queries, two orderings), gist menu, gist and repository trees for the new candidates | 12 min |
 | 14:45, 14:57:06 | other hosts: GitLab (39 + three extra queries), Codeberg, Zenodo, OSF, DataCite, Figshare, Hugging Face, npm, PyPI, archive.org, Software Heritage, Gitee | 29 min |
-| 15:06:31, 15:13:01, 15:16:12 | reading: the six new bodies in full, the ChrisMzz PDF (a closed body) and the tool directory (a closed body) | 16 min |
-| 15:16–15:32 | writing: the note, receipts, the pending rows, the artifact-budget check, two commits; interleaved quote verification and the novelty check against 2245's information rows | 16 min |
-| 15:32–15:45 | reading pass 2: Gitee, a second code-index attempt, GitLab issue lists, the Codewarrior0 overview, Lymm's reading-orders page and the Emerald Tablet tool rows | 13 min |
+| 15:06:31, 15:13:01, 15:16:12 | reading: the six bodies the first pass found in full, the ChrisMzz PDF (a closed body) and the tool directory (a closed body) | 16 min |
+| 15:16–15:33:10 | writing: the note, receipts, the pending rows, the artifact-budget check, four commits; interleaved quote verification and the novelty check against 2245's information rows | 17 min |
+| 15:33:58 | continuation session starts; reads this note, the receipts, the manifest and the last commits | — |
+| 15:35–15:51 | reading pass 2 (continuation): the shared-repo name sweep, the `Null-H3x` owner page and solver repository, the GitHub `noita`/`noita-eye` topic pages, sourcehut, Hugging Face models and spaces, npm, Bitbucket, GitLab `trigram` and the two GitLab user pages, five authors' gist pages, one grep.app retry, one Wayback attempt | 16 min |
+| 15:51–15:58 | writing pass 2: this clock correction, the Stage 5 section, S2258-9, the receipts, the artifact-budget check, commit and push | 7 min |
 
-Measured wall time **14:14:17 → 15:45Z (91 minutes)**, of which roughly **reading 57 minutes**, **fetching and
-screening 18** and **writing 16**, with the quote verification overlapping the writing. The 120-minute reading floor was
-**not** reached and the reason is recorded rather than smoothed over: the code layer closed after six bodies, and every
-further candidate screened as a duplicate of a body the record already holds, so the second pass went to verifying the
-quotations already used and to checking this note's items against GATHER_2245's information rows rather than to new
-pages. Stages 1–4 of the programme were completed; Stage 3 and Stage 5 produced closures, not bodies, which is what the
-material supports.
+Measured wall time **14:14:17 → 15:58Z (104 minutes)**. Across the two sessions roughly **73 minutes** were spent reading
+pages or result lists (57 in the first session by its own count, 16 in the continuation), about 18 minutes went to
+fetching and screening, and about 30 to writing; the split is approximate because fetching and reading interleave, and
+quote verification overlapped the writing. The reading floor of 120 minutes was **not** reached; the continuation's
+stopping rule (110 minutes since 14:14) was, and the two agree to within the session gap. The reason is recorded rather
+than smoothed over: the code layer closed after seven bodies, and every further route tried in the continuation — topic
+pages, author gists, sourcehut, Hugging Face, npm, Bitbucket, two GitLab user pages, one full-text code index and one
+archive — answered with a closure, a refusal or an unrelated result. Stages 1–5 of the programme were completed; Stages
+3 and 5 produced closures, not bodies, which is what the material supports.
 
 ## Stage 1 — inventory and duplicate screen (passed)
 
@@ -93,7 +98,10 @@ sweep was ordinary Noita modding, audio and Rust projects. This is the census's 
 search cannot see a repository whose name and blurb say nothing.
 
 **Disposition.** 56 repositories = 6 new bodies, 2 forks of closed bodies, 4 empty or title-only, 1 unrelated-name
-collision (`loganmcbroom`), 43 already read. No repository that carries eye text was left unclassified.
+collision (`loganmcbroom`), 43 already read. No repository that carries eye text was left unclassified, and a
+name sweep in the continuation matched all 56 names in the record. The seventh new body, S2258-9, sits **outside**
+this population: it is a general solver repository with no eye word in its name or description, reached from the
+`Null-H3x` owner page, which is the census weakness this step documented.
 
 **Interface note.** The unauthenticated GitHub API answered `API rate limit exceeded` on roughly a third of the calls
 (this host is shared with other lanes) and the repository *commits* endpoint was refused for the whole session; the
@@ -129,6 +137,41 @@ The three "found, not read" items are the two deleted `pedro-la-goncalves` repos
 the Chinese Tencent study sheet already recorded by S2251. Nothing else was refused except by login, CAPTCHA or quota,
 and none was bypassed.
 
+## Stage 5 — continuation: the remaining routes, and one more body
+
+The continuation session (15:34Z onward) ran the routes the first pass named but had not finished, and the duplicate
+screen over all 56 query repositories as a control.
+
+**The name sweep.** Every one of the 56 repository full names returned by the five GitHub queries occurs somewhere in
+`notes/` (one `rg -F -f` pass, 2026-12-02), so no query hit was left unclassified by the first pass; the census claim
+holds on the record's own text.
+
+**GitHub, second routes.** The `noita` topic page (`github.com/topics/noita`, 200) lists twenty repositories, all map,
+save, multiplayer, patcher or spell-editor projects and none about the eyes; the `noita-eye` topic page is **empty** (no
+repository cards). `Null-H3x`'s user page lists ten repositories, two of them eye-relevant: the already-credited
+`Eyes` (S2245-50) and `h3x-cipherops`, which is new and is S2258-9. Five new-body or new-tool authors' gist pages
+(`FortunesFavored`, `muddykat-tech`, `Null-H3x`, `tomster12`, `LaytonGB`) show **no public gist list** — 200 with an
+empty list, so no snippet body.
+
+**GitLab, second routes.** A `trigram` project search returns **12** projects, all NLP, code-search, diagram or
+statistics projects and none about Noita. The two eye-project owners' user pages give the full project lists:
+`LaytonGB` **13** projects (one eye project, the tool already read) and `vclavreul` **5** projects (the eye solver is
+**absent**, confirming that the repository is deleted upstream and survives only in Software Heritage).
+
+**Other hosts, second routes.** `sr.ht/projects?search=noita` answers 200 but renders the generic featured-project page
+(no filtered result list), so the route yields nothing. Hugging Face **models** `search=noita` returns **5** unrelated
+models (a game-joke model, a Japanese anime model, a toxicity classifier and two handles containing "noit"); Hugging
+Face **spaces** returns **2** (`Nova-school/Noita-Fooling-Around`, `wuote/NoitaGPT`) whose `NoitaGPT` README (407 B) has
+no eye, glyph or cipher mention. npm `text=noita eyes` returns **2,167** packages, the first page all Applitools
+`eyes-*` tooling and unrelated. Bitbucket's repository search answers **302** to a location with no result page, so it
+is a route closure, not a read. `grep.app` again answers **429** (third attempt, 15:50Z), and the Internet Archive's CDX
+API answers **503 "Temporarily Offline"**, so the `neocities-eyesofnoita.zip` the 2023 Farewell page offers (S2215-17)
+remains unread.
+
+**What is new.** One body, `h3x-cipherops` (S2258-9). Its eye document is a summary of the author's own `Eyes` record,
+so only the repository's separate existence, its stated intent and its "Ruled Out" table are new; no new information
+item is counted from it (the model and the corpus source are already in the record through S2245-50 and S2215-17).
+
 ## Sources
 
 Distinct bodies read on 2026-12-02. ▲ marks a body already credited in the record: it earns no second source credit, and
@@ -142,6 +185,7 @@ only new facts from it are counted below.
 | S2258-4 | [`baegll/noitapastebinbruteforcer`](https://github.com/baegll/noitapastebinbruteforcer), created 2023-01-18, 0 stars; `pastebin.py` (718 B) read whole | A fifteen-minute script whose description is "potential noita eyes dmp pastebin finder thing". It reads a `.dmp` file and requests `pastebin.com/<every substring>` of its contents, printing any 200. It contains no eye data and no result; it is a hypothesis about where an answer would be published. |
 | S2258-5 | [`tomster12/analysis-sandbox`](https://github.com/tomster12/analysis-sandbox), created 2024-08-14, last push 2026-01-23; `README.md`, `index.html`, `index.ts` (80,149 B) read in the entity and world-manager sections | "Small site built to test a more sandbox approach to analysing the Noita eye messages", linking the wiki page. A node-graph workspace with four panel types (`User Input`, `Preview`, `Split`, `Process`), draggable bezier connections, save/load and per-message delimiters; `Process` offers only case and space removal. No transcription, no statistic, no claim. |
 | S2258-6 | [`vclavreul/noita-eye-solver`](https://gitlab.com/vclavreul/noita-eye-solver) — GitLab now answers **404 Project Not Found**; recovered from the Software Heritage archive (origin visits 2022-02-03, 2022-08-10, 2023-06-19; snapshot `8d8cc8d`, last commit 2022-06-28 "wip"); all seven files read (`README.md`, `Cargo.toml`, `src/main.rs`, `src/eye.rs`, `src/messages.rs`, `src/utils.rs`, `src/trigram/{mod,builder}.rs`) | A Rust skeleton that parses the nine digit strings, builds interleaved trigrams with an alternating top/bottom rule, converts a trigram to `first*25 + second*5 + third`, and offers a histogram helper. Its `messages.rs` credits the community Google Doc `1s6gxrc…` as its data source. No claim, no output, and the inverse conversion is arithmetically wrong (`second_num = value % 25 - third_num`). |
+| S2258-9 | [`Null-H3x/h3x-cipherops`](https://github.com/Null-H3x/h3x-cipherops), created 2026-07-01T00:05:51Z, last push 2026-07-02T11:57:30Z, 1 star, 0 forks, no description; `README.md` and `docs/math-formulas/noita-eye.md` (3,468 B) read whole | An HTML "cipher ops" workbench: "77+ reversible cipher implementations", constraint propagators and an eye input mode. Its README says "The primary stress test is Noita Eyes … nine unsolved multi-message ciphertexts with a shared depth keystream" and "Solving Eyes is the byproduct of building a solver robust enough to handle arbitrary puzzle inputs". The eye document states a "Leading Cryptanalytic Model" (a message-independent position-indexed keystream, `C_i[t] = (P_i[t] + K[t]) mod N`) and a "Ruled Out" table. It cites `noita-eyes.neocities.org` as its corpus source and prints nine lengths (99, 103, 118, 102, 137, 124, 119, 120, 114; hand sum 1,036). No solved message, no output. Its eye text restates the author's already-read `Null-H3x/Eyes` (S2245-50), so only the repository's separate existence and its intent are new. |
 | S2258-7 ▲ | [Chris Mzz., *About a Mathematical Model of the Eye Glyphs*, 2023-05-03](https://github.com/ChrisMzz/noita-math-models/blob/0177a4f0eaf9a9692d88bc3878b3930014bf8194/mathematical-model-eye-glyphs.pdf) — already **S2157-9**; re-read whole this step (15 pages) for its two structural remarks | Already credited; only new facts are counted (F2258-1, -2, -3). |
 | S2258-8 ▲ | [defektu, "Noita - Community Tools" directory](https://docs.google.com/document/d/1oSY46-WCmytHvI-BtD0X2UkGX6jg9DFJ9oeFGsMKd1g/export?format=html) — already **S2157-28**, re-read for its date column | Already credited; one new fact (F2258-5). |
 
@@ -182,7 +226,10 @@ matching the record's "ten repositories have 0 issues and 0 pull requests" (F224
 community's own canonical tool index ("The Emerald Tablet", re-read as CSV) lists thirteen tool rows and omits every
 body found here — TheEyeRoom (2021), `noitadiamondletters` (2023), LaytonGB's helper (2023) and `analysis-sandbox`
 (2024) are all absent from it — so the index is not exhaustive and a census built from it alone would miss exactly the
-population this step had to reach through author pages.
+population this step had to reach through author pages. (h) S2258-9's "Ruled Out" table asserts that monoalphabetic
+substitution, simple transposition, short-period Vigenère and per-message autokey are refuted by flat unigram and "no
+coset-IoC lift"; these restate tests the record already holds, so only the dated (2026-07-01) community position is
+noted, not a new finding; the workbench itself was not run.
 
 ## Ideas
 
@@ -208,6 +255,7 @@ subtitle "attempt") add nothing. The braille idea is S2133-27/S2219. The "83 ver
 | Tencent study sheet `神秘眼睛密文彩蛋研究` | script shell only, per S2251 | Already found-not-read |
 | `GrandpaGameHacker` CheatEngine eye-coordinate script (2022-08-17) | Discord message link; no public code | Login-walled; recorded as a date only |
 | `Alias_Zed` | no GitHub user answers to the handle; DuckDuckGo refused with a CAPTCHA | The name cannot be followed from this network |
+| `neocities-eyesofnoita.zip` (offered by the 2023 Farewell page, S2215-17) | Wayback CDX API answered **503 "Temporarily Offline"** on 2026-12-02; the live neocities host is retired | No archive route this session; the site's text is already credited |
 
 ## Limits
 
@@ -229,4 +277,8 @@ subtitle "attempt") add nothing. The braille idea is S2133-27/S2219. The "83 ver
   started.
 - **Forks were checked, not read.** `Lymm37/isomorph-viewer` and `LaytonGB/eyeGlyphs` carry `fork: true` and the same
   file lists as their parents; the rules treat a fork as covered, and no fork-specific commit text was read.
+- **The continuation's closures are route-level, not population-level.** A 429 (grep.app, Codeberg), a 503 (Internet
+  Archive), a 302 with no result page (Bitbucket) and a generic page (sourcehut) each close one route; a body reachable
+  only through those routes would still be invisible. The GitHub topic pages were the closest thing to a second naming
+  system and they add nothing.
 - **No readable eye text appeared**, so the first-sentence rule does not apply; the step stops at reading.

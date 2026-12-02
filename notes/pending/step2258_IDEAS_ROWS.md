@@ -2,20 +2,23 @@
 
 Task: public code and data repositories (step 2258, lane 3). Full note:
 [`notes/gather/GATHER_2258.md`](../gather/GATHER_2258.md), receipts in
-`results/gather_2258_20261202/`. Read-only gathering; 8 source rows (6 new bodies, 2 closed bodies re-read),
-10 counted information items, 3 unrun ideas, 5 found-not-read rows, 120 GitHub repositories screened
-(56 distinct by query, plus 33 owner pages). Nothing was measured on the eyes and no ciphertext was opened.
+`results/gather_2258_20261202/`. Read-only gathering; 9 source rows (7 new bodies, 2 closed bodies re-read),
+10 counted information items, 3 unrun ideas, 6 found-not-read rows, 56 GitHub repositories screened
+(5 queries plus 33 owner pages) and every one of the 56 names matched in the record. Nothing was measured
+on the eyes and no ciphertext was opened.
 
 Two-sentence summary for the ledger: I read the public code layer around the eye messages — five GitHub
 queries and 33 owner pages, GitLab, gists, Software Heritage, Zenodo, OSF, DataCite, Figshare, Hugging Face,
-npm, PyPI and archive.org — and found six repositories the record had never read: a March 2021 GameMaker
-visualiser that already builds trigrams, filters repeats, sums overlay values and plays one note per eye
-direction, a 2023 GitLab read-order/rotate/reflect helper that names the originator of the "make all
-trigrams point the same way" convention, a 2023 "diamond-walk" frequency-letter tool keyed RUBEDO over the
-altar alphabet, a 2023 pastebin-path brute forcer, a 2024 text sandbox, and one deleted GitLab Rust
-skeleton recovered from the Software Heritage archive. Nothing readable appeared; the code layer is
-otherwise closed, and the one testable structural remark found (a trigram's first two eyes are "never both
-left or both down") is left unrun as I2258-1.
+npm, PyPI, archive.org, GitHub topic pages, sourcehut, Bitbucket and two GitLab user pages — and found seven
+repositories the record had never read: a March 2021 GameMaker visualiser that already builds trigrams,
+filters repeats, sums overlay values and plays one note per eye direction, a 2023 GitLab read-order/rotate/reflect
+helper that names the originator of the "make all trigrams point the same way" convention, a 2023 "diamond-walk"
+frequency-letter tool keyed RUBEDO over the altar alphabet, a 2023 pastebin-path brute forcer, a 2024 text
+sandbox, one deleted GitLab Rust skeleton recovered from the Software Heritage archive, and a two-day July 2026
+solver workbench whose eye document restates its author's already-read `Eyes` record. Nothing readable appeared;
+the code layer is otherwise closed, with only account-only or quota-refused routes left, and the one testable
+structural remark found (a trigram's first two eyes are "never both left or both down") is left unrun as
+I2258-1.
 
 | # | Idea | Test | Result | Number |
 | --- | --- | --- | --- | --- |

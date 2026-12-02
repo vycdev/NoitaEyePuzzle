@@ -14,6 +14,7 @@ listed in `MANIFEST.md`; nothing is reprinted here beyond one short line per bod
 | S2258-4 | https://github.com/baegll/noitapastebinbruteforcer | 200 | created 2023-01-18 | `pastebin.py` (718 B, read in place) | `requests.get("https://pastebin.com/" + path)` |
 | S2258-5 | https://github.com/tomster12/analysis-sandbox | 200 | created 2024-08-14, pushed 2026-01-23 | `tomster_sandbox.ts`, `analysis-sandbox` README/index.html | "Small site built to test a more sandbox approach to analysing the Noita eye messages." |
 | S2258-6 | https://gitlab.com/vclavreul/noita-eye-solver (**404**) → SWH origin `https://gitlab.com/vclavreul/noita-eye-solver.git` | 404 (GitLab), 200 (SWH) | SWH visits 2022-02-03, 2022-08-10, 2023-06-19; last commit 2022-06-28 | `vclav_README.md`, `vclav_main.rs`, `vclav_trigram_mod.rs`, `vclav_builder.rs` | "// Raw messages from https://docs.google.com/document/d/1s6gxrc1iLJ78iFfqC2d4qpB9_r_c5U5KwoHVYFFrjy0/edit#" |
+| S2258-9 | https://github.com/Null-H3x/h3x-cipherops | 200 (page), 200 (API), 200 (raw) | created 2026-07-01T00:05:51Z, last push 2026-07-02T11:57:30Z, 1 star, 0 forks | `h3x_repo.json`, `h3x_cipherops_README.md`, `h3x_noita_eye_md.md` | "The primary stress test is **Noita Eyes** … nine unsolved multi-message ciphertexts with a shared depth keystream" |
 
 ## Closed bodies re-read for new facts
 
@@ -47,3 +48,25 @@ listed in `MANIFEST.md`; nothing is reprinted here beyond one short line per bod
 | `html.duckduckgo.com/html/?q="Alias_Zed" noita trigrams` | anti-bot CAPTCHA page |
 | `psbdmp.ws` | DNS does not resolve |
 | `api.github.com` (core/commits) | "API rate limit exceeded" on roughly a third of calls |
+
+## Continuation routes (15:34–16:06Z, 2026-12-02)
+
+| Route | Answer | Result |
+| --- | --- | --- |
+| `github.com/topics/noita` | 200, **20** repository cards | all modding, map, save, multiplayer or patcher projects; no eye body |
+| `github.com/topics/noita-eye` | 200, **0** repository cards | empty topic |
+| `github.com/Null-H3x?tab=repositories` | 200, **10** repositories | `Eyes` (credited) and `h3x-cipherops` (S2258-9); the rest recon/plot utilities |
+| `gist.github.com/<user>` for `FortunesFavored`, `LaytonGB`, `Null-H3x`, `muddykat-tech`, `tomster12` | 200, **no gist list** | no public snippets |
+| GitLab `projects?search=trigram` | 200, **12** projects | NLP, code search, diagram and statistics projects; none about Noita |
+| GitLab user pages `4614267` (LaytonGB) and `3390620` (vclavreul) | 200, **13** and **5** projects | one eye project (credited); the deleted Rust solver is absent, confirming upstream deletion |
+| `grep.app/api/search?q=noita eye` (third attempt, 15:50Z) | **429** | refused, not bypassed |
+| `web.archive.org/cdx/...eyesofnoita...` | **503** "Internet Archive: Temporarily Offline" | the 2023 zip remains unread |
+| `sr.ht/projects?search=noita` | 200, generic "Browse public projects" page | search not applied; no result rows |
+| Hugging Face models / spaces `search=noita` | 200, **5** models / **2** spaces | unrelated (game joke, anime, toxicity, `wuote/NoitaGPT` with no eye word) |
+| npm `text=noita eyes` | 200, **2,167** packages | first page Applitools `eyes-*` tooling and unrelated |
+| `bitbucket.org/repo/all?name=noita` | **302**, no result page | route closure |
+| Software Heritage / Zenodo / OSF / DataCite / Figshare / archive.org / PyPI | unchanged from the first pass | all negative or unrelated |
+
+The full repository-name sweep (all 56 names against `notes/`, one `rg -F -f` pass) matched **56/56**, so every query hit
+is at least named in the record. Bulk HTML for the second-pass pages was reduced to `continuation_evidence.txt`,
+`npm_first_page.txt` and the JSON files listed in `MANIFEST.txt`; deleted pages are named in the evidence file.
