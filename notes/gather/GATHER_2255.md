@@ -55,7 +55,7 @@ awake time coincide.
 
 **Reading 73 minutes; writing 85 minutes**, measured as the sum of the interval column above, plus about 27 minutes
 of screen, fetch and record re-reading that is neither. The wall clock from the first `date -u` at 11:50:36 to the
-closeout commit is about **115 minutes**. The sitting-1 and sitting-2 splits were approximate when
+closeout commit is about **112 minutes**. The sitting-1 and sitting-2 splits were approximate when
 first written and over-add against their own 78-minute window, so the cumulative figures are sums of measured intervals
 and are not a partition of the wall time; they are left as written rather than retouched.
 
