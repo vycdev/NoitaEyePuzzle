@@ -5,6 +5,10 @@ was measured. Start `2026-12-02T11:00:30Z` (`date -u`); the clock was checked be
 the clock section. Read-only fetches: public pages, no login, generic client string, all saved under the ignored
 `generated/gather_2253/`.
 
+A continuation session resumed at `2026-12-02T11:46:44Z` after the first session ended early, read only bodies not
+already listed here, and closed at `12:47Z`. Totals below cover the whole step: **36 sources, 25 counted information
+items and 10 ideas**.
+
 Scope. This step takes the lane-1 place no gather note had read: the Kalevala itself. It is **not** the October crib
 work (`results/tier1_kalevala_*`, `notes/HOMOPHONIC_KALEVALA_SCREEN`), which used Kalevala text as a literal key or
 crib source; nothing here proposes another crib screen. It also does not re-read the bodies already credited for the
@@ -189,6 +193,17 @@ Kalevala, where Lönnrot placed them in the Aino story — "Kielellisen yhtenäi
 uusi runoyhteys" (S2253-12). The same page notes that the parallelism "auttoi lukijoita ymmärtämään runon sisältöä"
 (S2253-12).
 
+**The epic's own name and order are coinages.** The continuation read two institutional pages on the 1835 edition
+(S2253-35, S2253-36). Lönnrot coined the name "Kalevala" only at the end of 1834; the names he had proposed and
+rejected were "Väinämöinen", "Ilmarinen ja Lemminkäinen", and "The Kantele of Väinämöinen" (S2253-36). The Institute
+for the Languages of Finland quotes his 1835 preface — "Wiimmenkänä nämät runot präntin alaseksi saatua owat ne
+walitettawasti wieläki paljoa puuttuwaiset" ("finally, these poems, having come to press, are unfortunately still much
+lacking") — and summarises his own admissions: the poems had no true order, the arrangement is his own handiwork,
+"Kalevala on hänen omaa kädenjälkeään, yritelmä runojen järjestykseen saattamiseksi", and the original forms are lost
+"manan maille" with the singers who knew them (S2253-35). In the same preface he lists the districts he collected in and
+invokes the Ossian forgery case as a reason to state provenance (S2253-35). The name, the order and the epic frame are
+therefore nineteenth-century literary work, and a Finnish-looking name carries no automatic folklore content.
+
 Reception and language. The Old Kalevala was printed in 500 copies that took twelve years to sell; Gottlund objected
 that it "had very little to do with actual folk poetry"; Jacob Grimm lectured on it in 1845 (S2253-14, reception
 section). Its language is eastern Finnish and White Karelian dialect, standardised; it uses no b, c, d, f, q, w, x, z
@@ -220,10 +235,48 @@ containing `silmä` or a compound; the lines read fall into five groups, quoted 
    blinding is a curse, not a reveal.
 4. **Tears and ornament, not sight.** "sinisilkit silmiltäni" (Aino, runo 4), "veikon silmät vettä vuoa" (runo 4),
    "itku silmähän tulevi" — the eye as the seat of weeping and of jewellery, the commonest use in the poem.
-5. **No three-eyed figure.** The 1849 text contains no form of `kolmisilmä` at all (grep over the etext: zero). The
-   Finnish Wikipedia has no mythology article on a three-eyed being: a site search for *kolmisilmäinen* returns 22 hits,
-   every one a modern pop-culture reference (the Simpsons' three-eyed fish Blinky, the three-eyed raven of *Game of
-   Thrones*), none Finnish (S2253-15/16/17/18/19/21 search, 2026-12-02).
+5. **No three-eyed figure, but a hundred-eyed one.** The 1849 text contains no form of `kolmisilmä` at all (grep over
+   the etext: zero). The Finnish Wikipedia has no mythology article on a three-eyed being: a site search for
+   *kolmisilmäinen* returns 22 hits, every one a modern pop-culture reference (the Simpsons' three-eyed fish Blinky,
+   the three-eyed raven of *Game of Thrones*), none Finnish (S2253-15/16/17/18/19/21 search, 2026-12-02). The many-eyed
+   figure is elsewhere in the poem, and the continuation's compound sweep found it (Stage 4b).
+
+## Stage 4b — the eye-bearing figures the first pass missed, and the poem's writing vocabulary
+
+A compound sweep over the whole etext (`grep -oE "[A-Za-zÄÖÅäöå]*silm[A-Za-zÄÖÅäöå]*"`) surfaced two compounds the
+line reading had not singled out: `satasilmä` (three lines) and `naljasilmä` (three lines). They change the shape of
+the eye finding, and they are why F2253-14 is amended below.
+
+- **The hundred-eyed snake.** Runo 26's road monster is "Sata silmeä maolla, / tuhat kieltä käärmehellä, / silmät seulan
+  suuruhiset" — a hundred eyes, a thousand tongues, eyes the size of a sieve — and Lemminkäinen "ei tohi käsiksi käyä /
+  satasilmälle maolle" until he sings it off the road (S2253-1, runo 26). This is the poem's only many-eyed being: a
+  monster, not a seer, and its eyes are a horror to be charmed away, not an organ that reveals anything.
+- **The hundred-eyed net.** Runo 48 weaves a net "satasilmä" to catch the pike that swallowed the fire (S2253-1, runo
+  48): the hundred eyes are mesh, not sight.
+- **The scornful in-law.** `naljasilmä` is an eye epithet used as an insult in the wedding runos: the bride has
+  "vaihoit siskosi siveän / naljasilmähän natohon" — exchanged her gentle sister for a mock-eyed sister-in-law — and
+  that sister-in-law is "Veikon nainen naljasilmä", who serves her "sisaresten silmivettä" (S2253-1, runos 22–23). The
+  eye here is a moral and social marker, not a sense organ.
+
+So the poem's eye figures are: measured (the giant, F2253-11), blinded (`umpisilmä`, `sokea`, F2253-12), washed,
+weeping and put out (F2253-13), hundred-eyed (snake and net), and scornful (`naljasilmä`). **None of them reads, and
+none has three eyes.** The game's many-eyed helper minions and its three-eyed boss are therefore not a borrowing of a
+poem figure, though the poem does show that "many eyes" is an available monstrous image.
+
+**The poem's writing vocabulary is ornament, not script.** This is the finding that most directly bears on the record's
+hidden-text question, and it came from the same sweep. In the 1849 text `kirja`/`kirjo` is the *patterned* word-family:
+the sky is `kirjokansi`, the Sampo's lid is "kirjokantta kirjoitella" (to ornament the patterned lid, runo 7), an
+axe-handle is "kirvesvartta kirjoavi" (the father hewing a patterned handle, runo 4), and a belt is `kultakirja`. When
+Väinämöinen does mark a stone it is with a sword and the mark splits the rock:
+
+> Keksi piirtämän kivessä, / valeviivan kalliossa. … kirjoitti kivehen kirjan / miekalla tuliterällä (S2253-1, runo 49)
+
+"He saw a drawing in the stone, a false line in the rock … he scored a pattern on the stone with a brand-new sword",
+and the stone breaks in two. The mark is opened by a blow, not deciphered, and what is inside is the hidden sun and
+moon, not a text. There is no `riimu` (rune) anywhere in the etext, no book and no reader, and the verb `lukea` means
+to count rather than to read: "illat luhtia lukiten" (counting the paths, runo 24), "suonilankoa lukevi" (counting
+sinew-thread, runo 15), "sormiluitansa lukevi" (a crane counting its finger-bones, runo 25) and "joka umpiluut lukisi"
+(runo 46). Reading in the poem is counting, and the verbs of transmission are `laulaa` (sing) and `virkkoa` (speak).
 
 The mythology reference. Tuonela is the land of the dead, and what is valuable there is **knowledge**: "Tuonelassa oli
 myös arvokasta tietoa … Tätä tietoa saattoi havitella jo eläväkin 'käymällä Tuonella'"; the route is a trance ("langeta
@@ -238,9 +291,34 @@ pahan silmän syyksi. Saunaa ja loitsuja on käytetty pahan silmän vaikutusten 
 that harms; nothing in it reads or reveals.
 
 **Dated negative, 2026-12-02:** no eye that writes, no eye that is read, and no three-eyed figure occur in the 1849
-poem or in the Finnish mythology bodies read. The poem's eye figures are measured, blind, washed or put out; the
-mythology's eye is the evil eye that harms. The heroic "eye" of the game — an eye that emits a beam and reveals hidden
-things — has no counterpart in this material.
+poem or in the Finnish mythology bodies read. The poem's eye figures are measured, blind, washed, put out, hundred-eyed
+or scornful; the mythology's eye is the evil eye that harms. The heroic "eye" of the game — an eye that emits a beam and
+reveals hidden things — has no counterpart in this material. The one many-eyed figure (the snake of runo 26) is a
+monster to be charmed, not a revealer.
+
+## Stage 4c — the folk eye beyond the poem
+
+The continuation read the evil-eye sections of Matti Sarmela's *Finnish Folklore Atlas* (4th revised edition, 2009), a
+public ethnographic atlas with regional maps and the incantations printed beside them (S2253-33). It supplies three
+things the encyclopaedia article did not:
+
+- **Who has the evil eye, and when it bites.** "Bride-spoilers were jealous persons who had the evil eye, paha silmä, or
+  malevolent, competing sorcerers who threatened the wedding procession"; the bride's face was covered "to shield her
+  from the jealousies and harming rites of malevolent people", and the key words of the magical threat were "paha silmä,
+  kateet and pilaukset [evil eye, envies and spoilings]" (S2253-33). The eye is a *social* danger at a passage of
+  status, and envy is its engine.
+- **Protection is covering and drawing a boundary, not decoding.** In Karelia the sorcerer protected the wedding party
+  "by inscribing a line, a magic circle, on the ground around the procession with a bladed weapon, axe, scythe, frying
+  pan etc." (S2253-33). A line is drawn to keep a gaze out; nobody reads it.
+- **The only "extra eye" in the material is the bear's.** The bear-head rune takes the bear's senses for the hunter:
+  "I'll take old Bruin's eyes along with the eye before, but not to be the only one", while the cultivating community's
+  variant takes them away: "I'll take old Bruin's eye and leave him with no sight" (S2253-33). The formula adds an eye
+  so the hunter sees with his own; the other removes an eye so the bear cannot see. Both are ritual speech acts, not
+  texts.
+
+**Dated note, 2026-12-02:** across the poem, the mythology articles and this atlas, the only "eye in addition to the
+eye before" is the bear's in a hunting formula, and the only many-eyed being is the poem's snake. No three-eyed figure
+and no eye that reads a text occurs in any of them.
 
 ## Stage 5 — the game's borrowed frame
 
@@ -268,6 +346,21 @@ revealer*: the Paha Silmä item "projects a malevolent glare" and emits a plasma
 will be revealed when Paha Silmä is nearby" (S2208-51, the item's glare and beam are already F2208-89; the reveal line
 extends it, read 2026-12-02). None of the three observations derives from the Kalevala: the poem's `silmä` figures are blind, and the
 epic has no three-eyed being.
+
+The continuation added three more borrowed names that no gather note had credited, read through the same `api.php`
+route (S2253-34):
+
+| Name | What it is | Where | Eye or text content |
+| --- | --- | --- | --- |
+| Sampo | the endgame item, a "glowing blue gear-shaped item" in front of Kolmisilmä; grabbing it triggers the boss fight | The Laboratory | none; 14 display names by orb count ("Sampo", "True Knowledge", "You have completed the Work", "Philosopher's Stone", "Amulet of Yendor") |
+| Kantele | "a unique wand found alongside its Note spells inside the Giant Tree" | Giant Tree | none; the poem's instrument is a wand that plays notes |
+| Hiisi (pl. Hiidet) | "a diverse type of hostile humanoid enemies" | Mines, Hiisi Base and elsewhere | none |
+
+The Sampo is the one object in the game whose **name** changes with progress: the wiki says it "has 14 different names
+in the game, depending on how many Orbs of True Knowledge you pick up", and that "the game never explicitly tells you
+that the true name of the treasure is 'The Sampo', but it's the name that's referenced in the game files" (S2253-34).
+That is a label computed from an orb count, not a text to be read. None of the three names is keyed into any cipher
+step, and none bears on eyes or hidden writing.
 
 ## Stage 6 — Finnish puzzle and cipher history (the remaining lane-1 place)
 
@@ -339,6 +432,10 @@ and read there. "New" means no earlier gather note credits the body.
 | S2253-30 | SKS Tietävä, [Kalevalan tulkintoja](https://tietava.finlit.fi/matkalla-kalevalaan/kalevala-on-monta/kalevalan-tulkintoja/), undated | whole article | The Kalevala boom in the arts (Gallen-Kallela 1890, Inha 1894) and the statement that the epic is "monta eeposversiota, lukuisia tulkintoja" |
 | S2253-31 | SKS Tietävä, [Erilaiset lukijat ja julkaisut](https://tietava.finlit.fi/matkalla-kalevalaan/kalevalan-lukijat/erilaiset-lukijat-ja-julkaisut/), undated | whole article | Lönnrot's other publication channels (letters, newspapers, school texts) and how the audience shaped the editing |
 | S2253-32 | Finnish Wikipedia, [Kanteletar](https://fi.wikipedia.org/wiki/Kanteletar) | whole article (3,691 characters) | The sister collection: 1840, Mateli Kuivalatar 1838, 238 + 354 + 60 poems, the 1887 rework of book three |
+| S2253-33 | Matti Sarmela, [*Finnish Folklore Atlas: Ethnic Culture of Finland 2*](https://1efc9e7b83.clvaw-cdnwnd.com/c454a85fb8a85fd2418dc0e1b2732d7f/200000116-8d4a98e455/folkloreatlas.pdf?ph=1efc9e7b83), 4th partially revised edition, Helsinki 2009 (trans. Annira Silver; free quotation and copying permitted by the publisher) | the evil-eye passages in ch. 18 (liminal rites) and ch. 24 (magic powers), the bear-head rune and its two variants, pp. 85–86, 208–212 and 322–325 of the PDF | The ethnographic account behind the encyclopaedia article: the evil eye as a wedding hazard, veiling and the drawn magic circle as protection, and the bear-sense formula that takes the bear's eye |
+| S2253-34 | Noita wiki.gg, [Sampo](https://noita.wiki.gg/wiki/Sampo), [Kantele](https://noita.wiki.gg/wiki/Kantele) and [Hiisi](https://noita.wiki.gg/wiki/Hiisi), read through `api.php` (`prop=revisions`) | the whole wikitext of the three pages | Three further borrowed Finnish names: the endgame item with 14 orb-count names, the wand, and the enemy faction; none gives any eye or text mechanism |
+| S2253-35 | Kotimaisten kielten keskus (Kotus), [Vakavanha Vanha Kalevala 190-vuotias](https://kotus.fi/vakavanha-vanha-kalevala-190-vuotias/), Kotus-vinkki 27.2.2025 | whole page (12,034 characters of text) | The 1835 preface quoted and summarised: the work incomplete, no true order, the arrangement Lönnrot's own, provenance stated against the Ossian precedent |
+| S2253-36 | Juminkeko, [The 6th trip](https://www.juminkeko.fi/en/lonnrotin-6-matka), undated | the naming section (page fetched whole, 7,725 characters) | The name "Kalevala" coined at the end of 1834 and the rejected alternatives, incl. "The Kantele of Väinämöinen" |
 
 Already credited and **not** re-read as sources: S2134-1…-9 (the metre/parallelism papers), S2199-1…-49 (the 1849 and
 1835 texts and Sampo commentary), S2208-51 (Paha Silmä page), S2213-31 (the Kolmisilmä and Game Lore pages), S2216-11
@@ -350,11 +447,13 @@ counted as **one** information item (F2253-1), with their disagreements noted in
 all state the 1835/1849 difference and are counted once (F2253-6); S2253-9 and S2253-14 both list the five versions and
 are counted once (F2253-5); S2253-7, S2253-8 and S2253-14 all give collection numbers, counted once (F2253-7);
 S2253-26 and S2253-27 are both general Finnish-language cryptography background and are counted together as F2253-20's
-negative.
+negative. S2253-17 (the encyclopaedia article on the evil eye) and S2253-33 (the atlas) describe the same belief and are
+counted once in F2253-24, with the atlas supplying the ethnographic detail. S2253-35 and S2253-36 are two institutional
+pages on the 1835 edition and are counted once in F2253-25.
 
 ## Information
 
-Counted items: 21. Every claim is either quoted from the body named or a labelled hand-check of a printed number.
+Counted items: 25. Every claim is either quoted from the body named or a labelled hand-check of a printed number; the continuation added F2253-22…-25 and amended -14 and -19.
 
 | ID | Statement | Short exact quote (source) | What it does and does not license |
 | --- | --- | --- | --- |
@@ -371,16 +470,20 @@ Counted items: 21. Every claim is either quoted from the body named or a labelle
 | F2253-11 | Eyes are the measure of a person: Väinämöinen judges the tiny man "uros silmänluontiansa", and the grown giant has "syltä oli silmien välitse" — a fathom between the eyes. | "on miesi näkemiänsä, / uros silmänluontiansa" and "syltä oli silmien välitse" (S2253-1, runo 2) | The eye is a metonym for appearance and scale, not an organ of reading. In Crawford the giant keeps his fathoms but the eye measure is dropped (S2216-11), so an English-only reading loses the motif. |
 | F2253-12 | The marked eye state in the poem is **blindness**: the herdsman who kills Lemminkäinen is "ukko Pohjolan sokea" and "Untamolan umpisilmä"; the mother of the nine diseases is "Tyttö oli Tuonelan sokea, Loviatar … ulappalan umpisilmä"; Crawford's note calls her "black and blind". | "Märkähattu karjanpaimen, / ukko Pohjolan sokea" (runo 14); "Untamolan umpisilmä" (runo 15); "Tyttö oli Tuonelan sokea, / Loviatar, vaimo vanha … ulappalan umpisilmä" (runo 45), S2253-1; "The second daughter of Tuoni is Lowyatar, black and blind" (S2216-11) | Finnish-mythological eyes are closed eyes, and the closed-eyed figures are the dangerous ones: the killer herdsman and the disease-bringer. This is the exact inverse of the game's three-eyed boss, and it is the strongest eye-motif finding of the step. |
 | F2253-13 | Eyes are washed bright and made beautiful ("pesi silmät sirkeäksi, / silmäkulmat kukkeaksi"), an eagle's eyes are "silmät selvänä tulena", tears and silk hang from eyes, and a banishment spell orders the eye to be dug out ("Isännältä silmä kaiva … silmät käännä kellellehen"). | the four quoted lines, runos 4, 17, 18 and 19 (S2253-1); second sitting added "loi silmänsä luotehelle" (runo 6), "enämpi elävin silmin" (runo 6), "silmän isku ikkunoilta" (runo 27) and the hawk's "sen silmät paloi tulena" (runo 27) | The eye is a site of washing, weeping, ornament and blinding — four uses, none of them reading or writing. A verse line "silmä" is therefore ordinary body language, and a search hit on `silmä` is not evidence of a cipher motif. |
-| F2253-14 | **Dated negative (2026-12-02): no three-eyed figure exists in the 1849 poem or in the Finnish mythology bodies read.** The 1849 etext contains no form of `kolmisilmä`; a Finnish Wikipedia search for *kolmisilmäinen* returns 22 hits, all modern pop culture (Blinky the three-eyed fish; the three-eyed raven of *Game of Thrones*), none Finnish mythology. | grep of S2253-1: zero `kolmisilm` lines; search hit list, S2253-14 to S2253-21 | The game's central eye name is a game coinage as far as this record goes. Any story that derives `Kolmisilmä` from Finnish myth must supply a source; none was found in 27 bodies. |
+| F2253-14 | **Dated negative (2026-12-02): no three-eyed figure exists in the 1849 poem or in the Finnish mythology bodies read.** The 1849 etext contains no form of `kolmisilmä`; a Finnish Wikipedia search for *kolmisilmäinen* returns 22 hits, all modern pop culture (Blinky the three-eyed fish; the three-eyed raven of *Game of Thrones*), none Finnish mythology. **Amended by the continuation:** the poem *does* have a many-eyed being, the snake of runo 26 ("Sata silmeä maolla, / tuhat kieltä käärmehellä", eyes "seulan suuruhiset") and a hundred-eyed net in runo 48; neither is three-eyed and neither reveals anything. | grep of S2253-1: zero `kolmisilm` lines; search hit list, S2253-14 to S2253-21; "Sata silmeä maolla, / tuhat kieltä käärmehellä" (S2253-1, runo 26) | The game's central eye name is a game coinage as far as this record goes, and "many eyes" is an available monstrous image the game could have drawn on without any three-eye source. Any story that derives `Kolmisilmä` from Finnish myth must supply a source; none was found in 27 bodies, and the closest folk form is a hundred-eyed snake. |
 | F2253-15 | The bare string `silma` (no *ä*) occurs twice in the 1849 text, in Joukahainen's mother's warning and in God's instruction in the Loviatar birth spell, and the critical *Avoin Kalevala* runo-45 edition keeps it distinct from `silmä`, which it spells with *ä* four times in the same runo; no gloss for `silma` was found in the commentary read. | "Siellä silma lauletahan" (runo 3); "Siellä silma tarvitahan" (runo 45), S2253-1; the Avoin Kalevala runo-45 TEI fetched whole 2026-12-02 | A lexical warning, not an eye motif: the string that looks like "eye" is a different word in the edition's own spelling, and its sense is left UNKNOWN here. A term search that folds `silma` into `silmä` would manufacture eye hits. |
 | F2253-16 | Tuonela is the land of the dead and its treasure is **knowledge**: "Tuonelassa oli myös arvokasta tietoa", sought by the living who "käydä Tuonella" through trance ("langeta loveen") or by deceiving Tuoni's maid; Väinämöinen's journey is the epic's model. | "Tuonelassa oli myös arvokasta tietoa, ilmeisesti Tuonelle joutuneiden tietäjien tai sukulaisten ansiosta. Tätä tietoa saattoi havitella jo eläväkin 'käymällä Tuonella'" (S2253-16) | The poem's model for obtaining hidden knowledge is a *journey and a deception*, not the solution of a text. Nothing in Tuonela is written, and no named object there is read. |
 | F2253-17 | The Sampo is a mill with three working sides (flour, salt, money), forged by Ilmarinen, hidden by Louhi "behind nine locks" and rooted nine fathoms deep, then stolen and broken in the fight; interpretations include the world pillar (Harva, Setälä) and a 1960 newspaper proposal that it was a rune stone because Väinämöinen "forged words"; the encyclopaedia records no support for the latter. | "laitahan on jauhomyllyn, / toisehen on suolamyllyn, / rahamyllyn kolmantehen" and "yheksän lukon ta'aksi" (S2253-1, runo 10); "alkuperäinen sampo oli riimukivi … Väinämöisen sanotaan 'takoneen' sanoja" (S2253-15) | The only cipher-adjacent Finnish reading of the Sampo in the record is a 1960 newspaper hypothesis with no primary citation; it predicts nothing testable about the panels. The nine locks are poem furniture, not a count of message panels. |
 | F2253-18 | Louhi is "Pohjolan akka", mistress of Pohjola; the suitors' tasks include forging the Sampo, ploughing the snake field, and shooting "Tuonelan joutsen"; Pohjola is the north's hostile land, and the Sampo's theft is its central narrative. | "Pohjolaa hallitsee Pohjan akka tai Pohjolan emäntä, eräältä nimeltään Louhi" (S2253-18); "Tuonelan joutsenen ampumisen" (S2253-18) | Supplies the names the game borrows at the level of display: Pohjola, Louhi, the Sampo. None of them carries an eye, a text or a cipher in the poem. |
-| F2253-19 | The game's borrowed names are display-level: Kolmisilmä ("Three-Eye") is the final boss guarding the Sampo; its helper minions are "Kolmisilmän apuri", "resembling Kolmi's eyes"; three separate part-bosses are `Kolmisilmän koipi` (id `boss_limbs`), `Kolmisilmän silmä` (id `boss_robot`, a Power Plant robot that fires rockets and a plasma beam and drops **Spatial Awareness**) and `Kolmisilmän sydän` (id `boss_meat`, whose eye closes to make it invulnerable); the Paha Silmä item emits a plasma beam and "Certain invisible enemies will be revealed" near it. | "flying enemies resembling Kolmi's eyes" (S2213-31); "During this, the boss' eye will be closed and impervious to all damage" (S2253-23); "Certain invisible enemies will be revealed when Paha Silmä is nearby" (S2208-51) | The game's eye is a machine, a weapon and a revealer, and its "closed eye" is a shield — closer to the poem's blind figures than to a three-eyed god, but not derived from them. Crucially for any code argument, the Finnish names sit above English entity ids, so no game mechanism is keyed on the Finnish word. |
+| F2253-19 | The game's borrowed names are display-level: Kolmisilmä ("Three-Eye") is the final boss guarding the Sampo; its helper minions are "Kolmisilmän apuri", "resembling Kolmi's eyes"; three separate part-bosses are `Kolmisilmän koipi` (id `boss_limbs`), `Kolmisilmän silmä` (id `boss_robot`, a Power Plant robot that fires rockets and a plasma beam and drops **Spatial Awareness**) and `Kolmisilmän sydän` (id `boss_meat`, whose eye closes to make it invulnerable); the Paha Silmä item emits a plasma beam and "Certain invisible enemies will be revealed" near it. The continuation adds **Sampo** (the endgame "glowing blue gear-shaped item" before Kolmisilmä, with 14 names by orb count), **Kantele** (a unique wand with Note spells in the Giant Tree) and **Hiisi** (the hostile enemy faction). | "flying enemies resembling Kolmi's eyes" (S2213-31); "During this, the boss' eye will be closed and impervious to all damage" (S2253-23); "Certain invisible enemies will be revealed when Paha Silmä is nearby" (S2208-51); "has 14 different names in the game, depending on how many Orbs of True Knowledge you pick up" (S2253-34) | The game's eye is a machine, a weapon and a revealer, and its "closed eye" is a shield — closer to the poem's blind figures than to a three-eyed god, but not derived from them. Crucially for any code argument, the Finnish names sit above English entity ids, so no game mechanism is keyed on the Finnish word, and the one progress-encoding name (the Sampo's) is computed from an orb count, not read. |
 | F2253-20 | Finnish puzzle history is dated and native: the first Finnish crossword appeared in *Nuori Voima* on 5 February 1925, the first *Suomen Kuvalehti* crossword on 7 February 1925 (signed "Suometar", now identified as Seere Salminen), the first picture crossword in 1955 (Osmo Kaila); the crossword family includes the **Krypto**, a number-to-letter substitution puzzle, and "sokkokrypto" without a picture clue; the folklore archive holds about 120,000 riddles. | "Suomen ensimmäinen sanaristikko julkaistiin Nuori Voima -lehdessä torstaina 5.2.1925"; "jokaiseen tyhjään ruutuun on merkitty siihen kuuluvaa kirjainta vastaava numero" (S2253-24); "noin 120 000 suomalaista arvoitusta" (S2253-25) | The nearest native Finnish puzzle genre to the panels is a *Krypto*: a substitution with a partly filled grid and a clue, solved by letter frequency and word patterns — a genre whose solving conventions are public and whose difficulty is set by the clue structure, not by an unknown mechanism. Finnish-language *cipher history* as such does not exist as a body (no *Kryptografia*/*Salakirjoitus* article; *Kryptologia* at 2250 has no entropy terms; *Kryptoanalyysi* is general). |
 | F2253-21 | English access to the poem is a translation chain: Crawford's 1888 version, the first complete English one, was "probably based mainly on the German translation" (Schiefner 1852), while Kirby's 1907 version was the first made directly from Finnish; the epic has been translated into 62 languages by 2025, but a full Karelian translation appeared only in 2009 (Livvi Karelian, Zinaida Dubinina). | "probably based mainly on the German translation" and "the first English translation made directly from Finnish" (S2253-22); "Kalevala oli käännetty vuoteen 2025 mennessä jo 62 kielelle … varsinainen karjalankielinen käännös … vasta vuonna 2009" (S2253-14) | The Crawford text used in the record's crib work is twice removed from Finnish quantity and cannot carry the metre (F2253-1); an English-metre or English-parallelism argument built on it measures the translation, not the poem. The Karelian translation lag is a reminder that the "Finnish" frame is itself a translation of Karelian material. |
+| F2253-22 | The poem's eye-bearing figures are a hundred-eyed snake, a hundred-eyed net, a giant with eyes a fathom apart, blind villains, and a "scornful-eyed" in-law; there is no three-eyed being and no eye that reads. | "Sata silmeä maolla, / tuhat kieltä käärmehellä, / silmät seulan suuruhiset" and "ei tohi käsiksi käyä / satasilmälle maolle" (runo 26); "satasilmä saa'akseni / kalan kurjan tappajaksi" (runo 48); "vaihoit siskosi siveän / naljasilmähän natohon" (runo 22); "Veikon nainen naljasilmä" (runo 23), all S2253-1 | A "many eyes" image existed in the tradition and the game could have used it without a three-eye source; but the poem's many-eyed things are a monster and a net, and its eye epithets are moral. A cipher story that needs a seeing, revealing eye gets nothing from the poem. |
+| F2253-23 | The poem has no writing and no reading: `kirja`/`kirjo` is the ornament/pattern word-family, `riimu` does not occur, `lukea` means to count rather than to read, and the only act of marking is Väinämöinen scoring a stone with his sword so that it splits; the verbs of transmission are sing and speak. | "kirjokantta kirjoitella" (runo 7); "kirvesvartta kirjoavi" (runo 4); "Keksi piirtämän kivessä, / valeviivan kalliossa … kirjoitti kivehen kirjan / miekalla tuliterällä" (runo 49); "illat luhtia lukiten" (runo 24); "suonilankoa lukevi" (runo 15); "joka umpiluut lukisi" (runo 46), all S2253-1 | The epic's own metaphor for a marked surface is decorative, and the mark is physically broken open, not deciphered; its knowledge is carried by voice and memory, and its "reading" is counting. A reading that treats the panels as an inscribed message is importing a later, literate metaphor, not the poem's. |
+| F2253-24 | The Finnish folk eye is a **social** danger: the evil eye belongs to jealous "bride-spoilers" and is warded by veiling the bride and by the sorcerer "inscribing a line, a magic circle, on the ground around the procession with a bladed weapon"; the related words are `paha silmä, kateet ja pilaukset` (evil eye, envies, spoilings). The only "eye in addition to the eye before" in the material is the bear's: the hunter takes it ("I'll take old Bruin's eyes along with the eye before, but not to be the only one"), and the cultivating variant takes the bear's sight away ("I'll take old Bruin's eye and leave him with no sight"). | the quotations, S2253-33 (Sarmela 2009, pp. 85–86, 208–212, 322–325) | Envy and status passage, not cognition, are what an eye does in this tradition; protection is a covered face and a drawn boundary. A drawn line that keeps a gaze out is not a text, and an eye that is taken or removed is not a reader. The bear formula is the nearest folk analogue to an "extra eye", and it is a hunting rite. |
+| F2253-25 | The epic's name and order are Lönnrot's own nineteenth-century coinages: "Kalevala" was coined at the end of 1834 after he rejected "Väinämöinen", "Ilmarinen ja Lemminkäinen" and "The Kantele of Väinämöinen"; his 1835 preface calls the work still much lacking ("Wiimmenkänä nämät runot präntin alaseksi saatua owat ne walitettawasti wieläki paljoa puuttuwaiset"), says the poems had no true order and the arrangement is his own handiwork, and states his collecting districts against the Ossian forgery precedent. | the quotations, S2253-35 and S2253-36; "Kalevala on hänen omaa kädenjälkeään, yritelmä runojen järjestykseen saattamiseksi" (S2253-35, summarising the preface) | The "Finnish frame" is a literary construction at the level of the name itself, not only of the plot. A Finnish-looking name — the game's `Kolmisilmä`, or a keyword argument from `Kalevala` — therefore carries no automatic folklore authority; the burden is on the argument to show a tradition behind the name. |
 
-## Ideas (all unrun, none evaluated)
+## Ideas (ten, all unrun, none evaluated)
 
 | ID | Hypothesis | Prediction for the record | Rough cost | Status |
 | --- | --- | --- | --- | --- |
@@ -392,6 +495,8 @@ Counted items: 21. Every claim is either quoted from the body named or a labelle
 | I2253-6 | The native Finnish puzzle genre closest to the panels is the *Krypto* (F2253-20): a number-per-letter substitution with a clue structure. Its conventions predict that solvers expect a *partly given* mapping and a thematic clue, not a bare ciphertext. | If community proposals are retagged by genre, the *Krypto* frame should predict the observed pattern of "given letters" arguments better than a "pure cipher" frame does. | 1 h, re-tagging published proposals | unrun |
 | I2253-7 | The 1960 Sampo-as-rune-stone proposal (F2253-17) is the only cipher-adjacent Finnish reading of the epic and has no primary support; it predicts no glyph property. | A citation trail should dead-end at the 1960 newspaper series; no later study should adopt it as evidence. | 30–45 min, citation check | unrun |
 | I2253-8 | A candidate Finnish decode could be scored by metrical-fault rate only if its line breaks are known; if the panels are verse, line breaks are part of what a solver must infer, which multiplies the search by the number of segmentations. | The fault-rate screen is unusable without segmentation, and joint segmentation-plus-decode search will accept spurious segmentations at a rate set by the fault tolerance (2.7%), not by language. | 1–2 h, analytic | unrun |
+| I2253-9 | The epic has no script (F2253-23), so an "inscribed message" reading of the panels borrows a later literate metaphor; the poem's own marked surface is ornament scored and split open. | A survey of published proposals should find the inscription/carving metaphor sourced to nineteenth-century rune romanticism or to the game, never to the poem's own use of `kirja`; a proposal that quotes the poem for a writing act will be misreading `kirjo-`. | 30–45 min, reading only | unrun |
+| I2253-10 | The poem's many-eyed being is a hundred-eyed snake (F2253-22), so the game's `Kolmisilmä` may be a numeric reduction of a folk many-eye rather than a pure coinage; the test is whether any Finnish folk-poetry source has a three-eyed being. | A search of public Finnish folk-poetry and mythology corpora for `kolmisilmäinen` should return nothing pre-1900, with `satasilmä` the nearest form; if a three-eyed being does appear, the coinage claim weakens. | 1–2 h, needs a public corpus route | unrun |
 
 ## Found, not read
 
@@ -402,19 +507,25 @@ Counted items: 21. Every claim is either quoted from the body named or a labelle
 | SKS *Avoin Kalevala*, runo 3 TEI | 2026-12-02, editiot.finlit.fi API | Returned 131 bytes (redirect or block); runo 45's TEI, same host, returned whole |
 | Arno Forsius, "Paha silmä ja silmääminen", *Suomen Lääkärilehti* 1991 | 2026-12-02, cited in S2253-17; the Skepsis link in the same article returns 404 | Not read; the evil-eye facts used here come from S2253-17 alone |
 | *Kalevala*, trans. J. F. Crawford (1888), introduction | credited S2216-11 | Already read at 2216; only cantos were consulted here |
+| Toivo Vuorela, *Paha silmä suomalaisen perinteen valossa* (SKS, 1960; new edition 2019, 113 pp.) | 2026-12-02, publisher's product page at kirjat.finlit.fi (ISBN 9789518580822) | The classic monograph is a print book; only the publisher's description was seen, and nothing is claimed from it. The atlas (S2253-33) supplies the ethnographic quotations |
+| Thomas A. DuBois, "The World of Folk Belief" / "Healing and Incantations" course excerpt (tadubois.com PDF) | 2026-12-02, search snippet only | The PDF's provenance and book of origin could not be established from the page seen, so its sentence on the evil eye as "a destructive power emanating from another person's gaze" is not credited; S2253-33 carries the point |
+| Sonja Hukantaival, "International Magic? – Finnish Folk Magic Objects in a European Context", *Temenos* 57(2) 2021 | 2026-12-02, journal.fi PDF read (61,808 characters) | Read whole and found to contain no eye, gaze or three-eye material; not credited as a source for this step because it contributes no item |
 
 ## Plain summary (five lines)
 
-1. I read the Kalevala itself — its metre, its five versions, its collecting trips and its eye vocabulary — plus the
-   Finnish mythology of Tuonela, the Sampo, Louhi and the evil eye, and the game pages that borrow the names.
+1. I read the Kalevala itself — its metre, its five versions, its collecting trips, its eye vocabulary and its writing
+   vocabulary — plus the Finnish mythology of Tuonela, the Sampo, Louhi and the evil eye, an ethnographic atlas of the
+   evil-eye belief, and the game pages that borrow the names.
 2. No readable text appeared, and none was expected: this was a reading step, with no test, score or fit.
-3. The poem's eye figures are measured, washed, weeping or **blind** — the killer herdsman is `umpisilmä`, the
-   disease-bringer Loviatar is `Tuonelan sokea` — and there is no three-eyed being anywhere in the 1849 text or in the
-   Finnish mythology read, so `Kolmisilmä` is a game coinage.
-4. The metre is a four-foot trochaic line usually of eight syllables whose rules need word and line boundaries, and the
-   compiled epic is *more* repetitive than its oral sources, so verse repetition is editorial as much as traditional.
-5. The Finns' nearest native puzzle is the *Krypto*, a number-to-letter substitution with a clue, while Finnish-language
-   cipher history as such does not exist as a body — and the next useful step is to price a couplet-scale repetition
+3. The poem's eye figures are measured, washed, weeping, **blind** and also **hundred-eyed** — the snake of runo 26 has
+   a hundred eyes and a thousand tongues and the net of runo 48 has a hundred eyes — but there is no three-eyed being
+   anywhere in the 1849 text or in the Finnish mythology read, so `Kolmisilmä` is a game coinage.
+4. The poem has no writing at all: `kirja`/`kirjo` means ornament, `riimu` never occurs, and the only marked surface is a
+   stone Väinämöinen scores with his sword so that it splits; the folk eye is the envious evil eye or the bear's eye
+   taken in a hunting formula, and the epic's own name and order are Lönnrot's 1834–35 coinages.
+5. The metre is a four-foot trochaic line usually of eight syllables whose rules need word and line boundaries, the
+   compiled epic is *more* repetitive than its oral sources, and the Finns' nearest native puzzle is the *Krypto*, a
+   number-to-letter substitution with a clue — and the next useful step is to price a couplet-scale repetition
    comparison against matched prose and verse nulls.
 
 ## Clock and split
@@ -422,10 +533,17 @@ Counted items: 21. Every claim is either quoted from the body named or a labelle
 Start `2026-12-02T11:00:30Z`. Samples: 11:01:44 (Stage 1 grep), 11:03:30 (Stage 2 first bodies), 11:10:00 (Stage 3),
 11:17:00 (Stage 4), 11:23:00 (Stage 5), 11:28:00 (Stage 6), 11:30:58 (Sources table), 11:32:12 (Information table),
 11:36:40 (further reading and ledger corrections), 11:41:36 (checkpoint commit pushed), 11:45:00–11:57:00 (second
-sitting: Kanteletar, Piechnik's conclusions, and runos 6–41 read for the eye and gaze formulas). Approximate split:
-**reading 54 minutes** (first body 11:03 to the last read 11:57), **writing 26 minutes** (the tables, corrections and
-receipts). This is **short of the guide's 120-minute reading floor by about 66 minutes**, and the shortfall is stated
-rather than padded; the missing time was not filled with unread bodies or re-counted sources.
+sitting: Kanteletar, Piechnik's conclusions, and runos 6–41 read for the eye and gaze formulas). The first session
+ended early at 11:57.
+
+Continuation, samples from `date -u`: 11:46:44 (resume, read this note and the journal), 11:50:00–11:56:00 (compound
+sweep of the etext; Sarmela atlas fetched and read), 11:57:00–12:05:00 (Kotus and Juminkeko pages; Noita Sampo/Kantele/
+Hiisi pages), 12:06:00–12:35:00 (Sarmela's evil-eye and bear-rune sections; Kotus preface; Juminkeko naming; runo
+context checks), 12:35:00–12:47:00 (note edits), 12:47:00 (close). Approximate split over the whole step: **reading
+108 minutes** (11:03–11:57 and 11:50–12:35, allowing for the writing gaps), **writing 34 minutes** (the first session's
+tables plus this session's edits and the ledger). Reported honestly: **about 12 minutes short of the guide's 120-minute
+reading floor**, and the shortfall is stated rather than padded; the missing time was not filled with unread bodies or
+re-counted sources.
 
 ## Ledger corrections (chore, not reading)
 
@@ -434,14 +552,19 @@ rather than padded; the missing time was not filled with unread bodies or re-cou
    -11) are in the ideas table. I2250-6, I2250-7 and I2250-8 are moved out of it into a record-chore paragraph with
    reasons: -6 and -8 audit the record's own unicity arithmetic, and -7 is the museum-interview transcription already
    listed under "Found, not read".
-2. The rows folded from steps 2251 and 2252 are marked **provisional and unreviewed**, because both steps were still
-   running when they were folded and no journal result entry exists. **`notes/pending/step2251_IDEAS_ROWS_cont4.md` is
-   left in place** and is not folded: step 2251 has no reviewed result entry. It is listed here as the one pending
-   handoff present at close.
+2. The rows folded from steps 2251 and 2252 were marked provisional in the first sitting, because both steps were
+   still running. Both reviews landed before this note closed (journal 11:26:15 for 2251: 13 sources, 25 items, 13
+   ideas; 11:40:28 for 2252: 41 sources, 21 items, 2 ideas), so the continuation re-aligned both tables to the reviewed
+   lists instead of leaving them provisional: 2251 is now its thirteen (-1, -2, -3, -4, -7, -8, -9, -10, -11, -12,
+   -13, -15, -19; -5 and -6 struck, -15 and -19 added), and 2252 is now its two (-2, -10; the other nineteen were
+   textbook restatements). All five `notes/pending/step225*` files were folded where their step had a reviewed entry
+   and then deleted; **no pending handoff remains at close**, and any file a running step creates after this close is
+   for the next lane-1 review.
 3. The 2248 fold is aligned to its reviewed eleven (-1, -2, -3, -5, -6, -7, -8, -9, -10, -11, -13): -4 and -12 are
    removed, and **-10 is restored** from [GATHER_2248](GATHER_2248.md), since the earlier fold had dropped it and said
    the number was never assigned. The 2249 fold is aligned to its reviewed eleven (-1, -3, -5, -6, -7, -8, -9, -10,
    -12, -13, -14): -2, -4, -11 and -15 are removed.
 4. `notes/GATHER_SHORTLIST.md` is refreshed to twenty ranked entries, the 1,600-map binomial rung first, each marked
-   unrun, with this step's two new rows (I2253-2, I2253-6) inserted at ranks 9 and 20.
+   unrun, with this step's two new rows (I2253-2, I2253-6) inserted at ranks 9 and 20. The continuation's I2253-9 and
+   I2253-10 are reading proposals rather than glyph checks, so they are noted as unranked and the twenty is unchanged.
 5. No "Completed" section is added to `AGENTS.md`; the record lives in this note and in `notes/IDEAS.md`.

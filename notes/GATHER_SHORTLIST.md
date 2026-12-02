@@ -40,6 +40,10 @@ first because it is the cheapest untested *family* at 1,600 maps. Every entry is
 20. **I2253-6** (unrun) — **New:** retag published proposals by Finnish puzzle genre (the *Krypto* frame: given letters
     plus a thematic clue) and see whether the genre predicts the arguments better than a "pure cipher" frame (1 h).
 
+The continuation's two new reading proposals are unranked because neither is a glyph check: **I2253-9** (survey whether
+the "inscribed message" metaphor is sourced to the poem or to later rune romanticism; 30–45 min) and **I2253-10** (search
+public Finnish folk-poetry corpora for a three-eyed being, with `satasilmä` as the nearest form; 1–2 h).
+
 Beyond twenty, in rough order: I2244-6 (2–3 h), I2244-1 (2–3 h), I2247-1 (`2^25.47`, own freeze, 3–4 h), I2247-2,
 I2246-3, I2246-16, I2246-5, I2244-10, I2243-2, I2243-4, I2244-4, I2244-18, and the eight step-2250 Finnish screens
 (I2250-1…-5, -9…-11) which are all cheap but need declared boundaries or formulas first. The 2245 rows folded by 2250

@@ -1,15 +1,16 @@
 <!-- Step 2253 rows, lane 1, 2026-12-02. Reading only: no test, score, fit or measurement was run. -->
 
-**Daily summary, 2026-12-02 (step 2253, lane 1).** I read the Kalevala itself for the first time in this record: its
-metre and its five versions, Lönnrot's collecting trips and editing methods, the Finnish mythology of Tuonela, the
-Sampo, Louhi and the evil eye, and the game pages that borrow the names. Nothing was decrypted, scored or measured, so
-no readable text appeared and none was expected. The poem's eye figures turned out to be measured, washed, weeping or
-blind — the killer herdsman is `umpisilmä` and the disease-bringer Loviatar is `Tuonelan sokea` — with no three-eyed
-being anywhere in the 1849 text or in the Finnish mythology read, so the game's `Kolmisilmä` is a game coinage and its
-names sit above English entity ids. The metre needs word and line boundaries that the panels do not supply, the compiled
-epic is more repetitive than its oral sources, and the nearest Finnish puzzle genre is the newspaper *Krypto*, a
-number-to-letter substitution with a clue. The next useful step is to price a couplet-scale repetition comparison of
-verse against matched prose and verse nulls, without running it here.
+**Daily summary, 2026-12-02 (step 2253, lane 1).** I read the Kalevala itself for the first time in this record — its
+metre, its five versions, Lönnrot's collecting trips and editing methods, the Finnish mythology of Tuonela, the Sampo,
+Louhi and the evil eye, and the game pages that borrow the names — and nothing was decrypted, scored or measured.
+No readable text appeared, and none was expected from a reading step. The poem's eye figures are a snake with a hundred
+eyes and a thousand tongues, a hundred-eyed net, a giant whose eyes are a fathom apart, and blind villains called
+`umpisilmä`, while no three-eyed being occurs anywhere in the poem or the mythology, so the game's `Kolmisilmä` is a
+coinage — and the poem has no writing at all, because its `kirja`/`kirjo` words mean ornament and its only marked
+surface is a stone scored with a sword. The metre needs word and line boundaries the panels do not supply, the epic's
+own name and order are Lönnrot's nineteenth-century inventions, and Finnish folk belief's eye is an envious gaze that
+harms rather than a text that is read. The next useful step is to price a couplet-scale repetition comparison of verse
+against matched prose and verse nulls, without running it here.
 
 # Step 2253 — the Kalevala, its metre, its editions, its eyes, and the lane-1 corrections
 
@@ -28,12 +29,21 @@ not reopened.
 | T2253-4 | Is the epic's repetition a property of the tradition or of the editor? | **UNCLEAR, leaning editorial**: Lönnrot used *kerto* more than the folk poems and retained 95–97% of lines, so both, with the edition heavier. | 95–97% retained / 3% own lines |
 | T2253-5 | Are the game's Kalevala names load-bearing in code? | **NOTHING**: display names are Finnish, entity ids are English (`boss_limbs`, `boss_robot`, `boss_meat`). | 3 part-bosses / 3 English ids |
 | T2253-6 | Is there a native Finnish puzzle genre that matches the panels? | **UNCLEAR**: the *Krypto* is a number-per-letter substitution with a clue; no published proposal retagged by genre yet. | 1 genre, 0 retagged |
+| T2253-7 | Are there eye-bearing figures in the poem at all? | **SIGNAL for the record, no cipher claim**: yes — a snake with a hundred eyes and a thousand tongues (runo 26) and a hundred-eyed net (runo 48); no three-eyed being. | 100 eyes / 0 three-eyed |
+| T2253-8 | Does the poem have any writing or reading? | **NOTHING**: `kirja`/`kirjo` mean ornament and pattern; the only marked surface is a stone scored with a sword; the verbs of transmission are sing and speak. | 0 reading acts / 1 scored stone |
+| T2253-9 | What is the Finnish folk eye? | **NOTHING for the cipher**: the evil eye is an envious gaze that harms at liminal passages, warded by veiling and a drawn circle; the only "extra" eye is the bear's, taken so the hunter sees with his own. | 2 eye formulae / 0 readers |
+| T2253-10 | Is the epic's Finnish name inherited? | **NOTHING**: "Kalevala" was coined at the end of 1834; Lönnrot had proposed Väinämöinen, Ilmarinen and Lemminkäinen, and "The Kantele of Väinämöinen"; the 1835 preface calls the work incomplete and its order his own. | 1 coinage / 4 rejected names |
 
 **Ledger correction recorded here (step 2253):** 2250's reviewed counts are 40 sources, 25 items and 8 ideas; I2250-6,
 -7 and -8 are record chore and now sit outside the ideas table; the 2248 and 2249 folds are aligned to their reviewed
 lists (2248: -1, -2, -3, -5, -6, -7, -8, -9, -10, -11, -13, with -10 restored from GATHER_2248; 2249: -1, -3, -5,
--6, -7, -8, -9, -10, -12, -13, -14); and the 2251/2252 rows are marked provisional and unreviewed. The pending file
-**`notes/pending/step2251_IDEAS_ROWS_cont4.md` is left in place** because step 2251 has no reviewed result entry yet.
+-6, -7, -8, -9, -10, -12, -13, -14). Both steps were still running when 2250 folded them, so those rows were first
+marked provisional; the continuation of 2253 re-aligned both **after** their reviews landed in the journal (2251: 13
+sources, 25 items, 13 ideas; 2252: 41 sources, 21 items, 2 ideas). The 2251 table is now its reviewed thirteen
+(**-1, -2, -3, -4, -7, -8, -9, -10, -11, -12, -13, -15, -19**): the earlier fold's -5 and -6 are struck, and -15 and
+-19 are added. The 2252 table is now its reviewed two (**-2, -10**); its other nineteen rows were writing rules
+restating textbook results, which the counting rule excludes. All five `notes/pending/step225*` files were folded
+where their step had a reviewed entry and then deleted; none is left in place at close.
 
 <!-- Step 2250 rows, lane 1, 2026-12-02. Reading only: no test, score, fit or measurement was run. -->
 
@@ -204,11 +214,11 @@ are removed here.
 | I2249-13 | [PREVALENCE] An accept/reject judge is useless for a solver emitting hundreds of candidates, because at 2.4% α one accepted ten-letter string in four is noise. | Predictive value falls below 1/2 near a 1:1 salad prior and below 1/10 near 1:9, so prevalence correction is mandatory. | 1 h | unrun |
 | I2249-14 | [EARLYGATE] At ten characters over 20 Latin-script languages including Finnish the best published model is at 86.9–91.4% acc@1 and gains nothing past 50 characters. | ≥85% at 10 mapped glyphs for English versus Finnish, so a decode's first 24 glyphs can prune a branch at 1/40 of a full read — only if the plaintext is a continuous letter stream. | 1.5–2 h | unrun |
 
-## From step 2251 (the discussion layers around the Eyes) — **provisional, unreviewed**
+## From step 2251 (the discussion layers around the Eyes) — reviewed thirteen
 
-Thirteen ideas, none run; costs are the lane's where given, estimates marked. **Provisional and unreviewed**: step 2251
-had no journal result entry when these rows were folded, so the row list, numbering and costs have not been checked
-against a reviewed count and may change.
+Thirteen ideas, none run; costs are the lane's where given, estimates marked. **Reviewed**: the journal entry
+(2026-12-02 11:26:15) accepts -1, -2, -3, -4, -7, -8, -9, -10, -11, -12, -13, -15 and -19. The earlier fold's -5 and
+-6 are struck and removed; -15 and -19 are added from [GATHER_2251](gather/GATHER_2251.md).
 
 | ID | Hypothesis | Prediction | Rough cost | Status |
 | --- | --- | --- | --- | --- |
@@ -216,8 +226,6 @@ against a reviewed count and may change.
 | I2251-2 | Price the East/West binned-overlap ladder against a random 5/4 re-split of the same 83 labels. | The observed overlap sits inside the random re-split's spread, so the ladder is not evidence. | 1 h *(est.)* | unrun |
 | I2251-3 | Test the eight fixed cells against the record's shared prefix. | The fixed cells are exactly the shared-opening positions, so they carry no independent information. | 30 min *(est.)* | unrun |
 | I2251-4 | Check E5 at its two disjoint cells against the other eight bodies. | E5's two cells are its only disagreements, so the "disjoint" description is a two-cell fact, not a structural one. | 30 min *(est.)* | unrun |
-| I2251-5 | Recompute order-2 accuracy without the nine first trigrams. | Accuracy moves by less than the reported gap, so the first-trigram exclusion does not create the result. | 45 min *(est.)* | unrun |
-| I2251-6 | Tabulate every body's count of "secrets" with edition and date. | The count is 2 in four bodies and 3 in one, all changes dated 2024–2026. | 1 h *(est.)* | unrun |
 | I2251-7 | Test whether the "83 twins" claim means each orientation's support is 83. | Each orientation covers 83 values with a 1/3 overlap, union 125, so "used once" is a per-orientation claim. | 45 min *(est.)* | unrun |
 | I2251-8 | Look for the 2021 comment's 15-digit same-position repeat in messages 5 and 9. | The run is present at the stated position, or the comment misremembers the body. | 30 min *(est.)* | unrun |
 | I2251-9 | Re-express the corpus under the "Egg Order" and see which statistics move. | Only order-sensitive statistics move; equality-based ones are invariant, so the rival order cannot be preferred from them. | 1 h *(est.)* | unrun |
@@ -225,23 +233,20 @@ against a reviewed count and may change.
 | I2251-11 | State the relabelling lemma that makes the whole mirror family untestable on equality statistics. | Every mirror transform is a relabelling, so no equality-based statistic can distinguish it; written lemma, no computation. | 30 min *(est.)* | unrun |
 | I2251-12 | Use the disclosed practice cipher as a known-answer control for insert detection. | A detector that finds the disclosed insertion on generated controls also finds none in the record. | 1–2 h *(est.)* | unrun |
 | I2251-13 | Recount the raw distance-4 pairs and re-run the row-canonicalisation check. | The raw count reproduces 26 against ~12 expected, and the conditioned z = +3.71 is the row-layout attribution, not the raw excess. | 1 h *(est.)* | unrun |
+| I2251-15 | Tabulate the 125 triples over the published digit transcriptions, list which are absent, and check whether the absent set is exactly the "centre" triple the tutorial pillar shows. | 000 or the centre triple is absent and at most a handful of others are; if many are absent, the claim is a sampling artefact of a short text and should not be cited. | ~20 min | unrun |
+| I2251-19 | Measure each glyph's ink width (bounding box) on the panel images the record already holds and tabulate width against the transcribed 0–4 value and the glyph's row inside its cell. | Width falls into two or three classes set by the **row** the glyph is drawn in, not by its value; if it tracks the value, the alphabet is wider than five and the "125 triples" arithmetic is a floor, not a fact. | ~45 min | unrun |
 
-## From step 2252 (redundancy and unicity: what the lengths mean) — **provisional, unreviewed**
+## From step 2252 (redundancy and unicity: what the lengths mean) — reviewed two
 
-Eight rows, none run. Step 2252 wrote them as writing rules with a stated basis; the "prediction" column keeps
-its expected observation. **Provisional and unreviewed**: step 2252 had no journal result entry when these rows were
-folded, so the list and numbering have not been checked against a reviewed count.
+Two ideas, none run, from the journal entry of 2026-12-02 11:40:28 (41 sources, 21 items, **2 ideas**). The nineteen
+other rows step 2252 wrote were writing rules restating textbook results (name your unicity quantity, carry redundancy
+as an interval, quote the judge not the formula); the counting rule excludes textbook results, so they are not ideas
+and are not folded. The lane's stale pre-review pending file listed all twenty-one and is deleted.
 
 | ID | Hypothesis | Prediction | Rough cost | Status |
 | --- | --- | --- | --- | --- |
-| I2252-1 | Any future claim about what a decode determines must name which unicity quantity it uses (key versus plaintext class, alphabet, redundancy estimate and source, threshold and interval). | Claims naming these fields will not contradict each other; unnamed claims differ by orders of magnitude. | written template only | unrun |
 | I2252-2 | For a label-permutation puzzle the attainable claim is about a plaintext class, not a key. | Pattern-only channels fix plaintext far earlier than keys (18 letters and ≥8! keys; 1,500 versus 25; H(K\|C) = H(M\|C) + log₂ of the unused-letter factorial). | written argument, 30 min | unrun |
-| I2252-3 | Redundancy must be carried as an interval, not a point. | The published spread (~1.06–1.75 bits/char, sampling interval 1.124–1.467 at S = 100) is as large as the effects short-text arithmetic tries to resolve, so a point estimate overstates precision by ~⅓ bit/char. | comparison of printed values, 45 min | unrun |
-| I2252-4 | The relevant length for feasibility is a measured solver curve, not H(K)/D. | Substitution solving is near-perfect past 200 characters and the 2151 benchmarks reach ~0.7% symbol error only at 256, while formula-unicity is 18–28; a solver-length claim must be measured and "solved" must name an error tolerance. | written comparison, 1 h | unrun |
-| I2252-5 | A family's effective redundancy is what its structure leaves unabsorbed. | Ciphers preserving repeats, isomorphs or flat histograms use a smaller D than the textbook value (3.2 → 2.67 → 0.72 bits in the published example). | written argument, 45 min | unrun |
-| I2252-6 | Any authenticity claim must name a threshold and a count of candidate plaintexts, not only a length. | The practical recipe adds a chosen margin (≈31 versus 25 characters) and solver curves differ by an order of magnitude at the same length. | written comparison, 1 h | unrun |
-| I2252-7 | A redundancy number must be reported with its estimator's bias bound and its training corpus. | Short-sample bias can be large and one-signed (0.1407·M/N, diverging like ln(M/N)), and the same text moves from 2.40 to 1.49 bits/char with 6.4M characters of same-author priming. | written comparison, 45 min | unrun |
-| I2252-8 | Split a feasibility claim into a provable ambiguity floor and an assumed expected ambiguity. | For bijective key families the worst case is pigeonhole (W = max(1, M+K−N)); only the average needs a uniformity model. | written argument, 30 min | unrun |
+| I2252-10 | The one part of the key/plaintext gap a reader can measure without letter identities is the count of distinct symbols used. | The effective key space is restricted to the symbols a message actually uses (textbook practice; an identity in a solver paper), and the number of distinct ciphertext labels is observable from the ciphertext alone. | written argument only | unrun |
 
 # Step 2247 — Carlitz rank 2 and the one-variable primaries (gathering)
 

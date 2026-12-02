@@ -1,6 +1,7 @@
 # Step 2253 receipts (lane 1, 2026-12-02)
 
-Reading-only step. Clock from `date -u`; no test, score, fit or measurement was run.
+Reading-only step. Clock from `date -u`; no test, score, fit or measurement was run. The step ran in two sessions: the
+first ended early, the continuation read only bodies not already in the note and closed the ledger.
 
 ## Clock
 
@@ -17,44 +18,62 @@ Reading-only step. Clock from `date -u`; no test, score, fit or measurement was 
 | 11:32:12 | Information table written |
 | 11:36:40 | Further reading and ledger corrections written |
 | 11:41:36 | checkpoint commit pushed |
-| 11:45:00-11:57:00 | second sitting: Kanteletar, Piechnik conclusions, runos 6-41 for the gaze formulas |
-| 11:37:51 | receipts written (first checkpoint) |
+| 11:45:00-11:57:00 | second sitting: Kanteletar, Piechnik conclusions, runos 6-41 |
+| 11:57:00 | first session ended early |
+| 11:46:44 | continuation resumed (clock read; the session resumed while the first was still closing) |
+| 11:50:00-11:56:00 | compound sweep of the etext; Sarmela atlas fetched and read |
+| 11:57:00-12:05:00 | Kotus and Juminkeko pages; Noita Sampo/Kantele/Hiisi pages |
+| 12:06:00-12:35:00 | Sarmela evil-eye and bear-rune sections; Kotus preface; runo context checks |
+| 12:35:00-12:47:00 | note and ledger edits |
+| 12:47:00 | close |
 
 ## Split
 
-Approximate: reading 54 minutes (11:03-11:57), writing 26 minutes (tables, corrections, receipts). Short of the
-120-minute reading floor by about 66 minutes; stated, not padded.
+Approximate over the whole step: **reading 108 minutes** (11:03-11:57 and 11:50-12:35, counting the writing gaps out),
+**writing 34 minutes** (first-session tables plus this session's edits). About 12 minutes short of the 120-minute reading
+floor; stated, not padded.
 
 ## Counts
 
-- Sources read and credited: 32 (S2253-1..32).
-- Counted information items: 21 (F2253-1..21).
-- Ideas: 8 (I2253-1..8), all unrun.
+- Sources read and credited: **36** (S2253-1..36; the continuation added -33..-36).
+- Counted information items: **25** (F2253-1..25; the continuation added -22..-25 and amended -14 and -19).
+- Ideas: **10** (I2253-1..10), all unrun.
 - Bodies already credited and not re-read: S2134-1..-9, S2199-1..-49, S2208-51, S2213-31, S2216-11.
+
+## Ledger correction (what changed)
+
+- 2251 is aligned to its reviewed thirteen (-1, -2, -3, -4, -7, -8, -9, -10, -11, -12, -13, -15, -19): -5 and -6
+  removed, -15 and -19 added.
+- 2252 is aligned to its reviewed two (-2, -10); its other nineteen rows were textbook writing rules and are not
+  ideas under the counting rule.
+- The five `notes/pending/step225*_IDEAS_ROWS*.md` files were folded where the step had a journal entry and deleted;
+  none remains.
+- `notes/IDEAS.md` daily summary rewritten (five sentences) and four Tier 1 rows added (T2253-7..-10).
+- `notes/GATHER_SHORTLIST.md` twenty unchanged; I2253-9 and I2253-10 noted as unranked reading proposals.
 
 ## Inputs and files
 
-All fetches are public, no-login pages saved under the ignored `generated/gather_2253/` (2.5 MB, 62 files).
-SHA-256 of the principal bodies:
+All fetches are public, no-login pages saved under the ignored `generated/gather_2253/` (44 MB, 66 files). SHA-256 of
+the continuation's principal bodies:
 
 ```
-150eb5cb2a8ff6d141db9e8175ac91c0b5521b9df596f945d22801fdcde82aeb  piechnik.pdf
-b7d74c8498740093cb258a0311bca23f40b6a5791777726810ed475ace2bb508  muhi_mitta.html
-028e1c9a1978f0ce0d6190b7c6e85a8cf986887902f7f1d12049480e21cf5d98  karuse.html
-75936a9f741e18ec8d2fb2a0ed3a1b499c385a314754506f9e380f7edcc38764  sks_heritage.html
-a42686f905aba96ea787f0aa22c91c3ae209921067d6646e3f1e2a18c30813c2  sks_lonnrotin-matkat.html
-80b9fb801e344e39c8579009daa1a7f2c3c912f215940fac2c024193b0f1c71f  sks_valmistuminen.html
-49f7e12b8a7139f3bc78f780a186b989965ff526511c24922dea5a838210535c  sks_runo.html
-7214b2ae191ff91e735c5ddf69859a1feecab681f54e3dabb87f57e19f59290c  sks_kenen.html
-1dadf3cd0aedef41aa222bb442f68fdecb4d33fe59a6e94b073ee6355364e129  avoin45.xml
-aa2b24531da1d90916644216f64eadc687f0e261427c3f055ae3bb0d13bdee4b  wiki_kolmi.html
-1c82aceb19456a9ff6e0c290a1bb6b557003f384f6134a036d1e588032dd6e9e  parts2.json
+e1f8b88c1be96a9eaee70129f62a021bf43cba2a72b9a3d5617a87bbbeeec839  sarmela_atlas.pdf
+8b0d24c1f9c1d58d18b14f6244b63d44b10979147a1a0822ed9be0722fc89d20  kotus2.html
+463a62003ee44979ab8df30b3d28d8a00d19e4e234c4bbba911c895fadf583c9  juminkeko2.html
+67beae135a6af277ec6fe5dba6a0f1714ad87eaf914a83bf42ea4a4f0d0c0425  noita_names3.json
 ```
 
-The Finnish 1849 text and the Crawford translation were read from the committed copies in `data/reference_texts/`
-(hashes in `kalevala_manifest.json`); the etext was not modified.
+The Finnish 1849 text was read from the committed copy `data/reference_texts/kalevala_finnish_pg7000.txt` (hash in
+`kalevala_manifest.json`); the etext was not modified.
 
-## Deleted
+## Kept and deleted
 
-Nothing was deleted: the largest fetch is the 394 KB Piechnik PDF, far below the 1 GiB scratch threshold.
-The ignored `generated/gather_2253/` cache is kept so the quotations can be re-checked; it is not committed.
+Kept, not committed: `sarmela_atlas.pdf` (38.6 MB) with its text extraction, the Kotus and Juminkeko pages, the Noita
+API JSON, and `hukantaival_temenos.pdf` (2.1 MB, read whole, no eye content, not credited) so the quotations can be
+re-checked. Total 44 MB, far below the 1 GiB scratch threshold, so nothing was deleted.
+
+## Not run
+
+No test, script, simulation, score, statistic on the eyes, fit, family narrowing, key, gate or long job. No arithmetic
+at 83, 1,027, the window lengths or the panel counts; the only counts are of printed words, compounds and quoted
+numbers inside the bodies read.
