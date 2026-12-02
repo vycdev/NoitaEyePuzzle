@@ -8,18 +8,19 @@ Every PDF and page was fetched into ignored `generated/gather_2252/`, read there
 never reprinted in full; the receipts under `results/gather_2252_20261202/` list URLs, sizes and SHA-256 hashes.
 
 Clock, two sessions. First session started **2026-12-02 09:50:03 UTC** and closed its bodies at **10:13 UTC**
-(note written 10:13–10:21). The continuation resumed at **10:22:20 UTC**, read new bodies until **11:12 UTC**,
-and revised the note **11:12–12:05**; commit after.
+(note written 10:13–10:21). The continuation resumed at **10:22:20 UTC**, read new bodies and re-checked quotations
+until **10:52 UTC**, and revised the note **10:52–11:05**; checks and commit after.
 
 Counts for the whole step: **28 new sources**, **52 quotation rows of which 25 are counted information items**
 (the other 27 are supporting quotations, kept so no read body is lost and listed separately in the F table);
 **8 ideas**. Five named works were screened in Stage 1: **four were new to the record**, and one
 (Cover–Thomas) was new as a body though its ch. 11 was already credited as S2234-9. The continuation added
-seven bodies read in full (Burda, Grassberger 2003, Teahan–Cleary, Ravi–Knight, Zhong et al., Dębowski 2011, Miller–Chomsky 1963), two bodies that
+seven bodies read in full (Burda, Grassberger 2003, Teahan–Cleary, Ravi–Knight, Zhong et al., Dębowski 2011,
+Miller–Chomsky 1963), two bodies that
 turned out to be **already credited duplicates** (Aldarrab–May = S2151-6, Kambhatla et al. = S2151-8; read before
 the duplicate check caught them, now excluded from the counts), plus one partial read whose file could not be
-fetched (Shapiro). It also **corrected one misidentification from the first session**: the DSpace item that timed out is not an Estonian master's thesis but
-Richard B. Shapiro's article on authenticating cryptanalytic claims. Eleven further works were found and not
+fetched (Shapiro). It also **corrected one misidentification from the first session**: the DSpace item that timed out is not an
+Estonian master's thesis but Richard B. Shapiro's article on authenticating cryptanalytic claims. Eleven further works were found and not
 read, each with its route (listed at the end, earning nothing).
 
 ## Stage 1 · Duplicate screen and source plan
