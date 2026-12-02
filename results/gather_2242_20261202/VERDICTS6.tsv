@@ -1,0 +1,13 @@
+# Session-6 receipt check (R67) and the zero-hit searches of F2242-42. Read-only: json.load only.
+R67	breadth_polygraphic controls	step: BREADTH_SCREEN (code+receipt); run: synthetic prototype only; limit: none (deterministic), 20000-node per-call cap, <=2 bodies / <=16 positions	results/breadth_polygraphic_controls_v1.json: exhaustive_cases 15330 / exhaustive_matches 800 / exhaustive_mismatches 0 / cipher_model_excluded false / plaintext_or_key_recovered false / scope "synthetic-only; no Eye data or source-text screen" / source_sha256 present / nine named_controls	note matches exactly (all three counts); code asserts 15330 at :159	COMPLETE, NEGATIVE-BY-DESIGN; nothing excluded; the arm's Eye screen is the note's own "not performed yet"
+# Zero-hit ledger searches (control for F2242-42), run 05:15Z:
+fixed string of 1	0 hits in notes/IDEAS.md
+word-equation	0 hits in notes/IDEAS.md
+word equation	0 hits in notes/IDEAS.md
+BREADTH_SCREEN	2 hits in notes/IDEAS.md (:21469 directed-edge arm C04; :43692 fractionation arm I2152-1); neither is the codeword arm
+# Defects of this session, recorded rather than hidden:
+# (1) 05:15:17Z a recursive `grep -rl "15,330\|15330" results/` was started and killed at 05:17:23Z (SIGTERM, exit
+#     143, no output). Broad recursive search over results/ is forbidden by the standing rules; the replacement was
+#     a one-level `ls results` plus `grep -ln` over scripts/*.py only.
+# (2) The first R67 verdict said "no results/ artifact exists" on the strength of a `ls | head -10`; the untruncated
+#     listing at 05:19:20Z showed breadth_polygraphic_controls_v1.json, and R67 was rewritten to the persisted receipt.

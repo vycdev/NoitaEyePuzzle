@@ -3,11 +3,13 @@
 # arrived, and this manifest itself then read 05:14Z while the clock said 05:12:53. Current stamp is the clock time of
 the final commit; see the clock table in the note.
 
-  144200  notes/gather/GATHER_2242.md          (sessions 1-5; session-5 block at the end)
-   14792  notes/pending/step2242_IDEAS_ROWS.md (rows 2242-A..T; lane 1 folds these into IDEAS)
+  152783  notes/gather/GATHER_2242.md          (sessions 1-6; session-6 block at the end)
+   20276  notes/pending/step2242_IDEAS_ROWS.md (rows 2242-A..W; lane 1 folds these into IDEAS)
    1670   results/gather_2242_20261202/VERDICTS.tsv     (R1-R22)
    1921   results/gather_2242_20261202/VERDICTS5.tsv    (R64-R66 + the five zero-hit searches of F2242-41)
    1575   results/gather_2242_20261202/SESSION5_READS.tsv (4 names; BREADTH_SCREEN marked not counted)
+   1365   results/gather_2242_20261202/SESSION6_READS.tsv (BREADTH_SCREEN read in full + its generator; the session-5 ✳ resolved)
+   1660   results/gather_2242_20261202/VERDICTS6.tsv      (R67 + the four zero-hit searches of F2242-42 + two session defects)
    847    results/gather_2242_20261202/VERDICTS2.tsv    (R23-R30)
    1377   results/gather_2242_20261202/VERDICTS3.tsv    (R32-R39)
    2978   results/gather_2242_20261202/VERDICTS4.tsv    (R40-R41 + session-4 index greps and the dropped-branch test)
@@ -35,3 +37,10 @@ the final commit; see the clock table in the note.
 # Session 5 (05:08-05:14Z) added VERDICTS5.tsv and SESSION5_READS.tsv, corrected the header totals
 # (receipt checks 41 -> 66; sources stated as 81 numbered rows), and fixed the future stamp above.
 # No generated/ or bulk file was created by this step; nothing needed deleting.
+
+# Session 6 (05:14-05:20Z) resolved the session-5 ✳: BREADTH_SCREEN's third arm (variable-length codewords) is an
+# open branch never run and never keyed (F2242-42), while its control receipt is complete and persisted (R67,
+# results/breadth_polygraphic_controls_v1.json, 15,330/800/0). Two defects of the session are recorded in
+# VERDICTS6.tsv rather than removed: one forbidden recursive grep over results/ (killed, no output) and one R67
+# verdict written from a truncated listing and then corrected against the receipt. No generated/ write occurred;
+# nothing needed deleting. Nothing was executed: json.load and text greps only.

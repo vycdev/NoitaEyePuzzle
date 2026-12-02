@@ -11,11 +11,11 @@ had one untracked file, another lane's ignored `generated/oa1347/`, left untouch
 quoted run number with the run's own receipt. This step does that for the bank/deck/reader/site line and for the
 October 30 audit layer. **Short answer: the receipts back the notes in nearly every case I could reach, including
 the notes' own disclosures of capped and failed runs. The defects are in the ledger's one-line compressions and in
-a handful of never-run follow-ups, not in the reports.** Final totals, including sessions 4 and 5: **81 numbered
-source rows (S2242-1..81; several rows group two or three notes), 41 information items, 27 ideas, 66 receipt
-checks, 99 minutes of reading and 96 of writing/correction.**
+a handful of never-run follow-ups, not in the reports.** Final totals, including sessions 4–6: **82 numbered
+source rows (S2242-1..82; several rows group two or three notes), 42 information items, 28 ideas, 67 receipt
+checks, 102 minutes of reading and 108 of writing/correction.**
 Two corrections to an earlier header, both mine. The header previously said "41 receipt checks" while the tables
-already reached R63 at the end of session 4, so 41 was stale; it is 66 after this session's three checks. And it said
+already reached R63 at the end of session 4, so 41 was stale; it is 67 after session 6's R67 check. And it said
 "133 sources", which was a tally of documents inside grouped rows rather than of rows; I did not rebuild that
 tally, so the figure quoted above is the row count and no grouped-row total is claimed.
 
@@ -29,9 +29,11 @@ nothing — at the P34 gate (812 of 1,027 characters when the 882-second budget 
 sheets), at the deck line's working rung (all four matched controls capped), at the 43-card nulls (two of three
 shuffles capped), and at step 1021's whole-body arm (eight of eight negatives capped, read as "0/4").
 
-Four next steps exist only inside their own notes and no later step carried them out — the tie kernel's h0
+Five next steps exist only inside their own notes and no later step carried them out — the tie kernel's h0
 first-fork tile, the divergence note's key-free encoder-versus-deck discriminator, the 43-card rung's exact
-prefix-enumeration repair for its capped shuffles, and the fixed-hold family's coordinated move class — and the
+prefix-enumeration repair for its capped shuffles, the fixed-hold family's coordinated move class, and (session 6)
+the breadth note's variable-length codeword screen, which has a clean control receipt and has never seen a source —
+and the
 100-worker Luna campaign has exactly one line in the ledger, although its own JSON records two withdrawn claims and a
 never-run arm with twenty-three enumerated classes.
 
@@ -1096,3 +1098,94 @@ Whole step: 43 + 28 + 18 + 5 + 5 = **99 minutes of reading**, short of the 120-m
 above and in session 4. **Writing and correction this session: 18 minutes** (two header corrections, the block, the
 three receipt rows, the clock rewrite). Whole step: 28 + 30 + 14 + 6 + 18 = **96 minutes**. Final counts:
 **81 source rows, 41 information items, 27 ideas, 66 receipt checks; none run.**
+
+# Continuation, session 6 (05:14–05:19Z): the breadth screen's third arm — clean control receipt, screen never started
+
+This session began where session 5 stopped and spent its remaining reading minutes on the one document session 5
+marked `✳` (headline only, not counted): `notes/BREADTH_SCREEN.md`. It was the right place to look, because that
+note carries **three** arms and the ledger keys only two of them. Reading stopped at 05:18Z, the continuation's
+110-minute mark (03:28:22Z + 110 min). Everything below is reading and `grep`/`ls`; nothing was executed, and
+`scripts/breadth_polygraphic.py` was read, not run.
+
+## Session-6 source
+
+| S | Source | Bytes | One line |
+| ---: | --- | ---: | --- |
+| S2242-82 | `notes/BREADTH_SCREEN.md` (whole note, 128 lines) + `scripts/breadth_polygraphic.py` (whole file, 172 lines) | 12,680 + ~6.5k | Three arms over the same eight bodies: block-fractionation support (all 272 settings need ≥83 shared codewords), directed-edge labels (each of eight bodies contradicts the model), and **variable-length codewords** — controls pass on synthetic plants, and the note says of the third arm "no Eye or historical-source screen performed yet" |
+
+The first two arms are already ledger-visible: `IDEAS.md:43692` keys the fractionation arm as I2152-1 (and marks it
+GATHERED), and `IDEAS.md:21469` keys the directed-edge arm as C04, a *dropped duplicate* of a fixed-edge map with a
+three-adjacency certificate on labels 0/1/25. The third arm is the one this session checked.
+
+## Session-6 receipt check (R67)
+
+| # | Quoted number | Receipt (step, run, limit) | What the receipt says | Note vs receipt | Verdict |
+| ---: | --- | --- | --- | --- | --- |
+| R67 | "All nine named controls and 15,330 comparisons against a literal enumeration oracle passed with zero mismatches … 800 legitimate tiny matches" (`BREADTH_SCREEN.md:94-96`) | `results/breadth_polygraphic_controls_v1.json` (synthetic prototype, deterministic, no wall limit; regenerable by `scripts/breadth_polygraphic.py`) | `exhaustive_cases 15330`; `exhaustive_matches 800`; `exhaustive_mismatches 0`; `cipher_model_excluded false`; `plaintext_or_key_recovered false`; `scope "synthetic-only; no Eye data or source-text screen"`; nine `named_controls` with their keys and node counts, plus a `source_sha256` pin | matches exactly, to all three counts | **complete, negative-by-design** — the prototype excludes nothing (`cipher_model_excluded false`) and its receipt says so; the note is *weaker* than a false-positive headline, printing its own 800 tiny matches |
+
+**Correction inside this session, recorded rather than hidden.** The first pass above ended "no `results/` artifact
+exists; only output is stdout at `:172`" — that was **wrong**, and wrong for a reason worth writing down: I read a
+`ls results | grep -i "breadth\|wordeq"` that a `head -10` had truncated, and drew a conclusion from a cut list. The
+one-level re-list at 05:19:20Z, after the reading clock stopped, showed `breadth_polygraphic_controls_v1.json`, whose
+seven scalar keys reproduce the note to the digit. So the arm's *control record* is the best-persisted thing in this
+note; what is missing is only the screen itself. This is the step's own subject turned on itself: a summary (the
+truncated listing) said "nothing there" and the receipt said otherwise.
+
+## Session-6 information item
+
+**F2242-42. The breadth note's variable-length-codeword arm is named as unrun, is not keyed in the ledger, and no
+later note tests it.** The arm's hypothesis is concrete and cheap to state: each observed label emits one shared
+nonempty string of 1–3 letters, concatenated without padding, skips or reversal, shared across bodies (a stationary
+polygraphic codebook, explicitly *not* a general compression decoder). The note's own status column reads "Controls
+passed; **no Eye or historical-source screen performed yet**", and its variable-length section repeats the
+preconditions for doing so: full-body calibration, a fixed source, complete offset/length accounting, explicit
+search limits, independent validation, and unfinished offsets left UNKNOWN (`BREADTH_SCREEN.md:101-104`).
+
+*Pointer A (the note):* `notes/BREADTH_SCREEN.md:13` (the status column), `:83-107` (the section, its 1–3-letter
+bound, its 9 controls / 15,330 comparisons / 800 tiny matches, and the 2-body / 16-position capability cap).
+*Pointer B (zero-hit ledger search and the absence of a later test):* `grep -c "fixed string of 1" notes/IDEAS.md`
+= **0**; `grep -ci "word-equation\|word equation" notes/IDEAS.md` = **0**; the two `BREADTH_SCREEN` hits in the
+ledger (`:21469`, `:43692`) belong to the directed-edge and fractionation arms, neither of which is this one;
+`grep -l "BREADTH_SCREEN" notes/*.md` returns only the note's own siblings and the gather notes that quote it, none
+of which runs the codeword arm.
+
+**Status: new, open branch never run** (zero-hit term search plus no later test). It is *not* a family exclusion and
+must not be counted as one: 800 legitimate tiny matches on 2-body/8-character targets is the note's own warning that
+short fits are cheap, so the honest description is "a capability prototype with a clean control record and an
+unstarted full-message screen", not "the codeword model survives".
+
+## Session-6 idea (not run)
+
+**I2242-28. Give the codeword arm its full-body, fixed-source screen under a predeclared budget, and persist it.**
+Cost 2–3 h: calibrate `scripts/breadth_polygraphic.py`'s solver to full bodies at a declared maximum codeword length
+(1–3 letters) and a declared node cap, write its JSON to `results/` instead of stdout, then run one fixed public
+source with complete offset/length accounting and independent validation; report node-cap cells as UNKNOWN.
+*Prediction:* at 83 labels over 1,027 positions the 1–3-letter stationary codebook has vastly more capacity than
+the text needs, so the binding constraint will be *uniqueness*, not existence — a full-body fit will either be
+empty or admit thousands of equivalents, and the useful output is the count of distinct codeword maps, not a text.
+*Why it is worth it:* it is the cheapest untested arm left in this note, it has a working generator, and its
+predicted outcome (equivalence, not exclusion) is exactly the identifiability problem the ring notes already met —
+so it can be run once and closed rather than reopened.
+
+## Session-6 clock
+
+| UTC | Event |
+| --- | --- |
+| 05:14:32 | session start; `git log -3` = 6f380d222 (session 5's stamp correction), e19143566, da97c96de; `git status` only another lane's ignored `generated/oa1347/` |
+| 05:14:58 | `BREADTH_SCREEN.md` size and arm table greps |
+| 05:15:05 | ledger checks: `BREADTH_SCREEN` 2 hits, "fixed string of 1" 0, "word-equation" 0; `~/eyeloop/RESEARCH_STATE.md:45-60` read (lane 3's not-yet-visited line) |
+| 05:15:12 | bytes 80–115 of `BREADTH_SCREEN.md` (the variable-length section) |
+| 05:15:17 | a recursive `grep -rl` over `results/` was started by mistake and killed by this session at 05:17:23 (SIGTERM, exit 143); it printed nothing before it was stopped. Recorded as a defect of this session: broad search over `results/` is exactly what the rules forbid, and the replacement was a one-level `ls results` |
+| 05:17:27 | `ls scripts` for a word-equation generator; 05:17:32 found `scripts/breadth_polygraphic.py` and its `15330` assertion |
+| 05:18:03–05:18:13 | line numbers for S2242-82 / R67; reading clock stops at 05:18Z |
+| 05:19:20 | **correction read, after the clock**: the untruncated `ls results \| grep -i "breadth\|wordeq"` (14 lines, no `wordeq` entry but a `breadth_polygraphic_controls_v1.json`) |
+| 05:19:25 | `results/breadth_polygraphic_controls_v1.json` scalar dump (R67 rewritten; the first R67 verdict is kept verbatim in the correction paragraph above) |
+
+**Reading this session: 3 minutes** (one note and one script, both short). **Whole step reading: 43 + 28 + 18 + 5 +
+5 + 3 = 102 minutes.** The 120-minute floor in the stage plan is therefore **short by 18 minutes**, and the
+continuation's own 110-minute-since-03:28Z mark was met at 05:18:00Z exactly; both are recorded plainly rather than
+padded with re-reads (session 5's reason stands: the next complement files in date order are self-declared
+never-started drafts with no receipt behind them). **Writing and correction this session: 12 minutes**
+(the block, one correction rewrite of R67 after the untruncated listing, the two receipt files, the manifest and the
+pending rows). Whole step: 28 + 30 + 14 + 6 + 18 + 12 = **108 minutes**. Final counts, whole step: **82 source rows,
+42 information items, 28 ideas, 67 receipt checks; none run.**
