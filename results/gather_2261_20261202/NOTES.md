@@ -1,0 +1,34 @@
+# Receipts — step 2261 (lane 3), 2026-12-02
+
+Gathering only. No test, script, score, simulation, fit, family narrowing or key; no Eye input file read, hashed or
+searched; no glyph, trigram, window or panel counted or measured. All fetches were public, read-only, with a generic
+client string, a few at a time, no login, no account, no post.
+
+- `SOURCES.tsv` — the 36 source rows: URL, fetch date (all 2026-12-02), HTTP status, one short verbatim quote, and the
+  saved file under the ignored `generated/gather_2261/`.
+- Pages and conversions live in `generated/gather_2261/pages/` (about 20 MiB; not committed). PDFs were converted with
+  `pypdf`; HTML with a 30-line local `html2txt.py`. Both helpers are uncommitted scratch under `generated/`.
+- Long pages were never printed whole; each was inspected with `grep`/`sed -n` in small windows, per the token budget.
+
+## Refusals and dead routes (dated 2026-12-02)
+
+| route | status | disposition |
+| --- | --- | --- |
+| `artmuseum.princeton.edu/…/collection-publications-book-sky` and `…/book-sky-xu-bing` | 403 | the same museum brochure text was obtained as a PDF mirror (`dl.icdst.org`, 200) and is cited as S2261-11 |
+| `repository.lib.ncsu.edu/bitstream/…/etd.pdf` | bot-detection page | thesis obtained from a 2019 Wayback capture (S2261-5) |
+| `www.smithsonianmag.com/smart-news/a-360-page-book…` | 403 | not read; its facts are in S2261-3, -4 and -36 |
+| `medium.com/viridisgreen/neural-network-transliteration…` | 403 | not read; its three findings are quoted through S2261-9 |
+| `asymptotejournal.com/article.php?cat=Visual&id=24` | 403 | not read (Found, not read) |
+| `omniglot.com/writing/tengwar.htm`, `…/klingon.htm` | 404 | not read; S2261-25 and -28 used instead |
+| `wired.it/attualita/2013/10/29/codex-seraphinianus/` | 404 | the 2013 Wired quotes read through S2261-3 and S2261-36 |
+| `www.math.bas.bg/~iad/serafin.html` | 200 but an unrelated WordPress site now | Derzhanski's note read from a 2016 Wayback capture (S2261-6) |
+| `center-for-decipherment.ch/pubs/Maeder 2015__Untersuchung_zur_Donauschrift.pdf` | 200, one-page front matter | book not read; Mäder's findings via S2261-21 |
+| `tandfonline.com/doi/abs/10.1080/17586801.2012.683052` | abstract only | Melka & Stanley 2012 recorded as Found, not read |
+| `en.wikipedia.org/wiki/Book_from_the_Ground` | 404 | not read |
+
+## Files fetched (counts only)
+
+38 HTML/PDF files were saved. The bodies named in `SOURCES.tsv` are the ones read; the rest are navigation copies of
+the same pages (for example `pages/codex_wiki.txt` is the text conversion of `pages/codex_wiki.html`) plus three
+scrapped or superseded fetches (`pages/stanley.html` from a scraping site that mixed unrelated documents, `pages/
+umn_asemic.txt` before the correct UMN slug, `pages/rohonc.*` dropped as a record duplicate at the Stage 0 screen).
