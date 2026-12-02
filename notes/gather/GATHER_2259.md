@@ -14,9 +14,13 @@ hidden-in-plain-sight message) that bears on the eyes?
 Clock: start **2026-12-02 15:05:50 UTC**, hard stop 18:05:50 UTC, with a 120-minute reading floor and a 180-minute stop.
 The first sitting closed at about **15:52 UTC** after about **29 minutes of reading** and 19 of writing; **continuation 1**
 read from **15:48 to 16:20 UTC**; **continuation 2** read from **16:13 UTC** and closed at 16:28; **continuation 3**
-(this sitting) read from **16:29 UTC** to about **16:41**, then wrote; **continuation 4** (the closing sitting) ran from
-**16:47 UTC** to the 110-minute clock mark at **16:55**, one body attempted and refused. Reading total for the whole step: about
-**65 minutes**; writing total: about **52 minutes**, over about 1 h 50 min of wall clock (windows overlap slightly; the closing clock is in the
+(this sitting) read from **16:29 UTC** to about **16:41**, then wrote; **continuation 4** ran from
+**16:47 UTC** to the 110-minute clock mark at **16:55**, one body attempted and refused; **continuation 5**
+(16:54–17:05 UTC) found the clock already at the mark, so it read **no new body** and spent its time on
+verification: it re-read this note and both receipts, checked every Stage 0 exclusion, re-checked the
+2254/2255/2256 ledger alignment, added one `.gitignore` rule so the 484 KB refusal capture is actually
+ignored (the note had claimed it was), and committed. Reading total for the whole step: about
+**65 minutes**; writing total: about **62 minutes**, over about 1 h 55 min of wall clock (windows overlap slightly; the closing clock is in the
 [`CHECKPOINTS.md`](../../results/gather_2259_20261202/CHECKPOINTS.md) receipt). The 120-minute reading floor was
 still **not met**, and the shortfall and its cause are stated in the receipts rather than padded. Continuation 2's
 receipt corrects two inflated figures left by continuation 1 (22/20 minutes for a 24-minute sitting); the correction is

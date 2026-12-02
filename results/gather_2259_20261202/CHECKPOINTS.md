@@ -132,3 +132,26 @@ and no counted item was added in this sitting.
 
 **Kept in `generated/gather_2259/`:** one 493 KB Reddit shell capture, kept only so the refusal at S2259-56 can be
 re-checked. It is ignored and is deleted at close-out if the receipts no longer need it (see the note's receipt line).
+
+## Continuation 5 (16:54–17:05 UTC) — verification and close-out, no new reading
+
+The step was resumed at **16:54 UTC**. `date -u` read **16:54:07** and then **16:56:12**, i.e. the 110-minute
+clock mark (15:05 + 110 = 16:55) had already passed, so this sitting read **no new body** and added no source,
+information or idea row. What it did instead:
+
+| activity | window (UTC) | measured |
+| --- | --- | --- |
+| Clock, `git log -3`, `git status`, and a full re-read of the note's two tables and its Stage 0 exclusion list | 16:54 – 16:56 | 2 min reading |
+| Ledger audit: the 2254 rows (folded under `T2254-n`, sixteen present), the 2255 rows (twelve present), the 2256 strike list (only `I2256-4` and `-13` appear, inside the sentence that records their removal), and `notes/pending/` (2257, 2258 and 2260 left in place as directed) | 16:56 – 17:00 | 4 min reading |
+| Defect found and fixed: `generated/gather_2259/` was **untracked and not ignored**, although continuation 4's receipt said it was ignored. One rule, `/generated/gather_2259/`, was added beside the step's other two ignore rules. The 484 KB capture is kept, not deleted: it is the only body behind the S2259-56 refusal. | 17:00 – 17:02 | 2 min writing |
+| `python scripts/check_artifact_budget.py` (**PASS**, metadata only), `python scripts/build_research_map.py` (**PASS**, 332 nodes, 7 routes, 105 scoped exclusions), `node tests/test_research_map.cjs` (**0 fail**), then this note, this table and the commit | 17:02 – 17:05 | about 4 min writing |
+
+**Reading minutes, sixth sitting: about 6.** **Writing: about 6.** Whole step: **≈ 65 minutes reading and ≈ 62 minutes
+writing** over about 115 minutes of wall clock. The 120-minute reading floor remains short by about 55 minutes for the
+reason already recorded; this sitting could not close that gap because its instruction was to stop reading at the
+110-minute mark, which had already passed when it began.
+
+**Ignored scratch kept, and why:** `generated/g2259/` (13 MB, the Baba and Hempuli page bodies), `generated/g2259c/`
+(2.5 MB, the Text Crossing wikitext, the r/metroidvania capture and the refusal shells) and `generated/gather_2259/`
+(484 KB, the one refusal shell). All three are now ignored, total about 16 MB, far below the 1 GiB scratch limit. They
+are kept only so the note's quotations and refusal dates can be re-checked; nothing binary, no game asset, no save.
