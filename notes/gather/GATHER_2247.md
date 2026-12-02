@@ -781,9 +781,16 @@ point rather than a Finnish peculiarity.
 Folded into `notes/IDEAS.md`: the five 2243 rows missing from `notes/pending/step2243_IDEAS_ROWS.md`
 (I2243-1…-5) and 2244's accepted rows (I2244-1…-12, -15, -16, -18), each with its note pointer, prediction and
 cost. Struck rows stay out: I2243-9; I2244-13, -14, -17. `notes/GATHER_SHORTLIST.md` was refreshed with the
-twenty best ideas, re-ranked with this step's corrections. Lanes 2245/2246 were not touched. The three older
-pending files (2239, 2240, 2242) are left in place: their rows were not part of this step's quota and deleting
-them unfoded would destroy content.
+twenty best ideas, re-ranked with this step's corrections. Lanes 2245/2246 were not touched.
+
+The lane-1 housekeeping rule ("fold any `notes/pending/*_IDEAS_ROWS.md`, then delete them") was also discharged
+for the three orphaned files left by finished steps whose rows no lane had folded: **2239** (14 Tier 1 rows and
+three record items), **2240** (32 rows, of which I2240-1…-17 are the stringology tests and -18…-32 the follow-ons)
+and **2242** (the record-check rows 2242-A…-2242-W across six sessions plus 22 numbered ideas and their own
+plain-English summaries). They were folded **verbatim** under their own `# Step …` headings in `notes/IDEAS.md`
+(one provenance comment each), so nothing was re-worded, merged or dropped, and the three pending files were
+deleted. `notes/pending/` now holds only the live lanes' files (2245, 2246 — not touched — and this hour's 2248,
+2249, whose lanes are still running).
 
 ## Stage 6 · counts and close
 
@@ -810,9 +817,12 @@ them unfoded would destroy content.
   interleaved with ten fetches and three dead routes); the fifth (continuation session) read **08:41–08:47 UTC**
   (6 minutes: the two localization notes, the two metadata records and four dead retrieval routes); a sixth
   sitting (08:47–08:51 UTC) re-opened the note, found every stage-named place and the lane-1 not-yet-visited
-  list exhausted, attempted no new route, and added no source, so all counts above stand. Total
+  list exhausted, attempted no new route, and added no source, so all counts above stand; a seventh (08:49–09:05
+  UTC, this session) did no reading at all — it checked the record, discharged the lane-1 housekeeping fold
+  (above), re-ran the research-map build and the ledger test, ran the artifact-budget check and pushed. Total
   reading **121 minutes** of source text; writing and correction ran across the sittings and closed out after
-  08:47, roughly 45 minutes in all; the checks and commit followed.
+  08:47, roughly 45 minutes; the seventh sitting's checks and fold took about 15 more, recorded separately as
+  writing/housekeeping, not reading.
 * The continuation's 110-minute wall target (110 minutes from 07:01, i.e. 08:51 UTC) was met; the brief's
   120-minute reading floor is met at **121 minutes**, which includes the failed-route time and is therefore
   generous by a minute or two — recorded as measured rather than rounded up. The fourth sitting spent part of

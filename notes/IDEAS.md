@@ -87,6 +87,327 @@ date or about how they can be observed, and none was run.
 | I2241-4 | The 2020-01-24 modding agreement is the makers' only legal text about mods and may contain the only maker clause about extracting or redistributing game data. | No eye or secret clause would mean there is no legal protection either; an asset clause would be the first maker text bearing on extraction. | 30 min with the owner's shipped folder | unrun |
 | I2241-5 | A restriction-lifting patch or the 2025 "Disable Mod Restrictions" mod can make the panels observable with mods active. | The glyph stream should be byte-identical with and without mods once the flag is lifted; a changed stream would mean the panels are generated per-run under a mod condition. | 1 h with the owner's game | unrun |
 
+<!-- Folded from notes/pending/step2239_IDEAS_ROWS.md on 2026-12-02 (lane-1 housekeeping). Rows unrun. -->
+
+# Step 2239 — rows for the ledger (lane 3, gathering only)
+
+Two-sentence summary for `notes/IDEAS.md`: I read fifty-one of this repository's own notes, from the eight October
+design notes through the fifteen November family-closing notes, the A27 queue records and the fifteen oldest
+notes that mention an untested idea but are cited nowhere in this ledger, and I classified every unrun test line
+as already covered, already tested, or never queued. Fourteen concrete tests are unqueued — the cheapest are a
+one-hour retry of the Finnish 24-opening window pilot on the detector's verified four-cell segments only, the
+anonymous-reader-bank count of forced reset coordinates that two notes both list as their next task and neither
+ran, and a boundary-aware opening generator, because the 2017 ladder could not place either Finnish sheet since
+both begin with a space. I also found one unresolved numeric conflict: the "W price" is quoted at
+34.445/36.947 bits in step 882 and at 36.489/40.436 bits in step 886 with different components, and neither
+note regrades the other. Nothing was tested, no glyph was counted, and no readable text appeared.
+
+## Tier 1 rows
+
+| Idea | Hypothesis | Expected observation | Test | Result | Numbers |
+| --- | --- | --- | --- | --- | --- |
+| I2239-1 | The window power failure is caused by the false copy segments, not by the copy idea | A run on the detector's verified four-cell segments only either reads the Finnish 24-opening pilot or caps with no false segments left to blame | Frozen 900 s rerun on `SOFTWINDOW_20261128.md:21` subsets | NOTHING (gathering; unrun) | 3 false / 1 true segment dropped on FI; 437.17 s was the full-window read; ledger hits 0 |
+| I2239-2 | The 246 copy ties force few reader sites before search | Chart propagation forces ≤3 sites beyond the space-zero gauge, so the windows cannot seed the reader bank | Propagate the 246 ties with no deck and no move | NOTHING (gathering; unrun) | cap-time counts 3/27, 1/27, 5/27 sites (1972); 246 pairs |
+| I2239-3 | Separator glyphs can be disjoint from letter glyphs | A legal 83-glyph sheet exists with 27 separator glyphs disjoint from letters, or a counting impossibility follows | Exhaustive generator check with opening tree and no doubles | NOTHING (gathering; unrun) | ledger hits 0; WIDESEP widened readers but never tested glyph disjointness |
+| I2239-4 | Three extra branching vertices is minimal even under reset changes and leaf deletion | No nine-leaf refinement attains 2 extra vertices under arbitrary reset placement | Small exhaustive search over nine-leaf trees | NOTHING (gathering; unrun) | 3 attained under the restricted refinement; totals 267 vs 270 across two refinements |
+| I2239-5 | Uncribbed suffix membership is the third missing bombe correlation | Suffix pruning keeps 0 false true-crib rejections and lifts 24-crib rejection from 21.5 % | Add suffix propagation to the 2029 bombe | NOTHING (gathering; unrun) | current 4.67/8.61/13.90/20.80 %; 78.5 % undecided at 24 |
+| I2239-6 | The affine menu stopped before the certificates would appear | A length-7 word refutes A–E or W1→E2, or none through 7 sharpens the bound | Extend the frozen 1..6 scan (34^7 ≈ 5.3×10¹⁰ nodes with the same pruning) | NOTHING (gathering; unrun) | 10-map affine maximum; 6 maximum subsets; M8⁻¹M9 is length 2 |
+| I2239-7 | The chart count is the real constraint on a coset reading | B = 3 constructible or B ≥ 5 proved, replacing 3 ≤ B ≤ 19 | SAT/ILP over the 18 saved maps | NOTHING (gathering; unrun) | union 81+1+1; 2,480 identity words; 396 certified |
+| I2239-8 | Folding's map cost is predictable before encryption | Predicted R/J/M within ±1 median of the measured fold on a fresh cohort | Source-only prediction then encryption | NOTHING (gathering; unrun) | fold adds 484.36/199.22 equal pairs; median M 12→11 at G33 |
+| I2239-9 | Space clocks before the first unknown update can force reset coordinates | ≤2 forced positions (no seed) or ≥6 (usable seed) with the anonymous reader bank | Count forced reset coordinates on retained sheets | NOTHING (gathering; unrun) | same NEXT written at 2067 and 2081; 3,210/8,216 reset-frame reads |
+| I2239-10 | The chosen cover's Huffman cost is not the minimum expected advice | The 6/4 expected bits at length 2 drop under an optimal cover, or 1.5 is confirmed | Small DP over all compatible covers | NOTHING (gathering; unrun) | 3 states / 2 bits lower bound; ≤83! / 414 bits upper |
+| I2239-11 | The 2017 zero-rank result is an artefact of an opening generator that forbids leading spaces | A boundary-aware generator places both Finnish sheets in support at the 1–3-space rungs | New generator, same sheets, same ladder | NOTHING (gathering; unrun) | 1/2/3/5/8 spaces 0/4; full pre-window 3/4 (26,0,0,0 swaps) |
+| I2239-12 | The bank-and-support law's description cost decides whether 36–40 bits is a lower bound | A complete description code adds few bits (door holds) or ≥10 bits (prices are lower bounds) | Bookkeeping over the frozen grid | NOTHING (gathering; unrun) | 34.445/36.947 (882) vs 36.489/40.436 (886) |
+| I2239-13 | The Eye's 13-run profile is outside a fresh K0 band | The 97.5 % Lmax endpoint stays near 7 with the joint event near 0/384 on held-out books, or the fresh band reaches Lmax ≥13 and the discriminator role is lost | Fresh allocation + the same counter and pair deletion | NOTHING (gathering; unrun) | K0 1/384 Lmax ≥13, joint 0/384; Eye 13/2/1/26-of-83 |
+| I2239-14 | Short-prefix row constraints can admit the four missed true sites | The four misses (true ranks 69/72/74/74) enter the admitted set, so ≥7/8 true sites pass; otherwise the ranker, not the 64-site cut, is at fault | Prune rows before the cutoff on the eight opened step-2095 sheets | NOTHING (gathering; unrun) | 4/8 true sites admitted in the 2098 race; ranks 69–74 outside the starting 64 |
+
+## Information rows (for the ledger's record section)
+
+| Item | Values | Pointers |
+| --- | --- | --- |
+| W price conflict | 34.445/36.947 vs 36.489/40.436 bits; latest independent sample absent from ledger | `ALPHABET_GUARD_DOORS_20261102.md:48-60`; `ALPHABET_DOOR_REDTEAM_20261102.md:40,49`; `IDEAS.md:33465` |
+| Detector precision vs 246 exact ties | 90.97 % precision, 86.30 % recall; 246 pairs used as equalities | `WINDOWJOIN_20261128.md:7`; `WINDOWCRIB_20261128.md:7` |
+| Altered-tree totals | 270 (438/402) vs 267 (486), reconciled | `A3_FRAMING_TOPOLOGY_INDEPENDENT_REPLAY_20261030.md:7`; `A3_FRAMING_COMPLETE_INDEPENDENT_CENSUS_20261030.md:25` |
+| Aggregate depth vs per-body depth | 56/54 aggregates; per-body unavailable | `A27_EYE_RUN_FINAL_20261103.md:37`; `B2EYE_JOINTLONG_20261103.md:15` |
+| Shared gate books | Four A27 rule passes on four books | `A27_EYE_RUN_REST_20261103.md:16`; `A27_EYE_RUN_FINAL_20261103.md:16` |
+| Tail 2/4 vs gate 0/4 | 1,026/1,024 chars vs best 1,005/1,027 (97.86 %) | `ACTJOB_20261110.md:3,81`; `ACTGATE_20261110.md:3,22` |
+| Width-83 sequencing | "All six searches are pending" beside a results table | `WIDTH83_20261125.md:5-19,21,29` |
+| Zero-read extrapolation | 13.04 log10 s at 43 cards from one 9-card censoring | `ZEROREAD_20261125.md:41,43-49` |
+| Bank coverage notation | 25 of 26, missing rows 14 and 23 were used | `BANK2_20261117.md:5,16`; `BANKBEST_20261117.md:17` |
+| Window-tie crosswalk | 378 (109+17+252), 404 (109+32+263), 365, 269, 246 are all called copy/window ties; no crosswalk; S3 isolates 28/35 while U connects 83 only through window 17 | `EYE_FACTS.md:29-30`; `WINDOWLEGAL_20261128.md:22`; `WINDOWIMPLY_20261128.md:17-19`; `ORBITS_20261116.md:3,24-25` |
+
+<!-- Folded from notes/pending/step2240_IDEAS_ROWS.md on 2026-12-02 (lane-1 housekeeping). Rows unrun. -->
+
+# Step 2240 — stringology of matching up to a bijective renaming (lane 2, gather)
+
+Twelve untested ideas from `notes/gather/GATHER_2240.md`, the stringology of matching up to a bijective
+renaming. Every one is a proposal about the eyes' 18 relabelled windows and 246 aligned pairs; none was run.
+Each carries what it predicts about the published glyphs and a rough cost, per the gathering rules. The step
+recorded 27 sources and 39 information items, which are not ideas and are not counted here; three further
+candidates were marked already covered (the composed-map cycle test is EYE_FACTS fact 34, the p-border chain
+is the same algebra as fact 490, and the abelian-square census is I2237-18).
+
+| ID | Idea | Predicts about the published glyphs | Rough cost |
+| --- | --- | --- | --- |
+| 2026-12-02 / Tier1 / I2240-1 | Complete parameterized-match enumeration: build the prev-encoding of the nine bodies with separators and use Baker's `O(n+occ)` maximal-match-over-threshold algorithm (or the `O(n log π)` scan plus maximal extension) to list every maximal relabelled repeat of length ≥ 20, then compare the list with the recorded 18 windows and 246 pairs. | If the panel is complete, the enumeration reproduces it up to endpoint trimming; an extra maximal pair of length 25–34 shows the panel is a selection, and a missing recorded offset falsifies a recorded pair. This is the first test that treats the panel as an output of a published algorithm rather than a curated list. | 3–4 h, no key, no plaintext |
+| 2026-12-02 / Tier1 / I2240-2 | p-border and p-period profiles: compute every body's and every window's p-border array and p-period set, plus the reach of each prefix period. Test `p = 1` first, which is a running substitution `w[i+1] = f(w[i])` and is *not* excluded by the no-double fact; the published extension threshold `p(σ−1)+1` is 34 for `p = 1` and 67 for `p = 2` with `σ = 34` in the overlap. | A sporadic panel has no small p-period and a shortest one near half the window; a periodic or substitution-driven source shows small p-periods with long reach. Two small p-periods together in one body would force, through the optimal periodicity lemma, a single bijection applied at every step of the whole body. | 60–90 min, linear, no solver |
+| 2026-12-02 / Tier1 / I2240-3 | The correct chance null for relabelled repeats: evaluate the Bell-number sum (the number of pv-strings of length `L` is the `L`-th Bell number) at `q = 83`, `L = 25..34`, and multiply by the alignment count, replacing the exact-match chance table behind I2228-1. | The p-match probability is dominated by the all-distinct case: `(83)_L/83^L` is about 2.5×10⁻³ at `L = 30`, so two random 30-windows p-match with probability about 6×10⁻⁶ against `83⁻³⁰ ≈ 3×10⁻⁵⁸`; the expected number of p-matching pairs is of order 10² at `L = 25`, 3 at `L = 30` and 0.07 at `L = 34`. The 18 windows will look far less causal at the short end, and the correct null is strongly length-dependent. | 2–3 h, derivation plus a small table |
+| 2026-12-02 / Tier1 / I2240-4 | Order-preserving test under the declared base-5 digit order: check whether the 246 aligned pairs are order-preserving matches, i.e. whether every aligned map is increasing. | Order-preserving match implies parameterized match, so a clean miss is expected at `q ≫ m`; a hit would be a designed signature and would explain why a relabelling exists at all. Not a duplicate of EYE_FACTS fact 67, which tests digit translations rather than relative order. | 45–60 min |
+| 2026-12-02 / Tier1 / I2240-5 | Independent p-square finder through the σ-mismatch reduction: encode each cell by the number of distinct letters since the last occurrence of its letter and run a k-mismatch square finder at `k ≤ 83`, which the ESA 2025 paper proves must find every p-square. | The two implementations must agree exactly on the p-square set; a disagreement localises an error in I2240-1 or in the reduction. It supplies no cipher claim either way. | 3–4 h |
+| 2026-12-02 / Tier1 / I2240-6 | Parameterized distance on the rejected pairs: compute the Hamming distance under the best bijection for the endpoint-trimmed pairs the panel discarded. | A designed text gives a bimodal profile (0 or large); a noisy copy gives intermediate distances, which would say whether the trims were marginal or wholesale. | 3 h |
+| 2026-12-02 / Tier1 / I2240-7 | Charge-count consistency check: for each of the 1,027 cells count the p-square classes that start there and occur nowhere else, against the published bound of at most `σ = 83`. | Every count must be ≤ 83; a violation means a recorded alignment is wrong. | 30 min |
+| 2026-12-02 / Tier1 / I2240-8 | Bound relabelled repeats in a **no-adjacent-repeat** word: the published tightness family for the `σn` bound is a run-length blow-up (each letter repeated `k` times), so it does not show that a no-double word can be extremal. Derive the no-double maximum, or a family, and compare the panel against that maximum rather than against `σn`. | If the no-double maximum is still `Θ(σn)` — plausible, because all-distinct windows p-match freely — then fact 2 has no suppression power and the panel's causality rests entirely on the length-dependent null of I2240-3; if it is much smaller, the panel becomes more surprising. | 3–4 h, combinatorial construction |
+| 2026-12-02 / Tier1 / I2240-9 | The ten signed offsets are relabelled-period claims: a pair with offset `d`, `|d| < L`, is the statement that the span it generates has parameterized period `|d|`. Compute each period's reach (the published object `reach_w(p) = max{r : p ∥ w[0..r]}`) and compare it with the span and with the window length. | If the recorded pairs are exactly maximal, each reach equals the span up to one cell; a shorter reach says a pair was carried past what the period supports, a longer reach says its endpoint was trimmed too early. Offsets of 1, 2, 3 and 5 are testable in minutes; |d| ≥ 25 are gapped repeats and are not period claims. | 45–60 min, linear, no solver |
+| 2026-12-02 / Tier1 / I2240-10 | Re-decide maximality under the published rule rather than the flanking symbols: Baker's §6 shows a `0` in the common prefix can mean different things on the two sides, so the correct test also compares the next occurrences of two parameters inside the prefix. Re-run only that comparison on the 246 pairs. | Either the panel shrinks — some pairs are extendable under the correct rule, so the endpoint trim was convention-dependent — or it is unchanged, which makes the panel robust to the fine convention. | 1 h, needs only the stored windows |
+| 2026-12-02 / Tier1 / I2240-11 | Prefix-closure certificate for the spans two aligned windows generate: parameterized border arrays are prefix-closed, so validity can be checked one symbol at a time up to the first failing cell. | A designed panel is valid across its aligned cells and fails at the first non-aligned one; a coincidence fails early and repeatedly, which is a shape a single p-value cannot express. | 30 min, linear |
+| 2026-12-02 / Tier1 / I2240-12 | Calibrate the panel against the only published density of relabelled repeats: 6,620 maximal matches at threshold 150 and 537,928 at threshold 30 on 1.93 million symbols of C code, i.e. about 0.28 and 0.0034 pairs per symbol, against the recorded 246 pairs over 1,027 cells. | The eyes' density (about 0.24 per cell) is the same order as duplicated code at threshold 30, so at 25–34 glyphs the panel is dense by the standard of real text and the "18 windows" is partly a threshold artefact rather than only a designed signature. | 20 min, arithmetic on published numbers |
+
+Summary for the ledger (two sentences):
+
+Reading only, with nothing run and nothing measured on the published glyphs; the step read twenty-seven
+documents on matching up to a bijective renaming and wrote down thirty-nine checkable facts and twelve
+untested ideas. The literature supplies an exact normal form (each repeat encoded as the distance to its
+previous occurrence, with a left-edge rule that matters for windows), a border chain whose proof composes the
+relabelling bijections, and a published worst-case count of `σn` relabelled squares that is tight only for
+words with long runs, but it supplies no random-string expectation at all; the single most useful new
+observation is that the panel's ten signed offsets are relabelled-period claims of size 1 to 25, which makes
+the periodicity theorems directly testable against the eighteen windows.
+
+
+## Third sitting (same step, 2026-12-02 02:26–02:5x UTC): six further untested ideas
+
+The step was resumed and read fourteen more bodies (the substring-consistent-equivalence framework,
+its covers, order-preserving periods, Cartesian-tree matching, a parameterized position heap, SCER
+dictionary costs, a two-sense palindrome paper, a random-word palindrome-richness paper, a repetitions
+survey, jumbled indexes, Abelian periods and consecutive-permutation matching). Six ideas follow; the
+earlier twelve above are unchanged and still untested. Counts for the whole step: 41 sources,
+59 information items, 18 ideas (3 candidates marked already covered).
+
+| ID | Idea | Predicts about the published glyphs | Rough cost |
+| --- | --- | --- | --- |
+| 2026-12-02 / Tier1 / I2240-13 | **Difference and doubling closure of the panel's periods.** Published lemma: if `a` and `b` are overlap-based relabelled periods of a span with `a + b < n`, then `b + a` is a period, and `b − a` is a period of the shorter prefix; multiples `qp` are periods while they fit. Several recorded offsets (+1, +2, +3, +5, +9, +10, +12, −1, −2) sit on overlapping pairs, so their differences and doubles must reappear as periods. | A designed panel reproduces its own differences as recorded or as short unrecorded periods; a curated coincidence mostly does not. Uses only the stored windows and offsets — no enumeration, no key. | 30–45 min |
+| 2026-12-02 / Tier1 / I2240-14 | **Minimum-length relabelled-cover test of each body.** Run Breslauer's shortest-cover algorithm unchanged on each body's parameterized border array (published: cover arrays cost the border array plus `O(n)`), with a declared minimum cover length, and read the unique primitive cover length of every prefix. | If a body is quasiperiodic under relabelling, its shortest cover is unique and its length should land on a recorded window length or a small multiple; an independent selection puts covers elsewhere. The minimum-length declaration is required because single glyphs p-match freely. | 1–2 h, `O(n log|Π|)` |
+| 2026-12-02 / Tier1 / I2240-15 | **The ten offsets as a shift set.** With the shifted (general) period definition — a period is a pair `(p, s)` where the repeat starts at shift `s` — enumerate each body's shifted periods with the published `O(n log n)` method and ask whether the eyes' ten signed offsets are the shift set of one or two periods `p ≈ 1..40`. | A copied-window panel scatters its offsets over many `p`; a shape-periodic source clusters them as shifts of a few `p`. This is the only idea that tests the shift structure, which the record has never used and which the literature insists on. | 2 h |
+| 2026-12-02 / Tier1 / I2240-16 | **Block-based periodicity of the bodies.** For each `p` up to half a body, test whether consecutive length-`p` blocks p-match the first block (and the tail the last `r` cells) — the block notion, which is *not* implied by, and does not imply, the overlapping one. | The recorded shared openings with forks at 2, 5, 9, 20, 24 are consistent with block size 1–2 and no larger `p`; a clean negative closes the family cheaply. | 30 min, linear |
+| 2026-12-02 / Tier1 / I2240-17 | **Two-sense palindrome census.** Count relabelled palindromes in both published senses — each 25–34-cell window against its own reversal (rev), and every maximal symmetry-based centre of the nine bodies (sym) — with the published linear-time extension and its `O(1)` per-centre test. | Exact palindromes are rare at 25–34 cells but relabelled ones are not, so the sym census will be dense and uninformative while a rev palindrome of length ≥ 25 would be a designed signature. Expected outcome: zero rev, flat sym. | 1 h, linear |
+| 2026-12-02 / Tier1 / I2240-18 | **Null for relabelled repeats from the published random-word template.** For each length `L`, take `P(L) = Σ_patterns (Pr[pattern])²` (dominated for `L ≪ 83` by `((83)_L/83^L)²`) and multiply by the number of aligned pairs per offset, following the published linearity-of-expectation and border-polynomial method that gives `Θ(√n)` repeats in a random word. | The decay is in `L²`, so expected chance p-matches fall from order `10²` at `L = 25` to below one near `L = 34` — the panel's own length range, i.e. the windows sit where chance matches are becoming rare, not impossible. The derivation must also predict an offset distribution, since the eyes have ten distinct offsets and a chance model favours none. | 3–4 h, derivation and a small table |
+
+Summary for the ledger (supersedes the two sentences above; two sentences, plain English):
+
+Reading only, with nothing run and nothing measured on the published glyphs; the step read forty-one
+documents on matching up to a bijective renaming and wrote down fifty-nine checkable facts and eighteen
+untested ideas. The literature gives an exact normal form, a border and cover theory that transfers
+only because relabelled equality is substring-consistent, a period notion that splits in two (consecutive
+blocks keep the classical periodicity lemma, overlapping copies lose it, yet their lengths still add and
+subtract), and a published random-word template whose `Θ(√n)` count nobody has yet adapted to
+relabelling — which is why the honest null for the eyes is still to be derived rather than looked up.
+
+## Fourth sitting (same step, 2026-12-02 02:46–03:0x UTC): eight further untested ideas
+
+The step was resumed a third time and read thirteen more bodies: the Fredriksson–Mozgovoy average-case
+paper, the Hazay–Lewenstein–Sokol approximate and two-dimensional paper, order-preserving squares,
+order-preserving matching with `k` mismatches, a partition variant, binary parameterized suffix arrays,
+a parameterized gapped-dictionary paper, the combinatorics of the interrupted period, and four Prague
+Stringology Conference papers (jumbled search, Abelian periods, Abelian covers and runs, average runs
+and squares in necklaces). Eight ideas follow; all earlier ones are unchanged and still untested.
+Counts for the whole step: 54 sources, 75 information items, 26 ideas (3 candidates marked already
+covered).
+
+| ID | Idea | Predicts about the published glyphs | Rough cost |
+| --- | --- | --- | --- |
+| 2026-12-02 / Tier1 / I2240-19 | **Mismatch-pair witnesses on the rejected pairs.** The published mismatch-pair predicate (two positions that agree on one side and disagree on the other) gives a linear-time lower bound on the parameterized distance of two equal-length strings; run it on the candidate pairs the panel discarded and read the maximal disjoint collection size. | A designed panel shows a clean gap — recorded pairs have zero mismatch pairs, near-misses a handful, unrelated pairs many; a curated coincidence shows a continuum. Cheaper than I2240-6 and a refutation certificate rather than a distance. | 1–2 h, no solver |
+| 2026-12-02 / Tier1 / I2240-20 | **Partitioned relabelled match at the forks.** Define the p-analogue of the published partitioned order-isomorphism (a cut `t` with both halves matching) and ask, for each recorded pair, which cuts are admissible. | The recorded openings fork at 2, 5, 9, 20, 24; if the panel is partition-structured those are the admissible cuts and few others are, whereas a naked p-match admits every `t` and makes the criterion vacuous. | 30–45 min, `O(L²)` per pair |
+| 2026-12-02 / Tier1 / I2240-21 | **Triangulate the null.** Put three published baselines side by side at `q = 83`, `L = 25..34`: the exact-square average `(n−1)/σ` from the necklace formula, the Bell-number p-match sum of I2240-18, and the jumbled hitting probability `ζ ≈ σ^σ/(2πm)^{(σ−1)/2}`. | The three disagree by orders of magnitude, so "18 windows are surprising" is model-relative: exact repeats at 1,027 cells expect about 12 squares, relabelled pairs order 100 at `L = 25` and under 1 at `L = 34`, and abelian coincidences are impossible. Extends I2240-18 (one template) rather than duplicating it. | 2–3 h, derivation and a table |
+| 2026-12-02 / Tier1 / I2240-22 | **Binary projection filter.** Project each cell to two classes by a declared threshold on its digit and use the published linear binary pSA/pLCP; a projected p-match is necessary for a full one. | At 25–34 cells almost every binary projection collides with almost every other, so the filter passes nearly everything and discriminates nothing — a negative about the tool, not about the corpus. | 45 min, linear |
+| 2026-12-02 / Tier1 / I2240-23 | **Abelian emptiness by Parikh gcd.** Every Abelian period is `p = d·n/g` with `g` the gcd of the letter counts, so `g = 1` admits no non-trivial Abelian period; compute `g` for each window and body. | Near-injective windows have `g = 1`, which would close the abelian comparison in one line instead of a census. | 15 min |
+| 2026-12-02 / Tier1 / I2240-24 | **Bounded-removal order test.** Under the declared base-5 order compute the smallest `k ≤ 4` of aligned removals that makes each recorded pair order-isomorphic (the published `k`-isomorphism), extending I2240-4 from `k = 0`. | A designed pair matches at `k = 0` or needs a large `k`; a noisy copy needs a small non-zero `k`, and the cost `k log log k` makes `k ≤ 4` nearly free. | 45–60 min |
+| 2026-12-02 / Tier1 / I2240-25 | **Static-anchor sensitivity.** Rerun the maximal-match enumeration twice, with no symbol declared constant and with the leading glyph declared a constant, and compare the panels. | The published sublinear average analysis needs a fraction of constant symbols; if the two panels differ, the record's "18 windows" is partly a statement about a convention, and the no-constant run is the one that matches the eyes. | 2–3 h, reuses I2240-1's code |
+| 2026-12-02 / Tier1 / I2240-26 | **One-gap relabelled matching for the large offsets.** Treat each pair with offset `|d| ≥ 25` as a published one-gap pattern whose two parts must p-match, and record the narrowest admissible gap window; the cost is linear in its width. | A designed colinear copy needs a narrow window; coincidental pairs need wide ones. The source is ambiguous about whether one bijection spans the gap or two, and that choice is itself a testable prediction. | 2 h |
+
+Summary for the ledger (supersedes the two sentences above; two sentences, plain English):
+
+Reading only, with nothing run and nothing measured on the published glyphs; the step read fifty-four
+documents on matching up to a bijective renaming and wrote down seventy-five checkable facts and
+twenty-six untested ideas. The cost side is now settled — the best practical matchers get their speed
+from a share of non-renaming symbols, almost-right comparison is a bipartite matching, and a gapped
+pair costs linear in its gap — but the counting side is not: relabelled repeats have a tight `σn` worst
+case and their neighbours have exact random averages, yet no published formula gives the expected
+number of relabelled repeats in a random word, so the honest null for the eighteen windows still has
+to be derived rather than looked up.
+
+### Fifth sitting (2026-12-02 03:08 UTC onward): the periodicity abstract and the random-word template
+
+Two more documents were read as bodies-versus-abstracts: the Apostolico–Giancarlo periodicity abstract
+(S2240-55, both full texts refused again) and the random-word borders/periods abstract (S2240-56).
+Five information items follow (F2240-76..80) and three ideas (I2240-27..29); two of the earlier counts
+move: the step now holds 56 sources, 80 information items and 29 ideas, of which four candidates are
+marked already covered in whole or part.
+
+| ID | Idea | Predicts about the published glyphs | Rough cost |
+| --- | --- | --- | --- |
+| 2026-12-02 / Tier1 / I2240-27 | **Commutativity precondition for chaining two overlaps.** For each pair of recorded alignments that share a span, recover the two induced bijections from the aligned cells and test whether they commute; the parameterized Weak Periodicity Lemma is published only under that premise. | If the panel is one substituted source its overlapping maps commute; otherwise at least one label fails. **Partly already covered:** EYE_FACTS fact 34 settles noncommutation for the maximal survivor sets by another certificate, so the residue is only the overlapping-pair version, which no recorded step computes. | 45–60 min on stored windows, no solver |
+| 2026-12-02 / Tier1 / I2240-28 | **Period-set fingerprint above three letters.** Compute each window's full relabelled period set and ask whether any binary string of that length could realise it; the published result says a three-or-more-letter parameterized string need not. Use the yes/no as a feature. | A random 83-label window has almost no such periods, so a tame, binary-realizable set would be a designed signature and a wild set is the null. Never needs a key. | 1 h, `O(L²)` per 25–34-cell window |
+| 2026-12-02 / Tier1 / I2240-29 | **Derive the missing expected count.** Move the published exact random-word border derivation to the relabelling case by replacing the exact-match probability with the Bell-number relabelling probability, and report a first-moment estimate of relabelled borders per window of 25–34 cells. | Exact matching expects of order `1/σ` borders; the relabelled template must expect far more, and the size of the gap is the quantitative form of "relabelled repeats are cheap". Extends I2240-18/21 by supplying the period statistic rather than a pair count. | 3 h, derivation and a small table, no corpus count |
+
+Two-sentence summary for this sitting, to sit under the earlier one: the paper behind every
+"parameterized periodicity lemma" turns out to say that the lemma needs the two inducing renamings to
+commute, that no Fine–Wilf analogue survives even then, and that at three or more letters the period
+set of a relabelled string need not match any binary string's — which, read beside the record's
+noncommuting survivors, limits the chaining ideas rather than licensing them. The random-word border
+literature gives the exact-matching template and confirms, now by a directed search, that no published
+expected count exists for relabelled repeats, so the null for the eighteen windows must still be
+derived.
+
+Addendum to the fifth sitting (same sitting, two more bodies): the Holub–Shallit random-word paper
+(S2240-56) and an Osterkamp–Köppl slide deck on the extended parameterized BWT (S2240-57) add
+F2240-81..82 and I2240-30. Counts at the end of that sitting (superseded by the sixth-sitting block
+below): 57 sources, 82 information items, 30 ideas, of which four candidates are marked already
+covered in whole or in part.
+
+| ID | Idea | Predicts about the published glyphs | Rough cost |
+| --- | --- | --- | --- |
+| 2026-12-02 / Tier1 / I2240-30 | **Rotation-normalised window comparison.** Re-encode each of the 18 windows with the rotation-commuting Hashimoto encoding and compare windows up to rotation as well as renaming; the ordinary `prev` encoding cannot see rotation at all. | If a copy was taken with a rotated start, some recorded pairs will match at a shifted start the prev-only comparison missed; otherwise the rotation-invariant panel equals the recorded one. | 40 min, `O(L)` per window on stored windows |
+
+### Sixth sitting (2026-12-02 03:14:54–03:31 UTC): two further untested ideas
+
+The step was resumed a fourth time and read four more documents, all new to it: a linear-size index
+for relabelled strings (read as a body), the primary paper of the permuted/multi-track relation (read
+as a body), and two papers opened only to confirm that their sense of "parameterized" is the
+fixed-parameter one, not renaming (abstract and abstract-plus-introduction). Two ideas follow; every
+earlier idea is unchanged and still untested. Final counts for the whole step: **61 sources,
+87 information items, 32 ideas**, of which four candidates are marked already covered in whole or in
+part.
+
+| ID | Idea | Predicts about the published glyphs | Rough cost |
+| --- | --- | --- | --- |
+| 2026-12-02 / Tier1 / I2240-31 | **Repetitiveness of the nine bodies, measured by a linear-size relabelled index.** Build the published linear-size relabelled index of each body and read two numbers: the count of added nodes of the type the structure introduces, and the size of its re-encoding (a subsequence of the body's distance encoding). The published finding is that both collapse toward zero exactly when a text is repetitive up to renaming and stay near the text length for random text. | If the 18 windows are a *selected* panel inside otherwise ordinary text, the added-node count stays near the body length and the index is larger than the classic parameterized suffix tree, i.e. the corpus carries no relabelled repetition beyond the recorded panel. If the bodies are repetitive far beyond the panel, the count drops sharply and the recorded windows are the visible tip of a dense structure; a per-body spread would say the nine messages are heterogeneous. Gives a number, not a verdict. | 2–3 h, linear, no key |
+| 2026-12-02 / Tier1 / I2240-32 | **Track-permutation reading of the nine bodies under a declared layout.** Treat the nine bodies as the nine tracks of one multi-track string and, at each recorded alignment, compare the two 9×L blocks with the published criterion (two multi-tracks permuted-match iff their track-sorted forms are equal). Report how many recorded pairs are track-permutations and, if any, the permutation. | A lexicographic sort equality of nine 25–34-glyph rows is extremely strong, so a designed columnar construction satisfies it at the aligned offsets and almost nowhere else, while a coincidence satisfies it essentially never — a bimodal, cheap statistic. The degenerate whole-body case must be declared away (nine rows are always a permutation of themselves), and the layout is an assumption, not a reading. | 45–60 min on stored windows |
+
+Summary for the ledger (supersedes the two sentences above; two sentences, plain English):
+
+Reading only, with nothing run and nothing measured on the published glyphs; the step read sixty-one
+documents on matching up to a bijective renaming and wrote down eighty-seven checkable facts and
+thirty-two untested ideas. The sixth sitting closed the last two citation-only corners — the
+linear-size relabelled index turns out to be smaller than the classic one only on repetitive text, so
+its size is a published measure of how repetitive a corpus is up to renaming, and the same paper
+states the window rule as an identity (the re-encoding of an encoded factor is exactly the encoding of
+that factor) — while the permuted/multi-track relation turned out to permute coordinates rather than
+labels and therefore needs a declared nine-track layout before it can say anything about the eyes.
+
+<!-- Folded from notes/pending/step2242_IDEAS_ROWS.md on 2026-12-02 (lane-1 housekeeping). Rows unrun. -->
+
+# Step 2242 · the executed record: dropped branches and receipt checks
+
+Two-sentence summary for the daily block. I checked the thirteen bank, deck, reader and site notes and the six
+October 30 audits against their own sealed receipts, and almost every quoted number reproduces exactly, including
+each note's own disclosure of a capped, censored or never-started run. The defects are narrow and mechanical: the
+ledger's deck-ladder line says "0/4 passing" where the receipt also shows 600 certified completions and two arms
+timed out at depth three and twelve, one completed 0/3 result is recorded as "pending", and the largest Eye opening
+menu's final job finished 39/39 UNSAT and was never collected, so the record still calls its last 20 calls UNKNOWN.
+
+| Row | Hypothesis / record claim | Test or check | Result | Two pointers |
+| --- | --- | --- | --- | --- |
+| 2242-A | The ledger's "0/4 passing" at 31 cards reports a deck-size wall. | Read the sealed per-case JSON against the ledger row. | **Compressed.** F1 en0 produced 600 certified completions (best 938/1,027); en1 and fi1 both ended at `time before qualifying certificate` after 1,200.00 s at depth 3 and 12. | `notes/DECKLADDER2_20261119.md:18,22-30`; `results/deckladder2_1457_20261119/CASE_ladder_31_F1_en0.json`; `notes/IDEAS.md:9267` |
+| 2242-B | BANK25's matched recombination is pending. | Read `CLOSE.json`. | **Completed, negative, 0/3.** The ledger prose is stale; the note's headline is right. | `results/bank25_1363_20261117/CLOSE.json`; `notes/IDEAS.md:10201` vs `notes/BANK25_20261117.md:3` |
+| 2242-C | "2/2 shuffles returned no key" at 1773 is a keyless null. | Read the six decision receipts. | **Both shuffles TIME_CAP at 1,502 s**, and both English plants too; only the two Finnish plants certified. A capped null is UNKNOWN. | `notes/SEALCRIB720_20261125.md:3`; `results/sealcrib720_1773_20261125/DECISION_en-shuffle.json` |
+| 2242-D | The 1220 Eye opening menu leaves 20 real calls UNKNOWN. | Follow the job's own NEXT to `cribrecap_job_1235` and read its log. | **Resolved: 39/39 UNSAT** (20 real + 19 decoy caps) in 60 min of a 44 h slot; no note or ledger row names the job after its request. Line closes 0 SAT in 317 real calls. | `notes/CRIBRECAP_20261109.md:40`; `~/eyeloop/longjob/history/cribrecap_job_1235-20261109T224731/job.log`; `results/cribrecap_1235_20261109/JOBCOLLECT1235.json` |
+| 2242-E | The bank build's row-14 retention question was settled. | Ledger search for the exact NEXT. | **Never run.** `known-prefix support` = 0 ledger hits; step 1415 instead opened row 14 and ran a depth-7 pilot. The retained catalogue still allows the cheap ranking test. | `notes/BANKBUILD2_20261118.md:21,38`; `notes/BANKEXACT_20261118.md:7`; `notes/OPENROW38_20261118.md:3` |
+| 2242-F | The 246 window ties are exact copies. | Cross the 23 injectivity drops against the parent detector's measured precision. | **~22 false ties expected in 246** (1 − 0.90970); the 23 dropped pairs were dropped for injectivity, so the coincidence is not a precision correction. | `notes/WINDOWIMPLY_20261128.md:17-20`; `results/windowjoin_1969_20261128/STAGE1.json` |
+
+Ideas, none run (full text in `notes/gather/GATHER_2242.md`, table I2242):
+
+1. Rank EN_c row 14 by exact known-prefix support across the retained 43,596 additions (2 h) — decides cap vs score.
+2. Grade `cribrecap_job_1235` from its sealed outputs and write the closing row (1 h) — converts 20 UNKNOWN calls into a negative.
+3. Run BANK25's true-names-supplied arm at 25 % (1.5 h).
+4. Tabulate the two-dimensional deck-size/supplied-letters frontier (1 h).
+5. Reconcile the 23 injectivity drops with the 22.2 expected false ties (0.5 h).
+
+## Continuation rows (session 2)
+
+| Row | Hypothesis / record claim | Test or check | Result | Two pointers |
+| --- | --- | --- | --- | --- |
+| 2242-G | "Keyless" controls and plants on the live gates mean the key space was searched. | Read the per-case fields of the three current reader gates. | **It means the 882 s budget was spent.** P34 plant `EN1-1` stops at 812/1,027 with `full_search_budget true`; site-withheld `EN2-1`/`EN2-2` stop at 810/657; and at the deck line's working rung all four matched controls "capped keyless". | `notes/P34GATE_20261130.md:3,13`; `results/p34gate_2109_20261130/STAGE1.json` |
+| 2242-H | Step 1021's whole-body arm is a graded 0/4. | Read `WHOLE_POWER1021.json`. | **8/8 negatives capped, 0 passes, `qualified false`; the Eye sweep ended `EYE_INCOMPLETE` on a machine limit with 3,562 s unspent.** The note says so; the ledger row says "other designs 0/4". | `results/whole_message_1021_20261104/WHOLE_POWER1021.json`; `notes/IDEAS.md:35179` |
+| 2242-I | The record has a readability judge for "no readable text". | Six calibration attempts, 902 to 1042. | **None adopted.** 1042's receipt says `adoption False`; v4's grid has `reachable 0` of 1,134 with **all eligible acceptance vectors identical**, so re-tuning cannot pass. The gate's null clause is exercised as "keyless", not "unreadable". | `results/salad_judge_1042_20261105/CLOSE1042.json`; `results/finnish_readability_v4_20261102/DIAGNOSTICS.json` |
+| 2242-J | The 43- and 57-card rungs rest on completed nulls. | Read the sealed decision/rows files. | **43 cards: 2 of 3 shuffles `TIME_CAP`, 1 `UNSAT`; the repair ("exact prefix-key enumeration") has zero ledger hits. 57 cards: the English shuffle capped at 822/899 and the ledger does say so.** | `results/multistart43_1705_20261123/STAGE3.json`; `notes/MULTISTART43_20261123.md:46` |
+| 2242-K | The literal-reset line was closed on a clear power failure. | Read the long job's `RESULT.json`. | **Closed on one control draw.** `8-fi` plants 165–175 against a 138 threshold; two of ten controls touch 139; `status POWER_FAIL`, `literal_line CLOSED`, `eye_disposition UNOPENED`, 44,845 awake and 79,390 CPU seconds spent. | `results/keydeckjob_2091_collect/RESULT.json`; `notes/IDEAS.md:43128` |
+| 2242-L | The verification layer verified. | Census 294 audit-family notes. | **93 declare a binding failure in their first eight lines; 47 of those prescribe no follow-up; 32 are not named in the ledger.** | `results/gather_2242_20261202/AUDITCENSUS.tsv`; `notes/THREADED_ANCESTRY_20261102.md:149` |
+
+Ideas added, none run (full text and predictions in `notes/gather/GATHER_2242.md`, table I2242):
+
+6. Re-run the three censored reader sheets at 2–4× the 882 s budget (4–6 h) — turns "3/4" into a wall or a pass.
+7. Build the h0 whole-window TILE source for the tie kernel (3–4 h, "cheap" by its own note).
+8. Grade the 1021 whole-body negatives exactly (3 h).
+9. Implement the fixed-hold family's coordinated move class (6–8 h).
+10. Build the key-free encoder-vs-deck equality discriminator (6–10 h).
+11. Diagnose the degenerate Finnish readability grid (2–3 h).
+12. Run the 43-card prefix-enumeration repair on the four capped shuffles (2–3 h).
+13. Re-draw the `8-fi` control cell with 60 draws (4–5 h).
+
+Plain-English continuation summary for the daily block. I then checked the live reader gates, the whole-message power arm, the readability instrument and the big literal-deck long job against their own saved results, and found five places where a run that ran out of time is written down as a run that found nothing, plus four next steps that exist only inside their own notes and were never carried out. The clearest new fact is that the record has no adopted readability judge at all: the newest one refused adoption, and the Finnish grid it replaced is degenerate rather than mis-tuned.
+
+## Continuation rows (session 3)
+
+| Row | Hypothesis / record claim | Test or check | Result | Two pointers |
+| --- | --- | --- | --- | --- |
+| 2242-M | The naming-free Eye line is unrun, or capped. | Read `EYE_RESULTS.json` and the note's own depth table. | **17 cells ran, none capped.** Every one `EYE_EMPTY`, `legal_keys 0`, `capped false` in all 85 output files, ≤ 2.77 s, body depths 4–11; the note says depths are lower bounds and no exhaustive replay is claimed. The ledger says "all capped … no Eye authorization" (34189) and the record's other naming-free row is a genuine cap (36332, step 1130). | `results/naming_nonaffine_20261103/EYE_RESULTS.json`; `notes/NAMING_NONAFFINE_20261103.md:40,66-78` |
+| 2242-N | CRIBL1249's two-window shared-reader crib was never run (my own session-1 row). | Follow the NEXT to step 1481. | **Wrong: it ran the same day.** T2 and T9 both refute 7/80; all 8 true cribs and 73/80 wrong cribs **timed out**, so 7/80 is a cap floor. Retracts I2242-5 and shortens the unrun list to four. | `results/tiedcrib_1481_20261119/PILOT.json`; `notes/IDEAS.md:41038` |
+| 2242-O | The 31-card rung is a capability wall. | Put the four 31-card receipts on one axis. | **It is a budget and language surface:** 0/4 at 1,200 s (two arms censored), 1/4 at 2,400 s, 2/4 at 9 h (1,026 and 1,024, both certified equivalent), and at 31/899/4 pins one English plant reads while a fresh English plant, its shuffle and three Finnish arms cap. | `results/long31grade_1546_20261121/STAGE3.json`; `results/sealfi31_1692_20261123/ARM_*.json` |
+| 2242-P | P37's 2/4 is a clean English/Finnish result. | Read the gate receipt and the note's overrun lines. | **Both passes Finnish (791/1,751 s), both misses English (5,051/7,571 s); EN2 is 436 s past its sheet cap and its size-15 verdict is `OPEN` after a 2.72× allocation overrun (2,423.44 vs 887.30 s).** | `notes/P37RUN_20261130.md:7-27`; `results/p37run_2113_20261130/STAGE2.json` |
+| 2242-Q | The reading order behind P37 is verified. | Read 2114/2115/2116 and the ledger grades. | **No: the null degenerates three times** (49 all-zero ties; 16/20 reversal ties; `shuffle_maximum_lead 0` across 20 shuffles), yet 2116 is graded "SIGNAL". And the parked state never names P37 at all (`grep P37` on RESEARCH_STATE = 0). | `results/readorder_2116_20261130/STAGE2.json`; `notes/IDEAS.md:43150` vs `:43127` |
+| 2242-R | The current line's misses are statistical. | Count cap rates across the eight newest engines. | **Cost-bound:** caps run 33–91 % (P37 one sheet over cap; 0/8 under cost; 3 capped plants "at most 7/10 by arithmetic"; 4/4 capped at 300 s; 0/6 at 1,200 s with a note saying the budget "was already too short"; 822/902 calls capped; 158/168 timeouts). Each cap is held in its own row; the aggregate is in none. | `notes/TWOMOVERDIAG_20261130.md:3`; `notes/OPENTREE_20261130.md:3`; `notes/IDEAS.md:43276` |
+
+Ideas added this sitting, none run:
+
+14. Re-run the 17 naming-free cells with the joint warmup filter removed, to see whether the wall is the opening equality or the naming (3–4 h).
+15. Raise the TIEDCRIB child cap 20 s → 60 s on the 152 timed-out checks (2–3 h).
+16. Continue 31-card EN0 from its 899/1,027 certificate with the branch that rescued EN1 (6–9 h).
+17. Re-run P37's two English sheets at the Finnish cost, 791–1,751 s (4 h).
+18. Tabulate cap rate, cap and bar for the eight cost-bound engines from receipts and price the time each needs at its own coverage growth (2 h).
+
+Plain-English summary for the daily block. I read the 27 run notes the earlier sittings had only skimmed, then the newest layer that no gathering step has touched, and checked nine more quoted numbers against their own saved results. The strongest find is that the naming-free searching was actually run seventeen times and never once ran out of time: each attempt stopped after four to eleven letters of the shortest message, which is a measured ceiling rather than the "all capped" the ledger records.
+
+Correction to my own earlier work: the two-window crib test I had listed as never run was in fact run on the same day and gave the same 7 of 80, so one of the fourteen ideas in this step is withdrawn rather than pending.
+
+## Session 4 rows (05:02–05:07 UTC): the last twenty names on the 2239 list
+
+| Row | Hypothesis / record claim | Test or check | Result | Two pointers |
+| --- | --- | --- | --- | --- |
+| 2242-S | The October 29–30 audit layer's own follow-ups were carried by later steps. | Grep the ledger for each audit's NEXT phrasing and for step-number rows. | **No.** Six of the thirteen step numbers checked (540, 567, 590, 648, 651, 383/491) have no row keyed to their own step; step 528 is folded into step 503's block. Step 590's NEXT ("explain undefined pooled H / constant first-return hazards") has **0** hits in IDEAS and one repo-wide, in the note that asks for it. Eight of the twenty notes read here never completed their formal run and that is not staged anywhere. | `notes/STATIONARY_A3_FIRST_RETURN_REPLICATION_20261030.md:59`; `results/gather_2242_20261202/VERDICTS4.tsv` |
+| 2242-T | The audit layer's failures are its own or the science's. | Read the four receipts of the step-533 failed control. | **Its own, and correctly stated.** `CONTROL.json`, both `CONTINUATION*.json` say `FAILED_CONTROL` (the proposed empty fibre had 391 classes); all 160 rows of `IDENTITIES.json` say `NOT_RUN`. The ledger rows at 30807 and 30860 say exactly that. By contrast step 1799's `B4.json` (678 returns / 57,686, empty enriched/depleted) matches its note and its ledger row to the number. | `results/n7_short_ambiguity_independent_census_20261030/CONTROL.json`; `results/gaplayout_1799_20261126/B4.json` |
+
+Ideas added this sitting, none run:
+
+19. Batch the twelve audit NEXT lines that ask for a fresh-public-book replication, using their retained generators and pinned nine-book pools; expect the two exact replicators (674, 491) to hold and the descriptive ones (651's 13/9/6-of-64, 567's 464/464) to shift, which is the measurement (2–3 h, synthetic only).
+20. For step 590's dropped branch, predict that undefined pooled H comes from a killed state reachable by two distinct relative actions (a 0/0, not a small number), then test on 48 fresh synthetic keys with the same enumerator (1–2 h, synthetic only).
+
+Plain-English summary for the daily block (session 4). I read the last twenty notes on the unread list, all of them independent re-checking notes from late October, and looked for the numbers later notes quote from them. These notes are unusually honest — eight of the twenty say in their first lines that their main run never happened, and the four receipts I opened confirm it to the row — but six of the thirteen step numbers I checked are simply missing from the ledger, so nobody can see from the ledger that the work exists or that it was left undone. One of those unfinished follow-ups, explaining why some first-return cases are undefined, has never been written about anywhere else in the repository, so it counts as a genuinely dropped branch rather than a duplicated one.
+
+## Session 5 rows (05:08–05:14Z)
+
+| Row | Hypothesis / record claim | Test or check | Result | Two pointers |
+| --- | --- | --- | --- | --- |
+| 2242-U | A family-closing exclusion, once certified, is visible in the ledger. | Zero-hit ledger searches for the note's filename, its distinctive phrases, and for any later note that references it. | **No.** `COLLISION_PERIOD.md` closes the period-four collision-bump operation (plaintext ranks 0..38, all 82 nonzero scales) with 164 empty-intersection certificates at K27 and K39 plus monotonicity to width ≤39, and the ledger has **0** hits for the filename, for "collision bump", "164 certificates", "82 nonzero scales" and "every width at most 39"; the only referencing notes are its own three siblings (all 2026-10-27). The nearest ledger row is a *different* note (COLLISION_PERIOD_INVENTORY, I2157-2), which proposes the relaxation this note completed. Its widths 40–46 extension ran and was **not persisted** — a third state beside "capped" and "never started". | `notes/COLLISION_PERIOD.md:45,65,81`; `grep -c` results in `results/gather_2242_20261202/VERDICTS5.tsv`; `notes/IDEAS.md:1868` |
+| 2242-V | Quoted screen totals in the older Tier 1 notes are compressed. | Read the screen-19 receipt's three JSON files against the note's headline. | **They match exactly** (943,026 + 126 = 943,152 eligible of 1,124,256 nominal; zero-row key/output/reading streams verified), and the ledger already carries the careful wording. One vocabulary point: the same 126 is called both `contradictions` and `unresolved` inside one receipt. | `notes/SORTED_SEEDED_DECK_PLAN_20261014.md:3-5`; `results/tier1_sorted_seeded_deck_20261014/FINALIZATION.json` |
+
+Ideas added in session 5, none run:
+
+21. Persist the period-four collision probe's widths 40–46 trial objects (`scripts/collision_period_probe.py --minimum`) and give the exclusion one ledger row citing the certificate count; prediction: finite exclusions reproduce at 40–46 and stop at some width W where the centre intersection goes non-empty (45 min, deterministic, no Eye input).
+
+Plain-English summary for the daily block (session 5). I checked two more of our own old run reports against the receipts they left behind, and both match to the digit, including one where the report is careful to say that its "zero readings" means an empty output file rather than a person having read nothing readable. The real find is a different one: an October report shows, with 164 small certificates, that a particular card-shuffling-plus-collision rule cannot produce the eye text for any of the 82 possible scale values up to a 39-letter block — a finished negative result — and that report is invisible from the ledger, which instead lists an earlier, weaker version of the same idea as an open question. Nothing was run this session; I only read and compared.
+
+## Session 6 rows (05:14–05:18Z)
+
+| Row | Hypothesis / record claim | Test or check | Result | Two pointers |
+| --- | --- | --- | --- | --- |
+| 2242-W | If a note marks one arm of a three-arm screen as "not performed yet", the ledger still holds that arm. | Zero-hit ledger searches for the arm's own wording ("fixed string of 1", "word-equation") plus a check of the two `BREADTH_SCREEN` rows the ledger does carry. | **No.** `notes/BREADTH_SCREEN.md` screens three arms on the same eight bodies; the ledger keys the fractionation arm (`IDEAS.md:43692`, I2152-1, GATHERED) and the directed-edge arm (`:21469`, C04, dropped duplicate) but nothing for the third: "each label emits one fixed string of 1–3 letters", whose status column reads "Controls passed; no Eye or historical-source screen performed yet". The two ledger hits are different arms, and no later note runs the codeword screen. Its control record is stdout-only — `scripts/breadth_polygraphic.py` returns `exhaustive_mismatches 0` over 15,330 enumerated cases (asserted at `:159`) and prints JSON at `:172` with no `results/` file — and it pins `cipher_model_excluded False`, so nothing is excluded. | `notes/BREADTH_SCREEN.md:13,94-104`; `scripts/breadth_polygraphic.py:159,163-172`; zero-hit greps in `results/gather_2242_20261202/VERDICTS6.tsv` |
+
+Ideas added in session 6, none run:
+
+22. Give the variable-length codeword arm its first full-body screen: calibrate `scripts/breadth_polygraphic.py` to full bodies at a declared 1–3-letter bound and node cap, persist the JSON under `results/`, then run one fixed public source with offset/length accounting and independent validation, reporting node-cap cells as UNKNOWN (2–3 h, synthetic then one public source). Prediction: with 83 labels over 1,027 positions the codebook is far more expressive than the text needs, so the binding question is uniqueness rather than existence — expect either no fit or thousands of equivalent maps, i.e. an identifiability result, not an exclusion.
+
+Plain-English summary for the daily block (session 6). I read the last note on the list that had only been skimmed, and it turned out to hold three separate ideas, of which the ledger records two. The missing one is a model where each symbol of the eye text stands for a short run of one to three ordinary letters; the note says its small synthetic tests all passed and that the full eye test has never been run, and nothing later picks it up. Its test counts are real but only printed to the screen, not saved as a record, so I could confirm them in the code but not by opening a receipt file.
+
 # Step 2238 — what the makers say out loud: designing, hiding and hinting secrets
 
 I read the makers' spoken record — the December 2019 Aalto panel in full, the September 2018 Fantastic Arcade
