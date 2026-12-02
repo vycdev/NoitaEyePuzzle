@@ -1,0 +1,41 @@
+{
+ "count": 6,
+ "rows": [
+  {
+   "id": "I2243-1",
+   "idea": "**Fixed-point census of the observed map words.** For every closed or partly closed word the record already certifies (`NONABELIAN1058` lists 2,604 words through length 4 with \u22652 fixed labels; `COMMTRIM1761` gives 12 defined squares), record the *number* of fixed labels and compare with the forced counts: monomial 3, Dickson `D_3(x,1)` 3, M\u00f6bius \u22643, rank-1 42\u00b11-adjacent, `k`-swap \u2248 83\u22122k, random \u2248 1. Fixed-label counts are invariant under any relabelling, which is why this test needs no naming.",
+   "prediction": "If the moves are monomials or rank-1/2 maps, essentially every usable word has 1\u20133 fixed labels; a few-transposition rule puts them near 74\u201381. A word with, say, 20 fixed labels refutes every short algebraic family at once.",
+   "cost": "90 min, no solver"
+  },
+  {
+   "id": "I2243-2",
+   "idea": "**Naming-free rank bound via `s+t`.** For each closed word compute `s` (moved labels) and `t` (nontrivial orbits); the published bound gives `Crk \u2264 s+t`. Then ask whether the observed words are consistent with \"rank \u2264 20\" (short description) or sit at the generic ~85.",
+   "prediction": "A short algebraic rule forces small `s+t` for every word; the record's long open paths (up to 6 arrows) and its many-moved-label words would then be a contradiction.",
+   "cost": "45 min"
+  },
+  {
+   "id": "I2243-3",
+   "idea": "**Conjugacy menu test for the degree-\u22645 list.** \u00a71 shows the whole degree-\u22645 menu at 83 is \u2264 85 maps and the Dickson closed cases \u2264 62. Test whether any certified word is *conjugate* to a member of that list (a cycle-type comparison, no naming, no fit).",
+   "prediction": "A degree-\u22645 or composition-closed-Dickson rule predicts every word's cycle type is in a small explicit set; a miss removes the whole degree/closed-Dickson corner at once.",
+   "cost": "60 min"
+  },
+  {
+   "id": "I2243-4",
+   "idea": "**The 41-cycle fingerprint.** Build the 1,560 quadratic orthomorphisms at 83 from the published index-2 criterion (`a_0 \u2260 a_1`, `\u03c7(a_0)=\u03c7(a_1)`, `\u03c7(a_0\u22121)=\u03c7(a_1\u22121)`) and record their cycle types; then ask whether any observed word has type `1^k 41^m`.",
+   "prediction": "A cyclotomic rule of index 2 forces **every** nontrivial cycle to have length 41; the record's words with cycles of length 1 only, or with open paths, cannot be index-2 cyclotomic.",
+   "cost": "75 min"
+  },
+  {
+   "id": "I2243-5",
+   "idea": "**The 44/41 dichotomy as a filter.** For each observed map, compute the maximum number of labels on which it agrees with a single affine map (linearity) and the best M\u00f6bius agreement; the published dichotomy says an orthomorphism-flavoured move must have one of them large (\u226544) or rank \u226541.",
+   "prediction": "If the moves are \"orthomorphism + short rule\", some word must be \u226544-points affine-like; if no word is, the orthomorphism reading of the per-letter move is dead even though the move itself may be fine.",
+   "cost": "90 min"
+  },
+  {
+   "id": "I2243-6",
+   "idea": "**Rank 2 as the first unread rung.** Rank 2 costs ~38 bits, has a two-pole convergent, and its exact `|V_{f+x}|` formula is published. Enumerate the rank-2 shape under one declared naming (as AFFINE17/PROJECTIVE13 did for ranks 0/1) and run the same 4/4 exact-gate preflight before any Eye call.",
+   "prediction": "If the ladder is real, rank 2 should die at a *later* cell than 164 with the same kind of UNSAT; if it survives its gates and dies earlier, the ladder story is wrong. Note: 38 bits is far above 6,806\u00b7\u2026 so this is a bigger key space than either earlier rung.",
+   "cost": "3\u20134 h, needs its own freeze"
+  }
+ ]
+}

@@ -1,0 +1,99 @@
+Named extracts for step 2243 (quoted from the bodies read; each line names its source row).
+Kept because a later step will quote them verbatim; the PDFs themselves were deleted.
+
+--- S2243-3 (Allsop-Wanless, arXiv 2103.02153), §1
+"For q > 2 it is well known that the reduced degree of a permutation polynomial is at most q-2,
+and using Lagrange interpolation it is easily verified that any transposition has reduced degree
+exactly q-2."
+"Theorem 1. For q > 3 any orthomorphism polynomial over Fq has reduced degree at most q-3."
+"Theorem 3. There exist orthomorphism polynomials f, g in Fq[x] that satisfy H(f, g) = 3 if and
+only if q not in {2, 5, 8}."
+"irregular orthomorphisms exist over Fq for 7 < q not congruent 1 mod 3 and for even q > 4 ... For
+fields of odd characteristic, asymptotically almost all orthomorphisms are irregular."
+
+--- S2243-6 (Konyagin-Pappalardi, arXiv math/0106232), Theorem 1
+"N = #{sigma in S(Fq) : deg(f_sigma) < q-2}. Then |N - (q-1)!| <= sqrt(2e/pi) q^{q/2}."
+"by extracting the coefficient of x^{q-2} in f_sigma(x), we obtain that the degree of f_sigma(x) is
+strictly smaller than q-2 if and only if sum_c c sigma(c) = 0."
+
+--- S2243-9 (Bienvenu-Winterhof, arXiv 2604.25414), §1.1 and Lemma 2 and Theorem 2
+"In particular Crk(f) = 0 if, and only if, f is an affine-linear map, that is, of the form
+f(x) = ax + b."
+"Lemma 2. Let f be a permutation of Fq of Carlitz rank r. Then there are alpha, beta, gamma, delta
+in Fq such that f(x) = (alpha x + beta)/(gamma x + delta) for at least q - r different x in Fq."
+"Theorem 2. Suppose a permutation f of Fq has Carlitz rank r > 0. Then its additive index is at
+least min{q/r, (q-2r)/2}. Further if r = 1 and q > 4, then AddInd(f) = q."
+
+--- S2243-11 (Isik-Topuzoglu-Winterhof, arXiv 1604.07710), Theorem 1 and Lemma 2's use
+"Theorem 1. If f(x) is a complete mapping of Fq, then we have either L(f) >= floor((q+5)/2) or
+Crk(f) >= floor(q/2)."
+"Theorem 3. ... floor((q-n)/2) <= |V_F| <= min{n + ceil((q+1)/2), q}."
+"Proposition 4. The size of the value set V_F of F(x) = (c0 x)^{q-2} + x ... is
+(q + 1 + eta(c0) - eta(-c0))/2 for odd q."
+
+--- S2243-10 (Ding, arXiv 2103.09064), Lemma 2 and Theorem 11 (the latter read via S2243-10's §4)
+"Lemma 2. We have (0, infinity) = x^{-1} o x^{q-2} as permutations of P1(Fq)."
+"Theorem 11. Let f = mu o sigma be a permutation of Fq ... which moves s points in Fq and has t
+nontrivial orbits. Define n := s + t if sigma(infinity) = infinity and n := s + t - 1 otherwise.
+Then the Carlitz rank of f is at most n, and it equals n if in addition q >= n + s + 2."
+
+--- S2243-25 (Rubio-Mullen-Corrada-Castro), §1 and Theorem 2.1
+"Using the fact that Dickson permutation polynomials D_i(x, a) are closed under composition of
+polynomials if and only if a = 0, 1, -1 ... Lidl and Mullen studied the cycle structure of Dickson
+permutation polynomials where a = 0, 1, -1."
+"Theorem 2.1. Let j be a positive integer and let D_i(x, 1) permute Fq. Then D_i(x, 1) has a cycle
+of length j if and only if q-1 or q+1 has a divisor t such that j is the smallest integer with
+i^j = +-1 (mod t). Moreover the number M_j of such cycles is
+j M_j = [(q+1, i^j+1) + (q-1, i^j+1) + (q+1, i^j-1) + (q-1, i^j-1)]/2 - eps - sum_{k|j, k<j} k M_k."
+"The number of points of Fq fixed by D_i(x, 1) is
+((q+1, i+1) + (q-1, i+1) + (q+1, i-1) + (q-1, i-1))/2 - eps."
+
+--- S2243-20 (Bors-Wang, arXiv 2207.09642), §1.1 and §2 and Theorem 1.1.2
+"no 2-cycles, because if x lies on a 2-cycle of f, then f~(x) = x + f(x) = f(f(x)) + f(x)
+= f(x) + f(f(x)) = f~(f(x)), contradicting the injectivity of f~."
+"Theorem 1.1.2. Let q be a prime power. If q not in {2, 3, 4, 5, 8}, then Pcomp(Fq) = Porth(Fq)
+= Sym(Fq)."
+"Theorem 1.1.6. ... (1) G is of odd order and |G| > 3 ... Then G satisfies property (P) [both
+even and odd complete mappings]."
+"the number of complete mappings of G is of the form (e^{-1/2} + o(1)) |G/G'| (|G|!)^2 / |G|^{|G|}."
+
+--- S2243-18 / S2243-19 (Wanless surveys), Theorems 9, 10, Corollary 1, Theorem 11
+"Theorem 9. The number of transversals in L_G is divisible by |G|."
+"Theorem 10. The number of transversals in any symmetric latin square of order n is congruent to n
+modulo 2. Corollary 1. Let G be a group of order n. If G is abelian or n is even then the number of
+transversals in G is congruent to n modulo 2."
+"Theorem 11. If G is a group of order n not congruent 1 mod 3 then the number of transversals in G
+is divisible by 3."
+"z'_1 = z'_3 = 1, z'_5 = 3, z'_7 = 19, ... z'_25 = 1664382756757625" (z_n = n z'_n).
+"Theorem 7.2. For n >= 5, 15^{n/5} <= T(n) <= c n sqrt(n) n! where c = 0.6135..."
+
+--- S2243-13 (Chlopecki et al., arXiv 1910.12928), Theorem 1.1
+"Theorem 1.1. Let f_{d,c} = x^d + c over Fp. Then <sigma, delta> = <f_{d,c}> = S_p for p = 1 mod 4,
+A_p for p = 3 mod 4, where sigma = x+1 and delta = x^{p-2}."
+"(Under the inverse map x^{p-2} ... there are only 3 fixed points: 0, 1, and -1.)"
+
+--- S2243-23 (Fear-Wanless, arXiv 2101.00859), Theorem 1 and Lemma 4
+"Theorem 1. The number of near-linear orthomorphisms over Fq of a given index k is
+(q-1-k)(q-1-2k)/k^2."
+"Lemma 4. The cyclotomic map theta = [a0, a1, a1, ..., a1] of index k is a near-linear orthomorphism
+if and only if a0 != a1, eta_k(a0) = eta_k(a1) and eta_k(a0 - 1) = eta_k(a1 - 1)."
+"Theorem 3. There exists an orthomorphism phi in D_{(q-1)/2} for all odd prime powers q not in {5,7}."
+
+--- S2243-1 / S2243-2 (Wikipedia, Permutation polynomial / Dickson polynomial)
+"Hermite's Criterion: f in Fq[x] is a permutation polynomial of Fq if and only if (1) f has exactly
+one root in Fq; (2) for each integer t with 1 <= t <= q-2 and t not = 0 mod p, the reduction of
+f(x)^t mod (x^q - x) has degree <= q-2."
+"x^n permutes GF(q) if and only if n and q-1 are coprime."
+"The Dickson polynomial D_n(x, alpha) is a permutation polynomial for the field with q elements if
+and only if n is coprime to q^2 - 1."
+"D_{mn}(x, alpha) = D_m(D_n(x, alpha), alpha^n) = D_n(D_m(x, alpha), alpha^m)."
+
+--- S2243-4 (Jarali-Poojary-Bhatta), Theorem 2.4 (Mollin-Small) and Theorem 3.1
+"Theorem 2.4. Suppose k and j are positive integers such that q > k > j >= 1 and gcd(k-j, q-1) = 1.
+Then ax^k + bx^j + c with a != 0 is a permutation of Fq if and only if gcd(k, q-1) = 1 and b = 0."
+"Theorem 3.1. Let k > 2. Then ... for all finite fields Fq with q >= (k^2 - 4k + 6)^2 there is no
+permutation polynomial of Fq of the form ax^k + bx with ab != 0."
+
+--- S2243-29 (internal, notes/MARATHON98_20261107.md)
+"AFFINE17 has 17 maps `u*x+v mod 83`, with nonzero u. PROJECTIVE13 has 13 maps: either affine, or
+`u/(x-p)+v mod 83`, where p is outside the 27-point bank."

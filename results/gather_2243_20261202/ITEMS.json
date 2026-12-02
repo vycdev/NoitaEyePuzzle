@@ -1,0 +1,155 @@
+{
+ "count": 25,
+ "rows": [
+  {
+   "id": "F2243-1",
+   "point": "`f` permutes `F_q` iff it has one root and every `f^t` (`1\u2264t\u2264q\u22122`, `p\u2224t`) reduces mod `x^q\u2212x` to degree \u2264 `q\u22122`.",
+   "source": "S2243-1, S2243-4",
+   "already_covered": "no"
+  },
+  {
+   "id": "F2243-2",
+   "point": "For `q>2` the reduced degree of a permutation polynomial is \u2264 `q\u22122 = 81` at 83, and **every transposition attains it**; orthomorphism polynomials are \u2264 `q\u22123 = 80`, attained for `q\u2209{2,3,5,8}`; and `|N \u2212 (q\u22121)!| \u2264 \u221a(2e/\u03c0) q^{q/2}` for the count with degree `< q\u22122`, so almost all degrees are maximal.",
+   "source": "S2243-3, S2243-6",
+   "already_covered": "no"
+  },
+  {
+   "id": "F2243-3",
+   "point": "Dickson's degree-\u22645 classification at `q = 83` leaves exactly `x`, `x\u00b3`, `x\u2075` and the one-parameter family `x\u2075+ax\u00b3+a\u00b2x/5` (`83 \u2261 \u22122 mod 5`): at most **85 maps**, ~6.4 bits.",
+   "source": "S2243-1 (table evaluated at 83)",
+   "already_covered": "no"
+  },
+  {
+   "id": "F2243-4",
+   "point": "Mollin\u2013Small: for `q>k>j\u22651` with `gcd(k\u2212j,q\u22121)=1`, `ax^k+bx^j+c` permutes iff `b=0`; Niederreiter\u2013Robinson's `q \u2265 (k\u00b2\u22124k+6)\u00b2` binomial exclusion is **vacuous at 83** for `k\u22657`.",
+   "source": "S2243-4",
+   "already_covered": "no"
+  },
+  {
+   "id": "F2243-5",
+   "point": "The shape criterion `x^r h(x^{(q\u22121)/d})` reduces at 83 to `d \u2208 {1,2,41,82}`: every such construction factors through the subgroup `C_82`.",
+   "source": "S2243-4, S2243-5",
+   "already_covered": "no"
+  },
+  {
+   "id": "F2243-6",
+   "point": "`x^d` permutes iff `gcd(d,q\u22121)=1`; at 83 the 40 exponents form a cyclic group of order 40 and **every pair commutes**; every nontrivial monomial fixes exactly `0, \u00b11` (three points).",
+   "source": "S2243-1 (+ arithmetic at 83)",
+   "already_covered": "no"
+  },
+  {
+   "id": "F2243-7",
+   "point": "Linearised polynomials are `F_p`-linear and the permuting ones form `GL(r,F_q)`; over the prime field they are the 82 scalars `x\u21a6ax`, which commute and fix 0.",
+   "source": "S2243-1, S2243-9",
+   "already_covered": "no"
+  },
+  {
+   "id": "F2243-8",
+   "point": "`D_n(x,\u03b1)` permutes iff `gcd(n,q\u00b2\u22121)=1`; `D_n(u+\u03b1/u)=u^n+(\u03b1/u)^n`; composition carries `\u03b1^n`; hence the family is closed under composition **iff `\u03b1 \u2208 {0,\u00b11}`**, and at 83 there are at most 1,886 parameter pairs (~10.9 bits).",
+   "source": "S2243-2, S2243-25",
+   "already_covered": "no"
+  },
+  {
+   "id": "F2243-9",
+   "point": "For the closed Dickson cases the cycle structure is explicit: cycle length `j` iff a divisor `t` of `q\u22131` has `j` least with `i^j \u2261 \u00b11 (mod t)`, with an exact `jM_j` recursion, and fixed points `[(q+1,i+1)+(q\u22121,i+1)+(q+1,i\u22121)+(q\u22121,i\u22121)]/2 \u2212 \u03b5`; at 83, `i=3` gives 3 (verified by hand).",
+   "source": "S2243-25",
+   "already_covered": "no"
+  },
+  {
+   "id": "F2243-10",
+   "point": "Complete mappings and orthomorphisms of `G` are the same object as transversals of its Cayley table, related by `f \u21a6 f\u00b1id`; the literature is about Latin squares/sequencings, with cipher round functions a minority application.",
+   "source": "S2243-11, S2243-18, S2243-24",
+   "already_covered": "no"
+  },
+  {
+   "id": "F2243-11",
+   "point": "Hall\u2013Paige: a complete mapping exists iff the Sylow 2-subgroups are trivial or non-cyclic (1955 conjecture, 2009 theorem); `Z_83` qualifies.",
+   "source": "S2243-15, S2243-16",
+   "already_covered": "no"
+  },
+  {
+   "id": "F2243-12",
+   "point": "The count is `(e^{-1/2}+o(1))|G^{ab}|(n!)^2/n^n`; at 83 that is `\u22482^304.3` against `83! \u2248 2^413.9` (fraction `2^{-109.6}`), with a general upper bound `\u2264 c^n\u221an\u00b7n!`, `c\u22480.6135`, of `\u22482^368`.",
+   "source": "S2243-16, S2243-19 (arithmetic at 83)",
+   "already_covered": "no"
+  },
+  {
+   "id": "F2243-13",
+   "point": "Exact small counts and congruences: `|G|` divides `z_n`; abelian \u21d2 `z_n \u2261 n (mod 2)`; `3 | z_n` when `n\u22621 mod 3`; hence `249 | z_83` and `z_83` is odd.",
+   "source": "S2243-18, S2243-19",
+   "already_covered": "no"
+  },
+  {
+   "id": "F2243-14",
+   "point": "A complete mapping has **no 2-cycles** (published proof), and the identity and all translations are complete mappings in odd characteristic.",
+   "source": "S2243-20 (+ one-line check)",
+   "already_covered": "no"
+  },
+  {
+   "id": "F2243-15",
+   "point": "Parity carries no information: odd order > 3 gives both parities (property (P)), and `P_comp(F_q) = P_orth(F_q) = Sym(F_q)` for `q\u2209{2,3,4,5,8}`; a single `|K|`-cycle complete mapping exists for `p>2`.",
+   "source": "S2243-20, S2243-22",
+   "already_covered": "no"
+  },
+  {
+   "id": "F2243-16",
+   "point": "Structured subfamilies at 83: 81 linear; 1,560 quadratic (index 2); indices `{1,2,41,82}`; and a quadratic orthomorphism has **all nontrivial cycles of length 41** with at most 3 fixed points.",
+   "source": "S2243-18, S2243-23 (+ arithmetic at 83)",
+   "already_covered": "no"
+  },
+  {
+   "id": "F2243-17",
+   "point": "Orthomorphisms are at Hamming distance \u2265 3, distance 3 is attained for `q\u2209{2,5,8}`, and asymptotically almost all orthomorphisms are irregular (non-cyclotomic).",
+   "source": "S2243-3",
+   "already_covered": "no"
+  },
+  {
+   "id": "F2243-18",
+   "point": "Carlitz: permutations of `F_q` are generated by `x^{q\u22122}` and affine maps; the rank is the least number of inversions; **rank 0 iff affine**.",
+   "source": "S2243-9, S2243-10, S2243-13",
+   "already_covered": "partly: the affine class is the record's AGL(1,83) premise"
+  },
+  {
+   "id": "F2243-19",
+   "point": "Combinatorially, rank `k` means `\u03bd\u2218(b_1,\u221e)\u2218\u2026\u2218(b_k,\u221e)` on `P^1`: a M\u00f6bius map plus `k` transpositions of the projective line, with `(0,\u221e)=x^{-1}\u2218x^{q\u22122}`.",
+   "source": "S2243-10",
+   "already_covered": "no"
+  },
+  {
+   "id": "F2243-20",
+   "point": "Rank from cycle structure: with `s` moved points and `t` nontrivial orbits, `Crk(f) \u2264 s+t` (or `s+t\u22121`), with equality when `q \u2265 n+s+2`; a generic permutation of 83 has `s+t \u2248 86`.",
+   "source": "S2243-10",
+   "already_covered": "no"
+  },
+  {
+   "id": "F2243-21",
+   "point": "Rank and degree/weight are opposite: `Crk \u2265 q\u22121\u2212deg`; `Crk > q/(w+2)`; rank 1 \u21d2 `w \u2208 {81,82}` at 83; rank 2 \u21d2 `w \u2265 72`.",
+   "source": "S2243-9, S2243-14 (arithmetic at 83)",
+   "already_covered": "no"
+  },
+  {
+   "id": "F2243-22",
+   "point": "Low rank is nearly M\u00f6bius: `f` agrees with `(\u03b1x+\u03b2)/(\u03b3x+\u03b4)` on `\u2265 q\u2212r` points, and `\u230a(q\u2212n)/2\u230b \u2264 |V_{f+x}| \u2264 n+\u2308(q+1)/2\u2309` with exact `n=1,2` formulas; at 83 and `n=1`, `|V_{f+x}| = 42\u00b11 \u2260 83`, so no rank-1 map is a complete mapping.",
+   "source": "S2243-11",
+   "already_covered": "no"
+  },
+  {
+   "id": "F2243-23",
+   "point": "Dichotomy: a complete mapping of `F_q` has linearity `\u2265 \u230a(q+5)/2\u230b = 44` or Carlitz rank `\u2265 \u230aq/2\u230b = 41`; at 83 the two descriptions cannot both be short.",
+   "source": "S2243-11",
+   "already_covered": "no"
+  },
+  {
+   "id": "F2243-24",
+   "point": "`\u27e8x+1, x^{q\u22122}\u27e9 = S_p` if `p \u2261 1 mod 4`, `= A_p` if `p \u2261 3 mod 4`; at 83 the Carlitz generators generate exactly `A_83`.",
+   "source": "S2243-13 (+ arithmetic at 83)",
+   "already_covered": "no (record has the conditional `G \u2287 A83`, not this route)"
+  },
+  {
+   "id": "F2243-25",
+   "point": "At prime `q` the additive index takes only the values `1` and `q`: it is the affine/non-affine dichotomy, and `AddInd(f)=q` for every rank-1 permutation.",
+   "source": "S2243-9",
+   "already_covered": "no"
+  }
+ ]
+}
