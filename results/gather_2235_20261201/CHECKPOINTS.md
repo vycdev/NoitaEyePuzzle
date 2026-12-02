@@ -24,4 +24,4 @@ All stamps are UTC, read from `date -u` on this Mac.
 | 00:04:02 | 2 | retry pass launched on 363 failed URLs (two paced processes) |
 | 00:28 | 2 | retry pass closes: **937 unique URLs, 806 answered 200, 778 readable bodies, 63 keyword hits** |
 | 00:30 | 2 | six secrecy-shaped hits read in context; stage 2 screening closed |
-| 00:30–01:05 | 6 | note, QUOTES.tsv, ROUTES.tsv, IDEAS rows, shortlist refresh |
+| 00:30–00:31 | 6 | note, QUOTES.tsv, ROUTES.tsv, IDEAS rows, shortlist refresh |

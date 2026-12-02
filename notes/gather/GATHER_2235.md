@@ -15,7 +15,7 @@ secrets as a last-stage layer (F2235-11). Nothing readable appeared, and nothing
 fitted.
 
 Lane 1, Tier 1, gathering only. Start recorded with `date -u` at **2026-12-01 22:49:15 UTC**; the first source
-was opened at 22:52, the last was screened at **00:30**, and writing ran to about **01:05**. The measured
+was opened at 22:52, the last was screened at **00:30**, and writing ran to **00:31**. The measured
 reading span is **about 98 minutes, short of the task's 120-minute floor by roughly twenty**, and the shortfall
 is stated rather than padded (the @ESAdevlog sweep itself consumed most of the middle: two paced processes,
 50 minutes for 937 captures plus a 24-minute retry pass). No Eye input, no glyph work, no measurement, no fit,
@@ -223,6 +223,6 @@ Start **22:49:15**. Stage 1 (domains, Facepalm site, Blogger CDX and 67 capture 
 readings) **22:52 → 23:06**; Stage 3 pulls **23:06 → 23:12**, screening and window reading **23:12 → 23:19**;
 Stage 4 (Kloonigames CDX and 141 live posts) **23:12 → 23:16**; Stage 5 (podcast pages, RSS, wiki, EDGE,
 Going Rogue) **23:19 → 23:26**; Stage 2 sweep **23:10 → 00:28** including the retry pass, with screening and
-context reading **00:28 → 00:30**; note, receipts and ledger **00:30 → 01:05**. Net reading span **≈ 98
+context reading **00:28 → 00:30**; note, receipts and ledger **00:30 → 00:31**. Net reading span **≈ 98
 minutes**, twenty short of the floor. No test, measurement, solver, gate or long job was run; the eyes' data
 was not read. All scratch stayed inside the ignored `results/gather_2235_20261201/generated/`.
