@@ -49,6 +49,20 @@ I2246-3, I2246-16, I2246-5, I2244-10, I2243-2, I2243-4, I2244-4, I2244-18, and t
 (I2250-1…-5, -9…-11) which are all cheap but need declared boundaries or formulas first. The 2245 rows folded by 2250
 are record work and are not ranked here.
 
+### Third sitting of 2253 — one proposal closed by reading, two added unranked
+
+The ranked twenty is unchanged; nothing below is promoted and nothing was run.
+
+- **I2253-10 is closed as a corpus question.** Its prediction — "a search of public Finnish folk-poetry corpora for
+  `kolmisilmäinen` should return nothing" — was checked by reading the archive, not by testing the panels: the search
+  answers "no results" for `kolmisilmä` while returning lists for `satasilmä`, `umpisilmä` and `viirusilmä`
+  (F2253-14, [S2253-40](gather/GATHER_2253.md)). No glyph work follows from it, so it leaves the list.
+- **I2253-11** (unrun, unranked) — the game's Finnish borrowings are objects, names and sounds, so a Finnish-name
+  argument for a cipher must show the name is mechanism-bearing (30–45 min, reading only).
+- **I2253-12** (unrun, unranked) — "the folk poems contain writing" and "the folk poems hide a written message" belong
+  to different corpora: the letter motif is Ingrian, and `riimu` in the wedding formula is a person, not a rune
+  (45 min, reading only).
+
 
 ## Step 2250 refresh — the ranked twenty (December 2, 2026)
 

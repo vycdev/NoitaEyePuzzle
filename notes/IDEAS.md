@@ -1,22 +1,25 @@
 <!-- Step 2253 rows, lane 1, 2026-12-02. Reading only: no test, score, fit or measurement was run. -->
 
 **Daily summary, 2026-12-02 (step 2253, lane 1).** I read the Kalevala itself for the first time in this record — its
-metre, its five versions, Lönnrot's collecting trips and editing methods, the Finnish mythology of Tuonela, the Sampo,
-Louhi and the evil eye, and the game pages that borrow the names — and nothing was decrypted, scored or measured.
-No readable text appeared, and none was expected from a reading step. The poem's eye figures are a snake with a hundred
-eyes and a thousand tongues, a hundred-eyed net, a giant whose eyes are a fathom apart, and blind villains called
-`umpisilmä`, while no three-eyed being occurs anywhere in the poem or the mythology, so the game's `Kolmisilmä` is a
-coinage — and the poem has no writing at all, because its `kirja`/`kirjo` words mean ornament and its only marked
-surface is a stone scored with a sword. The poem's hidden knowledge is three missing words fetched from a giant's mouth after three lies are
-caught, the epic's own name and order are Lönnrot's nineteenth-century inventions, and Finnish folk belief's eye is an
-envious gaze that harms rather than a text that is read; the metre needs word and line boundaries the panels do not
-supply. The next useful step is to price a couplet-scale repetition comparison of verse
-against matched prose and verse nulls, without running it here.
+metre, its five versions, Lönnrot's collecting trips and editing, the mythology of Tuonela, the Sampo, Louhi and the evil
+eye, the pike-bone instrument the game borrows, and the folk-poetry archive the epic was assembled from — and nothing was
+decrypted, scored or measured. No readable text appeared, and none was expected from a reading step. The poem's eye
+figures are a snake with a hundred eyes, a net with a hundred eyes, a giant whose eyes are a fathom apart, and blind
+villains called the closed-eyed one, while a search of the eighty-nine-thousand-text folk archive returns nothing at all
+for three-eyed words though it returns many for hundred-eyed and blind-eyed ones, so the game's three-eyed boss is a
+coinage. The epic itself has no writing — its pattern word means ornament, its word for reading means counting, and the
+only marked surface is a stone split open with a sword — though the wider archive has a letter-writing rune from Ingria,
+and the game's Finnish borrowings are objects and sounds rather than texts, with the pike-jaw harp the one the wiki itself
+labels a Kalevala reference. The epic's knowledge is three missing words fetched from a giant's mouth after three lies,
+its name and order are nineteenth-century inventions, and its metre needs word and line boundaries the panels do not
+supply; the next useful step is to price a couplet-scale repetition comparison of verse against matched prose and verse
+nulls, without running it here.
 
 # Step 2253 — the Kalevala, its metre, its editions, its eyes, and the lane-1 corrections
 
-Reading only; nothing was run, fitted or measured, and no glyph was counted. Thirty-seven sources, twenty-five information
-items and ten unrun ideas are in [GATHER_2253](gather/GATHER_2253.md); receipts under
+Reading only; nothing was run, fitted or measured, and no glyph was counted. **Reviewed totals: 40 sources, 26 information
+items and 12 unrun ideas** in [GATHER_2253](gather/GATHER_2253.md) (37/25/10 at the second sitting; the third added three
+bodies, one counted item and two ideas, and amended three items in place); receipts under
 `results/gather_2253_20261202/`. This is the lane-1 place no gather note had read; the October Kalevala crib work is
 not reopened.
 
@@ -34,6 +37,8 @@ not reopened.
 | T2253-8 | Does the poem have any writing or reading? | **NOTHING**: `kirja`/`kirjo` mean ornament and pattern; the only marked surface is a stone scored with a sword; the verbs of transmission are sing and speak. | 0 reading acts / 1 scored stone |
 | T2253-9 | What is the Finnish folk eye? | **NOTHING for the cipher**: the evil eye is an envious gaze that harms at liminal passages, warded by veiling and a drawn circle; the only "extra" eye is the bear's, taken so the hunter sees with his own. | 2 eye formulae / 0 readers |
 | T2253-10 | Is the epic's Finnish name inherited? | **NOTHING**: "Kalevala" was coined at the end of 1834; Lönnrot had proposed Väinämöinen, Ilmarinen and Lemminkäinen, and "The Kantele of Väinämöinen"; the 1835 preface calls the work incomplete and its order his own. | 1 coinage / 4 rejected names |
+| T2253-11 | Does the folk-poetry archive contain a three-eyed being, or a written message? | **NOTHING (dated negative, controlled)**: the SKVR search answers "no results" for `kolmisilmä` and returns lists for `satasilmä`, `umpisilmä` and `viirusilmä`; the one letter-writing runo is Ingrian, and `lukea` in the archive means to recite a charm. | 11 queries / 2 corpus senses of "read" |
+| T2253-12 | What does the game borrow from the epic, and is it text? | **NOTHING for the cipher**: objects and names — a mill, a wand, a pike's jawbone, an instrument, a minion name; the only debt the wiki annotates itself is the pike-jaw kantele ("Apr 8 2024"), and no Kalevala figure has a page of its own. | 6 pages mention the epic / 0 figure pages |
 
 **Ledger correction recorded here (step 2253):** 2250's reviewed counts are 40 sources, 25 items and 8 ideas; I2250-6,
 -7 and -8 are record chore and now sit outside the ideas table; the 2248 and 2249 folds are aligned to their reviewed

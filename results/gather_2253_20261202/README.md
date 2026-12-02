@@ -1,7 +1,8 @@
 # Step 2253 receipts (lane 1, 2026-12-02)
 
-Reading-only step. Clock from `date -u`; no test, score, fit or measurement was run. The step ran in two sessions: the
-first ended early, the continuation read only bodies not already in the note and closed the ledger.
+Reading-only step. Clock from `date -u`; no test, score, fit or measurement was run. The step ran in three sittings: the
+first ended early, the continuation read only bodies not already in the note and closed the ledger, and the third added
+the kantele material and the first working route into the SKVR folk-poetry corpus.
 
 ## Clock
 
@@ -27,19 +28,29 @@ first ended early, the continuation read only bodies not already in the note and
 | 12:03:00-12:09:00 | ledger edits; commits at 12:09:05 and 12:09:45 |
 | 12:10:00-12:22:00 | Sarmela magic, bear and poetic-tradition chapters; runos 16-17, 26, 44-45 |
 | 12:15:00-12:20:00 | final note, receipts, checks |
-| 12:20:00 | close |
+| 12:20:00 | second close |
+| 12:25:06 | third sitting resumed (`date -u`); read the note, the journal and the state file |
+| 12:27:00 | wiki.gg pike-wand pages and wiki-wide name search (`api.php`) |
+| 12:28:00 | Kantele article; pike passage located in the committed 1849 etext |
+| 12:29:00 | SKVR: `skvr.fi` redirect to the eXist app, `haku.html` form, `api/search` control probes |
+| 12:30:00-12:33:00 | eleven SKVR queries and first result pages (`umpisilmä`, `riimu`, `lukea`, `kirjoitti` inspected) |
+| 12:36:00-12:42:00 | note edits: Stage 5b, Stage 6b, three sources, one item, three amendments, two ideas |
+| 12:42:00-12:49:00 | receipts, ledger, checks, commit |
+| 12:49:00 | close |
 
 ## Split
 
-Defensible over the whole step (the first pass's 54+26 does not add inside 57 minutes): **reading about 64
-minutes** (first sitting about 43, continuation about 21), **writing about 30 minutes**, step length 80 minutes
-(11:00:30-12:20Z). About 55 minutes short of the 120-minute reading floor; stated, not padded.
+Defensible over the whole step (the first pass's 54+26 does not add inside 57 minutes): **reading about 78
+minutes** (first sitting about 43, continuation about 22, third sitting about 13), **writing about 29 minutes** (about
+16 in the first two sittings, about 13 in the third), step length about 109 minutes (11:00:30-12:49Z). About 42 minutes
+short of the 120-minute reading floor; stated, not padded.
 
 ## Counts
 
-- Sources read and credited: **37** (S2253-1..37; the continuation added -33..-37).
-- Counted information items: **25** (F2253-1..25; the continuation added -22..-25 and amended -14 and -19).
-- Ideas: **10** (I2253-1..10), all unrun.
+- Sources read and credited: **40** (S2253-1..40; the continuation added -33..-37, the third sitting -38..-40).
+- Counted information items: **26** (F2253-1..26; the continuation added -22..-25 and amended -14 and -19; the third
+  sitting added -26 and amended -12, -14 and -23 in place, which adds no count).
+- Ideas: **12** (I2253-1..12), all unrun.
 - Bodies already credited and not re-read: S2134-1..-9, S2199-1..-49, S2208-51, S2213-31, S2216-11.
 
 ## Ledger correction (what changed)
@@ -48,10 +59,13 @@ minutes** (first sitting about 43, continuation about 21), **writing about 30 mi
   removed, -15 and -19 added.
 - 2252 is aligned to its reviewed two (-2, -10); its other nineteen rows were textbook writing rules and are not
   ideas under the counting rule.
-- The five `notes/pending/step225*_IDEAS_ROWS*.md` files were folded where the step had a journal entry and deleted;
-  none remains.
-- `notes/IDEAS.md` daily summary rewritten (five sentences) and four Tier 1 rows added (T2253-7..-10).
-- `notes/GATHER_SHORTLIST.md` twenty unchanged; I2253-9 and I2253-10 noted as unranked reading proposals.
+- 2248 is aligned to its reviewed eleven (-1, -2, -3, -5, -6, -7, -8, -9, -10, -11, -13) and 2249 to its eleven
+  (-1, -3, -5, -6, -7, -8, -9, -10, -12, -13, -14); the struck rows are removed.
+- `notes/pending/step2254_IDEAS_ROWS.md` is **left in place** at close: 2254 is still running and has no reviewed
+  journal entry, so nothing is folded from it. No other pending file exists.
+- `notes/IDEAS.md` daily summary rewritten (five sentences), totals 40/26/12, and six Tier 1 rows added (T2253-7..-12).
+- `notes/GATHER_SHORTLIST.md` twenty unchanged; I2253-9, -11 and -12 noted as unranked reading proposals, and
+  I2253-10 closed as a corpus question answered by reading.
 
 ## Inputs and files
 
@@ -69,11 +83,40 @@ e1f8b88c1be96a9eaee70129f62a021bf43cba2a72b9a3d5617a87bbbeeec839  sarmela_atlas.
 The Finnish 1849 text was read from the committed copy `data/reference_texts/kalevala_finnish_pg7000.txt` (hash in
 `kalevala_manifest.json`); the etext was not modified.
 
+Third sitting, principal bodies (SHA-256, first 16 hex digits):
+
+```
+c74f5d14ec028e6a  wg_pike.json            (Hauen Leukaluu / Kantele Hauen Leukaluusta / Suomuhauki wikitext)
+f22440f5020a99b6  wg_kalevala_names.json  (wiki-wide name search response)
+ee416338a3bce064  fiwiki_kantele.txt      (fi.wikipedia Kantele extract)
+4ab1f8aa27677891  skvr_home.html          (skvr.fi → aineistot.finlit.fi/exist/apps/skvr/index.html)
+554cd622192c7b86  skvr_haku.html          (the search form; `api/search` with `query=`)
+2c887f55426030b6  skvr_umpisilma.html     (first result page, includes SKVR I1 30, Lönnrot 1832)
+df7d8e8bf9095276  skvr_riimu.html         (wedding formula `riimu rinnallaisi`)
+637b39078a7b3245  skvr_lukea.html         (recitation senses of `lukea`)
+```
+
+SKVR control (so the negative is not a broken query). Every request was a plain `GET` with a generic client string:
+
+| Query | Response | Reading |
+| --- | --- | --- |
+| `kolmisilmä` | 83-byte "Tuloksia ei löytynyt" page | no results |
+| `kolmisilmäinen` | 83-byte "Tuloksia ei löytynyt" page | no results |
+| `kolmisilm` (stem) | 83-byte "Tuloksia ei löytynyt" page | no results |
+| `satasilmä` | result list | hits |
+| `umpisilmä` | result list | hits |
+| `viirusilmä` | result list | hits |
+| `silmä`, `silmät` | result lists | hits |
+| `riimu`, `lukea`, `kirjoitti` | result lists | hits |
+
+Only the presence or absence of results was used; hit totals were not counted and nothing was computed from them.
+
 ## Kept and deleted
 
 Kept, not committed: `sarmela_atlas.pdf` (38.6 MB) with its text extraction, the Kotus and Juminkeko pages, the Noita
-API JSON, and `hukantaival_temenos.pdf` (2.1 MB, read whole, no eye content, not credited) so the quotations can be
-re-checked. Total 44 MB, far below the 1 GiB scratch threshold, so nothing was deleted.
+API JSON, `hukantaival_temenos.pdf` (2.1 MB, read whole, no eye content, not credited) so the quotations can be
+re-checked, and the third sitting's eight small bodies listed above. Total 44 MB, far below the 1 GiB scratch
+threshold, so nothing was deleted. No bulk corpus was downloaded: the SKVR queries were read as result pages only.
 
 ## Not run
 
