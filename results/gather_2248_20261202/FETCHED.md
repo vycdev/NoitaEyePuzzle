@@ -270,3 +270,22 @@ as content. `ytw_*.html` and `yt_*.html` are YouTube result payloads (descriptio
 | `yt_zh.html` | 1420199 |
 | `ytw_eFNqbGCZOi8.html` | 1395205 |
 | `ytw_nCOzdB5LmkY.html` | 1419570 |
+
+## Third session (08:59–09:09), under `generated/gather_2248/` (ignored)
+
+| File | Bytes | What it is |
+| --- | --- | --- |
+| `hatena.html` | 85,593 | Hatena Bookmark text search for `Noita`, 11 entries |
+| `pikabu2.html` | 431,556 | Pikabu site search for `noita`, 8 stories (cp1251) |
+| `noteN_0/20/40.json` | 3 × ~35 KB | note.com search pages, 60 notes |
+| `note_n93035d1fb04c.json`, `note_n11b5ee570a0f.json` | 29,408 / 17,523 | the two session-3 bodies read first |
+| `note_n8a2cc8e975e3.json`, `note_n4ada01f6f131.json`, `note_n27ea17906857.json`, `note_n31c5f98ffe64.json`, `note_n65104be3914c.json`, `note_n1c802696a9eb.json`, `note_n5f8c714e8c76.json`, `note_n60e987a95f7b.json` | 1–4 KB each | seven more bodies, keyword-checked |
+| `csdn_Noita.json`, `csdn_%E7%9C%BC%E7%9D%9B%E5%AF%86%E6%96%87.json` | 13.7 KB each | CSDN search payloads |
+| `qiita.json` | 932,298 | Qiita API, 9 items |
+| `zenn.json` | 32 | Zenn API, empty |
+| `gitee.json`, `gh_noita.json`, `gh_user.json` | 2 / ~200 KB / ~40 KB | repository searches |
+| `cnbing.html`, `mailru.html`, `zum.html`, `tistory.html`, `sf.html`, `juejin.json` | 88 KB / 1.4 KB / 121 KB / 22 KB / 38 KB / 12.5 KB | refusals and empty answers |
+| `st_*.html`, `g2723642401.html`, `g2912854718.html` | 61–281 KB | Steam guide searches and two shell-only pages |
+
+Total downloaded this session ≈ 2.4 MB; nothing above 1 GiB, nothing deleted. Kept because the notes cite
+line-level excerpts that a reader may want to re-check; the directory is ignored.

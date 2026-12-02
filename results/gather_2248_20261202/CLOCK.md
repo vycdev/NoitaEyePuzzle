@@ -65,3 +65,25 @@ worker processes; this step used none).
 All times from `date -u`, wall clock, no sleep events. Hard limit 10:32Z not approached. No helper
 process was left running; every fetch was a single foreground `curl`/`urllib` call, at most one at a
 time, and no worker pool was used.
+
+## Third session (2026-12-02, 08:59–09:09 reading, then writing)
+
+| # | UTC | What happened |
+| --- | --- | --- |
+| start | 08:59:46 | `date -u`; read the note, receipts, `git log -3`, lane 3's not-yet-visited line |
+| 1 | 09:00 | Hatena Bookmark text search: 11 entries, titles read; Pikabu `/search?q=noita`: 8 stories |
+| 2 | 09:02 | note.com `api/v3/searches`: 60 hits, 26 Noita titles; two bodies read through `api/v3/notes` |
+| 3 | 09:04 | route sweep: Gitee, cn.bing, go.mail.ru, Zum, Juejin, Segmentfault, Bilibili article API, Steam 비밀/秘密/目の |
+| 4 | 09:06 | GitHub repository search (100 of 1,401, 4 CJK descriptions, none about the eyes); Qiita API (9 items) |
+| 5 | 09:07 | CSDN search API (201 Noita hits, 30 returned; 1,308/30 for 眼睛密文, all UI articles); Zenn (0); Tistory 404 |
+| 6 | 09:08 | seven more note.com bodies read and keyword-checked (謎 4, all "mystery whether X helps") |
+| 7 | 09:09 | reading stops; note, receipts, pending rows, budget check, commit |
+
+### Reading versus writing (all three sessions)
+
+- Reading: session 1 about 63 min, session 2 about 22 min, session 3 about 11 min — **about 96 min**.
+  The continuation target was 110 min from 07:32 (09:22). The shortfall is the corpus: every remaining
+  discovery endpoint either answers empty (CSDN, Qiita, Zenn, Zum, Gitee, cn.bing) or refuses
+  (Bilibili 412, 5ch/arca/Naver walls), and this step may not measure or test anything.
+- Writing and correction: session 1 08:35–09:05; session 2 08:53–09:05; session 3 09:09 onward. All
+  times from `date -u`, wall clock; hard limit 10:32Z not approached; no helper process left running.

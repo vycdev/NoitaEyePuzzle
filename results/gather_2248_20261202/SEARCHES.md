@@ -102,3 +102,30 @@ threshold, and no bulk corpus or binary archive was downloaded.
 findings rest on wikitext, revision bodies and one 16 k-character blog post that are cheap to re-read
 and expensive to re-fetch through Cloudflare/Sogou rate limits. Nowhere near the 1 GiB deletion
 threshold; no corpus, archive or image set was downloaded.
+
+
+## Third session (2026-12-02, 08:59–09:09)
+
+| Route | Endpoint | Result |
+| --- | --- | --- |
+| Hatena Bookmark, text search | `b.hatena.ne.jp/search/text?q=Noita` → `/q/Noita` | 200, **11 entries total**, all reviews / GOTY / sale lists |
+| Pikabu site search | `pikabu.ru/search?q=noita` | 200, 8 stories, none an eye body (confirms S2248-17) |
+| note.com search API | `note.com/api/v3/searches?q=Noita` (3 pages) | 60 notes, **26** Noita titles, 0 eye titles |
+| note.com body API | `note.com/api/v3/notes/<key>` | full body as JSON; 9 bodies read |
+| note.com eye query | `…?q=目のメッセージ`, `…?q=Noita 目` | no Noita eye note; results are "message"-word matches |
+| Gitee repositories | `gitee.com/api/v5/search/repositories?q=noita` | `[]` |
+| cn.bing | `cn.bing.com/search?q=Noita 眼睛密文&setlang=zh-CN` | 88 KB, 0 `b_algo` result blocks |
+| go.mail.ru | `go.mail.ru/search?q=noita глазные сообщения` | 1.4 KB stub |
+| Zum | `search.zum.com/…noita 눈 문자` | 121 KB JS shell, no result cards |
+| Juejin | `api.juejin.cn/search_api/v1/search` (POST) | 3 unrelated articles |
+| Segmentfault | `segmentfault.com/search?q=noita` | script shell, no anchors |
+| CSDN search API | `so.csdn.net/api/v3/search?q=Noita` | **201** total / 30 returned: mods, multiplayer, seed tools, Mac guide; none on the eyes |
+| CSDN, eye terms | `…?q=眼睛密文` | 1,308 total / 30 returned, all password-eye UI articles |
+| Bilibili article search | `api.bilibili.com/x/web-interface/search/type?search_type=article` | **412** (with Referer) |
+| Steam guide hub, Korean | `…/guides/?searchText=비밀` | 200, **0 guide rows** |
+| Steam guide hub, ja/zh | `searchText=目の`, `searchText=秘密` | 12 / 5 rows, all already-known IDs, titles gameplay-only |
+| YouTube Korean search | `youtube.com/results?search_query=노이타 눈 문자` | 200; only eye item is S2248-3 (chapter titles confirm) |
+| Qiita | `qiita.com/api/v2/items?query=Noita` | 9 items, all game-dev posts mentioning Noita |
+| Zenn | `zenn.dev/api/search?q=Noita&source=articles` | `{"articles":[]}` |
+| Tistory | `tistory.com/search/noita` | 404 (its search path is JS-only) |
+| GitHub repos | `api.github.com/search/repositories?q=noita` | 1,401 total, top 100 by update; 4 CJK descriptions, none about the eyes |

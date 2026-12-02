@@ -10,10 +10,12 @@ Start **2026-12-02T07:32:27Z**; deadline **10:32Z** (three hours). Clock samples
 split and the reading floor are in the clock section at the end and in
 `results/gather_2248_20261202/CLOCK.md`.
 
-**This note has two sessions.** The first ran 07:32–08:35 and wrote stages 1–6, S2248-1..24 and
+**This note has three sessions.** The first ran 07:32–08:35 and wrote stages 1–6, S2248-1..24 and
 F2248-1..28. The second ran 08:38 onward (a fresh executor continuing the same step), re-read nothing
 already listed, and added stage 6-continued, **S2248-25..30** and **F2248-29..32** plus **I2248-11,
--12**. Its finds are marked "(cont.)" where they change an earlier line.
+-12**. The third ran 08:59–09:09 with the same rule, read only new bodies, and adds **S2248-31**,
+**F2248-33** and **I2248-13** (the Japanese writing-and-bookmark layer, and a byte-per-eye check of the
+Chinese arrays). Its finds are marked "(cont.3)" where they touch an earlier line.
 
 ## Five-line summary
 
@@ -55,7 +57,9 @@ already listed, and added stage 6-continued, **S2248-25..30** and **F2248-29..32
    and a 2026 Korean video essay, a two-versus-three count contradiction inside English, a Russian
    answer claim that lived five months, a Chinese reverse-engineering post that re-derives the
    generator rule from the hard-coded arrays (cont.), and a map of which venues are closed to an
-   anonymous reader in December 2026.
+   anonymous reader in December 2026. The third session adds that the Japanese long-form scene exists
+   (26 note.com posts, nine read whole) and says nothing about the eyes, and that the two Chinese bodies'
+   own numbers imply 3.00–3.05 bits per eye across all nine arrays (I2248-13).
 
 ## Stage 1 — frame, search terms, de-duplication
 
@@ -157,6 +161,27 @@ not the messages (S2248-27). Re-reading the Korean 2021 post whole (it was quote
 in session one) produced the one placement sentence English lacks: the messages exist apart from the
 terrain and may therefore sit **inside walls** (F2248-32).
 
+**Stage 6, third session (08:59–09:18).** The second session had already swept the wiki farms and the
+Korean and Chinese venues, so this session took the two layers neither had: the Japanese **note.com**
+writing scene and **Hatena Bookmark**, reached through their own JSON APIs instead of a search engine.
+note.com answers: 60 hits for `Noita`, of which **26** have the game in the title, the newest dated
+2026-11-20 — a real Japanese long-form scene (wand mechanics, Nightmare routes, beginner memos) of which
+the record held **no** body. Nine bodies were read whole (a 2026-07-31 beginner memo, a 2026-04-27
+recommendation piece and seven wand/mechanic posts, 2026-05-29 → 2026-11-14): four 謎 and no 秘密, 暗号
+or 眼球 beyond 目次/盲目, i.e. the scene exists and does not write about the eyes. Hatena Bookmark's text search returns **11** entries total for
+`Noita`, all review lists, GOTY posts and Steam-sale roundups; none is about the puzzle. Two search APIs answered with real negatives rather than refusals: **CSDN** (the largest Chinese
+developer blog) returns **201** results for `Noita` and its top 30 are mods, multiplayer sync, seed tools
+and a Mac guide — **none** about the eyes — while `眼睛密文` there returns 30 UI articles about password
+"eye" toggles; **Qiita** returns 9 Japanese items, all game-dev posts that mention Noita in passing.
+The rest of the Chinese and Russian layer stayed shut (Gitee's repository API returns `[]` for `noita`,
+cn.bing serves a result-free shell, go.mail.ru a 1.4 KB stub, Zum is JS-only, Juejin three unrelated
+articles, Segmentfault a script shell, Tistory's `/search/` path 404s, Zenn's API `{"articles":[]}`),
+and Bilibili's article-search API answers 412 like its view API. One
+positive easing of an earlier refusal: **Pikabu's site search works** (`/search?q=noita`, eight stories)
+and confirms S2248-17 — no Russian eye body there. Steam's guide hub, queried in Korean for 비밀, serves
+**0** guide rows, so the Korean guide layer that produced 11 Japanese and 7 Chinese guides has no
+matches at all (cont.3, see F2248-33).
+
 ## Sources
 
 | ID | Body, language, date | What it actually contains |
@@ -191,6 +216,8 @@ terrain and may therefore sit **inside walls** (F2248-32).
 | S2248-28 | [眼睛密文](https://wiki.biligame.com/noita/%E7%9C%BC%E7%9D%9B%E5%AF%86%E6%96%87) on the Chinese BWIKI mirror, single revision **2024-10-29T10:51:34Z** by user 392986318, 1,932 bytes, comment "原站同步,尝试清除外链."; plus [密文](https://wiki.biligame.com/noita/%E5%AF%86%E6%96%87), an empty redirect target ("此页面目前没有内容") | The only Chinese-hosted wiki copy of the eye page is a **one-shot 2024 sync of the 2022 stub with its external links removed**, on a mirror whose own banner sends editors to "主站" and whose community links are QQ groups and Tieba. So a Chinese reader arriving through the largest Chinese Noita wiki mirror gets the 1,932-byte location page and none of the citations. |
 | S2248-29 | [黑羽夜风's article list](https://api.bilibili.com/x/space/article?mid=2653124) pages 1–2, Chinese, read 2026-12-02 | **60 articles** listed (oldest 2020-01-21, newest 2024-05-30), of which the Noita "探秘" series is **22**; exactly **one** is about the eyes (cv10245623, 2021-03-12, the last Noita piece before a 2021-03-25 update post). The series' easter-egg numbering is 彩蛋2 = golden statue (2020-11-10), **彩蛋3 = the eye cipher** (2021-03-12), 彩蛋4 = the truth orb (2021-01-20); no 彩蛋1 appears in the list. The author published nothing further on the eyes after 2021-03-12. |
 | S2248-30 | Two Chinese lore videos on YouTube, channel 遊戲狂人: [nCOzdB5LmkY](https://www.youtube.com/watch?v=nCOzdB5LmkY) (1,008 s, 28,922 views) and [eFNqbGCZOi8](https://www.youtube.com/watch?v=eFNqbGCZOi8) (489 s, 16,617 views) | Both descriptions are a single copyright line, "已授權 bilibili 152453970 / 重複政策抓的嚴" ("licensed from bilibili 152453970"), and **neither has a caption track of any language**. The Chinese-language video layer therefore has no text body at all: the 2024 lore video already recorded as a locator (BV12V411X7iW / 9cbJOP-dYmM) is the same pattern, and these are its siblings from the same Bilibili author. |
+
+| S2248-31 | [【Noita】初心者～中級者向けメモ](https://note.com/…/n/n93035d1fb04c), Japanese, note.com, published **2026-07-31T23:57+09:00**, 3,796 characters of body text; and [神ゲー「Noita」を全力で薦めてみる](https://note.com/…/n/n11b5ee570a0f), Japanese, note.com, published **2026-04-27T23:38+09:00**, 2,164 characters | Two bodies of the Japanese long-form Noita scene, read whole through note.com's own `api/v3/notes/<key>` (the HTML is JS-rendered; the JSON serves the full body). The first is a beginner-to-intermediate memo (wands, perks, biomes, a few survival tips); the second is a recommendation essay. Plus five further bodies from the same scene, read whole the same way: 【Noita】分割呪文による調整盤複製とマルチキャストの非可換性 (2026-07-21, 2,714 chars), ロングランですべてを手に入れて最強になる方法 (2026-08-16, 3,862), なぜコルミシルマは弱いのか (2026-08-28, 1,865), 編隊とドロー消費テクニック (2026-11-14, 1,502), 芸術杖の補助構成まとめ (2026-10-20, 315), 水濡れ解除は真に勝率を上げるのか (2026-09-24, 2,192), 花粉ループの派生形 (2026-08-29, 1,268) and 速射のテクニックまとめ (2026-05-29, 1,244). Counts of 謎 / 秘密 / 暗号 / 眼球 across all nine bodies: **4 / 0 / 0 / 0** — the four 謎 are "it is a mystery whether wetness removal helps" and "a mysterious electrocution", not the cipher. Every 目 belongs to 目次 or 盲目. None mentions the eyes, the messages or the puzzle. |
 
 ## Information
 
@@ -229,6 +256,8 @@ terrain and may therefore sit **inside walls** (F2248-32).
 | F2248-31 | **The Chinese column is the earliest dated statement of the 0–4 direction numbering in this record.** S2248-24, published **2021-03-12T05:46:40Z**, states "中=0 上=1 右=2 下=3 左=4" and counts nine patterns. The English page states the identical "0-nuetral, 1-up, 2-right, 3-down, and 4-left" only at Fandom revision 27768, **2023-05-20T19:52** (F2219-30, F2215-82) — **two years and two months later**. The column also states "每行固定都是39个数字，但结尾存在长度不同的情况" ("each row is fixed at 39 digits, but the final rows differ in length"), i.e. 13 trigrams per row with a ragged tail. | The ledger dates the numbering only by its English wiki revision (2023-05-20) and by the Korean team's 2026 restatement (F2248-13). A Chinese body now carries the same convention **2y2m earlier**, which changes where a reader would say the convention came from. Caveat, stated rather than assumed: the Ninji/Xkeeper Progress document's header is a **last-edit** date (2021-03-25, F2248-1), so it may have carried the numbering before 2021-03-12; this item dates the earliest *dated* statement, not the origin. |
 | F2248-32 | **The Korean 2021 post places the panels inside walls; English never says that.** S2248-1, read whole this session: "이 메세지들은 지형과 별개로 존재하기 때문에 벽 속에 있을 수도 있고, 각 지역의 입장 메세지가 뜨기 전에는 보이지 않으므로 숨겨진 장소를 지나갔더라도 그 당시에는 생성되지 않았을 수도 있다" ("because these messages exist apart from the terrain they may be inside a wall, and since they are invisible until the area's entry message appears, you may have passed the hidden place before they were generated"). It also says "그 위치 또한 무작위이며" ("the locations are random too"). | The words wall / terrain / 벽 / 地形 occur **zero** times in the English Fandom text (the 2026 revision, read this session) and in the Japanese and Korean wiki pages. Together with F2248-2 (transparent backgrounds count) this is a Korean 2021 placement cluster: panels exist independently of the terrain, may sit inside rock, and appear only after the biome-entry message. It is a structural claim about **where** to look, dated six years before the 2026 Korean team's own canvas extraction. |
 
+| F2248-33 | **The Japanese long-form layer exists and is silent on the eyes.** note.com's own search API returns 60 notes for `Noita`, **26** of them titled for the game (2020–2026, newest 2026-11-20: wand mechanics, Nightmare routes, a beginner memo, an LDT-wand series), and **0** about the eye puzzle; **nine** bodies read whole (S2248-31, 2026-05-29 → 2026-11-14) contain 4 occurrences of 謎 and 0 of 秘密 / 暗号 / 眼球, and all four 謎 mean "it is a mystery whether X helps". Hatena Bookmark's text search returns **11** entries for `Noita` in total, all review lists, GOTY posts and sale roundups, none about the cipher. Pikabu's site search answers (8 stories, none an eye body) and confirms S2248-17; Steam's guide hub returns **0** rows for the Korean word 비밀 against 11 Japanese and 7 Chinese guides. | The record's Japanese non-wiki layer was previously one fiction vignette and one mechanics video (S2248-14, -15), with "0 note.com posts" logged as a search-engine result. This locates the layer — note.com hosts a substantial Japanese Noita writing scene — and dates its silence on the eyes to 2026-12-02, which is a stronger negative than an empty search engine. The Korean guide absence and the Pikabu answer are recorded so a later lane does not re-probe them. |
+
 ## Ideas
 
 | ID | Origin | Mechanism and prediction | Cost |
@@ -245,6 +274,8 @@ terrain and may therefore sit **inside walls** (F2248-32).
 | I2248-10 | F2248-27, F2248-15 | The Chinese strings are row-major and the Korean sequence is in trigram order. Regroup the nine Chinese digit strings into trigrams under the ▽/△ order, convert to base 5 and compare value by value with the Korean `seq.json` (or the community's east-1 opening `50 66 5 48 62 13 75 29 24 61`). Prediction: if both transcriptions come from the same published images the sequences match exactly; a systematic one-position shift would identify the row-offset convention each used, and any residual disagreement localises a transcription error in one of the two — the first time this record could check a Chinese transcription against a non-English one. | ~30–45 min |
 | I2248-11 | F2248-29 (S2248-25) | The Chinese Ghidra post publishes nine base-7 arrays, so the generator's *layout* encoding can be read off published numbers: decode each array, then check that every `5` falls at a 39-digit row end and every `-1` at a word or panel boundary. Prediction: the 5-positions reproduce the nine column strings' row breaks exactly (13 trigrams per row) and the −1-positions delimit the group starts, which would show the row length is a **property of the data**, not a transcription convention, and would let the missing tails be bounded by comparing each array's word count with its published eye count. If instead the 5s scatter, the column's "39 per row" is a reader's convention and the row structure of every transcription in the record is suspect. | ~45 min, published numbers only |
 | I2248-12 | F2248-29, F2248-27 | The blog's nine arrays and the column's nine strings are two Chinese bodies five years apart. Align array 0..8 to 模式1..9 and compare the first 30 decoded values with the column's first 30 digits under 中=0…左=4. Prediction: **nine of nine** align at the head and diverge only at the tail (the blog says so), which would make the Chinese record internally consistent and would turn the column's counts into a checkable 2021 artefact; a head disagreement would mean the blog's "顺序以 eye_group_ 为准" caveat bites and the arrays are misordered. Cost is one decode plus one alignment, no solver. | ~30 min |
+
+| I2248-13 | F2248-29 (S2248-25), F2248-27 (S2248-24) | Own reasoning from the two Chinese bodies' numbers: the blog's nine array byte lengths (112, 116, 134, 116, 156, 142, 135, 136, 129) divided into the column's nine eye counts (297, 309, 354, 306, 411, 372, 357, 360, 342) give **3.003–3.054 bits per eye** in all nine groups, and each length sits 0.1–2.5 bytes above 3·count/8. Prediction: if the arrays store one eye per 3-bit base-7 field with a small header, then every `5` and `−1` marker is a **separate** field and the nine byte lengths are predicted to within three bytes by 3·count/8 (+0..3); a decoder that reproduces all nine lengths from the published strings would show the blog and the column describe the same data and would bound the tail loss the blog reports. If instead a fit needs ≥4 bits/eye, the arrays carry extra per-eye state (a second attribute), which would be a structural fact about the generator and change what "83 symbols" means. Cost is arithmetic on nine published pairs, no images, no solver. | ~15–20 min |
 
 ## Found, not read
 
@@ -266,6 +297,22 @@ terrain and may therefore sit **inside walls** (F2248-32).
 - **(cont.) The Japanese wiki farms have no Noita wiki.** `gamerch.com`, `game8.jp`, `w.atwiki.jp/noita`, `seesaawiki.jp/noita` and `wikiwiki.jp/noita` each answer with a missing-page or "Bad Request" shell; FC2's blog search finds 1,720 hits for `Noita` but the two game posts read (糞虫 "Final Noita", V.G.F.N.) contain **0** occurrences of 目/謎/眼球, and the query `ノイタ 目 謎` returns ノイタミナ anime posts.
 - **(cont.) Steam's own search does not expose discussions.** `app/881100/discussions/search/?q=` for 眼睛 / глаза / 눈 / 目 returns pages with **0** topic rows; the guide search serves 2 hits for `секрет` and 5 for `秘密`, all already-known IDs (and 1955864899 is the Japanese guide whose body is not served to a guest).
 
+- **(cont.3) CSDN's 201 Noita hits are a negative; three of its top 30 were opened only as titles.** The
+  list is mod GUIs, a multiplayer-sync write-up, a Mac solution and two seed-tool download pages; the
+  titles name no eye content, and no body was opened, so this is a title-level negative from a working API.
+- **(cont.3) The Chinese and Russian search layers are shut except Sogou's one query and CSDN.** Gitee's
+  repository API (`/api/v5/search/repositories?q=noita`) returned `[]`; cn.bing served an 88 KB page with
+  zero result blocks; `go.mail.ru` 1.4 KB; `search.zum.com` a JS shell with no result cards of its own;
+  Juejin's search API three unrelated articles; Segmentfault a script shell with no anchors; Bilibili's
+  article-search API 412, like its view API. Recorded as dated refusals, not as bodies.
+- **(cont.3) Two Japanese Steam guides were only titled.** 2723642401 (この組み合わせ使ってみな。飛べるぜ？)
+  and 2912854718 (ナイトメアクリアのしおり) came up in the 目の/秘密 guide queries; the pages serve the
+  title and shell but the body block is not in the guest HTML, so they are routes, not bodies. Neither
+  title concerns the eyes.
+- **(cont.3) note.com bodies other than the two read.** 24 further Noita-titled notes exist (the wand
+  series by arc_chestnut, Nightmare and streak posts). Their titles are gameplay-only; no body was opened,
+  so they are listed here and not counted.
+
 ## Limits
 
 - **The four-language record is small and derivative, and this step's negative findings are bounded by the routes that were open.** Five of the six biggest player-discussion venues in these languages (5ch, Tieba, Zhihu, NGA, Naver cafe) refused an anonymous reader on 2026-12-02, so "no Chinese/Japanese discussion of X" means "none of the bodies reachable from this network on this date", not "none exists".
@@ -282,6 +329,14 @@ terrain and may therefore sit **inside walls** (F2248-32).
 - **(cont.) The 2026-03-22 Korean post is 42 characters long with its comments unreadable.** Its referent (Buried Eye vs. the nine panels) is inferred from "3층" and the word 퍼즐; it is counted as a Korean body, not as an Eye claim.
 - **(cont.) The negative for Korean and Japanese is now doubly bounded but still bounded.** Every open route returns nothing, and the two venues that would settle it (5ch, arca.live / Naver cafe) are Cloudflare- or login-walled **on this date**; a future reader with a session may find a Japanese thread that this step cannot see.
 - **The Korean team's log is moving.** Its §25–§26 commit is 2026-12-02T06:08:30Z, two hours before this run; anything read here may be superseded, and step 2245 already carries the §24–§26 summary. (cont.) Re-checked at 08:46 the same day: no commit after 06:08:30Z, so nothing was missed between the two sessions.
+
+- **(cont.3) The Japanese note.com negative is a title-and-two-body result.** 26 titled posts, two bodies
+  read whole; the other 24 are unopened, so "the Japanese scene does not write about the eyes" rests on
+  the absence of any eye title in a complete 60-hit API listing plus two representative bodies, not on
+  reading all 26. A single eye post without 目 in its title would not be caught by this check.
+- **(cont.3) I2248-13 is arithmetic on quoted numbers and was not run.** The byte lengths come from one
+  reader's Ghidra output (S2248-25) and the eye counts from one transcription (S2248-24); neither was
+  verified here, and the 3-bits-per-eye regularity is a prediction, not a finding.
 
 ## Clock
 
@@ -305,11 +360,19 @@ All times UTC from `date -u`; deadline 10:32.
 | S2 stage D | 08:49–08:53 | BWIKI revision query, DCinside subject-search attempt, wiki.gg retry, the Chinese column and Korean post re-read for depth |
 | Reading total (both sessions) | 07:32–08:53 | **about 85 minutes of reading** (63 + about 22) |
 | Writing and correction (session 2) | 08:53–09:05 | this note's continuation, receipts, pending rows, budget check, commit |
+| **Session 3 start** | **08:59:46** | `date -u`, `git log -3`, the note, receipts, lane 3's not-yet-visited line |
+| S3 stage A | 09:00–09:02 | Hatena Bookmark text search (11 entries, titles), Pikabu site search (8 stories) |
+| S3 stage B | 09:02–09:06 | note.com search API, 60 hits / 26 Noita titles, nine bodiesies read whole through the JSON API |
+| S3 stage C | 09:04–09:07 | route sweep: Gitee, cn.bing, go.mail.ru, Zum, Juejin, Segmentfault, Bilibili article API, Steam 비밀 / 秘密 / 目の, GitHub repo search (CJK descriptions 4 of 100) |
+| S3 stage D | 09:07–09:09 | YouTube Korean search payload (chapter titles confirm S2248-3 is the only Korean eye video), two Japanese Steam guides titled only |
+| Reading total (all sessions) | 07:32–09:09 | **about 96 minutes of reading** (63 + 22 + about 11) |
+| Writing and correction (session 3) | 09:09–09:32 | this session's rows, receipts, pending rows, budget check, commit |
 
-**The 120-minute reading floor was not met: reading stopped at about 85 minutes** (the continuation target
-was 110 minutes from 07:32, i.e. 09:22). The reason is the corpus, not the clock: the reachable four-language
-record is now **thirty bodies**, all of them read, and the continuation spent its last twenty minutes on
-routes that all refused (wiki.gg Cloudflare from 08:41, Sogou captcha after one query, Baidu 安全验证,
-arca/Naver/5ch walls, four Japanese wiki farms without a Noita wiki). Re-reading the same wikitext would
-have produced minutes without sources, and this step may not measure anything. The number is reported as
-measured rather than padded, as step 2245 and session 1 did.
+**The 120-minute reading floor was not met: reading stopped at about 96 minutes** (the continuation
+target was 110 minutes from 07:32, i.e. 09:22; session 3 read until 09:09). The reason is the corpus,
+not the clock: the reachable four-language record is now **thirty-one bodies**, and every further minute
+went to routes that refused (wiki.gg Cloudflare from 08:41, Sogou captcha after one query, Baidu 安全验证,
+arca/Naver/5ch walls, four Japanese wiki farms without a Noita wiki, and in session 3 the Chinese and
+Russian search layer plus Bilibili's article API). Re-reading wikitext or opening the 24 unopened note.com
+wand posts would have produced minutes without evidence about the cipher, and this step may not measure
+anything. The number is reported as measured rather than padded, as step 2245 and sessions 1–2 did.

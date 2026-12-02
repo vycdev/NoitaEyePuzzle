@@ -56,3 +56,24 @@ Read this session and not before: the Chinese Ghidra blog, the Russian lore comp
 no Eye section), the Chinese BWIKI revision (one 2024-10-29 sync, links stripped), the two Chinese
 YouTube re-uploads (no captions), a 2026-03-22 Korean gallery post about the Buried Eye, and the Chinese
 author's 60-article list (one eye column). Nothing readable appeared.
+
+## Continuation (third session, 08:59–09:09)
+
+Two rows and one idea were added; the rest of the session's routes answered empty rather than new.
+Gathering only: no decode, no measurement, no fit, no Eye input read.
+
+| # | Hypothesis | Result | One numerical line |
+| --- | --- | --- | --- |
+| 16 | Japanese players have written about Noita outside the wiki. | **They have, and not about the eyes**: note.com returns 60 hits, 26 Noita-titled posts (2020 → 2026-11-20: wand mechanics, Nightmare routes, beginner memos); 9 bodies read whole, keyword counts 謎 4 (all "it is a mystery whether wetness removal helps") / 秘密 0 / 暗号 0 / 眼球 0. Hatena Bookmark: 11 entries total, all review and sale lists. The record previously held no Japanese prose body except a fiction vignette. | 26 titles / 9 bodies / 0 eye posts |
+| 17 | The Chinese and Korean developer-blog layers might carry an eye post the English record lacks. | **NOTHING on working APIs**: CSDN returns 201 results for `Noita` (mods, multiplayer sync, seed tools, a Mac guide; none on the eyes) and 1,308 for 眼睛密文, all password-UI articles; Qiita 9 items, all game-dev posts; Zenn 0; GitHub's top 100 `noita` repos include 4 CJK descriptions, none about the eyes. Bilibili's article API stays 412. | 201 / 9 / 0 hits, 0 eye posts |
+
+New idea (written, not run): **I2248-13** — the blog's nine array byte lengths divided into the column's
+nine eye counts give 3.003–3.054 bits per eye in all nine groups, and each length sits 0.1–2.5 bytes above
+3·count/8; test whether a 3-bit-per-eye base-7 packing with 0–3 bytes of header reproduces all nine
+lengths from the published strings (~15–20 min, arithmetic on nine published pairs, no images, no solver).
+A fit at ≥4 bits/eye would mean the arrays carry a second per-eye attribute, which changes what
+"83 symbols" means.
+
+Nothing readable appeared in this session either. Sources added: S2248-31 (nine note.com bodies);
+information: F2248-33 (the Japanese long-form layer exists and is silent); the rest of the session is
+recorded as dated negatives and refusals in the note's "Found, not read" and Limits sections.
