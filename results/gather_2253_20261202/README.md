@@ -47,15 +47,15 @@ the fifth read a dictionary entry and the rune-singer article to close the `silm
 | 12:50:31-12:50:56 | three dictionary routes fail (Kotus 404, sanakirja.fi shell, kaino.kotus.fi 403) |
 | 12:51:04 | Wiktionary `silmä` (senses and compound list) |
 | 12:51:24-12:51:39 | Finnish Wikipedia `Runonlaulaja` |
-| 12:52:00-13:05:00 | note edits: Stage 4d, Stage 6c, three amendments, two source rows, one idea |
-| 13:05:00-13:15:00 | receipts, ledger edits, checks, commit |
+| 12:52:00-12:54:00 | note edits: Stage 4d, Stage 6c, three amendments, two source rows, one idea |
+| 12:54:00-12:57:00 | receipts, ledger edits, checks, commit |
 
 ## Split
 
 Defensible over the whole step (the first pass's 54+26 does not add inside 57 minutes): **reading about 83
 minutes** (first sitting about 43, continuation about 22, third sitting about 13, fourth check-in 0, fifth sitting about
-5), **writing about 34 minutes** (about 12 in the first two sittings, about 8 in the third, about 4 in the fourth, about
-10 in the fifth), step length about 135 minutes (11:00:30-13:15Z). About 37 minutes short of the 120-minute reading
+5), **writing about 29 minutes** (about 12 in the first two sittings, about 8 in the third, about 4 in the fourth, about
+5 in the fifth), step length about 117 minutes (11:00:30-12:57Z). About 37 minutes short of the 120-minute reading
 floor; stated, not padded. The fourth check-in read no new body (the runner's 110-minute marker left about nine minutes,
 so the two extra attempts went to the one open question, the `silma` gloss), and the fifth sitting spent its reading on
 the same open question plus the one article that explains why the metre exists. No body was re-read to pad the figure.

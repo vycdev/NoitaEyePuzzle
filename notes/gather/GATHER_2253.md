@@ -727,10 +727,10 @@ session's early close, and it is reported rather than hidden.
 
 Fifth sitting, `date -u` samples: 12:49:17 (resume; read this note, the receipts, `git log -3`, the journal and the state
 file), 12:49:52 (ledger and pending-file check), 12:50:31–12:50:56 (three dictionary routes: Kotus 404, `sanakirja.fi`
-shell, `kaino.kotus.fi` 403), 12:51:04 (Wiktionary `silmä`), 12:51:24–12:51:39 (runo-singer article), 12:52–13:05 (note
-edits: Stage 4d, Stage 6c, three amendments, two sources, one idea), 13:05–13:15 (receipts, ledger, checks, commit).
+shell, `kaino.kotus.fi` 403), 12:51:04 (Wiktionary `silmä`), 12:51:24–12:51:39 (runo-singer article), 12:52–12:54 (note
+edits: Stage 4d, Stage 6c, three amendments, two sources, one idea), 12:54–12:57 (receipts, ledger, checks, commit).
 
-Whole step at close, `11:00:30–13:15Z`: **about 135 minutes wall clock**, **about 83 minutes reading** and **about 34
+Whole step at close, `11:00:30–12:57Z`: **about 117 minutes wall clock**, **about 83 minutes reading** and **about 29
 minutes writing**, the rest the ledger chore and clock checks. The reading total is still **about 37 minutes below the
 120-minute floor**, and it is reported rather than padded: the first session closed early at 11:57, and every later
 sitting was bounded by the runner's 110-minute marker. No body was re-read to inflate the figure, and the two bodies read
