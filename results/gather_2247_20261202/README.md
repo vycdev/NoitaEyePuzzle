@@ -186,3 +186,11 @@ Regeneration: the two API GETs in the table header, no key, no login. The shell 
 HTML that ScienceDirect returns instead of the PDF; the `ticket` token inside them is time-limited and was not
 used. Total fetched matter under `generated/gather_2247/` is about 20 MB, well below the 1 GiB scratch limit;
 it is ignored, not committed.
+
+## Sixth sitting (08:47–08:51 UTC, continuation session)
+
+No fetch and no new source. The note was re-opened against the stage list: every place the brief names is
+either read or in "Found, not read", and lane 1's not-yet-visited list is exhausted (Finnish statistics read
+in stage 4b; the committed-game-data item closed negative as F2247-41). Counts unchanged at 31 source rows
+(27 counted bodies/pages/records), 41 information items and 10 ideas. `check_artifact_budget.py` PASS on the
+staged tree, research map rebuilt (332 nodes) and `tests/test_research_map.cjs` 11 pass / 0 fail.

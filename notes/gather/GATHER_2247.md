@@ -808,7 +808,9 @@ them unfoded would destroy content.
   the third **08:13–08:36 UTC** (23 minutes), with `date -u` checked before every stage and before the
   arithmetic; the fourth (after an eight-minute handover gap) read **08:23–08:47 UTC** (24 minutes of reading,
   interleaved with ten fetches and three dead routes); the fifth (continuation session) read **08:41–08:47 UTC**
-  (6 minutes: the two localization notes, the two metadata records and four dead retrieval routes). Total
+  (6 minutes: the two localization notes, the two metadata records and four dead retrieval routes); a sixth
+  sitting (08:47–08:51 UTC) re-opened the note, found every stage-named place and the lane-1 not-yet-visited
+  list exhausted, attempted no new route, and added no source, so all counts above stand. Total
   reading **121 minutes** of source text; writing and correction ran across the sittings and closed out after
   08:47, roughly 45 minutes in all; the checks and commit followed.
 * The continuation's 110-minute wall target (110 minutes from 07:01, i.e. 08:51 UTC) was met; the brief's
