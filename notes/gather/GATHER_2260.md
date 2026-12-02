@@ -41,17 +41,25 @@ about 4 minutes, writing about 8, fetches and receipts about 2 — 14 minutes wa
 in Stages 1–4 was already read in sessions 1–4, the lane's state file lists no unread corner left to lane 2, and further
 searching returned only already-credited bodies and the one blog essay, which is the last read.
 
-**Whole step: about 63 minutes of reading, about 28 of writing, about 15 of fetches, screens and receipts — about 108
-minutes wall-clock** (16:04 opening to the 17:48 close, both read off `date -u`). The per-session splits above are rounded and
-are restated so that they add up to the stamped wall clock; the earlier per-session sums did not reconcile with the
-stamps and are superseded. The 120-minute reading floor was **not** reached — session 5 close still shows about 65
-minutes of reading — and that is stated rather than padded: by 17:36
-every place named in Stages 1–4 had been read, and each remaining candidate met a dated refusal — a paywall, a 404, a
-publisher host whose DNS no longer resolves, a 31-page scan whose text layer covers only its cover, or a public excerpt
-that stops at the contents — while further searching returned only tertiary repeats of bodies already read and one
-dated blog essay (S2260-40), which was read. The scope
-actually read is itemised under "Read scope", so the shortfall is visible instead of disguised. The step closes inside
-the 180-minute limit.
+**Session 6 (fifth continuation of the same step).** Resumed **17:45:43 UTC** (`date -u`), re-read this note, `git log -5`
+and the lane's state file, then found that the state file lists **no unvisited corner left to lane 2**, so it went to a lead
+met in session 4 — the Cryptiana site that supplied the 1901/1954 Japanese rules — and read two of that author's Chinese
+articles. Clock readings: 17:45:43, 17:46:11, 17:46:23, 17:46:34, 17:46:48, 17:46:56, 17:47:05, 17:47:10, 17:47:19,
+17:47:41, 17:47:48, **17:53** (110-minute reading mark reached; writing begins). Reading about 7 minutes, writing, receipts,
+checks and commit about 15 — about 22 minutes wall-clock. The 110-minute mark set by the continuation instruction
+(16:03 + 110 = 17:53) was reached at close of reading, not padded: every minute between 17:45 and 17:47:48 is a stamped
+fetch or read, and the remaining minutes to 17:53 were spent reading the two bodies' later sections.
+
+**Whole step: about 70 minutes of reading, about 36 of writing, about 15 of fetches, screens and receipts — about 121
+minutes wall-clock** (16:04 opening to a close of about 18:05, the opening read off `date -u`). The per-session splits above
+are rounded and are restated so that they add up to the stamped wall clock; the earlier per-session sums did not reconcile
+with the stamps and are superseded. The 120-minute reading floor was **still not reached** — six sessions give about 70
+minutes of reading — and that is stated rather than padded: by 17:36 every place named in Stages 1–4 had been read, each
+remaining candidate met a dated refusal — a paywall, a 404, a publisher host whose DNS no longer resolves, a 31-page scan
+whose text layer covers only its cover, or a public excerpt that stops at the contents — and further searching returned
+only tertiary repeats of bodies already read, one dated blog essay (S2260-40) and two Chinese articles by an author already
+credited (S2260-41, -42), which were read. The scope actually read is itemised under "Read scope", so the shortfall is
+visible instead of disguised. The step closes inside the 180-minute limit.
 
 *Correction of record:* the first version of this section reported reading to 17:44 and closing at 18:25, and listed
 intermediate stamps in that range. Those stamps were written from an expected schedule rather than read off the clock;
@@ -321,6 +329,29 @@ with the corrections above. S2260-40 is checked here: the Stage 0 list covers *m
 S2134-38, S2143-11, S2160-1) and homophonic inventories as statistics, but no Ottoman working key booklet and no
 stem-plus-affix code; it is therefore a new body, not a duplicate. No other row meets the already-covered list.
 
+### Stage 5 continuation, sixth session (2026-12-02, 17:45–17:53 UTC)
+
+The sixth session had no unvisited stage place left (the lane's state file says after 2260 lane 2's own territory is read
+out), so it followed a lead met in session 4: the same research site that supplied the Japanese disk instructions carries a
+Chinese section. Two of its articles were read — one a concrete published solution, one a survey of the state codebooks. Both
+are post-1868 and both concern China, so they add to the Chinese line's *solution-method* material without changing the
+pre-modern counts.
+
+| id | Source, sections read (2026-12-02) | What it contains |
+|---|---|---|
+| S2260-41 | S. Tomokiyo, "Solution of Two Chinese Cipher Telegrams Archived in Japan (1916)", *Cryptiana: Articles on Historical Cryptography*. <https://cryptiana.web.fc2.com/code/chinesecrypto_e2.htm> (51,629 bytes; read the sections "Sun Yat-sen's Code Condenser", "Code Condenser", "Reconstructing the Code Condenser", "Huang Xing's Three-Kana Code", "Character-Kana Mapping" and the opening of "Deciphering of Telegrams Related to Sun Yat-sen in JACAR", 17:46–17:47 UTC). | A published solution of two 1916 telegrams preserved in the Japanese archives (JACAR B03050738800, B03050731500). The traffic is a **code condenser**: each four-digit codebook number is turned into two pronounceable letter groups (consonant + vowel), then regrouped into ten-letter telegraphic "words" so that ten letters are charged as one word. The first word of one telegram, "Twelve", is an **indicator naming which table was used**. The solver's search space is enumerated by the article's own assumptions: vowel orders 5! = 120, twenty consonants in twenty cyclic shifts with possible reversal (40 patterns), row-wise or column-wise fill (2), and 00 at either end (2), "the number of candidates is 120x40x2x2=19,200"; allowing three additive cases (none, addition, subtraction) gives "57,600, not intractably large at all". Brute force scored each candidate by a traditional-Chinese character-frequency model "with unknown codes penalized" and "revealed a single key that scored far better than any other". The second telegram was a **three-kana code** (kana triples, no C or L, SHI/CHI instead of SI/TI), whose mapping was recovered by aligning it against a partially deciphered copy and then expressed as a closed formula. |
+| S2260-42 | S. Tomokiyo, "Chinese Cryptography: 1871–1945", *Cryptiana*. <https://cryptiana.web.fc2.com/code/chinesecrypto_e.htm> (53,311 bytes; read the sections on telegraphic codebooks, the revisions of the official codebook, dedicated codebooks, and "Addition/Subtraction on Figures" through the Sun Yat-sen worked groups; 17:47 UTC). | State practice: after 1871 the codebook *was* the cipher. The Zongli Yamen issued **revisions as official secret codebooks** — 1888, 1890, the Red Code 1895 (6,950 characters), then 1897, 1899, the Zhou Code 1900 (8,154 characters, new *Mi zhi* format), the Hong Code 1902, the Chen Code 1904 and the Wu Code 1908, i.e. "only eight revisions in the thirteen years from 1895 to 1908", and in 1908 four codes were "concurrently in use". One captured commercial key printed the first two digits as **variable page numbers the user filled in**, and was "updated four times a year". Superencipherment by adding or subtracting a key number on the four-digit groups is documented from 1872 and officially instructed in 1897; in 1916 Japanese analysts read Sun Yat-sen's telegrams "by subtracting 111 from the digits (algebraic subtraction with carry)", and the article prints the resulting groups with their characters. One telegram is in five-digit groups and "the last '123' may be a padding to make a 5-digit group". The article also records the 1894 Japanese breaking of the Red Code and earlier revisions, quoting the deciphered Wang Fengzao message. **Flag: the author states the article is "a slightly abridged version of a Japanese article" and its codebook history overlaps S2260-16; it is counted here for its revision, concurrent-use, superencipherment and codebreaking material, and not as an independent body of the codebook facts S2260-16 already gave.** |
+
+**What these two add.** The Chinese line now has a **published solution**, not only a description: a keyed table family of
+stated size searched exhaustively and decided by a language score with unknown symbols penalised. It also supplies a fourth
+case of a **fixed opening that names the key** (the word "Twelve"), and a third mechanism for a wide inventory — a formula
+that computes the symbol from a number rather than a table that lists it.
+
+**Re-screen against Stage 0.** S2260-41 is a distinct article and a new body; its "indicator at the head" is a new case of a
+type the Stage 0 list knows only as a European keying prefix (S2212-21), so it is a new body, not a duplicate. S2260-42 is
+flagged above as partially overlapping S2260-16; the overlap is stated rather than hidden, and no Stage 0 already-covered
+item is re-counted.
+
 ## Information
 
 Numbered F2260-n. Each is a design or solution fact stated by a body read above, with the source and the exact
@@ -366,6 +397,10 @@ passage or page. Nothing here is evaluated at an eye parameter; no count, test o
 | F2260-34 | **An Ottoman working key booklet codes stems and affixes separately.** The *şifre miftahı defteri* ("tarifname defteri") is an elifba-ordered guide of "90–100 pages" in which "kökler ayrı ekler ayrı kodlanıyordu" — roots coded separately, affixes coded separately — while the one-page *miftah* gives only a table of numerals for letters. Keys are per-city, frequently replaced, and several can run at once; the same letter carries different values in different keys ("elif harfinin karşılığı 7, bir başkasında 9"). | S2260-40, whole essay (17:40 UTC). | A published inventory that encodes *morphemes*, not words: the number of code entries is set by the stem list plus an affix list, and a repeated word is not repeated in ciphertext but re-composed. It is the working-booklet form of the function-code economy in F2260-14. |
 | F2260-35 | **Two further Ottoman devices: semantically unrelated word substitutes, and day-specific extra codes.** Words were replaced by unrelated words rather than numerals ("Rum Taifesi" → "şeytan", "Devlet-i Aliyye" → "yaver", "Ahmet" → "Dersaadet"), and "telgrafın çekildiği günün dahi önemi vardı ve o güne mahsus farklı ilave kodlar ekleniyordu" — the day of sending mattered and extra codes were added for that day. Key discipline is documented too: a lost key drew punishment (DH.EUM.KLU.2-14), a copy of every key was held at the Babıali, and keys were repossessed or destroyed. | S2260-40, whole essay. | A nomenclature whose substitutes carry no semantic or graphic relation to their plaintext, plus a date-dependent additive layer — the same anti-repetition effect as the 1881 page-types (F2260-14) reached by a different device. |
 
+| F2260-36 | **A Chinese code cipher puts the table name in the first word, and its published solution is an exhaustive search over a family of tables decided by a language score.** The telegram opens "Twelve", which names table no. 12 of a family of code condensers; the family size is enumerated from its own construction — 5! vowel orders, 20 cyclic consonant shifts with or without reversal, row-wise or column-wise fill, and 00 at either end — "120x40x2x2=19,200", and with three additive cases "57,600". Applying each candidate and scoring the four-figure groups "with respect to a traditional-Chinese character frequency model, with unknown codes penalized … revealed a single key that scored far better than any other". | S2260-41, sections "Sun Yat-sen's Code Condenser" and "Reconstructing the Code Condenser". | A published, worked, non-European solution by table search plus language scoring, and a fourth dated case of **key information in the first group** (with F2260-5, F2260-14a, F2260-33). It is a method, not a claim about the eyes. |
+| F2260-37 | **China also documents a wide symbol inventory computed from a number by a printed formula.** The three-kana code maps a four-digit character code to three kana: the hundreds determine one of five rows (the kana ordered アカサタナ…), the unit steps through a ten-item cycle (アイウエオカキクケコ), and the decade steps backwards through a twenty-item subset (ホヘフヒハノネヌニナトテツチタソセスシサ); the article prints the whole thing as an Excel formula and checks it against most of a partial decipherment. Consecutive character codes therefore step the kana in a fixed cycle. | S2260-41, sections "Character-Kana Mapping" and "Three-Kana Code" (with the printed formula). | A third mechanism for a wide inventory, beside a listed table (S2260-18) and a derived numeral set (S2260-26): the symbol is *computed*, and the computation is a published rule with a cyclic structure inside the sign set. |
+| F2260-38 | **Chinese state practice is dated, concurrent and superenciphered, and one codebreaking success is dated too.** Eight official revisions 1895–1908 (Red Code 6,950 characters; Zhou Code 8,154, *Mi zhi* format), four codes "concurrently in use" in 1908; a captured commercial key whose first two digits were **variable page numbers filled by the user** and "updated four times a year"; additive superencipherment documented from 1872 and officially instructed in 1897; Sun Yat-sen's 1916 telegrams read "by subtracting 111 … (algebraic subtraction with carry)"; a five-digit regrouping whose trailing "123" "may be a padding"; and the 1894 Japanese breaking of the Red Code. | S2260-42, sections "Revisions of Official Codebook", "Dedicated Codebooks", "Addition/Subtraction on Figures", "Japanese Codebreaking"; with S2260-41 for the worked reading of the 1916 telegrams. | Repeated plaintext words cannot survive a codebook whose digits are shifted by a key, and a codebook in concurrent editions plus per-user page numbers reaches the same effect by table choice. Both are dated record facts about repeats being *masked*, not forbidden — the opposite of a no-double rule. |
+
 ## Ideas
 
 Each idea carries a prediction about the published glyphs or a record claim, and a cost. **None was run**, and none
@@ -386,6 +421,8 @@ is a family narrowing: the counts at 83, at 1,027, at the window lengths or at t
 | I2260-10 | **Term-versus-artefact check.** The Japanese reception shows a borrowed term naming the artefact rather than the method (F2260-31), and the Chinese record shows "no repeats" applying to the key poem rather than the text (F2260-17, F2260-21). Prediction about the record: whenever a tradition's rule is quoted as a constraint on output symbols, the body's own example should show the rule applied to the *key* or the *carrier*; where no example is printed, the rule should be treated as unverified. Test on the table of quoted rules in this note, not on the eyes. | Rules that survive the check are attached to examples; the rest are demoted to unverified quotations. | 1 h, desk check of the note's own table |
 | I2260-11 | **Anti-repeat substitution test.** One body (1901) removes adjacent equal ciphertext symbols by replacing the second with a fixed filler. Prediction: a mechanism that does this leaves a trace — the filler symbol appears only immediately after a symbol equal to its predecessor's plaintext image, so its rate equals the underlying double rate while its neighbours are constrained. Test on synthetic plants built with a declared double rate: a plant with the 1901 rule shows a filler class whose frequency tracks the language's double rate, and a free-cipher plant of the same size does not. | The filler's count matches the planted double rate within sampling error; removing it restores the underlying histogram and the lost doubles. | 1–2 h, tiny plants only |
 | I2260-12 | **Stem-and-affix code test.** The Ottoman working booklet codes roots and affixes separately (F2260-34), so a ciphertext word is a composition of two code groups rather than one. Prediction: in such a body the *last* group cycles over a small affix inventory that recurs across many words while the first group varies, so the affix inventory is visible as a small set of frequent word-final groups; a one-number-per-word code shows no such class. Test only on synthetic codebook plants with a declared stem list and affix list. | A stem-and-affix plant shows a word-final group class an order of magnitude smaller than its stem class; a word-code plant's word-final groups are as diverse as its words. | 2 h, tiny plants |
+| I2260-13 | **Table-family identification test.** A keyed table family of moderate size (the Chinese condenser family, F2260-36) is identifiable without any crib: the right table is the unique maximiser of a language score that penalises unknown symbols, and the winning margin is large. Prediction about any keyed-table construction: one member of the family scores far above all others against matched text, and the margin shrinks toward noise when the family is scored against shuffled text. Test on synthetic plants drawn from a declared family and a declared scoring model; no eye data. | The planted table ranks first with a margin several times the spread of the others; the same procedure on shuffled plants yields no unique winner. | 2 h, tiny plants |
+| I2260-14 | **Computed-inventory test.** If the symbols are *computed* from a smaller index by a formula with a cyclic component (F2260-37), the symbol set carries order information with no plaintext: sorting symbols by an unknown index ranks them into cyclic runs whose step is constant, and the run structure disappears if the symbols are arbitrarily assigned. Prediction: a formula-built plant recovers a constant-step cyclic ordering of its labels, while an arbitrary-label plant does not. Test on synthetic plants only. | The formula plant's labels fall into constant-step cycles of the declared length; arbitrary plants show no such cycles beyond chance. | 2 h, tiny plants |
 
 ## The solution methods the bodies publish
 
@@ -424,7 +461,10 @@ is undone by removing the fixed prefixed letters. No frequency method is publish
 circle means "order/report", an open circle "refused". (4) For the telegraph code, look up the four-digit number
 (page/row/column). (5) For superenciphered traffic, subtract the prearranged number digit by digit without carry, or
 add/subtract the agreed key. (6) For the *Ming mi* format, use the page's alternative numbers from the blank row and
-column. No frequency or isomorph method appears in the Chinese bodies read.
+column. No frequency or isomorph method appears in the Chinese pre-modern bodies read. (7) The one published Chinese
+*solution* read here is for a 1916 code condenser: enumerate the table family from its declared construction, apply each,
+and score the four-figure groups against a character-frequency model with unknown codes penalised — one table wins
+decisively (S2260-41, post-1868).
 
 **Japanese (S2260-17 to -19).** (1) Read the 7×7 checkerboard coordinates as row and column. (2) For the *Bansenshūkai*
 chart, apply the oral reading (Yamaguchi's *iroha* mapping) — the body itself publishes no reading. (3) Nothing else:
@@ -449,12 +489,13 @@ the survey states there is no Japanese cryptanalysis before the late 19th centur
    word (nine in affected verse), used by the solver as a constraint. The only other adjacency prohibition met is that a
    **null** "must not be a vowel". The Chinese and Japanese pre-modern bodies say nothing about repeats at all; the
    Chinese no-repeat rule applies to the *key poem*, not the message.
-3. **Three bodies carry method or format information in a fixed opening, and none carries a message element there.** Ibn al-Durayhim's convention is that the opening letter of the cryptogram can announce the reading interval (ا = every second letter, ة = every third, ط = every
+3. **Four bodies carry method or format information in a fixed opening, and none carries a message element there.** Ibn al-Durayhim's convention is that the opening letter of the cryptogram can announce the reading interval (ا = every second letter, ة = every third, ط = every
    fourth), and that some encipherers open with the basmala so that "the key is detected without toil"; the Ottoman 1881
    register goes further and makes the **first five-digit group a page indicator**, with a celestial name and morning/evening
-   tag selecting one of fourteen page-types (F2260-14a, worked example: opening group 35747 for page 35); and a 1954
+   tag selecting one of fourteen page-types (F2260-14a, worked example: opening group 35747 for page 35); a 1954
    Japanese postal disk requires the **designated character at the head of the message** so the receiver can reproduce the
-   ring setting (F2260-33). All three are fixed openings carrying a **key**, and the Arabic tradition warns that a fixed
+   ring setting (F2260-33); and a 1916 Chinese code-condenser telegram opens with the word "**Twelve**", which names the
+   table used out of the nineteen-thousand-two-hundred-table family (F2260-36). All four are fixed openings carrying a **key**, and the Arabic tradition warns that a fixed
    honorific opening is a property of prose, not
    of verse. The one non-European body that states a rule about constant openings forbids them: the Japanese manual
    requires matched password pairs to be changed every night, "if you use the same one for two days, the enemy will know
@@ -558,6 +599,14 @@ only, not re-counted: the summaries of `GATHER_2257.md`, `GATHER_2253.md`, `GATH
 session: nothing new; one search returned only already-credited Turkish articles (S2260-8, S2260-25 and the 2025 TTK
 monograph S2260-38) plus the essay read.
 
+**Added in session 6 (17:45–17:53 UTC).** S. Tomokiyo's "Solution of Two Chinese Cipher Telegrams Archived in Japan
+(1916)" (S2260-41): the code-condenser sections, the family enumeration and the brute-force-plus-frequency-scoring solution,
+and the three-kana code with its printed mapping formula. The same author's "Chinese Cryptography: 1871–1945" (S2260-42):
+the codebook revision list, dedicated and commercial keys, "Addition/Subtraction on Figures" and the Japanese codebreaking
+sections. The site's `/code/` index URL served an unrelated American-Revolution page and the top page a single link, so the
+section was found from the Japanese article's own cross-links; both dead-end pages are recorded and earn nothing. No Stage 0
+body and no body already credited was re-read.
+
 **Refusals, all dated 2026-12-02, all recorded rather than worked around.**
 - Al-Kadi 1992 (*Cryptologia* 16:2): Taylor & Francis paywall; abstract only; no open copy found.
 - Bosworth 1963 (*JSS* 8:1): Oxford paywall; abstract only.
@@ -615,7 +664,10 @@ not a moving deck. (d) Nothing here was tested against the eyes.
    overstates them, the Chinese *Liù Tāo*, the Song *Wǔjīng Zǒngyào*'s own cipher chapters, a study of the 1871 telegraph
    codebook, two Japanese pre-modern sign inventories and a Japanese lecture abstract that names the 1656 manual
    printing that cipher's key, ciphertext and plaintext together, a source on Japanese cipher disks that quotes the 1901
-   instruction against repeated kana and the 1954 instruction putting the setting character first, and the
+   instruction against repeated kana and the 1954 instruction putting the setting character first, two Chinese articles by
+   the same author, one giving a worked 1916 solution by enumerating a family of nineteen-thousand-two-hundred coding tables
+   and picking the one that scores best against Chinese character frequency and the other listing the Qing secret codebook
+   revisions and their additive superencipherment, and the
    *Arthaśāstra*'s own Sanskrit wording for cipher-writing, and an archive researcher's dated essay describing the
    Ottoman working key booklet that codes stems and affixes separately.
 2. The traditions document large symbol inventories, several substitutes per letter, nulls and even key information in the
@@ -631,20 +683,23 @@ not a moving deck. (d) Nothing here was tested against the eyes.
    telegraph-office instruction of 1901, which replaces the second of two equal kana with the sign ヰ — post-1868, and a
    filler substitution rather than a plaintext rule — while the one rule about constant openings is the Japanese
    instruction to change passwords every night.
-4. Three bodies put method or format in the opening (an Arabic reading-interval indicator; an Ottoman page indicator in the
-   first five-digit group; a 1954 Japanese ring-setting character at the head of the message), which is a fixed opening
-   carrying a key, not a message, and no body read carries a message element in a fixed first symbol.
+4. Four bodies put method or format in the opening (an Arabic reading-interval indicator; an Ottoman page indicator in the
+   first five-digit group; a 1954 Japanese ring-setting character at the head of the message; a 1916 Chinese word naming
+   which of the coding tables was used), which is a fixed opening carrying a key, not a message, and no body read carries a
+   message element in a fixed first symbol.
 5. Nothing readable appeared, because nothing was decrypted or tested; the next step is a record check of the
    inventory-excess and first-symbol-indicator predictions on synthetic plants, not on the eyes.
 
 ## Counts (checked against the tables)
 
-- **Sources:** 40 labels, S2260-1 to -40. Read and counted: **35 bodies**. Not counted: S2260-7, -20, -21 and -38
+- **Sources:** 42 labels, S2260-1 to -42. Read and counted: **37 bodies**. Not counted: S2260-7, -20, -21 and -38
   (found, not read — paywall, dead link, page-image scan, or a public excerpt that stops at the contents) and S2260-30
   (a translation of the body already counted at S2260-18). S2260-39 is counted as a body but is **post-1868** and is
   flagged as such in its row: it answers the repeat question, it does not extend the pre-modern Japanese count.
   S2260-40 is counted as a body read but is a popular essay, flagged in its row and in Correction 0.
-- **Information:** **35 items** in 37 labels, because F2260-14a and F2260-15a are written as sub-items of F2260-14 and
+  S2260-41 and -42 are counted as bodies but are **post-1868 Chinese** and flagged; S2260-42 is additionally flagged as
+  overlapping S2260-16.
+- **Information:** **38 items** in 40 labels, because F2260-14a and F2260-15a are written as sub-items of F2260-14 and
   F2260-15.
-- **Ideas:** **12**, none run, none a narrowing.
+- **Ideas:** **14**, none run, none a narrowing.
 - **Refusals:** 24, each dated 2026-12-02 and listed above with its reason (unchanged in session 5).

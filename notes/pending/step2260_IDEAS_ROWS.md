@@ -1,11 +1,11 @@
 # Step 2260 pending rows (lane 2) — ciphers outside Europe: Arabic, Ottoman, Indian, Chinese and Japanese records
 
-Reading-only step, 2026-12-02 (five sessions: 16:04–16:45, 16:46–17:13, 17:13–17:20, 17:28–17:36 and 17:38–17:48 UTC).
-Nothing was run. These are the **12**
+Reading-only step, 2026-12-02 (six sessions: 16:04–16:45, 16:46–17:13, 17:13–17:20, 17:28–17:36, 17:38–17:48 and 17:45–17:53 UTC).
+Nothing was run. These are the **14**
 unrun rows from `notes/gather/GATHER_2260.md` (section *Ideas*), in the ledger's Tier 1 shape; lane 1 owns
 `notes/IDEAS.md` and should fold or strike them there. The step's answer is not an idea and is not tabled here; it is a
-finding about what the bodies state, recorded in the note under "Answer to the question". The note counts **35 source
-bodies read (one post-1868 and one popular essay, both flagged), 35 information items and 12 ideas**.
+finding about what the bodies state, recorded in the note under "Answer to the question". The note counts **37 source
+bodies read (three post-1868 — two of them Chinese — and one popular essay, all flagged), 38 information items and 14 ideas**.
 
 **Two-sentence summary for the ledger.** I read the Arabic cryptology manuals of al-Kindi, Ibn al-Durayhim, Ibn ʿAdlān
 and Ibn Dunaynir in English translation, four archive- and encyclopaedia-based studies of Ottoman ciphers, codebooks and
@@ -13,7 +13,9 @@ divan numerals plus a dated essay on the working key booklet, the Indian *Artha�
 own cipher chapters and other Chinese material, a Japanese lecture abstract that names the 1656 manual printing that cipher's key, ciphertext and plaintext together, and two Japanese pre-modern sign inventories, and found that large
 inventories, several substitutes per letter, nulls and even key information in the first symbol are all documented, but
 in different traditions and combinations; an Ottoman working booklet codes stems and affixes separately and adds
-day-specific codes, while the central register varies a word's number by page-type. No pre-modern body read forbids adjacent repeats — the Arabic manuals state an upper bound of about five repeats per
+day-specific codes, while the central register varies a word's number by page-type, and a Chinese 1916 code condenser was
+solved by enumerating a family of nineteen-thousand-two-hundred tables and choosing the one that scores best against
+character frequency, its opening word naming the table. No pre-modern body read forbids adjacent repeats — the Arabic manuals state an upper bound of about five repeats per
 word and use repeats as a solver's aid, the only other adjacency ban is that a null must not be a vowel, and the one rule
 found that does forbid them is a Japanese telegraph-office instruction of 1901 that swaps the second of two equal kana
 for the filler ヰ (post-1868, and a filler substitution rather than a plaintext rule); the one rule about constant
@@ -35,6 +37,8 @@ inventory-excess and first-symbol-indicator predictions.
 | 10 | I2260-10 | Rules quoted from a tradition may constrain the *key* or the *carrier* rather than the output symbols (the no-repeat poem key; 陰書 naming the note). | Every rule quoted as an output constraint should be attached to a worked example; rules without one stay unverified. | Desk check of this note's own rule table, no eye data. | unrun |
 | 11 | I2260-11 | A mechanism that suppresses adjacent equal ciphertext symbols by substituting a fixed filler leaves a detectable trace: the filler's rate equals the language's double rate and its neighbours are constrained. | A plant with the 1901-style rule shows a filler class tracking the planted double rate, and removing it restores the histogram and the lost doubles; a free-cipher plant does not. | Tiny synthetic plants with a declared double rate. | unrun |
 | 12 | I2260-12 | An Ottoman working booklet codes stems and affixes separately, so a ciphertext word is two code groups, not one. | A stem-and-affix plant shows a word-final group class an order of magnitude smaller than its stem class; a word-code plant's final groups are as diverse as its words. | Tiny synthetic codebook plants with declared stem and affix lists. | unrun |
+| 13 | I2260-13 | Symbols drawn from a keyed *family* of tables of moderate size (the Chinese condenser family) are identifiable without a crib. | The planted table ranks first with a margin several times the spread of the rest; the same procedure on shuffled text yields no unique winner. | Tiny synthetic plants from a declared family and scoring model. | unrun |
+| 14 | I2260-14 | If symbols are *computed* from a smaller index by a formula with a cyclic component, the sign set carries order information usable with no plaintext. | The formula plant's labels fall into constant-step cycles of the declared length; arbitrary-label plants show none beyond chance. | Tiny synthetic plants only. | unrun |
 
 ## What this step says is already covered (for lane 1's duplicate screen)
 

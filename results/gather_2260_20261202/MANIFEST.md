@@ -102,3 +102,18 @@ Session 5 added one 111 KB HTML page and one 8.9 KB text extract under `generate
 `generated/gather_2260/` tree is 41 MB, far below the 1 GiB scratch limit, so nothing was deleted; it is kept so every
 quoted page range in the note can be re-checked without refetching. Nothing in this session was written outside the
 repository; no test, score, count, simulation or formula was run, and no Eye input file was opened.
+
+## Session 6 additions (2026-12-02, 17:45–17:53 UTC)
+
+| id | URL | bytes | sha256[:16] |
+|---|---|---|---|
+| S2260-41 S. Tomokiyo, "Solution of Two Chinese Cipher Telegrams Archived in Japan (1916)" (Cryptiana) | https://cryptiana.web.fc2.com/code/chinesecrypto_e2.htm | 51,629 | 6f8c72b16fe02745 |
+| S2260-42 S. Tomokiyo, "Chinese Cryptography: 1871–1945" (Cryptiana; abridged English version of a Japanese article, flagged) | https://cryptiana.web.fc2.com/code/chinesecrypto_e.htm | 53,311 | c64ab28ff0aca1ed |
+| Cryptiana `/code/` index URL (served an unrelated American-Revolution page; dead end, no row) | https://cryptiana.web.fc2.com/code/ | 6,523 | — |
+| Cryptiana top page (single links page; no row) | https://cryptiana.web.fc2.com/ | 1,114 | — |
+| Cryptiana code-section index, used only to locate the Chinese articles (no row) | https://cryptiana.web.fc2.com/code/crypto.htm | 36,162 | — |
+
+Session 6 added about 149 KB of HTML and no local text dumps larger than the pages themselves; the `generated/gather_2260/`
+tree is still about 41 MB, so nothing was deleted and the extent rule is unchanged. Only public, no-login pages were
+fetched, a few at a time, with a generic client string; nothing about the owner was sent. No test, score, count, simulation,
+search or formula was run, and no Eye input file was opened, hashed or read.
