@@ -87,4 +87,4 @@ task's 120-minute floor by 21 minutes and three minutes before the continuation'
 back empty). Cause: the reachable record is exhausted after four sittings — GitHub's unauthenticated
 API was exhausted, Reddit's wiki and Steam's search returned shells, Scribd returned a 3 KB shell,
 one 2026 blog is 404, the remaining Google Docs are undated, and the Korean audit report and the two
-deleted post bodies are unrecoverable. Writing and correction: about 30 minutes (07:11–07:45).
+deleted post bodies are unrecoverable. Writing and correction: about 12 minutes (07:03–07:15, note edits from 07:10).

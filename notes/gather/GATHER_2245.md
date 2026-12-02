@@ -866,14 +866,14 @@ it and my earlier "does not resolve" note applied only to a `ja.` subdomain prob
   guide and two 2023 comment trees; 07:06 Wikipedia's talk page and the `List of ciphertexts`
   bracketing; 07:07 the search, r/Decoders and the 2026 catalogue; 07:08 the catalogue commits;
   07:11–07:13 the `Quests` and `Mod Restrictions` date checks; **reading closed 07:14**;
-  07:14–07:45 the tables, receipts, budget check and commit. Receipts: `FOURTH.md`.
+  07:14–07:15 the tables, receipts, budget check and commit. Receipts: `FOURTH.md`.
 - Receipts in `results/gather_2245_20261202/`: `GREPS.md`, `WIKIGG_TIMELINE.md`,
   `WIKIGG_REVISIONS.tsv` (60 rows), `FANDOM_TIMELINE.md`, `FANDOM_REVISIONS.tsv` (31 rows),
   `REDDIT_READ.md`, `REPOS.md`, `EXPORT_METADATA.md`, `CLOCK.md`, `CONTINUATION.md`, `THIRD.md`,
   `FOURTH.md`.
 - Reading: **38 minutes** in the first sitting, **24** in the second (06:10:24–06:34:36),
   **21** in the third (06:36:59–06:57) and **16** in the fourth (06:58:26–07:14) = **99 minutes**;
-  writing and correction: **17 + 8 + about 20 + about 30 minutes**. Whole step about **174
+  writing and correction: **17 + 8 + about 20 + about 12 minutes**. Whole step about **108
   minutes**, inside the three-hour limit, but **below the task's 120-minute reading floor by 21
   minutes** and three minutes before the continuation's 110-minute marker (07:17). The cause is
   stated in `FOURTH.md`: after four sittings the reachable record is exhausted — the GitHub API
