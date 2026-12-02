@@ -5,7 +5,7 @@ lane 3). Full note: [`notes/gather/GATHER_2264.md`](../gather/GATHER_2264.md), r
 `results/gather_2264_20261202/`. Read-only gathering: 76 source documents read (three further source ids are a
 redirect, a reference row and a placeholder), including Goldwasser & Grinevald 2012, Mora-Marín 2008, Valencia
 Rivera 2021, Kettunen & Helmke 2025, the ORACC sign page for AN, the 1911 Britannica entry, and about 65 Wikipedia
-articles on Egyptian, cuneiform, Chinese, Maya, Japanese, Hurrian/Urartian and undeciphered scripts; 172
+articles on Egyptian, cuneiform, Chinese, Maya, Japanese, Hurrian/Urartian and undeciphered scripts; 173
 information items and 23 unrun ideas, with 10 found-not-read rows and 6 dated refusals. Nothing was run, fitted,
 scored or measured; no Eye input file was opened and no glyph, trigram, window or panel was counted.
 

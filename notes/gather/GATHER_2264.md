@@ -518,6 +518,7 @@ omitted. "Arithmetic" marks a count re-checked by hand from a list the source pr
 | F2264-170 | ORACC's ATF has a "Linearized Grapheme Stream" for texts "where the presumed reading sequence and the actual grapheme sequence often diverge". | S2264-53 | Professional practice separates written order from reading order. |
 | F2264-171 | Maya numerals 0–19 have bar-and-dot forms, notational variants and head variants for the same values. | S2264-20 | One value can have several unrelated sign shapes. |
 | F2264-172 | In the day-name table, most of the 20 Classic Maya day names are given with "?" (Chikchan, Muluk, Chuwen, Eb, Ben, Kib, Etz'nab, Kawak are wholly unknown). | S2264-20 | A sign can be identified as a day sign while its reading stays unknown. |
+| F2264-173 | Kettunen & Helmke give >1,000 Maya signs with ≤500 in use; Coe (1992) gives 800 total with 200–300 in use. | S2264-20 | Two standard handbooks disagree by more than a factor of two. |
 
 ## Ideas
 
