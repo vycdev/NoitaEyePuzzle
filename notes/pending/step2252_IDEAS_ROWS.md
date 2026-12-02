@@ -5,7 +5,7 @@ nothing fitted, no test run, no Eye input read or hashed.
 
 ## Summary for the ledger (two sentences)
 
-I read forty-four published works on language redundancy and unicity distance — Shannon 1951, the classical and
+I read forty-five published works on language redundancy and unicity distance — Shannon 1951, the classical and
 modern entropy estimators, four information-theory textbooks and one modern applied-cryptography textbook, solver
 benchmarks, a 2026 model-based replay, a cryptanalysis monograph and a Ukrainian replication — and found that the
 length at which a ciphertext becomes
@@ -31,12 +31,12 @@ uses, and must quote an interval rather than a point.
 | I2252-18 | The exponent describing short-length redundancy is method-dependent, so it belongs in the interval rather than in a constant. | Guessing-based estimates bound the exponent at 0.5 while universal-coding estimates bound it at 0.8 for the same six languages, and a third family fits 0.949. | Written comparison of the three families with their published figures. | Adopted: quote the exponent with its estimator family and both bounds. |
 | I2252-19 | A claim about N glyphs must name which *kind* of security question it answers, because modern practice answers a third kind. | In 900 pages of the standard applied text "equivocation" never occurs and "unicity" occurs once, about packet sequence numbers; the modern definition is advantage against a named game, per adversary, not a length. | Written comparison of that absence with the retained key-length theorem (\|K\| ≥ \|M\|) and with the published critiques. | Adopted as a writing rule: state the object and the tradition; appeal to modern practice neither for nor against a unicity number. No computation. |
 | I2252-20 | Any language-redundancy sentence must be per-language and per-register; the record's own Finnish pair shows why. | The two published Finnish–English bigram figures are 0.072 bits apart and a register change moves a Finnish word figure by a letter, so "Finnish is more redundant" is unsupported. | Written comparison of the 2250 credits with the 2019 replication's sampling interval. | Adopted: quote the pair with corpus and method. Corrects the note's earlier blanket "no Finnish figure" line. No computation. |
+| I2252-21 | A judge's usable length is best reported as a null/signal *ratio pair* plus the counts it needs, not as a length. | The founding statistical paper of the tradition states a null (.038) and a signal (.066) coincidence ratio and calls the decision available "as soon as" the ratio is computed, with no length figure and a correction factor for unequal counts; modern effective-unicity work supplies the length that ratio needs to separate. | Written comparison of the 1922 passage with the effective-unicity definition and this lane's 2249 calibration findings. | Adopted as a reporting rule: quote the judge's null and signal ratio alongside its effective unicity length, because the ratio is testable on matched salads while the length is not. No computation. |
 
-Reading and writing minutes: reading about 81 measured, writing/revision/checks about 28, wall about 105 (five
-sessions; clock in the note). Neither floor was met: the guide's 120-minute reading floor by about 39 measured
-minutes, and the continuation's 110-minute marker at 11:39 UTC by eleven minutes, because the fifth session's first
-two attempts (the IACR ePrint route and the arXiv API) were both refused. The note records this rather than rounding
-up, and names each refused route.
+Reading and writing minutes: reading about 87 measured, writing/revision/checks about 30, wall about 112 (six
+sessions; clock in the note). The guide's 120-minute reading floor was still not met (87 measured minutes); the
+continuation's 110-minute wall marker at 11:39 UTC was missed by three minutes. The note records this rather than
+rounding up, and names each refused route (six sessions, seven refused metadata/venue routes in total).
 
 Fifth-session addition for the ledger: a 2025–26 open course chapter (S2252-44, Naskręcki ch. 13) was read as a
 supporting body. It still defines unicity as the length at which the *expected* spurious-key count "drops to zero"
@@ -44,3 +44,15 @@ and still ships a per-model-order English entropy table (4.19/3.56/3.0/1.3 bits)
 absent from the chapter. The narrow point: the classical quantity survives where classical ciphers are taught and
 has vanished where security is defined as an adversary's advantage, so a later claim may cite neither tradition as
 authority — only state its object and its tradition.
+
+Sixth-session addition for the ledger: Friedman's 1922 War Department technical paper on the index of coincidence
+(S2252-45) was read at its decision pages. The founding statistical criterion of classical cryptanalysis is stated
+there as a **ratio pair** — expected coincidence ratios .038 for an incorrect assumption against .066 for a correct
+one — with the decision described as available "as soon as" the ratio is computed, and with a correction factor for
+unequal column counts rather than any statement of how many letters are needed. That is the pattern the ledger row
+I2252-21 asks later work to follow: quote the judge's null and signal values, which can be measured on public
+salads, alongside any length figure, which cannot be tested without the puzzle input.
+
+Totals for the ledger: 45 new sources, 85 quotation rows (25 counted items, 60 supporting), 21 ideas; no duplicate
+was newly credited; four bodies remain available only through a rendering or a single chapter, each flagged in the
+note.

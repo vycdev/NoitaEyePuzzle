@@ -159,3 +159,23 @@ Fifth-session refusals (2026-12-02):
 - `https://eprint.iacr.org/2025/1716.pdf` → HTTP 403, 5,455 bytes of challenge HTML. Deleted.
 - `https://export.arxiv.org/api/query?...` → HTTP 301 on http, HTTP 403 (134 bytes) on https. No candidate found by
   search this session.
+
+Sixth-session body (2026-12-02). Extract committed: `extracts/friedman.txt` (the coincidence-ratio passage and the
+correction-factor discussion), with `extracts/friedman.sha256` for the OCR text.
+
+| Source | File | Bytes | Pages | SHA-256 | URL |
+|---|---|---|---|---|---|
+| S2252-45 | `friedman1922.txt` (OCR of Internet Archive item `41761039080018`) | 189846 | 14,486 OCR lines | `42c14bfbbb24881e38c31da59ca97211b6b347f71f3d5d0b2018fbc5c66a2eec` | <https://archive.org/download/41761039080018/41761039080018_djvu.txt> (item: <https://archive.org/details/41761039080018>) |
+
+Read at the coincidence-test pages only (scan pp. 12–13 of the technical paper); the revolving-disk and
+superposition material was not read and nothing is claimed from it. The OCR is rough and its line breaks are
+broken by the scan, so the two quoted sentences were re-assembled from the file and the wording follows the scan.
+
+Sixth-session refusals (both discovery routes, no body):
+
+- `https://api.openalex.org/works?search="unicity distance"` → 826-byte JSON rate-limit error: "Insufficient budget.
+  This request has no API key, so it counts against the free daily budget shared by everyone on your network's IP
+  address, and that budget is used up ($0 remaining; resets at midnight UTC)", `retryAfter` 44,972 s. Deleted.
+- `http://export.arxiv.org/api/query?search_query=all:"unicity distance"` → 0-byte body. Not kept.
+- The body above was found by an Internet Archive **catalogue** query (`advancedsearch.php`, title+creator), which
+  answered normally; no bibliographic API was needed for it.

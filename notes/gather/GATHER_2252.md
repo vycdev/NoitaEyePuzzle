@@ -20,9 +20,9 @@ resumed at **11:24:04 UTC**, re-tried the blocked IACR and arXiv routes (both re
 (Naskrecki's ch. 13) and closed its reading at **11:28 UTC**, still eleven minutes short of the 11:39 marker: two of
 its minutes went to refused routes that earn nothing, and the one reachable body took three.
 
-Counts for the whole step: **44 new sources**, **83 quotation rows of which 25 are counted information items**
-(the other 57 are supporting quotations, kept so no read body is lost and listed separately in the F table);
-**20 ideas**. Five named works were screened in Stage 1: **four were new to the record**, and one
+Counts for the whole step: **45 new sources**, **85 quotation rows of which 25 are counted information items**
+(the other 60 are supporting quotations, kept so no read body is lost and listed separately in the F table);
+**21 ideas**. Five named works were screened in Stage 1: **four were new to the record**, and one
 (Cover–Thomas) was new as a body though its ch. 11 was already credited as S2234-9. The second session added
 seven bodies read in full (Burda, Grassberger 2003, Teahan–Cleary, Ravi–Knight, Zhong et al., Dębowski 2011,
 Miller–Chomsky 1963), two bodies that
@@ -50,6 +50,15 @@ The fifth session added **one** body, a 2025–26 open university course chapter
 (F2252-85): it shows the classical definition and a per-model-order entropy table still being taught and coded
 today, with the word "equivocation" absent from the chapter. Its IACR retry was blocked again by the same
 Cloudflare challenge.
+
+The sixth session (this one) added **one** body, Friedman's 1922 War Department technical paper *The Index of
+Coincidence and its Applications in Cryptanalysis* (S2252-45), with two supporting rows (F2252-86, -87) and one idea
+(I2252-21). It is the earliest classical statistical criterion read here, and it states its threshold as a
+**null-and-signal ratio pair** — expected coincidence ratios .038 for an incorrect assumption against .066 for a
+correct one — rather than as a length, while giving no figure at all for how much text the ratio needs; length
+enters only through the column counts, and the paper's own remedy for unequal counts is a correction factor. Both
+metadata discovery routes were refused again (OpenAlex daily budget exhausted, the arXiv API returning an empty
+body), so this body was reached from the archive catalogue, not from a search.
 
 ## Stage 1 · Duplicate screen and source plan
 
@@ -175,6 +184,15 @@ for the M-209 with monograms, Reeds' U_eff is 491 against 47 (F2252-75). So the 
 verdict at N characters decide" is: it decides what the *judge's* effective redundancy allows at N, and that can be
 an order of magnitude shorter than what the language allows. This is exactly the quantity step 2249 found to be
 miscalibrated in the published judges, and it is measurable for any judge by construction, without any eye input.
+
+The sixth session found the same separation in the other direction, at the founding of the discipline. Friedman's
+1922 paper states its criterion as a null-versus-signal *ratio* — expected coincidence ratios .038 for a wrong
+assumption against .066 for a right one — and calls the right assumption determinable "as soon as" that ratio is
+computed, adding only that more occurrences deserve more reliance (+10 out of 30 is +.33, the same +10 out of 60 is
++.17) (F2252-86, F2252-87). No length appears anywhere in the treatment. So the classical tradition quantifies the
+*separation* and leaves the *length at which the separation is usable* qualitative, and the modern effective-unicity
+work read above is the quantitative completion of exactly that gap. A report that quotes only one of the two
+numbers is quoting half of what both traditions state.
 
 Two smaller additions complete the picture. The redundancy of a *second* language is now measured by the same
 guessing method: Ukrainian gives H_upper = 1.201 bits per character, redundancy 76.4%, with a 95% interval of
@@ -415,6 +433,8 @@ The key/plaintext separation that Stage 5 also asks for is F2252-18 (spurious me
 | S2252-43 | D. Boneh, V. Shoup, *A Graduate Course in Applied Cryptography*, draft 0.5 — [book PDF](https://crypto.stanford.edu/~dabo/cryptobook/BonehShoup_0_5.pdf) | ch. 2 §§2.1–2.2 (pp. 7–12, 21–22: Shannon ciphers, perfect security, Theorem 2.5 and exercise 2.5), plus a whole-document search of all 900 pages for "unicity" and "equivocation". The 900-page remainder is **not** read; nothing is claimed from it |
 | S2252-44 | B. Naskręcki, *Elements of Cryptanalysis*, ch. 13 "Shannon's Theory of Secrecy Systems", open Jupyter-Book course text (Adam Mickiewicz University) — [chapter HTML](https://bnaskrecki.faculty.wmi.amu.edu.pl/crypto/book/part5_information_theory/ch13_shannon_secrecy.html) | whole chapter as served (4,507 text lines): §13.2 definitions, §13.3 Theorems 13.1–13.2, §13.4 the `ShannonAnalyzer` code and its entropy-constant table, §13.5 the four experiments, §13.6 exercises; searched whole for "equivocation" (0 hits) and "limitation/caveat" (0 hits in substance) |
 
+| S2252-45 | W. F. Friedman, *The Index of Coincidence and its Applications in Cryptanalysis*, War Department Technical Paper, 1922 (Internet Archive scan `41761039080018`, OCR text 189,846 bytes) — [item](https://archive.org/details/41761039080018) | the coincidence-test section (pp. 12–13 of the scan) in full: the tabulation of coincidences, the predicted .038/.066 ratios with its two cited technical publications, the "as soon as it is made" claim, and the correction-factor discussion for unequal column lengths. The 14,486-line OCR is rough and the remainder of the paper (revolving-disk and superposition technique) is **not** read; nothing is claimed from it |
+
 ## Information items (F2252-n)
 
 | ID | Source and locus | The passage, and the one point it makes |
@@ -503,14 +523,18 @@ The key/plaintext separation that Stage 5 also asks for is F2252-18 (spurious me
 | F2252-84 | S2252-43, whole-document search of 900 pages | "equivocation" occurs **0** times and "unicity" **1** time, in a passage about verifying IPsec sequence-number unicity at a receiver; the security definitions the book develops are indistinguishability games and an adversary's advantage. The point: the standard modern applied text does not use the length-based measure at all — it replaced "how much text" with "advantage against a named game", so a 2026 claim cannot appeal to modern practice either for or against a unicity number; it has to state which question it is answering. |
 | F2252-85 | S2252-44 Def. 13.4, §13.4 `ENGLISH_ENTROPY_ESTIMATES` | A current course text defines "the unicity distance n₀ … as the minimum amount of ciphertext needed such that the expected number of spurious keys drops to zero", approximated by n₀ ≈ H(K)/D with D = R − r_L, and its code supplies a redundancy per model order — 4.19 (unigram), 3.56 (bigram), 3.0 (trigram), 1.3 ("Shannon's estimate, long-range correlations") — while the word "equivocation" does not occur in the chapter. The point: the zero-expectation definition that the published critiques show is unattainable, and the per-order entropy choice that published derivations flag as a choice, are both still presented as machinery rather than as assumptions — so the textbook form is not merely inherited, it is being re-implemented. |
 
-That is **83 quotation rows from 44 sources**, more than three times the guide's "about 25 items", so the count is
+| F2252-86 | S2252-45 pp. 12–13 | "The ratio of the number of actual coincidences to the total number of possible coincidences is .038 for an incorrect case and .066 for a correct one. This … gives a reliable means of determining the correct assumption as soon as it is made." The same pages then require that "all the totals of coincidences be corrected in order to make proper allowance for the difference in totals due solely to the variation in the number of letters in each column", since a 100-coincidence total spread over six-letter columns means more than the same total over seven-letter columns. The point: the earliest classical decision rule read here is a *ratio pair* — a null value and a signal value — with the decision stated as "as soon as", and length enters only through the counts that have to be normalised; there is no length threshold anywhere in the treatment. |
+
+| F2252-87 | S2252-45, "Index of coincidence" definition pages | The index is defined as (coincidences − noncoincidences) ÷ total occurrences: "it is only reasonable to place more reliance upon a case in which out of 30 occurrences the difference … is +10, than upon a case in which out of 60 occurrences the difference … is also +10", giving +.33 against +.17. The point: the founding statement of the criterion already treats reliability as a property of the *number of occurrences normalised into the statistic* — more material, more reliance — while giving no number at which the reliance becomes a decision. |
+
+That is **85 quotation rows from 45 sources**, more than three times the guide's "about 25 items", so the count is
 split instead of padded. **Counted items: 25.** They are F2252-4, -5, -8, -9, -12, -14, -16, -17, -18, -19, -21,
 -23, -24, -30, -31, -33, -34, -35, -37, -40, -41, -42, -43, -45, -51: the rows the argument actually uses, each
-one passage making one point. The other **58 rows are supporting quotations** (F2252-1, -2, -3, -6, -7, -10,
+one passage making one point. The other **60 rows are supporting quotations** (F2252-1, -2, -3, -6, -7, -10,
 -11, -13, -15, -20, -22, -25, -26, -27, -28, -29, -32, -36, -38, -39, -46, -48, -49, -50, -52, -53, -54, and the
-third session's -55 to -84, plus the fifth session's -85): they are
-kept because each is a read passage that would otherwise be lost, and thirty-one of them (-55 to -85) carry new
-bodies read in the third, fourth and fifth sessions, but they are **not claimed as items** and the argument does not depend
+third session's -55 to -84, plus the fifth session's -85 and the sixth's -86 and -87): they are
+kept because each is a read passage that would otherwise be lost, and thirty-three of them (-55 to -87) carry new
+bodies read in the third to sixth sessions, but they are **not claimed as items** and the argument does not depend
 on any of them
 alone. The item budget was already full at 25 after the second session, which is why the third session's rows are
 supporting: four of them (-58, -65, -66, -75) *revise* the assumption table and the formula discussion rather than
@@ -552,6 +576,7 @@ source. The screen was re-run with the hits opened, which is how the miss was ca
 | I2252-17 | A short-length scaling exponent is not identified separately from the asymptotic rate unless the fit estimates both. | Published power-law fits pin the asymptotic rate to zero because the two-parameter fit does not converge, and the same data cannot exclude a rate near the gambling estimates; derived quantities from the exponent then scatter more widely than the effect they explain. | Written comparison of F2252-79 and F2252-80 with F2252-62 (the 3-versus-1.3 bpc gap). | **Adopted as a caution**: an exponent quoted without its fit's fixed parameters is not a measurement of the short-length redundancy. No computation. |
 | I2252-19 | A verdict about a number of glyphs must name which *kind* of security question it answers, because the modern literature answers a third kind. | If length-identifiability has been dropped from standard teaching in favour of adversary advantage against a game, then "what N glyphs can decide" is a classical question, and modern usage neither supports nor refutes an answer to it. | Written comparison of F2252-84 (zero occurrences of equivocation, one of unicity in 900 pages) and F2252-83 (\|K\| ≥ \|M\| retained as a theorem) with F2252-34/-35 (the critiques), extended in the fifth session by F2252-85 (a current course chapter that still teaches the classical definition). | **Adopted as a writing rule**: state object (key / plaintext class / adversary advantage) *and* tradition; no appeal to modern practice either way. The fifth session narrowed the claim: the *absence* is the standard text's, not modern teaching's. No computation. |
 | I2252-20 | Any later language-redundancy sentence must be per-language and per-register, and the record's own Finnish pair shows why. | The two published Finnish-English bigram figures are 0.072 bits apart, and a word-length or register study moves a Finnish figure by a letter; so a language-level "more redundant" claim is not available from these numbers. | Written comparison of F2250-29 (h2 3.475 vs 3.403, one method) and F2250-26 (unrefereed, internally inconsistent) with S2252-31's sampling interval (1.124–1.467). | **Adopted**: quote the pair with its corpus and method, never as "Finnish is more redundant". Cross-reference to step 2250's credits, not a new source. No computation at any cipher parameter. |
+| I2252-21 | A judge's usable length should be reported as a null/signal *ratio pair* plus the counts it needs, not as a length. | The classical criterion in the founding statistical paper states a null value (.038) and a signal value (.066) and calls the decision available "as soon as" the ratio is computed, with no length figure and a correction factor for unequal counts; modern effective-unicity work then supplies the length that the ratio needs to separate. | Written comparison of F2252-86 with F2252-73 (-75) and the record's own 2249 calibration results. | **Adopted as a reporting rule**: quote the judge's null and signal ratio (measurable without any puzzle input) alongside U_eff, because the ratio is testable on salads while the length is not. No computation at any cipher parameter. |
 
 ## Found, not read
 
@@ -628,8 +653,20 @@ Fifth-session refusals and corrections, 2026-12-02:
   declining was the full item budget, and the fifth session read it as a *supporting* body because what it
   documents is not a derivation but a teaching practice (F2252-85). Corrected here rather than silently.
 
-**Correction to the first session's list.** The item described there as "an Estonian master's thesis on
-statistically authenticating cryptanalytic solutions" is **not a thesis**: the DSpace bitstream is Richard B.
+Sixth-session refusals, 2026-12-02 (both discovery routes, not bodies):
+
+- **`api.openalex.org`** returned a JSON **rate-limit error**: "Insufficient budget. This request has no API key, so it
+  counts against the free daily budget shared by everyone on your network's IP address, and that budget is used up
+  ($0 remaining; resets at midnight UTC)", with `retryAfter` ≈ 44,972 s. This is the same shared-address cause the
+  fourth session recorded, now exhausted rather than merely throttled, so no candidate could be found by search.
+- **`export.arxiv.org/api/query`** returned a **0-byte body** on http this session (403 on https in the fifth). arXiv
+  discovery stays unavailable.
+- The sixth session therefore reached its one body from the **Internet Archive catalogue** (a title+creator query,
+  which answered), not from a bibliographic API. Friedman's paper had not been listed in any earlier session's
+  notes; it was located by asking the archive for the founding paper of the index-of-coincidence tradition that
+  S2252-18, S2252-24 and S2252-36 all apply.
+
+**Correction to the first session's list.** The item described there as "an Estonian master's thesis on statistically authenticating cryptanalytic solutions" is **not a thesis**: the DSpace bitstream is Richard B.
 Shapiro's article *A Brief Guide to the Authentication of Cryptanalytic Claims*, and it is now S2252-26 (partial
 access, flagged). The first session's description of the repository stream as timing out was accurate; the
 guess about what the item was, was not.
@@ -681,11 +718,11 @@ guess about what the item was, was not.
 
 ## Five-line summary
 
-I read forty-four published works on how much information a text carries and on the length at which a cipher
+I read forty-five published works on how much information a text carries and on the length at which a cipher
 stops having more than one reading, from Shannon's 1951 guessing paper through the classical and modern entropy
 estimators, solver benchmarks, one cryptanalysis monograph and one cryptanalysis survey, a 2026 semantic-chunking
-account, four information-theory textbooks, one modern applied-cryptography textbook, and six published critiques
-of the unicity-distance idea.
+account, four information-theory textbooks, one modern applied-cryptography textbook, six published critiques
+of the unicity-distance idea, and Friedman's 1922 War Department paper that founded the index of coincidence.
 The literature agrees that English is strongly redundant (roughly one to one-and-three-quarter bits per character,
 a redundancy near three quarters) but not on the exact figure; the disagreement between texts, methods, model
 orders, priming corpora, genres and cleaning choices is as large as the effects any short-text calculation would
@@ -704,7 +741,8 @@ The most useful published repair replaces the language's redundancy with the red
 attacking method actually uses, which turns 28 letters into 78 for a bigram attack on one cipher and 47 into 491
 for monograms on another, so the length a verdict needs is a property of the judge and can be an order of magnitude
 below the language's; the formula also has a floor of about nineteen letters for *every* legal entropy rate, so its
-gap to measurement cannot be closed by a better estimate of English.
+gap to measurement cannot be closed by a better estimate of English, and the founding statistical paper of 1922
+already preferred a null-versus-signal ratio (.038 against .066) to any length figure.
 Nothing here decodes or scores the eyes, and no formula was evaluated at their parameters; the next step should be
 a written claim template that names its object, alphabet, length-indexed redundancy, judge-specific effective
 length, candidate count and threshold, not a computation.
@@ -720,18 +758,26 @@ length, candidate count and threshold, not a computation.
   **11:20–11:24 UTC**, committing from **11:22 UTC**. Session 5 (this continuation): `date -u` at resume
   **11:24:04 UTC**; re-tried the blocked IACR route and the arXiv API (**11:25–11:27**, both refused), read
   Naskrecki ch. 13 **11:26–11:28**, and closed its reading at **11:28 UTC**.
-- Measured split for the whole step, from `date -u` readings: **reading about 81 minutes** (23 + 30 + 17 + 8 + 3),
-  **writing, revision and checks about 28 minutes**, over five sessions spanning about 105 minutes of wall clock
-  (09:50–11:35 UTC). The three figures do not sum exactly, because fetching, tool calls and waiting are counted
-  only in the wall figure; they are reported as measured rather than rounded up: **neither floor was met — 81
-  measured reading minutes against the guide's 120, and the continuation's 110-minute marker at 11:39 UTC was
-  missed by eleven minutes.** Every session closed its reading early (11:13, 10:52, 11:10, 11:21, 11:28)
-  and the reasons are recorded rather than padded: refused metadata routes (two 429s and one Cloudflare challenge
-  in session 4, one redirect and one 403 in session 5), which are neither reading nor a source, and an ordering
-  that left only paywalled bodies. What the floor protects against did
-  not happen — no abstract-only reading: of 44 bodies opened, 37 were read in full, 6 through every section cited
+- Session 6 (this continuation): `date -u` at resume **11:29:42 UTC**. Two refusals first (**11:30–11:31**: OpenAlex
+  daily budget exhausted, arXiv API 0-byte body), then the archive catalogue query and Friedman's OCR text
+  (**11:31 UTC**), read at the coincidence-test and index-definition pages until **11:36 UTC**, when reading closed
+  to leave the note and checks inside the wall limit. Note revised **11:36 UTC onward**; checks and commit at the
+  time shown in `git log` for this step's continuation commit.
+- Measured split for the whole step, from `date -u` readings: **reading about 87 minutes** (23 + 30 + 17 + 8 + 3 + 6),
+  **writing, revision and checks about 30 minutes**, over six sessions spanning about 112 minutes of wall clock
+  (09:50–11:42 UTC). The three figures do not sum exactly, because fetching, tool calls and waiting are counted
+  only in the wall figure; they are reported as measured rather than rounded up: **the guide's 120-minute reading
+  floor was still not met (87 measured minutes), and the continuation's 110-minute wall marker at 11:39 UTC was
+  missed by three minutes** — sessions 1–5 had closed early, and this one spent two of its minutes on refused routes
+  and needed the remaining ones for the note. Every session closed its reading early (11:13, 10:52, 11:10, 11:21,
+  11:28, 11:36) and the reasons
+  are recorded rather than padded: refused metadata routes (three 429/Cloudflare episodes and, this session, an
+  exhausted daily budget and an empty arXiv body), which are neither reading nor a source, and an ordering that
+  left only paywalled bodies. What the floor protects against did
+  not happen — no abstract-only reading: of 45 bodies opened, 37 were read in full, 7 through every section cited
   (the unread sections are named in the Sources table), and Shapiro through the search rendering only; Boneh–Shoup
-  is the sixth of those, read at one chapter and searched whole, with the unread 890 pages named. The
+  is the sixth of those, read at one chapter and searched whole, with the unread 890 pages named, and Friedman's
+  1922 scan is the seventh, read at its decision pages with the remainder named. The
   remaining candidates were declined for stated reasons, not skipped: two duplicates caught and excluded, ten
   bodies paywalled, rate-limited or unreachable (each recorded with its route), and three already-credited bodies
   deliberately
@@ -746,16 +792,17 @@ length, candidate count and threshold, not a computation.
   Shapiro (partial) → Denning 1982 → Beauchemin–Brassard 1987 (abstract) → Dębowski FMP9 → Dębowski QUALICO 2012 →
   Zabrocki 2005 → Massey (ETH script) → Scheibner–Smith–Bialek 2026 → Lasry (Kassel) → Lavreniuk et al. 2026 →
   Takahira et al. 2016 (journal version) → Lasry CrypTool 2019 → Dębowski JQL review → Dębowski JMLR 2026 →
-  Dębowski Entropy 2021 → Boneh–Shoup draft 0.5 (ch. 2 only) → Naskręcki ch. 13.
+  Dębowski Entropy 2021 → Boneh–Shoup draft 0.5 (ch. 2 only) → Naskręcki ch. 13 → Friedman 1922 (coincidence-test pages).
 
 ## What was kept and why
 
-`generated/gather_2252/` holds the fetched PDFs and HTML — 111 MB after the fifth session (Boneh–Shoup is 6.7 MB; the
-fifth session added 183 kB of course-chapter HTML),
-well under the 1 GiB scratch limit, and nothing was deleted: the earlier sessions' copies are the only local copies
+`generated/gather_2252/` holds the fetched PDFs and HTML — 113 MB after the sixth session (Boneh–Shoup is 6.7 MB;
+the fifth session added 183 kB of course-chapter HTML; the sixth added Friedman's 190 kB OCR text), well under the
+1 GiB scratch limit, and nothing was deleted: the earlier sessions' copies are the only local copies
 of several items, and the third session's 38 MB (Denning's 19 MB book, Lasry's 11 MB monograph and the rest) are
 three bodies that took repeated attempts to reach. The failed fetches (two Cloudflare challenge pages, 5 kB and
-16 kB) were deleted rather than kept, so the directory contains only bodies actually read or searched.
+16 kB) and the sixth session's two refused metadata replies (an 826-byte rate-limit JSON and a 0-byte arXiv body)
+were deleted rather than kept, so the directory contains only bodies actually read or searched.
 `results/gather_2252_20261202/` holds the committed receipts: the manifest with
 hashes and URLs and the small quotation extracts, now including the third session's `denning-unicity.txt`,
 `bb1987.txt`, `debowski-fmp9.txt`, `debowski-qualico.txt`, `zabrocki.txt`, `massey-94.txt`, `llm-entropy.txt`,
@@ -769,7 +816,9 @@ SHA-256, plus the small text extracts used for the quotes (`shannon.txt`, `stins
 `ravi.txt`, `aldarrab.txt`, `zhong.txt`, `kambhatla.txt`, `shapiro-notes.txt`, and the third session's
 `denning-unicity.txt`, `bb1987.txt`, `debowski-fmp9.txt`, `debowski-qualico.txt`, `zabrocki.txt`,
 `massey-94.txt`, `llm-entropy.txt`, `kassel-325.txt`, `ukrainian.txt`, the fourth session's
-`bs-theorem.txt` and the fifth session's `nask-ch13.txt`) so that every quotation above can be
+`bs-theorem.txt`, the fifth session's `nask-ch13.txt` and the sixth session's `friedman.txt`) so that every
+quotation above can be
 re-checked without re-fetching. The PDFs themselves stay in ignored `generated/gather_2252/` and are not
-committed; S2252-26 has no PDF anywhere, which is why its two rows are marked "rendering only".
+committed; S2252-26 has no PDF anywhere, which is why its two rows are marked "rendering only", and S2252-45's body
+is a 190 kB OCR text file that stays ignored with its SHA-256 in `extracts/friedman.sha256`.
 
