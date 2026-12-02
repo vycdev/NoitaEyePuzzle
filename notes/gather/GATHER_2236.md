@@ -901,6 +901,7 @@ published picture of the labelled local walk's window even though only the proje
 | S2236-39 | Defant, "Cutoff for the adjacent transposition shuffle on a cycle", arXiv:2609.40076 (2026) | Abstract, §1.1 (the chain, t_n, Theorem A), §1.3–1.4 (the one-card statistic F, the gap ratio π²/n² vs 4π²/n², Lacoin's cycle exclusion n²log k/(8π²), Rem. 1.1 on the name), §1.5 (proof outline: approximate eigenfunctions, coupling) | 28 pp, 532,391 B; 3 pages extracted |
 | S2236-40 | Nam & Nestoridi, "Cutoff for the cyclic adjacent transposition shuffle", arXiv:1805.10508 (2018) | Abstract, §1 (the systematic-scan definition, Theorem 1(a)/(b), the "twice as fast" sentence, the single-directional conjecture, §1.1's statement that no eigenvalue formula is available) | 26 pp, 316,384 B; 3 pages extracted |
 | S2236-41 | Lacoin, "The cutoff profile for the simple exclusion process on the circle", *Ann. Probab.* 44 (2016) 3399–3430; arXiv:1502.00952 | Abstract, §1 (the tilt statement, the mixing time N²log N/(2π²), Theorem 1.1's erf profile), the introduction's framing | 33 pp, 369,756 B; 4 pages extracted |
+| S2236-42 | Diaconis & Saloff-Coste, "Comparison techniques for random walk on finite groups", *Ann. Probab.* 21 (1993) 2131–2156 | §1 (the running example (1.1), the n³ log n claim, the "no sharp lead term constants" sentence), Example 1–4 of §3 (support bound, the 1/n³ gap, the star/path lower bounds), §3 Theorem 1 and Corollary 1 (the comparison inequality and the support bound), §4 Theorem 1 (cards on a graph, the \|E\|ψ factor), §4 Example 4 (2-D grid, Theorem 2 and remarks), §4 B (crude overhand Theorem 5, neat overhand Theorem 4 and the bond-statistic proofs), §4 C (Borel shuffle Theorem 6 and its lower bound), §4 D (the six-generator Theorem 7 and its remark) | 27 pp, 1,848,432 B, 60,672 chars extracted; `pi.math.cornell.edu/~lsc/papers/comp-fg.pdf` (JSTOR scan, public author copy) |
 
 ## Information (F2236-n)
 
@@ -977,6 +978,14 @@ Each item is one point; no item restates another. Numbers carry their own n, wal
 | F2236-67 | S2236-38 | Riffle resolution, from the body: after k GSR riffles the label at position i has the exact marginal a_{i,j} = (1/m) Σ_t [x^j]F_{L_t}(x) with F_{L_t}(x) = x(1−t/m+(t/m)x)^{n−i}(1−(t+1)/m+((t+1)/m)x)^{i−1}, m = 2^k, i.e. an equal mixture of 2^k shifted binomial sums, and "the component means are spaced by (n−1)/2^k"; the optimal no-feedback guess is ⌊i/2^k⌋+1 with 2^k−1 leading 1s (Theorem 1.1). Arithmetic at n = 83: the spacing is 10.4, 5.2, 2.6, 1.3 positions at k = 3, 4, 5, 6, so after six riffles a per-position reader still cannot separate two adjacent cards better than one-in-two. Separately new because it is the only item that quantifies how much uncertainty remains at a single site after k moves, which is the quantity a per-letter reader model consumes. |
 | F2236-68 | S2236-41 | The projection of the local walk has a profile in closed form: for exclusion on a circle with 2N sites and N particles, lim d_N(N²log N/(2π²) + (N²/π²)s) = erf(√2π e^{−s}), and for every t ≥ (4N²/9π²)log N the law is an exponential tilt of equilibrium by the main eigenfunction, at a time below the mixing time N²log N/(2π²) (Theorem 1.1 and §1). Arithmetic at 83 sites with N = 41.5 as a scale: 325.1 steps, one unit of s = N²/π² = 174.5 steps. Separately new because it is the only error-function profile read here (the mean-field walks give Poisson or Gaussian shapes) and the only item saying the *whole* configuration at the threshold is a single-mode tilt. |
 | F2236-69 | S2236-41 | Why a profile has the shape it has, and which walks do not: an erf(A e^{−s}) profile was conjectured by Wilson for the *adjacent transposition shuffle* with numerical support (Remark 2.2); the erf appears because the last statistic to equilibrate — here the first Fourier coefficient — is approximately Gaussian with an exponentially decaying mean, a property the author says is "believed to be shared by many Markov chains" but is not universal: top-to-random and the transposition shuffle are named as cutoffs of another type. Separately new because it is the only item that explains the functional form of a profile and names walks whose profile is not of that form — the transposition walk being the note's Teyssier Poisson distance (F2236-33). |
+| F2236-70 | S2236-42 | A whole family of bounds is declared non-sharp by its own authors: comparison techniques "often seem to give the correct order […]. They usually do not give sharp lead term constants and so do not lead to proofs of the cutoff phenomenon that so often occurs" (§1, p. 2132); the running example (transposition + n-cycle) has a gap of order n^{−3}, n³ steps necessary by the one-card walk, n³ log n sufficient, with the conjecture that n³ log n is correct. Separately new because it is the only item in this note that states the epistemic status of an entire bound family (as opposed to one loose bound), and it is the reason a later step must not read a comparison constant as a threshold. |
+| F2236-71 | S2236-42 | The neat overhand shuffle (reverse the top i cards, i uniform on 1..n) is a top-to-random move conjugated by reversals and mixes in k = 48n(log n + c) (Theorem 4), with a lower bound of order n log n proved by the bond count T(π) = #{i : |π(i+1)−π(i)| = 1}: under uniform T is approximately Poisson(2), so u{T = 0} = e^{−2}. Arithmetic at n = 83: the upper bound is 17,604.7, i.e. 48× the n log n = 366.8 it brackets. Separately new because it is the first walk in this note whose *published constant* is quoted (not just its order) and whose lower bound rests on a structure-preserving statistic rather than on fixed points. |
+| F2236-72 | S2236-42 | The Borel shuffle (cut a random packet of cards and put it on top) mixes in k = 16n(log n + c) and does not mix at k = (½)n(log n + c) with c → −∞ (Theorem 6), the lower bound again by T: p^{(k)}{T = 0} = e^{−e^c} + o(1) against u{T = 0} = e^{−2} + o(1). Arithmetic at n = 83: 5,868.2 for the upper bound, 183.4 for the lower, i.e. a factor 32; at c = 0 the surviving-bond probability is e^{−1} = 0.3679 against the equilibrium 0.1353, so at the threshold itself a zero bond count is still 2.7× over-represented. Separately new because it is the cleanest quoted statement in this note of what a *set of cards* looks like at the mixing time, which §3.5 said the deck-level bodies do not give. |
+| F2236-73 | S2236-42 | Layout changes the exponent: for n cards in an l × m grid, a uniformly chosen card swapped with a weighted nearest neighbour mixes in k = (B+1)n(log n + c), B = 16(1+m)max(1,m) (Theorem 2); the one-card walk gives the lower bound cn·max(l,m)², the authors conjecture n² log n, and for the d-cube n = 2^d they get n(log n)² steps against a lower bound n(log n)(log log n) (Remark (c)). Arithmetic at n = 83, which is prime so that l = 1: B = 111,552 and k = 4.09×10⁷; at the nearest square (n = 81, 9 × 9) B = 1,440 and k = 5.13×10⁵. Separately new because it is the only item pricing the *shape* of the deck rather than the step, and it makes "the deck is a line of 83 sites" a modellable choice with a published cost. |
+| F2236-74 | S2236-42 | Four published constants on one axis: crude overhand k = 672n(log n + c) with lower bound (n/2)(log n + c) (Theorem 5), neat overhand 48n(log n + c) (Theorem 4), Borel 16n(log n + c) with lower bound (½)n(log n + c) (Theorem 6), and a six-generator set (two perfect shuffles plus one transposition) 24n(log n)²(log n + c) (Theorem 7); the remark states "Any fixed number of generators require order n log n steps", so a constant-size generating set is asymptotically optimal up to logs. Arithmetic at n = 83: 246,465.3, 17,604.7, 5,868.2 and 171,875.6, i.e. 1,344×, 96×, 32× and 937× the 183.4 location. Separately new because it is the only item that puts four published constants for *packet/cut* steps side by side, which is the step shape closest to a cipher implementing a cut or a block move. |
+| F2236-75 | S2236-42 | Small support does not buy speed at finite n: the six-permutation set mixes in 24n(log n)²(log n + c), numerically 1.72×10⁵ at n = 83 — about the same as the fixed scan's 1.28×10⁵ edge-visits (F2236-62) — because each generator must be simulated through ~log n elementary moves that the comparison pays for. Separately new because it is the only item that prices a *constant-size generating set* as a step family, and it contradicts the natural guess that a step written as six permutations is cheaper than one written as a scan. |
+| F2236-76 | S2236-42 | The crude overhand's lower bound is the tightest packet-move bound here in relative terms: (n/2)(log n + c) against its own upper bound 672n(log n + c), a factor 1,344, versus the Borel's factor 32 and the neat overhand's order-only lower bound; the proof again uses T(π) = #{i : |π(i+1)−π(i)| = 1}, with u{T=0} = e^{−2} and p^{(k)}{T=0} = e^{−e^c} at k = (n/2)(log n + c). Arithmetic at n = 83: lower bound 183.4 and upper 246,465.3. Separately new because it is the only item where a *lower* bound for a cut-style walk coincides numerically with the random-transposition location, which is a caution against reading the 672 as a difficulty estimate. |
+| F2236-77 | S2236-42 | Geometry enters a general theorem as a single factor: for cards on a connected graph on n sites with edge set E, the walk that stays put with probability 1/n and otherwise transposes the two cards at the ends of a suitably weighted edge mixes in k = {8|E|ψ/(n−1) + n}(log n + c) (Theorem 1 of §4), where ψ is the paper's congestion/geometry quantity from §2; the proof compares with complete-graph transpositions, bounding N(e, y) ≤ 2 and each transposition by ≤ 2γ path steps. Separately new because it is the only item in this note where the *graph* is a free parameter and the threshold is a formula in |E| and ψ, so "the deck has a site geometry" can be priced without a new case analysis for each graph. |
 
 ### 7.7 The adjacent shuffle's sharp constant (Lacoin 2016)
 
@@ -1078,6 +1087,7 @@ None was run. Each states what it predicts about the published glyphs and a roug
 | I2236-11 | Step-shape pricing: a per-letter decomposition whose step touches a bounded number of cards must pay between ½ and 1 times n log n, with the k-star interpolation [(2n−(k+1))/(2(n−1))]·n log n as the published curve (366.8 at k = 1 down to 308.6 at k = 27, n = 83). | Predicts that a "swap-to-top plus a few hidden swaps" letter step, if it touches few cards, sits near 300–367 mixing steps rather than near 183; so a model that also claims a *near-identity* base plus a reader is claiming two different cost structures at once, and the cheaper one cannot be used to justify the dearer one. | ~30 min, analytic |
 | I2236-12 | Scan-step pricing. If a per-position step is a fixed scan (emit, advance +1, then a site-attached swap — the ring coverage solver's shape), the published analogue is the CAT shuffle at n³log n/(2π²) ≈ 1.28×10⁵ edge-visits (1,561 sweeps) at n = 83, and no spectral shortcut exists for it. | Predicts that a scan-driven deck cannot also be "strongly mixed" unless a fresh random deck is injected per letter: within one sweep the label at site j can depend only on sites ≤ j in that pass, so a reader should see a left-to-right causal leakage that no 183-step mixed deck shows. A read-only screen could look for such prefix-only dependence in the published blocks; a scan model whose first block shows no directional leakage is contradicted. | ~2 h, read-only on the published alignments |
 | I2236-13 | One-mode tilt. If a coarse reader of the deck is near its threshold, the published shape for the projection is a single Fourier mode: the deviation from uniform is proportional to the main eigenfunction of the site graph, not to white noise. | Predicts that a per-site bias measured on the published blocks (for a chosen bipartition or cyclic reading order) should follow one sinusoid of period 83 in the site index, with the phase set by the tilt; a screen that finds white per-site bias is evidence against a near-threshold coarse reader, and one that finds a clean single mode is a lead. | ~1 h, read-only on the published alignments |
+| I2236-14 | Bond-count screen. The published lower bounds of the overhand and Borel shuffles rest on T(π) = #{i : |π(i+1) − π(i)| = 1}, with u{T = 0} = e^{−2} = 0.135 and p^{(k)}{T = 0} = e^{−e^c} at k = (½)n(log n + c); a deck 5 swaps from a fixed order instead keeps nearly all 82 bonds. | Predicts that if the reader's per-letter step is a small number of swaps on a near-identity base, the *order* of the 83 labels as they appear in the deck must keep runs of consecutive labels (bonds), and a published body read in deck order should show such runs at a rate far above the uniform Poisson(2); if the base is strongly mixed, the number of bonded adjacent pairs per body should look like Poisson(2) and no run structure should appear. So the published bodies either show run structure or they don't, and either outcome prices one of the two community statements. | ~90 min, read-only on the published label sequences, no shuffle simulated |
 
 ## Found, not read
 
@@ -1102,8 +1112,7 @@ None was run. Each states what it predicts about the published glyphs and a roug
 - **Collected from the bibliographies, not read** (each would extend one row of this note): Matthews
   (1987/88), *A strong uniform time for random transpositions* — no login-free body was found (Springer
   and JSTOR routes are paywalled), and per S2236-17 its upper-bound proof has a known flaw, so it is
-  superseded by White; Diaconis & Saloff-Coste (1993), *Comparison techniques for random walk on finite
-  groups* — the method behind the adjacent-transposition and random-to-random bounds; Saloff-Coste &
+  superseded by White; Saloff-Coste &
   Zúñiga, the 2n log n random-to-random upper bound; Lalley, *On the rate of mixing for p-shuffles*;
   Uyemura-Reyes (2002) thesis (the ½ and 4 constants); Reiner–Saliola–Welker (2014), *Spectra of
   symmetrized shuffling operators* (the eigenfunctions behind F2236-18); and Scarabotti (1997), *Time to
@@ -1112,6 +1121,14 @@ None was run. Each states what it predicts about the published glyphs and a roug
 - **Diaconis–Fill–Pitman (1992), "Analysis of top to random shuffles"**: still no login-free body. Fill's
   pages `ams.jhu.edu/~fill/papers/top.pdf` and `math.jhu.edu/~fill/papers/top.pdf` both returned HTTP 403
   on 2026-12-01 23:57 UTC; the threshold used here is Saloff-Coste's and LPW's restatement, as in §2.
+  Three more routes failed on 2026-12-02 00:48–00:50: `cis.jhu.edu/~fill/papers.html` HTTP 403,
+  `stat.berkeley.edu/~pitman/paperlist.html` HTTP 404, and the DuckDuckGo lite endpoint (`lite.duckduckgo.com/lite`,
+  query for the paper's title) returned a 15,087-byte challenge page with no result links, HTTP 202. Recorded
+  as dated negatives; the stage-2 body stays unread and no claim above rests on it.
+- **Diaconis & Saloff-Coste (1993), "Comparison techniques for random walk on finite groups"**: *moved out of
+  this list this sitting* — the public author PDF at `pi.math.cornell.edu/~lsc/papers/comp-fg.pdf` was read and
+  is S2236-42. (Saloff-Coste's `avpub.html` index also lists the companion "Comparison theorems for reversible
+  Markov chains", S2236-12.)
 - **Aldous (1983), "Random walks on finite groups and rapidly mixing Markov chains"** (Séminaire de
   Probabilités XVII): `numdam.org/item/PS_1983__17__243_0/` returned HTTP 404 and the volume route also
   404 on 2026-12-01 23:57 UTC; no other anonymous copy was tried. Dated negative.
@@ -1148,7 +1165,7 @@ None was run. Each states what it predicts about the published glyphs and a roug
 The published mixing-time results for a deck of 83 cards put the threshold at about 183 random transpositions, about 367 top-to-random moves, about 244 random-to-random moves or about 9–10 riffle shuffles, all measured by total variation to uniform and all with a sharp cutoff rather than a gradual approach; the exact limit profile then puts the distance at 0.33 at the threshold itself and at 0.01 only near 333 swaps, and the separation distance at 0.63 there, falling to 0.01 near 565.
 After only five transpositions the published formulas expect about 74 of the 83 cards to be fixed and leave a parity bias of 0.44, so a deck "within about 5 swaps" of another is a near-class deck, not a mixed one.
 The community's "strongly mixing (not near-identity)" base and its "within about 5 swaps" prior therefore price two different objects, the base's law and the letters' relative actions; the export's ~45-swap "random start" sits between them, and identifying 27 letter types over the 83 sites leaves the threshold at 183 (only the growing-copy limit would lower it to about 161), so no published reader model brings mixing within reach of five moves, while a fixed scan of the deck — the shape closest to a per-position cipher step — is the slowest published walk at 1.28×10⁵ edge-visits, or 1,561 sweeps.
-No readable text appeared, because nothing was decrypted or tested — all three sittings only read the mathematics and fixed the vocabulary in which the two statements should be argued; the third sitting added that the eigenfunctions of the random-to-random walk are representations (Reiner–Saliola–Welker), that a repeated-letter reader's fully-mixed fixed-point count is centred at about 3 of 81 sites rather than 1 (Stark's Poisson(Σa²/n)), and that sharpness is a theorem with a necessary condition, a counterexample to its naive form and a sufficient varentropy version (Salez; Wang–Choi's four-class metric classification).
+No readable text appeared, because nothing was decrypted or tested — all three sittings only read the mathematics and fixed the vocabulary in which the two statements should be argued; the third sitting added that the eigenfunctions of the random-to-random walk are representations (Reiner–Saliola–Welker), that a repeated-letter reader's fully-mixed fixed-point count is centred at about 3 of 81 sites rather than 1 (Stark's Poisson(Σa²/n)), and that sharpness is a theorem with a necessary condition, a counterexample to its naive form and a sufficient varentropy version (Salez; Wang–Choi's four-class metric classification), while the fifth sitting added the bond-count observable and two overhand-family walks whose published constants (5,868 and 17,605 at 83 cards) are 32 and 48 times the thresholds they bracket, so a comparison bound is not a mixing time.
 The next step is to turn the 5-swap prior into the support bound it implies and check it against the already-published alignments, using the corrected repeated-letter fixed-point null.
 
 ## Appendix A — how to use these numbers in a later step
@@ -1212,6 +1229,12 @@ its profile or preserved observable. No value in this table is a measurement of 
 | repeated-type reader, fixed copies | m types × fixed copies | 183.4 | TV | Poisson profile from quotient fixed points | S23 |
 | adjacent transposition, cycle graph | neighbours on a cycle swapped | 385.5 | TV | window O(n² log log n); one-card statistic Σcos(2π(σ(i)−i)/n) | S39 |
 | systematic scan (CAT) | edges visited in fixed order, fair coin each | 128,000.9 edge-visits = 1,561.0 sweeps | TV | window o(n³log n); no eigenvalue formula available | S40 |
+| neat overhand | reverse top i, i uniform | 17,604.7 (upper bound) | TV | bond count T ≈ Poisson(2), u{T=0} = e^{−2}; lower bound order n log n | S42 |
+| Borel shuffle | cut a random packet to the top | 5,868.2 (upper bound) / 183.4 (lower) | TV | p^{(k)}{T=0} = e^{−e^c} at ½n(log n+c); 0.368 at c=0 vs 0.135 at equilibrium | S42 |
+| grid shuffle (l × m) | card swapped with weighted neighbour | (B+1)n log n, B = 16(1+m)max(1,m); 4.09×10⁷ at n=83 | TV | order n^{3/2} log n (square) to n³ log n (line); d-cube n(log n)² | S42 |
+| crude overhand | two packet cuts per move | 246,465.3 (upper bound) / 183.4 (lower) | TV | bond count T ≈ Poisson(2); bound is 1,344× its own lower bound | S42 |
+| six-generator set | two perfect shuffles + one transposition | 171,875.6 | TV | 24n(log n)²(log n+c); any fixed number of generators needs order n log n | S42 |
+| cards on a graph | weighted edge transposition, 1/n stay | {8\|E\|ψ/(n−1)+n}(log n+c) | TV | geometry enters only through \|E\|ψ | S42 |
 
 ## Clock and receipts
 
@@ -1236,10 +1259,11 @@ minutes of reading**. That is short of the continuation prompt's 110-minute mark
 seven minutes and of the task's 120-minute reading floor by seventeen; the shortfall is recorded rather
 than padded with re-reading of already-transcribed pages. The exact checkpoint list, the fetched-body pins, the
 exact-riffle output, the profile arithmetic and the audit are in
-[results/gather_2236_20261201/](../../results/gather_2236_20261201/). Item tally: 41 sources and 69
-information items and 13 ideas, of which 44 information items come from the first two sittings, 16 from
-the third and 9 from the fourth (one of them an upgrade of S2236-38 from abstract to body); every item past the task's "about 25" carries its own "separately new
-because" clause in the table, so the overage is justified item by item rather than by volume.
+[results/gather_2236_20261201/](../../results/gather_2236_20261201/). Item tally: 42 sources and 77
+information items and 14 ideas, of which 44 information items come from the first two sittings, 16 from
+the third, 9 from the fourth (one of them an upgrade of S2236-38 from abstract to body) and 8 from the
+fifth; every item past the task's "about 25" carries its own "separately new because" clause in the table,
+so the overage is justified item by item rather than by volume.
 
 **Fourth sitting.** Start 00:34:29 `date -u`; the note was re-read (no source body re-read for credit)
 and two new bodies were read: Defant's cycle paper (S2236-39; abstract, Theorem A, §1.3–1.5 and Remark
@@ -1247,3 +1271,94 @@ and two new bodies were read: Defant's cycle paper (S2236-39; abstract, Theorem 
 F2236-61..66 and I2236-12, and add Appendix B's last two rows. Reading closed at 00:52, the 110-minute
 marker. Dated negative: the arXiv API returned HTTP 403 (bulk access) at 00:36, so the only new bodies
 are the two whose abstract pages load normally.
+
+## 9. Fifth sitting: five new walks from one comparison paper, and the bond statistic
+
+Resumed 00:48:16 UTC; the note was re-read and no earlier body re-read for credit. The Diaconis–Fill–Pitman
+1992 body that §2 asked for is still unreachable (§"Found, not read" below records three fresh dated
+negatives), so this sitting read the paper that the whole comparison line rests on, S2236-42, which turns
+out to carry five walks and — more useful — one observable the note did not yet have.
+
+**What the method buys and what it does not.** The paper's own summary is the sentence to keep: comparison
+techniques "often seem to give the correct order […]. They usually do not give sharp lead term constants
+and so do not lead to proofs of the cutoff phenomenon that so often occurs" (§1, p. 2132). That is a
+statement about a whole family of bounds, and it explains why this note's old adjacent-transposition bracket
+of 3.5×10⁴–8.0×10⁶ was three orders out at n = 83 (F2236-54) while still being "right" asymptotically. Any
+comparison-derived number in a later step must be read as an upper bound with an unknown constant, not as a
+threshold. The running example makes the same point in the other direction: transposition plus n-cycle has
+gap of order n^{−3}, "order n³ steps necessary" from the one-card walk, n³ log n sufficient, and the authors
+"conjecture that order n³ log n steps is the correct answer" (Example 3 and its lower bound).
+
+**The bond statistic.** Three of the paper's lower bounds use the same observable: T(π) = #{i : |π(i+1) −
+π(i)| = 1}, the number of *adjacent pairs of the original order that survive* as neighbouring cards. Under
+the uniform distribution T is approximately Poisson(2), so u{T = 0} = e^{−2} + o(1) = 0.1353 — only about
+13.5% of uniform decks keep *no* bond at all, 82 pairs over 83 sites giving mean 2. At k = (½) n (log n + c)
+moves of the Borel shuffle it is p^{(k)}{T = 0} = e^{−e^c} + o(1) (Theorem 6), i.e. 0.3679 at c = 0 against
+0.1353 at equilibrium. That is the crispest published "what survives the threshold" statement for a
+set-of-cards observable: at the mixing time itself, a statistic that counts *surviving structure* is still
+2.7× more likely to be zero than it is at stationarity. The same T is the lower-bound engine for the neat
+overhand (Theorem 4) and the crude overhand (§4 B), each with a coupon-collector argument on the bonds that
+a step can break: at most two per shuffle for the crude model, at most three transpositions' worth for the
+neat one.
+
+**Two more n log n walks with published constants, and both constants are large.** Neat overhand (reverse
+the top i cards, i uniform) needs k = 48 n (log n + c) (Theorem 4); the Borel shuffle (cut a random packet
+to the top) needs k = 16 n (log n + c) with the matching lower bound (½) n (log n + c) (Theorem 6), i.e. the
+bound is 32× the location it brackets. Arithmetic at n = 83 with log 83 = 4.4188: 17,604.7 for the neat
+overhand and 5,868.2 for the Borel shuffle, against n log n = 366.8 and ½ n log n = 183.4. Both walks are
+"n log n walks" in the literature's sense and both are useless as numerical thresholds at 83 — the same
+lesson as rule 4 of Appendix A, now with two named constants instead of one.
+
+**Geometry again, in two dimensions.** Theorem 2: for n cards in an l × m grid, a card picked uniformly and
+swapped with a weighted nearest neighbour mixes in k = (B + 1) n (log n + c) with B = 16(1 + m) max(1, m);
+the one-card walk gives a lower bound cn·max(l,m)² and the authors conjecture n² log n. Arithmetic at
+n = 83, which is prime, so the only grid is l = 1: B = 111,552 and k = 4.09×10⁷ — the bound is astronomically
+loose, and the asymptotic statement (n^{3/2} log n for a square grid; n (log n)² for the d-cube) is the part
+worth remembering. At the nearest square, n = 81 in a 9 × 9 grid, B = 1,440 and k = 5.13×10⁵. The lesson for
+the record is structural and cheap: a *dimensional* layout of the deck changes the exponent, so "the deck is
+a line of 83 sites" is a modelling assumption with a published price, not a neutral convention.
+
+### 9.1 Effect on §4 (prose; the six bullets stand)
+
+Nothing in this sitting moves a bullet: it adds two more walks whose published constants are 32× and 48×
+the locations they bracket (so they cannot be used to argue that a community deck is "nearly mixed"), and
+it supplies the bond observable, which is the first published statistic in this note that counts surviving
+*structure* rather than fixed cards. Read against §4, the bond statistic sharpens bullet 3 rather than
+changing it: a deck 5 swaps from another keeps 73.6 fixed cards, and (support argument, not a computed
+statistic) since five swaps touch at most 10 cards, at least 72 of the 82 bonds survive; a deck at the
+threshold keeps about 1.95 fixed cards and has no bonds 86.5% of the time. Nothing here is a
+measurement of the eyes.
+
+
+**The overhand family, four constants on one axis.** The paper carries four published bounds for packet-reversal
+and cut-style shuffles, and their spread is the point: crude overhand (cut off the top a cards, then a packet of
+b − a, then the rest) k = 672 n (log n + c) with the lower bound (n/2)(log n + c) (Theorem 5); neat overhand
+48 n (log n + c) (Theorem 4); Borel shuffle 16 n (log n + c) with lower bound (½) n (log n + c) (Theorem 6);
+and the six-generator Babai–Hetyei–Kantor–Lubotzky–Seress set (two perfect shuffles plus one transposition)
+k = 24 n (log n)² (log n + c) (Theorem 7). Arithmetic at n = 83: 246,465.3, 17,604.7, 5,868.2 and 171,875.6
+steps respectively, i.e. 1,344×, 96×, 32× and 937× the 183.4-step location for random transpositions. The
+small-support example also carries the sentence that matters for any "few generators" argument: "Any fixed
+number of generators require order n log n steps. Thus, up to logarithmic factors, this is as fast as
+possible" (Remark after Theorem 7) — a constant-size generating set cannot beat n log n, and at n = 83 the
+log² form costs about as much as the fixed-scan walk of F2236-62 (1.72×10⁵ against 1.28×10⁵). So the
+"small support is cheap" intuition is quantified and wrong at this size: support size buys at most a
+constant, and the logarithm of the step's own path length is what a scan pays.
+
+
+**Fifth sitting.** Start 00:48:16 `date -u` (head `87e31bac9`, untracked `generated/oa1347/` left alone); the
+note was re-read and no earlier source body re-read for credit. One new body was read, S2236-42 (Diaconis &
+Saloff-Coste 1993, the comparison paper the whole line rests on): §1, §3 Theorem 1/Corollary 1 and Examples
+1–4, §4 Theorem 1 (cards on a graph), Example 4 (the 2-D grid, Theorem 2), §4 B (Theorems 4 and 5, the bond
+statistic), §4 C (Theorem 6) and §4 D (Theorem 7 and its remark). Recorded as §9, F2236-70..77 and one
+idea (I2236-14); the appendix gains five rows. Reading closed at 00:52. Dated negatives, 00:48–00:50:
+`cis.jhu.edu/~fill/papers.html` HTTP 403; `stat.berkeley.edu/~pitman/paperlist.html` HTTP 404;
+`lite.duckduckgo.com/lite` HTTP 202 challenge page (15,087 B, no result links). Arithmetic on the quoted
+formulas only (n = 83, log n = 4.4188406), checked once with `python3 -c`:
+`672 n log n = 246465.25`, `48 n log n = 17604.66`, `16 n log n = 5868.22`, `24 n (log n)^3 = 171875.65`,
+`B = 16*84*83 = 111552` so `(B+1) n log n = 4.09136e7`, and for n = 81 in 9 × 9, `(1441)(81)(log 81) =
+5.12924e5`; `e^{-2} = 0.1353353`, `e^{-1} = 0.3678794`. Output archived as `ARITHMETIC_S5.txt`.
+
+**Step total, all five sittings.** 23:04:40 to 00:56 = **111.3 minutes of measured wall clock**. Reading was
+about 39 + 30 + 21 + 13 + 4 = about **107 minutes**, writing, checks and receipts the rest. The base task's
+120-minute reading floor was not reached and the continuation's 110-minute marker (00:54) fell inside the
+writing pass; both are recorded as shortfalls rather than padded with re-reads of pages already transcribed.

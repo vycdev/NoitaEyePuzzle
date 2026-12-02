@@ -1,0 +1,17 @@
+Arithmetic on quoted formulas only (fifth sitting, 2026-12-02 00:52 UTC).
+No shuffle simulated; nothing computed about the eye bodies.
+n = 83, log n = 4.418840607796598  (natural log)
+
+Diaconis & Saloff-Coste 1993 (S2236-42), constants evaluated at n = 83:
+  672 n log n  = 246465.25374046306   (crude overhand, Thm 5, upper bound)
+   (n/2)(log n + c) at c=0 = 183.3818852235588  (Thm 5 lower bound, Thm 6 lower bound)
+  48 n log n   = 17604.660981461646  (neat overhand, Thm 4)
+  16 n log n   = 5868.220327153883   (Borel shuffle, Thm 6)
+  24 n (log n)^3 = 171875.64590757113 (six generators, Thm 7: 24n(logn)^2(logn+c))
+  672nlogn / 183.3819 = 1344.01 ; 48nlogn/183.3819 = 96.0 ;
+  16nlogn/183.3819 = 32.0 ; 24n(logn)^3/183.3819 = 937.26
+  grid Thm 2: B = 16(1+83)*83 = 111552, (B+1)*83*log83 = 40913598.88468732
+              n = 81 in 9x9: B = 16*10*9 = 1440, 1441*81*log(81) = 512924.49978252174
+  bond statistic: u{T=0} = exp(-2) = 0.1353352832366127
+                  at k = (1/2)n(log n + c), c=0: exp(-1) = 0.36787944117144233
+                  ratio 2.718281828459045 (e)

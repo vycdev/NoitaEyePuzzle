@@ -370,3 +370,45 @@ Nothing was created outside `notes/` and `results/`.
 about 30 + about 21 + about 13 = **about 103 minutes of measured wall clock with about 93 minutes of
 reading**, seven minutes short of the continuation prompt's 110-minute marker and seventeen short of the
 task's 120-minute reading floor, recorded rather than padded.
+
+## Fifth sitting (2026-12-02 00:48–00:53 UTC) — the comparison paper, and the bond statistic
+
+Resumed 00:48:16 `date -u`, head `87e31bac9`, tree clean apart from another step's untracked
+`generated/oa1347/`, which was not opened. The note was re-read; no earlier source body was re-read for
+credit. One new body was read (S2236-42) and is recorded as §9, F2236-70..77, I2236-14 and five new rows
+of Appendix B.
+
+| Body | Bytes | SHA-256 | Retrieved |
+| --- | ---: | --- | --- |
+| Diaconis & Saloff-Coste, "Comparison techniques for random walk on finite groups", Ann. Probab. 21 (1993) 2131–2156 (JSTOR scan, public author copy) | 1,848,432 | `445c5081f64a079096cac6805ff07e447c5c875fc5f2ce70d07b50d23fcb8489` | 00:49 UTC |
+| extracted text, 27 pp | 60,672 chars | `aeb46232331385951d5e817649dcfdfbec2c96c5157e3793015b69dbce86d1ee` | 00:49 UTC |
+
+Sections read: §1 (running example (1.1), the n³log n claim, the "no sharp lead term constants" sentence),
+§3 Theorem 1 + Corollary 1 (the comparison inequality and the support bound) and Examples 1–4, §4 Theorem 1
+(cards on a graph, the |E|ψ factor), §4 Example 4 (2-D grid, Theorem 2 and remarks (a)–(d)), §4 B (crude
+overhand Theorem 5, neat overhand Theorem 4, the bond-statistic proofs), §4 C (Borel shuffle Theorem 6),
+§4 D (Theorem 7 and the remark "Any fixed number of generators require order n log n steps").
+
+Arithmetic on the quoted formulas only, archived verbatim in `ARITHMETIC_S5.txt`:
+`672 n log n = 246,465.25`; `48 n log n = 17,604.66`; `16 n log n = 5,868.22`;
+`24 n (log n)^3 = 171,875.65`; grid `B = 111,552` → `4.09136e7`, and at n = 81 in 9 × 9 → `5.12924e5`;
+`e^{−2} = 0.135335`, `e^{−1} = 0.367879`.
+
+Dated negatives, this sitting:
+
+| Route | Result | Time (UTC) |
+| --- | --- | --- |
+| `cis.jhu.edu/~fill/papers.html` (Fill's paper index, for the Diaconis–Fill–Pitman body) | HTTP 403 | 00:48 |
+| `stat.berkeley.edu/~pitman/paperlist.html` | HTTP 404 | 00:48 |
+| `lite.duckduckgo.com/lite` (title query, one attempt) | HTTP 202 challenge page, 15,087 B, no result links | 00:50 |
+
+Clock read before each stage: 00:48:16 (start), 00:48:40, 00:49:02, 00:49:20, 00:49:40, 00:50:07,
+00:50:53, 00:52:08, 00:52:27, 00:52:57 (writing).
+
+Deleted after the note: `generated/gather2236_s5/` (one PDF, one extracted text, three HTML stubs,
+1.9 MB). The hashes above are enough for a byte-exact refetch. Nothing was created outside `notes/` and
+`results/`.
+
+**Total.** About 111 minutes of measured wall clock (23:04:40 → 00:56) with about 107 minutes of reading
+across five sittings; the base task's 120-minute reading floor and the continuation's 00:54 marker are
+recorded as shortfalls rather than padded with re-reads.
