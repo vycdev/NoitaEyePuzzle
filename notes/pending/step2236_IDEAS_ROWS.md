@@ -9,7 +9,13 @@ limit profile still at 0.33 at the 183rd swap and only 0.01 near the 333rd, whil
 move it to 122 or n log n/k. Nothing was decrypted, simulated or tested; the reading says the community's
 "within about 5 swaps" prior describes a near-class deck (about 74 of 83 cards still fixed, parity bias
 0.44), that the final report's "strongly mixing base" is a hundreds-of-moves claim, and that no published
-reader model — not even identifying 27 letter types over 83 sites — brings the threshold near five moves.
+reader model — not even identifying 27 letter types over 83 sites — brings the threshold near five moves. A later sitting added the shape behind that number: the total-variation limit profile is a Poisson distance
+that stands at 0.33 at the cutoff, separation sits at 0.63 there, sharpness is a theorem with a necessary
+condition and a published counterexample, and the published reader models either leave the threshold at 183
+(fixed-multiplicity repeated types) or lower it to half of 83 times the log of the number of followed cards
+(136.8 at 27 cards) but never below about 137. That sitting also corrected the fixed-point null for a
+repeated-letter reader (the fully mixed count is centred near 3 of 81 sites, not 1) and replaced the
+adjacent-transposition bracket by the sharp 1,542 steps at 83 cards.
 
 ## Tier 1 rows
 
@@ -23,3 +29,6 @@ reader model — not even identifying 27 letter types over 83 sites — brings t
 | 2236-6 | The near-class family is not excluded by an information count | The radius-5 ball is ~51 bits per letter, so 27 letters give ≤ ~1,380 bits, enough to contain keys consistent with the record's ~767 effective bits | Compare the near-class parameter count with the ciphertext-only budget | UNTESTED | log₂ 2.303×10¹⁵ = 51.03; 27 × 51.03 = 1,377.8 bits |
 | 2236-7 | TV-to-uniform cannot rank a 5-swap base above a 45-swap base | Both are at TV 0.9999 from uniform and about 1 from each other, so a rank claim by TV alone over-claims; if 45 is a step count, the aligned pairs should show about 28/83 fixed-card excess | Read-only arithmetic on Bell's marginal against the 246 published alignments; no Eye statistic beyond the claimed fixed-point excess | UNTESTED | TV(5) = 1.0000, TV(45) = 0.9999, TV(183) = 0.3298; E[fixed] = 28.4 at k = 45 |
 | 2236-8 | A near-class deck at the cutoff still has a worst-case outlier | At TV 0.33 the separation is 0.63, so one specific deck is ~1.6× more likely than uniform; the most disagreeing aligned pair should sit in the far tail of the 246-pair disagreement distribution | Read-only: count disagreeing labels per aligned pair and compare to the profile's separation at the stated k | UNTESTED | separation 0.632 at k = 183.4, 0.1 at k ≈ 370, 0.01 at ≈ 565 |
+| 2236-9 | A repeated-letter reader's fully-mixed fixed-point count is Poisson(Σa²/n) ≥ Poisson(1), not Poisson(1) | A candidate key's fixed-site excess must exceed about Σa²/n (order 3 at 27 types × 3 copies over 81 sites) to be distinguishable from a mixed repeated-letter deck; an excess of 1–3 is the null | Arithmetic on Stark's Lemma 1 mean, then re-read the existing bank | UNTESTED | λ = 27·9/81 = 3.0; distinct-card case λ = 1 |
+| 2236-10 | A "strongly mixing base" claim is unfalsifiable unless the reader is named | The same deck can be called mixed or not by three published readers: full deck 183.4, 27 followed cards 136.8, 27 repeated types 183.4 | Analytic: write the reader into the claim before any test | UNTESTED | ½·83·log 27 = 136.8 versus ½·83·log 83 = 183.4 |
+| 2236-11 | A per-letter step that touches few cards must pay between ½ and 1 times n log n | A "swap-to-top plus a few hidden swaps" letter step sits near 300–367 mixing steps at 83 cards, not near 183 | Analytic, from the k-star interpolation [(2n−(k+1))/(2(n−1))]·n log n | UNTESTED | 366.8 (k=1), 357.8 (k=5), 308.6 (k=27) at n = 83 |

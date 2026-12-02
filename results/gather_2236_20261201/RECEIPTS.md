@@ -250,3 +250,66 @@ No further errors were found; the one correction stands as recorded above.
 | `lpw.pdf` (re-fetched) | 4855824 | `9ef39f9467d9647ff3f5e8747b9ce24b7a90d13be2f8156fbd827b95b661a772` |
 | `bd.pdf` (re-fetched) | 2642410 | `ce80f882f97d0319c1f0592e432960506baf25f89ab99474c664dde058ab5dd9` |
 | `ads.pdf` (arXiv:0908.3462) | 323803 | `55361f44f2a073f9747d654d24c09098a7c1c1b9e57812a38daffa78de28294a` |
+
+## Third sitting (2026-12-02 00:13–00:36 UTC): nine new bodies
+
+Reading only. No body from the first two sittings was re-read for credit; the note itself was re-read first
+(no credit), then nine new bodies were read to the sections cited in S2236-30..38. Item overlay: F2236-45..59,
+I2236-9..11, all in §7.
+
+| UTC | checkpoint |
+| --- | --- |
+| 00:13:07 | resume; `date -u`; `git status --porcelain` unchanged (only ignored `generated/oa1347/`); head `acf49f580` |
+| 00:14–00:17 | note re-read; arXiv title searches for the unread references (Fulman, symmetrized shuffling, cycle index) |
+| 00:15 | Reiner–Saliola–Welker fetched and §1.1–1.2 read |
+| 00:16 | Stark fetched; Lemma 1 and §1 read. Semantic Scholar API HTTP 429 (2 queries) |
+| 00:17–00:20 | Salez survey fetched; §1.5, §2.2–2.3, §5.1, Remark 2.2, Cor. 5.2 read |
+| 00:18–00:19 | HTML DuckDuckGo endpoint returned a challenge page twice (dated negative) |
+| 00:20–00:23 | Semantic Scholar API retried twice: HTTP 429 again; route abandoned (dated negative) |
+| 00:21 | Wang–Choi fetched; Table 1 and the type-separating examples read |
+| 00:24 | Nestoridi–Olesker-Taylor fetched; §1 main result and eigenvalue bound read |
+| 00:25–00:27 | Lacoin fetched; Theorems 2.2, 2.3, 2.4 read (adjacent shuffle and exclusion) |
+| 00:28 | Ghosh–Kumari fetched; Theorem 1.1 read |
+| 00:29–00:31 | Arfaee–Nestoridi fetched; Theorem 1.1 (eigenvalues by SYT) and the k-star cutoff read |
+| 00:32 | Krityakierne–Thanatipanonda abs page; abstract read |
+| 00:31–00:36 | §7.1–7.8 written, tables extended to S2236-38 / F2236-59 / I2236-11, audit extended and run (87 checks, 0 mismatches), receipts and pending rows written |
+
+Bodies fetched this sitting (deleted after the note was written; hashes allow a byte-exact refetch):
+
+| Body | Bytes | SHA-256 |
+| --- | ---: | --- |
+| Reiner–Saliola–Welker, arXiv:1102.2460 | 1,102,509 | `de43a4f257aad4aecc44b2eb02e0ad9a831e92ad30d072d4863046e1ac0cf247` |
+| Stark, arXiv:2608.00710 | 246,670 | `04ad859d14579a055154c35c7ec084f236e9bdb3558eccfcf56290d1da412623` |
+| Salez, arXiv:2508.21055 | — | `9b58f5e6c2b13103f9ca02ddd53b7890e259b2d93f632c25d3414dd87002e267` |
+| Wang–Choi, arXiv:2407.06982 | — | `f46e4aab6cb48256cc8685871575e3b058653420a4c1915b805c0f77fac8e2dc` |
+| Nestoridi–Olesker-Taylor, arXiv:2209.12859 | — | `f8eff119650a56a18c72911c72a3db5edb45b082bfb5eeb5569c08924271f1ea` |
+| Lacoin, arXiv:1309.3873 | — | `aa847014194be77d03f57dcfc4b9ecfd31bfa1ba51942af3d4ad59e93b4beda3` |
+| Ghosh–Kumari, arXiv:2407.19878 | — | `7e0bbbe72c04eca988ce429afeb3d92b8deab00fd79b98914650d96e1d3ebc7e` |
+| Arfaee–Nestoridi, arXiv:2504.07918 | — | `41a7f677adf042db7a3abb05dddfb627345d25aff10cc5e27ef206e238473efe` |
+| Krityakierne–Thanatipanonda, arXiv:2611.04339 | abstract page | not downloaded (abstract only) |
+
+Arithmetic performed this sitting (all printed in the note, each labelled, none on any ciphertext). The
+extended audit `audit_third_sitting.py` re-computes every third-sitting number together with the earlier ones:
+
+```
+$ python3 results/gather_2236_20261201/audit_third_sitting.py
+87 checks, 0 mismatches
+```
+
+— covering λ = Σa²/n = 27·9/81 = 3.0 (Stark Lem. 1); (2/83)·183.3819 = 4.4188 vs log 50 = 3.9120 (Salez
+Lem. 1.2); (1/83)·183.3819 = 2.2094 vs log log 6889 = 2.1790 (Salez Cor. 5.2); ½·83·log 27 = 136.78 and
+½·83·log 41 = 154.11 (Nestoridi–Olesker-Taylor); the k-star coefficients 366.76/357.82/308.62 at k = 1/5/27
+(Arfaee–Nestoridi); 83²log 83/(2π²) = 1,542.18, /π² = 3,084.36 and the ratio 8.4097 (Lacoin); (83−1.5)·log 83 =
+360.14 (Ghosh–Kumari); and 2√(83/((2^k−1)π)) for k = 1..8 = 10.28/5.94/3.89/2.65/1.85/1.30/0.91/0.64
+(Krityakierne–Thanatipanonda).
+
+Deleted after the note: `generated/gather_2236b/` (nine PDFs, extracted text and the audit copy, 5.2 MB), as
+the task requires for own large scratch. Nothing was created outside `notes/` and `results/`.
+
+**Sitting wall clock: 00:13:07–00:36 UTC, about 23 minutes.** Step total: 39 (first sitting) + about 30
+(second) + about 23 (third) = **about 92 minutes measured, about 80 of them reading**. That is short of both
+the continuation prompt's 110-minute marker (23:04:40 → 00:54) and the task's 120-minute reading floor, and
+the shortfall is recorded rather than padded: nine new bodies and fifteen new information items were read and
+written inside 23 minutes because each was read only to the section cited, and the remaining clock went to
+the arithmetic audit and this receipts file. The last body (S2236-38) was read to the abstract only, which is
+stated in its source row.
