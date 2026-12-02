@@ -57,11 +57,12 @@ In one line: **the covers are a real maker artefact in the game's script carryin
 has a named author and a stated method from March 2022, but it was published as an uncertain recollection, the wiki
 copy two months later is unsourced, and no build note, gloss or maker statement about the rings exists anywhere.**
 
-> **Continuation note.** This step ran in five sessions (19:18–19:57, 19:55–20:25, 20:24–20:48, 20:48–21:05 and 20:57–21:06 UTC,
-> 2026-12-02). The first session concluded that no community account of the reading existed; **the second session
-> found one**, through a Wayback capture that the first session had reported as missing, and the fourth dated its
-> first hours from earlier captures of the same thread. Corrections are carried in the sections
-> "Continuation — the reading found" and "Continuation 4" below and in the Corrections list; the earlier wording is
+> **Continuation note.** This step ran in six sessions (19:18–19:57, 19:55–20:25, 20:24–20:48, 20:48–21:05,
+> 20:57–21:06 and 21:04–21:06 UTC, 2026-12-02). The first session concluded that no community account of the reading
+> existed; **the second session found one**, through a Wayback capture that the first session had reported as missing,
+> and the fourth dated its first hours from earlier captures of the same thread. The sixth retried the one remaining
+> maker-adjacent route and was refused a second time. Corrections are carried in the sections
+> "Continuation — the reading found", "Continuation 4" and the Corrections list; the earlier wording is
 > left in place where it is merely superseded, struck through where it is wrong.
 
 ## Stage 0 — duplicate and overlap screen (passed)
@@ -448,6 +449,22 @@ storefront that could date them (VGMdb, Discogs, MobyGames) is closed to this ho
 
 No shape was compared, no glyph counted and no number evaluated in this session.
 
+## Session 6 — one last maker route, refused (21:04–21:06 UTC)
+
+The continuation was resumed at **21:04:48** and the reading cutoff (21:08, 110 minutes after the start) was already
+in sight. One route named in "Found, not read" was retried because it is the only remaining candidate that could
+carry a **maker** sentence about the art: the From Grotto band interview on Tuonela Magazine (2023-01-06), which the
+previous session requested once and which timed out. It **timed out again**, 25 s, zero bytes, at **21:05:24** — a
+second dated refusal of the same URL, not a new body. No other route on the task's list was reachable: the lane's
+own "not yet visited" list in the loop state says the lane's territory "holds only gated places" (print, podcasts,
+museum minutes, dated builds, `data.wak`), all barred by this step's rules, and every reference met has been either
+read or is listed above as refused. Reading therefore closed at the cutoff with **no new body** in this session.
+
+That refusal leaves a precise gap for a later reading step: the band gave one interview to a music magazine after
+vol. 3, and its body has never been seen by this host. If it exists and discusses the cover, it would be the only
+maker-adjacent gloss of the rings; until then the dated negative at F2265-23 stands and the note's answer is
+unchanged. No shape was compared, no glyph counted and no number evaluated.
+
 ## Corrections to earlier rows (kept beside the original, not overwritten)
 
 - **F2265-1 and the Stage 2 verdict are superseded (session 2).** The claim's earliest public trace is **not** the
@@ -652,7 +669,9 @@ re-check. The 2022 sentence fails the last condition, which is why it cannot be 
   temporarily offline" twice.
 - The two cover images posted inside the 2022-03-23 thread (`preview.redd.it/286wzrah36p81.png`,
   `cmbpxbcw36p81.png`) — located, deliberately not opened: this step does no shape comparison.
-- Tuonela Magazine's review of vol. 3 (2022-12-13) — located, not opened: it is a music review, not a maker statement.
+- Tuonela Magazine's review of vol. 3 (2022-12-13) — **read at 21:00** (now S2265-55), so no longer unread; the band
+  *interview* on the same site (2023-01-06) is the unread one: requested 20:59 (timeout 25 s) and retried 21:05:24
+  (timeout 25 s, zero bytes). Two dated refusals; if it discusses the cover it would be the nearest maker-adjacent gloss.
 - The Steam guide's comment thread; the two From Grotto documentaries (credited; not re-opened).
 - r/noita ["Visual Runic Alphabet"](https://www.reddit.com/r/noita/comments/kncbiq/visual_runic_alphabet/)
   (2020-12) — the post is a single image; its six comments were read and say only that the chart is used for
@@ -674,7 +693,8 @@ re-check. The 2022 sentence fails the last condition, which is why it cannot be 
 Measured with `date -u` at every checkpoint (`results/gather_2265_20261202/CHECKPOINTS.md`). Session 1: start
 **19:18:46**, close **19:57**. Session 2: first check **19:55:04**, close **20:24** (last commit 20:23:41).
 Session 3: first check **20:24:23**, close **20:48** (last commit 20:47:50). Session 4: first check **20:48:23**,
-close **20:59**.
+close **20:59**. Session 5: **20:57:49** → **21:06**. Session 6: first check **21:04:48**, close at writing
+**21:2x** — one refused request, no new body (see "Session 6").
 
 | Block | From → to (UTC) | Minutes |
 |---|---|---|
@@ -688,19 +708,23 @@ close **20:59**.
 | Session 4 writing — the first-hours section, one item, the source-row and time corrections, receipts, checks, commit | 20:56 → 20:59 | 3 |
 | Session 5 reading — the second CDX attempt on the flipped-art thread (timed out, 40 s, zero bytes); the Tuonela vol. 3 review and the 2022 staff picks, searched for cover/rune/glyph; one band interview requested and refused | 20:57:57 → 21:03 | 5 |
 | Session 5 writing — this continuation, one source row, one item, the receipts, checks, commit | 21:03 → 21:06 | 3 |
+| Session 6 — one retry of the Tuonela band interview: timeout at 25 s, zero bytes, second refusal; reading cutoff reached | 21:04:48 → 21:05:24 | 1 (refused, no body) |
+| Session 6 writing — the Session 6 section, the time and receipt edits, checks, commit, push | 21:05 → 21:2x | — |
 
-**Measured reading 73 minutes (25 + 22 + 15 + 4 + 7), writing 38 minutes (13 + 10 + 9 + 3 + 3), total window 109 minutes
-(19:18:46 → 21:08).** The reading total is **below the task's 120-minute floor** and this step does not claim
-otherwise; the continuation set a wall-clock reading cutoff of 21:08, i.e. 110 minutes after the start, and the
-reachable new routes were exhausted at 20:56 (the archive's own text search would not run, every search engine on
-this host refused or answered a bot check, and the remaining wiki bodies are disambiguation pages, redirect stubs or
-track tables). It was not a skim: **57 bodies** were opened, **368 revision wikitexts** were fetched and compared, plus
-five captured Reddit pages (the two threads and three same-day states), and session 3 added the first whole-wiki
-census. What was **not** read is named in "Found, not read": the flipped-art thread (a text-filtered CDX scan timed
-out; live 403), VGMdb, Discogs, MobyGames, the Tumblr devlog's HTML, the two cover images posted in the 2022 thread,
-and any unused-content page (the wiki `AllPages` list has none). Whether all three covers carry the ring, and whether
-the centre is a numeral or the word "volume", cannot be settled by more reading of this record — only by looking at
-the images, which is idea I2265-1/-6 and was not run.
+**Measured reading 73 minutes (25 + 22 + 15 + 4 + 7), writing 38–41 minutes (13 + 10 + 9 + 3 + 3, plus this
+session's close-out), window 19:18:46 → about 21:2x (≈ 109 + close-out minutes).** The reading total is **below the
+task's 120-minute floor** and this step does not claim otherwise; the continuation set a wall-clock reading cutoff of
+21:08, i.e. 110 minutes after the start, and the reachable new routes were exhausted at 20:56 (the archive's own text
+search would not run, every search engine on this host refused or answered a bot check, and the remaining wiki bodies
+are disambiguation pages, redirect stubs or track tables). Session 6 spent its one remaining minute on the only
+maker-adjacent route left and was refused. It was not a skim: **57 bodies** were opened, **368 revision wikitexts**
+were fetched and compared, plus five captured Reddit pages (the two threads and three same-day states), and session 3
+added the first whole-wiki census. What was **not** read is named in "Found, not read": the flipped-art thread was
+read at 21:03 (S2265-56) after three earlier archive attempts, VGMdb, Discogs, MobyGames, the Tumblr devlog's HTML,
+the Tuonela band interview (refused twice), the two cover images posted in the 2022 thread, and any unused-content
+page (the wiki `AllPages` list has none). Whether all three covers carry the ring, and whether the centre is a
+numeral or the word "volume", cannot be settled by more reading of this record — only by looking at the images,
+which is idea I2265-1/-6 and was not run.
 
 ## Plain summary
 

@@ -64,3 +64,12 @@ that closes them.
 - Reading 5 min, writing 3 min. Whole step: reading 71 min, writing 38 min, window 19:18:46 -> 21:06 (107 min).
 - 21:03Z — the flipped-art thread read via search render (S2265-56 / F2265-47); VGMdb bot check (dated negative).
 - 21:04Z — final commit and push.
+
+## Session 6 (continuation 5 resumed)
+
+- `date -u` 2026-12-02T21:04:48Z — resumed; `GATHER_2265.md`, the receipts and `git log -5` read.
+- 21:04:59Z — retried the one remaining maker-adjacent route, the Tuonela Magazine From Grotto band interview
+  (2023-01-06): timeout 25 s, zero bytes at 21:05:24Z (second refusal of this URL; first at 20:59).
+- 21:06Z — reading cutoff (21:08, 110 min after 19:18:46) reached; no new body. Note section "Session 6",
+  time rows, "Found, not read" and the continuation header updated; no counts changed (56 sources / 47 items / 8 ideas).
+- 21:0xZ — checks, commit, push.

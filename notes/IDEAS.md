@@ -27,6 +27,11 @@ using the game's altar key, with the method posted first and the phrase as his o
 it was published as an uncertain recollection, the wiki bullet that repeats it two
 months later cites nothing, and no maker has ever glossed the rings.
 
+**Sixth sitting (21:04–21:06 UTC).** One retry of the only remaining maker-adjacent route — the From Grotto band
+interview on Tuonela Magazine (2023-01-06) — timed out again (25 s, zero bytes, second dated refusal). No new body,
+so the counts above are unchanged; the detailed session record is in the note's "Session 6" and
+`results/gather_2265_20261202/SESSION6_ROUTES.json`.
+
 ## Tier 1 rows (gathered — no test run)
 
 | ID | Question | Result | One numerical line |
@@ -131,10 +136,11 @@ writing, the makers' post-2019 notation is rule systems and their current short-
 and Noita's official album covers **do** carry a maker-published cipher — the game's rune alphabet with the volume number
 inside it, read by players with the game's own key — but the players' own glyph catalogue excludes the Eyes and the only
 eye sentence in runes is a devlog sign, so the panels sit outside the rune programme rather than being its missing page.
-**Pending files left untouched:** `notes/pending/step2260_IDEAS_ROWS.md` (step 2260 was reviewed after this step began;
+**Pending files left untouched at step 2262's close:** `notes/pending/step2260_IDEAS_ROWS.md` (step 2260 was reviewed after that step began;
 the orchestrator's state says its 12 accepted rows go to the *next* lane-1 step), `notes/pending/step2261_IDEAS_ROWS.md`
 (lane 3, reviewed 18:42; its accepted 18 rows also go to the next lane-1 step) and `notes/pending/step2263_IDEAS_ROWS.md`
-(lane 2, still running). The 2257 (fifteen rows) and 2258 (two rows) files were folded into this ledger on 2026-12-02 and
+(lane 2, still running). *(Superseded 2026-12-02: the 2260 and 2261 files were folded at step 2265 and deleted; see the
+two fold sections above. Only the 2263 file, joined by 2264's and 2266's, remains pending.)* The 2257 (fifteen rows) and 2258 (two rows) files were folded into this ledger on 2026-12-02 and
 deleted; step 2259's block was aligned to its review (thirteen rows).
 
 ## Tier 1 rows (gathered — no test run)
