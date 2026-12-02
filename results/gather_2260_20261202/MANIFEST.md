@@ -117,3 +117,14 @@ Session 6 added about 149 KB of HTML and no local text dumps larger than the pag
 tree is still about 41 MB, so nothing was deleted and the extent rule is unchanged. Only public, no-login pages were
 fetched, a few at a time, with a generic client string; nothing about the owner was sent. No test, score, count, simulation,
 search or formula was run, and no Eye input file was opened, hashed or read.
+
+## Session 7 additions (2026-12-02, from 17:53:10 UTC; close-out only, no reads)
+
+| id | URL | bytes | note |
+|---|---|---|---|
+| link check for S2260-20 (Behr 2009, Zenodo) | https://zenodo.org/api/records/1408796 | 302 → `/api/records/1408797`, 227 | the record exists and redirects to the versioned id; the file itself stays 404, so the row remains "found, not read" |
+| link check for the printed source of S2260-12 (Gutenberg ebook 27827) | https://www.gutenberg.org/ebooks/27827 | 503, 913 ("Temporarily Down for Maintenance") | the URL is the canonical one for the ebook the archive.org text was taken from; the archive.org plain text already in the receipts is the copy actually read |
+
+Session 7 downloaded two small check responses (1.1 KB total) into `generated/gather_2260/` and added no body: the
+110-minute reading mark had passed at the session's first clock reading. No source was re-read. Nothing was written
+outside the repository; no test, score, count, simulation or formula was run.

@@ -1,6 +1,8 @@
 # Step 2260 pending rows (lane 2) — ciphers outside Europe: Arabic, Ottoman, Indian, Chinese and Japanese records
 
-Reading-only step, 2026-12-02 (six sessions: 16:04–16:45, 16:46–17:13, 17:13–17:20, 17:28–17:36, 17:38–17:48 and 17:45–17:53 UTC).
+Reading-only step, 2026-12-02 (seven sessions: 16:04–16:45, 16:46–17:13, 17:13–17:20, 17:28–17:36, 17:38–17:48,
+17:45–17:53 and a close-out session from 17:53:10 UTC that opened no new source because the 110-minute reading mark had
+arrived).
 Nothing was run. These are the **14**
 unrun rows from `notes/gather/GATHER_2260.md` (section *Ideas*), in the ledger's Tier 1 shape; lane 1 owns
 `notes/IDEAS.md` and should fold or strike them there. The step's answer is not an idea and is not tabled here; it is a
