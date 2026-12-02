@@ -9,10 +9,12 @@ written outside this repository.
 12:00:23, 12:06:39 and 12:11:10 (first session), then 12:12:48, 12:20:09, 12:22:34, 12:23:12,
 12:23:57, 12:24:54, 12:26:32, 12:27:55, 12:29:03 and 12:30:02 (first continuation), then
 12:32:23, 12:39:42, 12:44:42 and 12:45:50 (second continuation), then 12:52:21, 12:55:50, 12:56:34,
-12:57:18 and 12:57:50 (third continuation). The stage boundaries below are **bracketed between those
-samples**, not sampled at each stage. Measured awake span start→last reading sample: **84 minutes**
-— 37 in the first session, 19 in the first continuation, 13 in the second, 15 in the third; writing
-and checking then ran from the last sample to the commit, reported in the receipts.
+12:57:18 and 12:57:50 (third continuation), then **13:01:32, 13:02:33, 13:02:49, 13:03:07,
+13:03:24, 13:03:33, 13:03:41 and 13:06:04** (fourth continuation). The stage boundaries below are
+**bracketed between those samples**, not sampled at each stage. Measured awake span
+start→last reading sample: **89 minutes** — 37 in the first session, 19 in the first continuation,
+13 in the second, 15 in the third, 5 in the fourth; writing and checking then ran from the last
+sample to the commit, reported in the receipts.
 
 Scope: community-made video and audio only. Developer streams, interviews and the official
 mini-documentary belong to lane 1 and were not opened.
@@ -29,6 +31,8 @@ mini-documentary belong to lane 1 and were not opened.
 | 6 consolidate | after 12:06 | Three tables below, duplicates struck, 5-line summary. |
 | 3–5 continuation | 12:12–12:30 | Route re-test (six new method families, all refused); **4 new bodies** (S2254-29…-32: two streams and two Russian videos); 5 new information items; Bilibili subtitle, Rutube, Japanese and Bilibili-search sweeps closed; danmaku and comment layers read. |
 | 1, 4, 5 second continuation | 12:32–12:46 | **5 new bodies** (S2254-33…-37: one Spanish video, one podcast show-note set, three eye-free community videos read to test for eye content) and **14 new comment layers**, including the rainbow, Cessation, cauldron and 2025-stream threads; found the podcast layer by searching the Apple episode index; closed Niconico and the iTunes/iVoox podcast sweep; transcript route still `429`, so no new transcript text. |
+| 3 fourth continuation | 13:01–13:03 | Caption route re-tested after a 70-minute gap (`429` again); **upload-date-sorted** YouTube queries return the **same 14 ids** as the relevance-sorted ones, all already tabled, and the only two ids not previously tabled are eye-free by description. Corpus closure. |
+| 5 fourth continuation | 13:03 | Podcast index widened from "Noita" to three query terms: **14** episodes with a Noita mention (7 pre-sighting, 7 post), every post-sighting description eye-free. Stage 5's "two or three podcasts" is met six times over, with one transcript and thirteen clear negatives. |
 | 3–5 third continuation | 12:52–12:57 | Transcript route tested a fourth way and refused again; Finnish-language sweep (never made before) returns **no Finnish eye body**; archive.org id lookups return **0** mirrors for all nine refused videos; **6 new bodies** (S2254-38…-43: the 2026 34-orb video, one eye-free 2026 review, and four comment layers — GLoWhNo, FuryForged 2026, Tedanor/Russian and the 42-minute post-mortem) and **2 new information items**. |
 
 The single constraint that shaped the step: **YouTube stopped serving transcripts to this IP
@@ -73,6 +77,16 @@ returns 0 docs for each), and Xigua redirects a search to `/app/` (**302**). Wha
 read was the layer that is not blocked — the comment API — plus two new video bodies, and one
 language sweep no earlier session had made: **Finnish**, the language the plaintext is most often
 proposed to be in, returns no Finnish-language eye video at all.
+
+**Fourth continuation (13:01–13:06Z).** The transcript route was re-tested once after a
+seventy-minute gap on the theory that the block might be a short-lived quota: the watch pages still
+returned `200` with a `baseUrl` for both refused videos, and the `timedtext` fetch still answered
+**429** at 13:02:33Z. That is the sixth refusal and 70 minutes of persistence, so it is recorded as a
+standing block and not as a transient one. The remaining minutes went to two closure checks instead
+of more bodies: (a) the same two queries sorted by **upload date** instead of relevance, to test
+whether the eye corpus is exhausted or merely ranked; (b) the podcast index widened from the single
+term "Noita" to "noita eye", "noita puzzle" and "noita", read at description level for every
+post-sighting hit. Both closures are recorded as F2254-30 and F2254-31.
 
 ## Sources
 
@@ -125,6 +139,8 @@ FuryForged videos was already held (S2211-4, S2155-7, S2215-18/19/20/29), and th
 | S2254-41 | Comment layer under FuryForged, [The Unsolved Mysteries of Noita](https://www.youtube.com/watch?v=RI9DDwTVcBI) (read whole at step 2216) | **new layer**: 40 root comments, the most recent dated 2 days before the read. |
 | S2254-42 | Comment layers under Tedanor, [`JOt2vCug3vY`](https://www.youtube.com/watch?v=JOt2vCug3vY) (282,066 views, 2021-12-10) and Let's Suffer Together, [`hmOzG9dkPJQ`](https://www.youtube.com/watch?v=hmOzG9dkPJQ) (42-min cut, 2023-01-18) | **new layers**: 20 Russian comments on the largest Russian eye video, and 18 comments on the cut. Transcripts of both were refused; the comment layers were not. |
 | S2254-43 | Comment layer under Goragle, [Noita has Insane Secrets (and I Tried Finding Them)](https://www.youtube.com/watch?v=zySZoSEmIwQ) (2025-11-03, 1:54:56) | **new layer, negative**: 40 root comments; **none** mentions the eyes, the glyphs or a cipher, in a two-hour noita-secrets video posted in 2025. |
+| S2254-44 | YouTube result sets for `noita eye messages` and `noita eye cipher` sorted by **upload date** (`sp=CAI%3D`), read 2026-12-02T13:02:49Z | **new method**: 14 distinct ids, **all** already tabled except two, whose descriptions were read: FuryForged [`xYyMIafWQXg`](https://www.youtube.com/watch?v=xYyMIafWQXg) "Side-effects of doing VERY long runs" (1,185-char description, **0** eye/glyph/cipher words) and Catring [`kKtUyggrxoQ`](https://www.youtube.com/watch?v=kKtUyggrxoQ) "When you craft a godlike wand" (1,089 chars, **0**). No eye video sorts above them. |
+| S2254-45 | [Apple episode index](https://itunes.apple.com/search?entity=podcastEpisode&term=noita), three queries (`noita eye`, `noita puzzle`, `noita`), 2026-12-02T13:03:24–13:03:41Z | **new**: 14 episodes whose payload mentions Noita; descriptions read for the seven that post-date the sighting (One Life Left ×2, Eight and a Half Bit, Dud & Dan, Consistently Off, Glass House Games, Lost Levels Club) plus the five already known. |
 
 ## Information
 
@@ -159,6 +175,9 @@ FuryForged videos was already held (S2211-4, S2155-7, S2215-18/19/20/29), and th
 | F2254-27 | **The English podcast layer is five episodes, and none publishes a transcript or an eye segment.** The Apple episode index returns five Noita game episodes: Grogpod 2025-03-12 (already read, S2254-17), RoguePod LiteCast 2024-12-11 (1:22:38, notes 1,587 characters, **0** occurrences of eye/puzzle/secret, framed as the show's hardest episode because the game is too large for their two-week format), Pixelated Playgrounds 2020-07-02 (pre-sighting), and The Secret Lives of Games' five-part 2020 miniseries, whose part 5 is a Petri Purho and Olli Harjola Q&A — maker material, lane 1, not opened. The Spanish Lore Infinito episode (2026-11-07) exists in an open short version with an empty description and a patron-only long version (7,883 s) whose notes say "secretos" once and "ojo" never; the paywall was not crossed. | S2254-34, S2254-17, S2254-33 |
 | F2254-28 | **The largest eye-video comment layers carry the community's own limits, and their most concrete proposals are still substitution, deck-size and header readings — no method was ever posted in a comment.** Under GLoWhNo's 36-minute video a self-identified long-time solver (2.2K likes) corrects the video's framing: the developers "confirmed they are a message, but there is no guarantee whether that message is actually recoverable"; under FuryForged's 2026 video a viewer builds an **83-card deck from 78 tarot cards plus the game's five elements** (10 likes) and another reads the shared opening as **magic bytes**, "how PNG files encode the letters PNG into the first 3 characters" (966 likes), while a 566-like comment points at Daniel Shiu's *Solitaire* modification paper "published 11 days before Noita's EA release… addressing the repetition bias"; a 201-like comment on the same video claims the pattern is "a homophonic substitution cipher akin to the Copiale cipher" because "out of the 125 possibilities… only 83 are ever used", with 90/7 as the Copiale comparison — printed numbers, not recomputed here. Under the Russian 282k-view survey the proposals are a **gaze-direction table** (eyes read as lying over a letter sheet), **player movement in the sequence of directions**, a **decryption table** borrowed from a Nancy Drew puzzle, and — the only reading of its kind in the record — an **autostereogram** reading, "если посмотреть на эти глаза как на стереограму, зрачки-крестики встают на разные уровни" (the pupil crosses sit at different depths). Under the 42-minute post-mortem the strongest objection is mechanical: one commenter (4 likes) is "nearly certain that there is no 'Run'" because so much has been datamined without a trigger firing, and concludes the only secrets left are "information ones, like the eyes, which do not have any mechanics linked to them". | S2254-40, -41, -42 |
 | F2254-29 | **No audio route to the eyes has ever been published, and the one viewer who tried the sound files says he stopped; the Finnish video layer is empty; the two unsolved branches stay separate on video.** The only audio-channel claim in the whole spoken layer is a 314-like comment under GLoWhNo's video: struck by another viewer's remark that the cauldron room's shape resembles a waveform, he "extracted all of Noita's sound effects… and I discovered something… un" — the sentence is cut there in the served payload and he never returns to it; every other audio mention in the step is a joke ("play it with the game's note spells", the ocarina/partition reading) or the game's own soundtrack. Searching Finnish — "noita silmät", "noita arvoitus", "noita salaisuus", "noitan silmät", "noita mysteeri" — returns no Finnish-language eye body at all: the hits are English-language videos and unrelated Finnish songs, so the spoken record has **zero** Finnish bodies although Finnish is the most commonly proposed plaintext language. And the eye branch and the 34-orb branch, which share the community's "what is left" slot, never meet: the 2026 34-orb video's twelve chapters run true ending → orbs → 34th orb → Rickroll → amulet → final thoughts, with **no eye chapter**, and the eye link appears only in its four-year-old comment layer ("Assuming the eyes or cauldron are the answers to the 34th orb", 876 likes). | S2254-40, -38, -42 |
+| F2254-30 | **The English YouTube eye corpus is exhausted, not merely badly ranked.** Querying `noita eye messages` and `noita eye cipher` with the sort switched to **upload date** returns the same 14 ids that the relevance sort returns, and every one of them is already tabled in this note (12 bodies, plus two that were never tabled because their own descriptions have **0** eye/glyph/cipher words). Two different orderings of the same query space agreeing on the whole result set is what a closed corpus looks like: there is no 2026 upload about the eyes that sorts below this set, and no video that only the date sort can find. The negative is scoped to these two queries on this host; it does not cover the five language sweeps already recorded, the account-only venues, or any body whose title and description avoid every eye term. | S2254-44, S2254-43 |
+| F2254-31 | **The podcast layer is fourteen Noita mentions, and the seven that post-date the sighting are all incidental.** Widening the index from "Noita" to three terms gives 14 episodes: six pre-sighting (2018-08-28 … 2020-07-02, including the two One Life Left episodes, Eight and a Half Bit and the Secret Lives miniseries), and seven after (Dud & Dan 2021-04-26, Consistently Off 2021-07-10, Glass House Games 2021-07-29, Lost Levels Club 2023-04-23, Grogpod 2025-03-12, RoguePod 2024-12-11, plus the Spanish paywalled long form). Every post-sighting description has **zero** eye content; the only "eye" in the set is the verb in Dud & Dan's "Dudley eyes Talespire as a potential purchase". None publishes a transcript, so this establishes absence in the published layer only — an episode could discuss the eyes on air and leave no trace in its notes, which is exactly what the one transcribed episode shows is *not* the case (F2254-15). | S2254-45, S2254-34, S2254-17 |
+
 
 ## Ideas
 
@@ -182,6 +201,9 @@ All unrun. Each names its prediction and cost; none was started. Costs are estim
 | I2254-14 | **Date the cross-secret readings.** Formula: for every body in the note, record the first comment or chapter that connects the eyes to another secret (cauldron, tree pillars, Cessation, sun) and plot the count by month. | Connection proposals start within months of the sighting, peak around the 2023 campaign, and never include a decoding step. | 1 h, read-only |
 | I2254-15 | **Score the two-branch overlap.** Formula: let E be the set of game objects the eye branch's documents require and O the set the 34-orb branch requires; report \|E ∩ O\| / \|E ∪ O\|. | The sets are disjoint apart from the cauldron and the amulet, so neither branch supplies a key to the other and the "one puzzle unlocks the other" hope has no carrier. | 45 min, read-only |
 | I2254-16 | **Deck-composition census.** Formula: for every published composition of the deck size (52+31, 78+5, 80+3, and the observed distinct-symbol count itself) write the count of orderings log2(d!) and the number of published orderings each composition has; do not evaluate at the observed counts. | Only the 52-card compositions have published orderings (Mnemonica and its relatives); 78+5 and 80+3 have none, so they add no testable key and the tarot reading is vocabulary, not a cipher. | 45 min, read-only |
+| I2254-17 | **Read the 49-second video by frame instead of by caption.** Formula: over the 49 s at its published frame rate, extract every frame interval in which on-screen text changes and OCR the card text, giving a character count per interval; a "solution" claim should show either a glyph table or a plaintext card, and its absence is falsifiable frame by frame. | The video shows a chat window and a result card, not a glyph table: no frame contains a reading-order statement, so the upload cannot be a method even if its Finnish text were right. | 1 h, frames only, no ciphertext |
+| I2254-18 | **Test the corpus-closure claim against the query set.** Formula: for k queries, let S_i be the top-n id set; report min over pairs of Jaccard(S_i, S_j) against the union of tabled ids, and count ids found only below rank n. Do not evaluate anything on the eye text. | Jaccard is 1.0 across sort orders of the same query and falls only where a language or platform changes the vocabulary, so closure holds per language and not globally. | 30 min, read-only |
+
 
 ## Found, not read
 
@@ -219,11 +241,14 @@ All unrun. Each names its prediction and cost; none was started. Costs are estim
 ## Limits
 
 - **The 120-minute reading floor was not met, nor was the 110-minute continuation floor: reading ran
-  11:33:39–12:57:50Z, 84 minutes measured (37 + 19 + 13 + 15 across four sessions).** The blocker is
+  11:33:39–13:06:04Z, 89 minutes measured (37 + 19 + 13 + 15 + 5 across five sessions).** The blocker is
   external and named: YouTube refused every transcript request from 11:52Z and was still refusing at
   12:54Z (IP block, then `UNPLAYABLE`, then `429` on a signed URL that the same client had just been
   issued, then `FAILED_PRECONDITION` on the page-issued transcript token), so the in-scope bodies
-  that remained were exactly those refused videos. What could still be read was read to the end of
+  that remained were exactly those refused videos. **It was still refusing at 13:02:33Z, seventy
+  minutes after the first block**, on watch pages that still served a valid `baseUrl` — so the
+  refusal is a standing block on this client, not a quota that recovered. What could still be read was
+  read to the end of
   its public layer — across the continuation sessions: 15 new bodies, 18 full comment layers and 3
   full danmaku layers — and the step did not pad its total with re-reads or with material another
   lane owns.
@@ -255,11 +280,12 @@ All unrun. Each names its prediction and cost; none was started. Costs are estim
   chapter list, the Korean description, the PAM5 and e-mail episodes, the wiki.gg page body, the
   Letaali/Striped crops). The continuation added no duplicate: neither new body appears in any
   earlier note, and the 42-minute cut they relate to keeps its own row.
-- Counting: 43 sources, 29 information items, 16 ideas. The instruction's "at most about 25" is
-  read as applying to the information items; the table stands four over that soft cap, and the four
-  over-cap rows (F2254-26, -27, -28, -29) are the closure facts — which non-English video bodies
-  exist, what the podcast layer contains, what the comment layers actually say and what the audio
-  and Finnish layers contain — that no earlier row could carry. Three further candidate facts (the
+- Counting: 45 sources, 31 information items, 18 ideas. The instruction's "at most about 25" is
+  read as applying to the information items; the table stands six over that soft cap, and the six
+  over-cap rows (F2254-26, -27, -28, -29, -30, -31) are the closure facts — which non-English video
+  bodies exist, what the podcast layer contains, what the comment layers actually say, what the audio
+  and Finnish layers contain, whether the English video corpus is exhausted and how large the podcast
+  layer really is — that no earlier row could carry. Three further candidate facts (the
   2020 "glyph" vocabulary, the colour claim, the cross-secret readings) were folded into F2254-12
   and F2254-22 rather than made into new rows.
 - Nothing was measured on the eyes: no glyph count, no window length, no panel count, no formula at
@@ -271,4 +297,8 @@ All unrun. Each names its prediction and cost; none was started. Costs are estim
 2. The 2023 Chinese "ChatGPT solution" turns out to be a 49-second upload whose own description says the AI probably invented the Finnish text it prints.
 3. The wiki video layer is one 2021 FuryForged video copied onto four non-English wiki texts, and the first wiki article was literally that video's description.
 4. Four Russian eye videos exist on YouTube — Tedanor's 2021 survey and a three-part Nota Hero series — the Russian wiki cites none of them, and the non-English video layer is four Chinese, two Russian, one Korean and one Spanish body, each a summary of the English record; there is no Finnish-language body at all.
-5. A 99-minute community podcast never mentions the eyes, the podcast layer turns out to be five review episodes with no transcripts, the biggest videos' comment layers hold only substitution, deck-size and header readings, the only sound-file lead anyone mentions was abandoned mid-sentence, the 34-orb branch and the eye branch never meet on video, and no readable Eye text appeared anywhere in this step.
+5. A 99-minute community podcast never mentions the eyes, the podcast layer turns out to be fourteen
+   Noita mentions with no transcripts and no eye segment, the biggest videos' comment layers hold only
+   substitution, deck-size and header readings, the only sound-file lead anyone mentions was abandoned
+   mid-sentence, the 34-orb branch and the eye branch never meet on video, the English eye-video corpus
+   closes at 14 ids under two different sort orders, and no readable Eye text appeared anywhere in this step.

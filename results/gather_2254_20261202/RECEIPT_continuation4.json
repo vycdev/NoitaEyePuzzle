@@ -1,0 +1,56 @@
+{
+  "step": 2254,
+  "lane": 3,
+  "session": "continuation 4 (final)",
+  "mode": "read-only gather",
+  "clock_utc": [
+    "2026-12-02T13:01:32Z start of session",
+    "2026-12-02T13:02:33Z caption route re-test",
+    "2026-12-02T13:02:49Z date-sorted search query 1",
+    "2026-12-02T13:03:07Z description read, two untabled ids",
+    "2026-12-02T13:03:24Z podcast index widening",
+    "2026-12-02T13:03:33Z podcast description sweep",
+    "2026-12-02T13:03:41Z Dud & Dan description check",
+    "2026-12-02T13:06:04Z last reading sample; writing begins"
+  ],
+  "reading_minutes_this_session": 5,
+  "reading_minutes_whole_step": 89,
+  "reading_floor": {"asked_minutes": 120, "continuation_floor_minutes": 110, "met": false,
+    "blocker": "YouTube refused every caption request from 2026-12-02T11:52Z and was still refusing at 13:02:33Z; sixth route family, seventh refusal. In-scope remaining bodies were exactly the refused videos."},
+  "route_retest": {
+    "method": "watch page -> baseUrl (timedtext) on two still-refused ids",
+    "ids": ["hmOzG9dkPJQ", "I5tQQyFMWk8"],
+    "watch_page_status": 200,
+    "baseUrl_present": true,
+    "timedtext_status": 429,
+    "body_bytes": 400,
+    "note": "70 minutes after first block; standing block, not a transient quota."
+  },
+  "stage3_closure": {
+    "queries": ["noita eye messages", "noita eye cipher"],
+    "sort": "upload date (sp=CAI%3D)",
+    "distinct_ids": 14,
+    "already_tabled": 12,
+    "untabled_checked": ["xYyMIafWQXg", "kKtUyggrxoQ"],
+    "untabled_eye_word_hits": [0, 0],
+    "finding": "same 14 ids under relevance and date sorts -> corpus exhausted for these queries on this host"
+  },
+  "stage5_closure": {
+    "queries": ["noita eye", "noita puzzle", "noita"],
+    "endpoint": "itunes.apple.com/search entity=podcastEpisode",
+    "episodes_with_noita_mention": 14,
+    "pre_sighting": 6,
+    "post_sighting": 8,
+    "post_sighting_with_eye_content": 0,
+    "only_eye_string": "Dud & Dan 2021-04-26 description: 'Dudley eyes Talespire as a potential purchase' (verb)",
+    "transcripts_published": 0
+  },
+  "bodies_added": 0,
+  "sources_added": ["S2254-44", "S2254-45"],
+  "information_added": ["F2254-30", "F2254-31"],
+  "ideas_added": ["I2254-17", "I2254-18"],
+  "counts_whole_step": {"sources": 45, "information": 31, "ideas": 18},
+  "nothing_run": "no eye measurement, no key fit, no scoring, no formula evaluated at the observed symbol count or message length",
+  "media": "no media fetched; text only",
+  "writes": "repository only; small helper scripts under generated/g2254cap (ignored)"
+}

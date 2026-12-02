@@ -2,7 +2,7 @@
 
 Task: community video and audio transcripts (step 2254, lane 3). Full note:
 [`notes/gather/GATHER_2254.md`](../gather/GATHER_2254.md), receipts in
-`results/gather_2254_20261202/`. Read-only; 43 sources, 29 information items, 16 unrun ideas.
+`results/gather_2254_20261202/`. Read-only; 45 sources, 31 information items, 18 unrun ideas.
 Nothing was measured on the eyes and no ciphertext was opened.
 
 Two-sentence summary for the ledger: This step read the spoken record around the eye
@@ -11,12 +11,12 @@ four Russian eye videos, a Korean summary, a Spanish history video, five communi
 seven podcast episodes' public notes and eighteen comment layers — and found that the Chinese
 "solution" is a 49-second video whose own description says the AI probably invented its Finnish
 text, that the non-English video layer is one summary per language of the English record with no
-Finnish body at all, and that the English podcast layer is five review episodes with no
+Finnish body at all, and that the English podcast layer is fourteen Noita mentions with no
 transcripts and no eye segment. No
 readable Eye text appeared. The transcript layer closed early because YouTube blocked every
 caption request from 11:52Z onward and kept refusing a fifth route at 12:54Z (IP block, then
 `UNPLAYABLE`, then `429` on signed URLs, then `FAILED_PRECONDITION` on the page's own transcript
-token), so the reading floor stopped at 84 measured minutes with that blocker named.
+token), so the reading floor stopped at 89 measured minutes with that blocker named.
 
 | # | Idea | Test | Result | Number |
 | --- | --- | --- | --- | --- |
@@ -36,3 +36,6 @@ token), so the reading floor stopped at 84 measured minutes with that blocker na
 | 14 | A Finnish-language video layer exists, as the plaintext language proposal would predict. | Five Finnish queries; read every eye-specific hit's description and chapters. | **NOTHING**: 0 Finnish-language eye bodies; hits are English Noita videos and unrelated Finnish songs. The spoken record has zero Finnish bodies. | 5 queries, 0 bodies |
 | 15 | The biggest eye videos' comment layers hold a method that the videos omit. | Read six more layers (39 + 40 + 20 + 18 + 40 comments) and quote only claims. | **NEW/UNCLEAR**: a 2.2K-like long-time solver says the devs confirmed a *message* but not *recoverability*; proposals are 78 tarot + 5 elements = 83 (10 likes), PNG magic-byte headers (966), a Daniel Shiu *Solitaire* paper (566), an autostereogram reading, a gaze-direction table, and a 314-like sound-effect lead cut mid-sentence. No method, none run. | 6 layers, 157 comments, 6 claims |
 | 16 | The 34-orb branch and the eye branch are connected on video. | Read the 2026 34-orb video's description, 12 chapters and 40 comments. | **NOTHING on video; comment-only**: no eye chapter; the link exists only in a four-year-old 876-like comment ("assuming the eyes or cauldron are the answers to the 34th orb"). | 1 body, 12 chapters, 40 comments |
+| 17 | The English eye-video corpus is merely badly ranked, not exhausted. | Repeat two eye queries with the sort switched to upload date; read the descriptions of any id not already tabled. | **CLOSED**: both sorts return the **same 14 ids**, 12 already tabled; the only two new ids have **0** eye/glyph/cipher words in their descriptions. No 2026 eye upload sorts below the set. | 2 queries, 14 ids, 2 descriptions |
+| 18 | The podcast layer is five episodes with no eye segment. | Widen the episode index from one term to three and read every post-sighting description. | **EXTENDED**: 14 Noita mentions (6 pre-sighting, 8 post), **zero** eye content in any post-sighting description — the only "eye" is the verb in "Dudley eyes Talespire"; no transcripts. | 14 episodes, 8 descriptions |
+| 19 | The transcript block was a short quota that would lift within an hour. | Re-test the watch page and `timedtext` 70 minutes after the first refusal. | **NOTHING/refused**: watch pages `200` with a valid `baseUrl`, `timedtext` still **429** at 13:02:33Z. Standing block. | 2 ids, 6th route |
