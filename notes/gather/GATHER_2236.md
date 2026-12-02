@@ -891,7 +891,7 @@ Two bodies close the "per-letter step" question with explicit constants.
 by the 3-cycles (⋆, n−1, n) and (⋆, n, n−1) — the card picture is "touch the top two cards and one random
 position". Their Theorem 1.1: the limit profile is again d_TV(Poi(1+e^{−c}), Poi(1)), now at
 ⌈(n − 3/2) log n + cn⌉ steps, with a window of order n, and the limit is uniform on A_n, not on S_n. At
-n = 83 that is 81.5 × log 83 = **360.1** steps — twice the random-transposition threshold, level with
+n = 83 that is 81.5 × log 83 = **360.1** steps — about twice the random-transposition threshold, level with
 top-to-random (366.8). It is also the cleanest concrete instance of the parity-class support point in
 F2236-41: the walk can never leave A_n, so "uniform" has to mean uniform on the parity class.
 
@@ -920,8 +920,8 @@ The pair says something the note could previously only assert: the constant in f
 function of how many cards a step touches, moving continuously from 1 (one card) to ½ (two random cards),
 and no published step shape in this family reaches five moves' worth of mixing. A step that touches a
 bounded number of cards pays between ½ and 1 times n log n; a *reader* that follows only k of the n cards can
-pay ½ n log k (S2236-34). Those are the only two published ways to get below 183.4 at 83 cards that this step
-read, and neither approaches 5.
+pay ½ n log k (S2236-34). The only route below 183.4 at 83 cards that this step read is therefore the reader
+projection (136.8 at k = 27); every *step* shape read here pays at least ½ n log n, and none approaches 5.
 
 One more observable, and the last body read (Krityakierne & Thanatipanonda, S2236-38). After k GSR riffles of
 n cards, a player guessing each card in order without feedback does best, for every fixed k and large n, by

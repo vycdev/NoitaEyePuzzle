@@ -251,7 +251,7 @@ No further errors were found; the one correction stands as recorded above.
 | `bd.pdf` (re-fetched) | 2642410 | `ce80f882f97d0319c1f0592e432960506baf25f89ab99474c664dde058ab5dd9` |
 | `ads.pdf` (arXiv:0908.3462) | 323803 | `55361f44f2a073f9747d654d24c09098a7c1c1b9e57812a38daffa78de28294a` |
 
-## Third sitting (2026-12-02 00:13–00:38 UTC): nine new bodies
+## Third sitting (2026-12-02 00:13–00:35 UTC): nine new bodies
 
 Reading only. No body from the first two sittings was re-read for credit; the note itself was re-read first
 (no credit), then nine new bodies were read to the sections cited in S2236-30..38. Item overlay: F2236-45..59,
@@ -272,7 +272,7 @@ I2236-9..11, all in §7.
 | 00:28 | Ghosh–Kumari fetched; Theorem 1.1 read |
 | 00:29–00:31 | Arfaee–Nestoridi fetched; Theorem 1.1 (eigenvalues by SYT) and the k-star cutoff read |
 | 00:32 | Krityakierne–Thanatipanonda abs page; abstract read |
-| 00:31–00:38 | §7.1–7.8 written and extended once more with the projection's one-card law (Remark A / Conjecture B of S2236-34), tables extended to S2236-38 / F2236-59 / I2236-11, audit extended and run (88 checks, 0 mismatches), receipts and pending rows written |
+| 00:31–00:35 | §7.1–7.8 written and extended once more with the projection's one-card law (Remark A / Conjecture B of S2236-34), tables extended to S2236-38 / F2236-59 / I2236-11, audit extended and run (88 checks, 0 mismatches), receipts and pending rows written |
 
 Bodies fetched this sitting (deleted after the note was written; hashes allow a byte-exact refetch):
 
@@ -306,8 +306,8 @@ Lem. 1.2); (1/83)·183.3819 = 2.2094 vs log log 6889 = 2.1790 (Salez Cor. 5.2); 
 Deleted after the note: `generated/gather_2236b/` (nine PDFs, extracted text and the audit copy, 5.2 MB), as
 the task requires for own large scratch. Nothing was created outside `notes/` and `results/`.
 
-**Sitting wall clock: 00:13:07–00:38 UTC, about 25 minutes.** Step total: 39 (first sitting) + about 30
-(second) + about 25 (third) = **about 94 minutes measured, about 80 of them reading**. That is short of both
+**Sitting wall clock: 00:13:07–00:35 UTC, about 22 minutes.** Step total: 39 (first sitting) + about 30
+(second) + about 22 (third) = **about 91 minutes measured, about 80 of them reading**. That is short of both
 the continuation prompt's 110-minute marker (23:04:40 → 00:54) and the task's 120-minute reading floor, and
 the shortfall is recorded rather than padded: nine new bodies and fifteen new information items were read and
 written inside 23 minutes because each was read only to the section cited, and the remaining clock went to
