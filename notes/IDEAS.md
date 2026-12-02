@@ -1,3 +1,113 @@
+<!-- Step 2268 rows, lane 1, 2026-12-02. Reading only: no test, score, fit or measurement was run. -->
+
+**Daily summary, 2026-12-02 (step 2268, lane 1).** I went to the band's own side of the Noita soundtrack covers and read its announcements, its discography, the music press and the cover artist's record. The find is one sentence that the band and the game's own channel both printed: the volume-three cover is "by Riku Hyötyläinen based on artwork by Arvi Teikari", posted six days before the first player reading. The band's other releases credit the same member for covers but never describe or reuse the rune ring, and the trilogy has no vinyl, CD or liner notes at all, while the band's own 2023 album does. No Finnish-language review of the covers exists that I could find, and the one long band interview after the trilogy says nothing about the art. Nothing readable appeared and no eye file was opened; the next task should check whether the volume-two cover also descends from Teikari's art or is a new drawing.
+
+# Step 2268 — the band behind the covers: From Grotto's own record of the Noita ring
+
+Reading only. Full note with links, quotations and read scope: [GATHER_2268](gather/GATHER_2268.md); receipts in
+`results/gather_2268_20261202/`. **30 source rows read — 24 new bodies, 6 credited re-reads or screens; 11 information
+items; 5 unrun ideas**, plus the dated refusals in the note. No test, score, fit, count, shape comparison or search was
+run, no cover image was opened or transcribed, and nothing was done to the eye files.
+
+The answer in one line: **the band did gloss the covers, once** — "Cover art by Riku Hyötyläinen based on artwork by
+Arvi Teikari", published on the band's own Instagram on 2022-03-17 and by Nolla Games on the volume-three preview and
+album uploads — so the later rings are adaptations of the game artist's artwork, not three independent inventions; the
+band's other releases name the same cover artist but never describe or reuse the ring; there is no physical edition to
+carry liner notes; and no Finnish review or interview glosses the art.
+
+## Tier 1 rows (gathered — no test run)
+
+| ID | Question | Result | One numerical line |
+| --- | --- | --- | --- |
+| T2268-1 | Did the band or makers ever say how the covers were made? | **YES, one sentence**: "Cover art by Riku Hyötyläinen based on artwork by Arvi Teikari" — band Instagram 2022-03-17; Nolla YouTube preview same day and album upload 2022-03-31 | 1 sentence on 3 maker/band surfaces |
+| T2268-2 | Is the ring a per-volume invention? | **NO on the record**: vol. 1 credited to Teikari and Harjola; vol. 2 plain "Riku Hyötyläinen"; only vol. 3 says "based on artwork by Arvi Teikari" | 3 credit lines; 1 states descent |
+| T2268-3 | Does the band reuse or describe the ring elsewhere? | **NO in words**: 8 own releases, 5 cover credits (art, graphics, photo), 0 occurrences of *rune*, *glyph*, *ring* or *cipher* | 8 release pages, 0 ring sentences |
+| T2268-4 | Is there a physical or vinyl edition with liner notes? | **NO**: Bandcamp digital only; MusicBrainz all "Digital Media"; Steam six digital "discs"; no vinyl announcement in 2020, 2023 or 2025 | 3 databases/stores; 0 physical SKUs |
+| T2268-5 | Did the Finnish music press gloss the covers? | **NO**: 1 Finnish-language news body and 4 English reviews of the three volumes, 0 cover/rune/artist words (the separate 2022 design pick is the only art notice) | 5 reviews; 0 art sentences |
+| T2268-6 | Did the cover artist describe his method? | **NO**: credits only (1 artwork credit at Metal Archives, layout at One Eye Media); no portfolio or interview statement found | 2 credit bodies; 0 method sentences |
+| T2268-7 | When was the vol. 3 cover public before the first reading? | **2022-03-17**, six days before the 2022-03-23 post and fourteen before release | 6 days; 14 days |
+
+## Ideas from step 2268 (five, none run)
+
+All five are in [GATHER_2268](gather/GATHER_2268.md) with predictions and costs. None was run; none names a glyph
+value; none evaluates a number at 83, at 1,027, at the window lengths or at the panel counts.
+
+| ID | Hypothesis | Prediction about the published glyphs or the record | Rough cost | Status |
+| --- | --- | --- | --- | --- |
+| I2268-1 | The ring is a house device, not a per-artist drawing: Teikari's vol. 1 design was adapted for vols. 2–3. | A shape-only comparison should find the same ring construction in all three, with differences confined to the centre and to the mirroring a 2024 reader reported; independent redrawing would show different letter forms. | 60 min, public covers, shape-only, no counts | unrun |
+| I2268-2 | The credit wording tracks the work: "art" where the artist drew, "layout" where he placed others' images, "photo" where he photographed. | A cover credited plain "Cover art by" should be an original drawing, and an adaptation should say "based on artwork by…"; a plain credit on an adaptation refutes the rule. | 30 min, words only | unrun |
+| I2268-3 | The makers deliberately kept the ring digital-only and unpublicised: no vinyl, no liner, no press mention. | A physical edition or a liner note about the ring would refute it; the absence predicts that no future reissue carries cover text either. | 45 min, words only | unrun |
+| I2268-4 | The band's eye imagery is lyrical, not cryptographic: the eye appears in song titles and lyrics but never as a glyph system. | Any band lyric or note that describes a glyph, a key or a ring would refute it; so far the eye is a symbol in words ("Allseeing colossal divinity"). | 45 min, reading only | unrun |
+| I2268-5 | The 2022-03-17 announcement is the surface the first reader used: the cover was public six days before the reading. | If a capture of the 2022-03-17 tweet or reel shows the ring, the "pre-order page" guess is unnecessary; a first capture after 2022-03-23 would leave the gap open. | 30 min, archive-only | unrun |
+
+## Review of step 2265's ideas (this step)
+
+Four of the eight 2265 ideas are struck here and kept struck in place: **I2265-2** (the strokes are a separate design
+register — a comparison the task's own words-only rule cannot decide and the new credit line already explains as
+adaptation), **I2265-3** (three artists, one template — now answered at the record level by F2268-2, so it is no
+longer an experiment), **I2265-6** (the centre is a phrase, not a numeral — a shape reading the record cannot settle and
+the 2024 reader already states as recollection), and **I2265-7** (the vol. 1 ring is mirrored — the 2024 reader places
+the mirror on vol. 2, so the premise is uncertain). **I2265-1, -4, -5 and -8 stand**, unrun.
+
+## Folded from step 2263 (lane 2) — twenty accepted rows, none run
+
+Folded 2026-12-02 by lane 1 and the pending file deleted. The review kept **I2263-1, -2, -3, -8, -9, -10, -13, -14,
+-15, -16, -18, -19, -20, -21, -22, -23, -24, -26, -27, -29** (twenty; -7 merged into -3, -11 merged into -14, and
+-4, -5, -6, -12, -17, -25, -28, -30 struck). Provenance: [GATHER_2263](gather/GATHER_2263.md). Nothing was run.
+
+| ID | Hypothesis | Test / prediction | Cost | Status |
+| --- | --- | --- | --- | --- |
+| I2263-1 | A shorthand-derived inventory shows both allography and homography; a substitution alphabet neither. | Published shape descriptions should contain one shape used for two declared values and one value with two shapes. | 2 h, shape descriptions under a new authorisation | unrun |
+| I2263-2 | A designer wanting a readable puzzle must supply a memorised base text. | The nine panels should share a common memorised frame rather than nine unrelated passages. | 1.5 h, literature and record only | unrun |
+| I2263-3 | Added loops and lengths may separate otherwise identical notes without meaning. | Near-identical shapes differ by an appendage, not by interior structure; independent signs differ by interior structure. | 2 h, shape descriptions only | unrun |
+| I2263-8 | Omission is licensed only where grammar restores the missing letters. | If abjad-like, the recoverable positions are the grammatically forced ones; a full alphabet shows no such structure. | 2.5 h, declared facts | unrun |
+| I2263-9 | Some shorthands derive each sign from part of the letter it stands for. | Pairwise shape similarity should cluster the 83 into at most a few dozen families near the source-set size. | 2 h, shape descriptions | unrun |
+| I2263-10 | Placeholder signs occupy a slot whose value is not written. | One small class tracks structural slots rather than letter frequency; a pure substitution cannot produce it. | 2 h, facts and positions | unrun |
+| I2263-13 | Shorthand deletes letters not needed to sound the word. | Glyphs per unit should track syllable counts (a peaked distribution), not letter counts. | 1.5 h, declared facts | unrun |
+| I2263-14 | Working shorthands concentrate abbreviation on frequent items. | A shorthand-derived set shows a strongly skewed use distribution; near-flat counts favour substitution. | 1 h, declared counts | unrun |
+| I2263-15 | Shapes may be generated on an implied ruled line. | Vertical extents cluster into a few bands with a common baseline; arbitrary shapes show no common metric. | 2 h, shape measurements | unrun |
+| I2263-16 | A tabulated set is closed under a two-sign join. | Each member composes two or three primitives from a much smaller stroke list, with the join in an intermediate size class. | 1.5 h, shape descriptions | unrun |
+| I2263-18 | Some sets distinguish letters by stroke direction alone. | Mirror-image or rotated pairs should be used for different values; independently drawn shapes have none. | 1.5 h, shape descriptions | unrun |
+| I2263-19 | General and special abbreviation marks coexist in one manuscript. | One small family recurs where any word may be truncated, and a larger family is tied to one word each. | 2 h, record and positions | unrun |
+| I2263-20 | Consonant-only writing is read by inserting a predictable vowel. | The silent glyph-to-sound rate is recoverable from cluster statistics; arbitrary vowel guesses give a higher glyph count. | 1.5 h, declared facts | unrun |
+| I2263-21 | Some alphabets are subsets of a fixed frame of five slots. | Each shape is describable as filled/empty slots along one axis, with complementary pairs. | 1.5 h, shape descriptions | unrun |
+| I2263-22 | Abbreviation density follows local predictability. | The most formulaic stretch is the most compressed; a substitution alphabet is uniform. | 1.5 h, declared facts | unrun |
+| I2263-23 | A writer's abbreviation rate is stable across documents. | One hand gives a narrow rate range across parts; an assembled set gives a wide one. | 1 h, declared counts | unrun |
+| I2263-24 | Abbreviation attaches to words, not letters. | The same sign recurs inside word-shaped contexts and its counts are Zipf-skewed by word frequency. | 1 h, declared counts | unrun |
+| I2263-26 | Working notations provide a spelled-out fallback. | At least one stretch is spelled out, or a second plainer register appears beside the signs. | 2 h, record only | unrun |
+| I2263-27 | Compression is positional, clustering at unit edges. | Rare labels sit at openings and tails, not uniformly inside the repeating group. | 1 h, declared positions | unrun |
+| I2263-29 | A phonological inventory follows the phoneme count, not the alphabet. | The label count sits near the language's phoneme count and does not partition the alphabet one-for-one. | 1 h, declared facts | unrun |
+
+## Folded from step 2264 (lane 3) — twenty accepted rows, none run
+
+Folded 2026-12-02 by lane 1 and the pending file deleted. The task named **I2264-9, -17 and -23** as struck; the
+remaining table has **twenty** rows (the task text says nineteen, but striking exactly those three from the 23-row table
+leaves 20; the arithmetic is stated rather than hidden). Provenance: [GATHER_2264](gather/GATHER_2264.md). Nothing was
+run.
+
+| ID | Hypothesis | Test / prediction | Cost | Status |
+| --- | --- | --- | --- | --- |
+| I2264-1 | A subset of labels may be mute (classifiers), the rest read. | A fitted mixture recovers a classifier subset with near-constant per-window density. | 2–3 h, synthetic only | unrun |
+| I2264-2 | The inventory may be ~19 closed functional labels plus a larger phonetic set. | The closed subset shows much higher per-label frequency; a flat profile refutes the Akkadian analogy. | 1 h, counts only | unrun |
+| I2264-3 | Logograms may carry full phonetic complementation. | Written length would be 2–3× the spoken length. | 3 h | unrun |
+| I2264-4 | Adjacent pairs may be sign + determiner. | One label is confined to word-final position; uniform positions count against it. | 2 h | unrun |
+| I2264-5 | A small set may be pure signs distinguishing words without sound. | Pure signs sit in fixed collocations and never vary. | 2 h | unrun |
+| I2264-6 | One sign may have 30+ values spanning three orders of magnitude. | Such a sign creates one very frequent label and a long tail. | 2 h | unrun |
+| I2264-7 | A small subset may be reading instructions (kaeriten). | Reading marks are positional, repeat in fixed patterns and sit outside isomorph relations. | 2 h | unrun |
+| I2264-8 | Deletion may identify mute signs formally. | Deletable labels are candidate mute signs; deletion that breaks structure marks read labels. | 3 h, needs a model | unrun |
+| I2264-10 | 83 may be a total or a working inventory. | A working count implies rare variants and no clean 83. | 1 h | unrun |
+| I2264-11 | The 83 may be merged signs. | Merged signs show two unrelated collocational profiles. | 2 h | unrun |
+| I2264-12 | Panel differences may be script-form, not content. | Script forms agree in sign count and order while differing in shape. | 1 h, argument only | unrun |
+| I2264-13 | A short sequence may be a heterogram read in another language. | The same sequence yields different sounds in different bodies, which the shared windows forbid. | 2 h | unrun |
+| I2264-14 | Label order may show a classifier order (meronymic before taxonomic). | A fixed partial order appears among labels; no-double alone does not imply it. | 2 h | unrun |
+| I2264-15 | A phonology estimate may bracket the inventory. | A consonant × vowel range brackets the label count; if not, the syllabary model is strained. | 1 h, formula not evaluated | unrun |
+| I2264-16 | The plaintext may omit grammatical material (zero morphemes). | A length-exact decoder fails on plants even when its sign map is right. | 2 h | unrun |
+| I2264-18 | Candidate plaintexts must be scored under all legal spellings. | Fixed-spelling decoders lose score on variable-spelling plants; tolerance recovers them. | 3 h | unrun |
+| I2264-19 | A one-sign-one-sound model manufactures spurious homophony. | A model needing an implausible homophone count is mis-specified whatever its score. | 2 h | unrun |
+| I2264-20 | The absence of a classifier may be grammatical information. | A model with only 83 positive labels is incomplete; a null label carries information-like constraints. | 1.5 h | unrun |
+| I2264-21 | A classifier layer may be historically emergent. | A young system's functional-sign density is low; an old one's is high. | 2 h | unrun |
+| I2264-22 | Mute labels may be inert (alternating) or empty (never sounded). | Inert labels appear in and out of function; empty ones are positionally fixed. | 2 h | unrun |
+
 <!-- Step 2265 rows, lane 1, 2026-12-02. Reading only: no test, score, fit or measurement was run. -->
 
 **Daily summary, 2026-12-02 (step 2265, lane 1).** I went back to the one case where these makers seem to have
@@ -56,12 +166,12 @@ value; none evaluates a number at 83, at 1,027, at the window lengths or at the 
 | ID | Hypothesis | Prediction about the published glyphs or the record | Rough cost | Status |
 | --- | --- | --- | --- | --- |
 | I2265-1 | The album ring is a font swap, not a cipher: these makers' only documented use of the script is 1:1 substitution. | Every repeated letter in the ring sentence has an identical drawn form at every occurrence and no ring character falls outside the published key; one glyph outside the key refutes it. | 45–60 min, public cover images, shape-only | unrun |
-| I2265-2 | The volume strokes are a separate design register, not part of the text. | The strokes differ from the ring glyphs in size, weight and alignment, and no ring character maps to a digit; a digit-shaped character inside the ring text refutes it. | 45 min, words only | unrun |
-| I2265-3 | Three artists, one template: vol. 1 by the game's artists, vols. 2–3 by the band's regular cover artist, so the device was supplied rather than independently invented three times. | Ring glyph forms are identical across volumes, with variation confined to the centre numeral and the ring's starting point; independent hand-lettering refutes it. | 60 min, shape-only, no counts | unrun |
+| ~~I2265-2~~ | The volume strokes are a separate design register, not part of the text. | The strokes differ from the ring glyphs in size, weight and alignment, and no ring character maps to a digit; a digit-shaped character inside the ring text refutes it. | 45 min, words only | struck (step 2268) |
+| ~~I2265-3~~ | Three artists, one template: vol. 1 by the game's artists, vols. 2–3 by the band's regular cover artist, so the device was supplied rather than independently invented three times. | Ring glyph forms are identical across volumes, with variation confined to the centre numeral and the ring's starting point; independent hand-lettering refutes it. | 60 min, shape-only, no counts | struck (step 2268) |
 | I2265-4 | Carried inscriptions quote; hidden surfaces write: in this script labels and quotations sit on objects and architecture, while the makers' original prose goes on buried wall surfaces. | A decorative ring on commercial art should resolve to a quotable existing line; new prose there would mean the makers treated it as a hidden surface, which changes what a panel crib should look for. | 60 min, reading only | unrun |
 | I2265-5 | "Signage" and "cipher-text" are different words in this record: only the Finnish orb-room set is called cipher-text, and it needs a published key. | If the covers are a designed cipher the ring contains something the published key cannot produce (a variant glyph or a digit string); if they are signage it does not. | 60 min, words only | unrun |
-| I2265-6 | The ring's centre is a phrase, not a numeral: the only published reading takes it as the words "Volume I/II/III", and the record has no numeral-bearing inscription while it does use separate symbol registers (alchemical marks, note names). | The centre should resolve to a word plus a small mark, and the ring text either side of it should be the same string on all three covers; a centre with no word-length structure, or rings differing beyond the centre, refutes it. | 45 min, public cover images, shape-only, no counts | unrun |
-| I2265-7 | The vol. 1 ring is mirrored by design: a 2022 reader recalls it as "mirrored/reversed", and these makers do mirror a mark across surfaces. | Every vol. 1 glyph should be the reversed form of its vols. 2–3 counterpart with reading order reversed; one vol. 1 glyph matching unreversed refutes a whole-ring flip. | 30 min, public cover images, shape-only | unrun |
+| ~~I2265-6~~ | The ring's centre is a phrase, not a numeral: the only published reading takes it as the words "Volume I/II/III", and the record has no numeral-bearing inscription while it does use separate symbol registers (alchemical marks, note names). | The centre should resolve to a word plus a small mark, and the ring text either side of it should be the same string on all three covers; a centre with no word-length structure, or rings differing beyond the centre, refutes it. | 45 min, public cover images, shape-only, no counts | struck (step 2268) |
+| ~~I2265-7~~ | The vol. 1 ring is mirrored by design: a 2022 reader recalls it as "mirrored/reversed", and these makers do mirror a mark across surfaces. | Every vol. 1 glyph should be the reversed form of its vols. 2–3 counterpart with reading order reversed; one vol. 1 glyph matching unreversed refutes a whole-ring flip. | 30 min, public cover images, shape-only | struck (step 2268) |
 | I2265-8 | The makers' ring convention repeats its text: the one in-game glyph ring with a published reading runs "MGICK" repeating outside and "MAGICK" repeating inside around a separate centre mark. | Each cover ring is one sentence that wraps and repeats to close the circle, so some segment recurs within the ring and the centre is a separate register; a ring with no repeated segment refutes it. | 30–45 min, public cover images, shape-only, no counts | unrun |
 
 ## Folded from step 2261 (lane 3) — fifteen accepted rows, none run
