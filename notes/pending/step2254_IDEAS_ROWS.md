@@ -2,7 +2,7 @@
 
 Task: community video and audio transcripts (step 2254, lane 3). Full note:
 [`notes/gather/GATHER_2254.md`](../gather/GATHER_2254.md), receipts in
-`results/gather_2254_20261202/`. Read-only; 50 sources, 34 information items, 20 unrun ideas.
+`results/gather_2254_20261202/`. Read-only; 50 sources, 35 information items, 20 unrun ideas.
 Nothing was measured on the eyes and no ciphertext was opened.
 
 Two-sentence summary for the ledger: This step read the spoken record around the eye
@@ -45,4 +45,5 @@ eye body.
 | 19 | The transcript block was a short quota that would lift within an hour. | Re-test the watch page and `timedtext` 70 minutes after the first refusal. | **NOTHING/refused**: watch pages `200` with a valid `baseUrl`, `timedtext` still **429** at 13:02:33Z and again at 13:11:37Z (79 minutes on). Standing block. | 2 ids, 7 retests || 20 | A second and third video host carry the eye corpus. | Search Odysee/LBRY (`lighthouse.odysee.tv`, then the network's `claim_search`) and Dailymotion's public video API for the eye and cipher terms. | **NOTHING**: `noita cipher` returns 0 claims, `noita eye` 3 unrelated; of 30 Noita claims on LBRY and 40 Dailymotion results, none is about the eyes. The corpus closes on four hosts. | 4 terms, 2 hosts, 0 bodies |
 | 21 | The eye corpus is exhausted only under the "eye" vocabulary. | Repeat the sweep with the Shorts filter and with `noita glyphs`, then read the descriptions of every id not already tabled. | **CLOSED**: 11 of 16 and 13 of 19 results already tabled; of the new ids, four are collisions (a 2022 guide to the solvable Snowy Depths "Eye puzzle", a 9-second meme, a boss-legs clip, a 100% blind run) and one is eye-adjacent (FuryForged's 2024 Cessation video). **0** new eye-message bodies. | 2 query sets, 29 results, 6 new ids |
 | 22 | The 2023 uploader's own follow-up link points at readable later work. | Re-request `b23.tv/LXutmGo` with mobile and desktop client names. | **CLOSED**: `{"code":-404,"message":"啥都木有"}` at 13:12:21Z — the link is dead, not script-gated, so the only pointer from that video to later work cannot be dated or read. | 1 link, 2 client names |
+| 23 | The creator's own comment layer links the eye branch to a newer secret. | Read the 39-comment layer under the 2024 Cessation video (`MDggSKexBDc`). | **NEW/UNCLEAR**: the pinned comment (251 likes) says the Cessation tree-pillar glyph set has "9 messages with 4/5 being pairs. Just like the eyes" — a structural analogy posted as a comment, not tested here; two further comments read other secrets as glyph-bearing by resemblance and one says "the eye arg is being gatekeeped". | 39 comments, 1 claim |
 

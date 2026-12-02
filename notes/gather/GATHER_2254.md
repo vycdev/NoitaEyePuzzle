@@ -11,11 +11,11 @@ written outside this repository.
 12:32:23, 12:39:42, 12:44:42 and 12:45:50 (second continuation), then 12:52:21, 12:55:50, 12:56:34,
 12:57:18 and 12:57:50 (third continuation), then **13:01:32, 13:02:33, 13:02:49, 13:03:07,
 13:03:24, 13:03:33, 13:03:41 and 13:06:04** (fourth continuation), then **13:11:01, 13:11:37,
-13:12:02, 13:12:13, 13:12:21, 13:12:56, 13:13:12, 13:13:21, 13:13:37, 13:13:48 and 13:16:49**
-(fifth continuation). The stage boundaries below are **bracketed between those samples**, not
-sampled at each stage. Measured awake span start→last reading sample: **103 minutes** — 37 in the
+13:12:02, 13:12:13, 13:12:21, 13:12:56, 13:13:12, 13:13:21, 13:13:37, 13:13:48, 13:16:49 and
+13:44:10** (fifth continuation). The stage boundaries below are **bracketed between those samples**, not
+sampled at each stage. Measured awake span start→last reading sample: **104 minutes** — 37 in the
 first session, 19 in the first continuation, 13 in the second, 15 in the third, 5 in the fourth,
-14 in the fifth; writing and checking then ran from the last sample to the commit, reported in the
+15 in the fifth; writing and checking then ran from the last sample to the commit, reported in the
 receipts.
 
 Scope: community-made video and audio only. Developer streams, interviews and the official
@@ -36,7 +36,7 @@ mini-documentary belong to lane 1 and were not opened.
 | 3 fourth continuation | 13:01–13:03 | Caption route re-tested after a 70-minute gap (`429` again); **upload-date-sorted** YouTube queries return the **same 14 ids** as the relevance-sorted ones, all already tabled, and the only two ids not previously tabled are eye-free by description. Corpus closure. |
 | 5 fourth continuation | 13:03 | Podcast index widened from "Noita" to three query terms: **14** payload hits, of which **12** are the game (6 pre-sighting, 6 post), every post-sighting description eye-free; the other two are the Finnish word "noita" (witch) and a surname. Stage 5's "two or three podcasts" is met four times over. |
 | 3–5 third continuation | 12:52–12:57 | Transcript route tested a fourth way and refused again; Finnish-language sweep (never made before) returns **no Finnish eye body**; archive.org id lookups return **0** mirrors for all nine refused videos; **6 new bodies** (S2254-38…-43: the 2026 34-orb video, one eye-free 2026 review, and four comment layers — GLoWhNo, FuryForged 2026, Tedanor/Russian and the 42-minute post-mortem) and **2 new information items**. |
-| 3, 4, 5 fifth continuation | 13:11–13:16 | **5 new bodies or query sets** (S2254-46…-50: Odysee/LBRY index, Dailymotion index, the shorts- and "glyphs"-sorted YouTube query sets, four title collisions, FuryForged's Cessation video) and **3 new information items**. Two video hosts closed with zero eye bodies; the seventh caption refusal at 13:11:37Z; the author's own follow-up short link is dead. |
+| 3, 4, 5 fifth continuation | 13:11–13:16 | **5 new bodies or query sets** (S2254-46…-50: Odysee/LBRY index, Dailymotion index, the shorts- and "glyphs"-sorted YouTube query sets, four title collisions, FuryForged's Cessation video) and **3 new information items**. Two video hosts closed with zero eye bodies; the seventh caption refusal at 13:11:37Z; the author's own follow-up short link is dead. | The last read of the step was the **comment layer** of S2254-50 (13:43–13:44Z), which carries the creator's own pinned structural analogy between the Cessation tree-pillar glyphs and the eyes (F2254-35). |
 
 The single constraint that shaped the step: **YouTube stopped serving transcripts to this IP
 from 11:52Z.** `youtube-transcript-api` answered `IpBlocked`; the innertube `player` call answered
@@ -162,7 +162,7 @@ FuryForged videos was already held (S2211-4, S2155-7, S2215-18/19/20/29), and th
 | S2254-47 | **Dailymotion** public video API `api.dailymotion.com/videos?search=noita` (40 results) and the `/video/<id>` record for two of them | **new method, negative**: all 40 are trailers (E3 2018, 1.0 launch, regional variants), press coverage, let's-plays, or unrelated Finnish/Spanish items; the one 2025 essay ("How Sorcery and Technology Destroy the World", 529-char description) has **0** eye/cipher words. No eye body. |
 | S2254-48 | YouTube `noita eye` under the **Shorts** filter (`sp=EgIYAQ%3D%3D`) and `noita glyphs` (unsorted), read 2026-12-02T13:12:56–13:13:48Z | **new method**: 16 and 19 results; **eleven** ids already tabled; **six** new, of which four are collisions (see F2254-32) and two are ordinary Noita videos (below). |
 | S2254-49 | `7IHOPGeG2VE`, [Noita - (Snowy Depths) How to solve the Eye puzzle (for wands and achievement)](https://www.youtube.com/watch?v=7IHOPGeG2VE), 2022-01-17T15:00:02−08:00, 1:01, 5,756 views | **new**: title, description and date. A different, solvable in-game puzzle; no message claim. |
-| S2254-50 | FuryForged, [Noita's incredible secret Cessation questline](https://www.youtube.com/watch?v=MDggSKexBDc), 2024-03-27T01:22:26−07:00, 17:21, 255,122 views | **new**: description (1,710 chars, **1** occurrence of "eye") and date. Cessation questline; the eye appears only as a yardstick for how large the new secret is. |
+| S2254-50 | FuryForged, [Noita's incredible secret Cessation questline](https://www.youtube.com/watch?v=MDggSKexBDc), 2024-03-27T01:22:26−07:00, 17:21, 255,122 views | **new**: description (1,710 chars, **1** occurrence of "eye"), date, and its **39-comment layer** (read last, 13:43–13:44Z). Cessation questline; the description uses the eye only as a yardstick for how large the new secret is, but the pinned comment makes a structural comparison — see F2254-35. |
 
 ## Information
 
@@ -200,8 +200,9 @@ FuryForged videos was already held (S2211-4, S2155-7, S2215-18/19/20/29), and th
 | F2254-30 | **The English YouTube eye corpus is exhausted, not merely badly ranked.** Querying `noita eye messages` and `noita eye cipher` with the sort switched to **upload date** returns the same 14 ids that the relevance sort returns, and every one of them is already tabled in this note (12 bodies, plus two that were never tabled because their own descriptions have **0** eye/glyph/cipher words). Two different orderings of the same query space agreeing on the whole result set is what a closed corpus looks like: there is no 2026 upload about the eyes that sorts below this set, and no video that only the date sort can find. The negative is scoped to these two queries on this host; it does not cover the five language sweeps already recorded, the account-only venues, or any body whose title and description avoid every eye term. | S2254-44, S2254-43 |
 | F2254-31 | **The podcast layer is twelve game mentions, and the six that post-date the sighting are all incidental.** Widening the index from "Noita" to three terms gives 14 payload hits, of which **12 are the game**: six pre-sighting (DL Gaming 2018-08-28, One Life Left 2019-11-13 and 2019-11-27, Eight and a Half Bit 2020-02-02, The Secret Lives of Games parts 1 and 3) and six after (Dud & Dan 2021-04-26, Consistently Off 2021-07-10, Glass House Games 2021-07-29, Lost Levels Club 2023-04-23, RoguePod 2024-12-11, Grogpod 2025-03-12). Every post-sighting description has **zero** eye content; the only "eye" in the set is the verb in Dud & Dan's "Dudley eyes Talespire as a potential purchase". The two remaining hits are not the game at all: `Kurja juttu` 228 "Vietnamin Syanidinoita" (2026-11-26) uses the Finnish word *noita*, "witch", and `Crece siempre` is a parenting episode by a host named Noita D'Esc. None of the twelve publishes a transcript, so this establishes absence in the published layer only. | S2254-45, S2254-34, S2254-17 |
 | F2254-32 | **"Eye" is a four-way title collision in this corpus, and one collider is an older in-game puzzle that people solve.** Beyond the Paha Silmä item video and the 2020 "glyph" vocabulary (F2254-11), a 2022-01-17 guide titled "How to solve the **Eye puzzle** (for wands and achievement)" is about the Snowy Depths puzzle that awards two wands and an achievement pillar — a solvable mechanic, not the messages, and its description never uses the word "eye". Two further hits are pure noise: a 9-second 2024-08-30 meme ("I see the numbers everywhere", 1,624 views) under the Shorts filter and a boss-video clip about "Three-Eye's legs". So a keyword census of the video layer overcounts eye bodies by roughly one in three, and the collision class "eye puzzle = a room you can open" predates the message puzzle. | S2254-48, S2254-49, S2254-48 (Shorts ids `wzFacuQ-tdQ`, `3fnHRf-P20E`) |
-| F2254-33 | **By 2024 the community's "what is left unsolved" list is three items, and the eye is the yardstick the newest one is measured against.** FuryForged's Cessation video (2024-03-27) closes its description: the new questline has "no end, because the community now has ANOTHER secret to solve — one that might rival the eyes and cauldron". That is the same three-item frame the 2026 34-orb video and the 2022 cauldron video use (F2254-29, F2254-12), now with the newest branch placed beside the eyes rather than on top of them: no video in the layer proposes that the Cessation, the cauldron or the amulet decodes the eyes. | S2254-50, S2254-38, S2254-37 |
+| F2254-33 | **By 2024 the community's "what is left unsolved" list is three items, and the eye is the yardstick the newest one is measured against.** FuryForged's Cessation video (2024-03-27) closes its description: the new questline has "no end, because the community now has ANOTHER secret to solve — one that might rival the eyes and cauldron". That is the same three-item frame the 2026 34-orb video and the 2022 cauldron video use (F2254-29, F2254-12), now with the newest branch placed beside the eyes rather than on top of them: no video in the layer proposes that the Cessation, the cauldron or the amulet decodes the eyes — and the one place the two are put side by side structurally is the creator's own pinned comment under the same video (F2254-35). | S2254-50, S2254-38, S2254-37 |
 | F2254-34 | **The eye corpus is closed on four video hosts and the one lead the Chinese comment left is dead.** Odysee/LBRY holds no eye body (0 hits for "noita cipher", 3 unrelated for "noita eye"), Dailymotion's 40 Noita results are trailers and press, and the seventh caption re-test at 13:11:37Z answered **429** on a signed URL — 80 minutes after the first refusal. Separately, the follow-up short link the 2023 uploader posted in his own 294-like comment (`b23.tv/LXutmGo`) now returns `{"code":-404,"message":"啥都木有"}` at 13:12:21Z, so the only pointer from that video to any later work no longer resolves and cannot be dated or read. | S2254-46, S2254-47, S2254-10, S2254-1 |
+| F2254-35 | **The only structural comparison between the eyes and another secret is the creator's own pinned comment, and its second half is a claim about the eyes' pairing that this step did not test.** Under S2254-50 the pinned comment (FuryForged, 251 likes, "2 years ago") reports that the Cessation **tree-pillar** piece for the potion rain "contains another set of hidden glyphs", and adds: "there are 9 messages with 4/5 being pairs. Just like the eyes…hmmmmm." Nothing in the video says this; it is a comment posted after the fact, and the tree-pillar glyph set is a separate body (S2254-35) whose own comment layer mentions only that the eyes remain unsolved. Two further comments in the same layer read other secrets as glyph-bearing by resemblance ("15:40 those look a lot like the glyphs on the posts of the cauldron", 9 months ago) and state the community grievance in five words ("the eye arg is being gatekeeped", 6 months ago) — the shortest form of the withholding claim already recorded from the Discord timeline (F2254-22). The "4/5 pairs" phrase is recorded as the community's count, **not** re-checked here. | S2254-50, S2254-35, S2254-5 |
 
 
 ## Ideas
@@ -270,8 +271,8 @@ All unrun. Each names its prediction and cost; none was started. Costs are estim
 ## Limits
 
 - **The 120-minute reading floor was not met, nor was the 110-minute continuation floor: reading ran
-  11:33:39–13:16:49Z, 103 minutes measured (37 + 19 + 13 + 15 + 5 + 14 across six sessions), seven
-  minutes short of the continuation floor.** The blocker is
+  11:33:39–13:44:10Z, 104 minutes measured (37 + 19 + 13 + 15 + 5 + 15 across six sessions), six
+  minutes short of the continuation floor; the last read was one comment layer at 13:43–13:44Z.** The blocker is
   external and named: YouTube refused every transcript request from 11:52Z and was still refusing at
   12:54Z (IP block, then `UNPLAYABLE`, then `429` on a signed URL that the same client had just been
   issued, then `FAILED_PRECONDITION` on the page-issued transcript token), so the in-scope bodies
@@ -312,13 +313,13 @@ All unrun. Each names its prediction and cost; none was started. Costs are estim
   chapter list, the Korean description, the PAM5 and e-mail episodes, the wiki.gg page body, the
   Letaali/Striped crops). The continuation added no duplicate: neither new body appears in any
   earlier note, and the 42-minute cut they relate to keeps its own row.
-- Counting: 50 sources, 34 information items, 20 ideas. The instruction's "at most about 25" is
+- Counting: 50 sources, 35 information items, 20 ideas. The instruction's "at most about 25" is
   read as applying to the information items; the table stands nine over that soft cap, and the
   over-cap rows (F2254-26 … -34) are the closure facts — which non-English video
   bodies exist, what the podcast layer contains, what the comment layers actually say, what the audio
   and Finnish layers contain, whether the English video corpus is exhausted, how large the podcast
   layer really is, what the title collisions are, where the eyes sit in the community's remaining-secret
-  list, and which hosts hold the corpus — that no earlier row could carry. Three further candidate
+  list, which hosts hold the corpus, and the one pinned structural analogy — that no earlier row could carry. Three further candidate
   facts (the
   2020 "glyph" vocabulary, the colour claim, the cross-secret readings) were folded into F2254-12
   and F2254-22 rather than made into new rows.
