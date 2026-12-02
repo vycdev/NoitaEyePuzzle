@@ -198,8 +198,8 @@ followed, because blocked or not held: see "Found, not read".
 
 ## Sources
 
-Fourteen rows, each a link and a body actually read (thirteen works; S2267-14 is four entries of one
-reference wiki).
+Fifteen rows, each a link and a body actually read (fourteen works; S2267-14 is four entries of one
+reference wiki, and S2267-15 is a collection of conference abstracts read in part).
 
 | ID | Source | What was read | Extent |
 | --- | --- | --- | --- |
