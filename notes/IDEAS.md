@@ -7,14 +7,14 @@ three harmony classes, eleven to seventeen consonants depending on the speaker's
 types with the plain consonant-plus-vowel type alone at 40.4 per cent of syllables, and word-internal double
 consonants always split across a syllable boundary. Finnish words average about eight letters and roughly three
 syllables against English's 4.9 letters and 2.4 syllables, and Finnish is far more predictable from its spelling
-than English, but no published Finnish character entropy or unicity figure could be found, so that arithmetic
-stays unwritten. The fold puts the 1,600-map binomial family first on the shortlist, and the next Finnish step I
+than English; the only printed Finnish character-entropy row is an unrefereed table that fails its own arithmetic,
+so the usable anchor is about four bits per letter at order zero and the unicity arithmetic stays unwritten. The fold puts the 1,600-map binomial family first on the shortlist, and the next Finnish step I
 would take is transcribing the remaining ninety-three minutes of the 2021 museum interview.
 
 # Step 2250 — Finnish structure, redundancy figures, and the lane-1 fold
 
-Reading only; nothing was run, fitted or measured, and no glyph was counted. Twenty-two sources, twenty-five information
-items and seven unrun ideas are in [GATHER_2250](gather/GATHER_2250.md); receipts under
+Reading only; nothing was run, fitted or measured, and no glyph was counted. Thirty-two sources, twenty-six information
+items and eight unrun ideas are in [GATHER_2250](gather/GATHER_2250.md); receipts under
 `results/gather_2250_20261202/`. The folded rows below come from lane 3's step 2245 and lane 2's step 2246; the
 pending files are deleted now that their rows are here. Every row is unrun.
 

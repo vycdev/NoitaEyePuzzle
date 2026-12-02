@@ -32,6 +32,18 @@ evidence for every quote in `notes/gather/GATHER_2250.md`, and 22 MB is far belo
 | `ottawa.pdf` | J.-Y. Chouinard, CSI4138/CEG4394 notes (2002; IC table credited to Seberry) | 245,931 | `f68a68315caf35685b1abf1fd6b7979a517611e639ab4d076aef86206721622a` |
 | `visk398.html` | VISK §398 (Wayback 20250110130321) | 34,834 | `b55025db8458b1b699d369aa234c2268fcfbbe72694d62495b2f4dcb030847b0` |
 | `visk11.html`, `visk12.html` | Iso suomen kielioppi §§11–12, Wayback `20241223224336` / `20241223224340` of `scripta.kotus.fi/visk/sisallys.php?p=11` / `=12` | 56,559 / 52,757 | `ad37ec50bda22ded3944bd644a44b74d9e2c3a0d424495d8741991c2d7b2d6ba` / `c6998527e43b8ee2fcb71d3ff3b14b2080cb84ecfd42ae99b887a366fcac9096` |
+| `shannon_readme.md` | `jhnwnstd/shannon` README (character entropy and redundancy) | 5,033 | `088af7cd4cc57d4a2f2fffef0d58108e0d01ae11b0d5f12faf9fac546917f616` |
+| `eepelit_noita.html` | Eepelit, "Noita-peli – mitä se on…" (17.11.2024) | 211,475 | `1f6aee4342243e4767160092e9fb8386b24fbb10d9f5ec828b811c005f1100f8` |
+| `mdpi24280.html` | Levshina, *Entropy* 24(2):280 (2022) | 450,349 | `aef52473062b6a7258408a8ddb539b7125781c0e7a8c813d1611c2332e12f09c` |
+| `tcblex.html` (+`tcblex.txt`) | Nojonen et al., *Behavior Research Methods* 57(11):312 (2025), TCBLex, [PMC12528317](https://pmc.ncbi.nlm.nih.gov/articles/PMC12528317/) | 243,436 | `101ecef65d2bb47c7860ef7fd1ef6c7d8b418d25a650a48858b1addc23cc9066` |
+| `lastu.html` (+`lastu.txt`) | Itkonen et al., *Behavior Research Methods* (2024), LASTU, [PMC11335774](https://pmc.ncbi.nlm.nih.gov/articles/PMC11335774/) | 212,755 | `3cb1d9d34e2beb500963c96f94b940d907336c88ce74c4debfc2d8780a6bc8f2` |
+| `kultima2024.pdf` (+`.txt`) | Kultima, Ojanen & Nylund, *ToDiGRA* 7(1) (2024), "Noita: A Long Journey of a Game Idea" | 4,758,518 | `a3df5a093a3c8dd639735a72d0ca43fe0b0331e3047e724f08938c30f8534f0d` |
+| `hs2020.html` | Helsingin Sanomat 2020-04-21 (paywall shell) | 576,900 | `ff91b3b7347aff7f5df5889457af84e701619d888ac70ba7920d78ed888d7a0f` |
+| `plos_wordlen.html` (+`.txt`) | Wichmann & Holman, PLOS ONE 2023 (fetched, no Finnish value; unused) | 243,044 | `95914f686d759288171834d5091d1e0c9879b10c85d4abdaa006ae9c8b603162` |
+| `kk_pisin.html` | Vartiainen, Kielikello 3/2018, "Pisin sana" | 161,308 | `a98749b4faf722941efb3d66ca4003e9cb021e60df6b8d9d87f6ef9747ecb53c` |
+| `kk_yhdyssanat.html` | Kielikello 3/2016, "Kouluvaari ja sushibaari" | 179,630 | `8b990e1ae44d08f59ba0f3696f30a40e6244894e4390f2a15a680b5b6f3e9674` |
+| `syllstruct.pdf` (+`.txt`) | Ikwut-Ukwa et al., WCCFL 42 (2025), "Probabilistic Syllable Structure" | 453,456 | `f4ae1c40ef0acb5543a9f08c016445cf509691a7b6c43e9eb13d3d0dc404f734` |
+| `kimper2012.pdf` (+`.txt`) | Kimper & Ylitalo, WCCFL 30 (2012), disharmonic loanwords | 405,673 | `3457ccc9abd7daa8e180183b2cfda6025e1b0572a68c71bfcae9a25078c55974` |
 
 Extraction for the PDFs (pymupdf, already installed in `~/eyeloop/venv`):
 
@@ -45,7 +57,7 @@ script/style tags and tags with a small regex before grepping; no page was print
 Extracted text files (`.txt` beside each PDF/HTML), the refusal artefacts (`bauer12.pdf`, `fb_vapriikki.html`,
 `psydesc.html`, `visk13.html`, `yt_museum.html`, `wals22/26.html`, `virittaja38248.html`, the two Leipzig search
 pages) and files fetched but not used (`siivola05`, `intech`, `knight`, `muni04`, `plos_pmc`) are not listed
-individually. The whole ignored directory is 31 MB, kept because every quote in the note is checked against it;
+individually. The whole ignored directory is 32 MB, kept because every quote in the note is checked against it;
 nothing was deleted because nothing approaches the 1 GiB scratch limit.
 
 ## Refusals and walls (recorded, not bypassed)
@@ -57,6 +69,7 @@ nothing was deleted because nothing approaches the 1 GiB scratch limit.
 | `fi.muni.cz/usr/gruska/crypto13/crypto_04.pdf` | 404 | not used |
 | `scripta.kotus.fi/visk/…` (live) | Cloudflare "Just a moment…" 403 to a plain client | §11–12 read from the 2024-12-23 Wayback copies |
 | `link.springer.com/content/pdf/10.1007/978-3-662-04024-9_12` | 3 KB bot page (200, `text/html`) | Bauer's redundancy passage not read; listed under "Found, not read" |
+| `hs.fi/kulttuuri/art-2000006481859.html` | paywall: 3,942 characters of navigation, no body | listed under "Found, not read" |
 | `facebook.com/vapriikki/posts/…` | 62-byte shell | listed under "Found, not read" |
 | `noita.wiki.gg` page | 403 | not needed |
 | `youtube.com/watch?v=-g7ecK9L7_c` | 200, 1.36 MB, no `captionTracks` entry | Finnish audio stays unread; listed "Found, not read" |
@@ -67,8 +80,10 @@ paywall or challenge bypassed.
 ## Arithmetic performed
 
 Only hand-sized rechecks of printed numbers, each labelled in the note: the type/token ratios of S2250-4
-(2.21M/36.2M vs 0.385M/62.2M) and the relative gap between the two Finnish IC values (0.0738 vs 0.0699). No
-evaluation at 83, at 1,027 or at any window length; the unicity formula is written and left unevaluated.
+(2.21M/36.2M vs 0.385M/62.2M), the relative gap between the two Finnish IC values (0.0738 vs 0.0699), and the
+S2250-23 table's own arithmetic (`log2 29` = 4.86 against its printed H0 5.10; `(1 − 1.38/5.10)` = 72.94%
+against its printed 75.09%, with the other eleven rows agreeing to ≤0.2 points). No evaluation at 83, at 1,027
+or at any window length; the unicity formula is written and left unevaluated.
 
 ## Per-source reading log
 
@@ -98,10 +113,22 @@ What was actually opened, so the note's quotes can be audited without re-fetchin
 | S2250-20 (Kielikello 1/2003) | full article | the structural definition, 18 diphthongs and their restrictions, the Häkkinen 1978 test and the 1981 Language Board acceptance, the ambiguity sentence, the "no unconditional rule" sentence |
 | S2250-21 (R19-1007) | §4.2 (Finnish/Czech data), §4 (Czech 4.6 result) | 2,000 Finnish words; 4.6 is Czech; "biased towards longer words" |
 | S2250-22 (Kielikello 3/2001) | full article | 8.5 characters / 6.8 / 11.1; the earlier 7.5 and 7.4 figures; the lengthening/shortening conclusion |
+| S2250-23 (shannon, unrefereed) | "How it works" and the cross-language table in full | the Finnish row; the table's own redundancy formula recomputed by hand for all twelve rows |
+| S2250-24 (Eepelit) | full body, grepped for silmä/salaisuus/arvoitus/viesti/symboli | no eye, panel or cipher mention; the orbs/red-herrings sentence and the "practically impossible without external aids" sentence |
+| S2250-25 (Levshina 2022) | §3 type–token sample, §5 conclusions (the word-order entropy sentence) | Finnish 0.123 against Hungarian 0.116 and Indonesian 0.021; word-order entropy 0.603 |
+| S2250-26 (TCBLex) | "Word length and number of syllables"; lemma/hapax paragraph | type mean ~11, token mean 5.3 with punctuation and 6.4 without, one-character tokens ~20% |
+| S2250-27 (LASTU) | introduction: morphological richness, case count, corpus size | 15 cases, "thousands of potential forms", >5 billion tokens, fusional-feature caveat |
+| S2250-28 (Kultima et al.) | abstract, case description, materials/interviews section, limits section | the 150-entry timeline and the "developers also did not want to talk about their design history" sentence |
+| S2250-29 (Kielikello 3/2018) | full article | the "mahdotonta määritellä" answer, the theoretical form, the 30-letter dictionary headwords |
+| S2250-30 (Kielikello 3/2016) | full article | ~30,000 new compounds; two-noun nominative prototype; 11–13 characters; genitive first part ~4% |
+| S2250-31 (WCCFL 42) | §2 data, Table 2 top-10 syllabary, §4 regression | 16.6M words, ~48,000 syllables, the ten leading syllables with counts, onset +0.64 / coda −0.35 |
+| S2250-32 (WCCFL 30) | §§2–3, §5 | the "not forced to harmonize" sentence, the tabasko-a example, the transparency-by-height result |
 
 ## Measured time
 
-Start `2026-12-02T08:59:56Z`; closeout `2026-12-02T10:09:47Z`. Elapsed wall time from start to this closeout: **69 minutes**.
+Start `2026-12-02T08:59:56Z`; first closeout `2026-12-02T10:09:47Z`; continuation reading 10:12:59–10:23:59;
+final closeout `2026-12-02T10:26Z`. Elapsed wall time from start to the final closeout: **86 minutes** (the
+continuation's 110-minute reading target was not reached; the shortfall is recorded in the note's clock section).
 The checkpoints are listed in the note's Clock section. The assigned supply of new bodies for stages 1–4 was read
 out by about 09:30; the rest of the session was source completion (the phonology book read to its references)
 and verification, which still produced five attribution corrections and several figure/interpretation fixes.
