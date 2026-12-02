@@ -27,15 +27,19 @@ Clock readings: 17:13:43, 17:14:34, 17:15:10, 17:16:24, 17:17:07, 17:18:18, 17:1
 **17:27** (close). Reading 17:13–17:20; writing, receipts, checks and commit 17:20–17:27. Reading about 7 minutes,
 writing about 5, fetches and screens about 4 (15 minutes wall-clock).
 
-**Whole step: about 55 minutes of reading, about 16 of writing, about 11 of fetches, screens and receipts — 83 minutes
-wall-clock** (16:04 opening to the 17:27 close, both read off `date -u`). The per-session splits above are rounded and
+**Session 4 (third continuation of the same step).** Resumed **17:28:13 UTC** (`date -u`), read the note and `git log -3`,
+then read one new body and made two refusals; writing, receipts and checks from about 17:36. Clock readings: 17:28:13,
+17:31:19, 17:33, 17:35, 17:45, 17:52. Reading about 8 minutes, writing about 12, fetches and screens about 4.
+
+**Whole step: about 63 minutes of reading, about 28 of writing, about 15 of fetches, screens and receipts — about 108
+minutes wall-clock** (16:04 opening to the 17:52 close, both read off `date -u`). The per-session splits above are rounded and
 are restated so that they add up to the stamped wall clock; the earlier per-session sums did not reconcile with the
-stamps and are superseded. Neither the 120-minute reading floor nor the third session's 17:53 reading mark was reached.
-That is stated rather than padded: by 17:20 every place named in Stages 1–4 had been read, and each remaining candidate
-met a dated refusal — a paywall, a 404, a publisher host whose DNS no longer resolves, a 31-page scan whose text layer
-covers only its cover, or a public excerpt that stops at the contents — while further searching returned only tertiary
-repeats of bodies already read. The scope actually read is itemised under "Read scope", so the shortfall is visible
-instead of disguised. The step closes inside the 180-minute limit.
+stamps and are superseded. Neither the 120-minute reading floor nor the 17:53 reading mark was reached. That is stated rather than padded: by 17:36
+every place named in Stages 1–4 had been read, and each remaining candidate met a dated refusal — a paywall, a 404, a
+publisher host whose DNS no longer resolves, a 31-page scan whose text layer covers only its cover, or a public excerpt
+that stops at the contents — while further searching returned only tertiary repeats of bodies already read. The scope
+actually read is itemised under "Read scope", so the shortfall is visible instead of disguised. The step closes inside
+the 180-minute limit.
 
 *Correction of record:* the first version of this section reported reading to 17:44 and closing at 18:25, and listed
 intermediate stamps in that range. Those stamps were written from an expected schedule rather than read off the clock;
@@ -247,7 +251,26 @@ was found but not read, because only its front matter is public.
 | S2260-37 | 中西啓, 「【第3回】暗号史の中の日本～戦国時代の「上杉暗号」～」, *HH News & Reports* (ハミングヘッズ), 2011-05-19, <https://www.hummingheads.co.jp/reports/series/ser01/110519.html> (15,458 bytes; whole article read, 17:15 UTC). | A dated popular article that supplies the worked detail the abstract omits. The chart is called 「字変四十八」 and stands in 『武経要略』 巻二上 「行間篇」 (attributed to 宇佐美定行, a retainer of Uesugi Kenshin): the kana sit in a seven-by-seven square with rows and columns numbered, and a letter is sent as its row number then its column number — the example 「てきみゆ」 ("the enemy is in sight") becomes 五七 六三 六六 六四. "The table can be made into a considerable number of patterns" by permuting the numbers or by filling it with the seven-and-seven lower half of a waka. The same article records that the Uesugi attribution is disputed and that "one theory points to the possibility that it was created in the Edo period or later". **Popular source: the attribution and the 1656 printing are reported, not verified.** |
 | S2260-38 | Sedat Bingöl, *Osmanlı Resmî Yazışmalarında Şifreler ve Kodlar (Osmanlı Kriptografisi 1798–1877)*, Türk Tarih Kurumu, Ankara 2025, ISBN 978-975-17-6095-1, <https://www.ttk.gov.tr/karekod/osresyazs.pdf> (455,640 bytes; 16 pages = cover, prelims, preface and contents only; fetched 17:19 UTC). | **Found, not read.** The public file stops at the contents list; the cipher chapters are not served. The contents page is a dated lead and is recorded as such, not as content: for the period before the 18th century it lists the *ebced* system, *kalem-i şecerî* (the "Dioskorides hand"), *hattı kemsıla*, *kalem-i tırazmi*, *hatt-ı Davudi*, *hatt-ı Hindi*, stamped/*tamga* writing, *kalem-i İbrani*, *kalem-i tayr* ("bird writing") and a section on İsmail bin Rezzâz el-Cezerî. Ten named hands, none of them read here. |
 
-**What the Japanese bodies add.** The tradition now has a documented *design*: a fixed 48-cell table addressed by row and
+### Stage 5 continuation, fourth session (2026-12-02, 17:28–17:36 UTC)
+
+The fourth session went after the one question the note's own answer could not settle at first hand: whether any Japanese
+body states a rule about **repeated symbols**. A search of the *Journal of Ninja Studies* contents and of J-STAGE for
+忍術書 暗号 returned nothing (dated negatives, below); a research site on Japanese cipher devices carried transcribed
+and translated cipher instructions, and it is read here for the two rules it prints. **Both are post-1868, so they fall
+outside Stage 4's pre-1868 count** and are recorded as a dated exception, not as a pre-modern Japanese cipher.
+
+| id | Source, sections read (2026-12-02) | What it contains |
+|---|---|---|
+| S2260-39 | S. Tomokiyo, 「明治期に使われた暗号盤いろいろ」, *Cryptiana: Articles on Historical Cryptography*, first posted 2025-08-17. <https://cryptiana.web.fc2.com/code/jcipherdisk.htm> (14,797 bytes, Shift-JIS; whole article read, 17:33 UTC). | Transcribes cipher disks and their **instructions** held in the National Archives of Japan, quoting the regulations. (a) 「通信局長用 各一ホ局長間 明治三十四年五月製」 (May 1901): the day's alphabet is derived from the month-count since Meiji 34/1 and the date by aligning two numbered rings; the worked examples give 「テイシン」→「レヤホム」 for 1902-01-10 and 「メネマカ」 for 1903-02-21. Its instruction 2 reads 「同一の片仮名二個以上重さなるときは第二以下は「ヰ」の符号を以て代用すべし」 — **when the same katakana occurs twice or more in succession, the second and following are to be represented by the sign ヰ**. (b) 第734号「郵政局長，各部（課）長と郵便局長 相互間電報暗号表」 (prepared April 1954, Shōwa 29): four concentric rings, 46 kana and 10 Sino-Japanese numerals; 「一，暗号を索むるときは内輪の指定文字を第一外輪の該当日附欄に当つ」 and 「一，発信に当っては指定文字を冒頭に入れ本文に移る」 — **the designated character is placed at the head of the message, then the body follows**, so the receiver reproduces the ring setting. Eight designated characters (ク, ア, サ, ツ, セ, イ, キ, ヨ) select eight sectors. (c) Background: an 1877 Satsuma Rebellion government cipher and 1876–1878 naval books, post-1868 and not counted. |
+
+**What this body adds, and what it does not.** It supplies the step's **first and only rule met that forbids an adjacent
+repeat of a ciphertext symbol** (the 1901 ヰ substitution), and a **second dated case of a head character carrying the key
+setting** rather than text (1954), alongside Ibn al-Durayhim (F2260-5) and the 1881 Ottoman register (F2260-14a). It does
+**not** show that any pre-modern tradition had either rule: the 1901 instruction is a telegraph-office practice of the
+Meiji state and the 1954 disk a postal one. Both are recorded as dated record facts about what a Japanese administration
+wrote, not as evidence about ninja or Edo practice.
+
+**What the Japanese bodies add (pre-1868).** The tradition now has a documented *design*: a fixed 48-cell table addressed by row and
 column, whose **numbering or kana order is itself the key** and can be replaced per message. The 1656 manual is said to
 print key, ciphertext and plaintext together, which makes this the only body met in the whole step that publishes a
 worked triple. The imported Chinese tallies are described as *codes* and judged too weak; the domestic answer was a
@@ -302,6 +325,9 @@ passage or page. Nothing here is evaluated at an eye parameter; no count, test o
 | F2260-29 | **Japan's documented battle-manual cipher is a coordinate substitution whose table is the key, and one printed manual publishes a worked triple.** 48 kana in a 7×7 square, a letter sent as row then column (「てきみゆ」→ 五七 六三 六六 六四); the table "can be made into a considerable number of patterns" by permuting the numbering or by using the 7-7 of a waka as the filler; the 1656 *Kokon Gunrin Ittokushō* "set out the cipher key, the ciphertext and the plaintext, all of them"; the imported 陰符/陰書 were "thought to be of low cipher strength and insufficient". | S2260-36 (lecture abstract, quoted in the row); S2260-37 (worked example and the kana table); S2260-18 (the 1676 chart, already credited). | A tradition in which the **key is a permutation of a fixed coordinate table**, not an alphabet: the same sign set with a different table gives a different reading. It is the closest documented analogue read in the step to "same labels, different naming", and it is published with an example, so a candidate reading rule can be checked against a printed triple instead of being invented. |
 | F2260-30 | ***Arthaśāstra* 1.12 names cipher-writing as one channel in a list of performance channels, and adds a compartmentation rule.** 1.12.11: `saṃjñā-lipibhiś cāra-saṃcāraṃ kuryuḥ` — the establishments' students "shall set the spies in motion by sign-writings"; 1.12.13: information is carried out "by song, recitation, instrumental music, dance, cipher-writing and signs" (`gīta-pāṭhya-vādya-bhāṇḍa-gūḍha-lekhya-saṃjñābhiḥ`); 1.12.12: `na ca anyonyaṃ saṃsthās te vā vidyuḥ` — "neither the establishments nor they shall know each other". | S2260-10 (Shamasastry translation, already credited); the Sanskrit wording checked against the GRETIL e-text of the *Arthaśāstra*, <https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/6_sastra/5_artha/kautil_u.htm> (650,084 bytes, fetched 17:16 UTC). **A fact from a credited body, not a new source.** | The text's own words put cipher-writing **beside song, recitation and dance** as a covert channel, and give no method, no inventory and no rule. It also prescribes that the cells not know each other, i.e. it treats knowledge of the channel, not the algorithm, as the security control. |
 | F2260-31 | **In Japanese practice the term 陰書 names the colluding note itself, not the *Liù Tāo* method.** The 19th-century 真田宝物館 copy of *Bansenshūkai* 巻八 遠入章 instructs that, on infiltration, a retainer should "write the 陰書 of the collusion sign and carry it inside the collar" (`裏切相図の陰書を認め、衣襟の中へ入可持行`). | *忍者研究* 7 (2024): 42–47, 史料紹介 of 真田宝物館所蔵『万川集海』, <https://www.jstage.jst.go.jp/article/ninja/2024/7/2024_42/_pdf/-char/ja> (read the 遠入章 翻刻, pp. 44–46). *Bansenshūkai* is already credited at S2260-18/-30, so this is a fact, not a source. | A caution about names: a term borrowed from a foreign manual can end up denoting a **practice** (a written note) rather than the **algorithm** it named at home. A record term must be checked against the body's own examples before it is read as a method label. |
+| F2260-32 | **One body read does print a rule against adjacent repeats — a Japanese telegraph-office instruction of 1901.** 「同一の片仮名二個以上重さなるときは第二以下は「ヰ」の符号を以て代用すべし」: when the same katakana occurs twice or more in succession, the second and following are replaced by the sign ヰ. The same disk derives each day's alphabet from the month-count and the date, with two worked examples printed. **Post-1868, so not a pre-modern rule**; it is the only anti-repeat *substitution* rule met in the whole step. | S2260-39 (a), instruction 2, with the two worked examples on the page. | A dated administrative answer to the exact question "does any body forbid adjacent repeats": yes, one does, in 1901, and it does it by **substituting a filler** for the second of the pair rather than by constraining the plaintext. A record fact; nothing here is applied to the eyes. |
+| F2260-33 | **A Japanese cipher puts the ring setting in the first character of the message.** 「発信に当っては指定文字を冒頭に入れ本文に移る」 — on sending, the designated character is placed at the head and then the body begins — with eight designated characters selecting eight sectors of a four-ring disk (1954 postal table). The head character exists so the receiver can reproduce the setting from the sending date. | S2260-39 (b), 凡例 items 2–3; the eight designated characters are listed on the page. | A third dated case of a **fixed opening that carries the key, not text** (with F2260-5 and F2260-14a), and the plainest statement met of *why* such an opening exists: it tells the receiver which of several settings was used. Post-1868; recorded as a record fact, not evaluated. |
+
 ## Ideas
 
 Each idea carries a prediction about the published glyphs or a record claim, and a cost. **None was run**, and none
@@ -320,6 +346,8 @@ is a family narrowing: the counts at 83, at 1,027, at the window lengths or at t
 
 | I2260-9 | **Grid-arithmetic test.** A coordinate table with one blank cell (the Japanese 48-in-49 case) predicts that a wide inventory may be *exactly short of a rectangular grid*, with one coordinate pair never used. Prediction: plants built on an r×c table with k reserved cells show an inventory of r·c − k labels and a never-used coordinate; free-label plants do not, and the deficit is visible without plaintext. | Plants built with a declared table show the predicted deficit and the unused coordinate; arbitrary-label plants of the same size do not. | 2 h, tiny plants |
 | I2260-10 | **Term-versus-artefact check.** The Japanese reception shows a borrowed term naming the artefact rather than the method (F2260-31), and the Chinese record shows "no repeats" applying to the key poem rather than the text (F2260-17, F2260-21). Prediction about the record: whenever a tradition's rule is quoted as a constraint on output symbols, the body's own example should show the rule applied to the *key* or the *carrier*; where no example is printed, the rule should be treated as unverified. Test on the table of quoted rules in this note, not on the eyes. | Rules that survive the check are attached to examples; the rest are demoted to unverified quotations. | 1 h, desk check of the note's own table |
+| I2260-11 | **Anti-repeat substitution test.** One body (1901) removes adjacent equal ciphertext symbols by replacing the second with a fixed filler. Prediction: a mechanism that does this leaves a trace — the filler symbol appears only immediately after a symbol equal to its predecessor's plaintext image, so its rate equals the underlying double rate while its neighbours are constrained. Test on synthetic plants built with a declared double rate: a plant with the 1901 rule shows a filler class whose frequency tracks the language's double rate, and a free-cipher plant of the same size does not. | The filler's count matches the planted double rate within sampling error; removing it restores the underlying histogram and the lost doubles. | 1–2 h, tiny plants only |
+
 ## The solution methods the bodies publish
 
 The question asks what the traditions published as *method*, so this is a consolidated list, each item tied to a body
@@ -374,16 +402,21 @@ the survey states there is no Japanese cryptanalysis before the late 19th centur
    separator sign, and large codebooks whose page-type changes the number for the same word. China has codes and
    referential schemes — eight length-coded tallies, a forty-character poem index, a 10,000-entry telegraph code with
    additive masking — rather than substitution alphabets. Japan has two 7×7 sign inventories — both weakly attested as to authorship — and a coordinate substitution over a 48-cell table whose numbering is the per-message key, said to be printed with a worked key–ciphertext–plaintext triple in 1656.
-2. **No body read states a rule that forbids adjacent repeats.** The Arabic tradition states the opposite: repeats are
-   "in common use", with a **ceiling** of about five consecutive letters in an ordinary word (nine in affected verse),
-   used by the solver as a constraint. The only adjacency prohibition met anywhere is that a **null** "must not be a
-   vowel". The Chinese and Japanese bodies say nothing about repeats at all; the Chinese no-repeat rule applies to the
-   *key poem*, not the message.
-3. **Two bodies carry method or format information in a fixed opening, and none carries a message element there.** Ibn al-Durayhim's convention is that the opening letter of the cryptogram can announce the reading interval (ا = every second letter, ة = every third, ط = every
+2. **Only one body read states a rule that forbids adjacent repeats: a Japanese telegraph-office instruction of 1901**
+   (「同一の片仮名二個以上重さなるときは第二以下は「ヰ」の符号を以て代用すべし」, F2260-32), and it does so by
+   substituting a filler sign for the second of a pair — a ciphertext-side convention, not a rule about the plaintext,
+   and post-1868, so outside the stage's pre-modern count. Apart from it, no body read forbids them. The Arabic tradition
+   states the opposite: repeats are "in common use", with a **ceiling** of about five consecutive letters in an ordinary
+   word (nine in affected verse), used by the solver as a constraint. The only other adjacency prohibition met is that a
+   **null** "must not be a vowel". The Chinese and Japanese pre-modern bodies say nothing about repeats at all; the
+   Chinese no-repeat rule applies to the *key poem*, not the message.
+3. **Three bodies carry method or format information in a fixed opening, and none carries a message element there.** Ibn al-Durayhim's convention is that the opening letter of the cryptogram can announce the reading interval (ا = every second letter, ة = every third, ط = every
    fourth), and that some encipherers open with the basmala so that "the key is detected without toil"; the Ottoman 1881
    register goes further and makes the **first five-digit group a page indicator**, with a celestial name and morning/evening
-   tag selecting one of fourteen page-types (F2260-14a, worked example: opening group 35747 for page 35). Both are fixed
-   openings carrying a **key**, and the Arabic tradition warns that a fixed honorific opening is a property of prose, not
+   tag selecting one of fourteen page-types (F2260-14a, worked example: opening group 35747 for page 35); and a 1954
+   Japanese postal disk requires the **designated character at the head of the message** so the receiver can reproduce the
+   ring setting (F2260-33). All three are fixed openings carrying a **key**, and the Arabic tradition warns that a fixed
+   honorific opening is a property of prose, not
    of verse. The one non-European body that states a rule about constant openings forbids them: the Japanese manual
    requires matched password pairs to be changed every night, "if you use the same one for two days, the enemy will know
    this" (F2260-24). Japan supplies the step's only printed worked triple — key, ciphertext and plaintext together in a 1656 manual — and that fixed thing is a *table*, not an opening (F2260-29). Nothing read carries a message element in a fixed first symbol; the closest Chinese case is a blank
@@ -426,6 +459,15 @@ the survey states there is no Japanese cryptanalysis before the late 19th centur
    whose scrolls "were not all established in the same year" (Fukushima 2021, abstract). A 49-sign chart read from one
    lineage is evidence for that manuscript, not for a single canonical Japanese sign set.
 
+8. **The step's blanket "no body forbids adjacent repeats" was too strong, and is corrected.** A Japanese
+   telegraph-office instruction of 1901 replaces the second and later of consecutive identical kana with the sign ヰ
+   (S2260-39, F2260-32). The corrected claim is: no **pre-modern** body read forbids adjacent repeats, and the one
+   administrative rule that does is post-1868 and works by filler substitution. The earlier answer sentence is superseded
+   where it appears above.
+9. **Two bodies discussed, one body printed.** The same 1901 disk description is the source both for the anti-repeat rule
+   and for the day-key derivation; they are one body and are counted once, as one source, while they yield two separate
+   information items because they answer two different questions (repeat rule; key-in-first-symbol).
+
 ## Read scope, refusals and limits
 
 **What was actually read, by body and range.** al-Kindi vol. 1: ch. 1 §§1.1–1.4, ch. 2 §§2.1–2.8, the translated
@@ -457,6 +499,12 @@ on GRETIL (no new body: S2260-10 is already credited). Fetched and set aside as 
 (*岐阜女子大学紀要* 36, 2007). Refused in this session: the Al-Kadi 1992 archive scan (text layer on the cover only), the
 KACST series host (dead DNS), volume 5 and volume 6 of the Arabic series (no public preview found), and the CiNii search
 endpoint (empty 307). No body named in the Stage 0 screen was re-read.
+
+**Added in session 4 (17:28–17:36 UTC).** S. Tomokiyo's Cryptiana article on Japanese cipher disks, whole (S2260-39):
+the 1901 Communications Bureau disk instructions and the 1954 postal table, with the quoted rules and worked examples.
+Fetched and found empty of cipher material: nothing else. Refused in this session: J-STAGE full-text search for
+忍術書 暗号 (「検索条件に該当する記事が見つかりません」, 38,883 bytes, 17:33 UTC) and the *Journal of Ninja Studies*
+volume-8 contents page (no cipher article among its 2025 items, 76,524 bytes, 17:30 UTC). Both are dated negatives.
 
 **Refusals, all dated 2026-12-02, all recorded rather than worked around.**
 - Al-Kadi 1992 (*Cryptologia* 16:2): Taylor & Francis paywall; abstract only; no open copy found.
@@ -497,6 +545,9 @@ endpoint (empty 307). No body named in the Stage 0 screen was re-read.
 - CiNii OpenSearch for 「字変四十八」 returned HTTP 307 with a zero-byte body; no paper record obtained. (17:18 UTC)
 - Bingöl 2025 (TTK monograph): only front matter and contents public in the served PDF; the ten named cipher hands in
   its contents list are recorded as a lead, not as content. (17:19 UTC)
+- Jack Snowden, "Ottoman Government Cipher System (1907)" (Academia.edu, transcription-translation of the 1907 Ottoman
+  instructions): HTTP 403 with a JavaScript challenge page ("Just a moment…", 5,622 bytes, 17:36 UTC). No challenge was
+  solved, the file was not fetched, and the body earns nothing.
 **Limits stated plainly.** (a) Volumes 3 and 4 of the Arabic series were read only in the public text preview a
 third-party site renders; the preview carries the front matter, the analytical chapter and a large part of the
 translated treatise, but not every page. (b) The *Kāmasūtra* methods are third-hand (a 1979 art-history book behind an
@@ -511,29 +562,33 @@ not a moving deck. (d) Nothing here was tested against the eyes.
    divan numerals, the Indian *Arthaśāstra* and *Kāmasūtra* with the later commentary's methods and one 2026 paper that
    overstates them, the Chinese *Liù Tāo*, the Song *Wǔjīng Zǒngyào*'s own cipher chapters, a study of the 1871 telegraph
    codebook, two Japanese pre-modern sign inventories and a Japanese lecture abstract that names the 1656 manual
-   printing that cipher's key, ciphertext and plaintext together, and the *Arthaśāstra*'s own Sanskrit wording for
-   cipher-writing.
+   printing that cipher's key, ciphertext and plaintext together, a source on Japanese cipher disks that quotes the 1901
+   instruction against repeated kana and the 1954 instruction putting the setting character first, and the
+   *Arthaśāstra*'s own Sanskrit wording for cipher-writing.
 2. The traditions document large symbol inventories, several substitutes per letter, nulls and even key information in the
    first symbol, but they document them in different combinations: the Arabic manuals have the fullest set, the Ottomans
    have homophonic numeric ciphers, page-indexed codebooks and derived numeral tables, China has codes and referential
    schemes with a no-repeat poem key, and Japan has 7×7 coordinate charts, one of them printed with its key, ciphertext
    and plaintext in 1656 but still described as orally transmitted in the later ninja manual.
-3. No source read states a rule forbidding adjacent repeats; the Arabic tradition instead states an upper bound of about
-   five consecutive repeats in a word (nine in affected verse) and treats repeats as an aid to the solver, the only
-   adjacency prohibition met is that a null must not be a vowel, and the one rule about constant openings is the Japanese
+3. No **pre-modern** source read states a rule forbidding adjacent repeats; the Arabic tradition instead states an upper
+   bound of about five consecutive repeats in a word (nine in affected verse) and treats repeats as a solver's aid, and the
+   only other adjacency ban is that a null must not be a vowel. The one rule found that does forbid them is a Japanese
+   telegraph-office instruction of 1901, which replaces the second of two equal kana with the sign ヰ — post-1868, and a
+   filler substitution rather than a plaintext rule — while the one rule about constant openings is the Japanese
    instruction to change passwords every night.
-4. Two bodies put method or format in the opening (an Arabic reading-interval indicator; an Ottoman page indicator in the
-   first five-digit group), which is a fixed opening carrying a key, not a message, and no body read carries a message
-   element in a fixed first symbol.
+4. Three bodies put method or format in the opening (an Arabic reading-interval indicator; an Ottoman page indicator in the
+   first five-digit group; a 1954 Japanese ring-setting character at the head of the message), which is a fixed opening
+   carrying a key, not a message, and no body read carries a message element in a fixed first symbol.
 5. Nothing readable appeared, because nothing was decrypted or tested; the next step is a record check of the
    inventory-excess and first-symbol-indicator predictions on synthetic plants, not on the eyes.
 
 ## Counts (checked against the tables)
 
-- **Sources:** 38 labels, S2260-1 to -38. Read and counted: **33 bodies**. Not counted: S2260-7, -20, -21 and -38
+- **Sources:** 39 labels, S2260-1 to -39. Read and counted: **34 bodies**. Not counted: S2260-7, -20, -21 and -38
   (found, not read — paywall, dead link, page-image scan, or a public excerpt that stops at the contents) and S2260-30
-  (a translation of the body already counted at S2260-18).
-- **Information:** **31 items** in 33 labels, because F2260-14a and F2260-15a are written as sub-items of F2260-14 and
+  (a translation of the body already counted at S2260-18). S2260-39 is counted as a body but is **post-1868** and is
+  flagged as such in its row: it answers the repeat question, it does not extend the pre-modern Japanese count.
+- **Information:** **33 items** in 35 labels, because F2260-14a and F2260-15a are written as sub-items of F2260-14 and
   F2260-15.
-- **Ideas:** **10**, none run, none a narrowing.
-- **Refusals:** 22, each dated 2026-12-02 and listed above with its reason.
+- **Ideas:** **11**, none run, none a narrowing.
+- **Refusals:** 24, each dated 2026-12-02 and listed above with its reason.

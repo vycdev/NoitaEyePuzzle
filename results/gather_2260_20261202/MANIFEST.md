@@ -76,3 +76,17 @@ citation ranges listed in the note can be re-checked without refetching.
 Local extracts from this session: `s3/alkadi.txt` (cover text only, 3,696 characters), `s3/bingol_ttk2025.txt`,
 `s3/ninja2024_42.txt`, `s3/sato2007.txt`, `s3/kautil.htm`. Nothing large was produced; the whole `generated/gather_2260/`
 tree is still under 50 MB and is kept so the quoted page ranges can be re-checked without refetching.
+
+## Session 4 additions (2026-12-02, 17:28–17:36 UTC)
+
+| id | URL | bytes | sha256[:16] |
+|---|---|---|---|
+| S2260-39 S. Tomokiyo, 「明治期に使われた暗号盤いろいろ」 (Cryptiana, 2025-08-17; Shift-JIS) | https://cryptiana.web.fc2.com/code/jcipherdisk.htm | 14,797 | 6d54703f181aecb6 |
+| the same page, UTF-8 text extract written locally (kept for the quoted rules) | local `generated/g2260s4/disk.txt` | 14,901 | 99641e9406cad269 |
+| *Journal of Ninja Studies* vol. 8 (2025) contents — negative: no cipher article | https://www.jstage.jst.go.jp/browse/ninja/list/-char/ja | 76,524 | 86454af09b2e10c6 |
+| J-STAGE full-text search 忍術書 暗号 — negative: no matching article | https://www.jstage.jst.go.jp/result/global/-char/ja?globalSearchWord=... | 38,883 | f776b11b294c5cab |
+| Refusal: Academia.edu "Ottoman Government Cipher System (1907)" | https://www.academia.edu/42688703/Ottoman_Government_Cipher_System_1907_ | 5,622 (403 challenge page) | — |
+
+Session 4 produced no large files: one 15 KB page, one text extract and two negative HTML captures, all under
+`generated/g2260s4/` (ignored). Nothing above about 1 GiB was created, so nothing needed deleting; the whole
+`generated/` area used by this step stays far below the cap and is kept only so the quoted page can be re-checked.
