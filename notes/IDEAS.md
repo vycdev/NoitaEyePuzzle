@@ -2,7 +2,7 @@
 
 **Daily summary, 2026-12-02 (step 2262, lane 1).** I read what the makers have published since 2019 — the unreleased
 Environmental Station Alpha 2, the Baba Is You packs, editor and 2026 final update, the later small games, the 2025–2026
-paper puzzles, the maker's whole Bluesky feed, Noita's three soundtrack covers and official screenshots and every
+paper puzzles, all four maker and studio channels, Noita's three soundtrack covers and official screenshots and every
 statement and store page I could reach — and I decrypted, tested and counted nothing. The sequel has no public writing,
 the Baba packs and later games add ordinary English words, levels and design notes rather than a script, and the makers'
 live notation practice, already read at 2259, is rule systems (paper puzzles, a programming language, the game's rule grammar) with credited
@@ -18,8 +18,8 @@ rune programme.
 # Step 2262 — the makers after 2019: ESA 2, Baba's later packs, and Noita's official art and audio
 
 Reading only. Full note with links, quotations and the read scope: [GATHER_2262](gather/GATHER_2262.md); receipts in
-`results/gather_2262_20261202/`. **35 counted bodies, 17 screened, duplicate or background reads, 6 dated refusals; 33
-counted information items; 9 unrun ideas** (the eight extra items above the "about 25" cap are single sentences on
+`results/gather_2262_20261202/`. **38 counted bodies, 17 screened, duplicate or background reads, 8 dated refusals; 36
+counted information items; 10 unrun ideas** (the eleven extra items above the "about 25" cap are single sentences on
 distinct later bodies, each with its own citation). No Eye input, no glyph count, no shape comparison, no fit, no test, no
 download of a game, audio, font or asset, no login and no contact.
 
@@ -50,8 +50,9 @@ the orchestrator's state says its 12 accepted rows go to the *next* lane-1 step)
 | T2262-12 | Is the makers' post-2019 notation a script or a rule system? | **A rule system, already credited**: 2259 read the paper puzzles and the Museum signs; this pass found five further 2025 posts of the same kind (rules image per type, credited antecedents, fan editors) and no cipher. | 5 further posts, 0 ciphers |
 | T2262-13 | Do the font shelf, the joke sequel or the official art add a glyph key? | **NO**: the font bundle and ESA3 were already read at 2161 and add no mapping; the official art shows rune letters as architecture; no panel marks, no key. | 2 re-reads, 7 images, 0 keys |
 | T2262-14 | Do any post-2019 maker works use an eye as writing? | **NO**: Baba's 2021 New Adventures uses EYE as a hazard tile (`EYE IS STILL`, `EYE IS DEFEAT`) in the Advanced Linguistics levels; its level-0 signs are plain English welcome text, and the pack's new words are SEEING, YOU2, BOOM and ordinary English. | 1 pack, 3 levels, 0 glyphs |
+| T2262-15 | Do the other two makers' channels or the studio's own accounts name the panels, a key or official art? | **NO**: Purho's 240 recent Mastodon statuses contain one Noita sentence, confirming there is **no official merch and the "official" shops are scams**; Harjola's 22 Bluesky posts mention Noita secret-area **music**; the studio's 16 posts are sales and screenshots. | 3 channels, 278 posts screened, 0 panel words |
 
-## Ideas from step 2262 (nine, none run)
+## Ideas from step 2262 (ten, none run)
 
 All nine are in [GATHER_2262](gather/GATHER_2262.md) with predictions and costs. None was run; none names a glyph
 value; none evaluates a number at 83, at 1,027, at the window lengths or at the panel counts.
@@ -67,6 +68,7 @@ value; none evaluates a number at 83, at 1,027, at the window lengths or at the 
 | I2262-7 | If the panel marks were a maker script, the post-2019 practice predicts an image-sheet font or a rules document, not a key table. | Predicts no maker table mapping panel marks to letters, and that any maker publication of the marks would be a PNG sheet or a rule text; a released sheet containing the panels would refute the "class apart" reading. Reading only, no count at 83. | 45 min | unrun |
 | I2262-8 | The makers' post-2019 notation is rule systems with named antecedents and community editors, and their in-game writing is signage plus design commentary. | Predicts that a panel notation would arrive with a rule statement and a credited antecedent, as the paper puzzles and `SEEING` did; the record has neither, so a "notation" reading needs a rule text the makers never published. | 30 min | unrun |
 | I2262-9 | The makers' post-2019 eye is a hazard object with a rule, not a writing system. | Predicts that a maker eye notation would appear somewhere as a sign, key or text-bearing object; the only post-2019 eye object is the Baba tile with `EYE IS STILL` / `EYE IS DEFEAT` and no text. A maker eye alphabet would refute it. | 30 min | unrun |
+| I2262-10 | These makers announce what they ship on their own channels, so a maker-authored panel system would have been named there at least once. | If the panels are a maker puzzle with a maker key, at least one of the four maker/studio channels read (2019–2026) names it; none does, so either the panels are meant to be solved without a maker gloss or they are not a maker-authored system. A post naming the panels refutes the first horn. | 30 min | unrun |
 
 ## Folded from step 2257 (lane 2) — fifteen accepted rows, none run
 

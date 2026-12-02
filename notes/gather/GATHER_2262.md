@@ -15,13 +15,14 @@ any of it reuse or explain the eye glyphs, a key, or a puzzle device the record 
 Clock: start **2026-12-02 17:19:55 UTC**, hard stop **20:19:55 UTC**, with a 120-minute reading floor and a 180-minute
 stop; the continuation instruction set a reading mark at **19:09 UTC** (110 minutes after the start). Clock samples, the
 reading/writing split and the shortfall against the floors are in
-[`CHECKPOINTS.md`](../../results/gather_2262_20261202/CHECKPOINTS.md): the step measured **about 82 minutes of reading**
-(29 in the first sitting, 17:20–17:44 and 17:53–17:58; about 21 in the continuation, 17:56–18:17; and about 32 in the
-third sitting, 18:21–18:53, by `date -u`) and **about 45 minutes of writing and checks**. The continuation's 110-minute
-mark was therefore **missed by about 16 minutes**, and the 120-minute reading total by about 38. The shortfall is stated rather
-than padded; the reason is given in the receipt, and the routes that would have extended it are the duplicate bodies,
-refusals and technical ledger sections named below and in `ROUTES.md`. The third sitting's clock is the measured one: the
-named corner was exhausted for new points by 18:53, and the remaining pages were credited re-reads (Books, Eye Messages, Game Lore), not
+[`CHECKPOINTS.md`](../../results/gather_2262_20261202/CHECKPOINTS.md): the step measured **about 91 minutes of reading**
+(29 in the first sitting, 17:20–17:44 and 17:53–17:58; about 21 in the continuation, 17:56–18:17; about 32 in the
+third sitting, 18:21–18:53; and about 9 in the fourth, 18:57–19:06, by `date -u`) and **about 55 minutes of writing and
+checks**. The continuation's 110-minute mark was therefore **missed by about 3 minutes**, and the 120-minute reading total
+by about 29. The shortfall is stated rather
+than padded; the reason is given in the receipt: the fourth sitting stopped at 19:06 because the next named leads were
+duplicates (the 2024 Draknek podcast already read at 2238; the wiki's Books and Eye Messages pages already credited), and
+the corner itself was exhausted by 18:53. The remaining pages credited in the fourth sitting are re-reads, not
 new bodies. Readings were taken one or two requests at a time with a generic client name and pauses; refusals are dated
 in [`ROUTES.md`](../../results/gather_2262_20261202/ROUTES.md).
 
@@ -93,6 +94,13 @@ Linguistics levels — a rule-word, not a glyph. The soundtrack DLC's Japanese, 
 untranslated boilerplate and name neither the eyes nor any writing. The font bundle, the ESA3 joke, the 2025–2026 paper-puzzle posts, the Kloonigames posts and the
 Museum level pages were **screened and found already credited** at 2161 and 2259; they re-confirm that practice but earn
 nothing new here.
+
+**7. The fourth sitting reads the other two makers and the studio's own accounts.** Petri Purho's Mastodon (240 recent of
+358 statuses, 2023–2026) contains exactly one Noita sentence, a maker confirmation that "Noita doesn't have _any_ official
+merch stores. These are scam sites." Olli Harjola's Bluesky (22 posts, 2024–2025) mentions Noita secrets once, about a
+synth "used for the music in some secret areas", and otherwise discusses his own games. The studio's two Bluesky accounts
+(16 posts, 2025) are sale notices and ScreenshotSunday captions, whose only "eye" is the idiom "keep an eye out for
+wolves". All four maker and studio channels are now read; none names the panels.
 
 **What this does to 2259's argument.** 2259's asymmetry was "their constructed writing is readable once found, and the one
 script shipped with a crib". This step sharpens it in one direction and leaves it intact in the other. *Intact*: the only
@@ -373,6 +381,37 @@ asset, save, audio or font file downloaded; no shape measured; nothing fitted, c
 | I2262-8 | The makers' post-2019 notation is **rule systems with named antecedents and community editors**, and their in-game writing is signage plus design commentary. | Predicts that a panel notation would arrive with a rule statement and a credited antecedent, as the paper puzzles and `SEEING` did; the record has neither, so a "notation" reading of the panels needs a rule text the makers never published. | 30 min, bookkeeping |
 | I2262-9 | The makers' post-2019 eye is a **hazard object with a rule**, not a writing system. | Predicts that if the panels were a maker notation, the same makers would somewhere use an eye as a sign, key or text-bearing object; the only post-2019 eye object is the Baba tile with `EYE IS STILL` / `EYE IS DEFEAT` and no text. A maker eye alphabet or eye-labelled key would refute it. | 30 min, reading only |
 
+## Continuation 4 (2026-12-02 18:57–19:06 UTC): the other two makers' own channels
+
+The first three sittings read Arvi Teikari's statement channels (Mastodon, then Bluesky). This sitting read the **other two
+makers'** short-form channels — Petri Purho's Mastodon (his Bluesky is a username-reservation stub pointing there) and Olli
+Harjola's Bluesky — plus the **studio's own** Bluesky accounts, which no step had opened. Same rules: reading only, no
+game, binary, asset, save or audio opened, nothing fitted or measured. One search was made for a post-2021 interview; its
+only new hit was the 2024 Draknek podcast already read at [S2238-29](GATHER_2238.md#sources), so it earns nothing.
+
+### Sources (continuation 4)
+
+| ID | Body, date and locator | What was read |
+| --- | --- | --- |
+| S2262-62 ▲ | Petri Purho's Mastodon, [`@PetriPurho@gamedev.place`](https://mastodon.gamedev.place/@PetriPurho), account lookup and statuses through the instance's public API, read 2026-12-02 | The 240 most recent of the account's 358 statuses (2023-07-19 … 2026-11-15), keyword-screened for eye, silmä, glyph, rune/riimu, cipher, secret, Noita, puzzle; the one Noita body read whole. His Bluesky profile (created 2024-02-07, two posts) was read and points here. |
+| S2262-63 ▲ | Official studio accounts: [`@noitagame.bsky.social`](https://bsky.app/profile/noitagame.bsky.social) (created 2025-02) and [`@nollagames.bsky.social`](https://bsky.app/profile/nollagames.bsky.social), public author feeds, read 2026-12-02 | Both feeds whole: 14 posts (2025-02-25 … 2025-07-07) and 2 posts (2025-02-25, 2025-03-14). All bodies read. |
+| S2262-64 ▲ | Olli Harjola's Bluesky, [`@olliharjola.bsky.social`](https://bsky.app/profile/olliharjola.bsky.social) (found through the public actor search), read 2026-12-02 | The whole authored feed: 22 posts, 2024-11-21 … 2025-09-04, keyword-screened; the two Noita-adjacent posts read whole. |
+| S2262-65 ✕ | Guessed handles `harjola.bsky.social`, `olli-harjola.bsky.social`, `mastodon.gamedev.place/@Harjola` | **Refused 2026-12-02 19:00 UTC**: "Profile not found" / "Record not found". The third maker's channel was then found by display-name search (S2262-64); the guesses are a route note only. |
+
+### Information (continuation 4)
+
+| ID | Source | Short excerpt | Fact and relevance |
+| --- | --- | --- | --- |
+| F2262-39 | S2262-62 | "I'm here to confirm that Noita doesn't have _any_ official merch stores. These are scam sites." (2026-09-01, replying in a thread about Baba merch) | A **maker's own public statement** confirms the negative that F2262-18 reached by inference: there is no official Noita merchandise, so there is no maker merch art to read. It is the only Noita sentence in the 240 statuses read. |
+| F2262-40 | S2262-63 | "When hunting the bear, don't forget to keep an eye out for wolves" (2025-05-05); the rest are ScreenshotSunday captions, sale notices and one mod spotlight (2025-03-28) | The studio's **own social channels** are marketing: 16 posts across two accounts, all 2025, with the only "eye" an idiom in a caption. No glyph, rune, cipher or panel is named. |
+| F2262-41 | S2262-64 | "A filter bank virtual synth module I started developing earlier this year. It was used for the music in some secret areas in Noita" (2024-11-29) | The **third maker's** post-2019 statements are about his tools and his own games (Reconfigure, All Living Things); his one Noita-secret sentence is about **audio synthesis**, not writing. No eye, glyph or key appears in the 22 posts. |
+
+### Idea (continuation 4; unrun)
+
+| ID | Hypothesis | Prediction about the published glyphs or the record | Rough cost |
+| --- | --- | --- | --- |
+| I2262-10 | These makers announce what they ship on their own channels — every sale, screenshot series, mod spotlight and boardgame — so a maker-authored panel system would have been named there at least once. | If the panels are a maker puzzle with a maker key, at least one of the four maker/studio channels (2019–2026, all read) would name it, as they name mods and soundtrack secrets; none does, so either the panels are meant to be solved without any maker gloss or they are not a maker-authored system. A single post naming the panels would refute the first horn. | 30 min, bookkeeping |
+
 ## Counts
 
 **19 source rows count new bodies** (S2262-1 … -21 and -23; -6/-7 and -14/-15/-16 are counted once each as one pack set
@@ -389,9 +428,16 @@ S2262-48 DNS/rate-limit) and **11 more counted items** (F2262-19 … -29).
 **Continuation 3: 4 more counted bodies** (S2262-50 Bluesky, S2262-54 official screenshots, S2262-57 soundtrack DLC
 locales, S2262-61 New Adventures level pages), **8 screened or duplicate bodies** (S2262-49, -51, -52, -53, -55, -56, -59, -60) and **1 refused route**
 (S2262-58 dead S3 path), with **4 more counted items** (F2262-31, -34, -37, -38; five other facts were withdrawn as duplicates,
-listed under the table). Step total: **35 counted source rows, 33 counted information items, 9 unrun ideas, 17
-screened/duplicate/background rows and 6 dated refusals**. The task's "about 25" item cap is exceeded by eight rows. The
-excess is named rather than hidden: the later-small-games row, the official-art rows, the maker-channel row and the
+listed under the table).
+
+**Continuation 4: 3 more counted bodies** (S2262-62 Purho Mastodon, S2262-63 the studio's Bluesky accounts, S2262-64
+Harjola's Bluesky), **1 refused route** (S2262-65 guessed handles; the channel was then found by name search), with **3
+more counted items** (F2262-39, -40, -41). The one search for a later interview returned only the 2024 Draknek podcast
+already read at S2238-29, so it earns nothing.
+
+Step total: **38 counted source rows, 36 counted information items, 10 unrun ideas, 17
+screened/duplicate/background rows and 8 dated refusals**. The task's "about 25" item cap is exceeded by eleven rows. The
+excess is named rather than hidden: the later-small-games row, the official-art rows, the maker-channel rows and the
 notation rows are each a single sentence on a distinct post-2019 body, and none of them decides a number on the eyes.
 Trimming them would have meant claiming the Bluesky, art and DLC findings without their citations, which the task's "one
 quote per body" rule forbids.
@@ -529,12 +575,22 @@ all been read before at steps 2161 and 2259, and they only re-confirm that the m
 rule systems. Nothing readable about the eyes appeared, and the later record still supplies no eye key or glyph table; the
 album covers remain the one maker cipher on commercial art.
 
+### Fourth-sitting summary (five sentences)
+
+The other two makers' own channels had never been read, so this sitting read Petri Purho's Mastodon (240 recent of 358
+posts, 2023–2026) and Olli Harjola's Bluesky (22 posts, 2024–2025), plus the studio's own two Bluesky accounts. Purho says
+in one line that Noita has no official merchandise and the "official" shops are scams, which turns the earlier inference
+into a maker's statement. Harjola's only Noita-secret sentence is about a synth used for the music of secret areas, and the
+studio's own accounts are sale notices and screenshot captions with one idiomatic "eye". Nothing readable about the eyes
+appeared, and with all four maker and studio channels now read the post-2019 record still names the panels nowhere.
+
 ## Receipts
 
-[`results/gather_2262_20261202/`](../../results/gather_2262_20261202/): `CHECKPOINTS.md` (all three sittings' clock
+[`results/gather_2262_20261202/`](../../results/gather_2262_20261202/): `CHECKPOINTS.md` (all four sittings' clock
 samples, the reading and writing split, the shortfall), `ROUTES.md` (every refusal with its timestamp and route, including
-the Google Doc export route that worked and the dead S3 screenshot path), `QUOTES.tsv` (32 quotation rows, F2262-2 … -29, -31, -34, -37 and -38, with
+the Google Doc export route that worked, the dead S3 screenshot path and the guessed-handle refusals), `QUOTES.tsv` (35 quotation rows, F2262-2 … -29, -31, -34, -37, -38, -39 … -41, with
 links and read dates; F2262-1's merged two-source sentence has no single row, and the five withdrawn duplicates keep no
 row). The fetched pages, the official art images and the copy of the two public Google Docs are kept
 under the ignored `generated/gather_2262_20261202/` (about 20 MB) and are not committed; nothing there was deleted because
-it stays far below the 1 GiB scratch rule. The Bluesky feed JSON and the seven screenshot JPEGs are kept for re-checking.
+it stays far below the 1 GiB scratch rule. The Bluesky feed JSON, the Mastodon status JSON and the seven screenshot JPEGs
+are kept for re-checking.

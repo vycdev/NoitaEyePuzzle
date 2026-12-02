@@ -110,3 +110,20 @@ API). Two things follow:
 
 Writing and checks continued from 18:53 to the commit. The shortfall is again a measured one: after 18:53 every remaining
 route was a credited re-read (the Noita glyph keys, the Books page, the album credits) or a refusal.
+
+### Fourth sitting (18:57–19:06 UTC) — the other two makers and the studio accounts
+
+| UTC | What happened |
+| --- | --- |
+| 18:57 | Clock and git log read; the three 2262 commits present; note re-read from the top for the continuation. |
+| 18:58 | Purho's Bluesky handle checked (stub, created 2024-02-07, points to Mastodon); Mastodon account lookup: 358 statuses, last 2026-11-15. |
+| 18:58 | Official `noitagame` (14 posts) and `nollagames` (2 posts) Bluesky feeds fetched and read whole. |
+| 19:00 | 240 most recent of Purho's 358 statuses fetched (2023-07-19 … 2026-11-15) and keyword-screened; one Noita body read. |
+| 19:00 | Guessed handles for Harjola refused (not found); his display name found through the public actor search. |
+| 19:01 | Harjola's Bluesky feed read whole (22 posts, 2024-11-21 … 2025-09-04). |
+| 19:02–19:06 | One interview search (only duplicate hit: the 2024 Draknek podcast, already S2238-29); reading closed at 19:06 because the remaining named leads were duplicates. |
+
+Reading in the fourth sitting: **about 9 minutes**. Step reading total: **about 91 minutes**. The 110-minute mark (19:09)
+was missed by about 3 minutes because the next leads were duplicates, not because the sitting ended early for time.
+
+Writing and checks: 19:06 onward; the final split is **about 55 minutes of writing and checks** by the commit clock.

@@ -57,3 +57,10 @@ same reason. No game, soundtrack, save, binary or asset was downloaded or opened
 
 No login, account, client, purchase or download of a game, audio, font or asset; no post, comment or contact. Reddit,
 BoardGameGeek and the live wiki.gg stay refused as recorded above. No mirror, proxy or unnamed archive was used.
+
+## Fourth sitting — routes (2026-12-02 18:58–19:02 UTC)
+
+- **Read**: `public.api.bsky.app` public `getAuthorFeed` for `noitagame.bsky.social` (14 posts), `nollagames.bsky.social` (2) and `olliharjola.bsky.social` (22); `mastodon.gamedev.place` public `lookup` and `statuses` for `PetriPurho` (240 of 358, 2023-07-19 … 2026-11-15). All saved under `generated/gather_2262_20261202/cont4/`.
+- **Refused 19:00 UTC**: guessed handles `harjola.bsky.social`, `olli-harjola.bsky.social` → `Profile not found`; `mastodon.gamedev.place/@Harjola` → `Record not found`. The real channel was found by the public display-name actor search, so the guesses are a route note only.
+- **Duplicate-only search 19:02 UTC**: one web search for a post-2021 Teikari interview returned the 2024 Draknek & Friends podcast (Zencastr, 2024-11-07), already read at S2238-29, and a 2026-11-04 third-party profile page (`indiemakerlist.com`) that repeats public facts and names no eye property — background, not counted.
+- Purho's Bluesky (`petripurho.bsky.social`) is a username reservation (2024-02-07) plus a 2024-11-16 "I deleted my Twitter posts" note; no content there.

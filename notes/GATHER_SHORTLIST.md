@@ -6,8 +6,8 @@ Refreshed by lane 1 after folding steps 2257 (fifteen accepted rows) and 2258 (t
 review (thirteen). Nothing was run; **every entry below is unrun** and none is a plan. The order is a subjective ranking by
 how cheaply a row could change a conclusion, not by how likely a solution is. Two new rows enter from the fold: the
 positional-exclusion test (I2258-1) and the offset-common-factor test (I2257-10). The step-2262 reading added no experiment
-that displaces any of them; its nine ideas (three from the first sitting, three from the continuation, three from the third
-sitting) are reading comparisons and stay below the twenty, unrun.
+that displaces any of them; its ten ideas (three from the first sitting, three from the continuation, three from the third
+sitting and one from the fourth) are reading comparisons and stay below the twenty, unrun.
 
 1. **I2247-6** (unrun) — The binomial rung, all 1,600 maps of `x^n(x^{41}+a)` under one declared naming with the 4/4 gate
    (1–2 h, own freeze). Still the cheapest untested *family*.
