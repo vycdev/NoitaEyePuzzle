@@ -14,10 +14,10 @@ this region encode identity, protection or date with no reading order, then "the
 claim that needs positive evidence — and these sources say what such evidence has looked like when it was actually
 assembled: attestation chains, cross-collection recurrence, orientation conventions, and slot grammars.
 
-**Counts (whole step, three sittings).** 87 sources read as bodies, **35 counted information items** (several further facts
-are noted as background and not counted), **17 unrun ideas**, and 24 sources listed as found but not read. Reading and
-writing minutes measured from `date -u` are in the clock section. The step was interrupted twice; the two continuations
-are recorded below, and nothing already listed was re-read or re-counted.
+**Counts (whole step, three sittings plus a three-minute route check).** 87 sources read as bodies, **35 counted
+information items** (several further facts are noted as background and not counted), **17 unrun ideas**, and 25 sources
+listed as found but not read. Reading and writing minutes measured from `date -u` are in the clock section. The step was
+interrupted twice; the two continuations are recorded below, and nothing already listed was re-read or re-counted.
 
 ## Clock (`date -u`)
 
@@ -35,20 +35,29 @@ Start **2026-12-02T13:05:38Z**. Checkpoints are recorded at each stage below and
 | 13:41 – 14:24 | continuation 1: new bodies (building marks, wards, Karelian kleima, earmarks, timber marks, European house marks, tally sticks, tamga, seals, sacred places) and the Stage 2–4 additions; commit at 14:24:34Z | 43 min (about 30 reading, 13 writing) |
 | 14:25 – 14:41 | continuation 2: re-read this note and `git log`; seven new bodies (SKAS 2018, SKAS 2014, SNL, Runstav, SAOB, DRW, Taivaannaula) with quotation checks | 16 min |
 | 14:41 – 14:48 | continuation 2 writing: sources, items, ideas, clock correction, receipts, artifact budget, research-map build and tests, commit | 7 min |
+| 14:52 – 14:55 | continuation 3: re-read this note and `git log`; two route checks on `Karsikko` (a disambiguation page — the only article is the one already read as S2256-10); clock, receipt, checks, commit | 3 min |
 
 **Correction to the earlier clock record.** The first version of this section totalled the first two sittings as 69
 minutes reading and 45 writing and closed at 15:00Z, but its own later rows did not match the commits: the first commit
 was at **13:40:54Z** and the continuation commit at **14:24:34Z**. Recomputed from those boundaries and the table above,
 the first sitting is 29 reading + 6 writing = 35 minutes; continuation 1 is one 43-minute block, not the 58 reading + 21
 writing the old row implied, and its internal reading/writing split was not clocked, so it is given as an estimate.
-Continuation 2 adds 16 reading and 7 writing/checking. Whole step: **reading about 75 minutes, writing about 26 minutes,
-total about 101 minutes, closing at 14:48Z**, inside the 180-minute limit.
+Continuation 2 adds 16 reading and 7 writing/checking. Whole step: **reading about 75 minutes, writing about 29 minutes,
+total about 104 minutes, closing at 14:55Z**, inside the 180-minute limit.
 
 The 120-minute reading floor was **missed by about 45 minutes**, and the reasons are recorded rather than smoothed over:
 the first continuation's clock split was inflated as shown above, and the named sources plus their additions were
 finished at 101 active minutes; the wall clock closed at 103 minutes, seven minutes before the continuation's 110-minute
 point (14:55Z), because there was nothing left in the named list to read and the count was not padded. No clock gap,
 sleep or suspend was observed; the only gaps in the step are the commit boundaries 13:40–13:41 and 14:24–14:25.
+
+**Continuation 3** began at 14:52Z, three minutes before the stated 110-minute wall point. It first re-read this note and
+`git log -3`, then took the one route still unexamined in the named list: `Karsikko` on fi.wikipedia turns out to be a
+disambiguation page whose only article link is `Karsikko (mytologia)`, already read as S2256-10; its other entries are the
+Joensuu and Lieksa districts, a Simo headland, a school and a surname. That is a route check, not a body, and it earns no
+source row. Everything else named in the task was already read in the three earlier sittings, so no new body was opened
+and the reading total stands at about 75 minutes. The step ended at the 110-minute wall point rather than being extended.
+
 
 ## Stage 0 — duplicate screen (gated, passed)
 
@@ -754,6 +763,7 @@ are identified and numbered in a registry.
 | 2026-12-02 | Karelian Wikipedia `Karsikko`; Karjalan kulttuuri search | `krl.wikipedia.org`, `karjalankulttuuri.fi` | Host did not resolve / no page; not read. |
 | 2026-12-02 | Kotus dialect and Old Written Finnish dictionaries, `puumerkki` / `riimu` | `https://sms.kotus.fi/?s=puumerkki`, `https://vks.kotus.fi/?s=puumerkki`, `https://kaino.kotus.fi/sms/` | The two Kotus subdomains **did not resolve**; `kaino.kotus.fi` returned **403** to this client. No body reached, so no row. |
 | 2026-12-02 | Journal.fi (Suomen Museo, SKAS) article search for `puumerkki` | `journal.fi/suomenmuseo/search`, `journal.fi/skas/search` | Bot wall ("Making sure you're not a bot"); no article list reached. The two SKAS articles were reached directly from the society's own PDF uploads (S2256-81, -82). |
+| 2026-12-02 | fi.wikipedia `Karsikko` (continuation 3) | `https://fi.wikipedia.org/wiki/Karsikko` | **Disambiguation page**, not a body: its only article link is `Karsikko (mytologia)`, already read as S2256-10; the rest are place names and a surname. Nothing new to read. |
 
 
 
@@ -784,9 +794,10 @@ further shape talk, which of the four kinds of evidence those systems needed the
 ## Receipts
 
 `results/gather_2256_20261202/` holds `fetches.tsv` (the first sitting, 52 rows), `fetches_cont.tsv` (continuation 1, 67
-rows) and `fetches_cont2.tsv` (continuation 2, 7 rows), one row per fetch with URL, HTTP status, bytes and SHA-256 of the
-saved body, plus a README with the exact commands, the Python and `pymupdf` versions and the file sizes, so every body
-can be re-fetched and checked. The fetched bodies themselves stay in the ignored `generated/gather_2256/` (about 145 MB
-after continuation 2). Rows with 403/401/404/000 are kept deliberately: they are the refusals listed under "Found, not
-read", and their saved bodies are the provider's error page. No PDF or page was printed whole into the conversation;
-every body was read from the saved copy with `grep`, `sed -n` and `pymupdf`, at most about 8 KB per look.
+rows), `fetches_cont2.tsv` (continuation 2, 7 rows) and `fetches_cont3.tsv` (continuation 3, 2 route checks), one row per
+fetch with URL, HTTP status, bytes and SHA-256 of the saved body, plus a README with the exact commands, the Python and
+`pymupdf` versions and the file sizes, so every body can be re-fetched and checked. The fetched bodies themselves stay in
+the ignored `generated/gather_2256/` (about 145 MB after continuation 2). Rows with 403/401/404/000 are kept deliberately:
+they are the refusals listed under "Found, not read", and their saved bodies are the provider's error page. No PDF or page
+was printed whole into the conversation; every body was read from the saved copy with `grep`, `sed -n` and `pymupdf`, at
+most about 8 KB per look.

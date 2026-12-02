@@ -50,3 +50,11 @@ conversation, and no look exceeded about 8 KB.
   `sed -n` from saved text extractions, at most about 8 KB per look.
 - `generated/gather_2256/` is about 145 MB after this sitting. It is kept: well below the ~1 GiB scratch limit, and every
   saved body is hashed in the TSV so the note can be re-checked without re-fetching.
+
+## Continuation 3 (same day, 14:52–14:55Z)
+
+- `fetches_cont3.tsv` — two rows, same columns: the fi.wikipedia `Karsikko` page summary and its raw wikitext.
+- Both are a **route check, not a body**: `Karsikko` is a disambiguation page whose only article link is
+  `Karsikko (mytologia)`, already read as S2256-10. It is listed under "Found, not read" with the date.
+- No new source, information item or idea was added; the counts in the note are unchanged (87 / 35 / 17).
+- New packages: none. `generated/gather_2256/` is unchanged apart from these two small files (about 145 MB total).
