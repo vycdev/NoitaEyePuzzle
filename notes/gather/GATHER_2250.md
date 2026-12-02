@@ -14,10 +14,22 @@ sources print, each labelled.
 ## Clock (read with `date -u`)
 
 Start `2026-12-02T08:59:56Z`. Clock readings: 09:02:54 (Stage 1 done), 09:06:26 (first fetched texts), 09:11:32
-(structure reading under way), 09:20:17 (Stage 3 figures), 09:28:03 (Stage 4 checked, fold written). The stages
+(structure reading under way), 09:20:17 (Stage 3 figures), 09:28:03 (Stage 4 checked, fold written), 09:38:09 (fold and
+note first committed), 09:52:01 (Parole word/clause/sentence figures added), 10:05:10 (closeout written). The stages
 interleave because one body serves two of them — the word-length paper also supplies a length-entropy figure, and
 the orthographic-depth paper supplies both the syllable count and the entropy pair — so the stage times below are
 boundaries, not exclusive blocks.
+
+The sittings after 09:38 were continued reading of the already-fetched sources (the phonology book to its references,
+the remaining sections of the four papers, the two Kielikello articles and the grammar), and they changed the note more
+than the first pass did: five attribution errors were found and fixed (Kohonen–Virpioja–Lagus, not Creutz–Lagus;
+Jara Vera–Sánchez Ávila, not García-Manso; E. Ansari, not Hanieh Ansari; Bruton–Beloucif–Megyesi for HistCiph;
+Biemann–Heyer–Quasthoff–Richter, not the 2004 author list; and Chouinard's course notes, not "Chouinar"), the
+Latin and Spanish IC series were un-swapped, the Czech 4.6 morpheme figure was removed from the Finnish claim, the
+sparse-data and message-equivocation caveats were added, and the phonotactic restrictions, the minimal-word
+condition, the native word/clause/sentence lengths and the block-entropy warning were added. Measured wall time from
+start to this closeout: about 65 minutes; the assigned supply of new bodies for stages 1–4 was read out by about
+09:30, and the rest of the session was source completion and verification rather than new bodies.
 
 ## Stage 1 — record check (struck before counting)
 
