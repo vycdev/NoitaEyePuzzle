@@ -43,3 +43,41 @@ No Eye input file was read, hashed or searched. Nothing here is a fit, a decode 
 `extracts/` holds the small text files from which every quote in `notes/gather/GATHER_2252.md` was taken, so a
 reviewer can re-check wording without re-fetching. Regeneration: page text of the PDFs above with `pymupdf`, and
 for the MDPI pages the saved HTML stripped of tags.
+
+## Continuation session (2026-12-02 10:22–11:12 UTC) — five new bodies
+
+All fetched into ignored `generated/gather_2252/new/` and read there. Text-layer extracts copied to `extracts/`.
+
+| Source | File | Bytes | Pages | SHA-256 | URL |
+|---|---|---|---|---|---|
+| S2252-21 | `burda.pdf` | 695038 | 10 | `89018cfda64dcea564a45ed8bff05cbb08e2a2e662bdea07c23b3bfc90b2bc51` | <http://paper.ijcsns.org/07_book/202209/20220959.pdf> |
+| S2252-22 | `gr2003.pdf` | 212195 | 5 | `bf26f434c7eea3a87312aa50f038e5a7cd72d9990675c499f76a5742f76f652c` | <https://arxiv.org/pdf/physics/0307138> |
+| S2252-23 | `teahan.pdf` | 651331 | 10 | `b45a65bd2ff1d8b2251b9b52942c7a5f6a59c418f89aa7c7492524d8b8cb065a` | <https://gwern.net/doc/cs/algorithm/information/compression/1996-teahan.pdf> |
+| S2252-24 | `ravi.pdf` | 674463 | 8 | `ee019b186aa82036acfa0dcd35f1872c01e8056cd0e9d651103f665594d7f9fe` | <https://aclanthology.org/www.mt-archive.info/05/EMNLP-2008-Ravi.pdf> |
+| S2252-25 | `zhong.pdf` | 8854301 | 37 | `661b7892993c30b422e495dadc80dc2f346d79d99e64bb530af30fe4ef9b9f5b` | <https://arxiv.org/pdf/2602.13194v3> |
+
+**Two bodies read here were already credited at step 2151 and are therefore not sources:** `aldarrab.pdf`
+(Aldarrab–May 2021 = S2151-6) and `regress.pdf`/`kambhatla.pdf` (Kambhatla–Born–Sarkar 2023 = S2151-8). Both were
+read in full before the duplicate screen caught them, both are recorded as a duplicate-screen miss in the report,
+and their numbers are not claimed. Their text extracts stay in `extracts/` only as evidence of what was read.
+
+**S2252-26 (Shapiro) has no file and no hash.** The DSpace bitstream was read only through the search
+provider's rendering after four direct fetch attempts failed (timeouts of 25 s, 60 s, 75 s and 110 s, on https
+and http, plus a webfetch transport error). The two quoted passages are kept verbatim in
+`extracts/shapiro-notes.txt` with that access record, so the quotation can be checked against the URL without
+pretending a body was saved.
+
+## Discarded fetches in the continuation (wrong item, paywall or bot challenge)
+
+- `eprint.iacr.org/2023/1202.pdf` — Cloudflare "Just a moment…" challenge; the same article was read from the
+  IJCSNS journal mirror instead.
+- `iro.umontreal.ca/~brassard/` — Anubis bot challenge; no Beauchemin–Brassard copy anywhere open (see below).
+- `citeseerx.ist.psu.edu` (two document/download URLs) — HTML landing pages, no PDF.
+- `sciencedirect.com` article and `pdf.sciencedirectassets.com` — 403 for Al Jabri 1996; Crossref record checked
+  instead (title, IPL 60(1):43–47).
+- `kuscholarworks.ku.edu/handle/1808/411` and its bitstream guesses — 82-byte JS stub / 404; Moradi et al. 1998
+  stays second-hand through Ren et al.'s Table 1.
+- `dspace.ut.ee` — connect timeouts (see S2252-26 above).
+- `export.arxiv.org/api/query` — 403 for every query form tried; arXiv identifiers were resolved through search
+  and fetched as PDFs directly.
+- `slideblast.com` OCR of Al Jabri — connection timeout, and a file-sharing OCR would not have been used as a body.

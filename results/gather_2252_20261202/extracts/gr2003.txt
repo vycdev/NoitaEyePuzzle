@@ -1,0 +1,623 @@
+arXiv:physics/0307138v2  [physics.data-an]  4 Jan 2008
+Entropy Estimates from Insuﬃcient Samplings
+Peter Grassberger
+Complex Systems Research Group, John-von-Neumann Institute for Computing,
+J¨ulich Research Center, D-52425 J¨ulich, Germany
+(Dated: November 26, 2024)
+We present a detailed derivation of some estimators of Shannon entropy for discrete distributions.
+They hold for ﬁnite samples of N points distributed into M “boxes”, with N and M →∞, but
+N/M < ∞. In the high sampling regime (≫1 points in each box) they have exponentially small
+biases. In the low sampling regime the errors increase but are still much smaller than for most other
+estimators. One advantage is that our main estimators are given analytically, with explicitly known
+analytical formulas for the biases.
+It is well known that estimating (Shannon) entropies
+from ﬁnite samples is not trivial.
+If one naively re-
+places the probability pi to be in “box” i by the ob-
+served frequency, pi ≈ni/N, statistical ﬂuctuations
+tend to make the distribution look less uniform, which
+leads to an underestimation of the entropy. There have
+been numerous proposals on how to estimate the bias
+[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]. Some make quite
+strong assumptions [5, 7], others use Bayesian methods
+[6, 11, 12]. As pointed out in [4, 13], one can devise es-
+timators with arbitrarily small bias (for suﬃciently large
+N and ﬁxed pi), but these will then have very large sta-
+tistical errors (if suﬃciently many of the ni are small
+but̸ = 0).
+In the present paper we want to revisit a
+method used in [4]. There a very simple correction term
+was derived which seems to be a very good compromise
+between bias, statistical errors, and ease of use. Unfortu-
+nately, the treatment in [4] was not quite systematic, and
+in particular the corrections going beyond the proposed
+term were wrong. It is the purpose of the present letter
+to provide a more systematic presentation of the method
+used in [4], to correct some of the errors made there, and
+to propose an estimator which is again very easy to use
+and which should be better than that proposed in [4].
+We consider M ≫1 “boxes” (states, possible exper-
+imental outcomes, ...)
+and N ≫1 points or particles
+distributed randomly and independently into the boxes.
+We assume that each box has weight pi (i = 1, . . . M)
+with P
+i pi = 1. Thus each box i will contain a random
+number ni of points, with E[ni] = piN. Their distribu-
+tion is binomial,
+P(ni; pi, N) =
+N
+ni
+
+pni
+i (1 −pi)N−ni.
+(1)
+Since entropy H is a sum over terms each of which de-
+pends only on one index i, we only need these marginal
+distributions instead of the more complicated and non-
+factorizing joint distribution. Some of the pi can be zero,
+but in the following we shall assume that none of them
+is large, i.e. pi ≪1 for all i. In that limit the numbers
+ni are Poisson distributed,
+P(ni; zi) = zni
+i
+ni! e−zi
+(2)
+with zi ≡E[ni] = piN. The error in going from Eq.(1)
+to (2) is O(1/N). Thus all derivations given below hold
+strictly only in the limit N →∞, M →∞, ni/N →
+0 ∀i, but the general case is not much more diﬃcult, see
+footnote [14].
+Our aim is to estimate the entropy,
+H = −
+M
+X
+i=1
+pi ln pi = ln N −1
+N
+M
+X
+i=1
+zi ln zi,
+(3)
+from an observation of the numbers {ni} (in the follow-
+ing, all entropies are measured in “natural units”, not in
+bits). The estimator ˆH(n1, . . . nM) will of course have
+both statistical errors and a bias, i.e. if we repeat this
+experiment, the average of ˆH will in general not be equal
+to H,
+∆H ≡E[ ˆH] −H̸ = 0.
+(4)
+In the limit N →∞, M →∞, the statistical error
+will go to zero (because essentially one averages over
+many boxes), but the bias will remain ﬁnite unless also
+ni →∞∀i in this limit, which we will not assume in the
+following. Indeed it is well known that the naive estima-
+tor, obtained by assuming zi = ni without ﬂuctuations,
+ˆHnaive = ln N −1
+N
+M
+X
+i=1
+ni ln ni,
+(5)
+is negatively biased, ∆Hnaive < 0.
+In the limit of large N and M each contribution zi ln zi
+to the entropy will be statistically independent, and can
+thus also be estimated independently by some estimator
+which is only a function of ni [4],
+zi ln zi ≈
+d
+zi ln zi = niφ(ni)
+(6)
+such that its expectation value is
+E[ d
+zi ln zi] =
+∞
+X
+ni=1
+niφ(ni)P(ni; zi).
+(7)
+Notice that the sum here runs only over strictly positive
+values of ni. Eﬀectively this means that we have assumed
+that observing an outcome ni = 0 does not give any
+
+2
+information: If ni = 0, we do not know whether this is
+because of statistical ﬂuctuations or because pi = 0 for
+that particular i.
+The resulting entropy estimator is then [4] [14]
+ˆHφ = ln N −M
+N nφ(n)
+(8)
+with the overbar indicating an average over all boxes,
+nφ(n) = 1
+M
+M
+X
+i=1
+niφ(ni).
+(9)
+Its bias is
+∆Hφ = M
+N (z ln z −E[nφ(n)]).
+(10)
+It will turn out that some of the derivations given be-
+low simplify if we consider instead of the Shannon case
+the more general Renyi entropies,
+H(q) =
+1
+1 −q ln
+M
+X
+i=1
+pq
+i
+=
+1
+1 −q [ln
+M
+X
+i=1
+zq
+i −q ln N].
+(11)
+The Shannon case is recovered by taking the limit q →1,
+H = limq→1 H(q). Eqs.(6) to (10) are then replaced by
+bzq
+i = niφ(ni, q) with φ(n) = dφ(n, q)/dq|q=1, E[ bzq
+i ] =
+P
+ni niφ(ni, q)P(ni; zi), and
+∆exp((1 −q)H(q))φ = M
+N (zq −E[nφ(n, q)]).
+(12)
+For integer q ≥2, the bias-free estimator is given by
+(in the following we shall suppress the index i)
+bzq =
+n!
+(n −q)!,
+(13)
+since the factorial moments satisfy [14]
+∞
+X
+n=q
+n!
+(n −q)!P(n; z) = zq.
+(14)
+This suggests that it might be a good strategy to look
+ﬁrst at the generalization of the l.h.s. for arbitrary q, and
+then analyze more closely the diﬀerence with zq. In addi-
+tion, we will see that we should start with negative real q,
+and go to positive q only later by analytic continuation.
+We thus deﬁne
+A(−q, z) =
+∞
+X
+n=1
+Γ(n + 1)
+Γ(n + 1 + q)
+zn
+n! e−z
+≡E[
+Γ(n + 1)
+Γ(n + 1 + q)].
+(15)
+We write Γ(n+1)/Γ(n+1+q) = B(n+1, q)/Γ(q) and use
+the integral representation for the beta function (Ref.[15],
+paragraph 6.2.1)
+B(n + 1, q) =
+Z 1
+0
+dt (1 −t)ntq−1.
+(16)
+Since both this integral and the sum over n in the deﬁni-
+tion of A(−q, z) are absolutely convergent, we can inter-
+change them. The sum can then be done exactly, giving
+A(−q, z) =
+1
+Γ(q)
+Z 1
+0
+dt tq−1(e−tz −e−z)
+=
+z−q
+Γ(q)
+Z z
+0
+dx xq−1e−x −
+e−z
+Γ(1 + q). (17)
+The last term arises since the sum over n extends only
+from 1 to ∞. Writing now
+R z
+0 =
+R ∞
+0
+−
+R ∞
+z
+we can express
+the ﬁrst term as a Gamma function and the second as an
+incomplete Gamma function ([15], paragraph 6.5.3),
+A(−q, z) = z−q −z−q
+Γ(q)Γ(q, z) −
+e−z
+Γ(1 + q).
+(18)
+Here we can ﬁnally continue analytically to positive q.
+Furthermore we use the recursion relation (Ref.[15], para-
+graph 6.5.22)
+Γ(a, z) = 1
+aΓ(1 + a, z) −e−zza
+a
+(19)
+to arrive ﬁnally at
+E[
+Γ(n + 1)
+Γ(n + 1 −q)] = zq −
+zq
+Γ(1 −q)Γ(1 −q, z).
+(20)
+For the Shannon case we take the derivative with respect
+to q at q = 1 and obtain [14]
+E[nψ(n)] = z ln z + zE1(z) .
+(21)
+Here, ψ(x) = d ln Γ(x)/dx is the digamma function, and
+E1(x) = Γ(0, x) =
+Z ∞
+1
+e−xt
+t
+dt
+(22)
+is an exponential integral (Ref.[15], paragraph 5.1.4).
+Eq.(21) is our ﬁrst important result. For large values
+of z, zE1(z) ≈e−z.
+Thus, if z = E[n] is large, it is
+an exponentially good approximation to simply neglect
+the last term in Eq.(21). We call the resulting entropy
+estimator ˆHψ [4] [14],
+ˆHψ = ln N −1
+N
+M
+X
+i=1
+niψ(ni).
+(23)
+Moreover, for z →0 we have also zE1(z) →0, and in
+between 0 and ∞the function is positive with a single
+maximum at z = 0.434... where zE1(z) = 0.2815.... If
+
+3
+we simply neglect the last term, we make thus a negative
+bias, but at most by
+0 < −∆Hψ = zE1(z)M/N < 0.2815 . . . × M/N. (24)
+If we approximate further ψ(x) ≈ln x, we obtain the
+naive estimator. The better approximation ψ(x) ≈ln x−
+1/2x gives Miller’s correction [1, 3]. It can be shown that
+E[n ln n] > E[n ln n −1/2] > E[nψ(n)] > z ln z
+(25)
+for all positive z.
+Thus both the naive estimate and
+Miller’s correction are worse than ˆHψ.
+The diﬀerence
+is especially big for large z, where the error of the
+naive estimate goes to M/2N, the error after applying
+Miller’s correction is ∼M/zN, while the error of ˆHψ is
+∼exp(−z)M/N.
+But we can do even better. First we notice that
+−
+∞
+X
+n=1
+(−1)n
+n + 1
+zn
+n! e−z = e−z −e−z
+z
++ e−2z
+z
+(26)
+which has the same leading behaviour for large z as
+zE1(z). It also goes to zero for z →0, is positive for
+all z ∈[0, ∞), and is smaller than zE1(z) for all z. Thus,
+replacing ψ(n) by
+ψ(n) +
+(−1)n
+n(n + 1)
+(27)
+gives an improved estimator. Apart from a misprint, this
+is the estimator recommended in [4], Eq.(13).
+This equation had been derived in [4] somewhat un-
+systematically, using asymptotic series expansions in an
+uncontrolled way. Because of that, the discussion of the
+more general approximation, Eq.(11) in that paper, is
+wrong. In particular, Eq.(11) holds (for q →1) not for
+all integer R, but only for odd values of R. Furthermore,
+the fact that the terms neglected in Eq.(11) decrease as
+z−Re−z for large z does not mean that Eq.(11) is exact
+in the limit R →∞. Finally, in contrast to what is said
+there, this limit can be taken without a risk of statistical
+errors blowing up, at least for q →1.
+Instead of following the derivation of [4], we consider
+the semi-inﬁnite sequence of real numbers G1, G2, . . . de-
+ﬁned by
+G1 = −γ −ln 2,
+G2 = 2 −γ −ln 2,
+G2n+1 = G2n,
+(28)
+(here, γ = 0.577215 . . . is Euler’s constant) and
+G2n+2 = G2n +
+2
+2n + 1
+(n ≥1).
+(29)
+Thus G2n = −γ −ln 2+2/1+2/3+2/5+. . .+2/(2n−1).
+Using the representation ψ(n) = −γ + 1/1 + 1/2 + 1/3 +
+. . . + 1/(n −1), one checks that
+Gn = ψ(n) + (−1)n
+Z 1
+0
+xn−1
+x + 1dx.
+(30)
+On the one hand, using formula 0.244 of [16], one can
+write this integral as an inﬁnite sum,
+Gn = ψ(n) + (−1)n
+∞
+X
+l=0
+1
+(n + 2l)(n + 2l + 1),
+(31)
+which can be compared to Eq.(11) of [4] with q →1 and
+odd R →∞. On the other hand, we obtain
+E[n(Gn −ψ(n))] =
+∞
+X
+n=1
+n(Gn −ψ(n))zn
+n! e−z
+= −
+Z 1
+0
+dx
+x + 1e−zz
+∞
+X
+n=1
+(−xz)n−1
+(n −1)!
+= −e−zz
+Z 1
+0
+dx
+x + 1e−xz
+= −z(E1(z) −E1(2z)).
+(32)
+Therefore, combining this with Eq.(21), we have
+E[nGn] = z ln z + zE1(2z).
+(33)
+This is our main result. Since the last term decreases
+as e−2z, the error made when neglecting it decreases ex-
+ponentially faster with z = E[n] than when neglecting
+the last term in Eq.(21), for large z. Thus, if all boxes
+have E[ni] > 5, say, the error committed is < e−10 which
+should be negligible in all practical cases. More gener-
+ally, the error made by neglecting the last term is again
+always negative, and it is bounded by
+0 < −∆HG < 0.1407 . . . × M/N,
+(34)
+where [14]
+ˆHG = ln N −1
+N
+M
+X
+i=1
+niGni
+(35)
+is our proposed best estimator.
+Let us denote by z∗= 0.217 . . . the position of the
+maximum of zE1(2z). For z < z∗this function is convex.
+Thus, if N/M < z∗, the distribution of z-values over the
+boxes which gives the maximal bias is a delta function,
+P(z) = δ(z −N/M), and Eq.(34) can be improved to
+−∆HG ≤E1(2N/M). For N/M →0 this diverges ∼
+ln(M/N).
+We might add that truncating the sum in Eq.(31) at
+any ﬁnite l also gives valid estimators whose errors are
+between those of ˆHG and ˆHψ, but there seems no reason
+to prefer any of them over ˆHG or ˆHψ. Taking only the
+term with l = 0 gives Eq.(27).
+The error terms E[nφ(n)]−z ln z for φ(n) = ln n, ln n−
+1/2, ψ(n), ψ(n) + (−1)n/n/(n + 1), and Gn are shown
+in Fig.1, together with one more curve discussed below.
+The functions φ(n) themselves are shown in Fig.2.
+We can give estimators with even smaller absolute bias,
+i.e. with |∆H| < 0.1407 . . ., but they have several draw-
+backs:
+
+4
+-0.1
+0
+0.1
+0.2
+0.3
+0.4
+0.5
+0.6
+0
+1
+2
+3
+4
+5
+6
+< n φ(n) >z  -  z ln z
+z = <n>
+φ(n) = ln n
+φ(n) = ln n - 1/2n
+φ(n) = ψ(n)
+φ(n) = ψ(n) + (-1)n /n/(n+1)
+φ(n) = Gn
+φ(n)  annealed
+FIG. 1: Error terms for ﬁxed z = E[n] and for diﬀerent func-
+tions φ(n). While the ﬁrst ﬁve are analytic, the last one is
+just one typical simulated annealing result.
+Diﬀerent cost
+functions, annealing schemes, and random number sequences
+will give slightly diﬀerent results.
+-3
+-2
+-1
+0
+1
+2
+3
+0
+2
+4
+6
+8
+10
+12
+14
+φ(n)
+n
+φ(n) = ln n
+φ(n) = ln n - 1/2n
+φ(n) = ψ(n)
+φ(n) = ψ(n) + (-1)n /n/(n+1)
+φ(n) = Gn
+φ(n)  annealed
+FIG. 2:
+Functions φ(n) corresponding to the error terms
+shown in Fig.1. Notice that they are deﬁned only for inte-
+ger n. Values at non-integer n are just plotted to guide the
+eye.
+• Their biases can have either sign.
+• We were only able to ﬁnd them numerically, by
+minimizing (by simulated annealing) a cost func-
+tion like e.g. the L2 norm
+δ =
+Z ∞
+0
+dz
+√z |
+∞
+X
+n=1
+nφ(n)zn
+n! e−z −z ln z|2.
+(36)
+Typical results obtained in this way are shown in
+Figs.1 and 2 [17].
+• The resulting function φ(n) replacing ψ(n) resp.
+Gn is not monotonic, and its total variation as mea-
+sured e.g. by P∞
+n=1 n [φ(n) −Gn]2 would diverge
+as δ →0 (indeed, the results shown in Figs.1 and 2
+were obtained by adding 0.0002 times this term as
+a regularizer to the L2 norm). This is the most se-
+rious drawback. It means that large cancellations
+must occur and thus statistical errors blow up in
+the limit δ →0 (if N is kept ﬁnite), as is to be
+expected on general grounds [4]. There cannot be
+any estimator of H completely free of bias for ﬁnite
+N. Notice that Gn is the “best” sequence which is
+still monotonic. Estimates based on non-monotonic
+φ(n) might be useful if one has important contribu-
+tions from extremely small z, i.e. if either N ≪M
+or if the distribution of pi is so uneven that many
+boxes have small (but not too small) zi.
+I have applied the above estimators to the six exam-
+ples shown in Fig.4 of [12]. In each of these examples the
+number of boxes was M ≥1000, although the number of
+non-empty boxes was smaller in some of them. Never-
+theless, the distributions were severely undersampled in
+most cases when N ≤300. In all cases the annealed φ(n)
+shown in Fig.2 gave statistical errors smaller or compa-
+rable to the Bayesian estimators of [12], and the bias was
+smaller than the statistical errors for all N ≥300. In all
+but two cases (Zipf’s law and β = 1, with β deﬁned in
+[12]) the bias was negligible even down to N = 10. With
+Eq.(35), the bias was signiﬁcant (> 2σ) in the same two
+cases for all N ≤300, and in the case β = 0.02 for
+N = 10.
+In summary, I hope to have clariﬁed the arguments
+and corrected the mistakes made in [4], and I have sub-
+stantially improved on the results. I have proposed a new
+analytic estimator for Shannon entropy which has very
+small systematic errors, except when the average num-
+ber of points per box is much smaller than 1. Its sta-
+tistical errors should be larger than those of the naive
+estimator (since there contributions from ni = 1 and
+from ni > 1 partially cancel), but this diﬀerence should
+be small. In addition, it is shown that numerically ob-
+tained estimators can be useful for extremely undersam-
+pled cases. The estimator ˆHψ and the ﬁrst correction
+based on Eq.(27) can be generalized straightforwardly to
+Renyi entropies, but I was not able to generalize the new
+estimator, Eq.(35), to q̸ = 1. The present estimators can
+not match the best Bayesian estimators [12] when the
+sampling is extremely low, but they are much simpler to
+use and more robust, as no guess of any prior distribution
+is needed.
+I want to thank Walter Nadler for carefully reading the
+manuscript, and to Liam Paninski for correspondence.
+[1] G. Miller, Note on the bias of information estimates. In
+H. Quastler, ed., Information theory in psychology II-B,
+pp 95-100 (Free Press, Glencoe, IL 1955).
+
+5
+[2] B. Harris, Colloquia Math. Soc. Janos Bolya, p. 323
+(175).
+[3] H. Herzel, Sys. Anal. Mod. Sim. 5, 435 (1988).
+[4] P. Grassberger, Phys. Lett. A 128, 369 (1988).
+[5] A.O. Schmitt, H. Herzel, and W. Ebeling, Europhys.
+Lett. 23, 303 (1993).
+[6] D.H. Wolpert and D.R. Wolf, Phys. Rev. E 52, 6841
+(1995).
+[7] T. Poschel, W. Ebeling, and H. Rose, J. Stat. Phys. 80,
+1443 (1995).
+[8] S. Panzeri and A. Treves, Network: Computation in Neu-
+ral Systems 7, 87 (1996).
+[9] T. Sch¨urmann and P. Grassberger, Chaos 6, 414 (1996).
+[10] S. Strong, R. Koberle, Rob R. de Ruyter van Steveninck,
+and W. Bialek, Phys. Rev. Lett. 80, 197-200 (1998).
+[11] D. Holste, I. Grosse, and H. Herzel, J. Phys. A 31, 2551
+(1998).
+[12] I. Nemenman, F. Shafee, and W. Bialek, Entropy and
+inference, revisited. In T.G. Dietterich et al., eds., Ad-
+vances in neural information processing 14 (MIT Press,
+Cambridge 2002).
+[13] L. Paninski, Neural Computation 15, 1191 (2003)
+[14] For the correct binomial distribution, Eq.(14) is replaced
+by E[n!/(n −q)!] = pqN!/(N −q)!, and Eq.(21) by
+E[nψ(n)] = z ln z + z[ψ(N) −ln N] + z
+Z 1−p
+0
+xN−1dx
+1 −x
+.
+The last term can be estimated very similarly to the last
+term in Eq.(21), in particular it is positive and is bounded
+for all N and p by
+N
+N−1(1−p)N. In the estimator Eq.(23)
+which results from neglecting this term, replacing the
+Poisson distribution by the correct binomial one amounts
+to replacing ln N by ψ(N) (bringing e.g. Miller’s correc-
+tion from M/2N down to (M −1)/2N [13]). Similarly, in
+Eq.(35) one should replace ln N by GN, in order to cor-
+rect for the most important O(1/N) term not included in
+the Poisson approximation. For all estimators (including
+those where φ(n) is obtained numerically), one should
+replace in Eq.(8) ln N by φ(N).
+[15] M. Abramowitz and I. Stegun, eds., Handbook of Mathe-
+matical Functions (Dover, New York 1965).
+[16] I.S. Gradshteyn and I.M. Ryshik, Tables of Integrals, Se-
+ries, and Products (Academic Press, New Yrok 1965).
+[17] The coeﬃcients φ(n) for this solution can be obtained by
+sending an e-mail to p.grassberger@fz-juelich.de.

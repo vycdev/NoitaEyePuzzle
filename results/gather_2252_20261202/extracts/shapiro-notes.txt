@@ -1,0 +1,42 @@
+# S2252-28 — access record and the two passages used
+
+Richard B. Shapiro, "A Brief Guide to the Authentication of Cryptanalytic Claims",
+bitstream on the University of Tartu DSpace:
+https://dspace.ut.ee/server/api/core/bitstreams/4d49cce0-b5b7-4429-893a-1eaa90de31fa/content
+
+## Access record (why there is no PDF here)
+
+- 2026-12-02 10:23 UTC: `curl -m 60` — timeout, no bytes.
+- 2026-12-02 10:26 UTC: `curl -m 110 --retry 1` — two connect timeouts to port 443 (75 s each).
+- 2026-12-02 10:31 UTC: https and http, `-m 25` — connect timeouts.
+- webfetch — transport error.
+- The full text was nevertheless read through the search provider's rendering of the same
+  bitstream URL on 2026-12-02 (10:24 UTC). Because no local copy exists, no hash is recorded and
+  only the two passages below (visible verbatim in that rendering) are used in GATHER_2252.md.
+
+## Passage 1 — the authentication distance (F2252-49)
+
+"Reeds (1977) provides a formula which promises that there will be no spurious solution, at a
+99.8% confidence rate. Formula 2, which Reeds derived, is used along with the values discussed
+above, to calculate what I call the 'authentication distance' (AD) for a simple substitution
+cipher:
+
+AD = H(K) / R + 20/R
+
+≈ 25 + 20 / 3.53 ≈ 30.7
+
+The approximately 31 characters represent an increase of about 25% above the unicity distance.
+Yet is Formula 2 conservative enough—one that would be appropriate to use as a standard for
+authentication among cryptologists? One might argue for a higher threshold, say, 50% above the
+unicity distance, rather than 25%."
+
+## Passage 2 — not a hard limit, and the Bayesian count (F2252-50)
+
+"The calculations of unicity and breakable distances are not hard limits—one may sometimes be
+able to crack a cipher that falls below the unicity distance. For example, suppose one has a
+strong reason to believe that a crib is present ... This might significantly reduce the effective
+key equivocation, allowing the cipher to be broken."
+
+"In authenticating a cryptanalytic solution, one should consider not only the plaintext message
+being tested but all valid plaintext messages. Shannon's authentication process is inherently
+Bayesian because his calculations factor in all potential plaintexts."

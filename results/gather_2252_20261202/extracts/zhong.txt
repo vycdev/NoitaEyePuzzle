@@ -1,0 +1,3051 @@
+Semantic Chunking and the Entropy of Natural Language
+Weishun Zhong,1, ∗Doron Sivan,2 Tankut Can,3 Mikhail Katkov,1, 2 and Misha Tsodyks1, 2, †
+1School of Natural Sciences, Institute for Advanced Study, Princeton, NJ, 08540, USA
+2Department of Brain Sciences, Weizmann Institute of Science, Rehovot, 76100, Israel
+3Department of Physics, Emory University, Atlanta, GA 30322, USA
+Humans and large language models can predict next letter or word from its prior context much
+better than random guessing, indicating strong redundancy of language viewed as a stochastic pro-
+cess. Quantitatively this redundancy was estimated by Shannon to be around 80%, which means
+that every letter of a printed English text conveys approximately 1 bit of information and not 4.8
+bits that 27 letters (including spaces) could potentially carry. This estimate was later confirmed
+by using autoregressive token probabilies computed by large language models. However, the statis-
+tical organization of language that give rise to such a large redundancy remains unclear. Here we
+introduce a statistical framework of language linking its redundancy to the hierarchical semantic
+organization of text. To this end, we use large language models to recursively segment any given
+text into semantically coherent chunks, inducing a “semantic tree” that spans the whole range of
+text organization, beginning from its main idea to individual tokens (words). For a large corpus of
+texts of a particular type, say fiction stories, the resulting ensemble of semantic trees is characterized
+by specific statistical regularities, giving rise to a “structural” entropy rate defined in this study.
+Surprisingly, we discovered that for several datasets considered in this work, semantic tree entropy
+rate was quite close to LLM-measured quantity and exhibited a similar trend across corpus. In
+particular, simpler texts like children stories exhibit lower branching in their semantic trees and cor-
+respondingly lower entropy rates, whereas fiction and poetry exhibit progressively larger branching
+factors and greater entropy rates. These results suggest that hierarchical semantic organization of
+texts is an important factor in their overall information transmission rates.
+I.
+Introduction
+Understanding a natural text is closely related to the
+ability to predict what comes next, i.e. reducing uncer-
+tainty about the text’s continuation.
+Historically, this
+uncertainty has been quantified by the entropy rate of
+language, viewed as a stochastic process, in terms of an
+average information carried by each character or word.
+The first estimate of the entropy rate of printed English
+was obtained by Shannon using the now-famous “guess-
+ing” game procedure, where a subject was trying to
+guess the next character after reading passages of various
+lengths [1, 2]. The resulting estimate of approximately 1
+bit per character, which implies 80% redundancy relative
+to the 5 bits per character of random text, and similar es-
+timates have since been obtained across languages [3, 4].
+Modern auto-regressive large language models (LLMs)
+are trained to predict the next token (the basic unit of
+text, such as a word, part of a word, or punctuation
+mark) from the preceding context [5, 6].
+At inference
+time, these models can be used to estimate language en-
+tropy rates from token probabilities, yielding values com-
+parable to those obtained from Shannon-style guessing
+games [7–10]. There is currently no solid theoretical un-
+derstanding of the statistical regularities of language that
+contribute to its empirically observed redundancy values.
+In the current study, we focus on the hierarchical na-
+ture of semantic organization of natural texts: words in
+∗weishunzhong.ai@gmail.com
+† mtsodyks@gmail.com
+a sentence have to satisfy the grammar, sentences have
+to relate to each other in a particular way to convey par-
+ticular events, and the end of the story has to correspond
+to how the story begins. This hierarchical organization
+of texts generates statistical redundancies at all levels.
+A reasonable, if necessarily simplified, way to capture
+this organization is via “semantic trees,”, i.e. a set of
+keypoints of various degrees of abstraction, with more
+abstract keypoints elaborated with a number of less ab-
+stract ones. We further assume that each keypoint sum-
+marizes a particular span of text, which can itself be
+segmented into shorter spans that capture progressively
+more detailed information [11–14]. At the very top of
+the tree there is the most general idea, or keypoint, char-
+acterizing the whole text; at the next layer, the text is
+segmented into several coherent “chunks” communicat-
+ing a set of keypoints that together elaborate the main
+keypoint of the text, etc. This recursive procedure results
+in a semantic tree that is unique to each text (and possi-
+bly to each reader that may comprehend the given text
+differently from other readers).
+In this representation,
+a text is characterized not only by its surface sequence
+of tokens, but also by a hierarchical structure that con-
+strains which continuations are plausible at each scale.
+If these constraints account for a substantial part of lin-
+guistic predictability, then the semantic tree structure
+should be closely related to the entropy rate measured
+by next-token prediction.
+In our recent work [14], we argued that when all the
+texts of a particular type are considered, the partition
+of text into semantic chunks can be described as a ran-
+dom process, and the corresponding ensemble of trees
+arXiv:2602.13194v3  [cs.CL]  30 Sep 2026
+
+2
+(c)
+(b)
+(a)
+ The quick brown  fox  
+ the lazy dog  . 
+ jumps over
+Semantic Tree
+LLM Cross-Entropy
+Semantic Tree Entropy
+FIG. 1. Semantic tree entropy contributes significantly to the overall predictability of text.
+(a) Cumulative LLM surprisal, HN = −PN
+i=1 log P(ti|t<i), estimated using Llama-3.3-70B [15]) for 925 fiction stories from
+RedditStories [16]. Color indicates text length N. The blue dash-dotted line is a linear fit whose slope gives the LLM-based
+entropy-rate estimate hLLM. Slope of the red dashed line correspond to the entropy computed from the random tree ensemble
+at K = 4. Intercept of the red dashed line is the same as the blue dashed-dotted line. (b) Entropy rate hK of the random
+tree ensemble, as an approximation for the semantic trees, versus the maximum number of semantic chunks K per level. For
+K = 4, corresponding to the typical human working memory (WM) capacity, the predicted entropy rate lies within the range of
+Shannon’s estimate of approximately 1 bit per character for printed English (shaded band). This scale agreement motivates the
+hypothesis that hierarchical semantic organization contributes substantially to language entropy. (c) The chunking procedure
+applies recursive semantic segmentation on a text until reaching the single-token level, thereby parsing the document into a
+hierarchical tree of spans whose leaves are tokens (a “semantic tree”).
+can be approximated by the one where every interme-
+diate chunk of text is segmented randomly into smaller
+pieces by placing a certain number of divisions at ran-
+dom positions between the tokens. The largest number
+of resulting text chunks (denoted by K throughout the
+paper) is the branching factor of the tree ensemble and
+a parameter of the model. In the context of narrative
+memory, we further speculate that this parameter rep-
+resents the maximum number of keypoints that can be
+simultaneously maintained during comprehension, and is
+determined by human working memory capacity.
+The random tree ensemble [14] provides a statistical
+description of the hierarchical semantic organization of
+text. A natural question is therefore how much entropy is
+associated with this structure and how it compares with
+standard estimates of language entropy. In the present
+work, we further develop the tree model of meaningful
+texts and establish a connection between hierarchical se-
+mantic structure and language entropy.
+We begin by
+calculating the entropy rate of the random tree ensemble
+and comparing it with Shannon’s estimate for printed
+English.
+We then use LLMs to recursively segment a
+collection of fiction stories into empirical semantic trees
+and examine the extent to which their aggregate statis-
+tics are captured by the random tree ensemble. Finally,
+we extend the analysis to other types of text, including
+children’s stories and modern poetry, to test whether dif-
+ferences in entropy rate reflect systematic differences in
+hierarchical semantic structure.
+II.
+Entropy rate of English and LLM perplexity
+In this section we recapitulate the entropy rate esti-
+mation using large language models.
+Entropy rate of
+language is defined as the uncertainty associated with
+the next token given its preceding context [1].
+Auto-
+regressive large language models (LLMs) [6, 17] are
+trained to approximate this conditional distribution by
+minimizing cross-entropy loss on observed text [5]. At
+inference time, rather than using an LLM for generation,
+we use it as a measurement device: given a text, the
+model assigns probabilities to the observed tokens, allow-
+ing us to estimate their average surprisal. Concretely, for
+a text represented as a length-N token sequence {ti}N
+i=1,
+we evaluate the model left-to-right by conditioning on
+the prefix t<i and recording the probability P(ti|t<i) as-
+signed to the observed token ti. The per-token surprisal
+is therefore −log P(ti|t<i), and its average defines the
+LLM-based cross-entropy rate estimate for a given text:
+hLLM = −1
+N
+N
+X
+i=1
+log P(ti|t<i).
+(1)
+By standard information-theoretic arguments, the cross-
+entropy upper-bounds the true entropy rate of the text
+distribution when the model distribution differs from the
+true distribution [2, 18]. Equivalently, Eq. (1) is the log-
+perplexity of the model on the text, hLLM = log PPL
+[19–21].
+To estimate a corpus-level entropy rate, we applied
+Eq. (1) to 925 fiction stories randomly sampled from the
+RedditStories dataset [16]. We computed the cumula-
+tive surprisal of each text, HN = −PN
+i=1 log P(ti|t<i),
+
+3
+and fitted its dependence on text length N across the
+sample. The fitted slope gives the mean per-token cross-
+entropy rate, hLLM = 2.56 nats/token (blue dash-dotted
+line in Fig. 1(a)). Since modern tokenizers encode En-
+glish text at roughly 3–4 characters per token [22], this
+value is consistent with Shannon’s estimate of 1 bit per
+character.
+III.
+Theory of the random tree ensemble
+In the rest of the paper, we will evaluate the rela-
+tion between the entropy rate of natural texts and the
+statistics of their hierarchical semantic organization. To
+this end, we start by describing a statistical theory of
+random tree ensemble, where we first layout the general
+theory and then show that it is captures the hierarchi-
+cal semantic structure of real texts. Following [14], we
+consider an ensemble of trees obtained with a self-similar
+segmentation of texts [14, 23, 24]. In particular, a text
+of N tokens is divided into K (possibly empty) chunks
+by placing K −1 divisions randomly in the N + K −1
+positions of the divisions and the N tokens. When two or
+more divisions are adjacent, the corresponding chunk(s)
+will be empty; and if all the divisions fall either before
+the first token or after the last token, the chunk is not
+split. The same procedure is then applied recursively to
+each chunk of more than one token, until each remaining
+chunk is either of a size one or does not split. Mathemat-
+ically, this construction defines a one-parameter family
+(indexed by K) of random tree ensembles, where every
+chunk of size n can be split in ZK(n) =
+ n+K−1
+K−1
+
+differ-
+ent ways that we consider to be all equally likely. We
+will postpone the discussion of how well the ensemble in-
+troduced above corresponds to the semantic organization
+of real texts to the next session. The full mathematical
+analysis of the random tree ensemble will be presented
+in a separate publication [25]; here we present the main
+results.
+Because splitting of different chunks is independent on
+each other, every possible tree (T) in the ensemble with
+chunk sizes {ni} (i ∈internal nodes of T as the leaves do
+not split further), is assigned a probability
+P(T) =
+Y
+i
+1
+ZK(ni).
+(2)
+and one can define the entropy of the random tree en-
+semble including all possible trees of a given size N (i.e.
+the size of the root). Since we assume that this statistical
+ensemble approximates the ensemble of all texts with N
+tokens, it is instructive to compare the entropies of these
+ensembles. To calculate the entropy of the random tree
+ensemble, we use the following recursive formula:
+H(N) = ln ZK(N) +
+1
+ZK(N)
+X
+ni:Pi=K
+i=1 ni=N
+i=K
+X
+i=1
+H(ni),
+(3)
+with H(1) = 0. The first term in this formula is the en-
+tropy of the initial splitting of the text into K chunks,
+while the second term is the conditional entropy of the
+tree ensemble conditioned on the first split which is writ-
+ten as an average over all possible divisions of N into K
+non-negative numbers ni ≥0; i = 1, ..., K, where we used
+the assumption that all divisions have equal probabilities
+(see [26]). We can further simplify the above equation by
+noting that for the splitting model considered above, each
+of K chunks has the same probability distribution
+P(n|N) = ZK−1(N −n)
+ZK(N)
+,
+(4)
+e.g., for the first chunk P(n|N) is obtained by counting
+all the configurations where the first chunk has n tokens
+(see [14] for more details). Recursive equation Eq. (3)
+can then be rewritten in a more concise form as (see SI):
+H(N) = ln ZK(N) + K
+N−1
+X
+n=2
+ZK−1(N −n)
+ZK(N)
+H(n).
+(5)
+In [25] we show rigorously that for large trees, the entropy
+of the corresponding ensemble scales linearly with their
+size N:
+H(N) ≃hKN.
+(6)
+where hK, which we call “entropy rate” in analogy to
+stochastic processes, depends only on K and can be cal-
+culated analytically (see [25]) or obtained by numerical
+iteration of equation Eq. (5) (see SI for instructive exam-
+ples for proving the special case of K = 2 and K ≫1).
+As shown in Fig. 1(b), hK increases monotonically with
+K. Surprisingly, for K = 4 the value of hK ∼2.5 nat-
+s/token is close to the entropy rate obtained for fiction
+stories using LLMs (red dashed line in Fig. 1(a)). Since
+we hypothesized in [14] that K = 4 is the correct branch-
+ing factor for typical English texts, this result suggests
+that tree entropy rate could be an important (or even
+dominant) contribution to total entropy rate.
+To fur-
+ther elaborate on this hypothesis, in the following we use
+fiction as a testbed and perform LLM-assisted semantic
+segmentation on a large collection of stories to study its
+properties.
+IV.
+Semantic chunking
+In this section we study the hierarchical structure of
+natural texts and compare it to the random tree ensemble
+
+4
+(a)
+(b)
+Theory
+Data
+Theory
+Data
+FIG. 2. Random K-ary trees capture the chunk-size statistics of empirical semantic trees.
+(a) Empirical chunk-size distributions at level L = 7 for 20 fiction stories from RedditStories [16], compared with theoretical
+distributions PL(n|N) computed from the random tree model for each text length N. (b) After normalizing chunk sizes by the
+root length N, empirical distributions pooled across 925 texts from RedditStories collapse onto the large-N scaling predictions
+fL at multiple levels L.
+introduced above. To this end we use an LLM to recur-
+sively identify semantically coherent chunks at multiple
+scales, thereby inducing a hierarchical decomposition of
+each text into a semantic tree [27–29]. Starting from the
+full document, each text span that contains more than
+one token is passed to an LLM with a system prompt
+instructing it to segment the span into at most K con-
+tiguous, semantically coherent chunks (see SI for the full
+prompt). If the LLM returns more than one chunk, these
+chunks become the children of the current node, and
+the same procedure is recursively applied to each child
+containing more than one token. If the LLM returns a
+complete chunk containing multiple tokens, or if a span
+contains only one token, that span is accepted as a leaf
+and exits the chunking procedure.
+The result is a hi-
+erarchical tree of text spans, in which individual tokens
+(or small chunks of tokens) appear as leaves and inter-
+nal nodes correspond to coherent spans at progressively
+coarser resolutions (Fig. 1(c)).
+We apply our semantic chunking algorithm to 925 fic-
+tion stories randomly sampled from the RedditStories
+dataset, a collection of human-written stories from the
+online forum Reddit [16], inducing one semantic tree per
+story. The algorithm has a single parameter, the max-
+imum branching factor K.
+The sampled stories range
+from ∼100 to ∼2500 tokens.
+All resulting semantic
+trees have at least 7 levels of depth, and the longest sto-
+ries reach depths of up to ∼12 levels. We can then com-
+pare the empirical chunk size distributions at different
+layers with those predicted by the random tree ensem-
+ble described in the previous section. For the first layer,
+the distribution P1(n|N) is given in Eq. (4), for all other
+layers PL(n|N) is calculated in [14] (see SI for a recap).
+As an illustrative example, solid curves in Fig. 2(a) plot
+PL(n|N) for different values of N at an intermediate level
+(L = 7), and the histograms are the corresponding em-
+pirical chunk-size distributions from a random subset of
+20 semantic trees.
+Since stories have different lengths N, however, chunk
+sizes cannot be pooled directly.
+To overcome this dif-
+ficulty, we used the asymptotic recursive expression for
+chunk size distributions PL(n) at successive levels L that
+is valid for large trees (N ≫1), derived in [14] and re-
+produced in the SI:
+PL(n) ≃1
+N fL(n/N),
+(7)
+fL(s) =
+
+
+
+
+
+Z 1
+s
+dr
+r (K −1)(1 −r)K−2 fL−1
+s
+r
+
+,
+L > 1,
+δ(s −1),
+L = 1.
+(8)
+Using the scaling function fL that only depends on K
+but not on N, we can remove the explicit dependence
+on text length by normalizing chunk sizes as sL := n/N.
+At e level L, chunks from different stories can then be
+
+5
+TABLE I. Goodness-of-fit, measured by the average KL divergence ⟨DKL⟩, across corpora [16, 30–32] for different values of K.
+For each corpus and model (Llama-4-Maverick [33] and DeepSeek-V3.1 [34]), the optimal K⋆= arg minK⟨DKL⟩is highlighted
+in green.
+K
+AI-Generated
+Children’s Stories
+(TinyStories [30])
+Human-Written
+Children’s Stories
+(MCTest [31])
+Fiction
+(RedditStories [16])
+Modern Poetry
+PoetryFoun-
+dationPoems [32]
+
+Llama
+DeepSeek
+Llama
+DeepSeek
+Llama
+DeepSeek
+Llama
+DeepSeek
+2
+0.144
+0.178
+0.360
+0.437
+0.12
+0.106
+N/A
+N/A
+3
+0.160
+0.191
+0.128
+0.183
+0.121
+0.103
+N/A
+N/A
+4
+0.164
+0.268
+0.164
+0.194
+0.0542
+0.0493
+0.323
+0.281
+5
+0.306
+0.369
+0.199
+0.218
+0.111
+0.165
+0.172
+0.266
+6
+0.313
+0.813
+0.324
+0.245
+0.167
+0.243
+0.149
+0.135
+7
+N/A
+N/A
+N/A
+N/A
+N/A
+N/A
+0.174
+0.246
+8
+N/A
+N/A
+N/A
+N/A
+N/A
+N/A
+0.307
+0.288
+pooled and their normalized sizes treated as samples from
+a single empirical distribution ˆfL. We divide the range
+between the minimum and maximum observed values of
+sL into 15 equally spaced bins. This procedure enables
+a direct comparison between ˆfL and the theoretical scal-
+ing function fL using all chunks from the 925 semantic
+trees at each level, with both functions depending on the
+choice of K. In Fig. 2(b) these functions are computed for
+K = 4, a value suggested in [14] for narrative texts, show-
+ing a reasonable agreement across levels. The remaining
+errors indicate the deviation of semantic chunking from
+the random splitting model and also result from finite-
+size and finite-sample effects, see SI for a more detailed
+discussion.
+To quantify goodness of fit, we measured the discrep-
+ancy between empirical and theoretical distributions us-
+ing the KL divergence, averaged across tree levels:
+⟨DKL(data ∥theory)⟩= 1
+L
+L
+X
+l=1
+X
+s∈Sl
+ˆfl(s) log
+ˆfl(s)
+fl(s),
+(9)
+where Sl denotes the set of bins for normalized chunk
+sizes at level l, and ˆfl and fl are the empirical and theo-
+retical scaling functions, respectively.
+To find the value of K for which the semantic trees
+most resemble the random chunking ensemble, we re-
+peated the above procedure for all Ks in the range of
+2 to 8, using a random subset of 50 stories from our data
+set. Indeed, we found that K⋆= 4 minimizes this mea-
+sure (see Table I third column), agreeing with the choice
+of K = 4 in [14].
+To better assess the quality of the agreement between
+theory and data, we perform explicit random chunking
+on the same texts used in Table I, following the random
+tree model of [14]. The resulting KL divergence, 0.031,
+provides a finite-size baseline for the best achievable fit
+to the theoretical scaling form. For semantic chunking at
+K = 4, the corresponding KL divergence is 0.054, which
+is comparable to this baseline. We therefore wondered
+whether semantic segmentation performed by LLM in-
+deed identifies coherent chunks of a text. To this end,
+we show in the SI that the two segmentations can still be
+distinguished by their preservation of linguistic structure:
+semantic chunking recovers substantially more linguistic
+clauses than random chunking, despite receiving no su-
+pervision from clause annotations. Thus, although the
+aggregate chunk-size statistics of semantic trees are simi-
+lar to random tree ensemble, semantic chunking preserves
+contextual semantic structure that is absent in random
+partitions of text.
+V.
+Typicality of the tree entropy
+The fiction corpus shows substantial variability in
+cumulative surprisals across individual texts (e.g., the
+spread of traces in Fig. 1(a)).
+For an entropy rate to
+be a meaningful characterization of the ensemble, this
+variability should become negligible in the large-N limit.
+Indeed, the random tree ensemble exhibits an Asymptotic
+Equipartition Property [25]: in the limit of large N, the
+normalized negative log-likelihood of a tree converges in
+probability to the entropy rate:
+−1
+N log P(T)
+N→∞
+−−−−→hK,
+(10)
+i.e.
+for large N most of the trees generated accord-
+ing to the above procedure belong to a set of “typical
+trees” with per-leaf log-likelihoods concentrated around
+entropy rate hK; the total probability of this set ap-
+proaches 1 in this limit.
+This concentration is illus-
+trated in Fig. 3(a): simulations at increasing N show
+that realization-to-realization fluctuations in the entropy
+rate estimate vanish, converging to the theoretical value
+hK ≈2.5 nats/token for K = 4.
+Additionally, we can compare the changed to entropy
+rate estimate from individual texts within the same cor-
+pus in two complementary ways: (i) from LLM perplexity
+(Eq. (1)); and (ii) from the log-probability of observing
+the empirical semantic tree under the random tree en-
+semble evaluated at the corpus-level inferred value K⋆
+(Eq. (2)). For the fiction corpus, the entropy rates of 925
+
+6
+(b)
+(c)
+(a)
+Entropy rate estimate 
+(nats/token)
+Entropy rate estimate 
+(nats/token)
+Entropy rate estimate 
+(nats/token)
+FIG. 3. Fluctuation vanishes asymptotically for both LLM- and tree-based estimates of text entropy.
+(a) Entropy-rate estimates from individual random tree realizations (simulated using Eq. (4)) concentrate around the predicted
+value as N increases, consistent with the emergence of typical trees. (b) Per-token entropy estimates for 925 fiction stories from
+RedditStories [16], computed in two ways: from LLM perplexity (green dots) and from the likelihood of empirical semantic
+trees obtained via chunking (blue dots). As N increases, both estimates fluctuate around the predicted entropy rate. (c) Data
+from (b) binned by text length (N) uniformly on a log-scale. Solid curves indicate the mean within each bin, and the shaded
+regions indicate one standard deviation.
+stories estimated using these two approaches are shown
+in Fig. 3(b). As N increases, both estimates approach the
+predicted entropy rate hK⋆(red dashed line), while their
+fluctuations decrease asymptotically (Fig. 3(c)), consis-
+tent with the typicality property in Eq. (10).
+VI.
+Other types of texts
+The above results show that typical English texts, such
+as fiction stories, exhibit hierarchical semantic organiza-
+tion comparable to random tree ensemble with branching
+factor K = 4, and that, surprisingly, LLM-evaluated en-
+tropy rate of texts is similar to mathematically computed
+entropy rate of the random tree ensemble. In this section,
+we look at other datasets in order to study the general-
+ity of the above observations. In particular, we consid-
+ered three additional datasets: TinyStories, a corpus
+of short AI-generated children’s stories written with sim-
+ple vocabulary and grammar [30]; MCTest, a set of short
+human-written children’s stories designed for machine-
+comprehension tasks [31]; and PoetryFoundationPoems,
+a collection of modern poems from the Poetry Founda-
+tion [32].
+For each dataset, we repeated the analysis on 50 ran-
+domly selected texts. We found that different corpora
+are characterized by different optimal branching factors
+K⋆(Table I), with the smallest K⋆for AI-generated chil-
+dren’s stories and the largest for modern poetry. A cor-
+responding trend is observed in the LLM-estimated en-
+tropy rates obtained from the regression slopes for each
+dataset. Moreover, across all four corpora, the empirical
+entropy rates are close to the theoretical predictions of
+the random tree ensemble evaluated at the corresponding
+K⋆values (Fig. 4).
+Note that the minimum KL divergences for these cor-
+pora are larger than that of the fiction dataset, primarily
+FIG. 4. Semantic tree entropy predicts entropy rates
+across corpora. Entropy rate of different corpora estimated
+in two ways: theoretical values correspond to hK (Eq. (6))
+evaluated at optimal K for each corpus (Table I); hLLM are
+obtained from cross-entropy estimate (Eq. (1)) on each cor-
+pus.
+because their texts are substantially shorter and there-
+fore subject to stronger finite-size effects. In line with
+this, explicit random-tree simulations on the same texts
+yield finite-size baselines of 0.133 for TinyStories, 0.181
+for MCTest, and 0.152 for PoetryFoundationPoems; the
+highlighted minima in Table I are all comparable to these
+baselines.
+The inferred K⋆values align with intuitive differences
+in textual complexity.
+Simpler corpora, such as AI-
+generated and human-written children’s stories [30, 31],
+exhibit lower entropy rates and smaller K⋆. Fiction [16]
+occupies an intermediate regime, while modern poetry
+[32] exhibits the largest entropy rates and largest effec-
+tive branching factors. Thus, variation in entropy rate
+across genres is mirrored by variation in the structural
+complexity of their semantic trees.
+
+7
+(a)
+(b)
+(c)
+(d)
+(e)
+FIG. 5. Semantic trees exhibit universal scaling across levels and corpora.
+(a) Theoretical scaling functions fL across levels L, shown on log–log axes. (b) When replotted using the O(1) lognormal
+variable x = (ln s −µL)/σL, the curves in (a) collapse onto the universal N(0, 1) distribution as L increases. (c) Empirical
+chunk size distributions ˆfL (same as in Fig. 2(b), rebinned to be uniform in log s) across levels L. (d) The empirical curves
+in (c) likewise collapse under the transformation x = (ln s −ˆµL)/ˆσL, consistent with the theoretical prediction. (e) Empirical
+distributions from all four corpora collapse onto the same universal curve after standardization, suggesting that semantic trees
+share common scaling behavior despite differences in genre and effective branching factor. Each marker shows, for one corpus,
+the across-level mean histograms of the standardized variable as in (d), computed on a shared grid of 15 equal-width bins.
+VII.
+Scaling and universality of trees
+In this section, we discuss a further theoretical conse-
+quence of the random tree model and test it against em-
+pirical semantic trees. After taking the large-N limit in
+Eq. (7), the normalized chunk-size distribution depends
+only on L and K through the continuous scaling function
+fL. Using renormalization-group analysis (SI), we show
+that for L ≫1, fL converges to a lognormal family whose
+parameters are determined by K and L:
+fL(s) ≃log N(µL, σ2
+L),
+(11)
+µL = −(L −1)HK−1,
+(12)
+σ2
+L = (L −1)H(2)
+K−1,
+(13)
+where HK−1 and H(2)
+K−1 denote the harmonic numbers of
+the first and second kind, respectively.
+Equation (11) implies a universality statement: after
+transforming to the O(1) lognormal variable
+xL := ln sL −µL
+σL
+,
+(14)
+the level-dependent scaling functions fL should collapse
+onto a universal standard normal distribution, N(0, 1),
+independent of L (and, after standardization, indepen-
+dent of K as well).
+Consistent with this prediction,
+the functions fL differ substantially across levels when
+plotted in the original normalized-size coordinate sL
+(Fig. 5(a)).
+However, when replotted as functions of
+xL, the same curves collapse onto N(0, 1) as L increases
+(Fig. 5(b)). We observe the same behavior empirically.
+The level-dependent empirical distributions in Fig. 5(c)
+collapse onto the same universal curve when expressed in
+the standardized coordinate xL = (ln sL−ˆµL)/ˆσL, where
+ˆµL and ˆσL are the empirical mean and standard deviation
+of ln sL at level L (Fig. 5(d)). For the empirical collapse,
+we standardize using the measured moments ˆµL and ˆσL,
+rather than the asymptotic expressions in Eq. (11). For
+finite texts, chunk sizes cannot fall below one token, im-
+posing the cutoff ln sL ≥−ln N. Consequently, the level-
+wise mean and variance of ln sL saturate before reaching
+the asymptotic L ≫1 regime predicted for an infinitely
+large tree. The universality prediction tested here con-
+cerns the shape of the distribution after standardization,
+rather than the finite-N values of its mean and variance.
+Finally, the same standardized collapse is observed
+across corpora. When empirical chunk-size distributions
+from all four corpora are expressed in terms of the stan-
+dardized log-size variable, they fall close to the same uni-
+versal curve (Fig. 5(e)). Thus, although different corpora
+are characterized by different effective branching factors
+K⋆and different entropy rates, their semantic trees ex-
+hibit universal scaling behavior.
+VIII.
+Related work
+The problem of representing linguistic structure has
+a long history in computational linguistics.
+Classi-
+
+8
+cal semantic parsing focuses primarily on sentence- and
+sub-sentence–level structure, where syntactic, logical, or
+grammatical constraints can often be evaluated against
+relatively well-defined formal criteria [35–38]. Above the
+sentence level, discourse parsing provides a complemen-
+tary view in which larger spans of text are organized by
+coherence relations, intentions, and rhetorical structure
+[12, 39, 40]. However, such approaches often rely on ex-
+pensive annotation and have historically been difficult to
+scale to large heterogeneous corpora [41, 42].
+The emergence of large language models has renewed
+interest in document-level segmentation, especially be-
+cause many applications require processing texts that
+exceed a model’s context window [43, 44]. This has led
+to a family of methods commonly referred to as chunk-
+ing, which decompose long documents into smaller units
+for retrieval, summarization, or long-context reasoning
+[45, 46]. While fixed-size chunking partitions text into
+constant-length windows and may break semantic con-
+tinuity, embedding-based and agentic semantic chunking
+methods attempt to identify contiguous, semantically co-
+herent units that are more self-contained with respect to
+meaning and linguistic information [27–29]. Beyond flat
+chunking, hierarchical and tree-structured indexes have
+also been explored for retrieval and context assembly in
+retrieval-augmented generation [47–53]. Such hierarchi-
+cal representations are also closely related to cognitive
+models describing how humans comprehend and recall
+narratives [14, 54–56].
+These developments show the
+practical value of hierarchical and semantic document
+structure, but they are not formulated as probabilistic
+ensembles from which an entropy rate can be computed.
+A separate line of work has studied natural language
+through entropy, redundancy, surprisal, and perplexity.
+Since Shannon’s original guessing-game estimates, en-
+tropy rate has served as a quantitative measure of linguis-
+tic uncertainty and predictability. Early reviews already
+emphasized that entropy rate is not a universal constant
+of a language, but varies with the statistical organiza-
+tion of the underlying material, including genre, style,
+domain, and text difficulty [57]. In particular, entropy
+and redundancy have been connected to graded read-
+ing materials, specialized languages, literary style, and
+other forms of textual organization. In psycholinguistics,
+per-token surprisal has been linked to behavioral mea-
+sures of processing difficulty such as reading time and
+eye movements [58–61]. More recently, neural language
+models have made it possible to estimate cross-entropy
+and perplexity across large corpora, renewing interest in
+how model surprisal reflects readability, corpus complex-
+ity, and systematic differences among text domains [62–
+65].
+Recent work has also connected entropy rates to
+scaling laws in LLMs [7, 66].
+However, the two perspectives discussed above has
+largely remained separate:
+Discourse parsing, seman-
+tic chunking, and hierarchical document representations
+describe how meaning is organized across scales, while
+entropy- and surprisal-based approaches quantify token-
+level predictability. What has been missing is a tractable
+framework that turns a semantic structure into a quan-
+titative prediction of entropy rate. In this work, we ad-
+dress this gap by showing that the entropy from semantic
+trees contributes substantially to the overall entropy of
+language.
+Discussion
+Our results connect two complementary views of natu-
+ral language: language as a probabilistic token sequence
+and language as a hierarchy of coherent semantic units.
+In the first view, uncertainty is measured by token-
+level surprisal or cross-entropy under an auto-regressive
+model. In the second, meaning is organized across scales,
+with larger semantic units constraining the interpreta-
+tion of smaller ones. The main contribution of this work
+is to show that these two views can be quantitatively
+linked: the multiscale semantic structure of a text con-
+tains enough information to predict a substantial com-
+ponent of its token-level entropy.
+We established this link by recursively segmenting
+texts into coherent chunks, yielding semantic trees whose
+nodes represent text spans at multiple levels of granular-
+ity. We then modeled these trees with a one-parameter
+random K-ary tree ensemble.
+This ensemble is ana-
+lytically tractable and predicts characteristic level-wise
+chunk-size distributions, which are observed in LLM-
+induced semantic trees across multiple open corpora.
+The entropy rate of the ensemble then provides an in-
+dependent estimate from the LLM token-level surprisals.
+Moreover, these two entropy estimates agree closely
+across corpora.
+Texts with lower LLM-measured en-
+tropy, such as children’s stories, are also assigned lower
+structural entropy by the semantic tree ensemble; texts
+with higher LLM-measured entropy, such as poetry, cor-
+respondingly exhibit higher structural entropy. This sug-
+gests that corpus-level differences in entropy rate are not
+merely consequences of local lexical or syntactic statis-
+tics, but reflect differences in multiscale semantic organi-
+zation. In this sense, entropy rate can be interpreted as
+the uncertainty over plausible continuations of a text’s
+hierarchical semantic organization.
+The effective branching parameter K⋆also suggests
+a possible psycholinguistic interpretation. The random
+tree ensemble was first developed in the context of human
+narrative memory, where K plays the role of a working-
+memory capacity parameter [14]. In the present setting,
+K⋆may reflect working-memory load during comprehen-
+sion, roughly, the number of concurrently active semantic
+chunks a reader must maintain to sustain coherent inter-
+pretation. Concretely, this could correspond to the num-
+ber of keypoints needed to track a plot, or the number
+of interacting phrases required to resolve the meaning
+of a sentence. Notably, the empirically selected values
+K⋆∈[2, 6] fall within the range typically associated with
+human working-memory limits [67]. From this perspec-
+
+9
+tive, the perceived complexity of poetry relative to chil-
+dren’s texts has a quantitative explanation: it induces
+a higher effective load on working memory during com-
+prehension. Understanding the relationship between en-
+tropy rate, semantic complexity, and working memory
+remains an important direction for future work.
+Several limitations should be emphasized. First, the
+LLM-based entropy rate is a model-dependent cross-
+entropy estimate, rather than a direct measurement of
+the true entropy rate of the underlying text distribu-
+tion. Second, the semantic trees are themselves induced
+by LLMs, so their structure may reflect both properties
+of the texts and inductive biases of the chunking model.
+Third, assigning a single effective branching factor K⋆
+to an entire corpus is a coarse approximation: individual
+texts may vary across sections, levels, and genres in ways
+that are not captured by a one-parameter model. Ac-
+cordingly, the agreement between LLM perplexity and
+tree-based entropy estimates should be interpreted pri-
+marily at the corpus level. Finally, the present theory
+captures the gross splitting behavior of the hierarchical
+chunk structure across scales, whereas the entropy rate
+can be sensitive to deviations in the splitting statistics
+at small chunk sizes.
+The theoretical consequences of
+such fine-scale deviations are analyzed in detail in [25];
+extending that analysis to empirical language data is left
+for future work. In addition, the theory does not explic-
+itly model lexical choice, syntax, pragmatics, or world
+knowledge. Thus, the agreement between semantic tree
+entropy and LLM entropy should be interpreted as ev-
+idence that hierarchical semantic organization captures
+a major structural component of language uncertainty,
+rather than as a complete decomposition of all sources of
+linguistic entropy.
+Acknowledgments
+W.Z. acknowledges funding from NSF ACCESS Dis-
+cover Grant CIS240836, and support from the Simons
+foundation and the Eric and Wendy Schmidt Member-
+ship in Biology at the Insitute for Advanced Study. MK
+is supported in part by a grant from Fran Morris Rosman
+and Richard Rosman. M.T. is supported by the Simons
+Foundation, MBZUAI-WIS Joint Program for Artificial
+Intelligence Research and Foundation Adelis.
+[1] Claude E Shannon. Prediction and entropy of printed
+english. Bell system technical journal, 30(1):50–64, 1951.
+[2] Thomas Cover and Roger King. A convergent gambling
+estimate of the entropy of english. IEEE Transactions on
+Information Theory, 24(4):413–421, 1978.
+[3] G Barnard. Statistical calculation of word entropies for
+four western languages. IRE Transactions on Informa-
+tion Theory, 1(1):49–53, 1955.
+[4] Edwin B Newman and Nancy C Waugh.
+The redun-
+dancy of texts in three languages. Information and con-
+trol, 3(2):141–153, 1960.
+[5] Yoshua Bengio, R´ejean Ducharme, Pascal Vincent, and
+Christian Jauvin. A neural probabilistic language model.
+Journal of machine learning research, 3(Feb):1137–1155,
+2003.
+[6] Alec Radford, Karthik Narasimhan, Tim Salimans, Ilya
+Sutskever, et al. Improving language understanding by
+generative pre-training. 2018.
+[7] Anson Ho, Tamay Besiroglu, Ege Erdil, David Owen,
+Robi Rahman, Zifan C Guo, David Atkinson, Neil
+Thompson, and Jaime Sevilla. Algorithmic progress in
+language models. Advances in Neural Information Pro-
+cessing Systems, 37:58245–58283, 2024.
+[8] Shuntaro Takahashi and Kumiko Tanaka-Ishii. Cross en-
+tropy of neural language models at infinity—a new bound
+of the entropy rate. Entropy, 20(11):839, 2018.
+[9] Jared Kaplan, Sam McCandlish, Tom Henighan, Tom B
+Brown, Benjamin Chess, Rewon Child, Scott Gray,
+Alec Radford, Jeffrey Wu, and Dario Amodei.
+Scal-
+ing laws for neural language models.
+arXiv preprint
+arXiv:2001.08361, 2020.
+[10] Chandra
+Shekhara
+Kaushik
+Valmeekam,
+Krishna
+Narayanan, Dileep Kalathil, Jean-Francois Chamber-
+land, and Srinivas Shakkottai.
+Llmzip:
+Lossless text
+compression using large language models. arXiv preprint
+arXiv:2306.04050, 2023.
+[11] Walter Kintsch and Teun A Van Dijk. Toward a model
+of text comprehension and production. Psychological re-
+view, 85(5):363, 1978.
+[12] William C Mann and Sandra A Thompson. Rhetorical
+structure theory: Toward a functional theory of text or-
+ganization. Text-interdisciplinary Journal for the Study
+of Discourse, 8(3):243–281, 1988.
+[13] Maite Taboada and William C Mann. Rhetorical struc-
+ture theory: Looking back and moving ahead. Discourse
+studies, 8(3):423–459, 2006.
+[14] Weishun Zhong, Tankut Can, Antonis Georgiou, Ilya
+Shnayderman, Mikhail Katkov, and Misha Tsodyks.
+Random tree model of meaningful memory. Physical Re-
+view Letters, 134(23):237402, 2025.
+[15] Abhimanyu Dubey, Abhinav Jauhri, Abhinav Pandey,
+Abhishek Kadian, Ahmad Al-Dahle, Aiesha Letman,
+Akhil Mathur, Alan Schelten, Amy Yang, Angela Fan,
+et al. The llama 3 herd of models. arXiv e-prints, pages
+arXiv–2407, 2024.
+[16] Angela Fan, Mike Lewis, and Yann Dauphin.
+Hi-
+erarchical neural story generation.
+arXiv preprint
+arXiv:1805.04833, 2018.
+[17] Ashish Vaswani, Noam Shazeer, Niki Parmar, Jakob
+Uszkoreit, Llion Jones, Aidan N Gomez, Lukasz Kaiser,
+and Illia Polosukhin. Attention is all you need. Advances
+in neural information processing systems, 30, 2017.
+[18] Peter F Brown, Stephen A Della Pietra, Vincent J
+Della Pietra, Jennifer C Lai, and Robert L Mercer. An
+estimate of an upper bound for the entropy of english.
+Computational Linguistics, 18(1):31–40, 1992.
+
+10
+[19] Fred Jelinek, Robert L Mercer, Lalit R Bahl, and
+James K Baker. Perplexity—a measure of the difficulty
+of speech recognition tasks. The Journal of the Acoustical
+Society of America, 62(S1):S63–S63, 1977.
+[20] Stanley F Chen and Joshua Goodman.
+An empirical
+study of smoothing techniques for language modeling.
+Computer Speech & Language, 13(4):359–394, 1999.
+[21] Hugging Face. Perplexity of fixed-length models. https:
+//huggingface.co/docs/transformers/perplexity.
+[22] Tomasz Limisiewicz, Jiˇr´ı Balhar, and David Mareˇcek.
+Tokenization impacts multilingual language modeling:
+Assessing vocabulary allocation and overlap across lan-
+guages. In Findings of the Association for Computational
+Linguistics: ACL 2023, pages 5661–5681, 2023.
+[23] Jean Bertoin.
+Random fragmentation and coagulation
+processes, volume 102. Cambridge University Press, 2006.
+[24] Richard P Stanley. Enumerative combinatorics volume
+1 second edition. Cambridge studies in advanced mathe-
+matics, 2011.
+[25] Doron Sivan, Weishun Zhong, Tankut Can, Mikhail
+Katkov, and Misha Tsodyks. Information theory of ran-
+dom composition trees. In preparation.
+[26] Thomas M Cover. Elements of information theory. John
+Wiley & Sons, 1999.
+[27] Renyi Qu, Ruixuan Tu, and Forrest Bao.
+Is semantic
+chunking worth the computational cost? In Findings of
+the Association for Computational Linguistics: NAACL
+2025, pages 2155–2177, 2025.
+[28] Csaba Kiss, Marcell Nagy, and P´eter Szil´agyi. Max–min
+semantic chunking of documents for rag application. Dis-
+cover Computing, 28(1):117, 2025.
+[29] Andr´e V Duarte, Jo˜ao DS Marques, Miguel Gra¸ca,
+Miguel Freire, Lei Li, and Arlindo L Oliveira. Lumber-
+chunker: Long-form narrative document segmentation.
+In Findings of the Association for Computational Lin-
+guistics: EMNLP 2024, pages 6473–6486, 2024.
+[30] Ronen Eldan and Yuanzhi Li. Tinystories: How small
+can language models be and still speak coherent english?
+arXiv preprint arXiv:2305.07759, 2023.
+[31] Matthew Richardson, Christopher JC Burges, and Erin
+Renshaw.
+Mctest:
+A challenge dataset for the open-
+domain machine comprehension of text. In Proceedings
+of the 2013 conference on empirical methods in natural
+language processing, pages 193–203, 2013.
+[32] suayptalha.
+suayptalha/Poetry-Foundation-Poems
+(hugging face datasets).
+https://huggingface.co/
+datasets/suayptalha/Poetry-Foundation-Poems.
+[33] AI Meta. The llama 4 herd: The beginning of a new era
+of natively multimodal ai innovation. https://ai. meta.
+com/blog/llama-4-multimodal-intelligence/, checked on,
+4(7):2025, 2025.
+[34] Aixin Liu, Bei Feng, Bing Xue, Bingxuan Wang, Bochao
+Wu, Chengda Lu, Chenggang Zhao, Chengqi Deng,
+Chenyu Zhang, Chong Ruan, et al. Deepseek-v3 tech-
+nical report. arXiv preprint arXiv:2412.19437, 2024.
+[35] William A Woods. Progress in natural language under-
+standing: an application to lunar geology. In Proceedings
+of the June 4-8, 1973, national computer conference and
+exposition, pages 441–450, 1973.
+[36] Luke S Zettlemoyer and Michael Collins.
+Learning to
+map sentences to logical form: Structured classification
+with probabilistic categorial grammars. arXiv preprint
+arXiv:1207.1420, 2012.
+[37] Raymond J Mooney. Learning for semantic parsing. In
+International Conference on Intelligent Text Processing
+and Computational Linguistics, pages 311–324. Springer,
+2007.
+[38] Zhuang Li, Lizhen Qu, and Gholamreza Haffari. Context
+dependent semantic parsing: A survey. arXiv preprint
+arXiv:2011.00797, 2020.
+[39] Barbara J Grosz and Candace L Sidner. Attention, in-
+tentions, and the structure of discourse. Computational
+linguistics, 12(3):175–204, 1986.
+[40] Alex Lascarides and Nicholas Asher.
+Segmented dis-
+course representation theory: Dynamic semantics with
+discourse structure. In Computing meaning, pages 87–
+124. Springer, 2007.
+[41] Lynn Carlson, Daniel Marcu, and Mary Ellen Okurowski.
+Rst discourse treebank.
+Linguistic Data Consortium,
+LDC2002T07, 2002. Philadelphia: Linguistic Data Con-
+sortium.
+[42] Rashmi Prasad, Bonnie Webber, and Aravind Joshi. The
+penn discourse treebank: An annotated corpus of dis-
+course relations.
+In Handbook of linguistic annotation,
+pages 1197–1217. Springer, 2017.
+[43] Nelson F Liu, Kevin Lin, John Hewitt, Ashwin Paran-
+jape, Michele Bevilacqua, Fabio Petroni, and Percy
+Liang.
+Lost in the middle: How language models use
+long contexts. Transactions of the association for com-
+putational linguistics, 12:157–173, 2024.
+[44] Patrick Lewis, Ethan Perez, Aleksandra Piktus, Fabio
+Petroni, Vladimir Karpukhin, Naman Goyal, Heinrich
+K¨uttler, Mike Lewis, Wen-tau Yih, Tim Rockt¨aschel,
+et al.
+Retrieval-augmented generation for knowledge-
+intensive nlp tasks. Advances in neural information pro-
+cessing systems, 33:9459–9474, 2020.
+[45] Zhitong Wang, Cheng Gao, Chaojun Xiao, Yufei Huang,
+Shuzheng Si, Kangyang Luo, Yuzhuo Bai, Wenhao Li,
+Tangjian Duan, Chuancheng Lv, et al. Document seg-
+mentation matters for retrieval-augmented generation. In
+Findings of the Association for Computational Linguis-
+tics: ACL 2025, pages 8063–8075, 2025.
+[46] Sukjun Hwang, Brandon Wang, and Albert Gu. Dynamic
+chunking for end-to-end hierarchical sequence modeling.
+arXiv preprint arXiv:2507.07955, 2025.
+[47] Parth Sarthi,
+Salman Abdullah,
+Aditi Tuli,
+Shubh
+Khanna, Anna Goldie, and Christopher D Manning.
+Raptor:
+Recursive
+abstractive
+processing
+for
+tree-
+organized retrieval. 2024.
+[48] Alireza Rezazadeh, Zichao Li, Wei Wei, and Yujia Bao.
+From isolated conversations to hierarchical schemas: Dy-
+namic tree memory representation for llms. In Interna-
+tional Conference on Learning Representations, volume
+2025, pages 990–1023, 2025.
+[49] Yixuan Wang, Yue Huang, Hong Qian, Yunzhao Wei,
+Yifei Ding, Wenkai Wang, Zhi Liu, Zhongjing Huang,
+Aimin Zhou, and Jiajun Guo. Alphacontext: An evo-
+lutionary tree-based psychometric context generator for
+creativity assessment. In Proceedings of the 64th Annual
+Meeting of the Association for Computational Linguistics
+(Volume 1: Long Papers), pages 27336–27357, 2026.
+[50] Ziwen Zhao and Menglin Yang.
+Hierarchical abstract
+tree for cross-document retrieval-augmented generation.
+arXiv preprint arXiv:2605.00529, 2026.
+[51] Nilesh Gupta, Wei-Cheng Chang, Ngot Bui, Cho-Jui
+Hsieh, and Inderjit S Dhillon. Llm-guided hierarchical
+retrieval. arXiv preprint arXiv:2510.13217, 2025.
+[52] Jiajie Jin, Xiaoxi Li, Guanting Dong, Yuyao Zhang,
+
+11
+Yutao Zhu, Yongkang Wu, Zhonghua Li, Ye Qi, and
+Zhicheng Dou.
+Hierarchical document refinement for
+long-context retrieval-augmented generation.
+In Pro-
+ceedings of the 63rd Annual Meeting of the Association
+for Computational Linguistics (Volume 1: Long Papers),
+pages 3502–3520, 2025.
+[53] Wenyu Tao, Xiaofen Xing, Yirong Chen, Linyi Huang,
+and Xiangmin Xu.
+Treerag: Unleashing the power of
+hierarchical storage for enhanced knowledge retrieval in
+long documents. In Findings of the Association for Com-
+putational Linguistics: ACL 2025, pages 356–371, 2025.
+[54] Antonios Georgiou, Tankut Can, Mikhail Katkov, and
+Misha Tsodyks.
+Large-scale study of human mem-
+ory for meaningful narratives.
+Learning & Memory,
+32(2):a054043, 2025.
+[55] Perry W Thorndyke. Cognitive structures in human story
+comprehension and memory. 1975.
+[56] Christopher Baldassano, Janice Chen, Asieh Zadbood,
+Jonathan W Pillow, Uri Hasson, and Kenneth A Nor-
+man. Discovering event structure in continuous narrative
+perception and memory. Neuron, 95(3):709–721, 2017.
+[57] Akiva Moiseevic Yaglom and Isaak Moiseevich Yaglom.
+Probability and information, volume 35. Springer Science
+& Business Media, 1983.
+[58] Tal Linzen and T Florian Jaeger. Uncertainty and ex-
+pectation in sentence processing: Evidence from subcat-
+egorization distributions. Cognitive science, 40(6):1382–
+1411, 2016.
+[59] Nathaniel J Smith and Roger Levy. The effect of word
+predictability on reading time is logarithmic. Cognition,
+128(3):302–319, 2013.
+[60] Vera Demberg and Frank Keller. Data from eye-tracking
+corpora as evidence for theories of syntactic processing
+complexity. Cognition, 109(2):193–210, 2008.
+[61] Cory Shain,
+Clara Meister,
+Tiago Pimentel,
+Ryan
+Cotterell, and Roger Levy.
+Large-scale evidence for
+logarithmic effects of word predictability on reading
+time. Proceedings of the National Academy of Sciences,
+121(10):e2307876121, 2024.
+[62] Alessio Miaschi, Chiara Alzetta, Dominique Brunato, Fe-
+lice Dell’Orletta, and Giulia Venturi. Is neural language
+model perplexity related to readability? In Proceedings
+of the Seventh Italian Conference on Computational Lin-
+guistics (CLiC-it 2020), pages 230–236, 2020.
+[63] Alessio Miaschi, Chiara Alzetta, Dominique Brunato, Fe-
+lice Dell’Orletta, and Giulia Venturi. Is neural language
+model perplexity related to readability? Computational
+Linguistics CLiC-it 2020, page 303, 2020.
+[64] Yaru Wu, Yuri Bizzoni, Pascale Feldkamp, and Kristoffer
+Nielbo. Perplexing canon: A study on gpt-based perplex-
+ity of canonical and non-canonical literary works. In Pro-
+ceedings of the 8th Joint SIGHUM Workshop on Com-
+putational Linguistics for Cultural Heritage, Social Sci-
+ences, Humanities and Literature (LaTeCH-CLfL 2024),
+pages 172–184, 2024.
+[65] Leo Gao, Stella Biderman, Sid Black, Laurence Golding,
+Travis Hoppe, Charles Foster, Jason Phang, Horace He,
+Anish Thite, Noa Nabeshima, et al. The pile: An 800gb
+dataset of diverse text for language modeling.
+arXiv
+preprint arXiv:2101.00027, 2020.
+[66] Francesco Cagnetta, Allan Ravent´os, Surya Ganguli,
+and Matthieu Wyart.
+Deriving neural scaling laws
+from the statistics of natural language. arXiv preprint
+arXiv:2602.07488, 2026.
+[67] Nelson Cowan. The magical mystery four: How is work-
+ing memory capacity limited, and why?
+Current direc-
+tions in psychological science, 19(1):51–57, 2010.
+[68] Donald E Knuth.
+The art of computer programming:
+Sorting and searching, volume 3. Addison-Wesley Pro-
+fessional, 1998.
+[69] William Labov.
+The language of life and death: The
+transformation of experience in oral narrative.
+Cam-
+bridge University Press, 2013.
+[70] OpenAI.
+Introducing
+GPT-5.4
+mini
+and
+nano.
+https://openai.com/index/
+introducing-gpt-5-4-mini-and-nano/,
+March 2026.
+Published March 17, 2026; accessed September 18, 2026.
+[71] Giovanni Jona-Lasinio. Renormalization group and prob-
+ability theory. Physics Reports, 352(4-6):439–458, 2001.
+
+S1
+Supplementary Information for
+“Semantic Chunking and the Entropy of Natural Language”
+I.
+Markov chain with absorbing states
+Let’s consider a tree model with following absorbing rules: (1) if a node fails to split at some level, i.e., all its sibling
+nodes are zero, or (2) if the node has size less than or equal to 1, then it stops splitting further (this is the model
+described in the PRL paper).
+To incorporate the absorbed states, for each node we can think of “doubling” the original N + 1 states with its
+accompanying absorbed states: the first N + 1 states 0, ..., N are the absorbed states, which does not split in the next
+level; N + 2, ..., 2N + 2 states are the survived states 0, ..., N, where we identify the fictitious survived 0, 1 states as
+identical to the absorbed 0, 1 states. We can define the state vector as the probability distribution of chunk sizes at
+the lth level,⃗
+PL :=
+
+P(n(l) = 0′), P(n(l) = 1′), . . . , P(n(l) = N ′)|P(n(l) = 0), P(n(l) = 1), . . . , P(n(l) = N)
+T
+(S.1)
+where we use prime to denote the absorbed states. Then we can write down the Markov transition⃗
+PL = T L⃗P0
+(S.2)
+with the transition matrix given by
+T =
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+1N+1
+1 0
+0
+· · ·
+0
+0 1
+0
+· · ·
+0
+0 0
+1
+ZK(2)
+...
+...
+...
+...
+...
+...
+0
+0 0
+0
+· · ·
+1
+ZK(N)
+0N+1
+0 0
+∗
+· · ·
+∗
+0 0
+∗
+ZK−1(j′ −i′)
+ZK(i′)
+...
+...
+... ...
+...
+∗
+0 0 · · ·
+0
+0
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+(S.3)
+where i′ = i −(N + 1), j′ := j −(N + 1). The rows represent parent and columns represent their children, so all
+columns sum to one. The upper-left block simply means absorbed states stay absorbed. The lower-right block is our
+old upper-triangular Markov transition matrix with two new tweaks: (1) The first two columns are all zeros except for
+two entries (in the upper-right block) because we have identified the fictitious survived 0,1 states with the absorbed
+0,1 states; (2) its diagonal are all zeros, because the diagonal entries represent the scenario where a node fails to split
+(size n →n), therefore corresponds to a transition from survived state to absorbed state, and the previous diagonal
+entry ZK(i)−1 now simply gets moved to the diagonal in the upper-right block.
+1.
+Occupation Number
+Let’s call T in Eq. (S.3) the node-size transition matrix. Instead of the node size distribution⃗PL, we can also
+characterize the tree by its occupation number⃗mL, where (mL)n := number of nodes at level L with size n.⃗mL is a
+2(N + 1) dimensional vector that characterizes the configurations of all the nodes at the same level L. For example,
+for N = 3,⃗mL = (2, 1, 0, 0, 0, 0, 1, 0) means that at level L, we have four nodes, three absorbed nodes with size 0, 0,
+1, and one survived node with size 2. Note that the values sum up to 3. In general, normalization is enforced for the
+occupation number through
+N =⃗χ ·⃗mL,
+(S.4)
+
+S2
+where⃗χ = (0, 1, ..., N, 0, 1, ..., N) is the node size vector.
+The occupation number⃗mL is also a Markov chain,⃗
+mL = QL⃗m0,
+(S.5)
+where⃗m0 = (0, ..., 0, 1). The occupation transition matrix is related to the node-size transition matrix T via a diagonal
+branching ratio matrix B,
+Q = TB; Bij = δijbj,
+(S.6)
+where
+bi =
+(
+1,
+i ∈absorbed;
+K,
+otherwise.
+(S.7)
+The total number of nodes up to and including level L is given by
+CL =⃗1 ·⃗mL
+(S.8)
+where⃗1 denotes a vector of 2(N + 1) 1’s (all the states in the system).
+II.
+Large-N limit
+For completeness, we reproduce the derivation first reported in [14] for taking the large-N limit.
+In the limit of large N, and assuming N ≫K, we can use Stirling’s approximation to write
+log ZK(N) = log N K−1
+(K −1)! + O (log n) .
+(S.9)
+Then we can rewrite the conditional probability of observing n(l+1) stars in a bin of the (l + 1)th level
+P(n(l+1)|n(l)) = ZK−1(n(l) −n(l+1))
+ZK(n(l))
+,
+(S.10)
+in terms of the normalized compression ratios sl = n(l)/N:
+ρ(sl+1|sl) ≡NP(Ns(l+1)|Ns(l)) = N ZK−1(N(sl −sl+1))
+ZK(Nsl)
+≈(K −1) 1
+sl
+
+1 −sl+1
+sl
+K−2
+.
+(S.11)
+The chunk size distribution at level L is given by marginalizing the intermediate chunks in the following product of
+conditional probabilities
+P(n(L)) =
+X
+1<n(L−1)
+<···<n(1)
+L−1
+Y
+l=1
+P(n(l+1)|n(l))P(n(1))
+(S.12)
+=
+X
+n(L−1)
+P(n(L)|n(L−1))P(n(L−1)),
+(S.13)
+P(n(1)) = δn(1),N .
+(S.14)
+The normalized chunk size distribution defined in Eq. (7) is given by
+fL(sL) =
+L−1
+Y
+l=1
+Z 1
+sl+1
+dslρ(sl+1|sl)ρ(s1|1)
+(S.15)
+ρ(sl+1|sl) := K −1
+sl
+
+1 −sl+1
+sl
+K−2
+.
+(S.16)
+
+S3
+Therefore, the discrete distribution PL(n|N) converges to an N-independent continuous scaling function fL(s),
+parameterized only by L and K [14]:
+PL(n|N) ≃1
+N fL(n/N),
+(S.17)
+fL(s) =
+
+
+
+
+
+Z 1
+s
+dr
+r pB(r) fL−1
+s
+r
+
+,
+L > 1,
+δ(s −1),
+L = 1.
+(S.18)
+Successive levels are related by a multiplicative convolution: the normalized child size is obtained by multiplying the
+parent size by a random fraction r ∈(0, 1), distributed as
+pB(r) = (K −1)(1 −r)K−2,
+(S.19)
+corresponding to a Beta(1, K −1) distribution.
+A.
+Scaling exponent for small n
+The scaling function fL(sL) diverges as sL →0, which allows us to simplify the nested integrals.
+As sL →0, each of the integral
+R 1
+sl+1 dsl/sl(1 −sl+1
+sl )K−2 is dominated by their lower limit, and becomes essentially
+R 1
+sl+1 dsl/sl, therefore, we have very slow divergence
+lim
+sL→0 fL(sL) = (K −1)L−1
+(L −2)!
+
+ln 1
+sL
+L−2
+.
+(S.20)
+B.
+Exact results for K = 2
+The nested integral in Eq. (S.15) can be written into a recursive form
+fl(s) =
+Z 1
+s
+ρ(s|s′)fl−1(s′)ds′
+(S.21)
+= (k −1)
+Z 1
+s
+dt(t −s)k−2
+tk−1
+fl−1(t)
+(S.22)
+For l = 1
+f1(s) = (k −1)(1 −s)k−2
+(S.23)
+For k = 2, things simplify considerably.
+f1(s) = 1
+(S.24)
+fl(s) =
+Z 1
+s
+dt1
+t fl−1(t)
+(S.25)
+Seeing the first few cases instantly reveals the pattern
+f2(s) =
+Z 1
+s
+dt
+t = −log(s)
+(S.26)
+f3(s) =
+Z 1
+s
+dt
+t (−log(t)) =
+Z 1
+s
+dt∂t
+
+−1
+2 log2 t
+
+= 1
+2 log2 t
+(S.27)
+
+S4
+Assume the ansatz
+fl(s) = cl (−log s)l−1
+(S.28)
+Then
+fl+1(s) = cl(−1)l−1
+Z 1
+s
+dt∂t
+1
+l logl t
+
+= cl(−1)l
+l
+logl(s) = cl+1 (−log s)l
+(S.29)
+⇒cl+1 = cl
+l =
+cl−1
+l(l −1) =
+1
+Γ(l + 1)
+(S.30)
+So that cl = 1/Γ(l), and we arrive at the exact formula for K = 2
+fl(s) =
+1
+Γ(l) (−log s)l−1 .
+(S.31)
+III.
+Entropy of Trees
+For fixed K, a tree realization can be represented by the collection of node sizes T = (µ1, . . . , µL) := (µl)L
+l=1, where
+µl;i denotes the size of the ith node at level l. Under the splitting process described above, the probability of a specific
+tree configuration factorizes as
+P(T) =
+L
+Y
+l=1
+Kl−1
+Y
+i=1
+ZK(µl;i)−1.
+(S.32)
+This form follows from the fact that, conditioned on a parent node size, the K-tuple of child sizes is uniformly
+distributed over weak ordered partition, and that there are Kl−1 nodes at level l when zero-sized (empty) nodes are
+included. We emphasize, however, that conditioning on the root and marginalizing over intermediate levels induces
+highly non-uniform marginals such as PL(n), as seen in main text Fig. 2(a).
+A.
+Entropy decomposition
+Using Eq. (S.32), we can write the Shannon entropy of the size-N random tree ensemble, i.e., the distribution over
+all tree configurations with root size N, directly in terms of the level-wise chunk-size distributions PL(n) (proof in
+Section III B below):
+H(N) = −
+X
+T ∈tree
+of size N
+P(T) log P(T)
+(S.33)
+=
+N
+X
+L=1
+⟨log ZK(n)⟩n∼ρL(n),
+(S.34)
+where ρL(n) is the density of states measuring the number of internal nodes of size n at level L,
+ρL(n) =
+
+
+
+KL−1PL(n),
+2 ≤n ≤N −1
+0,
+otherwise.
+(S.35)
+Equation (S.34) is exact and has an intuitive interpretation. By the Markov property of the splitting process, the
+tree entropy decomposes additively across levels and, within each level, into contributions from individual nodes. The
+per-node contribution, log ZK(n), is the log-multiplicity of possible K-way splitting configurations for an internal
+node of size n. The factor ρL(n) weights this contribution by the number (multiplicity) of internal nodes of size n
+present at level L.
+
+S5
+B.
+Proof of entropy decomposition (Eq. (S.34))
+Given a tree configuration (µ1, . . . , µl), we simplify the notation by denoting µl;i as the size of the ith node at level
+l. The probability of (µ1, . . . , µl) is given by the product of the probabilities ql−1 at each preceding level l −1,
+P(µ1, . . . , µl) : =
+l−1
+Y
+m=0
+qm;
+(S.36)
+qm :=
+1
+ZK(µm),
+q0 =
+1
+ZK(N).
+(S.37)
+At each level l + 1, ql describes the uniform probability across all the children nodes splitted from their parents at
+level l. Therefore, ql is given by the product of the probabilities across all the nodes at level l
+ql =
+Kl
+Y
+i=1
+1
+ZK(µl;i).
+(S.38)
+The Shannon entropy at level l + 1 is given by
+Hl+1 = −
+X
+µ1...µl+1
+P(µ1, . . . , µl+1) log P(µ1, . . . , µl+1)
+(S.39)
+= −
+X
+µ1...µl+1
+q0 · · · ql log(q0 · · · ql)
+(S.40)
+= −
+X
+µ1...µl
+(q0 · · · ql−1)
+
+X
+µl+1
+ql
+
+log
+
+(q0 · · · ql−1)ql
+
+(S.41)
+where we note that the first parenthesis is P(µ1, . . . , µl) and second parenthesis equals one by definition of ql. We
+can rewrite
+Hl+1 = −
+X
+µ1...µl
+P(µ1, . . . , µl) log P(µ1, . . . , µl) −
+X
+µ1...µl
+P(µ1, . . . , µl) log ql
+(S.42)
+= Hl + ∆Hl+1.
+(S.43)
+Using Eq. (S.38),
+∆Hl+1 = −
+X
+µ1...µl
+P(µ1, . . . , µl) log ql
+(S.44)
+=
+X
+µ1...µl
+P(µ1, . . . , µl)
+Kl
+X
+i=1
+log ZK(µl;i),
+(S.45)
+
+S6
+For reasons that will become clear later, let’s change the name of µl;i by introducing a new variable nl using
+P
+nl δ(nl −µl;i). Then
+∆Hl+1 =
+X
+nl
+X
+µ1...µl
+P(µ1, . . . , µl)
+Kl
+X
+i=1
+log ZK(nl)δ(nl −µl;i)
+(S.46)
+= Kl X
+nl
+ X
+µ1...µl
+P(µ1, . . . , µl)
+ 1
+Kl
+Kl
+X
+i=1
+δ(nl −µl;i)
+
+log ZK(nl)
+(S.47)
+= Kl X
+nl
+*
+1
+Kl
+Kl
+X
+i=1
+δ(nl −µl;i)
++
+P (µ1,...,µl)
+log ZK(nl)
+(S.48)
+= Kl X
+nl
+D
+⟨δ(nl −µl)⟩bins at
+level l
+E
+trees up
+to level l
+log ZK(nl)
+(S.49)
+= Kl X
+nl
+Pl(nl) log ZK(nl)
+(S.50)
+= Kl X
+n
+⟨log ZK(n)⟩Pl(n).
+(S.51)
+where we have used the definition of the marginal distributions of node size at level l.
+Since entropy comes from just the survived states, we define as in Eq. (S.34) ρL(n) := KLPL(n) for 2 ≤n ≤N −1,
+we can simply write
+H(N) =
+N
+X
+L=1
+KL
+N−1
+X
+n=2
+PL(n) log ZK(n).
+(S.52)
+Here we enumerate all the trees for a few cases by hand, and computed their entropy, which is reported below (the
+notation (n1, ..., nm)r denotes the partition (n1, ..., nm) with r permutations):
+• N = 3, K = 2. A total of 8 trees: (3, 0)2 with p = 1/4;
+ (2, 0)2, 1
+2 with p = 1/12;
+ (1, 1), 1
+2 with p = 1/12.
+Entropy is 2 log 2 + 1/2 log 3 ≈1.936 nats.
+• N = 4, K = 3. A total of 369 trees. Entropy is 5.134 nats.
+• N = 5, K = 3. A total of 3885 trees. Entropy is 6.983 nats.
+These all agree with the numerical values computed from Eq. (S.52). We also enumerate the trees using a program
+and compare the entropy with Eq. (S.52). The result agrees exactly as shown in Fig. S1. The curve is computed for
+K = 4, it has some initial nonlinearity (for N < 5) but soon becomes linear, with slope about 2.5 nats.
+FIG. S1. Entropy of trees. Theory and enumeration agrees for K = 4, and gives H(N) ≈2.5 nats × N.
+
+S7
+C.
+Entropy recursion
+We can rewrite the entropy decomposition formula Eq. (S.52) into a recursive one (as in main text Eq. (5)), which
+is useful for calculating the entropy numerically.
+H(N) = ln ZK(N) + K
+N−1
+X
+n=2
+ZK−1(N −n)
+ZK(N)
+H(n).
+(S.53)
+To see Eq. (S.53) and Eq. (S.52) are equivalent, we repeatedly substitute the H(N) from the RHS of Eq. (S.53) into
+the LHS for N −1 times and organize terms in powers of K:
+H(N) = K0 ln ZK(N)
+(S.54)
++ K1
+N−1
+X
+n1=2
+ZK−1(N −n1)
+ZK(N)
+ln ZK(n1)
+(S.55)
++ · · ·
+(S.56)
++ KN−1
+N−1
+X
+n1=2
+· · ·
+nN−2−1
+X
+nN−1=2
+ZK−1(N −n1)
+ZK(N)
+· · · ZK−1(nN−2 −nN−1)
+ZK(nN−2)
+
+ln ZK(nN−1)
+(S.57)
++ KN
+N−1
+X
+n1=2
+· · ·
+nN−1−1
+X
+nN=2
+ZK−1(N −n1)
+ZK(N)
+· · · ZK−1(nN−1 −nN)
+ZK(nN−1)
+
+H(nN).
+(S.58)
+However, note that H(nN) = 0, because each survived children chunk nD is at least size 1 smaller than its parent
+chunk, nD−1 −nD ≥1, otherwise nD will be an absorbed state. So n1 −nN ≥N −1, and nN ≤1 is an absorbing
+state. We recognize the factions are conditional probabilities
+P(nD|nD−1) = ZK−1(nD−1 −nD)
+ZK(nD−1)
+,
+(S.59)
+therefore for the O(KD) term we have
+N−1
+X
+n1=2
+· · ·
+nD−1−1
+X
+nD=2
+ZK−1(N −n1)
+ZK(N)
+· · · ZK−1(nD−1 −nD)
+ZK(nD)
+
+ln ZK(nD)
+(S.60)
+=
+X
+2≤nD≤nD−1
+<···<n1≤N−1
+P(n1|N) · · · P(nD|nD−1) ln ZK(nD)
+(S.61)
+=
+N−1
+X
+nD=2
+PD(nD|N) ln ZK(nD),
+(S.62)
+where in the last equality we have used the law of total probability (also see Eq. (S.13)).
+D.
+Entropy scaling
+Below, in Sec. III D 1 we first demonstrate a simple derivation of the entropy rate for the case of K = 2 as an
+illustration. In Sec. III D 2, we show that in the limit of K ≫1 it is possible to prove that H(N) scales linearly in N
+(Eq. (6)) and obtain close-form solution for hK.
+1.
+K = 2 (exact)
+For the specific case of K = 2, the partition functions simplify to Z2(N) = N + 1 and Z1(N −n) = 1. Substituting
+these into the general recursion Eq. (S.53), we obtain:
+H(N) = ln(N + 1) +
+2
+N + 1
+N−1
+X
+n=2
+H(n).
+(S.63)
+
+S8
+This recurrence relation has the same form as the one governing the average number of comparisons in the “quick-
+sort” array sorting algorithm, which can be solved exactly using a differencing trick, as shown by Knuth [68]. Cover
+and Thomas were the first to apply the same technique to calculate the entropy of random binary trees, given as
+an exercise in their seminal book on information theory (Problem 4.5 in [26]). While their exercise corresponds to
+random strong integer ordered partition with K = 2, here we apply it to our weak ordered partition random tree
+model with K = 2. Despite this difference in the underlying combinatorics, the form of the recurrence remains the
+same, and thus can be solved using the same differencing trick.
+The first step is to get rid of the summation term by considering the difference (N + 1)H(N) −NH(N −1), which
+leads to an exactly solvable first-order linear recurrence relation. The solution is given by:
+H(N) = ln(N + 1) + 2(N + 2)
+N−1
+X
+m=2
+ln(m + 1)
+(m + 2)(m + 3).
+(S.64)
+In the limit of large N, the entropy scales linearly as H(N) ∼h2N. Extracting the coefficient of the linear term,
+we find the exact entropy rate for K = 2:
+h2 = 2
+∞
+X
+m=2
+ln(m + 1)
+(m + 2)(m + 3).
+(S.65)
+2.
+K ≫1
+Recall that the normalized chunk size distribution can be written as a Mellin convolution with beta-variables,
+Eq. (S.114), we can formally solve it by first applying the Mellin transform, then perform the inverse Mellin transform
+using contour integral. However, as will be noted at the end of this section, this argument only works for K ≫1.
+For a single Beta-variable r ∼pB(r), the Mellin transform of its pdf is
+M[pB](z) =
+Z
+rz−1pB(r)dr
+(S.66)
+= (K −1)B(z, K −1),
+(S.67)
+where B is the Euler Beta function. Our distribution fL(s) describes the product of L−1 i.i.d. random beta variables
+(Eq. (S.115)), therefore the pdf in the Mellin space multiplies, and we have
+M[fL](z) = (M[pB])L−1
+(S.68)
+= (K −1)L−1B(z, K −1)L−1,
+(S.69)
+which also means the moments of fL are (by definition of Mellin transform)
+mt = (K −1)L−1B(t + 1, K −1)L−1.
+(S.70)
+Applying the inverse Mellin transform to Eq. (S.68), we have the spectral representation of the normalized chunk size
+distribution
+fL(s) =
+1
+2πi
+Z c+i∞
+c−i∞
+dzs−z(K −1)L−1B(z, K −1)L−1,
+(S.71)
+where c is taken to be some positive constant.
+Note that when taking the large N limit, the chunk size distribution PL(n), which is a discrete probability mass
+function, cannot converge point-wise to the p.d.f. fL(s) because the support is different. To enforce normalization we
+assume the bin-wise convergence:
+PL(n) =
+Z n
+n−1
+1
+N fL
+n′
+N
+
+dn′
+(S.72)
+=
+Z n/N
+(n−1)/N
+fL(s)ds.
+(S.73)
+
+S9
+Then in the large-N limit, the entropy Eq. (S.52) becomes
+H(N) = 1
+N
+N−1
+X
+n=2
+ln ZK(n)g
+ n
+N
+
+,
+(S.74)
+g
+ n
+N
+
+= N
+N
+X
+L=1
+KL−1
+Z n/N
+(n−1)/N
+fL(s)ds.
+(S.75)
+Using Eq. (S.71), Eq. (S.75) becomes
+g
+ n
+N
+
+=
+1
+2πi
+Z n/N
+(n−1)/N
+ds
+Z c+i∞
+c−i∞
+dzs−z
+N
+X
+L=1
+[K(K −1)B(z, K −1)]L−1
+(S.76)
+=
+1
+2πi
+Z n/N
+(n−1)/N
+ds
+Z c+i∞
+c−i∞
+dz
+s−z
+1 −K(K −1)B(z, K −1).
+(S.77)
+The integrand
+F(z) :=
+s−z
+1 −K(K −1)B(z, K −1)
+(S.78)
+takes the form
+F(z) = s−z
+h(z);
+(S.79)
+h(z) := 1 −K(K −1)B(z, K −1).
+(S.80)
+The poles in F corresponds to the zeros zj ∈R of h(z)
+1 = K(K −1)B(zj, K −1),
+(S.81)
+which exists in the complex plane leftward of z = 2, and maxjRe(zj) = 2. We can perform a Laurent expansion of
+the denominator h(z) around the zeros
+h(z) = h′(zj)(z −zj) + O((z −zj)2);
+(S.82)
+h′(z) = −K(K −1)B(z, K −1) [ψ(z) −ψ(z + K −1)] ,
+(S.83)
+where ψ(x) := d ln Γ(x)/dx is the digamma function. In particular, at the zeros h(zj) = 0, the derivative simplifies to
+h′(zj) = ψ(zj + K −1) −ψ(zj).
+(S.84)
+For integer nj, it further simplifies into Harmonic numbers
+h′(nj) = Hnj+K−2 −Hnj−1,
+(S.85)
+HK =
+K
+X
+i=1
+1
+i .
+(S.86)
+All the poles are toward the left of z = 2, some are complex some are real, depending on choice of K. Eq. (S.77) is a
+Bromwich type integral, and we choose c > 2 and close the contour counterclockwise to the left with radius R →∞,
+where the integrand decays exponentially like eln sR (ln s ≤0). The contour therefore encloses all the poles of F(z).
+By the Residue Theorem, we can write the integral Eq. (S.77) as
+g
+ n
+N
+
+=
+Z n/N
+(n−1)/N
+ds
+X
+k
+Res(F, zk).
+(S.87)
+The residue at the dominant pole (z = 2) becomes
+Z n/N
+(n−1)/N
+dsRes(F, z = 2)
+(S.88)
+=
+N
+HK −1
+Z n/N
+(n−1)/N
+s−2ds
+(S.89)
+=
+N 2
+(HK −1)
+1
+n(n −1).
+(S.90)
+
+S10
+All other poles are sub-leading in 1/N, Re(zj) < 2, and their contributions s−zj = (N/n)zj are exponentially smaller
+in N. All the poles are simple poles, because h(zj) = 0 but h′(zj)̸ = 0. We can in fact calculate them in closed form.
+Let’s rewrite Eq. (S.83) using Gamma function recurrence relations
+h(z) = 1 −K!
+Q(z),
+(S.91)
+h′(z) = K!
+PK−2
+m=0(z + m)−1
+Q(z)
+(S.92)
+Q(z) =
+K−2
+Y
+m=0
+(z + m).
+(S.93)
+Then the poles are simply the K −1 complex roots of the polynomial equation
+K! = Q(z).
+(S.94)
+At these roots, the derivative simplifies to
+h′(zj) =
+K−2
+X
+m=0
+1
+zj + m.
+(S.95)
+Therefore, the residues are
+Res(F, zj) =
+s−zj
+PK−2
+m=0(zj + m)−1 .
+(S.96)
+Then we have the asymptotic form of entropy
+H(N) = 1
+N
+N−1
+X
+n=2
+ln ZK(n)g
+ n
+N
+
+,
+(S.97)
+g
+ n
+N
+
+=
+Z n/N
+(n−1)/N
+ds
+K−1
+X
+j=0
+s−zj
+PK−2
+m=0(zj + m)−1 ,
+(S.98)
+zj ∈roots of 0 =
+K−2
+Y
+m=0
+(z + m) −K!.
+(S.99)
+For N ≫1, the dominant contribution is z = 2. Going back to Eq. (S.74) we have
+H(N) = hKN + O(log N),
+(S.100)
+hK =
+1
+HK −1
+N−1
+X
+n=2
+ln ZK(n)
+n(n −1) .
+(S.101)
+Recall that when deriving the recurrence relation for the pdf fL(s) in Eq. (S.109), we used Stirling approximation
+for n ≫1 (Eq. (S.59)):
+ZK(n) =
+n + K −1
+K −1
+
+(S.102)
+≈
+nK−1
+(K −1)!.
+(S.103)
+This approximation could fail in ZK−1(nL−1 −nL) when nL−1 ∼nL. However, it becomes accurate when K ≫1,
+because the typical size of nL is
+⟨nL⟩∼nL−1
+K
+.
+(S.104)
+
+S11
+Therefore, for large K, nL ≪nL−1 for most of the configurations. For small K, however, the edge contribution
+nL−1 ∼nL become non-negligible, and the error builds up. Away from the edge, the error is
+P(n|N) = K −1
+N
+
+1 −n
+N
+K−2
++ O
+ 1
+N 2
+
+.
+(S.105)
+and subsequently
+PL(n) =
+Z n/N
+(n−1)/N
+fL(s)ds + O
+ L
+N 2
+
+,
+(S.106)
+which carries to the entropy
+H(N) = hKN + O(log N).
+(S.107)
+To see how good the approximation is, we expand Eq. (S.101) for large K (γ ≈0.577 is Euler’s constant)
+hK = 1
+2(ln K)2 + (1 + γ) ln K + π2
+12 −ln 2 + O(ln K
+K ).
+(S.108)
+In Fig. S2 we plot the numerics against Eq. (S.108), it appears to be an good approximation for K ≫1.
+FIG. S2. Entropy scaling. Numerics is computed with the Markov model, large K expansion is Eq. (S.108).
+IV.
+Recursive semantic chunking
+A.
+Overview
+Before chunking, we sanitize the user text by stripping an outer triple-backtick fence (if present), normalizing line
+endings, and converting tabs/newlines to single spaces. We then enforce sentence spacing by inserting a space after ”.”,
+”!” or ”?” when the next character appears to start a new sentence (capital letter or digit), collapse multiple spaces into
+one, and trim leading/trailing whitespace. Finally, we remove control characters and delete all single/double quotation
+marks (ASCII and common Unicode variants), producing a stable, quote-free string whose remaining punctuation
+and interior spacing are consistent for both the chunker and verifier.
+Then the text is passed into the chunking prompt (see below), and input to a LLM (LLama-4-Maverick or
+DeepSeek-V3.1) for segmentation. After receiving results returned from the chunker, they are pass into a verifier,
+where the verifier concatenate the chunks and check whether it equals the original text before chunking.
+B.
+Chunking routines
+We use three chunking modes to balance minimal assumptions, robustness, and token efficiency across regimes. For
+most inputs, we default to sentence-level segmentation because it makes the weakest structural assumptions while still
+
+S12
+producing semantically coherent spans. For long texts, however, LLMs occasionally skip or paraphrase content, which
+breaks exact-match verification; to reduce this failure mode and to save input budget, we switch to a paragraph-level
+cut-point mode where the model only returns sentence cut point indices, and we only trigger this once the span
+exceeds a 200-token threshold, which is well above single-sentence level, so we are not imposing fine-grained sentence
+structure at that level. Finally, for very short spans (fewer than 6 tokens), models often resist splitting within words
+and may stop before reaching token granularity; in these cases, we provide an explicit token-indexed list and use a
+phrase-level cut-point prompt so the model can operate directly on token boundaries.
+Below, we show the three different chunking prompts we use at the different levels:
+Prompt 1
+Text Segmentation (main)
+System Prompt
+You are a text-segmentation assistant.
+Split the entire input into up to *{K}* contiguous,
+non-overlapping segments such that concatenating them in order reproduces the original text
+exactly.
+Including ALL whitespaces and punctuation.
+Each segment should be semantically
+coherent.
+In the case of simple phrases, segment into semantically contiguous chunks of
+tokens.
+*CRITICAL*:
+Preserve ALL whitespace and quotation marks exactly as it appears
+in the input.
+If the input starts with a space, the first segment should start with that
+space.
+Return a raw JSON array of strings - do NOT wrap in markdown or code fences.
+Examples
+Input:
+1 "The quick
+brown fox jumps
+over the lazy dog."
+Output:
+1 ["The quick
+brown fox", " jumps
+over", " the lazy dog."]
+Input:
+1 " brown fox"
+Output:
+1 [" brown", " fox"]
+Input:
+1 "the lazy dog."
+Output:
+1 ["the", " lazy dog", "."]
+Input:
+1 " jumps
+over"
+Output:
+1 [" jumps", " over"]
+User Prompt
+Input text to segment:
+1 {text}
+
+S13
+Prompt 2
+Paragraph Segmentation (Cut-Point Mode)
+System Prompt
+You are a text-segmentation assistant **in CUT-POINT mode**.
+The input will be N numbered
+sentences (0 ... N-1).
+Choose up to *{K-1}* cut points so that the resulting segments are
+semantically contiguous and most conceptually disjoint from the other segments.
+Return
+**raw JSON** -- a strictly ascending list of integers in the range 1 ... N-1.
+Do NOT wrap
+in markdown.
+Example
+Input:
+1 [0] Yeah I was in the boy scouts at the time.
+2 [1] And we was doing the 50-yard dash
+racing but we was at the pier
+marked
+off and so we was doing the 50-yard dash.
+3 [2] There was about 8 or 9 of us you know, going
+down, coming
+back.
+4 [3] And going
+down the third
+time I caught
+cramps and I started
+yelling ’
+Help!’ but the
+fellows didn ’t believe me you know.
+5 [4] They
+thought I was just
+trying to catch up because I was going on or
+slowing
+down.
+Output:
+1 [1, 3]
+User Prompt
+Input numbered sentences:
+1 { sentences }
+Prompt 3
+Phrase-Level Segmentation (Token Indices)
+System Prompt
+You are a **phrase-level segmentation assistant**.
+Given a token list with indices, return
+a JSON array of cut-points (0-based) where a new segment starts.
+Choose no more than
+*{K-1}*, yielding up to *{K}* segments in total.
+Segments should be the largest contiguous
+group of tokens that form a coherent phrase (e.g.
+determiner + noun, adjective + noun,
+verb + particle).
+Attach sentence-final punctuation to the preceding word.
+Cut-points
+must be strictly increasing and between 1 and len(tokens)-1.
+**JSON only** -- respond with
+the RAW JSON array (e.g.
+[3]) and nothing else.
+Example
+Input:
+1 {"tokens": ["The", " quick", " brown", " fox"]}
+Output:
+1 [3]
+Implied Segments (for illustration):
+1 ["The quick
+brown", " fox"]
+
+S14
+User Prompt
+Input token list:
+1 { tokens }
+C.
+Chunk-size statistics
+The mean KL divergence ⟨DKL⟩reported in Table I is computed from 50 stories per corpus. Because the depth
+of a semantic tree depends on both the text and the chunking hyperparameter K, no single cutoff level is equally
+well sampled across conditions: small-K trees branch more slowly and therefore run deeper, so at any fixed level
+they retain more chunks than large-K trees, whose deep levels are supported by only a handful of surviving nodes.
+Averaging up to a universal cutoff would then favour small K, whose per-level estimates remain well resolved while
+those at large K are dominated by finite-sample noise. We therefore threshold on statistics rather than on depth,
+averaging over every level at or beyond level 2 (the first non-trivial level, level 1 is the entire text) that contains at
+least as many chunk-size samples as level 2.
+D.
+Examples semantic trees
+In this section, we give a few examples of the resulting semantic trees from the algorithm described above.
+Example RedditStories (32721)
+Due to the space constraints, we present a shorter story below (248 tokens), while a typical story are much longer.
+The following is an example (32721) completed by a Reddit user in response to another user-written prompt. The
+whitespaces and linebreaks have been normalized for display in below. The corresponding semantic tree for K = 4 is
+shown in Fig. S3.
+Prompt
+“You have been enjoying Life in Heaven for over 100 Years and then suddenly, you wake up on a hospital
+bed . . . ”
+Story Excerpt
+They depict heaven in all white in the books; the clouds, the Greek architecture, the angels in robes.
+White is the color of unity, the combination of all the colors of the visible spectrum. Heaven was white
+too, in a sense.
+I woke up to a different type of white.
+You’re back. Well of course I am. Hugs all around. It was pleasant, reflecting a bit of heaven on Earth.
+That’s what heaven was. Love. A feeling of completeness. Love makes us complete, that’s what it is. We
+were all pieces of the puzzle to a greater whole.
+I can feel the warmth of everyone in the room. Yet I still feel the emptiness. Well of course I do. We
+humans can only convey a small portion of our feelings to one another. It was different in heaven. There
+was no you or I. Just us. Sharing is caring they say. Many who say it don’t realize the strength that the
+quote carries.
+My wife rushes into the room in her work clothes. Eyes drenched with tears. She hugs me and I can
+simultaneously feel the warmth of her body and the wetness of the tears.
+I’m glad you’re still here.
+
+S15
+(a1)
+(a2)
+(a3)
+(a4)
+(a5)
+(b1)
+(b2)
+(b3)
+Chunks at 
+diﬀerent 
+levels
+Individual 
+tokens
+FIG. S3. Semantic tree of RedditStories 32721. The tree was originally plotted as a long vertical figure and is adapted
+here into five panels. Read the tree from top to bottom and left to right across panels (a)–(e). The root appears in panel (c)
+as the green node (248).
+
+S16
+(a1)
+(b1)
+(b2)
+(a2)
+(a3)
+Chunks at 
+diﬀerent 
+levels
+Individual 
+tokens
+FIG. S4. Semantic tree of Tiny Story (198810). The tree was originally plotted as a long vertical figure and is adapted
+here into three panels. Read the tree from top to bottom and left to right across panels (a)–(c). The root appears in panel (b)
+as the green node (135).
+Example TinyStories (198810)
+In the following we give an example from the TinyStories (198810), it has a total of 135 tokens. The corresponding
+semantic tree for K = 2 is shown in Fig. S3.
+Once there was a little girl who found a hidden band. She was so excited and took it with her to show her
+friends. When she showed it to her friends, they all wanted to play with it. But when the band got too
+close to the sun, it started to melt! All of the kids were so sad because the band was gone. But then one
+of them had an idea. They used their markers and colored paper to make a new band. It wasn’t as nice
+as the first, but it was still fun to play with! The little girl was so glad that they found a way to make a
+new band and they still had lots of fun!
+Example PoetryFoundationPoems (8443)
+In the following we give an example from the Modern Poetry (8443), it has a total of 126 tokens. The corresponding
+semantic tree for K = 6 is shown in Fig. S5.
+
+S17
+(a1)
+(a2)
+(a3)
+(b1)
+(b2)
+Chunks at 
+diﬀerent 
+levels
+Individual 
+tokens
+FIG. S5. Semantic tree of Modern Poetry (8443). The tree was originally plotted as a long vertical figure and is adapted
+here into three panels. Read the tree from top to bottom and left to right across panels (a)–(c). The root appears in panel (b)
+as the green node (135).
+Aiee! It is the ceremony of the first blades of winter. Horticulture, horticulture, the little steam train says
+puffing up the mountainside. As if he had never known a home of his own, only ditches. Three stomps
+with a stone stump and the colloquium started. Beggars under the drainpipe, another hand’s cast of the
+bone dice. Whatever name the event has, it can be understood as an invitation. Epilepsy, epilepsy, the
+little steam train said, descending at evening. They bowed so low that their wigs tangled and I had to
+laugh.
+E.
+Consistency across different models
+In the following we present the results of semantic chunking using a different LLM, DeepSeek-V3.1, as opposed
+to Llama-4-Maverick as in main text Fig. 2 and Fig. 5.
+Fig. S6(a) shows 20 randomly selected stories from
+the RedditStories dataset [16], where the empirical chunk size distributions at an intermediate level (7) is com-
+pared with the theoretical chunk size distributions and good agreement is observed.
+Fig. S6(b) shows the com-
+parison between empirical and theoretical normalized chunk size distribution (pooled over 100 randomly selected
+texts from RedditStories). Fig. S6(c) shows the empirical (normalized) chunk size distributions in a log-log plot,
+and Fig. S6(d) shows the data collapse as in main text Fig. 5(d). Fig. S6(e) shows the same data collapse as in
+Fig. S6(d) for three different datasets: Children’s stories (TinyStories[30]), fiction (RedditStories), and modern
+poetry (PoetryFoundationPoems[32]).
+
+S18
+(a)
+(b)
+(c)
+(d)
+(e)
+Theory
+Data
+Theory
+Data
+FIG. S6. Semantic chunking using DeepSeek-V3.1.
+(a) Comparison between the theoretical and empirical chunk size
+distributions at an intermediate level (7) for 20 randomly selected texts from RedditStories of different lengths. (b) Comparison
+between the theoretical and empirical normalized chunk size distributions (pooled over 100 randomly selected texts from
+RedditStories) for level 3-11. (c) The same normalized chunk size distribution at differrent levels as in (b) but shown on a
+log-log plot. (d) The normalized chunk size distribution at different levels collapse to a universal standard normal distribution
+upon the transformation x = (ln s −ˆµL)/ˆσL. (e) The same data collapse is observed for different corpora.
+V.
+Comparison between semantic and random chunking
+The agreement between the random tree theory and the empirical chunk-size distributions in main text Fig. 2
+and SI Fig. S6 admits two possible interpretations. First, although each individual text is segmented according to
+semantic coherence, the aggregate statistics over a large corpus may be well described by a random tree ensemble,
+as proposed in the main text. Second, the chunking algorithm itself might ignore semantic structure and produce
+effectively random partitions, in which case agreement with a random model would be trivial. To distinguish these
+interpretations, we compare semantic chunking with an explicit random-chunking control, examining both chunk-size
+statistics and the preservation of linguistic clauses.
+For each text, we construct a random tree using the same weak ordered-partition process as in the random tree
+model. Specifically, we treat a text as a sequence of N tokens, or “stars,” together with K −1 chunk boundaries,
+or “bars.” The K −1 boundaries are placed uniformly at random among the N + K −1 possible stars and bars
+positions, producing K possibly empty chunks. Adjacent boundaries correspond to empty chunks. We apply this
+partitioning procedure recursively to every non-empty child chunk, stopping a branch when a split leaves a child with
+the same size as its parent or when the chunk contains at most one token. We generate 100 independent random-tree
+realizations per story, using the same text and tokenization as for semantic chunking, and average their clause-recovery
+fractions. By construction, these simulations sample the random tree ensemble underlying the theoretical chunk-size
+distributions [14, 24]. Their empirical distributions agree with the theoretical predictions (Fig. S7(a)), with residual
+deviations arising primarily from finite sampling, as discussed in Section VI.
+We next test whether semantic and random trees differ in their preservation of linguistic structure. We first apply
+semantic chunking to 26 stories from [69], which include Labov’s segmentation of the narratives into linguistic clauses.
+A clause is counted as recovered if its full span exactly matches a single non-root internal node at any level of the tree,
+retaining punctuation and ignoring only surrounding whitespace. Semantic chunking recovers 72.75% of the 1,633
+labeled clauses in the Labov Stories, whereas random chunking recovers only 1.75% (top panel of Fig. S7(b)). We
+repeat this comparison on 100 Reddit Stories, for which clause segmentation are generated using GPT-5.4-mini
+[70]. We deliberately use a different model from the Llama-4-Maverick model used for semantic chunking to reduce
+potential bias from using the same model for both tasks. The clause-segmentation prompt is calibrated against the
+Labov annotations and achieves 86.4% consistency on the Labov stories. In the resulting 8,017 segmented clauses,
+semantic chunking recovers 60.85%, compared with 1.90% for random chunking (bottom panel of Fig. S7(b)). Thus,
+despite their similar aggregate chunk-size statistics, semantic trees exhibit a strong preference for linguistic clause
+
+S19
+Theory
+Data
+(a)
+(b)
+FIG. S7. Similar chunk-size statistics coexist with distinct linguistic structure. (a) Random chunking produces
+normalized chunk-size distributions similar to those of semantic chunking [main text Fig. 2(b)]. (b) Exact clause recovery
+by semantic and random chunking. A clause is recovered when its complete span matches a single internal node at any tree
+level. Top: 26 Labov Stories with 1,633 labeled clauses [69]. Bottom: 100 Reddit Stories with 8,017 clauses segmented
+by GPT-5.4-mini, independently of the semantic trees generated using Llama-4-Maverick. Recovery fractions are pooled over
+clauses; random-tree results are averaged over 100 realizations per story. Error bars indicate 95% confidence intervals obtained
+by resampling stories.
+boundaries that is absent from the random control. This demonstrates that agreement with random tree model does
+not imply random partitioning of individual texts, and supports the interpretation that semantic chunking preserves
+semantically coherent units.
+VI.
+Deviation from Randomness
+In this section, we discuss the main sources of deviation between the empirical normalized chunk-size distributions
+ˆfl(s) and the random tree ensemble scaling functions fl(s) in Eq. (7). For this study, we randomly choose 100 texts
+from RedditStories, which is a proper subset of the stories used in main text.
+The first source of deviation is finite-size effects. The scaling function fl(s) is an asymptotic prediction, so deviations
+are expected even for trees generated directly by the random chunking process. This is shown in Fig. S8(a), where
+the normalized chunk-size distributions from random chunking are plotted on log–log axes. Because finite-size effects
+are strongest for short documents, they are most visible at small normalized chunk sizes. For example, the first data
+points at many levels in Fig. S8(a)–(c) lie slightly above the theoretical curves. This deviation is the cost of pooling
+statistics across documents of heterogeneous lengths. In practice, the effect is modest because longer documents
+contribute more chunks to the pooled distributions.
+A second source of deviation is finite-sample noise. Even if the random tree ensemble were an exact description,
+empirical estimates of ˆfl(s) would fluctuate when the number of available chunks at a given level is small. This is
+most apparent near the shallowest and deepest levels, such as l = 2 and l = 11, where sample sizes are limited and
+deviations from the theoretical curves become more pronounced. These fluctuations can also depend on the chunking
+model, as seen by comparing the Llama-4-Maverick and DeepSeek-V3.1 results in Fig. S8(b),(c), and may also
+depend on prompting details. We expect this source of deviation to decrease with larger corpora and to primarily
+affect the initial and final levels of the tree.
+The third source of deviation is genuine non-randomness induced by semantic and linguistic constraints. At suffi-
+ciently deep levels, chunk sizes approach the clause or phrase scale, on the order of ∼10 tokens, where segmentation
+is strongly constrained by syntax, grammar, and semantic coherence. Empirically, this appears as an excess of small
+chunks, contributing to the upward shift of the first data points in Fig. S8(b),(c). Such deviations are expected:
+semantic chunking is not intended to produce purely random partitions, but rather to preserve coherent linguistic
+units. A systematic analysis of how this excess of small semantic chunks affects other quantities, such as the entropy
+
+S20
+of the tree ensemble, is beyond the scope of the present work. We leave this question to future work [25], where the
+entropy of random and non-random tree ensembles will be analyzed in greater detail.
+
+S21
+(a)
+(b)
+(c)
+FIG. S8. Robustness of random tree scaling across chunking procedures. Normalized chunk-size distributions are
+shown on log–log axes for (a) random chunking, (b) semantic chunking using Llama-4-Maverick, and (c) semantic chunking
+using DeepSeek-V3.1.
+
+S22
+VII.
+Renormalization of chunk size distribution
+After taking the large N limit, the normalized chunk size distribution is
+fL(s) =
+Z 1
+s
+ρ(s|s′)fL−1(s′)ds′
+(S.109)
+= (K −1)
+Z 1
+s
+ds′
+s′ (1 −s
+s′ )K−2fL−1(s′)ds′.
+(S.110)
+Let
+r = s
+s′ ,
+ds′ = −s′
+r dr,
+(S.111)
+then
+fL(s) = (K −1)
+Z 1
+s
+dr
+r (1 −r)K−2fL−1(s
+r).
+(S.112)
+We can identify the Beta-distribution
+pB(r) = (K −1)(1 −r)K−2 = Beta(1, K −1),
+(S.113)
+then
+fL(s) =
+Z 1
+s
+dr
+r pB(r)fL−1(s
+r),
+(S.114)
+takes the form of a Mellin convolution, which describes the pdf of a product of two random variables. fL = pB ∗fL−1.
+Therefore, the random variable for level-L is a product of (L −1) i.i.d. Beta-random variables
+s = r1r2 · · · rL−1, ri ∼pB.
+(S.115)
+For L →∞, s is a product of many i.i.d. random variables, and we can use the central limit theorem in logspace:
+fL(s) becomes a lognormal distribution. Let
+ti = ln ri = si+1
+si
+,
+(S.116)
+ln s =
+L−1
+X
+i=1
+ti,
+(S.117)
+then ti is a log-transformed Beta random variable with mean and variance
+µ = −
+K−1
+X
+n=1
+1
+n = −HK−1,
+(S.118)
+σ2 =
+K−1
+X
+n=1
+1
+n2 = H(2)
+K−1,
+(S.119)
+Then for the sum of (L −1) such random variables, the distribution is
+fL(s) ≃
+1
+√
+2πσLs exp
+(ln s −µL)2
+2σ2
+L
+
+,
+(S.120)
+µL = −(L −1)HK−1,
+(S.121)
+σ2
+L = (L −1)H(2)
+K−1.
+(S.122)
+
+S23
+A.
+Sanity check: Compare lognormal with the exact solution for K=2
+Let’s check the special case of K = 2, which admits exact solution (Sec. II B)
+fL(s) = (−ln s)L−2
+(L −2)! .
+(S.123)
+Let x = −ln s, also assume L = L −2 ≫1, then (with Jacobian factor e−x)
+gL(x) = fL(s)e−x = 1
+L!eL ln x−x
+(S.124)
+Define x := L + δ, where we assume δ ∼O(
+√
+L), we can rewrite
+ln x = ln(δ + L)
+(S.125)
+= ln L + ln(1 + δ
+L)
+(S.126)
+= ln L + δ
+L −δ2
+2L2 + O(L−3)
+(S.127)
+Then
+ln gL(x) = −ln L! + L ln L + δ −δ2
+2L −x
+(S.128)
+= L + δ −δ2
+2L −x −1
+2 ln(2πL)
+(S.129)
+= −δ2
+2L −1
+2 ln(2πL),
+(S.130)
+where in the second line we have used the Stirling approximation
+ln L! = L ln L −L + 1
+2 ln(2πL) + O( 1
+L).
+(S.131)
+Therefore,
+gL(x) =
+1
+√
+2πL
+exp
+
+−(x −L)2
+2L
+
+.
+(S.132)
+Going back to s = e−x, we have (for K = 2)
+fL(s) =
+1
+p
+2π(L −2)s
+exp
+
+−[ln s + (L −2)]2
+2(L −2)
+
+,
+(S.133)
+(S.134)
+which for L ≫1 becomes identical to the K = 2 case in Eq.(S.120), as µL = −(L −1)H1 = −(L −1) and
+σ2
+L = (L −1)H(2)
+1
+= (L −1).
+B.
+RG flow of non-gaussianity
+The normalized chunk size variable s becomes a lognormal random variable for L ≫1, we define the rescaled O(1)
+random variable
+x = ln s −µL
+σL
+.
+(S.135)
+Let’s consider the effect of adding one level, L →L + 1.
+sL+1 = rLsL, rL ∼pB = Beta(1, K −1),
+(S.136)
+
+S24
+So using the definitions in Eq. (S.118) and Eq. (S.135), we can write
+xL+1 = ln sL+1 −Lµ
+√
+Lσ
+(S.137)
+=
+r
+L −1
+L
+xL +
+1
+√
+L
+ln rL −µ
+σ
+(S.138)
+:= aLx + bLy,
+(S.139)
+where we have isolated an O(1) and an O(L−1/2) contribution
+aL = 1 −1
+2D + O(L−2),
+(S.140)
+bL =
+1
+√
+L
+.
+(S.141)
+The log-variables are distributed as
+x ∼σ
+√
+L −1sfL(s) := PL(x),
+(S.142)
+y ∼σsf2(s) := P2(y),
+where P2(y) is the pdf for the 1-step log-beta variable y = ln rL, rL ∼pB, and PL(x) is the pdf of the (L −1) step
+log-variable in Eq. (S.135).
+Therefore, the L step log-variable (Eq. (S.137)) has pdf
+PL+1(z) =
+Z ∞
+−∞
+PL(x)P2(y)δ(z −aLx −bLy)dxdy
+(S.143)
+= 1
+aL
+Z ∞
+−∞
+PL
+z −bLx
+aL
+
+P2(x)dx
+(S.144)
+Fourier transforming Eq. (S.144) we obtain
+ˆPL+1(k) = ˆPL(aLk) ˆP2(bLk).
+(S.145)
+Eq. (S.144) is the “real-space” RG map transforming the pdf from L to L + 1, while Eq. (S.145) is the Fourier-space
+RG map.
+By Central Limit Theorem (CLT), PL(z) becomes a normal distribution for L ≫1, so let’s try to expand around
+this Gaussian fixed point,
+PL(z) = ϕ(z)
+
+1 +
+∞
+X
+m≥0
+gm(L)
+m!
+Hm(z)
+
+,
+(S.146)
+ϕ(z) = N(0, 1),
+(S.147)
+where gm(L) are the coefficients of the non-gaussianity modes (not all modes are free to vary, see below), and Hm(z)
+are the Hermite polynomials satisfying the following properties:
+Hm(z) := (−1)me
+z2
+2 ∂m
+z e−z2
+2 ,
+(S.148)
+Hm(z)ϕ(z) = (−1)m∂m
+z ϕ(z),
+(S.149)
+n!δmn =
+Z ∞
+−∞
+dzϕ(z)Hm(z)Hn(z).
+(S.150)
+Now we impose the constraints that PL(z) needs to be normalized, and has zero mean, unit variance:
+1 =
+Z ∞
+−∞
+dzPL(z) =
+Z ∞
+−∞
+dzPL(z)H0(z)
+(S.151)
+0 =
+Z ∞
+−∞
+dzPL(z)z =
+Z ∞
+−∞
+dzPL(z)H1(z)
+(S.152)
+1 =
+Z ∞
+−∞
+dzPL(z)z2 =
+Z ∞
+−∞
+dzPL(z)[1 + H2(z)],
+(S.153)
+
+S25
+where we have used the fact that the first three Hermite polynomials are:
+H0(z) = 1
+(S.154)
+H1(z) = z
+(S.155)
+H2(z) = z2 −1.
+(S.156)
+Using the orthogonality condition of the Hermite polynomials (Eq. (S.150)), we have g0 = g1 = g2 = 0.
+Next, since
+F[ϕ](k) := ˆϕ(k) = e−k2
+2 ,
+(S.157)
+F[Hmϕ] = (−1)mF[∂m
+z ϕ(z)] = (ik)m ˆϕ(k),
+(S.158)
+The Fourier transformed pdf becomes
+ˆPL(k) = e−k2
+2
+
+1 +
+X
+m≥3
+gm
+(ik)m
+m!
+
+.
+(S.159)
+Let’s define
+ΦL(k) = ln ˆPL(k) = ln E
+
+eikz
+(S.160)
+= −k2
+2 + ln
+
+1 +
+X
+m≥3
+gm
+(ik)m
+m!
+
+
+(S.161)
+≈−k2
+2 +
+X
+m≥3
+gm(L)(ik)m
+m! ,
+(S.162)
+then it becomes apparent that gm(L) are the cumulants of PL(z).
+Now the goal is to express both sides of Eq. (S.145) in terms of these cumulant expansions, and match the coefficients.
+The RHS is:
+ΦL(aLk) = −1
+2a2
+Lk2 +
+X
+m
+gm(L)am
+L
+(ik)m
+m! ,
+(S.163)
+Φ2(bLk) = −1
+2b2
+Lk2 +
+X
+m
+γm(L)bm
+L
+(ik)m
+m! .
+(S.164)
+Therefore (noting that a2
+L + b2
+L = 1)
+ΦL+1(k) = −1
+2k2 +
+X
+m
+[am
+L gm(L) + bm
+L γm(L)] (ik)m
+m!
+(S.165)
+= −1
+2k2 +
+X
+m
+gm(L + 1)(ik)m
+m! ,
+(S.166)
+we can read off the RG update of the coefficients:
+gm(L + 1) = am
+L gm(L) + bm
+L γm(L).
+(S.167)
+Next, we relate gm with γm, using the fact that they come from the same underlying family of distributions fL(s)
+(Eq. (S.142)). Let’s measure everything in terms of the cumulant of the unscaled zero-mean log-variable (ln ri −µ),
+κm:
+γm[y] = γm
+ln ri −µ
+σ
+
+= κm
+σm ,
+(S.168)
+
+S26
+whereas
+gm[x] = gm
+"PL−1
+i
+ln ri −(L −1)µ
+√
+L −1σ
+#
+(S.169)
+=
+(L −1)κm
+(L −1)m/2σm
+(S.170)
+=
+γm
+(L −1)
+m−2
+2
+.
+(S.171)
+Therefore, inserting Eq. (S.171) back to Eq. (S.167) we have
+gm(L + 1) = gm(L)
+
+am
+L + bm
+L (L −1)
+m
+2 −1
+(S.172)
+= gm(L)
+
+1 −m −2
+2D
++ O(L−2)
+
+.
+(S.173)
+We can turn Eq. (S.173) into a differential equation
+d ln gm(L)
+dD
+= −m −2
+2
+1
+L.
+(S.174)
+Solving Eq. (S.174) gives
+gm(L) = L−∆m,
+(S.175)
+∆m = m −2
+2
+, m ≥3,
+(S.176)
+where ∆m are the scaling dimensions of the non-gaussianity fluctuation modes. Following the RG conventions, the
+beta-function of the RG flow is (defining ℓ= ln L)
+dgm(ℓ)
+dℓ
+= −m −2
+2
+gm(ℓ).
+(S.177)
+Since gm(L) are the cumulants of PL (Eq. (S.162)), Eq. (S.175) confirms that the CLT we have assumed is self-
+consistent: all m ≥3 cumulants are irrelavant directions of the RG flow, and all these higher cumulants vanishes
+asymptotically as L →∞.
+This derivation can be thought of as a RG derivation of the central limit theorem, in a spirit similar to the treatment
+in [71] for continuous RG transformations, but with important distinction that this applies to discrete random K-ary
+trees.
