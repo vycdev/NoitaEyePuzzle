@@ -4,7 +4,7 @@ Reading-only step, 2026-12-02, measured with `date -u` in three sittings: 20:05:
 bodies), 20:31:45–20:56 (eleven more, in five further traditions) and 20:59:31–21:18 (nine more, in five
 more traditions, plus a deepening of Poole's appendix). Nothing was run: no test, script,
 score, simulation, fit, family narrowing or key, and no eye input file was opened, hashed or searched.
-The measured reading total is about 61 minutes; the brief's 120-minute floor and the continuation's
+The measured reading total is about 70 minutes; the brief's 120-minute floor and the continuation's
 110-minute instruction were both **missed**, and `notes/gather/GATHER_2266.md` says so plainly and
 names what further reading would have bought. Sixteen ideas below (eight from the first sitting, three
 from the first continuation, five from the second); sources and the full tables are in the note.
@@ -41,7 +41,7 @@ whether such a register keeps its opening fixed while the body varies — the cl
 to nine texts from one desk.
 
 **New ideas for `notes/IDEAS.md`** (lane 1 folds these; the full tables with sources, predictions and
-costs are in `notes/gather/GATHER_2266.md`, rows S2266-1…-37, F2266-1…-55, I2266-1…-16). All sixteen are
+costs are in `notes/gather/GATHER_2266.md`, rows S2266-1…-37, F2266-1…-57, I2266-1…-16). All sixteen are
 unrun predictions about the published glyphs or about how they were made; none needs a key.
 
 - I2266-1 — Name-slot first divergence. If the nine are a chancery series, the shared opening is the

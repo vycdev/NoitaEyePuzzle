@@ -190,6 +190,7 @@ five routes failed.
 | 67 | `https://eprints.soas.ac.uk/29385/1/10731480.pdf` | DNS did not resolve | not read |
 | 68 | `https://www.persee.fr/doc/anisl_0570-1716_2007_num_41_1_1611` and `/docAsPDF/…pdf` | 200 (abstract only) and HTTP 403 | skimmed, not counted |
 | 69 | `https://archive.org/advancedsearch.php` (Zeumer) and `https://archive.org/metadata/{formulaemerowingi00zeume, formulaee00zeume, formulaemerow00zeume}` | JSON, 0 hits; three empty metadata records | not read |
+| 70 | `https://orbi.uliege.be/bitstream/2268/59301/1/Bauden%202005%206578.pdf` (Bauden 2005, *Mamluk Era Documentary Studies*) | DNS did not resolve, twice, after the host had served row 55 | not read |
 
 ## Short quotations kept for checking (second continuation)
 
