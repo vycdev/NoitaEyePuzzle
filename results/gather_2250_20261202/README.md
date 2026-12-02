@@ -29,7 +29,7 @@ evidence for every quote in `notes/gather/GATHER_2250.md`, and 22 MB is far belo
 | `entwords.pdf` | Bentz & Alikaniotis, *Entropy* 19:275 (2017), journal version of S2250-7 | 6,967,572 | `0746fab157a6ae913e0ae91bfda3dc65312b2b50994446a612f6960f068cf8e4` |
 | `ohjepankki_tavutus.html` | Kotus Kielitoimiston ohjepankki, "Tavutus" | 147,300 | `98f9632f5ec3c6ea21db8ab73f3df1bf7e0e24071d29d51aadcfb732aa5b97e6` |
 | `is_pisin.html` | Ilta-Sanomat 30.1., longest Finnish word (Kotus) | 656,695 | `5f2554160ae4751b2f6c70a7c38ef360fd7f8118013dcbc991f081ba6ce9f867` |
-| `ottawa.pdf` | Chouinar, CSI4138 handout (IC table credited to Seberry) | 245,931 | `f68a68315caf35685b1abf1fd6b7979a517611e639ab4d076aef86206721622a` |
+| `ottawa.pdf` | J.-Y. Chouinard, CSI4138/CEG4394 notes (2002; IC table credited to Seberry) | 245,931 | `f68a68315caf35685b1abf1fd6b7979a517611e639ab4d076aef86206721622a` |
 | `visk11.html`, `visk12.html` | Iso suomen kielioppi §§11–12, Wayback `20241223224336` / `20241223224340` of `scripta.kotus.fi/visk/sisallys.php?p=11` / `=12` | 56,559 / 52,757 | `ad37ec50bda22ded3944bd644a44b74d9e2c3a0d424495d8741991c2d7b2d6ba` / `c6998527e43b8ee2fcb71d3ff3b14b2080cb84ecfd42ae99b887a366fcac9096` |
 
 Extraction for the PDFs (pymupdf, already installed in `~/eyeloop/venv`):
