@@ -94,3 +94,35 @@ pair costs linear in its gap — but the counting side is not: relabelled repeat
 case and their neighbours have exact random averages, yet no published formula gives the expected
 number of relabelled repeats in a random word, so the honest null for the eighteen windows still has
 to be derived rather than looked up.
+
+### Fifth sitting (2026-12-02 03:08 UTC onward): the periodicity abstract and the random-word template
+
+Two more documents were read as bodies-versus-abstracts: the Apostolico–Giancarlo periodicity abstract
+(S2240-55, both full texts refused again) and the random-word borders/periods abstract (S2240-56).
+Five information items follow (F2240-76..80) and three ideas (I2240-27..29); two of the earlier counts
+move: the step now holds 56 sources, 80 information items and 29 ideas, of which four candidates are
+marked already covered in whole or part.
+
+| ID | Idea | Predicts about the published glyphs | Rough cost |
+| --- | --- | --- | --- |
+| 2026-12-02 / Tier1 / I2240-27 | **Commutativity precondition for chaining two overlaps.** For each pair of recorded alignments that share a span, recover the two induced bijections from the aligned cells and test whether they commute; the parameterized Weak Periodicity Lemma is published only under that premise. | If the panel is one substituted source its overlapping maps commute; otherwise at least one label fails. **Partly already covered:** EYE_FACTS fact 34 settles noncommutation for the maximal survivor sets by another certificate, so the residue is only the overlapping-pair version, which no recorded step computes. | 45–60 min on stored windows, no solver |
+| 2026-12-02 / Tier1 / I2240-28 | **Period-set fingerprint above three letters.** Compute each window's full relabelled period set and ask whether any binary string of that length could realise it; the published result says a three-or-more-letter parameterized string need not. Use the yes/no as a feature. | A random 83-label window has almost no such periods, so a tame, binary-realizable set would be a designed signature and a wild set is the null. Never needs a key. | 1 h, `O(L²)` per 25–34-cell window |
+| 2026-12-02 / Tier1 / I2240-29 | **Derive the missing expected count.** Move the published exact random-word border derivation to the relabelling case by replacing the exact-match probability with the Bell-number relabelling probability, and report a first-moment estimate of relabelled borders per window of 25–34 cells. | Exact matching expects of order `1/σ` borders; the relabelled template must expect far more, and the size of the gap is the quantitative form of "relabelled repeats are cheap". Extends I2240-18/21 by supplying the period statistic rather than a pair count. | 3 h, derivation and a small table, no corpus count |
+
+Two-sentence summary for this sitting, to sit under the earlier one: the paper behind every
+"parameterized periodicity lemma" turns out to say that the lemma needs the two inducing renamings to
+commute, that no Fine–Wilf analogue survives even then, and that at three or more letters the period
+set of a relabelled string need not match any binary string's — which, read beside the record's
+noncommuting survivors, limits the chaining ideas rather than licensing them. The random-word border
+literature gives the exact-matching template and confirms, now by a directed search, that no published
+expected count exists for relabelled repeats, so the null for the eighteen windows must still be
+derived.
+
+Addendum to the fifth sitting (same sitting, two more bodies): the Holub–Shallit random-word paper
+(S2240-56) and an Osterkamp–Köppl slide deck on the extended parameterized BWT (S2240-57) add
+F2240-81..82 and I2240-30. Final counts for the whole step: **57 sources, 82 information items,
+30 ideas**, of which four candidates are marked already covered in whole or in part.
+
+| ID | Idea | Predicts about the published glyphs | Rough cost |
+| --- | --- | --- | --- |
+| 2026-12-02 / Tier1 / I2240-30 | **Rotation-normalised window comparison.** Re-encode each of the 18 windows with the rotation-commuting Hashimoto encoding and compare windows up to rotation as well as renaming; the ordinary `prev` encoding cannot see rotation at all. | If a copy was taken with a rotated start, some recorded pairs will match at a shifted start the prev-only comparison missed; otherwise the rotation-invariant panel equals the recorded one. | 40 min, `O(L)` per window on stored windows |

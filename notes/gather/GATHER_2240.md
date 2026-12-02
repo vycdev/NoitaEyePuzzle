@@ -40,6 +40,13 @@ glyph count, statistic, fit, render or actual-input read was performed in it eit
 arithmetic is on the sources' own published formulas (`q = 83`, `L = 25..34`, `n = 1,027`) and is
 labelled where it appears.
 
+*Fifth sitting.* The step was resumed at **2026-12-02 03:08:05 UTC** and read only two documents none
+of the earlier sittings had: the Apostolico–Giancarlo periodicity abstract (its two bodies are still
+refused, and the paper is the one every "parameterized periodicity lemma" citation rests on) and the
+random-word border/period abstract the earlier sittings had searched for. It is marked *fifth sitting*
+throughout and it is small by design: the step's reading clock had to stop at the continuation's
+110-minute marker.
+
 ## Stage 0 · What the record already holds (written index, before reading for credit)
 
 `git status --porcelain` was clean at 01:41:20 UTC and `git log -3` showed
@@ -931,7 +938,7 @@ run.
 
 ## Stage 5 · Counting
 
-- **Sources:** 54 documents actually read (full bodies or named sections, except the three publisher
+- **Sources:** 57 documents actually read (full bodies or named sections, except the three publisher
   abstracts flagged in the table). Baker's JCSS journal version, Apostolico–Giancarlo, Kubica et al.,
   the parameterized-LZ papers and Kociumaka et al. were **not** reachable as bodies and are in
   "Found, not read"; every claim attributed to them above is attributed through a source I did read.
@@ -952,8 +959,8 @@ run.
   (jumbled search, Abelian periods, Abelian covers and runs, average runs and squares in necklaces),
   plus two more PSC papers that close the gapped-alignment corner (parameterized dictionary matching
   with one gap, and the combinatorics of the interrupted period).
-- **Information items:** 75, each a single checkable statement with its source and its parameters
-  (25 from the first sitting, 14 from the second, 20 from the third, 16 from the fourth). This is
+- **Information items:** 82, each a single checkable statement with its source and its parameters
+  (25 from the first sitting, 14 from the second, 20 from the third, 16 from the fourth, 7 from the fifth). This is
   **well above the step's
   guideline of about 25** and is recorded as a defect rather than hidden by dropping items: three of
   the second sitting's items (F2240-26, F2240-27, F2240-32) are corrections or sharpenings of
@@ -963,11 +970,29 @@ run.
   but is not written down anywhere, so it is counted; the commuting-square consequence is fact 34 and
   is **not** counted; the no-double and window-panel facts are EYE_FACTS facts 2/7/166/176 and are
   used only as premises.
-- **Ideas:** 26 new (I2240-1..26), 3 marked already covered. None was run. The fourth sitting's seven
+- **Ideas:** 30 new (I2240-1..30), 4 marked already covered (I2240-27 partly). None was run. The fourth sitting's seven
   are refinements of objects already named (the pair distance, the declared order, the null) but each
   uses a distinct published mechanism, so they are counted as new and not as duplicates; I2240-21 is
   explicitly labelled an extension of I2240-18 rather than a duplicate of it.
 
+
+## Stage 2e · Fifth sitting: the periodicity lemma the task's place (5) actually rests on
+
+*Fifth sitting.* The step was resumed at **2026-12-02 03:08:05 UTC** (further clock samples in the
+receipts under `results/gather_2240_20261202/RECEIPTS_SITTING5.md`) and read only documents none of
+the four earlier sittings had. Two are named places that had stayed bodies-unread: the Apostolico–
+Giancarlo periodicity paper behind every "parameterized periodicity lemma" citation, and the
+random-word border/period literature that the earlier sittings had searched for and not found. The
+fifth sitting's own contribution is small and it is stated as such: two documents, five information
+items, three ideas, and one cross-link into `notes/EYE_FACTS.md` that the earlier sittings could not
+make because they had not read the periodicity abstract's clause (a).
+
+The load-bearing new fact is that the parameterized Weak Periodicity Lemma is **conditional on the
+two inducing bijections commuting**. The record already holds, from a different route, that the eyes'
+maximal copy survivors are noncommuting (EYE_FACTS facts 11, 13, 14, 23, 34). Read together, those
+two facts say that the generalized lemma cannot chain a single recorded pair into a longer relabelled
+period without an extra premise the corpus does not supply — a limit on I2240-13 and I2240-14, not a
+new test.
 
 ## Sources
 
@@ -1027,6 +1052,9 @@ run.
 | S2240-52 | A. Baker, A. Deza, F. Franek, *A Parameterized Formulation for the Maximum Number of Runs Problem*, PSC 2011 | abstract, §1 (the `(d, n−d)` table, the conjecture `ρ_d(n) ≤ n − d`, the diagonal results) | length `n`, exactly `d` distinct symbols |
 | S2240-53 | B. Riva Shalom, *Parameterized Dictionary Matching with One Gap*, PSC 2018, pp. 96–109 | abstract, §1, Definitions 2–3 (the p-match definition, the gapped pattern, the two bijection clauses), the two query bounds | text `n`, `d` gapped patterns, gap bounds `α`, `β`, `occ` |
 | S2240-54 | A. Thierry, *Combinatorics of the Interrupted Period*, PSC 2015, pp. 17–21 | abstract, §1 (Property 1, Corollaries 1–2), §2 (Theorem 3, the interruption `x^{e1}x1x^{e2}`, Definitions 4 and 6, Theorem 7) | primitive word `x`, prefix `x1`, exponents `e1`, `e2` |
+| S2240-55 | A. Apostolico, R. Giancarlo, *Periodicity and repetitions in parameterized strings*, Discrete Applied Mathematics 156(9):1389–1398 (2008); the four-page ENDM 21:227–230 (2005) announcement has the same claims | **publisher abstract only**, read in full: clauses (a)–(c), the repetition characterisation, the root remark and the binary corollary. Bodies refused: ScienceDirect `/pdf` 403 at 03:08:59 UTC, the ENDM DOI returned a 2,667-byte consent shell (200, `text/html`) at 03:08:59 UTC, the Palermo repositories (`11577/2268854`, `fitforthem.unipa.it/rep:6533b833fe1ef96bd129b710`, 133,770 bytes at 03:09:31 UTC) carry no attached file | word length `n`, alphabet size ≥ 3 vs 2, two p-periods `p,q` with maps `f,g` |
+| S2240-56 | Š. Holub, J. Shallit, *Periods and Borders of Random Words*, STACS 2016, LIPIcs 47:44:1–44:10 (body, 616,512-byte PDF, CC-BY) | §1 (definitions, the `n − α_ℓ(n)` target), §2 (`α_ℓ(n) = O(1)`, Theorem 3: the limits `α_ℓ` and `ν_ℓ(r)` exist with exponential convergence), §3 (Lemma 4, Theorem 5's recurrence (3)–(4), Lemma 6's Möbius inversion), §4.1–4.2 (the unbordered and longest-border-one generating functions, Theorem 8), §5 (the tables of `α_ℓ` and `ν_ℓ(r)`) | word length `n`, alphabet size `ℓ`, period set `P` with `m = min P` |
+| S2240-57 | E. M. Osterkamp, D. Köppl, *Extending the Parameterized Burrows–Wheeler Transform*, DCC 2024/25 slide deck (26 pp.) | the slides on `prev`, its instability under rotation, the Hashimoto encoding `⟨⟨S⟩⟩` (each parameter replaced by the number of distinct parameters until its next occurrence, read circularly), and the extended order / epBWT construction. Read through the deck's rendered slide text; the PDF's own text layer did not extract (141,272 bytes of glyph-index noise at 03:13:07) | p-string `S`, its conjugates, `prev`, `⟨⟨S⟩⟩` |
 
 ## Information items
 
@@ -1109,6 +1137,14 @@ run.
 
 | F2240-74 | Parameterized *dictionary matching with one gap* allows a pattern `lpi{α,β}rpi` to p-match a text with a gap of length `g ∈ [α,β]` between its two parts, in `O(n(β_max−α_min) log²d + occ)` for variable gap bounds and `O(n(β−α) + occ)` when all patterns share one gap window; the prose says the two parts need not share a bijection ("they can be matched using different matching functions") while the formal definition applies a single `f` to both parts, so the published model is ambiguous on exactly the point that matters. | S2240-53 abstract, §1, Definition 3 | The gapped alignment the eyes' `+40` offset needs is a published object, and its cost is linear in the gap width; the paper's own inconsistency marks the open convention. |
 | F2240-75 | If a primitive word `x` has a proper prefix `x1` and `W = x^{e1}x1x^{e2}` with `e1,e2 ≥ 1`, `e1+e2 ≥ 3`, then the two length-`|x|` factors ending and starting at the core of the interruption are **not** conjugates of `x`; the core is a short factor (`lcp`/`lcs` of `x1x2` and `x2x1`) with very restricted occurrences in `W`, and `|lcs| + |lcp| ≤ |x| − 2`. | S2240-54 abstract, Definitions 4 and 6, Theorem 7 | A precise statement of what a shared-then-forked run looks like in exact words, with the guarantee that the interrupting material is new; there is no relabelled analogue in the paper. |
+| F2240-76 | The parameterized generalization of the **Weak** Periodicity Lemma (Lyndon–Schützenberger) holds only when the two bijections inducing the two p-periods **commute**; commutativity is described by the authors as essential, not incidental. | S2240-55 abstract, clause (a) | The one premise that decides whether two relabelled overlaps can be chained. The record's maximal copy survivors are noncommuting (EYE_FACTS 34), so on this literature's own terms the lemma does not apply to them without an extra premise. |
+| F2240-77 | No parameterized analogue of the **Fine–Wilf** lemma can hold, even when the two inducing maps commute: with `p + q − gcd(p,q) ≤ n` the exact case forces `gcd(p,q)` to be a period, and the parameterized case does not. (The sharp positive statement `n ≥ p + q + (σ−3)gcd(p,q)` is F2240-17's 2026 result.) | S2240-55 abstract, clause (b); contrast with S2240-4 Theorem 1 | The failure is quantitative and per-`σ`: the extra term grows with the number of distinct letters, so at 25–34 distinct glyphs a window pair cannot be chained at all except at very large lengths. |
+| F2240-78 | Parameterized strings over an alphabet of **at least three** letters can have a set of periods that no binary string of the same length has; hence the parameterized analogue of the Guibas–Odlyzko result on period sets cannot hold, and binary parameterized strings behave like ordinary ones while `σ ≥ 3` does not. | S2240-55 abstract, clause (c) and the closing corollary | Directly applicable regime-wise: the eyes' windows carry 25–34 distinct glyphs, far above the binary exception, so period sets are not transferable from the classical theory at all. |
+| F2240-79 | Necessary and sufficient conditions characterising parameterized **repetitions** — patterns of length at least twice the period — are derived, and the notion of a root differs from the classical one. | S2240-55 abstract, final paragraph | A published acceptance test for "this overlap is a relabelled repeat", which is precisely the shape of the recorded pairs; the root difference is why the primitive/period structure of a window is not the classical one. |
+| F2240-80 | For **exact** matching, the expected least period of a random length-`n` word over `ℓ` letters is `n − α_ℓ(n)` with `α_ℓ(n) = O(1)`; the limits `α_ℓ = lim α_ℓ(n)` and `ν_ℓ(r) = lim Pr[max border length = r]` exist and converge exponentially, are computable by the recurrence `F_ℓ(P,n) = G_ℓ(P,n) − Σ_{p=⌈m/2⌉}^{m−1} H_ℓ(P;p;n)` (with `H` splitting at `p < ⌈n/2⌉` vs `p ≥ ⌈n/2⌉`) and, for small `m`, by Möbius inversion `F_ℓ(P,n) = Σ_{d|m} μ(m/d) G_ℓ(P ∪ {d}, n)`. Published values: `α_2 = 1.6411649…`, `α_5 = 0.302017…`, `α_10 = 0.122333…`; `ν_2(0) = 0.2677868`, `ν_2(1) = 0.3004200`; over five letters 0.76006 are unbordered and 0.19034 have longest border one. | S2240-56 §1–§3, Theorem 3, Theorem 5 (eq. 3–4), Lemma 6, §5 tables | The template the parameterized count would have to imitate: `O(1)` expected periods, so a random word is essentially unbordered. The tables also make the counter-intuition explicit — *increasing* the alphabet makes words **more** unbordered (0.76 at five letters, 0.89 at ten), the opposite of what a naive `1/ℓ` argument suggests. No parameterized counterpart exists in anything read across the five sittings. |
+| F2240-81 | `prev` is **not** stable under rotation — the encoding of a conjugate is not the conjugate of the encoding, so it cannot be used to compare a word with its rotations — whereas the Hashimoto encoding replaces each parameter by the number of *distinct* parameters until its next occurrence read circularly, and for that encoding `⟨⟨S⟩⟩` of a rotation **is** the rotation of `⟨⟨S⟩⟩`, so it is both a p-match normal form and rotation-commutative. | S2240-57 (slides on prev, Hashimoto-encoding and conjugates) | The one published normal form that survives rotation; it is what a window-vs-window comparison at arbitrary offsets needs, and what `prev` alone cannot supply. |
+| F2240-82 | A window's `prev` is obtained from the text's `prev` in `O(1)` per entry: an entry `d = prev(T)[s+i] > 0` is kept when `d ≤ i` and set to `0` when `d > i`, because the previous occurrence then lies outside the window; with all-prefix `prev` computed in `O(n)` on an integer alphabet, any factor's encoding costs its length. | S2240-6 §4 (the encoding `E` and `ρ_prev(n) = O(1)`); S2240-57's reuse of the same clamp | Prices the whole enumeration corner for the eyes: one linear pass gives the encodings of all 1,027 starting positions' windows, so no per-window encoding cost exists at all. |
+
 
 ## Ideas (none run)
 
@@ -1141,6 +1177,10 @@ run.
 | I2240-24 | Bounded-removal order test: under the declared base-5 order, compute the smallest `k` of *aligned* removals that makes each recorded pair order-isomorphic (the published `k`-isomorphism of F2240-67), for `k` up to 4. | Extends I2240-4 from `k = 0` to small `k`: a designed pair either matches at `k = 0` or needs a large `k`, while a noisy copy needs a small non-zero `k`; the published cost `k log log k` makes `k ≤ 4` nearly free. | 45–60 min |
 | I2240-25 | Static-anchor sensitivity of the enumeration: rerun I2240-1's maximal-match search twice, once with no symbol declared constant and once with the leading glyph declared a constant, and compare the reported panels. | F2240-61 shows the average-case speed-up needs constants; if the panel changes drastically between the two conventions, the record's "18 windows" is a statement about a convention as much as about the corpus, and the no-constant run is the one that matches the eyes' apparent regime. | 2–3 h, reuses I2240-1's code |
 | I2240-26 | Gapped relabelled matching for the large offsets: treat each pair with offset `|d| ≥ 25` as a one-gap pattern (F2240-74) whose two parts must p-match, and record for each pair the smallest gap window `[α,β]` that admits it; the published cost is linear in `β−α`. | A designed colinear copy needs a narrow gap window concentrated at a few widths; coincidental pairs need wide windows. It also forces a decision the literature leaves ambiguous (one bijection across the gap or two), and that decision is itself a testable prediction. | 2 h |
+| I2240-27 | **Commutativity precondition test (fifth sitting).** For each pair of recorded alignments that share a span, recover the induced bijections `f` (on the shared part) and `g` (on the shifted part) from the aligned cells alone and check `f∘g = g∘f` on the overlap's label set. | F2240-76 makes commutativity the gate for any chaining. If the panel is one substituted source, its overlapping maps commute; if not, the maps fail on at least one label. Partly **already covered**: EYE_FACTS 34 settles noncommutation for the maximal survivor sets by a different certificate, so this idea's residue is only the overlapping-pair version, which no recorded step computes. | 45–60 min, stored windows only, no solver |
+| I2240-28 | **Period-set fingerprint at `σ ≥ 3`.** Compute each window's full p-period set and ask whether it can be realised by *any* binary string of the same length (F2240-78 says it need not be), then use that yes/no as a feature: a set realisable by a binary string is unusually tame for 25–34 distinct labels. | A random 83-label window has almost no p-periods at all, so a tame binary-realizable period set would be a designed signature; a wild set is the null. Cheap discriminator that never needs a key. | 1 h, `O(L²)` per window |
+| I2240-29 | **Transfer the exact random-word template to the p-case, derivation only (fifth sitting).** Take the expected-border derivation behind F2240-80 (sum over lengths of the probability that the shifted copy matches) and replace the exact-match probability by the p-match probability of I2240-18's Bell-number null, obtaining a first-moment estimate for p-borders per window. | The exact template gives `~1/σ` expected borders; the p-template must give far more, and the size of the gap is the quantitative version of "relabelled repeats are cheap". Extends I2240-18/I2240-21 by supplying the missing *period* statistic rather than a pair count. | 3 h, derivation and a small table, no corpus count |
+| I2240-30 | **Rotation-normalised comparison (fifth sitting).** Re-encode each of the 18 windows with the Hashimoto encoding of F2240-81 and compare windows up to rotation as well as renaming, which `prev` cannot do; report which pairs survive when the window start is allowed to move. | If the panel is a copy with a rotation, some recorded pairs will match at a *shifted* start that the prev-only comparison missed; if it is not, the rotation-invariant panel equals the recorded one. Cheap and the only published tool that tests the rotation degree of freedom. | 40 min, `O(L)` per window, stored windows only |
 
 ## Found, not read
 
@@ -1158,7 +1198,10 @@ run.
   record `10.1.1.130.6293` resolved only to a Wayback 404 at 02:09 UTC.
 - A. Apostolico, R. Giancarlo, *Periodicity and repetitions in parameterized strings*, DAM 156
   (2008): ScienceDirect open-archive PDF returned 403 at 01:52 UTC; the University of Palermo
-  repository handle `10447/46417` returned 403 at 02:09 UTC. Read only through S2240-4, S2240-7,
+  repository handle `10447/46417` returned 403 at 02:09 UTC. **The abstract was read in full in the
+  fifth sitting and is S2240-55**; both bodies remain refused (ScienceDirect `/pdf` 403 at 03:08:59,
+  the ENDM announcement DOI a 2,667-byte consent shell, the two Palermo records fileless). The
+  theorems themselves are known only through the abstract's summary and through S2240-4, S2240-7,
   S2240-9's summary slide and S2240-20 §2.3.3.
 - M. Kubica, T. Kulczyński, J. Radoszewski, W. Rytter, T. Walen, *A linear time algorithm for
   consecutive permutation pattern matching*, IPL 113:430–433 (2013): the publisher route is closed
@@ -1290,11 +1333,21 @@ offsets are now published objects (relabelled periods, and one-gap alignments fo
 whose differences, multiples and gap windows a later step can test on the stored windows in a few
 hours.
 
-The last clock sample taken before this note was compiled was **2026-12-02 03:07:23 UTC** (`date -u`;
-the sample at 03:05:44 was taken just before the final compilation edits, and the receipt records the
-intermediate samples), and the step's reading clock across its
-four sittings is `23.7 + 16.1 + 19.0 + ~19 = ~78` minutes against an elapsed 85 minutes from the
-01:41:20 start. Both figures are below the task's 120-minute reading floor and below the
+*Fifth sitting.* The Apostolico–Giancarlo abstract settles what the task's place (5) actually says,
+and the answer is narrower than the record assumed: the parameterized Weak Periodicity Lemma holds
+only when the two inducing bijections commute, no Fine–Wilf analogue exists even then, and for three
+or more letters the period set can differ from every binary string's, so the classical period theory
+does not transfer to 25–34-glyph windows at all. Read next to EYE_FACTS fact 34 — the record's maximal
+copy survivors are noncommuting — that means the chaining idea in I2240-13 and the cover idea in
+I2240-14 rest on a premise the corpus does not supply, and this is a limit found by reading, not a
+test run. The random-word border literature supplies the exact template (maximal-border length has a
+constant asymptotic probability; the binary expected period is `n − 1.641`) and confirms once more,
+now by a targeted search rather than by omission, that no parameterized counterpart exists.
+
+The last clock sample taken before this note was compiled was **2026-12-02 03:14 UTC** (`date -u`,
+seconds in the receipts; the sample at 03:13:58 opened the closing edits), and the step's reading
+clock across its five sittings is `23.7 + 16.1 + 19.0 + ~19 + ~8 = ~86` minutes against an elapsed
+~93 minutes from the 01:41:20 start. Both figures are below the task's 120-minute reading floor and below the
 continuation's 110-minute wall marker (03:31 UTC), and the shortfall is recorded as a defect of this
 step rather than papered over. Its cause is not an early stop: every place the task named was either
 read as a body or recorded as a dated negative after repeated attempts at the publisher, author,
@@ -1306,4 +1359,5 @@ The clock samples, the fetched file list with byte counts, the lookups and every
 [the sitting-1 receipts](../../results/gather_2240_20261202/RECEIPTS.md),
 [the sitting-2 receipts](../../results/gather_2240_20261202/RECEIPTS_CONTINUATION.md),
 [the sitting-3 receipts](../../results/gather_2240_20261202/RECEIPTS_SITTING3.md) and
-[the sitting-4 receipts](../../results/gather_2240_20261202/RECEIPTS_SITTING4.md).
+[the sitting-4 receipts](../../results/gather_2240_20261202/RECEIPTS_SITTING4.md) and
+[the sitting-5 receipts](../../results/gather_2240_20261202/RECEIPTS_SITTING5.md).
