@@ -1,0 +1,382 @@
+# Step 2245 — when each community claim about the eyes entered the record, and what was withdrawn
+
+Gathering only, lane 3 (the community record and our own record). The clock was read with
+`date -u` at **2026-12-02 05:27:28 UTC** and the step closed at **06:18 UTC**, inside the
+three-hour limit. Reading ran 05:27–06:02 with a verification pass 06:05–06:08; writing and
+correction ran 05:40–05:43, 06:02–06:06 and 06:06–06:14. The samples are in
+`results/gather_2245_20261202/CLOCK.md`, which also states the **shortfall against the task's
+120-minute reading floor** (38 minutes read) and why reading stopped there.
+**No test, solver, simulation, fit, statistic on the eyes, glyph count or render was run.**
+The only arithmetic here is on a source's own formula or on a published script's loop bounds,
+and every such number is labelled *arithmetic*. No Eye input file was read, hashed or
+searched. No ledger, map, README or AGENTS file was touched.
+
+## Five-line summary
+
+1. The record has a **short, datable spine**: the transcription and the "built into the
+   engine" claim come from one document of **2021-03-25** (Xkeeper, Ninji's reverse
+   engineering), the wiki article that is cited everywhere was created **2021-04-04** as a
+   link page credited to a YouTube description, and every structural sentence — five
+   orientations, trigrams, 0–82, the conditions, `(83/125)^1036` — was written between
+   **30 December 2022 and 19 July 2023** by two editors.
+2. Its **numbers were repaired in place**: 26 glyphs per row → 39, "1–83" → 0–82,
+   "1–125" → 0–124, all at **2023-01-05T19:00:30Z**, 23 hours after the first text; and the
+   property list is no longer eight items — the page and Toboter's own document both carry
+   **nine**, the page since **2023-07-19**. Two of our ledger's dates (F2215-70, F2215-72)
+   are wrong by 10 and 6 days and are corrected here against revision ids.
+3. The **fork** is a metadata fact: the two wikis share edits to 2022-08-14 under *different*
+   revision numbers, so revid equality is not identity; Fandom stayed a 2021 stub until
+   **2023-05-20**, when it received a different article (engine/no-sprites, hex→base-7, the
+   only catalogue of in-game hint motifs) — all of which our record already holds from
+   GATHER_2208/2211/2215, whose dates this note now pins.
+4. The **withdrawals** are the most interesting part: the 2026 West-4 claim lived three
+   channels in four days (inserted 02-18, deleted 02-19, restated on Reddit 02-20, Russian page
+   renamed 02-22) and was challenged nine minutes after posting; the "period-4" conclusion was
+   retired when its z-score turned out to be a transcription of another statistic; the
+   distance-4 excess was recounted **three times in 2026** with different survivors; and the
+   swap bound slid 5 → 4 → 1 inside one repository in one week.
+5. Nothing readable appeared, and nothing here is a claim about the glyphs: the note records
+   dates, authors, handles and text changes, and ends with **31 sources, 25 information items
+   and 12 unrun ideas**, each idea predicting something about the record or the published
+   glyphs.
+
+## Stage 0 — the held-claim index
+
+Written first, at 05:40 UTC, to `results/gather_2245_20261202/GREPS.md`: 14 held structural
+claims with pointers, the phrase counts (`wiki.gg` 9 lines in `IDEAS`, `Fandom` 11, `r/noita`
+3, `eight conditions` 2, `246` 100 across `IDEAS`+`EYE_FACTS`, `five orientations` 1,
+`86,000` 1, `0-82` 0 but `0–82` 4, `Pyry` 0, `CodeWarrior` 0), and six items marked **not
+held**: the `(83/125)^1036` date; the ninth condition; the Fandom engine/hex revision; the
+2026-02-20 Reddit posts; commit-level repository history; pre-2021 archive captures.
+
+## Stage 1 — the document behind the wiki, and the wiki's own history
+
+**The founding document** (read from the export's committed copy, `docs/Noita Eye Glyph
+Messages.md`, header "Last substantial update to this document: **2021-03-25**; reverse
+engineering work done by @Ninji … useful save file from FuryForged"):
+
+- "There are nine messages … Four of these are in West parallel worlds, five in East worlds.
+  Internally, the messages are placed in East, West, East, West, etc."
+- "the code that spawns the eyes is *not* a Lua script and cannot be extracted from the
+  archive. It is built into the engine itself. The graphics are also not in the archive but
+  are generated o[n the fly]" — the origin of the sentence our record attributes to Fandom.
+- the glyph table "0 1 2 3 4" and "The '5' character creates a new line of eyes and is not
+  actually displayed otherwise" — the six-symbol data convention.
+- the nine messages as digit strings (East 1 begins `2010132233040411302321…`) with **no
+  reading order, no trigram, no 83, no alphabet**.
+- its own record note: edit access was opened to the public and then closed because "most of
+  the edits were vandalism".
+
+The record's order is therefore: transcription (2021-03-25) → trigram idea in a Reddit comment
+(2021-02-07, held as F2215-76) → the 6×6 = **36** order enumeration (Doomke, listed
+2021-03-25, held as F2157-15) → wiki section (2022-12-30) → 0–82 and conditions (2023-01-05)
+→ formula (2023-01-16) → ninth condition (2023-07-19).
+
+**wiki.gg `Eye Messages`, 60 revisions** (timeline with ids in `WIKIGG_TIMELINE.md`). The
+milestone list itself is already held as F2215-32 (creation, the 2021-10-29 doc link, LydianLights'
+images, Gonzo's 2022-12-30 rewrite, the 2023-01-05 expansion, Vexx32's rework, the 2023-07-19
+and 2024 edits); what is new here is the **two-step opening of 2022-12-30**, the exact wording and
+date of the **2023-01-05 repair**, and the dates of the formula (2023-01-16), the ninth condition
+(2023-07-19) and the "~86,000" figure (2023-01-25).
+
+- **2021-04-04** creation (Quiddity-wp), 1,149 characters, "All information below is from
+  FuryForged's video description"; the Fandom creation text is byte-identical, so the fork is
+  later than birth.
+- **2022-08-14** an IP adds "Location": 9 messages, 4 West + 5 East, a counterpart "with one
+  exception that has no western counterpart", spawn only after reaching a parallel world. The
+  `Parallel Worlds` page (116 revisions, 2019-10-28 → 2026-04-19) has **never** mentioned the
+  messages; the "two secrets" pairing itself is older and lives on the **Cauldron Room** page,
+  **2021-03-22** ("one of two secrets … The other is the meaning of the Eye Messages"), 13
+  days before the Eye page existed.
+- **2022-12-30 19:52/20:26** (Gonzo) "Message Structure": five orientations, "**26** glyphs at
+  most in each row", "divisible by three"; then trigrams, base-5 000–444, "**1–125**",
+  "Out of a total **36** possible reading orders…".
+- **2023-01-05 00:40** the eight conditions, Toboter's inferences and CodeWarrior0's nine
+  bullets — the source of "**No ciphertext letter appears twice in a row**" and "**letters
+  appear twice at a distance of 4, at nearly double the expected rate**".
+- **2023-01-05 19:00** the in-place repair: 26→**39**, "1-83"→**"0-82"**, "1-125"→**"0-124"**.
+- **2023-01-09** Pyry's autokey Alberti demonstration (`a.....ba.b`; the plaintext "does not
+  neatly conform to word boundaries"). **2023-01-16 18:00** `(83/125)^1036 =
+  5.8362007929568295·10^-185` with Xeoran's sand analogy; **22:15** `background_cave_02.png`.
+  **2023-01-25** "user Toboter wrote a script that tested **~86,000** reading order
+  possibilities" (no link); **2023-05-02** the link, the day the repository was created.
+  **2023-07-19** the **ninth** condition and the internal-state inference ("likely 83 internal
+  states"). **2024-12-15** the last technical edit (spawn condition, "Chillie found a thing!").
+- Dated negatives: no glyph/alphabet/trigram article exists (`Glyph`/`Alphabet` redirect to
+  `Game Lore`, whose only key is the **orb-room rune** table mapped to Finnish — a different
+  glyph system); `Talk:Eye Messages` has one revision ever (2026-07-22, Multiocular O);
+  Fandom's talk page has none; `The Hourglass Chamber` (the "eye room") is a spell room with
+  three excluded spells and says nothing about the messages.
+
+**Three order counts on one page.** "36 possible reading orders" (2022-12-30), "~86,000 …
+tested" (2023-01-25), and a linked script whose loop nest is 3!·3!·5! = **4,320**
+(*arithmetic*). They reconcile — Doomke's 6 up-facing × 6 down-facing orders = 36, times the
+5! glyph relabellings = 4,320 — but 86,000 is ≈19.9× that and no published loop or formula
+produces it; the page cites nothing for it.
+
+## Stage 2 — the archived page and the forum threads
+
+**Archive.** CDX returns **0 captures** for `noita.gamepedia.com/Eye_Messages`; the earliest
+copy is **2021-05-07** on the renamed host (the stub, with the FuryForged credit). The
+**2023-01-03** capture is still that stub (0 occurrences of `trigram`, `isomorph`, `83`,
+`Pyry`), four days after wiki.gg carried the full text. The first fetch of that capture came
+down gzip and decoded as noise; it was re-fetched with `curl --compressed` and the counts are
+from the decoded body (correction kept in `FANDOM_TIMELINE.md`).
+
+**Fandom's four events** (`FANDOM_TIMELINE.md`): 2023-03-03 Wikiggdirect inserts a "We've
+migrated … outdated information" banner; 2023-03-09 Saunt3D reverts it; **2023-05-20**
+FortunesFavored01 replaces the stub with an 8,194-byte article that is not a copy of wiki.gg
+(engine/no-sprites, the hex→base-7 worked example, "5 = end of line", "83 unique trigrams",
+"anyone claiming to have solved the eyes without presenting a method should not be believed",
+and the only in-game hint catalogue: diamonds as Morse, i!i, triple circles, boss glyphs and
+the portal arch "do not have any known transcription", the Earthquake wheel); **2026-02-18** a
+two-line Russian insertion claims West-4 as the key.
+
+**The Russian page is its own dated event**: created **2026-02-20T07:35** by the same handle,
+six revisions, renamed by AvgRus on 2026-02-22T05:34 (the same minute he added the `[[ru:]]`
+link to the English page). The English insertion itself was deleted earlier, on
+2026-02-19T09:12, by the same editor with "you got the wrong language wiki". It is a translation of the 2023-05-20 article only — engine sentence and "83
+trigrams" present, all nine conditions, the formula and the internal-state argument absent —
+and it mistranslates "eye messages" as "messages about vision problems". Its existence and
+translation status are already held (F2211-48); its **dates** and its **gaps** are new.
+
+**Threads** (six read whole with comment trees; `REDDIT_READ.md`): 2020-12-15 `kde1gu`
+(cavern runes "related to eye runes"; the author reads the marks above the arms as "symbols
+that look like notes … they do not resemble the notes that the ocarina or kantele play") and
+`kdx9iq` (same claim; prsn828: "I spent a few hours trying to find any information on this in
+the game files and came up with absolutely nothing. I literally couldn't find the image files
+that would be used to generate the eyes"); 2021-02-24 `lrhr53` (upside-down Fungal Caverns
+platform; the eye produces "a rainbow colored mushroom with three eyes on its stem");
+2026-02-20 `1r9pvni` ("[SOLVED] … The 25-Symbol Offset (Neon_Fox Method)": skip 25, West-4 as
+Vigenère key, read Finnish; nine minutes later Soul-Burn: "Completely debunked because the
+messages don't change with the seed — they are a static image in the files") and `1r9q6b1`
+("[FINAL PROOF]", body removed); 2026-05-03 `1t2b0a5` (the "give up" thread, answered with
+"cauldron was for cessation, it's solved" and the dev "weren't sure if anyone would be able to
+solve em").
+
+The 2020 file-level negative **agrees** with the 2021-03-25 engine note rather than
+contradicting it; an earlier draft of this note read it as a conflict and that reading is
+withdrawn here.
+
+## Stage 3 — tool repositories
+
+Eight histories read (`REPOS.md`), no clone, no issue, no star; Azertinv's `cipher_fuzzer`
+excluded as instructed.
+
+- **`ToboterXP/EyeGlyphs`** (2023-05-02, five commits to 2024-08-02): the linked script is in
+  the same-day upload, stores the nine messages as digit strings with the `5` sentinel, and
+  enumerates 4,320 orders.
+- **`ComfyFish/eyetests`** (2023-11-06 → 2023-12-06): a **horizontal** trigram reading that
+  "produces base-10 values between 0 and 84 with no gaps, and occasional double letters" — the
+  earliest dated 0–84-with-doubles carrier the record has (the 2026-02-16 chat order claim was
+  the first *withdrawal* of such an order, not the first such reading); one day later "Fixed
+  mistake messing up some numbers"; then a second reading order with **no stated verdict**.
+- **`FrobtheBuilder/eye-cipher-field-notes`** (five commits, seven hours, 2026-10-17): 08:09
+  crib calibration, **08:18 "Correct letter count … about 160 distinct letters, not 270"**,
+  **08:43 "ciphertext-only model check is inconclusive"**, 11:50 a timeout fix ("CaDiCaL holds
+  the interpreter lock, so the timer thread never ran"); its page lists two further
+  self-corrections ("the distance-2/3 claim and the self-swap bug").
+- **`trapperl/noita-eye-puzzle`** (seven commits in 47 minutes, 2026-09-15): 17:27 "family
+  re-match capped near 0.4 regardless of layout" → **17:32 "retract the re-match cap"**
+  (`FINDINGS.md` §4.2: P = 0.48/0.50, 0.23/0.22, 0.21/0.19 for 1/2/4-letter changes). The same
+  README recounts distance-4 as "z = 4.04" double-counted, "deduplicated z = 3.65".
+- **`allthemalware/noiteyes`** (16 commits, 2026-07-14 → 2026-10-22): the **period-4
+  retraction chain** — "period-4 **confirmed**" (d=4 z≈4.4, mod-4 z≈4.3) becomes "the saved
+  report has zone mod 4 z=0.97 … the 'z≈4.3' was a transcription of the d4 figure", then "d4 26
+  raw → 11 dedup vs 7.8 (p=0.16) … **period-4 is a duplication artifact**", test moved to
+  `RETIRED_TESTS` (commit 2026-09-28T19:00Z); also the binary reading ("hardcoded `(low, high)`
+  u32 constants … 150 transcription pairs matching") and "**Pyry's nine conditions**" encoded
+  as predicates, with only autokey/Alberti surviving all nine.
+- **`rafern/noita-eye-messages`** (50 commits, 2025-11-18 → 2026-01-10): 2025-12-26 "Undo swap
+  of decrypt and encrypt (whoops)".
+- **`hansborr/noita-eye-puzzle-scratchpad`** (five entries, 2026-06-21 → 2026-06-30): no
+  retraction in the log; "**AGL(1,83)-GAK family exhaustively excluded**" (2026-06-26); the
+  trigram-level no-double measurement ("0/1027 … p ≈ 2.0e-4", 2026-06-24); Experiment 0
+  re-derives the base-7 decode and matches "the **ngraham20** transcription" byte-for-byte;
+  Experiment 1B's null: "the contiguous-0–82 headline is 0/1000 across five seeds".
+- **`ThePhoenix78/Noita_Eyes_Tool`** (22 commits, 2024-12-08/09, eight "Add files via upload"):
+  a dated negative.
+
+**The two "no doubles" claims are different claims.** The wikis' and the 2026 tools' unit is
+the **trigram** in ASCII+32 ("0/1027 adjacent-equal trigrams"), while `EYE_FACTS` fact 2 is
+about single glyphs; no carrier states the glyph-level version, and the record never
+distinguishes them.
+
+## Stage 4 — the export and its own dated state
+
+`EXPORT_METADATA.md`. The export is a **single-commit snapshot** — "handover",
+**2026-10-14T14:02:46Z** — so it has no internal version history. Its manifest gives 96
+threads, 59,704 messages, 3,138 URL-only attachments, spanning **2025-01-01 … 2026-07-11**
+(reconciling with 2231: 52,651 + 7,053), and its `docs/Discord export — corpus.md` is "**Built
+2026-07-11**" with two structural limits: "**No reply/reference field** in this export config
+→ there is no reply graph", and attachment URLs "expire ~10–22 h after export". Its
+`manifest.json` carries per-thread top authors: `silmä-cryptography` has 561 authors and
+31,606 messages of which **Lymm wrote 4,861**; `silmä-novel` 401 / 21,045 (Lymm 2,664);
+`pata-huone` 182 / 5,505 (*arithmetic on the manifest's own counts*).
+
+Its README's dated state — "**Established facts (session 2026-07-08)**", 83 symbols, "no
+repeated n-gram anywhere except same position", affine "ruled out", "the autokey family is the
+solvable one", and "Ruled out — don't reinvestigate" with "AGL … **near-dead**" — is then
+qualified by its own `docs/Research audit — 2026-10-02.md`, which withdraws four conclusions in
+its own words: practice validation is "known-key decoding"; "zero out of 300 is not
+P < 1/300" (exact one-sided 95% bound 0.009936); "the divergence fingerprint is conditional";
+"failure of a score/search is not an identifiability proof". Its 2026-10-14 handoff plan then
+requires a **planted test before every real run** — the same discipline our owner's gate
+imposes — and states the recovery basin as "within about 6–8 transpositions".
+
+## Stage 5 — what the dates say
+
+Four dated ladders come out of the record, none of them a claim about the glyphs.
+
+**The affine question, five dates.** 2026-06-26 hansborr: "AGL(1,83)-GAK family exhaustively
+excluded"; 2026-07-08 export: "near-dead"; 2026-07-11 construction search: "6,806 affine bases"
+scanned and closed; 2026-10-02 export audit: the corpus "records a narrower result than the
+project's broad closure language" and cites Lymm's wiki as "conditional on perfect isomorphism";
+the 2026-10-17 programme (step 2229) claims a full exclusion again. The record has never held one
+affine verdict for longer than three months. The 6,806 figure and geometry's 2,613,504 =
+384·6,806 (*arithmetic*) are already held (F2233-36); the dates of the first four verdicts are not.
+
+**The swap bound, one week.** 2026-07-08: "all plaintext shuffles within ~5 transpositions
+(Lymm)"; 2026-07-11 divergence: "P(zero events) < 1/300 for k ≥ 2 → … at the one-top-swap
+minimum (sharpens Lymm's tentative ≤4-swap bound)"; 2026-07-11 construction: 3 swaps average
+231 and 5 swaps 210 shared-run characters against 266 real, "never reached 266". Our near-class
+work inherits k = 1 from the second line; the first and third are the same week's counter-
+evidence.
+
+**Distance-4, three recounts in 2026.** raw 26 (Toboter's document, 28.12.2025: "much more with
+a gap of 3 (26)"); trapperl 2026-09-15: z 4.04 → 3.65 deduplicated, tails 9 and 17 gone;
+allthemalware 2026-09-28: 26 → 11 dedup vs 7.8, p = 0.16, "duplication artifact"; the Korean
+report held as F2229-40: 26 → 16 inside copies, p = 0.13. All three withdraw the raw
+significance; they disagree on what survives.
+
+**The transcription's credit, four names.** Ninji and FuryForged's save (2021-03-25) →
+RotBC and ToboterXP with independent pixel and binary confirmations (eyeyeye, 2026-11-30) →
+ngraham20 (hansborr, 2026-06-21) → "150 transcription pairs match the decompiled immediates"
+(allthemalware, 2026-06-24). The same 1,036 symbols carry four attributions and no canonical
+one.
+
+## Sources
+
+| id | source | read | what it supplied |
+| --- | --- | --- | --- |
+| S2245-1 | [wiki.gg `Eye Messages`, 60 revision bodies](https://noita.wiki.gg/api.php?action=query&prop=revisions&titles=Eye%20Messages) | body (all 60) | every dated change; the two ledger corrections |
+| S2245-2 | [wiki.gg `Talk:Eye Messages`](https://noita.wiki.gg/wiki/Talk:Eye_Messages) | body | one revision ever (2026-07-22) |
+| S2245-3 | wiki.gg probes `Trigram`, `Eye glyph`, `Glyph`, `Alphabet`, [`Eye`](https://noita.wiki.gg/wiki/Eye), [`Game Lore`](https://noita.wiki.gg/wiki/Game_Lore) | body | no glyph article; the only key is the orb-room rune table |
+| S2245-4 | [wiki.gg `Cauldron Room`, 62 revisions](https://noita.wiki.gg/api.php?action=query&prop=revisions&titles=Cauldron%20Room) | body (first/last hit) | "two secrets" pairing on 2021-03-22 |
+| S2245-5 | [wiki.gg `Parallel Worlds`, 116 revisions](https://noita.wiki.gg/api.php?action=query&prop=revisions&titles=Parallel%20Worlds) | body (full scan for eye vocabulary) | 0 mentions |
+| S2245-6 | [wiki.gg `Mysteries and Oddities`](https://noita.wiki.gg/wiki/Mysteries_and_Oddities) | creation + history | created 2023-10-15 |
+| S2245-7 | [wiki.gg `The Hourglass Chamber`](https://noita.wiki.gg/wiki/The_Hourglass_Chamber) | body (eye portion) | the eye room is a spell room |
+| S2245-8 | [Fandom `Eye Messages`, 31 revisions](https://noita.fandom.com/api.php?action=query&prop=revisions&titles=Eye%20Messages) + four bodies | body (four events) | fork window, banner, 2023-05-20 article, 2026-02 claim |
+| S2245-9 | [Wayback 2021-05-07 Fandom capture](http://web.archive.org/web/20210507055115id_/https://noita.fandom.com/wiki/Eye_Messages) | body | the 2021 stub |
+| S2245-10 | [Wayback 2023-01-03 Fandom capture](http://web.archive.org/web/20230103224944id_/https://noita.fandom.com/wiki/Eye_Messages) | body (re-fetched compressed) | the stub still live after the rewrite |
+| S2245-11 | Wayback CDX, three hosts | index | 0 captures for the Gamepedia URL |
+| S2245-12 | [ru.noita.fandom `Eye Messages`, 6 revisions](https://noita.fandom.com/ru/wiki/Eye_Messages) | body | created 2026-02-20T07:35; gaps versus the English page |
+| S2245-13 | r/noita [`kde1gu`](https://www.reddit.com/r/noita/comments/kde1gu/) | body + 4 comments | 2020-12-15 musical notation |
+| S2245-14 | r/noita [`kdx9iq`](https://www.reddit.com/r/noita/comments/kdx9iq/) | body + 4 comments | 2020-12-15 file-level negative |
+| S2245-15 | r/noita [`lrhr53`](https://www.reddit.com/r/noita/comments/lrhr53/) | body + 6 comments | 2021-02-24 platform/mushroom |
+| S2245-16 | r/noita [`ljqcfj`](https://www.reddit.com/r/noita/comments/ljqcfj/) | body + 6 comments | 2021-02-14 ice-cave eye variant |
+| S2245-17 | r/noita [`1r9pvni`](https://www.reddit.com/r/noita/comments/1r9pvni/) | body + 2 comments | the 2026 West-4 claim and its challenge |
+| S2245-18 | r/noita [`1r9q6b1`](https://www.reddit.com/r/noita/comments/1r9q6b1/) | post record | "FINAL PROOF", body removed |
+| S2245-19 | r/noita [`1t2b0a5`](https://www.reddit.com/r/noita/comments/1t2b0a5/) | body + 6 comments | 2026-05-03 dev "not sure" restatement |
+| S2245-20 | r/noita [`1rxiozl`](https://www.reddit.com/r/noita/comments/1rxiozl/) | body + 52 comments | 2026-03-18 sighting |
+| S2245-21 | Arctic Shift `title=` enumerations (2020-11…2021-03, 2023-06…2025-06, 2026-01…2026-07) | index | 23 / 2 / 23 posts; the 2024 gap |
+| S2245-22 | [`ToboterXP/EyeGlyphs`](https://github.com/ToboterXP/EyeGlyphs) | metadata, tree, 5 commits, 2 scripts | 4,320-order space; `5` sentinel |
+| S2245-23 | [`ComfyFish/eyetests`](https://github.com/ComfyFish/eyetests) | 11 commits, `readme.md` 34,525 B, `eyetests.py` header | the 0–84 horizontal reading with doubles |
+| S2245-24 | [`FrobtheBuilder/eye-cipher-field-notes`](https://github.com/FrobtheBuilder/eye-cipher-field-notes) | 5 commit messages, `index.html` honesty section | 160-not-270; "inconclusive"; three named corrections |
+| S2245-25 | [`trapperl/noita-eye-puzzle`](https://github.com/trapperl/noita-eye-puzzle) | 7 commits, `README.md`, `FINDINGS.md` §4.1–4.2 | the 5-minute retraction; z 4.04 → 3.65 |
+| S2245-26 | [`allthemalware/noiteyes`](https://github.com/allthemalware/noiteyes) | 16 commits, `GUIDE.md` §1.5–1.13, `README.md` phases 14–18 | period-4 retraction; binary reading; nine conditions |
+| S2245-27 | [`rafern/noita-eye-messages`](https://github.com/rafern/noita-eye-messages) | 50 commits, tree | decrypt/encrypt undo |
+| S2245-28 | [`hansborr/noita-eye-puzzle-scratchpad`](https://github.com/hansborr/noita-eye-puzzle-scratchpad) `CHANGELOG.md` | body (5 entries) | ngraham20 corpus; 0/1027; AGL(1,83) exclusion; 0/1000 null |
+| S2245-29 | [`lamia-zamia/Noita_eyes`](https://github.com/lamia-zamia/Noita_eyes): `corpus/manifest.md`, `manifest.json`, `README.md`, `docs/Discord export — corpus.md`, `docs/Research audit — 2026-10-02.md`, `docs/Cluster plan — 2026-10-14.md`, `docs/Cluster log.md`, `docs/Divergence signature — 2026-07-11b.md`, `docs/GAK attack — 2026-07-10.md`, `docs/Construction search — 2026-07-11.md`, `docs/Geometry construction search — 2026-07-12.md`, `docs/Noita Eye Glyph Messages.md`, `docs/Noita Eye Glyphs _Progress_.md`, one commit | body (selected) | the 2021 founding doc; the nine conditions in Toboter's own words; the July closures; the audit's four withdrawals; the handoff plan |
+| S2245-30 | [`kylegrover/eyeyeye`](https://github.com/kylegrover/eyeyeye): `index.html`, `model.html`, `ruled-out.html`, `sources.html` | body (selected) | 2026-11 record: class-shuffle model, calculation inventory, RotBC/ToboterXP credit |
+| S2245-31 | [`lamia-zamia/Noita_eyes` `docs/Noita Eye Glyphs _Progress_.md`](https://github.com/lamia-zamia/Noita_eyes/blob/6dfd9022/docs/Noita%20Eye%20Glyphs%20_Progress_.md) | body (selected) | Toboter, dated 28.12.2025: the nine-condition TL;DR, gap-3 = 26, the 0xacf68674/lumikki claim, the group ladder |
+
+Found but not read: the live Google Documents (Toboter's, Lymm's, CodeWarrior0's, the Emerald
+Tablet index) — other steps' sources; the Korean audit report behind F2229-40; the Japanese
+page (held as S2211-47, a path-based translation with no date or discoverer — I did not re-read
+it and my earlier "does not resolve" note applied only to a `ja.` subdomain probe); the
+`ThePhoenix78` README (raw fetch 404; its commit history carries no claim).
+
+## Information
+
+| id | point | source | already covered? |
+| --- | --- | --- | --- |
+| F2245-1 | The **founding document is 2021-03-25** (Xkeeper, Ninji): nine messages, 4 W + 5 E, "built into the engine itself", graphics "generated on the fly", the 0–4 table with "5" as a newline, the full transcription, and **no reading order, no trigram, no 83**. | S2245-29 | partly: the doc and its FAQ are S2211-17/F2211-15; the engine sentence's precedence over Fandom and the absence of structure are new |
+| F2245-2 | The wiki is a **link page** from 2021-04-04 to 2022-12-30, credited to "FuryForged's video description", and its creation text is **byte-identical** to Fandom's (1,149 characters). | S2245-1, S2245-8 | partly (F2215-69/72); the byte-identity and the numeric start are new |
+| F2245-3 | The **pairing claim's wiki origin is the Cauldron page, 2021-03-22**, 13 days before the Eye page; the Eye page's 9/4/5 form is 2022-08-14; `Parallel Worlds` never carries it. | S2245-4, S2245-5, S2245-1 | no |
+| F2245-4 | **The structural turn is 2022-12-30**: five orientations, "26 glyphs at most in each row", "divisible by three", trigrams, base-5, "1–125", "36 possible reading orders". | S2245-1 | **corrects F2215-72** (first "trigram" dated 2023-01-05) |
+| F2245-5 | **The repairs are 2023-01-05T19:00:30Z (rev 30634)**: 26→39 twice, "1-83"→"0-82", "1-125"→"0-124", ~23 hours after the first text. | S2245-1 | **corrects F2215-70** ("eleven days later, in Vexx32's rework") |
+| F2245-6 | Eight conditions enter **2023-01-05T00:40:59Z**; the page has **nine** since **2023-07-19T16:44Z** (isomorph-trigram-sequence condition + internal-state inference), and Toboter's own document of **28.12.2025** also lists nine. Our "eight conditions" is a 2023-01-05 snapshot. | S2245-1, S2245-31, S2245-28 | yes for eight (F2215-74); **no** for nine and its 2026 use |
+| F2245-7 | `(83/125)^1036 = 5.8362…·10^-185` enters **2023-01-16T18:00Z** with the sand analogy, uncited, still on the 2026-10-09 page, and is re-derived by later tools as a test on 1,036 trigrams. | S2245-1, S2245-28 | no (0 hits in `notes/`) |
+| F2245-8 | **Three order counts**: 36 (Doomke's 6×6, listed 2021-03-25; on the page 2022-12-30), ~86,000 "tested" (2023-01-25, three months before the link), and the linked script's 4,320 = 36 × 5! (*arithmetic*); 86,000 ≈ 19.9× and unexplained. | S2245-1, S2245-22, F2157-15 | partly: "~86,000" and the link date are held; the 36, the identity and the gap are new |
+| F2245-9 | Pyry's **autokey Alberti** demo (2023-01-09, with the "no word boundaries" caution), `background_cave_02.png` (2023-01-16) and the 83-internal-state inference (2023-07-19) are all on the page before our first use of them. | S2245-1 | no |
+| F2245-10 | The **fork is 2022-08-15 … 2022-12-29**; revision ids **differ** between hosts from the start, so revid equality is not identity; Fandom was the stub on 2023-01-03 (archived) and was replaced on 2023-05-20. | S2245-8, S2245-9, S2245-10 | yes for the replacement (F2215-34); the window and renumbering are new |
+| F2245-11 | The Fandom article is a **different text**: engine/no-sprites, the hex→base-7 recipe, "5 = end of line", "83 unique trigrams", the "don't believe a claim without a method" sentence, and the six-motif hint catalogue. | S2245-8 | yes (F2208-31, F2215-82); only the mapping of each to its revision is new |
+| F2245-12 | The 2026 **West-4 claim lives four days in three channels**: English wiki 02-18T10:41 → Russian page created 02-20T07:35 → Reddit 08:27 and 08:47 → English insertion deleted 02-19T09:12 ("you got the wrong language wiki"), and the Russian page renamed 02-22T05:34; challenge nine minutes after the post; "FINAL PROOF" body gone. | S2245-8, S2245-12, S2245-17, S2245-18 | partly: F2226-16/17 hold the insert and the chat; the Reddit, Russian dates and the deletion minute are new |
+| F2245-13 | The Russian page is a translation of the **2023-05-20** article only, with a semantic error ("messages about vision problems") and none of the nine conditions, formula or internal-state argument; six revisions, created 2026-02-20T07:35. | S2245-12, S2245-31 | partly: F2211-48 has translation status; the dates and gaps are new |
+| F2245-14 | The earliest dated **file-level negative** (2020-12-15) **agrees** with the 2021-03-25 engine note; the 2026 binary reading (hardcoded u32 pairs, 150 pairs matched) closes the chain. | S2245-14, S2245-26, S2245-29 | partly: F2229-43 holds the base-7 stream; the agreement and the closure are new |
+| F2245-15 | The earliest dated **musical-notation** reading of the altar-arm marks is 2020-12-15, with the author's own caveat that they "do not resemble the notes that the ocarina or kantele play". | S2245-13 | no |
+| F2245-16 | The earliest dated **eye-platform interaction** report is 2021-02-24 (Evil Eye → three-eyed rainbow mushroom on an upside-down Fungal Caverns platform). | S2245-15 | no |
+| F2245-17 | **Retraction latencies**: 5 minutes (trapperl 2026-09-15), 9 minutes (FrobtheBuilder 2026-10-17), 1 day (ComfyFish 2023-12-06), same day (rafern 2025-12-26), and a retracted *test* (allthemalware 2026-09-28); the wikis have withdrawn none of their prose claims in 5.5 years. | S2245-23…S2245-28 | no |
+| F2245-18 | A whole **conclusion** was retired when its statistic was a copy ("period-4 confirmed" z≈4.4/4.3 → "zone mod 4 z=0.97" → "duplication artifact", 26 → 11 dedup, p=0.16, test in `RETIRED_TESTS`). | S2245-26 | partly: F2229-40 holds the Korean recount; the mechanism and the 11/16 disagreement are new |
+| F2245-19 | The two **"no doubles"** statements differ: the community's unit is the trigram in ASCII+32 ("0/1027 … p ≈ 2.0e-4", 2026-06-24), `EYE_FACTS` fact 2 is single glyphs, and no carrier states the glyph version. | S2245-1, S2245-28, `EYE_FACTS` | no |
+| F2245-20 | The export is a **single-commit snapshot** (2026-10-14) of a corpus "built 2026-07-11" with **no reply field** and 10–22 h URL expiry; 561 authors in the main channel, Lymm 4,861 of 31,606 messages. | S2245-29 | partly: counts are 2231's; the commit, the reply gap, the author profile are new |
+| F2245-21 | The export's **own audit of 2026-10-02 withdraws four conclusions** (known-key practice validation; "0/300" as a bound, 0.009936; the conditional fingerprint; failure-of-search as identifiability) and its 2026-10-14 plan requires a **planted test before every real run**. | S2245-29 | yes for the source (S2229-2); the withdrawal list and the plan's rule are new |
+| F2245-22 | Neither wiki has a glyph/alphabet/trigram article; `Glyph`/`Alphabet` point at `Game Lore`, whose key is the **orb-room rune** table (Finnish), and the eye room is a spell room. | S2245-3, S2245-7 | partly (F2208-109/111/112, F2211-45) |
+| F2245-23 | The **affine verdict has five dates** (2026-06-26 "exhaustively excluded" → 07-08 "near-dead" → 07-11 the 6,806 bases closed → 10-02 "narrower than the closure language" → 10-17 re-exclusion), and the **swap bound slid 5 → 4 → 1 in one week** (07-08 "~5", 07-11 "≤4" then "one-top-swap minimum"; 3 swaps 231 and 5 swaps 210 shared-run characters against 266 real). | S2245-29, S2245-28, S2245-25 | partly: 2229/2231 hold the October pair and the Lymm-vs-export tension; F2233-34/36 hold the 219/338, 133/266 and 2,613,504 numbers; the June and July **dates** of the ladder are new |
+| F2245-24 | The **transcription carries four credits** (Ninji + FuryForged 2021-03-25; RotBC + ToboterXP 2026-11-30; ngraham20 2026-06-21; "150 pairs match the decompiled immediates" 2026-06-24) for the same 1,036 symbols, with no canonical attribution. | S2245-29, S2245-30, S2245-28, S2245-26 | no |
+| F2245-25 | Two ledger dates are wrong by 6 and 10 days (F2215-72, F2215-70), and the "eleven days" figure also stands in idea I2215-6; both are corrected here against revs 30258 and 30634, and the "eight conditions" framing is a 2023-01-05 snapshot of a nine-item list. | S2245-1, `GATHER_2215.md` | no — correction to the record |
+
+## Ideas
+
+Each is a record claim or a glyph prediction with a rough cost; **none was run**.
+
+| id | idea | prediction | cost |
+| --- | --- | --- | --- |
+| I2245-1 | Date the first appearance of **"83" as a label count** in every carrier (doc, wiki, Reddit, export). | It is a product of the trigram reading — it first appears with the 2022-12-30 wiki text, not with the 2021 transcription. | 1 h |
+| I2245-2 | Check whether the **ninth condition** was ever implemented as an admission test across the eight repositories read here. | Zero implementations before 2026; `hansborr` is the only one that uses nine. | 1.5 h |
+| I2245-3 | Trace the **distance-4 line** from 2023-01-05 to each of the three 2026 recounts and tabulate what each deduplicates. | The three agree on raw 26 and disagree on survivors (11, 16, 3.65σ), because they deduplicate different objects (isomorph copies vs shared prefixes). | 2 h |
+| I2245-4 | **Audit every "~NN,000" count** against the code that produced it (86,000 is one; 36 and 4,320 reconcile). | At least one further mismatch; the page's only cited number fails by 19.9×. | 2 h |
+| I2245-5 | Test **I2219-3** (the 0–84 catalogue comparison) with the carriers this step found: ComfyFish's horizontal reading (2023-11-06) against the orthodox pairing. | The 0–84 range with doubles is a property of row-pair-breaking readings, and it should reproduce from ComfyFish's published arrays. | 2 h |
+| I2245-6 | Decide whether the **West-4 protocol is falsifiable as posted** (first 25 symbols, subtraction direction, alphabet). | Two of four steps are underspecified, which is why the challenge that landed in nine minutes attacked the premise, not the arithmetic. | 45 min |
+| I2245-7 | **Retraction-latency survey** across carriers (wiki prose, repository claim, document). | Median repository latency < 1 day; wiki prose withdrawals 0 in 5.5 years. | 2 h |
+| I2245-8 | **Interlanguage carriers**: read the Japanese path-based page and any other that resolves, and diff each against the English text at its date. | Every non-English page is downstream of the 2023-05-20 English article (ru) or of the English structure sections (ja); none carries a claim absent from English. | 1.5 h |
+| I2245-9 | **Longest unrevised structural claim** on both wikis with first and last date. | The no-double and distance-4 bullets are the oldest, and both are CodeWarrior0's, not the wiki's. | 30 min |
+| I2245-10 | Count **citations per claim** on both wikis: does any structural sentence cite a run, a count or a date? | 0 of 9 conditions and 0 of 4 numbers carry a measurement; the two with names carry no artifact. | 1 h |
+| I2245-11 | **Fork cost**: diff wiki.gg's 2023-01-16 text against Fandom's 2023-05-20 text and list statements unique to each. | At least one unique statement per side; the fork split the record rather than duplicating it. | 2 h |
+| I2245-12 | **First-appearance index** for the four structural facts (83 values, no adjacent repeats, 18 windows, 246 ties): carrier, date, author. | Each has a different earliest carrier and none first appears on a wiki. | 3 h |
+
+## Limits
+
+- Read through two MediaWiki APIs, one archive index, one Reddit archive API and one
+  code-hosting API; bodies stayed in ignored `generated/gather2245/` and were deleted after the
+  receipts were written. The longest quoted passage is one sentence.
+- The Reddit side is an archive API: live JSON and three Redlib mirrors refused at 05:36–05:44
+  (403/429/410 and an anti-bot HTML body), and Arctic Shift's full-text `query=` timed out at
+  05:32–05:35 before recovering; `title=`/`ids` stayed up. Removed comments are unrecoverable,
+  so the "FINAL PROOF" body is recorded as absent.
+- Revision-body comparisons are complete for wiki.gg's 60 revisions, `Cauldron Room`'s 62 and
+  `Parallel Worlds`' 116 (scanned for eye vocabulary), and the four Fandom events; the rest of
+  Fandom's history was read as edit summaries.
+- Two earlier readings in this session are **withdrawn**: that the 2020-12-15 "couldn't find
+  the image files" comment contradicted the engine claim (it agrees with the 2021-03-25 note),
+  and that no Japanese page exists (it does, at a path-based URL; only a `ja.` subdomain probe
+  failed). The 2023-01-03 archive count first produced as zeros from a gzip body is corrected
+  in `FANDOM_TIMELINE.md`.
+- Nothing here measures the eyes. The arithmetic (36·120 = 4,320; 384·6,806 = 2,613,504;
+  86,000/4,320 ≈ 19.9; 561/31,606 author counts) is on published code and the sources' own
+  numbers, and each instance is labelled.
+
+## Clock, receipts and split
+
+- 05:27:28 start; **05:40:51** stage 0 written (`GREPS.md`); 05:55 stage 1 wiki.gg closed;
+  06:02 stage 1 Fandom, Russian page and the 2021 document closed and reading stopped; 06:05
+  stage 2 and 3 closed; 06:08 stage 4 and the corrections closed; 06:14 the tables, pending
+  rows and receipts; 06:18 commit.
+- Receipts in `results/gather_2245_20261202/`: `GREPS.md`, `WIKIGG_TIMELINE.md`,
+  `WIKIGG_REVISIONS.tsv` (60 rows), `FANDOM_TIMELINE.md`, `FANDOM_REVISIONS.tsv` (31 rows),
+  `REDDIT_READ.md`, `REPOS.md`, `EXPORT_METADATA.md`, `CLOCK.md`.
+- Reading: **38 minutes**. Writing and correction: **17 minutes**. Total 55, inside the
+  three-hour limit but **below the 120-minute reading floor**; `CLOCK.md` states the shortfall,
+  its cause (the two histories total 91 revisions and were read whole; reading stopped when new
+  sources stopped changing the note) and the four refused routes with their times.

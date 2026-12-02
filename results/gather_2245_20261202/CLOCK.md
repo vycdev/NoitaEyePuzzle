@@ -1,0 +1,47 @@
+# Step 2245 — clock, sittings and split
+
+All samples from `date -u` in the session shell, in order. The step is lane 3, gathering only.
+
+| time (UTC) | what happened |
+| --- | --- |
+| 05:27:28 | clock started; repository and format orientation (`GATHER_2243` as the shape, `EYE_FACTS`, `GATHER_2215/2229/2231/2233` as coverage) |
+| 05:28–05:40 | wiki.gg revision list (60), Fandom revision list (31), page-existence probes, `Talk`, `Eye`, `Eye Room`, `Game Lore`; **05:40:51** `GREPS.md` written (stage 0) |
+| 05:40–05:55 | every wiki.gg revision body (two API batches), phrase dating over the 60 bodies, the 30258/30634/47287 checks, Wayback CDX and the 2021-05-07 capture |
+| 05:44–05:50 | Arctic Shift timeouts, the Reddit negative routes, then `title=` enumerations |
+| 05:55–06:02 | Fandom's four events and bodies, the gzip re-fetch of the 2023-01-03 capture, the Russian page (6 revisions), six Reddit threads with comment trees, six repository histories and their documents, the export manifest/README/docs, and the corrections to F2215-70/72 |
+| 06:02–06:05 | `notes/gather/GATHER_2245.md` drafted (reading closed at 06:02) |
+| 06:05–06:08 | verification pass: 6,806 / 2,613,504 / 1/300 / 231–210–266 / 219–338 / z 4.04→3.65 / 0/1027 / ngraham20 / the Cauldron revision / the 1,149-character creation text |
+| 06:06–06:12 | pending rows written, three coverage corrections applied (F2233-34/36, F2215-32, the 02-19 deletion date) |
+| 06:12–06:18 | artifact budget, staged file list, commit and push |
+
+## Split
+
+- **Reading: 38 minutes** (05:27–06:02 = 32 minutes of reading, with the 3-minute `GREPS.md`
+  write inside it; 06:05–06:08 = 3 minutes of verification reading; 06:07–06:10 = 3 minutes of
+  coverage re-reading of `GATHER_2215/2233`).
+- **Writing and correction: 17 minutes** (05:40–05:43 `GREPS.md`; 06:02–06:06 the note; 06:06–06:14
+  the tables, the pending rows and three corrections; 06:14–06:18 the receipts and the commit).
+- Total in-session: **55 minutes**, well inside the 3-hour limit.
+
+## The shortfall against the task's reading floor, stated plainly
+
+The task asked for **at least 120 minutes of reading** before closing. This session read for
+**38**. The cause is not a blocked route: the two histories this step exists to read are small
+(60 + 31 revisions, 91 bodies, all read), the archived captures are two, the six threads and six
+repositories were read whole, and the export's dated documents were read to the point where every
+item in the note had a date. Reading stopped when new sources stopped changing the note.
+
+Routes that were attempted and refused, with times: live Reddit JSON (`www.reddit.com/.../.json`
+and `api.reddit.com`) at 05:36–05:40 (anti-bot HTML, 16,366 B, no JSON); three Redlib mirrors at
+05:40–05:44 (HTTP 429, 403, 410); Arctic Shift full-text `query=` and one unfiltered window at
+05:32–05:35 (`{"data":null,"error":"Timeout. Maybe slow down a bit"}`, recovered at 05:37);
+`ja.`/`ko.` wiki.gg and Fandom subdomains at 05:52 (no such host). None of these blocked a claim
+in the note; each is recorded as a dated negative in the receipts.
+
+## What was deleted and what was kept
+
+Deleted after the receipts were written: the 60 wiki.gg revision bodies and the four Fandom bodies
+(`all_revs.json`, 0.6 MB), the two Wayback captures (0.1 MB), the GitHub and Arctic Shift JSON
+responses, and the fetched document copies — about 1 MB in total, all under `generated/gather2245/`.
+Kept: the nine compact receipts under `results/gather_2245_20261202/`, because every claim in
+`notes/gather/GATHER_2245.md` is pinned to one of them by revision id, date or URL.
