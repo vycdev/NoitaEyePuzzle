@@ -61,8 +61,8 @@ touched.
 | S2238-11 | **Roguelike Celebration channel**, `UCKv_QzXft4mD6TXmQBZtzIA`: 311 videos enumerated, title search for a Noita Q&A or day-stream archive, durations checked | Channel listing |
 | S2238-12 | **Noita Summit channel**, `UCsaQ0osuNPeaLmuQO4nzmiA`: 16 videos enumerated; "Vappu 2023 (Part 1 of 2)" 26,418 s and "(Part 2 of 2)" 24,284 s swept whole-track (8,707 and 8,332 lines) | Public caption tracks |
 | S2238-13 | **Archive indexes**: Wayback CDX for `fantasticarcade.com` (2018–2019), `egx.net` and `paxsite.com` filtered for "noita" | Public CDX API |
-| S2238-15 | **Freeplay 2009 international keynote, Petri Purho, October 2009**, published 2009-10-26 on tsumea: six parts (601, 601, 601, 601, 601, 619 s; 3,622 s). Read: whole-track sweeps of all six parts, 1,173 caption lines; no passage read in context because the sweep found no secrecy word | Public caption tracks, `0MPixfTPt-8` part 1/6 and five sibling uploads |
 | S2238-14 | **noita.wiki.gg "Official Interviews and Videos"**: HTTP 200 but a JavaScript challenge page and a blocked API response to a normal user agent on 2026-12-02 | Dated negative |
+| S2238-15 | **Freeplay 2009 international keynote, Petri Purho, October 2009**, published 2009-10-26 on tsumea: six parts (601, 601, 601, 601, 601, 619 s; 3,622 s). Read: whole-track sweeps of all six parts, 1,173 caption lines; no passage read in context because the sweep found no secrecy word | Public caption tracks, `0MPixfTPt-8` part 1/6 and five sibling uploads |
 
 ## Information
 
