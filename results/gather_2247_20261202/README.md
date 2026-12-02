@@ -168,3 +168,21 @@ cyclotomic count, derived here from the coset criterion, not cross-checked again
 Numbers this sitting derived and then had to correct: **268,960 → 134,480** (the `r ↔ r+41` doubling). The
 per-exponent `3,362` is published (Niederreiter–Winterhof Thm 2 as reconstructed from its proof; Wang Cor. 4.9
 explicitly: `ℓ!((q−1)/ℓ)^ℓ`), and `Q_2 = 3,280` is the least-index count, both verified by hand here.
+
+## Fetched in the fifth sitting (08:41–08:47 UTC, continuation session)
+
+No new mathematical body. The two metadata records and the two refused PDF endpoints for the one unheld
+reference are kept as the evidence for F2247-40:
+
+| file | source | bytes | sha256 |
+| --- | --- | --- | --- |
+| `openalex_aksoy.json` | OpenAlex work record, DOI `10.1016/j.ffa.2009.02.006` | 15,934 | `a1b4c2ea159bd037efe2a4aeea2b875c4572117609d48a77f6c6363e934112af` |
+| `s2_aksoy.json` | Semantic Scholar record, paperId `aa831b6dd35e93e942ceee30ecdd52f70e833c4f` | 383 | `9edd44a2b5119393089c16e4eeb6605a334cc38dcf6dd9abd0c6dc5fec4010cd` |
+| `aksoy2009.pdf` | `/science/article/pii/S1071579709000197/pdf`, browser UA — JS shell, not a PDF | 1,209,867 | `94856d4edeb572db3db68f9784bff9d2f1339929d12016d57841e7ec00daa38d` |
+| `aksoy2009b.pdf` | `/…/pdfft?isDTMRedir=true&download=true`, browser UA — same shell | 832,980 | `c20b2a314a0f0b8ab1a3ff06681281a0422ad6e1b243e1b07d044c1ec186712b` |
+| `oa_rd.json`, `s2_rd.json` | OpenAlex / Semantic Scholar responses for the Roney-Dougal follow-up query | 826 / 174 | rate-limited (HTTP 200 error body / 429) |
+
+Regeneration: the two API GETs in the table header, no key, no login. The shell files are the 1.2 MB/0.83 MB
+HTML that ScienceDirect returns instead of the PDF; the `ticket` token inside them is time-limited and was not
+used. Total fetched matter under `generated/gather_2247/` is about 20 MB, well below the 1 GiB scratch limit;
+it is ignored, not committed.
