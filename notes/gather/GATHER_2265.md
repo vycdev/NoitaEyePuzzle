@@ -372,7 +372,8 @@ the album rings belong to. The other nineteen posts contain no bit string.
 temporarily offline` at 20:28, so the 2024 "album art is flipped" thread stayed unread; `noita.fandom.com` answered
 **403** (Cloudflare challenge) at 20:33; `vgmdb.net/album/90962` **403**; `vgmdb.info` **503**; `coverartarchive.org`
 **307** into the offline archive; Mojeek served a JavaScript captcha; `lite.duckduckgo.com` **202** bot check;
-`tuonelamagazine.com` timed out; three Reddit front-ends returned 429, 410 and an empty result page. No search engine
+`tuonelamagazine.com` timed out; TV Tropes and PCGamingWiki both answered **403**; Common Crawl's index holds no
+`r/noita` URLs; three Reddit front-ends returned 429, 410 and an empty result page. No search engine
 on this host would answer a text query today, so the flipped-art thread could not be located by name either. The
 Tumblr devlog's HTML stayed refused but its RSS did not (above); Common Crawl's index holds no `r/noita` URLs at all.
 
@@ -599,12 +600,12 @@ check **20:24:23**, close **21:06**.
 | Session 2 reading — the two Reddit captures and their comments; both translation editions; the Steam news feed and store page; three upload descriptions; the press kit; the credit roll; `Game Lore` revision history and file pages; `???`, Meditation Chamber, Books, Nullifying Altar, Quests, Puzzles; the Summit Q&A; the rune-font post; archive and search-engine refusals | 19:55 → 20:20 | 22 |
 | Session 2 writing — the continuation section, four corrections, seventeen sources, fourteen items, two ideas, the summary, receipts, ledger rows, checks, commit | 20:15 → 20:25 | 10 |
 | | **session 2 window** | **30** |
-| Session 3 reading — the wiki census queries and file-prefix lists; `Language`; `Game Lore` miscellaneous-glyph, Magick and orb-room sections; four talk pages; English and Finnish Wikipedia; MusicBrainz release entries; Cover Art Archive; the Steam guide's comments; the devlog RSS, all 20 posts and its binary string; the two cover artists' personal sites; nine refused search, archive and discography routes | 20:24 → 20:45 | 21 |
-| Session 3 writing — the census and devlog sections, three items, one idea, six source rows, the time and summary edits, receipts, ledger row, checks, commit | 20:45 → 21:12 | 27 |
+| Session 3 reading — the wiki census queries and file-prefix lists; `Language`; `Game Lore` miscellaneous-glyph, Magick and orb-room sections; four talk pages; English and Finnish Wikipedia; MusicBrainz release entries; Cover Art Archive; the Steam guide's comments; the devlog RSS, all 20 posts and its binary string; the two cover artists' personal sites; nine refused search, archive and discography routes | 20:24 → 20:46 | 22 |
+| Session 3 writing — the census and devlog sections, three items, one idea, six source rows, the time and summary edits, receipts, ledger row, checks, commit | 20:46 → 20:55 | 9 |
 
-**Measured reading ≈68 minutes (25 + 22 + 21), writing ≈50 minutes (13 + 10 + 27), total window ≈114 minutes.** The
+**Measured reading ≈69 minutes (25 + 22 + 22), writing ≈32 minutes (13 + 10 + 9), total window ≈97 minutes.** The
 reading total is still **below the task's 120-minute floor** and this step does not claim otherwise. The continuation
-asked for reading to 21:08 UTC; session 3 read from 20:24 to 20:53 and then used the remaining minutes for the
+asked for reading to 21:08 UTC; session 3 read from 20:24 to 20:46 and then used the remaining minutes for the
 required ledger and check work, because the routes it could reach were exhausted: nine search, archive and
 discography services refused or answered empty today (Wayback, Fandom, VGMdb twice, Cover Art Archive, Mojeek, DDG
 lite, Tuonela, three Reddit front-ends), and the remaining wiki bodies were disambiguation pages, redirect stubs or
