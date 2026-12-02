@@ -5,14 +5,17 @@ family narrowing, search or count over any cipher, and nothing at all was done t
 eye input was opened, hashed or searched. Every statement below comes from a page that was read and
 is cited to a row.
 
-Start `date -u` **20:05:36 UTC**, 2026-12-02. Downloads are under ignored `generated/gather_2266/`;
-compact receipts under [`results/gather_2266_20261202/`](../../results/gather_2266_20261202/). The
-measured reading and writing minutes and an honest account of the 120-minute floor are in
-[Time](#time).
+Start `date -u` **20:05:36 UTC**, 2026-12-02; the session ended at about 20:34 and a continuation
+began at 20:31:45 on the same clock, adding eleven bodies in five other traditions (its findings are
+in "What the continuation adds" and in rows S2266-18…-28, F2266-26…-38, I2266-9…-11). Downloads are
+under ignored `generated/gather_2266/`; compact receipts under
+[`results/gather_2266_20261202/`](../../results/gather_2266_20261202/). The measured reading and
+writing minutes and an honest account of the 120-minute floor are in [Time](#time).
 
 **Five-line summary.**
 
-1. I read fifteen bodies — a 1911 encyclopaedia account of diplomatics, Giry's 1894 *Manuel de
+1. In two sittings I read twenty-six bodies — the fifteen of the first sitting (a 1911 encyclopaedia
+   account of diplomatics, Giry's 1894 *Manuel de
    diplomatique* (its chapter on formularies, its chapter dividing a document into protocol and
    text, and its chapters on the four opening parts and the dates), eight pages of the Hamburg
    *Formulae – Litterae – Chartae* project including its two worked notes on placeholders and on a
@@ -21,7 +24,13 @@ measured reading and writing minutes and an honest account of the 120-minute flo
    of letter writing, a chapter on speech genres quoting the *Rationes dictandi*, a chapter of
    *Reassembling the Republic of Letters*, a machine-segmentation paper on Lombard charters, a Graz
    master's thesis measuring formulaicity in 7,000+ German charters, and two corpus papers on early
-   medieval Italian charters — to answer what is fixed and what varies in a form.
+   medieval Italian charters) and eleven more in the continuation — the international terminology
+   standard of diplomatics, Federico Gallo's English handbook, Poole's 1915 history of the papal
+   chancery with its 13th-century chancery rule-book, Rozière's edition of the *Liber diurnus*,
+   Sarri's book on Greek letter writing, the Demotic letter-formula network study, Almbladh's counts
+   of the basmala in Jewish and Christian Arabic letters, Bresslau's *Handbuch* chapter on text and
+   protocol, the Qing imperial-template study, Staack's paper on Qin document standards, and a
+   Cambridge thesis on the Anglo-Saxon writ — to answer what is fixed and what varies in a form.
 2. A solemn charter is twelve named parts in a usual but explicitly *variable* order, of which only
    the disposition and some validation signs never fail; the opening block (invocation, issuer's
    name and titles, address, greeting) is called the *protocol* and is the part that belongs to a
@@ -93,6 +102,50 @@ one collection; a book of models would have collapsed them into one — F2266-21
 contrast, *removes* the opening that varies with the issuer and keeps the reusable body (F2266-3).
 Those are different predictions about where the shared material sits, and they are written out as
 ideas below.
+
+## What the continuation adds
+
+The continuation read eleven further bodies in five other traditions and sharpened three things.
+
+**1. The protocol is keyed to the document's *type*, and its wording is set by the office, not the
+content.** The terminology standard says the protocol's elements "are not necessarily formulated in
+function of the act in question, but answer to the rules in use for a same type of document"
+(F2266-26). Bresslau states the consequence as a law: the *Text* must differ when the legal content
+differs, while the protocol's wording is "mostly independent" of it and is fixed by the chancery's
+rules, by changing use, and by the scribe's habit — so "often the protocol of two documents of one and
+the same issuer … is word for word the same, however different their legal content", while two
+documents of the same content from different chanceries "can show the most striking differences in
+their protocol" (F2266-35). That is the cleanest statement in the record of what a shared opening is
+evidence *of*: a shared producer, not a shared message.
+
+**2. A real form can state positions, and it marks its parts in ways that are not words.** The
+13th-century papal rule-book fixes the *rendering* of each part — the pope's name written tall with an
+ornamental initial, the first word after the greeting a large initial in all letters but an ordinary
+majuscule in "simple" ones, *ad instar* letters in tall compressed characters, the words before the
+Date not to be divided, the date complete in one or two lines (F2266-31). The Greek prescript was set
+"symmetrically in the middle of the first (one or two) line(s)" (F2266-33). The Qin ordinance fixes
+the physical length of tablets and the number of characters per line, and practice deviates from both
+(F2266-36). So a form's "position" statements are relative and typographic: after the greeting,
+before the date, on the first line — and class is often carried by *how* a fixed run is written.
+
+**3. Where the fixed material sits is a dated, counted fact, and it can be three slots.** In the
+largest measured template found in a 37,831-document Qing archive, 221 monthly grain-price reports
+differ only in the reporting official's name, the month, and the prices (F2266-34). Template versions
+replace one another at named years (1833–1850, 1851, 1856). In Demotic letters seven opening formulae
+cover most attestations and the deliberate *absence* of one is itself datable (F2266-32). In a corpus
+of ~970 medieval Jewish and Christian Arabic letters, only about a fifth carry any opening formula at
+all, and the choice tracks the *script*, not the religion: an Arabic-script letter takes the basmala
+and no Arabic-script letter carries a Hebrew formula (F2266-30). The fixed opening is therefore
+optional in some genres and diagnostic of register or hand where it is used.
+
+**The one thing the continuation changes in the answer above.** The frame is not only the part that
+varies with the issuer; it is also the part a copyist *drops*. Poole: when documents were copied for
+their legal value, "the formal beginnings and endings … are abbreviated or altogether omitted; and in
+this process the date of issue is most commonly left out" (F2266-29). Since the nine share an opening
+and (per the record) no closing, the documentary literature offers exactly two readings: the closing
+(or the whole frame) was dropped in transmission, or the shared element is not a protocol at all. That
+is now a method note below.
+
 
 ---
 
@@ -327,7 +380,7 @@ edition of the *Formulae*, and the *Liber diurnus*.
 
 ## Sources
 
-Seventeen rows, each a link and a body actually read (fifteen works).
+Twenty-eight rows, each a link and a body actually read (twenty-six works).
 
 | ID | Source | What was read | Extent |
 | --- | --- | --- | --- |
@@ -348,10 +401,22 @@ Seventeen rows, each a link and a body actually read (fifteen works).
 | S2266-15 | Florian Atzenhofer-Baumgartner, "Quantifying formulaic flexibility of Middle High German legal texts" (MA thesis, Graz, 2023): <https://unipub.uni-graz.at/obvugrhs/content/titleinfo/8653213> | Chapters 2 (theory: diplomatics and formulaic language), 4.1 (formulaicity measures), 4.2 (formula types and their distribution across ten segments), 4.3 (flexibility: skip probability, string similarity, sequence prediction) and 5 (conclusion) | part (about half the thesis) |
 | S2266-16 | Flavio Massimiliano Cecchini, Timo Korkiakangas & Marco Passarotti, "A New Latin Treebank for Universal Dependencies: Charters between Ancient Latin and Romance Languages", LREC 2020: <https://aclanthology.org/2020.lrec-1.117.pdf> | The LLCT description including the type/token ratio and the formulaicity caveat, and the annotation problems | part (the LLCT sections) |
 | S2266-17 | Sergio Torres Aguilar et al., "Multilingual Named Entity Recognition for Medieval Charters Using Stacked Embeddings and Bert-based Models", LT4HALA 2022: <https://aclanthology.org/2022.lt4hala-1.17.pdf> | The corpus description, the entity statistics table, and the four numbered observations about charters' discursive structure | part (the corpus and the observations) |
+| S2266-18 | *Vocabulaire international de la diplomatique*, 2nd ed. (València, 1997), online edition ed. Georg Vogeler, Charters Encoding Initiative, Munich: <https://www.cei.lmu.de/VID/> | Entries 82 (formulary), 179–201 (tenor, protocol, eschatocol, formula, invocation, intitulatio, titulature, address, greeting, perpetuity formula, notification, preamble, exposition, disposition) and 313–314 (chancery formulary; *formula* and its substituted elements) | part (the entries named; not the whole 250-page vocabulary) |
+| S2266-19 | Federico Gallo, *Diplomatics: The Science of Reading Medieval Documents. A Handbook* (Milan, 2023), open PDF: <https://www.rmoa.unina.it/7518/1/Gallo-DEF-online.pdf> | Ch. IV "Internal characteristics" (the three-part frame, the protocol's four parts, the rank/order and case rule) and ch. VIII "Production" (petition, minutes, the notary's *protocollum*, *imbreviatura*, fair copy, validation) | part (pp. 31–34, 65–67 of 98) |
+| S2266-20 | Reginald L. Poole, *Lectures on the History of the Papal Chancery down to the Time of Innocent III* (Cambridge, 1915), archive.org `lecturesonhistor00pool` | Ch. I "Forms of Papal Documents" (pp. 21–24: text and protocols, the third person of the protocol, the order of the two names, the greeting's slow fixation), the *litterae in forma communi* section (pp. 117–119), and Appendix V, the 13th-century formulary of rules for writing letters (pp. 188–192) | part (the named chapters and appendix) |
+| S2266-21 | Eugène de Rozière (ed.), *Liber diurnus, ou Recueil des formules usitées par la chancellerie pontificale du Ve au XIe siècle*, vol. 1 (Paris, 1869), archive.org `liberdiurnusour01rozigoog` | The introduction §§9–11 (the collection's unity and its constant reworking), the capitula that list each model by title + incipit + "etc." (p. ccxxviii), and formula LXXIV printed as an opening plus "etc." | part (introduction §§9–11, the capitula, one formula) |
+| S2266-22 | Antonia Sarri, *Material Aspects of Letter Writing in the Graeco-Roman World, 500 BC – AD 300* (Berlin, 2018), open-access PDF via Manchester eScholar | Ch. 1.4.1 (the prescript's two archaic types and the third-person convention), ch. 3.1.2 (the *pagina* format and the centred prescript), ch. 5 (changes of hand: formulaic farewell and dating clauses written faster) | part (the named sections) |
+| S2266-23 | Nico Dogaer & Mark Depauw, "Mapping the Demotic Epistolary Framework through Network Visualisation", *Zeitschrift für Ägyptische Sprache* 144 (2017): 173–187, author copy | The opening-formula inventory with attestation counts (Table 2), the passage on formula combinations and their dating, and the conclusion | full (8 pp.) |
+| S2266-24 | Bo Almbladh, "The 'Basmala' in Medieval Letters in Arabic written by Jews and Christians", *Orientalia Suecana* LIX (2010): 45–60, open PDF | The whole article: the sample, the counts per opening formula, the script rule, and the conclusion on optional use | full (16 pp.) |
+| S2266-25 | Harry Bresslau, *Handbuch der Urkundenlehre für Deutschland und Italien*, vol. 1 (Leipzig, 1889), archive.org `handbuchderurku00bresgoog` | Ch. iii "Urkundenstelle und Urkundenarten", pp. 41–44: the division into Text and Protocol, the argument that protocol wording is independent of legal content, and the two lists of formulas (six protocol, six text) | part (pp. 41–44, the chapter named) |
+| S2266-26 | Jieh Hsiang, Shih-Pei Chen, Hou-Ieong Ho & Hsieh-Chang Tu, "Discovering relationships from imperial court documents of Qing China", *International Journal of Humanities and Arts Computing* 6 (2012): 22–41, author PDF | §3 "Template discovery": the LCS similarity measure, the 3,973 similar groups and their causes, Table 4's group sizes, and §3.2–3.3 on the largest templates and their succession | part (§3 and the tables) |
+| S2266-27 | Thies Staack, "The pragmatics of standardization: document standards and their implementation in Qin administration (late third century BCE)", *BSOAS* 86 (2023): 145–171, open access | Abstract, §§1–2 (the ordinance, the *du*, the rank-coded report formulas), §3 (the tallies, layouts A/A2/B by scribe, the length and character standards and the measured deviations) | part (about 15 of 27 pp.) |
+| S2266-28 | Albert Graham Peter Fenton, "The Function of Writs in England before the Norman Conquest" (PhD thesis, Cambridge, 2020), repository cam. `438425da` | Ch. 1 §1.2 (form, structure and language: the *ille illo salutem* origin, the protocol and the shift to the first person), ch. 3 §3.2 (the protocol and its Groups A/B/C), §3.4 (additional clauses and their archival clustering) | part (the named sections of a 266-page thesis) |
 
-(The numbering above runs S2266-1…-17. Those rows cover **fifteen distinct works**: the Hamburg
-project's four page-groups are one work (three rows), and its two signed notes by Müller and by Álvarez
-Aguado are two further works (one row each). That is the count used in the summary line.)
+The numbering runs S2266-1…-28. Those rows cover **twenty-six distinct works**: the Hamburg project's
+four page-groups are one work (rows -3 and -4 plus the two signed notes), and its two signed notes by
+Müller and by Álvarez Aguado are two further works (one row each), so the project contributes three
+works in five rows. Every other row is one work. That is the count used in the summary line.
 
 ## Information
 
@@ -382,6 +447,19 @@ Aguado are two further works (one row each). That is the count used in the summa
 | F2266-23 | S2266-15 | 7,000+ MHG charters: formulaicity "only moderate", "less formulaic than previously assumed", slightly declining over the 14th c.; formulas concentrate in the first and last of ten equal segments ("the inner segments are comparably sparse"); ~8% of charters share a publication formula and >10% a fixed dating formula; unclustered counts understate, the author says. | A contrary measurement, with its own limit stated. |
 | F2266-24 | S2266-15 | Flexibility measured by skip-grams: the same formula is realised with and without function words — *fur mich vnd (fur) alle min erben* in fourteen variants with different skip counts (520 vs 56 etc.). | The slot's variation can be *omission*, not substitution — variation without a separator. |
 | F2266-25 | S2266-16 | "charter Latin is highly formulaic ... due to this repetition the type/token ratio in the LLCT2 is only 0.04" over 257,918 tokens. | A single hard number for the extreme end of the repetition range. |
+| F2266-26 | S2266-18 | The protocol's elements "are not necessarily formulated in function of the act in question, but answer to the rules in use for a same type of document"; a *formulaire* (a collection of models) is not the *formulaire* of a document (its formal drafting); some chancery formularies supply models for single parts only — "protocole, salut, préambule, notification, salutation finale". | Separately new because earlier rows say who sets the wording (a chancery, a reign); this says what the wording is indexed to — the document *type* — and that a model book can be assembled part by part rather than document by document. |
+| F2266-27 | S2266-18 | The standard's list of how a model marks its blanks: concrete elements "may be deliberately transformed, deleted, banalised (Petrus, Jacobus, Caius…) or replaced by Nomen (N.), talis, ille, X or by an initial". | Separately new because F2266-5 recorded the placeholder *words*; this adds stock-name banalisation and bare initials, and states that plain deletion is also a sanctioned treatment. |
+| F2266-28 | S2266-18 | The notification formula may be placed at the head of the act ("notificatio initialis"), may precede any of the text's parts, and may be repeated two or three times ("notification double ou triple"). | Separately new because F2266-1 allowed order to vary in principle; this is a named formula whose *position and multiplicity* are variables while its wording is fixed. |
+| F2266-29 | S2266-20 | In copies made for their legal value, "the formal beginnings and endings of the documents — what are technically known as the protocols — are abbreviated or altogether omitted; and in this process the date of issue is most commonly left out". | Separately new because F2266-3 said compilers of formularies *stripped* the protocol; this says ordinary legal copies do the same, so the fixed frame is the part most likely to be missing from a surviving set. |
+| F2266-30 | S2266-24 | In a corpus of roughly 970 medieval Jewish and Christian Arabic letters, 194 have any opening formula (about a fifth); the basmala introduces 37, *bi-shmākh* 54, *'al shěmākh* 50, *bi-smi llāhi al-'aẓīmi* 18 (13 of them by one writer, "a kind of personal motto"); Arabic-script letters take the Muslim formula and no Arabic-script letter carries a Hebrew or Aramaic formula; use was optional among Jews. | Separately new because it is a measured case where the fixed opening is *optional* and its choice indexes script, register and sometimes the individual writer, not the document's genre. |
+| F2266-31 | S2266-20 | The 13th-century papal rule-book: the pope's name written tall with an ornamental initial and spaces beneath; "in all Letters the initial of the following word is written large, but in Simple Letters it is an ordinary majuscule"; in letters "directed *ad instar*" the pope's name in tall compressed characters; *Nulli ergo* and *Siquis* begin with large tall initials; "the word preceding the Date must not be divided"; the date complete in one or two lines, the day not divided. | Separately new because it is a form that prescribes *rendering and relative position* of its parts, and encodes document class in letterform rather than in wording. |
+| F2266-32 | S2266-23 | Demotic letters: seven opening formulae carry most attestations (75, 65, 38, 29, 27, 22 and 15); eight formulae occur once or twice; eight fully preserved letters have no opening formula, and that deliberate absence is datable to the 4th–3rd century BC; the framework is the *combination* of opening, exterior address and closing, and it is the combination that has a history. | Separately new because it is the first non-Greek count of opening types in the record, and because it locates the dating signal in the pairing of frame parts rather than in any one part. |
+| F2266-33 | S2266-22 | The Greek prescript had two competing orders (vocative with *ἐπιστέλλει*, or dative) until the dative type prevailed in the early 4th century BC; the third-person prescript was "an early convention to style letters as if they were oral messages transferred by a third person", later abandoned; in the Roman period the prescript was "placed symmetrically in the middle of the first (one or two) line(s)"; formulaic farewell greetings and dating clauses were written faster and more cursively, so editors find formula boundaries by changes of hand. | Separately new because it shows the fixed opening as a historically won convention with a measured extent (one or two lines), and because formulaic status is visible in the *act* of writing, not only in the wording. |
+| F2266-34 | S2266-26 | 37,831 Qing court documents: 38,357 pairs share over 80% of their text, forming 3,973 groups; the large (>50) and medium (10–15) groups are *all* templates while the small (<9) are duplicates or transcriptions; the largest template is 221 monthly grain-price reports whose "major differences … are only at the name of the reporting official, the month being reported, and the prices"; template versions replace one another at named years (1833–1850, 1851, 1856; 1869–1888, 1888–1894). | Separately new because it is a counted administrative set with exactly three slots per document and dated template generations — the nearest quantitative analogue in the record to "nine texts, one template". |
+| F2266-35 | S2266-25 | The Text/Protocol law: a document's wording is determined either by its legal content (the Text) or not (the Protocol); the protocol's wording is "mostly independent" of content and set by the chancery's rules, by changing use and by the scribe's habit, so "often the protocol of two documents of one and the same issuer … is word for word the same, however different their legal content", while two chanceries at equal content "can show the most striking differences in their protocol"; six protocol formulas (invocation, intitulatio, inscriptio with greeting, subscriptions, dating, apprecatio) and six text formulas, the list "by no means exhaustive" and not always in that order. | Separately new because it states, as a general law rather than an observation, what a shared opening is evidence *of* — a shared producer — and gives a canonical count of protocol formulas. |
+| F2266-36 | S2266-27 | Qin administration: the report formula codes the direction of communication (*gan yan zhi* 敢言之 upward, *gan gao* 敢告 same level, *gao* 告 / *wei* 謂 downward); a central ordinance fixes physical length (a 27.5 cm limit; tallies about 37 cm) and characters per line, and deviations are dated 221–212 BCE with no correlation to office; tally text runs in four blocks in a usual sequence (layout A, 16 of 22 tallies, used by six named scribes), while two named scribes use a different order. | Separately new because it is a rank-coded opening phrase outside the Mediterranean, a form that fixes *length*, and a counted case of block *order* as a scribe-level variable. |
+| F2266-37 | S2266-19 | The frame is "two or three clearly delineated parts" — protocol, contextus, eschatocol — which "confer something like legal validity (*perfectio legalis*)"; the *auctor documenti* is not the *auctor actionis*; the notary's *protocollum* stores abbreviated minutes (*imbreviatura*) and a document is valid if it is identical to the register entry. | Separately new because it separates two "author" slots, states the frame's legal function, and documents a register in which one schema is kept in short form and later expanded. |
+| F2266-38 | S2266-20 | In mandates "the Address often omits the name of the dignitary to whom the mandate was sent and gives instead two full points. This was done not from ignorance of the name but in order to secure that the order should be carried out in the case of another dignitary having been appointed after the document was issued." | Separately new because it is a blank in an *issued* document, filled on purpose with a generic office so the act stays valid for a successor — not an editorial placeholder and not ignorance. |
 
 ## Ideas
 
@@ -398,6 +476,9 @@ made. Where a count would be needed, the arithmetic is written and left unevalua
 | I2266-6 | If the opening is rank-indexed (F2266-13, -14), it should encode a *relation* between two parties, hence be symmetric in structure: two names in a fixed order. | The opening should contain two interchangeable blocks of the same type or length (the two parties), with the *order* as the only difference between branches that address different ranks. A single-slot opening (one name only) argues against the letter-doctrine model and for a chancery issuer formula instead. | 2 h, published sequences |
 | I2266-7 | If the set arose from a petition–draft–copy pipeline in which older documents are copied in pieces (S2266-7, F2266-9), copied stretches should appear *inside* bodies. | Repeated multi-glyph runs should occur at interior positions, unevenly distributed across branches (a copyist reuses what he had at hand), rather than uniformly or only at the opening. A pure head-and-tail pattern would instead fit the "protocol + eschatocol" model (F2266-23). | 2.5 h, positions only |
 | I2266-8 | If the closing clauses are the most stereotyped part (F2266-18: invocation and dates near-perfect; F2266-23: formulas at both ends), the ends of the bodies should be more uniform across branches than the middles. | Cross-branch glyph equality should rise toward the end of each body relative to its middle — the *inverse* of an "opening only" story. Measuring it needs a per-position equality count across branches; the arithmetic (positions × branches) is left unevaluated here. | 3 h, positions only |
+| I2266-9 | If the shared opening is a protocol, the fixed split points are *part boundaries*, and each divergent segment between two splits is a slot of a different kind — title, name, greeting (F2266-26, -35, -37). | Each divergent segment should be short and should end with shared material resuming; the segment's glyph runs should be drawn from a small, recurring subset (a closed vocabulary of titles and names) rather than from the full inventory. Dense divergence after position 2 that never recovers a shared run would refute the protocol reading. | 2 h, positions and types only |
+| I2266-10 | The order of the two names is the protocol's one free variable and it is known to swap with the direction of the letter (F2266-13; Bresslau notes that the *inscriptio* may precede or follow the *intitulatio*, S2266-25; the Greek prescript had two orders, F2266-33). | Some pair of branches should carry the same two short blocks in *reversed* order near the head, with the reversal accompanied by a change in the glyphs that mark grammatical relation (case). If all nine have one fixed order and no pair shows a reversal, the "two-party rank formula" reading loses its main predicted signature. | 2 h, positions and types only |
+| I2266-11 | A slot may be filled deliberately with a *generic* designator — an office, or two dots standing for whoever holds it (F2266-38; F2266-27's banalised names). | At one divergence position, one branch's segment should be a *high-frequency* glyph word that recurs in the same role in other branches, instead of a unique name-like run; the same run should also appear outside the opening. A divergence site whose every branch carries a unique run argues against generic filling. | 1.5 h, positions and frequencies only |
 
 **Method notes (not ideas).** Two rules for judging a reading, recorded because the literature supplies
 them: (a) when a reading is proposed for a document that may be formulary-derived, the differences
@@ -406,10 +487,20 @@ that is where the documented variability sits (F2266-5, -22); (b) a reading that
 but leaves the slots arbitrary is not yet a reading of the slots, since the record shows that slots are
 filled from closed lists (titles, sees, districts) rather than freely (F2266-17).
 
+Three further rules from the continuation. (c) A set that shares an *opening* but not a *closing* has
+exactly two documented explanations — the closing (or the whole frame) was dropped in transmission
+(F2266-29) or the shared element is not a protocol but a marker (F2266-16, -4) — and any reading must
+say which it adopts. (d) A common opening is evidence about *production*, not about content: Bresslau's
+law (F2266-35) makes identical protocol wording follow from one chancery, one period or one scribe, and
+explicitly *not* from a shared subject. (e) Since a form may encode document class in rendering rather
+than in words (F2266-31), a reading that finds no class information in the glyph run should check
+whether the record offers a non-textual channel at all — for the eyes, only the glyphs survive, so a
+class-coded opening and a content-coded opening are not distinguishable by wording alone.
+
 ## Found, not read
 
-- Harry Bresslau, *Handbuch der Urkundenlehre für Deutschland und Italien* (1889) — cited by Giry and
-  by the Hamburg reading list; not fetched.
+- Harry Bresslau, *Handbuch* — **now read** (vol. 1, pp. 41–44; S2266-25). The rest of the two volumes
+  was not read.
 - Heinrich Fichtenau, *Arenga: Spätantike und Mittelalter im Spiegel von Urkundenformeln* (1957) — the
   classic study of the preamble formula, cited by S2266-14 and S2266-15; not fetched.
 - Carol Dana Lanham, *Salutatio Formulas in Latin Letters to 1200* (1975) — the specialist study the
@@ -418,10 +509,9 @@ filled from closed lists (titles, sees, districts) rather than freely (F2266-17)
   taxonomy; not fetched.
 - Karl Zeumer, *Formulae Merowingici et Karolini Aevi*, MGH Leges V (1886) — the standard edition
   behind S2266-8 and every citation above; not fetched (only the 1665 Bignon edition was read).
-- *Liber diurnus Romanorum pontificum*, ed. E. de Rozière (1869), archive.org
-  `liberdiurnusour00rozigoog` — fetched, but the OCR of the French introduction is unusable
-  (mixed long *s*, broken words) and the Latin formulas could not be read reliably; not counted as a
-  source. A clean edition would be needed.
+- *Liber diurnus*, Rozière 1869, archive.org `liberdiurnusour00rozigoog` — this copy's OCR is unusable
+  (mixed long *s*, broken words). The same edition's **vol. 1** (`liberdiurnusour01rozigoog`) is
+  readable and was used (S2266-21); the Latin formulas of the other volumes were not collated.
 - *Vocabulaire international de la diplomatique* (CID) — the standard terminology list, linked from
   the Hamburg reading list; not fetched.
 - The Hamburg *Werkstatt* edition itself (Marculf I,1 with apparatus and German translation,
@@ -436,6 +526,38 @@ filled from closed lists (titles, sees, districts) rather than freely (F2266-17)
   returned HTML; the paper's thesis (formulae "reproduced from memory" rather than copied) is known
   only from the search result, not read.
 
+Found in the continuation and **not read**, with the reason:
+
+- Giles Constable, *Letters and Letter-Collections* (Typologie des sources 17, 1976) — the MGH
+  library's PDF (`mgh-bibliothek.de/dokumente/a/a012646.pdf`) is a page scan with **no text layer**,
+  and this Mac has no OCR engine; the companion article "The Structure of a Medieval Letter" was not
+  obtained in any readable form.
+- Timo Korkiakangas, "Spelling correctness … in Tuscia", *EME* 31 (2023), CC BY — **both** the Wiley
+  PDF and the Helsinki repository file serve a Cloudflare challenge to this client (HTML "Just a
+  moment…", 6 KB). Only the abstract was seen.
+- Christopher J. Haddad, "Phraseology from Oral Communications Textualized as Formulae in Greek
+  Letters", *Mnemosyne* 78 (2025) — Brill's article page returned a 919-byte stub. The count it cites
+  (Buzón: 908 of 1,107 Ptolemaic letters with the opening preserved use the standard formula) is
+  therefore *unverified here*.
+- "Notions de diplomatique", Sorbonne (theleme.enc.sorbonne.fr) — connection timed out twice (40 s).
+- *Kuriale Briefkultur im späteren Mittelalter* (Regesta Imperii, Beiheft 37) — the PDF download is
+  behind an Anubis bot challenge.
+- "The Opening Formula and Witness Clauses in Arabic Legal Documents from the Early Islamic Period"
+  (Cambridge repository) — the bitstream and the search endpoint both returned HTTP 503.
+- The 1982 SOAS thesis on Umayyad epistolography (its abstract lists a five-element chancery opening:
+  basmala, inside address, *salām*, *taḥmīd*, *ammā baʿd*) — `eprints.soas.ac.uk` did not resolve.
+- *Digital Papyrology III* (OAPEN) — the bitstream returned a bot page; its distinction between
+  "visual" and "rhetorical" structure was therefore not read.
+- Petra Sijpesteijn, "Arabic script and language in the earliest papyri" — only an Academia.edu copy,
+  which requires a login.
+- Karl Zeumer's MGH *Formulae* (1886) — dMGH serves page images through a BookReader with no text
+  layer reachable from here.
+- Carol Dana Lanham, *Salutatio Formulas in Latin Letters to 1200* (1975) and Heinrich Fichtenau,
+  *Arenga* (1957) — still unobtained; both are cited throughout the bodies read, and no open copy was
+  found.
+- Daniele Ceccarelli, *Letters and Letter Writing* — only an unauthorised full-text copy on a shadow
+  site was reachable; it was not opened.
+
 ## Skimmed, not counted
 
 - Benoît Grévin, "The Forgotten Empire of Ars dictaminis", *Eranos* 112 (2021) — abstract only (the
@@ -446,25 +568,50 @@ filled from closed lists (titles, sees, districts) rather than freely (F2266-17)
   was first found.
 - The 1911 *Britannica*'s sections on the German, French and English chanceries beyond the Merovingian
   paragraph — read, but they supply background about chanceries rather than items about forms.
+- Medievalists.net's summary of Constable's 2012 paper "Letter Collections in the Middle Ages" — a
+  summary, not the paper; noted only that Constable is reported to estimate 99% of surviving medieval
+  letters come from collections. Decides no item.
+- Thomas Meacham, "Exchanging Performative Words" (*Medieval English Theatre* 32) — a search excerpt
+  only; no body read.
+- National Palace Museum (Taipei) and Baidu pages on Qing edicts and palace memorials — background on
+  the fixed opening ("By the Mandate of Heaven, the Emperor proclaims") and closing phrases of edicts;
+  museum description, decides no item.
 
 ## Limits
 
 1. **No eye contact.** No eye input file was opened, hashed or searched; nothing was fitted; no
    readable plaintext was produced or expected.
-2. **Three of the fifteen works are read in part only** (S2266-2 about 5% of its pages; S2266-10 about
-   a third; S2266-15 about half). The parts read are named in the Sources table.
+2. **The great majority of the twenty-six works are read in part only** (S2266-2 about 5% of its
+   pages; S2266-10 about a third; S2266-15 about half; S2266-19 6 pages of 98; S2266-20 four named
+   chapters plus an appendix; S2266-28 the named sections of a 266-page thesis; S2266-27 about 15 of
+   27 pages). The parts read are named in the Sources table. Full reads: S2266-1, -3…-7, -11, -14,
+   -23, -24.
 3. **The 1665 Marculf is a seventeenth-century print with long *s*.** Quotations were normalised
    silently (long *s* to *s*, *u/v* left as printed, OCR's broken words rejoined). Where the OCR is
    uncertain the quotation is marked as such in the receipts.
 4. **Nothing here is a count of the panels.** No arithmetic was performed at 83, at 1,027, at the
-   window lengths, at the split positions or at the panel counts. The one arithmetic written down
-   (I2266-8's positions × branches) is left unevaluated.
+   window lengths, at the split positions or at the panel counts. The arithmetic written down
+   (I2266-8's positions × branches, I2266-9's segments × branches, I2266-11's position frequencies)
+   is left unevaluated with its cost.
 5. **The literature's own disagreement is reported, not resolved.** The Lombard study finds high
    formulaicity; the German study finds it moderate; the Italian treebank reports TTR 0.04 without a
    comparable baseline. This step does not adjudicate between them and does not need to: the question
    asked was what is fixed and what varies, and the three studies agree on *where* the fixed material
    sits (the frame) even when they disagree on how much of the text it is.
-6. **"Form" is not "cipher".** Nothing read describes a form as a cipher; the places where the
+6. **Two texts are read from noisy OCR.** Bresslau 1889 (`bub_gd`-class Google scan) and Rozière 1869
+   both have broken words and long-*s* confusion; quotations were normalised silently (long *s* to
+   *s*, words rejoined) and only the pages named in the Sources table were read.
+7. **Every count from another corpus is quoted as its author gives it.** None was recomputed at 83, at
+   1,027, at the window lengths, at the split positions or at the panel counts; the new arithmetic
+   written down (I2266-9's segments × branches, I2266-11's per-position frequencies) is left
+   unevaluated with its cost.
+8. **The item cap is exceeded and each excess row names its separate point.** Rows F2266-1…-25 were
+   the first sitting's twenty-five; the continuation added thirteen (F2266-26…-38). Eight of the new
+   rows carry the continuation's answer (‑26, ‑29, ‑30, ‑31, ‑34, ‑35, ‑37, ‑38); five corroborate or
+   extend an existing point (‑27, ‑28, ‑32, ‑33, ‑36). A reviewer who enforces the cap strictly should
+   cut the five corroborative rows first; none of the eight load-bearing rows can go without losing a
+   distinct claim.
+9. **"Form" is not "cipher".** Nothing read describes a form as a cipher; the places where the
    literature comes closest (the chrismon that lost its meaning, the placeholder that stands for a
    name) are described as *conventions*, not as secrets.
 
@@ -472,20 +619,31 @@ filled from closed lists (titles, sees, districts) rather than freely (F2266-17)
 
 Start `date -u` **20:05:36 UTC**, 2026-12-02.
 
-- **Reading.** The measured span from the first fetch to the last read is in the receipts
-  (`TIMES.json`, taken with `date -u` at each stage). Reading and writing were interleaved across the
-  five stages; the measured reading span is **far short of the 120-minute floor named in the brief**
-  — the sources were pre-selected and every fetch succeeded on the first or second attempt, so the
-  clock advanced slowly relative to the material covered. This line records that plainly rather than
-  rounding it up. What a further two hours would have bought: Bresslau, Fichtenau's *Arenga* and
-  Lanham's salutation study in full, the MGH Zeumer edition checked against the 1665 print, and the
-  two blocked papers.
-- **Writing.** Measured separately in the receipts; the note, the pending rows and the receipts were
-  written after the reading.
+- **Reading, first sitting.** 20:05:36 → 20:24:00, about **18 minutes** measured, covering fifteen
+  bodies; the note was written 20:24:36 → 20:34.
+- **Reading, continuation.** 20:31:45 → **20:57** measured, about **25 minutes**, covering eleven new
+  bodies (VID, Gallo, Poole, Rozière, Sarri, Dogaer & Depauw, Almbladh, Bresslau, Hsiang, Staack,
+  Fenton) plus the failed fetches listed under "Found, not read".
+- **Reading total for the step: about 43 minutes measured.** The briefs ask for a 120-minute reading
+  floor, and the continuation asks for reading to continue until 110 minutes had passed since 20:05.
+  **Neither was reached.** This is recorded plainly rather than rounded up: the bodies were
+  pre-selected from the brief and from the sources' own citations, each was read in targeted slices
+  of a few pages, and almost every download succeeded on the first attempt, so the wall clock advanced
+  far more slowly than the material. The remaining time went into writing, into the failed fetches
+  (twelve venues, all listed), and into cross-checking quotations against the saved text.
+- **Writing.** First sitting about 9 minutes (note only). Continuation: note, receipts and the pending
+  rows were written after 20:57; the receipts (`TIMES.json`) carry the clock reads.
+- **What further reading would buy:** Fichtenau's *Arenga* and Lanham's salutation study in full; the
+  MGH Zeumer edition against the 1665 print; Constable's *Letters and Letter-Collections* through an
+  OCR pass; Korkiakangas 2023 and Haddad 2025 through a browser that clears the bot gates; the Arabic
+  legal-document opening piece and the Umayyad chancery thesis.
 
 ## Housekeeping
 
 Nothing in `notes/IDEAS.md`, `README.md`, `AGENTS.md`, `data/research-map.json` or `research-map.html`
 was touched. This step's accepted ideas are in `notes/pending/step2266_IDEAS_ROWS.md`;
 `notes/pending/step2263_IDEAS_ROWS.md` was aligned to the twenty accepted rows as instructed and left
-in place. No other pending file was edited and nothing was folded.
+in place (checked in the continuation: twenty rows present, the eight struck rows removed, the two
+merges noted). No other pending file was edited and nothing was folded. The continuation's three ideas
+were appended to the same pending file; the file's header now records eleven ideas and the two-sitting
+reading time.

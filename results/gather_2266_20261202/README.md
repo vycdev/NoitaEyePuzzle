@@ -84,3 +84,85 @@ dropped); no normalisation changes a word's sense. Uncertain readings are not qu
 ## Times
 
 See `TIMES.json`.
+
+
+## Continuation (same day, second sitting)
+
+Start `date -u` **20:31:45 UTC**; reading ended **20:56**; eleven new bodies in five further
+traditions. Same rules: generic client, one to three requests at a time, no login, no posts.
+
+| # | Requested | Result | Read as |
+| --- | --- | --- | --- |
+| 28 | `https://www.cei.lmu.de/VID/` | 200, 746,994 B | S2266-18 |
+| 29 | `https://www.rmoa.unina.it/7518/1/Gallo-DEF-online.pdf` | 200, 6,766,261 B | S2266-19 |
+| 30 | `https://archive.org/download/lecturesonhistor00pool/lecturesonhistor00pool_djvu.txt` | 200, 410,235 B | S2266-20 |
+| 31 | `https://archive.org/download/liberdiurnusour01rozigoog/liberdiurnusour01rozigoog_djvu.txt` | 200, 1,470,160 B | S2266-21 |
+| 32 | `https://pure.manchester.ac.uk/ws/portalfiles/portal/68511939/Material_Aspects_of_Letter_Writing_in_the_Graeco_Roman_World.pdf` | 200, 9,103,950 B | S2266-22 |
+| 33 | `https://lirias.kuleuven.be/retrieve/539053` | 200, 854,663 B | S2266-23 |
+| 34 | `https://www.diva-portal.org/smash/get/diva2:409138/fulltext01.pdf` | 200, 303,475 B | S2266-24 |
+| 35 | `https://archive.org/download/handbuchderurku00bresgoog/handbuchderurku00bresgoog_djvu.txt` | 200, 3,357,551 B | S2266-25 |
+| 36 | `https://digital.ntu.edu.tw/hsiang/pdf/Discovering%20Relationships%20from%20Imperial%20Court%20Documents%20of%20Qing%20Dynasty.pdf` | 200, 1,229,195 B | S2266-26 |
+| 37 | `https://www.cambridge.org/core/services/aop-cambridge-core/content/view/16C2D2DF…/S0041977X23000228a.pdf/…` | 200, 768,279 B | S2266-27 |
+| 38 | `https://www.repository.cam.ac.uk/bitstreams/d9b0cc84-5ca6-40e0-9f9b-57c5fcd2a34d/download` | 200, 13,942,357 B | S2266-28 |
+| 39 | `http://www.mgh-bibliothek.de/dokumente/a/a012646.pdf` (Constable 1976) | 200, 3,319,614 B; **page scan, no text layer**, no OCR on this Mac | not read |
+| 40 | `https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/emed.12619` | HTML "Just a moment…" (Cloudflare) | not read |
+| 41 | `https://researchportal.helsinki.fi/files/262956956/…pdf` | Cloudflare challenge page | not read |
+| 42 | `https://brill.com/view/journals/mnem/78/2/article-p325_8.xml` | 919 B stub | not read |
+| 43 | `https://theleme.enc.sorbonne.fr/cours/diplomatique` | connection timeout, twice | not read |
+| 44 | `http://www.regesta-imperii.de/fileadmin/user_upload/downloads/Regesta_Imperii_Beiheft_37.pdf` | Anubis bot-challenge page | not read |
+| 45 | `https://www.repository.cam.ac.uk/bitstreams/01c03a87…/download` and the search endpoint | HTTP 503 | not read |
+| 46 | `https://eprints.soas.ac.uk/29385/` | DNS did not resolve | not read |
+| 47 | `https://library.oapen.org/bitstream/handle/20.500.12657/98796/9783111070162.pdf` | bot page | not read |
+| 48 | `https://euppublishing.com/doi/pdfplus/10.3366/ijhac.2012.0036` and `/doi/full/…` | bot pages; the NTU author PDF (row 36) was used instead | — |
+| 49 | `https://www.dmgh.de/mgh_ll_5/index.htm` (Zeumer's MGH volume) | 200, 8,226 B; BookReader shell, no text layer reachable | not read |
+| 50 | `https://www.medievalists.net/2012/10/letter-collections-in-the-middle-ages/` | 200, 255,164 B | skimmed, not counted |
+| 51 | `https://www.zora.uzh.ch/entities/publication/…` and `https://benjamins.com/catalog/jhp.16004.tim` (Timofeeva 2019) | abstract only; article closed | not read |
+| 52 | `https://archive.org/advancedsearch.php` (Exler, Bresslau, *Liber diurnus*) | JSON; Exler returned 0 hits | discovery only |
+| 53 | `https://www.cei.lmu.de/guidelines/` | 239 B redirect stub | unused |
+
+## Short quotations kept for checking (continuation)
+
+- S2266-18 (VID 182): "dont les éléments ne sont pas nécessairement formulés en fonction de l'acte en
+  question, mais qui répondent aux règles en usage pour un même type de document."
+- S2266-18 (VID 314): "les éléments concrets ou certains d'entre eux (noms de personne ou de lieu,
+  chiffres, dates, etc.) peuvent être volontairement transformés, supprimés, banalisés (Petrus,
+  Jacobus, Caius...) ou remplacés par Nomen (N.), talis, ille, X ou par une initiale."
+- S2266-20 (Poole, p. 21): "The formal beginnings and endings of the documents—what are technically
+  known as the protocols—are abbreviated or altogether omitted; and in this process the date of issue
+  is most commonly left out."
+- S2266-20 (Poole, p. 22): "The Protocols on the other hand are strictly bound to a model which
+  permits little or no variation. The Pope announces his title and names the person whom he
+  addresses, with or without a greeting. This is all put in the third person, whereas in the Text the
+  writer speaks in the first and speaks to the person whom he addresses in the second."
+- S2266-20 (Poole, p. 118): "The Address often omits the name of the dignitary … and gives instead two
+  full points. This was done not from ignorance of the name but in order to secure that the order
+  should be carried out in the case of another dignitary having been appointed after the document was
+  issued."
+- S2266-20 (Poole, p. 190, Appendix V): "In all Letters the initial of the following word is written
+  large, but in Simple Letters it is an ordinary majuscule."
+- S2266-25 (Bresslau, p. 42): "die Fassung seiner Formeln selbst ist von dem letzteren meistens
+  unabhängig. Sie wird hauptsächlich bestimmt durch die in der Kanzlei des Ausstellers … geltenden
+  Anordnungen, ferner durch zeitlich und örtlich wechselnden Gebrauch sowie durch die individuelle
+  Gewöhnung des Schreibers der Urkunde."
+- S2266-25 (Bresslau, p. 42): "Darum ist häufig das Protokoll zweier Urkunden ein- und desselben
+  Ausstellers … wörtlich das gleiche, mag auch ihr Rechtsinhalt noch so verschieden sein."
+- S2266-22 (Sarri, pp. 40–41): "it seems more likely that it was an early convention to style letters
+  as if they were oral messages transferred by a third person."
+- S2266-22 (Sarri, p. 157): "this transformation is very common in farewell greetings and dating
+  clauses, because these parts, being formulaic and conventional, were often rapidly written."
+- S2266-23 (Dogaer & Depauw, p. 174): "In Demotic, some seven opening formulae make up most of the
+  attestations."
+- S2266-24 (Almbladh): "194 letters in the sample have some kind introductory formula … about one
+  fifth of the total number of letters"; "Arabic-script letters are thus usually introduced by the
+  Muslim formula … The opposite feature, that an Arabic-script letter has a Hebrew or Aramaic formula,
+  is not found."
+- S2266-26 (Hsiang et al., §3.2): "The major differences among the 221 documents are only at the name
+  of the reporting official, the month being reported, and the prices."
+- S2266-27 (Staack, p. 151): "the formula gan yan zhi 敢言之 'to venture to report it', which frames the
+  actual content of the official correspondence"; "gan gao 敢告 'to venture to inform', marks
+  communication on the same level, whereas gao 告 'to inform' or wei 謂 'to instruct' designate
+  downward communication."
+- S2266-28 (Fenton, §1.2): "writs uniformly begin with an opening clause (or 'protocol') that
+  identifies the sender of the writ and (usually) their social rank, and delineates the addressees";
+  Group A is "the 'standard' formulation, upon which other improvisations could be made, and within
+  which other individuals could be slotted."
