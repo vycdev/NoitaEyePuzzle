@@ -1,6 +1,6 @@
 # Step 2263 pending rows (lane 2) — shorthand and abbreviation inventories
 
-Reading-only step, 2026-12-02, 18:11–18:36 UTC measured (one sitting; see the note's limits — the
+Reading-only step, 2026-12-02, 18:11–18:39 UTC measured (one sitting; see the note's limits — the
 120-minute reading floor was not reached, and the note says so plainly). Nothing was run: no test,
 script, score, simulation, fit, family narrowing or key, and no Eye input file was opened.
 
@@ -24,7 +24,7 @@ instantiated on a text the reader knows by heart (the Carolingian Psalter in Tir
 record's declared facts.
 
 The full source, information and idea tables are in `notes/gather/GATHER_2263.md` (16 sources,
-65 information items, 8 ideas). Lane 1 owns `notes/IDEAS.md`; the rows below are the ideas only.
+74 information items, 8 ideas). Lane 1 owns `notes/IDEAS.md`; the rows below are the ideas only.
 
 | # | Idea | Hypothesis (one line) | Prediction about the published glyphs | Test | Result |
 |---|---|---|---|---|---|

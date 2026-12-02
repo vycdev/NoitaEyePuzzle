@@ -155,6 +155,15 @@ One point per row; quotes are given in the language read, trimmed to the clause 
 | F2263-63 | S2263-6, preface | A dictionary is not enough: it "ne contient pas tous les mots ni toutes les formes; l'important est de savoir s'en servir", and students must not report notes "là où il n'y en a pas". | The failure mode of a shape-spotter is false positives, not missed signs. |
 | F2263-64 | S2263-12, "List of Similar Words" | The 1884 manual prints the collisions with position figures: `pn` = *pan, pawn, pine, opine* (1st position), *pen, pain, pun, open* (2nd), *pin* (3rd). | The intended homograph set is published — one outline, up to a dozen readings. |
 | F2263-65 | S2263-5 | "Il n'existe aucune règle définissant la manière dont le mot doit être précisément noté … il appartient au scripteur de définir son propre système", and the system's instability is why it died out. | Writing is free, reading is not: the encoder improvises, the decoder must know the improviser. |
+| F2263-66 | S2263-15, p. 263 | The 2021 challenge drew "over a thousand" download of entry forms and produced "only sixteen valid entries". | The measured yield of a well-publicised decoding effort on a multi-valued shorthand: about one entry per sixty enquiries. |
+| F2263-67 | S2263-15, pp. 263–264 | Correction ran in three phases by agreement count — five or more transcribers, then three or four, then one or two — with readings classed "possibly correct" and "probably correct", and "the more gaps we were able to fill, the more interpretable the remaining symbols became". | A published protocol for resolving several-valued signs by reader consensus plus context bootstrapping. |
+| F2263-68 | S2263-7 §1.54 | "Not all medieval sigla are initial letters of the words they represent": *enim*, *igitur*, *non*, *vel*, *ergo*, *nihil*, *supradicta* have conventional non-initial signs. | The wholly arbitrary layer sits precisely on the most frequent function words. |
+| F2263-69 | S2263-14 ¶¶88–89 | Vowel omission is also phonotactic, not only grammatical: an unaccented vowel in a vowel pair "may be omitted", and short *u* and *ow* are omitted "before w, ng, nk, nl, nd". | Two independent licensing principles for omission, and both are properties of the language rather than of the sign. |
+| F2263-70 | S2263-8, ch. II | The *nomen sacrum* sign is a semantic flag: *ihs* for the divine and "per omnes litteras scribitur" when it means a mere man; correctors expanded *sps*/*dns*/*scs* wherever they were used "in a non-theological sense". | A sign can mark register rather than abbreviate, and the record preserves corrections that prove its value is contextual. |
+| F2263-71 | S2263-13 §57 | A small tick on a diphthong sign "may represent any short vowel immediately following the diphthong"; these are "called triphones because they represent three vowels in one sign". | A sign whose declared value is a slot — "any short vowel" — rather than a phoneme: under-specification is designed in. |
+| F2263-72 | S2263-13 ch. XX–XXI | The direction of writing a stroke is fixed by rule for the same letter — *r* and *l* are written upward or downward "if a vowel precedes", "if initially circled", "before t, d, ch, j …", "whichever gives the better outline". | Allograph selection is tabulated: one value, two forms, chosen by neighbouring vowels and joinability. |
+| F2263-73 | S2263-12, "List of Contracted Words" | The 1884 reporter's manual prints a plain alphabetical list of individually contracted words ("February", "exchequer bill", "executrix", "extemporaneous"), each with its own outline. | The Carolingian architecture — an element chart plus an alphabetical word lexicon — is re-invented intact a thousand years later. |
+| F2263-74 | S2263-10, pp. 430–431 | Isidore's grammar carries six classes of *nota*: critical signs, Tironian shorthand, legal sigla, military marks, cryptographic scripts and finger signs; Steinová shows the inclusion is "eccentric and innovative, and not standard or representative of the practices". | The canonical taxonomy of marking systems is itself a literary construction, not a description of any practice. |
 
 ## Ideas
 
@@ -186,10 +195,11 @@ estimates. Each is checked against `notes/IDEAS.md` and the gather notes; none d
 
 ## Limits
 
-1. **Reading time.** Measured with `date -u`: 18:11 → 18:36 UTC, about 25 minutes of the 120-minute
-   floor this step set. The floor was not reached. The bodies and the extraction are listed in full so
-   the shortfall can be judged; a deeper sitting would re-read S2263-12, -13, -14 in whole (their
-   exercises carry the collision lists) and open the four "found, not read" references.
+1. **Reading time.** Measured with `date -u`: 18:11 → 18:41 UTC, about 30 minutes of the 120-minute
+   floor this step set. The floor was **not** reached, and this line records that plainly rather than
+   rounding it up. The bodies and the extraction are listed in full so the shortfall can be judged; a
+   deeper sitting would re-read S2263-12, -13, -14 in whole (their exercise plates and collision lists
+   carry facts I could only sample here) and open the four references named under "Found, not read".
 2. **Engraved tables.** The centre of every manual here is a plate of shapes, and OCR cannot read
    plates. Schmitz's 132 tables, Kopp's lexicon figures, Gurney's alphabet and arbitrary-character
    tables, Chatelain's autograph lexicon and Pitman's exercise plates were therefore *not* read as
