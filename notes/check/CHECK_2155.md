@@ -1,0 +1,77 @@
+# Check of GATHER_2155 (Codex checker, GPT-6, 2026-12-02 15:40:26–15:46:52 UTC)
+
+## Summary
+
+All four Information rows are accurate at the level they claim. The 22 source descriptions are plausible, with two mathematical scope clarifications below.  
+The August 14 posts record a player's doubts, and the archived August 15 Summit schedule lists gameplay segments only.  
+The Ice Caves wand advice likely refers to the separate Buried Eye Room. Step 2153 already documented that teleporter.  
+The November 2022 reread and wordplay are visible in the forum post. The linked Discord image still returns 404.  
+FuryForged's current description directly records the PAM5 withdrawal. The page dates the upload and leaves the rejection method and edit date unspecified.  
+The alternating-overlap idea offers the sharper future check. It can rule out all 768 specified settings if every setting forces duplicate codewords or an overfull boundary class.
+
+## Counts
+
+| | in note | checked | CONFIRMED | PARTLY | WRONG | UNREACHABLE | NOT A FACT | ALREADY KNOWN |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Information | 4 | 4 | 4 | 0 | 0 | 0 | 0 | 1 |
+
+| | in note | checked | NEW AND SOUND | DUPLICATE | ALREADY TESTED | CONTRADICTED | VAGUE |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Ideas | 2 | 2 | 2 | 0 | 0 | 0 | 0 |
+
+| | listed | checked | problems |
+| --- | ---: | ---: | --- |
+| Sources | 22 | 22 | One live-access caveat resolved through an archive, plus two scope clarifications. Zero duplicate rows or search-results-page rows. |
+
+## Information items
+
+| # | item (short) | verdict | evidence |
+| --- | --- | --- | --- |
+| F2155-1 | August 2021 Summit exchange and schedule | CONFIRMED | Forum posts 516949132 and 516965156 both display August 14. Resistentialism announces a Sunday Summit. Zamujasa asks whether it will cover more than community updates and says the puzzles seem “unfinished or unsolvable,” explicitly a personal impression. Under August 15, the archived wiki body lists Noita Together, two speedgrinding matchups and Noita Together with Chat. This verifies the listed agenda. The forum reply predates the event. An [April 5 post already in step 2149](../gather/GATHER_2149.md#sources) records an earlier expression of doubt. [Summit announcement](https://forums.somethingawful.com/showthread.php?threadid=3899511&pagenumber=142#post516949132), [Zamujasa's reply](https://forums.somethingawful.com/showthread.php?threadid=3899511&pagenumber=142#post516965156), [archived August schedule](https://web.archive.org/web/20250418105112id_/https://noita.wiki.gg/wiki/Noita_Summit#15_August_2021) |
+| F2155-2 | Ice Caves wand advice and Buried Eye Room | CONFIRMED + ALREADY KNOWN (room and teleporter only) | Stoca Zola's November 5 post says “ice caves you can solve the eye puzzle” in a list of wand opportunities, with no East or West panel or decoding attempt. The guide, published December 4, 2020, locates the Buried Eye Room in the Snowy Depths and describes Teleportatium opening a portal to “two wands.” The match in location, eye and wand context supports the note's qualified reading. The specific identification remains an inference. The concurrent step 2153 appeared in Git before step 2155 and documents the same named scene and teleportation route. The guide's wand count and the reading of this particular forum post add detail. [Forum post](https://forums.somethingawful.com/showthread.php?threadid=3899511&pagenumber=144#post519012466), [player guide](https://note.com/mechanetai/n/n305769713195?hl=en), [F2153-3 and F2153-4](../gather/GATHER_2153.md#information) |
+| F2155-3 | November 2022 document reread and missing attachment | CONFIRMED | The November 7 post reads “was looking over the eye glyph puzzle documents again” and makes the imaginary-unit pun. Its embedded URL returned HTTP 404 with “This content is no longer available.” An exact Wayback CDX query for HTTP-200 captures returned an empty list. The post provides no verified passage, author, panel ID, or cipher trial. The register already records a separate use of the phrase in a developer interview. [Forum post](https://forums.somethingawful.com/showthread.php?threadid=3899511&pagenumber=167#post527538973), [attachment](https://cdn.discordapp.com/attachments/618309646104657920/1038999748063014963/image.png), [CDX query](https://web.archive.org/cdx/search/cdx?url=cdn.discordapp.com%2Fattachments%2F618309646104657920%2F1038999748063014963%2Fimage.png&output=json&filter=statuscode%3A200&collapse=digest), [developer register](../DEV_STATEMENTS.md) |
+| F2155-4 | December 2022 PAM5 link and uploader's withdrawal | CONFIRMED | KillHour's December 10 post worries it might become a “red herring” and links the same video ID. The watch HTML lists FuryForged and a December 9, 2022 publication date. Its current title is prefixed “[Debunked]” and the description reads “this theory was debunked by members of the community.” It links The Emerald Tablet and supplies neither a reproducible procedure nor an exact edit date. The December 9 date belongs to the upload. The earlier GLoWhNo chapter was a topic locator. [Forum post](https://forums.somethingawful.com/showthread.php?threadid=3899511&pagenumber=167#post528324668), [uploader's watch page](https://www.youtube.com/watch?v=TdHYTu99GZ4), [S2135-336](../gather/GATHER_2135.md#sources) |
+
+## Ideas
+
+| # | idea (short) | verdict | pointer or reason | promise 1–5 | sharpest prediction | cheapest test, cost |
+| --- | --- | --- | --- | ---: | --- | --- |
+| I2155-1 | Jointly maximize three same-cycle pair overlaps | NEW AND SOUND | A triple with offsets 0, s and t must realize the third relative shift t−s simultaneously. Its joint maximum plus the old independent maxima for the other pairs is an upper bound on the total. Taking the largest single gap is valid even when candidate triples share pairs. The older exact tiny controls and four-designated union provide checks, and I2145-2 concerns filler assignments across lengths. [Fixed-hold bound](../HOLD_ASSIGNMENT_PAIR_BOUND.md#model-and-bound), [grouped baseline](../HOLD_ASSIGNMENT_PAIR_BOUND.md#group-all-cycles-of-each-length), [I2145-2](../gather/GATHER_2145.md#ideas) | 2 | For the published first-eight frame, every legal common-reset fixed-hold key must have support at least the tightened grouped minimum. A value of 26 or higher would rule out support 25 in that frame. | Compare the corrected cell bound with exact injective shift placements on tiny synthetic schedules, then compare the old and new grouped floors on one full-size supplied-key plant. About 1–2 hours. |
+| I2155-2 | Alternate one- and two-character overlaps | NEW AND SOUND | Fixed-overlap connectivity and variable-width unit overlap use one overlap count. The mod-101 window proof also uses a fixed stride and acts on integrated states. I2152-1 concerns truncated serialized blocks. The alternating rule instead ties glyph-label coordinates on two boundary phases under one common codebook. [Fixed-overlap theorem](../OVERLAP_FAMILY_BOUND.md), [fixed-stride windows](../AFFINE_MOD101_STATES.md#overlapping-groups-fail-for-every-fixed-length-of-two-or-more), [variable-width result](../../data/research-map.json), [I2152-1](../gather/GATHER_2152.md#ideas) | 3 | In the published first eight, some width and parity vector must leave every pair of labels distinguishable by its forced component vector. At width 5, every class with the same four boundary components must also contain at most 30 labels because only the center can distinguish its members. A surviving frame would still require an alphabet assignment. | Validate the equality construction on planted alternating-stride examples and tiny exhaustive codebooks, then check the 768 settings in a separately authorized first-eight comparison. About 45–75 minutes. |
+
+## Sources spot-check
+
+All 22 rows were checked. Each named source exists and contains the relevant material. The original source list uses four distinct forum pages. The fifteen local URLs also occur in step 2135's catalogue and are distinct rereads in this note. The locator receipt and the Discord attachment are outside the 22-row table. [Gathering note](../gather/GATHER_2155.md#sources), [locator receipt](../../results/gather_2155_20261130/LOCATORS.md), [earlier catalogue](../gather/GATHER_2135.md#sources)
+
+| # | check |
+| --- | --- |
+| S2155-1 | Anonymous HTTP 200. The 40 posts span July 21–September 26, 2021. The August 14 reply gives a player opinion and separately describes ordinary parallel-world progression. [Page 142](https://forums.somethingawful.com/showthread.php?threadid=3899511&pagenumber=142) |
+| S2155-2 | Anonymous HTTP 200. The 40 posts span September 27–November 2, 2021. NoEyedSquareGuy adds the Eyes remark below the quoted KillHour line, as described. [Page 143](https://forums.somethingawful.com/showthread.php?threadid=3899511&pagenumber=143) |
+| S2155-3 | Anonymous HTTP 200. The 40 posts span November 3–20, 2021. Stoca Zola's wand advice and both November 17 posts are present. [Page 144](https://forums.somethingawful.com/showthread.php?threadid=3899511&pagenumber=144) |
+| S2155-4 | Anonymous HTTP 200. The 40 posts span November 2, 2022–January 22, 2023. The reread, the reply framed as recollection and the December video link are present. [Page 167](https://forums.somethingawful.com/showthread.php?threadid=3899511&pagenumber=167) |
+| S2155-5 | The live page and MediaWiki parse API returned 403. The search index surfaced the wiki section and the April 18, 2025 Wayback replay returned HTTP 200 with the same August agenda. The listed source is the wiki page itself. [Live wiki](https://noita.wiki.gg/wiki/Noita_Summit#15_August_2021), [archived wiki](https://web.archive.org/web/20250418105112id_/https://noita.wiki.gg/wiki/Noita_Summit#15_August_2021) |
+| S2155-6 | HTTP 200. The English guide displays the publication date and includes the Buried Eye Room, liquid trigger and two wands. [Player guide](https://note.com/mechanetai/n/n305769713195?hl=en) |
+| S2155-7 | HTTP 200 via direct watch HTML. Publisher metadata and the full description contain the title, publication date, attribution and worksheet link. The description is sufficient for the source row. [PAM5 watch page](https://www.youtube.com/watch?v=TdHYTu99GZ4) |
+| S2155-8 | The design gives both conditional matching variants and the equivalent closed-form quota. The later attempt returned UNKNOWN. [Design](../PLAINTEXT_DIFFERENCE_NEIGHBOR_HALL_SOURCE.md), [result](../PLAINTEXT_DIFFERENCE_NEIGHBOR_HALL_RESULT.md) |
+| S2155-9 | The necessary witness and all 83 zero hypotheses were checked. The matching/path and zero-class stages each have a result. [Graph note](../PLAINTEXT_DIFFERENCE_RIGID14.md), [matching/path result](../PLAINTEXT_DIFFERENCE_MATCHING_PATH_RESULT.md), [zero-class result](../PLAINTEXT_DIFFERENCE_ZERO_CLASS_RESULT.md) |
+| S2155-10 | The report gives 427 entered nodes before the retained-proof byte ceiling and documents the follow-up constraints. [Wholeword report](../PLAINTEXT_DIFFERENCE_WHOLEWORD.md) |
+| S2155-11 | The design gives the zero-label partition, five nonzero classes, partner rules and 14-label quota. The companion result uses the design. [Zero-class design](../PLAINTEXT_DIFFERENCE_ZERO_CLASS.md), [result](../PLAINTEXT_DIFFERENCE_ZERO_CLASS_RESULT.md) |
+| S2155-12 | The report records abstract controls and a first-eight UNKNOWN. The next documented line adds conditional neighborhood matching. [Zero-class result](../PLAINTEXT_DIFFERENCE_ZERO_CLASS_RESULT.md), [neighbor-Hall result](../PLAINTEXT_DIFFERENCE_NEIGHBOR_HALL_RESULT.md) |
+| S2155-13 | The 24-letter screen gives 0/300 common settings and one syntax-only classifier under independent body framing. A57 includes both fixed tables. [Orientation screen](../BACON_ORIENTATION_SCREEN.md#outcome-and-limits), [ledger](../IDEAS.md) |
+| S2155-14 | Independent pair maxima may conflict. The grouped result reaches 25, and the price follow-up gives a strict tiny witness with no full-size improvement. [Assignment report](../HOLD_ASSIGNMENT_PAIR_BOUND.md) |
+| S2155-15 | The all-label resource bound is capped at 12 using the stated event count. The older bound of 20 dominates it on that scope. [Resource note](../HOLD_RESOURCE_DOMINANCE.md) |
+| S2155-16 | The theorem fixes one overlap length, leaving only middle coordinates free where they exist. The variable-width map entry keeps one-character overlap. [Overlap theorem](../OVERLAP_FAMILY_BOUND.md#model-and-exact-bound), [research map](../../data/research-map.json) |
+| S2155-17 | The boundary certificate preserves completion of the four original grammars. The shuffle comparison reports 1,999/1,999 replicates at the complete-parse threshold and 1,992/1,999 with at least four full-leaf settings. [Prefix diagnostic](../PREFIX_GRAMMAR_BOUNDARY_DIAGNOSTIC.md) |
+| S2155-18 | The 42-rank bound uses the pooled shared-order scope. The October 9 extension bounds fixed distinct-output history lengths from returns and inventory. [Rank-deletion report](../RANK_DELETION_SUPPORT.md) |
+| S2155-19 | Both cited exclusions are present. The sliding-window claim applies to windows of length at least two mapped injectively to mod-101 states. The separate scalar result assumes an injective potential on the complete Markov state and universal no-repeat. [Affine-state report](../AFFINE_MOD101_STATES.md), [I2135-3](../gather/GATHER_2135.md#ideas) |
+| S2155-20 | The source derives at most one effective action when its output range and no-repeat rule hold at every deck. It then rules out an encoder if the actions must themselves generate the full permutation orbit. The source row compresses those two reachability statements. [Biased linear deck](../BIASED_LINEAR_DECK.md#model-and-conclusion) |
+| S2155-21 | The nonlinear label-only theorem and its escape premises are present. Catalogue 469 treats action-dependent and block readouts. [Checksum theorem](../DECK_CHECKSUM_POTENTIAL.md#model-and-exact-conclusion), [block follow-up](../DECK_BLOCK_POTENTIAL.md) |
+| S2155-22 | The full-group witness has 128 equal outputs with unequal states. The equal-start window cannot exceed the discrepancy threshold, and the report distinguishes full-window and suffix action assumptions. [Discrepancy report](../DECK_DISCREPANCY.md) |
+
+## Padding and counting
+
+The counts match the tables. Seven public sources plus fifteen local reads make 22 sources. Four rows report distinct dated evidence, and two rows specify future tests. **Padded items: 0.** The room and teleporter account for the one partial prior-record overlap, while the independent wand context adds evidence. The failed attachment is documented inside the reread item and adds no separate item to the count.
+
+Recomputed from printed inputs only. The resource ceiling is ⌈914/82⌉ = 12. For I2155-1, eight designated labels give 56 triples, and for each triple the sum of (L−1)(L−2) over lengths 3–82 is 177,120 ordered pairs. That makes 9,918,720 pairs per frame. I2155-2 has 3 × 2⁸ = 768 settings. The stated two-hour deadline also matches the printed start time. The audit used source text and existing results summaries. Neither proposed test ran.
+
+CHECK_SUMMARY step=2155 info=4 confirmed=4 partly=0 wrong=0 unreachable=0 notfact=0 known=1 ideas=2 new_sound=2 duplicate=0 tested=0 contradicted=0 vague=0 best_promise=3 padded=0
