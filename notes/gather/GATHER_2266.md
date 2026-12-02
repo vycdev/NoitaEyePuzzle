@@ -451,7 +451,7 @@ filled from closed lists (titles, sees, districts) rather than freely (F2266-17)
 
 1. **No eye contact.** No eye input file was opened, hashed or searched; nothing was fitted; no
    readable plaintext was produced or expected.
-2. **Two of the fourteen bodies are read in part only** (S2266-2 about 5% of its pages; S2266-10 about
+2. **Three of the fifteen works are read in part only** (S2266-2 about 5% of its pages; S2266-10 about
    a third; S2266-15 about half). The parts read are named in the Sources table.
 3. **The 1665 Marculf is a seventeenth-century print with long *s*.** Quotations were normalised
    silently (long *s* to *s*, *u/v* left as printed, OCR's broken words rejoined). Where the OCR is
