@@ -21,6 +21,14 @@ at **11:06Z** with Stage 10: the four-keyword Steam sweep, the guide sweep, the 
 repository index, and a whole read of the Russian page the Stage-1 table had quoted one line
 from. It adds one source row, two negative/coverage rows, two information rows and one idea.
 
+**A fifth session** (11:01:41–11:24Z) finished the 2021 comment set at 90 of 120 and closed two
+more venues with Stage 11. **A sixth session** resumed at **11:08:39Z** and closed at **11:32Z**
+with Stage 12: the comment root layer proved complete in both orderings, 21 further sub-replies
+were fetched (111 of 120 now read), the FlowThread route named last time was found and returned
+zero for a page that must have comments, and the Chinese and Russian Fandom eye pages were dated
+at **creation** rather than at last edit — which changes what their "two secrets" sentence is
+worth.
+
 **Short version.** The question was what the *discussion* layers record that the article
 texts do not. The answer this step can defend is mostly a dated map of closures: on
 2026-12-02, from this network, Fandom's article-comment layer cannot be read at all
@@ -30,7 +38,11 @@ and RSS endpoints refuse. What *is* readable adds four small bodies (the Chinese
 pair, two wiki talk pages, the Korean mysteries index), and one body that is moving fast
 enough to matter: the Korean research log gained **§27–§29 between 08:52 and 09:21 today**,
 after step 2248's read, and §27 carries a community observation about the nine
-position-0 trigrams that this repository has never quoted.
+position-0 trigrams that this repository has never quoted. The sixth session added the one
+provenance result this step can act on: the Chinese Fandom "two secrets" page began as an
+English copy in April 2022 and the Russian one was created whole in February 2026, so the two
+"two secrets" statements in those languages are translations of one English sentence rather
+than independent witnesses.
 
 ## Five-line summary
 
@@ -46,8 +58,10 @@ position-0 trigrams that this repository has never quoted.
    nothing else. The Tencent study sheet is a title and a script shell with zero archive
    captures, so it is found-not-read rather than a source.
 3. Four new bodies were readable, and two of them are the discussion layer the task asked
-   for: the **2021 Chinese column's comments** (90 of a reported 120 after session 5, 2021-03-12 → 2026-11-12, eight of them the column author's own replies)
-   and a **257 KB community document** ("Noita Eye Disc Cipher & Map") that had never been in
+   for: the **2021 Chinese column's comments** (111 of the 120 the endpoint reports,
+   2021-03-12 → 2026-11-12, eleven of them the column author's own replies; the 55-comment root
+   layer is complete in both the hot and the time ordering, so the nine left are deletions or
+   sub-replies no route served) and a **257 KB community document** ("Noita Eye Disc Cipher & Map") that had never been in
    the record. The others are the companion notebook and the **page-1 cover of the Chinese
    translation** of the Overview (dated 2022-08-09). The Korean research log gained §27–§29
    between 08:52 and 09:21 on the run date and has not moved since (`8a86674`).
@@ -181,7 +195,7 @@ would be a result; this is a dated route failure, recorded so that no later lane
 | en `Talk:Eye Messages`, `Talk:Cauldron Room` | `missing` |
 | ru `Talk:Eye Messages`, `Talk:Cauldron Room` | `missing` |
 | zh `Talk:眼睛密文`, `Talk:坩埚房间` | `missing` |
-| zh `眼睛密文` itself | exists, pageid 3585, 1,931 bytes, last revision **2022-08-09T19:04:56Z** |
+| zh `眼睛密文` itself | exists, ~~pageid 3585~~ **pageid 3581** (corrected in Stage 12; 3585 is the `Eye Messages` redirect), 1,931 bytes, last revision **2022-08-09T19:04:56Z** |
 
 The six talk pages have never been created; that extends S2245-89 and F2245-71 from the
 English wiki to both other Fandom editions and to the cauldron page.
@@ -559,7 +573,8 @@ the fourth was empty; each root carries up to three inline sub-replies. Deduplic
 **55 roots and 35 sub-replies = 90 distinct comments of the 120** the `all_count` field reports,
 spanning **2021-03-12 → 2026-11-12** (per-year: 2021 24, 2022 4, 2023 7, 2024 32, 2025 12, 2026
 11). That supersedes Stage 7b's "16 of 120"; 30 comments remain unserved (the pages stop after
-three, and the mode-2 time ordering was not tried). The article's author, `黑羽夜风`, is a
+three, and the mode-2 time ordering was not tried) — **superseded by Stage 12, which fetched the
+mode-2 ordering and 21 further sub-replies for 111 of 120.** The article's author, `黑羽夜风`, is a
 participant, so eight of the 90 are the author answering readers — the part of the body that
 carries the column's later self-corrections.
 
@@ -597,6 +612,74 @@ anti-bot page and no results, so the Chinese-language open-web route is unquerie
 empty; the Bilibili `view` API for `BV1UA411C7q4` answered **412** (risk control) on one attempt
 and was not retried, so the 2023 ChatGPT video is named by its id and not read.
 
+## Stage 12 — the comment layer completed, and the two Fandom pages dated at creation (session 6, 11:08–11:22Z)
+
+Every venue the task names had been closed or read by sessions 1–5, and lane 3's own state file
+now says its territory "is read out except account-only or Cloudflare-walled venues". This
+session therefore took the two gaps the note had written down rather than new territory: the
+**30 unserved comments** of the 2021 column, and the **one comment module** Stage 10 named but
+could not reach.
+
+**The root layer is complete, and the missing thirty are sub-replies.** Session 5 read 55 roots
+plus 35 inline sub-replies in the hot ordering (`mode=3`). This session read the same article in
+the **time ordering** (`mode=2`) with its `pagination_reply.next_offset` cursor: three pages of
+19 / 20 / 16 roots, `is_end` on the third, **55 distinct roots, of which 0 were not already in
+the hot pages**. So 55 roots is the whole root layer, and the gap to the reported 120 is
+sub-replies. Each root serves at most three inline; querying `/x/v2/reply/reply?root=<rpid>` for
+all 55 roots returned **56 distinct sub-replies**, **21 of them new**, for **55 + 56 = 111 of
+120** distinct comments. The nine that remain are served by no route tried: they are deletions
+or sub-replies under roots whose threads the API truncates, and the note stops counting there.
+
+What the 21 new sub-replies add is thin, and worth saying in one line so nobody looks again: two
+acknowledgements of the author's 2024 rejection, one "found the originals on the wiki, no need to
+send them", a 2021 "hurry up", eight "still nothing?" bumps, and three dated speculation posts
+counted as F2251-51. The cross-language explanation of the 15-digit repeat that F2251-27 quotes
+is in this set (2021-03-18), so F2251-27 is now anchored to a comment that was itself unread
+when it was written.
+
+**The FlowThread route, found.** Stage 10 recorded the Chinese wiki's comment module as named but
+unread because `getCommentList` answered 404 and the page binds no `wikiId`. The extension is a
+MediaWiki module and has its own API: `api.php?action=flowthread` answers
+`missingparam token` to a GET, `mustpostparams` to a token in the query string, and accepts
+**`type=list`** (the parameter takes `list`, not a number) with `pageid` and `limit`. On
+2026-12-02 it answers `{"flowthread":{"posts":[],"popular":[],"count":0}}` for **pageid 1924**
+(the eye page) and — the calibration that decides how to read it — the same zero for **pageid 1**,
+the front page. A wiki front page with zero comments means the instance either stores comments
+elsewhere or has never been used, so the zero on the eye page **cannot be read as "no one
+commented"**. The module stays in Found-not-read with its working parameter set; the attempt is
+recorded so that the next lane does not have to rediscover the route and does not over-read the 0.
+
+**Two Fandom pages dated at creation, not at last edit.** Both pages are inside credited editions,
+so they earn no new *edition* credit, but the note's earlier dates were last-edit dates and the
+creation dates say something different:
+
+| page | created | by | first revision | now |
+| --- | --- | --- | --- | --- |
+| zh `眼睛密文` | **2022-04-09T11:51:15Z** | Noel Cornehl | 2,089 B, the **English** Fandom text verbatim, prefixed `{{Translation|needed}}{{SpoilerPage}}` | 1,931 B Chinese stub, last edit 2022-08-09 |
+| zh `坩埚房间` | **2022-04-09T11:48:06Z** | Noel Cornehl | English text copy | 743 B, last edit 2022-08-08 |
+| ru `Eye Messages` | **2026-02-20T07:35:22Z** | Neon Fox77 | 14,020 B / 8,330 chars of wikitext, already the full Russian text | 6 revisions to 2026-07-18, three editors |
+| en `Eye Messages` | 2021-04-04T20:47:37Z | Quiddity-wp | "create basic from/using FuryForged's video" | = **F2211-23**, already held |
+
+The Chinese pair was therefore created **three minutes apart, in English, by one editor**, and the
+Chinese text is an August-2022 rewrite of that copy. That matters for counting: the Chinese
+"唯二" that F2251-2 and F2251-3 treat as a 2022 Chinese statement is a **translation of the
+English "one of two secrets"**, so Chinese and English are not two witnesses. The Russian page is
+the opposite case: created whole in February 2026 at 14 KB, so "the 2023-05-20 Fandom text in
+Russian" (the earlier session's phrasing) is a text *imported wholesale* into a page 9½ months
+old, and its opening flourish — "Добро пожаловать, искатель истинных знаний, в архивы «Посланий
+Ока»" ("welcome, seeker of true knowledge, to the archives of the Eye Messages") — is the
+translator's own, not present in the English. The page's cipher content is unmoved; what changes
+is that the Russian edition's eye page has a *creation date* and an editorial voice.
+
+**One more namespace negative.** Fandom's blog namespace is empty on this wiki: `allpages?
+apnamespace=500` returns `[]` and `list=search&srnamespace=500` returns `{"search":[]}` for *eye*
+and for *eye messages*. So the "user blog" discussion layer that some Fandom wikis carry does not
+exist here at all — a namespace-level answer, like the BWIKI talk namespace (S2251-21), rather
+than six per-page `missing` answers.
+
+**The Korean log, one HEAD.** `lumencrypt-research` is still `8a86674` at **11:09:22Z**, nearly two
+hours after §29. No §30 exists, so §29's retraction stands.
+
 ## Sources
 
 Read on 2026-12-02. "Body" = a text that was read; "negative" = a dated route or absence
@@ -626,15 +709,18 @@ edition or repository, read here for a specific question and **not** counted as 
 | S2251-19 | [Did anyone ever solve the eye puzzle or the cauldron room?](https://steamcommunity.com/app/881100/discussions/0/595145745197212875/), Noita General Discussions, **2025-04-08 14:49**, one reply 15:45 | **body (new)** | A returning player's two-part question; the reply: the cauldron "was speculated to help with a cipher that gave a useless message", "I believe it was also used to help out solve the Cessation quest", and on the eyes "Eyes? Nope. Nothing but red strings on a cork board." |
 | S2251-20 | Steam discussion and guide search (four + two keyword queries), GitHub repository search `q=noita+eye`, Russian Fandom `api.php` wikitext, Korean log HEAD, 2026-12-02 | **negative / coverage** | 4 × 10 discussion hits → 1 uncited eye thread (2 posts); 2 guide searches → only S2245-84; 51 repositories, 30 listed, all inside 2245's census; ru page = the 2023 Fandom text (see "already covered"); `8a86674` unmoved. |
 | S2251-21 | BWIKI discussion namespace, Steam screenshot `2095726259`, DuckDuckGo HTML endpoint, Bilibili `view` API for `BV1UA411C7q4`, 2026-12-02 | **negative** | `wiki.biligame.com/noita/api.php…apnamespace=1` → 200, `allpages: []` (no talk pages exist in that edition); the screenshot page has 2,477 characters of chrome and no eye text; DuckDuckGo 202 with no results; Bilibili `view` 412 risk control, one attempt. |
+| S2251-22 | [眼睛密文](https://noita.fandom.com/zh/wiki/眼睛密文), Chinese Fandom **pageid 3581** (not 3585), **first revision 2022-04-09T11:51:15Z** by Noel Cornehl, 2,089 B, plus its sibling 坩埚房间 (pageid at 2022-04-09T11:48:06Z) | **body (new state)** | Both pages were created three minutes apart by one editor as **English-text copies** carrying `{{Translation|needed}}{{SpoilerPage}}`; the eye page's first body is the English "one of two secrets … The other is the [[Cauldron Room]]" text with the 4-west/5-east split and the "one exception that has no western counterpart" sentence. The Chinese text of 2022-08 is a rewrite of this copy, not an independent composition. |
+| S2251-23 | [Eye Messages](https://noita.fandom.com/ru/wiki/Eye_Messages), Russian Fandom **pageid 717**, **created 2026-02-20T07:35:22Z** by Neon Fox77 at 14,020 B / 8,330 chars, **6 revisions** to 2026-07-18 (three editors: Neon Fox77, AvgRus, AstoundingCrab715) | **body (new state)** | Already the full Russian text at creation, opening with the translator's own flourish "Добро пожаловать, искатель истинных знаний, в архивы «Посланий Ока»" that is not in the English; then the two-secrets pairing, the "no published translation is successful" sentence, and the 2023 Fandom content the earlier session read. |
+| S2251-24 | Bilibili `reply/main` `mode=2` with `pagination_reply` cursor, per-root `/x/v2/reply/reply`, Fandom `allpages`/`search` in namespace 500, `api.php?action=flowthread&type=list`, `paraminfo`, 2026-12-02 | **negative / coverage** | Time ordering returns the same **55 roots** as the hot ordering (0 new); 55 per-root sub-reply queries give **56 subs, 21 new** → **111 of 120** distinct; Fandom blog namespace `[]` on both `allpages` and `search`; FlowThread `type=list` → `count: 0` for pageid 1924 **and** for front page pageid 1 (calibration fails, so the zero is unreadable as absence); `type` takes the string `list` and rejects numbers and `view`. |
 
-**Counting.** **21 source rows** in five sessions: fifteen bodies or body-level pages, of which
+**Counting.** **24 source rows** in six sessions: seventeen bodies or body-level pages, of which
 **eleven are new to this repository as texts** (S2251-1, -2, -4, -5 from session 1; S2251-13, -14,
--15, -16 from session 2; S2251-17, -18 from session 3; S2251-19 from session 4) and four are
-credited pages or repositories read for a question (S2251-3, -6, -7, -8), plus **seven** negative
-or coverage rows (S2251-9…-12, -20, -21, and the -21 addendum). Session 5 added no body — it
-finished one already counted (S2251-14, 90 of 120 comments) and closed two venues — so the
-defensible credit is unchanged: **eleven new bodies plus the negative rows**. `F` rows: **47**;
-`I` rows: **18**, none run.
+-15, -16 from session 2; S2251-17, -18 from session 3; S2251-19 from session 4) and six are
+credited pages, repositories or page-states read for a question (S2251-3, -6, -7, -8, -22, -23),
+plus **seven** negative or coverage rows (S2251-9…-12, -20, -21, -24). Sessions 5 and 6 added no
+new body — they finished one already counted (S2251-14, now 111 of 120 comments) and closed
+venues and page-states — so the defensible credit is unchanged: **eleven new bodies plus the
+negative rows**. `F` rows: **51**; `I` rows: **20**, none run.
 
 ## Information
 
@@ -693,6 +779,10 @@ unless the row says "hand".
 | F2251-45 | **A 2024 comment states a countable structural negative and the tutorial pillar as a codebook.** S2251-14, 2024-10-25, `秧秧不想睡大街`: the five symbols in threes give 125 combinations; “我注意到里面没有一组是三个‘眼睛中’” (no group is three centre-eyes); the opening pillar shows up/down/left/right plus three centre eyes; so centre is likely 4 and the four directions 0–3, the pillar serving as the key. | The record holds the tutorial-pillar motif as lore (the three-eye motif on the starting rock) and the 0–124 triple arithmetic as measurement, but not this claim: that exactly one of the 125 triples is absent. It is checkable against the published triple inventory and, if true, makes “centre = 4” the only assignment in which the pillar's three centres name a value the messages never use. |
 | F2251-46 | **The east/west reading's Kalevala citation is corrected inside the thread: the four-direction gaze is Runo 43, not Runo 1.** S2251-14, 2026-10-25, `松饼Firmament`, quoting the English translation: Runo 1 “She swam eastward, she swam westward, / She swam south and northwestward” (Ilmatar swims); Runo 43 “Looked he eastward, also westward, / Looked he northward, also southward” (Lemminkäinen at the mast, ordered by Louhi), plus the self-correction “原文写的是游泳/遨游，不是‘凝视观望’”. | Any lore argument that maps the eyes' directions onto a four-direction stanza should cite Runo 43. The thread also shows the 2025-04-12 shaman/Pohjola comment in the same thread was produced by a language model (“这个是通过ds所联想到的东西”), so the record can date the LLM-lore layer rather than treat it as community knowledge. |
 | F2251-47 | **The Chinese bilibili wiki has no discussion namespace at all, and a second 2021 reader's 125-permutation count is a negative with a number.** S2251-21: `apnamespace=1` → `allpages: []`. S2251-14, 2021-03-22: two rows read interleaved in triples, “125种可能排列共出现了105种” (105 of the 125 possible permutations occur), ASCII decode meaningless. | Extends the talk-page negative from six Fandom pages to a whole edition: the only Chinese wiki that hosts an eye page has never had a talk page. The 105-of-125 figure is the earliest dated attempt in any language to test the triple alphabet for uniformity, and it is a *positive* count of what is used, not a claim about the cipher. |
+| F2251-48 | **The Chinese Fandom eye pair was created in English, three minutes apart, by one editor on 2022-04-09; the Chinese text is a four-month-later rewrite.** S2251-22: pageid **3581**, `rvdir=newer` first revision **2022-04-09T11:51:15Z** by Noel Cornehl, 2,089 B, prefixed `{{Translation|needed}}{{SpoilerPage}}` and containing the English body verbatim ("one of two secrets … The other is the Cauldron Room … with one exception that has no western counterpart"); its sibling 坩埚房间 created at **11:48:06Z** by the same editor. The note's earlier "pageid 3585" is the *redirect* `Eye Messages` (created 2022-04-09T12:13:42Z), not the article. | F2251-2 and F2251-3 count the Chinese "唯二" as a 2022 Chinese statement of the two-secrets pairing. It is a **translation** of the April-2022 English copy, so zh and en are one witness, not two, and the independent-body count in F2251-3 drops by one. The pageid correction matters because 3585 is a redirect and a later lane querying it gets a stub. |
+| F2251-49 | **The Russian Fandom eye page is 9½ months old and was imported whole, with an opening sentence the English does not have.** S2251-23: pageid 717, created **2026-02-20T07:35:22Z** by Neon Fox77 at **14,020 B** (8,330 characters of wikitext) — already the full text — six revisions to 2026-07-18 by three editors. Its first line is "Добро пожаловать, искатель истинных знаний, в архивы «Посланий Ока»" ("welcome, seeker of true knowledge, to the archives of the Eye Messages"), which has no English counterpart. | Session 4 called the page "the 2023-05-20 Fandom text in Russian" and filed it as already covered. The text is that, but the *page* is a 2026 creation: it carries a translator's voice and a creation date, and "the Russian wiki has said this since 2023" is not available as a statement. The cipher content is unmoved. |
+| F2251-50 | **The 2021 column's 120-comment set is now read to the limit the API serves: 55 roots and 56 sub-replies, 111 of 120, and the nine left are deletions rather than hidden text.** S2251-24: `mode=2` with the `pagination_reply.next_offset` cursor returns the same **55 roots** as `mode=3`, 0 new; per-root `/x/v2/reply/reply` for all 55 returns **56 distinct** sub-replies, **21 new**; per-year 2021 → 2026; the author `黑羽夜风` posts **11** replies in total (8 inline earlier, plus a 2025-07-06 QQ-group invitation `696071040` and two acknowledgements). | Supersedes the "90 of 120" and the "30 unserved" lines: the root layer is provably complete in both orderings, so no further root exists to find, and the residual nine cannot be reached by any ordering the endpoint offers. It makes "the 2021 readers said X" a statement about a *closed* set for the first time. |
+| F2251-51 | **Three dated reader claims from the sub-replies, none of them in the note's earlier comment summary.** S2251-14/-24: **2024-07-25** 斗风-DF — "我发现每个眼睛的宽都有所不同，有可能密码的含义不止和眼珠朝向有关" ("I found that each eye's width differs; the meaning may not depend only on the pupil direction"); **2024-08-04** 星幻誓樱 — start at (0,0), place coordinates by the eye direction, open portals, and "九个坐标…可以乘以倍数，二倍三倍的乘" (multiply the nine coordinates by two or three); **2026-10-14** 向火独行 — "眼睛只有上下左右中" ("the eyes only have up, down, left, right and centre"), so diagonal pupils cannot exist. | The note's comment corpus carried the 2021 permutation count, the 2024 centre-eye absence and the 2026 Kalevala correction. These three are different points: a **glyph-geometry** claim (widths vary), a **coordinate-scaling** proposal (never in the record, and cheap to state), and an **inventory** claim (exactly five pupil directions) that underwrites the 5-symbol reading everything else assumes. All three are one reader's observation with no method. |
 
 ## Ideas
 
@@ -721,6 +811,11 @@ session 3 (F2251-38, -37, -39); I2251-14 from session 4 (F2251-40); I2251-15…-
 | I2251-16 | F2251-47 | The 105-of-125 figure and the record’s 83-value support cannot both describe the same object unless the commenter counted across a different unit. Test: count distinct triples over the nine messages (expect 83 used values) and over one message alone, and see whether either equals 105. Prediction: the whole set is 83, one message is far below 105, so the commenter’s 105 is a count of ordered pairs or of a two-row unit, not of triples — in which case the earliest uniformity test in the record is mislabelled and its number should not be quoted against the 83. | ~20 min |
 | I2251-17 | F2251-44 | The claimed ChatGPT solution is a free negative control: a language model with the digit transcription produced text that the transcriber rejected after analysis. Test: collect every dated “solved” claim in the record and outside it with its named method and its verdict, as a table, and check whether any of them was ever reproduced by a second person. Prediction: none was, and the accepted verdict in every case came from someone who had the digits, not from the claimant — which is the same shape as the practice cipher’s false “OH GLITT” (I2251-12) and lets the record stop re-litigating each claim. | ~30 min |
 | I2251-18 | F2251-43 | “Each glyph’s parallel world is fixed” is a claim about the nine panel coordinates, so it is checkable against the published nine-coordinate table without reading any ciphertext statistic. Test: take the nine coordinates for seed 1249563923 and the E1–E5/W1–W4 assignment, and ask whether each message’s glyph set is the set of glyphs at one world position and whether any glyph appears in two messages at different positions. Prediction: the panels are position-fixed and the claim is simply the coordinate mapping restated — in which case it adds nothing and should be dropped; if a glyph recurs across positions, the claim is false and the world assignment is per-message. | ~20 min |
+| I2251-19 | F2251-51 | If glyph width varies between eyes, then a transcription that keeps only the pupil direction is lossy and the 5-symbol alphabet is a lower bound. Test: measure each glyph's ink width (bounding box) on the panel images the record already holds and tabulate width against the transcribed 0–4 value and against the glyph's row inside its cell. Prediction: width falls into two or three classes set by the **row** the glyph is drawn in (the weave stacks rows per cell), not by its value; if it tracks the value instead, then the alphabet is wider than five and the "125 triples" arithmetic is a floor, not a fact. Images only, no ciphertext. | ~45 min |
+| I2251-20 | F2251-48, F2251-49 | The "two secrets" statement is a **translation chain**, not five witnesses: zh (2022-04-09 copy, rewritten 2022-08), ru (2026-02-20 import) and at least one wiki.gg sentence descend from the April-2021 English text. Test: tabulate each page's sentence with page creation date, source language, and whether the sentence is inherited, then count only texts that predate their translation. Prediction: the independent count is **2** (the English Fandom text and the wiki.gg text), not the five counted in F2251-3 — so I2251-6 should be run on this smaller set, and any "the community said two in three languages" sentence should be deleted. Pure dates and page states; no ciphertext. | ~20 min |
+
+**Session-6 additions:** I2251-19 and I2251-20, from F2251-51 and F2251-48/-49.
+
 
 ## Found, not read
 
@@ -729,14 +824,15 @@ session 3 (F2251-38, -37, -39); I2251-14 from session 4 (F2251-40); I2251-15…-
 | `docs.qq.com/sheet/DY1lIQUtaUmRKWkdL` (神秘眼睛密文彩蛋研究) | JS shell, title only, no archive (F2251-11) |
 | Fandom article comments (en/ru/zh) | Cloudflare 403 on HTML; comment API removed (F2251-8) |
 | Steam Workshop `2961180299`, the guide that the 2023 thread links | **HTTP 500** twice on 2026-12-02 (title "Steam Workshop", no body) |
-| 30 of the 120 comments on cv10245623 | session 5 reached **90** through `reply/main` with pagination (F2251-42…-47); the hot ordering stops after three pages and the time ordering (`mode=2`) was not tried |
+| 9 of the 120 comments on cv10245623 | sessions 5–6 reached **111** (55 roots in both orderings + 56 sub-replies); the nine left are served by no ordering or per-root query tried and are most likely deletions (F2251-50) |
 | `BV1UA411C7q4`, the 2023 video in which “凉拌青团利用chatGPT来解了密” | the column author rejects its output (F2251-44), but the video itself is unread: Bilibili `view` API answers **412** risk control on one 2026-12-02 attempt, not retried |
+| `b23.tv/BV1DH4y1g7V5` (2025-03-07 comment, "the cauldron room content … the temple puzzle used only the first 30") | a video, named by its short link from a comment; not fetched — the `view` API for the sibling video answered 412 risk control and this step did not try again |
 | Chinese-language open-web search for “眼睛密文” noita | DuckDuckGo HTML endpoint answers **202** with a 15 KB anti-bot page and no results (2026-12-02); the route is unqueried, not empty |
 | Ciderhelm's "Coming Soon: Understanding Eye Messages" | listed in his contents and never written (the document's own words) |
 | `noita.wiki.gg` "Talk:Eye" and the live Korean `트레일러 제단 미스터리` | both already F2251-12/F2245-89 negatives; not retried this session |
 | Reddit `search.json` and `search.rss` for r/noita | 403 "Blocked" on 2026-12-02 |
 | Disqus thread under the Ghidra post | Disqus embed; no public API key, and reading it would need a third-party call this step did not make |
-| BWIKI `眼睛密文` FlowThread comment module | the page carries `wgFlowThreadConfig` and a "请先登陆后发表评论" box, but binds no `wikiId`/`pageId`; `api.biligame.com/comment/getCommentList?pageId=1924…` answers **404** on one attempt (2026-12-02, 10:58Z). Named, not read |
+| BWIKI `眼睛密文` FlowThread comment module | the page carries `wgFlowThreadConfig` and a "请先登陆后发表评论" box, but binds no `wikiId`/`pageId`; `api.biligame.com/comment/getCommentList?pageId=1924…` answers **404** on one attempt (2026-12-02, 10:58Z). **Session 6 found the route**: `api.php?action=flowthread&type=list&pageid=1924` → `count: 0`, but front page pageid 1 also returns 0, so the zero is not evidence of absence (S2251-24) |
 | `noita.wiki.gg` live pages | automatic block, ID `a63959841b4de4b6` |
 | Korean `트레일러 제단 미스터리` page | no Wayback capture under that prefix (`[]`), live site blocked |
 | Japanese `目のメッセージ` page capture | Wayback CDX returns `[]`; live site blocked |
@@ -772,12 +868,18 @@ session 3 (F2251-38, -37, -39); I2251-14 from session 4 (F2251-40); I2251-15…-
   only measurement is a similarity ladder on published values.
 - **Item count is over the guide and is keyed.** Session 1 wrote 26 rows (its own note
   declared the overage); session 2 adds **eight** (F2251-27…-34); session 3 adds **five**
-  (F2251-35…-39); session 4 adds **two** (F2251-40, -41), for **41**. Five rows are marked **★** —
+  (F2251-35…-39); session 4 adds **two** (F2251-40, -41); session 5 adds **six**
+  (F2251-42…-47), for **47**; session 6 adds **four** (F2251-48…-51), for **51**. Five rows are marked **★** —
   the step's core: F2251-27 (the 2021
   comment layer and its repeat claim), -28 (the 83 twins), -30 (the uniform-trigram claims),
   -32 (the isomorph coordinates), -34 (the 26-character wall text). Three are marked **◇** and
   held: -29 (the Egg Order), -31 (the document's 60% self-rating), -33 (the conflict-rate
-  yardstick). Fourteen ideas were written in total and none was run.
+  yardstick). Twenty ideas were written in total and none was run.
+- **The session-6 rows are provenance and completeness, not cipher content.** F2251-48 and -49
+  date two translated pages at *creation* and change how many independent bodies state the
+  "two secrets" count; F2251-50 closes a comment set that earlier sessions had left at 90 of
+  120; F2251-51 is one reader's observation about ink width. None of the four touches a
+  transcription, a count of glyphs or a claim about the cipher, and none is a decode.
 - **The reading floor was not met, and the reason is itself a result.** The four sessions read
   32, 25, 15 and 12 minutes (84 in total) against about 45 minutes of writing, in a step that ran
   09:32:04 → 11:06Z. Session 3's 15 minutes went to a deliberately different question — a
@@ -882,11 +984,29 @@ the one gap the earlier sessions had named rather than padded the clock.
 | Reading total | 11:01–11:15 | **14 minutes** |
 | Writing | 11:15–11:24 | Stage 11, one source row, six information rows, four ideas, found-not-read, clock, `SESSION5.md`, pending rows, checks |
 
-Totals across the whole step: reading **98 minutes** (32 + 25 + 15 + 12 + 14), writing **63 minutes**,
-elapsed **112 minutes** (09:32:04 → 11:24), each session closing early because the material it could reach was exhausted rather than because
-the clock ran out. The 110-minute *reading* marker was therefore not reached (98 minutes); the
+Totals across the whole step: reading **104 minutes** (32 + 25 + 15 + 12 + 14 + 6), writing **82 minutes**,
+elapsed **120 minutes** (09:32:04 → 11:32), each session closing early because the material it could reach was exhausted rather than because
+the clock ran out. The 110-minute *reading* marker was therefore not reached (104 minutes); the
 110-minute *wall* marker the runner set for this continuation (11:21Z) was passed, and the step
-stayed inside its 180-minute limit. Clock samples: 09:32:04, 09:35:46, 09:44:35, 09:48:05, 09:49:39, 09:52:56, 09:53:25, 09:55:01,
+stayed inside its 180-minute limit.
+
+**Session 6, 11:08:39–11:32Z** (samples: 11:08:39, 11:09:03, 11:09:22, 11:09:37, 11:09:44,
+11:09:54, 11:10:13, 11:10:23, 11:10:29, 11:10:34, 11:10:42, 11:10:51, 11:10:58, 11:11:13,
+11:11:24, 11:11:48, 11:12:57, 11:13:11, 11:13:23, 11:13:43). Resumed by reading the whole note,
+`SESSION5.md`, `RESEARCH_STATE.md` and `git log -3`, then took only the two gaps the note had
+written down.
+
+| Stretch | UTC | What happened |
+| --- | --- | --- |
+| Resume | 11:08:39–11:09:22 | `GATHER_2251.md` (903 lines), `SESSION5.md`, `RESEARCH_STATE.md` (lane 3: "territory is read out except account-only or Cloudflare-walled venues"), `git log -3`; Korean log HEAD `8a86674` |
+| Bilibili time order | 11:09:37–11:10:13 | `mode=2` with `pagination_reply.next_offset`: 19/20/16 roots, `is_end`, **55 distinct, 0 new** vs the hot pages |
+| Per-root sub-replies | 11:10–11:12 | 55 `/x/v2/reply/reply` calls, 0.25 s apart: 56 distinct, **21 new** → 111 of 120; new sub-replies read |
+| FlowThread | 11:10:13–11:10:58 | `action=flowthread` paraminfo; `type=list` accepted; count 0 for pageid 1924 and for pageid 1 (calibration) |
+| Fandom provenance | 11:11:13–11:13:23 | en/ru/zh first revisions and revision sets, blog namespace `allpages`/`search`, zh redirect, ru first-revision body, zh first-revision body |
+| Reading total | 11:08–11:14 | **6 minutes** (note and log 1; the four probes and their bodies 5) |
+| Writing | 11:14–11:32 | Stage 12, three source rows, four information rows, two ideas, found-not-read edits, limits, clock, `SESSION6.md`, `CLOCK.md`, pending rows, budget check, commit, push |
+
+Earlier clock samples: 09:32:04, 09:35:46, 09:44:35, 09:48:05, 09:49:39, 09:52:56, 09:53:25, 09:55:01,
 09:57:41, 09:58:05, 09:59:56, 10:00:50, 10:05:05, 10:06:31, 10:07:08, 10:08:02, 10:09:49,
 10:10:17, 10:19:29, 10:23:46, 10:26:32, 10:28:58, 10:31:24, 10:38:52, 10:40:42, 10:41:32,
 10:47:01, 10:49:24, 10:50:04, 10:52:14, 10:52:41, 10:53:26, 10:55:42, 11:01:41, 11:02:14,
@@ -897,7 +1017,8 @@ stayed inside its 180-minute limit. Clock samples: 09:32:04, 09:35:46, 09:44:35,
 `results/gather_2251_20261202/`: `CLOCK.md` (samples), `SESSION4.md` (routes, statuses, hashes, quoted strings of the fourth session), `ROUTES.md` (every HTTP status and
 route tried, with date), `QUOTES.md` (the exact strings this note quotes, with the file they
 were read from and a SHA-256 of each fetched artefact), `HEADLINES.md` (the four-plan trace
-in full), `SESSION2.md`, `SESSION3.md`, `SESSION4.md` and `SESSION5.md` (each resumed session's
-own record, the last carrying the 90-comment table and the two new negatives). Fetched bodies
+in full), `SESSION2.md`, `SESSION3.md`, `SESSION4.md`, `SESSION5.md` and `SESSION6.md` (each
+resumed session's own record; the last two carry the comment-set tables, the FlowThread route
+with its parameter set, and the four Fandom page states). Fetched bodies
 live under the ignored `generated/gather2251/` and are not committed; their hashes are in
 `QUOTES.md`.

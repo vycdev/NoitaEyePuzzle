@@ -91,8 +91,43 @@ that session 3 replaced further reading with a census showing the credited archi
 | S5-7 | 11:04:41 | 90 of 120 deduplicated; range and per-year counts |
 
 Session 5 totals: reading **11:01–11:15 = 14 minutes**; writing **11:15–11:24 = 9 minutes**.
-Whole-step totals by clock sample: reading **98 minutes** (32 + 25 + 15 + 12 + 14), writing
-**63 minutes**, elapsed **112 minutes** (09:32:04 → 11:24). The 110-minute *wall* marker the
-runner set for this continuation (11:21Z) was passed; the 110-minute *reading* marker was not
-reached, because the last venues close rather than run long. The step stayed inside its
-180-minute limit.
+
+## Session 6 (resumed 2026-12-02, sixth pass, the continuation-5 runner)
+
+| # | UTC sample | Where the run was |
+| --- | --- | --- |
+| S6-1 | 11:08:39 | resume; `GATHER_2251.md` (903 lines), `SESSION5.md`, `RESEARCH_STATE.md`, `git log -3` |
+| S6-2 | 11:09:03 | note read to the end; lane-3 state: territory read out except account-only/Cloudflare |
+| S6-3 | 11:09:22 | Korean log HEAD `8a866747` (09:21:19Z), unmoved |
+| S6-4 | 11:09:37 | Bilibili `mode=2` first page (19 roots, `all_count` 120) |
+| S6-5 | 11:09:44 | `pagination_reply.next_offset` read |
+| S6-6 | 11:09:54 | 55 roots from the time ordering; 0 new |
+| S6-7 | 11:10:13 | per-root sub-reply sweep begins (55 calls, 0.25 s apart) |
+| S6-8 | 11:10:23 | FlowThread GET → `missingparam token`; token in query → `mustpostparams` |
+| S6-9 | 11:10:29 | POST `type=0` → `unrecognizedvalue` |
+| S6-10 | 11:10:34 | `paraminfo` for the module: `type` is a string |
+| S6-11 | 11:10:42 | `type=list` accepted; count 0 for pageid 1924 |
+| S6-12 | 11:10:58 | front page pageid 1 also 0 → calibration fails |
+| S6-13 | 11:11:13 | en/ru/zh first revisions; zh 3585 is the redirect |
+| S6-14 | 11:11:24 | Fandom blog namespace `[]`; no user blogs |
+| S6-15 | 11:11:48 | ru wikitext head checked for the welcome sentence |
+| S6-16 | 11:12:57 | 56 sub-replies, 21 new → 111 of 120 |
+| S6-17 | 11:13:11 | zh and ru first-revision bodies read |
+| S6-18 | 11:13:23 | ru revision set (6) and zh cauldron set (9) |
+| S6-19 | 11:13:43 | artefact hashes taken |
+| S6-20 | 11:32 | note, `SESSION6.md`, pending rows, commit, push |
+
+Session 6 totals: reading **11:08–11:14 = 6 minutes**; writing **11:14–11:32 = 18 minutes**.
+
+## Whole step
+
+| measure | value |
+| --- | --- |
+| reading | **104 minutes** (32 + 25 + 15 + 12 + 14 + 6) |
+| writing | **82 minutes** (14 + 11 + 3 + 11 + 9 + 18 + closeout) |
+| elapsed | **120 minutes** (09:32:04 → 11:32) |
+
+The 110-minute *wall* markers the runners set (11:21Z) were passed; the 110-minute *reading*
+marker was not reached (104 minutes), because each session's venues closed rather than ran long.
+The step stayed inside its 180-minute limit.
+
