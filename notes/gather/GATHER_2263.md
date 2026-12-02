@@ -6,7 +6,7 @@ five reached.
 
 **Five-line summary.**
 
-1. Forty-five bodies were read across twelve traditions — Roman *notae tironianae* and their
+1. Forty-six bodies were read across twelve traditions — Roman *notae tironianae* and their
    Carolingian *Commentarii*, medieval Latin abbreviation, Roman legal and critical sigla, the English
    rule-builders Willis (1602), Mason (1672), Shelton (1647), Byrom (1767) and Taylor (1786), Gurney's
    1795 *Brachygraphy*, Pitman (1884, 1919) and Gregg (1916), Gabelsberger's German *Redezeichenkunst*
@@ -192,7 +192,10 @@ English tradition, Gregg's own teacher guide, and the two most recent machine-re
   compressible, and leaves each actual form to be learned from the plates, which Wright says he engraved
   "as I really found them" rather than in a clean model hand (F2263-208). He adds the licence caveat in the
   plainest terms: good clerks were "strictly rigid", but others "boldly claimed a privilege of departing from
-  all Rule and Order" (F2263-209).
+  all Rule and Order" (F2263-209). A graded reader pushes the point further: the student may learn "only
+  those Principles which are indispensable for commencing to read" and pick up the rest by reading keyed
+  exercises, dropping the Key page by page (F2263-234) — reading is taught as its own progression, on text
+  whose answer is printed beside it.
 * **A reader community can die inside one generation, and the signs survive as decoration.** Wright's
   practitioners die off; *Britannica* describes the Carolingian scribes who, "after having forgotten their
   meaning, went on adding mere imitative signs" (F2263-220). The same article makes the methodological point
@@ -234,6 +237,16 @@ English tradition, Gregg's own teacher guide, and the two most recent machine-re
   measure the personal layer: a stenographer "typically develops a personal style that goes beyond the
   commonly observed handwriting variations" (F2263-230), while giving the model the system's own units
   (shortform, suffix, n-gram, Melin) buys 3.8–5.3 points of character error (F2263-231).
+
+  A sixth point, from the *Britannica* article's Pitman section, closes the loop between construction and
+  reading: the very operators that compress the writing are credited with *cutting* the number of readings.
+  Stacking the hook, the circle and the halving principle yields syllable series such as *splnts* and *frnd*
+  (F2263-230), while the impossibility of placing a vowel on a hook or circle "is easily led to a way of
+  distinguishing in outline between such words as cough and coffee, pen and penny" and "limits the number of
+  possible readings of an unvocalized outline" (F2263-231). Position then trebles the bare signs — seventy or
+  eighty common short words — and the article prints what position cannot decide (*time/Tom*, *tome/tame*,
+  *teem/team/tomb*, F2263-232), with the vocalisation rule ranked by frequency: the commonest word in each
+  positional group goes bare, "the others should" be vocalised (F2263-233).
 
 ## Sources
 
@@ -287,6 +300,7 @@ prose body was read; part-reads are stated. All URLs are open (no login, no payw
 | S2263-43 | "Shorthand", *Encyclopædia Britannica*, 11th ed., vol. 24 (Cambridge University Press, 1911), <https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Shorthand> | The Tironian, English a-b-c (Willis to Byrom), Mason/Gurney and Pitman sections: the census, the syllabic fallback, the counts of arbitraries, the vowel schemes, and the judgement on arbitrariness | part (the historical and descriptive sections; plates not read) |
 | S2263-44 | Alexander Weimer, "Error-corrected deep learning approach to handwritten text recognition of Gregg shorthand" (EngrXiv preprint, 2025), <https://doi.org/10.31224/4661> | The whole 4-page preprint: problem statement, prior work, the GRU/CNN model, the 0.04 result and the discussion | full |
 | S2263-45 | Raphaela Heil & Malin Nauwerck, "Handwritten stenography recognition and the LION dataset" (arXiv:2308.07799; published in *IJDAR*, 2024), <https://arxiv.org/abs/2308.07799> | The abstract, introduction, the Melin/LION description, the baseline and encoding results tables, and the discussion of shortforms and out-of-vocabulary performance | part (most of the body; the Springer version was blocked, the arXiv version read) |
+| S2263-46 | *The First Standard-Phonographic Reader* (Cincinnati: Phonographic Institute, 1885), <https://archive.org/details/firststandardph00grahgoog> | The Key's introductory §§1–8: the two methods of study, the reading-and-practice routine, the fading of the Key, and the argument for a letter-naming system | part (the Key's method sections; the engraved reading lessons are images) |
 
 Stage coverage: stage 1 (Tironian) — S1, S2, S3, S4, S5, S6, plus S10 and S23 as modern/framing; stage 2
 (medieval abbreviation grammar) — S7, S8, S9; stage 3 (Pitman) — S11, S12, S13, with S18 and S19 as the
@@ -294,7 +308,7 @@ Stage coverage: stage 1 (Tironian) — S1, S2, S3, S4, S5, S6, plus S10 and S23 
 references met) — S15, S16, S10, S3, S21, S22, S26. The English rule-builders S17–S20, the Greek printing
 material S21–S22, and the German/French/corpus material S24–S26 are the second sitting's additions. The third
 sitting adds the stage-2 reading primer S40 and the Greek documentary grammar S41, the stage-5 teaching and
-survey bodies S42–S43, and the modern machine-reading studies S44–S45.
+survey bodies S42–S43, the modern machine-reading studies S44–S45, and a graded reading primer S46.
 
 ## Information
 
@@ -531,6 +545,12 @@ One point per row; quotes are given in the language read, trimmed to the clause 
 | F2263-227 | S2263-45, §5.1 | Segmentation, not only value, is ambiguous: "The decoding of prefix occurrences is ambiguous (e.g. ögon vs ö[ver]allt) and would therefore require additional language knowledge to definitively decode a given string." | One written group can be a word or a prefix-plus-word; the reader decides by language, not by shape. |
 | F2263-228 | S2263-45, §1 and §3.1 | Writer style sits above the system: a stenographer "typically develops a personal style that goes beyond the commonly observed handwriting variations", and Astrid Lindgren tends "to 'spell out' phonemes of shorthand rather than abbreviating them". | The allography problem is measured in a modern corpus, and it runs in both directions (more and less compression). |
 | F2263-229 | S2263-45, §6.3 | Encoding the system's own units into the target sequence (shortform, suffix, n-gram, Melin) improved results by 3.8–5.3 points CER and 6.4–8.3 points WER over the encoding-free baseline, with three of four schemes significant at p < 0.01. | The inventory is rule-structured enough that telling the model its units helps — a measurable sign that the set is compositional. |
+| F2263-230 | S2263-43, Pitman | The operator grammar stacks: four hooks on a straight stroke and two on a curve add *r, l, n, f/v*; the circle adds *s*; halving adds *t/d*; "by combining the hook, the circle, and the halving principle, two or three together, exceedingly brief signs are obtained", e.g. *sprts*, *splnts*, *frnd*. Halving is called "one of the happiest devices in the whole history of shorthand". | A handful of operators applied in sequence generates the whole syllable series — the construction is enumerative, not a list. |
+| F2263-231 | S2263-43, Pitman | The same operators are credited with *reducing* ambiguity: because a vowel cannot be placed on a hook or circle, "we are easily led to a way of distinguishing in outline between such words as cough and coffee, pen and penny, race and racy"; "this distinction limits the number of possible readings of an unvocalized outline". | Compression and disambiguation are the same mechanism seen from two sides. |
+| F2263-232 | S2263-43, Pitman | Position multiplies the bare signs: horizontals in two positions, the rest in three, so "the number is nearly trebled, and very brief signs are obtained for some seventy or eighty common short words"; the article prints the resulting homographs — *tm* above the line "must be read either time or Tom", on the line "tome or tame", through it "teem, team or tomb". | A published table of exactly what a position cannot decide, word by word. |
+| F2263-233 | S2263-43, Pitman | The vocalisation rule is frequency-ranked: "That word in each positional group which occurs the most frequently need not be vocalized, but the others should", and "in a fully vocalized style position is not employed, but in the reporting style it is of the greatest use". | Diacritics are spent where the language cannot supply the word, and withdrawn where the outline is already unique. |
+| F2263-234 | S2263-46, Key §§2–3 | Reading can start before the system is finished: the student may learn "only those Principles which are indispensable for commencing to read", and acquire the rest "by reading (1) the interlinear exercises …, (2) the First Reader, by aid of its Key"; the Key is dropped "as soon as a page or exercise can be read easily without reference to the Key". | A keyed, interlinear corpus is the documented teaching device — the reader practices on text whose reading is supplied beside it. |
+| F2263-235 | S2263-46, Key §4 | The letter-naming system is justified by the dictionary: "Without a name-system a Phonographic Dictionary with the requisite completeness would have been practically impossible", and without the dictionary "many bad forms for words would be employed". | The inventory is made usable by an index — names — because the signs alone cannot be looked up. |
 
 ## Ideas
 
@@ -591,19 +611,20 @@ estimates. Each is checked against `notes/IDEAS.md` and the gather notes; none d
 ## Limits
 
 1. **Reading time.** Measured with `date -u`, in three sittings inside the same step: 18:11 → 18:41 UTC
-   (30 minutes), 18:39 → 19:22 UTC (42 minutes) and 19:20 → 19:57 UTC (37 minutes). Consecutive sittings
-   overlap by about two minutes at each join, so the distinct span is 18:11 → 19:57 — **about 106 minutes**
-   of reading. The continuation set the mark at 110 minutes after 18:07, i.e. 19:57; the third sitting ran to
-   that minute, and the remaining few minutes are the double-counted overlaps, stated here rather than hidden.
-   The original 120-minute floor is therefore **not** quite reached (about 14 minutes short), and that is
+   (30 minutes), 18:39 → 19:22 UTC (42 minutes) and 19:20 → 19:56 UTC (36 minutes). Consecutive sittings
+   overlap by about two minutes at each join, so the distinct span is 18:11 → 19:56 — **about 105 minutes**
+   of reading. The continuation set the mark at 110 minutes after 18:07, i.e. 19:57; the third sitting ran
+   to within a minute of it, and the residual gap is the double-counted overlaps, stated here rather than
+   hidden. The original 120-minute floor is therefore **not** reached (about 15 minutes short), and that is
    recorded plainly: the writing, receipts and commits still had to fit inside the step's three-hour cap.
    What a further quarter-hour would have bought: full reads of S2263-19, -23, -25, -27 and -35 (whose rule
    chapters and plates I sampled), the rest of S2263-24, and the paywalled or blocked modern studies named
    below.
    **Second-sitting additions:** S2263-17 to -39 are twenty-three new bodies, read for the first time in
-   that sitting. **Third-sitting additions:** S2263-40 to -45 are six more new bodies, read for the first
-   time in the third sitting; none of the earlier bodies was re-read, and every quote above comes from a
-   passage seen in one of the three sittings.
+   that sitting. **Third-sitting additions:** S2263-40 to -46 are seven more new bodies, read for the first
+   time in the third sitting; no body was re-read from an earlier sitting (S2263-43 was read further in the
+   same sitting, yielding four extra items), and every quote above comes from a passage seen in one of the
+   three sittings.
 2. **Engraved tables.** The centre of every manual here is a plate of shapes, and OCR cannot read
    plates. Schmitz's 132 tables, Kopp's lexicon figures, Gurney's alphabet and arbitrary-character
    tables, Chatelain's autograph lexicon and Pitman's exercise plates were therefore *not* read as

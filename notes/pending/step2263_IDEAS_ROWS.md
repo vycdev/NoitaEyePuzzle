@@ -1,18 +1,18 @@
 # Step 2263 pending rows (lane 2) — shorthand and abbreviation inventories
 
-Reading-only step, 2026-12-02, in three sittings (18:11–18:41, 18:39–19:22 and 19:20–19:57 UTC measured
-with `date -u`, about 106 distinct minutes after the small overlaps are removed; the 120-minute reading floor
+Reading-only step, 2026-12-02, in three sittings (18:11–18:41, 18:39–19:22 and 19:20–19:56 UTC measured
+with `date -u`, about 105 distinct minutes after the small overlaps are removed; the 120-minute reading floor
 was not reached and `notes/gather/GATHER_2263.md` says so plainly). Nothing was
 run: no test, script, score, simulation, fit, family narrowing or key, and no Eye input file was opened.
 
-**Two-sentence summary for the ledger.** I read forty-five bodies across twelve abbreviation traditions —
+**Two-sentence summary for the ledger.** I read forty-six bodies across twelve abbreviation traditions —
 Roman *notae tironianae* (Schmitz, Kopp, Chatelain, Muzerelle, Viaut, Humphrey), the medieval grammar
 (Cappelli, Lindsay, Thompson, Isidore, Schiaparelli, Honkapohja), the English rule-builders (Willis 1602,
 Mason 1672, Shelton 1647, Byrom 1767, Taylor 1786, Gurney 1795) and the modern systems (Pitman 1884/1919,
 Gregg 1916, with Gregg's own teacher guide), the German, French, Italian and Spanish derivations (Mosengeil
 1797, Bertin 1796, Gabelsberger 1834, Astier 1826, the Italian *tachigrafia* 1813, Martí 1813), the machine
 systems (1887, 1895), Greek printing ligatures (Wallace 1923, Ingram 1966), a legal-hand reading primer
-(Wright 1776), Greek documentary papyrology (Kenyon 1899), the 1911 *Britannica* survey and measured modern
+(Wright 1776), Greek documentary papyrology (Kenyon 1899), a graded phonographic reader (1885), the 1911 *Britannica* survey and measured modern
 studies including two machine-reading papers (Gottfried et al., Mårtensson et al., Lelu on Estoup, Bowles &
 Wood, Weimer 2025, Heil & Nauwerck 2024) — and found that every one builds a wide inventory from a few
 primitives cross-multiplied by relational operators (line position, attachment side, direction, halving,
@@ -28,7 +28,7 @@ the single best next agent-only task is to audit the one documented case of an u
 instantiated on a memorised text (the Carolingian Psalter in Tironian notes) against the record's declared
 facts.
 
-The full source, information and idea tables are in `notes/gather/GATHER_2263.md` (45 sources, 229
+The full source, information and idea tables are in `notes/gather/GATHER_2263.md` (46 sources, 235
 information items, 27 ideas). Lane 1 owns `notes/IDEAS.md`; the rows below are the ideas only.
 
 | # | Idea | Hypothesis (one line) | Prediction about the published glyphs | Test | Result |

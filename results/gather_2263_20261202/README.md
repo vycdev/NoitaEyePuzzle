@@ -70,6 +70,7 @@ extracted text files sit beside the PDFs in the ignored folder.
 | S2263-43 "Shorthand", *Encyclopædia Britannica* 11th ed. | https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Shorthand | 19:33 | 200 | 166,838 | eb1911_shorthand.html, eb1911_shorthand.txt |
 | S2263-44 Weimer 2025, Gregg HTR preprint (EngrXiv) | https://engrxiv.org/preprint/download/4661/11092/6656 (DOI 10.31224/4661) | 19:22 | 200 | 729,363 | gregg_dl.pdf, gregg_dl.txt |
 | S2263-45 Heil & Nauwerck 2024, "Handwritten stenography recognition and the LION dataset" | https://arxiv.org/pdf/2308.07799 | 19:26 | 200 | 3,971,964 | lion2024.pdf, lion2024.txt |
+| S2263-46 *The First Standard-Phonographic Reader* (1885) | https://archive.org/download/firststandardph00grahgoog/firststandardph00grahgoog_djvu.txt | 19:37 | 200 | 278,989 | phonreader.txt |
 
 S2263-43 was fetched as HTML from Wikisource and converted locally with a short Python regex pass (script
 kept in the shell history only; the conversion is not part of any experiment). S2263-44's journal page had no
@@ -86,6 +87,8 @@ direct PDF link in the HTML; the galley download URL was read from the page's ow
 | Danish Duployé manual (Brandt 1891, archive.org `brandt-danish`) | OCR unusable (mixed right-to-left artefacts, broken words); fetched 27,220 bytes at 19:36, not counted as a source |
 | Higgins 2004, Pitman transcription with word frequency and context | Located only on academia.edu (login-gated) and cited second-hand by S2263-44; not opened |
 | Zhai et al. 2018, Gregg-1916 dataset paper | Closed access (OpenAlex: `is_oa: false`); known only through S2263-44's citation |
+| ISMP/ECRI "List of Error-Prone Abbreviations" (`ismp.org/recommendations/error-prone-abbreviations-list`) | Fetched 19:36; the page returns 3,894 characters of menu chrome and the list itself is not in the HTML, so nothing was read |
+| *Methods of Teaching Short-hand* (Cranney 1982; Leslie 1953) and the *Phonographic Teacher* (1853) | Met as candidates; only the 1885 Reader (S2263-46) was opened |
 
 ## Refusals and blocks (dated 2026-12-02)
 
