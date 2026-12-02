@@ -20,11 +20,13 @@ for one.
 # Step 2259 — what the makers' earlier games actually encode
 
 Reading only. Full note with links, quotations and the scope of each read: [GATHER_2259](gather/GATHER_2259.md); receipts
-in `results/gather_2259_20261202/`. **43 new bodies, six already-credited or background rows and six dated refusals; 39
+in `results/gather_2259_20261202/`. **43 new bodies, six already-credited or background rows and seven dated refusals; 39
 counted information items; 19 unrun ideas.** Continuation 1 (same step, second sitting) read the bodies the first sitting
 had refused through Wayback captures and the maker/writer interviews; continuation 2 read the playthrough-level guide that
 supplies the key-material detail and the writer's own blog; continuation 3 read a 2021 player's postgame comment and the
-Baba wiki's "Text Crossing" page. No Eye input, no glyph count, no fit, no test, no download, no login, no contact.
+Baba wiki's "Text Crossing" page; continuation 4 (closing sitting, to the 110-minute clock mark) attempted one further
+dated Stage 4 account and recorded its refusal, adding no item. No Eye input, no glyph count, no fit, no test, no download,
+no login, no contact.
 
 The three bodies that mattered, in one line each: ESA's alien script is a **glyph substitution of English** cued by a
 bilingual sentence and carrying only location hints; Baba Is You's hidden writing is **English prose** (maker notes on

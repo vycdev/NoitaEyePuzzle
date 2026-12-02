@@ -58,3 +58,10 @@ below stayed refused.
 | 16:37 | `web.archive.org/cdx` for `facepalmgames.com/blog*` | Empty answer (no rows). | No blog route found. |
 
 
+
+## Continuation 4 (16:47–16:55 UTC)
+
+| When (UTC, 2026-12-02) | Route | What came back | How the body was reached, if at all |
+| --- | --- | --- | --- |
+| 16:50 | `archive.org/wayback/available?url=reddit.com/r/metroidvania/comments/mtyfiv/...` | One 200 snapshot named: 2021-04-19 11:22:48. | — |
+| 16:50–16:51 | `web/20210419112248id_/https://www.reddit.com/r/metroidvania/comments/mtyfiv/...` (S2259-56) | 493,509-byte page whose stripped text is about 1,434 characters: a JavaScript shell with no post title, body or comments. | Not reached; no item. The Stage 4 account count is unchanged. |

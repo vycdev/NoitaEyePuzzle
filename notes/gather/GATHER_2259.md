@@ -14,8 +14,9 @@ hidden-in-plain-sight message) that bears on the eyes?
 Clock: start **2026-12-02 15:05:50 UTC**, hard stop 18:05:50 UTC, with a 120-minute reading floor and a 180-minute stop.
 The first sitting closed at about **15:52 UTC** after about **29 minutes of reading** and 19 of writing; **continuation 1**
 read from **15:48 to 16:20 UTC**; **continuation 2** read from **16:13 UTC** and closed at 16:28; **continuation 3**
-(this sitting) read from **16:29 UTC** to about **16:41**, then wrote. Reading total for the whole step: about
-**61 minutes**; writing total: about **48 minutes**, over about 1 h 40 min of wall clock (windows overlap slightly; the closing clock is in the
+(this sitting) read from **16:29 UTC** to about **16:41**, then wrote; **continuation 4** (the closing sitting) ran from
+**16:47 UTC** to the 110-minute clock mark at **16:55**, one body attempted and refused. Reading total for the whole step: about
+**65 minutes**; writing total: about **52 minutes**, over about 1 h 50 min of wall clock (windows overlap slightly; the closing clock is in the
 [`CHECKPOINTS.md`](../../results/gather_2259_20261202/CHECKPOINTS.md) receipt). The 120-minute reading floor was
 still **not met**, and the shortfall and its cause are stated in the receipts rather than padded. Continuation 2's
 receipt corrects two inflated figures left by continuation 1 (22/20 minutes for a 24-minute sitting); the correction is
@@ -125,13 +126,20 @@ separate those two claims.
 
 ## Counts
 
-**43 new bodies** read (55 source rows: those 43, six already-credited, identity-checked or background rows, and six dated
+**43 new bodies** read (56 source rows: those 43, six already-credited, identity-checked or background rows, and seven dated
 refusal rows), **39 counted information items**, **19 unrun ideas**. Sources that are already
 credited elsewhere are marked ▲ for new or ○ for re-read in the table. Two encyclopedia articles, several region pages,
 two minor maker posts, one writer's how-to post and a review or two are noted as background and not counted. The "about
 25" item guide is exceeded by fourteen: continuations 1–3 were directed to keep reading new bodies, and every added row
 makes a distinct point about how these makers cue and hide writing; one earlier pair (the typeface rows) was merged to
 keep the inflation down.
+
+**Lane-1 ledger state after this step.** Steps 2254's and 2255's accepted rows were already folded (sixteen and twelve rows,
+in `notes/IDEAS.md` under the 2256 block), and step 2256's rows are aligned to its review (eight kept: I2256-1, -2, -3, -5,
+-6, -7, -8, -15; nine struck; heading says eight). **Three pending files are left in place and not folded, because their
+steps are still running: `notes/pending/step2257_IDEAS_ROWS.md`, `notes/pending/step2258_IDEAS_ROWS.md` and
+`notes/pending/step2260_IDEAS_ROWS.md`.** `notes/GATHER_SHORTLIST.md` was re-checked: its ranked twenty is refreshed from
+the accepted ideas and every entry is marked unrun.
 
 
 ## Stage 0 — duplicate screen (passed)
@@ -464,6 +472,7 @@ say which half it means.
 | S2259-53 ▲ | [Baba Is You Wiki, "Text Crossing"](https://baba-is-you.fandom.com/wiki/Text_Crossing), wikitext through the API, read 2026-12-02 | Whole page (2,040 bytes): the NOT/NEVER crossing rules, the shared-text exception and the WORD-object cases. |
 | S2259-54 ○ | [Hempuli, "Below the Surface, part 1", 2026-09-11, `ruleid=684`](https://www.hempuli.com/blog/index.php?rule=id&ruleid=684) | Whole post; its account of the 2009 prototype, the *Exile* and Android Arts inspiration, and "Convenience and curiosity will lead the hero, not impregnable forcefields and scripted events". Background for the ESA lineage; no writing system, so not counted (part 2 is S2259-25). |
 | S2259-55 ✕ | `reddit.com/r/metroidvania/comments/j9s72v/...` (review); `esa.wiki.gg/wiki/Alien_Language` availability and a `2025id_` fetch; `web.archive.org/cdx` for `facepalmgames.com` (two queries) | Refused **2026-12-02 16:30–16:40 UTC**: both Wayback captures of the review return a 8,593-character shell with no post text; the wiki.gg availability API reports zero snapshots and the `id_` fetch returns a 4,604-byte error page; the CDX endpoint answered one small query but returned its "Internet Archive: Temporarily Offline" page to the larger ones, and `blog.facepalmgames.com` likewise. The Facepalm blog therefore remains unread; the 2013 dev diary and both Jubert postmortems are already credited at S2238-50, -49, -53. |
+| S2259-56 ✕ | [r/metroidvania, "A discussion of Environmental Station Alpha, its postgame, and …", thread mtyfiv](https://www.reddit.com/r/metroidvania/comments/mtyfiv/a_discussion_of_environmental_station_alpha_its/), attempted through its [2021-04-19 Wayback capture](http://web.archive.org/web/20210419112248id_/https://www.reddit.com/r/metroidvania/comments/mtyfiv/a_discussion_of_environmental_station_alpha_its/) after the availability API reported that snapshot | Refused **2026-12-02 16:50–16:51 UTC**: the `id_` capture is a 493,509-byte JavaScript shell with about 1,434 characters of visible text and no post or comment body. This was the one candidate found in the closing sitting for a further dated player account of the ESA chain (Stage 4); nothing was counted, and Stage 4 therefore stands on S2259-29, -35, -4 and the prior-credit 2015 guide. |
 
 
 

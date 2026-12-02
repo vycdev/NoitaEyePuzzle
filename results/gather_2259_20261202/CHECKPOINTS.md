@@ -111,3 +111,24 @@ changed.
 The fetched pages: the Baba all-pages list, the "Text Crossing" wikitext, Hempuli's part-1 post, the r/metroidvania thread
 capture (1.07 MB), the failed reddit review shells, and the refusal bodies. About 1.6 MiB, ignored, kept only so the two
 quotations and the refusal dates can be re-checked. No asset, binary, save or archive.
+
+## Continuation 4 (16:47–16:55 UTC) — the closing sitting
+
+The step was resumed at **16:47 UTC** after a fourth early close, with the instruction to stop reading at the 110-minute
+clock mark (15:05 + 110 = 16:55) and then finish. Clock reads: **16:49**, **16:50**, **16:51**, **16:52** and the closing
+commit. The sitting attempted one new body for Stage 4 rather than re-reading a credited one.
+
+| activity | window (UTC) | measured |
+| --- | --- | --- |
+| Clock, `git log -3`, the note's existing tables and counts, and a check of `notes/pending/` and `notes/IDEAS.md` | 16:47 – 16:49 | 2 min reading |
+| One search for a further dated ESA-solving account; the r/metroidvania thread `mtyfiv` named by it, fetched through its 2021-04-19 `id_` capture | 16:49 – 16:51 | 2 min reading, 1 refusal |
+| Header clock, the S2259-56 row, this table, the REFUSALS row, the ledger check and the checks | 16:51 – 16:56 | about 5 min writing |
+
+**Reading minutes, fifth sitting: about 4.** **Writing: about 5.** **Whole step: ≈ 65 minutes reading and ≈ 52 minutes
+writing** over 110 minutes of wall clock (15:05:50–16:55), using the four earlier sitting tables plus this one. The
+120-minute reading floor is still short by about 55 minutes, and the shortfall is the same one already recorded: the three
+games' documented bodies were consumed, and the remaining named routes are refused or already credited. Nothing was padded
+and no counted item was added in this sitting.
+
+**Kept in `generated/gather_2259/`:** one 493 KB Reddit shell capture, kept only so the refusal at S2259-56 can be
+re-checked. It is ignored and is deleted at close-out if the receipts no longer need it (see the note's receipt line).
