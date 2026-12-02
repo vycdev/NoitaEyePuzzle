@@ -1,15 +1,17 @@
 # Step 2266 pending rows (lane 2) — the fixed opening and its slots
 
-Reading-only step, 2026-12-02, measured with `date -u` in four sittings: 20:05:36–20:24:00 (fifteen
+Reading-only step, 2026-12-02, measured with `date -u` in five sittings: 20:05:36–20:24:00 (fifteen
 bodies), 20:31:45–20:56 (eleven more, in five further traditions), 20:59:31–21:18 (nine more, in five
-more traditions, plus a deepening of Poole's appendix) and 21:24:04–21:31 (four more, on the notarial
-formulary and two rank- and class-rules of the frame). Nothing was run: no test, script,
+more traditions, plus a deepening of Poole's appendix), 21:24:04–21:31 (four more, on the notarial
+formulary and two rank- and class-rules of the frame) and 21:34:08–21:42 (one more, a general reference
+on modern diplomatic correspondence, after seven routes failed). Nothing was run: no test, script,
 score, simulation, fit, family narrowing or key, and no eye input file was opened, hashed or searched.
-The measured reading total is about 83 minutes; the brief's 120-minute floor and the continuation's
-110-minute instruction were both **missed**, and `notes/gather/GATHER_2266.md` says so plainly and
-names what further reading would have bought. Twenty ideas below (eight from the first sitting, three
-from the first continuation, five from the second, four from the third); sources and the full tables
-are in the note.
+The measured reading total is about 91 minutes; the brief's 120-minute floor and the continuation's
+110-minute instruction were both **missed** — in the last sitting because every remaining named route
+had failed, not because the clock ran out — and `notes/gather/GATHER_2266.md` says so plainly and
+names what further reading would have bought. Twenty-one ideas below (eight from the first sitting,
+three from the first continuation, five from the second, four from the third, one from the fourth);
+sources and the full tables are in the note.
 
 **Two-sentence summary for the ledger.** I read thirty-nine works in four sittings — a 1911 encyclopaedia
 account of diplomatics, Giry's 1894 manual, the Hamburg *Formulae – Litterae – Chartae* pages and its
@@ -39,17 +41,20 @@ conclusion are fixed; and that counted corpora range from a 221-document templat
 slots to a letter corpus where only a fifth of documents carry an opening formula at all; and, in the
 notarial register, the same act survives at three degrees of fullness with whole clauses standing as
 *et cetera* or a run of dots, a formula reused near-verbatim for three centuries, one formula made
-obligatory for a document class by conciliar decree, and one opening element (the *dei gratia*
-legitimation) licensed by rank.
+obligatory for a document class by conciliar decree, one opening element (the *dei gratia*
+legitimation) licensed by rank, and — in a modern general reference — a living rank table in which the
+salutation and the valediction are paired by one variable, and a note verbale whose only slots are the
+two parties with all content following the fixed sentence.
 Nothing readable was produced because nothing was decrypted; the single best next agent-only task is a
 reading-only continuation into the *notarial* formularies of the late medieval Mediterranean (the
 Venetian and Genoese chancery formularies and the notarial *liber formulariorum*), where one seller's
 register holds many acts of one type and the same opening is repeated across a dated series, to see
 whether such a register keeps its opening fixed while the body varies — the closest surviving analogue
-to nine texts from one desk.
+to nine texts from one desk; and, beside it, the one scholarly body named twice and still unread,
+Lanham's *Salutatio Formulas in Latin Letters to 1200*.
 
 **New ideas for `notes/IDEAS.md`** (lane 1 folds these; the full tables with sources, predictions and
-costs are in `notes/gather/GATHER_2266.md`, rows S2266-1…-41, F2266-1…-70, I2266-1…-20). All twenty
+costs are in `notes/gather/GATHER_2266.md`, rows S2266-1…-42, F2266-1…-72, I2266-1…-21). All twenty-one
 are unrun predictions about the published glyphs or about how they were made; none needs a key.
 
 - I2266-1 — Name-slot first divergence. If the nine are a chancery series, the shared opening is the
@@ -121,6 +126,12 @@ are unrun predictions about the published glyphs or about how they were made; no
   before the parties, so the first divergent segment should be a short run from a small closed set
   that recombines with later name-like runs; a head opening with two name-like runs in fixed order
   fits the letter or *instrumentum* type instead. 1.5 h, positions and types.
+
+- I2266-21 — Heading rather than letter formula. If a genre's frame stops at the head (the note-verbale
+  shape: a fixed sentence with two name slots and content after it), the shared material is a *heading*;
+  where the etiquette fixes both ends, the tail is fixed too. Prediction: the nine share nothing at the
+  tail and the shared head is short relative to the bodies; a tail run shared by all nine or by a group
+  would require the paired-frame reading and a dropped close. 1 h, positions only.
 
 **Method notes (not ideas).** (a) A proposed reading of a formulary-derived document should differ
 from the encoded text mainly in slots (names, titles, dates), because that is where the documented

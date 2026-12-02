@@ -262,3 +262,37 @@ in slices of about 50 lines.
 Negative routes found in this sitting: Fichtenau's *Arenga* has no open full text (catalogue entry and
 review only); Sinisi 1997, Costamagna 1970, Rolandino's *Summa*, Viceti's *Formularium*, Hunger, Mazal,
 Hausmann–Gawlik and Santifaller were not fetched and are listed under "Found, not read" in the note.
+
+## Fourth continuation (21:34:08–21:42 UTC)
+
+Reading-only again, and this sitting is mostly a record of what could not be reached. One body was
+read, a general reference article on modern diplomatic correspondence; seven routes failed with the
+errors below and are listed in the note under "Found, not read".
+
+| # | Requested | Result | Read as |
+| --- | --- | --- | --- |
+| 121 | `https://archive.org/advancedsearch.php?q=title:(salutatio formulas)` and `title:(letters and letter-collections)` | 200, JSON: 0 and 2 irrelevant hits — no copy of Lanham 1975 or Constable 1976 | — (not read) |
+| 122 | `https://www.persee.fr/search?ta=article&q=formulaire protocole charte` then `/doc/bec_0373-6237_1923_num_84_1_448687` | 200; page carries scan images only, 2,571 characters of page furniture, no text layer | — (the 1923 Marculf article, not read) |
+| 123 | `https://theleme.enc.sorbonne.fr/cours/diplomatique/` | timeout (40 s) | — |
+| 124 | `https://en.wikisource.org/wiki/Catholic_Encyclopedia_(1913)/Diplomatics`; four newadvent number guesses | 404 each | — |
+| 125 | `https://api.openalex.org/works?search=…` (two queries) | HTTP 429 | — |
+| 126 | `http://www.rmoa.unina.it/cgi/search/simple?q=formulario` | 200 but no parseable result rows | — |
+| 127 | `https://duckduckgo.com/html/?q=…` | HTTP 202, no results (bot gate) | — |
+| 128 | `https://en.wikipedia.org/wiki/Note_verbale` (redirects to "Diplomatic correspondence") | 200; two sections read in slices (~2,900 characters of the letters section, ~1,200 of the note verbale) | S2266-42 |
+
+The page was saved as `generated/gather_2266/wiki_diplomatic_correspondence.html` and its plain text
+beside it; the failed-search page as `rmoa_search.html`. All three are in `FETCH_MANIFEST.json`.
+
+## Final counts for the step
+
+| Field | Value |
+| --- | --- |
+| Source rows | 42 (S2266-1…-42) |
+| Distinct works | 40 |
+| Information items | 72 (F2266-1…-72) |
+| Ideas | 21 (I2266-1…-21) |
+| Reading measured | about 91 minutes (floor 120 not reached; see the note's Time section) |
+| Writing measured | about 99 minutes across the five sittings |
+| Eye input read, hashed or searched | none |
+| Scripts, tests, scores, fits or searches run | none |
+| Arithmetic performed at 83, 1,027, the window lengths, the split positions or the panel counts | none |

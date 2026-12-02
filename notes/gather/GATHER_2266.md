@@ -12,14 +12,18 @@ continuation began at 20:59:31 and read nine more bodies (one of them the doctri
 five further traditions (rows S2266-29…-37, F2266-39…-57, I2266-12…-16), and a third continuation
 began at 21:24:04 and read four more bodies — two Genoese notarial studies and a Bamberg diplomatics
 teaching page, plus the review of Fichtenau's *Arenga* — in the notarial tradition (rows
-S2266-38…-41, F2266-58…-68, I2266-17…-19), whose findings are in "What the third continuation adds".
+S2266-38…-41, F2266-58…-68, I2266-17…-19), whose findings are in "What the third continuation adds", and a
+fourth continuation began at 21:34:08 and read one further body, a general reference article on modern
+diplomatic correspondence (row S2266-42, items F2266-71…-72, idea I2266-21), whose findings are in
+"What the fourth continuation adds"; most of that sitting's clock went to blocked routes, all listed
+under [Found, not read](#found-not-read).
 Downloads are under ignored `generated/gather_2266/`; compact receipts under
 [`results/gather_2266_20261202/`](../../results/gather_2266_20261202/). The measured reading and
 writing minutes and an honest account of the 120-minute floor are in [Time](#time).
 
 **Five-line summary.**
 
-1. In four sittings I read thirty-nine bodies — the fifteen of the first sitting (a 1911 encyclopaedia
+1. In five sittings I read forty bodies — the fifteen of the first sitting (a 1911 encyclopaedia
    account of diplomatics, Giry's 1894 *Manuel de
    diplomatique* (its chapter on formularies, its chapter dividing a document into protocol and
    text, and its chapters on the four opening parts and the dates), eight pages of the Hamburg
@@ -43,7 +47,9 @@ writing minutes and an honest account of the 120-minute floor are in [Time](#tim
    Garosi's study of the Arabic prescript, and then — in the third continuation — a mid-fourteenth-century
    Genoese notarial formulary fragment, Costamagna's study of how a Genoese notarial act was redacted,
    Horst Enzensberger's Bamberg diplomatics pages on the parts of the charter and the date-position rule,
-   and the review of Fichtenau's *Arenga* — to
+   and the review of Fichtenau's *Arenga*, and, in the fourth, a general reference article on modern
+   diplomatic correspondence (the rank-paired salutation and valediction of letters between monarchs,
+   and the fixed opening and closing of the note verbale) — to
    answer what is fixed and what varies in a form.
 2. A solemn charter is twelve named parts in a usual but explicitly *variable* order, of which only
    the disposition and some validation signs never fail; the opening block (invocation, issuer's
@@ -306,6 +312,45 @@ across texts with different content — every verbatim identity found here is be
 between an act and its formula.
 
 
+## What the fourth continuation adds
+
+One body, a general reference article on modern diplomatic correspondence, and it moves the question
+onto a genre where the frame is fixed by *etiquette* and still in daily use.
+
+**1. A rank table of openings, written out.** For letters between monarchs the article gives the living
+table: equals address one another "Sir My Brother" (or "Madame My Sister") and close "Your Good
+Brother"; a monarch of inferior rank writes "Sire" (or "Madame"), while the superior "may refer to the
+other as *Cousin* instead of *Brother*"; and where either party heads a republic the letter opens "My
+Great and Good Friend" and closes "Your Good Friend", with "To Our Great and Good Friend [Name and
+Title of Recipient]" inscribed beneath the signature line (F2266-71). Three ranks, each with a named
+form — the doctrine's taxonomy (F2266-15) surviving as protocol.
+
+**2. The head and the tail are paired by one variable.** Here the same rank relation selects *both* the
+salutation and the valediction, so the two ends co-vary: "Sir My Brother" is answered by "Your Good
+Brother". No earlier body gave a genre in which one variable sets both ends at once. The charter keeps
+protocol and eschatocol as two separate formula sets (F2266-1, -2); the letter doctrine lets the close
+be dropped while the salutation stays (F2266-45); and the one real parallel set varies the salutation
+and the petition but leaves the conclusion unchanged (F2266-54).
+
+**3. The note verbale: one fixed sentence each way, no signature.** "All notes verbale begin with a
+formal salutation", namely "The [name of sending state's] Embassy presents its compliments to the
+Ministry of Foreign Affairs and has the honor to invite their attention to the following matter", and
+they close "with a formal valediction", "The Embassy avails itself of this opportunity of assuring the
+Ministry of its highest consideration"; the note is written in the third person on letterhead, sealed
+with an embosser or stamp, and is also called a "third person note" (F2266-72). So the office speaks,
+the only slots in the frame are the two parties, and the subject matter begins exactly where the fixed
+sentence ends.
+
+**4. What it changes.** It supplies the case the earlier sittings named as missing — a fixed opening
+reused verbatim across texts of wholly different content — but only in the *header-only* form: the
+frame carries two names and nothing else, and the content follows it. In this genre, though, the frame
+does not stop at the head: where the etiquette is fully formal, the tail is formal too. The eyes'
+shape — shared head, no shared tail — is therefore a statement about genre as well as about loss: it
+fits a heading formula followed by content (F2266-72's structure without its valediction), and it does
+not fit a letter formula of the paired kind (F2266-71). That is a narrower reading than the note's
+earlier "letter rather than charter" and is written out as I2266-21.
+
+
 ---
 
 ## Stage 0 — duplicate and overlap screen (passed)
@@ -539,7 +584,7 @@ edition of the *Formulae*, and the *Liber diurnus*.
 
 ## Sources
 
-Forty-one rows, each a link and a body actually read (thirty-nine works).
+Forty-two rows, each a link and a body actually read (forty works).
 
 | ID | Source | What was read | Extent |
 | --- | --- | --- | --- |
@@ -585,8 +630,9 @@ Forty-one rows, each a link and a body actually read (thirty-nine works).
 | S2266-39 | Horst Enzensberger, *Urkundenformulare* and *Arengen*, Hilfswissenschaften pages, University of Bamberg (1997, last revised 2015): <https://hist-hh.uni-bamberg.de/hilfswiss/Urkundenformulare.html> and <https://www.hist-hh.uni-bamberg.de/forschung/arenga.html> | Both pages: the two formularies side by side (royal/imperial diploma, papal privilege), the part-by-part commentary on invocation, intitulatio with its legitimation, inscriptio with salutation, arenga, promulgation, narration, disposition, sanction, corroboration, subscriptions, date and *apprecatio*, and the arenga examples with Fichtenau's bibliography | full |
 | S2266-40 | Giorgio Costamagna, "La redazione del documento notarile genovese", open PDF: <https://www.rmoa.unina.it/5641/1/08ce388a6e6e3adb5decef20151784b5.pdf> | The sections on the three redactions (*notula*, *imbreviatura*, *charta*) with the 1259 acknowledgement printed three times, the *et cetera* abbreviations in register entries, the dotted blank in the imbreviatura, and the marginal notes and extraction mandates | part (about 20 of 68 pages, the sections named) |
 | S2266-41 | Georges Despy, review of Heinrich Fichtenau, *Arenga: Spätantike und Mittelalter im Spiegel von Urkundenformeln* (1957), *Revue belge de Philologie et d'Histoire* 37/3 (1959): 807–808, Persée: <https://www.persee.fr/doc/rbph_0035-0818_1959_num_37_3_2291_t1_0807_0000_1> | The whole review: the book's plan and its chapters, the corpus of about five hundred preambles from 176–178 to 1949, the reviewer's verdict on the method and on the diplomatic use of the preamble | full (2 pp.; read through the search client's rendering — see Limits 10) |
+| S2266-42 | "Diplomatic correspondence", *Wikipedia* (article to which "Note verbale" redirects), read 2026-12-02: <https://en.wikipedia.org/wiki/Note_verbale> | The sections on letters between monarchs (the rank-keyed salutations and their matching valedictions, the republican variant) and on the note verbale (the fixed opening sentence, the fixed valediction, the third person, letterhead and seal), plus the outline of the other note types | part (the letters and note-verbale sections; a general reference, tertiary — see Limits 12) |
 
-The numbering runs S2266-1…-41. Those rows cover **thirty-nine distinct works**: the Hamburg project's
+The numbering runs S2266-1…-42. Those rows cover **forty distinct works**: the Hamburg project's
 four page-groups are one work (rows -3 and -4 plus the two signed notes), and its two signed notes by
 Müller and by Álvarez Aguado are two further works (one row each), so the project contributes three
 works in five rows. Every other row is one work. That is the count used in the summary line.
@@ -666,6 +712,8 @@ works in five rows. Every other row is one work. That is the count used in the s
 | F2266-68 | S2266-41 | Fichtenau's *Arenga* is a thematic catalogue of about five hundred preambles from a Roman senatorial decree of 176–178 to a bull of 1949, arranged by issuer (imperial and royal to the Interregnum, papal to the end of the twelfth century, private acts of the early Middle Ages, late medieval, modern survivals); the reviewer judges that diplomaticians treat the preamble as "a purely formal element" whose textual criticism "produces tangible results only for the identification or provenance of the drafting", and that many of Fichtenau's textual comparisons "seem highly subjective". | New because it is the largest counted corpus of a single formula-part met in this step (about five hundred items), together with the honest limit that attributing a formula to a source is a stylistic judgement reviewers call subjective. |
 | F2266-69 | S2266-40 | Twelfth-century Genoese practice changes the *voice* of the record: the earlier *notitia* is a third-person statement of what was done ("Carta aufersionis que fecerunt Rainaldus et Aubertus …"), while the later *instrumentum* speaks in the first person ("Ego Faciolus de Mari confiteor tibi Nicolao Anioino …"); one surviving *notitia* is demonstrably the draft from which another notary drew up the charter. | New because it makes the frame's grammatical *subject* a dated variable — who the document says is speaking — where earlier rows recorded only fossils of a deleted address and a fixed third person in the papal protocol. |
 | F2266-70 | S2266-39 (*Arengen*) | The arenga is a rhetorical period, not a short formula: each of the eight printed examples (Henry II three times, William II of Sicily, Henry VI, Constance, Frederick II) opens with a general maxim ("Si rationabiles fidelium petitiones …", "Cum imperialem deceat celsitudinem omnibus iusta petentibus …") and then turns to the particular case, the whole running from one line to about ten. | New because it fixes the *size and internal shape* of the one part the note had only described functionally: a maxim plus an application, of very variable length inside one chancery. |
+| F2266-71 | S2266-42 | In diplomatic correspondence between monarchs the opening is a rank table: equals use "Sir My Brother" (or "Madame My Sister") and close "Your Good Brother"; an inferior monarch writes "Sire" (or "Madame") where the superior "may refer to the other as *Cousin* instead of *Brother*"; and if either party is a republican head of state the letter opens "My Great and Good Friend" and closes "Your Good Friend", with "To Our Great and Good Friend [Name and Title of Recipient]" inscribed beneath the signature line. | New because it is the rank taxonomies of the medieval doctrine (F2266-15) still in force as *protocol*, with a named phrase for each of three relationships — and because the valediction is keyed to the same relation as the salutation, so head and tail co-vary. |
+| F2266-72 | S2266-42 | The note verbale: "all notes verbale begin with a formal salutation" — "The [name of sending state's] Embassy presents its compliments to the Ministry of Foreign Affairs and has the honor to invite their attention to the following matter" — and close "with a formal valediction", "The Embassy avails itself of this opportunity of assuring the Ministry of its highest consideration"; it is written in the third person on official letterhead, sealed with an embosser or stamp, and is also called a "third person note". | New because it is the record's clearest case of a frame whose only slots are the two parties and whose fixed sentence ends exactly where the subject matter begins — the header-only form — and because the speaking party is the *office* in the third person, with no signature and no name slot for the writer. |
 
 ## Ideas
 
@@ -694,6 +742,7 @@ made. Where a count would be needed, the arithmetic is written and left unevalua
 | I2266-18 | If the model came from a practical notarial-type book, the participants are a *fixed pair* of stock names used one per role (F2266-58). | Two short glyph runs should recur at participant positions in the same order across branches, with a real filler substituted at only one of the two positions in a branch that needed it. Nine branches each carrying a different run at both participant positions argue against a stock pair and for free naming. | 2 h, positions and types |
 | I2266-19 | If the set is ordered by an external manual — a rank or type table rather than the archive's sequence (F2266-47, -57, -60) — the published order of the nine encodes something. | Sorting the nine by the *kind* of their first divergent segment (e.g. two-name formulary, one-name address, generic filler) should reproduce the published order or reverse it. An order uncorrelated with any property of that segment argues that the set is a file, not a menu. | 1.5 h, positions only |
 | I2266-20 | If the frame is a *notitia*-type record, the head names the *kind of act* before the parties (F2266-69), not an addressee. | The first divergent segment should be a short run drawn from a small closed set (act types) that recombines with later name-like runs across branches; a head that opens with two name-like runs in fixed order fits the letter or *instrumentum* type instead, and the two are distinguishable without reading either. | 1.5 h, positions and types |
+| I2266-21 | If a genre's frame stops at the head (the note-verbale shape: a fixed sentence with two name slots, content after it, F2266-72), the shared material is a *heading*, not a letter formula; where the etiquette fixes both ends, the tail is fixed too (F2266-71, -13). | The nine should share nothing at the tail — no run recurring at equal distance from the end across branches — and the shared head should be short relative to the bodies. A tail run shared by all nine, or by a group, would move the reading to a paired frame whose close was dropped, and then the head must be shown to be the rank formula rather than a heading. | 1 h, positions only |
 
 **Method notes (not ideas).** Two rules for judging a reading, recorded because the literature supplies
 them: (a) when a reading is proposed for a document that may be formulary-derived, the differences
@@ -734,6 +783,14 @@ new material is between copies of one act or between an act and its model (F2266
 identical opening across the nine is compatible with nine different acts if the shape is a working
 file's, and the reading must name which of the four documented homes (series, varied model, register of
 parallel letters, office file) it is in.
+
+Two more from the fourth continuation. (k) A genre whose etiquette pairs the salutation with a matching
+valediction (F2266-71) predicts a shared *tail* as well as a shared head, so "shared head, no shared
+tail" is evidence about the genre and not only about loss: a reading must say whether its frame is a
+letter formula of the paired kind, a heading-only formula (F2266-72), or a formula whose close was
+dropped in transmission (F2266-29). (l) The speaking party of a frame may be the *office* in the third
+person, with no name slot for a writer and no signature (F2266-72); a reading that finds one party slot
+in the shared run should therefore not assume it is a sender.
 
 ## Found, not read
 
@@ -832,6 +889,27 @@ Found in the third continuation and **not read**:
 - The *Formularium Audientiae* itself — cited by S2266-39 for several alternative *narratio* models of
   one formula ("Ea, que de bonis"); no edition or study read.
 
+Found in the fourth continuation and **not read**, with the exact failure, in the order they were tried
+(21:34–21:58 UTC):
+
+- Carol Dana Lanham, *Salutatio Formulas in Latin Letters to 1200* (1975) and Giles Constable, *Letters
+  and Letter-Collections* — retried through the Internet Archive's own search API
+  (`advancedsearch.php?q=title:(salutatio formulas)` and `title:(letters and letter-collections)`);
+  neither title has a copy there (0 and 2 irrelevant hits). Still unobtained.
+- *Bibliothèque de l'École des chartes* 84 (1923), "Le formulaire de Marculf et la critique moderne" —
+  found by searching Persée for *formulaire protocole charte*; the article page carries only the scan
+  images, with no text layer this client could read (2,571 characters of page furniture). The classic
+  French debate on how formularies were used is therefore still unread.
+- "Notions de diplomatique", Sorbonne (`theleme.enc.sorbonne.fr`) — timed out again (40 s), as in the
+  first sitting.
+- Wikisource, *Catholic Encyclopedia* (1913), "Diplomatics" — HTTP 404: no such page on Wikisource; the
+  neighbouring newadvent article numbers tried (05014a–05017a) also return 404.
+- OpenAlex API, two searches ("formulary early medieval charters", "Ottoman chancery document formulas")
+  — HTTP 429 (rate limited by the shared address); no open-access candidate was retrieved this way.
+- `rmoa.unina.it` simple search for *formulario* — returned the search page with no result rows this
+  client could parse; no further Naples PDF was opened.
+- DuckDuckGo HTML endpoint — HTTP 202 with no results (bot gate).
+
 ## Skimmed, not counted
 
 - Benoît Grévin, "The Forgotten Empire of Ars dictaminis", *Eranos* 112 (2021) — abstract only (the
@@ -927,6 +1005,12 @@ Found in the third continuation and **not read**:
 11. **Nothing in this session was measured or computed.** No count was taken over the nine messages,
    no branch length was compared, and the arithmetic written into I2266-12…-16 is left unevaluated
    with its cost, as the brief requires.
+12. **S2266-42 is a general reference, not a scholarly body.** The article on diplomatic correspondence
+   states the formulas and the rank table plainly but is a tertiary source; its own citations are
+   protocol handbooks that were not read. F2266-71 and -72 are quoted as that article gives them, and a
+   reviewer enforcing source quality should treat those two rows as *provisional* and drop them first;
+   no other row depends on them. The failure routes tried in the same sitting are listed under
+   "Found, not read".
 
 ## Time
 
@@ -945,18 +1029,26 @@ Start `date -u` **20:05:36 UTC**, 2026-12-02; the step ran across three sittings
   bodies (Sinisi's Genoese formulary fragment, Costamagna on the Genoese notarial redaction,
   Enzensberger's Bamberg pages, and Despy's review of Fichtenau) and deepening the notarial line the
   note's own NEXT had proposed.
-- **Reading total for the step: about 83 minutes measured.** The brief asks for a 120-minute floor and
+- **Reading, fourth continuation.** 21:34:08 → **21:42**, about **8 minutes** measured: one body read
+  (S2266-42, the general reference article on diplomatic correspondence, in two slices) and the rest
+  spent on the seven routes that failed, each with its exact error recorded under "Found, not read".
+- **Reading total for the step: about 91 minutes measured.** The brief asks for a 120-minute floor and
   the continuation for reading until 110 minutes had passed since 20:05 (21:55). **Neither target was
-  reached**: the third sitting opened at 21:24 and closed its last body at 21:31, leaving the last
-  twenty-odd minutes of the continuation's clock unspent on reading. This is recorded plainly rather
-  than rounded: the sources were pre-selected from the brief
+  reached, and in the fourth continuation the reason was not the clock but the sources:** at 21:42 every
+  remaining named route had failed (no copy of Lanham or Constable on the Internet Archive, a Persée
+  article with no text layer, a Sorbonne timeout, a 404 at Wikisource, two 429s at OpenAlex, a bot gate
+  at DuckDuckGo), and the sitting closed rather than substitute more tertiary pages for the scholarly
+  bodies the brief asks for. The earlier sittings closed early for a different reason, recorded plainly
+  rather than rounded: the sources were pre-selected from the brief
   and from each body's own citations, each was read in targeted slices of a few pages, and almost every
   fetch succeeded on the first attempt or through the Wayback Machine, so the wall clock advanced far
-  more slowly than the material. Of the remaining wall clock, about 8 minutes went to the failed
-  routes (thirteen venues, all listed), and the rest to writing and to the checks.
+  more slowly than the material. Of the remaining wall clock, about 15 minutes went to the failed
+  routes (twenty venues, all listed), and the rest to writing and to the checks.
 - **Writing.** About 9 minutes in the first sitting (note only), about 25 minutes of note, receipt
-  and ledger writing across the two continuations, and about 35 minutes in the third (note sections,
-  sources, eleven items, ideas and the ledger rows); the receipts (`TIMES.json`) carry the clock reads.
+  and ledger writing across the two continuations, about 35 minutes in the third (note sections,
+  sources, eleven items, ideas and the ledger rows), and about 30 minutes in the fourth (the new
+  section, two items, one idea, two method notes, the failure list, limits and the ledger row); the
+  receipts (`TIMES.json`) carry the clock reads.
 - **What further reading would buy:** Fichtenau's *Arenga* and Lanham's salutation study in full; the
   MGH Zeumer edition against the 1665 print; Constable's *Letters and Letter-Collections* through an
   OCR pass; Korkiakangas 2023, Haddad 2025 and Garosi 2024 through a client that clears the bot gates;
@@ -966,9 +1058,10 @@ Start `date -u` **20:05:36 UTC**, 2026-12-02; the step ran across three sittings
 ## Housekeeping
 
 Nothing in `notes/IDEAS.md`, `README.md`, `AGENTS.md`, `data/research-map.json` or `research-map.html`
-was touched. This step's accepted ideas are in `notes/pending/step2266_IDEAS_ROWS.md` (twenty now:
-eleven from the first two sittings, five added by the second continuation and four by the third); `notes/pending/step2263_IDEAS_ROWS.md`
-was aligned to the twenty accepted rows as instructed and left in place (checked again in the second
+was touched. This step's accepted ideas are in `notes/pending/step2266_IDEAS_ROWS.md` (twenty-one now:
+eleven from the first two sittings, five added by the second continuation, four by the third and one by
+the fourth, I2266-21); `notes/pending/step2263_IDEAS_ROWS.md`
+was aligned to the twenty accepted rows as instructed and left in place (checked again in the fourth
 continuation: twenty rows present — -1, -2, -3, -8, -9, -10, -13…-16, -18…-24, -26, -27, -29 — the
 eight struck rows removed, the two merges noted on lines 13–18). No other pending file was edited and
 nothing was folded. Nothing in the research map was rebuilt (lane 1 owns it).
