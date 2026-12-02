@@ -1,0 +1,159 @@
+{
+ "sitting": 2,
+ "new_sources": [
+  [
+   "S2243-34",
+   "Evans, A class of orthogonal latin square graphs, AJC 57 (2013)",
+   "orthomorphism-graph bounds p-2<=omega<=n-2, complete set in P(Z_p) is the scalars, Problem 5"
+  ],
+  [
+   "S2243-35",
+   "Evans, Orthogonal Latin square graphs based on groups of order 8, AJC 80 (2021)",
+   "definitions: x->x^-1 theta(x), theta perp phi, normalized orthomorphisms"
+  ],
+  [
+   "S2243-36",
+   "Masuda-Zieve, Permutation binomials over finite fields (TAMS)",
+   "gcd(m-n,p-1)>sqrt(p)-1 necessary; Turnwald bound; Carlitz x(x^((q-1)/2)+a) for all q>=7"
+  ],
+  [
+   "S2243-37",
+   "Fang-Fernando-Wu, Reversed Dickson polynomials, arXiv 2307.06325",
+   "at p=83 the four permuting reversed-Dickson maps are linear ax+1"
+  ],
+  [
+   "S2243-38",
+   "Cesmelioglu, On the cycle structure of permutation polynomials (PhD thesis 2008)",
+   "Thm 2.1.1 rank-1 cycle types; Cor 2.3.9 rank-2 full cycle at a prime field; monomial mN_m recursion"
+  ],
+  [
+   "S2243-39",
+   "Gerike-Kyureghyan, shape X^t + gamma Tr(X^k) (preprint 2018)",
+   "gcd(t,q^n-1)=1 necessary; at n=1 a binomial"
+  ],
+  [
+   "S2243-40",
+   "Zieve, On a theorem of Carlitz",
+   "Carlitz's explicit rank-3 formula for the transposition (0 a)"
+  ],
+  [
+   "S2243-41",
+   "Li-Chandler-Xiang, PPs of degree 6 or 7, char 2 (FFA 2010)",
+   "what the degree classifications cover"
+  ],
+  [
+   "S2243-42",
+   "Redi, Normalized PPs of degree 6 (Proc. Estonian Acad. Sci. 1996)",
+   "Lidl-Niederreiter Cor 7.5: no PP of degree d with 1<d | q-1"
+  ],
+  [
+   "S2243-43",
+   "Ding-Zieve, Low-degree permutation rational functions, arXiv 2010.15657",
+   "degree-2 PRFs only in even characteristic; degree 3 and 4 classifications"
+  ],
+  [
+   "S2243-44",
+   "Higher level completeness for permutation polynomials, arXiv 2310.12466",
+   "level-k definition; scaling identity; collapse at n=1; Theorem B audited and false at q=5,7"
+  ],
+  [
+   "S2243-45",
+   "Zieve, PPs from permutations of subfields and complete sets of MOLS, arXiv 1312.1325",
+   "shape lemma again; MOLS from PPs"
+  ],
+  [
+   "S2243-46",
+   "Falcon-Gutierrez-Jimenez Urroz, Latin squares via local permutation polynomials, arXiv 2510.09086",
+   "per-letter rule = LPP; N_q(d) for q<=13; isolinear class; quasigroup complete mappings"
+  ],
+  [
+   "S2243-47",
+   "Xu-Cao-Tu-Zeng-Hu, Complete PPs over odd characteristic, arXiv 1312.0930",
+   "CPP definition (f and f+x both permute)"
+  ],
+  [
+   "S2243-48",
+   "Gerike, PhD dissertation 2020, section 2.2",
+   "Lidl-Mullen cycle theory covers a in {-1,0,1}, exactly the subgroup cases"
+  ]
+ ],
+ "new_items": [
+  [
+   "F2243-16",
+   "orthomorphism graph: omega(Orth(Z_83))=81 exactly; only complete set in P(Z_p) is the scalars; a second one is Evans Problem 5 and implies a non-Desarguesian plane of order 83"
+  ],
+  [
+   "F2243-23",
+   "rank-1 cycle types at 83 are exactly thirteen, but they cover ~52.5% of all permutations; rank 2 contains full 83-cycles; the projective-line ladder has no degree-2 member at odd q"
+  ],
+  [
+   "F2243-24",
+   "reversed Dickson collapses at p=83 to four affine maps ax+1"
+  ],
+  [
+   "F2243-25",
+   "extension-field families collapse at the prime field (trace, level-k complete, MOLS-from-PPs)"
+  ]
+ ],
+ "new_ideas": [
+  [
+   "I2243-7",
+   "common-fixed-label census over all eighteen certified relabellings",
+   "60-90 min"
+  ],
+  [
+   "I2243-8",
+   "thirteen-type rank-1 filter, honestly priced at ~52.5% coverage",
+   "45 min"
+  ],
+  [
+   "I2243-9",
+   "transposition test against the orthomorphism reading",
+   "30 min"
+  ],
+  [
+   "I2243-10",
+   "decodability accounting of the letter family",
+   "90 min"
+  ],
+  [
+   "I2243-11",
+   "low-bidegree local-permutation-polynomial test (the two-variable axis)",
+   "4-6 h"
+  ]
+ ],
+ "merges": [
+  "old F2243-12+F2243-13",
+  "old F2243-18+F2243-24",
+  "old F2243-19+F2243-20",
+  "old F2243-21+F2243-25"
+ ],
+ "folds": [
+  "divisor rule -> F2243-2",
+  "monomial cycles + 83-cycle translation -> F2243-6",
+  "Dickson fixes 0 -> F2243-8",
+  "Masuda-Zieve binomial classification -> F2243-4",
+  "monomial CPP corollary -> F2243-13"
+ ],
+ "final_counts": {
+  "sources": 48,
+  "items": 25,
+  "ideas": 11
+ },
+ "audits": [
+  {
+   "name": "level_complete_q5",
+   "functions": 3125,
+   "solutions": 5,
+   "affine": 5,
+   "non_affine": 0
+  },
+  {
+   "name": "level_complete_q7",
+   "functions": 823543,
+   "solutions": 7,
+   "affine": 7,
+   "non_affine": 0
+  }
+ ]
+}
