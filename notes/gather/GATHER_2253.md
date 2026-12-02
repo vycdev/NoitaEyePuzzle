@@ -559,7 +559,9 @@ re-counted sources.
    -13, -15, -19; -5 and -6 struck, -15 and -19 added), and 2252 is now its two (-2, -10; the other nineteen were
    textbook restatements). All five `notes/pending/step225*` files were folded where their step had a reviewed entry
    and then deleted; **no pending handoff remains at close**, and any file a running step creates after this close is
-   for the next lane-1 review.
+   for the next lane-1 review. A post-hoc checker for 2251 (`notes/check/CHECK_2251.md`, committed while this note was
+   closing) qualifies some of 2251's novelty claims and finds six of its twenty-one ideas already tested; the fold
+   still follows the orchestrator's reviewed list, and the checker is recorded here as a qualifier, not re-graded.
 3. The 2248 fold is aligned to its reviewed eleven (-1, -2, -3, -5, -6, -7, -8, -9, -10, -11, -13): -4 and -12 are
    removed, and **-10 is restored** from [GATHER_2248](GATHER_2248.md), since the earlier fold had dropped it and said
    the number was never assigned. The 2249 fold is aligned to its reviewed eleven (-1, -3, -5, -6, -7, -8, -9, -10,
