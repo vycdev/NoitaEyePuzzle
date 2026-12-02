@@ -123,6 +123,7 @@ for k, t in [(1, 366.7638), (5, 357.8183), (27, 308.6183)]:
 chk("Lacoin AT TV 83", 1542.179, n * n * ln / (2 * math.pi ** 2), 1e-4)
 chk("Lacoin AT separation 83", 3084.358, n * n * ln / math.pi ** 2, 1e-4)
 chk("Lacoin ratio to half n log n", 8.4097, (n * n * ln / (2 * math.pi ** 2)) / (0.5 * n * ln), 1e-3)
+chk("NOT p-fixed c=0 k=27", 0.049085, (1 / n) * (1 + n / 27), 1e-3)
 chk("Ghosh-Kumari (n-3/2) log n", 360.136, (n - 1.5) * ln, 1e-4)
 for k, t in [(1, 10.28), (2, 5.935), (3, 3.885), (4, 2.654), (5, 1.846), (6, 1.295), (7, 0.912), (8, 0.644)]:
     chk(f"guessing k={k}", t, 2 * sqrt(n / ((2 ** k - 1) * math.pi)), 2e-3)
