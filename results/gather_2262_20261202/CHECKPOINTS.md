@@ -12,28 +12,30 @@ start; the task also set a 120-minute reading floor.
 | 4 | 17:42:36 | Stage 3: three Bandcamp pages and cover images, OST wiki, Emerald Tablet wiki, Steam soundtrack page |
 | 5 | 17:47:37 | Stage 4: Mastodon lookup, four store locales, merch, press kit |
 | 6 | 17:50:53 | refusals: Reddit JSON/old/RSS, boardgame pages, live wiki.gg |
-| 7 | 17:57 | record reading for the screen: DEV_STATEMENTS, EYE_FACTS, the shortlist, the 2259/2257/2238 tables |
-| write 1 | 17:57–18:03 | the note `notes/gather/GATHER_2262.md` |
-| 8 | 18:03–18:05 | receipts, ledger fold, shortlist refresh, artifact budget, map build and tests, first commit and push |
-| cont. read | 18:05–18:12 | continuation: Game Lore secret-message section, Eye Messages glyph description, the 2259 remainder, DEV_STATEMENTS remainder, EYE_FACTS return facts, 2213/2144/2257/2258 tables, Museum hub pages, Mysteries page |
-| close | 18:12 onward | five corrected figures (10 tagged ESA 2 posts, not 11), CHECKPOINTS, rebuild, commit |
+| write 1 | 17:44–17:50 | the note `notes/gather/GATHER_2262.md` |
+| 7 | 17:51–17:53 | receipts, ledger fold, shortlist refresh, artifact budget, map build and tests, first commit and push |
+| cont. read | 17:53–17:58 | continuation: Game Lore secret-message section, Eye Messages glyph description, the 2259 remainder, DEV_STATEMENTS remainder, EYE_FACTS return facts, 2213/2144/2257/2258 tables, Museum hub pages, OST glosses |
+| 8 | 17:58–18:00 | corrected one figure (10 tagged ESA 2 posts, not 11) and one gloss; CHECKPOINTS; rebuild; final commit |
 
 ## Reading and writing split
 
-- **Reading: about 47 minutes.** 34 minutes before the first commit (17:21–17:55, of which roughly 24 were new bodies and
-  10 the Stage 0 screen of earlier notes) and 13 minutes in the continuation (18:05–18:18), all of it either a new body or
-  a table of an already-credited note that Stage 0 required.
-- **Writing and checks: about 21 minutes.** The note (17:57–18:03), the receipts and the lane-1 ledger duties
-  (18:03–18:12), and the correction, rebuild and final commit (18:12–18:19).
+- **Reading: about 29 minutes.** 24 minutes before the first commit (17:20–17:44: the Stage 0 screen of seven earlier
+  notes and the register, then the four stages' bodies), and 5 minutes in the continuation (17:53–17:58). All of it was
+  either a new body, a Stage 0 table, or a page the note cites.
+- **Writing and checks: about 15 minutes.** The note, the two receipts, the lane-1 ledger fold and 2259 alignment, the
+  shortlist refresh, the artifact budget, the map build (which needed a one-line compatibility fix under Python 3.12), the
+  map tests, the two commits and the pushes.
 
-**Shortfall against the 120-minute floor: about 73 minutes.** It is stated, not padded. What closed the route: every body
-left in the four stages was either already credited (the Steam eye catalogue S2208-54, the Press kit S2238-54, the 2026
-ThinkyCon talk S2238-32, the 2019 devlog `BACKGROUND` string), a refusal (Reddit on three routes, BoardGameGeek's API, the
-two boardgame pages, live wiki.gg), a duplicate of a body read here (the Puzzlebyrinth 2026 summary repeats F2259-24), or
-technical ledger material that decides no fact in this note (the return-fact and near-miss tables of EYE_FACTS). Reading
-those at length would have been rereading, and the house rule is not to pad a clock.
+**Shortfall against the 120-minute floor: about 91 minutes.** It is stated, not padded, and it is the weakest part of this
+run. What closed the route at 29 minutes: every body left in the four stages was already credited (the Steam eye catalogue
+S2208-54, the press kit S2238-54, the 2026 ThinkyCon talk S2238-32, the 2019 devlog `BACKGROUND` string, the 2019 Draknek
+transcript), a refusal (Reddit on three routes, BoardGameGeek's API, the two boardgame pages, live wiki.gg), a duplicate of
+a body read here (the Puzzlebyrinth 2026 summary repeats F2259-24), or a technical ledger section of EYE_FACTS that decides
+no fact in this note. Reading those at length would have been rereading, and this record's rule is not to pad a clock; the
+honest report is a short sitting with a stated route list rather than a long one filled with re-reads. A later step that
+wants the remaining hours should open a *different* corner, not this one again.
 
 What was kept and why: the fetched pages and the three cover images stay under the ignored
-`generated/gather_2262_20261202/` (8.9 MB) so the cover description and the two quotations can be re-checked without
-fetching again; they are ignored, not committed, and nothing was deleted because nothing exceeded the scratch size the
-task names. The committed receipts are this file, `ROUTES.md` and `QUOTES.tsv`.
+`generated/gather_2262_20261202/` (8.9 MB) so the cover description and the quotations can be re-checked without fetching
+again; nothing was deleted because nothing exceeded the scratch size the task names. The committed receipts are this file,
+`ROUTES.md` and `QUOTES.tsv`.

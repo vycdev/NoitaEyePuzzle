@@ -14,9 +14,9 @@ any of it reuse or explain the eye glyphs, a key, or a puzzle device the record 
 
 Clock: start **2026-12-02 17:19:55 UTC**, hard stop **20:19:55 UTC**, with a 120-minute reading floor and a 180-minute
 stop. Clock samples, the reading/writing split and the shortfall against the floor are in
-[`CHECKPOINTS.md`](../../results/gather_2262_20261202/CHECKPOINTS.md): the sitting measured **about 47 minutes of
-reading** (34 before the first commit and 13 in a continuation) and **about 21 minutes of writing and checks**, so the
-120-minute floor was **not met**. The shortfall is stated rather than padded; the reason is given in the receipt, and the
+[`CHECKPOINTS.md`](../../results/gather_2262_20261202/CHECKPOINTS.md): the sitting measured **about 29 minutes of
+reading** (24 before the first commit and 5 in a continuation) and **about 15 minutes of writing and checks**, so the
+120-minute floor was **not met by about 91 minutes**. The shortfall is stated rather than padded; the reason is given in the receipt, and the
 routes that would have extended it are the duplicate bodies, refusals and technical ledger sections named below and in
 `ROUTES.md`. Readings were taken one or two requests at a time
 with a generic client name and pauses; refusals are dated in [`ROUTES.md`](../../results/gather_2262_20261202/ROUTES.md).
@@ -204,7 +204,7 @@ that dates to 2022.
 which the wiki's in-game column leaves **blank** — an eye-named track with no listed placement), "Kolmisilmän Koipi"
 (vol. 2 track 18, "Three-eye's leg", used on the credits) and "Kolmisilmä" (vol. 3 track 20, "Three-eye", the final boss
 theme). The out-take titles are Finnish and the wiki glosses each ("Herkku" = treat/delicacy; "Sukelletaan syvyyksiin" =
-let's dive into the depths; "Sammalta" = moss; "Toiselle puolelle" = to the other side; "Orbin arvoitus" = the riddle of
+let's dive into the depths; "Sammalta" = roughly "from the moss"; "Toiselle puolelle" = to the other side; "Orbin arvoitus" = the riddle of
 the orb; "Ei oo mitää järkeä" = it doesn't make any sense; "Kultaa jahtaan" = I'm chasing gold). No printed lyric, no
 liner essay, no glyph sheet.
 
