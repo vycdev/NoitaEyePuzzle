@@ -2,27 +2,42 @@
   "step": 2265,
   "session": 5,
   "utc_start": "2026-12-02T20:57:57Z",
-  "utc_close": "2026-12-02T21:06:00Z",
+  "utc_close": "2026-12-02T21:08:00Z",
   "task": "reading only; no script, test, score, simulation, fit or search; nothing done to the eye files",
   "routes_tried": [
     {
       "route": "Wayback CDX prefix scan, reddit.com/r/noita/comments/*, filter original:.*flipped.*",
-      "result": "TIMEOUT at 40 s, zero bytes, 2026-12-02T20:58:13Z",
+      "result": "TIMEOUT at 40 s, zero bytes, 2026-12-02T20:58:13Z; superseded at 21:03 by a search render",
       "note": "second dated failure of the flipped-art thread route in this step (first: text-filtered CDX scan, 20:51). Stays in 'Found, not read'."
     },
     {
       "route": "tuonelamagazine.com/review-from-grotto-noita-official-soundtrack-vol-3/",
       "result": "200, but the direct body was a 5,447-byte page shell",
       "caveat": "review body read through the search render of the same URL; recorded as such in S2265-55",
-      "content_checked": ["cover", "rune", "glyph", "artwork", "symbol"],
+      "content_checked": [
+        "cover",
+        "rune",
+        "glyph",
+        "artwork",
+        "symbol"
+      ],
       "finding": "no occurrence of rune, glyph or cipher; the cover is not described at all. The same site's 2022-12-30 staff picks rank the vol. 3 cover third in a Top 5 Album Covers."
     },
     {
       "route": "tuonelamagazine.com/2022-in-music-from-grotto/ (band interview, 2023-01-06)",
       "result": "TIMEOUT at 25 s, zero bytes, 2026-12-02T20:59:12Z",
       "note": "listed, not read"
+    },
+    {
+      "route": "search engine -> reddit.com/r/noita/comments/1gpuxjc/",
+      "result": "200 via search render at 2026-12-02T21:03Z; live reddit 403",
+      "finding": "post body read: vol. 2's ring is flipped vs vols 1 and 3; glyphs read as 'From one by the meditation of one - volume I / II / III'; credits u/Kuzono; 7 points, 0 comments. Source S2265-56, item F2265-47."
     }
   ],
-  "counts_after_session": {"sources": 55, "information_items": 46, "ideas": 8},
+  "counts_after_session": {
+    "sources": 56,
+    "information_items": 47,
+    "ideas": 8
+  },
   "readable_eye_plaintext": "none"
 }

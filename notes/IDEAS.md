@@ -16,8 +16,8 @@ plain letter-for-letter substitution, which is not something this reading-only s
 # Step 2265 — the soundtrack-cover ring: how a maker cipher on commercial art was built, glossed and read
 
 Reading only. Full note with links, quotations and read scope: [GATHER_2265](gather/GATHER_2265.md); receipts in
-`results/gather_2265_20261202/`. **55 source rows read — 45 new bodies and 10 credited re-reads or screens; 46
-information items (twenty-one over the cap, each named as separately new in the note); 8 unrun ideas, and the dated
+`results/gather_2265_20261202/`. **56 source rows read — 46 new bodies and 10 credited re-reads or screens; 47
+information items (twenty-two over the cap, each named as separately new in the note); 8 unrun ideas, and the dated
 refusals listed in the note.** No test, score, fit, count, shape comparison or search was run, nothing was done to
 the eye files, and no game, audio or asset was downloaded.
 

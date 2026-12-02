@@ -49,7 +49,9 @@ are under ignored `generated/gather_2265/`; compact receipts under
    green characters in a 2019 devlog picture of the tutorial stones are numbers (a compiler's note, not a maker
    caption), an in-game "BAMMALAM 552", the 0/1 rows of the earthquake circle, and one still-untranslated number
    symbol in the orb-room text — so "the strokes are a numeral" is a reasonable inference from the artefact, not
-   a source statement (F2265-9, -17, -21).
+   a source statement (F2265-9, -17, -21). The last body read does say it in words — the 2024-11-12 restatement quotes
+   the ring as "From one by the meditation of one - volume I, or II or III respectively" (F2265-47) — but that is a
+   reader paraphrasing the first reader, so it dates the claim without making it a maker's.
 
 In one line: **the covers are a real maker artefact in the game's script carrying a real game sentence; the reading
 has a named author and a stated method from March 2022, but it was published as an uncertain recollection, the wiki
@@ -414,11 +416,21 @@ the continuation section above remains a guess (a dated negative, not a source).
 ## Continuation 5 — the last route and a critic's list (session 5, 20:57–21:05 UTC)
 
 The continuation allowed reading to 21:08; two routes were left on the list. The **flipped-art thread** was tried
-once more: a Wayback CDX prefix scan over `reddit.com/r/noita/comments/*` filtered on "flipped" **timed out at 40 s
-with no bytes at 20:58** — the second dated failure of that route in this step (the first, a text-filtered scan,
-timed out at 20:51). It stays in "Found, not read" with two refusals now named.
+again through the archive first: a Wayback CDX prefix scan over `reddit.com/r/noita/comments/*` filtered on "flipped"
+**timed out at 40 s with no bytes at 20:58** — the second dated failure of that route in this step (the first, a
+text-filtered scan, timed out at 20:51). **It then came through a third way**: a search engine returned the URL, which
+gave the thread ID `1gpuxjc` the archive had never been asked for, and the post's body and score line were read from that
+render at 21:03 (S2265-56). That is the one route this step had called still open, and it closed.
 
-The one route that answered was the **music press**, named in "Found, not read" as a review rather than a maker
+What it adds is the step's last substantive item. A player writing on **2024-11-12** restated the reading in a single
+sentence naming **all three volumes** — "From one by the meditation of one - volume I, or II or III respectively" —
+credited Kuzono's post, and reported that **vol. 2's ring is flipped**, a mirror image of vols. 1 and 3 (F2265-47). So
+the centre is, on the only restatement that itemises it, the **word "volume" plus a numeral**, which is closer to a
+source statement about the numeral than anything else in the record and still not a maker's. And the rings are not all
+identical, which qualifies the 2022 poster's "all of the rings contain the same text". The post drew 7 points and no
+comments: the reading is documented, dated twice, and has no discussion.
+
+The other route that answered was the **music press**, named in "Found, not read" as a review rather than a maker
 statement, and it is worth one item: Tuonela Magazine's review of vol. 3 (2022-12-13) describes the album, its twenty
 tracks and its players and never mentions the ring, the runes or the cover design; its editor's picks of 2022-12-30
 then put that same cover third in a "Top 5 Album Covers" (F2265-46). Marked ▲ because the direct fetch returned only
@@ -521,6 +533,8 @@ screened or re-read and earn no new-source credit.
 
 | S2265-55 ▲ | Tuonela Magazine, [review of *Noita (Official Soundtrack) vol. 3*](https://tuonelamagazine.com/review-from-grotto-noita-official-soundtrack-vol-3/) (2022-12-13) and its [2022 staff picks](https://tuonelamagazine.com/tuonela-magazines-annual-staff-picks-2022-bear-wisemans-edition/) (2022-12-30), read 2026-12-02 | The review body, tracklist, lineup, label line, and the staff-pick list's "Top 5 Album Covers". The direct fetch returned only the page shell (5,447 bytes), so the body text came from the search render of the same URL. |
 
+| S2265-56 ▲ | r/noita, ["The Noita Official Soundtrack vol. 2 album art is flipped"](https://www.reddit.com/r/noita/comments/1gpuxjc/the_noita_official_soundtrack_vol_2_album_art_is/), posted by u/IsopodPuzzles 2024-11-12T20:43:14Z, read 2026-12-02 | The post's whole text, its score line (7 points, 0 comments) and its three image captions. Live Reddit refused this host with 403; the ID was recovered through a search engine and the body was read through that search render of the same URL. |
+
 ### Screened, no new source
 
 The following were opened and are not counted as new bodies (either credited re-reads, or too thin to stand alone):
@@ -592,11 +606,13 @@ One passage making one point is one item.
 
 | F2265-46 | S2265-55 | A Finnish music magazine reviewed vol. 3 on 2022-12-13 with no mention of runes, glyphs, a cipher or the cover design, and sixteen days later its editor ranked the same cover **third in his "Top 5 Album Covers" of 2022** | The cover circulated for nine months in the music press as *art* — praised as design, never described as carrying writing — which corroborates the one-page wiki footprint (F2265-41) from a non-wiki direction and makes "the ring is decorative" the default reading of every outlet that was not a player. **Separately new (item 46, over the cap)**: the only non-gaming review route read in this step, and the only reception evidence for the cover as design rather than as text. |
 
-**Item count.** Forty-six items against the task's cap of about 25. The twenty-one over the cap are F2265-26 … -46,
+| F2265-47 | S2265-56 | On **2024-11-12** a player restated the reading in one sentence — "The glyphs translate to 'From one by the meditation of one - volume I', or II or III respectively" — crediting u/Kuzono's post, and reported that **vol. 2's ring is flipped** (a mirror image) compared with vols. 1 and 3; the post drew 7 points and **zero comments**. | Four things the record did not have: a second dated restatement (two and a half years after the first, and the only one that names all three volumes), the **strongest in-public statement that the centre is the word "volume" plus a numeral** rather than a bare figure, a claim that the three rings are not identical (contradicting the 2022 poster's "all of the rings contain the same text" unless that meant the same clause), and a measure of reach — no discussion at all. It stays a reader's claim: no transcription, no key, no maker. **Separately new (item 47, over the cap)**: the one route the step had listed as still open, now read, and the only body that reports a per-volume difference in the ring. |
+
+**Item count.** Forty-seven items against the task's cap of about 25. The twenty-two over the cap are F2265-26 … -47,
 and each is named "separately new" above because it rests on a body the first twenty-five did not use: the two
 Reddit threads, the two translation editions, the Steam feed, the three upload descriptions, the credit roll, the
 three new glyph surfaces, the key's file history, the alchemical altar, the Summit Q&A, the rune-font post, the
-whole-wiki census, the encyclopedia article, the discography, the devlog feed and the music-press review. They are not restatements or later
+whole-wiki census, the encyclopedia article, the discography, the devlog feed, the music-press review and the 2024 flipped-art restatement. They are not restatements or later
 sections of an already-counted body.
 
 ## Ideas (unrun; each has a prediction and a cost)
@@ -620,10 +636,10 @@ re-check. The 2022 sentence fails the last condition, which is why it cannot be 
 
 ## Found, not read
 
-- r/noita, "The Noita Official Soundtrack vol. 2 album art is flipped" (2024-11-12) — 403 live; the ID was not
-  recovered, so no archive lookup was possible; the CDX index answered 503 at 20:28 and a text-filtered CDX scan
-  timed out at 20:51 on 2026-12-02. **The one route a
-  later step can still take.**
+- r/noita, "The Noita Official Soundtrack vol. 2 album art is flipped" (2024-11-12) — 403 live; **read at 21:03 on
+  2026-12-02 through a third route** (search render; ID `1gpuxjc`), so it is now S2265-56 and no longer unread. The two
+  archive scans failed (text-filtered CDX, 20:51; prefix scan, 20:58) and the archive was never asked for the ID because
+  the ID was unknown until the search engine returned the URL.
 - VGMdb album 90962 (vol. 1), the ID now known through MusicBrainz — 403.
 - Discogs release page for vol. I — 403.
 - MobyGames *Noita* credits page — 403/blocked shell (5.8 KB), so the studio's third-party credit listing is unread.
@@ -668,8 +684,8 @@ close **20:59**.
 | Session 5 reading — the second CDX attempt on the flipped-art thread (timed out, 40 s, zero bytes); the Tuonela vol. 3 review and the 2022 staff picks, searched for cover/rune/glyph; one band interview requested and refused | 20:57:57 → 21:03 | 5 |
 | Session 5 writing — this continuation, one source row, one item, the receipts, checks, commit | 21:03 → 21:06 | 3 |
 
-**Measured reading 71 minutes (25 + 22 + 15 + 4 + 5), writing 38 minutes (13 + 10 + 9 + 3 + 3), total window 107 minutes
-(19:18:46 → 21:06).** The reading total is **below the task's 120-minute floor** and this step does not claim
+**Measured reading 73 minutes (25 + 22 + 15 + 4 + 7), writing 38 minutes (13 + 10 + 9 + 3 + 3), total window 109 minutes
+(19:18:46 → 21:08).** The reading total is **below the task's 120-minute floor** and this step does not claim
 otherwise; the continuation set a wall-clock reading cutoff of 21:08, i.e. 110 minutes after the start, and the
 reachable new routes were exhausted at 20:56 (the archive's own text search would not run, every search engine on
 this host refused or answered a bot check, and the remaining wiki bodies are disambiguation pages, redirect stubs or
@@ -696,7 +712,8 @@ Steam posts announcing the albums say nothing about a puzzle, though the game's 
 cover artists at all. So the honest answer is that this is a documented reader's reading of a real maker artefact —
 with the key named, the method stated, and one word of it corrected in the comments — but there is still no
 glyph-by-glyph transcription, the "ciphered" wording is the wiki's, and whether the centre is a numeral or the word
-"volume" is a reader's recollection rather than a source statement. A census of the whole wiki afterwards put a
+"volume" is a reader's recollection rather than a source statement (the one 2024 restatement that itemises it quotes
+"volume I, or II or III", and reports that the second volume's ring is a mirror image of the other two). A census of the whole wiki afterwards put a
 number on how little of the record carries the claim: the phrase occurs on exactly one page, no cover image was ever
 uploaded there, and the encyclopedia article that does describe the unsolved eye puzzle never mentions the album art.
 
@@ -706,6 +723,6 @@ uploaded there, and the encyclopedia article that does describe the unsolved eye
 `CLAIM_TIMELINE.json` (first edit, both archives, the 2025 restyling, the editor's four edits),
 `THREAD_FIRST_STATES.json` (the post at 25 minutes, the comment chain at 20:30, the profile shell),
 `ABSENCE_CHECKS.json` (the revision scans, the release-notes scan, the page inventory, the corpus and index
-counts), `SESSION5_ROUTES.json` (the two timed-out archive scans and the one music-press body with its render caveat),
+counts), `SESSION5_ROUTES.json` (the two timed-out archive scans, the flipped-art thread's recovery through a search render, and the one music-press body with its render caveat),
 and this note's counts. Bulk pages stay under ignored `generated/gather_2265/` and are deleted after
 the receipts are written (see the final message).
