@@ -435,6 +435,8 @@ One point per row; quotes are given in the language read, trimmed to the clause 
 | F2263-200 | S2263-35, ch. 1 §6 | "Es muy importante también que los signos sean pocos y fáciles de executar, para que no tenga que trabajar demasiado la memoria para retenerlos." | An explicit requirement that the *primitive* inventory be small, from a designer with a working system in print. |
 | F2263-201 | S2263-17, ch. 7 | A chapter "Of Vowels understood": *e* before *x* at the start of a word is omitted "both because no English word beginneth with X, as also for that E being removed, X cannot be so fully pronounced without the sound of E short underheard before it", and middle and final vowels are supplied by the "metaphthong" standing in their place. | Omission licensed by a fact about the language, with the recovered vowel named position by position. |
 | F2263-202 | S2263-18, ch. 15 | Two or three letters may go where the word is "sufficiently sounded" (*vehement* → *vement*, *Abraham* → *Abram*), and "in the end of some long words, two or three syllables may be omitted without hinderance to the reading of them" (*incomprehensible* → *incompre*, *abominable* → *abomin*). | Compression proportional to word length: the longer the word, the more may be cut from its tail. |
+| F2263-203 | S2263-31, ch. VII | The Greek numeral system keeps obsolete letters alive for numbers only (digamma for 6, koppa for 90, sampi for 900), and "the numerals were usually distinguished from the letters of the text by a horizontal stroke", with a stroke to the left marking thousands. | A dual-register inventory: the same shapes serve letters and numbers, and one added mark switches the register. |
+| F2263-204 | S2263-20, rule on vowels | A vowel can be recorded without a dot, "by beginning the Consonant from that Point … in which that Vowel should be placed", so the mark's *origin* carries the vowel: one example is equivalent to *Transmu—* and so gives *Transmutation*. | Positional coding moved from a separate diacritic to the start-point of the stroke itself. |
 
 ## Ideas
 
@@ -488,8 +490,8 @@ estimates. Each is checked against `notes/IDEAS.md` and the gather notes; none d
 ## Limits
 
 1. **Reading time.** Measured with `date -u`, in two sittings inside the same step: 18:11 → 18:41 UTC
-   (about 30 minutes) and 18:39 → 19:22 UTC (about 43 minutes, no overlap counted twice), so about
-   **73 minutes** of reading in total, against the 120-minute floor. The floor was **not** reached, and
+   (about 30 minutes) and 18:39 → 19:22 UTC (about 42 minutes, no overlap counted twice), so about
+   **72 minutes** of reading in total, against the 120-minute floor. The floor was **not** reached, and
    this line records that plainly rather than rounding it up: the second sitting ended when the write-up,
    the receipts and the commits had to be finished inside the step's three-hour cap, and the last half
    hour of the sitting went on consolidating quotes rather than on new bodies. What a further
