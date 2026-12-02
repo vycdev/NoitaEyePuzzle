@@ -1,10 +1,11 @@
 # Step 2237 pending rows for the IDEAS ledger (lane 2 · gather, reading only)
 
-Sixteen untested ideas from `notes/gather/GATHER_2237.md`. Every one is a proposal about how to separate
+Nineteen untested ideas from `notes/gather/GATHER_2237.md`. Every one is a proposal about how to separate
 generative mechanisms from the two recorded facts; none was run. Each carries what it predicts about the
-published glyphs and a rough cost, per the gathering rules. The step recorded 68 sources and 65 information
-items, which are not ideas and are not counted here. It ran in three sittings (23:23:41 to 00:45 UTC, about
-82 minutes of wall clock) and read 19 new sources and 18 new items in the third one.
+published glyphs and a rough cost, per the gathering rules. The step recorded 73 sources and 70 information
+items, which are not ideas and are not counted here. It ran in five sittings (23:23:41 to 01:12 UTC, 108
+minutes of wall clock at the close of the last one's reading); the fifth read two further sources (Good–Turing
+coverage and the plug-in entropy bias) and added one idea, I2237-19.
 
 | ID | Idea | Predicts about the published glyphs | Rough cost |
 | --- | --- | --- | --- |
@@ -28,10 +29,11 @@ items, which are not ideas and are not counted here. It ran in three sittings (2
 
 | 2026-12-02 / Tier1 / I2237-17 | Signed lag-correlation profile: pool the indicator `1[x_i = a]` over the 83 labels and, for each lag k = 1…12, take the pooled correlation with `1[x_{i+k} = a]` outside the recorded copy cells. A block without-replacement draw predicts `−1/82` flat in k; the maxentropic no-adjacent-repeat chain predicts `(−1/82)^k`, alternating and decaying; independent draws predict 0. | Predicts about the published glyphs: the *shape in k* of a signed quantity separates three generators that the marginal facts cannot separate, and the flat stretch ends at the generator's block boundary, so it also reads a block length. | Rough cost: 45–60 min plus a copy-masked pooled null; the honest expectation is a null result and it is reported as descriptive. Not run. |
 | 2026-12-02 / Tier1 / I2237-18 | Abelian-square (multiset-copy) census: for each body and each half-length h = 2…8, ask whether any adjacent pair of blocks u, v with |u| = |v| = h has equal Parikh vectors. At h = 1 this is the recorded no-double fact; at h ≥ 2 nothing in the record has measured it. | Predicts about the published glyphs: a block draw is abelian-square-free at every h up to 41, a rich Thue–Morse-like word is saturated with such pairs, and a hit at h = 2–3 would be a designed-aggregate signature no random 83-ary stream produces. | Rough cost: 20–30 min, a few thousand integer comparisons, no cell table, no solver. Not run. |
+| 2026-12-02 / Tier1 / I2237-19 | Singleton and coverage census: count the labels occurring exactly once, twice, … across the pooled 1,027 glyphs, and report the Good–Turing unseen-mass estimate `n1/N` with its published limitations, alongside the bias-corrected and uncorrected marginal entropy so the 0.058-bit correction is visible. | Predicts about the published glyphs: nothing sharp, and that is the point. At `n/q = 12.4` the expected singleton count is 0.0041 under i.i.d. uniform and 0 under a designed flat histogram, so the count cannot separate them; it can only show skew, which the record's histogram bound already covers. Its value is a ceiling on what any entropy or coverage number can mean at this size. | Rough cost: 20–30 min, bookkeeping, no solver. Not run. |
 
 Summary for the ledger (two sentences):
 
-Reading only. Seventy-one public sources on sampling without replacement, occupancy and coupon collection,
+Reading only. Seventy-three public sources on sampling without replacement, occupancy and coupon collection,
 constrained-channel capacity, Smirnov and square-free words, de Bruijn and universal cycles, Costas arrays,
 group sequencings and sequence-matching extremes show that a 1,027-glyph 83-label stream cannot be one
 without-replacement run, that the no-adjacent-repeat constraint costs only 0.0175 bits per symbol and makes
@@ -44,4 +46,7 @@ and the longest *gapped* repeat in a random 83-ary stream of 1,027 glyphs grows 
 30-glyph copy is unremarkable at gap ratio 18 and the discriminating quantity is the gap, not the length;
 a fourth sitting adds that the without-replacement dependence is a *signed constant* `−1/82` independent of composition,
 so a block draw's indicator correlation is flat in lag while a maxentropic no-repeat chain alternates and decays, which is
-the sharpest cheap separator the reading produced; eighteen tests are written down and none was run.
+the sharpest cheap separator the reading produced; nineteen tests are written down and none was run. A fifth sitting closes
+the estimation side: the marginal entropy of 83 labels from 1,027 glyphs is biased low by 0.058 bits and the entropy given
+one previous glyph by 4.88 of 6.36 bits, and the Good–Turing coverage estimate is degenerate here because a stream with 12
+or 13 occurrences per label has no singleton types for it to work on.

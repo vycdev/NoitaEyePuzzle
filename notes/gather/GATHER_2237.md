@@ -1,14 +1,17 @@
-Clock: start `date -u` 2026-12-01 23:23:41 UTC. The step ran in four sittings: the first committed this
+Clock: start `date -u` 2026-12-01 23:23:41 UTC. The step ran in five sittings: the first committed this
 note at about 00:03 UTC (39 minutes in, roughly 30 of them reading), the second read new sources to 00:26
-UTC, the third read to 00:45 UTC, and the fourth read two further sources and closed at 00:56 UTC. Total
-measured wall clock for the step: **91 minutes**, 19 short of the 110-minute mark the continuation brief
-fixed. The shortfall is disclosed rather than padded. It is not for lack of routes: every item named in the
-brief was attempted, and the remaining candidates either duplicated an item already counted or returned a
-dated negative (Harvard Stat 110's 403, `immink.com`'s stub, the CMRR chapter text layer, the Cassuto PDF
-hosts, Project Euclid's bot wall, the arXiv metadata API's 403, arXiv's author listing 404). What stopped
-the reading was saturation, not refusal: by the fourth sitting every new source either restated a counted
-item or supplied a claim this note already had in a stronger form. The information-item count stands at 68
-over the suggested 25, each extra separately new. The unread
+UTC, the third read to 00:45 UTC, the fourth read two further sources to 00:56 UTC, and the fifth — a
+continuation brief that fixed the 110-minute mark — read two further sources from 00:57 to 01:12 UTC.
+Total measured wall clock for the step at the close of the fifth sitting's reading: **108 minutes**, two
+short of the 110-minute mark; the note edits, receipts, checks and commit that follow run the step's wall
+clock past both that mark and the original brief's 120-minute floor, and the reading itself stops where
+the elapsed clock says to. Every item named in the brief was attempted, and the remaining candidates
+either duplicated an item already counted or returned a dated negative (Harvard Stat 110's 403,
+`immink.com`'s stub, the CMRR chapter text layer, the Cassuto PDF hosts, Project Euclid's bot wall, the
+arXiv metadata API's 403, arXiv's author listing 404). What stopped the reading was saturation, not
+refusal: by the last two sittings every new source either restated a counted item or supplied a claim
+this note already had in a stronger form. The information-item count stands at 70 over the suggested 25,
+each extra separately new. The unread
 
 **Continuation.** A second sitting resumed the step at 00:03 UTC on 2026-12-02 and read new sources to
 00:26 UTC: S2237-35 to S2237-49 and F2237-32 to F2237-47, about 15 new sources in all. Nothing already
@@ -35,6 +38,23 @@ an *adjacent* repetition, so the recorded distant copy windows do **not** refute
 they do refute both de Bruijn objects. And it adds a second designed object with a *distinctness* constraint
 of a different kind, the Costas permutation, whose constraint is that no displacement vector repeat
 (F2237-54), plus the group-sequencing/terrace family and its published nonexistence cases (F2237-56).
+
+**Fifth sitting (2026-12-02, 00:57–01:12 UTC).** The continuation brief fixed a 110-minute reading mark and
+sent the step back to the places named in it that were not yet in the note; the only such place left was the
+brief's own Stage 5 fallback, "the most promising references met so far". Two were followed, both from the
+*estimation* side of occupancy rather than the process side, and both from the same literature this lane had
+not touched: how much of a symbol set a sample of a given size can be said to have covered. Gale and Sampson
+(S2237-72) give Good–Turing's estimate of the probability mass still unseen, `P0 = n1/N` from the count of
+types seen exactly once, and their own worked example (N = 30,902 tokens, n1 = 120, P0 = 0.0039), plus the
+two limitations that matter here: the method does not estimate the *number* of unseen types, and `r* < r`
+always because part of any sample must be given to types not yet seen. Vu, Yu and Kass (S2237-73) supply the
+bias of the plug-in entropy estimate, `E Ĥ − H = −(m−1)/(2n)`, and the fact that no unbiased entropy
+estimator exists at all. Together they close a gap the earlier sittings left open: the first three sittings
+said the two recorded facts cannot be *tested* with a block table at this size, and these two say the
+*quantities themselves* cannot be estimated to the precision the comparison needs — the marginal entropy of
+83 labels from 1,027 glyphs is biased low by 0.058 bits (0.9%), and the conditional entropy given one
+previous glyph by 4.88 bits against a total of 6.36, so the one estimator I2237-5 proposed would be reading
+its own bias. That is a correction to an idea in this note, not a new measurement.
 
 The question is narrower than "what cipher made the eyes". It is: what do published results say about
 the symbol statistics of drawing from a fixed population of 83 labels without replacement, and what do
@@ -157,6 +177,13 @@ Fourth sitting:
 | S2237-70 | OpenStax, *Introductory Statistics 2e*, §4.5 "Hypergeometric Distribution" | the five characteristics, the worked team and committee examples, the mean formula | N=11 men + 13 women, sample 10; N=5 + 6, sample 4, r=6 |
 | S2237-71 | J. Simpson, "Solved and unsolved problems about abelian squares", arXiv:1802.04481 (survey) | the Parikh-vector definition, the twelve extremal problems, Table 3, the Erdős conjecture and its constructions, the uniform-richness definition | alphabet size t; word length n; linear and circular words; abelian squares counted as total, distinct or non-equivalent |
 
+Fifth sitting:
+
+| ID | Source | What was read | Its own parameters |
+| --- | --- | --- | --- |
+| S2237-72 | W. A. Gale and G. Sampson, "Good–Turing frequency estimation without tears", *J. Quantitative Linguistics* 2 (1995) 217–237 (author's PDF) | the definitions of `Po` and `r*`, the `E(n_r)` expression, the `Po ≈ n1/N` estimate, the prosody worked example, the two stated limitations | N sample tokens, n_r types seen exactly r times, prosody example N = 30,902, n1 = 120 |
+| S2237-73 | V. Q. Vu, B. Yu and R. E. Kass, "Coverage Adjusted Entropy Estimation", Berkeley tech report 727 / *Statistics in Medicine* (2007) | the plugin (MLE) entropy estimator, Basharin's and Miller's bias formula (4), the "no unbiased estimate" remark, the coverage-adjusted estimator and its rates | m distinct words, n observations; rate O_P(1/log n); q-th log-moment class |
+
 ## Information items
 
 | ID | Statement (the source's own numbers and constraint) | Source | Note |
@@ -228,10 +255,12 @@ Fourth sitting:
 | F2237-66 | With indicators `X_i` for "the i-th object drawn is of type 1", `E(X_i) = r/m`, `var(X_i) = (r/m)(1−r/m)`, and for distinct `i, j`, `cov(X_i,X_j) = −(r/m)(1−r/m)/(m−1)` and `cor(X_i,X_j) = −1/(m−1)`, so `var(Y) = n(r/m)(1−r/m)(m−n)/(m−1)`; the text notes that "the event of a type 1 object on draw i and the event of a type 1 object on draw j are negatively correlated, but **the correlation depends only on the population size and not on the number of type 1 objects**". | S2237-69 | Population `m`, `r` of type 1, `n` draws without replacement; `Y` the count of type-1 objects. |
 | F2237-67 | An introductory treatment states the five characteristics of the model, including "You sample without replacement from the combined groups" and "Each pick is not independent, since sampling is without replacement", and gives the mean as `μ = n·r/(r+b)`, evaluated as `(4)(6)/(6+5) = 2.18` for a committee of 4 from 6 men and 5 women. | S2237-70 | Two groups of sizes `r` and `b`, sample `n`; worked N=11+13/n=10 and N=6+5/n=4. |
 | F2237-68 | "An abelian square is a factor uv in which `P(u) = P(v)`", where `P(w) = [|w|_{a1},…,|w|_{at}]` is the Parikh vector, so the two halves need only have the *same multiset* of letters: "abab and abba are equivalent abelian squares but abba and aaaa are non-equivalent". The survey tabulates the minimum number of distinct/non-equivalent abelian squares in a word of length `n`: at alphabet size 2 it is "conjectured ⌊n/4⌋", at size 3 "conjectured ≤ 3", and at size 4 it is 0 — Erdős conjectured in 1957 that a word with no abelian square exists on 4 letters, constructions followed on 25 letters (Evdokimov) and 5 (Pleasants), and Keränen "used an 85-uniform morphism on a four letter alphabet to construct such an infinite word". A word is "uniformly abelian-square rich" if every length-`n` factor has at least `Cn²` abelian-square factors, and the Thue–Morse word and certain Sturmian words are. | S2237-71 | Alphabet size t ∈ {2,3,4}; word length n; linear vs circular; total/distinct/non-equivalent counting |
+| F2237-69 | Good–Turing estimates "an estimate for the total population frequency of all unseen species taken together" as `P0 ≈ n1/N`, where `n1` is the number of types observed exactly once in a sample of N tokens; "The quantity `r*` will normally be less than `r`, since if the sample were perfectly representative part of it would be taken up by unseen species"; and two limits are stated outright: the techniques "do not in themselves tell one how to share `Po` between the separate unseen species" and "do not yield estimates for the number of unseen species, where this is not known independently". Worked example: N = 30,902 speech-segment tokens, 120 singleton types, so `P0 = 120/30,902 = 0.0039`, and "If another ten thousand strings were sampled … we estimate that 39 of them would represent some string or strings not found in TIMIT." | S2237-72 | N = 30,902 tokens; n1 = 120 types; the estimate is of *mass*, not of type count |
+| F2237-70 | The empirical plug-in entropy estimate `Ĥ = −Σ_x (n_x/n) log(n_x/n)` "is negatively biased unless P is trivial" (Jensen), "no unbiased estimate of entropy exists", and in the finite-m case the bias is `E Ĥ − H = −(m−1)/(2n) + O(1/n²)` (Basharin; Miller), which "dominates the mean squared error"; the suggested correction of adding `(m−1)/(2n)` "is known as the Miller–Maddow correction" but "is an asymptotic correction that depends on the unknown parameter m". The coverage-adjusted estimator of Chao and Shen plugs a coverage-adjusted probability into the Horvitz–Thompson estimator of a population total, does not require knowledge of m, and is consistent and first-order optimal at rate `O_P(1/log n)`; the Good–Turing coverage estimate converges at `O_P(1/(log n)^q)` under a finite q-th log-moment. | S2237-73 | m distinct words, n observations; bias in nats |
 | F2237-62 | Immink and Cai "associated q-ary sequences satisfying the MHR constraint with m = k+1 to k-constrained q-ary sequences in which nonzero symbols are separated by a run of zero symbols of length 0 to k, and they determined the information capacity of the q-ary k-constrained system"; the survey also records, for the no-runlength constraint, the maximum size of a single error-detecting code "i.e., with minimum distance two, with a specified GC-weight". | S2237-64 | q-ary alphabet; MHR m = k+1; k-constrained sequences; GC-weight w. |
 | F2237-60 | A constant-composition code is a subset of `V_{w_0…w_{q−1}}`, "the set of n-tuples over Z_q of the fixed composition [w_0,…,w_{q−1}]", i.e. tuples in which "the number of 0's, 1's, …, (q−1)'s … is given by w_0, w_1, …, w_{q−1}", with `n = w_0 + … + w_{q−1}`; its size bound is written `A_q(n, d, [w_0,…,w_{q−1}])`, and the multinomial coefficient is defined as `C(n; w_0,…,w_{q−1}) = n!/(w_0!…w_{q−1}!)`. The whole type class `V_w` therefore has exactly that multinomial size. | S2237-63 | Alphabet Z_q, length n, composition w, minimum distance d. |
 
-Sixty-eight items are claimed, forty-three above the suggested 25. The first twenty-two extras were justified
+Seventy items are claimed, forty-five above the suggested 25. The first twenty-two extras were justified
 item by item in the previous sitting and the justification is unchanged; the nine third-sitting items were
 justified in the third sitting; the three fourth-sitting items are each separately new for these reasons.
 F2237-66 is the only item in the note that states the pairwise correlation of a without-replacement draw
@@ -240,7 +269,14 @@ makes the lag-profile prediction below a statement about the population size alo
 item from an introductory teaching text met here, and it is kept because it is the one source that prints
 the mean formula with worked numbers for three different `(N, n, r)` triples, which is what an independent
 reader would reproduce; F2237-68 is the only item defining a constraint on repeated *multisets* and giving
-the alphabet thresholds 2/3/4 at which the three constraints of this note become satisfiable. None of the
+the alphabet thresholds 2/3/4 at which the three constraints of this note become satisfiable. The two
+fifth-sitting items are separately new because F2237-69 is the only item that estimates a *quantity of the
+sample* (the unseen probability mass) rather than a property of a process, and the only one that states two
+limitations of one estimator in the same place, while F2237-70 is the only item giving the finite-sample
+*bias* of an entropy estimate and the only one asserting that no unbiased estimator of entropy exists —
+which is what turns this note's "the facts cannot be tested with a block table" into "some of the
+quantities cannot be estimated to the precision a comparison needs". Neither depends on any earlier item.
+None of the
 three depends on any earlier item and no earlier item depends on any of them. F2237-48 is the only item naming the no-repeat digraph (Kautz) and
 giving its order `d^ℓ + d^{ℓ−1}` from two independent papers; F2237-49 is the only item fixing the
 Kautz-versus-de-Bruijn baseline (`d^ℓ` with degree equal to the alphabet) that tells a reader which of the
@@ -748,7 +784,46 @@ earlier items did not: the sign and the lag profile.
 
 
 
+## Arithmetic on the fifth sitting's formulas (labelled; not a measurement)
+
+Same conventions: calculator arithmetic on the sources' own formulas, for q=83 labels and a stream of the
+recorded size. Predictions for a hypothetical stream, not statistics of the eyes.
+
+- **The entropy bias at this corpus size, marginal and conditional** (F2237-70, arithmetic). With m=83 and
+  n=1,027 the Miller–Madow bias is `(83−1)/(2·1,027) = 0.039922` nats = `0.057595` bits, i.e. 0.90% of
+  `log₂83 = 6.375039`. An estimate would therefore come out about 0.058 bits low even for a perfectly flat
+  source, which is 3.3 times the *whole* no-repeat constraint's cost (0.0175 bits). With one previous glyph
+  as the context the state count is `m = 83² = 6,889` and the usable count is `n = 1,018`, so the same
+  formula gives `6,888/2,036 = 3.383` nats = `4.881` bits against a total of `log₂82 = 6.3576` — 77% of the
+  quantity being estimated. This is why I2237-5 has to be restated as a ceiling with an explicit bias
+  subtraction rather than an estimate, and why the 83-ary m=2 table is not merely low-powered (F2237-46) but
+  unestimable.
+- **Good–Turing is degenerate at these parameters** (F2237-69, arithmetic). `P0 = n1/N` needs singleton
+  types. Under the flat histogram the record describes (12 or 13 occurrences per label) `n1 = 0` and the
+  estimate of unseen mass is exactly 0; but under independent uniform draws the expected number of labels
+  seen exactly once is `1,027·(82/83)^{1,026} = 0.0041` labels — also effectively zero. So the estimator
+  that is sharp in a corpus where most types are rare is *uninformative* in one where every label appears a
+  dozen times, and the singleton count cannot separate a designed flat histogram from an i.i.d. one at
+  `n/q = 12.4`. What it would separate is skew: a generator with a rare class makes `n1` large and the
+  unseen mass positive, which is the same direction as F2237-50's completion bound and F2237-41's birthday
+  direction, from a third literature.
+- **What this does not license.** Neither formula is an Eye statistic. The bias numbers are properties of an
+  estimator applied to a hypothetical stream of the recorded size; they say what any future measurement of
+  this note's own predicted quantities would be able to resolve, and nothing about what the eyes contain.
+
 ## Stage 5 · what was followed, and what was declined
+
+**Fifth sitting.** The only route left in the brief was its Stage 5 fallback, "the most promising
+references met so far", and the most promising of those was the estimation side of occupancy, which the
+note had not opened at all: every earlier item describes a process, none describes what a *sample* of
+1,027 draws from 83 labels can be made to say. Two references met in the first sitting's own vocabulary
+(the Good–Turing estimate, which F2237-8's occupancy paper names, and Chao–Shen's coverage-adjusted
+estimator, which appears in the same literature) were followed to their original statements: Gale and
+Sampson's account of Good–Turing with its worked example and its two stated limits, and Vu–Yu–Kass for the
+plug-in entropy bias. Both were fetched as public PDFs on 2026-12-02 (HTTP 200, 1,609,879 and 860,276
+bytes). What they produced is a correction rather than an addition: the note's earlier claim that the two
+recorded facts cannot be *tested* at this size now has a companion claim, that two of the mechanisms'
+distinguishing quantities cannot be *estimated* at this size either, with the numbers.
 
 Lane 2's not-yet-visited entry after 2237 is "the references met in the coding and probability reading",
 and that is exactly what the second sitting followed, in this order: the NIST battery (because every
@@ -798,6 +873,7 @@ route was declined rather than guessed — Project Euclid's Diaconis–Freedman 
 | I2237-16 | Gap-ratio census of the recorded windows (F2237-63, F2237-64): for each of the windows of facts 6/8, take the observed offset and length and form `α = gap/length`; then compare the length against the random-stream prediction `(α+1)·1.569` glyphs at k=83, n=1,027, and report the *smallest* α among the windows. | This is the reading's sharpest reframing: a 30-glyph copy at offset 543 is exactly what a random 83-ary stream of this size produces, so the informative quantity is α and not the length. If every window has α near or above the random prediction, the copy evidence is much weaker than the record's framing suggests; if any window has α of 1–2 at a length of 20 or more, no random stream explains it. | 20–30 min, bookkeeping on the recorded offsets only |
 | I2237-17 | Signed lag-correlation profile (F2237-66, fourth sitting): pool the indicator `1[x_i = a]` over the 83 labels and, for each lag `k = 1…12`, form the pooled correlation of `1[x_i = a]` with `1[x_{i+k} = a]` outside the recorded copy cells. The three references are `−1/82` flat in `k` (a block without-replacement draw, correlation independent of lag and of composition), `(−1/82)^k` alternating and decaying (the maxentropic no-adjacent-repeat chain), and 0 (independent draws). | The prediction is about the *shape in k* and carries a sign, which no other statistic in this list does: a block draw is flat at `−0.0122`, a Markov reader alternates `−0.0122, +0.00015, −0.000002`, an independent source is 0. At 1,026 pairs a single lag cannot resolve `0.0122`, so the test is only meaningful pooled, and the pooled null must carry the copy mask. It is a test of block length as well as of mechanism, since the flat stretch ends at the block boundary. | 45–60 min plus a copy-masked pooled null; the honest expectation is a null result, and reporting it as descriptive is the point |
 | I2237-18 | Abelian-square (multiset-copy) census: for each body and each half-length h = 2…8, ask whether any adjacent pair of blocks `u, v` with `|u| = |v| = h` has equal Parikh vectors (F2237-68). At h = 1 this is the recorded no-double fact; at h ≥ 2 it is a constraint no source in this note has measured on the eyes. A block draw predicts zero at every h up to 41 (arithmetic on the definition), a maxentropic no-repeat chain predicts a computable small number, and a Thue–Morse-like rich word predicts many. | It extends the shortest-square test (I2237-14) from exact copies to same-multiset copies, which is the weakest form of "the flat histogram repeats": a hit at h = 2–3 would be a designed aggregate signature that no random 83-ary stream would produce, and a clean zero at every h is the expected outcome and must be reported as such. Cheap because the count is a few thousand integer comparisons and needs no cell table. | 20–30 min, bookkeeping; no solver, no fit |
+| I2237-19 | Singleton and coverage census (F2237-69, F2237-70): count the labels occurring exactly once, twice, … across the pooled 1,027 glyphs, and report the Good–Turing unseen-mass estimate `n1/N` with its published limitations; alongside it, report the bias-corrected and uncorrected marginal entropy so the 0.058-bit correction is visible. | Predicts about the published glyphs: nothing sharp, and that is the finding. At `n/q = 12.4` the expected singleton count is 0.0041 under i.i.d. uniform and 0 under a designed flat histogram, so the count cannot separate them; it can only show skew, which the record's own histogram bound already covers. The value is a *ceiling on what any entropy or coverage number can mean* at this size, and it is exactly the arithmetic that a later report of an entropy estimate must subtract. | 20–30 min, bookkeeping; no solver |
 
 ## Found, not read
 
@@ -901,6 +977,11 @@ alternating `(−1/82)^k` profile is arithmetic on the `J − I` eigenvalue alre
 material is quoted from one survey (S2237-71) and the constructions it cites were not read, so nothing
 here bears on the *number* of abelian-square-free words over four letters; the only use made of it is the
 definition, the alphabet thresholds, and the observation that h=1 coincides with the recorded fact.
+Fifth-sitting caveat: the two bias numbers are arithmetic on Miller's formula (F2237-70) applied to a
+hypothetical stream of the recorded size, not Eye estimates; the Good–Turing expectation `0.0041` singletons
+is arithmetic on the uniform model, not a prediction of any mechanism in this note; and neither source was
+read beyond its first eight pages (Gale–Sampson's §1–§3 and Vu–Yu–Kass's §1–§4), so the Simple Good–Turing
+smoothing algorithm itself and the Chao–Shen interval construction are **not** claimed here.
 
 **Fourth sitting (2026-12-02, 00:47–00:56 UTC).** Three new sources, S2237-69 to S2237-71, and three new
 information items, F2237-66 to F2237-68. It adds the one thing the earlier sittings' treatment of the
@@ -910,6 +991,17 @@ prediction about the *profile in lag* rather than only about its size, so a bloc
 while a maxentropic no-repeat chain alternates as `(−1/82)^k` and independent draws sit at zero. It also
 opens the constraint on repeated *multisets* (abelian squares), whose half-length-one case is exactly eye
 fact 2 and whose alphabet thresholds are 2/3/4 for the letter/word/multiset constraints.
+
+**Fifth sitting (2026-12-02, 00:57–01:12 UTC).** Two new sources, S2237-72 and S2237-73, and two new
+information items, F2237-69 and F2237-70, plus one new idea (I2237-19). It is the first sitting to work on
+the *estimation* side of the question rather than the generative side: what a sample of 1,027 draws from 83
+labels can be made to say about the quantities the mechanisms differ in. The answer is a bound the note did
+not have — the marginal entropy is biased low by 0.058 bits (0.90%) and the conditional entropy given one
+previous glyph by 4.88 bits out of 6.36, so the entropy route to separating the mechanisms is closed at this
+corpus size in the same way the block-table route was closed in the second sitting, but for a different
+reason (bias rather than cell count). The Good–Turing coverage estimate turns out to be degenerate here
+rather than informative: with 12 or 13 occurrences per label expected, the singleton count that drives it is
+zero under both a designed flat histogram and an i.i.d. one.
 
 ## Summary (five lines)
 
@@ -936,9 +1028,13 @@ sharpest addition from the third sitting is the shortest adjacent square, whose 
 distance-w encoder from above and vanishes under a square-free one, and the sharpest from the fourth is
 the *shape in lag* of the indicator correlation, which is flat at `−1/82` for a block draw, alternating
 and decaying as `(−1/82)^k` for a maxentropic no-repeat chain, and zero for independent draws, so one
-signed profile separates three mechanisms; eighteen untested ideas are listed above and none was run. The no-repeat digraph is the Kautz
+signed profile separates three mechanisms; nineteen untested ideas are listed above and none was run. The no-repeat digraph is the Kautz
 digraph `K(82,1)` with 83 vertices and 6,806 arcs; flatness is the *fastest* histogram for coupon
 completion (any skew can only delay it, and a least label at probability `p_min` forces `E[X] ≥ 1/p_min`),
 so the two recorded facts pull in the same direction rather than trading off; and square-freeness, which
 forbids adjacent repeats of every length, is *not* refuted by the recorded distant copy windows, unlike
-both de Bruijn objects.
+both de Bruijn objects. The fifth sitting adds a ceiling rather than a mechanism: at 1,027 draws from 83
+labels the marginal entropy is biased low by 0.058 bits (0.90%) and the entropy given one previous glyph by
+4.88 of 6.36 bits, so the entropy route to separating the mechanisms is closed at this size for the same
+kind of reason the block-table route is, and the Good–Turing coverage estimate is degenerate here because a
+stream with 12 or 13 occurrences per label has no singletons at all.
