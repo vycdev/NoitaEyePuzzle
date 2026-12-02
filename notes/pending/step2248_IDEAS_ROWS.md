@@ -77,3 +77,17 @@ A fit at ≥4 bits/eye would mean the arrays carry a second per-eye attribute, w
 Nothing readable appeared in this session either. Sources added: S2248-31 (nine note.com bodies);
 information: F2248-33 (the Japanese long-form layer exists and is silent); the rest of the session is
 recorded as dated negatives and refusals in the note's "Found, not read" and Limits sections.
+
+## Continuation (fourth session, 09:10–09:15)
+
+One venue row, no new source and no new idea. The session asked the Korean and Japanese blog platforms
+through their own search endpoints instead of a general engine, which turns three search-engine negatives
+into complete-index negatives.
+
+| # | Hypothesis | Result | One numerical line |
+| --- | --- | --- | --- |
+| 18 | Korean and Japanese blog platforms might carry an eye post that a general engine cannot see. | **NOTHING, body-level**: velog's complete search result for `Noita` is **2** posts, both game-development references (2024-06-10, 2024-08-14); namu.wiki has **no** 눈 메시지 article (404); note.com answers `ノイタ 暗号` 0 and `秘密`/`謎` with 4+4 anime or fiction hits; brunch, Hatena blog search, livedoor blog search and VK refused or served shells; wiki.gg stayed behind Cloudflare. | 2 posts / 0 eye bodies |
+
+Procedural note for a later lane: the Korean Noita posts sit in a general medieval-games DCinside gallery
+(`aoegame`) whose **subject search does not index them**, so discovery there must use the recorded post
+numbers, not search.

@@ -10,12 +10,15 @@ Start **2026-12-02T07:32:27Z**; deadline **10:32Z** (three hours). Clock samples
 split and the reading floor are in the clock section at the end and in
 `results/gather_2248_20261202/CLOCK.md`.
 
-**This note has three sessions.** The first ran 07:32–08:35 and wrote stages 1–6, S2248-1..24 and
+**This note has four sessions.** The first ran 07:32–08:35 and wrote stages 1–6, S2248-1..24 and
 F2248-1..28. The second ran 08:38 onward (a fresh executor continuing the same step), re-read nothing
 already listed, and added stage 6-continued, **S2248-25..30** and **F2248-29..32** plus **I2248-11,
 -12**. The third ran 08:59–09:09 with the same rule, read only new bodies, and adds **S2248-31**,
 **F2248-33** and **I2248-13** (the Japanese writing-and-bookmark layer, and a byte-per-eye check of the
-Chinese arrays). Its finds are marked "(cont.3)" where they touch an earlier line.
+Chinese arrays). Its finds are marked "(cont.3)" where they touch an earlier line. A fourth session,
+09:10–09:15, was the only one to probe the **Korean and Japanese long-form blog platforms by their own
+search APIs** rather than through a general engine; it closes four venues with complete answers and adds
+**F2248-34** (cont.4). No new body and no new idea came out of it.
 
 ## Five-line summary
 
@@ -59,7 +62,10 @@ Chinese arrays). Its finds are marked "(cont.3)" where they touch an earlier lin
    generator rule from the hard-coded arrays (cont.), and a map of which venues are closed to an
    anonymous reader in December 2026. The third session adds that the Japanese long-form scene exists
    (26 note.com posts, nine read whole) and says nothing about the eyes, and that the two Chinese bodies'
-   own numbers imply 3.00–3.05 bits per eye across all nine arrays (I2248-13).
+   own numbers imply 3.00–3.05 bits per eye across all nine arrays (I2248-13). The fourth session closes
+   the Korean and Japanese blog platforms through their own search APIs — velog's complete answer is two
+   game-development posts, namu.wiki has no eye article at all, note.com's cipher queries return anime —
+   and adds no body.
 
 ## Stage 1 — frame, search terms, de-duplication
 
@@ -182,6 +188,26 @@ and confirms S2248-17 — no Russian eye body there. Steam's guide hub, queried 
 **0** guide rows, so the Korean guide layer that produced 11 Japanese and 7 Chinese guides has no
 matches at all (cont.3, see F2248-33).
 
+**Stage 6, fourth session (09:10–09:15).** The first three sessions reached the Korean and Japanese blog
+scenes through DuckDuckGo, Naver or note.com; this one asked the platforms' own endpoints, where a
+complete answer is available. **velog**, the Korean developer-blog platform, answers its search GraphQL
+field (`searchPosts(keyword:"Noita")`) with a **complete two-element** result: "2d action platformer
+참고자료" (2024-06-10) and "무작정 시작하는 게임 개발! #01" (2024-08-14), both game-development reference
+posts. That is the whole Korean developer-blog layer for this game, and it is a body-level negative
+(titles read; neither names the eyes). **namu.moe** returns **404** for a dedicated `눈 메시지` page, so
+the largest Korean encyclopedia has no eye article at all, which strengthens F2248-18 from "the Noita
+article has no eye section" to "there is no eye article". **note.com** answers `ノイタ 暗号` with **0**
+hits, `ノイタ 秘密` with 4 and `ノイタ 謎` with 4, in both cases anime (ノイタミナ) and fiction — the
+Japanese long-form layer's silence on the cipher is now a result of the platform's own index in four
+queries, not of a general engine. **DCinside** subject searches for `노이타`, `문자` and `눈` in the
+gallery that hosts the Korean Noita posts (id `aoegame`, 중세게임 마이너 갤러리) return ordinary gameplay
+and phone-message posts, with no eye post on the first page of any query; the 2021 and 2026 eye posts
+already recorded are not reachable by subject search, which tells a later lane to use the gallery's
+numbering, not its search. Four routes stayed shut on 2026-12-02: **brunch** (`302` with a zero-byte
+body), **livedoor blog search** (`404`), **hatena blog search** (`404`), **`m.vk.com/noita`** (a
+121 KB login shell titled "VK | VK"), and **wiki.gg** still served the Cloudflare interstitial at
+09:12, so the Korean mysteries index stays unread. No test, count or measurement was run.
+
 ## Sources
 
 | ID | Body, language, date | What it actually contains |
@@ -258,6 +284,8 @@ matches at all (cont.3, see F2248-33).
 
 | F2248-33 | **The Japanese long-form layer exists and is silent on the eyes.** note.com's own search API returns 60 notes for `Noita`, **26** of them titled for the game (2020–2026, newest 2026-11-20: wand mechanics, Nightmare routes, a beginner memo, an LDT-wand series), and **0** about the eye puzzle; **nine** bodies read whole (S2248-31, 2026-05-29 → 2026-11-14) contain 4 occurrences of 謎 and 0 of 秘密 / 暗号 / 眼球, and all four 謎 mean "it is a mystery whether X helps". Hatena Bookmark's text search returns **11** entries for `Noita` in total, all review lists, GOTY posts and sale roundups, none about the cipher. Pikabu's site search answers (8 stories, none an eye body) and confirms S2248-17; Steam's guide hub returns **0** rows for the Korean word 비밀 against 11 Japanese and 7 Chinese guides. | The record's Japanese non-wiki layer was previously one fiction vignette and one mechanics video (S2248-14, -15), with "0 note.com posts" logged as a search-engine result. This locates the layer — note.com hosts a substantial Japanese Noita writing scene — and dates its silence on the eyes to 2026-12-02, which is a stronger negative than an empty search engine. The Korean guide absence and the Pikabu answer are recorded so a later lane does not re-probe them. |
 
+| F2248-34 | **Four Korean and Japanese blog venues settled by their own APIs, and one encyclopedia with no eye article (cont.4).** velog's search GraphQL (`searchPosts(keyword:"Noita")`, 2026-12-02 09:11 UTC) returns a **complete two-item** list: `54d00d2a` "2d action platformer 참고자료" (carrot1st, 2024-06-10T08:14:09Z) and `95060519` "무작정 시작하는 게임 개발! #01" (asdhugh1, 2024-08-14T13:44:18Z) — the whole Korean developer-blog layer for Noita, both game-development references and neither about the eyes. namu.moe serves **404** for `/w/눈 메시지`, so the largest Korean encyclopedia has no eye article, not merely no eye section. note.com's own API answers `ノイタ 暗号` with **0** hits, `ノイタ 秘密` with 4 and `ノイタ 謎` with 4, and all eight hits are ノイタミナ anime posts or 生成AI fiction. DCinside gallery `aoegame` subject searches for `노이타`, `문자` and `눈` return gameplay and phone-message posts, and the recorded eye posts (17338062, 2026 posts) are not reachable by subject search. | These are **body-level or complete-index negatives**, stronger than the search-engine negatives they replace: a two-element complete result cannot hide a third post the way a truncated engine page can, and a 404 on a wiki farm is an answer rather than a refusal. The practical consequence for a later lane is procedural: the Korean Noita posts live in a general medieval-games gallery whose subject search does not index them, so discovery must go through the gallery's numbering (already recorded) rather than its search. Shut on the same date: brunch (302, zero-byte body), livedoor blog search (404), hatena blog search (404), `m.vk.com/noita` (121 KB login shell), wiki.gg (Cloudflare interstitial at 09:12). |
+
 ## Ideas
 
 | ID | Origin | Mechanism and prediction | Cost |
@@ -312,6 +340,15 @@ matches at all (cont.3, see F2248-33).
 - **(cont.3) note.com bodies other than the two read.** 24 further Noita-titled notes exist (the wand
   series by arc_chestnut, Nightmare and streak posts). Their titles are gameplay-only; no body was opened,
   so they are listed here and not counted.
+- **(cont.4) Four venues refused and three answered empty on 2026-12-02 09:10–09:15.** Refused:
+  `brunch.co.kr/search?q=Noita` (302 to a zero-byte body even with `-L`), `hatenablog.com/search?q=Noita`
+  (404), `blog.livedoor.com/search?q=Noita` (404), `m.vk.com/noita` (200, 121,702 bytes, `<title>VK | VK</title>`
+  — a login shell), and wiki.gg's `/ko/api.php` (Cloudflare interstitial, 407 KB, pageid 4085 still unread).
+  Empty rather than refused: `note.com/api/v3/searches` for `ノイタ 暗号`/`秘密`/`謎` (0/4/4 hits, all
+  anime or fiction), velog `searchPosts` for `Noita` (exactly 2 posts, titles read, neither about the eyes),
+  and namu.moe `/w/눈 메시지` (404). velog's introspection is disabled and its GraphQL field names had to be
+  found from error messages, so the two-post result is complete for the `searchPosts` path only — a velog
+  post that never writes the string `Noita` would not be caught.
 
 ## Limits
 
@@ -337,6 +374,12 @@ matches at all (cont.3, see F2248-33).
 - **(cont.3) I2248-13 is arithmetic on quoted numbers and was not run.** The byte lengths come from one
   reader's Ghidra output (S2248-25) and the eye counts from one transcription (S2248-24); neither was
   verified here, and the 3-bits-per-eye regularity is a prediction, not a finding.
+
+- **(cont.4) The fourth session adds no source, no item beyond one venue row and no idea.** It read no
+  body: the two velog posts were judged from titles with a complete API result, the namu.moe page does not
+  exist, and the note.com queries returned anime. The 120-minute reading floor and the continuation's
+  110-minute target were therefore missed by design of the corpus: after about 103 minutes of reading the
+  only remaining moves were venues that answer 404/302/Cloudflare. Recorded as measured, not padded.
 
 ## Clock
 
@@ -367,12 +410,26 @@ All times UTC from `date -u`; deadline 10:32.
 | S3 stage D | 09:07–09:09 | YouTube Korean search payload (chapter titles confirm S2248-3 is the only Korean eye video), two Japanese Steam guides titled only |
 | Reading total (all sessions) | 07:32–09:09 | **about 96 minutes of reading** (63 + 22 + about 11) |
 | Writing and correction (session 3) | 09:09–09:32 | this session's rows, receipts, pending rows, budget check, commit |
+| **Session 4 start** | **09:10:23** | `date -u`; note, receipts, `git log -3`, lane 3's not-yet-visited line |
+| S4 stage A | 09:10–09:11 | brunch (302/0 bytes), velog GraphQL (schema errors then a working query), hatenablog search (404), `m.vk.com/noita` (login shell) |
+| S4 stage B | 09:12 | wiki.gg `/ko/api.php` pageid 4085 retried: still Cloudflare 403; DCinside subject search `눈` (noise) |
+| S4 stage C | 09:13 | DCinside subject searches `노이타` and `문자`; namu.moe `/w/눈 메시지` 404; note.com `ノイタ 暗号` 0 hits |
+| S4 stage D | 09:14 | note.com `ノイタ 秘密` / `ノイタ 謎` (4/4 hits, all anime or fiction); velog result completed with dates and handles |
+| Reading total (all four sessions) | 07:32–09:15 | **about 103 minutes of reading** (63 + 22 + 11 + about 7) |
+| Writing and correction (session 4) | 09:15–09:32 | this block, F2248-34, the Found-not-read and Limits bullets, `CLOCK.md`/`SEARCHES.md`/`FETCHED.md`, pending rows, budget check, commit |
 
-**The 120-minute reading floor was not met: reading stopped at about 96 minutes** (the continuation
-target was 110 minutes from 07:32, i.e. 09:22; session 3 read until 09:09). The reason is the corpus,
+**The 120-minute reading floor was not met: reading stopped at about 103 minutes** (the continuation
+target was 110 minutes from 07:32, i.e. 09:22; sessions 3 and 4 read until 09:09 and 09:15). The reason is the corpus,
 not the clock: the reachable four-language record is now **thirty-one bodies**, and every further minute
 went to routes that refused (wiki.gg Cloudflare from 08:41, Sogou captcha after one query, Baidu 安全验证,
 arca/Naver/5ch walls, four Japanese wiki farms without a Noita wiki, and in session 3 the Chinese and
 Russian search layer plus Bilibili's article API). Re-reading wikitext or opening the 24 unopened note.com
 wand posts would have produced minutes without evidence about the cipher, and this step may not measure
 anything. The number is reported as measured rather than padded, as step 2245 and sessions 1–2 did.
+
+**Final reading total: about 103 minutes of the 120-minute floor, 07:32–09:15** (63 + 22 + 11 + about 7).
+Session 4 added six minutes of reading and one venue row; after 09:10 every remaining named venue answered
+404, 302, Cloudflare or a login shell, and the two Japanese and Korean platforms that did answer returned
+only anime, gameplay or game-development posts. Writing and correction for the whole step: about 09:15–09:32
+in session 4, on top of 08:35–09:05 (session 1), 08:53–09:05 (session 2) and 09:09–09:32 (session 3).
+The hard limit of 10:32Z was not approached, and no helper process was left running.

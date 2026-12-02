@@ -129,3 +129,17 @@ threshold; no corpus, archive or image set was downloaded.
 | Zenn | `zenn.dev/api/search?q=Noita&source=articles` | `{"articles":[]}` |
 | Tistory | `tistory.com/search/noita` | 404 (its search path is JS-only) |
 | GitHub repos | `api.github.com/search/repositories?q=noita` | 1,401 total, top 100 by update; 4 CJK descriptions, none about the eyes |
+
+## Fourth session (2026-12-02, 09:10–09:15)
+
+| Route | Endpoint | Result |
+| --- | --- | --- |
+| Korean brunch search | `brunch.co.kr/search?q=Noita` (`-L`) | **302 with a zero-byte body** even following redirects |
+| Korean velog search | `api.velog.io/graphql` `{searchPosts(keyword:"Noita"){posts{id title url_slug released_at user{username}}}}` | 200, **exactly 2 posts**: 54d00d2a "2d action platformer 참고자료" (2024-06-10), 95060519 "무작정 시작하는 게임 개발! #01" (2024-08-14); introspection disabled, field names recovered from error messages |
+| Korean namu.wiki eye page | `namu.moe/w/눈 메시지` | **404** — no dedicated Korean encyclopedia article |
+| Korean DCinside, correct gallery | `gall.dcinside.com/mgallery/board/lists/?id=aoegame&s_type=search_subject&s_keyword=노이타` / `문자` / `눈` | 200, first page is gameplay and phone-message posts; the recorded eye posts are not indexed by subject search |
+| Japanese note.com, cipher terms | `note.com/api/v3/searches?q=ノイタ 暗号` / `秘密` / `謎` | **0 / 4 / 4** hits, all ノイタミナ anime or 生成AI fiction |
+| Japanese Hatena blog search | `hatenablog.com/search?q=Noita` | 404 |
+| Japanese livedoor blog search | `blog.livedoor.com/search?q=Noita` | 404 (2.1 KB error page) |
+| Russian VK | `m.vk.com/noita` | 200, 121,702 bytes, `<title>VK | VK</title>` — login shell, no wall |
+| wiki.gg Korean API (retry) | `noita.wiki.gg/ko/api.php?action=parse&pageid=4085&prop=wikitext` | **403**, 407,329-byte Cloudflare "Just a second…" page |

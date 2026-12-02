@@ -87,3 +87,28 @@ time, and no worker pool was used.
   (Bilibili 412, 5ch/arca/Naver walls), and this step may not measure or test anything.
 - Writing and correction: session 1 08:35–09:05; session 2 08:53–09:05; session 3 09:09 onward. All
   times from `date -u`, wall clock; hard limit 10:32Z not approached; no helper process left running.
+
+## Fourth session (2026-12-02, 09:10–09:15 reading, then writing)
+
+| # | UTC | What happened |
+| --- | --- | --- |
+| start | 09:10:23 | `date -u`; note, receipts, `git log -3`, lane 3's not-yet-visited line |
+| 1 | 09:10:45 | brunch `/search?q=Noita` 302 + zero bytes; note.com and Hatena tried |
+| 2 | 09:11:02 | velog GraphQL schema found from its own error messages; hatenablog search 404; `search.velog.io` 000 |
+| 3 | 09:11:37 | `blog.livedoor.com/search` 404; `m.vk.com/noita` 200 but a login shell |
+| 4 | 09:12:20 | wiki.gg `/ko/api.php` pageid 4085 retried: Cloudflare 403 (407 KB interstitial) |
+| 5 | 09:12:38 | DCinside `aoegame` subject search `눈` → phone/gameplay noise |
+| 6 | 09:13:17 | namu.moe `/w/눈 메시지` 404; note.com `ノイタ 暗号` 0 hits |
+| 7 | 09:13:44 | DCinside subject `문자` → phone-message posts; note.com `ノイタ 秘密` / `謎` 4/4 anime/fiction |
+| 8 | 09:15 | reading stops; the note's F2248-34, Found-not-read and Limits bullets, receipts, commit |
+
+### Reading versus writing (all four sessions)
+
+- Reading: session 1 about 63 min, session 2 about 22 min, session 3 about 11 min, session 4 about 7 min
+  — **about 103 minutes**, against the task's 120-minute floor and the continuation's 110-minute target
+  (09:22). The shortfall is the corpus: after 09:10 every remaining named venue answered 404/302, a
+  Cloudflare interstitial or a login shell, and the three venues that did answer returned anime, gameplay
+  or game-development posts.
+- Writing and correction, whole step: session 1 08:35–09:05, session 2 08:53–09:05, session 3 09:09–09:32,
+  session 4 09:15–09:32. All times from `date -u`; hard limit 10:32Z not approached; no helper process and
+  no worker pool (at most one foreground `curl` at a time).

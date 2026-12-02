@@ -289,3 +289,18 @@ as content. `ytw_*.html` and `yt_*.html` are YouTube result payloads (descriptio
 
 Total downloaded this session ≈ 2.4 MB; nothing above 1 GiB, nothing deleted. Kept because the notes cite
 line-level excerpts that a reader may want to re-check; the directory is ignored.
+
+## Fourth session fetched material (`generated/gather_2248_s4/`, ignored)
+
+| File | Bytes | What |
+| --- | --- | --- |
+| `velog.json` / `velog2.txt` / `velog3.txt` / `velog4.json` | 148 / 525 / 592 / 396 | velog GraphQL schema errors and the working two-post answer |
+| `brunch.html`, `hatena.html`, `livedoor.html`, `vk.html` | 0 / 12,315 / 2,178 / 121,702 | brunch 302-empty, hatena 404, livedoor 404, VK login shell |
+| `ko_myst.json` | 407,329 | wiki.gg Cloudflare interstitial for pageid 4085 |
+| `namu_eye.html` | 2,420 | namu.moe 404 page for 눈 메시지 |
+| `dc_search.html`, `dc_noita.html`, `dc_munja.html` | 240,194 / 213,121 / ~213,000 | DCinside `aoegame` subject searches |
+| `note_ango.json`, `note_%E7%A7%98%E5%AF%86.json`, `note_%E8%AC%8E.json` | 473 / ~1 KB / ~1 KB | note.com searches: 0 / 4 / 4 hits |
+
+Total added in session 4 ≈ 1.2 MB; the whole step stays far below the 1 GiB deletion threshold, so
+nothing was deleted. Kept because the note quotes page titles and exact hit counts that a reader may want
+to re-check; the directory is ignored.
