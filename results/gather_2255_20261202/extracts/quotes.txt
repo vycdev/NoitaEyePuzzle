@@ -274,3 +274,17 @@ sha256 9070806d45bff7f961f610721dcd8377a269add563a4589769f5f879677a82a6.)
    the worst at 44% ... The email results fall in the middle, with 82%"
   "The initialization vector is not regenerated after editing. This means the original document and the edited document
    both use the same keying material."
+
+S2255-3, Fine & Wilf, p. 113 §4 (continuous case; added at the sitting-5 close):
+  "If f(x), g(x) are continuous functions of periods 1, θ (θ irrational, θ<1) and if f(x) = g(x) for
+   0 ≤ x ≤ 1+θ, then we claim that f(x), g(x) are both (the same) constant."
+
+S2255-3, p. 112 (the finite-exception patch in the sharpness construction):
+  "For continuity we add the condition that φ(x)=0 at the finite set of points at which λ(x), λ(x−h), · · · are
+   discontinuous."
+
+S2255-3, p. 114 (the harmonic-analysis reformulation):
+  "Find a nonzero continuous function α(x) such that: (1) α(x+1) = α(x) (all x), (2) Supp α ⊂ (1−ε, 1) mod 1"
+
+(All three verified against rendered images of the fetched finewilf.pdf, sha256
+d1a64c97d2932f016bb08bc1bcb8e0142b761bdb3f4cfc16341ff8ee0f5f117e; the page images were discarded after reading.)

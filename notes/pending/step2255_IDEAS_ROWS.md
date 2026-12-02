@@ -1,6 +1,6 @@
 # Step 2255 pending rows (lane 2) — key progression detection and small machine-state alphabets
 
-Reading-only step, four sittings (11:50–12:44, 12:43–13:12, 13:12–13:26 and 13:26–13:45 UTC, 2026-12-02). Nothing was run. These are
+Reading-only step, five sittings (11:50–12:44, 12:43–13:12, 13:12–13:26, 13:26–13:36 and 13:34–13:45 UTC, 2026-12-02). Nothing was run. These are
 the **23** unrun rows from `notes/gather/GATHER_2255.md` (section *Ideas*), in the ledger's Tier 1 shape; lane 1 owns
 `notes/IDEAS.md` and should fold or strike them there. *(Correction to the first sitting's version of this file: it said
 "13" rows and omitted I2255-14; both were wrong. The count was 19 after the second sitting, 22 after the
@@ -42,6 +42,9 @@ negatives should state those three choices, and should record that all of them a
 stationary law, which a single message cannot establish.
 
 
-*A fourth sitting (13:26–13:45 UTC) read one route-cipher practice guide and one two-time-pad attack paper. The guide added no
+*A fourth sitting (13:26–13:36 UTC) read one route-cipher practice guide and one two-time-pad attack paper. The guide added no
 row and extended I2255-21's cost note with the shape-menu ceiling and the crib-adjacency criterion; the attack paper added
 row 23 (I2255-23). The row count is 23.*
+*A fifth sitting (13:34–13:45 UTC) read the four remaining pages of the Fine–Wilf paper and added one supporting row
+(F2255-62, the continuous-case finite-exception slack); it added no idea row and no counted item, so the row count
+stays 23 and the note's counted total stays 25.*

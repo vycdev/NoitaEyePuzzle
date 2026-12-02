@@ -9,14 +9,16 @@ Bodies were fetched into ignored `generated/gather_2255/`, read there with `pymu
 scanned works, as rendered page images), and never reprinted in full. Receipts with URL, byte size and SHA-256 are in
 `results/gather_2255_20261202/`.
 
-The step ran in **four sittings**, and this note is the single record of all of them. Sitting 1 (11:50–12:44) closed
+The step ran in **five sittings**, and this note is the single record of all of them. Sitting 1 (11:50–12:44) closed
 early after 48 measured minutes; the first continuation reopened it at 12:43 and asked for new sources in a fixed order
 until 110 minutes past 11:50 had elapsed; the second continuation resumed at 13:12 with the same gate (13:40) and
 nothing more; the third continuation resumed at 13:26 with eleven minutes left before the same 13:40 gate and spent
-them on the one route-cipher body that could be reached. Everything below without a "sitting 2", "sitting 3" or
-"sitting 4" tag is sitting 1; sitting 2's sources are S2255-10…-17 with rows F2255-45…-54 and I2255-15…-19; sitting 3's
+them on the one route-cipher body that could be reached; the fourth continuation resumed at 13:34 with six minutes
+left, re-read the record, and spent the reading time on the three pages of the Fine–Wilf paper that were already on
+disk but had never been rendered, then closed out. Everything below without a "sitting 2", "sitting 3", "sitting 4" or
+"sitting 5" tag is sitting 1; sitting 2's sources are S2255-10…-17 with rows F2255-45…-54 and I2255-15…-19; sitting 3's
 sources are S2255-20…-21 with rows F2255-57…-59 and I2255-20…-22; sitting 4's source is S2255-22 with supporting row
-F2255-60 only.
+F2255-60 only; sitting 5 added no source and one supporting row, F2255-62, and corrected the S2255-3 read scope.
 
 ## Clock (`date -u`)
 
@@ -47,10 +49,13 @@ awake time coincide.
 | 13:31 – 13:33 | **reading, sitting 4**: S2255-23's abstract, §1, §2 opening, Figure 1 and caption, and the two implementation paragraphs (§3.1 model size, §3.2 state explosion), plus quotation verification | **2** |
 | 13:33 – 13:34 | **reading, sitting 4**: S2255-23 §4.2 results table prose, §4.3 and §5's Word 2002 keystream-reuse narrative (the genre spread and the training-set randomisation) | **1** |
 | 13:29 – 13:34, interleaved with the reading rows | **writing, sitting 4**: Stage 6d and 6e, source rows S2255-22 and S2255-23, supporting row F2255-60, counted row F2255-61, the one-line extensions of I2255-21 and the new I2255-23, the counts, the receipts and the commit | **5** |
+| 13:34 – 13:36 | **screen, sitting 5**: `date -u`; re-read of this note's clock and tables, the pending rows and lane 2's entry in `~/eyeloop/RESEARCH_STATE.md`; rendered the four unread Fine–Wilf pages that were already on disk (no network, no new body). Record and rendering work, not counted below | 2 |
+| 13:36 – 13:38 | **reading, sitting 5**: Fine–Wilf pp. 110, 112, 113 and 114, completing the paper: the Vandermonde equation count and the start of the sharpness construction (p. 110), the support and coprimality argument that closes it (p. 112), the continuous case and its finite-exception patch (p. 113), and the harmonic-analysis reformulation (p. 114); the one quotation used checked against the image | **4** |
+| 13:38 – closeout | **writing, sitting 5**: the S2255-3 scope correction and its explanation, supporting row F2255-62, the counts, the receipt extract, the clock, the pending-file line, the artifact check and the commit | **6** |
 
-**Reading 69 minutes; writing 79 minutes**, measured as the sum of the interval column above, plus about 25 minutes
+**Reading 73 minutes; writing 85 minutes**, measured as the sum of the interval column above, plus about 27 minutes
 of screen, fetch and record re-reading that is neither. The wall clock from the first `date -u` at 11:50:36 to the
-closeout commit of this continuation is about **103 minutes**. The sitting-1 and sitting-2 splits were approximate when
+closeout commit is about **115 minutes**. The sitting-1 and sitting-2 splits were approximate when
 first written and over-add against their own 78-minute window, so the cumulative figures are sums of measured intervals
 and are not a partition of the wall time; they are left as written rather than retouched.
 
@@ -59,7 +64,8 @@ at 48 minutes with its reachable bodies exhausted; the first continuation could 
 its own gate; the second had 28 minutes and spent a fifth of them on five provider refusals (IACR ePrint 403 at two
 addresses, the ACM PDF route returning HTML, two NKU course-page 403s); the third had the last eleven minutes before
 the 13:40 gate and added three minutes of reading from one practice guide, the only route-cipher body a search reached
-that was not a credited manual. Every other candidate left on lane 2's list — route-cipher cryptanalysis and
+that was not a credited manual; the fourth had six minutes and could only finish a body already on disk. Every other
+candidate left on lane 2's list — route-cipher cryptanalysis and
 shared-opening attacks beyond 2136/2228 — was either refused at the provider or is already credited (Kullback's
 baseline at S2132-30, Shannon at S2214-16, crib-dragging at S2228-6, Banburismus at S2244-22/-25), so a fourth body
 there would have been a restatement and would have broken the one-passage-one-point rule. The 3-hour hard limit was
@@ -681,7 +687,7 @@ training-data caveat is a second warning about scoring a fitted model on the mat
 3. **Small state does not imply detectable period, and detectable absence of period does not imply large state.** A
    register of L bits has period up to 2^L (F2255-28), and clock control is designed to remove exactly the regularity
    the classical attacks exploit while keeping the output flat (F2255-29). Output-only state recovery is bounded by
-   *n/2* and needs the keystream, not the ciphertext (F2255-26, F2255-27) — and the published bound is a birthday
+   *n/2* and needs the keystream, not the ciphertext (F2255-27, F2255-49) — and the published bound is a birthday
    tradeoff between state, output length and precomputation (F2255-49), while "state size" itself is not even
    well-defined without a minimal-machine convention (F2255-48). The small-state designs that broke, broke on algebra,
    not on statistics (F2255-50).
@@ -738,7 +744,7 @@ the Christensen handout carry Stage 2 instead. No number below includes anything
 |---|---|---|
 | S2255-1 | *Elementary Course in Cryptanalysis*, Navy Department, Office of the Chief of Naval Operations (Op-20-GR), undated; **Assignment No. 4, Polyalphabetic Substitution**, pp. 1–2 (PDF pages 32–33 of the "intro and 1–4" volume) — [NKU mirror](https://websites.nku.edu/~christensen/Elementary%20Crs%20in%20Cryptanalysis%20intro%20and%201%20-%204.pdf) — and **Assignment No. 5, Equivalent Cipher Alphabets**, pp. 2–3 (PDF pages 1–2 of the "5–8" volume) — [NKU mirror](https://websites.nku.edu/~christensen/Elementary%20Crs%20in%20Cryptanalysis%205%20-%208.pdf) | Assignment 4 pp. 1–2 and Assignment 5 pp. 2–3 in full, as rendered page images; Assignment 5 p. 1 and Assignments 6–8 screened only |
 | S2255-2 | C. Christensen, *MAT/CSC 483, Section 17: Extending Keys*, Fall 2019, 8 pp — [NKU](https://websites.nku.edu/~christensen/section%2017%20autokey.pdf) | whole handout: periodic period discovery, per-alphabet budget, key composition, both autokey kinds and their breaks, the Cardano/Vigenère history with Kahn quotations |
-| S2255-3 | N. J. Fine, H. S. Wilf, "Uniqueness Theorems for Periodic Functions", *Proc. Amer. Math. Soc.* 16 (1965) 109–114 — [mirror](https://www2.karlin.mff.cuni.cz/~holub/soubory/FineWilf.pdf) | pp. 109–112 read as page images (text layer absent): Theorems 1–3, the sharpness remark, the two proofs of Theorem 1 (generating function and Vandermonde count), the extremal block construction and the start of Theorem 2's construction; pp. 113–114 unread |
+| S2255-3 | N. J. Fine, H. S. Wilf, "Uniqueness Theorems for Periodic Functions", *Proc. Amer. Math. Soc.* 16 (1965) 109–114 — [mirror](https://www2.karlin.mff.cuni.cz/~holub/soubory/FineWilf.pdf) | pp. 109–114 read as page images (text layer absent): Theorems 1–3, the sharpness remark, the generating-function proof, the Vandermonde equation count and the extremal block construction, the continuous case with its finite-exception patch, and the harmonic-analysis reformulation on the last page. *(Sitting 5 corrected the sitting-1 read scope, which claimed pp. 109–112 when only pp. 109 and 111 had actually been rendered; pp. 110 and 112–114 were read in sitting 5.)* |
 | S2255-4 | J. Shallit, *Fifty Years of Fine and Wilf* (talk, 41 slides) — [Waterloo](https://cs.uwaterloo.ca/~shallit/Talks/wilf3.pdf) | whole deck: the three theorems, the Sturmian extremal pairs, the multiple-period bound, partial words with L(1,·) and L(2,·), the inequality version with the lcm bound |
 | S2255-5 | *A Statistical Test Suite for Random and Pseudorandom Number Generators for Cryptographic Applications*, NIST SP 800-22 Rev 1a (2010) — [NIST](https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-22r1a.pdf) | §§3.1–3.14 (monobit, block, runs, rank, DFT, templates, Maurer, linear complexity, serial, ApEn, cusum, excursions), §4.1–4.4, §2.15.7; the whole file text-searched |
 | S2255-6 | A. Menezes, P. van Oorschot, S. Vanstone, *Handbook of Applied Cryptography* (CRC, 1996): ch. 6 "Stream Ciphers" — [Waterloo chapter](https://cacr.uwaterloo.ca/hac/about/chap6.pdf) — and ch. 5 §5.4.3 "Golomb's randomness postulates" — [Waterloo chapter](https://cacr.uwaterloo.ca/hac/about/chap5.pdf) | ch. 6 §§6.2.1–6.2.4 (LFSR facts, linear complexity, Berlekamp–Massey, nonlinear FSRs), §6.3.1, §6.3.3; ch. 5 §5.4.3 (the autocorrelation function of a periodic sequence and R1–R3); both chapters text-searched |
@@ -791,7 +797,7 @@ Counted items are marked **c**; rows marked **s** are supporting quotations and 
 | F2255-23 | S2255-5 §3.11 | **c.** "it is a common mistake to assume that ψ²_m has the Χ²-distribution. Indeed, the frequencies ν are not independent." | The pattern-count statistic in the most widely used suite is routinely given the wrong null: a documented calibration error in exactly the "count the repeated patterns" family. |
 | F2255-24 | S2255-5 §3.12 | **s.** Approximate entropy "measures the logarithmic frequency with which blocks of length m that are close together remain close together"; the null is the empirical distribution over 2^m patterns. | A repeat-clustering statistic whose pattern order m is bounded by the alphabet and the length — at a large alphabet m must be tiny. |
 | F2255-25 | S2255-5 §3.14 | **s.** The random-excursions test "rejects the randomness hypothesis immediately if J is too small", J being the number of excursions of the ±1 walk. | A return-time statistic with an implicit minimum count of returns: too few returns is a rejection, not a pass. |
-| F2255-26 | S2255-6, Facts 6.34, 6.35, 6.25 | **c.** "there is a unique LFSR of length L which generates s^n if and only if L ≤ n/2"; Berlekamp–Massey on at least 2L terms determines it; a random sequence's linear complexity tracks L ≈ N/2. | Output-only state recovery can certify only registers up to half the output; without a declared state size the statement is empty, because a fitting register always exists. |
+| F2255-26 | S2255-6, Facts 6.34, 6.35, 6.25 | **s.** *(Demoted at the sitting-5 close: this is the textbook form of the state-recovery bound that F2255-49 states with its tradeoff, so it repeats that point; the keystream prerequisite is carried by F2255-49 and F2255-27.)* "there is a unique LFSR of length L which generates s^n if and only if L ≤ n/2"; Berlekamp–Massey on at least 2L terms determines it; a random sequence's linear complexity tracks L ≈ N/2. | Output-only state recovery can certify only registers up to half the output; without a declared state size the statement is empty, because a fitting register always exists. |
 | F2255-27 | S2255-6 §6.2.3, Note 6.44 | **s.** The 2L terms are keystream: "An adversary may obtain the required subsequence t of s by mounting a known or chosen-plaintext attack"; "an LFSR should never be used by itself as a keystream generator." | State recovery presumes observable keystream; ciphertext alone is not output for a letter cipher with unknown plaintext. *(Demoted at the sitting-2 cap: folded into F2255-26 and F2255-49, which state the keystream prerequisite with the bound.)* |
 | F2255-28 | S2255-6, Facts 6.39–6.41, §6.3.3, Fact 6.59 | **c.** A non-singular FSR of length L has output period at most 2^L, and a de Bruijn register attains 2^L; a maximum-length LFSR output is *pattern-uniform* by theorem — in any stretch of length 2^L+k−2 each non-zero k-pattern occurs exactly 2^(L−k) times for k ≤ L (Fact 6.14) — and satisfies Golomb's randomness postulates; clock control exists so that "attacks based on the regular motion of LFSRs can be foiled", the alternating-step generator has period 2^L₁(2^L₂−1)(2^L₃−1) and an "almost uniform" pattern distribution. | A small machine can have a period no text reaches, and flat output plus a huge period is the *design target* of a clocked small-state generator: neither observation constrains state size or provenance. |
 | F2255-29 | S2255-6 §6.3.3, Fact 6.59 | **s.** The alternating-step generator's stated properties: period 2^L₁(2^L₂−1)(2^L₃−1), linear-complexity bounds, and "almost uniform" pattern distribution. | Folded into F2255-28 so that one body makes one point; kept so the quotation is not lost. |
@@ -834,6 +840,7 @@ current attack literature rather than to the design. | "The machine had a small 
 | F2255-59 | S2255-21 §1.1–1.2, §3 Thm 6, §4.3 | **c.** (Sitting 3.) Identification of a machine from behaviour is defined against a "minima[l]ly adequate Teacher, which can answer membership queries about the set and can also test a conjecture and indicate whether it is equal to the unknown set and provide a counterexample if not"; the learner "eventually terminates and outputs an acceptor isomorphic to the minimum dfa accepting U" in time polynomial in the minimum machine's state count and the longest counterexample; and the second ability is conceded to be the hard one — it "seems to require the Teacher to have a very precise and explicit representation of the correct hypothesis, a common language with the Learner for the description of hypotheses (rather than just examples), and appears to limit the domain to one in which equivalence of hypotheses is at least a decidable question"; substituting a random sampling oracle for it gives only distribution-relative approximate identification. | State recovery is a theorem about an oracle the eyes do not supply: recovery means the *minimal* machine up to state renaming, it needs a membership oracle and a decision procedure for hypothesis equivalence, and without the latter the guarantee becomes a statement about a sampling distribution. Neither oracle exists here, so "the state is unrecoverable" is a statement about the problem's inputs, not about the machine. |
 | F2255-60 | S2255-22, "Route Transposition Solution Procedures" | **s.** (Sitting 4, supporting.) "Determine the grid size by the number of letters. Assume as near a square as possible (ACA Guidelines call for 8 x 8 square maximum and 8 x 10 rectangle maximum." "Look for word portions in normal alphabetical order." "Where cribs are provided, look for grid adjacent letter sequences which support the crib." "Reconstruction relies heavily on trial and error." "The letter 'X' is often used as a null letter to satisfy the number of positions needed in a Route Transposition and can be a signal to its ending." | A route attack is a search over a declared shape menu with a size ceiling, its only evidence is adjacency of crib cells, and padding means the ciphertext length need not be the plaintext length. The menu-and-ceiling half repeats F2255-32/-41/-45, so the row stays supporting; the adjacency and padding halves are new. |
 | F2255-61 | S2255-23, abstract, §1, Fig. 1, §3.1 | **c.** (Sitting 4.) The classical method's weakness is named as its crib requirement: earlier work "relied on being able to accurately guess words and phrases that appear in one of the plaintext messages". The replacement recovers "the most probable plaintext of this type by using a statistical language model and a dynamic programming algorithm" given that "only the type of each message is known (e.g. an HTML page in English)", and reports up to 99% character accuracy, with the model at "872 MB" from "more than 7 billion training characters from 300,000 HTML files" and "over 8 hours to generate". The comparison table shows the earlier program at 62.7% where the new one is at 100.0%, and the text says the earlier program was tested "on subsets of the same training data from which they had compiled their common-word lists" with rules "specifically designed to get good results on the examples they were using for testing". §4.2 adds the spread across genres: HTML "more than 99%", email 82% on average, Word 44%, and the authors report models that gave "excellent results on test ﬁles that happened to be related to those that were trained on and terrible results on all other ﬁles", fixed only by randomising the training set; §5 then attacks Word 2002 because editing a document does not regenerate its IV, so two versions share keying material. | A shared-keystream attack is licensed by a cancellation identity and priced by a genre-matched language model; without the identity there is nothing to difference, and a high score on the material that trained the model is the published failure mode. |
+| F2255-62 | S2255-3 pp. 112–114 §4 | **s.** (Sitting 5, supporting.) Continuous case, incommensurable periods: for continuous *f*, *g* of periods 1 and θ, "if *f*(x) = *g*(x) for 0 ≤ x ≤ 1+θ, then we claim that *f*(x), *g*(x) are both (the same) constant"; the sharpness construction keeps only 0 ≤ x ≤ 1−ε and is patched at "the finite set of points at which λ(x), λ(x−h), … are discontinuous", and the last page recasts the construction as a harmonic-analysis problem (a nonzero continuous α of period 1 supported in (1−ε, 1) whose Fourier coefficients satisfy c*n* = (e^{2πinθ}−1)^{-1}∫α e^{−2πinx}dx). | Continuity supplies exactly the slack a symbol string does not have: a missing or uncertain discrete position cannot be bridged by an appeal to smoothness, so no continuous-case result licenses treating a gap in a discrete agreement as harmless. Added at the closeout; the 25-item cap is full, so it stays supporting and the counted total is unchanged. |
 
 
 
@@ -901,7 +908,7 @@ No new row repeats a run test.
 
 ## Five-line summary
 
-1. I read twenty-three bodies in four sittings: classical manuals on progressive keys and on chaining, modern work on
+1. I read twenty-three bodies in five sittings: classical manuals on progressive keys and on chaining, modern work on
    string periods, renaming-invariant matching and state sizes, three detection literatures (spectral, recurrence,
    compression-based) that claim to find a hidden period in a symbolic sequence, one transposition paper read for
    why that class is searchable, one automata-learning paper read for what "recovering the state" is defined
@@ -928,8 +935,10 @@ No new row repeats a run test.
 
 ## Found, not read
 
-- **Fine–Wilf pp. 110, 112–114** — present in the fetched PDF but not read (only 109 and 111 were rendered); the
-  Theorem 2/3 continuous cases are quoted from S2255-4, not from the paper.
+- **Fine–Wilf p. 114** — *(corrected in sitting 5)* the last page was rendered and read in sitting 5, so all six pages of
+  the paper have now been looked at and no page remains unread. The earlier bullet said pp. 110 and 112–114 were
+  unread; that claim and the S2255-3 scope error corrected above are kept as corrections, not deleted, and no count
+  changes.
 - **Navy Elementary Course, vol. "5–8" (Assignments 5–8)** — Assignment 5's equivalent-alphabet pages were rendered and
   are the source of F2255-35/-36/-38; Assignments 6–8 (transposition and beyond) were screened only and earn nothing.
 - **Navy Elementary Course index/intro PDF and the SRH-214/216 volumes** — linked from the same page, not fetched.
@@ -989,7 +998,7 @@ to every quotation from it; S2255-3 itself has no text layer, and its quotations
 read and three I could not; S2255-12 is a review, so its statements about Sprout are second-hand to the Sprout
 specification; S2255-14's theorems are quoted from the paper's own summary, not re-proved here; and S2255-22 is a puzzle-club practice guide rather than a peer-reviewed treatment, so its six-step procedure is evidence of what solvers do, not of what the cipher class provably requires.
 
-The counts claimed are **23 sources, 61 quoted items of which 25 are counted information items, and 23 ideas**. The
+The counts claimed are **23 sources, 62 quoted items of which 25 are counted information items, and 23 ideas**. The
 25-item cap was applied three times and is worth stating explicitly, because later sittings added counted items
 without raising the total. In sitting 1, rows that repeated a point another row already made (`F2255-2`, `-9`, `-12`,
 `-15`, `-22`, `-24`, `-25`, `-29`, `-33`), that only set context (`F2255-4`, `-18`, `-37`) or that another row already
@@ -999,8 +1008,12 @@ took their places. In sitting 3, two were demoted — `F2255-42` (the same lengt
 and `F2255-41` carry from the standards side) and `F2255-46` (same body and same point as `F2255-45`) — and
 `F2255-57` and `F2255-59` took their places, with `F2255-58` kept supporting. Sitting 4 added one supporting row
 (`F2255-60`, whose shape-menu ceiling repeats `F2255-32`/`-41`/`-45`), demoted `F2255-44` (the same wrong-null point as
-`F2255-23`/`-34`), and counted `F2255-61` in its place, so the total stays 25. Thirty-three supporting rows are kept
-so that no read passage is lost, and no item is counted twice.
+`F2255-23`/`-34`), and counted `F2255-61` in its place, so the total stays 25. Sitting 5 added one supporting row
+(`F2255-62`, the continuous-case slack, which decides nothing discrete), corrected the S2255-3 read scope, and demoted
+`F2255-26` to supporting because it repeats F2255-49's bound in textbook form, so the counted total returns to 25 —
+the number this note had *stated* since sitting 1 while the rows marked **c.** numbered 26. That off-by-one was found
+by a mechanical recount at the sitting-5 closeout and is recorded here rather than papered over. Thirty-seven
+supporting rows are kept so that no read passage is lost, and no item is counted twice.
 
 No counted row restates a credited body. The candidates that would have — FM 34-40-2 (S2228-6), the NIST e-Handbook
 autocorrelation page (lag-*t* definition at S2234-47), the common-factor rule (S2228-6), the Kahn chapter (S2139-31),
