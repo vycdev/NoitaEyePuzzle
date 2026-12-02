@@ -1071,7 +1071,8 @@ its profile or preserved observable. No value in this table is a measurement of 
 | random-to-random | random card reinserted uniformly | 244.2 | TV | ¾ n log n − ¼ n log log n; fixed-point and near-start observables | S5, S6, S7 |
 | star transposition | random card to the top | 366.8 | TV | same Poisson profile as transpositions | S24 |
 | card-cyclic-to-random | clock card reinserted uniformly | 550.1 (L²) | L² | 4‖Q^t−U‖² ≤ e^{−c} at (3/2) n log n | S5 |
-| adjacent transposition | neighbours swapped | 3.5×10⁴–8.0×10⁶ | TV | n³ log n precutoff; bracket 2n³⌈log₂ n⌉ / n²(n−1)/16 | S2 |
+| adjacent transposition | neighbours swapped | **1,542** (TV) / 3,084 (separation) | TV, sep | lim 2π²t/(N²log N)=1; sep exactly twice | S35 |
+| adjacent transposition (old bracket, superseded) | same | 3.5×10⁴–8.0×10⁶ | TV | coupling 2n³⌈log₂ n⌉ / n²(n−1)/16 | S2 |
 | riffle (GSR) | binomial cut and interleave | 9.56 | TV | exact finite-n values; 0.331 at k=8, 0.011 at k=13 | S4, S2 |
 | riffle (GSR) | same | 12.75 | separation | 1.0 through 7 riffles; birthday SST | S3, S9 |
 | p-shuffle | m packets with law p | (3/2μ) log n: 7.40 (2-or-3), 4.78 (4), 3.19 (8) | TV | window 1 (fixed m) or √log n (mixture) | S14 |
@@ -1080,6 +1081,10 @@ its profile or preserved observable. No value in this table is a measurement of 
 | repeated cards, fixed l | transpositions on m types × l copies | 183.4 (k=2, any fixed l) | TV | Poisson profile from quotient fixed points | S23 |
 | repeated cards, l→∞ | same | 160.6 at l=3 (limit formula) | TV | Gaussian profile 2Φ(√(1−1/m)e^{−c}/2)−1 | S20, S23 |
 | repeated-card riffle | a-shuffle on a multiset | bridge 6 (TV) / 11 (sep); blackjack 4 / 9 | TV, sep | descent-polynomial law | S15 |
+| k-star transposition | k cards starred, one swapped | 366.8 (k=1) → 308.6 (k=27) → ½n log n (k→n−1) | TV | [(2n−(k+1))/(2(n−1))]·n log n; window same ×n; Teyssier profile at k/n→0,1 | S37 |
+| transpose top-2 with random | top two cards + one random position | 360.1 | TV | Poi(1+e^{−c}) vs Poi(1) at (n−3/2)log n; uniform on A_n | S36 |
+| reader: k labelled particles | projection of the deck | 136.8 (k=27) | TV | Poiss(α+e^{−c}) vs Poiss(α); one-card p = (1/n)(1+e^{−c}/α) | S34 |
+| repeated-type reader, fixed copies | m types × fixed copies | 183.4 | TV | Poisson profile from quotient fixed points | S23 |
 
 ## Clock and receipts
 
