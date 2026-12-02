@@ -75,8 +75,8 @@ so the two extra attempts went to the one open question (the `silma` gloss) rath
 
 ## Inputs and files
 
-All fetches are public, no-login pages saved under the ignored `generated/gather_2253/` (44 MB, 66 files). SHA-256 of
-the continuation's principal bodies:
+All fetches are public, no-login pages saved under the ignored `generated/gather_2253/` (44 MB, 94 files; three of them,
+all small, added by the fourth check-in). SHA-256 of the continuation's principal bodies:
 
 ```
 e1f8b88c1be96a9eaee70129f62a021bf43cba2a72b9a3d5617a87bbbeeec839  sarmela_atlas.pdf
@@ -116,6 +116,11 @@ SKVR control (so the negative is not a broken query). Every request was a plain 
 | `riimu`, `lukea`, `kirjoitti` | result lists | hits |
 
 Only the presence or absence of results was used; hit totals were not counted and nothing was computed from them.
+
+Fourth check-in, the runo-3 route (SHA-256, first 16 hex digits): `509a366ae0672e5f` `ak_root.html` (the app shell the
+301 lands on), `32f127122509f27e` `runo_03.xml` (the HTML shell returned for that title, containing no `silm`),
+`93bbc4923a39f202` `ak3_doc.xml` (the 404 from `api/document/?id=runo_03.xml&odd=tei`). The text is rendered by the
+client app, so the `silma` gloss remains unread (F2253-15, UNKNOWN).
 
 ## Kept and deleted
 
