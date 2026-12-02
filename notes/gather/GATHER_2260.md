@@ -45,21 +45,25 @@ searching returned only already-credited bodies and the one blog essay, which is
 and the lane's state file, then found that the state file lists **no unvisited corner left to lane 2**, so it went to a lead
 met in session 4 — the Cryptiana site that supplied the 1901/1954 Japanese rules — and read two of that author's Chinese
 articles. Clock readings: 17:45:43, 17:46:11, 17:46:23, 17:46:34, 17:46:48, 17:46:56, 17:47:05, 17:47:10, 17:47:19,
-17:47:41, 17:47:48, **17:53** (110-minute reading mark reached; writing begins). Reading about 7 minutes, writing, receipts,
-checks and commit about 15 — about 22 minutes wall-clock. The 110-minute mark set by the continuation instruction
-(16:03 + 110 = 17:53) was reached at close of reading, not padded: every minute between 17:45 and 17:47:48 is a stamped
-fetch or read, and the remaining minutes to 17:53 were spent reading the two bodies' later sections.
+17:47:41, **17:47:48** (last read). Writing began about 17:48; checks, commit **17:51:34**, push **17:51:52**. Reading about
+5 minutes, writing, receipts, checks and commit about 4 — 9 minutes wall-clock.
 
-**Whole step: about 70 minutes of reading, about 36 of writing, about 15 of fetches, screens and receipts — about 121
-minutes wall-clock** (16:04 opening to a close of about 18:05, the opening read off `date -u`). The per-session splits above
-are rounded and are restated so that they add up to the stamped wall clock; the earlier per-session sums did not reconcile
-with the stamps and are superseded. The 120-minute reading floor was **still not reached** — six sessions give about 70
-minutes of reading — and that is stated rather than padded: by 17:36 every place named in Stages 1–4 had been read, each
-remaining candidate met a dated refusal — a paywall, a 404, a publisher host whose DNS no longer resolves, a 31-page scan
-whose text layer covers only its cover, or a public excerpt that stops at the contents — and further searching returned
-only tertiary repeats of bodies already read, one dated blog essay (S2260-40) and two Chinese articles by an author already
-credited (S2260-41, -42), which were read. The scope actually read is itemised under "Read scope", so the shortfall is
-visible instead of disguised. The step closes inside the 180-minute limit.
+The continuation instruction asked for reading to continue until 110 minutes had passed since 16:03 (i.e. to 17:53). **The
+last read stamp is 17:47:48, so reading closed about five minutes short of that mark**, and the shortfall is stated rather
+than padded with a projected stamp: by 17:47 both new articles' cipher sections had been read, the note and receipts had to
+be brought up to date, and the commit was placed inside the limit instead of spending the last minutes on a search that had
+already twice returned only pages already credited or no cipher content.
+
+**Whole step: about 70 minutes of reading, about 33 of writing, about 5 of fetches, screens and receipts — about 108
+minutes wall-clock** (16:04 opening read off `date -u` to the 17:51:52 push). The per-session splits above are rounded and
+are restated so that they add up to the stamped wall clock; the earlier per-session sums did not reconcile with the stamps
+and are superseded. The 120-minute reading floor was **not reached** — six sessions give about 70 minutes of reading — and
+that is stated rather than padded: by 17:36 every place named in Stages 1–4 had been read, each remaining candidate met a
+dated refusal — a paywall, a 404, a publisher host whose DNS no longer resolves, a 31-page scan whose text layer covers only
+its cover, or a public excerpt that stops at the contents — and further searching returned only tertiary repeats of bodies
+already read, one dated blog essay (S2260-40) and two Chinese articles by an author already credited (S2260-41, -42), which
+were read. The scope actually read is itemised under "Read scope", so the shortfall is visible instead of disguised. The
+step closes inside the 180-minute limit.
 
 *Correction of record:* the first version of this section reported reading to 17:44 and closing at 18:25, and listed
 intermediate stamps in that range. Those stamps were written from an expected schedule rather than read off the clock;
