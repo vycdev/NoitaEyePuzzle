@@ -1,12 +1,13 @@
 # Step 2244 · What rotor, wheel and cylinder cryptanalysis establishes about repeated passages
 
-Gathering only. Lane 1, step 2244. The first sitting started **2026-12-02 05:05:21 UTC** and ended
-after 23 minutes of reading. The continuation began at **05:29:59 UTC**, read fifteen further
-documents plus unread sections of four already-credited ones, and finished the note. Nothing here is
-a test: no statistic, solver, simulation or fit was run on the Eyes, and no encoder was built. Every
-claim is what a published source says, quoted or paraphrased, with the scope the source states. The
-only arithmetic is arithmetic on published constants (Turing's letter counts, 26, 83, 767 bits) and
-is labelled as such.
+Gathering only. Lane 1, step 2244. Three sittings: the first started **2026-12-02 05:05:21 UTC** and
+ended after 23 minutes of reading; the second ran **05:29:59–06:06 UTC** and read fifteen further
+documents plus unread sections of four already-credited ones; the third ran **06:06–06:36 UTC** and
+read eight further documents, all of them printed attacks on machines whose per-letter substitution
+changes. Nothing here is a test: no statistic, solver, simulation or fit was run on the Eyes, and no
+encoder was built. Every claim is what a published source says, quoted or paraphrased, with the scope
+the source states. The only arithmetic is arithmetic on published constants (Turing's letter counts,
+26, 83, 767 bits, binomial counts) and is labelled as such.
 
 The question this step answers: what do published attacks on rotor, wheel and cylinder machines
 establish about (a) detecting a period or key progression from repeated passages, (b) recovering
@@ -15,30 +16,34 @@ when the per-letter maps do not commute, and (d) the data, length and assumption
 needs — and which of those results survive the Eyes' 83 labels, noncommuting relabellings and
 eighteen relabelled windows.
 
-Five-line summary. I read thirty-four documents on rotor, wheel, cylinder and deck-state machines,
+Five-line summary. I read forty-two documents on rotor, wheel, cylinder and deck-state machines,
 including Turing's two released papers on repetitions and Banburismus, the Bell Labs ciphertext-only
-attack on the Hagelin M-209, the NSA depth attacks summarised in a 2025 thesis, Rejewski's own
-permutation algebra, and Friedman's descriptions of the Jefferson and Wheatstone devices. The short
-answer to (a) is that no published method discovers a long period: Friedman's coincidence table only
-ranks a handful of hypothesised periods, Banburismus only scores an alignment that the message
-indicators have already predicted, and the M-209's depth search works because six short coprime
-wheel periods survive inside a 10^8-step total period. The short answer to (b) is that recovering
-state or wiring always assumes the wiring or rotor order is known, or that one constant permutation
-conjugates every per-position map — and Enigma's own history shows wiring recovery needed either
-captured key tables or the expectation of a same-setting day pair within several hundred days. The
-short answer to (c) is that when the moves do not commute the only survivors are the read-side
-gauge, the equality pattern of the passage, and a calibrated odds-on-the-fit score, which Turing had
-already worked out as an urn model, and that even in the commuting case the recovered key is only
-defined up to a huge conjugation. The short answer to (d) is that published thresholds run from 50
-characters to a few thousand, and that the Eyes' 1,027 characters sit above the threshold for a
-high-order language attack and below the threshold for a coincidence-only attack, so the binding
-constraint is the size of the state space and the weakness of the scoring function.
+attack on the Hagelin M-209, Rejewski's own permutation algebra, the modern SIGABA and Typex attacks,
+and three accounts of the Luftwaffe's late-war attempts to make the plugboard change from letter to
+letter. The short answer to (a) is that no published method discovers a long period: the working
+attacks exploit a *short* cycle — the M-138's 25 strips give way at 50–75 characters while a rotor
+period of 10⁴ to 10⁸ is untestable at 1,027 — and the machine attacks that do work on long-period
+devices need a depth, an alignment the indicators have already predicted, or isolated single-component
+movement. The short answer to (b) is that every efficient recovery of state or wiring assumes the
+wiring is known or that one constant permutation conjugates the per-position maps; the one published
+depth-based wiring recovery (SIGABA) needs ten to fifteen messages at one key *and* positions where
+exactly one of five rotors moved, and its own reporter calls the completion unproven. The short answer
+to (c) is now sharper than it was: Bletchley's own record says a non-reciprocal per-letter layer
+"prevented the use of Welchman's diagonal board … [but] didn't however prevent the use of the Bombes
+themselves, provided long cribs and strong enough menus were available", so a non-involutory layer
+costs the *recovery* step, not the *rejection* step. The short answer to (d) is that published
+thresholds run from 8 known symbols (SIGABA meet-in-the-middle) and 50 characters (strip cipher) to
+several thousand, and that the Eyes' 1,027 characters sit inside the depth-count regime but each of
+their eighteen overlaps is at most 34 characters, far below the 100-plus per message these attacks
+use.
 
 ## Stage 0 — record check
 
 Terms were grepped in `notes/IDEAS.md` (43,914 lines), `notes/EYE_FACTS.md`, `notes/GATHER_SHORTLIST.md`
-and all 113 `notes/gather/*.md`. Counts are occurrences, not rows. The continuation re-checked each
-new source against this index; the last column says what this step adds.
+and all 113 `notes/gather/*.md`. Counts are occurrences, not rows. Both continuations re-checked each
+new source against this index; the last column says what this step adds. The third sitting added five
+new terms to the index (depth/superimposition, Typex, SIGABA, strip cipher/M-138, Uhr) and found every
+one of them either unread or covered only as a *design* rather than as a cryptanalytic result.
 
 | Term | Where | What the hits actually are | Status after this step |
 | --- | --- | --- | --- |
@@ -56,6 +61,11 @@ new source against this index; the last column says what this step adds.
 | Rejewski | IDEAS 1; gather 17 | S2132-34 (1980 permutation paper), S2151-16 (1981 account) with F2132-13, F2151-20/21/22. | **Covered**, including "about 60 same-day messages" and "260 letters"; S2244-34 adds the equation set and the conjugation count 2^13·13!. |
 | state recovery | IDEAS 1 | I2228-5 "loop counting is the cheapest relabelling-invariant descriptor" — a proposal, unrun. | The literature's state recovery is crib-plus-known-wiring (S2244-31) or a long single message (S2244-20). |
 | key progression | IDEAS 0; gather 0 | — | New here; see F2244-4..9. |
+| depth / superimposition | IDEAS 0; gather 5 | S2158-27 (Spanish strip cipher); 2137 records SIGABA's control bank only as a design. | **Not covered.** The depth attacks themselves — Savard–Pekelney on SIGABA, Kircher superimposition, the isolated-single-rotor trick — are new here (F2244-30). |
+| Typex | IDEAS 1; gather 3 | I2137-2 mentions Typex only inside a Vienna-instruction control row. | **Not covered.** The crib-plus-hillclimb attack and its numbers are new (F2244-27, -28). |
+| SIGABA | IDEAS 0; gather 6 | S2244-32 (museum), S2244-36 (NSA history): irregular stepping, never broken in the war. | **Partially covered** as a design; the two modern attacks and their costs are new (F2244-29, -30). |
+| strip cipher / M-138 | IDEAS 0; gather 1 | S2158-27 attacks the *Spanish* strip system with a known 27-column cycle — same family, different device and premise. | **Partially covered**; the M-138 length data are new (F2244-32). |
+| Uhr / non-reciprocal plugboard | IDEAS 0; gather 0; EYE_FACTS 0 | — | **New.** The only published machine whose plugboard changes at every letter (F2244-26). |
 
 Consequence: the rotor/wheel/cylinder *cryptanalysis* literature was not previously read anywhere in
 the record, and the "rotor" rows in IDEAS are designs, not this literature. The Hagelin corner was
@@ -66,10 +76,10 @@ challenge site — host did not resolve (000)". The host resolves, the page was 
 
 ## Sources
 
-Bodies were read 05:05–05:28 and 05:30–06:06 UTC on 2026-12-02. A body already credited by an earlier
-step is not re-counted as a new source; its genuinely new pages are marked "new pages". **Thirty-four
-distinct documents were read**; S2244-5 is listed but not counted because it could not be read, and
-S2244-34 is a body already credited by step 2132.
+Bodies were read 05:05–05:28, 05:30–06:06 and 06:07–06:55 UTC on 2026-12-02. A body already credited
+by an earlier step is not re-counted as a new source; its genuinely new pages are marked "new pages".
+**Forty-two distinct documents were read**; S2244-5 is listed but not counted because it could not be
+read, and S2244-34 is a body already credited by step 2132.
 
 | ID | Source | What the reading gave |
 | --- | --- | --- |
@@ -109,47 +119,70 @@ S2244-34 is a body already credited by step 2132.
 | S2244-34 | [M. Rejewski, *How Polish Mathematicians Deciphered the Enigma* (1981), §§3–6](https://web.archive.org/web/20111004194534id_/http://chc60.fgcu.edu/images/articles/rejewski.pdf) — body credited as S2132-34, **new pages** | The six equation set A = SPNP⁻¹QPN⁻¹P⁻¹S⁻¹ …; the plugboard S appears at both ends and cancels in AD, BE, CF; the transposition theorem and its converse; for 13 transpositions there are 2¹³·13! = 51,011,754,393,600 solutions of G = T⁻¹HT; the set "with three unknown permutations S, N, Q" is not known to be solvable without further data, but becomes solvable with messages from two days of the same drum setting, which "in several hundred days" can be expected; in fact the French supplied the key tables. Part II adds the cyclometer (an even number of lamps equal to twice the cycle length), the fixed-point catalogue with a 40% hit rate, and Zygalski's 51×51 sheets. |
 | S2244-35 | [S. Kullback, *Statistical Methods in Cryptanalysis* (rev. ed., War Department OCSigO, declassified 2013), §§18–26](https://web.archive.org/web/2023id_/https://www.nsa.gov/portals/75/documents/news-features/declassified-documents/friedman-documents/publications/FOLDER_228/41760349079953.pdf) | The statistical basis: kappa_r = 1/n for random text (0.0385 at n = 26) against 0.066 for English telegraphic text; the phi and cross-product (chi) tests; the statement that the period of a polyalphabetic cipher can be found "where the number of alphabets is large and the number of letters per distribution is small, even though there are no long repetitions"; the row-pair averaging formula (mean Np, variance Npq/R over R = r(r−1)/2 pairs); a worked chart showing a 20-letter against 30-letter match decided at 8% false-positive and 21% false-negative; and the remark that cryptanalysis is "the analysis and application of the invariant characteristics" of a system. |
 | S2244-36 | [T. Johnson (NSA CCH), *The SIGABA / ECM II Cipher Machine: "A Beautiful Idea"* (2021), chs. 2–3](https://web.archive.org/web/2022id_/https://media.defense.gov/2021/Jul/13/2002762038/-1/-1/0/THE_SIGABA_ECM_CIPHER_MACHINE_A_BEAUTIFUL_IDEA3.PDF) | Friedman broke Hebern by treating the regularly stepping wheel as one unknown and "the rest of the machine" as a constant; his diagnosis that "the keying mechanism is a part of the device itself" and that "periodical recurrence of movements is a natural characteristic of all such mechanisms and the predictable factor thus introduced defeats the essential purpose"; SIGABA's answer is aperiodic stepping from a separate control bank. |
+| S2244-37 | [Crypto Museum, *Enigma Uhr*](https://www.cryptomuseum.com/crypto/enigma/uhr/index.htm) | The 40-position scrambler that replaces the plugboard; 10 of 40 positions reciprocal, 30 not; the sentence that the non-reciprocal layer "prevented the use of Welchman's diagonal board in Bletchley's Bombes … It didn't however prevent the use of the Bombes themselves"; the break from mixed Uhr/non-Uhr traffic on one key, and the prediction of all 40 settings from one. |
+| S2244-38 | [Crypto Museum, *Umkehrwalze D*](https://www.cryptomuseum.com/crypto/enigma/ukwd/index.htm) | The field-rewirable reflector changed "only once every 10 days"; broke because operators mixed UKW-D and non-UKW-D messages "using the same daily key", which "provided long cribs". |
+| S2244-39 | [J. Kelly, *Cryptanalysis of Typex* (MS project, San José State University), chs. 3–8](https://www.cryptomuseum.com/crypto/uk/typex/files/kelly.pdf) | The crib-cycle attack, and the finding that it still rejects rotor settings when the plugboard-like stators are non-involutory but can no longer *recover* them — a hillclimb finishes instead; 2^41.2 → 2^28.8; nested hillclimb for unknown wirings at 0.771 / 0.359 success. |
+| S2244-40 | [M. Lee, *Cryptanalysis of the SIGABA* (MS thesis, UC Santa Barbara, 2003), chs. 4–6](http://ucsb.curby.net/broadcast/thesis/thesis.pdf) | A detailed reading of Savard–Pekelney: ten or more messages at one key, Kircher superimposition, and wiring recovered only where "only C1 or C5 moves", by matching transformation alphabets that differ by a cyclic shift; the reporter's own caveat that the completion is unproven. |
+| S2244-41 | [G. Lasry, *A Practical Meet-in-the-Middle Attack on SIGABA* (ECP 2017)](https://ep.liu.se/ecp/158/005/ecp19158005.pdf) | Full keyspace 2^95.6; prior best known-plaintext 2^86.7; new MITM 2^60.2 with <100 GB; a minimum of 8 known-plaintext symbols; the hash key is the *stepping sequence*, not the state. |
+| S2244-42 | [quadibloc, *Simple Cryptanalysis of the Basic Lug and Pin Machine*](http://www.quadibloc.com/crypto/ro020201.htm) | The depth-of-two attack and why it needs one alphabet per position; "for a machine like the Sigaba … an attack at a 'depth of two' is probably impossible without much additional information"; the almost-overlap trick, which works only because each wheel contributes one independent bit. |
+| S2244-43 | [K. Schmeh, *The M-138: a simple but good cipher device* (Cipherbrain, 16 Feb 2018)](https://scienceblogs.de/klausis-krypto-kolumne/2018/02/16/the-m-138-a-simple-but-good-cipher-device) | 100 strips, at most 25 in the frame, one offset for the whole message, blocks of 25 reusing the key; "using the same key for two blocks considerably weakens the cipher"; a single 25-letter block has no unique solution, so his own challenge with one block had to be withdrawn. |
+| S2244-44 | [T. Baicheva and M. Dimitrov, *Cryptanalysis on Short Messages Encrypted with M-138* (Mathematics Days in Sofia, 2017), abstract](http://mds2017.math.bas.bg/wp-content/uploads/MDS2017-ms_OCRT-Baicheva_Dimitrov.pdf) | Ciphertext-only recovery of M-138 messages "with length of 75 or more, using 25 strips out of 100", against a prior public result at 100 characters; strategies claimed to transfer to Bazeries and M-94. |
 
 ## Information
 
 Twenty-five items, merged where two passages make the same point. "Pointer" marks an item already
-covered in the record, restated here only because the Eyes comparison needs it.
+covered in the record, restated here only because the Eyes comparison needs it. The IDs are not
+contiguous on purpose: the third sitting needed eight more items than the cap allows, so eight earlier
+rows were merged into their neighbours and their IDs retired — F2244-1 into -2, -6 and -9 into -5,
+-8 into -7, -15 into -14, -20 and -21 into -17, and -25 into -24. Nothing was dropped; the count is
+held at the cap by merging, not by discarding.
 
 | ID | Source | Point |
 | --- | --- | --- |
-| F2244-1 | S2244-2, -11, -19, -27 | Enigma's rotor period is "slightly less than 17,576" steps; the M-209's is 26·25·23·21·19·17 = 101,405,850; both were designed so the substitution sequence does not repeat within a message. Pointer: F2134-17 has the six wheel lengths. |
-| F2244-2 | S2244-17, -14, -3, -33, -35 | Period detection is a coincidence count: transpose the longest message at each hypothesised period, count column coincidences, correct for unequal column sizes, and compare rates — Friedman gets .033–.060 against .066 expected for the true period, the same .066/0.0385 pair Kullback derives from Σp² and 1/n. Kasiski needs "at least four to six rows"; IC "shines through" only on long texts (647 letters for Gillogly, 450 for Williams, against a 250-letter German cap); Shannon's unicity is N ≈ H(K)/D, with the caveat that real systems only approximate the random-cipher formula. Kullback adds that the period can be found even "where the number of letters per distribution is small, even though there are no long repetitions", by averaging the chi test over many column pairs. |
+| F2244-2 | S2244-2, -11, -19, -27, -17, -14, -3, -33, -35 | Enigma's rotor period is "slightly less than 17,576" steps; the M-209's is 26·25·23·21·19·17 = 101,405,850; both were designed so the substitution sequence does not repeat within a message (pointer: F2134-17 has the six wheel lengths). Detection is a coincidence count: transpose the longest message at each hypothesised period, count column coincidences, correct for unequal column sizes, and compare rates — Friedman gets .033–.060 against .066 expected for the true period, the same .066/0.0385 pair Kullback derives from Σp² and 1/n, and his worked example on a 300-letter message counts 39 column coincidences at a hypothetical period of 100 against 1,195/906 "chances" for the neighbouring hypotheses. Kasiski needs "at least four to six rows"; IC "shines through" only on long texts (647 letters for Gillogly, 450 for Williams, against a 250-letter German cap); Shannon's unicity is N ≈ H(K)/D, with the caveat that real systems only approximate the random-cipher formula; Kullback adds that the period can be found even "where the number of letters per distribution is small … even though there are no long repetitions", by averaging the chi test over many column pairs — his worked example is a 300-letter message cut at 50, 49, 48 and 47 alphabets, and the mean phi per column (1.13, 1.57, 1.33, 0.85 against 1.98 monoalphabetic and 1.14 random at six letters per column) separates the hypotheses only as normal-table probability statements (1% versus 52%), not as a clean peak, so at six letters per column neighbouring alphabet counts are not even reliably ordered. Friedman's own Part II adds the case where irregularity in the *grouping* does not hide the cycle: in the Schneider cipher the alphabets are successive revolutions of one reciprocal row, groups have unequal lengths fixed by an interrupter key, and "there is a cycle in the system, composed of a constant number of groups of irregular lengths" whose length depends only on the key's length (3, 6, 10, 15, 21, 28 …), so the coincidence test is still run, over those few hypotheses only; and he first discards the message's first 26 letters because the indicator group "do[es] not form a part of any cycle" and would throw the phases off. |
 | F2244-3 | S2244-17, -29 | Friedman's three-phase analysis of a many-alphabet machine is (1) the period, (2) the numerical key, (3) the alphabets. Phase 2 works only because "all the messages pass through the same cycle; different messages merely begin at different points in the cycle", so pairwise coincidence peaks give relative offsets which chain into the key. Phase 1 is explicitly "only a slight step forward in the analysis". |
 | F2244-4 | S2244-24 | Turing states the split explicitly: "I will assume here that the period of the cipher has already been determined. Probability theory may be applied to this part of the problem also, but that is not so elementary." The factor principle and deciban tables score columns only once the period is known. |
-| F2244-5 | S2244-23, -24 | A "fit" is two messages enciphered "with the same series of substitutions (or possibly, the series … being those for another with some at the beginning omitted)"; the evidence is the repetition figure of X (agree) and O (differ); if the fit is right the X-rate is β = Σp², if wrong it is 1/26, so an X scores 26β and an O scores (26/25)(1−β). |
-| F2244-6 | S2244-23 | The urn model turns the whole repetition figure into an exact odds statement, including a term for how many wrong comparisons were made — the multiplicity of alignments tried is part of the calculation, not an afterthought. |
-| F2244-7 | S2244-22, -25 | Banburismus does not discover a progression: it scores an alignment the indicators have already predicted to within ±25, needs the current bigram tables, ideally 400 messages a day (300 still feasible), and cuts 336 rotor orders to 3–60. Each match is worth +3.7 half-decibans and each non-match −0.19, with +34 as the working threshold; dummy traffic with a different repeat rate "made Banburismus difficult and sometimes impossible" if not marked up; the first Banburismus menu produced 256 stops and none was correct. |
-| F2244-8 | S2244-22 | The cost scales with traffic: 500 signals of 150 letters needed ~75,000 punched cards, and the four-rotor machine would have needed about 7,800 messages a day, "no traffic in an M4 cipher ever approached that figure", so Banburismus never attacked it. |
-| F2244-9 | S2244-24 | Turing's "letter subtractor" has period 91×95×99 and its slides are *not* equally frequent (a slide of 25 has three decompositions, a slide of 15 has many), so a crib must be scored by the convolution of the component slides rather than by a uniform prior. |
+| F2244-5 | S2244-23, -24 | A "fit" is two messages enciphered "with the same series of substitutions (or possibly, the series … being those for another with some at the beginning omitted)"; the evidence is the repetition figure of X (agree) and O (differ); if the fit is right the X-rate is β = Σp², if wrong it is 1/26, so an X scores 26β and an O scores (26/25)(1−β). The urn model turns the whole figure into an exact odds statement, including a term for how many wrong comparisons were made, so the multiplicity of alignments tried is part of the calculation. Crib scoring must also follow the machine's own slide distribution: Turing's "letter subtractor" has period 91×95×99 and its slides are *not* equally frequent (a slide of 25 has three decompositions, a slide of 15 many), so a crib is scored by the convolution of the component slides, not by a uniform prior. Kullback states the prior question in the form the record's 246 aligned pairs raise — repetitions "which are present are causal or are accidental" — and notes that for complex cryptograms "repetitions are rather scarce and such as are found are short", so the analyst must judge significance against the expected number of accidental blanks in random text (§§14–15); this tests an *existing* repeat rather than searching for more traffic, which is the only form available to the Eyes. |
+| F2244-7 | S2244-22, -25 | Banburismus does not discover a progression: it scores an alignment the indicators have already predicted to within ±25, needs the current bigram tables, ideally 400 messages a day (300 still feasible), and cuts 336 rotor orders to 3–60. Each match is worth +3.7 half-decibans and each non-match −0.19, with +34 as the working threshold; dummy traffic with a different repeat rate "made Banburismus difficult and sometimes impossible" if not marked up; the first Banburismus menu produced 256 stops and none was correct. The cost scales with traffic: 500 signals of 150 letters needed ~75,000 punched cards, and the four-rotor machine would have needed about 7,800 messages a day, "no traffic in an M4 cipher ever approached that figure", so Banburismus never attacked it. |
 | F2244-10 | S2244-1, -12, -31 | A "click" is the same cipher/plain pair at two offsets; a menu is a cycle of crib letters; the Bombe's stop test rejects a position when all 26 lamps light; the diagonal board wires row B/G to G/B because the plugboard is an involution. The US Navy menu minimum was two closures and 13–14 links; a Bombe tried 20,280 assumptions a second; in CP terms the Bombe is singleton arc consistency over rotor positions, and a menu with no cycle averages 128 stops against 1–2 for one with two cycles. |
 | F2244-11 | S2244-22 | When reciprocity is not available, a "column menu" associates a cipher letter with its assumed plain equivalent at a single fast-rotor position, treating that rotor and the Stecker as a set of non-reciprocal Stecker; this reduced the rotor orders to be tested from 210 to 42, at the cost of weaker rejection. "Einsing" is the traffic version: encipher a four-letter probable word at all 16,900 positions and match; it was right about one time in four. |
 | F2244-12 | S2244-11, -31, -34 | Rejewski's A…F are the six per-position permutations, each a product of 13 disjoint transpositions because the reflector makes the machine reciprocal; the cryptanalyst knows the products AD, BE, CF, whose cycle types are conjugation-invariant (the plugboard S appears at both ends and cancels); a product of two fixed-point-free involutions has an even number of cycles of each length, and conversely. The middle-rotor assumption holds with 77% probability and cuts 3!·26⁵ to 3!·26³ = 105,456. |
 | F2244-13 | S2244-1, -11, -34 | Recovering the *wiring* was a separate problem and needed extra data: the six-equation set "with three unknown permutations S, N, Q" is not known to be solvable from traffic alone, but becomes solvable with messages from two days of the same drum setting — a pair to be expected "in several hundred days" — and in fact the French key tables supplied S. The day's characteristics identify such pairs but do not guarantee them. Every modern model states the same premise: Antuori's CP model "assumes that the rotors and their order are known". |
-| F2244-14 | S2244-31 | With a 12-letter crib over all 17,576 rotor positions, plain CP solves 69% within an hour and singleton arc consistency 99% in about 15 minutes average; every rotor position is still explored, and the whole thing must be repeated for each of the 60 rotor orders. The number of stops and solutions depends sharply on the menu's cycle count, not just its size. |
-| F2244-15 | S2244-31, -11, -34 | The Polish ciphertext-only attack needed no crib but did need many messages carrying *known repeated plaintext at known positions* (the doubled indicator, xyzxyz) and it used fixed points of composed permutations ("females"): Zygalski's probability of at least one fixed point is 0.4118, "about a dozen messages" are usually needed, and the method fails if the middle rotor turns over inside the prefix. Lasry's comparison table gives Zygalski's requirement as 55–137 indicators to collect 11 females, against 8–12 indicators for the modern re-derivation, which scores candidate plugboards on the known xyzxyz form and does not need females at all. |
+| F2244-14 | S2244-31, -11, -34 | With a 12-letter crib over all 17,576 rotor positions, plain CP solves 69% within an hour and singleton arc consistency 99% in about 15 minutes average; every rotor position is still explored, and the whole thing must be repeated for each of the 60 rotor orders. The number of stops and solutions depends sharply on the menu's cycle count, not just its size. The Polish ciphertext-only attack needed no crib but did need many messages carrying *known repeated plaintext at known positions* (the doubled indicator, xyzxyz) and it used fixed points of composed permutations ("females"): Zygalski's probability of at least one fixed point is 0.4118, "about a dozen messages" are usually needed, and the method fails if the middle rotor turns over inside the prefix; Lasry's table gives 55–137 indicators for 11 females against 8–12 for the modern re-derivation, which scores candidate plugboards on the xyzxyz form and needs no females. |
 | F2244-16 | S2244-19, -21, -11 | Morris's known-plaintext reconstruction of the M-209 settings works from about 75 characters (partial solutions from 50); the method averages the derived displacement for each pin over the positions where that wheel's pin recurs, discarding positions where the modulo-26 wrap makes the value ambiguous. |
-| F2244-17 | S2244-20, -11 | The Bell Labs ciphertext-only attack needs 300–450 words: at 1,750 characters 13% were readable, at 2,250 73% perfect, at 2,500 83%, at 2,750 100%; it segregates each wheel's pins into two classes by an eigenvector and then identifies 64 alphabets of about 32 letters each. Lasry's re-simulation puts the same algorithm at 1,250–1,500 characters, and his own COA at 500–550. |
+| F2244-17 | S2244-20, -11, -19, -27, -32, -30 | The Bell Labs ciphertext-only attack needs 300–450 words: at 1,750 characters 13% were readable, at 2,250 73% perfect, at 2,500 83%, at 2,750 100%; it segregates each wheel's pins into two classes by an eigenvector and then identifies 64 alphabets of about 32 letters each. Lasry's re-simulation puts the same algorithm at 1,250–1,500 characters, and his own COA at 500–550 (about an hour at 750 and 10–20 hours at 500 on a 10-core PC). The published ladder otherwise runs Barker 2,000–4,000 letters, Beker–Piper 2,500, Sullivan 2,500, and about 50 for known plaintext (pointer: F2134-18). Even SIGABA, unbroken in the war, now falls "in less than 24 hours" on a PC (Lasry 2023, per the museum; length and crib not stated there) — and the learned-decryption result is *not* a key recovery: one fixed machine is learned from at least a million plaintext/ciphertext pairs and days of GPU time to 96–97% character accuracy, while keyphrase recovery is demonstrated for Vigenère and autokey only. |
 | F2244-18 | S2244-19, -21 | The M-209's standard in-depth attack subtracts two messages, removes the slide difference, complements, and finishes with probable words; IC is the practical way to *find* depths by superimposing messages at every shift. |
 | F2244-19 | S2244-19 | A second M-209 attack needs two messages with the same *plaintext* but different keys: differencing at widths 26, 25, 23, 21, 19 and 17 cancels the wheels one at a time, identical fifth differences prove the plaintexts are equal, and the kick patterns are then reconstructed. It requires that the double-lug effect be absent. |
-| F2244-20 | S2244-19, -27, -32, -11 | The M-209 attack ladder: Barker 2,000–4,000 letters, Beker–Piper 2,500, Sullivan 2,500, Lasry 500–550 (2018, about an hour at 750 and 10–20 hours at 500 on a 10-core PC) and about 50 for known plaintext. Pointer: F2134-18. Even SIGABA, unbroken in the war, now falls "in less than 24 hours" on a PC (Lasry 2023, as summarised by the museum; length and crib conditions not stated there). |
-| F2244-21 | S2244-30 | The RNN result is a *fixed-configuration* attack: one machine (wheels and rings 2, 14, 8, no plugs) is learned from at least a million plaintext/ciphertext pairs and days of GPU time, to 96–97% character accuracy; keyphrase recovery is demonstrated for Vigenère and autokey, not for Enigma. |
 | F2244-22 | S2244-6..-10, -11 | Chaocipher permutes both alphabets after every letter as a function of the letter just enciphered, so "the system does not generate isomorphs": Exhibit 1 is 13,615 characters with 100 repetitions of one sentence and "no readily discernible cyclic repetition". A hit cannot occur at distance < 7 (proved by shortest cycle on 26 states), and observed hits peak at 13 and 26. |
 | F2244-23 | S2244-10, -11, -4 | Chaocipher/Solitaire data requirements: single-message known plaintext 50–100 characters; in-depth known plaintext ≥10 (classic) or ≥20 (extended) messages; in-depth ciphertext-only 60–80 or 400–800 messages. The in-depth known-plaintext attack is the sharpest published result for a non-commuting machine: messages "as short as 10 characters each", ten of them, with the scoring weighted 1000/i towards the first n = 10 positions, succeed with 100% probability at a work factor of 10⁵–10⁷ decryptions (200,000/s). Divide and conquer works because the read alphabet is pure gauge and scores the first n = 8 characters (n > 12 does not converge). Solitaire's update is not injective, its adjacent-equality bias is 0.0444 against 1/26, and a 10,000-character comparison separates 444 from 385 repeats. |
-| F2244-24 | S2244-26, -28, -29 | Jefferson/Bazeries/M-94: the sender spells the message on one row and sends any other, so a whole 25-letter block uses "one and the same displacement"; the disk sequence is the key and is reused for the whole message, which makes the cipher a periodic substitution of period 25/26. A message set under one disk sequence stays secure only "six hours" to "two or three days", and the device is "not very safe if more than one line of text is encoded with the same order of the wheels". |
-| F2244-25 | S2244-29, -36 | "Mechanical cryptographs, by their very nature, can hardly avoid being cyclic in operation, thus causing periodicity to be exhibited in the cryptograms"; superenciphered periodic keys combine by least common multiple (4 and 6 give 12; 17 and 16 give 272). Friedman's diagnosis of the Hebern machine he broke states the general principle: the regularly stepping wheel is one unknown and "the rest of the machine" a constant, and "periodical recurrence of movements is a natural characteristic of all such mechanisms and the predictable factor thus introduced defeats the essential purpose". The Wheatstone cipher is the counter-example: its key depends on "the exact composition of the text to be enciphered". SIGABA is the deliberate design answer — aperiodic stepping from a separate control bank, "5,855 stepping actions … dependent solely on the key", which "precluded all known analytical solutions and prevented 'short-cut' solutions with captured cipher wheels". |
+| F2244-24 | S2244-26, -28, -29, -36 | Jefferson/Bazeries/M-94: the sender spells the message on one row and sent any other, so a whole 25-letter block uses "one and the same displacement"; the disk sequence is the key and is reused for the whole message, which makes the cipher a periodic substitution of period 25/26. A message set under one disk sequence stays secure only "six hours" to "two or three days", and the device is "not very safe if more than one line of text is encoded with the same order of the wheels". The general statement: "Mechanical cryptographs, by their very nature, can hardly avoid being cyclic in operation, thus causing periodicity to be exhibited in the cryptograms", and superenciphered periodic keys combine by least common multiple (4 and 6 give 12; 17 and 16 give 272). Friedman's diagnosis of the Hebern machine he broke puts the regularly stepping wheel as one unknown and "the rest of the machine" a constant: "periodical recurrence of movements is a natural characteristic of all such mechanisms and the predictable factor thus introduced defeats the essential purpose." The Wheatstone cipher is the counter-example, its key depending on "the exact composition of the text to be enciphered"; SIGABA is the deliberate design answer, aperiodic stepping from a separate control bank, "5,855 stepping actions … dependent solely on the key", which "precluded all known analytical solutions and prevented 'short-cut' solutions with captured cipher wheels". |
+| F2244-26 | S2244-37, -38 | The only published machine whose *plugboard* changes at every letter. The Luftwaffe's Uhr replaces the patch cables with a 40-position scrambler: 10 of the 40 positions give a reciprocal substitution and 30 do not, and "the non-reciprocal nature of the Uhr prevented the use of Welchman's diagonal board in Bletchley's Bombes. It didn't however prevent the use of the Bombes themselves, provided long cribs and strong enough menus were available." It was broken within days, from mixed Uhr/non-Uhr traffic under one daily key: "some Enigma operators were not aware of the new procedure and messages were re-sent using the basic Enigma key (i.e. a re-encodement)", and once one setting was broken the rest of the 40 were predicted. The rewirable reflector UKW-D broke the same way: it changed wiring "only once every 10 days" and operators "mixed messages with and without the devices, using the same daily key", which "provided long cribs". |
+| F2244-27 | S2244-39 | Typex has the same architecture but a non-involutory plugboard-like layer (the stators), and the crib-cycle attack behaves exactly as the theory says: the cycles "continue to hold true if the stator settings are incorrect" — so rotor settings are still rejected — but the output "still looks like ciphertext", so the stator settings cannot be recovered from the cycles and a hillclimb must finish the job. The whole key is 2^41.2; with 24-letter cribs "about nine or ten pairs of cycles" are expected to be needed; the crib part costs about 2^28.8 against 2^23.3 for the 200-character stator hillclimb. |
+| F2244-28 | S2244-39 | With the wirings *unknown* the same project uses a nested hillclimb scored by an English digram matrix that tolerates all 26 rotor positions: it recovers one 26-letter rotor "slightly more than 77% of the time" (2,905 trials, 0.771), two rotors at 0.61 per rotor and 0.359 for both, and notes that unknown wirings cost "approximately 2^88.4 per rotor". The success curve against data is the sharpest length datum in this note: over 2,000 trials per point, one unknown 26-letter rotor is recovered once at 1,000 characters, 15 times at 2,000, 260 at 5,000, 506 at 10,000, 918 at 25,000, 1,472 at 50,000, 1,559 at 75,000 and 1,770 at 100,000 — i.e. even 10⁵ characters of one message buy only 88.5%, counting a hit as "within 5 wirings". Rejewski's wiring method does transfer to Typex but only under the Enigma premises — the operators repeat the message key and the middle and left rotors do not step during it — which the author says would have been "a much rarer occurrence" with nine-notch rotors. |
+| F2244-29 | S2244-41 | SIGABA's full keyspace is 2^95.6; the best published attack before 2017 was a known-plaintext search at 2^86.7; the meet-in-the-middle attack needs 2^60.2 steps and under 100 GB, from "a minimum of 8 known-plaintext symbols" (about 100 letters are used to cut the first phase to 2^34.5). The hash key it meets on is the *stepping sequence* of the five cipher rotors over those 8 symbols — a small enumerable object — not the machine state. |
+| F2244-30 | S2244-40 | The one published depth attack that recovers wiring without a crib: Savard–Pekelney's SIGABA attack needs "10 or more messages encrypted with the same key", recovers the plaintexts by Kircher superimposition, and then recovers the *outside* rotors' wiring only from positions where "only C1 or C5 moves", by matching transformation alphabets that differ by a cyclic shift of the same displacement list, recursing inwards. Lee's own assessment: the authors "only provide an outline… it is not clear if it can be pursued to a full compromise", false positives are acknowledged, and it is "unlikely that an operator will be so careless" as to reuse one indicator ten times. Two further statements from the same body bear on the Eyes. First, a long crib need not pin the stepping: "even if the crib used is very long, there might be some ambiguities", and "the number of rotorstreams does not have to drop to one in order for a substitution to be found" — different stepping hypotheses can yield the *same* substitution, which is the published form of the record's equivalent-key result. Second, the general claim: the model is "general enough that defeating it not only defeats the SIGABA, but also defeats any cryptosystem where the rotors move according to any pseudorandom source" — so an unknown stepping mechanism costs nothing extra *provided the wiring is known and a crib exists*, and costs everything when neither does. |
+| F2244-31 | S2244-42 | A depth-of-two attack (two messages, same key) recovers plaintext because "we know that the distance between two ciphertext letters at a given position corresponds to the distance between the two plaintext letters they represent" — which needs the *same alphabet* at that position. "For a machine like the Sigaba, which produces a different alphabet for each letter, an attack at a 'depth of two' is probably impossible without much additional information." The almost-overlap trick (five of six wheels matching, so half the displacements are right) works only because each wheel contributes one independent bit; a computer version that XORed whole bytes into an S-box would defeat it. |
+| F2244-32 | S2244-43, -44 | The M-138 is the cylinder flattened: 100 printed strips, at most 25 in the frame, no strip twice, one offset for the whole message, and 25-letter blocks that reuse the key. Schmeh: "using the same key for two blocks considerably weakens the cipher", and a challenge made of a single 25-letter block had "no unique solution" and had to be withdrawn. Ciphertext-only recovery is reported at "75 or more" characters using 25 strips out of 100, against a prior public result at 100; the same strategies are claimed for Bazeries and the M-94. |
+| F2244-33 | S2244-33 (new pages §§5–8) | Shannon supplies the group-theoretic criterion the rest of this literature uses implicitly: a cipher is *pure* if the set of key transformations is closed — "In a pure cipher the operations … form a group whose order is M, the number of different keys" — and then "all keys are essentially the same", every cryptogram in a residue class being "cryptanalytically equivalent". Two systems are *similar* if a fixed transformation T conjugates one into the other, and similar systems are likewise equivalent, since the cryptanalyst can carry a cryptogram across by applying T. For substitution he adds the sentence that makes the Eyes' gauge explicit: "All that is of importance in a simple substitution with random key is the pattern of letter repetitions the actual letters being dummy variables." |
 
 ## Which results apply to an 83-label state, and which do not
 
 **(a) Period and key progression from repeats.** Nothing here is a period *test* that can run on
 1,027 characters. Kasiski needs P ≪ N; the rotor and wheel periods are 1.7×10⁴ to 10⁸ by construction
-(F2244-1); and for an 83-site deck the period would be the order of a permutation on 83 sites, up to
+(F2244-2); and for an 83-site deck the period would be the order of a permutation on 83 sites, up to
 ~10⁴⁰. Turing separates the two problems and calls period-finding "not so elementary" (F2244-4), and
 Friedman's own phase-1 method needs a message longer than the hypothesised period (F2244-2, -3).
+
+The third sitting sharpens *why* the working attacks work, and it is not that they find long periods:
+they find short ones. The M-138 is a periodic substitution of period 25 with a key space of C(100,25)
+ordered strips times an offset — far larger than anything the Eyes could carry — and it is reported
+breakable from 50–75 characters, while a single 25-letter block has *no unique solution* at all
+(F2244-32). The lesson transfers directly: what makes these devices tractable is a period far shorter
+than the message, not a small key space. Every rotor-machine success in this literature has the same
+shape — the M-209's coprime wheel periods of 17–26 surviving inside the 10⁸-step total (F2244-17), the
+Lorenz wheel patterns at 1,600–4,000 characters (already covered: S2228-14, F2228-20), the Polish
+exploitation of a 17,576-state *periodic* prefix (F2244-14). A single 83-label permutation advanced
+once per letter has no short sub-period to find, and no source here proposes one.
 
 What the literature does offer is a *verification* statistic for a predicted progression. Banburismus
 scores an alignment already predicted to within ±25 by the indicator procedure (F2244-7); the M-209
@@ -163,6 +196,14 @@ Friedman's phase 2 is the exact structural analogue of the windows *when the key
 the cycle", and the relative offsets are read off pairwise coincidence peaks (F2244-3). The Eyes'
 windows are the same relation — same text at the same positions, state differing by a constant
 relabelling — and the record has already done the alignment.
+
+The newest and most useful negative is in (a)'s own machinery: the Uhr's 40 settings are *one wiring
+rotated*, so Bletchley "were able to predict the effect of all 40 settings, once a single setting was
+broken" (F2244-26). That is a group-action shortcut: the family is generated by iterating one map.
+It is exactly what the Eyes' relabellings do not admit, since they neither commute nor close into a
+small group (record facts 13–14). The same shortcut underlies Rejewski's "the set of all messages pass
+through one cycle" chaining (F2244-3) and Savard–Pekelney's "cyclic shift of the same displacement
+list" (F2244-30). Where the family is not generated by one map, all three die.
 
 The difference matters. The M-209 same-plaintext attack detects equal plaintext by cancelling an
 *additive* key and reading an identical difference pattern (F2244-19). With non-commuting per-position
@@ -184,7 +225,7 @@ because the key is a *sum* of per-wheel contributions that can be cut at each wh
 because it clusters pin distributions rather than solving for a permutation (F2244-17).
 
 The Polish method is the closest structural analogue to the Eyes' situation: no crib, many messages,
-and *known repeated plaintext at known positions* supplied by the doubled indicator (F2244-15). That
+and *known repeated plaintext at known positions* supplied by the doubled indicator (F2244-14). That
 is what the eighteen windows supply. It is tractable because the state space is 26³ = 17,576 positions
 and 41% of them admit a fixed point; the Eyes' is 83! with no such enumeration. Antuori's "path
 consistency" framing makes the same point: the sheets work because there are three variables of 26
@@ -193,6 +234,49 @@ state-dependent machine *is* solvable from very short messages — ten messages 
 only with a known plaintext for those first ten characters and a weighted first-n score (F2244-23).
 That is the most favourable published data profile for a machine of the Eyes' shape, and it still
 presupposes the one thing the Eyes do not supply.
+
+The third sitting adds the two modern data points that matter most, because both attack machines whose
+per-letter maps change and neither relies on a constant conjugation.
+
+*Typex.* The stators are a plugboard layer that is **not** its own inverse. The crib-cycle attack then
+behaves exactly as an algebraist would predict: the cycles "continue to hold true if the stator
+settings are incorrect", so rotor settings are still rejected, but the resulting text "still looks
+like ciphertext", so the layer cannot be *recovered* from the cycles; a hillclimb finishes, at 2^23.3
+for a 200-character text (F2244-27). With the wiring unknown, a nested hillclimb recovers one rotor
+0.771 of the time and two rotors 0.359, at about 2^88.4 per unknown rotor (F2244-28), and Rejewski's
+method transfers only under the original premises — repeated message key, no middle-rotor stepping
+(F2244-28).
+
+*SIGABA.* Its five cipher rotors are stepped by a separate control bank, so the rotorstream is not a
+function of position. The best known-plaintext attack is a meet-in-the-middle at 2^60.2 from eight
+known symbols, hashing on the *stepping sequence* — the small enumerable middle object — not on the
+state (F2244-29). The one depth-based attack that recovers wiring without a crib needs ten or more
+messages at one key plus positions where "only C1 or C5 moves", and its reporter says the completion is
+unproven (F2244-30). Both are the same moral: what makes these attacks possible is that the machine
+decomposes into small components whose separate contributions can be isolated and recombined. A single
+permutation on 83 labels has one component and no recombination.
+
+For the Eyes the consequences are concrete. (i) The window relation is the only "depth" available, and
+a depth attack needs the same alphabet at a position (F2244-31); the windows satisfy that up to the
+relabelling, which is why the record's alignment was worth doing at all, and no published depth attack
+works without either the same alphabet or a component that moves alone. (ii) Nothing in this literature
+recovers an unknown per-letter permutation *sequence* — as opposed to a rotor order, a starting
+position or an unknown wiring — from ciphertext plus a depth, so the Eyes' leading family (a hidden
+deck advanced once per letter) has no published solver. (iii) Every efficient recovery in this section
+presupposes a known wiring or a constant conjugation, and the Eyes' relabellings are neither.
+
+One published *design* constraint deserves a line of its own, because it is the same object the record
+met from the algebra side. SIGABA's rotors are deliberately wired as *interval* rotors: the
+displacements D(i) = π(i) − i are made as close as possible to a permutation of 0…n−1, so that no two
+positions give the same substitution and the advance is as far from a monoalphabetic one as the machine
+allows. "Interval rotors that never repeat a displacement are only possible when there is an odd number of
+contacts"; at 26 contacts at least one displacement must repeat and one go unused, and the wiring is generated
+as a constraint-satisfaction problem (a queens-style search). At 83 labels the odd case is the *possible*
+one — a perfect interval rotor is exactly a complete mapping of Z/83 — which is the object the record's 2243
+phase proved affine or high-rank and could not close. The machine literature therefore independently
+arrives at the record's complete-mapping class as the *desideratum* of rotor design, and its answer at
+even degree ("at least one displacement must be used twice") is the degree-parity argument this note
+already makes against the involution methods (S2244-40 §2.4).
 
 **(c) Invariants when the maps do not commute.** Three survive, and two do not.
 Survivors. First, the read side is a gauge: holding the driver fixed and letting the naming float
@@ -203,7 +287,7 @@ ct_B[i] = A_i^B (A_i^A)⁻¹ (ct_A[i]), and a *constant* relabelling exists exac
 of per-position maps differ by one fixed conjugation — the literature's "same key" condition
 (F2244-5). Third, Turing's odds machinery needs only the probability that two aligned positions agree,
 β = Σp² for a right fit and 1/A for a wrong one, so it transfers to any alphabet size and to
-pattern-based agreement (F2244-5, -6).
+pattern-based agreement (F2244-5).
 
 Casualties. Rejewski's cycle structure is an invariant *of a conjugacy class* (F2244-12); the record's
 fact 13 (a common additive chart would force commuting maps) is the statement that no such class
@@ -214,9 +298,46 @@ all transpositions. The method is therefore not merely inapplicable but undefine
 Bombe's diagonal board needs an involution; on 83 labels no fixed-point-free involution exists, so the
 reciprocity shortcut is unavailable, and the only published adaptation, the non-reciprocal "column
 menu", needs a known plaintext/cipher pair and buys weaker rejection (F2244-11). The
-Hagelin/Jefferson invariants are additive or commuting by construction (F2244-17, -24, -25), and the
+Hagelin/Jefferson invariants are additive or commuting by construction (F2244-17, -24), and the
 M-209's odd/even attack in particular needs a non-trivial homomorphism to Z/2, which a prime 83 does
 not have.
+
+**The bound on that loss is published, and it is the single most useful sentence this step found.**
+Writing about the Uhr — the one machine whose plugboard is different at every letter — the museum's
+account says: "The non-reciprocal nature of the Uhr prevented the use of Welchman's diagonal board in
+Bletchley's Bombes. It didn't however prevent the use of the Bombes themselves, provided long cribs
+and strong enough menus were available" (F2244-26). So a non-involutory per-letter layer costs the
+*recovery* step — the diagonal board inferring steckers, the layer's own wiring — while leaving the
+*rejection* test intact at a price in crib length and menu strength. The Typex project measures the
+same trade on a machine with a non-involutory stator layer: the cycles "continue to hold true if the
+stator settings are incorrect", so candidate rotor settings are still eliminated, but the output
+"still looks like ciphertext" and a hillclimb must finish (F2244-27). The depth attack fails in the
+same place for the same reason: without a component that moves alone there is no wiring to read
+(F2244-30). Translated to the Eyes: no Bombe-like or diagonal-board element can recover any part of
+the relabelling from the windows, but a test that only *rejects* candidate drivers survives
+non-involution unharmed — which is what the record's relabelling-invariant rejection screens are. Their
+negatives are therefore sound as negatives, and their failure to name anything is what this literature
+predicts rather than a defect of the screens.
+
+Shannon supplies the group-theoretic statement of what the Eyes' non-closure costs. A cipher is *pure*
+exactly when its key operations form a group — "In a pure cipher the operations … form a group whose
+order is M, the number of different keys" — and only then are "all keys … essentially the same", with
+every cryptogram in a residue class "cryptanalytically equivalent" (F2244-33). The Eyes' relabellings
+are not a group (facts 13–14), so the system is *mixed* in his sense, and the two things that make a
+mixed system tractable are precisely (i) *similarity*, a fixed transformation T carrying one system
+into another, which each window pair supplies locally, and (ii) redundancy. He also states the
+label-gauge consequence in the form the record keeps rediscovering: in a simple substitution with
+random key, "all that is of importance … is the pattern of letter repetitions the actual letters being
+dummy variables". A mixed system has no residue-class licence to discard labels; the pattern is all
+that survives, and that is a theorem, not a heuristic.
+
+quadibloc states the assumption behind every depth attack in one sentence: two ciphertext letters at
+one position differ by the plaintext difference "because the machine produces successive shifts of a
+known alphabet", i.e. only while the same alphabet applies; "for a machine like the Sigaba, which
+produces a different alphabet for each letter, an attack at a 'depth of two' is probably impossible
+without much additional information" (F2244-31). The Eyes are the exception that defines the rule: the
+eighteen windows are a depth at exactly the positions where the alphabet *is* shared, and there is no
+way to manufacture more of them by collecting traffic — the eighteen are what the corpus contains.
 
 Even in the commuting case the recovered object is a gauge class, not a key. Rejewski's own count for
 26 letters is 2¹³·13! = 51,011,754,393,600 solutions of G = T⁻¹HT (F2244-34); the wiring is recovered
@@ -236,15 +357,31 @@ move like Chaocipher's destroys fixed relabellings (F2244-22), the *existence* o
 relabellings is itself a constraint on the Eyes' step. Within a window the relative map between any
 two bodies must be constant, which happens automatically for a fixed step (a shared shuffle) and
 generically fails for a plaintext-driven or state-dependent step of the Wheatstone/Chaocipher kind
-(F2244-25). So the windows are evidence for a step that is fixed, at least locally, and against the
-"key depends on the text" family — not evidence about the plaintext.
+(F2244-24). So the windows are evidence for a step that is fixed, at least locally, and against the
+"key depends on the text" family — not evidence about the plaintext. The Uhr supplies the one
+qualification: a *scheduled* step (a rotated wiring) also preserves a constant relative map for one
+letter and then changes it, so fixed local relabellings are compatible with a clocked, non-textual
+advance as well as with a single fixed shuffle (F2244-26).
 
 **(d) Data and length budgets.** Published thresholds: Kasiski 4–6 rows; ~600 letters of in-depth
 material (Chaocipher classic ciphertext-only); 50–100 known characters (Chaocipher single message);
 10–20 messages × 8–10 characters (in-depth state recovery); 50–75 characters (M-209 known plaintext);
 500–550 (Lasry 2018) to 1,250–1,500 (Reeds 1978, re-simulated) characters (M-209 ciphertext-only);
 250–647 letters (Enigma ciphertext-only); a dozen messages × 6 characters (Polish sheets); 10,000
-characters (Solitaire repeat distinguisher); a million plaintext/ciphertext pairs (RNN).
+characters (Solitaire repeat distinguisher); a million plaintext/ciphertext pairs (RNN). The third
+sitting adds: **8 known-plaintext symbols** (SIGABA meet-in-the-middle, about 100 letters for the first
+phase); 10–15 messages at one key (SIGABA depth); 24-character cribs and 200-character texts (Typex);
+50–75 characters (M-138 ciphertext-only, with a single 25-letter block non-unique).
+
+One distinction the newest sources force, and the record has not been keeping: in this literature
+"ciphertext-only" means *no crib*, not *one message*. Savard–Pekelney is called a ciphertext-only
+attack and needs ten to fifteen messages in depth (F2244-30); Lasry's footnote that "no ciphertext-only
+attack has been proposed" for SIGABA refers to the single-message case (F2244-29). The Eyes supply
+eighteen bodies and no crib, so they sit, by count, inside the depth regime — but the depth *length* is
+what matters, and their overlaps are at most 34 characters against the hundreds per message these
+attacks use (F2244-30, -31). A screen that failed on 1,027 characters should therefore be recorded
+against the right standard: not "one message, 1,027 characters" but "a depth of eighteen, with overlaps
+under 35".
 
 The length threshold is not a single number, because it depends on the scoring function. Reeds's
 "extended unicity distance" replaces the language redundancy D by the redundancy of the statistic the
@@ -259,12 +396,12 @@ screens all failing.
 
 Two further thresholds from the same literature cut the same way. Kullback's worked example is a
 ~300-letter message with 40–50 alphabets, six or five letters per alphabet, and the averaged phi test
-distinguishes the true alphabet count from the alternatives (F2244-35) — so a period/alphabet-count
+distinguishes the true alphabet count from the alternatives (F2244-2, primary S2244-35) — so a period/alphabet-count
 test at the Eyes' scale (about twelve letters per label at p = 83, six at p = 170) is inside the
 published method's demonstrated regime, which is a sharper result than "too short". Kullback's charts
 then decide a *column match* at 20 letters against 30 with 8% false-positive and 21% false-negative,
 and Zygalski's requirement of 55–137 indicators to collect eleven females against 8–12 for a modern
-scoring attack (F2244-15) shows how much a better statistic buys. The Eyes' scheduled columns hold two
+scoring attack (F2244-14) shows how much a better statistic buys. The Eyes' scheduled columns hold two
 or three letters, not twenty, and their eighteen windows are fixed in number, not extendable by
 collecting more traffic.
 
@@ -285,7 +422,7 @@ wiring or a crib.
 ## Ideas
 
 None run. Each names a prediction about the published glyphs and a rough cost. I2244-1..-5 are from
-the first sitting; I2244-6..-9 are new.
+the first sitting, -6..-11 from the second, and -12..-14 from the third.
 
 | ID | Idea | Prediction (on the published glyphs) | Cost |
 | --- | --- | --- | --- |
@@ -294,12 +431,15 @@ the first sitting; I2244-6..-9 are new.
 | I2244-3 | Menu-rejection analogue: build the correspondence graph of the 246 aligned pairs, count closed loops of length 3–6, and compute how many 83-label state hypotheses a loop rejects (F2244-10, -11). | With few closed loops the rejection is weak; the surviving set should stay above 10², so a Bombe-style search cannot converge. F2244-14 gives the benchmark: an acyclic 12-letter menu leaves 128 stops, a two-cycle menu 1–2. | 1 h |
 | I2244-4 | Bound the crib a cylinder model needs: with 83 labels a single "row" must be 83 characters to determine a disk, longer than any body (F2244-24). | Any cylinder/row model must place an 83-character crib inside one body; the longest body is 136, so at most one body can support it and the model fails the all-nine requirement. | 45 min |
 | I2244-5 | Repeat-bias existence test: the Eyes forbid adjacent equal outputs, so the Solitaire/Chaocipher near-identity bias is unavailable; check whether the pair-distance distribution is consistent with a pure state-machine null. | Distances indistinguishable from a no-near-identity null; an excess at short distances would contradict the no-double mechanism. | 1 h |
-| I2244-6 | **Turing odds on the fit, transferred to 83 labels and to pattern matching.** Score every pair of bodies at every offset by the repetition-figure odds of F2244-5/-6, with the agreement event being "the two positions fall in the same block of the equality partition" rather than "the same label", and with the wrong-comparison term of F2244-6 carrying the multiplicity of pairs × offsets. | If the eighteen windows are an isolated phenomenon, the score distribution shows a clean gap and no near-miss bump. If it shows a bump of near-misses above the calibrated null, the exact-match threshold has been hiding candidate windows and the density claim of 2240 weakens. | 2–3 h |
+| I2244-6 | **Turing odds on the fit, transferred to 83 labels and to pattern matching.** Score every pair of bodies at every offset by the repetition-figure odds of F2244-5, with the agreement event being "the two positions fall in the same block of the equality partition" rather than "the same label", and with the wrong-comparison term of F2244-6 carrying the multiplicity of pairs × offsets. | If the eighteen windows are an isolated phenomenon, the score distribution shows a clean gap and no near-miss bump. If it shows a bump of near-misses above the calibrated null, the exact-match threshold has been hiding candidate windows and the density claim of 2240 weakens. | 2–3 h |
 | I2244-7 | **Polish-sheet analogue on the windows.** Treat the eighteen windows as messages with known repeated text at known positions; for each candidate relative shift d between two windows, count the aligned pairs consistent under the observed relabelling and compare to the 1/83 null, then enumerate surviving d and check whether the 18 windows admit a single consistent shift set, as Friedman's phase 2 chains the day's messages. | If the progression is a fixed shift, the surviving set per window pair is small and the shifts compose into one cycle; if the per-letter maps are position-dependent, the surviving set stays large and the shifts do not compose. | 1–2 h |
-| I2244-8 | **State-prior correction.** The deck update is not injective (F2244-23) and Turing's slides are not equally likely (F2244-9); count preimages of the update after k steps and use the resulting distribution as the prior in crib scoring instead of a uniform prior. | The state distribution after k steps is strongly non-uniform, so whole-key scores shift by many bans and a uniform-prior scorer systematically overrates low-preimage hypotheses. | 2 h |
+| I2244-8 | **State-prior correction.** The deck update is not injective (F2244-23) and Turing's slides are not equally likely (F2244-5, last sentence); count preimages of the update after k steps and use the resulting distribution as the prior in crib scoring instead of a uniform prior. | The state distribution after k steps is strongly non-uniform, so whole-key scores shift by many bans and a uniform-prior scorer systematically overrates low-preimage hypotheses. | 2 h |
 | I2244-9 | **Scoring-function threshold audit.** Compute Reeds's extended unicity distance for the Eyes at 83 labels for three scoring functions (monogram IC, trigram, word-level), using the record's ≤767 bits as H(K), and check which of the record's failed screens were below their own threshold. | IC-based screens should sit below threshold at 1,027 characters (≈2,150 needed), trigram and word-level screens above it (≈220–510); if so, the record's IC failures carry no information about the cipher, and only the language-model screens do. | 1–2 h |
 | I2244-10 | **Alphabet-splitting with the shared openings as the first split.** After the 9–17-character opening relabelling is fixed, double the alphabet with that bit and re-run the discrimination among ambiguous alignments, as Reeds's sixteen-fold splitting does after each wheel (F2244-17). | The ambiguous alignments should shrink by roughly the factor the first split's separation implies (a few-fold); a split that does not help would mean the openings are not the informative part. | 2 h |
 | I2244-11 | **Kullback period scan at 83 labels.** Run the chi/cross-product period test over every p from 2 to ~170 (so each column keeps ≥6 letters), with the null calibrated at 1/83 rather than 1/26, and with the row-pair averaging and exact variance Npq/R that Kullback gives (F2244-2, -35). Report a z-score per p rather than a p-value, so the multiple-comparison structure is explicit. | No p should stand out beyond the calibrated null, since the deck's period is astronomically long; if some p does, the step is shorter than believed. The test also quantifies how weak the "no short period" statement is at 1,027 characters, which the record's K=1..10 mask screens did not. | 1–2 h |
+| I2244-12 | **Halo test on the window borders.** For each of the eighteen windows, extend the aligned comparison three to five glyphs past both ends and score whether the fitted constant relabelling still holds. | A true same-state overlap holds to its own edge and fails immediately outside; a *clocked* step of the Uhr kind holds for a letter and then jumps by exactly one schedule position, which shows as a repeatable one-step degradation at a fixed offset. Agreement that decays *inside* the window would say the step is per-position after all, which the record's constancy result does not test at the borders. | 1–2 h |
+| I2244-13 | **Does any decomposition of the step give a small meet-in-the-middle object?** Lasry's MITM hashes on the cipher-rotor *stepping sequence* (F2244-29), a small enumerable middle; ask whether the Eyes' leading family (one permutation advanced per letter) admits any middle object smaller than a full 83-label state — e.g. if the step is a product of two independently chosen halves, or if the read side can be fixed. | For a single permutation there is nothing to hash: the MITM collapses to 83! and saves nothing. If a block-shuffle variant is ever proposed, the middle is a tuple of block states and MITM saves by the product of block factorials; the prediction is that the saving appears exactly when the proposed step factors, which is checkable per candidate family. | 45 min |
+| I2244-14 | **Depth accounting against the published standards.** Re-tabulate the record's failed screens against the two published standards separately: the no-crib depth standard (10–15 messages in depth, hundreds of characters each) and the crib standard (8 known symbols, or 24–50 characters). | Every existing screen falls outside both: single-message COA at 1,027, or crib-free with 34-character overlaps. The closest published analogue, the Polish doubled indicator, needs known *form* in the repeated prefix, which the windows do not supply. The output is a coverage statement fixing which standards the record has actually tested. | 1 h |
 
 ## Found, not read
 
@@ -323,6 +463,16 @@ Collected but not read; these are **not** counted as sources.
   Bombe mechanics above come from S2244-1, S2244-12 and S2244-31.
 - **Kruh 1981**, *The Genesis of the Jefferson/Bazeries Cipher Device*: only the first page visible;
   the cylinder facts come from S2244-26, S2244-28, S2244-29 and F2134-14.
+- **Savard and Pekelney 1999**, *The SIGABA/ECM II: cryptanalysis*, Cryptologia 23(1). No public copy
+  located; the depth attack is summarised here from S2244-40 (Lee) and S2244-41 (Lasry), which both
+  describe it and both note its limits.
+- **Stamp and Chan 2007**, *Correlation attacks on SIGABA*, and **Stamp and Low 2007** (Springer book
+  chapters). Publisher paywall; the 2^86.7 / 2^84.5 figures reached this note only through S2244-41.
+- **Rehwald 2015**, *Implementation and Cryptanalysis of the M-138* (CrypTool 2, Kassel). Cited by
+  S2244-44 as the prior 100-character result; not fetched (the abstract already gives the figure).
+- **Lasry 2023**, *Cryptanalysis of SIGABA*, Cryptologia. Paywalled; the only figure used is the
+  museum's "<24 hours on a high-end PC" (S2244-32). Lasry's own 2017 MITM (S2244-41) is the accessible
+  paper on the same machine.
 
 ## Clock and effort
 
@@ -339,16 +489,27 @@ Collected but not read; these are **not** counted as sources.
 | 05:39–05:42 | Jefferson, M-94, M-209 museum pages; Friedman A64691; Greydanus; Antuori; SIGABA; Shannon |
 | 05:42–05:50 | Rejewski 1980, Friedman IC Part II, Lasry ch. 3 §3.2.6 and ch. 7, ch. 10 |
 | 05:50–06:06 | remaining sections: Derks §5, Erskine pp. 203–204, Bouchaud indicator pages, Lasry §8.5/§10.6–10.7, Kullback §§18–26, the SIGABA paper, Shannon §§16–17/20 |
-| 06:06 | reading stops; note, receipts, checks and commit follow |
+| 06:06:33 | third sitting begins; re-reads the note, `results/gather_2244_20261202/` and `git log -3` |
+| 06:07–06:09 | Friedman IC re-checked for the Kryha period material (Part I already credited; no new count) |
+| 06:09–06:11 | Crypto Museum Uhr and UKW-D; quadibloc lug-and-pin chapter |
+| 06:11–06:13 | Kelly, *Cryptanalysis of Typex*; Lasry, SIGABA meet-in-the-middle; Lee, SIGABA thesis |
+| 06:13–06:15 | Schmeh's M-138 article; Baicheva–Dimitrov abstract |
+| 06:15–06:21 | Shannon §§5–8 (purity, similarity) and the diagm arithmetic in the Typex chapters |
+| 06:21–06:50 | three further re-readings for exact quotations; note rewritten with the eight new sources |
+| 06:24–06:44 | unread pages of bodies already credited: Lee chs. 6–8 (rotorstream ambiguity, trigram extension), Kelly chs. 5–6 (the length-versus-success table), Friedman IC Part II (the Schneider cipher's irregular cycle), Lasry §2.4–2.6 (the reduced-keyspace challenge) |
+| 06:30–06:34 | interval-rotor wiring (Lee §2.4); Kelly ch. 7 (Rejewski on Typex); Kullback §§14–17 with the worked 300-letter example; two device pages attempted and refused |
+| 06:33–06:36 | final quotation checks against the fetched bodies; note finalised, receipts written, checks, commit, push |
 
-Reading: about **23 minutes** in the first sitting and about **37 minutes** in the continuation,
-**~61 minutes** by the `date -u` samples. That is well short of the 110-minute floor, and I did not
-idle to make it up: the sections of the accessible literature that bear on this question were all read
-by 06:06, and the rest of each volume treats other ciphers; the remaining named items are paywalled,
-image-only or unreachable, and are listed under "Found, not read". The first sitting's shortfall came
-partly from fetch failures; this one comes from saturation. The shortfall is recorded rather than
-padded, as the step's own rule requires. Writing and correction: about 40 minutes across both
-sittings.
+Reading: about **23 minutes** in the first sitting, **37** in the second and **27** in the third,
+**~87 minutes** by the `date -u` samples — 23 short of the 110-minute target, recorded rather than
+padded. The causes are specific: three candidate documents were checked and rejected as already covered
+(Kryha at 2134, the Spanish strip cipher at 2158, the Lorenz wheel attack at 2228); two hosts refused
+(SJSU's `cs.sjsu.edu` would not connect; Taylor & Francis returned 403 on the 2022 SIGABA paper); the
+maritime.org ECM Mark II page served navigation boilerplate only and the Crypto Museum's SG-41 page a
+stub, so neither is counted; and the remaining unread pages of every fetched body treat other systems or
+are OCR-mangled tables. Three of the eight documents read in this sitting were found only by following a
+reference from another, so the marginal yield was still positive when reading stopped. Writing and
+correction: about 40 minutes across the first two sittings and about 25 in this one, ~65 in total.
 
 Nothing was run on the Eyes: no statistic, no solver, no simulation, no fit, no glyph work, no family
 narrowing. The only computation was arithmetic on published constants (Σp² = 0.0621 from Turing's

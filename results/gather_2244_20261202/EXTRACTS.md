@@ -152,3 +152,69 @@ Bodies were deleted after reading; the hashes are in `SOURCES.csv`.
   introduced defeats the essential purpose."
 - SIGABA: aperiodic stepping, "5,855 stepping actions … dependent solely on the key", which "precluded
   all known analytical solutions".
+
+## Third sitting (06:07–06:36)
+
+### S2244-37 (Crypto Museum, Enigma Uhr)
+- "The non-reciprocal nature of the Uhr prevented the use of Welchman's diagonal board in Bletchley's
+  Bombes. It didn't however prevent the use of the Bombes themselves, provided long cribs and strong
+  enough menus were available."
+- 40-position scrambler replaces the patch cables; "10 positions produce a reciprocal substitution
+  (every 4th position, starting at 00). The remaining 30 positions produced a non-reciprocal
+  substitution."
+- Break: "some Enigma operators were not aware of the new procedure and messages were re-sent using the
+  basic Enigma key (i.e. a re-encodement)"; "they were able to predict the effect of all 40 settings,
+  once a single setting was broken".
+
+### S2244-38 (Crypto Museum, UKW-D)
+- "the wiring was changed only once every 10 days"; "they mixed messages with and without the devices,
+  using the same daily key. This provided long cribs".
+
+### S2244-39 (Kelly, Typex)
+- Cycles "continue to hold true if the stator settings are incorrect" but the output "still looks like
+  ciphertext", so a hillclimb recovers the stators (2^15.7 settings, 2^23.3 operations on 200 letters);
+  "about nine or ten cycles" for the rotors, 2^28.8 in all, against 2^41.2 for the whole key.
+- Unknown wiring: 0.771 (2,905 trials, "within 5 wirings"), two rotors 0.611 per rotor and 0.359 for
+  both; "approximately 2^88.4 per rotor".
+- Success versus data, 2,000 trials per point: 1,000 chars 1; 2,000 15; 5,000 260; 10,000 506; 25,000
+  918; 50,000 1,472; 75,000 1,559; 100,000 1,770.
+- Rejewski on Typex needs "the operators repeat the message key and the middle and left rotors do not
+  step", "a much rarer occurence" with nine notches.
+
+### S2244-40 (Lee, SIGABA thesis)
+- Savard–Pekelney: "10 or more messages encrypted with the same key"; wiring read only where "only C1 or
+  C5 moves", matching transformation alphabets that "differ by a cyclic shift"; "only provide an
+  outline … not clear if it can be pursued to a full compromise"; "unlikely that an operator will be so
+  careless".
+- "even if the crib used is very long, there might be some ambiguities"; "the number of rotorstreams does
+  not have to drop to one in order for a substitution to be found".
+- "defeating it not only defeats the SIGABA, but also defeats any cryptosystem where the rotors move
+  according to any pseudorandom source".
+- Interval rotors: "only possible when there are an odd number of contacts"; at 26 "at least one
+  displacement must be used twice and at least once displacement will not be used".
+
+### S2244-41 (Lasry, SIGABA MITM)
+- Full keyspace 2^95.6; prior known-plaintext 2^86.7; MITM 2^60.2, "<100 GB RAM"; "a minimum of 8
+  known-plaintext symbols"; "To date, no ciphertext-only attack has been proposed, except for an attack
+  that requires multiple messages in depth".
+- The hash key is the cipher-rotor "stepping sequence" over the 8 symbols (7·5 = 35 bits), plus the
+  rotor setting.
+
+### S2244-42 (quadibloc)
+- Depth-of-two works "because the machine produces successive shifts of a known alphabet"; "For a
+  machine like the Sigaba, which produces a different alphabet for each letter, an attack at a 'depth of
+  two' is probably impossible without much additional information."
+- Almost overlap: five of six wheels matching means "half the time, the displacement would match".
+
+### S2244-43 / S2244-44 (M-138)
+- 100 strips, ≤25 in the frame, one offset per message, blocks of 25 reuse the key; "using the same key
+  for two blocks considerably weakens the cipher"; the one-block challenge had "no unique solution".
+- Ciphertext-only at "75 or more" characters using 25 strips out of 100 (prior result 100 characters).
+
+### S2244-17 / S2244-35 new pages (Friedman Part II; Kullback §§14–17)
+- Schneider cipher: "there is a cycle in the system, composed of a constant number of groups of
+  irregular lengths"; cycle lengths 3, 6, 10, 15, 21, 28 depend only on key length; the first 26 letters
+  are discarded because the indicator group "do[es] not form a part of any cycle".
+- Kullback: repetitions "which are present are causal or are accidental"; his 300-letter, 50/49/48/47
+  alphabet example gives mean phi 1.13, 1.57, 1.33, 0.85 against 1.98 (monoalphabetic) and 1.14 (random)
+  at six letters per column, decided as "1 percent … 52 percent" normal-table statements.
