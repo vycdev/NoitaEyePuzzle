@@ -25,3 +25,27 @@ Ideas, none run (full text in `notes/gather/GATHER_2242.md`, table I2242):
 3. Run BANK25's true-names-supplied arm at 25 % (1.5 h).
 4. Tabulate the two-dimensional deck-size/supplied-letters frontier (1 h).
 5. Reconcile the 23 injectivity drops with the 22.2 expected false ties (0.5 h).
+
+## Continuation rows (session 2)
+
+| Row | Hypothesis / record claim | Test or check | Result | Two pointers |
+| --- | --- | --- | --- | --- |
+| 2242-G | "Keyless" controls and plants on the live gates mean the key space was searched. | Read the per-case fields of the three current reader gates. | **It means the 882 s budget was spent.** P34 plant `EN1-1` stops at 812/1,027 with `full_search_budget true`; site-withheld `EN2-1`/`EN2-2` stop at 810/657; and at the deck line's working rung all four matched controls "capped keyless". | `notes/P34GATE_20261130.md:3,13`; `results/p34gate_2109_20261130/STAGE1.json` |
+| 2242-H | Step 1021's whole-body arm is a graded 0/4. | Read `WHOLE_POWER1021.json`. | **8/8 negatives capped, 0 passes, `qualified false`; the Eye sweep ended `EYE_INCOMPLETE` on a machine limit with 3,562 s unspent.** The note says so; the ledger row says "other designs 0/4". | `results/whole_message_1021_20261104/WHOLE_POWER1021.json`; `notes/IDEAS.md:35179` |
+| 2242-I | The record has a readability judge for "no readable text". | Six calibration attempts, 902 to 1042. | **None adopted.** 1042's receipt says `adoption False`; v4's grid has `reachable 0` of 1,134 with **all eligible acceptance vectors identical**, so re-tuning cannot pass. The gate's null clause is exercised as "keyless", not "unreadable". | `results/salad_judge_1042_20261105/CLOSE1042.json`; `results/finnish_readability_v4_20261102/DIAGNOSTICS.json` |
+| 2242-J | The 43- and 57-card rungs rest on completed nulls. | Read the sealed decision/rows files. | **43 cards: 2 of 3 shuffles `TIME_CAP`, 1 `UNSAT`; the repair ("exact prefix-key enumeration") has zero ledger hits. 57 cards: the English shuffle capped at 822/899 and the ledger does say so.** | `results/multistart43_1705_20261123/STAGE3.json`; `notes/MULTISTART43_20261123.md:46` |
+| 2242-K | The literal-reset line was closed on a clear power failure. | Read the long job's `RESULT.json`. | **Closed on one control draw.** `8-fi` plants 165–175 against a 138 threshold; two of ten controls touch 139; `status POWER_FAIL`, `literal_line CLOSED`, `eye_disposition UNOPENED`, 44,845 awake and 79,390 CPU seconds spent. | `results/keydeckjob_2091_collect/RESULT.json`; `notes/IDEAS.md:43128` |
+| 2242-L | The verification layer verified. | Census 294 audit-family notes. | **93 declare a binding failure in their first eight lines; 47 of those prescribe no follow-up; 32 are not named in the ledger.** | `results/gather_2242_20261202/AUDITCENSUS.tsv`; `notes/THREADED_ANCESTRY_20261102.md:149` |
+
+Ideas added, none run (full text and predictions in `notes/gather/GATHER_2242.md`, table I2242):
+
+6. Re-run the three censored reader sheets at 2–4× the 882 s budget (4–6 h) — turns "3/4" into a wall or a pass.
+7. Build the h0 whole-window TILE source for the tie kernel (3–4 h, "cheap" by its own note).
+8. Grade the 1021 whole-body negatives exactly (3 h).
+9. Implement the fixed-hold family's coordinated move class (6–8 h).
+10. Build the key-free encoder-vs-deck equality discriminator (6–10 h).
+11. Diagnose the degenerate Finnish readability grid (2–3 h).
+12. Run the 43-card prefix-enumeration repair on the four capped shuffles (2–3 h).
+13. Re-draw the `8-fi` control cell with 60 draws (4–5 h).
+
+Plain-English continuation summary for the daily block. I then checked the live reader gates, the whole-message power arm, the readability instrument and the big literal-deck long job against their own saved results, and found five places where a run that ran out of time is written down as a run that found nothing, plus four next steps that exist only inside their own notes and were never carried out. The clearest new fact is that the record has no adopted readability judge at all: the newest one refused adoption, and the Finnish grid it replaced is degenerate rather than mis-tuned.

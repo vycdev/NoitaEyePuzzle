@@ -1,10 +1,19 @@
 # Files written by step 2242, with bytes
-#2026-12-02T04:13:46Z
+#2026-12-02T04:37Z
 
-   49155  notes/gather/GATHER_2242.md
-    3805  notes/pending/step2242_IDEAS_ROWS.md
-    1221  results/gather_2242_20261202/GREPS.md
-    1670  results/gather_2242_20261202/VERDICTS.tsv
-    3422  results/gather_2242_20261202/READ_ROWS.tsv
-    2915  results/gather_2242_20261202/COMPLEMENT_READ.tsv
-     409  results/gather_2242_20261202/FILES.md
+   78204  notes/gather/GATHER_2242.md          (session 1 + continuation)
+   6018   notes/pending/step2242_IDEAS_ROWS.md
+   1221   results/gather_2242_20261202/GREPS.md
+   1670   results/gather_2242_20261202/VERDICTS.tsv    (R1-R22)
+   772    results/gather_2242_20261202/VERDICTS2.tsv   (R23-R30)
+   3422   results/gather_2242_20261202/READ_ROWS.tsv
+   2915   results/gather_2242_20261202/COMPLEMENT_READ.tsv
+   2653   results/gather_2242_20261202/SESSION2_READS.tsv
+  16831   results/gather_2242_20261202/AUDITCENSUS.tsv  (294 rows: note <TAB> first-status-token)
+
+# AUDITCENSUS.tsv was produced by, for each notes/*.md whose filename matches
+#   INDEPENDENT|REDTEAM|RECOUNT|AUDIT|CERTIFICATION|RECONSTRUCTION|REPLICATION,
+# taking the first occurrence among head -8 of
+#   FAILED_CONTROL|DISCREPANCY|INCOMPLETE|PILOT_STOP|PARTIAL|UNVERIFIED|UNPOWERED|DOES_NOT_REPLICATE|CAPPED|STOP,
+# else POSITIVE_OR_NONE. 93 declare a binding failure; 47 of those contain no "NEXT:"/"untested"; 32 are not named in
+# notes/IDEAS.md. Recount command is in the note's stage-2 section.
