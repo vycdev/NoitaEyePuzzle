@@ -22,6 +22,19 @@ mixed one; the community's "strongly mixing (not near-identity)" base is a hundr
 The export's ~45-swap "random start" is far from the identity and still not mixed, and its own 1e-100
 basin fraction fits a radius-8/9 ball, which favours reading 45 as a distance rather than a step count.
 
+The continuation sitting (§6) puts a shape on the transition and shows what the reader's projection does.
+The exact total-variation limit profile at the random-transposition threshold is
+d_TV(Poiss(1+e^{−2c}), Poiss(1)) (Teyssier 2020), so TV is 0.33 at k = ½ n log n and only reaches 0.01 at
+about 333 swaps; the separation cutoff is at the *same* ½ n log n with profile 1−e^{−e^{−c}} (White 2019;
+Francis–Nestoridi 2026); and the first time every card has been touched is itself a total-variation mixing
+time (Jain–Sawhney 2025). If the reader identifies repeated labels — m types, l copies each — the cutoff
+moves to (n/2)(log n − ½ log l) only when the number of copies grows; for a fixed number of copies (the
+eyes' case) the cutoff stays at ½ n log n = 183.4 and only the profile changes (Scarabotti 1997; Shen
+2026a/b). For a general conjugacy class with support |Γ| the threshold is (n/|Γ|) log n
+(Berestycki–Şengül 2014), so a 3-cycle action would mix at 122 steps; star transpositions (one card to the
+top) at n log n = 367 (Nestoridi 2022); and the transposition-3-cycle step at (1/3) n log n = 122
+(Ishikawa 2026).
+
 ## 0. Bookkeeping
 
 Tree at start: `git status --porcelain` showed one untracked ignored directory, `generated/oa1347/`,
@@ -177,9 +190,10 @@ Notes that belong to the table:
   cyclic-to-random shuffle of Thorp 1965). This matters if the cipher's step is "advance the clock, then
   swap or insert one card" rather than "swap two random cards". The sharpest published bound for that
   shape is Bernstein–Nestoridi's Corollary 19: for card-cyclic-to-random (label t mod n removed and
-  reinserted at a uniform position), 4‖Q^t_x − U‖²_TV ≤ e^{−c} at t = (3/2) n log n + cn, i.e. 275.1 steps
-  at n = 83 in the L² sense — 1.5 times the random-to-random figure and 1.5 times the fully random
-  transposition figure.
+  reinserted at a uniform position), 4‖Q^t_x − U‖²_TV ≤ e^{−c} at t = (3/2) n log n + cn, i.e. 550.1 steps
+  at n = 83 in the L² sense — 2.25 times the random-to-random figure (244.2) and 3 times the random
+  transposition figure (183.4) (arithmetic; the first sitting had recorded 275.1, corrected here after
+  re-reading Corollary 19).
 - Projections of the same walk mix much earlier, and the constant changes. LPW Exercise 18.2: the
   exclusion process on the complete graph at density ½ has cutoff at (¼) n log n; Exercise 18.3: the
   Bernoulli–Laplace two-urn diffusion (swap one random ball between the urns each step) has cutoff at
@@ -380,6 +394,220 @@ already cover it, and the famous-puzzle history closed at 2223 was left alone:
   statement, and Fulman's 1997 biased-riffle paper for the general fixed-point mean. All six are read in
   the sections cited, not merely collected.
 
+## 6. Continuation sitting: the shape of the transition, and what the reader sees
+
+The first sitting fixed the thresholds; this one reads the profile results, the worst-case metric, the
+hitting-time theorem, the repeated-label projection and the mechanism. Same rules: reading only, every
+number beside its own n, walk and distance, arithmetic on a source's formula labelled as such.
+
+### 6.1 The limit profile at the threshold (Teyssier 2020)
+
+Teyssier's Theorem 1.1, for c ∈ ℝ:
+
+> d_TV(P^{⌊½ n log n + c n⌋}, U) → d_TV(Poiss(1 + e^{−2c}), Poiss(1)) as n → ∞,
+
+with the random-transposition measure P(e) = 1/n, P(τ) = 2/n². The right-hand side is a distance between two
+Poisson laws, and its parameter is the expected number of untouched cards plus one: at k = ½ n log n + c n
+the mean untouched count is n e^{−2k/n} = e^{−2c} exactly. Teyssier's own reading is that "the last things
+to be mixed are the fixed points": the profile is the distance between the asymptotic law of the
+fixed-point count and Poisson(1), and the only place information is lost in the classical proof is the
+Cauchy–Schwarz step of the upper-bound lemma, which he replaces by an approximation lemma. He states the
+k-cycle adaptation at ⌊(1/k)(n log n + c n)⌋ and conjectures the same profile for conjugacy classes of
+support o(n); he also notes that replacing the time ½ n log n + c n by the "slightly more natural"
+½(n log n + c n) changes the profile to d_TV(Poiss(1+e^{−c}), Poiss(1)).
+
+The profile changes what a threshold means: at the cutoff location the deck is still at TV 0.33, not at 0.
+Arithmetic on the published limit (no simulation), with n = 83 and k = 183.4 + 83c:
+
+| c | −1 | −0.5 | 0 | 0.5 | 1 | 1.5 | 2 |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| k | 100.4 | 141.9 | 183.4 | 224.9 | 266.4 | 307.9 | 349.4 |
+| TV (limit) | .9485 | .6373 | .3298 | .1328 | .0496 | .0183 | .0067 |
+
+The same table gives the crossing times: TV ≤ 0.5 at k ≈ 160, ≤ 0.25 at ≈ 197, ≤ 0.184 (Saloff-Coste's
+1/(2e) definition) at ≈ 211, ≤ 0.01 at ≈ 333, ≤ 0.001 at ≈ 429. So "indistinguishable" at TV 0.01 is about
+1.8× the cutoff location, and five swaps sit at TV 1.0000 — the profile's maximum — while the cutoff
+itself is still a third of the way from uniform.
+
+The fixed-point marginals agree across four decades of literature: Bell's exact marginal (DS1981, quoted in
+§3.2) gives 1 + 82(1−2/83)^{183.4} = 1.94 expected fixed cards at the cutoff, and Teyssier's limit law at
+c = 0 is Poisson(2), mean 2. Two independent statements, same number, different objects (exact finite-n
+marginal vs limiting joint law).
+
+### 6.2 The worst case: separation for random transpositions (White 2019; Francis–Nestoridi 2026)
+
+White's Theorem 1: "The random transposition walk has cutoff in separation distance at ½ n log n" — the
+same location as total variation, via a strong stationary time built from cycle types. His §1.1 records a
+correction the record should carry: Matthews (1987) claimed the matching upper bound, but "the proof of
+this upper bound has a subtle flaw" (found in 2017), and White supplies a new construction. So the LPW
+note quoted in §1 — that Matthews "matches the lower bound" — is historical, and Saloff-Coste 2004
+(§9.2, p. 328) likewise credits "Theorem 9.2 and Matthews [106]" with both cutoffs; the separation cutoff
+for random transpositions was only completed in 2019.
+
+Francis–Nestoridi (2026), Theorem 4, give the profile: with m_n(c) = ⌊(n/2)(ln n + c)⌋,
+
+> s(P^{*m_n(c)}) → 1 − e^{−e^{−c}} for every fixed c,
+
+where s is the separation distance max_y (1 − P^t(x,y)/π(y)). Arithmetic at n = 83: s = 0.632 at c = 0
+(k = 183.4), 0.5 at k ≈ 214, 0.25 at ≈ 287, 0.1 at ≈ 370, 0.01 at ≈ 565. They also record that for
+reversible chains s(2t) ≤ 4 d(t), and that TV and separation cutoffs are not equivalent in general.
+
+Two consequences the first sitting could not state. (i) Separation is 1.9× TV at the cutoff and needs about
+3× the steps to fall to 0.01, but it does **not** move the cutoff location to 2 log₂ n — the riffle contrast
+in §3.7 (separation 12.75 vs TV 9.56) is riffle-specific, not a general "worst case costs double" rule.
+(ii) A deck at the TV cutoff still has a specific permutation at separation 0.63: a specific deck is
+measurably more likely than uniform even when the average-case distance is a third.
+
+### 6.3 The first time all cards are touched is a mixing time (Jain–Sawhney 2025)
+
+τ = min{t : every card has been selected in some step}. At τ−1 the chain is supported on permutations with a
+fixed point, so TV ≥ (1+o(1))e^{−1} = 0.368. Their Theorem 1.1 proves the matching upper bound,
+
+> d_TV(X_τ, U) ≤ exp(−(log n)^{1/2+o(1)}),
+
+which confirms Berestycki's conjecture that the stopped distribution at τ is asymptotically uniform. τ is
+the earliest possible time at which TV mixing can occur, since before it some card has never moved, so this
+is the sharpest published statement that "all cards touched" *is* the mixing time, not merely its order:
+the coupon-collector time is E[τ] = (n/2)H_n ≈ 207.6 at n = 83 (arithmetic; the same 2k label draws as
+LPW Prop. 8.4). It coexists with LPW Exercise 8.9, which says the marked-set time is not a *strong
+stationary* time; the hitting theorem is a TV statement about the stopped law, not an SST.
+
+At n = 83 the published bound reads only exp(−√(log 83)) = 0.122 because the o(1) is unevaluated, so the
+finite-n number is weak while the asymptotic statement is strong — a reminder that these theorems are
+asymptotic in n, not estimates at 83.
+
+### 6.4 Repeated labels: what a letter-reader sees (Scarabotti 1997; Shen 2026)
+
+Model: n = m l cards, m types each appearing l times, random transpositions; the state is the arrangement of
+types (the quotient of S_n by the m copies of S_l). There are two regimes, and the difference matters at
+n = 83.
+
+*Fixed l* (Shen 2026a, arXiv:2603.27433, for the k-cycle version; k = 2 here): the cutoff is at
+(n/k) log n with window n/k, and the limiting profile is a total-variation distance between Poisson laws
+built from quotient fixed-point statistics. At n = 83, k = 2 that is **183.4, the same as the distinct-card
+threshold**: for a fixed number of copies the reader's projection does not move the cutoff at all.
+
+*l growing* (Shen 2026b, Theorem 1.3): for l = ω(1), t = (n/2)(log n − ½ log l + c) and
+
+> d_TV(∼_l\P^{*t}, ∼_l\U) = 2Φ(√(1−1/m) e^{−c}/2) − 1 + o(1) (m fixed ≥ 2),
+> or 2Φ(e^{−c}/2) − 1 + o(1) (m = ω(1)),
+
+with Φ the standard normal CDF; Shen 2026a proves the same location for l = o(log n). So identifying
+copies lowers the threshold by (n/4) log l **only in the growing-l limit**, and the window stays of order n.
+
+Arithmetic at n = 83 (the growing-l formula, evaluated outside its premise — a scale, not a measurement):
+
+| l (copies per type) | 1 | 2 | 3 | 4 | 8 |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| m = 83/l | 83 | 41.5 | 27.7 | 20.8 | 10.4 |
+| growing-l cutoff (n/2)(log n − ½ log l) | 183.4 | 169.0 | 160.6 | 154.6 | 140.2 |
+| fixed-l cutoff (n/2) log n | 183.4 | 183.4 | 183.4 | 183.4 | 183.4 |
+
+At m = 27 the Gaussian profile gives TV 0.376 at c = 0 and 0.143 at c = 1. The saving in the growing-l
+limit for a 27-letter reader is (83/4)·log 3 = 22.8 steps, 12.4% of the distinct-card threshold; at fixed
+l = 3 the saving is zero. A 27-type reader over 83 sites is the fixed-l case, so the published answer for
+the eyes' shape is the *unchanged* 183.4 — the projection changes the profile, not the location.
+
+The same pattern holds for riffles: Conger–Viswanath (2006) compute repeated-card riffle laws and the game
+mixing times — bridge (four hands of 13) mixes at 6 riffles in TV and 11 in separation, blackjack (13
+values × 4 suits) at 4 in TV and 9 in separation, against 7 and 11 for 52 distinct cards. Identifying
+cards cheapens mixing by a few shuffles, never by an order of magnitude.
+
+### 6.5 Randomized riffles and the general conjugacy class (Chen–Saloff-Coste 2008; Berestycki–Şengül 2014)
+
+Chen–Saloff-Coste, Theorem 1.4: for a p-shuffle (pick m with law p, then do an m-shuffle), if
+μ = Σ p(k) log k < ∞ then the TV cutoff is at (3 log n)/(2μ). For GSR μ = log 2 and the time is
+(3/2)log₂ n, recovering Bayer–Diaconis; a 2-or-3 mixture has μ = log √6 and a cutoff at 7.40 at n = 83; a
+fixed 4-shuffle at 4.78; an 8-shuffle at 3.19 (arithmetic). Their Theorem 3.1/Remark 3.1 give the window:
+order 1 for a fixed m, but order √(log n) for the 2-or-3 mixture, so randomizing *which* shuffle is used
+widens the transition. They also record that the second eigenvalue of an m-shuffle is 1/m with the same
+eigenspace for every m ≥ 2, that a p-shuffle has β = Σ k^{−1} p(k), and that for p(2)=p(3)=½, β = 5/12 with
+relaxation time 12/5 = 2.4 while the cutoff sits at 7.40 — relaxation time does not control the window
+(their counterexample is non-reversible).
+
+Berestycki–Şengül, Theorem 1.1: for any conjugacy class Γ with |Γ| = o(n), where |Γ| is the number of
+non-fixed points, the cutoff is at t_mix = (n/|Γ|) log n. This proves the conjecture quoted in
+Saloff-Coste 2004 (§9.3) for k-cycles and general small-support classes. Arithmetic at n = 83: support 2
+(transpositions) 183.4, support 3 (3-cycles) 122.3, support 4 (4-cycles) 91.7. Their Theorem 1.2 recasts the
+proof as Ricci curvature and locates a phase transition exactly at the mixing time: at time c n/2 the
+curvature tends to 0 for c ≤ 1 and is strictly positive for c > 1. Their §1.3 remarks that the lower
+bound is a coupon-collector argument and that the proof works at time O(n/k), well before mixing, because
+"the small cycles (in particular, the fixed points) are responsible for the occurrence of the cutoff at
+time t_mix" — the same observable as Teyssier's profile.
+
+Two further walks from the same sitting bound the per-letter step from both sides. Nestoridi (2022)
+proves that star transpositions — pick a uniform card and transpose it with the top card — cut off at
+n log n + c n with the same Poisson profile d_TV(Poiss(1+e^{−c}), Poiss(1)): 366.8 at n = 83, twice the
+random-transposition threshold. Per card touched the two walks are equally efficient (367 touches against
+366, arithmetic). Ishikawa (2026) analyses the step that picks i, j, k uniformly, applies a 3-cycle when
+all three are distinct (one of the two, uniformly), a transposition when exactly two coincide and the
+identity when all three coincide: cutoff at (1/3) n log n = 122.3 at n = 83, profile
+d_TV(Poiss(1+e^{−3c}), Poiss(1)), and for the biased version in which a non-identity step is a 3-cycle
+with probability p the threshold is (1/(2+p)) n log n — 183.4 at p = 0, 122.3 at p = 1.
+
+The uniform k-cycle walk is the clean general case (Nestoridi–Olesker-Taylor 2020/2025, Theorem 3.1):
+for 2 ≤ k ≪ n the limit at the cutoff is the same Poisson profile, and for k ≪ n/log n the cutoff is at
+(n/k)(log n + c) — at n = 83, 183.4 (k=2), 122.3 (k=3), 91.7 (k=4). Two structural facts come with it:
+the walk is supported on the parity class fixed by k and t (a k-cycle has sign (−1)^{k+1}), so a deck
+moved only by even cycles can never be uniform on S_n — only on A_n; and the paper's general-k time is
+printed as −n(log n + c)/log(1−k/n), which at k = 2 evaluates to n² log n/2 = 15,038 at n = 83 rather
+than 183.4, so only the (n/k)(log n + c) form is used here (the printed form is recorded, not corrected).
+
+### 6.5b The cycle structure moves first (Schramm 2005; Berestycki 2010)
+
+One published observable changes an order of magnitude earlier than the law of the deck. In continuous
+time with rate-1 random transpositions, Schramm proved (answering Aldous's conjecture) that the first
+giant cycles appear at time n/2: for t = c n with c > ½ there is a set W with σ_t(W) = W, |W| ~ θ(c) n and
+cyclically rescaled lengths converging to Poisson–Dirichlet, while for c < ½ no macroscopic cycle can
+occur (Berestycki 2010, Theorem 1 and §1.1). Berestycki's new proof also shows that the walk slows down at
+the same time — the acceleration drops from 0 to −∞ — so the cycle-structure transition and the geometric
+transition coincide.
+
+Berestycki's Theorems 2–3 make the two sides precise: for t < t_c no cycle exceeds β log n (microscopic
+cycles only), for t > t_c a cycle of size δn exists, and the distance from the identity, rescaled by n,
+follows φ(t) = t up to t_c and φ(t) < t below it thereafter, with acceleration −∞ at t_c. For k-cycles
+t_c = 1/[k(k−1)], so at n = 83 the cycle transition is at 41.5 (k=2), 13.8 (k=3) and 6.9 (k=4) steps,
+against mixing at 183.4/122.3/91.7 — a factor (k−1) log n between the two. The paper's heuristic explains
+the mixing speed: a k-cycle is a product of k−1 transpositions, so the walk behaves as random
+transpositions "speed up by a factor of (k−1)"; the cycle transition is faster still because a hyperedge
+can merge k components at once.
+
+At n = 83 (k=2) that is t n ≈ 41.5 steps, a factor log 83 = 4.42 below the mixing threshold, and the two
+published descriptions of the same deck agree: at k = 41.5 Bell's formula gives 30.8 expected fixed cards and a
+parity bias of 0.18 (arithmetic), i.e. a deck with one macroscopic cycle is still nowhere near uniform. At
+k = 5 the cycle structure is 73–78 fixed points and at most five 2-cycles. This is the structural version
+of "what survives k moves": cycles at n/2, fixed points gone only at ½ n log n.
+
+### 6.6 Why the threshold is sharp at all (Diaconis 1996)
+
+Diaconis's PNAS survey states the mechanism the first sitting only implied: cutoff phenomena occur
+"because of high multiplicity of the second eigenvalue". For random transpositions the second eigenvalue is
+1 − 2/n, with eigenfunction 1{σ(1)=1} − 1/n and multiplicity (n−1)²; the upper-bound lemma then needs
+(n−1)²(1−2/n)^{2k} small, which gives k = ½ n(log n + θ). The logarithm comes from the *dimension* of the
+representation (n−1)², not from the spectral gap 2/n. At n = 83 the multiplicity is 6,724 and the crude
+leading-term bound ≤ 0.1 gives k ≈ 228 (arithmetic), against the sharp 183 — a scale, as expected from a
+bound that keeps only the leading term. The survey also gives the older walks as comparisons: Hildebrand's
+random transvections cutoff at n + θ, Flatto et al.'s "transpose random with top" at n(log n + θ), and
+Lulov's n/2 disjoint transpositions per shuffle at 3 shuffles (i.e. ~1.5 n = 124 single transpositions at
+n = 83, fewer than 183 because each round touches every card).
+
+Its framing is the one this note needs: "Classical analysis of such chains was content with a bound on the
+second eigenvalue. This determines the exponential rate and so answers the question: 'how close is the
+chain to stationarity after a million shuffles.' Modern workers realize that questions of practical
+relevance require determining if seven steps suffice."
+
+### 6.7 Effect on the §4 judgement (prose, not new bullets)
+
+The six bullets hold, with two sharpenings. First, "strongly mixing" now has a curve, not just a location:
+at 183 random transpositions the limit TV is 0.33 and the separation is 0.63, so even the cutoff location
+does not mean "indistinguishable"; that word belongs at ~333 (TV 0.01) or ~565 (separation 0.01). Second,
+the reader's projection cannot rescue a small-step model: at a fixed number of copies per type the
+repeated-card threshold stays at 183.4 (Shen 2026a), and only in the growing-l limit does it fall to
+(n/2)(log n − ½ log l) — 160.6 if one evaluates that limit at l = 3, which is not its regime. Identifying
+coarser features moves the riffle threshold by a factor log₂ n/(3/2 log₂ n) = 2/3 at most (ADS §2). The gap
+between five swaps and any published threshold is therefore a factor of 30 or more under every published
+walk, metric and reader model read here.
+
 ## Sources (S2236-n)
 
 | # | Source | What was read | Size / route |
@@ -397,6 +625,22 @@ already cover it, and the famous-puzzle history closed at 2223 was left alone:
 | S2236-11 | Fulman, "The combinatorics of biased riffle shuffles", arXiv:math/9712240 (*Combinatorica* 18, 1998) | Abstract, §1 (Theorem 1 and the distinct-rows SST), Theorem 3 and Corollary 2 (fixed-point mean after k biased shuffles) | 11 pp, 23,909 chars extracted |
 | S2236-12 | Diaconis & Saloff-Coste, "Comparison theorems for reversible Markov chains", *Ann. Appl. Probab.* 3 (1993) 696–730 | Abstract, §1, Theorems 2.1–2.2 (the path/congestion comparison), Theorem 3.1 and Remark 2 (exclusion eigenvalues, the n-segment bounds and Fill's matching lower bound) | 36 pp, 66,526 chars extracted |
 | S2236-13 | Diaconis & Fulman, "Carries, shuffling and an amazing matrix", arXiv:0806.3583 (*Amer. Math. Monthly* 116, 2009) | Abstract, §1, Theorems 2.1 and 3.1 (the descent chain is the carries matrix), Cor. 3.6, Theorem 4.1 (mean and variance of descents/carries after j shuffles) | 16 pp, 33,317 chars extracted |
+| S2236-14 | Chen & Saloff-Coste, "The cutoff phenomenon for randomized riffle shuffles", *Random Structures & Algorithms* 32 (2008) 1–26; arXiv:math/0701827 | Abstract, §1 (Thm 1.1/1.4 and the window discussion), Def. 2.1–2.2, §3 Thm 3.1–3.3 and Remark 3.1, spectrum remark | 26 pp, 341,321 B, 53,625 chars |
+| S2236-15 | Conger & Viswanath, "Riffle shuffles of decks with repeated cards", *Ann. Probab.* 34 (2006) 804–819; arXiv:math/0503233 | Abstract, §1 (the a-shuffle and the descent-polynomial formulas (1.1)–(1.2)), Thm 2.1–2.2, §5 (bridge, blackjack, 52 distinct) | 17 pp, 182,767 B, 43,311 chars |
+| S2236-16 | Teyssier, "Limit profile for random transpositions", *Ann. Probab.* 48 (2020) 2323–2343; arXiv:1905.08514 | Abstract, §1.1 Thm 1.1 and the profile conjectures, §1.2 links, §4.4 (the Poisson PGF) | 23 pp, 288,712 B, 39,786 chars |
+| S2236-17 | White, "A strong stationary time for random transpositions", arXiv:1910.00770 (2019) | Abstract, Theorem 1, §1.1 (the history and the Matthews correction) | 23 pp, 190,724 B, 44,857 chars |
+| S2236-18 | Francis & Nestoridi, "Limit profiles for separation distance", arXiv:2605.19084 (2026) | Abstract, §1 (the definitions and the s(2t) ≤ 4d(t) remark), Theorem 4 (random transpositions) | 33 pp, 585,661 B, 68,202 chars |
+| S2236-19 | Jain & Sawhney, "Hitting time mixing for the random transposition walk", *PTRF* (2026, open access); arXiv:2410.23944 | Abstract, Theorem 1.1, §1 (τ, the τ−1 lower bound, the relation to Teyssier and White) | 15 pp, 270,292 B, 39,238 chars |
+| S2236-20 | Shen, "The cutoff profile for random transpositions on repeated cards in the full range of parameters", arXiv:2604.23890 (2026) | Abstract, §1.1 Def. 1.1–1.2, Theorem 1.3 and its corollaries, the fixed-l/Poisson remark and the laziness footnote | 32 pp, 653,893 B, 73,136 chars |
+| S2236-21 | Berestycki & Şengül, "Cutoff for conjugacy-invariant random walks on the permutation group", arXiv:1410.4800 (2014; rev. 2018) | Abstract, §1 Theorem 1.1 (the general class) and Theorem 1.2 (Ricci curvature) | 40 pp, 735,891 B, 106,869 chars |
+| S2236-22 | Diaconis, "The cutoff phenomenon in finite Markov chains", *PNAS* 93 (1996) 1659–1664 | Intro and the cutoff definition, Theorem 1 (riffle), Theorem 3 (random transpositions), §4 "What makes it cutoff?" (multiplicity (n−1)², the group heuristic, Hildebrand/Flatto/Lulov) | 6 pp, 1,361,196 B, 38,659 chars; public copy on Aldous's Berkeley course page (the PNAS and Europe PMC routes returned HTTP 403) |
+| S2236-23 | Shen, "The k-cycle shuffling with repeated cards", arXiv:2603.27433 (2026) | Abstract, §1.1 (the fixed-l cutoff at (n/k) log n, window n/k, Poisson profile; the l = o(log n) shift to (n/k)(log n − ½ log l), Gaussian profile) | 19 pp, 584,174 B, 45,601 chars |
+| S2236-24 | Nestoridi, "The limit profile of star transpositions", arXiv:2111.03622 (2022) | Abstract, §1 (the definition, Diaconis's cutoff at n log n), Theorem 3 and Lemma 4 (the shared-eigenbasis comparison) | 13 pp, 210,812 B, 25,226 chars |
+| S2236-25 | Ishikawa, "Cutoff for the random transposition-3-cycle shuffle", arXiv:2611.39565 (2026) | Abstract and §1 (the step, the cutoff at ⅓ n log n, the biased version) | 32 pp, 364,826 B, 43,397 chars |
+| S2236-26 | Berestycki, "Emergence of giant cycles and slowdown transition in random transpositions and k-cycles", arXiv:1004.3530 (2010) | Abstract, §1.1 (Schramm's n/2 giant-cycle theorem, Aldous's conjecture, the slowdown transition), Theorem 1 | 24 pp, 235,477 B, 49,464 chars |
+| S2236-27 | Nestoridi & Olesker-Taylor, "Limit profiles for reversible Markov chains", arXiv:2005.13437 (2020, rev. 2025) | Abstract, §1 (Theorem B for k-cycles), §3.1 (the walk, the parity support, Lemma 3.2) | 24 pp, 416,864 B, 72,726 chars (the printed general-k time is not used; see §6.5) |
+| S2236-28 | Berestycki, Schramm & Zeitouni, "Mixing times for random k-cycles and coalescence-fragmentation chains", *Ann. Probab.* 39 (2011) 1815–1843; arXiv:1001.1894 | Abstract, Theorem 1, §1.2 (the history: Flatto–Odlyzko–Wales, Roichman's conjecture, Lulov, Lulov–Pak, Roussel), §1.3 (the cycle-distribution strategy) | 31 pp, 344,983 B, 68,732 chars |
+| S2236-29 | Shang, Shen, Zeng & Zhang, "Hitting time mixing for random k-cycles", arXiv:2607.19658 (2026) | Abstract (hitting-time mixing for 2 ≤ k = o(n/(log n)^4), equilibrium A_n for odd k, the parity-compatible coupling) | 29 pp, 572,800 B, 71,278 chars |
 
 ## Information (F2236-n)
 
@@ -434,6 +678,20 @@ Each item is one point; no item restates another. Numbers carry their own n, wal
 | F2236-28 | S2236-12 | The comparison method (Dirichlet-form congestion constants, Theorems 2.1–2.2) gives the exclusion process's spectrum: for r particles on a graph with maximum mean degree d_r, β1 ≤ 1 − n/(r d_r Λ0), and on the n-point segment β1 ≤ 1 − 4/(r n²) against Fill's 1 − 6/(r n²), with negative eigenvalues bounded by −1 + (n−r−1)/(2n³) (Thm 3.1, Remark 2). Separately new because it is the only item giving the spectral gap behind the n³ log n row and the negative-eigenvalue term that laziness/parity arguments need. |
 | F2236-29 | S2236-5 | Card-cyclic-to-random (one card per step chosen by a clock, inserted at a uniform position): 4‖Q^t_x − U‖²_TV ≤ e^{−c} at t = (3/2) n log n + cn (Cor. 19, from Saloff-Coste–Zúñiga's comparison ‖Q^{2t}−U‖₂ ≤ ‖P^{*t}−U‖₂), and the evaluation-ν deck with repeated labels still cuts off at ¾ n log n − ¼ n log log n with a lower bound at n/4 log m + n/8 log n. Separately new because it is the only threshold here for a clock-advance step, the shape closest to a per-position cipher. |
 | F2236-30 | S2236-3/9 | Separation versus TV: the riffle SST is the first time the n rows of the k-column binary matrix are distinct, with P(T>k) = 1 − Π_{i<n}(1 − i2^{−k}); it gives a separation cutoff at 2 log₂ n against the TV cutoff at 3/2 log₂ n (12.75 vs 9.56 at n = 83). The worst case is the reverse deck (ADS Prop. 4.1: initial deck most likely, reverse least likely), and for 52 cards separation stays 1.00 through 7 riffles where TV is 0.334; and d(2l) ≤ s(2l) ≤ φ(d(l)) with φ(x) → 4√x links the two, so TV-small at l gives separation-small only at 2l, and the authors state there is no single right metric. Separately new because it is the only worst-case-metric item here, and it shows a deck can be TV-close while a specific deck is still separated. |
+| F2236-31 | S2236-14 | For a p-shuffle with μ = Σ p(k) log k, the TV cutoff is (3 log n)/(2μ) (Thm 1.4); the window is O(1) for a fixed m-shuffle but O(√log n) for the 2-or-3 mixture (μ = log √6), so randomizing the shuffle widens the transition (Thm 3.1/Remark 3.1 and §1). At n = 83: 9.56 (GSR), 7.40 (2-or-3), 4.78 (4-shuffle), 3.19 (8-shuffle) (arithmetic). Separately new because it is the only item that prices a *random number of packets*. |
+| F2236-32 | S2236-14 | The spectrum does not set the window: the m-shuffle's second eigenvalue is 1/m with the same eigenspace for every m ≥ 2, a p-shuffle has β = Σ k^{−1}p(k), and for p(2)=p(3)=½, β = 5/12 with relaxation 12/5 = 2.4 while the cutoff is at 7.40 (n = 83) — a published counterexample to "relaxation time controls the cutoff window", and the shuffle family is non-reversible but diagonalizable with real positive eigenvalues. Separately new because it is the only spectral item for the riffle family. |
+| F2236-33 | S2236-16 | TV limit profile for random transpositions: d_TV(P^{⌊½n log n+cn⌋}, U) → d_TV(Poiss(1+e^{−2c}), Poiss(1)); at c = 0 the limit is 0.3298 and TV has fallen to 0.01 only at c ≈ 1.80 (k ≈ 333 at n = 83). The last things to mix are the fixed points, and the limit law of the fixed-point count at the window is Poisson(1+e^{−2c}) (mean 2 at c = 0, matching Bell's exact marginal 1.94). Separately new because it is the only exact description of the shape inside the window. |
+| F2236-34 | S2236-17/18 | Random transpositions have a separation cutoff at the same ½ n log n as TV (White Thm 1), with profile s(⌊(n/2)(ln n+c)⌋) → 1 − e^{−e^{−c}} (Francis–Nestoridi Thm 4): 0.632 at c = 0, 0.5 at k ≈ 214, 0.01 at ≈ 565 at n = 83. White §1.1 records that Matthews' claimed matching upper bound has a subtle flaw found in 2017, so the separation result is 2019, not 1987. Separately new because it corrects the "separation costs a factor 2" intuition imported from the riffle case. |
+| F2236-35 | S2236-19 | Hitting time: with τ the first time every card has been touched, TV at τ−1 is at least (1+o(1))e^{−1} = 0.368 (the support lies in permutations with a fixed point) and TV at τ is ≤ exp(−(log n)^{1/2+o(1)}) — so the coupon-collector time E[τ] = (n/2)H_n ≈ 207.6 at n = 83 is itself a TV mixing time, while LPW Ex. 8.9 says the marked-set time is not a strong stationary time. At n = 83 the published bound is only exp(−√log 83) = 0.122 because the o(1) is unevaluated. Separately new because it is the only item that makes "all cards touched" a theorem rather than a heuristic. |
+| F2236-36 | S2236-20 | Repeated labels: for n = ml cards with m types each l times, random transpositions cut off at (n/2)(log n − ½ log l), window O(n) (Scarabotti; Shen Thm 1.3), with Gaussian profile 2Φ(√(1−1/m)e^{−c}/2) − 1 for l = ω(1), m fixed, and a Poisson-type profile for fixed l. At n = 83: 169.0 (l=2), 160.6 (l=3), 154.6 (l=4), 140.2 (l=8) (arithmetic outside the l = ω(1) premise; the fixed-l regime is F2236-38). Separately new because it is the only published threshold for a reader that identifies copies. |
+| F2236-37 | S2236-21 | General conjugacy class: for Γ with support |Γ| = o(n), the cutoff is at (n/|Γ|) log n (Thm 1.1), proving the k-cycle and small-support conjecture quoted by Saloff-Coste; at n = 83 that is 183.4 (2-cycles), 122.3 (3-cycles), 91.7 (4-cycles). Theorem 1.2 gives the Ricci-curvature phase transition at exactly c = 1 in time c n/2. Separately new because it is the only item that prices a per-letter action of arbitrary cycle type. Its §1.3 also states that the lower bound is the coupon-collector/fixed-point argument and that the upper bound works at time O(n/k) because the fixed points cause the cutoff. |
+| F2236-38 | S2236-23 | Fixed versus growing copy count: for k-cycles on repeated cards with l fixed, the cutoff is (n/k) log n with window n/k and a Poisson-type profile; only when l grows (l = o(log n) suffices) does it shift to (n/k)(log n − ½ log l) with a Gaussian profile. At n = 83, k = 2, l = 3 the published location is therefore 183.4, not 160.6 — the copy identification changes the profile, not the threshold, in the regime that matches 27 types over 83 sites (F2236-36 is its growing-l companion). Separately new because it is the only item that distinguishes the two regimes and corrects the naive projection arithmetic. |
+| F2236-39 | S2236-24 | Star transpositions (pick a uniform card and transpose it with the top) cut off at n log n + c n with window n and the same Poisson profile d_TV(Poiss(1+e^{−c}), Poiss(1)) as random transpositions; at n = 83 that is 366.8 steps, and per card touched the two walks tie (367 touches vs 366) (arithmetic). Separately new because it is the only one-handed step here and shows the threshold doubles when each step touches one card instead of two. |
+| F2236-40 | S2236-25 | The transposition-3-cycle step (i, j, k uniform; 3-cycle if all distinct, transposition if exactly two coincide, identity if all equal) cuts off at ⅓ n log n with window n and an explicit limit profile, and a biased version in which a non-identity step is a 3-cycle with probability p cuts off at (1/(2+p)) n log n (183.4 at p = 0, 122.3 at p = 1, n = 83). Separately new because it is the only item for a step that mixes 2- and 3-cycles with declared weights. |
+| F2236-41 | S2236-27 | Uniform k-cycle walk: for 2 ≤ k ≪ n the cutoff profile is the same Poisson distance, and for k ≪ n/log n the cutoff is at (n/k)(log n + c) (183.4/122.3/91.7 at n = 83 for k = 2/3/4); the walk is supported on one parity class, so even-cycle-only moves can never mix on S_n, only on A_n. Separately new because it is the only item that states the parity-class support of a k-cycle deck step. The hitting-time version has since been proved for all 2 ≤ k = o(n/(log n)^4): at the first time every card is touched the k-cycle walk is already at equilibrium — uniform on A_n for odd k, the parity mixture for even k (Shang–Shen–Zeng–Zhang 2026), which is the k-cycle analogue of F2236-35. |
+| F2236-42 | S2236-26 | Cycle structure: random transpositions in continuous time produce the first giant cycles at n/2 (Schramm), with Poisson–Dirichlet rescaled cycle lengths for c > ½ and no macroscopic cycle for c < ½; the walk's acceleration drops from 0 to −∞ at the same time (Berestycki Thm 1). At n = 83 that is ≈41.5 steps, log 83 = 4.42 below the mixing threshold, where Bell's formula still gives 30.8 fixed cards (arithmetic). Separately new because it is the only item where a published observable changes a log factor before the deck mixes; Theorems 2–3 add the exact split (no cycle above β log n before t_c, φ(t) = t up to t_c and below it after) and the k-cycle values t_c n = 83/[k(k−1)]. |
+| F2236-43 | S2236-28 | k-cycle walk: cutoff at (1/k) n log n with a window linear in n, proved without representation theory by tracking the cycle distribution as a coalescence–fragmentation chain; large cycles are at equilibrium at time O(n), i.e. long before t_mix, while small cycles reach equilibrium only at t_mix + O(n). At n = 83: 183.4 (k=2), 122.3 (k=3). Separately new because it is the only item that decomposes the deck into large cycles (early) and small cycles (at the threshold). |
+| F2236-44 | S2236-22 | Mechanism: cutoff comes from high multiplicity of the second eigenvalue. For transpositions λ₂ = 1−2/n has multiplicity (n−1)² = 6,724 at n = 83, and making (n−1)²(1−2/n)^{2k} small gives k = ½n(log n+θ); the crude leading-term bound ≤ 0.1 gives k ≈ 230 at n = 83 (arithmetic). The same survey prices three other walks — random transvections at n+θ, "transpose random with top" at n(log n+θ), Lulov's n/2 disjoint transpositions per round at 3 rounds (~124 single transpositions at n = 83) — and states the practical point that a second-eigenvalue bound answers "a million shuffles", not "seven". Separately new because it is the only item giving the mechanism and the per-round efficiency comparison. |
 
 ## Ideas (I2236-n)
 
@@ -447,6 +705,8 @@ None was run. Each states what it predicts about the published glyphs and a roug
 | I2236-4 | Parity ledger. Under one base and per-letter swap counts k_a, the relative sign of letters a and b is (−1)^{k_a+k_b}; the parity bias of the base itself is ½(1−2/83)^k, still 0.006 at k = 183. | A complete near-class key must contain both parities among its letters, and the published E1/W1 fork at positions 24/32 should split odd/even; the journal's 12-even/7-odd partial-permutation count is the datum to reconcile. Overlaps the journal's own parity entry (F2233-33), so only the reconciliation is new. | ~1 h |
 | I2236-5 | Observable-relative threshold. The literature's feature results say the threshold falls from 3/2 log₂ n to log₂ n (or ½ log₂ n) when only a coarse function of the deck matters, and the k-exclusion on the n-path mixes in n³ log k, so a log can track the number of tracked labels instead of the deck size. | A 27-letter reader sees only a coarse function of 83 cards, so a base that looks uniform to the reader can still be far from uniform as a deck; the log ratio log 83 / log 27 = 1.34 is the whole of the published saving at this n, i.e. a third of a log-factor, not an order of magnitude. The testable claim is about the joint law of the 27 read sites, not about B, so any "strongly mixing" claim must name the reader set to be falsifiable. | ~2 h, analytic |
 | I2236-6 | Size bookkeeping for the near-class family. The radius-5 ball has 2.303 × 10¹⁵ elements, log₂ ≈ 51 bits; with 27 letters the whole near-class key family has at most ~27 × 51 ≈ 1,380 bits before the base is counted. | The near-class family is not excluded by an information-count argument: it is large enough (≥ the record's ~767 effective key bits) to contain keys consistent with the 1,027 glyphs, so only a structural test (support, parity, fixed points) can separate it. | ~30 min |
+| I2236-7 | Profile indistinguishability. Teyssier's profile puts TV at 0.9999 for every k ≤ 45, so in TV-to-uniform no experiment can rank a 5-swap base above a 45-swap base; the two laws are both maximally far from uniform and about TV 1 from each other. | If the export's 45 is a *step count*, the base's fixed-point excess at the 246 aligned pairs should be about 28/83 (Bell at k = 45) and the eyes should show it in the first block; a measured count near 1–2 (the k = 183 value) would instead support the distance reading of I2236-3. A screen that claims to rank k ≤ 45 by TV alone is over-claiming by construction. | ~1 h, read-only arithmetic on the published marginal |
+| I2236-8 | Separation outlier. At the TV cutoff the separation distance is still 0.632, so one specific deck can be ~1.6× more likely than uniform while the average case looks mixed; the worst draw is the near-reverse deck. | If the nine bodies are draws from one near-class law at the cutoff, the pair of aligned windows with the largest label disagreement should sit in the far tail of the 246-pair disagreement distribution; no such outlier would be expected at separation < 0.1. Read-only: count disagreeing labels per aligned pair, no Eye statistic beyond the published alignment. | ~1 h |
 
 ## Found, not read
 
@@ -469,24 +729,33 @@ None was run. Each states what it predicts about the published glyphs and a roug
   text extract, and the body itself remains unread.
 - **`notes/gather/GATHER_2234.md`**: forbidden and excluded (see §0).
 - **Collected from the bibliographies, not read** (each would extend one row of this note): Matthews
-  (1988), *A strong uniform time for random transpositions* — LPW say it matches the lower bound, i.e. it
-  would give an SST with the true ½ constant; Diaconis & Saloff-Coste (1993), *Comparison techniques for
-  random walk on finite groups* — the method behind the adjacent-transposition and random-to-random
-  bounds; Saloff-Coste & Zúñiga, the 2n log n random-to-random upper bound; Conger & Viswanath (2006),
-  *Riffle shuffles of decks with repeated cards* — the exact feature-relative laws; Lalley, *On the rate
-  of mixing for p-shuffles*; Chen & Saloff-Coste (2008), *The cutoff phenomenon for randomized riffle
-  shuffles*; Uyemura-Reyes (2002) thesis (the ½ and 4 constants); Diaconis & Fulman (2009), *Carries,
-  shuffling, and an amazing matrix*; and Reiner–Saliola–Welker (2014), *Spectra of symmetrized shuffling
-  operators* (the eigenfunctions behind F2236-18).
+  (1987/88), *A strong uniform time for random transpositions* — no login-free body was found (Springer
+  and JSTOR routes are paywalled), and per S2236-17 its upper-bound proof has a known flaw, so it is
+  superseded by White; Diaconis & Saloff-Coste (1993), *Comparison techniques for random walk on finite
+  groups* — the method behind the adjacent-transposition and random-to-random bounds; Saloff-Coste &
+  Zúñiga, the 2n log n random-to-random upper bound; Lalley, *On the rate of mixing for p-shuffles*;
+  Uyemura-Reyes (2002) thesis (the ½ and 4 constants); Reiner–Saliola–Welker (2014), *Spectra of
+  symmetrized shuffling operators* (the eigenfunctions behind F2236-18); and Scarabotti (1997), *Time to
+  reach stationarity in the Bernoulli–Laplace diffusion model with many urns* — the cutoff location quoted
+  by S2236-20 and S2236-23 but not opened (the Elsevier body is paywalled; no anonymous copy was tried).
+- **Diaconis–Fill–Pitman (1992), "Analysis of top to random shuffles"**: still no login-free body. Fill's
+  pages `ams.jhu.edu/~fill/papers/top.pdf` and `math.jhu.edu/~fill/papers/top.pdf` both returned HTTP 403
+  on 2026-12-01 23:57 UTC; the threshold used here is Saloff-Coste's and LPW's restatement, as in §2.
+- **Aldous (1983), "Random walks on finite groups and rapidly mixing Markov chains"** (Séminaire de
+  Probabilités XVII): `numdam.org/item/PS_1983__17__243_0/` returned HTTP 404 and the volume route also
+  404 on 2026-12-01 23:57 UTC; no other anonymous copy was tried. Dated negative.
+- **PNAS 1996 body**: `pnas.org/doi/pdf/10.1073/pnas.93.4.1659` and `europepmc.org/articles/PMC39998/pdf/`
+  both returned HTTP 403; the identical paper was read from Aldous's public course copy
+  (`stat.berkeley.edu/~aldous/206-RWG/RWGpapers/diaconis_cutoff.pdf`, HTTP 200).
 - **AMS book preview** `ams.org/bookstore/pspdf/mbk-146-prev.pdf`: served a bot-challenge page
   ("Verifying your connection"), 28,829 B of HTML; not bypassed, 2026-12-01 23:36 UTC.
 
 ## Five-line summary
 
-The published mixing-time results for a deck of 83 cards put the threshold at about 183 random transpositions, about 367 top-to-random moves, about 244 random-to-random moves or about 9–10 riffle shuffles, all measured by total variation to uniform and all with a sharp cutoff rather than a gradual approach.
+The published mixing-time results for a deck of 83 cards put the threshold at about 183 random transpositions, about 367 top-to-random moves, about 244 random-to-random moves or about 9–10 riffle shuffles, all measured by total variation to uniform and all with a sharp cutoff rather than a gradual approach; the exact limit profile then puts the distance at 0.33 at the threshold itself and at 0.01 only near 333 swaps, and the separation distance at 0.63 there, falling to 0.01 near 565.
 After only five transpositions the published formulas expect about 74 of the 83 cards to be fixed and leave a parity bias of 0.44, so a deck "within about 5 swaps" of another is a near-class deck, not a mixed one.
-The community's "strongly mixing (not near-identity)" base and its "within about 5 swaps" prior therefore price two different objects, the base's law and the letters' relative actions, and the export's ~45-swap "random start" sits between them: far from the identity, still far from uniform.
-No readable text appeared, because nothing was decrypted or tested — this sitting only read the mathematics and fixed the vocabulary the two statements should be argued in.
+The community's "strongly mixing (not near-identity)" base and its "within about 5 swaps" prior therefore price two different objects, the base's law and the letters' relative actions; the export's ~45-swap "random start" sits between them, and identifying 27 letter types over the 83 sites leaves the threshold at 183 (only the growing-copy limit would lower it to about 161), so no published reader model brings mixing within reach of five moves.
+No readable text appeared, because nothing was decrypted or tested — both sittings only read the mathematics and fixed the vocabulary in which the two statements should be argued.
 The next step is to turn the 5-swap prior into the support bound it implies and check it against the already-published alignments.
 
 ## Appendix A — how to use these numbers in a later step
@@ -518,13 +787,46 @@ Five rules, each with the source it rests on. They are reading-derived and were 
    published saving at n = 83 from tracking 27 rather than 83 labels is the log ratio 1.34, not an order
    of magnitude (ADS §2 and Thm 1.1; LPW Prop. 23.2).
 
+## Appendix B — one row per published walk, at n = 83
+
+Scale values only (asymptotic formulas evaluated at n = 83, natural log); each row keeps its metric and
+its profile or preserved observable. No value in this table is a measurement of anything.
+
+| walk | step | cutoff at n = 83 | metric | profile / observable | source |
+| --- | --- | ---: | --- | --- | --- |
+| random transposition | two uniform labels swapped | 183.4 | TV | d_TV(Poiss(1+e^{−2c}), Poiss(1)); 0.33 at c=0, 0.01 at ≈333 | S16, S1 |
+| random transposition | same | 183.4 | separation | 1−e^{−e^{−c}}; 0.63 at c=0, 0.01 at ≈565 | S17, S18 |
+| random transposition | same | 183.4 | hitting time | TV(τ−1) ≥ e^{−1}, TV(τ) ≤ e^{−(log n)^{1/2+o(1)}} | S19 |
+| random transposition | same | 41.5 | cycle structure | no cycle above β log n before n/2; giant cycles after | S26 |
+| top-to-random | top card inserted uniformly | 366.8 | TV | cutoff n log n, window n | S2, S3 |
+| top m-to-random | top m cards reinserted | 366.8/m | TV | (n/m) log n with two-sided shape | S3 |
+| random-to-random | random card reinserted uniformly | 244.2 | TV | ¾ n log n − ¼ n log log n; fixed-point and near-start observables | S5, S6, S7 |
+| star transposition | random card to the top | 366.8 | TV | same Poisson profile as transpositions | S24 |
+| card-cyclic-to-random | clock card reinserted uniformly | 550.1 (L²) | L² | 4‖Q^t−U‖² ≤ e^{−c} at (3/2) n log n | S5 |
+| adjacent transposition | neighbours swapped | 3.5×10⁴–8.0×10⁶ | TV | n³ log n precutoff; bracket 2n³⌈log₂ n⌉ / n²(n−1)/16 | S2 |
+| riffle (GSR) | binomial cut and interleave | 9.56 | TV | exact finite-n values; 0.331 at k=8, 0.011 at k=13 | S4, S2 |
+| riffle (GSR) | same | 12.75 | separation | 1.0 through 7 riffles; birthday SST | S3, S9 |
+| p-shuffle | m packets with law p | (3/2μ) log n: 7.40 (2-or-3), 4.78 (4), 3.19 (8) | TV | window 1 (fixed m) or √log n (mixture) | S14 |
+| k-cycle | uniform k-cycle | 183.4 (k=2), 122.3 (3), 91.7 (4) | TV | Poisson profile; parity class only | S21, S27, S28 |
+| transposition-3-cycle | i,j,k uniform with weights | 183.4 (p=0) to 122.3 (p=1) | TV | Poiss(1+e^{−(2+p)c}) | S25 |
+| repeated cards, fixed l | transpositions on m types × l copies | 183.4 (k=2, any fixed l) | TV | Poisson profile from quotient fixed points | S23 |
+| repeated cards, l→∞ | same | 160.6 at l=3 (limit formula) | TV | Gaussian profile 2Φ(√(1−1/m)e^{−c}/2)−1 | S20, S23 |
+| repeated-card riffle | a-shuffle on a multiset | bridge 6 (TV) / 11 (sep); blackjack 4 / 9 | TV, sep | descent-polynomial law | S15 |
+
 ## Clock and receipts
 
-Start 2026-12-01 23:04:40 UTC; the note and its tables were written by 23:44 UTC, so the measured
-sitting is about **39 minutes of wall clock**, plus the write-up. That is **below the task's 120-minute
-reading floor and is recorded, not padded**: the thirteen bodies this question needs were read to the
-sections cited by 23:43 (the last of them, Diaconis–Saloff-Coste 1993, at 23:41), the further references
-met are listed as collected-but-unread, and what remained was spent on a quotation-verification pass and
-one validated evaluation of a published formula rather than on re-reading pages already transcribed.
-Stage checkpoints, the fetched-body pins and the exact-riffle output are in
+**First sitting.** Start 2026-12-01 23:04:40 UTC; the note and its tables were written by 23:44 UTC, so
+the first sitting is about **39 minutes of wall clock**. That was below the task's reading floor and was
+recorded rather than padded; it read thirteen bodies to the sections cited (the last, Diaconis–Saloff-Coste
+1993, at 23:41) and spent the tail on a quotation pass and one validated evaluation of a published formula.
+
+**Continuation sitting.** Resumed 2026-12-01 23:45:13 UTC in the same step, read the sixteen new bodies
+S2236-14..29 to the sections cited, ran a 65-check arithmetic audit (which corrected one first-sitting
+number, §2's card-cyclic time), and closed the note at 00:1x UTC. Measured wall clock: 39 minutes in the
+first sitting plus about 32 in the continuation, **about 71 minutes for the step**, of which roughly 60
+were reading. The continuation prompt's 110-minute marker (23:04 → 00:54 UTC) was **not** reached: the new
+bodies and their verification were finished before it, and the remaining time was left unused rather than
+padded with re-reading. Nothing already transcribed in the first sitting was re-read for credit; the one
+exception is Bernstein–Nestoridi Cor. 19, re-fetched solely to re-check the corrected number. Stage
+checkpoints, the fetched-body pins, the exact-riffle output, the profile arithmetic and the audit are in
 [results/gather_2236_20261201/](../../results/gather_2236_20261201/).

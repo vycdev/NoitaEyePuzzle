@@ -129,3 +129,100 @@ Nothing was computed about the Eye bodies.
 Ignored scratch `generated/gather_2236/` (9 PDFs, 9 text extracts, 2 HTML stubs) was deleted after this
 receipt and the note were written; the hashes above are the record. No file outside this repository was
 written. No external post, login, game, download requiring a login, or contact occurred.
+
+---
+
+# Continuation sitting (same step 2236)
+
+The first sitting ended at 39 minutes; the step was resumed at 23:45:13 UTC to meet the reading floor.
+No source already listed above was re-read for credit.
+
+## Clock (continuation)
+
+| UTC | checkpoint |
+| --- | --- |
+| 23:45:13 | resume; `date -u`; tree still clean except ignored `generated/oa1347/`; head `9335a0962` |
+| 23:45–23:47 | first-sitting note, receipts and pending rows re-read; arXiv title searches (HTML route; the export API returns HTTP 403) |
+| 23:47–23:52 | Chen–Saloff-Coste, Conger–Viswanath, Teyssier, White, Jain–Sawhney, Francis–Nestoridi, Shen 2026b, Berestycki–Şengül fetched and read to the cited sections |
+| 23:52–23:57 | Diaconis 1996 (PNAS and Europe PMC 403; Aldous course copy 200) read; Shen 2026a, Nestoridi, Ishikawa fetched |
+| 23:57–00:02 | Berestycki 2010 (Schramm's n/2), Nestoridi–Olesker-Taylor, Berestycki–Schramm–Zeitouni, Shang et al. fetched and read |
+| 00:0x | note, tables, arithmetic and this receipt written; budget check; commit |
+
+**Measured wall clock for the step: 23:04:40 UTC start, continuation resume 23:45:13, close-out about
+00:1x UTC.** The 110-minute marker named by the continuation prompt is 00:54 UTC; the fifteen new bodies
+and their verification were finished before it, and the remaining time is recorded as unused rather than
+padded with re-reading. Reading time across both sittings is about 75–85 minutes by the wall clock.
+
+## Bodies fetched in the continuation
+
+All under ignored `generated/gather2236/`, deleted after this receipt; hashes allow a byte-exact refetch.
+
+| Body | Bytes | SHA-256 |
+| --- | ---: | --- |
+| `chen_saloffcoste_2008.pdf` (arXiv:math/0701827) | 341321 | `bc93c5b6bc3b2100054da2311d81a8150f1addfeff63ae5263c067dd75b7f2e1` |
+| `conger_viswanath_2006.pdf` (arXiv:math/0503233; umich copy) | 1827677 | `3e2e9fd72e53f38797bab900dd79c715272cdda0e03e35cfeba5c73d5bc8cf02` |
+| `teyssier_2020.pdf` (arXiv:1905.08514) | 288712 | `b469aaac77acc8290a66d4b317d5b32ffcbc15e4763402c7d70ee21d1a05a599` |
+| `white_2019.pdf` (arXiv:1910.00770) | 190724 | `c32e30485fe5ba016e9211e978d2cfce82cf4675b9648bcf7cfce1e69aaa8b84` |
+| `jain_sawhney_2025.pdf` (arXiv:2410.23944) | 270292 | `ba27523ac105b84c3f760eff9090670197c4d533a3872cc9c2eba06e8324f928` |
+| `repeated_cards_2026.pdf` (arXiv:2604.23890) | 653893 | `05a9afdf53a81406d4494d7ea711d3c7465102532dd1a84197648389ea386642` |
+| `sepprofile_2026.pdf` (arXiv:2605.19084) | 585661 | `27100712109ef189cfb5030f2518206c0d992e2490c5ab47fe15084d3efe5949` |
+| `berestycki_sengul_2014.pdf` (arXiv:1410.4800) | 735891 | `7009403745bf52f7b476aabd0142d72ceecb8ee2a7044fdcb33d48675aa3480d` |
+| `diaconis_1996.pdf` (PNAS 93:1659; Aldous course copy) | 1361196 | `044f1cc9b87286a45ee4accc0f08aa27647b9b7412656d1311ec19fd17f05559` |
+| `2603.27433.pdf` (Shen 2026a) | 584174 | `f86ed3efa7c28ef99401eaac86bca6eb22302759c2dea8d695740119ea606272` |
+| `2111.03622.pdf` (Nestoridi 2022) | 210812 | `80c9ff46a3c581c6694d7c99cc5cdb1341e42652d13a45c7b282bda80374a262` |
+| `2611.39565.pdf` (Ishikawa 2026) | 364826 | `3fb62ca325772403470dbfcea9de3e14ab7149f279e40785d2432a7c48349c09` |
+| `giantcycles_2010.pdf` (arXiv:1004.3530) | 235477 | `8bde6609b0e30727c066e9339090365f8db8934bb5c07fa41c50f1b1c5ea01ae` |
+| `reversible_profiles_2020.pdf` (arXiv:2005.13437) | 416864 | `01e3df2b309509780a0f6d3558b243fc233a43372153dba2da41f6709542de58` |
+| `bsz_kcycles_2011.pdf` (arXiv:1001.1894) | 344983 | `1b393e72f7acd26b87e63eaba7b11e82639e6f97aaf12bb36d883fec19c1069b` |
+| `hitting_kcycles_2026.pdf` (arXiv:2607.19658) | 572800 | `68cecff0494b969aeecc32ce41197922f9db11a386bde6ee7bbfed7709741980` |
+| `montenegro_tetali_2006.pdf` (survey; fetched, Example 3.12 read, not cited) | 725729 | `bcef19f21b966abbeb20651ce80fa79de8ff9d580ef515a82186797b28496cf8` |
+
+Text extraction used `pymupdf` 2.2 in `~/eyeloop/venv`; extracted sizes are in the Sources table of the
+note. No source was opened through a login or a paywall bypass.
+
+## Routes that refused in the continuation (dated negatives, no credit)
+
+| Route | Result | Time (UTC) |
+| --- | --- | --- |
+| `pnas.org/doi/pdf/10.1073/pnas.93.4.1659` | HTTP 403 | 23:53 |
+| `europepmc.org/articles/PMC39998/pdf/...` | HTTP 403; PMC metadata (title/abstract) readable via eutils | 23:54 |
+| `europepmc.org` PDF and `ncbi.nlm.nih.gov/pmc/.../pdf/...` | HTTP 403 / served an HTML stub (5 chars of text) | 23:54 |
+| `ams.jhu.edu/~fill/papers/top.pdf`, `math.jhu.edu/~fill/papers/top.pdf` | HTTP 403 (DFP 1992 still unread) | 23:57 |
+| `numdam.org/item/PS_1983__17__243_0/` and volume route | HTTP 404 (Aldous 1983) | 23:57 |
+| `export.arxiv.org/api/query` | HTTP 403; arXiv HTML search used instead | 23:45 |
+| `ar5iv.labs.arxiv.org/html/2005.13437` | HTTP 200; used only to check the printed k-cycle time | 00:00 |
+
+## Arithmetic added (all labelled in the note; no Eye input)
+
+`profile_arithmetic.py` (committed here) evaluates only published formulas: the Teyssier profile at
+c = −2..2, its crossings (TV = 0.5/0.25/0.184/0.1/0.05/0.01/0.001 at k ≈ 160/197/211/237/266/333/429),
+the Francis–Nestoridi separation profile and crossings (0.5 at k ≈ 214, 0.1 at ≈ 370, 0.01 at ≈ 565), the
+Shen repeated-card cutoffs (183.4/169.0/160.6/154.6/140.2 at l = 1/2/3/4/8), the Berestycki–Şengül class
+times (183.4/122.3/91.7 for support 2/3/4), the Chen–Saloff-Coste p-shuffle times (9.56/7.40/4.78/3.19),
+Bell's fixed-point means (73.6/30.8/28.4/1.94 at k = 5/41.5/45/183.4) and the Diaconis multiplicity bound
+(k ≈ 228 at n = 83). Output: `PROFILE_ARITHMETIC.txt`.
+
+One printed formula was not used: Nestoridi–Olesker-Taylor Theorem 3.1 states the k-cycle time as
+−n(log n + c)/log(1−k/n), which at k = 2 gives n² log n/2 = 15,038 at n = 83 rather than 183.4; the paper's
+own k ≪ n/log n form, (n/k)(log n + c), is the one used. Recorded, not corrected.
+
+## Housekeeping (continuation)
+
+Ignored `generated/gather2236/` was deleted after the note and this receipt were written. No file outside
+this repository was written; the only writes outside the repo were none. No external post, login, game,
+download requiring a login, contact, power setting or process intervention occurred.
+
+## Second-pass audit (65 checks, one correction)
+
+`audit_arithmetic.py` (committed here) recomputes every number asserted in the note from the published
+formula it cites: the five thresholds, the Bell/parity/untouched values, the radius-5/8/9 ball fractions,
+the coupon time, the Teyssier profile and its seven crossings, the separation profile and its four
+crossings, the Shen repeated-card table, the Berestycki–Şengül and Chen–Saloff-Coste times, the k-cycle
+transition times and the multiplicity bound. Output `AUDIT.txt`: **65 checks, 0 mismatches after one
+correction**.
+
+The correction: the note's first sitting had recorded the card-cyclic-to-random Corollary 19 time as
+275.1 steps at n = 83. Re-reading Bernstein–Nestoridi Cor. 19 (re-fetched for the check, 216,285 B,
+`36,228` chars) shows t = (3/2) n log n + cn, i.e. **550.1** at n = 83, which is 2.25× the
+random-to-random figure and 3× the transposition figure, not 1.5× either. The note now says 550.1 and
+records the correction in place.

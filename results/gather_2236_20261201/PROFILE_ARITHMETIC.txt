@@ -1,0 +1,74 @@
+n = 83   log n = 4.418841
+
+Teyssier (2020) Thm 1.1: TV -> d_TV(Poisson(1+e^{-2c}), Poisson(1))
+  c= -2.0  k=   17.4  TV=1.0000
+  c= -1.5  k=   58.9  TV=0.9998
+  c= -1.0  k=  100.4  TV=0.9485
+  c= -0.5  k=  141.9  TV=0.6373
+  c=  0.0  k=  183.4  TV=0.3298
+  c=  0.5  k=  224.9  TV=0.1328
+  c=  1.0  k=  266.4  TV=0.0496
+  c=  1.5  k=  307.9  TV=0.0183
+  c=  2.0  k=  349.4  TV=0.0067
+
+Francis-Nestoridi (2026) Thm 4: separation -> 1 - exp(-exp(-c))
+  c= -2.0  k=   17.4  sep=0.9994
+  c= -1.0  k=  100.4  sep=0.9340
+  c=  0.0  k=  183.4  sep=0.6321
+  c=  1.0  k=  266.4  sep=0.3078
+  c=  2.0  k=  349.4  sep=0.1266
+
+Shen (2026) Thm 1.3: cutoff at (n/2)(log n - 0.5 log l), n = m l
+  l=1 m=83.00  t= 183.38
+  l=2 m=41.50  t= 169.00
+  l=3 m=27.67  t= 160.59
+  l=4 m=20.75  t= 154.62
+  l=8 m=10.38  t= 140.23
+  (l = 1 is the distinct-card case; Thm 1.3 assumes l = omega(1))
+
+Shen Thm 1.3 Gaussian profile 2*Phi(sqrt(1-1/m)e^{-c}/2)-1, m=27.67
+  c= -1.0  TV=0.8177
+  c=  0.0  TV=0.3763
+  c=  1.0  TV=0.1432
+
+Berestycki-Sengul (2014) Thm 1.1: cutoff (n/|Gamma|) log n, |Gamma| = support
+  support=2  t= 183.38
+  support=3  t= 122.25
+  support=4  t=  91.69
+
+Chen-Saloff-Coste (2008) Thm 1.4: p-shuffle cutoff (3 log n)/(2 mu), mu=E log X
+  GSR            mu=0.6931  t= 9.563
+  p(2)=p(3)=1/2  mu=0.8959  t= 7.399
+  4-shuffle      mu=1.3863  t= 4.781
+  8-shuffle      mu=2.0794  t= 3.188
+
+Jain-Sawhney (2025) Thm 1.1: TV at tau <= exp(-(log n)^(1/2+o(1)))
+  n=83: exp(-sqrt(log n)) = 0.1222 (the o(1) is not evaluated)
+
+Diaconis-Shahshahani / White baseline: 0.5 n log n = 183.381885
+
+Teyssier profile crossings (bisection on c, limit profile only):
+  TV=0.500 at c=-0.286  k=159.6
+  TV=0.250 at c=+0.161  k=196.8
+  TV=0.184 at c=+0.329  k=210.7
+  TV=0.100 at c=+0.646  k=237.0
+  TV=0.050 at c=+0.996  k=266.1
+  TV=0.010 at c=+1.803  k=333.0
+  TV=0.001 at c=+2.954  k=428.6
+
+expected untouched cards n*exp(-2k/n): k=5 73.58 ; k=45 28.06 ; k=183.4 1.00 ; k=322 0.0354
+separation crossings:
+  sep=0.50 at c=-0.367 k=153.0
+  sep=0.10 at c=-2.250 k=-3.4
+  sep=0.01 at c=-4.600 k=-198.4
+
+CORRECTION to the separation crossings above (sign error in the previous block):
+  sep=0.50 at c=+0.367  k=213.8
+  sep=0.25 at c=+1.246  k=286.8
+  sep=0.10 at c=+2.250  k=370.2
+  sep=0.01 at c=+4.600  k=565.2
+k=5.0  E[fixed]=73.585  P(card1 fixed)=0.8866  parity bias=0.4426
+k=41.5  E[fixed]=30.799  P(card1 fixed)=0.3711  parity bias=0.1817
+k=45.0  E[fixed]=28.361  P(card1 fixed)=0.3417  parity bias=0.1668
+k=183.4  E[fixed]=1.936  P(card1 fixed)=0.0233  parity bias=0.0057
+ratio mixing/giant-cycle = log 83 = 4.419
