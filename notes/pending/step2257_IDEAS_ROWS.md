@@ -106,3 +106,14 @@ read here are on *key-driven* machines whose alphabets are shifted copies of one
 device (Wheatstone, §60) is printed without an attack, and the 1977 diagnosis explains why (isomorphs at "no consistent
 factorable interval", κ inapplicable). So even the "isomorphism/Friedman" third of the row should be read as a statement
 about key-driven cyclic progressions, not about a plaintext-driven or aperiodic one.
+
+## Session 5 closeout (15:34–15:44 UTC, same step)
+
+No new source row was added and no further idea is proposed: the fifth session spent its reading window on the modern
+isomorph-statistics corner, and every route (HAL, arXiv, OpenAlex, Semantic Scholar, Cryptocellar's index) answered
+empty, an error, or only material already read; the route list is in `results/gather_2257_20261202/ROUTE_NEGATIVES_SESSION5.md`.
+The whole step therefore stands at 18 unrun rows above and the wording corrections to F2228-23 already stated, of which
+the decisive one is that the isomorph and Friedman thirds should be read as attacks on *key-driven cyclic* progressions
+whose alphabets are shifted copies of one component, not on a plaintext-driven or aperiodic system. Reading closed at
+15:44 UTC, reaching the continuation's 110-minute mark while leaving the 120-minute reading floor unmet; nothing was
+generated, fitted, scored or run, and no readable text appeared.

@@ -66,6 +66,8 @@ and "Found, not read"): the Italian and English Saccos, Konheim, Marks, Schmeh, 
 Cryptanalytics* III, the 1943 extension text whose OCR lacks the chapter, and the one open-access modern paper, which
 served a Cloudflare page. Padding the clock with chapters that decide no named property would break the one-passage-one-
 point rule rather than meet the floor, so the shortfall is reported instead. The 3-hour hard limit was never approached.
+*(Written at the close of session 2. Sessions 3–5 continued in this same note; the continuation's 110-minute wall-clock
+mark was then reached at 15:44 UTC, while the 120-minute reading floor was not — see the Session 5 closeout at the end.)*
 
 ## Stage 1 · Screen, before counting
 
@@ -1016,3 +1018,51 @@ discarded). Nothing was generated, fitted, scored or run, no readable text or ke
 83, at 1,027, at the window lengths or at the panel counts. The next useful reading is the Kryha cryptanalysis still
 behind paywalls (Konheim, Eurocrypt 82; Marks, *Cryptologia* 2011), which is the only place that would say whether a
 modern computational attack handles an unknown screw pattern.
+
+## Session 5 · closeout, 15:34–15:4x UTC (the 110-minute mark)
+
+Fifth session, resumed after a session that ended early. Nothing above was re-read. `date -u` stamps: 15:34:53 (resume),
+15:36:41, 15:37:14, 15:37:38, 15:44:0x (reading close), 15:4x (writing close). The session's work was confined to the one
+corner lane 2's state file still names — modern isomorph-statistics tools — and every route tried answered empty, an
+error, or only material already in the note. No new body was served, so **no source row and no counted information item
+was added**; the step's counted tables stand as they are.
+
+Routes tried, 2026-12-02, none bypassed:
+
+- **HAL open archive, API** — `title_t:"Josse"` returned 31 records, all about the printer Josse Bade and none about
+  Major Josse's cipher; `authFullName_t:"Lasry"` returned ten unrelated theses and papers. The open-access copy of Lasry
+  2023 that the publisher's Cloudflare page hid is not deposited there.
+- **arXiv API** — `abs:"isomorph" AND abs:"cipher"` returned an HTML 403 stub rather than an Atom feed, the second
+  consecutive failure on this endpoint, so no listing was read.
+- **OpenAlex works search** for "isomorphs cryptanalysis" returned no usable JSON body.
+- **Semantic Scholar graph API** returned HTTP 429 ("Too Many Requests") at the shared address.
+- **Cryptocellar's Kryha index** (the mirror that served Hitt's and the 1942 Navy paper) links only those documents,
+  the Q.E.D. article, the patents and the photographs — all already read here — so the promised 1931 Navy *Initial
+  Solution* brochure is not on that route either.
+- **A residual file already in `generated/gather_2257/`** (`advmil.txt`, an Army extension-course text running past
+  printed p. 691) was checked for a progressive chapter: one occurrence of the word, in an unrelated sentence about
+  "progressing through more complex types". Not a body on this line; not counted.
+
+**Clock, whole step.** The step began at **13:54:58 UTC** and its reading closed at **15:44 UTC**, so the continuation's
+110-minute wall-clock mark was reached; the Mac never sleeps and no interval was idle by intent. Measured totals across
+the five sessions: **about 63 minutes reading, about 46 minutes writing**, the remainder screen, fetch, route queries and
+checks — roughly 110 minutes of the 180-minute hard limit. **The 120-minute reading floor was still not reached**, and
+the reason is now fully itemised: every unread body on the line was either refused at the provider (Sacco's manual in all
+editions and languages; Konheim; Marks; Schmeh; Deavours; Candela 1946; the 1931 Navy brochure; the withheld printed
+pp. 202–221 of *Military Cryptanalytics* III) or answered empty/429 (arXiv, OpenAlex, Semantic Scholar, HAL), while the
+bodies that were reachable on this line had already been read by sessions 1–4. Recording further chapters that decide no
+named property would not meet the floor honestly, so the shortfall is reported.
+
+**Session 5 summary (whole step, five lines).** The record's F2228-23 is a lecturer's three-word annotation of a borrowed
+taxonomy with a bibliography pointer, not a method: Lanaki gives no inputs, no yield and no page reference, and the Sacco
+third points at a 1947 manual whose only English form is lending-restricted and whose one downloadable text is a 1958
+historical extract with no progressive content. The other two thirds are real and were read from worked cases: the
+isomorph attack was mechanised in 1937 as a pattern-encoding and match search, and isomorph chaining returns an
+*equivalent* cipher component from two or three copies of a passage, while the Kryha working papers recover component,
+selector position and the irregular step sequence itself. Every worked step-sequence recovery needs a machine-type
+invariant — one component shifted, a known or few-valued cycle, messages in one phase, and either the cycle or a format
+crib — and the manuals treat the aperiodic, underived case as key material carried by an indicator. The one classical
+device whose progression is plaintext-driven, Wheatstone's dial, is printed in full with a doubles rule and a strip
+equivalent and with no attack at all, and no modern computational isomorph method was reachable on any open route. No
+readable text or key appeared, nothing was generated, fitted, scored or run, and no count was compared at 83, at 1,027,
+at the window lengths or at the panel counts.
