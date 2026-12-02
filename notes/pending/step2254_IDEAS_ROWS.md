@@ -2,16 +2,19 @@
 
 Task: community video and audio transcripts (step 2254, lane 3). Full note:
 [`notes/gather/GATHER_2254.md`](../gather/GATHER_2254.md), receipts in
-`results/gather_2254_20261202/`. Read-only; 32 sources, 25 information items, 11 unrun ideas.
+`results/gather_2254_20261202/`. Read-only; 37 sources, 27 information items, 14 unrun ideas.
 Nothing was measured on the eyes and no ciphertext was opened.
 
 Two-sentence summary for the ledger: This step read the spoken record around the eye
 messages — eight English YouTube transcripts, the 2023 Chinese "ChatGPT solution" upload,
-four Russian eye videos, a Korean summary, two community streams, a 99-minute podcast and
-five public comment layers — and found that the Chinese "solution" is a 49-second video whose
-own description says the AI probably invented its Finnish text, while the entire non-English
-wiki video layer is one 2021
-FuryForged video copied onto five pages. No readable Eye text appeared.
+four Russian eye videos, a Korean summary, a Spanish history video, five community streams
+and seven podcast episodes' public notes — and found that the Chinese "solution" is a 49-second
+video whose own description says the AI probably invented its Finnish text, that the
+non-English video layer is one summary per language of the English record (four Chinese, two
+Russian, one Korean, one Spanish), and that the English podcast layer is five review episodes
+with no transcripts and no eye segment. No
+readable Eye text appeared. The transcript layer closed early because YouTube blocked every
+caption request from 11:52Z onward (IP block, then `UNPLAYABLE`, then `429` on signed URLs).
 
 | # | Idea | Test | Result | Number |
 | --- | --- | --- | --- | --- |
@@ -24,3 +27,6 @@ FuryForged video copied onto five pages. No readable Eye text appeared.
 | 7 | The 2023 campaign had one claimed solver. | Read the long stream's indexed passage and its comments. | **UNCLEAR/new**: the streamer reads the "five eyes" as five questions/secrets held by five people with a timed reveal; commenters call the campaign a hoax and map its riddles to base-game objects (sampo, sun, salt, diamond, kolmi). | 1 passage, 63 comments |
 | 8 | "Ask an AI" is only a Chinese episode. | Sweep Russian Noita videos and read descriptions/comments. | **NEW**: Nota Hero's `owBhrUw7ZUs` (2023-04-10) asks ChatGPT and never supplies the ciphertext; commenters say so and propose 0–4/1–5 encoding. 2026 Korean comments still ask why AI has not solved it. | 3 Russian videos, 45 comments |
 | 9 | The Chinese video layer has subtitles that could be read. | Query `player/v2` for all four BVs with the right cid. | **CLOSED**: `subtitles: []` on all four; no machine-readable Chinese spoken text exists. | 4 cids |
+| 10 | The eye videos' comment layers contain untested decode claims. | Read 14 comment layers under eye and adjacent videos; quote only claims, run none. | **NEW/UNCLEAR**: under *Taste the Rainbow* a 116-like comment proposes combining each x-line's rainbow colour with the eye orientation, and a 118-like one reads "wear no disguise for me" as "no mods"; under the 2025 stream viewers propose five-direction controller/teleport sequences; under the 2021 cauldron video "eyes are a recipe" and "eyes are a date". | 14 layers, 5 distinct claims |
+| 11 | The English podcast layer has an eye segment. | Search the public Apple episode index for Noita, then read every hit's show notes. | **NOTHING**: five Noita game episodes, no public transcripts; RoguePod LiteCast notes (1,587 chars) have 0 eye/puzzle/secret mentions; the rest are 2020 reviews or the maker Q&A miniseries (lane 1). | 5 episodes, 1,587 chars |
+| 12 | A non-English eye video layer exists beyond Chinese, Russian and Korean. | Sweep Portuguese, French, Italian, Polish, German, Spanish and Japanese queries; try Niconico. | **CLOSED with one body**: a single Spanish video (2026-10-17, 8:27, 11 views) gives the eyes 72 s and cites the 2019 GDC talk plus the community document; Niconico answers 403. | 1 body, 1 platform refusal |
