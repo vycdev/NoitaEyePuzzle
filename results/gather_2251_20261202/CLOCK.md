@@ -17,7 +17,7 @@ All times UTC from `date -u`. Start **2026-12-02T09:32:04Z**. Hard stop 12:32:04
 | 11 | 09:59:56 | writing draft begins |
 | 12 | 10:00:50 | draft continuing |
 
-Totals as measured: reading **09:32–10:00 = 28 minutes**; writing **10:00–10:20 = 20
+Totals as measured: reading **09:32–10:10 = 32 minutes**; writing **10:00–10:14 = 14
 minutes** (note, receipts, pending rows). The task's 120-minute reading floor was **not**
 met; the note's clock section says so and names every file and section read, so coverage
 can be judged instead of duration.
