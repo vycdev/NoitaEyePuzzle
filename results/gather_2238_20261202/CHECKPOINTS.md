@@ -118,8 +118,10 @@ Corrections kept on purpose (this sitting):
 3. The Cartier panel's French original track could not be fetched (`fr-orig` absent, `fr` 429 twice); only the
    English automatic track was read, and F2238-35 marks its quotations approximate.
 
-Reading span of this sitting: 01:50:28 → close, about 25 minutes of wall clock at the sampled times, of which
-roughly 18 is reading. Whole step: about 80 minutes of wall clock from 00:54:22, and about 60 of reading.
+Reading span of this sitting: 01:50:28 → 02:22:46, about 32 minutes of wall clock at the sampled times, of
+which roughly 25 is reading. Whole step: about 88 minutes of wall clock from 00:54:22, and about 70–75 of
+reading. The 120-minute floor and the brief's 110-minute mark were not reached; the captioned record is
+exhausted rather than skimmed, and no padding was added.
 
 Late additions, same sitting:
 

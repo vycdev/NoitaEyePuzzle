@@ -95,10 +95,10 @@ sitting 01:18–01:26 (overlapping the first close-out); third sitting 01:28:13 
 read fourteen further bodies — two Tiihonen talks, the Draknek 2026 talk, the 2011 DIY talk, the Cartier panel,
 the Finnish Utaplay panel, the full seven-minute eye Q&A, the EGaDS fireside chat, GameSpot's 2019 and 2018
 Indie Mix streams, the 2019-09-08 narrated demo, the 2021 UDIT masterclass, both 2011 Morf Academy parts and the
-2022 jam kick-off — plus the 2021 schedule page, adding about **60 minutes** of wall clock, of which roughly 45
-is reading. Total: about **112 minutes** of wall clock from 00:54:22 to the
-close, 85–90 of them reading; the continuation's 110-minute mark is reached at the close and the 120-minute
-reading floor is short by 40–45 minutes of pure reading. The reason is not haste: the captioned maker record is
+2022 jam kick-off, and three short PAX interviews with Harjola — plus the 2021 schedule page, adding about
+**32 minutes** of wall clock, of which roughly 25 is reading. Total: about **88 minutes** of wall clock from
+00:54:22 to the 02:22:46 close, 70–75 of them reading, so the 120-minute floor is short by about 32 minutes and
+the continuation's 110-minute mark was not reached. The reason is not haste: the captioned maker record is
 finite and this lane had already read its principal bodies. The third and fourth sittings added every further
 captioned maker body they could locate (twenty-one new tracks or transcripts, about eight more hours of speech) and
 swept them end to end; after that the only remaining items were conference programmes, paywalled Vault pages,
