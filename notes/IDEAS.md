@@ -11,7 +11,8 @@ run, no cover image was opened or transcribed, and nothing was done to the eye f
 
 The answer in one line: **the band did gloss the covers, once** — "Cover art by Riku Hyötyläinen based on artwork by
 Arvi Teikari", published on the band's own Instagram on 2022-03-17 and by Nolla Games on the volume-three preview and
-album uploads — so the later rings are adaptations of the game artist's artwork, not three independent inventions; the
+album uploads — so the third ring is an adaptation of the game artist's artwork (the second is credited to the same artist with no
+source named), not three independent inventions; the
 band's other releases name the same cover artist but never describe or reuse the ring; there is no physical edition to
 carry liner notes; and no Finnish review or interview glosses the art.
 

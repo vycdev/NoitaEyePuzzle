@@ -17,7 +17,9 @@ minutes are reported separately in the receipts file at close-out.
    posted the volume-3 announcement on **2022-03-17** with the credit **"Cover art by Riku Hyötyläinen based on
    artwork by Arvi Teikari"**; Nolla Games' own upload description of the full volume-3 album repeats the same
    sentence on release day, **2022-03-31**. That is the first maker-or-band statement anywhere about how the ring
-   covers were made: the later two are adaptations of Teikari's artwork, not three independent inventions. A 2024
+   covers were made: the third volume is an adaptation of Teikari's artwork (the second is credited to the same artist
+   with no source named, and a reader's edit suggests it reuses the template), so they are not three independent
+   inventions. A 2024
    reader's edit (read in a 2025 capture the 2265 render did not show) adds that vol. 2's **inner** rings still say
    "volume I" while the outer ring is correct — the kind of uncorrected field a reused template leaves (F2268-16).
 2. **The band's own discography is credited, not described.** Of the band's eight own releases, five carry a cover
