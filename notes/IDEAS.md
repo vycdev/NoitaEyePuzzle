@@ -19,7 +19,7 @@ would look like and then go looking for one.
 # Step 2259 — what the makers' earlier games actually encode
 
 Reading only. Full note with links, quotations and the scope of each read: [GATHER_2259](gather/GATHER_2259.md); receipts
-in `results/gather_2259_20261202/`. **36 new bodies, two re-read/identity rows and four dated refusals; 32 counted
+in `results/gather_2259_20261202/`. **38 new bodies, two re-read/identity rows and four dated refusals; 32 counted
 information items; 14 unrun ideas.** Continuation 1 (same step, second sitting) read the bodies the first sitting had
 refused through Wayback captures and the maker/writer interviews. No Eye input, no glyph count, no fit, no test, no
 download, no login, no contact.
