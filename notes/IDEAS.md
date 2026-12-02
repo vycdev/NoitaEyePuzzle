@@ -13,16 +13,18 @@ notes on in-game signs, a joke strategy guide, rules you can hide, and a deep se
 The Swapper hides ordinary memos, letters and cryptic English lines behind fake walls and budgeted its whole text at a few
 thousand words, so nothing in any of the three games is a symbol stream with no clue and no route. No readable Eye text
 appeared, and the useful result is the sharper habit to carry into the next experiment: a crowd may be expected to crack a
-code, but a clue still ships and a stalled hunt gets eased, so the next step is to state what a clue for the eye panels
-would look like and then go looking for one.
+code, a clue still ships, the four code letters are hidden in the game's own scenery rather than in any sentence, and a
+stalled hunt gets eased, so the next step is to state what a clue for the eye panels would look like and then go looking
+for one.
 
 # Step 2259 — what the makers' earlier games actually encode
 
 Reading only. Full note with links, quotations and the scope of each read: [GATHER_2259](gather/GATHER_2259.md); receipts
-in `results/gather_2259_20261202/`. **38 new bodies, two re-read/identity rows and four dated refusals; 32 counted
-information items; 14 unrun ideas.** Continuation 1 (same step, second sitting) read the bodies the first sitting had
-refused through Wayback captures and the maker/writer interviews. No Eye input, no glyph count, no fit, no test, no
-download, no login, no contact.
+in `results/gather_2259_20261202/`. **41 new bodies, three re-read/identity/background rows and six dated refusals; 37
+counted information items; 17 unrun ideas.** Continuation 1 (same step, second sitting) read the bodies the first sitting
+had refused through Wayback captures and the maker/writer interviews; continuation 2 read the playthrough-level guide that
+supplies the key-material detail and the writer's own blog. No Eye input, no glyph count, no fit, no test, no download, no
+login, no contact.
 
 The three bodies that mattered, in one line each: ESA's alien script is a **glyph substitution of English** cued by a
 bilingual sentence and carrying only location hints; Baba Is You's hidden writing is **English prose** (maker notes on
@@ -48,10 +50,12 @@ why, not to leave it bare.
 | T2259-9 | Was ESA's script meant to be solved by an individual or by a crowd? | **A crowd**: "Word of God is that the puzzles were designed to be a mystery and to encourage the playerbase to cooperate to decipher the riddles"; a 2015-12-29 streamed run with "100-150" viewers still needed developer hand-holding, and the zones were patched to be less cryptic. | 1 intent statement, 1 dated account |
 | T2259-10 | How do these makers design their deepest secrets? | **As structural puzzles inside the rules**: Baba's meta layer was judged obligatory ("a huge mistake" to omit), built by turning the world map into a level, tuned with testers; "almost every single level" had an alternative solution, so levels were edited and the good wrong solutions re-homed as variants. | 2 interviews, 6 secret-level pages |
 | T2259-11 | Do these makers invent notations or only typefaces? | **Only typefaces and formal toys**: real Cyrillic drawn in an invented font, paper-puzzle rules published with their rules and taken to solvers, a scripting toy whose code "can turn in 90 degree angles" — no invented natural-language cipher anywhere. | 3 maker posts, 0 ciphers |
+| T2259-12 | Where does ESA hide the *key material* for its script? | **In the scenery, not the text**: the alphabet is taught by one bilingual speaker, but the four password letters are read off diskette artwork, sandstone blocks, a Temple wall and a submerged ruin, and the four alien figures' hints are "optional if you already know the exact locations". An eye also appears as a *confirmation lamp* at thirteen marked spots, and the maze glyphs are read by their largest feature. | 4 scenery keys, 13 eye-confirmed signs, 0 written keys |
+| T2259-13 | Can the Swapper's claimed 124-orb cipher texts be documented outside Steam? | **NO (dated searches)**: no wiki, guide, FAQ or review prints or translates them; only the 2013 Steam thread and its excerpts mention them, and the credited 33-entry transcription has nothing of that kind. The caveat stays open, not resolved. | 4 search routes, 0 transcriptions |
 
-## Ideas from step 2259 (fourteen, none run)
+## Ideas from step 2259 (seventeen, none run)
 
-All fourteen are in [GATHER_2259](gather/GATHER_2259.md) with predictions and costs; none was run. None evaluates a number at
+All seventeen are in [GATHER_2259](gather/GATHER_2259.md) with predictions and costs; none was run. None evaluates a number at
 83, at 1,027 or at the window lengths. Lane-1 note: both `notes/pending/step2257_IDEAS_ROWS.md` and
 `notes/pending/step2258_IDEAS_ROWS.md` are left in place, because steps 2257 and 2258 were still running when this step
 closed (2258's file landed during the run); neither was folded and neither was read.
@@ -72,6 +76,9 @@ closed (2258's file landed during the run); neither was folded and neither was r
 | I2259-12 | Invented notations by these makers carry a formal or geometric twist, not a linguistic one. | A maker-made symbol system predicts a stated usable rule (rotation, pairing, counting, code that turns corners) and a hand-workable table; a natural-language cipher predicts frequency structure and an alphabet table. | 1 h, naming-free | unrun |
 | I2259-13 | The Swapper may carry longer wall texts than its one-line Watcher lines (a 2013 Steam thread claims "at least 50 words each"). | If such texts exist and are enciphered English, the makers did build a cipher and the "only prose" answer needs a caveat; if English prose, the claim collapses. Non-Steam documentation only. | 45 min, reading only | unrun |
 | I2259-14 | In-fiction maker text is budgeted short, so a diegetic reading of the panels implies a length commitment in the record. | A diegetic reading predicts a maker length statement; its absence, against the 3,000-word Swapper precedent, predicts the panels are not diegetic text. | 30 min, bookkeeping | unrun |
+| I2259-15 | The makers' key material lives in the environment, not in text (ESA's four letters are read off art, stone, wall and ruin). | An environmental-key reading predicts any Eye key is an independent non-textual feature of the shipped world (mural, altar, relief, room) that can be pointed at without decoding the panels. | 1–2 h, reading only | unrun |
+| I2259-16 | In these games an eye mark is a state indicator, not a character (it appears when a code is accepted; thirteen signs register with an eye). | Reading the panels' eye-like elements as status cues predicts they recur at fixed structural positions and pair with a count/completion display, not with sequences. | 30–45 min, reading only | unrun |
+| I2259-17 | These makers judge a hidden text by whether players discuss it (Jubert: "discussing the story at great length"; Teikari: "encourage the playerbase to cooperate"). | A designed-to-be-solved cipher predicts six years of the discussion and a maker nudge of the kind ESA got; their absence is evidence about intent, not solvability. | 30 min, bookkeeping | unrun |
 
 <!-- Step 2256 rows, lane 1, 2026-12-02 (later sitting). Reading only: no test, score, fit or measurement was run. -->
 

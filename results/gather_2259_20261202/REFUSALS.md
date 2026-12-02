@@ -17,10 +17,12 @@ engine's excerpt of a refused page is never counted as reading.
 | 15:38 | `xboxachievements.com/game/the-swapper/guide` (live) | Cloudflare challenge (5,704 bytes, no article text). | The guide was read through its [2025-08-21 Wayback capture](http://web.archive.org/web/20250821163922/https://www.xboxachievements.com/game/the-swapper/guide/) instead (S2259-18); the live page was never used. |
 | 15:20 | `lparchive.org/Environmental-Station-Alpha/Update 17/` | 404 (1584 bytes). The archive's 21 parts are YouTube links; the index page carries no per-part text. | Index only; its introduction was read in continuation 1 and counted as S2259-35; a second part URL (`Update 16`) also returned 404 here. |
 
-## Continuation 1 (15:48–17:15 UTC)
+## Continuation 1 (15:48–16:20 UTC; last commit 16:12)
 
 Clock readings in this sitting were taken at 15:48, 15:54 and 16:02; individual fetch times below are reconstructed from
-those three readings and marked "≈". They are ordering receipts, not stopwatch splits.
+those three readings and marked "≈". They are ordering receipts, not stopwatch splits. The section heading first said
+"15:48–17:15", which overran the sitting's last commit (16:12 UTC); it is corrected here rather than rewritten, and the
+fetch rows are unchanged.
 
 | When (UTC, 2026-12-02) | Route | What came back | How the body was reached, if at all |
 | --- | --- | --- | --- |
@@ -29,5 +31,18 @@ those three readings and marked "≈". They are ordering receipts, not stopwatch
 | ≈15:55 | `esa.wiki.gg/wiki/Alien_language` | wiki.gg challenge page, 407,098 bytes of shell, no article text. | Not reached; the ESA body used is the Fandom stub (S2259-1) plus TV Tropes (S2259-28). |
 | ≈15:57 | `tvtropes.org/…/EnvironmentalStationAlpha` (live, second attempt) | Cloudflare, 5,850 bytes. | Already read through Wayback; the live route stays refused. |
 | ≈15:59 | Fandom `?action=raw` for two Baba level pages | Cloudflare challenge (5,552 and 5,540 bytes). | The `action=parse&prop=wikitext` API answered normally and is the route used (S2259-32). |
+
+## Continuation 2 (16:13–16:45 UTC)
+
+Clock read at 16:13, 16:17, 16:22 and 16:24; the rows below fall between those readings and are ordered by the calls that
+produced them. No body was read twice from a route already recorded above.
+
+| When (UTC, 2026-12-02) | Route | What came back | How the body was reached, if at all |
+| --- | --- | --- | --- |
+| 16:14 | `old.reddit.com/r/metroidvania/comments/kqgb7b/…` | 200 but a 343 KB consent/login shell with a 40-character extractable body ("Welcome to Reddit"). | Not reached; no Reddit body is cited. |
+| 16:15–16:20 | `web.archive.org/cdx` again (two calls for `facepalmgames.com/*`); `blog.facepalmgames.com`; `www.ivoox.com/…rf_7562873…`; `www.bigsushi.fm` (two routes) | The Archive's "services are temporarily offline" page (11,832 bytes); the Facepalm blog subdomain did not resolve (curl exit 6, no file written); ivoox answered with no readable body twice. | The Facepalm blog remains unread; the 2013 dev diary and both Jubert postmortems stay credited at S2238-50, -49, -53 and were not re-read. Jubert's live blog was used instead for the writer's own posts (S2259-46 to -49). |
+| 16:18–16:20 | `esa.wiki.gg/api.php`, `environmental-station-alpha.fandom.com/api.php` | wiki.gg challenge page (407,347 bytes); the Fandom API answered normally and returned four titles, all of which are already in the note (Alien Cypher, Temple, Guard Robot, Endings). | The Fandom API rows are already credited; the wiki.gg route stays refused. |
+| 16:22–16:24 | `giantbomb.com/wiki/Games/Environmental_Station_Alpha`; `neoseeker.com/the-swapper/`; `gamepressure.com/the-swapper/walkthrough.z3b3a`; `www.gamereactor.eu/what-is-the-swapper` | Giant Bomb: Cloudflare "Attention Required" block; Neoseeker: "Security check" page (257 characters); Gamepressure: 404; Gamereactor: served page carried only navigation chrome (2,188 characters). | None read; none cited. |
+| 16:23 | `forum.cavestory.org/threads/environmental-station-alpha.4709/` | 200, but the served page is the forum shell (4,730 characters, navigation only) and its search requires a login, which is not available and not attempted. | Not read; not cited. |
 
 

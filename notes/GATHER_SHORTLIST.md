@@ -7,8 +7,10 @@ step-2259 reading (makers' earlier-game scripts) added no new experiment, so the
 leaves a gap or where a newly accepted row is cheap and decisive. Nothing was run; **every entry below is unrun**.
 Continuation 1 of 2259 added four further unrun ideas (I2259-11 to -14, in the note and the ledger): a cooperative-design
 reading check, a formal-notation shape check, the Swapper wall-text check against non-Steam documents, and a short-text
-economy bookkeeping check. None enters the twenty, because each is a reading task that depends on a body not yet
-documented rather than a decisive test of a family.
+economy bookkeeping check. Continuation 2 added three (I2259-15 to -17): the environmental-key reading of the panels, the
+eye-as-state-indicator shape check, and the "players discuss it" intent test. None enters the twenty, because each is a
+reading or bookkeeping task rather than a decisive test of a cipher family; the twenty below is unchanged and **every
+entry is still unrun**.
 
 The struck 2256 rows are not cited in this refresh; the earlier 2256 section below is kept as history, and its citations
 of I2256-4, -9, -10, -11, -12, -13, -14, -16 and -17 are void. The eight surviving
@@ -67,7 +69,11 @@ or hidden writing is *readable once found* — ESA's alien script is a glyph-for
 bilingual sentence, Baba Is You's hidden texts are ordinary English (in-world sign commentary, a joke strategy guide,
 hidden rule text), and The Swapper's terminals are plain-English documents hidden by placement. No earlier maker game
 contains a non-English symbol stream with an unreadable plaintext, so "the makers built a script" survives as a
-possibility only for a script of the ESA kind, which predicts a crib and a solvable mapping.
+possibility only for a script of the ESA kind, which predicts a crib and a solvable mapping. Continuation 2 sharpened the
+*where*: ESA's four password letters are read off scenery (art, sandstone, Temple wall, submerged ruin) rather than off any
+sentence, the eye appears as a confirmation lamp at thirteen signs, and the Swapper's writer explicitly doubted that a
+meaning hidden below notice is received — so an "environmental key" is the one habit in this corner that a future eye
+argument could use, and it is a reading prediction (I2259-15), not a test.
 
 ## Step 2256 refresh — the ranked twenty (December 2, 2026)
 

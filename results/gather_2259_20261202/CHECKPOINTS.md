@@ -41,6 +41,12 @@ what was done between them. The whole step closed at about **16:20 UTC**, inside
 **Reading minutes, second sitting: about 22.** **Writing: about 20.** **Whole step: about 51 minutes of reading and about
 39 of writing, over 1 h 15 min of wall clock.**
 
+**Clock correction (added in continuation 2).** The second sitting's two figures cannot both be right: 15:48–16:12 is 24
+minutes of wall clock, and its last commit is stamped 16:12:58 UTC, so reading plus writing for that sitting is at most 24
+minutes, not 42. Corrected: **continuation 1 ≈ 12 minutes reading and ≈ 12 writing**. The first sitting's numbers
+(15:05:50–15:52) fit their 47-minute window and stand. The whole-step totals are therefore **≈ 53 minutes reading and ≈ 56
+writing** over roughly 1 h 45 min of wall clock, not the 51/39 first recorded.
+
 **The 120-minute reading floor was still not reached** (shortfall about 69 minutes), and the cause is stated rather than
 padded: the three games' documented bodies are finite and were consumed in the first sitting; the second sitting's job was
 to recover the ones that had refused and to read the maker and writer interviews the first sitting had skipped, and it did
@@ -56,3 +62,23 @@ re-reading a body already credited.
 the Swapper FAQ text and the XboxAchievements guide through Wayback, the 39 Kloonigames game pages, the five postmortems,
 the Hempuli post pages and the handful of refusal bodies. It is all ignored, under 15 MiB, and kept only so every quotation
 can be re-checked without re-fetching. Nothing was downloaded that is not a public page; no asset, binary, save or archive.
+
+## Continuation 2 (16:13–16:45 UTC) — the guide, the writer's blog and the refusals
+
+The step was resumed a third time at 16:13 UTC with the instruction to read new bodies until 110 minutes had passed since
+15:05 UTC (16:55) and then close. The clock was read at **16:13**, **16:17**, **16:22** and **16:24**; the closing clock is
+in the commit. Reading did **not** reach 16:55: the routes left were either refused (Wayback offline, wiki.gg challenge,
+Reddit shells, another 404) or already in the note, and padding the figure is worse than reporting the shortfall. What the
+sitting did read was the 2026 playthrough-level guide that names the four scenery keys and the thirteen eye-confirmed
+signs, the Swapper writer's live blog (three posts), one early-metroidvania article and two short negatives.
+
+| activity | window (UTC) | measured |
+| --- | --- | --- |
+| cheatbook.de ESA guide (postgame sections quoted in the note), the Kloonigames 20-year post and two site searches | 16:14 – 16:18 | about 5 min reading |
+| Jubert's blog via its Atom feed: the 2010 subliminal-signposting post, the 2012 silent-protagonist post, the 2013 "sort of postmortem" and the 2014 how-to-writer post; Hempuli's *Below the Surface*, part 1 | 16:18 – 16:24 | about 7 min reading |
+| Refused/redundant routes: Reddit shells, Facepalm CDX and blog, ivoox, wiki.gg API, Giant Bomb, Neoseeker, Gamepressure, Gamereactor, Cavestory forum; one Fandom API search | 16:14 – 16:25 | about 4 min, checking |
+| Note edits (two new subsections, five source rows, five information rows, three idea rows), IDEAS block, shortlist, receipts | 16:20 – 16:50 | about 25 min writing |
+
+**Reading minutes, third sitting: about 12.** **Writing: about 25.** **Whole step after correction: ≈ 53 minutes reading,
+≈ 56 writing**, over about 1 h 45 min of wall clock. The 120-minute reading floor was again **not met**; the cause is
+recorded rather than padded.

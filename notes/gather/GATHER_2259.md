@@ -12,12 +12,13 @@ read, and does any of it show a design habit (substitution, an invented alphabet
 hidden-in-plain-sight message) that bears on the eyes?
 
 Clock: start **2026-12-02 15:05:50 UTC**, hard stop 18:05:50 UTC, with a 120-minute reading floor and a 180-minute stop.
-The first sitting closed at about **15:52 UTC** after about **29 minutes of reading** and 19 of writing, and the step was
-then resumed for **continuation 1**, which read from **15:48 to 16:20 UTC** and closed at about **16:20 UTC**
-(see [`CHECKPOINTS.md`](../../results/gather_2259_20261202/CHECKPOINTS.md)). Reading total for the whole step: about
-**51 minutes**; writing total: about **39 minutes**, over about 1 h 15 min of wall clock. The 120-minute reading floor was
-still **not met**, and the shortfall and its cause are stated in the receipts rather than padded; what the second sitting
-did instead was read the bodies the first sitting had either refused (through Wayback captures) or not reached.
+The first sitting closed at about **15:52 UTC** after about **29 minutes of reading** and 19 of writing; **continuation 1**
+read from **15:48 to 16:20 UTC**; **continuation 2** read from **16:13 UTC** to the closing clock in
+[`CHECKPOINTS.md`](../../results/gather_2259_20261202/CHECKPOINTS.md). Reading total for the whole step: about
+**53 minutes**; writing total: about **56 minutes**, over about 1 h 45 min of wall clock. The 120-minute reading floor was
+still **not met**, and the shortfall and its cause are stated in the receipts rather than padded. Continuation 2's
+receipt corrects two inflated figures left by continuation 1 (22/20 minutes for a 24-minute sitting); the correction is
+recorded there, and no fetch row was edited.
 
 ## Answer in short
 
@@ -68,6 +69,30 @@ they were made. But the asymmetry is now sharper than "they always add a crib": 
 one player cannot finish it, provided a community is expected to try — which is exactly the mode the Eye record has, and
 which is the one hypothesis this corner cannot rule out.
 
+**Two habits continuation 2 adds, both about *where* a key lives.** First, ESA separates the two halves of a key. The
+*alphabet* is taught by a speaker — one bilingual sentence from an alien figure — but the four code letters are not given
+in text at all: "The alien-writing clues reveal the four letters: diskette artwork read at 11-14 gives M; sandstone blocks
+at 06-15 give W; the Temple wall around 27-01 gives Y; a submerged ruin room around 24-08 gives A", and the four alien
+figures' clues are "optional if you already know the exact locations" (F2259-34, S2259-45). So the makers'
+environmental-key design is: teach the script in dialogue, hide the *key material* in the environment. That is the closest
+thing in this corner to a design recipe for a puzzle whose answer is not written down anywhere.
+
+Second, the eye in ESA is a **lamp**. At each of thirteen marked spots the player types the letters ESA and "the appearance
+of an eye confirms that the sign is active", with a block display above the Clock Room showing which have registered
+(F2259-35, S2259-45). Set beside the earlier fact that an eye is the picture shown when a code is entered correctly, the
+eye in this game is consistently a *state indicator for the player*, never a character in the script. And the maze that
+follows is read by a rule that is geometric rather than linguistic: an entry clue "DLLU (down, left, left, up)", then
+"use the largest circle of each four-way symbol to choose the next exit" (F2259-35) — a glyph read by its biggest feature,
+not by a letter value.
+
+**One counterweight, from the Swapper's writer.** Jubert's own 2010 note on environmental narrative is a sceptic's:
+"how much of our thematic work is actually adding to the fiction, and how much of it is just creative types wanting to
+feel clever?" (F2259-36, S2259-46). The same writer chose a silent protagonist on purpose and said why — "questions of
+identity and independence are central to the narrative … one who can't / won't speak through most of the game sits well
+with those ideals" (F2259-37, S2259-47). So the group's hidden writing is either *placed where it will be found* (their
+practice) or *deliberately withheld as voice* (their theme); neither is a claim that a message can be hidden below the
+threshold of notice and still be meant to be read.
+
 ## What this adds to the two neighbouring corners
 
 [2256](GATHER_2256.md) closed the *inherited marks* corner: in the Finnish and Karelian marking systems a mark encodes a
@@ -83,12 +108,13 @@ separate those two claims.
 
 ## Counts
 
-**38 new bodies** read (44 source rows: those 38, two already-credited pages re-read or identity-checked, and four dated
-refusal rows), **32 counted information items**, **14 unrun ideas**. Sources that are already credited elsewhere are
-marked ▲ for new or ○ for re-read in the table. Two encyclopedia articles, several region pages, two minor maker posts and
-a review or two are noted as background and not counted. The "about 25" item guide is exceeded by seven: continuation 1
-was directed to keep reading new bodies, and every added row makes a distinct point about how these makers cue and hide
-writing; one earlier pair (the typeface rows) was merged to keep the inflation down.
+**41 new bodies** read (51 source rows: those 41, three already-credited pages re-read or identity-checked, one background
+body, and six dated refusal rows), **37 counted information items**, **17 unrun ideas**. Sources that are already
+credited elsewhere are marked ▲ for new or ○ for re-read in the table. Two encyclopedia articles, several region pages,
+two minor maker posts, one writer's how-to post and a review or two are noted as background and not counted. The "about
+25" item guide is exceeded by twelve: continuations 1 and 2 were directed to keep reading new bodies, and every added row
+makes a distinct point about how these makers cue and hide writing; one earlier pair (the typeface rows) was merged to
+keep the inflation down.
 
 
 ## Stage 0 — duplicate screen (passed)
@@ -173,6 +199,15 @@ independent descriptions (wiki, player, reviewer) agree that the *code* was the 
 NamuWiki translation, and *not* in the English wiki (a one-line stub) and *not* in the game's Wikipedia article, which
 never mentions an alien language or a cipher at all (S2259-23). The general encyclopedic record of this game does not know
 its most distinctive feature; the guides do.
+
+**The key is in the scenery (continuation 2).** A 2026 compilation guide read this sitting supplies the piece the earlier
+sittings lacked: the four-letter password is assembled from four *places*, not from four sentences — the diskette artwork
+gives M, sandstone blocks give W, a Temple wall gives Y and a submerged ruin gives A, and the four alien figures who
+explain the script are "optional if you already know the exact locations" (F2259-34, S2259-45). It also names the last
+stage precisely: thirteen signs, each confirmed by "the appearance of an eye", with a block display above the Clock Room
+counting them, and a maze read by "the largest circle of each four-way symbol" after an entry clue DLLU (F2259-35). This
+is a *playthrough-level* description rather than a dated player's account, so it is used only for detail that agrees with
+the earlier credited guides and with the 2022 wiki's one-line summary.
 
 ## Stage 2 — Baba Is You: hidden text, but no script
 
@@ -304,6 +339,22 @@ course my parents … The ball is an unwanted child of their marriage." That is 
 in a game — **in the rules, with a plain-language explanation afterwards** — and it is the same grammar 2213 recorded in
 Baba Is You, five years earlier and in a different studio.
 
+**The writer's own record, read this sitting.** Jubert's blog is still live (only the studio's server is gone), and its
+Atom feed supplied three bodies the earlier sittings had not read. In 2010 he doubted subliminal environmental narrative
+outright — "how much of our thematic work is actually adding to the fiction, and how much of it is just creative types
+wanting to feel clever?" — using Half-Life 2's drained-sea backdrop as a detail he "never would have picked up on"
+(F2259-36, S2259-46). In 2012, a month before The Swapper's announcement, he defended the silent protagonist as a
+deliberate match for a story about "identity and independence" (F2259-37, S2259-47). His 2013 "sort of postmortem" adds
+only that the forums were "discussing the story at great length", and the 2014 how-to-writer post is production advice
+(S2259-48, -49, background). Read together with his credited dev diary's "mystery to unravel" and "the whole story is an
+equation", the writer's method is: place the text, tune the information, and do not rely on a meaning nobody will notice.
+That is a statement about *delivery*, and it is the opposite of a cipher hidden in plain sight.
+
+**The one claimed second cipher, still undocumented.** The record's Swapper caveat stands. Searches this sitting for a
+non-Steam transcription of the "cypher texts" said to appear at 124 orbs returned only the 2013 Steam thread and its
+excerpts; no wiki, guide, FAQ or review prints them (F2259-38, S2259-50). The credited GameFAQs transcription has 23 Logs
+and 10 Messages and nothing of that kind. So the caveat in I2259-13 remains a caveat, not a counterexample.
+
 ## Stage 4 — a solved made-up script
 
 One exists, and it is ESA's. The dated public accounts are now four, and they disagree in a useful way. The Steam "Alien
@@ -373,6 +424,13 @@ say which half it means.
 | S2259-42 ▲ | [MCV/DEVELOP, "When We Made… Baba is You", Marie Dealessandri, 2019-08-08](https://mcvuk.com/development-news/when-we-made-baba-is-you) | Whole article; the alternative-solutions and variant-levels passage read twice. The Red Bull interview of 2019-05-07 was attempted and returned a 416-byte shell, so it is not used. |
 | S2259-43 ▲ | [Rock Paper Shotgun, "A dictionary of Baba Is You's most difficult words", Alex Wiltshire, 2019-09-25](https://www.rockpapershotgun.com/a-dictionary-of-baba-is-yous-most-difficult-words) | Whole feature (12,665 stripped characters); the opening framing and the *not*, *text*, *back*, *empty* and *if* sections read. |
 | S2259-44 ▲ | [Game Pilgrim, "Developer Interview: Hempuli Oy", Taryn Ziegler, 2019-04-06](https://gamepilgrim.com/2019/04/06/developer-interview-hempuli-oy) | Whole interview; the "backwards" puzzle-design answer read twice. |
+| S2259-45 ▲ | [Cheatbook (Cheatbook-DataBase 2026), "Environmental Station Alpha Cheats, Secrets and Tips"](https://www.cheatbook.de/files/environmentalstationalpha.htm), read 2026-12-02 | The postgame sections whole: "Four Keys", "Four Keys to the Clock Room", "The Stand Password: MWYA", "The Thirteen Eye Signs: ESA", "The Otherworldly Maze and the Ghost", plus the "Eye-Sign Wall Will Not Open" troubleshooting entry. This is a 2026 compilation without a byline date, so it corroborates and adds detail but is not treated as a dated playthrough; its claims agree with the already-credited 2015–17 Steam guides. |
+| S2259-46 ▲ | Tom Jubert, ["Environmental Narrative Panel: Vid, Write Up & a Note on Subliminal Signposting", 2010-12-01](http://tom-jubert.blogspot.com/2010/12/environmental-narrative-panel-vid-write.html) | Whole post (4,755 characters of stripped text), from the blog's own Atom feed read in this sitting. |
+| S2259-47 ▲ | Tom Jubert, ["Silent Protagonists: A Unique Opportunity", 2012-07-01](http://tom-jubert.blogspot.com/2012/07/silent-protagonists-unique-opportunity.html) | Whole post (3,461 characters). |
+| S2259-48 ○ | Tom Jubert, ["The Swapper Sort of Postmortem & Game Key Give Away!", 2013-06-15](http://tom-jubert.blogspot.com/2013/06/the-swapper-sort-of-postmortem-game-key.html) | Whole post (2,065 characters); post-release reception only. Background, not counted: it says the forums were "discussing the story at great length" and nothing about a cipher. |
+| S2259-49 ○ | Tom Jubert, ["How to Work With a Writer (Or a Guide to Why Your Writer is Sulking)", 2014-07-30](http://tom-jubert.blogspot.com/2014/07/how-to-work-with-writer-or-guide-to-why.html) | Whole post (6,488 characters); production advice on narrative scale and schedule. Background, not counted. |
+| S2259-50 ✕ | `web.archive.org/cdx` for `facepalmgames.com/*`; `blog.facepalmgames.com`; `ivoox.com` episode 195 page; `reddit.com/r/IAmA/comments/2css7o` (JSON and old.reddit); `esa.wiki.gg/api.php` | Refused **2026-12-02 16:20–16:39 UTC**: the Wayback CDX endpoint returned its "Internet Archive services are temporarily offline" page again (second sitting in a row); the Facepalm blog subdomain did not resolve; ivoox returned no body on two routes; Reddit served its 40-character shell; wiki.gg served its challenge page to `api.php` (407 KB). Nothing was counted from any of these. |
+| S2259-51 ○ | [Kloonigames, "20 Years of Kloonigames", 2026-09-08](https://www.kloonigames.com/blog/general/20-years-of-kloonigames); the site's `?s=secret` and `?s=cipher` result pages | The post whole (3,043 characters) and both result pages: no post about hidden content, a cipher or an alphabet; the only hits are the game pages already swept in S2259-20. Background/negative, not counted beyond this line. |
 
 
 
@@ -415,6 +473,11 @@ One passage making one point is one item. Two rows merge a second quotation from
 | F2259-31 | S2259-33, S2259-34 | "At around 6 hours playtime we're only shooting for about 3,000 words of short, high-value text logs and dialogues"; "The facility's littered with offline teleporters, ciphered stone markers and cryptic message logs as environmental storytelling takes the place of any signs of life" | The Swapper's hidden writing is budgeted short prose, and the "ciphered" label for its stones is a preview-time journalist's phrase for unreadable-on-first-pass scenery, while the shipped delivery is environmental storytelling. This is the most likely origin of the record's unverified Vigenère framing. |
 | F2259-32 | S2259-40 | "presenting it in a way that was somewhat a reflection of the gameplay – a mystery to unravel. I almost always work in this quite methodical, calculated kind of a way. The whole story is an equation, with values that need tinkering in order to output the correct conclusion." | The writer describes his narrative as an *equation* whose values are tuned — a designed information puzzle, not an encoding. The interviewer adds that Swapper gives "a lot of extra details that players can choose to dig into or skip through", so the reading is optional by design. |
 | F2259-33 | S2259-41 | the secret ending's credits "start out not-quite-normal before devolving into a messy jumble of random letters" | When these makers want illegibility, they have a use for it: the jumble is an *effect* in a credits sequence, with no message behind it, and the trope page reads it as the player having "accidentally erasing" the game's text. A reminder that an unreadable letter display in a maker's work can be decorative — and that "it looks like a cipher" is not evidence of plaintext. |
+| F2259-34 | S2259-45 | "Four alien figures offer clues: the Eagle at 18-01 and hidden figures near 16-00, 08-11 and 11-00. Their clues are optional if you already know the exact locations, but they explain the game's alien-writing and riddle structure"; the four code letters are read off "diskette artwork", "sandstone blocks", a "Temple wall" and a "submerged ruin room" | The crib and the key are deliberately split. The alphabet is taught by a *speaker* (the bilingual eagle), while the four code letters are hidden in **scenery** — art, stone relief, wall and ruin — not in any text. That is the maker's environmental-key design in one sentence, and the guide confirms the hints are optional once the locations are known. |
+| F2259-35 | S2259-45 | "The appearance of an eye confirms that the sign is active"; "Follow the entry clue DLLU (down, left, left, up) as the directional hint, then use the largest circle of each four-way symbol to choose the next exit" | Two reading conventions that are *not* linguistic: the eye is a **confirmation lamp** at thirteen marked spots (with a block display above the Clock Room showing progress), and the maze glyphs are read by their **largest feature** to choose a direction. When these makers need a rule for a symbol, it is geometric and stateful, not a letter value. |
+| F2259-36 | S2259-46 | "how much of our thematic work is actually adding to the fiction, and how much of it is just creative types wanting to feel clever?" | The Swapper's writer is on record doubting that a meaning placed below the threshold of notice is received at all, using Half-Life 2's drained-sea backdrop as his example of a detail he "never would have picked up on". Against the eye reading: this group does not treat a hidden-in-plain-sight message as a reliable channel; its practice is to put the text where a player will meet it. |
+| F2259-37 | S2259-47 | "we began with an assumption of a silent protagonist, assessed it, and decided it fit nicely … questions of identity and independence are central to the narrative … one who can't / won't speak through most of the game sits well with those ideals" | The writer's theory of withheld voice, written a month before The Swapper was announced: silence is a *character* choice, and the story arrives as text and environment. It is the same posture as the game's telepathic aliens who would not "need to read this message" — withholding speech, never inventing a language. |
+| F2259-38 | S2259-50 (dated searches; the Steam thread is prior found-not-read) | searches for a non-Steam transcription of The Swapper's 124-orb "cypher texts" returned only the 2013 Steam thread and its excerpts; no guide, wiki or review prints the texts | The only claimed *second* cipher in these games cannot be documented outside Steam: no non-Steam body transcribes or translates the 124-orb Watcher texts, and the game's credited FAQ lists 33 entries with no such page. The claim therefore stays unverified (I2259-13), and this note's "only prose" answer keeps that caveat rather than gaining a counterexample. |
 
 
 
@@ -439,6 +502,9 @@ about the record.
 | I2259-12 | Invented notations by these makers carry a formal or geometric twist, not a linguistic one. | A maker-made symbol system predicts a stated usable rule (rotation, pairing, counting, a code that turns corners) and a hand-workable table; a natural-language cipher predicts frequency structure and an alphabet table. Test as a shape/bookkeeping statement on the published plates, naming-free, with no count at 83. | 1 h, naming-free |
 | I2259-13 | The Swapper may carry longer wall texts than its one-line Watcher lines (a 2013 Steam thread claims "at least 50 words each"). | If such texts exist and are enciphered English, these makers did build a cipher and the "only prose" answer needs a caveat; if they are English prose, the claim collapses. Check only against non-Steam documentation, and do not treat the thread's claim as evidence until read. | 45 min, reading only |
 | I2259-14 | In-fiction maker text is budgeted short (about 3,000 words for a game), so a diegetic reading of the panels implies a length commitment somewhere in the record. | If the eyes are in-fiction text, the record should contain a length or extent statement from a maker; its absence, against the Swapper precedent, predicts that the panels are not diegetic text. | 30 min, bookkeeping |
+| I2259-15 | The makers' key material lives in the environment, not in text (ESA's four letters are read off art, stone, wall and ruin). | An environmental-key reading predicts that any Eye key would be an *independent, non-textual* feature of the shipped world — a mural, altar, relief or room arrangement — that can be pointed at without decoding the panels. Test by cataloguing candidate scenery against the published plates, with no count at 83. | 1–2 h, reading only |
+| I2259-16 | In these games an eye mark is a state indicator, not a character (it appears when a code is accepted; thirteen signs register with an eye). | Reading the panels' eye-shaped elements as status cues predicts they recur at *fixed* structural positions and pair with a count or completion display, rather than participating in sequences. Check the published plates' eye placement against that shape, naming-free. | 30–45 min, reading only |
+| I2259-17 | These makers judge a hidden text by whether players *discuss* it (Jubert: "discussing the story at great length"; Teikari: designed to "encourage the playerbase to cooperate"). | If the panels were a designed-to-be-solved cipher, six years of public effort should have produced the kind of discussion the makers treat as success, plus a maker nudge of the kind ESA got. The record's absence of both is evidence about *intent*, not about solvability, and predicts that any maker statement about the eyes will be about mystery, not about a key. | 30 min, bookkeeping |
 
 
 ## Found, not read
@@ -476,7 +542,9 @@ binary, asset or save read. No Steam page used as a source (the three Steam guid
 Steam thread met here is listed found-not-read and earns nothing).
 No login, post, comment or contact. No power, event-log or settings change. Nothing from the private Finnish fixture, and
 no broad recursive search over `scratch/`. Continuation 1 read two bodies through Wayback captures after their live pages
-refused, and the capture date is stated in each source row, so every quotation's route is checkable. Numbers printed by
+refused; continuation 2 read the Swapper writer's posts through his blog's public Atom feed after the studio's archive
+went offline again. The capture or feed route and its date are stated in each source row, so every quotation's route is
+checkable. Numbers printed by
 sources (release dates, post counts, word counts, the 25,913 stripped characters) are quoted as printed or as counts of what
 was read; nothing was evaluated at the cipher's own parameters.
 
@@ -495,8 +563,9 @@ Baba Is You has no cipher at all — English letters you push around, English ma
 guide, rules you can hide, and a deep secret built out of the rules themselves — while The Swapper hides ordinary memos,
 letters and cryptic English lines behind fake walls and budgeted its whole text at a few thousand words.
 Nothing readable about the eyes appeared, and the useful result is a sharper habit: these makers let a crowd crack a code,
-still ship a crib, and ease the hunt when it stalls, so the next step is to write down what a crib for the eye panels would
-look like before looking for one.
+still ship a crib, hide the *key material* in scenery rather than in text, and ease the hunt when it stalls, so the next
+step is to state what a clue for the eye panels would look like — including whether its key would sit in a mural or a room
+rather than in a sentence — and only then go looking for one.
 
 
 ## Receipts
