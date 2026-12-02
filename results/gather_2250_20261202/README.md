@@ -44,6 +44,8 @@ evidence for every quote in `notes/gather/GATHER_2250.md`, and 41 MB is far belo
 | `kk_yhdyssanat.html` | Kielikello 3/2016, "Kouluvaari ja sushibaari" | 179,630 | `8b990e1ae44d08f59ba0f3696f30a40e6244894e4390f2a15a680b5b6f3e9674` |
 | `syllstruct.pdf` (+`.txt`) | Ikwut-Ukwa et al., WCCFL 42 (2025), "Probabilistic Syllable Structure" | 453,456 | `f4ae1c40ef0acb5543a9f08c016445cf509691a7b6c43e9eb13d3d0dc404f734` |
 | `kimper2012.pdf` (+`.txt`) | Kimper & Ylitalo, WCCFL 30 (2012), disharmonic loanwords | 405,673 | `3457ccc9abd7daa8e180183b2cfda6025e1b0572a68c71bfcae9a25078c55974` |
+| `char_entropy_yale.pdf` (+`.txt`) | Lindemann & Bowern, "Character Entropy in Modern and Historical Texts" (2021-05-18 revision), Yale Alumni Academy PDF | 8,070,503 | `c5f38fae40767e8ad629f274a4cca4ce81477eccf9c3dbb59507a218be5ec69e` |
+| `pelit_search.html` | pelit.fi site search for *noita* (front-page shell, no results) | 40,053 | `b545b210605cd75bbcfafc48e12f1f5116d59e105294b0f7371a880194fa4f19` |
 
 Extraction for the PDFs (pymupdf, already installed in `~/eyeloop/venv`):
 
@@ -73,6 +75,9 @@ nothing was deleted because nothing approaches the 1 GiB scratch limit.
 | `facebook.com/vapriikki/posts/…` | 62-byte shell | listed under "Found, not read" |
 | `noita.wiki.gg` page | 403 | not needed |
 | `youtube.com/watch?v=-g7ecK9L7_c` | 200, 1.36 MB, no `captionTracks` entry | Finnish audio stays unread; listed "Found, not read" |
+| `export.arxiv.org/api/query` | 403 to a plain client (two attempts, two UAs, `http` and `https`) | no arXiv search; the character-entropy gap was closed by a web search instead |
+| `suomigamehub.com/tapahtumat/noita-peli-idean-pitka-matka` | 403, 39-byte body | the 2023 Finnish exhibition notice is listed "Found, not read"; its indexed text is not a read body and is not counted |
+| `pelit.fi/?s=noita` | 301 → 200, 40,053 bytes, but the page is the site front-page shell ("Haku Missing required value"), no results | the 2019 Finnish Early Access notice was not reached |
 
 Retrieval was polite: one or two requests at a time, a generic client name, 60–120 s timeouts, no login, no
 paywall or challenge bypassed.
@@ -131,6 +136,7 @@ What was actually opened, so the note's quotes can be audited without re-fetchin
 | S2250-37 (fi.wikipedia Vokaalisointu) | opening section, Finnish examples | the front/back split, neutral e/i, and the starred impossible forms `*tuhmä`, `*tyhmuus` |
 | S2250-38 (Kielikello 3/2013) | full article | "noin 140" active suffixes; open `-minen` type; near-closed `juo+ppo`; phonological changes at the boundary |
 | S2250-39 (fi.wikipedia Sanojen johtaminen) | Finnish derivation section | ~70 noun-forming suffixes; "toistakymmentä" adjective suffixes; productive and rare types |
+| S2250-40 (Lindemann & Bowern) | abstract; §3.2 and §3.2.1 (Wikipedia corpus construction, 200,000 words, punctuation removed, characters under 0.01% deleted); §4.1 (h2 definition, h1 range 3.57–4.82); §4.2 (the 50-word / 10,000-word variance experiment); Appendix B rows for Finnish and English | h2 3.475/3.403; character set 28/27; 1,728,271 / 1,216,023 characters; 196,573 / 199,564 words; the 2.62 mean at 50 words against 3.40 overall; SD 0.033 at 10,000 words |
 
 ## Fetch receipts, continuation sitting 2
 
@@ -149,15 +155,17 @@ What was actually opened, so the note's quotes can be audited without re-fetchin
 ## Measured time
 
 Start `2026-12-02T08:59:56Z`; first closeout `2026-12-02T10:09:47Z`; continuation sitting 1 10:12:59–10:26;
-continuation sitting 2 10:24:53–10:39. Total wall time from start to final closeout: **99 minutes**, eleven short of the
-continuation's 110-minute reading target; the shortfall is recorded in the note's Clock section rather than padded. Reading was distributed: Stages 1–4 in the first
-sitting to about 09:30; source completion and verification to 10:09; then seven new sources in sitting 2 (the 2020 review, four
-Finnish Wikipedia bodies, the Kielikello derivation review and its Wikipedia corroboration), two new information items
-(F2250-27 gradation, F2250-28 derivation) and two "Found, not read" rows (the 1991 grapheme study set aside as 2247's corner, and
-the blocked Turku thesis on syllable-length). No research time was spent outside reading, checking quotes against fetched files,
-and writing.
+continuation sitting 2 10:24:53–10:39; continuation sitting 3 10:35:36–10:47. Total wall time from start to final closeout: **about 108 minutes**,
+two short of the continuation's 110-minute reading target; the shortfall is recorded in the note's Clock section rather than padded.
+Reading was distributed: Stages 1–4 in the first sitting to about 09:30; source completion and verification to 10:09; seven new sources in
+sitting 2 (the 2020 review, four Finnish Wikipedia bodies, the Kielikello derivation review and its Wikipedia corroboration), two new information
+items (F2250-27 gradation, F2250-28 derivation) and two "Found, not read" rows; and in sitting 3 one new body — the Lindemann–Bowern
+character-entropy preprint, read for its Finnish and English h2 rows and its short-window variance experiment — giving one new information item
+(F2250-29), one new idea (I2250-11), and two more "Found, not read" rows from three blocked Finnish-language attempts.
+No research time was spent outside reading, checking quotes against fetched files, and writing.
 
 ## Scratch
 
-`generated/gather_2250/` holds 41 MB (fetched PDFs, HTML and Wikipedia extracts) — far under the 1 GiB limit, so nothing was
-deleted: every quote in the note is checked against these files, and deleting them would remove the evidence trail.
+`generated/gather_2250/` holds 49 MB (fetched PDFs, HTML and Wikipedia extracts) — far under the 1 GiB limit, so nothing was
+deleted: every quote in the note is checked against these files, and deleting them would remove the evidence trail. The six
+temporary fetch shells written to `tmp_*.html` in sitting 3 were deleted as soon as they were found to be refusals.

@@ -8,14 +8,16 @@ types with the plain consonant-plus-vowel type alone at 40.4 per cent of syllabl
 consonants always split across a syllable boundary, while consonant gradation and about a hundred and forty
 derivational suffixes let one stem appear in several spellings inside a single text. Finnish words average about eight letters and roughly three
 syllables against English's 4.9 letters and 2.4 syllables, and Finnish is far more predictable from its spelling
-than English; the only printed Finnish character-entropy row is an unrefereed table that fails its own arithmetic,
-so the usable anchor is about four bits per letter at order zero and the unicity arithmetic stays unwritten. The fold puts the 1,600-map binomial family first on the shortlist, and the next Finnish step I
+than English; the only peer-free printed Finnish character-entropy table fails its own arithmetic, and the best
+published letter-level figure I found is a preprint putting Finnish at 3.475 bits per letter against English's 3.403,
+which is nearly level and reverses the word-level picture, while the same paper shows that figure dropping to 2.62 on
+fifty-word windows, so no short-text entropy claim is stable and the unicity arithmetic stays unwritten. The fold puts the 1,600-map binomial family first on the shortlist, and the next Finnish step I
 would take is transcribing the remaining ninety-three minutes of the 2021 museum interview.
 
 # Step 2250 — Finnish structure, redundancy figures, and the lane-1 fold
 
-Reading only; nothing was run, fitted or measured, and no glyph was counted. Thirty-two sources, twenty-six information
-items and eight unrun ideas are in [GATHER_2250](gather/GATHER_2250.md); receipts under
+Reading only; nothing was run, fitted or measured, and no glyph was counted. Forty sources, twenty-nine information
+items and eleven unrun ideas are in [GATHER_2250](gather/GATHER_2250.md); receipts under
 `results/gather_2250_20261202/`. The folded rows below come from lane 3's step 2245 and lane 2's step 2246; the
 pending files are deleted now that their rows are here. Every row is unrun.
 
