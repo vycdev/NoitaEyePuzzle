@@ -324,6 +324,7 @@ F2236-61..65, I2236-12 and the last two rows of Appendix B.
 | --- | ---: | --- | --- |
 | Defant, "Cutoff for the adjacent transposition shuffle on a cycle", arXiv:2609.40076 | 532,391 | `3f481f64951947d08e740ecb64009a902178d01a51df260793feabae29ea5558` | 00:35 UTC |
 | Nam & Nestoridi, "Cutoff for the cyclic adjacent transposition shuffle", arXiv:1805.10508 | 316,384 | `479a276f485ef5843ad6f5ceb034ddc61dfaba288abb4d7c385c5e3bb256e286` | 00:36 UTC |
+| Lacoin, "The cutoff profile for the simple exclusion process on the circle", Ann. Probab. 44 (2016); arXiv:1502.00952 | 369,756 | `56dc0a22eb35539661169a1e73875acb17d18ef2d1d093a632bace36aa88e0bc` | 00:45 UTC |
 
 Arithmetic on the quoted formulas only (no simulation, nothing on the eyes), checked once with `python3 -c`:
 
@@ -344,6 +345,9 @@ Dated negatives, this sitting:
 | --- | --- | --- |
 | `export.arxiv.org/api/query` (any query) | HTTP 403, 134-byte block page; abstract pages HTTP 200 | 00:36 |
 
+Dated negative inside this sitting's Lacoin read: the Project Euclid PDF URL served a 1,162-byte stub;
+the arXiv reprint (`1502.00952`) was used instead, which is the same Annals paper.
+
 Also in this sitting, the third sitting's abstract-only body was upgraded: Krityakierne & Thanatipanonda,
 arXiv:2611.04339, 467,611 B, `c1be39fab1d3a00f44e2c34be6aa0539f13427b9327a24c5f92e6a03a8801888` (sha256
 recorded from the retained file before deletion), §1–§2 read for Theorem 1.1, Theorem 1.2 and the
@@ -356,13 +360,13 @@ confirms, rather than extends, this note's §3.5 negative. No new information it
 
 Read the clock before each stage as the task asks: 00:34:29 (start), 00:35:42 (after the API negative),
 00:38:26 (after the Defant pass), 00:40:24 (after the Nam–Nestoridi pass), 00:43:32 (after the
-Krityakierne pass and the AIMS negative). Reading closed at 00:52.
+Krityakierne pass and the AIMS negative), 00:46:41 (after Lacoin's §2). Reading closed at 00:47.
 
 Deleted after the note: `generated/gather2236_s4/` (four PDFs, extracted text, three HTML pages,
 ~2 MB), as the task requires for own scratch. Receipts above keep the hashes for a byte-exact refetch.
 Nothing was created outside `notes/` and `results/`.
 
-**Sitting wall clock: 00:34:29–00:54, about 20 minutes, of which about 17 were reading.** Step total: 39 +
-about 30 + about 21 + about 20 = **about 110 minutes of measured wall clock with about 95 minutes of
-reading**, meeting the continuation prompt's 110-minute marker and still short of the task's 120-minute
-reading floor, recorded rather than padded.
+**Sitting wall clock: 00:34:29–00:47, about 13 minutes, of which about 11 were reading.** Step total: 39 +
+about 30 + about 21 + about 13 = **about 103 minutes of measured wall clock with about 93 minutes of
+reading**, seven minutes short of the continuation prompt's 110-minute marker and seventeen short of the
+task's 120-minute reading floor, recorded rather than padded.

@@ -834,6 +834,28 @@ but it is the published per-position law at general n that a letter-reader model
 spacing shrinks by a factor 2 per shuffle, which is the sharpest published statement read here of *what is
 left* after k moves.
 
+**Lacoin's exclusion profile, the projection's exact shape (S2236-41).** The first sitting noted that for
+the cycle graph only the location is proved (F2236-66); the projection of that same local walk has its
+profile. For the simple exclusion process on a circle with 2N sites and N particles (density ½), Lacoin
+proves Theorem 1.1's density statement and the profile
+
+> lim_{N→∞} d_N(N²log N/(2π²) + (N²/π²)s) = erf(√2π e^{−s}),
+
+with the mechanism stated separately: for every t ≥ (4N²/9π²)log N the law is an exponential tilt of the
+equilibrium measure by the *main eigenfunction* of the particle system, and that time is below the mixing
+time N²log N/(2π²). This is the only error-function profile in this note — the mean-field walks give
+Poisson or Gaussian distances — and the only statement that the whole configuration, not one card count,
+is a single-mode tilt at the threshold. Quantitatively, for t ≥ 4π²N²/9 the law is within
+(log log N)^{−1} in TV of the tilt whose amplitude is the first Fourier coefficient times e^{−λ_N t}, and a
+tilt of amplitude γN^{−1/2} sits at distance erf(γ/√8) from equilibrium (Prop. 2.3, Lemma 2.4). Arithmetic
+at 83 sites, using N = 41.5 as a scale: the location is 325.1 steps and one unit of s is N²/π² = 174.5 steps, so the exclusion's window — a diffusive n² window —
+is about twice the random-transposition window in step units (174.5 against 83 per unit of the profile
+parameter). That is what a coarse reader of a
+local deck sees: one Fourier mode decaying, with a published shape, while the labelled deck on the same
+graph has only a location. Remark 2.2 adds the bridge: an erf profile of this form was *conjectured by
+Wilson for the adjacent transposition shuffle* on numerical evidence, which is why this row is the closest
+published picture of the labelled local walk's window even though only the projection is proved.
+
 ## Sources (S2236-n)
 
 | # | Source | What was read | Size / route |
@@ -878,6 +900,7 @@ left* after k moves.
 | S2236-38 | Krityakierne & Thanatipanonda, "Optimal no-feedback card guessing after a fixed number of riffle shuffles", arXiv:2611.04339 (2026) | Abstract; body §1 (Theorem 1.1 optimal guess, Theorem 1.2 the score, the (n−1)/2^k spacing of component means) and §2 (2.1–2.2, the marginal generating function) | 12 pp, 467,611 B; 6 pages extracted (third and fourth sittings) |
 | S2236-39 | Defant, "Cutoff for the adjacent transposition shuffle on a cycle", arXiv:2609.40076 (2026) | Abstract, §1.1 (the chain, t_n, Theorem A), §1.3–1.4 (the one-card statistic F, the gap ratio π²/n² vs 4π²/n², Lacoin's cycle exclusion n²log k/(8π²), Rem. 1.1 on the name), §1.5 (proof outline: approximate eigenfunctions, coupling) | 28 pp, 532,391 B; 3 pages extracted |
 | S2236-40 | Nam & Nestoridi, "Cutoff for the cyclic adjacent transposition shuffle", arXiv:1805.10508 (2018) | Abstract, §1 (the systematic-scan definition, Theorem 1(a)/(b), the "twice as fast" sentence, the single-directional conjecture, §1.1's statement that no eigenvalue formula is available) | 26 pp, 316,384 B; 3 pages extracted |
+| S2236-41 | Lacoin, "The cutoff profile for the simple exclusion process on the circle", *Ann. Probab.* 44 (2016) 3399–3430; arXiv:1502.00952 | Abstract, §1 (the tilt statement, the mixing time N²log N/(2π²), Theorem 1.1's erf profile), the introduction's framing | 33 pp, 369,756 B; 4 pages extracted |
 
 ## Information (F2236-n)
 
@@ -952,6 +975,8 @@ Each item is one point; no item restates another. Numbers carry their own n, wal
 | F2236-65 | S2236-40 | Terminology: "cyclic" in the cyclic adjacent transposition shuffle names the update *schedule* (edges visited in order, direction redrawn every n−1 steps), not a geometric cycle (Remark 1.1); so this walk is a scan of a path and is not the cycle-graph walk of S2236-39. Separately new because it is the only item that keeps two adjacent-walk rows in this note from being conflated, and it is the reason I2236-12's analogue is the scan, not the cycle. |
 | F2236-66 | S2236-39 | The cycle walk's *profile* is an open problem: Question 8.1 asks whether t_mix(ε) = t_n + O_ε(n²) and whether lim d_n(t_n + s n²) exists for every fixed s, noting only that Lacoin determined "an analogous limiting total-variation profile for the simple exclusion process on the cycle". Separately new because it is the only item where a published open question marks the edge of the literature: at n = 83 the location 385.5 is proved but no window shape is, so a claim that a local-geometry deck is "indistinguishable at 385.5 steps" has no profile behind it, unlike the random-transposition claim at 183.4 (F2236-33). |
 | F2236-67 | S2236-38 | Riffle resolution, from the body: after k GSR riffles the label at position i has the exact marginal a_{i,j} = (1/m) Σ_t [x^j]F_{L_t}(x) with F_{L_t}(x) = x(1−t/m+(t/m)x)^{n−i}(1−(t+1)/m+((t+1)/m)x)^{i−1}, m = 2^k, i.e. an equal mixture of 2^k shifted binomial sums, and "the component means are spaced by (n−1)/2^k"; the optimal no-feedback guess is ⌊i/2^k⌋+1 with 2^k−1 leading 1s (Theorem 1.1). Arithmetic at n = 83: the spacing is 10.4, 5.2, 2.6, 1.3 positions at k = 3, 4, 5, 6, so after six riffles a per-position reader still cannot separate two adjacent cards better than one-in-two. Separately new because it is the only item that quantifies how much uncertainty remains at a single site after k moves, which is the quantity a per-letter reader model consumes. |
+| F2236-68 | S2236-41 | The projection of the local walk has a profile in closed form: for exclusion on a circle with 2N sites and N particles, lim d_N(N²log N/(2π²) + (N²/π²)s) = erf(√2π e^{−s}), and for every t ≥ (4N²/9π²)log N the law is an exponential tilt of equilibrium by the main eigenfunction, at a time below the mixing time N²log N/(2π²) (Theorem 1.1 and §1). Arithmetic at 83 sites with N = 41.5 as a scale: 325.1 steps, one unit of s = N²/π² = 174.5 steps. Separately new because it is the only error-function profile read here (the mean-field walks give Poisson or Gaussian shapes) and the only item saying the *whole* configuration at the threshold is a single-mode tilt. |
+| F2236-69 | S2236-41 | Why a profile has the shape it has, and which walks do not: an erf(A e^{−s}) profile was conjectured by Wilson for the *adjacent transposition shuffle* with numerical support (Remark 2.2); the erf appears because the last statistic to equilibrate — here the first Fourier coefficient — is approximately Gaussian with an exponentially decaying mean, a property the author says is "believed to be shared by many Markov chains" but is not universal: top-to-random and the transposition shuffle are named as cutoffs of another type. Separately new because it is the only item that explains the functional form of a profile and names walks whose profile is not of that form — the transposition walk being the note's Teyssier Poisson distance (F2236-33). |
 
 ### 7.7 The adjacent shuffle's sharp constant (Lacoin 2016)
 
@@ -1052,6 +1077,7 @@ None was run. Each states what it predicts about the published glyphs and a roug
 | I2236-10 | Reader-relative threshold, now with three published regimes. Pin any "strongly mixing base" claim to one of: full deck (183.4 random transpositions at n = 83), k labelled particles followed (½ n log k = 136.8 at k = 27, Nestoridi–Olesker-Taylor), repeated types with fixed multiplicity (183.4, Shen). A claim that names none of them is unfalsifiable by construction. | Predicts that the *same* base deck can be called "mixed" and "not mixed" by two different readers, so any test of the community's phrase must first fix the reader; if a candidate key's letters are recovered only up to a 27-type quotient, the relevant threshold is 183.4, and a k-particle claim is a different object entirely. | ~1 h, analytic |
 | I2236-11 | Step-shape pricing: a per-letter decomposition whose step touches a bounded number of cards must pay between ½ and 1 times n log n, with the k-star interpolation [(2n−(k+1))/(2(n−1))]·n log n as the published curve (366.8 at k = 1 down to 308.6 at k = 27, n = 83). | Predicts that a "swap-to-top plus a few hidden swaps" letter step, if it touches few cards, sits near 300–367 mixing steps rather than near 183; so a model that also claims a *near-identity* base plus a reader is claiming two different cost structures at once, and the cheaper one cannot be used to justify the dearer one. | ~30 min, analytic |
 | I2236-12 | Scan-step pricing. If a per-position step is a fixed scan (emit, advance +1, then a site-attached swap — the ring coverage solver's shape), the published analogue is the CAT shuffle at n³log n/(2π²) ≈ 1.28×10⁵ edge-visits (1,561 sweeps) at n = 83, and no spectral shortcut exists for it. | Predicts that a scan-driven deck cannot also be "strongly mixed" unless a fresh random deck is injected per letter: within one sweep the label at site j can depend only on sites ≤ j in that pass, so a reader should see a left-to-right causal leakage that no 183-step mixed deck shows. A read-only screen could look for such prefix-only dependence in the published blocks; a scan model whose first block shows no directional leakage is contradicted. | ~2 h, read-only on the published alignments |
+| I2236-13 | One-mode tilt. If a coarse reader of the deck is near its threshold, the published shape for the projection is a single Fourier mode: the deviation from uniform is proportional to the main eigenfunction of the site graph, not to white noise. | Predicts that a per-site bias measured on the published blocks (for a chosen bipartition or cyclic reading order) should follow one sinusoid of period 83 in the site index, with the phase set by the tilt; a screen that finds white per-site bias is evidence against a near-threshold coarse reader, and one that finds a clean single mode is a lead. | ~1 h, read-only on the published alignments |
 
 ## Found, not read
 
@@ -1204,15 +1230,15 @@ Aldous–Diaconis 1986 and Diaconis–Fill–Pitman 1992 bodies stay in "Found, 
 00:34 UTC and the step closed at 00:34; the 110-minute marker (23:04:40 → 00:54) was not reached and that is
 recorded as a shortfall, not padded.
 
-**Step total.** 39 + about 30 + about 21 minutes, plus a fourth sitting of about **20 minutes**
-(00:34:29 → 00:54, reading 00:35–00:52), i.e. roughly **110 minutes of measured wall clock with about 95
-minutes of reading**, which meets the continuation prompt's 110-minute marker (23:04:40 → 00:54) and is
-still below the task's 120-minute reading floor; that residual shortfall is recorded rather than padded
-with re-reading of already-transcribed pages. The exact checkpoint list, the fetched-body pins, the
+**Step total.** 39 + about 30 + about 21 minutes, plus a fourth sitting of about **13 minutes**
+(00:34:29 → 00:47, reading 00:35–00:47), i.e. roughly **103 minutes of measured wall clock with about 93
+minutes of reading**. That is short of the continuation prompt's 110-minute marker (23:04:40 → 00:54) by
+seven minutes and of the task's 120-minute reading floor by seventeen; the shortfall is recorded rather
+than padded with re-reading of already-transcribed pages. The exact checkpoint list, the fetched-body pins, the
 exact-riffle output, the profile arithmetic and the audit are in
-[results/gather_2236_20261201/](../../results/gather_2236_20261201/). Item tally: 40 sources and 67
-information items and 12 ideas, of which 44 information items come from the first two sittings, 16 from
-the third and 7 from the fourth (one of them an upgrade of S2236-38 from abstract to body); every item past the task's "about 25" carries its own "separately new
+[results/gather_2236_20261201/](../../results/gather_2236_20261201/). Item tally: 41 sources and 69
+information items and 13 ideas, of which 44 information items come from the first two sittings, 16 from
+the third and 9 from the fourth (one of them an upgrade of S2236-38 from abstract to body); every item past the task's "about 25" carries its own "separately new
 because" clause in the table, so the overage is justified item by item rather than by volume.
 
 **Fourth sitting.** Start 00:34:29 `date -u`; the note was re-read (no source body re-read for credit)
