@@ -627,12 +627,12 @@ estimates. Each is checked against `notes/IDEAS.md` and the gather notes; none d
 ## Limits
 
 1. **Reading time.** Measured with `date -u`, in three sittings inside the same step: 18:11 → 18:41 UTC
-   (30 minutes), 18:39 → 19:22 UTC (42 minutes) and 19:20 → 19:47 UTC (27 minutes). Consecutive sittings
-   overlap by about two minutes at each join, so the distinct span is 18:11 → 19:47 — **about 96 minutes**
+   (30 minutes), 18:39 → 19:22 UTC (42 minutes) and 19:20 → 19:41 UTC (21 minutes). Consecutive sittings
+   overlap by about two minutes at each join, so the distinct span is 18:11 → 19:41 — **about 90 minutes**
    of reading. The continuation set the mark at 110 minutes after 18:07, i.e. 19:57, and the original task
-   floor at 120 minutes; **neither was reached** (about 14 and 24 minutes short). This line records that
+   floor at 120 minutes; **neither was reached** (about 20 and 30 minutes short). This line records that
    plainly rather than rounding it up: the third sitting's tool calls return in seconds, so the remaining
-   twenty minutes could not be filled with honest reading before the note, receipts and commits had to be
+   half-hour could not be filled with honest reading before the note, receipts and commits had to be
    finished inside the step's three-hour cap. What a further half-hour would have bought: full reads of
    S2263-19, -23, -25, -27 and -35 (whose rule chapters and plates I sampled), the rest of S2263-24, the
    engraved plates everywhere, and the paywalled or blocked studies named below.

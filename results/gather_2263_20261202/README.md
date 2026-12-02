@@ -1,7 +1,7 @@
 # Receipts — GATHER_2263 (shorthand and abbreviation inventories)
 
 Read-only gathering, 2026-12-02, in three sittings inside the same step: 18:11–18:41 UTC (first sitting),
-18:39–19:22 UTC (second sitting, reading; the write-up followed) and 19:20–19:47 UTC (third sitting). No test,
+18:39–19:22 UTC (second sitting, reading; the write-up followed) and 19:20–19:41 UTC (third sitting). No test,
 script, score or fit was run; no Eye input file was opened. Fetched bodies are kept only under
 `generated/gather_2263/` (ignored) and are not committed; the file list below is enough to re-fetch.
 

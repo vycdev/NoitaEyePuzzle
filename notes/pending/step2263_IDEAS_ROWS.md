@@ -1,7 +1,7 @@
 # Step 2263 pending rows (lane 2) — shorthand and abbreviation inventories
 
-Reading-only step, 2026-12-02, in three sittings (18:11–18:41, 18:39–19:22 and 19:20–19:56 UTC measured
-with `date -u`, about 105 distinct minutes after the small overlaps are removed; the 120-minute reading floor
+Reading-only step, 2026-12-02, in three sittings (18:11–18:41, 18:39–19:22 and 19:20–19:41 UTC measured
+with `date -u`, about 90 distinct minutes after the small overlaps are removed; the 120-minute reading floor
 was not reached and `notes/gather/GATHER_2263.md` says so plainly). Nothing was
 run: no test, script, score, simulation, fit, family narrowing or key, and no Eye input file was opened.
 
