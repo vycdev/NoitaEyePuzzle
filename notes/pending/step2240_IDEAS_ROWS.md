@@ -1,9 +1,9 @@
 # Step 2240 pending rows for the IDEAS ledger (lane 2 · gather, reading only)
 
-Eight untested ideas from `notes/gather/GATHER_2240.md`, the stringology of matching up to a bijective
+Twelve untested ideas from `notes/gather/GATHER_2240.md`, the stringology of matching up to a bijective
 renaming. Every one is a proposal about the eyes' 18 relabelled windows and 246 aligned pairs; none was run.
 Each carries what it predicts about the published glyphs and a rough cost, per the gathering rules. The step
-recorded 18 sources and 25 information items, which are not ideas and are not counted here; three further
+recorded 27 sources and 39 information items, which are not ideas and are not counted here; three further
 candidates were marked already covered (the composed-map cycle test is EYE_FACTS fact 34, the p-border chain
 is the same algebra as fact 490, and the abelian-square census is I2237-18).
 
@@ -17,11 +17,19 @@ is the same algebra as fact 490, and the abelian-square census is I2237-18).
 | 2026-12-02 / Tier1 / I2240-6 | Parameterized distance on the rejected pairs: compute the Hamming distance under the best bijection for the endpoint-trimmed pairs the panel discarded. | A designed text gives a bimodal profile (0 or large); a noisy copy gives intermediate distances, which would say whether the trims were marginal or wholesale. | 3 h |
 | 2026-12-02 / Tier1 / I2240-7 | Charge-count consistency check: for each of the 1,027 cells count the p-square classes that start there and occur nowhere else, against the published bound of at most `σ = 83`. | Every count must be ≤ 83; a violation means a recorded alignment is wrong. | 30 min |
 | 2026-12-02 / Tier1 / I2240-8 | Bound relabelled repeats in a **no-adjacent-repeat** word: the published tightness family for the `σn` bound is a run-length blow-up (each letter repeated `k` times), so it does not show that a no-double word can be extremal. Derive the no-double maximum, or a family, and compare the panel against that maximum rather than against `σn`. | If the no-double maximum is still `Θ(σn)` — plausible, because all-distinct windows p-match freely — then fact 2 has no suppression power and the panel's causality rests entirely on the length-dependent null of I2240-3; if it is much smaller, the panel becomes more surprising. | 3–4 h, combinatorial construction |
+| 2026-12-02 / Tier1 / I2240-9 | The ten signed offsets are relabelled-period claims: a pair with offset `d`, `|d| < L`, is the statement that the span it generates has parameterized period `|d|`. Compute each period's reach (the published object `reach_w(p) = max{r : p ∥ w[0..r]}`) and compare it with the span and with the window length. | If the recorded pairs are exactly maximal, each reach equals the span up to one cell; a shorter reach says a pair was carried past what the period supports, a longer reach says its endpoint was trimmed too early. Offsets of 1, 2, 3 and 5 are testable in minutes; |d| ≥ 25 are gapped repeats and are not period claims. | 45–60 min, linear, no solver |
+| 2026-12-02 / Tier1 / I2240-10 | Re-decide maximality under the published rule rather than the flanking symbols: Baker's §6 shows a `0` in the common prefix can mean different things on the two sides, so the correct test also compares the next occurrences of two parameters inside the prefix. Re-run only that comparison on the 246 pairs. | Either the panel shrinks — some pairs are extendable under the correct rule, so the endpoint trim was convention-dependent — or it is unchanged, which makes the panel robust to the fine convention. | 1 h, needs only the stored windows |
+| 2026-12-02 / Tier1 / I2240-11 | Prefix-closure certificate for the spans two aligned windows generate: parameterized border arrays are prefix-closed, so validity can be checked one symbol at a time up to the first failing cell. | A designed panel is valid across its aligned cells and fails at the first non-aligned one; a coincidence fails early and repeatedly, which is a shape a single p-value cannot express. | 30 min, linear |
+| 2026-12-02 / Tier1 / I2240-12 | Calibrate the panel against the only published density of relabelled repeats: 6,620 maximal matches at threshold 150 and 537,928 at threshold 30 on 1.93 million symbols of C code, i.e. about 0.28 and 0.0034 pairs per symbol, against the recorded 246 pairs over 1,027 cells. | The eyes' density (about 0.24 per cell) is the same order as duplicated code at threshold 30, so at 25–34 glyphs the panel is dense by the standard of real text and the "18 windows" is partly a threshold artefact rather than only a designed signature. | 20 min, arithmetic on published numbers |
 
 Summary for the ledger (two sentences):
 
-Reading only, no test and no measurement on the published glyphs. The parameterized-matching literature
-supplies three things the record did not have — an exact normal form for relabelled equality, a border chain
-whose proof composes the relabelling bijections, and a worst-case count of `σn` relabelled squares that is
-tight only for words with long runs — and it supplies no random-string expectation at all, which is the gap
-the next step should fill before quoting any chance table for the eighteen windows.
+Reading only, with nothing run and nothing measured on the published glyphs; the step read twenty-seven
+documents on matching up to a bijective renaming and wrote down thirty-nine checkable facts and twelve
+untested ideas. The literature supplies an exact normal form (each repeat encoded as the distance to its
+previous occurrence, with a left-edge rule that matters for windows), a border chain whose proof composes the
+relabelling bijections, and a published worst-case count of `σn` relabelled squares that is tight only for
+words with long runs, but it supplies no random-string expectation at all; the single most useful new
+observation is that the panel's ten signed offsets are relabelled-period claims of size 1 to 25, which makes
+the periodicity theorems directly testable against the eighteen windows.
+
