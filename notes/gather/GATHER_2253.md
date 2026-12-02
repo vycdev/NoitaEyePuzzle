@@ -690,5 +690,6 @@ session's early close, and it is reported rather than hidden.
 6. Third-sitting ledger state: the step totals are updated to **40 sources, 26 information items and 12 ideas** in
    `notes/IDEAS.md` (three new bodies, one new counted item, two new ideas, and three amended items), the Tier 1 rows
    gain T2253-11 and T2253-12, and the daily summary is rewritten in five sentences. `notes/pending/` holds
-   `step2254_IDEAS_ROWS.md` at this close; 2254 is still running and has no reviewed journal entry, so that file is
-   **left in place and listed here**, not folded. No other pending handoff exists.
+   `step2254_IDEAS_ROWS.md` and `step2255_IDEAS_ROWS.md` at this close; both steps are still running and neither has a
+   journal result entry (the journal carries their plans only, 11:29 and 11:46), so both files are **left in place and
+   listed here**, not folded. No other pending handoff exists.
