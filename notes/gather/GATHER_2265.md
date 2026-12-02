@@ -3,7 +3,7 @@
 Lane 1, gathering only. **Nothing was run**: no script, no score, no simulation, no fit, no search over any
 cipher, and nothing at all was done to the eye files. Every statement below comes from a page that was read.
 
-Start `date -u` **19:18:46 UTC**, 2026-12-02, in three sessions with an idle gap between the first and the last (see [Time](#time)). Downloads
+Start `date -u` **19:18:46 UTC**, 2026-12-02, in six sessions with idle gaps between them (see [Time](#time)). Downloads
 are under ignored `generated/gather_2265/`; compact receipts under
 [`results/gather_2265_20261202/`](../../results/gather_2265_20261202/).
 
