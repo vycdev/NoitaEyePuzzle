@@ -190,3 +190,43 @@ now: the YouTube watch pages dominate, 1.3–1.4 MB each; the comment JSONs are 
 `.gitignore` as of this sitting). The scratch is far below
 the 1 GiB cleanup trigger and is kept for the next sitting; nothing was deleted. No audio, game file, image or PDF was
 downloaded.
+
+## Third sitting (continuation), 2026-12-02 22:27–22:47 UTC
+
+| id | body | url | fetched (UTC) | http | read | saved file (ignored) |
+|---|---|---|---|---|---|---|
+| S2268-47 | Tuonela staff picks 2022 (Bear Wiseman) | https://tuonelamagazine.com/tuonela-magazines-annual-staff-picks-2022-bear-wisemans-edition/ | 22:30 | 200 (307,435 B) | whole page; Top 5 Album Covers block | generated/gather_2268_ext/tuonela_picks2022.html |
+| S2268-48 | Tuonela live report, Amaze, 2020-07-25 | https://tuonelamagazine.com/from-grotto-niilo-takalainen-noita-live-stream-amaze-23-07-2020/ | 22:29 | 200 (241,595 B) | whole report | generated/gather_2268_ext/tuonela_amaze.html |
+| S2268-49 | Noita Summit 2021 Q&A, "Further Questions for Creators with Arvi" | https://docs.google.com/document/d/e/2PACX-1vTtEtWbrGG70sAl42Q89ypuqpbi6xBCYfXzvX2ZQ8ZZ-PZN-3wCAgJizJDY8CyDu5gaaXTkeVZgsMOd/pub | 22:36 | 200 (210,241 B) | whole document (229 lines, 15,781 chars) | generated/gather_2268_ext/summit2021.html |
+| S2268-50 | From Grotto, "Live Jam From The Noita Game Soundtrack Recording", 2019-03-12 | https://www.youtube.com/watch?v=vQNvy_QM5L4 | 22:35 | 200 (1,371,800 B) | whole description | generated/gather_2268_ext/yt_livejam.html |
+| S2268-51 | Steam news archive, app 881100, 101 posts | https://api.steampowered.com/ISteamNews/GetNewsForApp/v2/?appid=881100&count=200&maxlength=0 | 22:38 | 200 (254,212 B) | soundtrack posts whole; 101 bodies keyword-screened | generated/gather_2268_ext/steam_news.json, steam_all_posts.txt |
+| S2268-52 | ProgRock Journal, "Wildfire" news, 2022-08-27 | https://progrockjournal.com/news-from-grotto-released-their-brand-new-single-wildfire/ | 22:34 | 200 (136,351 B) | whole body | generated/gather_2268_ext/prj_wildfire.html |
+| S2268-53 | Cover Art Archive, vols. 1 and 3 | https://coverartarchive.org/release/34c315e7-63e4-40d1-9ab2-43a75ab5676d ; https://coverartarchive.org/release/e962af27-6fad-4299-a45a-0f2ae1ab01da | 22:31 | 200 (839 / 856 B) | both JSON records | generated/gather_2268_ext/caa_v1.json, caa_v3.json |
+| S2268-54 | Tuonela, "Playlist of My Life: Antti Pasonen", 2016-07-19 | https://tuonelamagazine.com/playlist-of-my-life-antti-pasonen-from-grotto/ | 22:29 | 200 (270,268 B) | whole interview | generated/gather_2268_ext/tuonela_playlist.html |
+
+**Quotes taken (short).** S2268-49: "Not that many, iirc. 2 or 3? From Grotto was a nice choice for us because we knew
+some of the members beforehand, and had used their song in the 2017 reveal trailer". S2268-50: "Filming: Petri Majuri /
+Editing: Riku Hyötyläinen"; "Live visuals: Vesa-Matti Voidi". S2268-51: "meticulously sculpted by Niilo"; "Nolla Games
+and the music magicians". S2268-53: `"comment":"Taken from bandcamp"` (vol. 1). S2268-47: "Top 5 Album Covers … 3. From
+Grotto – Noita (Official Soundtrack), vol. 3".
+
+**Refusals met (dated, not sources).**
+
+| route | url | time | result |
+|---|---|---|---|
+| Discogs API | https://api.discogs.com/releases/20652253 ; /29492227 | 22:31 | **401** (both) |
+| Discogs page via Wayback | https://web.archive.org/web/2024/https://www.discogs.com/release/20652253 | 22:32 | 404 / no capture |
+| VGMdb mirror | https://vgmdb.info/en/album/90962 ; /101692 ; /119380 | 22:28–22:32 | 404, **500**, no response |
+| VGMdb site | https://vgmdb.net/album/90962 | 22:29 | **403** |
+| Metal Archives band search | …/search/ajax-band-search/?field=name&query=From%20Grotto | 22:45 | 200 but **0 records** |
+| ProgArchives search | https://www.progarchives.com/album-search.asp?stext=From+Grotto | 22:45 | **403** |
+| Internet Archive CDX | http://web.archive.org/cdx/search/cdx?url=instagram.com/fromgrotto* | 22:42 | **503 "Temporarily Offline"** |
+| Reddit search JSON / old.reddit | https://www.reddit.com/search.json?q=%22From%20Grotto%22 ; https://old.reddit.com/search?q=… | 22:33 | **403** / login shell |
+| Search engines | Brave, Mojeek, Bing, DuckDuckGo html+lite | 22:28–22:34 | challenge pages / irrelevant parse |
+| ArtStation / Behance / Dribbble | user search endpoints | 22:44 | 403 / empty |
+| Record Shop X | https://www.recordshopx.com/search/?q=From+Grotto | 22:44 | 403 |
+| Kaaoszine / Kulttuuritoimitus / Rumba / Soundi / Desibeli / Imperiumi / Metalliluola site searches | site `?s=` queries | 22:30–22:36 | 200 but no From Grotto item (search pages, not bodies) |
+
+**Files kept.** Only the eight small HTML/JSON pages above plus `steam_all_posts.txt` (178 KB, derived from the API
+response) are kept under ignored `generated/gather_2268_ext/`; no images, audio or bulk archives were downloaded.
+Total scratch for this sitting is under 5 MB.

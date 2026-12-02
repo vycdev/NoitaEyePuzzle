@@ -3,10 +3,12 @@
 ## Step 2268 refresh — the ranked twenty (December 2, 2026)
 
 Refreshed by lane 1 after folding step 2263 (twenty accepted rows), step 2264 (twenty after the three named strikes)
-and this step's nine, and after the 2268 review struck I2265-2, -3, -6 and -7. Nothing was run; **every entry below is
+and this step's eleven, and after the 2268 review struck I2265-2, -3, -6 and -7. Nothing was run; **every entry below is
 unrun** and none is a plan. The order is a subjective ranking by how cheaply a row could change a conclusion, not by how
 likely a solution is. This refresh adds, from the second sitting, the cover-artist house-device check (I2268-7) and the
-final-part monitor (I2268-6); the two they displace (I2257-10, I2244-11) sit below the twenty, unrun.
+final-part monitor (I2268-6); the two they displace (I2257-10, I2244-11) sit below the twenty, unrun. The third
+sitting added the ring-as-a-form check (I2268-10) and the in-house-versus-redrawn check (I2268-11) below the twenty and
+settled I2268-8 by the record.
 
 1. **I2247-6** (unrun) — The binomial rung, all 1,600 maps of `x^n(x^{41}+a)` under one declared naming with the 4/4 gate
    (1–2 h, own freeze). Still the cheapest untested *family*.
@@ -47,8 +49,10 @@ final-part monitor (I2268-6); the two they displace (I2257-10, I2244-11) sit bel
 20. **I2268-6** (unrun) — The owed final part: monitor the band's channel for the promised making-of finale and read its
     words when it appears (20 min a month, words only; no contact).
 
-Below the twenty and still unrun: I2268-2, -3, -4, -5, -8, -9; I2265-1, -4, -5, -8 (the four left standing after this
-step's review); I2263-2, -3, -9, -10, -13, -15, -16, -18, -20, -21, -22, -23, -24, -26; I2264-1, -3, -5, -6, -7, -8,
+Below the twenty and still unrun: I2268-2, -3, -4, -5, -9, **-10** (the ring as a form with a volume field, both rings
+carrying the marker, vol. 2's inner field stale), **-11** (vol. 1 in-house, vols. 2–3 re-drawn with substitution
+artefacts); I2268-8 is settled by the record (the Cover Art Archive holds no dates) and needs no run; I2265-1, -4, -5,
+-8 (the four left standing after this step's review); I2263-2, -3, -9, -10, -13, -15, -16, -18, -20, -21, -22, -23, -24, -26; I2264-1, -3, -5, -6, -7, -8,
 -10, -11, -12, -13, -14, -15, -16, -19, -20, -21, -22; I2262-1, -2, -4, -5, -9; I2260-1 to -14; I2259-1 to -4, -6,
 -8, -10, -11, -13, -15, -16, -18, -19; I2257-10; I2256-1, -3, -5, -6, -7, -8, -15; I2255-4, -7, -9, -10, -14 to -22;
 I2247-1, -2, -4, -5, -8; I2246-2, -3, -5, -14, -16, -20; I2244-1, -2, -5, -6, -10, -11, -12, -15, -16; and the 2254
