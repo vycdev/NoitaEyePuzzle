@@ -17,7 +17,7 @@ Five-line summary for a non-specialist:
 2. The discipline measures agreement by counting *classes* of shared readings and then weighting each
    count by how easily that kind of change happens twice by accident: a reading that any scribe could
    hit on independently counts for little or nothing, an "indicative error" counts for a lot, and the
-   working filters discard 95–99% of the recorded differences before a tree is built.
+   working filters set aside 95–99% of the recorded differences as non-genealogical before a tree is built.
 3. The published numbers show that raw agreement is a poor guide: in one study of Chaucer's Wife of
    Bath's Prologue, 2,217 of 6,748 recorded variants were dropped as probably coincidental or borrowed,
    five manuscripts that looked closely related turned out to share nothing but a habit of inserting
@@ -438,7 +438,7 @@ one reference wiki, and S2267-15 is a collection of conference abstracts read in
 | F2267-73 | S2267-16 | Places with three or more readings "cannot be used immediately for chain development", and Dearing's derivation of type-2 formulas from them is judged incorrect. |
 | F2267-74 | S2267-16 | The software filter passes "less than five percent of the variation formulas"; of "tens of thousands of Lanseloet variants" only "a few hundred" type-2 formulas remain. |
 | F2267-75 | S2267-16 | Rejected a priori: spelling, dialect, punctuation, word boundaries, clause headers, ungrammaticalities, nonsense, copy slips, names, archaisms, frequent words, synonymic and inflectional parallelism. |
-| F2267-76 | S2267-16 | All 54 Lanseloet formulas agree with one chain ("optimal consistency"), yet many branches have length 1; "a single variant can give us more information ... than a thousand others". |
+| F2267-76 | S2267-16 | All 54 Lanseloet formulas agree with one chain ("optimal consistency"; elsewhere the same count is given as forty-five), yet many branches have length 1; "a single variant can give us more information ... than a thousand others". |
 | F2267-77 | S2267-16 | Contamination is "too often used as a black box explanation for bias": first test the method and the variants, and only then invoke a second exemplar. |
 | F2267-78 | S2267-16 | A chain is unrooted, a stemma is the rooted form; direction needs a judgement about which reading is derived, or non-textual evidence. |
 | F2267-79 | S2267-17 | The conflict-based algorithm needed a 0.01 threshold to produce anything on 116 units and still met "irreconcilable conflicts" at 0.0001 on 435. |
