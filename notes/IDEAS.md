@@ -5,7 +5,8 @@ shape, syllables and redundancy, and folded two other lanes' pending idea rows i
 decrypted or scored, so nothing readable appeared. The Finnish picture is now properly sourced: eight vowels in
 three harmony classes, eleven to seventeen consonants depending on the speaker's variety, ten native syllable
 types with the plain consonant-plus-vowel type alone at 40.4 per cent of syllables, and word-internal double
-consonants always split across a syllable boundary. Finnish words average about eight letters and roughly three
+consonants always split across a syllable boundary, while consonant gradation and about a hundred and forty
+derivational suffixes let one stem appear in several spellings inside a single text. Finnish words average about eight letters and roughly three
 syllables against English's 4.9 letters and 2.4 syllables, and Finnish is far more predictable from its spelling
 than English; the only printed Finnish character-entropy row is an unrefereed table that fails its own arithmetic,
 so the usable anchor is about four bits per letter at order zero and the unicity arithmetic stays unwritten. The fold puts the 1,600-map binomial family first on the shortlist, and the next Finnish step I

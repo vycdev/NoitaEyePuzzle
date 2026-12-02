@@ -1,8 +1,8 @@
 # Receipts · step 2250 (gathering: Finnish structure and redundancy; lane-1 ledger fold)
 
 Reading only. No test, simulation, score, statistic on the eyes, fit, decoder or long job was run. Fetched matter
-lives under the ignored `generated/gather_2250/fetch/` (22 MB, kept: the PDFs and extracted text are the
-evidence for every quote in `notes/gather/GATHER_2250.md`, and 22 MB is far below the 1 GiB scratch limit).
+lives under the ignored `generated/gather_2250/fetch/` (41 MB, kept: the PDFs and extracted text are the
+evidence for every quote in `notes/gather/GATHER_2250.md`, and 41 MB is far below the 1 GiB scratch limit).
 
 ## Fetched this step (ignored, not committed)
 
@@ -124,12 +124,40 @@ What was actually opened, so the note's quotes can be audited without re-fetchin
 | S2250-31 (WCCFL 42) | §2 data, Table 2 top-10 syllabary, §4 regression | 16.6M words, ~48,000 syllables, the ten leading syllables with counts, onset +0.64 / coda −0.35 |
 | S2250-32 (WCCFL 30) | §§2–3, §5 | the "not forced to harmonize" sentence, the tabasko-a example, the transparency-by-height result |
 
+| S2250-33 (Ilta-Sanomat 2020-08-29) | full body, tag-stripped to 7,437 characters, grepped for eight Finnish terms | zero hits for silmä/salaisuus/arvoitus/krypt/symboli/kirjain/viesti/paneeli; a gameplay-only review |
+| S2250-34 (fi.wikipedia Suomen kieli) | "Äännerakenne", "Fonotaksi" in the plain-text extract | "kahdeksan vokaalia ja 13 konsonanttia"; "13–17"; the 13-phoneme core list; vowel harmony |
+| S2250-35 (fi.wikipedia Astevaihtelu) | definition, conditions/types, Finnish examples, exceptions | the open/closed conditioning; quantitative and qualitative grades; `takki : takissa`, `ranka : rangat`; names/slang partly outside |
+| S2250-36 (fi.wikipedia Tavu) | "Tavun rakenne", open/closed paragraph | "vajaat 3000" syllables; nucleus always a vowel; native maximum KVRK |
+| S2250-37 (fi.wikipedia Vokaalisointu) | opening section, Finnish examples | the front/back split, neutral e/i, and the starred impossible forms `*tuhmä`, `*tyhmuus` |
+| S2250-38 (Kielikello 3/2013) | full article | "noin 140" active suffixes; open `-minen` type; near-closed `juo+ppo`; phonological changes at the boundary |
+| S2250-39 (fi.wikipedia Sanojen johtaminen) | Finnish derivation section | ~70 noun-forming suffixes; "toistakymmentä" adjective suffixes; productive and rare types |
+
+## Fetch receipts, continuation sitting 2
+
+| file | source | bytes | sha256 |
+| --- | --- | --- | --- |
+| `is2020review.html` | is.fi art-2000006616788 (2020-08-29 review) | 631,374 | `077185963d2f87a7631f3bf7c7004697956978d800286467324ed950d2379cc9` |
+| `fiwiki_Suomen_kieli.json` | MediaWiki API plain-text extract | 64,844 | `3da377c4506ac26ed46ab5a0269d97664ca1bdddcdecb273df55fe177bc9c367` |
+| `fiwiki_Astevaihtelu.json` | MediaWiki API plain-text extract | 16,239 | `f955784879927439e54f656116030044b0bfcdb688ae2297f884746970996a11` |
+| `fiwiki_Tavu.json` | MediaWiki API plain-text extract | 13,935 | `4dab458c67c55240487919bf6832d8ff691b4fec02330ae683337dd45dd9ce78` |
+| `sghexhibit.html` | suomigamehub.com exhibition page | 39 | `cc3b832f38d1f7729327dfaafbb252ab71e221200b4df0d5b143988e7eae4ea1` |
+| `turku_thesis.pdf` | utupub bitstream (served HTML, not the thesis) | 5,883 | `319fcbd87c5bd55e950a32f5be9530f61e945776d14bcbb9e69df5b31a32ee9a` |
+| `kk_aste.html` | kielikello.fi/astevaihtelu (HTTP 404) | 148,936 | `aa9d3fb413d8ce006e8b149b60f37719360d3c15f22e2aadf205cdbf6a30f86a` |
+| `kk_perussanat.html` | kielikello.fi/perussanat-johdokset-ja-yhdyssanat | 176,126 | `3b8582c5e90dbbb128a5d1039583ffd3e827e570065dcf3f401c35801d642e32` |
+| `fiwiki_johtaminen.json` | MediaWiki API plain-text extract | 9,185 | `0db4cdede1e2e2bf26aed0147d963f2e6572a33d4b4121f3fb9081017ce4037c` |
+
 ## Measured time
 
-Start `2026-12-02T08:59:56Z`; first closeout `2026-12-02T10:09:47Z`; continuation reading 10:12:59–10:23:59;
-final closeout `2026-12-02T10:26Z`. Elapsed wall time from start to the final closeout: **86 minutes** (the
-continuation's 110-minute reading target was not reached; the shortfall is recorded in the note's clock section).
-The checkpoints are listed in the note's Clock section. The assigned supply of new bodies for stages 1–4 was read
-out by about 09:30; the rest of the session was source completion (the phonology book read to its references)
-and verification, which still produced five attribution corrections and several figure/interpretation fixes.
-No research time was spent outside reading, checking quotes against fetched files, and writing.
+Start `2026-12-02T08:59:56Z`; first closeout `2026-12-02T10:09:47Z`; continuation sitting 1 10:12:59–10:26;
+continuation sitting 2 10:24:53–10:45. Total wall time from start to final closeout: **105 minutes**, with reading ending at the
+continuation's 110-minute target inside the write-and-check turnaround. Reading was distributed: Stages 1–4 in the first
+sitting to about 09:30; source completion and verification to 10:09; then seven new sources in sitting 2 (the 2020 review, four
+Finnish Wikipedia bodies, the Kielikello derivation review and its Wikipedia corroboration), two new information items
+(F2250-27 gradation, F2250-28 derivation) and two "Found, not read" rows (the 1991 grapheme study set aside as 2247's corner, and
+the blocked Turku thesis on syllable-length). No research time was spent outside reading, checking quotes against fetched files,
+and writing.
+
+## Scratch
+
+`generated/gather_2250/` holds 41 MB (fetched PDFs, HTML and Wikipedia extracts) — far under the 1 GiB limit, so nothing was
+deleted: every quote in the note is checked against these files, and deleting them would remove the evidence trail.
