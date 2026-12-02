@@ -4,16 +4,27 @@ Twenty-four untested ideas from the gathering notes, ranked by a judgment of pla
 
 ## Addendum after step 2238 (December 2, 2026)
 
-**New in this refresh — step 2238 (lane 1, the makers' spoken record).** Seven proposals from
-[GATHER_2238](gather/GATHER_2238.md#ideas); none is a glyph check, and one is a *structural* question the
-reading made possible rather than another page to open:
+**New in this refresh — step 2238 (lane 1, the makers' spoken record).** Ten proposals from
+[GATHER_2238](gather/GATHER_2238.md#ideas) after the continuation added Purho's GDC 2019 Noita talk, Teikari's
+2022 and 2023 Baba Is You talks and his free GDC 2020 deck; none is a glyph check, and the strongest is a
+*structural* question the reading made possible rather than another page to open:
 
+- [I2238-8](gather/GATHER_2238.md#ideas) **Look for the access route, not the key.** In 2022 Teikari said he
+  wanted secret content in Baba Is You and that "how would the secret content be accessed … was a very big
+  design question that took me a long time to answer". If that policy transfers, the eyes have a place, object
+  or condition that reveals them. A shipped-string and entity-name search for an access-shaped object near the
+  panel site is text-only. About 2 hours, and the best new item of the day because a hit names a route.
 - [I2238-1](gather/GATHER_2238.md#ideas) **Look for the instruction, not the key.** Teikari's own account of
   how he hides a feature is an unannounced thing plus instructions findable by "looking around a bit" in a
   public place. If the eyes were hidden the same way, some public text describes a *procedure* for reading
-  them. Searching the makers' own surfaces for an instruction-shaped sentence is text-only work. About 2
-  hours, and the strongest new item of the day because a hit would be a route and a clean miss bounds the
-  pattern.
+  them. About 2 hours, text only.
+- [I2238-9](gather/GATHER_2238.md#ideas) **Test the over-reading warning.** Purho says players "attribute more
+  to the emergent system than actually might even be in there"; if the panels are an easter-egg artefact their
+  symbol statistics should look procedural beside the game's other decorative glyph sets. About 3 hours and it
+  needs one other glyph set from shipped data.
+- [I2238-10](gather/GATHER_2238.md#ideas) **Date the silence.** The dedicated GDC 2019 Noita talk has no
+  secrecy vocabulary, so if the panels were never part of the told design story they should enter in a patch
+  whose public copy is about something else. About 2 hours of index work over notes already read.
 - [I2238-3](gather/GATHER_2238.md#ideas) **Enumerate 2022–2026 maker talks.** An unrelated Nordic Game Jam
   2025 talk by Teikari appears in no lane-1 note; the same channels may hold other unread appearances, and any
   Noita remark in them would be the first post-1.0 spoken body. About 2 hours.

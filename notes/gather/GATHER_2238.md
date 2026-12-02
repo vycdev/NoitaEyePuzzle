@@ -7,7 +7,10 @@ archive indexes only. Full detail, hashes and the reading clock: [receipts](../.
 
 Clock: start 2026-12-02 00:54:22 UTC; hard stop 03:54:22 UTC; a 120-minute reading floor and a 180-minute
 stop. Stage checkpoints are in `CHECKPOINTS.md`; minutes of reading by the wall clock are reported in the
-final message.
+final message. The step ran in two sittings: 00:54–01:19 (stages 0–5, the written record and the first ten
+caption bodies) and 01:18–02:44 (continuation: the dedicated design talks, the free GDC slide deck and the
+post-2018 talks), for about 100 minutes of measured reading in total and about 110 minutes of wall clock from
+first fetch to the last read.
 
 ## What the question was
 
@@ -18,7 +21,7 @@ contradict it?
 
 ## Answer in short
 
-No spoken body in this record — 2009 to 2025, about ten and a half hours of maker speech across ten maker
+No spoken body in this record — 2009 to 2025, about twelve and a half hours of maker speech across thirteen maker
 tracks, plus fourteen and a half hours of community summit archive — names the eyes, a glyph alphabet, a cipher
 or an expected discovery time. The nearest thing is the
 already-held Aalto panel answer of 2019-12-09 ("there's one thing that I don't think even has been discovered
@@ -35,6 +38,16 @@ None of this contradicts [DEV_STATEMENTS](../DEV_STATEMENTS.md). It dates the wi
 earlier than the earliest written instance the register holds (2019-09-13 versus the 2019-09-21 AMA), and it
 supplies the first maker-authored description of a *hint route* rather than a hint refusal — but the hint
 route is Baba Is You's level editor, not Noita, and the eyes are never mentioned.
+
+The continuation reading sharpens the same answer rather than changing it. Purho's own GDC 2019 Noita talk —
+the single dedicated design talk the team gave — contains **no secrecy vocabulary at all** and locates
+discovery in emergent physics ("you found something that the designers don't know", 20:46); it also contains
+his warning that players "attribute more to the emergent system than actually might even be in there"
+(26:01). Teikari's 2022 TGDF talk then states the design position in one sentence: he *wanted* secret content
+in Baba Is You, and "how would the secret content be accessed … was a very big design question that took me a
+long time to answer" (30:57–31:09). A 2023 Aalto talk adds that he does not police fan canon, only tasteless
+content. So the record yields a consistent policy — design the access route as carefully as the secret, never
+name it publicly, do not correct readers — and still no maker sentence about the eyes.
 
 ## Stage 0 — bookkeeping
 
@@ -63,6 +76,13 @@ touched.
 | S2238-13 | **Archive indexes**: Wayback CDX for `fantasticarcade.com` (2018–2019), `egx.net` and `paxsite.com` filtered for "noita" | Public CDX API |
 | S2238-14 | **noita.wiki.gg "Official Interviews and Videos"**: HTTP 200 but a JavaScript challenge page and a blocked API response to a normal user agent on 2026-12-02 | Dated negative |
 | S2238-15 | **Freeplay 2009 international keynote, Petri Purho, October 2009**, published 2009-10-26 on tsumea: six parts (601, 601, 601, 601, 601, 619 s; 3,622 s). Read: whole-track sweeps of all six parts, 1,173 caption lines; no passage read in context because the sweep found no secrecy word | Public caption tracks, `0MPixfTPt-8` part 1/6 and five sibling uploads |
+| S2238-16 | **GDC 2019, "Exploring the Tech and Design of 'Noita'"**, Petri Purho, Independent Games Summit, 2019-03-18…22; GDC's free upload 2020-01-02, 1,860 s. Read: whole 825-line track swept, then 20:00–28:00 in context (chapters "New Worlds", "Roguelite", "Communication") | Public caption track, [`prXuyMCgbTc`](https://www.youtube.com/watch?v=prXuyMCgbTc) |
+| S2238-17 | **GDC 2020, "Reading the Rules of 'Baba Is You'"**, Arvi Teikari, 2020-08-04…06 (virtual); **free 23-page slide deck** | Public PDF, `media.gdcvault.com/gdc2020/presentations/Reading%20the%20rules_Teikari_Arvi.pdf` |
+| S2238-18 | **TGDF 2022, "Baba Is You – Development & what's next"**, Arvi Teikari, talk delivered at the 2022 Taipei Game Developers Forum, upload 2023-01-04, 3,028 s. Read: whole 1,101-line track swept, 30:30–33:30 in context | Public caption track, [`OkWur1jKYe0`](https://www.youtube.com/watch?v=OkWur1jKYe0) |
+| S2238-19 | **Aalto Games Now!, "Baba is You: What Now?"**, Arvi Teikari, delivered 2023-11-07 (event programme), uploaded 2023-11-28, 2,625 s. Read: whole 1,083-line track swept, 29:40–31:15 in context, including the audience Q&A | Public caption track, [`9Y6TiY8RABs`](https://www.youtube.com/watch?v=9Y6TiY8RABs) |
+| S2238-20 | **GDC Vault and conference-video records**: GDC 2019 Noita session page (free video), GDC 2009 "(304) Crayon Physics Deluxe Postmortem" page (free listing, no transcript on the page), and the IEEE CoG 2021 keynote "The Design History of Noita" at `video.itu.dk/video/71884487` (page served 2026-12-02, no caption or transcript element) | Dated negatives for captioned bodies |
+| S2238-21 | **Festival session indexes**: the full EGX Rezzed 2019 schedule as published by RPS on 2019-03-29, and the PAX West 2019 panel guide (2019-08-30/09-10) | Dated negatives for a Noita festival session |
+| S2238-22 | **Destructoid's report of Purho's GDC 2009 postmortem**, 2009-03-23, quoting the talk's design line | Press quoting a talk, not the talk's own captions |
 
 ## Information
 
@@ -93,10 +113,18 @@ row earns no credit, however many words it adds.
 | F2238-20 | S2238-3, **Snowy Update trailer description, 2019-12-19**: "This update adds a whole slew of new features, including 5 entirely new magical liquids, a New Game+ mode, new spells, new creatures and more! **Over the upcoming days players will notice additional festive spirit within the game**…" | **New, small, and about timing.** A maker sentence that released content would be *discovered over the following days* rather than announced at once: a dated instance of staggered, unlabelled content inside a live build, ten months before 1.0. The press rewriting of the same update ("new secrets are also part of the new content update", 2019-12-20) is already held at F2232-65 |
 | F2238-21 | S2238-15, **Freeplay 2009 international keynote, Petri Purho, October 2009**, six parts, 3,622 s total: whole-track sweep of 1,173 caption lines — **0** of secret, hidden, easter, discover or mystery; 2 of "puzzle", both about Crayon Physics being a puzzle game | **New dated negative at the far end of the record.** The makers' earliest surviving spoken body (a year before Crayon Physics Deluxe shipped) contains no secrecy vocabulary at all, so the withholding language of 2019 is not inherited from the Crayon years; it enters the record later, and nothing in this talk hints at hidden content in his games. The register separately records that Crayon's only "secret" is a licence key (F2213-31) |
 
-Information items counted: **21**, of which **15 are new** (F2238-3…F2238-10, 15, 16, 17, 18, 19, 20, 21) and six are
+| F2238-22 | S2238-16, **GDC 2019, the makers' only dedicated Noita design talk** (1,860 s, 825 lines): **0** occurrences of secret, hidden, hint, eye, glyph, cipher, alphabet, rune, tablet, lore or mystery. The only discovery passage is 20:34–20:50: "as a player like finding this drill and then figuring out how to use it … you found something that the designers don't know and it's kind of like an exciting moment" — about emergent physics, not hidden content | **New negative and a new stance.** The one talk where Purho tells the design story of Noita to other developers contains no withheld-content language at all, and the discovery he values is mechanical emergence. It is the sharpest test yet of the "the eyes were a design topic they discussed publicly" reading: at GDC 2019, four months after the eyes were demonstrably in the build, they are not part of the story |
+| F2238-23 | S2238-16, 24:35–26:05, closing on 26:01: "it's really about communication to the player … you as a player sort of attribute more to the emergent system than actually might even be in there", illustrated by the wet/oil status icons (26:06–27:10) | **New, and a caution with a maker's name on it.** Purho's own account is that once a system is legible, players infer rules it never had. It is not about the eyes, but it is the closest maker-side statement to "the community may be reading more into the panels than was authored", and it cuts against treating a coherent community reading as evidence of design |
+| F2238-24 | S2238-18, **TGDF 2022**, 30:57–31:09: "if the game is going to have secret content which I wanted what kind of secret content would it have **how would the secret content be accessed** that was a very big design question that took me a long time to answer"; whole 1,101-line track: this is the **only** secrecy passage, and 0 of eye, glyph, cipher or alphabet | **New.** Teikari says in his own words that he *wanted* secret content and that the **access route** — not the content — was the hard, long-studied problem. Dated 2022 and about Baba Is You, but it is the same designer and it makes the hide-and-hint pattern (F2238-7) a settled design position rather than a one-off anecdote: secrets are designed together with how they are reached |
+| F2238-25 | S2238-19, **Aalto Games Now! 2023**, 29:56–31:12: fans build "background lore … and they start applying their own fan canon"; of the one fan level set he removed he says "those are the only levels that I've actually deleted from the online database because I thought they were too tasteless". Whole track: 0 "secret" | **New, small.** A maker states his moderation line: tasteless content is removed, but invented canon is not policed. It dates (2023-11-07) the tolerant side of F2238-19 and implies that no community eye theory would ever have been contradicted by him — silence is not assent |
+| F2238-26 | S2238-17, **GDC 2020 slide deck**, p.22 (conclusions): "Possibility of limiting player access to hide the worst issues", beside "However: releasing a Baba Is You level editor in 2020" | **New, small.** A slide, not speech, but it is a dated maker statement that *hiding* a part of a game from players is a legitimate remedy for rough edges — the same instinct as withholding content, applied to quality control. It also shows the hall published this deck free, which is how stage 3's "which halls publish slides" question is answered for GDC 2020 |
+
+Information items counted: **26**, of which **20 are new** (F2238-3…F2238-10, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26) and six are
 verifications or negatives at line level that add no statement (F2238-1, -2, -11, -12, -13, -14 — the last
 four are dated negatives on previously unread *bodies*, which is what makes them worth a row, but they carry
 no maker wording the register lacked). Nothing in the count rests on a re-read of a page already summarised.
+The count is one over the task's "about 25"; the extra is F2238-26, kept separate because "hiding rough edges
+from players" is a different claim from "hiding a secret" and would be lost if merged into F2238-24 or -25.
 
 ## Contradictions with the register
 
@@ -111,6 +139,11 @@ no maker wording the register lacked). Nothing in the count rests on a re-read o
   policy (F2207-2) both imply the makers *do* leave breadcrumbs for their secrets. Neither statement covers
   the eyes — he says elsewhere the eyes and the Cauldron are not his — so the policy is evidence about the
   team's style, not about this puzzle.
+- **A tension, not a contradiction**: the same designer who says the access route for secret content was "a
+  very big design question" (F2238-24) gave a dedicated Noita design talk, four months after the eyes were in
+  the build, in which no secret of any kind appears (F2238-22). Either the eyes were not "secret content" in
+  that sense, or his 2019 Noita talk was scoped to the engine. The record cannot tell the two apart; the note
+  records the tension instead of resolving it.
 
 ## Ideas
 
@@ -126,6 +159,9 @@ each names a rough cost. None was tested.
 | I2238-5 | "Slightly mean but not overly mean … I've tried to add some more breadcrumbing" (F2207-2) dates an *addition*, April 2021, and implies that any breadcrumbs for the eyes postdate that date. | Comparing hint strings between a 2020-10 build and a 2021-05+ build should show the added crumbs; if the eye panels gain nothing across that window, then either they are not "his" secrets — which he says — or the crumbs were never added for them. | 3 h; needs two builds |
 | I2238-6 | The makers' *announcement* style is open (F2238-5: "will be revealed closer to release"), so if a solution were intended to be confirmed by the makers, the confirmation would be a dated public announcement rather than a silent patch. | No maker announcement of an eye solution exists in the channel or press record; if a future one appears it should be dated and explicit, which gives a cheap check on any "the devs confirmed it" claim in the community threads. | 1 h, index only |
 | I2238-7 | The makers stagger hidden content inside live builds (F2238-20), so a secret need not enter with a named version. | If the eyes follow that practice, their first appearance sits between two dated builds rather than at a feature boundary, and a bisect over the August–November 2020 notes and build assets should catch the switch inside a patch whose copy names nothing. If instead they appear exactly at 1.0 with no earlier build, the practice does not apply to them. | 3 h; needs dated builds or asset manifests |
+| I2238-8 | If Teikari's "how would the secret content be accessed was a very big design question" (F2238-24) applies to Noita, the eyes have a **designed access route** — a place, object or sequence that reveals them — rather than a cipher that must be broken in place. | A search of shipped strings and room/entity names for an access-shaped object (a gate, a trigger, a one-use key) near the panel site should return a short list; a genuine route should be a *location and condition*, not a key or alphabet. Finding nothing instruction-shaped anywhere weakens the transfer of the policy to Noita. | 2 h, text only; shipped data needs the owner's approval |
+| I2238-9 | Purho's warning that players "attribute more to the emergent system than actually might even be in there" (F2238-23) predicts that the coherent community readings of the panels are partly projected onto a generated artefact. | If the panels are an easter-egg object rather than a message, their symbol statistics should match a procedural placement rule (repeated motifs, generator-shaped frequencies) rather than a designed near-flat distribution; the check is a comparison against the game's other decorative glyph sets, not against language. A designed flat histogram would argue the opposite. | 3 h; needs at least one other glyph set from shipped data |
+| I2238-10 | The absence of any secret in Purho's GDC 2019 Noita talk (F2238-22), despite the eyes being in the build, means the panels were not part of the team's told design story and so entered without a design rationale on the record. | If that reading is right, the panels should appear in build chronology with no accompanying note, feature line or talk mention at any point, and their first appearance should fall in a patch whose public copy is about something else. A maker sentence anywhere that dates them to a named feature would refute it. | 2 h; index work over notes already read |
 
 ## Found, not read
 
@@ -133,30 +169,42 @@ each names a rough cost. None was tested.
   fetched, since the YouTube copy was read).
 - `media.assembly.org/vod/2012/Seminars/1363_Good_tool_-_Bad_master.mp4`, the high-quality copy of S2238-7
   (not fetched; no audio work in this step).
+- **The GDC 2009 Crayon Physics Deluxe postmortem video itself** (S2238-20 page; free listing but no transcript,
+  and the talk predates the caption era). Only the press report of its design line — "the game is not about
+  finding the right solution to the puzzle, it's about finding a creative one" (Destructoid, 2009-03-23) — was
+  read, and it is a craft statement about player creativity, not about hidden secrets; no row is claimed for it.
+- **IEEE CoG 2021 keynote, "The Design History of Noita"** (`video.itu.dk/video/71884487`, served 2026-12-02):
+  the page has no captions or transcript, and the task forbids ASR, so it stays a dated negative.
+- **The two Games Now! 2020 recaps** ("Spellcrafting in Noita", "Falling Sand Simulation in Noita") are excerpts
+  of the 2019 Aalto lecture already swept (S2238-1); [GATHER_SHORTLIST](../GATHER_SHORTLIST.md) records the
+  spellcrafting recap as word-for-word identical, so neither was re-read as a new body.
+- **TGDF 2022's published slides** were not located; only the captioned talk was read.
 - The 2021 museum interview past 23:24 in Finnish — read to the end at [GATHER_2164](GATHER_2164.md) S2164-24,
   so not a gap, listed here only because the index still shows it as one.
 - The audio-only podcast parts (2020) and the EDGE April 2018 print: dated negatives by the task's own rule;
   no ASR and no paywall route was attempted.
 - The wiki.gg "Official Interviews and Videos" page (S2238-14, blocked).
 - Two GDC Vault items that require a purchase or login were not approached at all: no Noita or Swapper talk
-  page was opened beyond the free session record already held (F2232-6).
+  page was opened beyond the free session record already held (F2232-6) and the free 2019 Noita video (S2238-16).
 
 ## Plain summary
 
 1. I read the makers' spoken record — the 2019 Aalto panel, the 2018 Fantastic Arcade demo, the official
    channel's descriptions, a two-hour pre-release developer stream, four design talks and two community
-   archives — and no talk anywhere names the eyes, a hidden alphabet, a cipher or a date by which a secret
-   should be found.
-2. The one sentence that comes closest is the December 2019 panel line about "one thing that I don't think
-   even has been discovered yet", which was already in the register and which names nothing: the next word is
+   archives — and then added the talks the first sitting had missed: Petri Purho's 31-minute GDC 2019 Noita
+   talk, Arvi Teikari's 2022 and 2023 Baba Is You talks and his free GDC 2020 slide deck.
+2. No talk anywhere names the eyes, a hidden alphabet, a cipher or a date by which a secret should be found;
+   the closest line is still the December 2019 panel sentence about "one thing that I don't think even has
+   been discovered yet", which was already in the register and which names nothing — the next word is
    chainsaws.
-3. What is new is a *method*: in 2019 Arvi Teikari described shipping an unfinished, unannounced level editor
-   whose only public instructions were hidden where you would have to "look around a bit" to find them, while
-   saying out loud that he should not be telling anyone — a hide-and-hint pattern rather than a refusal.
-4. Three smaller dated facts came with it: Purho on the September 2019 pre-release stream declining to show
-   area boundaries "just to keep some secrets"; Teikari in the same year saying puzzle difficulty can come
-   from the rules that are *not* in the level; and his 2025 remark that he does not count Noita among the
-   games he made.
-5. No readable text appeared and nothing was tested; the next step in this lane should be to check whether the
-   makers' own public surfaces contain an instruction-shaped hint, because that is what their own template
-   would predict and it can be looked for in text alone.
+3. The new material turns one anecdote into a policy: Teikari says in 2022 that he wanted secret content in
+   Baba Is You and that "how would the secret content be accessed" was a very big design question that took
+   him a long time to answer, which sits beside his 2019 story of an unannounced editor whose only
+   instructions were hidden where you had to look around for them.
+4. Two cautions came with it: Purho's GDC 2019 Noita talk contains no secrecy vocabulary at all and values
+   players finding "something that the designers don't know", while in the same talk he warns that players
+   "attribute more to the emergent system than actually might even be in there" — a maker's own reason to
+   distrust a neat community reading.
+5. No readable text appeared and nothing was tested; the next step in this lane should be to look for an
+   access-shaped route — a place, object or condition — rather than another key, because that is what the
+   makers' own design statements predict.

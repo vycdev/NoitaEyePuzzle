@@ -4,18 +4,21 @@
 
 I read the makers' spoken record — the December 2019 Aalto panel in full, the September 2018 Fantastic Arcade
 demo, every description on Nolla Games' own video channel, the two-hour pre-release developer stream of
-2019-09-13 (whose captions no earlier step had read), four design talks by Teikari, Purho and Harjola between
-2010 and 2025, and two community summit archives — and no talk anywhere names the eyes, a glyph alphabet, a
-cipher or a date by which a secret should be found. The nearest sentence is the already-held Aalto line about
-"one thing that I don't think even has been discovered yet", which names nothing; the word after it is
-chainsaws. What is new is a **method**: at GAMELAB in July 2019 Arvi Teikari described shipping an unfinished,
-unannounced level editor whose only public instructions sit where you would have to "look around a bit" on
-Steam, while saying out loud that he should not be telling anyone — a hide-and-hint pattern rather than a
-refusal, and the first maker-authored hint route in this register. Three smaller dated facts came with it:
-Purho on the pre-release stream declining to show area boundaries "just to keep some secrets", Teikari on
-puzzle difficulty coming from "the rules that are not in the level", and his 2025 remark that he does not
-count Noita among the games he made. No readable text appeared; the next cheap move in this lane is to look
-for an instruction-shaped hint on the makers' own public surfaces, which is what their own template predicts.
+2019-09-13, Petri Purho's 31-minute GDC 2019 Noita talk, Arvi Teikari's GAMELAB 2019, TGDF 2022, Aalto 2023 and
+Nordic Game Jam 2025 talks, his free GDC 2020 slide deck, and design talks by Purho and Harjola from 2009 and
+2012 — and no talk anywhere names the eyes, a glyph alphabet, a cipher or a date by which a secret should be
+found. The nearest sentence is the already-held Aalto line about "one thing that I don't think even has been
+discovered yet", which names nothing; the word after it is chainsaws. What is new is a **policy**: in 2019
+Teikari described shipping an unannounced level editor whose only instructions sat where you had to "look
+around a bit", and in 2022 he said he wanted secret content and that "how would the secret content be
+accessed … was a very big design question that took me a long time to answer", so the access route is designed
+as carefully as the secret and never named in public. Two cautions came with it: Purho's dedicated Noita design
+talk contains no secrecy vocabulary at all and locates discovery in emergent physics ("you found something that
+the designers don't know"), while warning that players "attribute more to the emergent system than actually
+might even be in there"; and in 2023 Teikari said he removes only tasteless fan content, never fan canon, so
+maker silence about a theory is not assent. No readable text appeared and nothing was tested; the next cheap
+move in this lane is to look for an access-shaped route — a place, object or condition — rather than another
+key, which is what the makers' own design statements predict.
 Detail, quotations and the reading clock: [GATHER_2238](gather/GATHER_2238.md).
 
 | ID | Hypothesis | Prediction for the published structure | Rough cost | Status |
@@ -27,6 +30,9 @@ Detail, quotations and the reading clock: [GATHER_2238](gather/GATHER_2238.md).
 | I2238-5 | Teikari's April 2021 "I've tried to add some more breadcrumbing" dates an addition, so any crumbs for the eyes postdate that month. | Comparing hint strings between a 2020-10 and a 2021-05+ build should show the added crumbs; if the eye panels gain nothing across that window, either they are not his secrets — which he says — or none were added for them. | 3 h; needs two builds | unrun |
 | I2238-6 | The makers announce deferrals openly, so a maker confirmation of any solved secret would be a dated public announcement rather than a silent patch. | No maker announcement of an eye solution exists in the channel or press record; any future "the devs confirmed it" claim should therefore be checkable by a date and an explicit sentence, and a claim without one is unsupported. | 1 h, index only | unrun |
 | I2238-7 | The makers stagger hidden content inside live builds, so a secret need not enter with a named version. | If the eyes follow that practice their first appearance sits between two dated builds rather than at a feature boundary, and a bisect over the August–November 2020 notes and assets should catch the switch inside a patch whose copy names nothing; appearing exactly at 1.0 with no earlier build means the practice does not apply to them. | 3 h; needs dated builds or asset manifests | unrun |
+| I2238-8 | Teikari's 2022 "how would the secret content be accessed was a very big design question" implies the eyes have a designed access route — a place, object or condition — rather than a cipher broken in place. | A search of shipped strings and entity names near the panel site should return a short list of access-shaped objects (gate, trigger, one-use key); a genuine route should be a location and condition, not a key or alphabet. Nothing instruction-shaped anywhere weakens the transfer of the policy to Noita. | 2 h, text only; shipped data needs the owner's approval | unrun |
+| I2238-9 | Purho's "players attribute more to the emergent system than actually might even be in there" predicts that coherent community readings are partly projected onto a generated artefact. | If the panels are an easter-egg object rather than a message, their symbol statistics should look procedural (repeated motifs, generator-shaped frequencies) when compared with the game's other decorative glyph sets; a designed near-flat histogram would argue the opposite. | 3 h; needs one other glyph set from shipped data | unrun |
+| I2238-10 | The absence of any secret in Purho's GDC 2019 Noita talk, four months after the eyes were in the build, means the panels were never part of the told design story. | If so, the panels appear in build chronology with no accompanying note, feature line or talk mention, inside a patch whose public copy is about something else; any maker sentence dating them to a named feature refutes it. | 2 h; index work over notes already read | unrun |
 
 <!-- End folded step2238 -->
 

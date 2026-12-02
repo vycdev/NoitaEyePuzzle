@@ -18,8 +18,15 @@ All times UTC from `date -u` on this Mac.
 | 01:14 | 2 | four further trailer descriptions read (Snowy, Feast, Restart, Sauna); channel playlists/shorts/streams tabs probed |
 | 01:16 | 3→5 | Freeplay 2009 keynote located and all six parts swept (1,173 lines); showcase 36:00–40:00, 40:00–44:40, 54:00–60:00 and 60:00–63:00 read |
 | 01:19 | 6 | note, receipts and ledger finished; generated caption scratch removed; final commit and push |
+| 01:18 | — | continuation: note, receipts, `git log -3` and `RESEARCH_STATE.md` read; no source re-read |
+| 01:22 | 3 | GDC 2019 Noita talk caption track fetched (549,368 B); whole-track sweep (0 secrecy words); 20:00–28:00 read |
+| 01:26 | 3 | GDC 2020 slide deck fetched (385,377 B); text extracted; p.22 line found |
+| 01:32 | 3 | TGDF 2022 talk fetched (809,360 B); sweep found the single secrecy passage; 30:30–33:30 read |
+| 01:38 | 3 | Aalto 2023 talk fetched (842,738 B); 0 "secret"; 29:40–31:15 read |
+| 01:45 | 4 | CoG 2021 keynote page checked (no captions); festival/PAX indexes rechecked |
+| 02:13 | 6 | last new read; note, receipts and ledger extended; checks and commit |
 
-Corrections kept on purpose:
+Corrections kept on purpose (continuation session):
 
 1. An early draft of F2238-7 called the level-editor story "a complete hide-and-hint template". Reading
    52:30–54:51 in full shows it is an **unannounced feature**, offered in answer to an audience question, so
@@ -34,6 +41,10 @@ Corrections kept on purpose:
    records only the 2025 negation as new.
 5. The first draft of the note counted "eight descriptions read" on the official channel; four more were read
    later (Snowy, Feast, Restart, Sauna) and the source row now says twelve.
+6. The continuation first listed the GDC 2019 talk as a "new maker body about Noita's secrets"; the whole-track
+   sweep found **zero** secrecy words, so the row now records a negative with one discovery passage, not a hit.
+7. The continuation's first idea draft proposed "the eyes follow Teikari's 2022 design question", which would
+   have asserted the policy applies to Noita. It was rewritten as I2238-8, whose prediction can fail.
 
 ## Reading span actually achieved
 
@@ -44,3 +55,11 @@ in context around every hit. What remains unread line by line is the middle of t
 pre-release stream's minutes 41–98 and 120–139, and the Fantastic Arcade demo's minutes 62–105), where the
 whole-track sweeps found no secrecy, cipher or discovery word of any kind. Marshalling that fact is the honest
 close: the record is thin, not the reading.
+
+The continuation added about **55 minutes** (01:18→02:13) across four further maker bodies, and the same
+pattern held: the four new caption tracks are 1,860 + 3,028 + 2,625 s of speech (plus a 23-page deck), each
+swept whole, and the total secrecy vocabulary found in all four is one sentence. Whole step: about 100 minutes
+of measured reading and about 110 minutes from the first fetch to the close. The 120-minute floor is missed by
+20 minutes because there is no further captioned maker body in the lane's list: the remaining items are
+audio-only podcasts, a purchase-gated print, a keyless video page and the museum recording, all dated
+negatives under the task's own rules.

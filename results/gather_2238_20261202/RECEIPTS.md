@@ -31,6 +31,11 @@ Clock: start 2026-12-02 00:54:22 UTC (hard stop 03:54:22 UTC).
 | S2238-15 | https://www.youtube.com/watch?v=Y-TCoKwwamI (6/6) | 200 | 147,326 B, 207 lines | `1900b9d44e564bfd` |
 | — | https://www.youtube.com/watch?v=Fy0aCDmgnxg (auto `en-orig`) | 200 | 263,598 B, 361 lines | `15bb93bf8e0e24c2` |
 | — | https://www.youtube.com/watch?v=j8PapSJrsxE (auto `en-orig`) | 200 | 153,015 B, 226 lines | `c4bbc585e44cc3cb` |
+| S2238-16 | https://www.youtube.com/watch?v=prXuyMCgbTc (auto `en-orig`) | 200 | 549,368 B, 825 lines to 1,854.80 s | `39852b9121aa2cc7` |
+| S2238-17 | https://media.gdcvault.com/gdc2020/presentations/Reading%20the%20rules_Teikari_Arvi.pdf | 200 | 385,377 B, 23 pages | `cbd5361a794652bb` |
+| S2238-18 | https://www.youtube.com/watch?v=OkWur1jKYe0 (auto `en-orig`) | 200 | 809,360 B, 1,101 lines to 3,024.60 s | `c3a64e5d6048c600` |
+| S2238-19 | https://www.youtube.com/watch?v=9Y6TiY8RABs (auto `en-orig`) | 200 | 842,738 B, 1,083 lines to 2,623.88 s | `af594f579a4c4cdc` |
+| S2238-20 | https://video.itu.dk/video/71884487/the-design-history-of-noita | 200 | 28,246 B page, no caption/transcript element | (page only) |
 
 Two independent byte checks tie this step to step 2232: `Mr3E_voEG8Y` hashes to `ffb6f5c6…` and
 `kZsMZjzT0ZM` to `250e621f…`, matching S2232-49 and S2232-48 exactly. The two caption tracks are therefore the
@@ -70,3 +75,19 @@ The note (this step's deliverable), `CHECKPOINTS.md`, `QUOTES.tsv` and this file
 JSON and the derived text files stay under this result's ignored `generated/` and were deleted at close-out
 after the quotations below were copied out; the source bytes are re-fetchable with the command above and are
 identical to the two hashes recorded by step 2232.
+
+## Continuation (second sitting, 01:18–02:44 UTC)
+
+Started by reading the note and this file, `git log -3` and `~/eyeloop/RESEARCH_STATE.md`; nothing already
+listed was re-read. New sources: the GDC 2019 Noita talk (S2238-16), the GDC 2020 slide deck (S2238-17), the
+TGDF 2022 talk (S2238-18), the Aalto 2023 talk (S2238-19), plus the CoG 2021 keynote page (dated negative,
+S2238-20) and the festival/PAX indexes (S2238-21, dated negatives). Every caption track was swept whole and
+the passages with any discovery or secrecy word were read in context; nothing was tested, counted or fitted.
+
+Reading time in the second sitting: about 55 minutes (01:18 first fetch → 02:13 last read; the remaining time
+to 02:44 was note and ledger writing, which is not counted as reading). Whole step: about 100 minutes of
+measured reading, about 110 minutes of wall clock from first fetch (00:56) to writing close (02:44).
+
+Generated scratch (`results/gather_2238_20261202/generated/`, 2.6 MB of caption JSON, three text conversions,
+one PDF and its text dump) was deleted after the quotations were copied into the note. Nothing was kept except
+the four hashes above.
