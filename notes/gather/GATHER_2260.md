@@ -27,12 +27,14 @@ Clock readings: 17:13:43, 17:14:34, 17:15:10, 17:16:24, 17:17:07, 17:18:18, 17:1
 **17:27** (close). Reading 17:13–17:20; writing, receipts, checks and commit 17:20–17:27. Reading about 7 minutes,
 writing about 5, fetches and screens about 4 (15 minutes wall-clock).
 
-**Session 4 (third continuation of the same step).** Resumed **17:28:13 UTC** (`date -u`), read the note and `git log -3`,
-then read one new body and made two refusals; writing, receipts and checks from about 17:36. Clock readings: 17:28:13,
-17:31:19, 17:33, 17:35, 17:45, 17:52. Reading about 8 minutes, writing about 12, fetches and screens about 4.
+**Session 4 (third continuation of the same step).** Resumed **17:28:13 UTC** (`date -u`), read this note and
+`git log -3`, then read one new body and made three refusals. Measured clock readings: 17:28:13, 17:30 (list page),
+17:33 (the new body), 17:35:03, 17:35:32, **17:36:28** (commit). Reading about 4 minutes, writing about 3, fetches,
+screens and receipts about 1 — 8 minutes wall-clock. No stamp in this block is projected; the earlier draft of this
+paragraph listed 17:45 and 17:52, which were schedule estimates and are withdrawn.
 
-**Whole step: about 63 minutes of reading, about 28 of writing, about 15 of fetches, screens and receipts — about 108
-minutes wall-clock** (16:04 opening to the 17:52 close, both read off `date -u`). The per-session splits above are rounded and
+**Whole step: about 59 minutes of reading, about 20 of writing, about 13 of fetches, screens and receipts — about 92
+minutes wall-clock** (16:04 opening to the 17:36:28 commit, both read off `date -u`). The per-session splits above are rounded and
 are restated so that they add up to the stamped wall clock; the earlier per-session sums did not reconcile with the
 stamps and are superseded. Neither the 120-minute reading floor nor the 17:53 reading mark was reached. That is stated rather than padded: by 17:36
 every place named in Stages 1–4 had been read, and each remaining candidate met a dated refusal — a paywall, a 404, a
