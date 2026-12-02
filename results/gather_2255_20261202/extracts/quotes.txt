@@ -239,3 +239,38 @@ S2255-21 abstract:
 
 (All six verified verbatim against generated/gather_2255/route_youngtyros.html,
 sha256 773fe16f006f9f3aa3ff0629fe0b26aefdf9f5f40f9694df2a616393884c8504.)
+
+--- sitting 4, S2255-23 (Mason et al., CCS 2006) ---
+
+Abstract:
+  "Previous techniques have relied on being able to accurately guess words and phrases that appear in one of the
+   plaintext messages"
+
+Abstract:
+  "recovers the most probable plaintext of this type by using a statistical language model and a dynamic programming
+   algorithm"
+
+Abstract:
+  "if only the type of each message is known (e.g. an HTML page in English)"
+
+§3.1:
+  "our biggest compiled model is 872 MB and took over 8 hours to generate. It contains the results of looking at more
+   than 7 billion training characters from 300,000 HTML files."
+
+§1/§2:
+  "They chose to test their system by running it on subsets of the same training data from which they had compiled
+   their common-word lists"
+
+§1/§2:
+  "the rules they added were specifically designed to get good results on the examples they were using for testing"
+
+(All verified verbatim against generated/gather_2255/mason_twotime.pdf,
+sha256 9070806d45bff7f961f610721dcd8377a269add563a4589769f5f879677a82a6.)
+
+§4.2 / §5 (same body, added at the sitting-4 close):
+  "excellent results on test files that happened to be related to those that were trained on and terrible results on
+   all other files"
+  "The HTML results are by far the best, with more than 99% of characters correctly being decoded. The Word results are
+   the worst at 44% ... The email results fall in the middle, with 82%"
+  "The initialization vector is not regenerated after editing. This means the original document and the edited document
+   both use the same keying material."

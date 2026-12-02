@@ -1,10 +1,10 @@
 # Step 2255 pending rows (lane 2) — key progression detection and small machine-state alphabets
 
-Reading-only step, three sittings (11:50–12:44, 12:43–13:12 and 13:12–13:58 UTC, 2026-12-02). Nothing was run. These are
-the **22** unrun rows from `notes/gather/GATHER_2255.md` (section *Ideas*), in the ledger's Tier 1 shape; lane 1 owns
+Reading-only step, four sittings (11:50–12:44, 12:43–13:12, 13:12–13:26 and 13:26–13:45 UTC, 2026-12-02). Nothing was run. These are
+the **23** unrun rows from `notes/gather/GATHER_2255.md` (section *Ideas*), in the ledger's Tier 1 shape; lane 1 owns
 `notes/IDEAS.md` and should fold or strike them there. *(Correction to the first sitting's version of this file: it said
-"13" rows and omitted I2255-14; both were wrong, and the count was 19 after the second sitting and is 22 after the
-third.)*
+"13" rows and omitted I2255-14; both were wrong. The count was 19 after the second sitting, 22 after the
+third and 23 after the fourth.)*
 
 | # | Idea | Hypothesis (one line) | Prediction about the published glyphs | Test | Result |
 |---|---|---|---|---|---|
@@ -30,6 +30,7 @@ third.)*
 | 20 | I2255-20 | A progression model has no legibility gradient; transposition does. | On the record's best near-miss keys the far-end legibility stays at chance, while a transposition control shows a long legible run — so the score gap is a cliff, not a slope, and a "nearly working" score means a wrong model. | Re-score the best existing near misses for far-end legibility; compare with a transposition control. | unrun |
 | 21 | I2255-21 | "The progression is just a moving reading window" is closeable on structure alone. | A route whose start advances one cell per letter preserves the letter counts and adjacent repeats, so it cannot produce flat counts with no adjacent repeats — the route reading fails without any language model. | Synthetic route/advance plants at the eyes' length and alphabet; check counts, adjacent repeats and relabelled windows. | unrun |
 | 22 | I2255-22 | Nine traces from one start are far fewer experiments than automata identification needs. | The nine bodies supply far fewer distinct post-opening continuations than a machine of even modest size requires, so no identification procedure can run on them at any budget — the deficit is in the experiments, not the search. | Count the distinct continuations the bodies supply and compare with the distinguishing suffixes a machine of a declared size needs (a bookkeeping count at published lengths, no evaluation at cipher parameters). | unrun |
+| 23 | I2255-23 | Only alignments that cancel shared key material can be turned into text by a language model; a relabelling match cannot. | The eyes' relabelled windows are pattern matches, so the published automated shared-keystream attacks do not apply to them and their existence predicts nothing about readability. | Classify every alignment the record uses as cancellation or pattern; state which attacks are even defined for each class. | unrun |
 
 **Two-sentence summary.** The reading found that the classical manuals licence "no period found, therefore not
 periodic" only when the text is long against the key, and that every modern hidden-period detector — spectral,
@@ -40,5 +41,7 @@ legible runs, which is exactly the property a per-position relabelling destroys;
 negatives should state those three choices, and should record that all of them assume the text is a draw from a
 stationary law, which a single message cannot establish.
 
-*A fourth sitting (13:26–13:44 UTC) read one route-cipher practice guide and added no idea and no counted row; it extended
-I2255-21's cost note with the shape-menu ceiling and the crib-adjacency criterion. The row count stays 22.*
+
+*A fourth sitting (13:26–13:45 UTC) read one route-cipher practice guide and one two-time-pad attack paper. The guide added no
+row and extended I2255-21's cost note with the shape-menu ceiling and the crib-adjacency criterion; the attack paper added
+row 23 (I2255-23). The row count is 23.*
