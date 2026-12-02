@@ -17,7 +17,7 @@ Sources table). Both sessions' own additions are marked; every earlier row is un
 **A third session** resumed at **10:31Z** and closed at **10:47Z** with Stage 9 (the coverage
 census and the one unread thread), two source rows, five information rows and three ideas.
 **A fourth session** resumed at **10:47:01Z**, read the note and git log, and closed
-at **11:16Z** with Stage 10: the four-keyword Steam sweep, the guide sweep, the GitHub
+at **11:06Z** with Stage 10: the four-keyword Steam sweep, the guide sweep, the GitHub
 repository index, and a whole read of the Russian page the Stage-1 table had quoted one line
 from. It adds one source row, two negative/coverage rows, two information rows and one idea.
 
@@ -716,8 +716,8 @@ session 3 (F2251-38, -37, -39); I2251-14 from session 4 (F2251-40).
   held: -29 (the Egg Order), -31 (the document's 60% self-rating), -33 (the conflict-rate
   yardstick). Fourteen ideas were written in total and none was run.
 - **The reading floor was not met, and the reason is itself a result.** The four sessions read
-  32, 25, 15 and 26 minutes (98 in total) against about 44 minutes of writing, in a step that ran
-  09:32:04 → 11:16Z. Session 3's 15 minutes went to a deliberately different question — a
+  32, 25, 15 and 12 minutes (84 in total) against about 45 minutes of writing, in a step that ran
+  09:32:04 → 11:06Z. Session 3's 15 minutes went to a deliberately different question — a
   *coverage census* of the credited Discord archive (96 threads, 10.08 MB, every one cited
   except the thread read that session; 11 `docs/` files, all read by earlier steps) — and session
   4's 16 went to closing the venues under a keyword list rather than to more bodies, because
@@ -803,12 +803,13 @@ section is named above and in `results/gather_2251_20261202/` — not duration.
 | GitHub + guides | 10:53 | repository index (51 total, 30 listed) and two guide searches |
 | Russian page | 10:52–10:55 | `api.php` wikitext, 7,892 characters read whole; checked against F2220-22, F2219-29, F2245-54 |
 | Log HEAD | 10:52:14 | `8a86674` |
-| Reading total | 10:47–11:05 | **26 minutes** (Steam, GitHub, ru page, BWIKI module, Ciderhelm Parts 4–10) |
-| Writing | 10:55–11:21 | Stage 10, one source row, two coverage rows, two information rows, one idea, limits, clock, `SESSION4.md`, pending rows, checks, commit |
+| Reading total | 10:47–10:59 | **12 minutes** (note and log; Steam, GitHub, ru page; BWIKI module; Ciderhelm Parts 4–10) |
+| Writing | 10:55–11:06 | Stage 10, one source row, two coverage rows, two information rows, one idea, limits, clock, `SESSION4.md`, pending rows, checks, commit |
 
-Totals across the step: reading **98 minutes** (32 + 25 + 15 + 26), writing **44 minutes**,
-elapsed **104 minutes** (09:32:04 → 11:16), the fourth session closing early because the
-material it could reach was exhausted rather than because the clock ran out. Clock samples: 10:31:24, 10:38:52, 10:40:42,
+Totals across the step: reading **84 minutes** (32 + 25 + 15 + 12), writing **45 minutes**,
+elapsed **94 minutes** (09:32:04 → 11:06), the fourth session closing early because the material
+it could reach was exhausted rather than because the clock ran out; the 110-minute reading marker
+was therefore not reached in this session either. Clock samples: 10:31:24, 10:38:52, 10:40:42,
 10:41:32, 10:47:01, 10:49:24, 10:50:04, 10:52:14, 10:52:41, 10:53:26, 10:55:42.
 
 ## Receipts
