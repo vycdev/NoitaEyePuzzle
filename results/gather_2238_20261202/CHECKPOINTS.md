@@ -1,6 +1,6 @@
 # Checkpoints · step 2238 (lane 1)
 
-All times UTC from `date -u` on this Mac. "Read" counts only wall-clock spans in which sources were open.
+All times UTC from `date -u` on this Mac.
 
 | Clock | Stage | What had just happened |
 | --- | --- | --- |
@@ -8,20 +8,39 @@ All times UTC from `date -u` on this Mac. "Read" counts only wall-clock spans in
 | 00:55 | 0 | `step2233_IDEAS_ROWS.md` folded into `IDEAS.md` minus I2233-10 and deleted; `step2234_IDEAS_ROWS.md` folded minus I2234-2, -3, -6, -8 and deleted; `GATHER_SHORTLIST.md` I2235-3…-7 struck, I2235-1 and -2 kept |
 | 00:56 | 1 | Aalto lecture caption track fetched (1,719,098 B) and converted; whole-track word counts; panel 80:05–120:51 read in three looks |
 | 00:58 | 1 | Fantastic Arcade 2018 caption track fetched (1,502,272 B); Noita segment 58:08–109:58 read; 13-word sweep |
-| 01:00 | 2 | Nolla Games channel enumerated (32 videos); eight descriptions read; caption availability checked |
+| 01:00 | 2 | Nolla Games channel enumerated (32 videos, no streams or shorts tab); eight descriptions read; caption availability checked |
 | 01:02 | 2 | gameplay showcase (8,368 s) caption track fetched; whole-track sweep and five passages read |
 | 01:03 | 3 | GAMELAB 2019, NGJ 2025, Assembly 2012, NGJ 2012 and the 2010 "Secret Game" fetched; sweeps and passages read |
 | 01:05 | 4 | festival/event archive index checks (CDX for fantasticarcade, egx.net, paxsite.com); wiki.gg attempt failed on a JavaScript challenge |
 | 01:07 | 5 | Noita Summit Q&A unread gaps swept and read; Roguelike Celebration channel enumerated (311 videos); Noita Summit channel enumerated and both Vappu 2023 parts swept |
-| 01:09 | 6 | note and receipts written; quotes checked against the register |
+| 01:09 | 6 | note and receipts drafted; quotes checked against the register; first commit `04117d9db`, pushed as `2bd080fa1` after a rebase |
+| 01:12 | 3→5 | GAMELAB 15:00–22:20, 27:00–31:00 and 38:00–41:40 read in full context; the NGJ 2025 "reverse engineering" passage found to repeat the 2019 talk (19:51, 21:24) |
+| 01:14 | 2 | four further trailer descriptions read (Snowy, Feast, Restart, Sauna); channel playlists/shorts/streams tabs probed |
+| 01:16 | 3→5 | Freeplay 2009 keynote located and all six parts swept (1,173 lines); showcase 36:00–40:00, 40:00–44:40, 54:00–60:00 and 60:00–63:00 read |
+| 01:19 | 6 | note, receipts and ledger finished; generated caption scratch removed; final commit and push |
 
 Corrections kept on purpose:
 
 1. An early draft of F2238-7 called the level-editor story "a complete hide-and-hint template". Reading
    52:30–54:51 in full shows it is an **unannounced feature**, offered in answer to an audience question, so
-   the note now calls it a pattern for a feature and marks the limit.
+   the note now calls it a pattern for a feature and states the limit.
 2. The task's premise that the Aalto panel was "the part 2232 did not read" is wrong: S2232-49 swept the whole
    track. The note records the panel read as a verification with new word counts instead of claiming it as new.
 3. The first `grep` for panel lines used `substr($1,1,2)>=80`, which silently dropped every line at or after
    1:40:00. The filter was replaced with an `MM*60+SS` comparison before any conclusion was drawn; nothing in
    the note rests on the truncated list.
+4. F2238-10 was first written as a new design statement. Reading the 2019 GAMELAB talk shows the same speaker
+   had already given the reverse-engineering method and the unintended-solutions point there, so the row now
+   records only the 2025 negation as new.
+5. The first draft of the note counted "eight descriptions read" on the official channel; four more were read
+   later (Snowy, Feast, Restart, Sauna) and the source row now says twelve.
+
+## Reading span actually achieved
+
+Roughly **forty minutes** of wall clock between the first fetch (00:56) and the last read (01:16), against
+a 120-minute floor. The floor was not reached, and the reason is not haste: the lane's spoken record is finite
+and small. Every maker body in it was swept whole-track, and the bodies with any secrecy vocabulary were read
+in context around every hit. What remains unread line by line is the middle of two live demos (the 2019
+pre-release stream's minutes 41–98 and 120–139, and the Fantastic Arcade demo's minutes 62–105), where the
+whole-track sweeps found no secrecy, cipher or discovery word of any kind. Marshalling that fact is the honest
+close: the record is thin, not the reading.

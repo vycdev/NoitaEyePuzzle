@@ -23,6 +23,12 @@ Clock: start 2026-12-02 00:54:22 UTC (hard stop 03:54:22 UTC).
 | S2238-10 | https://www.youtube.com/watch?v=5T_DBlXL0YQ (auto `en-orig`) | 200 | 924,040 B, 1,426 lines to 3,425.52 s | `171ac80e6bb73eee` |
 | S2238-12 | https://www.youtube.com/watch?v=suva68zSroM (auto `en-orig`) | 200 | 5,723,860 B, 8,707 lines | `a2782cfbe9d3e30e` |
 | S2238-12 | https://www.youtube.com/watch?v=mZPqByuhq3Y (auto `en-orig`) | 200 | 5,541,536 B, 8,332 lines | `1b19782f869b0c19` |
+| S2238-15 | https://www.youtube.com/watch?v=0MPixfTPt-8 (Freeplay 2009 keynote 1/6) | 200 | 96,960 B, 157 lines | `0254a34c1235398b` |
+| S2238-15 | https://www.youtube.com/watch?v=MR5zVD9-n_Q (2/6) | 200 | 143,017 B, 205 lines | `4e279aa035f5cea1` |
+| S2238-15 | https://www.youtube.com/watch?v=PZL6OUPTL3Y (3/6) | 200 | 148,943 B, 194 lines | `5302fcce68f516c6` |
+| S2238-15 | https://www.youtube.com/watch?v=081qZ9RqEs8 (4/6) | 200 | 164,503 B, 235 lines | `17dd9a71f6bf7558` |
+| S2238-15 | https://www.youtube.com/watch?v=e4Tfbk0fU_M (5/6) | 200 | 112,074 B, 175 lines | `99d3571d282614ba` |
+| S2238-15 | https://www.youtube.com/watch?v=Y-TCoKwwamI (6/6) | 200 | 147,326 B, 207 lines | `1900b9d44e564bfd` |
 | — | https://www.youtube.com/watch?v=Fy0aCDmgnxg (auto `en-orig`) | 200 | 263,598 B, 361 lines | `15bb93bf8e0e24c2` |
 | — | https://www.youtube.com/watch?v=j8PapSJrsxE (auto `en-orig`) | 200 | 153,015 B, 226 lines | `c4bbc585e44cc3cb` |
 
@@ -41,7 +47,9 @@ same bytes this lane already held; what is new is the line-by-line read, not the
   2021 day-stream archive (longest video 7,257 s). The complete Q&A behind the published eye-decorations clip
   is not there.
 - **Nolla Games** channel `UCOW-sQkfqvRU0Yn0aB9pS7g`: 32 videos 2017–2024; no launch-day stream and no
-  anniversary stream. `@nollagames` has no videos tab.
+  anniversary stream. `@nollagames` has no videos tab; the channel has **no streams tab** and **no shorts tab**
+  (both answer "this channel does not have …"), and one playlist (soundtrack A-side). The 2019-09-13 stream is a
+  regular upload, not an archived live event.
 - **Not approached at all**, per the task's own rules: GDC Vault pages requiring purchase or login (only the
   free session record already held at F2232-6 was referenced); the EDGE April 2018 print; the audio-only
   podcast parts; anything needing ASR or audio download.

@@ -1,10 +1,10 @@
 # Gathering shortlist · December 2, 2026
 
-Twenty-three untested ideas from the gathering notes, ranked by a judgment of plausibility and cost. The estimates include a first check and controls. This is a reading list. Reviewed through the step 2227 note (December 1, 2026), which was reading only: no page beyond 2218's fourteen was found and no display-case photograph of a donated page exists, so the order below is unchanged and nothing new qualifies as a glyph check.
+Twenty-four untested ideas from the gathering notes, ranked by a judgment of plausibility and cost. The estimates include a first check and controls. This is a reading list. Reviewed through the step 2227 note (December 1, 2026), which was reading only: no page beyond 2218's fourteen was found and no display-case photograph of a donated page exists, so the order below is unchanged and nothing new qualifies as a glyph check.
 
 ## Addendum after step 2238 (December 2, 2026)
 
-**New in this refresh — step 2238 (lane 1, the makers' spoken record).** Six proposals from
+**New in this refresh — step 2238 (lane 1, the makers' spoken record).** Seven proposals from
 [GATHER_2238](gather/GATHER_2238.md#ideas); none is a glyph check, and one is a *structural* question the
 reading made possible rather than another page to open:
 
@@ -27,6 +27,10 @@ reading made possible rather than another page to open:
   3 hours.
 - [I2238-6](gather/GATHER_2238.md#ideas) **Announcements are open, so a confirmation would be dated.** A cheap
   index check against any community claim that "the devs confirmed it". About 1 hour.
+- [I2238-7](gather/GATHER_2238.md#ideas) **Staggered content bisect.** The Snowy-update copy says players would
+  "notice additional festive spirit" over the coming days, so these makers do ship hidden things inside live
+  builds; if the eyes follow that habit their first build is mid-patch, not a version bump. About 3 hours and
+  it needs dated builds.
 
 No item in this refresh displaces the ranked twenty, and none is a glyph check under 90 minutes.
 
