@@ -196,3 +196,7 @@ posted, logged in to, purchased or transcribed. Large caption JSON and derived t
 The masterclass supplies F2238-37 (the makers' own division of credit: Ollie the shaders and sound, Purho "the
 one who started the game project" with "really nice ideas about secrets and lore"); the jam kick-off is a dated
 negative folded into F2238-35. Neither was re-read from an earlier note.
+
+Three short PAX East interviews with Harjola (S2238-48, 2012-09-10, 2013-03-28, 2013-04-13; 160 + 105 + 110
+lines) were swept at 02:26: one withholding about The Swapper's story, no secrecy vocabulary otherwise. Scratch
+under `generated/g2238c/` was deleted after the quotes were copied out.
