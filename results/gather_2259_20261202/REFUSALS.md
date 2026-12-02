@@ -65,3 +65,14 @@ below stayed refused.
 | --- | --- | --- | --- |
 | 16:50 | `archive.org/wayback/available?url=reddit.com/r/metroidvania/comments/mtyfiv/...` | One 200 snapshot named: 2021-04-19 11:22:48. | — |
 | 16:50–16:51 | `web/20210419112248id_/https://www.reddit.com/r/metroidvania/comments/mtyfiv/...` (S2259-56) | 493,509-byte page whose stripped text is about 1,434 characters: a JavaScript shell with no post title, body or comments. | Not reached; no item. The Stage 4 account count is unchanged. |
+
+## Correction, 2026-12-02 17:00 UTC — the Facepalm refusal was temporary
+
+The three Facepalm refusals above (S2259-27 at 15:18, S2259-50 at 16:20–16:39, S2259-55 at 16:30–16:40) all record the
+Wayback CDX endpoint answering with its "Internet Archive services are temporarily offline" page. On a retry at
+**17:00 UTC** the same endpoint answered normally for `facepalmgames.com*`, and the studio's blog was then read:
+two bodies counted (**S2259-57**, the 2012-07-31 narrative-design hiring post; **S2259-58**, the 2013-05-24 artwork
+post plus the blog's own Archives widget and the 2012–2013 CDX post list). The refusals stay on the record because they
+are what happened at those times; they are superseded, not deleted. Inventory receipt: `FACEPALM_BLOG.md`.
+Two further per-year CDX queries (2010, 2011, 2014, 2015) timed out or returned the offline page in the same sitting, so
+posts outside 2012–2013 remain known only from the Archives widget.

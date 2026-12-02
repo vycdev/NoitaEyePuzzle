@@ -132,3 +132,31 @@ and no counted item was added in this sitting.
 
 **Kept in `generated/gather_2259/`:** one 493 KB Reddit shell capture, kept only so the refusal at S2259-56 can be
 re-checked. It is ignored and is deleted at close-out if the receipts no longer need it (see the note's receipt line).
+
+## Continuation 5 (16:54–17:15 UTC) — the Facepalm blog route reopens, then close-out
+
+The step was resumed at **16:54 UTC**. `date -u` read **16:54:07**, i.e. the 110-minute clock mark (15:05 + 110 = 16:55)
+had already passed. The sitting therefore planned to add nothing and only verify. Then the Wayback CDX endpoint, which had
+answered "Internet Archive services are temporarily offline" to three earlier attempts at the studio's dev blog
+(S2259-27, -50, -55), answered normally at **17:00 UTC**. The named Stage 3 gap was closed with two new bodies.
+
+| activity | window (UTC) | measured |
+| --- | --- | --- |
+| Clock, `git log -3`, `git status`, and a full re-read of the note's two tables and its Stage 0 exclusion list | 16:54 – 16:56 | 2 min reading |
+| Ledger audit: the 2254 rows (folded under `T2254-n`, sixteen present), the 2255 rows (twelve present), the 2256 strike list (only `I2256-4` and `-13` appear, inside the sentence that records their removal), and `notes/pending/` (2257, 2258 and 2260 left in place as directed) | 16:56 – 17:00 | 4 min reading |
+| CDX retry: `facepalmgames.com` prefix queries; the 2012–2013 post inventory enumerated (eleven distinct posts, receipt `FACEPALM_BLOG.md`); the 2012-07-31 Jubert hiring post and the 2013-05-24 artwork post fetched and read whole, plus the blog's own Archives sidebar (22 months, November 2009 – May 2013) | 17:00 – 17:05 | 5 min reading, 2 new bodies |
+| Defect found and fixed: `generated/gather_2259/` was **untracked and not ignored**, although continuation 4's receipt said it was ignored. One rule, `/generated/gather_2259/`, was added beside the step's other two ignore rules. The 484 KB capture is kept, not deleted: it is the only body behind the S2259-56 refusal. | 17:05 – 17:07 | 2 min writing |
+| The two source rows, the Stage 3 paragraph, the two information rows, the corrected counts and the clock header | 17:07 – 17:12 | about 5 min writing |
+| `python scripts/check_artifact_budget.py` (**PASS**, metadata only), `python scripts/build_research_map.py` (**PASS**, 332 nodes, 7 routes, 105 scoped exclusions), `node tests/test_research_map.cjs` (**0 fail**), this receipt and the commit | 17:12 – 17:18 | about 6 min writing |
+
+**Reading minutes, sixth sitting: about 11.** **Writing: about 13.** Whole step: **≈ 76 minutes reading and ≈ 65 minutes
+writing** over about 2 h 12 min of wall clock (15:05:50 – 17:18). The 120-minute reading floor is still short by about 44
+minutes. The cause is unchanged and is not padding-able: the three games' documented bodies are consumed, the remaining
+named routes were refused until the archive came back, and the archive's blog turned out to be a 22-month record that
+stops at the game's release.
+
+**Ignored scratch kept, and why:** `generated/g2259/` (13 MB, the Baba and Hempuli page bodies), `generated/g2259c/`
+(2.5 MB, the Text Crossing wikitext, the r/metroidvania capture and the refusal shells) and `generated/gather_2259/`
+(about 550 KB, the refusal shell plus the two Facepalm captures and the CDX listings). All three are ignored, total about
+16 MB, far below the 1 GiB scratch limit. They are kept only so the note's quotations and refusal dates can be re-checked;
+nothing binary, no game asset, no save.

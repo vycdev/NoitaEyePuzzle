@@ -13,6 +13,9 @@ eye-as-state-indicator shape check, and the "players discuss it" intent test. Co
 shape check for shown overlays versus hidden extra symbols, following Baba's strikethrough. None enters the twenty,
 because each is a reading or bookkeeping task rather than a decisive test of a cipher family; the twenty below is
 unchanged and **every entry is still unrun**.
+Continuation 5 of the same step added no idea: the Wayback archive came back online and it read the studio's own
+dev blog, a 22-month record that stops at The Swapper's release and never mentions a script, so the twenty is still
+unchanged and every entry still unrun.
 
 The struck 2256 rows are not cited in this refresh; the earlier 2256 section below is kept as history, and its citations
 of I2256-4, -9, -10, -11, -12, -13, -14, -16 and -17 are void. The eight surviving
