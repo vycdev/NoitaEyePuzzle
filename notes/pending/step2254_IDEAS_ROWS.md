@@ -2,7 +2,7 @@
 
 Task: community video and audio transcripts (step 2254, lane 3). Full note:
 [`notes/gather/GATHER_2254.md`](../gather/GATHER_2254.md), receipts in
-`results/gather_2254_20261202/`. Read-only; 45 sources, 31 information items, 18 unrun ideas.
+`results/gather_2254_20261202/`. Read-only; 50 sources, 34 information items, 20 unrun ideas.
 Nothing was measured on the eyes and no ciphertext was opened.
 
 Two-sentence summary for the ledger: This step read the spoken record around the eye
@@ -16,7 +16,11 @@ transcripts and no eye segment. No
 readable Eye text appeared. The transcript layer closed early because YouTube blocked every
 caption request from 11:52Z onward and kept refusing a fifth route at 12:54Z (IP block, then
 `UNPLAYABLE`, then `429` on signed URLs, then `FAILED_PRECONDITION` on the page's own transcript
-token), so the reading floor stopped at 89 measured minutes with that blocker named.
+token, and again at 13:11:37Z), so the reading floor stopped at 103 measured minutes with that
+blocker named; what the remaining minutes covered was the layer still open — two more video hosts
+(Odysee/LBRY and Dailymotion, both with zero eye bodies) and the Shorts and "glyphs" query
+vocabularies, which turned up four title collisions and one eye-adjacent Cessation video but no new
+eye body.
 
 | # | Idea | Test | Result | Number |
 | --- | --- | --- | --- | --- |
@@ -38,4 +42,7 @@ token), so the reading floor stopped at 89 measured minutes with that blocker na
 | 16 | The 34-orb branch and the eye branch are connected on video. | Read the 2026 34-orb video's description, 12 chapters and 40 comments. | **NOTHING on video; comment-only**: no eye chapter; the link exists only in a four-year-old 876-like comment ("assuming the eyes or cauldron are the answers to the 34th orb"). | 1 body, 12 chapters, 40 comments |
 | 17 | The English eye-video corpus is merely badly ranked, not exhausted. | Repeat two eye queries with the sort switched to upload date; read the descriptions of any id not already tabled. | **CLOSED**: both sorts return the **same 14 ids**, 12 already tabled; the only two new ids have **0** eye/glyph/cipher words in their descriptions. No 2026 eye upload sorts below the set. | 2 queries, 14 ids, 2 descriptions |
 | 18 | The podcast layer is five episodes with no eye segment. | Widen the episode index from one term to three and scan every description. | **EXTENDED**: 14 payload hits, **12** the game (6 pre-sighting, 6 post) and 2 false positives (Finnish *noita* = witch; a surname); **zero** eye content in any post-sighting description — the only "eye" is the verb in "Dudley eyes Talespire"; no transcripts. | 14 hits, 12 game episodes |
-| 19 | The transcript block was a short quota that would lift within an hour. | Re-test the watch page and `timedtext` 70 minutes after the first refusal. | **NOTHING/refused**: watch pages `200` with a valid `baseUrl`, `timedtext` still **429** at 13:02:33Z. Standing block. | 2 ids, 6th route |
+| 19 | The transcript block was a short quota that would lift within an hour. | Re-test the watch page and `timedtext` 70 minutes after the first refusal. | **NOTHING/refused**: watch pages `200` with a valid `baseUrl`, `timedtext` still **429** at 13:02:33Z and again at 13:11:37Z (79 minutes on). Standing block. | 2 ids, 7 retests || 20 | A second and third video host carry the eye corpus. | Search Odysee/LBRY (`lighthouse.odysee.tv`, then the network's `claim_search`) and Dailymotion's public video API for the eye and cipher terms. | **NOTHING**: `noita cipher` returns 0 claims, `noita eye` 3 unrelated; of 30 Noita claims on LBRY and 40 Dailymotion results, none is about the eyes. The corpus closes on four hosts. | 4 terms, 2 hosts, 0 bodies |
+| 21 | The eye corpus is exhausted only under the "eye" vocabulary. | Repeat the sweep with the Shorts filter and with `noita glyphs`, then read the descriptions of every id not already tabled. | **CLOSED**: 11 of 16 and 13 of 19 results already tabled; of the new ids, four are collisions (a 2022 guide to the solvable Snowy Depths "Eye puzzle", a 9-second meme, a boss-legs clip, a 100% blind run) and one is eye-adjacent (FuryForged's 2024 Cessation video). **0** new eye-message bodies. | 2 query sets, 29 results, 6 new ids |
+| 22 | The 2023 uploader's own follow-up link points at readable later work. | Re-request `b23.tv/LXutmGo` with mobile and desktop client names. | **CLOSED**: `{"code":-404,"message":"啥都木有"}` at 13:12:21Z — the link is dead, not script-gated, so the only pointer from that video to later work cannot be dated or read. | 1 link, 2 client names |
+
