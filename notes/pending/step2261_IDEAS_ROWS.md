@@ -2,9 +2,9 @@
 
 Task: invented and asemic scripts — what art and fiction say about a system that looks like writing (step 2261, lane 3).
 Full note: [`notes/gather/GATHER_2261.md`](../gather/GATHER_2261.md), receipts in
-`results/gather_2261_20261202/`. Read-only gathering: 71 source rows read (the Codex Seraphinianus, Xu Bing's *Book
+`results/gather_2261_20261202/`. Read-only gathering: 72 source rows read (the Codex Seraphinianus, Xu Bing's *Book
 from the Sky*, asemic theory, Tengwar and Klingon *pIqaD*, the Indus/Vinča/pseudo-Kufic/pseudo-Hebrew/pseudo-runes
-literature, Byblos/Phaistos/Linear A/Rongorongo/Ugaritic, Enochian, Dongba, Hildegard's lingua ignota, glossolalia, Twombly and Dermisache), 171 information items, 18 unrun ideas, 12 found-not-read rows and 11 dated refusals.
+literature, Byblos/Phaistos/Linear A/Rongorongo/Ugaritic, Enochian, Dongba, Hildegard's lingua ignota, glossolalia, Twombly and Dermisache), 174 information items, 18 unrun ideas, 12 found-not-read rows and 11 dated refusals.
 Nothing was run, fitted, scored or measured; no Eye input file was opened and no glyph was counted.
 
 Two-sentence summary for the ledger: I read what makers of invented scripts and asemic writing say about meaning and
@@ -47,7 +47,7 @@ different corpus and are not re-read here. No previous row in `IDEAS.md` mention
 Tengwar, *pIqaD* or pseudo-scripts.
 
 Continuation summary sentence (append to the two above if lane 1 prefers one block): the continuation sitting added
-fourteen bodies on invented scripts that actually carried text — Cherokee, Bamum, Vai, Pahawh Hmong and N'Ko — plus
+fifteen bodies on invented scripts that actually carried text — Cherokee, Bamum, Vai, Pahawh Hmong and N'Ko — plus
 Glozel (a corpus settled by dating, not by its ten readings), Xu Bing's readable Square Word Calligraphy, asemic.net's
 own manifesto page, faux Cyrillic, the class definition of undeciphered/false writing and Goodman's notation criterion;
 the common thread is that every *used* script was revised in public and every designed one has a stated rule for what

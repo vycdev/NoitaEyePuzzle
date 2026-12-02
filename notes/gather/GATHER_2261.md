@@ -16,7 +16,7 @@ this corner supplies documented cases and stated criteria. It serves no decode a
 
 **Five-line summary.**
 
-1. Seventy-one source rows were read across four named places — the Codex Seraphinianus (maker interviews, the Decodex,
+1. Seventy-two source rows were read across four named places — the Codex Seraphinianus (maker interviews, the Decodex,
    a scholarly essay, a computable-analysis thesis, a transliteration study and a statistical appraisal), Xu Bing's
    *Book from the Sky* (the artist's own account of carving it, two museum accounts, a curator's essay), asemic theory
    (the movement's definition, two scholarly treatments and three reviews) and two constructed scripts with published
@@ -68,13 +68,14 @@ Samples were taken with `date -u`; the wall clock advances slowly here because e
 | 17:36–17:38 | sitting G: Xu Bing "On Square Word Calligraphy"; undeciphered-writing-systems class; faux Cyrillic |
 | 17:38–17:41 | sitting H: Goodman *Languages of Art* summary; notation page (disambiguation, dropped) |
 | 17:44–17:45 | sitting I: Nüshu, Yi scripts |
-| 17:45→commit | writing: new section, criteria rows, tables, receipts, checks, commit (all measured samples above; this last row is the only open-ended one) |
+| 17:47–17:48 | sitting J: Pollard script |
+| 17:49→commit | writing: new section, criteria rows, tables, receipts, checks, commit (all measured samples above; this last row is the only open-ended one) |
 
-**Reading ≈ 72 minutes** by the clock (16:12→17:00, 17:14→17:25 and 17:28→17:41 plus 17:44→17:45), of which the great
+**Reading ≈ 75 minutes** by the clock (16:12→17:00, 17:14→17:25, 17:28→17:41, 17:44→17:45, 17:47→17:48), of which the great
 majority was page reading and the rest fetching and screening; **writing ≈ 45 minutes** in total (17:00→17:09,
 17:25→17:26, and 17:45 to the commit), interleaved with quote verification. The task's 120-minute reading floor was **still not met,
-by about 48 minutes**, and the reason is recorded rather than smoothed over. Both sittings ran out of reachable bodies
-before they ran out of clock: the first read 53 in about an hour, the continuation added fourteen more in thirteen
+by about 45 minutes**, and the reason is recorded rather than smoothed over. Both sittings ran out of reachable bodies
+before they ran out of clock: the first read 53 in about an hour, the continuation added fifteen more in fifteen
 minutes of reading, and after the last two encyclopaedia articles every remaining route was paywalled, refused, a
 disambiguation page or not online. Reading was not cut short to save writing time — the sections were written after
 each sitting's sources were exhausted. No test, script, score, fit or family narrowing was run at any point; the
@@ -303,7 +304,7 @@ chapter, Schwenger's book itself (only its reviews and his 2001 essay), the *Art
 conversation, Cayley's full essay (only its Hanshan Tang version), the *Believer* essay, Láng's monograph, Mäder's book
 beyond its front matter. The task's fallback — the Software Heritage archived-origin long tail named in `GATHER_2258`'s
 NEXT — was **not used**, because the condition for it (fewer than about eight new bodies by 120 minutes) was not met:
-this step read seventy-one source rows (several of them encyclopaedia entries). It remains the recorded next route for the
+this step read seventy-two source rows (several of them encyclopaedia entries). It remains the recorded next route for the
 
 ## Stage 6 (continuation sitting) — invented scripts that carried real text, and one corpus that lost
 
@@ -376,7 +377,11 @@ inside a working script, the Dongba situation in a literate tradition. Standard 
 classical script has *"as many as 90,000 different Yi glyphs"* in manuscript, with one character in *"some forty glyph
 variants"* (F2261-168), and the 1974 commission replaced that with *"756 basic glyphs"* plus 63 loan syllables
 (F2261-169). Yi also carries an explicit repeat device, a *"syllable iteration mark … used to reduplicate a preceding
-syllable"* (F2261-170), and marks only three of its four tones with distinct glyphs (F2261-171).
+syllable"* (F2261-170), and marks only three of its four tones with distinct glyphs (F2261-171). One last design-note case, the
+Pollard script, shows meaning carried by *placement* rather than by a new shape: it is an abugida whose vowel diacritic
+moves to mark tone — *"Uniquely, however, the position of this diacritic is varied to represent tone"* (F2261-173) — it
+was built by explicit borrowing from Cree syllabics (F2261-172), and it was adopted by a community that already had a
+legend of a lost script (F2261-174).
 
 ### 6b. Square Word Calligraphy — the maker's readable twin to *Tianshu*
 
@@ -543,6 +548,7 @@ Each line is one published criterion, its source, and what it would look like on
 | S2261-69 | [Languages of Art, Wikipedia](https://en.wikipedia.org/wiki/Languages_of_Art) | summary of Goodman's notation and forgery criteria | §Theory of notation |
 | S2261-70 | [Nüshu, Wikipedia](https://en.wikipedia.org/wiki/N%C3%BCshu) | a women's phonetic script, deliberately partial, with writer-dependent values | §§description, characters |
 | S2261-71 | [Yi scripts, Wikipedia](https://en.wikipedia.org/wiki/Yi_script) | 90,000 manuscript variants reduced to 756 signs by a 1974 commission | §§classical, modern |
+| S2261-72 | [Pollard script, Wikipedia](https://en.wikipedia.org/wiki/Pollard_script) | a missionary abugida with a positional tone rule | §§description, history |
 
 ## Information items (F2261-n)
 
@@ -719,6 +725,9 @@ Each item is one checkable fact, the reading date is 2026-12-02 for all, and the
 | F2261-168 | S2261-71: the classical Yi corpus holds up to 90,000 glyph variants, one word in forty forms. | "as many as 90,000 different Yi glyphs are known"; the character for "stomach" "exists in some forty glyph variants" | Variant proliferation is what an unedited manuscript tradition looks like; a glyph count measures editing. |
 | F2261-169 | S2261-71: a 1974 commission standardised the script to 756 basic glyphs plus 63 loans. | "standardized syllabary derived from the classic script in 1974 by the local Ethnic Affairs Commission"; "756 basic glyphs … plus 63 for syllables used only for words borrowed from Chinese" | Inventory reduction to a target by committee, with a stated dialect basis — design by decision, dated. |
 | F2261-170 | S2261-71: the standard script has an explicit mark that repeats the previous syllable. | "a syllable iteration mark, ꀕ … used to reduplicate a preceding syllable" | A real script supplies a device for repeats; a no-repeat corpus has no such device and needs none. |
+| F2261-172 | S2261-72: the script's designer credited Cree syllabics and a local collaborator as its sources. | "we remembered the case of the syllabics used by a Methodist missionary among the Indians of North America, and resolved to do as he had done" | Designed scripts are assembled from known solutions; a wholly unprecedented design is the exception. |
+| F2261-173 | S2261-72: the same vowel diacritic carries tone by its position around the consonant. | "Uniquely, however, the position of this diacritic is varied to represent tone … placing the vowel diacritic above the consonant letter indicates … a high tone" | A positional dimension can encode a distinction with no new glyph — an option a shape-only inventory comparison would miss. |
+| F2261-174 | S2261-72: the receiving community had a legend that a lost script would return. | "they had a legend about how their ancestors had possessed a script but lost it … When the script was introduced, many Miao came from far away to see and learn it" | A community's prior that a script exists speeds adoption; the same prior drives reading efforts on an unread text. |
 | F2261-171 | S2261-71: only three of four tones get their own glyphs; the fourth uses a diacritic. | "only three tones (high, mid, low) have separate glyphs … it is written with the mid-tone glyph plus a diacritic mark" | Partial systematicity with a stated exception is normal in a designed script. |
 | F2261-164 | S2261-69: a notation needs non-compact (finitely differentiated) characters, and without one nothing is inauthentic. | "called notational if it meets certain properties, notably that its symbols are non-compact"; forgery is possible "if and only if … there is no possible notation" | The formal version of the multiplicity problem: no notation, no wrong readings. |
 
@@ -784,7 +793,7 @@ Costs are rough agent-hours. All are stated against published structure or again
   treated as settled. The criteria table marks where each side's objection bites (C1/C3/C12).
 - **The eyes were not touched.** No eye file, glyph, count or statistic was opened, and no claim in this note is about
   the eyes' content; the "what it would say" column is words only.
-- **Encyclopaedia bodies.** Twelve of the fourteen continuation sources are encyclopaedia articles; they are recorded as
+- **Encyclopaedia bodies.** Thirteen of the fifteen continuation sources are encyclopaedia articles; they are recorded as
   bodies because each states a checkable design fact, but every one of them is a secondary account of a primary
   literature that was not read (Tuchscherer & Hair on Vai, Unseth on script invention, the Bamum archives project,
   Smalley/Wyss on Pahawh, Kanté's own writings). No claim here rests on the primary texts.

@@ -4,7 +4,7 @@ Gathering only. No test, script, score, simulation, fit, family narrowing or key
 searched; no glyph, trigram, window or panel counted or measured. All fetches were public, read-only, with a generic
 client string, a few at a time, no login, no account, no post.
 
-- `SOURCES.tsv` — the 71 source rows: URL, fetch date (all 2026-12-02), HTTP status, one short verbatim quote, and the
+- `SOURCES.tsv` — the 72 source rows: URL, fetch date (all 2026-12-02), HTTP status, one short verbatim quote, and the
   saved file under the ignored `generated/gather_2261/`.
 - Pages and conversions live in `generated/gather_2261/pages/` (about 28 MiB; not committed). PDFs were converted with
   `pypdf`; HTML with a 30-line local `html2txt.py`. Both helpers are uncommitted scratch under `generated/`.
@@ -35,9 +35,9 @@ umn_asemic.txt` before the correct UMN slug, `pages/rohonc.*` dropped as a recor
 
 ## Continuation sitting (17:26–17:41 UTC, same day)
 
-Fourteen new bodies read, all fetched at 200 with the same generic client string: Cherokee syllabary, Bamum scripts, Vai
+Fifteen new bodies read, all fetched at 200 with the same generic client string: Cherokee syllabary, Bamum scripts, Vai
 syllabary, Pahawh Hmong, N'Ko script, Glozel, asemic.net, Xu Bing "On Square Word Calligraphy", Undeciphered writing
-systems, Xu Bing (artist article, background only), Faux Cyrillic, Languages of Art (Goodman summary), Nüshu, Yi scripts. New refusals:
+systems, Xu Bing (artist article, background only), Faux Cyrillic, Languages of Art (Goodman summary), Nüshu, Yi scripts, Pollard script. New refusals:
 `en.wikipedia.org/wiki/Book_from_the_Ground` 404, `…/Book_from_the_Ground_(Xu_Bing)` 404, `en.wikipedia.org/wiki/
 Glozel_tablets` 404, `…/Pseudo-script` 404, `…/Emergent_writing` 404, `mitpress.mit.edu/9780262528191/…` 403;
 `en.wikipedia.org/wiki/Notation` served a disambiguation page and was dropped. Files: the twelve `.html` pages above
