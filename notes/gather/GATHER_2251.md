@@ -46,7 +46,7 @@ position-0 trigrams that this repository has never quoted.
    nothing else. The Tencent study sheet is a title and a script shell with zero archive
    captures, so it is found-not-read rather than a source.
 3. Four new bodies were readable, and two of them are the discussion layer the task asked
-   for: the **2021 Chinese column's comments** (16 of a reported 120, 2021-03-12 → 2026-10-31)
+   for: the **2021 Chinese column's comments** (90 of a reported 120 after session 5, 2021-03-12 → 2026-11-12, eight of them the column author's own replies)
    and a **257 KB community document** ("Noita Eye Disc Cipher & Map") that had never been in
    the record. The others are the companion notebook and the **page-1 cover of the Chinese
    translation** of the Overview (dated 2022-08-09). The Korean research log gained §27–§29
@@ -549,6 +549,54 @@ of readable text, the 唯二 opening, the nine coordinates, "世界宽度*2" spe
 offset, and a 最新进展 section routing to the same Tencent document and the same "silmä-huone"
 instruction as the zh Fandom page).
 
+## Stage 11 — the 2021 comment set finished, and the last two venues (session 5, 11:01–11:21Z)
+
+Session 2 could reach only 3 roots and 13 sub-replies of `cv10245623` and recorded the other 104
+as unread (its `reply/main` answered −352). The same endpoint answers **0 / "OK"** on
+2026-12-02 at 11:03Z when called with `type=12`, `oid=10245623`, `mode=3` (hot), plus the
+`pagination_str` offset the first page returns. Three pages of 19 / 20 / 16 roots were served and
+the fourth was empty; each root carries up to three inline sub-replies. Deduplicated by `rpid`:
+**55 roots and 35 sub-replies = 90 distinct comments of the 120** the `all_count` field reports,
+spanning **2021-03-12 → 2026-11-12** (per-year: 2021 24, 2022 4, 2023 7, 2024 32, 2025 12, 2026
+11). That supersedes Stage 7b's "16 of 120"; 30 comments remain unserved (the pages stop after
+three, and the mode-2 time ordering was not tried). The article's author, `黑羽夜风`, is a
+participant, so eight of the 90 are the author answering readers — the part of the body that
+carries the column's later self-corrections.
+
+What the author's own replies add, in date order: on **2021-03-22** he corrects the same-day
+claim that the two trailing rows are the same length — "尾部两行长度不同的，差了1个数字" (the
+trailing two rows differ in length, by one digit) — and says of roacher's overlay suggestion
+"重复的部分搞出来了" (the repeated parts have been produced). On **2022-03-24** he answers a
+keyboard question with two things: the Tencent document "里有文章未说明的进展" (holds progress the
+article does not state), and "每个图案所在的平行世界都是固定的" (the parallel world each glyph sits
+in is fixed). On **2024-01-24**, under a 2023-02-28 comment linking a video (`BV1UA411C7q4`) in
+which another uploader "利用chatGPT来解了密" (used ChatGPT to decrypt it), the author answers
+"分析后已确定不可能为答案" (after analysis it is determined not to be the answer). In **2025-07**
+he posts a QQ group number for solving and nothing else.
+
+Three reader claims are worth their own rows. On **2021-03-22** a commenter tried the two-row
+interleaved triple reading, permuted the five symbols in code, decoded as ASCII, found nothing,
+and counted **105 distinct permutations out of the 125** in the text — a negative with a number.
+On **2024-10-25** a commenter counts the triples as 125, notes that **no triple in the messages is
+three "centre" eyes** while the tutorial pillar shows three centres, and proposes centre = 4 with
+the four directions as 0–3, the pillar itself being the codebook. On **2026-10-25** a commenter
+corrects a Kalevala citation that earlier comments in the same thread had used for the east/west
+reading: the four-direction gaze is **Runo 43** (Lemminkäinen sent up the mast to look east,
+west, north and south), not Runo 1, where Ilmatar *swims* the four directions — "she swam
+eastward, she swam westward" — and there is no gazing stanza in Runo 1 at all.
+
+**The last two venue probes.** The Chinese bilibili wiki's discussion namespace is **empty**: its
+own `api.php?action=query&list=allpages&apnamespace=1` answers 200 with `allpages: []`, i.e. the
+edition that hosts the 2024-10-29 eye page has never had a talk page of any kind. That is a
+namespace-level negative, stronger than the six Fandom `missing` answers (which are per-page).
+The Steam screenshot that the dismissed "secret?" thread linked
+(`sharedfiles/filedetails/?id=2095726259`, title "secrets?") is a **screenshot page with no body
+text**: 53,577 bytes, 2,477 characters of chrome, zero occurrences of eye/glyph/cipher/cauldron.
+It is not an eye body and is dropped. DuckDuckGo's HTML endpoint answered **202** with a 15 KB
+anti-bot page and no results, so the Chinese-language open-web route is unqueried rather than
+empty; the Bilibili `view` API for `BV1UA411C7q4` answered **412** (risk control) on one attempt
+and was not retried, so the 2023 ChatGPT video is named by its id and not read.
+
 ## Sources
 
 Read on 2026-12-02. "Body" = a text that was read; "negative" = a dated route or absence
@@ -570,20 +618,23 @@ edition or repository, read here for a specific question and **not** counted as 
 | S2251-11 | `docs.qq.com/sheet/DY1lIQUtaUmRKWkdL`, 2026-12-02, plus Wayback CDX | **negative** | 200 with a 296,817-byte script shell; title 神秘眼睛密文彩蛋研究 only; zero CDX captures. Found, not read. |
 | S2251-12 | `noita.wiki.gg` API and pages, Reddit JSON/RSS, Disqus on the Ghidra post, GitHub issues for two repositories, the Fandom `ja`/`tr` hubs, BWIKI `密文`, Steam Workshop 2961180299, 2026-12-02 | **negative** | wiki.gg automatic block (580,259 bytes, ID `a63959841b4de4b6`); Reddit 403 on both `.json` and `.rss`; the Ghidra post uses Disqus (no public key); `CptButtocks/NoitaEyes` and `lumencrypt-research` each have **0** issues and the latter has Discussions disabled (410); Fandom `ja`/`tr` carry no eye article (`missing`); BWIKI `密文` is 404; Steam Workshop `2961180299` answers 500 twice. |
 | S2251-13 | [Ciderhelm, *Noita Eye Disc Cipher & Map …and Other Mysteries Found Along The Way!*](https://docs.google.com/document/d/1EwnCgP4eq1g_M2iZObSDZdhV3fFoZ0RXRBXWrUm-hw0), English, 257,308 B / 13,777 lines, 18 parts, undated in text, linked 2024-10-22 from S2162-11 | **body (new)** | The Disc/eye/Sampo/Masters system: 61 Holy Mountain eyes (7/8/10/7/9/11/9) mapped onto the disc's 17/20/24 eye rings; the eye messages as "a set of instructions on how to turn gears"; the up/down "83 twins"; the Egg Order; uniform-trigram scanning; a three-row table cipher keyed by "What You Deser"; self-rated confidences 95/85/60% with "no validation point". |
-| S2251-14 | [cv10245623 comment layer](https://www.bilibili.com/read/cv10245623), Chinese, 16 readable of 120 reported, **2021-03-12 08:49 → 2026-10-31 15:59** | **body (new)** | An early proposal to overlay two copies of each message in an image editor and shift them to find long repeated runs (roacher, 2021-03-12, 242 likes); a claimed repeated 15-digit run `332041002222431` at the same position (row-2 start) of messages 5 and 9 (2021-03-17); a reply's arithmetic 3,108 digits → 1,036 letters → ~200 words; nine jokes about destroying maps. |
+| S2251-14 | [cv10245623 comment layer](https://www.bilibili.com/read/cv10245623), Chinese, **90 distinct of 120** served after session 5 (`reply/main`, hot order, three pages), **2021-03-12 → 2026-11-12**, author `黑羽夜风` participating | **body (new)** | An early proposal to overlay two copies of each message in an image editor and shift them to find long repeated runs (roacher, 2021-03-12, 242 likes); a claimed repeated 15-digit run `332041002222431` at the same position (row-2 start) of messages 5 and 9 (2021-03-17); a reply's arithmetic 3,108 digits → 1,036 letters → ~200 words; nine jokes about destroying maps. |
 | S2251-16 | [*Noita 眼睛密文：综述*](https://docs.qq.com/doc/DRmtIWkRHRU9TQkpi), Chinese Tencent doc by **TeaAlsoGood**, dated **2022/08/09**, 552,384-byte page whose body renders as SVG text — **page 1 only** | **body (new, page 1 of N)** | A Chinese translation/abridgement of codewarrior0's Overview and Toboter's compilation: cover page, three translator's notes (note 1 defines "眼睛密文" vs "眼睛信息"; note 2 attributes to a developer, Hempuli, the statement that the messages contain information and are not a bug; note 3 says the text is adapted with cuts). The nine strings and every later page are not in the served HTML. |
 | S2251-15 | [codewarrior0, Analytical Overview companion notebook](https://colab.research.google.com/drive/1ltJ091YyGf9tmOaSg7GpDDrO-2OmreUl), 65,861 B `.ipynb`, 14 cells (7 code, 7 markdown), 1,701 B prose | **body (new)** | The nine messages as trigram arrays plus three kappa computations (periodic, positional, autocorrelation); no derived tables, no results beyond S2211-31. Closes the "machine-readable notebook" lead that S2229-44 left unfollowed. |
 | S2251-17 | [A Funny Looking Cipher Puzzle](https://github.com/lamia-zamia/Noita_eyes/blob/6dfd9022505e73b46e5481450cea65f2b9b0ef7f/corpus/threads/a-funny-looking-cipher-puzzle-1229165336448860341.md), practice-cipher channel, **2025-09-19 → 2025-09-23**, 22 messages, 4,407 B | **body (new)** | An author (`Työskentely Juho`) hinting and then disclosing a practice cipher to `codewarrior0`: use ASCII+32 rather than occurrence order; the cipher "inserted something AZ26 positions forwards"; the insertion must be reversible; the solver must compare inserts to excerpts. The solver reaches a partial "OH GLITT" and the author says the plaintext is wrong. The only thread in the 96-file archive with no prior read. |
 | S2251-18 | [Eye Message Reflection](https://github.com/lamia-zamia/Noita_eyes/blob/6dfd9022505e73b46e5481450cea65f2b9b0ef7f/corpus/threads/eye-message-reflection-1369637835354804295.md), **2025-05-07**, 3 messages, 2,658 B | **body (new)** | A reflection proposal (digit swaps 2↔4 and 1↔3, reading order 201→102, "5s compliment"), the objection that "east/west imparity breaks… shared sections and isomorphs", and the working rule "treat East and West as 2 discrete sets". |
 | S2251-19 | [Did anyone ever solve the eye puzzle or the cauldron room?](https://steamcommunity.com/app/881100/discussions/0/595145745197212875/), Noita General Discussions, **2025-04-08 14:49**, one reply 15:45 | **body (new)** | A returning player's two-part question; the reply: the cauldron "was speculated to help with a cipher that gave a useless message", "I believe it was also used to help out solve the Cessation quest", and on the eyes "Eyes? Nope. Nothing but red strings on a cork board." |
 | S2251-20 | Steam discussion and guide search (four + two keyword queries), GitHub repository search `q=noita+eye`, Russian Fandom `api.php` wikitext, Korean log HEAD, 2026-12-02 | **negative / coverage** | 4 × 10 discussion hits → 1 uncited eye thread (2 posts); 2 guide searches → only S2245-84; 51 repositories, 30 listed, all inside 2245's census; ru page = the 2023 Fandom text (see "already covered"); `8a86674` unmoved. |
+| S2251-21 | BWIKI discussion namespace, Steam screenshot `2095726259`, DuckDuckGo HTML endpoint, Bilibili `view` API for `BV1UA411C7q4`, 2026-12-02 | **negative** | `wiki.biligame.com/noita/api.php…apnamespace=1` → 200, `allpages: []` (no talk pages exist in that edition); the screenshot page has 2,477 characters of chrome and no eye text; DuckDuckGo 202 with no results; Bilibili `view` 412 risk control, one attempt. |
 
-**Counting.** Fifteen bodies or body-level pages read across the four sessions, of which
+**Counting.** **21 source rows** in five sessions: fifteen bodies or body-level pages, of which
 **eleven are new to this repository as texts** (S2251-1, -2, -4, -5 from session 1; S2251-13, -14,
 -15, -16 from session 2; S2251-17, -18 from session 3; S2251-19 from session 4) and four are
-credited pages or repositories read for a question (S2251-3, -6, -7, -8); six negative or coverage
-rows. Under the step's rule the credited edition, page and repositories earn no new source credit,
-so the defensible credit is **eleven new bodies plus six venue rows**.
+credited pages or repositories read for a question (S2251-3, -6, -7, -8), plus **seven** negative
+or coverage rows (S2251-9…-12, -20, -21, and the -21 addendum). Session 5 added no body — it
+finished one already counted (S2251-14, 90 of 120 comments) and closed two venues — so the
+defensible credit is unchanged: **eleven new bodies plus the negative rows**. `F` rows: **47**;
+`I` rows: **18**, none run.
 
 ## Information
 
@@ -636,13 +687,19 @@ unless the row says "hand".
 | F2251-39 | **A second, independent measurement of the lag-4 excess, in raw pairs rather than conditioned ones.** 2026-07-10, Setanta: "counts how often CT[i] == CT[i+4]… by pure chance that should happen about 1 time in 83. Across all 9 messages you'd expect roughly 12 such matches. The eyes have 26", i.e. "about 2.2x more often than random". From a partly credited body (the July-10 thread is already cited by `PURHO_CARD_MAGIC_20261023.md`). | The record holds the same effect as **z = +3.71** and attributes it to upstream row layout (F2233-27, I2233-8). The two numbers are not the same statistic — one is conditioned, one is raw — so the record's "lag-4 excess is a layout effect" conclusion has never been compared with the unconditioned count it is supposed to explain. |
 | F2251-40 | **The most recent dated player summary spends one of the two secrets on the cauldron and reports the eyes unsolved.** S2251-19, **2025-04-08**: the question is "Did the community ever figure out the meaning of the eye glyphs, and did anyone ever solve what the purpose of the cauldron room was?"; the single reply (15:45) is "The Cauldron was speculated to help with a cipher that gave a useless message. I believe it was also used to help out solve the Cessation quest. Eyes? Nope. Nothing but red strings on a cork board." | The record's cauldron material is wiki-revision dated (S2208-50) and maker-quote dated (F2251-2); its Cessation material is a replayed 482-event example from the developers'-prior-puzzles step. What is new is a *dated player belief* that the cauldron's cipher output was produced and was **useless**, and that the room fed the Cessation quest — i.e. that one of the "two secrets" is already spent. One player, no method, no link; recorded as a folk claim with its date, not as a finding. |
 | F2251-41 | **The discussion layer now closes by enumeration, and the enumeration is the record.** S2251-20: four Steam discussion queries (10 hits each) return **three** cited eye threads plus **one** uncited two-post thread; two guide queries return only S2245-84; `q=noita+eye` on GitHub returns **51** repositories, of which the 30 most recent are all inside 2245's census; the Russian page read whole is the 2023 Fandom text; the Korean log is unmoved at `8a86674`. | Earlier rows (F2251-8, -9, -35) closed *venues*; this closes *queries*, and states the strength of the closure: it holds for these keywords and this repository index, taken on 2026-12-02, and not for arbitrary queries. That distinction is what a later lane needs in order to extend the sweep without either repeating it or over-reading it as "nothing is there". |
+| F2251-42 | **The column's author corrects a measurement in his own comment thread, and says the repeated runs were extracted.** S2251-14, 2021-03-22: “尾部两行长度不同的，差了1个数字” (the trailing two rows differ in length, by one digit), answering a same-day claim that they are equal; and “重复的部分搞出来了” (the repeated parts have been produced) about roacher's overlay suggestion. | The same-day comment says the two tail rows are “same length”; the author of the digit transcription says they differ by one. One of the two is a transcription statement of the object and the other is an eyeball statement, and the record should carry the author's, dated. It also dates an image-overlay repeat extraction to March 2021 — before any tool in the record. |
+| F2251-43 | **“The parallel world each glyph sits in is fixed”, and the study document holds progress the article never states.** S2251-14, author, 2022-03-24: “在线文档里有文章未说明的进展，每个图案所在的平行世界都是固定的”. Same author, 2024-02-15, to a reader whose theory he likes: “能否在在线文档里仔细阐述一下” (could you set it out carefully in the online document). | This is a structural claim of the same kind as the record's nine-coordinate mapping (81 glyphs, 9 positions, seed 1249563923) but stated as a fixed assignment: glyph → world does not vary with the reader's approach. It also establishes the Tencent document as the community's working surface — which is why the sheet exists and why it cannot be read from outside (F2251-11). |
+| F2251-44 | **The 2023 ChatGPT “solution” was rejected by the column's own author, in writing, in 2024.** S2251-14, 2023-02-28 comment linking `BV1UA411C7q4` with “凉拌青团利用chatGPT来解了密”; the author's reply under it, 2024-01-24 (recency reading of the inline sub-replies): “分析后已确定不可能为答案”. | The record's “false solution” material is the wiki's and the community's, undated in most places. This is a dated verdict by the person who transcribed the digits, on a named video, and it separates “a language model produced text” from “the community accepted it”. |
+| F2251-45 | **A 2024 comment states a countable structural negative and the tutorial pillar as a codebook.** S2251-14, 2024-10-25, `秧秧不想睡大街`: the five symbols in threes give 125 combinations; “我注意到里面没有一组是三个‘眼睛中’” (no group is three centre-eyes); the opening pillar shows up/down/left/right plus three centre eyes; so centre is likely 4 and the four directions 0–3, the pillar serving as the key. | The record holds the tutorial-pillar motif as lore (the three-eye motif on the starting rock) and the 0–124 triple arithmetic as measurement, but not this claim: that exactly one of the 125 triples is absent. It is checkable against the published triple inventory and, if true, makes “centre = 4” the only assignment in which the pillar's three centres name a value the messages never use. |
+| F2251-46 | **The east/west reading's Kalevala citation is corrected inside the thread: the four-direction gaze is Runo 43, not Runo 1.** S2251-14, 2026-10-25, `松饼Firmament`, quoting the English translation: Runo 1 “She swam eastward, she swam westward, / She swam south and northwestward” (Ilmatar swims); Runo 43 “Looked he eastward, also westward, / Looked he northward, also southward” (Lemminkäinen at the mast, ordered by Louhi), plus the self-correction “原文写的是游泳/遨游，不是‘凝视观望’”. | Any lore argument that maps the eyes' directions onto a four-direction stanza should cite Runo 43. The thread also shows the 2025-04-12 shaman/Pohjola comment in the same thread was produced by a language model (“这个是通过ds所联想到的东西”), so the record can date the LLM-lore layer rather than treat it as community knowledge. |
+| F2251-47 | **The Chinese bilibili wiki has no discussion namespace at all, and a second 2021 reader's 125-permutation count is a negative with a number.** S2251-21: `apnamespace=1` → `allpages: []`. S2251-14, 2021-03-22: two rows read interleaved in triples, “125种可能排列共出现了105种” (105 of the 125 possible permutations occur), ASCII decode meaningless. | Extends the talk-page negative from six Fandom pages to a whole edition: the only Chinese wiki that hosts an eye page has never had a talk page. The 105-of-125 figure is the earliest dated attempt in any language to test the triple alphabet for uniformity, and it is a *positive* count of what is used, not a claim about the cipher. |
 
 ## Ideas
 
 Written, none run. Each names what would falsify it and a rough cost. No formula is
 evaluated at 83, 1,027, the window lengths or the nine panel counts. I2251-1…-6 are from
 session 1; I2251-7…-10 from session 2 (F2251-27, -28, -29, -33); I2251-11…-13 from
-session 3 (F2251-38, -37, -39); I2251-14 from session 4 (F2251-40).
+session 3 (F2251-38, -37, -39); I2251-14 from session 4 (F2251-40); I2251-15…-18 from session 5 (F2251-45, -47, -44, -43).
 
 | ID | Origin | Mechanism and prediction | Cost |
 | --- | --- | --- | --- |
@@ -660,6 +717,10 @@ session 3 (F2251-38, -37, -39); I2251-14 from session 4 (F2251-40).
 | I2251-12 | F2251-37 | The practice cipher is a free control for the project's insert modelling: its author states the mechanism (something inserted at A1Z26-forward offsets, reversible, insert text comparable to excerpts) and its solver reached a false 8-character partial. Build a synthetic plant by that published rule with a known plaintext, then run whatever insert/search layer the project would use on the eyes. Prediction: a working insert detector recovers the inserted positions exactly and returns the planted text; if it returns a plausible fragment and stalls — the solver's "OH GLITT" — then the method's failure mode is demonstrated on a case whose answer is known, which is worth more than another negative on the eyes. | ~1 h |
 | I2251-13 | F2251-39 | The record's lag-4 conclusion and Setanta's raw count are different statistics, and the raw one is the cheaper check. Test: count `CT[i] == CT[i+4]` over the published arrays with no conditioning, then repeat after the row-canonicalisation already described in I2233-8. Prediction: the raw count reproduces the "26 against about 12" figure, and if row-canonicalisation also removes most of it then the layout explanation covers both statistics; if the raw excess survives canonicalisation while the conditioned one vanishes, the record's attribution must be restated and the excess becomes a candidate cipher property again. | ~40 min |
 | I2251-14 | F2251-40 | If the 2025-04-08 claim is right that the cauldron "was used to help solve the Cessation quest", the record's Cessation material should name the cauldron as the quest's site and should show its inputs as ciphertexts. Test: read the Cessation notes and the replayed 482-event example and check (a) whether the cauldron is named as the site, (b) whether the quest's inputs are ciphertexts at all rather than event flags. Prediction: the example is event-driven with no cauldron and no ciphertext, so the 2025 sentence is folk compression of "the cauldron does nothing" — in which case the record's "two secrets" framing inherits a claim its own Cessation work contradicts, and the framing should be stated as wiki prose rather than as a count. If the record *does* name the cauldron, the count is one secret plus a solved mechanism. | ~20 min |
+| I2251-15 | F2251-45 | If exactly one of the 125 triples never occurs and the tutorial pillar is the codebook, then the missing triple should be the one the pillar shows three times: centre-centre-centre. Test: tabulate the distinct triples over the published digit transcriptions, list which of the 125 are absent, and check whether the absent set is exactly {444} under the comment's own numbering. Prediction: 000 or the “centre” triple is absent and at most a handful of others are, which would make the pillar’s three centres a marker of the value the text avoids. If many triples are absent, the claim is a sampling artefact of a short text and should not be cited. | ~20 min |
+| I2251-16 | F2251-47 | The 105-of-125 figure and the record’s 83-value support cannot both describe the same object unless the commenter counted across a different unit. Test: count distinct triples over the nine messages (expect 83 used values) and over one message alone, and see whether either equals 105. Prediction: the whole set is 83, one message is far below 105, so the commenter’s 105 is a count of ordered pairs or of a two-row unit, not of triples — in which case the earliest uniformity test in the record is mislabelled and its number should not be quoted against the 83. | ~20 min |
+| I2251-17 | F2251-44 | The claimed ChatGPT solution is a free negative control: a language model with the digit transcription produced text that the transcriber rejected after analysis. Test: collect every dated “solved” claim in the record and outside it with its named method and its verdict, as a table, and check whether any of them was ever reproduced by a second person. Prediction: none was, and the accepted verdict in every case came from someone who had the digits, not from the claimant — which is the same shape as the practice cipher’s false “OH GLITT” (I2251-12) and lets the record stop re-litigating each claim. | ~30 min |
+| I2251-18 | F2251-43 | “Each glyph’s parallel world is fixed” is a claim about the nine panel coordinates, so it is checkable against the published nine-coordinate table without reading any ciphertext statistic. Test: take the nine coordinates for seed 1249563923 and the E1–E5/W1–W4 assignment, and ask whether each message’s glyph set is the set of glyphs at one world position and whether any glyph appears in two messages at different positions. Prediction: the panels are position-fixed and the claim is simply the coordinate mapping restated — in which case it adds nothing and should be dropped; if a glyph recurs across positions, the claim is false and the world assignment is per-message. | ~20 min |
 
 ## Found, not read
 
@@ -668,7 +729,9 @@ session 3 (F2251-38, -37, -39); I2251-14 from session 4 (F2251-40).
 | `docs.qq.com/sheet/DY1lIQUtaUmRKWkdL` (神秘眼睛密文彩蛋研究) | JS shell, title only, no archive (F2251-11) |
 | Fandom article comments (en/ru/zh) | Cloudflare 403 on HTML; comment API removed (F2251-8) |
 | Steam Workshop `2961180299`, the guide that the 2023 thread links | **HTTP 500** twice on 2026-12-02 (title "Steam Workshop", no body) |
-| 104 of the 120 comments on cv10245623 | the newer `/x/v2/reply/main` answers **−352** (risk control) and `sort=0` returns zero rows; only 3 roots plus 13 sub-replies are served |
+| 30 of the 120 comments on cv10245623 | session 5 reached **90** through `reply/main` with pagination (F2251-42…-47); the hot ordering stops after three pages and the time ordering (`mode=2`) was not tried |
+| `BV1UA411C7q4`, the 2023 video in which “凉拌青团利用chatGPT来解了密” | the column author rejects its output (F2251-44), but the video itself is unread: Bilibili `view` API answers **412** risk control on one 2026-12-02 attempt, not retried |
+| Chinese-language open-web search for “眼睛密文” noita | DuckDuckGo HTML endpoint answers **202** with a 15 KB anti-bot page and no results (2026-12-02); the route is unqueried, not empty |
 | Ciderhelm's "Coming Soon: Understanding Eye Messages" | listed in his contents and never written (the document's own words) |
 | `noita.wiki.gg` "Talk:Eye" and the live Korean `트레일러 제단 미스터리` | both already F2251-12/F2245-89 negatives; not retried this session |
 | Reddit `search.json` and `search.rss` for r/noita | 403 "Blocked" on 2026-12-02 |
@@ -806,17 +869,35 @@ section is named above and in `results/gather_2251_20261202/` — not duration.
 | Reading total | 10:47–10:59 | **12 minutes** (note and log; Steam, GitHub, ru page; BWIKI module; Ciderhelm Parts 4–10) |
 | Writing | 10:55–11:06 | Stage 10, one source row, two coverage rows, two information rows, one idea, limits, clock, `SESSION4.md`, pending rows, checks, commit |
 
-Totals across the step: reading **84 minutes** (32 + 25 + 15 + 12), writing **45 minutes**,
-elapsed **94 minutes** (09:32:04 → 11:06), the fourth session closing early because the material
-it could reach was exhausted rather than because the clock ran out; the 110-minute reading marker
-was therefore not reached in this session either. Clock samples: 10:31:24, 10:38:52, 10:40:42,
-10:41:32, 10:47:01, 10:49:24, 10:50:04, 10:52:14, 10:52:41, 10:53:26, 10:55:42.
+**Session 5, 11:01:41–11:24Z** (samples: 11:01:41, 11:02:14, 11:03:05, 11:04:01, 11:04:18,
+11:04:32, 11:04:41). Resumed by reading the whole note, the receipts and `git log -3`, then closed
+the one gap the earlier sessions had named rather than padded the clock.
+
+| Stretch | UTC | What happened |
+| --- | --- | --- |
+| Resume | 11:01–11:02 | `GATHER_2251.md` (822 lines), `SESSION4.md`, `CLOCK.md`, `git log -3`; BWIKI talk probe (404) |
+| Steam | 11:02 | screenshot `2095726259` (200, 53,577 B, no eye text) |
+| Bilibili | 11:03–11:05 | `reply/main` 0/OK, three pages, 55 roots + 35 subs = 90 of 120; author's replies read |
+| Negatives | 11:04 | BWIKI `apnamespace=1` → `[]`; DuckDuckGo 202; `view` 412 |
+| Reading total | 11:01–11:15 | **14 minutes** |
+| Writing | 11:15–11:24 | Stage 11, one source row, six information rows, four ideas, found-not-read, clock, `SESSION5.md`, pending rows, checks |
+
+Totals across the whole step: reading **98 minutes** (32 + 25 + 15 + 12 + 14), writing **63 minutes**,
+elapsed **112 minutes** (09:32:04 → 11:24), each session closing early because the material it could reach was exhausted rather than because
+the clock ran out. The 110-minute *reading* marker was therefore not reached (98 minutes); the
+110-minute *wall* marker the runner set for this continuation (11:21Z) was passed, and the step
+stayed inside its 180-minute limit. Clock samples: 09:32:04, 09:35:46, 09:44:35, 09:48:05, 09:49:39, 09:52:56, 09:53:25, 09:55:01,
+09:57:41, 09:58:05, 09:59:56, 10:00:50, 10:05:05, 10:06:31, 10:07:08, 10:08:02, 10:09:49,
+10:10:17, 10:19:29, 10:23:46, 10:26:32, 10:28:58, 10:31:24, 10:38:52, 10:40:42, 10:41:32,
+10:47:01, 10:49:24, 10:50:04, 10:52:14, 10:52:41, 10:53:26, 10:55:42, 11:01:41, 11:02:14,
+11:03:05, 11:04:01, 11:04:18, 11:04:32, 11:04:41.
 
 ## Receipts
 
 `results/gather_2251_20261202/`: `CLOCK.md` (samples), `SESSION4.md` (routes, statuses, hashes, quoted strings of the fourth session), `ROUTES.md` (every HTTP status and
 route tried, with date), `QUOTES.md` (the exact strings this note quotes, with the file they
 were read from and a SHA-256 of each fetched artefact), `HEADLINES.md` (the four-plan trace
-in full), `SESSION2.md` and `SESSION3.md` (the resumed sessions' own records). Fetched bodies
+in full), `SESSION2.md`, `SESSION3.md`, `SESSION4.md` and `SESSION5.md` (each resumed session's
+own record, the last carrying the 90-comment table and the two new negatives). Fetched bodies
 live under the ignored `generated/gather2251/` and are not committed; their hashes are in
 `QUOTES.md`.

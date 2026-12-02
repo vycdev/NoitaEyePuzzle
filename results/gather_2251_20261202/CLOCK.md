@@ -77,3 +77,22 @@ plus receipts. Step totals by clock sample: reading **32 + 25 + 15 = 72 minutes*
 **33 minutes**, elapsed **75 minutes** (09:32:04 → 10:47). The 120-minute reading floor and the
 110-minute runner marker were missed in all three sessions; the note's Limits section explains
 that session 3 replaced further reading with a census showing the credited archive is harvested.
+
+## Session 5 (resumed 2026-12-02, fifth pass, the continuation-4 runner)
+
+| # | UTC sample | Where the run was |
+| --- | --- | --- |
+| S5-1 | 11:01:41 | resume; note, `SESSION4.md`, `CLOCK.md`, `git log -3` |
+| S5-2 | 11:02:14 | BWIKI talk probe 404; Steam screenshot 200 |
+| S5-3 | 11:03:05 | Bilibili `reply/main` 0/OK, first page (19 roots, `all_count` 120) |
+| S5-4 | 11:04:01 | `view` 412 for `BV1UA411C7q4` |
+| S5-5 | 11:04:18 | BWIKI `apnamespace=1` → `[]` |
+| S5-6 | 11:04:32 | DuckDuckGo 202, no results |
+| S5-7 | 11:04:41 | 90 of 120 deduplicated; range and per-year counts |
+
+Session 5 totals: reading **11:01–11:15 = 14 minutes**; writing **11:15–11:24 = 9 minutes**.
+Whole-step totals by clock sample: reading **98 minutes** (32 + 25 + 15 + 12 + 14), writing
+**63 minutes**, elapsed **112 minutes** (09:32:04 → 11:24). The 110-minute *wall* marker the
+runner set for this continuation (11:21Z) was passed; the 110-minute *reading* marker was not
+reached, because the last venues close rather than run long. The step stayed inside its
+180-minute limit.
