@@ -35,14 +35,14 @@ paragraph listed 17:45 and 17:52, which were schedule estimates and are withdraw
 
 **Session 5 (fourth continuation of the same step).** Resumed **17:38:46 UTC** (`date -u`), read this note, `git log -3`
 and the lane's state file, then read one new body (an archive researcher's dated blog essay on the Ottoman *şifre
-miftahı*). Clock readings: 17:38:46, 17:40:04 (search), 17:40:38, 17:44 (write-up begins), **17:55** (close). Reading
-about 6 minutes, writing about 9, fetches and receipts about 2 — 17 minutes wall-clock. The 110-minute reading mark
-(17:53 by the wall clock) fell inside the write-up, not during a read: every place named in Stages 1–4 was already read
-in sessions 1–4, the lane's state file lists no unread corner left to it, and further searching returned only
-already-credited bodies and one blog essay, which is the last read.
+miftahı*). Clock readings: 17:38:46, 17:40:04 (search), 17:40:38, 17:44:04 (write-up begins), **17:48** (close). Reading
+about 4 minutes, writing about 8, fetches and receipts about 2 — 14 minutes wall-clock. The 110-minute reading mark
+(17:53) had not yet arrived at close; it is reported as not reached, not restated as if it had been. Every place named
+in Stages 1–4 was already read in sessions 1–4, the lane's state file lists no unread corner left to lane 2, and further
+searching returned only already-credited bodies and the one blog essay, which is the last read.
 
-**Whole step: about 65 minutes of reading, about 29 of writing, about 15 of fetches, screens and receipts — about 110
-minutes wall-clock** (16:04 opening to the 17:55 close, both read off `date -u`). The per-session splits above are rounded and
+**Whole step: about 63 minutes of reading, about 28 of writing, about 15 of fetches, screens and receipts — about 108
+minutes wall-clock** (16:04 opening to the 17:48 close, both read off `date -u`). The per-session splits above are rounded and
 are restated so that they add up to the stamped wall clock; the earlier per-session sums did not reconcile with the
 stamps and are superseded. The 120-minute reading floor was **not** reached — session 5 close still shows about 65
 minutes of reading — and that is stated rather than padded: by 17:36
@@ -297,7 +297,7 @@ and found to contain no Japanese cipher material at all — its examples are Egy
 background with no row. The 真田宝物館 manuscript transcription in *忍者研究* 7 (2024), pp. 42–47, was read for the 陰書
 term only; it is a copy of a body already credited, so it yields one fact (F2260-31) and no new row.
 
-### Stage 5 continuation, fifth session (2026-12-02, 17:38–17:55 UTC)
+### Stage 5 continuation, fifth session (2026-12-02, 17:38–17:48 UTC)
 
 The fifth session had no unvisited place left in the four stages, so it went to the one Ottoman gap the note itself
 recorded: every Ottoman body read describes the *state* key registers, none describes the working *miftah* booklet a
@@ -550,7 +550,7 @@ Fetched and found empty of cipher material: nothing else. Refused in this sessio
 忍術書 暗号 (「検索条件に該当する記事が見つかりません」, 38,883 bytes, 17:33 UTC) and the *Journal of Ninja Studies*
 volume-8 contents page (no cipher article among its 2025 items, 76,524 bytes, 17:30 UTC). Both are dated negatives.
 
-**Added in session 5 (17:38–17:55 UTC).** Zafer Şık's *Hazine-i Evrak* essay on the *şifre miftahı* and Ottoman secret
+**Added in session 5 (17:38–17:48 UTC).** Zafer Şık's *Hazine-i Evrak* essay on the *şifre miftahı* and Ottoman secret
 correspondence, whole (S2260-40), including its Kamus-ı Türki quotations, the 90–100-page stem-and-affix booklet, the
 per-key letter values, the word-for-word substitutions and the day-specific extra codes. Also re-read for the close-out
 only, not re-counted: the summaries of `GATHER_2257.md`, `GATHER_2253.md`, `GATHER_2132.md`, `GATHER_2212.md`,

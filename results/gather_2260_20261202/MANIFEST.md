@@ -91,7 +91,7 @@ Session 4 produced no large files: one 15 KB page, one text extract and two nega
 `generated/gather_2260/s4/` (ignored). Nothing above about 1 GiB was created, so nothing needed deleting; the whole
 `generated/` area used by this step stays far below the cap and is kept only so the quoted page can be re-checked.
 
-## Session 5 additions (2026-12-02, 17:38–17:55 UTC)
+## Session 5 additions (2026-12-02, 17:38–17:48 UTC)
 
 | id | URL | bytes | sha256[:16] |
 |---|---|---|---|
