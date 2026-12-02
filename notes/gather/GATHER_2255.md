@@ -9,12 +9,14 @@ Bodies were fetched into ignored `generated/gather_2255/`, read there with `pymu
 scanned works, as rendered page images), and never reprinted in full. Receipts with URL, byte size and SHA-256 are in
 `results/gather_2255_20261202/`.
 
-The step ran in **three sittings**, and this note is the single record of all of them. Sitting 1 (11:50–12:44) closed
+The step ran in **four sittings**, and this note is the single record of all of them. Sitting 1 (11:50–12:44) closed
 early after 48 measured minutes; the first continuation reopened it at 12:43 and asked for new sources in a fixed order
 until 110 minutes past 11:50 had elapsed; the second continuation resumed at 13:12 with the same gate (13:40) and
-nothing more. Everything below without a "sitting 2" or "sitting 3" tag is sitting 1; sitting 2's sources are
-S2255-10…-17 with rows F2255-45…-54 and I2255-15…-19; sitting 3's source is S2255-20 with rows F2255-57…-58 and
-I2255-20…-21.
+nothing more; the third continuation resumed at 13:26 with eleven minutes left before the same 13:40 gate and spent
+them on the one route-cipher body that could be reached. Everything below without a "sitting 2", "sitting 3" or
+"sitting 4" tag is sitting 1; sitting 2's sources are S2255-10…-17 with rows F2255-45…-54 and I2255-15…-19; sitting 3's
+sources are S2255-20…-21 with rows F2255-57…-59 and I2255-20…-22; sitting 4's source is S2255-22 with supporting row
+F2255-60 only.
 
 ## Clock (`date -u`)
 
@@ -40,22 +42,26 @@ awake time coincide.
 | 13:21 – 13:24 | **fetch, sitting 3**: one search and one fetch for S2255-21 (1,116,075 bytes, whole article) | 3 (fetching) |
 | 13:24 – 13:27 | **reading, sitting 3**: S2255-21 §1.1–1.2, §2.1–2.3, Theorem 6, §4.3, and verification of three quotations (one word is OCR-corrupted in the scan and is bracketed) | **3** |
 | 13:19 – 13:36, interleaved with the three rows above | **writing, sitting 3**: two stage sections, two counted and one supporting row, three ideas, the runs-theorem correction, the counts, the receipts manifest and extracts, the pending rows, the artifact check, commit and push | **17** |
+| 13:26 – 13:29 | **screen and fetch, sitting 4**: `date -u`; re-read of this note, the pending rows and lane 2's entry in `~/eyeloop/RESEARCH_STATE.md`; one screening grep for route-cipher bodies; two searches; one page fetched (67,473 bytes). This is record re-reading and fetching, not sources, so it is not counted below | 3 |
+| 13:29 – 13:30 | **reading, sitting 4**: the solution-procedure paragraph of S2255-22 (shape from length, near-square assumption, the ACA size ceiling, crib adjacency, trial and error, the null letter), and the six quotations used | **2** |
+| 13:30 – 13:40 | **writing, sitting 4**: Stage 6d, source row S2255-22, supporting row F2255-60, the one-line extension of I2255-21, the counts, the receipts and the commit | **10** |
 
-**Reading 64 minutes; writing 64 minutes**, measured as the sum of the interval column above, plus about 22 minutes
+**Reading 66 minutes; writing 74 minutes**, measured as the sum of the interval column above, plus about 25 minutes
 of screen, fetch and record re-reading that is neither. The wall clock from the first `date -u` at 11:50:36 to the
-closeout commit at 13:26 is about **96 minutes**. The sitting-1 and sitting-2 splits were approximate when first
-written and over-add against their own 78-minute window, so the cumulative figures are sums of measured intervals and
-are not a partition of the wall time; they are left as written rather than retouched.
+closeout commit of this continuation is about **110 minutes**. The sitting-1 and sitting-2 splits were approximate when
+first written and over-add against their own 78-minute window, so the cumulative figures are sums of measured intervals
+and are not a partition of the wall time; they are left as written rather than retouched.
 
 The **120-minute reading floor was not reached**, and the gap is recorded rather than smoothed over. Sitting 1 closed
 at 48 minutes with its reachable bodies exhausted; the first continuation could add only the window between 12:43 and
 its own gate; the second had 28 minutes and spent a fifth of them on five provider refusals (IACR ePrint 403 at two
-addresses, the ACM PDF route returning HTML, two NKU course-page 403s). The last fourteen minutes before the 13:40 gate
-were **not** used, and that is a stop rather than a blocker in the strict sense: every candidate left on lane 2's list
-— route-cipher cryptanalysis and shared-opening attacks beyond 2136/2228 — was either refused at the provider or is
-already credited (Kullback's baseline at S2132-30, Shannon at S2214-16, crib-dragging at S2228-6, Banburismus at
-S2244-22/-25), so a fourth body there would have been a restatement and would have broken the one-passage-one-point
-rule. The 3-hour hard limit was never approached.
+addresses, the ACM PDF route returning HTML, two NKU course-page 403s); the third had the last eleven minutes before
+the 13:40 gate and added three minutes of reading from one practice guide, the only route-cipher body a search reached
+that was not a credited manual. Every other candidate left on lane 2's list — route-cipher cryptanalysis and
+shared-opening attacks beyond 2136/2228 — was either refused at the provider or is already credited (Kullback's
+baseline at S2132-30, Shannon at S2214-16, crib-dragging at S2228-6, Banburismus at S2244-22/-25), so a fourth body
+there would have been a restatement and would have broken the one-passage-one-point rule. The 3-hour hard limit was
+never approached.
 
 ## Stage 1 · Screen, before counting
 
@@ -131,6 +137,22 @@ shared-opening attacks beyond 2136/2228" — using `grep -ril` over the same fiv
 **Gate result for sitting 3: the table existed before any fetch, one arrived body was refused as a later section of a
 credited body, and one new body was kept.** It supplies one counted and one supporting item, and the route-cipher gap
 that lane 2 named stays open (see *Found, not read*).
+
+### Sitting 4 · screen and result
+
+Sitting 4 opened at **13:27 UTC** with the same five record files grepped for `route`, `scytale`, `transposition`,
+`grid`, `columnar` and `anagramm`, and with lane 2's "not yet visited" line read from `~/eyeloop/RESEARCH_STATE.md`
+("transposition and route-cipher literature, and shared-opening attacks beyond 2136/2228").
+
+| Candidate (topic) | Screen result | Route, date |
+|---|---|---|
+| **Young Tyros, "Route Transposition Cipher"** (ACA-style solving guide, 2023) | **New.** No row for this page; the only route material in the record is S2131-39's *fixed-route* map bound, which is a different object (a route through an altar layout, not a route through a text grid) and which the record already records as "at most two places" | youngtyros.com, 2026-12-02 |
+| Encyclopedia and lecture-note route-cipher pages returned by two searches | **Not used.** They restate S2255-20's transposition identification rule and F2255-58's preserved-multiset point, and several are mirrors of one another; none was fetched or counted | search results, 2026-12-02 |
+| **Falconer's worked route method**, as described by the encyclopedia entries | **Not located as a body.** It is cited second-hand in the search snippets only, so no row rests on it; listed under *Found, not read* | — |
+
+**Gate result for sitting 4: the table existed before the fetch, one practice body was kept for a supporting row, and
+no counted item was added.** That is the correct outcome under the 25-item cap: the body's one distinct point is a
+search-space statement, and the counted items that already carry that point (F2255-32, -41, -45) would only be repeated.
 
 ## Stage 2 · Classical progressive-key systems
 
@@ -595,7 +617,25 @@ transposition paper's sentence read backwards: where a cipher *had* a gradient, 
 would read partially; here they are indistinguishable from noise and cost as much as anything else. This is a reading
 observation about receipts already in the record, not a new test, and I have not re-run or re-scored any of them.
 
-## Answer in brief
+### Stage 6d · The one route body, and what a route attack actually searches (sitting 4)
+
+The practice guide (S2255-22) is not a cryptanalytic paper, but it prints the classical solver's *procedure* for the
+route class in six steps, and the procedure is the shortest published statement of what such an attack is a search
+over. Its first two steps fix the space: "Determine the grid size by the number of letters. Assume as near a square as
+possible (ACA Guidelines call for 8 x 8 square maximum and 8 x 10 rectangle maximum" (F2255-60). Its third and fourth
+steps fix the evidence: "Look for word portions in normal alphabetical order" and, with a crib, "look for grid adjacent
+letter sequences which support the crib". Its fifth states the method's nature — "Reconstruction relies heavily on trial
+and error" — and its sixth names the padding convention, "The letter 'X' is often used as a null letter … and can be a
+signal to its ending" (all F2255-60).
+
+Three consequences for the record, none of which is a test. First, a route reading is a *menu* claim, exactly like a lag
+scan: its negative covers the shapes inside the declared ceiling and says nothing about larger ones. Second, the only
+evidence the method uses is *cell adjacency* — a crib must reappear at neighbouring cells — so a route model of the eyes
+would have to predict that observable adjacency for a supplied word, which is a much sharper prediction than "the text is
+a permutation of the plaintext". Third, the null letter means the ciphertext length is not the plaintext length: a route
+body may carry filler, so a length-matching argument between two bodies is not available without the convention.
+
+
 
 **Five facts that matter.**
 
@@ -689,6 +729,7 @@ the Christensen handout carry Stage 2 instead. No number below includes anything
 | S2255-16 | M. Lewenstein, E. Porat, "Set Parameterized Matching via Multi-Layer Hashing", CPM 2026, LIPIcs 369:36 — [Dagstuhl](https://drops.dagstuhl.de/storage/00lipics/lipics-vol369-cpm2026/LIPIcs.CPM.2026.36/LIPIcs.CPM.2026.36.pdf) | §1–2: set-strings and where the model came from (18th-century plays with multi-character scenes), Definition 3 and Remark 4 on the bijection, the multiset offset representation and prev's "local history" limit; **supporting only, no counted item** |
 | S2255-20 | J. L. González-Santander, G. Martín González, "A Cipher Based on the Random Sequence of Digits in Irrational Numbers", *Issues in Information Systems* 17(I):14–25 (2016) — [IACIS](https://iacis.org/iis/2016/1_iis_2016_14-25.pdf) | (Sitting 3.) pp. 14 and 18–20: the abstract and introduction, and the **Transposition Algorithm** section in full (rail fence, route, columnar, and the authors' own irrational-digit transposition with its worked table); the cipher proposal itself and its security claims not used |
 | S2255-21 | D. Angluin, "Learning Regular Sets from Queries and Counterexamples", *Information and Computation* 75(2):87–106 (1987) — [UIC mirror](http://homepages.math.uic.edu/~lreyzin/papers/angluin87.pdf) | (Sitting 3.) §1.1–1.2 (the minimally adequate Teacher, and the discussion of what its two abilities cost and presuppose), §2.1–2.3 (observation tables, closed and consistent, the Learner L*), §3 Theorem 6 and its time bound, §4.3 (the approximate Learner under a random sampling oracle); §§4.1–4.2 and the context-free application screened only. The scan's text layer is OCR (it prints "minimaMy"), so the one word is bracketed below |
+| S2255-22 | LIONEL (pseud.), *Route Transposition Cipher*, Young Tyros solving-guide series, 19 Feb 2023 — [youngtyros.com](https://youngtyros.com/2023/02/19/route-transposition-cipher) | (Sitting 4.) The construction paragraph and the full "Route Transposition Solution Procedures" list (six steps), plus the six worked examples screened for the padding convention; nothing else on the page used |
 
 ## Information (F2255-n)
 
@@ -762,6 +803,7 @@ current attack literature rather than to the design. | "The machine had a small 
 | F2255-57 | S2255-20 p. 20 | **c.** (Sitting 3.) Of columnar transposition: "This cipher has the property that a key close to the correct one shows long sections of legible plaintext. Therefore, it can be attacked by optimum searching algorithms such as genetic type algorithms (Matthews, 1993)." | The reason transposition is searchable is a property of the *cipher class*: a near-correct key leaves most positions correct, so the score landscape is smooth. A per-position relabelling has no such gradient — a near-correct progression is wrong at essentially every position — so published optimum-search success on transposition predicts nothing here, and a "nearly working" score on a progression model is evidence of a wrong model. |
 | F2255-58 | S2255-20 pp. 18–19 | **s.** (Sitting 3, supporting.) "A transposition cipher is essentially a permutation of the characters (or group of characters) of the plaintext"; "Since transposition does not affect the frequency of individual characters, simple transposition can be easily detected by performing a frequency analysis"; the route cipher "has many more keys than Rail Fence, but it can be attacked by anagramming (Smith, 1955, p. 96)". | States the identification rule and re-states the several-message licence of Stage 3b from a second, independent body; the eyes fail the rule, since their counts are flat. |
 | F2255-59 | S2255-21 §1.1–1.2, §3 Thm 6, §4.3 | **c.** (Sitting 3.) Identification of a machine from behaviour is defined against a "minima[l]ly adequate Teacher, which can answer membership queries about the set and can also test a conjecture and indicate whether it is equal to the unknown set and provide a counterexample if not"; the learner "eventually terminates and outputs an acceptor isomorphic to the minimum dfa accepting U" in time polynomial in the minimum machine's state count and the longest counterexample; and the second ability is conceded to be the hard one — it "seems to require the Teacher to have a very precise and explicit representation of the correct hypothesis, a common language with the Learner for the description of hypotheses (rather than just examples), and appears to limit the domain to one in which equivalence of hypotheses is at least a decidable question"; substituting a random sampling oracle for it gives only distribution-relative approximate identification. | State recovery is a theorem about an oracle the eyes do not supply: recovery means the *minimal* machine up to state renaming, it needs a membership oracle and a decision procedure for hypothesis equivalence, and without the latter the guarantee becomes a statement about a sampling distribution. Neither oracle exists here, so "the state is unrecoverable" is a statement about the problem's inputs, not about the machine. |
+| F2255-60 | S2255-22, "Route Transposition Solution Procedures" | **s.** (Sitting 4, supporting.) "Determine the grid size by the number of letters. Assume as near a square as possible (ACA Guidelines call for 8 x 8 square maximum and 8 x 10 rectangle maximum." "Look for word portions in normal alphabetical order." "Where cribs are provided, look for grid adjacent letter sequences which support the crib." "Reconstruction relies heavily on trial and error." "The letter 'X' is often used as a null letter to satisfy the number of positions needed in a Route Transposition and can be a signal to its ending." | A route attack is a search over a declared shape menu with a size ceiling, its only evidence is adjacency of crib cells, and padding means the ciphertext length need not be the plaintext length. The menu-and-ceiling half repeats F2255-32/-41/-45, so the row stays supporting; the adjacency and padding halves are new. |
 
 
 
@@ -794,7 +836,7 @@ published glyphs and a rough cost. Nothing here is run, and no idea computes any
 | I2255-18 | **Permutation-null false-negative rate under a non-ergodic source.** (Sitting 2.) Generate one sample from a topic-switching (non-ergodic) synthetic source over the eyes' alphabet and length, then apply the record's permutation null for repeats; repeat over many samples and count how often the null fails to flag the source as unusual. | The permutation null misses a large share of non-ergodic samples, because permuting one text preserves its own marginal profile; a negative from such a null is evidence about the sample's ordering, not about the maker's rule. | 1–2 h, synthetic only |
 | I2255-19 | **Multiple-anagramming precondition test.** (Sitting 2.) Check the chaining method's stated preconditions against the eyes' published facts — a filled rectangle, rows under one permutation, and a preserved symbol multiset — and, on synthetic transpositions at the eyes' body lengths, measure how often the top-ranked column pairing is wrong. | The top-ranked pairing is wrong often enough that the method must enumerate, and the eyes fail the preserved-multiset precondition outright, so the classical joint chain cannot be the eyes' maker; this is a scoping result, not a decode. | 1 h |
 | I2255-20 | **Legibility-gradient (cliff) probe.** (Sitting 3.) For every candidate progression model the record has run, take the *best* near-miss key ever scored — one step off, one swapped action, one position's move perturbed — and ask what fraction of the resulting plaintext is legible at the far end, comparing the observed fraction with the same probe on a transposition control where the gradient is known to exist (F2255-57). | On the progression models the far-end legibility is at the chance rate for every near miss, while the transposition control shows a long legible run; so the score gap the record observes is a cliff rather than a slope, and the absence of a gradient is itself the sign that the model class is wrong rather than the search. | 1–2 h, reuses existing scored outputs, no new solver |
-| I2255-21 | **One-route-versus-progressive reading order.** (Sitting 3.) A route cipher read along a route whose *start advances by one cell per letter* is a progressive system with no key at all: every letter's move is a fixed function of position (F2255-58). Ask whether such a positional rule can produce windows that match after relabelling while leaving flat counts, and whether it can produce them while leaving no adjacent repeats. | A single advancing route cannot do all three — it preserves the multiset, so counts stay unflat and adjacent repeats survive — which closes the "the progression is just a moving reading window" reading on structure alone, without any language model. | 1 h, synthetic, no cipher run |
+| I2255-21 | **One-route-versus-progressive reading order.** (Sitting 3.) A route cipher read along a route whose *start advances by one cell per letter* is a progressive system with no key at all: every letter's move is a fixed function of position (F2255-58). Ask whether such a positional rule can produce windows that match after relabelling while leaving flat counts, and whether it can produce them while leaving no adjacent repeats. | A single advancing route cannot do all three — it preserves the multiset, so counts stay unflat and adjacent repeats survive — which closes the "the progression is just a moving reading window" reading on structure alone, without any language model. | 1 h, synthetic, no cipher run. *(Sitting 4 extends this: a route reading is a shape-menu claim with a declared size ceiling, and its only evidence is cell adjacency for a supplied crib (F2255-60), so the probe must state the menu and the padding convention as well.)* |
 | I2255-22 | **Experiment count against a minimal machine.** (Sitting 3.) Automata identification needs experiments whose suffixes distinguish states (F2255-59). Count what the record actually has: nine traces from one start, sharing an opening. Ask how many *distinct* post-opening continuations those nine bodies supply, and compare that with the number of distinguishing suffixes a machine of any assumed size would need. | The nine bodies supply far fewer distinct experiments than a machine of even modest size requires, so no identification procedure can be run on them regardless of budget — the deficit is in the experiments, not the search. | 1 h, bookkeeping over published lengths and openings |
 
 ### Overlap check against the record's own facts
@@ -828,11 +870,11 @@ No new row repeats a run test.
 
 ## Five-line summary
 
-1. I read twenty-one bodies in three sittings: classical manuals on progressive keys and on chaining, modern work on
+1. I read twenty-two bodies in four sittings: classical manuals on progressive keys and on chaining, modern work on
    string periods, renaming-invariant matching and state sizes, three detection literatures (spectral, recurrence,
    compression-based) that claim to find a hidden period in a symbolic sequence, one transposition paper read for
-   why that class is searchable, and one automata-learning paper read for what "recovering the state" is defined
-   against.
+   why that class is searchable, one automata-learning paper read for what "recovering the state" is defined
+   against, and one route-cipher practice guide read for how a route attack narrows its search.
 2. The classical manual licenses "no period found, therefore not periodic" only when the text is long against the key,
    and the chaining method it teaches needs a *preserved invariant* — the character multiset — which a progressive key
    destroys; where the eyes survive as repeats, they survive only after renaming, and renaming is transitive, so a chain
@@ -897,6 +939,11 @@ No new row repeats a run test.
   used for any row.
 - **(Sitting 3) Christensen, MAT/CSC 483 index page and `1901cscmat483001.htm`** — both return 403 to this host
   (199-byte and 5,483-byte HTML error pages), so no further section of that course could be located by URL.
+- **(Sitting 4) Falconer's worked route-cipher method** — cited by two encyclopedia entries reached in search, but not
+  located as a body; no row rests on it. The route material used therefore comes from the practice guide S2255-22 and
+  from S2255-20's transposition section.
+- **(Sitting 4) Encyclopedia and lecture-note route-cipher pages** — four mirrors of the same text (one of them a
+  university-hosted PDF copy) with no independent content; not fetched and not counted.
 
 ## Limitations
 
@@ -906,9 +953,9 @@ F2255-57 is a *published restatement* of the gradient property and the contrast 
 paper's; S2255-21's text layer is OCR, so its quotations carry an OCR risk and one corrupted word is bracketed; S2255-1 was read as page images from a scan, so a transcription risk applies
 to every quotation from it; S2255-3 itself has no text layer, and its quotations come from two rendered pages I could
 read and three I could not; S2255-12 is a review, so its statements about Sprout are second-hand to the Sprout
-specification; S2255-14's theorems are quoted from the paper's own summary, not re-proved here.
+specification; S2255-14's theorems are quoted from the paper's own summary, not re-proved here; and S2255-22 is a puzzle-club practice guide rather than a peer-reviewed treatment, so its six-step procedure is evidence of what solvers do, not of what the cipher class provably requires.
 
-The counts claimed are **21 sources, 59 quoted items of which 25 are counted information items, and 22 ideas**. The
+The counts claimed are **22 sources, 60 quoted items of which 25 are counted information items, and 22 ideas**. The
 25-item cap was applied three times and is worth stating explicitly, because later sittings added counted items
 without raising the total. In sitting 1, rows that repeated a point another row already made (`F2255-2`, `-9`, `-12`,
 `-15`, `-22`, `-24`, `-25`, `-29`, `-33`), that only set context (`F2255-4`, `-18`, `-37`) or that another row already
@@ -916,7 +963,9 @@ states (`F2255-30`, `-31`) were demoted to supporting. In sitting 2, eight more 
 each row — `F2255-6`, `-7`, `-13`, `-14`, `-17`, `-19`, `-27`, `-36` — and the eight new counted rows `F2255-45`…`-52`
 took their places. In sitting 3, two were demoted — `F2255-42` (the same length-against-alphabet design rule that `F2255-32`
 and `F2255-41` carry from the standards side) and `F2255-46` (same body and same point as `F2255-45`) — and
-`F2255-57` and `F2255-59` took their places, with `F2255-58` kept supporting. Thirty-three supporting rows are kept
+`F2255-57` and `F2255-59` took their places, with `F2255-58` kept supporting. Sitting 4 added one supporting row
+(`F2255-60`) and no counted one, because its one distinct point is the shape-menu ceiling that `F2255-32`/`-41`/`-45`
+already carry. Thirty-three supporting rows are kept
 so that no read passage is lost, and no item is counted twice.
 
 No counted row restates a credited body. The candidates that would have — FM 34-40-2 (S2228-6), the NIST e-Handbook

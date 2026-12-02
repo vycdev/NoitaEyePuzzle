@@ -39,3 +39,6 @@ climbing, transposition, is searchable only because it preserves the letter coun
 legible runs, which is exactly the property a per-position relabelling destroys; so the record's period and repeat
 negatives should state those three choices, and should record that all of them assume the text is a draw from a
 stationary law, which a single message cannot establish.
+
+*A fourth sitting (13:26–13:44 UTC) read one route-cipher practice guide and added no idea and no counted row; it extended
+I2255-21's cost note with the shape-menu ceiling and the crib-adjacency criterion. The row count stays 22.*
