@@ -18,6 +18,7 @@ before the commit, so the byte counts below are the receipt of record.
 | 02:59:44 | necklace averages and binary p-suffix bodies read |
 | 03:03:47 / 03:04:10 | gapped-pattern paper read; `PSC 2018` index scanned |
 | 03:04:33 / 03:05:44 | interrupted-period paper read; note compilation begins |
+| 03:07:23 | note compiled, budget check passed, commit 2daba1a33 pushed to origin main |
 
 Reading clock for this sitting: 02:46:34 → ~03:05 = about 19 minutes. Whole step: about 78 minutes
 against the 120-minute floor; recorded as a defect in the note's Limits section.

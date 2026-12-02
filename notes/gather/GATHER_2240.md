@@ -1290,8 +1290,9 @@ offsets are now published objects (relabelled periods, and one-gap alignments fo
 whose differences, multiples and gap windows a later step can test on the stored windows in a few
 hours.
 
-The last clock sample taken before this note was compiled was **2026-12-02 03:06 UTC** (`date -u`,
-sample 03:05:44 with the closing one taken after the edit), and the step's reading clock across its
+The last clock sample taken before this note was compiled was **2026-12-02 03:07:23 UTC** (`date -u`;
+the sample at 03:05:44 was taken just before the final compilation edits, and the receipt records the
+intermediate samples), and the step's reading clock across its
 four sittings is `23.7 + 16.1 + 19.0 + ~19 = ~78` minutes against an elapsed 85 minutes from the
 01:41:20 start. Both figures are below the task's 120-minute reading floor and below the
 continuation's 110-minute wall marker (03:31 UTC), and the shortfall is recorded as a defect of this
