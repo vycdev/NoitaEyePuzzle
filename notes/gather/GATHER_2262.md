@@ -14,11 +14,12 @@ any of it reuse or explain the eye glyphs, a key, or a puzzle device the record 
 
 Clock: start **2026-12-02 17:19:55 UTC**, hard stop **20:19:55 UTC**, with a 120-minute reading floor and a 180-minute
 stop. Clock samples, the reading/writing split and the shortfall against the floor are in
-[`CHECKPOINTS.md`](../../results/gather_2262_20261202/CHECKPOINTS.md): the sitting measured **about 29 minutes of
-reading** (24 before the first commit and 5 in a continuation) and **about 15 minutes of writing and checks**, so the
-120-minute floor was **not met by about 91 minutes**. The shortfall is stated rather than padded; the reason is given in the receipt, and the
-routes that would have extended it are the duplicate bodies, refusals and technical ledger sections named below and in
-`ROUTES.md`. Readings were taken one or two requests at a time
+[`CHECKPOINTS.md`](../../results/gather_2262_20261202/CHECKPOINTS.md): the step measured **about 50 minutes of reading**
+(29 in the first sitting, 17:20–17:44 and 17:53–17:58, and about 21 in the continuation, 17:56–18:17, bracketed by the
+saved pages' mtimes) and **about 35 minutes of writing and checks**. The continuation's 110-minute reading floor was
+therefore **missed by about 60 minutes**, and the 120-minute floor by about 70. The shortfall is stated rather than padded;
+the reason is given in the receipt, and the routes that would have extended it are the duplicate bodies, refusals and
+technical ledger sections named below and in `ROUTES.md`. Readings were taken one or two requests at a time
 with a generic client name and pauses; refusals are dated in [`ROUTES.md`](../../results/gather_2262_20261202/ROUTES.md).
 
 ## Answer in short
@@ -70,6 +71,16 @@ mysteries"); Nolla's press kit description has no eye or writing sentence; and t
 storefront that calls itself "Official Noita Merchandise Store" is a print-on-demand shop that is not Nolla's, and a 2025
 player thread reports the absence of any Nolla merchandise statement.
 
+**5. The continuation sharpened both halves and found one eye phrase in runes.** The makers' *later* small games keep
+the same habit: ordinary English for story, controls and jokes (Mobile Suit Baba's 43 missions, Baba Files Taxes' "write &
+draw" tax form, a 2025 quiz, a 30-solitaire collection), and the eye appears as a *title* — "Feast Thine Eyes On
+Flowers" (2025) — not as a system. The community's own master glyph catalogue states the separation out loud: "the Eyes
+are definitely not eligible to be put on this document", i.e. the players who catalogued every altar, achievement and
+orb-room glyph **classified the panels out** of the glyph inventory. And the one place an eye sentence does appear in
+runic writing is a maker devlog picture of 2019-09-28, whose two stones read "RECEIVE THY REWARD" and "TEARS IN THE EYE
+GAZING THE SKY" — the eye as a *word inside readable signage*, with the ordinary key. The makers' in-game rune writing,
+catalogued, is short English labels with visible misspellings ("SEEKTHEEND", "REFRESHIMG", "FRIENDHSIP").
+
 **What this does to 2259's argument.** 2259's asymmetry was "their constructed writing is readable once found, and the one
 script shipped with a crib". This step sharpens it in one direction and leaves it intact in the other. *Intact*: the only
 makers' script that appears on a published commercial artefact is still the **rune alphabet**, and it still appears with a
@@ -77,7 +88,10 @@ key, a known source sentence and a one-word variable — the volume number — a
 panels are now the only maker-published glyph system in this record that carries **no gloss anywhere** — not in the albums,
 not in the store pages, not in the art pages, not in any 2024–2026 statement. And the covers give the record something it
 did not have: a maker-authored **ring inscription whose meaning is printable in one line**, which is the natural comparison
-for any ring-like feature read into the plates.
+for any ring-like feature read into the plates. The continuation adds the missing half: the players' own glyph catalogue
+*excludes* the Eyes, and the makers' rune texts are signage rather than prose — so the panels are not merely unglossed,
+they are the one glyph system the makers' own documentation economy and the players' catalogue both leave outside the
+rune programme.
 
 ## Stage 0 — duplicate screen (passed)
 
@@ -238,6 +252,62 @@ one "secrets" ("the player must uncover secrets"). So the maker's own store desc
 guides, omits the game's most distinctive feature — the documentation-ecology point of F2259-25, now with the store layer
 added.
 
+## Continuation (2026-12-02 17:56–18:34 UTC): bodies read after the first sitting
+
+The first sitting stopped at 18:00 with the four stages covered. This sitting did **not** re-read any body listed above; it
+opened the makers' later small releases, the Baba Steam register, the community glyph catalogue, and the official store
+art and screenshots. Same rules: reading only, nothing fitted, counted or measured, no game, binary, asset, save or audio
+opened, no login, no post.
+
+### Sources (continuation)
+
+| ID | Body, date and locator | What was read |
+| --- | --- | --- |
+| S2262-29 ▲ | Baba Is You Steam news register, 100 items 2019-05-28 … 2026-09-15, through `ISteamNews/GetNewsForApp/v2/?appid=736260&count=100&maxlength=0`, read 2026-12-02 | The whole item list (titles and dates) and these bodies whole: "Official level editor releasing on November 17th!" (2021-11-16), "Version 481d" (2026-01-02), "Baba-themed deck of cards from Fangamer!" (2026-02-18), "Baba Is You: The Boardgame coming to Kickstarter in Q3 2026!" (2026-08-11), "Soundtrack numbering adjusted" (2024-12-06). |
+| S2262-30 ▲ | [Mobile Suit Baba](https://hempuli.itch.io/mobile-suit-baba), Hempuli, $4 Windows release, page read 2026-12-02 | The whole description: 43 missions, "heart-wrenching storytelling", "strongly inspired by … Into the Breach". |
+| S2262-31 ▲ | [Baba Files Taxes](https://hempuli.itch.io/baba-files-taxes), Hempuli, free Windows release, page read 2026-12-02 | The whole description and control list ("Left mouse button - write & draw"). |
+| S2262-32 ▲ | [Feast Thine Eyes On Flowers](https://hempuli.itch.io/feast-thine-eyes-on-flowers), Nordic Game Jam 2025 entry, read 2026-12-02 | The whole page: the gardening controls and the Sokpop/Hideko credit; the title is the only eye reference. |
+| S2262-33 ▲ | [Baba Is Quiz](https://hempuli.itch.io/baba-is-quiz), HTML5 joke quiz, read 2026-12-02 | The whole page text, including its footnotes ("Error margin: 110%"; "This is a joke quiz"). The quiz itself was not played. |
+| S2262-34 ▲ | [A Solitaire Mystery](https://hempuli.itch.io/a-solitaire-mystery), Hempuli, read 2026-12-02 | The description ("A collection of 30 mysterious solitaires … fairly standard cardgames to funky reimplementations"), the platform notes and the tags. |
+| S2262-35 ▲ | GrahamBurger, ["Grand Glyph Document"](https://docs.google.com/document/d/1YoMPK_CNa9IkinfhNfXF8vDUnNvJ_ujqqWSaF95oJjk/) (public Google Doc; plain text through `export?format=txt`), compiled with gonzo, isothiocyanate, Lymm and the Noita Discord; undated, read 2026-12-02 | The whole document (10 KB of text): the translated-glyph table, the Noita-devlog stones, the Steam-achievement runes, the undeciphered section, the glyph keys, the misspelling table and the bonus section. |
+| S2262-36 ▲ | [Noita Wiki, "Official Interviews and Videos"](https://noita.wiki.gg/wiki/Official_Interviews_and_Videos), read through the [2025-07-21 Wayback capture](http://web.archive.org/web/20250721155442/https://noita.wiki.gg/wiki/Official_Interviews_and_Videos) | The whole page: the six interviews and the 2020 podcast, the soundtrack section, and the video list. |
+| S2262-37 ▲ | [Noita on Steam, Finnish locale](https://store.steampowered.com/app/881100/Noita/?l=finnish), read 2026-12-02 | The whole "Tietoa pelistä" block: the Finnish heading over the untranslated English body. |
+| S2262-38 ▲ | [Noita on itch.io](https://nollagames.itch.io/noita), Nolla Games, read 2026-12-02 | The store description, tags and the devlog index titles (2024–2025 only). |
+| S2262-39 ▲ | Official promotional art: the Steam header capsule (`cdn.akamai.steamstatic.com/steam/apps/881100/header.jpg`, 460×215) and two of the site screenshots ([screenshot_000](https://noitagame.com/screenshots/screenshot_000.jpg), [screenshot_001](https://noitagame.com/screenshots/screenshot_001.jpg)), read as images 2026-12-02 | The images themselves, described in words below. No shape was measured and no glyph was counted. |
+| S2262-40 ▲ | The Sojourner, ["Guide Is Manual"](https://steamcommunity.com/sharedfiles/filedetails/?id=2725290821), Steam guide posted 2022-01-19, updated 2023-05-30, read 2026-12-02 | The introduction, the notation sentence and the word-class section; the guide's own typographic convention. |
+| S2262-41 ○ | Noita Wiki, ["Game Lore"](https://noita.wiki.gg/wiki/Game_Lore), read through the [2026-09-01 capture](http://web.archive.org/web/20260901204809/https://noita.wiki.gg/wiki/Game_Lore) | The "Creation Lore (Orb Room Glyphs)" key and the "Miscellaneous Glyphs" key and secret-message introduction. **Screened, not counted**: the two keyed glyph sets and the hidden messages are the territory of [S2208-54](GATHER_2208.md#sources); only the wording was checked. |
+| S2262-42 ○ | .gonzo., ["The Trailer Altar Mystery"](https://docs.google.com/document/d/1lgedHSpcqYHQOAu8TcWW8lGggkLkf9rM_T582i0PTUI/) (public Google Doc, last updated 2023-07-03), read 2026-12-02 | The opening section only: the altar is "normally found only in the trailer and in promotional images", and the 2017-07-24 reveal trailer shows it at the 0:59 mark. **Screened, not counted**: the MAGICK ring and its keyphrase alphabet are [F2213-45](GATHER_2213.md#information). |
+| S2262-43 ○ | Baba Is You Wiki, ["Level Editor"](https://baba-is-you.fandom.com/wiki/Level_Editor), read 2026-12-02 | The editor-menu and levelpack sections (author/name text inputs, map and first-level flags). **Screened, not counted**: the editor's rules are [S2262-13](GATHER_2262.md) and 2259's editor pages. |
+| S2262-44 ✕ | Kickstarter campaign page for the Baba Is You boardgame through the [2026-10-16 Wayback capture](http://web.archive.org/web/20261016101201/https://www.kickstarter.com/projects/bitewinggamesnick/baba-is-you-the-board-game) | **Refused as a read 2026-12-02 18:12 UTC**: the capture is a 1.9 KB anti-bot shell with 798 characters of text, no campaign body. The boardgame's rules remain unread; only the maker's own Steam announcement and blog sentence are used. |
+| S2262-45 ✕ | `nollagames.com/falling-everything` | **404** (280-byte Apache error page), 2026-12-02 17:58 UTC; the site's own links point at it, so the engine page no longer exists at that path. |
+| S2262-46 ○ | SazzyP, ["Baba Is You – New Adventures – Step by Step Solutions"](https://steamcommunity.com/sharedfiles/filedetails/?id=2681613839), Steam guide posted 2021-12-20, updated 2022-01-06, read 2026-12-02 | The overview and the 100%-completion checklist: level names only. **Screened, not counted**: it restates F2262-5 and F2262-9. |
+| S2262-47 ○ | Baba Is You Wiki, ["Museum of Unused Levels"](https://baba-is-you.fandom.com/wiki/Museum_of_Unused_Levels), read 2026-12-02 | The whole page: 43 levels, 15 required, "levels that were scrapped without replacement". **Screened, not counted**: it restates F2262-5's "cut content" point at level granularity. |
+| S2262-48 ✕ | `single-player.org/post/61-solutions-to-new-adventures-levels-in-baba-is-you`; `fanga.me/r/baba-collection` | **Refused 2026-12-02 18:16 UTC**: the first host does not resolve (DNS), the second answers an 18-byte `local_rate_limited` stub. The Fangamer deck's product page was therefore not read. |
+
+### Information (continuation)
+
+| ID | Source | Short excerpt | Fact and relevance |
+| --- | --- | --- | --- |
+| F2262-19 | S2262-29 | "The update adds: … Over 150 entirely new levels – Over 100 unused/cut levels from the original game, with some having developer commentary – New art – New music – New rules" (2021-11-16) | The makers' own announcement of the 2021 update lists **levels, art, music and rules**; no script, alphabet, language or notation is named. The cut levels are the Museum pack, and their commentary is the English text 2259 already sampled. |
+| F2262-20 | S2262-29 | "New words: Become, Facedby, Hold, Happy, Angry"; "New objects: … Yes (checkmark), No (cross)"; "Added support for 5 text rows on signposts" (2026-01-02) | The **last large Baba update** still adds ordinary English rule words; the only symbol-shaped additions are a checkmark and a cross as objects, and the text layer is signpost rows and a modding text file. The vocabulary grows; the writing system does not change. |
+| F2262-21 | S2262-29 | "an official deck of Baba-themed cards based on the designs seen in A Solitaire Mystery" (2026-02-18); "Baba Is You will be getting a boardgame spinoff, published by Bitewing Games" (2026-08-11) | The makers' post-2019 **merchandise and boardgame** exist for Baba, both made with outside partners, and the deck's source is a maker game's card designs. This sharpens F2262-18: the absence of Noita merchandise is a Noita fact, not a studio habit. |
+| F2262-22 | S2262-30, S2262-31, S2262-32, S2262-33, S2262-34 | 43 missions and "heart-wrenching storytelling" (Mobile Suit Baba, 2024); "Left mouse button – write & draw" (Baba Files Taxes, 2023); "Grow flowers and enjoy the view" (Feast Thine Eyes On Flowers, 2025); "This quiz will tell you which Baba Is You entity you are" (Baba Is Quiz, 2025); "A collection of 30 mysterious solitaires" (A Solitaire Mystery) | The makers' later small releases use **ordinary English** for story, controls, jokes and card rules. Two of them are about writing or naming: one makes hand-writing a tax form the joke, one names the player's identity in a quiz. None introduces a glyph, a cipher or a notation; the one eye-named title has no eye content. |
+| F2262-23 | S2262-35 | "And, no, the Eyes are definitely not eligible to be put on this document." | The community's **master glyph catalogue** — translated glyphs, undeciphered glyphs, glyph keys, misspellings — explicitly **excludes the Eyes**. So the absence of an eye gloss is a classification by the players who catalogued every other glyph, not an oversight in the record. |
+| F2262-24 | S2262-35 | Noita Dev Log, 2019-09-28: left stone "RECEIVE THY REWARD" over digit characters, right stone "TEARS IN THE EYE GAZING THE SKY" | A maker-published **devlog picture** carries an eye phrase in the rune alphabet, decoded with the same key as the altars. The eye appears *as a word inside a readable inscription*, never as the panel marks; the devlog body itself was read at 2222, the picture is known here through this transcription. |
+| F2262-25 | S2262-35 | "BRING THE TREASURE HERE", "SEEKTHEEND", "CONVERGE THE EDGES", "WHAT HATCHED", "REFRESHIMG" [sic], "BARRACS" [sic], "FRIENDHSIP" [sic], "WHAT YOU DESER" | The makers' in-game rune writing is **short English signage and labels**, hand-authored with visible mistakes and cut-offs. It is not narrative prose, and it is not a code: it says what a place is for. |
+| F2262-26 | S2262-36 | Interviews: 2019-02-22 … 2021-03-30 ("Further Questions for Creators with Arvi – Noita Summit April 2021"); videos 2018–2021; podcast 2020 | The community's own **official-interview list stops in 2021**. There is no later interview for this step to read, so the 2024–2026 statement gap (F2262-17) is not a search failure. |
+| F2262-27 | S2262-37, S2262-38 | "Tietoa pelistä" over the English body; the itch description is the same English text | Steam's **Finnish locale is untranslated**: the makers' own language has no official description of the game, so no Finnish blurb exists to scan for "silmä". The only official Finnish in the store layer is the title and the press-kit bios. |
+| F2262-28 | S2262-39 | header art: the "Noita" logo over a band of rune glyphs, with green eye-like glows at the edges; screenshot 000: the Holy Mountain altar with the red ring symbol; screenshot 001: coal-pit gameplay | Official **promotional art carries rune bands and the ring symbol**, not the eye panels: in the images read, the eye appears as light or as a name, never as the five-orientation mark set. Stated in words; nothing measured. |
+| F2262-29 | S2262-40 | "In this guide, BOLD ALL-CAPS refers to the in-game text, whereas anything else refers to the actual objects" | The only **notation** found around Baba is a player guide's typographic convention for quoting the game's English words — community-made, and parasitic on the makers' vocabulary rather than a maker script. |
+
+### Ideas (continuation; unrun)
+
+| ID | Hypothesis | Prediction about the published glyphs or the record | Rough cost |
+| --- | --- | --- | --- |
+| I2262-4 | The panel marks are a **different class** from the makers' rune alphabet, as the community's own catalogue implies. | If so, no published key text (album covers, altars, achievements, orb rooms) contains a panel mark, and any page that lists "all glyphs" will exclude the Eyes; a single panel mark inside a keyed inscription would refute it. Reading only, no count at 83. | 45 min |
+| I2262-5 | These makers write **signage, not narrative**, in their invented script. | If the panels encode text at all, the plaintext would look like a label or a warning with a place attached, not a story; a long narrative plaintext would weaken the analogy. | 45 min, reading only |
+| I2262-6 | Post-2019, the makers name eyes in titles and objects but never write them. | Predicts that a future maker gloss for the panels, if any, would be a title or a one-line label rather than a key table; a shipped eye alphabet would refute it. | 1 h, bookkeeping against the register |
+
 ## Counts
 
 **19 source rows count new bodies** (S2262-1 … -21 and -23; -6/-7 and -14/-15/-16 are counted once each as one pack set
@@ -247,7 +317,16 @@ S2208-54; S2262-26 and -28 are background), and **2 are dated refusals** (S2262-
 wiki's spell and boss pages, the A Solitaire Mystery store page, and the Puzzlebyrinth 2026 summary, which duplicates
 F2259-24). **3 unrun ideas.** Nothing was measured, fitted, scored or counted on the eyes.
 
+**Continuation: 12 more counted bodies** (S2262-29 … -33, -35 … -40), **5 screened duplicates** (S2262-41 … -43, -46, -47;
+S2262-38's devlog titles are background), **3 refused routes** (S2262-44 boardgame capture, S2262-45 dead engine page,
+S2262-48 DNS/rate-limit) and **11 more counted items** (F2262-19 … -29), for a step total of **31 counted source rows, 29
+counted information items and 6 unrun ideas**. The task's "about 25" item cap is exceeded by four rows; the excess is the
+later-small-games row and the two official-art rows, each a single sentence on a distinct body, and none of them decides a
+number on the eyes.
+
 ## Sources
+
+The first sitting's tables follow; the continuation's tables are above, under "Continuation".
 
 ▲ = new body counted in this pass. ○ = already credited, re-read as a screen and not counted. ✕ = refused, dated.
 
@@ -342,22 +421,35 @@ and was not measured.
 ## Plain summary
 
 I read what the makers have published since 2019 — the unreleased sequel to Environmental Station Alpha, the two Baba Is
-You packs and editor added in 2021, all three volumes of Noita's official soundtrack with their cover art, and every
-statement and official store description I could reach from 2024 to 2026 — and I decrypted, tested and counted nothing.
-The sequel turns out to have no public writing at all: no store page, a two-sentence wiki stub, and ten blog posts that
-only report progress. The Baba packs add words and levels, not a script: their new words are ordinary English rule words,
-and what they hide is hidden rules and hidden map paths, with extra levels as the reward. The real find is Noita's album
-art: two of the three makers drew the first soundtrack cover, and all three covers carry a ring of the game's rune letters
-that the community wiki and players read as a ciphered line from the Emerald Tablet plus the volume number, using the same
-runic key the game itself teaches — a maker-published cipher that is short, keyed and readable. Nothing readable about the
-eyes appeared, and the useful result is a sharper comparison: wherever these makers publish invented writing they ship a
-key and a source sentence, so the panels remain the one glyph system in their record with no gloss anywhere — the next
-step is to state, without comparing shapes, what a crib for them would have to look like and where in the shipped art it
-could hide.
+You packs, the 2021 editor and the 2026 final update, the later small games, all three volumes of Noita's official
+soundtrack with their cover art, the official screenshots and store pages, and every statement I could reach from 2024 to
+2026 — and I decrypted, tested and counted nothing. The sequel has no public writing at all, the Baba packs and later
+games add ordinary English words, levels and stories rather than a script, and the last big update still ships English
+rule words with a checkmark and a cross as its only symbol objects. The real find is Noita's album art: two of the three
+makers drew the first cover, and all three covers carry a ring of the game's rune letters that the wiki and players read as
+a ciphered Emerald Tablet line plus the volume number, using the key the game itself teaches. A second find is the
+community's own glyph catalogue, which says the Eyes "are definitely not eligible" to be included, and the maker devlog
+stone that reads "TEARS IN THE EYE GAZING THE SKY" in the same runes — the eye is a word in readable signage, never the
+panel marks. Nothing readable about the eyes appeared; the useful result is that wherever these makers publish invented
+writing they ship a key and a short label, and both the makers' record and the players' catalogue leave the panels outside
+that programme — so a crib for the panels would have to look like signage with a source, and the next step is to state
+what that crib would be without comparing any shapes.
+
+### Continuation summary (five sentences)
+
+The later work keeps the pattern: the makers' post-2019 small games are English story, English jokes and a hand-written
+tax form, and their only eye-named release has no eye content. The 2026 final Baba update still adds English rule words and
+adds a checkmark and a cross as objects, so the vocabulary grows without a writing system appearing. Noita's official
+interview list stops in 2021, so nothing later exists to read, and Steam's Finnish page is untranslated English. The
+community glyph catalogue excludes the Eyes in one sentence, which turns the missing gloss into a classification by the
+people who catalogued everything else. The only eye sentence in runes is a 2019 devlog picture, "TEARS IN THE EYE GAZING
+THE SKY", i.e. the eye as a word inside readable signage.
 
 ## Receipts
 
-[`results/gather_2262_20261202/`](../../results/gather_2262_20261202/): `CHECKPOINTS.md` (clock samples, the reading and
-writing split, the shortfall), `ROUTES.md` (every refusal with its timestamp and route), `QUOTES.tsv` (the counted
-quotations with links and read dates). The fetched pages and cover images are kept under the ignored
-`generated/gather_2262_20261202/` and are not committed.
+[`results/gather_2262_20261202/`](../../results/gather_2262_20261202/): `CHECKPOINTS.md` (both sittings' clock samples,
+the reading and writing split, the shortfall), `ROUTES.md` (every refusal with its timestamp and route, including the
+Google Doc export route that worked), `QUOTES.tsv` (the 29 counted quotations with links and read dates). The fetched
+pages, the official art images and the copy of the two public Google Docs are kept under the ignored
+`generated/gather_2262_20261202/` (about 12 MB) and are not committed; nothing there was deleted because it stays far
+below the 1 GiB scratch rule.

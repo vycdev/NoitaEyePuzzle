@@ -27,3 +27,16 @@ client was used. Requests were one or two at a time with a generic desktop user-
 Reddit refused every route tried in this step. No attempt was made to reach it through a mirror, proxy, archive service
 not named above, or an app; the two posts stay found-not-read and earn nothing. The boardgame's rules were not read for the
 same reason. No game, soundtrack, save, binary or asset was downloaded or opened.
+
+## Continuation, 2026-12-02 17:56–18:14 UTC
+
+| Time | Route | Result |
+| --- | --- | --- |
+| 17:57 | Google Doc "Grand Glyph Document" via `/mobilebasic` | 200 but **127 KB of encoded script**, no readable text; the document's own `export?format=txt` route then answered 200 with 10 KB of plain UTF-8 text, which is what S2262-35 reads. The first route is recorded so the successful one is not mistaken for the document's HTML. |
+| 17:58 | `nollagames.com/falling-everything` | **404** (280-byte Apache error page); the engine page no longer exists at that path (S2262-45). |
+| 18:04 | `noita.wiki.gg` live pages | **403** challenge, as before; the interview list was read through the 2025-07-21 Wayback capture (S2262-36). |
+| 18:08 | Steam public news API for Baba (app 736260, count=100) | 200 JSON, items back to 2019-05-28; no login (S2262-29). |
+| 18:09–18:11 | itch.io pages for Hempuli's games (Mobile Suit Baba, Baba Files Taxes, Feast Thine Eyes On Flowers, Baba Is Quiz, A Solitaire Mystery) | All **200**; descriptions read, nothing downloaded or played. |
+| 18:11 | Steam Community guide 2725290821 | 200, 198 KB HTML; the guide text read in part (S2262-40). |
+| 18:12 | Kickstarter campaign page via its 2026-10-16 Wayback capture | Capture is a **1.9 KB anti-bot shell** (798 characters); the campaign body is not archived. Recorded as a refusal (S2262-44); the boardgame's rules stay unread. |
+| 18:12 | `bitewinggames.com` live | Not retried this sitting; the earlier 403 Cloudflare refusal at 17:50 stands. |

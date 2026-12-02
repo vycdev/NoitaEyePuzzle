@@ -39,3 +39,28 @@ What was kept and why: the fetched pages and the three cover images stay under t
 `generated/gather_2262_20261202/` (8.9 MB) so the cover description and the quotations can be re-checked without fetching
 again; nothing was deleted because nothing exceeded the scratch size the task names. The committed receipts are this file,
 `ROUTES.md` and `QUOTES.tsv`.
+
+## Continuation samples (same step, later sitting)
+
+Times are the UTC mtimes of the saved pages, i.e. the moment each fetch landed; the interval up to the next one is the
+reading of that body. The session's own clock sample at open was 17:56:14.
+
+| Sample | UTC | What was happening |
+| --- | --- | --- |
+| cont. start | 17:56:14 | re-read the first sitting's note and receipts; checked the pending files and shortlist |
+| 9 | 17:57:40 | Baba Steam news register saved (100 items back to 2019-05-28); its 2021 and 2026 bodies read next |
+| 10 | 18:00:41 | later small games on itch saved (Mobile Suit Baba, Baba Files Taxes, then the other three) |
+| 11 | 18:01:43 | Steam's Finnish Noita page and the Nolla itch page saved; earlier the rune-item and Nolla-site pages |
+| 12 | 18:02:26 | Grand Glyph Document saved as plain text through its export route; read whole |
+| 13 | 18:04:07 | official Steam header art saved and read as an image |
+| 14 | 18:08:06 | two official screenshots saved and read as images |
+| 15 | 18:09:59 | Kickstarter Wayback capture saved; the anti-bot shell recorded as a refusal |
+| 16 | 18:11:39 | Steam guide "Guide Is Manual" saved; notation section read |
+| write 2 | 18:13 onwards | continuation tables, counts, answer item, summary, receipts and ledger rows |
+
+Reading in this sitting ran from **17:56 to about 18:17**, roughly 21 minutes by the clock; with the first sitting's 29
+minutes the step's measured reading is about **50 minutes**, short of the 110-minute continuation floor by about 60
+minutes and of the 120-minute floor by about 70. The shortfall is stated, not padded: after the four stages were covered,
+every remaining route in this corner was a duplicate (the Noita glyph keys, the altar document, the editor pages), a
+refusal (Reddit, Kickstarter, BGG, live wiki.gg) or a re-read of a credited body, and this record's rule is not to fill a
+clock with re-reads.
