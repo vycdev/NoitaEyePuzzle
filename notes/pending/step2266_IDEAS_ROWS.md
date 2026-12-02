@@ -1,14 +1,15 @@
 # Step 2266 pending rows (lane 2) — the fixed opening and its slots
 
-Reading-only step, 2026-12-02, measured with `date -u` in five sittings: 20:05:36–20:24:00 (fifteen
+Reading-only step, 2026-12-02, measured with `date -u` in six sittings: 20:05:36–20:24:00 (fifteen
 bodies), 20:31:45–20:56 (eleven more, in five further traditions), 20:59:31–21:18 (nine more, in five
 more traditions, plus a deepening of Poole's appendix), 21:24:04–21:31 (four more, on the notarial
 formulary and two rank- and class-rules of the frame) and 21:34:08–21:42 (one more, a general reference
 on modern diplomatic correspondence, after seven routes failed) and 21:45:32–21:51 (one more, the Osaka
-edition of the Old Uighur letter formulas, read in five slices after one search). Nothing was run: no
+edition of the Old Uighur letter formulas, read in five slices after one search), then a closeout at
+21:53:34–21:55 that read no new body because the 110-minute mark had arrived. Nothing was run: no
 test, script,
 score, simulation, fit, family narrowing or key, and no eye input file was opened, hashed or searched.
-The measured reading total is about 97 minutes; the brief's 120-minute floor and the continuation's
+The measured reading total is about 83 minutes; the brief's 120-minute floor and the continuation's
 110-minute instruction were both **missed** — in the last two sittings because every remaining named
 route had failed or because the one new body had been read to the depth the question needed, not because
 the clock ran out — and `notes/gather/GATHER_2266.md` says so plainly and
@@ -17,7 +18,9 @@ three from the first continuation, five from the second, four from the third, on
 from the fifth);
 sources and the full tables are in the note.
 
-**Two-sentence summary for the ledger.** I read thirty-nine works in four sittings — a 1911 encyclopaedia
+**Two-sentence summary for the ledger.** A formal document turns out to be a small set of named parts in a usually variable order, whose opening and closing formulas belong to the document type and the office rather than to the message, so a shared opening is evidence of a shared producer; slots are marked inside the prose by placeholder words, stock names, initials or deliberate blanks, and the letter-writing doctrine made the greeting a ranked formula whose one free variable is the order of the two names. I read forty-one works over six sittings (43 source rows, 75 information items, 23 ideas), and the closest structural match to nine texts sharing one head was a corpus of Old Uighur letters with five opening types that carry rank by name order and indentation while the greeting word itself stays rank-neutral; nothing readable was produced because nothing was decrypted.
+
+**Detail.** I read forty-one works in six sittings — a 1911 encyclopaedia
 account of diplomatics, Giry's 1894 manual, the Hamburg *Formulae – Litterae – Chartae* pages and its
 two signed notes, Marculf's *Formulae* in the 1665 Bignon edition, Alice Rio's Cambridge introduction, a
 modern article on the Austrasian letter collection, a chapter on the medieval art of letter writing, a
@@ -61,7 +64,7 @@ to nine texts from one desk; and, beside it, the one scholarly body named twice 
 Lanham's *Salutatio Formulas in Latin Letters to 1200*.
 
 **New ideas for `notes/IDEAS.md`** (lane 1 folds these; the full tables with sources, predictions and
-costs are in `notes/gather/GATHER_2266.md`, rows S2266-1…-42, F2266-1…-72, I2266-1…-21). All twenty-one
+costs are in `notes/gather/GATHER_2266.md`, rows S2266-1…-43, F2266-1…-75, I2266-1…-23). All twenty-three
 are unrun predictions about the published glyphs or about how they were made; none needs a key.
 
 - I2266-1 — Name-slot first divergence. If the nine are a chancery series, the shared opening is the

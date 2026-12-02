@@ -18,14 +18,16 @@ diplomatic correspondence (row S2266-42, items F2266-71…-72, idea I2266-21), w
 "What the fourth continuation adds"; most of that sitting's clock went to blocked routes, all listed
 under [Found, not read](#found-not-read); and a fifth continuation began at 21:45:32 and read one
 further body, the Osaka edition of the Old Uighur letter formulas (row S2266-43, items F2266-73…-75,
-ideas I2266-22…-23), whose findings are in "What the fifth continuation adds".
+ideas I2266-22…-23), whose findings are in "What the fifth continuation adds"; and a closeout sitting
+began at 21:53:34, when the continuation's 110-minute mark (21:55) left no room for a new body, and only
+reconciled the record — no source row was added.
 Downloads are under ignored `generated/gather_2266/`; compact receipts under
 [`results/gather_2266_20261202/`](../../results/gather_2266_20261202/). The measured reading and
 writing minutes and an honest account of the 120-minute floor are in [Time](#time).
 
 **Five-line summary.**
 
-1. In five sittings I read forty-one bodies — the fifteen of the first sitting (a 1911 encyclopaedia
+1. In six sittings I read forty-one bodies — the fifteen of the first sitting (a 1911 encyclopaedia
    account of diplomatics, Giry's 1894 *Manuel de
    diplomatique* (its chapter on formularies, its chapter dividing a document into protocol and
    text, and its chapters on the four opening parts and the dates), eight pages of the Hamburg
@@ -1119,13 +1121,13 @@ Found in the fifth continuation and **not read**:
 
 ## Time
 
-Start `date -u` **20:05:36 UTC**, 2026-12-02; the step ran across three sittings on the same clock.
+Start `date -u` **20:05:36 UTC**, 2026-12-02; the step ran across six sittings on the same clock.
 
 - **Reading, first sitting.** 20:05:36 → 20:24:00, about **18 minutes** measured, covering fifteen
   bodies; the note was written 20:24:36 → 20:34.
 - **Reading, first continuation.** 20:31:45 → **20:56**, about **24 minutes**, covering eleven more
   bodies plus the failed fetches in "Found, not read".
-- **Reading, second continuation.** 20:59:31 → **21:32**, about **33 minutes**, covering nine more
+- **Reading, second continuation.** 20:59:31 → **21:18**, about **19 minutes**, covering nine more
   bodies (Frankena, Bauden, Gastgeber 2025, the *Rationes dictandi*, Visegrádi, Çelik, Woodhead,
   Gastgeber 2003 and Garosi) and deepening five already-credited bodies (Poole's appendix and its
   editorial introduction, the Gastgeber 2025 catalogue entries for collections I–VII, Bauden's chapter
@@ -1142,7 +1144,11 @@ Start `date -u` **20:05:36 UTC**, 2026-12-02; the step ran across three sittings
   abandoned when its section could not be located, and the reading closed at 21:51 — four minutes before
   the continuation's own 21:55 mark — because the one new body had been read to the depth the question
   needed and the remaining routes were the ones already recorded as failed.
-- **Reading total for the step: about 97 minutes measured.** The brief asks for a 120-minute floor and
+- **Reading, closeout sitting.** 21:53:34 → **21:55** was the whole of the remaining reading window (the
+  continuation's 110-minute mark since 20:05 fell at 21:55), so **no new source was opened**: the two
+  minutes went to re-reading this note, the receipts and `git log`, and to checking that the record's
+  counts agreed with its tables. The closeout then spent its writing time reconciling the numbers below.
+- **Reading total for the step: about 83 minutes measured.** The brief asks for a 120-minute floor and
   the continuation for reading until 110 minutes had passed since 20:05 (21:55). **Neither target was
   reached, and in the fourth continuation the reason was not the clock but the sources:** at 21:42 every
   remaining named route had failed (no copy of Lanham or Constable on the Internet Archive, a Persée
@@ -1155,12 +1161,14 @@ Start `date -u` **20:05:36 UTC**, 2026-12-02; the step ran across three sittings
   fetch succeeded on the first attempt or through the Wayback Machine, so the wall clock advanced far
   more slowly than the material. Of the remaining wall clock, about 15 minutes went to the failed
   routes (twenty venues, all listed), and the rest to writing and to the checks.
-- **Writing.** About 9 minutes in the first sitting (note only), about 25 minutes of note, receipt
-  and ledger writing across the two continuations, about 35 minutes in the third (note sections,
-  sources, eleven items, ideas and the ledger rows), and about 30 minutes in the fourth (the new
-  section, two items, one idea, two method notes, the failure list, limits and the ledger row), and
-  about 20 minutes in the fifth (the new section, one source row, three items, two ideas, two method
-  notes, the failure list and the ledger rows); the receipts (`TIMES.json`) carry the clock reads.
+- **Writing.** Measured as the gaps between the last reading clock read of a sitting and the next
+  sitting's start: about 7.75 minutes after the first (the note, 20:24:36–20:28:35), about 3.5 after the
+  first continuation (20:56–20:59:31), about 5.7 after the second (21:18:17–21:24:04), about 2 after the
+  third (21:32–21:34), about 3.2 after the fourth (21:42–21:45:32) and about 2.5 after the fifth
+  (21:51–21:53:34), plus the closeout's writing — about **33 minutes in all** (the receipts
+  `TIMES.json` carry the clock reads). The earlier draft's per-sitting writing figures (9, 25, 35, 30,
+  20 minutes) double-counted because the sittings ran back to back on one wall clock; the gap measure
+  above is the one to trust.
 - **What further reading would buy:** Fichtenau's *Arenga* and Lanham's salutation study in full; the
   MGH Zeumer edition against the 1665 print; Constable's *Letters and Letter-Collections* through an
   OCR pass; Korkiakangas 2023, Haddad 2025 and Garosi 2024 through a client that clears the bot gates;
@@ -1177,5 +1185,9 @@ eleven from the first two sittings, five added by the second continuation, four 
 the fourth and two by the fifth, I2266-22 and -23); `notes/pending/step2263_IDEAS_ROWS.md`
 was aligned to the twenty accepted rows as instructed and left in place (checked again in the fifth
 continuation: twenty rows present — -1, -2, -3, -8, -9, -10, -13…-16, -18…-24, -26, -27, -29 — the
-eight struck rows removed, the two merges noted on lines 13–18). No other pending file was edited and
-nothing was folded. Nothing in the research map was rebuilt (lane 1 owns it).
+eight struck rows removed, the two merges noted on lines 13–18). **Lane 1 then folded that file at
+21:52:37 UTC (commit `e00eabd72`, which also removed `step2264_IDEAS_ROWS.md`) and deleted it**, so this
+closeout did not recreate it — re-creating a folded pending file would invite a double fold. The
+twenty rows were verified to stand in `notes/IDEAS.md` instead (I2263-1 appears twice because the
+-7 merge is recorded there). No other pending file was edited and nothing was folded by this lane.
+Nothing in the research map was rebuilt (lane 1 owns it).

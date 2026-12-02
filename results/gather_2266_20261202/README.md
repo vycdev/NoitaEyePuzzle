@@ -284,7 +284,7 @@ errors below and are listed in the note under "Found, not read".
 The page was saved as `generated/gather_2266/wiki_diplomatic_correspondence.html` and its plain text
 beside it; the failed-search page as `rmoa_search.html`. All three are in `FETCH_MANIFEST.json`.
 
-## Final counts for the step
+## Counts after the fourth sitting (superseded; see the updated final counts at the end)
 
 | Field | Value |
 | --- | --- |
@@ -292,8 +292,8 @@ beside it; the failed-search page as `rmoa_search.html`. All three are in `FETCH
 | Distinct works | 40 |
 | Information items | 72 (F2266-1…-72) |
 | Ideas | 21 (I2266-1…-21) |
-| Reading measured | about 91 minutes (floor 120 not reached; see the note's Time section) |
-| Writing measured | about 99 minutes across the five sittings |
+| Reading measured | about 91 minutes at that point (floor 120 not reached; superseded) |
+| Writing measured | not separately measured at that point (the earlier per-sitting figure of 99 double-counted; superseded) |
 | Eye input read, hashed or searched | none |
 | Scripts, tests, scores, fits or searches run | none |
 | Arithmetic performed at 83, 1,027, the window lengths, the split positions or the panel counts | none |
@@ -335,6 +335,16 @@ Short quotations kept for checking (S2266-43):
 | Distinct works | 41 |
 | Information items | 75 (F2266-1…-75) |
 | Ideas | 23 (I2266-1…-23) |
-| Reading measured | about 97 minutes (floor 120 not reached; see the note's Time section) |
+| Reading measured | about 83 minutes (floor 120 not reached; see the note's Time section) |
+| Writing measured | about 33 minutes, by the gap measure (see the note's Time section) |
 | Eye input read, hashed or searched | none |
 | Scripts, tests, scores, fits or searches run | none |
+| Arithmetic performed at 83, 1,027, the window lengths, the split positions or the panel counts | none |
+
+## Closeout (21:53:34–22:0x UTC)
+
+No request and no new body: the continuation's 110-minute mark (21:55) arrived one minute after this
+sitting began. The time went to re-reading the note, receipts, `git log` and the lane-2 state file, and
+to reconciling the counts (six sittings; about 83 reading minutes; 43 rows / 41 works / 75 items / 23
+ideas). Lane 1 folded and removed `notes/pending/step2263_IDEAS_ROWS.md` at 21:52:37 UTC in commit
+`e00eabd72`; it was not recreated, and the twenty rows were verified in `notes/IDEAS.md`.
