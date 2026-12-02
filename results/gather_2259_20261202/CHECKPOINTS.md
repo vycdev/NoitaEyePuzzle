@@ -22,17 +22,33 @@ refusals, and verification ran inside the writing block).
 | Close-out — IDEAS block and rows, map build, tests, artifact budget, commit, push, final clock | 15:42:50 – 15:52 | 9 min writing |
 
 **Reading minutes on sources and record bodies: about 29.** **Writing minutes: about 19** (note, receipts, the lane-1
-ledger, checks and the commit message). Total wall clock at close: **about 47 minutes**.
+ledger, checks and the commit message). Total wall clock at the first close: **about 47 minutes**.
 
-**The 120-minute reading floor was not reached**, and the shortfall (about 91 minutes) is recorded here rather than padded.
-The cause is not an external blocker. The three games' bodies were exhausted at about minute 30; the rest of the window went
-to verifying every quotation against its saved copy, re-checking the two record tables, and correcting four things the
-verification caught (a sentence whose only route was a blocked Steam guide, the XboxAchievements route, two page counts,
-and one already-credited fact that the note had presented as new). No further body was found that would add a distinct
-information item without taking the count past the task's own cap of about 25, so the step closed early and well inside the
-180-minute stop. Targets a later step could use to spend the missing hours honestly: the LP Archive's video parts (needing
-captions, i.e. a download this step was not authorised to make), the Facepalm blog archive (its CDX endpoint was offline,
-see `REFUSALS.md`), the untranscribed ESA developer commentary in that LP, and the four Museum alias pages.
+## Continuation 1 (15:48–17:1x UTC) — the second sitting
+
+The step was resumed at 15:48 after the first sitting closed early, and was directed to keep reading new bodies rather than
+re-verify old ones. The clock was read at **15:48**, **15:54**, **16:02**, **16:08**, **16:15** and at close; the table groups
+what was done between them.
+
+| activity | window (UTC) | measured |
+| --- | --- | --- |
+| Recovering the bodies the first sitting refused: Destructoid through its Wayback capture, TV Tropes *ESA* through its capture, TV Tropes *The Swapper* after a 429, TV Tropes *Baba Is You*, and the LP Archive introduction | 15:48 – 16:00 | about 12 min reading |
+| New maker/writer bodies: the Game Developer interview (whole), Jubert's 2012 announcement and the 2014 Gameverse interview, the Eurogamer preview (whole), the Kloonigames scripting-language and paper-puzzle posts, the Baba Meta/secret/TEXT/DONE pages | 16:00 – 16:12 | about 13 min reading |
+| MCV/DEVELOP's "When We Made… Baba Is You" (alternative-solutions passage), the Eurogamer body read whole, one refused Red Bull interview | 16:12 – 16:20 | about 5 min reading |
+| Note edits, counts, the two table extensions, the ledger rows and the receipts | 16:05 – 17:1x, interleaved with the reading above | about 45 min writing |
+| Checks: artifact budget, research-map build, map test (11/11 pass), commit and push | close | about 5 min |
+
+**Reading minutes, second sitting: about 30.** **Writing: about 50.** **Whole step: about 59 minutes of reading and about
+69 of writing, over 2 h 10 min of wall clock.**
+
+**The 120-minute reading floor was still not reached** (shortfall about 61 minutes), and the cause is stated rather than
+padded: the three games' documented bodies are finite and were consumed in the first sitting; the second sitting's job was
+to recover the ones that had refused and to read the maker and writer interviews the first sitting had skipped, and it did
+that. The routes that remain are Steam pages (excluded by this step's rule), the LP Archive's video parts (no captions, and
+downloading captions is outside a reading step), the Facepalm blog archive (its CDX endpoint was offline in sitting 1, and
+the 2013 diary is already credited), and the four Baba Museum alias pages. None of them would add a distinct item without
+re-reading a body already credited.
+
 
 ## What was kept in `generated/`
 

@@ -12,9 +12,12 @@ read, and does any of it show a design habit (substitution, an invented alphabet
 hidden-in-plain-sight message) that bears on the eyes?
 
 Clock: start **2026-12-02 15:05:50 UTC**, hard stop 18:05:50 UTC, with a 120-minute reading floor and a 180-minute stop.
-The step closed at about **15:52 UTC** after about **29 minutes of reading** and 19 of writing: the reading floor was **not
-met**, the shortfall and its cause are stated in
-[`CHECKPOINTS.md`](../../results/gather_2259_20261202/CHECKPOINTS.md), and the description above is not padded to hide it.
+The first sitting closed at about **15:52 UTC** after about **29 minutes of reading** and 19 of writing, and the step was
+then resumed for **continuation 1**, which read from **15:48 to 16:20 UTC** and closed at about **17:15 UTC**
+(see [`CHECKPOINTS.md`](../../results/gather_2259_20261202/CHECKPOINTS.md)). Reading total for the whole step: about
+**59 minutes**; writing total: about **69 minutes**, over about 2 h 10 min of wall clock. The 120-minute reading floor was
+still **not met**, and the shortfall and its cause are stated in the receipts rather than padded; what the second sitting
+did instead was read the bodies the first sitting had either refused (through Wayback captures) or not reached.
 
 ## Answer in short
 
@@ -41,14 +44,29 @@ Three earlier games, three different answers, and they do not overlap:
   *hiding* is spatial and the *content* is prose. The game even argues in-fiction that a
   telepathic species would not develop language at all (F2259-18).
 
-**The habit that bears on the eyes.** Across all three, constructed or hidden writing is **readable once found**. The only
-substitution alphabet in the makers' earlier work is ESA's, and it is a font-level substitution of English that ships with
-a crib, was solved by players within days of release, and whose table was published with a developer-supplied glyph. The
-makers' documented reflex when a puzzle is too obscure is to *add* a route in or *cut* the puzzle and say why — Teikari's
+**The new fact that changes the shape of the answer.** ESA's script was not meant to be cracked alone. Its trope page
+carries the only maker-intent statement about an invented script anywhere in these three games: "Word of God is that the
+puzzles were designed to be a mystery and to encourage the playerbase to cooperate to decipher the riddles" (F2259-27). The
+dated community account shows what that cost: a streamer's "100-150 people in my audience … collectively failed to do the
+puzzle section without a bit of hand-holding from the developer. There were no guides at that point in time … The zones
+were eventually patched to be a bit less cryptic" (F2259-28, 2015-12-29). So the practice separates cleanly into two
+layers, and the earlier sitting had run them together: the **substitution** fell to players within days of release (a guide
+four days after launch, an independent review two years later), while the **chain** was eased by the maker once he saw a
+crowd could not finish it. Let a crowd crack the code; keep the hunt hand-solvable; if it is not, patch it.
+
+**The habit that bears on the eyes.** Across all three, constructed or hidden writing is **readable once found**, and the one
+script was **designed to be cracked by a crowd and still shipped with a crib**. The only substitution alphabet in the
+makers' earlier work is ESA's, and it is a font-level substitution of English that ships with a bilingual sentence, was
+solved by players within days of release, and whose table was published with a developer-supplied glyph; the riddles it
+carried were then eased by a patch after players stalled (F2259-27, -28).
+The makers' documented reflex when a puzzle is too obscure is to *add* a route in or *cut* the puzzle and say why — Teikari's
 own commentary sign on a cut level says a tester showed him "a very crucial component of its solution was a bit too
 esoteric", and that is why the level was dropped (F2259-13). Nothing in the three games is a symbol stream whose
-plaintext is not a natural language and has no crib. That is a fact about *practice*, not about the eyes: the eyes have
-three authors, individual authorship of the panels is unknown, and no statement here decides how they were made.
+plaintext is not a natural language and has no crib and no crowd-visible route. That is a fact about *practice*, not about
+the eyes: the eyes have three authors, individual authorship of the panels is unknown, and no statement here decides how
+they were made. But the asymmetry is now sharper than "they always add a crib": they will also make a code hard enough that
+one player cannot finish it, provided a community is expected to try — which is exactly the mode the Eye record has, and
+which is the one hypothesis this corner cannot rule out.
 
 ## What this adds to the two neighbouring corners
 
@@ -62,10 +80,13 @@ asymmetry is the honest thing to carry forward.
 
 ## Counts
 
-**23 new bodies** read (27 source rows: those 23, one already-credited page re-read for a single passage and not counted
-again, and three dated refusals), **25 counted information items**, **10 unrun ideas**. Sources that are already credited
-elsewhere are marked ▲ for new or ○ for re-read in the table. Two encyclopedia articles, several region pages and two
-minor maker posts are noted as background and not counted.
+**36 new bodies** read (43 source rows: those 36, two already-credited pages re-read or identity-checked, and five dated
+refusal rows), **32 counted information items**, **14 unrun ideas**. Sources that are already credited elsewhere are
+marked ▲ for new or ○ for re-read in the table. Two encyclopedia articles, several region pages, two minor maker posts and
+a review or two are noted as background and not counted. The "about 25" item guide is exceeded by seven: continuation 1
+was directed to keep reading new bodies, and every added row makes a distinct point about how these makers cue and hide
+writing; one earlier pair (the typeface rows) was merged to keep the inflation down.
+
 
 ## Stage 0 — duplicate screen (passed)
 
@@ -87,6 +108,9 @@ Already-credited bodies that this step did **not** read again, and the row that 
 | Kloonigames forty release pages (inventory) | S2144-17 / F2238 | re-visited only as links; the individual game pages are read here for a different question and counted once (S2259-20) |
 | Abstractica launch pages and comments | S2144-19, -20, -21 | not re-read; its cipher levels remain the record's only *letter*-puzzle precedent and are named in I2259-7 without new reading |
 | All 2238 bodies | 2238 | untouched |
+| TV Tropes, *Environmental Station Alpha* | refused by this step at S2259-5 (Cloudflare) | **read this time** through the 2026-11-09 Wayback capture, so it is new credit (S2259-28), not a re-read |
+| Facepalm dev diary, "Designing Narrative to Fit the Gameplay Part 1" | S2238-50 | met again as a ModDB mirror; identity re-check only and not counted (S2259-37) |
+| The Swapper, Steam guides and the 2013 "Hidden Cipher Texts" thread | — | not read: Steam is excluded; thread listed as found-not-read and earns nothing |
 
 The screen itself: `environmental station`, `baba is you`, `the swapper`, `alien script`, `alien language`, `terminal`,
 `hidden text` were grepped across `notes/IDEAS.md`, `notes/DEV_STATEMENTS.md`, `notes/EYE_FACTS.md` and all 129
@@ -117,10 +141,30 @@ PILLAR". There is no message with content independent of the hunt.
 
 **The eye motif, which is real but decorative.** In the same game, eyes are (a) the picture that appears when a code is
 entered correctly (already recorded at 2213), (b) the icon that accompanies the alien messages in a reviewer's account
-("accompanied by the Eye of Moloch", S2259-4), and (c) the image the station is replaced with in the maze ending — "the
+("accompanied by the Eye of Moloch", S2259-4), (c) the image the station is replaced with in the maze ending — "the
 station is shown from far away before it gets glitched out and replaced by the all-seeing eye shown all-throughout the
-game" (▲ S2259-2, a passage not used by the earlier credit). Three uses in one game: a reward signal, an accompanying
-icon, and an ending image. None of them is part of a writing system, and none of them carries text.
+game" (▲ S2259-2, a passage not used by the earlier credit), and (d) **scenery and character design**: "There are places in
+the caverns where eyes will peek from the darkness when the robot turns his back at them. An omniscient single eye is also
+a recurring motif among the alien characters" (S2259-28; this quote is not a separate item). Four uses in one game: a reward signal, an
+accompanying icon, an ending image, a recurring design motif. None of them is part of a writing system, and none of them
+carries text.
+
+**The script is used for more than hints.** Two uses the earlier record did not have: the boss's name is written in it —
+"Mwyah has their name written in alien symbols" in the life bar (S2259-28) — and the chain's last step is typing the
+initials **ESA** at marked spots: "Typing 'ESA' in certain spots of certain rooms is part of the big puzzle that leads to
+the alien ending" (S2259-28). So the script is a *display font* as well as a cipher: the game renders an in-world name in
+it, not only messages. The content carried is still a name and a set of instructions, never a text with content of its own.
+
+**Who it was for.** The strongest single fact added by continuation 1: the puzzle was designed for a crowd. "Word of God is
+that the puzzles were designed to be a mystery and to encourage the playerbase to cooperate to decipher the riddles"
+(F2259-27). The dated account of how that went is the LP Archive introduction (S2259-36, 2015-12-29): the author streamed
+it live "trying to solve the game with the help of 100-150 people in my audience. We collectively failed to do the puzzle
+section without a bit of hand-holding from the developer. There were no guides at that point in time to aid us. The zones
+were eventually patched to be a bit less cryptic." (F2259-28). And a release-window review names the same shape from the
+outside: "A cryptic alien language must be decoded and then used to subsequently translate various clues … the hints, which
+themselves are rather vague", ending "I don't like tons of cryptography in my games" (S2259-29, 2015-04-28). Three
+independent descriptions (wiki, player, reviewer) agree that the *code* was the easy half and the *riddles* the hard half.
+
 
 **Where the documentation lives, which is itself a finding.** The script is documented on Steam guides and in the Korean
 NamuWiki translation, and *not* in the English wiki (a one-line stub) and *not* in the game's Wikipedia article, which
@@ -129,7 +173,7 @@ its most distinctive feature; the guides do.
 
 ## Stage 2 — Baba Is You: hidden text, but no script
 
-Four separate things, all ordinary English.
+Five separate things, all ordinary English.
 
 1. **Letters are objects.** "Letters are a variant of TEXT that, instead of representing a whole word, are combined to form
    the name of a noun, operator, or property", and — the important line — "The same letters can form multiple words even
@@ -153,11 +197,35 @@ Four separate things, all ordinary English.
    TONICS" and "FRIENDSHIP OVERLOAD" (F2259-9). The hidden writing is a **prose joke in plain English**, sitting in a help
    menu.
 
-Two further facts about the maker's type practice, both from his own blog. He draws real alphabets for real languages
-inside his own hand-drawn font: "Today's stream saw me finally draw the cyrillic alphabet for Baba Is You! … I'm quite
-happy with how the symbols look in the game's doodly font" (F2259-7), and he later published the sheets: "I've drawn a ton
-of different fonts over the years for various games without really thinking about it that much further" (F2259-8). The
-typeface is invented; the *alphabet* never is.
+5. **The deep secret is structural, not textual.** Asked about Baba's "pretty dang huge secrets", Teikari answers: "Quite
+   early in the game's development, I knew that I'd make a huge mistake if I didn't include some kind of a meta structure
+   into the game … the system would lend itself well to some kind of a deeper surprise", and the implementation turned the
+   world map into a level like any other, with a tester pushing it "one level deeper than what I had initially intended"
+   (F2259-29, 2019-05-08). The secret world (*Meta*) is a set of ordinary levels whose access conditions are formations of
+   the game's own rule words: its extra levels are reached by transforming one level into `LEVEL` and another into `BABA`,
+   and once *Hidden Path* is won "a path is added to make it much easier to access in the future" (S2259-33). Another
+   ending is triggered by the global rule `ALL IS DONE` (S2259-33). Secrets here are **mechanic puzzles with a stated
+   reward**, and the maker is explicit that omitting a meta layer would have been a mistake — the opposite of hiding a code
+   with no route.
+
+The independent trope record of Baba adds three details the wiki pages made and the earlier sitting did not: the endgame
+secret worlds include **Meta**, a world "where the rules themselves are the puzzle"; a hidden map region grants the word
+**WRITE**, "which lets you transform objects into copies of certain text"; and a late-game area spells rules out in single
+letters, so "W-A-L-L Is Box" is also read as "A-L-L Is Box" (S2259-41). Letters are always *read as words* here, sometimes
+several at once, and never as a code. The one place the game shows a letter jumble with no reading is the secret ending's
+credits, which "devolve into a messy jumble of random letters" (F2259-33) — illegibility used as an effect.
+
+Two further facts about the maker's type and rule practice, both from his own blog. He draws real alphabets for real
+languages inside his own hand-drawn font: "Today's stream saw me finally draw the cyrillic alphabet for Baba Is You! … I'm
+quite happy with how the symbols look in the game's doodly font" (F2259-7), and he later published the sheets: "I've drawn
+a ton of different fonts over the years for various games without really thinking about it that much further" (same body).
+When he invents a *notation* rather than a typeface, it is formal and playful: "a simple, silly scripting language, with a
+twist! Which is that the code can turn in 90 degree angles" (F2259-30, 2020-08-02). And his puzzle design is published as
+rules plus instances, with the rules treated as something that must be made understandable and tested on solvers: "The
+rules were awfully difficult to formulate in an understandable way; thanks to a buncha people in the Mystery Fun House and
+Thinky Games Discord servers for providing feedback" (F2259-30, 2025-08-22). The typeface is invented; the alphabet never
+is; and the invented notations are geometries and rule systems, not ciphers.
+
 
 ## Stage 3 — The Swapper and the written post-mortems
 
@@ -180,8 +248,21 @@ a Watcher, cryptic messages show up, but they don't affect you in any way other 
 The game itself explains the register: two crew argue about whether the aliens would use language at all — "[Arn]: Maybe
 they don't speak our language? Think about it, they're telepathic, right? If you could sense what I was thinking as I was
 thinking it, would you need to read this message? Or develop language at all?" (S2259-17, Log #20). So the makers wrote a
-species that is *explicitly non-textual*, and delivered its "speech" as English prose shown on approach. The alleged
-Vigenère on the Watcher walls stays where the record put it: unverified, and this step ran no test on it.
+species that is *explicitly non-textual*, and delivered its "speech" as English prose shown on approach.
+
+**Where the "ciphered" label came from.** The press framing of those stones is visible at preview time: "The facility's
+littered with offline teleporters, ciphered stone markers and cryptic message logs as environmental storytelling takes the
+place of any signs of life" (F2259-31, Eurogamer preview 2012-10-22). "Ciphered" is the journalist's word for stones whose
+text the player cannot read on first pass; the shipped texts are English and are meant to be read on approach. This is the
+most plausible seed of the later unverified Vigenère claim, and it is a reminder that a label in the record can predate any
+decryption. The claim itself stays where the record put it: unverified, and this step ran no test on it.
+
+**One lead that could complicate the "only prose" line, and was not read.** A 2013 player thread is indexed with the title
+"Hidden Cipher Texts // Meaning?" and the excerpt "They're at least 50 words each, so are obviously designed to say a lot
+more than the usual one line Watcher texts. Good luck translating them." It is a Steam community page, which this step's
+rule excludes as a source, so it is **not counted and not used**; it is recorded here so that a later step can check the
+claim against a non-Steam document (I2259-13). If such longer texts exist and are enciphered, the makers did build a cipher
+and the note's answer needs a caveat; if they are English prose, the claim collapses. Nothing here decides it.
 
 **The written post-mortems.** Purho's Kloonigames archive holds five written postmortems — *Jimmy's Lost His Marbles*,
 *Cacodemon's Barbecue Party in Hell*, *Druid Soccer*, *Pluto Strikes Back* and *Slimy Pete's Singles Bar* (S2259-21) —
@@ -193,6 +274,27 @@ swept whole: of the forty prototypes, the only text-bearing games are *Grammar N
 *4 Minutes and 33 Seconds of Uniqueness*, whose jam restriction was literally "The game has to language independent"
 (S2259-20, -22). There is no constructed script anywhere in the catalogue.
 
+**The writing was budgeted as short prose, not as an encoding.** The writer set the target before writing began: "At around
+6 hours playtime we're only shooting for about 3,000 words of short, high-value text logs and dialogues" (F2259-31,
+2012-07-31). The published summary of the game says the same from outside: "The plot is slowly revealed through messages on
+data terminals and the Watchers on the station" (S2259-36). So the hidden writing is *found documents and one-line
+utterances*, budgeted for compression; the challenge is finding the containers, and the text inside them is meant to be
+read at a glance.
+
+**What the writer thought he was building.** Jubert's own description of his method for this game is not a cipher at all:
+"In The Swapper it meant moving the story away from cloning and towards matters of consciousness, and presenting it in a
+way that was somewhat a reflection of the gameplay – a mystery to unravel. I almost always work in this quite methodical,
+calculated kind of a way. The whole story is an equation, with values that need tinkering in order to output the correct
+conclusion" (F2259-32, 2014-07-28). The interviewer's framing matches the ship: Swapper "provides a lot of extra details
+that players can choose to dig into or skip through". A designed information puzzle whose parts are tuned until they add
+up, and whose reading is optional — the same shape as Baba's meta layer and the opposite of a hidden mapping.
+
+**The independent wiki-level record reports no cipher.** TV Tropes' *Swapper* page describes the Watchers as "space rocks
+with no organs or moving parts of any kind. But they are alive, and immortal to the point that they have no grasp on the
+concept of death", and calls the memory entries "the Emergency Evac logs you can find in memory terminals"; it makes no
+language, cipher or translation claim anywhere (S2259-39). So the "ciphered walls" reading exists in the preview press and
+in later player discussion, but not in the encyclopedic description of the shipped game.
+
 **One Purho design statement worth keeping.** *The Divorce* (2008) was made "where I crafted the rules of the game to
 communicate how I felt about my parents divorce", and the maker then published the key in the same post: "The bats are of
 course my parents … The ball is an unwanted child of their marriage." That is the makers' other way of putting a meaning
@@ -201,12 +303,21 @@ Baba Is You, five years earlier and in a different studio.
 
 ## Stage 4 — a solved made-up script
 
-One exists, and it is ESA's. The dated public accounts are: the Steam "Alien Language Cypher" guide, posted **2015-04-26**,
-four days after the 2015-04-22 release, which prints the full table and thanks the developer for the unused Z rune
-(already credited as S2213-10; not re-read here); and an independent player review dated **2017-12-28** which says "I
-managed to solve the language" and names the eagle crib (S2259-4). No comparable account exists for Baba Is You, because
-there is no made-up script to solve, and none exists for The Swapper's terminals, because their plaintext is English and
-their challenge is finding them. Nothing here was tested.
+One exists, and it is ESA's. The dated public accounts are now four, and they disagree in a useful way. The Steam "Alien
+Language Cypher" guide, posted **2015-04-26**, four days after the 2015-04-22 release, prints the full table and thanks the
+developer for the unused Z rune (already credited as S2213-10; not re-read here). A **2015-04-28** review states the code
+as a fact of the game — "A cryptic alien language must be decoded and then used to subsequently translate various clues" —
+and the reviewer is unimpressed by the work it costs (S2259-29). A streamed playthrough begun **2015-12-29** had a
+"100-150" person audience and still needed developer help with the riddles, after which "the zones were eventually patched
+to be a bit less cryptic" (S2259-36). An independent reader review of **2017-12-28** says "I managed to solve the language"
+from the bilingual eagle line (S2259-4). No comparable account exists for Baba Is You, because there is no made-up script to
+solve, and none exists for The Swapper's terminals, because their plaintext is English and their challenge is finding
+them — with the one unread exception flagged in Stage 3 (I2259-13). Nothing here was tested.
+
+Read together, the four dates separate **code** from **chain**: the alphabet was public four days after launch; the chain
+needed hand-holding and a patch eight months later. A later argument that cites "the ESA script was solved in days" should
+say which half it means.
+
 
 ## Sources
 
@@ -242,6 +353,24 @@ their challenge is finding them. Nothing here was tested.
 | S2259-25 ▲ | [Hempuli, "Below the Surface, part 2", 2026-09-14, `ruleid=685`](https://www.hempuli.com/blog/index.php?rule=id&ruleid=685); ["I Solved It Wrong And Now You Will Too", 2020-05-08, `ruleid=499`](https://www.hempuli.com/blog/index.php?rule=id&ruleid=499) | Both posts whole. |
 | S2259-26 ▲ | [petripurho.com](https://petripurho.com/) | The whole plain-text index: 40 prototypes, 3 collaborations, 16 boardgames, 7 talks. Locator and negative. |
 | S2259-27 ✕ | Facepalm Games' development blog, paginated archive | Refused **2026-12-02 15:18–15:23 UTC**: the Wayback CDX endpoint returned its "Internet Archive services are temporarily offline" page on three attempts; the landing pages that did answer (`facepalmgames.com`, a one-paragraph 2024 studio note) carry no posts. The 2013 dev diary and both Jubert postmortems are already credited at S2238-50, -49 and -53 and were not re-read. |
+| S2259-28 ▲ | [TV Tropes, *Environmental Station Alpha*](https://tvtropes.org/pmwiki/pmwiki.php/VideoGame/EnvironmentalStationAlpha), read 2026-12-02 through the [2026-11-09 Wayback capture](http://web.archive.org/web/20261109162611/https://tvtropes.org/pmwiki/pmwiki.php/VideoGame/EnvironmentalStationAlpha) | Whole page (25,913 stripped characters), every entry read; the "Aliens Speaking English", "Boss Subtitles", "Arc Symbol", "Guide Dang It" and "Typing 'ESA'" lines quoted. The live page refused again in this sitting (Cloudflare). |
+| S2259-29 ▲ | [Destructoid, *Environmental Station Alpha* review by Jed Whitaker, 2015-04-28](https://www.destructoid.com/reviews/review-environmental-station-alpha/), through the [2024-09-14 Wayback capture](http://web.archive.org/web/20240914212218/https://www.destructoid.com/reviews/review-environmental-station-alpha/) | Whole review; the post-game cryptography paragraph read twice. The live page refused in this sitting (Cloudflare interstitial, 5,976 bytes). |
+| S2259-30 ▲ | [Game Developer (Gamasutra), "Designing *Baba Is You*'s delightfully innovative rule-writing system", John Harris, 2019-05-08](https://www.gamedeveloper.com/design/designing-i-baba-is-you-i-s-delightfully-innovative-rule-writing-system) | Whole interview; the secrets question and its answer read twice, plus the rule-system and cut-level passages. |
+| S2259-31 ▲ | Hempuli, ["Funky little scripting language", 2020-08-02, `ruleid=508`](https://www.hempuli.com/blog/index.php?rule=id&ruleid=508); ["Diffbranch", 2025-08-22, `ruleid=668`](https://www.hempuli.com/blog/index.php?rule=id&ruleid=668); ["Elastic link", 2026-04-03, `ruleid=678`](https://www.hempuli.com/blog/index.php?rule=id&ruleid=678) | All three posts whole (1,643 characters for the scripting-language post); the paper-puzzle posts' rules paragraphs read twice. |
+| S2259-32 ▲ | Baba Is You Wiki: ["Meta"](https://baba-is-you.fandom.com/wiki/Meta), ["Secret Clearing"](https://baba-is-you.fandom.com/wiki/Secret_Clearing), ["Hidden Path"](https://baba-is-you.fandom.com/wiki/Hidden_Path), ["Secret Garden"](https://baba-is-you.fandom.com/wiki/Secret_Garden), ["TEXT"](https://baba-is-you.fandom.com/wiki/TEXT), ["DONE"](https://baba-is-you.fandom.com/wiki/DONE) — wikitext through the API | Each page whole. The raw route now returns Cloudflare; the parse API worked. |
+| S2259-33 ▲ | Tom Jubert, ["Project Announcement: PAX10 Nominee, The Swapper", 2012-07-31](http://tom-jubert.blogspot.com/2012/07/project-announcement-pax10-nominee.html) | Whole post; the word-count sentence read twice. |
+| S2259-34 ▲ | [Eurogamer preview of *The Swapper* by Steve Haske, 2012-10-22 (updated 2012-10-23)](https://www.eurogamer.net/from-the-mind-behind-ftl-comes-the-swapper-a-philosophical-platformer) | Whole preview; the "ciphered stone markers" sentence and the Jubert quotations. |
+| S2259-35 ▲ | [LP Archive, *Environmental Station Alpha* by Smite, began 2015-12-29, ended 2016-04-25](https://lparchive.org/Environmental-Station-Alpha/) | The index page: introduction (the streamed audience, the developer hand-holding, the patch) and the 21 part titles. The parts themselves are videos and were not watched; an attempt to open "Update 16" returned a 404. |
+| S2259-36 ▲ | [Wikipedia, *The Swapper*](https://en.wikipedia.org/wiki/The_Swapper), `action=raw` revision read 2026-12-02 | Plot, development and reception sections; the "messages on data terminals and the Watchers" sentence. |
+| S2259-37 ○ | [ModDB mirror of Facepalm Games, "Designing Narrative to Fit the Gameplay Part 1: Controlling Idea", 2013-05-14](https://www.moddb.com/games/the-swapper/news/designing-narrative-to-fit-the-gameplay-part-1-controlling-idea) | Identity re-check only: same body as [S2238-50](GATHER_2238.md#sources); read only to confirm the mirror, not counted again. No "Part 2" was found. |
+| S2259-38 ✕ | `esa.wiki.gg/wiki/Alien_language` re-check; TV Tropes live (second attempt); Destructoid live | Refused: the first two return the Cloudflare challenge (wiki.gg, 407,098 bytes of challenge; TV Tropes, 5,850 bytes) and Destructoid 5,976 bytes of challenge. All three bodies were then read through Wayback captures (S2259-28, -29) or replaced by an equivalent body. |
+| S2259-39 ▲ | [TV Tropes, *The Swapper*](https://tvtropes.org/pmwiki/pmwiki.php/VideoGame/TheSwapper), read 2026-12-02 through the [2026-10-29 Wayback capture](http://web.archive.org/web/20261029061801/https://tvtropes.org/pmwiki/pmwiki.php/VideoGame/TheSwapper) after a first attempt returned "429 Too Many Requests" | Whole page (14,535 stripped characters). The Watcher and terminal entries were read twice; the page contains no cipher, language or translation claim. |
+| S2259-40 ▲ | [Gameverse, "Interview: Unique Narrative Design in FTL, Penumbra, & The Swapper", Jesse Tannous with Tom Jubert, 2014-07-28](https://gameverse.com/2014/07/28/interview-unique-narrative-design-in-ftl-penumbra-the-swapper) | Whole interview; the "mystery to unravel" and "equation" passage read twice. |
+| S2259-41 ▲ | [TV Tropes, *Baba Is You*](https://tvtropes.org/pmwiki/pmwiki.php/VideoGame/BabaIsYou), read 2026-12-02 through the [2026-07-29 Wayback capture](http://web.archive.org/web/20260729122228/https://tvtropes.org/pmwiki/pmwiki.php/VideoGame/BabaIsYou) | Whole page (53,951 stripped characters); the secret-world, "WRITE", letter-reading and secret-ending entries read twice. |
+| S2259-42 ▲ | [MCV/DEVELOP, "When We Made… Baba is You", Marie Dealessandri, 2019-08-08](https://mcvuk.com/development-news/when-we-made-baba-is-you) | Whole article; the alternative-solutions and variant-levels passage read twice. The Red Bull interview of 2019-05-07 was attempted and returned a 416-byte shell, so it is not used. |
+
+
+
 
 ## Information
 
@@ -255,13 +384,12 @@ One passage making one point is one item. Two rows merge a second quotation from
 | F2259-4 | S2259-2 (▲ passage) | "replaced by the all-seeing eye shown all-throughout the game" | In ESA the eye is also the image the station becomes in the maze ending. With the "eyes appear when a code is entered correctly" fact already on record, the eye in this game has at least three roles: reward signal, accompanying icon, ending image. None is textual. |
 | F2259-5 | S2259-7 | "The same letters can form multiple words even when the text is not overlapped … WALL IS MELT acts as both WALL IS MELT and WALL IS ME" | Baba's script is Latin letters as objects, and its design interest is that one run of letters can be read two ways. This is the closest the makers come to an *ambiguous reading*, and it is fully legible. |
 | F2259-6 | S2259-8, S2259-9 | `TEXT ON TILE IS HIDE` among a level's initial rules | Baba can hide its own rules: the text that would explain the level is invisible until touched. Hiding is a mechanic applied to plain words.  The wiki adds the consequence: "When TEXT IS HIDE, rules that are entirely HIDE are also hidden in the pause screen", so hiding the words hides the law even from the pause menu. |
-| F2259-7 | S2259-24 (#124) | "Today's stream saw me finally draw the cyrillic alphabet for Baba Is You! … I'm quite happy with how the symbols look in the game's doodly font" | The maker's alphabet work is *localization into real alphabets*, drawn inside his hand-made typeface. The typeface is invented; the alphabet is borrowed. |
-| F2259-8 | S2259-24 ("Font images!") | "I've drawn a ton of different fonts over the years for various games without really thinking about it that much further" | He has published his hand-drawn fonts as spritesheets. His type practice is a large personal inventory of *Latin/Cyrillic* letterforms, not a private symbol system. |
+| F2259-7 | S2259-24 (#124, "Font images!"), merged with the scripting-language post (S2259-31 / F2259-30) | "Today's stream saw me finally draw the cyrillic alphabet for Baba Is You! … I'm quite happy with how the symbols look in the game's doodly font"; "I've drawn a ton of different fonts over the years for various games without really thinking about it that much further"; "a simple, silly scripting language, with a twist! Which is that the code can turn in 90 degree angles" | The maker's alphabet work is *localization into real alphabets* drawn inside his hand-made typeface, and his one invented notation is a programming toy whose novelty is geometric. The typeface is invented; the alphabet is borrowed; the formalism is a rule system, not a cipher. *(F2259-8 was merged into this row; the number is left unused.)* |
 | F2259-9 | S2259-11 | `"LESSON 10: DEFEATING THE DRAGON"` … "THIS IS A STRATEGY GUIDE TO HELP YOU DEFEAT THE RED DRAGON, THE SECRET SUPERBOSS YOU CAN FIND AT THE FIRE PEAKS AT THE END OF DISC 4" | The one fabricated *document* in Baba is a joke strategy guide for a game that does not exist, in plain English, hidden in the editor's help menu. When this maker hides a text, the text is prose. |
 | F2259-10 | S2259-12 | "It contains unused levels Hempuli created during the development of Baba Is You. Most levels include developer commentary attached to a SIGN." | The maker ships his cut work *with commentary*, inside the game, readable in place. This is the nearest thing in these games to "the maker left a message in the world". |
 | F2259-11 | S2259-12 (*Changeless A*) | "I tried to add a bit of extra to this tutorial for the 'X Is X' mechanic. In the end I decided to go with a much more straight-forward design, since X Is X turned out to be tougher to grasp." | The register of the in-world notes: first person, past tense, about design choices. Ordinary English, no abbreviation, no symbol. |
 | F2259-12 | S2259-12 (*Changeless A*, solution step) | "Read the sign if you want, then form ROCK IS WIN" | The commentary is explicitly **optional**. The maker puts his note where it can be read but does not make reading it a condition of progress. |
-| F2259-13 | S2259-12 (*Secure Cottage*) | "This level almost ended up in the released game … tester feedback made me realize that a very crucial component of its solution was a bit too esoteric." | The documented reflex: when a solution is too esoteric, the maker *cuts it* — and says so. This is a practice statement, and it is the sharpest contrast in the note with an uncribbed symbol stream. |
+| F2259-13 | S2259-12 (*Secure Cottage*), S2259-32 (*Hidden Path*) | "This level almost ended up in the released game … tester feedback made me realize that a very crucial component of its solution was a bit too esoteric"; after a secret level is won, "a path is added to make it much easier to access in the future" | The documented reflex: when a solution is too esoteric, the maker *cuts it* — and says so; and when a secret is merely hard to *reach*, the game adds a permanent shortcut after the first win. Two forms of the same policy: difficulty may exist, but it must not be left without a route. The sharpest contrast in the note with an uncribbed symbol stream. |
 | F2259-14 | S2259-12 (*Wireless Connection 2*), S2259-13 (*Secure Cottage Prelude*) | "some of these variant levels are 'new' in the sense that they were created for the Museum"; "Pay close attention! This isn't an actual unused level; I added it to showcase a rather funky cornercase that will be relevant in the level immediately after this." | The maker labels new material as new, and even labels a level that is *not* what its shelf implies — inside the level, on a sign. He does not pass off new writing as recovered old writing, and he explains his own trick when the trick is the point. |
 | F2259-15 | S2259-14 | "An object with message metadata will display that message above the object when a YOU-type object is NEXTTO or ON it" | Baba's readable-text mechanism is proximity-triggered sign metadata, three lines per sign, always in the level's own language. The delivery model is the same as ESA's terminals: walk up, read text. |
 | F2259-16 | S2259-17 | `[To]: Theseus Xeno Technology Research` / `[Body]: Listen, we're grateful, but …` | The Swapper's readable content is **documents in document formats**: memos with fields, manifests with counts, diaries, black-box dumps, a research report, a two-doctor argument. Nothing is enciphered; the formats carry the fiction.  The ten Messages from Home are the same thing in letter form ("Message Time: 192 years ago … By the time you receive this message, Theseus, you should have arrived at your designated co-ordinates"), so the game's most hidden reward text is a dated letter. The ten run from 192 to 79 years ago and end with the project shut down ("Sisyphus Project is being shut down. If you're out there - good luck, and good bye."), i.e. a narrative arc carried entirely by letters. |
@@ -273,7 +401,17 @@ One passage making one point is one item. Two rows merge a second quotation from
 | F2259-22 | S2259-22 | "I crafted the rules of the game to communicate how I felt about my parents divorce … The bats are of course my parents" | The makers' other way of hiding a meaning: put it in the *rules*, then publish the key in plain language afterwards. Same grammar as Baba's meta layer, five years earlier and at the other studio. |
 | F2259-23 | S2259-25 | "I proceeded to solve the puzzles all wrong by making a very fundamentally wrong assumption about what the puzzles were expecting of me, but did 'finish' them with a coherent logic system." | The maker has designed *around* the fact that a coherent but wrong reading can "finish" a puzzle, and says so. Directly relevant to any claim that a fitting rule system implies the intended one. |
 | F2259-24 | S2259-25 (*Below the Surface*, part 2) | "the computer terminals used for interacting with machinery. The former system was also used for reading lore text scattered about … the latter added a lot of flavour" | The terminal-as-lore-device is a lineage the maker himself traces from a 2009–10 *Exile*-inspired prototype into ESA and ESA 2. Reading lore in place is a habit he carried between games. |
-| F2259-25 | S2259-23 | *Baba Is You*'s Wikipedia article: 0 occurrences of secret, hidden, text or font; *Environmental Station Alpha*'s: 0 of alien, language, cipher or secret | The general encyclopedic record of both games omits their hidden writing entirely. The hidden layer lives in guides, wikis and the games themselves. This is a caution for any argument that treats "documented" as "all that shipped". |
+| F2259-25 | S2259-23 (qualified by S2259-28, -39, -41) | *Baba Is You*'s Wikipedia article: 0 occurrences of secret, hidden, text or font; *Environmental Station Alpha*'s: 0 of alien, language, cipher or secret | The *Wikipedia* record of both games omits their hidden writing entirely, but TV Tropes' pages for all three games do describe it (S2259-28, -39, -41). So the caution stands with a sharper edge: "documented" depends entirely on which layer of the record is being cited, and a negative must name its layer. |
+| F2259-26 | S2259-28 | "The alien characters all speak english, but it usually comes across in a alphabet of their own that must be deciphered"; "Mwyah has their name written in alien symbols" | An independent wiki-level classification of the device: the script is English in another alphabet, and the game reserves plain English for the high aliens ("Mwyah and the Council … speak to the robot in plain English"). The script also serves as a *display font* for a boss name, so it is used beyond messages — still for a name, never for a text with its own content. |
+| F2259-27 | S2259-28 | "Word of God is that the puzzles were designed to be a mystery and to encourage the playerbase to cooperate to decipher the riddles" | The only maker-intent statement about an invented script in these three games: the design goal was *collective* decipherment. Practical consequence for the record: such a puzzle may be deliberately too hard for one player, which is exactly the mode the Eye panels are discussed in — yet ESA still shipped a bilingual crib. |
+| F2259-28 | S2259-35 | "I originally streamed this live, trying to solve the game with the help of 100-150 people in my audience. We collectively failed to do the puzzle section without a bit of hand-holding from the developer. There were no guides at that point in time to aid us. The zones were eventually patched to be a bit less cryptic." | Dated (2015-12-29) community account of how the chain was actually found. It splits two facts the record had run together: the *substitution* fell to players in days; the *chain* needed developer help and a patch. The maker's response to a stalled crowd was to ease the puzzle, not to defend it. |
+| F2259-29 | S2259-30, S2259-42 | "I knew that I'd make a huge mistake if I didn't include some kind of a meta structure into the game"; "almost every single level I made had at least one alternative way to solve the level … I've had to spend quite a lot of time changing the levels to make sure that even if the player finds an alternative solution, it still showcases the interesting bits of the level"; variant levels "came to be because a tester found an alternative solution that I didn't want to keep in the original level" | Baba's deep secret is a *structural* puzzle built from the game's own rules (the world map becomes a level), considered obligatory and tuned with testers. And self-consistent alternative solutions are the *normal* condition of a rule system: almost every level had one, so the maker edits levels to keep the intended experience and re-homes the good wrong solutions as variants. Fit does not identify intent, and this maker builds with that fact rather than around it. |
+| F2259-30 | S2259-31 | "The rules were awfully difficult to formulate in an understandable way; thanks to a buncha people in the Mystery Fun House and Thinky Games Discord servers for providing feedback" | His invented rule systems are published *with their rules*, and a ruleset is treated as something that must be made understandable and tested on solvers. The design habit is: state the rule, publish instances, take feedback — not conceal a mapping. |
+| F2259-31 | S2259-33, S2259-34 | "At around 6 hours playtime we're only shooting for about 3,000 words of short, high-value text logs and dialogues"; "The facility's littered with offline teleporters, ciphered stone markers and cryptic message logs as environmental storytelling takes the place of any signs of life" | The Swapper's hidden writing is budgeted short prose, and the "ciphered" label for its stones is a preview-time journalist's phrase for unreadable-on-first-pass scenery, while the shipped delivery is environmental storytelling. This is the most likely origin of the record's unverified Vigenère framing. |
+| F2259-32 | S2259-40 | "presenting it in a way that was somewhat a reflection of the gameplay – a mystery to unravel. I almost always work in this quite methodical, calculated kind of a way. The whole story is an equation, with values that need tinkering in order to output the correct conclusion." | The writer describes his narrative as an *equation* whose values are tuned — a designed information puzzle, not an encoding. The interviewer adds that Swapper gives "a lot of extra details that players can choose to dig into or skip through", so the reading is optional by design. |
+| F2259-33 | S2259-41 | the secret ending's credits "start out not-quite-normal before devolving into a messy jumble of random letters" | When these makers want illegibility, they have a use for it: the jumble is an *effect* in a credits sequence, with no message behind it, and the trope page reads it as the player having "accidentally erasing" the game's text. A reminder that an unreadable letter display in a maker's work can be decorative — and that "it looks like a cipher" is not evidence of plaintext. |
+
+
 
 ## Ideas (unrun; each has a prediction and a cost)
 
@@ -292,16 +430,32 @@ about the record.
 | I2259-8 | The makers avoid inventing languages when a real one will do. | A bilingual crib, real alphabets drawn for localization, an in-fiction reason for aliens not to need language, and forty prototypes with no cipher all predict that an invented script would be an exception requiring a crib. Predicts that any Eye crib, if it exists, is a *sentence*, not a table. | 30 min, bookkeeping |
 | I2259-9 | The public documentation of the three games is a poor sample of what shipped. | The English encyclopedic record omits the script, the hidden texts and the terminals; the guides hold them. Predicts that "no one documented X" is weak evidence about the eyes, and that any negative should name its source layer. | 20 min, bookkeeping |
 | I2259-10 | In-world maker notes are a distinguishable register from puzzle text. | If the eyes were a maker note, they would most resemble the Museum signs: first person, past tense, about design, and *optional*. The published panels have none of those features, and no sign-like framing (no proximity trigger, no speaker). Predicts that a note reading of the eyes needs an author voice the panels do not carry. | 45 min, reading only |
+| I2259-11 | The makers will make an invented script hard enough that one player cannot finish it, provided a crowd is expected to try. | A cooperative-design reading predicts a maker statement inviting collective solving *and* a per-player difficulty that is low by design; it also predicts a bilingual anchor or a cue. ESA shows the first two and the anchor; the Eye record shows an invitation-style sentence and no anchor, so the asymmetry is the thing to check by reading. | 45 min, reading only |
+| I2259-12 | Invented notations by these makers carry a formal or geometric twist, not a linguistic one. | A maker-made symbol system predicts a stated usable rule (rotation, pairing, counting, a code that turns corners) and a hand-workable table; a natural-language cipher predicts frequency structure and an alphabet table. Test as a shape/bookkeeping statement on the published plates, naming-free, with no count at 83. | 1 h, naming-free |
+| I2259-13 | The Swapper may carry longer wall texts than its one-line Watcher lines (a 2013 Steam thread claims "at least 50 words each"). | If such texts exist and are enciphered English, these makers did build a cipher and the "only prose" answer needs a caveat; if they are English prose, the claim collapses. Check only against non-Steam documentation, and do not treat the thread's claim as evidence until read. | 45 min, reading only |
+| I2259-14 | In-fiction maker text is budgeted short (about 3,000 words for a game), so a diegetic reading of the panels implies a length commitment somewhere in the record. | If the eyes are in-fiction text, the record should contain a length or extent statement from a maker; its absence, against the Swapper precedent, predicts that the panels are not diegetic text. | 30 min, bookkeeping |
+
 
 ## Found, not read
 
 - [LP Archive, *Environmental Station Alpha* by Smite](https://lparchive.org/Environmental-Station-Alpha/), 2015-12-29 to
-  2016-04-25, 21 parts, several with developer commentary from the player's side. The index and its part titles were read
-  (it names "#16: The Keys & the Password", "#17: The Clock and the Signs"), but every part is a YouTube video with no
-  transcribed body on the archive page, and no caption track was downloaded. **Found, not read.** The index is already
-  credited as S2222-8.
+  2016-04-25, 21 parts, several with developer commentary from the player's side. The **index page's introduction** was read
+  this time and is counted (S2259-35); the 21 parts are YouTube videos with no transcribed body, and no caption track was
+  downloaded, so the parts themselves remain **found, not read**. An attempt to open a part page returned a 404.
+- Steam Community discussion, ["Hidden Cipher Texts // Meaning?"](https://steamcommunity.com/app/231160/discussions/0/846954921890218744),
+  2013-06-01. **Found, not read**: Steam pages are excluded by this step's rule. Only the search-engine excerpt is visible
+  here ("They're at least 50 words each … Good luck translating them"), and it is recorded as a lead (I2259-13), not as
+  evidence.
+- [TV Tropes, *The Swapper*](https://tvtropes.org/pmwiki/pmwiki.php/VideoGame/TheSwapper). Read through its 2026-10-29 Wayback
+  capture and counted as S2259-39; the live page refuses. A first capture attempt returned "429 Too Many Requests", which is
+  why the route is stated.
+- [GameSpot, *The Swapper* review, 2013-05-29](https://www.gamespot.com/reviews/the-swapper-review/1900-6408976/) and
+  [PCMag, *The Swapper* review](https://au.pcmag.com/pc-games/33950/the-swapper). Indexed excerpts only ("A collection of
+  well-hidden text message terminals can encourage deep exploration"; "mysterious rock samples … dubbed the Watchers").
+  **Found, not read**; they add nothing a counted body does not already say.
 - [Rock Paper Shotgun, *Environmental Station Alpha* review, 2015-05-01](https://www.rockpapershotgun.com/environmental-station-alpha-review).
   Read whole: it never mentions the alien language (0 hits for alien, language, cipher, secret). No item.
+
 - [8 Bit Horse, *Environmental Station Alpha*, May 2015](http://8bithorse.blogspot.com/2015/05/environmental-station-alpha.html).
   The served body is a stub with no script content. No item.
 - `en.namu.wiki` *Environmental Station Alpha* and *The Swapper*: the same NamuWiki body excluded at Stage 0. Not read
@@ -313,11 +467,13 @@ about the record.
 ## What was not done
 
 No Eye input, glyph count, fit, score, test, simulation or search. No game downloaded, installed, launched or opened; no
-binary, asset or save read. No Steam page used as a new source (the three Steam guides appear only as prior credit).
+binary, asset or save read. No Steam page used as a source (the three Steam guides appear only as prior credit, and the one
+Steam thread met here is listed found-not-read and earns nothing).
 No login, post, comment or contact. No power, event-log or settings change. Nothing from the private Finnish fixture, and
-no broad recursive search over `scratch/`. Numbers printed by sources (release dates, post counts, the `ACHTUNG!` byte
-length, the 118 wiki article titles) are quoted as printed or as counts of what was read; nothing was evaluated at the
-cipher's own parameters.
+no broad recursive search over `scratch/`. Continuation 1 read two bodies through Wayback captures after their live pages
+refused, and the capture date is stated in each source row, so every quotation's route is checkable. Numbers printed by
+sources (release dates, post counts, word counts, the 25,913 stripped characters) are quoted as printed or as counts of what
+was read; nothing was evaluated at the cipher's own parameters.
 
 ## Plain summary
 
@@ -325,16 +481,18 @@ I read what the makers' three earlier games actually put on screen as writing: E
 terminals, Baba Is You's hidden text and The Swapper's terminals, plus their own notes and post-mortems about them, and I
 decrypted, tested and counted nothing.
 The answer is that only Environmental Station Alpha invents a script, and it is an ordinary letter-for-letter substitution
-of English, taught by one sentence written in both languages, carrying only location hints, and solved by players within
-days of release.
-Baba Is You has no cipher at all: its letters are English letters you push around, its hidden things are plain-English
-maker notes on in-game signs, one joke strategy guide for a game that does not exist, and rules you can hide so they must
-be guessed from behaviour.
-The Swapper hides its writing by putting it behind fake walls, and its writing is ordinary documents and letters, with the
-nearest thing to a cipher being cryptic English sentences shown as you walk past the talking rocks.
-Nothing readable about the eyes appeared, and the useful result is a habit: when these makers make something too obscure,
-they add a crib or cut it and explain why, so the next step is to write down what a crib for the eyes would look like
-before looking for one.
+of English, taught by one sentence written in both languages, carrying location hints and a boss's name, and solved by
+players within days of release.
+The clearest new finding is that the script was meant to be cracked by a crowd: its maker said the puzzles were designed to
+encourage players to cooperate, and a streamed playthrough with a hundred-plus viewers still needed the developer's help
+with the riddles, after which the areas were patched to be less cryptic.
+Baba Is You has no cipher at all — English letters you push around, English maker notes on in-game signs, a joke strategy
+guide, rules you can hide, and a deep secret built out of the rules themselves — while The Swapper hides ordinary memos,
+letters and cryptic English lines behind fake walls and budgeted its whole text at a few thousand words.
+Nothing readable about the eyes appeared, and the useful result is a sharper habit: these makers let a crowd crack a code,
+still ship a crib, and ease the hunt when it stalls, so the next step is to write down what a crib for the eye panels would
+look like before looking for one.
+
 
 ## Receipts
 

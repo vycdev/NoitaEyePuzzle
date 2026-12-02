@@ -4,28 +4,34 @@
 earlier games — the alien-language terminals in Environmental Station Alpha, the hidden text in Baba Is You, and the
 terminal logs in The Swapper — together with the makers' own notes and five written post-mortems about them, and I decoded
 nothing, tested nothing and counted no glyph. The answer is that only Environmental Station Alpha invents a script, and it
-turns out to be a plain letter-for-letter substitution of English taught by one sentence printed in both languages, whose
-decoded content is only directions to places in the game. Baba Is You has no cipher at all: its letters are ordinary
-English letters you push around, its hidden things are the maker's own English design notes on signs inside old levels,
-one joke strategy guide for a game that does not exist, and rules you can hide so that players must guess them from
-behaviour. The Swapper puts its writing behind fake walls and the writing is ordinary memos, manifests and letters, with
-the nearest thing to a cipher being cryptic English sentences shown as you pass the talking stones. No readable Eye text
-appeared, and the useful result is a habit worth writing down before the next experiment: when these makers find something
-too obscure they add a clue or cut it and explain why, so the next step is to state what a clue for the eye panels would
-look like and then go looking for one.
+turns out to be a plain letter-for-letter substitution of English taught by one sentence printed in both languages,
+carrying directions to places in the game and one boss's name, and designed for a crowd of players to crack together even
+though a single careful player can work it out in days. The clearest new finding is what happened afterwards: a streamed
+audience of more than a hundred people still needed the developer's help with the riddles that followed, and the areas were
+patched to be less cryptic; Baba Is You has no cipher at all, only English letters you push around, the maker's own English
+notes on in-game signs, a joke strategy guide, rules you can hide, and a deep secret built out of the rules themselves.
+The Swapper hides ordinary memos, letters and cryptic English lines behind fake walls and budgeted its whole text at a few
+thousand words, so nothing in any of the three games is a symbol stream with no clue and no route. No readable Eye text
+appeared, and the useful result is the sharper habit to carry into the next experiment: a crowd may be expected to crack a
+code, but a clue still ships and a stalled hunt gets eased, so the next step is to state what a clue for the eye panels
+would look like and then go looking for one.
 
 # Step 2259 — what the makers' earlier games actually encode
 
 Reading only. Full note with links, quotations and the scope of each read: [GATHER_2259](gather/GATHER_2259.md); receipts
-in `results/gather_2259_20261202/`. **23 new bodies, one re-read and three dated refusals; 25 counted information items;
-10 unrun ideas.** No Eye input, no glyph count, no fit, no test, no download, no login, no contact.
+in `results/gather_2259_20261202/`. **36 new bodies, two re-read/identity rows and five dated refusals; 32 counted
+information items; 14 unrun ideas.** Continuation 1 (same step, second sitting) read the bodies the first sitting had
+refused through Wayback captures and the maker/writer interviews. No Eye input, no glyph count, no fit, no test, no
+download, no login, no contact.
 
 The three bodies that mattered, in one line each: ESA's alien script is a **glyph substitution of English** cued by a
 bilingual sentence and carrying only location hints; Baba Is You's hidden writing is **English prose** (maker notes on
 signs, a joke strategy guide, hideable rule words); The Swapper's terminals are **documents in English hidden by
 placement**, with an in-fiction argument that its telepathic aliens would not need language at all. The only substitution
-alphabet in the makers' earlier work therefore ships with a crib and was solved by players within days. When this maker
-finds a solution too obscure, the documented response is to cut the level and say why, not to leave it bare.
+alphabet in the makers' earlier work therefore ships with a crib and was solved by players within days — but the riddles
+it carried stalled a hundred-plus livestream audience, who needed developer help, after which the areas were patched to be
+less cryptic. When this maker finds a solution too obscure, the documented response is to cut the level or ease it and say
+why, not to leave it bare.
 
 ## Tier 1 rows (gathered — no test run)
 
@@ -39,10 +45,13 @@ finds a solution too obscure, the documented response is to cut the level and sa
 | T2259-6 | Does the maker's practice support leaving an obscure solution bare? | **NO**: the Museum commentary records a level cut because a solution component "was a bit too esoteric", and the 2015 post-release note records reworked hints. | 1 cut-and-explained case, 1 hint rework |
 | T2259-7 | Do the makers' written post-mortems discuss hidden content? | **NOTHING**: Purho's five written postmortems cover prototyping, juice, playtesting and art cost; none mentions a message, cipher or alphabet. | 5 postmortems, 0 hits |
 | T2259-8 | Does the general encyclopedic record of these games cover their hidden writing? | **NO**: both Wikipedia articles have zero relevant terms, and the English ESA wiki has a one-sentence script stub. The hidden layer lives in guides, wikis and the games. | 2 articles, 0 terms |
+| T2259-9 | Was ESA's script meant to be solved by an individual or by a crowd? | **A crowd**: "Word of God is that the puzzles were designed to be a mystery and to encourage the playerbase to cooperate to decipher the riddles"; a 2015-12-29 streamed run with "100-150" viewers still needed developer hand-holding, and the zones were patched to be less cryptic. | 1 intent statement, 1 dated account |
+| T2259-10 | How do these makers design their deepest secrets? | **As structural puzzles inside the rules**: Baba's meta layer was judged obligatory ("a huge mistake" to omit), built by turning the world map into a level, tuned with testers; "almost every single level" had an alternative solution, so levels were edited and the good wrong solutions re-homed as variants. | 2 interviews, 6 secret-level pages |
+| T2259-11 | Do these makers invent notations or only typefaces? | **Only typefaces and formal toys**: real Cyrillic drawn in an invented font, paper-puzzle rules published with their rules and taken to solvers, a scripting toy whose code "can turn in 90 degree angles" — no invented natural-language cipher anywhere. | 3 maker posts, 0 ciphers |
 
-## Ideas from step 2259 (ten, none run)
+## Ideas from step 2259 (fourteen, none run)
 
-All ten are in [GATHER_2259](gather/GATHER_2259.md) with predictions and costs; none was run. None evaluates a number at
+All fourteen are in [GATHER_2259](gather/GATHER_2259.md) with predictions and costs; none was run. None evaluates a number at
 83, at 1,027 or at the window lengths. Lane-1 note: both `notes/pending/step2257_IDEAS_ROWS.md` and
 `notes/pending/step2258_IDEAS_ROWS.md` are left in place, because steps 2257 and 2258 were still running when this step
 closed (2258's file landed during the run); neither was folded and neither was read.
@@ -59,6 +68,10 @@ closed (2258's file landed during the run); neither was folded and neither was r
 | I2259-8 | These makers avoid inventing languages when a real one will do. | Predicts that any Eye crib, if it exists, is a sentence rather than a table. | 30 min, bookkeeping | unrun |
 | I2259-9 | Public documentation is a poor sample of what shipped. | Predicts that "nobody documented X" is weak evidence about the eyes, and that any negative must name its source layer. | 20 min, bookkeeping | unrun |
 | I2259-10 | In-world maker notes are a distinguishable register from puzzle text. | A note reading predicts a first-person, past-tense, design-directed voice with optional reading. The published panels carry none of these, so a note reading needs an author voice the panels lack. | 45 min, reading only | unrun |
+| I2259-11 | The makers will make an invented script hard enough that one player cannot finish it, provided a crowd is expected to try. | A cooperative-design reading predicts a maker statement inviting collective solving and low per-player difficulty, plus an anchor; ESA shows all three, the Eye record shows the invitation and no anchor. | 45 min, reading only | unrun |
+| I2259-12 | Invented notations by these makers carry a formal or geometric twist, not a linguistic one. | A maker-made symbol system predicts a stated usable rule (rotation, pairing, counting, code that turns corners) and a hand-workable table; a natural-language cipher predicts frequency structure and an alphabet table. | 1 h, naming-free | unrun |
+| I2259-13 | The Swapper may carry longer wall texts than its one-line Watcher lines (a 2013 Steam thread claims "at least 50 words each"). | If such texts exist and are enciphered English, the makers did build a cipher and the "only prose" answer needs a caveat; if English prose, the claim collapses. Non-Steam documentation only. | 45 min, reading only | unrun |
+| I2259-14 | In-fiction maker text is budgeted short, so a diegetic reading of the panels implies a length commitment in the record. | A diegetic reading predicts a maker length statement; its absence, against the 3,000-word Swapper precedent, predicts the panels are not diegetic text. | 30 min, bookkeeping | unrun |
 
 <!-- Step 2256 rows, lane 1, 2026-12-02 (later sitting). Reading only: no test, score, fit or measurement was run. -->
 
