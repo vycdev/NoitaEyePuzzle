@@ -24,6 +24,7 @@ evidence for every quote in `notes/gather/GATHER_2250.md`, and 22 MB is far belo
 | `fiwiki.txt` | fi.wikipedia `Noita (videopeli)` extract, 651 chars | 662 | `65a9aeb5ce46f5121f2f74a3ed561cd7cf43abb6ab7cb26abaebb777b28673e3` |
 | `psychling.html` | Kielipankki psychlingdesc resource page (Finnish) | 307,978 | `13488017d03b96be81a1a0c4cc3211fc23abacc37e01bdff74eaa55d265e0830` |
 | `vapriikki_exh.html` | Museokeskus Vapriikki, Noita exhibition page (Finnish) | 317,369 | `dcdd5570ae5a5d948504beace63610bb9225abbc76535f90ebb82ab8259a420e` |
+| `kk_kuvia.html` | Kielikello 3/2001, "Kuvia kirjoitetusta suomesta" (Parole text statistics) | 180,153 | `16bc8ba05b52eb62731bfa3d8720c1ff558bc51e25c8ad2cda5c2398bb72cf18` |
 | `kk_tavunrajat.html` | Kielikello 1/2003, "Tavun rajat" | 187,081 | `a371816126f4bf5e9535b4f8053c7d99a3b5116fcd007006993cd80747f0fcd9` |
 | `entwords.pdf` | Bentz & Alikaniotis, *Entropy* 19:275 (2017), journal version of S2250-7 | 6,967,572 | `0746fab157a6ae913e0ae91bfda3dc65312b2b50994446a612f6960f068cf8e4` |
 | `ohjepankki_tavutus.html` | Kotus Kielitoimiston ohjepankki, "Tavutus" | 147,300 | `98f9632f5ec3c6ea21db8ab73f3df1bf7e0e24071d29d51aadcfb732aa5b97e6` |
