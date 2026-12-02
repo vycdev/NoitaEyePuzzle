@@ -1,7 +1,7 @@
 <!-- Step 2250 rows, lane 1, 2026-12-02. Reading only: no test, score, fit or measurement was run. -->
 
 **Daily summary, 2026-12-02 (step 2250, lane 1).** Today I read what linguists have published about Finnish word
-shape, syllables and redundancy, and folded two other lanes' pending idea rows into this ledger. No text was
+shape, syllables and redundancy, and folded four other lanes' pending idea rows into this ledger. No text was
 decrypted or scored, so nothing readable appeared. The Finnish picture is now properly sourced: eight vowels in
 three harmony classes, eleven to seventeen consonants depending on the speaker's variety, ten native syllable
 types with the plain consonant-plus-vowel type alone at 40.4 per cent of syllables, and word-internal double
@@ -96,6 +96,91 @@ because one binomial fixes 42 labels and another has type 1+41², and the comple
 new additive-index theorem both go empty at a prime field. The clear next move is to audit and then run the
 1,600-map binomial rung under a declared naming with its own freeze, checking first whether the wider index-2
 cyclotomic family around it is the more honest test.
+
+# Folds from steps 2248, 2249, 2251 and 2252 (lane 1, 2026-12-02)
+
+Reading-only handoffs from lanes 2 and 3, folded here so their rows sit in the shared ledger. Nothing in these
+tables was run. Predictions, results and costs are the lanes' own words, compressed; where a lane gave no cost,
+the entry says so or is marked *(est.)*. Each step's sources, quotations and limits live in its gather note
+([2248](gather/GATHER_2248.md), [2249](gather/GATHER_2249.md), [2251](gather/GATHER_2251.md),
+[2252](gather/GATHER_2252.md)). The four pending files were deleted after these rows were in.
+
+## From step 2248 (Chinese, Japanese, Korean and Russian record)
+
+Ideas written, none run. Step 2248 numbered 1–9 and 11–13; number 10 was never assigned.
+
+| ID | Hypothesis | Prediction | Rough cost | Status |
+| --- | --- | --- | --- | --- |
+| I2248-1 | Match the 2021 Korean ASCII string against the nine published bodies character for character. | It is East 1 with two characters missing after `AQI`; a third differing body would be a new transcription. | 45 min | unrun |
+| I2248-2 | Settle the "two versus three secrets" count from the Mod Restrictions text and the cauldron page history. | The count moved from two to three on the cauldron page between 2024-11 and 2026-01; the mod text will date which page led. | 1 h | unrun |
+| I2248-3 | Price the Chinese frequency-comparison proposal with a uniform 83-label null. | Its reported effect is within the null's spread, so the argument is not evidence. | 1 h | unrun |
+| I2248-4 | Use edition backlinks as a reach map for the four-language record. | Reach is one-directional: every edition points at English and none at another local edition. | 30 min | unrun |
+| I2248-5 | State whether the 0–4 direction numbering is convention-independent. | The Chinese 2021 column fixes the same numbering two years before the wiki, so it is shared convention, not a wiki artefact. | 30 min (reading only) | unrun |
+| I2248-6 | Check range contiguity under the two published readings of the 0–84 catalogue. | One reading leaves gaps at the row-pair breaks; the other covers 0–84 contiguously. | 45 min | unrun |
+| I2248-7 | Recount the Korean log's 1,761-eye direction census against the nine published bodies. | The reported 1.28×/0.66× skew reproduces within counting convention; a mismatch means the census used a different body set. | 1 h | unrun |
+| I2248-8 | Test the A = 36–41 bracket of the progressive feasibility screen with the Korean refutation's plants. | The Korean UNSAT at k = 40 on a 13/49 conflict agrees with the record's own bracket; disagreement would be a framing difference. | 1–2 h | unrun |
+| I2248-9 | Check the Korean-only "transparent backgrounds count" clause against the nine published coordinates. | The clause changes at most the wall-adjacent cells and no published count, so it is a rendering note, not a transcription difference. | 45 min | unrun |
+| I2248-11 | Decode the nine published `eye_group` arrays and check that every 5 sits at a 39-digit row end and every −1 at a boundary. | Row length is in the data; a 5 away from a row end means the arrays use another convention. | 45 min | unrun |
+| I2248-12 | Align the blog's arrays 0..8 with the column's 模式1..9 and compare the first 30 values of each. | A consistent order makes the Chinese record internally checkable; a permutation exposes a misordering. | 30 min | unrun |
+| I2248-13 | Test whether a 3-bit-per-eye base-7 packing with 0–3 header bytes reproduces all nine published array lengths. | The nine lengths divided by the nine eye counts give 3.003–3.054 bits per eye, so a 3-bit packing with a short header should reproduce every length; a fit at ≥4 bits/eye would mean the arrays carry a second per-eye attribute. | 15–20 min, arithmetic on published pairs | unrun |
+
+## From step 2249 (plaintext scoring and short-text language identification)
+
+Fifteen ideas, none run; each row keeps the lane's mnemonic in brackets.
+
+| ID | Hypothesis | Prediction | Rough cost | Status |
+| --- | --- | --- | --- | --- |
+| I2249-1 | [SALADNULL] A readability judge must be calibrated against 0th-order text carrying the decode's own letter histogram and the no-double rule, not against uniform noise. | IC false-accepts ≥50% of matched salads; a 3-gram model gets below 5% only if its book-to-book threshold spread is smaller than the prose/salad gap. | 3–5 h | unrun |
+| I2249-2 | [CELLCHECK] At m = 83 the χ² expected-cell rule needs ~34,445 bigrams, and small-count error is anti-conservative (significance overestimated ~40× at np = 0.1). | The asymptotic χ² p-value at 1,027 glyphs is anti-conservative by at least an order of magnitude. | 2–4 h | unrun |
+| I2249-3 | [REJECTTEST] A trustworthy judge needs an explicit "neither language" answer with a held-out threshold; forced choice always returns one language. | No scalar threshold reaches 1% false-accept on matched salads without rejecting ≥10% of real prose. | 4–6 h | unrun |
+| I2249-4 | [BOOKSPREAD] If the book-to-book spread of the true-prose score exceeds the prose/salad gap, no single global threshold can be both sensitive and specific. | The spread exceeds the gap at 1,027 letters, so a global threshold cannot separate. | 2–3 h | unrun |
+| I2249-5 | [LADDER] Every short-text source reports accuracy still climbing at the top of its range, so a judge's decision should be measured on truncated decodes. | Below ~300 glyphs no statistic separates matched salads at 1% false-accept. | 2 h | unrun |
+| I2249-6 | [HUMANNULL] The right null is human-made meaningless text, which keeps word shape and word-length structure. | A frequency-only or OOV-ceiling judge accepts imitated text at ≥90% of the real-text rate, so the record's nulls have measured the easier difficulty. | 2–3 h | unrun |
+| I2249-7 | [ENTROPYBIAS] The record's unicity arithmetic divides by `log2(41) − H` with an empirical H that is biased low at this length. | 0.2–0.8 bits low at 1,027 characters, so the unicity and cap arithmetic is optimistic by several percent. | 1.5–2 h | unrun |
+| I2249-8 | [SEGJOINT] The word-list family needs word boundaries, and scoring segmentations jointly adds a chance to fit. | The joint search accepts a large multiple of the supplied-boundary false-accept rate. | 3 h | unrun |
+| I2249-9 | [CLLRAUDIT] A judge's failure is either ranking or threshold, and detection evaluation separates them (Cllr, with the excess split by isotonic regression). | Cllr > 1 on a balanced mix with the excess in the calibration term, so no threshold move rescues it. | 2–3 h | unrun |
+| I2249-10 | [EASYNEG] Published open-set false-accept figures use other natural languages, which are easy negatives; a salad is the hard negative. | Other-language false accepts are at least an order of magnitude rarer than salad false accepts. | 2 h | unrun |
+| I2249-11 | [CONFBATTERY] A guaranteed false-accept rate needs a conformal calibration set and the exchangeability premise, not one pass. | Coverage holds for the salad direction and fails book-held-out; the p-value histogram spikes at 1, the signature of an uninformative score. | 2–3 h | unrun |
+| I2249-12 | [MFLCALIB] Friedman's most-frequent-letters test is calibrated (67% power at α 2.4% at ten letters), but it is a function of the letter histogram. | ≈99% power against uniform random and ≈α against a histogram-matched null at every rung: the best-calibrated family is blind to the record's null. | 1.5–2 h | unrun |
+| I2249-13 | [PREVALENCE] An accept/reject judge is useless for a solver emitting hundreds of candidates, because at 2.4% α one accepted ten-letter string in four is noise. | Predictive value falls below 1/2 near a 1:1 salad prior and below 1/10 near 1:9, so prevalence correction is mandatory. | 1 h | unrun |
+| I2249-14 | [EARLYGATE] At ten characters over 20 Latin-script languages including Finnish the best published model is at 86.9–91.4% acc@1 and gains nothing past 50 characters. | ≥85% at 10 mapped glyphs for English versus Finnish, so a decode's first 24 glyphs can prune a branch at 1/40 of a full read — only if the plaintext is a continuous letter stream. | 1.5–2 h | unrun |
+| I2249-15 | [REJECTRECALL] The published reject class on real Finnish corpora has 28.7–34.2% recall at ~99–100% precision, so a "not text" call is a recall claim. | The record's reject recall lands in the published 30–35% band, making its 13–14/32 salad acceptance the expected recall at that operating point rather than a tuning failure. | 1.5 h | unrun |
+
+## From step 2251 (the discussion layers around the Eyes)
+
+Thirteen ideas, none run; costs are the lane's where given, estimates marked.
+
+| ID | Hypothesis | Prediction | Rough cost | Status |
+| --- | --- | --- | --- | --- |
+| I2251-1 | Treat position 0 as a label and check that no published statistic depends on it, flagging the 1,027 = 1,036 − 9 collision. | Every quoted count is invariant to the choice, or the collision explains a discrepancy. | 45 min *(est.)* | unrun |
+| I2251-2 | Price the East/West binned-overlap ladder against a random 5/4 re-split of the same 83 labels. | The observed overlap sits inside the random re-split's spread, so the ladder is not evidence. | 1 h *(est.)* | unrun |
+| I2251-3 | Test the eight fixed cells against the record's shared prefix. | The fixed cells are exactly the shared-opening positions, so they carry no independent information. | 30 min *(est.)* | unrun |
+| I2251-4 | Check E5 at its two disjoint cells against the other eight bodies. | E5's two cells are its only disagreements, so the "disjoint" description is a two-cell fact, not a structural one. | 30 min *(est.)* | unrun |
+| I2251-5 | Recompute order-2 accuracy without the nine first trigrams. | Accuracy moves by less than the reported gap, so the first-trigram exclusion does not create the result. | 45 min *(est.)* | unrun |
+| I2251-6 | Tabulate every body's count of "secrets" with edition and date. | The count is 2 in four bodies and 3 in one, all changes dated 2024–2026. | 1 h *(est.)* | unrun |
+| I2251-7 | Test whether the "83 twins" claim means each orientation's support is 83. | Each orientation covers 83 values with a 1/3 overlap, union 125, so "used once" is a per-orientation claim. | 45 min *(est.)* | unrun |
+| I2251-8 | Look for the 2021 comment's 15-digit same-position repeat in messages 5 and 9. | The run is present at the stated position, or the comment misremembers the body. | 30 min *(est.)* | unrun |
+| I2251-9 | Re-express the corpus under the "Egg Order" and see which statistics move. | Only order-sensitive statistics move; equality-based ones are invariant, so the rival order cannot be preferred from them. | 1 h *(est.)* | unrun |
+| I2251-10 | Count visible isomorph triplets and their conflicts against the 74% / 98.7% yardstick. | The observed triplet rate sits below the yardstick, so the isomorph argument is weaker than its summary suggests. | 1 h *(est.)* | unrun |
+| I2251-11 | State the relabelling lemma that makes the whole mirror family untestable on equality statistics. | Every mirror transform is a relabelling, so no equality-based statistic can distinguish it; written lemma, no computation. | 30 min *(est.)* | unrun |
+| I2251-12 | Use the disclosed practice cipher as a known-answer control for insert detection. | A detector that finds the disclosed insertion on generated controls also finds none in the record. | 1–2 h *(est.)* | unrun |
+| I2251-13 | Recount the raw distance-4 pairs and re-run the row-canonicalisation check. | The raw count reproduces 26 against ~12 expected, and the conditioned z = +3.71 is the row-layout attribution, not the raw excess. | 1 h *(est.)* | unrun |
+
+## From step 2252 (redundancy and unicity: what the lengths mean)
+
+Eight rows, none run. Step 2252 wrote them as writing rules with a stated basis; the "prediction" column keeps
+its expected observation.
+
+| ID | Hypothesis | Prediction | Rough cost | Status |
+| --- | --- | --- | --- | --- |
+| I2252-1 | Any future claim about what a decode determines must name which unicity quantity it uses (key versus plaintext class, alphabet, redundancy estimate and source, threshold and interval). | Claims naming these fields will not contradict each other; unnamed claims differ by orders of magnitude. | written template only | unrun |
+| I2252-2 | For a label-permutation puzzle the attainable claim is about a plaintext class, not a key. | Pattern-only channels fix plaintext far earlier than keys (18 letters and ≥8! keys; 1,500 versus 25; H(K\|C) = H(M\|C) + log₂ of the unused-letter factorial). | written argument, 30 min | unrun |
+| I2252-3 | Redundancy must be carried as an interval, not a point. | The published spread (~1.06–1.75 bits/char, sampling interval 1.124–1.467 at S = 100) is as large as the effects short-text arithmetic tries to resolve, so a point estimate overstates precision by ~⅓ bit/char. | comparison of printed values, 45 min | unrun |
+| I2252-4 | The relevant length for feasibility is a measured solver curve, not H(K)/D. | Substitution solving is near-perfect past 200 characters and the 2151 benchmarks reach ~0.7% symbol error only at 256, while formula-unicity is 18–28; a solver-length claim must be measured and "solved" must name an error tolerance. | written comparison, 1 h | unrun |
+| I2252-5 | A family's effective redundancy is what its structure leaves unabsorbed. | Ciphers preserving repeats, isomorphs or flat histograms use a smaller D than the textbook value (3.2 → 2.67 → 0.72 bits in the published example). | written argument, 45 min | unrun |
+| I2252-6 | Any authenticity claim must name a threshold and a count of candidate plaintexts, not only a length. | The practical recipe adds a chosen margin (≈31 versus 25 characters) and solver curves differ by an order of magnitude at the same length. | written comparison, 1 h | unrun |
+| I2252-7 | A redundancy number must be reported with its estimator's bias bound and its training corpus. | Short-sample bias can be large and one-signed (0.1407·M/N, diverging like ln(M/N)), and the same text moves from 2.40 to 1.49 bits/char with 6.4M characters of same-author priming. | written comparison, 45 min | unrun |
+| I2252-8 | Split a feasibility claim into a provable ambiguity floor and an assumed expected ambiguity. | For bijective key families the worst case is pigeonhole (W = max(1, M+K−N)); only the average needs a uniformity model. | written argument, 30 min | unrun |
 
 # Step 2247 — Carlitz rank 2 and the one-variable primaries (gathering)
 

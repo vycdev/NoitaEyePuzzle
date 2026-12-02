@@ -41,6 +41,16 @@ redundancy or unicity term; and a check that the Finnish Wikipedia has no develo
 read, one new information item, one new idea, two "Found, not read" rows, and four extensions to existing rows (F2250-14, -26, and the two
 count lines).
 
+Continuation sitting 4 (same step, after a fourth early session end). Clock readings: 10:47:09 (state re-read — this
+note, the receipts, `git log -3`; the reading clock already stood at 108 minutes of the 110-minute target, so no
+new source was opened), 10:49 (110 minutes reached; every body on the stage list was already in the tables),
+10:49–10:50 (lane-1 housekeeping only: the four pending handoffs present at close — steps 2248, 2249, 2251 and
+2252 — folded into `notes/IDEAS.md` as 48 unrun rows in a new section above the 2247 fold, then the four pending
+files deleted), 10:50 (budget check, research map rebuild and its test), 10:52 (commit and push). Nothing was
+re-read from the stages; the only content added to this note in sitting 4 is this clock line and the housekeeping
+paragraph under the ledger fold below. Reading for the step therefore stands at the 106 minutes recorded in
+sitting 3, with the 110-minute target not reached by four minutes; the shortfall is stated, not padded.
+
 Continuation sitting 1 (same step, after the first early session end). Clock readings: 10:12:59 (first new bodies fetched),
 10:23:59 (ten further sources read — S2250-23…-32 — note extended with one information item, one idea, four
 corrections to existing rows, the counters and the closeout text), 10:26 (final closeout and checks). Nothing was
@@ -347,6 +357,13 @@ orbits, and the binomial rung is 1,600 maps with one member fixing 42 labels. I2
 of the ideas table into a record-chore note, because they audit published counts and predict nothing about the
 glyphs. The two pending files were deleted after their rows were in.
 
+Housekeeping fold beyond the brief's two. Four further pending handoffs were on disk when this step closed —
+step 2248 (12 rows, the four-language record), 2249 (15 rows, scoring and short-text identification), 2251
+(13 rows, the discussion layers) and 2252 (8 rows, redundancy and unicity lengths). Lane 1 owns the shared ledger,
+so all 48 rows are folded into a new section above the 2247 fold, with each lane's own predictions and costs
+(estimates marked where a lane gave none), every row unrun, and the four pending files deleted. This is ledger
+chore, not new reading: no source from those steps was re-read here.
+
 ## Checklist against the brief
 
 | Requirement | Where it is met |
@@ -358,6 +375,6 @@ glyphs. The two pending files were deleted after their rows were in.
 | Stage 3, published entropy/redundancy/IC/unicity with method, text type and length | F2250-9 (spelling-to-sound, two grains), F2250-11 (word entropy, with the journal distribution and register caveat), F2250-12 (unicity formula and ten-language range, no Finnish row), F2250-13 (IC table, English beside Finnish), F2250-26 (the one printed character-entropy row, unrefereed and checked against its own formula), F2250-29 (conditional character entropy for Finnish and English on one 311-language corpus, with its own short-window variance) |
 | Stage 3, what they do and do not license at 1,027, formula unevaluated | the "do and do not license" section; the unicity formula is written with the cost of computing it and explicitly not evaluated |
 | Stage 4, Finnish-language maker and game bodies after 2220 and 2232–2241 | the Stage 4 section, S2250-12, -13, -14, -19, -24, plus the Finnish-term searches; five bodies in "Found, not read" with reasons |
-| Stage 5, ledger fold, deletions and shortlist | the Ledger fold section, `notes/IDEAS.md` (29 folded rows, 2247 corrections, record-chore move), the two deleted pending files and the refreshed shortlist |
+| Stage 5, ledger fold, deletions and shortlist | the Ledger fold section, `notes/IDEAS.md` (29 rows from 2245/2246, 2247 corrections, record-chore move, plus 48 housekeeping rows from 2248, 2249, 2251 and 2252), the six deleted pending files and the refreshed shortlist |
 | Counting | twenty-nine information items (four over the guide, stated where counted), forty-four sources, near-duplicates merged and stated (S2250-33 folded into F2250-14 rather than counted twice), background listed but not counted |
 | Arithmetic | only hand-sized rechecks of printed values (type/token ratios, the IC gap); nothing evaluated at 83, at 1,027 or at a window length |

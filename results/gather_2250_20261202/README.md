@@ -163,9 +163,9 @@ What was actually opened, so the note's quotes can be audited without re-fetchin
 ## Measured time
 
 Start `2026-12-02T08:59:56Z`; first closeout `2026-12-02T10:09:47Z`; continuation sitting 1 10:12:59–10:26;
-continuation sitting 2 10:24:53–10:39; continuation sitting 3 10:35:36–10:46. Reading ended at **106 minutes** (10:46) and the closeout
-finished at 10:48, i.e. **108 minutes** of wall time for this step — ten short of the 120-minute floor and four short of the
-continuation's 110-minute reading target. Both shortfalls are stated rather than padded: every time above is a `date -u` reading, the Mac's
+continuation sitting 2 10:24:53–10:39; continuation sitting 3 10:35:36–10:46; continuation sitting 4 10:47:09–10:52. Reading ended at **106 minutes** (10:46) and the closeout
+finished at 10:52, i.e. **112 minutes** of wall time for this step — eight short of the 120-minute floor and four short of the
+continuation's 110-minute reading target (the reading clock reached 110 at 10:49:56 with no unread stage body left). Both shortfalls are stated rather than padded: every time above is a `date -u` reading, the Mac's
 clock advanced slowly against the work actually done, and the remaining minutes were not filled with idle time or with reads the note does
 not need.
 Reading was distributed: Stages 1–4 in the first sitting to about 09:30; source completion
@@ -175,7 +175,10 @@ rows; and in sitting 3 five new bodies — the Lindemann–Bowern character-entr
 short-window variance experiment, the cross-language band and the abjad/niqqud passage), the 2019 and 2020 Pelit.fi notices and the 2021
 Pelit.fi review — giving one new information item (F2250-29), one new idea (I2250-11), an extension of F2250-14, two more
 "Found, not read" rows from three blocked Finnish-language attempts, and a verified negative on the Finnish Wikipedia's coverage.
-No research time was spent outside reading, checking quotes against fetched files, and writing.
+No research time was spent outside reading, checking quotes against fetched files, and writing. Sitting 4 opened no
+source: its five minutes went to lane-1 housekeeping, folding the four pending handoffs present at close (steps
+2248, 2249, 2251, 2252) into `notes/IDEAS.md` as 48 unrun rows and deleting those files, then running the budget
+check, the research-map rebuild and its tests.
 
 ## Scratch
 
