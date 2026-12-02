@@ -1100,11 +1100,11 @@ the varentropy criterion) and Wang–Choi (the metric classification) — record
 §7 and S2236-30..38 / F2236-45..60 / I2236-9. Dated negatives: the Semantic Scholar API (HTTP 429, four
 attempts, 00:20–00:23) and the HTML DuckDuckGo endpoint (challenge page, twice), which is why the
 Aldous–Diaconis 1986 and Diaconis–Fill–Pitman 1992 bodies stay in "Found, not read". Reading ran to
-00:34 UTC and the step closed at 00:36; the 110-minute marker (23:04:40 → 00:54) was not reached and that is
+00:34 UTC and the step closed at 00:34; the 110-minute marker (23:04:40 → 00:54) was not reached and that is
 recorded as a shortfall, not padded.
 
-**Step total.** 39 + about 30 + about 23 minutes of wall clock, i.e. roughly **92 minutes of measured time
-with about 80 minutes of reading**; the final reading pass closed at 00:36 UTC, short of the continuation
+**Step total.** 39 + about 30 + about 21 minutes of wall clock, i.e. roughly **90 minutes of measured time
+with about 80 minutes of reading**; the final reading pass closed at 00:34 UTC, short of the continuation
 prompt's 110-minute marker (23:04:40 → 00:54) and of the task's 120-minute floor, and that shortfall is
 recorded rather than padded with re-reading of already-transcribed pages. The exact checkpoint list, the fetched-body pins, the
 exact-riffle output, the profile arithmetic and the audit are in
