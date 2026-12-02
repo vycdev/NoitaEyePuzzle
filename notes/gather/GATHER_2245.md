@@ -36,8 +36,8 @@ searched. No ledger, map, README or AGENTS file was touched.
    distance-4 excess was recounted **three times in 2026** with different survivors; and the
    swap bound slid 5 → 4 → 1 inside one repository in one week.
 5. Nothing readable appeared, and nothing here is a claim about the glyphs: the note records
-   dates, authors, handles and text changes, and ends with **71 sources, 56 information items
-   and 22 unrun ideas** over three sittings, each idea predicting something about the record or
+   dates, authors, handles and text changes, and ends with **86 sources, 69 information items
+   and 28 unrun ideas** over four sittings, each idea predicting something about the record or
    the published glyphs.
 
 ## Continuation summary (second sitting, 2026-12-02)
@@ -370,6 +370,25 @@ one.
    of **2024-09-20** met "pics or it didn't happen"; Hacker News carried a **2022-12-10**
    submission and a **2026-11-29** "partial result" the same day as Reddit.
 
+## Fourth-sitting summary (2026-12-02)
+
+1. The founding document is a **living text**, not the 2021-03-25 snapshot sitting 1 described:
+   both the live copy and the export copy carry the trigram section that credits The_Duck1 and
+   states "83 unique results … out of a possible 125", under a header that still says 2021-03-25.
+   The "no trigram, no 83" reading holds only before 2021-02-09, which the archive already pins.
+2. The **tooling is twenty months older than the wiki text**: a trigram generator on 2021-04-22,
+   a four-way trigram reader on 2021-07-14, and a row-"weave" on 2021-10-12, none of which produced
+   a claim, and the wiki's "divisible by three" sentence is 2022-12-30.
+3. The **autokey and isomorph programme is dated 2021-11-25 to 2021-12-20** in codewarrior0's
+   repository, ending with "Cicada 3301 isomorph analysis (not significant)" — four years before
+   the 2025-11 wiki pages and the first recorded "not significant" isomorph verdict.
+4. The **2023 Reddit year repeats the 2026 pattern**: a menu-scroll "discovery" (163 score) was
+   called a UI bug within the hour, ChatGPT-assisted work was met with scepticism the same day,
+   and the 83-of-125 summary crossed to r/Decoders on 2023-01-22 with no replies.
+5. Every **small carrier is 2024 or later** (Steam guide 2024-07-03; wiki redirects and pages 2024;
+   the Wikipedia list row 2025-08-18), and a 2026 puzzle catalogue still edits itself, most
+   recently "decouple Pyry conditions" on 2026-11-11.
+
 ## Stage 7 — the third sitting (new sources only)
 
 **The wiki that was missing is Lymm's.** `Lymm37/eye-messages.wiki`, cloned (no API, no issue, no
@@ -461,6 +480,109 @@ of cipher-like text. The page itself was read today: it still carries that comme
 documented hidden message that was *solved into a joke*, which is a precedent the record uses
 against solution claims, not a claim about the eyes.
 
+## Stage 8 — the fourth sitting (new sources only)
+
+**The document is older than its own date.** The canonical `Noita Eye Glyph Messages` document still
+opens "Last substantial update to this document: 2021-03-25", but its Section "Possible decoding
+methods → Trigrams" is present in both the live copy (14,736 bytes) and the community export's copy
+(15,788 bytes at `6dfd9022`), attributing the wrapping order to Reddit user The_Duck1 and reporting
+"83 unique results (out of a possible 125)". Sitting 1's statement that the document has "no
+trigram, no 83" therefore describes only its pre-2021-02-09 state, which F2152-4 already pins from a
+Wayback capture; the note is corrected here rather than rewritten, and the live document's stale
+header is itself a record defect: every downstream citation of "2021-03-25" dates the transcription,
+not the structure.
+
+**The tooling predates the wiki by twenty months.** Four early repositories, all cloned and read
+from their own logs (the GitHub API was rate-limited from the third sitting onward):
+
+- `Luucid/noitaEyes` (7 commits, 2021-04-14 → 04-23): "the mystery thing" on 04-14, then "added:
+  tragramGenerator both base10 and base5" on **2021-04-22** — the earliest dated trigram generator
+  in the record, eighteen days after the wiki page was created and twenty months before its trigram
+  text. Its README is a plotting tool for the in-game tables, not a decoder.
+- `SirCapybar/NoitaEyeGlyphResearch` (18 commits, 2021-07-01 → 2023-09-01): Trifid and polybius
+  cube on 07-13, then "Reworked trigram reading … trigrams can now be read vertically, horizontally,
+  however we want" on **2021-07-14**; the 2023-09-01 README update adds the dated judgement "trifid
+  cypher (which is useless here, btw)". Its linked journal, **Capybar#6875**, is where the
+  contiguity argument ("Getting such a contiguous value set looks so good that I think it's very
+  unlikely to be a coincidence") and a self-reversal ("A message from the future: I decided against
+  reordering the trigrams") both sit, internally undated but public with the repository on
+  **2021-07-17**.
+- `ngraham20/NoitaCryptographyResearch` (78 commits, 2021-10-06 → 11-02): "need to redo trigrams to
+  'weave' two lines together in trigram pattern" (10-12), chi-square on multigrams (10-24 → 10-29),
+  "added doubles to chi squared. Numbers starting to make sense" (10-28) and "**ga works, but
+  doesn't help**" (10-29) — the earliest genetic-algorithm attempt and its own negative.
+- `codewarrior0/noita-eye-glyph-analyses` (13 commits, 2021-11-25 → 12-20): the companion code to
+  the Analytical Overview, dated by its log rather than its document. "Superimposition test for
+  auto-keying ciphers" (11-25), "Decryption test for ciphertext autokey with repeat analysis"
+  (11-26), "Superimposition test for positionality of polyalphabetic cipher" (12-18) and
+  "**Cicada 3301 isomorph analysis (not significant)**" (12-20). The autokey and isomorph lines the
+  2025 wiki states as current were being run four years earlier, and the one outside comparison in
+  this family was declared not significant at the time.
+
+Two more repositories are dates without claims: `FortunesFavored/NoitaEyesComplete` (two commits,
+2023-04-22 — a month before that author's 2023-05-20 Fandom article) and the `Xkeeper0` gist, whose
+revision page carries **one** revision only (2021-04-29T04:55:56Z). The gist never changed.
+
+**The 2023 year, never enumerated.** The `title=eye` window for 2023 returns 36 posts. The four
+that carry a claim or a state-of-play answer:
+
+- **2023-12-15 `18j9ve6`**, 163 score: a menu-scroll animation read as a route ("only happened when
+  you start in the spell kantele - note A"). The same hour, TheRealAlkali: "Mine doesn't work like
+  that at all. You can reproduce it hovering over really anything at the bottom of the menu. So it's
+  probably just a bug", and again at 23:16; two days later "their ui code is very famously bad".
+  The thread still ended with 163 score, which is the record's usual asymmetry: the claim travels,
+  the correction does not.
+- **2023-02-25 `11b7xie`**: whether ChatGPT-assisted work "would be considered cheating". Ten
+  replies, all sceptical on the same day ("chatGPT isn't some oracle", "bullshit and regurgitated
+  theories"), with one reply pointing the author to the Discord's two channels instead of the
+  subreddit.
+- **2023-05-05 `138iugj`** (182 score): "has the mystery been solved or are there any updates",
+  answered the same day with "the final mystery", "build into the game engine", and the mod
+  condition ("they do disappear if you have mods active").
+- **2023-01-22 `10i9mv9`**, r/Decoders: the whole standard summary (nine messages, 4 W + 5 E, five
+  orientations, 83 of 125, base-5 000–312) posted outside r/noita, **0 replies** — the record
+  crossing a subreddit boundary three weeks after the wiki's January expansion.
+
+The 2023-03-06 English ADFGX proposal (`11ka6fs`) is already held as nineteen months after the German
+2021-08-09 one, so it is marked covered and not counted.
+
+**Lymm's wiki, page by page.** The third sitting read the whole commit log; this sitting read
+per-file dates. `Message Features` is a single commit (2025-11-09) — the ten-property list was
+written once and never revised. `Plaintext-Autokey (PTAK)` created 2025-11-12, `Ciphertext-Autokey
+(CTAK)` five edits to 2025-12-22, `Hidden State` 2025-11-05, `Group Autokey (GAK)` six edits to
+2025-12-05, `Data` 2025-12-24, `Allomorphs` created 2026-01-16, `Explanation of Progress` a single
+2025-12-22 commit. One author, ten weeks, and no page ever rewritten.
+
+**The small carriers are all 2024 or later.** `Eye` is a disambiguation page created 2024-05-06
+(one edit 2026-04-16); `Eye puzzle` is a redirect created **2024-06-08** by Heinermann "via
+Special:SearchDigest", i.e. the wiki made it because people were searching that phrase; `Quests` was
+created **2024-06-13T17:56:51Z** without the eyes and gained the mention at **19:16:03Z the same
+evening** (Wingedcatgirl), later edited by Zesty — the Steam guide's author — on 2024-07-02 and by
+Tensama0415, the Korean translator, on 2025-09-22; `Mod Restrictions`, created 2024-03-25 without
+any eye text, gained its eye claim only on **2025-02-26**; `Talk:Noita (video game)` has 15
+revisions and **zero** mentions of the eyes. A Steam guide,
+"Symbols, Glyphs, Cryptography" (Zesty), posted **2024-07-03** and updated 13 March, is a fourth
+platform carrier: "the biggest unsolved mystery in Noita right now", with a pointer to the Discord's
+puzzle channels. And the Wikipedia `List of ciphertexts` row was never inserted before
+**2025-08-18**: the revisions of 2024-05-23, 2025-05-25 and 2025-07-03 all lack the word "Noita",
+which closes the open item the third sitting recorded.
+
+**The mod claim arrives last.** `Mod Restrictions` is the one wiki page where a player-facing fact
+about the eyes is recorded: "The spawning of the Eye Messages" is disabled when mods are active,
+"likely disabled to keep them more secret/hidden". The page was created 2024-03-25 with 549
+characters and no eye text; the claim enters at **2025-02-26T00:00:54Z** (UserK, "added missing
+info", 599 → 2,177 characters), while the Reddit record had the same observation on **2023-05-05**
+("they do disappear if you have mods active"). Twenty-one months separate the player observation
+from the wiki sentence, the widest such gap found in this step.
+
+**A 2026 catalogue that edits itself.** `unsolved-puzzles.github.io` carries a Noita eye page whose
+file commits run 2026-05-11 → **2026-11-11** ("NOITA fix: decouple Pyry conditions, sync templates,
+and fix badges"). It states the no-double unit explicitly as the trigram ("The same trigram never
+appears twice in a row"), cites "Isomorphs (Lymm's Patterns)" and Pyry, and asserts "no trigger, no
+interaction … solve on paper". So the community facts now travel through aggregator sites that are
+themselves revised — the opposite of both wikis' frozen prose — and the newest revision in the whole
+2026 record is a *decoupling* of the conditions attributed to Pyry.
+
 ## Sources
 
 | id | source | read | what it supplied |
@@ -537,6 +659,21 @@ against solution claims, not a claim about the eyes.
 | S2245-69 | wiki.gg `Mysteries and Oddities`, 22 revisions + creation body 51099 + current body | body (2026-12-02) | the 2023-10-15 sentence; the 2026-11-18 Rickroll section |
 | S2245-70 | [`noitagame.com/for_the_seekers_of_truest_of_knowledge/`](https://noitagame.com/for_the_seekers_of_truest_of_knowledge/) | body (2026-12-02) | the live HTML comment the wiki describes |
 | S2245-71 | [`ngraham20/NoitaCryptographyResearch`](https://github.com/ngraham20/NoitaCryptographyResearch) README + repo metadata; [`SirCapybar/NoitaEyeGlyphResearch`](https://github.com/SirCapybar/NoitaEyeGlyphResearch) README + metadata; `Xkeeper0` gist `a6eda18571ef889be291822c400cc6c8` metadata | body + metadata (2026-12-02) | the 2021-10-06 frequency negative; the 2021-07-03 C# tool; the 2021-04-29 transcoder gist |
+| S2245-72 | [`Xkeeper0` gist revisions](https://gist.github.com/Xkeeper0/a6eda18571ef889be291822c400cc6c8/revisions) | metadata (2026-12-02) | **one revision only**, 2021-04-29T04:55:56Z; the transcoder was never edited |
+| S2245-73 | [`ngraham20/NoitaCryptographyResearch`](https://github.com/ngraham20/NoitaCryptographyResearch), 78 commits + `README.md` | clone, log, README (2026-12-02) | 2021-10-06 → 2021-11-02; the "weave" trigram, chi-square, "ga works, but doesn't help" |
+| S2245-74 | [`SirCapybar/NoitaEyeGlyphResearch`](https://github.com/SirCapybar/NoitaEyeGlyphResearch), 18 commits + `README.md` | clone, log, README (2026-12-02) | 2021-07-01 → 2023-09-01; horizontal/vertical trigram reader, Trifid, "useless here" |
+| S2245-75 | [`codewarrior0/noita-eye-glyph-analyses`](https://github.com/codewarrior0/noita-eye-glyph-analyses), 13 commits + `README.md` | clone, log (2026-12-02) | 2021-11-25 → 2021-12-20; autokey, isomorph, Cicada "not significant" |
+| S2245-76 | [`FortunesFavored/NoitaEyesComplete`](https://github.com/FortunesFavored/NoitaEyesComplete), 2 commits, `main.py` + `sourceEyes`/`worldEyes` | clone, log (2026-12-02) | 2023-04-22, a month before the 2023-05-20 Fandom article |
+| S2245-77 | [`Luucid/noitaEyes`](https://github.com/Luucid/noitaEyes), 7 commits + `README.md` (UTF-16) | clone, log, README (2026-12-02) | 2021-04-14 → 04-23; "tragramGenerator both base10 and base5" |
+| S2245-78 | Capybar#6875 journal, [`docs.google.com/document/d/1CT4…`](https://docs.google.com/document/d/1CT4VW_A20peJBt49F93sQEbnrYogcnO_igvjAtzYpyo), 19,915 B | body (2026-12-02) | Ic, 36 permutations, diamond cipher "nowhere", the contiguity argument, a self-reversal |
+| S2245-79 | live [`Noita Eye Glyph Messages`](https://docs.google.com/document/d/1s6gxrc1iLJ78iFfqC2d4qpB9_r_c5U5KwoHVYFFrjy0) (14,736 B) against the export copy at `6dfd9022` (15,788 B) | body, both copies (2026-12-02) | header still 2021-03-25; the trigram section is in both |
+| S2245-80 | r/noita 2023 `title=eye` window (36 posts) + `18j9ve6`, `11b7xie`, `11ka6fs`, `138iugj`, `11cd19s` and their comment trees | bodies + comments (2026-12-02) | the menu-scroll claim and its same-hour bug reply; ChatGPT; ADFGX; state-of-play |
+| S2245-81 | `Lymm37/eye-messages.wiki`, per-file commit dates over 15 pages | commit log (2026-12-02) | Message-Features 11-09, PTAK 11-12, Hidden-State 11-05, Data 12-24, Allomorphs 2026-01-16 |
+| S2245-82 | wiki.gg `Eye puzzle` (1 rev), `Eye` (2), `Quests` (18), `Mod Restrictions` (7) and `Talk:Noita (video game)` (15) | metadata + bodies (2026-12-02) | 2024 redirects and pages; `Quests` names the eyes from 2024-06-13; 0 talk mentions |
+| S2245-83 | en.wikipedia `List of ciphertexts`, revisions of 2024-05-23, 2025-05-25 and 2025-07-03 | body (2026-12-02) | no Noita row before 2025-08-18 |
+| S2245-84 | [Steam guide 3281214266](https://steamcommunity.com/sharedfiles/filedetails/?id=3281214266), "Symbols, Glyphs, Cryptography" (Zesty) | body (2026-12-02) | posted 2024-07-03, updated 13 March; the eye section routes to Discord |
+| S2245-85 | [`unsolved-puzzles.github.io` eye page](https://unsolved-puzzles.github.io/unsolved-puzzles/noita/eye-puzzle.html) + its repository commits | body + log (2026-12-02) | file 2026-05-11 → 2026-11-11 "decouple Pyry conditions" |
+| S2245-86 | r/Decoders `10i9mv9` (2023-01-22) | body (2026-12-02) | the 83-of-125 summary outside r/noita, 0 replies |
 
 Found but not read: the live Google Documents (Toboter's, Lymm's, CodeWarrior0's, the Emerald
 Tablet index) — other steps' sources; the Korean audit report behind F2229-40; the Japanese
@@ -604,6 +741,20 @@ it and my earlier "does not resolve" note applied only to a `ja.` subdomain prob
 | F2245-54 | The **Fandom article's method-or-nothing rule dates 2023-05-20**: "anyone claiming to have solved the eyes without presenting a method should not be believed", beside "in the game since release" and "rendered using the engine, no sprites". It is the earliest wiki statement of that policy, and it is the one the Steam thread was dismissed with. | S2245-64, S2245-66 | partly: F2245-11 has the sentence; the date and its use as policy are new |
 | F2245-55 | The **property list is not stable across carriers**: wiki.gg and Toboter give **nine** (2023-07-19), Lymm's `Message Features` gives **ten** (five method-dependent, five plaintext-dependent, 2025-11-04), our ledger says eight (a 2023-01-05 snapshot); and Lymm's `No Doubles` page states the unit explicitly as the trigram ("gap pattern `AA` … '0-gap'", expected 12.37 doubles), which is the earliest explicit statement of the unit F2245-19 found. | S2245-58, S2245-1 | partly: F2245-19 has the units; the counts and the date are new |
 | F2245-56 | The **mystery page's eye sentence is 2023, and its newest section is the game's own Rickroll**: `Mysteries and Oddities` was created **2023-10-15** with "Among the most popular unsolved mysteries are the Eye Messages and Cauldron Room", and on **2026-11-18** gained a section on the 34-orb QR code → `noitagame.com` → Rickroll, whose page now serves an HTML comment of cipher-like text (still live today). A solved-into-a-joke hidden message is the record's own precedent against solution claims. | S2245-69, S2245-70 | partly: S2245-56 read the page; the dates and the live comment are new |
+| F2245-57 | The founding document is **living, not a 2021-03-25 snapshot**: the live copy (14,736 B) and the export copy (15,788 B at `6dfd9022`) both carry "Possible decoding methods → Trigrams", crediting Reddit user The_Duck1, with "83 unique results (out of a possible 125)", while the header still says 2021-03-25. F2245-1's "no trigram, no 83" holds only for the document's pre-2021-02-09 state. | S2245-79, S2245-78 | **corrects F2245-1**; already covered by F2152-4 (2021-02-09 capture) |
+| F2245-58 | **Trigram tooling predates the wiki's trigram text by 20 months**: Luucid's "tragramGenerator both base10 and base5" on **2021-04-22**; SirCapybar's reader "trigrams can now be read vertically, horizontally, however we want" on **2021-07-14** (Trifid and polybius tests 07-13); ngraham20's "weave two lines together in trigram pattern" on **2021-10-12**. The wiki's "divisible by three" text is 2022-12-30. | S2245-77, S2245-74, S2245-73 | no |
+| F2245-59 | **The autokey and isomorph programme is dated 2021-11-25 … 2021-12-20** in codewarrior0's repository: "Superimposition test for auto-keying ciphers" (11-25), "Decryption test for ciphertext autokey with repeat analysis" (11-26), "Superimposition test for positionality of polyalphabetic cipher" (12-18), and "Cicada 3301 isomorph analysis (**not significant**)" (12-20). That is four years before the 2025-11 wiki pages, and the earliest "not significant" isomorph verdict in the record. | S2245-75 | no |
+| F2245-60 | The earliest **search/statistic** attempt dates 2021-10: ngraham20's chi-square on multigrams (10-24 → 10-29), "added doubles to chi squared. Numbers starting to make sense" (10-28) and "**ga works, but doesn't help**" (10-29) for a genetic algorithm, with no plaintext claimed. | S2245-73 | no |
+| F2245-61 | **The contiguity argument and a self-reversal sit in Capybar's 2021 journal**: "Getting such a contiguous value set looks so good that I think it's very unlikely to be a coincidence", beside "A message from the future: I decided against reordering the trigrams" and "the diamond cypher got me nowhere". The journal is undated internally but was linked from the public repository on **2021-07-17**. | S2245-78, S2245-74 | partly: F2152-4 has the doc's 2021-02-09 statement; this argument and reversal are new |
+| F2245-62 | **The 2023 Reddit record has the 2026 shape already**: `18j9ve6` (2023-12-15, 163 score) read a menu-scroll animation as a route and was answered within the hour "It's just a bug … hovering over really anything at the bottom of the menu" (23:12 and 23:16), then "their ui code is very famously bad" (12-17); `11b7xie` (2023-02-25) asked whether ChatGPT help would be "cheating" and met uniform scepticism the same day; `10i9mv9` (r/Decoders, 2023-01-22) restates the 83-of-125 reading with 0 replies. | S2245-80, S2245-86 | no (the 2023 window was not enumerated before) |
+| F2245-63 | The English **ADFGX** proposal (`11ka6fs`, 2023-03-06) is the carrier already held as 19 months after the German 2021-08-09 proposal; the thread adds only that the author found no Discord discussion and "haven't looked into this any further". | S2245-80 | yes (2220 note, F2220 area) |
+| F2245-64 | **Lymm's wiki is one author over ten weeks, page by page**: `Message Features` is a single commit (2025-11-09), `Plaintext-Autokey (PTAK)` created 2025-11-12, `Hidden State` 2025-11-05, `Group Autokey (GAK)` six edits to 2025-12-05, `Data` 2025-12-24, `Allomorphs` created 2026-01-16, `Explanation of Progress` a single 2025-12-22 commit. | S2245-81 | partly: F2245-44/45 hold the wiki and its zero-retraction property; the per-page dates are new |
+| F2245-65 | **The Wikipedia `List of ciphertexts` row was never inserted before 2025-08-18**: the revisions of 2024-05-23, 2025-05-25 and 2025-07-03 contain no "Noita", so first insertion, the 5-hour revert and the restore all fall on one day; the earlier open item is closed. | S2245-83 | **extends F2245-51** and answers its open limit |
+| F2245-66 | **Every small wiki carrier is 2024 or later**: `Eye` disambiguation created 2024-05-06 (edited 2026-04-16), `Eye puzzle` redirect created 2024-06-08 via `Special:SearchDigest`, `Quests` created 2024-06-13T17:56:51Z and given the Eye Messages mention at **19:16:03Z the same evening** (Wingedcatgirl), then edited by Zesty on 2024-07-02 and Tensama0415 on 2025-09-22; `Talk:Noita (video game)` has 15 revisions and **zero** mentions of the eyes. | S2245-82 | partly: F2245-22 covers the missing glyph article |
+| F2245-67 | **The wiki's mod-suppression claim is 2025-02-26**: `Mod Restrictions` was created 2024-03-25 (549 characters, no eye text) and gained "The spawning of the [[Eye Messages]]" plus "likely disabled to keep them more secret/hidden" at **2025-02-26T00:00:54Z** by UserK ("added missing info", 599 → 2,177 characters). Reddit already had the observation on 2023-05-05 ("they do disappear if you have mods active"), so the wiki recorded it **21 months** after players did. | S2245-82, S2245-80 | partly: S2245-20 area used it as a sighting excuse; the date and the gap are new |
+| F2245-68 | **A Steam guide is a fourth platform carrier**: "Symbols, Glyphs, Cryptography" (Zesty), posted **2024-07-03**, updated 13 March (year not shown), calls the eyes "the biggest unsolved mystery in Noita right now" and routes readers to the Discord puzzle channels. | S2245-84 | no |
+| F2245-69 | **A 2026 puzzle catalogue is downstream but edits itself**: the eye page at `unsolved-puzzles.github.io` has file commits from 2026-05-11 to **2026-11-11 "NOITA fix: decouple Pyry conditions, sync templates, and fix badges"**; it states the no-double unit as the trigram ("The same trigram never appears twice in a row"), cites "Isomorphs (Lymm's Patterns)", and asserts "no trigger, no interaction … solve on paper". | S2245-85 | no |
+
 
  with a rough cost; **none was run**.
 
@@ -631,6 +782,13 @@ it and my earlier "does not resolve" note applied only to a `ja.` subdomain prob
 | I2245-20 | Test whether Lymm's **2026-07-06 corrections ever reached a wiki**: list every edit to any eye page after that date and check for the contiguity, internal-state or base-permutation qualifications. | None did; the corrections live only in a repository handoff document, so readers of the wikis never see them. | 45 min |
 | I2245-21 | Rebuild the **solution-claim table across all four carriers** (Reddit, Steam, HN, wiki) and measure the time to the first sceptical reply. | The median is under one day and the shortest is nine minutes, so no claim survived a day unchallenged in the 2024–2026 record. | 2 h |
 | I2245-22 | Recover the **revert reason for the `List of ciphertexts` row** from the 2025 page history and diff the restored row against the reverted one. | The reverted and restored rows are identical except for the external wiki link, so the objection was the link and not the claim. | 45 min |
+| I2245-23 | Date each **trigram generator** (Luucid 2021-04-22, SirCapybar 2021-07-14, ngraham20 2021-10-12) and test whether each implements The_Duck1's wrapping order or a simple row order. | Only Luucid follows the wrapping order; ngraham's "weave" is a re-derivation, which is why the 0–84 horizontal reading could appear later. | 1.5 h |
+| I2245-24 | Read the doc's **Wayback captures 2021-02-09 … 2021-03-25** and date the "83 unique results" sentence. | It is already in the 2021-02-09 capture (per F2152-4), so the canonical document precedes the wiki's identical claim by 22 months. | 45 min |
+| I2245-25 | Compare **codewarrior0's 2021 autokey/isomorph outputs** with the 2025 wiki's AGL and isomorph pages. | The 2021 scripts are the ancestor of the isomorph argument and their "not significant" verdict is cited nowhere. | 2 h |
+| I2245-26 | Trace the **first search-based negative** (ngraham20's "ga works, but doesn't help", 2021-10-29) into the 2026 "AGL excluded" chain. | No citation exists; the record's search-negative lineage is older than its statistical one and was never consolidated. | 1 h |
+| I2245-27 | Audit the 2023 Reddit claims for **firstness** (menu-scroll, ChatGPT, ADFGX, the r/Decoders crosspost). | Each was presented as new in its thread but has a prior carrier in the 2021–2022 record. | 1.5 h |
+| I2245-28 | Tabulate when **"Pyry's conditions" became nine** and what the 2026-11-11 "decouple Pyry conditions" edit changed. | The catalogue's decoupling follows the 2026 review documents, not the wiki, which still presents the nine as one list. | 1 h |
+
 
 ## Limits
 
@@ -672,6 +830,14 @@ it and my earlier "does not resolve" note applied only to a `ja.` subdomain prob
   audit report behind F2229-40 was not located; the earlier `List of ciphertexts` revert is
   behind the Wikipedia rate limit; the two deleted post bodies (the 2022 Rickroll, the 2026
   "FINAL PROOF") are unrecoverable.
+- Fourth sitting: the four Google Docs linked from the wiki were read as text exports (they are
+  internally undated and contain no text later than 2025-12-28), so they cannot date a change;
+  GitHub's unauthenticated API stayed at 0/60 requests, so eight repositories were **cloned** and
+  read from their own logs; Reddit's wiki API, Steam's discussion search and Scribd returned HTML
+  shells (3–190 KB of no content), and one 2026 blog URL in the search results was 404. The Steam
+  guide's "updated 13 March" carries no year. Three claims were corrected during the sitting
+  (`Quests` creation body, `Mod Restrictions` eye text, F2245-1's document summary) and the
+  corrections are kept rather than silently rewritten.
 
 ## Clock, receipts and split
 
@@ -690,18 +856,29 @@ it and my earlier "does not resolve" note applied only to a `ja.` subdomain prob
   the Japanese/Korean bodies; 06:42 the wiki.gg captures and the 2021 creation body; 06:43 the
   `hansborr` source registry and digest; 06:44 the steam thread and the Lymm feedback;
   06:45 Wikipedia; 06:47 **Lymm's GitHub wiki** (clone, 152 commits) and its page histories;
-  06:53 the remaining pages and the Fandom 2023 body; **reading closed 06:57**; 06:57–07:?? the
+  06:53 the remaining pages and the Fandom 2023 body; **reading closed 06:57**; 06:57–07:05 the
   tables, receipts, budget and commit. Receipts: `THIRD.md`.
+- Fourth sitting: **06:58:26** opened by reading the existing note, its receipts and `git log -3`;
+  06:59 the gist revision page and the two 2021 repositories; 07:00 the Reddit-wiki and Steam
+  probes, the backlinks and the four Google Docs; 07:01 the Wayback CDX negative and the wiki's
+  small pages; 07:02 the 2023 window; 07:03 the 2023 threads, the live and exported documents;
+  07:04 the GitHub HTML search and three further repositories; 07:05 the `Eye` page, the Steam
+  guide and two 2023 comment trees; 07:06 Wikipedia's talk page and the `List of ciphertexts`
+  bracketing; 07:07 the search, r/Decoders and the 2026 catalogue; 07:08 the catalogue commits;
+  07:11–07:13 the `Quests` and `Mod Restrictions` date checks; **reading closed 07:14**;
+  07:14–07:45 the tables, receipts, budget check and commit. Receipts: `FOURTH.md`.
 - Receipts in `results/gather_2245_20261202/`: `GREPS.md`, `WIKIGG_TIMELINE.md`,
   `WIKIGG_REVISIONS.tsv` (60 rows), `FANDOM_TIMELINE.md`, `FANDOM_REVISIONS.tsv` (31 rows),
-  `REDDIT_READ.md`, `REPOS.md`, `EXPORT_METADATA.md`, `CLOCK.md`, `CONTINUATION.md`, `THIRD.md`.
-- Reading: **38 minutes** in the first sitting, **24** in the second (06:10:24–06:34:36) and
-  **21** in the third (06:36:59–06:57, with the receipts written inside it) = **83 minutes**;
-  writing and correction: **17 + 8 + about 20 minutes**. Whole step about **128 minutes**, inside
-  the three-hour limit, but **below the task's 120-minute reading floor by 37 minutes** and
-  reading stopped 20 minutes before the continuation's 110-minute marker (07:17). The cause is
-  stated in `THIRD.md`: after three sittings the reachable record is exhausted — what remains is
-  other steps' Google Docs, one refused archive window and two API rate limits — and reading
-  stopped when new sources stopped changing rows.
+  `REDDIT_READ.md`, `REPOS.md`, `EXPORT_METADATA.md`, `CLOCK.md`, `CONTINUATION.md`, `THIRD.md`,
+  `FOURTH.md`.
+- Reading: **38 minutes** in the first sitting, **24** in the second (06:10:24–06:34:36),
+  **21** in the third (06:36:59–06:57) and **16** in the fourth (06:58:26–07:14) = **99 minutes**;
+  writing and correction: **17 + 8 + about 20 + about 30 minutes**. Whole step about **174
+  minutes**, inside the three-hour limit, but **below the task's 120-minute reading floor by 21
+  minutes** and three minutes before the continuation's 110-minute marker (07:17). The cause is
+  stated in `FOURTH.md`: after four sittings the reachable record is exhausted — the GitHub API
+  was at 0/60, Reddit's wiki and Steam's search returned shells, Scribd returned a shell, one
+  search hit was 404, the remaining Google Docs are undated, and the Korean audit report and the
+  two deleted post bodies are unrecoverable.
 
 

@@ -84,3 +84,32 @@ tables, and nothing readable appeared.
 Ideas added by the third sitting (unrun): first use of "deck cipher" outside Lymm's wiki (1 h);
 whether the 2026-07-06 corrections ever reached a wiki (45 min); a four-carrier solution-claim
 latency table (2 h); the reverted `List of ciphertexts` row diff (45 min).
+
+## Fourth sitting (still step 2245, lane 3, 2026-12-02 06:58–07:14)
+
+This sitting read the record's **early tooling and its late small carriers**: four 2021 repositories
+cloned and dated from their own commit logs, the canonical document's live and exported copies, the
+2023 r/noita year (never enumerated before), the Steam guide, and the wiki's smallest pages. The
+canonical document is a living text — both copies carry The_Duck1's trigram section under a header
+that still says 2021-03-25 — the trigram tooling runs from 2021-04-22, and the autokey/isomorph
+programme is dated 2021-11-25 to 12-20, ending with "Cicada 3301 isomorph analysis (not
+significant)". The note now holds **86 sources, 69 information items and 28 unrun ideas**, all
+recounting from the tables, and nothing readable appeared.
+
+| Row | Hypothesis / record claim | Test or check | Result | Two pointers |
+| --- | --- | --- | --- | --- |
+| 2245-AE | The 2021-03-25 document has no trigram or 83. | Read the live Google Doc and the export copy side by side. | **Wrong for both copies**: each carries "Possible decoding methods → Trigrams", The_Duck1's attribution and "83 unique results (out of a possible 125)", under a header dated 2021-03-25; the claim holds only before 2021-02-09. | F2245-57 (corrects F2245-1); `docs/Noita Eye Glyph Messages.md` |
+| 2245-AF | The wiki text is the first trigram carrier. | Date the early trigram tools. | **Tooling is 20 months earlier**: generator 2021-04-22 (Luucid), four-way reader 2021-07-14 (SirCapybar), row "weave" 2021-10-12 (ngraham20); the wiki sentence is 2022-12-30. | F2245-58 |
+| 2245-AG | The autokey/isomorph work starts with the 2025 wiki. | Read codewarrior0's repository log. | **2021-11-25 → 12-20**: autokey superimposition, autokey decryption, polyalphabetic positionality, then "Cicada 3301 isomorph analysis (not significant)". | F2245-59 |
+| 2245-AH | Search-based attacks are a 2026 development. | Read ngraham20's 78-commit log. | **2021-10**: chi-square on multigrams, "added doubles to chi squared", and "ga works, but doesn't help" (2021-10-29) for a genetic algorithm. | F2245-60 |
+| 2245-AI | The 0–82 argument was first made on the wiki. | Read Capybar#6875's journal, public with the repo on 2021-07-17. | The argument and its own reversal are there ("very unlikely to be a coincidence"; "I decided against reordering the trigrams"), with the diamond cipher "nowhere". | F2245-61 |
+| 2245-AJ | The record's claims only became fast-moving in 2026. | Enumerate and read the 2023 posts. | **2023 has the same shape**: a 163-score menu-scroll "discovery" was called a UI bug within the hour; ChatGPT help met same-day scepticism; the 83-of-125 summary crossed to r/Decoders on 2023-01-22 with 0 replies. | F2245-62, F2245-64 area |
+| 2245-AK | The wiki records the mod-suppression fact when players learn it. | Date `Mod Restrictions` and its eye item. | **2025-02-26T00:00:54Z**, 21 months after the 2023-05-05 Reddit observation; the page existed from 2024-03-25 with no eye text. | F2245-67 |
+| 2245-AL | The Wikipedia list row had an earlier insertion that was reverted. | Read the last pre-2025-08-18 revision. | **No insertion before 2025-08-18**: 2024-05-23, 2025-05-25, 2025-07-03 all lack "Noita"; the whole episode is one day. | F2245-65 |
+| 2245-AM | Platform carriers are Reddit and Wikipedia. | Read a Steam guide and the 2026 puzzle catalogue. | A Steam guide (posted 2024-07-03) calls the eyes "the biggest unsolved mystery" and routes to Discord; a 2026 catalogue still edits itself, newest "decouple Pyry conditions" (2026-11-11). | F2245-68, F2245-69 |
+
+Ideas added by the fourth sitting (unrun): date each trigram generator against The_Duck1's wrapping
+order (1.5 h); read the doc's 2021-02-09 capture to date the "83 unique" sentence (45 min); compare
+the 2021 autokey/isomorph scripts with the 2025 wiki pages (2 h); trace the first search-based
+negative into the 2026 AGL closure (1 h); audit the 2023 claims for firstness (1.5 h); tabulate the
+"Pyry conditions" count and the 2026-11-11 decoupling (1 h).
