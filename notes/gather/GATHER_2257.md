@@ -643,9 +643,9 @@ then reading from about 15:05 to 15:20, writing from about 15:20 to close.
 
 Session 3 therefore contributes about **18 reading minutes and 6 writing minutes**; cumulatively the step is about
 **59 reading minutes and 35 writing minutes**, with screen, fetch and checks making up the rest of the wall clock from
-13:54 to close. A fourth session (15:27–15:46, below) added about **6 reading minutes and 14 writing minutes**. The
-whole step is therefore about **65 reading minutes and 49 writing minutes** of measured time inside a wall clock of
-about 112 minutes from 13:54:58 to close, well under the 180-minute hard limit. **The 120-minute reading floor was not
+13:54 to close. A fourth session (15:27–15:35, below) added about **4 reading minutes and 4 writing minutes**. The
+whole step is therefore about **63 reading minutes and 39 writing minutes** of measured time inside a wall clock of
+about 100 minutes from 13:54:58 to close, well under the 180-minute hard limit. **The 120-minute reading floor was not
 reached**; the continuation's own binding mark was 15:44 UTC, and the shortfall is reported rather than padded: the
 remaining candidate bodies were refused at the provider (Sacco's manual in every edition and language, Konheim, Marks,
 Schmeh, Deavours, Candela 1946) or keyword-screened and found to contain nothing on this line (TM 11-485, MC Part 4,
@@ -928,15 +928,14 @@ sections, which the 1943 OCR lacks.
 ## Session 4 · continuation reading, 15:27–15:46 UTC
 
 Fourth session; nothing already listed above was re-read. `date -u` stamps: 15:27:17 (resume), 15:28:37, 15:29:06,
-15:30:14, 15:30:41, 15:31:24. Route work (archive.org creator and full-text queries for Candela, the arXiv API twice) and
-the reading occupied 15:27–15:34; writing ran 15:34–15:46.
+15:30:14, 15:30:41, 15:31:24, 15:33:45, 15:33:57 (push). Route work (archive.org creator and full-text queries for
+Candela, the arXiv API twice) and the reading occupied 15:27–15:31; writing, checks, commit and push ran 15:31–15:35.
 
 | interval (UTC) | activity | measured minutes |
 |---|---|---|
 | 15:27:17 – 15:29 | resume: `git log -3`, re-read of this note; `RESEARCH_STATE.md` lane-2 corner; archive.org query for Candela; arXiv API query | screen/fetch 2 |
-| 15:29 – 15:31 | **reading**: *Advanced Military Cryptography* (1935) §§41, 44e, 45 — the keyed 100-alphabet schedule, the 1/7 decimal interruption with its indicator letter, and the Wheatstone exception | **3** |
-| 15:31 – 15:34 | **reading**: same body, Section XII §§59–60 — the Wheatstone dial described and worked (SEND AMMUNITION FORWARD), its variables, its strip equivalent | **3** |
-| 15:34 – 15:46 | **writing**: this section, the two tables, Stage 8, the summary and the clock paragraph; checks, commit and push | 12 |
+| 15:29 – 15:31 | **reading**: *Advanced Military Cryptography* (1935) §§41, 44e, 45 — the keyed 100-alphabet schedule, the 1/7 decimal interruption with its indicator letter, and the Wheatstone exception — and Section XII §§59–60, the Wheatstone dial described and worked (SEND AMMUNITION FORWARD), its variables and its strip equivalent | **4** |
+| 15:31 – 15:35 | **writing**: this section, the two tables, Stage 8, the summary and the clock paragraph; checks, commit and push | 4 |
 
 ### Stage 8 · The one classical device whose progression is *text*-dependent: Wheatstone's dial (1935 course, §60)
 
