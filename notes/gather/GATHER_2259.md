@@ -14,14 +14,9 @@ hidden-in-plain-sight message) that bears on the eyes?
 Clock: start **2026-12-02 15:05:50 UTC**, hard stop 18:05:50 UTC, with a 120-minute reading floor and a 180-minute stop.
 The first sitting closed at about **15:52 UTC** after about **29 minutes of reading** and 19 of writing; **continuation 1**
 read from **15:48 to 16:20 UTC**; **continuation 2** read from **16:13 UTC** and closed at 16:28; **continuation 3**
-(this sitting) read from **16:29 UTC** to about **16:41**, then wrote; **continuation 4** ran from
-**16:47 UTC** to the 110-minute clock mark at **16:55**, one body attempted and refused; **continuation 5**
-(16:54–17:15 UTC) found the clock already at the mark, but the Wayback CDX endpoint that had refused the studio's
-own dev blog in three earlier sittings came back online, so it read **two** new bodies there (S2259-57, -58) and
-otherwise verified: it re-read this note and both receipts, checked every Stage 0 exclusion, re-checked the
-2254/2255/2256 ledger alignment, added one `.gitignore` rule so the 484 KB refusal capture is actually
-ignored (the note had claimed it was), and committed. Reading total for the whole step: about
-**76 minutes**; writing total: about **65 minutes**, over about 2 h 12 min of wall clock (windows overlap slightly; the closing clock is in the
+(this sitting) read from **16:29 UTC** to about **16:41**, then wrote; **continuation 4** (the closing sitting) ran from
+**16:47 UTC** to the 110-minute clock mark at **16:55**, one body attempted and refused. Reading total for the whole step: about
+**65 minutes**; writing total: about **52 minutes**, over about 1 h 50 min of wall clock (windows overlap slightly; the closing clock is in the
 [`CHECKPOINTS.md`](../../results/gather_2259_20261202/CHECKPOINTS.md) receipt). The 120-minute reading floor was
 still **not met**, and the shortfall and its cause are stated in the receipts rather than padded. Continuation 2's
 receipt corrects two inflated figures left by continuation 1 (22/20 minutes for a 24-minute sitting); the correction is
@@ -131,15 +126,13 @@ separate those two claims.
 
 ## Counts
 
-**45 new bodies** read (58 source rows: those 45, six already-credited, identity-checked or background rows, and seven dated
-refusal rows), **41 counted information items**, **19 unrun ideas**. Sources that are already
+**43 new bodies** read (56 source rows: those 43, six already-credited, identity-checked or background rows, and seven dated
+refusal rows), **39 counted information items**, **19 unrun ideas**. Sources that are already
 credited elsewhere are marked ▲ for new or ○ for re-read in the table. Two encyclopedia articles, several region pages,
 two minor maker posts, one writer's how-to post and a review or two are noted as background and not counted. The "about
-25" item guide is exceeded by sixteen: continuations 1–3 were directed to keep reading new bodies, and every added row
+25" item guide is exceeded by fourteen: continuations 1–3 were directed to keep reading new bodies, and every added row
 makes a distinct point about how these makers cue and hide writing; one earlier pair (the typeface rows) was merged to
-keep the inflation down. Continuation 5's two rows (F2259-41, -42) are the studio's own hiring post and the studio blog's
-own archive inventory, added because the Facepalm route had been refused three times and finally answered; they support
-I2259-1 and I2259-4 rather than needing a new idea row.
+keep the inflation down.
 
 **Lane-1 ledger state after this step.** Steps 2254's and 2255's accepted rows were already folded (sixteen and twelve rows,
 in `notes/IDEAS.md` under the 2256 block), and step 2256's rows are aligned to its review (eight kept: I2256-1, -2, -3, -5,
@@ -377,18 +370,6 @@ concept of death", and calls the memory entries "the Emergency Evac logs you can
 language, cipher or translation claim anywhere (S2259-39). So the "ciphered walls" reading exists in the preview press and
 in later player discussion, but not in the encyclopedic description of the shipped game.
 
-**The studio's own blog, read at last (continuation 5).** Three earlier sittings refused this route because the
-Wayback CDX endpoint was offline; on a retry at **17:00 UTC on 2026-12-02** it answered, and the studio's blog is now
-read out rather than refused. Two facts come from it. First, the studio's own announcement of its writer's hire defines
-the job in prose terms — Jubert was "developing the plotting, planning out the dialogue and even helping us write our
-press releases" (F2259-41, S2259-57) — in the one post where the studio explains what its narrative work *was*. Second,
-the blog's own Archives sidebar lists **22 monthly archives, November 2009 to May 2013**, and the 2014 capture shows no
-post after May 2013; the enumerated 2012–2013 inventory is PR, art, trailers and one technical post ("Marching squares"),
-with **one** narrative-design post — the already-credited "Part 1" — and no "Part 2" (F2259-42, S2259-58). So the Facepalm
-diary is a *complete* short record that stops at the game's release and never discusses a script, a cipher or hidden text.
-This converts three refusals (S2259-27, -50, -55) into a read negative; the refusals stay in the table because they were
-what happened, and this paragraph is the correction.
-
 **One Purho design statement worth keeping.** *The Divorce* (2008) was made "where I crafted the rules of the game to
 communicate how I felt about my parents divorce", and the maker then published the key in the same post: "The bats are of
 course my parents … The ball is an unwanted child of their marriage." That is the makers' other way of putting a meaning
@@ -490,10 +471,8 @@ say which half it means.
 | S2259-52 ▲ | [r/metroidvania, "Not enjoying Environmental Station Alpha's postgame", thread posted 2021-01-04, 30 comments](https://www.reddit.com/r/metroidvania/comments/kqgb7b/not_enjoying_environmental_station_alphas_postgame/), read through the [2023-04-11 Wayback capture](http://web.archive.org/web/20230411021608/https://www.reddit.com/r/metroidvania/comments/kqgb7b/not_enjoying_environmental_station_alphas_postgame/) because the live and other archived forms serve a shell | The OP's postgame complaint and the top-level comment chain: the "hint-progression", "cypher without the eagle", four-terminals and "post-game consists of" paragraphs. Thread timestamps come from the page's own JSON (`"created":1609792263`). |
 | S2259-53 ▲ | [Baba Is You Wiki, "Text Crossing"](https://baba-is-you.fandom.com/wiki/Text_Crossing), wikitext through the API, read 2026-12-02 | Whole page (2,040 bytes): the NOT/NEVER crossing rules, the shared-text exception and the WORD-object cases. |
 | S2259-54 ○ | [Hempuli, "Below the Surface, part 1", 2026-09-11, `ruleid=684`](https://www.hempuli.com/blog/index.php?rule=id&ruleid=684) | Whole post; its account of the 2009 prototype, the *Exile* and Android Arts inspiration, and "Convenience and curiosity will lead the hero, not impregnable forcefields and scripted events". Background for the ESA lineage; no writing system, so not counted (part 2 is S2259-25). |
-| S2259-55 ✕ | `reddit.com/r/metroidvania/comments/j9s72v/...` (review); `esa.wiki.gg/wiki/Alien_Language` availability and a `2025id_` fetch; `web.archive.org/cdx` for `facepalmgames.com` (two queries) | Refused **2026-12-02 16:30–16:40 UTC**: both Wayback captures of the review return a 8,593-character shell with no post text; the wiki.gg availability API reports zero snapshots and the `id_` fetch returns a 4,604-byte error page; the CDX endpoint answered one small query but returned its "Internet Archive: Temporarily Offline" page to the larger ones, and `blog.facepalmgames.com` likewise. The Facepalm blog therefore remains unread **at this sitting**; the 2013 dev diary and both Jubert postmortems are already credited at S2238-50, -49, -53. *Superseded at 17:00 UTC the same day, when the CDX answered: see S2259-57 and S2259-58.* |
+| S2259-55 ✕ | `reddit.com/r/metroidvania/comments/j9s72v/...` (review); `esa.wiki.gg/wiki/Alien_Language` availability and a `2025id_` fetch; `web.archive.org/cdx` for `facepalmgames.com` (two queries) | Refused **2026-12-02 16:30–16:40 UTC**: both Wayback captures of the review return a 8,593-character shell with no post text; the wiki.gg availability API reports zero snapshots and the `id_` fetch returns a 4,604-byte error page; the CDX endpoint answered one small query but returned its "Internet Archive: Temporarily Offline" page to the larger ones, and `blog.facepalmgames.com` likewise. The Facepalm blog therefore remains unread; the 2013 dev diary and both Jubert postmortems are already credited at S2238-50, -49, -53. |
 | S2259-56 ✕ | [r/metroidvania, "A discussion of Environmental Station Alpha, its postgame, and …", thread mtyfiv](https://www.reddit.com/r/metroidvania/comments/mtyfiv/a_discussion_of_environmental_station_alpha_its/), attempted through its [2021-04-19 Wayback capture](http://web.archive.org/web/20210419112248id_/https://www.reddit.com/r/metroidvania/comments/mtyfiv/a_discussion_of_environmental_station_alpha_its/) after the availability API reported that snapshot | Refused **2026-12-02 16:50–16:51 UTC**: the `id_` capture is a 493,509-byte JavaScript shell with about 1,434 characters of visible text and no post or comment body. This was the one candidate found in the closing sitting for a further dated player account of the ESA chain (Stage 4); nothing was counted, and Stage 4 therefore stands on S2259-29, -35, -4 and the prior-credit 2015 guide. |
-| S2259-57 ▲ | [Facepalm Games, "Penumbra's Tom Jubert hired for narrative design on The Swapper", 2012-07-31](http://facepalmgames.com/2012/07/penumbras-tom-jubert-hired-for-narrative-design-on-the-swapper/), read through the [2014 Wayback capture](http://web.archive.org/web/2014/http://facepalmgames.com/2012/07/penumbras-tom-jubert-hired-for-narrative-design-on-the-swapper/), read 2026-12-02 17:00 UTC | Whole post (4,225 stripped characters): Harjola's quotation, the Jubert quotation and the studio boilerplate. The route had been refused three times (S2259-27, -50, -55) while the CDX endpoint was offline. |
-| S2259-58 ▲ | [Facepalm Games, "The Swapper artwork", 2013-05-24](http://facepalmgames.com/2013/05/the-swapper-artwork/), read through the [2014 Wayback capture](http://web.archive.org/web/2014/http://facepalmgames.com/2013/05/the-swapper-artwork/), plus the blog's own Archives sidebar and the CDX inventory of its 2012–2013 posts, read 2026-12-02 17:02–17:04 UTC | The post (2,761 characters, a promo note and five reader comments), the **Archives widget** (22 months, November 2009 to May 2013) and the CDX post list for 2012–2013: eleven distinct posts, enumerated in the receipt. |
 
 
 
@@ -543,8 +522,6 @@ One passage making one point is one item. Two rows merge a second quotation from
 | F2259-38 | S2259-50 (dated searches; the Steam thread is prior found-not-read) | searches for a non-Steam transcription of The Swapper's 124-orb "cypher texts" returned only the 2013 Steam thread and its excerpts; no guide, wiki or review prints the texts | The only claimed *second* cipher in these games cannot be documented outside Steam: no non-Steam body transcribes or translates the 124-orb Watcher texts, and the game's credited FAQ lists 33 entries with no such page. The claim therefore stays unverified (I2259-13), and this note's "only prose" answer keeps that caveat rather than gaining a counterexample. |
 | F2259-39 | S2259-52 | "You'll certainly encounter the cypher too without the eagle (I had it translated well before I found him)"; "The guide also mentions needing to find four computer terminals which activate four pillars, which….I don't know how you're supposed to find these?" | A dated player says the substitution was solved **without** the bilingual crib, so the crib is a fast route rather than a necessary one — consistent with a simple font substitution over a lot of text. The same commenter says the *hunt* (four terminals, pillars) is what she could not locate, separating "crack the code" from "find the clue" one step further. |
 | F2259-40 | S2259-53 | "TEXT is crossed off whenever a rule is negated … the crossing off of text itself is done by the help of NEVER"; "Text that is part of two rules is only crossed off if both are invalid" | The makers' one glyph-level meaning modifier is a **strikethrough**: an overlay applied by a stated rule to unchanged letters, visible and local, not a new symbol in a stream. If the panels carry marks that modify a glyph's reading, this is the precedent to compare — a shown convention, not a hidden key. |
-| F2259-41 | S2259-57 | "Since then Tom's worked closely with us, developing the plotting, planning out the dialogue and even helping us write our press releases!"; Harjola: "when we started looking for a writer who could deliver on the themes we were tackling he was a natural choice" | The studio's own account of its writer's deliverables is **plotting and dialogue** — prose. This is the one post where the studio says what the narrative work consisted of, and it names no script, no language and no code. Small but clean: it is the *makers* describing their own written content, which is exactly the register this corner is missing for the eyes. |
-| F2259-42 | S2259-58 | the blog's Archives sidebar lists 22 months, November 2009 to May 2013; the enumerated 2012–2013 inventory is PR, art, trailers and one technical post, with one narrative-design post ("Part 1") and no "Part 2" | The studio's dev blog is a **complete short record that stops at the game's release** and never discusses a script, a cipher or hidden text. For the documentation-ecology point (F2259-25) this is the sharpest case yet: here the makers had a diary and used it, and the hidden writing is still absent from it — the game's terminals are documented by players and a FAQ, not by their authors. |
 
 
 
@@ -640,6 +617,5 @@ rather than in a sentence — and only then go looking for one.
 ## Receipts
 
 [`results/gather_2259_20261202/`](../../results/gather_2259_20261202/): `CHECKPOINTS.md` (sitting log, clock, reading and
-writing split), `REFUSALS.md` (every refusal with its timestamp and route), `SWEEP.json` (the 40-title Kloonigames
-sweep with per-page keyword hits, as counts of what was read) and `FACEPALM_BLOG.md` (the studio blog's post inventory,
-added in continuation 5 when the archive came back).
+writing split), `REFUSALS.md` (every refusal with its timestamp and route), and `SWEEP.json` (the 40-title Kloonigames
+sweep with per-page keyword hits, as counts of what was read).

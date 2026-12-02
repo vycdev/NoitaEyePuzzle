@@ -45,7 +45,14 @@ here with URL, byte size and the first 16 hex of SHA-256 (full hashes in the ign
 | S2260-30 Bansenshūkai, English translation (citation only) | https://archive.org/download/Bansenshukai/Bansenshukai.pdf | 7,285,711 | 8f16dcab6eea43ba |
 | National Diet Library exhibition page (no cipher content) | https://www.ndl.go.jp/kaleido/e/entry/33/4.html | 22,620 | bf0ef166b1760a50 |
 | Fukushima 2021, J-STAGE abstract page | https://www.jstage.jst.go.jp/article/ninja/2021/4/2021_1/_article/-char/en | 67,604 | 9724d3cce3ef660f |
-| Ṣubḥ al-Aʿshā vol. 9, OCR text (unreadable; refusal record) | https://archive.org/download/suaa_p_9/suaa_p_9_djvu.txt | 1,047,869 | af36933940b98bdd |
+| Ṣubḥ al-Aʿshā vol. 9, OCR text (unreadable; refusal record) | archive.org item identifier not recorded by session 1 (OCR text kept locally as `subh.txt`) | 1,047,869 | af36933940b98bdd |
+| S2260-31 真大成, 「隐秘：汉字的一种特殊用途」, 光明日报 2024-07-14 | https://news.gmw.cn/2024-07/14/content_37438121.htm | 43,168 | dec2410071d73857 |
+| S2260-32 〈硝煙密語〉, 《文訊》 no. 99, HK CSB | https://www.csb.gov.hk/hkgcsb/ol/news/no99/html/p5.html | 17,925 | b6ed713e0a5fd7b7 |
+| S2260-33 張慶瑞, 「後量子密碼竟沒有量子？」, NTU Alumni Bimonthly | https://ntualumnibm.ntu.edu.tw/bm.bimonthly.article/detail/sn/9243 | 85,747 | 509ade4b7bf20f83 |
+| S2260-34 *Tàibái Yīnjīng* 太白陰經 卷五 (API extract) | https://zh.wikisource.org/w/api.php?…titles=太白陰經/卷五 | 32,188 | 1c9751cd06c3e7b3 |
+| S2260-35 *Jìxiào Xīnshū* 紀效新書 卷七 (API extract) | https://zh.wikisource.org/w/api.php?…titles=紀效新書/卷七 | 23,111 | 5e3a9f87003e2629 |
+| S2260-35 *Jìxiào Xīnshū* 卷十七 (API extract) | https://zh.wikisource.org/w/api.php?…titles=紀效新書/卷十七 | 36,495 | f10dbc59b3c8d7a8 |
+| ctext.org *Hǔqián Jīng* (bot-check page; refusal record) | https://ctext.org/wiki.pl?if=gb&res=387480 | 2,781 | — |
 
 Local extracts kept under ignored `generated/gather_2260/` (text dumps of the PDFs: `fudan.txt`, `ijcrt.txt`,
 `bansenshukai.txt`, `subh.txt`). Nothing above 1 GiB was produced; the whole directory is 44 MB and is kept so the

@@ -6,7 +6,7 @@ terminal logs in The Swapper — together with the makers' own notes and five wr
 nothing, tested nothing and counted no glyph. The answer is that only Environmental Station Alpha invents a script, and it
 turns out to be a plain letter-for-letter substitution of English taught by one sentence printed in both languages (and, one 2021 player reports, crackable even before meeting that
 sentence), carrying directions to places in the game and one boss's name, and designed for a crowd of players to crack
-together even though a single careful player can work it out in days, while the studio's own dev blog never mentions the script at all. The clearest new finding is what happened afterwards: a streamed
+together even though a single careful player can work it out in days. The clearest new finding is what happened afterwards: a streamed
 audience of more than a hundred people still needed the developer's help with the riddles that followed, and the areas were
 patched to be less cryptic; Baba Is You has no cipher at all, only English letters you push around, the maker's own English
 notes on in-game signs, a joke strategy guide, rules you can hide, and a deep secret built out of the rules themselves.
@@ -20,7 +20,7 @@ for one.
 # Step 2259 — what the makers' earlier games actually encode
 
 Reading only. Full note with links, quotations and the scope of each read: [GATHER_2259](gather/GATHER_2259.md); receipts
-in `results/gather_2259_20261202/`. **45 new bodies, six already-credited or background rows and seven dated refusals; 41
+in `results/gather_2259_20261202/`. **43 new bodies, six already-credited or background rows and seven dated refusals; 39
 counted information items; 19 unrun ideas.** Continuation 1 (same step, second sitting) read the bodies the first sitting
 had refused through Wayback captures and the maker/writer interviews; continuation 2 read the playthrough-level guide that
 supplies the key-material detail and the writer's own blog; continuation 3 read a 2021 player's postgame comment and the
@@ -55,12 +55,10 @@ why, not to leave it bare.
 | T2259-12 | Where does ESA hide the *key material* for its script? | **In the scenery, not the text**: the alphabet is taught by one bilingual speaker, but the four password letters are read off diskette artwork, sandstone blocks, a Temple wall and a submerged ruin, and the four alien figures' hints are "optional if you already know the exact locations". An eye also appears as a *confirmation lamp* at thirteen marked spots, and the maze glyphs are read by their largest feature. | 4 scenery keys, 13 eye-confirmed signs, 0 written keys |
 | T2259-13 | Can the Swapper's claimed 124-orb cipher texts be documented outside Steam? | **NO (dated searches)**: no wiki, guide, FAQ or review prints or translates them; only the 2013 Steam thread and its excerpts mention them, and the credited 33-entry transcription has nothing of that kind. The caveat stays open, not resolved. | 4 search routes, 0 transcriptions |
 | T2259-14 | Is ESA's bilingual crib necessary to crack the script? | **NO, per one player**: a 2021-01-04 comment says "I had it translated well before I found him", i.e. the substitution was learned from in-game text without the eagle; the difficulty reported is finding the four terminals and pillars, not reading the glyphs. | 1 dated comment, 0 alternative methods printed |
-| T2259-15 | What did the studio say its writer was hired to do? | **Prose**: Facepalm's own announcement (2012-07-31) has Harjola explaining that Jubert was "developing the plotting, planning out the dialogue and even helping us write our press releases" — plotting and dialogue, with no script, language or code named in the one post where the studio describes its narrative work. | 1 studio post, 0 script mentions |
-| T2259-16 | Does the studio's dev blog document any constructed writing? | **NO (read out, not refused)**: the Wayback CDX that had refused three times answered at 17:00 UTC; the blog's Archives widget lists 22 months (Nov 2009 – May 2013) and stops at the game's release, and its 2012–2013 inventory is eleven posts of PR, art, trailers and one technical note, with one narrative-design post ("Part 1") and no "Part 2". The hidden writing is documented by players and a FAQ, not by its authors. | 22 archived months, 13 posts enumerated, 1 narrative post |
 
 ## Ideas from step 2259 (nineteen, none run)
 
-All nineteen are in [GATHER_2259](gather/GATHER_2259.md) with predictions and costs; none was run. The two continuation-5 rows (T2259-15, -16) add facts but no idea: they support I2259-1 and I2259-4. None evaluates a number at
+All nineteen are in [GATHER_2259](gather/GATHER_2259.md) with predictions and costs; none was run. None evaluates a number at
 83, at 1,027 or at the window lengths. Lane-1 note: both `notes/pending/step2257_IDEAS_ROWS.md` and
 `notes/pending/step2258_IDEAS_ROWS.md` are left in place, because steps 2257 and 2258 were still running when this step
 closed (2258's file landed during the run); neither was folded and neither was read.

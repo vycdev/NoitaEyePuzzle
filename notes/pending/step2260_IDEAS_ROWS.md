@@ -1,10 +1,10 @@
 # Step 2260 pending rows (lane 2) — ciphers outside Europe: Arabic, Ottoman, Indian, Chinese and Japanese records
 
-Reading-only step, 2026-12-02 (two sessions: 16:04–16:45 and 16:46–18:25 UTC). Nothing was run. These are the **8**
+Reading-only step, 2026-12-02 (two sessions: 16:04–16:45 and 16:46–17:25 UTC). Nothing was run. These are the **8**
 unrun rows from `notes/gather/GATHER_2260.md` (section *Ideas*), in the ledger's Tier 1 shape; lane 1 owns
 `notes/IDEAS.md` and should fold or strike them there. The step's answer is not an idea and is not tabled here; it is a
-finding about what the bodies state, recorded in the note under "Answer to the question". The note counts **26 source
-bodies read, 26 information items and 8 ideas**.
+finding about what the bodies state, recorded in the note under "Answer to the question". The note counts **31 source
+bodies read, 28 information items and 8 ideas**.
 
 **Two-sentence summary for the ledger.** I read the Arabic cryptology manuals of al-Kindi, Ibn al-Durayhim, Ibn ʿAdlān
 and Ibn Dunaynir in English translation, four archive- and encyclopaedia-based studies of Ottoman ciphers, codebooks and
