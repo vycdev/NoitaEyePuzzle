@@ -19,7 +19,7 @@ listed in `MANIFEST.md`; nothing is reprinted here beyond one short line per bod
 
 | Body | Already credited | Kept file | The one fact taken |
 | --- | --- | --- | --- |
-| Chris Mzz PDF (2023-05-03) | S2157-9 | `chrismzz_math_models.pdf` (414,420 B, sha256 d94b861a2c…), text extract `chrismzz_math_models.txt` | "positions 1 and 2 of a trigram never hit both left or both down" |
+| Chris Mzz PDF (2023-05-03) | S2157-9 | `chrismzz_math_models.pdf` (414,420 B, sha256 d94b861a2c…), text extract `chrismzz_math_models.txt` | "the missing 42) is specific enough that positions 1 and 2 of a trigram never hit both left or both down" |
 | defektu "Noita - Community Tools" | S2157-28 | `defektu_tools.html`, text extract `defektu_tools.txt` | "CheatEngine script gives player and eye coordinates (17-08-22)" |
 
 ## Query sets and their answers
@@ -31,7 +31,7 @@ listed in `MANIFEST.md`; nothing is reprinted here beyond one short line per bod
 | 33 owner pages | `github.com/<owner>?tab=repositories` | four eye repos that the queries miss (two forks, two new) |
 | gists `noita`, `noita eyes`, `noita glyph`, `noita cipher` | `gist.github.com/search` | 8 / 10 / 3 / 2; all eye bodies already known |
 | GitLab projects `noita`, `eye messages`, `silmä`, `eyes` | `gitlab.com/api/v4/projects` | 39 / 3 / 0 / 100; one new eye body |
-| Zenodo `noita`; OSF title; DataCite; Figshare; Hugging Face; npm; PyPI; archive.org; SWH | see note table | all negative or unrelated except SWH's deleted repository |
+| Zenodo `noita`; OSF title; DataCite; Figshare; Hugging Face; npm; PyPI; archive.org; SWH; Gitee | see note table | all negative or unrelated except SWH's deleted repository; Gitee answers `[]` |
 
 ## Refusals (dated, not bypassed)
 

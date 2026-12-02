@@ -32,17 +32,18 @@ font work, dataset dumps, dated claims — and does any of it give a body, a dat
 | sample (UTC) | stage | measured |
 | --- | --- | --- |
 | 14:14:17 | start; inventory of committed data files, the export index and the closed-repository screen | — |
-| 14:19:20, 14:31:14 | GitHub query sets (five queries, two orderings), gist menu, repository trees for the new candidates | 26 min |
-| 14:45, 14:57:06 | other hosts: GitLab (39 + extra queries), Codeberg, Zenodo, OSF, DataCite, Figshare, Hugging Face, npm, PyPI, archive.org, Software Heritage | 22 min |
+| 14:19:20, 14:31:14 | GitHub query sets (five queries, two orderings), gist menu, gist and repository trees for the new candidates | 26 min |
+| 14:45, 14:57:06 | other hosts: GitLab (39 + three extra queries), Codeberg, Zenodo, OSF, DataCite, Figshare, Hugging Face, npm, PyPI, archive.org, Software Heritage, Gitee | 22 min |
 | 15:06:31, 15:13:01, 15:16:12 | reading: the six new bodies in full, the ChrisMzz PDF (a closed body) and the tool directory (a closed body) | 33 min |
-| 15:35–16:10 | writing: the note, receipts, the pending rows, the artifact-budget check, commit | — |
+| 15:16–15:35 | writing: the note, receipts, the pending rows, the artifact-budget check, first commit | 19 min |
+| 15:20–15:45 | reading pass 2 (verification of quotes; the novelty check against 2245's 76 information rows; Gitee and a second code-index attempt) | 22 min |
 
-Reading until the last reading sample: **81 minutes**. Writing and checking ran to the commit. The 120-minute reading
-floor was **not** reached and the reason is recorded rather than smoothed over: the code layer closed after the six
-bodies, every further candidate screened as a duplicate, and the remaining wall time went to full reads of the six new
-bodies and to the record's own receipts instead of to re-reads, which this project counts as nothing. Stages 1–4 of the
-task's programme were all completed; Stages 3 and 5 are closures rather than new bodies, which is what the material
-supports.
+Reading **~81 minutes** in total (62 in the first pass, 22 in the second, one minute of overlap at 15:20), writing
+~19 minutes plus the final edits. The 120-minute reading floor was **not** reached, and the reason is recorded rather
+than smoothed over: the code layer closed after six bodies, every further candidate screened as a duplicate of a body
+the record already holds, and the second pass therefore went to verifying the quotations already used and to checking
+each of this note's ten items against the 76 information rows of GATHER_2245 rather than to new pages. Stages 1–4 of the
+task's programme were completed; Stage 3 and Stage 5 produced closures, not bodies, which is what the material supports.
 
 ## Stage 1 — inventory and duplicate screen (passed)
 
@@ -117,7 +118,8 @@ creation and last-push stamps rather than per-commit dates.
 | PyPI `pypi/noita/json`; search page | **404**; JS client challenge | no package; the search page is a challenge, not a result |
 | archive.org `"noita eye"`; `noita` | **0**; 158 items | streams and Finnish texts; no eye upload |
 | Software Heritage origin search `noita-eye`, `noita`, `noita-glyph`, `noita-cipher` | 16 / 49 / 2 / 1 origins | adds one body: `gitlab.com/vclavreul/noita-eye-solver`, **deleted upstream** but archived |
-| grep.app code search for the canonical digit string | **429** | refused; the only full-text code route tried |
+| Gitee `api/v5/search/repositories?q=noita` | 200, **`[]`** | no public Gitee repository named for Noita; the Chinese community's code is on GitHub/Bilibili |
+| grep.app code search for the canonical digit string (twice, 14:52 and 15:26) | **429** | refused; the only full-text code route tried |
 | searchcode.com API | **404** (endpoint retired) | no route |
 | Bitbucket repository search | **404** | no route |
 | DuckDuckGo HTML (one query, for the `Alias_Zed` handle) | CAPTCHA/anti-bot page | refused; not retried |
@@ -150,8 +152,8 @@ Ten items counted; four further readings are recorded as background in the limit
 | --- | --- | --- |
 | F2258-1 | S2258-1 (`Create_0.gml`): `enum EYE_POSITIONS { center = 0, up = 1, right = 2, down = 3, left = 4, newline = 5 }`, beside `enum MESSAGE_ID { E1, W1, E2, W2, E3, W3, E4, W4, E5 }` and a hard-coded constructor that pairs adjacent lines into trigrams; repository created 2021-03-23, committed 2021-03-25. | The record's earliest named trigram generator is Luucid's, dated **2021-04-22** (F2245-58; its repository was created 2021-04-14). This tool's committed code constructs trigrams about **four weeks earlier**, so the "trigram tooling" start date moves back; the numbering and the E1…E5 label order are already the ones the record uses. |
 | F2258-2 | S2258-1 (`scripts/drawUI/drawUI.gml`): "1 will trigger selective isolation of eye types", "2 will trigger Isolation Mode which blacks out non-repeating eyes (turns overlay mode on)", "0 will show summations of overlayed numbers"; objects `object_overlay_checker`, `object_trigram_checker`, `object_summation_checker/finisher` implement them. | Dates the overlay/repeat workflow to March 2021 in code, not just in later prose: a per-symbol overlay filter, a repeat highlighter and an addition view already coexist in one tool. The record treats these as community practice; this is an artefact with a date. |
-| F2258-3 | S2258-1 (`scripts/getNoteFromData/getNoteFromData.gml`): `case 0: return "C"; case 1: return "D"; case 2: return "E"; case 3: return "F"; case 4: return "G"; case 5: return " "` with "purple" note glyphs drawn at line breaks (`drawEyeMessage.gml`). | A **one-note-per-direction** mapping on a five-note scale, dated **2021-03-25** — five months before the July 2021 method folders in S2159-1 and a different mapping from any of the three that record describes. Music is therefore not a 2021-summer invention. |
-| F2258-4 | S2258-1 (`Create_0.gml`): the nine messages are stored as concatenated digit strings ending each line in `5`, e.g. `"2010132233040411302321143130330040240005"`, with no source, capture date or credit anywhere in the repository. | The corpus lineage (Xkeeper-style interleaved digits, `5` as line end) reaches a March 2021 tool with no citation, one more datapoint that the same transcription was circulating early and anonymously. It adds a *provenance* instance, not a new transcription. |
+| F2258-3 | S2258-1 (`scripts/getNoteFromData/getNoteFromData.gml`): `case 0: return "C"; case 1: return "D"; case 2: return "E"; case 3: return "F"; case 4: return "G"; case 5: return " "` with "purple" note glyphs drawn at line breaks (`drawEyeMessage.gml`). | A **one-note-per-direction** mapping on a five-note scale, dated **2021-03-25** — five months before the July 2021 method folders in S2159-1 and a different mapping from any of the three that record describes. The record's earliest *musical* idea is older, but it reads the trailer altar's arm marks (2020-12-15, F2245-15), not the eye messages; for the messages this is the earliest dated note mapping seen. |
+| F2258-4 | S2258-1 (`Create_0.gml`): the nine messages are stored as concatenated digit strings ending each line in `5`, e.g. `"2010132233040411302321143130330040240005"`, with no source, capture date or credit anywhere in the repository. | The corpus lineage (interleaved digits, `5` as line end) reaches a 2021-03-25 tool with **no** citation, while the same symbols already carry four named credits in the record (Ninji + FuryForged 2021-03-25, RotBC + ToboterXP, ngraham20, the decompile match; F2245-24). The repository was created two days before the founding document's date, so this is a fifth uncredited copy of the same format — a provenance instance, not a new transcription. |
 | F2258-5 | S2258-8 (tools directory, re-read): "GrandpaGameHacker#1172 : CheatEngine script gives player and eye coordinates (17-08-22)." The row links a Discord message, not code. | The record's dated coordinate route is the 2024-01-13 seed-based web tool (S2219-18); this entry puts memory-read eye coordinates **17 months earlier** (2022-08-17) and makes clear the coordinates were obtainable directly, not only by seed reconstruction. Nickname-only and login-walled, so it is a date, not a body. |
 | F2258-6 | S2258-2 (`notes/mäyrämestari help.txt`, 818 B): "You can also try asking @Alias_Zed#7140 who first came up with the idea." and "The idea is that you try to transform (rotate or mirror) enough trigrams so that they have the same orientation." | The normalised ("make them all point up") reading is the convention every tool in the record applies; this is the only text seen that names an originator, `@Alias_Zed`, relayed by a Discord correspondent in a file committed 2023-01/02. The record has never carried that name, so the convention's provenance is one step less anonymous. |
 | F2258-7 | S2258-2 (`src/scripts/data.ts`, `+page.svelte`): only `e1` and `w1` are present, and the live default view prints "Unique Values: 57" with a non-contiguous range list. | 57 is E1's per-message support as CodeWarrior0 prints it (F2245-43: "57, 57, 62, 61, 67, 65, 62, 68, 63"), so the tool's headline number is a per-panel count, not the corpus 83. Worth recording because a reader could mistake "Unique Values: 57" for a contradiction of the 83-value claim. |
@@ -161,14 +163,20 @@ Ten items counted; four further readings are recorded as background in the limit
 
 **Background, not counted.** (a) Chris Mzz's document argues the community numbering "does not satisfy a group structure"
 ("two rights don't make a left") and proposes `U∗U = R, U∗R = D, U∗D = L, U∗L = C` instead — a caution about reading the
-labels as a group, with no glyph consequence. (b) The same document, on its 3-D projection, reports that "positions 1 and
-2 of a trigram never hit both left or both down" and that four of 27 projected vectors are absent (`(−1,−1,−1)`,
-`(−1,−1,0)`, `(−1,−1,1)`, `(−1,1,−1)`) — this is the one testable remark, carried as I2258-1 rather than as a finding,
-because it is the author's own scan and was not re-checked here. (c) Five of the 56 repositories are forks of closed
+labels as a group, with no glyph consequence. (b) The same document, on its 3-D projection, reports that "the set of
+missing trigrams (the missing 42) is specific enough that positions 1 and 2 of a trigram never hit both left or both
+down" (the source hyphenates "po-sitions" across a line; quoted de-hyphenated) and that four of 27 projected vectors are
+absent (`(−1,−1,−1)`, `(−1,−1,0)`, `(−1,−1,1)`, `(−1,1,−1)`) — this is the one testable remark, carried as I2258-1
+rather than as a finding, because it is the author's own scan and was not re-checked here. (c) Five of the 56
+repositories are forks of closed
 bodies (`Lymm37/isomorph-viewer`, `LaytonGB/eyeGlyphs`), empty (`Gijo2468`, `otbshs`, `AnthonyP1992/1`) or an
 audio-project wiki with a stale description (`loganmcbroom`). (d) The 2024 "braille approach" is already in the record as
 a thread and as ThomasElvangMoeller's implementation (S2133-27, S2219); the deleted `pedro-la-goncalves` repositories are
-its GitHub-era remains and earn only a found-not-read row.
+its GitHub-era remains and earn only a found-not-read row. (e) The TheEyeRoom author's 2023 successor, `Silmat-Auki`
+(already credited), keeps the trigram grouping, a selection view and an isomorph view in Java
+(`scenes/TrigramView.java`, `scenes/IsomorphView.java`, `scenes/SelectionView.java`) but drops the 2021 music and
+summation features, so the 2021→2023 line is one of continuity in the overlay/trigram workflow, not of a maintained
+music reading.
 
 ## Ideas
 
