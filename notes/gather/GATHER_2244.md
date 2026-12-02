@@ -1,6 +1,6 @@
 # Step 2244 · What rotor, wheel and cylinder cryptanalysis establishes about repeated passages
 
-Gathering only. Lane 1, step 2244. Five sittings: the first started **2026-12-02 05:05:21 UTC** and
+Gathering only. Lane 1, step 2244. Six sittings: the first started **2026-12-02 05:05:21 UTC** and
 ended after 23 minutes of reading; the second ran **05:29:59–06:06 UTC** and read fifteen further
 documents plus unread sections of four already-credited ones; the third ran **06:06–06:36 UTC** and
 read eight further documents, all of them printed attacks on machines whose per-letter substitution
@@ -10,7 +10,11 @@ stepping and depth-only breaks are the closest published analogue to a long-peri
 fifth ran **06:42:22 to its own commit** and read one further document in about six minutes, Rehwald's
 73-page Kassel thesis
 implementing and attacking the M-138 strip cipher, which supplies the only *measured* ladder in the
-record for a periodic machine with a very large key space. The fourth sitting's stamps were written
+record for a periodic machine with a very large key space; the sixth sat 06:50:16–06:55 UTC and read
+one further paper, Lasry's ciphertext-only attack on the M-209's pins and lugs, which supplies the
+sharpest published lesson in the note about *assumption* rather than length: a 1,035-letter message
+that resisted two days of search fell in two hours once the operator's own rulebook version was
+corrected. The fourth sitting's stamps were written
 from memory rather than sampled and originally ran past its commit time; they are corrected in the
 clock table below, and the reading total is correspondingly lower than the earlier draft claimed.
 Nothing here is a test: no statistic, solver, simulation or
@@ -25,7 +29,7 @@ when the per-letter maps do not commute, and (d) the data, length and assumption
 needs — and which of those results survive the Eyes' 83 labels, noncommuting relabellings and
 eighteen relabelled windows.
 
-Five-line summary. I read forty-seven documents on rotor, wheel, cylinder and deck-state machines,
+Five-line summary. I read forty-eight documents on rotor, wheel, cylinder and deck-state machines,
 including Turing's two released papers on repetitions and Banburismus, the Bell Labs ciphertext-only
 attack on the Hagelin M-209, Rejewski's own permutation algebra, the modern SIGABA and Typex attacks,
 three accounts of the Luftwaffe's late-war attempts to make the plugboard change from letter to
@@ -91,10 +95,10 @@ challenge site — host did not resolve (000)". The host resolves, the page was 
 
 ## Sources
 
-Bodies were read 05:05–05:28, 05:30–06:06, 06:07–06:36, 06:32–06:41 and 06:43–06:52 UTC on
-2026-12-02. A body
+Bodies were read 05:05–05:28, 05:30–06:06, 06:07–06:36, 06:32–06:41, 06:43–06:50 and 06:50–06:55
+UTC on 2026-12-02. A body
 already credited by an earlier step is not re-counted as a new source; its genuinely new pages are
-marked "new pages". **Forty-seven distinct documents were read**; S2244-5 is listed but not counted
+marked "new pages". **Forty-eight distinct documents were read**; S2244-5 is listed but not counted
 because it could not be read, and S2244-34 is a body already credited by step 2132. S2244-48 covers
 two short challenge sheets counted as one document.
 
@@ -149,6 +153,7 @@ two short challenge sheets counted as one document.
 | S2244-47 | [G. Lasry, *Codebreaking T52* (slides, 2018)](https://scienceblogs.de/klausis-krypto-kolumne/files/2018/08/Lasry-Codebreaking-T52.pdf) | Modern T52 attacks: ciphertext-only statistical search for the XOR-wheel settings reduces 10²⁷ to 10¹⁸ and hillclimbs in minutes for T52a/b; a ten-letter crib recurses wheel by wheel in minutes for a/b, days for c/ca with a longer crib, and not at all for T52d; for T52d one guesses the first two wheels' stepping (2⁹·2⁹ ≈ 250,000) and needs thousands of computers × days. |
 | S2244-48 | [G. Lasry, *The T52 Sturgeon Challenge, Parts 4–5* (2019)](https://mysterytwister.org/media/challenges/pdf/mtc3-lasry-18-T52-05-en.pdf) | Part 4 gives the wheel settings and a ~700-symbol ciphertext; Part 5 gives ten in-depth ciphertexts of 100 symbols each with the settings unknown. The data profile — 1,000 symbols total, ten messages in depth — is the closest published analogue to the Eyes' total length. |
 | S2244-49 | [N. Rehwald, *Implementierung und Kryptoanalyse der M-138 in CrypTool 2.0* (BSc thesis, Kassel, 29 Apr 2015)](https://cryptool.org/media/publications/theses/BA_Rehwald.pdf) | A complete implementation and measurement of the three attacks on a period-25 strip device: the key space 100!/75!·25 ≈ 2^166, Shannon unicity 166/3.2 ≈ 52 characters, the known-plaintext set intersection across a period, the hillclimb scored by tri/quadgrams and then unigrams, and a measured ladder for unique key (≈90 characters) and ciphertext-only success (50% at ≈180). |
+| S2244-50 | [G. Lasry, N. Kopal and A. Wacker, *Ciphertext-Only Cryptanalysis of Hagelin M-209 Pins and Lugs* (Cryptologia 40(3), 2016; cryptome preprint copy)](https://cryptome.wikileaks.org/2015/12/Hagelin-M-209-Ciphertext-Pins-Lugs.pdf) | A four-stage hillclimb (stages 1–2 Sullivan's divide-and-conquer) recovering pins *and* lugs from ciphertext only at 750 letters, against 2,000–2,500 for earlier methods; 12 lug overlaps cut success by about ten points (49% against 59% at 1,250 letters); the 1,035-letter Barker exercise that failed for two days under the 1944 operating rules and solved in two hours under the 1942 ones; and the work-factor split, with pin changes dominating and lug changes under 10% of the search. |
 
 ## Information
 
@@ -159,7 +164,8 @@ rows were merged into their neighbours and their IDs retired — F2244-1 into -2
 -8 into -7, -15 into -14, -20 and -21 into -17, and -25 into -24. The fourth sitting added two new
 rows (F2244-34, -35) and held the cap at twenty-five by merging -3 into -2 and -19 into -18. The fifth
 sitting added no new row: its facts went into F2244-32, which is now the M-138 row as well as the
-cylinder row. Nothing
+cylinder row. The sixth sitting also adds no row: its three facts join F2244-17, which is now the
+length-ladder row for the pin-and-lug machine as well. Nothing
 was dropped; the count is held at the cap by merging, not by discarding.
 
 | ID | Source | Point |
@@ -174,7 +180,7 @@ was dropped; the count is held at the cap by merging, not by discarding.
 | F2244-13 | S2244-1, -11, -34 | Recovering the *wiring* was a separate problem and needed extra data: the six-equation set "with three unknown permutations S, N, Q" is not known to be solvable from traffic alone, but becomes solvable with messages from two days of the same drum setting — a pair to be expected "in several hundred days" — and in fact the French key tables supplied S. The day's characteristics identify such pairs but do not guarantee them. Every modern model states the same premise: Antuori's CP model "assumes that the rotors and their order are known". |
 | F2244-14 | S2244-31, -11, -34 | With a 12-letter crib over all 17,576 rotor positions, plain CP solves 69% within an hour and singleton arc consistency 99% in about 15 minutes average; every rotor position is still explored, and the whole thing must be repeated for each of the 60 rotor orders. The number of stops and solutions depends sharply on the menu's cycle count, not just its size. The Polish ciphertext-only attack needed no crib but did need many messages carrying *known repeated plaintext at known positions* (the doubled indicator, xyzxyz) and it used fixed points of composed permutations ("females"): Zygalski's probability of at least one fixed point is 0.4118, "about a dozen messages" are usually needed, and the method fails if the middle rotor turns over inside the prefix; Lasry's table gives 55–137 indicators for 11 females against 8–12 for the modern re-derivation, which scores candidate plugboards on the xyzxyz form and needs no females. |
 | F2244-16 | S2244-19, -21, -11 | Morris's known-plaintext reconstruction of the M-209 settings works from about 75 characters (partial solutions from 50); the method averages the derived displacement for each pin over the positions where that wheel's pin recurs, discarding positions where the modulo-26 wrap makes the value ambiguous. |
-| F2244-17 | S2244-20, -11, -19, -27, -32, -30 | The Bell Labs ciphertext-only attack needs 300–450 words: at 1,750 characters 13% were readable, at 2,250 73% perfect, at 2,500 83%, at 2,750 100%; it segregates each wheel's pins into two classes by an eigenvector and then identifies 64 alphabets of about 32 letters each. Lasry's re-simulation puts the same algorithm at 1,250–1,500 characters, and his own COA at 500–550 (about an hour at 750 and 10–20 hours at 500 on a 10-core PC). The published ladder otherwise runs Barker 2,000–4,000 letters, Beker–Piper 2,500, Sullivan 2,500, and about 50 for known plaintext (pointer: F2134-18). Even SIGABA, unbroken in the war, now falls "in less than 24 hours" on a PC (Lasry 2023, per the museum; length and crib not stated there) — and the learned-decryption result is *not* a key recovery: one fixed machine is learned from at least a million plaintext/ciphertext pairs and days of GPU time to 96–97% character accuracy, while keyphrase recovery is demonstrated for Vigenère and autokey only. |
+| F2244-17 | S2244-20, -11, -19, -27, -32, -30 | The Bell Labs ciphertext-only attack needs 300–450 words: at 1,750 characters 13% were readable, at 2,250 73% perfect, at 2,500 83%, at 2,750 100%; it segregates each wheel's pins into two classes by an eigenvector and then identifies 64 alphabets of about 32 letters each. Lasry's re-simulation puts the same algorithm at 1,250–1,500 characters, and his own COA at 500–550 (about an hour at 750 and 10–20 hours at 500 on a 10-core PC). The full-key variant of his own method (S2244-50) is the only measurement in the note that separates *pins* from *lugs*: recovering both from ciphertext alone works at 750 letters against 2,000–2,500 for the earlier methods, but the lug overlaps are what carry the security — at 1,250 letters success falls from 59% to 49% when the key has 12 overlaps instead of 2 — and the work factor is spent almost entirely on pin changes (lug changes are under 10% of the search). The same paper records the strongest datum in the note on *framing*: a 1,035-letter Barker exercise, with six lug overlaps, resisted two days of the identical program run under the 1944 operating rules and solved in two hours under the 1942 rules. The published ladder otherwise runs Barker 2,000–4,000 letters, Beker–Piper 2,500, Sullivan 2,500, and about 50 for known plaintext (pointer: F2134-18). Even SIGABA, unbroken in the war, now falls "in less than 24 hours" on a PC (Lasry 2023, per the museum; length and crib not stated there) — and the learned-decryption result is *not* a key recovery: one fixed machine is learned from at least a million plaintext/ciphertext pairs and days of GPU time to 96–97% character accuracy, while keyphrase recovery is demonstrated for Vigenère and autokey only. |
 | F2244-18 | S2244-19, -21 | The M-209's standard in-depth attack subtracts two messages, removes the slide difference, complements, and finishes with probable words; IC is the practical way to *find* depths by superimposing messages at every shift. A second attack needs two messages with the same *plaintext* but different keys: differencing at widths 26, 25, 23, 21, 19 and 17 cancels the wheels one at a time, identical fifth differences prove the plaintexts are equal, and the kick patterns are then reconstructed; it requires that the double-lug effect be absent. |
 | F2244-22 | S2244-6..-10, -11 | Chaocipher permutes both alphabets after every letter as a function of the letter just enciphered, so "the system does not generate isomorphs": Exhibit 1 is 13,615 characters with 100 repetitions of one sentence and "no readily discernible cyclic repetition". A hit cannot occur at distance < 7 (proved by shortest cycle on 26 states), and observed hits peak at 13 and 26. |
 | F2244-23 | S2244-10, -11, -4 | Chaocipher/Solitaire data requirements: single-message known plaintext 50–100 characters; in-depth known plaintext ≥10 (classic) or ≥20 (extended) messages; in-depth ciphertext-only 60–80 or 400–800 messages. The in-depth known-plaintext attack is the sharpest published result for a non-commuting machine: messages "as short as 10 characters each", ten of them, with the scoring weighted 1000/i towards the first n = 10 positions, succeed with 100% probability at a work factor of 10⁵–10⁷ decryptions (200,000/s). Divide and conquer works because the read alphabet is pure gauge and scores the first n = 8 characters (n > 12 does not converge). Solitaire's update is not injective, its adjacent-equality bias is 0.0444 against 1/26, and a 10,000-character comparison separates 444 from 385 repeats. |
@@ -515,7 +521,23 @@ scoring attack (F2244-14) shows how much a better statistic buys. The Eyes' sche
 or three letters, not twenty, and their eighteen windows are fixed in number, not extendable by
 collecting more traffic.
 
-A second arithmetic comparison: at 83 labels the per-position evidence is *stronger* than Enigma's,
+The sharpest lesson of the sixth sitting is that length is not the only budget (F2244-17, primary
+S2244-50). Lasry's own program ran for two days on a 1,035-letter ciphertext and failed, then read it
+in two hours when the operating rules were switched from the 1944 to the 1942 edition of the same
+device's instructions: same ciphertext, same algorithm, same length, a different *key-schedule
+assumption*. Nothing in the record's failed screens is a measurement against a wrong framing of that
+kind, because no screen has yet been run under two framings of the same family and compared. For the
+Eyes this is the exact analogue of the unresolved framing questions — where the marker and reset sit,
+whether the eighteen c_windows share one state, whether the eight distinct c0 bytes are nonces — and
+it means a screen that fails under one framing carries no information about the family until the
+framing itself has been varied at fixed everything else. The same paper adds a design caution that
+points the other way: the M-209's *security* came from lug overlaps, a structural complication that
+costs the attacker only about fourteen points of success and would look like noise in a single run,
+which is why single-run failure rates in this literature are reported over 100 trials per length and
+never as one attempt.
+
+A second arithmetic comparison: at 83 labels the per-position evidence is *stronger* than
+Enigma's,
 not weaker. A wrong alignment agrees with probability 1/83 = 0.01205; a right one with β = Σp² ≈ 0.062
 using Turing's own 1,000-letter count, a factor of 5.16 or 0.712 bans (14.25 half-decibans) per
 position, against Enigma's 26/17 = 3.69 half-decibans. Over a 25-character window that is ~18 bans.
@@ -532,8 +554,8 @@ wiring or a crib.
 ## Ideas
 
 None run. Each names a prediction about the published glyphs and a rough cost. I2244-1..-5 are from
-the first sitting, -6..-11 from the second, -12..-14 from the third, -15..-16 from the fourth, and -17
-from the fifth.
+the first sitting, -6..-11 from the second, -12..-14 from the third, -15..-16 from the fourth, -17
+from the fifth, and -18 from the sixth.
 
 | ID | Idea | Prediction (on the published glyphs) | Cost |
 | --- | --- | --- | --- |
@@ -554,6 +576,7 @@ from the fifth.
 | I2244-15 | **Bit-structure audit of the 83 labels.** Ask whether the published labels or glyph forms carry any stable partition — stroke count, symmetry class, ring position, knot count — that every one of the eighteen relabellings preserves, the way Baudot weight class survives a T52 bit-permutation (F2244-34). | Prediction: no partition survives all eighteen relabellings except the equality partition; any apparent class will be an artefact of the window selection or of one window. If a partition does survive, it becomes a candidate invariant that every depth attack can use and the T52 generatrix method transfers. | 1–2 h |
 | I2244-16 | **Depth-2 uniqueness arithmetic.** For a generic 83-label state machine, count the absolute drivers consistent with one window of length L under its observed relative map, and compare with the T52 depth ladder (depth 4 → 20% unique, depth 7–8 workable; F2244-34). | Prediction: the window fixes the relative map and leaves the absolute driver free at roughly 83! / (83−L)! or more, never one; a joint depth of four at the *same positions* would shrink this, but the corpus has only pairwise windows, so the T52 depth-4 threshold is not reachable by adding bodies. | 1 h |
 | I2244-17 | **Audit the no-double rule as a filter rather than as evidence.** Compute exactly what the ban on adjacent equal outputs is worth as a scoring factor at 83 labels (log₂(83/82) = 0.0175 bans per position, against Enigma's 0.0566), and check whether any record screen has used a no-double match as a discriminator between candidate readings rather than as a consistency check. | Prediction: no discrimination at all, because the ban is a property of the ciphertext pattern and every candidate reading that shares the pattern inherits it; any screen crediting a no-double match with evidence has credited noise. The output is a one-line correction to how the record states fact 11. | 30 min |
+| I2244-18 | **Framing-version sweep on one already-failed family.** Take the one bounded screen the record rates as closest to a real test (a deck-step crib screen with the openings fixed), and re-run it unchanged under, say, four plausible framings of the same family — marker offset 0 or 1, reset before or after the marker, the eight distinct c0 bytes shared or independent — reporting the pass/fail vector rather than a single number, as the M-209 paper's two-day/two-hour swing says one framing's failure means nothing (F2244-17, primary S2244-50). | If the family is genuinely outside the model, all four framings fail identically and the screen's negative is worth something. If the vector is mixed, the record's negative for that family is an artefact and the correct statement is "failed under one framing". Prediction for the published glyphs: at least one mixed vector, since the record has never varied a framing at fixed inputs. | 2–3 h |
 
 ## Found, not read
 
@@ -582,12 +605,6 @@ Collected but not read; these are **not** counted as sources.
   describe it and both note its limits.
 - **Stamp and Chan 2007**, *Correlation attacks on SIGABA*, and **Stamp and Low 2007** (Springer book
   chapters). Publisher paywall; the 2^86.7 / 2^84.5 figures reached this note only through S2244-41.
-- **Rehwald 2015**, *Implementation and Cryptanalysis of the M-138* (CrypTool 2, Kassel). Cited by
-  S2244-44 as the prior 100-character result; not fetched (the abstract already gives the figure).
-- **Lasry 2023**, *Cryptanalysis of SIGABA*, Cryptologia. Paywalled; the only figure used is the
-  museum's "<24 hours on a high-end PC" (S2244-32). Lasry's own 2017 MITM (S2244-41) is the accessible
-  paper on the same machine.
-
 ## Clock and effort
 
 | Stamp (UTC) | Event |
@@ -619,9 +636,12 @@ Collected but not read; these are **not** counted as sources.
 | 06:42:22 | fifth sitting begins; re-reads the note, receipts, `git log -3` and the lane's not-yet-visited list (`~/eyeloop/RESEARCH_STATE.md`) |
 | 06:43–06:48 | Rehwald, *Implementierung und Kryptoanalyse der M-138* (73 pp): §3.3 key space, §3.4 unicity, §4 weaknesses and the three attacks, §7 measurements and the four MysteryTwister challenges |
 | 06:52–commit | note additions (S2244-49, F2244-32 merged, three analysis paragraphs, I2244-17, I2244-11 amendment), clock correction, receipts, checks, commit and push — the commit's own timestamp is the measured end of this sitting |
+| 06:50:16 | sixth sitting begins; re-reads the note tail, receipts and `git log -3`; confirms the named remaining places are still gated |
+| 06:50–06:52 | Lasry–Kopal–Wacker, *Ciphertext-only cryptanalysis of Hagelin M-209 pins and lugs* (cryptome preprint, 29 pp): abstract, §5.1 success against length, §5.2 work factor, §5.3 the Barker exercises, conclusion |
+| 06:52–06:57 | note additions (S2244-50, F2244-17 extended, one analysis paragraph on framing, I2244-18), receipts, checks, commit and push |
 
 Reading: about **23 minutes** in the first sitting, **37** in the second, **27** in the third, **8** in
-the fourth and **6** in the fifth, **~101 minutes** by the `date -u` samples — nine short of the
+the fourth, **6** in the fifth and **3** in the sixth, **~104 minutes** by the `date -u` samples — six short of the
 110-minute floor, recorded rather than padded. The fourth sitting is the one corrected here: its
 original stamps ran to 06:55 although its own commit is 06:41:48, so its reading is 8 minutes and not
 the 18 the earlier draft counted, which also brings the total down from 105 to 101. The shortfall has
@@ -632,7 +652,8 @@ maritime.org ECM Mark II page served navigation boilerplate only and the Crypto 
 stub, so neither is counted; the remaining unread pages of every fetched body treat other systems or
 are OCR-mangled tables; and the fifth sitting spent its first minute re-reading this note and the
 receipts, which is not counted as reading. Writing and correction: about 45 minutes after the first
-sitting, 40 after the second, 25 after the third, 4 after the fourth and 5 after the fifth, ~119 in
+sitting, 40 after the second, 25 after the third, 4 after the fourth, 5 after the fifth and 7 after
+the sixth, ~126 in
 total.
 
 Nothing was run on the Eyes: no statistic, no solver, no simulation, no fit, no glyph work, no family

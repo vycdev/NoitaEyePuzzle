@@ -278,3 +278,16 @@ Bodies were deleted after reading; the hashes are in `SOURCES.csv`.
   challenge failed with trigram/quadgram scoring and only fell after unigram frequencies were added and
   1,000 restarts were run at the offset the first pass suggested; the 75-character challenge was not
   solved.
+
+## Sitting 6 — Lasry, Kopal and Wacker, M-209 pins and lugs (S2244-50)
+
+- "messages as short as 750 letters, compared to 2 000− 2 500 letters with prior methods"; four-stage
+  hillclimb, stages 1–2 Sullivan's divide-and-conquer; solved several M-209 challenges and the final
+  exercises in Barker's 1977 book.
+- Security split: "using messages shorter than 750 letters, and at least 6 lug overlaps, significantly
+  increases the security"; at 1,250 letters 12 overlaps give 49% against 59% for 2 overlaps. Work
+  factor: pin changes dominate stages 1–2; lug changes are "less than 10% of the key" changes.
+- The framing datum: two longer Barker cryptograms, program run for "two days, without success" under
+  the 1944 operating rules; "changing the settings of the program to instead apply the rules from the
+  1942 version, a solution was produced in two hours, for the first message (with 1035 letters)", which
+  had six lug overlaps; the remaining three then fell from known lug settings.
