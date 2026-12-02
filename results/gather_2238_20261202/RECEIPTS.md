@@ -96,3 +96,46 @@ the real ones to the minute and the earlier figures are withdrawn. No quotation,
 Generated scratch (`results/gather_2238_20261202/generated/`, 2.6 MB of caption JSON, three text conversions,
 one PDF and its text dump) was deleted after the quotations were copied into the note. Nothing was kept except
 the four hashes above.
+
+## Third sitting (continuation 2, 01:28 onward)
+
+Read first: the note, this file, `git log -3` and `~/eyeloop/RESEARCH_STATE.md`; nothing already listed was
+re-read. Eight further maker bodies or transcripts were then fetched and swept end to end. No Eye input was
+read or hashed; no glyph counted; nothing fitted; no audio downloaded, transcribed or played; no test run.
+
+| Source | URL | HTTP | bytes / lines | sha256 (first 16) |
+| --- | --- | --- | --- | --- |
+| S2238-23 | https://www.gamedeveloper.com/design/environmental-station-alpha-post-release-thoughts (body text) | 200 | 21,099 chars, 73 paragraphs | (page text; no caption hash) |
+| S2238-24 | https://www.youtube.com/watch?v=v7ICYHL5MD4 (auto `en-orig`) | 200 | 1,012,878 B, 1,291 lines to 3,233.06 s | `3d9c93fbb7569d97` |
+| S2238-25 | https://www.youtube.com/watch?v=Jf5O8S5GiOo (auto `en-orig`) | 200 | 873,477 B, 1,627 lines to 3,817.24 s | `0505f69d5e49d574` |
+| S2238-26 | https://www.youtube.com/watch?v=9DCNdCmZrwM (auto `en-orig`) | 200 | 528,277 B, 701 lines to 1,741.59 s | `15b58a0d6f4b6ed1` |
+| S2238-27 | https://www.youtube.com/watch?v=WTzMzutwttQ (auto `en-orig`) | 200 | 895,357 B, 1,143 lines to 3,412.47 s | `6eec35cd00c71cb3` |
+| S2238-28 | https://www.youtube.com/watch?v=spREiS0e6W4 (auto `en-orig`) | 200 | 196,985 B, 291 lines | `d54ddca53dce006a` |
+| S2238-28 | https://www.youtube.com/watch?v=Vd_-4lp7hZk (auto `en-orig`) | 200 | 456,200 B, 587 lines | `d952f9ce3d177583` |
+| S2238-28 | https://www.youtube.com/watch?v=7DiarkNDI4g (auto `en-orig`) | 200 | 431,478 B, 813 lines | `80c801b97fa7e675` |
+| S2238-29 | https://zencastr.com/z/1skOmSFP (public transcript) | 200 | 104,493 chars | (page text; no caption hash) |
+| S2238-30 | https://www.youtube.com/watch?v=7LU0h2mJEtc (IGF/GDCA 2020 ceremony) | 200 | indexed transcript | (ceremony page) |
+| S2238-30 | Wayback EGX 2019 landing (2019-10-18) and PAX West 2019 schedule (2019-08-17) | 200 | 11,645 / 94,341 chars | (page text) |
+| S2238-30 | Nordic Game 2019 printed programme (docslib copy) | 200 | 35,998 chars | (page text) |
+
+Dated negatives from this sitting, each a fetched page rather than an assumption:
+
+- **EGX 2019** landing page (2019-10-18 capture): no Noita session named; the Wayback index has no capture of
+  the 2019 developer-sessions page.
+- **PAX West 2019** schedule (2019-08-17 capture): 0 occurrences of "Noita" or "Nolla".
+- **Nordic Game 2019** printed programme: 0 occurrences of "Noita".
+- **IGF/GDCA 2020** ceremony: Teikari's Baba Is You acceptance speech only; Noita was a Best Technology
+  nominee, so there is no Noita speech.
+- **Roguelike Celebration / Noita Summit**: the Summit channel's only maker body remains the April 2021 Q&A
+  already read (S2238-10); the 2023 Vappu archive has no maker voice (F2238-16).
+- **Noita's own channel**: 32 videos, no launch or anniversary stream; the only maker-talk inventory in the
+  record is Purho's own line that he gave two Noita talks (GDC 2019 and Fantastic Arcade), both read.
+
+Reading time: about **24 minutes** in this sitting (01:28:13 → the close in `CHECKPOINTS.md`), of which roughly
+18 are reading and checking; the rest is the overlap audit against `DEV_STATEMENTS`, `GATHER_2213` and
+`GATHER_2222`, which demoted the ESA essay and the 2024 podcast from "new" to "already held". Whole step:
+about **57 minutes**, not the 120-minute floor. The reason is the finite record, stated in the note; no
+padding was added and no test was run.
+
+Generated scratch (`results/gather_2238_20261202/generated/`, about 4.4 MB of caption JSON plus text
+conversions) was deleted after the quotations and hashes above were copied out.

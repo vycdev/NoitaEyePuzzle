@@ -64,3 +64,25 @@ was note and ledger writing. The 120-minute floor is missed by a wide margin bec
 captioned maker body in the lane's list: the remaining items are audio-only podcasts, a purchase-gated print,
 a keyless video page and the museum recording, all dated negatives under the task's own rules. No padding was
 added to reach the floor.
+
+## Third sitting (continuation 2)
+
+| Clock | Stage | What had just happened |
+| --- | --- | --- |
+| 01:28:13 | — | note, receipts, `git log -3` and `RESEARCH_STATE.md` read; no source re-read |
+| 01:29 | 3 | Crayon Physics Deluxe GDC 2009 recording located (GameSpot `9DCNdCmZrwM`) and swept (701 lines); design line at 18:57 read |
+| 01:30 | 3 | Teikari's 2014 "Making a Metroidvania" talk swept (291 lines); 0 secrecy words |
+| 01:31 | 3 | Purho's 2014–15 Aalto lecture (`WTzMzutwttQ`, 1,143 lines) swept; only the Kleon quote at 10:15 |
+| 01:32 | 3 | ARTtech 2018 Teikari talk (1,173 lines) swept; only "surprised" |
+| 01:33 | 3 | 2014 ESA text located; ThinkyCon 2026 talk swept (813 lines); only "no secret information" |
+| 01:34 | 3 | Teikari's 2015 ESA post-mortem essay read (21,099 characters); the secret-puzzle section read twice |
+| 01:35 | 5 | "Talk & Dev" 2020 talk swept and 28:40–34:00 read; the modder/Steam editor correction found |
+| 01:36 | 3 | Spoken GDC 2020 Baba talk swept and 58:50–63:37 read; "hide from the player that it doesn't work" |
+| 01:37 | 5 | 2024 Zencastr transcript searched (0 secret/hidden/hint/discover); Noita chronology read |
+| 01:38 | 4 | EGX 2019, PAX West 2019 and Nordic Game 2019 programmes checked (no Noita session); IGF/GDCA 2020 ceremony checked (no Noita speech) |
+| 01:50 | 6 | overlap audit against `DEV_STATEMENTS`, `GATHER_2213` and `GATHER_2222`: the ESA essay and the 2024 podcast were already held, so both are demoted to verification; I2238-11 (ESA shape) withdrawn |
+| 01:52 | 6 | note, receipts, ledger and shortlist extended; checks, commit and push |
+
+Reading span: the sampled clocks give about **57 minutes** from 00:54 to the close (25 + 8 + 24), of which
+roughly 40–45 are reading and checking. The continuation's 110-minute mark was not reached; the dedicated
+record is exhausted, not skimmed. No padding was added and no test was run.

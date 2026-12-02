@@ -25,6 +25,13 @@ Twenty-four untested ideas from the gathering notes, ranked by a judgment of pla
 - [I2238-10](gather/GATHER_2238.md#ideas) **Date the silence.** The dedicated GDC 2019 Noita talk has no
   secrecy vocabulary, so if the panels were never part of the told design story they should enter in a patch
   whose public copy is about something else. About 2 hours of index work over notes already read.
+- [I2238-11](gather/GATHER_2238.md#ideas) **Look for the players' instructions, not the makers'.** The 2020
+  talk says modders found the hidden Baba editor and documented it on Steam, so a community-authored
+  procedure that predates the cipher work would fit the pattern. About 1 hour, index only.
+  *Correction to the addendum's first item:* the 2020 talk weakens I2238-1's premise that the maker planted
+  the directions; the hiding was his, the documentation was the community's. A drafted "match the ESA shape"
+  idea was withdrawn on review because F2213-16 and I2213-2 already hold the ease-of-entry and receipt
+  arguments, so it would repeat step 2213.
 - [I2238-3](gather/GATHER_2238.md#ideas) **Enumerate 2022–2026 maker talks.** An unrelated Nordic Game Jam
   2025 talk by Teikari appears in no lane-1 note; the same channels may hold other unread appearances, and any
   Noita remark in them would be the first post-1.0 spoken body. About 2 hours.

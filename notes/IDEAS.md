@@ -9,16 +9,21 @@ Nordic Game Jam 2025 talks, his free GDC 2020 slide deck, and design talks by Pu
 2012 — and no talk anywhere names the eyes, a glyph alphabet, a cipher or a date by which a secret should be
 found. The nearest sentence is the already-held Aalto line about "one thing that I don't think even has been
 discovered yet", which names nothing; the word after it is chainsaws. What is new is a **policy**: in 2019
-Teikari described shipping an unannounced level editor whose only instructions sat where you had to "look
-around a bit", and in 2022 he said he wanted secret content and that "how would the secret content be
+Teikari described shipping an unannounced level editor whose enablement instructions were findable if you
+"look around a bit" on Steam, and in 2022 he said he wanted secret content and that "how would the secret content be
 accessed … was a very big design question that took me a long time to answer", so the access route is designed
 as carefully as the secret and never named in public. Two cautions came with it: Purho's dedicated Noita design
 talk contains no secrecy vocabulary at all and locates discovery in emergent physics ("you found something that
 the designers don't know"), while warning that players "attribute more to the emergent system than actually
 might even be in there"; and in 2023 Teikari said he removes only tasteless fan content, never fan canon, so
-maker silence about a theory is not assent. No readable text appeared and nothing was tested; the next cheap
-move in this lane is to look for an access-shaped route — a place, object or condition — rather than another
-key, which is what the makers' own design statements predict.
+maker silence about a theory is not assent. The last sitting corrected the editor story, because the 2020
+talk says modders found the hidden debug editor and documented it on Steam, so the makers hide a feature and
+leave the route to the community rather than planting directions; it also re-read Teikari's 2015 ESA
+post-mortem, only to find that its "easy entry, obtuse interior, reworked hints" account is already in the
+register at F2213-16, so that is a confirmation and not new credit.
+No readable text appeared and nothing was tested; the next cheap move in this lane is to look for a visible
+entry and a community-authored procedure — a place, object or condition — rather than another key, which is
+what the makers' own design statements now predict.
 Detail, quotations and the reading clock: [GATHER_2238](gather/GATHER_2238.md).
 
 | ID | Hypothesis | Prediction for the published structure | Rough cost | Status |
@@ -33,6 +38,7 @@ Detail, quotations and the reading clock: [GATHER_2238](gather/GATHER_2238.md).
 | I2238-8 | Teikari's 2022 "how would the secret content be accessed was a very big design question" implies the eyes have a designed access route — a place, object or condition — rather than a cipher broken in place. | A search of shipped strings and entity names near the panel site should return a short list of access-shaped objects (gate, trigger, one-use key); a genuine route should be a location and condition, not a key or alphabet. Nothing instruction-shaped anywhere weakens the transfer of the policy to Noita. | 2 h, text only; shipped data needs the owner's approval | unrun |
 | I2238-9 | Purho's "players attribute more to the emergent system than actually might even be in there" predicts that coherent community readings are partly projected onto a generated artefact. | If the panels are an easter-egg object rather than a message, their symbol statistics should look procedural (repeated motifs, generator-shaped frequencies) when compared with the game's other decorative glyph sets; a designed near-flat histogram would argue the opposite. | 3 h; needs one other glyph set from shipped data | unrun |
 | I2238-10 | The absence of any secret in Purho's GDC 2019 Noita talk, four months after the eyes were in the build, means the panels were never part of the told design story. | If so, the panels appear in build chronology with no accompanying note, feature line or talk mention, inside a patch whose public copy is about something else; any maker sentence dating them to a named feature refutes it. | 2 h; index work over notes already read | unrun |
+| I2238-11 | The hidden Baba editor's route was found by modders and documented on Steam, so the relevant instruction for the eyes may be community-authored. | A guide, wiki page or forum post that predates the cipher work and describes a procedure at the site (where to stand, what to carry, what to do) would fit; every instruction-shaped text being post-hoc cipher theorising means the pattern does not apply. | 1 h; index only | unrun |
 
 <!-- End folded step2238 -->
 
