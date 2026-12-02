@@ -23,7 +23,7 @@ the single best next agent-only task is to audit the one documented case of an u
 instantiated on a memorised text (the Carolingian Psalter in Tironian notes) against the record's declared
 facts.
 
-The full source, information and idea tables are in `notes/gather/GATHER_2263.md` (39 sources, 196
+The full source, information and idea tables are in `notes/gather/GATHER_2263.md` (39 sources, 200
 information items, 24 ideas). Lane 1 owns `notes/IDEAS.md`; the rows below are the ideas only.
 
 | # | Idea | Hypothesis (one line) | Prediction about the published glyphs | Test | Result |

@@ -149,6 +149,14 @@ German and French derived systems (Gabelsberger 1834, Astier 1826) and a measure
   very often and are predictable from the context"** (F2263-181). Abbreviation density is therefore a local
   measure of redundancy, not a constant of the script.
 
+* **The primitive set is required to stay small, and compression is ranked.** Martí's chapter of design
+  rules says plainly that "los signos sean pocos y fáciles de executar, para que no tenga que trabajar
+  demasiado la memoria" (F2263-200), and forbids suppression signs that cost clarity (F2263-199);
+  Gabelsberger forbids compression of root syllables because "von der Klarheit ihrer Bezeichnung hängt
+  hauptsächlich … das Lesen" while allowing bolder cuts elsewhere, and demands that particles be joined so
+  that word boundaries disappear (F2263-197, -198). No body read asks the reader to learn a large set of
+  unrelated primitives; the large numbers always come from combinations of a small table.
+
 Two further points bear on how such a set is read. First, **the separation between two values can be a single
 axial difference and nothing else**: Mason's *r* and *s* "differs nothing in shape", told apart only because
 *s* is "cast upwards" and *r* "drawn downwards" (F2263-140); the Latin nota separated *non* from *nec* by
@@ -421,6 +429,10 @@ One point per row; quotes are given in the language read, trimmed to the clause 
 | F2263-194 | S2263-31, ch. VII | Contractions are rarer in vernacular texts than in Latin, because "a system suited to the inflections and terminations of this language could not be well adapted" to another. | Independent corroboration of Martí's refusal to transfer an inventory between languages (F2263-168). |
 | F2263-195 | S2263-38, §4.5 | The sequences abbreviated are mostly word-specific — *konungr*, *fyrir*, *hann*, *sagði*, *honum*, and name-forms like *Alexander* — so "the use of abbreviations is to a great extent generally lexically determined … triggered by frequent words", with abbreviated nasals *n* and *m* the main genuinely graphemic exception. | The attachment level is empirical: these signs hang on *words*, not on letters. |
 | F2263-196 | S2263-38, §4.4 | The authors' explanation for the poetry result: "The scribes may have looked upon the abbreviations as limiting the readability somewhat, thus not to be used excessively in words that are difficult to interpret in the first place." | Compression is rationed against the reader's existing difficulty — a stated editorial judgement, not a mechanical rule. |
+| F2263-197 | S2263-24, §42 | The ranked principle: at syllables carrying the word's main meaning — "an den Wurzel- und Stamm-Sylben" — least may be changed, "weil von der Klarheit ihrer Bezeichnung hauptsächlich das richtige und zuversichtliche Lesen der Schrift abhängt", while all other syllables "gestatten eine um so kühnere Verkürzung" the more they belong to form and relation only. | Compression is licensed by semantic rank: roots protected, inflections sacrificed. |
+| F2263-198 | S2263-24, §43 | Because contraction is the system's principle, particles that orthography separates are written joined: what "in der Idee zunächst berührt" should be joined on paper too, and German is said to be exceptionally rich in such determining particles. | The unit of writing shifts from the word to the semantic phrase, so word boundaries stop being given. |
+| F2263-199 | S2263-35, ch. 1 §§3–5 | The real-time constraint stated: a single line must indicate the sound "positivamente, y sin que quede duda alguna … en el mismo tiempo en que se pronuncia"; signs must be "muy sencillos" because "la complicación de aquellas es incompatible con la velocidad"; and suppression signs must not cost clarity — "si de este ahorro nace la confusion al tiempo de descifrar … en vez de ser útiles serán perjudiciales". | A suppression licence granted only where reading survives: the same balance as Gregg's "jog" and Taylor's dots. |
+| F2263-200 | S2263-35, ch. 1 §6 | "Es muy importante también que los signos sean pocos y fáciles de executar, para que no tenga que trabajar demasiado la memoria para retenerlos." | An explicit requirement that the *primitive* inventory be small, from a designer with a working system in print. |
 
 ## Ideas
 
