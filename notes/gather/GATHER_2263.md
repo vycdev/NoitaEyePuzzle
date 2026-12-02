@@ -6,7 +6,7 @@ five reached.
 
 **Five-line summary.**
 
-1. Forty-eight bodies were read across twelve traditions — Roman *notae tironianae* and their
+1. Fifty-one bodies were read across twelve traditions — Roman *notae tironianae* and their
    Carolingian *Commentarii*, medieval Latin abbreviation, Roman legal and critical sigla, the English
    rule-builders Willis (1602), Mason (1672), Shelton (1647), Byrom (1767) and Taylor (1786), Gurney's
    1795 *Brachygraphy*, Pitman (1884, 1919) and Gregg (1916), Gabelsberger's German *Redezeichenkunst*
@@ -18,7 +18,9 @@ five reached.
    Old Norse rates; Lelu 2007) plus Muzerelle 2006, Steinová 2015 and Cury 2013. The third sitting adds a
    legal-hand reading primer (Wright 1776), a Greek-papyrus palaeography (Kenyon 1899), the 1911
    *Britannica* survey, Gregg's own teacher guide, and two machine-reading studies (Weimer 2025;
-   Heil & Nauwerck 2024).
+   Heil & Nauwerck 2024). The fourth sitting adds three bodies — Guénin's history of the Tironian notes
+   (1908), a Canadian Duployé manual (1905) and Chatelain's edition of a complete Mass written only in
+   notes (1901) — for fifty-one sources in all.
 2. Every one of them builds its wide inventory the same way: a few primitives — a stroke, a curve, a
    circle, a point — are cross-multiplied by *relational* operators (position above/on/through a line,
    attachment, disjunction, halving, doubling, a superscript letter, a crossing stroke, a hook's side),
@@ -251,6 +253,66 @@ English tradition, Gregg's own teacher guide, and the two most recent machine-re
   *teem/team/tomb*, F2263-232), with the vocalisation rule ranked by frequency: the commonest word in each
   positional group goes bare, "the others should" be vocalised (F2263-233).
 
+## What the fourth sitting added
+
+The fourth sitting (the 2263 continuation, 19:42–19:57 UTC) took three bodies the earlier sittings had named
+but not opened: Guénin's history of the Tironian notes, the Canadian Duployé manual, and Chatelain's
+wedding-keepsake edition of a whole Mass in notes. It sharpens four points.
+
+* **The wide inventory is a product, and the product is printed as arithmetic.** Guénin reconstructs the
+  antique growth as one *operator* applied to a stem list: Tiro's contribution was "la représentation du
+  verbe par un signe tout à fait simple avec adjonction d'un préfixe", and he prints the resulting counts
+  (F2263-246). This is the same construction as Ingram's Greek fount (F2263-97) — a small set crossed with a
+  small set — but stated for a *lexicon* rather than a *fount*: verb-stems × prepositions. It also explains
+  why the ancient census (1,100 + prepositions ≈ 2,660) is smaller than the medieval corpus (S2263-1's
+  12,000): the later books kept enumerating the same product.
+* **A whole script can be described by its layers, and the description doubles as a finding aid.** Guénin
+  summarises the notes as "une écriture composée d'un alphabet, de signes syllabiques en très grand nombre,
+  et de signes arbitraires ou idéographiques", and compares the layering to demotic (F2263-247). The
+  individual sign, though, is used *logographically*: "chaque mot ou chaque nom est représenté par un seul
+  caractère", with purely phonetic syllable signs admitted "seulement par exception, pour … les noms propres
+  non prévus dans le lexique tironien" (F2263-248). So the inventory has a fixed core plus a spelled
+  escape route reserved for names — a two-register design with a stated boundary.
+* **The set carries a teaching cost that is itself recorded.** Guénin quotes Havet on the notes' "complication
+  si rebutante pour les écoliers", who reached the elements only "après une année d'étude", citing a
+  Carolingian manuscript via Kopp (F2263-249); and he prints the *Admonitio generalis* clause that puts
+  "Psalmos, notas, computum, grammaticam" in the monastery schools (F2263-250). A wide learned inventory is
+  therefore a curriculum as much as a chart, and the record even preserves a *translation error* about it
+  (Lebeuf rendered *notas* as "writing").
+* **The one complete text in notes is a re-encoding of a text the reader already knows, and its editor's
+  footnotes are a catalogue of composition slips.** Chatelain's folio has no plain-script cue at all —
+  "les notes sont absolument sans mélange" — and had never been deciphered (F2263-254); he reads it as a Mass
+  and notes four places where the monk formed a sign wrongly or chose the wrong member of a paradigm
+  (radical of *moeret* for *merens*; notes for *quae* + *sumus* instead of a derived form; a derived form of
+  *splendet* where a known note for *splendor* existed; the ordinary abbreviation of *mentis* missed)
+  (F2263-255). The slips are local, morphological and repairable from the known text; he also observes that
+  the model already carried a common scribal fault, so the re-encoding transmits the exemplar's error
+  (F2263-256). This is the closest documented analogue in the whole record to "an unreadable script standing
+  for a known text": a written exercise, not a message.
+* **A phonologically built alphabet refuses letters that have no sound, and buys its pairs from one
+  primitive.** Duployé's instruction begins "Décomposer les mots en sons et non en lettres"; *e muet* is not
+  written and *x*, "n'ayant pas de son propre", has no sign (F2263-251). The paired consonants are then told
+  apart by doubling one stroke — *b* is a vertical line "deux fois plus longue" than *p* — and the curved
+  analogues by a single dot in the belly (F2263-252). The manual's prime rule is negative and global —
+  "Eviter les angles. Cette règle prime toutes les autres" — and it claims for its vowel-placement rules the
+  property no other body read claims: they are the base of the *métagraphie*, "seul système français qui
+  permette de former des sténographes capables de se relire entre eux" (F2263-253).
+
+## Stage-0 duplicate screen
+
+Written at the continuation, after the fact, so that the screen is on the record. Searched for `Tironian`,
+`shorthand`, `brachygraphy`, `notae`, `Pitman`, `Gregg`, `sigla`, `suspension`, `contraction`,
+`abbreviation` across `notes/IDEAS.md`, `notes/EYE_FACTS.md`, `notes/DEV_STATEMENTS.md`,
+`notes/GATHER_SHORTLIST.md` and `notes/gather/*.md`: no body in the record before this step reads a shorthand
+or abbreviation system. The nearest neighbours are 2260's S2260-8 and S2260-26 (divan numerals and a
+register's function codes — word-abbreviations inside a numeral notation, not a system built from strokes),
+2261's script rows (Cherokee, Vai, Bamum, Byblos — invented or asemic *scripts*, not abbreviation grammars),
+2256 (Finnish and Karelian marks), 2158 (unknown-script decipherment) and 2131–2134's palaeography corners,
+which describe hands and abbreviation in passing but read no shorthand manual. What a new body had to add:
+the *construction* of a large sign set from primitives; the *published collision lists* that state what the
+construction cannot separate; the *reader* rules that resolve them; and any system that *uses* repetition
+rather than forbidding it. All four are supplied above, and none of them was in the record before.
+
 ## Sources
 
 Credit: a body is counted only where I read the text itself in this sitting. "Full" means the whole
@@ -306,6 +368,9 @@ prose body was read; part-reads are stated. All URLs are open (no login, no payw
 | S2263-46 | *The First Standard-Phonographic Reader* (Cincinnati: Phonographic Institute, 1885), <https://archive.org/details/firststandardph00grahgoog> | The Key's introductory §§1–8: the two methods of study, the reading-and-practice routine, the fading of the Key, and the argument for a letter-naming system | part (the Key's method sections; the engraved reading lessons are images) |
 | S2263-47 | Benn Pitman & Jerome B. Howard, *The Phonographic Dictionary* (Cincinnati: Phonographic Institute, 1886), <https://archive.org/details/phonographicdict00pitmiala> | The preface: the purpose of the vocabulary (upward of thirty thousand words), the two theories of outline formation, and the reading argument for etymological outlines | part (the preface) |
 | S2263-48 | *The Second Standard-Phonographic Reader* (New York: Phonographic Institute, 1886), <https://archive.org/details/secondstandardph00grah> | The preface and the notes on the engraving: the memorisation requirement, the articulation-speed test, the choice of selections, and the passage on stroke length | part (the preface and the engraving notes) |
+| S2263-49 | Louis-Prosper Guénin, *Histoire de la sténographie dans l'antiquité et au moyen âge: les notes tironiennes* (Paris: Hachette, 1908), <https://archive.org/details/histoiredelast00guuoft> | The chapters on the invention and the census (Isidore, Paul the Deacon), the affix section with the verb-stem × preposition counts from Gruter's table, the summary of the notes as a three-layer script with the demotic comparison, the Carolingian teaching passages (Havet's brochure on Silvester II, the *Admonitio generalis* clause), and the section on the decline | part (the Tironian chapters; the plates not read) |
+| S2263-50 | *Méthode de sténographie Duployé perfectionnée par l'Institut sténographique de France, suivie des Règles de placement des voyelles* (Montréal: Le Sténographe Canadien, 1905), <https://archive.org/details/cihm_84595> | The preface, the "pour écrire et lire" instruction, the alphabet pages with the paired-consonant and dot rules, the *oi* nesting rule, and the advice to students | part (the rule pages; plates and exercises as text only) |
+| S2263-51 | Émile Chatelain, *Une messe en notes tironiennes* (Paris: Delalain, 1901), <https://archive.org/details/unemesseennotest00chat> | The whole 14-page keepsake: the letter to Dejob, the description of the Vatican folio, the complete transcription of the sixteen lines, and the editor's four formation footnotes | full |
 
 Stage coverage: stage 1 (Tironian) — S1, S2, S3, S4, S5, S6, plus S10 and S23 as modern/framing; stage 2
 (medieval abbreviation grammar) — S7, S8, S9; stage 3 (Pitman) — S11, S12, S13, with S18 and S19 as the
@@ -314,6 +379,9 @@ references met) — S15, S16, S10, S3, S21, S22, S26. The English rule-builders 
 material S21–S22, and the German/French/corpus material S24–S26 are the second sitting's additions. The third
 sitting adds the stage-2 reading primer S40 and the Greek documentary grammar S41, the stage-5 teaching and
 survey bodies S42–S43, the modern machine-reading studies S44–S45, and the graded readers and dictionary S46–S48.
+The fourth sitting adds S49–S51: a second and independent history of the Tironian notes (stage 1), a fourth
+modern system with its own doubling rule (stage 3/4 comparison), and a complete noted text with an editor's
+transcription (stage 1, and stage 5's "references met" — it is the body every history in the record cites).
 
 ## Information
 
@@ -566,6 +634,17 @@ One point per row; quotes are given in the language read, trimmed to the clause 
 | F2263-243 | S2263-46, Key §6 | The naming system reaches the non-letter signs: dashes, angles and ticks are indicated "by quoting the words for which they stand … or names may be formed for them by adding to the names of the half-lengths which these small signs resemble the syllable oid, signifying like or resembling; thus, Peloid, i.e., P-like, which is the sign for of". | Even the smallest marks get a pronounceable name so the dictionary can index them — the inventory is made looked-up-able, not read by rule. |
 | F2263-244 | S2263-43, Byrom | Byrom gave the five vowels "a dot in five positions with respect to a consonant", but the survey's verdict is practical: "Practically it is impossible to observe more than three (beginning, middle and end)". | A graded positional scheme is bounded by the hand's resolution, not by the chart's ambition. |
 | F2263-245 | S2263-43, Taylor and Harding | Taylor's merged word-signs are judged by whether grammar can separate them: the list "was badly chosen: thus m represents my and many, both of them adjectives, and therefore liable to be confounded in many sentences. To denote in and on by the same sign is evidently absurd." | Homography is safe only where the merged words cannot occupy the same grammatical slot — a criterion stated as a design rule. |
+| F2263-246 | S2263-49, ch. on the invention | Tiro's contribution was one operator: "c'est le principe; c'est-à-dire la représentation du verbe par un signe tout à fait simple avec adjonction d'un préfixe, qui a constitué la base de la sténographie latine." Guénin's printed arithmetic: 1,100 signs before Tiro, Tiro's prepositions added, "un total de 2.660 environ", and some 1,600 combinations by this procedure in the table printed by Gruter. | A wide lexicon can be a *product* of two short lists, and the historian can state its size as a multiplication. (OCR of the numerals is poor; the figures are quoted as printed and labelled arithmetic, not re-derived.) |
+| F2263-247 | S2263-49, ch. on the nature of the notes | Guénin's summary: "Les notes sont une écriture composée d'un alphabet, de signes syllabiques en très grand nombre, et de signes arbitraires ou idéographiques", a composition he compares to demotic script and thinks borrowed from Egypt through the Greeks. | A script's sign count can be described as a *sum of layers*, each with its own construction rule — the description is also a finding aid for an editor. |
+| F2263-248 | S2263-49, on the Silvester II notes | In the notes "chaque mot ou chaque nom est représenté par un seul caractère, qui est bien formé originairement d'éléments alphabétiques, mais qui se trouve avoir par son emploi une sorte de valeur idéographique"; purely phonetic syllable signs are admitted "seulement par exception, pour exprimer les noms propres non prévus dans le lexique tironien". | Logographic use plus a spelled exception reserved for names: the escape route is not general but *bound to a word class*. |
+| F2263-249 | S2263-49, quoting Havet via Kopp | The notes' "complication si rebutante pour les écoliers, qui n'arrivaient à en connaître les éléments, s'ils avaient le courage de les apprendre jusqu'au bout, qu'après une année d'étude" — a Carolingian manuscript cited by Kopp puts the learning time at a year. | The inventory's cost is measured in schooling, and the record states it as a reason the system was abandoned. |
+| F2263-250 | S2263-49, Carolingian chapter | The *Admonitio generalis* clause: "Psalmos, notas, computum, grammaticam per singula monasteria et episcopia discant"; Guénin notes that Lebeuf, knowing no shorthand, translated *notas* as "l'écriture", and that the surviving tables and charters prove the technical sense. | The set was a school subject beside grammar — and a translator's ignorance of the system silently erased it from the historical record. |
+| F2263-251 | S2263-50, instruction | The writing rule is phonological: "Pour écrire et lire la sténographie il faut: 1° Décomposer les mots en sons et non en lettres"; *e muet* "ne s'écrit pas", and *x*, "n'ayant pas de son propre", "n'a pas de signe particulier". | The inventory's size is set by the sound system, not the alphabet: letters without a sound get no sign. |
+| F2263-252 | S2263-50, alphabet pages | Paired consonants share one primitive and differ by extent: "le signe représentant le B est une droite verticale deux fois plus longue que celle qui représente le P"; curved analogues "S-Z, J.CH … ne diffèrent l'un de l'autre que par un point placé dans le ventre de l'un des deux signes"; and *oi* is written as two circles, one inside the other. | **Doubling as a minimal pair**: the same stroke at twice the length indexes the voiced partner, so a repeated element carries a phonological contrast rather than a repetition of meaning. |
+| F2263-253 | S2263-50, introduction and rules | The prime rule is negative and global — "Eviter les angles. Cette règle prime toutes les autres" — and the vowel-placement rules are claimed as "la base de la métagraphie … seul système français qui permette de former des sténographes capables de se relire entre eux". | One global prohibition can replace many local ones, and mutual legibility between *different writers* is a design goal stated in print. |
+| F2263-254 | S2263-51, pp. 9–11 | A Vatican folio (Reg. Christ. 191, fol. 56) carries sixteen lines in notes alone — "Ici on ne voit aucun mot en lettres courantes qui puisse mettre sur la voie du contenu; les notes sont absolument sans mélange, et je ne pense pas qu'on en ait jamais tenté le déchiffrement" — and Chatelain transcribes it as a Mass. | A complete unread text in a dead notation exists in print, with its answer supplied by an editor: the exact artefact a rule-built-inventory hypothesis predicts. |
+| F2263-255 | S2263-51, footnotes 1–4 | The editor's repairs are all morphological: a note "mal formée du radical de mœret, alors qu'il fallait prendre celui de merens"; notes for *quae* and *sumus* used "au lieu d'employer une forme dérivée du verbe quærit"; a derived form of *splendet* where "il y avait une note connue pour le mot splendor"; and the ordinary abbreviation of *mentis* missed, "le scribe a recours ici à la finale m entis". | Composition by radical-plus-ending fails at the *choice* of radical, and the reader repairs it by paradigm — the documented error mode of a rule-built inventory. |
+| F2263-256 | S2263-51, p. 11 and note 4 | The monk's page is "une sorte de thème", and the editor suspects he spent "au moins autant d'heures" composing it as the editor spent reading it; the encoded text also carries a fault of its model ("Faute commune pour liberabit. Cela prouve que le texte pris pour modèle … portait déjà cette faute"). | A re-encoding inherits its exemplar's errors, and composing in a wide inventory costs the writer as much as reading costs the outsider. |
 
 ## Ideas
 
@@ -602,6 +681,9 @@ estimates. Each is checked against `notes/IDEAS.md` and the gather notes; none d
 | I2263-25 | Outsider-transcription fingerprint | F2263-223..-228: a modern outsider reading a shorthand makes errors that cluster inside graded shape families and improves when a language model is added; a substitution alphabet should give unrelated errors and no context gain. | If the record contains any attempted reading of the panel shapes, its mistakes should concentrate within a few shape families (length/curvature near-misses) and fall sharply when the reader is allowed to use expected words; a substitution alphabet's errors would scatter across the label set. | 1.5 h, record and declared claims only |
 | I2263-26 | Spelled-out escape route | Every working notation in the record provides a fallback for words its signs cannot cover — the A–Z syllabary (F2263-14), the Greek "προ'" suspension that explains itself (F2263-211), or the group of syllabic signs used for an unusual name (F2263-222's article) — while a pure ciphertext has no second register at all. | If the panels are a working notation, at least one stretch should be spelled out (a run whose labels follow the plain alphabet's order), or a second, plainer register should appear beside them; a substitution alphabet has no reason to contain either. | 2 h, record only |
 | I2263-27 | Site-within-unit test | Compression is positional: Wright's reader is taught "at what Letter or Syllable a contraction may be expected" (F2263-207), Greek suspension cuts at the word's end (F2263-211), and the measured Latin rate puts 29% of abbreviations at word starts and 38% at ends (F2263-178). | A notation's compressions should cluster at unit edges (openings and tails), with the middle left spelled; a substitution alphabet's rare labels should sit at no preferred position inside the repeating group. | 1 h, declared positions only |
+| I2263-28 | Paradigm-consistency repair signature | In a rule-built inventory, production errors are *morphological* — the writer picks the wrong radical or ending — and a reader repairs them by trying the paradigm (F2263-255). A substituted label set has no paradigm, so its "errors" would be arbitrary substitutions instead. | If the panels' record contains any assigned readings, the disputed positions should be neighbours within a stem family (same root, different ending) rather than unrelated substitutions; a substitution-alphabet key's disagreements should spread across the whole label set. | 2 h, record only |
+| I2263-29 | Sound-system size check | Duployé derives the inventory from sounds, not letters, and therefore gives no sign to a letter with no sound of its own (F2263-251); the count of signs follows the phoneme inventory. | If the panels encode a language phonologically, the label count should sit near that language's phoneme count (a published figure) and labels should not partition the alphabet one-for-one; an exact one-to-one match to a letter alphabet argues for a letter substitution instead. Written as a comparison of counts, unevaluated. | 1 h, declared facts only |
+| I2263-30 | Inherited-fault test | A text re-encoded from an exemplar keeps the exemplar's errors, and the editor can prove it from a variant the standard text does not have (F2263-256). | If a proposed reading of the panels is a re-encoding of a known passage, its deviations should coincide with recorded manuscript variants of that passage rather than with encoding slips; randomly scattered deviations would refute the re-encoding claim. | 1 h, record only |
 
 ## Found, not read
 
@@ -623,27 +705,26 @@ estimates. Each is checked against `notes/IDEAS.md` and the gather notes; none d
 | Brandt, *Duployé's stenografi bearbejdet for det danske sprog* (Copenhagen, 1891) | <https://archive.org/details/brandt-danish> | Fetched; the OCR is unusable (mixed right-to-left artefacts, broken words), so it was not read as a body |
 | D.-R. Perrault, *Quinze cents abréviations sténographiques greffées sur l'alphabet Duployé* (Montreal, 1898) | <https://archive.org/details/cihm_11987> | Fetched; the OCR is a dictation/number jumble and yields no reliable sentence, so it was not read as a body. Its title page does record the author's claim to have adapted Duployé to English, Volapük, Algonquin, Montagnais, Greek, Arabic, Hebrew, Russian, Iroquois and Chinese |
 | *Methods of Teaching Shorthand* (1982) and *Methods of Teaching Gregg Shorthand* (1953), archive.org | <https://archive.org/details/methodsofteachin0000cran>, <https://archive.org/details/methodsofteachin0000lesl> | Modern pedagogy books met while looking for a learning study; not opened inside the sitting, so not credited |
+| *Études tironiennes* (1907), archive.org `tudestironienne00legegoog` | <https://archive.org/details/tudestironienne00legegoog> | The archive text endpoint returned HTTP 500 at 19:47 on 2026-12-02 and was not retried; a dated refusal, not a negative result |
 
 ## Limits
 
-1. **Reading time.** Measured with `date -u`, in three sittings inside the same step: 18:11 → 18:41 UTC
-   (30 minutes), 18:39 → 19:22 UTC (42 minutes) and 19:20 → 19:41 UTC (21 minutes). Consecutive sittings
-   overlap by about two minutes at each join, so the distinct span is 18:11 → 19:41 — **about 90 minutes**
-   of reading. The continuation set the mark at 110 minutes after 18:07, i.e. 19:57, and the original task
-   floor at 120 minutes; **neither was reached** (about 20 and 30 minutes short). This line records that
-   plainly rather than rounding it up: the third sitting's tool calls return in seconds, so the remaining
-   half-hour could not be filled with honest reading before the note, receipts and commits had to be
-   finished inside the step's three-hour cap. What a further half-hour would have bought: full reads of
+1. **Reading time.** Measured with `date -u`, in four sittings inside the same step: 18:11 → 18:41 UTC
+   (30 minutes), 18:39 → 19:22 UTC (42 minutes), 19:20 → 19:41 UTC (21 minutes) and, in the continuation,
+   19:42 → 19:57 UTC (15 minutes). Consecutive sittings overlap by about two minutes at each join, so the
+   distinct span is 18:11 → 19:57 — **about 106 minutes** of reading. The continuation set the mark at 110
+   minutes after 18:07, i.e. 19:57, and the original task floor at 120 minutes; the continuation's mark was
+   met to the minute and **the 120-minute floor was not reached** (about 14 minutes short). This line
+   records that plainly rather than rounding it up: the sittings' tool calls return in seconds, so the
+   remaining quarter-hour could not be filled with honest reading before the note, receipts and commits had
+   to be finished inside the step's cap. What a further quarter-hour would have bought: full reads of
    S2263-19, -23, -25, -27 and -35 (whose rule chapters and plates I sampled), the rest of S2263-24, the
    engraved plates everywhere, and the paywalled or blocked studies named below.
-   What a further quarter-hour would have bought: full reads of S2263-19, -23, -25, -27 and -35 (whose rule
-   chapters and plates I sampled), the rest of S2263-24, and the paywalled or blocked modern studies named
-   below.
    **Second-sitting additions:** S2263-17 to -39 are twenty-three new bodies, read for the first time in
    that sitting. **Third-sitting additions:** S2263-40 to -48 are nine more new bodies, read for the first
-   time in the third sitting; no body was re-read from an earlier sitting (S2263-43 was read further in the
-   same sitting, yielding four extra items), and every quote above comes from a passage seen in one of the
-   three sittings.
+   time in the third sitting; S2263-43 was read further in the same sitting, yielding four extra items.
+   **Fourth-sitting additions:** S2263-49 to -51 are three new bodies, none re-read; every quote above comes
+   from a passage seen in one of the four sittings.
 2. **Engraved tables.** The centre of every manual here is a plate of shapes, and OCR cannot read
    plates. Schmitz's 132 tables, Kopp's lexicon figures, Gurney's alphabet and arbitrary-character
    tables, Chatelain's autograph lexicon and Pitman's exercise plates were therefore *not* read as

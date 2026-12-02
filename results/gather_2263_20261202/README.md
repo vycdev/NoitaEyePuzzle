@@ -3,7 +3,7 @@
 Read-only gathering, 2026-12-02, in three sittings inside the same step: 18:11–18:41 UTC (first sitting),
 18:39–19:22 UTC (second sitting, reading; the write-up followed) and 19:20–19:41 UTC (third sitting). No test,
 script, score or fit was run; no Eye input file was opened. Fetched bodies are kept only under
-`generated/gather_2263/` (ignored) and are not committed; the file list below is enough to re-fetch.
+`generated/gather_2263/` (ignored by `.git/info/exclude`) and are not committed; the file list below is enough to re-fetch.
 
 ## First sitting (S2263-1 … S2263-16)
 
@@ -112,3 +112,31 @@ Kept (ignored, `generated/gather_2263/`): the fetched bodies listed above, their
 small API/metadata JSON files. Total about 26 MB — far below the 1 GiB scratch allowance, so nothing was
 deleted. Nothing from this folder is committed; the note carries the quotes and the links. The third sitting
 adds about 6.6 MB (nine bodies plus two text extractions); the discarded Danish file is 27 KB.
+
+## Fourth sitting (S2263-49 … S2263-51), continuation
+
+| body | URL | fetched (UTC) | HTTP | bytes | local file |
+|---|---|---|---|---|---|
+| S2263-49 Guénin 1908, *Histoire de la sténographie … les notes tironiennes* | https://archive.org/download/histoiredelast00guuoft/histoiredelast00guuoft_djvu.txt | 19:43 | 200 (after a 302; `curl -L` needed) | 947,851 | histoire.txt |
+| S2263-50 *Méthode de sténographie Duployé* (Montréal, 1905) | https://archive.org/download/cihm_84595/cihm_84595_djvu.txt | 19:43 | 200 (after a 302; `curl -L` needed) | 64,488 | duploye.txt |
+| S2263-51 Chatelain 1901, *Une messe en notes tironiennes* | https://archive.org/download/unemesseennotest00chat/unemesseennotest00chat_djvu.txt | 19:47 | 200 | 11,181 | messe.txt |
+
+Metadata checks: archive.org `/metadata/cihm_84595` gives date 1905, publisher "Publié par la direction du
+'Sténographe canadien'", Montréal (the OCR title page misprints the year). The archive.org advanced-search
+JSON for `tironian notes` (20 hits) and for Duployé titles (1 hit) are kept as `tiron_search.json` and
+`duploye_search.json`; both are API responses, not bodies.
+
+Quotes used (short): Guénin, "Les notes sont une écriture composée d'un alphabet, de signes syllabiques en
+très grand nombre, et de signes arbitraires ou idéographiques"; "la représentation du verbe par un signe tout
+à fait simple avec adjonction d'un préfixe"; "après une année d'étude"; "Psalmos, notas, computum,
+grammaticam per singula monasteria et episcopia discant". Duployé, "Décomposer les mots en sons et non en
+lettres"; "une droite verticale deux fois plus longue"; "Eviter les angles. Cette règle prime toutes les
+autres". Chatelain, "les notes sont absolument sans mélange"; "mal formée du radical de mœret". Archive OCR
+spaces are normalised in the note; numerals in Guénin's OCR are poor and are labelled as printed, not
+re-derived.
+
+Dated refusal added this sitting: `tudestironienne00legegoog` (*Études tironiennes*, 1907) returned HTTP 500
+from the archive text endpoint at 19:47 and was not retried; the body is therefore unread and uncounted.
+
+Kept: the three fetched texts plus the two search JSONs, about 1.0 MB total, all under the ignored
+`generated/gather_2263/cont/`; nothing deleted, nothing committed.
