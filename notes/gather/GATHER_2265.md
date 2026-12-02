@@ -441,6 +441,11 @@ editor to be ranked as design, in the same year the reading was published, and i
 the mirror image of the makers' silence — the art was seen, and seen as art. A band interview on the same site
 (2023-01-06) was requested once and timed out; it is listed, not read.
 
+A third route closed without content: **VGMdb album 101692** (the vol. 1 entry, with its cover submissions dated
+2020-07-20 in the search index) answered a 5,488-byte Cloudflare bot check at 21:03, its third refusal in this step — a
+dated negative, not a source. So the images' public upload dates remain known only from the search index, and every
+storefront that could date them (VGMdb, Discogs, MobyGames) is closed to this host.
+
 No shape was compared, no glyph counted and no number evaluated in this session.
 
 ## Corrections to earlier rows (kept beside the original, not overwritten)
