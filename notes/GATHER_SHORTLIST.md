@@ -70,6 +70,11 @@ first two make a claim about the panels themselves:
 
 No item in this refresh displaces the ranked twenty, and none is a glyph check under 90 minutes.
 
+**Route closed, not an idea (sixth sitting).** The studio's own marketing copy is now read: the 2017 founding
+release ("under the radar for the past four years", "mysterious footage"), the press kit, the public store page
+and the game site. None announces hidden content and there is no launch or anniversary press release, so the
+"read the studio's own announcements for a secret" route is a dated negative and should not be re-opened.
+
 
 ## Addendum after step 2235 (December 1, 2026)
 

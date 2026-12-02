@@ -52,7 +52,10 @@ they chose not to put "a text at the end of the game which explained everything 
 holes "our policy was to refrain from explaining any of that and hope people would suspend their disbelief". That
 is the clearest maker rationale on record for shipping a hidden meaning unexplained, and it predates Noita by
 five years. The Aalto lecture index was also read: in eight seasons it lists exactly two
-Nolla-maker lectures, 2014-15 and 2019-12-09, and the 2023-25 programmes add none.
+Nolla-maker lectures, 2014-15 and 2019-12-09, and the 2023-25 programmes add none. A last check of the
+studio's own marketing copy closes the written route: the 2017 founding release says the three founders worked
+"under the radar for the past four years" and announced themselves with "mysterious footage", while the press
+kit, the public store page and the game site list dates, awards and features and never a secret.
 
 | ID | Hypothesis | Prediction for the published structure | Rough cost | Status |
 | --- | --- | --- | --- | --- |

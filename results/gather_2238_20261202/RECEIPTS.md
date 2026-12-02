@@ -222,3 +222,26 @@ at 02:29 UTC; `@GamesNowAalto` channel listing returned HTTP 404 on `yt-dlp` at 
 Methods: one `curl` per body, regex strip of markup, then a secrecy-word sweep and a contextual read of every
 hit. No audio, no ASR, no login, no paywall, no Eye input, no measurement, no count of glyphs. Scratch directory
 `generated/g2238b/` was removed after the hashes above were recorded.
+
+## Sixth sitting (continuation 5), 02:35–02:41 UTC 2026-12-02
+
+The step's last route: the studio's own marketing copy. Three pages fetched (hashes prefix, bytes):
+
+| sha256[0:24] | bytes | what |
+| --- | --- | --- |
+| 0c9d388f5675aba77e4d45c1 | 7,021 | `nollagames.com/` home page (team bios; "keep it a secret" is a joke about Purho's board games) |
+| 1729af204e0579daa845c711 | 105 | `nollagames.com/press` — a meta-refresh to `noitagame.com/press/` |
+| 78d52498be032606787ccce5 | 43,736 | `noitagame.com/press/` press kit: fact sheet, the two release dates, award nominations, store links |
+| 68cf3df2e778509fc4f2d510 | 10,149 | `nollagames.com/press/releases/20170713.html`, the studio's only press release |
+| 45e23610ffa4c29ef8495b48 | 141,826 | Steam store page for Noita (public, no login), About copy |
+| 4e1ee9cbad75b0a2acf7ca56 | 25,345 | `noitagame.com/` home page, the same fact sheet |
+
+The press-kit page carries **two** dated entries (Early Access 2019-09-24, 1.0 2020-10-15) but no release text:
+there is no launch or anniversary press release anywhere in the kit. F2238-43 records the founding release's
+"under the radar for the past four years" and "mysterious footage" wording, and the kit's negative. The Steam
+store page and the game site repeat the same bullet list: the only secrecy wording on either is Purho's
+board-games joke, and the only discovery word is "Discover new environments". No caption
+track was fetched in this sitting; scratch under `generated/gather2238/` was deleted after the hashes above.
+No audio, ASR, login, paywall, Eye input or measurement.
+
+Count moved 42 → 43 information items (36 new); no idea was added or changed.
