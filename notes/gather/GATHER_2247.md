@@ -41,6 +41,16 @@ turn out to be miscounted, mis-scoped, or missing a cheaper rung. Six results ca
    transposition shows where rank 2 sits. Rank 2 is a description-cost rung, not a generating threshold
    (§1.7).
 
+**Added in the third sitting (08:13–08:36 UTC).** Two bodies were still unread and both matter. The enumeration
+the first two sittings could not reach is *stated* in Işık's 2015 Sabancı thesis (S2247-20), quoting Aksoy et
+al.: `B(0) = q(q−1)`, `B(1) = q²(q−1)`, `B(2) = q²(q−1)²`, plus the general associated-Stirling formula for
+`2 ≤ n < (q−1)/2`. So `N₂ = 46,321,636` is **published**, not merely derived here (F2247-27), and the same
+thesis publishes the cycle-decomposition rank theorem that sharpens the rank test (F2247-28). The binomial
+count is published at primary level too: Theorem 3.2 of Alves Oliveira–Brochero Martínez (S2247-21) gives
+`(q−2+(−1)^n)/2` under `gcd(n,(q−1)/2) = 1`, i.e. exactly the 1,600-map corner at 83 (F2247-29). One negative
+and one scope note close the sitting: the Rédei survey named in the task is about Rédei's *blocking-set*
+theorem, not Rédei functions (F2247-30), and the GAP package page offers no per-degree table.
+
 Nothing readable appeared, because nothing was decrypted.
 
 ## Stage 0 · the record check
@@ -137,8 +147,9 @@ For comparison, the rank-≤1 class is `PGL(2,83)` exactly — every non-affine 
 Both are exact, and the two classes are disjoint (§1.2: rank 2 has two deviations, rank ≤1 has at most one).
 F2243's table gives `rank ≤ 1 ≲ 47,451,432` (= `83 · |PGL|`) and `rank ≤ 2 ≲ 2^31.9` (= `83² · |PGL|`); the
 true values are 83× and 85× smaller. The published enumeration (S2243-7's paper, by Stirling numbers of the
-first kind) would confirm `N₂`; it could not be reached (see "Found, not read"), so the number above is
-**derived here and not published**. A curious coincidence worth one line: `N₂` and the order of the group
+first kind) could not be reached directly, but **its formula was read this sitting in a body that quotes it**
+(S2247-20): `B(2) = q²(q−1)²`, so the number above is published, with the derivation here agreeing
+(F2247-27); the "derived, not published" caveat of the first two sittings is withdrawn. A curious coincidence worth one line: `N₂` and the order of the group
 `{x ↦ s·f(tx+u)+v}` of linear changes of variable are the same expression, `(q−1)²q²`.
 
 **The class factors, and the factorisation is the useful form.** S2247-5 Prop. 3.2 shows that for rank
@@ -220,6 +231,22 @@ be a complete mapping; and even then the rank bound is `≤ 2L`, which is ≥ 41
 has to come from the agreement or fixed-point structure, not from the complete-mapping rank bound. The only
 length-based statement that survives is the weak one: a bound on the *window map's* rank below 41 is vacuous
 for rank 2 at these lengths.
+
+### 1.9 A published cycle-decomposition rank theorem (third sitting)
+
+S2247-20 §1.2 quotes (from Aksoy et al.) the theorem that turns a cycle decomposition into an exact rank: if a
+permutation `f` has a representation `P_m(c) = τ₁…τ_s σ_m(c)` where `σ_m` is a **permutation** of `F_q` and
+`τ₁,…,τ_s` are disjoint cycles of lengths `l_j ≥ 2`, then some `P̄_n` agrees with `f` at `n = s + Σ l_j − 1`
+(if `σ_m` is non-linear and `σ_m(x_m)` lies in a `supp τ_j`), at `n = s + Σ l_j + 1` (if it does not), or at
+`n = s + Σ l_j` (if `σ_m` is linear); and `Crk(P) = n` whenever `n < (q−1)/2`. At 83 the threshold is 41, so
+any such decomposition of cost below 41 is exact.
+
+Two consequences for the record. First, this is the *published* form of the two-deviation picture: a map whose
+disagreement with a permutation-Möbius part is one 2-cycle costs `1 + 2 − 1 = 2`, which is exactly §1.1's shape.
+Second, a **scope caution**: the two-pole form of §1.1 has its pole *inside* `F_83`, so its Möbius part is not a
+permutation of `F_83` and the theorem does not apply to it directly; the two-pole class is the complementary
+shape (a permutation with a pole patched), and a later step that applies the `s + Σl_j ± 1` formula to the
+two-pole form would be misusing it.
 
 ## Stage 2 · Rédei functions
 
@@ -475,6 +502,18 @@ The rung was hidden in 2243's own Stage 1b, which used the binomial shape to arg
 degree but never counted it as a per-letter family. It is the cheapest non-affine, non-monomial rung known at
 83, and it is fully classified, so it can be screened without a freeze on the family definition.
 
+### 3.6 The primary behind the binomial count (third sitting)
+
+The count in §3.5 was quoted from a survey. S2247-21 is the primary: *Permutation binomials over finite fields*
+(same authors as the rank-2 paper). Its Theorem 3.2 states exactly: for `gcd(n,(q−1)/2) = 1`, the number of
+`a ∈ F_q` for which `x^n(x^{(q−1)/2}+a)` permutes is `(q−2+(−1)^n)/2`. At `q = 83` the hypothesis is
+`gcd(n,41) = 1`, true for every `1 ≤ n ≤ 40` because 41 is prime, so the 40/41 split and the 1,600 total stand
+on a primary (F2247-29). The paper's §1 states that the exact count for general `m` is still open and that the
+best general estimate is `m!/m^m · q + O(√q)`; at `m = 2` that is `q/2 = 41.5`, which brackets the exact 40 and
+41 — a consistency check, not a new bound. The paper's own worked example (its Section 4) lists, for one small
+`r = 2` field, the complete set of admissible `a` by SageMath, which is the same shape as I2247-9's planned
+audit but not at 83.
+
 ## Stage 4 · the primitive/transitive groups of degree 83
 
 ### 4.1 What is a theorem
@@ -560,6 +599,20 @@ inconsistent by about 86 doubles; only a stateful/position-dependent rule can pr
 applies to any natural language with doubled letters, so the Finnish figure is the sharp version of a general
 point rather than a Finnish peculiarity.
 
+## Stage 4c · one negative and one name collision (third sitting)
+
+* **Negative.** A published per-degree list of the six transitive groups of degree 83 was not found. LMFDB's
+  transitive-group page is behind a JavaScript cookie gate that a plain fetch does not pass, and the GAP package
+  index page (fetched) carries no per-degree count table; the manual route needs `NrTransitiveGroups`, a
+  computation, which this step may not run. So stage 4's list stays where it was: theorem (4.1) plus the OEIS
+  count and the PrimGrp manual's completeness claim.
+* **Name collision.** The task names Szőnyi's *Around Rédei's theorem* as a stage-2 alternative. Its abstract
+  (all that is reachable; the body is Elsevier-paywalled) says it collects "applications, variants,
+  generalizations of Rédei's theorem" in the **blocking-set / direction** sense (Rédei's theorem on the number of
+  directions determined by a point set in `F_q²`), not Rédei *functions*. The cycle-structure statements the
+  record needs are in Capaverde–Masuda–Rodrigues (S2247-3, S2247-4), not in that survey. Recorded so a later
+  step does not spend a route on it (F2247-30).
+
 ## Stage 5 · ledger fold (lane 1 only)
 
 Folded into `notes/IDEAS.md`: the five 2243 rows missing from `notes/pending/step2243_IDEAS_ROWS.md`
@@ -571,27 +624,29 @@ them unfoded would destroy content.
 
 ## Stage 6 · counts and close
 
-* Sources: **19 rows**. **16 are bodies, pages or records actually read**: six from the first sitting
-  (S2247-4…-9) and ten from this one (S2247-10…-19). Three are re-reads of already-credited bodies
-  (S2247-1…-3) and are not counted. Of the ten new, three (S2247-17 Praeger, S2247-18 Jones–Zvonkin,
-  S2247-19 Fengler) confirm 2243's prime-degree theorem and add no new item; they are counted as sources but
-  marked "confirmation" in the table.
-* Information: **26 items**, each one passage-level point. Near-duplicates and repeats are marked in the table.
-  Six are corrections of the record (F2247-4, -6, -10, -11, -16, -23) and four are exact counts (N₂, N₁,
-  Rédei, binomial).
-* Ideas: **9**, none run, each with a prediction about the published glyphs and a cost.
-* "Found, not read": 9 rows, not counted.
-* Time: the first sitting read **07:02–07:39 UTC** (37 minutes); this one read **07:42–08:18 UTC** (36
-  minutes), with the clock (`date -u`) checked before every stage and before the arithmetic. Total reading
-  **73 minutes** of source text. Writing and correction ran from about 08:05 to 08:25, roughly 20 minutes,
-  interleaved with the reading; the checks and commit followed.
-* **Both the 120-minute reading floor and the continuation's 110-minute target were missed** (73 of 110), and
-  it is recorded rather than rounded up. The reason is structural: 2243 already held every primary this step
-  was sent to read, so the first sitting could not add bodies from stages 1–4; this sitting added the adjacent
-  primaries (Zieve, Sakzad, Garg et al.), the database record (GAP PrimGrp), the three group confirmations and
-  the lane-1 Finnish data, then spent the rest on the arithmetic and the record. The remaining unreachable item
-  is the Aksoy et al. enumeration paper, paywalled at five routes; the enumerations that remain open are named
-  in F2247-4 and I2247-9.
+* Sources: **22 rows**. **18 are bodies, pages or records actually read**: six from the first sitting
+  (S2247-4…-9), ten from the second (S2247-10…-19) and two from the third (S2247-20, S2247-21). Four are
+  re-reads of already-credited bodies (S2247-1…-3, and S2247-22 = arXiv 1611.06361, already S2243-12) and are
+  not counted. Of the ten second-sitting rows, three (S2247-17 Praeger, S2247-18 Jones–Zvonkin, S2247-19
+  Fengler) confirm 2243's prime-degree theorem and add no new item; they are counted as sources but marked
+  "confirmation".
+* Information: **30 items**, each one passage-level point. Near-duplicates and repeats are marked in the table.
+  Seven are corrections of the record (F2247-4, -6, -10, -11, -16, -23, and the withdrawn "not published" caveat
+  in -27) and five are exact counts (N₂, N₁, Rédei, binomial, and the published `B(n)`).
+* Ideas: **9**, none run, each with a prediction about the published glyphs and a cost (numbered as in the
+  ledger; the fixed-label census is I2243-1).
+* "Found, not read": 11 rows, not counted.
+* Time: the first sitting read **07:02–07:39 UTC** (37 minutes); the second **07:42–08:13 UTC** (31 minutes);
+  the third **08:13–08:36 UTC** (23 minutes), with `date -u` checked before every stage and before the
+  arithmetic. Total reading **91 minutes** of source text; writing and correction ran to about 08:47, roughly
+  25 minutes in all, interleaved with the reading; the checks and commit followed.
+* **Both the 120-minute reading floor and the continuation's 110-minute target were missed** (91 of 110), and it
+  is recorded rather than rounded up. The reason is structural: 2243 already held every primary this step was
+  sent to read, so the sittings could not add bodies from stages 1–4; they added adjacent primaries (Zieve,
+  Sakzad, Garg et al., the Işık thesis, the binomial primary), a database record (GAP PrimGrp), three group
+  confirmations and the lane-1 Finnish data, then spent the rest on arithmetic and on reconciling the record.
+  The only unreachable item is still the Aksoy et al. enumeration itself (paywalled at seven routes); its
+  formula was read second-hand in S2247-20.
 * No number above was produced by running anything: `N₂`, `N₁`, the orbit sizes, the Rédei counts, the binomial
   count, the 42 fixed labels and the 8.381 % Finnish share are hand arithmetic on published constants or on
   counts in a downloaded table, and each is marked.
@@ -619,6 +674,9 @@ them unfoded would destroy content.
 | S2247-17 | Praeger, *Finite simple groups and finite primitive permutation groups*, Bull. Austral. Math. Soc. 28 (1983) 355–365 | new body (confirmation) | §1–§2, Theorem 2.1 (the O'Nan–Scott reduction: affine or almost simple/diagonal/product) | yes, no new item |
 | S2247-18 | Jones–Zvonkin, *Groups of prime degree and the Bateman–Horn Conjecture*, Expo. Math. 41 (2023) 1–19 | new body (confirmation) | §1: Galois's solvable case `C_p⋊C_d` for each `d | p−1`, Burnside, and the CFSG list `A_p/S_p`, `PSL_n(q)` with prime natural degree, `PSL₂(11)`, `M₁₁`, `M₂₃` | yes, no new item |
 | S2247-19 | Fengler, *Transitive Permutation Groups of Prime Degree* (MSc thesis, RWTH Aachen 2018) | new body (confirmation) | Introduction; Chapter 2: Thm 2.29 (Burnside), Thm 2.37 (almost simple), Thm 2.38 (Guralnick's list) and Cor. 2.39 | yes, no new item |
+| S2247-20 | L. Işık, *On complete mappings and value sets of polynomials over finite fields*, PhD thesis, Sabancı University 2015 | new body | §1.2 pp. 9–12: `B(n)` and Thm 1.16 (the associated-Stirling enumeration, quoting Aksoy et al.); Thm 1.15 (cycle decomposition → rank); Thms 1.13–1.14 (restatements) | yes |
+| S2247-21 | J. Alves Oliveira–F. E. Brochero Martínez, *Permutation binomials over finite fields*, arXiv 1907.09355v1 (2019) | new body | Abstract, §1 (open problem and the `m!/m^m q + O(√q)` estimate), §3 Thm 3.2 and its proof, §4 example and closing remark | yes |
+| S2247-22 | Işık–Winterhof, *Carlitz rank and index*, arXiv 1611.06361 | **repeat** (S2243-12) | §2 eq. (5) (agreement with a Möbius map on `≥ q−Crk` points) and §3 Thm 1 (the index/rank bound) | no |
 
 ## Information
 
@@ -650,17 +708,23 @@ them unfoded would destroy content.
 | F2247-24 | **The rank-≤1 set generates `S_83`.** Carlitz (S2247-10, S2243-9 §1.1): affine maps and `x^{q−2}` generate all permutations; `x^{q−2}` is a patched Möbius map, i.e. rank 1. So the closure of the rank-≤1 family is `S_83`, although the family itself is not composition-closed. Zieve's `g=h∘h∘h` (`h=1−x^{q−2}`) is a transposition of rank exactly 3 (it fixes 81 points, so not rank 0/1/2). Non-commutation is therefore no obstruction; rank 2 is a description-cost rung, not a generating threshold. Zieve's `∞↔0` remark explains why a set of `q³−q` Möbius maps can generate `q!`: the composition is not a group action. | S2247-10, S2243-9 §1.1, S2247-1 | **new synthesis** (extends F2247-9, corrects F2247-18) |
 | F2247-25 | **The rational-function ladder does not contain rank 2.** S2247-12 Lemma 2.2: a degree-2 rational function permutes `P¹(F_q)` iff `q` is even and it is equivalent to `X²`, so on odd `q` there is no degree-2 permutation rational function. A rank-2 map is a degree-2 rational map with two values patched — not a bijection of `P¹`. The PRF classification starts at degree 3 (`X³`, its conjugate, or `X³−αX` in characteristic 3) and degree 4. Also, the paper's new binomials/quadrinomials/pentanomials are all over `F_{q²}`/`F_{q³}`, so at prime 83 they add nothing; the few-term classification is "not yet completely resolved". | S2247-12 (§1, §2, §4, §6) | new (scope) |
 | F2247-26 | **Finnish doubles a letter in 8.381 % of bigrams.** S2247-14: 7,448,536 of 88,871,176 bigrams are identical-letter pairs (29 types; `AA` 8th, `TT` 9th, `LL` 18th — three of the top twenty); S2247-15 agrees on the order (`TT` 1.81 %, `LL` 1.49 %, `AA` 1.21 %). S2247-16 gives the reason (long sounds are written double) and the frequency fact (matched CVCV/CVCCV pairs: 84 vs 185 per million). So a 1,027-letter Finnish text has about 86 doubles, against 0 in the eyes: no-double is imposed by the cipher, not by the language, and a stateless per-letter decoder cannot output natural Finnish. | S2247-14, S2247-15, S2247-16 + arithmetic | new (quantitative) |
+| F2247-27 | **The rank-`n` enumeration is published, and it gives `N₂`.** S2247-20 §1.2 (quoting Aksoy et al. 2009) states `B(0) = q(q−1)`, `B(1) = q²(q−1)`, `B(2) = q²(q−1)²`, and Theorem 1.16 gives the general `B(n)` as a sum of three terms in the associated Stirling numbers `S(2,k,s)`, valid for `2 ≤ n < (q−1)/2`. At 83: `B(2) = 46,321,636` (= §1.4), `B(0)+B(1) = q(q²−1) = 571,704` (= `N₁`), and the validity bound `2 < 41` holds. The first two sittings' caveat that `N₂` was "derived here, not published" is therefore **withdrawn**; the direct paper (S2243-7) is still unread, so the citation chain is thesis→Aksoy. | S2247-20 §1.2, Thm 1.16; S2243-7 (abstract); §1.4 arithmetic | **correction of status; published count** |
+| F2247-28 | **Published rank-from-cycle-decomposition theorem, with a scope edge.** S2247-20 Thm 1.15: if `f = τ₁…τ_s σ_m` with `σ_m` a permutation of `F_q` and disjoint cycles `τ_j` of length `l_j ≥ 2`, then `n = s+Σl_j−1` (or `+1` when `σ_m(x_m)` is outside every support, or `s+Σl_j` when `σ_m` is linear) is a valid rank, and `Crk = n` if `n < (q−1)/2` — at 83 the exactness threshold is 41. Caution: the two-pole form has its pole in `F_83`, so its Möbius part is not a permutation and the formula does not apply to it; the two shapes are complementary. | S2247-20 Thm 1.15 | new (theorem + scope caution) |
+| F2247-29 | **The 1,600-map binomial count is primary, not just survey-quoted.** S2247-21 Thm 3.2: for `gcd(n,(q−1)/2)=1` the number of `a` making `x^n(x^{(q−1)/2}+a)` permute is `(q−2+(−1)^n)/2`. At 83 the hypothesis is `gcd(n,41)=1`, true for all `1 ≤ n ≤ 40`, giving 40 (odd `n`) and 41 (even `n`, the extra being `a=0`) and hence 1,600 after removing the monomial. The paper also records that the exact count for general `m` is open and that the general estimate is `m!/m^m q + O(√q)`, which at `m = 2` is `q/2 = 41.5` — consistent with the exact 40/41. | S2247-21 Thm 3.2, §1, §4; arithmetic | new (primary confirmation) |
+| F2247-30 | **A name collision worth one line:** Szőnyi's *Around Rédei's theorem* is about Rédei's blocking-set/direction theorem, not Rédei functions; its abstract (the body is paywalled) describes "applications, variants, generalizations of Rédei's theorem" in that geometric sense. Rédei-function cycle structure lives in S2247-3/S2247-4. Separately, no published per-degree list at 83 was found: LMFDB's transitive-group page is behind a JS cookie gate and the GAP package page has no count table. | abstract of Szőnyi 1999; LMFDB/GAP routes | new (negative + scope) |
 
 ## Ideas
 
-None run. Each names a prediction about the published glyphs and a rough cost.
+None run. Each names a prediction about the published glyphs and a rough cost. The numbering matches the lane-1
+ledger (`notes/IDEAS.md`); the "fixed-label census, family by family" idea is the corrected **I2243-1** and is not
+duplicated here.
 
 | ID | idea | prediction | cost |
 | --- | --- | --- | --- |
 | I2247-1 | **Rank 2 with the corrected space.** Re-cost and then run the rank-2 rung under one declared naming: `2^25.47` descriptions (not `2^31.9`), the same 4/4 exact-gate preflight as AFFINE17 and PROJECTIVE13, and a fixed-point prefilter. | If the ladder story is right, rank 2 should die at a *later* cell than 164 with the same kind of UNSAT; a death at an earlier cell refutes the ladder, not just the rung. | 3–4 h, needs its own freeze |
-| I2247-2 | **Fixed-label census, family by family (corrected).** Count fixed labels per certified word. Valid bounds: rank 2 ≤ 4, monomial exactly 3, Dickson 3, translation 0, Rédei 3 (square) or an odd number; **binomials have no small bound** (`x^{42}+2x` fixes 42). Naming-free. | A word with 20 fixed labels excludes monomial/Dickson/rank-≤2/Rédei, but **not** the binomial rung; the census is a filter on named families, not on "short" families. | 45 min |
-| I2247-3 | **Two-deviation test.** With one declared naming, for each certified word compute the best Möbius agreement; rank 2 predicts agreement on exactly 81 of 83 labels, rank 1 on 82, rank 0 on 83. | Rank-2 moves should show 81/83 on every defined word; a word with best agreement ≤ 78 is not rank ≤ 2 at all. | 90 min, needs one declared naming |
-| I2247-4 | **Rédei capacity test.** Use the 24 cycle types (8 square + 16 non-square) as a filter: match each certified word's cycle type against them. | At most a handful of the 18 window relabellings can be Rédei by cycle type, and no assignment can separate 27 letters, so a Rédei reading should fail on capacity, not on language. | 30 min, no naming |
+| I2247-2 | **Two-deviation test.** With one declared naming, for each certified word compute the best Möbius agreement; rank 2 predicts agreement on exactly 81 of 83 labels, rank 1 on 82, rank 0 on 83. | Rank-2 moves should show 81/83 on every defined word; a word with best agreement ≤ 78 is not rank ≤ 2 at all. | 90 min, needs one declared naming |
+| I2247-3 | **Rédei capacity test.** Use the 24 cycle types (8 square + 16 non-square) as a filter: match each certified word's cycle type against them. | At most a handful of the 18 window relabellings can be Rédei by cycle type, and no assignment can separate 27 letters, so a Rédei reading should fail on capacity, not on language. | 30 min, no naming |
+| I2247-4 | **Rédei square-branch redundancy.** Drop the 1,640-map square branch and screen only the 984 non-square maps (24 exponents × 41 non-square `a`): the square branch is the monomial family cycle-for-cycle plus the fixed point `∞` (F2247-12). | A word matching a monomial type but not a non-square Rédei type is evidence *for* a monomial rule; a word matching a square-branch type and no monomial type would refute F2247-12. | 45 min, no naming |
 | I2247-5 | **Degree-≤ 7 completion, priced as maps.** Build the six linear orbits (`x`, `x³`, `x⁵`, square-`a` degree 5, non-square-`a` degree 5, `x⁷`; `48,581,228 ≈ 2^25.5` maps), then ask which certified words are *linearly conjugate* to a member (a cycle-type comparison). | Monomial-type words will match `x`, `x³`, `x⁵`, `x⁷` orbits; a word whose cycle type is outside the union (no cycle length in the divisor sets) kills the whole one-variable algebraic corner. | 2 h, needs one declared naming |
 | I2247-6 | **The binomial rung, at `1,600` maps.** Run the whole binomial family `x^n(x^{41}+a)` (`1≤n≤40`, 40 admissible `a` each) as the per-letter move under one declared naming, with the 4/4 gate; **do not** use a ≤4 fixed-point prefilter, because one member fixes 42 labels. | If a short algebraic rule is right, this 10.6-bit rung is the cheapest untested one; a clean UNSAT here is the first count-based exclusion below rank 2, and readable text would be the answer. | 1–2 h, needs its own freeze |
 | I2247-7 | **Rank-versus-length budget.** For each certified word of length `L`, a product of `L` rank-≤2 moves has rank ≤ `2L`; the complete-mapping ≥41 dichotomy is vacuous for `L ≥ 21`. | The 25–34-glyph windows cannot be excluded by the rank bound, so any claimed rank-2 exclusion must come from agreement or fixed points; only closed words of length ≤ 20 can be hit. | 30 min, naming-free |
@@ -671,6 +735,6 @@ None run. Each names a prediction about the published glyphs and a rough cost.
 
 The step set out to read the primaries behind the one-variable short-description rungs, and found that the previous gathering step had already read all of them as full bodies, so the first sitting became a check with arithmetic and this one added the adjacent primaries, a database record and the lane's Finnish statistics.
 Nothing was decrypted and nothing readable appeared, because nothing was run.
-The main numbers are that Carlitz rank 2 at 83 has exactly 46,321,636 members (2^25.47, not the 2^31.9 the ledger had), rank ≤ 1 has 571,704, the Rédei family has exactly 2,624 members in two different abelian groups, the degree-≤ 5 family is 48 million permutations in five linear classes, and the **binomial corner is exactly 1,600 maps (2^10.64)**, fifteen bits below rank 2 and the cheapest untested rung.
+The main numbers are that Carlitz rank 2 at 83 has exactly 46,321,636 members (2^25.47, not the 2^31.9 the ledger had), rank ≤ 1 has 571,704, the Rédei family has exactly 2,624 members in two different abelian groups, the degree-≤ 5 family is 48 million permutations in five linear classes, and the **binomial corner is exactly 1,600 maps (2^10.64)**, fifteen bits below rank 2 and the cheapest untested rung; the rank-2 and binomial counts are now both backed by published statements (a thesis quoting the 2009 enumeration, and the binomial paper's own Theorem 3.2), not only by arithmetic done here.
 Four ledger statements need correcting or extending: rank-2 fixed points are at most 4, Rédei cycles at 83 can be as long as 40, the "6.4 bits" degree row is a polynomial count compared against map counts, and the fixed-label census cannot be a general short-family filter because a binomial member fixes 42 labels; rank ≤ 1 already generates the whole symmetric group.
 The best next agent-only move is to run the 1,600-map binomial rung under a declared naming with its own freeze, before the more expensive rank-2 rung.

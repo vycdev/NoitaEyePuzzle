@@ -5,9 +5,11 @@
 Re-ranked after the 2243/2244 folds and step 2247's corrections (rank 2 costs `2^25.47` not `2^31.9`, a
 rank-2 move fixes ≤4 labels, a Rédei move at 83 can have cycles of length up to 40, the Rédei family has 2,624
 maps in 24-or-fewer cycle types, the degree-≤5 "85 maps" are five linear orbits totalling 48,016,330, and the
-**binomial corner is exactly 1,600 maps, 2^10.64 — the cheapest untested rung**). Order is plausibility ×
-cheapness; all are unrun, and each carries its prediction in [GATHER_2247](gather/GATHER_2247.md#ideas),
-[GATHER_2244](gather/GATHER_2244.md#ideas) or [GATHER_2243](gather/GATHER_2243.md#ideas).
+**binomial corner is exactly 1,600 maps, 2^10.64 — the cheapest untested rung**; the rank-2 and binomial counts
+are both published, the first quoted in a 2015 thesis from the 2009 enumeration, the second the binomial paper's
+own Theorem 3.2). Order is plausibility × cheapness; all are unrun, and each carries its prediction in
+[GATHER_2247](gather/GATHER_2247.md#ideas), [GATHER_2244](gather/GATHER_2244.md#ideas) or
+[GATHER_2243](gather/GATHER_2243.md#ideas).
 
 1. **I2247-9** Binomial count audit (30 min, naming-free). The precheck for the new cheapest rung; must pass
    before the rung is priced at 2^10.64.
@@ -15,7 +17,7 @@ cheapness; all are unrun, and each carries its prediction in [GATHER_2247](gathe
    cheapest untested per-letter family; do not use a ≤4 fixed-point prefilter.
 3. **I2244-11** Kullback period scan at 83 labels, null at 1/83, `p = 2…170` (1–2 h). The cheapest test that
    can still refute a short period.
-4. **I2247-4** Rédei square-branch redundancy: drop the square-`a` branch, screen only 984 non-square maps
+4. **I2247-4** Rédei square-branch redundancy: drop the square-`a` branch, screen only the 984 non-square maps
    (45 min, naming-free).
 5. **I2247-3** Rédei capacity: 24-or-fewer cycle types against a 27-letter alphabet (30 min, naming-free).
 6. **I2244-5** Repeat-bias existence: pair-distance distribution against a state-machine null (1 h).

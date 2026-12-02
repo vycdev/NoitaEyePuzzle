@@ -1,19 +1,20 @@
 <!-- Step 2247 rows, lane 1, 2026-12-02. Gathering only: no test was run, nothing was measured or fitted. -->
 
 **Daily summary, 2026-12-02 (step 2247, lane 1).** I read the papers behind the one-variable "short rule" ideas —
-Carlitz rank 2, the Rédei functions, the degree-7 classification and the prime-degree group lists — and found
-that the earlier gathering step had already read every one of them in full, so the first sitting was a check
-with hand arithmetic and the second added the adjacent primaries, the GAP group-library documentation and the
-lane's Finnish statistics. No readable text appeared, because nothing was decrypted or run. The useful numbers
-are that the rank-2 family at 83 has exactly 46,321,636 members rather than the 2^31.9 the record had, the Rédei
-family has exactly 2,624 members in two different abelian groups, the "85 maps" of the degree-≤5 menu are really
-five linear orbits totalling 48,016,330 permutations, and — the new find — the permutation binomials of F_83 are
-exactly 1,600 maps (2^10.64), fifteen bits below rank 2 and the cheapest untested rung. Four ledger statements
-are corrected or extended: a rank-2 move fixes at most 4 labels, a Rédei move at 83 can have an 8-cycle or a
-40-cycle, the degree row's "6.4 bits" compares polynomial counts with map counts, and the fixed-label census
-cannot be a general short-family filter because one binomial member, `x^42+2x`, fixes 42 labels; separately, the
-rank-≤1 maps already generate the whole symmetric group. The next step should run the 1,600-map binomial rung
-under a declared naming with its own freeze, before paying for rank 2.
+Carlitz rank 2, the Rédei functions, the degree-7 classification and the prime-degree group lists — and found that
+the earlier gathering step already held every primary in full, so the work became checks with hand arithmetic,
+adjacent primaries, the GAP group-library documentation and the lane's Finnish statistics. No readable text
+appeared, because nothing was decrypted or run. The useful numbers are that the rank-2 family at 83 has exactly
+46,321,636 members rather than the 2^31.9 the record had, the Rédei family has exactly 2,624 members in two
+different abelian groups, the "85 maps" of the degree-≤5 menu are really five linear orbits totalling 48,016,330
+permutations, and the permutation binomials of F_83 are exactly 1,600 maps (2^10.64), fifteen bits below rank 2
+and the cheapest untested rung. A 2015 Sabancı thesis quoting the 2009 enumeration and the binomial paper's own
+Theorem 3.2 make the rank-2 and binomial counts published rather than only derived here, while four ledger
+statements are corrected (a rank-2 move fixes at most 4 labels, a Rédei move at 83 can have a 40-cycle, the
+degree row's "6.4 bits" compares polynomial counts with map counts, and the fixed-label census cannot be a
+general short-family filter because `x^42+2x` fixes 42), and separately the rank-≤1 maps already generate the
+whole symmetric group. The next step should run the 1,600-map binomial rung under a declared naming with its own
+freeze, before paying for rank 2.
 
 # Step 2247 — Carlitz rank 2 and the one-variable primaries (gathering)
 
@@ -21,8 +22,8 @@ Reading only; nothing was run, fitted or measured, and no glyph was counted. Ful
 tables are in [GATHER_2247](gather/GATHER_2247.md); receipts under `results/gather_2247_20261202/`. Twenty rows
 folded from earlier lanes: the five 2243 rows missing from its pending file (I2243-1…-5) and 2244's accepted
 rows (I2244-1…-12, -15, -16, -18). Struck rows stay out: I2243-9; I2244-13, -14, -17. Nine further rows
-(I2247-1…-9) are this step's own; the duplicate Rédei square-branch row in the first draft was removed. None of
-the twenty-nine was run.
+(I2247-1…-9) are this step's own; the fixed-label census is folded into the corrected I2243-1 rather than
+duplicated. None of the twenty-nine was run.
 
 | ID | Hypothesis | Prediction for the published structure | Rough cost | Status |
 | --- | --- | --- | --- | --- |

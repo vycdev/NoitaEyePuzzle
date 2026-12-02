@@ -71,6 +71,22 @@ ACM DL Cloudflare; Encyclopedia of Mathematics, *O'Nan–Scott theorem* — 332-
 ScienceDirect shell; Topuzoğlu's 2014 survey — paywalled. The Jones–Zvonkin, Praeger and Fengler bodies were
 reachable and were read as confirmations.
 
+Third sitting (2026-12-02, routes for a published degree-83 group list and for Szőnyi):
+
+8. LMFDB `Groups/Transitive/?n=83` — 650-byte JavaScript cookie gate, no body with or without `Cookie: human=1`.
+9. GAP `transgrp` manual chapter (404) and package index page (50 KB, no per-degree count table).
+10. Szőnyi, *Around Rédei's theorem* — Elsevier record only; the abstract shows it is about Rédei's
+    blocking-set/direction theorem, not Rédei functions, so it is the wrong source for stage 2 anyway.
+
+## Third sitting, 08:13–08:36 UTC (the published enumeration and the binomial primary)
+
+| file | source | bytes | sha256 |
+| --- | --- | --- | --- |
+| `isik_thesis.pdf` | L. Işık, *On complete mappings and value sets of polynomials over finite fields*, PhD thesis, Sabancı 2015 | 590,449 | `1686a543fa01980af2e2d45ebdf5face23351ed3fd28440395fcab7149cc8cda` |
+| `oliv1907.pdf` | Alves Oliveira–Brochero Martínez, *Permutation binomials over finite fields*, arXiv 1907.09355v1 | 215,914 | `0414d0486c2676dae244f51f76e3a39cc7029b09acaa6e95a707e6f0266aa207` |
+| `lmfdb_t83.html` | LMFDB transitive-group page, degree 83 (JS cookie gate; no body) | 650 | `144492793e80a9e30be7afe64a6075ab7249f72f197f73b80a25d82388d37917` |
+| `transgrp.html`, `transgrp_pkg.html` | GAP transgrp manual 404 and package index page (no per-degree table) | 322 / 50,459 | `823b4bbc…`, `f8bab994…` |
+
 ## Arithmetic performed (no code, hand arithmetic on published constants)
 
 ```
@@ -104,4 +120,15 @@ fixed example x^42+2x:
   cycle type 1^42 41^1 ; weight 2
 rank/length:  crk(product of L rank-2 moves) <= 2L ; L=25 -> 50 >= 41 (vacuous), L<=20 for the 44/41 filter
 Finnish:      7,448,536 / 88,871,176 = 0.08381 ; 1,026 * 0.08381 = 86.0 doubles in 1,027 letters
+```
+
+Third sitting (checking the published formulas against §1.4's arithmetic):
+
+```
+Theorem 1.16 at n = 2: only s = 1 survives (floor(3/3) = 1, the other two sums are empty)
+  term = (q^2-q) * C(q,2) * S(2,2,1) * 2 = (q^2-q) * q(q-1) * 1 * 2 / 2 = q^2 (q-1)^2   [S(2,2,1)=1]
+  matches B(2) = q^2 (q-1)^2 stated two lines above it, and matches 46,321,636
+B(0) + B(1) = q(q-1) + q^2(q-1) = q(q^2-1) = 571,704                              [= N1]
+binomial hypothesis at 83: gcd(n, 41) = 1 for every 1 <= n <= 40 (41 prime) -> Thm 3.2 applies to all n
+estimate check: m!/m^m * q at m = 2, q = 83 -> 83/2 = 41.5, versus the exact 40 (odd n) and 41 (even n)
 ```
