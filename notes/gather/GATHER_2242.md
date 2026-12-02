@@ -650,12 +650,15 @@ in three directions at once.
 | The ledger's only other naming-free line | `notes/IDEAS.md:36332` (step 1130) | "Eye and four Eye-parent nulls **CAPPED**" — a different step, a different state |
 
 **None of the 17 is capped**, so "all capped" is the wrong word for them; and 17 authorized searches happened, so
-"no Eye authorization" is stale front matter the note never marks superseded. What the receipt actually holds is a
+"no Eye authorization" is stale front matter the note never marks superseded. The cell's own frozen release makes
+the collision explicit: `results/naming_nonaffine_20261103/EYE_RUN951.md:10-12` says "**Capped searches are
+INCOMPLETE, never empty**" and reserves `EYE_EMPTY` for "Full DFS EMPTY", so the ledger applies the word the
+protocol reserves for *unfinished* searches to seventeen searches the protocol records as *finished empty*. What the receipt actually holds is a
 **measured depth ceiling**: every naming-free Eye search died between the 4th and 11th glyph of its shortest body,
 with the same depth profile the four matched nulls reach, and `EYE_EMPTY` therefore means "empty to the depth
 reached", not "exhausted". The note knows this (its caveat is precise); the ledger does not, and the parked state
 inherits the ledger. Two exact pointers: `notes/NAMING_NONAFFINE_20261103.md:40,74-78` and
-`results/naming_nonaffine_20261103/EYE_RESULTS.json`.
+`results/naming_nonaffine_20261103/EYE_RESULTS.json`; `results/naming_nonaffine_20261103/EYE_RUN951.md:10-12`.
 
 ## The 31-card rung is a budget surface, not a wall
 
@@ -834,9 +837,10 @@ is accurate.
 | 04:56:47 | `BANKVARIANT` read and F2242-37 added; the counts section below appended |
 | 04:57:54 | sixteen Nov-28/29 move-line notes read to headline + NEXT (listed under Found, not read); receipts and `FILES.md` written; artifact-budget check PASS (0 staged bytes) |
 
-**Counts for the whole step.** Sources **101** (36 + 13 + 52 distinct documents; written as 50 table rows because
-six audits, eight reading-order notes, seven newest-engine notes and the four `ADJACENT_*`/mod-101 design notes share
-rows). Information items **37**; ideas **24**. Ideas I2242-1..24, none run.
+**Counts for the whole step.** Sources **108** distinct documents (36 + 13 + 59), printed as rows S2242-1..78 plus
+the unnumbered site/deck table above, because six audits, eight reading-order notes, seven newest-engine notes and the
+four `ADJACENT_*`/mod-101 design notes share rows, and sixteen further notes were read to headline + NEXT only and are
+not counted. Information items **37**; ideas **24** (I2242-1..24), none run.
 
 **Why 37 rather than about 25.** Items 26–30 were justified by session 2. The seven added here are separately new:
 **31** is a three-way document contradiction on a live model (no other item concerns the naming line); **32** is a
@@ -846,9 +850,9 @@ that exists nowhere; **34** splits one gate's 0/2 into an unresolved size, a cap
 row states; **37** is an Eye exclusion with a censored positive control, described as survived in its own note.
 
 **Reading and writing, measured separately.** Session 1 read 43 min (03:28–04:11); session 2 read 28 min
-(04:14–04:42); session 3 read 04:43–05:00, **17 minutes of wall clock**, in which 52 documents were read at
-claim/NEXT depth, sixteen more to headline + NEXT, and nine receipts were counted. **Total reading: 88 minutes.**
-That is 32 short of the 120-minute floor and 22 short of the continuation's 110-minute mark, and the reason is that this lane's reading is batched:
+(04:14–04:42); session 3 read 04:43–05:02, **19 minutes of wall clock**, in which 59 documents were read at
+claim/NEXT depth, sixteen more to headline + NEXT, and nine receipts were counted. **Total reading: 90 minutes.**
+That is 30 short of the 120-minute floor and 20 short of the continuation's 110-minute mark, and the reason is that this lane's reading is batched:
 the 2239 list was exhausted in session 1, and sessions 2–3 opened 51 further notes of which 44 resolved to "held in
 the ledger". **Writing and correction: 28 + 30 + about 22 minutes = 80 minutes**, including one retraction of my own
 item (I2242-5/F2242-18), one correction of a count in session 2's Luna row, and the removal of one claim I could not
@@ -871,3 +875,43 @@ setting and a cap or a wall at the next, and **none added an item** — the ledg
 executions were `grep`, `awk`, `sed`, `wc`, `ls`, and `python3 -c json.load` to print scalar fields of sealed
 receipts. No Eye input read or hashed; no private fixture, historical answer, game, login, download, contact,
 settings change or external post.
+
+## Last pass: the site and deck lines' completed passes (held, no item)
+
+The complement filter's remaining `*SITE*`/`*DECK*`/`*BANK*` names with no gather mention were read to claim + NEXT.
+They matter because, unlike the capped line above, these are the record's *completed* passes, and their controls are
+genuinely keyless rather than capped:
+
+| Note | Claim | Controls |
+| --- | --- | --- |
+| `SITEREPAIR_20261129` (2075, P19) | Move supplied, site withheld: sw2075-v1 recovered 4/4 reset decks from 24 scrambled cards; 3/4 fresh sheets met 98 % + exact re-encryption, one character-exact | **4/4 keyless** |
+| `DECKREADY_20261128` (2012) | co2012-v1 passed the deck-supplied gate 4/4, three exact texts, the fourth 1,026/1,027 certified by replay | **8/8 no legal full key** |
+| `PANEL30_20261128` (2020, Gate A) | 30 opening equality tokens per body: 3 reads (1,334 / 459 / 141 s), the fourth a CPU cap at 1,800 s | **2/2 proved keyless, including the 270-glyph-preserving shuffle** |
+| `W4GATEPACK_20261122` (1581) | 29-card floor readers: both plants 1,027/1,027; both shuffles UNSAT in 22 s | **2/2 UNSAT** |
+| `FREESITE8_20261126` (1822) | 720 letters, sites withheld: 5/8 pilot, 2/4 fresh; an earlier capped 840-letter English deck read exactly once its first-ranked release got the full continuation | **2/2 keyless** |
+| `JOINTSITES_20261125` (1789) | Joint bank fitting covered 6/6 fresh banks (2/6 at step 1788); V4w read 1/6 holdouts | — |
+| `KEYDECKREST_20261129` (2090) | 34,561,994 literal reset decks **stayed gated**: the 50-minute power stage capped before the larger cohorts | 0 reads |
+
+So the record's cleanest tutorial results are all **one-component-supplied** (move supplied, or deck supplied, or
+30 opening tokens supplied), and every one of them has real keyless controls. That is the mirror image of the cost-
+bound line in `F2242-36`: where a component is supplied the reader works and the nulls finish in seconds; where all
+three are withheld the same reader caps. No ledger row joins those two facts, but each pass is held accurately in
+its own row, so this is a held observation and not an item.
+
+## Five-line summary, whole step
+
+I read the thirteen bank, deck, reader and site notes, the six October 30 audits, the twenty-four remaining run notes
+on the 2239 list, the newest gate layer that no gathering step had touched, and the site/deck passes, and I checked
+**thirty-nine quoted run numbers against the sealed receipts that produced them**. Almost every number reproduces,
+and each note's own disclosure of a capped, censored or never-started run is honest; the failures are downstream, in
+one-line ledger rows and in the working summary, where "no key" means both "exhausted" and "out of time".
+The five defects that matter most are these: a completed 0/3 recombination is recorded as "pending"; the deck
+ladder's 0/4 hides 600 certified completions and two arms that timed out at depth three and twelve; the largest
+Eye opening menu finished 39/39 UNSAT in a job nobody collected; the naming-free line is written as "all capped"
+when its seventeen searches all finished empty after four to eleven glyphs; and the newest crib gate's 2/4 hides an
+unresolved size, a 2.7× allocation overrun and one sheet 436 seconds past its own cap.
+I also corrected two of this step's own earlier findings: the two-window crib test I listed as never run was run on
+the same day (and refuted the prediction built on it), and a "dropped" seeded-frontier calibration is capped rather
+than dropped. Nothing was run — no test, solver, statistic on the eyes or glyph count — so every claim above is a
+reading of receipts, and the two ideas this step proposes that survive untouched are the 720-letter replay and the
+43-card exact prefix enumeration, both of which have retained inputs and cost two to three hours each.
