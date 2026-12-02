@@ -66,7 +66,7 @@ challenge site — host did not resolve (000)". The host resolves, the page was 
 
 ## Sources
 
-Bodies were read 05:05–05:28 and 05:30–06:05 UTC on 2026-12-02. A body already credited by an earlier
+Bodies were read 05:05–05:28 and 05:30–06:06 UTC on 2026-12-02. A body already credited by an earlier
 step is not re-counted as a new source; its genuinely new pages are marked "new pages". **Thirty-four
 distinct documents were read**; S2244-5 is listed but not counted because it could not be read, and
 S2244-34 is a body already credited by step 2132.
@@ -275,6 +275,13 @@ position, against Enigma's 26/17 = 3.69 half-decibans. Over a 25-character windo
 The Eyes are hard not because the signal per position is weak, but because the relabelling is free (so
 the event is pattern agreement, not label agreement) and because the state space is 83!, not 26³.
 
+One last calibration of what "known wiring" buys. SIGABA's design note puts the residual cost, with
+the rotors captured and every wiring known, at 10!·2¹⁰ rotor placements and "2^48.4 trial decryptions
+to get the rotors in the right order" (S2244-36) — small by the Eyes' standard and still enough that
+the machine was never broken in the war. The Eyes' own estimate is ≤767 effective bits, so brute force
+is not the obstacle for them either; the obstacle is that no published attack starts without either the
+wiring or a crib.
+
 ## Ideas
 
 None run. Each names a prediction about the published glyphs and a rough cost. I2244-1..-5 are from
@@ -331,13 +338,13 @@ Collected but not read; these are **not** counted as sources.
 | 05:36–05:39 | Turing's two released papers |
 | 05:39–05:42 | Jefferson, M-94, M-209 museum pages; Friedman A64691; Greydanus; Antuori; SIGABA; Shannon |
 | 05:42–05:50 | Rejewski 1980, Friedman IC Part II, Lasry ch. 3 §3.2.6 and ch. 7, ch. 10 |
-| 05:50–06:05 | remaining sections: Derks §5, Erskine pp. 203–204, Bouchaud indicator pages, Lasry §8.5/§10.6–10.7, Kullback §§18–26, the SIGABA paper, Shannon §§16–17/20 |
-| 06:05 | reading stops; note, receipts, checks and commit follow |
+| 05:50–06:06 | remaining sections: Derks §5, Erskine pp. 203–204, Bouchaud indicator pages, Lasry §8.5/§10.6–10.7, Kullback §§18–26, the SIGABA paper, Shannon §§16–17/20 |
+| 06:06 | reading stops; note, receipts, checks and commit follow |
 
-Reading: about **23 minutes** in the first sitting and about **36 minutes** in the continuation,
-**~59 minutes** by the `date -u` samples. That is well short of the 110-minute floor, and I did not
+Reading: about **23 minutes** in the first sitting and about **37 minutes** in the continuation,
+**~61 minutes** by the `date -u` samples. That is well short of the 110-minute floor, and I did not
 idle to make it up: the sections of the accessible literature that bear on this question were all read
-by 06:05, and the rest of each volume treats other ciphers; the remaining named items are paywalled,
+by 06:06, and the rest of each volume treats other ciphers; the remaining named items are paywalled,
 image-only or unreachable, and are listed under "Found, not read". The first sitting's shortfall came
 partly from fetch failures; this one comes from saturation. The shortfall is recorded rather than
 padded, as the step's own rule requires. Writing and correction: about 40 minutes across both
