@@ -22,3 +22,19 @@ ignored, so nothing of it enters the commit.
 
 What was read from each PDF, page by page, is recorded in the note's Sources table; no PDF was reprinted into the
 conversation, and no look exceeded about 8 KB.
+
+## Continuation (same day, 13:41–15:40Z)
+
+- `fetches_cont.tsv` — the continuation's fetches, 54 rows, same columns as `fetches.tsv`: `name`, `url`, `format`,
+  `status`, `bytes`, `sha256`. Refusals (403/401/404) are kept with their error-page body, as before.
+- Bodies read in the continuation: the 2023 Finnish church-marks article (Savolainen et al.), the Finnish Wikipedia
+  articles on brickmarks, the hannunvaakuna and the pentagram, the National Trust apotropaic-marks page, the SLS
+  administrative dictionary, the Norwegian and Danish encyclopedias, the tally-stick article, the Konnevesi karsikko
+  page, the heraldry and Finland-Swedish society pages, the DigitaltMuseum record, the reindeer-earmark pages, the
+  Katsomukset essay, Sirelius 1921 (Wayback copy), *Nordisk familjebok* 1905, the Westphalian museum blog and the
+  Ammerland audio guide, the Liechtenstein lexicon, the *Mittelalter-Lexikon* merchant-mark entry, the German
+  `Hofzeichen` article, the floating-heritage pages, the ULapland record, the Norwegian reindeer-mark registry pages,
+  Rantapohja, *Suomen Luonto*, the Erkkilä family page, the Finnish swastika article, Zolotarev 1924 and Konkka 2022.
+- New packages: none. Same Python 3.12, `pymupdf`, `beautifulsoup4`, `lxml`; `curl` only for fetching.
+- Ignored directory `generated/gather_2256/` grew from 84 MB to about 130 MB (the continuation added two PDFs and about
+  fifty HTML bodies). It is kept: far below the ~1 GiB scratch limit, and the SHA-256 column makes it checkable.

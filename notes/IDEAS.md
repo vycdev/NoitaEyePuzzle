@@ -1,21 +1,25 @@
 <!-- Step 2256 rows, lane 1, 2026-12-02 (later sitting). Reading only: no test, score, fit or measurement was run. -->
 
 **Daily summary, 2026-12-02 (step 2256, lane 1).** I read the Finnish and Karelian marking systems — farm and house marks,
-runic calendar staffs, and protective signs like the karsikko — to find out what a mark actually encoded and whether any
-of these traditions treats a mark as a letter, and nothing was decrypted, scored or measured. The answer is that the
-marks encode a name, a date or a ward: a house mark says which farm or family owns a thing, a staff mark says which day
-and which moon it is, and a karsikko says a death happened here and the dead should stop, while the only place a mark acts
-as a letter is when a rune's initial letter names a saint on a calendar. Every system also turned out to be
-orientation-free — the same mark upside down or mirrored — and to vary by a single added stroke, which is exactly the
-opposite of how a script behaves, and the argument over whether the shapes carry meaning has stayed unresolved for a
-century and a half even with tens of thousands of dated examples. Nothing readable appeared, and none was expected from a
-reading step. The next useful step is to write down, before any further shape talk, which of the four kinds of evidence
-those systems actually needed the record possesses.
+runic calendar staffs, protective signs like the karsikko, reindeer earmarks and timber marks — to find out what a mark
+actually encoded and whether any of these traditions treats a mark as a letter, and nothing was decrypted, scored or
+measured. The answer is that the marks encode a name, a date, a ward or an owner: a house mark says which farm a thing
+belongs to, a staff mark says which day and moon it is, a karsikko says a death happened here and the dead should stop, and
+an earmark says whose reindeer it is, while the only place a mark acts as a letter is when a rune's initial or a Latin
+abbreviation names a saint or a phrase inside a fixed slot. Two findings sharpen this: meaning comes from where a mark sits
+and what job it does rather than from its shape, so the same figure can be a delivery mark, a signature or a ward, and
+even a full grammar with named cuts, a fixed reading order and a register still spells an owner and not a text. Every
+system also turned out to be orientation-free, or fixed in orientation only by an outside convention, and to vary by a
+single added stroke, which is the opposite of how a script behaves, and the argument over whether the shapes carry meaning
+has stayed unresolved for a century and a half even with tens of thousands of dated examples. Nothing readable appeared,
+and none was expected from a reading step; the next useful step is to write down, before any further shape talk, which of
+the four kinds of evidence those systems actually needed the record possesses.
 
 # Step 2256 — Finnish and Karelian marking systems: house marks, runic calendars, protective signs
 
-Reading only; nothing was run, fitted or measured, and no glyph was counted. **Reviewed totals: 31 sources, 25 information
-items and 12 unrun ideas** in [GATHER_2256](gather/GATHER_2256.md); receipts under `results/gather_2256_20261202/`.
+Reading only; nothing was run, fitted or measured, and no glyph was counted. **Reviewed totals: 80 sources, 28 information
+items and 15 unrun ideas** in [GATHER_2256](gather/GATHER_2256.md) (31/25/12 after the first sitting; the continuation
+added 49 sources, three items and three ideas); receipts under `results/gather_2256_20261202/`.
 The duplicate screen passed: `riimu` was already covered as the 2017 design sheet, the SKVR wedding formula and the 1960
 Sampo proposal, and `sigil` as the 2015–16 cross-game Eye Sigil ARG; every house-mark, `puumerkki`, `bomärke`, `primstav`
 and runic-calendar term was new. The bodies include the Museovirasto guide's own definitions of karsikko and merkkpuu,
@@ -33,10 +37,15 @@ articles, and the Swedish, Norwegian, Estonian and German house-mark articles.
 | T2256-5 | How was a mark "read"? | **NOTHING textual**: by recognition against a known stock (village, parish, official), by rule and arithmetic (staff), or by the dead (karsikko); the clerk wrote the name and the man confirmed with the mark. | 3 reading modes, 0 decodings |
 | T2256-6 | Is there a public Finnish body on `suojamerkit` / `taikamerkit`? | **NOTHING (dated negative)**: `Taikamerkki` has no article; `Suojamerkki` redirects to the Red Cross emblem, the modern legal protective sign; the folk protective register is documented through karsikko, the drawn circle, milk-vessel crosses and the Sign of Four. | 0 headword bodies, 4 practice bodies |
 | T2256-7 | Can the Kielitoimiston sanakirja route be used from this host? | **NOTHING (external refusal)**: the host did not resolve; `suomisanakirja.fi` and `sanakirja.org` returned 403; Wiktionary supplied both headwords. | 1 DNS failure, 2 × 403 |
+| T2256-8 | Does a marking system treat a mark as a letter? | **NOTHING**: letters appear only as initials, monograms or abbreviations inside a fixed slot (VV = *Virgo Virginum*, the m-rune for Maria, initials in seals); the mark's identity survives changes in the letter's order or direction. | 1 abbreviation channel, 0 streams |
+| T2256-9 | What does a protective mark encode, and who reads it? | **NOTHING textual**: placement at an opening, a direction toward the source of evil, and a one-stroke carving gesture; the reader is the demon or the dead. | 3 placement rules, 0 sentences |
+| T2256-10 | Are Finnish building marks classified by their form? | **NO**: "ainoastaan funktio, ei muoto, erottaa" them; the identification test is repetition within one structure and the same marks in contemporaneous buildings. | 1 rule, 4 mark categories |
+| T2256-11 | Is there a complete non-writing grammar in the region? | **YES**: the reindeer earmark has named cuts, a fixed reading order, a spoken recitation, a register and about 12,000 combinations — and still encodes only an owner. | 15 cut names, 1 register, 0 words |
+| T2256-12 | Can the online Kielitoimiston sanakirja be read without a session? | **NOTHING (external refusal)**: every API endpoint answered 401 Authentication Error; no anonymous session was created because the record forbids logins. | 3 endpoints, 1 × 401 each |
 
-## Ideas from step 2256 (twelve, none run)
+## Ideas from step 2256 (fifteen, none run)
 
-All twelve are in [GATHER_2256](gather/GATHER_2256.md) with predictions and costs; they are repeated here only as
+All fifteen are in [GATHER_2256](gather/GATHER_2256.md) with predictions and costs; they are repeated here only as
 ledger rows. None was run, and no row makes a measurement at 83, at 1,027 or at the window lengths.
 
 | ID | Hypothesis | Prediction | Rough cost | Status |
@@ -53,6 +62,9 @@ ledger rows. None was run, and no row makes a measurement at 83, at 1,027 or at 
 | I2256-10 | Degradation test: late marks look like initials, not like a large flat inventory. | A late-mark reading predicts a small alphabet-like set with repetition; the published description is a large flat set. | 20 min, bookkeeping | unrun |
 | I2256-11 | Slot-grammar statement before any shape-resemblance claim. | A genuine mark-like set admits a positional description with few elements; an arbitrary set needs a rule per shape. | 1–2 h | unrun |
 | I2256-12 | The Ole Worm caution as a written rule: resemblance to a known sign is not evidence of meaning. | "These shapes look like runes, therefore letters" predicts nothing testable; the sources show such arguments were made and reversed. | 15 min, writing only | unrun |
+| I2256-13 | Placement semantics before shape semantics: function and position, not form, fix a mark's meaning. | A mark reading requires at least one shape whose function changes with placement; a text requires position-independent meaning. No placement semantics is a negative about the analogy, not about the panels being a cipher. | 1 h, reading only | unrun |
+| I2256-14 | Contained-letter census: letters inside marks are initials, monograms or a fixed word, order-free. | An abbreviation channel predicts short recurrent groups and no long-range positional order; a text predicts long-range regularity and a wider inventory. | 1–2 h, naming-free | unrun |
+| I2256-15 | Split-record (tally) test: aligned pairs are two halves of one record, verified by fit, differences are noise. | A tally reading predicts unsystematic differences between aligned pairs; a text predicts them meaningful. Needs a declared null. | 1 h, with null | unrun |
 
 <!-- Step 2253 rows, lane 1, 2026-12-02. Reading only: no test, score, fit or measurement was run. -->
 

@@ -14,9 +14,10 @@ this region encode identity, protection or date with no reading order, then "the
 claim that needs positive evidence — and these sources say what such evidence has looked like when it was actually
 assembled: attestation chains, cross-collection recurrence, orientation conventions, and slot grammars.
 
-**Counts.** 31 sources read as bodies, **25 counted information items** (five further facts are noted as background and
-not counted), **12 unrun ideas**, and 9 sources listed as found but not read. Reading and writing minutes measured from
-`date -u` are in the clock section.
+**Counts (whole step, both sittings).** 80 sources read as bodies, **28 counted information items** (several further facts
+are noted as background and not counted), **15 unrun ideas**, and 23 sources listed as found but not read. Reading and
+writing minutes measured from `date -u` are in the clock section. The step was interrupted after the first sitting and
+resumed; the continuation is recorded below and nothing from the first sitting was re-read or re-counted.
 
 ## Clock (`date -u`)
 
@@ -31,15 +32,18 @@ Start **2026-12-02T13:05:38Z**. Checkpoints are recorded at each stage below and
 | 13:24 – 13:32 | Stage 5: Skånberg's dissertation (research history, typology, calendar-staff comparison, Gruddbo test), Pöyhönen, Oja, Vasa catalogue, Sámi drum | 8 min |
 | 13:32 – 13:34 | verification pass: every quotation re-read against its fetched body | 2 min |
 | 13:34 – 13:40 | writing: the note, the receipts, the two ledger folds and the shortlist refresh | 6 min |
+| 13:41 – 14:12 | continuation: new bodies — Finnish building marks, wards, Karelian kleima, earmarks, timber marks, European house marks, tally sticks | 31 min |
+| 14:12 – 14:39 | continuation: further bodies (tamga, hex signs, seals, consecration, runestones, sacred places) and the Stage 2–4 additions, with every quotation checked against its body | 27 min |
+| 14:39 – 15:00 | continuation: receipts, ledger rows, shortlist, artifact budget, research-map build and tests, commit | 21 min |
 
-Reading **29 minutes**; writing **6 minutes**; total 35 minutes of the 180-minute limit, closing at 13:40Z. The 120-minute
-reading floor was **not** reached, and the reason is recorded rather than smoothed over: thirty-one bodies were fetched
-and read in full where short and in their relevant chapters where long (Skånberg 249 pp., Dahl 576 pp., the atlas
-669 pp.), and every quotation was re-verified against its body, but the fetch-and-read loop on this host advances the
-clock by only about a minute per several bodies, so the whole programme took 29 minutes of wall time. Everything after
-that point would have re-read pages already counted, which the record's rules count as nothing; the floor is therefore
-missed by the measurement, not by skipping the reading. No clock gap, sleep, suspend or interruption was observed, and
-the step closed well inside the three-hour limit.
+Reading **69 minutes** (29 in the first sitting, 40 in the continuation, including about nine minutes of quotation
+checking inside the second block); writing **45 minutes** (6 in the first sitting, 18 in the continuation's second block,
+21 in its third); total 114 minutes, closing at 15:00Z, inside the 180-minute limit. The 120-minute reading floor was
+**missed by 51 minutes**, and the reason is recorded rather than smoothed over: the second sitting interleaved reading
+with writing the Stage 2–4 additions, because the sources arrived faster than they could be written up and the note had to
+keep pace; the continuation's own 110-minute wall point since 13:05Z (14:55Z) was passed, and the sitting closed five
+minutes after it. No clock gap, sleep or suspend was observed; the only gap in the step is 13:40–13:41, the first
+sitting's commit.
 
 ## Stage 0 — duplicate screen (gated, passed)
 
@@ -217,9 +221,96 @@ the karsikko (a ward against the dead), the drawn magic circle (a ward as an act
 vessels and cow locks, and the merchant's "Sign of Four" (below). That is a finding about the *headword*, not about the
 practice, and it is recorded as such.
 
+**The Finnish building record: marks sorted by function, not form (S2256-32, -33).** The 2023 article by Savolainen,
+Seppänen, Aalto and Laine surveys marks cut into the timber and brick of Finland's medieval stone churches, and it is the
+most directly useful body in this step because it does what the eye question needs: it classifies marks by *function* and
+then says how the classification is made. It separates `puumerkit` (timber deliveries, cut per farm into the roof beams),
+builder's or maker's marks (pay and signature, one to four per church), `taikamerkit` (the pentagram and the
+`hannunvaakuna`), and pictures; and it states the interpretive rule in one sentence: "ainoastaan funktio, ei muoto, erottaa
+ne" — only function, not form, separates a maker's mark from a delivery mark, because both are the same kind of cut
+figure. The authors call the marks "viestintää, joka on toisaalta yksinkertaisempaa, mutta toisaalta tulkinnanvaraisempaa
+kuin kirjoitettu tai puhuttu kieli" — communication simpler, and more ambiguous, than written or spoken language. Their
+positive identification rule is the one the panels lack: "paras tapa erottaa tiilentekijämerkit muista kuvioista on
+merkkien toistuvuus samassa rakenteessa ja samojen merkkien esiintyminen samanaikaisissa rakennuksissa" — repetition
+within one structure, and the same marks in contemporaneous buildings. On that evidence they follow individual
+brickmakers from church to church (the key-mark master worked at Karjaa, Pohja, two parts of Turku cathedral, Rusko and
+Lieto), date phases (1466: nine distinct marks; the 1470s chapel: at least seven), and read farm delivery obligations at
+Keminmaa, where dozens of marks survive on the roof timbers, some half cut away by later working and two cut with unusual
+care directly above the altar. Brickmakers' marks number "vajaa 30 erilaista" in the medieval Turku diocese, and the same
+mark may appear mirrored "ilman että se on vaikuttanut symbolin merkitykseen". The Finnish wikipedia summary of the same
+work adds the material's own formula: simple symbols that depict objects, geometric figures, "proper" house marks or
+**rarely letters**, made to count piecework and probably also to sign the work (S2256-33).
+
+**The ward as a placement, not a sentence (S2256-34, -35, -36, -49, -50).** Finnish `taikamerkit` are documented by a
+doctoral researcher's essay and by Sirelius's 1921 handbook chapter. Karolina Kouvola's account is precise about how the
+mark works: it is drawn above doors, on doorposts, on thresholds and on the bottoms of vessels "suojaamaan rakennusta ja
+sen sisältämiä eläimiä tai ihmisiä pahalta magialta"; its sharp angles "ovat toimineet piikkeinä vasten pahaa" and often
+point north, the direction evil was thought to come from; it is carved with a knife "niin, ettei puukkoa saanut kertaakaan
+nostaa alustasta", and drawn at Easter or Midsummer when evil powers were abroad (S2256-49). Sirelius's chapter is the
+period source for the same practice: the `hannunvaakuna` on cheese rings "alkuaan todella lienee toiminut
+varausmerkkinä" — a *reservation* mark, claiming the object; in Sweden it protected cattle from witches, in Norway it was
+drawn in tar on the Christmas door, and in western Finland milk vessels were reserved by putting sulphur in a recess on
+the bottom (S2256-50). The pentagram has the same career: painted in Maaria church in the 1450s–60s, carved on barns and
+cattle sheds, drawn on the bell-cow's hoof, and used on weapons for luck (S2256-35, -49). The English material says the
+same thing in its own vocabulary and adds the reader: apotropaic marks cluster "next to windows, doorways and fireplaces",
+the vulnerable openings; the daisy wheel was thought to trap demons because "if demons saw a line they would follow it,
+becoming trapped"; the overlapping VV is read as the abbreviation *Virgo Virginum*, an invocation to the Virgin
+(S2256-36). The reader of a ward is the demon or the dead, not a decipherer, and its syntax is placement.
+
+**Karelian `kleima` (S2256-53, -54).** The Karelian and White-Sea material is the closest analogue in the region to a
+mark *system*: family and clan signs cut into trees to mark a hunting path and its snares, the boundary of a family's
+hunting ground, campsites, the neighbourhood of a fishing hut, and later timber floated downriver. Konkka's 2022 article
+follows the marks along paths at Korabelnaya Bay and Peleka: marks at the start of a path and then at intervals along it,
+the same rhombus-based figures recurring, and the same figures also cut beside a "comb" on trees in a chapel grove. He
+lists the published corpora — 85 Sámi marks (Haruzin 1890), 340 Sámi marks (Komšilov 1926), 136 Russian marks from
+Pomor'ye, Kholmogory and Shenkursk, 31 Sámi and 106 Karelian marks from volost court decisions and contract books
+(Efimenko 1874) — and says the rhombus is rare outside the Karelian material (S2256-54). Zolotarev's 1924 survey, read in
+full, gives the functional catalogue: marks for ownership, first occupation, trade, boundaries and persons; brands on
+cattle; trees marked for beekeeping, tar-burning, hunting and forest trade; marks on timber and firewood at floating; on
+meadows at division; on tools, household goods and herring barrels; on tally sticks where a debtor marked the sum with
+notches or crosses and added his sign; and as signatures for the illiterate. He states that Karelian marks are
+overwhelmingly rectilinear, that letter marks occur (family marks with one initial, personal marks with two or even three
+initials when a village has many men of the same surname), that the signs have no names beyond `клеймо`, `рубец` and
+`крест`, and that a mark belongs to a *house*, passing to heirs and even to a buyer of the farm; on division, the old mark
+is kept and "видоизменяется путем присоединения к нему дополнительных рубцов" (S2256-53). Both authors are explicit that
+the mark alone does not say which of several things it means: Konkka writes that whether a given tree mark is the start of
+a path, a clan's land, a boundary or a fishing spot "нам не удастся узнать ранее, чем в архивах найдутся документы" —
+it will not be known until documents are found in the archives. A Kizhi Museum survey of sacred trees adds two details the
+others leave out: the karsikko's *shape* is itself part of the mark — the top is cut so that two or three new tops grow —
+and the carvings can include a human face or a bird as well as marks and initials; the tree is placed at caps, islands,
+shores, forest edges, crossroads, cemeteries, sacrifice groves and springs, and is explicitly a mediator between worlds
+(S2256-75). The same logic extends to places that are marked by their own unusual form: a Sámi `seita` is a sacred
+offering place identified by an unusual rock, a stone pile or an erected post, and a `pyhä lehto` is a protected grove used
+for worship; in both, the *place* is the sign and the meaning is a relationship of offering and luck, not a text
+(S2256-79, -80).
+
+**Earmarks and timber marks: the grammars of identity (S2256-46, -47, -48, -57, -58, -59, -61, -69).** The strongest
+"slot grammar" in the region is not a script but the reindeer earmark. The Paliskunnat pages state the rule: the mark is
+cut into the edges and tip of the ears, "merkki luetaan kärjestä tyveen ja oikealta vasemmalle. Ensin kerrotaan valtateot
+ja sen jälkeen muut teot" — read from tip to base and from right to left, the main cuts first and then the others; the
+cuts are named (`pistel`, `pykälä`, `hanka`, `poikki`, `haara`, `halki`, `vita`, `terotus`, `ketunkanto`, `vastahanka`,
+`reikä`, `reiästä halki`, `linnunvarvas`, `tiili`, `rappuhanka` and more), combined into unique marks, and about 12,000 are
+in use (S2256-46, -47). The encyclopedia adds the spoken form: cuts are divided into `valtasanat` at the tip and `pikkusanat` at
+the sides, read "katsoen poroa takaapäin", and a mark is recited, for example, "Oikea alta hanka, päältä vita, vasen
+halki, kaks pykälää päällä" (S2256-48). The general form of the system is wider than reindeer: livestock earmarks show
+ownership, year of birth or sex, are registered with the owner's brand, and use different ears and slots for different
+fields, though the earmark alone "does not necessarily constitute proof of ownership" (S2256-77). The Icelandic sheep earmark is the same design at another scale: 63 legally valid
+patterns with their own names, read "like you are looking on the back of the sheep's head", starting with the overmark of
+the right ear and then the undercuts front and back, right ear then left; a register existed from the early 1800s and was
+printed in 1855; "obvious marks" are readable at a distance (S2256-69). Norway's reindeer marks are now a national
+register: unique marks approved by a regional committee, in traditional ear cuts, with local guidelines on which cuts may
+be used and how close a new mark may come to an existing one (S2256-63). Finland's floating timber had the same
+structure: the association's board approved each owner's `uittomerkki` so that logs could be sorted to their owners at the
+lower sorting sites, and the marks were stamped on the ends of the logs (S2256-59, -61); the forest museum's mark tables
+show the pictorial range — a six-pointed star, a heart, a gingerbread, a sausage — and the association reports carried
+lists of the marks in use (S2256-60). The anthropologist's summary of the Russian material states the point in one
+sentence: the practice of making and reading ear- and fur-marks "is highly situated and workable only when embedded in a
+wider web of social communication", and formalising it made it "unworkable without reference to special databases and
+useless for reindeer herders" (S2256-62).
+
 ## Stage 3 — the comparison that matters
 
-Four contrasts, each in the source's own words, with the link:
+Five contrasts, each in the source's own words, with the link:
 
 **(a) A mark as a name.** Swedish Wikipedia defines `bomärke` as "ett skrivtecken som består av en eller flera linjer, och
 som i huvudsak har använts på samma sätt som en namnteckning" — a *written character*, used like a signature — and adds
@@ -249,7 +340,9 @@ protection — the "Sign of Four" (the Chi-Rho simplified to a reversed 4, calle
 Scandinavian house-mark literature) was combined with the merchant's name or initials, and marks on bales both
 "established legal ownership" and were displayed "to ward off evil"
 ([en.wikipedia, Merchant's mark](https://en.wikipedia.org/wiki/Merchant%27s_mark)). The ward is addressed to a
-non-human reader — the dead, or misfortune — and to the community that must recognise the boundary.
+non-human reader — the dead, or misfortune — and to the community that must recognise the boundary. A consecration cross
+is the same kind of mark in a liturgical register: twelve crosses inside and twelve outside mark the places the bishop
+anointed, and the mark is read as an indelible consecration rather than as a statement (S2256-76).
 
 **(d) The one place a mark becomes a letter.** The only system read here in which a mark functions *as a letter* is the
 calendar staff's use of **acrophony**: Skånberg shows that on the staves the m-rune stood for Marian feast days because
@@ -257,9 +350,44 @@ its letter value is m, for Maria, and that a cross-shaped mark could simultaneou
 on the staves the first rune of the futhark could stand at once "för såväl siffran 1, som bokstaven a, som veckodagen
 söndag" — for the numeral 1, the letter a, and Sunday — disambiguated by the row it sits in ([Skånberg 2003](https://lup.lub.lu.se/search/files/4864212/1472234.pdf),
 pp. 103–104, 120). This is the crucial negative result: even here the letter enters as the **initial of a name** in a
-fixed slot, and the same shape means a numeral or a weekday in another slot. The mark is never a letter in a stream.
+fixed slot, and the same shape means a numeral or a weekday in another slot. The mark is never a letter in a stream. For
+contrast, what actual runic writing in this tradition looks like is a runestone: mostly a memorial that names the sponsor
+and the dead, states their relationship, and sometimes commemorates a bridge or the sponsor's own life, with the text
+carried in a serpent band (S2256-78). That is name-and-relation prose, not a flat inventory of uninterpreted shapes.
 
-**A non-Finnish control that closes the gap.** Mason's marks show what a mark system looks like when it *does* carry
+**(e) The same figure is a letter, a ward and a reservation mark.** The sharpest single source for the eye question is
+Sirelius's 1921 chapter, because it puts the whole polysemy in one place: the swastika was used "varauskeinona" against animal
+disease in ancient India, a protective mark in Finland painted on the Nousiainen church wall, and in parts of Asia "rajattomuutta, siunausta y.m.s. merkitsevänä kirjaimena" — a letter meaning boundlessness or blessing (S2256-50). The
+pentagram was Ishtar's star, a five-day-week diagram with the planets marked as dots and joined, a protective mark on
+Finnish barns and a painted figure in Maaria church; its tips could carry the Greek letters υ-γ-ε-ι-α, but "tämä merkintä
+kuitenkin alkoi vaihdellen milloin mistäkin kärjestä, ja myös kiertosuunta … vaihteli" — the starting point and the
+direction varied (S2256-35). The Liechtenstein lexicon and the Westphalian museum blog supply the same point from the
+opposite direction: house signs are "gut einkerbbare, einfache Zeichen zur Kennzeichnung des Eigentums", inherited and
+extended, used on milk vessels, tools, hay frames, cattle bells, as a "Haarmal" cut into the animal's hair, as ear signs
+on sheep, goats and pigs, on boundary posts, and on documents "den Schreibunkundigen als Zeichen der Willenserklärung"
+(S2256-56); the Westphalian marks are "das Zeichen schlechthin für eine Familie und ihren Besitz", and the museum says
+outright that they are *not* runes and *not* letters (S2256-52, -55). The 1905 *Nordisk familjebok* article says the same
+in one sentence and adds the register: "i byn eller i socknens kyrka fanns det mången gång en sammanställning af dem, som
+voro gällande" — the valid marks were collected in the village or the parish church — and the same article notes that the
+practice still cut the herd owner's mark into Lapland reindeer ears and Gotland sheep, and marked floated timber in the
+Norrland rivers (S2256-51). The Karelian and Russian material repeats the pattern with its own materials: the same rhombus
+is an embroidery motif, a wind-board ornament, a grave-post finial and a property mark (S2256-54), and Zolotarev warns
+that names like "window", "swastika" or "pitchfork" for such figures "будут наши названия и наши измышления" — our names
+and our inventions, foreign to the people who used them (S2256-53). Skånberg's statistical chapter closes the loop: 28 of
+his house-mark types occur as symbols for feast days on medieval calendar staves, including the m-rune for Marian days
+because its *sound value* is m, and he notes that many symbols carried more than one Christian meaning "uppenbarligen inte
+sällan samtidigt" — evidently often at the same time (S2256-26). Two further comparisons put the same point outside Europe.
+A *tamga* is an abstract clan brand used on livestock, coins, seals and administrative stamps across the Eurasian steppe,
+and its study works by comparing collections to map relations between families, not by reading the brand (S2256-71). The
+Pennsylvania Dutch "hex sign" is a designed barn inventory of stars, compass roses, distelfinks, hearts and tulips; two
+schools read it as talismanic and as purely decorative, and the very name "hex sign" was coined only after 1924, so the
+semantic frame is later than the practice (S2256-72). Livestock brands and seals complete the picture: a brand is read at a
+distance to find an owner, and rustlers alter it with a running iron (S2256-73); a seal authenticates a document through
+the recognition of its matrix, and the script it carries is a name that reverses in the impression (S2256-74). The
+consecration rite adds the limiting case: it wrote the Greek and Roman alphabets on the church floor, so a set of letters
+could function as a *symbol of consecration* without spelling a message (S2256-76).
+
+ Mason's marks show what a mark system looks like when it *does* carry
 sequence: Scottish regulations of 1598 required every mason on admission to "enter his name and his mark in a register";
 the three kinds are banker marks (who prepared the stone, for payment by measure), quarry marks (stone source), and
 **assembly marks**, "each marked with a Roman numeral, directing the order in which the stones were to be installed"
@@ -273,8 +401,8 @@ record's own published description (EYE_FACTS facts 1–3 for the inventory, cou
 the relabelled windows) and the sources above.
 
 The record describes a **fixed inventory of distinct shapes, used with nearly even frequency, never adjacent to an equal
-shape, and with passages that coincide after a consistent relabelling**. Each of the systems read here fails to match that
-profile in a specific, nameable way:
+shape, and with passages that coincide after a consistent relabelling**. The systems read here differ from that profile in
+specific, nameable ways:
 
 1. **House marks have skewed, recurrent shapes.** Across fourteen independent collections the same small set of types
    supplies most of the material and the rank order is nearly the same from Norway to Switzerland (S2256-26). Nearly even
@@ -312,8 +440,30 @@ profile in a specific, nameable way:
    inherited marking system cannot, because resemblance is exactly what these systems defeat: house marks resemble runes,
    runes resemble marks, and the resemblance has been argued about since Ole Worm called marks `runae familiares` in the
    1600s and has never been settled.
+7. **Meaning is assigned by function and placement, not carried by form.** The Finnish building record states the rule in
+   so many words: only function, not form, separates one kind of mark from another, and the same mark can be a delivery
+   mark, a maker's signature or a ward depending on where it sits (S2256-32). The karsikko became a memorial when the
+   board was moved from the funeral route to the yard wall (S2256-41); the apotropaic marks cluster at openings and are
+   read by the demon, not by a decipherer (S2256-36); the Karelian tree mark may be a path start, a clan boundary, a
+   fishing spot or a grave sign, and only the archives decide which (S2256-54). The record's published description fixes no
+   placement semantics at all: the panels are treated as a sequence of shapes, and no source read here would license
+   reading a sequence of shapes as a text without first stating what each position does.
+8. **Letters enter marks only as abbreviations, monograms or initials in a slot.** Rune elements can spell the owner's
+   name or initials inside a Norwegian mark (S2256-39); the Mercurius staff, cross, arrow, hook, hourglass and triangle are
+   the "fixed types" of Danish marks, with Latin letters added as components (S2256-39, -38); a woman without a mark of her
+   own could use a Jesus monogram (S2256-39); the overlapping VV is read as *Virgo Virginum* (S2256-36); the pentagram's
+   tips can carry υγιεια in any order and either direction (S2256-35); the m-rune names Maria because m is its sound
+   (S2256-26). In every case the letter is an *index* — one initial, one word, one name — not a character in a stream, and
+   the mark's identity survives changes in the letter's order or direction. The record's published inventory could contain
+   such a channel; the sources say what it would look like, and it does not look like a text.
+9. **A grammar can be complete and still not be writing.** The reindeer earmark has named cuts, a fixed reading direction,
+   a distinction between main and minor cuts, a spoken recitation, a register and about 12,000 combinations (S2256-46,
+   -47, -48); the Icelandic sheep mark has 63 named patterns, a reading order from behind the animal and printed registers
+   (S2256-69). Both encode *who owns the animal*, and neither is a text. So the presence of a slot grammar in the panels
+   would be evidence of an identity system, not of writing; only a decode, or an attested reading convention, would turn a
+   grammar into a script.
 
-**One caution the sources supply.** The strongest shape-meaning claim in this literature (Skånberg's 27,595 attestations,
+ The strongest shape-meaning claim in this literature (Skånberg's 27,595 attestations,
 eighty types, a Christian-symbolic origin) is still contested by the strongest sceptical one (Rehnberg's 76 marks,
 "no binding proof"), and Skånberg himself records that one and the same mark can be read as a Christ monogram, a Trinity
 symbol and a Mary monogram at once. If a century and a half of dated attestations cannot settle what individual marks
@@ -357,6 +507,64 @@ attestation would choose between them.
 | S2256-30 | [`Runes`, en.wikipedia](https://en.wikipedia.org/wiki/Runes) | the history, magic and names sections | earliest inscriptions give craftsman or owner; `runa` = secret; rune names are words (feoh, ur, …) |
 | S2256-31 | [`Rajamerkki`, fi.wikipedia](https://fi.wikipedia.org/wiki/Rajamerkki) | whole article | boundary marks as a legal registry: "Rajamerkit yksilöidään ja numeroidaan" |
 
+| S2256-32 | P. Savolainen, L. Seppänen, I. Aalto & L. Laine, "Viestejä nimettömiltä rakentajilta", in *Kirkko, papisto ja yhteiskunta 1600–1800* (SKS, 2023), pp. 127–162 — [PDF](https://livady.fi/wp-content/uploads/Viesteja_nimettomilta_rakentajilta_Keskiaikaisten_kivikirkkojen_rakenteiden_merkinnat_ja_niiden_tulkinta_Savolainen_Seppanen_Aal.pdf) | the whole article: research history, method, the four mark categories, Keminmaa, Pernaja, brickmakers, conclusions | function-not-form rule; repetition within and across buildings as the identification test; 30 brickmarks in 11 churches; mirror invariance; taikamerkit |
+| S2256-33 | [`Tiilentekijän merkki`, fi.wikipedia](https://fi.wikipedia.org/wiki/Tiilentekij%C3%A4n_merkki) | whole article | simple symbols, objects, geometric figures, house marks, rarely letters; piecework and signature |
+| S2256-34 | [`Hannunvaakuna`, fi.wikipedia](https://fi.wikipedia.org/wiki/Hannunvaakuna) | whole article | painted on houses and barns to protect inhabitants from bad luck and evil spirits; oldest Finnish example on a ski; later a road-sign symbol |
+| S2256-35 | [`Pentagrammi`, fi.wikipedia](https://fi.wikipedia.org/wiki/Pentagrammi) | the Finnish folk and Christian sections | barn and cattle-shed protection, church paintings, the Greek letters at the tips with variable start and direction |
+| S2256-36 | National Trust, "Warding off evil with witch marks" — [page](https://www.nationaltrust.org.uk/discover/history/warding-off-evil-with-witch-marks) | whole page | apotropaic marks at openings; daisy wheel, overlapping Vs, pentagons, mazes, crosses, burn marks; the demon follows a line and is trapped; VV = *Virgo Virginum* |
+| S2256-37 | *Förvaltningshistorisk ordbok* (SLS), `bomärke` — [entry](https://fho.sls.fi/uppslagsord/8201/bomarke/) | whole entry | personal mark, usually owner's mark, also confirming documents for people without seals, also on goods; known in Finland from the 1400s |
+| S2256-38 | [`Bumerke`, snl.no](https://snl.no/bumerke) (Hans Cappelen) | whole article | personal mark, may follow farm or family with small changes; may contain runes, letters, numbers, crosses, stars, tools; used as signature; seals with initials |
+| S2256-39 | [`Bomærke`, lex.dk](https://lex.dk/bom%C3%A6rke) (Allan Tønnesen) | whole article | straight lines in fixed types (four, cross, arrow, hook, hourglass, triangle); rune elements making the owner's name or initials; farm mark fixed through owners; sons' small changes; women's Jesus monogram |
+| S2256-40 | [`Tally stick`, en.wikipedia](https://en.wikipedia.org/wiki/Tally_stick) | the single/split tally and Exchequer sections | notches whose width encodes amounts; split halves as legal proof; physical fit as verification |
+| S2256-41 | Konneveden museo, "Karsikkopuu" — [page](https://konnevedenmuseo.fi/karsikkopuu/) | whole page | the marks stopped the dead and proved to the dead that they were dead; boards moved to the yard wall changed the mark into a memorial |
+| S2256-42 | Heraldik.se, "Badge och bomärke" — [page](https://heraldik.se/heraldik-for-nyborjare/badge-och-bomarke/) | whole page | mark has form only, no colour; never two members of a family with the same mark; mark inherited by all descendants, arms only by the male line |
+| S2256-43 | June Pelo, "Bomärken – Owner's Marks Nedervetil", SFHS — [page](https://www.swedishfinnhistoricalsociety.org/2014/10/28/bomarken-owners-marks-nedervetil/) | whole page | one farm's marks dated 1759, 1840 and 1892, inherited with changes |
+| S2256-44 | DigitaltMuseum, Norsk Folkemuseum record NF.1903-0048 "Primstav" — [record](https://digitaltmuseum.no/011023128311/primstav) | the object record | "Primstav med 53 tegn", birch, inscription IES 1668 |
+| S2256-45 | [`riimu`, en.wiktionary](https://en.wiktionary.org/wiki/riimu) | the Finnish entry | borrowed from Old Swedish *grīma* "halter; (dialectal) mark in wood"; senses scratch, rune, chain, halter, mesh |
+| S2256-46 | Paliskuntain yhdistys, "Poromerkki" — [page](https://paliskunnat.fi/poro/poronhoito/menetelmia/poromerkki/) | whole page | cut into ear edges and tip; read tip to base, right to left; main cuts then others; named cuts; ~12,000 marks; register; one mark per owner |
+| S2256-47 | Paliskuntain yhdistys, "Poromerkit ja pilttarekisterit" — [page](https://paliskunnat.fi/py/neuvonta/poromerkit-ja-pilttarekisterit/) | whole page | reading starts at the right ear, tip to base; marks described both as drawings and as words; ~12,000 in use |
+| S2256-48 | [`Poromerkki`, fi.wikipedia](https://fi.wikipedia.org/wiki/Poromerkki) | whole article | `valtasanat` at the tip and `pikkusanat` at the sides; read from behind the animal; the recitation example |
+| S2256-49 | Karolina Kouvola, "Magian historiaa: taikamerkit", Katsomukset.fi — [page](https://katsomukset.fi/2020/03/10/magian-historiaa-taikamerkit/) | whole article | ward above doors and on thresholds; sharp angles as spikes, often pointing north; knife never lifted; feast days; pentagram in Maaria church; magic mark becoming house mark; 1800s shift to Latin monograms; literate priests used marks too |
+| S2256-50 | U. T. Sirelius, *Suomen kansanomaista kulttuuria* (1919–1921), ch. "Taikamerkit ja varausmerkit" — [Wayback copy](https://web.archive.org/web/20251210141451/https://www.salakirjat.net/files/suomen_kansanomaista_kulttuuria_taikamerkit_ja_varausmerkit.html) | whole chapter | `varausmerkki`; hannunvaakuna on cheese rings; Sweden/Norway uses; milk-vessel sulphur; pentagram history and church painting; swastika as letter in Asia; `mursunsydän` |
+| S2256-51 | *Nordisk familjebok* (1905), "Bomärke" — [Runeberg](https://runeberg.org/nfbc/0572.html) | whole entry | mark used instead of a signature; farm vs personal; the collection of valid marks in the village or parish church; staff with `kännestreck`; rune resemblance; initials replace marks; living reindeer and timber use |
+| S2256-52 | LWL, "Zeichen für Haus und Besitz" — [blog](https://www.alltagskultur.lwl.org/de/blog/zeichen-fuer-haus-und-besitz/) | whole article | marks remembered better than a string of letters; simple forms, generational variation; expressly *not* runes; "speaking" marks; shooting plaques with names as the key; end in the later 1700s |
+| S2256-53 | D. A. Zolotarev, "Карельские клейма" (1924) — [full text](https://www.kirjazh.spb.ru/biblio/kleima/kl.htm) | whole article | functional catalogue; rectilinear forms plus letter marks; house marks inherited and sold; division by added notches; no names beyond `клеймо`/`рубец`/`крест`; naming caution; Sámi, Finnish, Mordvin, Ostyak comparisons |
+| S2256-54 | A. P. Konkka, "Беломорские клейма", *Вестник антропологии* 2022/1, 150–160 — [PDF](https://journals.iea.ras.ru/vestantrop/article/download/800/920/1805) | whole article | Karelian tree marks along paths and at camps; rhombus family; published corpora 85/340/136/31/106; ornament and embroidery parallels; archives needed to decide meaning |
+| S2256-55 | Ammerländer Bauernhaus audio guide, "Die Hausmarken (Handteken)" — [page](https://www.museum.com/audioguide/447/id/6178/lang/DE/next) | whole station text | "they remind of runes, but are not letters, but property and identity marks"; carved in church pews; wills, contracts, IOUs; Sandstede's parish collection |
+| S2256-56 | *Historisches Lexikon* (Liechtenstein), "Hauszeichen" — [entry](https://historisches-lexikon.li/Hauszeichen) | whole entry | simple incisable marks; inherited with additions; on dairy vessels, tools, hay frames, cattle bells, as hair mark and ear sign; boundary posts; documents for the illiterate |
+| S2256-57 | *Mittelalter-Lexikon*, "Handelsmarken" — [entry](https://www.mittelalter-lexikon.de/wiki/Handelsmarken) | whole entry | merchant marks from the 13th c.; bales, barrels, boxes, account books, seals; reclaiming stolen goods; official control of goods |
+| S2256-58 | [`Hofzeichen`, de.wikipedia](https://de.wikipedia.org/wiki/Hofzeichen) | whole article | farm marks from the 16th c.; registers displayed on `Hofzeichentafeln`; retained on change of owner; lucky signs on house and stable |
+| S2256-59 | "Uittoperinne", Elävän perinnön wikiluettelo — [page](https://wiki.aineetonkulttuuriperinto.fi/wiki/Uittoperinne) | the practice sections | at sorting sites each floater got the logs bearing his mark; marks stamped on log ends |
+| S2256-60 | Metsämiesten Säätiö / Lusto, "Uittoleimataulukoita…" — [page](https://www.mmsaatio.fi/apurahahankkeiden-tiedotteet/uittoleimataulukoita-ja-paljon-muita-painotuotteita-luston-kokoelmista.html) | the article text | pictorial timber marks (star, heart, gingerbread, sausage); mark tables and association reports with mark lists; digitisation |
+| S2256-61 | [`Uittoyhdistys`, fi.wikipedia](https://fi.wikipedia.org/wiki/Uittoyhdistys) | whole article | board approved members' floating marks; marks had to be distinguishable |
+| S2256-62 | K. Istomin, "From a Cut to a Tag" (2024), ULapland record — [record](https://research.ulapland.fi/en/publications/from-a-cut-to-a-tag-formalization-of-reindeer-marking-practice-by/) | the abstract | marking is "highly situated", workable only inside a web of social communication; formalisation made it database-dependent and useless to herders |
+| S2256-63 | Statsforvalteren i Trøndelag, "Reinmerker" — [page](https://www.statsforvalteren.no/nb/trondelag/naringorganisasjon/reindrift/reinmerker/) | whole page | unique marks approved by a regional committee; national register; traditional ear cuts; local guidelines on cuts and on how close a new mark may be |
+| S2256-64 | Landbruksdirektoratet, "'Mearka', nytt digitalt merkeregister" — [page](https://www.landbruksdirektoratet.no/nb/nyhetsrom/nyhetsarkiv/mearka-nytt-digitalt-merkeregister-for-reinsdyr) | whole page | the Sámi earmark register as an app (2022); marks inherited for generations |
+| S2256-65 | Rantapohja, "Talonpojan taikamerkit kansanuskon ajalta" (23.4.2026) — [page](https://www.rantapohja.fi/kiiminki/talonpojan-taikamerkit-kansanuskon-ajalta/) | whole article | marks on door frames and thresholds, ownership or magic; sharp angles; Turku cathedral brick; protection from demons |
+| S2256-66 | Suomen Luonto, "Pyhien puiden rauhassa" — [article](https://suomenluonto.fi/artikkelit/pyhien-puiden-rauhassa/) | the karsikko sections | death dates and event marks (bear kill, catch, peace); the dead sees his initials and remembers; karsikko forests |
+| S2256-67 | Erkkilän suku, "Puumerkki" — [page](https://www.erkkilansuku.fi/index.php/puumerkki/) | whole page | one farm's mark in court records 1663–1787; division ~1800 into three farms, each adding a line; the "flax bench" name as inherited tradition |
+| S2256-68 | [`Hakaristi Suomessa`, fi.wikipedia](https://fi.wikipedia.org/wiki/Hakaristi_Suomessa) | the decoration and magic-mark sections | magic mark and ornament for centuries; luck sign, embroidery, house mark; Iron-Age finds; church doors |
+| S2256-69 | Lifandi hefðir, "Earmarks or sheepmarks" — [page](https://lifandihefdir.is/lifandi-hefdir/earmarks-or-sheepmarks/) | whole page | 63 legally valid named patterns; read from behind the sheep, overmark then undercuts, right ear then left; "obvious marks" read at a distance; registers from the early 1800s, printed 1855 |
+| S2256-70 | Paliskuntain yhdistys, "Earmark" (English) — [page](https://paliskunnat.fi/reindeer/reindeer-herding/methods/earmark/) | whole page | English list of the cut names; one mark per herder; association keeps the registry |
+
+| S2256-71 | [`Tamga`, en.wikipedia](https://en.wikipedia.org/wiki/Tamga) | whole article | abstract clan/family brand of the Eurasian nomads; livestock, coins, seals, administrative stamps; systematic comparison maps relations between families |
+| S2256-72 | [`Hex sign`, en.wikipedia](https://en.wikipedia.org/wiki/Hex_sign) | whole article | Pennsylvania Dutch barn "stars in circles"; repertoire of stars, compass roses, distelfinks, hearts, tulips; two schools, talismanic vs purely decorative; the name "hex sign" coined only after 1924 |
+| S2256-73 | [`Livestock branding`, en.wikipedia](https://en.wikipedia.org/wiki/Livestock_branding) | the history and identification sections | brand identifies the owner; rustlers alter brands with running irons; identification difficult on long-haired animals; military brands carried unit and number |
+| S2256-74 | [`Seal (emblem)`, en.wikipedia](https://en.wikipedia.org/wiki/Seal_(emblem)) | the purpose and design sections | a seal authenticates a document or closes a container; script is common and reverses in the impression; the authority is the matrix and its recognition |
+
+| S2256-75 | "Сакральный статус деревьев в традиционной культуре", Рябининские чтения 2023 (Kizhi) — [page](https://site.kizhi.karelia.ru/library/ryabininskie-chteniya---2023-materialyi-ix-konferentsii-po-izucheniyu-i-aktualizatsii-t/2225.html) | the karsikko and sacred-tree sections | karsikko has its top cut so two or three tops grow; clan marks, initials, dates, faces or birds cut into it; it marks caps, islands, shores, forest edges, crossroads, cemeteries, sacrifice groves and springs; a mediator between worlds |
+
+
+
+| S2256-76 | [`Consecration cross`, en.wikipedia](https://en.wikipedia.org/wiki/Consecration_cross) | whole article | twelve interior and twelve exterior crosses where the bishop anointed the church; candle sconces; the mark signifies an indelible consecration; Greek and Roman alphabets written on the church floor in the rite |
+
+| S2256-77 | [`Earmark (agriculture)`, en.wikipedia](https://en.wikipedia.org/wiki/Earmark_(agriculture)) | whole article | ear cuts show ownership, year of birth or sex; registered with the livestock brand, with rules; right ear for ewes, other ear for the year; cattle earmarks "do not necessarily constitute proof of ownership"; ear tags convey more information |
+
+| S2256-78 | [`Riimukivi`, fi.wikipedia](https://fi.wikipedia.org/wiki/Riimukivi) | the function, formula and Finland sections | runestones are mostly memorials to the dead; they name the sponsor and the dead and state relationships; some commemorate a bridge or a man's own life; the text runs in a serpent band |
+
+| S2256-79 | [`Seita`, fi.wikipedia](https://fi.wikipedia.org/wiki/Seita) | whole article | Sámi sacred offering place: unusual rock formations, stone piles, big stones or erected posts; offerings for livelihood luck; a reciprocal relation with punishment |
+| S2256-80 | [`Pyhä lehto`, fi.wikipedia](https://fi.wikipedia.org/wiki/Pyhä_lehto) | whole article | sacred grove / offering place, called `hiisi` in Finland and `hiis` in Estonia; protected from clearing, agriculture and hunting; used for worship and festivals |
+
 ## Information (counted items)
 
 | ID | Source | Statement (quotation or close paraphrase) | What it decides for the panels |
@@ -387,6 +595,26 @@ attestation would choose between them.
 | F2256-24 | S2256-19, -18, -28 | European merchant and house marks fuse identity, legal ownership and protection: the Sign of Four with the name or initials, marks on bales establishing ownership and warding off evil, precursors of hallmarks and trademarks; in German the house mark was recognisable "ohne Lesekenntnisse" and the signature grew out of its name-abbreviations. | The three functions this step asks about (name, date, ward) co-occur in one object; what never appears is the fourth function, a text. |
 | F2256-25 | S2256-25 | Masons' marks include assembly marks, "each marked with a Roman numeral, directing the order in which the stones were to be installed", alongside banker and quarry marks, with a 1598 register of name and mark. | Order-bearing marks exist in Europe and are numerals in a series. A sequence is not by itself a text, and a mark system can carry order without carrying words. |
 
+| F2256-26 | S2256-32, -41, -36, -54, -53 | Meaning is fixed by function and placement, not by form: "ainoastaan funktio, ei muoto, erottaa" a maker's mark from a delivery mark (S2256-32); a karsikko became a memorial when its board moved from the funeral route to the yard wall (S2256-41); apotropaic marks sit at openings and are read by the demon (S2256-36); a Karelian tree mark can be a path start, a clan boundary, a fishing spot or a grave sign, and only documents decide which (S2256-54, -53). | A shape inventory cannot determine a reading. Any "these shapes are a system" claim must state what each placement means; the record states none. |
+| F2256-27 | S2256-39, -38, -35, -36, -26, -50 | Letters and numbers enter marks only as components or abbreviations: rune elements spelling the owner's name or initials (S2256-39); Latin letters, numbers, crosses and stars as fixed mark types (S2256-38, -39); VV read as *Virgo Virginum* (S2256-36); υγιεια on the pentagram's tips in any order and either direction (S2256-35); the m-rune naming Maria by its sound value (S2256-26); the swastika as a "letter" only in another script (S2256-50). | A mark can contain letters without being a text. The record's shapes could hide an abbreviation channel; that channel would be initials or a fixed word, not a stream. |
+| F2256-28 | S2256-46, -47, -48, -69, -63, -62 | The reindeer earmark has named cuts, a fixed reading order (right ear, tip to base; main cuts then minor), a spoken recitation, a register and about 12,000 combinations; the Icelandic sheep mark has 63 named patterns read from behind the animal; Norway registers unique marks approved by a regional committee. The anthropologist's summary: the practice is "highly situated" and formalising it made it database-dependent and useless to herders (S2256-62). | A complete slot grammar is compatible with identity marking alone. A grammar in the panels would be evidence of an identity system, not of writing; only a decode or an attested reading convention makes it a script. |
+
+*Extensions to earlier rows from this continuation, each with its source added rather than a new row:* F2256-1 also
+rests on S2256-45 (the Old Swedish *grīma* etymology, "halter; mark in wood"); F2256-3 and F2256-4 on S2256-39, -51, -56
+and -67 (farm mark fixed through owners; sons add a stroke; the Erkkilä farm's three-way division and its 1663–1787 court
+record); F2256-6 and F2256-8 on S2256-43, -51 and -67 (the Pelo marks dated 1759/1840/1892; the parish collection of valid
+marks; the Erkkilä court record); F2256-7 on S2256-32, -59 and -61 (Keminmaa timber deliveries; floating marks approved
+by the association's board and read at sorting); F2256-9 on S2256-32 and -33 (few strokes, repeated across buildings,
+rarely letters); F2256-11 and F2256-12 on S2256-26, -39 and -51 (fixed types and rank order; orientation fixed by a crown
+or a base, not by the figure); F2256-19 on S2256-32 and -53 (each carver's `kuvio` varies; the signs have no names beyond
+"mark", "notch", "cross"); F2256-24 on S2256-37, -52, -55 and -57 (owner's mark, seal substitute, merchant mark for goods
+and documents); F2256-25 on S2256-40 and -32 (tally notches encode amounts; Danish roof numerations give order and
+position); F2256-18 on S2256-50 (the same figure is a letter in one culture and a reservation mark in another). These
+extensions were checked against the bodies and do not change the earlier wording. F2256-19 additionally rests on S2256-72
+(the name "hex sign" is a 20th-century coinage laid over an older painted repertoire, which is the clearest case read here
+of an outsider's name inventing a semantic frame) and on S2256-71 (tamgas are studied by comparing collections, not by
+reading them).
+
 *Noted as background, not counted:* S2256-28's positional nomenclature (shaft plus named elements) is a description
 grammar, not a reading grammar; S2256-29's Sámi drum (pictures of beings and places, private back, public front) is a
 cosmological map; S2256-21's `einkunn` is the Icelandic legal term for an animal mark; S2256-30's rune names (feoh, ur,
@@ -410,6 +638,12 @@ are identified and numbered in a registry.
 | I2256-11 | **Slot-grammar statement before any shape claim.** Before anyone says the panels "resemble" a marking system, require a stated slot grammar (what is the shaft, what are the elements, where may they attach) and test whether the panels' shapes admit one consistent grammar. | A genuine mark-like set admits a positional description with few elements and many combinations; an arbitrary set will need a new rule per shape. Failing to find a grammar is a negative result about the analogy, not about the panels being a cipher. | 1–2 h |
 | I2256-12 | **The Ole Worm caution, as a written rule.** The literature's own history is that a rune-minded scholar read cross-shaped house marks as Odin's or Thor's and the Christian reading was then lost for centuries. Adopt the rule that a shape's resemblance to a known sign is not evidence of its meaning. | Any argument of the form "these shapes look like runes, therefore they are letters" predicts nothing testable; the sources show such arguments were made and later reversed. The rule costs nothing and removes a whole class of false leads. | 15 min, writing only |
 
+| I2256-13 | **Placement semantics before shape semantics.** The Finnish building record says only function, not form, separates mark kinds, and the same figure changes function when moved (a karsikko board becomes a memorial on the yard wall). Ask whether the record's published placement facts (paired sides, edges, openings, suppression conditions) can carry the meaning that the shapes are being asked to carry. | A mark reading requires at least one shape whose function changes with placement; a text reading requires meaning to be position-independent for the same symbol. Finding no placement semantics is a negative result about the mark analogy, not about the panels being a cipher. | 1 h, reading only |
+| I2256-14 | **Contained-letter census.** In every system read here, letters inside a mark are initials, a monogram or a fixed word, and their order or direction may vary without changing the mark. If the panels use that channel, a small subset of shapes should behave like initials: recurring in short fixed groups, order-free, with the group's identity surviving reordering. | An abbreviation channel predicts short recurrent groups and no long-range positional order; a text predicts long-range positional regularities and a wider inventory. A null is needed for "short group". | 1–2 h, naming-free |
+| I2256-15 | **The split-record (tally) test.** A split tally is verified by physical fit, not by reading; its two halves are the same record and any difference is material noise. The panels' aligned windows are the only published relation of that kind. Ask whether the aligned pairs' differences are unsystematic (tally) or systematic (text). | A tally reading predicts the aligned pairs' differences to be noise; a text predicts them to be meaningful. Needs a declared null and a stated direction; do not run here. | 1 h, with null |
+
+
+
 ## Found, not read
 
 | Date | Body | Route | Why |
@@ -424,6 +658,23 @@ are identified and numbered in a registry.
 | 2026-12-02 | P. O. Ekko, *Puumerkit ja riimut menneisyyden avaimina* (1984) | cited in S2256-4, -11 | Book; not online. |
 | 2026-12-02 | Pöyhönen's two staff pages (`1500-luku: Pariisin sauva`, `1700-luku: Ukkosauva`) | `https://almanakka.helsinki.fi/arkisto/riimusauvoja/...` | Fetched, but the body is a picture gallery with no descriptive text; nothing to read beyond the archive page already counted as S2256-16. |
 
+| 2026-12-02 | Kielitoimiston sanakirja, entries `puumerkki`, `riimu` | `https://www.kielitoimistonsanakirja.fi/puumerkki`, `.../riimu`; API `.../api/search/api/v1/search?keyword=…` | The site is a JS app; the API answered **401 Authentication Error** for every endpoint tried. No anonymous session was created, because the record forbids logins. The Wiktionary bodies (S2256-2, -5, -45) stand in. |
+| 2026-12-02 | fi.wiktionary `puumerkki` | `https://fi.wiktionary.org/wiki/puumerkki` | **No such page** (404); only `Puumerkki`/`PUUMERKKI` suggestions. |
+| 2026-12-02 | Historic England, "What are witches' marks?" and "Types of marks" | `https://historicengland.org.uk/whats-new/features/discovering-witches-marks/…` | **403** to this client; the National Trust body (S2256-36) was read instead. |
+| 2026-12-02 | *The Guardian*, "No evidence for 'witches' marks' claims…" (9.7.2026) | `https://www.theguardian.com/culture/2026/jul/09/…` | **403**; the sceptical position is documented from Skånberg's own summary of Rehnberg (S2256-26). |
+| 2026-12-02 | Ilari Aalto, "A key, an axe and a gridiron" (2018) | academia.edu record | **403**; the 2023 article (S2256-32) summarises the same brickmark work with counts. |
+| 2026-12-02 | Aalto's dissertation *Shattered and scattered pasts* | `utupub.fi/bitstreams/…/download` | **403**; not read. |
+| 2026-12-02 | British Museum, runic calendar object H_1869-0828-1 | `britishmuseum.org/collection/object/…` | **403**; the Norwegian primstav body (S2256-23) and the object record (S2256-44) cover the class. |
+| 2026-12-02 | *Norwegian American*, "The calendar that once ruled Norway" | `norwegianamerican.com/…` | **403** ("Access Denied"); not read. |
+| 2026-12-02 | Sulo Haltsonen, *Suomalaisista taikamerkeistä* (1936) | `fennougrica.kansalliskirjasto.fi/handle/10024/89795` | **403**; the 1921 Sirelius chapter (S2256-50) and Kouvola's essay (S2256-49) cover the practice. |
+| 2026-12-02 | Salakirjat, live copy of "Taikamerkit ja varausmerkit" | `salakirjat.net/files/…` | JS client challenge; read through the Wayback copy (S2256-50). |
+| 2026-12-02 | Finlex, *Poronhoitoasetus* 883/1990 | `finlex.fi/fi/lainsaadanto/saadoskokoelma/1990/883` | JS shell, no statute text in the body; the Paliskunnat pages quote the decree's cut list and register rules (S2256-46, -47). |
+| 2026-12-02 | *Medievalists.net*, "Primstav and Apocalypse" (thesis abstract) | `medievalists.net/2014/05/…` | Abstract only; the thesis itself was not reached, so nothing is counted. |
+| 2026-12-02 | Karelian Wikipedia `Karsikko`; Karjalan kulttuuri search | `krl.wikipedia.org`, `karjalankulttuuri.fi` | Host did not resolve / no page; not read. |
+| 2026-12-02 | Journal.fi (Suomen Museo, SKAS) article search for `puumerkki` | `journal.fi/suomenmuseo/search`, `journal.fi/skas/search` | Bot wall ("Making sure you're not a bot"); no article list reached. |
+
+
+
 ## What was not done
 
 No test, script, count, comparison, score, fit, simulation or decode was run; no Eye input file was opened, hashed or
@@ -433,18 +684,26 @@ family was excluded. No web page, PDF or long file was printed whole: every body
 
 ## Plain summary
 
-I read the Finnish and Karelian marking systems — house and farm marks, runic calendar staffs, protective signs like the
-karsikko — to see what they actually encoded and whether any of them treats a mark as a letter, and nothing was tested or
-measured. The answer is that they encode a name, a date or a ward: a mark says which farm or family owns a thing, a staff
-mark says which day and moon it is, a karsikko says a death happened here and the dead should stop, and the one place a
-mark becomes a letter is when a rune's initial letter names a saint on a calendar. Every system also turned out to be
-orientation-free and to vary by a single added stroke, which is the opposite of how a script behaves, and the century-long
-argument over whether the shapes mean anything has still not been settled even with tens of thousands of dated examples.
-Nothing readable appeared and none was expected. The next useful step is to write down, before any further shape talk,
-which of the four kinds of evidence those systems needed the record actually has.
+I read the Finnish and Karelian marking systems — farm and house marks, runic calendar staffs, protective signs, reindeer
+earmarks and floating-timber marks — to see what a mark actually encoded and whether any of these traditions treats a mark
+as a letter, and nothing was decrypted, scored or measured. The answer is that the marks encode a name, a date, a ward or
+an owner: a house mark says which farm owns a thing, a staff mark says which day and moon it is, a karsikko says a death
+happened here and the dead should stop, and an earmark says whose reindeer it is, while the only place a mark acts as a
+letter is when a rune's initial or a Latin abbreviation names a saint or a phrase inside a fixed slot. Two findings
+sharpen this: meaning is fixed by where a mark sits and what job it does, not by its shape — the same cut figure can be a
+delivery mark, a signature or a ward — and even a full grammar with named cuts, a fixed reading order and a register still
+spells an owner, not a text. Every system also turned out to be orientation-free, or orientation-fixed only by an
+external convention, and to vary by a single added stroke, which is the opposite of how a script behaves, and the
+argument over whether the shapes carry meaning has stayed unresolved for a century and a half even with tens of thousands
+of dated examples. Nothing readable appeared, and none was expected; the next useful step is to write down, before any
+further shape talk, which of the four kinds of evidence those systems needed the record actually has.
 
 ## Receipts
 
-`results/gather_2256_20261202/` holds a TSV with one row per fetch (URL, HTTP status, bytes, SHA-256 of the saved body)
-and a short README with the exact commands, the Python and `pymupdf` versions and the file sizes, so every body can be
-re-fetched and checked. The fetched bodies themselves stay in the ignored `generated/gather_2256/`.
+`results/gather_2256_20261202/` holds `fetches.tsv` (the first sitting, 52 rows) and `fetches_cont.tsv` (the
+continuation, 54 rows), one row per fetch with URL, HTTP status, bytes and SHA-256 of the saved body, plus a README with
+the exact commands, the Python and `pymupdf` versions and the file sizes, so every body can be re-fetched and checked. The
+fetched bodies themselves stay in the ignored `generated/gather_2256/` (about 130 MB after the continuation). Rows with
+403/401/404/000 are kept deliberately: they are the refusals listed under "Found, not read", and their saved bodies are
+the provider's error page. No PDF or page was printed whole into the conversation; every body was read from the saved
+copy with `grep`, `sed -n` and `pymupdf`, at most about 8 KB per look.
