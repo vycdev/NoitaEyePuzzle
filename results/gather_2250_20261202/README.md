@@ -22,6 +22,10 @@ evidence for every quote in `notes/gather/GATHER_2250.md`, and 22 MB is far belo
 | `muro_patch.html` | Muropaketti 2024-04-09 | 181,036 | `d49db6b8ce2fba832b4051fb613780efd31af2cc77ed774b8951e5f30d915bc3` |
 | `fiwiki.txt` | fi.wikipedia `Noita (videopeli)` extract, 651 chars | 662 | `65a9aeb5ce46f5121f2f74a3ed561cd7cf43abb6ab7cb26abaebb777b28673e3` |
 | `psychling.html` | Kielipankki psychlingdesc resource page (Finnish) | 307,978 | `13488017d03b96be81a1a0c4cc3211fc23abacc37e01bdff74eaa55d265e0830` |
+| `vapriikki_exh.html` | Museokeskus Vapriikki, Noita exhibition page (Finnish) | 317,369 | `dcdd5570ae5a5d948504beace63610bb9225abbc76535f90ebb82ab8259a420e` |
+| `kk_tavunrajat.html` | Kielikello 1/2003, "Tavun rajat" | 187,081 | `a371816126f4bf5e9535b4f8053c7d99a3b5116fcd007006993cd80747f0fcd9` |
+| `entwords.pdf` | Bentz & Alikaniotis, *Entropy* 19:275 (2017), journal version of S2250-7 | 6,967,572 | `0746fab157a6ae913e0ae91bfda3dc65312b2b50994446a612f6960f068cf8e4` |
+| `ohjepankki_tavutus.html` | Kotus Kielitoimiston ohjepankki, "Tavutus" | 147,300 | `98f9632f5ec3c6ea21db8ab73f3df1bf7e0e24071d29d51aadcfb732aa5b97e6` |
 | `is_pisin.html` | Ilta-Sanomat 30.1., longest Finnish word (Kotus) | 656,695 | `5f2554160ae4751b2f6c70a7c38ef360fd7f8118013dcbc991f081ba6ce9f867` |
 | `ottawa.pdf` | Chouinar, CSI4138 handout (IC table credited to Seberry) | 245,931 | `f68a68315caf35685b1abf1fd6b7979a517611e639ab4d076aef86206721622a` |
 | `visk11.html`, `visk12.html` | Iso suomen kielioppi §§11–12, Wayback `20241223224336` / `20241223224340` of `scripta.kotus.fi/visk/sisallys.php?p=11` / `=12` | 56,559 / 52,757 | `ad37ec50bda22ded3944bd644a44b74d9e2c3a0d424495d8741991c2d7b2d6ba` / `c6998527e43b8ee2fcb71d3ff3b14b2080cb84ecfd42ae99b887a366fcac9096` |
