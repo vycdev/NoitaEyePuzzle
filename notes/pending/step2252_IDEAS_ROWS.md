@@ -33,9 +33,9 @@ uses, and must quote an interval rather than a point.
 | I2252-20 | Any language-redundancy sentence must be per-language and per-register; the record's own Finnish pair shows why. | The two published Finnish–English bigram figures are 0.072 bits apart and a register change moves a Finnish word figure by a letter, so "Finnish is more redundant" is unsupported. | Written comparison of the 2250 credits with the 2019 replication's sampling interval. | Adopted: quote the pair with corpus and method. Corrects the note's earlier blanket "no Finnish figure" line. No computation. |
 | I2252-21 | A judge's usable length is best reported as a null/signal *ratio pair* plus the counts it needs, not as a length. | The founding statistical paper of the tradition states a null (.038) and a signal (.066) coincidence ratio and calls the decision available "as soon as" the ratio is computed, with no length figure and a correction factor for unequal counts; modern effective-unicity work supplies the length that ratio needs to separate. | Written comparison of the 1922 passage with the effective-unicity definition and this lane's 2249 calibration findings. | Adopted as a reporting rule: quote the judge's null and signal ratio alongside its effective unicity length, because the ratio is testable on matched salads while the length is not. No computation. |
 
-Reading and writing minutes: reading about 87 measured, writing/revision/checks about 30, wall about 112 (six
-sessions; clock in the note). The guide's 120-minute reading floor was still not met (87 measured minutes); the
-continuation's 110-minute wall marker at 11:39 UTC was missed by three minutes. The note records this rather than
+Reading and writing minutes: reading about 85 measured, writing/revision/checks about 30, wall about 106 (six
+sessions; clock in the note). The guide's 120-minute reading floor was still not met (85 measured minutes); the
+continuation's 110-minute wall marker at 11:39 UTC was missed by four minutes. The note records this rather than
 rounding up, and names each refused route (six sessions, seven refused metadata/venue routes in total).
 
 Fifth-session addition for the ledger: a 2025–26 open course chapter (S2252-44, Naskręcki ch. 13) was read as a

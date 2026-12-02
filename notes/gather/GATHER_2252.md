@@ -760,17 +760,17 @@ length, candidate count and threshold, not a computation.
   Naskrecki ch. 13 **11:26–11:28**, and closed its reading at **11:28 UTC**.
 - Session 6 (this continuation): `date -u` at resume **11:29:42 UTC**. Two refusals first (**11:30–11:31**: OpenAlex
   daily budget exhausted, arXiv API 0-byte body), then the archive catalogue query and Friedman's OCR text
-  (**11:31 UTC**), read at the coincidence-test and index-definition pages until **11:36 UTC**, when reading closed
-  to leave the note and checks inside the wall limit. Note revised **11:36 UTC onward**; checks and commit at the
-  time shown in `git log` for this step's continuation commit.
-- Measured split for the whole step, from `date -u` readings: **reading about 87 minutes** (23 + 30 + 17 + 8 + 3 + 6),
-  **writing, revision and checks about 30 minutes**, over six sessions spanning about 112 minutes of wall clock
-  (09:50–11:42 UTC). The three figures do not sum exactly, because fetching, tool calls and waiting are counted
+  (**11:31 UTC**), read at the coincidence-test and index-definition pages until **11:34 UTC**, when reading closed
+  to leave the note and checks inside the wall limit. Note revised **11:34 UTC onward**; checks and commit at
+  **11:35:48 UTC** (`git log`: 13:35:48 +0200), which is the measured end of the step.
+- Measured split for the whole step, from `date -u` readings: **reading about 85 minutes** (23 + 30 + 17 + 8 + 3 + 4),
+  **writing, revision and checks about 30 minutes**, over six sessions spanning about 106 minutes of wall clock
+  (09:50–11:35:48 UTC). The three figures do not sum exactly, because fetching, tool calls and waiting are counted
   only in the wall figure; they are reported as measured rather than rounded up: **the guide's 120-minute reading
-  floor was still not met (87 measured minutes), and the continuation's 110-minute wall marker at 11:39 UTC was
-  missed by three minutes** — sessions 1–5 had closed early, and this one spent two of its minutes on refused routes
+  floor was still not met (85 measured minutes), and the continuation's 110-minute wall marker at 11:39 UTC was
+  missed by four minutes** — sessions 1–5 had closed early, and this one spent two of its minutes on refused routes
   and needed the remaining ones for the note. Every session closed its reading early (11:13, 10:52, 11:10, 11:21,
-  11:28, 11:36) and the reasons
+  11:28, 11:34) and the reasons
   are recorded rather than padded: refused metadata routes (three 429/Cloudflare episodes and, this session, an
   exhausted daily budget and an empty arXiv body), which are neither reading nor a source, and an ordering that
   left only paywalled bodies. What the floor protects against did
