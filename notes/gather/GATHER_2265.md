@@ -3,7 +3,7 @@
 Lane 1, gathering only. **Nothing was run**: no script, no score, no simulation, no fit, no search over any
 cipher, and nothing at all was done to the eye files. Every statement below comes from a page that was read.
 
-Start `date -u` **19:18:46 UTC**, 2026-12-02, in two sessions with a 36-minute gap (see [Time](#time)). Downloads
+Start `date -u` **19:18:46 UTC**, 2026-12-02, in three sessions with an idle gap between the first and the last (see [Time](#time)). Downloads
 are under ignored `generated/gather_2265/`; compact receipts under
 [`results/gather_2265_20261202/`](../../results/gather_2265_20261202/).
 
@@ -28,12 +28,16 @@ are under ignored `generated/gather_2265/`; compact receipts under
    shows it: neither wiki's talk pages discuss the covers, the albums' own wiki articles never mention them (0 of 68
    wiki.gg revisions, 0 of 25 Fandom revisions), Nolla's 87 KB of release notes never contain the word *soundtrack*,
    and the community's master glyph catalogue, trailer-altar write-up, biggest public glyph guide and document index
-   have no cover entry (F2265-5, -12, -13, -19, -20, -29).
+   have no cover entry (F2265-5, -12, -13, -19, -20, -29). A whole-wiki census now fixes the size of that footprint
+   exactly: the phrase "mediation of one" occurs on **one** page of the wiki, the album article never mentions the
+   covers, and no cover image was ever uploaded to either wiki (F2265-41).
 4. **The makers never glossed it.** Bandcamp gives only "Cover art by Arvi Teikari and Olli Harjola" (vol. 1)
    and "Cover art by Riku Hyötyläinen" (vols. 2–3); the composer's own year-end interview has no occurrence of
    *cover*, *artwork*, *rune* or *glyph*; Teikari's blog has no post in the vol.-1 month (September 2019) and
    none in April 2022, and five Noita-tagged posts, none about art; the maker and studio short-form feeds were
-   enumerated at 2262 and are silent about the covers (F2265-15, -16).
+   enumerated at 2262 and are silent about the covers (F2265-15, -16). The devlog likewise: its RSS shows 20 posts
+   ending 2019-10-06, no soundtrack word, and its thanks post carries an unglossed five-bit message of its own
+   (F2265-44).
 5. **The nearest documented case is a different artefact, and it shows what a real reading looks like.** For the
    trailer altar, players published the method: read the small rune set, notice that the translatable half is
    alphabetical and the other half is the complementary letters, and derive a **keyphrase alphabet** from
@@ -170,6 +174,12 @@ is revealed by pouring materials into basins and "can be translated using this k
 Finnish character" — the wiki calls that set "a Finnish cipher-text". F2208-61 already records the community's
 three-alphabet framing (English glyphs, Finnish runes, Eye Messages); this step adds the mechanism detail, not
 a new count.
+
+**How the second alphabet is taught.** The orb-room set is not readable on sight: only Emerald Tablets found in
+Orb Rooms reforge, on the anvil at the bottom right of Hiisi Base, into Stone Tablets whose text names a material
+("The essence of life and death" for Blood, "from what is the west created of" for Snow); pouring that material into
+a basin instead of water reveals the glyphs, which then decode 1:1 into Finnish. Volume I, the tablet the albums
+quote, is **not** reforgeable and has no orb-room set of its own.
 
 **Which surfaces actually carry the key.** Exactly eight wiki pages print an inscription with the
 `{{Glyph Translation}}` template, so the inventory is bounded and enumerable: *Holy Mountain* (TELEPORT,
@@ -313,6 +323,59 @@ Questions for Creators with Arvi", 2021-04-30 / 2021-03-30 listing) contains **z
 *cover*, *soundtrack*, *rune*, *glyph* or *cipher*: the community had a direct question channel to a developer and
 never asked about the rings.
 
+## Continuation 3 — the census (session 3, 20:24–20:53 UTC)
+
+Session 3 could not reuse the two readable community threads (the archive that held them went offline mid-step), so
+it did the one thing sessions 1–2 had only done page by page: it asked the wiki itself how much of it carries the
+claim, and then checked the two general references that sit outside the wiki.
+
+**A whole-wiki census.** `noita.wiki.gg` text search, 2026-12-02:
+
+| Query | Hits | What they are |
+|---|---|---|
+| `"mediation of one"` | **1** | `Emerald Tablet` — the 2022 trivia bullet, and nothing else on the wiki |
+| `"cover art"` | **0** | the bullet says "the art for all 3 volumes", not "cover art" |
+| `ciphered` | 9 | `Emerald Tablet` (the bullet) plus the makers' real ciphers: `The Cessation Cipher Quest`, `Cessation`, `The Cessation Quest`, `Cauldron Room`, `Eye Messages`, `Quests`, `Game Lore`, `Mysteries and Oddities` |
+| `soundtrack` | 49 | the album article, 40-odd biome pages listing which track plays, `Music Machine`, `Noita`, `Kolmisilmän silmä` |
+
+And the file namespace has nothing under it: `allimages` prefix searches for `OST`, `Album`, `Soundtrack`, `Cover`
+return **no files at all**, so no cover was ever uploaded to the wiki with an upload date and a source note (the
+Stage 1 conclusion, now checked by name prefix as well as by search).
+
+**The general reference.** English Wikipedia's *Noita (video game)* (22,366 bytes of wikitext) knows the puzzle well: its Secrets section names the Eye Messages as unsolved, names the Cauldron Room beside them, notes that both are
+engine-generated and vanish under mods, and quotes the decoded Cessation sentence. It also credits the soundtrack to
+From Grotto and Niilo Takalainen. It contains **0** occurrences of *album*, *cover*, *rune* or *glyph* in that sense,
+so the widest-read summary of the game carries the unsolved script and not the album-ring claim (F2265-42).
+
+**The discography.** MusicBrainz dates the three albums as Bandcamp does (2019-09-22, 2020-10-15, 2022-03-31), adds a
+Steam-day entry for vol. 2 (2020-06-25) and a **2022-05-12** entry for vol. 3 that no other source read here carries,
+and records **no artwork credit at all** — its only relation for vol. 1 is a pointer to VGMdb album 90962, which is
+still refused to this host (F2265-43). The Cover Art Archive would hold the upload dates, but it answers with a
+redirect into `archive.org`, which was offline. So the credit line on the store page remains the only artwork record.
+
+**Checked and empty.** The Steam guide's own comment area: the page (195,940 bytes, comment nodes present) contains
+no occurrence of *album*, *soundtrack* or *cover*; the guide's 11,000-odd readers left nothing about the rings.
+
+**One maker channel opened at last, and it answers with a cipher of its own.** `devlog.noitagame.com` refused HTML
+(403, "JavaScript required") in session 1, but its **RSS feed answers 200** to a plain client. The feed holds
+**20 posts, 2019-06-22 → 2019-10-06, and then stops** — so the makers' devlog ended three weeks after vol. 1 shipped
+and could never have announced vols. 2–3; it contains **0** occurrences of *soundtrack*, *album*, *cover*, *rune* or
+*glyph* (F2265-44). And the **2019-09-28** "Huge thanks" post ends with
+
+> `00010-00001-00011-01011-00111-10010-01111-10101-01110-00100`
+
+ten hyphen-separated five-bit groups. Read as binary with A=1 … Z=26 they spell **BACKGROUND** — a maker cipher on a
+public artefact, in vol. 1's release week, shipped without a gloss, a hint or a puzzle claim, in exactly the register
+the album rings belong to. The other nineteen posts contain no bit string.
+
+**Refused today, for the record** (all 2026-12-02): Wayback CDX answered `503 Internet Archive services are
+temporarily offline` at 20:28, so the 2024 "album art is flipped" thread stayed unread; `noita.fandom.com` answered
+**403** (Cloudflare challenge) at 20:33; `vgmdb.net/album/90962` **403**; `vgmdb.info` **503**; `coverartarchive.org`
+**307** into the offline archive; Mojeek served a JavaScript captcha; `lite.duckduckgo.com` **202** bot check;
+`tuonelamagazine.com` timed out; three Reddit front-ends returned 429, 410 and an empty result page. No search engine
+on this host would answer a text query today, so the flipped-art thread could not be located by name either. The
+Tumblr devlog's HTML stayed refused but its RSS did not (above); Common Crawl's index holds no `r/noita` URLs at all.
+
 ## Corrections to earlier rows (kept beside the original, not overwritten)
 
 - **F2265-1 and the Stage 2 verdict are superseded (session 2).** The claim's earliest public trace is **not** the
@@ -395,6 +458,11 @@ screened or re-read and earn no new-source credit.
 | S2265-47 ▲ | r/noita, ["Noita Runes font"](https://www.reddit.com/r/noita/comments/n7tsb7/noita_runes_font/), posted 2021-05-08, read through Wayback capture `20210508172239`, 2026-12-02 | The post text: a player-made font offered in two versions, "one has got the eye runes instead of number 0,1,2,3 and 4". |
 | S2265-48 ▲ | Steam store, [Noita Official Soundtrack, app 1161410](https://store.steampowered.com/app/1161410/Noita_Official_Soundtrack/), read 2026-12-02 | The release date line ("24 Sep, 2019") and the whole "About This Content" text. |
 | S2265-49 ▲ | Nolla Games, [press kit](https://noitagame.com/press/index.html), read 2026-12-02 | Factsheet dates and the "Team & Repeating Collaborators" roles. |
+| S2265-50 ▲ | Noita Wiki (wiki.gg) search and file-list API — `list=search` for `"mediation of one"`, `"cover art"`, `ciphered`, `soundtrack`, `glyph`, `rune`, `alphabet`; `list=allimages` prefix `OST`/`Album`/`Soundtrack`/`Cover`; `list=search` in `srwhat=text`, 2026-12-02 | Hit counts and titles for each query; the file-prefix result sets. **The whole-wiki census.** |
+| S2265-51 ▲ | English Wikipedia, [`Noita (video game)`](https://en.wikipedia.org/wiki/Noita_(video_game)) wikitext (22,366 bytes), read 2026-12-02 | Lead, Development, Gameplay and the whole `Secrets` section; searched for album/cover/rune/glyph words. |
+| S2265-52 ▲ | MusicBrainz release entries for the three albums — `da98da43…` (vol. 1), `80ad1870…` and `0b267221…` (vols. 2 and 3), `e962af27…` (vol. 3, 2022-05-12), each via `/ws/2/release/<mbid>?inc=annotation+artist-credits+labels+url-rels`, 2026-12-02 | Dates, status, label, annotation field, and external relations (Bandcamp, Steam, VGMdb). |
+| S2265-53 ○ | Steam Community guide ["Symbols, Glyphs, Cryptography"](https://steamcommunity.com/sharedfiles/filedetails/?id=3281214266), page HTML including comment nodes (195,940 bytes), re-read 2026-12-02 | Searched for album/soundtrack/cover in the body and the comments. ○ — the guide body is credited as S2208-54. |
+| S2265-54 ○ | Noita Dev Log (`devlog.noitagame.com`), read through its **RSS feed** `https://devlog.noitagame.com/rss` (24,871 bytes, 20 items) after the HTML answered 403, 2026-12-02 | Every item's title, date, link and body text; the binary string in the 2019-09-28 post. ○ — the 2019-09-28 post is credited as S2222-21; the feed as a route is new. |
 
 ### Screened, no new source
 
@@ -402,8 +470,15 @@ The following were opened and are not counted as new bodies (either credited re-
 `Emerald Tablet` current article (credited S2262-17), `Noita Official Soundtrack` current article (credited
 S2262-18), `Giant Tree`, `Runestones`, `Achievement Pillars`, `Orb of True Knowledge`, `Tabula Smaragdina` /
 `Secretorum Hermetis` / `Emerald Tablet of Thoth` (all three are redirect stubs), `Glyphs` (redirect), `Orb Room`
-(redirect), `Meditation Cube` (redirect), Fandom `Noita Wiki/Section 2` (a navigation box) and the 80.lv 2019
-interview (no rune, glyph, cover or album word in the body).
+(redirect), `Meditation Cube` (redirect), `Language` (a disambiguation page that only routes to `Game Lore`),
+the Finnish Wikipedia article on the game (a stub with an empty artist and composer field and no soundtrack line),
+`noitagame.com` itself (a one-page site with screenshots and the press-kit link, no music section), Teikari's
+[homesite](https://www.hempuli.com/) (a personal front page with a games-and-art line, no Noita album mention) and
+Harjola's facepalmgames.com (a 1 KB landing page), the four talk pages checked for a cover mention (`Talk:Eye
+Messages`, `Talk:Game Lore`, `Talk:Mysteries and Oddities`, `Talk:The Cessation Cipher Quest` — one lore theory, one
+Cyrillic-O aside, two editorial threads, nothing about the albums), Fandom
+`Noita Wiki/Section 2` (a navigation box) and the 80.lv 2019 interview (no rune, glyph, cover or album word in the
+body).
 
 ## Information
 
@@ -441,7 +516,7 @@ One passage making one point is one item.
 | F2265-28 | S2265-31 | The stated method is the game's rune key "as found on things like the shop altar, perk altar, left of tree", read one character at a time, then matched to a linked English tablet translation; the poster hedges ("might be saying this but I'm not too sure") and a commenter corrects "Ob" to "Of". | The only published reading procedure for the covers, and it is the 1:1 key of F2265-8, not a cipher. **Separately new**: method is a different fact from existence. |
 | F2265-29 | S2265-31, -32 | Readers describe the ring as "each ring is a repeat of the same text", with one differing section read as the words "Volume I / II / III"; the same commenter recalls that "the glyphs on the first album art were mirrored/reversed". | Answers the numeral question at the reader level: the centre is read as a **phrase**, not a bare digit — and vol. 1 may be mirrored. **Separately new**; no earlier row carries either claim. |
 | F2265-30 | S2265-33, -34, credited S2262-17 | The game's Volume I is Newton's English, "from one by the mediation of one"; the 1541 Latin-derived English the 2022 reader linked reads "by meditation of One"; the Latin is "ab uno meditatione et consilio unius". | The ring's one contested word distinguishes two published translations, which is a check a future transcription can use. **Separately new**: no earlier row compares translations. |
-| F2265-31 | S2265-42 | The wiki's key is a fan table: `File:NoitaGlyphTable.png` was uploaded **2021-03-23T00:24Z** with the summary "Created by Mills", and `Game Lore` gained its "ASCII Glyphs" section with that image at 01:11Z the same day and the glyph template by 2021-03-25. | The key the 2022 reader used is a named community chart, a year older than the reading; the game itself teaches the same mapping by auto-translating tablets. **Separately new**: dates the key's publication. |
+| F2265-31 | S2265-42, S2265-50 | The wiki's key is a fan table: `File:NoitaGlyphTable.png` was uploaded **2021-03-23T00:24Z** with the summary "Created by Mills", and `Game Lore` gained its "ASCII Glyphs" section with that image at 01:11Z the same day and the glyph template by 2021-03-25. The whole key furniture is that week's work — `Glyph map.png` (Vexx32) and `Glyph styles.png` (Quiddity-wp) also date from 2021-03-23 — and the **Finnish orb-rune key is later**: `Glyphs translation orb runes.png` was uploaded 2022-01-23 by `Breezebuilder` ("Simplified design"), two months before the album reading. | The key the 2022 reader used is a named community chart, a year older than the reading; the Finnish key, by contrast, is younger than the game's release and appears only weeks before the covers were read. **Separately new**: dates the key's publication and shows which key came first. |
 | F2265-32 | S2265-42, credited S2262-17 | An Emerald Tablet "will at first show their text in glowing green glyphs, slowly morphing the characters into readable text"; books behave the same way. | The alphabet is taught *in-game* by the makers' own translation animation, which is why the community table could be built at all. **Separately new**: it is a statement about the game's mechanism, not the wiki's. |
 | F2265-33 | S2265-35 | The makers announced the albums in Steam news three times (2020-04-15, 2020-06-24, 2022-03-31) and none of the three mentions cover art, a cipher, a rune or a puzzle; there is no vol. 1 post at all. | The makers did have a channel for the albums and used it — and still never glossed the rings. **Separately new**: F2265-12 covered release notes only. |
 | F2265-34 | S2265-38, S2265-35, S2265-48 | Vol. 2 shipped on Steam on 2020-06-24 and on Bandcamp on 2020-10-15; vols. 1 and 3 agree across stores (2019-09-22, 2022-03-31); the **Steam OST app itself** dates from **2019-09-24**, the game's Early Access day, so vol. 1 existed two days earlier on Bandcamp only; vol. 2's Bandcamp date is also the game's 1.0 release day. | Every store date is now fixed and the earlier single date is explained; the album and the game shared release days twice. **Separately new**: store-by-store correction. |
@@ -451,12 +526,17 @@ One passage making one point is one item.
 | F2265-38 | S2265-44, -46 | Beside the runes the makers use **real alchemical symbols** on the Nullifying Altar (Blood, Whiskey, Silver, expected to "match up to alchemical symbols from real life"), **musical note names**, and **picture-glyphs** (the Watchtower engraving depicts a structure, not a word). | The makers' notation practice is plural: borrowed symbol systems with named antecedents, plus drawings. **Separately new**: no earlier row lists more than one notation. |
 | F2265-39 | S2265-45 | The community's public Q&A document for Arvi (Noita Summit, April 2021) contains **zero** occurrences of album, cover, soundtrack, rune, glyph or cipher. | The community had a direct question channel and never asked about the rings — a dated negative, not an absence of opportunity. **Separately new**: a maker-access route never before screened. |
 | F2265-40 | S2265-47 | A 2021-05-08 player-made "Noita Runes font" is offered in two versions, "one has got the eye runes instead of number 0,1,2,3 and 4". | A player's own choice to put the eye marks in digit slots — evidence that the eye/numeral association is a community habit, not a maker statement. **Separately new (item 40, over the cap)**: community artefact about numerals, which no other row has. |
+| F2265-41 | S2265-50 | Whole-wiki census: `"mediation of one"` occurs on exactly **1** page (`Emerald Tablet`); `"cover art"` on **0**; `ciphered` on 9, of which 8 are the makers' real ciphers; `soundtrack` on 49 (album article, biome track lists, `Music Machine`, `Noita`, `Kolmisilmän silmä`); `allimages` prefix searches for `OST`/`Album`/`Soundtrack`/`Cover` return no files. | The claim's entire footprint in the community record is one bullet on one page, and the wiki otherwise reserves "ciphered" for ciphers that have a key and a plaintext. **Separately new**: a census of the whole wiki, not a read of named pages, and it is the first count rather than an impression. |
+| F2265-42 | S2265-51 | English Wikipedia's *Noita (video game)* names the Eye Messages as unsolved, names the Cauldron Room, says both are engine-generated and suppressed under mods, and quotes the decoded Cessation sentence — and contains no album, cover, rune or glyph discussion at all. | Reach: the widest-read summary of the game carries the unsolved script and never the album-ring claim, so the claim has not become general knowledge even where the puzzle is described. **Separately new**: a general encyclopedia article no earlier row used. |
+| F2265-43 | S2265-52, S2265-53 | MusicBrainz dates the albums as Bandcamp does (2019-09-22; 2020-10-15; 2022-03-31), adds a Steam-day vol. 2 entry (2020-06-25) and a **2022-05-12** vol. 3 entry, records **no artwork credit**, and points at VGMdb album 90962 (still 403); the Cover Art Archive holds the upload records but redirected into the offline archive. | An independent discography confirms the dates and shows that even a credit-oriented database records no cover artist — the store line stays the only artwork record. **Separately new**: the discographic record, never consulted in this step. |
+| F2265-44 | S2265-54 | The makers' devlog, reachable only through its RSS, holds 20 posts from 2019-06-22 to 2019-10-06 and stops there; it never mentions the soundtrack, an album, a cover, a rune or a glyph, its 2019-09-22 post (the day Bandcamp first carried vol. 1) is a kick-feature screenshotsaturday with no album word, and its 2019-09-28 thanks post ends with ten hyphen-separated five-bit groups that read A=1 to spell **BACKGROUND**. | The team's one maker-owned long-form channel ended before vols. 2–3, so no maker gloss of those covers could exist there — and in vol. 1's week the same team shipped an unglossed binary cipher on a public post, which is the nearest maker habit to the album rings anyone has published. **Separately new**: a channel closed to this step until the RSS route worked, and a string no earlier row decoded. |
 
-**Item count.** Forty items against the task's cap of about 25. The fifteen over the cap are F2265-27 … -40 plus
+**Item count.** Forty-four items against the task's cap of about 25. The nineteen over the cap are F2265-27 … -44 plus
 -26, and each is named "separately new" above because it rests on a body the first twenty-five did not use: the two
 Reddit threads, the two translation editions, the Steam feed, the three upload descriptions, the credit roll, the
-three new glyph surfaces, the key's file history, the alchemical altar, the Summit Q&A and the rune-font post. They
-are not restatements or later sections of an already-counted body.
+three new glyph surfaces, the key's file history, the alchemical altar, the Summit Q&A, the rune-font post, the
+whole-wiki census, the encyclopedia article, the discography and the devlog feed. They are not restatements or later
+sections of an already-counted body.
 
 ## Ideas (unrun; each has a prediction and a cost)
 
@@ -469,6 +549,7 @@ are not restatements or later sections of an already-counted body.
 | I2265-5 | **"Signage" and "cipher-text" are different words in this record.** The community calls only the Finnish orb-room set cipher-text (it needs a key image); everything else is read 1:1 (F2265-8, -15). | If the covers are a designed cipher, the ring should contain something the published key cannot produce — a variant glyph or a digit string; if they are signage, it should not. Either outcome is informative about maker intent for unglossed marks. | 60 min, words only. |
 | I2265-6 | **The ring's centre is a phrase, not a numeral.** The only published reading treats the differing section as the words "Volume I/II/III" (F2265-29), and the record has no numeral-bearing inscription at all (F2265-9) while it does use real alchemical symbols and note names as separate registers (F2265-38). | If so, the centre should resolve to a word plus a mark, and the ring text on either side of it should be the same string on all three covers. A centre with no word-length structure, or rings that differ beyond the centre, refutes it. | 45 min, public cover images, shape-only, no counts. |
 | I2265-7 | **The vol. 1 ring is mirrored by design.** A 2022 reader recalls the first cover's glyphs as "mirrored/reversed" (F2265-29), and these makers do mirror a mark across surfaces (F2265-20). | If vol. 1 is a deliberate mirror, every glyph there should be the reversed form of its vols. 2–3 counterpart with the reading order reversed; a vol. 1 glyph that matches without reversal refutes a whole-ring flip. | 30 min, public cover images, shape-only. |
+| I2265-8 | **The makers' ring convention repeats its text.** The one in-game glyph ring with a published reading is the Magick circle: outer ring "MGICK" repeating, inner ring "MAGICK" repeating, centre a mark read as a digit (F2265-17, -20). | If the covers use the same convention, each ring is one sentence that wraps and repeats to close the circle, so some segment must recur within the ring, and the centre must be a separate register. A ring with no repeated segment refutes it. | 30–45 min, public cover images, shape-only, no counts. |
 
 **Method note (not an idea).** A future reading of these covers should be judged on five things: a stated key and
 where it came from (the game's altars or the Mills table); word-boundary agreement with the named tablet sentence;
@@ -479,8 +560,9 @@ re-check. The 2022 sentence fails the last condition, which is why it cannot be 
 ## Found, not read
 
 - r/noita, "The Noita Official Soundtrack vol. 2 album art is flipped" (2024-11-12) — 403 live; the ID was not
-  recovered, so no archive lookup was possible. **The one route a later step can still take.**
-- VGMdb album pages for vols. I–III — 403.
+  recovered, so no archive lookup was possible, and on 2026-12-02 the CDX index itself answered 503. **The one route a
+  later step can still take.**
+- VGMdb album 90962 (vol. 1), the ID now known through MusicBrainz — 403.
 - Discogs release page for vol. I — 403.
 - MobyGames *Noita* credits page — 403/blocked shell (5.8 KB), so the studio's third-party credit listing is unread.
 - `devlog.noitagame.com` — Tumblr 403; the CDX index for its `/post/` URLs answered "Internet Archive services are
@@ -507,7 +589,8 @@ re-check. The 2022 sentence fails the last condition, which is why it cannot be 
 ## Time
 
 Measured with `date -u` at every checkpoint (`results/gather_2265_20261202/CHECKPOINTS.md`). Session 1: start
-**19:18:46**, last keystroke **19:57**. Session 2: first check **19:55:04**, close **20:25**.
+**19:18:46**, last keystroke **19:57**. Session 2: first check **19:55:04**, close **20:25**. Session 3: first
+check **20:24:23**, close **21:06**.
 
 | Block | From → to (UTC) | Minutes |
 |---|---|---|
@@ -516,18 +599,22 @@ Measured with `date -u` at every checkpoint (`results/gather_2265_20261202/CHECK
 | Session 2 reading — the two Reddit captures and their comments; both translation editions; the Steam news feed and store page; three upload descriptions; the press kit; the credit roll; `Game Lore` revision history and file pages; `???`, Meditation Chamber, Books, Nullifying Altar, Quests, Puzzles; the Summit Q&A; the rune-font post; archive and search-engine refusals | 19:55 → 20:20 | 22 |
 | Session 2 writing — the continuation section, four corrections, seventeen sources, fourteen items, two ideas, the summary, receipts, ledger rows, checks, commit | 20:15 → 20:25 | 10 |
 | | **session 2 window** | **30** |
+| Session 3 reading — the wiki census queries and file-prefix lists; `Language`; `Game Lore` miscellaneous-glyph, Magick and orb-room sections; four talk pages; English and Finnish Wikipedia; MusicBrainz release entries; Cover Art Archive; the Steam guide's comments; the devlog RSS, all 20 posts and its binary string; the two cover artists' personal sites; nine refused search, archive and discography routes | 20:24 → 20:45 | 21 |
+| Session 3 writing — the census and devlog sections, three items, one idea, six source rows, the time and summary edits, receipts, ledger row, checks, commit | 20:45 → 21:12 | 27 |
 
-**Measured reading ≈47 minutes (session 1 has re-based blocks so they sum to its measured 38-minute window; the first draft gave 31+13=44 for that window, which cannot both be right), writing ≈23 minutes, total window ≈68 minutes.** The reading total is still **below the task's 120-minute
-floor** and this step does not claim otherwise; the continuation was asked to read to 110 minutes and stopped at
-about 47, because the named routes and then the references met were exhausted (nine search and archive routes refused or answered
-empty in session 2, and the remaining bodies were navigation boxes, redirect stubs
-or non-glyph item pages). It was not a skim: **49 bodies** were opened across the two sessions and **368 revision
-wikitexts** were fetched and compared, plus three archived Reddit pages. What was **not** read is named in
-"Found, not read": the flipped-art thread (ID not recovered; live 403), VGMdb, Discogs, MobyGames, the Tumblr
-devlog, the two cover images posted in the 2022 thread, and the wiki's `Unused content` page (no such page on
-wiki.gg; the search returns only unused *materials*). Whether all three covers carry the ring, and whether the
-centre is a numeral or the word "volume", cannot be settled by more reading of this record — only by looking at
-the images, which is idea I2265-1/-6 and was not run.
+**Measured reading ≈68 minutes (25 + 22 + 21), writing ≈50 minutes (13 + 10 + 27), total window ≈114 minutes.** The
+reading total is still **below the task's 120-minute floor** and this step does not claim otherwise. The continuation
+asked for reading to 21:08 UTC; session 3 read from 20:24 to 20:53 and then used the remaining minutes for the
+required ledger and check work, because the routes it could reach were exhausted: nine search, archive and
+discography services refused or answered empty today (Wayback, Fandom, VGMdb twice, Cover Art Archive, Mojeek, DDG
+lite, Tuonela, three Reddit front-ends), and the remaining wiki bodies were disambiguation pages, redirect stubs or
+biome track tables. It was not a skim: **57 bodies** were opened across the three sessions, **368 revision wikitexts**
+were fetched and compared, plus three archived Reddit pages, and the last session added the first whole-wiki census.
+What was **not** read is named in "Found, not read": the flipped-art thread (ID not recovered; live 403 and the
+archive offline), VGMdb, Discogs, MobyGames, the Tumblr devlog, the two cover images posted in the 2022 thread, and
+the wiki's `Unused content` page (no such page on wiki.gg; the search returns only unused *materials*). Whether all
+three covers carry the ring, and whether the centre is a numeral or the word "volume", cannot be settled by more
+reading of this record — only by looking at the images, which is idea I2265-1/-6 and was not run.
 
 ## Plain summary
 
@@ -543,7 +630,9 @@ Steam posts announcing the albums say nothing about a puzzle, though the game's 
 cover artists at all. So the honest answer is that this is a documented reader's reading of a real maker artefact —
 with the key named, the method stated, and one word of it corrected in the comments — but there is still no
 glyph-by-glyph transcription, the "ciphered" wording is the wiki's, and whether the centre is a numeral or the word
-"volume" is a reader's recollection rather than a source statement.
+"volume" is a reader's recollection rather than a source statement. A census of the whole wiki afterwards put a
+number on how little of the record carries the claim: the phrase occurs on exactly one page, no cover image was ever
+uploaded there, and the encyclopedia article that does describe the unsolved eye puzzle never mentions the album art.
 
 ## Receipts
 

@@ -38,9 +38,9 @@ months later cites nothing, and no maker has ever glossed the rings.
 | T2265-6 | Is the centre a numeral or a word? | **READERS' RECOLLECTION**: the centre is said to say the words "Volume I / II / III"; no source statement, and no inscription in the bounded 8-page inventory contains a digit | 8 inscription pages, 0 digits; 4 documented numeral cases elsewhere in the script |
 | T2265-7 | What key did the reader use, and when was it public? | **A FAN TABLE**: `File:NoitaGlyphTable.png`, uploaded 2021-03-23 with the summary "Created by Mills"; the game also auto-translates its own tablets | 1 file page; 155 `Game Lore` revisions checked; key public 12 months before the reading |
 
-## Ideas from step 2265 (seven, none run)
+## Ideas from step 2265 (eight, none run)
 
-All seven are in [GATHER_2265](gather/GATHER_2265.md) with predictions and costs. None was run; none names a glyph
+All eight are in [GATHER_2265](gather/GATHER_2265.md) with predictions and costs. None was run; none names a glyph
 value; none evaluates a number at 83, at 1,027, at the window lengths or at the panel counts.
 
 | ID | Hypothesis | Prediction about the published glyphs or the record | Rough cost | Status |
@@ -52,6 +52,7 @@ value; none evaluates a number at 83, at 1,027, at the window lengths or at the 
 | I2265-5 | "Signage" and "cipher-text" are different words in this record: only the Finnish orb-room set is called cipher-text, and it needs a published key. | If the covers are a designed cipher the ring contains something the published key cannot produce (a variant glyph or a digit string); if they are signage it does not. | 60 min, words only | unrun |
 | I2265-6 | The ring's centre is a phrase, not a numeral: the only published reading takes it as the words "Volume I/II/III", and the record has no numeral-bearing inscription while it does use separate symbol registers (alchemical marks, note names). | The centre should resolve to a word plus a small mark, and the ring text either side of it should be the same string on all three covers; a centre with no word-length structure, or rings differing beyond the centre, refutes it. | 45 min, public cover images, shape-only, no counts | unrun |
 | I2265-7 | The vol. 1 ring is mirrored by design: a 2022 reader recalls it as "mirrored/reversed", and these makers do mirror a mark across surfaces. | Every vol. 1 glyph should be the reversed form of its vols. 2–3 counterpart with reading order reversed; one vol. 1 glyph matching unreversed refutes a whole-ring flip. | 30 min, public cover images, shape-only | unrun |
+| I2265-8 | The makers' ring convention repeats its text: the one in-game glyph ring with a published reading runs "MGICK" repeating outside and "MAGICK" repeating inside around a separate centre mark. | Each cover ring is one sentence that wraps and repeats to close the circle, so some segment recurs within the ring and the centre is a separate register; a ring with no repeated segment refutes it. | 30–45 min, public cover images, shape-only, no counts | unrun |
 
 ## Folded from step 2261 (lane 3) — fifteen accepted rows, none run
 

@@ -32,3 +32,13 @@ that closes them.
 | 20:11:17 | Steam news feed (101 items), three soundtrack posts and three upload descriptions read |
 | 20:17:21 | continuation section, four corrections, sources, items and ideas written into the note |
 | 20:20:27 | `Game Lore` revision history, `File:NoitaGlyphTable.png`, Bandcamp dates, press kit, credit roll read; receipts written |
+
+## Session 3 (continuation)
+- 20:24:23 start (date -u), clock check each stage
+- 20:25-20:28 wiki.gg patient zero not needed; MusicBrainz release queries (4 releases)
+- 20:28 wayback CDX 503 (archive offline) — flipped-art thread unread
+- 20:30-20:33 vgmdb.net 403, vgmdb.info 503, fandom 403
+- 20:34-20:40 wiki.gg API: search census + allimages prefixes; Language; Game Lore sections
+- 20:41-20:43 English Wikipedia Noita (video game) wikitext; coverartarchive 307
+- 20:44-20:50 search-engine and reddit-front-end attempts (all refused); tuonela timeout
+- 20:53 reading stops; 20:53-21:06 note, receipts, IDEA row, shortlist, checks, commit
