@@ -9,7 +9,10 @@ empty at 83; the degree of the difference of two permutation polynomials, which 
 rank by the other's simplicity; R-sequenceability) and added Jordan's short-cycle theorem to the group
 frame. A fifth sitting added the matrix/diagonal form of the per-letter condition, the universal Carlitz-rank
 ceiling with the fully classified rank-3 rung, and the Rédei same-cycle-structure criterion with its iterate
-fixed-point ladder. A sixth sitting was a duplicate audit: three arXiv records it found were already S2243-9, S2243-20 and S2243-21, so it added no document and no item, only the FHW symbol-parity relation (Table 2 of S2243-20) as a scope extension of F2243-13. Final counts: 70 sources, 25 items, 18 ideas.
+fixed-point ladder. A sixth sitting was a duplicate audit: three arXiv records it found were already S2243-9, S2243-20 and S2243-21, so it added no document and no item, only the FHW symbol-parity relation (Table 2 of S2243-20) as a scope extension of F2243-13. A seventh sitting added no document either: it audited the step's own
+clock arithmetic and corrected the reading total downwards (about 61 minutes, not 112), so the brief's
+120-minute reading floor is recorded as **not met** — the documents were read at machine speed and, by the
+third sitting, every remaining named source was paywalled or a text-less scan. Final counts: 70 sources, 25 items, 18 ideas.
 
 ## Two-sentence summary (plain English)
 

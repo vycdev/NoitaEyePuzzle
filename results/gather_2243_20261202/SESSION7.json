@@ -1,0 +1,20 @@
+{
+  "sitting": 7,
+  "start_utc": "2026-12-02T05:25:37Z",
+  "samples": ["05:25:37", "05:26:11", "05:26:23", "05:31:xx", "05:36:xx"],
+  "close_utc": "recorded in CLOCK7.json",
+  "new_sources": [],
+  "new_items": [],
+  "new_ideas": [],
+  "correction": {
+    "what": "The step's reading-minutes total was over-counted.",
+    "superseded_claim": "about 112 minutes of reading; 110-minute brief floor 'met on the clock'",
+    "corrected_figure": "about 61 minutes reading, about 54 minutes writing/checks, 109 minutes wall at the close",
+    "why": "sitting-level estimates were not bounded by their own spans (sitting 2 credited 37 of 29 minutes, sitting 3 credited 20 of 18), so their sum exceeded the whole wall clock",
+    "effect_on_records": "the floor is now recorded as NOT met; the earlier sentence is marked superseded in place, not deleted",
+    "counts_unchanged": true
+  },
+  "reader_pace_note": "70 documents in about an hour; the brief forbids padding, and by sitting 3 every remaining named source was paywalled or a text-less scan, so no honest route to 120 reading minutes existed. A later gathering step should set a document floor for this reader, not a minute floor.",
+  "tests_run": 0,
+  "counts_after": {"sources": 70, "items": 25, "ideas": 18}
+}
