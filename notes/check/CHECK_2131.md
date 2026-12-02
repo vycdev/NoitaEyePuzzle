@@ -1,0 +1,94 @@
+# Check of GATHER_2131 (Codex checker, GPT-6, 2026-12-02 16:34:48–16:45:44 UTC)
+
+## Summary
+
+The note accurately reports eight of its ten sourced items. All three historical-image reports support the stated East 1, East 3 and East 5 readings.  
+The card 52 argument needs a common deck at the start of the bodies, distinct fixed readers and an all-text no-doubles guarantee.  
+The fixed-endpoint route report counts 18 dictionaries up to renaming the places, including one in which every glyph stays at a single place.  
+Etienne Marec reports 0.95–0.97 weight for the space-shuffle family in a seven-family comparison and only 1/26 blind practice successes.  
+Six ideas repeat documented, unrun October proposals. The strongest new idea is to test every equality and inequality in the two claimed Hermetic crib windows once their coordinates are fixed.  
+The other new idea is a controlled test of the octahedral overlay. Its Reddit thread was posted October 31 UTC, and the author left its class count provisional.
+
+## Counts
+
+| | In note | Checked | CONFIRMED | PARTLY | WRONG | UNREACHABLE | NOT A FACT | ALREADY KNOWN |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Information | 10 | 10 | 8 | 2 | 0 | 0 | 0 | 0 |
+
+| | In note | Checked | NEW AND SOUND | DUPLICATE | ALREADY TESTED | CONTRADICTED | VAGUE |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Ideas | 8 | 8 | 2 | 6 | 0 | 0 | 0 |
+
+| | Listed | Checked | Problems |
+| --- | ---: | ---: | ---: |
+| Sources | 70 | 70 | 5 |
+
+For prior coverage I searched the required five record files and the gathering filenames and contents by distinctive terms, then checked the record before the note's commit and its stated starting revision. Neither earlier tree contains a numbered gathering note. Later ledger entries that cite this note were excluded from novelty credit. The ALREADY KNOWN column concerns the specific reported evidence in each row. Overlap with earlier results is noted in the relevant rows. [Eye Facts](../EYE_FACTS.md), [Developer Statements](../DEV_STATEMENTS.md), [Ideas](../IDEAS.md), [Research map](../../data/research-map.json), [README](../../README.md).
+
+## Information items
+
+| # | Item (short) | Verdict | Evidence |
+| --- | --- | --- | --- |
+| F2131-1 | Reddit proposes Mead for East 4 and Waite for the end of East 1 | CONFIRMED | The November 29 post names both translators and windows. In replies the author says “deleting spaces and keeping punctuation,” distinguishes capital letters from lowercase, gives a repeated Waite phrase and a Mead opening, and says they are organizing a detailed write-up. These are attributed matching claims. The checked thread supplies no reproducible mapping. [S40](https://www.reddit.com/r/noita/comments/1y8q55p/partial_result_on_the_eye_message/), [archived timestamps](https://arctic-shift.photon-reddit.com/api/posts/ids?ids=1y8q55p). |
+| F2131-2 | Marec's post-divergence comparison | CONFIRMED | §26.2 merges identical histories and uses the “different groups only (A, B, C)” row for these figures. It gives 7/169 at divergence +1 through +20, 22/1,954 strictly beyond +30, and P(≥7) = .008 against its 2,000-corpus control column. The fractions are 4.142% and 1.126%. The short-range excess was already recorded under other windows and masks, including step 1272. The exact cross-group row and control tail are distinct. [S24, line 781](https://github.com/EtienneMarec/NoitaEyeMessageResearch/blob/add66c2dfaa017fbbe80f8064c085bf18756affa/REPORT.md#L781), [earlier census](../POSTDIV_20261110.md). |
+| F2131-3 | Space-model weights and blind calibration | CONFIRMED | §40 compares seven simulated families. The three space variants sum to .95 and .97 at the two retention cutoffs from the printed weights. §47 bis reports 0/6, 1/12 and 0/8 across widths 150,000, 300,000 and 600,000, totaling 1/26 (3.85%). The older Separator research establishes concept overlap. The weights and blind result belong to Marec's harness. [S24, §40](https://github.com/EtienneMarec/NoitaEyeMessageResearch/blob/add66c2dfaa017fbbe80f8064c085bf18756affa/REPORT.md#L1241), [S24, §47 bis](https://github.com/EtienneMarec/NoitaEyeMessageResearch/blob/add66c2dfaa017fbbe80f8064c085bf18756affa/REPORT.md#L1612), [earlier Separator work](../CORPUSTREE_20261130.md). |
+| F2131-4 | Card 52 and different shuffle choices in E2/W1 | PARTLY | S27 puts the readings at raw cells 27 and 28 and states “At least one of the three shuffle choices must differ.” The note leaves out that cell 0 is outside the cipher and the common reset is at body entry. S27 also specifies distinct read positions for distinct letters and no extra swaps. The consequence is conditional on excluding doubles for every possible text. Earlier step 1782 studied one-clock matches under a different model and left its Eye comparison gated. [S27](https://github.com/kylegrover/eyeyeye/blob/2413ae129ad6ce096726ed7f08dd8ec5df836e23/model.html#L148), [DIVOFF](../DIVOFF_20261125.md). |
+| F2131-5 | Local affine argument at E4/E5 cell 28 | CONFIRMED | S28 takes equal source letters at 25–27 and 29–31 as a premise. With a common starting deck, fixed readers and affine moves, two distinct matching cards on a flank suffice to pin the relative affine map. The unequal outputs at 28 then require different letters sharing the same move. The older broad affine exclusions have a different scope. [S28, cell-28 argument](https://github.com/kylegrover/eyeyeye/blob/2413ae129ad6ce096726ed7f08dd8ec5df836e23/ruled-out.html#cell-28), [earlier survey, F2](../COMMUNITY_SCAN_20261023.md#new-items-and-overlap-assessment). |
+| F2131-6 | Arithmetic starting decks and separate seeded menu | CONFIRMED | The deck section gives a 23/98 maximum E1 body prefix and 30/30 known starting decks recovered in planted tests. Recounting its factors gives 83 × 82 = 6,806 decks and 261 × 5 × 6 × 2 × 2 = 31,320 settings per deck, or 213,163,920 total. The seeded section reports about 1.07 trillion keys and a best 44 with shared openings counted once in the 918 denominator. Its total excludes the card-trick partial keys. [S28, seeded scoring and arithmetic decks](https://github.com/kylegrover/eyeyeye/blob/2413ae129ad6ce096726ed7f08dd8ec5df836e23/ruled-out.html#L177). |
+| F2131-7 | October 2020 East 1 photograph | CONFIRMED | The report says “Every readable glyph agrees with modern East 1” and identifies seven of the eight differences from modern W1 in the first near-copy passage. The missing site is index 25, outside the crop. October 31 dates the public image record. Its build is unknown, and the comparison uses modern W1. [S36](https://noita-research-lab.cee.wtf/evidence/files/8891dcecf1e89ff80169cf30db1a59dc524af89e8a4146c298ba3716c58021fe.txt). |
+| F2131-8 | November 2020 East 3 GIF | CONFIRMED | The report links the November 9 post and reports 137/137 agreement, including the zero-based fork at 10. Its odd- and even-frame subsets each returned 137/137 within the same recording. The modern corpus supplied candidate identities and reading coordinates. [S37](https://noita-research-lab.cee.wtf/evidence/files/1335b13d027c66375cd21ff9a5645fead2085f8ac7ce0ea932cc3d07acd1efd3.txt). |
+| F2131-9 | December 2020 stitched East 5 photograph | CONFIRMED | The December 21 post's stitched image is reported to preserve all 342 directions, or 114 trigrams, and the four catalogued departures from modern E4. The player reported an experimental/beta build. Its exact build and capture time are unknown. [S38](https://noita-research-lab.cee.wtf/evidence/files/246796998042632230d2dd4ce470119ee4ea0454dadc811be44bacd29c646e9b.txt). |
+| F2131-10 | Fixed unordered endpoints and route dictionaries | PARTLY | S39 makes the at-most-two-place claim across all nine walls under the stated allowances. It counts 18 body dictionaries **up to renaming the places**. The report lists five with both kinds of stay, eleven with one kind of stay, one all-move and one all-stay. Thus 17 use two places, and the all-stay case uses one. The report says that restoring the primers cannot permit a third place. Relative instructions fall outside the fixed-endpoint assumption. [S39](https://noita-research-lab.cee.wtf/evidence/files/a6cf692277bcb46029ca17d5bdf5d265d82be4a86e572e558f9b297a285d5be3.txt). |
+
+## Ideas
+
+| # | Idea (short) | Verdict | Pointer or reason | Promise 1–5 | Sharpest prediction | Cheapest test, cost |
+| --- | --- | --- | --- | ---: | --- | --- |
+| I2131-1 | Full repeat patterns for two named Hermetic cribs | NEW AND SOUND | The exact translations and local repeat-pattern claims did not appear in the earlier record. Step 2129 turned nonletters into spaces and screened opening patterns under a specified deck law. These two fixed-window claims keep punctuation and case. [Reddit claim](https://www.reddit.com/r/noita/comments/1y8q55p/partial_result_on_the_eye_message/), [step 2129](../CORPUSTREE_20261130.md). | 3 | In each fixed window, equal normalized characters occur exactly where the published glyphs are equal, and every unequal pair stays unequal under the proposed one-to-one relabelling. | Pin the exact editions, spans and framing, then compare the two complete equality patterns without shifting or renormalizing after inspection. About 30–60 min once those inputs are located. |
+| I2131-2 | Octahedral projection as a glyph partition | NEW AND SOUND | The exact three-plane overlay and held-out copy criterion did not appear in the earlier record. The 83 observed glyphs can be partitioned without changing the observation that the glyphs themselves are distinct. The poster's proposed class inventory needs a deterministic diagram convention. [Original proposal](https://www.reddit.com/r/noita/comments/1xknkbf/just_another_interpretation_of_the_eye_messages/), [Eye Facts, item 1](../EYE_FACTS.md#L23). | 2 | A diagram-defined projection yields more class agreement at fixed, held-out aligned copy coordinates than partitions with the same class sizes. The gain persists outside the openings. | Pin the overlay, take the published copy coordinates, then score the 64 predeclared settings with a size-matched null that pays for choosing among all 64. About 45–90 min. |
+| I2131-3 | Two occurrence webs require at least eight alphabets | DUPLICATE | October community scan A8 already asks for the global partition audit with cross-web reuse. The separate minima of three and five do not establish additivity. [A8 and reserve audit](../COMMUNITY_SCAN_20261023.md#new-items-and-overlap-assessment). | — | — | — |
+| I2131-4 | Finnish consonant gradation generates related source passages | DUPLICATE | Marathon 4 F3 proposes the same eight alternations, corpus-attested forms and opening-template differences. It was explicitly unrun. [Marathon 4, F3](../IDEA_MARATHON_4_20261027.md#L23). | — | — | — |
+| I2131-5 | Error margin in the unused eye tiles | DUPLICATE | Marathon 4 I3 already specifies traffic and outdegree versus retained Hamming-neighbour degree with a common relabelling. It was explicitly unrun. [Marathon 4, I3](../IDEA_MARATHON_4_20261027.md#L31). | — | — | — |
+| I2131-6 | Physical rows are direct nonogram clues | DUPLICATE | Marathon 4 A4 already specifies zero-separated positive runs, mandatory gaps and width 39. The column check extends the same unrun proposal. [Marathon 4, A4](../IDEA_MARATHON_4_20261027.md#L20). | — | — | — |
+| I2131-7 | Inverse DCT of physical row pairs | DUPLICATE | Marathon 4 P4 already specifies the fixed transform at actual widths, total variation and matched relabelling. Edge alignment adds a score to the same unrun proposal. [Marathon 4, P4](../IDEA_MARATHON_4_20261027.md#L36). | — | — | — |
+| I2131-8 | Conditional coding across bit planes | DUPLICATE | Marathon 4 I4 already calls for cross-bit predictive coding with Krichevsky–Trofimov probabilities and a shared-label null. It was explicitly unrun. The completed M1 within-plane recurrence screen is a separate test. [Marathon 4, I4 and M1](../IDEA_MARATHON_4_20261027.md#L32). | — | — | — |
+
+## Sources spot-check
+
+I checked all 70 rows, including the first and last. Numbers below are the suffixes of S2131 IDs. Pinned GitHub blobs were available through raw views, and rate-limited GitHub APIs were checked against public HTML history or compare views. The two movable Aki endpoints and the unpinned GitHub comparisons show the versions available at check time. Source descriptions establish plausible reading, with no independent access log for November 30. The five counted problems are S13, S14, S32, S41 and S42.
+
+| Rows | Check |
+| --- | --- |
+| 1–2 | The October scan has the baseline pins and ranked five. The sources note has the earlier trapperl, Azertinv and Aki reviews. |
+| 3–8 | All six compare APIs returned an identical status and no commits. |
+| 9–11 | Compare APIs returned rate-limit responses. The corresponding public GitHub comparison pages showed no changes to compare. Together with S3–8 this verifies nine identical comparisons at check time. |
+| 12 | The pinned Telescope comparison shows three commits dated November 19–24. The diff lists exactly the four named JavaScript files. |
+| 13 | The public main history gives 21 commits from November 3–6 UTC ending at `92419ffd`. The listed since-history endpoint cannot establish that the older pin has no common ancestor. The separate [old-pin comparison](https://github.com/schaney/the-eyes-bro-what-are-they/compare/6dbfce150ef5ab549d0ccc3cc79df8ceba2384ba...92419ffd27f090185b91918854978d6a231610c6) supplies that evidence. |
+| 14 | The pinned comparison has 20 post-root commits and its diff lists 22 files. Because the root is the comparison base, the additions attributed to it require the separate [root commit](https://github.com/schaney/the-eyes-bro-what-are-they/commit/a71af95e6205b7f313968a98c36a9cb3a9bec35a), which shows both READMEs and no parent. |
+| 15–18 | All four pinned documents were readable. They give the solo challenge, WAK and purple health-display work, world-generation links, and the one-line “would be cool” speculation respectively. |
+| 19–20 | The cutoff APIs were rate-limited. Public default histories place the latest visible commits before the October 16 cutoff in both cases. |
+| 21–22 | Aki's cgit log shows May 6 and `b36d8775`. The refs view shows one branch, `master`, with the same tip. The log and refs answer different questions. |
+| 23–24 | Both pinned documents were readable. The release commit is dated November 8. The README describes the unresolved project and the report contains the named comparisons, source runs and calibrations. |
+| 25–26 | The eyeyeye repository metadata gives November 16. The November 29 change lists the four pages and two evidence files. |
+| 27–31 | The model, exclusions, live overview, plaintext note and evidence guide are distinct pages. They contain the card 52 argument, local affine and search menus, overview, source and generated-record screens, and named receipts respectively. |
+| 32–33, 70 | The viewer comparison has two November 19 commits. Its diff adds only `stats.html`, so it cannot establish the README's contents. S70 independently confirms the title-only README. S33 is the activity dashboard source with coverage context. |
+| 34–35 | The Tangled repository has October 26 metadata. The strategy is pinned to a November 24 revision with the three historical images, the route bound and copy-edit leads. |
+| 36–39 | All four evidence reports were readable. They substantiate F7–F10 with the count and scope corrections above. |
+| 40 | The direct request hit a Reddit block. The publicly crawled thread showed the matching claims and requests for details. The archive confirms the original post date and the November 30 reply about the write-up. |
+| 41 | The actual Reddit thread describes all three projections and the author's uncertainty. The archive gives **October 31, 2026 at 22:47:02 UTC** for the post, so “early-November” describes an index or local-date view. Its printed 4 × 4 × 4 gives 64 settings. The proposed multiplicities add to 54 classes and 125 assignments on paper, and the author reports finding only 12 of the proposed 18 triple classes. [Archived post date](https://arctic-shift.photon-reddit.com/api/posts/ids?ids=1xknkbf). |
+| 42 | The November 4 West 1 NG+ sighting and familiar developer claim are present. The checked replies paraphrase Arvi's confirmation, and I could not locate the interview itself in the page or archived comments. No tenth panel is asserted in the checked material. |
+| 43 | The direct thread and JSON request were blocked. A public indexed copy shows the dated discussion and the November 29 commenter who says their work stalled after producing candidate cipher machines, with no specific machine given. The public post archive confirms the November 28 date. |
+| 44–48 | The outside survey contains the seeker-letter handoff. Marathons 4, 5 and 6 have the declared tested and reserve menus. Marathon 28 gives the built and catalogue-only arms and register question. |
+| 49–52 | The wand note gives the export excerpts and native cast proposals. The crib note gives 38 distinct prefixes and its case rules. The draft summarizes the October follow-ups. The exact progress-export excerpt contains the alphabet-chaining discussion. |
+| 53–56 | The ledger, map, Eye Facts and developer notes are present and contain the claimed overlap and provenance material. |
+| 57–60 | The class-shuffle solver audit, altar measurements, published-isomorph replay and 25-position divergence comparison contain the claimed follow-ups. |
+| 61–65 | The notes cover the seeker-crib practice run, 16,384-sample block null, sparse-action limit at N=17, six-state commutation counterexample and long tablet-source screening. |
+| 66–69 | The notes cover the differently normalized opening bank, renderer and typography audit, post-divergence census, and source-law sensitivity of the return profiles. |
+
+The numbered sources point to distinct documents or distinct endpoint views. No listed URL is itself a search-result page. S43 is a direct thread link verified through publicly indexed content and post metadata. Reports about historical captures were checked as reports, without rescoring any image.
+
+## Padding and counting
+
+The stated counts match the numbered rows exactly. I count **six padded entries**, I2131-3 through I2131-8. Each republishes a proposal already recorded with substantially the same test. The ten Information entries contain no “not found” filler and do not split one reported result across multiple rows. Unchanged comparisons and routine discussion appear in the coverage list. They contribute no numbered Information items.
+
+CHECK_SUMMARY step=2131 info=10 confirmed=8 partly=2 wrong=0 unreachable=0 notfact=0 known=0 ideas=8 new_sound=2 duplicate=6 tested=0 contradicted=0 vague=0 best_promise=3 padded=6
