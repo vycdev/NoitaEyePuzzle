@@ -17,9 +17,9 @@ the four kinds of evidence those systems actually needed the record possesses.
 
 # Step 2256 — Finnish and Karelian marking systems: house marks, runic calendars, protective signs
 
-Reading only; nothing was run, fitted or measured, and no glyph was counted. **Reviewed totals: 86 sources, 34 information
+Reading only; nothing was run, fitted or measured, and no glyph was counted. **Reviewed totals: 87 sources, 35 information
 items and 17 unrun ideas** in [GATHER_2256](gather/GATHER_2256.md) (31/25/12 after the first sitting; continuation 1 added
-49 sources, three items and three ideas; continuation 2 added six sources, six items and two ideas); receipts under
+49 sources, three items and three ideas; continuation 2 added seven sources, seven items and two ideas); receipts under
 `results/gather_2256_20261202/`.
 The duplicate screen passed: `riimu` was already covered as the 2017 design sheet, the SKVR wedding formula and the 1960
 Sampo proposal, and `sigil` as the 2015–16 cross-game Eye Sigil ARG; every house-mark, `puumerkki`, `bomärke`, `primstav`

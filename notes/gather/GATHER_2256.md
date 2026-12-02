@@ -14,7 +14,7 @@ this region encode identity, protection or date with no reading order, then "the
 claim that needs positive evidence — and these sources say what such evidence has looked like when it was actually
 assembled: attestation chains, cross-collection recurrence, orientation conventions, and slot grammars.
 
-**Counts (whole step, three sittings).** 86 sources read as bodies, **34 counted information items** (several further facts
+**Counts (whole step, three sittings).** 87 sources read as bodies, **35 counted information items** (several further facts
 are noted as background and not counted), **17 unrun ideas**, and 24 sources listed as found but not read. Reading and
 writing minutes measured from `date -u` are in the clock section. The step was interrupted twice; the two continuations
 are recorded below, and nothing already listed was re-read or re-counted.
@@ -33,7 +33,7 @@ Start **2026-12-02T13:05:38Z**. Checkpoints are recorded at each stage below and
 | 13:32 – 13:34 | verification pass: every quotation re-read against its fetched body | 2 min |
 | 13:34 – 13:40 | writing: note, receipts, ledger folds, shortlist; first commit at 13:40:54Z | 6 min |
 | 13:41 – 14:24 | continuation 1: new bodies (building marks, wards, Karelian kleima, earmarks, timber marks, European house marks, tally sticks, tamga, seals, sacred places) and the Stage 2–4 additions; commit at 14:24:34Z | 43 min (about 30 reading, 13 writing) |
-| 14:25 – 14:41 | continuation 2: re-read this note and `git log`; six new bodies (SKAS 2018, SKAS 2014, SNL, SAOB, DRW, Taivaannaula) with quotation checks | 16 min |
+| 14:25 – 14:41 | continuation 2: re-read this note and `git log`; seven new bodies (SKAS 2018, SKAS 2014, SNL, Runstav, SAOB, DRW, Taivaannaula) with quotation checks | 16 min |
 | 14:41 – 14:48 | continuation 2 writing: sources, items, ideas, clock correction, receipts, artifact budget, research-map build and tests, commit | 7 min |
 
 **Correction to the earlier clock record.** The first version of this section totalled the first two sittings as 69
@@ -635,6 +635,7 @@ attestation would choose between them.
 | S2256-84 | [`Runstav`, sv.wikipedia](https://sv.wikipedia.org/wiki/Runstav) | whole article | three rows; 16+3 runes; 7 day-runes × 52; feast symbols; the reader's two rules; 1630 parish survey; 1690 teaching; 1753 end; Norwegian notches-only primstav; Worm's 1626 claim |
 | S2256-85 | [`Hausmarke`, Deutsches Rechtswörterbuch](https://drw-www.adw.uni-heidelberg.de/drw-cgi/zeige?index=lemmata&term=Hausmarke) | whole entry incl. dated citations | "Zeichen für Haus und Hofstelle" unchanged through owners; citations 1583–1713 for equipment, masters' pieces, sealed acts and illiterate confirmation |
 | S2256-86 | *Esivanhempien puu* (Taivaannaula), 188 pp. — [PDF](https://www.taivaannaula.org/esivanhempien_puu.pdf) | the karsikko and sacred-tree chapters (pp. 88–92 and neighbouring sections) | karsikko as tree/grove/board; cross per funeral; name and years carved when bare; board moved to a wall; clan karsikko (Hornborg); offerings |
+| S2256-87 | [`bomärke`, Svenska Akademiens ordbok](https://www.saob.se/artikel/?unik=B_3723-0176.4f1X&pz=3) (published 1918) | whole entry | farm vs personal marks; 1531–1916 citations; illiterate signature and confirmation; eldest brother takes the father's mark on division; rune and occupational derivation noted |
 
 ## Information (counted items)
 
@@ -675,6 +676,7 @@ attestation would choose between them.
 | F2256-32 | S2256-84 | The Swedish rune staff has three rows: sixteen younger runes plus three added ones for the golden numbers, the seven day-runes repeated fifty-two times, and feast-day symbols; a 1630 royal memorial counted staves parish by parish (14, 22 and 55 in the named cases), a 1690 booklet taught the reading, and the 1753 reform ended it. Norwegian staves carry notches without runes; Ole Worm's 1626 claim of Danish origin is a priority dispute. | The convention is transmitted by teaching, survey and register; the object survives only while the rule is taught. A rune-shaped object can carry no runes at all and still be the same instrument. |
 | F2256-33 | S2256-85 | The legal dictionary defines `Hausmarke` as a fixed sign of house and homestead that does not change when the owner changes, and cites 1583 Leiden (fire equipment marked with the household mark), 1594 Kulm (each master marks his piece), 1608 Brandenburg (sealed, signed and marked) and 1713 Trier (an illiterate person confirms with the house mark). | The mark is a legal person's signature that inheres in the house; its attestation chain is documentary and dated, exactly the kind of evidence the panels lack. |
 | F2256-34 | S2256-86 | The karsikko may be a tree, a grove or a board: a cross is carved for each funeral, the dead person's name and years are carved when the tree is bare, and the carved board can be moved to a wall and still be called the karsikko; Karelian funeral-road trees are `ristipetäjiä`; Hornborg held that each clan had its own karsikko, and offerings were made there. | This is a record kept by accretion, one entry per death, addressed to the returning dead. Accretion gives order by time of addition, not a reading direction, and the place carries the address. |
+| F2256-35 | S2256-87 | SAOB's 1918 entry gives the same rule over four centuries of citations: `bomärke` is the sign of a farm or of a person's property, used by an illiterate instead of a name or to confirm another's writing and by a literate person beside the name; when a `bo` is divided "tar vanligen äldste brodern faderns bomärke"; forms are often derived "dels från runorna, dels från yrken eller lokala egenheter". | The dictionary's own dated citations (1531–1916) show a name-substitute with an inheritance rule; the rune resemblance is a derived form, not evidence of reading. |
 
 *Extensions to earlier rows from this continuation, each with its source added rather than a new row:* F2256-1 also
 rests on S2256-45 (the Old Swedish *grīma* etymology, "halter; mark in wood"); F2256-3 and F2256-4 on S2256-39, -51, -56
