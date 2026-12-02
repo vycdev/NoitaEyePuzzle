@@ -1,0 +1,142 @@
+# Check of GATHER_2221 (Codex checker, GPT-6, 2026-12-02 13:14:42–13:27:34 UTC)
+
+## Summary
+
+The source collection is real and most individual claims check out, with several consequential transcription and attribution errors.  
+The angle tally and the allegation against Dora Powell came from Thomas Ernst’s comments on Klaus Schmeh’s blog.  
+The Sams passage printed by Wikipedia contains 100 letters under its own stated counting rule, despite its caption saying 109.  
+Porta’s siege-message example, Kircher’s sound table, Solfa’s decoy notation and Hauer’s long-control results are all documented.  
+Bücking’s motif lookup and the French note-name grid undermine the claim that every notation cipher requires two independent coordinates.  
+Four Eye ideas repeat prior work or checks, and the proposed first-repeat discriminator fails as stated.
+
+## Counts
+
+| | in note | checked | CONFIRMED | PARTLY | WRONG | UNREACHABLE | NOT A FACT | ALREADY KNOWN |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Information | 53 | 53 | 34 | 18 | 1 | 0 | 0 | 3 |
+
+| | in note | checked | NEW AND SOUND | DUPLICATE | ALREADY TESTED | CONTRADICTED | VAGUE |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Ideas | 5 | 5 | 0 | 2 | 2 | 1 | 0 |
+
+| | listed | checked | problems |
+| --- | ---: | ---: | ---: |
+| Sources | 31 receipt rows | 31 | 7 flagged rows |
+
+## Information items
+
+Source IDs below refer to the [31-row URL receipt](../../results/gather_2221_20261201/sources_2221.tsv). Short quotations and locators come from the independently opened sources. ALREADY KNOWN also marks a previously recorded component of a compound item.
+
+| # | item (short) | verdict | evidence |
+| --- | --- | --- | --- |
+| F2221-1 | July 1897 enclosure | PARTLY | S2221-1, opening history, dates Alice’s thank-you letter 14 July 1897 and says Edward inserted the note and pencilled “Miss Penny” on its reverse. The passage specifies pencil for the address only. The date comes from Alice’s letter. |
+| F2221-2 | 1937 memoir and missing original | CONFIRMED | S2221-1, opening history, names the memoir and says the original was subsequently lost, with a citation-needed tag on the loss. S2221-17, “What is documented,” repeats the claim and identifies the published reproduction as the surviving basis. Neither citation pins a date of loss. |
+| F2221-3 | Three lines and third-line dot | CONFIRMED · ALREADY KNOWN in part | S2221-7, “Speculation,” gives 29, 31 and 27, which sum to 87. S2221-1’s opening says the dot follows the fifth character on line three. The 87-sign length was already recorded in [GATHER_2136, S2136-13 and the Dorabella comparison](../gather/GATHER_2136.md). |
+| F2221-4 | Eight orientations and three arc counts | CONFIRMED · ALREADY KNOWN in part | S2221-10 §4.1 and S2221-1’s opening describe the 8 × 3 construction, which yields 24 possible types. [GATHER_2136, S2136-13](../gather/GATHER_2136.md) already distinguished 24 possible types from the 20 observed types and discussed arc counts and reflections. |
+| F2221-5 | Five transcriptions and the consensus | PARTLY | S2221-10 §4.1 and Fig. 2 give five different manual attempts, two by the paper’s coauthors, and publish an 87-token majority transcription with A–H plus arc count. The paper does not say the transcribers worked independently or blind to one another’s readings. |
+| F2221-6 | Printed angle totals sum to 81 | PARTLY | S2221-8, comment #3, lists the eight totals exactly as copied. Their sum is 81, six short of 87. The author of the table is commenter Thomas Ernst. Schmeh wrote the hosting blog post. |
+| F2221-7 | Two inconsistent printed subtotals | PARTLY | S2221-8, the same Ernst comment. The printed subcounts give 4+8+1 = 13 for 90° and 7+1+0 = 8 for 135°, against printed totals 16 and 5. The position lists give seven 90° singles and four 135° singles. Correcting those two subcounts reconciles the two angle rows, with the grand total still 81. |
+| F2221-8 | Vowel comparison | CONFIRMED | S2221-8, Ernst comment #3, gives the maximum under his particular reading of the notebook alphabet. 9/87 rounds to 10.3%. Shakespeare’s original line contains 12 A/E/I/O/U vowels in 30 letters, or 40%. Ernst’s additional claim about replacing “thee” with “you” would give 12/29, about 41.4%, under that same convention. |
+| F2221-9 | Rotations, reflections and 24! | CONFIRMED | S2221-7, “Speculation,” explicitly describes closure under the symbol set’s rotations and mirrorings and counts all full 24-element permutations. 24! = 620,448,401,733,239,439,360,000, or about 6.2 × 10²³. Geometric closure alone does not establish a gauge for a particular decipherment. |
+| F2221-10 | Alphabet on the museum notebook pages | CONFIRMED | S2221-8, Ernst comment #3, describes two Birthplace Museum notebook pages, gives the clockwise sequence from 360° in 45° steps and prints the stated letter groups. I/J and U/V share places in that description. |
+| F2221-11 | Notebook sample messages | CONFIRMED | S2221-8, Ernst comment #3, identifies the seventh through ninth lines and the line beneath them. It gives the three readings in the note, with the question mark on the London example unenciphered. |
+| F2221-12 | Marco as a dating anchor | PARTLY | S2221-8, Ernst comment #3, gives both tombstone dates and infers the May 1924 lower bound from the phrase naming Marco. That is Ernst’s conditional dating argument. The tombstone dates the dog and supplies no independent date for either page. |
+| F2221-13 | Dora Powell provenance allegation | WRONG | The allegation and Bettina von Arnim analogy appear in S2221-8, comment #3, signed Thomas Ernst. The post author is Klaus Schmeh. The provenance allegation is Ernst’s conjecture. |
+| F2221-14 | Liszt fragment and adjacent music | PARTLY | S2221-12, “Elgar and cipher,” gives April 1886 and 18 cipher characters. S2221-6 describes the side inscription and adjacent 18-note passage. Its 3+6+3+6 grouping is expressly tentative because the scan and spacing are unclear. |
+| F2221-15 | Thorley’s proposed reading and length | CONFIRMED | S2221-6 reports the reading as printed by Jerrold Northrop Moore and attributes the decipherment to Thorley. Counting its printed words without spaces or punctuation gives 4+3+2+3+3+10 = 25 letters for 18 signs. |
+| F2221-16 | Pelling’s objection to Thorley | CONFIRMED | S2221-6, paragraph after the proposed grouping, says there is “no obvious way” to reconcile the lengths and uses the quoted mental-acrobatics wording. 3+6+3+6 = 18. This is Pelling’s criticism of a published claim. |
+| F2221-17 | Sams’s reading and letter count | PARTLY | S2221-1, “Proposed solutions,” prints 109 and attributes the surplus to phonetic shorthand. Removing the bracketed gloss and counting letters gives 100, matching S2221-11’s count. The same text and the mixed literal and phonetic rule appear in [Sams’s 1970 article](https://www.ericsams.org/index.php/on-music/essays/on-elgar/108-elgar-s-cipher-letter-to-dorabella), and S2221-2 reports the phonetic component. |
+| F2221-18 | Roberts’s phrase and homophones | CONFIRMED | S2221-2, paragraphs on Roberts, gives the phrase verbatim and says Roberts allowed two glyphs to represent the same letter. Its footnote also records a revised phrase, so the one quoted in the note is the earlier version. |
+| F2221-19 | Packwood’s dot and shift method | CONFIRMED | S2221-1, “Proposed solutions,” summarizes Packwood’s repositioning by dots, his conductor’s-baton interpretation and his independent shifts. It also says he did not explain the shift pattern. This is the article’s account of his method. |
+| F2221-20 | Packwood’s substitution conflicts | CONFIRMED · ALREADY KNOWN in part | S2221-11, abstract and paper §3.4, reports 15 of 20 sign types with conflicts and a maximum of eight letters for one sign in his fixed alignment. The earlier [GATHER_2136 Dorabella comparison](../gather/GATHER_2136.md) records the 20 observed types. The Packwood conflict count is new to this record. |
+| F2221-21 | Lengths in Ruckman’s test | CONFIRMED | S2221-11 abstract and paper §3.3 say 100 for Sams and 75 for Roberts and exclude both from the strict 87-position test. The paper says its test cannot directly falsify Sams’s phonetic framing. See the discrepancy in F2221-17. |
+| F2221-22 | Italian score against shuffles | CONFIRMED | S2221-11’s abstract gives the Italian quadgram budget, the +0.150 best signal and 30-shuffle baseline +0.310 ± 0.130. Using the printed numbers, (0.150 − 0.310)/0.130 = −1.23077, which rounds to −1.23. |
+| F2221-23 | Schmeh’s same-length prose control | CONFIRMED | S2221-9 §§2–3 and 5 identify the clear 87-letter sample from the opening of the 1897 novel The Gadfly and apply vowel detection and the consonant line to it and Dorabella. |
+| F2221-24 | Gaines’s 80- and 235-letter examples | CONFIRMED | S2221-9 §4 gives both numbers and explains why Schmeh skips the digram-solution procedure. The 80-letter example is insufficient for this method in that discussion. The source supplies no universal minimum for substitution solving. |
+| F2221-25 | Consonant-line findings | CONFIRMED | S2221-9 §5, pp. 150–151, arrives at T, H, E and N for the comparison, with N initially confusable with T and T/E inferred from TH/THE. For Dorabella it leaves several candidates for N and H and defers further choices. |
+| F2221-26 | Repeats and reversed digrams | PARTLY | S2221-9 §3.4 means immediate repetition of a two-character block, such as ABAB. §3.6 reports JJ twice in Dorabella, so a blanket absence of recurring digrams is inaccurate. §3.5 prints 12 reversal entries versus six, but GF/FG and FG/GF are the same unordered reversal pair, leaving 11 distinct entries in the printed Dorabella list. The advertised factor of two is unsupported by that list. |
+| F2221-27 | £1,500 award and judging criterion | CONFIRMED | S2221-12’s BBC announcement gives the £1,500 prize. S2221-2 identifies Jones as chair and attributes the methodical-soundness and obviousness criterion to him. |
+| F2221-28 | Panel’s criticism of substitutions | CONFIRMED | S2221-1, competition section, reproduces the reported official statement. The first excerpt qualifies “some of the entries.” S2221-2 also reproduces the panel’s criticism of the chain-of-utterances style. |
+| F2221-29 | Jones on musical mappings | CONFIRMED | S2221-12, “Additional disguises,” gives the quoted objection to how easily a musical mapping can be devised and how seldom the result makes musical sense. He discusses a class of proposals and does not name Atance there. |
+| F2221-30 | Jones on multiple alphabets | CONFIRMED | S2221-12, “Additional disguises,” gives the approximate frequency-distribution match as Jones’s reason for rating changing alphabets unlikely. This is his stated judgment. |
+| F2221-31 | Jones’s 100-character rule of thumb | CONFIRMED | S2221-12’s frequency-analysis discussion gives 100 as a usual minimum for that approach and calls 87 brief. The context is frequency-based inference. |
+| F2221-32 | Journal publishing policy | CONFIRMED | S2221-13, April 2024 issue, Notes for Contributors p. 2, excludes proposed solutions to Enigma’s hidden theme and to the Dorabella cipher. The statement concerns the journal’s editors and publication policy. |
+| F2221-33 | Archive transfer and visitors | PARTLY | S2221-15 describes the decision to move research material, says most music manuscripts were already at the British Library, and gives the National Trust stewardship and no-more-than-12 annual research visitors figure. The [British Library catalogue, MS Mus. 1843, Source of Acquisition](https://searcharchives.bl.uk/catalog/032-003536755) confirms the June 2018 donation and specifies which material remained at the museum. |
+| F2221-34 | Dora Powell papers | CONFIRMED | S2221-14, Kevin Allen’s April 2017 Part One index entry, gives the Royal College of Music, 1986 deposit and about 400 letters. Allen’s [Part One, printed p. 36](https://www.elgarsociety.org/wp-content/uploads/2022/03/ESJ-2017-April-for-web.pdf#page=38) supplies the direct passage. The cited August issue S2221-16 is Part Two. |
+| F2221-35 | Auld Lang Syne and marital dispute | CONFIRMED | S2221-23 cites the July 1934 article, whose [journal record](https://doi.org/10.1093/ml/XV.3.203) gives XV(3), pp. 203–208. S2221-16, Allen Part Two, “A Bone of Contention, and the Setting Sun,” quotes Claud Powell on Elgar’s denial to Dora and describes serious late-life marital dissension over the issue. |
+| F2221-36 | Rushton’s four criteria and obviousness | PARTLY | S2221-23’s “The Enigma” separates Rushton’s four criteria, cited to p. 66, from a further passage on p. 77 about counterpoint and seeming obvious. The fourth item is explaining Elgar’s remark that Dora Penny should have solved it. |
+| F2221-37 | No accepted Enigma solution | CONFIRMED | S2221-23’s “The Enigma” states that Elgar accepted none put forward in his lifetime. The “Counterpoints” subsection reports Newman’s 1939 review against his musical standard. Newman was assessing the published proposals available to him. |
+| F2221-38 | Gedge sisters’ musical name | CONFIRMED | S2221-19, “20th century,” cites Diana McVeagh’s Elgar the Music Maker, p. 3, for the 1885 Allegretto based on the letters of the pupils’ surname Gedge. |
+| F2221-39 | Dorabella phrase in Variation X | CONFIRMED | S2221-13, Maddy Tongue, printed p. 47, describes the four woodwind notes that fit the nickname and hears the slight elongation in performance as the stammer. |
+| F2221-40 | BACH bass in Gerontius | CONFIRMED | S2221-14, Hugh Morris’s “Bach in Gerontius?” index entry, gives the bass location and the childhood-cross interpretation. Morris’s [article, pp. 35–38](https://www.elgarsociety.org/wp-content/uploads/2022/03/ESJ-Aug-2016-final.pdf#page=19) states the attribution and conclusion directly. |
+| F2221-41 | Porta’s scale and besieged city | PARTLY | The [S2221-24 facsimile, Book V p. 156](https://archive.org/details/b12205473_0002/page/n177/mode/1up) confirms the siege, rising and falling runs with different values, and a prayer to John the Baptist used as cover. Porta says the overt text can be arbitrary and that an interceptor may take it for an ordinary antiphon. The printed table is an adapted alphabet and omits J, K, V and W as separate entries. Porta first encrypts with a prior key, then writes those letters as notes, with additional smaller values available as fillers. |
+| F2221-42 | Porta’s cover and plaintext | PARTLY | The [p. 156 facsimile](https://archive.org/details/b12205473_0002/page/n177/mode/1up) confirms the start of the cover. The hidden text reads “PVGNATE VIRILITER: NAM VENIAM, VT CIVITATEM IN LIBERTATEM ASSERAM.” The note silently drops PVGNATE and CIVITATEM. |
+| F2221-43 | Kircher’s sound alphabet | PARTLY | The [S2221-25 facsimile, Book IX p. 361](https://archive.org/details/bub_gb_97xCAAAAcAAJ/page/n388/mode/1up) gives six rows of four and uses sound type and stroke count. In table order, the fourth row is string and the fifth rattle. The note lists them in reverse. |
+| F2221-44 | Worked sound example | PARTLY | [Book IX p. 361](https://archive.org/details/bub_gb_97xCAAAAcAAJ/page/n388/mode/1up) prints “Veni cito.” The table assigns N one string stroke and I one bell stroke. The note also loses C, three pipe sounds, and the second I. Its V, E, T and O assignments agree with the scan. |
+| F2221-45 | Written techniques and solmization | PARTLY | [Book IX pp. 362–363](https://archive.org/details/bub_gb_97xCAAAAcAAJ/page/n389/mode/1up) give the keyboard and direction-by-value examples. The wordplay highlights FA–LA–RE–MI–UT–SOL. The note omits RE. Kircher presents the line after his written alphabets as an example of musical allusion. |
+| F2221-46 | Öttingen’s angel-name grid | CONFIRMED | S2221-18’s compound-cipher section has the 5 × 5 Ut/Re/Mi/Fa/Sol grid. The [S2221-26 Öttingen page](https://solfa-co.de/ciphers/oettingen.html) identifies the third letter of the angel names and shows that rests mark both the upward shift by a fifth and the return. |
+| F2221-47 | Port-Lesney key indicator | CONFIRMED | S2221-18’s Port-Lesney paragraph explicitly says the opening clef and time signature identify the disk setting. The [S2221-26 Port-Lesney page](https://solfa-co.de/ciphers/port-lesney.html) explains how changing either rotates the circles in its implementation. |
+| F2221-48 | Bücking’s minuet | CONFIRMED | S2221-18’s compound-cipher section gives 1804, G major and 3–6 notes per letter’s measure. The [S2221-26 Bücking page](https://solfa-co.de/ciphers/bucking.html) shows opening and closing material labelled Anfang and Finale. |
+| F2221-49 | Solfa key, octave and decoy | CONFIRMED | [S2221-27 Secrets](https://solfa-co.de/secrets/), “Decoy Key” and the worked Tune-116, give the clef, tonic, mode, rhythmic unit and initial metric placement required for decoding. The same page explains what changes with a decoy and why octave register may vary. |
+| F2221-50 | French grid and Saint-Saëns | PARTLY | S2221-19, “French,” shows four letters under A–E and three under F and G. Its Écorcheville variant also diverts H to B-natural. The letter excerpt does report that Saint-Saëns asked about Y→D and N→G and considered the affair potentially farcical. |
+| F2221-51 | Hercules vowel motif | PARTLY | S2221-20 supplies the syllable sequence but spells the name Ferrariae. S2221-19’s “Syllables to solmization names” passage actually prints Ferrarie and the stated pitches, with C as ut. The reading is correct and the exact spelling and pitch locator is S2221-19. |
+| F2221-52 | Graphological explanation | PARTLY | S2221-8, Ernst comment #3, does single out 180° and 315° and offers graphological preference or discomfort as a conjecture. It is not Schmeh’s observation. The printed 315° count also ties 135° at five. |
+| F2221-53 | Hauer’s long music controls | CONFIRMED | S2221-10 §5, Table 2, gives mean key accuracy 7.0%, 26.5% and 50.0% for the Elgar, Bach and pitch-only CANTUS rows at length 20,000. These are control results on the named representations. |
+
+## Ideas
+
+| # | idea (short) | verdict | pointer or reason | promise 1–5 | sharpest prediction | cheapest test, cost |
+| --- | --- | --- | --- | --- | --- | --- |
+| I2221-1 | Gauge before plaintext | DUPLICATE | [Near-class replication, “Exact parameters, legal counts and gauge”](../NEAR_CLASS_REPLICATION_AND_RECOVERY_PLAN_20261025.md#exact-parameters-legal-counts-and-gauge) already specifies a legal whole-table conjugation, proves ciphertext and plaintext invariance and reports recovery up to the gauge. Its equivalent settings keep the same plaintext. The proposal supplies no two published rival readings or defined mapping between them. | — | — | — |
+| I2221-2 | First-repeat check | CONTRADICTED | [EYE_FACTS, existing facts 1–2 and return fact 25](../EYE_FACTS.md) records 83 types, zero adjacent equal glyphs and the distinction between an output repeat and a repeated state or letter in stateful models. There is no adjacent equal pair to use. For a nonadjacent repeat, any wrong fixed map that agrees at the tested glyph also passes, so the stated universal discriminator fails. [GATHER_2136, F2136-1](../gather/GATHER_2136.md#information) already treats fixed-substitution repeat preservation within its proper scope. | — | — | — |
+| I2221-3 | Performer-plausible musical cover | ALREADY TESTED | [GATHER_2159, F2159-1–4](../gather/GATHER_2159.md#information) records explicit melodic, chordal and sum renderings and the historical listening outcomes. Fryke heard known shared passages and otherwise reported garble. [IDEAS, A10 and A29](../IDEAS.md) records targeted melody and staff screens without a new reading. The proposal adds no fixed convention or acceptance criterion that would extend these finite tests. | — | — | — |
+| I2221-4 | Recover order from component inventory | ALREADY TESTED | [GATHER_2157, F2157-9/11 and I2157-3](../gather/GATHER_2157.md) already uses visible directions and abstract support to analyze coordinate order, including two and three replacements for nearest alternatives under the stated center conventions. [EYE_FACTS, DIGITMAP1740 and DIGITARROW1743](../EYE_FACTS.md) records zero of 18 fits for the tested digit-map families and no supported naming preference. The two-attribute suggestion gives no new decomposition to test. | — | — | — |
+| I2221-5 | Checklist for public claims | DUPLICATE | [GATHER_2217, I2217-4](../gather/GATHER_2217.md#ideas) already proposes grading the existing published claims by objective checks and predicts most will fail. The Dorabella checklist changes the analogies used for the same review. | — | — | — |
+
+## Sources spot-check
+
+I opened every receipt row from S2221-1 through S2221-31, including all named component pages in S2221-26 and S2221-27. Thirty receipt bodies were fetched directly or through redirects. The S2221-14 direct fetch returned 520, and the public web reader opened the same index with both relevant entries. Twenty-three receipt hash prefixes matched exactly, counting the S2221-27 Secrets page against the file actually named in that row. The passages were independently located even where current page bytes differed. No listed source is a search-results page or an exact duplicate. S2221-3/4 are distinct pages on the same claimant’s site. S2221-7 reprints material also in S2221-12, and S2221-18 links to the encoders later grouped in S2221-26. These overlaps do not establish independent corroboration.
+
+| Receipt row | Opened source and check |
+| --- | --- |
+| S2221-1 | Dorabella wikitext. Contains the background, proposals and panel statement. Its own Sams arithmetic fails under the stated counting rule. |
+| S2221-2 | Nautilus feature. Contains the competition, early and revised Roberts phrases, and Gaffney discussion. “Compelling” is attributed to Jones individually. |
+| S2221-3 | Roberts’s Dorabella landing page. **Flagged.** The claim of solution exists, but its references to solution items 12 and 36 are stale against the current linked index. |
+| S2221-4 | Roberts’s Solutions index. Contains #126, his August 2019 entry, and links the full paper from that entry. |
+| S2221-5 | Pelling’s Dorabella article and comments. Contains the cipherbet and critique of Roberts. The long comment thread includes other authors and claims. |
+| S2221-6 | Pelling’s Liszt article. Contains Thorley’s reading, tentative spacing, the adjacent music and the length criticism. |
+| S2221-7 | Hartmeier’s page. Contains the line lengths, key count and closure. The page carries an April 2006 signature. |
+| S2221-8 | Schmeh’s blog post and comment thread. **Flagged.** The tally, Marco analysis and Powell allegation cited as Schmeh reside in comment #3 by Ernst. |
+| S2221-9 | Schmeh’s HistoCrypt paper. Contains the two methods, controls and digram table. Its printed list has the ambiguity and duplicate described in F2221-26. |
+| S2221-10 | Hauer et al. arXiv v1. Contains the five-attempt transcription description, Fig. 2 and Table 2. |
+| S2221-11 | Ruckman’s paper page and linked PDF. Both give the length checks, Packwood conflicts and shuffle baseline. |
+| S2221-12 | Requested 2012 Wayback capture of the BBC’s 2007 Proms page. Contains Jones’s statements, prize and other uses of the sign alphabet. |
+| S2221-13 | April 2024 Elgar Society Journal. Contains the editorial policy and Maddy Tongue’s description of Variation X. |
+| S2221-14 | Elgar Society Journal index. The web-reader fallback exposed the Morris and Allen entries. Both articles have direct corroboration. |
+| S2221-15 | Foundation archive statement. Contains its transfer decision, visitor figure and National Trust explanation. |
+| S2221-16 | August 2017 Elgar Society Journal. Contains Allen Part Two’s account of the Enigma disagreement. |
+| S2221-17 | Anomaly Registry case page. Contains the original-loss assertion, notebook recap and speculative possibilities. |
+| S2221-18 | Music Cipher wikitext. Contains the historical tables and links to the encoders. |
+| S2221-19 | Musical Cryptogram wikitext. Contains Gedge, French-grid exceptions, the Saint-Saëns quotation and the Ferrarie sequence. |
+| S2221-20 | Soggetto cavato wikitext. Contains the Ferrariae syllable breakdown and the named technique. |
+| S2221-21 | BACH motif wikitext. Contains the B-flat/A/C/B-natural naming convention and examples. |
+| S2221-22 | DSCH motif wikitext. Contains the Shostakovich monogram and D/E-flat/C/B-natural notes. |
+| S2221-23 | Enigma Variations wikitext. Contains the Powell, Rushton and Newman passages. |
+| S2221-24 | Porta’s archive OCR and facsimile pp. 156–157. **Flagged.** The OCR drops words recovered from the printed page, which the gathering note omitted. |
+| S2221-25 | Kircher’s archive OCR and facsimile pp. 361–363. **Flagged.** The OCR is insufficient for row order and the full examples. The scans restore them. |
+| S2221-26 | Porta, Philip, Haydn, Öttingen, Terzi, Bücking, Messiaen, Sams and Port-Lesney encoder pages. **Flagged.** All nine exist. One receipt row documents only Porta’s bytes and hash, even though several claims rely on other pages. |
+| S2221-27 | Solfa homepage, Secrets and Metric Tonal pages. **Flagged.** All three exist. The receipt starts with the homepage URL while its filename, size and digest describe Secrets. |
+| S2221-28 | UCL rare-book post. Contains a discussion of its 1563 Porta copy and its missing volvelle. Background for the book. |
+| S2221-29 | Folger exhibition catalogue. Lists the 1591 edition and displayed opening. Background for the book. |
+| S2221-30 | Nuboer biography and publication list. **Flagged.** The dated claims are present, including 1930 and 1934. The site is Jan Visser’s historical site, as its [FAQ](https://www.netherlandsnavy.nl/Faq.htm) identifies. It supplies no Nuboer manuscript body or official Navy provenance. |
+| S2221-31 | Telegraphy survey PDF, §3.1, pp. 12–13. Contains six shutters, 64 states with 63 available, the 25 September 1795 Roebuck appointment and the 27 January 1796 Deal opening. It discusses acknowledgment separately and gives no rule that the resting state itself marks message boundaries. |
+
+## Padding and counting
+
+The receipt contains 31 numbered rows, and the note contains 53 Information rows and five Ideas. Those counts match at row level. “Thirty-one public bodies” is imprecise because two rows bundle nine and three pages respectively. The disclosed 22-minute reading span is about right at the stated precision and misses the 120-minute floor by about 98 minutes. I count two padded Information rows. F2221-7 is best folded into F2221-6’s audit of the same defective tally, and F2221-16 repeats F2221-15’s length point with rhetorical emphasis. The four Stage 4 access outcomes and the “Found, not read” entries are outside the 53 and earn no Information credit. The Byblos identifier does return restricted-item metadata. GATHER_2198 records a Google Books download attempt but supplies no exact Google Books URL for that Stage 4 retry.
+
+The dated design statements overreach the evidence. Bücking assigns a complete motif directly to a letter, and the French grid maps several letters to one pitch. Solfa’s registration and decoy controls explain reading and disguise. Its instructions do not prescribe judging a tune’s singability as a decryption test. The Jones and Gaines length remarks concern specific methods. The Journal’s publishing policy does not say that the Society has withdrawn from judging future solutions. The Stage 1 table has eleven entries, including an explicit composition exercise, two negative analyses and Ernst’s provenance conjecture. Its description as a complete record of eleven solutions or candidate readings is unsupported. Wase’s paper appeared online in 2023 and in the 2025 issue of Cryptologia. [Publisher’s issue](https://www.tandfonline.com/toc/ucry20/49/1)
+
+Novelty was checked against the parent of the GATHER_2221 commit, using targeted searches of EYE_FACTS, DEV_STATEMENTS, IDEAS, the research map, README and earlier GATHER notes. Arithmetic checks used the cited printed prose and table values. No Eye input or glyph measurements were used and no proposed test was run.
+
+CHECK_SUMMARY step=2221 info=53 confirmed=34 partly=18 wrong=1 unreachable=0 notfact=0 known=3 ideas=5 new_sound=0 duplicate=2 tested=2 contradicted=1 vague=0 best_promise=0 padded=2
