@@ -80,3 +80,24 @@ Files kept: all of the above under `generated/gather_2267/` (about 55 MB now); `
 text extraction of the 1,096-page thesis (4.5 MB) and is kept because the note quotes it. `s.pdf`, the
 `t_*.html` files and the `.txt` extracts are ignored and regenerable; nothing above 1 GiB was written and
 no cleanup beyond two empty challenge files was needed.
+
+## Final continuation sitting (22:27–22:34 UTC) — two bodies
+
+User agents: `Mozilla/5.0 (research reading)` for the PLOS and Nature pages, `research-reader/1.0 (puzzle research)`
+for the O'Hara page; no cookie, no login, no retry against a refusing host.
+
+| id | page | fetch date | HTTP | short quote | local file |
+| --- | --- | --- | --- | --- | --- |
+| S2267-23 | doi.org/10.1371/journal.pbio.1001069 (PLOS Biology 9(5): e1001069) | 2026-12-02 | 200 | "may be recognized by a poor fit between the data and the preferred recovered tree" | `generated/gather_2267_cont/phylomemetics.html` |
+| S2267-24 | rjohara.net/cv/1993-ctp (O'Hara & Robinson 1993, OUP web text) | 2026-12-02 | 200 | "it is simple accident that the scribe of J happened to spell out every instance of the formula" | `generated/gather_2267_cont/ohara1993.html` |
+
+Fetch log for this sitting:
+
+| target | HTTP | note |
+| --- | --- | --- |
+| nature.com/articles/29667 (Barbrook et al. 1998) | 200 | subscription preview only: opening paragraph and figure caption; listed as "Found, not read" |
+| rjohara.net/cv/1993-stemmatic | 404 | wrong slug; the correct page is `/cv/1993-ctp` |
+
+Files kept: `generated/gather_2267_cont/` (about 0.4 MB: the two HTML bodies and the Barbrook preview page).
+These are ignored, regenerable, and kept only because the note quotes them. Nothing above 1 GiB was written
+in this sitting; no cleanup was needed.
