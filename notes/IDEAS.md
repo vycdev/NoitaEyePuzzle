@@ -7,15 +7,16 @@ No readable text appeared, and none was expected from a reading step. The poem's
 eyes and a thousand tongues, a hundred-eyed net, a giant whose eyes are a fathom apart, and blind villains called
 `umpisilmä`, while no three-eyed being occurs anywhere in the poem or the mythology, so the game's `Kolmisilmä` is a
 coinage — and the poem has no writing at all, because its `kirja`/`kirjo` words mean ornament and its only marked
-surface is a stone scored with a sword. The metre needs word and line boundaries the panels do not supply, the epic's
-own name and order are Lönnrot's nineteenth-century inventions, and Finnish folk belief's eye is an envious gaze that
-harms rather than a text that is read. The next useful step is to price a couplet-scale repetition comparison of verse
+surface is a stone scored with a sword. The poem's hidden knowledge is three missing words fetched from a giant's mouth after three lies are
+caught, the epic's own name and order are Lönnrot's nineteenth-century inventions, and Finnish folk belief's eye is an
+envious gaze that harms rather than a text that is read; the metre needs word and line boundaries the panels do not
+supply. The next useful step is to price a couplet-scale repetition comparison of verse
 against matched prose and verse nulls, without running it here.
 
 # Step 2253 — the Kalevala, its metre, its editions, its eyes, and the lane-1 corrections
 
-Reading only; nothing was run, fitted or measured, and no glyph was counted. Thirty-two sources, twenty-one information
-items and eight unrun ideas are in [GATHER_2253](gather/GATHER_2253.md); receipts under
+Reading only; nothing was run, fitted or measured, and no glyph was counted. Thirty-seven sources, twenty-five information
+items and ten unrun ideas are in [GATHER_2253](gather/GATHER_2253.md); receipts under
 `results/gather_2253_20261202/`. This is the lane-1 place no gather note had read; the October Kalevala crib work is
 not reopened.
 

@@ -21,21 +21,23 @@ first ended early, the continuation read only bodies not already in the note and
 | 11:45:00-11:57:00 | second sitting: Kanteletar, Piechnik conclusions, runos 6-41 |
 | 11:57:00 | first session ended early |
 | 11:46:44 | continuation resumed (clock read; the session resumed while the first was still closing) |
-| 11:50:00-11:56:00 | compound sweep of the etext; Sarmela atlas fetched and read |
-| 11:57:00-12:05:00 | Kotus and Juminkeko pages; Noita Sampo/Kantele/Hiisi pages |
-| 12:06:00-12:35:00 | Sarmela evil-eye and bear-rune sections; Kotus preface; runo context checks |
-| 12:35:00-12:47:00 | note and ledger edits |
-| 12:47:00 | close |
+| 11:54:00 | compound sweep of the etext; Sarmela atlas and Temenos PDF fetched and extracted |
+| 11:58:00 | Kotus and Juminkeko pages; Noita Sampo/Kantele/Hiisi pages |
+| 12:01:00 | evil-eye search; Sampo interpretation chapter; runo context checks |
+| 12:03:00-12:09:00 | ledger edits; commits at 12:09:05 and 12:09:45 |
+| 12:10:00-12:22:00 | Sarmela magic, bear and poetic-tradition chapters; runos 16-17, 26, 44-45 |
+| 12:22:00-12:27:00 | final note, receipts, checks |
+| 12:27:00 | close |
 
 ## Split
 
-Approximate over the whole step: **reading 108 minutes** (11:03-11:57 and 11:50-12:35, counting the writing gaps out),
-**writing 34 minutes** (first-session tables plus this session's edits). About 12 minutes short of the 120-minute reading
-floor; stated, not padded.
+Defensible over the whole step (the first pass's 54+26 does not add inside 57 minutes): **reading about 65
+minutes** (first sitting about 43, continuation about 22), **writing about 30 minutes**, step length 86 minutes
+(11:00:30-12:27Z). About 55 minutes short of the 120-minute reading floor; stated, not padded.
 
 ## Counts
 
-- Sources read and credited: **36** (S2253-1..36; the continuation added -33..-36).
+- Sources read and credited: **37** (S2253-1..37; the continuation added -33..-37).
 - Counted information items: **25** (F2253-1..25; the continuation added -22..-25 and amended -14 and -19).
 - Ideas: **10** (I2253-1..10), all unrun.
 - Bodies already credited and not re-read: S2134-1..-9, S2199-1..-49, S2208-51, S2213-31, S2216-11.
@@ -61,6 +63,7 @@ e1f8b88c1be96a9eaee70129f62a021bf43cba2a72b9a3d5617a87bbbeeec839  sarmela_atlas.
 8b0d24c1f9c1d58d18b14f6244b63d44b10979147a1a0822ed9be0722fc89d20  kotus2.html
 463a62003ee44979ab8df30b3d28d8a00d19e4e234c4bbba911c895fadf583c9  juminkeko2.html
 67beae135a6af277ec6fe5dba6a0f1714ad87eaf914a83bf42ea4a4f0d0c0425  noita_names3.json
+65b450b155a15d0cbefd852810e870b330e030a50ba5181b4e8a77e691fbb5d3  sks_blog.html
 ```
 
 The Finnish 1849 text was read from the committed copy `data/reference_texts/kalevala_finnish_pg7000.txt` (hash in
