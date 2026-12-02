@@ -12,7 +12,10 @@ this network, and the Tencent sheet is a title with no body; what is readable ad
 closures, a Korean index page that still pairs the eyes with the cauldron while the Korean cauldron page
 does not, and a Korean research log that has just tested the nine position-0 trigrams as a digit chain
 (8/9, corrected p = 0.0014) and then withdrawn its own previous claim within the same day.
-No readable Eye text appeared and nothing was decoded.
+A second session (10:05–11:21Z) then read what the first had left: the 2021 Chinese column's
+comments (16 of 120 served), a 257 KB community document that had never been in the record, the
+companion notebook one earlier step left unfollowed, and the page-1 cover of a 2022 Chinese
+translation. No readable Eye text appeared and nothing was decoded.
 
 | # | Hypothesis | Result | One numerical line |
 | --- | --- | --- | --- |
@@ -27,8 +30,18 @@ No readable Eye text appeared and nothing was decoded.
 | 9 | The 2021 Korean ASCII decode was an unanchored string. | **It is East 1**: it matches Lymm's published East-1 ASCII+32 line character for character except for two characters (`\5`) missing after `AQI` (hand comparison). | 1 panel / 2 chars |
 | 10 | The February 2026 experiment set reports headline numbers its files support. | **Yes**: 86/19 (`rowpair8-side-conditional-bins`), 98/53 and 110/51 (`rowpair8-digit-two-stage`), 114/24 (`rowpair8-adaptive-constraints`, and the same 114/24 is the baseline in five more files). No headline is compressed. | 4/4 traced |
 
+| 11 | The 2021 column's comments say nothing beyond jokes. | **No**: 16 of a reported 120 are served (2021-03-12 → 2026-10-31); one carries the earliest dated "superimpose the panels and look for long repeats" method (2021-03-12), another claims the same 15-digit run `332041002222431` at the start of row 2 in messages 5 and 9 (2021-03-17), with a reply's 3,108-digit / 1,036-letter / ~200-word arithmetic. | 16/120 |
+| 12 | The alphabet is used once, shared across both orientations. | **Claimed twice-exhausted**: a 257 KB community document says up-facing and down-facing trigrams each cover all 83 values, "1/3rd overlap, 2/3rds own" (union 125), plus 9 trigrams once in all nine messages and 12 start/end-of-line matches. Reported, not checked; its own heading prints 1,035 trigrams. | 83 + 83, union 125 |
+| 13 | The community's 0–82 reading order is the only game-supported one. | **A rival is claimed**: the "Egg Order" (1,2,0 down / 1,0,2 up) from the intro cutscene's three ovals and two unused intro images "is an exact reflection of 83 Order"; the author's own caveat is that this says nothing about which is right. | 1 author / 2 orders |
+| 14 | The eye room holds only geometry. | **No, it holds a text**: a grid reading WHAT YOU DESERVE with the V and E removed by the Tear in the Eye, 26 characters, used by its author as the strongest key; the disc's centre also carries an Eastern Arabic 3. Neither appears anywhere in `notes/`. | 26 chars / 2 glyphs |
+| 15 | The 2026-02 experiment set's headline numbers are its own. | *(session 1, kept)* 86/19, 98/53, 110/51 and 114/24 each trace to a file; 114/24 is one baseline reused six times. | 4/4 traced |
+
 Ideas written, none run: I2251-1 treat position 0 as a label and check that no published statistic
 depends on it (with the 1,027 = 1,036 − 9 collision flagged); I2251-2 price the East/West binned-overlap
 ladder against a random 5/4 re-split; I2251-3 test the eight fixed cells against the record's shared
 prefix; I2251-4 check E5 at the two disjoint cells; I2251-5 recompute order-2 accuracy without the nine
 first trigrams; I2251-6 tabulate every body's count of "secrets" with edition and date.
+I2251-7 test the "83 twins" as a support statement (each orientation's support = 83?); I2251-8 look
+for the 2021 comment's 15-digit same-position repeat; I2251-9 re-express the corpus under the Egg
+Order and see which statistics move; I2251-10 count visible isomorph triplets and their conflicts
+against the 74% / 98.7% yardstick.

@@ -38,3 +38,24 @@ can be judged instead of duration.
 | Fandom en/ru/zh bodies | 8,210 / 7,892 / 1,931 / 743 B | all four |
 | Korean mysteries index, ko eye page, ko talk, ja talk | 4,634 / 6,717 / ~1 k / ~4 k chars | all |
 | English eye page (capture), English Mysteries (capture) | 12,117 / 8,324 chars | both whole |
+
+## Session 2 (resumed 2026-12-02, background lane)
+
+| # | UTC sample | Where the run was |
+| --- | --- | --- |
+| S1 | 10:05:05 | resume; read GATHER_2251.md, CLOCK.md, RESEARCH_STATE.md, git log -3 |
+| S2 | 10:06:31 | Steam discussion search 200 (62,360 B, 10 threads); cv10245623 shell 200 (3,326 B) |
+| S3 | 10:07:08 | Perseus thread 200 (152,651 B); mb3 thread 200; Workshop 2961180299 500 |
+| S4 | 10:08:02 | Bilibili comment API: count 120, 3 roots served; main endpoint −352; sort=0 empty |
+| S5 | 10:09:49 | lumencrypt HEAD 8a86674 (09:21:19Z), unchanged |
+| S6 | 10:10:17 | Ciderhelm text export 200 (257,308 B, 13,777 lines) |
+| S7 | 10:19:29 | Doc contents/parts read; Lymm Isomorphs, Chaining-Conflict-Rates, Explanation-of-Progress, Alphabet-Chaining |
+| S8 | 10:23:46 | Tencent doc 200 (552,384 B; page 1 SVG text); Fandom ja/tr probes; BWIKI 密文 404 |
+| S9 | 10:26:32 | Overview HTML export (link list); codewarrior0 repo tree; doc prose sweep |
+| S10 | 10:28:58 | old.reddit HTML interstitial ("Welcome to Reddit") |
+
+Session 2 totals: reading **10:05–10:30 = 25 minutes** (about 6 of them interleaved with
+note edits); writing **10:19–10:46 = 27 minutes**. Step totals: reading **57 minutes**,
+writing **41 minutes**, elapsed **74 minutes** (09:32:04 → 10:46). The 120-minute reading
+floor and the 110-minute runner marker were both missed because the served corpus ran out;
+the note says so and names every route, file and section read.
