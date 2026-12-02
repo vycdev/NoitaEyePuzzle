@@ -12,11 +12,14 @@ regular or irregular (F2255-1), and recorded that the elementary course excludes
 (F2228-26). The record therefore contains a method *name* and a method *definition* but not the method's inputs or
 yield. This step reads the method itself and asks whether F2228-23 is supported or is a bare citation.
 
-The note was written in two sessions, and the second one changed the answer. The first session (13:54–14:29) read the
+The note was written in four sessions, and the second one changed the answer. The first session (13:54–14:29) read the
 manual series and Sacco's routes and concluded that the classical methods recover the component or the relative offsets
 but never an irregular step list. The second (14:32 onward) found five worked attacks on an irregular progressive
 *machine* that do recover the step sequence, and they are written up as Stages 3b, 4b, 4c and 5b; Stage 5b states the
-amendment in words and keeps the original answer's core, which is that F2228-23 itself is a bare taxonomy entry.
+amendment in words and keeps the original answer's core, which is that F2228-23 itself is a bare taxonomy entry. The
+third (15:00–15:26) read the keyed-schedule chapter, the unrelated-alphabet worked case and the Italian secondary
+(Stages 7, 4d, 3c, 6b, 5d). The fourth (15:27–15:46) read the one classical device the manuals call *text*-dependent
+rather than key-dependent — Wheatstone's dial — and found no method for it anywhere in that course (Stage 8).
 
 Bodies were fetched into ignored `generated/gather_2257/`, read there with `pymupdf`, `sed` and `grep`, and never
 reprinted in full. Receipts with URL, byte size and SHA-256 are in `results/gather_2257_20261202/`.
@@ -640,11 +643,15 @@ then reading from about 15:05 to 15:20, writing from about 15:20 to close.
 
 Session 3 therefore contributes about **18 reading minutes and 6 writing minutes**; cumulatively the step is about
 **59 reading minutes and 35 writing minutes**, with screen, fetch and checks making up the rest of the wall clock from
-13:54 to close. The 120-minute reading floor was not reached; the continuation's 110-minute wall-clock mark
-(15:44 UTC) was the binding limit, and the shortfall is reported rather than padded, because the remaining candidate
-bodies were refused at the provider (Sacco's manual in every edition and language, Konheim, Marks, Schmeh, Deavours,
-Candela 1946) or keyword-screened and found to contain nothing on this line (TM 11-485, MC Part 4, ST 165, the 1935
-*Advanced Military Cryptography*, Lanaki Lectures 12, 14, 16–18).
+13:54 to close. A fourth session (15:27–15:46, below) added about **6 reading minutes and 14 writing minutes**. The
+whole step is therefore about **65 reading minutes and 49 writing minutes** of measured time inside a wall clock of
+about 112 minutes from 13:54:58 to close, well under the 180-minute hard limit. **The 120-minute reading floor was not
+reached**; the continuation's own binding mark was 15:44 UTC, and the shortfall is reported rather than padded: the
+remaining candidate bodies were refused at the provider (Sacco's manual in every edition and language, Konheim, Marks,
+Schmeh, Deavours, Candela 1946) or keyword-screened and found to contain nothing on this line (TM 11-485, MC Part 4,
+ST 165, the 1935 *Advanced Military Cryptography*'s cryptanalysis sections, Lanaki Lectures 12, 14, 16–18), and every
+modern isomorph-statistics route tried in session 4 (arXiv API twice, OpenAlex, Semantic Scholar, dblp, IACR eprint,
+archive.org creator/title/full-text queries for Candela) answered empty, HTTP 429 or a challenge page.
 
 ### Stage 7 · The aperiodic step is a *keyed schedule*: Friedman, *Advanced Military Cryptography* (1943), §§41–45
 
@@ -917,3 +924,96 @@ sections, which the 1943 OCR lacks.
   archive.org creator and title searches return nothing. The one monograph on the method; not read.
 - **Lanaki Lectures 10–12, 14, 16–18** — fetched and keyword-screened only; no Kryha material and no further isomorph
   statement beyond the shared bibliography.
+
+## Session 4 · continuation reading, 15:27–15:46 UTC
+
+Fourth session; nothing already listed above was re-read. `date -u` stamps: 15:27:17 (resume), 15:28:37, 15:29:06,
+15:30:14, 15:30:41, 15:31:24. Route work (archive.org creator and full-text queries for Candela, the arXiv API twice) and
+the reading occupied 15:27–15:34; writing ran 15:34–15:46.
+
+| interval (UTC) | activity | measured minutes |
+|---|---|---|
+| 15:27:17 – 15:29 | resume: `git log -3`, re-read of this note; `RESEARCH_STATE.md` lane-2 corner; archive.org query for Candela; arXiv API query | screen/fetch 2 |
+| 15:29 – 15:31 | **reading**: *Advanced Military Cryptography* (1935) §§41, 44e, 45 — the keyed 100-alphabet schedule, the 1/7 decimal interruption with its indicator letter, and the Wheatstone exception | **3** |
+| 15:31 – 15:34 | **reading**: same body, Section XII §§59–60 — the Wheatstone dial described and worked (SEND AMMUNITION FORWARD), its variables, its strip equivalent | **3** |
+| 15:34 – 15:46 | **writing**: this section, the two tables, Stage 8, the summary and the clock paragraph; checks, commit and push | 12 |
+
+### Stage 8 · The one classical device whose progression is *text*-dependent: Wheatstone's dial (1935 course, §60)
+
+Already-credited body: *Advanced Military Cryptography*, 1935 edition, item `41760719079986`, of which S2160-38 read
+§V. Section XII §60 is a later section, so this is **supporting, not counted**.
+
+§60a–f describes a four-inch dial with two concentric hands and two letter circles: an **outer circle of 27 characters**
+("an extra character between the Z and the A") carrying the plain sequence, and an **inner circle of 26** in mixed order,
+the keyword example being FRANCE → FBKSYRDLTZAGMUNHOVCIPWEJQX. The long hand is set on the plaintext letter each time
+and the short hand advances with it, one space more per revolution because 27 ≠ 26, so the inner alphabet in force is a
+function of how many revolutions have been made. Four variables are named: the outer sequence, the inner sequence, the
+initial juxtaposition, and — the sentence that matters —
+
+> "The exact composition of the text to be enciphered, since this will determine the number of revolutions of the long
+> hand required to encipher a given number of letters of the message."
+
+So the step here is not a key schedule at all: it is derived from where each plaintext letter sits on the dial, i.e.
+from the plaintext itself. §60c also states the operating rule for doubles — "when a double letter occurs in the plain
+text ... some infrequently used letter, such as Q, must be substituted for the second occurrence" — and §60f gives the
+paper equivalent: two sliding strips, where "every time a [plaintext letter] is situated to the left of the preceding
+one, he must displace the cipher component one interval to the left".
+
+Why it matters for the record. This is the one classical irregular progressive system in the manuals read here whose
+motion is *plaintext-driven* rather than key-driven, and the record's heaviest family is letter-dependent permutation.
+It is also the device *Military Cryptanalytics* III §55a names as the contrast to the Kryha: isomorphs "at no consistent
+factorable interval", no depth, "the kappa test would be inapplicable" (F2257-33). The 1935 course prints the device,
+its variables and its strip equivalent, and offers **no attack at all** — §59 says only that "the principles upon which
+certain of the more simple mechanical cryptographs have been based will be described". So the literature read here has a
+worked attack for the *key-driven* irregular progression and none for the *text-driven* one.
+
+### Session 4 route negatives (2026-12-02, nothing bypassed)
+
+- **Candela, *Isomorphism and Its Application in Cryptanalytics* (1946)** — `archive.org` advancedsearch
+  `title:(isomorphism) AND creator:(Candela)` returns 0; `"isomorphism" AND "cryptanalytics"` full-text returns 0. The
+  one monograph on the method remains unread and unlocated on any public route.
+- **Modern isomorph-statistics tools** — `export.arxiv.org` API returned an empty body on two queries
+  (`all:"isomorph" AND all:"cryptanalysis"`, `abs:isomorph AND abs:cipher`); OpenAlex, Semantic Scholar, dblp and the
+  IACR eprint search had already answered 429 or lattice-only material in session 3. One ACL Anthology id was tried and
+  served an unrelated paper; the file was discarded, not counted. The modern corner therefore stays at the one paper
+  already read (Carlson et al. 2021, S2257-24) plus the Lasry excerpt in "Found, not read".
+- **The 1935 edition's cryptanalysis sections** — the keyword screen found 6 hits for "progressi…" and none for
+  "isomorph"; §§41–45 and §60 are the only passages on this line, and both are now read.
+
+## Sources (session 4 additions)
+
+| # | Source | What it is | Fresh or already credited |
+|---|---|---|---|
+| S2257-34 | [Friedman, *Advanced Military Cryptography*, Special Text No. 166, 1935 edition](https://archive.org/details/41760719079986) | Complete OCR; §§41, 44e, 45 read in session 4 and Section XII §§59–60 (Wheatstone dial) | later sections of credited **S2160-38** (§V); facts only, no new row |
+
+## Information (session 4 additions)
+
+| # | Source | Fact | Why it matters |
+|---|---|---|---|
+| F2257-54 | S2257-34, §60a–f *(supporting, not counted)* | The Wheatstone dial: 27 outer characters, 26 inner in mixed order (FRANCE → FBKSYRDLTZAGMUNHOVCIPWEJQX), long hand set on each plaintext letter, short hand advancing one extra space per revolution; the four variables are the two sequences, the initial juxtaposition and "the exact composition of the text to be enciphered ... [which] will determine the number of revolutions"; doubles handled by substituting "some infrequently used letter, such as Q ... for the second occurrence"; the strip equivalent shifts the cipher component one interval whenever a plaintext letter lies left of the preceding one. | The one classical irregular progression whose step is derived from the plaintext rather than from a key, described and worked in full — and the family the record weights heaviest. |
+| F2257-55 | S2257-34, §44e *(supporting, not counted)* | "The sequence of numbers given by reducing an incommensurate fraction to decimals ... the fraction [1/7] yields the sequence 142857142857 ... This fraction may be represented by the indicator letter H given as the initial letter of the cryptogram." The 1935 text is verbatim the 1943 §44e already quoted at F2257-38, so the keyed-schedule doctrine with indicator-initial convention predates 1943. | Dates the indicator-as-first-letter convention to at least 1935 — the convention that makes a shared opening glyph a schedule label rather than text. |
+| F2257-56 | S2257-34, §59–60; S2257-22 §55a *(supporting, not counted)* | The 1935 course prints the Wheatstone device with its variables and offers no attack; §59 promises only that "the principles upon which certain of the more simple mechanical cryptographs have been based will be described". The 1977 diagnosis (F2257-33) explains why: its isomorphs sit "at no consistent factorable interval", so the κ and grille machinery does not apply. | The gap in the literature is now explicit: worked attacks exist for key-driven irregular progression, none for text-driven progression, and the manuals say why. |
+
+## Ideas (session 4 additions, unrun)
+
+| # | Idea | Prediction | Cost |
+|---|---|---|---|
+| I2257-17 | If the shared opening glyph is an *indicator* in the §44e convention ("the indicator letter ... given as the initial letter of the cryptogram"), then the nine bodies should decode under one declared schedule with that glyph treated as a label rather than text, and the schedule should be one a contemporaneous manual prints. | One declared schedule decodes all bodies with the opening glyph excluded; failure if no schedule in a declared menu yields coherent text, or if the bodies need different schedules despite the shared indicator. | 2 h, bookkeeping on a declared menu, no fitting |
+| I2257-18 | If the encipherer used a device of the Wheatstone kind, where the step depends on the plaintext letter's position and doubles are replaced by an infrequent letter, then the plaintext behind a successful decode should contain *no* double letters while ciphertext doubles may occur, and the window-to-window alignment maps should be powers of one displacement. | Zero plaintext doubles in any recovered text, and every alignment map a power of a single generator; a non-involutive map outside that cyclic group refutes the device reading. | 2 h on synthetic plants first, then bookkeeping |
+
+## Session 4 summary (whole step, five lines)
+
+Across four sessions this step tested the record's taxonomy row and found it to be a lecturer's three-word annotation
+with a bibliography pointer: Sacco's 1947 manual has no readable copy on any public route, and the only reachable
+secondary attribution (Zanotti, 1928) describes the Kasiski-type periodic method, not a treatment of irregular
+stepping. The other two thirds are real, read from worked cases: isomorph chaining recovers an equivalent component from
+two or three copies of a passage, and the Kryha working papers (Hitt 1929/1930, a 1942 Navy paper, Callimahos 1973 and
+1977) recover component, selector position and the step sequence itself — but always with a known or few-valued cycle,
+one shared component and messages in one phase, and the aperiodic case is treated by the manuals as key material with an
+indicator. The fourth session added the one classical device whose progression is derived from the plaintext rather than
+from a key, Wheatstone's dial, described and worked in the 1935 course with its doubles rule and strip equivalent but
+with no attack; the modern isomorph-statistics corner stayed closed (Candela unlocated, arXiv empty, one ACL id wrong and
+discarded). Nothing was generated, fitted, scored or run, no readable text or key appeared, and nothing was compared at
+83, at 1,027, at the window lengths or at the panel counts. The next useful reading is the Kryha cryptanalysis still
+behind paywalls (Konheim, Eurocrypt 82; Marks, *Cryptologia* 2011), which is the only place that would say whether a
+modern computational attack handles an unknown screw pattern.

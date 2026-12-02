@@ -226,3 +226,22 @@ matched. OCR spellings kept as printed.
     the number of letters in the primary sequence will yield a secondary alphabet from which no complete chain of 26
     equivalents can be derived"; "Even number of intervals for sliding the alphabets will yield half chains or 13 letter
     chains"; "only 12 /26 alphabets will yield a complete equivalent primary component".
+65. **Friedman, *Advanced Military Cryptography*, Special Text No. 166, 1935 edition**, `amc1935.txt`, §60a: the outer
+    circle has "an extra character between the Z and the A, making a total of 27 characters"; inner keyword sequence
+    "F B K S Y R D L T Z A G M U N H O V C I P W E J Q X" (FRANCE).
+66. Same, §60d: "The exact composition of the text to be enciphered, since this will determine the number of revolutions
+    of the long hand required to encipher a given number of letters of the message."
+67. Same, §60c: "When a double letter occurs in the plain text, as in the case of the double M of AMMUNITION, some
+    infrequently used letter, such as Q, must be substituted for the second occurrence of the letter."
+68. Same, §60f (OCR prints "Op" where the operator's letter is meant): "every time a Op on the plain component is
+    situated to the left of the preceding Op, he must displace the cipher component one interval to the left, if the
+    correspondents have agreed upon a clockwise movement of the long hand".
+69. Same, §59: "the principles upon which certain of the more simple mechanical cryptographs have been based will be
+    described."
+70. Same, §44e: "Another simple method of prearranging the interruption of a keyword or of plain text is to employ the
+    sequence of numbers given by reducing an incommensurate fraction to decimals. ... the fraction [1/7, OCR "*"] yields the
+    sequence 142857142857 ... This fraction may be represented by the indicator letter H given as the initial letter of
+    the cryptogram." (Identical wording to the 1943 §44e already quoted at extract level in session 3.)
+71. Same, §45: "mechanical cryptographs, by their very nature, can hardly avoid being cyclic in operation, thus causing
+    periodicity to be exhibited in the cryptograms"; the Wheatstone device of 1867 is named as among the exceptions, to
+    be discussed in Section XII.

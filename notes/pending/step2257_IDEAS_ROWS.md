@@ -78,3 +78,31 @@ irregular order according to a prearranged shift" under the **periodic** head, s
 progression rather than an aperiodic step list; and the same course (Lecture 15) warns that for an unknown cipher alphabet
 "isomorphs may not be produced by the system" and that each column needs "15 - 20 letters minimum". Both qualifications
 belong with the row if lane 1 marks it.
+
+## Session 4 additions (15:27–15:46 UTC, same step, same note)
+
+The fourth session read the 1935 *Advanced Military Cryptography* §§41, 44e, 45 and Section XII §§59–60: the keyed
+100-alphabet schedule with its indicator-initial convention, and the Wheatstone dial, the one classical irregular
+progressive device whose step is derived from the plaintext rather than from a key — described and worked in the course,
+with a doubles rule and a strip equivalent, but with no attack anywhere in that course. Two further unrun rows; lane 1
+owns `notes/IDEAS.md`.
+
+| # | Idea | Hypothesis (one line) | Prediction about the published glyphs | Test | Result |
+|---|---|---|---|---|---|
+| 17 | I2257-17 | The shared opening glyph is an *indicator* in the AMC §44e convention ("the indicator letter ... given as the initial letter of the cryptogram"), labelling a keyed schedule rather than carrying text. | One schedule from a declared contemporaneous menu decodes all nine bodies with the opening glyph excluded; needing different schedules despite one shared indicator refutes it. | Bookkeeping on a declared menu; no fitting. | unrun |
+| 18 | I2257-18 | The maker used a Wheatstone-type device, where the step depends on the plaintext letter's position and a doubled plaintext letter is replaced by an infrequent one. | No plaintext doubles in any recovered text, and every window-to-window alignment map is a power of one displacement; a map outside that cyclic group refutes the device reading. | Synthetic plants first, then bookkeeping. | unrun |
+
+**Two-sentence summary (whole step, final).** Four sessions of reading found that the record's taxonomy row is a
+lecturer's three-word annotation with a bibliography pointer to a manual nobody has a readable copy of, and that the two
+methods it names are real and were read from worked cases: isomorph chaining yields an *equivalent* component, and the
+Kryha working papers recover the component, the selector position and the step sequence itself, always with one shared
+component, a known or few-valued cycle, one phase and a format crib, while the aperiodic case is treated as key material
+carried by an indicator. The last session added the one classical device whose progression is plaintext-driven — the
+Wheatstone dial, with its 27/26 circles, its doubles rule and its strip equivalent — printed in full with no attack, and
+nothing readable, fitted or scored appeared anywhere in the step.
+
+**Wording note for F2228-23 (third qualification).** All of the worked attacks on irregular progression in the literature
+read here are on *key-driven* machines whose alphabets are shifted copies of one component; the course's own text-driven
+device (Wheatstone, §60) is printed without an attack, and the 1977 diagnosis explains why (isomorphs at "no consistent
+factorable interval", κ inapplicable). So even the "isomorphism/Friedman" third of the row should be read as a statement
+about key-driven cyclic progressions, not about a plaintext-driven or aperiodic one.
