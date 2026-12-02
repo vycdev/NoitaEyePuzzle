@@ -2,11 +2,11 @@
 
 Task: invented and asemic scripts — what art and fiction say about a system that looks like writing (step 2261, lane 3).
 Full note: [`notes/gather/GATHER_2261.md`](../gather/GATHER_2261.md), receipts in
-`results/gather_2261_20261202/`. Read-only gathering: 77 source rows read (the Codex Seraphinianus, Xu Bing's *Book
+`results/gather_2261_20261202/`. Read-only gathering: 78 source rows read (the Codex Seraphinianus, Xu Bing's *Book
 from the Sky*, asemic theory, Tengwar and Klingon *pIqaD*, the Indus/Vinča/pseudo-Kufic/pseudo-Hebrew/pseudo-runes
-literature, Byblos/Phaistos/Linear A/Rongorongo/Ugaritic, Enochian, Dongba, Hildegard's lingua ignota, glossolalia, Twombly and Dermisache), 197 information items, 23 unrun ideas, 12 found-not-read rows and 11 dated refusals.
-Nothing was run, fitted, scored or measured; no Eye input file was opened and no glyph was counted. The last five source
-rows (Deseret, Shavian, Mandombe, quipu, Lorem ipsum) were added in a third sitting.
+literature, Byblos/Phaistos/Linear A/Rongorongo/Ugaritic, Enochian, Dongba, Hildegard's lingua ignota, glossolalia, Twombly and Dermisache), 200 information items, 24 unrun ideas, 12 found-not-read rows and 11 dated refusals.
+Nothing was run, fitted, scored or measured; no Eye input file was opened and no glyph was counted. The last six source
+rows (Deseret, Shavian, Mandombe, quipu, Lorem ipsum, semasiography) were added in a third sitting.
 
 Two-sentence summary for the ledger: I read what makers of invented scripts and asemic writing say about meaning and
 how they built their texts — Serafini calls the Codex a Rorschach test with no meaning and a base-21 numeral system
@@ -58,3 +58,4 @@ its inventory does not cover, so "irregular" is not a signature of fakery and "s
 | I2261-21 | Teaching-material audit: Deseret was taught in schools and still failed, Shavian shipped a bilingual edition; enumerate whether any in-game text, manual, trailer or patch note teaches, names or transliterates an eye glyph | A script meant for players leaves a lesson somewhere; total absence is evidence for an artwork | Unrun | 1.5 h, asset/document check (gated) |
 | I2261-22 | Shape-similarity versus phonetic similarity: Mandombe's transform families carry no phonetic relation, so test whether glyphs that are shape-similar receive phonetically similar values more often than a shuffled assignment | A reading indifferent to shape is not using the visible regularity a featural design would exploit | Unrun | 2 h, needs one proposed reading |
 | I2261-23 | Non-glyph dimension audit: quipu carries information in colour, fibre, twist and attachment; enumerate the eye display's non-glyph dimensions (panel, side, row, column, spacing, colour) and ask whether any published reading assigns a role to one | Semasiographic systems rarely encode in glyph identity alone; treating the corpus as a pure glyph string is an assumption worth stating | Unrun | 1 h, record descriptions only |
+| I2261-24 | Closed-vocabulary test: semasiographies (notation, icons, emoji) have small closed inventories used compositionally, while phonemic scripts are sized to a sound system; classify each published eye reading by which inventory profile it needs, using published counts only | A semasiographic reading needing a large inventory is mis-specified; one needing a small inventory contradicts the observed 83 shapes | Unrun | 1.5 h, published counts only |

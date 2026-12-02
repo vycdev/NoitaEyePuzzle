@@ -16,7 +16,7 @@ this corner supplies documented cases and stated criteria. It serves no decode a
 
 **Five-line summary.**
 
-1. Seventy-seven source rows were read across four named places — the Codex Seraphinianus (maker interviews, the Decodex,
+1. Seventy-eight source rows were read across four named places — the Codex Seraphinianus (maker interviews, the Decodex,
    a scholarly essay, a computable-analysis thesis, a transliteration study and a statistical appraisal), Xu Bing's
    *Book from the Sky* (the artist's own account of carving it, two museum accounts, a curator's essay), asemic theory
    (the movement's definition, two scholarly treatments and three reviews) and two constructed scripts with published
@@ -25,7 +25,8 @@ this corner supplies documented cases and stated criteria. It serves no decode a
    invented scripts that *became* real writing (Cherokee, Bamum, Vai, Pahawh Hmong, N'Ko), a corpus that lost its
    archaeology (Glozel), a maker's readable counter-script (Xu Bing's Square Word Calligraphy), asemic.net's own
    manifesto page, faux Cyrillic, the undeciphered-scripts class and Goodman's notation theory, and, in the third
-   sitting, five designed or semiographic systems (Shavian and Deseret alphabets, Mandombe, quipu, Lorem ipsum).
+   sitting, five designed or semiographic systems (Shavian and Deseret alphabets, Mandombe, quipu, Lorem ipsum) and the
+   definition of semasiography.
 2. The makers are unanimous and explicit in the same direction: Serafini says the script has no meaning and calls the
    book a Rorschach test; Xu Bing says he spent four years making "a thing that said nothing"; the Klingon *pIqaD*
    glyphs were drawn for set dressing and mapped to sounds only afterwards by fans.
@@ -43,7 +44,7 @@ this corner supplies documented cases and stated criteria. It serves no decode a
    mode teachable in minutes, physical evidence outranking readings, and Goodman's notational density. A third
    sitting added two more: a stated sound mapping proves nothing without a bilingual (Shavian vs Deseret), and a fully
    regular shape system can encode no phonology at all (Mandombe), while quipu shows information without speech.
-5. Nothing readable appeared. Twenty-three testable ideas are recorded and none was run; the most useful single line is
+5. Nothing readable appeared. Twenty-four testable ideas are recorded and none was run; the most useful single line is
    that the record's own published eye statistics are exactly the kind of property an asemic author is documented to be
    able to fake, so they cannot carry the evidential weight of a "designed pattern" claim on their own.
 
@@ -76,10 +77,11 @@ Samples were taken with `date -u`; the wall clock advances slowly here because e
 | 17:50:59 | third sitting starts: reads this note, `git log -3`, the receipts and `~/eyeloop/RESEARCH_STATE.md` |
 | 17:51–17:53 | Deseret alphabet, Shavian alphabet, Mandombe, quipu fetched (four 200s) |
 | 17:53–17:57 | reading those four, plus Lorem ipsum (200) |
-| 17:57–18:02 | reading stop (per continuation instruction); writing: Stage 7 section, 5 sources, 23 items, 5 ideas, receipts |
+| 17:57–17:59 | fifth body, Semasiography (200); reading stop at 18:02 per continuation instruction |
+| 17:57–18:02 | writing: Stage 7 section, 6 sources, 26 items, 6 ideas, receipts |
 | 18:02→commit | checks, budget, commit and push (open-ended) |
 
-**Reading ≈ 82 minutes** by the clock (16:12→17:00, 17:14→17:25, 17:28→17:41, 17:44→17:45, 17:47→17:48, 17:51→17:57),
+**Reading ≈ 83 minutes** by the clock (16:12→17:00, 17:14→17:25, 17:28→17:41, 17:44→17:45, 17:47→17:48, 17:51→17:59),
 of which the great majority was page reading and the rest fetching and screening; **writing ≈ 55 minutes** in total
 (17:00→17:09, 17:25→17:26, 17:45→17:50, 17:57→commit), interleaved with quote verification. The task's 120-minute reading
 floor was **not met, by about 38 minutes**. The shortfall has two recorded causes, neither a scope limit: each sitting
@@ -313,7 +315,7 @@ chapter, Schwenger's book itself (only its reviews and his 2001 essay), the *Art
 conversation, Cayley's full essay (only its Hanshan Tang version), the *Believer* essay, Láng's monograph, Mäder's book
 beyond its front matter. The task's fallback — the Software Heritage archived-origin long tail named in `GATHER_2258`'s
 NEXT — was **not used**, because the condition for it (fewer than about eight new bodies by 120 minutes) was not met:
-this step read seventy-seven source rows (several of them encyclopaedia entries). It remains the recorded next route for the
+this step read seventy-eight source rows (several of them encyclopaedia entries). It remains the recorded next route for the
 
 ## Stage 6 (continuation sitting) — invented scripts that carried real text, and one corpus that lost
 
@@ -482,10 +484,10 @@ Each line is one published criterion, its source, and what it would look like on
 | C24 | notational density: a notation has finitely differentiated characters; without one, every reading is equally "authentic" | F2261-164 | the eyes' glyphs are discrete shapes displayed as sprites; that is a property of the medium, not of the text |
 | C25 | an explicit repeat device: a working script that must repeat marks this with a sign or a doubling convention | F2261-170, F2261-136 | the eyes' no-adjacent-repeat property would make such a device unnecessary, and none is reported |
 
-## Stage 7 (third sitting, 17:53–18:00 UTC) — five more designed or semiographic systems
+## Stage 7 (third sitting, 17:53–18:02 UTC) — five designed systems and the definition of the middle class
 
 The continuation was told to read new bodies until 18:02 UTC and no longer. Five encyclopaedia bodies were taken, each
-chosen for one concrete design fact the earlier sections lacked: a phonemic alphabet whose **brief** is one sentence
+chosen for one concrete design fact the earlier sections lacked, with a sixth for the definition the others implied: a phonemic alphabet whose **brief** is one sentence
 (Shavian), an alphabet adopted and then abandoned at documented cost (Deseret), a script whose systematic shape variation
 is **not** phonological (Mandombe), a well-attested system that may not be glottographic at all (quipu), and text
 engineered to *look* like a language's letter statistics while meaning nothing (Lorem ipsum).
@@ -548,6 +550,14 @@ that *natural-looking letter statistics* are an explicit design goal of non-mess
 properties are a flat histogram, no adjacent repeats, regular shape families and no reading, each of these five supplies
 a documented way the corpus could be authored rather than enciphered — and none of them supplies a way to tell which
 without an external check.
+
+A last body (fetched 17:59, read before the 18:02 stop) defines the middle class explicitly: semasiography is *"the use
+of symbols, called semasiographs, to 'communicate information without the necessary intercession of forms of speech'"*,
+and its contemporary examples are *"musical and mathematical notation, computer icons, and emoji"* (F2261-198). That is
+the same category Salomon invoked for quipu, stated as a general definition, and it is the category an authored eye
+pattern would occupy if it were meant to convey something without transcribing speech. The article's framing also warns
+that such systems *"predate the advent of language-based writing"*, which is a claim about social evolution, not a test
+applicable to a designed object (F2261-199).
 
 ## Sources (S2261-n)
 
@@ -630,6 +640,7 @@ without an external check.
 | S2261-75 | [Mandombe script, Wikipedia](https://en.wikipedia.org/wiki/Mandombe_script) | a 1978 Congo script built by reflection/rotation of one base shape | §§description, consonants, vowels |
 | S2261-76 | [Quipu, Wikipedia](https://en.wikipedia.org/wiki/Quipu) | the Inca cord system; glottographic versus semasiographic readings | §§linguistic interpretation, encoding |
 | S2261-77 | [Lorem ipsum, Wikipedia](https://en.wikipedia.org/wiki/Lorem_ipsum) | placeholder text engineered to look like a language | §§meaning, source text |
+| S2261-78 | [Semasiography, Wikipedia](https://en.wikipedia.org/wiki/Semasiography) | the definition of information-bearing signs without speech | full |
 
 ## Information items (F2261-n)
 
@@ -834,6 +845,9 @@ Each item is one checkable fact, the reading date is 2026-12-02 for all, and the
 | F2261-195 | S2261-77: the Letraset text is theorised to have been garbled toward English letter frequency. | "the Letraset version deliberately 'garbled' the original Latin text to better match the letter frequency of the English language" | Direct precedent for tuning letter statistics as a cosmetic design goal. |
 | F2261-196 | S2261-77: the Latin of Lorem ipsum carries no significant meaning. | "As a result of this, the text has no significant meaning in Latin" | Text can look like a language's statistics while encoding nothing. |
 | F2261-197 | S2261-77: a long-repeated origin date was admitted to be a guess. | "McClintock admitted in a 2026 interview that that date had been a guess with no evidence to back it up" | Provenance claims in this literature are themselves revisable — a caution for any dated eye claim. |
+| F2261-198 | S2261-78: semasiography communicates information without speech as an intermediary. | "the use of symbols, called semasiographs, to 'communicate information without the necessary intercession of forms of speech'" | The general definition of the middle category between cipher and ornament. |
+| F2261-199 | S2261-78: contemporary semasiographies include notation, icons and emoji. | "Contemporary systems like musical and mathematical notation, computer icons, and emoji have also been characterized as semasiographies" | Shows the category is alive and unremarkable, not only archaeological. |
+| F2261-200 | S2261-78: semasiography is said to predate language-based writing. | "Semasiography predates the advent of language-based writing" | A historical-developmental claim, not a criterion that can be applied to a designed modern object. |
 
 ## Ideas (I2261-n) — none was run
 
@@ -864,6 +878,7 @@ Costs are rough agent-hours. All are stated against published structure or again
 | I2261-21 | **Teaching-material audit.** Deseret was taught in territorial schools and still failed; Shavian shipped a bilingual edition; every used invented script in the record was taught. Enumerate whether any in-game text, manual, trailer or patch note teaches, names or transliterates an eye glyph. | A script meant for players would leave a lesson somewhere; total absence is evidence for an artwork, not proof. | 1.5 (asset and document check; gated) |
 | I2261-22 | **Shape-similarity versus phonetic similarity.** Mandombe's transform families carry no phonetic relation, so a featural-looking eye family could be decoration. Given any proposed reading, test whether glyphs that are shape-similar receive phonetically similar values more often than a shuffled assignment of the same values to the same shapes. | A reading that assigns values at random with respect to shape is not using the visible regularity, which is what a real featural design would exploit. | 2 (needs one proposed reading as input; no eye measurement beyond published shape groups) |
 | I2261-23 | **Non-glyph dimension audit.** Quipu carries information in colour, fibre, twist and attachment. Enumerate the eye display's non-glyph dimensions (panel, side, row, column, spacing, colour) that the record already describes, and ask whether any published reading assigns a role to one of them. | If no reading uses any non-glyph dimension, the corpus is being treated as a pure glyph string — an assumption worth stating, since semasiographic systems rarely are. | 1 (record descriptions only) |
+| I2261-24 | **Closed-vocabulary test.** Semasiographies (notation, icons, emoji) have small, closed inventories used compositionally; phonemic scripts have inventories sized to a sound system. Classify each published eye reading by which inventory profile it needs, using only published counts. | A reading that needs a large inventory for a semasiographic message is mis-specified; one that needs a small inventory contradicts the observed 83 shapes. | 1.5 (published counts only) |
 
 ## Found, not read
 
@@ -911,7 +926,7 @@ Costs are rough agent-hours. All are stated against published structure or again
 - **Date discrepancy.** S2261-67 dates Square Word Calligraphy from 1994, while the artist's own essay says it "began in
   1993" (S2261-65); noted as background, not counted. Two bodies disagreeing by a year about a maker's own work is the
   ordinary condition of maker chronologies.
-- **Reading floor.** Total reading was about 82 minutes against the 120-minute floor; the shortfall is recorded in the
+- **Reading floor.** Total reading was about 83 minutes against the 120-minute floor; the shortfall is recorded in the
   clock section rather than filled with padding sources. The third sitting was capped by the continuation's instruction
   to stop reading at 18:02 UTC, twelve minutes after it began.
 - **No fallback used.** The Software Heritage long tail was not opened, because the condition for it (fewer than eight
