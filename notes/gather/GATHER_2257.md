@@ -621,3 +621,280 @@ machine's unknown screw pattern.
 - **Friedman, *Advanced Military Cryptography*, 2nd (1943) edition, progressive-alphabet chapter** — the archive.org OCR
   copy (item 41760779079990, 52,818 bytes) contains no occurrence of "progressive", "isomorph" or "Kryha"; the OCR is
   partial and the chapter is not in it. Not counted.
+
+## Session 3 · continuation reading, 15:00–15:4x UTC
+
+This session re-read nothing already in the note. It went back to the three places the earlier sessions named but had
+not settled — the progressive chapter of the Army course text, the unrelated-alphabet chapter of *Military
+Cryptanalytics* II, and the Sacco routes — and it added one Italian contemporary. `date -u` stamps: 14:59:39, 15:00:28,
+15:05:21, 15:07:11 (screen and fetch, `archive.org` metadata queries, dblp/IACR/HAL/Semantic Scholar/OpenAlex queries),
+then reading from about 15:08 to 15:30, writing from about 15:30.
+
+| interval (UTC) | activity | measured minutes |
+|---|---|---|
+| 14:59:39 – 15:05 | resume: `git log`, re-read of this note, `RESEARCH_STATE.md`, grep screen, archive.org metadata queries, first fetches (`amc1943b`, `amc1931`, Kryha correspondence) | screen/fetch 5 |
+| 15:05 – 15:11 | **reading**: *Advanced Military Cryptography* §§41–45; keyword screen of the 1935 edition, TM 11-485, MC Part 4, ST 165 | **reading 5**, screen 1 |
+| 15:11 – 15:16 | **reading**: *Military Cryptanalytics* II §§75–79 (the ZEN-40 case and §79 limits); digraphic progressive passage | **5** |
+| 15:16 – 15:20 | **reading**: Zanotti 1928, the "complicazioni" chapter and the decryption chapter that credits Sacco; Bonavoglia's 1935–1946 chronology page | **4** |
+| 15:20 – 15:2x | **reading**: Lanaki Lectures 10, 11 and 15 (classification, Kasiski worked case, unknown-alphabet caveat) | **5** |
+| 15:2x – 15:4x | **writing**: this section, three tables, Stage 5d, summary, found-not-read, receipts and pending rows | **12** |
+
+Session 3 therefore contributes about **19 reading minutes and 12 writing minutes**; cumulatively the step is about
+**60 reading minutes and 41 writing minutes**, with screen, fetch and checks making up the rest of the wall clock from
+13:54 to about 15:3x. The 120-minute reading floor was not reached; the continuation's 110-minute wall-clock mark
+(15:44 UTC) was the binding limit, and the shortfall is reported rather than padded, because the remaining candidate
+bodies were refused at the provider (Sacco's manual in every edition and language, Konheim, Marks, Schmeh, Deavours,
+Candela 1946) or keyword-screened and found to contain nothing on this line (TM 11-485, MC Part 4, ST 165, the 1935
+*Advanced Military Cryptography*, Lanaki Lectures 12, 14, 16–18).
+
+### Stage 7 · The aperiodic step is a *keyed schedule*: Friedman, *Advanced Military Cryptography* (1943), §§41–45
+
+This body is **already credited** (S2134-60 read §§61–64 of the same edition; S2244-29 read §§46, 60–67; S2160-38 read
+the 1935 edition's §V), so its progressive chapter is a **later section of a credited body**: facts may count, **no new
+source row and no counted item**. The earlier session's copy of this edition (item `41760779079990`, 52,818 bytes of OCR)
+lacked the chapter; a second copy of the same edition (item `41760679079981`, 265,860 bytes) has it, and the chapter is
+read here for the first time.
+
+What it contains. §41a–b: the alphabets are used "one after the other in progression"; the displacement "may occur after
+every 2, 3, 4 . . . letters, as prearranged"; and "the displacement may, however, be more complicated than this, and may
+occur after a constantly varying number of letters has been enciphered, whereupon periodicity is suppressed." §41d gives
+the fully keyed form: "a set of 100 random-mixed cipher alphabets, each accompanied by a designating number from 00 to
+99, and a set of numerical keys composed of randomized sequences of numbers from 00 to 99", with indicators "inserted in
+the text of the cryptogram". §§43–44 name the two suppression schemes — variable-length groupings of the plaintext, and
+an interrupted key — and §44e adds a construction the other manuals do not print: the interruption schedule may be "the
+sequence of numbers given by reducing an incommensurate fraction to decimals", 1/7 giving 142857 142857…, with an
+indicator letter naming the fraction. §45 repeats the sentence already quoted at S2244-29 ("mechanical cryptographs, by
+their very nature, can hardly avoid being cyclic in operation") and adds nothing.
+
+Why it matters. In this course the *arbitrary* step sequence is never something to be recovered; it is the key. The
+classical aperiodic constructions are schedules — a numeric key sequence, an interruption rule, a decimal expansion —
+chosen by the encipherer and carried by an indicator. That is the precise sense in which "the step list" is a key
+quantity and not a ciphertext property, and it is what the Hitt/Kryha cases read past only because the machine fixed the
+schedule in advance.
+
+### Stage 4d · A worked attack on *unrelated random* alphabets: *Military Cryptanalytics* II, ch. X §§75–79
+
+Later sections of credited **S2136-2** (§74, §78 and §88 were read at 2136/2228), so **supporting, not counted**.
+
+§75 lists the four ways N unrelated alphabets may be used: one sequence from one starting point; one sequence with
+different starting points; "all of the alphabets are used, but in a different order"; or "only a selection ... the number
+and order of which are determined or controlled by a specific key." The last two are the aperiodic cases, and again the
+order is key material.
+
+§77 is a full worked case, and it complicates the boundary stated at Stage 5. The machine ("ZEN-40" in the exercise) has
+25 **reciprocal, nonrelated, Porta-type** alphabets plus a plugboard that (1) fixes two 13-letter families, (2) "changes
+the identity of the letters in the internally-wired matrix into isomorphic equivalents of the rows of the matrix", and
+(3) permutes the rows. Solution starts "with a small volume of traffic ... as a polyalphabetic substitution cipher with 25
+nonrelated alphabets"; the analyst builds a "sequence reconstruction matrix" from indicators, then uses reciprocity and
+the family partition. Across cryptoperiods §77e states that the new rows show "a simple substitution of the letters in a
+row (i.e., preserving the idiosyncratic pattern and thus isomorphic to the original row)" plus a permutation of rows — so
+the isomorph relation survives a change of *every letter identity*. §77h then runs a crib: a message suspected of opening
+REFERENCE YOUR MESSAGE is cross-equated between two key periods, the recovered families reject a wrong guess outright
+("the next word of the crib is not 'HUMBER', since the 22d letter ... cannot represent Up because D and U are in the same
+family"), and the method's author is credited in a footnote to William E. May.
+
+The documented limits are §77h's own: the matrix "has been only partially reconstructed, so ... none is found" when a
+required value lies in a gap, and §79a–b: with an *unknown* plain component the tables "would have to be compiled for 600
+different distributions", solution "would be greatly complicated", "even in a cryptosystem employing random cipher
+alphabets, maximum security is attained when the plain component is also a random sequence", and machine methods risk
+"too many acceptable 'good answers'". §77b also names a "progressive alphabet digraphic system with a period of 26
+digraphs" produced by advancing two coordinate strips one step at a time — a progressive system whose unit is a digraph.
+
+What this changes. Stage 5's boundary ("unrelated alphabets stop the chain inside the relabelling class") holds for
+alphabets with no shared structure, but the manuals' own worked example shows the isomorph/symmetry route reviving
+whenever *some* invariant survives the relabelling — here reciprocity, a fixed family partition, and row isomorphism
+imposed by a plugboard. The requirement is therefore not "shifted copies of one component" but "one preserved relation
+between the alphabets, plus a cycle/indicator, plus a crib or format".
+
+### Stage 3c · Sacco, third pass: the routes are exhausted, and one Italian contemporary
+
+Negative route rows, all 2026-12-02: `archive.org` creator search `creator:("Sacco, Luigi")` returns 14 items, of which
+13 are the eighteenth-century vaccination physician Luigi Sacco (1769–1836) and the fourteenth is the lending-restricted
+1977 *Manual of Cryptography*; title searches for *Nozioni di crittografia* and *Rivista di crittografia* return nothing;
+HAL returns 0 records for the Josse material; dblp and the IACR eprint search return only lattice isomorphism, which is
+unrelated; OpenAlex and Semantic Scholar answered HTTP 429 to every query. The `nsa-friedman` metadata index holds only
+four hits for Sacco/progressive/Kryha, three of them already in this note.
+
+The one new readable body is **Zanotti, *Crittografia: le scritture segrete* (Milan, 1928)**, an Italian encipherment
+handbook of Sacco's generation, and it is the closest thing to a published account of Sacco's decryption work that any
+public route offered. Two passages matter.
+
+**(a) The attribution.** In the decryption chapter Zanotti writes: "Nel campo della decrittazione il Sacco ha compiuto
+studi di una sorprendente acutezza e ha trovato ed esposto metodi che nessun crittologo aveva mai intuito", and then,
+after naming the classical authors of polyalphabetic solution — "i crittologi Kasiski, Kerckhoffs, Valerio e Bazeries"
+— he says of the principles he is about to set out: "sono in massima parte frutto degli studi del Sacco". A contemporary
+Italian handbook therefore credits Sacco with published decryption methods and presents its own summary of them as
+largely his.
+
+**(b) The method, as the secondary source states it.** The principles given are the classical periodic ones: "(a) in
+qualsiasi testo cifrato poligrammi ... sono derivati da gruppi simili di lettere, cifrati con lo stesso alfabeto; (b) il
+numero delle lettere cifrate, contenuto nell'intervallo tra due poligrammi simili, è un multiplo del numero delle lettere
+della chiave", so that the common divisor of those intervals gives the key length; with several cryptograms under the
+same key the texts are aligned and each column is read as a monoalphabetic distribution. The limits are stated in the
+same breath: if the alphabets are all derived from the regular one "la decrittazione diviene molto facile"; if they are
+"trasposti" and the keys carefully complicated "la decrittazione si presenta più ardua ed occorre un forte numero di
+crittogrammi"; and the full reconstruction of key and alphabets is declined as beyond the manual's scope.
+
+**(c) The design doctrine.** The encipherment chapter "Complicazioni dei sistemi polialfabetici" adds that as soon as
+the deciphering methods were published two remedies were adopted: "l'uso di alfabeti più complicati e non derivati l'uno
+dall'altro" and "l'impiego di chiavi di ciframento molto lunghe", with long keys built from a mnemonic via a numeric
+series or from a transposition of repeated alphabets.
+
+So the Sacco third of F2228-23 is not quite empty after all: an Italian contemporary credits him with decryption methods
+for polyalphabetic systems, and the summary of those methods that the contemporary prints is the Kasiski-type key-length
+and column method, with the explicit proviso that underived alphabets make it much harder and demand much more traffic.
+That is a **secondary** account, not the manual, and it describes periodic polyalphabetic systems, not an irregular
+per-position step list.
+
+One more biographical detail is worth recording because it bears on the family, not on a method: Bonavoglia's
+chronology page for 1935–1946 states that Sacco, "con la guerra ... riprese anche le sue ricerche in campo crittografico.
+Era ormai l'epoca delle macchine crittografiche ... e Luigi Sacco ne progettò una basata su un sistema di catene piuttosto
+che di ingranaggi", patented in 1941, of which one example was built by the Nistri works and then lost. A machine of
+"chains rather than gears" is a progressive-alphabet device by construction, which fits the Zanotti attribution: Sacco's
+cryptologic reputation in the 1920s–1940s rested on decryption methods and on a chain-driven cipher machine, not on a
+published attack specific to irregular stepping.
+
+### Stage 6b · The taxonomy's own course: Lanaki, Lectures 10 and 15
+
+The course that supplied F2228-23 was keyword-screened across its other lessons (10–12, 14–18 fetched and searched for
+"Sacco", "Kryha", "isomorph"). Two lessons add facts on this line.
+
+**Lecture 10** prints the course's own classification, and it settles what "irregular" means there: polyalphabetic
+systems are either periodic or non-periodic, and under the periodic head come "(1) Multiple Alphabet Ciphers ... (2)
+Progressive Alphabet Ciphers in which a primary cipher alphabet and its 25 secondary alphabets are used either in regular
+succession, sliding the components one letter at a time, or in irregular order according to a prearranged shift." The
+course therefore files the irregular progressive cipher under **periodic**: its irregularity is a prearranged shift
+pattern, not an absence of a cycle. That is the class F2228-23's row belongs to, and it is narrower than "any progressive
+cipher with arbitrary steps".
+
+**Lecture 15**, "Statistical Attacks", is a caveat the taxonomy row omits: for an unknown cipher alphabet, "Data for
+solution by indirect symmetry by detection of isomorphs cannot be expected, for isomorphs may not be produced by the
+system." Solution is then reached "only if there is sufficient text to permit analysis of columns for superimposition
+diagram", with a stated volume — "Each column requires 15 - 20 letters minimum" — after which indirect symmetry comes
+into play and similar columns may be merged by the cross-product test. The same lecture states the uniqueness condition
+for a never-repeating key: "No method of attack will solve this because the system is not uniquely solvable", and notes
+that the problem becomes defined when the running key is intelligible text, is reused across messages, or is the product
+of shorter cyclic keys. Lecture 15 also cites Rosario Candela's *Isomorphism and Its Application in Cryptanalytics*
+(Cardanus Press, 1946), the one monograph devoted to the method; it is not on archive.org and was not reachable.
+
+**Lecture 11**, "Cryptanalysis of Viggy's Family", shows the mechanics of the method Zanotti attributes to Sacco, and the
+ambiguity that goes with them. The three steps are: determine the period, consolidate the multiple-alphabet distributions
+into monoalphabetic ones, then solve those. Period-finding is Kasiski's: tabulate ciphertext repetitions with their
+deltas and factor them — a worked 140-letter example gives BG 29, RM 45, KA 53, MR 77, QA 39, VQ 17, AZ 40, AT 26,
+UV 31, EK 9, KES 10, SQ 4, pointing to "either 5 or 10", and the lecture resolves it by a stated practice: "Practice
+dictates that the larger number is the proper." Where no patent repetition exists, the lecture substitutes a
+position tally and a possibilities matrix, factoring every combination for the highest probable common factor. So the
+classical method's output is a *period* — and a heuristic choice among divisors — from which columns follow; it does not
+read off a per-position step value, and its ambiguity is resolved by convention rather than by evidence.
+
+### Stage 5d · Reconciliation, final
+
+**F2228-23 is not supported as a worked method, but it is not entirely empty either, and it is narrower than it looks.**
+The *Manuale* has no readable copy on any public route and the 1958 extract has no progressive content, so the primary
+stays unread. What does exist is a **secondary** attribution: Zanotti (1928) says Sacco "ha trovato ed esposto metodi che
+nessun crittologo aveva mai intuito", presents his own summary of the polyalphabetic solution principles as "in massima
+parte frutto degli studi del Sacco", and states those principles as the Kasiski-type key-length and column method with the
+proviso that underived alphabets make decryption much harder and demand much more traffic. That is a method for *periodic
+polyalphabetic* systems, not for an irregular per-position step sequence, and it is a summary, not the manual. The course
+that supplied the row also files "irregular order according to a prearranged shift" under its **periodic** head, so the
+family the row names is a cyclic irregular progression, not an aperiodic one. So the Sacco third points at a real body of
+decryption work, but nothing reachable describes a Sacco method for irregular progressive alphabets specifically; the row
+remains a bare citation for that family.
+
+The other two thirds name real methods, and their requirements are now read from worked cases rather than inferred: a
+preserved relation among the alphabets, a cycle or indicator or known start, and either a crib/format or enough traffic
+per alphabet.
+
+**On the eyes' eighteen windows and 246 aligned pairs — in words, unevaluated.** A relabelled match is an isomorph, so
+the windows already satisfy the classical supply condition. What the methods then need, and what the record does not
+have, is (i) a preserved relation between the alphabets beyond the window pattern itself — a reciprocity, a family
+partition, a fixed row-isomorphism, or shifted copies of one component; (ii) a cycle length, step pattern, indicator or
+restart anchor; and (iii) for the naming step, either volume per alphabet or a probable word whose interval pattern fits
+a window. Nothing here is compared at 83, at 1,027, at the window lengths or at the panel counts; no test, script, score
+or fit was made.
+
+## Sources (session 3 additions)
+
+| # | Source | What it is | Fresh or already credited |
+|---|---|---|---|
+| S2257-25 | [Friedman, *Advanced Military Cryptography*, Special Text No. 166, 1943 edition](https://archive.org/details/41760679079981) | Complete OCR of the edition whose other copy lacked the progressive chapter; §§41–45 read | later sections of credited **S2134-60** / **S2244-29**; no new row |
+| S2257-26 | [Callimahos and Friedman, *Military Cryptanalytics* II, second section, ch. X §§75–79](https://archive.org/details/41751589079090) | Unrelated-alphabet systems, the ZEN-40 worked case, and the limits of §79 | later sections of credited **S2136-2**; no new row |
+| S2257-27 | [Zanotti, *Crittografia: le scritture segrete* (Milan, 1928)](https://archive.org/details/8-comunicazioni-militari-military-communications) | Italian encipherment handbook; chapter on complicating polyalphabetic systems, and the decryption chapter that credits Sacco | **new** |
+| S2257-28 | [Kryha traffic correspondence from London, REF ID A72600](https://archive.org/details/41781389082044) | Routing slip and garbled cable on Spanish Kryha traffic | **new**, negative: no method |
+| S2257-29 | [Bonavoglia, "1935–1946 tra radar e macchine cifranti"](http://luigi.sacco.crittologia.eu/1935_generale.html) | Chronology page on Sacco's later career, including his 1941 chain-based cipher machine | **new**, background |
+| S2257-30 | [Lanaki, ACA Classical Cryptography Course, Lecture 15, "Statistical Attacks"](https://www.cryptogram.org/downloads/LANAKI%20Crypto%20Lessons/LESSON15.pdf) | The lecture that states the volume requirement and the isomorph caveat for unknown alphabets; cites Candela 1946 | **new** |
+| S2257-31 | [Lanaki, ACA Classical Cryptography Course, Lecture 10, "Polyalphabetic Substitution Systems I"](https://www.cryptogram.org/downloads/LANAKI%20Crypto%20Lessons/LESSON10.pdf) | The course's own classification, which files irregular progressive ciphers under the periodic head | **new** |
+| S2257-32 | [Lanaki, ACA Classical Cryptography Course, Lecture 11, "Cryptanalysis of Viggy's Family"](https://www.cryptogram.org/downloads/LANAKI%20Crypto%20Lessons/LESSON11.pdf) | Worked Kasiski period-finding with deltas, factors and the divisor ambiguity | **new** |
+| — | Lanaki Lectures 10–12, 14, 16–18 | Keyword-screened only: "Sacco" occurs in the shared bibliography, no Kryha material, no additional isomorph statement | not counted |
+| — | Friedman, *Advanced Military Cryptography*, 1935 edition (item `41760719079986`) | Checked for an isomorph section: 6 occurrences of "progressi…", 0 of "isomorph" | not counted; no isomorph material |
+| — | *Elementary Military Cryptography*, Special Text No. 165 (1935) | Keyword-screened: 0 occurrences of "progressive", "isomorph", "idiomorph" | not counted |
+
+## Information (session 3 additions)
+
+| # | Source | Fact | Why it matters |
+|---|---|---|---|
+| F2257-37 | S2257-25, §41a–d *(supporting, not counted)* | "The displacement may ... occur after a constantly varying number of letters ... whereupon periodicity is suppressed"; the fully keyed form is 100 numbered random alphabets with a randomised numeric key sequence from 00–99 and indicators inside the cryptogram. | The classical aperiodic step sequence is key material carried by an indicator, not a property recoverable from the text. |
+| F2257-38 | S2257-25, §43–44e *(supporting)* | Periodicity is suppressed either by variable-length plaintext groupings or by interrupting the key; the interruption schedule can be "the sequence of numbers given by reducing an incommensurate fraction to decimals", 1/7 → 142857…, named by an indicator letter. | A reproducible, low-complexity generator for an aperiodic schedule — the construction a keyed-step hypothesis would have to imitate. |
+| F2257-39 | S2257-26, §77b–e *(supporting)* | 25 reciprocal nonrelated Porta-type alphabets with a plugboard that makes rows "isomorphic equivalents"; across cryptoperiods rows show "a simple substitution of the letters in a row (i.e., preserving the idiosyncratic pattern and thus isomorphic to the original row)" plus a row permutation. | Shows the isomorph relation surviving a total change of letter identity, provided one structural invariant is preserved. |
+| F2257-40 | S2257-26, §77d–h *(supporting)* | Solution builds a "sequence reconstruction matrix" from indicators; a crib cross-equated between two key periods yields letter families that reject a wrong word outright ("the 22d letter ... cannot represent Up because D and U are in the same family"); where the matrix is partial, "none is found". | A worked crib attack on unrelated random alphabets, with its rejection rule and its failure mode. |
+| F2257-41 | S2257-26, §79a–b *(supporting)* | With an unknown plain component 600 distributions would have to be compiled, solution "would be greatly complicated", maximum security needs "the plain component ... also a random sequence", and machine search risks "too many acceptable 'good answers'". | The manuals' own statement of the cost of unrelated alphabets and of the false-positive risk in machine attack. |
+| F2257-42 | S2257-26, §77b *(supporting)* | Advancing two coordinate strips of a 26×26 table one step at a time yields "a progressive alphabet digraphic system with a period of 26 digraphs". | A classical progressive construction whose unit is a digraph, relevant to the dinome reading of the eyes' labels. |
+| F2257-43 | S2257-27 | In 1928 Italian practice, once the deciphering methods were published, the two remedies adopted were "l'uso di alfabeti più complicati e non derivati l'uno dall'altro" and "l'impiego di chiavi di ciframento molto lunghe", the long keys generated from a mnemonic by a numeric series or by transposing repeated alphabets. | A contemporary Italian statement of the same doctrine: underived alphabets plus a long keyed schedule are the countermeasure to a known solution method. |
+| F2257-44 | S2257-28 | A London routing slip and cable about Spanish Kryha traffic; the readable fragments concern British and American exploitation of Spanish diplomatic traffic; no method is described. | Negative: the operational correspondence adds no technique beyond the working papers already read. |
+| F2257-45 | route rows, Stage 3c | `archive.org` `creator:("Sacco, Luigi")` returns 13 items by the physician (1769–1836) and the restricted 1977 *Manual*; no Italian edition of the cryptographer's manual is digitised there. | Explains why the "Sacco's solution" citation cannot be closed from the author's own works on any public route. |
+| F2257-46 | S2257-27 | "Nel campo della decrittazione il Sacco ha compiuto studi di una sorprendente acutezza e ha trovato ed esposto metodi che nessun crittologo aveva mai intuito"; of the principles that follow, "sono in massima parte frutto degli studi del Sacco". | The only public secondary attribution of a *method* to Sacco: a 1928 Italian handbook credits him with decryption methods and presents its summary as largely his. |
+| F2257-47 | S2257-27 | The stated principles are periodic ones: repeated polygrams come from the same alphabet, and the letter intervals between them are multiples of the key length, whose common divisor gives that length; several cryptograms under one key are aligned and columns read monoalphabetically. Limits: derived alphabets decrypt "molto facile", underived alphabets "più ardua" and need "un forte numero di crittogrammi"; full key and alphabet reconstruction is declined as beyond the manual. | This is what the reachable secondary literature calls Sacco's decryption method, and it recovers key length and alphabet order, not an irregular per-position step sequence. |
+| F2257-48 | S2257-29 | Sacco "progettò una basata su un sistema di catene piuttosto che di ingranaggi", patented 1941, one example built by the Nistri works and lost. | Background: Sacco did design a chain-driven (progressive) cipher machine, so his cryptologic work touches the family even though no attack of his on irregular stepping survives in reach. |
+| F2257-49 | S2257-30 | For an unknown cipher alphabet, "Data for solution by indirect symmetry by detection of isomorphs cannot be expected, for isomorphs may not be produced by the system"; solution needs "sufficient text to permit analysis of columns for superimposition diagram"; "Each column requires 15 - 20 letters minimum"; then indirect symmetry and cross-product column merging apply. | A worked course's own volume requirement for the unknown-alphabet case, and its caveat that the isomorph supply is not guaranteed — both absent from the taxonomy row that sent the record here. |
+| F2257-50 | S2257-30 | Of a never-repeating random key: "No method of attack will solve this because the system is not uniquely solvable"; the problem "is better defined when the running key constitutes intelligent text, or if it is used to encipher more than one message, or if it is the secondary result of the interaction of two or more short primary keys which go thru cycles". | States the uniqueness condition under which any attack on a keyed schedule can succeed — reuse, intelligibility, or a cyclic generator — which is exactly the structure the worked Kryha cases exploit. |
+| F2257-51 | S2257-31 | "Polyalphabetic substitution systems consists of two general types; periodic and non-periodic"; under the periodic head, "Progressive Alphabet Ciphers in which a primary cipher alphabet and its 25 secondary alphabets are used either in regular succession, sliding the components one letter at a time, or in irregular order according to a prearranged shift". | The row F2228-23 belongs to a class the course itself files as periodic, with irregularity meaning a prearranged shift pattern — narrower than a progressive cipher with arbitrary, aperiodic steps. |
+| F2257-52 | S2257-32 | The three-step periodic solution: find the period, consolidate distributions, solve monoalphabetically; in the worked 140-letter example the repetition deltas (29, 45, 53, 77, 39, 17, 40, 26, 31, 9, 10, 4) point to "either 5 or 10", resolved by "Practice dictates that the larger number is the proper"; with no patent repeats, a position tally and possibilities matrix replace factoring. | Shows the method's actual yield (a period, plus a heuristic among its divisors) and that its ambiguities are settled by convention, not evidence. |
+
+## Ideas (session 3 additions, unrun)
+
+| # | Idea | Prediction | Cost |
+|---|---|---|---|
+| I2257-14 | If the eyes' alphabets preserve an invariant across windows beyond the window's own equality pattern (a reciprocity, a fixed family partition, or a fixed relabelling between windows), then the implication sets built from different window pairs must intersect non-trivially. | A non-empty common implication set surviving all window pairs; a matched shuffle gives none. | 2 h, bookkeeping with matched nulls |
+| I2257-15 | If the step schedule is a keyed generator of the AMC §41d/§44e kind (numeric key sequence, interruption rule, or decimal expansion), the window offsets should reproduce one declared generator's output better than chance. | One generator in a declared menu matches the offset multiset; a uniform random schedule is the null. | 1–2 h, bookkeeping only |
+| I2257-16 | If a plugboard-style relabelling (MCA §77e) holds between two cryptoperiods, then the composed alignment map between two windows is an involution on the used glyphs. | At least one window pair yields an involutive alignment; a non-involutive map under the declared convention refutes it. | 1 h, bookkeeping |
+
+## Session 3 summary (whole step, five lines)
+
+Three sessions of reading tested the record's taxonomy row and found the row itself to be a lecturer's three-word
+annotation with a bibliography pointer: Sacco's 1947 manual has no readable copy on any public route, and the only
+downloadable Sacco text is a 1958 historical extract with no progressive content, so the primary stays unread. The
+closest reachable secondary, an Italian handbook of 1928, credits Sacco with decryption methods and states them as the
+Kasiski-type key-length and column method, explicitly harder on underived alphabets and needing much more traffic — a
+method for periodic polyalphabetic systems, not for an irregular per-position step sequence; the course that supplied
+the taxonomy row files "irregular order according to a prearranged shift" under its periodic head and warns that
+isomorphs "may not be produced by the system". The other two thirds are
+real methods, read from worked cases: isomorph chaining recovers an equivalent component from two or three copies of a
+passage of fair length, and the machine attacks (Hitt 1929/1930, a 1942 Kryha paper, Callimahos 1973 and 1977) recover
+the component, the selector position and the step sequence itself, while a worked unrelated-alphabet case (MCA §77) shows
+the isomorph relation surviving a total change of letter identity when a structural invariant remains. What all of them
+need is a preserved relation among the alphabets, a cycle or indicator or known start, and a crib, format or enough
+traffic per alphabet; the aperiodic case with underived alphabets is treated by the manuals as a keyed schedule (100
+numbered alphabets, a numeric key sequence, an interruption rule, a decimal expansion) rather than as something recovered
+from the text. No readable text or key appeared, nothing was tested or scored, and no comparison was made at 83, at
+1,027, at the window lengths or at the panel counts; the next useful reading is the 1935 course text's own cryptanalysis
+sections, which the 1943 OCR lacks.
+
+## Found, not read (session 3 additions)
+
+- **Kryha traffic correspondence from London (REF ID A72600)** — read as a routing slip; the cable text is too garbled
+  to quote beyond its subject.
+- **Zanotti, *Crittografia* (1928)** — read only the chapter on complicating polyalphabetic systems and the surrounding
+  encipherment material; the decipherment chapters were not read.
+- **TM 11-485, *Advanced Military Cryptography* (1944)** — fetched (254,266 bytes) and keyword-screened: one occurrence
+  of "progressive", none of "isomorph"; not read as a body.
+- **Military Cryptanalysis, Part 4 (1941)** — fetched (550,516 bytes) and keyword-screened: two occurrences of
+  "progressive", none of "isomorph"; not read as a body.
+- **Special Text No. 165, *Elementary Military Cryptography* (1935)** — listed in the same Italian archive item; not
+  fetched.
+- **Sacco, *Manuale di crittografia*, 4th Italian edition, ed. Bonavoglia (Apogeo, 2014)** — named in the archive item's
+  description as a recommended work deliberately not included for copyright; not read, no bypass attempted.
+
+- **Candela, *Isomorphism and Its Application in Cryptanalytics* (Cardanus Press, 1946)** — cited by Lanaki Lecture 15;
+  archive.org creator and title searches return nothing. The one monograph on the method; not read.
+- **Lanaki Lectures 10–12, 14, 16–18** — fetched and keyword-screened only; no Kryha material and no further isomorph
+  statement beyond the shared bibliography.

@@ -55,3 +55,26 @@ give worked attacks on an irregular progressive machine that recover the compone
 sequence itself — always with one component shifted, a known or few-valued cycle, messages in one phase, and a format crib
 for the step values. Sacco's manual could not be read on any route and the only downloadable Sacco text has no progressive
 content, so that third of the claim stays a citation; no readable text or key appeared and nothing was tested or scored.
+
+## Session 3 additions (same step, same note)
+
+**Correction to the two-sentence summary above.** The summary's claim that the methods never recover an arbitrary
+irregular step list is superseded inside the same step's note: the second session read five worked attacks on an
+irregular progressive *machine* (Hitt 1929/1930, NR2417 1942, Callimahos 1973, MCA III §52–53) that do recover the step
+sequence, given a machine-type invariant, a known or few-valued cycle, one phase, and a format crib or the known cycle.
+The third session adds the Sacco side: an Italian 1928 handbook credits Sacco with decryption methods and states them as
+the Kasiski-type key-length and column method, harder on underived alphabets and needing much more traffic — a method for
+periodic polyalphabetic systems, not for irregular per-position stepping.
+
+| # | Idea | Hypothesis (one line) | Prediction about the published glyphs | Test | Result |
+|---|---|---|---|---|---|
+| 14 | I2257-14 | A structural invariant (reciprocity, family partition, fixed relabelling) survives across the window pairs, as in MCA §77e. | Implication sets from different window pairs intersect non-trivially; a matched shuffle gives none. | Bookkeeping with matched shuffles. | unrun |
+| 15 | I2257-15 | The step schedule is a keyed generator of the AMC §41d/§44e kind (numeric key sequence, interruption rule, decimal expansion). | One declared generator reproduces the offset multiset better than chance. | Bookkeeping over the published offsets, declared menu. | unrun |
+| 16 | I2257-16 | A plugboard-style relabelling between two cryptoperiods makes the composed alignment map an involution. | At least one window pair yields an involutive alignment; a non-involutive map refutes it. | Bookkeeping. | unrun |
+
+**Wording note for F2228-23 (beyond the correction above).** The course that printed the row classifies polyalphabetic
+systems as periodic or non-periodic and puts "Progressive Alphabet Ciphers ... used either in regular succession ... or in
+irregular order according to a prearranged shift" under the **periodic** head, so the row names a cyclic irregular
+progression rather than an aperiodic step list; and the same course (Lecture 15) warns that for an unknown cipher alphabet
+"isomorphs may not be produced by the system" and that each column needs "15 - 20 letters minimum". Both qualifications
+belong with the row if lane 1 marks it.

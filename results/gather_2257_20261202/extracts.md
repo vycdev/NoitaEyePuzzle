@@ -162,3 +162,62 @@ matched. OCR spellings kept as printed.
     keys, which give rise to 'isomorphs'".
 
 45. **Sacco, 1958 extract**, `sacco1958.txt`, title page: "LA CRITTOGRAFIA NEI SECOLI XV E XVI".
+
+## Session 3 extracts (15:00–15:1x UTC, 2026-12-02)
+
+46. **Advanced Military Cryptography (1943), complete OCR**, `amc1943b.txt`, §41b: "the displacement may, however, be
+    more complicated than this, and may occur after a constantly varying number of letters has been enciphered,
+    whereupon periodicity is suppressed"; §41d: "a set of 100 random-mixed cipher alphabets, each accompanied by a
+    designating number from 00 to 99, and a set of numerical keys composed of randomized sequences of numbers from 00
+    to 99"; indicators "inserted in the text of the cryptogram".
+47. Same, §44e: "another simple method of prearranging the interruption of a keyword or of plain text is to employ the
+    sequence of numbers given by reducing an incommensurate fraction to decimals"; "the fraction 1/7 yields the
+    sequence 142857142857".
+48. Same, §45: "As a rule, however, mechanical cryptographs, by their very nature, can hardly avoid being cyclic in
+    operation, thus causing periodicity to be exhibited in the cryptograms."
+49. Same, §41a: "the members of a whole set of cipher alphabets are employed one after the other in progression and in a
+    definite sequence."
+50. **Military Cryptanalytics II, second section**, `mcaB.txt`, §75: "only a selection of a certain number of alphabets
+    is made, the number and order of which are determined or controlled by a specific key"; §77c: "the plugboard ...
+    changes the identity of the letters in the internally-wired matrix into isomorphic equivalents of the rows".
+51. Same, §77e: "there will be a simple substitution of the letters in a row (i.e., preserving the idiosyncratic pattern
+    and thus isomorphic to the original row), and a transposition or permutation of the rows of the basic matrix";
+    "a pair of messages with identical indicators in two cryptoperiods means that the relative starting points for the
+    sequence of alphabets are identical."
+52. Same, §77h: "the next word of the crib is not 'HUMBER', since the 22d letter ... cannot represent Up because D and U
+    are in the same family"; elsewhere "The matrix has been only partially reconstructed, so ... none is found."
+53. Same, §79a: "If the plain component were an entirely unknown sequence ... solution would be greatly complicated";
+    "even in a cryptosystem employing random cipher alphabets, maximum security is attained when the plain component is
+    also a random sequence"; §79b: "there is still the possibility of getting too many acceptable 'good answers'".
+54. Same, §77b: "the two strips might be moved one position at a time, to yield what for all intents and purposes is a
+    progressive alphabet digraphic system with a period of 26 digraphs."
+55. **Zanotti, *Crittografia* (1928)**, `zanotti.txt`, "Complicazioni dei sistemi polialfabetici": "si cercò di
+    renderli maggiormente segreti ... Due provvedimenti essenziali furono per ciò adottati: l'uso di alfabeti più
+    complicati e non derivati l'uno dall'altro ... l'impiego di chiavi di ciframento molto lunghe."
+56. **Kryha traffic correspondence from London (REF ID A72600)**, `kryha_london.txt`: routing slip legible; cable text
+    heavily garbled, readable fragments concern Spanish diplomatic traffic only.
+57. **Route negatives**, `adv_sacco.json`, `dblp_iso.json`, `iacr_iso.html`, `hal_josse.json`: `creator:("Sacco, Luigi")`
+    → 13 physician items plus `manualofcryptogr0000sacc`; dblp/IACR "isomorph" → lattice isomorphism only; HAL "Josse
+    cipher" → 0.
+
+## Session 3 extracts, second batch (Sacco secondary and the taxonomy's own course)
+
+58. **Zanotti, *Crittografia* (1928)**, decryption chapter: "Nel campo della decrittazione il Sacco ha compiuto studi
+    di una sorprendente acutezza e ha trovato ed esposto metodi che nessun crittologo aveva mai intuito"; "I vari
+    principî che ora verremo esponendo sono in massima parte frutto degli studi del Sacco."
+59. Same: "in qualsiasi testo cifrato poligrammi ... sono derivati da gruppi simili di lettere, cifrati con lo stesso
+    alfabeto"; "il numero delle lettere cifrate, contenuto nell'intervallo tra due poligrammi simili, è un multiplo del
+    numero delle lettere della chiave"; "Se i vari alfabeti sono, per avventura, tutti derivati da quello regolare la
+    decrittazione diviene molto facile"; "Se invece gli alfabeti usati sono trasposti ... la decrittazione si presenta
+    più ardua ed occorre un forte numero di crittogrammi".
+60. Same: "i crittologi Kasiski, Kerckhoffs, Valerio e Bazeries".
+61. **Bonavoglia, 1935–1946 chronology**, `sacco_1935.txt`: "Luigi Sacco ne progettò una basata su un sistema di catene
+    piuttosto che di ingranaggi"; "Ottenuto il brevetto nel 1941 ne fece realizzare un esemplare dalle officine Nistri,
+    ma l'esemplare andò perduto".
+62. **Lanaki, Lecture 10**, `lanaki10.txt`: "Progressive Alphabet Ciphers in which a primary cipher alphabet and its 25
+    secondary alphabets are used either in regular succession, sliding the components one letter at a time, or in
+    irregular order according to a prearranged shift"; the two general types are "periodic and non-periodic".
+63. **Lanaki, Lecture 15**, `lanaki15.txt`: "Data for solution by indirect symmetry by detection of isomorphs cannot be
+    expected, for isomorphs may not be produced by the system"; "Each column requires 15 - 20 letters minimum"; "No
+    method of attack will solve this because the system is not uniquely solvable"; bibliography entry "[CAND] Candela,
+    Rosario, 'Isomorphism and its Application in Cryptanalytics', Cardanus Press, NYC 1946".
