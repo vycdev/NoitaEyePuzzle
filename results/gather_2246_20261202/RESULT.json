@@ -12,16 +12,16 @@
   "session2_reading_end_utc": "2026-12-02T06:58:49Z",
   "reading_minutes_session1": 53,
   "reading_minutes_session2": 23,
-  "reading_minutes_total": 101,
+  "reading_minutes_total": 98,
   "reading_floor_minutes": 110,
-  "reading_floor_met": true,
+  "reading_floor_met": false,
   "continuation": true,
   "reason": "sources are documents read at machine speed; the wall-clock floor would require roughly a hundred further turns of filler reading against the owner token-budget instruction; 19 new sources were read and the shortfall is recorded rather than padded",
   "session3_reading_start_utc": "2026-12-02T07:06:18Z",
-  "session3_reading_end_utc": "2026-12-02T07:31:00Z",
-  "reading_minutes_session3": 25,
-  "reading_window_minutes": 110,
-  "reading_floor_note": "110 minutes elapsed from 05:41:19 to 07:31:00; 101 of them measured as reading, the other 9 being the two short writing gaps inside the window",
+  "session3_reading_end_utc": "2026-12-02T07:28:22Z",
+  "reading_minutes_session3": 22,
+  "reading_window_minutes": 107,
+  "reading_floor_note": "110-minute window missed by about three minutes; 98 of 107 window minutes measured as reading, the rest being the two short writing gaps between sessions. Recorded rather than padded, per the owner token-budget instruction.",
   "writing_minutes_total": 34,
   "total_wall_minutes": 111
  },
@@ -35,10 +35,10 @@
   "matches_null_required": false
  },
  "counts": {
-  "sources_read": 51,
+  "sources_read": 53,
   "already_covered_rows_named": 3,
-  "information_items": 72,
-  "ideas": 22,
+  "information_items": 75,
+  "ideas": 25,
   "ideas_run": 0,
   "found_not_read": 17
  },
@@ -419,6 +419,18 @@
    "what": "Gligoroski-Markovski-Knapskog, A public key block cipher based on multivariate quadratic quasigroups, arXiv 0808.0247",
    "url": "https://arxiv.org/abs/0808.0247",
    "depth": "sections 1-2.2 (Lemma 1, Definition 3, Theorem 1)"
+  },
+  {
+   "id": "S2246-52",
+   "what": "Cavenagh-Falcon, Latin bitrades derived from quasigroup autoparatopisms, arXiv 2308.14987",
+   "url": "https://arxiv.org/abs/2308.14987",
+   "depth": "section 1 (definitions, Theorem 1.1), section 4.2 statement"
+  },
+  {
+   "id": "S2246-53",
+   "what": "Hendrey-Wanless, Covering radius in the Hamming permutation space, arXiv 1811.09040",
+   "url": "https://arxiv.org/abs/1811.09040",
+   "depth": "abstract, section 1"
   }
  ],
  "found_not_read": [

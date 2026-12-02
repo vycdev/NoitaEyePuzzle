@@ -1,18 +1,21 @@
 # Step 2246 · third-session receipt (reading only, no run)
 
-Window: 2026-12-02 07:06:18 – 07:31:00 UTC (25 minutes reading), writing to the commit.
-Preceding sessions: 05:41:19–06:33:57 (53 min) and 06:35:26–06:58:49 (23 min). Window total 110 minutes,
-measured reading 101, writing 34 (9 in the first two sessions, 25 here).
+Window: 2026-12-02 07:06:18 – 07:28:22 UTC (22 minutes reading), then writing to the commit.
+Preceding sessions: 05:41:19–06:33:57 (53 min) and 06:35:26–06:58:49 (23 min). Window total 107 minutes,
+measured reading 98, writing about 34 (9 in the first two sessions, 25 here). The 110-minute floor was
+missed by about three minutes and is recorded, not padded.
 
 ## What this session added
 
-Three sources, all read at the depth recorded in `notes/gather/GATHER_2246.md` Table A:
+Five sources, all read at the depth recorded in `notes/gather/GATHER_2246.md` Table A:
 
 | id | source | why it matters | the one fact taken |
 | --- | --- | --- | --- |
 | S2246-49 | Wilcox, arXiv:1010.1323 | Hall–Paige was cited second-hand; this is the reduction primary | sufficiency need only be checked for the 26 sporadic groups and the Tits group, so the theorem is assembled from solvable case + reduction + sporadic verification |
 | S2246-50 | Wu–Yuan, arXiv:2409.18758 | the phrase "local permutation polynomial" is used in a second, incompatible sense | in their sense *every* permutation polynomial is an LPP for a suitable map; the Latin-square content lives only in Mullen's coordinate-projection sense |
 | S2246-51 | Gligoroski–Markovski–Knapskog, arXiv:0808.0247 | the MQQ design primary behind the attack already read | MQQ is a quasigroup of order `2^d` with `d−k` quadratic coordinate Boolean functions of `2d` bits; at 83 no such parameterisation exists |
+| S2246-52 | Cavenagh–Falcón, arXiv:2308.14987 | trades are the difference between squares, which is the right language for "distance from the affine table" | a trade is exactly the difference of two squares; the group trade construction needs `abc=1` with pairwise trivial subgroup intersections, which is **empty at prime order**; §4.2's `L(θ)` is the Parker formula under a third name, and `i↦i+1` is always an automorphism |
+| S2246-53 | Hendrey–Wanless, arXiv:1811.09040 | the sharp covering-radius threshold replaces the weak "≤ n/2" form | `f(n,1) = ⌊n/2⌋ + 1`, so at 83 **42** permutations suffice and 41 do not; the record's 27 cannot cover `S₈₃` at radius 82 |
 
 ## Discovery path, and what failed
 
@@ -35,5 +38,11 @@ Three sources, all read at the depth recorded in `notes/gather/GATHER_2246.md` T
 * `F2246-72`: MQQ public key ≈ `n²/2` coefficients (≈12,880 at `n = 160`) over `GF(2)`, against 16
   coefficients over `F_83` for a bidegree-(3,3) rule and 3 free coefficients for bidegree (2,2). These are
   different currencies; no bound crosses.
+* `F2246-73`: at prime order every nonidentity element of `Z₈₃` generates the whole group, so the trade
+  construction's condition (G2) (`|⟨a⟩∩⟨b⟩| = 1`) fails for every triple — the construction is empty at 83,
+  and the cyclic table is intercalate-free, so its smallest trade exceeds 4 and any competitor is ≥ 480
+  cells away (F2246-46).
+* `F2246-75`: `f(83,1) = ⌊83/2⌋ + 1 = 42`; the square's own 83 rows cover at radius 82, so a one-square rule
+  is a covering code of about twice the minimum size, and 27 moves are provably insufficient.
 
 No solver, simulation, statistic, fit or render was run. No Eye input file was read, hashed or searched.

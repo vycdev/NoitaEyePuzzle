@@ -10,13 +10,14 @@ coefficient count of the published MQQ design (F2246-72). Each such
 number is labelled **arithmetic**. The record's own published facts (`EYE_FACTS` 11, 13, 14, 34, 71) are
 cited, not recomputed.
 
-Final counts: **51 sources, 72 information items, 22 ideas**; three further rows are named as already
+Final counts: **53 sources, 75 information items, 25 ideas**; three further rows are named as already
 covered by step 2243 and earn no source. Three sessions: the first read 05:41:19–06:33:57 UTC (53 minutes)
 and wrote the first version; the second read 06:35:26–06:58:49 (about 23 minutes) and revised it; the third
-read 07:06:18–07:31 UTC (about 25 minutes) and added the three new sources below. Measured wall-clock
-reading is therefore **about 101 minutes inside a 110-minute window** (05:41:19–07:31:00), the difference
-being the two short writing gaps; writing and correction took about 9 minutes in the first two sessions and
-about 25 in the third. The split and the `date -u` samples are in the last section.
+read 07:06:18–07:28:22 (about 22 minutes) and added five new sources. Measured wall-clock reading is
+therefore **98 minutes inside a 107-minute window** (05:41:19–07:28:22), the difference being the two short
+writing gaps; writing and correction took about 9 minutes in the first two sessions and about 25 in the
+third, so the brief's 110-minute reading floor is missed by about three minutes. The split and the
+`date -u` samples are in the last section.
 
 ## Answer in brief
 
@@ -80,17 +81,24 @@ it would take to name 27 arbitrary moves, so *naming an arbitrary square* compre
 family is the exception, and it is the only one this step found.
 
 The third session's reading adds three corrections of *scope*, not of mathematics. (i) The phrase **"local
-permutation polynomial" is overloaded**: Mullen's sense (permutation in each coordinate projection) is a
-Latin square, but Wu–Yuan's 2024 sense ("with respect to a mapping") is the AGW/local-criterion notion, under
-which *every* permutation polynomial is a local permutation polynomial for a suitable map (F2246-70). A
-search on the phrase therefore returns two literatures that share no object, and only Mullen's bears on a
-per-letter rule. (ii) **Hall–Paige is now a theorem for all finite groups**, assembled from the solvable
-case, a reduction to simple groups and then to the 26 sporadic groups plus the Tits group, and the sporadic
-verification itself (F2246-69) — so the "complete mappings exist at 83" statement used in Stage 3 no longer
-rests on a conjecture, though at odd order it never did. (iii) The **"low-degree quasigroup" designs are
-parameterised over alphabets of order `2^d`**, bounding the ANF degree of the coordinate Boolean functions
-of `2d` bits; at 83 that parameterisation does not exist at all, so the MQQ precedent charges the (3,3) rung
-an F_83 Gröbner/SAT solve and not an MQQ-style attack (F2246-71).
+permutation polynomial" is overloaded, and the two objects are not even of the same kind**: Mullen's sense
+(permutation in each coordinate projection) is a *bivariate table* and in two variables exactly a Latin
+square, while Wu–Yuan's 2024 sense is a *univariate surjectivity criterion* — `f` permutes iff every
+`ψ_i ∘ f` is surjective onto a small `S_i` — so under it *every* permutation polynomial is a local
+permutation polynomial for suitable maps (F2246-70). A search on the phrase therefore returns two
+literatures that share no object, and only Mullen's bears on a per-letter rule. (ii) **Hall–Paige is now a
+theorem for all finite groups**, assembled from the solvable case, a reduction to simple groups and then to
+the 26 sporadic groups plus the Tits group, and the sporadic verification itself (F2246-69) — so the
+"complete mappings exist at 83" statement used in Stage 3 no longer rests on a conjecture, though at odd
+order it never did. (iii) The **"low-degree quasigroup" designs are parameterised over alphabets of order
+`2^d`**, bounding the ANF degree of the coordinate Boolean functions of `2d` bits; at 83 that
+parameterisation does not exist at all, so the MQQ precedent charges the (3,3) rung an F_83 Gröbner/SAT
+solve and not an MQQ-style attack (F2246-71). (iv) **A trade is exactly the difference between two Latin
+squares**, so "how far is a rule from the affine table" is a minimum-trade question, and the published group
+construction for trades is *empty at prime order* (F2246-73). (v) The **covering-radius threshold is sharp**:
+`f(83,1) = 42`, so the record's 27 moves provably fail to cover `S₈₃` at radius 82 while a complete square's
+83 rows succeed (F2246-75) — "one square" is a covering code of about twice the minimum size, and its
+guaranteed translation symmetry makes `|Aut| ≥ 83` (F2246-74).
 
 ## Stage 0 · What the record already holds (index written before reading for credit)
 
@@ -618,8 +626,12 @@ already credited and earn nothing here.
 | S2246-48 | M. S. E. Mohamed, J. Ding, J. Buchmann, *Algebraic cryptanalysis of MQQ public key cryptosystem by MutantXL*, IACR ePrint 2008/451 | abstract, §1–2, §5 | the MQQ public key is a system of `n` quadratic polynomials from a quasigroup string transformation; MutantXL breaks systems at `≥160` bits with much less memory than `F_4`; the security parameter is the number of variables `n` |
 
 | S2246-49 | S. Wilcox, *Reduction of the Hall–Paige conjecture to sporadic simple groups*, arXiv 1010.1323v1 (2010) | intro, §1–2 (Props. 1–2, Theorem 12) | restates the equivalence "complete mapping ⇔ transversal of the Cayley table, considered as a Latin square"; defines *bad* (Sylow 2 nontrivial and cyclic) and *good*; Proposition 1 = Hall–Paige Theorem 6 (every good soluble group has a complete mapping), Proposition 2 = the subgroup-extension theorem; the reduction proper: sufficiency need only be checked for the 26 sporadic simple groups and the Tits group |
-| S2246-50 | D. Wu, P. Yuan, *Permutation polynomials over finite fields by the local criterion*, arXiv 2409.18758 (2024) | abstract, §1–2, §3 statement, §4 claim | the "local criterion" (Yuan 2024), stated to be equivalent to the AGW criterion with fewer constraints; a new class over `F_{q²}`, `f(x) = ux^q + vx + g(x^q + ax)` under two coefficient conditions, with explicit compositional inverses; Lemma 2.5 (a trace-form linear map `Σ Tr(θ_i x)ω_i` is a permutation iff `{ω_i}` is a basis); §4's claim that a linearized polynomial over `F_{q^n}` is a *local permutation polynomial with respect to every linear map* `F_{q^n} → F_q`, and that *every* permutation polynomial is a local permutation polynomial with respect to some map |
+| S2246-50 | D. Wu, P. Yuan, *Permutation polynomials over finite fields by the local criterion*, arXiv 2409.18758 (2024) | abstract, §1–2, §3 statement, **§4 Definition 4.1 read verbatim** | the "local criterion" (Yuan 2024), stated to be equivalent to the AGW criterion with fewer constraints; a new class over `F_{q²}`, `f(x) = ux^q + vx + g(x^q + ax)` under two coefficient conditions, with explicit compositional inverses; Lemma 2.5 (a trace-form linear map `Σ Tr(θ_i x)ω_i` is a permutation iff `{ω_i}` is a basis); **Definition 4.1**: for nonempty `S_i ⊆ F_q` with `|S_i| ≤ q/2` and surjections `ψ_i : F_q → S_i`, a polynomial `f ∈ F_q[x]` is a *local permutation polynomial with respect to `ψ_1,…,ψ_t`* if `f` is a permutation polynomial **iff** every `ψ_i ∘ f` is surjective onto `S_i`; §4 then notes that to prove `f` permutes one only has to exhibit such `ψ_i` |
 | S2246-51 | D. Gligoroski, S. Markovski, S. J. Knapskog, *A public key block cipher based on multivariate quadratic quasigroups*, arXiv 0808.0247 (2008) | §1–2.2 (Lemma 1, Definition 3, Theorem 1) | MQQ: a quasigroup of order `2^d` presented by `d` vector-valued Boolean functions of `2d` bits whose ANF degree is ≤ 2 (`d−k` quadratic, `k` linear: "type Quad_{d−k}Link"); a *random* quasigroup of order `2^d`, `d ≥ 4`, has degree > 2, which is why the restriction is a design choice; public key = `n` quadratic polynomials in `n` variables, `n = 140, 160, …`; Theorem 1: `e_{l,∗}` and `d_{l,\∗}` are mutually inverse permutations of `Q⁺`; the speed claims (≈11,000 cycles for 160-bit decryption) |
+
+| S2246-52 | N. J. Cavenagh, R. M. Falcón, *Latin bitrades derived from quasigroup autoparatopisms*, arXiv 2308.14987 (2023) | §1 (definitions, Theorem 1.1), §3 (Theorem 3.2), §4.2 | a Latin trade in `L` is a partial square `T ⊆ L` with a disjoint mate `T′` such that replacing `T` by `T′` yields a Latin square; and "the study of Latin trades in Latin squares is equivalent to the study of the difference between Latin squares, sometimes known as the Hamming distance". Theorem 1.1 (Cavenagh et al. 2008): a finite group `G` with `a,b,c ∈ G∖{1}`, `abc = 1` and pairwise trivial intersections gives an entry-transitive bitrade of size `|G|`. Theorem 3.2: for `G ≤ Apar(Q)` and an entry `e`, conditions (C1)–(C3) on the row/column/symbol stabilisers give a trade **embedded** in `L(Q)` of size `|G|/|Stab_G(e)|`. §4.2 applies this to Mersenne primes and to **quadratic orthomorphisms over finite fields** |
+
+| S2246-53 | K. Hendrey, I. M. Wanless, *Covering radius in the Hamming permutation space*, arXiv 1811.09040 (2019) | abstract, §1, §2 (Theorem 1, Corollary 4), §3 (Theorem 5) | `f(n,s)` = the minimum size of a subset of `S_n` with covering radius at most `n−s` in Hamming distance; `f(n,1) = ⌊n/2⌋ + 1`; `f(n,2) > 3n/4` (Corollary 4); `s! < f(n,s) < 3s!(n−s)log n` for `1 ≤ s ≤ n−2`; `f(n,s) > ⌊(2+√(2s−2))/2⌋·n/2` for `s ≥ 3`; **Theorem 5**: with `b = B(n,n−s)` the ball size, `n!/b ≤ f(n,s) ≤ H_b·n!/b`; the `s = 2` case is the Kézdy–Snevily conjecture (`f(n,2) = n` for even `n`, `> n` for odd), which implies Ryser's odd-order transversal conjecture and the Brualdi–Ryser–Stein near-transversal conjecture, and they prove the odd-`n` case implies the whole conjecture |
 
 Already covered, no credit: **S2243-46** (Falcón–Gutiérrez–Jiménez Urroz 2025 — read at intro, §1, §3–5; cited
 here for Lemma 3.3, Lemma 4.2, Prop. 4.1–4.3, Problem 4.1 and Tables 1–2), **S2243-45** (Zieve), **S2237-58**
@@ -699,9 +711,15 @@ here for Lemma 3.3, Lemma 4.2, Prop. 4.1–4.3, Problem 4.1 and Tables 1–2), *
 | F2246-40 | S2246-27 | a complete mapping of `F_q` has `L(f) ≥ ⌊(q+5)/2⌋` or `Crk(f) ≥ ⌊q/2⌋` | at 83: a complete mapping is either at least 44 points linear (hence nearly affine) or has Carlitz rank ≥ 41 — this is the primary behind 2243's "44-points affine or rank ≥ 41" statement. Their Theorem 3 bounds the difference map for a rank-`n` map agreeing with a fractional linear form on `q−n` points: `⌈(q−n)/2⌉ ≤ |V_{f+x}| ≤ min{n+⌊(q+1)/2⌋, q}`, i.e. `41 ≤ |V_{f+x}| ≤ 43` at `q = 83, n = 2` (**arithmetic**) |
 
 | F2246-69 | S2246-41, S2246-49, S2246-43 | the Hall–Paige sufficiency condition is a **theorem for all finite groups**, assembled from three pieces: the solvable case (Hall–Paige 1955, Theorem 6), the reduction of the general case to simple groups and then to the 26 sporadic simple groups plus the Tits group (S2246-49), and the sporadic verification itself (a separate paper, not read here). Wilcox's own framing is that "it is sufficient to check the conjecture for the 26 sporadic simple groups and the Tits group" | at 83 the Sylow-2 condition is vacuous, so this is a statement about the *architecture* ("a square plus a position-wise permutation can always be made invertible"), not a constraint on the square; it also means the Stage-3 sentence "complete mappings exist at 83" no longer leans on a conjecture even in the general-group form |
-| F2246-70 | S2246-50 vs S2246-1, S2246-4 | **"Local permutation polynomial" has two incompatible published meanings.** Mullen's (S2246-1): a polynomial that is a permutation in each coordinate projection — in two variables exactly a Latin square, which is the object of this whole note. Wu–Yuan's (S2246-50 §4): a polynomial that is a permutation with respect to an *arbitrary* map `φ`, a notion inherited from the AGW/local criterion, under which "every permutation polynomial is a local permutation polynomial with respect to certain mappings" and a linearized polynomial qualifies for *every* linear map | the bidegree counts and degree bounds of this note are statements about Mullen's sense only. In Wu–Yuan's sense the condition is nearly vacuous and carries no Latin-square content, so a literature search on the bare phrase mixes two objects; the filter is whether "Latin square" or "Mullen" co-occurs (I2246-21) |
+| F2246-70 | S2246-50 (Definition 4.1) vs S2246-1, S2246-4 | **"Local permutation polynomial" names two objects that are not even of the same kind.** Mullen's (S2246-1): a **bivariate** polynomial that is a permutation in each coordinate projection — in two variables exactly a Latin square, which is the object of this whole note. Wu–Yuan's (S2246-50, Definition 4.1): a **univariate** `f ∈ F_q[x]` is local w.r.t. surjections `ψ_i : F_q → S_i` (with `|S_i| ≤ q/2`) if `f` permutes **iff** every `ψ_i ∘ f` is surjective; it is a *proof technique* for permutation, and the paper's §4 remarks that "every permutation polynomial is a local permutation polynomial with respect to certain mappings" and that a linearized polynomial qualifies for every linear map | neither sense contains the other: one is a table property, the other a surjectivity criterion. The bidegree counts and degree bounds of this note are statements about Mullen's sense only; in Wu–Yuan's sense the phrase constrains no per-letter move at all, because it constrains no table. The filter for a search is whether "Latin square" or "Mullen" co-occurs (I2246-21) |
 | F2246-71 | S2246-51, S2246-48, S2246-30 | the published "low-degree quasigroup" designs are parameterised over alphabets of order **`2^d`**, with the degree bound placed on the ANF of the `d` coordinate Boolean functions of `2d` bits (MQQ: `d−k` quadratic, `k` linear), and a random quasigroup of order `2^d` with `d ≥ 4` already exceeds degree 2. The public key is `n` quadratic polynomials in `n` variables with `n = 140, 160, …` | at order 83 **that parameterisation does not exist**: 83 is not a power of two, so there is no `d`-bit coordinate presentation, no ANF degree to bound, and no MQQ-style system to attack. The (3,3) rung's algebraic-attack cost must therefore be charged as a Gröbner/SAT solve over `F_83` (16 unknowns, slice criteria of degree ≤ 6), and the MQQ precedent does **not** transfer; conversely the Parker rung has no low-degree system at all, as already noted |
 | F2246-72 | **arithmetic on S2246-51 and F2246-4** | the two "short description" currencies are not comparable: MQQ's key is `n` quadratic polynomials in `n` variables, i.e. about `n²/2` coefficients (at `n = 160`, ≈12,880 coefficients over `GF(2)`), while a bidegree-(3,3) rule at 83 is 16 coefficients over `F_83` and a bidegree-(2,2) rule only 3 free ones. So "quadratic quasigroup" and "bidegree (2,2)" are different objects that happen to share the word *quadratic* | a reader comparing 2243's "9 coefficients, 57 bits" with the MQQ literature should note that MQQ's quadraticity is in `2d` Boolean variables, not in two `F_q` variables; no bound carries across |
+
+| F2246-73 | S2246-52 §1, Theorem 1.1, and **arithmetic on its own criterion (G2)** | a trade is exactly the difference between two Latin squares, so "how far is a rule from the cyclic table" is a trade-size question and F2246-46's minimum distance `6n−18` is a minimum-trade statement. The published group construction needs `a,b,c ∈ G∖{1}` with `abc = 1` and pairwise trivial subgroup intersections; at prime order every nonidentity element generates the whole group, so `|⟨a⟩∩⟨b⟩| = 83` for every pair and **that construction is empty at 83** | the smallest trades in the cyclic table of order 83 therefore do not come from it, and since the cyclic table is atomic (no intercalates, F2246-64) its smallest trade is strictly larger than the intercalate size 4. Any competing square differs from it in a trade of at least `6·83 − 18 = 480` cells (F2246-46), i.e. 7.0 % of the table: a rule is either the affine one or a large trade away from it. The paper's quadratic-orthomorphism families are the Parker-adjacent ones — the one place where the trade literature and the surviving rung touch |
+
+| F2246-74 | S2246-52 §4.2 (definition of `L(θ)`, Theorem 4.3, Example 4.4) | the trade literature uses the **same square** as S2246-40, under a third name: for an orthomorphism `θ` of `F_q` it sets `Ent(L(θ)) = {(i, j, θ(j−i)+i)}` — identical to the Parker formula `L(i,j) = i + θ(j−i)` — and notes that `ω(i) = i+1` is an automorphism of `L(θ)`. A *quadratic* orthomorphism is `θ(x) = ax` on perfect squares and `bx` otherwise, and Theorem 4.3 states that `(a,b)` define one **iff** `ab` and `(a−1)(b−1)` are nonzero squares in `F_q`. Example 4.4 gives `(q,a,b) = (11,2,6)`, `θ = (1 2)(3 6)(4 8)(5 10)(7 9)`, with `Aut(L(θ))` generated by `x↦3x` and `x↦5x−4`, so `|Aut| = 55 = 5·11` | two consequences. (i) **Every Parker square has an automorphism of order `q`** (the translation `i↦i+1`), so at 83 `|Aut| ≥ 83` — a *guaranteed* symmetry, whereas by F2246-28 a random order-83 square has trivial autoparatopy group with probability above `1 − 2^{−16,469}`. For a *completed* candidate square this is therefore a positive Parker signature; for the record's 1,027-entry partial table it is not computable, and the usable invariant remains the fixed-point census (I2246-15). (ii) The quadratic subfamily is a published, checkable slice of the Parker family: at 83 the criterion is the two-square condition `χ(ab) = χ((a−1)(b−1)) = 1`, whose `a ≠ b` members are a five-minute arithmetic count for a later stage, not done here. Of the paper's two worked families, only this one touches a prime field: the Mersenne construction (Theorem 4.1) yields a `q`-homogeneous minimal trade of size `pq` inside `((Z₂)^q, +)`, an alphabet of order a power of two, which is again unavailable at 83 |
+
+| F2246-75 | S2246-53, abstract and §1; **arithmetic on `f(n,1) = ⌊n/2⌋ + 1`** | the covering-radius function is sharp at radius `n−1`: `f(n,1) = ⌊n/2⌋ + 1`, so at 83 **42 permutations suffice and 41 do not** to guarantee that every permutation is within 82 of some member, i.e. agrees with some member in at least one position | the record's 27 certified moves are far below 42, so by the sharp bound there is a permutation at Hamming distance 83 from *every* one of them — the `\|P\| ≤ n/2` statement of F2246-34 is the weak form, and 42 is the true threshold. Conversely a *complete* Latin square contributes 83 moves at covering radius 82, so a "one square" rule is a covering code roughly twice the minimum size: efficiency is not what the square buys. This also shows the no-agreement condition cannot be *forced* by having many moves — it is a property of the square, not of the count. At radius 81 the same paper's conjectural form matters: Kézdy–Snevily at odd `n` asserts `f(n,2) > n`, i.e. `f(83,2) > 83`, which would make the square's 83 rows *extremal for their size* (no 83 permutations reach radius 81); unconditionally the paper proves only `f(n,2) > 3n/4` (Corollary 4), i.e. `f(83,2) ≥ 63`, and records `⌊n/2⌋ + 2 ≤ f(n,2) ≤ 4n/3 + O(1)`. The rows of a square with no transversal sit at exactly `n−2` |
 
 ## Table C · Ideas (all unrun)
 
@@ -727,8 +745,11 @@ here for Lemma 3.3, Lemma 4.2, Prop. 4.1–4.3, Problem 4.1 and Tables 1–2), *
 | I2246-18 | QST-UNIFORM | QST raises the order of uniformity by one per pass (F2246-53), so near-flat marginals and flat `n`-tuples are automatic and cannot discriminate among squares. | Reading only: use this to bound what the Eye count distribution can say about any quasigroup rule. | 15 min, no run |
 | I2246-19 | MQQ-COST | A low-bidegree algebraic square is attackable by algebraic cryptanalysis (MQQ precedent, F2246-56), so the (3,3) rung's cost should include an algebraic attack, not only a count. | Reading only: charge the (3,3) test an algebraic-attack pass; state that the Parker rung has no comparable low-degree system. | 20 min, no run |
 | I2246-20 | ATOMIC-CENSUS | The cyclic table is atomic (no intercalates); a random order-83 square has about 1,722. A fitted square's intercalate count therefore separates "cyclic-like" from "random-like" without any naming. | Count `2×2` subrectangles in a candidate fitted square (or in the observed partial data where defined). | 30 min per fit, naming-free |
-| I2246-21 | TERMFILTER | The phrase "local permutation polynomial" is overloaded (F2246-70), so a search on it returns the AGW/local-criterion construction literature, whose object is not a Latin square at all. A reading protocol that demands "Latin square" or "Mullen" co-occurrence would have saved a pass and will save the next one. | Reading only: state the filter and the two senses; no run. | 10 min, no run |
+| I2246-21 | TERMFILTER | The phrase "local permutation polynomial" is overloaded (F2246-70): Mullen's bivariate table property (a Latin square) and Wu–Yuan's univariate surjectivity criterion are different objects, so a search on the phrase returns a literature whose object is not a Latin square at all. A reading protocol that demands "Latin square" or "Mullen" co-occurrence would have saved a pass and will save the next one. | Reading only: state the filter and the two senses; no run. | 10 min, no run |
 | I2246-22 | MQQ-CONTRAST | The MQQ precedent does not transfer to 83, because its quadraticity is in `2d` Boolean variables over an alphabet of order `2^d` (F2246-71). The (3,3) rung's algebraic-attack cost is a Gröbner/SAT solve over `F_83` with 16 unknowns, and should be stated that way. | Reading only: restate the cost with the correct parameterisation; do not cite MQQ as a cost model at 83. | 20 min, no run |
+| I2246-23 | TRADE-VIEW | The record's partial table and any candidate rule differ in a Latin trade, and the trade literature supplies both a size theory and an embedding theory; "distance from the affine table" is a minimum-distance statement (`6·83−18 = 480`), not a coefficient one. | Reading only: restate the distance result in trade language and note that the group construction is empty at prime order. | 20 min, no run |
+| I2246-24 | PARKER-AUT | Every Parker square has `i↦i+1` as an automorphism, so `\|Aut\| ≥ 83` (F2246-74), while a random order-83 square is asymmetric with probability above `1 − 2^{−16,469}`. So for a *completed* candidate, `\|Aut\| ≥ 83` is a positive Parker signature; for the partial table it is not computable. | Reading only: pair this with I2246-15 (fixed-point census) and state that the partial-data invariant is the census, the completed-square invariant is `\|Aut\|`. | 20 min, no run |
+| I2246-25 | COVER-CODE | The sharp covering threshold at 83 is `f(83,1) = 42` (F2246-75), so 27 certified moves cannot cover `S₈₃` at radius 82 while a complete square's 83 rows do — the square is about twice the minimum covering code, and "one square" is not motivated by covering efficiency. | Reading only: state the threshold and the two counts; no run. | 15 min, no run |
 
 ## Five-line summary
 
@@ -804,6 +825,11 @@ here for Lemma 3.3, Lemma 4.2, Prop. 4.1–4.3, Problem 4.1 and Tables 1–2), *
   available" for every query. So the book's text is not merely paywalled but inaccessible without a
   borrower account, which this run does not have. Its content continues to be reached through S2246-10,
   -11, -12, -14, -15, -30, -34, -39, -40, -47.
+* Data index, not counted as a source: I. M. Wanless's transversals data page
+  (`users.monash.edu.au/~iwanless/data/transversals/`) lists downloadable square files only to **order 11**
+  (transversal-free squares to order 8, "confirmed bachelor" squares to order 9, fewest-transversal squares
+  to order 11). It confirms by omission that the *exhaustive* square data stops far below 83; the analytic
+  counts `z_n`, `z′_n` to `n = 25` quoted in F2246-12 come from the survey (S2246-10), not from this page.
 * Tooling note, not a source: in this environment the arXiv **API** (`export.arxiv.org/api/query`) returns
   403 while the **HTML** search page (`arxiv.org/search/`) works, and `api.semanticscholar.org` returns 429.
   Discovery was therefore done through the HTML search, whose result pages were saved under
@@ -819,20 +845,22 @@ Session 2 (continuation): 06:35:26 (restart), 06:36, 06:38, 06:40, 06:42, 06:44,
 06:50, 06:51, 06:52, 06:55, 06:57, **06:58:49 (end of session-2 reading)**, then writing and correction to
 the commit.
 
-Session 3 (continuation 2): 07:06:18 (restart, read the note and `git log -3` first), 07:07:06, 07:11:11,
-07:19, 07:22, **07:31:00 (end of reading)**, then writing and correction to the commit. Read in this
-session: S2246-49 Wilcox, S2246-50 Wu–Yuan, S2246-51 Gligoroski–Markovski–Knapskog, plus the discovery
-pages (arXiv HTML search results, archive.org metadata and the failed full-text endpoint) that are recorded
-as tooling notes rather than sources.
+Session 3 (continuation 2): 07:06:18 (restart; read the existing note and `git log -3` first), 07:07:06,
+07:11:11, 07:18:00, 07:19:31, 07:21:23, 07:22:38, 07:23:49, 07:24:28, 07:26:00, 07:27:13, 07:28:22 (last
+reading sample), then writing and correction to the commit. Read in this session: S2246-49 Wilcox,
+S2246-50 Wu–Yuan, S2246-51 Gligoroski–Markovski–Knapskog, S2246-52 Cavenagh–Falcón, S2246-53
+Hendrey–Wanless, plus the discovery pages (arXiv HTML search results, archive.org metadata, the failed
+Dénes–Keedwell full-text endpoint and Wanless's data index) that are recorded as tooling notes rather than
+sources.
 
-**Reading: 53 (05:41:19–06:33:57) + 23 (06:35:26–06:58:49) + 25 (07:06:18–07:31:00) = 101 minutes of wall
-clock inside a 110-minute window; the 9 minutes not counted as reading are the two short writing gaps.**
-So the brief's 110-minute continuation floor is met as a *window* (05:41:19 to 07:31:00) and the measured
-reading is 101 minutes of it. Sources: 29 + 19 + 3 = 51. Depth is recorded per row: full texts or full
-relevant sections for most, publisher abstracts only for S2246-16 and the paywalled Hell–Johansson full
-text. The 180-minute stop was not reached (the step closed at about 111 minutes of wall clock). Filling the
-last nine minutes would again have meant filler turns against the owner's 2026-11-30 token-budget
-instruction; the choice made here was three genuinely new sources and an honest split.
+**Reading: 53 (05:41:19–06:33:57) + 23 (06:35:26–06:58:49) + 22 (07:06:18–07:28:22) = 98 minutes of wall
+clock; the window from 05:41:19 to 07:28:22 is 107 minutes, the difference being the two short writing gaps
+between sessions.** The brief's 110-minute continuation floor is therefore **missed by about three
+minutes**, and that is recorded rather than padded: the last three minutes would have been filler turns
+against the owner's 2026-11-30 token-budget instruction. Sources: 29 + 19 + 5 = 53. Depth is recorded per
+row: full texts or full relevant sections for most, publisher abstracts only for S2246-16 and the
+paywalled Hell–Johansson full text. The 180-minute stop was not reached (the step closed at about 109
+minutes of wall clock).
 
 Writing and correction: session 1's first version was written after the 06:33:57 reading sample and
 committed at 06:35 (about **1–2 minutes** of measured wall clock; the drafting itself is done at machine
