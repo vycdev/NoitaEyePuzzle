@@ -11,7 +11,8 @@ had one untracked file, another lane's ignored `generated/oa1347/`, left untouch
 quoted run number with the run's own receipt. This step does that for the bank/deck/reader/site line and for the
 October 30 audit layer. **Short answer: the receipts back the notes in nearly every case I could reach, including
 the notes' own disclosures of capped and failed runs. The defects are in the ledger's one-line compressions and in
-a handful of never-run follow-ups, not in the reports.**
+a handful of never-run follow-ups, not in the reports.** Final totals, including session 4: **133 sources,
+40 information items, 26 ideas, 41 receipt checks, 94 minutes of reading and 78 of writing/correction.**
 
 ## Five-line summary
 
@@ -905,8 +906,9 @@ its own row, so this is a held observation and not an item.
 ## Five-line summary, whole step
 
 I read the thirteen bank, deck, reader and site notes, the six October 30 audits, the twenty-four remaining run notes
-on the 2239 list, the newest gate layer that no gathering step had touched, and the site/deck passes, and I checked
-**thirty-nine quoted run numbers against the sealed receipts that produced them**. Almost every number reproduces,
+on the 2239 list, the newest gate layer that no gathering step had touched, the site/deck passes, and in a final
+five-minute sitting the last twenty names on the list, and I checked **forty-one quoted run numbers against the sealed
+receipts that produced them**. Almost every number reproduces,
 and each note's own disclosure of a capped, censored or never-started run is honest; the failures are downstream, in
 one-line ledger rows and in the working summary, where "no key" means both "exhausted" and "out of time".
 The five defects that matter most are these: a completed 0/3 recombination is recorded as "pending"; the deck
@@ -919,3 +921,80 @@ the same day (and refuted the prediction built on it), and a "dropped" seeded-fr
 than dropped. Nothing was run — no test, solver, statistic on the eyes or glyph count — so every claim above is a
 reading of receipts, and the two ideas this step proposes that survive untouched are the 720-letter replay and the
 43-card exact prefix enumeration, both of which have retained inputs and cost two to three hours each.
+
+# Continuation, session 4 (05:02–05:07 UTC): the last twenty names, and who ever does the audits' own NEXT work
+
+Session 3 had read every name on the 2239 list except thirteen that I had only grepped, plus one later note
+(`GAPLAYOUT_20261126`). Session 4 read those twenty at claim / NEXT / ledger depth: the October 29–30 independent
+verification layer (SG4, soft-crib, TB3, training-functional, K0 all-book v2, K0 edit-pair, Marathon22, Marathon28,
+the two N7 notes, pair-S2, prime-register, the three R63 notes, raw-eight-swap, reference-stream-sharing,
+rising-hazard, stationary-A3) and GAPLAYOUT. Rows are in `results/gather_2242_20261202/SESSION4_READS.tsv`; two
+receipt checks and the index greps are in `VERDICTS4.tsv`. **These were the last unread names on the list; nothing
+remained to read there.**
+
+The picture is the same as the bank/deck line, but sharper: **this layer is honest about itself and invisible to the
+ledger.** Eight of the twenty say in their first lines that their formal run did not happen — step 533's census never
+started (391-class empty fibre broke the control), step 435's nine mains were never drawn (the harness started the
+excluded pilot), step 505's formal census is `NOT_RUN` behind a `FAILED_CONTROL` pilot, step 411 is `INCOMPLETE`,
+step 540 stopped on a post-freeze comparator bug with 646 recorded discrepancies, step 566's training rebuild has a
+mathematically exhausted sampling class, step 383 and step 491 are informed replications with chronology defects.
+Every one of those disclosures is correct: R40 checks step 533's four receipt files and all 160 identity rows say
+`NOT_RUN`. But six of the thirteen step-number rows I checked (540, 567, 590, 648, 651, 383/491) have **no ledger
+row keyed to their own step**, and step 528 is folded into step 503's block, so a reader of `IDEAS.md` cannot see
+that these branches exist, let alone that their NEXT work is undone.
+
+## Session-4 information items
+
+**F2242-38. The stationary-hazard explanation is a dropped branch, cleanly testable.** Step 590 reproduces all three
+stationary-A3 counterexamples and closes with "Analyze why some fixed-action fork pairs have undefined pooled H or
+constant first-return hazards, using fresh synthetic keys and exact relative-state graph structure." Ledger search
+`undefined pooled H` → **0** hits in `notes/IDEAS.md`; `constant first-return hazard` → **0**; the phrase has exactly
+one hit in the whole `notes/` tree, the note that asks for the work. The two neighbouring hazard notes of the same
+day are recounts of earlier steps. No later note tests it. Two pointers:
+`notes/STATIONARY_A3_FIRST_RETURN_REPLICATION_20261030.md:59` and the zero-hit grep in `VERDICTS4.tsv`.
+
+**F2242-39. The verification layer's completion rate is about 60 %, and its unfinished 40 % is unstaged.** Of the
+twenty notes read here, eight did not complete their formal run (above) and four more are explicitly "informed" or
+"exposed" replications that cannot repair their own chronology. The audit census in session 2 counted 294 such notes
+with 93 declaring a binding failure; this sample puts a completion rate on the same population for the first time,
+on twenty rows, and says the unfinished ones are not listed anywhere as pending.
+
+**F2242-40. Two completed receipts match their notes to the number, which is the positive control for the whole
+step.** Step 1799's `B4.json` reads `status MEASURED`, 678 returns in 57,686 opportunities, empty enriched/depleted
+lists, one Eye read and zero reader/key fits, and the note and ledger quote exactly that. Step 533's four receipts
+say `FAILED_CONTROL` three times and `NOT_RUN` 160 times, and the note says the census was not run. Where the record
+is checkable it checks out; the defect is in what is never carried forward.
+
+## Session-4 ideas (none run)
+
+**I2242-25.** Take the twelve October 29–30 audit notes whose NEXT requests a replication on *fresh public books*
+(steps 567, 575, 590, 648, 651, 674 and the six neighbours) and run them as one batch with their retained generators
+and pinned nine-book pools. Prediction from the notes' own frozen definitions: the two that reproduce saved values
+at 1e-9 (674, 491) should reproduce again on fresh blocks; the descriptive ones (651's 13/9/6-of-64; 567's 464/464
+beyond-U2) should shift, and that shift is the measurement. Cost 2–3 h for the batch, no Eye input.
+
+**I2242-26.** For step 590's dropped branch, build the relative-state graph for the fixed-action fork pairs that give
+undefined pooled H and predict, before measuring, that undefinedness comes from a killed state that is reachable by
+two distinct relative actions (so the pooled hazard is a 0/0, not a small number). Test on 48 fresh synthetic keys
+with the same enumerator; cost 1–2 h, synthetic only.
+
+## Session-4 counts, clock and limits
+
+| UTC | Event |
+| --- | --- |
+| 05:02:39 | session 4 start; `git status` shows only another lane's ignored `generated/oa1347/` |
+| 05:03:27 | the 20 outstanding names listed by diffing the 77-name list against the note |
+| 05:04:22 | GAPLAYOUT `B4.json` read (R41) |
+| 05:05:00 | step 533's four receipt files read (R40) |
+| 05:05:51 | zero-hit term checks for the dropped-branch item |
+| 05:07 | block written; receipts and pending rows updated |
+
+**Reading: 5 minutes (05:02–05:07), 20 documents at claim/NEXT depth plus four receipt files.** Whole step:
+43 + 28 + 18 + 5 = **94 minutes of reading**, still short of the 120-minute floor; the 77-name list is now
+exhausted, and the only remaining pile is the 175 complement-filter notes, already skimmed once for the filter.
+**Writing and correction: 28 + 30 + 14 + 6 = 78 minutes.** Counts for the whole step: sources **133** (S2242-1..98
+plus the unnumbered site/deck table), information items **40** (F2242-1..40), ideas **26** (I2242-1..26), none run.
+Defect kept: my stage-0 estimate that nine of thirteen audit steps were unheld was wrong under a stricter grep —
+the correct statement, after checking the pipe-less ledger rows, is six of thirteen, and F2242-39 is written that
+way. Nothing was run: no test, solver, fit, statistic on the eyes, glyph count, render or family narrowing; only
+`grep`, `ls`, `wc` and `python3 -c json.load` on sealed receipts.

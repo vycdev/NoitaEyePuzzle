@@ -1,0 +1,40 @@
+# Session-4 receipt checks (R40–R41), plus the stage-0-style index for the twenty new names
+# Run 2026-12-02 05:03–05:05 UTC. Scalar reads only; no test, fit or statistic on the eyes.
+
+R40  step 533  note N7_SHORT_AMBIGUITY_INDEPENDENT_CENSUS_20261030
+     claim in note: "FAILED_CONTROL; saved-input census not run"; empty fibre fixture actually had 391 classes
+     receipt: results/n7_short_ambiguity_independent_census_20261030/
+       CONTROL.json          status FAILED_CONTROL, first_failure fixture "empty", start 2026-10-30T06:27:17Z
+       CONTINUATION.json     verdict FAILED_CONTROL, 06:30:06 -> 06:33:47
+       CONTINUATION_2.json   status FAILED_CONTROL, 06:34:33 -> 06:36:29
+       IDENTITIES.json       every row "status": "NOT_RUN"
+     verdict: COMPLETE as a failed control; the note's wording is exactly what the receipt says.
+     The note does not overclaim. This is the cleanest "never started, and says so" case in the layer.
+
+R41  step 1799  note GAPLAYOUT_20261126
+     quote in note: "improved only one of six fresh 840-letter bank ranks", "no enriched or depleted residues"
+     receipt: results/gaplayout_1799_20261126/B4.json
+       status MEASURED; total_returns 678; opportunities 57,686;
+       consistently_enriched [] ; consistently_depleted [] ; eye_raw_reads 1 ; reader_or_key_fits 0
+       utc 2026-11-26T00:44:04.235+00:00 ; elapsed 982.231 s
+     ledger: notes/IDEAS.md:5496-5498 quotes the same three rows (25 lists verified, one of six improved,
+       678 returns in 57,686 pairs).
+     verdict: COMPLETE and matched; note, receipt and ledger agree on every number I read.
+
+# Index greps for the twenty names (literal, notes/IDEAS.md, counts):
+#   SG4 9 | soft crib 1 | TB3 169 | complete-action 6 | K0_EDIT_PAIR 0 | edit-pair 1
+#   Marathon22 2 | Marathon28 10 | N7 v4 1 | pair attribution 0 | prime-register 0
+#   R63 63 | depth confusion 1 | raw-eight 1 | stream sharing 0 | rising hazard 1
+#   stationary A3 1 | GAPLAYOUT 3
+# Step-number rows (regex ^| *NNN[ |]):
+#   411 1 | 505 1 | 533 2 | 575 1 | 674 1 | 528 0 | 540 0 | 567 0 | 590 0 | 648 0 | 651 0 | 383 0 | 491 0
+# So six of the thirteen I checked (540, 567, 590, 648, 651, and 383/491) have no row keyed to their own step,
+# and 528 is folded into the step-503 block. Their NEXT lines therefore never appear as pending ledger work.
+
+# Dropped-branch test for F2242-38 (step 590's NEXT):
+#   grep -ci "undefined pooled H" notes/IDEAS.md              -> 0
+#   grep -ci "constant first-return hazard" notes/IDEAS.md    -> 0
+#   grep -l  "undefined pooled H" notes/*.md                  -> only STATIONARY_A3_FIRST_RETURN_REPLICATION_20261030.md
+#   i.e. the exact phrase has one hit in the whole notes/ tree; the two neighbouring hazard notes of the same
+#   day (EYE_FIRST_HAZARD_INDEPENDENT_RECOUNT, step 472, and its SCHEMA_SAFE variant) are recounts of earlier
+#   steps and do not carry the phrase. So the explanation the note asks for was never written down as work.
