@@ -104,6 +104,22 @@ Counted items: 22. Items are numbered in reading order; "counted" is stated wher
 | F2250-21 | The word-entropy study fixes a published length requirement: the unigram entropy of a text stabilises to one decimal place only at about 50,000 word tokens, and the paper uses a conservative cut-off of 50 K tokens per text for its cross-linguistic estimates; the unigram entropies across 1,499 texts have mean 9.14 and SD 1.12 bits/word. | "we choose a conservative cut-off point: only texts with at least 50 K tokens are included" and "Unigram entropies are distributed around a mean of 9.14 (SD = 1.12)" (S2250-7, journal version) | A hard length requirement for any word-entropy statistic: a text of `n` letters supplies only about `n/8` word tokens, so a thousand-letter text is orders of magnitude below the 50 K tokens this estimator needs, and no word-entropy number computed on a text that short would be stable to one decimal. It is the sharpest published statement of what a 1,027-letter text cannot support. |
 | F2250-22 | Standard Finnish orthography follows the alphabetical principle with, "by and large, a one-to-one correspondence between phonemes and graphemes", the systematic exception being /N/ written <n> or <ng>; the book adds that colloquial speech has reduced forms whose printed renditions contain silent letters, so "written as spoken" holds for the standard, not for every utterance. | "there is, by and large, a one-to-one correspondence between phonemes and graphemes such that a given phoneme is represented by a given grapheme" and "Finnish is by no means always written as it is spoken" (S2250-1, §11) | Why a letter-level statistic for written Finnish is close to a phoneme-level one, which is what makes the published spelling-to-sound entropy (F2250-9) so low and why the written standard, not a dialect, is the right object for a text model. It also warns that a transcribed colloquial text is not the same object. |
 
+### Published figures at a glance (method, text type, length)
+
+| Figure (item) | Value | Method | Text type | Length measured on |
+| --- | --- | --- | --- | --- |
+| Mean word length (F2250-6) | ~8 letters, English 4.9 | letters per word, mean of the distribution | Europarl, translated political speeches | 10.15M Finnish word tokens |
+| Word-length unigram entropy (F2250-6) | Finnish highest of ten | plug-in entropy of the length distribution | same | same |
+| Word entropy (F2250-11) | 8.35 bits/word, English 6.32 | maximum-likelihood unigram entropy over word types | European Parliament corpus (political) | ~1M tokens per language |
+| Cross-linguistic word entropy (F2250-11, -21) | mean 9.14, SD 1.12 | same estimator | Parallel Bible Corpus (religious) | 50K tokens per text, 1,499 texts |
+| Spelling-to-sound entropy (F2250-9) | 0.029 bits/alignment unit, 0.039 bits/syllable (English 0.936, 1.103) | plug-in conditional entropy H(pronunciation \| spelling) | 20,000-word frequency list, eSpeak-ng phonemisation | 20,000 word types |
+| Syllables per word (F2250-8) | 2.95, English 2.43 | mean over word types | same | 2,889 Finnish syllable types |
+| Morphemes per word (F2250-7) | 1.9 | gold morpheme segmentation | UD v1.4 Finnish test set | 300 words (253 unique forms) |
+| Index of coincidence (F2250-13) | 0.073796, English 0.066895 | Σp² over graphemes | textbook table, corpus unstated | unstated |
+| Within-language IC spread (F2250-13) | Latin σ 0.0026, Spanish σ 0.0011 | same | ten historical texts per language | ten texts, lengths unstated |
+| Unicity distance (F2250-12) | U = H(K)/R; means 8.73–43.34, 14.58–119.36 at 1,000 characters | key entropy over redundancy, homophonic substitution | historical European prose, ten languages, no Finnish | 50–1,000 characters per text |
+| Syllable-type proportions (F2250-3, -16) | CV 40.4% / 36.8% | token counts over syllabified text | folk tales; radio devotion | 64,527 / 1,484 syllables |
+
 Background noted, not counted: the 2026 orthographic-depth paper's reading-accuracy correlation and its
 lexicon-size caveat; the Parole list's three download sizes; the Leipzig paper's crawling/cleaning method; the
 HistCiph homophone-allocation scheme. None decides a property of the eyes.
