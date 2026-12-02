@@ -139,7 +139,7 @@ level (F2250-11) and far more predictable from spelling (F2250-9) than English, 
 easier to score per word and harder to distinguish per letter. Every one of those counts is left as an
 expression in `n`; the step's rule forbids evaluating at 1,027, and nothing here is evaluated.
 
-**Do not.** No published Finnish character entropy, redundancy or unicity figure was found in this pass, and F2250-13 shows even the index of coincidence is not a settled constant for Finnish. So the unicity arithmetic cannot be sourced for Finnish, only written down:
+**Do not.** No published Finnish character entropy, redundancy or unicity figure was found in this pass, and F2250-13 shows that even the index of coincidence has no peer-reviewed Finnish value — only two tables whose corpora and alphabets are unstated. So the unicity arithmetic cannot be sourced for Finnish, only written down:
 
   U = H(K) / (log2 |A| − H_letters)
 
