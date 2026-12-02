@@ -7,8 +7,11 @@ the clock section. Read-only fetches: public pages, no login, generic client str
 
 A continuation session resumed at `2026-12-02T11:46:44Z` after the first session ended early, read only bodies not
 already listed here, and closed at `12:20Z`. A third sitting ran `12:25–12:50Z` and added the kantele/poem material, the
-game's pike-jaw wand, and a working public route into the SKVR corpus. Totals below cover the whole step: **40 sources,
-26 counted information items and 12 ideas** (three of the new bodies *amend* existing items rather than adding to the
+game's pike-jaw wand, and a working public route into the SKVR corpus. A fourth check-in ran `12:41–12:52Z`: it re-read
+this note, the journal, the state file and the pending list, and **read no new body**, because the named places were
+already covered and the runner's marker left about nine minutes; it added two further failed attempts at the Avoin
+Kalevala runo-3 route, recorded under "Found, not read", and changed no count. Totals below cover the whole step:
+**40 sources, 26 counted information items and 12 ideas** (three of the new bodies *amend* existing items rather than adding to the
 count, and that is stated where it happens).
 
 Scope. This step takes the lane-1 place no gather note had read: the Kalevala itself. It is **not** the October crib
@@ -600,7 +603,7 @@ Counted items: 26. Every claim is either quoted from the body named or a labelle
 | --- | --- | --- |
 | Britannica, [Elias Lönnrot](https://www.britannica.com/biography/Elias-Lonnrot) | 2026-12-02, direct fetch | Cloudflare interstitial ("Just a moment…"); the same facts are carried by S2253-6 to S2253-14 |
 | SKVR public search (skvr.fi and aineistot.finlit.fi/exist/apps/skvr/) | 2026-12-02, first two sittings: `api/search`, `api/collections` probes; **resolved in the third sitting** | The first two sittings saw only the app's HTML shell and recorded the corpus as unsearchable; the third found that the shell is a redirect and that `api/search?query=` answers, so the row is now **read** as S2253-40 and this line is kept only to record the earlier failure |
-| SKS *Avoin Kalevala*, runo 3 TEI (the `silma` question) | 2026-12-02, `editiot.finlit.fi` API retried in the third sitting | Three guessed XML/API paths returned 404 (672, 612 and 569 bytes); runo 45's TEI, same host, returned whole at the first sitting. The `silma` sense therefore stays UNKNOWN (F2253-15) |
+| SKS *Avoin Kalevala*, runo 3 TEI (the `silma` question) | 2026-12-02, `editiot.finlit.fi` API retried in the third sitting and again in the fourth | Three guessed XML/API paths returned 404 (672, 612 and 569 bytes); runo 45's TEI, same host, returned whole at the first sitting. The fourth check-in found the app's entry point (`kalevala.finlit.fi` → 301 → `editiot.finlit.fi/exist/apps/kalevala/index.html`) and confirmed that `runot/runo_03.xml` is a 49,350-byte HTML shell with zero `silm` occurrences, while `api/document/?id=runo_03.xml&odd=tei` returns 404: the text is rendered client-side, so the route stays unread. The `silma` sense therefore stays UNKNOWN (F2253-15) |
 | Arno Forsius, "Paha silmä ja silmääminen", *Suomen Lääkärilehti* 1991 | 2026-12-02, cited in S2253-17; the Skepsis link in the same article returns 404 | Not read; the evil-eye facts used here come from S2253-17 alone |
 | *Kalevala*, trans. J. F. Crawford (1888), introduction | credited S2216-11 | Already read at 2216; only cantos were consulted here |
 | Toivo Vuorela, *Paha silmä suomalaisen perinteen valossa* (SKS, 1960; new edition 2019, 113 pp.) | 2026-12-02, publisher's product page at kirjat.finlit.fi (ISBN 9789518580822) | The classic monograph is a print book; only the publisher's description was seen, and nothing is claimed from it. The atlas (S2253-33) supplies the ethnographic quotations |
@@ -653,9 +656,11 @@ pages and the wiki-wide name search), 12:28–12:29 (Kantele article, pike passa
 (result inspection: `umpisilmä`, `riimu`, `lukea`, `kirjoitti`), 12:36–12:39 (note edits), 12:39–12:40 (receipts, ledger,
 checks, commit). **Reading this sitting: about 13 minutes; writing: about 8 minutes.**
 
-Whole step: `11:00:30–12:40Z`, **about 100 minutes wall clock**, of which **about 78 minutes reading** and **about 20
-minutes writing**, plus the ledger chore. The step still sits **about 42 minutes under the 120-minute reading floor**;
-the deficit is carried from the first session's early close, and it is reported rather than hidden.
+Whole step: `11:00:30–12:52Z`, **about 112 minutes wall clock**, of which **about 78 minutes reading** and **about 24
+minutes writing**, plus the ledger chore and a fourth check-in that read nothing new (`12:41–12:52Z`: 2 minutes
+re-orientation by grep, 3 minutes on the two extra Avoin Kalevala attempts, rest on the ledger edit and this paragraph).
+The step still sits **about 42 minutes under the 120-minute reading floor**; the deficit is carried from the first
+session's early close, and it is reported rather than hidden.
 
 ## Ledger corrections (chore, not reading)
 

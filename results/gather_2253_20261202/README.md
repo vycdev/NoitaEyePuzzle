@@ -36,14 +36,20 @@ the kantele material and the first working route into the SKVR folk-poetry corpu
 | 12:30:00-12:33:00 | eleven SKVR queries and first result pages (`umpisilmä`, `riimu`, `lukea`, `kirjoitti` inspected) |
 | 12:36:00-12:39:00 | note edits: Stage 5b, Stage 6b, three sources, one item, three amendments, two ideas |
 | 12:39:00-12:40:00 | receipts, ledger, checks, commit |
-| 12:40:00 | close |
+| 12:40:00 | third sitting closes |
+| 12:41:00 | fourth check-in resumes (`date -u` 12:41:09); note, journal, state file, pending list, shortlist head, IDEAS header re-read by grep |
+| 12:44:00 | two attempted routes into the Avoin Kalevala runo 3 text: `runot/runo_03.xml` (HTML shell) and `api/document/?id=runo_03.xml&odd=tei` (404) |
+| 12:50:00 | reading marker reached; no new body read |
+| 12:52:00 | close |
 
 ## Split
 
 Defensible over the whole step (the first pass's 54+26 does not add inside 57 minutes): **reading about 78
-minutes** (first sitting about 43, continuation about 22, third sitting about 13), **writing about 20 minutes** (about
-12 in the first two sittings, about 8 in the third), step length about 100 minutes (11:00:30-12:40Z). About 42 minutes
-short of the 120-minute reading floor; stated, not padded.
+minutes** (first sitting about 43, continuation about 22, third sitting about 13, fourth check-in 0), **writing about 24
+minutes** (about 12 in the first two sittings, about 8 in the third, about 4 in the fourth), step length about 112
+minutes (11:00:30-12:52Z). About 42 minutes short of the 120-minute reading floor; stated, not padded. The fourth
+check-in read no new body: the named places were exhausted and the runner's 110-minute marker left about nine minutes,
+so the two extra attempts went to the one open question (the `silma` gloss) rather than to a new subject.
 
 ## Counts
 
