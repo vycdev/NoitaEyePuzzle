@@ -17,7 +17,7 @@ evidence for every quote in `notes/gather/GATHER_2250.md`, and 22 MB is far belo
 | `ortho.html` | "Orthographic depth at two scales", arXiv 2611.13400v1 HTML | 340,589 | `39173858f62f068c599f9a5e2e0dffa11b5d4bbc2f44dbfb0c2d01554a1b61eb` |
 | `plos_ic.pdf` | Jara Vera & Sánchez Ávila, PLOS ONE 14(3):e0213710 | 2,579,345 | `f9b6b2f1bebedc50a1e4f25533d25ed650e1864260319f2251d55482a26105ea` |
 | `multi2026.pdf` | Bruton, Beloucif & Megyesi, RESOURCEFUL 2026 (2026.resourceful-4.2) | 325,699 | `493fce9541300f0b49b5e0ee03b37d1d72022dcfe166f98e08a88a95cee13ba7` |
-| `lcc2007.pdf` | Leipzig Corpora Collection, CL2007 paper | 266,287 | `0bb5beef80b40ad1c054d715b050b99090f6047784defab286c67a08d7c1534b` |
+| `lcc2007.pdf` | Biemann, Heyer, Quasthoff & Richter, CL2007 | 266,287 | `0bb5beef80b40ad1c054d715b050b99090f6047784defab286c67a08d7c1534b` |
 | `parole.html` | Kielipankki parole-taajuuslista page | 54,671 | `93fe15237865eb39a6f5f53ca8b5bfc7e869dcfb87f54d441e67dae38d40fc8d` |
 | `is_noita.html` | Ilta-Sanomat Digitoday 2021-11-10 | 638,261 | `377512e99d2fefd9899b29e492aca243b55837e78f711e569015ebcda6e22f67` |
 | `muro_patch.html` | Muropaketti 2024-04-09 | 181,036 | `d49db6b8ce2fba832b4051fb613780efd31af2cc77ed774b8951e5f30d915bc3` |
