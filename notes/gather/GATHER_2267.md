@@ -2,8 +2,8 @@
 
 Lane 3, step 2267, 2026-12-02. Read-only gathering. No test, script, score, simulation, fit, family
 narrowing or key was run; no eye input file was opened, hashed or searched; nothing was fitted to the
-eyes. Reading window 20:57–21:46 UTC, with note-drafting and receipt-checking interleaved from 21:20;
-closeout from 21:50 UTC. The 120-minute reading floor was **not met**: the measured window is about 50
+eyes. Reading window 20:57–21:50 UTC, with note-drafting and receipt-checking interleaved from 21:20;
+closeout from 21:50 UTC. The 120-minute reading floor was **not met**: the measured window is about 53
 minutes of reading and the shortfall is recorded here rather than rounded up (see Limits).
 
 Five-line summary for a non-specialist:
@@ -290,6 +290,10 @@ reference wiki).
 | F2267-65 | S2267-10 | Only derived states identify branches: "polarity determination" must precede counting, otherwise a shared retention is read as a shared innovation. |
 | F2267-66 | S2267-10 | The method's founding case: Politian, in 1489, related manuscripts of Cicero's Letters by "recognizing a significant error in one copy that also appeared in several other, later copies". |
 | F2267-67 | S2267-10 | The Svipdagsmál matrix is 43 manuscripts by 3,138 readings (2,063 informative); the shortest tree has length 8,249, consistency index 0.38, retention index 0.625. |
+| F2267-68 | S2267-7 | Se holds 26 of the 28 A-variants up to line 200 and 29 of 47 CD-variants in lines 200–399: an A exemplar replaced by a CD one. |
+| F2267-69 | S2267-7 | Twenty-two witnesses carry one or more of five "added passages" (32 lines); in Ha2 two are written in the margin, which is how import rather than descent shows. |
+| F2267-70 | S2267-7 | Ry1 imported the renumbering of the husbands but so few other AB readings "as to suggest that the scribe deliberately imported only major variants". |
+| F2267-71 | S2267-7 | After line 420 El agrees with the Dd/A readings 15 times in 24 places, against 7 with Cp, 5 with Bw and 4 with Ld2: "So high a rate of agreement cannot be chance." |
 
 ## Ideas
 
@@ -340,7 +344,7 @@ affiliation is the baseline against which any single agreement must be judged.
 
 1. **No eye contact.** No eye input file was opened, hashed or searched; no glyph, trigram, window or panel
    was counted, aligned or measured; nothing was fitted; no readable plaintext was produced or expected.
-2. **The reading floor was not met.** Measured reading ran about 53 minutes (20:57–21:46 UTC, with
+2. **The reading floor was not met.** Measured reading ran about 53 minutes (20:57–21:50 UTC, with
    fetches), against a 120-minute floor; the shortfall is recorded, not rounded up. Most bodies were read
    in full rather than sampled, but the floor is not met and no claim to it is made.
 3. **Two bodies are slide decks** (S2267-4, -5) and one is a reference wiki (S2267-14); they carry less
