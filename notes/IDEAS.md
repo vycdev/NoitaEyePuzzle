@@ -32,6 +32,10 @@ interview on Tuonela Magazine (2023-01-06) — timed out again (25 s, zero bytes
 so the counts above are unchanged; the detailed session record is in the note's "Session 6" and
 `results/gather_2265_20261202/SESSION6_ROUTES.json`.
 
+**Seventh sitting (21:08–21:11 UTC).** The step was resumed after the previous session ended early; the reading
+cutoff had already arrived, so no request was made and no new body was read. The counts above are unchanged and the
+close-out is in the note's "Session 7".
+
 ## Tier 1 rows (gathered — no test run)
 
 | ID | Question | Result | One numerical line |
