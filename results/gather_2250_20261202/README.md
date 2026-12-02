@@ -30,6 +30,7 @@ evidence for every quote in `notes/gather/GATHER_2250.md`, and 22 MB is far belo
 | `ohjepankki_tavutus.html` | Kotus Kielitoimiston ohjepankki, "Tavutus" | 147,300 | `98f9632f5ec3c6ea21db8ab73f3df1bf7e0e24071d29d51aadcfb732aa5b97e6` |
 | `is_pisin.html` | Ilta-Sanomat 30.1., longest Finnish word (Kotus) | 656,695 | `5f2554160ae4751b2f6c70a7c38ef360fd7f8118013dcbc991f081ba6ce9f867` |
 | `ottawa.pdf` | J.-Y. Chouinard, CSI4138/CEG4394 notes (2002; IC table credited to Seberry) | 245,931 | `f68a68315caf35685b1abf1fd6b7979a517611e639ab4d076aef86206721622a` |
+| `visk398.html` | VISK §398 (Wayback 20250110130321) | 34,834 | `b55025db8458b1b699d369aa234c2268fcfbbe72694d62495b2f4dcb030847b0` |
 | `visk11.html`, `visk12.html` | Iso suomen kielioppi §§11–12, Wayback `20241223224336` / `20241223224340` of `scripta.kotus.fi/visk/sisallys.php?p=11` / `=12` | 56,559 / 52,757 | `ad37ec50bda22ded3944bd644a44b74d9e2c3a0d424495d8741991c2d7b2d6ba` / `c6998527e43b8ee2fcb71d3ff3b14b2080cb84ecfd42ae99b887a366fcac9096` |
 
 Extraction for the PDFs (pymupdf, already installed in `~/eyeloop/venv`):
@@ -90,7 +91,7 @@ What was actually opened, so the note's quotes can be audited without re-fetchin
 | S2250-13 (Muropaketti) | full body | the Epilogue/modding sentence and the 2024-04-09 date |
 | S2250-14 (fi.wikipedia) | full 651-character extract | no secrets section |
 | S2250-15 (psychlingdesc) | full page | the six corpora and the "not yet available" sentence |
-| S2250-16 (VISK §11–12) | both sections in full, Tables 3 and the two-text caption | the two proportions columns, n = 64,527 and 1,484, the position-dependence sentence, the three-consonant split rule |
+| S2250-16 (VISK §11–12, §398) | both syllable sections in full, Tables 3 and the two-text caption; §398 on compound types and recursive compounding | the two proportions columns, n = 64,527 and 1,484, the position-dependence sentence, the three-consonant split rule |
 | S2250-17 (longest word) | full body | 102, 61, 30, 48 and 39-letter words; Kotus's "täysin keinotekoinen" |
 | S2250-18 (Tavutus) | the short rule and its link list | the two default rules |
 | S2250-19 (Vapriikki exhibition) | full page | the secrets sentences, no eye named |
