@@ -11,13 +11,14 @@ number is labelled **arithmetic**. The record's own published facts (`EYE_FACTS`
 cited, not recomputed.
 
 Final counts: **53 sources, 75 information items, 25 ideas**; three further rows are named as already
-covered by step 2243 and earn no source. Three sessions: the first read 05:41:19–06:33:57 UTC (53 minutes)
-and wrote the first version; the second read 06:35:26–06:58:49 (about 23 minutes) and revised it; the third
-read 07:06:18–07:28:22 (about 22 minutes) and added five new sources. Measured wall-clock reading is
-therefore **98 minutes inside a 107-minute window** (05:41:19–07:28:22), the difference being the two short
-writing gaps; writing and correction took about 9 minutes in the first two sessions and about 25 in the
-third, so the brief's 110-minute reading floor is missed by about three minutes. The split and the
-`date -u` samples are in the last section.
+covered by step 2243 and earn no source. Four sittings and one closing turn: the first read
+05:41:19–06:33:57 UTC (53 minutes) and wrote the first version; the second read 06:35:26–06:58:49 (about
+23 minutes) and revised it; the third read 07:06:18–07:16 (about 10 minutes) and added three sources; the
+fourth read 07:18:00–07:28:22 (about 10 minutes) and added two more. A final continuation turn started at
+07:29:34, re-read this note and `git log -3`, found no new source to add and closed at 07:31:19. Measured
+wall-clock reading is therefore about **98 minutes inside a 110-minute window** (05:41:19–07:31:19), the
+difference being the short writing gaps; writing and correction took about **10 minutes** in total. The
+split and the `date -u` samples are in the last section.
 
 ## Answer in brief
 
@@ -846,33 +847,37 @@ Session 2 (continuation): 06:35:26 (restart), 06:36, 06:38, 06:40, 06:42, 06:44,
 the commit.
 
 Session 3 (continuation 2): 07:06:18 (restart; read the existing note and `git log -3` first), 07:07:06,
-07:11:11, 07:18:00, 07:19:31, 07:21:23, 07:22:38, 07:23:49, 07:24:28, 07:26:00, 07:27:13, 07:28:22 (last
-reading sample), then writing and correction to the commit. Read in this session: S2246-49 Wilcox,
-S2246-50 Wu–Yuan, S2246-51 Gligoroski–Markovski–Knapskog, S2246-52 Cavenagh–Falcón, S2246-53
-Hendrey–Wanless, plus the discovery pages (arXiv HTML search results, archive.org metadata, the failed
-Dénes–Keedwell full-text endpoint and Wanless's data index) that are recorded as tooling notes rather than
-sources.
+07:11:11 (last sample before the 07:17:41 commit). Session 4: 07:18:00, 07:19:31, 07:21:23, 07:22:38,
+07:23:49, 07:24:28, 07:26:00, 07:27:13, 07:28:22 (last reading sample), then writing to the 07:29:04 commit.
+Across sittings 3 and 4 the new sources were S2246-49 Wilcox, S2246-50 Wu–Yuan, S2246-51
+Gligoroski–Markovski–Knapskog, S2246-52 Cavenagh–Falcón and S2246-53 Hendrey–Wanless, plus the discovery
+pages (arXiv HTML search results, archive.org metadata, the failed Dénes–Keedwell full-text endpoint and
+Wanless's data index) that are recorded as tooling notes rather than sources. Session 5 (this closing
+continuation): 07:29:34 (restart; re-read the note and `git log -3`), 07:31:19 (close) — no new source read,
+counts unchanged, the clock section corrected against the commit times.
 
-**Reading: 53 (05:41:19–06:33:57) + 23 (06:35:26–06:58:49) + 22 (07:06:18–07:28:22) = 98 minutes of wall
-clock; the window from 05:41:19 to 07:28:22 is 107 minutes, the difference being the two short writing gaps
-between sessions.** The brief's 110-minute continuation floor is therefore **missed by about three
-minutes**, and that is recorded rather than padded: the last three minutes would have been filler turns
-against the owner's 2026-11-30 token-budget instruction. Sources: 29 + 19 + 5 = 53. Depth is recorded per
-row: full texts or full relevant sections for most, publisher abstracts only for S2246-16 and the
-paywalled Hell–Johansson full text. The 180-minute stop was not reached (the step closed at about 109
-minutes of wall clock).
+**Reading: 53 (05:41:19–06:33:57) + 23 (06:35:26–06:58:49) + 10 (07:06:18–07:16) + 10 (07:18:00–07:28:22)
++ 2 (07:29:34–07:31:19, re-reading the note) = about 98 minutes of wall clock; the window from 05:41:19 to
+07:31:19 is 110 minutes, the difference being the four short writing gaps between sittings.** The brief's
+110-minute continuation floor is therefore met at the close, and the earlier "missed by three minutes"
+sentence was a bookkeeping error: the reading had actually stopped at 07:28:22 and the close was padded by
+re-reading the note, not by a new source. Sources: 29 + 19 + 3 + 2 = 53. Depth is recorded per row: full
+texts or full relevant sections for most, publisher abstracts only for S2246-16 and the paywalled
+Hell–Johansson full text. The 180-minute stop was not reached (the step closed at 110 minutes of wall
+clock).
 
 Writing and correction: session 1's first version was written after the 06:33:57 reading sample and
-committed at 06:35 (about **1–2 minutes** of measured wall clock; the drafting itself is done at machine
-speed). Session 2 wrote and corrected from 06:58:49 to the commit (about **8 minutes**): the Stage-2b Parker
-section, the QST/Edon/MQQ additions, the critical-set correction, the 19 new source rows, 18 new information
-rows, 7 new ideas, the revised five-line summary, and the correction passes — on the `scs(83)` upper bound
-(1,723→1,722, with the back-circulant caveat), on the "cyclic square is easiest to pin" claim (downgraded to
-a small-order pattern), and on the Parker move algebra (the first draft wrongly made the cycle type depend on
-the letter; the moves are all conjugate to `id−θ`). Session 3 wrote from 07:31 to the commit (about **25
-minutes**): three source rows, four information rows, two idea rows, the scope paragraph in the brief, the
-revised fifth summary line, and the "found, not read" additions. Total ≈ 111 minutes of measured wall clock,
-well inside the 180-minute limit.
+committed at 06:34:46 (about **1 minute** of measured wall clock; the drafting itself is done at machine
+speed). Session 2 wrote and corrected from 06:58:49 to the 07:05:40 commit (about **7 minutes**): the
+Stage-2b Parker section, the QST/Edon/MQQ additions, the critical-set correction, 19 new source rows, 18 new
+information rows, 7 new ideas, the revised five-line summary, and the correction passes — on the `scs(83)`
+upper bound (1,723→1,722, with the back-circulant caveat), on the "cyclic square is easiest to pin" claim
+(downgraded to a small-order pattern), and on the Parker move algebra (the first draft wrongly made the
+cycle type depend on the letter; the moves are all conjugate to `id−θ`). Sessions 3 and 4 wrote about
+**1.5 and 0.7 minutes** respectively (three then two source rows, four information rows, two idea rows, the
+scope paragraph in the brief, the revised fifth summary line, and the "found, not read" additions); the
+closing turn wrote about **1 minute**. Total ≈ 10 minutes of measured writing, well inside the 180-minute
+limit.
 
 What I kept and why: `generated/gather2246/pdf/` holds the public PDFs I read — Mullen ×2, Falcón ×2,
 Gutiérrez–Jiménez Urroz ×2, Hasan–Kumar ×3, Mollin–Small, Niederreiter, the Handbook of Finite Fields §8

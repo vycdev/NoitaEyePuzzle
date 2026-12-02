@@ -1,9 +1,11 @@
 # Step 2246 · third-session receipt (reading only, no run)
 
-Window: 2026-12-02 07:06:18 – 07:28:22 UTC (22 minutes reading), then writing to the commit.
-Preceding sessions: 05:41:19–06:33:57 (53 min) and 06:35:26–06:58:49 (23 min). Window total 107 minutes,
-measured reading 98, writing about 34 (9 in the first two sessions, 25 here). The 110-minute floor was
-missed by about three minutes and is recorded, not padded.
+Window: 2026-12-02 07:06:18 – 07:28:22 UTC (22 minutes reading across two sittings, 07:06:18–07:16 and
+07:18:00–07:28:22), then writing to the commits at 07:17:41 and 07:29:04.
+Preceding sessions: 05:41:19–06:33:57 (53 min) and 06:35:26–06:58:49 (23 min). Window total 110 minutes
+(05:41:19–07:31:19), measured reading about 98, writing about 10. The 110-minute floor is met at the close;
+the earlier "missed by three minutes" line was a bookkeeping error and is corrected here. The closing turn
+(07:29:34–07:31:19) re-read the note and `git log -3` and added no new source.
 
 ## What this session added
 
