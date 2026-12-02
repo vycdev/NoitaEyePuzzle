@@ -8,9 +8,11 @@ Two public texts were converted with a locally installed OCR package because the
 layer; both are journal or conference papers, and the conversions stay in ignored `generated/`.
 
 Clock started with `date -u` at **2026-12-02 07:49:24 UTC**, continued in a second session from **08:32:17**,
-and continued again from **08:56:48**; the second session added **seven bodies and nine items**, the third added
-**ten bodies and nine items** (S2249-19 to -28, §"Stage 5 [cont. 2]", and I2249-9/-10/-11). Final counts for
-the whole step: **28 new sources, 46 information items, 11 ideas**;
+continued again from **08:56:48**, and a fourth from **09:18:41**; the second session added **seven bodies and
+nine items**, the third added **ten bodies and nine items** (S2249-19 to -28, §"Stage 5 [cont. 2]", and
+I2249-9/-10/-11), and the fourth added **three bodies and four items** (S2249-29 to -31, §"Stage 5 [cont. 3]",
+F2249-47 to -50, I2249-12/-13). Final counts for
+the whole step: **31 new sources, 50 information items, 13 ideas**;
 twelve further bodies named by the task or met in it are already credited in the record and earn no source, and
 seven named works were not obtained (two lending-only, two paywalled, two with no public copy found, one
 technical report with no accessible copy). The item count, **46**, is far above the guide's "about 25": the first
@@ -22,6 +24,16 @@ the last three cases, taken as a methodological rule from another field rather t
 (F2249-46 is kept despite being from another field, because it is the only worked case of the record's own
 situation.) Reading and writing
 minutes are split at the end.
+
+**Fourth session.** It set out to fill the one hole the family table below marks as unpublishable — the
+word-list family has "no false-positive rate published", and the frequency family has "α and power only
+against uniform noise" — and it found that the hole is partly filled, in a corner of the literature the earlier
+sessions never reached. Pommerening's lecture notes reproduce Friedman's 1918 most-frequent-letters test as an
+explicit decision procedure with α, power and *predictive value* at two stated lengths (§"Stage 5 [cont. 3]"),
+which is the only plaintext judge in this whole note that states a false-accept rate at a length shorter than
+the decode rather than longer. Two gibberish-detection bodies — a 2026 rule-ensemble benchmark and the 2018
+Nostril tool — supply measured false-positive rates for the word-list and 4-gram families, and both say in
+terms that their negatives are the easy kind. Four items, two ideas, no arithmetic beyond one ratio.
 
 **Third session.** The second session's own note set a 110-minute reading target and stopped at 52 minutes
 because the task's named supply was exhausted — every named body was credited, read, or unobtainable. This
@@ -104,6 +116,16 @@ IC null is available, but only for the hypothesis it was calibrated against (uni
 frequency-matched salad (F2249-25). The 27-letter numbers in the sources (86 and 61) are the same formulas
 at m = 27 and must not be quoted for 83.
 
+**The one plaintext judge in this literature that publishes both error rates at *ten letters* is a frequency
+test, and its lesson is arithmetic rather than statistical. [cont. 3]** Friedman's most-frequent-letters test
+reaches 67% power at a 2.4% false-accept rate on ten-letter English strings and 90% power at 1.9% on twenty,
+and it was checked against 2,000 real ten-letter chunks at 68% observed (F2249-47, F2249-48). Read as evidence
+about the record, it says two things. First, *the frequency family is already calibrated far below our length*,
+so a judge that "needs more text" is using an n-gram likelihood, not a histogram. Second, and worse for the
+record: at those rates **one accepted ten-letter string in four is random**, because a small α against a large
+pool of nulls still yields bad posterior odds — which is the base-rate trap no amount of threshold tuning
+escapes, and the same trap the record's 65-accepted-salads result shows from the other side.
+
 **What a judge for a 1,027-glyph decode would have to demonstrate.** From the sources read: (1) an explicit
 **reject** output with a threshold calibrated on held-out material, not a forced choice among candidates
 (F2249-13, F2249-20); (2) **power measured at the actual length and the actual alphabet**, with the
@@ -116,6 +138,13 @@ fixed vocabulary and improves "artificially" if the test set is reused (F2249-14
 of which error to minimise changes which of the two hypothesis tests is appropriate (F2249-5); and (6) a
 **length ladder** showing where its decision stabilises, since every short-text source here reports accuracy
 still climbing at the top of its range (F2249-7, F2249-9, F2249-10).
+
+**[cont. 3]** An eighth requirement comes from the only body here that publishes a plaintext judge as a
+decision procedure: the judge must report its **predictive value** at the prevalence it will actually be used
+at, not only α and β, because a 2.4% false-accept rate against a large null population still makes one in four
+accepted strings random (F2249-47). Alongside it, a **frequency-family statistic cannot in principle clear the
+record's own null**: the MFL test is a function of the letter histogram, and a null matched on that histogram
+therefore returns its nominal α (I2249-12).
 
 **[cont. 2]** A seventh requirement was added by the third session and is the one the record can act on
 immediately: the judge must emit a **log-likelihood ratio**, be scored as **Cllr against the 1.0 reference** and
@@ -183,9 +212,10 @@ short answer, family by family, from the sources read:
 | Family | Published calibration against a null? | Length requirement stated | Published failure mode |
 | --- | --- | --- | --- |
 | Index of coincidence | **yes, but only vs uniform noise** (Poisson/normal form, Good via Ganesan–Sherman) | N ≥ 86 bigrams at m = 27 for the normal form; N ≪ m²/12 for the Poisson form | power 0.0477 at n = 16, 0.3168 at n = 32; collapses to 0.0001 at 10% character noise (F2249-3, F2249-4, F2249-6) |
+| Most-frequent-letters test (Friedman 1918) **[cont. 3]** | **yes, and it is two-sided**: α, power and predictive value published, **against uniform random letters only** | α/power stated at **10 letters** (67% at α 2.4%) and **20 letters** (90% at α 1.9%) for English, German, French; checked empirically on 2,000 real chunks (68% observed) | not a failure but a **base-rate** effect: at a 2.4% α one accepted ten-letter string in four is random (F2249-47, F2249-48) |
 | χ² goodness of fit | **yes, vs a known base model**; empirically the normalisation is wrong outside 128–1024 | expected count ≥5 per cell — about 34,445 bigrams at m = 83 (F2249-25) | means leave [−5,5] outside 128–1024 even on the base language; "use experimentally-determined thresholds" (F2249-24) |
 | Character n-gram log-likelihood with smoothing | **no null calibration published**; accuracy and power curves only | 5–9 chars 62.8%, 5–21 chars 77.8% at 281 languages; 95% F at 35 chars at 285 languages; **F1 99.5 at 60 chars but 150 chars for the hardest languages** (F2249-26/-27) | additive smoothing collapses beyond 3-grams; smoothing choice worth 10 points (F2249-9, F2249-10, F2249-14) |
-| Word-list / dictionary coverage | **no false-positive rate published**; used as a hard prune in practice | requires word boundaries, which "are not language-independent tasks" (F2249-23); where boundaries exist, HeLI's own word models bought extra F1 and speed (S2249-9, §4.2, background) | the record's own OOV ceiling accepted 512/512 nulls (Stage 0) |
+| Word-list / dictionary coverage | **now partly published**: 4–7% false-accept at ~99% recall against *random strings*, and 20.5% of **hand-written** junk accepted **[cont. 3]** | requires word boundaries, which "are not language-independent tasks" (F2249-23); where boundaries exist, HeLI's own word models bought extra F1 and speed (S2249-9, §4.2, background) | the record's own OOV ceiling accepted 512/512 nulls (Stage 0); the benchmark authors call random strings "easier than real junk" (F2249-49, F2249-50) |
 | Hidden Markov / confidence accumulators | **yes, an explicit accept rule with a fitted threshold** (Elworthy) | decisions usually within ~10 words; accuracy 71.6% ungated vs 94.2% gated at one token, with abstention (F2249-20) | threshold chosen empirically, "no sounder theoretical basis" (F2249-20) |
 | Annealing / beam objective over an LM | **no**; only recovery error against known solutions | 4.1% SER at 32 letters with a 6-gram vs 38.3% for exact 3-gram; failure near 2 observations per symbol | reported on solved ciphers only; no null in which a correctly-scoring non-message is accepted (Stage 4) |
 | LLR + Cllr with a discrimination/calibration split **[cont. 2]** | **yes, and it is the reference-anchored kind**: Cllr = 1 for a detector that ignores its input, so "better than nothing" is a number, and PAV splits the loss into ranking and threshold parts | no length law; the requirement is a held-out set of both classes and enough trials that the DET tails are not ragged | the *in-domain* best calibration can lose out-of-domain (Cllr .126 → .376 on mismatched data), and a high-accuracy scorer can be badly calibrated by construction (ECE 16.53% at 3.02% for the smaller model) (F2249-39, F2249-40, F2249-42) |
@@ -649,6 +679,64 @@ judge that accepts 13–14 of 32 salads while keeping 30 of 32 real controls wou
 above the reference 1, and its published symptom — null scores *above* the bottom of the real distribution — is
 a calibration loss, not a discrimination loss, which is why re-tuning its threshold has never fixed it.
 
+## Stage 5 [cont. 3] · The one published plaintext judge with α, power and a base rate, at ten letters
+
+The frequency family has had a published accept/reject calibration since 1918, and nobody in this step's other
+twenty-eight bodies quoted it. Friedman's most-frequent-letters test takes the ten most frequent letters of the
+target language (ETOANIRSHD for English, 73.9% of running text against 10/26 ≈ 38.5% of random text), scores a
+candidate string by how many of those letters it contains, and decides "probably random" or "possibly text"
+against a threshold T (F2249-47).
+
+**At ten letters the test is a real decision procedure and the numbers are joint, not one-sided.** With T = 4
+on English, 2.4% of true plaintexts are missed, **67.1% of random strings are discarded and 32.9% are kept**,
+and the power is therefore ≈67% at α = 2.4%. The predictive values are the part no other source here supplies:
+of 1,000 English and 1,000 random ten-letter strings, the "random" decision is right 671 times out of 695
+(**96.5%**) and the "English" decision is right 976 times out of 1,305 (**75%**), so **one in four accepted
+ten-letter strings is random** despite a 2.4% α (F2249-47). German (T = 4, α 1.9%, power 67%, predictive 75%)
+and French (T = 5, α 3.9%, power 86%, predictive 87%) show the threshold moving with the letter set — a Finnish
+judge would need its own T, which is the one place this note touches lane 1's table without quoting it.
+
+**At twenty letters the same procedure is close to decisive.** English: T = 10, α = 1.9%, power **90%**,
+predictive value **91%**; German T = 11, α = 4.0%, power 96%; French T = 12, α = 4.1%, power 98.5%
+(F2249-47). So the frequency family, judged on its own published numbers, goes from "one accepted text in four
+is noise" at ten letters to "one in eleven" at twenty — and our decode is 1,027.
+
+**And the source checks its own approximation against real text, which almost nothing else here does.** The
+power figures assume independent letters; the author says the assumption "is clearly false for natural
+languages", then tests it: 2,000 ten-letter chunks cut from a 20,000-letter Gutenberg extract of *Kim* give an
+observed power of **68% against the predicted 67%** and a predictive value of 75% against 75%, with the random
+chunks matching their predicted distribution (F2249-48). The reason it survives is structural and worth
+carrying: the statistic is a **sum of ten indicator counts**, so its sampling distribution depends only on the
+letter frequencies being right, not on their order — the independence assumption is much weaker than the one an
+n-gram likelihood makes. In the record's terms: a histogram-level judge is *robust* where the record's null is
+*matched*, which is the worst possible pairing, and the n-gram judge is fragile in the way add-one smoothing
+shows and also matched-dead. This is why I2249-12 predicts the MFL family's power against a frequency-matched
+null collapses to its nominal α.
+
+**Both gibberish-detection bodies supply the false-positive rate the family table was missing, and both attach
+the same caveat.** A 2026 benchmark of a dependency-free rule ensemble (word lookup + log-likelihood ratio +
+cross-parsing with Fisher voting) scores 5,971 English tweets against 4,000 random strings: the shipped
+`english_fusion` profile reaches precision 0.906, recall 0.991 at a **false-positive rate of 6.8%**, a
+character-Markov baseline reaches FPR 0.3% at recall 0.822, a language identifier used as a junk filter reaches
+FPR 9.4% at recall 0.994, and weights learned on a 20% sample with Optuna move the tuned configuration to
+precision 0.941, recall 0.967 at **FPR 4.0%** on the held-out 80% (F2249-49). The authors' own limits are the
+useful part: their junk is "random lower-case strings, which are easier than real junk"; the survey-junk set has
+"no clean rows, so it measures only the capture rate … it says nothing about false positives"; long documents
+are not measured; and 26.4% of the "clean" tweets are mojibake that their encoding checks flag (F2249-49). So a
+state-of-practice word-lookup ensemble sits at **4–7% false-accept at ~99% recall against random strings**,
+which is forty to seventy times the record's 1% target and still measured against the easy null.
+
+**The 4-gram nonsense tool publishes the one number that answers "can a filter separate human junk" — and it is
+20%.** Nostril scores strings by a TF-IDF weighting over letter 4-grams with parameters tuned to *reduce* false
+positives, and on 997,636 machine-generated random strings it is 91.70% accurate (82,754 missed, i.e. 8.3% false
+negatives), on 2,540 real identifiers 99.76%, on the 218,752-word dictionary 99.96% — but on **1,000
+hand-written random strings it is 79.50% (205 missed, 20.5% accepted as meaningful)** (F2249-50). The author's
+explanation is the same finding as F2249-29 from a different direction: a person told to type junk on a QWERTY
+keyboard produces home-row letters, which are common in English, so hand-made junk carries the statistics of real
+words. That is the second published measurement, after Gaskell–Bowern, of human-produced non-text escaping a
+text-likeness filter, and its magnitude — one string in five — is the scale a 1,027-glyph human-or-machine salad
+should be expected to sit at.
+
 ## Sources
 
 Every row was opened and read in this step. "Read" names the sections actually read. Nothing is counted
@@ -684,6 +772,10 @@ from a search-result snippet.
 | S2249-26 | [NIST, *A Statistical Test Suite for Random and Pseudorandom Number Generators for Cryptographic Applications*, SP 800-22 Rev. 1a (2010)](https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-22r1a.pdf) | §2 (test descriptions and minimum lengths), §4.2 (proportion of sequences, p-value uniformity), §5 (interpretation and recommendations) | Per-test minimum sequence lengths (100, 1,000 … 38,912 bits), α guidance (0.001–0.018), the rule that the number of sequences should be ~1/α, the pass-proportion interval p̂ ± 3σ, and the p-value-uniformity check |
 | S2249-27 | [Kirchenbauer, Geiping, Wen, Katz, Miers and Goldstein, *A Watermark for Large Language Models*, ICML 2023](https://arxiv.org/pdf/2301.10226) | full text (13 pp), §1–2, §4.1 (hard watermark), §6 (sensitivity), Table 1 | A one-proportion z-test against H₀ = "no knowledge of the red-list rule"; the z > 4 threshold and its 3 × 10⁻⁵ one-sided p-value; the minimum detecting length (16 tokens ideal, 128 tokens practical at 98.4%); the type-II analysis and its low-entropy failure cases |
 | S2249-28 | [McKay, Bar-Natan, Bar-Hillel and Kalai, *Solving the Bible Code Puzzle*, Statistical Science 14(2), 1999](https://users.cecs.anu.edu.au/~bdm/dilugim/StatSci/StatSci.pdf) | full text (45 pp), §1 (ELS definition), §2 (permutation test), §6 (War and Peace), §12 (conclusions) | The equidistant-letter-sequence experiment on the 78,064 letters of Genesis; WRR's permutation ranks and their refinement with 200 million permutations; the rival appellation list and its one-in-a-million result in War and Peace; the "fitting of the data to the tests" diagnosis; the independent re-enactment at chance |
+
+| S2249-29 | [Pommerening, *Language Statistics*, ch. 1: "Recognizing Plaintext: Friedman's Most-Frequent-Letters Test" (lecture notes, Univ. Mainz; 89-pp PDF hosted by the 4el.ch cryptography library)](https://www.4el.ch/crypto/bibliotheque/PDF/Pommerening.pdf) | ch. 1 in full: §"Friedman's Procedure", §"The distribution of MFL scores", §"A statistical decision procedure", Tables 1–4, §2 "Empirical results", Tables 5–6, Figs. 1–2 | Friedman's 1918 MFL test (Riverbank Publication No. 16) as a decision procedure: the ten-letter subset and its coverage, the binomial model for random strings, thresholds with α and power at r = 10 and r = 20 for English, German and French, predictive values, and an empirical check on 2,000 ten-letter chunks of a Gutenberg text against 2,000 random chunks |
+| S2249-30 | [*How Much Junk Do Rules Catch? Evaluating and Tuning pygarble, a Dependency-Free Gibberish Screener, on Survey Responses and Social-Media Text*, preprint, Zenodo, 2026-10-12](https://doi.org/10.5281/zenodo.23312785) · [benchmark page with the full tables](https://brightertiger.github.io/pygarble/benchmarks.html) | abstract and the benchmark page's methods, both results tables, the "What this shows" section, the held-out and five-draw tables, and the dataset-limits section | A 32-strategy rule ensemble (word lookup, log-likelihood ratio, cross-parsing, Markov, mojibake, control characters) against two public English short-text sets: 3,513 survey junk rows (capture only) and 5,971 tweets against 4,000 random strings (precision, recall, FPR), plus Optuna-tuned weights on a 20% split scored on the held-out 80% |
+| S2249-31 | [Hill, *Nostril: A nonsense string evaluator written in Python*, JOSS 3(25):596, 2018](https://joss.theoj.org/papers/10.21105/joss.00596.pdf) · [project README with the result tables](https://github.com/casics/nostril/blob/master/README.md) | the 2-page paper in full (design, training set, tuning objective) and the README's four result tables and its "vexing result" note | A TF-IDF score over letter 4-grams, parameters tuned by NSGA-II to reduce false positives, trained on concatenated real words and millions of synthetic strings; measured on the system dictionary, 2,540 identifiers, 997,636 machine-generated random strings and 1,000 hand-written random strings |
 
 ## Information
 
@@ -739,6 +831,11 @@ glyphs, no adjacent repeats, nine bodies with shared openings). Quoted numbers b
 | F2249-45 | [S2249-27, §4.1, §6, Table 1](https://arxiv.org/pdf/2301.10226) | With T tokens, the detector's statistic is z = 2(|s|_G − T/2)/√T under the null "written without knowledge of the rule"; rejecting at **z > 4** has a false-positive rate of **3 × 10⁻⁵** and is reached by any sequence of **16 or more** tokens in the ideal case, while at **128 tokens** the measured sensitivity is **98.4%** (99.6% under beam search). The stated failure mode is "low-entropy (undetectable) sequences", usually memorised human text, with 100% detection on the 375/500 generations above the 25th entropy percentile. | The only closed-form length/α pair in this note: at our length the operating point is not the problem — if the alternative is a *known* generative rule, a 1,027-glyph string is 8× the 128-token rung. But the paper also publishes the counter-intuitive part: power collapses where the text is predictable, so a repetitive decode is the hard case. **Arithmetic**: 1,027 glyphs against 128 tokens is a ratio of about 8. |
 | F2249-46 | [S2249-28, §2, §6, §12](https://users.cecs.anu.edu.au/~bdm/dilugim/StatSci/StatSci.pdf) | In a 78,064-letter text, an equally defensible rival word list (83 appellations kept, 20 deleted, 29 added) yields a "significance level of one in a million" in a Hebrew *War and Peace* and "an uninteresting result in Genesis"; the original permutation ranks are 5 × 10⁻⁶ and 4 × 10⁻⁶, refined to 1.9 × 10⁻⁶ and 6.8 × 10⁻⁷ with 2 × 10⁸ permutations, so the statistic was not miscalculated; the resolution is "not fitting of the tests to the data, but fitting of the data to the tests", and an independent re-enactment gave "results in line with random chance". | The canonical worked case of the record's exact situation — a fixed text, a large rule space, a striking "significance" — and the standard that settled it: a matched different text of the same length under the same rule, plus a count of free choices. The record has neither, and its rule families carry far more freedom than a doubled word list. Scale caveat: 78,064 letters is 76 times a 1,027-glyph decode, so the published one-in-a-million is not a number the record can quote at its own length. |
 
+| F2249-47 | [S2249-29, ch. 1, Tables 2–4, §"A statistical decision procedure"](https://www.4el.ch/crypto/bibliotheque/PDF/Pommerening.pdf) | The MFL test: the ten most frequent letters are ETOANIRSHD for English, "73.9% of an average English text but only 10/26 ≈ 38.5% of a random text"; score = cumulative frequency of those letters in the candidate; decide against T. English r = 10: T = 4, **miss 2.4% of plaintexts, keep 32.9% of random strings**, power ≈67% at α 2.4%; predictive value **96.5% for "random" (671/695)** and **75% for "English" (976/1305)**, i.e. "one out of four selected texts will be random". German r = 10: T = 4, α 1.9%, power 67%, predictive 75%; French T = 5, α 3.9%, power 86%, predictive 87%. r = 20: English T = 10, α 1.9%, power **90%**, predictive **91%** (981/1081); German T = 11, α 4.0%, 96%; French T = 12, α 4.1%, 98.5%. The author names the choice: "she wants to bound the number of missed true plaintexts at a very low level—a missed plaintext renders the complete cryptanalysis obsolete". | The one plaintext judge in the record's literature with **both** error rates published at lengths *shorter* than the decode, and the only one that reports the base-rate consequence. Two transferable facts: the family is decisively calibrated against uniform random letters at 10–20 letters, so length is not what limits it at 1,027; and the threshold T moves with the letter set (4 / 4 / 5 at r = 10), so a Finnish T cannot be borrowed. |
+| F2249-48 | [S2249-29, ch. 1 §2, Tables 5–6, Figs. 1–2](https://www.4el.ch/crypto/bibliotheque/PDF/Pommerening.pdf) | The power calculation assumes independent letters and the author states "this assumption is clearly false for natural languages", so he tests it: 2,000 ten-letter chunks cut from a 20,000-letter Gutenberg extract of Kipling's *Kim*, scored with a published Perl script, give **observed power 68% against the predicted 67%** and predictive value 75% against 75%; 2,000 random chunks match their predicted distribution. The same check is repeated for German and French. | The only body here that validates a text-likeness statistic's *theoretical* power against real text at the length it claims, and the validation holds. The reason is structural: the statistic is a sum of ten indicator counts, so it depends on the histogram and not on order — which is exactly why a **frequency-matched** null leaves it no power (I2249-12), while the n-gram family both fails the same null and also suffers the smoothing fragility of F2249-9/F2249-14. |
+| F2249-49 | [S2249-30, methods, both results tables, "What this shows", dataset limits](https://brightertiger.github.io/pygarble/benchmarks.html) | A rule ensemble including **word lookup**, log-likelihood ratio and cross-parsing, at shipped defaults against 5,971 English tweets and 4,000 random strings: `english_fusion` precision **0.906**, recall **0.991**, **FPR 0.068**; the default `english` profile precision 0.656 at FPR 0.332; a character-Markov detector precision 0.995, recall 0.822 at **FPR 0.003**; a language identifier used as a junk filter 0.876/0.994 at FPR 0.094. Optuna weights from a 20% sample give precision 0.941, recall 0.967 at **FPR 0.040** on the held-out 80% (five draws: 0.930 ± .016, 0.976 ± .023, 0.049 ± .012). The authors' limits: "Its only junk is random lower-case strings, which are easier than real junk"; the survey-junk set has "no clean rows, so it measures only the capture rate … it says nothing about false positives"; "Long documents are not measured"; 26.4% of the clean tweets are mojibake. | The published false-positive rate the family table was missing, and its size: **4–7% at ~99% recall**, forty to seventy times the record's 1% target, obtained on negatives the authors themselves call easy. It also shows the trade-off is not free: the detector that reaches FPR 0.3% loses 17 recall points. **Arithmetic** on its own table: with 4,000 junk against 5,971 clean the junk prior is 0.40, so precision 0.906 is consistent with a false-accept rate near 0.07 and cannot be read as a false-accept rate below 0.05. |
+| F2249-50 | [S2249-31, paper §"Design" and README result tables](https://github.com/casics/nostril/blob/master/README.md) | Letter 4-gram TF-IDF, parameters tuned by NSGA-II explicitly "to reduce false positives": 99.96% on the 218,752-word system dictionary (89 flagged), 99.76% on 2,540 real identifiers, **91.70% on 997,636 machine-generated random strings** (82,754 missed), but **79.50% on 1,000 hand-written random strings** (205 missed, i.e. 20.5% judged meaningful). The author's diagnosis: people told to type junk "are likely to use a lot of characters from the home row (a-s-d-f-g-h-j-k-l), and those actually turn out to be rather common in English words", so what looks random "actually not that random". Also states the tool "does not perform well on very short text" and enforces a 6-character floor. | The second published measurement of **human-produced** non-text passing a text-likeness filter, and the sharper one because it is a purpose-built filter tuned on the right side of the trade-off: one string in five gets through. It is the same finding as F2249-29 at a different scale and with a mechanism — human junk inherits word statistics — which is the strongest published support for treating the record's salad family as strictly harder than any null the classical statistics were calibrated on. |
+
 ## Ideas
 
 None of these was run. Each carries a prediction about a record claim and a rough cost; the prediction is
@@ -757,6 +854,8 @@ about published numbers or about the published glyphs, not about a fitted key.
 | I2249-9 | **CLLRAUDIT [cont. 2]** — recast the record's best readability judge as a log-likelihood ratio and report Cllr, split into discrimination and calibration loss, instead of an accept/reject count. | F2249-39, F2249-40, F2249-42 | Take the frozen 4-gram and OOV judge (`results/small_key_gate_20261102/`), map its score to an LLR by isotonic regression on a *development* half of the 384 real packets and the 512 NONE packets, then evaluate on the held-out half plus matched salads; report Cllr, Cllr − Cllr_min, and ECE, on a 50/50 and a 1:10 mix. | Cllr > 1 on the 50/50 mix — i.e. the judge is worse than saying nothing — and the decomposition puts most of the excess in the calibration term, not the discrimination term; so no threshold move can rescue it and only a new feature family can. | 2–3 h |
 | I2249-10 | **EASYNEG [cont. 2]** — move the null from "other natural languages" to "structured non-prose" in the record's own reject test, following Malmasi's design with a harder negative class. | F2249-41, F2249-23 | Score 1,027-glyph strings from four negative classes: nine other natural languages (including Livvi-Karelian, Estonian, Hungarian, German), frequency-matched no-double salads, Gaskell–Bowern gibberish cut to length, and real English/Finnish windows; report precision, recall and the false-accept rate for each negative class separately at the same operating point. | The other-language false-accept rate is at least an order of magnitude lower than the salad rate, so the published open-set figures (1.000 precision over 288,000 negatives) are reproduced only for the easy class and the record's judge has been failing on the hard one. | 2 h |
 | I2249-11 | **CONFBATTERY [cont. 2]** — build the judge as a split-conformal reject test with a stated α, then *test its own coverage* on a held-out batch, following the standard battery's two-part acceptance rule rather than a single pass proportion. | F2249-43, F2249-44 | Calibrate on 1,000 null strings (500 matched salads, 500 real prose windows of 1,027 glyphs), form the conformal p-value for a 1,027-glyph query, and check both the pass proportion (p̂ ± 3σ) and the uniformity of p-values across 200 held-out queries; repeat with the calibration and query sets swapped between books and between salad families. | Marginal coverage holds for the salad direction (≈1 − α within the binomial band) but fails for the book-held-out direction, so the test certifies "not a salad" without certifying "is text" — and the p-value histogram shows a spike at 1 for the salads, which is the published signature of an uninformative score rather than a good one. | 2–3 h |
+| I2249-12 | **MFLCALIB [cont. 3]** — take the one plaintext judge with published α and power (Friedman's most-frequent-letters test) and measure its power at 1,027 letters against a **frequency-matched** null instead of uniform random letters, then set that beside the same statistic's published 67%/90% at 10/20 letters. | F2249-47, F2249-48, F2249-3 | Implement the published MFL score for a 27-symbol English set with the published ten-letter subset (not the Eye histogram); calibrate T on 10,000 real-prose strings of 1,027 letters to α = 1%, then measure power against uniform random strings and against 0th- and 1st-order strings built from the same histogram; repeat at 100, 300 and 1,027 letters to rebuild the length ladder on both nulls. | Power is ≈99% against uniform random letters at every rung (the published curve plus length), and **≈α by construction against the frequency-matched null at every rung**, because the statistic is a function of the histogram; so the family with the best published calibration is the one provably blind to the record's null, and the ladder shows no gain with length on it. | 1.5–2 h |
+| I2249-13 | **PREVALENCE** — restate the record's judges as *predictive values* at a realistic candidate prevalence instead of as α/β, following the one source that reports both. | F2249-47, F2249-49, `results/small_key_gate_20261102/HELDOUT.json` | Using no new data: take the published `english_fusion` operating point (recall 0.991, FPR 0.068) and the record's 1042 judge (30/32 real, 13–14/32 salad), and compute the posterior that an accepted string is real text as the salad prior moves from 1:1 to 1:1000; report the prior at which it falls below 1/2 and below 1/10. | At the 1042 judge's rates the posterior drops below 1/2 once salads outnumber real strings beyond about 1:1 and below 1/10 near 1:9, so a solver that emits hundreds of candidates and one truth cannot be graded by an accept/reject judge without a prevalence correction — a stronger statement than "the false-accept rate is too high". | 1 h |
 
 
 ## Duplicates and already-covered rows (no credit)
@@ -796,6 +895,23 @@ Dawson's optimisation heuristics (S2158-1, mean key entries correct rising from 
 25.08/27 at 800), Kopal's fixed-temperature homophonic annealing (S2158-25), and Tamburini's coupled annealers
 (S2158-24) — so no new annealing body was sought and the family table's annealing row is unchanged apart from
 the pointer. That is also the reason this session spent its reading on calibration rather than on Stage 4.
+
+**Fourth session's check.** The three new bodies are clean: `pygarble` and `Nostril` return zero hits
+anywhere in `notes/`, and `MFL` returns zero. `gibberish` (10 files) and `nonsense` (9) return only
+passing uses in other notes, never a detection method with a measured rate. `predictive value` returns one hit,
+in GATHER_2158 (the 1993 guide, on Bayesian priors), not a computation. Two near-duplicates are real and are
+recorded rather than counted:
+
+* **Friedman's high-frequency-letter judging is already in the record as a device, not as a statistic.**
+  S2139-19 is Friedman's *Methods for the Solution of Running-Key Ciphers* (1918, Riverbank 16) and its
+  credited item F2139-20 quotes "best assortment of these high-frequency letters" as a way to keep column
+  candidates in a depth. That row says *what* he judged with; Pommerening says *how well it works* — the
+  threshold, both error rates and the predictive value, none of which F2139-20 carries. The 1918 MFL test
+  itself is also not in the already-credited IC paper (S2214-14), which begins from the coincidence count.
+  The item is therefore counted once, and this note records that the *device* was already known.
+* **The `.038/.066` coincidence contrast is not reused here.** Pommerening's chapter also restates it; as in
+  the first session's treatment of the War Department printing, a restatement of an already-quoted definition
+  earns nothing.
 
 ## Found, not read
 
@@ -838,13 +954,24 @@ Kirchenbauer 09:10–09:12; McKay et al. 09:15–09:19, after two failed URL gue
 09:00–09:27, with a final pass re-checking the quoted numbers against the extracts (writing, overlapping the
 reading above). Span **30 minutes: about 16 reading, about 26 writing.**
 
-**Whole step: 98 minutes of measured span, roughly 75 minutes reading sources and 56 minutes writing,
-with about 20 minutes of the two overlapping.** Elapsed span was close to the 110 minutes the continuation set;
+**Session 4 (09:18:41–09:34).** Re-read this note, the pending rows and the receipts, and checked the lane's
+not-yet-visited list, 09:18–09:21 (3 min reading); that list's next item is unicity distance, which this task
+reserves for another step, so the session took the note's two open holes instead: one web search, then the
+Pommerening chapter (89 pp, text-extracted) and the two gibberish-detection bodies 09:21–09:31 (6 min reading
+plus extraction), note edits and the cross-check against F2139-20 09:31–09:33, receipts 09:33–09:34. Span
+**15 minutes: 9 reading, 6 writing.**
+
+**Whole step: 115 minutes of measured span, roughly 84 minutes reading sources and 62 minutes writing,
+with about 31 minutes of the two overlapping.** The continuity target was 110 minutes from 07:49, reached at
+09:39; the sessions ended at 09:34, close to it;
 *reading* minutes were below that, and the shortfall is supply, not padding. Of the bodies the task named, two
 were already credited (a further section earns no source) and seven could not be obtained at all — Sinkov,
 Beker–Piper, Sibun–Reynar, Dunning's 1994 memo, Botha–Barnard, Forsyth–Savi-Naini, and the Ganesan–Sherman
-technical report that carries the only published power table against a frequency-matched null. The nineteen
-follow-on bodies read across the three sessions are what the remaining supply contained; the honest boundary is
+technical report that carries the only published power table against a frequency-matched null. The twenty-two
+follow-on bodies read across the four sessions are what the remaining supply contained, and the fourth session
+found that the two families the earlier sessions had marked *uncalibrated* — the most-frequent-letters test and
+word-list coverage — do have published operating points, in 1918 lecture material and in the garbage-text
+literature rather than in cryptanalysis. The honest boundary is
 that reading further would have meant unicity-distance or redundancy theory, which this task reserves for the
 next lane-2 step. The closing minutes went to verification of quoted numbers against the extracts (the χ²/IC
 arithmetic, the NIST minimum lengths, Guo's three ECE values) and to receipts rather than to new bodies, because

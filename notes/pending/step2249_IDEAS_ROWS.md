@@ -2,9 +2,10 @@
 
 Folded by lane 1 into `notes/IDEAS.md`. Do not edit lane-1 files from here. This was a reading step: no test,
 solver, statistic on the Eyes, fit or render was run, and no Eye input was read, hashed or searched. It ran in
-three sessions (07:49–08:33, 08:32–08:58 and 08:56–09:35 UTC, 2026-12-02); the counts below are for the whole step.
+four sessions (07:49–08:33, 08:32–08:58, 08:56–09:27 and 09:18–09:34 UTC, 2026-12-02); the counts below are
+for the whole step.
 
-Final counts: **28 sources, 46 information items, 11 ideas** (all ideas unrun). Twelve further bodies named by
+Final counts: **31 sources, 50 information items, 13 ideas** (all ideas unrun). Twelve further bodies named by
 the task are already credited in the record (`S2214-14` Friedman IC, `S2158-32` the 1993 Ganesan–Sherman
 guide, `S2136-17` Dhavare et al., `S2151-3`/`S2151-4` Nuhn et al., `S2151-1` Ravi–Knight, `S2132-39`
 Kambhatla, `S2132-30` Kullback, `S2137-13` Lindemann–Bowern whose §4.2 is quoted but not counted, and the
@@ -13,9 +14,18 @@ named works were not obtainable: Sinkov and Beker–Piper (archive.org lending-o
 (no copy on CiteSeerX or in the Wayback Machine), Dunning's 1994 memo, Botha–Barnard, Forsyth–Savi-Naini
 (paywalled) and the Ganesan–Sherman technical report TR CS-93-03.
 
-The item count is 46 against the guide's "about 25". If a reviewer wants the guide honoured, the ten least
+The item count is 50 against the guide's "about 25". If a reviewer wants the guide honoured, the ten least
 load-bearing rows are F2249-17, -19, -22, -30, -33, -35, -41, -43, -44 and -45, each drawn from a body read for
-other rows or taken as a methodological rule from another field.
+other rows or taken as a methodological rule from another field. The fourth session's four rows (F2249-47 to
+-50) are all load-bearing: they are the only published α, power and predictive-value figures in the step.
+
+The fourth session's new finding is that the two families the earlier sessions had marked *uncalibrated* do
+have published operating points: Friedman's most-frequent-letters test was calibrated in 1918 with both error
+rates and a predictive value at ten and twenty letters, and word-list coverage was measured in the 2018–2026
+garbage-text literature at a 4–7% false-accept rate against random strings and a 20% miss on hand-written
+junk. The one-line consequence is that a frequency-family judge is provably blind to the record's own
+frequency-matched null, which is why the record's threshold tuning has never converged.
+
 
 ## Two-sentence summary (plain English)
 
@@ -46,6 +56,8 @@ secular text of the same length, so the decisive control is a matched different 
 | 1 | 2249-CLLRAUDIT | A judge's failure is either a ranking failure or a threshold failure, and published detection evaluation separates them (Cllr against a do-nothing reference of 1, split into discrimination and calibration loss by isotonic regression). | Recast the frozen 4-gram/OOV judge as an LLR, calibrate on half the 384 real and 512 NONE packets, test on the rest plus salads; report Cllr, Cllr − Cllr_min and ECE at 50/50 and 1:10 mixes. | UNRUN (2–3 h). Prediction: Cllr > 1 on a balanced mix with the excess in the calibration term, so no threshold move can rescue it. |
 | 1 | 2249-EASYNEG | Published open-set false-accept figures are measured against other natural languages, which are easy negatives; a salad is the hard negative. | Score four negative classes (nine other languages, matched no-double salads, human gibberish cut to length, real windows) at one operating point; report precision/recall per negative class. | UNRUN (2 h). Prediction: other-language false accepts are at least an order of magnitude rarer than salad false accepts. |
 | 1 | 2249-CONFBATTERY | A guaranteed false-accept rate needs a conformal calibration set and the exchangeability premise; the standard battery's arithmetic says ~1/α null strings (100–1,000) and a p-value-uniformity check, not one pass. | Calibrate on 1,000 nulls (500 salads, 500 real windows), form conformal p-values, check the pass proportion (p̂ ± 3σ) and the p-value histogram on 200 held-out queries, then swap books. | UNRUN (2–3 h). Prediction: coverage holds for the salad direction and fails book-held-out; the p-value histogram spikes at 1, the signature of an uninformative score. |
+| 1 | 2249-MFLCALIB | Friedman's most-frequent-letters test has the best published calibration of any plaintext judge here (67% power at α 2.4% at ten letters, 90% at α 1.9% at twenty, checked on 2,000 real chunks at 68%), but it is a function of the letter histogram, so a null matched on that histogram must return only its nominal α. | Implement the published score with a 27-symbol English set; calibrate T on real prose at 1,027 letters to α = 1%; measure power against uniform random and against 0th/1st-order strings from the same histogram at 100/300/1,027 letters. | UNRUN (1.5–2 h). Prediction: ≈99% power against uniform random at every rung, ≈α against the matched null at every rung — the best-calibrated family is provably blind to the record's null, and no length gains on it. |
+| 1 | 2249-PREVALENCE | An accept/reject judge is useless for a solver that emits hundreds of candidates, because at a 2.4% α one accepted ten-letter string in four is noise; the published fix is to report predictive value at the real prevalence. | No new data: compute the posterior that an accepted string is real text for the 1042 judge's rates as the salad prior moves 1:1 → 1:1000; report the priors where it falls below 1/2 and 1/10. | UNRUN (1 h). Prediction: below 1/2 near a 1:1 salad prior and below 1/10 near 1:9, so prevalence correction is mandatory, not a refinement. |
 
 ## Not run, and not to be read as a result
 

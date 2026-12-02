@@ -89,3 +89,18 @@ fetched and its title checked in the extracted text before any row was written.
 Scratch deleted at the end of the session: the extracted `.txt` of the NIST suite and of the conformal tutorial
 (the two largest extracts, ~480 KB together) and the wrong-paper download. The nine PDFs (about 21 MB) and the
 remaining extracts are kept because every quoted number in the new section comes from them.
+
+## Fourth session (09:18–09:44 UTC, 2026-12-02)
+
+Retrieved 09:21–09:31 UTC; all HTTP 200, hashes of the exact objects downloaded.
+
+| Step ID | File | Bytes | SHA-256 |
+| --- | --- | ---: | --- |
+| S2249-29 | `pommerening.pdf` — Pommerening, *Language Statistics* ch. 1 (4el.ch library copy, 89 pp) | 779,068 | `65d241f287b334afd5a063c84ca1e717a40f996e67f16a746228318165980292` |
+| S2249-30 | `pygarble_bench.html` — pygarble benchmark page (Zenodo preprint DOI 10.5281/zenodo.23312785) | 57,509 | `b934eca5fa233568c5f060627c41bf77069c7ffe6adede04d7944ef5ae29e8e7` |
+| S2249-31 | `nostril.pdf` — Hill, JOSS 3(25):596 (2018) | 131,507 | `685fd88922bc9921a7d9440b4f0f58fbfaf0a2a3b541427a9043315afe0209a0` |
+| S2249-31 | `nostril_readme.md` — project README carrying the four result tables | 14,485 | `ac9a1c63777d2af60f8e3f54815589e64e698f9dc649d7935dd8f7cc3d30a05c` |
+
+Extracted text (`pommerening.txt`, `nostril.txt`) lives beside the PDFs in the same ignored directory. The
+Pommerening PDF is a 89-page lecture-note compilation; only chapter 1 (pp. 1–12 of the numbering, the MFL test
+and its empirical check) contributed, and §2 of the chapter is where the German and French repeats are.

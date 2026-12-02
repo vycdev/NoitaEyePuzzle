@@ -201,3 +201,25 @@ nothing else is altered. Superscripts lost in PDF text extraction are restored i
 * §12: "our most telling evidence against the 'codes' is that we cannot find them."
 * §3: "Using 200 million random permutations, we estimate the permutation ranks for P2 and P4 to be about
   1.9 × 10⁻⁶ and 6.8 × 10⁻⁷, respectively."
+
+## Fourth session quotes (verbatim, from the objects above)
+
+* **S2249-29** (MFL test, ch. 1): "For English take ETOANIRSHD that make up 73.9% of an average English text
+  but only 10/26 ≈38.5% of a random text." … "Then (in the long run) we'll miss 2.4% of all true plaintexts …
+  On the other hand we'll discard only 67.1% of all random strings and erroneously keep 32.9% of them." …
+  "the predictive value of the decision 'English' is about 75% ≈976/1305. That means that if we pick up texts
+  (of length 10) with a score of at least 5, then (in the long run) one out of four selected texts will be
+  random." … "The power calculations for the tests—not the tests themselves!—relied on the independency of the
+  letters in a string. This assumption is clearly false for natural languages." … "The empirical values amount
+  to a power of 68% (instead of 67%) and a predictive value of 75% (75%)." … "she wants to bound the number of
+  missed true plaintexts at a very low level—a missed plaintext renders the complete cryptanalysis obsolete."
+* **S2249-30** (pygarble benchmark): "Its only junk is random lower-case strings, which are easier than real
+  junk." … "The file has no clean rows, so it measures only the capture rate: the share of rows a method flags.
+  It says nothing about false positives." … "Long documents are not measured." … "26.4 percent of the tweets
+  carry mojibake from emoji decoded with the wrong encoding, and the dataset labels them clean."
+* **S2249-31** (Nostril README): "A vexing result is that this system does more poorly on supposedly 'random'
+  strings typed by a human. I hypothesize this is because those strings may be less random than they seem: if
+  someone is asked to type junk at random on a QWERTY keyboard, they are likely to use a lot of characters from
+  the home row (a-s-d-f-g-h-j-k-l), and those actually turn out to be rather common in English words." …
+  "the algorithm does not perform well on very short text, and by default Nostril imposes a lower length limit
+  of 6 characters".
