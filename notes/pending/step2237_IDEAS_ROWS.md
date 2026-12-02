@@ -1,11 +1,10 @@
 # Step 2237 pending rows for the IDEAS ledger (lane 2 · gather, reading only)
 
-Twelve untested ideas from `notes/gather/GATHER_2237.md`. Every one is a proposal about how to
-separate generative mechanisms from the two recorded facts; none was run. Each carries what it predicts
-about the published glyphs and a rough cost, per the gathering rules. The step also recorded 49 sources
-and 47 information items, which are not ideas and are not counted here. The step ran in two sittings
-(23:23:41 to 00:26 UTC, about 63 minutes, short of the brief's 110-minute mark) and read 15 new
-sources in the second one.
+Sixteen untested ideas from `notes/gather/GATHER_2237.md`. Every one is a proposal about how to separate
+generative mechanisms from the two recorded facts; none was run. Each carries what it predicts about the
+published glyphs and a rough cost, per the gathering rules. The step recorded 68 sources and 65 information
+items, which are not ideas and are not counted here. It ran in three sittings (23:23:41 to 00:45 UTC, about
+82 minutes of wall clock) and read 19 new sources and 18 new items in the third one.
 
 | ID | Idea | Predicts about the published glyphs | Rough cost |
 | --- | --- | --- | --- |
@@ -22,15 +21,22 @@ sources in the second one.
 | 2026-12-02 / Tier1 / I2237-11 | Self-consistent null for the double count: use the observed histogram as the plug-in null, whose expected adjacent-equal pairs are `1,018·Σ p̂² = 1,018(1 + χ²/n)/83 ≥ 12.265`, so the reference expectation rises with skew rather than falling. | Under any histogram compatible with the record, independent draws give at least about 12.3 doubles, so a zero count cannot be blamed on a skewed label distribution; it closes the last escape route for an i.i.d. source. | 15–20 min, no solver |
 | 2026-12-02 / Tier1 / I2237-12 | Block-complexity profile at n = 3, 4, 5 and 6 (n=2 is I2237-7): count the distinct n-blocks per body and pooled, and compare with the saturated legal-word count `83·82^{n−1}` and the `83ⁿ` ceiling. | A no-repeat Markov source saturates the legal count at every small n, whereas a de Bruijn order-2 fragment has p(2) equal to its pair count and then saturates; a repeated window forces a deficit. A handful of integers, so no cell table and no power argument is needed. | 20–30 min, no solver |
 
+| 2026-12-02 / Tier1 / I2237-13 | Lag-wise difference-duplicate census (Costas signature): for each lag k = 1…12 list the consecutive differences `x_{i+k} − x_i` within each body and count how often a value repeats within that lag; compare with zero (a Costas-style designed permutation), with about `C(83−k,2)/165` duplicate pairs per lag for a random permutation (20.13, 19.64, 18.2 at k = 1, 2, 5), and with a Markov reference. | A designed permutation block predicts no repeats in any lag row; a memory-1 reader predicts the random-permutation count; the gap is a factor of about 20 at lag 1. It is a block hypothesis, so a defect is not evidence about the reader. | 30–45 min, no solver |
+| 2026-12-02 / Tier1 / I2237-14 | Shortest-square census: per body, the smallest half-length h with an adjacent `xx`, the count of squares at each h up to 6, and the longest square-free prefix. | Fact 2 already forbids h = 1. A distance-w encoder forbids every square with h ≤ w and permits h > w, so the shortest square bounds `w < h_min` directly; a square-free generator predicts none at any h; the memory-1 chain permits h ≥ 2 freely. One integer separates three mechanisms. | 20–30 min, bookkeeping |
+| 2026-12-02 / Tier1 / I2237-15 | Sliding 83-window permutation check: at every start position, ask whether the 83 consecutive glyphs are all distinct, and pool over the roughly 300 available windows. | A block draw with block length 83 gives a permutation window at each block start; a maxentropic no-repeat chain gives one with probability `83!/83^83 = 2^{-115.2}`. Uses every window rather than a prefix. | 30 min, no solver |
+| 2026-12-02 / Tier1 / I2237-16 | Gap-ratio census of the recorded windows: for each window take `α = offset/length`, compare its length with the random-stream prediction `(α+1)·1.569` glyphs at k=83, n=1,027, and report the smallest α. | A 30-glyph copy at offset 543 is exactly what a random 83-ary stream of this size produces, so length alone is not surprising; the informative quantity is α. Windows with α near the random value weaken the copy evidence, and any window with α of 1–2 at length 20+ has no random explanation. | 20–30 min, bookkeeping on the recorded offsets only |
+
 Summary for the ledger (two sentences):
 
-Reading only. Forty-three public sources on sampling without replacement, occupancy, constrained-channel
-capacity, Smirnov words, de Bruijn and universal cycles and the NIST test battery show that a
-1,027-glyph 83-label stream cannot be one without-replacement run, that the no-adjacent-repeat
-constraint costs only 0.0175 bits per symbol and makes both recorded facts free (with a distance-w
-variant costing 0.47 bits per symbol at w=23 that is also compatible with the recorded copies), and that
-de Bruijn traversals are refuted by any genuine repeated window. The observation that would separate the
-surviving mechanisms is a one-cell count — equal labels at lag 2, or whether trigrams repeat — not the
-marginal histogram and not a block table, since an 83-ary block test at m=2 needs 6,889 cells against
-1,018 pairs and NIST's own rules cap the block length at four at this size; twelve such tests are written
-down and none was run.
+Reading only. Sixty-eight public sources on sampling without replacement, occupancy and coupon collection,
+constrained-channel capacity, Smirnov and square-free words, de Bruijn and universal cycles, Costas arrays,
+group sequencings and sequence-matching extremes show that a 1,027-glyph 83-label stream cannot be one
+without-replacement run, that the no-adjacent-repeat constraint costs only 0.0175 bits per symbol and makes
+both recorded facts free (its graph is the Kautz digraph K(82,1) with 83 vertices and 6,806 arcs, and the
+distance-w variant costs 0.47 bits per symbol at w=23 and is also compatible with the recorded copies), and
+that de Bruijn traversals are refuted by any genuine repeated window while square-freeness is not. Two
+readings change how the record should be framed: flatness is the fastest histogram for coupon completion, so
+exact flatness is a real design constraint costing 256 bits at this length rather than a neutral symmetry;
+and the longest *gapped* repeat in a random 83-ary stream of 1,027 glyphs grows like `(α+1)·1.569`, so a
+30-glyph copy is unremarkable at gap ratio 18 and the discriminating quantity is the gap, not the length;
+sixteen tests are written down and none was run.

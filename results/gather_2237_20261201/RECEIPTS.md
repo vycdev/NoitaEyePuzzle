@@ -153,3 +153,87 @@ of the eyes was computed.
 f95c846f190041643053165d4e463a61df0e9c74b5647f919bc7a88d8e7d8786  notes/gather/GATHER_2237.md
 d1ffbf432d5115dd3516385b02961018443d7c10791b8657c83b3639634a08f2  notes/pending/step2237_IDEAS_ROWS.md
 ```
+
+## Third sitting (2026-12-02, 00:26–00:45 UTC)
+
+Resumed per the continuation brief; nothing already in the note was re-read. Reading only: no Eye input
+file opened, hashed or searched; no statistic of the eyes computed; no deck, sequence, solver, fit or gate
+run. The only computation was calculator arithmetic on the sources' own formulas, recorded in the note's
+labelled arithmetic sections.
+
+### Fetch log (public sources only; nothing behind a login)
+
+| Source | URL | HTTP | bytes |
+| --- | --- | --- | --- |
+| NIST gallery (checked for a hypergeometric entry) | https://www.itl.nist.gov/div898/handbook/eda/section3/eda366.htm | 200 | 9,938 |
+| NIST `eda366k`–`eda366p` (probes) | https://www.itl.nist.gov/div898/handbook/eda/section3/eda366{k..p}.htm | 200 | 102,752 each (generic shell) |
+| S2237-59 | https://www.itl.nist.gov/div898/software/dataplot/refman2/ch8/hyppdf.pdf | 200 | 13,257 |
+| S2237-50 | https://www.pmf.ni.ac.rs/filomat-content/2017/31-20/31-20-28-4422.pdf | 200 | 342,953 |
+| S2237-52 | https://mat.uab.cat/matmat_antiga/PDFv2014/v2014n02.pdf | 200 | 3,935,739 |
+| S2237-53 | https://arxiv.org/pdf/1412.3626 | 200 | 337,731 |
+| S2237-54 | https://www.combinatorics.org/ojs/index.php/eljc/article/download/v11i1r14/pdf | 200 | 341,182 |
+| S2237-56 | https://arxiv.org/pdf/1102.5727 | 200 | 357,781 |
+| S2237-57 | https://arxiv.org/pdf/1608.00155 | 200 | 1,514,563 |
+| S2237-58 | https://www.combinatorics.org/ojs/index.php/eljc/article/download/DS10/pdf | 200 | 1,020,424 |
+| S2237-60 | https://arxiv.org/pdf/1801.05376 | 200 | 466,835 |
+| S2237-61 | https://www.columbia.edu/cu/simontavare/STpapers-pdf/t20b.pdf | 200 | 740,280 |
+| S2237-62 | https://garfield.library.upenn.edu/classics1989/A1989T566400001.pdf | 200 | 262,954 |
+| S2237-63 | https://www.uni-due.de/imperia/md/content/dc/luo-fu-vinck-2003.pdf | 200 (via search excerpt; the same PDF body was read) | — |
+| S2237-64 | https://cmrr-star.ucsd.edu/static/pubs/Survey_for_a_Decade_of_Coding_for_DNA_Storage.pdf | 200 | 1,387,517 |
+| S2237-65 | https://hal.science/hal-01565941/document (read through the search integration's body text) | — | — |
+| S2237-66/67 | https://dornsife.usc.edu/msw/wp-content/uploads/sites/236/2023/09/msw-063.pdf and msw-132.pdf (read through the search integration's body text) | — | — |
+| S2237-68 | https://vigna.di.unimi.it/ftp/papers/CollBirth.pdf (read through the search integration's body text) | — | — |
+| (negative) CMRR single file | https://ronny.cswp.cs.technion.ac.il/wp-content/uploads/sites/54/2016/05/chapters1-9.pdf | 200 | 1,802,412 |
+| (negative) arXiv metadata API | http:///https://export.arxiv.org/api/query?... | 403 | 134 (every query, both schemes, with and without a browser UA) |
+| (negative) Fog, Wallenius | https://www.agner.org/random/nchyp.pdf | 200 | 1,496 (truncated; extractor: "Stream has ended unexpectedly") |
+| (negative) EMIS mirror of Drakakis | https://emis.muni.cz/journals/HOA/JAM/Volume2006/026385.pdf | 000 | 0 |
+
+Four sources (S2237-63, 65, 66/67, 68) were read through the search integration's returned body text
+rather than as local PDF files; the passages quoted in the note come from those body texts and each is
+attributed to the paper it belongs to. No paywall was bypassed and no login was used anywhere.
+
+### SHA-256 of the third sitting's saved files (before deletion)
+
+```
+edf249cd8e9aef09d2b0dd82dc64165dfaad01fb2f86bc4d0acf6256fadae324  ewens72.pdf (262954)
+769e340c7ff3bb7782e3723b5a05c0e2a823f497d4ef3a3f7934bc70c23d0461  tavare.pdf (740280)
+483b6eb0c160ba82cd272d8b32ac179fbefa63c5acf3a42adf8b7359898ca805  shur_power.pdf (466835)
+8d066f51b36547f29dc0880820d91571061ca5360377d3904bdae79221bda07a  ollis_ds10.pdf (1020424)
+d914e303a3caa0f67f5a1739cafb56436a6bc4c01f56d295ea704ce95e812c7e  nist_gallery.html (9938)
+ec3cfc0108a360896cdc326b4618e46bff1078d69ccc6a0d9f9b1c3b52d75127  nist_hyppdf.pdf (13257)
+376a7755112168aa260a6af706bb75afa292f70e7d2d897d076f657295e4ea4e  kautz_filomat.pdf (342953)
+17124b2eac61274db99a41e017d9eb2502174ab2750ebd38af17874c555f6652  ccp_uab.pdf (3935739)
+34b0891b5eb3c63c3adbdcbe7106fd6f69ee85238ac545d57cc794f62dab8e42  doumas.pdf (337731)
+a771cec7038ba6eeab10745508e415d3f6b70ab83a88950497b2c2f073d531b0  drakakis2.pdf (357781)
+e68c37cc806299898d79c5221bc9232267ba180cb073517685e96ed62b05fe17  urn_ecol.pdf (1514563)
+ff5f2d115e8cbba8dd2c079d137c6cde7a5f3ea92a839b39eb9198b1f3b153eb  rg_squarefree.pdf (341182)
+8b9538aa57094f164cb7980aac0ec91c3b6aa9351174661bef0db407c5a1e539  dna_survey.pdf (1387517)
+0d14d3e7badbf4ad8123a6cd7444e7327ceb5356839a18fef039e763b15103fb  cmrr_all.pdf (1802412)
+da969bb729761e7a8f14ce3c3578a81f35d68db8d17fa030730040fd27740320  fog_nchyp.pdf (1496, truncated)
+c996c0469ef05ff6fdd1f7cefbc3f7e109bb21969de42fcf591498a828a7ad5f  arxiv_*.xml (134 each, 403 body)
+```
+
+These copies (and the `.txt` extraction files) were deleted after the hashes were recorded; they are public
+and refetchable from the URLs above.
+
+### Note hashes at commit
+
+Recorded in the commit message and re-computed below at closeout:
+
+```
+sha256  notes/gather/GATHER_2237.md
+sha256  notes/pending/step2237_IDEAS_ROWS.md
+```
+
+No Eye input file was read, hashed or searched in any of the three sittings; no deck, sequence, solver, fit,
+gate, render or Eye statistic was produced; `scratch/` was not touched.
+
+Closeout hashes (third sitting, staged bytes):
+
+```
+f9f391fe66041a00d843b42ff3d7658e50e79e76345c47999ecc5f99f9156a20  notes/gather/GATHER_2237.md
+45fd232e1061a1e98f2c963147e359cb184101ab5f6059a54abf3129a88e6ef1  notes/pending/step2237_IDEAS_ROWS.md
+```
+
+Totals for the whole step: 68 sources (S2237-1…68), 65 information items (F2237-1…65), 16 ideas
+(I2237-1…16), all unrun; 82 minutes of wall clock; `check_artifact_budget.py` PASS on the staged set.
