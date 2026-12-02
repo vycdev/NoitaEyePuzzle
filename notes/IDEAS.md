@@ -13,7 +13,7 @@ verse against matched prose and verse nulls, without running it here.
 
 # Step 2253 — the Kalevala, its metre, its editions, its eyes, and the lane-1 corrections
 
-Reading only; nothing was run, fitted or measured, and no glyph was counted. Thirty-one sources, twenty-one information
+Reading only; nothing was run, fitted or measured, and no glyph was counted. Thirty-two sources, twenty-one information
 items and eight unrun ideas are in [GATHER_2253](gather/GATHER_2253.md); receipts under
 `results/gather_2253_20261202/`. This is the lane-1 place no gather note had read; the October Kalevala crib work is
 not reopened.

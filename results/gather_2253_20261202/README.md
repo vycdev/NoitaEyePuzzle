@@ -16,11 +16,18 @@ Reading-only step. Clock from `date -u`; no test, score, fit or measurement was 
 | 11:30:58 | Sources table written |
 | 11:32:12 | Information table written |
 | 11:36:40 | Further reading and ledger corrections written |
+| 11:41:36 | checkpoint commit pushed |
+| 11:45:00-11:57:00 | second sitting: Kanteletar, Piechnik conclusions, runos 6-41 for the gaze formulas |
 | 11:37:51 | receipts written (first checkpoint) |
+
+## Split
+
+Approximate: reading 54 minutes (11:03-11:57), writing 26 minutes (tables, corrections, receipts). Short of the
+120-minute reading floor by about 66 minutes; stated, not padded.
 
 ## Counts
 
-- Sources read and credited: 31 (S2253-1..31).
+- Sources read and credited: 32 (S2253-1..32).
 - Counted information items: 21 (F2253-1..21).
 - Ideas: 8 (I2253-1..8), all unrun.
 - Bodies already credited and not re-read: S2134-1..-9, S2199-1..-49, S2208-51, S2213-31, S2216-11.
