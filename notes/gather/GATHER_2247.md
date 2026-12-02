@@ -651,6 +651,22 @@ them unfoded would destroy content.
   count, the 42 fixed labels and the 8.381 % Finnish share are hand arithmetic on published constants or on
   counts in a downloaded table, and each is marked.
 
+### Found, not read (links collected; not counted as sources)
+
+| item | route tried | result |
+| --- | --- | --- |
+| Aksoy–Çeşmelioğlu–Meidl–Topuzoğlu, FFA 15 (2009) 428–440 | publisher DOI, Sabancı EPrints 13230, author page, citation search, CORE (7 routes over three sittings) | abstract only; "full text not available" |
+| Topuzoğlu, *The Carlitz rank …: a survey* (2014) | Sabancı record, ScienceDirect | paywalled |
+| Anbar–Meidl et al., *Recent developments* (2018) | Sabancı EPrints 46649, Springer | record only; paywalled |
+| Ito, *Transitive permutation groups of degree p = 2q+1* (1963) | Project Euclid, AMS | bot walls |
+| Szőnyi, *Around Rédei's theorem* (1999) | Elsevier/ACM | abstract only, and wrong sense (F2247-30) |
+| *O'Nan–Scott theorem*, Encyclopedia of Mathematics | encyclopedia page | 332-byte block |
+| Hou, survey (2015) | ScienceDirect | shell page |
+| LMFDB transitive groups, degree 83 | `Groups/Transitive/?n=83`, with and without cookie | JS gate, no body |
+| GAP `transgrp` manual chapter | two URLs | 404 / package index without a degree table |
+| ScienceDirect S0377042713003804 | direct fetch | 1.2 MB JS shell, no body |
+| CORE search for the 2009 title | core.ac.uk | Cloudflare challenge |
+
 ## Sources
 
 | ID | source | status | what was read | counted? |
