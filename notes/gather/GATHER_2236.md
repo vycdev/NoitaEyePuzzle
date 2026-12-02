@@ -754,9 +754,9 @@ exactly as Diaconis's account (F2236-44) says for the full deck.
 
 ## 8. Fourth sitting: the geometry of the step, and the scan that is not a random draw
 
-Two bodies about the *adjacent* walk, read for the corner stage 5 asked for: what happens when the step is
-tied to a position (a neighbour) rather than to two random cards, and when the order of positions is
-fixed. This is the shape closest to the record's ring models — the coverage solver's "emit, advance +1,
+Three bodies about the *adjacent* walk, read for the corner stage 5 asked for: what happens when the step
+is tied to a position (a neighbour) rather than to two random cards, when the order of positions is fixed,
+and what the projection of that walk looks like at the threshold. This is the shape closest to the record's ring models — the coverage solver's "emit, advance +1,
 then site-attached swap" is a deterministic scan — so the numbers matter even though no test is run.
 
 **Defant (2026), adjacent transpositions on a cycle (S2236-39).** `n` distinct cards on the vertices of a
