@@ -16,7 +16,7 @@ this corner supplies documented cases and stated criteria. It serves no decode a
 
 **Five-line summary.**
 
-1. Fifty-five source rows were read across four named places — the Codex Seraphinianus (maker interviews, the Decodex,
+1. Fifty-six source rows were read across four named places — the Codex Seraphinianus (maker interviews, the Decodex,
    a scholarly essay, a computable-analysis thesis, a transliteration study and a statistical appraisal), Xu Bing's
    *Book from the Sky* (the artist's own account of carving it, two museum accounts, a curator's essay), asemic theory
    (the movement's definition, two scholarly treatments and three reviews) and two constructed scripts with published
@@ -374,6 +374,7 @@ Each line is one published criterion, its source, and what it would look like on
 | S2261-53 | [Dongba script, Wikipedia](https://en.wikipedia.org/wiki/Dongba_script) | a living mnemonic pictography with author-dependent meanings | §description |
 | S2261-54 | [Lingua ignota, Wikipedia](https://en.wikipedia.org/wiki/Lingua_ignota) | Hildegard's 23 invented letters and 1,011-word glossary | full |
 | S2261-55 | [Richard Sproat, "Reply to Rao et al. and Lee et al.", *Computational Linguistics* 36(4), 2010](https://aclanthology.org/J10-4017.pdf) | the sceptic's own reply | full |
+| S2261-56 | [Justin Taylor, "The Codex Seraphinianus", *The Believer*, May 2007](https://www.thebeliever.net/the-codex-seraphinianus/) | a literary essay; Shelley Jackson on the book, and the double-translated Calvino preface | full |
 
 ## Information items (F2261-n)
 
@@ -506,6 +507,11 @@ Each item is one checkable fact, the reading date is 2026-12-02 for all, and the
 | F2261-123 | S2261-55: a claim is judged on its own evidence, not on later support. | "A problematic paper that cannot stand on its own does not become unproblematic even if subsequent research were to show the conclusions to be correct" | Sets the unit of evidential judgement: the argument as published. |
 | F2261-124 | S2261-55: the statistical demand is a corpus of real non-linguistic systems to compare against. | "electronic corpora do not exist on which one could carry out the kinds of statistical tests… there is no such set of corpora" | Statistics need a matched baseline of actual non-scripts; this is what an asemic control corpus would provide. |
 | F2261-125 | S2261-55: sign counts of non-linguistic systems are far below script inventories. | "the number of distinct signs in the systems he examines is 44, 'a far cry from the 400 or so signs in the Indus script'" | A published gap in inventory size, offered as the discriminating quantity. |
+| F2261-126 | S2261-56: the maker answered a 2006 interview request but never the questions. | "It was the last I heard from him. For whatever reason, Serafini did not answer any of the questions I sent" | A documented refusal: the maker's silence is itself part of the record. |
+| F2261-127 | S2261-56: a novelist's description of the intended effect is "hover on the verge of scrutability". | "it's probably meant to hover on the verge of scrutability, to constantly hold forth the possibility of being read but stay resistant at the same time" | An independent reader states the design target the maker implies. |
+| F2261-128 | S2261-56: the same reader calls it "a really really elaborate inkblot". | "You could see this as a really really elaborate inkblot… it teasingly asks to be read and then refuses" | The Rorschach comparison recurs from three unconnected readers (maker, critic, novelist). |
+| F2261-129 | S2261-56: Calvino's preface treats the script as possibly very like ours. | "the writing… could have developed very similarly to ours in a linguistic forum that is unknown to us, without being altogether unknowable" | A published argument that resemblance is not evidence of relation. |
+| F2261-130 | S2261-56: the in-book Rosetta-stone drawing translates the hieroglyphs, not the script. | "The image is concerned with the translation of the hieroglyphics, not the Serafinian script" | The bait image is internally consistent and still leads nowhere. |
 
 ## Ideas (I2261-n) — none was run
 
