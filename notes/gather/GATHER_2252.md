@@ -686,11 +686,11 @@ length, candidate count and threshold, not a computation.
   note **11:10–11:12**, ran the checks and committed at **11:12 UTC**. Session 4 (this continuation): resumed
   **11:13:34 UTC** (`date -u`), read one further body (Boneh–Shoup ch. 2) and the record's own step-2250 entries
   between **11:14 and 11:21 UTC**, spent **11:15–11:19** on three refused metadata routes, and revised the note
-  **11:20–11:33 UTC**, committing from **11:22 UTC**.
-- Measured split for the whole step, from `date -u` readings: **reading about 79 minutes** (23 + 30 + 17 + 9),
-  **writing, revision and checks about 27 minutes**, over four sessions spanning
-  09:50–11:35 UTC of wall clock; fetch, tool and waiting time is counted in neither. Reported as
-  measured rather than rounded up: **the guide's 120-minute reading floor and the continuation's 110-minute marker at 11:39 UTC were
+  **11:20–11:24 UTC**, committing from **11:22 UTC**.
+- Measured split for the whole step, from `date -u` readings: **reading about 78 minutes** (23 + 30 + 17 + 8),
+  **writing, revision and checks about 25 minutes**, over four sessions spanning about 95 minutes of wall clock
+  (09:50–11:25 UTC). The three figures do not sum exactly, because fetching, tool calls and waiting are counted
+  only in the wall figure; they are reported as measured rather than rounded up: **the guide's 120-minute reading floor and the continuation's 110-minute marker at 11:39 UTC were
   both missed.** The fourth session closed its reading at **11:21 UTC**, eighteen minutes short of the marker, and
   it is recorded that way rather than padded: five of those minutes went to three refused metadata
   routes (two 429s and one Cloudflare challenge, all recorded), which are neither reading nor a source, and the
