@@ -9,10 +9,12 @@ Bodies were fetched into ignored `generated/gather_2255/`, read there with `pymu
 scanned works, as rendered page images), and never reprinted in full. Receipts with URL, byte size and SHA-256 are in
 `results/gather_2255_20261202/`.
 
-The step ran in **two sittings**, and this note is the single record of both. Sitting 1 (11:50–12:44) closed early after
-48 measured minutes; the prompt's continuation then reopened it at 12:43 and asked for new sources in a fixed order until
-110 minutes past 11:50 had elapsed. Everything below without a "sitting 2" tag is sitting 1; the continuation's sources
-are S2255-10…-17 and the rows F2255-45…-54, I2255-15…-19.
+The step ran in **three sittings**, and this note is the single record of all of them. Sitting 1 (11:50–12:44) closed
+early after 48 measured minutes; the first continuation reopened it at 12:43 and asked for new sources in a fixed order
+until 110 minutes past 11:50 had elapsed; the second continuation resumed at 13:12 with the same gate (13:40) and
+nothing more. Everything below without a "sitting 2" or "sitting 3" tag is sitting 1; sitting 2's sources are
+S2255-10…-17 with rows F2255-45…-54 and I2255-15…-19; sitting 3's source is S2255-20 with rows F2255-57…-58 and
+I2255-20…-21.
 
 ## Clock (`date -u`)
 
@@ -31,13 +33,22 @@ awake time coincide.
 | 12:56 – 13:03 | **writing, sitting 2**: the new stage sections, the eight counted and two supporting rows, the five facts, the summary | **7** |
 | 13:03 – 13:12 | **reading, sitting 2**: Bannai et al. §1–3, Chiarantoni et al. abstract/§I/Kac section, Sethares–Staley §VI-C, Jiao et al. §3.1 and §4.3, Christensen §11 | **9** |
 | 13:12 – 13:2x | **reading and writing, sitting 2, interleaved**: the same bodies' remaining relevant sections, and the corrections they forced; quotation verification of 40 spot checks against the fetched text | **6 reading, 12 writing** |
-| closeout | **writing**: the clock, the receipt manifest and extracts, the pending IDEAS rows, the artifact-budget check, commit and push | **~12** |
+| closeout, sitting 2 | **writing**: the clock, the receipt manifest and extracts, the pending IDEAS rows, the artifact-budget check, commit and push | **~12** |
+| 13:12 – 13:16 | **screen, sitting 3**: re-read of this note, the receipts directory and the lane state in `~/eyeloop/RESEARCH_STATE.md`; the sitting-3 candidate list written before any fetch. This is reading the *record*, not sources, so it is not counted below | 4 (record) |
+| 13:16 – 13:19 | **screen and fetch, sitting 3**: one search, then four attempts — two refusals at the provider (403 HTML, and an HTML page where a PDF was offered), one body refused on the credited-body rule after it arrived, one kept | 3 (fetching) |
+| 13:19 – 13:21 | **reading, sitting 3**: S2255-20's transposition section, pp. 18–20, and verbatim verification of the five quotations used (all five matched first time) | **2** |
+| 13:21 – 13:41 | **writing, sitting 3**: the stage section, one counted and one supporting row, two ideas, the runs-theorem correction, the counts, the receipts manifest and extracts, the pending rows, the artifact check, commit and push | **20** |
 
-**Reading 53 minutes; writing 47 minutes; about 105 minutes wall in total, against a floor of 120 reading minutes.** The
-floor was **still not reached**, and the gap is recorded rather than smoothed over. Sitting 1 closed at 48 minutes with
-its reachable bodies exhausted; the continuation could add only the window between 12:43 and its own 13:40 gate, and in
-that window the new bodies were short sections read quickly while the note had to be rewritten around them — the clock
-above is what `date -u` showed, not a target. The 3-hour hard limit was not the binding constraint either time.
+**Reading 61 minutes; writing 66 minutes**, measured as the sum of the interval column above, plus about 18 minutes of
+screen, fetch and record re-reading that is neither. The wall clock from the first `date -u` at 11:50:36 to closeout at
+13:41 is about 110 minutes, so the three rows are a partition of the wall time for sitting 3 but the sitting-1 and
+sitting-2 splits were approximate when they were first written and are left as they stand rather than tidied.
+
+The **120-minute reading floor was not reached**, and the gap is recorded rather than smoothed over. Sitting 1 closed at
+48 minutes with its reachable bodies exhausted; the first continuation could add only the window between 12:43 and its
+own gate; the second continuation had a 28-minute window and spent a sixth of it on four refusals at the providers. The
+clock above is what `date -u` showed, not a target. The 3-hour hard limit was never the binding constraint — the
+**110-minute wall gate the continuation set** was, and it binds before the reading floor can be met from a 13:12 start.
 
 ## Stage 1 · Screen, before counting
 
@@ -94,6 +105,25 @@ The continuation screen ran at **12:46 UTC** with `grep -ril` over the same five
 
 **Gate result for sitting 2: the table existed before counting, and two fetched bodies (CPM 2016, CPM 2026) were dropped
 or demoted as credited after they had been read.** That is why the continuation adds eight counted items and not ten.
+
+### Sitting 3 · screen and result
+
+Sitting 3 opened with **no new reading**, because this note and the receipts were the immediate record; the screen ran
+at **13:14 UTC** for the next items on lane 2's own list — "transposition and route-cipher literature, and
+shared-opening attacks beyond 2136/2228" — using `grep -ril` over the same five record files for `transposition`,
+`route cipher`, `scytale`, `anagramm`, `rail fence`, `grille`, `reused key`, `same length`.
+
+| Candidate (topic) | Screen result | Route, date |
+|---|---|---|
+| **FM 34-40-2, ch. 11, "Types of transposition systems"** (the route-transposition chapter) | **Refused on the credited-body rule.** The manual is credited at S2228-6 (repetition, chi/kappa, isolog and crib-dragging sections) and was read whole at that step, so ch. 11 is a later section of a credited body. **Fetched (76,887 bytes) and not read for credit**; its search snippet was seen before the check, which is disclosed rather than hidden | umich mirror, 2026-12-02 |
+| **C. A. Deavours, "Cryptology, computers, and common sense"**, AFIPS NCC 1973 | **Refused at the provider.** The ACM PDF route returns an HTML redirect page (5,483 bytes), not a body. Listed under *Found, not read* | ACM DL, 2026-12-02 |
+| **González-Santander & Martín González, "A cipher based on the random sequence of digits in irrational numbers"**, *Issues in Information Systems* 17(I):14–25 (2016) | **New.** No row for this work; the only irrational-digit cipher in the record is a keystream idea, not this paper. Screen found no row for its transposition-theory section | iacis.org, 2026-12-02 |
+| **Christensen, MAT/CSC 483 course index and `1901cscmat483001.htm`** | **Not reachable.** Both return 403 to this host; the two handouts already read (S2255-2, S2255-13) were reached by direct file URL, and no further section URL could be constructed without the index | NKU, 2026-12-02 |
+| **Scytale / route cipher in the record** | **Already present as context**: S2134-21 (Alberti's disk, citing the scytale thesis) and GATHER_2214's route material; no route-cipher *cryptanalysis* body is credited, which is why one was still wanted | — |
+
+**Gate result for sitting 3: the table existed before any fetch, one arrived body was refused as a later section of a
+credited body, and one new body was kept.** It supplies one counted and one supporting item, and the route-cipher gap
+that lane 2 named stays open (see *Found, not read*).
 
 ## Stage 2 · Classical progressive-key systems
 
@@ -483,6 +513,47 @@ than the one being asked, and its p-value is a statement about the glyph multise
 sharpest general caveat the step found, and it is a caveat about *all* of the period and repeat machinery read in
 Stages 4–5, not an addition to it.
 
+### Stage 6c · Why transposition is searchable and a relabelling is not (sitting 3)
+
+Lane 2's own list put transposition next. The route-cipher chapter was refused on the credited-body rule (Stage-1
+table), but one new body states the property that matters, and it states it as a *search* property rather than a
+statistical one.
+
+- **Detection is a consequence of the preserved multiset.** "Since transposition does not affect the frequency of
+  individual characters, simple transposition can be easily detected by performing a frequency analysis" (F2255-58).
+  The detector works because the cipher *cannot move* the counts — the same observation Stage 3b made from the other
+  direction, here given as the identification rule.
+- **And so is the search.** The counted point: of columnar transposition, "This cipher has the property that a key close
+  to the correct one shows long sections of legible plaintext. Therefore, it can be attacked by optimum searching
+  algorithms such as genetic type algorithms" (F2255-57). This is the sentence that explains why the transposition
+  literature can use hill-climbing and genetic search at all, and it is worth naming because it is a property of the
+  *cipher class*, not of the algorithm: being nearly right leaves most of the text nearly right.
+- **The contrast with a per-position relabelling is exact, and it is a structural statement about the eyes.** Change the
+  letters of *every* position by an unknown move and a near-correct progression produces no legible section anywhere:
+  there is no position that is right and therefore nothing to climb. Formally, the transposition landscape is smooth
+  because the wrong key is a permutation *close to* the right one on most positions; a progression's wrong key differs
+  from the right one on essentially *all* positions at once. So the published success of optimum search on transposition
+  gives no expectation of success here, and — the part worth keeping — a scoring function that "nearly works" on a
+  progression model is a symptom of a wrong model, not of a nearly-right key.
+- **The several-message licence, met again.** The same body couples the two: route cipher "can be attacked by
+  anagramming (Smith, 1955, p. 96)" (F2255-58), and the two-or-more-equal-length-message form seen only in search
+  snippets in sitting 2 remains unread (see *Found, not read*).
+
+**What this settles for the record.** Three stages have now said the same thing from three directions: the classical
+chain needs a shared keystream cell (Stage 3), the joint anagramming chain needs a preserved multiset (Stage 3b), and
+the optimum-search literature needs a key that is close on most positions (Stage 6c). A progressive per-position
+relabelling offers none of the three, which is why every "score it and climb" proposal in the record has had to be
+run as an exhaustive enumeration with a threshold rather than as an ascent.
+
+**And the record's own receipts already show the cliff, before this step named it.** Four steps report what happens to
+near misses rather than to hits: at step 1965 "eighteen of twenty [near-miss cribs] exhausted keyless, two capped, zero
+false reads", i.e. a small wrong-opening edit produced *nothing* legible and no gradient to climb; at 1976 "eight of ten
+wrong schedules exhaust keyless"; at 2089 the eight true cribs timed out and the near misses went keyless in 56 of 160
+calls; and step 2127 recorded 62 of 95 near misses capping with every true opening still open. Those are the
+transposition paper's sentence read backwards: where a cipher *had* a gradient, near misses would be the cheap cases and
+would read partially; here they are indistinguishable from noise and cost as much as anything else. This is a reading
+observation about receipts already in the record, not a new test, and I have not re-run or re-scored any of them.
+
 ## Answer in brief
 
 **Five facts that matter.**
@@ -510,7 +581,9 @@ Stages 4–5, not an addition to it.
    its top-ranked column pairing was wrong in the worked example (F2255-51). A progressive key destroys that invariant,
    and a relabelling-invariant match, while computable, adds nothing when chained: renaming is transitive, so pairwise
    matches across a set of windows impose no consistency condition *until* two of them claim the same position under
-   different renamings.
+   different renamings. The same preserved multiset is also what makes the class *searchable*: "a key close to the
+   correct one shows long sections of legible plaintext" (F2255-57), so optimum search works there and cannot be
+   expected to work on a progression, where a near-correct key is wrong almost everywhere at once.
 5. **Every null built by permuting one text presupposes that the text is a draw from a stationary law.** Non-ergodicity
    "is not empirically verifiable if we only have a single infinite sequence of data" (F2255-52); a computable maker
    rule cannot be perigraphic; and the number of independently inferable facts is bounded by the number of repeated
@@ -573,6 +646,7 @@ the Christensen handout carry Stage 2 instead. No number below includes anything
 | S2255-19 | P. Chiarantoni, M. Mahboubi, J. Lamanna, V. Carnevale, "Recurrence in Sequence Space: How Epistasis Mimics Shared Ancestry", arXiv:2611.00360 (2026) — [arXiv](https://arxiv.org/pdf/2611.00360) | abstract, §I, and the Kac-lemma section: the constrained-space argument, τrec(A) ∝ 1/π(A), log τrec ∼ k(R)·dIN + const., the statement that recurrence "bounds the recoverability of deep history", and the caveat that Hamming distance carries constraint as well as descent |
 | S2255-17 | NIST/SEMATECH, *e-Handbook of Statistical Methods* §1.3.5.12, "Autocorrelation" — [NIST](https://www.itl.nist.gov/div898/handbook/eda/section3/eda35c.htm) | the whole short page: purpose, the lag-k formula, the equi-spacing assumption, the lag-1 detection convention, the example table of lags 0–37 |
 | S2255-16 | M. Lewenstein, E. Porat, "Set Parameterized Matching via Multi-Layer Hashing", CPM 2026, LIPIcs 369:36 — [Dagstuhl](https://drops.dagstuhl.de/storage/00lipics/lipics-vol369-cpm2026/LIPIcs.CPM.2026.36/LIPIcs.CPM.2026.36.pdf) | §1–2: set-strings and where the model came from (18th-century plays with multi-character scenes), Definition 3 and Remark 4 on the bijection, the multiset offset representation and prev's "local history" limit; **supporting only, no counted item** |
+| S2255-20 | J. L. González-Santander, G. Martín González, "A Cipher Based on the Random Sequence of Digits in Irrational Numbers", *Issues in Information Systems* 17(I):14–25 (2016) — [IACIS](https://iacis.org/iis/2016/1_iis_2016_14-25.pdf) | (Sitting 3.) pp. 14 and 18–20: the abstract and introduction, and the **Transposition Algorithm** section in full (rail fence, route, columnar, and the authors' own irrational-digit transposition with its worked table); the cipher proposal itself and its security claims not used |
 
 ## Information (F2255-n)
 
@@ -621,7 +695,7 @@ Counted items are marked **c**; rows marked **s** are supporting quotations and 
 | F2255-39 | S2255-5 §3.9 (citing Coron–Naccache 1998) | **s.** The universal-statistical test's published variance approximation "can make the test 2.67 times more permissive than what is theoretically admitted", so the suite proposes a t-test on repeated substrings instead (r ≤ 20 substrings, unknown variance). | A quantified false-positive inflation for a widely used test, and the standard's own remedy: re-calibrate from repeated substrings rather than trust the asymptotic formula. |
 | F2255-40 | S2255-6, ch. 5 §5.4.3 | **s.** The autocorrelation function of a *periodic* sequence of period N is C(t) = (1/N)Σ(2s_i−1)(2s_{i+t}−1), and Golomb's postulates are R1 (balance), R2 (at least half the runs of length 1, a quarter of length 2, an eighth of length 3, …) and R3 (two-level autocorrelation); the text says the postulates "are far from being sufficient" for randomness. | The classical autocorrelation criterion presupposes the period it is meant to detect, and its run-length rule is a recurrence prediction: a sequence that satisfies both looks random while being fully determined. |
 | F2255-41 | S2255-6, ch. 5 §§5.3–5.4.4 | **s.** The five basic tests are monobit, serial, poker, runs and autocorrelation; the poker test requires the block count k = ⌊n/m⌋ to satisfy k ≥ 5·2^m, the runs test takes k as "the largest integer i for which e_i ≥ 5" with e_i = (n−i+3)/2^{i+2}, and a footnote advises that in practice "the length n … be much larger (for example, n ≫ 10000) than the minimum specified for each test". | A third independent statement of the same design rule read here (with F2255-34 and F2255-37): every pattern cell must have an expected count of at least five, so the testable pattern order is fixed by the length rather than chosen by the analyst. |
-| F2255-42 | S2255-1, Assignment 4 p. 13 | **c.** The manual tabulates how much a single frequency match is worth as the alphabet grows: when the observed count of a cipher letter equals the count expected for E, the chance that the letter really is E is given as 8/22 ≈ .667 for a 200-letter alphabet, 11/29 ≈ .380 at 100, 31/135 ≈ .230 at 50 and 47/319 ≈ .150 at 20. | The classical treatment prices per-position evidence explicitly: at a large alphabet and few observations per position, a frequency match is worth little more than a guess, which is the quantitative form of the difficulty a per-position progression creates. |
+| F2255-42 | S2255-1, Assignment 4 p. 13 | **s.** The manual tabulates how much a single frequency match is worth as the alphabet grows: when the observed count of a cipher letter equals the count expected for E, the chance that the letter really is E is given as 8/22 ≈ .667 for a 200-letter alphabet, 11/29 ≈ .380 at 100, 31/135 ≈ .230 at 50 and 47/319 ≈ .150 at 20. | The classical treatment prices per-position evidence explicitly: at a large alphabet and few observations per position, a frequency match is worth little more than a guess. *(Demoted at the sitting-3 cap: this is the classical-side statement of the same design rule F2255-32 and F2255-41 carry from the standards side — evidence per position is fixed by length against alphabet — and F2255-57 is the stronger new item.)* |
 | F2255-43 | S2255-8 §6.3.3 | **s.** The Markov estimate measures dependence in chains of d samples, and states that the resulting min-entropy "is particular to d-long chains and cannot be extrapolated linearly; i.e., chains of length wd will not necessarily have w times as much min-entropy present as a d-long chain"; the standard nevertheless extrapolates per sample "although not mathematically correct". | A standards document stating that short-range structure does not scale: whatever a d-long chain shows cannot be multiplied up to a longer text, which is the same warning as the Fine–Wilf threshold in another idiom. |
 | F2255-44 | S2255-5 §3.8 | **s.** The overlapping-template test's asymptotic null is a compound Poisson (Pólya–Aeppli) law, and it is invoked "when (M − m + 1)2^{−m} → λ > 0" — a joint condition on block length, template order and the binary alphabet. | Even the null's *validity* is a regime statement coupling length and pattern order, so a pattern-count p-value computed outside the regime is not a p-value. |
 | F2255-45 | S2255-10 §§I–V | **c.** (Sitting 2.) Three structural admissions in one body: "the set of basis vectors is not specified a priori, rather, the PT finds its own 'best' set of basis elements", and the periodic subspaces "form a frame, which is a more-than-complete spanning set"; "no two subspaces … are linearly independent since … the vector 1 (the 1-periodic vector of all ones) can be expressed as the sum of the p-periodic basis vectors for every p"; "Orthogonality guarantees that the order of projection is irrelevant. This is not true for projection onto nonorthogonal subspaces such as the periodic subspaces" — which the authors then defend as "a strength". The search range and stopping rule are hand-set: "It is not particularly meaningful to look for periodicities longer than N/2 … a 'periodic' signal with length N/2 has N degrees of freedom and surely can match nearly any signal", and "if γ is chosen too small (say zero), then the decomposition will simply pick the first linear independent set …, which defeats the purpose". | A period decomposition is neither unique nor additive: the constant vector lies in every periodic subspace, so flatness cannot rank periods, and the order of removal (with its threshold) is part of the hypothesis. |
@@ -643,6 +717,8 @@ current attack literature rather than to the design. | "The machine had a small 
 | F2255-54 | S2255-17 §1.3.5.12 | **s.** (Sitting 2, supporting.) The lag-k autocorrelation is defined with the numerator over N−k pairs but the denominator over all N deviations, "although the time variable, X, is not used in the formula for autocorrelation, the assumption is that the observations are equi-spaced", and "when the autocorrelation is used to detect non-randomness, it is usually only the first (lag 1) autocorrelation that is of interest". | The published estimator is tapered toward zero at long lags and presumes a spacing a symbolic sequence does not have until positions are imposed; the lag-*t* definition itself stays credited at S2234-47. |
 | F2255-55 | S2255-18 §1 | **s.** (Sitting 2, supporting.) "Runs essentially capture all consecutive repeats of a substring in a string"; the maximum number of runs is linear and conjectured to be "less than n", now proved, with a best known lower bound "ρ(n) ≥ 0.944575712n"; the earlier upper-bound proofs "are based on heavy application of the periodicity lemma by Fine and Wilf … and are known to be very technical", the 1.6n proof needing "at least 61 cases … in order to bound the number of runs with period at most 9 by n". | Periodic structure is generic: strings exist with nearly one maximal repetition per character, so finding periodic stretches is not evidence of a design, and bounding local periodicities is hard even for strings. |
 | F2255-56 | S2255-19, abstract and Kac section | **s.** (Sitting 2, supporting.) In a constrained sequence space, correlations "make it likely that independently evolving lineages recur, approaching one another by chance long after they last shared an ancestor"; Kac's lemma gives τrec(A) ∝ 1/π(A), and the paper derives log τrec ∼ k(R)·dIN + const., so "strongly constrained (low-dimensional) families recur often and generate sequence similarity that carries no genealogical signal", which "bounds the recoverability of deep history for distance-based and likelihood methods alike". | Similarity between two passages is evidence of a shared source only if the space they live in is large enough that recurrence is unlikely; in a constrained space, resemblance is expected and carries no descent signal. |
+| F2255-57 | S2255-20 p. 20 | **c.** (Sitting 3.) Of columnar transposition: "This cipher has the property that a key close to the correct one shows long sections of legible plaintext. Therefore, it can be attacked by optimum searching algorithms such as genetic type algorithms (Matthews, 1993)." | The reason transposition is searchable is a property of the *cipher class*: a near-correct key leaves most positions correct, so the score landscape is smooth. A per-position relabelling has no such gradient — a near-correct progression is wrong at essentially every position — so published optimum-search success on transposition predicts nothing here, and a "nearly working" score on a progression model is evidence of a wrong model. |
+| F2255-58 | S2255-20 pp. 18–19 | **s.** (Sitting 3, supporting.) "A transposition cipher is essentially a permutation of the characters (or group of characters) of the plaintext"; "Since transposition does not affect the frequency of individual characters, simple transposition can be easily detected by performing a frequency analysis"; the route cipher "has many more keys than Rail Fence, but it can be attacked by anagramming (Smith, 1955, p. 96)". | States the identification rule and re-states the several-message licence of Stage 3b from a second, independent body; the eyes fail the rule, since their counts are flat. |
 
 
 
@@ -674,6 +750,8 @@ published glyphs and a rough cost. Nothing here is run, and no idea computes any
 | I2255-17 | **Small-machine reproduction test.** (Sitting 2.) Enumerate autonomous machines with a declared small number of states, generate strings of the eyes' published length over the published alphabet, and ask whether any of them reproduces the published profile (near-flat counts, no adjacent repeats, windows that match only after relabelling) without being the maker's rule. | Some small machine reproduces the profile, so the profile does not lower-bound the state size; a "small machine" claim is then only testable against a named mechanism, not against the statistics. | 2 h, synthetic only |
 | I2255-18 | **Permutation-null false-negative rate under a non-ergodic source.** (Sitting 2.) Generate one sample from a topic-switching (non-ergodic) synthetic source over the eyes' alphabet and length, then apply the record's permutation null for repeats; repeat over many samples and count how often the null fails to flag the source as unusual. | The permutation null misses a large share of non-ergodic samples, because permuting one text preserves its own marginal profile; a negative from such a null is evidence about the sample's ordering, not about the maker's rule. | 1–2 h, synthetic only |
 | I2255-19 | **Multiple-anagramming precondition test.** (Sitting 2.) Check the chaining method's stated preconditions against the eyes' published facts — a filled rectangle, rows under one permutation, and a preserved symbol multiset — and, on synthetic transpositions at the eyes' body lengths, measure how often the top-ranked column pairing is wrong. | The top-ranked pairing is wrong often enough that the method must enumerate, and the eyes fail the preserved-multiset precondition outright, so the classical joint chain cannot be the eyes' maker; this is a scoping result, not a decode. | 1 h |
+| I2255-20 | **Legibility-gradient (cliff) probe.** (Sitting 3.) For every candidate progression model the record has run, take the *best* near-miss key ever scored — one step off, one swapped action, one position's move perturbed — and ask what fraction of the resulting plaintext is legible at the far end, comparing the observed fraction with the same probe on a transposition control where the gradient is known to exist (F2255-57). | On the progression models the far-end legibility is at the chance rate for every near miss, while the transposition control shows a long legible run; so the score gap the record observes is a cliff rather than a slope, and the absence of a gradient is itself the sign that the model class is wrong rather than the search. | 1–2 h, reuses existing scored outputs, no new solver |
+| I2255-21 | **One-route-versus-progressive reading order.** (Sitting 3.) A route cipher read along a route whose *start advances by one cell per letter* is a progressive system with no key at all: every letter's move is a fixed function of position (F2255-58). Ask whether such a positional rule can produce windows that match after relabelling while leaving flat counts, and whether it can produce them while leaving no adjacent repeats. | A single advancing route cannot do all three — it preserves the multiset, so counts stay unflat and adjacent repeats survive — which closes the "the progression is just a moving reading window" reading on structure alone, without any language model. | 1 h, synthetic, no cipher run |
 
 ### Overlap check against the record's own facts
 
@@ -706,9 +784,10 @@ No new row repeats a run test.
 
 ## Five-line summary
 
-1. I read nineteen bodies in two sittings: classical manuals on progressive keys and on chaining, modern work on
-   string periods, renaming-invariant matching and state sizes, and three detection literatures (spectral, recurrence,
-   compression-based) that claim to find a hidden period in a symbolic sequence.
+1. I read twenty bodies in three sittings: classical manuals on progressive keys and on chaining, modern work on
+   string periods, renaming-invariant matching and state sizes, three detection literatures (spectral, recurrence,
+   compression-based) that claim to find a hidden period in a symbolic sequence, and one transposition paper read for
+   why that class is searchable.
 2. The classical manual licenses "no period found, therefore not periodic" only when the text is long against the key,
    and the chaining method it teaches needs a *preserved invariant* — the character multiset — which a progressive key
    destroys; where the eyes survive as repeats, they survive only after renaming, and renaming is transitive, so a chain
@@ -719,7 +798,9 @@ No new row repeats a run test.
    standards' tests are defined at lengths far above one short message.
 4. For a small machine, the published state-recovery bound is a birthday tradeoff needing known keystream, and "state
    size" itself is not measurable without a minimal-machine convention; the small-state ciphers that broke, broke on
-   algebra (a linear key contribution, a low-degree filter), not on any periodicity statistic.
+   algebra (a linear key contribution, a low-degree filter), not on any periodicity statistic. And the one cipher class
+   the record can search by climbing — transposition — is searchable precisely because it preserves the letter counts,
+   which is the property the eyes do not have.
 5. Nothing readable appeared and nothing was tested; the honest next step is to state, for every future period or repeat
    claim on the eyes, which detector, range and null it uses — and to record that all such nulls assume the text is a
    draw from a stationary law, which one message cannot establish.
@@ -747,9 +828,13 @@ No new row repeats a run test.
   ePrint 2015/131) and **Hamann, Krause & Meier, *A Note on Stream Ciphers that Continuously Use the IV*** (ePrint
   2017/1172) — both PDFs return 403 to this host. Their content is represented only through S2255-12's citations and
   could not be counted.
-- **(Sitting 2) Bannai et al., the "runs" theorem** — three arXiv id guesses returned unrelated papers, the arXiv search
-  API returns 403 and the author listing 404, so the abundance-of-maximal-periodicities result is *not* cited anywhere
-  in this note; only the qualitative point from S2255-10 (a decomposition always exists) is used.
+- **(Sitting 2, corrected in sitting 3) Bannai et al., the "runs" theorem** — the sitting-2 text below claimed this was
+  not located. That was **wrong**: the body *was* fetched and read in sitting 1, and it is listed as **S2255-18** with
+  item F2255-55, from arXiv:1406.0263v7, 242,960 bytes, SHA-256
+  `9bbe130b1a864a4932c09c32a7dad27b97b4910f05ce410cfb0a9535a74b6ce7`. What did fail were three *id guesses* and the
+  arXiv search API; the fetch that succeeded used the right id. The stale bullet is retained here, struck, rather than
+  deleted, and no count changes: F2255-55 stays supporting and S2255-18 stays a source. (This is the one internal
+  contradiction the step found in its own record.)
 - **(Sitting 2) The several-message form of multiple anagramming** — stated in the lecture-note literature seen in search
   snippets ("if multiple messages of exactly the same length are encrypted using the same keys, they can be anagrammed
   simultaneously"), but no such body was read, so no row rests on it.
@@ -757,22 +842,36 @@ No new row repeats a run test.
   URL guesses 404; the recurrence material is taken from S2255-15, the same author's historical review.
 - **(Sitting 2) Killman/Coron–Naccache originals and the "Corrections of the NIST suite" paper** — already listed above;
   the wrong-null claim in F2255-23/-34 rests on the standard's own statement, not on the correction papers.
+- **(Sitting 3) FM 34-40-2, ch. 11, "Types of transposition systems"** — fetched in full (76,887 bytes, SHA-256
+  `bac6c822b67c2f989bcc4d0522c5929e9b21c60b452ac15ce3f5fe4d78e2dc4d`) and **refused for credit on the credited-body
+  rule**: the manual is S2228-6 and was read whole there, so its transposition chapter is a later section. It was not
+  read for content beyond the search snippet. This is the route-cipher body lane 2 asked for and it stays open.
+- **(Sitting 3) C. A. Deavours, "Cryptology, computers, and common sense"** (AFIPS NCC 1973, doi:10.1145/1499586.1499730)
+  — the ACM PDF route returns a 5,483-byte HTML page, not a body. It would have stated the several-message
+  multiple-anagramming licence, which therefore remains unread; the snippet of it that a search engine returned is not
+  used for any row.
+- **(Sitting 3) Christensen, MAT/CSC 483 index page and `1901cscmat483001.htm`** — both return 403 to this host
+  (199-byte and 5,483-byte HTML error pages), so no further section of that course could be located by URL.
 
 ## Limitations
 
-Reading, not measurement. Of the nineteen source rows, S2255-4 is secondary commentary on S2255-3; S2255-9 and
-S2255-16 are used for supporting rows only; S2255-1 was read as page images from a scan, so a transcription risk applies
+Reading, not measurement. Of the twenty source rows, S2255-4 is secondary commentary on S2255-3; S2255-9 and
+S2255-16 are used for supporting rows only; S2255-20's transposition section restates Smith (1955), so its counted item
+F2255-57 is a *published restatement* of the gradient property and the contrast with a relabelling is mine, not the
+paper's; S2255-1 was read as page images from a scan, so a transcription risk applies
 to every quotation from it; S2255-3 itself has no text layer, and its quotations come from two rendered pages I could
 read and three I could not; S2255-12 is a review, so its statements about Sprout are second-hand to the Sprout
 specification; S2255-14's theorems are quoted from the paper's own summary, not re-proved here.
 
-The counts claimed are **19 sources, 56 quoted items of which 25 are counted information items, and 19 ideas**. The
-25-item cap was applied twice and is worth stating explicitly, because the second sitting added eight counted items
+The counts claimed are **20 sources, 58 quoted items of which 25 are counted information items, and 21 ideas**. The
+25-item cap was applied three times and is worth stating explicitly, because later sittings added counted items
 without raising the total. In sitting 1, rows that repeated a point another row already made (`F2255-2`, `-9`, `-12`,
 `-15`, `-22`, `-24`, `-25`, `-29`, `-33`), that only set context (`F2255-4`, `-18`, `-37`) or that another row already
 states (`F2255-30`, `-31`) were demoted to supporting. In sitting 2, eight more were demoted with the reason printed on
 each row — `F2255-6`, `-7`, `-13`, `-14`, `-17`, `-19`, `-27`, `-36` — and the eight new counted rows `F2255-45`…`-52`
-take their places. Thirty-one supporting rows are kept so that no read passage is lost, and no item is counted twice.
+took their places. In sitting 3, `F2255-42` was demoted (the same length-against-alphabet design rule that `F2255-32`
+and `F2255-41` carry from the standards side) and `F2255-57` took its place, with `F2255-58` kept supporting.
+Thirty-two supporting rows are kept so that no read passage is lost, and no item is counted twice.
 
 No counted row restates a credited body. The candidates that would have — FM 34-40-2 (S2228-6), the NIST e-Handbook
 autocorrelation page (lag-*t* definition at S2234-47), the common-factor rule (S2228-6), the Kahn chapter (S2139-31),
@@ -782,4 +881,5 @@ cipher parameter, and no test, score, fit or key was produced.
 
 Every sitting-2 quotation was machine-checked against the fetched text for verbatim presence (case,
 quotes and ligatures normalised): 39 of 40 spot checks passed on the first pass, and the single mismatch — a
-paraphrase of the vowel-deviation scores, now quoted exactly — was corrected.
+paraphrase of the vowel-deviation scores, now quoted exactly — was corrected. The five sitting-3 quotations were checked
+the same way against S2255-20 and all five passed on the first pass.

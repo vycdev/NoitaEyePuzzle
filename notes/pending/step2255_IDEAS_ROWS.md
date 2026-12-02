@@ -1,9 +1,10 @@
 # Step 2255 pending rows (lane 2) — key progression detection and small machine-state alphabets
 
-Reading-only step, two sittings (11:50–12:44 and 12:43–14:0x UTC, 2026-12-02). Nothing was run. These are the **19**
-unrun rows from `notes/gather/GATHER_2255.md` (section *Ideas*), in the ledger's Tier 1 shape; lane 1 owns
+Reading-only step, three sittings (11:50–12:44, 12:43–13:12 and 13:12–13:58 UTC, 2026-12-02). Nothing was run. These are
+the **21** unrun rows from `notes/gather/GATHER_2255.md` (section *Ideas*), in the ledger's Tier 1 shape; lane 1 owns
 `notes/IDEAS.md` and should fold or strike them there. *(Correction to the first sitting's version of this file: it said
-"13" rows and omitted I2255-14; both were wrong, and the count is 19.)*
+"13" rows and omitted I2255-14; both were wrong, and the count was 19 after the second sitting and is 21 after the
+third.)*
 
 | # | Idea | Hypothesis (one line) | Prediction about the published glyphs | Test | Result |
 |---|---|---|---|---|---|
@@ -26,10 +27,14 @@ unrun rows from `notes/gather/GATHER_2255.md` (section *Ideas*), in the ledger's
 | 17 | I2255-17 | The eyes' published profile does not lower-bound the maker's state size. | Some small autonomous machine reproduces near-flat counts, no adjacent repeats and relabelled windows, so a "small machine" claim needs a named mechanism. | Enumerate small AFSMs against synthetic strings at the eyes' length and alphabet. | unrun |
 | 18 | I2255-18 | A permutation null on one text misses non-ergodic samples. | The null fails to flag a large share of topic-switching samples, so a negative is evidence about ordering only. | One sample per non-ergodic synthetic source; count null misses over many samples. | unrun |
 | 19 | I2255-19 | The eyes fail the multiple-anagramming preconditions. | Joint column scoring is needed because the top-ranked pairing is often wrong, and the eyes lack the preserved symbol multiset the method requires. | Check preconditions against published facts; measure top-1 error on synthetic transpositions. | unrun |
+| 20 | I2255-20 | A progression model has no legibility gradient; transposition does. | On the record's best near-miss keys the far-end legibility stays at chance, while a transposition control shows a long legible run — so the score gap is a cliff, not a slope, and a "nearly working" score means a wrong model. | Re-score the best existing near misses for far-end legibility; compare with a transposition control. | unrun |
+| 21 | I2255-21 | "The progression is just a moving reading window" is closeable on structure alone. | A route whose start advances one cell per letter preserves the letter counts and adjacent repeats, so it cannot produce flat counts with no adjacent repeats — the route reading fails without any language model. | Synthetic route/advance plants at the eyes' length and alphabet; check counts, adjacent repeats and relabelled windows. | unrun |
 
 **Two-sentence summary.** The reading found that the classical manuals licence "no period found, therefore not
 periodic" only when the text is long against the key, and that every modern hidden-period detector — spectral,
 recurrence-based or compression-based — first needs a declared embedding, search range and null, with the same data
-reporting several different period sets. So the record's period and repeat negatives should state those three choices,
-and should also record that all of them assume the text is a draw from a stationary law, which a single message cannot
-establish.
+reporting several different period sets. It also found that the one cipher class in this record that *is* searchable by
+climbing, transposition, is searchable only because it preserves the letter counts and a near-correct key leaves long
+legible runs, which is exactly the property a per-position relabelling destroys; so the record's period and repeat
+negatives should state those three choices, and should record that all of them assume the text is a draw from a
+stationary law, which a single message cannot establish.
