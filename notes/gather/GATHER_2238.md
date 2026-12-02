@@ -70,8 +70,8 @@ these makers hide a feature and leave the route to the community.
 
 Sampled with `date -u` at the start and close of each sitting: 00:54:22 start; first close 01:26; second
 sitting 01:18–01:26 (overlapping the first close-out); third sitting 01:28:13 to the close recorded in
-`CHECKPOINTS.md`. That is roughly **57 minutes of wall clock inside the step** (00:54:22 → 01:19, 01:18 → 01:26,
-01:28 → 01:52), of which about 40–45 are reading and checking; the 120-minute floor was not reached, and
+`CHECKPOINTS.md`. That is roughly **55 minutes of wall clock inside the step** (00:54:22 → 01:19, 01:18 → 01:26,
+01:28 → 01:49), of which about 40–45 are reading and checking; the 120-minute floor was not reached, and
 neither was the continuation's 110-minute mark. The reason is not haste: the captioned maker record is finite and this lane had already read its
 principal bodies. The third sitting added every further captioned maker body it could locate (eight new
 tracks or transcripts, about three more hours of speech) and swept them end to end; after that the only

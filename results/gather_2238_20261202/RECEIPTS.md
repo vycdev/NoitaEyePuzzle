@@ -131,10 +131,10 @@ Dated negatives from this sitting, each a fetched page rather than an assumption
 - **Noita's own channel**: 32 videos, no launch or anniversary stream; the only maker-talk inventory in the
   record is Purho's own line that he gave two Noita talks (GDC 2019 and Fantastic Arcade), both read.
 
-Reading time: about **24 minutes** in this sitting (01:28:13 → the close in `CHECKPOINTS.md`), of which roughly
+Reading time: about **21 minutes** in this sitting (01:28:13 → the close in `CHECKPOINTS.md`), of which roughly
 18 are reading and checking; the rest is the overlap audit against `DEV_STATEMENTS`, `GATHER_2213` and
 `GATHER_2222`, which demoted the ESA essay and the 2024 podcast from "new" to "already held". Whole step:
-about **57 minutes**, not the 120-minute floor. The reason is the finite record, stated in the note; no
+about **54 minutes**, not the 120-minute floor. The reason is the finite record, stated in the note; no
 padding was added and no test was run.
 
 Generated scratch (`results/gather_2238_20261202/generated/`, about 4.4 MB of caption JSON plus text

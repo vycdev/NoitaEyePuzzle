@@ -80,9 +80,9 @@ added to reach the floor.
 | 01:36 | 3 | Spoken GDC 2020 Baba talk swept and 58:50–63:37 read; "hide from the player that it doesn't work" |
 | 01:37 | 5 | 2024 Zencastr transcript searched (0 secret/hidden/hint/discover); Noita chronology read |
 | 01:38 | 4 | EGX 2019, PAX West 2019 and Nordic Game 2019 programmes checked (no Noita session); IGF/GDCA 2020 ceremony checked (no Noita speech) |
-| 01:50 | 6 | overlap audit against `DEV_STATEMENTS`, `GATHER_2213` and `GATHER_2222`: the ESA essay and the 2024 podcast were already held, so both are demoted to verification; I2238-11 (ESA shape) withdrawn |
-| 01:52 | 6 | note, receipts, ledger and shortlist extended; checks, commit and push |
+| 01:48 | 6 | overlap audit against `DEV_STATEMENTS`, `GATHER_2213` and `GATHER_2222`: the ESA essay and the 2024 podcast were already held, so both are demoted to verification; I2238-11 (ESA shape) withdrawn |
+| 01:49 | 6 | note, receipts, ledger and shortlist extended; checks, commit and push |
 
-Reading span: the sampled clocks give about **57 minutes** from 00:54 to the close (25 + 8 + 24), of which
-roughly 40–45 are reading and checking. The continuation's 110-minute mark was not reached; the dedicated
+Reading span: the sampled clocks give about **54 minutes** from 00:54 to the close (25 + 8 + 21), of which
+roughly 38–42 are reading and checking. The continuation's 110-minute mark was not reached; the dedicated
 record is exhausted, not skimmed. No padding was added and no test was run.
