@@ -6,8 +6,11 @@ post, comment, vote or contact. Transcripts were fetched as text only, never med
 written outside this repository.
 
 **Clock.** `date -u` samples were taken at 11:33:39 (start), 11:40:38, 11:49:18, 11:52:08,
-12:00:23, 12:06:39 and 12:11:10. The stage boundaries below are **bracketed between those samples**,
-not sampled at each stage. Measured awake span start→last sample: **37 minutes**.
+12:00:23, 12:06:39 and 12:11:10 (first session), then 12:12:48, 12:20:09, 12:22:34, 12:23:12,
+12:23:57, 12:24:54, 12:26:32, 12:27:55, 12:29:03 and 12:30:02 (continuation). The stage
+boundaries below are **bracketed between those samples**, not sampled at each stage. Measured
+awake span start→last reading sample: **56 minutes** — 37 in the first session, 19 in the
+continuation; writing and checking then ran from 12:30 to the commit, reported in the receipt.
 
 Scope: community-made video and audio only. Developer streams, interviews and the official
 mini-documentary belong to lane 1 and were not opened.
@@ -22,6 +25,7 @@ mini-documentary belong to lane 1 and were not opened.
 | 4 Chinese, Korean, Russian | 11:52–12:00 | 2 Bilibili bodies, 1 Korean description, **2 Russian eye videos found**. Success (≥2 new bodies per platform group). |
 | 5 podcasts and streams | 12:00–12:06 | 1 public podcast transcript read (99 min, zero eye mentions); 1 stream's chapter list read; transcripts of 2 more refused. Success as a clear negative. |
 | 6 consolidate | after 12:06 | Three tables below, duplicates struck, 5-line summary. |
+| 3–5 continuation | 12:12–12:30 | Route re-test (six new method families, all refused); **4 new bodies** (S2254-29…-32: two streams and two Russian videos); 5 new information items; Bilibili subtitle, Rutube, Japanese and Bilibili-search sweeps closed; danmaku and comment layers read. |
 
 The single constraint that shaped the step: **YouTube stopped serving transcripts to this IP
 from 11:52Z.** `youtube-transcript-api` answered `IpBlocked`; the innertube `player` call answered
@@ -29,6 +33,18 @@ from 11:52Z.** `youtube-transcript-api` answered `IpBlocked`; the innertube `pla
 `video.google.com/timedtext` endpoint answered **429**; one public mirror answered **403**. Caption
 *lists* still resolved, so the existence of captions is recorded without the text. Every transcript
 read was fetched before the block; everything after it is a dated refusal, not a claim of absence.
+
+**Continuation (12:12–12:30Z).** The second session did not re-open any source in the tables. It
+re-tested the transcript route with six more method families, read four new community bodies (two
+streams and two Russian videos) with five comment layers and three danmaku layers, and closed the
+Bilibili, Rutube and Japanese video routes. Results: `yt-dlp`'s `visionos` player response resolves
+full metadata and signed caption URLs for any video, but fetching those URLs answers **429**; five
+Invidious instances (list OK on `inv.nadeko.net`, caption body **0 bytes**; `invidious.protokolla.fi`
+**CAPTCHA**) and three Piped APIs (**500/502/410**, one `LOGIN_REQUIRED`) fail; four third-party
+transcript services answer **401/403/522** and `r.jina.ai` returns the CAPTCHA page. The
+`player/v2` subtitle field is `[]` for all four Chinese eye videos. The one channel that did open
+up is the public **comment API and the danmaku endpoint**, which are not blocked and which are
+where the substantive viewer reasoning sits.
 
 ## Sources
 
@@ -55,9 +71,9 @@ FuryForged videos was already held (S2211-4, S2155-7, S2215-18/19/20/29), and th
 | S2254-15 | Let's Suffer Together, [The Rise And Fall Of The Noita Eye Mystery ARG](https://www.youtube.com/watch?v=hmOzG9dkPJQ), 2023-01-18T10:19:14−08:00, 42:00, 10,416 views | **new**: description; captions exist. Transcript refused. |
 | S2254-16 | The Diary of Dunk, [SEARCHING for Noita's GREATEST UNSOLVED SECRET](https://www.youtube.com/watch?v=lazcb7CiQW4), 2025-11-26T07:01:27−08:00, 3:19:10, 9,985 views | **new**: full chapter list (33 chapters). Transcript refused. |
 | S2254-17 | Grogpod (Going Rogue podcast), [Noita episode transcript](https://github.com/ScottBurger/going_rogue_podcast/blob/master/docs/transcripts/noita.txt), 1:39:28 | **new**: public transcript, 1,386 lines, read across the episode. Clear negative. |
-| S2254-18 | 凉拌青团, [【Noita实况】坩埚房间——未解之谜的猜测与探索](https://www.bilibili.com/video/BV1aLfdBdERM/), 2026-02-04T05:20:59Z, 78:19, 7,534 views, 47 comments | **new**: page, description, 3 guest-served comments. |
-| S2254-19 | [Noita : 花钱买游戏，作者还送你几道自制的谜题？](https://www.bilibili.com/video/BV1DH4y1g7V5/), 2024-05-12T17:29:31Z | **new**: description (Chinese Cessation cipher, pastebin and a fan-made generator) and 3 guest-served comments. This is the b23 item GATHER_2251 listed as unread. |
-| S2254-20 | [\[双语/游戏\] Noita的未解之谜：眼睛、大锅与隐藏的炼金术](https://www.bilibili.com/video/BV1uU3c6UEj1/), 2026-07-27T14:17:58Z, 29,561 views | **new**: page metadata. A re-upload of `RI9DDwTVcBI`. |
+| S2254-18 | 凉拌青团, [【Noita实况】坩埚房间——未解之谜的猜测与探索](https://www.bilibili.com/video/BV1aLfdBdERM/), 2026-02-04T05:20:59Z, 78:19, 7,534 views, 47 comments | **new**: page, description, 3 guest-served comments, 53 public danmaku (`dm/list.so`, cid 35810117338). |
+| S2254-19 | [Noita : 花钱买游戏，作者还送你几道自制的谜题？](https://www.bilibili.com/video/BV1DH4y1g7V5/), 2024-05-12T17:29:31Z | **new**: description (Chinese Cessation cipher, pastebin and a fan-made generator), 3 guest-served comments, 265 public danmaku (cid 1542885825). This is the b23 item GATHER_2251 listed as unread. |
+| S2254-20 | [\[双语/游戏\] Noita的未解之谜：眼睛、大锅与隐藏的炼金术](https://www.bilibili.com/video/BV1uU3c6UEj1/), 2026-07-27T14:17:58Z, 29,561 views | **new**: page metadata and 71 public danmaku (cid 40352154125). A re-upload of `RI9DDwTVcBI`. |
 | S2254-21 | [【中译】玩家追查眼睛符号两年…](https://www.bilibili.com/video/BV19mGo6SE8a/), 2026-06-08T13:30:00Z, 22,235 views | **new**: page metadata and chapter list; source credited as GLoWhNo `YyD7-Z1Mb_s`, [The Strangest ARG You've Never Heard of — The Eye Sigil ARG](https://www.youtube.com/watch?v=YyD7-Z1Mb_s) (2026-02-14, 65:27). Not a Noita body. |
 | S2254-22 | wiki.gg [Eye Messages](https://noita.wiki.gg/wiki/Eye_Messages) raw wikitext (current), and the Korean ([눈 메시지](https://noita.wiki.gg/ko/wiki/%EB%88%88_%EB%A9%94%EC%8B%9C%EC%A7%80)) and Japanese ([目のメッセージ](https://noita.wiki.gg/ja/wiki/%E7%9B%AE%E3%81%AE%E3%83%A1%E3%83%83%E3%82%BB%E3%83%BC%E3%82%B8)) translations | metadata read; both translations embed exactly the two English FuryForged videos. Page body already S2245-57. |
 | S2254-23 | Fandom [Eye Messages](https://noita.fandom.com/wiki/Eye_Messages) wikitext, creation revision 2021-04-04T20:47:37Z (1,149 B), the [full 31-revision list](https://noita.fandom.com/wiki/Eye_Messages?action=history), and the 2024-02-04 revision | **new**: creation body and revision history. |
@@ -66,6 +82,10 @@ FuryForged videos was already held (S2211-4, S2155-7, S2215-18/19/20/29), and th
 | S2254-26 | wiki.gg [Spark Bolt](https://noita.wiki.gg/wiki/Spark_Bolt) raw wikitext, description field | manual check (labelled): the spell's own text is "A weak but enchanting sparkling projectile". |
 | S2254-27 | Fandom zh [眼睛密文](https://noita.fandom.com/zh/wiki/%E7%9C%BC%E7%9D%9B%E5%AF%86%E6%96%87), wikitext + [6-revision list](https://noita.fandom.com/zh/wiki/%E7%9C%BC%E7%9D%9B%E5%AF%86%E6%96%87?action=history) with per-revision content | **new**: the video embed appears, disappears and returns inside one day in April 2022 (see F2254-6). |
 | S2254-28 | FuryForged, [Noita, The Unsolved Mystery of the Cauldron Room](https://www.youtube.com/watch?v=1yvFbiBRssA) (2021-06-23, 4:05, 160,212 views) and [Mysteries of Noita: Little-Known Mechanics](https://www.youtube.com/watch?v=2L41EQ75XPQ) (2023-12-11, 12:19, 238,843 views) | descriptions only (transcripts refused); **0** occurrences of "eye" in either. The 2021 description cites `pastebin.com/jgmrAcuT`, the same cauldron calendar the Chinese 2024 video cites. |
+| S2254-29 | Let's Suffer Together, [The Entire Noita EYE MYSTERY CRYPTIC FILES:... So Far!!! HUGE Eye Info Dump and Discussion](https://www.youtube.com/watch?v=I5tQQyFMWk8), 2023-01-13, 2:13:36, 4,890 views, 112 likes, 46 comments | **new**: page metadata, 15-chapter list, the public comment API's 33 comments, and one indexed transcript passage (labelled). Transcript itself refused by every route. Description is byte-identical to S2254-15's, the 42-minute cut posted five days later. |
+| S2254-30 | Let's Suffer Together, [Noita: Angry EarthQuake MegaGamba \| Inc. A New Eye Mystery Philosophy Is Needed!](https://www.youtube.com/watch?v=sih8icl682s), 2023-09-22, 1:12:20, 1,594 views, 68 likes, 18 comments | **new**: description, 10-chapter list, 9 public comments. Chapter "The eye puzzle theory" at 1:26; transcript refused. |
+| S2254-31 | Nota Hero, [Сможет ли chat gpt решить noita eye secret](https://www.youtube.com/watch?v=owBhrUw7ZUs) ("Can ChatGPT solve the noita eye secret"), 2023-04-10, 4:46, 13,533 views, 507 likes, 38 comments | **new**: description, page metadata, all 20 public comments. Transcript refused. Same channel as S2254-13. |
+| S2254-32 | Nota Hero, [Я попытался сам решить загадку с глазами в Noita](https://www.youtube.com/watch?v=Scs8SMHBfGU) ("I tried to solve the eye puzzle myself in Noita"), 2023-06-06, 10:29, 8,533 views, 370 likes, 50 comments | **new**: description, all 25 public comments. Transcript refused. The channel's 39 uploads contain exactly three eye videos, the third being S2254-13. |
 
 ## Information
 
@@ -90,6 +110,12 @@ FuryForged videos was already held (S2211-4, S2155-7, S2215-18/19/20/29), and th
 | F2254-17 | **Two 2026 Chinese uploads are duplicates or mislabels, not new bodies.** `BV1uU3c6UEj1` (2026-07-27) re-uploads FuryForged's 2026 video — its meta description still carries the source file name "The Unsolved Mysteries of Noita (1920x1080_60f_av01.0.09M.08-mp4a.40.2)_studio_b"; `BV19mGo6SE8a` (2026-06-08) is a translation of GLoWhNo's 65-minute **Eye Sigil ARG** video, whose subject is a 2015–16 cross-game sigil hunt (the Game Detectives wiki dates it 2016-01-23 → 2016-11-15 and never mentions Noita), tagged in Chinese with "眼睛符号" (eye symbols). | S2254-20, S2254-21 |
 | F2254-18 | **The Russian wiki page exists because a Russian editor pasted Russian into the English page.** Neon Fox77 added 384 bytes of Russian to Fandom's English `Eye Messages` on 2026-02-18; on 2026-02-19 AvgRus answered "Дорогой друг, ты попутал язык вики, тебе сюда …/ru/wiki/" and reverted on 2026-02-22; the ru page was created 2026-02-20T07:35 (14,020 B, same editor) and renamed from "Buried Eye" on 2026-02-22. It has no video and mentions none, and its "do not believe those who claim a solution without a method" sentence translates the English Fandom line added 2023-05-20. | S2254-24, S2254-23 |
 | F2254-19 | **The Chinese Cessation video's phrase circulates as a standalone quotation, and the pastebin it cites is a 2021 English artefact.** `BV1DH4y1g7V5` (2024-05-12) cites `pastebin.com/jgmrAcuT` (the cauldron contents per day of 2021), the steganography document and a fan-made Cessation generator; the same pastebin is cited in FuryForged's 2021-06-23 cauldron video, so the Chinese video's reference chain runs back to English 2021 material. Its top comment (527 likes) argues the translation of "profound absence", and the same rendering ("找寻真理，智者却发现其深刻缺失") appears in the comments of 凉拌青团's 2026-02-04 cauldron stream. | S2254-19, S2254-28, S2254-18 |
+| F2254-20 | **The 42-minute "Rise and Fall" is the cut of a 2h14m stream posted five days earlier, and only the long form is chaptered.** The long upload (2023-01-13, 2:13:36) carries 15 chapters — including "The eyes and trigram theory" 5:31, "HS message and community" 13:37, "Deciphering the fifth key" 19:20, "Save files and game logic" 25:00, "Pacifism and the sampo" 33:20 and "Cryptic emails and riddles" 1:15:00; the 42-minute version (2023-01-18, 2,520 s) has no chapters and the identical description. The cut therefore keeps roughly a third of the material, but which third is not recorded publicly. | S2254-29, S2254-15 |
+| F2254-21 | **The community's own model of the 2023 campaign was five bearers, not one solver.** In the indexed passage of the long stream, the author describes the "five eyes" as "five questions that Fury was allowed to ask or five other people that were given secrets that they could later reveal after a certain amount of time", and says HS wrote to "several other people" besides Fury. This is the streamer's reading of the emails, not a document; it frames the campaign as a timed multi-bearer reveal. | S2254-29 |
+| F2254-22 | **The public comment and danmaku layers, not the videos, carry the falsification and the specifics.** Under the ARG post-mortem the verdict is unanimous and reasoned: top comments (47 and 31 likes) argue the "help" never helped and that a previously dismissed theorist had the motive, and one (5 likes) names the mechanic the whole layer depends on — turning mods on "kills" the game code that draws the eyes. Under the 2021 call-to-action video the pinned comment is the operational one (Discord invite, xkeeper document, "example seed and coordinates for all 9"), one viewer complains that the community document never mentions the Paha Silmä, and another counts **83** spells under a stated exclusion rule; under the 2026 Korean video a comment states the range exactly ("of the 125 base-5 trigrams, exactly 0–82 appear"). The Chinese danmaku say the same in miniature: one proposes audio ("play it with the game's note spells"), one an image ("maybe it conveys image data"), one answers that a hidden mechanic "would have been found in the code", and the 2024 Cessation thread coins the reading of the update's line as "the absence of an answer is also an answer". | S2254-29, S2254-15, S2254-1, S2254-14, S2254-18, S2254-19 |
+| F2254-23 | **Viewers read the HS e-mail riddles as a run recipe, one base-game mechanic per line.** Under the long stream's comments: the extra Sampo "Green Lion" and the Sampo taken from Kolmi, the Sun Quest as "a flag", salt and the End of Everything ("the salt holds"), the diamond's cubic structure, and Pacifism as an unbroken condition. Under the 2023-09-22 stream the reading is fish: the fish added to pools per orb and the fish given at the Holy Mountain, with one viewer answering that the source contains no in-game event that would fire. No comment in either thread proposes a cipher step. | S2254-29, S2254-30 |
+| F2254-24 | **The Chinese video layer has no machine-readable spoken text at all, and the timestamped Russian one is only reachable as a search-index fragment.** `player/v2` returns `subtitles: []` for all four Bilibili bodies (cids 35810117338, 1542885825, 40352154125, 38608372911), so no danmaku-scraped method exists there either; and the only Russian eye-transcript text readable today is one ASR sentence from S2254-12, in which the speaker says players got past the mod check by editing the world state outside the game so the game would not notice cheats, and that the cipher came with the new trailer — the Cessation route, not the eyes. A title sweep of Rutube's 100 Noita uploads (five API pages, 2026-12-02), of YouTube's Japanese query results, and of Bilibili's own search API (`search/type`, 2 pages of 20, 1,000 reported results for "noita 眼睛") found **no** additional eye-cipher video; Rutube's one "secrets" title is a Twitch-restream placeholder, and the per-video Bilibili `view` API answers **412** while the page HTML route still works. | S2254-10, -18, -19, -20, S2254-12 |
+| F2254-25 | **"Ask an AI" is a cross-language genre in this record, and the Russian version deliberately withheld the ciphertext.** Nota Hero's April 2023 video says only "I ask ChatGPT to solve the eye puzzle in Noita"; the top comment (176 likes) jokes that the devs gave players an eye exercise, and the substantive critique (8 likes) is that he "just asked about a solution" instead of feeding the glyph table — two viewers then propose exactly that (map the five directions to 0–4/1–5 and ask for regularity), and one pastes a fabricated "chest and iron ball" walkthrough as if it were ChatGPT's answer. His June 2023 follow-up says he tried himself and failed, is an unedited monologue, and its own commenters report the visuals are missing; their substantive comments supply the claims instead (a "rubedo" reading of the three eyes on the WASD teaching post, the three eye altars and Kolmi's three eyes, and a claim that several puzzles need external software). Korean comments under S2254-14 show the same hope in 2026 — several ask why AI has not solved it, one says he has been running it through a model since the previous day. | S2254-31, -32, S2254-14 |
 
 ## Ideas
 
@@ -105,12 +131,18 @@ All unrun. Each names its prediction and cost; none was started. Costs are estim
 | I2254-6 | **Test whether any wiki absorbed a video claim.** Diff each wiki edition's eye page against each video's description and chapter list. | The only verbatim overlap is the 2021 description on the English Fandom page; no wiki borrows a later video's claim. | 30–45 min |
 | I2254-7 | **In-game vocabulary test.** Count how many of the AI claim's Finnish words appear in the game's published spell/material descriptions (starting with "lumous" ↔ "enchanting"). | Most content words are in-game vocabulary, which is what the top comment implies. | 30 min |
 | I2254-8 | **Podcast sweep.** Check RoguePod LiteCast's Noita episode and any other public Noita podcast for an eye segment. | None discusses the eyes; the podcast layer is silent in English as it is in Chinese. | 1 h |
+| I2254-9 | **Diff the cut against the stream.** Formula: align the 42-minute version's timestamps to the 2h14m chapter list and count which chapters are retained; report the fraction of runtime kept and the list of dropped chapters. | The cut keeps the ARG narrative (chapters 1–3 and 6) and drops the mechanics, save-file, pacifism and closing chapters; nothing in the dropped part is a method for the eyes. | 2 h, needs transcripts |
+| I2254-10 | **Chapter-title census of the eye-video layer.** Formula: for every eye video with public chapters, tabulate title → topic class (history / claim / theory / mechanics); count titles that name a decoding step. | Across the layer, no chapter title names a decoding step; the two exceptions are S2254-30's "The eye puzzle theory" and S2254-29's "Deciphering the fifth key", and neither states a rule in its title. | 45 min |
+| I2254-11 | **Riddle-to-mechanic table.** Formula: take each HS riddle line quoted in the videos, pair it with the base-game object a comment maps it to, and score coverage = mapped lines / total lines. | Coverage reaches most lines, but the mapping is one-to-one onto game mechanics (sampo, sun, salt, diamond, kolmi, fish) and leaves no residual that requires a cipher. | 1 h |
 
 ## Found, not read
 
 | Target | Why |
 | --- | --- |
 | `hmOzG9dkPJQ`, Let's Suffer Together's 42-minute ARG post-mortem (2023-01-18) | captions exist; fetch refused from 11:52Z (`IpBlocked`, then `UNPLAYABLE`). Description read. |
+| `I5tQQyFMWk8` and `sih8icl682s`, Let's Suffer Together (2023-01-13 and 2023-09-22) | captions exist; every route refused on 2026-12-02: signed timedtext URL **429**, five Invidious hosts (0 bytes / CAPTCHA), three Piped hosts (500/502/410), four transcript sites (401/403/522), `r.jina.ai` CAPTCHA. Metadata, chapters and comments read. |
+| `owBhrUw7ZUs` and `Scs8SMHBfGU`, Nota Hero (2023-04-10 and 2023-06-06) | Russian auto-captions exist; same refusal. Descriptions and all public comments read. |
+| LST's Twitch channel and Priskip's Twitch (named in S2254-29's description) | live/VOD only, no public transcript, and no route that does not need an account. |
 | `xxjr5yX4cK4` Korean, `JOt2vCug3vY` and `2qJlhRvHk54` Russian, `lazcb7CiQW4` 3:19 stream | same refusal; descriptions/chapters read. |
 | `RI9DDwTVcBI` FuryForged 2026 | not re-read: already read whole at step 2216 (FURY_VIDEO_ACCESS_20261016). |
 | `zySZoSEmIwQ` "Noita has Insane Secrets…" (2025-11-03, 1:54:56) | description and 12 chapters read; no eye chapter. |
@@ -126,15 +158,23 @@ All unrun. Each names its prediction and cost; none was started. Costs are estim
 
 ## Limits
 
-- **The 120-minute reading floor was not met: reading and fetching ran 11:33:39–12:11:10Z, 37 minutes
-  measured.** The blocker is external and named: YouTube refused every transcript request from
-  11:52Z (IP block, then `UNPLAYABLE`), and the in-scope unread bodies that remained were exactly
-  those refused videos. Everything else already held was either out of scope (developer streams and
-  interviews, lane 1) or covered by an earlier step; the step did not pad its total with re-reads.
+- **The 120-minute reading floor was not met, and the 110-minute continuation floor was not met
+  either: reading ran 11:33:39–12:30:02Z, 56 minutes measured (37 + 19).** The blocker is external
+  and named: YouTube refused every transcript request from 11:52Z (IP block, then `UNPLAYABLE`,
+  then `429` on a signed URL that the same client had just been issued), and the in-scope unread
+  bodies that remained were exactly those refused videos. What could still be read was read to the
+  end of its public layer — 4 new bodies, 5 full comment layers, 3 full danmaku layers and 3
+  platform title sweeps in the continuation — and the step did not pad its total with re-reads.
 - Eight English transcripts were fetched; six were read whole (S2254-1…-7) and two by keyword
   (S2254-8, -9). The count of "videos read" in stage 3 is therefore 8, of which 6 are full reads.
-- No video frame was watched and no media was downloaded. The 49-second video's content is inferred
-  from its description, its danmaku and its comments, and the note says so where it does.
+  The four bodies added in the continuation (S2254-29…-32) are read at the level of metadata,
+  chapter list, description and comment layer, not transcript, and the tables say so per row.
+- **The one indexed transcript passage used (F2254-21) is a search-engine rendering of automatic
+  captions, not the served transcript**: it can carry ASR errors, it is not timestamped, and it is
+  one extract out of a 2h14m body. It is labelled in the row and is not used to support any
+  numerical claim.
+- No video frame was watched and no media was downloaded. The 49-second video's content is
+  inferred from its description, its danmaku and its comments, and the note says so where it does.
 - Sources' printed numbers (297/309/354, 83/125, 1036, 39, the hex example) are recorded **as
   printed**; none was recomputed. The one hand check made was textual: the `4lSPZWmmoS8` template is
   present in the 2021-04-04 creation revision and absent from the 2021-02-18 description.
@@ -142,9 +182,10 @@ All unrun. Each names its prediction and cost; none was started. Costs are estim
   `notes/DEV_STATEMENTS.md` and `notes/gather/GATHER_22{15,45,48,51}.md` before being called new;
   eight rows were struck as already covered (the FuryForged description/comment layer, the GLoWhNo
   chapter list, the Korean description, the PAM5 and e-mail episodes, the wiki.gg page body, the
-  Letaali/Striped crops).
-- Counting: 28 sources, 19 information items, 8 ideas. The instruction's "at most about 25" is read
-  as applying to the information items; the sources table is an inventory and is longer by design.
+  Letaali/Striped crops). The continuation added no duplicate: neither new body appears in any
+  earlier note, and the 42-minute cut they relate to keeps its own row.
+- Counting: 32 sources, 25 information items, 11 ideas. The instruction's "at most about 25" is
+  read as applying to the information items, and the table sits exactly at 25.
 - Nothing was measured on the eyes: no glyph count, no window length, no panel count, no formula at
   83 or 1,027. I2254-1 writes its formula and stops.
 
@@ -153,5 +194,5 @@ All unrun. Each names its prediction and cost; none was started. Costs are estim
 1. This step read community-made videos and podcasts about Noita's eye messages, not developer material.
 2. The 2023 Chinese "ChatGPT solution" turns out to be a 49-second upload whose own description says the AI probably invented the Finnish text it prints.
 3. The wiki video layer is one 2021 FuryForged video copied onto four non-English wiki texts, and the first wiki article was literally that video's description.
-4. Two Russian eye videos from 2021 and 2023 exist on YouTube and are cited by nobody in the Russian wiki, which has no video at all.
-5. A 99-minute community podcast never mentions the eyes; no readable Eye text appeared anywhere in this step.
+4. Four Russian eye videos exist on YouTube — Tedanor's 2021 survey and a three-part Nota Hero series — and the Russian wiki cites none of them.
+5. A 99-minute community podcast never mentions the eyes, the 42-minute ARG post-mortem is a cut of a twice-longer stream, "ask an AI" turns out to be a cross-language genre, and no readable Eye text appeared anywhere in this step.

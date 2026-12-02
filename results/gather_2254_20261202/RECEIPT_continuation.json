@@ -1,0 +1,80 @@
+{
+  "step": "2254",
+  "lane": 3,
+  "date": "2026-12-02",
+  "part": "continuation of the same step (first session ended after 37 measured minutes)",
+  "clock_utc_sampled": [
+    "2026-12-02T12:12:48Z",
+    "2026-12-02T12:20:09Z",
+    "2026-12-02T12:22:34Z",
+    "2026-12-02T12:23:12Z",
+    "2026-12-02T12:23:57Z",
+    "2026-12-02T12:24:54Z",
+    "2026-12-02T12:26:32Z"
+  ],
+  "stage_windows_z": [
+    ["route re-test", "12:12-12:20"],
+    ["new bodies + comment layers", "12:20-12:25"],
+    ["non-english platform sweeps", "12:23-12:26"],
+    ["consolidate, checks, commit", "after 12:26"]
+  ],
+  "transcript_routes_tried_this_session": [
+    {"route": "youtube-transcript-api fetch(hmOzG9dkPJQ)", "result": "IpBlocked"},
+    {"route": "yt-dlp visionos player JSON -> signed timedtext URL, iOS UA", "result": "HTTP 429, 1103-byte 'Sorry...' page"},
+    {"route": "yt-dlp mweb client", "result": "player OK, no formats, subs unreachable"},
+    {"route": "inv.nadeko.net /api/v1/captions", "result": "list 200 (1815 B); caption body 0 bytes"},
+    {"route": "yewtu.be /api/v1/captions", "result": "200 but HTML, not JSON"},
+    {"route": "invidious.privacyredirect.com, iv.ggtyler.dev, invidious.jing.rocks, inv.tux.pizza", "result": "connection failed"},
+    {"route": "invidious.protokolla.fi", "result": "CAPTCHA page"},
+    {"route": "pipedapi.reallyaweso.me", "result": "502"},
+    {"route": "api.piped.private.coffee", "result": "500 LOGIN_REQUIRED (YouTube bot check at that host)"},
+    {"route": "pipedapi.adminforge.de", "result": "410"},
+    {"route": "youtubetotranscript.com", "result": "403 Cloudflare"},
+    {"route": "api.kome.ai", "result": "522"},
+    {"route": "notegpt.io/api/v2/video-transcript", "result": "200 code 164003 'login expired'"},
+    {"route": "tactiqApps transcript endpoint", "result": "401 Missing App Check token"},
+    {"route": "r.jina.ai over youtubetotranscript.com", "result": "CAPTCHA page"}
+  ],
+  "bilibili_subtitle_check": {
+    "query": "x/player/v2 with cid from x/player/pagelist, Referer set",
+    "results": [
+      {"bvid": "BV1aLfdBdERM", "cid": 35810117338, "subtitles": []},
+      {"bvid": "BV1DH4y1g7V5", "cid": 1542885825, "subtitles": []},
+      {"bvid": "BV1uU3c6UEj1", "cid": 40352154125, "subtitles": []},
+      {"bvid": "BV19mGo6SE8a", "cid": 38608372911, "subtitles": []}
+    ]
+  },
+  "new_sources": [
+    {"id": "S2254-29", "video": "I5tQQyFMWk8", "channel": "Let's Suffer Together", "upload": "2023-01-13", "duration_s": 8016, "views": 4890, "likes": 112, "comment_count": 46, "chapters": 15, "read": ["metadata", "chapters", "33 comments", "1 indexed transcript passage"]},
+    {"id": "S2254-30", "video": "sih8icl682s", "channel": "Let's Suffer Together", "upload": "2023-09-22", "duration_s": 4340, "views": 1594, "likes": 68, "comment_count": 18, "chapters": 10, "read": ["description", "chapters", "9 comments"]},
+    {"id": "S2254-31", "video": "owBhrUw7ZUs", "channel": "Nota Hero", "upload": "2023-04-10", "duration_s": 286, "views": 13533, "likes": 507, "comment_count": 38, "read": ["description", "20 comments"]},
+    {"id": "S2254-32", "video": "Scs8SMHBfGU", "channel": "Nota Hero", "upload": "2023-06-06", "duration_s": 629, "views": 8533, "likes": 370, "comment_count": 50, "read": ["description", "25 comments"]}
+  ],
+  "comment_layers_read": [
+    {"video": "I5tQQyFMWk8", "n": 33},
+    {"video": "hmOzG9dkPJQ", "n": 30},
+    {"video": "sih8icl682s", "n": 9},
+    {"video": "owBhrUw7ZUs", "n": 20},
+    {"video": "Scs8SMHBfGU", "n": 25},
+    {"video": "q4o8Q252450", "n": 50},
+    {"video": "RI9DDwTVcBI", "n": 50},
+    {"video": "4lSPZWmmoS8", "n": 40},
+    {"video": "JOt2vCug3vY", "n": 40},
+    {"video": "xxjr5yX4cK4", "n": 37}
+  ],
+  "platform_sweeps": [
+    {"platform": "Rutube api/search/video?query=noita", "pages": 5, "titles": 100, "eye_specific": 0, "note": "the one 'secrets' title is a Twitch-restream placeholder (created 2025-06-03)"},
+    {"platform": "Dailymotion api/videos?search=noita", "results": 40, "eye_specific": 0},
+    {"platform": "YouTube ytsearch, Japanese query", "results": 8, "eye_specific": 0, "note": "only FuryForged's Cessation video with a Japanese title"},
+    {"platform": "Bilibili search/type keyword='noita 眼睛'", "pages": 2, "results": 40, "reported_total": 1000, "eye_cipher_bodies": 1, "note": "only BV1UA411C7q4 (already S2254-10); per-video view API answers 412"},
+    {"platform": "podscripts.co search", "result": "no working search endpoint (404/empty)"}
+  ],
+  "danmaku_layers_read": [
+    {"bvid": "BV1DH4y1g7V5", "cid": 1542885825, "n": 265},
+    {"bvid": "BV1aLfdBdERM", "cid": 35810117338, "n": 53},
+    {"bvid": "BV1uU3c6UEj1", "cid": 40352154125, "n": 71}
+  ],
+  "counts_whole_step": {"sources": 32, "information": 25, "ideas": 11},
+  "kept": "generated/gather_2254/ 14 MB: metadata and public-comment JSON for 12 videos, the Bilibili player responses, platform sweep responses, and the first session's transcript text files (already hashed in RECEIPT.json). The 7 MB yt-dlp player dump, HTML error pages and temp responses were deleted.",
+  "deleted": ["hj.json (7.1 MB player dump)", "hm.json", "HTML/JSON error pages and temp files"]
+}
