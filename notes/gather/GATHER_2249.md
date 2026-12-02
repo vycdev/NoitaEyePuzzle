@@ -618,8 +618,8 @@ Fast-DetectGPT and Eder 2010 at 08:46–08:52 (6 min); HeLI-OTS 2022, SIGUL 2024
 (about 20 minutes of writing between 08:44 and 08:58). Span **26 minutes: about 25 reading, 20 writing
 overlapped**, i.e. the session was short and dense rather than long.
 
-**Whole step: 67 minutes of measured span, about 59 minutes reading and 30 minutes writing (some writing
-overlapped reading in session 2).** That is well under the 110-minute reading target the continuation set,
+**Whole step: 67 minutes of measured span — roughly 52 minutes reading sources and 22 minutes writing, with
+about 7 minutes of the two overlapping in session 2.** That is well under the 110-minute reading target the continuation set,
 and the shortfall is supply, not padding: of the bodies the task named, two were already credited (a further
 section earns no source) and seven could not be obtained at all — Sinkov, Beker–Piper, Sibun–Reynar, Dunning's
 1994 memo, Botha–Barnard, Forsyth–Savi-Naini, and the Ganesan–Sherman technical report that carries the only
