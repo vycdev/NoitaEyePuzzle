@@ -44,7 +44,7 @@ No Eye input file was read, hashed or searched. Nothing here is a fit, a decode 
 reviewer can re-check wording without re-fetching. Regeneration: page text of the PDFs above with `pymupdf`, and
 for the MDPI pages the saved HTML stripped of tags.
 
-## Continuation session (2026-12-02 10:22–11:12 UTC) — five new bodies
+## Continuation session (2026-12-02 10:22–11:12 UTC) — seven new bodies
 
 All fetched into ignored `generated/gather_2252/new/` and read there. Text-layer extracts copied to `extracts/`.
 
@@ -81,3 +81,5 @@ pretending a body was saved.
 - `export.arxiv.org/api/query` — 403 for every query form tried; arXiv identifiers were resolved through search
   and fetched as PDFs directly.
 - `slideblast.com` OCR of Al Jabri — connection timeout, and a file-sharing OCR would not have been used as a body.
+| S2252-27 | `debowski.pdf` | 311486 | 12 | `01fce73318ac1a3e13fa8fe1da4ee58fe94f7818df66f301db2854851142bf54` | <https://arxiv.org/pdf/1105.1306> |
+| S2252-28 | `miller.pdf` | 3334161 | 71 | `cad02fb9703a0c873a9fce043aee1bf3f7c8d5940d431e18e640dd4c349b0a0c` | <https://faculty.wcas.northwestern.edu/robvoigt/courses/2021_fall/ling334/readings/finitary_models.pdf> |

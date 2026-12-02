@@ -1,0 +1,1607 @@
+arXiv:1105.1306v2  [cs.IT]  8 Aug 2011
+Excess entropy in natural language
+Excess entropy in natural language: present state and perspectives
+Łukasz Dębowski1, a)
+Institute of Computer Science, Polish Academy of Sciences, Warszawa, Poland
+(Dated: 11 March 2020)
+We review recent progress in understanding the meaning of mutual information in natural language. Let us
+deﬁne words in a text as strings that occur suﬃciently often. In a few previous papers, we have shown that
+a power-law distribution for so deﬁned words (a.k.a. Herdan’s law) is obeyed if there is a similar power-law
+growth of (algorithmic) mutual information between adjacent portions of texts of increasing length. Moreover,
+the power-law growth of information holds if texts describe a complicated inﬁnite (algorithmically) random
+object in a highly repetitive way, according to an analogous power-law distribution. The described object may
+be immutable (like a mathematical or physical constant) or may evolve slowly in time (like cultural heritage).
+Here we reﬂect on the respective mathematical results in a less technical way. We also discuss feasibility of
+deciding to what extent these results apply to the actual human communication.
+PACS numbers: 89.75.Da; 89.75.Kd; 02.50.Ey; 89.70.Cf; 89.70.Eg
+Keywords: Herdan’s law, grammar-based codes, mutual information, language models
+In 1990, German engineer Wolfgang Hilberg pub-
+lished an article1 where the graph of conditional
+entropy of printed English from Claude Shan-
+non’s famous work2 was replotted in log-log scale.
+Seeing a dozen data points lie on a straightish
+line, he conjectured that entropy of a block of
+n characters drawn from a text in natural lan-
+guage is roughly proportional to √n for n tend-
+ing to inﬁnity. Although this conjecture was not
+suﬃciently supported by experiment or a ratio-
+nal model, it attracted interest of a few physi-
+cists seeking to understand complex systems.3–6
+As a graduate in physics and a junior compu-
+tational linguist, I found their publications in
+2000.
+They stimulated me to ponder upon the
+interplay of randomness, order, and complex-
+ity in language.
+I felt that better understand-
+ing of Hilberg’s conjecture can lead to better
+understanding of Zipf’s law for the distribution
+of words.7,8 Using Hilberg’s conjecture, I wished
+to demonstrate clearly that the monkey-typing
+model, introduced to explain Zipf’s law,9 cannot
+account for some important purposes of human
+communication. However, it took a few years to
+translate these intuitions into a mature mathe-
+matical model.10–13 The model is presented here
+in an accessible way. I also identify a few prob-
+lems for future research.
+I.
+INTRODUCTION
+The phenomenon of human language communication
+can be looked upon from various perspectives. Respec-
+tively, these diﬀerent points of view give rise to diﬀerent
+a)ldebowsk@ipipan.waw.pl; www.ipipan.waw.pl/˜ldebowsk;
+mathematical models, which are applied to human lan-
+guage, studied for themselves, or used for diﬀerent pur-
+poses. The most clear dichotomy of mathematical views
+onto language comes from whether we look at individual
+sentences or above.
+On the one hand, we may ask how human beings un-
+derstand individual sentences and what rules are obeyed
+in their composition. This interest leads to elaborate the-
+ories of phonology, word morphology, syntax, automata,
+formal and programming languages, mathematical logic
+and formal semantics.14–16 Although fragmented, these
+ﬁelds inﬂuence one another. Their common feature is us-
+ing discrete rather than numerical models. Thus, they
+may be called non-quantitative linguistics (non-QL).
+On the other hand, we may ask how sentences are
+chained into texts, discourses, or collections of texts typi-
+cally produced by humans. At this level, rigid structures
+are less prominent and quantitative analysis of data, done
+under auspices of quantitative linguistics (QL) or corpus
+linguistics, forms the primary tool of description. How-
+ever, in spite of a few remarkable observations like Zipf’s7
+or Menzerath’s17 laws, QL has not established a coherent
+mathematical framework so far.18
+Although communication between QL and non-QL is
+weak because of using very diﬀerent mathematical no-
+tions, quantitative reﬂection upon language and diﬃcul-
+ties of probabilistic modeling thereof inspired a few great
+mathematicians: A. Markov formulating the notion of
+a Markov chain,19 C. Shannon establishing information
+theory,2,20 B. Mandelbrot studying fractals,8,21 and A.
+Kolmogorov introducing algorithmic complexity.22
+In this paper, I present some conceptual framework
+for QL which borrows heavily from information theory
+and yields a macroscopic view onto human communica-
+tion. Because of the exposed connections among mutual
+information, power laws, and emergence of hierarchical
+patterns in data, I suppose that my results may be inter-
+esting for researchers in the domain of complex systems,
+who consider the power-law growth of mutual informa-
+
+Excess entropy in natural language
+2
+tion a hallmark of complex behavior.5,6,23 How to com-
+bine the ‘macroscopic’ QL and the ‘microscopic’ non-QL
+into a larger theory of language is a diﬀerent problem.
+I consider it worth pursuing but harder.
+The central point of my paper is linking Herdan’s
+law, an empirical power law for the number of diﬀer-
+ent words,24–27 with an intuitive idea that texts describe
+various facts in a highly repetitive and mostly logically
+consistent way. Thus I will discuss a proposition that can
+be expressed informally as follows:
+(H) If a text of length n describes nβ independent facts
+in a repetitive way, where β ∈(0, 1), then the text
+contains at least nβ/ log n diﬀerent words.
+Proposition (H) has been formalized and proved by
+myself in a series of mathematical deﬁnitions and
+theorems.11–13 It holds under an appropriate quantiﬁ-
+cation over n, which is a combination of an upper and
+a lower limit over n.
+Let me note that Proposition (H) can be also linked
+to the relaxed Hilberg hypothesis. This conjecture says
+that (algorithmic) mutual information between adjacent
+blocks of text of length n is roughly proportional to
+nβ.1,3–6,23 Besides Proposition (H), I have formalized and
+proved the following two propositions:
+(H’) If a text of length n describes nβ independent facts
+in a repetitive way, where β ∈(0, 1), then mutual
+information between adjacent blocks of length n
+exceeds nβ.
+and:
+(H”) If mutual information between adjacent blocks of n
+of length n exceeds nβ, where β ∈(0, 1), then the
+text of length n contains at least nβ/ log n diﬀerent
+words.
+The quantiﬁcations over n in the formalizations of
+Propositions (H’) and (H”) are analogical as in the
+Proposition (H). For this reason Proposition (H) does
+not follow from the conjunction of Propositions (H’) and
+(H”). All these propositions are, however, true. The sig-
+niﬁcance of the propositions is as follows. On the one
+hand, Proposition (H’) demonstates that Hilberg’s hy-
+pothesis can be motivated rationally. On the other hand,
+Proposition (H”) shows that the hypothesis implies cer-
+tain empirical regularities, such as Herdan’s law, even
+if there are problems with verifying Hilberg’s conjecture
+directly.
+Consecutively, I will introduce the concepts that ap-
+pear in Propositions (H), (H’), and (H”) and their for-
+mal statements. I will also discuss some related problems.
+The composition of the paper is as follows: In Section II,
+I introduce the motivating linguistic concepts. In Sec-
+tion III, I discuss the mathematical results. In Section
+IV, I reﬂect upon limitations of these results as a the-
+ory of human language or other complex communication
+systems. Section V contains important remarks for re-
+searchers wishing to verify Hilberg’s hypothesis experi-
+mentally. Section VI concludes the paper.
+II.
+IDEAS IN THE BACKGROUND
+Before
+we
+embark
+on
+discussing
+formal
+models,
+I should introduce some linguistic playground on which
+the models will be built.
+First, I will recall empirical
+laws for the distribution of words. Second, I will intro-
+duce grammar-based codes as a method of detecting word
+boundaries. Third, Hilberg’s hypothesis and its gener-
+alizations will be presented. In the end, I will discuss
+the idea of texts that describe inﬁnitely many facts in
+a highly repeatable and logically consistent way.
+A.
+Zipf’s and Herdan’s laws
+A few famous empirical laws of quantitative linguistics
+concern the distribution of words. Amongst them, the
+Zipf-(Mandelbrot) law is the most celebrated.7,8 Accord-
+ing to this law, the word frequency f(w) in a text is an
+inverse power of the word rank r(w), i.e.,
+f(w) ∝
+
+1
+B + r(w)
+1/β
+.
+(1)
+The frequency f(w) of word w is deﬁned as the number of
+its occurrences in the text, whereas the word rank r(w) is
+the position of w on the list of words sorted by decreasing
+frequencies. Constant B is positive whereas constant β ∈
+(0, 1) is close to 1 for r(w) ≲103 ÷ 104. For larger ranks
+this relationship is breaks down and β can drop much
+closer to 0, depending on the text composition.28,29
+Zipf’s law attracts attention of many theoreticians
+wishing to explain it. The most famous explanation of
+Zipf’s law is given by the ‘monkey-typing’ model. In this
+explanation, the text is assumed to be a sequence of in-
+dependent identically distributed (IID) variables taking
+values of both letters and spaces and, as a result, the
+Zipf-Mandelbrot law is satisﬁed for strings of letters de-
+limited by spaces8,9. Other known explanations involve,
+e.g., multiplicative processes30,31 games,32 and informa-
+tion theoretic arguments.33–36
+In this paper, we will focus on a certain corollary of
+the Zipf-Mandelbrot law, namely a relationship between
+the length of the text and the number of diﬀerent words
+therein. This relationship is usually called Herdan’s or
+Heaps’ law in the English literature.24–27 It takes form of
+an approximate empirical power law
+V ∝nβ,
+(2)
+where V is the number of diﬀerent words and n is the text
+length (in characters). We can see that (2), up to a mul-
+tiplicative logarithmic term, appears in the conclusion of
+Propositions (H) and (H”).
+The Herdan-Heaps law can be inferred from the
+Zipf-Mandelbrot law assuming certain regularity of text
+growth.37,38 In particular, if law (1) were satisﬁed exactly
+then (2) would hold automatically. We have the following
+proposition:
+
+Excess entropy in natural language
+3
+Proposition 1 Let N be the number of all words in the
+text and V be the number of diﬀerent words. If (1) is
+satisﬁed with B = 0, β constant, and f(w)/N constant
+w.r.t. N for the most frequent word w then we have V ∝
+N β.38
+Proof: For the least frequent word u we have the fre-
+quency f(u) = 1 ∝V 1/β.
+Hence the proportionality
+constant equals V 1/β. Thus for the most frequent word
+w we have f(w) = V 1/β. Because f(w)/N was assumed
+constant, we obtain V ∝N β.
+□
+In reality it happens that relationships (1) and (2) are
+quite inexact and the best ﬁt for (2) yields a β smaller
+than for (1).
+In this article, I propose another explanation of Her-
+dan’s law, which is probabilistic. In any such explana-
+tion, two postulates are adopted more or less explicitly.
+The ﬁrst postulate concerns how words are delimited in
+the text. The second postulate concerns what kind of
+stochastic process is suitable for modeling the text. My
+explanation of Herdan’s law targets two modeling chal-
+lenges:
+1. Words can be delimited in the text even when the
+spaces are absent.
+2. Texts refer to many facts unknown a priori to the
+reader but they usually do this in a consistent and
+repetitive way.
+The necessary notions will be explained consecutively.
+First, we will revisit the concept of a word. Second, we
+will address the properties of texts.
+B.
+Detecting word boundaries with grammar-based codes
+In this section, we will discuss how to delimit words
+in a text and, consecutively, how to count their number.
+If we agree that texts are sequences of characters taking
+values of both letters and delimiters (such as spaces), the
+most obvious choice, suggested by orthographies of many
+languages, is to deﬁne words as strings of letters sepa-
+rated by delimiters. There are, however, kinds of texts
+or languages where words are not separated by delim-
+iters on a regular basis (ancient Greek, modern Chinese,
+or spoken English as a speech signal).
+Seeking for an absolute criterion for word boundaries,
+linguists observed that strings of characters that are re-
+peated within the text signiﬁcantly many times often
+correspond to whole words or set phrases (multi-word
+expressions) like United States.39,40 Another important
+insight is that the number of so detected ‘words’ or
+‘phrases’ is a thousand times larger in texts produced
+by humans than in texts generated by IID sources.41
+A particularly convenient way to detect words or suf-
+ﬁciently often repeated strings is to use a grammar-
+based code that minimizes the length of a certain text
+encoding.42,43 Grammar-based codes compress strings by
+transforming them ﬁrst into special grammars, called ad-
+missible grammars,44 and then encoding the grammars
+back into strings according to a ﬁxed simple method. An
+admissible grammar is a context-free grammar that gen-
+erates a singleton language {w} for some string w.44
+In an admissible grammar there is exactly one rule per
+nonterminal symbol and the nonterminals can be ordered
+so that the symbols are rewritten onto strings of strictly
+succeeding symbols.44,45 A particular example of an ad-
+missible grammar is as follows,
+
+
+
+
+
+
+
+
+
+
+
+
+
+A1 →How much A5 wA4A2A3,
+ifA2cA4 A3 A5?
+A2 →
+a A5A3
+A3 →chuck
+A4 →ould
+A5 →wood
+
+
+
+
+
+
+
+
+
+
+
+
+
+,
+where A1 is the initial symbol and other Ai are secondary
+nonterminal symbols.
+If we start the derivation with
+symbol A1 and follow the rewriting rules, we obtain the
+text of a verse:
+How much wood
+would a woodchuck chuck,
+if a woodchuck
+could chuck wood?
+Although it cannot be seen in the short text above, sec-
+ondary nonterminals Ai often correspond to words or set
+phrases in compressions of longer texts. This correspon-
+dence is particularly good if it is additionally required
+that nonterminals are deﬁned as strings of only terminal
+symbols.43 For this reason, the number of diﬀerent words
+in an arbitrary text will be modeled in the formalization
+of Propositions (H) and (H”) by the number of diﬀerent
+nonterminals in a certain admissible grammar.
+C.
+Excess entropy and Hilberg’s hypothesis
+Once I have partly described how to detect and count
+“words” in an arbitrary text, let us reﬁne our ideas
+about texts typically produced by humans.
+There are
+justiﬁed opinions that such texts result from a very
+complicated amalgam of deterministic computation and
+randomness46 and this amalgam can be realized very dif-
+ferently in particular texts, as mocked by D. Knuth.47
+To make these intuitions more precise, let us investigate
+entropy and algorithmic complexity of texts.
+Let us begin with entropy.
+For a probability space
+(Ω, J, P), the entropy of a discrete random variable X is
+deﬁned as
+HP (X) := −EP log P(X),
+(3)
+where EP is the expectation with respect to P and ran-
+dom variable P(X) takes value P(X = x) for X = x.
+
+Excess entropy in natural language
+4
+Subsequently, for a discrete stationary process (Xi)i∈Z,
+we deﬁne n-symbol entropy
+Hµ(n) := HP (Xn
+1 ),
+(4)
+where Xm
+n = (Xi)n≤i≤m are blocks of variables and µ =
+P((Xi)i∈Z ∈·) denotes the distribution of (Xi)i∈Z (i.e.,
+µ(A) = P((Xi)i∈Z ∈A)). On the one hand, if the process
+is purely random, i.e., Xi are IID variables, then Hµ(n) ∝
+n. On the other hand, we have Hµ(n) = const if the
+process is in a sense deterministic, i.e., Xi = f(Xi−1
+1
+).
+Intuitively, texts written by humans are neither deter-
+ministic nor purely random. This corresponds to a par-
+ticular behavior of entropy Hµ(n). Some insight into this
+behavior can be obtained by asking people to guess the
+next character of a text given the context of n previous
+characters. In one of his very ﬁrst papers on information
+theory,2 Shannon performed this experiment. As it was
+later observed by Hilberg,1 Shannon’s data points obey
+approximate relationship
+Hµ(n) ∝nβ
+(5)
+for β ≈
+1
+2, n ≲100, and Hµ(n) being an estimate of
+entropy of n consecutive characters rather than the en-
+tropy itself.
+Hilberg supposed that (5) also holds for
+much larger n, even for n tending to inﬁnity.
+Some parallel research in entropy of texts in natu-
+ral language suggests that estimates of entropy depend
+heavily on a particular text48,49 and Shannon’s guessing
+method does not give precise estimates of entropy for
+large n.50 Thus Hilberg’s conjecture (5) should be modi-
+ﬁed and other ways of its justiﬁcation should be sought.
+First of all, let us recall the concept of entropy rate
+hµ := lim
+n→∞
+Hµ(n)
+n
+.
+(6)
+For a stationary process, conjecture (5) implies entropy
+rate hµ = 0, which is equivalent to asymptotic determin-
+ism, i.e., X1 = f((Xi)i<1) almost surely. Such asymp-
+totic determinism seems an unrealistic assumption. (But
+we may be wrong.)
+Thus let us introduce block mutual information
+Eµ(n) := IP (Xn
+1 ; X2n
+n+1)
+:= HP (Xn
+1 ) + HP (X2n
+n+1) −HP (X2n
+1 ),
+(7)
+called n-symbol excess entropy.6 Eµ(n) is a convenient
+measure of complexity of discrete-valued processes.
+It
+vanishes for purely random processes and is bounded
+for asymptotically deterministic ones.
+Now let us ob-
+serve that for a stationary process (Xi)i∈Z, we have
+HP (X2n
+n+1) = HP (Xn
+1 ) and we obtain
+Eµ(n) ∝nβ
+(8)
+if (5) is satisﬁed. We will call (8) the relaxed Hilberg
+conjecture. Notice that, unlike the case of (5), hµ = 0
+does not follow from (8).
+Thus, if proportionality (8) were actually satisﬁed for
+any n then texts in natural language could not be pro-
+duced by generalized ‘monkey-typing’. In the general-
+ized ‘monkey-typing’ model, the text is generated by
+a ﬁnite-state source a.k.a. a hidden Markov model. In-
+deed, if the ﬁnite-state source has k hidden states then
+Eµ(n) ≤log k.51
+Nonetheless, relationship (8) does not exhaust the
+problem of reasonable generalizations.
+Bluntly speak-
+ing, it seems impossible to point out a correct reference
+measure P for texts in natural language.22 Although re-
+searchers in linguistics happen to speak of entropies of
+a single text,48,49 this is an abuse of concepts because en-
+tropy is a function of a distribution rather than of a text!
+To render the relaxed Hilberg conjecture for an individ-
+ual text xn
+1 , we should use preﬁx algorithmic complex-
+ity H(xn
+1 ) instead of entropy HP (Xn
+1 ). Formally, preﬁx
+complexity H(xn
+1 ) is deﬁned as the length of the shortest
+self-delimiting program to generate text xn
+1 .52
+Thus for algorithmic mutual information
+I(xn
+1 ; x2n
+n+1) := H(xn
+1) + H(x2n
+n+1) −H(x2n
+1 ),
+(9)
+we will call relationship
+I(xn
+1 ; x2n
+n+1) ∝nβ
+(10)
+the relaxed Hilberg conjecture for individual texts. This
+relationship makes quite a sense because in the proba-
+bilistic setting we have
+HP (Xn
+1 ) ≤EP H(Xn
+1 ) ≤HP (Xn
+1 ) + CP
+n
+(11)
+for any computable measure P and CP
+n = cP + 2 log n
+with cP < ∞.53 We remind that measure P is called
+computable when P(Xn
+1 ) can be computed given Xn
+1 by
+a ﬁxed Turing machine. Under this assumption, law (8)
+follows up to a logarithmic correction if proportionality
+(10) holds almost surely for a ﬁxed proportionality con-
+stant.
+D.
+Highly repetitive descriptions of a random world
+In this subsection, I want to discuss the question why
+texts typically produced by humans diverge from both
+simple randomness and determinism. This will provide
+a justiﬁcation for Hilberg’s conjecture. I may point out
+three plausible reasons:
+A. Texts attempt to describe an inﬁnite collection of
+independent facts that concern either an immutable
+objective reality or an evolving historical heritage.
+B. For some reasons, the immutable objective reality
+and the historical heritage are described in a highly
+repetitive and mostly logically consistent way.
+C. Any fact about the immutable objective reality can
+be inferred correctly given suﬃciently many texts,
+according to a ﬁxed inference method, regardless of
+where we start reading.
+
+Excess entropy in natural language
+5
+As I will show in Subsection III A, the conjunction of
+propositions A.–C. implies Hilberg’s conjecture by a for-
+malization of Proposition (H’). Thus let us inspect these
+statements closer.
+As for postulate A., there exists a collection of facts
+about an immutable objective reality which is inﬁnite
+and algorithmically random. A particular collection of
+that kind is given by the binary expansion of halting
+probability Ω. The expansion of Ωis an algorithmically
+random sequence and represents a large body of mathe-
+matical knowledge in its most condensed form.52,54 (Se-
+quence (xi)i∈N is called algorithmically random for algo-
+rithmic complexity H(xn
+1 ) ≳n.) Other plausible choices
+of immutable and algorithmically random sequences are
+binary expansions of compressed physical constants.
+In contrast, the evolving historical heritage, which is
+primarily described in texts, admits a larger interpreta-
+tion. Namely, this heritage encompasses both the culture
+and the present state of the physical world. We can also
+agree that the present state of the physical world contains
+all material aspects of the culture.
+To make these simple statements less abstract, let us
+mention a few examples of what falls under the evolving
+historical heritage. The scope of culture covers: vocab-
+ulary and grammars of particular languages, ﬁctitious
+worlds described in novels, all heritage of arts, humani-
+ties, science, and engineering. The present state of phys-
+ical world covers also all facts of biology, geography, and
+astronomy, including those yet unknown.
+To support postulate B., let us consider why the facts
+mentioned in texts are described in a highly repetitive
+and mostly logically consistent way. This has more to
+do with the human nature than with properties of the
+described world itself. As a plausible reason, I suppose
+that human society develops communication structures
+to maintain a larger body of knowledge than any indi-
+vidual could manage on his or her own.
+Thus the the primary cause of repetition is probably
+the requirement that knowledge is passed from genera-
+tion to generation. Moreover, I suppose that any human
+mind needs constant restimulation to remember and reor-
+ganize the possessed knowledge. The result is that either
+in ﬁction or in scientiﬁc writings, people prefer logically
+consistent and directed narrations. This consistency also
+implies repetition.
+To argue in favor of postulate C., let us observe the fol-
+lowing. In the course of time, the historical heritage un-
+dergoes distributed creation, accumulation, description,
+and lossy transmission from text creators to text ad-
+dressees. This should be contrasted with the immutable
+objective reality, which can be discovered and described
+independently by successive generations of text creators.
+Thus it does not sound weird that every fact about the
+immutable objective reality is described in some text ul-
+timately and repeated inﬁnitely many times afterwards.
+Moreover, there should exist a ﬁxed method of interpret-
+ing texts in natural language to infer these facts. Such
+faculty is called human language competence in the lin-
+guistic jargon and it allows knowledge to be passed from
+generation to generation.
+III.
+MATHEMATICAL SYNTHESIS
+The ideas presented in the previous section will now be
+synthesized as an assortment of theorems and toy exam-
+ples of stochastic processes. This can be called a formal-
+ization of Propositions (H), (H’) and (H”), mentioned in
+the Introduction. Namely, in a series of theorems I will
+link Hilberg’s conjecture with Herdan’s law for vocab-
+ulary size of admissible grammars and a power law for
+the number of facts that can be inferred from a given
+text. Afterwards, I will demonstrate a few simple pro-
+cesses that exhibit all three laws. For simplicity of argu-
+mentation, I will discuss probabilistic Hilberg hypothesis
+(8) rather than algorithmic one (10). Respectively, both
+texts and facts will be modeled by random variables.
+In the following, symbol N denotes the set of positive
+integers. For a countable alphabet X, the set of nonempty
+strings is X+ := S
+n∈N Xn and the set of all strings is
+X∗:= X+ ∪{λ}, where λ stands for the empty string.
+The length of a string w ∈X∗is written as |w|.
+A.
+Deﬁnitions and theorems
+In this subsection I will show how Proposition (H) can
+be formalized. First, the model of texts and facts is made
+precise. Second, the model of words is elaborated. Third,
+I present three previously proved theorems12 that link
+Hilberg’s conjecture and these two models.
+Let (Xi)i∈Z be a discrete stochastic process with vari-
+ables Xi : Ω→X, where Ωdenotes the event space. Pro-
+cess (Xi)i∈Z models an inﬁnite text, where Xi are char-
+acters if X is ﬁnite or sentences if X is inﬁnite. Moreover,
+let Zk : Ω→{0, 1}, where k ∈N, be equidistributed
+IID binary variables. Variables Zk model facts described
+in text. Their values (1=true and 0=false) can be inter-
+preted as logical values of certain systematically enumer-
+ated independent propositions.
+More speciﬁcally, let us assume that each fact Zk can
+be inferred from a half-inﬁnite text according to a ﬁxed
+method if we start reading it from an arbitrary position,
+like in postulate C. from Subsection II D. The method to
+infer these facts will be formalized as certain functions sk
+which given a text predict whether the k-th fact is true
+or false. This leads to the following deﬁnition.
+Deﬁnition 1 A stochastic process (Xi)i∈Z
+is called
+strongly nonergodic if there exists an IID binary process
+(Zk)k∈N with marginal distribution
+P(Zk = 0) = P(Zk = 1) = 1
+2
+(12)
+and functions sk : X∗→{0, 1}, where k ∈N, such that
+lim
+n→∞P(sk(Xt+n
+t+1 ) = Zk) = 1,
+∀t ∈Z, ∀k ∈N.
+(13)
+
+Excess entropy in natural language
+6
+In the deﬁnition above, facts Zk are ﬁxed for a given
+realization of (Xi)i∈Z but they can be very diﬀerent for
+diﬀerent realizations. I suppose that such probabilistic
+modeling of both texts and facts reﬂects some proper-
+ties of language, where reality described in texts is most
+often created at random during text generation and re-
+called afterwards. Under this assumption I will derive an
+average-case result.
+Strong nonergodicity is indeed a stronger condition
+than nonergodicity.
+A stationary process is strongly
+nonergodic when there exists a continuous random vari-
+able Θ : Ω→(0, 1) measurable with respect to the
+shift-invariant algebra.10 Such a variable is an example
+of a parameter in terms of Bayesian statistics. Taking
+Θ = P∞
+k=1 2−kZk corresponds to a uniform prior distri-
+bution on Θ.
+The number of facts described in text Xn
+1 will be iden-
+tiﬁed with the number of Zk’s that may be predicted
+with probability greater than δ given Xn
+1 . That is, this
+number is understood as the cardinality card Uδ(n) of set
+Uδ(n) := {k ∈N : P (sk (Xn
+1 ) = Zk) ≥δ} .
+(14)
+There is also another condition for process (Xi)i∈Z,
+which is stronger than requiring entropy rate h > 0.
+Deﬁnition 2 A process (Xi)i∈Z is called a ﬁnite-energy
+process if
+P(Xt+|wu|
+t+|w|+1 = u|Xt+|w|
+t+1
+= w) ≤Kc|u|
+for all t ∈Z, all u, w ∈X∗, and certain constants c < 1
+and K, as long as P(Xt+|w|
+t+1
+= w) > 0.
+The term “ﬁnite-energy process” has been coined by
+Shields.55 We are unaware of the motivation for this
+name.
+Now let us discuss the adopted model of words.
+It
+uses admissible grammars mentioned in Subsection II B.
+A function Γ such that Γ(w) is a grammar and generates
+language {w} for each string w ∈X+ is called a grammar
+transform.44 Any such grammar Γ(w) is admissible and
+is given by its set of production rules
+Γ(w) =
+
+
+
+
+
+A1 →α1,
+A2 →α2,
+...,
+An →αn
+
+
+
+
+
+,
+(15)
+where A1 is the start symbol, other Ai are secondary
+nonterminals, and the right-hand sides of rules satisfy
+αi ∈({Ai+1, Ai+2, ..., An} ∪X)∗. The number of distinct
+nonterminal symbols in grammar (15) will be called the
+vocabulary size of Γ(w) and denoted by
+V[Γ(w)] := card {A1, A2, ..., An} = n.
+(16)
+In the following, let us consider vocabulary size of ad-
+missibly minimal grammar transforms, which were de-
+ﬁned exactly in the previous paper.12 The formal def-
+inition is too long to quote here but, brieﬂy speaking,
+admissibly minimal grammar transforms minimize a cer-
+tain nice length function of grammars. A simple example
+of a grammar length function is Yang-Kieﬀer length
+|Γ(w)| :=
+n
+X
+i=1
+|αi|
+(17)
+for grammar (15), where |αi| is the length of the right-
+hand side of rule Ai →αi.45
+In our application we use a slightly diﬀerent length
+function ||Γ(w)||, which measures the length of Γ(w) af-
+ter a certain reversible binary encoding, and we choose
+a grammar transform that minimizes ||Γ(w)|| for a given
+string w. Nonterminals of these so called admissibly min-
+imal grammar transforms often correspond to words in
+the linguistic sense.42,43 Thus we stipulate that the vo-
+cabulary size of an admissibly minimal grammar is close
+to the number of distinct words in the text.
+The formalization of Proposition (H) is as follows:
+Theorem 1 Let (Xi)i∈Z be a stationary ﬁnite-energy
+strongly nonergodic process over a ﬁnite alphabet X. If
+lim inf
+n→∞
+card Uδ(n)
+nβ
+> 0
+(18)
+holds for some β ∈(0, 1) and δ ∈( 1
+2, 1) then
+lim sup
+n→∞EP
+ V[Γ(Xn
+1 )]
+nβ(log n)−1
+p
+> 0,
+p > 1,
+(19)
+for any admissibly minimal grammar transform Γ.
+There are also two similar theorems that link inequal-
+ities (18) and (19) with Hilberg’s conjecture. These are
+formalizations of Propositions (H’) and (H”) respectively.
+Theorem 2 Let (Xi)i∈Z be a stationary strongly noner-
+godic process over a ﬁnite alphabet X. If (18) holds for
+some β ∈(0, 1) and δ ∈( 1
+2, 1) then we have
+lim sup
+n→∞
+Eµ(n)
+nβ
+> 0.
+(20)
+Theorem 3 Let (Xi)i∈Z be a stationary ﬁnite-energy
+process over a ﬁnite alphabet X. Assume that
+lim inf
+n→∞
+Eµ(n)
+nβ
+> 0
+(21)
+holds for some β ∈(0, 1). Then we have (19) for any
+admissibly minimal grammar transform Γ.
+Theorem 1 does not follow from Theorems 2 and 3
+because (20) is a weaker condition than (21). However,
+all these propositions are true and the proofs of these
+propositions are almost simultaneous.12 By an easy ar-
+gument, using Lemma 1 from Subsection V B, it can be
+also shown that n-symbol excess entropy E(n) in The-
+orems 1–3 may be replaced with expected algorithmic
+information EP I(Xn
+1 ; X2n
+n+1).
+
+Excess entropy in natural language
+7
+B.
+The zoo of Santa Fe processes
+Now I will present a few stochastic processes to which
+my theorems may be applied.10–13 These processes are
+merely simple mathematical models that satisfy hypothe-
+ses of Theorems 1, 2, and 3. They model some aspects
+of human communication but they do not pretend to be
+very realistic models of language. The purpose of these
+constructions is to enhance our imagination and to show
+that the hypotheses of the theorems can be satisﬁed.
+Quite early in my investigations I came across the fol-
+lowing process. Let the alphabet be X = N × {0, 1} and
+let the process (Xi)i∈Z have the form
+Xi := (Ki, ZKi),
+(22)
+where (Zk)k∈N and (Ki)i∈Z are probabilistically indepen-
+dent. Moreover, let Zk be IID with marginal distribution
+(12) and let (Ki)i∈Z be such an ergodic stationary pro-
+cess that P(Ki = k) > 0 for every natural number k ∈N.
+Under these assumptions it can be demonstrated that
+(Xi)i∈Z forms a strongly nonergodic process.10 I will call
+process (Xi)i∈Z with variables Xi as in (22) the Santa
+Fe process because I discovered it during my visit to the
+Santa Fe Institute.
+Santa Fe process (22) can be interpreted as a se-
+quence of statements which describe a ﬁxed random ob-
+ject (Zk)k∈N in a repetitive and consistent way.
+Each
+statement Xi = (k, z) reveals both the address k of a ran-
+dom bit of (Zk)k∈N and its value Zk = z. The description
+is consistent, namely, if two statements Xi = (k, z) and
+Xj = (k′, z′) describe the same bits (k = k′) then they
+always assert identical value (z = z′).
+Moreover, we can see that the revelation of the bit
+address is important to assure the existence of functions
+sk such that (13) holds. Indeed we may take
+sk(v) :=
+
+
+
+
+
+0
+if (k, 0) ⊑v and (k, 1)̸ ⊑v,
+1
+if (k, 1) ⊑v and (k, 0)̸ ⊑v,
+2
+else,
+(23)
+where we write u ⊑v when a sequence v contains string
+u as a substring.
+For these functions sk, I have shown12 that the cardi-
+nality of set Uδ(n) obeys
+card Uδ(n) ≥
+
+n
+−ζ(β−1) log(1 −δ)
+β
+(24)
+for process (22) if variables Ki are IID and power-law
+distributed,
+P(Ki = k) = k−1/β/ζ(β−1),
+β ∈(0, 1),
+(25)
+where ζ(α) = P∞
+k=1 k−α is the zeta function.
+In contrast, it can be seen that the cardinality of set
+Uδ(n) is of order log n if (Xi)i∈Z is a Bernoulli process
+with binary variables Xi : Ω→{0, 1}, a random param-
+eter Θ = P∞
+k=1 2−kZk, and conditional distribution
+P(Xn
+1 ||Θ) =
+n
+Y
+i=1
+ΘXi(1 −Θ)1−Xi.
+(26)
+Next, let us discuss a certain modiﬁcation of the Santa
+Fe process. As I have said before, facts that are men-
+tioned in texts repeatedly fall roughly under two types:
+(a) facts about objects that do not change in time (like
+mathematical or physical constants), and (b) facts about
+objects that evolve with a varied speed (like culture, lan-
+guage, or geography). An attempt to model the latter
+phenomenon leads to processes that are mixing, as we
+will see now.
+In the following, let us replace individual variables Zk
+in the Santa Fe process with Markov chains (Zik)i∈Z. The
+Markov chains are formed by iterating a binary symmet-
+ric channel. Consecutively, let us put
+Xi = (Ki, Zi,Ki),
+(27)
+where processes (Ki)i∈Z and (Zik)i∈Z, where k ∈N, are
+independent and distributed as follows. First, variables
+Ki are distributed according to formula (25), as before.
+Second, each process (Zik)i∈Z is a Markov chain with
+marginal distribution
+P(Zik = 0) = P(Zik = 1) = 1
+2
+(28)
+and cross-over probabilities
+P(Zik = z|Zi−1,k = 1 −z) = pk,
+z ∈{0, 1} .
+(29)
+The random object (Zk)k∈N described by original
+Santa Fe process (22) does not evolve, or rather, no bit Zk
+is ever forgotten once revealed. In contrast, the random
+object (Zik)k∈N described by modiﬁed Santa Fe process
+(27) is a function of time i and the probability that the
+k-th bit ﬂips at a given instant equals pk. For pk = 0,
+process (27) collapses to process (22).
+As I have shown previously,13 the modiﬁed Santa Fe
+process deﬁned in (27) is mixing for pk ∈(0, 1), and thus
+ergodic. Moreover, for pk ∈[0, 1], I have also demon-
+strated asymptotics
+lim
+n→∞
+Eµ(n)
+nβ
+= (2 −2β)Γ(1 −β)
+[ζ(β−1)]β
+(30)
+if limk→∞pk/P(Ki = k) = 0 and Ki obey law (25).13 In
+the equation above Γ(z) =
+R ∞
+0
+tz−1e−tdt is the gamma
+function. Formula (30) follows from approximating an
+exact expression for Eµ(n) with an integral. Note that
+(30) holds also in the case of original strongly nonergodic
+Santa Fe process (22).
+Neither of processes deﬁned so far is a process over
+a ﬁnite alphabet, as required in Theorems 1–3.
+To
+construct the desired processes over a ternary alpha-
+bet, I have used stationary (variable length) coding of
+
+Excess entropy in natural language
+8
+processes over one alphabet into processes over another
+alphabet.
+This transformation preserves stationarity,
+(non)ergodicity, and entropy—to some extent.11,13 De-
+spite elaborate notation, the idea of this transformation
+is quite simple.
+First, let a function f : X →Y∗, called a coding func-
+tion, map symbols from alphabet X into strings over an-
+other alphabet Y. We deﬁne its extension to double inﬁ-
+nite sequences f Z : XZ →YZ ∪(Y∗× Y∗) as
+f Z((xi)i∈Z) := ...f(x−1)f(x0).f(x1)f(x2)...,
+(31)
+where xi ∈X and the bold-face dot separates the 0-th and
+the ﬁrst symbol. Then for a stationary process (Xi)i∈Z
+with variables Xi : Ω→X, we deﬁne process
+(Yi)i∈Z := f Z((Xi)i∈Z)
+(32)
+with variables Yi : Ω→Y.
+In the following application, let us assume the inﬁ-
+nite alphabet X = N × {0, 1}, the ternary alphabet
+Y = {0, 1, 2}, and the coding function
+f(k, z) = b(k)z2,
+(33)
+where b(k) ∈{0, 1}+ is the binary representation of a nat-
+ural number k stripped of the leading digit 1.
+Transformation (32) does not preserve stationarity in
+general but process (Yi)i∈Z is asymptotically mean sta-
+tionary (AMS) for process (27) and coding function
+(33).11 Then for the distribution ν = P((Yi)i∈Z ∈· ) and
+the shift operation T ((yi)i∈Z) := (yi+1)i∈Z there exists
+a stationary measure
+¯ν(A) := lim
+n→∞
+1
+n
+n−1
+X
+i=0
+ν ◦T −i(A),
+(34)
+called the stationary mean of ν11,56. It is convenient to
+suppose that probability space (Ω, J , P) is rich enough
+to support a process ( ¯Yi)i∈Z with the distribution ¯ν =
+P(( ¯Yi)i∈Z ∈· ). Process ( ¯Yi)i∈Z will be called the sta-
+tionary coding of (Xi)i∈Z.
+Processes (Xi)i∈Z, (Yi)i∈Z, and ( ¯Yi)i∈Z have isomor-
+phic shift-invariant algebras for some nice coding func-
+tions, called synchronizable injections.11 Coding function
+(33) is an instance of such an injection. Thus processes
+(Yi)i∈Z and ( ¯Yi)i∈Z obtained from process (27) using (33)
+are nonergodic if pk = 0 and ergodic if pk ∈(0, 1).
+Now let us consider block mutual information for the
+stationary coding ( ¯Yi)i∈Z of process (27) using coding
+function (33). I have shown13 that
+lim inf
+m→∞
+E¯ν(m)
+(m log−1 m)β > 0,
+(35)
+for E¯ν(m) = IP
+  ¯Y1:m; ¯Ym+1:2m
+
+and cross-over probabil-
+ities pk ≤P(Ki = k). This bound should be contrasted
+with inequality
+lim sup
+m→∞
+E¯ν(m)
+mβ
+> 0
+(36)
+which follows for pk = 0.11,12 It is an interesting open
+problem whether (36) can be generalized for pk > 0.
+Another interesting open problem concerns the ques-
+tion whether the stationary coding is a ﬁnite-energy pro-
+cess.
+This property is assumed in Theorems 1 and 3
+to bound the length of the longest repeat and hence to
+bound the vocabulary size.12 I have shown that process
+( ¯Yi)i∈Z is a ﬁnite-energy process for β > 0.7728... and
+pk = 011 but I wonder if it also holds for other exponents
+β and cross-over probabilities pk.
+IV.
+AFTERTHOUGHTS FOR THEORETICIANS
+The translation of abstract mathematical results back
+into linguistic reality can be challenging. In the following,
+I want to share a few remarks about theoretical limita-
+tions of my constructions as models of natural language.
+This part of the paper is born by typical comments I re-
+ceive about my model.
+A.
+What are those ‘facts’?
+Many people to whom I have presented the concept of
+Santa Fe processes ask the question: “What are those
+‘facts’?” Whereas in models (22) and (27) the facts are
+just some binary variables, I tried to interpret these vari-
+ables in Section II D as independent propositions about
+particular complicated inﬁnite random objects, consis-
+tently described in the texts.
+These objects might be
+static like a mathematical or physical constant or might
+evolve slowly like cultural heritage. However, the iden-
+tiﬁcation of the sequence of independent facts described
+in the actual texts in natural language is left as a matter
+of future research.
+This does not mean that nothing can be said about the
+interpretation of facts at the moment. Let me make an
+important remark. In my model, the probability of men-
+tioning independent propositions in texts obeys a power
+law. If the same applies to natural language, it seems
+unlikely that the mentioned facts are the binary digits of
+halting probability Ω, which has an appealing property
+of representing a large body of mathematical knowledge
+in a concise form.52,54 Although the digits of Ωhave been
+proved to be in a sense independent (i.e., algorithmically
+random), I suppose that information relayed by humans
+in a repetitive way is mostly unrelated to Ωbecause hu-
+man beings do not have supernatural powers to guess
+the bits of Ωat a power-law rate. The facts that are usu-
+ally mentioned in texts should concern ‘more everyday’
+objects.
+B.
+Are facts and words the same?
+Another type of reaction I have heard is: “But facts
+and words are the same so your result about the impli-
+
+Excess entropy in natural language
+9
+cation of power laws for them is a tautology!” My short
+answer to the criticism is this: “Words and facts are very
+diﬀerent entities, however, so my result is nontrivial.”
+To support this reply let us notice the following. F.
+de Saussure made a famous observation that a linguis-
+tic sign is a pair of a word (i.e., a string of characters)
+and a meaning (roughly, an object to which the word
+refers).57 To a large extent, the mapping between words
+and objects is one-to-one. Therefore,
+⟨number of referred objects⟩≈⟨number of words⟩.
+In contrast, I have claimed a relationship
+⟨number of words⟩≳⟨number of independent facts⟩
+log ⟨length of text⟩
+.
+That inequality can be strictly sharp because objects
+(say, things, concepts, qualities, or activities) are diﬀer-
+ent entities than facts (i.e., propositions which assume
+binary values). The inequality is also nontrivial because
+propositions usually consist of more than one word.
+C.
+Finite active vocabulary and division of knowledge
+An important limitation of my results is their asymp-
+totic character. I have dealt with asymptotic statements
+because it is simpler to work out a mathematical model
+in that case. In reality, however, the number of diﬀer-
+ent words actively used by a single person is of order
+r(w) ≈103 ÷ 104.
+For word ranks below that value,
+Zipf’s law (1) is observed with α ≈1. In contrast, for
+larger word ranks, word frequencies decay exponentially
+in collections of texts written by a single author.29 It is
+not known whether a similar breakdown arises for vocab-
+ulary of admissibly minimal grammars or for Hilberg’s
+law (10). This question is worth investigating.
+Whereas word frequencies decay ultimately exponen-
+tially for single-author collections of texts, a diﬀerent re-
+lationship is observed in multi-author text collections.
+Namely, for r(w) ≳103 ÷ 104, the exponent in the Zipf-
+Mandelbrot law (1) switches to β ≈0.4 rather than to
+β ≈0.28,29 This phenomenon can be interpreted as devel-
+oping social structures to maintain and transmit a larger
+body of knowledge than any individual could manage on
+his or her own. To model this phenomenon properly we
+should assume that ﬁnite texts produced by single au-
+thors are woven up into a discourse (a communication
+network) of yet unrecognized topology, rather than con-
+catenated in an arbitrary inﬁnite sequence (Xi)i∈Z.
+D.
+How does language diﬀer to maths, music, and DNA?
+Texts in natural language are not the only type of
+a complex communication system that occurs in na-
+ture. Examples of other systems are musical transcripts,
+mathematical writings, computer programs, or genome
+(DNA and RNA). One may investigate quantitative laws
+obeyed in these systems, just as it is done for natural
+language.58,59 Moreover, although the notion of a word
+is connected to linguistics, one may investigate Hilberg’s
+conjecture and statistical properties of admissibly mini-
+mal grammars for any symbolic sequence. One may also
+try to interpret or predict respective experimental results
+theoretically.
+For example, Ebeling et al. estimated n-symbol en-
+tropy by counting n-tuples in samples of texts in natural
+language and classical music. They conﬁrmed formula (8)
+for n ≤15 characters with β ≈0.5 for natural language
+texts and β ≈0.25 for classical music transcripts.4,60
+Mathematical writings are another interesting com-
+munication system which has not been much researched
+from a quantitative perspective. I suppose that mathe-
+matical writings obey relaxed Hilberg formula (10) simi-
+lar to that of music or novels in natural language because
+all these symbolic sequences are produced by humans for
+humans, either for their work or entertainment. In ei-
+ther case, I suppose that humans need a large degree of
+repetition to learn from an information source how to re-
+act to it properly. Hence relationship (10) should arise.
+Intuitively, our abilities to use a particular language, to
+enjoy a particular style of music, or to work in a branch of
+mathematics are all learned and learning is only possible
+if there are some patterns to be learned.
+In contrast, computer programs or DNA are sequences
+that control behavior of machines like computers or bi-
+ological cells. These machines can interpret control se-
+quences in a ﬁxed manner without learning or loss of
+synchronization caused by other factors. Hence there is
+less need of repetition in the control sequences. Conse-
+quently, relationship (10) and word-like structures need
+not arise in compiled computer programs or DNA to such
+an extent as in typical texts in natural language.
+V.
+AFTERTHOUGHTS FOR EXPERIMENTALISTS
+The body of theoretical insight gathered so far asks
+for experimental veriﬁcation. One can rightly question
+to what extent these results may be applied to real texts
+in natural language. The preparation of a sound experi-
+mental study requires much more space than it is left in
+this paper, so let me only sketch a few problems. There
+are several levels of experimental veriﬁcation, which cor-
+respond to growing diﬃculty.
+The easiest thing to do is to check whether Zipf’s or
+Herdan’s law is satisﬁed for languages in which words are
+delimited by spaces. There are plenty of articles about
+that, including observations that Zipf’s law breaks for
+large ranks.28,29 In contrast, it is a bit harder to verify
+whether a power-law is satisﬁed for nonterminals in ad-
+missibly minimal grammars. The next task is to verify
+Hilberg’s conjecture for a particular text. In the end, the
+hardest thing to do is to estimate how many facts are
+jointly described in two given texts.
+
+Excess entropy in natural language
+10
+In this section, I will touch some of these questions.
+First, I discuss some grammar transforms that may not
+be used to approximate admissibly minimal grammars or
+to detect word boundaries. Second, I suggest how mutual
+information can be eﬃciently estimated.
+A.
+What is the appropriate grammar-based code?
+I have claimed that there is a tight relationship be-
+tween the number of distinct words in a text in natural
+language and the number of distinct nonterminal sym-
+bols in an admissibly minimal grammar for the text.
+Although this claim is supported by several computa-
+tional experiments,39,42,43 the regression between these
+two quantities has not been surveyed directly so far. In
+fact, investigating this dependence is hard because com-
+puting admissibly minimal grammars is extremely costly,
+even in approximation.42,43 In contrast, computationally
+less intensive grammar transforms may detect spurious
+structures.
+For example, irreducible grammar transforms40,44,45
+exhibit a power-law growth of vocabulary size for any
+source with a positive entropy rate.41 To see it, let us
+ﬁrst observe inequality
+|G| −V[G] ≤(V[G] + card X)2,
+(37)
+where G is an irreducible grammar44 and |G| is the Yang-
+Kieﬀer length of G.12 Any irreducible grammar satisﬁes
+(37) since any concatenation of two symbols may only
+occur on the right-hand sides of its rules only once.
+What happens if an irreducible grammar G compresses
+a text of length n produced by a stationary source with
+entropy rate hµ? Then we obtain |G| ≳hµn/ log n from
+the source coding inequality |G| log |G| ≳hµn and the
+trivial inequality |G| ≤n.
+Combining that with (37)
+yields the power law
+V[G] ≳
+s
+hµn
+log n −card X −1.
+(38)
+In particular, the higher the entropy rate is, the more
+nonterminals are detected by the grammar.
+In my opinion relationship (38) is an artifact. It arises
+because irreducible grammars minimize a wrongly chosen
+length function. If we choose a certain diﬀerent grammar
+length function12,42 then, after complete minimization,
+we obtain admissibly minimal grammars. The number
+of nonterminals in approximations of such grammars is
+a thousand times larger for texts in natural language than
+for IID sources.41 Thus I suppose that the vocabulary size
+of admissibly minimal grammars is lower-bounded by the
+n-symbol excess entropy rather than by the entropy rate.
+B.
+How to measure mutual information?
+Entropy of a long sequence of random variables is hard
+to estimate.
+It can be eﬀectively bounded only from
+above and there is some systematic nonnegligible error
+term. We know that an upper bound for the entropy of
+a text is given by the expected length of any preﬁx-free
+code for the text. However, the length of the shortest
+eﬀectively decodable code for the text equals the algo-
+rithmic complexity of the text, which is greater than the
+entropy. Thus any intention of estimating Shannon en-
+tropy by universal coding ends up with estimating algo-
+rithmic complexity.
+Now, certain care must be given to distinguishing
+Shannon entropy HP (Xn
+1 ) and algorithmic complexity
+H(Xn
+1 ). Although we have inequality (11) for any com-
+putable measure P, the diﬀerence
+EP H(Xn
+1 ) −HP (Xn
+1 )
+(39)
+can exceed any sublinear function of n if P is stationary
+but not computable.61
+Whereas the classical proof of unboundedness of (39)
+is diﬃcult,61 a similar result can be obtained using Santa
+Fe process (22). Let P be the probability measure for
+process (22) and let
+F = P( · |(Zk)k∈N)
+(40)
+be its conditional measure.10,62 The values of conditional
+measure F depend on the value of process (Zk)k∈N. In
+particular, measure F is not computable for algorithmi-
+cally random (Zk)k∈N (i.e., F(Xn
+1 ) cannot be computed
+given no (Zk)k∈N). Further,
+HP (Xn
+1 ) −EP HF (Xn
+1 ) = IP (Xn
+1 ; (Zk)k∈N)
+= O(nβ).
+(41)
+Moreover,
+we
+have
+the
+source
+coding
+inequality
+HP (Xn
+1 ) ≤EP H(Xn
+1 ) = EP EF H(Xn
+1 ). Hence we ob-
+tain
+EP [EF H(Xn
+1 ) −HF (Xn
+1 )] ≥O(nβ)
+(42)
+as the desired result, where an analogue of (39) ap-
+pears.
+In other words, universal coding bounds suﬀer
+from a large systematic error for Shannon entropy of non-
+computable probability measures.
+Now I will show that the error of the coding bounds can
+be greatly reduced for certain noncomputable measures
+when we rather bound algorithmic complexity.
+This
+opens way to bounding also algorithmic information,
+which is a diﬀerence of complexities.
+Suppose that
+P =
+Z
+P( · |Θ)dP
+(43)
+where P( · |Θ) are measures of stationary Markov chains
+for particular values of transition probabilities Θ and
+P(Θ ∈· ) is an appropriate prior over all transition prob-
+abilities for all possible orders of Markov chains. Mea-
+sures P( · |Θ) are not computable for algorithmically ran-
+dom Θ. It is likely, however, that the Shannon-Fano code
+
+Excess entropy in natural language
+11
+yielded by measure (43) is computable and universal, i.e.,
+−log P(Xn
+1 ) can be computed given Xn
+1 and
+lim
+n→∞
+1
+n EQ [−log P(Xn
+1 )] = hν
+(44)
+holds for any stationary measure ν = Q((Xi)i∈Z ∈· ).
+Consider now pointwise mutual information
+IP (xn
+1 ; x2n
+n+1) :=
+HP (xn
+1 ) + HP (x2n
+n+1) −HP (x2n
+1 ),
+(45)
+using pointwise entropy
+HP (xn
+1 ) := −log P(Xn
+1 = xn
+1 ).
+(46)
+The Shannon-Fano coding yields inequality
+H(xn
+1 ) ≤HP (xn
+1 ) + CP
+n
+(47)
+where xn
+1 is arbitrary and CP
+n = cP + 2 log n for a certain
+constant cP . Thus we deﬁne the loss of pointwise mutual
+information with respect to algorithmic information as
+LP (xn
+1 ; x2n
+n+1) := IP (xn
+1 ; x2n
+n+1) −I(xn
+1 ; x2n
+n+1).
+(48)
+We will next use the following lemma:
+Lemma 1 Consider a function G : N →R such that
+limk G(k)/k = 0 and G(n) ≥0 for all but ﬁnitely many n.
+Then for inﬁnitely many n, we have 2G(n)−G(2n) ≥0.12
+If (44) holds indeed then equality
+lim
+n→∞
+1
+n EQ H(Xn
+1 ) = hν
+(49)
+for any stationary measure Q and Lemma 1 for function
+G(n) = EQ
+
+HP (Xn
+1 ) −H(Xn
+1 )
+
++ CP
+n yield
+lim sup
+n→∞EQ
+
+LP (Xn
+1 ; X2n
+n+1) + CP
+n
+
+≥2 log 2.
+(50)
+Hence, as long as (44) holds, pointwise mutual informa-
+tion (45) is an upper estimate of algorithmic information,
+up to a small logarithmic correction CP
+n .
+In certain cases of noncomputable Q, quantity (45) is
+also a lower estimate of algorithmic information. Observe
+that P is computable. Hence for all P-algorithmically
+random sequences (xi)i∈N we have by deﬁnition
+inf
+n∈N [H(xn
+1) + log P(xn
+1 )] > −∞.
+(51)
+Moreover, we have the following fact:
+Theorem 4 The set of P-algorithmically random se-
+quences is the union of sets of P(·|Θ)-algorithmically ran-
+dom sequences over all parameters Θ that are algorithmi-
+cally random against the prior P(Θ ∈· ).63–65
+Each of those sets of algorithmically random sequences
+has the respective full measure, so in a sense it contains
+all outcomes typical of that measure. Let us ﬁx a se-
+quence (xi)i∈N belonging to one of these sets. Because P
+is stationary, by (47) and (51), we obtain
+sup
+n∈N
+
+LP (xn
+1 ; x2n
+n+1) −2CP
+n
+
+< ∞.
+(52)
+Hence, inequality (52) gives an upper bound for loss (48)
+for typical realizations of typical Markov chains.
+In view of bounds (50) and (52), pointwise mutual in-
+formation (45) could be considered an interesting esti-
+mate of algorithmic information. It could be used for ver-
+ifying (or rather falsifying) relaxed algorithmic Hilberg
+conjecture (10). The details of computing distribution
+P and pointwise mutual information (45) will be worked
+out in another paper, however. Although the sketched
+distribution P is computable, there are some problems
+with assuring eﬃcient computability.
+VI.
+CONCLUSION
+In this article I have presented a wide array of inter-
+esting issues that arise when quantitative research in lan-
+guage is combined with fundamental research in infor-
+mation theory. As I have indicated in the Introduction,
+the presented ideas may be inspiring for more general
+studies of complex systems because of the demonstrated
+connections among excess entropy, power laws, and the
+emergence of hierarchical structures in data.
+ACKNOWLEDGMENTS
+I wish to thank Jacek Koronacki, Jan Mielniczuk, Jim
+Crutchﬁeld, and two anonymous referees for valuable
+comments.
+1W. Hilberg, “Der bekannte Grenzwert der redundanzfreien Infor-
+mation in Texten — eine Fehlinterpretation der Shannonschen
+Experimente?” Frequenz 44, 243–248 (1990).
+2C. Shannon, “Prediction and entropy of printed English,” Bell
+Syst. Tech. J. 30, 50–64 (1951).
+3W. Ebeling and G. Nicolis, “Entropy of symbolic sequences: the
+role of correlations,” Europhys. Lett. 14, 191–196 (1991).
+4W. Ebeling and T. P¨oschel, “Entropy and long-range correlations
+in literary English,” Europhys. Lett. 26, 241–246 (1994).
+5W. Bialek, I. Nemenman, and N. Tishby, “Complexity through
+nonextensivity,” Physica A 302, 89–99 (2001).
+6J. P. Crutchﬁeld and D. P. Feldman, “Regularities unseen, ran-
+domness observed: The entropy convergence hierarchy,” Chaos
+15, 25–54 (2003).
+7G. K. Zipf, The Psycho-Biology of Language: An Introduction
+to Dynamic Philology, 2nd ed. (The MIT Press, 1965).
+8B. Mandelbrot, “Structure formelle des textes et communica-
+tion,” Word 10, 1–27 (1954).
+9G. A. Miller, “Some eﬀects of intermittent silence,” Amer. J.
+Psych. 70, 311–314 (1957).
+10Ł. Dębowski, “A general deﬁnition of conditional information and
+its application to ergodic decomposition,” Statist. Probab. Lett.
+79, 1260–1268 (2009).
+
+Excess entropy in natural language
+12
+11Ł. Dębowski, “Variable-length coding of two-sided asymptoti-
+cally mean stationary measures,” J. Theor. Probab. 23, 237–256
+(2010).
+12Ł. Dębowski, “On the vocabulary of grammar-based codes and
+the logical consistency of texts,” IEEE Trans. Inform. Theor. 57,
+4589–4599 (2011).
+13Ł. Dębowski, “Mixing, ergodic, and nonergodic processes with
+rapidly growing information between blocks,” (2011), in prepa-
+ration, http://arxiv.org/abs/1103.3952.
+14N. Chomsky, Syntactic Structures (The Hague: Mouton & Co,
+1957).
+15R. Montague, “English as a formal language,” in Linguaggi nella
+Societa e nella Tecnica, edited by B. V. et al. (Milan: Edizioni
+di Comunita, 1970).
+16J. E. Hopcroft and J. D. Ullman, Introduction to Automata The-
+ory, Languages and Computation (Addison-Wesley, 1979).
+17P. Menzerath, “¨Uber einige phonetische Probleme,” in Actes du
+premier Congres international de linguistes (Leiden:
+Sijthoﬀ,
+1928).
+18R. K¨ohler, G. Altmann, and R. G. Piotrowski, eds., Quantitative
+Linguistik. Ein internationales Handbuch / Quantitative Lin-
+guistics. An International Handbook (Walter de Gruyter, 2005).
+19A. A. Markov, “An example of statistical investigation of the
+text ‘Eugene Onegin’ concerning the connection of samples in
+chains,” Science in Context 19, 591–600 (2006).
+20C. Shannon, “A mathematical theory of communication,” Bell
+Syst. Tech. J. 30, 379–423,623–656 (1948).
+21B. Mandelbrot, “An informational theory of the statistical
+structure of languages,” in Communication Theory, edited by
+W. Jackson (London: Butterworths, 1953) pp. 486–502.
+22A. N. Kolmogorov, “Three approaches to the quantitative deﬁ-
+nition of information,” Probl. Inform. Transm. 1(1), 1–7 (1965).
+23W. Bialek, I. Nemenman,
+and N. Tishby, “Predictability, com-
+plexity and learning,” Neural Comput. 13, 2409 (2001).
+24W. Kuraszkiewicz and J. Łukaszewicz, “The number of diﬀerent
+words as a function of text length,” Pamiętnik Literacki 42(1),
+168–182 (1951), in Polish.
+25P. Guiraud, Les caract`eres statistiques du vocabulaire (Paris:
+Presses Universitaires de France, 1954).
+26G. Herdan, Quantitative Linguistics (Butterworths, 1964).
+27H. S. Heaps, Information Retrieval—Computational and Theo-
+retical Aspects (Academic Press, 1978).
+28R. Ferrer i Cancho and R. V. Sol´e, “Two regimes in the fre-
+quency of words and the origins of complex lexicons: Zipf’s law
+revisited,” J. Quantit. Linguist. 8(3), 165–173 (2001).
+29M. A. Montemurro and D. H. Zanette, “New perspectives on
+Zipf’s law in linguistics: from single texts to large corpora,” Glot-
+tometrics 4, 87–99 (2002).
+30H. A. Simon, “On a class of skew distribution functions,”
+Biometrika 42, 425–440 (1955).
+31R. Perline, “Strong, weak and false inverse power laws,” Statist.
+Sci. 20, 68–88 (2005).
+32P. Harremo¨es and F. Topsøe, “Maximum entropy fundamentals,”
+Entropy 3, 191–226 (2001).
+33D. Manin, “Zipf’s law and avoidance of excessive synonymy,”
+Cognit. Sci. 32, 1075–1098 (2008).
+34R. Ferrer i Cancho and R. V. Sol´e, “Least eﬀort and the origins
+of scaling in human language,” Proc. Nat. Acad. Sci. Uni. Stat.
+Amer. 100, 788–791 (2003).
+35R. Ferrer i Cancho and A. D´iaz-Guilera, “The global minima of
+the communicative energy of natural communication systems,”
+J. Statist. Mech. 2007, P06009 (2007).
+36M. Prokopenko, N. Ay, O. Obst,
+and D. Polani, “Phase tran-
+sitions in least-eﬀort communications,” J. Statist. Mech. 2010,
+P11025 (2010).
+37E. Khmaladze, “The statistical analysis of large number of rare
+events,”
+(1988), Technical Report MS-R8804. Centrum voor
+Wiskunde en Informatica, Amsterdam.
+38A. Kornai, “How many words are there?” Glottometrics 4, 61–86
+(2002).
+39J. G. Wolﬀ, “Language acquisition and the discovery of phrase
+structure,” Lang. Speech 23, 255–269 (1980).
+40C. G. Nevill-Manning, Inferring Sequential Structure, Ph.D. the-
+sis, University of Waikato (1996).
+41Ł. Dębowski, “Menzerath’s law for the smallest grammars,” in
+Exact Methods in the Study of Language and Text, edited by
+P. Grzybek and R. K¨ohler (Mouton de Gruyter, 2007) pp. 77–
+85.
+42C. G. de Marcken, Unsupervised Language Acquisition, Ph.D.
+thesis, Massachussetts Institute of Technology (1996).
+43C. Kit and Y. Wilks, “Unsupervised learning of word bound-
+ary with description length gain,” in Proceedings of the Com-
+putational Natural Language Learning ACL Workshop, Bergen,
+edited by M. Osborne and E. T. K. Sang (1999) pp. 1–6.
+44J. C. Kieﬀer and E. Yang, “Grammar-based codes: A new class
+of universal lossless source codes,” IEEE Trans. Inform. Theor.
+46, 737–754 (2000).
+45M. Charikar, E. Lehman, A. Lehman, D. Liu, R. Panigrahy,
+M. Prabhakaran, A. Sahai,
+and A. Shelat, “The smallest
+grammar problem,” IEEE Trans. Inform. Theor. 51, 2554–2576
+(2005).
+46A. Kilgarriﬀ, “Language is never ever ever random,” Corpus Lin-
+guist. Linguist. Theor. 1, 263–276 (2005).
+47D. Knuth, “The complexity of songs,” Comm. ACM 27, 345–348
+(1984).
+48L. Hoﬀmann and R. G. Piotrowski, Beitr¨age zur Sprachstatistik
+(Leipzig: Verlag Enzyklop¨adie, 1979).
+49N. V. Petrova, “Code — Merkmale des schriftlichen Textes,” in
+Sprachstatistik, edited by P. M. Alexejew, W. M. Kalinin, and
+R. G. Piotrowski (Berlin: Akademie-Verlag, 1973) pp. 20–70.
+50T. M. Cover and R. C. King, “A convergent gambling estimate of
+the entropy of English,” IEEE Trans. Inform. Theor. 24, 413–421
+(1978).
+51C. R. Shalizi and J. P. Crutchﬁeld, “Computational mechan-
+ics: Pattern and prediction, structure and simplicity,” J. Statist.
+Phys. 104, 817–879 (2001).
+52G. J. Chaitin, “A theory of program size formally identical to
+information theory,” J. ACM 22, 329–340 (1975).
+53M. Li and P. M. B. Vit´anyi, An Introduction to Kolmogorov
+Complexity and Its Applications, 2nd ed. (Springer, 1997).
+54M. Gardner, “The random number Ωbids fair to hold the mys-
+teries of the universe,” Sci. Am. 241, 20–34 (1979).
+55P. C. Shields, “String matching bounds via coding,” Ann.
+Probab. 25, 329–336 (1997).
+56R. M. Gray and J. C. Kieﬀer, “Asymptotically mean stationary
+measures,” Ann. Probab. 8, 962–973 (1980).
+57F. de Saussure, Cours de linguistique g´en´erale (Paris: Payot,
+1916).
+58S. R. Ellis and R. J. Hitchcock, “The emergence of Zipf’s law:
+Spontaneous encoding optimization by users of a command lan-
+guage,” IEEE Trans. Syst. Man Cyber. 16, 423–427 (1986).
+59J. D. Wang, H.-C. Liu, J. J. P. Tsai,
+and K.-L. Ng, “Scaling
+behavior of maximal repeat distributions in genomic sequences,”
+Int. J. Cogn. Inf. Nat. Intel. 2, 31–42 (2008).
+60W. Ebeling and G. Nicolis, “Word frequency and entropy of sym-
+bolic sequences: a dynamical perspective,” Chaos Sol. Fract. 2,
+635–650 (1992).
+61P. C. Shields, “Universal redundancy rates don’t exist,” IEEE
+Trans. Inform. Theor. IT-39, 520–524 (1993).
+62P. Billingsley, Probability and Measure (Wiley, 1979).
+63V. G. Vovk and V. V. V’yugin, “On the empirical validity of the
+Bayesian method,” J. Roy. Statist. Soc. B 55, 253–266 (1993).
+64V. G. Vovk and V. V. V’yugin, “Prequential level of impossibil-
+ity with some applications,” J. Roy. Statist. Soc. B 56, 115–123
+(1994).
+65H. Takahashi, “On a deﬁnition of random sequences with re-
+spect to conditional probability,” Inform. Comput. 206, 1375–
+1382 (2008).

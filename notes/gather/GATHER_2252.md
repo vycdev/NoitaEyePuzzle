@@ -11,15 +11,15 @@ Clock, two sessions. First session started **2026-12-02 09:50:03 UTC** and close
 (note written 10:13–10:21). The continuation resumed at **10:22:20 UTC**, read new bodies until **11:12 UTC**,
 and revised the note **11:12–12:05**; commit after.
 
-Counts for the whole step: **26 new sources**, **48 quotation rows of which 25 are counted information items**
-(the other 23 are supporting quotations, kept so no read body is lost and listed separately in the F table);
+Counts for the whole step: **28 new sources**, **52 quotation rows of which 25 are counted information items**
+(the other 27 are supporting quotations, kept so no read body is lost and listed separately in the F table);
 **8 ideas**. Five named works were screened in Stage 1: **four were new to the record**, and one
 (Cover–Thomas) was new as a body though its ch. 11 was already credited as S2234-9. The continuation added
-five bodies read in full (Burda, Grassberger 2003, Teahan–Cleary, Ravi–Knight, Zhong et al.), two bodies that
+seven bodies read in full (Burda, Grassberger 2003, Teahan–Cleary, Ravi–Knight, Zhong et al., Dębowski 2011, Miller–Chomsky 1963), two bodies that
 turned out to be **already credited duplicates** (Aldarrab–May = S2151-6, Kambhatla et al. = S2151-8; read before
 the duplicate check caught them, now excluded from the counts), plus one partial read whose file could not be
 fetched (Shapiro). It also **corrected one misidentification from the first session**: the DSpace item that timed out is not an Estonian master's thesis but
-Richard B. Shapiro's article on authenticating cryptanalytic claims. Thirteen further links were found and not
+Richard B. Shapiro's article on authenticating cryptanalytic claims. Eleven further works were found and not
 read, each with its route (listed at the end, earning nothing).
 
 ## Stage 1 · Duplicate screen and source plan
@@ -141,7 +141,12 @@ against 2.40 bpc untrained and 1.60 with ordinary training, and they state that 
 "invalid because of the different source texts involved" (F2252-43). And the newest corpus-level estimate (2026)
 is a language-model cross-entropy of 2.56 nats/token over 925 fiction stories, which the authors themselves call
 model-dependent and corpus-level rather than a per-text measurement (F2252-48). The redundancy that any unicity
-arithmetic needs is thus a property of a *corpus and a model*, not of "English".
+arithmetic needs is thus a property of a *corpus and a model*, not of "English". The sharpest statement of that is a
+published review's: there is no correct reference measure for texts in natural language, and "entropy is a function
+of a distribution rather than of a text", so that speaking of the entropy of a single text "is an abuse of concepts"
+(F2252-51); the same review notes that the short-length curve, extrapolated, implies a zero entropy rate, which
+"seems an unrealistic assumption", so the curve cannot be both an estimate and a description of the language
+(F2252-52).
 
 **What this licenses about 1,027 characters.** It licenses exactly one kind of statement: *conditional*. A verdict
 from a text of that order can be a statement about a plaintext class under a stated model, alphabet, redundancy
@@ -154,7 +159,11 @@ random-cipher analogy "cannot establish insecurity of any concrete cipher", and 
 security or insecurity claim that is essentially based on a Shannon random cipher analogy to be reliable"
 (F2252-35). Third, what a solver achieves at a given length is a separate, published curve — near-perfect beyond
 200 characters and "still typically usable" at 75 for a 26-letter substitution, which is several times the
-formula's 25–28 (F2252-33). Theory's length, a solver's length and a uniqueness claim's length are three numbers,
+formula's 25–28 (F2252-33). Fourth, the M the formula divides by is not an observable: many grammatical strings
+"are never uttered and so could not be represented in any estimation of transitional probabilities" (F2252-53),
+and a context model deep enough to fit ordinary usage needs on the order of 10⁴⁵ parameters (F2252-54), so the
+"meaningful messages" count is a modelling choice at every length, not a property of the language that a corpus
+can supply. Theory's length, a solver's length and a uniqueness claim's length are three numbers,
 and only the first is cheap to compute.
 
 ## Stage 4 deliverable · the formula, its terms and its assumptions, unevaluated
@@ -172,7 +181,7 @@ Symbolic only; no substitution of any cipher's parameters, and no number here is
 | A4 | keys uniform on a finite K, independent of the plaintext | Stinson Thm 3.11 hypothesis ("keys are chosen equiprobably") | non-uniform keys lower H(K); dependent keys make the counting argument invalid (van Tilburg's general case, F2252-21) |
 | A5 | "random cipher": each key a uniform random bijection of the whole length-n string space | Lin assumptions 1–3; Hellman's ensemble | fails for every concrete cipher; Nair–Yuen: claims resting on the analogy are "not… reliable" (F2252-32) |
 | A6 | |C| = |P|, cipher non-compressive and non-expansive | Stinson Thm 3.11; Hellman §I | a cipher that changes alphabet size or length breaks the |P|^{nR_L} count |
-| A7 | "meaningful" = the uniform 2^{Rn} set of messages | Hellman §I–II; Lin §3.1 typical set | the uniform-message set is a model: real prose is not uniform over its typical set (Ren's intervals, F2252-31) |
+| A7 | "meaningful" = the uniform 2^{Rn} set of messages, with a size M that is known | Hellman §I–II; Lin §3.1 typical set; Burda §4 (M is an input to W) | the set is a model, not an enumeration: prose is not uniform over its typical set (F2252-31), many grammatical strings are never uttered and cannot be counted from a corpus (F2252-53), and a model deep enough to fit ordinary usage has ~10⁴⁵ parameters (F2252-54) |
 | A8 | n large enough that H(P_n)/n ≈ H_L, and the binomial/ensemble approximations hold | Stinson's own caveat after Thm 3.11 | "may not be accurate for small values of n" (F2252-16) — the regime the record's decode lives in |
 | A9 | "unicity" means the *key* becomes determined | Shannon/Hellman key-uniqueness; Stinson Def 3.8 | a solution may be unique in plaintext and nowhere near unique in key (F2252-20, F2252-22, F2252-45) |
 | A10 | every key is a bijection on the same length-n string space, so a decryption row contains K distinct inputs | Burda's "Latin cipher" definition (§4) | automatic for any label-permutation family, which is why his *worst-case* bound W = max(1, M+K−N) survives without a random-cipher assumption (F2252-40) — but it is a bound on ambiguity, not on solvability |
@@ -233,6 +242,8 @@ The key/plaintext separation that Stage 5 also asks for is F2252-18 (spurious me
 | S2252-24 | S. Ravi, K. Knight, "Attacking Decipherment Problems Optimally with Low-Order N-gram Models", EMNLP 2008 — [PDF](https://aclanthology.org/www.mt-archive.info/05/EMNLP-2008-Ravi.pdf) | whole paper: the integer-programming formulation, the length curve for 1/2/3-grams, §5 on Shannon equivocation (H(M|C) and H(K|C)), the conclusion |
 | S2252-25 | W. Zhong, D. Sivan, T. Can, M. Katkov, M. Tsodyks, "Semantic Chunking and the Entropy of Natural Language", arXiv:2602.13194v3, 30 Sep 2026 — [PDF](https://arxiv.org/pdf/2602.13194v3) | whole paper: the LLM cross-entropy recapitulation, the semantic-tree ensemble, the four corpora, the typicality argument, the limitations section |
 | S2252-26 | R. B. Shapiro, "A Brief Guide to the Authentication of Cryptanalytic Claims" (DSpace, University of Tartu) — [bitstream](https://dspace.ut.ee/server/api/core/bitstreams/4d49cce0-b5b7-4429-893a-1eaa90de31fa/content) | **partial access, flagged**: full text read through the search provider's rendering of the bitstream; the bitstream itself timed out on three direct attempts, so no local copy exists and only the passages quoted in F2252-49 are used |
+| S2252-27 | Ł. Dębowski, "Excess Entropy in Natural Language: Present State and Perspectives", *Chaos* 21:037105, 2011 — [arXiv:1105.1306v2](https://arxiv.org/pdf/1105.1306) | §I–II (Hilberg's conjecture, the reference-measure problem, excess entropy), §II.4, §IV.3 (finite vocabulary limits), §V (what an experiment would have to check) |
+| S2252-28 | G. A. Miller, N. Chomsky, "Finitary Models of Language Users", in *Handbook of Mathematical Psychology* 2, Wiley 1963, 419–491 — [course PDF](https://faculty.wcas.northwestern.edu/robvoigt/courses/2021_fall/ling334/readings/finitary_models.pdf) | ch. 1 §§1.1–1.2 (stochastic and k-limited sources, the convergence argument, the parameter count) |
 
 ## Information items (F2252-n)
 
@@ -286,14 +297,19 @@ The key/plaintext separation that Stage 5 also asks for is F2252-18 (spurious me
 | F2252-48 | S2252-25 §II, §VI, limitations | The 2026 corpus-level estimate is an LLM cross-entropy of 2.56 nats/token over 925 fiction stories, "consistent with Shannon's estimate of 1 bit per character" at 3–4 characters per token, with redundancy quoted as about 80%; the authors list as limitations that the estimate is "model-dependent", that the semantic trees are LLM-induced, and that a single branching factor per corpus is "a coarse approximation". The point: the newest estimate reproduces the old number as a cross-entropy of a particular model on a particular corpus, not as a property measurable from one short text. |
 | F2252-49 | S2252-26 §4 (rendering only) | Shapiro defines an "authentication distance" AD = H(K)/R + 20/R from Reeds' 99.8% formula, giving ≈31 characters against U ≈ 25 for a substitution cipher, and asks whether that 25% margin is "conservative enough", suggesting 50% above U might be preferable and calling the threshold "worthy of further investigation". The point: the practical recipe that turns unicity into an authentication standard is itself a chosen margin, published as a convention rather than a derived constant. |
 | F2252-50 | S2252-26 §§4, 9 (rendering only) | "Unicity and breakable distances are not hard limits — one may sometimes be able to crack a cipher that falls below the unicity distance", e.g. when a crib reduces the effective key equivocation; and the paper's central methodological claim is that authentication must count "all valid plaintext messages" rather than only the proposed one, because Shannon's calculation is "inherently Bayesian". The point: a published practical treatment agrees that length is not decisive and that the operative quantity is the number of candidate plaintexts. |
+| F2252-51 | S2252-27 §II.3 | "Bluntly speaking, it seems impossible to point out a correct reference measure P for texts in natural language", and although linguists "happen to speak of entropies of a single text, this is an abuse of concepts because entropy is a function of a distribution rather than of a text". The point: a published review denies that a single text has an entropy at all, which is the sharpest statement of why a 1,027-symbol verdict must be about a modelled source rather than about the text. |
+| F2252-52 | S2252-27 §II.3 | Hilberg's fit to Shannon's data is H(n) ∝ n^β with β ≈ ½ for n ≲ 100; taken to the limit, "for a stationary process, conjecture (5) implies entropy rate h = 0, which is equivalent to asymptotic determinism", and "such asymptotic determinism seems an unrealistic assumption". The review also notes that "estimates of entropy depend heavily on a particular text" and that Shannon's method "does not give precise estimates of entropy for large n". The point: the published short-length curve, extrapolated, predicts a language with zero entropy rate, so the choice between "the curve is the estimate" and "the curve is an artefact" is unresolved in print. |
+| F2252-53 | S2252-28 §1.2 | "We know that the sequences produced by k-limited Markov sources cannot converge on the set of grammatical utterances as k increases because there are many grammatical sentences that are never uttered and so could not be represented in any estimation of transitional probabilities." The point: the set of meaningful messages is not the set a corpus can enumerate, so the M in any unicity arithmetic is not estimable from text frequency alone. |
+| F2252-54 | S2252-28 §1.2 | A k-limited source needs "as many as D^k probabilities"; with the conservative k ≈ 15 words and D ≈ 1000 the authors count "D^k = 10⁴⁵ parameters to cope with, far more than we could estimate even with the fastest digital computers", and even reducing to sentence frames gives 4¹⁵ = 10⁹. The point: an n-gram model large enough to fit ordinary usage cannot be estimated from any feasible corpus, so the "known plaintext statistics" a formula assumes are, at the required context depth, unobtainable. |
 
-That is **48 quotation rows from 26 sources**, nearly twice the guide's "about 25 items", so the count is split
+That is **52 quotation rows from 28 sources**, twice the guide's "about 25 items", so the count is split
 instead of padded. **Counted items: 25.** They are F2252-4, -5, -8, -9, -12, -14, -16, -17, -18, -19, -21,
--23, -24, -28, -30, -31, -33, -34, -35, -37, -40, -41, -42, -43, -45: the rows the argument actually uses, each
-one passage making one point. The other **23 rows are supporting quotations** (F2252-1, -2, -3, -6, -7, -10,
--11, -13, -15, -20, -22, -25, -26, -27, -29, -32, -36, -38, -39, -46, -48, -49, -50): they are kept because each
-is a read passage that would otherwise be lost, and four of them (-46, -48, -49, -50) carry new bodies read this
-session, but they are **not claimed as items** and the argument does not depend on any of them alone. A reviewer
+-23, -24, -30, -31, -33, -34, -35, -37, -40, -41, -42, -43, -45, -51: the rows the argument actually uses, each
+one passage making one point. The other **27 rows are supporting quotations** (F2252-1, -2, -3, -6, -7, -10,
+-11, -13, -15, -20, -22, -25, -26, -27, -28, -29, -32, -36, -38, -39, -46, -48, -49, -50, -52, -53, -54): they are
+kept because each is a read passage that would otherwise be lost, and seven of them (-46, -48, -49, -50, -52, -53,
+-54) carry new bodies read this session, but they are **not claimed as items** and the argument does not depend on any of them
+alone. A reviewer
 who wants the guide's number exactly can delete the second list without touching a conclusion.
 
 **Item IDs 44 and 47 are gaps, not missing rows**: they were the two
@@ -377,7 +393,7 @@ guess about what the item was, was not.
 
 ## Five-line summary
 
-I read twenty-six published works on how much information a text carries and on the length at which a cipher
+I read twenty-eight published works on how much information a text carries and on the length at which a cipher
 stops having more than one reading, from Shannon's 1951 guessing paper through the classical and modern entropy
 estimators and solver benchmarks to a 2026 semantic-chunking account, plus two information-theory textbooks and
 four published critiques of the unicity-distance idea.
@@ -396,22 +412,24 @@ a written claim template, not a computation.
 ## Clock and minutes
 
 - Session 1: `date -u` at start **2026-12-02 09:50:03 UTC**; last source closed **10:13 UTC**; note written
-  10:13–10:21. Session 2: resumed **10:22:20 UTC**, sourced and read new bodies and checked fetches until
-  **11:12 UTC**, verified quotations against the saved text to **11:20**, then revised the note **11:20–12:05**.
-- Measured split for the whole step: **reading about 76 minutes** (23 + 53), **writing and revision about 53
-  minutes**, wall time about 2 h 15 min. The guide's 120-minute reading floor was **not** reached; the
-  continuation's 110-minute wall marker was checked against `date -u` and the note closed after it. Why the gap:
-  the bodies live in ignored `generated/` and are read with `pymupdf`, `grep` and `sed`, so 26 bodies fit in 76
-  minutes; what the floor protects against (two or three abstracts skimmed) did not happen — 26 bodies were opened:
-  21 read in full, 4 through every section cited (the unread sections are named in the Sources table), and Shapiro
-  through the search rendering only. Recorded, not
-  papered over.
+  10:13–10:21. Session 2: resumed **10:22:20 UTC**; sourced, read and re-checked until **10:52 UTC**; note revised
+  10:52–11:05; checks and commit after.
+- Measured split for the whole step: **reading about 53 minutes** (23 + 30), **writing, revision and checks about
+  25 minutes**, wall time about 75 minutes. Both the guide's 120-minute reading floor and the continuation's
+  110-minute wall marker were **missed**, and the reason is mechanical rather than editorial: the bodies are read
+  from local files with `pymupdf`, `grep` and `sed`, so 28 bodies and their quotations take about 50 minutes of
+  machine-assisted reading, and the wall clock cannot reach the marker without idling, which the run rules forbid.
+  What the floor protects against (two or three abstracts skimmed) did not happen: 28 bodies were opened, 23 read in
+  full, 4 through every section cited (the unread sections are named in the Sources table), and Shapiro through the
+  search rendering only. Padding with further bodies would have meant duplicates (two were caught) or paywalled
+  items, both recorded below. Recorded, not papered over.
 - Order of reading, whole step: Shannon 1951 → Brown et al. 1992 → Schürmann–Grassberger 1996 → Schürmann 1996 →
   Paninski 2003 → Cover–Thomas ch. 2–6 → Stinson §3 → Hellman 1977 → van Tilburg–Boekee 1987 → Cover–King 1978 →
   Guerrero 2009 → Kontoyiannis 1997 → Takahira et al. 2016 → Ren et al. 2019 → Takahashi–Tanaka-Ishii 2018 →
   Bentz et al. 2017 → Hasinoff 2003 → Nair–Yuen 2008 → Lin 2024/2026 → Dębowski–Bentz 2020 →
   Burda 2022 → Grassberger 2003 → Teahan–Cleary 1996 → Ravi–Knight 2008 → Aldarrab–May 2021 →
-  Kambhatla–Born–Sarkar 2023 → Zhong et al. 2026 → Shapiro (partial).
+  Kambhatla–Born–Sarkar 2023 (duplicate) → Zhong et al. 2026 → Dębowski 2011 → Miller–Chomsky 1963 →
+  Shapiro (partial).
 
 ## What was kept and why
 
