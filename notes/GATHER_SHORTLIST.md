@@ -18,8 +18,15 @@ step's own reading made possible, because two makers in one 2019 thread tie modd
   panels sit on. About 2 hours, public build records only.
 - [I2235-3](gather/GATHER_2235.md#ideas) **Spoiler calculus tally.** Harjola's 2010 rule (judge spoilers by
   audience; withhold unproven design) predicts the 2019–2020 refusals track unshipped features. About 2 hours.
+- [I2235-7](gather/GATHER_2235.md#ideas) **Founding baseline against the AMA.** The 2017 studio release uses
+  "secret" only for side projects; the 2019 AMA is the first place it means the shipped game. Listing every
+  content-secrecy word between the two dates would fix *when* the vocabulary shifted. About 1 hour, text only.
+- [I2235-6](gather/GATHER_2235.md#ideas) **Split the voice.** `@facepalmgames` is Harjola's own account but
+  mixes I and we; re-screening the 42 saved bodies on the first-person subset alone takes half an hour.
 
-Nothing in this refresh displaces the ranked twenty, and no item is a glyph check under 90 minutes.
+Nothing in this refresh displaces the ranked twenty, and no item is a glyph check under 90 minutes. The second
+sitting added two dated negatives rather than new ideas: Harjola's personal domains have zero archive captures,
+and his 42 archived tweets contain no secrecy word.
 
 ## Addendum after steps 2232, 2229, 2228 and 2226 (December 1, 2026)
 

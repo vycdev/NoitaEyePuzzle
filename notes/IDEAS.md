@@ -10,9 +10,11 @@ modding would open "after launch when people have found some of the game's secre
 Purho described in the same thread and which we already held in Purho's words. The clearest design remark is
 older and about a different game: in October 2014 Arvi Teikari tweeted that the "very final things to make the
 game a cohesive whole" were "all the secrets and other content", so secrets were a last layer made accessible
-at the end. What comes next is to date that modding gate against the public eye-solution claims, because the
-two quotes together make it a one-hour check with a clean prediction. Detail, exact quotations and the reading
-clock: [GATHER_2235](gather/GATHER_2235.md).
+at the end. A second sitting found his Twitter handle, `@facepalmgames` — his own account, 42 archived tweets
+from 2018 to 2021 with no secrecy word in any of them — and confirmed that both of his personal domains have zero
+pages in the web archive. What comes next is to date that modding gate against the public eye-solution claims,
+because the two quotes together make it a one-hour check with a clean prediction. Detail, exact quotations and
+the reading clock: [GATHER_2235](gather/GATHER_2235.md).
 
 | ID | Hypothesis | Test or observation | Cost | Status |
 | --- | --- | --- | --- | --- |
@@ -21,6 +23,8 @@ clock: [GATHER_2235](gather/GATHER_2235.md).
 | I2235-3 | Harjola judges spoiler harm by audience state and withholds unproven design (2010), which predicts Noita's pre-1.0 secrecy replies are about unproven work, not a sealed puzzle. | Tally the 2019–2020 "we can't say" replies against features that later shipped; a sealed-puzzle policy predicts refusals with no shipped counterpart. | 2 h | unrun |
 | I2235-4 | His words for hidden things are "easter egg" (cross-game joke) and "hidden … TODO list" (unbuilt), never a cipher. | Screen the whole maker record for those two referents; a clean zero lets future readings treat "easter egg" mentions as noise. | 1 h | unrun |
 | I2235-5 | The 2007 "one hidden extra game" joke may point to a thirteenth public 2007 release. | Check the 2007 Kloonigames list for a lost or jam release; run only if it costs minutes. | 20 min | unrun |
+| I2235-6 | `@facepalmgames` is Harjola's own account but mixes first-person and studio voice, and the register already holds the studio voice. | Re-classify the 42 saved bodies as I/we and re-run the secrecy screen on the first-person subset alone; a clean zero lets future sweeps treat the studio account as covered. | 30 min | unrun |
+| I2235-7 | The 2017 founding release uses "secret" only for side projects; the 2019 AMA is the first place it means the shipped game. | List every maker use of a content-secrecy word between 2017-07 and 2020-10 and check whether any predates the AMA; that dates the vocabulary shift, not the puzzle. | 1 h | unrun |
 
 <!-- Step 2232 rows, lane 1, 2026-12-01. Gathering only: no test was run, nothing was measured or fitted. -->
 

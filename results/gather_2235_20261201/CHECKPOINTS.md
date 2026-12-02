@@ -25,3 +25,19 @@ All stamps are UTC, read from `date -u` on this Mac.
 | 00:28 | 2 | retry pass closes: **937 unique URLs, 806 answered 200, 778 readable bodies, 63 keyword hits** |
 | 00:30 | 2 | six secrecy-shaped hits read in context; stage 2 screening closed |
 | 00:30–00:31 | 6 | note, QUOTES.tsv, ROUTES.tsv, IDEAS rows, shortlist refresh |
+
+## Second sitting (continuation), 2026-12-02
+
+| Clock | Stage | State at that moment |
+| --- | --- | --- |
+| 00:33:00 | 0 | `date -u`; read the first sitting's note and receipts; `notes/pending/` now holds step2233, step2234, step2236 and step2237 row files — all left untouched, nothing folded |
+| 00:34:11 | 7 | Wayback CDX domain query for `harjola.com` and `hillokon.com`: **0 capture rows each** |
+| 00:35 | 7 | CDX prefix queries: `twitter.com/hillokon` 66 rows / 0 status-200 (only bot accounts `hillokon69864`, `HillOkonkw78314`); `olliharjola` and `oharjola` 0 rows; `facepalmgames` 74 rows / 54 status-200 |
+| 00:36 | 7 | `@facepalmgames` collapses to 43 unique status URLs; `mastodon.gamedev.place` account lookup shows no profile fields (no Twitter link published) |
+| 00:37:16 → 00:40:03 | 7 | 43 bodies fetched through `web.archive.org/web/<ts>id_/` at 1 request/second, one process; 42 carry text, 2018-11-03 → 2021-03-30 |
+| 00:40 | 7 | word-bounded screen of the 42 bodies for secret/hidden/easter/eye(s)/glyph/cipher/alphabet/puzzle/lore/riddle/symbol/mod(s)/modding/workshop/encode/decode/text: **0 hits** |
+| 00:40 | 7 | 2016-10-20 profile capture read: bio identifies the account as Olli Harjola's own |
+| 00:41:10 | 7 | Nolla 2017-07-13 press release fetched (10,149 bytes), read in full: two 'secret' uses, both side projects |
+| 00:42:14 | 7 | snowflake decode of the quoted tweets (2019-09-24 launch; 2021-03-30 final-update remark; 2014-02-18 photo row) |
+| 00:43 | 7 | Kloonigames 2007-06/07/08 month archives fetched: 317 bytes each (empty); TIGSource claim kept only as an index snippet |
+| 00:43 → 00:50 | 6 | note sections, sources, facts, ideas, receipts updated |

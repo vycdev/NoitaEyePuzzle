@@ -3,7 +3,7 @@
 The makers' personal record is thin and its secrecy language is about **announcements, not about
 inscriptions**. Olli Harjola's own development blog survives only as a removed Blogger site whose 48 archived
 posts (2009-09-18 → 2012-01-05) are a shader-and-physics diary with **zero** occurrences of secret, hidden,
-easter, cipher, alphabet or glyph; his 2014 Reddit account holds **13 comments** and his 2019 one **37**; his Mastodon account did not exist before 2024-10-21. That record nonetheless yields one maker
+easter, cipher, alphabet or glyph; his 2014 Reddit account holds **13 comments** and his 2019 one **37**; his Mastodon account did not exist before 2024-10-21. His **Twitter handle, which no earlier step had identified, is `@facepalmgames`** — his own account, not only the studio's — and its 42 readable archived tweets (2018-11-03 → 2021-03-30) contain **no** secrecy, eye, glyph, cipher or modding word (F2235-18). That record nonetheless yields one maker
 statement the register did not hold, from the 2019-09-21 AMA: Harjola says modding will open "after launch
 when people have found some of the game's secrets" (F2235-6), the same policy Purho stated in the same thread
 in the words we already held. Purho's early blog adds a small, dated correction of register emphasis: across
@@ -146,7 +146,45 @@ agrees with the earlier finding that its only "secret" is the licence key (F2235
 | EDGE, April 2018 print feature | **No free route.** Pocketmags sells the back issue (£4.99, account required); PressReader serves a login wall. Not read. |
 | *Going Rogue* podcast, Noita episode (met during the search) | Transcript **is** public (95,627 bytes, `ScottBurger/going_rogue_podcast`). Read in full: **no maker appears** — the makers' names occur once, in a host's aside about interview questions. Dated negative. |
 
-## Timing and scope
+## Stage 7 — second sitting: Harjola's handle, his dead domains, and the founding baseline
+
+The first sitting (98 minutes) left three routes unopened that its own "Found, not read" list did not name. They
+are closed here.
+
+**His personal domains have no archive at all.** The first sitting tested live DNS for `harjola.com`,
+`olliharjola.com`, `harjola.net`, `hillokon.com` and `olli.harjola.fi` and got no resolution. That is a weak
+negative, because a site can die without its DNS disappearing only if the archive kept it. The Wayback CDX
+`matchType=domain` query returns **0 capture rows** for both `harjola.com` and `hillokon.com` — not one page, ever.
+So the 2009–2012 Blogger blog (S2235-1) is the whole of his personal web writing that survives, and the live-DNS
+failure is now backed by an archive-level zero (F2235-17).
+
+**His Twitter handle is `@facepalmgames`, and it is his own account.** The CDX prefix query for
+`twitter.com/facepalmgames` returns **74 rows, 54 with status 200**, collapsing to **43 unique status URLs**; 42
+carry tweet text. The 2016-10-20 profile capture settles whose account it is: "Olli Harjola (@facepalmgames). An
+indie game developer whatever it means. Co-creator of The Swapper. Finland." The 2013 capture is a bare **301**
+redirect, so The Swapper's launch year has no archived tweets — the one window where a maker account of a "hidden
+narrative" would have been most likely, and it is empty for archive reasons, not for silence. Word-bounded
+screening of all 42 bodies for `secret|hidden|easter|eye(s)|glyph|cipher|alphabet|puzzle|lore|riddle|symbol|mod|
+mods|modding|workshop|encode|decode|text` gives **0 hits**. The bodies are a 2018–2021 working diary: the Noita
+Early Access announcement and launch, IGF congratulations, an immediate-mode-GUI experiment, eurorack builds, a
+band gig, and the studio break-in joke. The nearest thing to a statement about what players will find is the
+launch tweet's "Can't wait to see what kind of unplanned things people find among the emergent chaos!" — *emergent*,
+not *hidden* (F2235-18).
+
+**The founding press release is a baseline for the team's "secret" word.** Nolla's 2017-07-13 announcement
+introduces the three makers. Two of the three blurbs use "secret", both as self-deprecation: Purho's board games
+are "a secret" the reader is asked to keep, and Harjola "sometimes goes to game jams to fix bugs on his new,
+secret programming language while he should be making games". At the moment the studio is founded and Noita is
+public, the word means *side project* for two of the three makers (F2235-19). It is the same referent the 2006–2011
+Kloonigames posts use (F2235-12).
+
+**TIGSource hosts no maker devlog.** A search-engine rendering of the Kloonigames 2007-06 month archive carries the
+line "The game was also featured on TIGSource, Binary Joy and on Mooktown" — i.e. TIGSource *covered* Crayon
+Physics rather than hosting its development. The live month-archive page now renders empty (317 bytes, as the
+first sitting found for all date archives), so that line is quoted from the index snippet and not from a page this
+step could read; it is flagged accordingly. No thread authored by Purho or Harjola was located. The forum indexes
+threads by numeric topic id with no author index, so this is a **bounded search negative, not a certified one**,
+and it is recorded as such rather than as evidence (F2235-20).
 
 ## Sources
 
@@ -165,6 +203,10 @@ agrees with the earlier finding that its only "secret" is the licence key (F2235
 | S2235-11 | Noita wiki.gg, ["Noita - The Long Journey of a Game Idea"](https://noita.wiki.gg/wiki/Noita_-_The_Long_Journey_of_a_Game_Idea) and ["Official Interviews and Videos"](https://noita.wiki.gg/wiki/Official_Interviews_and_Videos): the interview entry still reads "NOTE: Partial translation available". |
 | S2235-12 | EDGE April 2018: [Pocketmags back issue](https://pocketmags.com/edge-magazine/april-2018) (£4.99, login) and [PressReader](https://www.pressreader.com/australia/edge/20180426/281535111583242) (login wall). |
 | S2235-13 | *Going Rogue* podcast Noita transcript, `raw.githubusercontent.com/ScottBurger/going_rogue_podcast/master/docs/transcripts/noita.txt`, 95,627 bytes, read and screened. |
+| S2235-14 | ▲ Wayback CDX `matchType=domain` for `harjola.com` and `hillokon.com`: **0 capture rows each**. Read 2026-12-02 00:34 UTC. |
+| S2235-15 | ▲ `@facepalmgames` on Twitter/X: Wayback CDX prefix query (74 rows, 54 status-200, **43 unique status URLs**), 42 bodies fetched through `web.archive.org/web/<ts>id_/` at one request a second, plus the 2016-10-20 profile capture for the bio. Swept 00:37 → 00:40 UTC. |
+| S2235-16 | ▲ Nolla Games press release, "Crayon Physics Deluxe, The Swapper, Environmental Station Alpha developers announce a new studio", 2017-07-13, <https://nollagames.com/press/releases/20170713.html> (10,149 bytes), read in full. |
+| S2235-17 | TIGSource: search-engine rendering of <https://www.kloonigames.com/blog/2007/06> and a direct fetch of that page and 2007-07/08 (317 bytes each, empty). No maker-authored devlog located. |
 
 ## Information
 
@@ -186,6 +228,10 @@ agrees with the earlier finding that its only "secret" is the licence key (F2235
 | F2235-14 | S2235-10, S2235-11, S2235-12, S2235-13: RSS 281 items / 0 transcript tags; two free routes to EDGE both paywalled; the museum translation still labelled partial; *Going Rogue* transcript has one maker-name mention and no maker speech. | **Four dated negatives closing lane 1's remaining list**, so no route is silently skipped. The podcast route is closed for text, not merely unread. |
 | F2235-15 | S2235-9 + S2235-1 + S2235-6: "already covered" check against [IDEAS](../IDEAS.md), [DEV_STATEMENTS](../DEV_STATEMENTS.md) and the gather notes. | Three items met here are **already held** and are not counted as new: Harjola's "It's a bit of a mystery thing, so we don't wanna spoil it too much" ([F2207-10](../IDEAS.md)), Purho's modding quote ([F2232-37](GATHER_2232.md#information)), and Harjola's "probably some secrets both above and below ground" ([DEV_STATEMENTS](../DEV_STATEMENTS.md)). |
 | F2235-16 | S2235-7: 1,483 capture rows → **937** unique status URLs with a 200 capture; **806** answered 200 on the sweep, **778** carried tweet text; **63** keyword hits (57 = "puzzle", 6 secrecy-shaped, all read); **4** Noita mentions, all promotion. | The inventory the task asked for. The account is not a Noita channel at all: between 2020 and 2023 it is a paper-puzzle feed, and in eleven years of captured tweets it never mentions the eyes, a glyph alphabet, a cipher or a hidden language. Limit: 159 captures returned no body (redirects, shells, connection failures), so the negative is bounded by the archive's HTML, not by the account's whole life. |
+| F2235-17 | S2235-14: `harjola.com` and `hillokon.com` return **0** Wayback captures under a domain-wide query. | **Dated negative, upgraded.** The first sitting's DNS failure could have meant a live-but-unindexed site; an archive-wide zero means no page under either domain was ever captured. Harjola's surviving personal web writing is the 2009–2012 Blogger blog (F2235-1) and nothing else. |
+| F2235-18 | S2235-15: 43 unique `@facepalmgames` status URLs, **42 readable bodies**, 2018-11-03 → 2021-03-30, **0 keyword hits**; 2016-10-20 bio "Olli Harjola (@facepalmgames). An indie game developer whatever it means. Co-creator of The Swapper. Finland." | **The handle no earlier step had, and a dated negative for it.** The account is his own, not only the studio's, so the personal short-form record is now closed rather than unknown. Its only remark about what players would find is the 2019-09-24 launch tweet: "Can't wait to see what kind of unplanned things people find among the emergent chaos!" — *unplanned and emergent*, which is the opposite of a designed inscription. Limit: the 2013 capture is a 301, so The Swapper's launch year is unarchived. |
+| F2235-19 | S2235-16, 2017-07-13: Purho "has also made a bunch of board games, but he hasn't told about it to anyone. So please keep it a secret"; Harjola "sometimes goes to game jams to fix bugs on his new, secret programming language while he should be making games". | A **founding-day baseline** for the team's word. At the moment the studio is announced and Noita is public, two of the three makers use "secret" for a side project. Same referent as the 2006–2011 blog (F2235-12): the word is a joke about private work, never a claim about hidden game content. |
+| F2235-20 | S2235-17: no maker-authored TIGSource devlog located; the only TIGSource mention found is an index snippet of the Kloonigames 2007-06 archive saying the game "was also featured on TIGSource"; the live archive page renders empty. | **Bounded negative, explicitly not certified.** The forum has no author index and the month archives are empty, so "no maker devlog exists" cannot be asserted — only that none was located. Recorded so a later step does not re-spend time here without a new route (a forum-side search or a full thread crawl). |
 
 ## Ideas
 
@@ -196,16 +242,21 @@ agrees with the earlier finding that its only "secret" is the licence key (F2235
 | I2235-3 | F2235-2, F2235-3 | **Harjola's spoiler calculus.** He judged spoilers by audience state in 2010 and withheld unproven design. Test whether Noita's own communication matches that rule: every pre-1.0 maker statement about a secret should either name the secret by category only, or be withheld until it works. A tally of the 2019–2020 makers' "we can't say" replies against released features would show whether the eyes were being withheld as *unproven* rather than *secret*. | ~2 h, AMA and devlog text only. |
 | I2235-4 | F2235-7, F2235-8 | **Vocabulary map.** His words for hidden things are "easter egg" (cross-game joke) and "hidden … TODO list" (unbuilt). Test whether either referent ever attaches to the panels in the whole maker record; a clean zero would let future readings treat "easter egg" mentions as noise. Cheap screening rule, no glyph work. | ~1 h, text only. |
 | I2235-5 | F2235-5, F2235-13 | **The thirteenth game.** The 2007 overview jokes about "one hidden extra game". Check whether a thirteenth 2007 Kloonigames release exists publicly (jam build, lost download). It is a maker-register curiosity, not an Eye lead, and should be run only if it costs minutes. | ~20 min. |
+| I2235-6 | F2235-18 | **Split the voice before screening.** `@facepalmgames` carries both first-person ("I rarely use twitter") and studio-voice ("our roguelike") tweets, and the register already holds the studio voice. Re-classify the 42 saved bodies as I/we and re-run the secrecy screen on the first-person subset alone. Predicts zero first-person secrecy statements about Noita's content, which would let future sweeps treat the studio account as already covered. | ~30 min, bodies already saved. |
+| I2235-7 | F2235-19, F2235-6 | **Founding baseline against the AMA.** The 2017 announcement describes each maker by prior work and uses "secret" only for side projects; the 2019 AMA is the first place "secrets" means the shipped game. Test the two-year gap: list every maker use of a content-secrecy word between 2017-07 and 2020-10 and check whether any predates the AMA. Predicts the AMA is the first, which would date the vocabulary shift rather than the puzzle. | ~1 h, text only. |
 
 ## Five-line summary
 
 The makers' own writing is short and mostly technical, and it never discusses the eyes. Reading Harjola's
-removed 2009–2012 development blog, his 2014 and 2019 Reddit answers, his 2024–2026 Mastodon, Purho's 141
-early Kloonigames posts and the archived @ESAdevlog tweets turned up no cipher, alphabet or hidden-text
-statement, and no readable anything. The one new policy sentence is Harjola's: modding would open "after
-launch when people have found some of the game's secrets". The best design remark is older and about another
-game: in 2014 Teikari said the "very final things" were "all the secrets and other content". Next is to date
-the modding gate against the public eye-solution claims, which the same two quotes make a one-hour check.
+removed 2009–2012 development blog, his Twitter account (which turned out to be `@facepalmgames`, 42 archived
+tweets), his 2014 and 2019 Reddit answers, his 2024–2026 Mastodon, Purho's 141 early Kloonigames posts and the
+archived @ESAdevlog tweets turned up no cipher, alphabet or hidden-text statement, and no readable anything. The
+one new policy sentence is Harjola's: modding would open "after launch when people have found some of the game's
+secrets", and the best design remark is older and about another game — in 2014 Teikari said the "very final
+things" were "all the secrets and other content". Every surviving personal domain of Harjola's is empty in the
+archive, and at the studio's 2017 founding two of the three makers still used "secret" only to mean a side
+project. Next is to date the modding gate against the public eye-solution claims, which the two 2019 quotes make
+a one-hour check.
 
 ## Found, not read
 
@@ -215,6 +266,11 @@ the modding gate against the public eye-solution claims, which the same two quot
 - **EDGE April 2018 print feature** — paywalled at both routes tried.
 - **The pre-1.0 podcast audio** — five parts are audio-only and no transcript exists; not downloaded.
 - **@ESAdevlog captures that returned redirects or error pages** — not bodies; counted, not read.
+- **`@facepalmgames` in 2013** — the only capture of that year is a 301 redirect, so The Swapper's launch-year
+  tweets are unarchived. A link to a Twitter-archive dataset would be needed; none was sought.
+- **`@facepalmgames` profile captures of 2019-10-14, 2022-05-16 and 2023-10-04** — the 2019 page is a 12 KB shell
+  and the 2022 fetch was rate-limited (HTTP 429); not read, and no bio change is claimed.
+- **TIGSource threads by the makers** — no author index; a full crawl was not attempted.
 
 ## Timing and scope
 
@@ -223,6 +279,11 @@ Start **22:49:15**. Stage 1 (domains, Facepalm site, Blogger CDX and 67 capture 
 readings) **22:52 → 23:06**; Stage 3 pulls **23:06 → 23:12**, screening and window reading **23:12 → 23:19**;
 Stage 4 (Kloonigames CDX and 141 live posts) **23:12 → 23:16**; Stage 5 (podcast pages, RSS, wiki, EDGE,
 Going Rogue) **23:19 → 23:26**; Stage 2 sweep **23:10 → 00:28** including the retry pass, with screening and
-context reading **00:28 → 00:30**; note, receipts and ledger **00:30 → 00:31**. Net reading span **≈ 98
-minutes**, twenty short of the floor. No test, measurement, solver, gate or long job was run; the eyes' data
-was not read. All scratch stayed inside the ignored `results/gather_2235_20261201/generated/`.
+context reading **00:28 → 00:30**; note, receipts and ledger **00:30 → 00:31**. The second sitting opened at
+**00:33** and ran to **00:44**: CDX for the two dead domains and five Twitter handles **00:34 → 00:36**,
+the 43-status `@facepalmgames` sweep **00:37 → 00:40**, the Nolla 2017 release and TIGSource checks **00:41 →
+00:43**, note and receipts from **00:43**. Net reading span across both sittings **≈ 108 minutes** (98 in the
+first, about 10 in the second) inside a **115-minute** elapsed span, so the task's 120-minute floor is missed by
+roughly twelve and that is stated rather than padded. No test, measurement,
+solver, gate or long job was run; the eyes' data was not read. All scratch stayed inside the ignored
+`results/gather_2235_20261201/generated/`.
