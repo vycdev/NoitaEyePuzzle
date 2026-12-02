@@ -32,18 +32,19 @@ font work, dataset dumps, dated claims — and does any of it give a body, a dat
 | sample (UTC) | stage | measured |
 | --- | --- | --- |
 | 14:14:17 | start; inventory of committed data files, the export index and the closed-repository screen | — |
-| 14:19:20, 14:31:14 | GitHub query sets (five queries, two orderings), gist menu, gist and repository trees for the new candidates | 26 min |
-| 14:45, 14:57:06 | other hosts: GitLab (39 + three extra queries), Codeberg, Zenodo, OSF, DataCite, Figshare, Hugging Face, npm, PyPI, archive.org, Software Heritage, Gitee | 22 min |
-| 15:06:31, 15:13:01, 15:16:12 | reading: the six new bodies in full, the ChrisMzz PDF (a closed body) and the tool directory (a closed body) | 33 min |
-| 15:16–15:35 | writing: the note, receipts, the pending rows, the artifact-budget check, first commit | 19 min |
-| 15:20–15:45 | reading pass 2 (verification of quotes; the novelty check against 2245's 76 information rows; Gitee and a second code-index attempt) | 22 min |
+| 14:19:20, 14:31:14 | GitHub query sets (five queries, two orderings), gist menu, gist and repository trees for the new candidates | 12 min |
+| 14:45, 14:57:06 | other hosts: GitLab (39 + three extra queries), Codeberg, Zenodo, OSF, DataCite, Figshare, Hugging Face, npm, PyPI, archive.org, Software Heritage, Gitee | 29 min |
+| 15:06:31, 15:13:01, 15:16:12 | reading: the six new bodies in full, the ChrisMzz PDF (a closed body) and the tool directory (a closed body) | 16 min |
+| 15:16–15:32 | writing: the note, receipts, the pending rows, the artifact-budget check, two commits; interleaved quote verification and the novelty check against 2245's information rows | 16 min |
+| 15:32–15:45 | reading pass 2: Gitee, a second code-index attempt, GitLab issue lists, the Codewarrior0 overview, Lymm's reading-orders page and the Emerald Tablet tool rows | 13 min |
 
-Reading **~81 minutes** in total (62 in the first pass, 22 in the second, one minute of overlap at 15:20), writing
-~19 minutes plus the final edits. The 120-minute reading floor was **not** reached, and the reason is recorded rather
-than smoothed over: the code layer closed after six bodies, every further candidate screened as a duplicate of a body
-the record already holds, and the second pass therefore went to verifying the quotations already used and to checking
-each of this note's ten items against the 76 information rows of GATHER_2245 rather than to new pages. Stages 1–4 of the
-task's programme were completed; Stage 3 and Stage 5 produced closures, not bodies, which is what the material supports.
+Measured wall time **14:14:17 → 15:45Z (91 minutes)**, of which roughly **reading 57 minutes**, **fetching and
+screening 18** and **writing 16**, with the quote verification overlapping the writing. The 120-minute reading floor was
+**not** reached and the reason is recorded rather than smoothed over: the code layer closed after six bodies, and every
+further candidate screened as a duplicate of a body the record already holds, so the second pass went to verifying the
+quotations already used and to checking this note's items against GATHER_2245's information rows rather than to new
+pages. Stages 1–4 of the programme were completed; Stage 3 and Stage 5 produced closures, not bodies, which is what the
+material supports.
 
 ## Stage 1 — inventory and duplicate screen (passed)
 
