@@ -16,7 +16,7 @@ this corner supplies documented cases and stated criteria. It serves no decode a
 
 **Five-line summary.**
 
-1. Fifty-six source rows were read across four named places — the Codex Seraphinianus (maker interviews, the Decodex,
+1. Fifty-seven source rows were read across four named places — the Codex Seraphinianus (maker interviews, the Decodex,
    a scholarly essay, a computable-analysis thesis, a transliteration study and a statistical appraisal), Xu Bing's
    *Book from the Sky* (the artist's own account of carving it, two museum accounts, a curator's essay), asemic theory
    (the movement's definition, two scholarly treatments and three reviews) and two constructed scripts with published
@@ -375,6 +375,7 @@ Each line is one published criterion, its source, and what it would look like on
 | S2261-54 | [Lingua ignota, Wikipedia](https://en.wikipedia.org/wiki/Lingua_ignota) | Hildegard's 23 invented letters and 1,011-word glossary | full |
 | S2261-55 | [Richard Sproat, "Reply to Rao et al. and Lee et al.", *Computational Linguistics* 36(4), 2010](https://aclanthology.org/J10-4017.pdf) | the sceptic's own reply | full |
 | S2261-56 | [Justin Taylor, "The Codex Seraphinianus", *The Believer*, May 2007](https://www.thebeliever.net/the-codex-seraphinianus/) | a literary essay; Shelley Jackson on the book, and the double-translated Calvino preface | full |
+| S2261-57 | [The Library of Babel, Wikipedia](https://en.wikipedia.org/wiki/The_Library_of_Babel) | the fiction of a corpus that contains every text | full |
 
 ## Information items (F2261-n)
 
@@ -512,6 +513,7 @@ Each item is one checkable fact, the reading date is 2026-12-02 for all, and the
 | F2261-128 | S2261-56: the same reader calls it "a really really elaborate inkblot". | "You could see this as a really really elaborate inkblot… it teasingly asks to be read and then refuses" | The Rorschach comparison recurs from three unconnected readers (maker, critic, novelist). |
 | F2261-129 | S2261-56: Calvino's preface treats the script as possibly very like ours. | "the writing… could have developed very similarly to ours in a linguistic forum that is unknown to us, without being altogether unknowable" | A published argument that resemblance is not evidence of relation. |
 | F2261-130 | S2261-56: the in-book Rosetta-stone drawing translates the hieroglyphs, not the script. | "The image is concerned with the translation of the hieroglyphics, not the Serafinian script" | The bait image is internally consistent and still leads nowhere. |
+| F2261-131 | S2261-57: a corpus holding every possible text conveys nothing without selection. | "all books are functionally totally useless to the reader, as any correct, legible text that can exist occurs due to pure chance" | The limiting case: possibility is not information; a decode needs selection, not just fit. |
 
 ## Ideas (I2261-n) — none was run
 
