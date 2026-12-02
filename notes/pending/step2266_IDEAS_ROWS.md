@@ -4,7 +4,7 @@ Reading-only step, 2026-12-02, measured with `date -u` in three sittings: 20:05:
 bodies), 20:31:45–20:56 (eleven more, in five further traditions) and 20:59:31–21:18 (nine more, in five
 more traditions, plus a deepening of Poole's appendix). Nothing was run: no test, script,
 score, simulation, fit, family narrowing or key, and no eye input file was opened, hashed or searched.
-The measured reading total is about 70 minutes; the brief's 120-minute floor and the continuation's
+The measured reading total is about 75 minutes; the brief's 120-minute floor and the continuation's
 110-minute instruction were both **missed**, and `notes/gather/GATHER_2266.md` says so plainly and
 names what further reading would have bought. Sixteen ideas below (eight from the first sitting, three
 from the first continuation, five from the second); sources and the full tables are in the note.
