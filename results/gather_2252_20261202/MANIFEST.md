@@ -83,3 +83,54 @@ pretending a body was saved.
 - `slideblast.com` OCR of Al Jabri — connection timeout, and a file-sharing OCR would not have been used as a body.
 | S2252-27 | `debowski.pdf` | 311486 | 12 | `01fce73318ac1a3e13fa8fe1da4ee58fe94f7818df66f301db2854851142bf54` | <https://arxiv.org/pdf/1105.1306> |
 | S2252-28 | `miller.pdf` | 3334161 | 71 | `cad02fb9703a0c873a9fce043aee1bf3f7c8d5940d431e18e640dd4c349b0a0c` | <https://faculty.wcas.northwestern.edu/robvoigt/courses/2021_fall/ling334/readings/finitary_models.pdf> |
+
+## Third session (2026-12-02, 10:53–11:36 UTC) — nine further bodies
+
+| Source | File | Bytes | Pages | SHA-256 | URL |
+|---|---|---|---|---|---|
+| S2252-29 | `denning.pdf` | 19466779 | 419 | `0124b793ada1e2e870c4558193eab1cdc15e32fc687eaa29dd6d9fbb20631414` | <https://faculty.nps.edu/dedennin/publications/Denning-CryptographyDataSecurity.pdf> |
+| S2252-30 | `3-540-48184-2_42.pdf` | 303754 | 1 | `c4b5ca6fceb965d8e1050de9b5ac7ac2f2520e03a620bf0c913f8112a7c60f05` | <https://link.springer.com/content/pdf/10.1007/3-540-48184-2_42.pdf> |
+| S2252-31 | `Lukasz_Debowski_FMP9_en.pdf` | 199171 | 2 | `78ca3e9b4ef7d27a21f65df16afb4083ecd189a9b3374eba5fcbb471153063f5` | <https://home.ipipan.waw.pl/l.debowski/docs/artykuly/Lukasz_Debowski_FMP9_en.pdf> |
+| S2252-32 | `6e1b801f164b3c7c3523a67ee3e59be6cf06.pdf` | 351988 | 24 | `0637e8a19c18d18fa08c862d31dea8d287683534b481e9e13de94de34116611c` | <https://pdfs.semanticscholar.org/0a98/6e1b801f164b3c7c3523a67ee3e59be6cf06.pdf> |
+| S2252-33 | `zabrocki.pdf` | 78797 | 4 | `c59b6281bc0cfb4fc081e8b980c3121e695aaafa76a2068f66ac5f8e2e284d55` | <https://garsia.math.yorku.ca/~zabrocki/math4161w13/protect/texts/unicity.pdf> |
+| S2252-34 | `massey.pdf` | 547251 | 89 | see note | <https://www.isiweb.ee.ethz.ch/archive/massey_scr/adit2.pdf> |
+| S2252-35 | `llm-entropy.pdf` | 1169097 | 8 | see note | <https://arxiv.org/pdf/2512.24969v1> |
+| S2252-36 | `kassel.pdf` | 11213567 | 249 | see note | <https://www.uni-kassel.de/upress/online/OpenAccess/978-3-7376-0458-1.OpenAccess.pdf> |
+| S2252-37 | `ukrainian.pdf` | 535695 | 8 | see note | <https://aclanthology.org/2026.unlp-1.4.pdf> |
+
+Hashes for the last four rows are in `hashes-third-session.txt` in this directory (a hash table rather than a
+table column, so the rows above stay readable); every file listed was fetched once and read in place.
+
+Quotation extracts added this session: `denning-unicity.txt` (book pp. 25–29), `bb1987.txt` (the whole abstract),
+`debowski-fmp9.txt`, `debowski-qualico.txt` (slides 1–21), `zabrocki.txt`, `massey-94.txt` (§9.4),
+`llm-entropy.txt` (Figs. 1–2 and the emergent-certainty text), `kassel-325.txt` (§§3.2.5–3.2.6),
+`ukrainian.txt` (§§3.3–3.5 and Table 1).
+
+### Third-session refusals (tried, not read, earning nothing)
+
+- `tandfonline.com/doi/pdf/10.1080/0161-117791832797` (Deavours 1977) — 403; abstract page has no body text.
+- `hdl.handle.net/10062/109740` (Bean 2025, Tartu) — connexion timeout at 30 s, fifth `dspace.ut.ee`-family
+  timeout across two sessions.
+- `link.springer.com/content/pdf/10.1007/BF00225962.pdf` (Beauchemin–Brassard full paper) — returns an HTML
+  paywall page (287 KB) despite the `.pdf` path; the CRYPTO '87 abstract was used instead.
+- `degruyterbrill.com/document/doi/10.1515/FREQ.1990.44.9-10.243` (Hilberg 1990) — landing page only.
+- `mdpi-res.com/…/entropy-21-01201.pdf` — the Ren et al. PDF is already credited (S2252-15) from the HTML page;
+  the PDF was not fetched, to avoid re-reading a credited body.
+
+## Third session, second batch — five more bodies
+
+| Source | File | Bytes | Pages | SHA-256 | URL |
+|---|---|---|---|---|---|
+| S2252-38 | `takahira2016.pdf` | 853097 | 16 | `af5352ada829a4148b1ec57288667f4e37d984eb232fec9b986c2cb242f75c33` | <https://mdpi-res.com/d_attachment/entropy/entropy-18-00364/article_deploy/entropy-18-00364.pdf> |
+| S2252-39 | `lasry-ct20.pdf` | 5679483 | 58 | `490bf47bfe85efd6ceb37347df43cdc4fa6e5d7e402199426bf5cef6989e001c` | <https://www.cryptool.org/media/post-contents/20-years-cryptool/CT20years_Modern_Cryptanalysis_of_Historical_Ciphers.pdf> |
+| S2252-40 | `debowski-hilberg-review.pdf` | 804230 | 23 | `8e1d03b237bf6ef40884cb2a917369c8d10a821c7691186a360076434f6634af` | <https://user.phil.hhu.de/~cwurm/wp-content/uploads/2023/06/jql_ii_paper_doc.pdf> |
+| S2252-41 | `jmlr-hilberg.pdf` | 401191 | 35 | `b33728ee095be150055c0c3c902230c3acc87733adb32025e7bf424ff7284158` | <https://jmlr.org/papers/volume27/25-3192/25-3192.pdf> |
+| S2252-42 | `deb2021.html` | 1518924 | – | `aa06526b4dbcb39f40cb96d746071227519b22d6fdcc7b8b556eb8f0152d5819` | <https://www.mdpi.com/1099-4300/23/9/1148/htm> |
+
+Extracts added: `takahira2016.txt` (Table 2 and the β section), `lasry-ct20.txt` (slides 14–18),
+`hilberg-review.txt`, `jmlr-hilberg.txt`, `deb2021-excerpt.txt` (§4 and §9 passages).
+
+Refused in this batch: `mdpi.com/1099-4300/18/10/364/htm` and `/pdf` both return 403 to a plain client (the
+`mdpi-res.com` deploy path served the PDF and is what was read); `tandfonline` (Lasry–Kopal–Wacker 2016,
+Cryptologia 40(1):49–69, the short-M-209 paper itself) is a paywall, so its numbers are taken from the same
+author's open 2019 talk rather than from the paper.

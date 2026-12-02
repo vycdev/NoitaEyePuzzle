@@ -1,0 +1,124 @@
+3.2 Scoring Functions for Cryptanalysis Problems
+35
+FIGURE 3.1: Scoring functions – ﬁtness-distance plot for long Hagelin M-209 ciphertext
+(3 000 symbols)
+Later, when additional key elements have been recovered, best is to continue with a more se-
+lective function (n-grams). For short ciphertexts, due to spurious scores, only a highly selective
+function can be used, but the search using that scoring function requires higher quality initial
+keys, with fewer initial errors.
+3.2.5
+The Unicity Distance and Scoring Functions
+In cryptography, the unicity distance is the minimal length of ciphertext needed to recover the
+key using a brute-force attack, systematically checking all possible keys, so that there is just one
+key that produces a plausible decipherment. It was introduced by Claude Shannon in 1949 [13].
+This minimal length ensures that no spurious keys are found in the process, that is, keys different
+from the original encryption key, which produce a plausible plaintext when used to decipher the
+ciphertext. The expected unicity distance can be computed as follows:
+U = H(K)
+D
+(3.8)
+where U is the unicity distance, and H(K) is the entropy of the key space K. D is the plaintext
+redundancy in bits per character, which differs per language, and is deﬁned as:
+D = log(L)−H(L)
+(3.9)
+
+36
+Chapter 3: Cryptanalysis of Classical Ciphers using Local Search Metaheuristics
+FIGURE 3.2: Scoring functions – ﬁtness-distance plot for medium-length Hagelin M-209 ci-
+phertext (1 500 symbols)
+where L is the space of the language alphabet (e.g. 26, A to Z, for English), log(L) is the
+maximum amount of information that may be carried per character (log2 (L) = 4.7 bits for an
+alphabet of 26 characters), and H(L) the actual amount of information carried on average by a
+single character in a text in that language. For English, H(L) = 1.5 and therefore D = 4.7−1.5 =
+3.2 [49].
+For a monoalphabetic substitution cipher, the number of possible keys is 26! = 4.0·1026 = 288.4,
+which is the number of ways the alphabet can be permuted. Assuming all keys are equally
+likely, then H(K) = log2(26!) = 88.4 bits. For English texts, U = 88.4
+3.2 = 28. Therefore, at least
+28 characters of ciphertext are required for an unambiguous decryption of an English plaintext
+encrypted with a monoalphabetic substitution cipher.
+Similarly, a columnar transposition cipher with a key of length 26, also has the same unicity
+distance. Additional values of U for various classical ciphers may be found in [50]. For exam-
+ple, for Playfair, U = 24. In [51], the unicity distance for a 3-rotor Enigma with plugboard is
+estimated to be around 20. In [52], the unicity distance for the Hagelin M-209 is estimated to be
+47 (interestingly, our new known-plaintext algorithm described in Section 7.4 requires at least
+50 characters). For the one-time-pad cipher, there is in theory an inﬁnite number of possible
+keys, and therefore, U = ∞, but in practice, the space of the possible keys is bound by the length
+of the plaintext.
+A brute-force attack on ciphertexts shorter than U may result in several keys producing plausible
+texts, only one of them being the correct one. There is no guarantee that spurious keys will not
+be found when using local search metaheuristics, and those spurious keys would be an additional
+source of spurious high scores, i.e. high scores obtained by wrong keys. While some scoring
+methods may be more selective and/or more resilient to errors than others, no scoring method
+
+3.2 Scoring Functions for Cryptanalysis Problems
+37
+FIGURE 3.3: Scoring functions – ﬁtness-distance plot for short Hagelin M-209 ciphertext (500
+symbols)
+can be protected from spurious keys and the resulting spurious scores obtained with ciphertexts
+shorter than U. Furthermore, the fact that a ciphertext is longer than U does not mean that there
+exists a cryptanalytic attack capable of recovering the key for ciphertexts of that length.
+3.2.6
+Extended Deﬁnitions of the Unicity Distance
+In [52], Reeds proposes two extensions of the unicity distance (the ﬁrst one was also proposed
+by Deavours in [50]).
+With the ﬁrst extension, instead of using the redundancy of the language, Reeds uses the redun-
+dancy of the statistical measure employed in a speciﬁc cryptanalytic attack. The argument is
+that the logic and structure of any language are highly complex, and it is difﬁcult to design a
+cryptanalytic attack that takes advantage of all aspects of the redundancy in a language. Instead,
+practical cryptanalytic attacks rely on some attribute of the language, such as the statistics of n-
+grams, or the IC, which express some aspects of the redundancy in the language. For example,
+some bigrams such as TH and IN are much more frequent than bigrams such as ZK or QT.
+Reeds gives an example, for the monoalphabetic substitution cipher, of a cryptanalytic attack
+based on bigram statistics. Reeds estimates the per-letter entropy of a theoretical language in
+which the next letter is selected according to the bigrams probabilities of normal English to be
+3.57, and therefore the redundancy for such a language is log2 26−3.57 = 4.7−3.57 = 1.13. As
+a result, the “effective” unicity distance for a cryptanalytic attack which relies on bigrams statis-
+tics is Ue f f = log2(26!)/1.13 = 78. Deavours provides a slightly different value, with Ue f f = 65
+[50] for bigrams. For trigrams, Deavoirs estimates that Uef f = 55, and for octagrams (8-grams),
+
+38
+Chapter 3: Cryptanalysis of Classical Ciphers using Local Search Metaheuristics
+Uef f = 38. For comparison, Shannon’s unicity distance for the monoalphabetic substitution ci-
+pher is 28. It might be argued that because higher-order n-grams have shorter Ue f f , they should
+be preferred when implementing a cryptanalytic attack. This may be true when the ciphertexts
+are short, as lower-order n-gram measures are more likely to generate spurious high scores, and
+only a highly selective scoring method (e.g. high-order n-grams) may be employed. The main
+drawback of scoring functions based on higher-order n-grams, is their decreased resilience to
+key errors, which may prevent a local search algorithm from progressing after starting from a
+random initial key.
+For a cryptanalysis attack on the Hagelin M-209 using monograms, Reeds estimates Ue f f to
+be 491 [52], compared to 47 using Shannon’s original deﬁnition. Interestingly, this is close
+to the limit of our new ciphertext-only algorithm described in Section 7.5, which requires 500
+characters, and uses monograms as the scoring function.
+Reeds proposes a second extension to Shannon’s unicity distance, this time using an alternative
+representation of the cipher system [52]. His argument is that for some cipher systems, it might
+be possible to design an attack on a superset of the cipher system, whereas an attack on the
+target cipher system (a subset of the extended system) might be too difﬁcult to implement. The
+drawback is obviously the fact that the extended cipher system is most likely to have a larger
+keyspace.
+Reeds illustrates this extended unicity distance concept with the Hagelin M-209. The main
+components of the Hagelin M-209 are a set of pinwheels, and a rotating cage composed of 27
+bars (see Section 7.2.1). It is possible to represent the function of the cage, as a vector with 64
+entries, each entry having a value from 0 to 25. Due to the nature of the Hagelin cage, not all
+the possible assignments of this vector are feasible (for example, all values from 0 to 25 must
+be represented at least once in the vector). Reeds was able to develop an attack, described in
+Section 7.3.2.6, which is applicable to the case of a theoretical extended Hagelin cipher system,
+in which the cage has been replaced with a cage, for which all possible assignments are allowed.
+This system is a superset of the real Hagelin M-209, and obviously, has a larger keyspace.
+Reeds’s attack relies on the Index of Coincidence. For the speciﬁc problem, Reeds estimates
+an upper bound for the redundancy of the IC measure to be D = 0.357 [52]. When taking into
+account the keyspace of this extended system, Reeds concludes that for this extended system and
+for this attack, Ue f f = 1210. Reeds also states that according to his experiments, this number is
+very close to the minimum ciphertext length needed by his attack in order to succeed in practice
+(see Section 7.3.2.6).
+Reeds concepts of extending the unicity distance for speciﬁc statistical measures and for alter-
+native cipher system representations, and in particular, his results for the Hagelin M-209, are
+promising. More research is needed to assess whether those concepts can be effectively applied
+to other cipher systems, in order to analytically compute some bounds for the best performance
+theoretically achievable when using a certain statistical measure (or scoring function), or a cer-
+tain model of the cipher system.
+3.3
+Hill Climbing for Classical Ciphers
+In this section we present the primary local search metaheuristic employed for the cryptanalysis
+of classical ciphers, hill climbing (see Iterative Improvement in Section 2.3.3).

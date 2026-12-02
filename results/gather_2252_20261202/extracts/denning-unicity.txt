@@ -1,0 +1,266 @@
+---PDFPAGE 40
+INFORMATION THEORY 
+25 
+integer in the range [0, 25] giving the amount of shift for the ith letter. Then 
+the 31-character ciphertext C in the preceding example could correspond to 
+any valid 31-character message, because each possible plaintext message is 
+derived by some key stream. For example, the plaintext message 
+THIS SPECIES HAS ALWAYS BEEN EXTINCT.]" 
+is derived by the key stream 
+18, 18, 14, 17, 4,.... 
+Though most of the 31-character possible plaintext messages can be ruled 
+out as not being valid English, this much is known even without the cipher- 
+text. Perfect secrecy is achieved because interception of the ciphertext does 
+not reveal anything new about the plaintext message. 
+The key stream must not repeat or be used to encipher another 
+message. Otherwise, it may be possible to break the cipher by correlating 
+two ciphertexts enciphered under the same portion of the stream (see 
+Section 2.4.4). 
+m 
+A cipher using a nonrepeating random key stream such as the one described 
+in the preceding example is called a one-time pad. One-time pads are the only 
+ciphers that achieve perfect secrecy. Implementation of one-time pads and ap- 
+proximations to one-time pads is studied in Chapters 2 and 3. 
+1.4.3 Unicity Distance 
+Shannon measured the secrecy of a cipher in terms of the key equivocation Hc(K) 
+of a key K for a given ciphertext C; that is, the amount of uncertainty in K given C. 
+From Eq. (1.2b), this is 
+Hc(K) = ~ p(C) ~ Pc(K) logz ( 
+1 
+\) 
+C 
+K 
+pc(K) 
+' 
+where Pc(K) is the probability of K given C. If Hc(K) is 0, then there is no 
+uncertainty, and the cipher is theoretically breakable given enough resources. As 
+the length N of the ciphertext increases, the equivocation usually decreases. 
+The unieity distance is the smallest N such that Hc(K ) is close to 0; that is, it 
+is the amount of ciphertext needed to uniquely determine the key. A cipher is 
+unconditionally secure if Hc(K) never approaches 0 even for large N; that is, no 
+matter how much ciphertext is intercepted, the key cannot be determined. (Shan- 
+non used the term "ideal secrecy" to describe systems that did not achieve perfect 
+secrecy, but were nonetheless unbreakable because they did not give enough infor- 
+mation to determine the key.) 
+Most ciphers are too complex to determine the probabilities required to 
+derive the unicity distance. Shannon showed, however, it is possible to approxi- 
+• 1" Also from S. Gorn's Compendium of Rarely Used Cliches. 
+
+---PDFPAGE 41
+26 
+INTRODUCTION 
+mate it for certain ciphers using a random cipher model. Hellman [Hell77] also 
+derived Shannon's result using a slightly different approach. 
+Following Hellman, we assume each plaintext and ciphertext message comes 
+from a finite alphabet of L symbols. Thus there are 2 nN possible messages of 
+length N, where R = log2 L is the absolute rate of the language. The 2 nN messages 
+are partitioned into two subsets: a set of 2 rN meaningful messages and a set of 2 RN 
+- 2 rN meaningless messages, where r is the rate of the language. All meaningful 
+messages are assumed to have the same prior probability 1/2 "N = 2 -rN, while all 
+meaningless messages are assumed to have probability 0. 
+We also assume there are 2H(K) keys, all equally likely, where H(K) is the key 
+entropy (number of bits in the key). The prior probability of all keys is p(K) 
+= 1/2H(K)= 2-H(K). 
+A random cipher is one in which for each key K and ciphertext C, the 
+decipherment DK(C ) is an independent random variable uniformly distributed over 
+all 2 RN messages, both meaningful and not. Intuitively, this means that for a given 
+K and C, DK(C ) is as likely to produce one plaintext message as any other. Actual- 
+ly the decipherments are not completely independent because a given key must 
+uniquely encipher a given message, whence DK(C ) ~ DK(C' ) for C ~ C'. 
+FIGURE 1.16 Random cipher model (adapted from [Hell 77]). 
+2 rN 
+meaningful 
+messages 
+2 RN_ 2 rN 
+meaningless 
+messages 
+1 
+M]'~2 
+2 
+1 
+2 
+o 
+2 
+C 1 
+C 2 
+C 3 
+C 4 
+C 5 
+C 6 
+C 7 
+2RN 
+ciphertext 
+messages 
+
+---PDFPAGE 42
+INFORMATION THEORY 
+27 
+Consider the ciphertext C = EK(M) for given K and M. A spurious key 
+decipherment or false solution arises whenever encipherment under another key K' 
+could produce C; that is, C = EK,(M) for the same message M, or C = E K, (M') for 
+another meaningful message M'. Figure 1.16 shows two spurious key decipher- 
+ments, one from the third ciphertext and one from the sixth. A cryptanalyst inter- 
+cepting one of these ciphertexts would be unable to break the cipher since there 
+would be no way of picking the correct key. We are not concerned with decipher- 
+ments that produce meaningless messages, because the cryptanalyst can immedi- 
+ately reject these solutions. 
+Now, for every correct solution to a particular ciphertext, there are (2H(K) -- 
+1) remaining keys, each of which has the same probability q of yielding a spurious 
+key decipherment. Because each plaintext message is equally likely, the probabil- 
+ity of getting a meaningful message and, therefore, a false solution is given by 
+2rN 
+n 
+q - 2R N 
+2 (r-R)N = 2-ON, 
+where D = R - r is the redundancy of the language. Letting F denote the expected 
+number of false solutions, we have 
+F = 
+(2 H(K) -- 1) q = 
+(2H(K) -- 1) 2 -ON ~ 
+2 H(K)-DN 
+. 
+(1.3) 
+Because of the rapid decrease in the exponential with increasing N, 
+logzF = H(K) - ON = 0 
+is taken as the point where the number of false solutions is sufficiently small the 
+cipher can be broken. Thus 
+N- 
+H(K) 
+D 
+(1.4) 
+is the unicity distancemthe amount of text necessary to break the cipher. 
+If for given N, the number of possible keys is as large as the number of 
+meaningful messages, then H(K) = 1og2(2 RN) = RN; thus 
+H(K) - DN= 
+(R- 
+D)N= 
+rN ¢ O, 
+and the cipher is theoretically unbreakable. This is the principle behind the one- 
+time pad. 
+Example: 
+Consider the DES, which enciphers 64-bit blocks (8 characters) using 56-bit 
+keys. The DES is a reasonably close approximation to the random cipher 
+model. Figure 1.17 shows F as a function of N for English language mes- 
+sages, where H(K) = 56 and D = 3.2 in Eq. (1.3). The unicity distance is 
+thus 
+N 
+n 
+56 
+3.2 - 17.5 characters, 
+or a little over two blocks. Doubling the key size to 112 bits would double the 
+unicity distance to 35 characters. 
+I 
+
+---PDFPAGE 43
+28 
+INTRODUCTION 
+FIGURE .1.17 Unicity distance for DES. 
+56 
+50 
+r-q 
+o 
+45 
+o 
+40 
+O 
+35 
+o 
+30 
+E 
+= 
+25 
+7 
+20 
+X 
+15 
+0 
+E 
+10 
+© 
+5 
+0 
+5 
+Unicity Point 
+I 
+I 
+I 
+N¢ 
+I 
+10 
+15 
+17.5 
+20 
+N 
+Length of Ciphertext 
+Example: 
+Consider a simple substitution cipher that shifts every letter in the alphabet 
+forward by K positions, 0 ~ K _< 25. Then H(K) = log226 = 4.7 and the 
+unicity distance is 
+4.7 
+N- 
+- 1.5 characters. 
+3.2 
+This estimate does not seem plausible, however, because no substitution 
+cipher can be solved with just one or two characters of ciphertext. There are 
+two problems with the approximation. First, the estimate D = 3.2 applies 
+only to reasonable long messages. Second, the cipher is a poor approximation 
+to the random cipher model. This is because most ciphertexts are not pro- 
+duced by meaningful messages (e.g., the ciphertext QQQQ is produced only 
+by the meaningless messages AAAA, B BBB ..... 
+ZZZZ), whence the deci- 
+pherments are not uniformly distributed over the entire message space. Nev- 
+ertheless, shifted ciphers can generally be solved with just a few characters of 
+ciphertext. 
+II 
+
+---PDFPAGE 44
+INFORMATION THEORY 
+29 
+The random cipher model gives a conservative estimate of the amount of 
+ciphertext needed to break a cipher. Thus a particular cipher will have a unicity 
+distance of at least H(K)/D. In practice, H(K)/D is a good approximation even 
+for simple ciphers. We shall derive the unicity distance of several ciphers in Chap- 
+ter 2. The interested reader can read more about the unicity distances of classical 
+ciphers in Deavours [Deav77]. 
+The unicity distance gives the number of characters required to uniquely 
+determine the key; it does not indicate the computational difficulty of finding it. A 
+cipher may be computationally infeasible to break even if it is theoretically possi- 
+ble with a relatively small amount of ciphertext. Public-key systems, for example, 
+can be theoretically broken without any ciphertext at all. The cryptanalyst, know- 
+ing the public key and the method of generating key pairs, can systematically try 
+all possible private keys until the matching key is found (see Brassard [Bras79a, 
+Bras80]). This strategy is computationally infeasible, however, for large key 
+spaces (e.g., with 2200 keys). The DES can also be broken by exhaustive search of 
+the key space in a known-plaintext attack (by trying all keys until one is found 
+that enciphers the plaintext into the matching ciphertext). Nevertheless, the best 
+known strategies for breaking the DES are extremely time-consuming. By con- 
+trast, certain substitution ciphers discussed in the next chapter use longer keys and 
+have much greater unicity distances than DES. These ciphers are often relatively 
+simple to solve, however, when enough ciphertext is intercepted. 
+Equation (1.4) shows that the unicity distance N is inversely proportional to 
+the redundancy D. As D approaches 0, an otherwise trivial cipher becomes un- 
+breakable. To illustrate, suppose a 6-digit integer M is enciphered as 351972 using 
+a Caesar-type shifted substitution cipher with key K, where 0 ~ K _< 9, and that 
+all possible 6-digit integers are equally likely. Then a cryptanalyst cannot deter- 
+mine which of the following integers is the value of M: 
+Key Integer 
+0 
+351972 
+1 
+240861 
+2 
+139750 
+• 
+° 
+9 
+462083 
+The reason the cipher cannot be solved is that the language has no redundancy; 
+every digit counts. 
+Because of the inherent redundancy of natural languages, many ciphers can 
+be solved by statistical analysis of the ciphertext. These techniques use frequency 
+distributions of letters and sequences of letters, ciphertext repetitions, and prob- 
+able words. Although a full discussion of these techniques is beyond the scope of 
+this book, Chapter 2 describes how a few simple ciphers can be broken using 
+frequency distributions. (For more depth in this area, see [Konh81 ].) 
+Protection against statistical analysis can be provided by several means. One 
+way, suggested by Shannon, is by removing some of the redundancy of the lan- 

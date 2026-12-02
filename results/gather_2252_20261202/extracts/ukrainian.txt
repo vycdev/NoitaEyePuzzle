@@ -1,0 +1,918 @@
+Proceedings of the Fifth Ukrainian Natural Language Processing Conference (UNLP 2026), pages 33–40
+May 29-30, 2026 ©2026 Association for Computational Linguistics
+Entropy of Ukrainian
+Anton Lavreniuk1 and Mykyta Mudryi1,2 and Markiian Chaklosh1,3
+1ARIMLABS.AI
+2Polish-Japanese Academy of Information Technology
+3University of the National Education Commission in Kraków
+{alavreniuk, mmudryi, mchaklosh}@arimlabs.ai
+Abstract
+In natural language processing, the entropy of
+a language is a measure of its unpredictability
+and complexity. The first study on this subject
+was conducted by Claude Shannon in 1951. By
+having participants predict the next character in
+a sentence, he was able to approximate the en-
+tropy of the English language. Several follow-
+up studies by other authors have since been
+conducted for English, and one for Hebrew.
+However, to date, Shannon’s experiment has
+never been conducted for Ukrainian. In this pa-
+per, we perform this experiment for Ukrainian
+by recruiting 184 volunteers using social me-
+dia channels. We rely on techniques used for
+English to approximate the entropy value of
+Ukrainian. The final result is an upper bound
+of Hupper ≈1.201 bits per character. We com-
+pare this to the performance of current Large
+Language Models. The methods and code used
+are also documented and published, along with
+a discussion of the main challenges encoun-
+tered.
+1
+Introduction
+In information theory, entropy is a measure of the
+information content or surprise associated with an
+event.
+For a natural language, entropy represents the
+unpredictability of its characters. Entropy is a fun-
+damental property of the language itself. Measur-
+ing this value has broad implications, including
+but not limited to cross-linguistic information den-
+sity comparisons, data compression, and language
+modeling.
+This unpredictability cannot be calculated di-
+rectly, as that would require knowing the true prob-
+ability distribution of the language - which words
+follow which, which topics relate to each other, all
+for arbitrarily long contexts and across all speakers
+of that language.
+Several methods for approximating the entropy
+of a language have been used.
+Statistical N-gram-based models produce exact
+values for their corpora but are greatly limited by
+data sparsity as N grows. One such study was
+conducted for Ukrainian (Babenko and Sushko,
+2012), estimating the entropy value for N values
+up to 9, with the result H9 = 1.25–1.40 bpc.
+Another method is compression-based analysis.
+Takahira et al. (2016) attempted to use PPM com-
+pression on massive corpora for entropy estimation,
+with the smallest bound for English being H ≈1.4
+bpc. However, this method consistently overesti-
+mates entropy due to the limited predictive capacity
+and restrictive context windows of compression al-
+gorithms.
+Some neural-network approaches have been
+used to attempt to measure language complexity.
+They have the advantage of being able to access
+the model’s internal probabilities and calculate en-
+tropy directly, avoiding bounds-based calculations.
+Takahashi and Tanaka-Ishii (2018) measured the
+complexity of English with neural networks, result-
+ing in H ≈1.12 bpc. However, these methods rely
+on minimizing the cross-entropy loss for a training
+dataset
+Dtraining ⊂Dlanguage
+, which means that the resulting entropy estimate
+reflects the chosen training corpus instead of the
+entire language. This makes overfitting to a small
+or unrepresentative corpus a significant concern.
+Humans are the source of ground truth for the natu-
+ral language they speak, and as such are much less
+prone to overfitting. Modern Transformer-based
+language models perform significantly better than
+humans, but their training corpora might not rep-
+resent their language fully, leaving gaps or overfo-
+cusing on some aspects of a language.
+A different approach, using human knowledge,
+was proposed in 1951 by Claude Shannon (Shan-
+non, 1951).
+33
+
+By making humans guess the next character in
+a sentence, it is possible to closely approximate a
+lower and upper bound on the true entropy of a nat-
+ural language using the number of guesses it takes
+a human to guess the next character given N char-
+acters of context. Note that calculating the exact
+number would require knowing the exact probabili-
+ties that a human assigns to guesses in their head,
+which is impossible. One study (Cover and King,
+1978) asked humans to output the entire probabil-
+ity distribution of their guesses. However, while
+theoretically improving the results, this severely
+strains human participants who are forced to set a
+percentage probability for each of the 27 charac-
+ters. Additionally, humans’ internal probabilities
+are likely different from what a human can actually
+output, as humans are not consciously aware of the
+exact computations performed by their brains.
+As such, later studies used the method originally
+described in Shannon (1951), and aimed at increas-
+ing the number of participants to combat bias.
+After considering the different methods avail-
+able, we chose Shannon’s experiment for estimat-
+ing the entropy of Ukrainian - the first time this
+experiment has been performed for this language.
+A section is also dedicated to using LLMs for
+entropy estimations.
+2
+Methodology
+We conducted Shannon’s experiment, based on the
+methodology described in Ren et al. (2019). Due
+to the volunteer-based nature of the experiment, ex-
+tensive modifications were made to the experimen-
+tal setting to ensure participant engagement and
+minimize frustration and early quitting. Namely,
+the volunteers were provided with 70 characters of
+initial context as opposed to starting from 0, and
+the dataset was filtered to sentences from 120 to
+200 characters long. The user interface included
+a small delay after each attempt to prevent button
+mashing. Users could complete as many sessions
+as they wanted.
+2.1
+Participant Recruitment
+Volunteers were primarily recruited through the
+Telegram messenger and word-of-mouth, with the
+pool consisting mostly of young adults and adults
+willing to take part in the experiment. The recruit-
+ment was conducted in Ukrainian, with participants
+expected to be native Ukrainian speakers, though
+language background was not formally assessed.
+Figure 1: User interface used during the experiment
+A giveaway was held to encourage participation,
+with victory odds being directly proportional to
+the number of sessions completed, and at least 2
+completed sessions required to be eligible. The to-
+tal experiment cost was ∼200 USD, split between
+giveaway prizes and website hosting. A total of
+323 people started the registration process and 256
+confirmed their intention to participate. Out of
+those, 184 started at least one session and 131 com-
+pleted at least two sessions. The total number of
+completed sessions was 501, and data from 192
+more incomplete sessions were also used in the
+final calculations. Overall participant engagement
+was moderate, with the median volunteer complet-
+ing 2 sessions.
+Following the methodology of Ren et al. (2019),
+who used news articles, our dataset consisted of
+136 sentences collected from 5 news articles on
+different topics from Ukrainska Pravda, published
+from August 8, 2025 to January 23, 2026. The
+pre-processing of articles consisted of splitting into
+sentences on ".!?" and filtering out sentences that
+contained Latin characters or digits. All characters
+that are not whitespace or one of the 33 letters of the
+Ukrainian alphabet were replaced with whitespace.
+Lastly, all neighboring whitespaces were replaced
+with a single whitespace, and sentences shorter than
+120 or longer than 200 characters were discarded.
+For each session, a volunteer is presented with
+one sentence from the total sentence pool, with
+the initial 70 characters revealed, and prompted
+to guess the next character.
+They keep guess-
+ing that character until a correct one is entered,
+which constitutes a single observation - the num-
+ber of attempts needed to guess a character at
+34
+
+position N. For example, a participant seeing
+the sentence "ЯК_ ПОЯСНЮЄ_ ДАРIЯ_
+ОЗЕРНА_ ПЕРЕОХОЛОДЖЕННЯ_ ЦЕ_
+НАСЛIДОК_ ТЕПЛООБМIНУ_ МIЖ_
+ТI"(*YAK POIASNIUIE DARIIA OZERNA
+PEREOKHYLODZHENNIA TSE NASLIDOK
+TEPLOOBMINU MIZH TI* ‘as Dariia Ozerna
+explains, hypothermia is a consequence of heat
+exchange between [the] bo-’) might guess the char-
+acter "Н"(*N*) incorrectly, having it highlighted
+in red, then guess the character "Л"(*L*)correctly,
+resulting in gathering an observation of "2 guess
+attempts until correct at 70 characters of context",
+and the participant proceeding to guessing the next
+character.
+The length of a session is limited by the number
+of guesses available. For each sentence, the number
+of total guess attempts available is equal to its total
+length minus the 70 revealed characters. As such,
+completing the sentence would require guessing
+each character correctly on the first try, and this
+was not expected to occur in practice. A session
+ends when all the attempts are exhausted.
+After gathering a sufficient number of observa-
+tions, the entropy bounds are calculated as follows.
+Given K as the number of possible guesses (al-
+phabet size of the target language + whitespace),
+and qi as the fraction of characters guessed cor-
+rectly on the i-th try, the true entropy H is approxi-
+mated by
+Hlower ≤H ≤Hupper
+, where the upper bound is the entropy of the
+distribution of guess counts
+Hupper = −
+K
+X
+i=1
+qi log2 qi
+and the lower bound is the entropy of the "least
+surprising" distribution - one where each character
+guessed on the i-th try had a probability of 1
+i
+Hlower =
+K
+X
+i=1
+qi log2 i
+(Shannon, 1951)
+3
+Result Analysis
+In this analysis, we follow methods used in Ren
+et al. (2019).
+70
+75
+80
+85
+90
+95
+100
+105
+110
+Position in sentence
+1
+2
+3
+4
+5
+Entropy (bits per character)
+Ukrainian Language Entropy Bounds (positions 70 110)
+Upper Bound
+Lower Bound
+Max entropy (log 34 = 5.09)
+Figure 2: Lower and Upper bounds of entropy per posi-
+tion for positions 70-110
+80
+100
+120
+140
+160
+180
+Position
+0
+100
+200
+300
+400
+500
+600
+700
+Observations (experiments reaching position)
+Observations by Position and Completion Status
+Finished (15,265)
+Unfinished (1,758)
+Figure 3: Number of observations gathered per position
+Data collection took place from January 24 to
+January 31, 2026.
+During this period, 853 to-
+tal sessions were started, out of which 501 were
+fully completed (ran out of guesses) and 352 were
+abandoned early. Note that guesses from aban-
+doned sessions are also included in the final calcu-
+lations. The completed sessions contributed 38,977
+character guesses and the unfinished sessions con-
+tributed 5788 guesses for a total of 44,765 charac-
+ter guesses. Out of those, 17,023 guesses (38%)
+were correct. These 17,023 correct guesses corre-
+spond to 17,023 observations - ∼10% of Ren et
+al.’s scale of 172,954 observations. The number
+of observations is highest for positions 70-90, and
+drops off sharply after 100 as participants exhaust
+their guesses. We discard positions after 110 due
+to insufficient data.
+The per-position entropy values exhibit consid-
+erable variance. A pooling approach, together with
+filtering, is used to mitigate this.
+3.1
+Constraining Positions
+Ren et al. (2019) relied on the application of an
+ansatz function to fit the existing data and extrap-
+olate the entropy value to infinite context length.
+This approach requires data starting from position
+0, which was not gathered due to participant en-
+gagement concerns. Alternative curve-fitting ap-
+proaches were attempted but were unreliable due
+to noise in the collected data. Instead, we use the
+fact that context beyond N = 70 only marginally
+improves guess accuracy. The value of the ansatz
+function from Ren et al. (2019) at N = 70 differs
+from the extrapolated value by approximately 1%.
+35
+
+While this ansatz value may not perfectly model
+English or Ukrainian, calculating an estimate us-
+ing only positions 70-110, without extrapolation, is
+highly unlikely to introduce more error than other
+sources of variance in this experiment. Addition-
+ally, guess attempt limits bias the data by filter-
+ing out poor performers early and populating the
+larger N values only by observations from skilled
+guessers.
+3.2
+Data Trimming
+For the purposes of calculating an upper bound
+on natural language entropy, we are interested in
+using only the results from top performers, as their
+results are an indication of low natural language
+entropy, and poor performance by a participant
+might indicate a lack of commitment or interest as
+opposed to language complexity. As such, we need
+to trim the existing data.
+Ren et al. (2019) trimmed the 50% of the worst-
+performing sessions, dropping the final estimate
+by about 0.2 bpc. The goal is to discard poor per-
+formers without removing the natural variance in
+responses. However, this makes the final estimate
+more sensitive to cheating by top performers in
+online experimental settings.
+We perform additional outlier detection before-
+hand to discard improbably good results. By run-
+ning a binomial analysis and discarding sessions
+which had a < 1% chance of arising given the mean
+accuracy score, we discard 30 sessions (4.3%),
+marked as suspicious. This accounts for possible
+random guessing, as well as possible noise or cheat-
+ing, as some participants reported that they were
+able to look up the full sentences online.
+Additionally, we argue that volunteer partici-
+pants are not as engaged as paid MTurk workers.
+We revise the trimming percentage to remove 65%
+of the worst performing humans. This trim is cho-
+sen due to having one of the smallest CI widths,
+and due to the insufficiency of the original 50%
+trim for volunteer participants.
+Note that the choice of trim matters greatly for
+the final result. In Table 1, the effect of trim percent-
+age on the final result is shown. Choosing a trim
+percentage is a balance of excluding underperform-
+ing participants and not removing true performers
+in favor of lucky guesses. More precise results can
+be achieved by using controlled environments and
+unpublished datasets (removing cheating), and ad-
+ditional participant encouragement, such as direct
+monetary compensation, participant filtering, and
+0
+100
+200
+300
+400
+500
+600
+Sessions (sorted by BPC)
+0.0
+0.5
+1.0
+1.5
+2.0
+2.5
+3.0
+Upper Bound Entropy (bits per character)
+Upper Bound Entropy per Session
+Mean: 1.295 bpc
+Median: 1.357 bpc
+Figure 4: BPC per session for all sessions, ordered by
+performance.
+directly rewarding better results (removing under-
+performance), as well as larger sample sizes.
+3.3
+Entropy Calculation
+For a more robust entropy calculation, observations
+from positions 70-110 are pooled. This brings the
+overall number of observations used for this calcu-
+lation post-trimming to 4,869.
+The final upper entropy bound of the collected
+observations is derived from a mean of all upper
+entropy bounds in range 70-110, weighted by the
+number of observations for that position.
+The formula used is
+Hupper =
+n2
+X
+n=n1
+wn · Hupper(n),
+wn =
+Nn
+P
+k Nk
+, where n1 = 70, n2 = 110, and Nn is the num-
+ber of observations for position n, and Hupper(n)
+is the upper bound calculated for position n.
+The resulting upper bound is Hupper = 1.201
+bpc.
+The lower entropy bound, calculated in the same
+way for Hlower(n), is Hlower = 0.5987 bpc.
+3.4
+Bootstrap Analysis
+To quantify the uncertainty in this result, we per-
+form a bootstrap analysis on the existing data. We
+resample sessions with replacement 2000 times
+to construct a bootstrap distribution of the upper
+bound estimate. The 95% CI is [1.10, 1.19], with
+a width of 0.090. The downward bias of the boot-
+strap median compared to the initial point estimate
+is consistent with small sample sizes (Ren et al.,
+2019). Note that the final calculations used 233 dif-
+ferent sessions post-trim, which is approximately
+23% of the 1000 sessions per N used for calcula-
+tions in (Ren et al., 2019). Increasing sample size
+is expected to reduce confidence intervals further.
+Direct comparisons to (Ren et al., 2019) are not
+possible due to only pre-trimming 90% CIs being
+published by the authors.
+3.5
+Final Result
+We report an upper bound on entropy for Ukrainian
+of 1.201 bpc, a redundancy of 76.4%.
+36
+
+Table 1: Sensitivity of the upper bound to bottom-trim level after binomial outlier removal. Session-level bootstrap,
+2,000 iterations.
+Bottom trim
+Pool
+Point est. (bpc)
+Bootstrap median
+95% CI
+Width
+0%
+663
+1.830
+1.790
+[1.731, 1.849]
+0.118
+10%
+597
+1.756
+1.714
+[1.656, 1.764]
+0.109
+20%
+531
+1.671
+1.630
+[1.582, 1.682]
+0.099
+30%
+465
+1.581
+1.536
+[1.485, 1.584]
+0.099
+40%
+398
+1.493
+1.443
+[1.389, 1.492]
+0.103
+50%
+332
+1.382
+1.331
+[1.279, 1.373]
+0.094
+55%
+299
+1.327
+1.280
+[1.233, 1.322]
+0.088
+60%
+266
+1.255
+1.204
+[1.154, 1.246]
+0.092
+65%
+233
+1.201
+1.149
+[1.102, 1.192]
+0.090
+70%
+199
+1.136
+1.083
+[1.029, 1.128]
+0.098
+80%
+133
+0.896
+0.839
+[0.753, 0.887]
+0.134
+90%
+67
+0.327
+0.290
+[0.211, 0.352]
+0.141
+Per Babenko and Sushko (2012), conditional n-
+gram entropy of Ukrainian is 1.25 −1.40 bpc for
+N = 9. This represents a more direct computation
+limited to short context windows. Conditional cal-
+culations for longer N values are impossible due to
+the frequency of n-grams diminishing rapidly. Our
+result using human participants confirms that the
+trend of lesser entropy with larger context windows
+continues beyond N=9 for Ukrainian.
+3.6
+Comparison to English
+Comparing to the results of Ren et al. (2019) for
+English, we see very similar patterns.
+Their experiment consisted of predicting 27 char-
+acters, 26 from the English alphabet and whites-
+pace, with the max entropy of log2(27) ≈4.75bpc.
+For Ukrainian, we use 34 characters, 33 letters of
+the alphabet + whitespace, with the max entropy of
+log2(34) ≈5.09bpc.
+Despite this, the entropy and redundancy val-
+ues of ≈1.20bpc + 76.4% for Ukrainian and
+≈1.22bpc + 74.3% for English are similar. It
+is likely that a more refined measurement for either
+language will result in lower estimates. Despite
+Ukrainian having 7 more letters, some are seldom
+used, contributing less to increasing the overall
+entropy value.
+Both experiments suffered from an online set-
+ting, having some shared biases in the form of
+cheating and inconsistent participant engagement.
+Additionally, our trimming was more aggressive
+due to the use of volunteer participants.
+In general, there are no substantial differences in
+the entropy estimates between the two languages.
+4
+Large Language Models as Predictors
+of Ukrainian
+We compare human results to the performance of
+recent Transformer-based Large Language Models.
+As outlined in Section 1, neural-network based
+methods provide lower entropy estimates than other
+approaches. The core concern that disallows using
+those estimates as true language entropy bounds
+is overfitting the test domain. Nevertheless, we
+provide results from LLM entropy measurements
+on the same data corpus, effectively comparing
+LLM performance to human results.
+Given a language model M. For a string of N
+characters long text, a token-level language model
+tokenizes it into T tokens. Given T, BPC is equal
+to:
+BPC = −1
+N
+T
+X
+i=1
+log2 PM(ti | t1, t2, . . . , ti−1)
+, where ti is the i-th token in the sequence, and
+PM(ti | t1, t2, . . . , ti−1) is the probability assigned
+to it by the model given i-1 preceding tokens. Di-
+viding by N normalizes the value and removes tok-
+enizer differences, allowing for direct comparisons.
+In practice, language models add an additional
+cost from imperfect language modeling. For a
+language model, the BPC is equal to BPC =
+H(p) + DKL(p∥q) ≥H(p), where p is the true
+probability distribution of a language, q is the
+learned distribution, H(p) is the entropy of the
+language, and DKL(p∥q) is the Kullback–Leibler
+divergence between the two distributions, which is
+37
+
+0.0
+0.2
+0.4
+0.6
+0.8
+1.0
+1.2
+bits / char
+Gemma3-27B
+Lapa-12B
+Gemma3-12B
+Gemma3-4B
+Qwen3-Coder
+Mistral-24B
+Qwen3-8B
+Llama3.1-8B
+Gemma3-1B
+0.717
+0.734
+0.757
+0.831
+0.835
+0.846
+0.905
+0.942
+0.980
+bits / char (lower = better)
+Human upper bound: 1.201
+Human lower bound: 0.599
+N-gram: 1.25
+Figure 5: LLM Results for Shannon’s experiment
+the result of imperfect modeling. KL divergence is
+the number that is reducible by better training, and
+is the main metric that we are interested in when
+comparing models.
+For measuring language knowledge, we use pre-
+trained model checkpoints before instruction tuning
+takes place. Fewer pre-processing steps are per-
+formed - characters are not capitalized and punctu-
+ation is not removed. We only count loss on tokens
+that start after position 70.
+To prevent data contamination, the news dataset
+spans August 2025 - January 2026, after the train-
+ing cutoffs for LLMs being benchmarked.
+LLM results show substantial improvements
+over other measurement types. Llama 3.1, which
+does not officially support Ukrainian, scores worse
+than other models which do support Ukrainian.
+Gemma 27B and Lapa (Paniv et al., 2025), a
+Gemma 12B finetune on Ukrainian, show the
+best results, suggesting low KL divergence. Lapa
+has the highest fertility due to its updated tok-
+enizer, however, its good results are not directly
+attributable to this. Many models get close to the
+human lower bound, suggesting that overfitting to
+the news domain is present. Note that those results
+were measured with sentence-level context win-
+dows of 120-200 characters, mirroring the main
+experiment. Gemma-3 scales cleanly across pa-
+rameter counts (1B→4B→12B→27B), with BPC
+improving from 0.980 to 0.717
+The relationship of fertility to BPC is not con-
+clusive - Qwen models show decent results on
+Ukrainian despite fertility of ≈2 characters per
+token. Establishing a relationship of fertility to bpc
+requires follow-up investigation. All the obtained
+results are well below (Takahashi and Tanaka-Ishii,
+2018)’s 1.12 BPC result, due to using much newer
+and larger transformer-based models.
+The best results being in the ≈0.7BPC range
+imply that the real language entropy lies below
+our human experiment results. However, results
+being very close to the human lower bound suggest
+that overfitting is present. Quantifying the degree
+of overfitting is not trivial and requires follow-up
+investigation, however, modern language models
+might be a pathway to measuring entropy of natural
+language.
+5
+Conclusion
+This paper presented the results of a replication of
+Shannon’s experiment for the Ukrainian language.
+Relying on methods from Ren et al. (2019), we
+recruited volunteers and gathered 17,023 observa-
+tions from 184 individuals. This was the first time
+this experiment was performed for the Ukrainian
+language. After extensive analysis and data filter-
+ing due to the online environment of the experi-
+ment, we calculate the upper bound of Ukrainian
+given at least 70 but no more than 110 characters of
+context to be ≈1.20bpc, and, based on the ansatz
+function from Ren et al. (2019), argue that this
+value is close to the entropy bound given infinite
+context. This improves upon the only previous esti-
+mate for Ukraine by Babenko and Sushko (2012),
+whose n-gram-based approach yielded > 1.25bpc.
+The final results are compared to English, showing
+similar information densities, and to LLM perfor-
+mance, showing a greater predictive performance
+in language models. We describe the limitations
+of this approach and the difficulties in using volun-
+teer participants, and point out directions for future
+work. We also publish code and data used in the
+experiment.
+Limitations
+The primary limitation of this experiment is the
+volume of data gathered.
+184 participants contributed a total of 17,023
+total and 4,869 post-filtering observations, which
+proved to be insufficient for a precise result. Com-
+paring to Ren et al. (2019), a volunteer on average
+gathered 93 observations, compared to 253 obser-
+vations for a paid MTurk worker. A volunteer is
+naturally less engaged than a paid worker, leading
+to lower accuracy and, consequently, higher esti-
+mates. Additionally, our experiment started from
+position 70 to ensure participant engagement. This
+makes some analysis, such as fitting an ansatz func-
+tion or plotting the increase in precision with more
+38
+
+Table 2: LLM results on the experiment corpus, sorted by BPC.
+Model
+Params
+Fertility (Chars/Token)
+BPC
+Gemma-3
+27B
+3.33
+0.717
+Lapa
+12B
+5.67
+0.734
+Gemma-3
+12B
+3.33
+0.757
+Gemma-3
+4B
+3.33
+0.831
+Qwen3-Coder-Next
+80B
+2.03
+0.835
+Mistral-Small
+24B
+2.95
+0.846
+Qwen3
+8B
+2.03
+0.905
+Llama-3.1
+8B
+3.24
+0.942
+Gemma-3
+1B
+3.33
+0.980
+Human upper bound
+–
+–
+1.201
+Human lower bound
+–
+–
+0.599
+context, impossible.
+Additionally, the choice of a dataset influences
+the results greatly. Some parts of a language, such
+as informal speech, regional variations, and per-
+sonal accounts of unknown events will naturally
+have much higher unpredictability compared to
+widely-known idioms, proverbs and works of art,
+which can be not only predicted but recited by most
+native speakers. We follow Shannon (1951) and
+Ren et al. (2019), which used datasets composed
+of news articles, with 100 and 225 sentences re-
+spectively. Our dataset consisted of 136 sentences
+sampled from 5 recent articles, which likely in-
+troduced bias due to limited topical and stylistic
+variety.
+Future Work
+For future work, we recommend recruiting at least
+500 participants, and gathering at least 100,000 ob-
+servations, with context lengths ranging from zero
+to several hundred characters, allowing for extrapo-
+lation via fitting of an ansatz function. Additional
+participant encouragement is also highly advised
+- we suggest more direct forms of compensation
+such as a monetary payment. Rewarding partici-
+pants for better guesses should also be considered
+to improve the data quality. However, with more
+rewards for better results, cheating should be taken
+into account.
+For dataset creation, it is advised to use fully pri-
+vate datasets of over 200 sentences, created specif-
+ically for this purpose. This eliminates cheating
+by lookup, and leaves only possible cheating by
+using a language model, a method that is likely too
+complicated for the average participant. If this is
+infeasible, news sampling should consist of at least
+20 articles over wider time periods, resulting in
+200-300 sentences.
+For LLM usage, the core concerns to be ad-
+dressed are modeling representative training and
+test sets. This raises the question of what consti-
+tutes a language, and what parts of a language are
+more important. This is left for future work.
+Finally, the published experiment results enable
+some additional analysis that is out of scope for this
+work, such as examining how guessing accuracy
+varies by position within a word or by character.
+Ethical Considerations
+Use of Volunteers
+Participants for the experiment were recruited using
+word-of-mouth and social media channels. Each
+participant was informed about the nature of the
+experiment prior to providing consent and no per-
+sonal data was collected other than an optional
+request to be named in acknowledgments.
+Use of AI-based Writing Assistance
+During this study, large language models of the
+Claude family were used extensively for research,
+code generation, and proofreading purposes. All of
+the text was written by the authors.
+Acknowledgements
+We thank the following volunteers for contribut-
+ing their time and effort to advancing Ukrainian
+linguistics: 007morf, Alina Kryvobokova, Anas-
+tasiia Loban, Andrii, AnimeGame, Artem Dzheme-
+siuk, Artem Sokolik, BeHappy1337, Bob, Bohdan
+39
+
+Rubakha, BrokenByteOfCode, DARIA, Danylo
+Vorvul, DitriX, Dmytro Potapov, Kateryna Hordi-
+ienko, KroZen_Dev, Maksbid, Mamontovozik,
+Mariia Chepeliuk, Sofiia Kuplevatska, Viktor Kauk,
+Vladis002, Yan Krasnyi, grantuseyes, lime, mar-
+mazon, moonlightqrl, popo, rawrshah, virusebe,
+Yevhen Domeretskyi, Yevhen Movsesov, Yevhen
+Tuturov, Yevhenii, Yevhenii, Yevhenii, Yevhenii
+Batiuta, Yehor, Yelyzaveta, Ivan, Ivan, Ivan, Ivan
+Turchyn, Ihor, Ihor, Ihor Braichenko, Illia Repin,
+Inna Kaliafitska, Iryna, Aleks, Aleks, Alinochka,
+Anastasiia, Anastasiia Pysmak, Anatolii, Anatolii,
+Anhelion, Andrii, Andrii B, Andrii Voinarovskyi,
+Andrii L., Andrii Liashchuk, Anna, Anton, Artem,
+Artem, Artem, Artem Olimpiiev, Artur, Artur Ko-
+rnilov, Bairaktar, Vadym, Valeriia, Vlad Milka,
+Vladyslav, Vladyslav, Vladyslav Diachenko, Vla-
+dyslav Zamotailo, Volodymyr, Volodymyr Yat-
+synych, Vik Lisovyi, Viktoriia, Viktoriia, Vitalii,
+Vitalii, Havrylov Illia, Herman, Herman, Hladka
+Marharyta, Davyd4, Dmytro, Dmytro, Dmytro,
+Dmytro S, Dmytro Ch, Zhanna, Zlata, Kartopli-
+anchyk, Kateryna, Kateryna Tatarchuk, Kolesnyk
+Vlad, Kostiantyn, Kisilov Kyrylo, Kit, Larysa,
+Liubov, Maksym, Maksym, Marharyta, Marki-
+ian, Mariia, Mykyta, MykytaYe, Mykola, Mykola,
+Mykola Usik, Mykolai, Mykhailo, Mykhailo, Mo-
+hyla Stanislav, Miroshnykov Illia, Nazarii, Na-
+taliia, Nataliia Hrechushkina, Nataliia Puniak, Neu-
+roKit, Nikita, Oleh, Oleh, Oleksandr, Oleksandr,
+Oleksandr Bohun, Oleksandr D, Oleksandr and
+Iryna, Oleksandra, Oleksii Maryshchyn, Olena,
+Olha, Olha, Pavlo, Pavlo Chuiko, Roman P.,
+Roman Serdiuk, Rina, Rinat Marinad, Riia Ko-
+valenko, Svizhyi, Serhii, Serhii O., Sonia, Stesi,
+Tamila Krashtan, Taras, Yuliia, Yurii, Yurii, Yurii
+Prokopenko, Yaroslav, Yaroslav, and an additional
+25 people who have decided to stay anonymous.
+We thank Yurii Paniv and Mariana Romanyshyn
+for valuable discussion that helped shape this work,
+and NeuroKit for invaluable assistance with volun-
+teer recruitment.
+References
+Tetiana V. Babenko and Svitlana O. Sushko. 2012.
+About an entropy of Ukrainian language. Ukrainian
+Information Security Research Journal, 14(3):104–
+107.
+Thomas M. Cover and Roger C. King. 1978. A con-
+vergent gambling estimate of the entropy of English.
+IEEE Transactions on Information Theory, IT-24.
+Yurii Paniv, Bohdan Didenko, Mykola Haltiuk, Vla-
+dyslav Humennyy, Andrian Kravchenko, Roman Kys-
+lyi, Viktoriia Makovska, Artem Orlovskyi, Bohdan
+Ruban, Maksym-Yurii Rudko, Anastasiia Senyk,
+Nazarii Drushchak, Dmytro Chaplynskyi, and Mar-
+iana Romanyshyn. 2025.
+Lapa LLM v0.1.2 —
+the most efficient Ukrainian open-source language
+model.
+Guangyu Ren, Shuntaro Takahashi, and Kumiko Tanaka-
+Ishii. 2019. Entropy rate estimation for English via
+a large cognitive experiment using Mechanical Turk.
+Entropy, 21(12):1201.
+Claude Elwood Shannon. 1951. Prediction and entropy
+of printed English. Bell System Technical Journal.
+Shuntaro Takahashi and Kumiko Tanaka-Ishii. 2018.
+Cross entropy of neural language models at infinity—
+a new bound of the entropy rate.
+Entropy,
+20(11):839.
+Ryosuke Takahira, Kumiko Tanaka-Ishii, and Łukasz
+D˛ebowski. 2016. Entropy rate estimates for natural
+language—a new extrapolation of compressed large-
+scale corpora. Entropy, 18(10):364.
+A
+Published Data
+We publish the code and data used in this work, as
+well as the raw data gathered from volunteers. The
+results of the experiment are anonymized.
+Experiment
+and
+processing
+code:
+https://github.com/arimlabs/ule
+Dataset:
+https://huggingface.co/datasets/a-l-
+o/shortnews
+Data gathered: https://huggingface.co/datasets/a-
+l-o/ule_results
+40

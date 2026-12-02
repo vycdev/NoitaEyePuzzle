@@ -1,0 +1,143 @@
+is perhaps the most widely used cipher today.
+9.4
+Imperfect Secrecy and Unicity Distance
+To determine when a non-randomized cipher that did not oﬀer perfect secrecy could in principle be bro-
+ken, Shannon introduced in 1949 the so-called key equivocation function f(·) deﬁned for every nonegative
+integer n by
+f(n) = H(Z|Y1Y2 · · · Yn)
+(9.10)
+65
+
+where, by way of convention, f(0) = H(Z). He then deﬁned the unicity distance nu as the smallest n such
+that f(n) ≈0. Thus, nu is the least amount of ciphertext from which the enemy cryptanalyst is able to
+determine the secret key essentially uniquely – at least in principle, ﬁnding Z from [Y1, Y2, . . . , Ynu] may
+very well be an intractable problem. One often says, somewhat imprecisely, that the unicity distance is
+the least amount of ciphertext for which the enemy cryptanalyst can break the cipher in a ciphertext-only
+attack.
+For a special type of non-randomized cipher, Shannon showed that the key equivocation function
+behaves as shown in Fig. 9.3, i.e., a linear decrease with n until f(n) ≈0. The slope of this linear
+decrease is −ρ where ρ is the percentage redundancy of the plaintext information as represented in the
+N-digit cryptogram, i.e.,
+ρ = 1 −
+H(X)
+N log Ly
+(9.11)
+where Ly is the size of the ciphertext alphabet and N is the length of the cryptogram.
+6
+-
+..................................................................
+
+slope −ρ log Ly
+nu
+n
+H(Z)
+f(n) = H(Z|Y1 · · · Yn)
+Figure 9.3: The usual form of the key equivocation function for a secret-key cipher.
+The corresponding unicity distance is
+nu ≈
+H(Z)
+ρ log Ly
+.
+(9.12)
+We give here an alternative derivation of Shannon’s formulas (9.11) and (9.12) that perhaps better
+explains why they hold for virtually all practical non-randomized ciphers. A design goal of virtually all
+cipher designers is that the ciphertext appear to be totally random for as long as possible, i.e., that
+H(Y1Y2 · · · Yn) ≈n log Ly
+(9.13)
+holds over as large a range of n as possible. Because the cipher is non-randomized, the uncertainty of
+[Y1, Y2, . . . , Yn] when Z is given will roughly equal the uncertainty of that part of X that determines
+[Y1, Y2, . . . , Yn]. For most ciphers and most real message sources, a good approximation will be
+H(Y1Y2 · · · Yn|Z) ≈n
+N H(X)
+(9.14)
+for all n. The two assumptions (9.13) and (9.14) suﬃce to obtain Shannon’s result since
+H(Y1Y2 · · · YnZ)
+=
+H(Z) + H(Y1Y2 · · · Yn|Z)
+≈
+H(Z) + n
+N H(X)
+(9.15)
+66
+
+where we have used (9.14), and also
+H(Y1Y2 · · · YnZ)
+=
+H(Y1Y2 · · · Yn) + H(Z|Y1Y2 · · · Yn)
+≈
+n log Ly + f(n)
+where we have used (9.13) and the deﬁnition (9.10). Equating these two approximations yields
+f(n)
+≈
+H(Z) −n(log Ly)
+h
+1 −
+H(X)
+N log Ly
+i
+=
+H(Z) −nρ log Ly,
+(9.16)
+which is the straight line plotted in Fig. 9.3. Shannon’s formulas (9.11) and (9.12) are now immediate.
+[The reader may well wonder why (9.16) does not also hold for n > nu, which would give the patently
+false result that f(n) < 0 for n > nu. The reason is that
+H(Y1Y2 · · · Yn)
+≤
+H(Z Y1Y2 · · · Yn)
+≈
+H(Z) + n
+N H(X)
+where we have used (9.15). Thus, the “total randomness” assumption (9.13) for [Y1, Y2, . . . , Yn] is possible
+only if
+n log Ly ≤H(Z) + n
+N H(X)
+or, equivalently, only if
+n ≤nu.
+Thus, our assumption (9.13) is valid just up to the point where we require its validity to derive (9.14),
+but not for larger n.]
+Problem 9.1. considers the unicity distance of a so-called stream cipher, where the validity of Shan-
+non’s formulas (9.11) and (9.12) are even more apparent.
+Shannon was well aware that the formulas (9.11) and (9.12) were generally valid. He remarked ex-
+plicitely that the analysis that he used for a very particular type of cipher “can be used to estimate
+equivocation characteristics and the unicity distance for the ordinary types of ciphers”. Indeed, cryptog-
+raphers today routinely use Shannon’s formulas to estimate the unicity distance of virtually all ciphers.
+It is important to note that Shannon’s determination of the unicity distance assumes a ciphertext-
+only attack by the enemy cryptanalyst, i.e., nu is the amount of ciphertext required by the cryptanalyst
+to determine the key essentially uniquely in a ciphertext-only attack.
+Moreover, Shannon’s analysis
+assumes a non-randomized cipher, but it is not hard to see that this analysis is not aﬀected by the use
+of a public randomizer in the encryption process.
+If a private randomizer is used, however, Shannon’s analysis must be altered slightly. The usual
+purpose of such a randomizer is to remove redundancy from the data actually encrypted by “pumping
+in” additional randomness in such a way that, after decryption, the legitimate receiver can extract the
+intended message without knowledge of the private randomizer. For instance, in typical English text
+(written with the 26 letters of the Latin alphabet and the space symbol), the most likely symbol is a
+space which has probability about .1859, the next most likely is an “e” which has probability about
+.1031, etc., and the least likely is a “z” which has probability about .0005. Suppose that such English
+text is converted into 11-bit symbols in the manner that 381 (≈.1859 × 2048) of the 2048 such symbols
+are all used to represent a “space”, 211 (≈.1031 × 2048) such symbols are used to represent an “e”, etc.,
+67
+
+and 1 (≈.0005 × 2048) such symbol is used to represent a “z”, the choice of a substitute for a letter in
+the English text being made by a uniform random choice (determined by the secret randomizer) from the
+set of 11-bit substitutes for that letter. The substitutes for successive digits of the plaintext are chosen
+independently; the digits in the private randomizer are used to make the required random choices. After
+such conversion, each 11-bit symbol in the converted text is essentially equally likely to take on any
+of the 2048 possible values. Moreover, anyone who sees the converted text can return it to its original
+form simply by replacing each of the 381 substitutes for a space with a “space”, replacing each of the
+211 substitutes for an e with an “e”, etc.. There is no need to know in advance which substitutes were
+randomly chosen, but the receiver in fact learns what choices were made in the process of reconverting
+the modiﬁed text to its original form. This is the process of homophonic substitution (several diﬀerent
+“homophones” represent each letter of the original alphabet) and it is an old cryptographic trick for
+increasing the unicity distance of a cipher. If the “plaintext” ˜X for a conventional non-randomized cipher
+is in fact the result of homophonic coding of the true plaintext X with the aid of the private randomizer
+S, then (because the legitimate receiver obtains both X and S when he reconverts the “plaintext” ˜X)
+all the results of this section still apply provided that H(X) is replaced by H(˜X) = H(X) + H(S).
+Finally, the results of this section can be applied to the case where the enemy cryptanalyst is able
+to make a known-plaintext attack (in which the enemy cryptanalyst knows the plaintext X) or a chosen-
+plaintext attack (in which the enemy has chosen X himself) in his eﬀort to ﬁnd the secret key Z. One
+simply replaces H(X) by 0 so that the appropriate redundancy is ρ = 1.
+9.5
+Simmons’ Theory of Authenticity
+Although Shannon gave his theory of secrecy in 1949, it was not until 1984 that Simmons gave an
+analogous theory of authenticity.
