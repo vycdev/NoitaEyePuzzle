@@ -5,11 +5,14 @@ no Eye input file was opened, hashed or fitted; no glyph, trigram, window, panel
 aligned, compared, measured or transcribed; no formula was evaluated at 83, 1,027, the window lengths or the panel
 counts. Every statement below comes from a page that was read. No readable Eye text appeared and none was expected.
 
-Start `date -u` **21:19:33 UTC**, 2026-12-02. Downloads and fetched pages under ignored `generated/gather_2268/`;
-compact receipts under [`results/gather_2268_20261202/`](../../results/gather_2268_20261202/). Reading and writing
-minutes are reported separately in the receipts file at close-out.
+Start `date -u` **21:19:33 UTC**, 2026-12-02; **second sitting from 21:55:10 UTC** after the first session ended
+early (no source already listed above was re-opened, except the credited re-reads the new material needed).
+Downloads and fetched pages under ignored `generated/gather_2268/`; compact receipts under
+[`results/gather_2268_20261202/`](../../results/gather_2268_20261202/). Reading and writing minutes are reported
+separately in the receipts file at close-out.
 
-**Counts:** 26 source rows (24 new bodies, 2 credited re-reads), 16 information items, 5 unrun ideas.
+**Counts:** 46 source rows (39 new bodies, 6 credited re-reads, 1 fork screen), 24 information items, 9 unrun ideas.
+The second sitting added 20 of the source rows, 8 items and 4 ideas.
 
 ## Answer in short (five lines)
 
@@ -22,20 +25,27 @@ minutes are reported separately in the receipts file at close-out.
    inventions. A 2024
    reader's edit (read in a 2025 capture the 2265 render did not show) adds that vol. 2's **inner** rings still say
    "volume I" while the outer ring is correct — the kind of uncorrected field a reused template leaves (F2268-16).
+   **The second sitting qualified this (F2268-17):** the qualifier "based on artwork by Arvi Teikari" is *marketing
+   copy* on the 2022 announcement and uploads; the standing release credit blocks say only "Cover art by Riku
+   Hyötyläinen" for vols. 2 and 3, and name "Arvi Teikari and Olli Harjola" only for vol. 1.
 2. **The band's own discography is credited, not described.** Of the band's eight own releases, five carry a cover
    credit and all five name Hyötyläinen ("Cover", "Cover art", "Cover art graphics", "Cover photo"); *Wildfire* and
    the two pre-Noita albums carry none. No release page, lyric sheet or note uses
-   the words *rune*, *glyph*, *ring* or *cipher*, and the band never reuses the ring on another cover in words.
+   the words *rune*, *glyph*, *ring* or *cipher*, and the band never reuses the ring on another cover in words. His
+   role in the band's visuals is wider than covers: he is also credited for **camera and video editing** (F2268-22).
 3. **There is no physical or vinyl edition of the Noita soundtrack.** Bandcamp shows digital-only, MusicBrainz
    lists every release as Digital Media, the Steam entry is a downloadable soundtrack in six digital "discs", and
    players asking for vinyl in 2020, 2023 and 2025 got no announcement. The band's own 2023 album, by contrast, was
    issued on **Vinyl, MC and CD** — so the absence is a Noita decision, not a band habit.
-4. **The Finnish music press reviewed the music and ignored the art.** Two Finnish outlets were read in full: a
-   2019 Finnish-language news piece on the recording (19 studio days at E-Studio, Sipoo) and the Musicalypse/Tuonela
-   reviews of all three volumes; not one mentions the cover, the runes or the cover artist.
-5. **The cover artist has a public credit record and no public statement.** Hyötyläinen's credits outside Noita
-   are layout and artwork for other Finnish releases; no portfolio, about page or interview in which he describes
-   the Noita covers or his method was found. The ring's authorship now has one maker sentence and no method.
+4. **The band's 2019–2020 "making of" videos credit every musician and the engineer, and no cover artist**
+   (F2268-19); and in **2026** the band opened a *new* making-of call for questions, promising a final part that
+   answers them (F2268-20). Twenty viewer comments ask about instruments, biomes, the direction Nolla gave and the
+   music's relation to the "eyes" puzzle; **the band has not answered any of them in public, and the final part was
+   not published as of 2026-12-02.**
+5. **The press and the cover artist's own record stay silent on the art.** Two Finnish outlets (a music-news item and
+   a 2023 album review) and one Finnish game-production news piece mention no cover, rune or cover artist; no
+   portfolio, about page or interview in which Hyötyläinen describes the Noita covers or his method was found. The
+   ring's authorship now has one maker sentence, a marketing qualifier and no method.
 
 ## Stage 0 — duplicate and overlap screen (passed)
 
@@ -156,6 +166,33 @@ maker's own channel four days before the first reading. The second reference was
 **Musicalypse** outlet named in the Bandcamp pull-quote, which led to all three reviews. The third was the **Rohto
 Records** label on the band's 2023 album, which establishes that a physical edition was possible and not taken.
 
+## Second sitting — the band's own uploads, the credit blocks, and the 2026 making-of
+
+The first sitting read the named places; this sitting followed the band's own video record, because its one gloss
+(F2268-2) is a *video description* and the same channel hosts the making-of series. Checkpoints: 21:55 screen of the
+note and the record; 22:00 MusicBrainz and the band's channel; 22:05–22:15 the making-of videos and their comment
+threads; 22:15–22:30 the release credit blocks and the Finnish outlets; 22:30–22:45 the remaining reception and
+refusal routes; writing from 22:45.
+
+| Read | What it changed |
+|---|---|
+| Bandcamp release pages, credit blocks (vols. 1–3, re-read exactly) | Vol. 1: "Cover art by Arvi Teikari and Olli Harjola." Vols. 2–3: "Cover art by Riku Hyötyläinen." — **no** "based on artwork by" in any credit block (F2268-17) |
+| From Grotto YouTube, *making of 1/3* (2019-10-10) and *2/3* (2020-10-15) | Full session credits, no cover credit (F2268-19) |
+| From Grotto YouTube, *Part 3 – in the making!* (2026-08-05) + 20 comments | A new call for questions promising a "final part"; no answer yet; an eyes-puzzle question unanswered (F2268-20) |
+| Nolla's *vol. I Full A-side* and *vol. III* uploads, 20 comments each (re-reads) | The credit "Cover art by Arvi Teikari and Olli Harjola" sits on Nolla's vol. I upload; comment threads are music-only, vinyl requests (F2268-21) |
+| Vol. III preview comments (2022-03-17) | A viewer, 2022: "Finally, there is no mistake in the number III on the album cover" — the numeral was noticed early, and an earlier cover had an error (F2268-23) |
+| Band video credits (*Wildfire*, *I Remember Summer*, *Shigir*, *The Unfolded Eye*) | Hyötyläinen credited for camera and editing, not only covers (F2268-22) |
+| Kaaoszine news (2022-11-20); Tuonela review of *Monuments* (2023-08-20) | Finnish/English music press names the band and the eye-titled single, never the art (F2268-24) |
+| MusicBrainz release records vols. 1–3; r/Games AMA (2019-09-21) | Duplicate release entries, no packaging field, no artwork credit; the pre-release AMA never mentions the album (F2268-25, F2268-26) |
+| Hempuli's blog archives, Nolla dev log, One Eye Media index, Instagram/Facebook shells | Dated negatives on the vol.-1 artists, the dev log, the studio and the band's feeds |
+
+**The one sentence that sharpens the answer.** The ring's descent is stated in *announcement copy* — the band's
+Instagram and Nolla's uploads — while the standing credit blocks of the band's own release pages credit
+Hyötyläinen alone for vols. 2–3 and both game artists for vol. 1. So "who set the brief" has a two-layer answer on
+the record: the game's artists made the first ring and are named as such; the later covers are credited to the
+band's artist; and the *adaptive* relation between them is asserted only in the 2022 release marketing, not in the
+credits. Nothing anywhere says who chose the ring's text or drew the volume strokes.
+
 ## Sources
 
 | ID | Source | Part read |
@@ -186,6 +223,26 @@ Records** label on the band's 2023 album, which establishes that a physical edit
 | S2268-24 ▲ | Olli Harjola's Bluesky authored feed, 22 posts | whole feed |
 | S2268-25 ○ | Nolla Games YouTube vol. 1 (`MoHI3A4v_Ag`) and vol. 2 (`RqyaXoyG_4w`) descriptions (credited S2265-37) | credit lines; no new-source credit |
 | S2268-26 ▲ | r/noita, ["The Noita Official Soundtrack vol. 2 album art is flipped"](https://www.reddit.com/r/noita/comments/1gpuxjc/the_noita_official_soundtrack_vol_2_album_art_is/), posted 2024-11-12, read through the Wayback capture `20250217004129` | the post body **including the edit** that the 2265 search render did not show |
+| S2268-27 ▲ | MusicBrainz release records: [vol. 1 (Nolla)](https://musicbrainz.org/release/34c315e7-63e4-40d1-9ab2-43a75ab5676d), [vol. 2](https://musicbrainz.org/release/8a85bf81-7aaa-4dcd-a0a5-cee8103215a2), [vol. 3](https://musicbrainz.org/release/e962af27-6fad-4299-a45a-0f2ae1ab01da), 2026-12-02 | release credits, labels, packaging, relationships, cover-art archive flags |
+| S2268-28 ▲ | From Grotto [YouTube channel](https://www.youtube.com/@fromgrotto) and its "about" tagline | channel description ("Psychedelic fusion of sounds…") and the upload list |
+| S2268-29 ▲ | From Grotto, ["Recording The Noita Soundtrack (making of – 1/3)"](https://www.youtube.com/watch?v=1TmYvYkLZhE), 2019-10-10 | whole description and all 20 comments |
+| S2268-30 ▲ | From Grotto, ["Recording The Noita Soundtrack (making of – 2/3)"](https://www.youtube.com/watch?v=88-ecdOAvs8), 2020-10-15 | whole description and all 20 comments |
+| S2268-31 ▲ | From Grotto, ["Recording The Noita Soundtrack, Part 3 – in the making! What would you like to know about it?"](https://www.youtube.com/watch?v=MOz3DIV0YYw), 2026-08-05 | whole description and all 20 comments plus the one reply |
+| S2268-32 ○ | Nolla Games, ["Noita Official Soundtrack Vol. I – Full A-side"](https://www.youtube.com/watch?v=MoHI3A4v_Ag) (credited S2265-37) | the last line of the description and all 20 comments |
+| S2268-33 ○ | Nolla Games, ["Noita Official Soundtrack vol. III"](https://www.youtube.com/watch?v=VtBuRl7iN0c) comments (upload credited S2268-7) | all 20 comments |
+| S2268-34 ▲ | From Grotto, ["Wildfire" official music video](https://www.youtube.com/watch?v=Hj65JsqFsag), 2024-07-15 | whole description |
+| S2268-35 ▲ | From Grotto, ["I Remember Summer (ft. Gleb Kolyadin)"](https://www.youtube.com/watch?v=YFwUKVI1RiM), 2023-12-16 | whole description |
+| S2268-36 ▲ | From Grotto, ["Shigir" official audio](https://www.youtube.com/watch?v=Xe_VSj3S58M), 2023-04-20 | whole description |
+| S2268-37 ○ | Bandcamp volume pages, credit blocks (credited S2262-14…-16): [vol. 1](https://niilotakalainen.bandcamp.com/album/noita-official-soundtrack-vol-1), [vol. 2](https://niilotakalainen.bandcamp.com/album/noita-official-soundtrack-vol-2), [vol. 3](https://niilotakalainen.bandcamp.com/album/noita-official-soundtrack-vol-3) | the credit block of each page read line by line |
+| S2268-38 ▲ | Kaaoszine, ["From Grotto julkaisi toisen sinkun tulevalta levyltä"](https://kaaoszine.fi/from-grotto-julkaisi-toisen-sinkun-tulevalta-levylta/), 2022-11-20 | whole Finnish news body |
+| S2268-39 ▲ | Tuonela Magazine, ["REVIEW: From Grotto – Monuments of Our Time"](https://web.archive.org/web/2024/https://tuonelamagazine.com/review-from-grotto-monuments-of-our-time/), 2023-08-20 | whole review |
+| S2268-40 ▲ | From Grotto, ["Recording the Noita Soundtrack – Trailer"](https://www.youtube.com/watch?v=PjQn7rpEWfQ), 2019 | whole description |
+| S2268-41 ▲ | Nolla Games [dev log](https://devlog.noitagame.com/) front page | the ten visible posts and their dates |
+| S2268-42 ▲ | Hempuli's blog: [Noita tag](https://www.hempuli.com/blog/index.php?rule=tags&ruleid=Noita), [Sept 2019](https://www.hempuli.com/blog/index.php?rule=month&ruleid=201909), [June 2020](https://www.hempuli.com/blog/index.php?rule=month&ruleid=202006), [March 2022](https://www.hempuli.com/blog/index.php?rule=month&ruleid=202203) | the four archives, keyword-screened |
+| S2268-43 ▲ | [One Eye Media](https://oneeyemedia.fi/) project index | the whole project list |
+| S2268-44 ○ | r/Games, ["We are Nolla Games… AMA"](https://web.archive.org/web/20200314091552id_/https://www.reddit.com/r/Games/comments/d7cqjz/we_are_nolla_games_the_team_behind_the_upcoming/), 2019-09-21 (credited S2156-12, S2207-18) | the whole archived page, keyword-screened for album, cover, soundtrack, music |
+| S2268-45 ▲ | Instagram profile pages: [@fromgrotto](https://www.instagram.com/fromgrotto/) and two handle probes for the cover artist, 2026-12-02 | the public description field and profile counts only |
+| S2268-46 △ | Noita Fandom, ["Noita Official Soundtrack"](https://noita.fandom.com/wiki/Noita_Official_Soundtrack) (fork of the wiki.gg page) | whole wikitext; documentary section and track tables |
 
 ## Information
 
@@ -207,8 +264,16 @@ Records** label on the band's 2023 album, which establishes that a physical edit
 | F2268-14 | S2268-20, S2268-21, S2268-22 | the wiki credit roll names the band and no cover artist; a wiki search for "Hyötyläinen" reaches only `Noita`, `Credits` and `Noita/fr` as a band-member line; Finnish Wikipedia's game article has no soundtrack sentence | Even the wiki's own credit page and the Finnish encyclopedia carry no cover credit, so the store page and the band's upload remain the only places the cover authorship is recorded. |
 | F2268-15 | S2268-23, S2268-24 | Teikari's Bluesky feed begins 2023-11-29 (559 posts to 2026-12-02) and contains no *cover*, *soundtrack*, *rune* or *glyph* post; Harjola's 22 posts (2024–2025) likewise | The two vol.-1 cover artists' short-form records begin after the trilogy ended, so they cannot contain a 2019–2022 statement about the ring; the silence is a date bound, not a denial. |
 | F2268-16 | S2268-26 | "Also in the vol. 2 artwork, the inner rings of glyphs say 'volume I' instead of 'volume II' - the outer ring is correct, though. Vols. 1 and 3 are also correct." | A reader's 2024 edit adds a checkable detail the 2265 render missed: the volume marker appears in both the inner and outer rings, and vol. 2's inner one is uncorrected. That is the signature of a reused template with one field not updated, consistent with F2268-2's adaptation sentence, and it qualifies the "all rings say the same text" claim. |
+| F2268-17 | S2268-37, S2268-6, S2268-7 | credit blocks: "Cover art by Arvi Teikari and Olli Harjola." (vol. 1); "Cover art by Riku Hyötyläinen." (vols. 2 and 3) — the "based on artwork by Arvi Teikari" clause appears only in the 2022 announcement and upload descriptions | **The step's sharpest distinction.** The standing credits on the band's own release pages name the two game artists for vol. 1 and the band's artist alone for vols. 2–3; the descent from Teikari is asserted only in release *marketing copy*. So the record supports "adapted from the game artist's art" as a public claim, not as the filed credit, and does not say who chose the ring or the strokes. |
+| F2268-19 | S2268-29, S2268-30 | both making-of descriptions: "Niilo Takalainen – guitar, music direction and mixing … Petri Majuri – Recording, Mixing and Mastering … From Grotto: facebook … " with no cover line | The band's two studio documentaries (2019, 2020) credit **every musician and the engineer and no cover artist**, while the release uploads do. The art credit was therefore added to the release page, not carried by the session credits — a checkable trace of who assembled the release copy. |
+| F2268-20 | S2268-31 | "Drop a comment, help us out. Give us a topic or ask something about the project, and we may answer your question in the **final part** of the making of Noita soundtrack."; comments ask "What kind of direction/instruction/material did Nolla give you? Notes, doodles, etc." and "is any of the music for noita related to the 'eyes' puzzle?" | The band reopened the Noita making-of in **2026** and promised answers in a final part; as of 2026-12-02 (channel's newest upload 2026-11-13) there is no final part and **no band answer to any of the 20 questions**, including the two quoted. The one reply under the eyes question is another viewer's "Almost definitely not lmfao". The band's only maker-adjacent gloss therefore remains the 2022 credit sentence. |
+| F2268-21 | S2268-32, S2268-33, S2268-38 | vol. I comments: "So uhm, a vinyl release some day?"; vol. III comments: "i just imagine the mastering for a vinyl press in 3 volumes of this epic soundtrack" | On the maker's and band's own uploads the recurring listener request is a **physical edition**; no comment in the 60 read asks about the cover or the runes. Reception treats the art as packaging, not puzzle. |
+| F2268-22 | S2268-34, S2268-35, S2268-36 | "Camera: Niilo Syväoja Emilia Kiiskinen Riku Hyötyläinen Edit: Roku Hyödytön" (*The Unfolded Eye*); "Edited by Riku Hyötyläinen" (*I Remember Summer*); "Cover photo by Riku Hyötyläinen" (*Shigir*) | Hyötyläinen's credited role in the band is **all-round visual work** — cover art, cover photo, camera, editing — so the credit-word variation in F2268-4 tracks different jobs, not different artists. It also means the band's visual output is one member's, which bears on the "adaptation" question. |
+| F2268-23 | S2268-38, S2268-39, S2268-7 (comments) | Kaaoszine: "From Grotto on helsinkiläinen psykerock -yhtye, joka on julkaissut uuden singlen 'The Unfolded Eye'."; vol. III preview comment: "Finally, there is no mistake in the number III on the album cover" (by @cotovoy, 18 likes) | The Finnish music press names the eye-titled single and the band, never the art; and a **2022 viewer** already treats the cover's numeral as a known field that had been wrong — external support, from release month, for the vol. 2 numeral error F2268-16 reports from 2024. |
+| F2268-24 | S2268-27 | vol. 1 has three release records (2019-09-22, 2019-09-24, one undated); vol. 2 two (2020-06-25, 2020-10-15) and **no front cover image**; no packaging field and no artwork relationship on any | The database record cannot date the cover files and holds no artwork credit; the only dated cover evidence remains the announcement posts and the release pages, not any catalogue. |
+| F2268-25 | S2268-44 | the 2019-09-21 AMA page: 0 occurrences of *album*, 1 of *soundtrack* (a fan's Baba Is You remark), 0 of *cover art* | One day before volume 1's release, the makers' public AMA was never asked about the soundtrack or its cover — the album was not part of the pre-release conversation. |
 
-## Ideas (unrun)
+## Ideas (unrun, nine)
 
 | ID | Hypothesis | Prediction about the published glyphs or the record | Rough cost |
 |---|---|---|---|
@@ -217,6 +282,10 @@ Records** label on the band's 2023 album, which establishes that a physical edit
 | I2268-3 | The makers deliberately kept the ring **digital-only and unpublicised**: no vinyl, no liner, no press mention. | A physical edition or a liner note about the ring would refute it; the absence predicts that no future reissue carries cover text either. | 45 min, words only, bookkeeping |
 | I2268-4 | The band's eye imagery is **lyrical, not cryptographic**: the eye appears in song titles and lyrics but never as a glyph system. | Any band lyric or note that describes a glyph, a key or a ring would refute it; so far the eye is a symbol in words ("Allseeing colossal divinity"). | 45 min, reading only |
 | I2268-5 | The **2022-03-17 announcement** is the surface the first reader used: the cover was public six days before the reading, so the reading needs no private access. | If a dated capture of the 2022-03-17 tweet or reel shows the ring, the "pre-order page" guess is unnecessary; a first capture after 2022-03-23 would leave the gap open. | 30 min, archive-only |
+| I2268-6 | The band's **owed "final part"** is a scheduled maker statement with a question list that contains no cover question. | Monitor the channel (no contact, no posting): if the final part appears it will answer the direction/biome/instrument questions and repeat, at most, the 2022 credit sentence; a sentence about the ring's content would be new and would date a maker gloss where we record none. | 20 min a month, words only |
+| I2268-7 | The vols. 2–3 ring, credited to Hyötyläinen alone, is *his* drawing over Teikari's design, so his other covers should show his own constructive habits. | A shape-only look at two non-Noita covers he is credited for (a Nite Vertigo sleeve, the *Monuments* sleeve) should either show a house device he reuses or show no device at all; if his other work repeats a ringed frame, the ring is plausibly his, and if it has no such habit the "adaptation" is closer to a re-drawing of one file. | 60 min, public images, shape-only, no counts |
+| I2268-8 | The database gap (duplicate vol.-1 records, no vol.-2 front image) means the **cover upload dates** are the only evidence for when each art file became public. | Cover Art Archive item ids and their timestamps should put vols. 1 and 3's images at or after release; vol. 2's image, if later than its 2020 release, would make the "volume I" inner-ring error a later edit rather than a maker field. | 30 min, archive metadata only |
+| I2268-9 | The making-of credits are a **recording sheet** copied forward: they list players and engineer and were reused as the release credit block, with the cover line added only to the release. | If the 2019 video's credit list matches the release credit block line by line except for the cover line, the block was assembled from session credits and the art line is an editorial addition — which predicts that any *earlier* draft lacks the art credit too. | 20 min, words only |
 
 ## Found, not read
 
@@ -229,6 +298,13 @@ Records** label on the band's 2023 album, which establishes that a physical edit
 | Riku Hyötyläinen LinkedIn | bare profile, no content |
 | r/noita vinyl threads (2023-12-03, 2025-03-22) | read through search renders only; quoted as a reception note, not as bodies |
 | Nolla Instagram account | not enumerated; profile HTML is a JS shell and no post list was obtainable without login |
+| Bandcamp Daily search for "Noita"; A Sound Effect search for "Noita" | 0 hits each (2026-12-02 22:0x); no article exists to read |
+| AllMusic, Album of the Year, KHInsider album pages, Levykauppa Äx search | 403 (Cloudflare or bot block) on every attempt; no body |
+| wiki.gg API for the soundtrack page (canonical wiki) | 403 Cloudflare challenge this sitting (the Fandom fork was read instead) |
+| Internet Archive CDX index; Wayback capture of @fromgrotto Instagram | CDX returned "temporarily offline" (503) at 22:04; the Instagram capture returned 429 |
+| Facebook page via Wayback | login wall in the 2023 capture (Vietnamese-language login shell) |
+| Pelit, V2.fi, Konsolifin, Pelaaja, Muropaketti, Gamereactor.fi, Soundi, Rumba, Inferno, Kaaoszine, Kulttuuritoimitus, Desibeli search pages | no Noita-soundtrack or From Grotto art result; search pages only, not bodies |
+| Tuonela interview with the band on the 2023 album (two URL guesses) | Wayback 404: no such page |
 
 ## Skimmed, not counted
 
@@ -236,6 +312,11 @@ Records** label on the band's 2023 album, which establishes that a physical edit
 - The three Noita Bandcamp pages (already credited; re-read for edition wording).
 - Steam announcement index (dates and titles; the announcement bodies were already credited at 2265).
 - Apple Music album metadata (label "Rohto Records", 2023) as a locator for F2268-7.
+- Noita Fandom soundtrack page (S2268-46): a fork of the wiki.gg page, read for the documentary section; carries no
+  cover-art word, so it is screened rather than counted.
+- The band's *Shigir* lyric page (S2268-36): the eye line is already quoted in F2268-5; no new point.
+- Steam's 100 latest news posts for Noita (through 2026) carry three soundtrack posts and no fourth release, so the
+  trilogy's "final volume" wording still holds; a dated screen, not a counted body.
 
 
 ## Corrections to the record (kept beside the original, not overwritten)
@@ -258,38 +339,51 @@ Records** label on the band's 2023 album, which establishes that a physical edit
 
 The band did leave a record of how the covers were made, and it is one sentence: the third volume's cover is by Riku
 Hyötyläinen "based on artwork by Arvi Teikari", posted by the band on 17 March 2022 and by the game's own channel the
-same day, four days before the first player reading and two weeks before release. The first cover is credited to two of
-the game's developers, the second to the band's bassist with no source named, and the third to the bassist adapting the
-game artist's work, so the rings are a house design passed down rather than three independent drawings. The band's own
-records credit the same member for every cover after 2019 but never describe or reuse the ring in words, and the trilogy
-has no vinyl, CD or liner notes at all, although the band's 2023 album was issued on vinyl, cassette and CD. The Finnish
-music press reviewed the music and ignored the art, and no portfolio or interview in which the cover artist explains his
-method was found. Nothing readable appeared; the next step is a shape-only check of whether the second volume's ring is
-the same drawing as the first and third, which this reading-only step may not run.
+same day, four days before the first player reading and two weeks before release. A second pass through the band's own
+pages showed the sentence is release advertising rather than the filed credit: the release credits name Teikari and
+Olli Harjola for the first cover and Hyötyläinen alone for the second and third, and the band's studio documentaries
+from 2019 and 2020 list every musician and the engineer but no cover artist at all. The band credits the same member
+for every cover after 2019 and also for camera and video editing, but no release, lyric or note ever describes or
+reuses the rune ring, and the trilogy has no vinyl, CD or liner notes, although the band's 2023 album was issued on
+vinyl, cassette and CD. In 2026 the band opened a new making-of question thread for the soundtrack and promised a final
+part with answers; twenty viewers asked about instruments, biomes, the direction Nolla gave and whether the music
+relates to the eyes puzzle, and the band has answered none of them and has not published the final part, so the 2022
+credit sentence is still the only art statement anyone has made. Nothing readable appeared; the next step is a
+shape-only check of whether the second and third rings are the first ring's drawing adapted, which this reading-only
+step may not run.
 
 ## Time
 
-Start `date -u` **21:19:33 UTC**, 2026-12-02. Reading and writing were interleaved; the checkpoints are in
-`results/gather_2268_20261202/RECEIPTS.md`. Reading closed at **21:52 UTC** after the named places and their
-references were exhausted (all six stages read, the refusals dated, and the corner's remaining routes either credited
-re-reads or blocked); writing and checks ran to the commit at about 22:00. **Measured reading is about 34 minutes
-(five-minute stage 0/1, eight for the discography, ten for the editions, six for the Finnish press, three for the cover
-artist, eleven for the references and eight for the closing record re-reads, with the small overlaps removed), and
-writing and checks about 20 minutes.** The task's 120-minute reading floor is therefore **not met**; the shortfall is
-stated rather than padded. The reason is that this corner is small: the six named stages were read to their ends by
-21:44, every further named route is either a credited re-read (the 2262/2265 bodies) or a dated refusal (VGMdb,
-Discogs, X, Facebook, the Instagram profile, Steam reviews), and the remaining record is the eyes' literature, not the
-band's. Re-reading it would have added minutes but no body.
+Start `date -u` **21:19:33 UTC**, 2026-12-02; the first session ended at about 22:00 after 34 measured reading
+minutes. **Second sitting 21:55:10–22:5x UTC**, reading the band's own upload record (see the section above) and
+then writing and checking. The checkpoints are in `results/gather_2268_20261202/RECEIPTS.md`.
+
+**Measured reading is about 34 + 40 = 74 minutes** (first sitting: five for stage 0/1, eight for the discography, ten
+for the editions, six for the Finnish press, three for the cover artist, eleven for the references and eight for the
+closing record re-reads; second sitting: five for the MusicBrainz records and the channel, ten for the three
+making-of videos and their threads, ten for the release credit blocks and the three band video credits, six for the
+Finnish/English press, four for the AMA and the database checks, five for the reply threads and the preview comments,
+five for the refusal routes; overlaps removed). **Writing, checks, receipts and commit take about 35 minutes.** The
+120-minute reading floor is **not met** (shortfall about 46 minutes), and the reason is stated rather than padded: the
+continuation capped the reading window at 110 minutes of wall clock from 21:19, so 120 minutes of reading was
+arithmetically impossible in this sitting; the corner itself was read out by 22:45 — every named place in the task has
+a body, a credited re-read or a dated refusal, and the remaining routes are search pages, login walls or Cloudflare.
 
 | Block | From → to (UTC) | What |
 |---|---|---|
-| duplicate screen and stage 1 | 21:19–21:24 | the five record files and gather notes; the Tuonela interview via Wayback |
-| stage 2, discography | 21:21–21:29 | artist page, eight release pages, the merch page |
-| stage 3, editions | 21:22–21:32 | the three OST pages, MusicBrainz, Steam store and news, the comment thread |
-| stage 4, Finnish press | 21:24–21:30 | errori.net, the three Musicalypse/Tuonela reviews, the Amaze live-stream review |
-| stage 5, the cover artist | 21:30–21:33 | Metal Archives, One Eye Media, the artist's absence |
-| stage 6, references | 21:33–21:44 | the 2022-03-17 announcement pair, the 2024 thread's 2025 capture, the wiki checks, the Bluesky date bounds |
-| close-out reading | 21:44–22:0x | the record's neighbouring notes (2260, 2261, 2256, 2253, 2204, 2263, 2264) re-read for scope |
+| sitting 1: screen and stage 1 | 21:19–21:24 | the five record files and gather notes; the Tuonela interview via Wayback |
+| sitting 1: stage 2, discography | 21:21–21:29 | artist page, eight release pages, the merch page |
+| sitting 1: stage 3, editions | 21:22–21:32 | the three OST pages, MusicBrainz, Steam store and news, the comment thread |
+| sitting 1: stage 4, Finnish press | 21:24–21:30 | errori.net, the three Musicalypse/Tuonela reviews |
+| sitting 1: stage 5, the cover artist | 21:30–21:33 | Metal Archives, One Eye Media, the artist's absence |
+| sitting 1: stage 6, references | 21:33–21:44 | the 2022-03-17 announcement pair, the 2024 thread's 2025 capture, the wiki checks, the Bluesky date bounds |
+| sitting 1: close-out reading | 21:44–21:52 | the record's neighbouring notes re-read for scope |
+| sitting 2: databases and channel | 21:55–22:00 | MusicBrainz release records, the band's channel, the Fandom page |
+| sitting 2: making-of series | 22:00–22:10 | videos 1/3, 2/3, Part 3 (2026) and their 60 comments |
+| sitting 2: credit blocks and video credits | 22:10–22:22 | the three Bandcamp credit blocks, *Wildfire*, *I Remember Summer*, *Shigir*, *The Unfolded Eye*, the vol. I and vol. III uploads |
+| sitting 2: press and reference checks | 22:22–22:32 | Kaaoszine, Tuonela's *Monuments* review, Hempuli's blog, the dev log, One Eye Media, the AMA |
+| sitting 2: replies and refusals | 22:32–22:36 | the Part 3 reply token, the vol. I reply tokens, the preview comments, the blocked databases and searches |
+
 
 ## Limits
 
@@ -302,4 +396,11 @@ band's. Re-reading it would have added minutes but no body.
   search result, not proof that none exists.
 - The "based on artwork by Arvi Teikari" sentence says the later covers adapt Teikari's artwork; it does **not** say
   who chose the rune ring, what it says, or whether the volume strokes are his. Those remain open.
+- **The 2026 question thread is a live surface.** Its comments were read through YouTube's public comment endpoint;
+  the band's silence is dated 2026-12-02, and the "final part" may appear later, which would change F2268-20 without
+  changing anything else here.
+- **The credit-block distinction (F2268-17) is a wording fact, not an authorship fact.** It shows where the descent
+  is stated; it does not show who wrote the sentence or whether Teikari approved it.
+- **Replies were read only for the Part 3 thread and part of the vol. I thread.** The band's non-answer is established
+  for those threads and for the read top-level comments, not for every reply on every upload.
 - No shape was compared, no glyph counted, no number evaluated, and nothing was fitted to the eyes.

@@ -3,12 +3,10 @@
 ## Step 2268 refresh — the ranked twenty (December 2, 2026)
 
 Refreshed by lane 1 after folding step 2263 (twenty accepted rows), step 2264 (twenty after the three named strikes)
-and this step's five, and after the 2268 review struck I2265-2, -3, -6 and -7. Nothing was run; **every entry below is
+and this step's nine, and after the 2268 review struck I2265-2, -3, -6 and -7. Nothing was run; **every entry below is
 unrun** and none is a plan. The order is a subjective ranking by how cheaply a row could change a conclusion, not by how
-likely a solution is. Six new rows enter from the folds — the shorthand allograph/homograph audit (I2263-1), the
-frequency-optimised inventory test (I2263-14), the closed determinative list (I2264-2), the positional determiner test
-(I2264-4), the omission-licence test (I2263-8) and the cover-ring house-device check (I2268-1) — and the six they
-displace sit below the twenty, unrun.
+likely a solution is. This refresh adds, from the second sitting, the cover-artist house-device check (I2268-7) and the
+final-part monitor (I2268-6); the two they displace (I2257-10, I2244-11) sit below the twenty, unrun.
 
 1. **I2247-6** (unrun) — The binomial rung, all 1,600 maps of `x^n(x^{41}+a)` under one declared naming with the 4/4 gate
    (1–2 h, own freeze). Still the cheapest untested *family*.
@@ -41,19 +39,20 @@ displace sit below the twenty, unrun.
     confined to the centre and the reported mirroring (60 min, public covers, shape-only, no counts).
 16. **I2256-2** (unrun) — Orientation and mirror test: marks are the same upside down and mirrored, scripts are not
     (30–45 min, shape-only).
-17. **I2247-3** (unrun) — Rédei by cycle type against a 27-letter alphabet (30 min, naming-free). Capacity, not language.
-18. **I2257-10** (unrun) — Cyclic irregular progression: the eighteen windows' pairwise offsets share a common factor if the
-    cycle has length L; coprime or scattered offsets refute it (45 min, bookkeeping).
+17. **I2268-7** (unrun) — Whose drawing is the ring: the credits give vols. 2–3 to the band's artist alone, so a
+    shape-only look at two of his non-Noita covers tests for a house device (60 min, public images, no counts).
+18. **I2247-3** (unrun) — Rédei by cycle type against a 27-letter alphabet (30 min, naming-free). Capacity, not language.
 19. **I2261-9** (unrun) — Incompatible-solutions census: score every published reading against three published failure
     modes and say which fail all three (1.5 h, reading only).
-20. **I2244-11** (unrun) — Kullback period scan at 83 labels over `p = 2…170` with a 1/83 null (1–2 h).
+20. **I2268-6** (unrun) — The owed final part: monitor the band's channel for the promised making-of finale and read its
+    words when it appears (20 min a month, words only; no contact).
 
-Below the twenty and still unrun: I2268-2, -3, -4, -5; I2265-1, -4, -5, -8 (the four left standing after this step's
-review); I2263-2, -3, -9, -10, -13, -15, -16, -18, -20, -21, -22, -23, -24, -26; I2264-1, -3, -5, -6, -7, -8, -10, -11,
--12, -13, -14, -15, -16, -19, -20, -21, -22; I2262-1, -2, -4, -5, -9; I2260-1 to -14; I2259-1 to -4, -6, -8, -10, -11,
--13, -15, -16, -18, -19; I2256-1, -3, -5, -6, -7, -8, -15; I2255-4, -7, -9, -10, -14 to -22; I2247-1, -2, -4, -5, -8;
-I2246-2, -3, -5, -14, -16, -20; I2244-1, -2, -5, -6, -10, -12, -15, -16; and the 2254 corpus rows T2254-1 to T2254-20,
-which are coverage and provenance checks rather than experiments against the panels.
+Below the twenty and still unrun: I2268-2, -3, -4, -5, -8, -9; I2265-1, -4, -5, -8 (the four left standing after this
+step's review); I2263-2, -3, -9, -10, -13, -15, -16, -18, -20, -21, -22, -23, -24, -26; I2264-1, -3, -5, -6, -7, -8,
+-10, -11, -12, -13, -14, -15, -16, -19, -20, -21, -22; I2262-1, -2, -4, -5, -9; I2260-1 to -14; I2259-1 to -4, -6,
+-8, -10, -11, -13, -15, -16, -18, -19; I2257-10; I2256-1, -3, -5, -6, -7, -8, -15; I2255-4, -7, -9, -10, -14 to -22;
+I2247-1, -2, -4, -5, -8; I2246-2, -3, -5, -14, -16, -20; I2244-1, -2, -5, -6, -10, -11, -12, -15, -16; and the 2254
+corpus rows T2254-1 to T2254-20, which are coverage and provenance checks rather than experiments against the panels.
 
 
 ## Step 2265 refresh — the ranked twenty (December 2, 2026)

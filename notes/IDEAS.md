@@ -1,13 +1,15 @@
 <!-- Step 2268 rows, lane 1, 2026-12-02. Reading only: no test, score, fit or measurement was run. -->
 
-**Daily summary, 2026-12-02 (step 2268, lane 1).** I went to the band's own side of the Noita soundtrack covers and read its announcements, its discography, the music press and the cover artist's record. The find is one sentence that the band and the game's own channel both printed: the volume-three cover is "by Riku Hyötyläinen based on artwork by Arvi Teikari", posted six days before the first player reading. The band's other releases credit the same member for covers but never describe or reuse the rune ring, and the trilogy has no vinyl, CD or liner notes at all, while the band's own 2023 album does. No Finnish-language review of the covers exists that I could find, and the one long band interview after the trilogy says nothing about the art. Nothing readable appeared and no eye file was opened; the next task should check whether the volume-two cover also descends from Teikari's art or is a new drawing.
+**Daily summary, 2026-12-02 (step 2268, lane 1).** I went to the band's own side of the Noita soundtrack covers and read its announcements, its discography, its making-of videos, the music press and the cover artist's record. The find is one sentence that the band and the game's own channel both printed, saying the volume-three cover is "by Riku Hyötyläinen based on artwork by Arvi Teikari", posted six days before the first player reading, although the filed credits on the band's own release pages name Teikari and Olli Harjola only for volume one and Hyötyläinen alone for volumes two and three. The band's other releases credit the same member for covers and also for camera and editing, but never describe or reuse the rune ring, and the trilogy has no vinyl, CD or liner notes at all, while the band's own 2023 album does. In 2026 the band opened a new making-of question thread and promised a final part with answers, and twenty viewers asked about instruments, biomes, the direction Nolla gave and whether the music relates to the eyes puzzle, but the band has answered none of them and has not published the final part. Nothing readable appeared and no eye file was opened; the next task should check whether the volume-two cover is a re-drawing of the volume-one file or a new drawing by the band's artist.
 
 # Step 2268 — the band behind the covers: From Grotto's own record of the Noita ring
 
 Reading only. Full note with links, quotations and read scope: [GATHER_2268](gather/GATHER_2268.md); receipts in
-`results/gather_2268_20261202/`. **30 source rows read — 24 new bodies, 6 credited re-reads or screens; 11 information
-items; 5 unrun ideas**, plus the dated refusals in the note. No test, score, fit, count, shape comparison or search was
-run, no cover image was opened or transcribed, and nothing was done to the eye files.
+`results/gather_2268_20261202/`. **46 source rows read — 39 new bodies, 6 credited re-reads, 1 fork screen; 24
+information items; 9 unrun ideas**, plus the dated refusals in the note. No test, score, fit, count, shape comparison or
+search was run, no cover image was opened or transcribed, and nothing was done to the eye files. The second sitting
+(21:55 onward) read the band's own uploads: the 2019/2020 making-of videos, the 2026 question thread and the release
+credit blocks.
 
 The answer in one line: **the band did gloss the covers, once** — "Cover art by Riku Hyötyläinen based on artwork by
 Arvi Teikari", published on the band's own Instagram on 2022-03-17 and by Nolla Games on the volume-three preview and
@@ -27,10 +29,12 @@ carry liner notes; and no Finnish review or interview glosses the art.
 | T2268-5 | Did the Finnish music press gloss the covers? | **NO**: 1 Finnish-language news body and 4 English reviews of the three volumes, 0 cover/rune/artist words (the separate 2022 design pick is the only art notice) | 5 reviews; 0 art sentences |
 | T2268-6 | Did the cover artist describe his method? | **NO**: credits only (1 artwork credit at Metal Archives, layout at One Eye Media); no portfolio or interview statement found | 2 credit bodies; 0 method sentences |
 | T2268-7 | When was the vol. 3 cover public before the first reading? | **2022-03-17**, six days before the 2022-03-23 post and fourteen before release | 6 days; 14 days |
+| T2268-8 | Do the standing credits say the covers descend from Teikari's art? | **NO**: the credit blocks name Teikari/Harjola for vol. 1 and Hyötyläinen alone for vols. 2–3; "based on artwork by Arvi Teikari" appears in the 2022 announcement/upload copy only | 3 credit blocks, 3 announcement surfaces |
+| T2268-9 | Did the band answer the 2026 making-of questions, including the eyes-puzzle one? | **NOT YET**: 20 questions, 0 band answers, final part unpublished on 2026-12-02; one viewer reply under the eyes question | 1 thread; 0 maker replies |
 
-## Ideas from step 2268 (five, none run)
+## Ideas from step 2268 (nine, none run)
 
-All five are in [GATHER_2268](gather/GATHER_2268.md) with predictions and costs. None was run; none names a glyph
+All nine are in [GATHER_2268](gather/GATHER_2268.md) with predictions and costs. None was run; none names a glyph
 value; none evaluates a number at 83, at 1,027, at the window lengths or at the panel counts.
 
 | ID | Hypothesis | Prediction about the published glyphs or the record | Rough cost | Status |
@@ -40,6 +44,10 @@ value; none evaluates a number at 83, at 1,027, at the window lengths or at the 
 | I2268-3 | The makers deliberately kept the ring digital-only and unpublicised: no vinyl, no liner, no press mention. | A physical edition or a liner note about the ring would refute it; the absence predicts that no future reissue carries cover text either. | 45 min, words only | unrun |
 | I2268-4 | The band's eye imagery is lyrical, not cryptographic: the eye appears in song titles and lyrics but never as a glyph system. | Any band lyric or note that describes a glyph, a key or a ring would refute it; so far the eye is a symbol in words ("Allseeing colossal divinity"). | 45 min, reading only | unrun |
 | I2268-5 | The 2022-03-17 announcement is the surface the first reader used: the cover was public six days before the reading. | If a capture of the 2022-03-17 tweet or reel shows the ring, the "pre-order page" guess is unnecessary; a first capture after 2022-03-23 would leave the gap open. | 30 min, archive-only | unrun |
+| I2268-6 | The band's owed "final part" is a scheduled maker statement whose question list contains no cover question. | Monitor the channel (no contact, no posting): if it appears it will answer direction/biome/instrument questions and repeat at most the 2022 credit sentence; a sentence about the ring's content would be a new maker gloss. | 20 min a month, words only | unrun |
+| I2268-7 | The vols. 2–3 ring, credited to Hyötyläinen alone, is his own drawing over Teikari's design, so his other covers should show his constructive habits. | A shape-only look at two non-Noita sleeves he is credited for should either show a house device (a ringed frame) he reuses or show none; none would make "adaptation" closer to a re-drawing of one file. | 60 min, public images, shape-only, no counts | unrun |
+| I2268-8 | The database gap (duplicate vol.-1 records, no vol.-2 front image) leaves the Cover Art Archive timestamps as the only evidence of when each art file became public. | Item timestamps should put vols. 1 and 3 at or after release; a vol.-2 image later than 2020 would make the "volume I" inner-ring error a later edit, not a maker field. | 30 min, archive metadata only | unrun |
+| I2268-9 | The making-of credits are a recording sheet copied forward, with the cover line added only on the release. | If the 2019 video's credit list matches the release credit block line for line except the cover line, the block came from session credits and the art line is editorial. | 20 min, words only | unrun |
 
 ## Review of step 2265's ideas (this step)
 

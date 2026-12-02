@@ -94,3 +94,96 @@ the nine Bandcamp pages, the three YouTube pages, the Instagram reel, the four T
 wiki JSON, the Bluesky JSON, the two Reddit captures). Nothing was deleted; the scratch is far below the 1 GiB
 cleanup trigger, and the largest single file is the 1.7 MB YouTube page. No audio, game file, image or PDF was
 downloaded.
+
+---
+
+# Second sitting (2026-12-02 21:55:10 – 22:5x UTC)
+
+Lane 1 resumed after the first session ended early. No source listed in the note's first 26 rows was re-read except
+the credited re-reads the new material needed (S2268-32, -33, -37, -44). Session start `date -u` 21:55:10; reading
+until about 22:36; note, receipts, ledger, checks and commit from 22:36.
+
+## SESSION2_SOURCES.tsv — body, URL, fetched, HTTP, what was read
+
+| id | body | url | fetched (UTC) | http | read |
+|---|---|---|---|---|---|
+| S2268-27 | MusicBrainz release record, vol. 1 (Nolla Games) | https://musicbrainz.org/ws/2/release/34c315e7-63e4-40d1-9ab2-43a75ab5676d | 21:58 | 400 then 200 | title, date, label, packaging, relations, cover-art flags |
+| S2268-27 | MusicBrainz release records, vol. 2 / vol. 3 | /release/8a85bf81-…, /release/e962af27-… | 22:09 | 200 | same fields |
+| S2268-27 | MusicBrainz release list for the artist (17 entries) | https://musicbrainz.org/ws/2/release?query=artist:%22From%20Grotto%22 | 21:59 | 200 | ids, dates, labels |
+| S2268-28 | From Grotto YouTube channel | https://www.youtube.com/@fromgrotto/videos | 22:06 | 200 (1.3 MB) | tagline via `og:description`, upload list |
+| S2268-29 | From Grotto, "Recording The Noita Soundtrack (making of – 1/3)" | https://www.youtube.com/watch?v=1TmYvYkLZhE | 22:06 | 200 | description + 20 comments |
+| S2268-30 | From Grotto, "(making of – 2/3)" | https://www.youtube.com/watch?v=88-ecdOAvs8 | 22:06 | 200 | description + 20 comments |
+| S2268-31 | From Grotto, "Recording The Noita Soundtrack, Part 3 – in the making!" | https://www.youtube.com/watch?v=MOz3DIV0YYw | 22:05 | 200 | description + 20 comments + 1 reply |
+| S2268-32 | Nolla Games, "Noita OST Vol. I – Full A-side" (re-read) | https://www.youtube.com/watch?v=MoHI3A4v_Ag | 22:06 | 200 | description last line + 20 comments |
+| S2268-33 | Nolla Games, vol. III upload comments (re-read) | https://www.youtube.com/watch?v=VtBuRl7iN0c | 22:06 | 200 | 20 comments |
+| S2268-34 | From Grotto, "Wildfire" video | https://www.youtube.com/watch?v=Hj65JsqFsag | 22:16 | 200 | whole description |
+| S2268-35 | From Grotto, "I Remember Summer" | https://www.youtube.com/watch?v=YFwUKVI1RiM | 22:16 | 200 | whole description |
+| S2268-36 | From Grotto, "Shigir" official audio | https://www.youtube.com/watch?v=Xe_VSj3S58M | 22:16 | 200 | whole description |
+| S2268-37 | Bandcamp credit blocks, vols. 1–3 (re-read) | https://niilotakalainen.bandcamp.com/album/noita-official-soundtrack-vol-1 / -2 / -3 | 22:10–22:11 | 200 | credit block of each |
+| S2268-38 | Kaaoszine, "From Grotto julkaisi toisen sinkun tulevalta levyltä", 2022-11-20 | https://kaaoszine.fi/from-grotto-julkaisi-toisen-sinkun-tulevalta-levylta/ | 21:59 | 200 | whole Finnish news body |
+| S2268-39 | Tuonela, "REVIEW: From Grotto – Monuments of Our Time", 2023-08-20 | https://web.archive.org/web/2024/https://tuonelamagazine.com/review-from-grotto-monuments-of-our-time/ | 22:29 | 200 | whole review |
+| S2268-40 | From Grotto, "Recording the Noita Soundtrack – Trailer" | https://www.youtube.com/watch?v=PjQn7rpEWfQ | 22:31 | 200 | whole description |
+| S2268-41 | Nolla dev log | https://devlog.noitagame.com/ | 21:58 | 200 | ten visible posts |
+| S2268-42 | Hempuli's blog, Noita tag + Sept 2019 / June 2020 / March 2022 | https://www.hempuli.com/blog/index.php?rule=tags&ruleid=Noita (+ month pages) | 21:57 | 200 | four archives, keyword-screened |
+| S2268-43 | One Eye Media project index | https://oneeyemedia.fi/ | 22:03 | 200 | whole project list |
+| S2268-44 | r/Games Nolla AMA, 2019-09-21 (re-read) | https://web.archive.org/web/20200314091552id_/https://www.reddit.com/r/Games/comments/d7cqjz/… | 22:24 | 200 | whole page, keyword-screened |
+| S2268-45 | Instagram @fromgrotto profile + two handle probes | https://www.instagram.com/fromgrotto/ | 21:59–22:03 | 200 | public description field only |
+| S2268-46 | Noita Fandom, "Noita Official Soundtrack" (fork) | https://noita.fandom.com/api.php?action=parse&page=Noita_Official_Soundtrack&prop=wikitext | 22:21 | 200 | whole wikitext |
+| — | YouTube comment endpoints (`/youtubei/v1/next`) for the four threads and the Part 3 reply | (same videos) | 22:03–22:32 | 200 | top-level comments and the fetched reply continuations |
+
+## Refusals and blocked routes (dated, not sources)
+
+| route | time (UTC) | result |
+|---|---|---|
+| MusicBrainz `inc=relations` on a release | 21:58 | 400 "relations is not a valid inc parameter"; retried with the accepted parameters |
+| MusicBrainz artist url-rels (Albinö Rhino; From Grotto) | 22:28, 22:44 | connection reset / 503 |
+| wiki.gg API (canonical soundtrack page) | 22:21, 22:25 | 403 Cloudflare challenge |
+| downloads.khinsider.com search | 22:14 | 403 |
+| allmusic.com search; albumoftheyear.org search | 22:15 | 403, 403 |
+| levykauppax.fi search | 22:13 | 403 Cloudflare |
+| Internet Archive CDX API | 22:04 | 503 "Temporarily Offline" |
+| Wayback capture of @fromgrotto Instagram | 22:12 | 429 |
+| Wayback capture of facebook.com/fromgrotto (2023) | 22:31 | login wall (Vietnamese login shell) |
+| reddit.com search JSON | 22:14 | 403 |
+| Tuonela interview URL guesses (2023 album) | 22:33 | Wayback 404 |
+| Steam news query for 2019 | 22:23 | 200, no soundtrack post in the window |
+| DuckDuckGo HTML and Lite search | 21:55–22:00 | 200 for one query, 202 challenge afterwards; search pages not counted |
+| Bing search | 21:58 | 200 but the query was ignored; not counted |
+
+## SESSION2_QUOTES.tsv — passages used
+
+| item | quote |
+|---|---|
+| F2268-17 | vol. 1 credits: "Cover art by Arvi Teikari and Olli Harjola."; vols. 2–3 credits: "Cover art by Riku Hyötyläinen." |
+| F2268-17 | announcement copy: "Cover art by Riku Hyötyläinen based on artwork by Arvi Teikari." |
+| F2268-19 | 1/3, 2/3 descriptions: "Niilo Takalainen - guitar, music direction and mixing … Petri Majuri - Recording, Mixing and Mastering … From Grotto: https://www.facebook.com/fromgrotto/" |
+| F2268-20 | "Drop a comment, help us out. Give us a topic or ask something about the project, and we may answer your question in the final part of the making of Noita soundtrack." |
+| F2268-20 | viewer: "What kind of direction/instruction/material did Nolla give you? Notes, doodles, etc."; viewer: "obligatory question, is any of the music for noita related to the 'eyes' puzzle?"; reply by @blue_birb: "Almost definitely not lmfao" |
+| F2268-21 | "So uhm, a vinyl release some day?" (vol. I); "i just imagine the mastering for a vinyl press in 3 volumes of this epic soundtrack" (vol. III) |
+| F2268-22 | "Camera: Niilo Syväoja Emilia Kiiskinen Riku Hyötyläinen Edit: Roku Hyödytön"; "Edited by Riku Hyötyläinen"; "Cover photo by Riku Hyötyläinen" |
+| F2268-23 | @cotovoy, on the vol. III preview, "4 years ago (edited)", 18 likes: "Finally, there is no mistake in the number III on the album cover" |
+| F2268-23 | Kaaoszine: "From Grotto on helsinkiläinen psykerock -yhtye, joka on julkaissut uuden singlen 'The Unfolded Eye'." |
+| F2268-24 | MusicBrainz: packaging absent on all three; vol. 2 cover-art count 0; relations 0 |
+| F2268-25 | AMA keyword counts: album 0, cover art 0, soundtrack 1 (a fan's *Baba Is You* remark) |
+
+## Checkpoints and counts (second sitting)
+
+| time (UTC) | event |
+|---|---|
+| 21:55:10 | session start (`date -u`); note and receipts re-read |
+| 21:57–22:00 | MusicBrainz, the band's channel, Hempuli's archives, the dev log |
+| 22:03–22:11 | the three making-of videos, the two Nolla uploads, the credit blocks |
+| 22:13–22:22 | the blocked databases, the Fandom page, the band's video credits |
+| 22:24–22:33 | the AMA, the press checks, the trailers, the refusal routes |
+| 22:33–22:36 | the comment replies, the preview comments, the last refusals |
+| 22:45–23:0x | note, receipts, ledger, shortlist, budget check, research map, commit |
+
+**Counts.** Note totals after both sittings: 46 source rows (39 new bodies, 6 credited re-reads, 1 fork screen), 24
+information items, 9 unrun ideas; 16 dated refusals and blocked routes; 0 tests, 0 scripts, 0 fits, 0 glyphs counted
+or compared, 0 cover images opened.
+
+**Kept.** `RECEIPTS.md` only, plus the note. Fetched pages stay under ignored `generated/gather_2268/` (about 50 MB
+now: the YouTube watch pages dominate, 1.3–1.4 MB each; the comment JSONs are ~270 KB each; the folder is listed in
+`.gitignore` as of this sitting). The scratch is far below
+the 1 GiB cleanup trigger and is kept for the next sitting; nothing was deleted. No audio, game file, image or PDF was
+downloaded.
