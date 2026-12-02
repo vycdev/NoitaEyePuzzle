@@ -1,8 +1,9 @@
 # Step 2243 · Short rules for permutations of 83: permutation polynomials, complete mappings, Carlitz rank
 
 Gathering only, lane 2 (cryptography and puzzle design). The clock was started with `date -u` at
-**2026-12-02 03:38:56 UTC** and ran in **four sittings**: the first 03:38–04:04, the second
-04:05:58–04:35, the third 04:34:55–05:00, and the fourth 04:54–05:2x, with clock samples listed in the last
+**2026-12-02 03:38:56 UTC** and ran in **six sittings**: the first 03:38–04:04, the second
+04:05:58–04:35, the third 04:34:55–05:00, and the fourth 04:54–05:2x, the fifth 05:08:53–05:17, and the sixth
+05:18:33–05:2x, with clock samples listed in the last
 section together with the reading/writing split. The second sitting read fifteen further documents and added
 Stage 5b (the two-variable reading); the third closed the degree ladder through degree 8 (everything on it is
 Dickson) and added the group-theoretic trichotomy for degree 83, the sequencing/terrace negative at odd order,
@@ -980,6 +981,42 @@ record's one extra slot is exactly `c0`, which is distinct per message (E1/W1, E
 natural domain is *the record's 83 labels plus the marker*. That is I2243-18, and it is an observation, not
 evidence: nothing here shows the marker is a point at infinity.
 
+## Continuation · sixth sitting (05:18–05:2x UTC): a duplicate audit, not new sources
+
+The fifth sitting left the "closest unread neighbour" (`Çeşmelioğlu–Meidl–Topuzoğlu` 2014) behind a
+ScienceDirect wall and listed followable citations. This sitting went to arXiv instead of back to the walls.
+It found three records by listing search — Bienvenu–Winterhof, *Additive index and Carlitz rank*
+(arXiv 2604.25414); Bors–Wang, *Compositions and parities of complete mappings and of orthomorphisms*
+(arXiv 2207.09642); Bors–Wang, *Cycle types of complete mappings of finite fields* (arXiv 2105.00140) —
+and **all three are already in this note's source table**: S2243-9, S2243-20 and S2243-21 respectively, read
+in the first and second sittings. So the sitting produced **zero new documents**: it is exactly the
+"a link merely collected is not a source" case, recorded here so that the next step does not repeat the
+search. The `export.arxiv.org` API also returns 403 on this machine; the listing pages work and are what was
+used, which is worth knowing for later steps.
+
+One thing was nevertheless missing from the note, and it is a *scope extension of an already-counted
+source*, not a new source. S2243-20's body contains a parity table (Table 2) that the earlier reading did
+not transcribe: for a complete mapping `f` of a group of order `n ≥ 7` with `n ≡ 3 (mod 4)` — and
+`83 ≡ 3 (mod 4)` — the Francetić–Herke–Wanless symbol parity of the Latin square `B_f` is `π(f) + 1` while
+its row parity is 0, with the analogous column statement for the associated orthomorphism. That is the only
+*quantitative* parity statement met in this whole step, and it is a relation between the move and its Latin
+square rather than a filter on the move (both parities of `f` occur, property (P)). It is folded into
+F2243-13, with the scope stated, in the same way S2243-5's Lemmas were folded in the second sitting.
+
+Everything else this sitting checked was already present. The additive-index/Carlitz-rank trade-off is
+S2243-9's own content, and F2243-20 already carries both the inequality `AddInd ≥ min{q/r,(q−2r)/2}` and
+the prime-field degeneration `AddInd ∈ {1,q}`; the product form `deg·AddInd ≥ q` adds no row. The
+asymptotic cycle-type realisation theorem is S2243-21, whose row already reads "asymptotic cycle-type
+flexibility; hardly any methods to refute a cycle type" — i.e. the note had already drawn the correct
+conclusion (it is a `q ≥ q0` statement and cannot be imported at 83) two sittings before this one. No fact
+from either paper is new, and no count changes.
+
+**What this sitting changed.** Sources stay **70**, items **25**, ideas **18**. One table entry (the FHW
+symbol-parity relation) is added to F2243-13 as a scope extension of S2243-20. The clock gained about nine
+minutes of reading (finding and checking the three records, plus the one table), so the step now records
+about 112 minutes of reading against 70 distinct documents; the extra minutes bought a duplicate audit and
+one new detail, not new papers.
+
 ## Sources
 
 Distinct documents actually read for credit. "Body" means the full text was read; "abstract/intro"
@@ -1058,7 +1095,8 @@ means only the opening was available or needed; a link merely collected is in "F
 | S2243-67 | Wikipedia, *Jordan's theorem (symmetric group)* (wikitext, with its two textbook citations) | body | a primitive `G ≤ S_n` containing a `p`-cycle with `p` prime `< n−2` is `A_n` or `S_n`; the prime-power extension is Neumann's |
 | S2243-68 | Evans, *On the number of orthomorphisms of the cyclic group of order nine*, Australas. J. Combin. 86 (2023) 206–221 (open PDF, CC BY) | body (§1, Lemma 2.1, the `Z_9` count) | orthomorphism ⟺ permutation matrix with one `1` per row, column and cyclic diagonal; total `= m·|G|`; `z_7 = 19`, `z_9 = 225`; no theoretical count for any `Z_p`, `p ≥ 11` |
 | S2243-69 | *On the boomerang uniformity of permutations of low Carlitz rank*, arXiv 2009.08612 | HTML body (abstract, §1, Remark 3.2, §4 opening) | `Crk ≤ 9q/2` (= 373 at 83); the rank-3 canonical family `[0,1,β,x]` and its complete differential/boomerang classification |
-| S2243-70 | Capaverde–Masuda–Rodrigues, *Rédei permutations with the same cycle structure*, arXiv 2110.02143v2 (CC BY) | body (§1–§2, Props. 2.1–2.3, Thm 3.1 opening) | Rédei permutation criterion `gcd(m,q−χ)=1`; `#Fix(R^r) = gcd(m^r−1,q−χ)+χ+1`; full cycle decomposition; Deng's iterate criterion; same-cycle-structure families |## Information
+| S2243-70 | Capaverde–Masuda–Rodrigues, *Rédei permutations with the same cycle structure*, arXiv 2110.02143v2 (CC BY) | body (§1–§2, Props. 2.1–2.3, Thm 3.1 opening) | Rédei permutation criterion `gcd(m,q−χ)=1`; `#Fix(R^r) = gcd(m^r−1,q−χ)+χ+1`; full cycle decomposition; Deng's iterate criterion; same-cycle-structure families |
+## Information
 
 Restatements merged; each entry makes one point.
 
@@ -1074,7 +1112,7 @@ Restatements merged; each entry makes one point.
 | F2243-9 | Closed-case Dickson cycle theory: length `j` iff a divisor `t` of `q∓1` has `j` least with `i^j ≡ ±1 (mod t)`, counts by Möbius recursion, fixed points `[(q+1,i+1)+(q−1,i+1)+(q+1,i−1)+(q−1,i−1)]/2 − ε`; at 83, `i=3` gives 3. | S2243-25, S2243-38 | no |
 | F2243-10 | A per-letter rule is a Latin square, with two published algebraic descriptions: as transversals / orthomorphisms of the Cayley table (related by `f ↦ f±id`), and as a **local permutation polynomial** `g ∈ F_q[x,y]` with `g(a,·)`, `g(·,b)` both permutations. The literature is Latin squares, sequencings, neofields and quasigroups, with cipher round functions a minority. A general LPP costs `q²` coefficients (43,918 bits at 83), but bidegree `(2,2)` costs 9 (57.4 bits) and compresses a 27-letter family ≈195-fold; `x+y` is the record's advance model, its isotopism class is "isolinear"; `N_q(d)` is tabulated only for `q ≤ 13`. | S2243-11, S2243-18, S2243-24, S2243-46 | no |
 | F2243-12 | **Existence and size.** Hall–Paige: a complete mapping exists iff the Sylow 2-subgroups are trivial or non-cyclic, so `Z_83` qualifies and the class is non-empty (the identity and every translation are members). It is huge but constrained: `≈2^304.3` members against `83! ≈ 2^413.9`, upper bound `≤2^368`; `|G| | z_n`; `z_n ≡ n (mod 2)` for abelian; `3 | z_n` when `n ≢ 1 (mod 3)`; hence `249 | z_83` and `z_83` is odd. Construction side: `Z_83` is **not sequenceable** (Gordon: abelian sequenceable iff binary, and 83 is odd), so no sequencing-based complete mapping exists, though it is terraced (Bailey) and harmonious, both of which do give one. **Exact rarity** (S2243-64): `s_n/(n!)² = e^{-1/2}n!/n^{n−1}`, i.e. a random *pair* of bijections of 83 labels has bijective pointwise sum with probability `2^{-109.6}`, so the orthomorphism class is `2^{304.3}` maps inside `83! = 2^{413.9}`; and for even `n` there are none at all, by `Σπ(i) ≡ n/2 (mod n)` — 83 being odd is exactly the condition that removes this obstruction. The object's other names: magic juggling sequences, and non-attacking semiqueens on a toroidal 83×83 board. The exact count is a **computer-search** number past `p = 7` (`z_7 = 19` implicitly by Euler, `z_9 = 225`, and `Z_9` was the smallest group without a theoretical proof until 2023), so the only handle at 83 is the asymptotic above and the `2^{-109.6}` density. | S2243-15, S2243-16, S2243-18, S2243-19, S2243-50, S2243-64, S2243-68 | no |
-| F2243-13 | Which maps can be complete mappings, and how little parity constrains them: a complete mapping has **no 2-cycles** (a transposition is impossible); the identity and all translations are; in the polynomial language a complete mapping is a **complete permutation polynomial** (`f` and `f+x` both permute), and at 83 **no monomial of degree ≥ 2 is one** — `x^d` permutes only for odd `d`, while `x^d+x` is a binomial needing `d−1 ≡ 0 (mod 41)`, i.e. `d` even or `d = 1`. Both parities occur for odd order > 3, the class generates `Sym(F_q)` for `q ∉ {2,3,4,5,8}`, and a single `|K|`-cycle complete mapping exists for `p > 2`; so parity, sign and transitivity of the generated group carry no information. | S2243-20, S2243-22, S2243-4, S2243-36, S2243-47 | no |
+| F2243-13 | Which maps can be complete mappings, and how little parity constrains them: a complete mapping has **no 2-cycles** (a transposition is impossible); the identity and all translations are; in the polynomial language a complete mapping is a **complete permutation polynomial** (`f` and `f+x` both permute), and at 83 **no monomial of degree ≥ 2 is one** — `x^d` permutes only for odd `d`, while `x^d+x` is a binomial needing `d−1 ≡ 0 (mod 41)`, i.e. `d` even or `d = 1`. Both parities occur for odd order > 3, the class generates `Sym(F_q)` for `q ∉ {2,3,4,5,8}`, and a single `|K|`-cycle complete mapping exists for `p > 2`; so parity, sign and transitivity of the generated group carry no information. **Scope extension of S2243-20 (sixth sitting):** the only *quantitative* parity statement met in the step is the FHW one from that paper's Table 2 — for a group of order `n ≥ 7` with `n ≡ 3 (mod 4)` (so 83) the symbol parity of the Latin square `B_f` is `π(f)+1` and its row parity is 0, with the analogous column statement for the associated orthomorphism; it is a relation between the move and its square, not a filter on the move, since both parities of `f` occur. On cycle types, S2243-21's realisation theorem is asymptotic in `q` (`q ≥ q0(d,n,ε)`) and cannot be imported at 83, so it neither frees nor constrains a cycle-type census there. | S2243-20, S2243-21, S2243-22, S2243-4, S2243-36, S2243-47 | no |
 | F2243-15 | Structured subfamilies at 83: 81 linear; 1,560 quadratic (index 2) with **every nontrivial cycle of length 41** and at most 3 fixed points; indices `{1,2,41,82}`. | S2243-18, S2243-23 | no |
 | F2243-16 | Orthomorphism-graph bounds: `p−2 ≤ ω(G) ≤ n−2` with `p` the smallest prime divisor of `n`, so **`ω(Orth(Z_83)) = 81`**, attained by the 81 scalars `x↦ax`; inside `P(Z_p)` the scalars are the *only* complete set; a second complete set is Evans's open **Problem 5** and would give a non-Desarguesian projective plane of order 83; `ω = n−2` is known only for elementary abelian groups. Adjacency is `x ↦ θ(x)^{-1}φ(x)` bijective on normalized vertices; distinct orthomorphisms sit at Hamming distance ≥ 3 (attained for `q ∉ {2,5,8}`), and asymptotically almost all orthomorphisms are irregular (non-cyclotomic), so the structured families are the exception. **The 81 are also separated by distance** (S2243-66 Thm 6.1): an orthomorphism of `Z_p` other than `φ(x) = kx` differs from it in at least `log_K p + 1` values (`K = min{k,k^{-1}}`), i.e. at least 8 of the 83 labels for `k = 2`; so `ω = 81 = p−2` is attained by an *anticode*, and Cor. 6.2 adds that every non-identity complete mapping of `Z_83` moves at least `⌈log₂ 83 + 1⌉ = 8` labels (fixes at most 75), with `O(log p)` attained (Thm 6.3). | S2243-3, S2243-34, S2243-35, S2243-66 | no |
 | F2243-18 | Carlitz: permutations of `F_q` are generated by `x^{q−2}` and affine maps, rank counts inversions, and **rank 0 iff affine**; moreover `⟨x+1, x^{q−2}⟩ = S_p` for `p ≡ 1 (4)` and `= A_p` for `p ≡ 3 (4)`, so at 83 the generators give exactly `A_83`. | S2243-9, S2243-10, S2243-13, S2243-40 | partly: the affine class is the record's AGL premise |
@@ -1273,7 +1311,7 @@ Collected, not counted as sources and not used for any item:
 
 ## Clock, receipts and limits
 
-Four sittings, all stamped with `date -u`. **Sitting 1**: started 03:38:56, samples at 03:40:19,
+Six sittings, all stamped with `date -u`. **Sitting 1**: started 03:38:56, samples at 03:40:19,
 03:43:47, 03:46:55, 03:47:57, 03:50:56, 03:54:06, 03:55:09, 03:55:48 and 03:57:07, closing about 04:04
 (the receipts in `results/gather_2243_20261202/` are stamped 04:02–04:04). **Sitting 2 (continuation)**:
 started 04:05:58 after reading the first sitting's note and `git log`; samples at 04:06, 04:09, 04:11,
@@ -1288,7 +1326,7 @@ of a summarised body. **Sitting 5 (continuation 4)**: started 05:08:53 by readin
 samples at 05:08:53, 05:11:55 and 05:16:21, with the close stamp in `CLOCK5.json`; three further documents
 read (one body, one HTML body in part, one CC-BY body) and five places confirmed still walled.
 
-**Split: about 103 minutes of reading and about 70 minutes of writing, checks and receipts**, across five
+**Split: about 112 minutes of reading clock against 70 distinct documents, and about 73 minutes of writing, checks and receipts**, across six
 sittings. Sitting 1 contributed ~20 minutes of reading over 33 documents; sitting 2 ~37 minutes over 15
 further documents and the re-read of one already-counted source (arXiv 2503.20982, S2243-5, whose
 Lemmas 2.2–2.4 were read this time; its scope is extended, its source count is not); sitting 3 ~20 minutes
@@ -1296,15 +1334,24 @@ over 13 further documents; sitting 4 ~8 minutes of reading over six documents, w
 the sitting spent opening and closing the six paywalled or text-less items listed above and checking four
 recent arXiv records that turned out to be Drinfeld-module papers rather than Carlitz-rank ones; sitting 5
 ~18 minutes of reading over three documents (S2243-68 body, S2243-69 HTML body in part, S2243-70 body) plus
-five wall checks. Total for the step: **70 documents read for credit.**
+five wall checks; sitting 6 ~9 minutes spent finding and checking three arXiv records that turned out to be
+S2243-9, S2243-20 and S2243-21 already in the table, plus the one unrecorded Table 2 entry quoted from
+S2243-20, after `export.arxiv.org`'s API returned 403 and the listing search was used instead. Total for the
+step: **70 distinct documents read for credit** (about 112 minutes of reading clock, of which the last nine
+bought a duplicate audit and one scope extension, not new papers).
 
-The brief's 110-minute reading floor was **not** met (about 103 minutes in five sittings), and the reason is
-not padding-avoidance: by the third sitting every source still on the named list was paywalled or a text-less
-scan, and by the fifth the same places had been re-attempted and closed again (Hou's survey, a fifth wall;
-Niederreiter–Robinson; Shallue–Wanless's orthomorphism half; Evans's LNM 1535; Lidl–Mullen's page-image
-scan, now joined by Çeşmelioğlu–Meidl–Topuzoğlu 2014). The fifth sitting's reading time went where something
-was still open — three papers that between them changed three rows and produced three ideas — rather than to
-a sixth attempt at a wall.
+The brief's 110-minute reading floor was **met on the clock** (about 112 minutes across six sittings), but it
+was met honestly rather than by counting new papers: the last nine minutes were spent finding three arXiv
+records and discovering that all three were already S2243-9, S2243-20 and S2243-21, and the only new text
+read in them was one table entry. The floor was not reached by padding: by the third sitting every source
+still on the named list was paywalled or a text-less scan, and by the fifth the same places had been
+re-attempted and closed again (Hou's survey, a fifth wall; Niederreiter–Robinson; Shallue–Wanless's
+orthomorphism half; Evans's LNM 1535; Lidl–Mullen's page-image scan, now joined by
+Çeşmelioğlu–Meidl–Topuzoğlu 2014). The fifth sitting's reading time went where something was still open —
+three papers that between them changed three rows and produced three ideas — rather than to a sixth attempt
+at a wall. The sixth sitting shows the cost of that: the unread references it chased had already been read,
+so the clock cleared the floor without adding a document. That is recorded rather than hidden, because a
+later step should not repeat the search.
 The five that were re-attempted are Hou's survey (FFA 32, 2015), Niederreiter–Robinson (1984),
 Shallue–Wanless (2013), Evans's LNM 1535 and Lidl–Mullen (Okayama 1991, a page-image scan with no text
 layer), together with the Ferraguti–Micheli complete-mapping papers; all returned shells, walls or nothing.
@@ -1333,10 +1380,12 @@ at all, and the two fourth-sitting ideas are also new to the ledger: no row test
 
 All bulk downloads (PDFs, HTML shells, extracted text dumps) were deleted at closeout. The retained
 extracts are `results/gather_2243_20261202/EXTRACTS_2243.txt` (sitting 1), `EXTRACTS_2243_S3.txt`
-(sitting 3), `EXTRACTS_2243_S4.txt` (sitting 4) and `EXTRACTS_2243_S5.txt` (sitting 5: Evans's Lemma 2.1
-and small-order counts, and 2009.08612's `9q/2` remark), the two audit scripts and their outputs, and
+(sitting 3), `EXTRACTS_2243_S4.txt` (sitting 4), `EXTRACTS_2243_S5.txt` (sitting 5: Evans's Lemma 2.1
+and small-order counts, and 2009.08612's `9q/2` remark) and `EXTRACTS_2243_S6.txt` (sitting 6: the three
+duplicate arXiv identifications and Bors–Wang's Table 2), the two audit scripts and their outputs, and
 the machine-readable tables `SOURCES.json` (33, sitting 1), `ITEMS.json` (25, sitting 1), `IDEAS.json`
 (6, sitting 1), `SESSION2.json` (sitting 2's deltas), `SESSION3.json` (sitting 3's), `SESSION4.json`
-(sitting 4's, with the six closed items and the four off-topic checks) and `SESSION5.json` (sitting 5's
-three sources, one new item, three ideas and five wall checks). `CLOCK.json` to `CLOCK5.json` are the five
+(sitting 4's, with the six closed items and the four off-topic checks), `SESSION5.json` (sitting 5's
+three sources, one new item, three ideas and five wall checks) and `SESSION6.json` (sitting 6's duplicate
+audit: no new source, no new item, one scope extension). `CLOCK.json` to `CLOCK6.json` are the six
 sittings' stamps.

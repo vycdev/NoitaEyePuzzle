@@ -1,0 +1,18 @@
+Step 2243, sitting 6 extracts (2026-12-02 05:18-05:2x UTC). Duplicate audit; no new source.
+All three records below are already in GATHER_2243.md's source table.
+
+arXiv 2604.25414 = S2243-9 (Bienvenu-Winterhof, Additive index and Carlitz rank)
+arXiv 2207.09642 = S2243-20 (Bors-Wang, Compositions and parities ...)
+arXiv 2105.00140 = S2243-21 (Bors-Wang, Cycle types of complete mappings ...)
+
+Only text not already recorded, from S2243-20 Table 2 (FHW parity types), |G| >= 7 and |G| = 3 mod 4:
+  pi_FHW(A)   = (0, 0, 1)
+  pi_FHW(B_f) = (0, pi(f~), pi(f~)+1)
+  pi_FHW(C_f) = (0, pi(f),  pi(f)+1)
+and for |G| = 1 mod 4: pi_FHW(B_f) = (0, pi(f~), pi(f~)), pi_FHW(C_f) = (0, pi(f), pi(f)).
+At n = 83 (3 mod 4) the symbol parity of B_f is pi(f)+1 and the row parity is 0.
+
+Already-in-note facts re-confirmed while checking (not new):
+- S2243-9/F2243-20: Crk(f)=r>0 => AddInd(f) >= min{q/r,(q-2r)/2}; AddInd=q for rank 1, q>4;
+  deg(f)*AddInd(f) >= q when AddInd>1. At prime q, AddInd in {1,q}, so the product form is trivial.
+- S2243-21/F2243-13: asymptotic cycle-type realisation, q >= q0(d,n,eps); not importable at 83.

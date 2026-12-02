@@ -1,6 +1,6 @@
 # lane 2 pending rows — step 2243 (gathering: short rules for permutations of 83)
 
-Folded by lane 1 into `notes/IDEAS.md`. Do not edit lane-1 files from here. Four sittings; the second
+Folded by lane 1 into `notes/IDEAS.md`. Do not edit lane-1 files from here. Six sittings; the second
 read fifteen further documents and added the two-variable (Latin-square) axis, the third closed the degree
 ladder at degree 8, added the prime-degree group trichotomy, the sequencing negative and the Rédei family,
 and moved the orthomorphism degree floor to `[9, 42]`; the fourth opened the three places where a short
@@ -9,7 +9,7 @@ empty at 83; the degree of the difference of two permutation polynomials, which 
 rank by the other's simplicity; R-sequenceability) and added Jordan's short-cycle theorem to the group
 frame. A fifth sitting added the matrix/diagonal form of the per-letter condition, the universal Carlitz-rank
 ceiling with the fully classified rank-3 rung, and the Rédei same-cycle-structure criterion with its iterate
-fixed-point ladder. Final counts: 70 sources, 25 items, 18 ideas.
+fixed-point ladder. A sixth sitting was a duplicate audit: three arXiv records it found were already S2243-9, S2243-20 and S2243-21, so it added no document and no item, only the FHW symbol-parity relation (Table 2 of S2243-20) as a scope extension of F2243-13. Final counts: 70 sources, 25 items, 18 ideas.
 
 ## Two-sentence summary (plain English)
 
@@ -31,7 +31,7 @@ coefficients against 11,175 bits for naming 27 arbitrary moves.
 
 | Tier | Idea | Hypothesis / expected observation | Test | Result |
 |---|---|---|---|---|
-| gather | 2243-ALG83 | Permutations of `F_83` with short algebraic descriptions (degree, monomial, linearised, Dickson, complete mapping, Carlitz rank, local permutation polynomial) have forced cycle types, fixed-point counts, cycle-length bounds and commutation behaviour; these decide which "simple rule" stories survive the record's noncommutation facts. | Reading only: 48 source rows, 25 information items, 11 unrun ideas, two five-line arithmetic audits of a published claim at `q = 5, 7`. No solver, no glyph count, no fit. | READING COMPLETE: no test; rank 0/1 are already the record's AFFINE17/PROJECTIVE13; the only surviving class is low-bidegree LPP; a complete mapping of `F_83` is either ≥44-points affine or has rank ≥41, and its polynomial degree is either affine or ≥9. |
+| gather | 2243-ALG83 | Permutations of `F_83` with short algebraic descriptions (degree, monomial, linearised, Dickson, complete mapping, Carlitz rank, local permutation polynomial) have forced cycle types, fixed-point counts, cycle-length bounds and commutation behaviour; these decide which "simple rule" stories survive the record's noncommutation facts. | Reading only: 70 source rows, 25 information items, 18 ideas (none run), two five-line arithmetic audits of a published claim at `q = 5, 7`. No solver, no glyph count, no fit. | READING COMPLETE: no test; rank 0/1 are already the record's AFFINE17/PROJECTIVE13; the only surviving class is low-bidegree LPP; a complete mapping of `F_83` is either ≥44-points affine or has rank ≥41, and its polynomial degree is either affine or ≥9. |
 | 1 | 2243-GROUPAUDIT | The eighteen certified relabellings are explicit maps of 83 labels, so the group they generate is computable exactly. By the trichotomy for transitive groups of prime degree it can only be intransitive, one of `C_83`, `C_83⋊C_2`, `C_83⋊C_41`, `C_83⋊C_82`, or `A_83`/`S_83`. | Schreier–Sims on the certified maps; report orbit partition, group order, solvability, and whether the group reproduces the 44·41 failed-square structure. | UNRUN (proposed, 60–90 min, no naming) — the cheapest decisive test this corner produces |
 | 1 | 2243-MONOPART | A monomial (`x^d`) rule forces the three labels `{0,1,−1}` to be fixed by every move and the other 80 to split into two 40-blocks (elements of order 41 and of order 82). Search all 91,881 triples of common fixed labels, then ask whether the 80-part splits into two 40-blocks every map respects. | Finite exact check over the certified partial maps. | UNRUN (proposed, 45–75 min, no solver) — a null result kills every monomial rule and the whole Legendre-binomial corner |
 | 1 | 2243-FIXCENSUS | A naming-free census of the labels fixed by *all* certified relabellings separates the algebraic families: monomials force 3 (`{0,±1}`), every permuting Dickson map forces 1 (`{0}`), zero-constant-term polynomials at least 1, translations 0, random ≈0. | Intersection of fixed-label sets over all eighteen window relabellings, on the labels where each map is defined; per-word counts over `NONABELIAN1058` and `COMMTRIM1761` as a secondary. | UNRUN (proposed, 60–90 min) — the cheapest test that can still kill the last single-variable family |
