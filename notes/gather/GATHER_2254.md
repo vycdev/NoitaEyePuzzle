@@ -10,7 +10,7 @@ written outside this repository.
 12:23:57, 12:24:54, 12:26:32, 12:27:55, 12:29:03 and 12:30:02 (first continuation), then
 12:32:23, 12:39:42, 12:44:42 and 12:45:50 (second continuation). The stage boundaries below are
 **bracketed between those samples**, not sampled at each stage. Measured awake span start→last
-reading sample: **72 minutes** — 37 in the first session, 19 in the first continuation, 16 in the
+reading sample: **69 minutes** — 37 in the first session, 19 in the first continuation, 13 in the
 second; writing and checking then ran from 12:46 to the commit, reported in the receipt.
 
 Scope: community-made video and audio only. Developer streams, interviews and the official
@@ -190,7 +190,7 @@ All unrun. Each names its prediction and cost; none was started. Costs are estim
 ## Limits
 
 - **The 120-minute reading floor was not met, nor was the 110-minute continuation floor: reading ran
-  11:33:39–12:45:50Z, 72 minutes measured (37 + 19 + 16 across three sessions).** The blocker is
+  11:33:39–12:45:50Z, 69 minutes measured (37 + 19 + 13 across three sessions).** The blocker is
   external and named: YouTube refused every transcript request from 11:52Z and was still refusing at
   12:33Z (IP block, then `UNPLAYABLE`, then `429` on a signed URL that the same client had just been
   issued), so the in-scope bodies that remained were exactly those refused videos. What could still
