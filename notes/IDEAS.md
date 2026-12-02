@@ -47,7 +47,11 @@ not content, and the sequel never appeared in the following months. A March 2013
 move in Harjola's own words: he "wouldn't say exactly but he did tell me there is a narrative that will slowly
 explain things". That is exactly the shape of the 2021 eye answer, seven years earlier, so confirm-and-decline is
 company style rather than a response to this puzzle, and a refusal in the Noita record carries less information
-than it would otherwise. The Aalto lecture index was also read: in eight seasons it lists exactly two
+than it would otherwise. The promised sequel appeared in June 2015, and it states the policy in the negative:
+they chose not to put "a text at the end of the game which explained everything in detail", and on the story's
+holes "our policy was to refrain from explaining any of that and hope people would suspend their disbelief". That
+is the clearest maker rationale on record for shipping a hidden meaning unexplained, and it predates Noita by
+five years. The Aalto lecture index was also read: in eight seasons it lists exactly two
 Nolla-maker lectures, 2014-15 and 2019-12-09, and the 2023-25 programmes add none.
 
 | ID | Hypothesis | Prediction for the published structure | Rough cost | Status |
@@ -68,6 +72,7 @@ Nolla-maker lectures, 2014-15 and 2019-12-09, and the 2023-25 programmes add non
 | I2238-14 | F2238-31's rationale — the open world exists partly to "allow us a lot of space to hide things" — ties hidden content to the world, not to the panels' alphabet. | The panel set should sit in world cells the generator already produces (ordinary biome kinds, reachable without a special key), so a placement audit should match the other secret objects' cell kinds and the first appearance should fall in the biome/open-world build window; a bespoke hand-placed room type would refute it. | 2 h, index work over placement records already read | unrun |
 | I2238-15 | These makers withhold *explanation* as well as content: Harjola delayed a postmortem so it would not colour first experiences (F2238-39) and confirmed a story existed without saying what it was (F2238-40). | If that policy governs the eyes, a maker explanation would appear only after the makers judged discovery complete, not when asked. Test: for each Noita mechanic the makers have explained publicly, measure the lag from its discovery to its explanation; if every explanation is post-discovery, the same timing should be expected for any future eye explanation, and no maker sentence about the panels should exist before a public solve. A dated maker statement explaining them before any community reading would refute it. | 1.5 h, index work only | unrun |
 | I2238-16 | The studio treats non-disclosure as a genre property ("it's very much that sort of game", F2238-38), so if the panels carry authored meaning the meaning would be documented nowhere outside the build. | Predicts the absence of any maker-side design document, patch note or interview naming the panels' content, and that every route to the meaning is inside the game. A surviving maker note, art-file caption or interview describing the panels' content would refute it. Glyph prediction: the alphabet must be self-contained in the build, with no external key table. | 1 h, index work; any shipped-file check needs owner approval | unrun |
+| I2238-17 | The studio's stated policy is to leave meaning unexplained (F2238-42: they chose no "text at the end of the game which explained everything in detail"), so a solved panel set would have no in-game legend or confirmation to check against. | Predicts that no shipped text, menu, item or cutscene supplies a glyph-to-letter table or a decoded reading, so the only validation available is the recovered text being readable, plus exact re-encryption. A found legend, or an in-game event that prints the panels' meaning, would refute it. Prediction about the panels: their alphabet must be reconstructable from the panels' own statistics or from an external public key, not from an in-game gloss. | 1 h, index work; shipped-file checks need the owner's approval | unrun |
 
 <!-- End folded step2238 -->
 

@@ -156,3 +156,8 @@ Corrections kept on purpose (fifth sitting):
 
 Reading span (fifth sitting): 02:23:40 → 02:47 by `date -u`, about 25 minutes of wall clock, ~18 reading.
 Whole step: 00:54:22 → 02:47 ≈ **112 minutes**, 85–90 reading; the 120-minute floor is short by about 8.
+
+Late correction in the fifth sitting: a search for the Dev Diary Part 2 surfaced the **"What Went Wrong" post
+itself** (2015-06-14), i.e. the sequel the note had recorded as never published. F2238-39 was corrected in place
+(retaining the 2013-archive negative as a dated observation, now with its explanation) and F2238-42 added for the
+post's obscurity passages, which state the studio's no-explanation policy outright. Count moved 41 → 42 items.
