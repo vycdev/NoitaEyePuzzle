@@ -1,17 +1,20 @@
-Clock: start `date -u` 2026-12-01 23:23:41 UTC. The step ran in five sittings: the first committed this
+Clock: start `date -u` 2026-12-01 23:23:41 UTC. The step ran in six sittings: the first committed this
 note at about 00:03 UTC (39 minutes in, roughly 30 of them reading), the second read new sources to 00:26
-UTC, the third read to 00:45 UTC, the fourth read two further sources to 00:56 UTC, and the fifth — a
-continuation brief that fixed the 110-minute mark — read three further sources from 00:57 to 01:04 UTC.
-Total measured wall clock for the step at the close of the fifth sitting's reading: **100 minutes**, ten
-short of the 110-minute mark; the note edits, receipts, checks and commit that follow run the step's wall
-clock past both that mark and the original brief's 120-minute floor, and the reading itself stops where
-the elapsed clock says to. Every item named in the brief was attempted, and the remaining candidates
+UTC, the third read to 00:45 UTC, the fourth read two further sources to 00:56 UTC, the fifth — a
+continuation brief that fixed the 110-minute mark — read three further sources from 00:57 to 01:04 UTC,
+and the sixth read two further sources from 01:06 to 01:13 UTC, which is the 110-minute mark itself
+(23:23:41 → 01:13). Total measured wall clock for the step at the close of the sixth sitting's reading:
+**110 minutes**; the note edits, receipts, checks and commit that follow run the step's wall clock past
+the original brief's 120-minute floor, and the reading stops where the elapsed clock says to. Every item
+named in the brief was attempted, and the remaining candidates
 either duplicated an item already counted or returned a dated negative (Harvard Stat 110's 403,
 `immink.com`'s stub, the CMRR chapter text layer, the Cassuto PDF hosts, Project Euclid's bot wall, the
-arXiv metadata API's 403, arXiv's author listing 404). What stopped the reading was saturation, not
-refusal: by the last two sittings every new source either restated a counted item or supplied a claim
-this note already had in a stronger form. The information-item count stands at 71 over the suggested 25,
-each extra separately new (74 sources), and the last one, F2237-71, is a named object rather than a
+arXiv metadata API's 403, arXiv's author listing 404, the AMS Bulletin's 403). What stopped the reading
+was saturation, not
+refusal: by the last three sittings every new source either restated a counted item or supplied a claim
+this note already had in a stronger form. The information-item count stands at 74 over the suggested 25,
+each extra separately new (76 sources), and the last of the earlier ones, F2237-71, is a named object
+rather than a
 formula because its equation text layer was unusable. The unread
 
 **Continuation.** A second sitting resumed the step at 00:03 UTC on 2026-12-02 and read new sources to
@@ -59,6 +62,25 @@ said the two recorded facts cannot be *tested* with a block table at this size, 
 83 labels from 1,027 glyphs is biased low by 0.058 bits (0.9%), and the conditional entropy given one
 previous glyph by 4.88 bits against a total of 6.36, so the one estimator I2237-5 proposed would be reading
 its own bias. That is a correction to an idea in this note, not a new measurement.
+
+**Sixth sitting (2026-12-02, 01:06–01:13 UTC).** The step resumed a last time, read new sources until the
+brief's 110-minute mark, and took the one corner of this literature the lane had never opened: what a
+*uniform permutation* looks like in its own statistics — which is what one whole without-replacement block
+of 83 labels is — and whether those statistics can separate it from an independent draw. Two sources were
+read, neither in the note before: Stanley's *Enumerative Combinatorics* volume 1, §1.4, for descents,
+Eulerian numbers and alternating permutations (S2237-75), and Baik–Deift–Johansson for the longest
+increasing subsequence of a uniform permutation (S2237-76). The reading returns a *negative* result rather
+than a mechanism, and it is the useful kind: every statistic built from the *relative order* of the labels
+— descent counts, Eulerian frequencies, alternating patterns, longest increasing subsequence — has the
+same distribution under a block draw as under an independent draw, because the relative order of
+independent continuous draws is itself a uniform permutation. So the permutation literature prices the
+block draw's order statistics exactly (`E[des] = (d−1)/2 = 41` at d = 83, by the reversal symmetry
+Stanley states; `E[l_N] = 2√83 − 3.70 ≈ 14.5` with sd ≈ 1.9, by BDJ's centring) and simultaneously shows
+that none of them is evidence about the generator. That removes a candidate separator instead of adding
+one, and it also caps I2237-15: a sliding 83-window of distinct labels is a permutation *by construction*
+under any no-repeat rule, so its "permutation-ness" carries no information beyond its occurrence rate.
+The one new idea, I2237-20, therefore uses an order-based statistic only as a check on a *declared* label
+order, where a designed zigzag or terrace is visible and a block draw is not.
 
 The question is narrower than "what cipher made the eyes". It is: what do published results say about
 the symbol statistics of drawing from a fixed population of 83 labels without replacement, and what do
@@ -188,6 +210,8 @@ Fifth sitting:
 | S2237-72 | W. A. Gale and G. Sampson, "Good–Turing frequency estimation without tears", *J. Quantitative Linguistics* 2 (1995) 217–237 (author's PDF) | the definitions of `Po` and `r*`, the `E(n_r)` expression, the `Po ≈ n1/N` estimate, the prosody worked example, the two stated limitations | N sample tokens, n_r types seen exactly r times, prosody example N = 30,902, n1 = 120 |
 | S2237-73 | V. Q. Vu, B. Yu and R. E. Kass, "Coverage Adjusted Entropy Estimation", Berkeley tech report 727 / *Statistics in Medicine* (2007) | the plugin (MLE) entropy estimator, Basharin's and Miller's bias formula (4), the "no unbiased estimate" remark, the coverage-adjusted estimator and its rates | m distinct words, n observations; rate O_P(1/log n); q-th log-moment class |
 | S2237-74 | A. Chao, N. J. Gotelli, T. C. Hsu, E. L. Sander, K. H. Ma, R. K. Colwell, A. M. Ellison, "Rarefaction and extrapolation with Hill numbers", *Ecological Monographs* 84 (2014) 45–67 | the definition of the rarefaction/interpolation curve, the abundance and incidence models, the `S_obs`/`f_k` notation, the sample-coverage definition, the interpolation-versus-extrapolation split, the Hurlbert–Tipper attribution; equations not quotable (see the limits) | reference sample of n individuals, S species with abundances N_i, subsample size m, Hill order q, coverage C(m) |
+| S2237-75 | R. P. Stanley, *Enumerative Combinatorics*, vol. 1, 2nd ed. (author's draft, MIT), §1.4 "Descents" | the descent/ascent definition and descent set, Prop. 1.4.1 (`α(S)` as a multinomial), the Eulerian numbers with the table to d = 8, the reversal symmetry, the alternating/reverse-alternating definitions with Euler numbers, Prop. 1.4.5 (the Eulerian EGF) | permutations of [d]; descent set `D(w) ⊆ [d−1]`; the alphabet order 1 < 2 < … < d |
+| S2237-76 | J. Baik, P. Deift, K. Johansson, "On the distribution of the length of the longest increasing subsequence of random permutations", arXiv:math/9810105v2 (1999) | the `l_N` definition and RSK remark, the Erdős–Szekeres bound, Ulam's problem, the Tracy–Widom limit with centring `2√N` and scale `N^{1/6}`, the constants `c0 ≈ 0.8132` and `c1 ≈ −1.7711` | uniform permutations of `N`; `l_N` = longest increasing subsequence; `N → ∞` |
 
 ## Information items
 
@@ -265,8 +289,11 @@ Fifth sitting:
 | F2237-71 | The *rarefaction* (interpolation) curve is the "expected species richness" in "a sample of ﬁnite size m drawn at random from the entire assemblage", plotted against m; it is attributed to Hurlbert (1971) and Tipper (1979) and is described as the classical "species accumulation curve", with `n = Σ_k k f_k`, `S_obs = Σ_k f_k` and the model written as a multinomial over the `S` species with relative abundances `p_i = N_i/N`. The paper also splits interpolation (`m < n`) from extrapolation (`m > n`) and defines sample completeness `C(m)` as the second axis of the same curve, with the note that for species richness and expected sample completeness "these two approaches give identical formulas". | S2237-74 | n reference individuals, S species, abundances N_i, subsample size m; Hill order q (q=0 is richness) |
 | F2237-62 | Immink and Cai "associated q-ary sequences satisfying the MHR constraint with m = k+1 to k-constrained q-ary sequences in which nonzero symbols are separated by a run of zero symbols of length 0 to k, and they determined the information capacity of the q-ary k-constrained system"; the survey also records, for the no-runlength constraint, the maximum size of a single error-detecting code "i.e., with minimum distance two, with a specified GC-weight". | S2237-64 | q-ary alphabet; MHR m = k+1; k-constrained sequences; GC-weight w. |
 | F2237-60 | A constant-composition code is a subset of `V_{w_0…w_{q−1}}`, "the set of n-tuples over Z_q of the fixed composition [w_0,…,w_{q−1}]", i.e. tuples in which "the number of 0's, 1's, …, (q−1)'s … is given by w_0, w_1, …, w_{q−1}", with `n = w_0 + … + w_{q−1}`; its size bound is written `A_q(n, d, [w_0,…,w_{q−1}])`, and the multinomial coefficient is defined as `C(n; w_0,…,w_{q−1}) = n!/(w_0!…w_{q−1}!)`. The whole type class `V_w` therefore has exactly that multinomial size. | S2237-63 | Alphabet Z_q, length n, composition w, minimum distance d. |
+| F2237-72 | For a uniformly random permutation of `[d]` the number of descents is Eulerian: `A(d,k)` counts permutations with `k−1` descents, with the published row `A(8,·) = 1, 247, 4293, 15619, 15619, 4293, 247, 1`; reversal sends `des(w)` to `d−1−des(w)`, so the mean is `(d−1)/2` (arithmetic on the stated symmetry). Alternating (zigzag) permutations are counted by the Euler numbers `E_d`, a vanishing fraction of `d!`. | S2237-75 | d = 83 gives 41 descents on average; the statistic exists only relative to a declared label order. |
+| F2237-73 | For a uniformly random permutation of `N`, `E[l_N] = 2√N + c1 N^{1/6}` with `c1 ≈ −1.7711` and `Var(l_N) = c0 N^{1/3}` with `c0 ≈ 0.8132`, the centred and scaled law being Tracy–Widom; Erdős–Szekeres gives only `E[l_N] ≥ ½√N − 1`. | S2237-76 | N = 83: 14.5 with sd ≈ 1.9 (arithmetic on the source's own centring). |
+| F2237-74 | One whole without-replacement block of the 83 labels *is* a uniform permutation, and the relative order of independent continuous draws is itself a uniform permutation (elementary; not a published theorem in this form). Hence descent counts, Eulerian frequencies, alternating patterns and the longest increasing subsequence have the **same** distribution under a block draw and under an independent draw, and none of them can separate the two mechanisms. | S2237-75, S2237-76 | A negative result: it removes a candidate separator. The separating statistics stay equality-based — repeats, occupancy, lag correlation. |
 
-Seventy-one items are claimed, forty-six above the suggested 25. The first twenty-two extras were justified
+Seventy-four items are claimed, forty-nine above the suggested 25. The first twenty-two extras were justified
 item by item in the previous sitting and the justification is unchanged; the nine third-sitting items were
 justified in the third sitting; the three fourth-sitting items are each separately new for these reasons.
 F2237-66 is the only item in the note that states the pairwise correlation of a without-replacement draw
@@ -284,7 +311,14 @@ which is what turns this note's "the facts cannot be tested with a block table" 
 quantities cannot be estimated to the precision a comparison needs"; and F2237-71 is the only item naming
 the published object that I2237-2's prefix curve already is (rarefaction), and the only one that attributes
 that curve to a without-replacement formula on a finite collection. None of the three depends on any
-earlier item and no earlier item depends on any of them. F2237-48 is the only item naming the no-repeat digraph (Kautz) and
+earlier item and no earlier item depends on any of them. The three sixth-sitting items are separately new
+because F2237-72 is the only item in the note giving the *exact distribution* of an order statistic of a
+uniform permutation (the Eulerian row and the reversal symmetry) and the only one naming the Euler-number
+count of alternating permutations; F2237-73 is the only item with an asymptotic constant for a
+permutation statistic (`c0`, `c1` and the `N^{1/6}` scale) rather than an exact small-`d` table; and
+F2237-74 is the only *negative* item of the three — the only statement in the note that a whole family of
+statistics is powerless to separate two mechanisms — which no earlier item supplies. None of the three
+depends on any earlier item and no earlier item depends on any of them. F2237-48 is the only item naming the no-repeat digraph (Kautz) and
 giving its order `d^ℓ + d^{ℓ−1}` from two independent papers; F2237-49 is the only item fixing the
 Kautz-versus-de-Bruijn baseline (`d^ℓ` with degree equal to the alphabet) that tells a reader which of the
 two families has 83 or 82 as its per-vertex branching; F2237-50 is the only statement that unequal coupon
@@ -841,6 +875,26 @@ recorded size. Predictions for a hypothetical stream, not statistics of the eyes
   estimator applied to a hypothetical stream of the recorded size; they say what any future measurement of
   this note's own predicted quantities would be able to resolve, and nothing about what the eyes contain.
 
+## Stage 4 addendum, sixth sitting: the separator the permutation literature removes
+
+- **A block draw and an independent draw are indistinguishable in their order statistics** (F2237-72 to
+  F2237-74). The within-block sequence of a block draw is a uniform permutation, and the relative order of
+  independent continuous draws is one too, so descents (Eulerian, mean 41 of 82 positions at d = 83),
+  alternating patterns (Euler numbers, a vanishing fraction) and the longest increasing subsequence
+  (14.5 ± 1.9 at N = 83) predict the *same* thing under both mechanisms. A test built on any of them tests
+  neither. This is the only bullet in this section that predicts nothing distinguishing, and it is stated
+  so that no later reader mistakes an order-based statistic for a mechanism test. Against recorded facts 2
+  and 3 it is silent: both are equality facts, and order statistics are blind to equality.
+- **The exception is a designed order** (F2237-72's alternating permutations, and the terrace/sequencing
+  family at S2237-58). A zigzag or a terrace is defined by its ascent-descent word *in the generator's own
+  label order*; a relabelling destroys the property. So this is a real prediction beyond "no doubles,
+  near-flat", but it is a prediction about a *design*, not about a sampling process, and it can only be
+  written down if the 83 labels come with an authored order — which the record does not supply (the
+  inventory is a set of glyphs).
+- **Consequence for I2237-15, one line and no new source:** under any no-repeat rule a sliding 83-window of
+  distinct labels *is* a permutation by construction, so a permutation-window test reads the rule's
+  occurrence rate and nothing else; the permutation literature adds no power to it.
+
 ## Stage 5 · what was followed, and what was declined
 
 **Fifth sitting.** The only route left in the brief was its Stage 5 fallback, "the most promising
@@ -908,6 +962,7 @@ route was declined rather than guessed — Project Euclid's Diaconis–Freedman 
 | I2237-17 | Signed lag-correlation profile (F2237-66, fourth sitting): pool the indicator `1[x_i = a]` over the 83 labels and, for each lag `k = 1…12`, form the pooled correlation of `1[x_i = a]` with `1[x_{i+k} = a]` outside the recorded copy cells. The three references are `−1/82` flat in `k` (a block without-replacement draw, correlation independent of lag and of composition), `(−1/82)^k` alternating and decaying (the maxentropic no-adjacent-repeat chain), and 0 (independent draws). | The prediction is about the *shape in k* and carries a sign, which no other statistic in this list does: a block draw is flat at `−0.0122`, a Markov reader alternates `−0.0122, +0.00015, −0.000002`, an independent source is 0. At 1,026 pairs a single lag cannot resolve `0.0122`, so the test is only meaningful pooled, and the pooled null must carry the copy mask. It is a test of block length as well as of mechanism, since the flat stretch ends at the block boundary. | 45–60 min plus a copy-masked pooled null; the honest expectation is a null result, and reporting it as descriptive is the point |
 | I2237-18 | Abelian-square (multiset-copy) census: for each body and each half-length h = 2…8, ask whether any adjacent pair of blocks `u, v` with `|u| = |v| = h` has equal Parikh vectors (F2237-68). At h = 1 this is the recorded no-double fact; at h ≥ 2 it is a constraint no source in this note has measured on the eyes. A block draw predicts zero at every h up to 41 (arithmetic on the definition), a maxentropic no-repeat chain predicts a computable small number, and a Thue–Morse-like rich word predicts many. | It extends the shortest-square test (I2237-14) from exact copies to same-multiset copies, which is the weakest form of "the flat histogram repeats": a hit at h = 2–3 would be a designed aggregate signature that no random 83-ary stream would produce, and a clean zero at every h is the expected outcome and must be reported as such. Cheap because the count is a few thousand integer comparisons and needs no cell table. | 20–30 min, bookkeeping; no solver, no fit |
 | I2237-19 | Singleton and coverage census (F2237-69, F2237-70): count the labels occurring exactly once, twice, … across the pooled 1,027 glyphs, and report the Good–Turing unseen-mass estimate `n1/N` with its published limitations; alongside it, report the bias-corrected and uncorrected marginal entropy so the 0.058-bit correction is visible. | Predicts about the published glyphs: nothing sharp, and that is the finding. At `n/q = 12.4` the expected singleton count is 0.0041 under i.i.d. uniform and 0 under a designed flat histogram, so the count cannot separate them; it can only show skew, which the record's own histogram bound already covers. The value is a *ceiling on what any entropy or coverage number can mean* at this size, and it is exactly the arithmetic that a later report of an entropy estimate must subtract. | 20–30 min, bookkeeping; no solver |
+| I2237-20 | Declared-order zigzag and terrace check: under an explicitly declared order of the 83 labels (the game's own glyph inventory order, if one exists), read the ascent/descent word of each body, count descents, and compare with the Eulerian mean `(d−1)/2` and with the Euler-all-alternating count `E_d/d!`; alongside it, the longest increasing subsequence of each body against `2√d + c1 d^{1/6}`. | Predicts about the published glyphs: a designed zigzag or terrace gives an all-alternating or near-maximal-LIS pattern, while a block draw and an i.i.d. draw are *indistinguishable* here (F2237-74), so a pass is uninformative and only a designed pattern counts. The prediction is one-sided and exists only relative to the declared order; with no authored order there is nothing to test. | 20–30 min, bookkeeping; no solver, no fit |
 
 ## Found, not read
 
@@ -943,6 +998,10 @@ route was declined rather than guessed — Project Euclid's Diaconis–Freedman 
   negative.
 - Harvard Stat 110, Harremoës–Matúš's bitstream and debruijnsequence.org's properties page remain the
   dated negatives recorded above; none was retried.
+
+Sixth sitting (2026-12-02), one dated negative:
+
+- Aldous and Diaconis, "Longest increasing subsequences: from patience sorting to the Baik–Deift–Johansson theorem", *Bull. Amer. Math. Soc.* 36 (1999): the AMS PDF host returned HTTP 403 with a 29,099-byte body on 2026-12-02, so the survey was not read. The statements used here come from the BDJ preprint (S2237-76); the survey is recorded only as a route that refused.
 
 Third sitting (2026-12-02), each a dated negative:
 
@@ -1067,7 +1126,7 @@ sharpest addition from the third sitting is the shortest adjacent square, whose 
 distance-w encoder from above and vanishes under a square-free one, and the sharpest from the fourth is
 the *shape in lag* of the indicator correlation, which is flat at `−1/82` for a block draw, alternating
 and decaying as `(−1/82)^k` for a maxentropic no-repeat chain, and zero for independent draws, so one
-signed profile separates three mechanisms; nineteen untested ideas are listed above and none was run. The no-repeat digraph is the Kautz
+signed profile separates three mechanisms; twenty untested ideas are listed above and none was run. The no-repeat digraph is the Kautz
 digraph `K(82,1)` with 83 vertices and 6,806 arcs; flatness is the *fastest* histogram for coupon
 completion (any skew can only delay it, and a least label at probability `p_min` forces `E[X] ≥ 1/p_min`),
 so the two recorded facts pull in the same direction rather than trading off; and square-freeness, which
@@ -1076,4 +1135,10 @@ both de Bruijn objects. The fifth sitting adds a ceiling rather than a mechanism
 labels the marginal entropy is biased low by 0.058 bits (0.90%) and the entropy given one previous glyph by
 4.88 of 6.36 bits, so the entropy route to separating the mechanisms is closed at this size for the same
 kind of reason the block-table route is, and the Good–Turing coverage estimate is degenerate here because a
-stream with 12 or 13 occurrences per label has no singletons at all.
+stream with 12 or 13 occurrences per label has no singletons at all. The sixth sitting subtracts a
+candidate separator rather than adding one: a block draw's order statistics — descents, Eulerian
+frequencies, alternating patterns, longest increasing subsequence — are distributed exactly as an
+independent draw's, because the relative order of independent draws is itself a uniform permutation, so
+only equality structure (repeats, occupancy, lag correlation) can tell the mechanisms apart, and the
+permutation literature's only real predictions here are for a *designed* label order that the record does
+not supply.

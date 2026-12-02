@@ -320,9 +320,46 @@ third had produced two items that both bear on the estimation ceiling rather tha
 note, receipts, checks and commit that follow are close-out, and the step's total wall clock exceeds the
 brief's 110-minute mark.
 
-Totals for the whole step: **74 sources** (S2237-1…74), **71 information items** (F2237-1…71), **19 ideas**
-(I2237-1…19), all unrun; **100 minutes of measured wall clock at the close of the last reading**, and the
-close-out work runs the step past that. No Eye statistic, no deck or sequence simulation, no fit, no test, no family
+Totals for the whole step: **76 sources** (S2237-1…76), **74 information items** (F2237-1…74), **20 ideas**
+(I2237-1…20), all unrun; **110 minutes of measured wall clock at the close of the sixth (last) reading**
+(23:23:41 → 01:13 UTC), and the close-out work runs the step past that. No Eye statistic, no deck or sequence simulation, no fit, no test, no family
 narrowing, no readable-text claim; `scratch/` was not read, hashed or searched; no other clone was touched;
 `notes/IDEAS.md`, `README.md`, `AGENTS.md`, `data/research-map.json` and `research-map.html` were not edited.
 
+## Sixth sitting (2026-12-02, 01:06–01:13 UTC) — permutation statistics
+
+Clock marks: `date -u` 01:06:26 at resume, 01:13 at the close of reading (the 110-minute mark of the
+step, 23:23:41 + 110 min). Two new sources read, both public PDFs, no login.
+
+| Source | URL | HTTP | bytes | sha256 |
+| --- | --- | --- | --- | --- |
+| S2237-75 | http://www-math.mit.edu/~rstan/ec/ec1.pdf (Stanley, EC1 2nd ed. draft, §1.4) | 200 | 4628311 | `f669d7b0d78730b7c812794a437fb6a78e0c182c10dfd520bc26d627cf45a1d5` |
+| S2237-76 | https://arxiv.org/pdf/math/9810105 (Baik–Deift–Johansson, v2 1999) | 200 | 590099 | `0a432946234949c12a3e379e42d8f79fa646b9002810ffe97817d52aca184a7a` |
+
+Dated negative: `https://www.ams.org/journals/bull/1999-36-04/S0273-0979-99-00796-X/S0273-0979-99-00796-X.pdf`
+returned HTTP 403 with a 29,099-byte body (the Aldous–Diaconis survey); not retried.
+
+Extraction (pypdf 7.2.0 under `~/eyeloop/venv/bin/python`, 2 processes at most, no busy wait):
+
+```
+PdfReader("stanley_ec1.pdf")  # 725 pages; text extracted for pages 1–170
+grep -n "Eulerian|descent" stanley_p1_170.txt   # §1.4 begins at extracted page 38
+PdfReader("ad_lis.pdf")       # 60 pages; text extracted for pages 1–10
+```
+
+Quoted locations: Stanley §1.4 descents definition (p. 38 of the extract), Prop. 1.4.1, the Eulerian
+table to d = 8 (p. 39), the alternating-permutation/Euler-number paragraph (p. 39), Prop. 1.4.5 (p. 41).
+BDJ: the `l_N` definition and Erdős–Szekeres bound (p. 3), the Ulam-problem constants `c0 ≈ 0.8132`
+and `c1 − 1.7711` (pp. 3–4), Theorem 1.1/1.2 statements (p. 4), the `N^{1/6}` and `N^{1/3}` scalings
+(pp. 4–5).
+
+Arithmetic done on the sources' own formulas (labelled in the note, not a measurement): `2√83 = 18.220`,
+`83^{1/6} = 2.088`, so `E[l_83] = 18.220 − 1.7711×2.088 = 14.52`; `83^{1/3} = 4.362`, so
+`sd = √(0.8132×4.362) = 1.88`. Descents: `(d−1)/2 = 41` at d = 83.
+
+Scratch: `generated/gather2237_s6/` (two PDFs, two extracted-text files, one 672-byte 404 body) was deleted
+after these hashes and sizes were recorded; nothing else was kept from it.
+
+No Eye file was read, hashed or searched; no deck or sequence was simulated; no statistic was computed on the
+eyes; no fit, gate, solver or render was run. `notes/IDEAS.md`, `README.md`, `AGENTS.md`,
+`data/research-map.json` and `research-map.html` were not edited. No other clone and no lane-3 file was touched.

@@ -1,11 +1,13 @@
 # Step 2237 pending rows for the IDEAS ledger (lane 2 · gather, reading only)
 
-Nineteen untested ideas from `notes/gather/GATHER_2237.md`. Every one is a proposal about how to separate
+Twenty untested ideas from `notes/gather/GATHER_2237.md`. Every one is a proposal about how to separate
 generative mechanisms from the two recorded facts; none was run. Each carries what it predicts about the
-published glyphs and a rough cost, per the gathering rules. The step recorded 74 sources and 71 information
-items, which are not ideas and are not counted here. It ran in five sittings (23:23:41 to 01:04 UTC, 100
+published glyphs and a rough cost, per the gathering rules. The step recorded 76 sources and 74 information
+items, which are not ideas and are not counted here. It ran in six sittings (23:23:41 to 01:13 UTC, 110
 minutes of wall clock at the close of the last one's reading); the fifth read three further sources (Good–Turing
-coverage, the plug-in entropy bias and the ecology rarefaction object) and added one idea, I2237-19.
+coverage, the plug-in entropy bias and the ecology rarefaction object) and added one idea, I2237-19; the sixth
+read Stanley's descents chapter and the Baik–Deift–Johansson paper and added I2237-20, whose point is that
+order-based statistics cannot separate a block draw from an independent one.
 
 | ID | Idea | Predicts about the published glyphs | Rough cost |
 | --- | --- | --- | --- |
@@ -30,6 +32,7 @@ coverage, the plug-in entropy bias and the ecology rarefaction object) and added
 | 2026-12-02 / Tier1 / I2237-17 | Signed lag-correlation profile: pool the indicator `1[x_i = a]` over the 83 labels and, for each lag k = 1…12, take the pooled correlation with `1[x_{i+k} = a]` outside the recorded copy cells. A block without-replacement draw predicts `−1/82` flat in k; the maxentropic no-adjacent-repeat chain predicts `(−1/82)^k`, alternating and decaying; independent draws predict 0. | Predicts about the published glyphs: the *shape in k* of a signed quantity separates three generators that the marginal facts cannot separate, and the flat stretch ends at the generator's block boundary, so it also reads a block length. | Rough cost: 45–60 min plus a copy-masked pooled null; the honest expectation is a null result and it is reported as descriptive. Not run. |
 | 2026-12-02 / Tier1 / I2237-18 | Abelian-square (multiset-copy) census: for each body and each half-length h = 2…8, ask whether any adjacent pair of blocks u, v with |u| = |v| = h has equal Parikh vectors. At h = 1 this is the recorded no-double fact; at h ≥ 2 nothing in the record has measured it. | Predicts about the published glyphs: a block draw is abelian-square-free at every h up to 41, a rich Thue–Morse-like word is saturated with such pairs, and a hit at h = 2–3 would be a designed-aggregate signature no random 83-ary stream produces. | Rough cost: 20–30 min, a few thousand integer comparisons, no cell table, no solver. Not run. |
 | 2026-12-02 / Tier1 / I2237-19 | Singleton and coverage census: count the labels occurring exactly once, twice, … across the pooled 1,027 glyphs, and report the Good–Turing unseen-mass estimate `n1/N` with its published limitations, alongside the bias-corrected and uncorrected marginal entropy so the 0.058-bit correction is visible. | Predicts about the published glyphs: nothing sharp, and that is the point. At `n/q = 12.4` the expected singleton count is 0.0041 under i.i.d. uniform and 0 under a designed flat histogram, so the count cannot separate them; it can only show skew, which the record's histogram bound already covers. Its value is a ceiling on what any entropy or coverage number can mean at this size. | Rough cost: 20–30 min, bookkeeping, no solver. Not run. |
+| 2026-12-02 / Tier1 / I2237-20 | Declared-order zigzag and terrace check: under an explicitly declared order of the 83 labels (the game's own glyph inventory order, if one exists), read the ascent/descent word of each body, count descents, and compare with the Eulerian mean `(d−1)/2` and with the Euler-all-alternating count `E_d/d!`; alongside it, the longest increasing subsequence of each body against `2√d + c1 d^{1/6}`. | Predicts about the published glyphs: a designed zigzag or terrace gives an all-alternating or near-maximal-LIS pattern, while a block draw and an independent draw are indistinguishable here (F2237-74), so a pass is uninformative and only a designed pattern counts. The prediction is one-sided and exists only relative to the declared order; with no authored order there is nothing to test. | 20–30 min, bookkeeping; no solver, no fit |
 
 Summary for the ledger (two sentences):
 
@@ -46,7 +49,7 @@ and the longest *gapped* repeat in a random 83-ary stream of 1,027 glyphs grows 
 30-glyph copy is unremarkable at gap ratio 18 and the discriminating quantity is the gap, not the length;
 a fourth sitting adds that the without-replacement dependence is a *signed constant* `−1/82` independent of composition,
 so a block draw's indicator correlation is flat in lag while a maxentropic no-repeat chain alternates and decays, which is
-the sharpest cheap separator the reading produced; nineteen tests are written down and none was run. A fifth sitting closes
+the sharpest cheap separator the reading produced; twenty tests are written down and none was run. A fifth sitting closes
 the estimation side: the marginal entropy of 83 labels from 1,027 glyphs is biased low by 0.058 bits and the entropy given
 one previous glyph by 4.88 of 6.36 bits, and the Good–Turing coverage estimate is degenerate here because a stream with 12
-or 13 occurrences per label has no singleton types for it to work on.
+or 13 occurrences per label has no singleton types for it to work on. A sixth sitting removes a candidate separator instead of adding one: a without-replacement block is a uniform permutation and the relative order of independent draws is one too, so descents, alternating patterns and longest increasing subsequences have the same distribution under both mechanisms and cannot tell them apart, leaving equality structure as the only separator.
