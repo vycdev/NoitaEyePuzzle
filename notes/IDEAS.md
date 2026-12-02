@@ -11,15 +11,16 @@ coinage. The epic itself has no writing — its pattern word means ornament, its
 only marked surface is a stone split open with a sword — though the wider archive has a letter-writing rune from Ingria,
 and the game's Finnish borrowings are objects and sounds rather than texts, with the pike-jaw harp the one the wiki itself
 labels a Kalevala reference. The epic's knowledge is three missing words fetched from a giant's mouth after three lies,
-its name and order are nineteenth-century inventions, and its metre needs word and line boundaries the panels do not
-supply; the next useful step is to price a couplet-scale repetition comparison of verse against matched prose and verse
-nulls, without running it here.
+its name and order are nineteenth-century inventions, and its metre exists so that very long poems can be remembered by
+ear — which also means its rules need word and line boundaries the panels do not supply; the next useful step is to
+price a couplet-scale repetition comparison of verse against matched prose and verse nulls, without running it here.
 
 # Step 2253 — the Kalevala, its metre, its editions, its eyes, and the lane-1 corrections
 
-Reading only; nothing was run, fitted or measured, and no glyph was counted. **Reviewed totals: 40 sources, 26 information
-items and 12 unrun ideas** in [GATHER_2253](gather/GATHER_2253.md) (37/25/10 at the second sitting; the third added three
-bodies, one counted item and two ideas, and amended three items in place); receipts under
+Reading only; nothing was run, fitted or measured, and no glyph was counted. **Reviewed totals: 42 sources, 26 information
+items and 13 unrun ideas** in [GATHER_2253](gather/GATHER_2253.md) (37/25/10 at the second sitting; the third added three
+bodies, one counted item and two ideas, and amended three items in place; the fifth added two bodies that amend three
+items and one idea); receipts under
 `results/gather_2253_20261202/`. This is the lane-1 place no gather note had read; the October Kalevala crib work is
 not reopened.
 
@@ -39,6 +40,7 @@ not reopened.
 | T2253-10 | Is the epic's Finnish name inherited? | **NOTHING**: "Kalevala" was coined at the end of 1834; Lönnrot had proposed Väinämöinen, Ilmarinen and Lemminkäinen, and "The Kantele of Väinämöinen"; the 1835 preface calls the work incomplete and its order his own. | 1 coinage / 4 rejected names |
 | T2253-11 | Does the folk-poetry archive contain a three-eyed being, or a written message? | **NOTHING (dated negative, controlled)**: the SKVR search answers "no results" for `kolmisilmä` and returns lists for `satasilmä`, `umpisilmä` and `viirusilmä`; the one letter-writing runo is Ingrian, and `lukea` in the archive means to recite a charm. | 11 queries / 2 corpus senses of "read" |
 | T2253-12 | What does the game borrow from the epic, and is it text? | **NOTHING for the cipher**: objects and names — a mill, a wand, a pike's jawbone, an instrument, a minion name; the only debt the wiki annotates itself is the pike-jaw kantele ("Apr 8 2024"), and no Kalevala figure has a page of its own. | 6 pages mention the epic / 0 figure pages |
+| T2253-13 | Why does the metre exist, and does that bear on a hidden text? | **NOTHING for the cipher, a mechanism for the record**: the tradition's article says the metre makes very long poems memorisable by ear and the singer is a `tietäjä`, a knower; memory is the medium, not a cipher. | 1 article / 0 written exemplars |
 
 **Ledger correction recorded here (step 2253):** 2250's reviewed counts are 40 sources, 25 items and 8 ideas; I2250-6,
 -7 and -8 are record chore and now sit outside the ideas table; the 2248 and 2249 folds are aligned to their reviewed
@@ -48,8 +50,10 @@ marked provisional; the continuation of 2253 re-aligned both **after** their rev
 sources, 25 items, 13 ideas; 2252: 41 sources, 21 items, 2 ideas). The 2251 table is now its reviewed thirteen
 (**-1, -2, -3, -4, -7, -8, -9, -10, -11, -12, -13, -15, -19**): the earlier fold's -5 and -6 are struck, and -15 and
 -19 are added. The 2252 table is now its reviewed two (**-2, -10**); its other nineteen rows were writing rules
-restating textbook results, which the counting rule excludes. All five `notes/pending/step225*` files were folded
-where their step had a reviewed entry and then deleted; none is left in place at close.
+restating textbook results, which the counting rule excludes. All five `notes/pending/step225*` files that had a reviewed
+step were folded and deleted; **two** files remain at this close — `step2254_IDEAS_ROWS.md` and
+`step2255_IDEAS_ROWS.md` — because neither step has a journal result entry, so they are left in place and listed in
+[GATHER_2253](gather/GATHER_2253.md).
 
 <!-- Step 2250 rows, lane 1, 2026-12-02. Reading only: no test, score, fit or measurement was run. -->
 

@@ -62,6 +62,9 @@ The ranked twenty is unchanged; nothing below is promoted and nothing was run.
 - **I2253-12** (unrun, unranked) — "the folk poems contain writing" and "the folk poems hide a written message" belong
   to different corpora: the letter motif is Ingrian, and `riimu` in the wedding formula is a person, not a rune
   (45 min, reading only).
+- **I2253-13** (unrun, unranked) — because the metre is a memory technology and singers learn by ear, a crib drawn from
+  the epic should be **formulaic** rather than a unique narrative line; the prediction is tested on synthetic sheets only
+  (45 min, design only). Added by the fifth sitting.
 
 
 ## Step 2250 refresh — the ranked twenty (December 2, 2026)
