@@ -77,3 +77,23 @@ earlier gather notes, not readings. `Lindemann`/`Voynich` hits are S2137-12 (Red
 | Dunning 1994 memo | CiteSeerX and Semantic Scholar PDF endpoints | empty object / 0 bytes at both |
 | Botha–Barnard 2012 | `repository.up.ac.za` simple-search | no record returned |
 | Ganesan–Sherman TR CS-93-03 | `mdsoar.org` DSpace REST discover | 404 (Angular SPA only); not found |
+
+## Third session's duplicate check (09:05 UTC)
+
+Terms searched over `notes/*.md` and `notes/gather/*.md` (`grep -ril`, then each hit opened):
+
+| Term | Files hit | Verdict |
+| --- | ---: | --- |
+| `expected calibration` | 0 | new |
+| `temperature scaling` | 0 | new |
+| `risk-coverage` | 0 | new |
+| `human detection` | 0 | new |
+| `open set` | 0 | new (`open-set` hits one unrelated GATHER_2148 line) |
+| `Guo` | 45 | all are Guo Jun in the CIPHERTEXT notes or unrelated surnames; Guo et al. 2017 is new |
+| `Clark` | 3 | GATHER_2151 and GATHER_2158 (Clark and Dawson, S2158-1) and this note; Clark et al. 2021 is new |
+| `Chow` | 2 | GATHER_2240 and GATHER_2243, both unrelated uses of the name; no reject-option body read anywhere |
+| `Turing` | 11 | Turing's two papers (S2244-23/-24) — already credited, not the human-evaluation sense |
+| `conformal` | 1 | only this note; new |
+| `watermark` | 1 | only this note; new |
+| `NIST` | 38 | all are NIST evaluation plans/corpora (SRE, LRE) or key-generation standards; SP 800-22's test suite is new |
+| `anneal` | 10 | **already covered**: S2158-1 (Clark–Dawson), S2158-24 (Tamburini), S2158-25 (Kopal). No new annealing body sought. |

@@ -122,3 +122,82 @@ nothing else is altered. Superscripts lost in PDF text extraction are restored i
   inflected and non-inflected languages)"; Latin prose "some 2500 words".
 * Background (not counted): Zampieri et al. 2014, §1: "The best system obtained 95.7% average accuracy"; Porta
   and Sancho 2014, Table 1, cross-validated F by variety: en-GB 0.575, en-US 0.761; bs/hr/sr 0.909/0.932/0.941.
+
+## Third session
+
+### S2249-19 · Clark et al., *All That's "Human" Is Not Gold* (2021)
+
+* §2.4: "evaluators choosing between human- and GPT3-generated text only guessed correctly 49.9% of the time".
+* §2.4: "This remains the case regardless of text domain; we failed to find any evidence that evaluators'
+  accuracy on any one domain for GPT3 differs from the overall GPT3 accuracy of ≈50%."
+* §2.4: "the reasons evaluators gave for their answers often contradicted each other."
+* §4: "none of our three training methods significantly improved evaluators' ability to detect
+  machine-generated text reliably across text domains".
+
+### S2249-20 · Guo et al., *On Calibration of Modern Neural Networks* (2017)
+
+* §3, after Fig. 2: "During training, after the model is able to correctly classify (almost) all training
+  samples, NLL can be further minimized by increasing the confidence of predictions."
+* §1: "the average confidence of the ResNet is substantially higher than its accuracy."
+
+### S2249-21 · McLaren et al., *Calibration Approaches for Language Detection* (2017)
+
+* §4: "we focus on Cllr to measure both discriminative power and calibration performance, thus avoiding the
+  need to define cost parameters and a detection threshold for a particular application."
+* §5.1: "on the held-out BABEL dataset, BC did not maintain its gain over MC".
+* §3 (opening): multi-class calibration "assumes exhaustive language detectors covering the entire language
+  space of deployment".
+
+### S2249-22 · Malmasi, *Open-Set Language Identification* (2017)
+
+* Abstract: "Using a dataset of 10 languages from different writing systems, we train a One-Class Support
+  Vector Machine using only a monolingual corpus for each language… we achieve an average F-score of $0.99$".
+* §5: "The test set consists of the remaining 10% of the positive instances (3,200 sentences) as well as all
+  instances from the other 9 classes (288,000 sentences)."
+
+### S2249-23 · van Leeuwen and Brümmer (2007)
+
+* §3.4: "The reference detector which does not process the input speech has Cllr = 1 and therefore extracts 0
+  bits of information from every trial."
+* §3.4: "In this case it is therefore detrimental to use the detector… because one could do better by just
+  using the reference detector."
+* §3.3: "The warping function should correct only the form (calibration) of the output, but not the content
+  (discriminative ability) of the score."
+
+### S2249-24 · Hendrycks and Gimpel (2017), background
+
+* §1: "random Gaussian noise fed into an MNIST image classifier gives a 'prediction confidence' or predicted
+  class probability of 91%".
+* §1: "capturing prediction probability statistics about correct or in-sample examples is often sufficient for
+  detecting whether an example is in error or abnormal, even though the prediction probability viewed in
+  isolation can be misleading."
+
+### S2249-25 · Angelopoulos and Bates (2022)
+
+* §2: "although the guarantee always holds, the usefulness of the prediction sets is primarily determined by
+  the score function."
+* §4.4: "choosing a calibration set of size n = 1000 is sufficient for most purposes."
+
+### S2249-26 · NIST SP 800-22 Rev. 1a
+
+* §5: "for a level of 0.001, a sample should have at least 1000 sequences. Ideally, many distinct samples
+  should be analyzed."
+* §5: "If a sample of only 100 sequences is selected, it would be rare to observe a rejection."
+* §4.2.1: the acceptable interval ".99 ± 3 √(.99(.01)/1000) = .99 ± 0.0094392".
+
+### S2249-27 · Kirchenbauer et al. (2023)
+
+* §4.1: "Suppose we choose to reject the null hypothesis if z > 4. In this case, the probability of a false
+  positive is 3 × 10⁻⁵… we will detect any watermarked sequence with 16 or more tokens".
+* §6: "the primary source of type-II errors is low entropy sequences".
+
+### S2249-28 · McKay, Bar-Natan, Bar-Hillel and Kalai, *Solving the Bible Code Puzzle* (1999)
+
+* §6: "the new set of appellations produces a 'significance level' of one in a million when tested in the
+  initial 78,064 letters (the length of Genesis) of a Hebrew translation of Tolstoy's War and Peace, and
+  produces an uninteresting result in Genesis."
+* §12: "The solution to the puzzle lies in considering, not fitting of the tests to the data, but fitting of
+  the data to the tests."
+* §12: "our most telling evidence against the 'codes' is that we cannot find them."
+* §3: "Using 200 million random permutations, we estimate the permutation ranks for P2 and P4 to be about
+  1.9 × 10⁻⁶ and 6.8 × 10⁻⁷, respectively."

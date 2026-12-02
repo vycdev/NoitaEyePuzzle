@@ -59,3 +59,33 @@ a bare client *and* to a Mozilla user-agent; the session-1 copy `gs_empirical.pd
 still matches the row above (`f96cc766…5303`, 1,036,751 bytes), so the audited object is unchanged even though
 the landing page has started refusing automated requests. The ten continuation links were each checked with a
 single `HEAD`/`GET` and are listed with hashes above.
+
+## Third session (08:56–09:30 UTC, 2026-12-02)
+
+Retrieved 08:57–09:11 UTC. The nine PDFs are in the ignored directory `generated/gather_2249/` (the
+session-2 copies stay in `generated/gather2249/`); text extracts sit beside each PDF and are what the note's
+numbers were checked against. Every link returned HTTP 200 on a plain `curl -sSL` with a 60 s timeout.
+
+| Step ID | File | Bytes | SHA-256 |
+| --- | --- | ---: | --- |
+| S2249-19 | `clark_gold.pdf` — Clark et al. 2021, ACL (arXiv 2107.00061) | 2,350,986 | `c6a4e882fd7883679435d6cb61f5b0f22be30daae1dec310cec7b4f52de66a99` |
+| S2249-20 | `guo_calib.pdf` — Guo et al. 2017, ICML (arXiv 1706.04599) | 1,349,691 | `cb654a65acb785ed4387d6c2db1301d065075dddc2d363676836a2f2a14bc50d` |
+| S2249-21 | `mclaren2017.pdf` — McLaren et al., Interspeech 2017 (ISCA archive) | 584,276 | `57226019530b0cbac1f3d974fc871a5ebd28b27ca1134754bc7954ae8efc1559` |
+| S2249-22 | `malmasi2017.pdf` — Malmasi, arXiv 1707.04817 | 101,321 | `382344f3538c4d0ba6ac56746d999cc9f5b12b928962f635ffa78b38288ee9ba` |
+| S2249-23 | `vlbrummer2007.pdf` — van Leeuwen–Brümmer 2007 chapter (lands.cls.ru.nl) | 415,221 | `7733b29c8a0ec7708b949ea4f1d12b21e2a6af4cc8c1d62a3bfea77d52655e7b` |
+| S2249-24 | `hendrycks2017.pdf` — Hendrycks–Gimpel, ICLR 2017 (arXiv 1610.02136) | 211,205 | `7987ceacab204bf71831719a365c74e5c8bc6a5572acff4ad5d6e11f6d1ddb1d` |
+| S2249-25 | `angelopoulos2021.pdf` — Angelopoulos–Bates (arXiv 2107.07511) | 5,360,733 | `c69aa191d8363c25b36685db4adb7e6980e55ee39892fd3626206c16e1e0efa1` |
+| S2249-26 | `sp80022.pdf` — NIST SP 800-22 Rev. 1a | 7,583,475 | `38aba1b34a7fa52c440790d6e0cabf498e4b525177b3b6cebb399ab8ccf031d2` |
+| S2249-27 | `kirch2023.pdf` — Kirchenbauer et al., ICML 2023 (arXiv 2301.10226) | 1,461,511 | `7690ccaa0ff7038219c966d8466b63d5d241e30beff9aeb2860e205ab392fc20` |
+| S2249-28 | `mckay1999.pdf` — McKay et al., Statistical Science 14(2) 1999, from McKay's ANU page | 426,996 | `b222a8761e0c8c01d68859a454b416743ddcfbf7b994dd2811dd8e856c039d5d` |
+
+One retrieval path failed and was deleted rather than kept: the first guess at McKay's Statistical Science PDF
+(`dilugim/StatSci/statistical_science.pdf`) returned a 315-byte HTML 404 page and was removed; the index page at
+`dilugim/StatSci/index.html` names the real file, `StatSci.pdf`, which is the audited object above. Also
+arXiv `2105.00071`, which the first guess at Clark et al.'s
+identifier returned, is a different paper (Dziri et al., BEGIN); the correct identifier `2107.00061` was then
+fetched and its title checked in the extracted text before any row was written.
+
+Scratch deleted at the end of the session: the extracted `.txt` of the NIST suite and of the conformal tutorial
+(the two largest extracts, ~480 KB together) and the wrong-paper download. The nine PDFs (about 21 MB) and the
+remaining extracts are kept because every quoted number in the new section comes from them.

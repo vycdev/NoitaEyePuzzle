@@ -2,18 +2,20 @@
 
 Folded by lane 1 into `notes/IDEAS.md`. Do not edit lane-1 files from here. This was a reading step: no test,
 solver, statistic on the Eyes, fit or render was run, and no Eye input was read, hashed or searched. It ran in
-two sessions (07:49–08:33 and 08:32–08:58 UTC, 2026-12-02); the counts below are for the whole step.
+three sessions (07:49–08:33, 08:32–08:58 and 08:56–09:35 UTC, 2026-12-02); the counts below are for the whole step.
 
-Final counts: **18 sources, 37 information items, 8 ideas** (all ideas unrun). Nine further bodies named by
+Final counts: **28 sources, 46 information items, 11 ideas** (all ideas unrun). Twelve further bodies named by
 the task are already credited in the record (`S2214-14` Friedman IC, `S2158-32` the 1993 Ganesan–Sherman
 guide, `S2136-17` Dhavare et al., `S2151-3`/`S2151-4` Nuhn et al., `S2151-1` Ravi–Knight, `S2132-39`
-Kambhatla, `S2132-30` Kullback, and `S2137-13` Lindemann–Bowern whose §4.2 is quoted but not counted). Seven
+Kambhatla, `S2132-30` Kullback, `S2137-13` Lindemann–Bowern whose §4.2 is quoted but not counted, and the
+three annealing bodies `S2158-1`/`S2158-24`/`S2158-25`). Seven
 named works were not obtainable: Sinkov and Beker–Piper (archive.org lending-only, re-checked), Sibun–Reynar
 (no copy on CiteSeerX or in the Wayback Machine), Dunning's 1994 memo, Botha–Barnard, Forsyth–Savi-Naini
 (paywalled) and the Ganesan–Sherman technical report TR CS-93-03.
 
-The item count is 37 against the guide's "about 25". If a reviewer wants the guide honoured, the four least
-load-bearing rows are F2249-17, F2249-19, F2249-22 and F2249-30, all drawn from bodies read for other rows.
+The item count is 46 against the guide's "about 25". If a reviewer wants the guide honoured, the ten least
+load-bearing rows are F2249-17, -19, -22, -30, -33, -35, -41, -43, -44 and -45, each drawn from a body read for
+other rows or taken as a methodological rule from another field.
 
 ## Two-sentence summary (plain English)
 
@@ -22,14 +24,17 @@ language in a short text, and nothing was decrypted or fitted. The finding is th
 is almost entirely against random noise, where a 1994 statistic is already perfect at a thousand characters,
 while the record's real question — telling prose from a word salad that keeps the letter frequencies — has no
 published power curve at any length; the length curves that do exist say a language can be named at 25–35
-characters, and that human-made meaningless text passes as language on all 42 statistics a 2020 experiment
-tried.
+characters, that human-made meaningless text passes as language on all 42 statistics a 2020 experiment tried,
+and that the only published way to get a guaranteed false-accept rate (conformal prediction, or a detector's
+Cllr below the do-nothing reference of 1) needs a calibration set the record has never built. The worked
+precedent is the Bible-code reanalysis: an equally defensible rival word list scored one in a million on a
+secular text of the same length, so the decisive control is a matched different text under the same rule.
 
 ## Tier 1 rows (gathering only — no experiment)
 
 | Tier | Idea | Hypothesis / expected observation | Test | Result |
 |---|---|---|---|---|
-| gather | 2249-SCORE | Plaintext-scoring and short-text language-identification sources carry published power curves, length thresholds, failure modes and null controls that decide what a readability judge for a 1,027-glyph decode could be trusted to say. | Reading only: 18 source rows, 37 information items, 8 ideas (none run); arithmetic only on two published acceptance criteria (χ² expected cell counts, IC normal approximation). No solver, no glyph count, no fit. | READING COMPLETE, negative on the central null: the classical statistics are perfect against uniform noise by 1,024 characters (Ganesan–Sherman 1994), the index of coincidence is the weakest at 16 characters (power 0.0477 at 0.1 against 0.9350 for χ²), and **no source publishes a power curve against frequency-matched non-prose**; the one published human-made gibberish control reproduces real text on all 42 statistics it tested (Gaskell–Bowern 2022/23). |
+| gather | 2249-SCORE | Plaintext-scoring and short-text language-identification sources carry published power curves, length thresholds, failure modes and null controls that decide what a readability judge for a 1,027-glyph decode could be trusted to say. | Reading only: 28 source rows, 46 information items, 11 ideas (none run); arithmetic only on two published acceptance criteria (χ² expected cell counts, IC normal approximation), one trial ratio, one binomial bound and one n-gram table size. No solver, no glyph count, no fit. | READING COMPLETE, negative on the central null: the classical statistics are perfect against uniform noise by 1,024 characters (Ganesan–Sherman 1994), the index of coincidence is the weakest at 16 characters (power 0.0477 at 0.1 against 0.9350 for χ²), and **no source publishes a power curve against frequency-matched non-prose**; the one published human-made gibberish control reproduces real text on all 42 statistics it tested (Gaskell–Bowern 2022/23). |
 | 1 | 2249-SALADNULL | A readability judge must be calibrated against 0th-order text with the decode's own letter histogram and the no-double rule, not against uniform noise; that null is the one every published curve omits. | Generate 10,000 matched salads and 10,000 real 1,027-letter strings; ROC for χ², ML, S, IC and a smoothed 3-gram log-likelihood. | UNRUN (3–5 h). Prediction: IC false-accepts ≥50% of matched salads; a 3-gram LM gets below 5% only if its book-to-book threshold spread is smaller than the prose/salad gap. |
 | 1 | 2249-CELLCHECK | At m = 83 the χ² expected-cell rule needs ~34,445 bigrams and Dunning 1993 shows the small-count error is anti-conservative (significance overestimated by 40× at np = 0.1), so any asymptotic p-value quoted at 1,027 glyphs is an extrapolation in the dangerous direction. | Simulate each statistic's null at m = 83, n = 1,027; compare the empirical 95th percentile with the asymptotic value. | UNRUN (2–4 h). Prediction: the asymptotic χ² p-value is anti-conservative by at least an order of magnitude. |
 | 1 | 2249-REJECTTEST | A trustworthy judge needs an explicit "neither language" answer with a held-out threshold; forced choice among two languages always returns one of them. | Train on books A, threshold on books B, evaluate on books C plus matched salads; report false-reject and false-accept separately. | UNRUN (4–6 h). Prediction: no scalar threshold reaches 1% false-accept on matched salads without rejecting ≥10% of real prose. |
@@ -38,6 +43,9 @@ tried.
 | 1 | 2249-HUMANNULL | The right null is not a shuffle but **human-made meaningless text**, which keeps word shape and word-length structure; Gaskell–Bowern's 42 transcribed gibberish documents are public data (36 KB zip, no login) and can be cut to 1,027 characters and rank-mapped onto 83 glyphs. | Score 42 gibberish documents × 10 windows of 1,027 characters against the same number of real English and Finnish windows, with the record's best judge. | UNRUN (2–3 h). Prediction: a frequency-only or OOV-ceiling judge accepts imitated text at ≥90% of the real-text rate, so the record's nulls have been measuring the easier difficulty. |
 | 1 | 2249-ENTROPYBIAS | The record's unicity arithmetic divides by `log2(41) − H` with an empirical H, and the published sampling curve for h2 (mean 2.62 against 3.45 at 50-word windows, sd 0.13; convergence only near 10,000 words) says that estimate is biased low at our length. | Sample public English and Finnish at 200/500/1,027/10,000-character windows, 1,000 draws each; measure bias and scatter; recompute the unicity and cap figures with the corrected H. | UNRUN (1.5–2 h). Prediction: 0.2–0.8 bits low at 1,027 characters, so the unicity/cap arithmetic is optimistic by several percent. |
 | 1 | 2249-SEGJOINT | The word-list family needs word boundaries, which a 1,027-glyph decode does not have; scoring segmentations jointly adds a fresh chance to fit and therefore inflates false accepts. | Joint {English, Finnish, neither} × segmentation scorer, segmentation prior fixed on held-out books; false-accept on matched salads with and without supplied boundaries. | UNRUN (3 h). Prediction: the joint search accepts a large multiple of the supplied-boundary rate. |
+| 1 | 2249-CLLRAUDIT | A judge's failure is either a ranking failure or a threshold failure, and published detection evaluation separates them (Cllr against a do-nothing reference of 1, split into discrimination and calibration loss by isotonic regression). | Recast the frozen 4-gram/OOV judge as an LLR, calibrate on half the 384 real and 512 NONE packets, test on the rest plus salads; report Cllr, Cllr − Cllr_min and ECE at 50/50 and 1:10 mixes. | UNRUN (2–3 h). Prediction: Cllr > 1 on a balanced mix with the excess in the calibration term, so no threshold move can rescue it. |
+| 1 | 2249-EASYNEG | Published open-set false-accept figures are measured against other natural languages, which are easy negatives; a salad is the hard negative. | Score four negative classes (nine other languages, matched no-double salads, human gibberish cut to length, real windows) at one operating point; report precision/recall per negative class. | UNRUN (2 h). Prediction: other-language false accepts are at least an order of magnitude rarer than salad false accepts. |
+| 1 | 2249-CONFBATTERY | A guaranteed false-accept rate needs a conformal calibration set and the exchangeability premise; the standard battery's arithmetic says ~1/α null strings (100–1,000) and a p-value-uniformity check, not one pass. | Calibrate on 1,000 nulls (500 salads, 500 real windows), form conformal p-values, check the pass proportion (p̂ ± 3σ) and the p-value histogram on 200 held-out queries, then swap books. | UNRUN (2–3 h). Prediction: coverage holds for the salad direction and fails book-held-out; the p-value histogram spikes at 1, the signature of an uninformative score. |
 
 ## Not run, and not to be read as a result
 

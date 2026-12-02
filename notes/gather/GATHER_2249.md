@@ -2,19 +2,36 @@
 
 Reading only, lane 2. Nothing was fitted, decoded, scored or measured on the eyes; no Eye input file was
 read, hashed or searched, and no cipher was run. The only arithmetic is on published acceptance criteria
-(one χ² cell-count condition and one index-of-coincidence condition), and it is labelled **arithmetic**.
+(one χ² cell-count condition and one index-of-coincidence condition), on one trial-ratio, on one binomial
+bound and on one n-gram table size, and each is labelled **arithmetic**.
 Two public texts were converted with a locally installed OCR package because their PDFs carry no text
 layer; both are journal or conference papers, and the conversions stay in ignored `generated/`.
 
-Clock started with `date -u` at **2026-12-02 07:49:24 UTC**; the run was then continued in a second session
-from **08:32:17** to the end, which added **seven bodies and nine items** (everything from S2249-9 on, and the
-second Stage-5 section). Final counts for the whole step: **18 new sources, 37 information items, 8 ideas**;
-nine further bodies named by the task or met in it are already credited in the record and earn no source, and
+Clock started with `date -u` at **2026-12-02 07:49:24 UTC**, continued in a second session from **08:32:17**,
+and continued again from **08:56:48**; the second session added **seven bodies and nine items**, the third added
+**ten bodies and nine items** (S2249-19 to -28, §"Stage 5 [cont. 2]", and I2249-9/-10/-11). Final counts for
+the whole step: **28 new sources, 46 information items, 11 ideas**;
+twelve further bodies named by the task or met in it are already credited in the record and earn no source, and
 seven named works were not obtained (two lending-only, two paywalled, two with no public copy found, one
-technical report with no accessible copy). The item count, **37**, is above the guide's "about 25": the first
-session counted 25 and the continuation's ten new bodies added twelve rows, each one point from one
-passage. If a reviewer wants the guide honoured, the least load-bearing four are F2249-17, -19, -22 and -30,
-all drawn from bodies read for other rows. Reading and writing minutes are split at the end.
+technical report with no accessible copy). The item count, **46**, is far above the guide's "about 25": the first
+session counted 25, the second added twelve rows and the third nine, each one point from one passage. The note
+keeps them all because the question the step was asked has no single published answer and every row is a
+different failure mode. A reviewer who wants the guide honoured should cut the ten least load-bearing:
+F2249-17, -19, -22, -30, -33, -35, -41, -43, -44 and -45 — each drawn from a body read for other reasons or, in
+the last three cases, taken as a methodological rule from another field rather than as a measurement of text.
+(F2249-46 is kept despite being from another field, because it is the only worked case of the record's own
+situation.) Reading and writing
+minutes are split at the end.
+
+**Third session.** The second session's own note set a 110-minute reading target and stopped at 52 minutes
+because the task's named supply was exhausted — every named body was credited, read, or unobtainable. This
+session therefore took the step's *next* instruction, "follow the most promising references met", and read the
+one thing the whole note was missing: how published detection work *calibrates* a score into a decision
+(the log-likelihood-ratio cost and its decomposition, reliability diagrams, open-set rejection, conformal
+coverage) and how well a *human reader* does at the same task, plus the one standards document that states
+sequence-length and sample-size rules numerically, plus the one worked case of a fixed text yielding a
+"significant" message. Ten bodies, marked **[cont. 2]**. No new arithmetic beyond
+one ratio and one binomial bound, both labelled as arithmetic.
 
 **Continuation session.** The first session stopped at 42 minutes of measured span (34 reading, 10 writing)
 because the sources it was sent to read either already had a row or could not be obtained; the continuation
@@ -100,6 +117,17 @@ of which error to minimise changes which of the two hypothesis tests is appropri
 **length ladder** showing where its decision stabilises, since every short-text source here reports accuracy
 still climbing at the top of its range (F2249-7, F2249-9, F2249-10).
 
+**[cont. 2]** A seventh requirement was added by the third session and is the one the record can act on
+immediately: the judge must emit a **log-likelihood ratio**, be scored as **Cllr against the 1.0 reference** and
+be split into discrimination and calibration loss, so that "the threshold is wrong" and "the score does not
+rank" are different diagnoses (F2249-42). Alongside it: a **reliability diagram** on held-out material, because
+a more accurate scorer is often a worse-calibrated one (F2249-39); a **mismatched** held-out set, because the
+in-domain winner can lose out-of-domain (F2249-40); a negative class of **structured non-prose**, because
+other-language negatives give open-set figures five orders of magnitude better (F2249-41); a **stated α with
+about a hundred null strings, preferably a thousand** (F2249-44); and no substitution of a **human reading** for
+a calibrated test, because the closest published human-detection task is at chance with near-zero agreement
+(F2249-38).
+
 ### [cont.] Which families actually have a *human-gibberish* control, and which do not
 
 The family table below was written before the continuation, so one row needs qualifying rather than
@@ -160,6 +188,7 @@ short answer, family by family, from the sources read:
 | Word-list / dictionary coverage | **no false-positive rate published**; used as a hard prune in practice | requires word boundaries, which "are not language-independent tasks" (F2249-23); where boundaries exist, HeLI's own word models bought extra F1 and speed (S2249-9, §4.2, background) | the record's own OOV ceiling accepted 512/512 nulls (Stage 0) |
 | Hidden Markov / confidence accumulators | **yes, an explicit accept rule with a fitted threshold** (Elworthy) | decisions usually within ~10 words; accuracy 71.6% ungated vs 94.2% gated at one token, with abstention (F2249-20) | threshold chosen empirically, "no sounder theoretical basis" (F2249-20) |
 | Annealing / beam objective over an LM | **no**; only recovery error against known solutions | 4.1% SER at 32 letters with a 6-gram vs 38.3% for exact 3-gram; failure near 2 observations per symbol | reported on solved ciphers only; no null in which a correctly-scoring non-message is accepted (Stage 4) |
+| LLR + Cllr with a discrimination/calibration split **[cont. 2]** | **yes, and it is the reference-anchored kind**: Cllr = 1 for a detector that ignores its input, so "better than nothing" is a number, and PAV splits the loss into ranking and threshold parts | no length law; the requirement is a held-out set of both classes and enough trials that the DET tails are not ragged | the *in-domain* best calibration can lose out-of-domain (Cllr .126 → .376 on mismatched data), and a high-accuracy scorer can be badly calibrated by construction (ECE 16.53% at 3.02% for the smaller model) (F2249-39, F2249-40, F2249-42) |
 
 ## Stage 0 · What the judge is being asked to do, and where lane 1's corner starts
 
@@ -470,6 +499,156 @@ American English** and 0.909–0.941 across Bosnian/Croatian/Serbian
 Length and candidate-set size are not the only axes: **language distance** is a third, and on that axis
 English against Finnish is the easiest pair the record could have been given.
 
+## Stage 5 [cont. 2] · The judge as a likelihood ratio, and the reader as an unmeasured instrument
+
+The task's named supply is exhausted — of the eleven works it names, four were already credited in the record
+(Friedman, the 1993 guide, Dhavare et al. and the annealing family), five could not be obtained, and the rest
+are read above. So this session followed the note's own two open questions, and both turned
+out to have a published literature the record had never touched. Checked against `notes/` and `notes/gather/`
+first: `expected calibration`, `temperature scaling`, `risk-coverage`, `human detection` and `open set` return
+zero note hits (`GREPS.md`).
+
+**(a) A score is not a probability, and a more accurate scorer is often a worse-calibrated one.** Guo et al.
+measure calibration directly as the expected gap between a model's stated confidence and its accuracy (ECE,
+binned, weighted) and find that the gap *grows* with capacity: on CIFAR-100 a 110-layer ResNet is the more
+accurate of the two models and its **ECE is 16.53%** against **3.02% for a 5-layer LeNet**, and a single
+temperature parameter brings the ResNet to **1.26%** on the same scores (F2249-39). The mechanism they give is
+exactly the one that threatens a per-letter judge fitted on a short text: "after the model is able to correctly
+classify (almost) all training samples, NLL can be further minimized by increasing the confidence of
+predictions", so extra capacity lowers the training loss by making the score *sharper*, not better. On the
+image-classification side of the same table, uncalibrated ECE 9.19% falls to **1.85%** under temperature
+scaling.
+
+**(b) The decision-theoretic form the record's judge lacks is a log-likelihood ratio with a two-part cost.**
+van Leeuwen and Brümmer introduce the measure the speech field uses for exactly this: Cllr integrates the
+detection cost over *all* thresholds, has a closed form, and is calibrated so that a detector which ignores its
+input and always outputs "no evidence" scores exactly **Cllr = 1**, i.e. zero bits extracted; a badly calibrated
+detector **exceeds 1** and is "detrimental to use" against that reference (F2249-42). Their decomposition,
+obtained by isotonic regression (PAV) on the scores, splits Cllr additively into a **discrimination loss** (the
+best achievable if the threshold were set correctly) and a **calibration loss** (the part that a monotone
+rescaling could remove), and their worked example is the point: a fused system has "much better discrimination
+power than the single system" while "the calibration error is roughly the same", and restricting trials to
+English moves discrimination more than calibration. Two numbers follow for any judge: *is it better than
+nothing at all* (Cllr < 1), and *is its failure a ranking failure or a threshold failure*.
+
+**(c) The calibration method that wins in-domain loses out-of-domain, and the difference is large.** McLaren et
+al. compare multi-class and binary calibration objectives on the same detector scores, and report the cost of
+the choice at 10-second test segments: on matched LRE09 the two are nearly tied (**Cllr .133 / EER 3.3%** for
+multi-class against **.126 / 3.3%** for binary calibration on the seen-language subset), but on the mismatched
+BABEL set the ranking reverses — multi-class **.313 / 8.1%**, binary **.376 / 9.9%** — and their text says
+plainly that the method which gained in-domain "did not maintain its gain" on the held-out condition (F2249-40).
+How the out-of-set class is *modelled* is worth the same order of magnitude: on LRE09, giving the reject class
+its own model gives Cllr .184 / 4.3%, pooling it .211 / 4.8%, and ignoring it .225 / 5.2%. Their reason for
+using Cllr is itself the recommendation this note needs: it measures "both discriminative power and calibration
+performance, thus avoiding the need to define cost parameters and a detection threshold for a particular
+application" — which is what lets a judge be quoted before anyone knows which error the reader cares about.
+
+**(d) Published open-set false-positive rates are measured against *other natural languages*, which is the easy
+negative.** The one open-set text identifier read here (one-class SVM per language on hashed character 4-grams,
+ν = 0.05, ten languages from several writing systems, sentence-level) reports average **precision 1.000, recall
+0.980, F1 0.989** against **288,000 negative sentences** per language model, English at .998/.975/.986
+(F2249-41). Taken at face value that is a false-accept rate of about one in a hundred thousand at sentence length,
+which contradicts every pessimistic number above — and the reason is the negative class. The negatives are
+sentences in the nine other languages, several in different scripts; a uniform-noise or a frequency-matched
+salad is a harder negative than another language, and the paper's own framing is "does this text belong to
+language L", not "is this text at all". *Arithmetic* on its own table: 3,200 positives against 288,000
+negatives is a 1:90 ratio, so a precision of 1.000 is consistent with a false-accept rate anywhere below about
+10⁻⁵ (the 95% bound for zero events in 288,000 is 3/288,000 = 1.04 × 10⁻⁵) and says nothing about a balanced test.
+
+**(e) A human reading is an instrument with a published measurement, and the measurement is chance.** Clark et
+al. asked crowd evaluators to say whether a ≥100-word text was human- or machine-written, in three domains, with
+780 and 1,170 approved participants in the two experiments. The result: **57.9%** correct against GPT-2 text and
+**49.9%** against GPT-3 text, where chance is 50% and the second figure is not distinguishable from it
+(t = −0.09, p = 0.93); agreement between evaluators is **Krippendorff's α between 0.00 and 0.10**, and the F1
+for spotting the machine text is 0.40–0.60 (F2249-38). Three training interventions — examples, comparison,
+and a combination — produced no reliable gain, with α ≤ 0.11 afterwards, and the free-text reasons evaluators
+gave "often contradicted each other", formality and errors being cited to justify both verdicts.
+
+**(f) An absolute score is meaningless even when the ordering is fine, and this is measured on noise.** The
+detection baseline that the "is this anomalous" literature still uses is the maximum softmax probability, and
+its authors report the number that should be read next to the record's 512/512: random Gaussian noise fed to an
+MNIST classifier receives a predicted-class probability of **91%**. Their conclusion is precise and separates the
+two claims the record keeps merging: the probability "has a poor direct correspondence to confidence" *viewed in
+isolation*, yet the probability of incorrect and out-of-distribution examples is nonetheless *lower* than for
+correct examples, so "capturing prediction probability statistics about correct or in-sample examples is often
+sufficient" for detection (S2249-24, background: supporting F2249-39, no separate item). The same paper's metric
+warning applies to every AUROC the record might quote: AUROC ignores base rates, and AUPR depends on which class
+is called positive.
+
+**(g) The only way to a *guaranteed* false-accept rate is conformal, and its one assumption is the one a decode
+breaks.** Split conformal prediction turns any score into a set with the guarantee P(Y ∈ C(X)) ≥ 1 − α, valid
+for "any (possibly uninformative) score function" and any distribution, provided calibration and test points are
+**i.i.d./exchangeable** (F2249-43). The authors are explicit that the guarantee is *marginal* — averaged over the
+calibration draw, not conditional on the input — that a calibration set of **n = 1000 is sufficient for most
+purposes** for stability, and that with a useless score the sets simply become "a random sample of the label
+space, where that random sample is large enough to provide valid marginal coverage". A judge built this way
+would have a real, checkable α; but a 1,027-glyph decode is a single string drawn from no distribution that the
+calibration books share, so the exchangeability premise fails and only the *reject* direction — salad in, "not
+text" out, where the salad generator matches the calibration nulls — keeps its guarantee.
+
+**(h) The standards literature states the length and sample-size rules in exactly the currency the record
+needs, and its numbers are harsher than anything above.** NIST's random-bit battery fixes α per test and says
+the *number of sequences* must be on the order of 1/α — "for a level of 0.001, a sample should have at least
+1000 sequences" — because with 100 sequences "it would be rare to observe a rejection" and the wrong conclusion
+follows; it also gives per-test minimum sequence lengths that range from **100 bits** (frequency, runs) through
+**1,000 bits** to **38,912** (the overlapping-template test), and expects the *distribution* of p-values across
+sequences to be uniform, not merely the pass proportion to exceed p̂ ± 3σ (F2249-44). Two consequences for a
+judge at 1,027 glyphs: 1,027 clears the small tests and cannot reach the large ones, and a false-accept target of
+1% requires about a hundred independent null strings and preferably a thousand — the record's 512-packet nulls
+are just adequate, and its single-decode accept call is not a sample at all.
+
+**(i) The one place a length-versus-false-positive pair is published as a formula is watermark detection, and
+its failure mode is entropy.** A detector that looks for a generator's list rule tests H₀ = "written with no
+knowledge of the rule" with a one-proportion z-test, z = 2(|s|_G − T/2)/√T, and at a threshold of z > 4 the
+false-positive rate is the one-sided p-value **3 × 10⁻⁵**, reached by "any watermarked sequence with 16 or more
+tokens" in the ideal case; at 128 tokens the published sensitivity is **98.4%** (99.6% with beam search), and the
+paper names the failures: "low-entropy (undetectable) sequences", typically memorised text (F2249-45). Two
+lessons transfer, one favourable and one not. Favourable: a judge *can* be given a closed-form operating point at
+our length if the alternative is a known generative rule, which is exactly what the record's rule families are.
+Unfavourable: the power of a likelihood-based detector falls where the text is most predictable, so a decode of
+repetitive or formulaic prose is the hardest case, not the easiest — the same finding as F2249-34's
+non-monotonic truncation curve, from a different field.
+
+**Arithmetic on the n-gram family at m = 83, which the sources' 27-letter examples hide.** The number of cells
+is 83² = **6,889** bigrams, 83³ = **571,787** trigrams and 83⁴ = **47,458,321** four-grams. A 1,027-glyph string
+supplies at most 1,026 bigram, 1,025 trigram and 1,024 four-gram *observations*, so the share of each table that
+can possibly be seen is 14.9%, **0.18%** and **0.0022%** — and the no-adjacent-repeats property means the bigram
+figure cannot exceed 1,026. At a 27-letter alphabet the same counts are 729, 19,683 and 531,441, i.e. 141% (more
+observations than cells), 5.2% and 0.19%. So the reachable share of the trigram table is about **29 times
+smaller** at 83 than at 27, and of the four-gram table about **87 times** smaller. The smoothing collapse
+F2249-9 and F2249-14 measure is therefore not a tuning accident at our parameters, and the add-one failure ("too
+much probability mass is moved to all the zeros") is correspondingly worse. This is arithmetic on published
+table sizes and the published 1,027-glyph count, not a measurement.
+
+**(j) The one worked case of a "significant message" found in a fixed text, and how it was settled.** McKay,
+Bar-Natan, Bar-Hillel and Kalai re-examined the equidistant-letter-sequence claim on the 78,064 letters of
+Genesis and settled it without any new statistic: they wrote a rival word list for the same 32 rabbis (83
+appellations kept, 20 deleted, 29 added, each change defensible), and that list produces a "significance level
+of **one in a million**" in the first 78,064 letters of a Hebrew translation of *War and Peace* while producing
+"an uninteresting result in Genesis" (F2249-46). Their own permutation test confirms the scale of the original
+figure rather than disputing it — ranks of **5 × 10⁻⁶** and **4 × 10⁻⁶** with one million permutations,
+**1.9 × 10⁻⁶** and **6.8 × 10⁻⁷** with two hundred million — so the lesson is not "the p-value was wrong" but
+"the p-value was measuring the search, not the text": their conclusion is that the solution "lies in considering,
+not fitting of the tests to the data, but **fitting of the data to the tests**", and their decisive evidence is
+that an independent re-enactment "produced results in line with random chance". Two things transfer to a
+1,027-glyph judge. First, the control that decided it was *a different text of the same length under the same
+rule*, which is a null this record has never run at scale. Second, the freedom that produced the result was a
+list "more than twice as large as the set actually used" — a countable number of free choices, not a subtle
+statistical error, and the record's rule families (551,286 non-translation affine rules, the 83! gauge, the
+per-letter swaps) carry far more of them.
+
+**What this adds to the answer in brief.** The earlier sections said a judge needs a reject option, a matched
+null and a length ladder. These ten bodies say what the *output* has to be and how to score it: a
+log-likelihood ratio, reported as Cllr against an uninformative reference of 1, decomposed into discrimination
+and calibration (F2249-42), with a reliability diagram or ECE attached because a high-accuracy scorer can be
+badly calibrated by construction (F2249-39), recalibrated on a *mismatched* held-out set because the in-domain
+winner can lose out-of-domain (F2249-40), tested against a negative class that is structured non-prose rather
+than another language (F2249-41), and not replaced by a human reading, because the closest published
+human-detection task sits at chance with near-zero agreement (F2249-38). In the record's own currency: the 1042
+judge that accepts 13–14 of 32 salads while keeping 30 of 32 real controls would, on a balanced mix, have a Cllr
+above the reference 1, and its published symptom — null scores *above* the bottom of the real distribution — is
+a calibration loss, not a discrimination loss, which is why re-tuning its threshold has never fixed it.
+
 ## Sources
 
 Every row was opened and read in this step. "Read" names the sections actually read. Nothing is counted
@@ -495,6 +674,16 @@ from a search-result snippet.
 | S2249-16 | [Eder, *Does Size Matter? Authorship Attribution, Small Samples, Big Problem*, Digital Humanities 2010 (abstract and figures of the 2015 DSH paper)](https://dh2010.cch.kcl.ac.uk/academic-programme/abstracts/papers/pdf/ab-744.pdf) | full text of the 4-page DH2010 abstract, Experiments I–III and Figs. 1–3 | Controlled sampling experiment (500, 600, …, 20,000 words, repeated excerpts, Delta on 200 most frequent words) over English, Polish, German, Hungarian and French novels, English and Latin poetry, Latin prose and Greek epic; the minimum sample at which attribution stabilises, per corpus. |
 | S2249-17 | [Jauhiainen, Jauhiainen and Lindén, *HeLI-OTS, Off-the-shelf Language Identifier for Text*, LREC 2022](https://aclanthology.org/2022.lrec-1.416.pdf) | full text, §2–3 (method), §4 (package), §5.1–5.2 (evaluation), Table 4 | The released identifier: 200 languages, seven feature files per language at 10,000 features each, ~1,900–2,000 sentences/second on one core; results on two test sets against fastText; notes on dialectal Finnish. |
 | S2249-18 | [Jauhiainen and Lindén, *Improving Language Coverage on HeLI-OTS*, SIGUL 2024](https://aclanthology.org/2024.sigul-1.15.pdf) | full text, §1–3 (undetermined handling), Table 1, per-language sections | How the released identifier outputs "und": no letters from any modelled alphabet, or a confidence score below a per-language threshold, where the confidence score is the margin between the best and second-best language scores; measured rejection volumes on unseen corpora. |
+| S2249-19 | [Clark, August, Serrano, Haduong, Gururangan and Smith, *All That's "Human" Is Not Gold: Evaluating Human Evaluation of Generated Text*, ACL 2021](https://arxiv.org/pdf/2107.00061) | full text (16 pp), §§2.2–2.4, §3.2–3.3, Table 1 | Crowd evaluation of 100-word-or-longer texts in three domains (stories, news, recipes); 780 (§2) and 1,170 (§3) approved participants; human-versus-GPT-2 and human-versus-GPT-3 discrimination; Krippendorff's α; three training interventions; free-text reason analysis |
+| S2249-20 | [Guo, Pleiss, Sun and Weinberger, *On Calibration of Modern Neural Networks*, ICML 2017](https://arxiv.org/pdf/1706.04599) | full text (14 pp), §2–3, Table 1, Fig. 1–2 | ECE/MCE definitions and reliability diagrams; the capacity-versus-calibration experiment on CIFAR-100; the training-dynamics argument; temperature, vector and matrix scaling compared on six datasets |
+| S2249-21 | [McLaren, Ferrer, Castan and Lawson, *Calibration Approaches for Language Detection*, Interspeech 2017](https://www.isca-archive.org/interspeech_2017/mclaren17_interspeech.pdf) | full text (5 pp), §2–3 definitions, §5.1–5.2, Tables 1–2 | Multi-class versus binary calibration objectives for language detection LLRs; Cllr and EER on LRE09 Deployment and on mismatched BABEL, 10-second segments; the cost of how the out-of-set class is modelled |
+| S2249-22 | [Malmasi, *Open-Set Language Identification*, arXiv:1707.04817 (2017)](https://arxiv.org/pdf/1707.04817) | full text (10 pp), §2.1, §4–6, Table 2 | One-class SVM per language on hashed character 4-grams; ten languages from several writing systems; 32k sentences per language; sentence-level test of 3,200 positives against 288,000 negatives per model; per-language precision/recall/F1 |
+| S2249-23 | [van Leeuwen and Brümmer, *An Introduction to Application-Independent Evaluation of Speaker Recognition Systems*, in Speaker Classification I (LNCS), 2007](https://lands.cls.ru.nl/literature/leeuwen.2007.12.pdf) | full text (27 pp), §3.1–3.4, Fig. 1–3, §3.6, Fig. 5–6 | The LLR form of a detection score, Cllr and its closed form, the uninformative reference detector, the PAV/isotonic discrimination-versus-calibration decomposition, DET and APE curves, the sample-size and 1:10 trial-ratio caveats |
+| S2249-24 | [Hendrycks and Gimpel, *A Baseline for Detecting Misclassified and Out-of-Distribution Examples in Neural Networks*, ICLR 2017](https://arxiv.org/pdf/1610.02136) | full text (12 pp), §1–2 (metrics), §3 | Maximum softmax probability as an anomaly score; the 91% confidence on Gaussian noise; the AUROC/AUPR base-rate argument; the in-distribution versus out-of-distribution score comparison. **Background: quoted, not counted** (`notes/gather` has no prior row for it, but its one point is a supporting instance of F2249-39). |
+| S2249-25 | [Angelopoulos and Bates, *A Gentle Introduction to Conformal Prediction and Distribution-Free Uncertainty Quantification*, arXiv:2107.07511 (2022)](https://arxiv.org/pdf/2107.07511) | ch. 1–2 (split conformal), §2.1 (score functions), §4.4 (calibration-set size), selected appendices | The coverage guarantee and its assumptions, marginal versus conditional coverage, the score-function-independence result, calibration-set size and the Beta coverage distribution, exchangeability as the single premise |
+| S2249-26 | [NIST, *A Statistical Test Suite for Random and Pseudorandom Number Generators for Cryptographic Applications*, SP 800-22 Rev. 1a (2010)](https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-22r1a.pdf) | §2 (test descriptions and minimum lengths), §4.2 (proportion of sequences, p-value uniformity), §5 (interpretation and recommendations) | Per-test minimum sequence lengths (100, 1,000 … 38,912 bits), α guidance (0.001–0.018), the rule that the number of sequences should be ~1/α, the pass-proportion interval p̂ ± 3σ, and the p-value-uniformity check |
+| S2249-27 | [Kirchenbauer, Geiping, Wen, Katz, Miers and Goldstein, *A Watermark for Large Language Models*, ICML 2023](https://arxiv.org/pdf/2301.10226) | full text (13 pp), §1–2, §4.1 (hard watermark), §6 (sensitivity), Table 1 | A one-proportion z-test against H₀ = "no knowledge of the red-list rule"; the z > 4 threshold and its 3 × 10⁻⁵ one-sided p-value; the minimum detecting length (16 tokens ideal, 128 tokens practical at 98.4%); the type-II analysis and its low-entropy failure cases |
+| S2249-28 | [McKay, Bar-Natan, Bar-Hillel and Kalai, *Solving the Bible Code Puzzle*, Statistical Science 14(2), 1999](https://users.cecs.anu.edu.au/~bdm/dilugim/StatSci/StatSci.pdf) | full text (45 pp), §1 (ELS definition), §2 (permutation test), §6 (War and Peace), §12 (conclusions) | The equidistant-letter-sequence experiment on the 78,064 letters of Genesis; WRR's permutation ranks and their refinement with 200 million permutations; the rival appellation list and its one-in-a-million result in War and Peace; the "fitting of the data to the tests" diagnosis; the independent re-enactment at chance |
 
 ## Information
 
@@ -540,6 +729,15 @@ glyphs, no adjacent repeats, nine bodies with shared openings). Quoted numbers b
 | F2249-35 | [S2249-16, Experiment I, Figs. 1–2](https://dh2010.cch.kcl.ac.uk/academic-programme/abstracts/papers/pdf/ab-744.pdf) | In a controlled length sweep of a word-frequency (Delta) classifier, "samples shorter than 5000 words provide a poor 'guessing'" and "below the size of 3000 words, the obtained results are simply disastrous"; the critical point lay between **5,000 and 10,000 words** for most corpora, 3,500 for the two poetic corpora and 2,500 for Latin prose, with no significant difference between inflected and non-inflected languages. | The word-frequency family — the one a dictionary or word-list judge would use — has a published floor of thousands of words. A 1,027-glyph decode is roughly **200 words**, ten to twenty-five times below that floor, so any word-level judge on the Eyes must either supply a segmentation and accept the multiple-comparison cost (I2249-8) or not use this family at all. |
 | F2249-36 | [S2249-17, §3, §5.2, Table 4](https://aclanthology.org/2022.lrec-1.416.pdf) | The Finnish-built identifier, evaluated on 1,074,939 sentences over 110 languages, scores **micro F1 0.993 against fastText's 0.822** but **macro F1 only 0.699 against 0.536** — "fastText makes an error with every fifth sentence and HeLI-OTS just once in a hundred" — while macro shows roughly a third of the languages poorly served (worst: Palatine German recall 0.0001, Central Bikol F 0.017, Sardinian recall 0.016). The paper also records that **dialectal Finnish was identified as Livvi-Karelian** until ten dialect models were added, and that at 100 characters the method has "eight times fewer recall errors and five times fewer precision errors" than the second-best method. | Two lessons for a judge: an aggregate score hides per-language collapse, so an English/Finnish verdict must report the **per-language** rate, not the average; and Finnish's nearest neighbour is a related language (Livvi-Karelian), so a Finnish misjudgement will look like a language confusion rather than like noise — which is why a "neither" option (F2249-13) cannot be replaced by "pick the closer of two". |
 | F2249-37 | [S2249-18, §1–3 and Table 1](https://aclanthology.org/2024.sigul-1.15.pdf) | A production identifier's reject rule is exactly the mechanism F2249-20 recommends: the confidence score is the **difference between the best and second-best language scores**, and a text is tagged **"und"** when that margin falls below a per-language threshold (or when it contains no letters of any modelled alphabet). The measured cost is large and honest: of 142,628 Aymara lines, **74,953 stayed undetermined** and 26,096 were labelled Quechua; other languages show similar bleeding to geographic neighbours. | A published accept/reject rule with real numbers, and the second independent confirmation that the reject option costs coverage: most of an out-of-domain corpus is refused, not classified. A judge for the Eyes that never says "und" is missing the only published mechanism that keeps its false-accept rate down. |
+| F2249-38 | [S2249-19, Table 1, §2.4, §3.2](https://arxiv.org/pdf/2107.00061) | Evaluators choosing between human and machine text of ≥100 words were correct **57.9%** of the time against GPT-2 text and **49.9%** against GPT-3 text (chance 50%; t = −0.09, p = 0.93 for the latter), with per-domain GPT-3 accuracy 0.48/0.51/0.50, F1 at spotting the machine text 0.40–0.60, **Krippendorff's α 0.00–0.10**, and no reliable gain from any of three training interventions (α ≤ 0.11 after). Free-text justifications "often contradicted each other", citing the same features for both verdicts. | The record's fallback position — "a reader looked at it and it is not text" — has a published measurement on the closest analogue, and the measurement is chance with near-zero agreement. A judgement that "the continuation is not readable" is therefore not evidence about the plaintext unless the reader is calibrated on the same null; which is what I2249-9 asks for. |
+| F2249-39 | [S2249-20, §1, §3, Fig. 2, Table 1](https://arxiv.org/pdf/1706.04599) | Calibration is measured as the weighted gap between confidence and accuracy (ECE, 15 bins). On CIFAR-100 the **more accurate** 110-layer ResNet has **ECE 16.53%** against **3.02%** for a 5-layer LeNet, and one temperature parameter cuts the ResNet to **1.26%** on the same scores; on the image side, an uncalibrated 9.19% falls to **1.85%**. The stated mechanism: once training samples are classified correctly, "NLL can be further minimized by increasing the confidence of predictions", so capacity buys sharpness rather than correctness. | A judge can rank well and report nonsense confidences, and the two failures are independent. Any "the score is X, so the decode is probably text" step needs a reliability diagram on held-out material at the record's own length; the record has never produced one, and its 512/512 NONE acceptance is the signature of a score whose scale, not whose ordering, is wrong. |
+| F2249-40 | [S2249-21, Table 1, Table 2, §5.1–5.2](https://www.isca-archive.org/interspeech_2017/mclaren17_interspeech.pdf) | Same scores, two calibration objectives: on matched LRE09 (seen languages) multi-class **Cllr .133 / EER 3.3%** against binary **.126 / 3.3%**, a near-tie; on mismatched BABEL, multi-class **.313 / 8.1%** against binary **.376 / 9.9%**, a reversal, and the authors state the in-domain gain "did not maintain" on the held-out condition. Modelling the reject class separately is worth the same order: LRE09 out-of-set model individual **.184 / 4.3%**, pooled **.211 / 4.8%**, ignored **.225 / 5.2%**. Cllr is preferred precisely because it measures "discriminative power and calibration performance" without fixing a threshold. | For a 1,027-glyph decode every calibration set is mismatched — the decode is not a book, not a UDHR page and not a 10-second segment. A judge tuned on natural prose and quoted on a decode is in the BABEL column, not the LRE09 one, and the published penalty for that move is about +0.06 to +0.15 Cllr. |
+| F2249-41 | [S2249-22, §2.1, §4–5, Table 2](https://arxiv.org/pdf/1707.04817) | A one-class SVM per language (linear kernel, ν = 0.05, character 4-grams hashed to 2^18 with MurmurHash3), trained on 28,800 sentences of one language and tested at sentence level against 3,200 positives plus **288,000** negatives from nine other languages in several writing systems, gives average **P 1.000 / R 0.980 / F1 0.989**; English .998/.975/.986. | The strongest published open-set false-accept figure in this note, and it is measured against *other natural languages*, i.e. the easy negative. **Arithmetic** on its own design: 3,200 against 288,000 is a 1:90 ratio, so precision 1.000 only bounds the false-accept rate below ~3 × 10⁻⁵ *for that negative class*, and nothing in the paper tests a shuffled or frequency-matched non-language. |
+| F2249-42 | [S2249-23, §3.1–3.4, Figs. 1–3, §3.6](https://lands.cls.ru.nl/literature/leeuwen.2007.12.pdf) | A detection score is treated as a **log-likelihood ratio**, and its quality as Cllr, the detection cost integrated over every threshold, which has a closed form. The scale is fixed so that a detector ignoring its input scores **Cllr = 1** (zero bits extracted); 1 − Cllr is the information the detector extracts; a badly calibrated detector "can do worse than this", exceeding 1 and being "detrimental to use". Isotonic regression (PAV) on the scores splits Cllr additively into **discrimination loss** and **calibration loss**, and the worked comparison shows a fused system with much better discrimination and roughly the same calibration error, while restricting trials to one language moves discrimination more than calibration. Trial ratios of 1:10 and the raggedness of DET tails at low error counts are both flagged. | This is the missing output format and the missing scorecard in one: a judge should emit an LLR, be reported as Cllr against the 1.0 reference, and say whether its failure is ranking or threshold. The record's best judge — 30/32 real kept, 13–14/32 salads accepted — is above the reference on a balanced mix, and its symptom (null scores above the bottom of the real range) is a calibration loss, which is why threshold re-tuning has never fixed it. |
+| F2249-43 | [S2249-25, ch. 1–2, §2.1, §4.4](https://arxiv.org/pdf/2107.07511) | Split conformal prediction gives sets with **P(Y ∈ C(X)) ≥ 1 − α** for *any* score function and any distribution, but only under i.i.d./exchangeability of calibration and test points; the guarantee is **marginal** (averaged over the calibration draw) and not conditional; usefulness is "primarily determined by the score function", and a useless score yields "a random sample of the label space, where that random sample is large enough to provide valid marginal coverage"; **n = 1000** calibration points is "sufficient for most purposes" for stability, with coverage itself a Beta-distributed random variable at finite n. | The rigorous form of the record's 1%-false-accept target: it needs a calibration set of nulls *and* real texts, a stated α, and a check of exchangeability. A decode is exchangeable with no book, so only the reject direction (salad → "not text") inherits the guarantee, which sharpens I2249-3 rather than replacing it. |
+| F2249-44 | [S2249-26, §2, §4.2, §5](https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-22r1a.pdf) | Per-test minimum sequence lengths run from **100 bits** (frequency, runs) and **1,000 bits** to **38,912 bits** (overlapping template); α is to be fixed in **[0.001, 0.018]**; the *number of sequences* must be "on the order of the inverse of the significance level (α⁻¹)" — "for a level of 0.001, a sample should have at least 1000 sequences" — because with only 100 sequences "it would be rare to observe a rejection" and the wrong conclusion "may be drawn"; acceptance is judged by the pass proportion lying within **p̂ ± 3σ** (e.g. .99 ± .0094 at m = 1000) **and** by the p-values being uniform across sequences. | The standard's own arithmetic says a 1% false-accept claim needs ~100 independent null strings and preferably ~1,000, and that a test whose minimum length exceeds the text simply cannot be applied. The record's 512 null packets meet the sample rule; its per-decode accept call has a sample size of one, which no published battery would accept as a verdict. |
+| F2249-45 | [S2249-27, §4.1, §6, Table 1](https://arxiv.org/pdf/2301.10226) | With T tokens, the detector's statistic is z = 2(|s|_G − T/2)/√T under the null "written without knowledge of the rule"; rejecting at **z > 4** has a false-positive rate of **3 × 10⁻⁵** and is reached by any sequence of **16 or more** tokens in the ideal case, while at **128 tokens** the measured sensitivity is **98.4%** (99.6% under beam search). The stated failure mode is "low-entropy (undetectable) sequences", usually memorised human text, with 100% detection on the 375/500 generations above the 25th entropy percentile. | The only closed-form length/α pair in this note: at our length the operating point is not the problem — if the alternative is a *known* generative rule, a 1,027-glyph string is 8× the 128-token rung. But the paper also publishes the counter-intuitive part: power collapses where the text is predictable, so a repetitive decode is the hard case. **Arithmetic**: 1,027 glyphs against 128 tokens is a ratio of about 8. |
+| F2249-46 | [S2249-28, §2, §6, §12](https://users.cecs.anu.edu.au/~bdm/dilugim/StatSci/StatSci.pdf) | In a 78,064-letter text, an equally defensible rival word list (83 appellations kept, 20 deleted, 29 added) yields a "significance level of one in a million" in a Hebrew *War and Peace* and "an uninteresting result in Genesis"; the original permutation ranks are 5 × 10⁻⁶ and 4 × 10⁻⁶, refined to 1.9 × 10⁻⁶ and 6.8 × 10⁻⁷ with 2 × 10⁸ permutations, so the statistic was not miscalculated; the resolution is "not fitting of the tests to the data, but fitting of the data to the tests", and an independent re-enactment gave "results in line with random chance". | The canonical worked case of the record's exact situation — a fixed text, a large rule space, a striking "significance" — and the standard that settled it: a matched different text of the same length under the same rule, plus a count of free choices. The record has neither, and its rule families carry far more freedom than a doubled word list. Scale caveat: 78,064 letters is 76 times a 1,027-glyph decode, so the published one-in-a-million is not a number the record can quote at its own length. |
 
 ## Ideas
 
@@ -556,6 +754,10 @@ about published numbers or about the published glyphs, not about a fitted key.
 | I2249-6 | **HUMANNULL** — replace the shuffle null with published *human-produced* meaningless text: the 42 transcribed gibberish documents of Gaskell–Bowern are public data (no login), can be cut to 1,027 characters and rank-mapped onto the 83-glyph alphabet, and give the judge a null that keeps word shape and word-length structure. | F2249-29, F2249-30 | Score 42 gibberish documents × 10 windows of 1,027 characters and the same number of real English and Finnish windows of the same length with the record's best existing judge; report false-accept on imitated text against the shuffle-null floor and a frequency-only baseline. | A frequency-only or OOV-ceiling judge accepts imitated text at essentially the real-text rate (≥90%), so the record's nulls have been measuring the wrong difficulty; only the positional-bias statistics that Gaskell–Bowern rank highest will separate the two classes at this length. | 2–3 h |
 | I2249-7 | **ENTROPYBIAS** — put a number on the record's own warning that "in-sample finite-book H1 can overstate predictability", by measuring the plug-in h2/H1 bias at exactly 1,027 units on public English and Finnish. | F2249-26 to F2249-30, cited §4.2 of S2137-13, `notes/WORD_CAP_REDTEAM_20261101.md` | Sample public English and Finnish at window sizes 200, 500, 1,027 and 10,000 characters (and word units), 1,000 draws each; report mean bias and standard deviation of the plug-in conditional entropy; then recompute `log2(41) − H` and the word-cap unicity figure with the corrected H. | The bias at 1,027 characters is 0.2–0.8 bits low, so the unicity and cap arithmetic built on `log2(41) − H` is optimistic by several percent, and the scatter at that length is larger than the between-book difference the record treats as meaningful. | 1.5–2 h |
 | I2249-8 | **SEGJOINT** — test whether the word-list family can be used at all without a segmentation, by scoring language and word boundaries jointly and measuring how much the extra freedom inflates false accepts. | F2249-23, F2249-27 | Build a joint scorer over {English, Finnish, neither} × segmentations of a 1,027-glyph string, with the segmentation prior fixed on held-out books; compare false-accept on matched salads against the same scorer with word boundaries supplied. | The joint search accepts a large multiple of the supplied-boundary false-accept rate, because a 1,027-glyph string has astronomically many segmentations and each is a fresh chance to fit; so "no segmentation" is not a technicality but a power loss that must be paid for. | 3 h |
+| I2249-9 | **CLLRAUDIT [cont. 2]** — recast the record's best readability judge as a log-likelihood ratio and report Cllr, split into discrimination and calibration loss, instead of an accept/reject count. | F2249-39, F2249-40, F2249-42 | Take the frozen 4-gram and OOV judge (`results/small_key_gate_20261102/`), map its score to an LLR by isotonic regression on a *development* half of the 384 real packets and the 512 NONE packets, then evaluate on the held-out half plus matched salads; report Cllr, Cllr − Cllr_min, and ECE, on a 50/50 and a 1:10 mix. | Cllr > 1 on the 50/50 mix — i.e. the judge is worse than saying nothing — and the decomposition puts most of the excess in the calibration term, not the discrimination term; so no threshold move can rescue it and only a new feature family can. | 2–3 h |
+| I2249-10 | **EASYNEG [cont. 2]** — move the null from "other natural languages" to "structured non-prose" in the record's own reject test, following Malmasi's design with a harder negative class. | F2249-41, F2249-23 | Score 1,027-glyph strings from four negative classes: nine other natural languages (including Livvi-Karelian, Estonian, Hungarian, German), frequency-matched no-double salads, Gaskell–Bowern gibberish cut to length, and real English/Finnish windows; report precision, recall and the false-accept rate for each negative class separately at the same operating point. | The other-language false-accept rate is at least an order of magnitude lower than the salad rate, so the published open-set figures (1.000 precision over 288,000 negatives) are reproduced only for the easy class and the record's judge has been failing on the hard one. | 2 h |
+| I2249-11 | **CONFBATTERY [cont. 2]** — build the judge as a split-conformal reject test with a stated α, then *test its own coverage* on a held-out batch, following the standard battery's two-part acceptance rule rather than a single pass proportion. | F2249-43, F2249-44 | Calibrate on 1,000 null strings (500 matched salads, 500 real prose windows of 1,027 glyphs), form the conformal p-value for a 1,027-glyph query, and check both the pass proportion (p̂ ± 3σ) and the uniformity of p-values across 200 held-out queries; repeat with the calibration and query sets swapped between books and between salad families. | Marginal coverage holds for the salad direction (≈1 − α within the binomial band) but fails for the book-held-out direction, so the test certifies "not a salad" without certifying "is text" — and the p-value histogram shows a spike at 1 for the salads, which is the published signature of an uninformative score rather than a good one. | 2–3 h |
+
 
 ## Duplicates and already-covered rows (no credit)
 
@@ -584,6 +786,17 @@ the word `sinkov` appears in nine gather notes and in every case refers to an *a
 reading — which is why F2249-1's second-hand quotation of the Sinkov critique is the record's first actual
 statement of what that statistic does not have.
 
+**Third session's check.** The five new bodies are clean on the same test: `expected calibration`,
+`temperature scaling`, `risk-coverage` and `human detection` return zero hits across `notes/` and
+`notes/gather/`, and `open set` returns only S2249-18's own "open-set" usage in this note plus one unrelated
+GATHER_2148 line. `Guo` and `Clark` return many hits as surnames (Guo Jun in the CIPHERTEXT notes, Clark's
+optimisation papers at S2158-1), none of which is either body. The one near-duplicate is real and is recorded
+rather than counted: **the annealing slot in Stage 4 is already covered by three credited bodies** — Clark and
+Dawson's optimisation heuristics (S2158-1, mean key entries correct rising from 10.73/27 at 100 positions to
+25.08/27 at 800), Kopal's fixed-temperature homophonic annealing (S2158-25), and Tamburini's coupled annealers
+(S2158-24) — so no new annealing body was sought and the family table's annealing row is unchanged apart from
+the pointer. That is also the reason this session spent its reading on calibration rather than on Stage 4.
+
 ## Found, not read
 
 | Work | Why it is here | What the record can say |
@@ -594,14 +807,13 @@ statement of what that statistic does not have.
 | Botha and Barnard (2012), *Factors that affect the accuracy of text-based language identification* (Computer Speech and Language) | Elsevier paywall, and a continuation query to the University of Pretoria repository (`repository.up.ac.za`) returned no record; the same-titled 2007 conference paper and the 2008 thesis were not obtained | The survey's description at F2249-12 only. |
 | Ganesan and Sherman, *Statistical techniques for language recognition: an empirical study using real and simulated English*, Technical Report TR CS-93-03 (UMBC, 28 Sept 1993, 48 pp); also cited by the authors as CS-TR-3036/UMIACS-TR-93-16 (UMD, July 1993) and, in one self-citation, as **TR CS-93-02** (UMBC) | re-checked in the continuation: Sherman's UMBC page (`cisa.umbc.edu`) hosts only the two journal PDFs (`ShermanCryptologia93.pdf`, `ShermanCryptologia94.pdf`), the MD-SOAR items are those same two journal versions, and the DSpace discover endpoint 404s; no copy of the report itself is reachable | Only its existence and the fact that it carries **Figure 16 and Table 4**, the 0th-order-versus-1st-order power table the Cryptologia version defers to. Its numbers are not quoted. |
 | Forsyth and Savi-Naini (1993), *Automated cryptanalysis of substitution ciphers* | DOI only (10.1080/0161-119391868033), no open body after a Web of Science/Crossref sweep; the 1986/1987 predecessors are equally closed | Nothing beyond the citation. The named Stage 2 slot is covered by the already-credited Nuhn and Dhavare bodies. |
-
 | Dunning, *Statistical Identification of Language* (CRL memo MCCS 94-273, NMSU, 1994) | the CiteSeerX and Semantic Scholar copies return empty objects or HTML shells, and no other open copy was located. Its length statement — works "moderately well" at 10 characters and "very well" at 50 or more — is therefore known here only from a bibliographic abstract, not from the body, and is **not counted**; the same applies to its additive-smoothing variant of the likelihood-ratio statistic | Nothing quotable from the body. The statistic itself is covered from a body that is read (S2249-1's ML/S results) |
 
 A link collected but not opened earns nothing and is deliberately absent from this table.
 
 ## Timing
 
-Two sessions, `date -u` samples behind the split.
+Three sessions, `date -u` samples behind the split.
 
 **Session 1 (07:49:24–08:33).** Stage 0 record reads and the duplicate greps 07:49–07:58 (9 min reading);
 source retrieval, the two OCR conversions and reading of the eight bodies 07:58–08:12 (14 min, mixed retrieval
@@ -618,14 +830,25 @@ Fast-DetectGPT and Eder 2010 at 08:46–08:52 (6 min); HeLI-OTS 2022, SIGUL 2024
 (about 20 minutes of writing between 08:44 and 08:58). Span **26 minutes: about 25 reading, 20 writing
 overlapped**, i.e. the session was short and dense rather than long.
 
-**Whole step: 67 minutes of measured span — roughly 52 minutes reading sources and 22 minutes writing, with
-about 7 minutes of the two overlapping in session 2.** That is well under the 110-minute reading target the continuation set,
-and the shortfall is supply, not padding: of the bodies the task named, two were already credited (a further
-section earns no source) and seven could not be obtained at all — Sinkov, Beker–Piper, Sibun–Reynar, Dunning's
-1994 memo, Botha–Barnard, Forsyth–Savi-Naini, and the Ganesan–Sherman technical report that carries the only
-published power table against a frequency-matched null. The ten follow-on bodies read here are what the
-remaining supply contained; reading further would have meant unicity-distance or redundancy theory, which
-this task reserves for the next lane-2 step.
+**Session 3 (08:56:48–09:27).** Re-reading this note, the three record files the task names and the duplicate
+greps, 08:56–08:59 (3 min reading). Retrieval and reading of ten bodies, 08:59–09:19: Clark, Guo and McLaren
+08:59–09:03; Malmasi and van Leeuwen–Brümmer 09:03–09:06; Hendrycks, Angelopoulos and the NIST suite 09:06–09:10;
+Kirchenbauer 09:10–09:12; McKay et al. 09:15–09:19, after two failed URL guesses (13 fields and a 404 page)
+(16 min reading, with PDF extraction and quoting). Note edits, the three receipts files and the pending rows
+09:00–09:27, with a final pass re-checking the quoted numbers against the extracts (writing, overlapping the
+reading above). Span **30 minutes: about 16 reading, about 26 writing.**
+
+**Whole step: 98 minutes of measured span, roughly 75 minutes reading sources and 56 minutes writing,
+with about 20 minutes of the two overlapping.** Elapsed span was close to the 110 minutes the continuation set;
+*reading* minutes were below that, and the shortfall is supply, not padding. Of the bodies the task named, two
+were already credited (a further section earns no source) and seven could not be obtained at all — Sinkov,
+Beker–Piper, Sibun–Reynar, Dunning's 1994 memo, Botha–Barnard, Forsyth–Savi-Naini, and the Ganesan–Sherman
+technical report that carries the only published power table against a frequency-matched null. The nineteen
+follow-on bodies read across the three sessions are what the remaining supply contained; the honest boundary is
+that reading further would have meant unicity-distance or redundancy theory, which this task reserves for the
+next lane-2 step. The closing minutes went to verification of quoted numbers against the extracts (the χ²/IC
+arithmetic, the NIST minimum lengths, Guo's three ECE values) and to receipts rather than to new bodies, because
+every remaining candidate on the list was already credited.
 
 The deliverables are this note, the compact receipts under `results/gather_2249_20261202/`, and the pending
 ledger rows for lane 1.
