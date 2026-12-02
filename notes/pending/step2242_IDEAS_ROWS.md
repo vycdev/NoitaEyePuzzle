@@ -49,3 +49,26 @@ Ideas added, none run (full text and predictions in `notes/gather/GATHER_2242.md
 13. Re-draw the `8-fi` control cell with 60 draws (4–5 h).
 
 Plain-English continuation summary for the daily block. I then checked the live reader gates, the whole-message power arm, the readability instrument and the big literal-deck long job against their own saved results, and found five places where a run that ran out of time is written down as a run that found nothing, plus four next steps that exist only inside their own notes and were never carried out. The clearest new fact is that the record has no adopted readability judge at all: the newest one refused adoption, and the Finnish grid it replaced is degenerate rather than mis-tuned.
+
+## Continuation rows (session 3)
+
+| Row | Hypothesis / record claim | Test or check | Result | Two pointers |
+| --- | --- | --- | --- | --- |
+| 2242-M | The naming-free Eye line is unrun, or capped. | Read `EYE_RESULTS.json` and the note's own depth table. | **17 cells ran, none capped.** Every one `EYE_EMPTY`, `legal_keys 0`, `capped false` in all 85 output files, ≤ 2.77 s, body depths 4–11; the note says depths are lower bounds and no exhaustive replay is claimed. The ledger says "all capped … no Eye authorization" (34189) and the record's other naming-free row is a genuine cap (36332, step 1130). | `results/naming_nonaffine_20261103/EYE_RESULTS.json`; `notes/NAMING_NONAFFINE_20261103.md:40,66-78` |
+| 2242-N | CRIBL1249's two-window shared-reader crib was never run (my own session-1 row). | Follow the NEXT to step 1481. | **Wrong: it ran the same day.** T2 and T9 both refute 7/80; all 8 true cribs and 73/80 wrong cribs **timed out**, so 7/80 is a cap floor. Retracts I2242-5 and shortens the unrun list to four. | `results/tiedcrib_1481_20261119/PILOT.json`; `notes/IDEAS.md:41038` |
+| 2242-O | The 31-card rung is a capability wall. | Put the four 31-card receipts on one axis. | **It is a budget and language surface:** 0/4 at 1,200 s (two arms censored), 1/4 at 2,400 s, 2/4 at 9 h (1,026 and 1,024, both certified equivalent), and at 31/899/4 pins one English plant reads while a fresh English plant, its shuffle and three Finnish arms cap. | `results/long31grade_1546_20261121/STAGE3.json`; `results/sealfi31_1692_20261123/ARM_*.json` |
+| 2242-P | P37's 2/4 is a clean English/Finnish result. | Read the gate receipt and the note's overrun lines. | **Both passes Finnish (791/1,751 s), both misses English (5,051/7,571 s); EN2 is 436 s past its sheet cap and its size-15 verdict is `OPEN` after a 2.72× allocation overrun (2,423.44 vs 887.30 s).** | `notes/P37RUN_20261130.md:7-27`; `results/p37run_2113_20261130/STAGE2.json` |
+| 2242-Q | The reading order behind P37 is verified. | Read 2114/2115/2116 and the ledger grades. | **No: the null degenerates three times** (49 all-zero ties; 16/20 reversal ties; `shuffle_maximum_lead 0` across 20 shuffles), yet 2116 is graded "SIGNAL". And the parked state never names P37 at all (`grep P37` on RESEARCH_STATE = 0). | `results/readorder_2116_20261130/STAGE2.json`; `notes/IDEAS.md:43150` vs `:43127` |
+| 2242-R | The current line's misses are statistical. | Count cap rates across the eight newest engines. | **Cost-bound:** caps run 33–91 % (P37 one sheet over cap; 0/8 under cost; 3 capped plants "at most 7/10 by arithmetic"; 4/4 capped at 300 s; 0/6 at 1,200 s with a note saying the budget "was already too short"; 822/902 calls capped; 158/168 timeouts). Each cap is held in its own row; the aggregate is in none. | `notes/TWOMOVERDIAG_20261130.md:3`; `notes/OPENTREE_20261130.md:3`; `notes/IDEAS.md:43276` |
+
+Ideas added this sitting, none run:
+
+14. Re-run the 17 naming-free cells with the joint warmup filter removed, to see whether the wall is the opening equality or the naming (3–4 h).
+15. Raise the TIEDCRIB child cap 20 s → 60 s on the 152 timed-out checks (2–3 h).
+16. Continue 31-card EN0 from its 899/1,027 certificate with the branch that rescued EN1 (6–9 h).
+17. Re-run P37's two English sheets at the Finnish cost, 791–1,751 s (4 h).
+18. Tabulate cap rate, cap and bar for the eight cost-bound engines from receipts and price the time each needs at its own coverage growth (2 h).
+
+Plain-English summary for the daily block. I read the 27 run notes the earlier sittings had only skimmed, then the newest layer that no gathering step has touched, and checked nine more quoted numbers against their own saved results. The strongest find is that the naming-free searching was actually run seventeen times and never once ran out of time: each attempt stopped after four to eleven letters of the shortest message, which is a measured ceiling rather than the "all capped" the ledger records.
+
+Correction to my own earlier work: the two-window crib test I had listed as never run was in fact run on the same day and gave the same 7 of 80, so one of the fourteen ideas in this step is withdrawn rather than pending.
