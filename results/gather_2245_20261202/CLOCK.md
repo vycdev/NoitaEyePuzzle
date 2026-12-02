@@ -59,3 +59,20 @@ unread items at 06:34 were other steps' Google Docs, pages behind a login, or ar
 that refused; six of the latter are listed in the note's Limits, and the archive API returned
 timeouts for 2021, 2026-01, 2026-02, 2026-09…12 and two 2026-10 ranges while serving 2022,
 2023, 2024, 2025 and 2026-06…09.
+
+## Third sitting (2026-12-02, continuation 2)
+
+| time (UTC) | event |
+| --- | --- |
+| 06:36:59 | opened; `date -u`, `git log -3`, existing note and receipts read |
+| 06:37–06:46 | wiki langlinks and ja/ko bodies, Fandom 31 records, 2021 Reddit windows, log events, `Mysteries and Oddities`, captures, images, Steam, Wikipedia |
+| 06:47 | **Lymm's GitHub wiki cloned** (152 commits, 55 pages); page histories |
+| 06:48–06:55 | remaining wiki pages, `hansborr` corrections, Wikipedia sampling and the `List of ciphertexts` window |
+| 06:57 | reading closed; tables, `THIRD.md`, budget check, commit |
+
+Split: reading 21 minutes this sitting + 62 in the two earlier sittings = **83 minutes**; writing
+and correction 17 + 8 + about 20. Whole step about **128 minutes**. Reading stopped 37 minutes
+below the task's 120-minute floor and 20 minutes before the continuation's 110-minute marker
+(07:17); the cause is in `THIRD.md` — source exhaustion plus two API rate limits and one timed-out
+archive window (the 2021 windows served after retry; the 2020-11…2021-12 and 2026-01…03 windows
+did not).

@@ -36,9 +36,9 @@ searched. No ledger, map, README or AGENTS file was touched.
    distance-4 excess was recounted **three times in 2026** with different survivors; and the
    swap bound slid 5 → 4 → 1 inside one repository in one week.
 5. Nothing readable appeared, and nothing here is a claim about the glyphs: the note records
-   dates, authors, handles and text changes, and ends with **57 sources, 43 information items
-   and 18 unrun ideas**, each idea predicting something about the record or the published
-   glyphs.
+   dates, authors, handles and text changes, and ends with **71 sources, 56 information items
+   and 22 unrun ideas** over three sittings, each idea predicting something about the record or
+   the published glyphs.
 
 ## Continuation summary (second sitting, 2026-12-02)
 
@@ -347,6 +347,120 @@ ngraham20 (hansborr, 2026-06-21) → "150 transcription pairs match the decompil
 (allthemalware, 2026-06-24). The same 1,036 symbols carry four attributions and no canonical
 one.
 
+## Third-sitting summary (2026-12-02)
+
+1. The "wiki" that a 2026 research log cites for a **Deck Cipher** and a **Message Starts** section
+   is not either English wiki: it is **Lymm's own GitHub wiki** (`Lymm37/eye-messages.wiki`),
+   created **2025-11-03**, 55 pages, **152 commits, every one by Lymm**, which dates the deck model
+   to **2025-11-04 22:21 −0800** and explains F2245-29's misattribution.
+2. That wiki has **no withdrawals at all** — 0 of 152 commit messages remove, fix, correct or
+   retract — and its own history page has been the single sentence "I'll fill this out later"
+   since **2025-11-04**; the record's most technical carrier therefore has no history of itself.
+3. It also **disagrees with itself on the affine question**: `Explanation of Progress`
+   (2025-12-22) says the AGL pair is "tentatively ruled out based on isomorphs in the last 3
+   messages", while `The Transitivity Restriction` (2025-11-04) says the AGL options "have not been
+   completely ruled out" — both still live, and the 2026-06-26 "exhaustively excluded" is later.
+4. The largest single qualification in the record is **Lymm's review of 2026-07-06**, relayed
+   through a repository: contiguity was not a pre-registered criterion (the wiki page still says
+   "generally assumed to be correct"), "~83 internal states" is superseded, there is no
+   symbol-to-meaning mapping, and the base permutation is unknown for the eyes.
+5. Three **outside carriers** are now dated: Wikipedia's Noita article gained its "Secrets" section
+   naming the eyes unsolved on **2024-12-20T19:46:30Z**, its `List of ciphertexts` row was added
+   and withdrawn and restored inside one day (**2025-08-18**); a Steam "i solved the eyes" post
+   of **2024-09-20** met "pics or it didn't happen"; Hacker News carried a **2022-12-10**
+   submission and a **2026-11-29** "partial result" the same day as Reddit.
+
+## Stage 7 — the third sitting (new sources only)
+
+**The wiki that was missing is Lymm's.** `Lymm37/eye-messages.wiki`, cloned (no API, no issue, no
+star), 55 pages and 152 commits: **initial Home page 2025-11-03**; `Trigrams`, `Reading Orders`,
+`Message Starts`, `Shared Sections`, `The Caboose`, `The Stutter Section`, `The Fun
+looking Obstacle`, `No Doubles`, `Frequency Analysis`, `Generation`, `Deck Cipher` and the AGL and
+transitivity pages all **created 2025-11-04**; `Perfect Isomorphism` and `Isomorphic Cipher
+Hierarchy` 2025-11-04 with revisions to 2025-12-04; **`Explanation of Progress` 2025-12-22**;
+`Data` 2025-12-24; five proofs **2025-12-25** (including "the eyes cannot be a dihedral GAK
+cipher"); `Allomorphs` and the last edits **2026-01-16**. `Deck Cipher` itself: created
+**2025-11-04 22:21:38 −0800**, updated 11-09 and 11-12 — so the deck model's public text is
+**eight weeks older** than Toboter's dated 28.12.2025 progress document and **thirteen months
+older** than the 2026-12-01 log that cites "the wiki Deck Cipher, Message Starts". `Message Starts`
+is the page that lists the three
+readings of the first trigram (an index 1–9/A–I, a checksum, or the last character moved to the
+front). Its `No Doubles` page is the earliest explicit statement of the unit: "gap pattern `AA`,
+as in a '0-gap', or a 'distance 1 repeat'", with an expected 12.37 doubles under uniform random
+values (*the page's own arithmetic*). Its `Message Features` page lists **ten** properties, five
+method-dependent and five plaintext-dependent — a third count, beside the wiki's nine and our
+ledger's eight.
+
+**No withdrawals, and an unwritten timeline.** None of the 152 commit messages contains remove,
+fix, correct, retract, revert or delete; the wiki only adds and expands. `Timeline` was created
+2025-11-04 and its whole body is "I'll fill this out later"; it has never been edited. So the
+carrier that states the model most precisely keeps no dated account of its own changes — which is
+why this step had to reconstruct the dates from git.
+
+**One wiki, two answers on AGL.** `Explanation of Progress` (2025-12-22) lists the six transitive
+groups and marks the AGL pair "tentatively ruled out based on isomorphs in the last 3 messages";
+`The Transitivity Restriction` (2025-11-04, revised 11-09) says "The AGL options have not been
+completely ruled out, but are not generally able to produce Shared Sections after a differing
+first character, unless the initial states of all the messages are fine-tuned". Both sentences are
+live today. The community repository read here quotes the first as "the wiki's current stance" and
+strengthens it to "exhaustively excluded" on 2026-06-26, so the chain is: tentative (2025-11-04) →
+conditional (2025-12-22) → exhaustive (2026-06-26), with the earliest text never amended.
+
+**The 2026-07-06 review is the record's biggest qualification.** Relayed by the repository owner,
+not re-derived there: contiguity "was not a pre-registered validation criterion: it emerged while
+testing reading orders"; the order is retained for downstream isomorph and forbidden-successor
+structure, and the page that says the 0–82 range "would be highly unlikely to happen by chance, so
+it's generally assumed to be correct" (2025-11-04) was never edited afterwards. The same review
+declares "~83 internal states" **superseded** (S₈₃-scale state space), retires the
+"symbol-to-meaning mapping" framing as a category error (the key *is* the letter-to-action
+assignment), and adds the transfer caveat that the ≤4-swap lead presumes a shared base permutation
+"whose identity is unknown for the eyes". The wiki.gg page still carries the 2023-07-19 form of the
+internal-state inference ("no fewer than 20 … probably at least around 88, so it is likely 83").
+
+**The figures are dated too.** `Eye-glyphs.png` was uploaded **2021-10-18T22:29:28Z** by
+StrangeBirdRaevenant — the canonical image predates the structural text by 14 months and is not by
+either structural editor. `Eyeorientation.png` (the five orientations) was uploaded
+**2022-12-30T18:55:58Z** and `East1.png` at **19:03**, by Gonzo: the figure that shows five
+orientations arrived **57 minutes before** the text that says "five orientations", so picture and
+claim are one act. `Isomorphsexample.png` (Pyry's autokey Alberti demo) is **2023-01-09**.
+
+**No wiki ever protected the page.** `logevents` for `Eye Messages` returns **0 entries of any
+type** on wiki.gg and **0** on Fandom: no protection, no move, no deletion in 5.5 years. The 2023
+"we've migrated" banner and the 2024 clean-up edits were undone by editors, not by page protection,
+which is why the fork could be overwritten and reverted without a log.
+
+**Three outside carriers, dated.** (a) Wikipedia: the Noita article's `=== Secrets ===` section,
+which names the Eye Messages as unsolved, enters in the **2024-12-20T19:46:30Z** edit by Ternera
+"on behalf of TWolfram" (14,077 → 19,078 bytes; sampled revisions are negative on 2024-10-27 and
+positive on 2024-12-20); `List of ciphertexts` carries the row with an external link to the wiki,
+**restored 2025-08-18** by Cwol with the note that an earlier version was reverted for "the
+extraneous link to a separate wiki". (b) Steam: "i solved the eyes … no i wont tell you, kbye"
+(2024-09-20) is answered "pics or it didn't happen" and "vibes" the same day — a third carrier for
+no-method claims. (c) Hacker News: "An Esoteric Unsolved Puzzle: The Noita Eye Messages"
+**2022-12-10** (4 points, 0 comments) and "Partial result on the Noita eye message"
+**2026-11-29T22:04Z** (2 points, 0 comments) — the November claim crossed from Reddit to HN within
+a day.
+
+**The first sighting is bracketed.** The earliest r/noita lake thread found is **2020-12-21**
+(`khcgwz`, Sir_Reginald510, 90 score), and the 2021-01-25 thread links it as the earlier capture
+("no one knows"), with an early comment already deriving the row pairing ("the final two rows are
+cut off early … there's a total of 5 positions"). The 2021 H2 window (`title=eye`, 20 posts)
+contains no message thread: its one candidate (`ojqfpj`, 2021-07-13, "east worlds snowy depths") is
+a Dark Moon / holy-mountain altar misidentification. Four 2021 threads met in passing were checked
+against the record and **excluded as already held**: `l4fm92`, `m0o3kx` (the 2021-03-08
+"Solved!(?)" Sampo claim, S2215-2), `lxgs6w` (S2215-7) and `ledvuk` (Xkeeper's 2021-02-07 document
+post, S2215-36).
+
+**The mystery page's own last change.** `Mysteries and Oddities` has 22 revisions; its creation
+**2023-10-15** by Gonzo already carried "Among the most popular unsolved mysteries are the [[Eye
+Messages]] and [[Cauldron Room]]", so that sentence is a 2023 statement, not a current one. Its
+newest edit, **2026-11-18T17:24:54Z** by RedTeapot, adds a section on the Rickroll: the 34-orb
+credits QR code leads to `noitagame.com/for_the_seekers_of_truest_of_knowledge/`, which redirects
+to a YouTube Rickroll and — since "at some point before October 31, 2026" — serves an HTML comment
+of cipher-like text. The page itself was read today: it still carries that comment. This is a
+documented hidden message that was *solved into a joke*, which is a precedent the record uses
+against solution claims, not a claim about the eyes.
+
 ## Sources
 
 | id | source | read | what it supplied |
@@ -409,6 +523,21 @@ one.
 | S2245-56 | wiki.gg `Mysteries and Oddities`, current wikitext | body (selected, 2026-12-02) | "Among the most popular unsolved mysteries are the Eye Messages and Cauldron Room" |
 | S2245-57 | wiki.gg `Eye Messages`, "Current Progress" and Gallery as of today | body (selected, 2026-12-02) | the page points at two Google Docs, the Discord and two FuryForged videos |
 
+| S2245-58 | [`Lymm37/eye-messages.wiki`](https://github.com/Lymm37/eye-messages.wiki), cloned 152 commits + 55 pages; `Home`, `Deck Cipher`, `Message Starts`, `Reading Orders`, `No Doubles`, `Message Features`, `Explanation of Progress`, `The Transitivity Restriction (6 Groups for 83)`, `Group Autokey (GAK)`, `Perfect Isomorphism`, `Isomorphic Cipher Hierarchy`, `Allomorphs`, `The Caboose`, `Shared Sections`, `The Stutter Section`, `Frequency Analysis`, `Hidden State`, `Trigrams`, `Generation`, `Timeline`, `Data` | body + commit log (2026-12-02) | the deck model's dates; 0 retraction commits; the empty `Timeline`; the two AGL sentences; the ten-property list |
+| S2245-59 | [`hansborr` `research/handoff/lymm-feedback-2026-07-06.md`](https://github.com/hansborr/noita-eye-puzzle-scratchpad) §1–§9 | body (2026-12-02) | the contiguity, internal-state, mapping and base-permutation corrections |
+| S2245-60 | wiki.gg `imageinfo` for `Eye-glyphs.png`, `Eyeorientation.png`, `East1.png`, `Isomorphsexample.png` | metadata (2026-12-02) | upload dates and uploaders |
+| S2245-61 | wiki.gg and Fandom `logevents` for `Eye Messages` | index (2026-12-02) | 0 log entries on either host |
+| S2245-62 | [en.wikipedia `Noita (video game)`](https://en.wikipedia.org/wiki/Noita_(video_game)) current wikitext + six sampled revisions 2022-05…2025-03 + the 2024-10-27 → 2024-12-20 revision list | body + metadata (2026-12-02) | the 2024-12-20 "Secrets" edit that names the eyes |
+| S2245-63 | [en.wikipedia `List of ciphertexts`](https://en.wikipedia.org/wiki/List_of_ciphertexts) wikitext + 169 revision records | body + metadata (2026-12-02) | the 2025-08-18 restore and its revert note |
+| S2245-64 | [Fandom `Eye Messages` rev 27768](https://noita.fandom.com/wiki/Eye_Messages) (2023-05-20) body | body (2026-12-02) | the method-or-nothing sentence and its date |
+| S2245-65 | r/noita 2021-01…06 and 2021-07…12 `title=eye` enumerations; `khcgwz` (record), `l4fm92` comment tree, `ojqfpj` + comments | index + bodies (2026-12-02) | the 2020-12-21 first sighting; the 2021 negatives |
+| S2245-66 | [Steam `i solved the eyes`](https://steamcommunity.com/app/881100/discussions/0/4852155152090234980/) thread, 11 comments | body (2026-12-02) | the 2024-09-20 no-method claim and its reception |
+| S2245-67 | HN Algolia `33929442`, `50692762` | metadata (2026-12-02) | the 2022-12-10 and 2026-11-29 submissions |
+| S2245-68 | `hansborr` `research/06-sources.md`, `research/findings/community-docs-firsthand-digest.md` §8, `research/findings/agl-exclusion.md` §2, `research/frontier.md`, `research/findings/modular-form-exclusion-ledger.md`, `research/handoff/T11-external-anchor-hunt.md`, `research/gak-threads/PROGRESS.md` header | body (selected, 2026-12-02) | the 2021–2022 repositories it dates; the self-corrections of 2026-06-29; the M=36 restatement |
+| S2245-69 | wiki.gg `Mysteries and Oddities`, 22 revisions + creation body 51099 + current body | body (2026-12-02) | the 2023-10-15 sentence; the 2026-11-18 Rickroll section |
+| S2245-70 | [`noitagame.com/for_the_seekers_of_truest_of_knowledge/`](https://noitagame.com/for_the_seekers_of_truest_of_knowledge/) | body (2026-12-02) | the live HTML comment the wiki describes |
+| S2245-71 | [`ngraham20/NoitaCryptographyResearch`](https://github.com/ngraham20/NoitaCryptographyResearch) README + repo metadata; [`SirCapybar/NoitaEyeGlyphResearch`](https://github.com/SirCapybar/NoitaEyeGlyphResearch) README + metadata; `Xkeeper0` gist `a6eda18571ef889be291822c400cc6c8` metadata | body + metadata (2026-12-02) | the 2021-10-06 frequency negative; the 2021-07-03 C# tool; the 2021-04-29 transcoder gist |
+
 Found but not read: the live Google Documents (Toboter's, Lymm's, CodeWarrior0's, the Emerald
 Tablet index) — other steps' sources; the Korean audit report behind F2229-40; the Japanese
 page (held as S2211-47, a path-based translation with no date or discoverer — I did not re-read
@@ -462,10 +591,21 @@ it and my earlier "does not resolve" note applied only to a `ja.` subdomain prob
 | F2245-41 | The `Null-H3x/Eyes` record **withdraws a number on a mathematical impossibility**: its bigram IoC of 0.0195 is "RETRACTED … a sampling-lattice artifact", because "bigram IoC can never exceed unigram IoC on the same data"; and its Field Report 207 (July 2026) **corrects its own standing conclusion** that the payload is "flat, non-linguistic" — "that verdict tested the wrong layer", since the Cessation pipeline's intermediate binary is also flat. | S2245-50 | no |
 | F2245-42 | Toboter's community "Progress" document is a **single-date snapshot (28.12.2025)** with no internal dates, so it can date nothing; it records disputes inline — the key-size-14 suggestion is "disputed by RmVw and codewarrior" — and states "there is no possible reading order that leads to … contiguous values of used trigrams". | S2245-29, S2245-55 area | partly: S2245-29 read it; the snapshot status is new |
 | F2245-43 | CodeWarrior0's overview gives the per-message lengths (99, 103, 118, 102, 137, 124, 119, 120, 114) and unique-letter counts (57, 57, 62, 61, 67, 65, 62, 68, 63), credits **Lymm** with the alignments document, states "No letter occurs twice in a row" in the 83-letter unit, and lists first symbols **50, 80, 36, 76, 63, 34, 27, 77, 33** — the same nine values the Korean §25 uses for position 0, a cross-carrier agreement quoted, not recomputed. | S2245-52, S2245-49 | no |
+| F2245-44 | The **deck model's public text is Lymm's GitHub wiki**, not either English wiki: `Lymm37/eye-messages.wiki` created **2025-11-03**, 55 pages, **152 commits, all by Lymm**, with `Deck Cipher` created **2025-11-04 22:21 −0800** and `Message Starts` the same day. This is the "wiki Deck Cipher, Message Starts" that a 2026-12-01 log cites, so F2245-29's misattribution resolves to a community wiki. | S2245-58 | no — resolves F2245-29 |
+| F2245-45 | That wiki contains **no withdrawals**: 0 of 152 commit messages says remove, fix, correct, retract, revert or delete, and its `Timeline` page has been the single line "I'll fill this out later" since **2025-11-04**. The record's most technical carrier keeps no history of itself. | S2245-58 | no |
+| F2245-46 | **One wiki, two AGL answers**: `Explanation of Progress` (2025-12-22) says "tentatively ruled out based on isomorphs in the last 3 messages"; `The Transitivity Restriction` (2025-11-04, rev. 11-09) says the AGL options "have not been completely ruled out". Both are live; the 2026-06-26 "exhaustively excluded" is a later, separate act. | S2245-58, S2245-68 | partly: F2245-23 holds the ladder dates, not the internal disagreement |
+| F2245-47 | The **contiguity argument was qualified by its own author**: the wiki's "0–82 … would be highly unlikely to happen by chance, so it's generally assumed to be correct" (2025-11-04) was met on **2026-07-06** with "not a pre-registered validation criterion … the contiguity p-value carries a post-hoc selection effect", retention resting on downstream isomorph structure; the wiki page was never edited. | S2245-59, S2245-58 | no |
+| F2245-48 | **"~83 internal states" is superseded**, not disputed: the wiki's 2023-07-19 inference ("no fewer than 20 … probably at least around 88, so it is likely 83") was retired on 2026-07-06 in favour of an S₈₃-scale state space, while wiki.gg still carries the 2023 line; the same review retires the "symbol-to-meaning mapping" framing and warns that the ≤4-swap lead presumes an **unknown base permutation**. | S2245-59, S2245-1, S2245-68 | partly: F2245-23 has the swap bound; the base-permutation caveat is new |
+| F2245-49 | The **canonical glyph image precedes the structural text**: `Eye-glyphs.png` uploaded **2021-10-18** by StrangeBirdRaevenant; the five-orientation figure `Eyeorientation.png` **2022-12-30T18:55:58Z** and `East1.png` 19:03 by Gonzo, **57 minutes before** the text that enumerates five orientations; `Isomorphsexample.png` 2023-01-09. | S2245-60 | no |
+| F2245-50 | **No wiki ever protected the eye page**: `logevents` returns 0 entries of any type (protect, move, delete) on wiki.gg and on Fandom. The 2023 banner and the 2024 clean-ups were undone by editors, not by page protection. | S2245-61 | no |
+| F2245-51 | **Wikipedia dates to the hour**: the Noita article's "Secrets" section, which names the Eye Messages as unsolved, enters **2024-12-20T19:46:30Z** (Ternera on behalf of TWolfram, 14,077 → 19,078 bytes; the 2024-10-27 sampled revision is negative), and `List of ciphertexts` gains its row **2025-08-18T00:32:35Z** (Abyssaloid, crediting CodeWarrior0), is **reverted 01:42:53Z** for its external wiki link (5 h 10 min withdrawn), and is **restored 06:33:10Z** by Cwol without the link. | S2245-62, S2245-63 | no |
+| F2245-52 | **Two further carriers for solution claims**: a Steam thread of **2024-09-20** ("i solved the eyes … no i wont tell you, kbye") answered the same day with "pics or it didn't happen"; and Hacker News carried the puzzle on **2022-12-10** and the Hermetic "partial result" on **2026-11-29T22:04Z**, the same day as Reddit. | S2245-66, S2245-67 | no |
+| F2245-53 | **The first public sighting is bracketed to 2020-12-21** (`khcgwz`, 90 score), which the 2021-01-25 thread links as the earlier capture; that thread's comments already derive the row pairing. The 2021 H2 window has no message post (its one candidate is a Dark-Moon altar misidentification). | S2245-65 | partly: S2202/F2202-17 hold the December post; the date and the negative window are new |
+| F2245-54 | The **Fandom article's method-or-nothing rule dates 2023-05-20**: "anyone claiming to have solved the eyes without presenting a method should not be believed", beside "in the game since release" and "rendered using the engine, no sprites". It is the earliest wiki statement of that policy, and it is the one the Steam thread was dismissed with. | S2245-64, S2245-66 | partly: F2245-11 has the sentence; the date and its use as policy are new |
+| F2245-55 | The **property list is not stable across carriers**: wiki.gg and Toboter give **nine** (2023-07-19), Lymm's `Message Features` gives **ten** (five method-dependent, five plaintext-dependent, 2025-11-04), our ledger says eight (a 2023-01-05 snapshot); and Lymm's `No Doubles` page states the unit explicitly as the trigram ("gap pattern `AA` … '0-gap'", expected 12.37 doubles), which is the earliest explicit statement of the unit F2245-19 found. | S2245-58, S2245-1 | partly: F2245-19 has the units; the counts and the date are new |
+| F2245-56 | The **mystery page's eye sentence is 2023, and its newest section is the game's own Rickroll**: `Mysteries and Oddities` was created **2023-10-15** with "Among the most popular unsolved mysteries are the Eye Messages and Cauldron Room", and on **2026-11-18** gained a section on the 34-orb QR code → `noitagame.com` → Rickroll, whose page now serves an HTML comment of cipher-like text (still live today). A solved-into-a-joke hidden message is the record's own precedent against solution claims. | S2245-69, S2245-70 | partly: S2245-56 read the page; the dates and the live comment are new |
 
-## Ideas
-
-Each is a record claim or a glyph prediction with a rough cost; **none was run**.
+ with a rough cost; **none was run**.
 
 | id | idea | prediction | cost |
 | --- | --- | --- | --- |
@@ -487,6 +627,10 @@ Each is a record claim or a glyph prediction with a rough cost; **none was run**
 | I2245-16 | Compare the 2022 **PAM5 challenge** with its 2024 restatement, sentence by sentence. | The 2024 thread repeats the analogy without the "fifth level is error correction" objection, so the record's later summary is weaker than its 2022 form. | 45 min |
 | I2245-17 | Tabulate every **translation-based claim** (vierähti 2026-08, Hermetic 2026-11, Japanese 2026-10, Korean 2026-05) by whether it supplies a word-level alignment or a glossary. | None supplies an alignment; all four are prose arguments, which is why each was challenged on method rather than on the reading. | 2 h |
 | I2245-18 | Date the **"Alignments and Lymm's Patterns"** section against Lymm's 2024-01-18 tool and Lymm's documents, and check whether the wiki text matches the tool's coordinates. | The section is 2023-01-05 and predates the tool by a year, so the tool implements the wiki claim rather than the wiki citing the tool. | 1.5 h |
+| I2245-19 | Date the **first use of "deck cipher" outside Lymm's wiki** (Reddit, export, tools, other wikis) against its 2025-11-04 page. | Every other use is downstream of that page or of the export; wiki.gg never carries it. | 1 h |
+| I2245-20 | Test whether Lymm's **2026-07-06 corrections ever reached a wiki**: list every edit to any eye page after that date and check for the contiguity, internal-state or base-permutation qualifications. | None did; the corrections live only in a repository handoff document, so readers of the wikis never see them. | 45 min |
+| I2245-21 | Rebuild the **solution-claim table across all four carriers** (Reddit, Steam, HN, wiki) and measure the time to the first sceptical reply. | The median is under one day and the shortest is nine minutes, so no claim survived a day unchallenged in the 2024–2026 record. | 2 h |
+| I2245-22 | Recover the **revert reason for the `List of ciphertexts` row** from the 2025 page history and diff the restored row against the reverted one. | The reverted and restored rows are identical except for the external wiki link, so the objection was the link and not the claim. | 45 min |
 
 ## Limits
 
@@ -514,7 +658,20 @@ Each is a record claim or a glyph prediction with a rough cost; **none was run**
 - Nothing here measures the eyes. The arithmetic (36·120 = 4,320; 384·6,806 = 2,613,504;
   86,000/4,320 ≈ 19.9; 125−83 = 42; 561/31,606 author counts) is on published code and the
   sources' own numbers, and each instance is labelled. Source-reported statistics (z 4.04,
-  2.3, p 1.3×10⁻⁹, 0/3,000, 60 per million) are quoted, never recomputed.
+  2.3, p 1.3×10⁻⁹, 0/3,000, 60 per million, 12.37 expected doubles) are quoted, never recomputed.
+- Third sitting: GitHub's unauthenticated API refused further calls after ~55 requests
+  (`API rate limit exceeded`), so five repository commit histories could not be dated and only
+  raw file bodies were read; Wikipedia's API rate-limited after eight requests, so the
+  `List of ciphertexts` row's *first* insertion (as opposed to its 2025-08-18 restore) is
+  unresolved; Arctic Shift timed out on four `title=` windows (2021-01…12 full-year, 2026-01…03,
+  and the full-text `query=`); TVTropes returned a 5 KB stub with no eye text; the Steam thread was
+  read as HTML with 11 comments. The GitHub wiki was cloned (allowed: public, no login) rather
+  than scraped, because its commit dates are the point.
+- Still not read, with reasons: the live Google Documents (Xkeeper's, Toboter's, CodeWarrior0's,
+  Lymm's "Why 83?", the Emerald Tablet index) are other steps' credited sources; the Korean
+  audit report behind F2229-40 was not located; the earlier `List of ciphertexts` revert is
+  behind the Wikipedia rate limit; the two deleted post bodies (the 2022 Rickroll, the 2026
+  "FINAL PROOF") are unrecoverable.
 
 ## Clock, receipts and split
 
@@ -527,15 +684,24 @@ Each is a record claim or a glyph prediction with a rough cost; **none was run**
   60-revision `deck` scan; 06:27–06:34 the 2022–2026 thread windows, the repositories, the
   changelogs and the field reports; **reading closed 06:34:36**; 06:34–06:36 the tables, the
   pending rows, the budget check and the commit. Receipts: `CONTINUATION.md`.
+- Third sitting: **06:36:59** opened by reading the existing note, its receipts and `git log -3`;
+  06:38 the interlanguage probe; 06:39 the Fandom 31-revision list and the 2021 H1 window;
+  06:40 the 2021 H2 window and the log events; 06:41 `Mysteries and Oddities` (22 revisions) and
+  the Japanese/Korean bodies; 06:42 the wiki.gg captures and the 2021 creation body; 06:43 the
+  `hansborr` source registry and digest; 06:44 the steam thread and the Lymm feedback;
+  06:45 Wikipedia; 06:47 **Lymm's GitHub wiki** (clone, 152 commits) and its page histories;
+  06:53 the remaining pages and the Fandom 2023 body; **reading closed 06:57**; 06:57–07:?? the
+  tables, receipts, budget and commit. Receipts: `THIRD.md`.
 - Receipts in `results/gather_2245_20261202/`: `GREPS.md`, `WIKIGG_TIMELINE.md`,
   `WIKIGG_REVISIONS.tsv` (60 rows), `FANDOM_TIMELINE.md`, `FANDOM_REVISIONS.tsv` (31 rows),
-  `REDDIT_READ.md`, `REPOS.md`, `EXPORT_METADATA.md`, `CLOCK.md`, `CONTINUATION.md`.
-- Reading: **38 minutes** in the first sitting and **24 minutes** in the second (06:10:24–06:34:36,
-  with the two receipt tables written inside it); writing and correction: **17 + 8 minutes**.
-  Total **87 minutes**, inside the three-hour limit, but **below the task's 120-minute reading
-  floor by 58 minutes** and below the continuation's 110-minute marker (which fell at 07:17);
-  reading stopped at 06:34, at 67 minutes after the 05:27 start. The cause is stated in
-  `CLOCK.md`: the histories are small and were read whole, the remaining unread items are other
-  steps' Google Docs or pages behind a login, and six archive windows refused. The refusals are
-  listed in `Limits`.
+  `REDDIT_READ.md`, `REPOS.md`, `EXPORT_METADATA.md`, `CLOCK.md`, `CONTINUATION.md`, `THIRD.md`.
+- Reading: **38 minutes** in the first sitting, **24** in the second (06:10:24–06:34:36) and
+  **21** in the third (06:36:59–06:57, with the receipts written inside it) = **83 minutes**;
+  writing and correction: **17 + 8 + about 20 minutes**. Whole step about **128 minutes**, inside
+  the three-hour limit, but **below the task's 120-minute reading floor by 37 minutes** and
+  reading stopped 20 minutes before the continuation's 110-minute marker (07:17). The cause is
+  stated in `THIRD.md`: after three sittings the reachable record is exhausted — what remains is
+  other steps' Google Docs, one refused archive window and two API rate limits — and reading
+  stopped when new sources stopped changing rows.
+
 

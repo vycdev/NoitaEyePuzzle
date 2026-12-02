@@ -36,7 +36,7 @@ Ideas, none run (full text in `notes/gather/GATHER_2245.md`, table I2245):
 ## Continuation sitting (still step 2245, lane 3)
 
 The second sitting added the record's *aftermath*: the pages in other languages, the hoaxes, and
-the 2026 claims. The note now holds 57 sources, 43 information items and 18 unrun ideas; the
+the 2026 claims. At that point the note held 57 sources, 43 information items and 18 unrun ideas; the
 counts recount from the tables and every new row names a source read on 2026-12-02.
 
 | Row | Hypothesis / record claim | Test or check | Result | Two pointers |
@@ -52,3 +52,35 @@ wiki (2 h); locate the "Deck Cipher" text the Korean log cites (1.5 h); track th
 solution claims for a method disclosure (1 h); compare the 2022 PAM5 challenge with its 2024
 restatement (45 min); tabulate the four translation-based claims for word-level alignment (2 h);
 date the "Alignments and Lymm's Patterns" section against the tool (1.5 h).
+
+## Third sitting (still step 2245, lane 3)
+
+The third sitting found the carrier the first two never reached: **Lymm's own GitHub wiki**
+(`Lymm37/eye-messages.wiki`, created 2025-11-03, 55 pages, 152 commits, all by one author), which
+is the "wiki Deck Cipher / Message Starts" that a 2026-12-01 research log cites — so the deck
+model's public text dates to 2025-11-04, and neither English wiki ever carried it. That wiki has
+zero withdrawal commits and an empty `Timeline` page, disagrees with itself on the affine ruling,
+and its author's 2026-07-06 review supplies the record's largest qualification (contiguity was not
+pre-registered; "~83 internal states" superseded; the base permutation is unknown for the eyes).
+The note now holds **71 sources, 56 information items and 22 unrun ideas**, all recounting from the
+tables, and nothing readable appeared.
+
+| Row | Hypothesis / record claim | Test or check | Result | Two pointers |
+| --- | --- | --- | --- | --- |
+| 2245-R | The "Deck Cipher / Message Starts" text is a wiki.gg section. | Clone and date the wiki the community repository calls "Lymm's wiki". | **It is Lymm's GitHub wiki**, created 2025-11-03; `Deck Cipher` 2025-11-04 22:21 −0800, `Message Starts` the same day, 152 commits all by Lymm. | F2245-44; `results/gather_2245_20261202/THIRD.md` |
+| 2245-S | A wiki with 152 commits records its own corrections. | Grep every commit message; read `Timeline`. | **No.** 0 of 152 say remove/fix/correct/retract; `Timeline` has said "I'll fill this out later" since 2025-11-04. | F2245-45 |
+| 2245-T | The community holds one affine verdict. | Read both AGL pages of that wiki. | **Two**: "tentatively ruled out … last 3 messages" (2025-12-22) and "have not been completely ruled out" (2025-11-04); the 2026-06-26 "exhaustively excluded" is a later act. | F2245-46; `agl-exclusion.md` §2 |
+| 2245-U | The 0–82 contiguity argument stands as published. | Compare the wiki's 2025-11-04 sentence with its author's 2026-07-06 review. | **Qualified**: "not a pre-registered validation criterion … carries a post-hoc selection effect"; the wiki text was never edited. | F2245-47; `lymm-feedback-2026-07-06.md` §2 |
+| 2245-V | The "~83 internal states" inference is current. | Same review, §7. | **Superseded** (S₈₃-scale state space); wiki.gg still carries the 2023 line, and the review also retires the "symbol-to-meaning" framing and flags the unknown base permutation. | F2245-48 |
+| 2245-W | The wiki's figures are contemporary with its text. | Read `imageinfo` for the four figures. | **The glyph image is 2021-10-18** (StrangeBirdRaevenant); the five-orientation figure is 2022-12-30T18:55:58Z, **57 minutes before** the text. | F2245-49 |
+| 2245-X | Edit wars produce page protection somewhere. | `logevents`, both hosts, all types. | **Zero log entries ever** on either host; reverts were editorial only. | F2245-50 |
+| 2245-Y | Wikipedia carries the puzzle in a dated place. | Sample the Noita article; read the `List of ciphertexts` window. | **2024-12-20T19:46:30Z** for the "Secrets" section; the list row was added 2025-08-18T00:32:35Z, reverted 01:42:53Z for a link, restored 06:33:10Z. | F2245-51 |
+| 2245-Z | Solution claims are a Reddit phenomenon. | Read a Steam thread and two Hacker News items. | **Three carriers**: Steam 2024-09-20 ("pics or it didn't happen" same day); HN 2022-12-10 and 2026-11-29T22:04Z (0 comments each). | F2245-52 |
+| 2245-AA | The first public sighting is 2021. | Enumerate r/noita 2021 by title; read the linked earlier thread. | **2020-12-21** (`khcgwz`, 90 score), linked by the 2021-01-25 thread; the 2021 H2 window has no message post. | F2245-53 |
+| 2245-AB | The Fandom article is only a duplicate. | Read its 2023-05-20 body. | It carries the **method-or-nothing rule** ("should not be believed") from that date — a policy the Steam thread was dismissed with. | F2245-54 |
+| 2245-AC | The property list is stable. | Count items across carriers. | **Nine** (wiki.gg/Toboter 2023-07-19), **ten** (Lymm 2025-11-04), **eight** (our 2023 snapshot); the no-double unit is explicitly the trigram. | F2245-55 |
+| 2245-AD | The mystery page's eye sentence is current. | Read its 22 revisions. | It is **2023-10-15**; the newest edit (2026-11-18) documents the game's own Rickroll QR and a live cipher-like HTML comment — a solved-into-a-joke precedent. | F2245-56 |
+
+Ideas added by the third sitting (unrun): first use of "deck cipher" outside Lymm's wiki (1 h);
+whether the 2026-07-06 corrections ever reached a wiki (45 min); a four-carrier solution-claim
+latency table (2 h); the reverted `List of ciphertexts` row diff (45 min).
