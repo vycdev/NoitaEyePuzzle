@@ -9,7 +9,7 @@ Start `date -u` **21:19:33 UTC**, 2026-12-02. Downloads and fetched pages under 
 compact receipts under [`results/gather_2268_20261202/`](../../results/gather_2268_20261202/). Reading and writing
 minutes are reported separately in the receipts file at close-out.
 
-**Counts:** 31 source rows (25 new bodies, 6 credited re-reads or screens), 16 information items, 5 unrun ideas.
+**Counts:** 26 source rows (24 new bodies, 2 credited re-reads), 16 information items, 5 unrun ideas.
 
 ## Answer in short (five lines)
 

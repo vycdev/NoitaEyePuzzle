@@ -83,7 +83,7 @@ measured; no cover image transcribed. All fetched pages are under ignored `gener
 | 21:44–21:52 | the record's neighbouring notes re-read; reading closed |
 | 21:52–22:00 | note, receipts, ledger folds, shortlist, checks, commit |
 
-**Counts.** 31 source rows (25 new bodies, 6 credited re-reads or screens); 16 information items; 5 unrun ideas; 8
+**Counts.** 26 source rows in the note (24 new bodies, 2 credited re-reads); 16 information items; 5 unrun ideas; 8
 dated refusals; 0 tests, 0 scripts, 0 fits, 0 glyphs counted or compared, 0 cover images opened.
 
 **Measured reading about 34 minutes; writing and checks about 20 minutes.** The 120-minute reading floor is not met;
