@@ -10,7 +10,11 @@ the Rédei family and the degree floor for non-affine complete mappings; the fou
 places where a short description is measured against a *second operation* rather than against degree — the
 multiplicative and exponential orthomorphism variants (both empty at 83), the degree of the difference of two
 permutation polynomials (which bounds one move's rank by the other's simplicity), and R-sequenceability — and
-added Jordan's short-cycle theorem to the group frame. The final counts are **67 sources, 25 items, 15 ideas**.
+added Jordan's short-cycle theorem to the group frame; and a fifth sitting (05:08–05:2x) read the three
+places that were still open — the orthomorphism-as-permutation-matrix lemma with the exact small-order
+counts, the universal Carlitz-rank ceiling and the fully classified rank-3 rung, and the Rédei
+same-cycle-structure criterion with its iterate fixed-point ladder — adding the **diagonal** form of the
+per-letter condition. The final counts are **70 sources, 25 items, 18 ideas**.
 
 This is a reading step. **No test, solver, simulation, statistic on the eyes, fit or render was run.**
 The only arithmetic below is on the sources' own formulas and on description lengths at `p = 83`; every
@@ -902,6 +906,80 @@ need not be one of the eighteen moves. A fixed-point census over the moves (I224
 find every move fixing one common label — as every permuting Dickson map fixes `0`, F2243-8 — and still be
 perfectly compatible with a transitive generated group. The census refutes a *family*, not transitivity.
 
+## Continuation · fifth sitting (05:08–05:2x UTC)
+
+Reading state at the start: 89 minutes across four sittings, 67 sources, 25 items, 15 ideas. Everything
+still on the named list was paywalled — Hou's survey (a fifth wall), Niederreiter–Robinson (1984),
+Shallue–Wanless's *orthomorphism* half, Evans's LNM 1535, Lidl–Mullen's page-image scan — plus
+Çeşmelioğlu–Meidl–Topuzoğlu's *Permutations of finite fields with prescribed properties* (JCAM 259, 2014),
+which is the one place the fourth sitting met where **rank and cycle structure are treated together**; it
+opened on a ScienceDirect bot wall and is recorded as found-not-read. The remaining reading time went to
+the three things that did open, and each of them changes a row rather than confirming one.
+
+### 5a · An orthomorphism is a permutation matrix with one `1` on every diagonal
+
+Evans (S2243-68) proves the `Z_9` count through a lemma that states the object in the form this record can
+use. For an abelian group `G`, a permutation `θ` is an orthomorphism **iff each row, each column and each
+diagonal of its permutation matrix holds exactly one `1`**, the `g_k`-th diagonal being
+`{(i,j) : g_i − g_j = g_k}`. So the per-letter condition is not merely "`θ` and `θ − id` are both
+bijections" (the two constraints of F2243-13): it is a **three-family, one-per-line** condition on an
+83 × 83 0-1 matrix — 83 rows, 83 columns and 83 cyclic diagonals.
+
+Two counting consequences. The total and the normalised count differ by exactly `|G|` (`m` normalised
+⟹ `m·83` in all). And the exact count is a *computer-search* number past `p = 7`: `z_7 = 19` (Euler,
+implicitly, by enumerating transversals of the cyclic Latin square of order 7), `z_9 = 225`, and the cyclic
+group of order nine was the smallest group whose orthomorphism count had **no theoretical proof until
+2023**. "How many orthomorphisms has `Z_83`" is therefore not answerable from the literature; what exists
+is the asymptotic of F2243-12 and the `2^{-109.6}` density already recorded there.
+
+The usable part is the diagonal condition, and it is **local**: a partial bijection with two labels
+`x ≠ x′` on the same difference `θ(x) − x = θ(x′) − x′` can never be completed to an orthomorphism. No
+completion count, no permanent, no naming-free machinery — just a repeat of an 83-valued statistic
+(I2243-16). This is strictly stronger than the 2-cycle test of I2243-9, which only bites after a full cycle
+closes.
+
+### 5b · The rank ceiling, and the first rung that contains a 2-cycle at all
+
+2009.08612 (S2243-69) gives the universal bound and the first fully described rung. Every permutation of
+`F_q` is a product of at most `3q/2` transpositions of the form `(0 c)`, hence
+**`Crk ≤ 9q/2 = 373` at 83** — the trivial ceiling, to be read against the note's `[28, 121]` bracket for
+the *mean* (F2243-20), which is where the real information sits. Rank 3 is completely classified: the
+canonical family `[0,1,β,x]` with `β ∉ {0,1}`, with the differential and boomerang uniformities of *all*
+rank-3 permutations known. Together with F2243-19 (Carlitz's `f_a` is the transposition `(0 a)`, rank 3)
+the ladder now reads: rank 0 affine, rank 1 one-pole, rank 2 two-pole with a published weight formula,
+**rank 3 the first rung containing a 2-cycle**, and it is cheap to enumerate (82 canonical shapes plus the
+82 transpositions). Nothing in the record's facts is moved by this; it fixes the *prices* in I2243-6 and
+makes the "cheapest visibly non-affine move" 164 maps rather than a family of size `2^38`.
+
+### 5c · A published one-parameter family with a rigid gcd ladder, and the extra point
+
+Capaverde–Masuda–Rodrigues (S2243-70), quoting Qureshi–Panario, give the Rédei cycle structure in one
+line. `R_{m,a}` on `P^1(F_q)` is a permutation iff `gcd(m, q − χ(a)) = 1`, and then
+
+`#Fix(R_{m,a}^r) = gcd(m^r − 1, q − χ(a)) + χ(a) + 1`,
+
+with decomposition `((1+χ)×{∙}) ⊕ ⊕_{d | q−χ} {φ(d)/o_d(m) × Cyc(o_d(m))}`. Deng's criterion (their
+Prop. 2.1) says two permutations have the same cycle structure iff the fixed-point counts of **all**
+iterates agree. At 83 the family splits into two branches, `d | 82` and `d | 84`, and every cycle length
+divides `ord_82(m)` or `ord_84(m)` — the same "all cycles short" shape the note already had from S2243-55,
+now with the *iterate* fixed-point ladder attached.
+
+Two things follow, and only one of them is new, so both are stated sharply. What the note already had from
+S2243-55 is the single-iteration count (`gcd(n−1,84)−1` fixed points, all cycles of length 1, 2, 3 or 6).
+What is new is the **iterate** ladder above, Deng's criterion, and the existence of whole one-parameter
+families sharing a cycle type (§5 of S2243-70). (1) A rule of this kind forces a **gcd ladder** on iterate
+fixed points, never a Poisson fluctuation, so it is detectable in principle once a cycle closes — and (2)
+it is *blind*: parameters in the same divisor class give literally the same cycle structure, so a letter
+whose move is of this kind cannot be read from the move's shape at all. That is the sharpest published
+statement of I2243-10's decodability worry, and it is now I2243-17.
+
+There is a structural oddity worth recording because it is free. Rédei functions live on `P^1(F_83)` —
+**84 points**, one more than the record's 83 labels — and `R_{m,a}(∞) = ∞` only in special cases. The
+record's one extra slot is exactly `c0`, which is distinct per message (E1/W1, E2, E4/W4, E5 have distinct
+`c0`, `EYE_FACTS`). So the Rédei family is the first short-description family met in this step whose
+natural domain is *the record's 83 labels plus the marker*. That is I2243-18, and it is an observation, not
+evidence: nothing here shows the marker is a point at infinity.
+
 ## Sources
 
 Distinct documents actually read for credit. "Body" means the full text was read; "abstract/intro"
@@ -977,7 +1055,10 @@ means only the opening was available or needed; a link merely collected is in "F
 | S2243-64 | Eberhard–Manners–Mrazović, *Additive triples of bijections, or the toroidal semiqueens problem*, arXiv 1510.05987v3 | body (intro, Thm 1.2 and its heuristic) | `s_n = (e^{-1/2}+o(1))n!³/n^{n−1}`; the `1/(n−1)` heuristic; `s_n = 0` for even `n` via `Σπ(i) ≡ n/2`; earlier lower bounds including `s_n ≥ 3.246^n n!` |
 | S2243-65 | Pastine–Soldera Ruiz, *On R-sequenceability of odd ordered groups*, arXiv 2606.27208 (2026) | body (intro, Def. 2.3, Thm 2.4, Cor. 2.5) | R-sequence ↔ orthomorphism identification; `Z_n` `R*`-sequenceable for odd `n > 5`; the odd cycle index `τ(G)`; `τ(Z_83) = 2` |
 | S2243-66 | Cavenagh–Donovan–Demirkale, *Orthogonal trades in complete sets of MOLS*, arXiv 1607.04429v2 | body (§6 Thms 6.1–6.3, Cor. 6.2, abstract) | orthomorphisms at distance ≥ `log_K p + 1` from a scalar; a non-identity transversal has ≥ `log₂ p + 1` off-diagonal cells and `O(log p)` is attained; trades preserving orthogonality give orthomorphisms near a linear one |
-| S2243-67 | Wikipedia, *Jordan's theorem (symmetric group)* (wikitext, with its two textbook citations) | body | a primitive `G ≤ S_n` containing a `p`-cycle with `p` prime `< n−2` is `A_n` or `S_n`; the prime-power extension is Neumann's |## Information
+| S2243-67 | Wikipedia, *Jordan's theorem (symmetric group)* (wikitext, with its two textbook citations) | body | a primitive `G ≤ S_n` containing a `p`-cycle with `p` prime `< n−2` is `A_n` or `S_n`; the prime-power extension is Neumann's |
+| S2243-68 | Evans, *On the number of orthomorphisms of the cyclic group of order nine*, Australas. J. Combin. 86 (2023) 206–221 (open PDF, CC BY) | body (§1, Lemma 2.1, the `Z_9` count) | orthomorphism ⟺ permutation matrix with one `1` per row, column and cyclic diagonal; total `= m·|G|`; `z_7 = 19`, `z_9 = 225`; no theoretical count for any `Z_p`, `p ≥ 11` |
+| S2243-69 | *On the boomerang uniformity of permutations of low Carlitz rank*, arXiv 2009.08612 | HTML body (abstract, §1, Remark 3.2, §4 opening) | `Crk ≤ 9q/2` (= 373 at 83); the rank-3 canonical family `[0,1,β,x]` and its complete differential/boomerang classification |
+| S2243-70 | Capaverde–Masuda–Rodrigues, *Rédei permutations with the same cycle structure*, arXiv 2110.02143v2 (CC BY) | body (§1–§2, Props. 2.1–2.3, Thm 3.1 opening) | Rédei permutation criterion `gcd(m,q−χ)=1`; `#Fix(R^r) = gcd(m^r−1,q−χ)+χ+1`; full cycle decomposition; Deng's iterate criterion; same-cycle-structure families |## Information
 
 Restatements merged; each entry makes one point.
 
@@ -985,29 +1066,29 @@ Restatements merged; each entry makes one point.
 | --- | --- | --- | --- |
 | F2243-1 | `f` permutes `F_q` iff it has one root and every `f^t` (`1≤t≤q−2`, `p∤t`) reduces mod `x^q−x` to degree ≤ `q−2`. | S2243-1, S2243-4 | no |
 | F2243-2 | For `q>2` the reduced degree is ≤ `q−2 = 81` at 83 and **every transposition attains it**; orthomorphism polynomials are ≤ `q−3`; almost all degrees are maximal (`|N − (q−1)!| ≤ √(2e/π) q^{q/2}`). Additionally **no PP has degree `d` with `1 < d | q−1`**, so at 83 degrees 2 and 41 are impossible. | S2243-3, S2243-6, S2243-42 | no |
-| F2243-3 | **The degree ladder at 83 is closed through degree 8, and everything on it is Dickson.** Dickson's degree-≤5 list leaves `x`, `x³`, `x⁵` and `x⁵+ax³+a²x/5`; Shallue's Table A.1 adds no degree-6 entry that permutes at 83 and proves all degree-6 PPs over odd `q` have `q ≤ 27`; Fan's classifications give no degree-8 PP at 83 (they need `q ≤ 31`, `q ≢ 1 mod 8`) and, at degree 7, only `D_7(x,a)` with `a = 0` (since `83² ≡ 1 mod 7` kills `a ≠ 0`). So the normalised menu is `x`, `x³`, `x⁵+ax³+a²x/5` (`a ∈ F_83`) and `x⁷` — 86 maps — and every one of them is a Dickson polynomial `D_n(x,a)` with `n ∈ {1,3,5,7}` and `gcd(n, q²−1) = 1` (the degree-5 entry *is* `D_5(x,−a/5)`). The reason the menu is so small is the exceptional-polynomial frame: with `gcd(q,n) = 1`, every exceptional PP is a composition of Dickson polynomials and linear maps (Müller), and non-exceptional PPs of degree `n` need `q ≤ n⁴` (von zur Gathen), so at 83 the only non-Dickson PPs are small-`q` accidents that the explicit lists already exclude. The story stops at degree 9: a 2025 computational table lists 564,898 degree-7, 0 degree-8 and 46,886,534 degree-9 permutation polynomials over `GF(83)` (S2243-61; column alignment inferred there, empty cells are omitted), so from degree 9 on the menu is no longer a short list of Dickson maps. | S2243-1, S2243-49, S2243-56, S2243-57, S2243-61 | no |
+| F2243-3 | **The degree ladder at 83 is closed through degree 8, and everything on it is Dickson.** Dickson's degree-≤5 list leaves `x`, `x³`, `x⁵` and `x⁵+ax³+a²x/5`; Shallue's Table A.1 adds no degree-6 entry that permutes at 83 and proves all degree-6 PPs over odd `q` have `q ≤ 27`; Fan's classifications give no degree-8 PP at 83 (they need `q ≤ 31`, `q ≢ 1 mod 8`) and, at degree 7, only `D_7(x,a)` with `a = 0` (since `83² ≡ 1 mod 7` kills `a ≠ 0`). So the normalised menu is `x`, `x³`, `x⁵+ax³+a²x/5` (`a ∈ F_83`) and `x⁷` — 86 maps — and every one of them is a Dickson polynomial `D_n(x,a)` with `n ∈ {1,3,5,7}` and `gcd(n, q²−1) = 1` (the degree-5 entry *is* `D_5(x,−a/5)`). The reason the menu is so small is the exceptional-polynomial frame: with `gcd(q,n) = 1`, every exceptional PP is a composition of Dickson polynomials and linear maps (Müller), and non-exceptional PPs of degree `n` need `q ≤ n⁴` (von zur Gathen), so at 83 the only non-Dickson PPs are small-`q` accidents that the explicit lists already exclude. The story stops at degree 9: a 2025 computational table lists 564,898 degree-7, 0 degree-8 and 46,886,534 degree-9 permutation polynomials over `GF(83)` (S2243-61; column alignment inferred there, empty cells are omitted), so from degree 9 on the menu is no longer a short list of Dickson maps. **The orthomorphism floor follows (this row now absorbs old F2243-26):** testing `f + x` on every normalised map of degree ≤ 6, `2x` is a complete mapping while `x³+x` fails the binomial condition and `x⁵+ax³+(a²/5+1)x` is not one of the two degree-5 shapes, so **every complete mapping of `F_83` of degree ≤ 6 is affine**; degree 7 is excluded by the `q ∈ {11,13,17,19,25}` classification (S2243-59), degree 8 carries no permutation polynomial at all (S2243-57), and `x^{42} + bx` (the Legendre-branch complete mapping, affine on each branch) realises one at degree 42. So the non-affine orthomorphism floor at 83 is `[9, 42]`, the polynomial twin of the rank dichotomy F2243-22. | S2243-1, S2243-49, S2243-54, S2243-56, S2243-57, S2243-59, S2243-61 | no |
 | F2243-4 | At 83 the binomial corner is one shape: `gcd(m−n,82) > √83−1 = 8.11` forces `m ≡ n (mod 41)`, and `x^{41} = χ`, so every permutation binomial is `(a+1)x^n` on squares / `(a−1)x^n` on non-squares; Turnwald's bound makes **every binomial of degree ≤ 6 fail**; Carlitz's `x(x^{41}+a)` does permute for suitable `a`; Mollin–Small and the vacuous Niederreiter–Robinson threshold as before. | S2243-4, S2243-36 | partly: the index-2 shape is F2243-15's orthomorphism |
 | F2243-5 | The shape criterion `x^r h(x^{(q−1)/d})` reduces at 83 to `d ∈ {1,2,41,82}`: every such construction factors through `C_82`. | S2243-4, S2243-5 | no |
-| F2243-6 | `x^d` permutes iff `gcd(d,q−1)=1`; the 40 exponents form `C_40` and **commute**; every nontrivial monomial fixes exactly `{0,±1}`. Cycle lengths: `m` occurs iff `m = ord_t(d)` for a divisor `t` of 82, with `mN_m = gcd(82,d^m−1) − Σ_{i|m} iN_i`; so **no monomial cycle exceeds 40 and no monomial is an 83-cycle**. A translation `x↦x+b` (`b≠0`) is a single 83-cycle. Orbit shape of the whole 40-map group on 83 labels: the three fixed labels `{0, 1, −1}` plus exactly two orbits of size 40 (the 40 elements of order 41 and the 40 of order 82), so a monomial rule preserves the square/non-square split. A second, non-polynomial one-parameter family has the opposite extreme: the **Rédei** functions `R_n = G_n/H_n` permute `F_q` iff `gcd(n,q+1)=1`, form a `C_24` at 83 (abelian, ≤ 2,624 maps ≈ 11.4 bits), fix 0, and at 83 have **every cycle of length 1, 2, 3 or 6** (`λ(84)=6`), with `gcd(n−1,84)−1` fixed points. | S2243-1, S2243-38, S2243-55 | no |
+| F2243-6 | `x^d` permutes iff `gcd(d,q−1)=1`; the 40 exponents form `C_40` and **commute**; every nontrivial monomial fixes exactly `{0,±1}`. Cycle lengths: `m` occurs iff `m = ord_t(d)` for a divisor `t` of 82, with `mN_m = gcd(82,d^m−1) − Σ_{i|m} iN_i`; so **no monomial cycle exceeds 40 and no monomial is an 83-cycle**. A translation `x↦x+b` (`b≠0`) is a single 83-cycle. Orbit shape of the whole 40-map group on 83 labels: the three fixed labels `{0, 1, −1}` plus exactly two orbits of size 40 (the 40 elements of order 41 and the 40 of order 82), so a monomial rule preserves the square/non-square split. A second, non-polynomial one-parameter family has the opposite extreme: the **Rédei** functions `R_n = G_n/H_n` permute `F_q` iff `gcd(n,q+1)=1`, form a `C_24` at 83 (abelian, ≤ 2,624 maps ≈ 11.4 bits), fix 0, and at 83 have **every cycle of length 1, 2, 3 or 6** (`λ(84)=6`), with `gcd(n−1,84)−1` fixed points. Extended this sitting (S2243-70): the same cycle structure holds for the **iterates**, `#Fix(R_{m,a}^r) = gcd(m^r−1, q−χ(a)) + χ(a) + 1` on `P^1(F_q)` with `R_{m,a}` permuting iff `gcd(m,q−χ(a)) = 1`, the decomposition being `((1+χ)×{∙}) ⊕ ⊕_{d|q−χ}{φ(d)/o_d(m) × Cyc(o_d(m))}`; by Deng's criterion two permutations have the same cycle structure **iff the fixed-point counts of every iterate agree**, and the paper exhibits one-parameter families whose members share a cycle type outright. Consequence used in I2243-17: a gcd ladder, never a Poisson fluctuation, and *blind* across a divisor class; and the Rédei domain is `P^1(F_83)` = 84 points, one more than the record's 83 labels. | S2243-1, S2243-38, S2243-55, S2243-70 | no |
 | F2243-8 | `D_n(x,α)` permutes iff `gcd(n,q²−1)=1`; `D_n(u+α/u)=u^n+(α/u)^n`; composition carries `α^n`; closed under composition **iff `α ∈ {0,±1}`**; at 83 at most 1,886 pairs (~10.9 bits). **Every permuting Dickson map over `F_83` has odd `n`, and `D_n(0,α) = 0` for odd `n`, so all of them fix the label 0** — the family's only non-abelian member still has a common fixed point. | S2243-2, S2243-25 | no |
 | F2243-9 | Closed-case Dickson cycle theory: length `j` iff a divisor `t` of `q∓1` has `j` least with `i^j ≡ ±1 (mod t)`, counts by Möbius recursion, fixed points `[(q+1,i+1)+(q−1,i+1)+(q+1,i−1)+(q−1,i−1)]/2 − ε`; at 83, `i=3` gives 3. | S2243-25, S2243-38 | no |
 | F2243-10 | A per-letter rule is a Latin square, with two published algebraic descriptions: as transversals / orthomorphisms of the Cayley table (related by `f ↦ f±id`), and as a **local permutation polynomial** `g ∈ F_q[x,y]` with `g(a,·)`, `g(·,b)` both permutations. The literature is Latin squares, sequencings, neofields and quasigroups, with cipher round functions a minority. A general LPP costs `q²` coefficients (43,918 bits at 83), but bidegree `(2,2)` costs 9 (57.4 bits) and compresses a 27-letter family ≈195-fold; `x+y` is the record's advance model, its isotopism class is "isolinear"; `N_q(d)` is tabulated only for `q ≤ 13`. | S2243-11, S2243-18, S2243-24, S2243-46 | no |
-| F2243-12 | **Existence and size.** Hall–Paige: a complete mapping exists iff the Sylow 2-subgroups are trivial or non-cyclic, so `Z_83` qualifies and the class is non-empty (the identity and every translation are members). It is huge but constrained: `≈2^304.3` members against `83! ≈ 2^413.9`, upper bound `≤2^368`; `|G| | z_n`; `z_n ≡ n (mod 2)` for abelian; `3 | z_n` when `n ≢ 1 (mod 3)`; hence `249 | z_83` and `z_83` is odd. Construction side: `Z_83` is **not sequenceable** (Gordon: abelian sequenceable iff binary, and 83 is odd), so no sequencing-based complete mapping exists, though it is terraced (Bailey) and harmonious, both of which do give one. **Exact rarity** (S2243-64): `s_n/(n!)² = e^{-1/2}n!/n^{n−1}`, i.e. a random *pair* of bijections of 83 labels has bijective pointwise sum with probability `2^{-109.6}`, so the orthomorphism class is `2^{304.3}` maps inside `83! = 2^{413.9}`; and for even `n` there are none at all, by `Σπ(i) ≡ n/2 (mod n)` — 83 being odd is exactly the condition that removes this obstruction. The object's other names: magic juggling sequences, and non-attacking semiqueens on a toroidal 83×83 board. | S2243-15, S2243-16, S2243-18, S2243-19, S2243-50, S2243-64 | no |
+| F2243-12 | **Existence and size.** Hall–Paige: a complete mapping exists iff the Sylow 2-subgroups are trivial or non-cyclic, so `Z_83` qualifies and the class is non-empty (the identity and every translation are members). It is huge but constrained: `≈2^304.3` members against `83! ≈ 2^413.9`, upper bound `≤2^368`; `|G| | z_n`; `z_n ≡ n (mod 2)` for abelian; `3 | z_n` when `n ≢ 1 (mod 3)`; hence `249 | z_83` and `z_83` is odd. Construction side: `Z_83` is **not sequenceable** (Gordon: abelian sequenceable iff binary, and 83 is odd), so no sequencing-based complete mapping exists, though it is terraced (Bailey) and harmonious, both of which do give one. **Exact rarity** (S2243-64): `s_n/(n!)² = e^{-1/2}n!/n^{n−1}`, i.e. a random *pair* of bijections of 83 labels has bijective pointwise sum with probability `2^{-109.6}`, so the orthomorphism class is `2^{304.3}` maps inside `83! = 2^{413.9}`; and for even `n` there are none at all, by `Σπ(i) ≡ n/2 (mod n)` — 83 being odd is exactly the condition that removes this obstruction. The object's other names: magic juggling sequences, and non-attacking semiqueens on a toroidal 83×83 board. The exact count is a **computer-search** number past `p = 7` (`z_7 = 19` implicitly by Euler, `z_9 = 225`, and `Z_9` was the smallest group without a theoretical proof until 2023), so the only handle at 83 is the asymptotic above and the `2^{-109.6}` density. | S2243-15, S2243-16, S2243-18, S2243-19, S2243-50, S2243-64, S2243-68 | no |
 | F2243-13 | Which maps can be complete mappings, and how little parity constrains them: a complete mapping has **no 2-cycles** (a transposition is impossible); the identity and all translations are; in the polynomial language a complete mapping is a **complete permutation polynomial** (`f` and `f+x` both permute), and at 83 **no monomial of degree ≥ 2 is one** — `x^d` permutes only for odd `d`, while `x^d+x` is a binomial needing `d−1 ≡ 0 (mod 41)`, i.e. `d` even or `d = 1`. Both parities occur for odd order > 3, the class generates `Sym(F_q)` for `q ∉ {2,3,4,5,8}`, and a single `|K|`-cycle complete mapping exists for `p > 2`; so parity, sign and transitivity of the generated group carry no information. | S2243-20, S2243-22, S2243-4, S2243-36, S2243-47 | no |
 | F2243-15 | Structured subfamilies at 83: 81 linear; 1,560 quadratic (index 2) with **every nontrivial cycle of length 41** and at most 3 fixed points; indices `{1,2,41,82}`. | S2243-18, S2243-23 | no |
 | F2243-16 | Orthomorphism-graph bounds: `p−2 ≤ ω(G) ≤ n−2` with `p` the smallest prime divisor of `n`, so **`ω(Orth(Z_83)) = 81`**, attained by the 81 scalars `x↦ax`; inside `P(Z_p)` the scalars are the *only* complete set; a second complete set is Evans's open **Problem 5** and would give a non-Desarguesian projective plane of order 83; `ω = n−2` is known only for elementary abelian groups. Adjacency is `x ↦ θ(x)^{-1}φ(x)` bijective on normalized vertices; distinct orthomorphisms sit at Hamming distance ≥ 3 (attained for `q ∉ {2,5,8}`), and asymptotically almost all orthomorphisms are irregular (non-cyclotomic), so the structured families are the exception. **The 81 are also separated by distance** (S2243-66 Thm 6.1): an orthomorphism of `Z_p` other than `φ(x) = kx` differs from it in at least `log_K p + 1` values (`K = min{k,k^{-1}}`), i.e. at least 8 of the 83 labels for `k = 2`; so `ω = 81 = p−2` is attained by an *anticode*, and Cor. 6.2 adds that every non-identity complete mapping of `Z_83` moves at least `⌈log₂ 83 + 1⌉ = 8` labels (fixes at most 75), with `O(log p)` attained (Thm 6.3). | S2243-3, S2243-34, S2243-35, S2243-66 | no |
 | F2243-18 | Carlitz: permutations of `F_q` are generated by `x^{q−2}` and affine maps, rank counts inversions, and **rank 0 iff affine**; moreover `⟨x+1, x^{q−2}⟩ = S_p` for `p ≡ 1 (4)` and `= A_p` for `p ≡ 3 (4)`, so at 83 the generators give exactly `A_83`. | S2243-9, S2243-10, S2243-13, S2243-40 | partly: the affine class is the record's AGL premise |
-| F2243-19 | Combinatorially rank `k` is a Möbius map plus `k` transpositions of `P^1`, with `(0,∞) = x^{-1}∘x^{q−2}`; and with `s` moved points and `t` nontrivial orbits, `Crk ≤ s+t` (`s+t−1` if the last map fixes `∞`), a generic 83-permutation giving ≈86. The atomic case is explicit: Carlitz's `f_a = −a²(((x−a)^{q−2}+1/a)^{q−2}−a)^{q−2}` is the transposition `(0 a)`, of rank 3. | S2243-10, S2243-40 | no |
+| F2243-19 | Combinatorially rank `k` is a Möbius map plus `k` transpositions of `P^1`, with `(0,∞) = x^{-1}∘x^{q−2}`; and with `s` moved points and `t` nontrivial orbits, `Crk ≤ s+t` (`s+t−1` if the last map fixes `∞`), a generic 83-permutation giving ≈86. The atomic case is explicit: Carlitz's `f_a = −a²(((x−a)^{q−2}+1/a)^{q−2}−a)^{q−2}` is the transposition `(0 a)`, of rank 3. The general ceiling is `3q/2` transpositions of the form `(0 c)`, hence **`Crk ≤ 9q/2 = 373` at 83** (trivial, against `[28,121]` for the mean), and rank 3 — the first rung containing a 2-cycle — is completely classified, canonical family `[0,1,β,x]` with `β ∉ {0,1}` (82 shapes) plus the 82 transpositions. | S2243-10, S2243-40, S2243-69 | no |
 | F2243-20 | Rank is opposite to degree and weight: `Crk ≥ q−1−deg`; `Crk > q/(w+2)`; rank 1 gives `w ∈ {81,82}` at 83, rank 2 gives `w ≥ 72`; and at prime `q` the additive index degenerates to `{1, q}`, i.e. it only separates affine from non-affine (`AddInd = q` for every rank-1 map). The extremes at 83 are published: the maximum rank satisfies `(q−1)/δ ≤ C_M(q) ≤ (3q−7)/2` with `δ` the least integer `> 1` coprime to `q−1`, i.e. **`28 ≤ C_M(83) ≤ 121`** — so *every* permutation of 83 labels has a Carlitz description with at most 121 inversions, and a random one sits well inside that band. **The difference form** (S2243-63): if `f` and `f+g` are both permutations with `1 ≤ k = deg g < 82` and `f ∈ L_1` (associated map non-linear), then `nk + k(k−1)√q ≥ q − ν − n`, `ν = gcd(k,82)`, giving at 83 `n ≥ 41` for `k = 1`, `n ≥ 21` for `k = 2`, `n ≥ 7` for `k = 3` and nothing for `k ≥ 4`; dually, if `f + x^k` permutes with `gcd(k+1,82) = 1` then `k ≥ (83−n)/(n+3)` (`k ≥ 21, 17, 14, 10, 6, 3` for `n = 1, 2, 3, 5, 10, 20`). Consistently, Chowla–Zassenhaus–Cohen gives *no* complete mapping polynomial of degree `d` when `p > (d²−3d+4)²`, which at 83 covers only `d ≤ 4` — weaker there than the explicit floor of F2243-26, but a statement for every prime. The trap to record with it: when the associated map **is** linear (`α_n = 0`) there are complete mappings of Carlitz rank 4 for infinitely many `q`, so "low rank ⇒ not a complete mapping" is false; the dichotomy F2243-22 is the correct statement. | S2243-8, S2243-9, S2243-14, S2243-63 | no |
 | F2243-21 | Low rank is nearly Möbius: agreement on ≥ `q−r` points; `⌊(q−n)/2⌋ ≤ |V_{f+x}| ≤ n+⌈(q+1)/2⌉` with exact `n=1,2` formulas; at 83, `n=1` gives `|V_{f+x}| = 42±1`, so no rank-1 map is a complete mapping. | S2243-11 | no |
 | F2243-22 | Dichotomy: a complete mapping of `F_q` has linearity ≥ 44 or Carlitz rank ≥ 41 — at 83 "orthomorphism" and "short rank" exclude each other off the near-affine case. | S2243-11 | no |
 | F2243-23 | Rank-1 cycle types at 83 are **exactly thirteen**: `83`, `42+41`, `28·2+27`, `21·3+20`, `14·5+13`, `12·6+11`, `7·11+6`, `6·13+5`, `4·20+3`, `3·27+2`, `82+1`, `41+40+1+1`, `2·40+1+1+1`. Rank 2 contains full cycles: at a prime field `P_2(x) = ((x+a_1)^{q−2}+a_2)^{q−2}−a_1` is a single `q`-cycle (6,806 at 83). **But the thirteen types cover ≈52.5 % of all permutations** (the `t=1` split case is 81 fixed points plus one 2-cycle, probability `1/2`), so the list is a weak filter, not a fingerprint. On the projective line the same ladder is rigid: degree 2 permutes `P^1(F_q)` only in even characteristic (none at 83), degree 3 at `83 ≡ 2 (3)` is only `X³`, degree 4 is one explicit family with 2,296 classes at 83. And "a rank-`k` map has ≤ `k+2` cycles" is **false** — the rank-3 transposition `(0 a)` has 82 cycles. | S2243-38, S2243-40, S2243-43 | no |
 | F2243-24 | The reversed-Dickson family collapses at `p ≡ 11 (mod 12)`: conjecturally only `n ∈ {2, 2p, 3, 3p}`, and all four are proved to be linear `ax+1` with `a ∉ {0,1}`, hence each has exactly one fixed point and `R_n(0) = 1` for every member. At 83 this is four affine maps, already inside the excluded class. | S2243-37 | no |
 | F2243-25 | Families that collapse at a prime field (this row now absorbs old F2243-7 and F2243-24): linearised polynomials are `F_p`-linear and form `GL(r,F_q)`, hence at `r = 1` just the 82 scalars `x↦ax`, which commute and fix 0; the reversed-Dickson family at `p ≡ 11 (mod 12)` is conjecturally four exponents and all four are proved to be linear `ax+1` with one fixed point and `R_n(0) = 1`; the trace family `x^t + γTr_{q^n/q}(x^k)` needs `gcd(t, q^n−1)=1` and at `n = 1` is the binomial `x^t + γx^k`, so F2243-4 governs it; the level-`k` "complete" families have `m = q+…+q^{n−1} = 0` at `n = 1` and reduce to `f = x`; and complete sets of MOLS built from permutation polynomials go through the same `C_82` shape lemma. The standing pattern: at a prime field the published exotic families *are* the small families — and the only level-81 object at 83 is the linear one unless Evans's open Problem 5 has a positive answer. | S2243-1, S2243-9, S2243-37, S2243-39, S2243-44, S2243-45 | no A fourth instance is structural rather than a collapse: the Gerike–Kyureghyan machinery for `x + γf(x)` (1-homogeneous `f`, line-invariant cycle structure, cycles of length ≤ `q`) needs `n ≥ 2`, and at `n = 1` there is only one line, the whole field, so it says nothing at 83. | S2243-1, S2243-9, S2243-37, S2243-39, S2243-44, S2243-45, S2243-58 | no |
-| F2243-26 | **The orthomorphism degree floor at 83 is `[9, 42]`.** Evaluating the complete degree-≤6 list at 83 and testing `f + x` on each of the 85 normalised maps of degree ≤ 6 (and on `x⁷ + x`, the only degree-7 candidate): `2x` is a complete mapping, `x³ + x` fails the binomial condition `m ≡ n (mod 41)`, and `x⁵ + ax³ + (a²/5 + 1)x` is not one of the two degree-5 shapes, so **every complete mapping of `F_83` of degree ≤ 6 is affine** (`cx + d`, `c ∉ {0,−1}`: 6,806 maps). Degree 7 is settled too: orthomorphism polynomials of degree 7 exist over `F_q` (`q = p^m > 7`, `p ≠ 7`) **iff** `q ∈ {11,13,17,19,25}`, so none at 83 (S2243-59); and degree 8 carries no permutation polynomial at 83 at all (S2243-57), hence no orthomorphism polynomial either. At the other end, complete mapping polynomials `x^{(q+1)/2} + bx` exist for every odd `q ≥ 13`, i.e. `x^{42} + bx` at 83, where `x^{(q+1)/2} + ax` permutes iff `a² − 1` is a nonzero square; that map is affine on each Legendre branch. So non-affine orthomorphisms exist at 83, but not below degree 9 — the polynomial twin of the rank dichotomy F2243-22. | S2243-49, S2243-54, S2243-57, S2243-59 | no |
 | F2243-27 | **The group frame at degree 83 has no middle.** A solvable transitive group of prime degree `p` is `C_p ⋊ C_d` (one per `d | p−1`); a transitive group of prime degree is solvable or 2-transitive (Burnside); and the 2-transitive groups of prime degree are `A_p`, `S_p`, the `PSL_n(q) ≤ G ≤ PΓL_n(q)` families whose natural degree `(qⁿ−1)/(q−1)` equals `p`, and `PSL₂(11)`, `M₁₁`, `M₂₃`. At `p = 83` no projective prime occurs (`q+1 = 83` needs `q = 82`; `q²+q+1 = 83` has discriminant 329; `q³+q²+q+1 = 83` is 40 at `q = 3` and 85 at `q = 4`; `2⁶−1 = 63`, `2⁷−1 = 127`), so the transitive groups of degree 83 are **exactly `C_83`, `C_83⋊C_2`, `C_83⋊C_41`, `C_83⋊C_82`, `A_83` and `S_83`** — order at most 6,806 or containing `A_83`. **A single short cycle decides it** (Jordan's theorem, S2243-67): a primitive group of degree 83 containing a `p`-cycle with `p` prime `< 81` is `A_83` or `S_83`; and no affine group of degree 83 contains such a cycle, since its element orders divide 82 or are 83, so the only prime cycle lengths available are 2, 41 and 83. Hence one certified 3-, 5-, 7-, …, 79-cycle plus primitivity forces `A_83` outright. | S2243-51, S2243-52, S2243-53, S2243-67 | no |
 | F2243-28 | **A terrace or harmonious generative story is refuted by noncommutation alone.** A sequencing of `G` gives a complete Latin square and a complete mapping; `Z_83` is not sequenceable (odd), but it is terraced (odd abelian; explicit terrace `(0,1,82,2,81,3,…)`) and harmonious, giving a quasi-complete square and a complete mapping respectively, and a sequencing yields only an almost transversal (near-complete mapping). If the letter selects the next step of such a sequence, every per-letter move is a translation `x ↦ x + b_i`, and translations commute, so the record's failed square excludes the whole construction — and the same one line excludes the isolinear `x + y` Latin square. **Third face of the same refutation** (S2243-65): `R`-sequenceability is equivalent — the paper says outright that "an R-sequence can be seen as an orthomorphism" — `Z_n` is `R*`-sequenceable for all odd `n > 5`, and the new odd cycle index satisfies `τ(Z_83) = 2` (least even `m` with `Tθ_1⋯θ_m` a full `|G|`-cycle for an involution `T` and orthomorphisms `θ_i`), so a full 83-cycle is reachable from exactly **two** orthomorphisms plus an involution. Every such construction again proceeds by differences `g_i^{-1}g_{i+1}`, i.e. translations in the abelian case. | S2243-50, S2243-65 | partly: the isolinear `x+y` reading is in F2243-10 |
 | F2243-29 | **The multiplicative and exponential variants of the per-letter move are empty at 83, and the emptiness is structural.** A multiplicative orthomorphism (permutation `σ` with `x ↦ xσ(x)` also a permutation mod `n`) exists for **no `n > 2`**; an exponential one (`x ↦ x^{σ(x)}` bijective) exists exactly for `n ∈ {2,3,4}` and `n = 2p` with `p` odd and `p−1` squarefree, in which case their number is at least `(k+2)!3^{k+1}2^{n−2k−1}/(4(n−2)^{3·2^k−1})`. Both proofs are the rank inequality `R_n(ab) ≥ max{R_n(a),R_n(b)}` for `R_n(x) = gcd(x,n)` — the same mechanism as Hall–Paige — run mod `n` and mod `p−1`. At 83 (odd, prime, > 4) both families have **zero** members, so of the three combination laws only `x + θ(x)` has members at all; and since 83 is odd there is not even the even-`n` obstruction that kills the additive one (F2243-12). A companion lemma bounds what the *sum* of two moves can say in general (S2243-62 Lemma 4.1): every function `f` on a finite abelian group with `Σf(g) = 0` is the pointwise sum of two permutations, so "two moves add to something" is contentless — only the *bijective*-sum form (the orthomorphism condition) carries information. | S2243-62 | no |
+| F2243-30 | **The per-letter condition in matrix form: an orthomorphism of an abelian group is a permutation matrix with exactly one `1` in every row, every column and every cyclic diagonal** (`g_k`-diagonal `= {(i,j) : g_i − g_j = g_k}`), i.e. a one-per-line condition on three families of 83 lines at order 83 — not just the two bijectivity constraints of F2243-13. The condition is **local and completion-free**: two labels sharing a difference `θ(x) − x = θ(x′) − x′` already refute it. Totals scale as `m·|G|`, and exact counts exist only as computer results past `p = 7` (`z_7 = 19`, `z_9 = 225`; the `Z_9` count had no theoretical proof before 2023), so "how many at 83" is not a literature number. | S2243-68 | partly (two-constraint form and parity in F2243-13; the diagonal family is new) |
 
 Count: 25 items, unchanged at the cap. Four merges paid for the four new items: (a) old F2243-12 and
 F2243-13 (count and congruences) became one item; (b) old F2243-18 and F2243-24 (Carlitz generators and
@@ -1043,6 +1124,13 @@ anticode and support-8 bound into F2243-16, the two-move difference inequalities
 Chowla–Zassenhaus–Cohen into F2243-20, Jordan's short-cycle theorem into F2243-27, and the R-sequence
 identification with `τ(Z_83)=2` into F2243-28.
 
+**Fifth-sitting audit (still 25).** One merge paid for one new item: (i) F2243-26 (the orthomorphism degree
+floor `[9,42]`) folded into F2243-3, since both are the single question "what does degree cost at 83"; the
+new row is F2243-30, the matrix/diagonal characterisation. Row 26 is now absent, like 7, 11, 14 and 17, and
+no number was reused. Three further new facts were folded rather than counted: the exact small-order
+orthomorphism counts into F2243-12, the `9q/2` ceiling and the rank-3 classification into F2243-19, and the
+Rédei iterate ladder with Deng's criterion into F2243-6.
+
 ## Ideas
 
 Fifteen ideas, none run. I2243-1…I2243-6 come from the first sitting; I2243-7…I2243-11 were added by
@@ -1054,7 +1142,10 @@ license, and both are naming-free: computing the exact group generated by the ce
 (I2243-13). It also extends I2243-8 with the Rédei short-cycle filter. The fourth sitting adds two:
 an exact completion count for the orthomorphism reading (I2243-14), which replaces a heuristic with a
 number, and a declared-naming degree audit of pairwise move differences (I2243-15), which is the
-cheapest place the new rank–degree inequality can bite. Fifteen ideas in all.
+cheapest place the new rank–degree inequality can bite. The fifth sitting adds three, all drawn from the
+diagonal form of the per-letter condition and from the Rédei ladder: the completion-free diagonal census
+(I2243-16), the cycle-type collision count that prices how many letters a shape rule can carry (I2243-17),
+and the marker as a possible point at infinity (I2243-18). Eighteen ideas in all.
 
 | id | idea | prediction | cost |
 | --- | --- | --- | --- |
@@ -1073,6 +1164,9 @@ cheapest place the new rank–degree inequality can bite. Fifteen ideas in all.
 | I2243-13 | **The `3 + 40 + 40` monomial partition search.** A monomial (`x^d`) rule forces a very specific shape on the action: the three labels `{0, 1, −1}` are fixed by *every* move, and the remaining 80 split into exactly two 40-orbits (the elements of order 41 and those of order 82), i.e. the rule preserves the square/non-square split (F2243-6). So: choose a triple of common fixed labels (91,881 candidates), check the certified partial maps preserve the 3- and 80-point parts, then ask whether an 80-point part splits into two 40-blocks that every map respects. All of it is finite, exact and naming-free — the triple *is* the missing field structure. | If no triple works, every monomial rule (and with it the whole Legendre-binomial corner of F2243-4) dies at once. If exactly one triple works up to the 82→82 inversion, the search has *derived* the field naming from the maps, which no earlier step has done, and the bivariate test I2243-11 immediately becomes cheaper. | 45–75 min, no solver |
 | I2243-14 | **Exact orthomorphism-completion count per certified move — replacing the 2-cycle heuristic of I2243-9 with a number.** For a certified partial bijection `π` on `d` labels, count the bijections of `Z_83` agreeing with `π` whose pointwise sum with `x` is also a bijection. That is a permanent of a 0/1 matrix with `d` prescribed cells, computable exactly by Ryser's formula in `O(83·2^83)` worst case — too slow directly, so the practical version fixes the `d` images and counts orthomorphism extensions of the remaining 83−`d` labels by the same permanent after deleting rows and columns (`d ≤ 8` in the record's words, and the count is then over `(83−d)!` permutations with a `(83−d)²`-entry constraint matrix). Report the count against the null `2^{-109.6}·(83−d)!`. | Orthomorphisms are `2^{-109.6}` of all pairs of bijections, so "the move happens to be an orthomorphism" is a `2^{109.6}` coincidence: a non-zero exact count with no room to choose is over a hundred bits of design evidence, and a zero is a clean refutation of the orthomorphism reading of that word — sharper than the 2-cycle test, which only uses one necessary condition. The distance-≥8 bound (F2243-16) already refutes every word of support 4 or 6, so the census should start with the words of support 8–20. | 60–90 min per family, no solver, no naming |
 | I2243-15 | **Declared-naming difference audit of the moves.** With one naming fixed (the AFFINE17 chart is already on record), interpolate each certified move's polynomial and each pairwise difference `g = θ_b − θ_a` over `F_83`, recording `deg g`. The published inequality then forces a rank floor on the lower-rank member: `n ≥ 41` for `k = 1`, `21` for `k = 2`, `7` for `k = 3` (F2243-20), and `k ≥ (83−n)/(n+3)` in the dual form. | Because rank 0 and rank 1 are already excluded per phase, a certified pair whose difference has degree ≤ 3 forces *both* members to be high-rank maps — i.e. the "short algebraic rule" story and the "two moves differ simply" story become jointly impossible in that chart. If instead every pairwise difference has degree ≥ 4, the polynomial description of the move family is not short at all, which is the same conclusion from the other side. | 60–90 min, needs one declared naming, no solver |
+| I2243-16 | **Diagonal census of the observed moves — the completion-free orthomorphism kill.** F2243-30 gives a *local* necessary condition: in an orthomorphism-shaped move no two labels share a difference `θ(x) − x`. For each certified partial move of support `d`, tabulate the `d` differences and count repeats. Random partial bijection predicts ≈`d²/166` repeats (about 0.5 at `d = 8`), an orthomorphism predicts exactly 0 for every `d ≤ 83`, and a repeat is a terminal refutation of that word's orthomorphism reading, unlike I2243-9's 2-cycle test which needs a cycle to close. | A repeat in any word kills the orthomorphism reading of that word outright; zero repeats across all words with `d ≥ 8` is `d`-dependent evidence of the kind the record can price, and it also feeds I2243-14's completion count with a hard zero. | 25 min, needs one declared naming (differences need labels as field elements), no solver |
+| I2243-17 | **How many letters a cycle-shape rule can distinguish, computed from the published ladder.** S2243-70's §5 shows one-parameter families whose members share a cycle type; F2243-6 gives the Rédei monomial ladder, F2243-6 and F2243-23 the monomial and rank-1 types. Count, for each candidate family, how many of its members share a cycle type, and compare with the 27 (EN) or 30 (FI) letters the text uses: if two letters' moves are conjugate, the reader cannot tell them apart from the move, so the rule is unusable at that alphabet size. | Rédei's 2,624 maps at 83 collapse to at most `λ(84)=6`-length cycle data, so a Rédei letter rule can carry at most a handful of distinct letters — a decisive negative for any "one parameter per letter" Rédei story, obtained by counting rather than by fitting. | 40 min, no naming, no solver |
+| I2243-18 | **The marker as the point at infinity.** Rédei/Möbius families act on `P^1(F_83)` — 84 points — and the record's eighteen windows each carry one extra distinct slot `c0`. Take the certified relabellings, adjoin `c0` as `∞`, and ask whether the resulting 84-point maps are of Rédei/Möbius type (the published `gcd(m, q−χ)=1` criterion plus §5's equality classes decide it exactly, at 84 points). | If the maps become Rédei/Möbius type only after adjoining `c0`, the marker is structural (a point at infinity) rather than metadata — a naming-free statement about `c0` that the record has never tested. If they do not, the extra point is decorative. | 45 min, needs one declared naming, no solver |
 
 ## Found, not read
 
@@ -1099,8 +1193,22 @@ Collected, not counted as sources and not used for any item:
   but the paper was not needed once S2243-16 supplied the count.
 - Das, *The number of permutation polynomials of a given degree*, FFA 8 (2002) — permanent formula for
   `N_p(p−2)`; only the zbMATH review was seen.
-- Gerike–Kyureghyan, *Permutations on finite fields with invariant cycle structure on lines* (2020) —
-  the closest paper to I2243-1's shape question; not opened beyond its title in a reference list.
+- Gerike–Kyureghyan, *Permutations on finite fields with invariant cycle structure on lines* (DCC 88, 2020)
+  — **stale entry, corrected in the fifth sitting**: this is S2243-58, read in full in the third sitting.
+  The line above claiming it was "not opened beyond its title" was a duplicate created in the first
+  sitting before the paper was found under its open-access DOI; it is retained here only so the correction
+  is visible rather than silent.
+- Çeşmelioğlu–Meidl–Topuzoğlu, *Permutations of finite fields with prescribed properties*, J. Comput.
+  Appl. Math. 259 (2014) 536–545 — **the closest unread neighbour**, because it is the one paper that
+  treats Carlitz rank *and* cycle decomposition together (§4 "Dispersion and cycle structure", §5
+  "Permutations of Carlitz rank"). ScienceDirect served its bot wall (`ATN-20` error page) in the fifth
+  sitting; no body, no abstract beyond the outline. Fifth ScienceDirect wall of this step.
+- Qureshi–Panario, the primary of the Rédei cycle structure — quoted in full inside S2243-70 (its
+  Corollaries 4.8–4.9 are transcribed there), so the primary itself was not opened.
+- Deng, *Isomorphic digraphs from affine maps of finite cyclic groups* (2013) — the source of the iterate
+  criterion used as S2243-70's Prop. 2.1; cited, not opened.
+- Neumann, *Primitive permutation groups containing a cycle of prime power length* — still unread (see the
+  earlier entry); unchanged this sitting.
 - *A recent survey of permutation trinomials* (AIMS Math. 8, 2023) — PDF downloaded; its families are
   over `F_{q²}` and `F_{q³}`, so at prime 83 it supplies nothing the binomial survey did not.
 - Evans, *Orthomorphism Graphs of Groups* (Springer LNM 1535, 1992) — the book; the two open
@@ -1139,25 +1247,29 @@ Collected, not counted as sources and not used for any item:
 ## Five-line summary
 
 1. This step read what algebra says about permutations of 83 points that have short descriptions, and ran
-   nothing on the eyes; the count is 67 documents read, 25 items and 15 ideas.
+   nothing on the eyes; the count is 70 documents read, 25 items and 18 ideas.
 2. No readable text appeared, because nothing was decrypted and no glyph was measured; the only
    computations run were two small enumerations auditing a published claim at `q = 5` and `q = 7`.
 3. The main negative is now a closed menu in two currencies. In degree: at 83 no permutation polynomial has
    degree 2, 4, 6 or 41, the whole degree-≤6 menu is 85 maps, so *every* complete mapping of degree ≤ 8 is
    affine (degree 7 is excluded by a 2025 classification, degree 8 by the degree-8 theorem) while degree 42
    already has a non-affine example — the non-affine orthomorphism floor is `[9,42]`. In rank:
-   `28 ≤ C_M(83) ≤ 121`, and orthomorphism plus rank below 41 is impossible off the near-affine case; a
-   move that differs from another by a constant forces rank ≥ 41, and the multiplicative and exponential
-   "combine the label with itself" laws have **no** members at 83 at all.
+   `28 ≤ C_M(83) ≤ 121` against the trivial ceiling 373, and orthomorphism plus rank below 41 is impossible
+   off the near-affine case; a move that differs from another by a constant forces rank ≥ 41, and the
+   multiplicative and exponential "combine the label with itself" laws have **no** members at 83 at all.
+   In the combine-with-the-label-again currency the condition has a third constraint the note lacked:
+   an orthomorphism is a permutation matrix with one `1` on every row, column **and cyclic diagonal**, which
+   is local, so any two labels sharing a difference already refute that move's orthomorphism reading.
 4. The main positive is the frame: a transitive group of degree 83 is one of only six groups, and by
    Jordan's theorem one certified 3-cycle (or 5-, 7-, …, 79-cycle) plus primitivity already forces `A_83`,
    while the affine groups contain no prime cycle length but 2, 41 and 83; the surviving short-description
    class (a bivariate local permutation polynomial, 57 bits at bidegree `(2,2)`) is the only one that can
-   generate such a group without an abelian or fixed-label defect.
+   generate such a group without an abelian or fixed-label defect, and the one-parameter rules that do not
+   commute (Rédei-type) are *blind* across a divisor class, so they cannot carry 27 letters.
 5. The best next step is still I2243-12: compute the exact group generated by the eighteen certified
    relabellings, because the trichotomy plus Jordan's theorem turns that one computation into a decision
    between "intransitive", "affine" and "`A_83`/`S_83`", it needs no naming, and its orbit partition is also
-   the input I2243-13 needs.
+   the input I2243-13 needs. The cheapest *new* test is I2243-16, the diagonal census, at 25 minutes.
 
 ## Clock, receipts and limits
 
@@ -1172,23 +1284,27 @@ stamp recorded in `results/gather_2243_20261202/CLOCK2.json`. **Sitting 3 (conti
 summarised body. **Sitting 4 (continuation 3)**: started 04:53:57 by reading this note and `git log -3`;
 samples at 04:53:57, 04:54:38, 04:58:50, 05:00:35, 05:04:36 and 05:06:22 (the last two recorded in
 `CLOCK4.json` with the session delta); six further documents plus one abstract-only check, no re-reading
-of a summarised body.
+of a summarised body. **Sitting 5 (continuation 4)**: started 05:08:53 by reading this note and `git log -3`;
+samples at 05:08:53, 05:11:55 and 05:16:21, with the close stamp in `CLOCK5.json`; three further documents
+read (one body, one HTML body in part, one CC-BY body) and five places confirmed still walled.
 
-**Split: about 85 minutes of reading and about 60 minutes of writing, checks and receipts**, across four
+**Split: about 103 minutes of reading and about 70 minutes of writing, checks and receipts**, across five
 sittings. Sitting 1 contributed ~20 minutes of reading over 33 documents; sitting 2 ~37 minutes over 15
 further documents and the re-read of one already-counted source (arXiv 2503.20982, S2243-5, whose
 Lemmas 2.2–2.4 were read this time; its scope is extended, its source count is not); sitting 3 ~20 minutes
 over 13 further documents; sitting 4 ~8 minutes of reading over six documents, with the remaining time in
 the sitting spent opening and closing the six paywalled or text-less items listed above and checking four
-recent arXiv records that turned out to be Drinfeld-module papers rather than Carlitz-rank ones. Total for
-the step: **67 documents read for credit.**
+recent arXiv records that turned out to be Drinfeld-module papers rather than Carlitz-rank ones; sitting 5
+~18 minutes of reading over three documents (S2243-68 body, S2243-69 HTML body in part, S2243-70 body) plus
+five wall checks. Total for the step: **70 documents read for credit.**
 
-The brief's 110-minute reading floor was **not** met (about 85 minutes in four sittings), and the reason is
+The brief's 110-minute reading floor was **not** met (about 103 minutes in five sittings), and the reason is
 not padding-avoidance: by the third sitting every source still on the named list was paywalled or a text-less
-scan, and by the fourth the same six had been re-attempted and closed. The fourth sitting's own reading time
-therefore went where there was something left to open — the multiplicative/exponential orthomorphism paper,
-the difference-of-permutation-polynomials paper, the additive-triples paper, the 2026 R-sequenceability paper,
-the orthogonal-trades paper and the Jordan's-theorem article — rather than to filler.
+scan, and by the fifth the same places had been re-attempted and closed again (Hou's survey, a fifth wall;
+Niederreiter–Robinson; Shallue–Wanless's orthomorphism half; Evans's LNM 1535; Lidl–Mullen's page-image
+scan, now joined by Çeşmelioğlu–Meidl–Topuzoğlu 2014). The fifth sitting's reading time went where something
+was still open — three papers that between them changed three rows and produced three ideas — rather than to
+a sixth attempt at a wall.
 The five that were re-attempted are Hou's survey (FFA 32, 2015), Niederreiter–Robinson (1984),
 Shallue–Wanless (2013), Evans's LNM 1535 and Lidl–Mullen (Okayama 1991, a page-image scan with no text
 layer), together with the Ferraguti–Micheli complete-mapping papers; all returned shells, walls or nothing.
@@ -1197,8 +1313,8 @@ classification (Dickson 1896–97) — has no accessible body either. What the s
 a whole unread axis (the two-variable / Latin-square reading), which is worth more to the record than
 another survey section.
 
-Item count **25**, unchanged at the cap, with eight merges in total paying for eight new items (see the
-audits under the Information table). Idea count **15**. Source count **67**.
+Item count **25**, unchanged at the cap, with nine merges in total paying for nine new items (see the
+audits under the Information table). Idea count **18**. Source count **70**.
 
 Two computations were run, both arithmetic audits of published statements and neither touching the eyes:
 the level-completeness enumeration at `q = 5` (3,125 functions, 5 solutions, all affine) and at `q = 7`
@@ -1217,9 +1333,10 @@ at all, and the two fourth-sitting ideas are also new to the ledger: no row test
 
 All bulk downloads (PDFs, HTML shells, extracted text dumps) were deleted at closeout. The retained
 extracts are `results/gather_2243_20261202/EXTRACTS_2243.txt` (sitting 1), `EXTRACTS_2243_S3.txt`
-(sitting 3) and `EXTRACTS_2243_S4.txt` (sitting 4, the verbatim sentences a later step would quote,
-including the two theorems whose arithmetic the note does), the two audit scripts and their outputs, and
+(sitting 3), `EXTRACTS_2243_S4.txt` (sitting 4) and `EXTRACTS_2243_S5.txt` (sitting 5: Evans's Lemma 2.1
+and small-order counts, and 2009.08612's `9q/2` remark), the two audit scripts and their outputs, and
 the machine-readable tables `SOURCES.json` (33, sitting 1), `ITEMS.json` (25, sitting 1), `IDEAS.json`
-(6, sitting 1), `SESSION2.json` (sitting 2's deltas), `SESSION3.json` (sitting 3's) and `SESSION4.json`
-(sitting 4's, with the six closed items and the four off-topic checks). `CLOCK.json`, `CLOCK2.json`,
-`CLOCK3.json` and `CLOCK4.json` are the four sittings' stamps.
+(6, sitting 1), `SESSION2.json` (sitting 2's deltas), `SESSION3.json` (sitting 3's), `SESSION4.json`
+(sitting 4's, with the six closed items and the four off-topic checks) and `SESSION5.json` (sitting 5's
+three sources, one new item, three ideas and five wall checks). `CLOCK.json` to `CLOCK5.json` are the five
+sittings' stamps.
