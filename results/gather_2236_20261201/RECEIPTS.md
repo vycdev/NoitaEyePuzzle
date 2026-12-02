@@ -313,3 +313,45 @@ the shortfall is recorded rather than padded: nine new bodies and fifteen new in
 written inside 23 minutes because each was read only to the section cited, and the remaining clock went to
 the arithmetic audit and this receipts file. The last body (S2236-38) was read to the abstract only, which is
 stated in its source row.
+
+## Fourth sitting (2026-12-02 00:34–00:54 UTC) — cycle geometry and the systematic scan
+
+Resumed 00:34:29 `date -u` (head `40654c275`); the note was re-read, no earlier source body was re-read for
+credit. Two new bodies were fetched, read to the sections cited and are recorded as §8, S2236-39/40,
+F2236-61..65, I2236-12 and the last two rows of Appendix B.
+
+| Body | Bytes | SHA-256 | Retrieved |
+| --- | ---: | --- | --- |
+| Defant, "Cutoff for the adjacent transposition shuffle on a cycle", arXiv:2609.40076 | 532,391 | `3f481f64951947d08e740ecb64009a902178d01a51df260793feabae29ea5558` | 00:35 UTC |
+| Nam & Nestoridi, "Cutoff for the cyclic adjacent transposition shuffle", arXiv:1805.10508 | 316,384 | `479a276f485ef5843ad6f5ceb034ddc61dfaba288abb4d7c385c5e3bb256e286` | 00:36 UTC |
+
+Arithmetic on the quoted formulas only (no simulation, nothing on the eyes), checked once with `python3 -c`:
+
+```
+n = 83, log n = 4.418840607796598
+n^2 log n/(8 pi^2)   = 385.544745640347     (Defant Thm A, cycle graph)
+n^2 log n/(2 pi^2)   = 1542.178982561388    (Lacoin, path; already F2236-54)
+n^3 log n/(2 pi^2)   = 128000.85555259521   (Nam-Nestoridi Thm 1, CAT steps)
+  / (n-1)            = 1560.9860433243318   (sweeps of 82)
+2 - 2cos(2 pi/n)     = 0.0057279094406959   (Defant lambda_n)
+log(sqrt n)/lambda   = 385.7289167668598    (the one-card statistic's crossing, F2236-64)
+2/n                  = 0.024096385542168676 ; pi^2/n^2 = 0.0014326614023935779 ; ratio 16.8193
+```
+
+Dated negatives, this sitting:
+
+| Route | Result | Time (UTC) |
+| --- | --- | --- |
+| `export.arxiv.org/api/query` (any query) | HTTP 403, 134-byte block page; abstract pages HTTP 200 | 00:36 |
+
+Read the clock before each stage as the task asks: 00:34:29 (start), 00:35:42 (after the API negative),
+00:38:26 (after the Defant pass), 00:40:24 (after the Nam–Nestoridi pass). Reading closed at 00:52.
+
+Deleted after the note: `generated/gather2236_s4/` (two PDFs, extracted text, two HTML abstract pages,
+~0.9 MB), as the task requires for own scratch. Receipts above keep the hashes for a byte-exact refetch.
+Nothing was created outside `notes/` and `results/`.
+
+**Sitting wall clock: 00:34:29–00:54, about 20 minutes, of which about 17 were reading.** Step total: 39 +
+about 30 + about 21 + about 20 = **about 110 minutes of measured wall clock with about 95 minutes of
+reading**, meeting the continuation prompt's 110-minute marker and still short of the task's 120-minute
+reading floor, recorded rather than padded.

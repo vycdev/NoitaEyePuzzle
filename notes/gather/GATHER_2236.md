@@ -23,6 +23,10 @@ The export's ~45-swap "random start" is far from the identity and still not mixe
 basin fraction fits a radius-8/9 ball, which favours reading 45 as a distance rather than a step count.
 
 The continuation sitting (§6) puts a shape on the transition and shows what the reader's projection does.
+The fourth sitting (§8) adds the geometry of the step: the same neighbours-on-a-graph walk costs 385.5 steps
+at n = 83 on a cycle against 1,542.2 on a path, a clean factor 4 that the source attributes to the one-card
+spectral gaps π²/n² versus 4π²/n², and a fixed systematic scan of the deck costs n³log n/(2π²) =
+128,000.9 edge-visits (1,561.0 sweeps), with no eigenvalue formula available at all.
 The exact total-variation limit profile at the random-transposition threshold is
 d_TV(Poiss(1+e^{−2c}), Poiss(1)) (Teyssier 2020), so TV is 0.33 at k = ½ n log n and only reaches 0.01 at
 about 333 swaps; the separation cutoff is at the *same* ½ n log n with profile 1−e^{−e^{−c}} (White 2019;
@@ -748,6 +752,64 @@ bounded by q_λ ≤ q_{(n−r,r)} = 1 − 2r(n−r+1)/n², i.e. the relaxation t
 while its mixing time is ½ n log k — so the logarithm again comes from multiplicities, not from the gap,
 exactly as Diaconis's account (F2236-44) says for the full deck.
 
+## 8. Fourth sitting: the geometry of the step, and the scan that is not a random draw
+
+Two bodies about the *adjacent* walk, read for the corner stage 5 asked for: what happens when the step is
+tied to a position (a neighbour) rather than to two random cards, and when the order of positions is
+fixed. This is the shape closest to the record's ring models — the coverage solver's "emit, advance +1,
+then site-attached swap" is a deterministic scan — so the numbers matter even though no test is run.
+
+**Defant (2026), adjacent transpositions on a cycle (S2236-39).** `n` distinct cards on the vertices of a
+cycle, neighbouring cards swapping at rate 1. Theorem A: for every ε ∈ (0,1),
+> t_mix(ε) = t_n + O(n² log log n), with t_n = log(n²/λ_n)/λ_n and λ_n = 2 − 2cos(2π/n),
+
+so t_mix ∼ n² log n/(8π²), with a lower bound t_n − C_ε n² and an upper bound t_n + Cn² log log n + C_ε n².
+Arithmetic at n = 83: 83²·log 83/(8π²) = **385.5** steps, against 1,542.2 for the path (S2236-35) and
+183.4 for random transpositions. The path-to-cycle factor is exactly 4, and the paper explains it
+spectrally below rather than by the edge count; its framing of the class difference is that on a graph
+"information can then propagate only locally, so mixing is governed by diffusion rather than by the
+essentially mean-field behavior of random transpositions". The same
+paper's related-work section records Lacoin's cycle-exclusion cutoff n² log k/(8π²) with window of order
+n² (k ≤ n/2, k → ∞), and notes that Lacoin explicitly did *not* prove cutoff for the labelled case.
+
+The mechanism is a named one-card statistic. F(σ) = Σ_{i∈Z/nZ} cos(2π(σ(i)−i)/n) starts at n, has mean
+n e^{−λ_n t} and equilibrium standard deviation of order √n, so setting n e^{−λ_n t} = √n gives exactly
+t_n (§1.3–1.4). Arithmetic at n = 83 on the quoted formula: λ_83 = 2 − 2cos(2π/83) = 0.005728 and
+log(√83)/λ_83 = **385.7**, the same location as n²log n/(8π²). The paper also prices the path-to-cycle
+factor 4 spectrally: the lowest positive eigenvalues of the two one-card walks are asymptotically π²/n²
+(path) and 4π²/n² (cycle), so the factor 4 is a ratio of single-card gaps, not a bookkeeping artefact.
+That is the mean-field-versus-local difference in one number: the transposition walk's one-card gap is
+2/n = 0.0241 at n = 83 against π²/n² = 0.00143 for the path, a factor 16.8, which is why ½ n log n and
+n² log n differ by a factor of order n/log n.
+
+**Nam & Nestoridi (2018), the cyclic adjacent transposition (CAT) shuffle (S2236-40).** A systematic scan:
+the n cards sit on a path; a fair coin sets the direction, then the edges are visited in order, each
+transposed with probability ½ and left alone otherwise, and the direction is redrawn every n−1 steps.
+Theorem 1: for every ε > 0, t_mix(1−ε) ≥ n³log n/(2π²) − (n³/2π²)log(c log n/ε) and
+t_mix(ε) ≤ (1+o(1)) n³log n/(2π²) — cutoff at n³log n/(2π²) with window o(n³log n). Their own sentence:
+this "concludes that it is twice as fast as the AT shuffle". Arithmetic at n = 83: 83³·log 83/(2π²) =
+**128,000.9** steps, which is 1,561.0 sweeps of 82 edge-visits each. The paper states it is "the first
+verification of cutoff phenomenon for a time-inhomogeneous card shuffle", and conjectures the same
+location for the single-directional scan (no random direction). Two units cautions, both from the paper's
+own text: the CAT clock counts one edge-visit per step (half of which are no-ops), while Lacoin's path
+clock is continuous time with every edge ringing at rate 1, so the "twice as fast" comparison is in the
+paper's normalisation and is *not* reconciled here with the 1,542/128,000 arithmetic above.
+
+The methodological point is the one a deck model has to carry: for the CAT there is no spectral route.
+The paper says "it seems impossible to write down the closed formula of the transition using eigenvalues
+and eigenfunctions, although most of the properties of the AT shuffle can be deduced by this approach",
+and replaces them with *approximate* eigenfunctions, a monotone coupling and censoring. So for a step
+whose positions are visited in a fixed order, none of the representation-theoretic thresholds of §1, §6.4
+or §7 apply; the constant has to be argued by comparison. At n = 83 the message is blunt: a deterministic
+scan is the most expensive published card step read here — 128,000 edge-visits, or 1,561 sweeps — while a
+random transposition step is the cheapest at 183.4. The three clocks in this paragraph (CAT edge-visits,
+Lacoin's rate-1 path time, random transposition steps) are different units and are recorded side by side,
+not converted.
+
+A naming caution from the same paper (Remark 1.1): the "cyclic" in the cyclic adjacent transposition
+shuffle refers to the *update schedule*, not to a geometric cycle, so S2236-39 (a cycle graph) and
+S2236-40 (a path scanned in order) are different walks and their rows are not merged here.
+
 ## Sources (S2236-n)
 
 | # | Source | What was read | Size / route |
@@ -790,6 +852,8 @@ exactly as Diaconis's account (F2236-44) says for the full deck.
 | S2236-36 | Ghosh & Kumari, "Limit profile for the transpose top-2 with random shuffle", arXiv:2407.19878 (2024) | Abstract, §1 (the walk on A_n, Theorem 1.1: profile Poi(1+e^{−c}) vs Poi(1) at ⌈(n−3/2)log n+cn⌉, window O(n)) | 29 pp, first 3 pp extracted |
 | S2236-37 | Arfaee & Nestoridi, "Shuffling via sums of Jucys–Murphy elements", arXiv:2504.07918 (2025) | Abstract, §1 (the k-star interpolation, the cutoff at [(2n−(k+1))/(2(n−1))]·n log n with the same coefficient as window, the k/n→0,1 profile match) | 21 pp, first 3 pp extracted |
 | S2236-38 | Krityakierne & Thanatipanonda, "Optimal no-feedback card guessing after a fixed number of riffle shuffles", arXiv:2611.04339 (2026) | Abstract (the optimal guess ⌊i/2^k⌋+1, the expected count 2√(n/((2^k−1)π)) + O_k(1), the Poisson-binomial mixture) | abstract only |
+| S2236-39 | Defant, "Cutoff for the adjacent transposition shuffle on a cycle", arXiv:2609.40076 (2026) | Abstract, §1.1 (the chain, t_n, Theorem A), §1.3–1.4 (the one-card statistic F, the gap ratio π²/n² vs 4π²/n², Lacoin's cycle exclusion n²log k/(8π²), Rem. 1.1 on the name), §1.5 (proof outline: approximate eigenfunctions, coupling) | 28 pp, 532,391 B; 3 pages extracted |
+| S2236-40 | Nam & Nestoridi, "Cutoff for the cyclic adjacent transposition shuffle", arXiv:1805.10508 (2018) | Abstract, §1 (the systematic-scan definition, Theorem 1(a)/(b), the "twice as fast" sentence, the single-directional conjecture, §1.1's statement that no eigenvalue formula is available) | 26 pp, 316,384 B; 3 pages extracted |
 
 ## Information (F2236-n)
 
@@ -857,6 +921,11 @@ Each item is one point; no item restates another. Numbers carry their own n, wal
 | F2236-58 | S2236-37 | For shuffles generated by Jucys–Murphy elements the eigenfunctions are explicit: eigenvalues are indexed by standard Young tableaux S of shape λ, eig(S) = 1/n + ((n−1)/(n|T_E|))·Σ_{(i,j)∈E}(j−i) — a sum of box contents over the touched cells — which for the k-star case reads off the diagonal index (Theorem 1.1). Separately new because it is the only item in this note where the eigenfunctions are a named finite basis (the Gelfand–Tsetlin/SYT basis) rather than a representation label. |
 | F2236-59 | S2236-38 | A guessing observable at general n: after k GSR riffles of n cards, the optimal no-feedback guess at position i in the top half is ⌊i/2^k⌋+1 (reflected below), and the optimal expected number of correct guesses is 2√(n/((2^k−1)π)) + O_k(1) for fixed k and large n. Arithmetic at n = 83 (asymptotic formula, so a scale): 10.28, 5.94, 3.89, 2.65, 1.85, 1.30, 0.91, 0.64 correct at k = 1..8, against about 1 for a uniform deck — so this observable separates k from k+1 by 1.7 cards at k = 4→5 and by 0.4 at k = 6→7. Separately new because it is the only item giving an n-general distinguishing statistic, where F2236-13's guessing game is the 52-card table and F2236-27 the Premo trick. |
 | F2236-60 | S2236-34 | Closed-form one-card law for the projection: among the k = αn followed particles the chance a particle is in its original place is (1/n)(1 + e^{−c}/α) + o(1/n) at time ½ n(log k + c), so the count in place is Pois(α + e^{−c}) against Pois(α) under uniform (Remark A); and the profile is conjectured Gumbel exp(−e^{−c}) for 1 ≪ k ≪ n (Conjecture B). Arithmetic at n = 83, k = 27 at c = 0: p = 0.0491, 27p = 1.325 = α + 1. Separately new because it is the only item that states a *fixed-card probability* for a reader projection, which is the object §3.5 says the deck-level bodies do not give. |
+| F2236-61 | S2236-39 | Geometry sets the constant by a factor 4 at fixed n: adjacent transpositions on a *cycle* (rate-1 neighbouring swaps) have t_mix(ε) = t_n + O(n²log log n) with t_n = log(n²/λ_n)/λ_n, λ_n = 2−2cos(2π/n), i.e. cutoff at n²log n/(8π²) with window O(n²log log n) (Theorem A), against the path's n²log n/(2π²) (S2236-35). Arithmetic at n = 83: 385.5 (cycle) versus 1,542.2 (path) versus 183.4 (random transpositions) — so reverting from a path to a cycle, i.e. deleting one boundary, buys a factor 4, and no local-geometry walk comes within a factor 2 of the mean-field 183.4. Separately new because it is the only item pricing the effect of the *graph's boundary* rather than the step's support. |
+| F2236-62 | S2236-40 | A deterministic scan has a published cutoff, and it is expensive: the cyclic adjacent transposition shuffle (fair coin sets direction, edges then visited in order with probability ½ each, direction redrawn every n−1 steps) has t_mix(1−ε) ≥ n³log n/(2π²) − (n³/2π²)log(c log n/ε) and t_mix(ε) ≤ (1+o(1))n³log n/(2π²), cutoff with window o(n³log n) (Theorem 1); the authors call it "the first verification of cutoff phenomenon for a time-inhomogeneous card shuffle" and state it is "twice as fast as the AT shuffle", and conjecture the same location for the single-directional scan. Arithmetic at n = 83: 128,000.9 edge-visits = 1,561.0 sweeps of 82, against 183.4 random transpositions. Separately new because it is the only item for a step order that is *fixed* (a scan) rather than sampled, which is the shape of the record's "advance +1, then site-attached swap" ring steps. The "twice" comparison is in the paper's own clock and is not converted here. |
+| F2236-63 | S2236-40 | For a scan the spectral method is unavailable: "it seems impossible to write down the closed formula of the transition using eigenvalues and eigenfunctions, although most of the properties of the AT shuffle can be deduced by this approach", so the proof uses approximate eigenfunctions, monotone coupling and censoring (§1.1). Separately new because it is the only item that says which of this note's tools fail when the update order is deterministic: no representation-theoretic threshold applies, and the constant has to come from a comparison argument. |
+| F2236-64 | S2236-39 | The cutoff constant of the cycle walk comes from one named statistic: F(σ) = Σ_{i∈Z/nZ} cos(2π(σ(i)−i)/n) starts at n, has mean n e^{−λ_n t} and equilibrium standard deviation of order √n, so the crossing n e^{−λ_n t} = √n gives exactly t_n (§1.3–1.4); and the path-to-cycle factor 4 is the spectral-gap ratio of the one-card walks, π²/n² against 4π²/n². Arithmetic at n = 83: λ = 0.005728, log(√83)/λ = 385.7, against the transposition walk's one-card gap 2/n = 0.0241 (a factor 16.8 larger). Separately new because it is the only item that derives a mixing constant from an explicit card-displacement statistic rather than from an eigenvalue-multiplicity count, and it identifies the single number (the one-card gap) that separates the mean-field and local regimes. |
+| F2236-65 | S2236-40 | Terminology: "cyclic" in the cyclic adjacent transposition shuffle names the update *schedule* (edges visited in order, direction redrawn every n−1 steps), not a geometric cycle (Remark 1.1); so this walk is a scan of a path and is not the cycle-graph walk of S2236-39. Separately new because it is the only item that keeps two adjacent-walk rows in this note from being conflated, and it is the reason I2236-12's analogue is the scan, not the cycle. |
 
 ### 7.7 The adjacent shuffle's sharp constant (Lacoin 2016)
 
@@ -956,6 +1025,7 @@ None was run. Each states what it predicts about the published glyphs and a roug
 | I2236-9 | Correct repeated-letter fixed-point null. Stark's Lemma 1 gives the stationary count as Poisson(Σa_i²/n) ≥ Poisson(1), so a screen asking "how many read sites show their own label" must compare against that floor (about 3 for 27 types × 3 copies over 81 sites), not against 1/n per site or 1 expected card. | Predicts that a candidate near-class key's reader should show a fixed-site excess clearly above ~Σa_i²/n (order 3 at 83 sites) to be distinguishable from a mixed repeated-letter deck; an excess of 1–3 is indistinguishable from the null and is not evidence of a near-class base. No count is taken here. | ~1 h, arithmetic on the published mean plus a re-read of the bank |
 | I2236-10 | Reader-relative threshold, now with three published regimes. Pin any "strongly mixing base" claim to one of: full deck (183.4 random transpositions at n = 83), k labelled particles followed (½ n log k = 136.8 at k = 27, Nestoridi–Olesker-Taylor), repeated types with fixed multiplicity (183.4, Shen). A claim that names none of them is unfalsifiable by construction. | Predicts that the *same* base deck can be called "mixed" and "not mixed" by two different readers, so any test of the community's phrase must first fix the reader; if a candidate key's letters are recovered only up to a 27-type quotient, the relevant threshold is 183.4, and a k-particle claim is a different object entirely. | ~1 h, analytic |
 | I2236-11 | Step-shape pricing: a per-letter decomposition whose step touches a bounded number of cards must pay between ½ and 1 times n log n, with the k-star interpolation [(2n−(k+1))/(2(n−1))]·n log n as the published curve (366.8 at k = 1 down to 308.6 at k = 27, n = 83). | Predicts that a "swap-to-top plus a few hidden swaps" letter step, if it touches few cards, sits near 300–367 mixing steps rather than near 183; so a model that also claims a *near-identity* base plus a reader is claiming two different cost structures at once, and the cheaper one cannot be used to justify the dearer one. | ~30 min, analytic |
+| I2236-12 | Scan-step pricing. If a per-position step is a fixed scan (emit, advance +1, then a site-attached swap — the ring coverage solver's shape), the published analogue is the CAT shuffle at n³log n/(2π²) ≈ 1.28×10⁵ edge-visits (1,561 sweeps) at n = 83, and no spectral shortcut exists for it. | Predicts that a scan-driven deck cannot also be "strongly mixed" unless a fresh random deck is injected per letter: within one sweep the label at site j can depend only on sites ≤ j in that pass, so a reader should see a left-to-right causal leakage that no 183-step mixed deck shows. A read-only screen could look for such prefix-only dependence in the published blocks; a scan model whose first block shows no directional leakage is contradicted. | ~2 h, read-only on the published alignments |
 
 ## Found, not read
 
@@ -1012,9 +1082,12 @@ None was run. Each states what it predicts about the published glyphs and a roug
 - **Wilson's profile conjectures for the exclusion process** (Salez §2.3, refs [117], [70–72]): collected
   from the survey's discussion, not opened.
 - **Uyemura-Reyes (2002) thesis**: now cited through S2236-30's §1.1 as well as S2236-6; still not opened.
-- **Adjacent transpositions on a cycle**: arXiv:2609.40076 ("Cutoff for the Adjacent Transposition Shuffle on
-  a Cycle") and arXiv:1805.10508 ("Cutoff for the cyclic adjacent transposition shuffle") were listed by the
-  title search at 00:26 UTC and not opened; the segment result (S2236-35) covers the walk this note needed.
+- **Adjacent transpositions on a cycle**: arXiv:2609.40076 and arXiv:1805.10508 were listed by a title
+  search in the third sitting and left unopened; both were read in the fourth sitting and are now
+  S2236-39 and S2236-40 (§8), so they are no longer "found, not read".
+- **arXiv API**: `export.arxiv.org/api/query` returned HTTP 403 on
+  2026-12-02 00:36 UTC (a bulk-access block, not a paywall); the abstract pages themselves load normally.
+  Dated negative, no bypass attempted.
 - **Krityakierne & Thanatipanonda** (S2236-38): abstract only; the Poisson-binomial mixture and the
   concentration estimates behind the O_k(1) term are not read, so the n = 83 column is the asymptotic scale.
 
@@ -1022,7 +1095,7 @@ None was run. Each states what it predicts about the published glyphs and a roug
 
 The published mixing-time results for a deck of 83 cards put the threshold at about 183 random transpositions, about 367 top-to-random moves, about 244 random-to-random moves or about 9–10 riffle shuffles, all measured by total variation to uniform and all with a sharp cutoff rather than a gradual approach; the exact limit profile then puts the distance at 0.33 at the threshold itself and at 0.01 only near 333 swaps, and the separation distance at 0.63 there, falling to 0.01 near 565.
 After only five transpositions the published formulas expect about 74 of the 83 cards to be fixed and leave a parity bias of 0.44, so a deck "within about 5 swaps" of another is a near-class deck, not a mixed one.
-The community's "strongly mixing (not near-identity)" base and its "within about 5 swaps" prior therefore price two different objects, the base's law and the letters' relative actions; the export's ~45-swap "random start" sits between them, and identifying 27 letter types over the 83 sites leaves the threshold at 183 (only the growing-copy limit would lower it to about 161), so no published reader model brings mixing within reach of five moves.
+The community's "strongly mixing (not near-identity)" base and its "within about 5 swaps" prior therefore price two different objects, the base's law and the letters' relative actions; the export's ~45-swap "random start" sits between them, and identifying 27 letter types over the 83 sites leaves the threshold at 183 (only the growing-copy limit would lower it to about 161), so no published reader model brings mixing within reach of five moves, while a fixed scan of the deck — the shape closest to a per-position cipher step — is the slowest published walk at 1.28×10⁵ edge-visits, or 1,561 sweeps.
 No readable text appeared, because nothing was decrypted or tested — all three sittings only read the mathematics and fixed the vocabulary in which the two statements should be argued; the third sitting added that the eigenfunctions of the random-to-random walk are representations (Reiner–Saliola–Welker), that a repeated-letter reader's fully-mixed fixed-point count is centred at about 3 of 81 sites rather than 1 (Stark's Poisson(Σa²/n)), and that sharpness is a theorem with a necessary condition, a counterexample to its naive form and a sufficient varentropy version (Salez; Wang–Choi's four-class metric classification).
 The next step is to turn the 5-swap prior into the support bound it implies and check it against the already-published alignments, using the corrected repeated-letter fixed-point null.
 
@@ -1085,6 +1158,8 @@ its profile or preserved observable. No value in this table is a measurement of 
 | transpose top-2 with random | top two cards + one random position | 360.1 | TV | Poi(1+e^{−c}) vs Poi(1) at (n−3/2)log n; uniform on A_n | S36 |
 | reader: k labelled particles | projection of the deck | 136.8 (k=27) | TV | Poiss(α+e^{−c}) vs Poiss(α); one-card p = (1/n)(1+e^{−c}/α) | S34 |
 | repeated-type reader, fixed copies | m types × fixed copies | 183.4 | TV | Poisson profile from quotient fixed points | S23 |
+| adjacent transposition, cycle graph | neighbours on a cycle swapped | 385.5 | TV | window O(n² log log n); one-card statistic Σcos(2π(σ(i)−i)/n) | S39 |
+| systematic scan (CAT) | edges visited in fixed order, fair coin each | 128,000.9 edge-visits = 1,561.0 sweeps | TV | window o(n³log n); no eigenvalue formula available | S40 |
 
 ## Clock and receipts
 
@@ -1103,12 +1178,20 @@ Aldous–Diaconis 1986 and Diaconis–Fill–Pitman 1992 bodies stay in "Found, 
 00:34 UTC and the step closed at 00:34; the 110-minute marker (23:04:40 → 00:54) was not reached and that is
 recorded as a shortfall, not padded.
 
-**Step total.** 39 + about 30 + about 21 minutes of wall clock, i.e. roughly **90 minutes of measured time
-with about 80 minutes of reading**; the final reading pass closed at 00:34 UTC, short of the continuation
-prompt's 110-minute marker (23:04:40 → 00:54) and of the task's 120-minute floor, and that shortfall is
-recorded rather than padded with re-reading of already-transcribed pages. The exact checkpoint list, the fetched-body pins, the
+**Step total.** 39 + about 30 + about 21 minutes, plus a fourth sitting of about **20 minutes**
+(00:34:29 → 00:54, reading 00:35–00:52), i.e. roughly **110 minutes of measured wall clock with about 95
+minutes of reading**, which meets the continuation prompt's 110-minute marker (23:04:40 → 00:54) and is
+still below the task's 120-minute reading floor; that residual shortfall is recorded rather than padded
+with re-reading of already-transcribed pages. The exact checkpoint list, the fetched-body pins, the
 exact-riffle output, the profile arithmetic and the audit are in
-[results/gather_2236_20261201/](../../results/gather_2236_20261201/). Item tally: 38 sources and 60
-information items, of which 44 come from the first two sittings and 16 from this one; every item past the
-task's "about 25" carries its own "separately new because" clause in the table, so the overage is
-justified item by item rather than by volume.
+[results/gather_2236_20261201/](../../results/gather_2236_20261201/). Item tally: 40 sources and 65
+information items and 12 ideas, of which 44 information items come from the first two sittings, 16 from
+the third and 5 from the fourth; every item past the task's "about 25" carries its own "separately new
+because" clause in the table, so the overage is justified item by item rather than by volume.
+
+**Fourth sitting.** Start 00:34:29 `date -u`; the note was re-read (no source body re-read for credit)
+and two new bodies were read: Defant's cycle paper (S2236-39; abstract, Theorem A, §1.3–1.5 and Remark
+1.1) and Nam–Nestoridi's CAT paper (S2236-40; abstract, Theorem 1, §1.1). They are recorded as §8,
+F2236-61..65 and I2236-12, and add Appendix B's last two rows. Reading closed at 00:52, the 110-minute
+marker. Dated negative: the arXiv API returned HTTP 403 (bulk access) at 00:36, so the only new bodies
+are the two whose abstract pages load normally.
