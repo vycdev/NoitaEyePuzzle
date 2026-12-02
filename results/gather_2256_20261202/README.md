@@ -23,9 +23,9 @@ ignored, so nothing of it enters the commit.
 What was read from each PDF, page by page, is recorded in the note's Sources table; no PDF was reprinted into the
 conversation, and no look exceeded about 8 KB.
 
-## Continuation (same day, 13:41–15:40Z)
+## Continuation (same day, 13:41–14:24Z)
 
-- `fetches_cont.tsv` — the continuation's fetches, 54 rows, same columns as `fetches.tsv`: `name`, `url`, `format`,
+- `fetches_cont.tsv` — the continuation's fetches, 67 rows, same columns as `fetches.tsv`: `name`, `url`, `format`,
   `status`, `bytes`, `sha256`. Refusals (403/401/404) are kept with their error-page body, as before.
 - Bodies read in the continuation: the 2023 Finnish church-marks article (Savolainen et al.), the Finnish Wikipedia
   articles on brickmarks, the hannunvaakuna and the pentagram, the National Trust apotropaic-marks page, the SLS
@@ -38,3 +38,15 @@ conversation, and no look exceeded about 8 KB.
 - New packages: none. Same Python 3.12, `pymupdf`, `beautifulsoup4`, `lxml`; `curl` only for fetching.
 - Ignored directory `generated/gather_2256/` grew from 84 MB to about 130 MB (the continuation added two PDFs and about
   fifty HTML bodies). It is kept: far below the ~1 GiB scratch limit, and the SHA-256 column makes it checkable.
+
+## Continuation 2 (same day, 14:25–14:52Z)
+
+- `fetches_cont2.tsv` — seven rows, same columns: the two *SKAS* PDFs (Keminmaa roof marks 2018; Aboa Vetus brick marks
+  2014), the Store norske leksikon `primstav` entry, the Swedish `Runstav` article, the SAOB `bomärke` entry, the
+  Deutsches Rechtswörterbuch `Hausmarke` entry and the Taivaannaula book *Esivanhempien puu* (188 pp.).
+- The Kielitoimiston sanakirja and Kotus dialect-dictionary routes were retried; both remain gated (401 / DNS / 403) and
+  are recorded in the note's "Found, not read" table with the date and route.
+- New packages: none. `pymupdf` was already installed; `curl` only for fetching. Bodies were read with `grep` and
+  `sed -n` from saved text extractions, at most about 8 KB per look.
+- `generated/gather_2256/` is about 145 MB after this sitting. It is kept: well below the ~1 GiB scratch limit, and every
+  saved body is hashed in the TSV so the note can be re-checked without re-fetching.

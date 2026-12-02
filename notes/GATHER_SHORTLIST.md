@@ -9,7 +9,9 @@ new to the list: the orientation/mirror test (I2256-2), the slot-grammar precond
 (I2256-13), the split-record test (I2256-15) and the contained-letter census (I2256-14). The marking sources show that a
 "these shapes resemble a system" claim would have to pass the first two before any shape talk, that placement is where a
 mark's meaning lives, and that a grammar alone is compatible with identity marking rather than writing. The attestation
-bookkeeping (I2256-4) is not an experiment and sits after the twenty as a housekeeping item.
+bookkeeping (I2256-4) is not an experiment and sits after the twenty as a housekeeping item. Continuation 2 added
+**I2256-16** (bounded-inventory calendar census) and **I2256-17** (transmission-trace bookkeeping); both are desk or
+bookkeeping checks rather than experiments and also sit outside the twenty, unrun.
 
 1. **I2247-6** (unrun) — The binomial rung, all 1,600 maps of `x^n(x^{41}+a)` under one declared naming with the 4/4
    gate (1–2 h, own freeze).

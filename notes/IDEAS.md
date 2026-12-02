@@ -17,9 +17,10 @@ the four kinds of evidence those systems actually needed the record possesses.
 
 # Step 2256 — Finnish and Karelian marking systems: house marks, runic calendars, protective signs
 
-Reading only; nothing was run, fitted or measured, and no glyph was counted. **Reviewed totals: 80 sources, 28 information
-items and 15 unrun ideas** in [GATHER_2256](gather/GATHER_2256.md) (31/25/12 after the first sitting; the continuation
-added 49 sources, three items and three ideas); receipts under `results/gather_2256_20261202/`.
+Reading only; nothing was run, fitted or measured, and no glyph was counted. **Reviewed totals: 86 sources, 34 information
+items and 17 unrun ideas** in [GATHER_2256](gather/GATHER_2256.md) (31/25/12 after the first sitting; continuation 1 added
+49 sources, three items and three ideas; continuation 2 added six sources, six items and two ideas); receipts under
+`results/gather_2256_20261202/`.
 The duplicate screen passed: `riimu` was already covered as the 2017 design sheet, the SKVR wedding formula and the 1960
 Sampo proposal, and `sigil` as the 2015–16 cross-game Eye Sigil ARG; every house-mark, `puumerkki`, `bomärke`, `primstav`
 and runic-calendar term was new. The bodies include the Museovirasto guide's own definitions of karsikko and merkkpuu,
@@ -65,6 +66,8 @@ ledger rows. None was run, and no row makes a measurement at 83, at 1,027 or at 
 | I2256-13 | Placement semantics before shape semantics: function and position, not form, fix a mark's meaning. | A mark reading requires at least one shape whose function changes with placement; a text requires position-independent meaning. No placement semantics is a negative about the analogy, not about the panels being a cipher. | 1 h, reading only | unrun |
 | I2256-14 | Contained-letter census: letters inside marks are initials, monograms or a fixed word, order-free. | An abbreviation channel predicts short recurrent groups and no long-range positional order; a text predicts long-range regularity and a wider inventory. | 1–2 h, naming-free | unrun |
 | I2256-15 | Split-record (tally) test: aligned pairs are two halves of one record, verified by fit, differences are noise. | A tally reading predicts unsystematic differences between aligned pairs; a text predicts them meaningful. Needs a declared null. | 1 h, with null | unrun |
+| I2256-16 | Bounded-inventory calendar census: a staff has ~55 symbol days, each bound to a slot, plus an extra-day rule. | Calendar-like predicts a bounded inventory with slot-bound reuse and a leap/extra rule; a text predicts a wider, even inventory with no one-sign-per-slot constraint. | 1 h, reading/desk only | unrun |
+| I2256-17 | Transmission-trace bookkeeping: inherited systems leave a survey (1630), a teaching text (1690), a legal formula (1583–1713) or a living community. | If the panels are inherited marks, one of those traces should exist; absent all four, a designed set is the simpler hypothesis. | 30 min, bookkeeping | unrun |
 
 <!-- Step 2253 rows, lane 1, 2026-12-02. Reading only: no test, score, fit or measurement was run. -->
 

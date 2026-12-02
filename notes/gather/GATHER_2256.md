@@ -14,10 +14,10 @@ this region encode identity, protection or date with no reading order, then "the
 claim that needs positive evidence — and these sources say what such evidence has looked like when it was actually
 assembled: attestation chains, cross-collection recurrence, orientation conventions, and slot grammars.
 
-**Counts (whole step, both sittings).** 80 sources read as bodies, **28 counted information items** (several further facts
-are noted as background and not counted), **15 unrun ideas**, and 23 sources listed as found but not read. Reading and
-writing minutes measured from `date -u` are in the clock section. The step was interrupted after the first sitting and
-resumed; the continuation is recorded below and nothing from the first sitting was re-read or re-counted.
+**Counts (whole step, three sittings).** 86 sources read as bodies, **34 counted information items** (several further facts
+are noted as background and not counted), **17 unrun ideas**, and 24 sources listed as found but not read. Reading and
+writing minutes measured from `date -u` are in the clock section. The step was interrupted twice; the two continuations
+are recorded below, and nothing already listed was re-read or re-counted.
 
 ## Clock (`date -u`)
 
@@ -29,21 +29,26 @@ Start **2026-12-02T13:05:38Z**. Checkpoints are recorded at each stage below and
 | 13:07 – 13:12 | Stage 1: the four Finnish encyclopedia bodies, two dictionary bodies, three refused dictionary routes | 5 min |
 | 13:12 – 13:20 | Stage 2: Museovirasto guide, Sarmela atlas, Konkka, Karsikko, two Yle bodies, Niinipuu, Dahl | 8 min |
 | 13:20 – 13:24 | Stage 3: Swedish, Norwegian, Estonian, German, English house/merchant/mason bodies, primstav, runic calendar | 4 min |
-| 13:24 – 13:32 | Stage 5: Skånberg's dissertation (research history, typology, calendar-staff comparison, Gruddbo test), Pöyhönen, Oja, Vasa catalogue, Sámi drum | 8 min |
+| 13:24 – 13:32 | Stage 5: Skånberg's dissertation, Pöyhönen, Oja, Vasa catalogue, Sámi drum | 8 min |
 | 13:32 – 13:34 | verification pass: every quotation re-read against its fetched body | 2 min |
-| 13:34 – 13:40 | writing: the note, the receipts, the two ledger folds and the shortlist refresh | 6 min |
-| 13:41 – 14:12 | continuation: new bodies — Finnish building marks, wards, Karelian kleima, earmarks, timber marks, European house marks, tally sticks | 31 min |
-| 14:12 – 14:39 | continuation: further bodies (tamga, hex signs, seals, consecration, runestones, sacred places) and the Stage 2–4 additions, with every quotation checked against its body | 27 min |
-| 14:39 – 15:00 | continuation: receipts, ledger rows, shortlist, artifact budget, research-map build and tests, commit | 21 min |
+| 13:34 – 13:40 | writing: note, receipts, ledger folds, shortlist; first commit at 13:40:54Z | 6 min |
+| 13:41 – 14:24 | continuation 1: new bodies (building marks, wards, Karelian kleima, earmarks, timber marks, European house marks, tally sticks, tamga, seals, sacred places) and the Stage 2–4 additions; commit at 14:24:34Z | 43 min (about 30 reading, 13 writing) |
+| 14:25 – 14:41 | continuation 2: re-read this note and `git log`; six new bodies (SKAS 2018, SKAS 2014, SNL, SAOB, DRW, Taivaannaula) with quotation checks | 16 min |
+| 14:41 – 14:48 | continuation 2 writing: sources, items, ideas, clock correction, receipts, artifact budget, research-map build and tests, commit | 7 min |
 
-Reading **69 minutes** (29 in the first sitting, 40 in the continuation, including about nine minutes of quotation
-checking inside the second block); writing **45 minutes** (6 in the first sitting, 18 in the continuation's second block,
-21 in its third); total 114 minutes, closing at 15:00Z, inside the 180-minute limit. The 120-minute reading floor was
-**missed by 51 minutes**, and the reason is recorded rather than smoothed over: the second sitting interleaved reading
-with writing the Stage 2–4 additions, because the sources arrived faster than they could be written up and the note had to
-keep pace; the continuation's own 110-minute wall point since 13:05Z (14:55Z) was passed, and the sitting closed five
-minutes after it. No clock gap, sleep or suspend was observed; the only gap in the step is 13:40–13:41, the first
-sitting's commit.
+**Correction to the earlier clock record.** The first version of this section totalled the first two sittings as 69
+minutes reading and 45 writing and closed at 15:00Z, but its own later rows did not match the commits: the first commit
+was at **13:40:54Z** and the continuation commit at **14:24:34Z**. Recomputed from those boundaries and the table above,
+the first sitting is 29 reading + 6 writing = 35 minutes; continuation 1 is one 43-minute block, not the 58 reading + 21
+writing the old row implied, and its internal reading/writing split was not clocked, so it is given as an estimate.
+Continuation 2 adds 16 reading and 7 writing/checking. Whole step: **reading about 75 minutes, writing about 26 minutes,
+total about 101 minutes, closing at 14:48Z**, inside the 180-minute limit.
+
+The 120-minute reading floor was **missed by about 45 minutes**, and the reasons are recorded rather than smoothed over:
+the first continuation's clock split was inflated as shown above, and the named sources plus their additions were
+finished at 101 active minutes; the wall clock closed at 103 minutes, seven minutes before the continuation's 110-minute
+point (14:55Z), because there was nothing left in the named list to read and the count was not padded. No clock gap,
+sleep or suspend was observed; the only gaps in the step are the commit boundaries 13:40–13:41 and 14:24–14:25.
 
 ## Stage 0 — duplicate screen (gated, passed)
 
@@ -394,6 +399,58 @@ the three kinds are banker marks (who prepared the stone, for payment by measure
 ([en.wikipedia, Mason's mark](https://en.wikipedia.org/wiki/Mason%27s_mark)). Order-bearing marks exist — and they are
 numerals in a series, not words.
 
+## Continuation 2 — further bodies
+
+**The Keminmaa roof marks (S2256-81).** The 2018 field inventory of the old church of Keminmaa found about thirty
+`puumerkkejä` in the roof structures, the ceiling boards and the floor, and the article's own heading poses the question
+this note keeps meeting: "identiteetin ilmaisuja vai työvelvollisuuden merkintöjä?" The marks were cut into the timber
+before the structure was assembled, several are oblique and one is upside down, others are hidden under later framing or
+cut away; the authors read them as probable proof that a farm had delivered its share of timber and day-work to the
+common site, citing a West Finnish `pitäjäntukki` divided into columns per farm and an eighteenth-century Kokemäki
+instruction to mark delivered stone loads with the farms' marks to prevent theft and confusion. Only one mark, a
+`hannunvaakuna` on a ceiling beam, is thought possibly ritual. The same church therefore yields a broad type range
+(monograms, object marks and plain figures) whose meaning is decided by where the piece sat and what obligation it
+recorded — not by the figure.
+
+**A brickmakers' corpus and its frequencies (S2256-82).** The Aboa Vetus brick study classifies marks in four groups
+(figurative symbols, crosses and crosslets, numbers and letters, other grooves) and finds five motifs on six bricks: an
+axe on two, a key, a saltire, a pentagram and one unidentified fragment. It then compares them with Paavo O. Ekko's
+collected corpus of about 13,000 Finnish and Scandinavian marks: key 0.36%, axe 0.14%, pentagon 0.53%, various crosses
+11.30%, and — the fact that matters most here — **Latin letters and monograms make up 62% of Ekko's whole corpus**. That
+is a mark corpus at the end of its history, and it is dominated by initials, not by pictorial types.
+
+**The two national calendar reference works (S2256-83, -84).** *Store norske leksikon* describes the primstav as the
+Norwegian calendar from about the 1300s to the 1800s: every day a notch or stroke, every seventh day an extra mark, about
+55 symbol days per staff in a survey of 319 staves, each symbol the attribute of a saint (Olav's axe, Peter's key, a tree
+for Marian days), read by knowing the year's golden number and Sunday letter; the Gregorian shift of 1700 in Denmark–Norway
+put the staff out of step with the work year, and later symbols were reinterpreted as farm tasks ("Knut with the scythe"
+for the hay harvest). The Swedish *Runstav* article gives the same object with runes: three rows, the sixteen younger
+runes plus three added ones, the seven day-runes repeated fifty-two times, symbols for feast days, and the reader's two
+pieces of knowledge (the year's golden number and Sunday letter). It also records the transmission: a 1630 royal memorial
+had the staves counted parish by parish (14 in Fresta, 22 in Hammarby, 55 in Kalmar county), a 1690 booklet taught the
+reading, and the 1753 calendar reform made the old staves unusable. The Norwegian primstav has only notches, no runes;
+Ole Worm's 1626 claim that the staff was a Danish invention is noted as a priority dispute, not as evidence.
+
+**The legal dictionary's definition (S2256-85).** The *Deutsches Rechtswörterbuch* defines `Hausmarke` as "ein bestimmtes
+Zeichen für Haus und Hofstelle, das sich auch beim Wechsel des Besitzers nicht ändert", and its dated citations show the
+mark doing legal work: Leiden 1583 requires fire equipment to carry the household's mark; Kulm 1594 requires every piece
+to be marked by the master who made it; Brandenburg 1608 has a document sealed with seals, signed in person and marked
+with house marks; Trier 1713 says that a person unable to write confirms the act with the house mark. The mark is a legal
+person's signature that inheres in the house, and the dictionary's own citations supply the attestation chain this note's
+Stage 4 asks about.
+
+**The sacred-tree book (S2256-86).** The 188-page *Esivanhempien puu* treats the karsikko as a tree, a whole grove or a
+board on a wall: a strong pine has its dry branches cut and its lower fresh branch sacrificed at a death; when the tree is
+bare the bark is stripped and the dead person's name and birth and death years are carved; the carved piece can be cut out
+and nailed to the wall of a cold room and still be called the karsikko. In Karelia the funeral-road tree is a `ristipetäjä`
+or `ristikoivu`, and a cross is carved for each funeral that passes; the religious point is that the returning soul sees
+the cross-tree, understands that it is dead and goes back to the grave. An "ancestors' tree" receives cloth strips and the
+name boards; K. H. Hornborg thought each clan had its own karsikko, and offerings of the first portion of food were made
+there. The record is kept by **accretion** — one cross per death, one board per name — and the tree is an addressed place,
+not a surface to be read in order.
+
+
+
 ## Stage 4 — the eyes, written and not tested
 
 Nothing was counted, compared or computed here. What follows is a comparison of *kinds of system*, using only the
@@ -463,7 +520,14 @@ specific, nameable ways:
    would be evidence of an identity system, not of writing; only a decode, or an attested reading convention, would turn a
    grammar into a script.
 
- The strongest shape-meaning claim in this literature (Skånberg's 27,595 attestations,
+ Continuation 2 adds two checks on that reasoning. A single well-provenanced church roof yields about thirty marks whose
+own editors cannot decide between identity and work-duty, with one possible ward among them (S2256-81): dates,
+provenance and placement do not by themselves settle a mark's function. And the largest Finnish corpus is 62% initials,
+with a heavily skewed pictorial remainder (S2256-82), while the calendars pair a bounded inventory of about 55 symbol
+days with an explicit slot rule (S2256-83, -84). None of these resembles a flat inventory of uninterpreted shapes, and
+none becomes a text without the convention that says what each slot is.
+
+The strongest shape-meaning claim in this literature (Skånberg's 27,595 attestations,
 eighty types, a Christian-symbolic origin) is still contested by the strongest sceptical one (Rehnberg's 76 marks,
 "no binding proof"), and Skånberg himself records that one and the same mark can be read as a Christ monogram, a Trinity
 symbol and a Mary monogram at once. If a century and a half of dated attestations cannot settle what individual marks
@@ -565,6 +629,13 @@ attestation would choose between them.
 | S2256-79 | [`Seita`, fi.wikipedia](https://fi.wikipedia.org/wiki/Seita) | whole article | Sámi sacred offering place: unusual rock formations, stone piles, big stones or erected posts; offerings for livelihood luck; a reciprocal relation with punishment |
 | S2256-80 | [`Pyhä lehto`, fi.wikipedia](https://fi.wikipedia.org/wiki/Pyhä_lehto) | whole article | sacred grove / offering place, called `hiisi` in Finland and `hiis` in Estonia; protected from clearing, agriculture and hunting; used for worship and festivals |
 
+| S2256-81 | P. Savolainen, L. Laine, E. Wirkkala, L. Saarinen & M. Huttunen, "Historiallisen arkeologian näkökulma keskiajan ja uuden ajan alun kivikirkkoon: tapaus­tutkimus Keminmaan vanhasta kirkosta", *SKAS* 2/2018, 40–58 — [PDF](https://www.skas.fi/wp-content/uploads/2019/08/SKAS_2_2018.pdf) | the Keminmaa article in full (pp. 40–58), including the inventory discussion and conclusions | ~30 roof/ceiling/floor marks; cut before assembly; oblique and upside down; read as work-duty deliveries, with one possible `hannunvaakuna` ward; broad type range |
+| S2256-82 | Ilari Aalto, "Avain, kirves, risti ja tähti – Tiilentekijöiden merkkejä keskiajan Turusta", *SKAS* 3–4/2014, 3–10 — [PDF](https://www.skas.fi/wp-content/uploads/2018/01/skas3_4_2014.pdf) | whole article | four-class scheme; five motifs on six bricks; Ekko's ~13,000-mark corpus with type frequencies and 62% letters/monograms |
+| S2256-83 | Audun Dybdahl & Eivind Falk, [`primstav`, Store norske leksikon](https://snl.no/primstav) | whole entry incl. the mark-day table | notch per day, extra every seventh; ~55 symbol days; 319-staff survey; saint attributes; golden number + Sunday letter; 1300s–1800s; 1700 calendar shift |
+| S2256-84 | [`Runstav`, sv.wikipedia](https://sv.wikipedia.org/wiki/Runstav) | whole article | three rows; 16+3 runes; 7 day-runes × 52; feast symbols; the reader's two rules; 1630 parish survey; 1690 teaching; 1753 end; Norwegian notches-only primstav; Worm's 1626 claim |
+| S2256-85 | [`Hausmarke`, Deutsches Rechtswörterbuch](https://drw-www.adw.uni-heidelberg.de/drw-cgi/zeige?index=lemmata&term=Hausmarke) | whole entry incl. dated citations | "Zeichen für Haus und Hofstelle" unchanged through owners; citations 1583–1713 for equipment, masters' pieces, sealed acts and illiterate confirmation |
+| S2256-86 | *Esivanhempien puu* (Taivaannaula), 188 pp. — [PDF](https://www.taivaannaula.org/esivanhempien_puu.pdf) | the karsikko and sacred-tree chapters (pp. 88–92 and neighbouring sections) | karsikko as tree/grove/board; cross per funeral; name and years carved when bare; board moved to a wall; clan karsikko (Hornborg); offerings |
+
 ## Information (counted items)
 
 | ID | Source | Statement (quotation or close paraphrase) | What it decides for the panels |
@@ -598,6 +669,12 @@ attestation would choose between them.
 | F2256-26 | S2256-32, -41, -36, -54, -53 | Meaning is fixed by function and placement, not by form: "ainoastaan funktio, ei muoto, erottaa" a maker's mark from a delivery mark (S2256-32); a karsikko became a memorial when its board moved from the funeral route to the yard wall (S2256-41); apotropaic marks sit at openings and are read by the demon (S2256-36); a Karelian tree mark can be a path start, a clan boundary, a fishing spot or a grave sign, and only documents decide which (S2256-54, -53). | A shape inventory cannot determine a reading. Any "these shapes are a system" claim must state what each placement means; the record states none. |
 | F2256-27 | S2256-39, -38, -35, -36, -26, -50 | Letters and numbers enter marks only as components or abbreviations: rune elements spelling the owner's name or initials (S2256-39); Latin letters, numbers, crosses and stars as fixed mark types (S2256-38, -39); VV read as *Virgo Virginum* (S2256-36); υγιεια on the pentagram's tips in any order and either direction (S2256-35); the m-rune naming Maria by its sound value (S2256-26); the swastika as a "letter" only in another script (S2256-50). | A mark can contain letters without being a text. The record's shapes could hide an abbreviation channel; that channel would be initials or a fixed word, not a stream. |
 | F2256-28 | S2256-46, -47, -48, -69, -63, -62 | The reindeer earmark has named cuts, a fixed reading order (right ear, tip to base; main cuts then minor), a spoken recitation, a register and about 12,000 combinations; the Icelandic sheep mark has 63 named patterns read from behind the animal; Norway registers unique marks approved by a regional committee. The anthropologist's summary: the practice is "highly situated" and formalising it made it database-dependent and useless to herders (S2256-62). | A complete slot grammar is compatible with identity marking alone. A grammar in the panels would be evidence of an identity system, not of writing; only a decode or an attested reading convention makes it a script. |
+| F2256-29 | S2256-81 | About thirty marks survive in the Keminmaa church roof, ceiling and floor; they were cut before assembly, several sit oblique and one upside down, others are hidden or cut away; the authors read them as probable work-duty delivery marks and find only one possible ritual `hannunvaakuna`. Their heading asks whether they express identity or work duty, and the article does not close the question. | A well-provenanced, dated, placed corpus can still leave a mark's function open. Provenance and placement narrow the reading but do not replace the lost convention. |
+| F2256-30 | S2256-82 | Ekko's corpus of about 13,000 marks is 62% Latin letters and monograms; the pictorial types are heavily skewed (key 0.36%, axe 0.14%, pentagon 0.53%, crosses 11.30%), and the six Aboa Vetus brick marks carry five motifs. | The largest Finnish corpus is dominated by initials and has a skewed type profile — the end-state of a mark tradition, not a flat inventory. Frequency shape is therefore a usable discriminator (I2256-1). |
+| F2256-31 | S2256-83 | The primstav marks every day with a notch or stroke and every seventh day with an extra mark; a survey of 319 staves found about 55 symbol days per staff, each an attribute of a saint; reading requires the year's golden number and Sunday letter; Norwegian use runs from about 1300 to 1800, and the 1700 calendar shift made the staff hard to use. | A calendar is a bounded inventory of roughly a few dozen signs, each bound to a recurring slot, with an explicit rule for the extra/leap case. That is the opposite of an evenly used, unbound inventory. |
+| F2256-32 | S2256-84 | The Swedish rune staff has three rows: sixteen younger runes plus three added ones for the golden numbers, the seven day-runes repeated fifty-two times, and feast-day symbols; a 1630 royal memorial counted staves parish by parish (14, 22 and 55 in the named cases), a 1690 booklet taught the reading, and the 1753 reform ended it. Norwegian staves carry notches without runes; Ole Worm's 1626 claim of Danish origin is a priority dispute. | The convention is transmitted by teaching, survey and register; the object survives only while the rule is taught. A rune-shaped object can carry no runes at all and still be the same instrument. |
+| F2256-33 | S2256-85 | The legal dictionary defines `Hausmarke` as a fixed sign of house and homestead that does not change when the owner changes, and cites 1583 Leiden (fire equipment marked with the household mark), 1594 Kulm (each master marks his piece), 1608 Brandenburg (sealed, signed and marked) and 1713 Trier (an illiterate person confirms with the house mark). | The mark is a legal person's signature that inheres in the house; its attestation chain is documentary and dated, exactly the kind of evidence the panels lack. |
+| F2256-34 | S2256-86 | The karsikko may be a tree, a grove or a board: a cross is carved for each funeral, the dead person's name and years are carved when the tree is bare, and the carved board can be moved to a wall and still be called the karsikko; Karelian funeral-road trees are `ristipetäjiä`; Hornborg held that each clan had its own karsikko, and offerings were made there. | This is a record kept by accretion, one entry per death, addressed to the returning dead. Accretion gives order by time of addition, not a reading direction, and the place carries the address. |
 
 *Extensions to earlier rows from this continuation, each with its source added rather than a new row:* F2256-1 also
 rests on S2256-45 (the Old Swedish *grīma* etymology, "halter; mark in wood"); F2256-3 and F2256-4 on S2256-39, -51, -56
@@ -641,6 +718,8 @@ are identified and numbered in a registry.
 | I2256-13 | **Placement semantics before shape semantics.** The Finnish building record says only function, not form, separates mark kinds, and the same figure changes function when moved (a karsikko board becomes a memorial on the yard wall). Ask whether the record's published placement facts (paired sides, edges, openings, suppression conditions) can carry the meaning that the shapes are being asked to carry. | A mark reading requires at least one shape whose function changes with placement; a text reading requires meaning to be position-independent for the same symbol. Finding no placement semantics is a negative result about the mark analogy, not about the panels being a cipher. | 1 h, reading only |
 | I2256-14 | **Contained-letter census.** In every system read here, letters inside a mark are initials, a monogram or a fixed word, and their order or direction may vary without changing the mark. If the panels use that channel, a small subset of shapes should behave like initials: recurring in short fixed groups, order-free, with the group's identity surviving reordering. | An abbreviation channel predicts short recurrent groups and no long-range positional order; a text predicts long-range positional regularities and a wider inventory. A null is needed for "short group". | 1–2 h, naming-free |
 | I2256-15 | **The split-record (tally) test.** A split tally is verified by physical fit, not by reading; its two halves are the same record and any difference is material noise. The panels' aligned windows are the only published relation of that kind. Ask whether the aligned pairs' differences are unsystematic (tally) or systematic (text). | A tally reading predicts the aligned pairs' differences to be noise; a text predicts them to be meaningful. Needs a declared null and a stated direction; do not run here. | 1 h, with null |
+| I2256-16 | **Bounded-inventory calendar census.** A calendar staff is not a flat inventory: it has a bounded set of symbol days (about 55 in the Norwegian survey), each tied to a recurring slot, with an explicit rule for the extra or leap case. Ask whether the published inventory has that shape: a few dozen types, each bound to a slot, with one sign per slot. | Calendar-like predicts a bounded inventory with slot-bound reuse and a rule for the extra day; a text predicts a wider, more even inventory with no one-sign-per-slot constraint. A mismatch is a negative about the calendar analogy, not about the panels being a cipher. | 1 h, reading/desk only |
+| I2256-17 | **Transmission-trace bookkeeping.** Every inherited system read here is transmitted by something external: a parish survey (1630), a teaching booklet (1690), a legal formula with dated citations (DRW 1583–1713), a parish collection of valid marks, or a living community that still recognises the stock. Ask which of these traces the record has. | If the panels are an inherited marking system, there should be a register, a survey, a teaching text or a community that recognises the stock; absent all four, the inherited-system claim loses its usual support and a designed set becomes the simpler hypothesis. | 30 min, bookkeeping |
 
 
 
@@ -658,7 +737,7 @@ are identified and numbered in a registry.
 | 2026-12-02 | P. O. Ekko, *Puumerkit ja riimut menneisyyden avaimina* (1984) | cited in S2256-4, -11 | Book; not online. |
 | 2026-12-02 | Pöyhönen's two staff pages (`1500-luku: Pariisin sauva`, `1700-luku: Ukkosauva`) | `https://almanakka.helsinki.fi/arkisto/riimusauvoja/...` | Fetched, but the body is a picture gallery with no descriptive text; nothing to read beyond the archive page already counted as S2256-16. |
 
-| 2026-12-02 | Kielitoimiston sanakirja, entries `puumerkki`, `riimu` | `https://www.kielitoimistonsanakirja.fi/puumerkki`, `.../riimu`; API `.../api/search/api/v1/search?keyword=…` | The site is a JS app; the API answered **401 Authentication Error** for every endpoint tried. No anonymous session was created, because the record forbids logins. The Wiktionary bodies (S2256-2, -5, -45) stand in. |
+| 2026-12-02 | Kielitoimiston sanakirja, entries `puumerkki`, `riimu` | `https://www.kielitoimistonsanakirja.fi/puumerkki`, `.../riimu`; API `.../api/search/api/v1/search?keyword=…` | The site is a JS app; the API answered **401 Authentication Error** for every endpoint tried. No anonymous session was created, because the record forbids logins. The Wiktionary bodies (S2256-2, -5, -45) stand in. **Retried 14:26Z:** the host now resolves and the page returns a 3,173-byte app shell, but the API still returns 401; no body. |
 | 2026-12-02 | fi.wiktionary `puumerkki` | `https://fi.wiktionary.org/wiki/puumerkki` | **No such page** (404); only `Puumerkki`/`PUUMERKKI` suggestions. |
 | 2026-12-02 | Historic England, "What are witches' marks?" and "Types of marks" | `https://historicengland.org.uk/whats-new/features/discovering-witches-marks/…` | **403** to this client; the National Trust body (S2256-36) was read instead. |
 | 2026-12-02 | *The Guardian*, "No evidence for 'witches' marks' claims…" (9.7.2026) | `https://www.theguardian.com/culture/2026/jul/09/…` | **403**; the sceptical position is documented from Skånberg's own summary of Rehnberg (S2256-26). |
@@ -671,7 +750,8 @@ are identified and numbered in a registry.
 | 2026-12-02 | Finlex, *Poronhoitoasetus* 883/1990 | `finlex.fi/fi/lainsaadanto/saadoskokoelma/1990/883` | JS shell, no statute text in the body; the Paliskunnat pages quote the decree's cut list and register rules (S2256-46, -47). |
 | 2026-12-02 | *Medievalists.net*, "Primstav and Apocalypse" (thesis abstract) | `medievalists.net/2014/05/…` | Abstract only; the thesis itself was not reached, so nothing is counted. |
 | 2026-12-02 | Karelian Wikipedia `Karsikko`; Karjalan kulttuuri search | `krl.wikipedia.org`, `karjalankulttuuri.fi` | Host did not resolve / no page; not read. |
-| 2026-12-02 | Journal.fi (Suomen Museo, SKAS) article search for `puumerkki` | `journal.fi/suomenmuseo/search`, `journal.fi/skas/search` | Bot wall ("Making sure you're not a bot"); no article list reached. |
+| 2026-12-02 | Kotus dialect and Old Written Finnish dictionaries, `puumerkki` / `riimu` | `https://sms.kotus.fi/?s=puumerkki`, `https://vks.kotus.fi/?s=puumerkki`, `https://kaino.kotus.fi/sms/` | The two Kotus subdomains **did not resolve**; `kaino.kotus.fi` returned **403** to this client. No body reached, so no row. |
+| 2026-12-02 | Journal.fi (Suomen Museo, SKAS) article search for `puumerkki` | `journal.fi/suomenmuseo/search`, `journal.fi/skas/search` | Bot wall ("Making sure you're not a bot"); no article list reached. The two SKAS articles were reached directly from the society's own PDF uploads (S2256-81, -82). |
 
 
 
@@ -689,21 +769,22 @@ earmarks and floating-timber marks — to see what a mark actually encoded and w
 as a letter, and nothing was decrypted, scored or measured. The answer is that the marks encode a name, a date, a ward or
 an owner: a house mark says which farm owns a thing, a staff mark says which day and moon it is, a karsikko says a death
 happened here and the dead should stop, and an earmark says whose reindeer it is, while the only place a mark acts as a
-letter is when a rune's initial or a Latin abbreviation names a saint or a phrase inside a fixed slot. Two findings
+letter is when a rune's initial or a Latin abbreviation names a saint or a phrase inside a fixed slot. Four findings
 sharpen this: meaning is fixed by where a mark sits and what job it does, not by its shape — the same cut figure can be a
-delivery mark, a signature or a ward — and even a full grammar with named cuts, a fixed reading order and a register still
-spells an owner, not a text. Every system also turned out to be orientation-free, or orientation-fixed only by an
-external convention, and to vary by a single added stroke, which is the opposite of how a script behaves, and the
+delivery mark, a signature or a ward — a parish's own roof marks can still be read two ways by their editors, even a full
+grammar with named cuts, a fixed reading order and a register still spells an owner rather than a text, and the largest
+Finnish corpus ends as 62% initials. Every system also turned out to be orientation-free, or orientation-fixed only by
+an external convention, and to vary by a single added stroke, which is the opposite of how a script behaves, and the
 argument over whether the shapes carry meaning has stayed unresolved for a century and a half even with tens of thousands
 of dated examples. Nothing readable appeared, and none was expected; the next useful step is to write down, before any
 further shape talk, which of the four kinds of evidence those systems needed the record actually has.
 
 ## Receipts
 
-`results/gather_2256_20261202/` holds `fetches.tsv` (the first sitting, 52 rows) and `fetches_cont.tsv` (the
-continuation, 54 rows), one row per fetch with URL, HTTP status, bytes and SHA-256 of the saved body, plus a README with
-the exact commands, the Python and `pymupdf` versions and the file sizes, so every body can be re-fetched and checked. The
-fetched bodies themselves stay in the ignored `generated/gather_2256/` (about 130 MB after the continuation). Rows with
-403/401/404/000 are kept deliberately: they are the refusals listed under "Found, not read", and their saved bodies are
-the provider's error page. No PDF or page was printed whole into the conversation; every body was read from the saved
-copy with `grep`, `sed -n` and `pymupdf`, at most about 8 KB per look.
+`results/gather_2256_20261202/` holds `fetches.tsv` (the first sitting, 52 rows), `fetches_cont.tsv` (continuation 1, 67
+rows) and `fetches_cont2.tsv` (continuation 2, 7 rows), one row per fetch with URL, HTTP status, bytes and SHA-256 of the
+saved body, plus a README with the exact commands, the Python and `pymupdf` versions and the file sizes, so every body
+can be re-fetched and checked. The fetched bodies themselves stay in the ignored `generated/gather_2256/` (about 145 MB
+after continuation 2). Rows with 403/401/404/000 are kept deliberately: they are the refusals listed under "Found, not
+read", and their saved bodies are the provider's error page. No PDF or page was printed whole into the conversation;
+every body was read from the saved copy with `grep`, `sed -n` and `pymupdf`, at most about 8 KB per look.
