@@ -471,4 +471,4 @@ not a moving deck. (d) Nothing here was tested against the eyes.
 - **Information:** **28 items** in 30 labels, because F2260-14a and F2260-15a are written as sub-items of F2260-14 and
   F2260-15.
 - **Ideas:** **8**, none run, none a narrowing.
-- **Refusals:** 16, each dated 2026-12-02 and listed above with its reason.
+- **Refusals:** 17, each dated 2026-12-02 and listed above with its reason.
