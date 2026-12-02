@@ -684,15 +684,17 @@ length, candidate count and threshold, not a computation.
   10:13–10:21. Session 2: resumed **10:22:20 UTC**; read and re-checked until **10:52 UTC**, when it committed.
   Session 3: resumed **10:53:04 UTC** (`date -u`), read fourteen further bodies until **11:10 UTC**, revised the
   note **11:10–11:12**, ran the checks and committed at **11:12 UTC**. Session 4 (this continuation): resumed
-  **11:13:34 UTC** (`date -u`), read one further body (Boneh–Shoup ch. 2) and the record's own step-2250 entries,
-  fought three refused metadata routes until **11:35 UTC**, and revised the note from **11:20 UTC**.
-- Measured split for the whole step, from `date -u` readings: **reading about 88 minutes** (23 + 30 + 17 + 18),
-  **writing, revision and checks about 46 minutes across four sessions**, wall time 09:50–12:06 UTC. Reported as
-  measured rather than
-  rounded up: **the guide's 120-minute reading floor and the continuation's 110-minute marker at 11:39 UTC were
-  both missed.** The fourth session closed its reading at **11:35 UTC**, four minutes short of the marker, and it
-  is recorded that way rather than padded: the twenty-two available minutes went partly to three refused metadata
-  routes (two 429s and one Cloudflare challenge, all recorded), which are neither reading nor a source. The reason
+  **11:13:34 UTC** (`date -u`), read one further body (Boneh–Shoup ch. 2) and the record's own step-2250 entries
+  between **11:14 and 11:21 UTC**, spent **11:15–11:19** on three refused metadata routes, and revised the note
+  **11:20–11:33 UTC**, committing from **11:22 UTC**.
+- Measured split for the whole step, from `date -u` readings: **reading about 79 minutes** (23 + 30 + 17 + 9),
+  **writing, revision and checks about 27 minutes**, over four sessions spanning
+  09:50–11:35 UTC of wall clock; fetch, tool and waiting time is counted in neither. Reported as
+  measured rather than rounded up: **the guide's 120-minute reading floor and the continuation's 110-minute marker at 11:39 UTC were
+  both missed.** The fourth session closed its reading at **11:21 UTC**, eighteen minutes short of the marker, and
+  it is recorded that way rather than padded: five of those minutes went to three refused metadata
+  routes (two 429s and one Cloudflare challenge, all recorded), which are neither reading nor a source, and the
+  instruction's own ordering left only paywalled bodies. The reason
   for the earlier shortfall is the same one the second session recorded: the bodies are read from local files with
   `pymupdf` and `grep`, one to four minutes each. What the floor protects against did
   not happen — no abstract-only reading: of 43 bodies opened, 36 were read in full, 6 through every section cited
