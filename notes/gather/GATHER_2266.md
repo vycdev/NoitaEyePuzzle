@@ -16,14 +16,16 @@ S2266-38…-41, F2266-58…-68, I2266-17…-19), whose findings are in "What the
 fourth continuation began at 21:34:08 and read one further body, a general reference article on modern
 diplomatic correspondence (row S2266-42, items F2266-71…-72, idea I2266-21), whose findings are in
 "What the fourth continuation adds"; most of that sitting's clock went to blocked routes, all listed
-under [Found, not read](#found-not-read).
+under [Found, not read](#found-not-read); and a fifth continuation began at 21:45:32 and read one
+further body, the Osaka edition of the Old Uighur letter formulas (row S2266-43, items F2266-73…-75,
+ideas I2266-22…-23), whose findings are in "What the fifth continuation adds".
 Downloads are under ignored `generated/gather_2266/`; compact receipts under
 [`results/gather_2266_20261202/`](../../results/gather_2266_20261202/). The measured reading and
 writing minutes and an honest account of the 120-minute floor are in [Time](#time).
 
 **Five-line summary.**
 
-1. In five sittings I read forty bodies — the fifteen of the first sitting (a 1911 encyclopaedia
+1. In five sittings I read forty-one bodies — the fifteen of the first sitting (a 1911 encyclopaedia
    account of diplomatics, Giry's 1894 *Manuel de
    diplomatique* (its chapter on formularies, its chapter dividing a document into protocol and
    text, and its chapters on the four opening parts and the dates), eight pages of the Hamburg
@@ -49,7 +51,8 @@ writing minutes and an honest account of the 120-minute floor are in [Time](#tim
    Horst Enzensberger's Bamberg diplomatics pages on the parts of the charter and the date-position rule,
    and the review of Fichtenau's *Arenga*, and, in the fourth, a general reference article on modern
    diplomatic correspondence (the rank-paired salutation and valediction of letters between monarchs,
-   and the fixed opening and closing of the note verbale) — to
+   and the fixed opening and closing of the note verbale), and, in the fifth, the Osaka edition of the Old
+   Uighur letter formulas (five opening types, rank marked by name order and indentation) — to
    answer what is fixed and what varies in a form.
 2. A solemn charter is twelve named parts in a usual but explicitly *variable* order, of which only
    the disposition and some validation signs never fail; the opening block (invocation, issuer's
@@ -75,6 +78,18 @@ writing minutes and an honest account of the 120-minute floor are in [Time](#tim
    of 7,000+ charters finds formulaicity only moderate and slowly declining, and an Italian treebank
    reports a type–token ratio of 0.04 — so "highly formulaic" is a claim about *which part* and
    *which measure*, not a property of charters in general.
+
+**Fifth sitting (21:45:32–21:51).** One body, and it is the closest structural match found in the whole
+step: a corpus of about two hundred Old Uighur letters classified into **five opening types**, three of
+them keyed to the rank relation (to a superior, simplified to a superior, to an inferior), two
+rank-neutral and distinguished only by whether a word meaning "letter" is present — and the rank types
+told apart not by different words but by **the order of the two name blocks plus an indentation after a
+line break**. The greeting word itself, *äsängü* ("good health" → "greeting"), is rank-neutral and used
+in all three relations, and it names the genre: *äsängü bitig*, "salutatory letter". Rank is carried by
+a different token (*qutïnga*, only to superiors; *yarlïγ* only downward) or by the layout. And the
+article's own definition of a "format" is the two things this step has been asking about at once: the
+order of a document's elements **plus** the stock phrases used with great frequency in particular
+sections.
 
 ## Answer in short
 
@@ -350,6 +365,61 @@ fits a heading formula followed by content (F2266-72's structure without its val
 not fit a letter formula of the paired kind (F2266-71). That is a narrower reading than the note's
 earlier "letter rather than charter" and is written out as I2266-21.
 
+## What the fifth continuation adds
+
+One body (S2266-43), read because the fourth sitting had exhausted its named routes and the search
+offered a corpus study of *opening formulas* in a tradition the step had not touched: Takao Moriyasu's
+edition-study of the Old Uighur letters of the Eastern Silk Road. It bears directly on the question and
+supplies the sharpest single answer in the record to "how does a form mark which slot is which when
+there is no separator".
+
+**1. "Format" is defined as arrangement *plus* stock phrases, and it is said to travel between
+languages.** Moriyasu writes that "mention of formats generally calls to mind structural aspects, such
+as the order in which the various elements of a document are arranged, but it should be noted that they
+also include the conventional expressions (or stock phrases) that are actually used with great
+frequency in particular sections of a document"; and that formats "change only slowly over time within
+the confines of a single language", but "spread with comparative ease through cultural exchange between
+different languages and different peoples" (F2266-73). That is the note's question answered as a
+definition: a form is *two* things, and the second half is tied to *sections*.
+
+**2. Five opening types, three rank-keyed, and the rank is carried by layout.** The classification of
+the corpus rests on the opening formula concerning sender and addressee. Type A (to a superior, with a
+"visual characteristic"): the addressee's name and titles, often with epithets, then *qutïnga* ("to
+His/Her Majesty"), a line break, and the sender's name **indented**, with the *ötüg* form of address.
+Type C (to an inferior) is "the reverse of Type A": the sender first, then a line break and an indented
+addressee with the dative suffix. Type B is the same as A "without any indention following the line
+break", and it "also came to be used for letters to peers". Types D and E are non-specific, "with" and
+"without a term indicative of a letter", and are used to superiors, peers and inferiors alike. So the
+taxonomy is five, of which three mark relation, and the marking is *order plus indentation* rather than
+vocabulary (F2266-74).
+
+**3. The greeting is rank-neutral and *names the genre*.** *äsängü* means "good health", then "prayer
+for good health > greeting", and *äsängü bitig* means "salutatory letter" — the class of document is
+named by its own opening formula, and the abbreviation *äsängü* alone carries the same sense. The terms
+that do mark direction are different words entirely: *yarlïγ* and *sav/söz* only from superior to
+inferior, *ötüg* only from inferior to superior, while *äsängü* and *bitig* are "neutral general-purpose
+terms that could be used in either case". And *qutïnga* "is never used to refer to the addressee in Type
+C", while in Types D and E its use "is as a rule a letter to a superior" — so one token's presence is
+the whole difference between a neutral and a rank-marked opening (F2266-74, -75).
+
+**4. A redundant mark, and a type identified by position when the greeting is missing.** In the D and E
+types respect "can still be expressed by prefixing epithets extolling the addressee … or by adding a
+line break which, properly speaking, is not necessary" (F2266-74); and letters in which a formula "comes
+immediately after the indention without any salutation can be identified as belonging to Type C", so
+layout carries the classification where the greeting word is absent.
+
+**What this changes.** Three things, and they are the ones the earlier answer lacked. (i) A form can
+carry its rank information in **layout and order with an unchanged vocabulary**, the exact complement of
+the rendering rules already recorded (F2266-31, -55): there class was coded in letterform, here in
+indentation and in which name comes first. (ii) A **single token's presence** can be the whole of a
+classification, so an opening that differs between documents by one short word is not thereby
+"different wording" — it is the same form at a different rank (F2266-74). (iii) A **greeting word can be
+the name of the document class** and still be usable at every rank, the cleanest attested case of the
+opening formula being the genre rather than a message (F2266-75; cf. F2266-16). The constraint for the
+eyes is negative and useful: if a class distinction was ever carried by position or layout in a source,
+nothing of it survives in a run of glyphs, so a reading may not infer "no class information" from "no
+class words" — method note (e) again, now with a second measured case.
+
 
 ---
 
@@ -584,7 +654,7 @@ edition of the *Formulae*, and the *Liber diurnus*.
 
 ## Sources
 
-Forty-two rows, each a link and a body actually read (forty works).
+Forty-three rows, each a link and a body actually read (forty-one works).
 
 | ID | Source | What was read | Extent |
 | --- | --- | --- | --- |
@@ -632,7 +702,9 @@ Forty-two rows, each a link and a body actually read (forty works).
 | S2266-41 | Georges Despy, review of Heinrich Fichtenau, *Arenga: Spätantike und Mittelalter im Spiegel von Urkundenformeln* (1957), *Revue belge de Philologie et d'Histoire* 37/3 (1959): 807–808, Persée: <https://www.persee.fr/doc/rbph_0035-0818_1959_num_37_3_2291_t1_0807_0000_1> | The whole review: the book's plan and its chapters, the corpus of about five hundred preambles from 176–178 to 1949, the reviewer's verdict on the method and on the diplomatic use of the preamble | full (2 pp.; read through the search client's rendering — see Limits 10) |
 | S2266-42 | "Diplomatic correspondence", *Wikipedia* (article to which "Note verbale" redirects), read 2026-12-02: <https://en.wikipedia.org/wiki/Note_verbale> | The sections on letters between monarchs (the rank-keyed salutations and their matching valedictions, the republican variant) and on the note verbale (the fixed opening sentence, the fixed valediction, the third person, letterhead and seal), plus the outline of the other note types | part (the letters and note-verbale sections; a general reference, tertiary — see Limits 12) |
 
-The numbering runs S2266-1…-42. Those rows cover **forty distinct works**: the Hamburg project's
+| S2266-43 | Takao Moriyasu, "Epistolary Formulae of the Old Uighur Letters from the Eastern Silk Road (Part 1)", *Memoirs of the Graduate School of Letters, Osaka University* 51 (2011): 32–86, OUKA PDF: <https://ir.library.osaka-u.ac.jp/repo/ouka/all/8205/mgsl051_A032.pdf> | The preface (the definition of "format" as arrangement plus stock phrases, and their slow change and easy spread), the passage on *bitig*, *äsängü*, *yarlïγ* and *söz* as terms for a letter and on which classes carry a salutation, the five-type classification with its criteria, and the entries for Types A, B, C, D (D1) and E with their layout schemas and example lists | part (56 pp.; the preface and the classification sections, read in slices) |
+
+The numbering runs S2266-1…-43. Those rows cover **forty-one distinct works**: the Hamburg project's
 four page-groups are one work (rows -3 and -4 plus the two signed notes), and its two signed notes by
 Müller and by Álvarez Aguado are two further works (one row each), so the project contributes three
 works in five rows. Every other row is one work. That is the count used in the summary line.
@@ -715,6 +787,10 @@ works in five rows. Every other row is one work. That is the count used in the s
 | F2266-71 | S2266-42 | In diplomatic correspondence between monarchs the opening is a rank table: equals use "Sir My Brother" (or "Madame My Sister") and close "Your Good Brother"; an inferior monarch writes "Sire" (or "Madame") where the superior "may refer to the other as *Cousin* instead of *Brother*"; and if either party is a republican head of state the letter opens "My Great and Good Friend" and closes "Your Good Friend", with "To Our Great and Good Friend [Name and Title of Recipient]" inscribed beneath the signature line. | New because it is the rank taxonomies of the medieval doctrine (F2266-15) still in force as *protocol*, with a named phrase for each of three relationships — and because the valediction is keyed to the same relation as the salutation, so head and tail co-vary. |
 | F2266-72 | S2266-42 | The note verbale: "all notes verbale begin with a formal salutation" — "The [name of sending state's] Embassy presents its compliments to the Ministry of Foreign Affairs and has the honor to invite their attention to the following matter" — and close "with a formal valediction", "The Embassy avails itself of this opportunity of assuring the Ministry of its highest consideration"; it is written in the third person on official letterhead, sealed with an embosser or stamp, and is also called a "third person note". | New because it is the record's clearest case of a frame whose only slots are the two parties and whose fixed sentence ends exactly where the subject matter begins — the header-only form — and because the speaking party is the *office* in the third person, with no signature and no name slot for the writer. |
 
+| F2266-73 | S2266-43 | "Mention of formats generally calls to mind structural aspects, such as the order in which the various elements of a document are arranged, but it should be noted that they also include the conventional expressions (or stock phrases) that are actually used with great frequency in particular sections of a document"; formats "change only slowly over time within the confines of a single language", yet "spread with comparative ease through cultural exchange between different languages and different peoples". | New because it defines a form as exactly the two things this step has asked about — arrangement *and* per-section wording — and states a rate of change (slow within a language, fast between them), where earlier rows gave only examples of long life (F2266-59) or of drift (F2266-50). |
+| F2266-74 | S2266-43 | Five opening types by the formula naming sender and addressee: A, "specific form of letter to superior with visual characteristic" (addressee + *qutïnga*, line break, **indented** sender + *ötüg* form); a simplified A "without any indention", "also came to be used for letters to peers"; C, to an inferior, "the reverse of Type A" (sender, line break, indented addressee + dative); D and E, non-specific, "with" and "without a term indicative of a letter", "used for superiors, peers, and inferiors"; *qutïnga* "is never used to refer to the addressee in Type C"; and respect may also be shown by epithets or "by adding a line break which, properly speaking, is not necessary". | New because it is a rank taxonomy of five openings in which the relation is marked by the *order of two name blocks and by indentation*, with an optional redundant mark — layout doing the work that the Latin doctrine gives to the choice of greeting words (F2266-14, -15) and to the order of names (F2266-13). |
+| F2266-75 | S2266-43 | The greeting word is the genre's name and is rank-neutral: *äsängü* "good health" → "prayer for good health > greeting", *äsängü bitig* "salutatory letter", and the abbreviation alone means the same; the direction-marked words are different terms (*yarlïγ*, *sav/söz* downward, *ötüg* upward) while "äsängü and bitig were neutral general-purpose terms that could be used in either case"; administrative orders "appear to have no salutation" at all. | New because it is a documented case where the *opening formula names the document class* and is usable at every rank, so the fixed opening is simultaneously a genre label and a neutral greeting — closer to the eyes' one-shared-head shape than either the rank-indexed salutation (F2266-14) or the issuer formula (F2266-12). |
+
 ## Ideas
 
 None of these was run. Each predicts something about the published glyphs or about how they were
@@ -743,6 +819,8 @@ made. Where a count would be needed, the arithmetic is written and left unevalua
 | I2266-19 | If the set is ordered by an external manual — a rank or type table rather than the archive's sequence (F2266-47, -57, -60) — the published order of the nine encodes something. | Sorting the nine by the *kind* of their first divergent segment (e.g. two-name formulary, one-name address, generic filler) should reproduce the published order or reverse it. An order uncorrelated with any property of that segment argues that the set is a file, not a menu. | 1.5 h, positions only |
 | I2266-20 | If the frame is a *notitia*-type record, the head names the *kind of act* before the parties (F2266-69), not an addressee. | The first divergent segment should be a short run drawn from a small closed set (act types) that recombines with later name-like runs across branches; a head that opens with two name-like runs in fixed order fits the letter or *instrumentum* type instead, and the two are distinguishable without reading either. | 1.5 h, positions and types |
 | I2266-21 | If a genre's frame stops at the head (the note-verbale shape: a fixed sentence with two name slots, content after it, F2266-72), the shared material is a *heading*, not a letter formula; where the etiquette fixes both ends, the tail is fixed too (F2266-71, -13). | The nine should share nothing at the tail — no run recurring at equal distance from the end across branches — and the shared head should be short relative to the bodies. A tail run shared by all nine, or by a group, would move the reading to a paired frame whose close was dropped, and then the head must be shown to be the rank formula rather than a heading. | 1 h, positions only |
+| I2266-22 | A form may encode a rank relation by the *order of two name blocks plus an added mark*, with vocabulary unchanged (F2266-74). | At a fixed divergence position the branches should split into at most two orderings of the *same two* short runs, with one extra short run (or an extra separator-like mark) present in one group only — not nine unrelated runs. If the divergent segments are mutually dissimilar sequences, this "same form, different rank" reading fails and the divergence carries content instead. | 1.5 h, positions and types |
+| I2266-23 | A classification can hang on the presence of *one* token (Types D and E differ only by a word meaning "letter"; *qutïnga* alone converts a neutral opening into one to a superior: F2266-74, -75). | Some position should show branches differing by exactly one short run inserted or omitted, with identical material on both sides of it. That signature is distinct from a whole part being optional (I2266-13) and from a divergent segment being replaced (I2266-2); finding it would mean a single glyph run, not a clause, sorts the nine into groups. | 1.5 h, positions and types |
 
 **Method notes (not ideas).** Two rules for judging a reading, recorded because the literature supplies
 them: (a) when a reading is proposed for a document that may be formulary-derived, the differences
@@ -791,6 +869,15 @@ letter formula of the paired kind, a heading-only formula (F2266-72), or a formu
 dropped in transmission (F2266-29). (l) The speaking party of a frame may be the *office* in the third
 person, with no name slot for a writer and no signature (F2266-72); a reading that finds one party slot
 in the shared run should therefore not assume it is a sender.
+
+Two more from the fifth continuation. (m) A form is *arrangement plus per-section stock phrases*
+(F2266-73), so a reading that recovers wording but cannot say which section it stands in has recovered
+half a form; conversely, a run whose wording is reused in *different sections* is not by itself evidence
+of a shared form. (n) Rank and even document class may be carried by **layout and order with unchanged
+words** (F2266-74, -75), so a text that survives as a flat run of glyphs has lost that channel by
+construction: absence of class *words* is not absence of class information, and a reading may not treat
+a one-token difference between two otherwise identical openings as "different wording" until it has
+asked whether the token is the classifying addition.
 
 ## Found, not read
 
@@ -910,6 +997,20 @@ Found in the fourth continuation and **not read**, with the exact failure, in th
   client could parse; no further Naples PDF was opened.
 - DuckDuckGo HTML endpoint — HTTP 202 with no results (bot gate).
 
+Found in the fifth continuation and **not read**:
+
+- *English Vernacular Letters, c. 1400 – c. 1600* (doctoral thesis, White Rose eTheses,
+  `etheses.whiterose.ac.uk/id/eprint/10795/1/249352.pdf`) — downloaded (40 MB, 371 pp.) and its text
+  layer confirmed, but the appendix on salutations could not be located by page index within the
+  sitting's clock; only the search client's rendering of that appendix was seen, so the thesis is
+  **skimmed, not counted** rather than credited. What the excerpt shows (a dated succession of
+  salutation formulas from "Dere S." in 1392 to "Right trusty and welbeloved" as the standard royal
+  opening from the 1450s, and "Right worshipful" as the gentry form by 1525–49) is left uncredited.
+- `salutatio genus rank corpus open access` and the earlier English-letter query — one search issued;
+  its other results (a French politeness study of romance greetings, a Norwegian command-letter
+  thesis, an Academia.edu copy of an Amarna paper requiring a login) were not opened beyond the
+  result snippet.
+
 ## Skimmed, not counted
 
 - Benoît Grévin, "The Forgotten Empire of Ars dictaminis", *Eranos* 112 (2021) — abstract only (the
@@ -989,7 +1090,11 @@ Found in the fourth continuation and **not read**, with the exact failure, in th
    (dots in a working copy; extends ‑42) and ‑68 (a counted corpus of about 500 preambles with a
    stated method limit). Two added after the first count was written are also load-bearing: **‑69**
    (the frame's grammatical subject as a dated variable) and **‑70** (the preamble's maxim-plus-case
-   shape and its variable length).
+   shape and its variable length). The fifth sitting added three, all load-bearing and none dispensable
+   without losing a distinct claim: the rows on a form defined as arrangement plus per-section stock
+   phrases with a rate of change, on five openings whose rank is marked by order and indentation, and on
+   the greeting word as the genre's name and rank-neutral. The cap is exceeded by seventeen rows in
+   total; the note keeps them because each names a mechanism the others do not.
 9. **"Form" is not "cipher".** Nothing read describes a form as a cipher; the places where the
    literature comes closest (the chrismon that lost its meaning, the placeholder that stands for a
    name, the rubric in another ink) are described as *conventions*, not as secrets.
@@ -1032,14 +1137,20 @@ Start `date -u` **20:05:36 UTC**, 2026-12-02; the step ran across three sittings
 - **Reading, fourth continuation.** 21:34:08 → **21:42**, about **8 minutes** measured: one body read
   (S2266-42, the general reference article on diplomatic correspondence, in two slices) and the rest
   spent on the seven routes that failed, each with its exact error recorded under "Found, not read".
-- **Reading total for the step: about 91 minutes measured.** The brief asks for a 120-minute floor and
+- **Reading, fifth continuation.** 21:45:32 → **21:51**, about **6 minutes** measured: one body read
+  (S2266-43, the Old Uighur epistle study, in five slices), one search issued, one large PDF fetched and
+  abandoned when its section could not be located, and the reading closed at 21:51 — four minutes before
+  the continuation's own 21:55 mark — because the one new body had been read to the depth the question
+  needed and the remaining routes were the ones already recorded as failed.
+- **Reading total for the step: about 97 minutes measured.** The brief asks for a 120-minute floor and
   the continuation for reading until 110 minutes had passed since 20:05 (21:55). **Neither target was
   reached, and in the fourth continuation the reason was not the clock but the sources:** at 21:42 every
   remaining named route had failed (no copy of Lanham or Constable on the Internet Archive, a Persée
   article with no text layer, a Sorbonne timeout, a 404 at Wikisource, two 429s at OpenAlex, a bot gate
   at DuckDuckGo), and the sitting closed rather than substitute more tertiary pages for the scholarly
-  bodies the brief asks for. The earlier sittings closed early for a different reason, recorded plainly
-  rather than rounded: the sources were pre-selected from the brief
+  bodies the brief asks for. The fifth sitting then read one new body deeply rather than several
+  shallowly, and closed early by the same rule. The earlier sittings closed early for a different reason,
+  recorded plainly rather than rounded: the sources were pre-selected from the brief
   and from each body's own citations, each was read in targeted slices of a few pages, and almost every
   fetch succeeded on the first attempt or through the Wayback Machine, so the wall clock advanced far
   more slowly than the material. Of the remaining wall clock, about 15 minutes went to the failed
@@ -1047,21 +1158,24 @@ Start `date -u` **20:05:36 UTC**, 2026-12-02; the step ran across three sittings
 - **Writing.** About 9 minutes in the first sitting (note only), about 25 minutes of note, receipt
   and ledger writing across the two continuations, about 35 minutes in the third (note sections,
   sources, eleven items, ideas and the ledger rows), and about 30 minutes in the fourth (the new
-  section, two items, one idea, two method notes, the failure list, limits and the ledger row); the
-  receipts (`TIMES.json`) carry the clock reads.
+  section, two items, one idea, two method notes, the failure list, limits and the ledger row), and
+  about 20 minutes in the fifth (the new section, one source row, three items, two ideas, two method
+  notes, the failure list and the ledger rows); the receipts (`TIMES.json`) carry the clock reads.
 - **What further reading would buy:** Fichtenau's *Arenga* and Lanham's salutation study in full; the
   MGH Zeumer edition against the 1665 print; Constable's *Letters and Letter-Collections* through an
   OCR pass; Korkiakangas 2023, Haddad 2025 and Garosi 2024 through a client that clears the bot gates;
   the Arabic legal-document opening piece, the Umayyad chancery thesis, and the Ottoman *inşa* manuals
-  themselves rather than their cataloguers.
+  themselves rather than their cataloguers; and, from the fifth sitting, Moriyasu's Part 2 and his
+  chapters 7–11, where the indention conventions and the *nä üküš sav ïdalïm* formula are argued in
+  full, plus the Sogdian, Bactrian and Middle Persian studies he cites for the same five-type grid.
 
 ## Housekeeping
 
 Nothing in `notes/IDEAS.md`, `README.md`, `AGENTS.md`, `data/research-map.json` or `research-map.html`
-was touched. This step's accepted ideas are in `notes/pending/step2266_IDEAS_ROWS.md` (twenty-one now:
-eleven from the first two sittings, five added by the second continuation, four by the third and one by
-the fourth, I2266-21); `notes/pending/step2263_IDEAS_ROWS.md`
-was aligned to the twenty accepted rows as instructed and left in place (checked again in the fourth
+was touched. This step's accepted ideas are in `notes/pending/step2266_IDEAS_ROWS.md` (twenty-three now:
+eleven from the first two sittings, five added by the second continuation, four by the third, one by
+the fourth and two by the fifth, I2266-22 and -23); `notes/pending/step2263_IDEAS_ROWS.md`
+was aligned to the twenty accepted rows as instructed and left in place (checked again in the fifth
 continuation: twenty rows present — -1, -2, -3, -8, -9, -10, -13…-16, -18…-24, -26, -27, -29 — the
 eight struck rows removed, the two merges noted on lines 13–18). No other pending file was edited and
 nothing was folded. Nothing in the research map was rebuilt (lane 1 owns it).

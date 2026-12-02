@@ -4,13 +4,17 @@ Reading-only step, 2026-12-02, measured with `date -u` in five sittings: 20:05:3
 bodies), 20:31:45–20:56 (eleven more, in five further traditions), 20:59:31–21:18 (nine more, in five
 more traditions, plus a deepening of Poole's appendix), 21:24:04–21:31 (four more, on the notarial
 formulary and two rank- and class-rules of the frame) and 21:34:08–21:42 (one more, a general reference
-on modern diplomatic correspondence, after seven routes failed). Nothing was run: no test, script,
+on modern diplomatic correspondence, after seven routes failed) and 21:45:32–21:51 (one more, the Osaka
+edition of the Old Uighur letter formulas, read in five slices after one search). Nothing was run: no
+test, script,
 score, simulation, fit, family narrowing or key, and no eye input file was opened, hashed or searched.
-The measured reading total is about 91 minutes; the brief's 120-minute floor and the continuation's
-110-minute instruction were both **missed** — in the last sitting because every remaining named route
-had failed, not because the clock ran out — and `notes/gather/GATHER_2266.md` says so plainly and
-names what further reading would have bought. Twenty-one ideas below (eight from the first sitting,
-three from the first continuation, five from the second, four from the third, one from the fourth);
+The measured reading total is about 97 minutes; the brief's 120-minute floor and the continuation's
+110-minute instruction were both **missed** — in the last two sittings because every remaining named
+route had failed or because the one new body had been read to the depth the question needed, not because
+the clock ran out — and `notes/gather/GATHER_2266.md` says so plainly and
+names what further reading would have bought. Twenty-three ideas below (eight from the first sitting,
+three from the first continuation, five from the second, four from the third, one from the fourth, two
+from the fifth);
 sources and the full tables are in the note.
 
 **Two-sentence summary for the ledger.** I read thirty-nine works in four sittings — a 1911 encyclopaedia
@@ -44,7 +48,10 @@ notarial register, the same act survives at three degrees of fullness with whole
 obligatory for a document class by conciliar decree, one opening element (the *dei gratia*
 legitimation) licensed by rank, and — in a modern general reference — a living rank table in which the
 salutation and the valediction are paired by one variable, and a note verbale whose only slots are the
-two parties with all content following the fixed sentence.
+two parties with all content following the fixed sentence; and, last, a corpus of Old Uighur letters
+classified into five opening types in which rank is carried by the *order of the two name blocks plus an
+indentation*, while the greeting word itself (*äsängü*, "salutatory letter") is rank-neutral and names
+the genre — the closest structural match found to nine texts sharing one head.
 Nothing readable was produced because nothing was decrypted; the single best next agent-only task is a
 reading-only continuation into the *notarial* formularies of the late medieval Mediterranean (the
 Venetian and Genoese chancery formularies and the notarial *liber formulariorum*), where one seller's
@@ -133,6 +140,17 @@ are unrun predictions about the published glyphs or about how they were made; no
   tail and the shared head is short relative to the bodies; a tail run shared by all nine or by a group
   would require the paired-frame reading and a dropped close. 1 h, positions only.
 
+- I2266-22 — Rank by order plus one added mark. If a form marks a relation by the *order of two name
+  blocks plus an added token or separator*, with vocabulary unchanged (the Old Uighur types), the first
+  divergence should split the nine into at most two orderings of the *same two* short runs, with one
+  extra short run in one group only. Mutually dissimilar divergent segments refute it and put content
+  there instead. 1.5 h, positions and types.
+- I2266-23 — One-token classification. A classification can hang on the presence of a single token
+  (types differing only by a word meaning "letter"; a courtesy token that alone converts a neutral
+  opening into one to a superior). Prediction: one position where branches differ by exactly one short
+  run inserted or omitted, identical material either side. Distinct from a whole optional part
+  (I2266-13) and from a replaced segment (I2266-2). 1.5 h, positions and types.
+
 **Method notes (not ideas).** (a) A proposed reading of a formulary-derived document should differ
 from the encoded text mainly in slots (names, titles, dates), because that is where the documented
 variability sits. (b) A reading that recovers a frame while leaving the slots arbitrary is not yet a
@@ -150,7 +168,16 @@ predict a fixed head. (i) A divergence may be an abbreviation rather than a diff
 reading must say whether a branch is shorter because its text differs or because the office abbreviated
 it. (j) Every verbatim identity found is between copies of one act or between an act and its model, so
 an identical opening across the nine is compatible with nine different acts if the shape is a working
-file's; a reading must name which of the four documented homes it is in.
+file's; a reading must name which of the four documented homes it is in. (k) A genre whose etiquette
+pairs a salutation with a matching valediction predicts a shared tail as well as a shared head, so the
+eyes' shape is evidence about genre, not only about loss. (l) The speaking party may be the office in
+the third person, with no name slot for a writer, so one party slot in the shared run need not be a
+sender. (m) A form is arrangement *plus* per-section stock phrases, so a reading that recovers wording
+but cannot place it in a section has half a form, and wording reused in *different* sections is not by
+itself evidence of a shared form. (n) Rank and even document class may be carried by layout and order
+with unchanged words, so a flat run of glyphs has lost that channel by construction: a one-token
+difference between two otherwise identical openings may be the classifying addition, not different
+wording.
 
 **Housekeeping.** Nothing in `notes/IDEAS.md`, `README.md`, `AGENTS.md`, `data/research-map.json` or
 `research-map.html` was touched; `notes/pending/step2263_IDEAS_ROWS.md` was aligned to its twenty

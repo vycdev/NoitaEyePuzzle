@@ -70,9 +70,10 @@ saved under the ignored `generated/gather_2266/` and read there with `grep`, `se
 ## Files
 
 `FETCH_MANIFEST.json` lists every file kept under `generated/gather_2266/` with size and SHA-256
-(51 files, 16,681,234 bytes). That is 16.7 MB, far below the brief's ~1 GiB deletion threshold, so the
-bulk is **kept** rather than deleted, for re-checking of the quotations above; it stays ignored and is
-not committed. Nothing else was written outside the repository, and no other process was touched.
+(127 files, 127,309,852 bytes after the fifth sitting added one 5 MB article and one 40 MB thesis).
+That is about 121 MiB, far below the brief's ~1 GiB deletion threshold, so the bulk is **kept** rather
+than deleted, for re-checking of the quotations above; it stays ignored and is not committed. Nothing
+else was written outside the repository, and no other process was touched.
 
 ## OCR normalisation
 
@@ -296,3 +297,44 @@ beside it; the failed-search page as `rmoa_search.html`. All three are in `FETCH
 | Eye input read, hashed or searched | none |
 | Scripts, tests, scores, fits or searches run | none |
 | Arithmetic performed at 83, 1,027, the window lengths, the split positions or the panel counts | none |
+
+## Fifth continuation (21:45:32–21:51 UTC)
+
+Reading-only. One body, read in five slices from a local extraction under `generated/gather_2266/`:
+
+| # | Requested | Result | Read as |
+| --- | --- | --- | --- |
+| 129 | `https://ir.library.osaka-u.ac.jp/repo/ouka/all/8205/mgsl051_A032.pdf` | 200, 5,270,714 B, 56 pp., text layer | S2266-43 (Moriyasu) |
+| 130 | `https://etheses.whiterose.ac.uk/id/eprint/10795/1/249352.pdf` | 200, 40,257,809 B, 371 pp., text layer; the salutation appendix could not be located by index within the sitting | skimmed, not counted |
+
+One search was issued (a query for open-access corpus studies of salutation and opening formulas); its
+other results were left at snippet level. No login, account, post, comment, vote, contact or purchase.
+
+Short quotations kept for checking (S2266-43):
+
+- "mention of formats generally calls to mind structural aspects, such as the order in which the various
+  elements of a document are arranged, but it should be noted that they also include the conventional
+  expressions (or stock phrases) that are actually used with great frequency in particular sections of a
+  document"; formats "change only slowly over time within the confines of a single language" but "spread
+  with comparative ease through cultural exchange between different languages and different peoples".
+- Type A: "the addressee comes at the start … There is then a line break with an indention, followed by
+  the sender's name"; Type B is Type A "without any indention following the line break", and "also came
+  to be used for letters to peers"; Type C: "the sender comes at the start of the first line. There is
+  then a line break with an indention, followed by the addressee's name. This pattern is the reverse of
+  Type A"; Types D and E are "with" and "without a term indicative of a letter" and "used for superiors,
+  peers, and inferiors"; "the word qutïnga is never used to refer to the addressee in Type C".
+- "even äsängü used alone can have the same meaning as äsängü bitig 'salutatory letter, greeting letter'";
+  "yarlïγ and sav/söz were used only for letters from a superior to an inferior and ötüg only for letters
+  from an inferior to a superior, while äsängü and bitig were neutral general-purpose terms".
+
+### Updated final counts for the step
+
+| Field | Value |
+| --- | --- |
+| Source rows | 43 (S2266-1…-43) |
+| Distinct works | 41 |
+| Information items | 75 (F2266-1…-75) |
+| Ideas | 23 (I2266-1…-23) |
+| Reading measured | about 97 minutes (floor 120 not reached; see the note's Time section) |
+| Eye input read, hashed or searched | none |
+| Scripts, tests, scores, fits or searches run | none |
