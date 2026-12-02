@@ -15,7 +15,7 @@ post-mortem essay, the 2009 Crayon Physics postmortem recording, Purho's 2014–
 Teikari talks, a 2024 interview transcript, and the nil returns for the 2019–2020 festival and award
 programmes), and 01:50 to 02:22 (the fourth continuation: the full seven-minute Roguelike Celebration Q&A excerpt
 behind the register's two eye lines, Purho's October 2020 fireside chat, the third co-founder's only captioned
-talk, and four further dated negatives), and 02:23–02:38 (this fifth sitting: the Swapper studio's 2013
+talk, and four further dated negatives), and 02:23–02:36 (this fifth sitting: the Swapper studio's 2013
 pre- and post-release written record, Harjola's confirm-and-decline press answer of 2013, and the Aalto lecture
 index). The 120-minute reading floor was still not reached; "Reading span actually achieved" below gives the
 sampled times and the reason.
@@ -116,12 +116,12 @@ Indie Mix streams, the 2019-09-08 narrated demo, the 2021 UDIT masterclass, both
 2022 jam kick-off, and three short PAX interviews with Harjola — plus the 2021 schedule page, adding about
 **32 minutes** of wall clock, of which roughly 25 is reading. Total: about **88 minutes** of wall clock from
 00:54:22 to the 02:22:46 close, 70–75 of them reading. The fifth sitting (02:23:40 by `date -u`, close at
-02:38) read four new bodies and one index — the Facepalm Games development diary, Jubert's Swapper
+02:36) read four new bodies and one index — the Facepalm Games development diary, Jubert's Swapper
 postmortem with its post-publication edit and the blog's four following monthly archive pages, the Destructoid
 piece quoting Harjola, and the Aalto past-lectures index with two Event Week programmes — adding about
-**15 minutes** of wall clock, of which roughly 12 is reading. Total for the whole step: about **104 minutes**
-of wall clock from 00:54:22 to the 02:38 close, 85–90 of them reading, so the 120-minute floor is short by
-about 16 minutes. The reason is not haste: the captioned maker record is
+**13 minutes** of wall clock, of which roughly 11 is reading. Total for the whole step: about **102 minutes**
+of wall clock from 00:54:22 to the 02:36 close, 85–90 of them reading, so the 120-minute floor is short by
+about 18 minutes. The reason is not haste: the captioned maker record is
 finite and this lane had already read its principal bodies. The third and fourth sittings added every further
 captioned maker body they could locate (twenty-one new tracks or transcripts, about eight more hours of speech) and
 swept them end to end; after that the only remaining items were conference programmes, paywalled Vault pages,
