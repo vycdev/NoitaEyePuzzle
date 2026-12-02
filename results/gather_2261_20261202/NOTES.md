@@ -58,3 +58,21 @@ body on average (F2261-175…-200) and six new ideas (I2261-19…-24); no test w
 
 Reading time for this sitting ≈ 8 minutes (17:51–17:59), writing ≈ 15 minutes; the reading stop was fixed at 18:02 UTC
 (110 minutes from 16:12) by the continuation instruction.
+
+## Fourth sitting (18:03–18:23 UTC, same day)
+
+Thirty-two new bodies read, all fetched at 200 with the same generic client string: Adlam script, Balaibalan, Tărtăria
+tablets, Dispilio Tablet, Zaum, Lettrism, Hypergraphy, The Adventure of the Dancing Men, The Gold-Bug, Kryptos,
+Dorabella cipher, Beale ciphers, Blissymbols, Isotype (picture language), Concrete poetry, Lipogram, Ojibwe writing
+systems, Aztec writing, Maya script, Isthmian script, Ol Chiki script, Osmanya script, Warang Citi, Sorang Sompeng
+script, Bassa Vah alphabet, Vithkuqi script, Mixtec writing, Kensington Runestone, Kaddare script, Gadabuursi/Borama
+script, Medefaidrin, and Xu Bing's "The Destiny of the First Art Rocket" (April 2021), which the xubing.com Artist's
+Writings index carries in full.
+
+Refusals and dead routes in this sitting: `en.wikipedia.org/wiki/Book_from_the_Ground` 404 again (and the Chinese
+`地书` article is about water calligraphy on pavement, so it was dropped unread); `programmatology.com/pdfs/
+cayleyWritingUnderSky.pdf` 404; `en.wikipedia.org/wiki/Pseudo-script` confirmed to have no article; three
+`xubing.com/en/database/bookdetails/` pages served navigation only and were not read.
+
+Files: 35 HTML pages saved and converted under `generated/gather_2261/pages/` (plus the three empty navigation
+copies); scratch total is about 40 MiB, well under the 1 GiB cleanup trigger, so nothing was deleted.

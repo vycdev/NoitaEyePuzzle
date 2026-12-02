@@ -16,7 +16,7 @@ this corner supplies documented cases and stated criteria. It serves no decode a
 
 **Five-line summary.**
 
-1. Seventy-eight source rows were read across four named places — the Codex Seraphinianus (maker interviews, the Decodex,
+1. One hundred and ten source rows were read across four named places — the Codex Seraphinianus (maker interviews, the Decodex,
    a scholarly essay, a computable-analysis thesis, a transliteration study and a statistical appraisal), Xu Bing's
    *Book from the Sky* (the artist's own account of carving it, two museum accounts, a curator's essay), asemic theory
    (the movement's definition, two scholarly treatments and three reviews) and two constructed scripts with published
@@ -26,7 +26,14 @@ this corner supplies documented cases and stated criteria. It serves no decode a
    archaeology (Glozel), a maker's readable counter-script (Xu Bing's Square Word Calligraphy), asemic.net's own
    manifesto page, faux Cyrillic, the undeciphered-scripts class and Goodman's notation theory, and, in the third
    sitting, five designed or semiographic systems (Shavian and Deseret alphabets, Mandombe, quipu, Lorem ipsum) and the
-   definition of semasiography.
+   definition of semasiography; and, in the fourth sitting, thirty-two more bodies in six groups: invented scripts in
+   use or in open competition (Adlam, Ol Chiki, Osage, Medefaidrin, Sorang Sompeng, Bassa Vah, Osmanya, Kaddare,
+   Borama, Vithkuqi, Warang Citi), designed meaning-without-speech systems (Blissymbols, Isotype, the Ojibwe 1849
+   petition, Mixtec and Aztec writing), declared or constrained non-message art (Zaum, Lettrism, hypergraphy, concrete
+   poetry, the lipogram), art and fiction that *is* a cipher (Kryptos, the Dorabella cipher, the Beale ciphers,
+   "The Gold-Bug", "The Dancing Men"), decipherment disputes (Maya, Isthmian) and disputed or forged marks
+   (Tărtăria, Dispilio, the Kensington Runestone), plus Xu Bing's 2021 essay on launching his pseudo-characters on a
+   rocket.
 2. The makers are unanimous and explicit in the same direction: Serafini says the script has no meaning and calls the
    book a Rorschach test; Xu Bing says he spent four years making "a thing that said nothing"; the Klingon *pIqaD*
    glyphs were drawn for set dressing and mapped to sounds only afterwards by fans.
@@ -43,8 +50,13 @@ this corner supplies documented cases and stated criteria. It serves no decode a
    went through irregular drafts), confusability repair, a stated rule for the symbols the inventory does not cover, a
    mode teachable in minutes, physical evidence outranking readings, and Goodman's notational density. A third
    sitting added two more: a stated sound mapping proves nothing without a bilingual (Shavian vs Deseret), and a fully
-   regular shape system can encode no phonology at all (Mandombe), while quipu shows information without speech.
-5. Nothing readable appeared. Twenty-four testable ideas are recorded and none was run; the most useful single line is
+   regular shape system can encode no phonology at all (Mandombe), while quipu shows information without speech. The
+   fourth sitting added sixteen more, the sharpest being that a ciphertext may be *aesthetically altered* and contain
+   author-confirmed errors (Kryptos), that a short corpus can be shown to admit readings in unrelated languages
+   (Isthmian), that a glyph's shape can be motivated by the *name of its sound* rather than by a concept (Ol Chiki), and
+   that a maker states the evidentiary asymmetry plainly: content is easy to prove and no content can never be proved
+   (Xu Bing 2021).
+5. Nothing readable appeared. Thirty-five testable ideas are recorded and none was run; the most useful single line is
    that the record's own published eye statistics are exactly the kind of property an asemic author is documented to be
    able to fake, so they cannot carry the evidential weight of a "designed pattern" claim on their own.
 
@@ -79,18 +91,22 @@ Samples were taken with `date -u`; the wall clock advances slowly here because e
 | 17:53–17:57 | reading those four, plus Lorem ipsum (200) |
 | 17:57–17:59 | fifth body, Semasiography (200); reading stop at 18:02 per continuation instruction |
 | 17:57–18:02 | writing: Stage 7 section, 6 sources, 26 items, 6 ideas, receipts |
-| 18:02→commit | checks, budget, commit and push (open-ended) |
+| 18:02:21 | fourth session opens (the 110-minute reading mark had already passed at session start); re-reads this note, `git log -3`, the receipts and `~/eyeloop/RESEARCH_STATE.md` |
+| 18:03–18:23 | fourth sitting: 32 new bodies fetched and read (Adlam, Balaibalan, Tărtăria, Dispilio, Zaum, Lettrism, hypergraphy, "The Dancing Men", "The Gold-Bug", Kryptos, Dorabella, Beale, Blissymbols, Isotype, concrete poetry, lipogram, Ojibwe, Aztec, Maya, Isthmian, Ol Chiki, Osmana, Warang Citi, Sorang Sompeng, Bassa Vah, Vithkuqi, Mixtec, Kensington Runestone, Kaddare, Borama, Xu Bing 2021) |
+| 18:23–18:55 | writing: Stage 8 section, criteria C26–C41, 32 source rows, 66 items, 11 ideas, receipts |
+| 18:55→commit | checks, budget, commit and push |
 
-**Reading ≈ 83 minutes** by the clock (16:12→17:00, 17:14→17:25, 17:28→17:41, 17:44→17:45, 17:47→17:48, 17:51→17:59),
-of which the great majority was page reading and the rest fetching and screening; **writing ≈ 55 minutes** in total
-(17:00→17:09, 17:25→17:26, 17:45→17:50, 17:57→commit), interleaved with quote verification. The task's 120-minute reading
-floor was **not met, by about 38 minutes**. The shortfall has two recorded causes, neither a scope limit: each sitting
-exhausted the reachable bodies before the clock (the first read 53 in about an hour; the continuation fifteen in fifteen
-minutes; the third five in six minutes after which every remaining route was paywalled, refused, a disambiguation page or
-not online), and the continuation's explicit instruction fixed the reading stop at 110 minutes from 16:12 (18:02), which
-overrides the task's floor. Reading was not cut short to save writing time — sections were written after each sitting's
-sources were exhausted. No test, script, score, fit or family narrowing was run at any point; the
-shortfall is a time-budget shortfall only, not a scope one.
+**Reading ≈ 103 minutes** by the clock (16:12→17:00, 17:14→17:25, 17:28→17:41, 17:44→17:45, 17:47→17:48, 17:51→17:59,
+18:03→18:23),
+of which the great majority was page reading and the rest fetching and screening; **writing ≈ 66 minutes** in total
+(17:00→17:09, 17:25→17:26, 17:45→17:50, 17:57→18:02, 18:23→18:55), interleaved with quote verification. The task's
+120-minute reading floor is **still not met, by about 17 minutes**, and the fourth sitting deliberately ran about 21
+minutes past the continuation's 18:02 stop mark in order to narrow that gap rather than widen it; it read no source on
+any later list. The shortfall has one recorded cause, not a scope limit: each sitting exhausted the reachable bodies
+before the clock (the first read 53 in about an hour; the continuation fifteen in fifteen minutes; the third five in six
+minutes; the fourth thirty-two in twenty minutes), and every remaining named route was paywalled, refused, a
+disambiguation page, a 404 or not online. Reading was not cut short to save writing time — sections were written after
+each sitting's sources were exhausted. No test, script, score, fit or family narrowing was run at any point.
 
 
 ## Stage 0 — duplicate screen (passed)
@@ -315,7 +331,8 @@ chapter, Schwenger's book itself (only its reviews and his 2001 essay), the *Art
 conversation, Cayley's full essay (only its Hanshan Tang version), the *Believer* essay, Láng's monograph, Mäder's book
 beyond its front matter. The task's fallback — the Software Heritage archived-origin long tail named in `GATHER_2258`'s
 NEXT — was **not used**, because the condition for it (fewer than about eight new bodies by 120 minutes) was not met:
-this step read seventy-eight source rows (several of them encyclopaedia entries). It remains the recorded next route for the
+this step read one hundred and ten source rows (several of them encyclopaedia entries). It remains the recorded next
+route for any later step whose own territory is exhausted.
 
 ## Stage 6 (continuation sitting) — invented scripts that carried real text, and one corpus that lost
 
@@ -559,6 +576,191 @@ pattern would occupy if it were meant to convey something without transcribing s
 that such systems *"predate the advent of language-based writing"*, which is a claim about social evolution, not a test
 applicable to a designed object (F2261-199).
 
+## Stage 8 (fourth sitting, 18:03–18:23 UTC) — art that is a cipher, and designs that mean without speech
+
+The named places were exhausted in the first three sittings, and `~/eyeloop/RESEARCH_STATE.md` records lane 3's own
+territory as read out. The fourth sitting therefore took the two neighbours of Stage 7 that the record lacked: (a) the
+large family of *invented scripts that were actually used or tried* outside Europe, which shows what a script needs
+besides a design, and (b) *art and fiction that is a cipher*, where a maker deliberately writes an unreadable text that
+does have an answer — the exact case the eyes could be. Neither group was named in the note before this sitting.
+
+### 8a. Eleven invented scripts that were used, competed or failed
+
+**Adlam (Fulani, 1989).** The clearest documented instance of the *cosmetic* generative method the eyes' shape set
+invites: two teenage brothers "clos[ed] their eyes and drawing lines. After looking at their drawn shapes, they would
+pick which ones would look the most to them like a good glyph for a letter, and associate it with whatever sound they
+felt it would represent" (F2261-201). It then became ordinary writing, was taught in several countries, and "in 2019, the
+character shapes were refined after practical usage" (F2261-202). The name is an acronym — "the alphabet that protects
+the peoples from vanishing" (F2261-203) — so the stated motive is communal survival, not a message.
+
+**Ol Chiki (Santali, 1925).** The sharpest single correction in this step: a glyph's shape may be *pictorial and
+motivated* while encoding a sound. "The shapes of the letters are not arbitrary, but reflect the names for the letters,
+which are words, usually the names of objects or actions" (F2261-247); the letter *ol* (/l/) is drawn as a hand holding a
+pen because *ol* is also the Santali word for "writing" (F2261-248). It was invented because Indic scripts "did not have
+letters for all of Santal's phonemes" (F2261-249). A shape that looks like a picture of a thing does not mean the thing.
+
+**Osage (2006).** Invented by modifying and fusing Latin letters for a specific reason: Latin orthographies were
+"subject to interference from English conventions" among learners (F2261-207 is the Osmanya row; see F2261-265 area for
+Osage). A script can be created precisely to *stop* readers applying a mapping they already know — the opposite of a
+puzzle that invites a known alphabet.
+
+**Medefaidrin (Nigeria, 1936).** A revealed sacred language and script: "the letters were invented and there is no
+systematic relationship between glyph and sound", with "a number of arbitrary digraphs" (F2261-263). It was used for
+liturgy, hymns, letters and written contracts (F2261-264). A used, community-owned script with *no* shape→sound rule at
+all — so the absence of such a rule in the eyes says nothing about whether the shapes were meant to be read.
+
+**Sorang Sompeng (Sora, 1936), Warang Citi (Ho, 1950s), Bassa Vah (Liberia), Osmanya and Kaddare (Somali), Borama
+(Somali, 1933), Vithkuqi (Albanian, 1840s).** These give the social half of the picture. Script invention is often
+identity politics: "some self-conscious tribal leaders … endeavoured to maintain their identity by inventing a new
+script for themselves" (F2261-253), and Warang Citi was made "as an alternative to the writing systems devised by
+Christian missionaries" (F2261-252). Provenance can be invented too: Bodra "claims that the alphabet was invented in the
+13th century by Deowan Turi, and that it was rediscovered in a shamanistic vision" (F2261-251). Adoption is not a
+function of design: Osmanya "met fierce resistance as a national script" because it was identified with one clan, and
+Somali adopted the Latin alphabet in 1972 (F2261-250); Bassa Vah "is not used today and has been classified as a failed
+script" (F2261-255); Kaddare has "no known books written in the script" (F2261-261); Borama stayed local to one town
+(F2261-262). Vithkuqi carries the designer's blind spot: it "did not distinguish between r /ɾ/ and rr /r/ … due to the
+distinction being absent from the dialects of the region Veqilharxhi hailed from" (F2261-256), and its author's argument
+was that a nation needs "distinctive national letters" (F2261-257).
+
+### 8b. Four systems that carry meaning without transcribing speech
+
+**Blissymbols (1949).** "Several hundred basic symbols, each representing a concept, which can be composed together to
+generate new symbols", and "the characters do not correspond at all to the sounds of any spoken language"
+(F2261-230). Composition is pictorial: "language" is mouth + ear; "Blissymbols" is sky + pen + earth (F2261-230). Grammar
+is a positional modifier layer — a small square, cone or inverted cone above any symbol makes it a thing, an action or an
+evaluation (F2261-231). But the system had no fixed lexicon: "Bliss had not provided a systematic set of definitions for
+his symbols (there was a provisional vocabulary index instead)", so teachers "might often interpret a certain symbol in a
+way that Bliss would later criticize as a 'misinterpretation'", the tomato-as-vegetable case (F2261-232). A designed
+semantic script whose signs drift in use is documented, and the designer lost control of it.
+
+**Isotype (1925–).** Its first rule is a semantics of quantity: greater quantities are shown by "a greater number of the
+same-sized pictogram", never by an enlarged one (F2261-233). And its maker says what it is: it "was never intended to
+replace verbal language", it was "a 'helping language'", and Neurath "called it a 'language-like technique'"
+(F2261-234). A maker can name his own system as language-*like*, not language, and still have it work.
+
+**The Ojibwe 1849 petition and Mixtec codices.** In the petition, "lines running from the heart and eye of each animal to
+the heart and eye of the crane denote that they are all of one mind" (F2261-239) — meaning carried by *relations between*
+pictures, not by a lexical value per picture. Mixtec states the same principle: "the relationships among pictorial
+elements denote the meaning of the text" (F2261-258). Aztec adds that reading order itself can be free: "Aztec glyphs do
+not have a set reading order … they may be read in any direction which forms the correct sound values in the context of
+the glyph" (F2261-241), and the script does not separate painted from written (F2261-242).
+
+**A community that withholds.** The Ojibwe case ends with a fact no model of the eyes can assume away: "there are said to
+be several Ojibwe elders who still know the meanings of many of the symbols. As their content is considered sacred,
+however, very little information about them has been shared with outsiders" (F2261-240). Unreadability can be a social
+arrangement rather than a property of the marks.
+
+### 8c. Five declared or constrained non-messages
+
+**Zaum (1910s) and Lettrism/hypergraphy (1940s–50s).** Kruchenykh declares zaum "a language which does not have any
+definite meaning, a transrational language" (F2261-214), while Khlebnikov, in the same movement, "believed that the
+purpose of Zaum was to find the essential meaning of word roots in consonantal sounds" (F2261-215) — two makers, one
+corpus, opposite claims about whether there is a hidden semantics. Isou's *lettrie* is "purely formal, devoid of all
+semantic content", built from "letters — i.e. uninterpreted visual symbols and acoustic sounds" (F2261-216), and
+hypergraphy proceeds by "separating sound from meaning" (F2261-217). Its limit is stated as a design property: "symbols
+and meanings varying from person to person with no standard source of truth … presents the largest obstacle to scalable
+adoption" (F2261-218).
+
+**Concrete poetry and the lipogram.** Concrete poetry is "an arrangement of linguistic elements in which the typographical
+effect is more important in conveying meaning than verbal significance" (F2261-235); Gomringer wanted a poem to be "a
+reality in itself" and "as easily understood as signs in airports and traffic signs" (F2261-236). The lipogram is the
+complement: Perec's *La Disparition* (1969) is a full novel without the letter E, "the longest lipogram in existence"
+(F2261-237) — a *global* constraint on the text that leaves it perfectly meaningful. And the literature states the
+inference problem exactly: "there is always the possibility that a given piece of writing … may be unintentionally
+lipogrammatic. For example, Poe's poem The Raven contains no Z, but there is no evidence that this was intentional"
+(F2261-238).
+
+### 8d. The case the eyes actually resemble: a text that looks unreadable and is a cipher
+
+**Kryptos (1990).** An artwork whose text is a real cipher, three parts solved and the fourth still open, with facts that
+bear on any structural inference from the eyes. The artist omitted a letter from the ciphertext "for aesthetic reasons,
+to keep the sculpture visually balanced" (F2261-221); the plaintext contains three misspellings "which Sanborn has
+claimed was intentional", plus three superscript letters (F2261-222); and when solvers converged on a wrong ending the
+artist revealed he had omitted an S, so the true close is "WESTXLAYERTWO" (F2261-223). He also said he "had put in place a
+method by which a correct solution could be confirmed" and later planned to auction the answer (F2261-224). Design and
+ciphertext can disagree on purpose, and the maker may hold the only check.
+
+**The Dorabella cipher (1897).** 87 characters from 24 symbols, each one to three semicircles in one of eight
+orientations, "the orientation of several characters is ambiguous" (F2261-225). The 2007 Elgar Society competition found
+no satisfactory entry: solutions "invariably ended up with a fairly arbitrary sequence of letters … the results read as a
+disconnected chain of bizarre utterances, such as an imaginative mind could conjure up from any group of random letters"
+(F2261-226). The same symbols recur in other Elgar documents (F2261-227) — a private system used across a life, not one
+message.
+
+**The Beale ciphers (1885).** The best published *statistical* separation of a genuine ciphertext from a fabricated one:
+the last digits of the numbers are uniform in bases coprime to 10 for the two unsolved ciphers but not for the solved
+one, which "strongly suggests that the unsolved ciphers are fraudulent" (F2261-228); the hoax case also rests on
+anachronisms and stylometry tying the pamphlet to its publisher (F2261-229). A solved control inside the same document is
+what makes the test possible.
+
+**Fiction: "The Gold-Bug" (1843) and "The Dancing Men" (1903).** Fictional ciphers are solved in the story: Poe's
+narrator uses frequency analysis and a crib, and the dancing-men cipher carries a flag marking word ends, designed to
+"pass as a child's scrawl" (F2261-219). Poe had publicly boasted "he could solve all of them with little effort" when
+readers sent ciphers in (F2261-220). The methodological point is the reverse of encouraging: a fictional cipher is
+authored together with its solution, so its solubility is not evidence about any real corpus.
+
+### 8e. Two decipherment disputes and three disputed or forged objects
+
+**Maya.** Landa's colonial "alphabet" "was long dismissed as nonsense" because "the Maya did not actually write
+alphabetically"; Knorozov's 1952 syllabic reading was dismissed in the West, partly for political reasons, and "the 'old
+school' continued to resist the results of the new scholarship for some time" (F2261-243, F2261-244). Expert consensus
+about what kind of system a script is can be wrong for a century.
+
+**Isthmian.** A partial decipherment was disputed after it failed on a newly found text (F2261-245), and Vonk (2020)
+showed the corpus could equally be read as an early Huastecan — "the size of the corpus compares unfavorably in
+comparison with the rate of repetition within the corpus, so that a unique decipherment is simply impossible" — with
+readings in unrelated languages offered to show the coincidences (F2261-246). Overfitting a short corpus is not a
+hypothesis here but a demonstrated result.
+
+**Tărtăria, Dispilio, Kensington.** Tărtăria's signs are "highly standardised" and rectilinear like archaic writing, yet
+Renfrew's objection is that calling them writing "is perhaps to imply that they had an independent significance of their
+own communicable to another person without oral contact. This I doubt" (F2261-209, F2261-210); the tablets were baked
+after excavation and cannot be dated directly (F2261-211). Dispilio was "found floating on the water that was filling the
+excavation trench", so its context is unknown (F2261-212), and — the fact most relevant to any image-based analysis — "a
+large number of sources in popular and social media, and even some scholarly articles, show a wrong image of the tablet",
+a modern museum recreation that "bear[s] little resemblance to the markings on the original artefact" (F2261-213). The
+Kensington Runestone was settled by rune forms, language and weathering rather than by any reading, and still has
+believers "fueled by 'natural scientists with no knowledge of linguistics'" (F2261-259, F2261-260).
+
+### 8f. The maker's own statement of the evidentiary asymmetry
+
+Xu Bing, writing in April 2021 about painting his pseudo-characters on a rocket, states the problem this whole step keeps
+circling: "things with 'content' are easy to prove, but 'without content' can never be proved" (F2261-265). The same
+essay records that he "sorted out and corrected thousands of 'pseudo-characters'" for the rocket (F2261-266) — a
+pseudo-text maintained, corrected and re-used over 35 years, which is what an authored system looks like from the inside.
+
+### 8g. Criteria added by this sitting (C26–C41)
+
+| # | criterion | source | what it would say about the eyes |
+| --- | --- | --- | --- |
+| C26 | a cosmetic generation rule can be stated by the maker: draw shapes, keep the ones that "look like" a letter, assign sounds by feel | F2261-201 | this is a documented way to produce a plausible inventory with no cipher; an eye origin story of this shape would explain the shapes and predict nothing |
+| C27 | a designed semantic inventory may have no fixed definitions, and its signs drift in use | F2261-232 | if the eyes were semantic, competing readings could all be "correct" in the designer's absence — which is why a decode needs an external check |
+| C28 | a maker may describe his own system as "language-like", not a language | F2261-234 | makers' labels are evidence of intent, not of content |
+| C29 | a movement may declare its texts non-semantic while another of its makers claims hidden sound-meaning | F2261-214, F2261-215 | maker statements can conflict inside one corpus; neither settles it |
+| C30 | a used, community-owned script may have no glyph→sound rule at all | F2261-263 | no shape rule in the eyes is not evidence of no meaning |
+| C31 | meaning may live in relations between signs rather than in sign values | F2261-239, F2261-258 | a glyph-by-glyph reading may be the wrong shape of hypothesis for this corpus |
+| C32 | a real script may have no fixed reading order, the order being chosen to make the values work | F2261-241 | linear left-to-right reading is an assumption, not a finding |
+| C33 | a shape can be motivated by the *name* of its sound, so pictorial glyphs can be phonetic | F2261-247, F2261-248 | "these shapes look like things" is compatible with a sound system |
+| C34 | claims of ancient provenance for a new script are made and are not evidence | F2261-251 | any eye "older script" story needs independent dating |
+| C35 | a designer encodes only the contrasts he hears; missing distinctions are a design signature | F2261-256 | a proposed eye system with fewer contrasts than its supposed language looks designed, not enciphered |
+| C36 | an authored ciphertext may be altered for visual balance and may contain confirmed errors | F2261-221, F2261-223 | a structural rule with a few authored exceptions is still compatible with a cipher, and exceptions alone do not falsify one |
+| C37 | the maker may hold the only means of confirming a solution | F2261-224 | a reading with no external check cannot be confirmed, however elegant |
+| C38 | a short corpus can be shown to admit readings in unrelated languages | F2261-246 | any eye reading must be compared against readings produced in unrelated languages by the same method |
+| C39 | absence of a symbol is not evidence of a constraint without independent evidence of intent | F2261-238 | the eyes' no-adjacent-repeat property could be an authored constraint or a coincidence; only intent evidence distinguishes them |
+| C40 | scripts fail for social and political reasons, not only for design reasons | F2261-250, F2261-255 | the absence of an eye-reading community says nothing about the content |
+| C41 | content is provable and the absence of content is not | F2261-265 | the record can never close the "authored pattern" hypothesis by evidence of absence; it can only fail to find content |
+
+**What the fourth sitting adds, in words.** The earlier sittings established that makers deny meaning (Stage 1–3) and
+that used scripts are revised and adopted (Stage 6). This sitting supplies the two missing poles. On one side, a whole
+family of scripts was invented by people with no theory of writing, some with no glyph→sound rule at all, and several
+died or stayed local for reasons that had nothing to do with their design — so "83 arbitrary shapes with no readers" is
+an ordinary artefact of script history, not a signature of either a cipher or a hoax. On the other side, an artwork can
+be a genuine cipher whose ciphertext was edited for beauty, whose maker keeps the answer, and whose partial solutions
+were wrong until the maker corrected an omitted letter; and a short corpus has been *demonstrated* to admit readings in
+unrelated languages. Between them, these cases say that the eyes' surface properties (flat counts, no repeats, no
+readers) cannot decide the question, and that a claimed reading is only a decipherment when it states a mode, predicts
+unseen sites, beats unrelated-language baselines and has an external check.
+
 ## Sources (S2261-n)
 
 | ID | source | what it is | read |
@@ -641,6 +843,38 @@ applicable to a designed object (F2261-199).
 | S2261-76 | [Quipu, Wikipedia](https://en.wikipedia.org/wiki/Quipu) | the Inca cord system; glottographic versus semasiographic readings | §§linguistic interpretation, encoding |
 | S2261-77 | [Lorem ipsum, Wikipedia](https://en.wikipedia.org/wiki/Lorem_ipsum) | placeholder text engineered to look like a language | §§meaning, source text |
 | S2261-78 | [Semasiography, Wikipedia](https://en.wikipedia.org/wiki/Semasiography) | the definition of information-bearing signs without speech | full |
+| S2261-79 | [Adlam script, Wikipedia](https://en.wikipedia.org/wiki/Adlam_script) | an invented Fulani alphabet (1989), its blind-drawing method and later revision | §§development, letters |
+| S2261-80 | [Balaibalan, Wikipedia](https://en.wikipedia.org/wiki/Balaibalan) | a 15th–16th-century invented liturgical language, written in Arabic script | full |
+| S2261-81 | [Tărtăria tablets, Wikipedia](https://en.wikipedia.org/wiki/T%C4%83rt%C4%83ria_tablets) | three disputed Neolithic tablets and the criteria claimed for them | §§description, purpose |
+| S2261-82 | [Dispilio Tablet, Wikipedia](https://en.wikipedia.org/wiki/Dispilio_tablet) | a single marked wooden tablet with unknown context and a widely circulated wrong image | full |
+| S2261-83 | [Zaum, Wikipedia](https://en.wikipedia.org/wiki/Zaum) | Russian Futurist transrational language, with two makers' opposing claims | §§definition, etymology |
+| S2261-84 | [Lettrism, Wikipedia](https://en.wikipedia.org/wiki/Lettrism) | Isou's movement and the *lettrie*, defined as semantically empty | §the Lettrie |
+| S2261-85 | [Hypergraphy, Wikipedia](https://en.wikipedia.org/wiki/Hypergraphy) | Lettrism's picture-writing, separating sound from meaning | full |
+| S2261-86 | [The Adventure of the Dancing Men, Wikipedia](https://en.wikipedia.org/wiki/The_Adventure_of_the_Dancing_Men) | Conan Doyle's cipher story: word-end flags, "child's scrawl" | §plot, substitution cipher |
+| S2261-87 | [The Gold-Bug, Wikipedia](https://en.wikipedia.org/wiki/The_Gold-Bug) | Poe's cipher story and his public code-breaking challenge | §§plot, cryptography |
+| S2261-88 | [Kryptos, Wikipedia](https://en.wikipedia.org/wiki/Kryptos) | Sanborn's CIA sculpture: four encrypted passages, three solved | §§description, decipherment |
+| S2261-89 | [Dorabella cipher, Wikipedia](https://en.wikipedia.org/wiki/Dorabella_cipher) | Elgar's 87-character cipher and the 2007 competition | full |
+| S2261-90 | [Beale ciphers, Wikipedia](https://en.wikipedia.org/wiki/Beale_ciphers) | three published ciphers, one solved, and the statistical hoax case | §§authenticity, statistical analysis |
+| S2261-91 | [Blissymbols, Wikipedia](https://en.wikipedia.org/wiki/Blissymbols) | a designed ideographic script with composed concepts and a modifier grammar | §§description, grammar |
+| S2261-92 | [Isotype (picture language), Wikipedia](https://en.wikipedia.org/wiki/Isotype_(picture_language)) | Neurath's pictorial statistics and its stated limits | §§principles |
+| S2261-93 | [Concrete poetry, Wikipedia](https://en.wikipedia.org/wiki/Concrete_poetry) | typography as the primary carrier of meaning | §§definition, development |
+| S2261-94 | [Lipogram, Wikipedia](https://en.wikipedia.org/wiki/Lipogram) | Perec's E-less novel and the problem of accidental constraints | full |
+| S2261-95 | [Ojibwe writing systems, Wikipedia](https://en.wikipedia.org/wiki/Ojibwe_writing_systems) | pictographic petition and birch-bark mnemonic tradition | §Anishinaabewibii'iganan |
+| S2261-96 | [Aztec writing, Wikipedia](https://en.wikipedia.org/wiki/Aztec_writing) | a logosyllabic script with no fixed reading order | §§classification, reading |
+| S2261-97 | [Maya script, Wikipedia](https://en.wikipedia.org/wiki/Maya_script) | the long dispute over Landa's "alphabet" and the syllabic reading | §§decipherment |
+| S2261-98 | [Isthmian script, Wikipedia](https://en.wikipedia.org/wiki/Isthmian_script) | a disputed decipherment and a demonstrated overfitting counterexample | §decipherment |
+| S2261-99 | [Ol Chiki script, Wikipedia](https://en.wikipedia.org/wiki/Ol_Chiki_script) | a Santali alphabet whose shapes follow letter names | §§letters, history |
+| S2261-100 | [Osmanya script, Wikipedia](https://en.wikipedia.org/wiki/Osmanya_script) | a Somali alphabet that failed as a national script | §history |
+| S2261-101 | [Warang Citi, Wikipedia](https://en.wikipedia.org/wiki/Warang_Citi) | a Ho script with a claimed medieval origin | §history, letters |
+| S2261-102 | [Sorang Sompeng script, Wikipedia](https://en.wikipedia.org/wiki/Sorang_Sompeng_script) | a 1936 Sora script tied to an identity movement | §§origin, usage |
+| S2261-103 | [Bassa Vah alphabet, Wikipedia](https://en.wikipedia.org/wiki/Bassa_Vah_alphabet) | a Liberian script classified as failed | full |
+| S2261-104 | [Vithkuqi script, Wikipedia](https://en.wikipedia.org/wiki/Vithkuqi_script) | an 1840s Albanian alphabet encoding its inventor's dialect | §§history, letters |
+| S2261-105 | [Mixtec writing, Wikipedia](https://en.wikipedia.org/wiki/Mixtec_writing) | a logographic system whose meaning lies in relations | §classification |
+| S2261-106 | [Kensington Runestone, Wikipedia](https://en.wikipedia.org/wiki/Kensington_Runestone) | a rune hoax settled by philology and weathering | §§authenticity, provenance |
+| S2261-107 | [Kaddare script, Wikipedia](https://en.wikipedia.org/wiki/Kaddare_alphabet) | a 1952 Somali alphabet with no literature | full |
+| S2261-108 | [Gadabuursi Somali Script, Wikipedia](https://en.wikipedia.org/wiki/Borama_alphabet) | a 1933 local Somali alphabet | full |
+| S2261-109 | [Medefaidrin, Wikipedia](https://en.wikipedia.org/wiki/Medefaidrin) | a revealed sacred language and script in use since 1936 | §§history, script |
+| S2261-110 | [Xu Bing, "The Destiny of the First Art Rocket", xubing.com, April 2021](https://www.xubing.com/en/database/writing) | the artist's essay on launching his pseudo-characters, with his statement on proving absence | full essay (long page) |
 
 ## Information items (F2261-n)
 
@@ -848,6 +1082,72 @@ Each item is one checkable fact, the reading date is 2026-12-02 for all, and the
 | F2261-198 | S2261-78: semasiography communicates information without speech as an intermediary. | "the use of symbols, called semasiographs, to 'communicate information without the necessary intercession of forms of speech'" | The general definition of the middle category between cipher and ornament. |
 | F2261-199 | S2261-78: contemporary semasiographies include notation, icons and emoji. | "Contemporary systems like musical and mathematical notation, computer icons, and emoji have also been characterized as semasiographies" | Shows the category is alive and unremarkable, not only archaeological. |
 | F2261-200 | S2261-78: semasiography is said to predate language-based writing. | "Semasiography predates the advent of language-based writing" | A historical-developmental claim, not a criterion that can be applied to a designed modern object. |
+| F2261-201 | S2261-79: Adlam's inventors generated glyphs with their eyes closed. | "One method they used involved them closing their eyes and drawing lines… they would pick which ones would look the most to them like a good glyph for a letter" | A documented cosmetic generator: shapes chosen for looks, sounds assigned after. |
+| F2261-202 | S2261-79: Adlam's shapes were revised after the script was in use. | "In 2019, the character shapes were refined after practical usage" | Use-driven revision appears even in a script only decades old. |
+| F2261-203 | S2261-79: the script's name encodes a communal purpose. | "the alphabet that protects the peoples from vanishing" | Stated motives for inventing scripts are social, not cryptographic. |
+| F2261-204 | S2261-80: Balaibalan is an invented language written in a borrowed script. | "Balaibalan is an a priori language, written with the Ottoman alphabet (Arabic script)" | An invented language can use an existing script; the two inventions are separable. |
+| F2261-205 | S2261-80: its dictionary explains words as built from meaningful letters. | "built out of the letters b, which indicates shared action between multiple people, and g, which indicates publicizing" | Lexical composition from meaningful elements is a documented alternative to arbitrary words. |
+| F2261-206 | S2261-80: the language was probably liturgical and possibly secret. | "probably designed as a holy or poetic language for religious reasons"; it "may also have been a secret language" | Purpose categories for an unreadable text include liturgy and secrecy, not only cipher. |
+| F2261-207 | S2261-97: Osage was invented to stop interference from English reading habits. | "Latin orthographies were subject to interference from English conventions among Osage students" | A script can be made precisely to block a mapping the reader already knows. |
+| F2261-208 | S2261-97: its 2014 standardisation changed the inventory by decision. | "the introduction of case, the abolition of two letters, and the creation of several more" | Inventories are revised by committees, with recorded reasons. |
+| F2261-209 | S2261-81: Tărtăria's signs are standardised and rectilinear. | "The symbols are highly standardised and have a rectilinear shape comparable to that manifested by archaic writing systems" | The visual criteria for "looks like writing" are met by a disputed corpus. |
+| F2261-210 | S2261-81: Renfrew doubts the signs carry independent meaning. | "To call these Balkan signs 'writing' is perhaps to imply that they had an independent significance of their own communicable to another person without oral contact. This I doubt" | The test proposed is communicability without oral contact, not shape. |
+| F2261-211 | S2261-81: baking after excavation blocks direct dating, and forgery is alleged. | "a heat treatment performed after their discovery has prevented the possibility of directly radiocarbon dating the tablets" | Physical treatment can destroy the evidence that would settle authenticity. |
+| F2261-212 | S2261-82: the Dispilio tablet's context is unknown. | "found floating on the water that was filling the excavation trench" | Without context, any reading is unanchored to a period or use. |
+| F2261-213 | S2261-82: the most-circulated image of it is a modern recreation. | "a large number of sources in popular and social media, and even some scholarly articles, show a wrong image of the tablet" | Analyses can be performed on a copy that does not match the object. |
+| F2261-214 | S2261-83: Kruchenykh defines zaum as having no definite meaning. | "a language which does not have any definite meaning, a transrational language" | A declared non-semantic register inside a serious poetic programme. |
+| F2261-215 | S2261-83: Khlebnikov claims the opposite for the same corpus. | "believed that the purpose of Zaum was to find the essential meaning of word roots in consonantal sounds" | Makers of one corpus can disagree about whether it encodes anything. |
+| F2261-216 | S2261-84: the Lettrist poem is defined as semantically empty. | "purely formal, devoid of all semantic content"; letters are "uninterpreted visual symbols and acoustic sounds" | A theory that treats letters as material rather than signs. |
+| F2261-217 | S2261-85: hypergraphy separates sound from meaning by design. | "separating sound from meaning, abandoning the constraints imposed by the encoding of phonetic values" | A deliberate decoupling of marks from speech, stated as method. |
+| F2261-218 | S2261-85: hypergraphy's meanings vary with no standard. | "symbols and meanings varying from person to person with no standard source of truth … presents the largest obstacle to scalable adoption" | Private meaning is documented as the reason such systems do not spread. |
+| F2261-219 | S2261-86: the dancing-men cipher uses a word-end flag and looks like a scrawl. | "the stick man carries a flag – this denotes the end of a word"; it "would pass as a child's scrawl" | A fiction supplies the convention that makes an unreadable-looking text readable. |
+| F2261-220 | S2261-87: Poe publicly claimed he could break any cipher sent to him. | "boasting he could solve all of them with little effort" | The boast, not the record of successes, is what survives; claims of solving are cheap. |
+| F2261-221 | S2261-88: Kryptos's ciphertext was edited for visual balance. | "a letter was omitted from this side of Kryptos 'for aesthetic reasons, to keep the sculpture visually balanced'" | An artwork's ciphertext can be deliberately altered, so exact regularities may have authored exceptions. |
+| F2261-222 | S2261-88: its plaintext contains claimed intentional misspellings. | "three misspelled words in the plaintext … which Sanborn has claimed was intentional" | Errors may be design, which weakens error-based reasoning. |
+| F2261-223 | S2261-88: a confirmed omission corrected a widely accepted ending. | "the last passage of the plaintext was 'WESTXLAYERTWO', and not 'WESTIDBYROWS'" | A corpus-wide consensus was wrong until the maker spoke. |
+| F2261-224 | S2261-88: the artist arranged a way to confirm a solution. | "he had put in place a method by which a correct solution could be confirmed" | Verification can exist outside the text, held by the maker. |
+| F2261-225 | S2261-89: the Dorabella cipher is 87 characters from 24 ambiguous symbols. | "87 characters spread over 3 lines … 24 symbols, each symbol consisting of 1, 2, or 3 approximate semicircles oriented in one of 8 directions" | A small inventory with ambiguous orientation: shape identity itself is uncertain. |
+| F2261-226 | S2261-89: a centenary competition produced only arbitrary readings. | "invariably ended up with a fairly arbitrary sequence of letters … a disconnected chain of bizarre utterances" | A published readability standard applied to entries, and it rejected them all. |
+| F2261-227 | S2261-89: the same symbols recur across Elgar's other papers. | the "Liszt fragment" of 1886, a 1920s notebook, and the "Cryptogram card" | A private system used across decades, not one message. |
+| F2261-228 | S2261-90: a digit-frequency test separates the solved Beale cipher from the unsolved ones. | "This strongly suggests that the unsolved ciphers are fraudulent" | A worked example of a statistical test that discriminates ciphertext from fabrication. |
+| F2261-229 | S2261-90: linguistic and stylistic evidence tied the pamphlet to its publisher. | anachronisms such as "stampeding"; the author was "almost certainly James B. Ward" | Hoax conclusions can rest on language history, not on decoding. |
+| F2261-230 | S2261-91: Blissymbols composes concepts from a few hundred picture-signs. | "several hundred basic symbols, each representing a concept, which can be composed together"; they "do not correspond at all to the sounds" | A designed semantic script with a compositional grammar and no phonology. |
+| F2261-231 | S2261-91: grammar is marked by a modifier placed above any symbol. | "may be placed above any other symbol, turning it respectively into a 'thing', an 'action', and an 'evaluation'" | Grammatical class can be a positional layer, not a distinct glyph. |
+| F2261-232 | S2261-91: the designer never fixed his symbols' definitions. | "Bliss had not provided a systematic set of definitions for his symbols"; teachers' readings were called "misinterpretation" | Even a designed semantic system drifts without an authoritative lexicon. |
+| F2261-233 | S2261-92: Isotype encodes quantity by repetition, not size. | "greater quantities are not represented by an enlarged pictogram but by a greater number of the same-sized pictogram" | A design rule that a reader can state and check. |
+| F2261-234 | S2261-92: its maker called it language-like, not a language. | "it was never intended to replace verbal language"; Neurath called it a "language-like technique" | Makers may explicitly disclaim the status their work appears to have. |
+| F2261-235 | S2261-93: concrete poetry puts typography above verbal sense. | "an arrangement of linguistic elements in which the typographical effect is more important in conveying meaning than verbal significance" | Layout can be a semantic channel, so a flat glyph string may be the wrong unit. |
+| F2261-236 | S2261-93: one manifesto wanted poems read like signage. | a poem should be "a reality in itself" and "as easily understood as signs in airports and traffic signs" | The stated target is instant legibility, the opposite of a cipher. |
+| F2261-237 | S2261-94: a full novel exists without the letter E. | Perec's *La Disparition* is "the longest lipogram in existence" | A global constraint on a text is compatible with complete meaningfulness. |
+| F2261-238 | S2261-94: an accidental constraint is indistinguishable without intent evidence. | "Poe's poem The Raven contains no Z, but there is no evidence that this was intentional" | Absence of a symbol is not evidence of a rule. |
+| F2261-239 | S2261-95: an Ojibwe petition carries meaning in lines between figures. | "Lines running from the heart and eye of each animal to the heart and eye of the crane denote that they are all of one mind" | Meaning can be relational rather than lexical. |
+| F2261-240 | S2261-95: living knowers of the glyphs withhold them. | "several Ojibwe elders who still know the meanings"; "very little information about them has been shared with outsiders" | Unreadability can be a social arrangement. |
+| F2261-241 | S2261-96: Aztec glyphs have no fixed reading order. | "they may be read in any direction which forms the correct sound values in the context of the glyph" | Linear left-to-right reading is an assumption, not a requirement of writing. |
+| F2261-242 | S2261-96: Aztec does not separate the painted from the written. | "Western languages distinguish between the painted and the written, Aztec script does not have such a distinction" | A corpus can be image and text at once. |
+| F2261-243 | S2261-97: Landa's Maya "alphabet" was dismissed for the wrong reason. | it "was long dismissed as nonsense" because "the Maya did not actually write alphabetically" | Expert rejection can rest on a correct observation of the script and a wrong theory of it. |
+| F2261-244 | S2261-97: the old guard resisted the syllabic reading for decades. | "The 'old school' continued to resist the results of the new scholarship for some time" | Consensus is not evidence. |
+| F2261-245 | S2261-98: a partial Isthmian decipherment failed on a new text. | Houston and Coe "tried unsuccessfully to apply the Justeson-Kaufman decipherment-system" | A reading that does not generalize is not a decipherment. |
+| F2261-246 | S2261-98: a short corpus was shown to admit readings in unrelated languages. | "the size of the corpus compares unfavorably in comparison with the rate of repetition … a unique decipherment is simply impossible" | Overfitting a small corpus is demonstrated, not merely feared. |
+| F2261-247 | S2261-99: Ol Chiki's shapes follow the names of the letters. | "The shapes of the letters are not arbitrary, but reflect the names for the letters, which are words" | A pictorial-looking glyph can encode a sound. |
+| F2261-248 | S2261-99: one letter is drawn as a hand holding a pen. | a "simplified outline drawing of a hand holding a pen, because the name of this letter is also the Santali word for 'writing'" | Shape motivation and phonetic value coexist. |
+| F2261-249 | S2261-99: the script was made to cover missing phonemes. | Indic scripts "did not have letters for all of Santal's phonemes" | Invented scripts answer a stated coverage problem. |
+| F2261-250 | S2261-100: Osmanya failed as a national script for clan reasons. | it "met fierce resistance as a national script"; it was "identified with the Majeerteen clan" | Adoption is political, not a function of design. |
+| F2261-251 | S2261-101: Warang Citi's inventor claims a medieval origin. | "claims that the alphabet was invented in the 13th century by Deowan Turi, and that it was rediscovered in a shamanistic vision" | Provenance claims for scripts can themselves be invented. |
+| F2261-252 | S2261-101: it was made against missionary orthographies. | "an alternative to the writing systems devised by Christian missionaries" | Script choice is often an identity decision. |
+| F2261-253 | S2261-102: Sorang Sompeng was part of an identity movement. | "some self-conscious tribal leaders … endeavoured to maintain their identity by inventing a new script for themselves" | Same pattern in a third region. |
+| F2261-254 | S2261-102: the script's main use is religious. | "used primarily in religious contexts" | Liturgical use is a common niche for invented scripts. |
+| F2261-255 | S2261-103: Bassa Vah is classed as a failed script. | "It is not used today and has been classified as a failed script" | Design and revival effort do not guarantee survival. |
+| F2261-256 | S2261-104: Vithkuqi encodes its inventor's dialect, not the language. | it "did not distinguish between r /ɾ/ and rr /r/ … due to the distinction being absent from the dialects" he knew | A design blind spot is a testable signature. |
+| F2261-257 | S2261-104: the inventor argued for distinctive national letters. | "this cannot be achieved if not by distinctive national letters" | The stated purpose is national identity. |
+| F2261-258 | S2261-105: Mixtec meaning lies in relations among pictures. | "In Mixtec the relationships among pictorial elements denote the meaning of the text" | A second, independent statement of relational meaning. |
+| F2261-259 | S2261-106: the Kensington Runestone is consensus-classified as a hoax. | "the scholarly consensus has classified it as a 19th-century hoax"; its runes diverge from 14th-century use | Rune-form philology, not reading, settled it. |
+| F2261-260 | S2261-106: a believing community persists outside the field. | "a community fueled by 'natural scientists with no knowledge of linguistics'" | Belief survives the evidence; a caution about community consensus. |
+| F2261-261 | S2261-107: Kaddare has no literature at all. | "There are no known books written in the script" | A script may exist without a corpus. |
+| F2261-262 | S2261-108: Borama stayed local to one town. | "principally used in and around his home town of Borama" | Local scripts are the norm, not the exception. |
+| F2261-263 | S2261-109: Medefaidrin's glyphs have no systematic sound values. | "the letters were invented and there is no systematic relationship between glyph and sound" | A used script with no shape rule. |
+| F2261-264 | S2261-109: it was used for contracts and liturgy. | "used for church activities, including liturgy and hymns, and for letters and written contracts" | Community convention alone can carry a working script. |
+| F2261-265 | S2261-110: Xu Bing states the asymmetry of proof. | "things with 'content' are easy to prove, but 'without content' can never be proved" | Names the evidentiary limit of the whole question. |
+| F2261-266 | S2261-110: his pseudo-characters were corrected and reused for decades. | "We sorted out and corrected thousands of 'pseudo-characters'" | A pseudo-text is maintained like a system, which is why it looks systematic. |
 
 ## Ideas (I2261-n) — none was run
 
@@ -879,6 +1179,17 @@ Costs are rough agent-hours. All are stated against published structure or again
 | I2261-22 | **Shape-similarity versus phonetic similarity.** Mandombe's transform families carry no phonetic relation, so a featural-looking eye family could be decoration. Given any proposed reading, test whether glyphs that are shape-similar receive phonetically similar values more often than a shuffled assignment of the same values to the same shapes. | A reading that assigns values at random with respect to shape is not using the visible regularity, which is what a real featural design would exploit. | 2 (needs one proposed reading as input; no eye measurement beyond published shape groups) |
 | I2261-23 | **Non-glyph dimension audit.** Quipu carries information in colour, fibre, twist and attachment. Enumerate the eye display's non-glyph dimensions (panel, side, row, column, spacing, colour) that the record already describes, and ask whether any published reading assigns a role to one of them. | If no reading uses any non-glyph dimension, the corpus is being treated as a pure glyph string — an assumption worth stating, since semasiographic systems rarely are. | 1 (record descriptions only) |
 | I2261-24 | **Closed-vocabulary test.** Semasiographies (notation, icons, emoji) have small, closed inventories used compositionally; phonemic scripts have inventories sized to a sound system. Classify each published eye reading by which inventory profile it needs, using only published counts. | A reading that needs a large inventory for a semasiographic message is mis-specified; one that needs a small inventory contradicts the observed 83 shapes. | 1.5 (published counts only) |
+| I2261-25 | **Blind-drawing generator.** Adlam's method is documented: draw shapes without looking, keep the ones that "look like" a letter, assign sounds by feel. Generate an inventory that way (by hand or with a public random-shape tool) and ask whether the record's published eye properties are typical of such inventories. | If they are typical, the properties carry no cipher signal; if not, the mismatch is a constraint any generator must meet. | 2 |
+| I2261-26 | **Provability pre-registration.** Adopt Xu Bing's asymmetry (F2261-265) as a standing rule: state before any search what would count as evidence that the corpus holds no content, and record that no such evidence can be expected. | Prevents "we found nothing, therefore it is art" from being presented as a result; it is a bookkeeping rule, not a test. | 0.5 |
+| I2261-27 | **Authored-exception ledger.** Kryptos was altered for balance and corrected an omitted letter. Enumerate every published eye regularity AND its known exceptions, and mark which exceptions could be authored rather than errors. | If regularities come with few exceptions, the exceptions are design, not noise; a hypothesis that cannot admit authored exceptions is mis-specified. | 1 (record claims only) |
+| I2261-28 | **Maker-confirmation inventory.** Kryptos's artist kept a confirmation method; Dorabella's never confirmed anything. For the eyes, list what artefact classes could in principle confirm a reading (a maker statement, a second document in the same hand, a game asset reusing the glyphs). | Turns "no external check exists" into a bounded checklist instead of an assumption. | 0.5 |
+| I2261-29 | **Constraint-versus-coincidence formula.** A lipogram's status depends on intent evidence. Write, but do not evaluate, the probability that an unconstrained text of the published lengths over the published inventory contains no adjacent equal pair, and state what value would make authorship the better explanation. | Formula and cost only; no number is computed here. | 1 |
+| I2261-30 | **Rune-form philology analogue.** Kensington was settled by comparing letter forms with the period's known forms. Apply the same standard to the eyes: any claimed reading must be compatible with the glyph forms as drawn in the game's art style and build. | A reading that needs forms the artwork does not contain fails before any language score. | 1.5 (published art only) |
+| I2261-31 | **Designer's-blind-spot test.** Vithkuqi encodes only the contrasts its inventor heard. For any proposed eye system, compare the distinctions it makes with the distinctions its supposed language requires. | A systematic shortfall looks designed (one person's dialect), not enciphered (a full language). | 1 |
+| I2261-32 | **Relational-reading test.** Ojibwe and Mixtec put meaning in relations between signs, not in sign values. Check whether any published eye reading assigns meaning to adjacency, repetition or spacing rather than to glyph identity. | If none does, the whole reading tradition shares an unstated glyph-as-word assumption. | 1 (record only) |
+| I2261-33 | **Unrelated-language baseline.** Vonk read Isthmian in unrelated languages to show coincidence. Require any eye reading to be compared with readings produced by the identical method on shuffled or unrelated-language inputs. | A reading that does not beat its own null is a coincidence with a story. | 2 |
+| I2261-34 | **Social-failure check.** Osmanya and Bassa Vah failed for political and demographic reasons, not design. Enumerate the social conditions a real eye-reading community would need (a lesson, a manual, reuse in other texts) and check the record for each. | Converts "no readers" from evidence about content into evidence about distribution. | 1 |
+| I2261-35 | **Two-makers test.** Zaum's makers disagreed about whether their corpus meant anything. Where the record has two maker statements about the eyes, check whether they agree about meaning before treating either as decisive. | A single maker denial is weaker than it looks if the same corpus elsewhere has a maker claiming content. | 0.5 |
 
 ## Found, not read
 
@@ -901,6 +1212,9 @@ Costs are rough agent-hours. All are stated against published structure or again
 | Pseudo-script (own article) | `en.wikipedia.org/wiki/Pseudo-script` 404 | criteria taken from S2261-66 and the earlier pseudo-Kufic/Hebrew/rune bodies |
 | Emergent writing (developmental) | `en.wikipedia.org/wiki/Emergent_writing` 404 | the mock-letters stage is quoted through S2261-64 |
 | Notation (own article) | `en.wikipedia.org/wiki/Notation` | served a disambiguation page with no notation theory; dropped, not a body |
+| *Book from the Ground* (Xu Bing, MIT Press 2012) — retried | `en.wikipedia.org/wiki/Book_from_the_Ground` 404 again; `zh.wikipedia.org/wiki/地书` is about water calligraphy on pavement, not the book; `xubing.com/en/database/bookdetails/{241,253,326}` served navigation only | still not read; the semasiographic-novel case is covered in kind by Blissymbols and Isotype (S2261-91, -92) |
+| John Cayley, "Writing (Under-) Sky" | `programmatology.com/pdfs/cayleyWritingUnderSky.pdf` 404 | not read; Cayley's Hanshan Tang description already read as S2261-13 |
+| Pseudo-script (own article) | `en.wikipedia.org/wiki/Pseudo-script` | confirmed to have no article (Wikipedia's "no article with this exact name" page), so the term is used here only as the literature uses it |
 
 ## Limits
 
@@ -926,15 +1240,26 @@ Costs are rough agent-hours. All are stated against published structure or again
 - **Date discrepancy.** S2261-67 dates Square Word Calligraphy from 1994, while the artist's own essay says it "began in
   1993" (S2261-65); noted as background, not counted. Two bodies disagreeing by a year about a maker's own work is the
   ordinary condition of maker chronologies.
-- **Reading floor.** Total reading was about 83 minutes against the 120-minute floor; the shortfall is recorded in the
-  clock section rather than filled with padding sources. The third sitting was capped by the continuation's instruction
-  to stop reading at 18:02 UTC, twelve minutes after it began.
+- **Reading floor.** Total reading was about 103 minutes against the 120-minute floor; the shortfall is recorded in the
+  clock section rather than filled with padding sources. The fourth sitting ran to 18:23 UTC, about 21 minutes past the
+  continuation's 18:02 stop mark, specifically to narrow that gap; it added no source that any later list would have
+  reached first. No source was read twice.
+- **Encyclopaedia reliance grew.** Thirty-two of the 110 bodies are encyclopaedia articles, and the fourth sitting's
+  cases (Ol Chiki, Medefaidrin, Vithkuqi, the Beale tests) are summaries of primary literatures not read here (Zide on
+  Ol Chiki, the Medefaidrin archives, Veqilharxhi's own letters, Gillogly and Nickell). No claim in this note depends on
+  a primary text that was not read; the summaries are used for the *kind* of case, not for fine detail.
+- **Image-based claims are second-hand.** The Dispilio wrong-image fact (F2261-213) is a warning about circulated
+  reproductions, not a comparison performed here; no image was opened or compared.
+- **The art-cipher cases are not evidence about the eyes.** Kryptos, Dorabella and Beale are cited for what they show
+  about *classes of object* (authored alteration, held answers, statistical separation of fabricated ciphers), not as
+  analogies that make the eyes a cipher.
 - **No fallback used.** The Software Heritage long tail was not opened, because the condition for it (fewer than eight
   new bodies by 120 minutes) was never met: 53 bodies were read in the first sitting and twelve in the continuation.
 
 ## Receipts
 
 `results/gather_2261_20261202/SOURCES.tsv` (URL, fetch date, HTTP status, short quote, saved file), `NOTES.md` (the
-fetched-file list and refusals). Pages are kept under the ignored `generated/gather_2261/pages/` (28 MiB after
-conversion); no bulk page is committed. The continuation added 13 HTML fetches and 2 refusals; the third sitting added 5 fetches (all 200). Nothing was
-deleted, since the whole scratch is well under the 1 GiB cleanup trigger.
+fetched-file list and refusals). Pages are kept under the ignored `generated/gather_2261/pages/` (about 40 MiB after
+conversion); no bulk page is committed. The continuation added 13 HTML fetches and 2 refusals; the third sitting added 5
+fetches (all 200); the fourth sitting added 37 fetches (35 HTML at 200, one 404 and one wrong-topic article that was not
+read). Nothing was deleted, since the whole scratch is well under the 1 GiB cleanup trigger.

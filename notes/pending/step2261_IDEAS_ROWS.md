@@ -2,11 +2,11 @@
 
 Task: invented and asemic scripts — what art and fiction say about a system that looks like writing (step 2261, lane 3).
 Full note: [`notes/gather/GATHER_2261.md`](../gather/GATHER_2261.md), receipts in
-`results/gather_2261_20261202/`. Read-only gathering: 78 source rows read (the Codex Seraphinianus, Xu Bing's *Book
+`results/gather_2261_20261202/`. Read-only gathering: 110 source rows read (the Codex Seraphinianus, Xu Bing's *Book
 from the Sky*, asemic theory, Tengwar and Klingon *pIqaD*, the Indus/Vinča/pseudo-Kufic/pseudo-Hebrew/pseudo-runes
-literature, Byblos/Phaistos/Linear A/Rongorongo/Ugaritic, Enochian, Dongba, Hildegard's lingua ignota, glossolalia, Twombly and Dermisache), 200 information items, 24 unrun ideas, 12 found-not-read rows and 11 dated refusals.
-Nothing was run, fitted, scored or measured; no Eye input file was opened and no glyph was counted. The last six source
-rows (Deseret, Shavian, Mandombe, quipu, Lorem ipsum, semasiography) were added in a third sitting.
+literature, Byblos/Phaistos/Linear A/Rongorongo/Ugaritic, Enochian, Dongba, Hildegard's lingua ignota, glossolalia, Twombly and Dermisache, five used invented scripts, five designed systems, and — in the fourth sitting — Adlam, Ol Chiki, Osage, Medefaidrin, Sorang Sompeng, Bassa Vah, Osmanya, Kaddare, Borama, Vithkuqi, Warang Citi, Blissymbols, Isotype, the Ojibwe petition, Mixtec, Aztec, Maya, Isthmian, Tărtăria, Dispilio, the Kensington Runestone, Zaum, Lettrism, hypergraphy, concrete poetry, the lipogram, Kryptos, the Dorabella cipher, the Beale ciphers, "The Gold-Bug", "The Dancing Men" and Xu Bing's 2021 essay), 266 information items, 35 unrun ideas, 15 found-not-read rows and 11 dated refusals.
+Nothing was run, fitted, scored or measured; no Eye input file was opened and no glyph was counted. The last 32 source
+rows were added in the fourth sitting.
 
 Two-sentence summary for the ledger: I read what makers of invented scripts and asemic writing say about meaning and
 how they built their texts — Serafini calls the Codex a Rorschach test with no meaning and a base-21 numeral system
@@ -59,3 +59,29 @@ its inventory does not cover, so "irregular" is not a signature of fakery and "s
 | I2261-22 | Shape-similarity versus phonetic similarity: Mandombe's transform families carry no phonetic relation, so test whether glyphs that are shape-similar receive phonetically similar values more often than a shuffled assignment | A reading indifferent to shape is not using the visible regularity a featural design would exploit | Unrun | 2 h, needs one proposed reading |
 | I2261-23 | Non-glyph dimension audit: quipu carries information in colour, fibre, twist and attachment; enumerate the eye display's non-glyph dimensions (panel, side, row, column, spacing, colour) and ask whether any published reading assigns a role to one | Semasiographic systems rarely encode in glyph identity alone; treating the corpus as a pure glyph string is an assumption worth stating | Unrun | 1 h, record descriptions only |
 | I2261-24 | Closed-vocabulary test: semasiographies (notation, icons, emoji) have small closed inventories used compositionally, while phonemic scripts are sized to a sound system; classify each published eye reading by which inventory profile it needs, using published counts only | A semasiographic reading needing a large inventory is mis-specified; one needing a small inventory contradicts the observed 83 shapes | Unrun | 1.5 h, published counts only |
+| I2261-25 | Blind-drawing generator: Adlam's documented method (draw with eyes closed, keep shapes that "look like" a letter, assign sounds by feel) as a generator of plausible inventories | If the eyes' published properties are typical of such inventories, those properties carry no cipher signal | Unrun | 2 h |
+| I2261-26 | Provability pre-registration: adopt Xu Bing's asymmetry — content is easy to prove, absence of content cannot be proved — as a standing rule for what any search may claim | Stops "we found nothing, therefore it is art" from counting as a result | Unrun | 0.5 h |
+| I2261-27 | Authored-exception ledger: Kryptos was altered for visual balance and an omitted letter was confirmed by the artist; list every published eye regularity with its known exceptions and mark which could be authored | A hypothesis that cannot admit authored exceptions is mis-specified | Unrun | 1 h, record claims only |
+| I2261-28 | Maker-confirmation inventory: list what artefact classes could in principle confirm an eye reading (maker statement, second document in the same hand, reused glyphs) | Turns "no external check exists" into a bounded checklist | Unrun | 0.5 h |
+| I2261-29 | Constraint-versus-coincidence formula: write (not evaluate) the probability that an unconstrained text of the published lengths over the published inventory has no adjacent equal pair, and state the value that would imply authorship | Formula and cost only; nothing computed | Unrun | 1 h |
+| I2261-30 | Rune-form philology analogue: Kensington was settled by comparing letter forms with the period's forms, not by reading; require any eye reading to be compatible with the glyph forms as drawn in the game's art | A reading needing forms the artwork lacks fails before any language score | Unrun | 1.5 h, published art only |
+| I2261-31 | Designer's-blind-spot test: Vithkuqi encodes only the contrasts its inventor heard; compare the distinctions a proposed eye system makes with those its supposed language requires | A systematic shortfall looks designed, not enciphered | Unrun | 1 h |
+| I2261-32 | Relational-reading test: Ojibwe and Mixtec put meaning in relations between signs; check whether any published eye reading assigns meaning to adjacency, repetition or spacing rather than glyph identity | If none does, the reading tradition shares an unstated glyph-as-word assumption | Unrun | 1 h, record only |
+| I2261-33 | Unrelated-language baseline: Vonk read Isthmian in unrelated languages to show coincidence; require any eye reading to be compared with readings produced by the identical method on shuffled or unrelated inputs | A reading that does not beat its own null is a coincidence with a story | Unrun | 2 h |
+| I2261-34 | Social-failure check: Osmanya and Bassa Vah failed for political and demographic reasons; enumerate the social conditions a real eye-reading community would need and check the record for each | Converts "no readers" from evidence about content into evidence about distribution | Unrun | 1 h |
+| I2261-35 | Two-makers test: Zaum's makers disagreed about whether their corpus meant anything; where the record has two maker statements about the eyes, check whether they agree before treating either as decisive | A single maker denial is weaker than it looks | Unrun | 0.5 h |
+
+Fourth-sitting summary sentence (append to the block above if lane 1 prefers one block): the fourth sitting read
+thirty-two more bodies and found the two poles the earlier sittings lacked — on one side, invented scripts made by
+people with no theory of writing, several with no glyph→sound rule at all and several that died or stayed local for
+purely social reasons (Ol Chiki, Medefaidrin, Vithkuqi, Osmanya, Bassa Vah, Kaddare), so "arbitrary shapes with no
+readers" is ordinary script history rather than a signature of cipher or hoax; on the other, artworks that really are
+ciphers (Kryptos with a ciphertext edited for visual balance and an author-confirmed omitted letter, the still-open
+Dorabella cipher whose centenary competition produced only "bizarre utterances", the Beale ciphers where a digit test
+separates the solved text from the fabricated ones), plus a demonstrated case of a short corpus admitting readings in
+unrelated languages (Isthmian). The practical upshot for the ledger is that a claimed eye reading should have to state a
+mode, predict unseen sites, beat an unrelated-language baseline and survive an external check — and that the absence of
+content can never be proved.
+
+*Note for lane 1:* rows I2261-19…-24 sit below the first two prose paragraphs because of an earlier edit; read the table
+in numeric order. No pending file was folded or deleted here.
