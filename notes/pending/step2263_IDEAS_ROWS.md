@@ -1,8 +1,9 @@
 # Step 2263 pending rows (lane 2) — shorthand and abbreviation inventories
 
 Reading-only step, 2026-12-02, run in four sittings across two sessions (18:11–18:41, 18:39–19:22, 19:20–19:41
-and 19:42–19:57 UTC, measured with `date -u`; about 106 distinct minutes after the small overlaps are removed;
-the 120-minute reading floor was not reached and `notes/gather/GATHER_2263.md` says so plainly). Nothing was
+and 19:42–about 19:50 UTC, measured with `date -u`; at most about 95 distinct minutes after the small overlaps
+are removed, and the 120-minute reading floor was not reached by roughly 25 minutes — `notes/gather/GATHER_2263.md`
+says so plainly). Nothing was
 run: no test, script, score, simulation, fit, family narrowing or key, and no Eye input file was opened.
 
 **Two-sentence summary for the ledger.** I read fifty-one bodies across twelve abbreviation traditions —

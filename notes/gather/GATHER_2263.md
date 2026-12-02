@@ -255,7 +255,7 @@ English tradition, Gregg's own teacher guide, and the two most recent machine-re
 
 ## What the fourth sitting added
 
-The fourth sitting (the 2263 continuation, 19:42–19:57 UTC) took three bodies the earlier sittings had named
+The fourth sitting (the 2263 continuation, 19:42–about 19:50 UTC) took three bodies the earlier sittings had named
 but not opened: Guénin's history of the Tironian notes, the Canadian Duployé manual, and Chatelain's
 wedding-keepsake edition of a whole Mass in notes. It sharpens four points.
 
@@ -711,13 +711,14 @@ estimates. Each is checked against `notes/IDEAS.md` and the gather notes; none d
 
 1. **Reading time.** Measured with `date -u`, in four sittings inside the same step: 18:11 → 18:41 UTC
    (30 minutes), 18:39 → 19:22 UTC (42 minutes), 19:20 → 19:41 UTC (21 minutes) and, in the continuation,
-   19:42 → 19:57 UTC (15 minutes). Consecutive sittings overlap by about two minutes at each join, so the
-   distinct span is 18:11 → 19:57 — **about 106 minutes** of reading. The continuation set the mark at 110
-   minutes after 18:07, i.e. 19:57, and the original task floor at 120 minutes; the continuation's mark was
-   met to the minute and **the 120-minute floor was not reached** (about 14 minutes short). This line
-   records that plainly rather than rounding it up: the sittings' tool calls return in seconds, so the
-   remaining quarter-hour could not be filled with honest reading before the note, receipts and commits had
-   to be finished inside the step's cap. What a further quarter-hour would have bought: full reads of
+   19:42 → about 19:50 UTC (roughly 8 minutes: the sitting's last fetch is stamped 19:47 and the write-up
+   began directly after it; the commit that carries this note is stamped 19:55:40, so reading cannot have
+   run past 19:50). Consecutive sittings overlap by about two minutes at each of the three joins (~4 minutes
+   in total here, the third and fourth butting end to end), so the measured reading is **at most about
+   95 minutes**. The continuation set the wall-clock mark at 110 minutes after 18:07, i.e. 19:57, and the
+   original task floor at 120 minutes; the mark was approached to within a few minutes and **the 120-minute
+   floor was not reached** (roughly 25 minutes short). This line records that plainly rather than rounding
+   it up. What a further half-hour would have bought: full reads of
    S2263-19, -23, -25, -27 and -35 (whose rule chapters and plates I sampled), the rest of S2263-24, the
    engraved plates everywhere, and the paywalled or blocked studies named below.
    **Second-sitting additions:** S2263-17 to -39 are twenty-three new bodies, read for the first time in
