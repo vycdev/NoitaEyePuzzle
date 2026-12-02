@@ -16,7 +16,7 @@ would take is transcribing the remaining ninety-three minutes of the 2021 museum
 
 # Step 2250 — Finnish structure, redundancy figures, and the lane-1 fold
 
-Reading only; nothing was run, fitted or measured, and no glyph was counted. Forty sources, twenty-nine information
+Reading only; nothing was run, fitted or measured, and no glyph was counted. Forty-four sources, twenty-nine information
 items and eleven unrun ideas are in [GATHER_2250](gather/GATHER_2250.md); receipts under
 `results/gather_2250_20261202/`. The folded rows below come from lane 3's step 2245 and lane 2's step 2246; the
 pending files are deleted now that their rows are here. Every row is unrun.

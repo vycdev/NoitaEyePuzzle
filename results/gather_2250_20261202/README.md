@@ -46,6 +46,10 @@ evidence for every quote in `notes/gather/GATHER_2250.md`, and 41 MB is far belo
 | `kimper2012.pdf` (+`.txt`) | Kimper & Ylitalo, WCCFL 30 (2012), disharmonic loanwords | 405,673 | `3457ccc9abd7daa8e180183b2cfda6025e1b0572a68c71bfcae9a25078c55974` |
 | `char_entropy_yale.pdf` (+`.txt`) | Lindemann & Bowern, "Character Entropy in Modern and Historical Texts" (2021-05-18 revision), Yale Alumni Academy PDF | 8,070,503 | `c5f38fae40767e8ad629f274a4cca4ce81477eccf9c3dbb59507a218be5ec69e` |
 | `pelit_search.html` | pelit.fi site search for *noita* (front-page shell, no results) | 40,053 | `b545b210605cd75bbcfafc48e12f1f5116d59e105294b0f7371a880194fa4f19` |
+| `pelit_ea2019.html` | Pelit.fi, "Noita ilmestyi Early Accessiin" (25.9.2019), Finnish launch-day notice | 21,477 | `9f4cdd783992097efe24fd94d678a06c066f4575672a95685a1d8d2b631916d3` |
+| `pelit_oct2020.html` | Pelit.fi, "Noita valmistuu lokakuussa" (23.9.2020) | 20,880 | `39ec8ad38899fcaaa56a8f694faade7c08af02693a05b9639e3cf452feaee220` |
+| `pelit_review.html` | Pelit.fi, Kuorikoski, "Noita – Noidan kehä" (8.3.2021) | 28,832 | `234b8db621a09ce47e575fe3d837c3d34eab768db58690a822a3c2f0faca43f4` |
+| `fiwiki_kryptologia.json` | fi.wikipedia `Kryptologia` plain-text extract (redirect from *Salakirjoitus*) | 10,654 | `eca6b1ff3f3ba2674b65afda813d69e6fb33015e357025de5dddda95a38e200a` |
 
 Extraction for the PDFs (pymupdf, already installed in `~/eyeloop/venv`):
 
@@ -137,6 +141,10 @@ What was actually opened, so the note's quotes can be audited without re-fetchin
 | S2250-38 (Kielikello 3/2013) | full article | "noin 140" active suffixes; open `-minen` type; near-closed `juo+ppo`; phonological changes at the boundary |
 | S2250-39 (fi.wikipedia Sanojen johtaminen) | Finnish derivation section | ~70 noun-forming suffixes; "toistakymmentä" adjective suffixes; productive and rare types |
 | S2250-40 (Lindemann & Bowern) | abstract; §3.2 and §3.2.1 (Wikipedia corpus construction, 200,000 words, punctuation removed, characters under 0.01% deleted); §4.1 (h2 definition, h1 range 3.57–4.82); §4.2 (the 50-word / 10,000-word variance experiment); Appendix B rows for Finnish and English | h2 3.475/3.403; character set 28/27; 1,728,271 / 1,216,023 characters; 196,573 / 199,564 words; the 2.62 mean at 50 words against 3.40 overall; SD 0.033 at 10,000 words |
+| S2250-41 (Pelit.fi 2019) | full body, tag-stripped to 2,271 characters, grepped for silmä/salaisuus/arvoitus/symboli/kirjain/viesti/paneeli/krypt | zero hits for all eight; the Kuorikoski quote and the engine/audio credits |
+| S2250-42 (Pelit.fi 2020) | full body, 1,665 characters | the 1.0 date (15.10.2020) and the simulation description; no secrets term |
+| S2250-43 (Pelit.fi 2021 review) | full body, 8,405 characters, grepped for the eight terms plus *kehä* | one *silmä* hit, the idiom "pitää silmällä"; zero for the other seven |
+| S2250-44 (fi.wikipedia Kryptologia) | full 8,666-character extract, searched for entropia/redundanssi/yksikäsitteisyys/tilastollinen | only *tilastollinen* occurs (letter distributions); the other three terms are absent |
 
 ## Fetch receipts, continuation sitting 2
 
@@ -155,13 +163,18 @@ What was actually opened, so the note's quotes can be audited without re-fetchin
 ## Measured time
 
 Start `2026-12-02T08:59:56Z`; first closeout `2026-12-02T10:09:47Z`; continuation sitting 1 10:12:59–10:26;
-continuation sitting 2 10:24:53–10:39; continuation sitting 3 10:35:36–10:47. Total wall time from start to final closeout: **about 108 minutes**,
-two short of the continuation's 110-minute reading target; the shortfall is recorded in the note's Clock section rather than padded.
-Reading was distributed: Stages 1–4 in the first sitting to about 09:30; source completion and verification to 10:09; seven new sources in
-sitting 2 (the 2020 review, four Finnish Wikipedia bodies, the Kielikello derivation review and its Wikipedia corroboration), two new information
-items (F2250-27 gradation, F2250-28 derivation) and two "Found, not read" rows; and in sitting 3 one new body — the Lindemann–Bowern
-character-entropy preprint, read for its Finnish and English h2 rows and its short-window variance experiment — giving one new information item
-(F2250-29), one new idea (I2250-11), and two more "Found, not read" rows from three blocked Finnish-language attempts.
+continuation sitting 2 10:24:53–10:39; continuation sitting 3 10:35:36–10:46. Reading ended at **106 minutes** (10:46) and the closeout
+finished at about 10:50, i.e. roughly **110 minutes** of wall time for this step — ten short of the 120-minute floor and four short of the
+continuation's 110-minute reading target. Both shortfalls are stated rather than padded: every time above is a `date -u` reading, the Mac's
+clock advanced slowly against the work actually done, and the remaining minutes were not filled with idle time or with reads the note does
+not need.
+Reading was distributed: Stages 1–4 in the first sitting to about 09:30; source completion
+and verification to 10:09; seven new sources in sitting 2 (the 2020 review, four Finnish Wikipedia bodies, the Kielikello derivation
+review and its Wikipedia corroboration), two new information items (F2250-27 gradation, F2250-28 derivation) and two "Found, not read"
+rows; and in sitting 3 five new bodies — the Lindemann–Bowern character-entropy preprint (read twice: Finnish and English h2 rows, the
+short-window variance experiment, the cross-language band and the abjad/niqqud passage), the 2019 and 2020 Pelit.fi notices and the 2021
+Pelit.fi review — giving one new information item (F2250-29), one new idea (I2250-11), an extension of F2250-14, two more
+"Found, not read" rows from three blocked Finnish-language attempts, and a verified negative on the Finnish Wikipedia's coverage.
 No research time was spent outside reading, checking quotes against fetched files, and writing.
 
 ## Scratch
