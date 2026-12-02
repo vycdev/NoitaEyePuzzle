@@ -130,6 +130,12 @@ The 118 MB Wayeb PDF was deleted after `kh2025.txt` (366 KB) was extracted; the 
 (well under the 1 GiB scratch limit) so that every quotation in `notes/gather/GATHER_2264.md` can be re-checked
 without a new fetch.
 
+## Time
+
+Reading window 18:48–20:40 UTC (112 min), including fetches and refusals and with note-drafting interleaved;
+closeout 20:40–20:50. The 120-minute reading floor was not met; the run ends about eight minutes short and this is
+recorded rather than rounded up.
+
 ## What was not done
 
 No test, script, simulation, score, fit, ranking or family narrowing. No Eye input file was opened, hashed or

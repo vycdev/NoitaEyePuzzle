@@ -1,8 +1,10 @@
 # GATHER 2264 — Signs that are written and not read: determinatives, classifiers and polyvalent signs
 
 Lane 3, step 2264, 2026-12-02. Read-only gathering. No test, script, score, fit, family narrowing or key was run;
-no Eye input file was opened; nothing was fitted to the eyes. The reading window ran 18:48–20:50 UTC (122 min), including fetches and refusals, with note-drafting
-interleaved from 19:55 and a first pass of the note written at 19:55–20:20; closeout ran 20:50–21:00 UTC.
+no Eye input file was opened; nothing was fitted to the eyes. The reading window ran 18:48–20:40 UTC (112 min), including fetches and refusals, with note-drafting
+interleaved from 19:55 and a first pass of the note written at 19:55–20:20; closeout ran 20:40–20:50 UTC.
+The 120-minute reading floor was **not met**: the run ends about 8 minutes short of it, and that shortfall is
+recorded rather than rounded up.
 
 Five-line summary for a non-specialist:
 
@@ -597,5 +599,5 @@ the two Wikipedia bodies, the Egyptological article (S2264-10) and the catalogue
 | 18:58–19:25 | Egyptian bodies, cuneiform bodies, ORACC sign page, Sumerogram/Heterogram, Hittite, Linear B, Anatolian |
 | 19:25–19:55 | Chinese bodies; Maya handbook, Mora-Marín, Valencia Rivera; Indus, Linear A, Cypro-Minoan, Vinča |
 | 19:55–20:20 | first draft of the note (Stages 0–5, tables) |
-| 20:20–20:50 | Rosetta, Behistun, Japanese, Dongba, Phaistos, Byblos, Cretan, Cypriot, Hurrian/Urartian, silent letters, ORACC ATF; handbook glossary and dictionaries; second pass over quotations |
-| 20:50–21:00 | counts, receipts, budget check, commit |
+| 20:20–20:40 | Rosetta, Behistun, Japanese, Dongba, Phaistos, Byblos, Cretan, Cypriot, Hurrian/Urartian, silent letters, ORACC ATF; handbook glossary and dictionaries; second pass over quotations |
+| 20:40–20:50 | counts, receipts, budget check, commit |
