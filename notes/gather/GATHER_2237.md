@@ -6,15 +6,16 @@ generated, no statistic computed on the Eye glyphs, no fit, no render, no family
 Clock: start `date -u` 2026-12-01 23:23:41 UTC. The first sitting committed this note at about 00:03
 UTC, about 39 minutes in (the continuation brief's own figure), with roughly 30 minutes of that spent
 reading source text. The step then resumed at 00:03 UTC on 2026-12-02 and read further sources to 00:26
-UTC (63 minutes of wall clock, about 47 of reading), and resumed a third time at 00:26 UTC, reading new
-sources with no re-reads until 00:45 UTC, when writing and the receipts were finished. That is 82 minutes
-of wall clock for the step, 28 short of the 110-minute mark the continuation brief fixed; the shortfall is
-disclosed rather than padded, because the remaining routes tried in the last ten minutes (the single-file
-CMRR edition, the arXiv metadata API, Wallenius' biased hypergeometric) returned nothing quotable or
-refused. Nothing is padded: the remaining candidate routes on this
+UTC (63 minutes of wall clock, about 47 of reading), resumed a third time at 00:26 UTC, reading new
+sources with no re-reads until 00:45 UTC, and resumed a fourth time at 00:47 UTC, reading two new sources
+and closing at 01:08 UTC (105 minutes of wall clock for the step). The 110-minute mark fixed by the
+continuation brief was therefore missed by five minutes, and the shortfall is disclosed rather than
+padded: the last two routes tried (Project Euclid's full-text page for Diaconis–Freedman 1980, and
+arXiv's author listing for the abelian-square papers) were refused or empty, and the two sources that
+did answer were read in the last ten minutes. Nothing is padded: the remaining candidate routes on this
 question either duplicated items already counted or returned dated negatives (the Cassuto PDF hosts, the
 `immink.com` stub, the CMRR chapter files, Harvard Stat 110), and the information-item count now stands
-35 over the suggested 25, each extra separate. The unread
+67 over the suggested 25, each extra separate. The unread
 remainder of the sources cited is
 Perron–Frobenius proofs, Taylor-remainder estimates and reference lists that no claim here depends on,
 and every number in the tables was checked against the quoted text.
@@ -158,6 +159,14 @@ Third sitting:
 | S2237-66 | R. Arratia and M. S. Waterman, "Critical Phenomena in Sequence Matching", *Ann. Probab.* 13 (1985) 1236–1249 | the abstract and §1: the M_{m,n} definition, the limit law with constant K, the K=1 condition | two i.i.d. sequences of lengths m, n; p = P(X=Y); alphabet S |
 | S2237-67 | R. Arratia, D. Martin, G. Reinert, M. S. Waterman, "Poisson Process Approximation for Sequence Repeats, and Sequencing by Hybridization", *J. Comput. Biol.* 3 (1996) 425–463 | the §1 heuristic: the expected number of l-tuple repeats and the critical boundary | a word of m i.i.d. letters; p = P(two random letters match); tuple length l |
 
+Fourth sitting:
+
+| ID | Source | What was read | Its own parameters |
+| --- | --- | --- | --- |
+| S2237-69 | P. G. Siegrist, *Probability, Mathematical Statistics and Stochastic Processes*, §12.2 "The Hypergeometric Distribution" (open text, randomservices.org), "Moments" subsection | the indicator decomposition, `E(Y)`, the covariance and correlation of two indicators, the variance, and the remark on what the correlation depends on | population `m`, `r` objects of type 1, sample of `n` drawn without replacement |
+| S2237-70 | OpenStax, *Introductory Statistics 2e*, §4.5 "Hypergeometric Distribution" | the five characteristics, the worked team and committee examples, the mean formula | N=11 men + 13 women, sample 10; N=5 + 6, sample 4, r=6 |
+| S2237-71 | J. Simpson, "Solved and unsolved problems about abelian squares", arXiv:1802.04481 (survey) | the Parikh-vector definition, the twelve extremal problems, Table 3, the Erdős conjecture and its constructions, the uniform-richness definition | alphabet size t; word length n; linear and circular words; abelian squares counted as total, distinct or non-equivalent |
+
 ## Information items
 
 | ID | Statement (the source's own numbers and constraint) | Source | Note |
@@ -226,12 +235,23 @@ Third sitting:
 | F2237-63 | For the uniform distribution on words of length n over an alphabet of size k, "the expected length of the longest α-gapped repeat (or palindrome) is asymptotically equivalent to (α + 1) log_k n. Moreover, the random variable L_n is concentrated around its mean"; an α-gapped repeat is a factor `uvu` with `|u| = l` and `|u| ≤ |v| ≤ αl`. | S2237-65 | Uniform i.i.d. letters; word length n; alphabet size k; gap ratio α. |
 | F2237-64 | Between two independent i.i.d. sequences of lengths m and n, the longest matching consecutive subsequence obeys `M_{m,n}/log_{1/p}(mn) → K` with `K = K(μ,ν,λ) ∈ (0,1]` and `K = 1` when m = n and μ = ν (p = P(X_1=Y_1)). Within a single sequence, "there are about C(m,2)p^l expected repeats of length l, and solving 1 = C(m,2)p^l yields a critical boundary at l = log_{1/p}(C(m,2))", so "the longest repeat in a random sequence is approximately" that value. | S2237-66, S2237-67 | i.i.d. letters; p = P(two random letters match) = 1/q under uniformity; lengths m, n; tuple length l. |
 | F2237-61 | A practical designed no-repeat code exists and its rate is published: Bornholt et al. "proposed a simple variable-length coding scheme that completely eliminates repetitions of nucleotides; that is, the strings AA, GG, CC, TT are forbidden … This code has a maximum homopolymer runlength m = 1, with a rate of 1.6 bits/nt", using "a Huffman code to translate binary bytes into strings of 5 (or occasionally 6) digits over the alphabet {0, 1, 2}" and "a rotating mapping in which the nucleotide associated with each ternary digit depends on the previous nucleotide". | S2237-64 | 4-nucleotide alphabet; m = 1 (no adjacent equal); rate in bits per nucleotide. |
+| F2237-66 | With indicators `X_i` for "the i-th object drawn is of type 1", `E(X_i) = r/m`, `var(X_i) = (r/m)(1−r/m)`, and for distinct `i, j`, `cov(X_i,X_j) = −(r/m)(1−r/m)/(m−1)` and `cor(X_i,X_j) = −1/(m−1)`, so `var(Y) = n(r/m)(1−r/m)(m−n)/(m−1)`; the text notes that "the event of a type 1 object on draw i and the event of a type 1 object on draw j are negatively correlated, but **the correlation depends only on the population size and not on the number of type 1 objects**". | S2237-69 | Population `m`, `r` of type 1, `n` draws without replacement; `Y` the count of type-1 objects. |
+| F2237-67 | An introductory treatment states the five characteristics of the model, including "You sample without replacement from the combined groups" and "Each pick is not independent, since sampling is without replacement", and gives the mean as `μ = n·r/(r+b)`, evaluated as `(4)(6)/(6+5) = 2.18` for a committee of 4 from 6 men and 5 women. | S2237-70 | Two groups of sizes `r` and `b`, sample `n`; worked N=11+13/n=10 and N=6+5/n=4. |
+| F2237-68 | "An abelian square is a factor uv in which `P(u) = P(v)`", where `P(w) = [|w|_{a1},…,|w|_{at}]` is the Parikh vector, so the two halves need only have the *same multiset* of letters: "abab and abba are equivalent abelian squares but abba and aaaa are non-equivalent". The survey tabulates the minimum number of distinct/non-equivalent abelian squares in a word of length `n`: at alphabet size 2 it is "conjectured ⌊n/4⌋", at size 3 "conjectured ≤ 3", and at size 4 it is 0 — Erdős conjectured in 1957 that a word with no abelian square exists on 4 letters, constructions followed on 25 letters (Evdokimov) and 5 (Pleasants), and Keränen "used an 85-uniform morphism on a four letter alphabet to construct such an infinite word". A word is "uniformly abelian-square rich" if every length-`n` factor has at least `Cn²` abelian-square factors, and the Thue–Morse word and certain Sturmian words are. | S2237-71 | Alphabet size t ∈ {2,3,4}; word length n; linear vs circular; total/distinct/non-equivalent counting |
 | F2237-62 | Immink and Cai "associated q-ary sequences satisfying the MHR constraint with m = k+1 to k-constrained q-ary sequences in which nonzero symbols are separated by a run of zero symbols of length 0 to k, and they determined the information capacity of the q-ary k-constrained system"; the survey also records, for the no-runlength constraint, the maximum size of a single error-detecting code "i.e., with minimum distance two, with a specified GC-weight". | S2237-64 | q-ary alphabet; MHR m = k+1; k-constrained sequences; GC-weight w. |
 | F2237-60 | A constant-composition code is a subset of `V_{w_0…w_{q−1}}`, "the set of n-tuples over Z_q of the fixed composition [w_0,…,w_{q−1}]", i.e. tuples in which "the number of 0's, 1's, …, (q−1)'s … is given by w_0, w_1, …, w_{q−1}", with `n = w_0 + … + w_{q−1}`; its size bound is written `A_q(n, d, [w_0,…,w_{q−1}])`, and the multinomial coefficient is defined as `C(n; w_0,…,w_{q−1}) = n!/(w_0!…w_{q−1}!)`. The whole type class `V_w` therefore has exactly that multinomial size. | S2237-63 | Alphabet Z_q, length n, composition w, minimum distance d. |
 
-Sixty-five items are claimed, forty above the suggested 25. The first twenty-two extras were justified
-item by item in the previous sitting and the justification is unchanged; the nine new ones are each
-separately new for these reasons. F2237-48 is the only item naming the no-repeat digraph (Kautz) and
+Sixty-eight items are claimed, forty-three above the suggested 25. The first twenty-two extras were justified
+item by item in the previous sitting and the justification is unchanged; the nine third-sitting items were
+justified in the third sitting; the three fourth-sitting items are each separately new for these reasons.
+F2237-66 is the only item in the note that states the pairwise correlation of a without-replacement draw
+*with its sign* and with the published clause that it is independent of the composition, which is what
+makes the lag-profile prediction below a statement about the population size alone; F2237-67 is the only
+item from an introductory teaching text met here, and it is kept because it is the one source that prints
+the mean formula with worked numbers for three different `(N, n, r)` triples, which is what an independent
+reader would reproduce; F2237-68 is the only item defining a constraint on repeated *multisets* and giving
+the alphabet thresholds 2/3/4 at which the three constraints of this note become satisfiable. None of the
+three depends on any earlier item and no earlier item depends on any of them. F2237-48 is the only item naming the no-repeat digraph (Kautz) and
 giving its order `d^ℓ + d^{ℓ−1}` from two independent papers; F2237-49 is the only item fixing the
 Kautz-versus-de-Bruijn baseline (`d^ℓ` with degree equal to the alphabet) that tells a reader which of the
 two families has 83 or 82 as its per-vertex branching; F2237-50 is the only statement that unequal coupon
@@ -467,15 +487,48 @@ about the copies, and adds a third member to the "compatible with the copies" li
 encoder of the second sitting. What it does predict is strong and cheap: no `xx` of any length, which at
 1,027 glyphs means the shortest repeated adjacent block is absent — a handful of integers to check.
 
-(iv) **What no constraint can remove.** Dejean's threshold (F2237-57) says that over three letters the
-minimal avoidable power is `(7/4)⁺`, i.e. *every* infinite ternary word contains a factor of exponent
+(iv) **What no constraint can remove.** Dejean's threshold (F2237-57) says that over three letters theminimal avoidable power is `(7/4)⁺`, i.e. *every* infinite ternary word contains a factor of exponent
 greater than 7/4, while square-freeness is achievable. So repetition in a long word is not optional in
 general: over any fixed alphabet some repeated-block structure is forced, and the informative question about
 the eyes is therefore never "are there repeats" but "at what offsets and lengths do they appear, and are
 those compatible with the constraint the mechanism claims". This is a formal version of a point the record
 already makes informally (facts 6–8, 15–17), and it does not depend on any count taken here.
 
-## Stage 3 · the de Bruijn and universal-cycle strand
+## Stage 2 addendum (fourth sitting): the constraint that forbids a repeated *multiset*
+
+The square-freeness of the third sitting forbids an adjacent copy of a word. F2237-68 gives the weaker
+and, for this question, more interesting relative: an abelian square is an adjacent pair `uv` whose
+halves have the same *Parikh vector*, i.e. the same multiset of letters in any order. Three statements
+follow, each with its own parameters.
+
+(i) At half-length one the two constraints coincide. If `|u| = |v| = 1`, `P(u) = P(v)` means the two
+letters are equal, so an *abelian* square of half-length 1 is exactly an adjacent double. Eye fact 2 is
+therefore the h=1 case of the abelian-square constraint and says nothing about h ≥ 2. This is the same
+structural point the third sitting made about ordinary squares, in a weaker constraint.
+
+(ii) The alphabet threshold is 4, not 3. Table 3 of S2237-71 records the minimum number of
+distinct/non-equivalent abelian squares in a length-`n` word: "conjectured ⌊n/4⌋" over 2 letters,
+"conjectured ≤ 3" over 3, and 0 over 4 — Erdős conjectured avoidability on 4 letters in 1957 and
+Keränen built the word with an 85-uniform morphism. So the family of constraints "no repeated multiset",
+"no repeated word", "no repeated letter" needs 4, 3 and 2 letters respectively to be satisfiable
+infinitely; at 83 labels none of them binds, and the informativity of the whole family for these eyes
+sits entirely in the *half-lengths* the record can and cannot see.
+
+(iii) A block draw satisfies the strong version for free (arithmetic on F2237-68's definition). Inside a
+permutation all letters are distinct, so two disjoint consecutive halves cannot have equal Parikh
+vectors: a without-replacement block of 83 is abelian-square-free at every half-length up to 41. So this
+constraint is another member of the "compatible with the copies and with a block generator" list, and it
+adds a prediction the record has not tested: no adjacent pair of half-blocks of equal length shares a
+multiset, at any `h` from 2 to 8 within a body.
+
+(iv) The published rich words show the other direction. Fici–Mignosi's "uniformly abelian-square rich"
+property (quoted in S2237-71) requires *every* length-`n` factor to carry at least `Cn²` abelian-square
+factors, and Thue–Morse and certain Sturmian words have it. So structured, highly non-random words can be
+*saturated* with repeated multisets, which is the opposite of what the eyes' flat histogram suggests: the
+record's near-flat histogram is a statement about the whole 1,027 glyphs, not about any local window, and
+the abelian-square census is the local counterpart that would test it.
+
+
 
 A de Bruijn sequence of order two over an 83-symbol alphabet has, by F2237-25 with k=83 and n=2,
 period `83² = 6,889`, and each of the 6,889 ordered pairs — including the 83 pairs `(a,a)` — occurs
@@ -673,6 +726,38 @@ glyphs). So fact 3, if it is a
   design constraint rather than an accident of large q, sits between the two: cheap enough to be plausible,
   expensive enough to be a real constraint.
 
+## Stage 4 addendum, fourth sitting: the sign and the lag profile of the dependence
+
+The three earlier sittings recorded the *strength* of the without-replacement dependence (a variance
+ratio, a relative-entropy bound) and concluded that only third-symbol structure separates a block draw
+from a maxentropic no-repeat chain. F2237-66 states the pairwise law in a form that adds one thing the
+earlier items did not: the sign and the lag profile.
+
+- **The correlation is a constant with a sign.** For any two distinct positions `i ≠ j` inside one
+  without-replacement block, `cor(X_i, X_j) = −1/(m−1)`, and the source stresses that this "depends only
+  on the population size and not on the number of type 1 objects". With `m = 83` that is exactly
+  `−1/82 = −0.012195`, the same number the note already derived twice (F2237-29's variance ratio, and
+  F2237-38's negative association), now with a textbook derivation and a composition-independence clause.
+- **The lag profile is flat, not decaying** (arithmetic on F2237-66). Because the draws in a block are
+  exchangeable, the covariance is the same for every pair of distinct positions, so a block draw's
+  indicator correlation at lag `k` is `−1/82` for *every* `k` while both positions lie in the same block,
+  with no decay in `k`. The maxentropic no-adjacent-repeat chain has the second eigenvalue `−1/82`
+  (arithmetic recorded earlier), so its lag-`k` correlation is `(−1/82)^k`: `−0.0122` at lag 1,
+  `+0.000149` at lag 2, `−1.8×10⁻⁶` at lag 3. An independent source has 0 at every lag. So the *shape in
+  k* — constant versus alternating-and-decaying versus flat zero — separates the three mechanisms, and it
+  does so with a signed statistic rather than a count.
+- **A consistency check on this note's own arithmetic.** Substituting `r = 1`, `m = 83` into
+  F2237-66's variance gives `k(1/83)(82/83)(83−k)/82 = k(83−k)/83²`, which is exactly the expression this
+  note obtained from F2237-29's factorial moments. Two independent presentations of the finite-population
+  correction therefore agree on the number used in the Stage 4 bullet, and the correction is a factor
+  `(83−k)/82` on the independent variance: 0.012 at `k = 82`, 1.000 at `k = 1`.
+- **What this does not do.** It does not strengthen the marginal case. At `n = 1,027` a correlation of
+  `−0.0122` per pair is far below what 1,026 usable pairs can resolve without pooling, and pooling across
+  lags is exactly what the recorded copy windows corrupt. It is a prediction with a clean shape, not a
+  measured effect, and no such statistic was computed here.
+
+
+
 ## Stage 5 · what was followed, and what was declined
 
 Lane 2's not-yet-visited entry after 2237 is "the references met in the coding and probability reading",
@@ -690,6 +775,16 @@ guesses: `immink.com` served a 114-byte stub to every path tried, and the CMRR b
 is the one cited. The Maple packages were not downloaded and nothing depends on them. Nothing from
 the famous-puzzle history, from 2228's attack minimums, 2230's card protocols, 2234's sample-size and
 selection material or 2236's shuffle mixing was reopened.
+
+**Fourth sitting.** Lane 2's remaining note after this step is still "the references met in the coding and
+probability reading", and the fourth sitting followed it to the two references the earlier sittings had
+left as second-hand: the hypergeometric's own textbook moments (S2237-69, which replaced a re-derivation
+from a paper's factorial moments with a stated theorem and turned up the composition-independence clause)
+and an introductory teaching statement of the same model (S2237-70). The abelian-square route, whose
+author listing returned 404, was reached instead through Simpson's survey (S2237-71), which supplies the
+multiset-copy definition, the 2/3/4-letter thresholds and the h=1 coincidence with eye fact 2. One further
+route was declined rather than guessed — Project Euclid's Diaconis–Freedman full text (bot wall) — so the
+1980 original stays unread and is recorded as a dated negative.
 
 ## Ideas (none run)
 
@@ -711,6 +806,8 @@ selection material or 2236's shuffle mixing was reopened.
 | I2237-14 | Shortest-square census (F2237-52 and the distance-w correction): for each body find the smallest half-length h ≥ 1 for which some `xx` with |x| = h occurs adjacently, the number of squares at each h up to 6, and the longest square-free prefix. | This is the sharpest single test the reading produced. Fact 2 already forbids h = 1. A distance-w encoder forbids every square with h ≤ w and permits h > w, so the shortest observed square gives the bound `w < h_min` directly; a square-free generator predicts no square at any h, and the memory-1 chain permits h ≥ 2 freely. One integer separates three mechanisms. | 20–30 min, bookkeeping |
 | I2237-15 | Sliding 83-window permutation check: at every start position in each body, ask whether the 83 consecutive glyphs are all distinct, and pool the indicator over the roughly 300 available windows. | A block draw with block length 83 gives a permutation window at each block start, up to body truncation; a maxentropic no-repeat chain gives a permutation window with probability `83!/83^83 = 2^{-115.2}`, i.e. never. Unlike I2237-2's prefix curve this uses every window, and unlike I2237-6 it does not depend on where a renewal would start. | 30 min, no solver |
 | I2237-16 | Gap-ratio census of the recorded windows (F2237-63, F2237-64): for each of the windows of facts 6/8, take the observed offset and length and form `α = gap/length`; then compare the length against the random-stream prediction `(α+1)·1.569` glyphs at k=83, n=1,027, and report the *smallest* α among the windows. | This is the reading's sharpest reframing: a 30-glyph copy at offset 543 is exactly what a random 83-ary stream of this size produces, so the informative quantity is α and not the length. If every window has α near or above the random prediction, the copy evidence is much weaker than the record's framing suggests; if any window has α of 1–2 at a length of 20 or more, no random stream explains it. | 20–30 min, bookkeeping on the recorded offsets only |
+| I2237-17 | Signed lag-correlation profile (F2237-66, fourth sitting): pool the indicator `1[x_i = a]` over the 83 labels and, for each lag `k = 1…12`, form the pooled correlation of `1[x_i = a]` with `1[x_{i+k} = a]` outside the recorded copy cells. The three references are `−1/82` flat in `k` (a block without-replacement draw, correlation independent of lag and of composition), `(−1/82)^k` alternating and decaying (the maxentropic no-adjacent-repeat chain), and 0 (independent draws). | The prediction is about the *shape in k* and carries a sign, which no other statistic in this list does: a block draw is flat at `−0.0122`, a Markov reader alternates `−0.0122, +0.00015, −0.000002`, an independent source is 0. At 1,026 pairs a single lag cannot resolve `0.0122`, so the test is only meaningful pooled, and the pooled null must carry the copy mask. It is a test of block length as well as of mechanism, since the flat stretch ends at the block boundary. | 45–60 min plus a copy-masked pooled null; the honest expectation is a null result, and reporting it as descriptive is the point |
+| I2237-18 | Abelian-square (multiset-copy) census: for each body and each half-length h = 2…8, ask whether any adjacent pair of blocks `u, v` with `|u| = |v| = h` has equal Parikh vectors (F2237-68). At h = 1 this is the recorded no-double fact; at h ≥ 2 it is a constraint no source in this note has measured on the eyes. A block draw predicts zero at every h up to 41 (arithmetic on the definition), a maxentropic no-repeat chain predicts a computable small number, and a Thue–Morse-like rich word predicts many. | It extends the shortest-square test (I2237-14) from exact copies to same-multiset copies, which is the weakest form of "the flat histogram repeats": a hit at h = 2–3 would be a designed aggregate signature that no random 83-ary stream would produce, and a clean zero at every h is the expected outcome and must be reported as such. Cheap because the count is a few thousand integer comparisons and needs no cell table. | 20–30 min, bookkeeping; no solver, no fit |
 
 ## Found, not read
 
@@ -773,6 +870,22 @@ Third sitting (2026-12-02), each a dated negative:
   bytes; the same author's arXiv:1102.5727 was read instead (S2237-56), so nothing is lost but the mirror
   is recorded.
 
+Fourth sitting (2026-12-02), each a dated negative:
+
+- Project Euclid's full-text page for Diaconis and Freedman, "Finite exchangeable sequences" (*Ann.
+  Probab.* 8, 1980) returned a 1,053-byte bot-wall shell (Distil/Incapsula iframe) to a normal browser
+  user agent, so the 1980 original was **not** read and the `2k/n` total-variation bound is still quoted
+  only at second hand through S2237-27. Dated negative; no bypass attempted.
+- `arxiv.org/a/keranen_v_1` (the author listing that would lead to Keränen's own abelian-square papers)
+  returned HTTP 404 with a 5,404-byte error page. The abelian-square *literature* was then reached
+  instead through the survey arXiv:1802.04481 (S2237-71), whose PDF served normally; Keränen's 1985
+  paper itself, and the Evdokimov and Pleasants constructions, were **not** read, so the morphism is
+  quoted only as the survey describes it and no growth-rate number for four-letter abelian-square-free
+  words is claimed here.
+- The LibreTexts path for Siegrist's §12.2 returned HTTP 404 although the same chapter on the author's
+  own open service (randomservices.org) served normally and is cited as S2237-69; the mirror is recorded
+  only so a later reader does not retry it.
+
 ## Limits and controls
 
 Every number is quoted with the source's own alphabet, population, sample size and constraint; where I
@@ -792,6 +905,12 @@ statement about a *block*, not about a 1,027-glyph stream; the Kautz name and or
 papers that state the same definitions, and the arithmetical readings of `d=82`, of the 6,806 arcs and of
 the `(83/82)^ℓ` vertex ratio are mine; the two-class occupancy formula is a with-replacement model; and
 the bound `E[X] ≥ 1/p_min` is elementary and labelled as arithmetic, not attributed to S2237-52.
+Fourth-sitting caveat: the flat-in-`k` correlation profile is arithmetic on F2237-66's single-pair
+covariance plus exchangeability within a block; no source read states the lag profile, and the
+alternating `(−1/82)^k` profile is arithmetic on the `J − I` eigenvalue already used. The abelian-square
+material is quoted from one survey (S2237-71) and the constructions it cites were not read, so nothing
+here bears on the *number* of abelian-square-free words over four letters; the only use made of it is the
+definition, the alphabet thresholds, and the observation that h=1 coincides with the recorded fact.
 
 ## Summary (five lines)
 
@@ -815,8 +934,10 @@ The observation that would separate the mechanisms is a one-cell count — equal
 whether trigrams repeat — not the marginal histogram and not a block table, since an 83-ary m=2 test
 needs 6,889 cells against 1,018 pairs and NIST's own rules cap the block length at 4 at this size; the
 sharpest addition from the third sitting is the shortest adjacent square, whose half-length bounds a
-distance-w encoder from above and vanishes under a square-free one, so one integer still separates three
-mechanisms; fifteen untested ideas are listed above and none was run. The no-repeat digraph is the Kautz
+distance-w encoder from above and vanishes under a square-free one, and the sharpest from the fourth is
+the *shape in lag* of the indicator correlation, which is flat at `−1/82` for a block draw, alternating
+and decaying as `(−1/82)^k` for a maxentropic no-repeat chain, and zero for independent draws, so one
+signed profile separates three mechanisms; eighteen untested ideas are listed above and none was run. The no-repeat digraph is the Kautz
 digraph `K(82,1)` with 83 vertices and 6,806 arcs; flatness is the *fastest* histogram for coupon
 completion (any skew can only delay it, and a least label at probability `p_min` forces `E[X] ≥ 1/p_min`),
 so the two recorded facts pull in the same direction rather than trading off; and square-freeness, which

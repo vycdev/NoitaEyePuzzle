@@ -26,9 +26,12 @@ items, which are not ideas and are not counted here. It ran in three sittings (2
 | 2026-12-02 / Tier1 / I2237-15 | Sliding 83-window permutation check: at every start position, ask whether the 83 consecutive glyphs are all distinct, and pool over the roughly 300 available windows. | A block draw with block length 83 gives a permutation window at each block start; a maxentropic no-repeat chain gives one with probability `83!/83^83 = 2^{-115.2}`. Uses every window rather than a prefix. | 30 min, no solver |
 | 2026-12-02 / Tier1 / I2237-16 | Gap-ratio census of the recorded windows: for each window take `α = offset/length`, compare its length with the random-stream prediction `(α+1)·1.569` glyphs at k=83, n=1,027, and report the smallest α. | A 30-glyph copy at offset 543 is exactly what a random 83-ary stream of this size produces, so length alone is not surprising; the informative quantity is α. Windows with α near the random value weaken the copy evidence, and any window with α of 1–2 at length 20+ has no random explanation. | 20–30 min, bookkeeping on the recorded offsets only |
 
+| 2026-12-02 / Tier1 / I2237-17 | Signed lag-correlation profile: pool the indicator `1[x_i = a]` over the 83 labels and, for each lag k = 1…12, take the pooled correlation with `1[x_{i+k} = a]` outside the recorded copy cells. A block without-replacement draw predicts `−1/82` flat in k; the maxentropic no-adjacent-repeat chain predicts `(−1/82)^k`, alternating and decaying; independent draws predict 0. | Predicts about the published glyphs: the *shape in k* of a signed quantity separates three generators that the marginal facts cannot separate, and the flat stretch ends at the generator's block boundary, so it also reads a block length. | Rough cost: 45–60 min plus a copy-masked pooled null; the honest expectation is a null result and it is reported as descriptive. Not run. |
+| 2026-12-02 / Tier1 / I2237-18 | Abelian-square (multiset-copy) census: for each body and each half-length h = 2…8, ask whether any adjacent pair of blocks u, v with |u| = |v| = h has equal Parikh vectors. At h = 1 this is the recorded no-double fact; at h ≥ 2 nothing in the record has measured it. | Predicts about the published glyphs: a block draw is abelian-square-free at every h up to 41, a rich Thue–Morse-like word is saturated with such pairs, and a hit at h = 2–3 would be a designed-aggregate signature no random 83-ary stream produces. | Rough cost: 20–30 min, a few thousand integer comparisons, no cell table, no solver. Not run. |
+
 Summary for the ledger (two sentences):
 
-Reading only. Sixty-eight public sources on sampling without replacement, occupancy and coupon collection,
+Reading only. Seventy-one public sources on sampling without replacement, occupancy and coupon collection,
 constrained-channel capacity, Smirnov and square-free words, de Bruijn and universal cycles, Costas arrays,
 group sequencings and sequence-matching extremes show that a 1,027-glyph 83-label stream cannot be one
 without-replacement run, that the no-adjacent-repeat constraint costs only 0.0175 bits per symbol and makes
@@ -39,4 +42,6 @@ readings change how the record should be framed: flatness is the fastest histogr
 exact flatness is a real design constraint costing 256 bits at this length rather than a neutral symmetry;
 and the longest *gapped* repeat in a random 83-ary stream of 1,027 glyphs grows like `(α+1)·1.569`, so a
 30-glyph copy is unremarkable at gap ratio 18 and the discriminating quantity is the gap, not the length;
-sixteen tests are written down and none was run.
+a fourth sitting adds that the without-replacement dependence is a *signed constant* `−1/82` independent of composition,
+so a block draw's indicator correlation is flat in lag while a maxentropic no-repeat chain alternates and decays, which is
+the sharpest cheap separator the reading produced; eighteen tests are written down and none was run.

@@ -237,3 +237,34 @@ f9f391fe66041a00d843b42ff3d7658e50e79e76345c47999ecc5f99f9156a20  notes/gather/G
 
 Totals for the whole step: 68 sources (S2237-1…68), 65 information items (F2237-1…65), 16 ideas
 (I2237-1…16), all unrun; 82 minutes of wall clock; `check_artifact_budget.py` PASS on the staged set.
+
+## Fourth sitting (2026-12-02, 00:47–01:12 UTC)
+
+Fetch log. All requests were GETs from a normal browser user agent, one at a time, to public pages; no
+login, no paywall, no download of anything gated. Files were saved under the ignored
+`generated/gather_2237_s4/` and only grep/sed windows were read.
+
+```
+https://projecteuclid.org/.../Finite-exchangeable-sequences/...  1053 B   bot-wall shell (Distil iframe)  REFUSED
+https://stats.libretexts.org/.../12.02_Hypergeometric_Distributions  404
+https://openstax.org/books/introductory-statistics-2e/pages/4-5-hypergeometric-distribution  279729 B  200  -> S2237-70
+https://www.randomservices.org/random/urn/Hypergeometric.html  42101 B  200  -> S2237-69
+https://arxiv.org/a/keranen_v_1  5404 B  404
+https://arxiv.org/search/?query=abelian+square-free...  132229 B  200  (listing only, no item taken)
+https://arxiv.org/search/?query=%22abelian+squares%22  200  (listing only, no item taken)
+https://arxiv.org/pdf/1802.04481  134139 B  200  -> S2237-71
+```
+
+Extract hashes of the saved copies (the copies themselves were deleted after this line was written):
+
+```
+d68915546f6a5bd5cd1a5af32e00d338689fb4499e248c146b2108967d587345  ab.pdf   134139 B
+50751c6fc8a8c5e338225c265400a9ec2d6c0bbaacc9da64d18e1d0b434df94c  ab.txt    10789 B  (pypdf, pages 1-6)
+79ab9e24168f4a9b08cef226f261649320e45fe1412de89d01fe1ea3a7c8dd6a  rs.txt    29998 B  (tag-stripped)
+75173605cc3cb551653b1da9bf69103745d170f2dde32f22bf6d714fe0dcdacf  os.html  279729 B
+```
+
+Totals for the whole step, after this sitting: 71 sources (S2237-1…71), 68 information items
+(F2237-1…68), 18 ideas (I2237-1…18), all unrun; 105 minutes of wall clock from 23:23:41 UTC to
+01:08 UTC; `check_artifact_budget.py` run on the staged set. Nothing was simulated, fitted, rendered
+or computed on the eyes, and `scratch/` was not touched.
