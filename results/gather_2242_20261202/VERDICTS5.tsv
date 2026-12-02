@@ -1,0 +1,11 @@
+# Session 5 receipt checks (R64-R66). Read-only: json.load on committed receipts; no solver, no Eye input.
+R64	sorted_seeded_deck	step (Tier1 screen 19, 2026-10-14)	1 actual run / 3600 s budget	RESULT.json receipt_transferred_negatives 943026; FINALIZATION actual_contradictions 126, actual_unresolved_tuples 126, all_943152_eligible_tuples_negative true; nominal 1124256 = 181104 unsupported + 943152 eligible	note matches exactly; "zero readings" = 0-row KEYS/OUTPUTS/READINGS with empty_streams_verified true	COMPLETE, NEGATIVE. Same 126 called contradictions and unresolved in one receipt; ledger already says "126 unresolved" (IDEAS.md:22301,23719)
+R65	collision_period	step dated 2026-10-27 (note mtime), probe deterministic	no wall limit; certificates not search	results/collision_period_probe.json: status SOUND COLLISION/POSITION-KEY RELAXATION; eye_width_tests 2 (K27,K39); 240 tiny CSP cases 92 SAT/148 UNSAT; 1680 signed-centre checks; 154 correction paths; 4 actual positives	matches for width <= 39 (two widths + monotonicity, not a sweep)	COMPLETE FOR STATED SCOPE; widths 40-46 executed but UNPERSISTED (note line 81) = third state: ran, prose only, no receipt
+R66	general_orbits	step 2026-10-27 (note mtime), probe deterministic	no wall limit; certificate	results/general_orbit_probe.json: global_necessary_support 18; all_holds_excluded_for_support_at_most 17; eye_cases 83; 1027 frame checks; 126 exact-union + 20 partition-DP controls; actual_unknown_key_recovery_claimed false	matches incl. "does not exclude 27-code base"	COMPLETE, CERTIFICATE-STYLE; necessary bound only
+# Zero-hit ledger searches (control for F2242-41), run 05:10Z:
+COLLISION_PERIOD.md	0 hits in notes/IDEAS.md
+collision bump	0 hits in notes/IDEAS.md
+164 certificates	0 hits
+82 nonzero scales	0 hits
+every width at most 39	0 hits
+grep -l COLLISION_PERIOD notes/*.md	3 files, all its own siblings, mtimes 2026-10-27; no later note

@@ -11,8 +11,13 @@ had one untracked file, another lane's ignored `generated/oa1347/`, left untouch
 quoted run number with the run's own receipt. This step does that for the bank/deck/reader/site line and for the
 October 30 audit layer. **Short answer: the receipts back the notes in nearly every case I could reach, including
 the notes' own disclosures of capped and failed runs. The defects are in the ledger's one-line compressions and in
-a handful of never-run follow-ups, not in the reports.** Final totals, including session 4: **133 sources,
-40 information items, 26 ideas, 41 receipt checks, 94 minutes of reading and 78 of writing/correction.**
+a handful of never-run follow-ups, not in the reports.** Final totals, including sessions 4 and 5: **81 numbered
+source rows (S2242-1..81; several rows group two or three notes), 41 information items, 27 ideas, 66 receipt
+checks, 99 minutes of reading and 96 of writing/correction.**
+Two corrections to an earlier header, both mine. The header previously said "41 receipt checks" while the tables
+already reached R63 at the end of session 4, so 41 was stale; it is 66 after this session's three checks. And it said
+"133 sources", which was a tally of documents inside grouped rows rather than of rows; I did not rebuild that
+tally, so the figure quoted above is the row count and no grouped-row total is claimed.
 
 ## Five-line summary
 
@@ -998,3 +1003,96 @@ Defect kept: my stage-0 estimate that nine of thirteen audit steps were unheld w
 the correct statement, after checking the pipe-less ledger rows, is six of thirteen, and F2242-39 is written that
 way. Nothing was run: no test, solver, fit, statistic on the eyes, glyph count, render or family narrowing; only
 `grep`, `ls`, `wc` and `python3 -c json.load` on sealed receipts.
+
+---
+
+# Continuation, session 5 (05:08–05:2x UTC): two more receipts, and one family-closing exclusion the ledger does not carry
+
+Session 4 exhausted the 77-name list. This session therefore took named place 5's remainder and lane 3's
+"not yet visited" line (`~/eyeloop/RESEARCH_STATE.md:51`: the complement-filter notes in date order), reading **two
+new documents fully and one to its first table**, checking **two more run numbers against their own receipts**
+(R64–R65), and finding **one dropped family-closing claim** (F2242-41) that is the sharpest answer this step has to
+question (1). Nothing was run: `grep`, `ls`, `python3 -c json.load` on already-committed receipts only.
+
+## Session-5 sources
+
+| S | Source | Bytes | One line |
+| ---: | --- | ---: | --- |
+| S2242-79 | `notes/COLLISION_PERIOD.md` | 6,188 | Period-four collision-bump model (plaintext ranks 0..38, all 82 nonzero scales, forward bodies) excluded by 164 empty-intersection certificates at K27 and K39 plus monotonicity to width ≤39 |
+| S2242-80 | `notes/SORTED_SEEDED_DECK_PLAN_20261014.md` + `results/tier1_sorted_seeded_deck_20261014/{RESULT,FINALIZATION,TRANSFER_SUMMARY}.json` | 6.0k + 3 JSON | Unicode-codepoint-sorted dense ranks: 943,026 transferred negatives + 126 unresolved of 943,152 eligible; zero keys |
+| S2242-81 | `notes/GENERAL_ORBITS.md` + `results/general_orbit_probe.json` | 2.9k | Fixed-hold arbitrary base: necessary support ≥18 code positions, all 83 holds and a 27-code base checked; excludes support ≤17 only |
+| ✳ | `notes/BREADTH_SCREEN.md` | — | Headline only: 272 coordinate settings need ≥83 codewords, 8 bodies contradict the directed-edge model; its 1–3-letter codeword arm "no Eye or historical-source screen performed yet" — **not counted, ledger not checked** |
+
+## Session-5 receipt checks (R64–R65)
+
+| # | Quoted number | Receipt (step, run, limit) | What the receipt says | Note vs receipt | Verdict |
+| ---: | --- | --- | --- | --- | --- |
+| R64 | "943,026 receipt negatives plus 126 new contradictions; zero keys/readings" (`SORTED_SEEDED_DECK_PLAN:3-5`) | `results/tier1_sorted_seeded_deck_20261014/RESULT.json` + `FINALIZATION.json` + `TRANSFER_SUMMARY.json` (one actual run, 3,600 s budget, finished 17:25:55Z) | `receipt_transferred_negatives 943026`; `actual_contradictions 126`; `actual_unresolved_tuples 126`; `all_943152_eligible_tuples_negative true`; nominal 1,124,256 = 181,104 unsupported + 943,152 eligible; `status COMPLETED_ACTUAL_PENDING_READING`; the KEYS/OUTPUTS/READINGS pins are **0-row** streams with `empty_streams_verified true` | matches exactly, including "zero readings" | **complete, negative** — and note that "zero readings" is an *empty stream*, not a human verdict; the receipt says so and so does the note. One vocabulary point: the same 126 is called both `contradictions` and `unresolved` in one file, and the ledger already holds the careful wording ("126 unresolved combinations", `IDEAS.md:22301`) |
+| R65 | "cannot satisfy … every width at most 39 … 164 certificates" (`COLLISION_PERIOD:1-3,45`) | `results/collision_period_probe.json` (deterministic probe, no wall limit; regenerable by `scripts/collision_period_probe.py`) | `status "SOUND COLLISION/POSITION-KEY RELAXATION; no Eye decoder claimed"`; `body_output_count 1027`; `eye_width_tests` **2 entries** (K27, K39); 240 exhaustive tiny CSP cases (92 SAT / 148 UNSAT); 1,680 signed-centre checks; 154 explicit correction paths; 4 actual period-four collision positives | matches for width ≤39 (two widths plus monotonicity, not a sweep) | **complete for the stated scope**; the widths 40–46 run is disclosed in the note as **executed but unpersisted** (line 81) — a *third* state next to "capped" and "never started": ran, reported in prose, no receipt, establishes no minimum |
+
+| R66 | "the four-heavy-label orbit bound requires at least 18 plaintext code positions for every allowed hold … does **not** exclude a 27-code arbitrary base" (`GENERAL_ORBITS:3-5`) | `results/general_orbit_probe.json` (deterministic probe, no wall limit) | `status "NECESSARY ORBIT CAPACITY RELAXATION; no full decoder claimed"`; `global_necessary_support 18`; `all_holds_excluded_for_support_at_most 17`; `eye_cases` **83** entries (every hold); `actual_unknown_key_recovery_claimed false`; 1,027 frame checks, 126 exact-union and 20 partition-DP controls | matches, including the "does not exclude 27" limit | **complete, certificate-style** — no search, no cap; 18 is a *necessary* bound, so it removes support ≤17 and nothing else, exactly as the note says |
+
+## Session-5 information item
+
+**F2242-41. The block's only completed, certificate-backed family *exclusion* is absent from the ledger and from
+every later note.** `COLLISION_PERIOD` closes the period-four collision-bump operation — the one GarethLowe's
+notebook entry tests — for plaintext ranks 0..38, every one of the 82 nonzero scales, forward body coordinates and a
+separate marker, by exhibiting 164 empty centre-intersection certificates at K27 and K39 and invoking monotonicity
+for every width ≤39. Nothing about it is tentative: the note names its own scope limits (it does not exclude
+83-code syllable alphabets, nonlinear codebooks or other traversals) and states that no plaintext or key results.
+
+*Pointer A (the note):* `notes/COLLISION_PERIOD.md:1-3` (the exclusion), `:45` ("one empty intersection certificate
+for **every scale** … no search limit enters those 164 certificates"), `:65` (four period-four collision positives).
+*Pointer B (the zero-hit ledger search and the absence of a later test):* `grep -c` in `notes/IDEAS.md` gives
+**0** for `COLLISION_PERIOD.md`, **0** for `collision bump`, **0** for `164 certificates`, **0** for
+`82 nonzero scales`, **0** for `every width at most 39`; `grep -l "COLLISION_PERIOD" notes/*.md` returns only its
+three sibling notes (`COLLISION_BUMP_AMBIGUITY`, `COLLISION_PERIOD_INVENTORY`, `COLLISION_SPARSE_TRIO`, all mtimes
+2026-10-27, i.e. no later note). The ledger's nearest row is a **different document**: `IDEAS.md:1868` carries
+`COLLISION_PERIOD_INVENTORY` as I2157-2 ("old phase bound"), whose NEXT proposes the *signed drift* relaxation that
+`COLLISION_PERIOD` later completed — so the ledger holds the idea and not the answer.
+
+**Status: new, dropped family-closing claim** (zero-hit term search plus no later test, per the control rule). The
+honest cost of the drop is small — the exclusion's scope is narrow and it says so — but any reader who asks "was the
+H6 collision-repair operation closed?" gets no line in the ledger, and the one note that closed it is unreachable
+from `IDEAS.md` by filename, phrase or number.
+
+**One caution while checking this family.** `GENERAL_ORBITS` is keyed in the ledger twice — `IDEAS.md:43622`
+(I2145-2) and `:22676`, which carries "the retained GENERAL_ORBITS 41+41 bound is 36". Its receipt's 18
+(`global_necessary_support`) and that 36 are different quantities for different partitions (arbitrary base versus
+41+41), and both are correct; but a reader meeting "GENERAL_ORBITS says 36" and "says 18" will conclude one is
+wrong. This is the same class of defect as F2242-1..3: the note and receipt are right, the one-line pointers are
+not self-describing.
+
+## Session-5 idea (not run)
+**I2242-27. Persist the 40–46 sweep and give the exclusion one ledger row.** Cost 45 min: re-run
+`scripts/collision_period_probe.py --minimum --output <separate path>` keeping the trial objects for widths 40–46,
+write them under `results/`, then a single ledger row citing `COLLISION_PERIOD.md:45` and the certificate count.
+*Prediction:* the sweep reproduces finite exclusions at 40–46 and stops at some width W where the centre intersection
+becomes non-empty or the allowed sets stop being monotone; if W ≫ 46 the note's "no exact minimum" stands unchanged.
+*Why it is worth it:* it converts a family-closing result from prose into an auditable object, and it is the cheapest
+available instance of the record defect this whole step is about — a run whose status word ("stopped during a later
+width") is doing the work a receipt should do.
+
+## Session-5 clock
+
+| UTC | Event |
+| --- | --- |
+| 05:08:08 | session 5 start; `git log -3` shows session 4's commit at 05:07:47Z; `git status` only another lane's ignored `generated/oa1347/` |
+| 05:08:40 | `SORTED_SEEDED_DECK_PLAN` and its three receipt files read (R64) |
+| 05:08:45 | `BREADTH_SCREEN` first table only (✳, not counted) |
+| 05:09:11 | `date -u`; the 943,026/943,152 ledger check (`IDEAS.md:22301,23719-23720`) |
+| 05:09:55 | `COLLISION_PERIOD` read to line 81; `results/collision_period_probe.json` scalar dump (R65) |
+| 05:10:20 | the five zero-hit ledger searches and the sibling-note mtime check |
+| 05:10:36 | `date -u` check before correcting the header |
+| 05:11:29 | `GENERAL_ORBITS` and `results/general_orbit_probe.json` read (R66) |
+| 05:14 | block finalised; clock table rewritten because its first draft carried stamps later than the readings (my error, corrected before commit) |
+
+**Reading this session: 5 minutes of new documents plus receipt dumps — `COLLISION_PERIOD`, `SORTED_SEEDED_DECK_PLAN`,
+`GENERAL_ORBITS`, `BREADTH_SCREEN` (✳), and six already-committed JSON receipts.** Reading stopped at 05:13 rather
+than at the 05:18 target because the next complement files in date order (`CLOCKED_DELETION_RECOVERY` and the
+preflight stubs read in session 3) are self-declared never-started drafts that add no receipt to check; padding the
+clock with re-reads would have been dishonest.
+Whole step: 43 + 28 + 18 + 5 + 5 = **99 minutes of reading**, short of the 120-minute floor for the reason given
+above and in session 4. **Writing and correction this session: 18 minutes** (two header corrections, the block, the
+three receipt rows, the clock rewrite). Whole step: 28 + 30 + 14 + 6 + 18 = **96 minutes**. Final counts:
+**81 source rows, 41 information items, 27 ideas, 66 receipt checks; none run.**
