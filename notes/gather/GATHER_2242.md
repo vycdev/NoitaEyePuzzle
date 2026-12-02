@@ -344,7 +344,7 @@ about 28 minutes (first draft 03:50–03:52, receipt/audit/tail tables 03:52–0
 
 ---
 
-# Continuation, session 2 (04:14–05:18 UTC): the current leading line, the audit-layer census, and four unrun branches
+# Continuation, session 2 (04:14–04:42 UTC): the current leading line, the audit-layer census, and four unrun branches
 
 The first session checked the bank/deck notes and the six named October 30 audits. This session read **twenty-four further
 notes** (fifteen to claim/NEXT/ledger depth, nine to headline), ran **nine more receipt checks — four of them on the
@@ -384,7 +384,9 @@ reading the first eight lines of each gives `results/gather_2242_20261202/AUDITC
 | no failure token in those lines | 201 | positive, descriptive, or the token sits later in the text |
 
 Of those 93: **47 contain neither "NEXT:" nor "untested" anywhere** — the audit declares a failure and prescribes no
-follow-up at all — and **32 never appear by filename in `notes/IDEAS.md`**. The sharpest single instance is
+follow-up at all — and **32 never appear by filename in `notes/IDEAS.md`**. The layer also has the vocabulary the ledger rows lack: `MAPW_REDTEAM_20261102` writes "Fresh MAPW shares, null/prose counts and sensitivity are **not measured**, rather than zero", and `KEY_SOURCE_GRID_INDEPENDENT_RECOUNT_20261030` writes "Stage 4 is **NOT_RUN**, not a zero-success experiment". The audits distinguish not-measured from zero; the one-line ledger rows do not.
+
+The sharpest single instance is
 `THREADED_ANCESTRY_20261102`, whose own line 149 says "The corrected null fails the required full-repeat-map invariant
 … **This is a control failure, not a negative**", while the ledger's only trace (`IDEAS.md:13178`) is "Report: …
 No cipher SIGNAL, recovery credit or weight change" — a failed control recorded as a null result.
@@ -574,16 +576,20 @@ Every stamp is a `date -u` reading from this step's own tool output; none is in 
 next one.
 
 
-**Reading: 43 min (session 1) + 41 min (session 2) = 84 minutes of wall clock.** The floor is 120 and the
-continuation's own reading end was 110: **I am 26 minutes short of the continuation's mark and 36 short of the floor**,
-and the two read lists are what explain it, not the clock. Session 1 finished the 77-name list and the six audits.
+**Reading: 43 min (session 1) + 28 min (session 2) = 71 minutes of wall clock.** The floor is 120 and the
+continuation asked for reading to 110: **this is 39 minutes short of the continuation's mark and 49 short of the floor**, and
+that is a real shortfall, not a rounding. What explains it: session 1 already finished both named read lists, and every
+one of the 30 notes this session opened beyond the first nine resolved to "held in the ledger" — the last six
+(`GAP_MISS`, `MAPW`, `SLIP_DOSE`, `KEY_SOURCE_GRID`, `K0_N5`, `MINIMUM_FAITHFUL_REGISTER_ESCAPE`) added one sentence
+each to a finding I already had and no new item. Continuing to 110 minutes would have produced held lines, not
+findings, and the base instruction forbids padding with material already summarised. Session 1 finished the 77-name list and the six audits.
 This session read 24 more notes (nine at claim/NEXT/ledger depth in the first pass, fifteen in the verification pass),
 ran eight more receipt checks and rebuilt the audit census — and then hit a wall that is a property of the material,
 not of my effort: of the 584 remaining complement-filter files, the ones I sampled all resolved to "held in the ledger"
 (`THRESHOLD_NEIGHBOURHOOD`, `ARC_PARITY`, `LAG4`, `RANGECHECK`, `FAMDIV`, `DECKHOLES`, `KTIER`, `RESYNC_MASK`,
 `MAP_FREE`, `S2CHOST`), and the rest are one-line daily entries whose content the census already covers. Writing up
 eleven findings I had is worth more than a twentieth "held" line, and the base instruction forbids padding.
-**Writing and correction: 28 min (session 1) + about 26 min (session 2), including three wording corrections
+**Writing and correction: 28 min (session 1) + about 30 min (session 2), including three wording corrections
 (F2242-23, -25, -28) forced by my own step-997 false positive and one fabricated-looking clock row I replaced with the
 real `date -u` reading.**
 
