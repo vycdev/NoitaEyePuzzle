@@ -120,3 +120,11 @@ Corrections kept on purpose (this sitting):
 
 Reading span of this sitting: 01:50:28 → close, about 25 minutes of wall clock at the sampled times, of which
 roughly 18 is reading. Whole step: about 80 minutes of wall clock from 00:54:22, and about 60 of reading.
+
+Late additions, same sitting:
+
+| Clock | Stage | What had just happened |
+| --- | --- | --- |
+| 02:20 | 3 | Games Now! Online Jam #6 kick-off (`f5BdFV4_KgA`, 2,321 lines) swept; single "secret" is about jam visibility; negative |
+| 02:21 | 3 | UDIT masterclass (`Mc0D0COYWrg`, 2021-05-21, 2,253 lines) located and swept; 73:00–74:30 read: Purho credited with "ideas about secrets and lore" |
+| 02:26 | 6 | note, receipts, quotes, checkpoints, ledger and shortlist updated again; re-ran the map build, the map test and the artifact budget; amended commit and pushed |

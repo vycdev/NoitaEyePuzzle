@@ -185,3 +185,14 @@ formatted with `scripts/gather2238_caps.py`, word counts by `grep -ic`. No cooki
 No test, measurement, fit, glyph count or family narrowing. No Eye input file was opened or hashed. Nothing was
 posted, logged in to, purchased or transcribed. Large caption JSON and derived text under this result's ignored
 `generated/` were deleted at close-out; the hashes above and the quotations in the note are the receipts.
+
+### Late additions (same sitting, 02:20–02:30 UTC)
+
+| Source | URL | HTTP | bytes / lines | sha256 (first 16) |
+| --- | --- | --- | --- | --- |
+| S2238-46 | https://www.youtube.com/watch?v=Mc0D0COYWrg (UDIT masterclass, Teikari 2021) | 200 | 1,489,000 B, 2,253 lines | fetched, scratch deleted |
+| S2238-47 | https://www.youtube.com/watch?v=f5BdFV4_KgA (Games Now! Jam #6 kick-off, Teikari 2022) | 200 | 1,552,000 B, 2,321 lines | fetched, scratch deleted |
+
+The masterclass supplies F2238-37 (the makers' own division of credit: Ollie the shaders and sound, Purho "the
+one who started the game project" with "really nice ideas about secrets and lore"); the jam kick-off is a dated
+negative folded into F2238-35. Neither was re-read from an earlier note.
