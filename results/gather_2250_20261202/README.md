@@ -68,3 +68,32 @@ paywall or challenge bypassed.
 Only hand-sized rechecks of printed numbers, each labelled in the note: the type/token ratios of S2250-4
 (2.21M/36.2M vs 0.385M/62.2M) and the relative gap between the two Finnish IC values (0.0738 vs 0.0699). No
 evaluation at 83, at 1,027 or at any window length; the unicity formula is written and left unevaluated.
+
+## Per-source reading log
+
+What was actually opened, so the note's quotes can be audited without re-fetching.
+
+| Source | Sections read | Checks done |
+| --- | --- | --- |
+| S2250-1 (Finnish Sound Structure) | preface; §1 (standard variety); §3.1–3.2; §4 (quantity, geminates); §6.1.1 (vowel sequences), §6.1.2 (harmony), §6.2.1–6.2.3 (consonant sequences, word-final), §6.3 (#CV/#VV/#(C)VVCC); §7 with Tables 1–2; §8 with Table 3 and the minimal-word lists; §9.1 (stress); §11 (orthography) | every quoted sentence re-found in `fss.txt` after whitespace/hyphen normalisation; page numbers taken from the `[[pNN]]` markers |
+| S2250-2 (word lengths) | abstract; §2 corpus table; §3.1–3.2 method; §4.1 means and shapes; §4 word-length entropy; Conclusions | the Finnish 10.15M token count, the ∼8 and 4.9 means, the 2–3 peak/dip/plateau sentence, and the "smaller for both Germanic and Finnish" sentence |
+| S2250-3 (UD morphemes) | §§3–4: treebank choice, 10,000-form training sets, 300-word test sets, the morpheme sentence | the 1.9/1.7/1.4 values and the 253-unique-form detail |
+| S2250-4 (segmentation) | §4 data, the Finnish/English token-and-type sentence, evaluation setup | 36,207,308 / 2,206,719 and 62,185,728 / 384,903 |
+| S2250-5 (Parole list) | whole resource page | "17 million written tokens" |
+| S2250-6 (Leipzig) | §§1–3; Table 3; Table 4 and its caption | the Finnish rows in both tables |
+| S2250-7 (word entropy) | preprint abstract, §2, §3, §5, §6.1; journal abstract, §5.1–5.2, §6.1–6.2, §4.4 | 8.35/6.32; 9.14/1.12; 5.97/0.91; 3.17; 50 K-token cut-off; the register sentence |
+| S2250-8 (orthographic depth) | abstract; §2 lexicons; §3.1 and Table 1; §3.2; §3.4; §4.4 limitations | 0.029/0.039/0.936/1.103; 2.95/2.43; the 69% transcription figure; the plug-in sparse-data warning; the 1.065-bit spread and 0.025/0.12-bit robustness bounds |
+| S2250-9 (HistCiph) | abstract; §2; §3.1 normalisation; §4.1–4.3; §5; Limitations | 4.03–4.74, 4.32, 0.65–2.93, 1.55, 8.73–43.34, 14.58–119.36; the "37–138"/"39 and 83" sentence; the independent-key limitation |
+| S2250-10 (PLOS IC) | abstract; §2 text selection; §3 Latin and Spanish results; §4 discussion; Conclusions | the Latin and Spanish IC series and their σ; the "not a very fine discriminator" sentence; the diacritic-folding sentence |
+| S2250-11 (uOttawa handout) | pp. 12–13: IC definition, formula, Table 3 | Finnish 0.073796 and English 0.066895 in the same table |
+| S2250-12 (Ilta-Sanomat awards) | full body | no eye, panel or cipher mention |
+| S2250-13 (Muropaketti) | full body | the Epilogue/modding sentence and the 2024-04-09 date |
+| S2250-14 (fi.wikipedia) | full 651-character extract | no secrets section |
+| S2250-15 (psychlingdesc) | full page | the six corpora and the "not yet available" sentence |
+| S2250-16 (VISK §11–12) | both sections in full, Tables 3 and the two-text caption | the two proportions columns, n = 64,527 and 1,484, the position-dependence sentence, the three-consonant split rule |
+| S2250-17 (longest word) | full body | 102, 61, 30, 48 and 39-letter words; Kotus's "täysin keinotekoinen" |
+| S2250-18 (Tavutus) | the short rule and its link list | the two default rules |
+| S2250-19 (Vapriikki exhibition) | full page | the secrets sentences, no eye named |
+| S2250-20 (Kielikello 1/2003) | full article | the structural definition, 18 diphthongs and their restrictions, the Häkkinen 1978 test and the 1981 Language Board acceptance, the ambiguity sentence, the "no unconditional rule" sentence |
+| S2250-21 (R19-1007) | §4.2 (Finnish/Czech data), §4 (Czech 4.6 result) | 2,000 Finnish words; 4.6 is Czech; "biased towards longer words" |
+| S2250-22 (Kielikello 3/2001) | full article | 8.5 characters / 6.8 / 11.1; the earlier 7.5 and 7.4 figures; the lengthening/shortening conclusion |
