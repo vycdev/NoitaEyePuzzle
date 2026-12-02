@@ -91,3 +91,18 @@ into complete-index negatives.
 Procedural note for a later lane: the Korean Noita posts sit in a general medieval-games DCinside gallery
 (`aoegame`) whose **subject search does not index them**, so discovery there must use the recorded post
 numbers, not search.
+
+## Continuation (fifth session, 09:17–09:18)
+
+No new source, no item, no idea, and no new hypothesis row. The session spent its two reading minutes on
+the only objects the note still listed as open — the Korean wiki.gg page 4085 that a backlink of the eye
+page points at — and retried it three ways (`/ko/api.php`, `/ja/api.php` on the same pageid, and
+`/ko/rest.php/v1/page/<title>`). All three answered **403** with the same 407 KB Cloudflare interstitial
+("Just a second… - wiki.gg"), so the one Korean wiki body that could still matter is **unread**, and it is
+unread because of a platform wall rather than because it was skipped. The probe pages were deleted after
+their sizes were written down.
+
+For lane 1, nothing changes: the accepted rows are 1–17 above (sessions 1–4) and the carried ideas are
+I2248-1..13. The honest headline of the whole step is unchanged: the four-language record is derivative,
+the Chinese transcription of 2021-03-12 and the Chinese Ghidra post of 2024-07-20 are its only
+non-derivative bodies, and **no readable Eye text appeared in any of the four languages**.

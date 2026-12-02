@@ -112,3 +112,22 @@ time, and no worker pool was used.
 - Writing and correction, whole step: session 1 08:35–09:05, session 2 08:53–09:05, session 3 09:09–09:32,
   session 4 09:15–09:32. All times from `date -u`; hard limit 10:32Z not approached; no helper process and
   no worker pool (at most one foreground `curl` at a time).
+
+## Fifth session (2026-12-02, 09:17–09:18 reading, then writing)
+
+| # | UTC | What happened |
+| --- | --- | --- |
+| start | 09:17:24 | `date -u`; note, `git log -3`, receipts and pending rows read; nothing already listed re-read |
+| 1 | 09:17:56 | wiki.gg `/ko/api.php?action=parse&pageid=4085` → **403**, 407,329 bytes; `/ja/api.php` pageid 4085 → **403**, same size |
+| 2 | 09:18:03 | wiki.gg `/ko/rest.php/v1/page/<미스터리와 여러 이상한 것들>` → **403**, 407,604 bytes; all three are `<title>Just a second... - wiki.gg</title>` |
+| 3 | 09:18 | reading stops; probe files deleted (three challenge pages, 1.2 MB total); note and receipt edits, budget check, commit |
+
+- Probe log: the three curl calls ran sequentially (one process at a time), 20 s timeout each, with a
+  desktop User-Agent; sizes are `%{size_download}`. The 407 KB challenge pages carried no wiki content and
+  were removed after the sizes were recorded, so no fetched material was kept from this session.
+- **Reading, all five sessions: about 105 minutes** (63 + 22 + 11 + 7 + 2), 07:32–09:18, against the
+  120-minute floor. The continuation's 110-minute target (09:22) was not reached because the only open
+  objects left were the Cloudflare-walled Korean page and venues already negative.
+- **Writing and correction, all five sessions:** 08:35–09:05, 08:53–09:05, 09:09–09:32, 09:15–09:32,
+  09:18–09:40 (UTC). Hard limit 10:32Z not approached; no helper process left running; no worker pool
+  (never more than one `curl` at a time).

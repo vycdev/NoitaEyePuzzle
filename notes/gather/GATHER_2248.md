@@ -18,7 +18,10 @@ already listed, and added stage 6-continued, **S2248-25..30** and **F2248-29..32
 Chinese arrays). Its finds are marked "(cont.3)" where they touch an earlier line. A fourth session,
 09:10–09:15, was the only one to probe the **Korean and Japanese long-form blog platforms by their own
 search APIs** rather than through a general engine; it closes four venues with complete answers and adds
-**F2248-34** (cont.4). No new body and no new idea came out of it.
+**F2248-34** (cont.4). No new body and no new idea came out of it. A fifth session, 09:17–09:18, made
+the last three probes the note had left open (wiki.gg's Korean `api.php`, its REST twin) and got Cloudflare
+on all three, so it adds no source and no item; its two-minute reading and the probe sizes are in the clock
+section.
 
 ## Five-line summary
 
@@ -350,6 +353,15 @@ body), **livedoor blog search** (`404`), **hatena blog search** (`404`), **`m.vk
   found from error messages, so the two-post result is complete for the `searchPosts` path only — a velog
   post that never writes the string `Noita` would not be caught.
 
+- **(cont.5) The Korean encyclopedia page stayed behind Cloudflare to the last minute.** At
+  **2026-12-02 09:17:56–09:18:03 UTC** the unread page 4085 was retried three ways: `/ko/api.php`
+  (403, 407,329 bytes), `/ja/api.php` on the same pageid (403, identical size) and
+  `/ko/rest.php/v1/page/<title>` (403, 407,604 bytes) — every answer the same
+  `<title>Just a second... - wiki.gg</title>` interstitial. So the one Korean wiki body that a backlink
+  of the eye page points at is still **unread**, and the twelve-hour window in which wiki.gg's other
+  editions answered (07:34–08:35) did not reopen. The three challenge pages were deleted after their
+  sizes were written here; nothing else was downloaded.
+
 ## Limits
 
 - **The four-language record is small and derivative, and this step's negative findings are bounded by the routes that were open.** Five of the six biggest player-discussion venues in these languages (5ch, Tieba, Zhihu, NGA, Naver cafe) refused an anonymous reader on 2026-12-02, so "no Chinese/Japanese discussion of X" means "none of the bodies reachable from this network on this date", not "none exists".
@@ -417,9 +429,14 @@ All times UTC from `date -u`; deadline 10:32.
 | S4 stage D | 09:14 | note.com `ノイタ 秘密` / `ノイタ 謎` (4/4 hits, all anime or fiction); velog result completed with dates and handles |
 | Reading total (all four sessions) | 07:32–09:15 | **about 103 minutes of reading** (63 + 22 + 11 + about 7) |
 | Writing and correction (session 4) | 09:15–09:32 | this block, F2248-34, the Found-not-read and Limits bullets, `CLOCK.md`/`SEARCHES.md`/`FETCHED.md`, pending rows, budget check, commit |
+| **Session 5 start** | **09:17:24** | `date -u`; note, `git log -3`, receipts, pending rows read; nothing re-read |
+| S5 stage A | 09:17:56 | wiki.gg `/ko/api.php` pageid 4085 and `/ja/api.php` on the same id: both 403, 407,329-byte Cloudflare page |
+| S5 stage B | 09:18:03 | wiki.gg `/ko/rest.php/v1/page/<title>`: 403, 407,604 bytes, same interstitial; probe files deleted |
+| Reading total (all five sessions) | 07:32–09:18 | **about 105 minutes of reading** (63 + 22 + 11 + about 7 + about 2) |
+| Writing and correction (session 5) | 09:18–09:40 | the intro, Found-not-read and Limits bullets above, this table, `CLOCK.md` probe log, budget check, commit |
 
-**The 120-minute reading floor was not met: reading stopped at about 103 minutes** (the continuation
-target was 110 minutes from 07:32, i.e. 09:22; sessions 3 and 4 read until 09:09 and 09:15). The reason is the corpus,
+**The 120-minute reading floor was not met: reading stopped at about 105 minutes** (the continuation
+target was 110 minutes from 07:32, i.e. 09:22; sessions 3, 4 and 5 read until 09:09, 09:15 and 09:18). The reason is the corpus,
 not the clock: the reachable four-language record is now **thirty-one bodies**, and every further minute
 went to routes that refused (wiki.gg Cloudflare from 08:41, Sogou captcha after one query, Baidu 安全验证,
 arca/Naver/5ch walls, four Japanese wiki farms without a Noita wiki, and in session 3 the Chinese and
@@ -427,9 +444,11 @@ Russian search layer plus Bilibili's article API). Re-reading wikitext or openin
 wand posts would have produced minutes without evidence about the cipher, and this step may not measure
 anything. The number is reported as measured rather than padded, as step 2245 and sessions 1–2 did.
 
-**Final reading total: about 103 minutes of the 120-minute floor, 07:32–09:15** (63 + 22 + 11 + about 7).
-Session 4 added six minutes of reading and one venue row; after 09:10 every remaining named venue answered
+**Final reading total: about 105 minutes of the 120-minute floor, 07:32–09:18** (63 + 22 + 11 + about 7 +
+about 2). Session 4 added six minutes of reading and one venue row; session 5 added two minutes and three
+refusals. After 09:10 every remaining named venue answered
 404, 302, Cloudflare or a login shell, and the two Japanese and Korean platforms that did answer returned
-only anime, gameplay or game-development posts. Writing and correction for the whole step: about 09:15–09:32
-in session 4, on top of 08:35–09:05 (session 1), 08:53–09:05 (session 2) and 09:09–09:32 (session 3).
+only anime, gameplay or game-development posts. Writing and correction for the whole step: about 09:18–09:40
+in session 5, on top of 08:35–09:05 (session 1), 08:53–09:05 (session 2), 09:09–09:32 (session 3) and
+09:15–09:32 (session 4).
 The hard limit of 10:32Z was not approached, and no helper process was left running.

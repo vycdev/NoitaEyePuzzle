@@ -143,3 +143,13 @@ threshold; no corpus, archive or image set was downloaded.
 | Japanese livedoor blog search | `blog.livedoor.com/search?q=Noita` | 404 (2.1 KB error page) |
 | Russian VK | `m.vk.com/noita` | 200, 121,702 bytes, `<title>VK | VK</title>` — login shell, no wall |
 | wiki.gg Korean API (retry) | `noita.wiki.gg/ko/api.php?action=parse&pageid=4085&prop=wikitext` | **403**, 407,329-byte Cloudflare "Just a second…" page |
+
+## Fifth session probes (2026-12-02 09:17–09:18 UTC)
+
+| Route | Result |
+| --- | --- |
+| `https://noita.wiki.gg/ko/api.php?action=parse&pageid=4085&prop=wikitext&format=json` | 403, 407,329 B, Cloudflare "Just a second…" interstitial (no wiki JSON) |
+| `https://noita.wiki.gg/ja/api.php?action=parse&pageid=4085&prop=wikitext&format=json` | 403, 407,329 B, same interstitial |
+| `https://noita.wiki.gg/ko/rest.php/v1/page/미스터리와 여러 이상한 것들` | 403, 407,604 B, same interstitial |
+
+No new search query was issued in this session; the only open questions were these three URL shapes.
