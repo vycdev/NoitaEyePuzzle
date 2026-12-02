@@ -166,3 +166,77 @@ traditions. Same rules: generic client, one to three requests at a time, no logi
   identifies the sender of the writ and (usually) their social rank, and delineates the addressees";
   Group A is "the 'standard' formulation, upon which other improvisations could be made, and within
   which other individuals could be slotted."
+
+## Second continuation (20:59:31 → 21:18 UTC)
+
+Same client name, same one-to-three-at-a-time pace, no login or account. Nine bodies were read and
+five routes failed.
+
+| # | Requested | Result | Read as |
+| --- | --- | --- | --- |
+| 54 | `https://www.dbnl.org/tekst/_han005196001_01/_han005196001_01_0053.php` | 200, 29,336 B | S2266-29 |
+| 55 | `https://orbi.uliege.be/bitstream/2268/134432/1/09OffprintBauden.pdf` | 200, 2,083,226 B, 13 pp. | S2266-30 |
+| 56 | `https://austriaca.at/0xc1aa5572_0x00416249.pdf` | 200, 1,594,523 B, 110 pp. | S2266-31 |
+| 57 | `https://medieval.ucdavis.edu/20B/Ars.Dictandi.html` | 200, 44,781 B | S2266-32 |
+| 58 | `https://ojs.ppke.hu/verbum/en/article/download/257/268/315` | 200, 74,821 B, 14 pp. | S2266-33 |
+| 59 | `https://www.csmc.uni-hamburg.de/publications/mc/files/articles/mc09-9-5-2-celik.pdf` | 200, 8,702,044 B, 11 pp. | S2266-34 |
+| 60 | `https://www.tandfonline.com/doi/full/10.1080/0268117X.2023.2223569` | HTTP 403, 5,640 B | read only through the search client's rendering; S2266-35 is marked provisional |
+| 61 | `https://durham-repository.worktribe.com/OutputFile/5726953` and `/OutputFile/1715955` (with `-e` referer) | HTTP 403 both, HTML challenge | not read as a file |
+| 62 | `http://elec.enc.sorbonne.fr/CID2003/gastgeber` | timeout (60 s), then timeout (25 s) | — |
+| 63 | `http://archive.org/wayback/available?url=elec.enc.sorbonne.fr/CID2003/gastgeber` | 200, JSON, snapshot 2026-10-13 | — |
+| 64 | `http://web.archive.org/web/20261013184042/http://elec.enc.sorbonne.fr/CID2003/gastgeber` | 200, 96,526 B | S2266-36 |
+| 65 | `https://www.degruyter.com/document/doi/10.1515/islam-2024-0021/html` | HTTP 202, 0 B | read only through the search client's rendering; S2266-37 is marked provisional |
+| 66 | `https://deepblue.lib.umich.edu/bitstream/handle/2027.42/77783/smirza_1.pdf` and `…?sequence=1&isAllowed=y` | 200 but a 1,910 B HTML shell (JS-gated) | not read |
+| 67 | `https://eprints.soas.ac.uk/29385/1/10731480.pdf` | DNS did not resolve | not read |
+| 68 | `https://www.persee.fr/doc/anisl_0570-1716_2007_num_41_1_1611` and `/docAsPDF/…pdf` | 200 (abstract only) and HTTP 403 | skimmed, not counted |
+| 69 | `https://archive.org/advancedsearch.php` (Zeumer) and `https://archive.org/metadata/{formulaemerowingi00zeume, formulaee00zeume, formulaemerow00zeume}` | JSON, 0 hits; three empty metadata records | not read |
+
+## Short quotations kept for checking (second continuation)
+
+- S2266-29 (Frankena): "elke brief begint met de zogenaamde bodeformule … 'Zeg tot PN, aldus (zegt)
+  PN₂' (*ana PN qibima umma PN₂-ma*)"; the men "noemen … als eerste god vaak de stadgod van de
+  geadresseerde … terwijl de vrouwen … de eigen goden" noemen.
+- S2266-30 (Bauden, p. 33): "the treatise … structured in multi-layered patterns … each referred to
+  with a technical term … sometimes expressing the idea of rank or level"; (p. 39) "inscribe the
+  different forms of addresses … on top of the scroll; leave three sheets blank; inscribe the basmala
+  on top of the fourth sheet … leave a blank space for the sultan's ʿalāma"; (fn 12) "the spaces
+  reserved for the parts to be written in red ink were left blank by the copyist, who indicated in
+  the margins, vertically, the text that had to be written later on in that ink. These indications
+  would normally have been trimmed off when the MS received its binding."
+- S2266-31 (Gastgeber 2025, p. 96): "hier interessieren Formularsammlungen, die vorwiegend auf
+  Beginn, Ende und eventuell Briefaufschrift ausgerichtet sind"; concrete names "in der Regel durch
+  ein verallgemeinerndes ὁ δεῖνα … oder ein Demonstrativpronomen ersetzt, oder man beließ sie"; the
+  health-wish rule (fn 2): "Gesundheitswunsch darf um die Bemerkung zum eigenen Gesundheitszustand des
+  Absenders ergänzt werden, wenn Letzterer gleichrangig oder höherrangig ist; ist er hingegen dem
+  Adressaten untergeordnet, hat diese Ergänzung zu unterbleiben"; (p. 119) the exercise: "achtzehnmal
+  wiederholte Schreibübung eines Briefes an einen Protomaistor von Zypern", then "einundvierzigmal
+  wiederholt eine Kaufnotiz".
+- S2266-32 (*Rationes dictandi*, X–XI): "the Conclusion … is many times left out"; "the Salutation
+  with the Narration alone, or the Petition alone, constitutes a complete letter"; "if the Salutation
+  is removed … he would present no Salutation but would merely use the regular place of the Salutation
+  to list the names involved—for example, 'Petrus to Johannes'"; "the Salutation should always come
+  first".
+- S2266-33 (Visegrádi, pp. 402–404): "in tredici dei diciotto casi" the war letters run
+  salutatio–narratio–petitio; of the register copy: "è stato indicato a margine che il testo doveva
+  rimanere lo stesso, ma oltre all'indirizzo, si dovevano cambiare anche la salutatio e la petitio";
+  "L'exordium è lo stesso in tutte e quattro le varianti inviate"; "la conclusio resta immutata in
+  tutte le versioni".
+- S2266-34 (Çelik): "auf fol. 1v 'so schreibt man Paşas' … 'auf diese Art und Weise schreibt man
+  Wesiren'"; "Muster mit festgelegten Formeln … wie er seinen Brief anzufangen, sein Anliegen zu
+  formulieren und das Schreiben zu beenden hatte".
+- S2266-35 (Woodhead): "as many letters also lack the original salutation, addressees may be
+  identifiable only through the compiler's heading added in contrasting red ink. In some cases even
+  these headings have been omitted, with a blank line left between items."
+- S2266-36 (Gastgeber 2003, I.2): "vermied, ein Prooimion wortwörtlich aus einer Vorlage oder einer
+  Mustersammlung zu übernehmen; zumindest eine Variatio minima verlangte byzantinisches
+  Selbstbewusstsein"; (V.2.a) "bis … nur mehr die eine Formel ἡ βασιλεία μου übrig blieb, die dann bis
+  zum Ende des byzantinischen Reiches … beibehalten wurde"; (VI.2) the patriarch "missfiel … der
+  formelhafte Beginn des Auslandsschreibens".
+- S2266-37 (Garosi): "discursive Arabic official letters show a prescript comprising up to five
+  formulaic parts"; shorter orders "only feature a shortened prescript consisting of the invocation
+  and the internal address without opening or closing greetings"; "letters are almost invariably
+  undated".
+- S2266-20 (Poole, pp. 188–189, read again for its editor's introduction): "the *Datum* came to be
+  spaced out so as to fill up nearly the whole of the last line of the document"; the rule-book comes
+  from the *Audientia Litterarum Contradictarum*, "a department of the Chancery in which … Letters were
+  examined before they were registered".

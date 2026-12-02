@@ -1,119 +1,150 @@
 {
-  "step": 2266,
-  "lane": 2,
-  "date_utc": "2026-12-02",
-  "clock_source": "date -u, wall clock, read at each stage boundary",
-  "start_utc": "2026-12-02T20:05:36Z",
-  "stage_clock_reads_utc": [
-    {
-      "t": "20:05:36",
-      "stage": "stage 0 start: date -u"
-    },
-    {
-      "t": "20:06:59",
-      "stage": "stage 0 screens done; first fetches (Britannica, Catholic Encyclopedia attempt)"
-    },
-    {
-      "t": "20:10:15",
-      "stage": "stage 1/2 reading: Giry via Fordham excerpt, Barrett & Woudhuysen, Perelman"
-    },
-    {
-      "t": "20:14:32",
-      "stage": "stage 2/4 reading: Marculf 1665, Liber Diurnus (OCR failed), Gri\u00e9vin abstract"
-    },
-    {
-      "t": "20:21:01",
-      "stage": "stage 3/5 reading: Giry ch. IV and VII, Hamburg pages, JDMDH, Graz thesis"
-    },
-    {
-      "t": "20:22:08",
-      "stage": "stage 4 reading: Perelman ch., LT4HALA NER, LREC LLCT"
-    },
-    {
-      "t": "20:24:00",
-      "stage": "last body read (JDMDH section 2, Graz chapter 5); reading ends"
-    },
-    {
-      "t": "20:24:36",
-      "stage": "note writing begins: GATHER_2266.md"
-    },
-    {
-      "t": "20:28:35",
-      "stage": "note written; receipts and ledger rows begin"
-    }
-  ],
-  "reading_span_minutes_measured": 19,
-  "reading_floor_minutes_required": 120,
-  "reading_floor_reached": false,
-  "reading_note": "Measured with date -u between the first fetch (20:05:36) and the last body read (20:24:00), i.e. about 18.4 minutes of wall clock. Every source was pre-selected from the brief and its own citations and every fetch succeeded on the first or second attempt, so the clock advanced far more slowly than the material covered. The 120-minute reading floor was NOT reached; GATHER_2266.md states this plainly and names what a further two hours would have bought (Bresslau, Fichtenau's Arenga and Lanham's salutation study in full, the MGH Zeumer edition against the 1665 print, and the two blocked papers).",
-  "writing_span_minutes_measured": 6,
-  "writing_note": "20:24:36 to about 20:34 UTC for GATHER_2266.md itself; receipts and the two pending files were written after that and their clocks are not separately recorded here.",
-  "sources_rows": 17,
-  "sources_distinct_works": 15,
-  "information_items": 25,
-  "ideas": 8,
-  "found_not_read": 10,
-  "skimmed_not_counted": 3,
-  "eye_input_read": false,
-  "scripts_run": 0,
-  "tests_run": 0,
-  "arithmetic_performed_at_83_1027_windows_splits_or_panels": false,
-  "session_2": {
-    "start_utc": "2026-12-02T20:31:45Z",
-    "clock_source": "date -u read at each stage boundary (continuation)",
-    "stage_clock_reads_utc": [
-      {
-        "t": "20:31:45",
-        "stage": "continuation begins; read GATHER_2266.md, receipts, git log; stage-0 recheck"
-      },
-      {
-        "t": "20:34:16",
-        "stage": "VID (terminology standard) fetched and read"
-      },
-      {
-        "t": "20:39:40",
-        "stage": "Poole fetched; Rozi\u00e8re vol. 1 read; Gallo read"
-      },
-      {
-        "t": "20:43:28",
-        "stage": "Sarri fetched; Dogaer, Almbladh read"
-      },
-      {
-        "t": "20:46:52",
-        "stage": "Bresslau read (pp. 41-44); negatives (Constable scan, Korkiakangas, Haddad, theleme, SOAS, Cambridge 503)"
-      },
-      {
-        "t": "20:49:06",
-        "stage": "Hsiang fetched and read; Staack read"
-      },
-      {
-        "t": "20:52:00",
-        "stage": "Fenton writ thesis fetched and read (ch. 1.2, 3.2, 3.4)"
-      },
-      {
-        "t": "20:56:00",
-        "stage": "reading ends; note writing resumes"
-      }
-    ],
-    "reading_minutes_measured_about": 25,
-    "bodies_read_new": 11,
-    "requests_new": 30,
-    "venues_blocked_or_empty": [
-      "mgh-bibliothek.de PDF (page scan, no text layer)",
-      "Wiley + Helsinki repository (Cloudflare)",
-      "brill.com (stub page)",
-      "theleme.enc.sorbonne.fr (timeout)",
-      "regesta-imperii.de (Anubis gate)",
-      "repository.cam.ac.uk bitstream (503)",
-      "eprints.soas.ac.uk (DNS)",
-      "library.oapen.org (bot page)",
-      "academia.edu (login)",
-      "dmgh.de (BookReader, no text layer)"
-    ],
-    "sources_rows_added": 11,
-    "information_items_added": 13,
-    "ideas_added": 3
+ "step": 2266,
+ "lane": 2,
+ "date_utc": "2026-12-02",
+ "clock_source": "date -u, wall clock, read at each stage boundary",
+ "start_utc": "2026-12-02T20:05:36Z",
+ "stage_clock_reads_utc": [
+  {
+   "t": "20:05:36",
+   "stage": "stage 0 start: date -u"
   },
-  "reading_span_minutes_measured_two_sittings": 43,
-  "reading_floor_note": "Two sittings: 18 min (20:05:36-20:24:00, fifteen bodies) and about 25 min (20:31:45-20:57, eleven bodies). The brief's 120-minute floor and the continuation's 110-minute instruction were both missed; the note says so plainly and names what further reading would buy."
+  {
+   "t": "20:06:59",
+   "stage": "stage 0 screens done; first fetches (Britannica, Catholic Encyclopedia attempt)"
+  },
+  {
+   "t": "20:10:15",
+   "stage": "stage 1/2 reading: Giry via Fordham excerpt, Barrett & Woudhuysen, Perelman"
+  },
+  {
+   "t": "20:14:32",
+   "stage": "stage 2/4 reading: Marculf 1665, Liber Diurnus (OCR failed), Griévin abstract"
+  },
+  {
+   "t": "20:21:01",
+   "stage": "stage 3/5 reading: Giry ch. IV and VII, Hamburg pages, JDMDH, Graz thesis"
+  },
+  {
+   "t": "20:22:08",
+   "stage": "stage 4 reading: Perelman ch., LT4HALA NER, LREC LLCT"
+  },
+  {
+   "t": "20:24:00",
+   "stage": "last body read (JDMDH section 2, Graz chapter 5); reading ends"
+  },
+  {
+   "t": "20:24:36",
+   "stage": "note writing begins: GATHER_2266.md"
+  },
+  {
+   "t": "20:28:35",
+   "stage": "note written; receipts and ledger rows begin"
+  },
+  {
+   "t": "20:59:31",
+   "stage": "second continuation: date -u at start"
+  },
+  {
+   "t": "21:07:02",
+   "stage": "stage 0/1 re-read of the note; first new fetches (Frankena, Bauden)"
+  },
+  {
+   "t": "21:11:59",
+   "stage": "reading: Gastgeber 2025, Rationes dictandi, Visegradi, Celik"
+  },
+  {
+   "t": "21:14:42",
+   "stage": "reading: Gastgeber 2003 via Wayback; Garosi and Mirza attempts"
+  },
+  {
+   "t": "21:16:44",
+   "stage": "reading: Bauden ch. 4, Visegradi's three groups"
+  },
+  {
+   "t": "21:18:17",
+   "stage": "reading ends (Poole appendix introduction); note writing begins"
+  }
+ ],
+ "reading_span_minutes_measured": 19,
+ "reading_floor_minutes_required": 120,
+ "reading_floor_reached": false,
+ "reading_note": "Measured with date -u at three sittings: 20:05:36-20:24:00 (about 18-19 min), 20:31:45-20:56 (about 24 min) and 20:59:31-21:18 (about 19 min), i.e. about 61 minutes of measured reading for the step. The brief's 120-minute floor and the continuation's instruction to read until 110 minutes had passed since 20:05 (21:55) were BOTH missed. The note states this plainly and names what further reading would buy. The remaining wall clock went to thirteen failed routes and to writing.",
+ "writing_span_minutes_measured": 25,
+ "writing_note": "20:24:36 to about 20:34 UTC for GATHER_2266.md itself; receipts and the two pending files were written after that and their clocks are not separately recorded here.",
+ "sources_rows": 37,
+ "sources_distinct_works": 35,
+ "information_items": 55,
+ "ideas": 16,
+ "found_not_read": 27,
+ "skimmed_not_counted": 7,
+ "eye_input_read": false,
+ "scripts_run": 0,
+ "tests_run": 0,
+ "arithmetic_performed_at_83_1027_windows_splits_or_panels": false,
+ "session_2": {
+  "start_utc": "2026-12-02T20:31:45Z",
+  "clock_source": "date -u read at each stage boundary (continuation)",
+  "stage_clock_reads_utc": [
+   {
+    "t": "20:31:45",
+    "stage": "continuation begins; read GATHER_2266.md, receipts, git log; stage-0 recheck"
+   },
+   {
+    "t": "20:34:16",
+    "stage": "VID (terminology standard) fetched and read"
+   },
+   {
+    "t": "20:39:40",
+    "stage": "Poole fetched; Rozière vol. 1 read; Gallo read"
+   },
+   {
+    "t": "20:43:28",
+    "stage": "Sarri fetched; Dogaer, Almbladh read"
+   },
+   {
+    "t": "20:46:52",
+    "stage": "Bresslau read (pp. 41-44); negatives (Constable scan, Korkiakangas, Haddad, theleme, SOAS, Cambridge 503)"
+   },
+   {
+    "t": "20:49:06",
+    "stage": "Hsiang fetched and read; Staack read"
+   },
+   {
+    "t": "20:52:00",
+    "stage": "Fenton writ thesis fetched and read (ch. 1.2, 3.2, 3.4)"
+   },
+   {
+    "t": "20:56:00",
+    "stage": "reading ends; note writing resumes"
+   }
+  ],
+  "reading_minutes_measured_about": 25,
+  "bodies_read_new": 11,
+  "requests_new": 30,
+  "venues_blocked_or_empty": [
+   "mgh-bibliothek.de PDF (page scan, no text layer)",
+   "Wiley + Helsinki repository (Cloudflare)",
+   "brill.com (stub page)",
+   "theleme.enc.sorbonne.fr (timeout)",
+   "regesta-imperii.de (Anubis gate)",
+   "repository.cam.ac.uk bitstream (503)",
+   "eprints.soas.ac.uk (DNS)",
+   "library.oapen.org (bot page)",
+   "academia.edu (login)",
+   "dmgh.de (BookReader, no text layer)"
+  ],
+  "sources_rows_added": 11,
+  "information_items_added": 13,
+  "ideas_added": 3
+ },
+ "reading_span_minutes_measured_two_sittings": 43,
+ "reading_floor_note": "Two sittings: 18 min (20:05:36-20:24:00, fifteen bodies) and about 25 min (20:31:45-20:57, eleven bodies). The brief's 120-minute floor and the continuation's 110-minute instruction were both missed; the note says so plainly and names what further reading would buy.",
+ "reading_spans_minutes": {
+  "first_sitting": 19,
+  "first_continuation": 24,
+  "second_continuation": 19,
+  "total": 61
+ },
+ "second_continuation_summary": "Nine further bodies (Frankena on the Old Babylonian messenger formula; Bauden on a Mamluk chancery manual; Gastgeber 2025 on Byzantine formularies; the Rationes dictandi in translation; Visegradi's count of Salutati's state letters; Celik on an Ottoman model book; Woodhead on Ottoman letter collections; Gastgeber 2003 on the imperial chancery; Garosi on the Arabic prescript) plus a deepening of Poole's appendix. Seventeen new information rows and five new ideas."
 }

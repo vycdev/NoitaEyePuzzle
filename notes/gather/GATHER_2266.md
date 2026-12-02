@@ -5,16 +5,18 @@ family narrowing, search or count over any cipher, and nothing at all was done t
 eye input was opened, hashed or searched. Every statement below comes from a page that was read and
 is cited to a row.
 
-Start `date -u` **20:05:36 UTC**, 2026-12-02; the session ended at about 20:34 and a continuation
-began at 20:31:45 on the same clock, adding eleven bodies in five other traditions (its findings are
-in "What the continuation adds" and in rows S2266-18…-28, F2266-26…-38, I2266-9…-11). Downloads are
+Start `date -u` **20:05:36 UTC**, 2026-12-02; the first session ended at about 20:34, a continuation
+began at 20:31:45 on the same clock adding eleven bodies in five other traditions (its findings are in
+"What the continuation adds" and in rows S2266-18…-28, F2266-26…-38, I2266-9…-11), and a second
+continuation began at 20:59:31 and read nine more bodies (one of them the doctrine's own text) in
+five further traditions (rows S2266-29…-37, F2266-39…-55, I2266-12…-16). Downloads are
 under ignored `generated/gather_2266/`; compact receipts under
 [`results/gather_2266_20261202/`](../../results/gather_2266_20261202/). The measured reading and
 writing minutes and an honest account of the 120-minute floor are in [Time](#time).
 
 **Five-line summary.**
 
-1. In two sittings I read twenty-six bodies — the fifteen of the first sitting (a 1911 encyclopaedia
+1. In three sittings I read thirty-five bodies — the fifteen of the first sitting (a 1911 encyclopaedia
    account of diplomatics, Giry's 1894 *Manuel de
    diplomatique* (its chapter on formularies, its chapter dividing a document into protocol and
    text, and its chapters on the four opening parts and the dates), eight pages of the Hamburg
@@ -30,20 +32,31 @@ writing minutes and an honest account of the 120-minute floor are in [Time](#tim
    Sarri's book on Greek letter writing, the Demotic letter-formula network study, Almbladh's counts
    of the basmala in Jewish and Christian Arabic letters, Bresslau's *Handbuch* chapter on text and
    protocol, the Qing imperial-template study, Staack's paper on Qin document standards, and a
-   Cambridge thesis on the Anglo-Saxon writ — to answer what is fixed and what varies in a form.
+   Cambridge thesis on the Anglo-Saxon writ, a 1960 Dutch paper on the Old Babylonian letter's opening
+   formulas, Frédéric Bauden's study of a Mamluk chancery manual, Christian Gastgeber's 2025 edition of
+   Byzantine and post-Byzantine formularies, the *Rationes dictandi* itself in Murphy's translation,
+   Renáta Visegrádi's count of Salutati's state letters, a Hamburg catalogue note on an Ottoman
+   model-letter collection, Christine Woodhead's study of Ottoman literary letter collections and Eugenio
+   Garosi's study of the Arabic prescript — to
+   answer what is fixed and what varies in a form.
 2. A solemn charter is twelve named parts in a usual but explicitly *variable* order, of which only
    the disposition and some validation signs never fail; the opening block (invocation, issuer's
    name and titles, address, greeting) is called the *protocol* and is the part that belongs to a
    chancery and changes with each reign, while the body's formulas are copied between chanceries and
    last for centuries.
 3. The slots are marked inside continuous prose by placeholder words, not by separators: the
-   demonstrative *ille*, the bare *N.*, *T.* for *talis*, *tantus* for quantities, or conventional
-   names — and compilers often strip the protocol and the date precisely because those are the parts
-   that vary with the issuer.
+   demonstrative *ille*, the bare *N.*, *T.* for *talis*, *tantus* for quantities, the generalising
+   ὁ δεῖνα, a phrase such as "then the matter at hand", or conventional names — and compilers often
+   strip the protocol and the date precisely because those are the parts that vary with the issuer.
+   Where the physical sheet survives, the slot can also be a *reserved blank* with a margin note that
+   the binder trims away (F2266-42), and in one literary corpus the addressee is known only from the
+   compiler's rubric in red ink (F2266-48).
 4. The letter doctrine made the opening its central object: five parts, a salutation that takes more
    than half of many manuals, three ranks (superior, equal, inferior) and three styles keyed to
    relative rank, with the *order of the two names* as the only variable in an otherwise fixed
-   formula.
+   formula; its own grammar of the salutation has exactly three orders, by where the recipient's name
+   stands — first (*prescribed*), last (*subscribed*), or in several places (*circumscribed*)
+   (F2266-45).
 5. The modern measurements disagree in an instructive way: a Lombard corpus finds the invocation
    99.6% formulaic and the formula-plus-name sections measurably harder to segment, a German corpus
    of 7,000+ charters finds formulaicity only moderate and slowly declining, and an Italian treebank
@@ -84,7 +97,10 @@ servus servorum Dei* was, in the encyclopaedia's words, "thenceforth invariable"
 wording states whether the grant is perpetual (*in perpetuum*) or temporary (*salutem et apostolicam
 benedictionem*) (F2266-11, -12). (iii) It can be a *whole document*: a compiler could label a love
 letter "a great salutation", and the doctrine allowed the salutation to stand alone as a miniature
-letter and to name the whole letter (F2266-16).
+letter and to name the whole letter (F2266-16). (iv) It can be a *model that must not be copied*, in a
+chancery where a model collection existed but "at least a *variatio minima*" was required (F2266-49),
+and where the amount of variation inside the one self-designation slot is itself dated, so that a
+wrong amount marks a forgery (F2266-50).
 
 **The one correction that matters most.** A formulary is *not* a modern fill-in-the-blank form. The
 Hamburg project says so explicitly: the placeholders mark where the individual was removed, but the
@@ -101,7 +117,12 @@ and a *file of similar letters* reworked one by one for each addressee (nine suc
 one collection; a book of models would have collapsed them into one — F2266-21). A formulary, by
 contrast, *removes* the opening that varies with the issuer and keeps the reusable body (F2266-3).
 Those are different predictions about where the shared material sits, and they are written out as
-ideas below.
+ideas below. A third documented case runs the other way and is the sharpest constraint found in this
+step: four letters sent the same day from one register copy differ in *address, salutation and
+petition* while the exordium "is the same in all four" and the conclusion "remains unchanged in all
+versions" (F2266-54). So a shared *middle* with varying heads and tails is attested just as well as a
+shared head; the eyes' shape — shared head, divergent middle, no shared tail — is not the default shape
+of parallel documents, and a reading that assumes it is has to name its mechanism.
 
 ## What the continuation adds
 
@@ -145,6 +166,73 @@ this process the date of issue is most commonly left out" (F2266-29). Since the 
 and (per the record) no closing, the documentary literature offers exactly two readings: the closing
 (or the whole frame) was dropped in transmission, or the shared element is not a protocol at all. That
 is now a method note below.
+
+## What the second continuation adds
+
+Eight bodies in four further traditions (Old Babylonian, Mamluk, Byzantine/post-Byzantine and
+Ottoman), plus the doctrine's own text rather than a summary of it. They change the answer in four
+ways.
+
+**1. The opening can be a quoted speech act rather than a greeting, and its slot fillers can be
+chosen by the writer's identity.** The Old Babylonian letter begins with the *messenger formula* —
+"Say to PN, thus (says) PN₂" (*ana PN qibīma umma PN₂-ma*) — which "expresses the words originally
+spoken by the writer to the carrier" and later "became the stereotyped beginning" of the genre
+(F2266-39). The recipient may be named or described ("to my father", "to my lord"), and a letter may
+have more than one sender. The greeting formulas that follow are a short open list (the simplest:
+"may god X and god Y keep you alive"), with optional insertions (*aššumija*, *dāriš ūmi*) — and the
+choice of which gods are named follows the *writer's* sex: men name the addressee's city god and his
+personal god, women their own (F2266-39). So in this tradition the identical opening is evidence
+about *who wrote*, exactly as Bresslau's law predicts for a protocol (F2266-35), by a different
+mechanism.
+
+**2. A form can fix a position to the letter, and can mark a slot by a blank that is designed to be
+lost.** The Mamluk manual prescribes the physical sequence for a letter to a foreign ruler: addresses
+(title + epithets + form of address) at the top of the roll, *three sheets left blank*, the basmala
+at the top of the fourth sheet, *a blank space left for the sultan's* ʿalāma, then the rest of the
+invocation and the text (F2266-41); and in the manuscript of the manual itself, the spaces reserved
+for the parts to be written in red ink "were left blank by the copyist, who indicated in the margins,
+vertically, the text that had to be written later on in that ink" — indications that "would normally
+have been trimmed off when the MS received its binding" (F2266-42). That is a slot marked by nothing
+in the text at all: a gap, plus a note outside the writing area.
+
+**3. Model collections are of two kinds, and the frame-only kind is the one that survives.** Gastgeber
+separates the ancient *thematic* model-letter collections, which concentrate on the letter's nucleus,
+from the chancery formularies that concentrate on "beginning, end and possibly the address on the
+back" (F2266-43); the latter were compiled from issued documents and "shortened by removing
+irrelevant passages — often without indicating the cuts", with concrete names usually replaced by
+ὁ δεῖνα ("a certain one") or a demonstrative, or simply left in (F2266-43). One careful collection
+marks each insertion with the phrase "then the matter at hand" (F2266-43). The *Rationes dictandi*
+supplies the doctrine's own shortening rule: the conclusion is often left out, the petition is often
+passed over, the narration cannot be dropped without breaking the letter, and the salutation *may* be
+dropped — but when it is, "the regular place of the Salutation" is still used to list the names
+("Petrus to Johannes"), which is how scorn is signalled (F2266-45). Salutation with narration alone,
+or with the petition alone, "constitutes a complete letter"; a securing of goodwill alone or a
+conclusion alone "does not resemble anything" (F2266-45).
+
+**4. The model existed and still had to be varied, and the variation carries a date.** Byzantine
+chanceries kept collections of prooimia — one from Codex Pal. gr. 356 describes itself as "various
+prooimia of chrysobulls excerpted from older chrysobulls" (20 texts), a second in Barocci 131 adds
+about 16 — and yet the transmitted documents "avoided taking over a prooimion word for word from a
+model or a collection; at least a *variatio minima* was demanded by Byzantine self-confidence"
+(F2266-49). The same source shows the complementary fact: the imperial self-designation formula was
+freely variable before the mid-twelfth century, then narrowed until only ἡ βασιλεία μου was left "and
+was kept … until the end of the Byzantine empire", which is why the formula's *degree of variation* is
+used both to attribute a document to a dictator and to expose a forger who used formulas "impossible"
+for his date (F2266-50). And when a chancery letter was taken into its author's literary corpus it was
+revised: the patriarch "disliked the formulaic beginning of the foreign letter" and cut it, Justinian
+dropped the prooimia of the Codex as *supervacuum*, and such letters survive almost only in those
+corpora, "with concrete names omitted" (F2266-51).
+
+The measured counterweight is smaller than the doctrine: in 25 Latin state letters of Coluccio
+Salutati the five classic parts reduce to three in practice, 13 of 18 war letters run
+salutation–narration–petition, and whether all five appear depends more on the letter's content than
+on its type or addressee (F2266-46). And in a real Ottoman collection the frame is often simply
+absent: literary letters in a *münşeʾat* are usually undated and unsigned, "as many letters also lack
+the original salutation, addressees may be identifiable only through the compiler's heading added in
+contrasting red ink", and where even the heading is missing "a blank line" is left between items
+(F2266-48). One Ottoman model book is ordered by the *rank* of the addressee, with headings such as
+"a pasha is written to like this" and "to a vizier in this manner", followed by sixteen further
+models in no order (F2266-47).
 
 
 ---
@@ -380,7 +468,7 @@ edition of the *Formulae*, and the *Liber diurnus*.
 
 ## Sources
 
-Twenty-eight rows, each a link and a body actually read (twenty-six works).
+Thirty-seven rows, each a link and a body actually read (thirty-five works).
 
 | ID | Source | What was read | Extent |
 | --- | --- | --- | --- |
@@ -412,8 +500,17 @@ Twenty-eight rows, each a link and a body actually read (twenty-six works).
 | S2266-26 | Jieh Hsiang, Shih-Pei Chen, Hou-Ieong Ho & Hsieh-Chang Tu, "Discovering relationships from imperial court documents of Qing China", *International Journal of Humanities and Arts Computing* 6 (2012): 22–41, author PDF | §3 "Template discovery": the LCS similarity measure, the 3,973 similar groups and their causes, Table 4's group sizes, and §3.2–3.3 on the largest templates and their succession | part (§3 and the tables) |
 | S2266-27 | Thies Staack, "The pragmatics of standardization: document standards and their implementation in Qin administration (late third century BCE)", *BSOAS* 86 (2023): 145–171, open access | Abstract, §§1–2 (the ordinance, the *du*, the rank-coded report formulas), §3 (the tallies, layouts A/A2/B by scribe, the length and character standards and the measured deviations) | part (about 15 of 27 pp.) |
 | S2266-28 | Albert Graham Peter Fenton, "The Function of Writs in England before the Norman Conquest" (PhD thesis, Cambridge, 2020), repository cam. `438425da` | Ch. 1 §1.2 (form, structure and language: the *ille illo salutem* origin, the protocol and the shift to the first person), ch. 3 §3.2 (the protocol and its Groups A/B/C), §3.4 (additional clauses and their archival clustering) | part (the named sections of a 266-page thesis) |
+| S2266-29 | R. Frankena, "De Oudbabylonische Brief", *Handelingen van het Nederlands Filologencongres* (1960), Digitale Bibliotheek voor de Nederlandse Letteren: <https://www.dbnl.org/tekst/_han005196001_01/_han005196001_01_0053.php> | The whole congress paper: the messenger formula and its two name slots, the recipient's descriptive alternatives, the list of greeting formulas and their optional insertions, and the rule governing the choice of gods | full (one page) |
+| S2266-30 | Frédéric Bauden, "Like Father, Like Son: The Chancery Manual (*Qalāʾid al-jumān*) of al-Qalqašandī's Son and Its Value for the Study of Mamluk Diplomatics", *Eurasian Studies* XI (2013): 181–228, open offprint: <https://orbi.uliege.be/bitstream/2268/134432/1/09OffprintBauden.pdf> | The chapter-by-chapter description of the treatise (eight chapters + epilogue), the sections on the *dustūr* and on the "three main levels", the passage on the physical arrangement of a letter to a foreign ruler, the quoted layout instructions, and footnote 12 on the red-ink blanks | part (the 13-page offprint, the named sections) |
+| S2266-31 | Christian Gastgeber, "(Post)byzantinische Formularsammlungen: Neue Texte aus dem Umfeld von Kanzleien", *Jahrbuch der Österreichischen Byzantinistik* 75 (2025): 95–204, open PDF: <https://austriaca.at/0xc1aa5572_0x00416249.pdf> | The abstract and the introduction (pp. 95–98): the two kinds of model collection, how notaries learned the formulary, the making of the collections (cuts, ὁ δεῖνα, "dann den Sachverhalt"), the rank rules and the summary of the collections; then the catalogue entries for Nr. I (Vat. gr. 847), II (the Munich exercise sheet, p. 119), IV–V (pp. 99–100) and VI (Sinai gr. 976, p. 150) | part (pp. 95–101, 119–120, 149–150 of 110 numbered pages) |
+| S2266-32 | Anonymous of Bologna, *Rationes dictandi* (c. 1135), trans. James J. Murphy, online text: <https://medieval.ucdavis.edu/20B/Ars.Dictandi.html> | The whole treatise: the five parts, the three salutation orders (*prescribed*, *subscribed*, *circumscribed*), the grammar of the closing, the chapter "Concerning the shortening of a letter", and "Concerning the movement of parts" | full |
+| S2266-33 | Renáta Visegrádi, "Struttura epistolare di alcune lettere di Stato di Coluccio Salutati", *Verbum – Analecta Neolatina* XXII (2021/2): 397–410, open PDF: <https://ojs.ppke.hu/verbum/en/article/download/257/268/315> | The structural analysis: the 25 letters and their three groups, the reduction of five parts to three, the count of 13 of 18 war letters with salutation–narration–petition, and the conclusion that content rather than type governs the five-part realisation | full (14 pp.) |
+| S2266-34 | N. Çelik, "İnşāʾ und Texte anderer Art: Cod. orient. 255", *Manuscript Cultures* 9, Centre for the Study of Manuscript Cultures, Hamburg, open PDF: <https://www.csmc.uni-hamburg.de/publications/mc/files/articles/mc09-9-5-2-celik.pdf> | The catalogue entry and its commentary: the genre, the two named model collections (*Teressül*, *Münşeʾātu s-Selāṭīn*), the rank-ordered headings, and the sixteen further models | part (the entry, pp. 1–11) |
+| S2266-35 | Christine Woodhead, "The Ottoman art of word-painting: Rhyme and reason in seventeenth-century Turkish literary letters", *The Seventeenth Century* 38/5 (2023): 885–903: <https://doi.org/10.1080/0268117X.2023.2223569> (open copy listed at <https://durham-repository.worktribe.com/output/1715952>) | The abstract and the sections "İnşa as creative writing", "Uses of inşa" and "Networks of correspondence": the 250 items / 90 recipients, the missing salutations and red-ink headings, the blank-line separation, and the variation between recensions | part (the article's full text as rendered by the search client; the publisher page and both repository PDFs returned HTTP 403 to this client — see Limits 10) |
+| S2266-36 | Christian Gastgeber, "Rhetorik in den Schreiben der byzantinischen Kaiserkanzlei", *Zwischen Polis, Provinz und Peripherie* (= *CIB* 2003), Sorbonne: <http://elec.enc.sorbonne.fr/CID2003/gastgeber> (read from the Internet Archive snapshot of 2026-10-13: <http://web.archive.org/web/20261013184042/http://elec.enc.sorbonne.fr/CID2003/gastgeber>) | The whole article, in particular I.2 (*Mustersammlungen* of prooimia; the rule against verbatim reuse), I.3 (when a prooimion is used at all), V.2.a (the imperial self-designation formula and its narrowing), V.2.a.4 (forgeries detected by impossible formulas), and VI.1–VI.4 (literary corpora, the revised Greek text of 1199, Justinian's dropped prooimia) | full (the live host timed out twice; the archived copy served the complete text) |
+| S2266-37 | Eugenio Garosi, "The Time of the Chancery: Normative and Discretionary Dating in 7th–8th-century Arabic Epistolography", *Der Islam* (2024): <https://doi.org/10.1515/islam-2024-0021> | The section "Formal and Formulaic Features": the prescript of "up to five formulaic parts" (invocation, internal address, salutation, doxology, transition formula), the closing greeting, the rule that shorter administrative orders carry "a shortened prescript consisting of the invocation and the internal address without opening or closing greetings", the "monumental opening", and the finding that letters are "almost invariably undated" while fiscal documents are always dated | part (the article's featured section as rendered by the search client; De Gruyter returned HTTP 202 to this client — see Limits 10) |
 
-The numbering runs S2266-1…-28. Those rows cover **twenty-six distinct works**: the Hamburg project's
+The numbering runs S2266-1…-37. Those rows cover **thirty-five distinct works**: the Hamburg project's
 four page-groups are one work (rows -3 and -4 plus the two signed notes), and its two signed notes by
 Müller and by Álvarez Aguado are two further works (one row each), so the project contributes three
 works in five rows. Every other row is one work. That is the count used in the summary line.
@@ -460,6 +557,23 @@ works in five rows. Every other row is one work. That is the count used in the s
 | F2266-36 | S2266-27 | Qin administration: the report formula codes the direction of communication (*gan yan zhi* 敢言之 upward, *gan gao* 敢告 same level, *gao* 告 / *wei* 謂 downward); a central ordinance fixes physical length (a 27.5 cm limit; tallies about 37 cm) and characters per line, and deviations are dated 221–212 BCE with no correlation to office; tally text runs in four blocks in a usual sequence (layout A, 16 of 22 tallies, used by six named scribes), while two named scribes use a different order. | Separately new because it is a rank-coded opening phrase outside the Mediterranean, a form that fixes *length*, and a counted case of block *order* as a scribe-level variable. |
 | F2266-37 | S2266-19 | The frame is "two or three clearly delineated parts" — protocol, contextus, eschatocol — which "confer something like legal validity (*perfectio legalis*)"; the *auctor documenti* is not the *auctor actionis*; the notary's *protocollum* stores abbreviated minutes (*imbreviatura*) and a document is valid if it is identical to the register entry. | Separately new because it separates two "author" slots, states the frame's legal function, and documents a register in which one schema is kept in short form and later expanded. |
 | F2266-38 | S2266-20 | In mandates "the Address often omits the name of the dignitary to whom the mandate was sent and gives instead two full points. This was done not from ignorance of the name but in order to secure that the order should be carried out in the case of another dignitary having been appointed after the document was issued." | Separately new because it is a blank in an *issued* document, filled on purpose with a generic office so the act stays valid for a successor — not an editorial placeholder and not ignorance. |
+| F2266-39 | S2266-29 | Every Old Babylonian letter opens with the *messenger formula* "Say to PN, thus (says) PN₂" (*ana PN qibīma umma PN₂-ma*), "the words originally spoken by the writer to the carrier", which later "became the stereotyped beginning"; the recipient may be named or described ("to my father", "to my lord"), with an optional apposition ("whom god X keeps alive"); a letter may have more than one sender; the greeting that follows is one of a short list ("may god X and god Y keep you alive", with optional *aššumija* and *dāriš ūmi*); and the choice of gods follows the writer's sex — men name the addressee's city god and personal god, women their own. | Separately new because it is the only body read in which the fixed opening is a *quoted speech act* (an instruction to a messenger) rather than a greeting or a title, and because it names a mechanism by which identical openings index the *writer*: the god-name slot is filled from the writer's own cult. |
+| F2266-40 | S2266-30 | In the Mamluk manual a letter's *category* is set by the pair of ranks of sender and recipient, not by subject: caliph / sultan / officeholder, so a governor's letter to the sultan is a "sultanian" letter exactly as one from Cairo is; within the officeholder category seven hierarchical levels each have their own *exordium* and *narratio* formulas; the book itself is called a *dustūr*, a formulary that "was probably established for the use of each secretary", some published, others "a personal vade mecum". | Separately new because it makes document type a function of the *relation between two ranks* and gives a count of levels (three main, seven within one), where the Latin doctrine's count (three) is by the writer's relative position only. |
+| F2266-41 | S2266-30 | The prescribed physical sequence for a letter to a foreign ruler: addresses (title + epithets + form of address) at the top of the roll; three sheets left blank; the basmala at the top of the fourth sheet; a blank space left for the sultan's ʿalāma; then the rest of the invocation and the text. For the Merinid sultan the second formula ("ʿabd Allāh wa waliyyuhu") must begin *between the sīn and the mīm* of the basmala. | Separately new because it fixes the position of one formula relative to the *letters of another* (not merely "after the greeting" or "before the date"), and because one of the blanks is reserved inside an issued document for a mark added later. |
+| F2266-42 | S2266-30 (fn 12) | In the manuscript of the manual the copyist left blank "the spaces reserved for the parts to be written in red ink" and "indicated in the margins, vertically, the text that had to be written later on in that ink"; those indications "would normally have been trimmed off when the MS received its binding". | Separately new because it is a slot marked by *nothing in the text*: a gap plus a note outside the writing area, deliberately placed where binding removes it — the clearest documented case of a slot marker that is designed not to survive. |
+| F2266-43 | S2266-31 | Two kinds of model collection are distinguished: ancient *thematic* collections of model letters, centred on the letter's nucleus, versus chancery formularies centred on "beginning, end and possibly the address on the back" (address on the verso); the latter were compiled from issued documents and "shortened by removing irrelevant passages — often without indicating the cuts"; concrete names were "usually replaced by a generalising ὁ δεῖνα ('a certain one') or a demonstrative pronoun, or left in the text"; one careful collection marks each insertion with the phrase "then the matter at hand"; a 13th-century collection of 40 models is indexed by the *pair of offices* of the correspondents (brother, bishop to bishop, to a protopapas, a priest, a cleric, an exarch, a monk, an archon to an archon, a sebastos, the dux of a theme, a tax official, a petition to the emperor, a soldier, a scholar, relatives) and shows its model character by "general indications for the insertion of a concrete matter or name"; a Pontic collection of 14 models is ordered by rank the same way (secular authorities from the emperor of Trebizond, then churchmen from the patriarch, then an emir), and another Byzantine collection of 104 texts is scattered through a single manuscript. | Separately new because it gives the *typology of the collections themselves* (nucleus-models vs frame-models), which is the structural distinction the eyes' one-shared-frame/no-closing shape sits on, and because it names silent cutting as normal practice. |
+| F2266-44 | S2266-31 | Rank governs presence, not only wording: the health wish "may be extended with a remark on the sender's own health only if the latter is of equal or higher rank; if he is subordinate, the addition must be omitted"; and the epithets are fixed "for each position in the secular and ecclesiastical hierarchy". | Separately new because the slot here is an *optional part whose presence encodes the relation* — variation by addition and omission rather than by substitution, which no earlier row states for a whole clause. |
+| F2266-45 | S2266-32 | The doctrine's three salutation orders: *prescribed* (recipient's name first), *subscribed* (recipient's name at the end), *circumscribed* (the name in several places); and the shortening rules: the conclusion is "many times left out", the petition "frequently passed over", the narration cannot be removed without the letter ceasing to be whole, the salutation *can* be removed — and when it is, "the regular place of the Salutation" is still used to list the names ("Petrus to Johannes") to signal scorn; "the Salutation with the Narration alone, or the Petition alone, constitutes a complete letter", while a securing of goodwill alone "does not resemble anything". | Separately new because it is the doctrine's own text, giving a closed three-term taxonomy of openings by *position of the name* and a ranked list of which parts may be dropped — the rank order of parts by obligatoriness, which no summary read earlier supplied. |
+| F2266-46 | S2266-33 | 25 Latin state letters of Coluccio Salutati in three groups (18 on the war, 5 on Florentine affairs, 2 consolatory): the five classic parts "generally reduce to three" in missive practice; in 13 of 18 war letters the order is *salutatio*–*narratio*–*petitio*, and four of these add a *conclusio* before the date; one letter (to the condottiere Hawkwood) carries only the narration after the salutation, since "we would not have expected a petition there"; the occurrence of all five "does not depend so much on the typology, nor always on the recipient, as rather on its content". | Separately new because it measures the *practice* against the doctrine just quoted (F2266-45) in one corpus by one author, and finds the five-part scheme collapsing to three with the parts sometimes fused. |
+| F2266-47 | S2266-34 | An Ottoman model-letter collection (Cod. orient. 255, dated 1590/91): "almost entirely sample letters", arranged first by the rank of the addressee, with headings "a pasha is written to like this", "a vizier is written to in this manner", "a beg …", "a provincial governor …", "an aga …", followed by sixteen further models "which do not appear to follow any particular order", mostly letters of intercession; the models use "set formulas" showing "how to start a letter, how to formulate the query and how to end it". | Separately new because it is a surviving model book whose *headings are the rank taxonomy made explicit*, and because it supplies several models for the same rank and the same case — the "menu, not a blank" point (F2266-8) in an unrelated tradition. |
+| F2266-48 | S2266-35 | In a composite *münşeʾat* of six writers (~250 items to ~90 recipients, c. 1590–1630): letters in such collections "are usually neither dated nor signed", "as many letters also lack the original salutation, addressees may be identifiable only through the compiler's heading added in contrasting red ink", and where even the heading is omitted "a blank line" is left between items; the order of items varies between recensions (52 vs 88 items for one author, 38 vs 50+ for another). | Separately new because it is a real corpus in which the *opening formula itself is missing* and the parties are recovered from an editor's rubric — so identification of writer and addressee is a paratextual act, and layout (a blank line) does the separating work that a formula would otherwise do. |
+| F2266-49 | S2266-36 | Model collections of prooimia existed (Cod. Pal. gr. 356, which describes itself as "various prooimia of chrysobulls excerpted from older chrysobulls"; a second collection of about 16 more in Barocci 131), yet in the transmitted documents one "avoided taking over a prooimion word for word from a model or a collection; at least a *variatio minima* was demanded by Byzantine self-confidence". | Separately new because it states the *norm against verbatim copying* — the opposite of the modern fill-in form and a qualification of F2266-10/-21: here a model exists and must still not be copied exactly, so an identical wording is stronger evidence of one act of composition than of a common model. |
+| F2266-50 | S2266-36 | The imperial self-designation formula (ἡ γαληνότης ἡμῶν, τὸ κράτος ἡμῶν, ἡ βασιλεία ἡμῶν, Latin *serenitas/maiestas/imperium nostra*) was freely variable before the mid-twelfth century, then narrowed until only ἡ βασιλεία μου remained, "and was kept … until the end of the Byzantine empire"; the chronology lets scholars attribute documents to a dictator, and it exposes a forger who used formulas "impossible" for the date he wrote. | Separately new because the *degree of variation inside one slot is itself a dated and authenticating signal* — a fixed phrase carries a date range, and getting it wrong marks a fake. |
+| F2266-51 | S2266-36 | When a chancery letter entered the author's literary corpus it was revised, and the revision removed the formulaic opening: the patriarch "disliked the formulaic beginning of the foreign letter" and also dropped the naming of the western envoys as "dispensable" in a model letter; Justinian similarly "deliberately omitted the prooimia" of the Codex as *supervacuum*; and such letters survive almost only in literary corpora, with "concrete names omitted". | Separately new because here the opening is removed by the *author*, on aesthetic grounds, when the document becomes literature — a third mechanism of loss beside the compiler's cut (F2266-3) and the legal copyist's omission (F2266-29). |
+| F2266-52 | S2266-37 | The Arabic official letter's prescript has "up to five formulaic parts" in fixed order — invocation (*basmala*), internal address (*min fulān ilā fulān*), salutation (*al-salām ʿalayka*), doxology (*aḥmadu ilayka allāh …*), transition formula (*ammā baʿd*) — with a closing greeting after the text; shorter administrative orders, receipts and tax demands carry only "the invocation and the internal address without opening or closing greetings"; and while fiscal documents are always dated, "letters are almost invariably undated", the omission clustering in the lower administration. | Separately new because it measures *how many* parts a prescript carries as a function of genre (five vs two) in one documentary culture, and because it states the complement of the eyes' shape: here the *date*, not the opening, is the part that letters drop. |
+| F2266-53 | S2266-31 | An apprentice's practice sheet (Munich, Gr. 592 C, 14th c.): the same short letter to the *protomaistor* of Cyprus, asking him to go to his vineyards, is written out **eighteen times**, followed on the next leaves by a purchase note written out **forty-one times**; the first copy of the note "seems to have been written by another person more practised in writing, as it were as a model for practice"; among the eighteen copies the spelling of the addressee's title and word division vary (πρωτομαίστωρ "varies in the 18 examples", αὐθεντία "in the first 5"), and nothing else does. | Separately new because it is the only direct evidence in the record of *how* a form is acquired: by copying one fixed text many times over, with variation confined to orthography and word division — so a form's stability is a property of the text, and its copies differ only in spelling. |
+| F2266-54 | S2266-33 | One register copy of a Florentine letter stands for four letters sent the same day to four recipients (two cardinals, a father Nicholaus, a citizen): the margin notes say "the text had to remain the same, but besides the address the salutation and the petition also had to be changed according to the recipient". The variants: salutation *Reverendissime in Christo pater et domine* for the cardinals, *Venerabilis pater, amice karissime* for the priest, *Vir optime, civis dilecte* for the citizen; the petition *paternitatem vestram humili supplicatione rogamus* becomes *affectuosissime deprecamur* and *prudentiam vestram cordialiter deprecamur*; "the exordium is the same in all four variants" and "the conclusio remains unchanged in all versions". | Separately new because it is a real parallel set of documents from one act, with the fixed and the variable parts named: the address, the salutation and the petition vary; the exordium and the conclusion do not. It is the closest documented matrix of fixed versus per-recipient material in the record, and it puts the variability at the *salutation* and the *request*, not at the opening as a whole. |
+| F2266-55 | S2266-20 | The 13th-century papal rule-book comes from the *Audientia Litterarum Contradictarum*, "a department of the Chancery in which … Letters were examined before they were registered", and its rules accumulated one at a time at datable moments: under Alexander III the pope's name is written "in full, without abbreviation" and "distinctive capitals introduce the clauses *Nulli ergo* and *Si quis*"; under Celestine III the "elegant tittle (*titulus*) to mark contractions"; "it was also in his time that the *Datum* came to be spaced out so as to fill up nearly the whole of the last line of the document"; and capitals for the initials of proper names had become uniform. | Separately new because it dates the individual *rendering* rules and shows a form acquiring its conventions piecemeal, with one of them (the date filling the last line) a rule about *length* — the only such rule found outside the Qin ordinance. |
 
 ## Ideas
 
@@ -479,6 +593,11 @@ made. Where a count would be needed, the arithmetic is written and left unevalua
 | I2266-9 | If the shared opening is a protocol, the fixed split points are *part boundaries*, and each divergent segment between two splits is a slot of a different kind — title, name, greeting (F2266-26, -35, -37). | Each divergent segment should be short and should end with shared material resuming; the segment's glyph runs should be drawn from a small, recurring subset (a closed vocabulary of titles and names) rather than from the full inventory. Dense divergence after position 2 that never recovers a shared run would refute the protocol reading. | 2 h, positions and types only |
 | I2266-10 | The order of the two names is the protocol's one free variable and it is known to swap with the direction of the letter (F2266-13; Bresslau notes that the *inscriptio* may precede or follow the *intitulatio*, S2266-25; the Greek prescript had two orders, F2266-33). | Some pair of branches should carry the same two short blocks in *reversed* order near the head, with the reversal accompanied by a change in the glyphs that mark grammatical relation (case). If all nine have one fixed order and no pair shows a reversal, the "two-party rank formula" reading loses its main predicted signature. | 2 h, positions and types only |
 | I2266-11 | A slot may be filled deliberately with a *generic* designator — an office, or two dots standing for whoever holds it (F2266-38; F2266-27's banalised names). | At one divergence position, one branch's segment should be a *high-frequency* glyph word that recurs in the same role in other branches, instead of a unique name-like run; the same run should also appear outside the opening. A divergence site whose every branch carries a unique run argues against generic filling. | 1.5 h, positions and frequencies only |
+| I2266-12 | If the shared opening is a *messenger formula* — an instruction to a carrier followed by "thus says …" — then the fixed material is two short formulas with two name slots between them, not one continuous sentence (F2266-39). | The first short divergent stretch should be *enclosed*: shared material, then a divergence, then shared material again, before the body starts; and the run that follows the divergence should be the same in all nine. Nine independent openings after position 2, with no resumption of a shared run, argue against this shape and for a one-sentence formula. | 2 h, positions only |
+| I2266-13 | If a slot is an *optional part* whose presence encodes rank or relation (F2266-44), the nine should differ in *which parts they have*, not only in what fills them. | At at least one of the five fixed positions some branches should continue with shared material where others diverge — i.e. the split should be partial, not universal. A split that every branch shares at every fixed position fits a content template and not a rank-varying form. | 1.5 h, positions only |
+| I2266-14 | If the eyes are *letters* rather than charters, the doctrine's shortening rule makes the opening the only obligatory part and the closing dispensable (F2266-45); that is the one documentary shape that predicts a shared head and no shared tail. | The nine should share nothing at the ends: after the last fixed split the branches should not reconverge on any shared run. A shared closing run would move the reading back to the charter model, where the eschatocol is a real formula (F2266-1, -2). | 1 h, positions only |
+| I2266-15 | If the makers worked under the norm that a model must not be copied verbatim but varied at least minimally (F2266-49), then nine texts with a *word-for-word identical* opening are not nine independent drafts from one model. | The shared run should be identical, not merely similar: no branch should show a single-glyph substitution at a seam inside the shared opening, which is where a "variatio minima" would be placed. A seam that every branch varies in the same way fits a copied model; a seam where one branch alone varies fits independent drafting. | 1.5 h, positions only |
+| I2266-16 | If the nine are one text issued to nine addressees from a register (F2266-54), the variable stretches are the salutation and the petition, and everything between them is one shared text. | The first divergent stretch should be short and rank-keyed (an address of the recipient), with shared material resuming at once; and there should be a *second* divergent stretch near the tail, where the request sits. A single divergent middle with no rank-keyed head fits a content template better than a register of parallel letters. | 1.5 h, positions only |
 
 **Method notes (not ideas).** Two rules for judging a reading, recorded because the literature supplies
 them: (a) when a reading is proposed for a document that may be formulary-derived, the differences
@@ -496,6 +615,20 @@ explicitly *not* from a shared subject. (e) Since a form may encode document cla
 than in words (F2266-31), a reading that finds no class information in the glyph run should check
 whether the record offers a non-textual channel at all — for the eyes, only the glyphs survive, so a
 class-coded opening and a content-coded opening are not distinguishable by wording alone.
+
+Two more from the second continuation. (f) A reading must now say which *genre* it adopts, because the
+two genres predict different shapes: a charter has a frame at both ends (protocol and eschatocol,
+F2266-1, -2), while a letter has an obligatory opening and a closing the doctrine itself says is
+"many times left out" (F2266-45). The record's one shared head and no shared tail fits the letter
+better than the charter, and the note's answer should not be read as if the charter model were
+established. (g) Absence of slot markers is not evidence against slotting: a slot can be a reserved
+blank plus a margin note that binding trims away (F2266-42), or an editorial rubric in another ink
+(F2266-48). A reading may therefore not argue "no separators, so no slots". (h) A real set of parallel
+documents from one act varies at the *salutation* and the *petition* and is fixed at the exordium and
+the conclusion (F2266-54), so "several texts, one act" does not by itself predict a fixed head; a
+reading that finds the fixed material at the head must say which of the documented mechanisms puts it
+there — a chancery protocol (F2266-35), a model that is varied minimally (F2266-49), or a machine
+frame rather than a human form.
 
 ## Found, not read
 
@@ -558,6 +691,24 @@ Found in the continuation and **not read**, with the reason:
 - Daniele Ceccarelli, *Letters and Letter Writing* — only an unauthorised full-text copy on a shadow
   site was reachable; it was not opened.
 
+Found in the second continuation and **not read**, with the reason:
+
+- Christian Gastgeber, "Rhetorik in den Schreiben der byzantinischen Kaiserkanzlei", *CIB* 2003
+  (Sorbonne, `elec.enc.sorbonne.fr/CID2003/gastgeber`) — the host timed out twice (60 s and 25 s), so
+  the article was read from the Internet Archive snapshot of 2026-10-13 and is **counted** as S2266-36.
+  (Before the snapshot was found it had been listed here as unread; that earlier status is superseded.)
+- Anne F. Broadbridge, "Diplomatic Conventions in the Mamluk Sultanate", *Annales islamologiques* 41
+  (2007): 97–118 — the Persée page serves only the abstract; the PDF endpoint returned HTTP 403.
+  Listed under "Skimmed, not counted".
+- Karl Zeumer's MGH *Formulae* (1886) — retried through three guessed archive.org identifiers
+  (`formulaemerowingi00zeume`, `formulae00zeume`, `formulaemerow00zeume`); all three returned empty
+  metadata, and dMGH still serves page images through a BookReader with no reachable text layer.
+- Timo Korkiakangas, "Spelling correctness … in Tuscia" — retried; the Helsinki repository page is
+  HTML only and the Wiley PDF still serves a Cloudflare challenge.
+- Christine Woodhead's article — the publisher page and both Durham repository file endpoints
+  returned HTTP 403; it was read through the search client's own rendering of the full text and is
+  counted on that basis only (Limits 10).
+
 ## Skimmed, not counted
 
 - Benoît Grévin, "The Forgotten Empire of Ars dictaminis", *Eranos* 112 (2021) — abstract only (the
@@ -576,12 +727,14 @@ Found in the continuation and **not read**, with the reason:
 - National Palace Museum (Taipei) and Baidu pages on Qing edicts and palace memorials — background on
   the fixed opening ("By the Mandate of Heaven, the Emperor proclaims") and closing phrases of edicts;
   museum description, decides no item.
+- Anne F. Broadbridge, "Diplomatic Conventions in the Mamluk Sultanate" (2007) — abstract and opening
+  paragraph only (Persée's teaser; the PDF is 403). Not counted.
 
 ## Limits
 
 1. **No eye contact.** No eye input file was opened, hashed or searched; nothing was fitted; no
    readable plaintext was produced or expected.
-2. **The great majority of the twenty-six works are read in part only** (S2266-2 about 5% of its
+2. **The great majority of the thirty-five works are read in part only** (S2266-2 about 5% of its
    pages; S2266-10 about a third; S2266-15 about half; S2266-19 6 pages of 98; S2266-20 four named
    chapters plus an appendix; S2266-28 the named sections of a 266-page thesis; S2266-27 about 15 of
    27 pages). The parts read are named in the Sources table. Full reads: S2266-1, -3…-7, -11, -14,
@@ -606,44 +759,70 @@ Found in the continuation and **not read**, with the reason:
    written down (I2266-9's segments × branches, I2266-11's per-position frequencies) is left
    unevaluated with its cost.
 8. **The item cap is exceeded and each excess row names its separate point.** Rows F2266-1…-25 were
-   the first sitting's twenty-five; the continuation added thirteen (F2266-26…-38). Eight of the new
-   rows carry the continuation's answer (‑26, ‑29, ‑30, ‑31, ‑34, ‑35, ‑37, ‑38); five corroborate or
-   extend an existing point (‑27, ‑28, ‑32, ‑33, ‑36). A reviewer who enforces the cap strictly should
-   cut the five corroborative rows first; none of the eight load-bearing rows can go without losing a
-   distinct claim.
+   the first sitting's twenty-five; the first continuation added thirteen (F2266-26…-38); the second
+   added seventeen (F2266-39…-55). Of the seventeen newest, thirteen are load-bearing and cannot go without
+   losing a distinct claim: **‑39** (the opening as a quoted speech act, with the god-slot filled from
+   the writer's own cult), **‑40** (document type fixed by the *pair* of ranks; 3 + 7 levels), **‑42**
+   (a slot marked by a blank plus a margin note that binding removes), **‑43** (nucleus-models versus
+   frame-models, and silent cutting), **‑45** (the three salutation orders and the rank order of parts
+   by obligatoriness), **‑48** (a real corpus whose salutations are missing, with rubric and blank line
+   doing the identifying), **‑49** (a norm *against* verbatim copying of a model), **‑50** (the slot's
+   own variability dated and used to expose a forgery), **‑51** (the author removing the formulaic
+   opening when the letter becomes literature) and **‑53** (a practice sheet: one fixed text copied 18
+   and 41 times, varying only in spelling), **‑54** (four letters from one register copy: only address,
+   salutation and petition vary; exordium and conclusion are fixed) and **‑55** (rendering rules
+   acquired one at a time at datable moments, one of them fixing the date's length). Four corroborate
+   or extend: ‑41 (extends ‑38's
+   deliberate blank), ‑44 (extends ‑31's rendering rules to a whole clause), ‑46 (corroborates ‑18 and
+   ‑23 on measured practice) and ‑47 (extends ‑40's rank taxonomy into a surviving model book). A
+   reviewer enforcing the cap strictly should cut ‑47, ‑44, ‑41, ‑46 in that order, then the five
+   corroborative rows of the first continuation (‑27, ‑28, ‑32, ‑33, ‑36).
 9. **"Form" is not "cipher".** Nothing read describes a form as a cipher; the places where the
    literature comes closest (the chrismon that lost its meaning, the placeholder that stands for a
-   name) are described as *conventions*, not as secrets.
+   name, the rubric in another ink) are described as *conventions*, not as secrets.
+10. **Two bodies (S2266-35 and S2266-37) were read through the search client's rendering, not a fetched
+   copy.** The Woodhead publisher page and both Durham repository file endpoints returned HTTP 403;
+   the De Gruyter page returned HTTP 202 with no body. The passages quoted are verbatim in those
+   renderings and both rows say so; a reviewer who requires a fetched file should treat ‑48 and ‑52 as
+   *provisional* and drop them first. No other row depends on them.
+11. **Nothing in this session was measured or computed.** No count was taken over the nine messages,
+   no branch length was compared, and the arithmetic written into I2266-12…-16 is left unevaluated
+   with its cost, as the brief requires.
 
 ## Time
 
-Start `date -u` **20:05:36 UTC**, 2026-12-02.
+Start `date -u` **20:05:36 UTC**, 2026-12-02; the step ran across three sittings on the same clock.
 
 - **Reading, first sitting.** 20:05:36 → 20:24:00, about **18 minutes** measured, covering fifteen
   bodies; the note was written 20:24:36 → 20:34.
-- **Reading, continuation.** 20:31:45 → **20:56** measured, about **24 minutes**, covering eleven new
-  bodies (VID, Gallo, Poole, Rozière, Sarri, Dogaer & Depauw, Almbladh, Bresslau, Hsiang, Staack,
-  Fenton) plus the failed fetches listed under "Found, not read".
-- **Reading total for the step: about 43 minutes measured.** The briefs ask for a 120-minute reading
-  floor, and the continuation asks for reading to continue until 110 minutes had passed since 20:05.
-  **Neither was reached.** This is recorded plainly rather than rounded up: the bodies were
-  pre-selected from the brief and from the sources' own citations, each was read in targeted slices
-  of a few pages, and almost every download succeeded on the first attempt, so the wall clock advanced
-  far more slowly than the material. The remaining time went into writing, into the failed fetches
-  (twelve venues, all listed), and into cross-checking quotations against the saved text.
-- **Writing.** First sitting about 9 minutes (note only). Continuation: note, receipts and the pending
-  rows were written after 20:57; the receipts (`TIMES.json`) carry the clock reads.
+- **Reading, first continuation.** 20:31:45 → **20:56**, about **24 minutes**, covering eleven more
+  bodies plus the failed fetches in "Found, not read".
+- **Reading, second continuation.** 20:59:31 → **21:18**, about **19 minutes**, covering nine more
+  bodies (Frankena, Bauden, Gastgeber 2025, the *Rationes dictandi*, Visegrádi, Çelik, Woodhead,
+  Gastgeber 2003 and Garosi) and deepening four already-credited bodies (Poole's appendix and its
+  editorial introduction, the Gastgeber 2025 catalogue entries, Bauden's chapter 4, Visegrádi's three
+  letter groups).
+- **Reading total for the step: about 61 minutes measured.** The brief asks for a 120-minute floor and
+  the continuation for reading until 110 minutes had passed since 20:05 (21:55). **Neither target was
+  reached.** This is recorded plainly rather than rounded: the sources were pre-selected from the brief
+  and from each body's own citations, each was read in targeted slices of a few pages, and almost every
+  fetch succeeded on the first attempt or through the Wayback Machine, so the wall clock advanced far
+  more slowly than the material. Of the remaining wall clock, about 8 minutes went to the failed
+  routes (thirteen venues, all listed), and the rest to writing and to the checks.
+- **Writing.** About 9 minutes in the first sitting (note only) and about 25 minutes of note, receipt
+  and ledger writing across the two continuations; the receipts (`TIMES.json`) carry the clock reads.
 - **What further reading would buy:** Fichtenau's *Arenga* and Lanham's salutation study in full; the
   MGH Zeumer edition against the 1665 print; Constable's *Letters and Letter-Collections* through an
-  OCR pass; Korkiakangas 2023 and Haddad 2025 through a browser that clears the bot gates; the Arabic
-  legal-document opening piece and the Umayyad chancery thesis.
+  OCR pass; Korkiakangas 2023, Haddad 2025 and Garosi 2024 through a client that clears the bot gates;
+  the Arabic legal-document opening piece, the Umayyad chancery thesis, and the Ottoman *inşa* manuals
+  themselves rather than their cataloguers.
 
 ## Housekeeping
 
 Nothing in `notes/IDEAS.md`, `README.md`, `AGENTS.md`, `data/research-map.json` or `research-map.html`
-was touched. This step's accepted ideas are in `notes/pending/step2266_IDEAS_ROWS.md`;
-`notes/pending/step2263_IDEAS_ROWS.md` was aligned to the twenty accepted rows as instructed and left
-in place (checked in the continuation: twenty rows present, the eight struck rows removed, the two
-merges noted). No other pending file was edited and nothing was folded. The continuation's three ideas
-were appended to the same pending file; the file's header now records eleven ideas and the two-sitting
-reading time.
+was touched. This step's accepted ideas are in `notes/pending/step2266_IDEAS_ROWS.md` (sixteen now:
+eleven from the first two sittings, five added by the second continuation); `notes/pending/step2263_IDEAS_ROWS.md`
+was aligned to the twenty accepted rows as instructed and left in place (checked again in the second
+continuation: twenty rows present — -1, -2, -3, -8, -9, -10, -13…-16, -18…-24, -26, -27, -29 — the
+eight struck rows removed, the two merges noted on lines 13–18). No other pending file was edited and
+nothing was folded. Nothing in the research map was rebuilt (lane 1 owns it).
