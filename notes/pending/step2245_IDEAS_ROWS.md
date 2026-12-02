@@ -32,3 +32,23 @@ Ideas, none run (full text in `notes/gather/GATHER_2245.md`, table I2245):
 3. Run I2219-3 (the 0–84 catalogue comparison) using ComfyFish's published arrays (2 h) — the row-bound carrier is now dated.
 4. Count citations per structural claim on both wikis (1 h) — tests whether any wiki number has a measurement behind it.
 5. Interlanguage diff of the Japanese path-based page against the English text at its date (1.5 h).
+
+## Continuation sitting (still step 2245, lane 3)
+
+The second sitting added the record's *aftermath*: the pages in other languages, the hoaxes, and
+the 2026 claims. The note now holds 57 sources, 43 information items and 18 unrun ideas; the
+counts recount from the tables and every new row names a source read on 2026-12-02.
+
+| Row | Hypothesis / record claim | Test or check | Result | Two pointers |
+| --- | --- | --- | --- | --- |
+| 2245-M | The wiki text still evolves. | Diff every revision after 2024-12-15. | **Frozen.** The only later edits are `flex`→`Gallery` (2025-06-12, 2025-10-31) and the `[[ko:]]` (2026-05-13) and `[[ja:]]` (2026-10-09) links; today 12,080 chars. | `notes/gather/GATHER_2245.md` F2245-26; `CONTINUATION.md` |
+| 2245-N | The "Deck Cipher / Message Starts" reading lives on the wiki (as a 2026-12-01 log states). | Count `deck` in all 60 wiki.gg bodies; search both wikis. | **Never.** 0/60 bodies, 0 Fandom, 0 search hits for `deck cipher` and `"message starts"`; the 41 `deck` hits are spell and perk pages. | F2245-29; `CONTINUATION.md` |
+| 2245-O | The record's "solved" claims are rare and recent. | Enumerate r/noita 2022 and 2026 by title; read each claim's thread. | **One is a 2022 Rickroll** (1,064 score, 96 comments, `dQw4w9WgXcQ`) and the 2026 set fell within days: "42", a never-opened hash commitment, and a Hermetic partial plaintext met with "assume fake/hallucinated" and a Gutenberg null. | F2245-31, F2245-36 |
+| 2245-P | Lymm's pattern entered the wiki after Lymm's tool. | Date `lymm`/`alignment` in the revision bodies; date the tool. | **Reversed.** Both enter 2023-01-05T00:40:59Z; the tool is 2024-01-18. | F2245-30; `github.com/chillie-ilya/lymms-binoculars-web` |
+| 2245-Q | Distance-4 is a three-way disagreement. | Add any 2026 recount not yet read. | **Four** now: 26 raw; 11 dedup (p=0.16); 16 inside copies (p=0.13); 17 raw / 9.7 normalised, z 1.35–2.3, "mostly a counting artefact" (2026-11-08). | F2245-39; `EtienneMarec/NoitaEyeMessageResearch` REPORT §5.1 |
+
+Ideas added by the continuation (unrun, full text in the note): first date for "83" outside the
+wiki (2 h); locate the "Deck Cipher" text the Korean log cites (1.5 h); track the four 2026
+solution claims for a method disclosure (1 h); compare the 2022 PAM5 challenge with its 2024
+restatement (45 min); tabulate the four translation-based claims for word-level alignment (2 h);
+date the "Alignments and Lymm's Patterns" section against the tool (1.5 h).

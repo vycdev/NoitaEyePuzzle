@@ -45,3 +45,17 @@ Deleted after the receipts were written: the 60 wiki.gg revision bodies and the 
 responses, and the fetched document copies — about 1 MB in total, all under `generated/gather2245/`.
 Kept: the nine compact receipts under `results/gather_2245_20261202/`, because every claim in
 `notes/gather/GATHER_2245.md` is pinned to one of them by revision id, date or URL.
+
+## Continuation sitting (2026-12-02, 06:10:24 start)
+
+Samples in order: 06:10:24 (start), 06:19:03, 06:20:48, 06:26:16, 06:27:00, 06:28:17,
+06:30:18, 06:32:15, 06:33:29, 06:34:36 (close of reading). Reading this sitting: **06:10–06:34,
+24 minutes**, mostly the 2022–2026 thread windows, the ten issue trackers, the Korean and
+Japanese page histories, and the repository changelogs. Writing and correction followed to
+07:02. Whole step: 38 + 24 = **62 minutes reading**; the shortfall against the 120-minute floor
+is 58 minutes and against the continuation's 110-minute marker (07:17) it is 43 minutes of
+reading time. Cause, stated plainly: the remaining unread items at 06:34 were other steps'
+Google Docs, pages behind a login, or archive windows that refused; six of the latter are
+listed in the note's Limits, and the archive API returned timeouts for 2021, 2026-01,
+2026-02, 2026-09…12 and two 2026-10 ranges while serving 2022, 2023, 2024, 2025 and
+2026-06…09.
