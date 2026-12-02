@@ -97,3 +97,11 @@ What was actually opened, so the note's quotes can be audited without re-fetchin
 | S2250-20 (Kielikello 1/2003) | full article | the structural definition, 18 diphthongs and their restrictions, the Häkkinen 1978 test and the 1981 Language Board acceptance, the ambiguity sentence, the "no unconditional rule" sentence |
 | S2250-21 (R19-1007) | §4.2 (Finnish/Czech data), §4 (Czech 4.6 result) | 2,000 Finnish words; 4.6 is Czech; "biased towards longer words" |
 | S2250-22 (Kielikello 3/2001) | full article | 8.5 characters / 6.8 / 11.1; the earlier 7.5 and 7.4 figures; the lengthening/shortening conclusion |
+
+## Measured time
+
+Start `2026-12-02T08:59:56Z`; closeout `2026-12-02T10:08:16Z`. Elapsed wall time from start to this closeout: **68 minutes**.
+The checkpoints are listed in the note's Clock section. The assigned supply of new bodies for stages 1–4 was read
+out by about 09:30; the rest of the session was source completion (the phonology book read to its references)
+and verification, which still produced five attribution corrections and several figure/interpretation fixes.
+No research time was spent outside reading, checking quotes against fetched files, and writing.

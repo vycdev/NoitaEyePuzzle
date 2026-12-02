@@ -13,7 +13,7 @@ because they check published numbers and predict nothing about the glyphs. Every
 2. **I2246-1** (unrun) — One shared value between two letter-moves kills every Latin-square description at once
    (25 min, naming-free). The cheapest decisive structural check the 2246 fold produced.
 3. **I2246-15** (unrun) — Parker fixed-label and cycle-type census: exactly one fixed label and one shared cycle type, or
-   the whole diagonally-cyclic family dies (25–30 min, naming-free). Same 25-minute price as the row above.
+   the whole diagonally-cyclic family dies (25–30 min, naming-free). About the same 25-minute price as the row above.
 4. **I2247-3** (unrun) — Rédei by cycle type against a 27-letter alphabet (30 min, naming-free). Capacity, not language,
    would be the refutation; cycles now known to reach 40.
 5. **I2244-11** (unrun) — Kullback period scan at 83 labels over `p = 2…170` with a 1/83 null (1–2 h). The cheapest test
