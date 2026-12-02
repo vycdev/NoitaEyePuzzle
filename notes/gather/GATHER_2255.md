@@ -46,11 +46,11 @@ awake time coincide.
 | 13:29 – 13:31 | **reading, sitting 4**: the solution-procedure paragraph of S2255-22 (shape from length, near-square assumption, the ACA size ceiling, crib adjacency, trial and error, the null letter), and the six quotations used | **2** |
 | 13:31 – 13:33 | **reading, sitting 4**: S2255-23's abstract, §1, §2 opening, Figure 1 and caption, and the two implementation paragraphs (§3.1 model size, §3.2 state explosion), plus quotation verification | **2** |
 | 13:33 – 13:34 | **reading, sitting 4**: S2255-23 §4.2 results table prose, §4.3 and §5's Word 2002 keystream-reuse narrative (the genre spread and the training-set randomisation) | **1** |
-| 13:34 – 13:45 | **writing, sitting 4**: Stage 6d and 6e, source rows S2255-22 and S2255-23, supporting row F2255-60, counted row F2255-61, the one-line extensions of I2255-21 and the new I2255-23, the counts, the receipts and the commit | **12** |
+| 13:29 – 13:34, interleaved with the reading rows | **writing, sitting 4**: Stage 6d and 6e, source rows S2255-22 and S2255-23, supporting row F2255-60, counted row F2255-61, the one-line extensions of I2255-21 and the new I2255-23, the counts, the receipts and the commit | **5** |
 
-**Reading 69 minutes; writing 86 minutes**, measured as the sum of the interval column above, plus about 25 minutes
+**Reading 69 minutes; writing 79 minutes**, measured as the sum of the interval column above, plus about 25 minutes
 of screen, fetch and record re-reading that is neither. The wall clock from the first `date -u` at 11:50:36 to the
-closeout commit of this continuation is about **108 minutes**. The sitting-1 and sitting-2 splits were approximate when
+closeout commit of this continuation is about **103 minutes**. The sitting-1 and sitting-2 splits were approximate when
 first written and over-add against their own 78-minute window, so the cumulative figures are sums of measured intervals
 and are not a partition of the wall time; they are left as written rather than retouched.
 
