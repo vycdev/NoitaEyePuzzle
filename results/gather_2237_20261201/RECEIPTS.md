@@ -77,13 +77,62 @@ contains every number used). Nothing from `generated/` is committed.
 
 ## Counts
 
-- Sources: 32 (S2237-1 … S2237-32), plus Hwang–Janson read only through S2237-8. Five of the
-  information items (F2237-26 … F2237-30) come from sources beyond the first 25 and each is
-  separately justified in the note.
-- Information items: 30.
-- Ideas: 8 (I2237-1 … I2237-8), none run.
-- Arithmetic items: 10 labelled calculations in the note's "Arithmetic on the sources' own formulas"
-  section; each names the formula it comes from.
+Final counts after both sittings (the first sitting's provisional 32/30/8 are superseded):
+
+- Sources: 47 (S2237-1 … S2237-47), plus Hwang–Janson read only through S2237-8. Twenty
+  information items (F2237-26 … F2237-31 and F2237-32 … F2237-45) come from sources beyond the first 25
+  and each is separately justified in the note.
+- Information items: 45.
+- Ideas: 12 (I2237-1 … I2237-12), none run.
+- Arithmetic items: 19 labelled calculations in the note's two "Arithmetic on the sources' own formulas"
+  sections; each names the formula it comes from.
+
+## Continuation (second sitting, 2026-12-02)
+
+Resumed 00:03 UTC, reading to 01:12 UTC. Total step: 23:23:41 to 01:12 UTC, about 109 minutes wall
+clock, about 85 minutes of it reading source text. Nothing already listed was re-read.
+
+| Source | URL | HTTP | bytes |
+| --- | --- | --- | --- |
+| S2237-35/36/43 | https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-22r1a.pdf | 200 | 7,583,475 |
+| S2237-37 | https://arxiv.org/pdf/math/9806036 | 200 | 169,001 |
+| S2237-38/39 | http://algo.inria.fr/flajolet/Publications/book.pdf | 200 | 12,141,468 |
+| S2237-40 | https://fanchung.ucsd.edu/ron/papers/92_06_universal_cycles.pdf | 200 | 774,901 |
+| S2237-42 | https://profs.scienze.univr.it/~liptak/files/SawadaDB.pdf | 200 | 2,814,643 |
+| S2237-44 | https://stat.ethz.ch/education/semesters/as2012/bio/birthday.pdf | 200 | 413,899 |
+| S2237-45 | https://ronny.cswp.cs.technion.ac.il/wp-content/uploads/sites/54/2016/05/chapters1-9.pdf | 200 | 1,802,412 |
+| S2237-46 | https://cmrr-star.ucsd.edu/static/pubs/codes_digital_recorders.pdf | 200 | 1,165,018 |
+| S2237-47 | https://arxiv.org/pdf/math/0608249 | 200 | 212,516 |
+| (attempt) | https://arxiv.org/pdf/0712.2708 | 200 | wrong paper (Banff Challenge, not Borcea–Brändén–Liggett); replaced by 0707.2340 |
+| S2237-41 | https://arxiv.org/pdf/0707.2340 | 200 | 624,516 |
+| (found, not read) | https://cmrr-star.ucsd.edu/static/book/book_pdf/chapter4.pdf and chapter5.pdf | 200 | 387,450 / 467,374, text layer unusable |
+| (dated negative) | https://www.immink.com/publications/ and /wp-content/uploads/2021/01/RLL.pdf | 200 | 114-byte stub each |
+
+Dated negatives in this sitting: `immink.com` served a 114-byte stub to every path tried, so no Immink
+RLL survey was read; the CMRR chapters 4–5 on finite-state encoders extract with punctuation and numerals
+displaced, so nothing is quoted from them and the bounded-anticipation claim is explicitly not made;
+`arxiv.org/pdf/0712.2708` is a different paper and was replaced rather than cited.
+
+### SHA-256 of the second sitting's fetched files (before the local copies were removed)
+
+```
+38aba1b34a7fa52c440790d6e0cabf498e4b525177b3b6cebb399ab8ccf031d2  nist.pdf
+83c56a6a2e1b121080555a5d19fd2b39b405d7d5d1701f0e9645b0832daa0ce0  gj.pdf
+f7bc98dfbfbc99716e19a0a0aa6f1750fb62acbf50b58d65731aabf161dccace  ac.pdf
+a2d7e19bbc7e7432e40525bab6dd708543ca7182a7c46416c3b67bfa8b5405d0  cdg.pdf
+09e310abfebe94108e9983c3fe98600ddd570f203525e15f9360c4c986b2b33a  sawada.pdf
+bf0f91277a5874ffca7c63af3dbfb4a97dde8c977aa4c061cefbca8fddedb301  bbl2.pdf
+ddd64c11217c22b1d76858ff2cc3a07ebc04c1c04b4ac9ca98a18fe03ec69b8c  berr.pdf
+8b73372b9499f7a5a508ce9946a277410a6b920efaf74a284aea500f11c81605  cmrr4.pdf
+f608d799e5bd6070ac9bfa9ce4e625ce09a86934ec81f9358e5e98177c3127c3  cmrr5.pdf
+6dc9c7fc93bb488bb0520a6c780a8d3c0fb5486a4711aca49b4c53fac7393023  imm.pdf
+18975b525897d24f55679b98996bb0df082efc1b9bef937d5352e97405d553b5  norm.pdf
+0d14d3e7badbf4ad8123a6cd7444e7327ceb5356839a18fef039e763b15103fb  mrs.pdf
+ae4f55ab3fca8604068647abd03ca29dd0bff4aa297da96425c9b70386c15e31  immink_survey.pdf
+```
+
+No Eye input file was read or hashed in either sitting; no deck, sequence or solver was run; no statistic
+of the eyes was computed.
 
 ## Note
 
@@ -92,6 +141,6 @@ contains every number used). Nothing from `generated/` is committed.
 ## Note hashes (final staged bytes)
 
 ```
-d96040ee18e293df0b05386502fe8b76f86ced7b877bd4a028f70dfd39dbff0e  notes/gather/GATHER_2237.md
-327438777acef36ea1d34fe3207fe205d8ec093d897726d686480a3d653eba76  notes/pending/step2237_IDEAS_ROWS.md
+24f2a96417becdbac26d4d870e48c1b0bc8934839c1046c36df564d5074c467f  notes/gather/GATHER_2237.md
+96382f170321e0614dbae4b9aef253462abd5220b7f49352dcd96f2f530680dd  notes/pending/step2237_IDEAS_ROWS.md
 ```

@@ -3,13 +3,26 @@
 Lane 2 (cryptography and puzzle design). Reading only: no test, no simulation, no deck or sequence
 generated, no statistic computed on the Eye glyphs, no fit, no render, no family narrowed.
 
-Clock: start `date -u` 2026-12-01 23:23:41 UTC; sources were closed and the note finalised at 00:05
-UTC, with the commit immediately after. The window was therefore about 41 minutes, of which about 32
-were spent reading source text and the rest on bookkeeping, calculator arithmetic, the quoted-wording
-verification pass, the receipts and writing. The task's 120-minute reading floor was not met and that
-shortfall is disclosed rather than padded: the unread remainder of the sources cited is
+Clock: start `date -u` 2026-12-01 23:23:41 UTC. The first sitting closed its sources and committed this
+note at 00:05 UTC, about 41 minutes in, with about 32 minutes of that spent reading source text. The
+step then resumed at 00:03 UTC on 2026-12-02 and read further sources to 01:12 UTC (see Continuation
+below), so the whole step is about 109 minutes of wall clock and roughly 85 minutes of reading. The
+task's 120-minute reading floor is therefore short by about 11 minutes, because the continuation brief
+fixed the stop at 110 minutes since 23:23; the shortfall is disclosed rather than padded. The unread
+remainder of the sources cited is
 Perron–Frobenius proofs, Taylor-remainder estimates and reference lists that no claim here depends on,
 and every number in the tables was checked against the quoted text.
+
+**Continuation.** A second sitting resumed the step at 00:03 UTC on 2026-12-02 (the first session ended
+early) and read new sources until 01:12 UTC, so the whole step covers 23:23:41 to 01:12 UTC, about 109
+minutes of wall clock, of which roughly 85 were spent reading source text and the rest on bookkeeping,
+labelled arithmetic, the receipts and writing. Nothing already listed in this note was re-read. The
+second sitting read the NIST statistical test suite (serial and approximate-entropy tests), the
+Goulden-Jackson cluster method, Flajolet-Sedgewick's two Smirnov-word examples, the
+Chung-Diaconis-Graham universal-cycle paper, Sawada's de Bruijn construction survey and a paper on
+negative dependence; they are S2237-35 to S2237-47 and F2237-32 to F2237-45 below. They revise one
+Stage-4 bullet (the no-repeat encoder) by splitting it into a memory-1 member and a distance-w member,
+and they add a ceiling on which block-level tests this corpus can support at all.
 
 The question is narrower than "what cipher made the eyes". It is: what do published results say about
 the symbol statistics of drawing from a fixed population of 83 labels without replacement, and what do
@@ -84,6 +97,19 @@ is marked as covered and not counted.
 | S2237-32 | "Mixing times of Markov chains" (Cambridge lecture notes, A. S.) | Definition 4.3 (spectral gap), Definition 4.5 (relaxation time) | reversible chain, eigenvalues λ_1=1 ≥ λ_2 ≥ … |
 | S2237-33 | "Expressions for the Entropy of Binomial-Type Distributions", arXiv:1708.06394, §8 | entropy of the hypergeometric count | N population, K success states, n draws |
 | S2237-34 | NIST/SEMATECH e-Handbook 1.3.5.13, "Runs Test for Detecting Non-randomness" | the runs statistic and its binomial basis | dichotomised sequence of n values |
+| S2237-35 | NIST SP 800-22 Rev 1a, §2.11 "Serial Test" | purpose, the three statistics, the P-value form, the input recommendation, the worked example | binary alphabet; 2^m overlapping m-bit patterns; sequence length n |
+| S2237-36 | same document, §2.12 "Approximate Entropy Test" | purpose, statistic, decision rule, the input recommendation | binary; overlapping blocks of m and m+1 bits |
+| S2237-37 | J. Noonan and D. Zeilberger, "The Goulden-Jackson Cluster Method: Extensions, Applications and Implementations" (arXiv math/9806036) | the marked-word cluster argument, the master formula, two worked examples | alphabet of d letters; finite forbidden set B |
+| S2237-38 | P. Flajolet and R. Sedgewick, *Analytic Combinatorics*, Example III.24 ("Smirnov words") | the definition, the substitution bijection, the OGF and its expansion | alphabet of r letters; letters marked by v_j |
+| S2237-39 | same book, Example IV.10 ("Smirnov words and Carlitz compositions") | the probability of being Smirnov and the conditional letter frequency | r-ary alphabet with letter probabilities p_j; r ≥ 3 |
+| S2237-40 | F. Chung, P. Diaconis and R. Graham, "Universal cycles for combinatorial structures", *Discrete Math.* 110 (1992) 43–59 | the U-cycle definition, §3 de Bruijn, §4 permutations, §6 k-sets | alphabet size k; n-tuples; k-subsets of an n-set |
+| S2237-41 | J. Borcea, P. Brändén and T. M. Liggett, "Negative dependence and the geometry of polynomials" (arXiv:0707.2340) | Definition 2.7 (NA), Theorem 4.1, the Rayleigh/matroid-base attribution | measures on 2^[n]; bases of a matroid |
+| S2237-42 | J. Sawada, "De Bruijn Sequence Constructions" (Verona lecture, 2019) | the Euler-cycle criterion, the universal-cycle generalisation, the permutation remark | alphabet size k, order n, object set S |
+| S2237-43 | NIST SP 800-22 Rev 1a, §2.2 "Frequency Test within a Block" | statistic, P-value form, input recommendation | binary; N = ⌊n/M⌋ non-overlapping M-bit blocks |
+| S2237-44 | G. C. Berresford, "The Uniformity Assumption in the Birthday Problem", *Mathematics Magazine* 53 (1980) 286–288 | Munford's averaging proof and the empirical table | d = 365 days; group size n; 10 rounded probability classes |
+| S2237-45 | B. Marcus, R. Roth and P. Siegel, *An Introduction to Coding for Constrained Systems*, 5th ed. (2001), §1.2 and §3 Example 3.3 with Table 3.1 | the (d,k) definition, the forbidden-word view, the characteristic equation, the capacity table | binary; runs of 0s between 1s; 0 ≤ d ≤ k ≤ ∞ |
+| S2237-46 | K. A. S. Immink, P. H. Siegel and J. K. Wolf, "Codes for Digital Recorders" (invited paper), §I and §III-A | the recording rationale for RLL constraints and Shannon's capacity bound on encoder rate | binary recording channel; run lengths d and k |
+| S2237-47 | M. Queffélec, "Old and new results on normality", IMS Lecture Notes–Monograph Series 48 (2006) 225–236 (arXiv:math/0608249) | Borel's definition, the ergodic-theorem remark, the "good complexity" formulation and Theorem 2.2 | base q ≥ 2; blocks of length m; complexity function p(n) |
 
 ## Information items
 
@@ -119,9 +145,24 @@ is marked as covered and not counted.
 | F2237-28 | Lemma 2.2: for any set S there is a cyclic sequence of length `|S|(|S|−1)^r` in which all ordered (r+1)-tuples are distinct and `s_j ≠ s_{j+1}`; the proof takes vertices = length-r tuples with no two consecutive equal, notes in-degree = out-degree = `|S|−1` and strong connectivity, and uses an Eulerian circuit. | S2237-28 | For r=1 and |S|=83: a cycle of 6,806 symbols, every ordered pair of distinct labels once, no doubles at all. |
 | F2237-29 | Factorial moments of the multivariate hypergeometric: `E[(S_i)_r] = (ℓ_i)_r (k)_r/(n)_r`, hence `E[S_i] = kℓ_i/n` and `Var(S_i) = k(n−k)ℓ_i(n−ℓ_i)/(n²(n−1))`; third centred moment `kℓ_i(n−k)(n−2k)(n−ℓ_i)(n−2ℓ_i)/(n³(n−1)(n−2))`. | S2237-27, Lemma 2.1 and eqs. (25)–(26) | n balls, k draws, ℓ_i balls of colour i. For n=83, ℓ_i=1 this gives mean k/83 and variance k(83−k)/83² — zero at k=83, as a permutation requires. |
 | F2237-31 | The entropy of the hypergeometric count is `H(X) = log C(N,n) − log K! − log(N−K)! + E[log X! + log(n−X)! + log(K−X)! + log(N−K−n+X)!]`, evaluated with the factorial moments `E[(X)_j] = (K)_j(n)_j/(N)_j`; the paper writes `E[log X!] = Σ_{j≥2}(−1)^j c(j)(K)_j(n)_j/(N)_j` and reduces the other three expectations to the same series by the symmetries `HG(k;N,K,n) = HG(n−k;N,N−K,n) = HG(K−k;N,K,N−n)`. | S2237-33 | The only closed form for the entropy of a without-replacement count met today; it shows the entropy depends on N, K, n jointly, not only on the mean. |
+| F2237-32 | The serial test counts all `2^m` overlapping m-bit patterns of a sequence of length n, forms `ψ²_m = Σ v_{i1…im}²/(n/2^m) − n` and the differences `∇ψ²_m = ψ²_m − ψ²_{m−1}`, `∇²ψ²_m = ψ²_m − 2ψ²_{m−1} + ψ²_{m−2}`, and refers `∇ψ²_m` and `∇²ψ²_m` to χ² with `2^{m−1}` and `2^{m−2}` degrees of freedom (the `igamc` arguments are `2^{m−2}` and `2^{m−3}`). Recommendation: "Choose m and n such that `m < ⌊log₂ n⌋ − 2`". Worked example n=10, m=3: ψ²₃=2.8, ψ²₂=1.2, ψ²₁=0.4, ∇=1.6, ∇²=0.8. | S2237-35 | Binary alphabet, 2^m categories. The plain (undifferenced) ψ²_m is the direct analogue of a block histogram test and the degree-of-freedom accounting is what a q-ary version would inherit. |
+| F2237-33 | The approximate-entropy test compares the frequency of overlapping blocks of two adjacent lengths and uses `χ² = 2n[log 2 − (φ^{(m)} − φ^{(m+1)})]` with `2^m − 1` degrees of freedom; the recommendation is "Choose m and n such that `m < ⌊log₂ n⌋ − 5`", and "small values of ApEn(m) would imply strong regularity". | S2237-36 | Binary. The published input rule is the only statement met today that fixes, as a function of n, how long a block the standard battery is allowed to look at. |
+| F2237-34 | The cluster method writes the generating function of the words avoiding a finite forbidden set B as `f(s) = 1/(1 − ds − weight(C))`, where d is the alphabet size and `weight(C)` solves the linear system over clusters; worked example: 26 letters avoiding PIPI and CACA gives `f(s) = (1+s²)/(1 − 26s + s² − 26s³ + 2s⁴)`. | S2237-37 | General alphabet and arbitrary forbidden set, so it covers forbidding a *selected* set of bigrams, not only all doubles. |
+| F2237-35 | A Smirnov word is "any word that has no consecutive equal letters"; "arbitrary words are derived from Smirnov words by a simultaneous substitution", each letter replaced by a non-empty run of itself, and "any word can be associated to a unique Smirnov word by collapsing into single letters maximal groups of contiguous equal letters"; the OGF is `1/(1 − rz/(1+z)) = (1+z)/(1 − (r−1)z) = 1 + Σ_{n≥1} r(r−1)^{n−1} zⁿ`, "consistent with elementary combinatorics". | S2237-38 | Alphabet of r letters. This is the structural statement: the no-repeat stream is the unique skeleton of an arbitrary stream under run-collapse. |
+| F2237-36 | For i.i.d. letters with probabilities p_j, the probability that a random length-n word is Smirnov is `~ C·ρ^{−n}` with ρ the unique positive root of `Σ_j p_jρ/(1+p_jρ) = 1` and `C = (Σ_j p_jρ/(1+p_jρ)²)^{−1}`; conditioned on being Smirnov, letter j has asymptotic frequency `q_j = p_j(1+p_jρ)^{−2}/Q`, `Q = Σ_k p_k(1+p_kρ)^{−2}`; in the equiprobable case "ρ = r/(r−1)". The example imposes r ≥ 3 "since for r = 2, the only Smirnov words are ababa… and babab…". | S2237-39 | Two things at once: an exponential penalty for the constraint (rate log ρ) and an exact conditional frequency for each letter. For r=2 the constraint is rigid — a reminder that "no repeats" degenerates when the alphabet is barely larger than the forbidden pattern. |
+| F2237-37 | A universal cycle for a family of objects is a cyclic word in which "each element of S appears exactly once" as a block of the required length; for permutations of an n-set, "it is clear why we must in general take N > n since blocks of length n must always consist of n distinct symbols", and for k-subsets a necessary condition is `k | C(n−1,k−1)`, while "each 3-set might occur in any of 6 possible orders … but it is only allowed to occur once". | S2237-40 | The published response to a no-repeat requirement is to change the representation (order-isomorphism, shorthand) rather than to allow repeats. |
+| F2237-38 | Negative association (NA): `∫F dµ ∫G dµ ≥ ∫FG dµ` for any increasing F, G on 2^[n] depending on disjoint coordinates; the paper's Theorem 4.1 gives the pairwise form `(∂g/∂z_i)(∂g/∂z_j) ≥ (∂²g/∂z_i∂z_j)·g` for a stable multi-affine g at every real point, and shows strongly Rayleigh measures "enjoy all virtues of negative dependence, including the strongest form of negative association CNA+"; the notion "was first considered for uniform measures on the set of bases of a matroid". | S2237-41 | A uniform k-subset of an N-set is the uniform measure on the bases of the uniform matroid U_{k,N}, so its indicator vector is NA: the counts of distinct labels repel each other. |
+| F2237-39 | A directed graph "has an Euler cycle if and only if for every vertex the in-degree equals the out-degree and the graph is strongly connected"; "a DB sequence is in 1-1 correspondence with an Euler cycle in the de Bruijn graph"; more generally "such a set S will have a universal cycle if and only if its corresponding de Bruijn graph has an Euler cycle", and "the set of permutations of order n in one line notation does not have a universal cycle". | S2237-42 | The existence criterion in its most usable form, and the same "one-line notation cannot do it" verdict as S2237-40. |
+| F2237-40 | The block-frequency test partitions the sequence into `N = ⌊n/M⌋` non-overlapping M-bit blocks, uses `χ²(obs) = 4M Σ_i (π_i − ½)²` with N degrees of freedom, and recommends "a minimum of 100 bits", with "M ≥ 20, M > .01n and N < 100". | S2237-43 | The published instrument for *local* flatness as opposed to the whole-sequence histogram, with an explicit block-count budget: this is the tool any residue-class or windowed-flatness claim would use. |
+| F2237-41 | "In a group of n people, the probability of a shared birthday is least for the uniform distribution", and the proof replaces two unequal probabilities by their common mean, which leaves their sum unchanged and raises the all-distinct probability because `p₁p₂ < ((p₁+p₂)/2)²`, "merely the statement that the geometric mean of two unequal numbers is less than their arithmetic mean"; the empirical table for 365 days with 10 rounded probability classes gives a shared-birthday probability of .5073 uniform against .5101 non-uniform at n=23. | S2237-44 | The direction of the effect matters for the eyes: uniformity is the *least* favourable case for avoiding a repeat, so skew can only make a no-double stream harder to obtain, never easier. Parameters: 365 labels, 23 draws, 10 classes. |
+| F2237-42 | de Bruijn sequences have a "run property: there are an equal number of runs of 0s and 1s of same length" and are balanced, and "some DB sequences have discrepancy ≤ 2n or up to Θ(2n log n/n)", with "Construct a DB sequence with discrepancy close to what is expected from a random sequence" on the open-problem list. | S2237-42 | A published statement that these objects retain structure beyond the forbidden block — run-length symmetry and anomalous discrepancy — so a de Bruijn fragment is detectable by more than its pair list. Parameters: binary, order n, n-bit windows. |
+| F2237-43 | The (d,k)-RLL constraint requires "the runs of 0's have length at most k" and "the runs of 0's between successive 1's have length at least d", is presented by a (k+1)-state graph, and is equivalently a list of forbidden words (the (1,3) constraint is "the set of sequences that do not contain any word of the list {11, 0000}"); for the Shannon cover `λ` is "the largest positive solution of `z^{k+2} − z^{k+1} − z^{k−d+1} + 1 = 0`", and Table 3.1 gives capacities .6942 at (0,1), .4057 at (1,2), .4057 at (2,4), .2232 at (3,4), .6942 at (∞,1). | S2237-45 | The published capacity table for the canonical designed no-repeat family, with the alphabet fixed at two and the constraint on one distinguished symbol. |
+| F2237-44 | RLL constraints are imposed because "if successive 1's are too close together … inter-symbol interference" degrades the signal, while "during a long run of 0's, the ideal received signal will not contain any peaks", so timing control needs a maximum run; commercial systems use (1,7), (2,7), (1,3) and (2,10), and Shannon's result bounds "the rate p/q of a constrained encoder" by the capacity. | S2237-45, S2237-46 | The designed-constraint literature is a rate-versus-reliability trade in recording hardware, not a concealment device: the constraint is announced, its capacity is tabulated, and the encoder is built to sit just below it. |
+| F2237-45 | Normality to base q means every word of length m "occurs … with frequency q^{−m}", and because "the dynamical system (I, T_q, m) is ergodic", "Borel's result is thus a consequence of the Birkhoff Ergodic Theorem"; the modern formulation replaces the frequency property by the combinatorial one, "asserting that p(n), the number of words of length n occurring in the q-expansion of x, is maximal, i.e., p(n) = qⁿ", with Sturmian sequences having `p(n) = n + q − 1` and Theorem 2.2 giving `lim inf (p(n) − n) = +∞` for irrational algebraic x. | S2237-47 | Two formulations of one ideal: frequency-flat at every block length, and maximal block complexity. The eyes satisfy the m=1 frequency version (fact 3) and fail the m=2 version completely (fact 2), so they sit at the opposite complexity extreme from `qⁿ` at n=2 — the no-repeat stream has `p(n) = q(q−1)^{n−1}`, which is *saturated* among legal words and maximally deficient against all words. |
 | F2237-30 | For a random strand printed by the periodic reference (ACGT)*, the waiting times are i.i.d. uniform on {1,2,3,4} (mean 2.5) when strands are unconstrained, but "in the case of strands without homopolymers, {X_i} are independent, with X_1 uniform on {1,2,3,4} and X_i uniform on {1,2,3} for i ≥ 2" (mean 2); the expected cost is `2.5n` unconstrained and `2n + 1/2` without homopolymers, with maxima `4n` and `3n + 1`; the single-batch cost is `2.5n + 3√(n log M)` and `2n + 3√(n log M)`, and with k batches `2.5nk` versus `2nk` at leading order. | S2237-29 | The no-repeat rule removes exactly one of the r available symbols at every step after the first, so the wait distribution narrows from r values to r−1 and the expected cost per symbol falls by (r−1)/r in this 4-letter setting. |
 
-Thirty-one items are claimed, six above the suggested 25, and each extra is separately new: F2237-26 is the
+Forty-five items are claimed, twenty above the suggested 25, and each extra is separately new: F2237-26
+is the
 only source with an exact without-replacement two-draw repeat probability and the identity "relative
 entropy = multiinformation"; F2237-27 the only one with a quantitative with/without distance at a
 general sampling fraction; F2237-28 the only one stating the general-alphabet no-repeat cyclic sequence
@@ -129,7 +170,20 @@ and its length; F2237-29 the only one giving the exact moments of the label coun
 without-replacement sampling; F2237-30 the only one pricing the no-repeat rule as a per-step resource
 cost with the waiting-time distribution that produces it (it comes from the stage-5 follow-up of the DNA
 paper's reference [26]); F2237-31 the only closed form for the entropy of a without-replacement count.
-None of the other 25 depends on any of the six.
+From the second sitting: F2237-32 the only published block-histogram test with both an explicit
+degree-of-freedom accounting and an m-versus-n rule; F2237-33 the only published ceiling on block length
+as a function of n; F2237-34 the only generating-function route that handles a *selected* set of
+forbidden bigrams rather than all doubles; F2237-35 the only statement of the run-collapse bijection,
+which says what a no-repeat stream structurally *is*; F2237-36 the only statement of the exact
+exponential penalty and the exact conditional letter frequency under the constraint; F2237-37 the only
+primary universal-cycle statement about permutations and one-line notation; F2237-38 the only statement
+of negative association and its matroid-base scope; F2237-39 the only Euler-cycle existence criterion
+phrased for an arbitrary object set; F2237-40 the only published block-count budget for testing local
+flatness. F2237-41 the only statement of the direction of the flatness effect on repeats; F2237-42 the
+only published admission that these objects' structure beyond the forbidden block is detectable;
+F2237-43 the only capacity table for the canonical designed no-repeat family; F2237-44 the only
+statement of why such constraints are designed at all; F2237-45 the only statement of normality in both
+its frequency and its complexity formulation. None of the other 25 depends on any of the twenty.
 
 ## Arithmetic on the sources' own formulas (labelled; not a measurement)
 
@@ -169,6 +223,61 @@ of the recorded size. They are predictions for a hypothetical stream, not statis
   steps (S2237-32). The histogram therefore reaches 1/83 within about two steps, which is why the
   marginal cannot carry information about the history.
 
+## Arithmetic on the second sitting's formulas (labelled; not a measurement)
+
+Same conventions as above: computed with a calculator from the sources' own formulas, for an alphabet of
+q=83 labels and a stream of the recorded size. These are predictions for a hypothetical stream.
+
+- **A third route to `log₂(q−1)`.** F2237-35 states the count outright, `a_n = r(r−1)^{n−1}`, so the
+  growth per symbol is `r−1` and the capacity is `log₂ 82 = 6.357552` bits — the same number as
+  F2237-16's `log_r(r−1)` (k=1) and F2237-20's Perron root, now obtained from a generating function
+  rather than from an adjacency matrix. Sanity check on the generating function: at n=1 it returns
+  `r`, as it must.
+- **The same count from the cluster method** (F2237-34, arithmetic). For `B = {aa : a ∈ V}` with d
+  letters, the clusters of a letter are its maximal runs, so `weight(C[aa]) = −s²(1+s+s²+…) = −s²/(1+s)`,
+  `weight(C) = −ds²/(1+s)`, and
+  `f(s) = 1/(1 − ds + ds²/(1+s)) = (1+s)/(1 − (d−1)s)`, i.e. `a_n = d(d−1)^{n−1}`; with d=83,
+  `a_98 = 83·82^97`.
+- **The constraint as an exponential penalty in probability.** With `p_j = 1/83`, F2237-36 gives
+  `ρ = 83/82` and `C = 83/82`, so `P(Smirnov at length n) ≈ (83/82)(82/83)^n`: 0.309 at n=98, 0.195 at
+  n=136 and 3.97×10⁻⁶ at n=1,027, and exactly 1 at n=1. The rate is `ln(83/82) = 0.012121` nats =
+  `0.017487` bits per symbol — numerically the same as the capacity loss above, which is the point:
+  the rate loss and the probability penalty are one number.
+- **Exactly flat under the constraint, by conditioning.** With `p_j = 1/83`, `p_jρ = 1/82` and
+  `1+p_jρ = 83/82`, so `Q = (82/83)²` and `q_j = (1/83)(82/83)²/(82/83)² = 1/83` for every j: the law
+  conditioned to be Smirnov is exactly uniform. This is F2237-17's "the Markov chain is the uniform
+  distribution" reached by conditioning instead of by Perron–Frobenius, and it says the constraint is
+  flat *by symmetry of the constraint*, not by tuning.
+- **The finite-population correction on a count** (F2237-29, arithmetic). For k draws without
+  replacement from N=83 labels, `Var(S_i) = k(N−k)/N²` against the independent `k(N−1)/N²`, a ratio
+  `(N−k)/(N−1)`: 1.000 at k=1, 0.512 at k=41, 0 at k=83. The correction is negligible when the draw
+  is a small fraction of the population and enormous when it is a large one — which is the block-draw
+  regime and not the 1,027-of-unbounded regime. The pairwise correlation is exactly `−1/(N−1)` =
+  −0.012195 at N=83 for every k (F2237-38's NA property, in numbers).
+- **Distance-w variant** (arithmetic on F2237-20's Theorem 3.4; no source read today states this case).
+  If the constraint forbids equal labels at every lag up to w, the presentation's states are the
+  w-tuples of distinct labels and each state has exactly `q−w` successors, so the adjacency has constant
+  row sum `q−w` and `cap = log₂(83−w)`: 6.3576 at w=1 (agreeing with the memory-1 number), 6.3399 at
+  w=2, 6.2854 at w=5, 5.9069 at w=23, 0 at w=82. At w=23 the loss is 0.4681 bits per symbol (7.34%),
+  480.8 bits over 1,027 glyphs.
+- **One symbol constrained versus all symbols** (arithmetic on F2237-43 and F2237-16). The published RLL
+  family keeps a binary alphabet and constrains runs of one distinguished symbol: at (d,k)=(0,1) the
+  capacity is 0.6942 against 1 bit, a 30.58% loss for forbidding "00". Eye fact 2 constrains every pair
+  of the 83 labels, i.e. the conjunction of 83 such one-symbol rules, and its capacity is 6.3576 against
+  6.3750 bits, a 0.27% loss. The same kind of rule costs about 112 times more, in relative terms, when
+  the alphabet is 2 than when it is 83 — which is why the recording literature's numbers look alarming
+  and the eye constraint's do not.
+- **The block-test ceiling at this corpus size** (arithmetic; the 83-ary adaptation is mine, not a
+  published 83-ary test). A q-ary block test at block length m has `q^m` cells: at m=2 and q=83 that is
+  6,889 cells against 1,018 pairs, 0.148 per cell before any constraint, and a five-per-cell rule would
+  need about 34,445 pairs, 33.8 times the corpus, at 6,888 degrees of freedom. NIST's own binary rules
+  (F2237-32, F2237-33) give the matching verdict in the length coordinate: `m < ⌊log₂1,027⌋ − 2 = 8` for
+  the serial test and `m < 5` for approximate entropy.
+- **Local flatness at this corpus size** (arithmetic on F2237-40). NIST's block-frequency rule
+  `M ≥ 20, M > .01n, N < 100` applied to n=1,027 forces `M ≥ 20` and hence `N ≤ 51` blocks; at M=20 there
+  are 51 blocks and 51 degrees of freedom, so local flatness is testable at about a 20-glyph granularity
+  and not per glyph, and a 20-glyph block holds `20/83 = 0.241` expected copies of any given label.
+
 ## Stage 3 · the de Bruijn and universal-cycle strand
 
 A de Bruijn sequence of order two over an 83-symbol alphabet has, by F2237-25 with k=83 and n=2,
@@ -201,6 +310,27 @@ assertions conflict with the right-action family), and it is a statement about t
 measurement: no count was taken here. Note also what the copies do *not* refute: a block
 without-replacement generator is only excluded if the copy offset is shorter than the block length,
 which the record does not state.
+
+**Stage 3 addendum, second sitting.** The primary universal-cycle paper (S2237-40) and Sawada's survey
+(S2237-42) put the de Bruijn object inside a family with an exact existence criterion: "such a set S will
+have a universal cycle if and only if its corresponding de Bruijn graph has an Euler cycle", i.e. iff
+in-degree equals out-degree at every vertex and the graph is strongly connected. Two consequences matter
+here.
+
+(i) The no-repeat object is not exotic. Deleting the loops from the order-2 de Bruijn graph over 83
+labels leaves every vertex with in-degree = out-degree = 82 (each label has the 82 labels other than
+itself as successors) and, for 83 ≥ 3, strongly connected; the criterion is met and a cycle of length
+`83·82 = 6,806` exists — F2237-28 reached from the other direction, and de Bruijn's own Q_n object
+(F2237-23) is its 3-symbol ancestor.
+
+(ii) The published response to a no-repeat requirement is to change the representation, not to allow
+repeats: "it is clear why we must in general take N > n since blocks of length n must always consist of n
+distinct symbols" (S2237-40 §4), and Sawada records that permutations in one-line notation have no
+universal cycle while a shorthand representation does (F2237-39). As a design judgement, this is the
+sharpest thing the universal-cycle literature says about the eyes: a stream that lists objects *and*
+never repeats has to encode the object in a derived form (order type, shorthand), so a no-repeat eyes
+stream carrying 18 repeated windows would have to be the derived form, not the literal one. That is a
+judgement tied to the copy windows of fact 6, not a measurement.
 
 ## Stage 4 · what each mechanism predicts for a 1,027-glyph, 83-label stream
 
@@ -262,18 +392,73 @@ Every line names its source and the recorded fact it touches. "Predicts" means p
   0.017594 bits, within 0.6% of the chain's exact `log(83/82) = 0.017487` bits — so pairwise statistics
   cannot separate the two mechanisms, and only the third-symbol (and longer) structure can.
 
+## Stage 4 addendum, second sitting: one bullet split, and a ceiling on the instrument
+
+The first sitting listed six mechanisms. The second sitting does not add a seventh: it splits the
+no-repeat encoder bullet into two members, because the literature distinguishes a *memory-1* constraint
+from a *distance-w* one, and they predict different things.
+
+- **No-repeat encoder, memory-1 member** (as above): capacity `log₂82`, maxentropic law uniform over the
+  82 allowed successors, *exactly* facts 2 and 3, `aba` triples at rate 1/82 (about 12.3 in 1,009
+  triples), flatness exact by the constraint's own symmetry (F2237-35, F2237-36: the conditional law is
+  uniform for every letter, and the constraint is invariant under permuting labels).
+- **No-repeat encoder, distance-w member.** Forbidding equal labels at every lag up to w keeps exact
+  flatness (same symmetry argument) and keeps fact 3, strengthens fact 2 to "no equal labels at any lag
+  ≤ w", and costs `log₂(83/(83−w))` bits per symbol: 0.0352 at w=2, 0.4681 at w=23 (7.34%). This member
+  is the first mechanism in the list that is *compatible with the recorded copies and with a renewal
+  block at the same time*: if the 18 windows of fact 6 sit at offsets larger than w, a distance-w
+  generator reproduces them happily, whereas the block draw of I2237-1 needs the copy offset to exceed
+  the block length. It also predicts something the memory-1 member does not — zero equal labels at lag 2
+  — so the `aba` count separates them, which corrects the first-sitting sentence that gap 2 separates
+  only block from adjacency-only.
+- **The instrument ceiling.** The published block-level instruments cannot check the difference at this
+  corpus size in either coordinate. In the length coordinate NIST's own rules allow m ≤ 4 (F2237-33) or
+  m ≤ 7 (F2237-32) at n=1,027; in the alphabet coordinate an 83-ary m=2 test has 6,889 cells against
+  1,018 pairs (arithmetic). So "no structure beyond the forbidden pair" is not assertable from these
+  facts with a standard battery, and any claim to the contrary is a statement about the instrument.
+  What survives is the single-cell count: one integer with a binomial null.
+- **The two recorded facts point the same way, not opposite ways.** Bloom's theorem (F2237-41) says
+  uniformity *minimises* the chance of a repeat: any skew in the 83-label histogram would make the zero
+  doubles harder, not easier. So fact 3 cannot be evidence for fact 2 and cannot substitute for a
+  no-repeat mechanism; the two facts are one constraint plus one symmetry, and the mechanism must supply
+  both. The magnitude of the skew effect at the source's own scale is small (.5073 to .5101 at n=23 with
+  365 days and 10 classes), which is consistent with 2234's finding that the histogram is only assertable
+  to about 0.10 in total variation: the eyes' histogram is not flat enough to matter either way.
+
+## Stage 5 · what was followed, and what was declined
+
+Lane 2's not-yet-visited entry after 2237 is "the references met in the coding and probability reading",
+and that is exactly what the second sitting followed, in this order: the NIST battery (because every
+statement about "no detectable structure" needs the instrument's own limits), the cluster method and
+Smirnov words (because they give a second and third route to the count and a structural description of a
+no-repeat stream), the universal-cycle primary paper and a modern construction survey (because Stage 3
+asked for one and the existence criterion was missing), and negative dependence (because it is the one
+published statement that says *how much* flatter a without-replacement draw is than an independent one,
+and the answer is "by `(83−k)/82` in variance, exactly `−1/82` in correlation"). Last came the
+constrained-coding textbook and the Immink–Siegel–Wolf recorder survey, because Stage 2 asked for one
+accessible RLL survey and the first two routes had failed. Two routes stay dated negatives rather than
+guesses: `immink.com` served a 114-byte stub to every path tried, and the CMRR book's own chapter files
+4–5 have an unusable text layer — the book's single-file edition, fetched later from the Technion mirror,
+is the one cited. The Maple packages were not downloaded and nothing depends on them. Nothing from
+the famous-puzzle history, from 2228's attack minimums, 2230's card protocols, 2234's sample-size and
+selection material or 2236's shuffle mixing was reopened.
+
 ## Ideas (none run)
 
 | ID | Idea | Predicts about the published glyphs | Rough cost |
 | --- | --- | --- | --- |
 | I2237-1 | Gap census scoped to model comparison: count equal-label pairs at lags 1–20 outside the recorded copy cells and compare the numbers with zero (block draw), 1/82 per position (maxentropic no-adjacency-only chain) and 1/83 (independent draws). The exact three-symbol separator is the `aba` pattern: probability `1/(83·82²)` per ordered triple under the chain and exactly 0 under a without-replacement urn with one ball per label. | The models predict 0 versus about 12 per lag, so the informative split is block versus not; fact 83 already showed this statistic cannot classify move width (25/25, 30/24, 21/28 of 40), so this row may only report a descriptive model comparison and must not be sold as a width test. | 45–60 min plus a shuffled-gap null; lower value than it first appears because of the fact-83 power result |
 | I2237-2 | Prefix occupancy curve: for m = 8, 16, 24, 41, 64, 83 count distinct labels in the first m cells of each body and pool; compare with 20.951, 32.505, 52.651 at m=24/41/83 and with the identity curve of a block draw. | A pooled deficit of several labels at m=83 favours occupancy; exact 83 at m=83 favours a block. | 40–60 min, no solver |
-| I2237-3 | Residue-class flatness: if the population were renewed every 83 cells, the 83 residue histograms would each be near-flat with about 12 members; check all 83. | A block generator predicts it; a Markov reader predicts the same marginal, so a clean refutation is possible but a pass is uninformative. | 30–45 min |
+| I2237-3 | Residue-class flatness: if the population were renewed every 83 cells, the 83 residue histograms would each be near-flat with about 12 members; check all 83. | A block generator predicts it; a Markov reader predicts the same marginal, so a clean refutation is possible but a pass is uninformative. Second-sitting caveat: 83 classes of about 12 falls below NIST's `M ≥ 20` block floor (F2237-40), so this design sits outside the published regime, and the within-regime version is a 51-block test at M=20, which is a coarser and different statement. | 30–45 min |
 | I2237-4 | Pair-uniqueness certificate from the recorded windows alone: list the repeated ordered pairs each window of length ≥ 2 forces, and compare with the uniqueness a de Bruijn order-2 fragment requires. | If the windows are genuine, a pair-unique object is refuted with no new data; the same list gives the mask that I2237-1 and I2237-7 must use. | 20–30 min, bookkeeping |
 | I2237-5 | Conditional-entropy ceiling: estimate `F_1` over the nine bodies with a bias-corrected estimator and compare with `log₂82 = 6.3576`. | A maxentropic no-repeat source sits at 6.3576; any residual structure sits below it. This is a ceiling, not a fit. | 60–90 min including a synthetic bias check |
 | I2237-6 | Coupon-completion timing: find where the last of the 83 labels first appears in each body; compare with `83·H_83 = 415.17` and with 83. | Bodies are 98–136 glyphs, all shorter than 415 and all longer than 83, so frequent completions refute occupancy and non-completions in the first 83 refute a single block. | 30 min |
 | I2237-7 | Bigram occupancy: count distinct ordered pairs and compare with `945.5` expected from 1,018 draws over 6,806 equal pairs, and with 1,018 distinct for a pair-unique fragment. | The gap between 945.5 and 1,018 is large enough to see at this size, but copies inflate repeated pairs, so the count must be taken outside the copy cells. | 45 min |
 | I2237-8 | Sensitivity of I2237-1 to the copy hypothesis: rerun the gap census under the 18-window mask, the 12 merged windows of fact 9, and no mask at all. | If the verdict flips between masks, the test is about the copy hypothesis rather than about the generator. | 45–60 min |
+| I2237-9 | Single-cell `aba` test instead of a block table: count the positions with `x_i = x_{i+2}` (about 1,009 usable triples after body breaks) and compare with an exact binomial tail under `p = 1/82` (memory-1 no-repeat chain: mean 12.30, `P(0) = (81/82)^{1,009} ≈ 4.5×10⁻⁶`) and under `p = 0` (any distance-w design with w ≥ 2). Report the count, not a χ² over 6,889 cells. | A zero count is the distance-w signature and is impossible to reach under the memory-1 chain; a count near 12 is the opposite. This is the only form of the test that the corpus can actually power (see the arithmetic note on 6,889 cells versus 1,018 pairs). | 20–30 min plus a shuffled-label null |
+| I2237-10 | Pooling audit of the record's no-double and window statistics: for every published count state whether it is pooled over nine bodies or per body, and recompute the per-body view for the no-double fact, where the per-body probability under i.i.d. uniform is about 0.31 at n≈100 against 3.97×10⁻⁶ pooled. | A per-body treatment of the no-double fact has almost no power (nine units against p≈0.31); if any published claim rests on per-body counts it is weaker than it looks, and if the windows were selected per body the correction differs from the pooled one. | 30–45 min, bookkeeping only |
+| I2237-11 | Self-consistent null for the double count: instead of a flat reference, use the observed histogram as the plug-in null, whose expected adjacent-equal pairs are `1,018·Σ_i p̂_i² = 1,018(1 + χ²/n)/83 ≥ 12.265`, so the reference expectation can only rise with skew (F2237-41). | Under any histogram compatible with the record, independent draws give at least about 12.3 doubles, so a zero count cannot be attributed to a skewed label distribution; the test removes the last escape route for an i.i.d. source. | 15–20 min, no solver |
+| I2237-12 | Block-complexity profile at n = 3, 4, 5, 6 (n=2 is I2237-7): count the distinct n-blocks in each body and pool, and compare with the saturated counts of a legal-word process (`83·82^{n−1}`) and with the `qⁿ` ceiling (F2237-45). | A no-repeat Markov source saturates the legal count at every small n; a de Bruijn order-2 fragment has p(2) = number of pairs and then saturates immediately; any copy window forces a deficit. The profile is a handful of integers, so it needs no cell table and no power argument beyond ordering. | 20–30 min, no solver |
 
 ## Found, not read
 
@@ -290,31 +475,55 @@ Every line names its source and the recorded fact it touches. "Predicts" means p
 - Grinstead & Snell's book has no coupon-collector section; used only for F2237-6 and F2237-7.
 - Pemantle's survey is about reinforced processes, not occupancy counts; only its Dirichlet limit
   (F2237-9) was used.
+- Kees Immink's site (`immink.com`) served a 114-byte stub to every path tried on 2026-12-02, so no
+  Immink book chapter was read there; the Immink-Siegel-Wolf recorder survey was obtained from the CMRR
+  open publications page instead (S2237-46), and F2237-16's root formula plus S2237-45's table cover the
+  general run cap. The stub route stays a dated negative.
+- Marcus, Roth and Siegel, *Introduction to Coding for Constrained Systems*, chapters 4–5 (finite-state
+  encoders, sliding-block decodability) were fetched as separate CMRR chapter files on 2026-12-02 but
+  their text layer extracts with punctuation and numerals shifted (`Theorem /4/./8/`), so nothing is
+  quoted from them. A single-file edition of the whole book was then fetched from the Technion mirror and
+  *is* readable; §1.2 and §3 Example 3.3 with Table 3.1 are cited as S2237-45, while chapters 4–5 remain
+  unread, so the claim that a finite-type constraint leaves only bounded anticipation in the encoder is
+  *not* made here.
+- Noonan and Zeilberger's Maple packages (the paper's own website) were not downloaded; only the paper's
+  formulas were used, so nothing here depends on an implementation.
+- Harvard Stat 110, Harremoës–Matúš's bitstream and debruijnsequence.org's properties page remain the
+  dated negatives recorded above; none was retried.
 
 ## Limits and controls
 
 Every number is quoted with the source's own alphabet, population, sample size and constraint; where I
-did arithmetic on a source's formula it is in the labelled section above and the formula is named. No
-Eye count, frequency, gap, entropy or occupancy was computed; `notes/EYE_FACTS.md` is cited only for
+did arithmetic on a source's formula it is in the two labelled sections above and the formula is named.
+No Eye count, frequency, gap, entropy or occupancy was computed; `notes/EYE_FACTS.md` is cited only for
 what it records. Every mechanism statement is a prediction for a hypothetical stream of the recorded
 size, not a measurement. The de Bruijn incompatibility is conditional on the copy windows being real,
 which facts 15–17 leave open, and the block-draw exclusion is conditional on copy offsets being shorter
 than the block length, which the record does not state. The only pre-existing item in the record is the
-killed de Bruijn read chart (IM6-M08), listed as covered and not counted.
+killed de Bruijn read chart (IM6-M08), listed as covered and not counted. Three second-sitting caveats:
+the distance-w capacity `log₂(83−w)` is arithmetic on a theorem, not a statement in any paper read; the
+83-ary block-test cell count is my adaptation of a binary test and is labelled as such; and nothing is
+quoted from the CMRR encoder chapters, whose text layer was unusable.
 
 ## Summary (five lines)
 
 Drawing without replacement from 83 labels cannot produce a 1,027-symbol stream in one run: a full run
 of 83 is a permutation, so the histogram is exactly flat and nothing repeats at any distance, which is
-a stronger signature than the recorded no-doubles and near-flat facts.
-Drawing with replacement does reach 1,027 symbols and predicts about 12.3 adjacent equal pairs in 1,018
+a stronger signature than the recorded no-doubles and near-flat facts, and its count variance is only
+`(83−k)/82` of the independent one, so the finite-population correction is invisible until a draw
+approaches the population size.
+Drawing with replacement reaches 1,027 symbols and predicts about 12.3 adjacent equal pairs in 1,018
 pairs, so the occupancy story needs a no-repeat rule or a reader that cannot repeat to match the record.
-The no-adjacent-repeat constraint costs only 0.0175 bits per symbol at 83 symbols and its
-maximum-entropy form is uniform over the 82 allowed successors, so both recorded facts are free and
-cannot single that mechanism out.
+The no-adjacent-repeat constraint costs 0.0175 bits per symbol at 83 labels, its maximum-entropy form is
+exactly uniform, and the generating-function, Perron–Frobenius and cluster-method routes all return the
+same `log₂82 = 6.3576`, so both recorded facts are free under it and cannot single it out; a
+distance-w variant costs 0.47 bits per symbol at w=23 and is the only mechanism met here that is
+compatible with both the recorded copies and a no-repeat rule.
 de Bruijn traversals predict a rigid pair structure — every ordered pair once per 6,889 symbols, or once
 per 6,806 for the no-repeat variant — and any genuine repeated window of 25 to 34 glyphs is incompatible
-with both inside 1,027 glyphs.
-The observation that would separate the mechanisms is the gap between repeated labels plus whether
-trigrams and pairs repeat, not the marginal histogram; eight untested ideas are listed above and none
-was run.
+with both inside 1,027 glyphs, while the universal-cycle literature answers a no-repeat requirement by
+changing representation rather than by allowing repeats.
+The observation that would separate the mechanisms is a one-cell count — equal labels at lag 2, or
+whether trigrams repeat — not the marginal histogram and not a block table, since an 83-ary m=2 test
+needs 6,889 cells against 1,018 pairs and NIST's own rules cap the block length at 4 at this size; twelve
+untested ideas are listed above and none was run.
