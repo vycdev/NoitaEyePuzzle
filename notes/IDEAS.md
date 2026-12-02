@@ -18,7 +18,7 @@ rune programme.
 # Step 2262 — the makers after 2019: ESA 2, Baba's later packs, and Noita's official art and audio
 
 Reading only. Full note with links, quotations and the read scope: [GATHER_2262](gather/GATHER_2262.md); receipts in
-`results/gather_2262_20261202/`. **38 counted bodies, 17 screened, duplicate or background reads, 8 dated refusals; 36
+`results/gather_2262_20261202/`. **38 counted bodies, 17 screened, duplicate or background reads, 7 dated refusals; 36
 counted information items; 10 unrun ideas** (the eleven extra items above the "about 25" cap are single sentences on
 distinct later bodies, each with its own citation). No Eye input, no glyph count, no shape comparison, no fit, no test, no
 download of a game, audio, font or asset, no login and no contact.

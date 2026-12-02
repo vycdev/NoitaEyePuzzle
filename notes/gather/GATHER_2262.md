@@ -436,7 +436,7 @@ more counted items** (F2262-39, -40, -41). The one search for a later interview 
 already read at S2238-29, so it earns nothing.
 
 Step total: **38 counted source rows, 36 counted information items, 10 unrun ideas, 17
-screened/duplicate/background rows and 8 dated refusals**. The task's "about 25" item cap is exceeded by eleven rows. The
+screened/duplicate/background rows and 7 dated refusals**. The task's "about 25" item cap is exceeded by eleven rows. The
 excess is named rather than hidden: the later-small-games row, the official-art rows, the maker-channel rows and the
 notation rows are each a single sentence on a distinct post-2019 body, and none of them decides a number on the eyes.
 Trimming them would have meant claiming the Bluesky, art and DLC findings without their citations, which the task's "one
