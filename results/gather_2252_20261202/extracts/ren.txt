@@ -1,0 +1,916 @@
+Entropy Rate Estimation for English via a Large Cognitive Experiment Using Mechanical Turk
+Skip to Content
+Journals
+Active Journals
+Journal Finder
+Proceedings Series
+Propose a Journal
+Transferred & Acquired Journals
+Discontinued Titles
+Topics
+Our Topics
+All Topics
+About Topics
+Topics Awards
+Subject Editors
+Propose a Topic
+By Subjects
+Biology & Life Sciences
+Chemistry & Materials
+Computer Science &
+Mathematics
+Engineering
+Environmental &
+Earth Sciences
+Medicine &
+Pharmacology
+Public Health &
+Healthcare
+Social Sciences, Arts
+& Humanities
+Author Services
+Information
+General Content
+Open Access Policy
+Editorial Process
+Publication Ethics
+Special Issues Guidelines
+Article Processing Charge
+Guidelines
+For Authors
+For Reviewers
+For Editors
+For Librarians
+Partnerships
+Institutional Open
+Access Program
+Societies
+Conferences
+Publishing Services
+About
+Company
+About Us
+Mission
+Impact
+History
+Leadership
+Office Locations
+Careers
+Awards
+Products
+Accessibility
+Media
+News
+Blog
+Press
+Contact
+Support
+Send Feedback
+This Journal
+Search
+Advanced
+Toggle search box
+Search
+Sign in
+Submit
+Open mobile navigation
+Home
+Journals
+Entropy
+Volume 21
+Issue 12
+https://doi.org/10.3390/e21121201
+Entropy
+Entropy
+Cite
+Cite
+Share
+Share
+Get Alerted
+Get Alerted
+Download PDF
+PDF
+Abstract
+Introduction
+Entropy Rate Estimation
+Cognitive Experiment Using Mechanical Turk
+Extrapolation of the Bounds with an Ansatz Function
+Analysis via the Bootstrap Technique
+Discussion
+Conclusions
+Author Contributions
+Funding
+Conflicts of Interest
+Appendix A
+References
+Article Metrics
+Article
+6 December 2019
+15 Pages
+Entropy Rate Estimation for English via a Large Cognitive Experiment Using Mechanical Turk
+Geng Ren
+1
+,
+Shuntaro Takahashi
+2
+and
+Kumiko Tanaka-Ishii
+3,*
+1
+Sorbonne Université, École Polytechnique Universitaire, 75005 Paris, France
+2
+Graduate School of Engineering, The University of Tokyo, Tokyo 113-8654, Japan
+3
+Research Center for Advanced Science and Technology, The University of Tokyo, Tokyo 153-8904, Japan
+*
+Author to whom correspondence should be addressed.
+Entropy
+2019
+,
+21
+(12), 1201;
+https://doi.org/10.3390/e21121201
+This article belongs to the Special Issue
+Information Theory and Language
+Version Notes
+Order Reprints
+Abstract
+The entropy rate
+h
+of a natural language quantifies the complexity underlying the language. While recent studies have used computational approaches to estimate this rate, their results rely fundamentally on the performance of the language model used for prediction. On the other hand, in 1951, Shannon conducted a cognitive experiment to estimate the rate without the use of any such artifact. Shannon’s experiment, however, used only one subject, bringing into question the statistical validity of his value of
+h
+=
+1.3
+bits per character for the English language entropy rate. In this study, we conducted Shannon’s experiment on a much larger scale to reevaluate the entropy rate
+h
+via Amazon’s Mechanical Turk, a crowd-sourcing service. The online subjects recruited through Mechanical Turk were each asked to guess the succeeding character after being given the preceding characters until obtaining the correct answer. We collected 172,954 character predictions and analyzed these predictions with a bootstrap technique. The analysis suggests that a large number of character predictions per context length, perhaps as many as
+10
+3
+, would be necessary to obtain a convergent estimate of the entropy rate, and if fewer predictions are used, the resulting
+h
+value may be underestimated. Our final entropy estimate was
+h
+≈
+1.22
+bits per character.
+Keywords:
+entropy rate
+;
+natural language
+;
+crowd source
+;
+Amazon Mechanical Turk
+;
+Shannon entropy
+1. Introduction
+Entropy rates
+h
+of natural languages have been used to investigate the complexity underlying these languages. The entropy rate of a sequence measures the amount of information per character [
+1
+] and indicates that the number of possible sequences is
+2
+h
+n
+for a sequence of length
+n
+.
+Following the development of information theory and an abundance of data resources, recent studies have used computational approaches for finding the entropy rates of natural languages. Starting from the first attempt made by [
+2
+], which used a three-gram, word-level language model, various compression algorithms have been utilized [
+3
+,
+4
+]. The most recent study makes use of a state-of the art neural language model [
+5
+]. However, such computational attempts have a drawback; i.e., the computation of
+h
+requires a computational language model with which to predict the probability distribution of every character. As a result, the value of
+h
+reflects not only the complexity of the language but also the performance of the model. Indeed, in natural language processing, such an estimate of
+h
+is used as an indicator of the goodness-of-fit of a language model [
+6
+]. Recently reported decreases in the upper bound of
+h
+, for which the current minimum for English is 1.08 bpc [
+7
+] are simply highlighting improvements in the computational model.
+Originally, Shannon’s study [
+1
+] and some work that followed [
+8
+,
+9
+,
+10
+,
+11
+] used cognitive methods to estimate the entropy rate
+h
+. The original scientific interest in
+h
+had to do with the complexity of human language. Given this perspective, the performance of a computational model should not be involved in obtaining a value of
+h
+.
+The studies using cognitive approaches can be reconsidered from two perspectives. First, they were all based on limited-scale experiments. In all of these studies, a subject was asked to predict the
+n
+-th character given the preceding
+n
+-
+1
+characters. According to [
+11
+], Shannon’s spouse was his only subject. Even the most recent cognitive study [
+11
+] relied on just eight subjects. Experimenting on such a small scale raises the question of the statistical validity of the acquired estimate.
+Second, none of the cognitive approaches considered the limit with respect to the context length
+n
+. While the estimated values should be evaluated at infinite
+n
+by the definition of the entropy rate, the reported values are obtained at some finite
+n
+. In Shannon [
+1
+], the value
+h
+=
+1.3
+bits per character (bpc) for English was obtained at
+n
+=
+100
+, and Moradi et al. [
+11
+] concluded that the estimated value does not decrease beyond
+n
+≥
+32
+and reported a rate of
+h
+≈
+1.6
+bpc. For extrapolation, however, a large number of observations becomes necessary in order to capture the dependence of the entropy rate on
+n
+well.
+To that end, we conducted a large-scale cognitive test to acquire the English language entropy rate
+h
+through Amazon Mechanical Turk (AMT). AMT is a crowd-sourcing service offered by Amazon that allowed us to gather a large number of participants in a short time and at a reasonable cost. We focused on the entropy rate in English to make a fair comparison with Shannon [
+1
+] and other works. Other languages possibly have different values of the entropy rate, as can be seen in the comparison made in [
+4
+]. We collected a total of 172,954 character predictions from 683 different subjects. To the best of our knowledge, the scale used in this experiment was more than two times larger than any used in previous studies. At such a scale, the effects of factors that may influence the estimation of the entropy rate can be examined. Our analysis implies that Shannon’s original experiment had an insufficient sample size with which to find a convergent estimate. We finally obtained
+h
+≈
+1.22
+bpc for English, which is smaller than Shannon’s original result of
+h
+=
+1.3
+bpc.
+2. Entropy Rate Estimation
+2.1. Entropy Rate and
+n
+-Gram Entropy
+Definition 1.
+Shannon entropy
+Let X be a stochastic process
+{
+X
+t
+}
+t
+=
+1
+∞
+, where each element belongs to a finite character set
+X
+. Let
+X
+i
+j
+=
+X
+i
+,
+X
+i
++
+1
+,
+…
+,
+X
+j
+-
+1
+,
+X
+j
+for
+i
+<
+j
+and
+P
+(
+X
+i
+j
+)
+be the probability of
+X
+i
+j
+. The Shannon entropy of a stochastic process
+H
+(
+X
+1
+n
+)
+is defined as
+H
+(
+X
+1
+n
+)
+=
+-
+∑
+X
+1
+n
+P
+(
+X
+1
+n
+)
+log
+P
+(
+X
+1
+n
+)
+.
+(1)
+Definition 2.
+Entropy rate
+The entropy rate h of a stochastic process X is defined as
+h
+=
+lim
+n
+→
+∞
+1
+n
+H
+(
+X
+1
+n
+)
+,
+(2)
+if such a value exists [
+12
+]. The entropy rate
+h
+is the average amount of information per element in a sequence of infinite length.
+In the following, let
+F
+n
+be the prediction complexity of
+X
+n
+given
+X
+1
+n
+-
+1
+, as follows:
+F
+n
+≡
+H
+(
+X
+n
+|
+X
+1
+n
+-
+1
+)
+.
+(3)
+In other words,
+F
+n
+quantifies the average uncertainty of the
+n
+-th character given a character string with length
+n
+-
+1
+. If the stochastic process
+X
+is stationary,
+F
+n
+reaches the entropy rate
+h
+as
+n
+tends to infinity, as follows [
+12
+]:
+h
+=
+lim
+n
+→
+∞
+F
+n
+.
+(4)
+In this work,
+h
+was estimated via
+F
+n
+. A human
+subject
+was given
+X
+1
+n
+-
+1
+characters and asked to predict the next character
+X
+n
+. We aimed to collect a large number of predictions from many subjects. For a subject and a phrase, let a
+sample
+indicate the
+prediction
+of a
+X
+n
+given a particular
+X
+1
+n
+-
+1
+.
+An
+experimental session
+is defined as a subject and phrase pair. For every experimental session, a subject first predicts
+X
+1
+, then
+X
+2
+given
+X
+1
+, then
+X
+3
+given
+X
+1
+2
+, then
+X
+4
+given
+X
+1
+3
+, …,
+X
+n
+given
+X
+1
+n
+-
+1
+, and so on. Therefore, in an experimental session, a number of observations are acquired for a given phrase, with the maximum number of observations being the character length of the phrase.
+2.2. Shannon’s Method
+If a subject guesses a character given a string of length
+n
+, the answer will be correct or incorrect. In Shannon’s setting and ours, the
+prediction
+of
+X
+n
+by a subject is accomplished by making multiple guesses
+, one character at a time, until he/she reaches the correct answer. In other words, a prediction for character
+X
+n
+in this setting consists of a series of guesses.
+The number of guesses required to reach the correct answer reflects the predictability of that character and should relate to the probability of that character
+X
+n
+appearing after
+X
+1
+n
+-
+1
+. Let
+q
+i
+n
+denote the probability that a subject requires
+i
+guesses
+in a prediction to find the correct letter following a block of length
+n
+-
+1
+.
+Shannon deduced the following inequality [
+1
+]:
+∑
+i
+=
+1
+K
+i
+(
+q
+i
+n
+-
+q
+i
++
+1
+n
+)
+log
+i
+≤
+F
+n
+≤
+-
+∑
+i
+=
+1
+K
+q
+i
+n
+log
+q
+i
+n
+.
+(5)
+Here,
+K
+is the number of characters in the set; in this work,
+K
+=
+27
+, since the English alphabet consists of 26 letters and the space symbol. This setting corresponds to the settings used in previous works [
+9
+,
+11
+] using the cognitive approach to acquire the entropy rate in order for our results to be comparable with those reported in these works. Note that this lower bound is the lower bound of the upper bound of
+h
+and not the direct lower bound of
+h
+. For each context length
+n
+, the probability
+q
+i
+n
+can be calculated for a set of samples.
+In Shannon’s original experiment, 100 phrases of length 100 were taken from
+Jefferson the Virginian
+, a biography of ex-US President Thomas Jefferson authored by Dumas Malone. In each experimental session, the subject (i.e., only his spouse, according to [
+11
+]) was asked to predict the next character given a block of length
+n
+-
+1
+. She continued in this manner for
+n
+=
+1
+,
+2
+,
+…
+,
+15
+,
+and
+100
+for each phrase; consequently, Shannon acquired 16 observations for each phrase. He used 100 different phrases; therefore, he collected
+16
+×
+100
+=
+1600 observations from his spouse in total. He then calculated
+q
+i
+n
+for
+n
+=
+1
+,
+2
+,
+…
+,
+15
+,
+and
+100
+, each based on 100 observations, and the upper and lower bounds of
+h
+were computed based on the leftmost and rightmost terms of the inequality (
+5
+), respectively. Shannon observed a decrease in the bounds with respect to
+n
+and obtained an upper bound of
+h
+=
+1.3
+bpc for
+n
+=
+100
+.
+Moradi et al. [
+11
+] conducted Shannon’s experiment under two different settings. In the first experiment, they used 100 phrases of length
+n
+=
+64
+from
+Scruples II
+, a romance novel authored by Judith Krantz. In the first setting, a single subject participated, and they calculated the upper bounds from
+n
+=
+1
+to
+n
+=
+64
+based on 100 observations. They reported that the entropy rate reached
+h
+≈
+1.6
+bpc at
+n
+=
+32
+and that larger values of
+n
+did not contribute to decreasing the upper bound. In the second setting, the eight participants were given phrases extracted from four different books, and the values of the upper bound at
+n
+=
+32
+were reported, which ranged between
+h
+=
+1.62
+and
+h
+=
+3.00
+bpc.
+Jamison and Jamison [
+9
+] used 50 and 40 phrases, both taken from some unspecified source, for each of two subjects, respectively. They conducted the experiment for
+n
+=
+4
+,
+8
+,
+12
+, and 100 and obtained
+h
+=
+1.63
+and
+h
+=
+1.67
+bpc for the two subjects at
+n
+=
+100
+based on 50 and 40 phrase samples, respectively.
+Note how the reported values deviate greatly from Shannon’s
+h
+=
+1.3
+bpc. In all these experiments, since the number of subjects was small, the number of observations was limited, making the statistical validity questionable.
+2.3. Cover King’s Method
+While Shannon’s method only considers the likelihood of the correct answer for each
+X
+n
+, Cover and King wanted to collect the distribution for each
+X
+n
+. Hence, instead of counting the number of guesses required, a subject was asked to assign a probability distribution to the
+n
+th character given the preceding string of length
+n
+-
+1
+. Precisely, in Cover and King [
+10
+], a
+prediction by a subject is the character distribution
+of
+X
+n
+.
+They designed this experiment using a
+gambling
+framework, following their theory of information in gambling [
+13
+,
+14
+]. A subject assigned odds to every character which could be used for
+X
+n
+; i.e., a probability distribution.
+Cover and King [
+10
+] conducted two experiments separately. In the first experiment, phrases were extracted from
+Jefferson the Virginian
+for 12 subjects. The maximum length of a phrase was set as
+n
+=
+75
+. The estimated value of the upper bound of
+h
+for the 12 subjects ranged between
+h
+=
+1.29
+bpc and
+h
+=
+1.90
+bpc. In the second experiment, phrases were taken from
+Contact: The First Four Minutes
+(a science book on psychology authored by Leonard M. Zunin); lengths of
+n
+=
+220
+were used, and two subjects participated. The estimated values of
+h
+produced by the two subjects were
+h
+=
+1.26
+bpc and
+h
+=
+1.30
+bpc.
+We conducted Cover and King’s experiment using the similar framework, as explained in detail in the following section. Compared with the experiment proposed by Shannon, however, their experiment demanded too much from each subject since he/she had to set the odds for all 27 characters every time. The majority of the subjects abandoned the experiment before completing the assignment, and it was difficult to collect a large number of reliable observations. Therefore, we could not utilize this method effectively and focused on Shannon’s framework instead.
+2.4. Summary of the Scales Used in Previous Studies
+Table 1
+summarizes the experimental settings of the previous reports [
+1
+,
+9
+,
+10
+,
+11
+]. We refer to the total number of observations as the sum of the count of the predictions made by the subjects for different phrases and context lengths. For example, in Shannon’s case, the total number of observations was 1600, as one subject was asked to make predictions for 16 different context lengths (i.e.,
+n
+=
+1
+,
+2
+,
+…
+,
+15
+,
+and
+100
+) for each of 100 different phrases. The third and fourth columns in the table list the numbers of distinct subjects and phrases used in each study, respectively. Note that a phrase could be tested by multiple subjects or a subject could test multiple phrases, depending on the experimental setting.
+Table 1.
+Comparison of the scales of cognitive experiments undertaken in previous works for the entropy rate estimation in English [
+1
+,
+9
+,
+10
+,
+11
+] and that of the present work.
+The fifth and sixth columns present the average maximum value of
+n
+obtained in one session and the mean number of observations per
+n
+, respectively, where
+n
+represents the offset of a character from the beginning of a phrase. Both of these values were fixed in the previous works.
+3. Cognitive Experiment Using Mechanical Turk
+3.1. The Mechanical Turk Framework
+Our experimental framework was implemented through Amazon Mechanical Turk, a workplace service offered by
+Amazon
+. AMT puts up tasks called HITs (human intelligence tasks) and
+workers
+do them. AMT has been used previously as a research tool for conducting large-scale investigations that require human judgment, ranging from annotating image data [
+15
+,
+16
+], to collecting text and speech data [
+17
+,
+18
+], behavioral research [
+19
+], judging music and documents [
+20
+,
+21
+], and identifying complex patterns in brain activity [
+22
+].
+With AMT, the experimenter is able to collect a large number of observations on a wide range of topics. Compared with standard in-laboratory studies, however, such an experiment is open to anonymous subjects, and thus, control is limited. For example, in our case, a subject could use any external information to predict the next character. In particular, we were unable to prohibit subjects from conducting a search for the
+n
+-
+1
+characters to obtain the answer for the next character. Furthermore, the English fluency of the subjects was unknown. Thus, the results should be examined from this perspective as well; see
+Section 5.2
+.
+An experimental user interface based on Shannon’s original proposal was developed. The most important requirement of the design was the adequacy of the task load since a subject could easily lose their concentration and abandon a prediction during the experiment. We designed the user interface to be as simple as possible so as to lessen the psychological demand on the subjects.
+3.2. Experimental Design
+In this HIT, a subject was asked to start from the beginning fragment of a sentence, and then guess character after character of the remainder of the sentence.
+Figure 1
+shows the interface used in the experiment. As shown, a subject received three types of information:
+Figure 1.
+Our user interface for our cognitive experiment on Amazon Mechanical Turk. It provides: (
+i
+) the number of characters still available for use, (
+ii
+) the preceding
+n
+-
+1
+characters, and (
+iii
+) the set of incorrect characters already used.
+Click here to enlarge figure
+-->
+The number of characters still available for use.
+The preceding
+n
+-
+1
+characters.
+The set of incorrect characters already used.
+In this framework, once a subject decides on their guess, they input it and press enter to submit it. If the guess is correct, the context is updated to length
+n
+, and the task continues with the prediction of the
+n
++
+1
+-th character. If the answer is incorrect, the subject must guess what the
+n
+-th character is until obtaining the correct answer. Subjects were informed in advance of the number of characters in the remaining phrase to avoid anyone abandoning the task.
+If a phrase is too long, subjects become easily distracted. Therefore, it was necessary to adjust the length of time provided for an experimental session. Too short a time raises the cognitive load, whereas too long a time decreases a subject’s interest. After multiple trials across multiple options, such as putting a constant cap on the time allowed for each guess, we chose to allow a maximum number of guesses for every phrase. After some preliminary tests, this number was fixed to the character length of the phrase. Therefore, a subject was able to complete the task only if they always guessed all of the characters correctly. Most of the time, then, a subject was unable to finish a phrase.
+The phrases were taken from the
+Wall Street Journal
+. In particular, 225 sentences were randomly extracted for this experiment and used as the experimental phrases. Their average length was
+150.97
+. All characters were capitalized, and non-alphabetical symbols other than spaces were removed, duplicating the settings in previous works [
+1
+,
+9
+,
+10
+,
+11
+]. Hence, the characters were limited to the 26 letters of the alphabet, all in capital lett

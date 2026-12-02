@@ -1,0 +1,654 @@
+Revisiting Unicity Distance: A Channel Transmission Perspective
+and Its Limits
+Fangyuan Lin
+Department of Statistics, Columbia University
+Abstract
+This paper revisits the classical notion of unicity distance for substitution ciphers from
+an information-theoretic perspective.
+We frame simple-substitution encryption as a noisy
+transmission channel, in which the plaintext is the message, the unknown key is the noise, and
+the attacker is the receiver. Using typical sets to motivate the notion of meaningful plaintexts,
+we apply the channel coding theorem to blocks of plaintext encrypted with independent fresh
+keys. We show that a block length exceeding H(K)/D permits reliable communication at the
+language’s entropy rate using suitably chosen codebooks across many blocks. This provides a
+channel transmission interpretation of the classical unicity-distance formula. We then test how
+well this formula describes plaintext recovery when the message is a passage from six known
+novels. More than 99% of the passages are uniquely identifiable at 18 letters, well before the
+classical estimate of about 28. N-gram language models, based on the frequencies of short letter
+sequences, predict the recovery probabilities much more closely. Hellman (1977) warned that the
+classical estimate can overstate security, but not by how much. Here it is off by about ten letters.
+1
+Introduction
+Shannon’s unicity distance is the approximate amount of ciphertext at which a unique meaningful
+decipherment is expected [9]. In cryptography, encryption is a process that transforms a message,
+called plaintext, into a ciphertext. Encryption is represented as a function that maps the plaintext
+X and a key K to the ciphertext Y :
+Y := EK(X).
+We consider symmetric encryption, for which decryption with the same key recovers the original
+plaintext:
+X = DK(Y ).
+The attacker observes the ciphertext and knows the encryption scheme, but not the key.
+This paper studies the simple substitution cipher on the 26 English letters.
+Its key is a
+permutation of the alphabet, and encryption replaces every letter of the plaintext by its image under
+that permutation. Intuitively, a short ciphertext often admits several readings, while a longer one
+can distinguish its plaintext. One classical attack is frequency analysis: in English the letter E is the
+most common, so the most frequent symbol in a long ciphertext probably stands for E. With only
+a few letters, such counts are unreliable and decipherment may remain ambiguous. For example
+the ciphertext XYZ could represent the meaningful plaintexts CAT or DOG, and the ciphertext alone
+would not distinguish the two. On the other hand, additional letters can leave only one sensible
+plaintext, and we ask how the probability of this event depends on ciphertext length.
+We revisit unicity distance [9] by viewing encryption as channel transmission. In this interpre-
+tation, an entire plaintext block is the input to a channel, the unknown random key supplies its
+1
+arXiv:2410.14816v3  [cs.IT]  25 Nov 2026
+
+noise, and the attacker attempts to decode its output. Independently encrypted blocks form uses of
+a discrete memoryless channel (DMC) [4, p. 193]; letters within one block share a key and are not
+independent channel uses. Shannon made this connection in his description of secrecy systems as
+noisy communication systems [9, pp. 685–686]. Throughout, the attacker’s goal is to recover the
+plaintext and as we will see, this does not always require recovering the entire key.
+In our formulation, the informal notion of a meaningful message is made precise using the typical
+set. Hellman [6] noted that the notion “meaningful” can almost be replaced by “typical” in an
+ergodic source model and we discuss in Section 3 the introduction of typicality in detail. The channel
+coding theorem [4] guarantees reliable communication using suitable codes across sufficiently many
+channel uses; we show that ND > H(K) makes the rate NR achievable by suitable codes over
+independently encrypted blocks (Section 3.3). In Section 4, we compute the probability of unique
+decipherment for passages from six English novels and compare it with predictions from N-gram
+models using public letter-transition tables.
+I began this project as an undergraduate, hoping that information and communication theory
+would give a single answer to the decipherment question. Working through the experiment changed
+my view. The classical formula does not describe the observed transition from multiple possible
+plaintexts to unique decipherment. Simple models of English letter sequences do much better. In
+this paper, we use the channel coding theorem to recover the classical expression as a sufficient
+condition for the substitution cipher to become reliable communication, then examine how well it
+describes plaintext recovery in a fixed collection of texts (Section 4).
+Previous work has studied spurious decryptions, uncertainty about the key, and the performance
+of decipherment algorithms [6, 2, 5, 7, 8]. Our experiment asks whether the plaintext is uniquely
+determined, regardless of the decoding algorithm. We treat passages from six known novels as the
+complete set of possible plaintexts. By checking every candidate, we obtain the exact probability of
+unique decipherment within this collection at each ciphertext length. This gives a benchmark against
+which to compare the classical unicity-distance estimate and predictions from N-gram language
+models.
+2
+Background: Entropy and Redundancy of Language
+Let X be a discrete random variable taking values in a finite set X, called the alphabet of X. The
+entropy of X, denoted H(X), measures the uncertainty or information content of X [10]:
+H(X) = −
+X
+x∈X
+Pr(X = x) log2 Pr(X = x).
+An information source is a sequence of random variables {X1, X2, . . . } taking values in a common
+alphabet X. For plaintext, X is the set of letters, of size G ≥2 (G = 26 for English). By the
+independence and uniform bounds [4, Theorems 2.6.4 and 2.6.6],
+H(XN) ≤
+N
+X
+i=1
+H(Xi) ≤N log2 G,
+with equality throughout if and only if the letters are independent and uniformly distributed. We
+write R0 = log2 G for this largest possible entropy per letter, called the absolute rate.
+For a stationary information source, the limits
+R = lim
+N→∞
+1
+N H(XN) = lim
+N→∞H(XN | XN−1, . . . , X1)
+2
+
+exist and are equal [4, Theorems 4.2.1 and 4.2.2]. We call R the entropy rate and D = R0 −R the
+redundancy per letter. Linguistic conventions, such as “q” being usually followed by “u,” make text
+predictable and create redundancy. We use the frequently quoted value R = 1.5 bits per letter for
+English [10, 6], which gives D ≈3.20 bits per letter; it serves as a model parameter.
+2.1
+Classical Result: Unicity Distance
+A spurious key is an incorrect key that also yields a meaningful decryption. For example, if the
+plaintext is cat and it is encrypted into ciphertext c, then the key that deciphers c into dog would be
+a spurious key, since dog is also a valid English word but it is not the actual plaintext. Intuitively, if
+the plaintext is “too short," then several meaningful decryptions may remain, and the question we
+ask is how short is “too short." To address this issue, we study the concept of unicity distance, which
+was first introduced by Shannon [9]. The classical approximate unicity distance is the crossover
+length at which the expected number of spurious keys falls to order one. The random-cipher
+calculation underlying the classical approximation uses the following assumptions [9, 6]:
+1. There are GN = 2NR0 strings of length N over the alphabet X of size |X| = G.
+2. There are M allowed plaintexts, sampled uniformly. At this fixed length, write R = (log2 M)/N
+and D = R0 −R, where D is called the redundancy of the language.
+3. There are |K| keys, with key random variable K a priori distributed uniformly and independent
+of the plaintext variable. Each key independently specifies a uniformly random bijection of
+the entire space of length-N strings.
+By [6], under these assumptions, the expected number bnk of spurious keys is
+bnk = (2H(K) −1) M
+GN = (2H(K) −1)2−ND ≈2H(K)−ND.
+(1)
+The crossover where this expectation is approximately one gives the classical approximate formula
+U ≈H(K)
+D
+.
+(2)
+It does not assert that the expected number of spurious keys becomes exactly zero. Beauchemin
+and Brassard [1] extended Hellman’s formula to nonuniform plaintext and key distributions.
+For a uniform simple-substitution key, H(K) = log2(26!) ≈88.38 bits. Inserting R = 1.5 into (2)
+gives approximately 27.62 ≈28 letters. We now recover this expression through a communication-
+theoretic approach.
+3
+Encryption as a Communication Channel
+We use the language of channel coding. A codebook is a list C = (c1, . . . , cM) of possible plaintexts
+of length N, known to both the sender and the attacker; its entries are called codewords. The sender
+chooses a message index J uniformly from {1, . . . , M} and encrypts the codeword cJ. The attacker
+observes the ciphertext and tries to identify the transmitted codeword. The rate of the codebook is
+(log2 M)/N bits per letter. Thus meaningful plaintexts are codewords, encryption is transmission,
+and decipherment is decoding.
+3
+
+3.1
+Typical Sets and Meaningful Plaintexts
+We informally call a plaintext meaningful when it is plausible under a statistical model of language.
+Let {X1, X2, . . . } be a stationary ergodic information source with alphabet X and entropy rate R.
+For a stationary information source {X1, X2, . . . } on a finite alphabet X, the limits
+R = lim
+N→∞
+1
+N H(X1, . . . , XN) = lim
+N→∞H(XN | XN−1, . . . , X1)
+exist and are equal [4, Theorems 4.2.1–4.2.2].
+We call R the entropy rate of the source and
+D = log2 G −R its redundancy per letter, consistent with the notation of Section 2.
+Since
+1
+N H(X1, . . . , XN) is nonincreasing in N and converges to R, the per-letter entropy of a finite block
+may exceed R; the count 2NR below is therefore an asymptotic description.
+Definition 3.1 (Typical set). For ε > 0, the ε-typical set of length N is
+TN(ε) =
+
+xN ∈X N :
+−1
+N log2 Pr{XN = xN} −R
+ ≤ε
+
+.
+By the asymptotic equipartition property for stationary ergodic sources (the Shannon–McMillan–
+Breiman theorem) [4], Pr{XN ∈TN(ε)} →1 as N →∞, and for large N
+(1 −ε)2N(R−ε) ≤|TN(ε)| ≤2N(R+ε).
+Thus about 2NR texts carry nearly all the probability, which is a small fraction of the 2NR0 strings
+when R < R0. Each typical text has probability between 2−N(R+ε) and 2−N(R−ε), that is, about
+2−NR to first order in the exponent. Following [6], we use typicality to motivate a codebook of about
+2NR meaningful plaintexts, used with equal probability.
+Although stationarity and ergodicity are idealizations of natural language, Shannon’s prediction
+experiments provided an influential estimate of the entropy of English: between about 0.6 and 1.3
+bits per letter when the preceding 100 letters are known [10]. The value R = 1.5 used in this paper
+is the conventional, slightly conservative figure corresponding to the redundancy D ≈3.2 bits per
+letter quoted by [6].
+3.2
+The Substitution Channel
+Having described the messages, we now turn to the channel that carries them. In communication
+theory, a channel is a random mechanism that turns an input into an output. It is specified by an
+input alphabet A, an output alphabet B, and a transition law W(y | x), the probability that the
+output is y ∈B when the input is x ∈A; for each x, W(· | x) is a probability distribution on B. A
+noisy telephone line is the standard example: the speaker’s words are the input, what the listener
+hears is the output, and noise on the line makes the output random. The receiver sees only the
+output and must infer the input.
+The key observation of this paper is that encryption fits this description once we take the
+attacker’s point of view. Shannon made the same observation: “From the point of view of the
+cryptanalyst, a secrecy system is almost identical with a noisy communication system,” he wrote
+on page 685 of [9]. The rest of this section makes this precise for substitution cipher. Let X have
+G ≥2 letters. Choose πK uniformly among the G! permutations of X, independently of XN, and
+encrypt letter by letter: Yi = πK(Xi) for i = 1, . . . , N. For the intended recipient, who knows K,
+this map is deterministic and can be inverted. The attacker does not know K, so to the attacker
+4
+
+the key acts as random noise. The input is the whole plaintext XN ∈X N, the output is the whole
+ciphertext Y N ∈X N, and averaging over the unknown key gives the transition law of the channel
+WN(yN | xN) = 1
+G!
+X
+k
+1{yN = πk(xN)},
+(3)
+the probability that the plaintext xN is encrypted to yN. We call WN the substitution channel.
+Because one key encrypts every letter, the letters of a ciphertext are not independent uses of a
+letter-by-letter channel. Instead, the input and output symbols of WN are whole length-N blocks,
+and one use of WN encrypts an entire plaintext.
+What does this channel preserve? A substitution changes the names of letters but never which
+positions hold the same letter. Let pat(xN) record which positions contain the same letter, labeling
+distinct letters in order of first appearance. For example, EYE and DID have pattern (1, 2, 1), whereas
+TOO has pattern (1, 2, 2). A substitution channel maps one plaintext to a ciphertext exactly when
+their patterns agree; we then say they are compatible. If xN contains d(xN) distinct letters, the keys
+mapping xN to a compatible yN are those that agree on these letters, and there are (G −d(xN))! of
+them. Therefore
+WN(yN | xN) =
+(
+(G −d(xN))!/G!,
+pat(yN) = pat(xN),
+0,
+otherwise.
+(4)
+All plaintexts compatible with a ciphertext have the same likelihood. A decoder can therefore
+identify the compatible codewords but cannot distinguish their message indices by likelihood. We
+call plaintext decipherment unique when all compatible entries represent the same plaintext value,
+and ambiguous otherwise. For a list of distinct plaintexts this means that exactly one entry is
+compatible with the ciphertext.
+To decide when the list shrinks to one entry, we need a measure of how much evidence a
+ciphertext provides. For an input law Q on X N, the output law and the information density are
+QY (y) =
+X
+x
+Q(x)WN(y | x),
+ıQ(x; y) = log2
+WN(y | x)
+QY (y)
+.
+The information density measures how much more likely the observed ciphertext is under the
+transmitted plaintext than under the output law. An information density of b bits means that the
+ciphertext is 2b times more probable given the true plaintext than it is in general. The average of
+the information density is the mutual information IQ(XN; Y N). The mutual information
+I(X; Y ) =
+X
+x,y
+Pr{X = x, Y = y} log2
+Pr{X = x, Y = y}
+Pr{X = x} Pr{Y = y} = H(X) −H(X | Y )
+is the reduction in uncertainty about X by observing Y [4]. It is symmetric, I(X; Y ) = I(Y ; X) =
+H(Y ) −H(Y | X), and it is zero exactly when X and Y are independent. When the distribution of
+X is a chosen input law Q, we write HQ and IQ to make the dependence explicit.
+The following proposition makes precise the observation that the substitution channel transmits
+patterns and nothing else.
+Proposition 3.2 (Information conveyed by substitution). For any input law Q independent of the
+key, let S = pat(XN) have distribution QS. Then ıQ(XN; Y N) = −log2 QS(S) almost surely, and
+IQ(XN; Y N) = HQ(S).
+(5)
+5
+
+Proof. Suppose the plaintext x was sent and the ciphertext y was received, and let s be their
+common pattern.
+If z has a different pattern than x, no key turns z into y, so WN(y | z) = 0. If z has the same
+pattern s, then z uses the same number of distinct letters as x, say ds, and by (4),
+WN(y | z) = ws,
+where ws = (G −ds)!
+G!
+.
+This makes the probability of receiving y easy to compute. Only plaintexts with pattern s
+contribute, each with the same weight ws, so
+QY (y) =
+X
+z
+Q(z)WN(y | z) = ws
+X
+z: pat(z)=s
+Q(z) = ws QS(s).
+This is positive, because x itself has pattern s and Q(x) > 0.
+Therefore,
+ıQ(x; y) = log2
+WN(y | x)
+QY (y)
+= log2
+ws
+ws QS(s) = −log2 QS(s).
+This holds whenever x can be sent and encrypted to y, so ıQ(XN; Y N) = −log2 QS(S) almost
+surely. Mutual information is the average information density and since Pr{XN = x, Y N = y} =
+Q(x)WN(y | x), we have
+IQ(XN; Y N) =
+X
+x,y
+Q(x)WN(y | x) log2
+WN(y | x)
+QY (y)
+= E
+−log2 QS(S)
+ = HQ(S).
+The other side of the picture is the noise, and here a subtlety appears. The key has H(K) ≈88.4
+bits of uncertainty for English, but not all of it affects a given ciphertext. The noise of the channel
+is the conditional entropy of the output given the input. Given XN = x, the ciphertext is uniform
+over the G!/(G −d(x))! strings compatible with x. We call
+ν(x) = H(Y N | XN = x) = log2
+G!
+(G −d(x))!
+(6)
+the effective key noise of the plaintext x. For example, ATTACKATDAWN uses only the seven letters A,
+T, C, K, D, W, N. Its ciphertext is determined by where the key sends those seven letters, so its
+effective key noise is log2(26 · 25 · · · 20) ≈31.6 bits; the remaining 19! ways of arranging the other
+letters are not relevant.
+Proposition 3.3 (Key noise that reaches the ciphertext). For every plaintext x,
+ν(x) = H(K) −H(K | XN = x, Y N),
+so ν(x) ≤H(K), with equality if and only if x contains at least G −1 distinct letters, in which case
+the plaintext and ciphertext determine the key.
+Proof. Fix a plaintext x that uses d = d(x) distinct letters. The ciphertext of x depends only on
+where the key sends these d letters. The d distinct letters of x can be sent to d different ciphertext
+letters in
+G(G −1) · · · (G −d + 1) =
+G!
+(G −d)!
+6
+
+ways, and each choice gives a different ciphertext. Once that choice is fixed, the remaining G −d
+letters can be arranged in (G −d)! ways, and all of these keys give the same ciphertext. Since the
+key is uniform over all G! keys and independent of the plaintext, each of the G!/(G −d)! possible
+ciphertexts occurs with probability (G −d)!/G!. The ciphertext is therefore uniformly distributed
+over these possibilities, and
+H(Y N | XN = x) = log2
+G!
+(G −d)! = ν(x).
+Now suppose we also observe a compatible ciphertext y. By Bayes’ rule and the independence
+of key and plaintext, a key k has posterior probability
+Pr{K = k | XN = x, Y N = y} = Pr{K = k | XN = x} Pr{Y N = y | XN = x, K = k}
+Pr{Y N = y | XN = x}
+= Pr{K = k} 1{πk(x) = y}
+Pr{Y N = y | XN = x}
+=
+1/G!
+(G −d)!/G! 1{πk(x) = y}
+= 1{πk(x) = y}
+(G −d)!
+.
+So the key is uniform over the (G −d)! keys that send x to y, and H(K | XN = x, Y N = y) =
+log2((G −d)!). This value is the same for every compatible ciphertext y, so averaging over y gives
+H(K | XN = x, Y N) = log2((G −d)!).
+Subtracting from H(K) = log2(G!),
+H(K) −H(K | XN = x, Y N) = log2(G!) −log2((G −d)!) = ν(x).
+Proposition 3.3 splits the key’s uncertainty into two parts:
+H(K) =
+ν(x)
+|{z}
+reaches the ciphertext
++ log2((G −d)!)
+|
+{z
+}
+stays hidden
+.
+The first part concerns the letters that occur in the plaintext. Where the key sends them is visible
+in the ciphertext, so this part acts as noise on the channel. The second part concerns the letters
+that never occur. Nothing in the ciphertext depends on them, so they remain unknown even to
+someone who sees both the plaintext and the ciphertext.
+The two parts trade off as the plaintext uses more of the alphabet. Writing out the factorials,
+ν(x) = log2
+ G(G −1) · · · (G −d + 1)
+ =
+d−1
+X
+j=0
+log2(G −j),
+so each new letter moves some uncertainty from the hidden part to the noise. The first letter of
+the plaintext can be sent to any of G ciphertext letters, so it adds log2 G ≈4.70 bits of noise. The
+second distinct letter can go to any of the remaining G −1, adding log2 25 ≈4.64 bits, and in
+general the (j + 1)st distinct letter adds log2(G −j) bits. The increments shrink because each new
+letter has fewer places left to go. The last one adds nothing, since once G −1 letters are placed, the
+final letter is determined.
+7
+
+3.3
+Capacity and the Channel Coding Theorem
+We now know what the substitution channel transmits (the pattern of repeated letters) and how
+much noise the key adds. The natural next question in communication theory is: how many different
+messages can the channel carry without the receiver confusing them?
+The channel coding theorem answers this question when the noise is redrawn independently
+for every transmission. Suppose, then, that every new message of length N is encrypted with an
+independently chosen key, as when two parties agree to change the key for every message. The
+channel transitions across successive blocks are then conditionally independent given the inputs,
+so the encryption system is a discrete memoryless channel whose input is a whole plaintext of N
+letters and whose output is a whole ciphertext. Its channel capacity, in bits per ciphertext, is
+CN = max
+Q IQ(XN; Y N),
+where the maximum ranges over all input laws Q on X N.
+To bound CN from below, we need one specific input law, and the simplest is the uniform law
+on all sequences of N letters. Under this law the information density takes a very simple form.
+Lemma 3.4 (Information density under the uniform law). Let Q be the uniform law on all GN
+sequences of N letters. Then every compatible pair of plaintext and ciphertext (x, y) satisfies
+ıQ(x; y) = N log2 G −ν(x).
+(7)
+Proof. By Proposition 3.2, ıQ(x; y) = −log2 QS(s), where s is the pattern of x. A pattern s with
+d distinct letters is shared by exactly G!/(G −d)! plaintexts. Under the uniform law, QS(s) =
+G!/(G−d)!
+GN
+= 2ν(x)−N log2 G, which gives (7).
+This gives a lower bound on channel capacity.
+Proposition 3.5 (Capacity lower bound).
+CN ≥N log2 G −H(K).
+(8)
+Proof. Take Q uniform on X N. By Lemma 3.4 and Proposition 3.3, every compatible pair of
+plaintext and ciphertext has ıQ(x; y) = N log2 G −ν(x) ≥N log2 G −H(K). Averaging gives
+IQ(XN; Y N) ≥N log2 G −H(K), and CN is at least this value.
+To state the coding theorem, we need the notion of a code. A code over m channel uses is a list
+of Mm messages, agreed on in advance and known to everyone, including the attacker, in which
+each message has mN letters divided into m plaintexts of N letters. To send a message, each of its
+plaintexts is encrypted with an independent fresh key. The attacker knows the list and observes all
+m ciphertexts, but none of the keys, and must decide which plaintexts were sent. The rate of the
+code, (log2 Mm)/m, is the number of bits of plaintext carried per ciphertext.
+The channel coding theorem [4] states that for every rate 0 ≤r < CN there are codes whose
+rates tend to r and whose average decoding error tends to zero as m →∞, while rates above CN
+cannot have vanishing error.
+The typical-set approximation suggests a target rate of NR bits per ciphertext. This rate can
+be achieved by suitably chosen codes over many blocks when NR < CN; the theorem does not
+guarantee recovery for a prescribed list of English texts. By Proposition 3.5, this holds as soon as
+NR < N log2 G −H(K), that is, since D = log2 G −R,
+ND > H(K)
+=⇒
+NR < CN.
+8
+
+This recovers the classical scale H(K)/D [6] as a sufficient capacity comparison.
+In other words, if ND > H(K), one can choose a list of approximately 2mNR messages, each
+consisting of m length-N plaintext blocks, whose average decoding error tends to zero as m grows.
+Each of the m blocks is encrypted with its own independent key. The attacker knows the chosen list
+and jointly decodes the m ciphertexts without knowing the keys.
+The channel coding theorem recovers the classical expression as a sufficient condition for reliable
+communication using suitably chosen codebooks. We now examine how well this expression describes
+unique decipherment in a fixed collection of English passages, and compare it with predictions from
+N-gram language models.
+4
+An Experiment with Six English Novels
+The classical formula gives approximately 28 letters. We now ask how well this predicts unique
+decipherment when the plaintext is a passage from a known collection of books.
+4.1
+The Experiment
+Imagine that the sender and the attacker own the same six novels: Alice’s Adventures in Wonderland,
+Pride and Prejudice, Frankenstein, Moby Dick, The Adventures of Sherlock Holmes, and Adventures
+of Huckleberry Finn. The sender chooses a passage and encrypts it using a simple substitution
+cipher. The attacker knows that the plaintext comes from these books, but does not know the
+passage or the key.
+We remove spaces, punctuation, and other nonletter characters and convert all letters to
+uppercase. For each length N = 10, . . . , 24, we collect every passage of N consecutive letters within
+a book and remove duplicate strings. Let CN be the resulting set and MN = |CN|. The sender
+chooses uniformly from CN.
+A substitution preserves which positions contain the same letter. For example, EYE and DID
+both have pattern (1, 2, 1) and can produce the same ciphertext under different keys. A passage is
+therefore uniquely identifiable exactly when no other passage in CN has its pattern. We check every
+passage and calculate
+uN = number of passages with a unique pattern
+MN
+.
+This gives the exact probability of unique plaintext recovery within the six-book collection, without
+relying on a particular decoding algorithm.
+4.2
+Predictions from Models of English
+We compare the observed probabilities with four models based on public English letter-frequency
+tables [3]. An N-gram is a sequence of N consecutive letters: monograms are single letters, bigrams
+are pairs, trigrams are triples, and quadgrams are groups of four letters.
+Let c(w) be the published count of a letter sequence w. We convert these counts into probabilities:
+pa =
+c(a)
+P
+b c(b),
+Tab =
+c(ab)
+P
+c c(ac),
+Aab,c =
+c(abc)
+P
+d c(abd),
+Babc,d =
+c(abcd)
+P
+e c(abce).
+9
+
+Here pa is the probability of letter a, while Tab, Aab,c, and Babc,d give the probability of the next
+letter given the preceding one, two, or three letters.
+For a string x = (x1, . . . , xN), the four models are
+Q0(x) =
+N
+Y
+t=1
+pxt,
+Q1(x) = px1
+N
+Y
+t=2
+Txt−1,xt,
+Q2(x) = px1Tx1x2
+N
+Y
+t=3
+Axt−2xt−1,xt,
+Q3(x) = px1Tx1x2Ax1x2,x3
+N
+Y
+t=4
+Bxt−3xt−2xt−1,xt.
+Thus Q0 generates letters independently, while the other models use progressively longer preceding
+sequences. Unlisted sequences have count zero. If a denominator is zero, we use the longest shorter
+suffix of the preceding sequence for which the denominator is positive, falling back to single-letter
+probabilities if necessary.
+For each model and length N, we independently generate MN strings and calculate the fraction
+with no different string sharing their repetition pattern. Identical copies count separately toward
+this fraction but do not make a plaintext ambiguous. We average the results over five independent
+runs. We also include a model with independent, uniformly distributed letters, whose recovery
+probability can be calculated directly.
+These comparisons hold the number of candidates fixed while changing how their text is generated.
+They test whether short letter sequences explain the ambiguity found in real passages. The code
+and data are available on GitHub.
+4.3
+Results
+Figure 1 compares the exact recovery probabilities for the six novels with the model predictions. At
+18 letters, 99.2075% of the 2,772,123 distinct passages are uniquely identifiable. All four N-gram
+models also first exceed 99% recovery at 18 letters among the tested lengths. The uniform-letter
+model reaches this level at 21 letters.
+Using longer letter sequences improves the predictions. Across the tested lengths, the largest
+differences from the observed recovery probability are 12.91, 6.04, 2.52, and 1.56 percentage points
+for monograms, bigrams, trigrams, and quadgrams, respectively. Simulation uncertainty is small
+compared with these differences.
+Close agreement in recovery probability can hide differences in the ambiguity that remains
+(Figure 2). At 18 letters, 0.7925% of the real passages still have another compatible reading, compared
+with 0.3972% under the quadgram model. Thus even the best-fitting model underestimates the
+remaining ambiguity by about a factor of two. Real passages can overlap and share phrases, features
+that independently generated strings do not preserve.
+The collection exceeds 99% unique plaintext recovery at 18 letters, below the classical estimate
+of about 28. The classical calculation counts the number of spurious keys, whereas our experiment
+counts distinct compatible plaintexts. Hellman warns that counting keys rather than messages can
+make a cipher look more secure than it is [6]. An 18-letter passage leaves at least eight letters
+unobserved, so even a uniquely recovered plaintext admits at least 8! = 40,320 compatible keys.
+10
+
+10
+12
+14
+16
+18
+20
+Ciphertext length N (letters)
+0
+20
+40
+60
+80
+100
+Unique plaintext recovery (%)
+99%
+Recovery transition
+Monograms (single letters)
+Bigrams (1 preceding letter)
+Trigrams (2 preceding letters)
+Quadgrams (3 preceding letters)
+Uniform letters
+Six-novel census
+Figure 1: Probability of unique plaintext recovery. The six-novel curve is calculated exactly; the
+English-model curves average five simulations. The uniform-letter curve is calculated directly. The
+classical estimate of about 28 letters lies beyond the displayed range.
+11
+
+14
+16
+18
+20
+22
+24
+Ciphertext length N (letters)
+0.00001
+0.0001
+0.001
+0.01
+0.1
+1
+10
+100
+Ambiguous plaintexts (%) · log scale
+Ambiguity after the transition
+Monograms (single letters)
+Bigrams (1 preceding letter)
+Trigrams (2 preceding letters)
+Quadgrams (3 preceding letters)
+Uniform letters
+Six-novel census
+Figure 2: Probability that another plaintext remains compatible with the ciphertext. The logarithmic
+scale makes small probabilities easier to compare. Shading shows ±2 estimated standard errors for
+the simulated curves.
+12
+
+The two lengths describe different quantities. H(K)/D is the approximate length at which
+the expected number of spurious keys falls to one. Our channel interpretation also shows that
+N > H(K)/D is sufficient for reliable communication at rate NR bits per block using suitably
+chosen codebooks over independently encrypted blocks. By contrast, 18 letters is the first tested
+length at which more than 99% of the distinct passages in our six-novel collection are uniquely
+determined by the ciphertext. It means that exactly one candidate plaintext is compatible with the
+observed ciphertext, whether or not a particular solver finds it.
+Changing the numerical entropy rate alone cannot make the classical expression equal this
+empirical length. For 0 < D ≤log2 26 ≈4.70, H(K)/D ≥88.38/ log2 26 ≈18.8; setting H(K)/D =
+18 would require a negative entropy rate R ≈−0.21. Even substituting the collection’s finite-
+codebook rate R18 = log2(2,772,123)/18 ≈1.19 bits per letter gives H(K)/(log2 26 −R18) ≈25.
+The N-gram models closely reproduce the exact recovery probabilities for the six-novel collection,
+giving a better and better fit as the N-gram order increases (from monograms to quadgrams). The
+increasingly close agreement with models built from public English N-gram frequencies suggests
+that the observed transition at 18-letter may reflect broader regularities of English, rather than
+peculiarities of these six novels. The sufficient coding condition in Section 3.3 remains valid, but
+does not locate this collection’s plaintext-recovery threshold.
+5
+Conclusion
+We started by treating encryption as transmission through a noisy channel. Applying the channel
+coding theorem led back to the classical expression H(K)/D. We then asked whether that expression
+describes the recovery of passages from six known novels. It does not: more than 99% of the passages
+are uniquely identifiable at 18 letters, well before the classical estimate of about 28. Models based
+on short English letter sequences predict the observed probabilities much more closely, though they
+still underestimate the ambiguity that remains.
+Unique decipherment depends on whether another possible plaintext fits the same ciphertext.
+In our experiment, the language’s entropy rate alone does not predict how often this happens. The
+channel interpretation explains the classical formula, while N-gram models give a more accurate
+account of the observed recovery probabilities.
+Acknowledgments
+The author thanks Professor Steven N. Evans for his guidance and support, Professor Andrew
+Gelman for helpful discussions, and the reviewers and editor of the PUMP Journal of Undergraduate
+Research for their patience and thoughtful suggestions.
+References
+[1] P. Beauchemin, G. Brassard, A Generalization of Hellman’s Extension to Shannon’s Approach to Cryptography,
+J. Cryptology, 1 (1988), 129–131. https://doi.org/10.1007/BF02252870.
+[2] R. J. Blom, Bounds on Key Equivocation for Simple Substitution Ciphers, IEEE Trans. Inf. Theory, 25 (1979),
+8–18.
+[3] J. Burkardt, NGRAMS—String Frequency in English Text, public dataset collection, last revised February 12,
+2016. https://people.math.sc.edu/Burkardt/datasets/ngrams/ngrams.html (accessed November 19, 2026).
+[4] T. M. Cover, J. A. Thomas, Elements of Information Theory, 2nd ed., Wiley-Interscience, 2006. https://doi.
+org/10.1002/047174882X.
+13
+
+[5] S. Hasinoff, Solving Substitution Ciphers, technical report, University of Toronto, 2003. https://people.csail.
+mit.edu/hasinoff/pubs/hasinoff-quipster-2003.pdf.
+[6] M. E. Hellman, An Extension of the Shannon Theory Approach to Cryptography, IEEE Trans. Inf. Theory, 23
+(1977), 289–294. https://doi.org/10.1109/TIT.1977.1055709.
+[7] P. Norvig, Natural Language Corpus Data, in T. Segaran and J. Hammerbacher (eds.), Beautiful Data, O’Reilly
+Media, 2009, 219–242. https://www.norvig.com/ngrams/ch14.pdf.
+[8] S. Ravi, K. Knight, Attacking Decipherment Problems Optimally with Low-Order N-gram Models, in Proceedings
+of the 2008 Conference on Empirical Methods in Natural Language Processing, Association for Computational
+Linguistics, 2008, 812–819. https://aclanthology.org/D08-1085/.
+[9] C. E. Shannon, Communication Theory of Secrecy Systems, Bell Syst. Tech. J., 28 (1949), 656–715. https:
+//doi.org/10.1002/j.1538-7305.1949.tb00928.x.
+[10] C. E. Shannon, Prediction and Entropy of Printed English, Bell Syst. Tech. J., 30 (1951), 50–64. https:
+//doi.org/10.1002/j.1538-7305.1951.tb01366.x.
+14

@@ -1,0 +1,180 @@
+can be found in Van Tilburg and Boekee [2], has led
+to the introduction of the Pe-security distance and
+will be described in section 3 . Finally, in section 4
+conclusions are drawn .
+2. The classical unicity distance
+As it appears from the literature, the Unicity Distance
+(UD) is often linked to the random cipher model
+and/or the key equivocation. As a result of this several
+authors have given definitions of the unicity distance
+which are incomplets, biased and more restrictive
+than necessary . As a consequence of this the UD is
+easily given a wrong interpretation . To clarify this
+,confusion let us first consider the UD as derived by
+Shannon [1, p. 693] . Shannon defined the (classical)
+UD for the message based on a ciphertext-only-
+attack, UDRC(ML/EL), by evaluating the key equivo-
+cation and the key appearance characteristic in a
+Random Cipher (RC) . As a result he obtained
+(1)
+THE Pe-SECURITY DISTANCE AS A MEASURE OF CRYPTOGRAPHIC PERFORMANCE
+UDRC (ML /E L ) = H (K)/D (ML),
+Traitement du Signal
+480
+where D(ML)=log 1 4 l -H(M L)/L is the average
+redundancy per message source symbol in a sequence
+ML of L message source symbols, H (K) = I Yt"
+I is the
+entropy of the key source and EL is the enciphered
+message of length L . Unfortunately this UD is someti-
+mes confused with the UD for the key based on a
+ciphertext-only-attack. It trivially holds that
+(2 )
+UDRC(K/EL) > UDRc(M'
+,/EL ),
+so that (1) an (2) yields
+(3)
+UDRC(K/EL) ? H(K)/D(ML),
+Hellman [3] has proved that the RC-model actually
+defines a lower bound on the existence of good cipher
+systems. For this reason (1) and (3) give a worst case
+indication of the strength of a cipher system . How-
+ever, these results are not precise and the interpret-
+ation depends highly on the size of the key space used
+and the message source used .
+Since H (M L/K, EL) =0, it follows directly that a gen-
+eral relation between the key equivocation and the
+message equivocation is given by
+(4)
+H (K/EL) - H (ML/EL) = H (K/ML EL),
+in which H (K/M L EL) is the key appearance equivoca-
+tion. The left hand side of the equality is based on a
+ciphertext-only-attack, while the right hand side is
+based
+on
+a
+knwon-plaintext-attack .
+Hence
+Dunham [4] concludes that there is a fundamental
+trade-off between protecting the key under a known-
+plaintext-attack and protecting the message under a
+ciphertext-only-attack when the size of the key space
+is fixed. And also, when designing a cipher system
+which is to be strong under a ciphertext-only-attack
+on the message, (4) suggests that it consequently will
+be weak under a known-plaintext-attack . From (4) it
+also follows that
+(5)
+H (K/EL) >_ H (ML/EL)
+and thus
+(6)
+UDM (K/EL)
+>_ UDM (M L/EL),
+with equality if the key appearance equivocation is
+zero, which is in agreement with
+(2), where M is
+the actual cipher model used. In general, the key
+equivocation is given by
+(7)
+H (K/EL) = H (KEL) - H (EL) .
+If the message source and the key source are stochasti-
+cally independent then the key equivocation becomes
+(R)
+H(K/EL)=H(K)+H(ML)-H(EL) .
+Using the inequality H (EL) _< log I &L I = L . log
+and the fact that
+we easily find that
+H(K/EL) in (8) can be lower bounded by
+(9)
+H(K/EL) >_ H (K) + H (M L) - L . log I ~
+=H (K) -L . D (ML) .
+If we define the unicity distance UD (K/EL ) for the
+key based on a ciphertext-only-attack as the distance
+volume 4 - n° 6 - 1987
+
+where H (K/EL ) is zero, then from (9) it follows that
+(10)
+UDM (K/EL) >_ H (K)/D (ML) .
+It is tempting to say that the RC reaches this lower
+bound, i . e. UDM (K/EL) > UDRC (K/EL) .
+The next
+Lemma may help to make this statement clear .
+Lemma 1 : The average probability of error (or proba-
+bility of incorrect key identification) in a random cipher
+model at classical unicity distance is given by
+(11)
+PeRC(K/EuD) =(I X'
+I -1)/I
+12 .
+Proof Suppose that there are I X 'I different and inde-
+pendent keys in the RC so that PeRC (K/EL)=nk/ICI
+in which nk is the average number of spurious key
+decipherments. According to Hellman [3], Theorem 1,
+we have nk =(I ( I -1) .2-L .D(M ) ~ Substitution yields
+(12)
+PeRc(K/EL)=(1-I X' I-1) .2-L .D(ML)
+At classical UD it holds that L=H(K)/D(M`') . In
+addition,
+the
+keys
+are
+equiprobable
+so
+that
+H(K)=log
+I X' I . Substitution yields the Lemma .
+El
+Remark : It is important that the assumptions imposed
+by the RC-model be reasonable for the real secrecy
+system including the language used .
+Lemma 1 tells us that the cryptanalyst is faced with
+an error probability (unequal to zero) at the classical
+UD. For this reason H (K/E uD) can not be zero and
+the lower bound (10) does not hold in general . This
+also shows that Blom's general derivation
+[5], p . 9, of
+Hellman's result is not as general as suggested. Actu-
+ally (10) is restricted to the limiting case where
+H (K/EL) =0 can be obtained .
+Furthermore, it is illustrated in Van Tilburg,
+Boekee [2] why the key equivocation (7) itself, when
+considered as a measure of theoretical security,
+behaves poorly: it defines an upper bound on the
+error probability and is usually tight only for large L .
+Although the key equivocation may be a poor meas-
+ure of theoretical security in many cases, it certainly
+does not degrade the use of Shannon's information
+measure in cryptanalysis. The strength of this measure
+can be explained by the natural interpretation and
+accordingly by the convenient way of manipulating
+between different probability distributions. This has
+been demonstrated by Lu [7] .
+Finally, to illustrate the difference between UD (K/E L)
+and UD(ML/E') with an extreme example we men-
+tion that for a simple substitution cipher using the
+English language we may obtain UD (K/E L) = 1,500
+and UD (ML/EL ) = 25 respectively .
+To understand the introduction and the interpretation
+of the Pe-security distance (Pe-SD) as a measure of
+cryptographic performance it is necessary to formalize
+the UD .
+Definition 1 : The unicity distance of a cipher model
+(including the message source) is the minimal expected
+length of ciphertext, generated by this model, after
+which the enciphered text (cryptogram) can be broken
+on the average. L
+TRAITÉMÉNT DÉ L'INFORMATION
+Traitement du Signal
+1
+A A
+volume 4 - n° 6 - 1987
+This definition of the UD covers at least five import-
+ant aspects. The first one is that the UD is a minimal
+expected length. For an accurate interpretation of the
+UD it might be important to consider higher order
+statistics too . The second aspect follows from the fact
+that the cipher model includes the message source
+also. It is evident that the message source greatly
+influences the UD . Generally speaking, it is important
+to know the proces which has generated the enci-
+phered text. The third aspect is inherently related to

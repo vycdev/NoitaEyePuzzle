@@ -1,0 +1,258 @@
+Shannon’s Theory, Perfect Secrecy, and the One-Time Pad
+75
+THEOREM 3.8 H(X, Y) = H(Y) + H(X|Y).
+COROLLARY 3.9 H(X|Y) ≤H(X), with equality if and only if X and Y are indepen-
+dent.
+3.5
+Spurious Keys and Unicity Distance
+In this section, we apply the entropy results we have proved to cryptosys-
+tems. First, we show a fundamental relationship exists among the entropies of the
+components of a cryptosystem. The conditional entropy H(K|C) is called the key
+equivocation; it is a measure of the amount of uncertainty of the key remaining
+when the ciphertext is known.
+THEOREM 3.10 Let (P, C, K, E, D) be a cryptosystem. Then
+H(K|C) = H(K) + H(P) −H(C).
+PROOF
+First, observe that H(K, P, C) = H(C|K, P) + H(K, P). Now, the key and
+plaintext determine the ciphertext uniquely, since y = eK(x). This implies that
+H(C|K, P) = 0. Hence, H(K, P, C) = H(K, P). But K and P are independent, so
+H(K, P) = H(K) + H(P). Hence,
+H(K, P, C) = H(K, P) = H(K) + H(P).
+In a similar fashion, since the key and ciphertext determine the plaintext
+uniquely (i.e., x = dK(y)), we have that H(P|K, C) = 0 and hence H(K, P, C) =
+H(K, C).
+Now, we compute as follows:
+H(K|C)
+=
+H(K, C) −H(C)
+=
+H(K, P, C) −H(C)
+=
+H(K) + H(P) −H(C),
+giving the desired formula.
+Let us return to Example 3.3 to illustrate this result.
+Example 3.1 (Cont.) We have already computed H(P) ≈0.81, H(K) = 1.5, and
+H(C) ≈1.85. Theorem 3.10 tells us that H(K|C) ≈1.5 + 0.81 −1.85 ≈0.46.
+This can be veriﬁed directly by applying the deﬁnition of conditional entropy, as
+follows. First, we need to compute the probabilities Pr[K = Ki|y = j], 1 ≤i ≤3,
+
+76
+Cryptography: Theory and Practice
+1 ≤j ≤4. This can be done using Bayes’ theorem, and the following values result:
+Pr[K1|1]
+=
+1
+Pr[K2|1]
+=
+0
+Pr[K3|1]
+=
+0
+Pr[K1|2]
+=
+6
+7
+Pr[K2|2]
+=
+1
+7
+Pr[K3|2]
+=
+0
+Pr[K1|3]
+=
+0
+Pr[K2|3]
+=
+3
+4
+Pr[K3|3]
+=
+1
+4
+Pr[K1|4]
+=
+0
+Pr[K2|4]
+=
+0
+Pr[K3|4]
+=
+1.
+Now we compute
+H(K|C) = 1
+8 × 0 + 7
+16 × 0.59 + 1
+4 × 0.81 + 3
+16 × 0 = 0.46,
+agreeing with the value predicted by Theorem 3.10.
+Suppose (P, C, K, E, D) is the cryptosystem being used, and a string of plain-
+text
+x1x2 · · · xn
+is encrypted with one key, producing a string of ciphertext
+y1y2 · · · yn.
+Recall that the basic goal of the cryptanalyst is to determine the key. We are look-
+ing at ciphertext-only attacks, and we assume that Oscar has inﬁnite computa-
+tional resources. We also assume that Oscar knows that the plaintext is a “natural”
+language, such as English. In general, Oscar will be able to rule out certain keys,
+but many “possible” keys may remain, only one of which is the correct key. The
+remaining possible, but incorrect, keys are called spurious keys.
+For example, suppose Oscar obtains the ciphertext string WNAJW, which has
+been obtained by encryption using a shift cipher. It is easy to see that there are two
+“meaningful” plaintext strings, namely river and arena, corresponding respectively
+to the possible encryption keys F (= 5) and W (= 22). Of these two keys, one
+will be the correct key and the other will be spurious. (It is rather difﬁcult to ﬁnd
+a ciphertext of length exceeding 5 for the Shift Cipher that has two meaningful
+decryptions; see the Exercises.)
+Our goal is to prove a bound on the expected number of spurious keys. First,
+we have to deﬁne what we mean by the entropy (per letter) of a natural language
+L, which we denote HL. HL should be a measure of the average information per
+letter in a “meaningful” string of plaintext. (Note that a random string of alpha-
+betic characters would have entropy (per letter) equal to log2 26 ≈4.70.) As a
+“ﬁrst-order” approximation to HL, we could take H(P). In the case where L is the
+English language, we get H(P) ≈4.19 by using the probability distribution given
+in Table 2.1.
+
+Shannon’s Theory, Perfect Secrecy, and the One-Time Pad
+77
+Of course, successive letters in a language are not independent, and correla-
+tions among successive letters reduce the entropy. For example, in English, the
+letter “Q” is almost always followed by the letter “U.” For a “second-order” ap-
+proximation, we would compute the entropy of the probability distribution of all
+digrams and then divide by 2. In general, deﬁne Pn to be the random variable that
+has as its probability distribution that of all n-grams of plaintext. We make use of
+the following deﬁnitions.
+Deﬁnition 3.7:
+Suppose L is a natural language. The entropy of L is deﬁned
+to be the quantity
+HL = lim
+n→∞
+H(Pn)
+n
+and the redundancy of L is deﬁned to be
+RL = 1 −
+HL
+log2 |P|.
+REMARK
+HL measures the entropy per letter of the language L. A random lan-
+guage would have entropy log2 |P|. So the quantity RL measures the fraction of
+“excess characters,” which we think of as redundancy.
+In the case of the English language, a tabulation of a large number of digrams
+and their frequencies would produce an estimate for H(P2). H(P2)/2 ≈3.90 is
+one estimate obtained in this way. One could continue, tabulating trigrams, etc.
+and thus obtain an estimate for HL. In fact, various experiments have yielded the
+empirical result that 1.0 ≤HL ≤1.5. That is, the average information content in
+English is something like one to one-and-a-half bits per letter!
+Using 1.25 as our estimate of HL gives a redundancy of about 0.75. This means
+that the English language is 75% redundant! (This is not to say that one can arbi-
+trarily remove three out of every four letters from English text and hope to still
+be able to read it. What it does mean is that it is possible to ﬁnd a certain “encod-
+ing” of n-grams, for a large enough value of n, which will compress English text
+to about one quarter of its original length.)
+Given probability distributions on K and Pn, we can deﬁne the induced proba-
+bility distribution on Cn, the set of n-grams of ciphertext (we already did this in the
+case n = 1). We have deﬁned Pn to be a random variable representing an n-gram
+of plaintext. Similarly, deﬁne Cn to be a random variable representing an n-gram
+of ciphertext.
+Given y ∈Cn, deﬁne
+K(y) = {K ∈K : ∃x ∈Pn such that Pr[x] > 0 and eK(x) = y}.
+That is, K(y) is the set of keys K for which y is the encryption of a meaningful
+string of plaintext of length n, i.e., the set of “possible” keys, given that y is the
+
+78
+Cryptography: Theory and Practice
+ciphertext. If y is the observed string of ciphertext, then the number of spurious
+keys is |K(y)| −1, since only one of the “possible” keys is the correct key. The
+average number of spurious keys (over all possible ciphertext strings of length n)
+is denoted by sn. Its value is computed to be
+sn
+=
+∑
+y∈Cn
+Pr[y](|K(y)| −1)
+=
+∑
+y∈Cn
+Pr[y]|K(y)| −∑
+y∈Cn
+Pr[y]
+=
+∑
+y∈Cn
+Pr[y]|K(y)| −1.
+From Theorem 3.10, we have that
+H(K|Cn) = H(K) + H(Pn) −H(Cn).
+Also, we can use the estimate
+H(Pn) ≈nHL = n(1 −RL) log2 |P|,
+provided n is reasonably large. Certainly,
+H(Cn) ≤n log2 |C|.
+Then, if |C| = |P|, it follows that
+H(K|Cn) ≥H(K) −nRL log2 |P|.
+(3.2)
+Next, we relate the quantity H(K|Cn) to the number of spurious keys, sn. We
+compute as follows:
+H(K|Cn)
+=
+∑
+y∈Cn
+Pr[y]H(K|y)
+≤
+∑
+y∈Cn
+Pr[y] log2 |K(y)|
+≤
+log2 ∑
+y∈Cn
+Pr[y]|K(y)|
+=
+log2(sn + 1),
+where we apply Jensen’s inequality (Theorem 3.5) with f (x) = log2 x. Thus we
+obtain the inequality
+H(K|Cn) ≤log2(sn + 1).
+(3.3)
+Combining the two inequalities (3.2) and (3.3), we get that
+log2(sn + 1) ≥H(K) −nRL log2 |P|.
+In the case where keys are chosen equiprobably (which maximizes H(K)), we have
+the following result.
+
+Shannon’s Theory, Perfect Secrecy, and the One-Time Pad
+79
+THEOREM 3.11 Suppose (P, C, K, E, D) is a cryptosystem where |C| = |P| and keys
+are chosen equiprobably. Let RL denote the redundancy of the underlying language. Then
+given a string of ciphertext of length n, where n is sufﬁciently large, the expected number
+of spurious keys, sn, satisﬁes
+sn ≥
+|K|
+|P|nRL −1.
+The quantity |K|/|P|nRL −1 approaches 0 exponentially quickly as n increases.
+Also, note that the estimate may not be accurate for small values of n, especially
+since H(Pn)/n may not be a good estimate for HL if n is small.
+We have one more concept to deﬁne.
+Deﬁnition 3.8:
+The unicity distance of a cryptosystem is deﬁned to be the
+value of n, denoted by n0, at which the expected number of spurious keys be-
+comes zero; i.e., the average amount of ciphertext required for an opponent to
+be able to uniquely compute the key, given enough computing time.
+If we set sn = 0 in Theorem 3.11 and solve for n, we get an estimate for the
+unicity distance, namely
+n0 ≈
+log2 |K|
+RL log2 |P|.
+As an example, consider the Substitution Cipher. In this cryptosystem, |P| =
+26 and |K| = 26!. If we take RL = 0.75, then we get an estimate for the unicity
+distance of
+n0 ≈
+88.4
+0.75 × 4.7 ≈25.
+This suggests that, given a ciphertext string of length at least 25, (usually) a unique
+decryption is possible.
+3.6
+Notes and References
+The idea of perfect secrecy and the use of entropy techniques in cryptography
+was pioneered by Claude Shannon [178]. The concept of entropy was also deﬁned
+by Shannon, in [177]. Good introductions to entropy and related topics can be
+found in the following books:
+• Codes and Cryptography by Dominic Welsh [200]
+• Communication Theory by Charles Goldie and Richard Pinch [88].
+The results of Section 3.5 are due to Beauchemin and Brassard [11], who general-
+ized earlier results of Shannon.
