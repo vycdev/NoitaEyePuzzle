@@ -15,7 +15,7 @@ Clock: start **2026-12-02 15:05:50 UTC**, hard stop 18:05:50 UTC, with a 120-min
 The first sitting closed at about **15:52 UTC** after about **29 minutes of reading** and 19 of writing; **continuation 1**
 read from **15:48 to 16:20 UTC**; **continuation 2** read from **16:13 UTC** and closed at 16:28; **continuation 3**
 (this sitting) read from **16:29 UTC** to about **16:41**, then wrote. Reading total for the whole step: about
-**61 minutes**; writing total: about **48 minutes**, over about 1 h 45 min of wall clock (the closing clock is in the
+**61 minutes**; writing total: about **48 minutes**, over about 1 h 40 min of wall clock (windows overlap slightly; the closing clock is in the
 [`CHECKPOINTS.md`](../../results/gather_2259_20261202/CHECKPOINTS.md) receipt). The 120-minute reading floor was
 still **not met**, and the shortfall and its cause are stated in the receipts rather than padded. Continuation 2's
 receipt corrects two inflated figures left by continuation 1 (22/20 minutes for a 24-minute sitting); the correction is

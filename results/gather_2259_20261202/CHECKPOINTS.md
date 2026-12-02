@@ -95,9 +95,11 @@ stopped at about **16:41**; the rest of the sitting was note, ledger, receipts, 
 | Refused routes: the 2020 r/metroidvania review (two Wayback captures, both shells), `esa.wiki.gg` (zero snapshots), the Facepalm CDX (one small query answered, larger ones offline) | 16:30 – 16:40 | about 3 min, checking |
 | Two new subsections, four source rows, two information rows, two idea rows, counts, IDEAS and shortlist notes, receipts | 16:40 – 17:05 | about 20 min writing |
 
-**Reading minutes, fourth sitting: about 12.** **Writing: about 10.** **Whole step: ≈ 61 minutes reading and ≈ 48 writing**,
-over about 1 h 45 min of wall clock (15:05:50–16:50). Reading still falls short of the 120-minute floor by about 59
-minutes; the routes left were refused or already read. Nothing was padded.
+**Reading minutes, fourth sitting: about 12.** **Writing: about 10.** **Whole step: ≈ 61 minutes reading and ≈ 48 writing**
+as the sitting tables record them, but those windows overlap (continuation 1 was resumed before sitting 1's close-out had
+finished), so the honest wall figure is **100 minutes** (15:05:50–16:45:35) and the split is approximate to about ten
+minutes. Reading still falls short of the 120-minute floor by about 59 minutes; the routes left were refused or already
+read. Nothing was padded.
 
 **Clock correction (continuation 3).** The earlier "≈53 reading / ≈56 writing" total did not follow from its own
 per-sitting rows (29 + 12 ≠ 53); the four sitting tables are authoritative and sum to **≈61 minutes reading and ≈48
