@@ -33,13 +33,23 @@ writing about 5, fetches and screens about 4 (15 minutes wall-clock).
 screens and receipts about 1 — 8 minutes wall-clock. No stamp in this block is projected; the earlier draft of this
 paragraph listed 17:45 and 17:52, which were schedule estimates and are withdrawn.
 
-**Whole step: about 59 minutes of reading, about 20 of writing, about 13 of fetches, screens and receipts — about 92
-minutes wall-clock** (16:04 opening to the 17:36:28 commit, both read off `date -u`). The per-session splits above are rounded and
+**Session 5 (fourth continuation of the same step).** Resumed **17:38:46 UTC** (`date -u`), read this note, `git log -3`
+and the lane's state file, then read one new body (an archive researcher's dated blog essay on the Ottoman *şifre
+miftahı*). Clock readings: 17:38:46, 17:40:04 (search), 17:40:38, 17:44 (write-up begins), **17:55** (close). Reading
+about 6 minutes, writing about 9, fetches and receipts about 2 — 17 minutes wall-clock. The 110-minute reading mark
+(17:53 by the wall clock) fell inside the write-up, not during a read: every place named in Stages 1–4 was already read
+in sessions 1–4, the lane's state file lists no unread corner left to it, and further searching returned only
+already-credited bodies and one blog essay, which is the last read.
+
+**Whole step: about 65 minutes of reading, about 29 of writing, about 15 of fetches, screens and receipts — about 110
+minutes wall-clock** (16:04 opening to the 17:55 close, both read off `date -u`). The per-session splits above are rounded and
 are restated so that they add up to the stamped wall clock; the earlier per-session sums did not reconcile with the
-stamps and are superseded. Neither the 120-minute reading floor nor the 17:53 reading mark was reached. That is stated rather than padded: by 17:36
+stamps and are superseded. The 120-minute reading floor was **not** reached — session 5 close still shows about 65
+minutes of reading — and that is stated rather than padded: by 17:36
 every place named in Stages 1–4 had been read, and each remaining candidate met a dated refusal — a paywall, a 404, a
 publisher host whose DNS no longer resolves, a 31-page scan whose text layer covers only its cover, or a public excerpt
-that stops at the contents — while further searching returned only tertiary repeats of bodies already read. The scope
+that stops at the contents — while further searching returned only tertiary repeats of bodies already read and one
+dated blog essay (S2260-40), which was read. The scope
 actually read is itemised under "Read scope", so the shortfall is visible instead of disguised. The step closes inside
 the 180-minute limit.
 
@@ -287,6 +297,30 @@ and found to contain no Japanese cipher material at all — its examples are Egy
 background with no row. The 真田宝物館 manuscript transcription in *忍者研究* 7 (2024), pp. 42–47, was read for the 陰書
 term only; it is a copy of a body already credited, so it yields one fact (F2260-31) and no new row.
 
+### Stage 5 continuation, fifth session (2026-12-02, 17:38–17:55 UTC)
+
+The fifth session had no unvisited place left in the four stages, so it went to the one Ottoman gap the note itself
+recorded: every Ottoman body read describes the *state* key registers, none describes the working *miftah* booklet a
+provincial office actually held. An archive researcher's dated essay describes that booklet and prints quotations from
+the Kamus-ı Türki; it is a new body, though a popular one.
+
+| id | Source, sections read (2026-12-02) | What it contains |
+|---|---|---|
+| S2260-40 | Zafer Şık, "Şifre Miftahı ve Osmanlı'da Şifreli Yazışma", *Hazine-i Evrak* (blog), 2020-02-20. <http://hazineievrak.blogspot.com/2020/02/sifre-miftah-ve-osmanlda-sifreli-yazsma.html> (111,160 bytes of HTML, 8,850 characters of text; whole essay read, 17:40 UTC). | Quotes Şemseddin Sami's *Kamus-ı Türki*: a *şifre miftahı* is "rumûz ittihâz olunan rakamların hangi hurûfa mukabil kullanıldığını mübeyyin cedvel" — the table showing which letter each adopted cipher numeral stands for — and there was a separate office (the *şifre kalemi*) for enciphering and deciphering. Describes the working *şifre miftahı defteri* as an **elifba-ordered guidebook of 90–100 pages** in which "Kökler ayrı ekler ayrı kodlanıyordu" — **roots are coded separately from affixes** — the whole thing called a *tarifname defteri*. Keys were per-city, changed often, several could be in use at once; the same letter took different values in different keys ("elif harfinin karşılığı 7, bir başkasında 9"); words could be replaced by unrelated words rather than numbers ("'Rum Taifesi' … 'şeytan'", "'Devlet-i Aliyye' … 'yaver'", "Ahmet … 'Dersaadet'"); and "telgrafın çekildiği günün dahi önemi vardı ve o güne mahsus farklı ilave kodlar ekleniyordu" — the day of sending mattered, and extra codes were added for that day. Lost keys were punished (archive citation DH.EUM.KLU.2-14), keys were taken back when an official left a post, a copy of every key was kept at the Babıali and keys could be destroyed. |
+
+**What this body adds.** A printed-inventory cipher that is *compositional at the word level*: a stem code plus an affix
+code, rather than one number per inflected word. That is the same economy the 1881 register reaches with function codes
+(F2260-14), stated here as the ordinary working booklet rather than the central register. It also adds a **date-dependent
+additive element** ("extra codes for that day") and a **word-for-word nomenclature** whose substitutes are chosen to be
+semantically unrelated. It states no rule about repeats and no rule about openings. The essay is popular and its
+archive citations are given but not reproduced, so it counts as a body that *describes* practice, on the same footing
+as the survey rows, not as a quotation from a register.
+
+**Close-out re-screen of the counted rows against the Stage 0 list.** Every earlier row was re-checked in sessions 1–4,
+with the corrections above. S2260-40 is checked here: the Stage 0 list covers *modern* nomenclators as a type (S2134-34,
+S2134-38, S2143-11, S2160-1) and homophonic inventories as statistics, but no Ottoman working key booklet and no
+stem-plus-affix code; it is therefore a new body, not a duplicate. No other row meets the already-covered list.
+
 ## Information
 
 Numbered F2260-n. Each is a design or solution fact stated by a body read above, with the source and the exact
@@ -329,6 +363,8 @@ passage or page. Nothing here is evaluated at an eye parameter; no count, test o
 | F2260-31 | **In Japanese practice the term 陰書 names the colluding note itself, not the *Liù Tāo* method.** The 19th-century 真田宝物館 copy of *Bansenshūkai* 巻八 遠入章 instructs that, on infiltration, a retainer should "write the 陰書 of the collusion sign and carry it inside the collar" (`裏切相図の陰書を認め、衣襟の中へ入可持行`). | *忍者研究* 7 (2024): 42–47, 史料紹介 of 真田宝物館所蔵『万川集海』, <https://www.jstage.jst.go.jp/article/ninja/2024/7/2024_42/_pdf/-char/ja> (read the 遠入章 翻刻, pp. 44–46). *Bansenshūkai* is already credited at S2260-18/-30, so this is a fact, not a source. | A caution about names: a term borrowed from a foreign manual can end up denoting a **practice** (a written note) rather than the **algorithm** it named at home. A record term must be checked against the body's own examples before it is read as a method label. |
 | F2260-32 | **One body read does print a rule against adjacent repeats — a Japanese telegraph-office instruction of 1901.** 「同一の片仮名二個以上重さなるときは第二以下は「ヰ」の符号を以て代用すべし」: when the same katakana occurs twice or more in succession, the second and following are replaced by the sign ヰ. The same disk derives each day's alphabet from the month-count and the date, with two worked examples printed. **Post-1868, so not a pre-modern rule**; it is the only anti-repeat *substitution* rule met in the whole step. | S2260-39 (a), instruction 2, with the two worked examples on the page. | A dated administrative answer to the exact question "does any body forbid adjacent repeats": yes, one does, in 1901, and it does it by **substituting a filler** for the second of the pair rather than by constraining the plaintext. A record fact; nothing here is applied to the eyes. |
 | F2260-33 | **A Japanese cipher puts the ring setting in the first character of the message.** 「発信に当っては指定文字を冒頭に入れ本文に移る」 — on sending, the designated character is placed at the head and then the body begins — with eight designated characters selecting eight sectors of a four-ring disk (1954 postal table). The head character exists so the receiver can reproduce the setting from the sending date. | S2260-39 (b), 凡例 items 2–3; the eight designated characters are listed on the page. | A third dated case of a **fixed opening that carries the key, not text** (with F2260-5 and F2260-14a), and the plainest statement met of *why* such an opening exists: it tells the receiver which of several settings was used. Post-1868; recorded as a record fact, not evaluated. |
+| F2260-34 | **An Ottoman working key booklet codes stems and affixes separately.** The *şifre miftahı defteri* ("tarifname defteri") is an elifba-ordered guide of "90–100 pages" in which "kökler ayrı ekler ayrı kodlanıyordu" — roots coded separately, affixes coded separately — while the one-page *miftah* gives only a table of numerals for letters. Keys are per-city, frequently replaced, and several can run at once; the same letter carries different values in different keys ("elif harfinin karşılığı 7, bir başkasında 9"). | S2260-40, whole essay (17:40 UTC). | A published inventory that encodes *morphemes*, not words: the number of code entries is set by the stem list plus an affix list, and a repeated word is not repeated in ciphertext but re-composed. It is the working-booklet form of the function-code economy in F2260-14. |
+| F2260-35 | **Two further Ottoman devices: semantically unrelated word substitutes, and day-specific extra codes.** Words were replaced by unrelated words rather than numerals ("Rum Taifesi" → "şeytan", "Devlet-i Aliyye" → "yaver", "Ahmet" → "Dersaadet"), and "telgrafın çekildiği günün dahi önemi vardı ve o güne mahsus farklı ilave kodlar ekleniyordu" — the day of sending mattered and extra codes were added for that day. Key discipline is documented too: a lost key drew punishment (DH.EUM.KLU.2-14), a copy of every key was held at the Babıali, and keys were repossessed or destroyed. | S2260-40, whole essay. | A nomenclature whose substitutes carry no semantic or graphic relation to their plaintext, plus a date-dependent additive layer — the same anti-repetition effect as the 1881 page-types (F2260-14) reached by a different device. |
 
 ## Ideas
 
@@ -349,6 +385,7 @@ is a family narrowing: the counts at 83, at 1,027, at the window lengths or at t
 | I2260-9 | **Grid-arithmetic test.** A coordinate table with one blank cell (the Japanese 48-in-49 case) predicts that a wide inventory may be *exactly short of a rectangular grid*, with one coordinate pair never used. Prediction: plants built on an r×c table with k reserved cells show an inventory of r·c − k labels and a never-used coordinate; free-label plants do not, and the deficit is visible without plaintext. | Plants built with a declared table show the predicted deficit and the unused coordinate; arbitrary-label plants of the same size do not. | 2 h, tiny plants |
 | I2260-10 | **Term-versus-artefact check.** The Japanese reception shows a borrowed term naming the artefact rather than the method (F2260-31), and the Chinese record shows "no repeats" applying to the key poem rather than the text (F2260-17, F2260-21). Prediction about the record: whenever a tradition's rule is quoted as a constraint on output symbols, the body's own example should show the rule applied to the *key* or the *carrier*; where no example is printed, the rule should be treated as unverified. Test on the table of quoted rules in this note, not on the eyes. | Rules that survive the check are attached to examples; the rest are demoted to unverified quotations. | 1 h, desk check of the note's own table |
 | I2260-11 | **Anti-repeat substitution test.** One body (1901) removes adjacent equal ciphertext symbols by replacing the second with a fixed filler. Prediction: a mechanism that does this leaves a trace — the filler symbol appears only immediately after a symbol equal to its predecessor's plaintext image, so its rate equals the underlying double rate while its neighbours are constrained. Test on synthetic plants built with a declared double rate: a plant with the 1901 rule shows a filler class whose frequency tracks the language's double rate, and a free-cipher plant of the same size does not. | The filler's count matches the planted double rate within sampling error; removing it restores the underlying histogram and the lost doubles. | 1–2 h, tiny plants only |
+| I2260-12 | **Stem-and-affix code test.** The Ottoman working booklet codes roots and affixes separately (F2260-34), so a ciphertext word is a composition of two code groups rather than one. Prediction: in such a body the *last* group cycles over a small affix inventory that recurs across many words while the first group varies, so the affix inventory is visible as a small set of frequent word-final groups; a one-number-per-word code shows no such class. Test only on synthetic codebook plants with a declared stem list and affix list. | A stem-and-affix plant shows a word-final group class an order of magnitude smaller than its stem class; a word-code plant's word-final groups are as diverse as its words. | 2 h, tiny plants |
 
 ## The solution methods the bodies publish
 
@@ -400,10 +437,10 @@ the survey states there is no Japanese cryptanalysis before the late 19th centur
    exceed the alphabet (digraph signs, nulls) or fall short (merged shapes, round-robin reuse); several substitutes per
    letter by semantic naming, by a fixed three-per-letter rule, or by arithmetic decomposition; nulls that must not be
    vowels, may be several, may be invented, and may look like letters. The Ottoman record has a numericised
-   monoalphabetic cipher, a homophonic numeric cipher with three equivalents per letter and random fillers, a printed
-   separator sign, and large codebooks whose page-type changes the number for the same word. China has codes and
-   referential schemes — eight length-coded tallies, a forty-character poem index, a 10,000-entry telegraph code with
-   additive masking — rather than substitution alphabets. Japan has two 7×7 sign inventories — both weakly attested as to authorship — and a coordinate substitution over a 48-cell table whose numbering is the per-message key, said to be printed with a worked key–ciphertext–plaintext triple in 1656.
+   separators, and large codebooks whose page-type changes the number for the same word; its ordinary working
+   booklet codes **stems and affixes separately** and adds **day-specific extra codes** (F2260-34, -35). China has
+   codes and referential schemes — eight length-coded tallies, a forty-character poem index, a 10,000-entry telegraph
+   code with additive masking — rather than substitution alphabets. Japan has two 7×7 sign inventories — both weakly attested as to authorship — and a coordinate substitution over a 48-cell table whose numbering is the per-message key, said to be printed with a worked key–ciphertext–plaintext triple in 1656.
 2. **Only one body read states a rule that forbids adjacent repeats: a Japanese telegraph-office instruction of 1901**
    (「同一の片仮名二個以上重さなるときは第二以下は「ヰ」の符号を以て代用すべし」, F2260-32), and it does so by
    substituting a filler sign for the second of a pair — a ciphertext-side convention, not a rule about the plaintext,
@@ -435,6 +472,11 @@ the survey states there is no Japanese cryptanalysis before the late 19th centur
 
 ## Corrections recorded during the read
 
+0. **The Ottoman line describes practice, not cryptanalysis, and the newest body is a blog.** Three archive-based
+   articles and one dated essay (S2260-40) describe how Ottoman offices enciphered; none publishes a codebreaking
+   method, and the essay's archive citations are given but not reproduced, so it is counted as a description of
+   practice on the same footing as the surveys. It is the only body read that describes the *working* booklet rather
+   than the central register, and the note says so rather than treating its practices as archive-quoted.
 1. **An observed-symbol count is not an inventory.** In Ibn ʿAdlān's worked example the cipher has "19 figures" (bird
    names) for a poem, and the frequency table lists exactly those 19; the plaintext simply uses 19 of the 28 letters.
    Any argument from a count of observed labels to a key size must therefore state whether it counts *observed* labels
@@ -508,6 +550,14 @@ Fetched and found empty of cipher material: nothing else. Refused in this sessio
 忍術書 暗号 (「検索条件に該当する記事が見つかりません」, 38,883 bytes, 17:33 UTC) and the *Journal of Ninja Studies*
 volume-8 contents page (no cipher article among its 2025 items, 76,524 bytes, 17:30 UTC). Both are dated negatives.
 
+**Added in session 5 (17:38–17:55 UTC).** Zafer Şık's *Hazine-i Evrak* essay on the *şifre miftahı* and Ottoman secret
+correspondence, whole (S2260-40), including its Kamus-ı Türki quotations, the 90–100-page stem-and-affix booklet, the
+per-key letter values, the word-for-word substitutions and the day-specific extra codes. Also re-read for the close-out
+only, not re-counted: the summaries of `GATHER_2257.md`, `GATHER_2253.md`, `GATHER_2132.md`, `GATHER_2212.md`,
+`GATHER_2143.md`, `GATHER_2249.md`, `GATHER_2252.md` and `GATHER_2255.md` for the Stage 5 re-screen. Refused in this
+session: nothing new; one search returned only already-credited Turkish articles (S2260-8, S2260-25 and the 2025 TTK
+monograph S2260-38) plus the essay read.
+
 **Refusals, all dated 2026-12-02, all recorded rather than worked around.**
 - Al-Kadi 1992 (*Cryptologia* 16:2): Taylor & Francis paywall; abstract only; no open copy found.
 - Bosworth 1963 (*JSS* 8:1): Oxford paywall; abstract only.
@@ -566,12 +616,15 @@ not a moving deck. (d) Nothing here was tested against the eyes.
    codebook, two Japanese pre-modern sign inventories and a Japanese lecture abstract that names the 1656 manual
    printing that cipher's key, ciphertext and plaintext together, a source on Japanese cipher disks that quotes the 1901
    instruction against repeated kana and the 1954 instruction putting the setting character first, and the
-   *Arthaśāstra*'s own Sanskrit wording for cipher-writing.
+   *Arthaśāstra*'s own Sanskrit wording for cipher-writing, and an archive researcher's dated essay describing the
+   Ottoman working key booklet that codes stems and affixes separately.
 2. The traditions document large symbol inventories, several substitutes per letter, nulls and even key information in the
    first symbol, but they document them in different combinations: the Arabic manuals have the fullest set, the Ottomans
    have homophonic numeric ciphers, page-indexed codebooks and derived numeral tables, China has codes and referential
    schemes with a no-repeat poem key, and Japan has 7×7 coordinate charts, one of them printed with its key, ciphertext
-   and plaintext in 1656 but still described as orally transmitted in the later ninja manual.
+   and plaintext in 1656 but still described as orally transmitted in the later ninja manual; the Ottoman working
+   booklet adds a code that composes stems with affixes and changes by day, which the central register reaches by its
+   fourteen page-types.
 3. No **pre-modern** source read states a rule forbidding adjacent repeats; the Arabic tradition instead states an upper
    bound of about five consecutive repeats in a word (nine in affected verse) and treats repeats as a solver's aid, and the
    only other adjacency ban is that a null must not be a vowel. The one rule found that does forbid them is a Japanese
@@ -586,11 +639,12 @@ not a moving deck. (d) Nothing here was tested against the eyes.
 
 ## Counts (checked against the tables)
 
-- **Sources:** 39 labels, S2260-1 to -39. Read and counted: **34 bodies**. Not counted: S2260-7, -20, -21 and -38
+- **Sources:** 40 labels, S2260-1 to -40. Read and counted: **35 bodies**. Not counted: S2260-7, -20, -21 and -38
   (found, not read — paywall, dead link, page-image scan, or a public excerpt that stops at the contents) and S2260-30
   (a translation of the body already counted at S2260-18). S2260-39 is counted as a body but is **post-1868** and is
   flagged as such in its row: it answers the repeat question, it does not extend the pre-modern Japanese count.
-- **Information:** **33 items** in 35 labels, because F2260-14a and F2260-15a are written as sub-items of F2260-14 and
+  S2260-40 is counted as a body read but is a popular essay, flagged in its row and in Correction 0.
+- **Information:** **35 items** in 37 labels, because F2260-14a and F2260-15a are written as sub-items of F2260-14 and
   F2260-15.
-- **Ideas:** **11**, none run, none a narrowing.
-- **Refusals:** 24, each dated 2026-12-02 and listed above with its reason.
+- **Ideas:** **12**, none run, none a narrowing.
+- **Refusals:** 24, each dated 2026-12-02 and listed above with its reason (unchanged in session 5).

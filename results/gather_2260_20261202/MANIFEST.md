@@ -90,3 +90,15 @@ tree is still under 50 MB and is kept so the quoted page ranges can be re-checke
 Session 4 produced no large files: one 15 KB page, one text extract and two negative HTML captures, all under
 `generated/gather_2260/s4/` (ignored). Nothing above about 1 GiB was created, so nothing needed deleting; the whole
 `generated/` area used by this step stays far below the cap and is kept only so the quoted page can be re-checked.
+
+## Session 5 additions (2026-12-02, 17:38–17:55 UTC)
+
+| id | URL | bytes | sha256[:16] |
+|---|---|---|---|
+| S2260-40 Zafer Şık, "Şifre Miftahı ve Osmanlı'da Şifreli Yazışma" (Hazine-i Evrak, 2020-02-20) | http://hazineievrak.blogspot.com/2020/02/sifre-miftah-ve-osmanlda-sifreli-yazsma.html | 111,160 | b4ec12455bb24da1 |
+| the same page, local text extract (kept for the quoted rules) | local `generated/gather_2260/s5/miftah.txt` | 8,850 chars | — |
+
+Session 5 added one 111 KB HTML page and one 8.9 KB text extract under `generated/gather_2260/s5/` (ignored). The whole
+`generated/gather_2260/` tree is 41 MB, far below the 1 GiB scratch limit, so nothing was deleted; it is kept so every
+quoted page range in the note can be re-checked without refetching. Nothing in this session was written outside the
+repository; no test, score, count, simulation or formula was run, and no Eye input file was opened.
