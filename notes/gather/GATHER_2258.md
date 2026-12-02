@@ -39,11 +39,11 @@ font work, dataset dumps, dated claims — and does any of it give a body, a dat
 | 15:16–15:33:10 | writing: the note, receipts, the pending rows, the artifact-budget check, four commits; interleaved quote verification and the novelty check against 2245's information rows | 17 min |
 | 15:33:58 | continuation session starts; reads this note, the receipts, the manifest and the last commits | — |
 | 15:35–15:51 | reading pass 2 (continuation): the shared-repo name sweep, the `Null-H3x` owner page and solver repository, the GitHub `noita`/`noita-eye` topic pages, sourcehut, Hugging Face models and spaces, npm, Bitbucket, GitLab `trigram` and the two GitLab user pages, five authors' gist pages, one grep.app retry, one Wayback attempt | 16 min |
-| 15:51–15:58 | writing pass 2: this clock correction, the Stage 5 section, S2258-9, the receipts, the artifact-budget check, commit and push | 7 min |
+| 15:51–15:55 | writing pass 2: this clock correction, the Stage 5 section, S2258-9, the receipts, the artifact-budget check, commit and push | 4 min |
 
-Measured wall time **14:14:17 → 15:58Z (104 minutes)**. Across the two sessions roughly **73 minutes** were spent reading
+Measured wall time **14:14:17 → 15:55Z (101 minutes)**. Across the two sessions roughly **73 minutes** were spent reading
 pages or result lists (57 in the first session by its own count, 16 in the continuation), about 18 minutes went to
-fetching and screening, and about 30 to writing; the split is approximate because fetching and reading interleave, and
+fetching and screening, and about 26 to writing; the split is approximate because fetching and reading interleave, and
 quote verification overlapped the writing. The reading floor of 120 minutes was **not** reached; the continuation's
 stopping rule (110 minutes since 14:14) was, and the two agree to within the session gap. The reason is recorded rather
 than smoothed over: the code layer closed after seven bodies, and every further route tried in the continuation — topic
