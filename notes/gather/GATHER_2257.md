@@ -628,20 +628,19 @@ This session re-read nothing already in the note. It went back to the three plac
 not settled — the progressive chapter of the Army course text, the unrelated-alphabet chapter of *Military
 Cryptanalytics* II, and the Sacco routes — and it added one Italian contemporary. `date -u` stamps: 14:59:39, 15:00:28,
 15:05:21, 15:07:11 (screen and fetch, `archive.org` metadata queries, dblp/IACR/HAL/Semantic Scholar/OpenAlex queries),
-then reading from about 15:08 to 15:30, writing from about 15:30.
+then reading from about 15:05 to 15:20, writing from about 15:20 to close.
 
 | interval (UTC) | activity | measured minutes |
 |---|---|---|
-| 14:59:39 – 15:05 | resume: `git log`, re-read of this note, `RESEARCH_STATE.md`, grep screen, archive.org metadata queries, first fetches (`amc1943b`, `amc1931`, Kryha correspondence) | screen/fetch 5 |
-| 15:05 – 15:11 | **reading**: *Advanced Military Cryptography* §§41–45; keyword screen of the 1935 edition, TM 11-485, MC Part 4, ST 165 | **reading 5**, screen 1 |
-| 15:11 – 15:16 | **reading**: *Military Cryptanalytics* II §§75–79 (the ZEN-40 case and §79 limits); digraphic progressive passage | **5** |
-| 15:16 – 15:20 | **reading**: Zanotti 1928, the "complicazioni" chapter and the decryption chapter that credits Sacco; Bonavoglia's 1935–1946 chronology page | **4** |
-| 15:20 – 15:2x | **reading**: Lanaki Lectures 10, 11 and 15 (classification, Kasiski worked case, unknown-alphabet caveat) | **5** |
-| 15:2x – 15:4x | **writing**: this section, three tables, Stage 5d, summary, found-not-read, receipts and pending rows | **12** |
+| 14:59:39 – 15:05:21 | resume: `git log`, re-read of this note, `RESEARCH_STATE.md`, grep screen, archive.org metadata queries, first fetches | screen/fetch 5 |
+| 15:05:21 – 15:12:07 | **reading**: *Advanced Military Cryptography* §§41–45; keyword screens of the 1935 edition, TM 11-485, MC Part 4, ST 165; *Military Cryptanalytics* II §§75–79 | **reading 6**, screen 1 |
+| 15:12:07 – 15:16:16 | **reading**: Zanotti 1928 (the "complicazioni" chapter and the decryption chapter that credits Sacco); Bonavoglia's 1935–1946 chronology page | **4** |
+| 15:16:16 – 15:20:14 | **reading**: Lanaki Lectures 10, 11 and 15 (classification, Kasiski worked case, unknown-alphabet caveat) | **4** |
+| 15:20:14 – close | **writing**: this section, three tables, Stage 5d, summary, found-not-read, receipts and pending rows | **4** |
 
-Session 3 therefore contributes about **19 reading minutes and 12 writing minutes**; cumulatively the step is about
-**60 reading minutes and 41 writing minutes**, with screen, fetch and checks making up the rest of the wall clock from
-13:54 to about 15:3x. The 120-minute reading floor was not reached; the continuation's 110-minute wall-clock mark
+Session 3 therefore contributes about **14 reading minutes and 4 writing minutes**; cumulatively the step is about
+**55 reading minutes and 33 writing minutes**, with screen, fetch and checks making up the rest of the wall clock from
+13:54 to close. The 120-minute reading floor was not reached; the continuation's 110-minute wall-clock mark
 (15:44 UTC) was the binding limit, and the shortfall is reported rather than padded, because the remaining candidate
 bodies were refused at the provider (Sacco's manual in every edition and language, Konheim, Marks, Schmeh, Deavours,
 Candela 1946) or keyword-screened and found to contain nothing on this line (TM 11-485, MC Part 4, ST 165, the 1935
@@ -889,8 +888,8 @@ sections, which the 1943 OCR lacks.
   of "progressive", none of "isomorph"; not read as a body.
 - **Military Cryptanalysis, Part 4 (1941)** — fetched (550,516 bytes) and keyword-screened: two occurrences of
   "progressive", none of "isomorph"; not read as a body.
-- **Special Text No. 165, *Elementary Military Cryptography* (1935)** — listed in the same Italian archive item; not
-  fetched.
+- **Special Text No. 165, *Elementary Military Cryptography* (1935)** — fetched (211,609 bytes) and keyword-screened:
+  no occurrence of "progressive", "isomorph" or "idiomorph"; not read as a body.
 - **Sacco, *Manuale di crittografia*, 4th Italian edition, ed. Bonavoglia (Apogeo, 2014)** — named in the archive item's
   description as a recommended work deliberately not included for copyright; not read, no bypass attempted.
 
