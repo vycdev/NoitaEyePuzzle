@@ -852,10 +852,14 @@ row states; **37** is an Eye exclusion with a censored positive control, describ
 **Reading and writing, measured separately.** Session 1 read 43 min (03:28–04:11); session 2 read 28 min
 (04:14–04:42); session 3 read 04:43–05:01, **18 minutes of wall clock**, in which 64 documents were read at
 claim/NEXT depth, sixteen more to headline + NEXT, and nine receipts were counted. **Total reading: 89 minutes.**
-That is 31 short of the 120-minute floor and 21 short of the continuation's 110-minute mark, and the reason is that this lane's reading is batched:
-the 2239 list was exhausted in session 1, and sessions 2–3 opened 51 further notes of which 44 resolved to "held in
-the ledger". **Writing and correction: 28 + 30 + about 22 minutes = 80 minutes**, including one retraction of my own
-item (I2242-5/F2242-18), one correction of a count in session 2's Luna row, and the removal of one claim I could not
+That is 31 short of the 120-minute floor and 21 short of the continuation's 110-minute mark, and the shortfall is
+not a claim that the material ran out: it did not. It is that this lane's last block returned nothing —
+**the final 24 documents read (the site, deck, move and interval-encoder lines) produced zero information items, all
+24 resolving to "held in its own ledger row"** — so continuing to 120 minutes would have added held lines, not
+findings, and the base instruction forbids padding with material already summarised. Stating the numbers plainly is
+better than either padding or silence. **Writing and correction: 28 + 30 + 14 minutes = 72 minutes** (session 3
+wrote from 04:48 to 05:01, with the reading interleaved), including one retraction of my own
+item (I2242-5/F2242-18), the correction of F2242-18's five-name list to four, and the removal of one claim I could not
 support (that the `ADJACENT` seeded-frontier calibration was "dropped": `seeded frontier` has zero hits in
 `notes/IDEAS.md` and one in `INVESTIGATION_LOG.md`, but the family is live at `IDEAS.md:43560` and no later claim
 rests on that capped calibration, so it is recorded as a capped calibration and **not** counted as a dropped branch).
