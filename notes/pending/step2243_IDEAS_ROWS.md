@@ -1,23 +1,29 @@
 # lane 2 pending rows — step 2243 (gathering: short rules for permutations of 83)
 
-Folded by lane 1 into `notes/IDEAS.md`. Do not edit lane-1 files from here. Three sittings; the second
+Folded by lane 1 into `notes/IDEAS.md`. Do not edit lane-1 files from here. Four sittings; the second
 read fifteen further documents and added the two-variable (Latin-square) axis, the third closed the degree
 ladder at degree 8, added the prime-degree group trichotomy, the sequencing negative and the Rédei family,
-and moved the orthomorphism degree floor to `[9, 42]`. Final counts: 61 sources, 25 items, 13 ideas.
+and moved the orthomorphism degree floor to `[9, 42]`; the fourth opened the three places where a short
+description is measured against a **second operation** (multiplicative and exponential orthomorphisms, both
+empty at 83; the degree of the difference of two permutation polynomials, which bounds one move's Carlitz
+rank by the other's simplicity; R-sequenceability) and added Jordan's short-cycle theorem to the group
+frame. Final counts: 67 sources, 25 items, 15 ideas.
 
 ## Two-sentence summary (plain English)
 
 This step read the algebra of permutations of 83 points that have short descriptions — polynomial degree,
-monomials, Dickson/Chebyshev, linearised maps, complete mappings and orthomorphisms, Carlitz rank, the
-Rédei family and the two-variable Latin-square reading — with no test run and nothing decrypted, so no
-readable text appeared. The useful result is a nearly closed menu: at 83 no permutation polynomial has degree 2 or
-41, every permutation binomial is a two-branch Legendre shape and no binomial of degree ≤ 6 exists, every
-permuting Dickson map fixes one label, the reversed-Dickson and trace families collapse to affine and
-binomial shapes, the affine and one-pole rungs are already excluded per phase, a transitive group of degree 83 is one of
-only six groups (four inside the affine class, or `A_83`/`S_83`), every complete mapping of degree ≤ 8 is
-affine while degree 42 has a non-affine example, and the only published short-description class left
-standing is a low-bidegree bivariate polynomial, which costs 57 bits for nine coefficients against 11,175
-bits for naming 27 arbitrary moves.
+monomials, Dickson/Chebyshev, linearised maps, complete mappings and orthomorphisms and their multiplicative
+and exponential variants, Carlitz rank, the Rédei family and the two-variable Latin-square reading — with no
+test run and nothing decrypted, so no readable text appeared. The useful result is a nearly closed menu: at
+83 no permutation polynomial has degree 2 or 41, every permutation binomial is a two-branch Legendre shape and
+no binomial of degree ≤ 6 exists, every permuting Dickson map fixes one label and the affine and one-pole rungs
+are already excluded per phase, only the additive combination law has any members at all at 83 (the
+multiplicative and exponential ones are impossible, not rare), two moves that differ by a constant force one of
+them to have Carlitz rank at least 41, every non-identity complete mapping of `Z_83` moves at least 8 labels and
+orthomorphisms are `2^{-109.6}` of all pairs of bijections, a transitive group of degree 83 is one of only six
+groups and a single certified 3-cycle plus primitivity would force `A_83`, and the only published
+short-description class left standing is a low-bidegree bivariate polynomial, which costs 57 bits for nine
+coefficients against 11,175 bits for naming 27 arbitrary moves.
 
 ## Tier 1 rows (gathering only — no experiment)
 
@@ -33,3 +39,5 @@ bits for naming 27 arbitrary moves.
 | 1 | 2243-TRANSPOSE | A complete mapping never has a 2-cycle; the record's own mixing analysis puts moves at 3–5 transpositions, which would have 2-cycles, so the orthomorphism reading of a per-letter move may already be dead. | 2-cycle count of each certified word. | UNRUN (proposed, 30 min) |
 | 1 | 2243-DECODE | A monomial or Dickson rule makes one (or three) labels carry no letter information at all, so ~1/83 of ciphertext symbols would be filler — a ~12-symbol accounting at 1,027 glyphs. | Per-shape degeneracy count against the flat glyph totals. | UNRUN (proposed, 90 min) |
 | 1 | 2243-LPP22 | A per-letter rule is a Latin square, so its short description is a bivariate polynomial: bidegree `(2,2)` is 9 coefficients ≈57.4 bits against 11,175 bits for 27 arbitrary moves, and it is neither abelian nor forced to fix a label. | Counting preflight: solve the 9-unknown coefficient system over `F_83` with the row/column permutation conditions; enumerate if small; then test products. | UNRUN (proposed, 4–6 h, needs its own freeze) — the one axis this corner leaves open |
+| 1 | 2243-ORTHOCOUNT | Count *exactly* how many bijections of `Z_83` extend a certified partial move and are orthomorphisms (permanent of the residual constraint matrix, after fixing the known images). Orthomorphisms are `2^{-109.6}` of all pairs of bijections, so a non-zero count with no freedom is over 100 bits of design evidence, and a zero refutes the orthomorphism reading of that word outright. The distance bound already excludes every word of support 4 or 6. | Exact Ryser-type permanent count per word, `d ≤ 8` known images, against the null `2^{-109.6}(83−d)!`. | UNRUN (proposed, 60–90 min, no solver, no naming) |
+| 1 | 2243-DIFFDEG | With one declared naming, interpolate each certified move and each pairwise difference `θ_b − θ_a` over `F_83` and record `deg g`. The published inequality `nk + k(k−1)√83 ≥ 83 − gcd(k,82) − n` then forces a Carlitz-rank floor on the lower-rank member: `n ≥ 41` for `k = 1`, `21` for `k = 2`, `7` for `k = 3`. | Degree audit in the AFFINE17 chart; with rank 0 and 1 already excluded per phase, a pair whose difference has degree ≤ 3 makes "short algebraic rule" and "two moves differ simply" jointly impossible. | UNRUN (proposed, 60–90 min, needs one declared naming) |

@@ -1,0 +1,55 @@
+Verbatim extracts, fourth sitting (step 2243, lane 2). These are the sentences a later step would quote;
+each is one line from the body read, with the arithmetic done separately in the note.
+
+S2243-62  Chen, arXiv 1710.02734v2
+  "Theorem 1.3. There are no multiplicative orthomorphisms of Z/nZ except when n = 2."
+  "Theorem 1.4. There exists an exponential orthomorphism of Z/nZ if and only if n = 2, n = 3, n = 4, or
+   n = 2p, where p is an odd prime such that p - 1 = 2q1q2 ... qk for distinct odd primes q1,...,qk."
+  "We observe that Rn(ab) >= max{Rn(a), Rn(b)}."   (Rn(x) = gcd(x, n), Definition 2.1)
+  "Lemma 4.1. Let G be a finite abelian group. Given a function f : G -> G for which sum_{g in G} f(g) = 0,
+   there exist two permutations p1, p2 : G -> G for which f = p1 + p2."
+  "transversals of the addition table of Z/nZ, magic juggling sequences of period n, and placements of
+   non-attacking semi-queens on toroidal chessboards"
+
+S2243-63  Anbar-Odzak-Patel-Quoos-Somoza-Topuzoglu, arXiv 1703.08086
+  "Theorem 1. If d >= 2 and p > (d^2 - 3d + 4)^2, then there is no complete mapping polynomial of degree d
+   over Fp."
+  "Theorem 2. Suppose f and f + g are monic permutation polynomials of Fp of degree d >= 3, where
+   p > (d^2 - 3d + 4)^2. If deg(g) = t >= 1, then t >= 3d/5."
+  "Theorem 2.1. Let f and f + g be permutation polynomials of Fq, where Crk(f) = n >= 1, f in L1, and the
+   degree k of g in Fq[x] satisfies 1 <= k < q-1. Then nk + k(k-1)sqrt(q) >= q - nu - n, where nu = gcd(k,q-1)."
+  "Corollary 2.2. ... if f + x^k is a permutation of Fq, with gcd(k+1, q-1) = 1, then k >= (q-n)/(n+3)."
+  "For instance, there are examples of complete mappings of Fq of Carlitz rank 4 for infinitely many values of q."
+
+S2243-64  Eberhard-Manners-Mrazovic, arXiv 1510.05987v3
+  "Theorem 1.2. Let n be an odd integer. Then sn = (e^{-1/2} + o(1)) n!^3 / n^{n-1}."
+  "If n is even then sn = 0. Indeed, in this case for any bijection pi we have sum pi(i) = n/2, so the sum of
+   two bijections is never again a bijection."
+  "f(x) = f(y) with probability 1/(n-1), not 1/n"
+
+S2243-65  Pastine-Soldera Ruiz, arXiv 2606.27208
+  "Notice in particular that an R-sequence can be seen as an orthomorphism by considering the [differences]"
+  "Lemma 1.3. The cyclic group Zn is R*-sequenceable for all odd n > 5."   (cited there)
+  "Definition 2.3. ... the odd cycle index of G, tau(G), is the smallest even number m such that there exist
+   orthomorphisms theta1,...,thetam and an involution T(G), such that rho = T(G)theta1...thetam is a |G|-cycle."
+  "We improve the first result to show that for any cyclic group G, with gcd(|G|,3) = 1, tau(G) = 2."
+
+S2243-66  Cavenagh-Donovan-Demirkale, arXiv 1607.04429v2
+  "Theorem 6.1. Let phi' be an orthomorphism not equal to phi(x) = kx. Then the distance between phi and phi'
+   is at least log_K p + 1 where K = min{k, k^{-1}}."
+  "Corollary 6.2. Any transversal of Bp not equal to the main diagonal has at least log2 p + 1 elements off
+   the main diagonal."
+  "Theorem 6.3. There exists a transversal of Bp not equal to the main diagonal which has O(log p) elements
+   not on the main diagonal."
+
+S2243-67  Wikipedia, "Jordan's theorem (symmetric group)"
+  "if a primitive permutation group G is a subgroup of the symmetric group S_n and contains a p-cycle for some
+   prime number p < n - 2, then G is either the whole symmetric group S_n or the alternating group A_n."
+  (prime-power extension attributed there to P. M. Neumann, Bull. LMS 7 (1975) 298-299; that paper not read)
+
+Arithmetic done in the note from these (not measurements of anything):
+  log2(83!) = 413.90 ; log2(83^83) = 529.13 ; sn/(n!)^2 = 2^{-109.6} ; sn/n! = 2^{304.3}
+  sqrt(83) = 9.1104 ; Thm 2.1 at q=83: k=1 -> n>=41, k=2 -> n>=21, k=3 -> n>=7, k>=4 vacuous
+  Cor 2.2 at q=83: n=1,2,3,5,10,20 -> k >= 21,17,14,10,6,3
+  Jordan at n=83: p prime < 81 ; affine element orders divide 82 or equal 83 -> prime cycle lengths 2,41,83
+  Thm 6.1 at p=83, k=2: 6.375+1 = 7.375 -> distance >= 8 ; Cor 6.2 -> a non-identity complete mapping moves >= 8 labels
