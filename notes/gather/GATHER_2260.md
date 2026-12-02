@@ -516,7 +516,8 @@ not a moving deck. (d) Nothing here was tested against the eyes.
 2. The traditions document large symbol inventories, several substitutes per letter, nulls and even key information in the
    first symbol, but they document them in different combinations: the Arabic manuals have the fullest set, the Ottomans
    have homophonic numeric ciphers, page-indexed codebooks and derived numeral tables, China has codes and referential
-   schemes with a no-repeat poem key, and Japan has two 7×7 charts whose reading was never printed.
+   schemes with a no-repeat poem key, and Japan has 7×7 coordinate charts, one of them printed with its key, ciphertext
+   and plaintext in 1656 but still described as orally transmitted in the later ninja manual.
 3. No source read states a rule forbidding adjacent repeats; the Arabic tradition instead states an upper bound of about
    five consecutive repeats in a word (nine in affected verse) and treats repeats as an aid to the solver, the only
    adjacency prohibition met is that a null must not be a vowel, and the one rule about constant openings is the Japanese
