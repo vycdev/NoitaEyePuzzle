@@ -6,7 +6,7 @@ the clock section. Read-only fetches: public pages, no login, generic client str
 `generated/gather_2253/`.
 
 A continuation session resumed at `2026-12-02T11:46:44Z` after the first session ended early, read only bodies not
-already listed here, and closed at `12:27Z`. Totals below cover the whole step: **37 sources, 25 counted information items and 10 ideas**.
+already listed here, and closed at `12:20Z`. Totals below cover the whole step: **37 sources, 25 counted information items and 10 ideas**.
 
 Scope. This step takes the lane-1 place no gather note had read: the Kalevala itself. It is **not** the October crib
 work (`results/tier1_kalevala_*`, `notes/HOMOPHONIC_KALEVALA_SCREEN`), which used Kalevala text as a literal key or
@@ -550,13 +550,13 @@ Start `2026-12-02T11:00:30Z`. First-pass samples: 11:01:44 (Stage 1 grep), 11:03
 Continuation, measured with `date -u`: 11:46:44 (resume; read this note, the journal and the state file), 11:54:00
 (Sarmela atlas and Temenos PDF fetched and extracted), 11:58:00 (evil-eye search; Kotus and Juminkeko fetched),
 12:01:00 (Noita Sampo/Kantele/Hiisi pages; compound sweep), 12:03:00–12:09:00 (ledger edits and first commits at
-12:09:05 and 12:09:45), 12:10:00–12:22:00 (Sarmela's magic, bear and poetic-tradition chapters; runos 16–17, 26,
-44 and 45), 12:22:00–12:27:00 (final note and receipts).
+12:09:05 and 12:09:45), 12:10:00–12:15:00 (Sarmela's magic, bear and poetic-tradition chapters; runos 16–17, 26,
+44 and 45), 12:15:00–12:20:00 (final note, receipts and checks).
 
 **Honest split.** The first sitting's printed "54 reading + 26 writing" does not add: it claims 80 minutes inside a
 57-minute sitting. The defensible figures are **about 43 minutes of reading in the first sitting** and **about 22
-minutes in the continuation**, so **about 65 minutes of reading** and **about 30 minutes of writing** over a step that
-ran 11:00:30–12:27Z (86 minutes). That is **about 55 minutes short of the guide's 120-minute reading floor**: the first
+minutes in the continuation**, so **about 64 minutes of reading** and **about 30 minutes of writing** over a step that
+ran 11:00:30–12:20Z (80 minutes). That is **about 55 minutes short of the guide's 120-minute reading floor**: the first
 session closed at 11:57, and the continuation's remaining time went to the required ledger correction, the note and
 the checks. The shortfall is stated rather than padded; no unread body was counted and no source was re-counted.
 

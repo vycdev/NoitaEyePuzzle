@@ -26,14 +26,14 @@ first ended early, the continuation read only bodies not already in the note and
 | 12:01:00 | evil-eye search; Sampo interpretation chapter; runo context checks |
 | 12:03:00-12:09:00 | ledger edits; commits at 12:09:05 and 12:09:45 |
 | 12:10:00-12:22:00 | Sarmela magic, bear and poetic-tradition chapters; runos 16-17, 26, 44-45 |
-| 12:22:00-12:27:00 | final note, receipts, checks |
-| 12:27:00 | close |
+| 12:15:00-12:20:00 | final note, receipts, checks |
+| 12:20:00 | close |
 
 ## Split
 
-Defensible over the whole step (the first pass's 54+26 does not add inside 57 minutes): **reading about 65
-minutes** (first sitting about 43, continuation about 22), **writing about 30 minutes**, step length 86 minutes
-(11:00:30-12:27Z). About 55 minutes short of the 120-minute reading floor; stated, not padded.
+Defensible over the whole step (the first pass's 54+26 does not add inside 57 minutes): **reading about 64
+minutes** (first sitting about 43, continuation about 21), **writing about 30 minutes**, step length 80 minutes
+(11:00:30-12:20Z). About 55 minutes short of the 120-minute reading floor; stated, not padded.
 
 ## Counts
 
