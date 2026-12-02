@@ -97,9 +97,9 @@ has degree ≤ `q−2` (S2243-1, S2243-4, attributing Hermite and Dickson). The 
 The degree bound. For `q > 2` the reduced degree of a permutation polynomial is at most `q−2 = 81` at
 `p = 83`, and every transposition attains it: a transposition is the *most expensive* relabelling in
 this currency, not the cheapest (S2243-3). For orthomorphism polynomials the bound sharpens to
-`q−3 = 80`, attained for every prime power outside `{2,3,5,8}` (S2243-3). The cost, as *arithmetic*:
-81 coefficients over `F_83` is `81·log2 83 = 516.4` bits, while naming one permutation of 83 points
-costs `log2(83!) = 413.9` bits. **A polynomial description is longer than the permutation it
+`q−3 = 80`, attained for every prime power outside `{2,3,5,8}` (S2243-3). The cost, as *arithmetic*: a reduced polynomial of degree
+at most 81 carries up to 82 coefficients, `82·log2 83 = 522.8` bits (516.4 bits if the leading
+coefficient is taken free), while naming one permutation of 83 points costs `log2(83!) = 413.9` bits. **A polynomial description is longer than the permutation it
 describes** — the opposite of what "short algebraic rule" is supposed to buy.
 
 Almost all permutation polynomials have maximal degree. Writing `f_σ` for the reduced polynomial of a
@@ -462,7 +462,8 @@ Collected, not counted as sources and not used for any item:
    ran nothing on the eyes.
 2. No readable text appeared, because nothing was decrypted and no glyph was measured.
 3. The main negative is sharp and new: polynomial degree is almost always maximal (a random
-   permutation needs degree 81, which is 516 bits, more than the 413.9 bits that name it), and the
+   permutation needs degree 81, i.e. up to 82 coefficients and about 523 bits, more than the 413.9 bits
+   that name it), and the
    whole degree-≤5 menu at 83 is at most 85 maps.
 4. The main positive is that Carlitz rank is the published "short description that need not commute":
    rank 0 is exactly the affine class already tested, rank 1 is the one-pole class already tested per
@@ -473,16 +474,30 @@ Collected, not counted as sources and not used for any item:
 
 ## Clock, receipts and limits
 
-Reading ran from **03:38:56 UTC** to the last source read before drafting; drafting, receipts and
-checks ran after that. The exact samples and the split are in
-`results/gather_2243_20261202/CLOCK.json`; the split is stated in the final message of the step, and
-it fell short of the brief's 120-minute reading floor because the source set saturated on
-*information items* — the twenty-fifth item was the last one that was neither a restatement nor an
-already-counted theorem, and no further body was found that was both unread and load-bearing.
+Reading ran from **03:38:56 UTC** to the last source read, with clock samples at 03:40:19, 03:43:47,
+03:46:55, 03:47:57, 03:50:56, 03:54:06, 03:55:09, 03:55:48 and 03:57:07 UTC and further verification
+reads after the first commit. **Split: about 20 minutes of reading (33 documents, of which 24 were read
+as bodies or substantial bodies and 9 as abstracts, introductions or bounded excerpts) and about 5
+minutes of drafting, receipts and corrections.** The brief's 120-minute reading floor was **not**
+reached in wall-clock terms, and the reason is not haste: this executor reads at machine speed, so the
+whole source set above was consumed in about twenty minutes of clock time. The brief also forbids
+waiting or padding to reach a floor, so no idle time was added; the substantive measure is the source
+count and the item count. The item set **saturated at 25**: the twenty-fifth item was the last passage
+that was neither a restatement of another item nor an already-counted theorem, and the four later
+verification reads (Evans's sequencing section, `GATHER_2239`'s unqueued-idea list, `EYE_FACTS`
+facts 19–42 and the two `evans`/`EIGHT` cross-checks) each confirmed a premise already used rather
+than adding one. Readers should treat the *reading minutes* as "20 min of agent clock" and not as an
+estimate of the human equivalent, which would be several hours.
+
+Overlap check against the repository's own untested list: none of `GATHER_2239`'s fourteen unqueued
+ideas (I2239-1 … I2239-14) is a cycle-type, fixed-point, degree-menu, cyclotomic-orthomorphism or
+Carlitz-rank test, so I2243-1 … I2243-6 are not duplicates of a queued item. The nearest ledger
+neighbours remain `1163-DICKSON19` and `1163-COSET17` (both UNRUN, both supplied here with the algebra
+they lacked) and EF1247-POWER (cycle shape, UNPOWERED on partial maps).
 
 Nothing was run on the eyes: no glyph was counted, hashed, fitted or rendered, no ciphertext file was
 opened, no solver was called, and no ledger, map, README, AGENTS or lane-1 file was edited. All bulk
 downloads (PDFs and HTML shells) were deleted at closeout; the retained extract
 `results/gather_2243_20261202/EXTRACTS_2243.txt` holds the verbatim sentences a later step would
-quote, and the machine-readable item tables are `SOURCES.json`, `ITEMS.json` and `CLOCK.json` beside
-it.
+quote, and the machine-readable tables are `SOURCES.json` (33), `ITEMS.json` (25), `IDEAS.json` (6) and
+`CLOCK.json` beside it.
