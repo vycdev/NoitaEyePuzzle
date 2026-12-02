@@ -30,9 +30,9 @@ Start **2026-12-02T13:05:38Z**. Checkpoints are recorded at each stage below and
 | 13:20 – 13:24 | Stage 3: Swedish, Norwegian, Estonian, German, English house/merchant/mason bodies, primstav, runic calendar | 4 min |
 | 13:24 – 13:32 | Stage 5: Skånberg's dissertation (research history, typology, calendar-staff comparison, Gruddbo test), Pöyhönen, Oja, Vasa catalogue, Sámi drum | 8 min |
 | 13:32 – 13:34 | verification pass: every quotation re-read against its fetched body | 2 min |
-| 13:34 – 13:46 | writing: the note, the receipts, the two ledger folds and the shortlist refresh | 12 min |
+| 13:34 – 13:40 | writing: the note, the receipts, the two ledger folds and the shortlist refresh | 6 min |
 
-Reading **29 minutes**; writing **12 minutes**; total 41 minutes of the 180-minute limit, closing at 13:46Z. The 120-minute
+Reading **29 minutes**; writing **6 minutes**; total 35 minutes of the 180-minute limit, closing at 13:40Z. The 120-minute
 reading floor was **not** reached, and the reason is recorded rather than smoothed over: thirty-one bodies were fetched
 and read in full where short and in their relevant chapters where long (Skånberg 249 pp., Dahl 576 pp., the atlas
 669 pp.), and every quotation was re-verified against its body, but the fetch-and-read loop on this host advances the
