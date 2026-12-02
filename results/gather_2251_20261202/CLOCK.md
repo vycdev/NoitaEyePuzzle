@@ -55,7 +55,8 @@ can be judged instead of duration.
 | S10 | 10:28:58 | old.reddit HTML interstitial ("Welcome to Reddit") |
 
 Session 2 totals: reading **10:05–10:30 = 25 minutes** (about 6 of them interleaved with
-note edits); writing **10:19–10:46 = 27 minutes**. Step totals: reading **57 minutes**,
-writing **41 minutes**, elapsed **74 minutes** (09:32:04 → 10:46). The 120-minute reading
+note edits); writing **10:19–10:30 = 11 minutes** (note edits, `SESSION2.md`, `CLOCK.md`,
+pending rows, checks). Step totals by clock sample: reading **57 minutes**, writing
+**25 minutes**, elapsed **58 minutes** (09:32:04 → 10:30:14, the commit minute). The 120-minute reading
 floor and the 110-minute runner marker were both missed because the served corpus ran out;
 the note says so and names every route, file and section read.

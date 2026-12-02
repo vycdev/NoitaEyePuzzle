@@ -564,11 +564,11 @@ note and receipts, then ran the remaining probes.
 | Stage 7d (Tencent + hubs) | 10:23:46 | Tencent doc page 1 (SVG text), Fandom `ja`/`tr` probes, BWIKI 404 |
 | Stage 7e (misc) | 10:26:32 | Overview HTML export for its link list; codewarrior0 repo tree; `old.reddit.com` interstitial |
 | Reading total | 10:05–10:30 | **25 minutes** in session 2 (about 6 of them interleaved with note edits) |
-| Writing | 10:19–10:46 | note additions, `SESSION2.md`, `CLOCK.md`, pending rows, checks, commits |
+| Writing | 10:19–10:30 | note additions, `SESSION2.md`, `CLOCK.md`, pending rows, checks, commit (10:30:14) |
 
 **The 120-minute reading floor was not met in either session.** Session 1 read 32 minutes
-and session 2 25, for **57 minutes of reading** against about **41 minutes of writing**, in a
-step that ran 09:32:04–10:46 (74 minutes). The material was exhausted rather than
+and session 2 25, for **57 minutes of reading** against about **25 minutes of writing**, in a
+step that ran 09:32:04–10:30:14 (58 minutes). The material was exhausted rather than
 padded: every venue named in the task is either closed by a dated refusal or read, and the
 two large bodies (the 13,777-line document, the 2021 comment set) were read to the limit the
 served HTML allows. The receiver should judge coverage — every file, route and section is
