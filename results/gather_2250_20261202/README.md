@@ -39,6 +39,12 @@ Extraction for the PDFs (pymupdf, already installed in `~/eyeloop/venv`):
 or, for page-marked text, the loop used here (see `notes/gather/GATHER_2250.md`). HTML was stripped of
 script/style tags and tags with a small regex before grepping; no page was printed whole into the conversation.
 
+Extracted text files (`.txt` beside each PDF/HTML), the refusal artefacts (`bauer12.pdf`, `fb_vapriikki.html`,
+`psydesc.html`, `visk13.html`, `yt_museum.html`, `wals22/26.html`, `virittaja38248.html`, the two Leipzig search
+pages) and files fetched but not used (`siivola05`, `intech`, `knight`, `muni04`, `plos_pmc`) are not listed
+individually. The whole ignored directory is 31 MB, kept because every quote in the note is checked against it;
+nothing was deleted because nothing approaches the 1 GiB scratch limit.
+
 ## Refusals and walls (recorded, not bypassed)
 
 | host | response | consequence |
