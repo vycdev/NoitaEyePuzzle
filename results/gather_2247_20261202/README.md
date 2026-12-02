@@ -132,3 +132,39 @@ B(0) + B(1) = q(q-1) + q^2(q-1) = q(q^2-1) = 571,704                            
 binomial hypothesis at 83: gcd(n, 41) = 1 for every 1 <= n <= 40 (41 prime) -> Thm 3.2 applies to all n
 estimate check: m!/m^m * q at m = 2, q = 83 -> 83/2 = 41.5, versus the exact 40 (odd n) and 41 (even n)
 ```
+
+## Fetched in the fourth sitting (08:23–08:47 UTC), ignored, not committed
+
+`generated/gather_2247/` is now about 14 MB in total (still far below the 1 GiB scratch limit; kept because the
+PDFs and their extracted text are the evidence for every arithmetic claim in the note).
+
+| file | source | bytes | sha256 |
+| --- | --- | --- | --- |
+| `bienvenu.pdf`, `bienvenu.txt` | arXiv 2604.25414v1, Bienvenu–Winterhof, *Additive index and Carlitz rank* | 363,732 / 32,631 | `6ab63acd…f77a` / `07e8849e…96c` |
+| `fan_binom2026.pdf`, `fan_binom2026.txt` | arXiv 2609.20354v1, Fan, *A complete classification of permutation binomials of the form X^r(X^{q−1}+a)* | 413,041 / 57,878 (`fan_binom2026_full.txt`) | `09bcfba7…2fd` / `bfcb7f8d…c1a` |
+| `anitha2023.pdf`, `anitha2023.txt` | arXiv 2304.12293v2, Anitha–Vanchinathan, *Construction of permutation polynomials of certain specific cycle structure* | 157,650 / 21,484 | `6ff65518…adf` / `37bb9dc9…032` |
+| `transgrp_chap1.html`, `transgrp_chap1.txt` | GAP transgrp manual, chapter 1 | 11,365 / 8,528 | `a97334f5…9ab` / `052b86c0…ea02` |
+
+Regeneration (no login, no paywall bypass): `curl -sL https://arxiv.org/pdf/2604.25414`,
+`…/2609.20354`, `…/2304.12293v2`, and `https://docs.gap-system.org/pkg/transgrp/htm/CHAP001.htm`; PDF text via
+`python3 -c "import pypdf; …"` (pypdf in `~/eyeloop/venv`; no `pdftotext` on this Mac).
+
+Arithmetic recorded in the note that is **not** published anywhere and is therefore flagged "derived":
+`3,240` (the `e = 1` count of Fan Cor. 1.3 at 83, which the corollary's own e = 1 sentence describes as
+`(1+a)x^r`), `1,600` (already published, Işık thesis / Fan Thm 3.2 lineage), `268,960` (the index-2
+cyclotomic count, derived here from the coset criterion, not cross-checked against any source), `81 × 40`,
+`80 × 82 × 41`, `46,321,636`, `571,704`, `2,624`, `48,016,330`, and the `8.381 %` Finnish double share.
+
+## Fetched in the fourth sitting, continued (08:35–08:52 UTC)
+
+| file | source | bytes | note |
+| --- | --- | --- | --- |
+| `cyc2510.html`, `cyc2510.txt` | arXiv 2510.08760v1, Mondal, *Further investigation on cyclotomic mapping permutation polynomials* | 372,362 / 52,348 | Theorem 3.3 criterion (confirms the coset condition) |
+| `bors_wang.html`, `bors_wang.txt` | arXiv 2103.00664v1, Bors–Wang, *Generalized cyclotomic mappings* | 1,808,596 / 254,639 | Thm 1.1.3 / Prop. 6.1.4 (wreath-product isomorphism) |
+| `wang_survey.pdf`, `wang_survey.txt` | Q. Wang, *Polynomials over finite fields: an index approach* (de Gruyter survey, author PDF) | 332,457 / 73,072 | Cor. 4.9 (`P_ℓ`, `Q_ℓ`), Problem 2 (`N(ℓ,q)` open) |
+| `wang_large.pdf`, `wang_large.txt` | arXiv 1209.3828, Wang, *Cyclotomy and permutation polynomials of large indices* | 261,531 / 49,712 | no count restatement; kept for the index framing |
+| `bors_abs.html` | arXiv abstract page 2103.00664 | 38,840 | abstract only |
+
+Numbers this sitting derived and then had to correct: **268,960 → 134,480** (the `r ↔ r+41` doubling). The
+per-exponent `3,362` is published (Niederreiter–Winterhof Thm 2 as reconstructed from its proof; Wang Cor. 4.9
+explicitly: `ℓ!((q−1)/ℓ)^ℓ`), and `Q_2 = 3,280` is the least-index count, both verified by hand here.

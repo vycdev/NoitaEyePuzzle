@@ -1,29 +1,31 @@
 <!-- Step 2247 rows, lane 1, 2026-12-02. Gathering only: no test was run, nothing was measured or fitted. -->
 
 **Daily summary, 2026-12-02 (step 2247, lane 1).** I read the papers behind the one-variable "short rule" ideas —
-Carlitz rank 2, the Rédei functions, the degree-7 classification and the prime-degree group lists — and found that
-the earlier gathering step already held every primary in full, so the work became checks with hand arithmetic,
-adjacent primaries, the GAP group-library documentation and the lane's Finnish statistics. No readable text
-appeared, because nothing was decrypted or run. The useful numbers are that the rank-2 family at 83 has exactly
-46,321,636 members rather than the 2^31.9 the record had, the Rédei family has exactly 2,624 members in two
-different abelian groups, the "85 maps" of the degree-≤5 menu are really five linear orbits totalling 48,016,330
-permutations, and the permutation binomials of F_83 are exactly 1,600 maps (2^10.64), fifteen bits below rank 2
-and the cheapest untested rung. A 2015 Sabancı thesis quoting the 2009 enumeration and the binomial paper's own
-Theorem 3.2 make the rank-2 and binomial counts published rather than only derived here, while four ledger
-statements are corrected (a rank-2 move fixes at most 4 labels, a Rédei move at 83 can have a 40-cycle, the
-degree row's "6.4 bits" compares polynomial counts with map counts, and the fixed-label census cannot be a
-general short-family filter because `x^42+2x` fixes 42), and separately the rank-≤1 maps already generate the
-whole symmetric group. The next step should run the 1,600-map binomial rung under a declared naming with its own
-freeze, before paying for rank 2.
+Carlitz rank 2, the Rédei functions, the degree-7 classification, the prime-degree group lists — and, because the
+earlier gathering step already held every primary in full, the work became checks with hand arithmetic plus four
+further papers: a 2026 note on additive index against Carlitz rank, a 2026 complete classification of one binomial
+family, a 2023 construction of binomials with a prescribed cycle type, and the GAP transitive-group manual. No
+readable text appeared, because nothing was decrypted or run. The numbers that matter are that the rank-2 family
+at 83 has exactly 46,321,636 members rather than the 2^31.9 the record had, the Rédei family has exactly 2,624
+members in two different abelian groups, the "85 maps" of the degree-≤5 menu are really five linear orbits
+totalling 48,016,330 permutations, the permutation binomials of F_83 are exactly 1,600 maps (2^10.64) and the
+cheapest untested rung, and a 2015 thesis quoting the 2009 enumeration plus the binomial paper's own theorem make
+both counts published rather than only derived here. Five record statements are corrected or re-scoped: a rank-2
+move fixes at most 4 labels, a Rédei move at 83 can have a 40-cycle, the degree row's "6.4 bits" compares
+polynomial counts with map counts, the fixed-label and cycle-type censuses cannot be general short-family filters
+because one binomial fixes 42 labels and another has type 1+41², and the completed binomial classification and the
+new additive-index theorem both go empty at a prime field. The clear next move is to audit and then run the
+1,600-map binomial rung under a declared naming with its own freeze, checking first whether the wider index-2
+cyclotomic family around it is the more honest test.
 
 # Step 2247 — Carlitz rank 2 and the one-variable primaries (gathering)
 
 Reading only; nothing was run, fitted or measured, and no glyph was counted. Full source, information and idea
 tables are in [GATHER_2247](gather/GATHER_2247.md); receipts under `results/gather_2247_20261202/`. Twenty rows
 folded from earlier lanes: the five 2243 rows missing from its pending file (I2243-1…-5) and 2244's accepted
-rows (I2244-1…-12, -15, -16, -18). Struck rows stay out: I2243-9; I2244-13, -14, -17. Nine further rows
-(I2247-1…-9) are this step's own; the fixed-label census is folded into the corrected I2243-1 rather than
-duplicated. None of the twenty-nine was run.
+rows (I2244-1…-12, -15, -16, -18). Struck rows stay out: I2243-9; I2244-13, -14, -17. Ten further rows
+(I2247-1…-10) are this step's own; the fixed-label census is folded into the corrected I2243-1 rather than
+duplicated. None of the thirty was run.
 
 | ID | Hypothesis | Prediction for the published structure | Rough cost | Status |
 | --- | --- | --- | --- | --- |
@@ -56,6 +58,7 @@ duplicated. None of the twenty-nine was run.
 | I2247-7 | **Rank-versus-length budget.** For each certified word of length `L`, a product of `L` rank-≤2 moves has rank ≤ `2L`; the complete-mapping ≥41 dichotomy is vacuous for `L ≥ 21`. | The 25–34-glyph windows cannot be excluded by the rank bound; only closed words of length ≤ 20 can be hit, so claimed rank-2 exclusions must use agreement or fixed points. | 30 min, no naming | unrun |
 | I2247-8 | **Finnish double-letter budget.** Count adjacent equal output letters in any candidate Finnish decode; natural Finnish gives about 86 in 1,027 letters, the eyes give 0. | Every stateless per-letter candidate fails by about 86 doubles; a viable decoder needs a stateful suppression step or a non-Finnish plaintext. | 30 min, no naming | unrun |
 | I2247-9 | **Binomial count audit (precheck).** Enumerate the 1,600 pairs `(n,a)`, check each is a permutation, and check `x^{42}+2x` has type `1^42 41^1`. | Exactly 1,600 should pass, with the 42-fixed example unique; a discrepancy means the count or parity criterion is wrong and the rung is not 2^10.64. | 30 min, no naming | unrun |
+| I2247-10 | **Index-2 cyclotomic audit (the rung's real price).** Enumerate `a_i x^r` on the two square classes with free `a₀,a₁`, check which permute, confirm the published 3,362 per exponent and the derived 134,480 total, and record cycle types. | If those counts are right, the 1,600 binomials are an 84× slice of a family the cyclotomic literature already counts, and both `1^42 41`-like and `1 41²`-like members should appear, so no cycle-type or fixed-point prefilter can exclude it. | 45 min, no naming | unrun |
 
 <!-- Step 2241 rows, lane 1, 2026-12-02. Gathering only: no test was run, nothing was measured or fitted. -->
 

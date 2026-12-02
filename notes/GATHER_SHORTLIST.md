@@ -7,7 +7,9 @@ rank-2 move fixes ≤4 labels, a Rédei move at 83 can have cycles of length up 
 maps in 24-or-fewer cycle types, the degree-≤5 "85 maps" are five linear orbits totalling 48,016,330, and the
 **binomial corner is exactly 1,600 maps, 2^10.64 — the cheapest untested rung**; the rank-2 and binomial counts
 are both published, the first quoted in a 2015 thesis from the 2009 enumeration, the second the binomial paper's
-own Theorem 3.2). Order is plausibility × cheapness; all are unrun, and each carries its prediction in
+own Theorem 3.2; and the fourth sitting adds that the binomial rung is the `a₀−a₁ = 2` slice of the index-2
+cyclotomic maps, 3,362 per exponent by a published count and 134,480 in total as *derived here*, with at least two cycle types — `1^42 41` and `1 41²` —
+so neither a fixed-point nor a cycle-type prefilter can exclude it). Order is plausibility × cheapness; all are unrun, and each carries its prediction in
 [GATHER_2247](gather/GATHER_2247.md#ideas), [GATHER_2244](gather/GATHER_2244.md#ideas) or
 [GATHER_2243](gather/GATHER_2243.md#ideas).
 
@@ -25,23 +27,25 @@ own Theorem 3.2). Order is plausibility × cheapness; all are unrun, and each ca
    naming-free).
 8. **I2244-2** Return-distance ("hit") profile per candidate per-letter move (1–2 h).
 9. **I2244-12** Halo test three to five glyphs past each window border (1–2 h).
-10. **I2244-15** Bit-structure audit: does any partition of the 83 labels survive all eighteen relabellings
+10. **I2247-10** Index-2 cyclotomic audit: confirm the published `P_2 = 3,362` per exponent, the derived
+   134,480 total and the two cycle types, so the binomial rung is priced as the slice it is (45 min,
+   naming-free).
+11. **I2244-15** Bit-structure audit: does any partition of the 83 labels survive all eighteen relabellings
     (1–2 h).
-11. **I2244-9** Scoring-threshold audit (Reeds unicity at 83 labels) against the record's failed screens
+12. **I2244-9** Scoring-threshold audit (Reeds unicity at 83 labels) against the record's failed screens
     (1–2 h).
-12. **I2244-3** Menu-rejection analogue on the 246 aligned pairs (1 h).
-13. **I2243-3** Conjugacy menu test against the 86-shape degree-≤7 list (60 min, naming-free).
-14. **I2244-16** Depth-2 uniqueness arithmetic against the T52 ladder (1 h).
-15. **I2244-7** Polish-sheet shift enumeration and chaining (1–2 h).
-16. **I2243-5** The 44/41 dichotomy as a filter (90 min; I2247-7 shows it can bite rank 1 on the windows but
+13. **I2244-3** Menu-rejection analogue on the 246 aligned pairs (1 h).
+14. **I2243-3** Conjugacy menu test against the 86-shape degree-≤7 list (60 min, naming-free).
+15. **I2244-16** Depth-2 uniqueness arithmetic against the T52 ladder (1 h).
+16. **I2244-7** Polish-sheet shift enumeration and chaining (1–2 h).
+17. **I2243-5** The 44/41 dichotomy as a filter (90 min; I2247-7 shows it can bite rank 1 on the windows but
     not rank 2).
-17. **I2247-7** Rank-versus-length budget: the 25–34-glyph windows are beyond the rank bound (30 min,
+18. **I2247-7** Rank-versus-length budget: the 25–34-glyph windows are beyond the rank bound (30 min,
     naming-free).
-18. **I2247-8** Finnish double-letter budget: about 86 doubles expected in 1,027 letters, 0 observed (30 min).
-19. **I2244-6** Turing odds on equality-partition agreement (2–3 h).
-20. **I2244-1** In-depth divide-and-conquer with the deck side fixed (2–3 h).
-
-Beyond twenty, in rough order: I2247-1 (rank 2 with the corrected 2^25.47 and its own freeze, 3–4 h),
+19. **I2247-8** Finnish double-letter budget: about 86 doubles expected in 1,027 letters, 0 observed (30 min).
+20. **I2244-6** Turing odds on equality-partition agreement (2–3 h).
+Beyond twenty, in rough order: I2244-1 (in-depth divide-and-conquer with the deck side fixed, 2–3 h),
+I2247-1 (rank 2 with the corrected 2^25.47 and its own freeze, 3–4 h),
 I2247-2 (two-deviation, needs a naming), I2247-5 (degree-≤7 priced as maps), I2244-10 (alphabet splitting),
 I2243-2 (`s+t` rank bound), I2243-4 (41-cycle fingerprint), I2244-4 (83-character crib), I2244-18 (framing
 sweep). The 2243 rows not
