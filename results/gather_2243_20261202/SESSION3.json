@@ -1,0 +1,32 @@
+{
+ "sitting": 3,
+ "sources_added": [
+  {"id": "S2243-49", "short": "Shallue, Permutation polynomials of finite fields (thesis, arXiv 1211.6044)", "scope": "selected: 3.1-3.2, Table 3.1, Table A.1"},
+  {"id": "S2243-50", "short": "Ollis, Sequenceable groups and related topics, EJC DS10 v3", "scope": "selected: 1, 3.1-3.5"},
+  {"id": "S2243-51", "short": "Muller, quick proof of Burnside's theorem, arXiv math/0310200", "scope": "body"},
+  {"id": "S2243-52", "short": "Dobson, transitive groups of prime-squared degree, arXiv math/0012192", "scope": "intro: Thm 1.1 and classification remark"},
+  {"id": "S2243-53", "short": "Groups of prime degree and the Bateman-Horn Conjecture, arXiv 2106.00346", "scope": "intro section 1"},
+  {"id": "S2243-54", "short": "On complete mappings and value sets of polynomials (dissertation 2015)", "scope": "excerpt: Thms 1.6, 1.13-1.14, 1.41"},
+  {"id": "S2243-55", "short": "Sakzad-Sadeghi-Panario, cycle structure, arXiv 1011.1539", "scope": "section 2.2 and 3.5"},
+  {"id": "S2243-56", "short": "Fan, degree 7 PPs, arXiv 1812.02080", "scope": "section 1, Cor 11, Thms 6 and 13"},
+  {"id": "S2243-57", "short": "Fan, degree 8 PPs over odd q, arXiv 1905.04202", "scope": "abstract + main theorem"},
+  {"id": "S2243-58", "short": "Gerike-Kyureghyan, invariant cycle structure on lines, DCC 88 (2020)", "scope": "section 1, Thms 1-3"},
+  {"id": "S2243-59", "short": "Kousik-Basnet, orthomorphism polynomials of degree 7, arXiv 2507.10316", "scope": "sections 1-3, Thm 3.1 and non-existence"},
+  {"id": "S2243-60", "short": "Fan, PPs of given index, arXiv 2611.16944", "scope": "abstract"},
+  {"id": "S2243-61", "short": "Bereg et al., Entropy 27 (2025) 1031", "scope": "excerpt: Table 5"}
+ ],
+ "scope_extended_not_counted": ["S2243-8 (Topuzoglu survey: C_M(q) bounds, Theorem 3)", "S2243-12 (Isik-Winterhof: Theorem 1 and its consequences)", "S2243-49 chapter 4.2 read for the orthomorphism side"],
+ "merges": [
+  {"folded": "F2243-11", "into": "F2243-12", "reason": "existence and size of the complete-mapping class are one point"},
+  {"folded": "F2243-17", "into": "F2243-16", "reason": "distance, irregularity and adjacency are all graph/neighbour facts"},
+  {"folded": "F2243-7", "into": "F2243-25", "reason": "linearised => scalar belongs with the other prime-field collapses"},
+  {"folded": "degree-6 closure", "into": "F2243-3", "reason": "extends the degree menu rather than adding a point"},
+  {"folded": "monomial 3+40+40 orbit shape and Redei family", "into": "F2243-6", "reason": "both are cycle-length facts"},
+  {"folded": "28 <= C_M(83) <= 121", "into": "F2243-20", "reason": "rank-extreme bracket"}
+ ],
+ "items_added": ["F2243-26", "F2243-27", "F2243-28"],
+ "ideas_added": ["I2243-12", "I2243-13"],
+ "final_counts": {"sources": 61, "information": 25, "ideas": 13},
+ "corrections": ["the degree-8 paper discarded in sitting 2 on a misread snippet is read in full (S2243-57) and the discard entry corrected in place"],
+ "computations": "none in this sitting; the two q=5, q=7 audits belong to sitting 2"
+}

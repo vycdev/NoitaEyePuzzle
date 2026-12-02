@@ -1,25 +1,31 @@
 # lane 2 pending rows — step 2243 (gathering: short rules for permutations of 83)
 
-Folded by lane 1 into `notes/IDEAS.md`. Do not edit lane-1 files from here. Two sittings; the second
-read fifteen further documents and added the two-variable (Latin-square) axis.
+Folded by lane 1 into `notes/IDEAS.md`. Do not edit lane-1 files from here. Three sittings; the second
+read fifteen further documents and added the two-variable (Latin-square) axis, the third closed the degree
+ladder at degree 8, added the prime-degree group trichotomy, the sequencing negative and the Rédei family,
+and moved the orthomorphism degree floor to `[9, 42]`. Final counts: 61 sources, 25 items, 13 ideas.
 
 ## Two-sentence summary (plain English)
 
 This step read the algebra of permutations of 83 points that have short descriptions — polynomial degree,
-monomials, Dickson/Chebyshev, linearised maps, complete mappings and orthomorphisms, Carlitz rank, and
-finally the two-variable Latin-square reading — with no test run and nothing decrypted, so no readable
-text appeared. The useful result is a nearly closed menu: at 83 no permutation polynomial has degree 2 or
+monomials, Dickson/Chebyshev, linearised maps, complete mappings and orthomorphisms, Carlitz rank, the
+Rédei family and the two-variable Latin-square reading — with no test run and nothing decrypted, so no
+readable text appeared. The useful result is a nearly closed menu: at 83 no permutation polynomial has degree 2 or
 41, every permutation binomial is a two-branch Legendre shape and no binomial of degree ≤ 6 exists, every
 permuting Dickson map fixes one label, the reversed-Dickson and trace families collapse to affine and
-binomial shapes, the affine and one-pole rungs are already excluded per phase, and the only published
-short-description class left standing is a low-bidegree bivariate polynomial, which costs 57 bits for
-nine coefficients against 11,175 bits for naming 27 arbitrary moves.
+binomial shapes, the affine and one-pole rungs are already excluded per phase, a transitive group of degree 83 is one of
+only six groups (four inside the affine class, or `A_83`/`S_83`), every complete mapping of degree ≤ 8 is
+affine while degree 42 has a non-affine example, and the only published short-description class left
+standing is a low-bidegree bivariate polynomial, which costs 57 bits for nine coefficients against 11,175
+bits for naming 27 arbitrary moves.
 
 ## Tier 1 rows (gathering only — no experiment)
 
 | Tier | Idea | Hypothesis / expected observation | Test | Result |
 |---|---|---|---|---|
-| gather | 2243-ALG83 | Permutations of `F_83` with short algebraic descriptions (degree, monomial, linearised, Dickson, complete mapping, Carlitz rank, local permutation polynomial) have forced cycle types, fixed-point counts, cycle-length bounds and commutation behaviour; these decide which "simple rule" stories survive the record's noncommutation facts. | Reading only: 48 source rows, 25 information items, 11 unrun ideas, two five-line arithmetic audits of a published claim at `q = 5, 7`. No solver, no glyph count, no fit. | READING COMPLETE: no test; rank 0/1 are already the record's AFFINE17/PROJECTIVE13; the only surviving class is low-bidegree LPP; a complete mapping of `F_83` is either ≥44-points affine or has rank ≥41. [Report](../gather/GATHER_2243.md) |
+| gather | 2243-ALG83 | Permutations of `F_83` with short algebraic descriptions (degree, monomial, linearised, Dickson, complete mapping, Carlitz rank, local permutation polynomial) have forced cycle types, fixed-point counts, cycle-length bounds and commutation behaviour; these decide which "simple rule" stories survive the record's noncommutation facts. | Reading only: 48 source rows, 25 information items, 11 unrun ideas, two five-line arithmetic audits of a published claim at `q = 5, 7`. No solver, no glyph count, no fit. | READING COMPLETE: no test; rank 0/1 are already the record's AFFINE17/PROJECTIVE13; the only surviving class is low-bidegree LPP; a complete mapping of `F_83` is either ≥44-points affine or has rank ≥41, and its polynomial degree is either affine or ≥9. |
+| 1 | 2243-GROUPAUDIT | The eighteen certified relabellings are explicit maps of 83 labels, so the group they generate is computable exactly. By the trichotomy for transitive groups of prime degree it can only be intransitive, one of `C_83`, `C_83⋊C_2`, `C_83⋊C_41`, `C_83⋊C_82`, or `A_83`/`S_83`. | Schreier–Sims on the certified maps; report orbit partition, group order, solvability, and whether the group reproduces the 44·41 failed-square structure. | UNRUN (proposed, 60–90 min, no naming) — the cheapest decisive test this corner produces |
+| 1 | 2243-MONOPART | A monomial (`x^d`) rule forces the three labels `{0,1,−1}` to be fixed by every move and the other 80 to split into two 40-blocks (elements of order 41 and of order 82). Search all 91,881 triples of common fixed labels, then ask whether the 80-part splits into two 40-blocks every map respects. | Finite exact check over the certified partial maps. | UNRUN (proposed, 45–75 min, no solver) — a null result kills every monomial rule and the whole Legendre-binomial corner |
 | 1 | 2243-FIXCENSUS | A naming-free census of the labels fixed by *all* certified relabellings separates the algebraic families: monomials force 3 (`{0,±1}`), every permuting Dickson map forces 1 (`{0}`), zero-constant-term polynomials at least 1, translations 0, random ≈0. | Intersection of fixed-label sets over all eighteen window relabellings, on the labels where each map is defined; per-word counts over `NONABELIAN1058` and `COMMTRIM1761` as a secondary. | UNRUN (proposed, 60–90 min) — the cheapest test that can still kill the last single-variable family |
 | 1 | 2243-RANK2 | Carlitz rank 2 is the first untested rung after AFFINE17 (rank 0) and PROJECTIVE13 (rank ≤1); it contains 6,806 explicit full 83-cycles at a prime field. | Same 4/4 exact-gate preflight, then one Eye call under its own freeze. | UNRUN (proposed, 3–4 h) |
 | 1 | 2243-ORTHOGRAPH | `ω(Orth(Z_83)) = 81` exactly and the only complete set in `P(Z_83)` is the 81 scalars; a second complete set is Evans's open Problem 5 and would give a non-Desarguesian projective plane of order 83. Any "letters index pairwise-orthogonal moves" design therefore lands on the abelian family unless it realises that open object. | Reading plus the level-completeness audit at `q = 5` (3,125 functions → 5 solutions, all affine) and `q = 7` (823,543 → 7, all affine). | READING COMPLETE: the published "non-linear level-(p−2) complete PP" claim is false at `q = 5, 7` as literally stated |
