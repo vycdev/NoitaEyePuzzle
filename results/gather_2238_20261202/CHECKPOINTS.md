@@ -168,3 +168,12 @@ and the 2017 founding release (S2238-54). One new information row (F2238-43: fou
 postmortem talk returned only bodies already in the note; no new caption body was found. Reading span of this
 sitting ~6 minutes wall clock, ~5 reading. Whole step 00:54:22 → 02:40 ≈ **106 minutes**, 90–95 reading; floor short by ~14, with no captioned
 maker body left unfetched.
+
+Seventh sitting, 02:41–02:45 by `date -u` (the continuation close-out): re-read the note to avoid repeating a
+source; verified that the step 2233/2234 pending rows were already folded and the 2235 shortlist struck-rows
+note was in place; found and repaired a remaining table defect — the sixth sitting's edit had glued the tail of
+the F2238-35 row onto the end of F2238-43, so that row carried a second, duplicate body. No information row was
+added or removed and the count stays 43 (36 new). Reading span of this sitting ~4 minutes wall clock, no source
+reading. Whole step: 00:54:22 → 02:45 ≈ **110 minutes**, 95–100 reading; the continuation capped the run at 110
+minutes since 00:54, so the original 120-minute floor is ten minutes short, with no captioned maker body left
+unfetched.

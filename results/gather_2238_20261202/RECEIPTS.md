@@ -245,3 +245,12 @@ track was fetched in this sitting; scratch under `generated/gather2238/` was del
 No audio, ASR, login, paywall, Eye input or measurement.
 
 Count moved 42 → 43 information items (36 new); no idea was added or changed.
+
+## Close-out (seventh sitting, 02:41–02:45 UTC)
+
+The continuation re-read the note instead of re-fetching sources, verified the pending-row fold and the
+struck-row shortlist note, and repaired the F2238-43 row, whose cell still carried the duplicated tail of the
+F2238-35 row from an earlier edit. No source was fetched and no count changed: 54 sources, 43 information
+items (36 new), 17 ideas. Whole-step wall clock 00:54:22 → 02:45 ≈ 110 minutes (95–100 reading), capped by the
+continuation at 110 minutes since 00:54; the original 120-minute floor is ten minutes short. No audio, ASR,
+login, paywall, Eye input or measurement.

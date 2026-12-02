@@ -4,7 +4,7 @@ Twenty-four untested ideas from the gathering notes, ranked by a judgment of pla
 
 ## Addendum after step 2238 (December 2, 2026)
 
-**New in this refresh — step 2238 (lane 1, the makers' spoken record).** Thirteen proposals from
+**New in this refresh — step 2238 (lane 1, the makers' spoken record).** Seventeen proposals from
 [GATHER_2238](gather/GATHER_2238.md#ideas) after the continuation added Purho's GDC 2019 Noita talk, Teikari's
 2022 and 2023 Baba Is You talks and his free GDC 2020 deck, and the fourth sitting the full seven-minute eye
 Q&A and Purho's 2020 fireside chat; none is a glyph check, and the strongest is a
@@ -67,6 +67,21 @@ first two make a claim about the panels themselves:
 - [I2238-14](gather/GATHER_2238.md#ideas) **World-hiding or bespoke room?** The open world was kept partly to
   "allow us a lot of space to hide things", so the panels should sit in generated biome cells like the other
   secret objects rather than in a hand-placed room type. About 2 hours of index work.
+
+**Fifth–sixth-sitting addendum.** The 2013 Swapper record and the studio's own marketing copy gave three more
+proposals; they rest on written maker material, not on talk captions:
+
+- [I2238-15](gather/GATHER_2238.md#ideas) **Time the explanations.** Harjola delayed a design postmortem so it
+  would not colour first experiences and confirmed a story existed without saying what it was, so an eye
+  explanation should arrive only after the makers judge discovery complete. About 1.5 hours of index work over
+  material already read; a dated maker explanation before any community reading would refute it.
+- [I2238-16](gather/GATHER_2238.md#ideas) **No external key table.** Non-disclosure treated as a genre property
+  predicts that every route to the meaning is inside the build and no maker-side document names the panels'
+  content; a surviving note or art caption describing it would refute the reading. About 1 hour, index work.
+- [I2238-17](gather/GATHER_2238.md#ideas) **No in-game gloss.** The studio chose no explanatory text at the end
+  of The Swapper, so a solved panel set should have no in-game legend to check against, only readable recovered
+  text plus exact re-encryption; a found legend or a cutscene that prints the meaning would refute it. About
+  1 hour, index work.
 
 No item in this refresh displaces the ranked twenty, and none is a glyph check under 90 minutes.
 

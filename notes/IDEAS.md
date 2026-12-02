@@ -1,5 +1,18 @@
 <!-- Step 2238 rows, lane 1, 2026-12-02. Gathering only: no test was run, nothing was measured or fitted. -->
 
+**Daily summary, 2026-12-02 (step 2238, lane 1).** I read every captioned maker talk, conference session,
+stream and spoken interview I could find, 2009 to 2026, asking what Noita's three makers say out loud about
+designing, hiding, hinting at and confirming secrets. No talk anywhere names the eyes, a glyph alphabet, a
+cipher or a date by which the panels were meant to be found; the closest line is the already-known December 2019
+remark about "one thing that I don't think even has been discovered yet". What the talks do show is a consistent
+habit: the makers hide a feature, decline to show boundaries or endings "just to keep some secrets", and expect
+players to find the way in, as Teikari says the hidden Baba Is You editor was found by modders and documented by
+players. The sharpest moment is the full seven minutes around the one eye confirmation, where Teikari says a
+colleague told him not to discuss the Cauldron and then volunteers that he "dares" confirm the eye decorations
+contain a message. No readable text appeared and nothing was tested; the next cheap move is to look for a
+visible entry and a community-written procedure at the panels, which is what the makers' own design statements
+predict.
+
 # Step 2238 — what the makers say out loud: designing, hiding and hinting secrets
 
 I read the makers' spoken record — the December 2019 Aalto panel in full, the September 2018 Fantastic Arcade
@@ -37,7 +50,7 @@ declining twice to describe "very well hidden" changes and "end game hidden stuf
 previous earliest instance. Three dated negatives close the rest: the third co-founder's only captioned talks
 never mention the game's hidden content, and neither Harjola's 2013 Finnish panel nor Teikari's 2026 variants
 talk uses any secrecy vocabulary. No talk still names the eyes, a glyph alphabet, a cipher or a date.
-A fifth and final sitting went back to before Noita existed, because the Harjola line had ended in negatives for
+The fifth, sixth and seventh sittings went back to before Noita existed, because the Harjola line had ended in negatives for
 want of a captioned design talk, and the studio's written record supplies what the talks did not. In 2013 the
 writer of The Swapper published a development diary on Facepalm Games' own page whose brief was to describe the
 work "without actually giving any of it away (and it's very much that sort of game, you know)", and when he later
