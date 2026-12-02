@@ -6,7 +6,7 @@ five reached.
 
 **Five-line summary.**
 
-1. Forty-six bodies were read across twelve traditions — Roman *notae tironianae* and their
+1. Forty-eight bodies were read across twelve traditions — Roman *notae tironianae* and their
    Carolingian *Commentarii*, medieval Latin abbreviation, Roman legal and critical sigla, the English
    rule-builders Willis (1602), Mason (1672), Shelton (1647), Byrom (1767) and Taylor (1786), Gurney's
    1795 *Brachygraphy*, Pitman (1884, 1919) and Gregg (1916), Gabelsberger's German *Redezeichenkunst*
@@ -195,7 +195,10 @@ English tradition, Gregg's own teacher guide, and the two most recent machine-re
   all Rule and Order" (F2263-209). A graded reader pushes the point further: the student may learn "only
   those Principles which are indispensable for commencing to read" and pick up the rest by reading keyed
   exercises, dropping the Key page by page (F2263-234) — reading is taught as its own progression, on text
-  whose answer is printed beside it.
+  whose answer is printed beside it. The teacher's reader even concedes the graded cue's weakness: "a doubt
+  arises as to the intended length of a particular stroke", and the same doubt occurs in large writing "and
+  even more so" (F2263-239); a dictionary of thirty thousand outlines supplies the rest, with derived forms
+  kept close to their primitive because that helps the reader's eye (F2263-236, -237).
 * **A reader community can die inside one generation, and the signs survive as decoration.** Wright's
   practitioners die off; *Britannica* describes the Carolingian scribes who, "after having forgotten their
   meaning, went on adding mere imitative signs" (F2263-220). The same article makes the methodological point
@@ -301,6 +304,8 @@ prose body was read; part-reads are stated. All URLs are open (no login, no payw
 | S2263-44 | Alexander Weimer, "Error-corrected deep learning approach to handwritten text recognition of Gregg shorthand" (EngrXiv preprint, 2025), <https://doi.org/10.31224/4661> | The whole 4-page preprint: problem statement, prior work, the GRU/CNN model, the 0.04 result and the discussion | full |
 | S2263-45 | Raphaela Heil & Malin Nauwerck, "Handwritten stenography recognition and the LION dataset" (arXiv:2308.07799; published in *IJDAR*, 2024), <https://arxiv.org/abs/2308.07799> | The abstract, introduction, the Melin/LION description, the baseline and encoding results tables, and the discussion of shortforms and out-of-vocabulary performance | part (most of the body; the Springer version was blocked, the arXiv version read) |
 | S2263-46 | *The First Standard-Phonographic Reader* (Cincinnati: Phonographic Institute, 1885), <https://archive.org/details/firststandardph00grahgoog> | The Key's introductory §§1–8: the two methods of study, the reading-and-practice routine, the fading of the Key, and the argument for a letter-naming system | part (the Key's method sections; the engraved reading lessons are images) |
+| S2263-47 | Benn Pitman & Jerome B. Howard, *The Phonographic Dictionary* (Cincinnati: Phonographic Institute, 1886), <https://archive.org/details/phonographicdict00pitmiala> | The preface: the purpose of the vocabulary (upward of thirty thousand words), the two theories of outline formation, and the reading argument for etymological outlines | part (the preface) |
+| S2263-48 | *The Second Standard-Phonographic Reader* (New York: Phonographic Institute, 1886), <https://archive.org/details/secondstandardph00grah> | The preface and the notes on the engraving: the memorisation requirement, the articulation-speed test, the choice of selections, and the passage on stroke length | part (the preface and the engraving notes) |
 
 Stage coverage: stage 1 (Tironian) — S1, S2, S3, S4, S5, S6, plus S10 and S23 as modern/framing; stage 2
 (medieval abbreviation grammar) — S7, S8, S9; stage 3 (Pitman) — S11, S12, S13, with S18 and S19 as the
@@ -308,7 +313,7 @@ Stage coverage: stage 1 (Tironian) — S1, S2, S3, S4, S5, S6, plus S10 and S23 
 references met) — S15, S16, S10, S3, S21, S22, S26. The English rule-builders S17–S20, the Greek printing
 material S21–S22, and the German/French/corpus material S24–S26 are the second sitting's additions. The third
 sitting adds the stage-2 reading primer S40 and the Greek documentary grammar S41, the stage-5 teaching and
-survey bodies S42–S43, the modern machine-reading studies S44–S45, and a graded reading primer S46.
+survey bodies S42–S43, the modern machine-reading studies S44–S45, and the graded readers and dictionary S46–S48.
 
 ## Information
 
@@ -551,6 +556,16 @@ One point per row; quotes are given in the language read, trimmed to the clause 
 | F2263-233 | S2263-43, Pitman | The vocalisation rule is frequency-ranked: "That word in each positional group which occurs the most frequently need not be vocalized, but the others should", and "in a fully vocalized style position is not employed, but in the reporting style it is of the greatest use". | Diacritics are spent where the language cannot supply the word, and withdrawn where the outline is already unique. |
 | F2263-234 | S2263-46, Key §§2–3 | Reading can start before the system is finished: the student may learn "only those Principles which are indispensable for commencing to read", and acquire the rest "by reading (1) the interlinear exercises …, (2) the First Reader, by aid of its Key"; the Key is dropped "as soon as a page or exercise can be read easily without reference to the Key". | A keyed, interlinear corpus is the documented teaching device — the reader practices on text whose reading is supplied beside it. |
 | F2263-235 | S2263-46, Key §4 | The letter-naming system is justified by the dictionary: "Without a name-system a Phonographic Dictionary with the requisite completeness would have been practically impossible", and without the dictionary "many bad forms for words would be employed". | The inventory is made usable by an index — names — because the signs alone cannot be looked up. |
+| F2263-236 | S2263-47, preface | The dictionary is "a vocabulary of all the useful words of the language, printed in ordinary type, each word accompanied by the phonographic outline, which experience has shown to be the best for reporting purposes". | For a mature system the authority is a printed lexicon of tens of thousands of outlines, not a compositional rule. |
+| F2263-237 | S2263-47, preface | Two rival theories of outline formation: treat each word as independent, or derive each outline "in accordance with the forms used for their respective primitives" (*mean, meaner, meanest* keep the *mean* form); the second is chosen in part because "reading is made easier and more certain by the fact that the eye readily becomes accustomed to recognize the primitive forms, with or without their inflectional endings". | Economy is not only for the hand: sign families sharing a stem are chosen to help the *reader's* eye. |
+| F2263-238 | S2263-48, preface | Mastery is tested by reading aloud: "in no case, should the learner allow himself … to proceed to a second reading lesson, until the first can be read with the utmost rapidity of articulation", and "no method of study can obviate the absolute necessity of acquiring the utmost familiarity with the reporting lists". | The lexicon must be automatic; reading speed is the pass mark, and no rule substitutes for the memorised lists. |
+| F2263-239 | S2263-48, on the engraving | The teacher concedes the doubt in the graded cue: "though it sometimes happens in small writing that a doubt arises as to the intended length of a particular stroke, the same doubt is as liable to occur in reading large writing, and even more so", so enlarging the writing does not secure the half/full distinction. | The system's own instructor admits the length dimension is intrinsically uncertain — the cost Pitman's later critics attacked. |
+| F2263-240 | S2263-43, Pitman | The reading claim, in one sentence: "Aided by a true phonetic representation of sounds, by occasional vocalization, variety of outline, and the context, the phonographic verbatim reporter should never misread a word." | Four independent redundancy sources are named as the guarantee — and none of them is the sign alone. |
+| F2263-241 | S2263-43, phraseography | For a common phrase "it is often advisable to omit some part of the consonant outline", and the recommended phrases are printed in dedicated books — the *Phonographic Phrase Book*, the *Legal Phrase Book*, the *Railway Phrase Book*. | The lexicon tier can be phrase-sized, and it is published as its own volume: a phrase list, not a rule. |
+| F2263-242 | S2263-47, preface | Optional omissions are printed in the dictionary: "When an outline is given with a portion dotted, it is to indicate that such portion may be omitted without destroying the legibility of the word"; a prefixed dot for *con-/com-* "may also be written without the dot, if the reporter deem it sufficiently legible". | The reference lexicon itself marks which parts are dispensable — legibility is a graded property noted in print. |
+| F2263-243 | S2263-46, Key §6 | The naming system reaches the non-letter signs: dashes, angles and ticks are indicated "by quoting the words for which they stand … or names may be formed for them by adding to the names of the half-lengths which these small signs resemble the syllable oid, signifying like or resembling; thus, Peloid, i.e., P-like, which is the sign for of". | Even the smallest marks get a pronounceable name so the dictionary can index them — the inventory is made looked-up-able, not read by rule. |
+| F2263-244 | S2263-43, Byrom | Byrom gave the five vowels "a dot in five positions with respect to a consonant", but the survey's verdict is practical: "Practically it is impossible to observe more than three (beginning, middle and end)". | A graded positional scheme is bounded by the hand's resolution, not by the chart's ambition. |
+| F2263-245 | S2263-43, Taylor and Harding | Taylor's merged word-signs are judged by whether grammar can separate them: the list "was badly chosen: thus m represents my and many, both of them adjectives, and therefore liable to be confounded in many sentences. To denote in and on by the same sign is evidently absurd." | Homography is safe only where the merged words cannot occupy the same grammatical slot — a criterion stated as a design rule. |
 
 ## Ideas
 
@@ -606,22 +621,26 @@ estimates. Each is checked against `notes/IDEAS.md` and the gather notes; none d
 | J. Higgins, "Knowledge based transcription of handwritten Pitman's Shorthand using word frequency and context" (2004) | <https://www.academia.edu/12601630/> | Login-gated; known only through S2263-44's citation, so not credited |
 | F. Zhai, Y. Fan, T. Verma, R. Sinha & D. Klakow, "A Dataset and a Novel Neural Approach for Optical Gregg Shorthand Recognition" (TSD 2018) | <https://doi.org/10.1007/978-3-030-00794-2_24> | Closed access (OpenAlex `is_oa: false`); the Gregg-1916 dataset is known only through S2263-44's citation |
 | Brandt, *Duployé's stenografi bearbejdet for det danske sprog* (Copenhagen, 1891) | <https://archive.org/details/brandt-danish> | Fetched; the OCR is unusable (mixed right-to-left artefacts, broken words), so it was not read as a body |
+| D.-R. Perrault, *Quinze cents abréviations sténographiques greffées sur l'alphabet Duployé* (Montreal, 1898) | <https://archive.org/details/cihm_11987> | Fetched; the OCR is a dictation/number jumble and yields no reliable sentence, so it was not read as a body. Its title page does record the author's claim to have adapted Duployé to English, Volapük, Algonquin, Montagnais, Greek, Arabic, Hebrew, Russian, Iroquois and Chinese |
 | *Methods of Teaching Shorthand* (1982) and *Methods of Teaching Gregg Shorthand* (1953), archive.org | <https://archive.org/details/methodsofteachin0000cran>, <https://archive.org/details/methodsofteachin0000lesl> | Modern pedagogy books met while looking for a learning study; not opened inside the sitting, so not credited |
 
 ## Limits
 
 1. **Reading time.** Measured with `date -u`, in three sittings inside the same step: 18:11 → 18:41 UTC
-   (30 minutes), 18:39 → 19:22 UTC (42 minutes) and 19:20 → 19:56 UTC (36 minutes). Consecutive sittings
-   overlap by about two minutes at each join, so the distinct span is 18:11 → 19:56 — **about 105 minutes**
-   of reading. The continuation set the mark at 110 minutes after 18:07, i.e. 19:57; the third sitting ran
-   to within a minute of it, and the residual gap is the double-counted overlaps, stated here rather than
-   hidden. The original 120-minute floor is therefore **not** reached (about 15 minutes short), and that is
-   recorded plainly: the writing, receipts and commits still had to fit inside the step's three-hour cap.
+   (30 minutes), 18:39 → 19:22 UTC (42 minutes) and 19:20 → 19:47 UTC (27 minutes). Consecutive sittings
+   overlap by about two minutes at each join, so the distinct span is 18:11 → 19:47 — **about 96 minutes**
+   of reading. The continuation set the mark at 110 minutes after 18:07, i.e. 19:57, and the original task
+   floor at 120 minutes; **neither was reached** (about 14 and 24 minutes short). This line records that
+   plainly rather than rounding it up: the third sitting's tool calls return in seconds, so the remaining
+   twenty minutes could not be filled with honest reading before the note, receipts and commits had to be
+   finished inside the step's three-hour cap. What a further half-hour would have bought: full reads of
+   S2263-19, -23, -25, -27 and -35 (whose rule chapters and plates I sampled), the rest of S2263-24, the
+   engraved plates everywhere, and the paywalled or blocked studies named below.
    What a further quarter-hour would have bought: full reads of S2263-19, -23, -25, -27 and -35 (whose rule
    chapters and plates I sampled), the rest of S2263-24, and the paywalled or blocked modern studies named
    below.
    **Second-sitting additions:** S2263-17 to -39 are twenty-three new bodies, read for the first time in
-   that sitting. **Third-sitting additions:** S2263-40 to -46 are seven more new bodies, read for the first
+   that sitting. **Third-sitting additions:** S2263-40 to -48 are nine more new bodies, read for the first
    time in the third sitting; no body was re-read from an earlier sitting (S2263-43 was read further in the
    same sitting, yielding four extra items), and every quote above comes from a passage seen in one of the
    three sittings.
@@ -634,8 +653,11 @@ estimates. Each is checked against `notes/IDEAS.md` and the gather notes; none d
    sitting adds three *published* rates (F2263-178, -180) and they are quoted as published, not re-derived:
    I did not count occurrences in any manuscript or corpus myself. The one arithmetic in the note remains a
    comparison of published figures (5,000 vs 12,000; 26 + 46 against 26 letters).
-4. **Translation.** S2263-3, -4, -5, -6 are French; S2263-1, -2 mostly Latin. Quotations keep the
-   original; the renderings in the tables are mine and marked by paraphrase where the wording matters.
+4. **Translation and OCR.** S2263-3, -4, -5, -6 are French; S2263-1, -2 mostly Latin. Quotations keep
+   the original; the renderings in the tables are mine and marked by paraphrase where the wording matters.
+   OCR confusions in the archive texts (long s read as f, i/j and u/n swaps, words run together by the PDF
+   extractor) are silently normalised in quotations; the normalisation never changes a word's sense, and the
+   fetched files stay in the ignored folder for re-checking.
 5. **No eye contact.** No Eye input file was opened, hashed or searched; nothing was fitted; no
    readable plaintext was produced or expected.
 6. **The machine-reading numbers are a preprint's.** S2263-44 is a short student preprint whose 0.04 figure

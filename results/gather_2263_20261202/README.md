@@ -1,7 +1,7 @@
 # Receipts — GATHER_2263 (shorthand and abbreviation inventories)
 
 Read-only gathering, 2026-12-02, in three sittings inside the same step: 18:11–18:41 UTC (first sitting),
-18:39–19:22 UTC (second sitting, reading; the write-up followed) and 19:20–19:57 UTC (third sitting). No test,
+18:39–19:22 UTC (second sitting, reading; the write-up followed) and 19:20–19:47 UTC (third sitting). No test,
 script, score or fit was run; no Eye input file was opened. Fetched bodies are kept only under
 `generated/gather_2263/` (ignored) and are not committed; the file list below is enough to re-fetch.
 
@@ -71,6 +71,8 @@ extracted text files sit beside the PDFs in the ignored folder.
 | S2263-44 Weimer 2025, Gregg HTR preprint (EngrXiv) | https://engrxiv.org/preprint/download/4661/11092/6656 (DOI 10.31224/4661) | 19:22 | 200 | 729,363 | gregg_dl.pdf, gregg_dl.txt |
 | S2263-45 Heil & Nauwerck 2024, "Handwritten stenography recognition and the LION dataset" | https://arxiv.org/pdf/2308.07799 | 19:26 | 200 | 3,971,964 | lion2024.pdf, lion2024.txt |
 | S2263-46 *The First Standard-Phonographic Reader* (1885) | https://archive.org/download/firststandardph00grahgoog/firststandardph00grahgoog_djvu.txt | 19:37 | 200 | 278,989 | phonreader.txt |
+| S2263-47 Pitman & Howard, *The Phonographic Dictionary* (1886) | https://archive.org/download/phonographicdict00pitmiala/phonographicdict00pitmiala_djvu.txt | 19:39 | 200 | 589,730 | pitmandict.txt |
+| S2263-48 *The Second Standard-Phonographic Reader* (1886) | https://archive.org/download/secondstandardph00grah/secondstandardph00grah_djvu.txt | 19:41 | 200 | 456,482 | phonreader2.txt |
 
 S2263-43 was fetched as HTML from Wikisource and converted locally with a short Python regex pass (script
 kept in the shell history only; the conversion is not part of any experiment). S2263-44's journal page had no
@@ -109,4 +111,4 @@ direct PDF link in the HTML; the galley download URL was read from the page's ow
 Kept (ignored, `generated/gather_2263/`): the fetched bodies listed above, their extracted text, and three
 small API/metadata JSON files. Total about 26 MB — far below the 1 GiB scratch allowance, so nothing was
 deleted. Nothing from this folder is committed; the note carries the quotes and the links. The third sitting
-adds about 5.3 MB (six bodies plus two text extractions); the discarded Danish file is 27 KB.
+adds about 6.6 MB (nine bodies plus two text extractions); the discarded Danish file is 27 KB.

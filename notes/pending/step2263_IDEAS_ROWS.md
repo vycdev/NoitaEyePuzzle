@@ -5,7 +5,7 @@ with `date -u`, about 105 distinct minutes after the small overlaps are removed;
 was not reached and `notes/gather/GATHER_2263.md` says so plainly). Nothing was
 run: no test, script, score, simulation, fit, family narrowing or key, and no Eye input file was opened.
 
-**Two-sentence summary for the ledger.** I read forty-six bodies across twelve abbreviation traditions —
+**Two-sentence summary for the ledger.** I read forty-eight bodies across twelve abbreviation traditions —
 Roman *notae tironianae* (Schmitz, Kopp, Chatelain, Muzerelle, Viaut, Humphrey), the medieval grammar
 (Cappelli, Lindsay, Thompson, Isidore, Schiaparelli, Honkapohja), the English rule-builders (Willis 1602,
 Mason 1672, Shelton 1647, Byrom 1767, Taylor 1786, Gurney 1795) and the modern systems (Pitman 1884/1919,
@@ -28,7 +28,7 @@ the single best next agent-only task is to audit the one documented case of an u
 instantiated on a memorised text (the Carolingian Psalter in Tironian notes) against the record's declared
 facts.
 
-The full source, information and idea tables are in `notes/gather/GATHER_2263.md` (46 sources, 235
+The full source, information and idea tables are in `notes/gather/GATHER_2263.md` (48 sources, 245
 information items, 27 ideas). Lane 1 owns `notes/IDEAS.md`; the rows below are the ideas only.
 
 | # | Idea | Hypothesis (one line) | Prediction about the published glyphs | Test | Result |
