@@ -31,6 +31,7 @@ carry liner notes; and no Finnish review or interview glosses the art.
 | T2268-7 | When was the vol. 3 cover public before the first reading? | **2022-03-17**, six days before the 2022-03-23 post and fourteen before release | 6 days; 14 days |
 | T2268-8 | Do the standing credits say the covers descend from Teikari's art? | **NO**: the credit blocks name Teikari/Harjola for vol. 1 and Hyötyläinen alone for vols. 2–3; "based on artwork by Arvi Teikari" appears in the 2022 announcement/upload copy only | 3 credit blocks, 3 announcement surfaces |
 | T2268-9 | Did the band answer the 2026 making-of questions, including the eyes-puzzle one? | **NOT YET**: 20 questions, 0 band answers, final part unpublished on 2026-12-02; one viewer reply under the eyes question | 1 thread; 0 maker replies |
+| T2268-10 | Does the band call the cover artist a graphic artist? | **YES, once**: a 2021 reply under the first documentary says the videos are filmed and edited by "our wonderful bassplayer Riku Hyötyläinen — he is also a professional graphic artist"; no reply mentions the covers | 9 band replies read; 1 names his profession |
 
 ## Ideas from step 2268 (nine, none run)
 

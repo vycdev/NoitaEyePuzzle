@@ -165,6 +165,7 @@ until about 22:36; note, receipts, ledger, checks and commit from 22:36.
 | F2268-23 | Kaaoszine: "From Grotto on helsinkiläinen psykerock -yhtye, joka on julkaissut uuden singlen 'The Unfolded Eye'." |
 | F2268-24 | MusicBrainz: packaging absent on all three; vol. 2 cover-art count 0; relations 0 |
 | F2268-25 | AMA keyword counts: album 0, cover art 0, soundtrack 1 (a fan's *Baba Is You* remark) |
+| F2268-27 | band reply to @treese_ (5 years before 2026): "These videos are edited and mostly filmed by our wonderful bassplayer Riku Hyötyläinen. He is also a professional graphic artist."; "We don't know the other artists / groups auditioned. You can try to ask Nolla games for that info." |
 
 ## Checkpoints and counts (second sitting)
 
@@ -176,9 +177,10 @@ until about 22:36; note, receipts, ledger, checks and commit from 22:36.
 | 22:13–22:22 | the blocked databases, the Fandom page, the band's video credits |
 | 22:24–22:33 | the AMA, the press checks, the trailers, the refusal routes |
 | 22:33–22:36 | the comment replies, the preview comments, the last refusals |
+| 22:48–22:52 | the band's own replies under the two documentaries (nine, one substantive) |
 | 22:45–23:0x | note, receipts, ledger, shortlist, budget check, research map, commit |
 
-**Counts.** Note totals after both sittings: 46 source rows (39 new bodies, 6 credited re-reads, 1 fork screen), 24
+**Counts.** Note totals after both sittings: 46 source rows (39 new bodies, 6 credited re-reads, 1 fork screen), 25
 information items, 9 unrun ideas; 16 dated refusals and blocked routes; 0 tests, 0 scripts, 0 fits, 0 glyphs counted
 or compared, 0 cover images opened.
 

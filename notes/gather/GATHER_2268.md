@@ -11,7 +11,7 @@ Downloads and fetched pages under ignored `generated/gather_2268/`; compact rece
 [`results/gather_2268_20261202/`](../../results/gather_2268_20261202/). Reading and writing minutes are reported
 separately in the receipts file at close-out.
 
-**Counts:** 46 source rows (39 new bodies, 6 credited re-reads, 1 fork screen), 24 information items, 9 unrun ideas.
+**Counts:** 46 source rows (39 new bodies, 6 credited re-reads, 1 fork screen), 25 information items, 9 unrun ideas.
 The second sitting added 20 of the source rows, 8 items and 4 ideas.
 
 ## Answer in short (five lines)
@@ -225,8 +225,8 @@ credits. Nothing anywhere says who chose the ring's text or drew the volume stro
 | S2268-26 ▲ | r/noita, ["The Noita Official Soundtrack vol. 2 album art is flipped"](https://www.reddit.com/r/noita/comments/1gpuxjc/the_noita_official_soundtrack_vol_2_album_art_is/), posted 2024-11-12, read through the Wayback capture `20250217004129` | the post body **including the edit** that the 2265 search render did not show |
 | S2268-27 ▲ | MusicBrainz release records: [vol. 1 (Nolla)](https://musicbrainz.org/release/34c315e7-63e4-40d1-9ab2-43a75ab5676d), [vol. 2](https://musicbrainz.org/release/8a85bf81-7aaa-4dcd-a0a5-cee8103215a2), [vol. 3](https://musicbrainz.org/release/e962af27-6fad-4299-a45a-0f2ae1ab01da), 2026-12-02 | release credits, labels, packaging, relationships, cover-art archive flags |
 | S2268-28 ▲ | From Grotto [YouTube channel](https://www.youtube.com/@fromgrotto) and its "about" tagline | channel description ("Psychedelic fusion of sounds…") and the upload list |
-| S2268-29 ▲ | From Grotto, ["Recording The Noita Soundtrack (making of – 1/3)"](https://www.youtube.com/watch?v=1TmYvYkLZhE), 2019-10-10 | whole description and all 20 comments |
-| S2268-30 ▲ | From Grotto, ["Recording The Noita Soundtrack (making of – 2/3)"](https://www.youtube.com/watch?v=88-ecdOAvs8), 2020-10-15 | whole description and all 20 comments |
+| S2268-29 ▲ | From Grotto, ["Recording The Noita Soundtrack (making of – 1/3)"](https://www.youtube.com/watch?v=1TmYvYkLZhE), 2019-10-10 | whole description, all 20 comments and the band's 5 replies |
+| S2268-30 ▲ | From Grotto, ["Recording The Noita Soundtrack (making of – 2/3)"](https://www.youtube.com/watch?v=88-ecdOAvs8), 2020-10-15 | whole description, all 20 comments and the band's 4 replies |
 | S2268-31 ▲ | From Grotto, ["Recording The Noita Soundtrack, Part 3 – in the making! What would you like to know about it?"](https://www.youtube.com/watch?v=MOz3DIV0YYw), 2026-08-05 | whole description and all 20 comments plus the one reply |
 | S2268-32 ○ | Nolla Games, ["Noita Official Soundtrack Vol. I – Full A-side"](https://www.youtube.com/watch?v=MoHI3A4v_Ag) (credited S2265-37) | the last line of the description and all 20 comments |
 | S2268-33 ○ | Nolla Games, ["Noita Official Soundtrack vol. III"](https://www.youtube.com/watch?v=VtBuRl7iN0c) comments (upload credited S2268-7) | all 20 comments |
@@ -272,6 +272,7 @@ credits. Nothing anywhere says who chose the ring's text or drew the volume stro
 | F2268-23 | S2268-38, S2268-39, S2268-7 (comments) | Kaaoszine: "From Grotto on helsinkiläinen psykerock -yhtye, joka on julkaissut uuden singlen 'The Unfolded Eye'."; vol. III preview comment: "Finally, there is no mistake in the number III on the album cover" (by @cotovoy, 18 likes) | The Finnish music press names the eye-titled single and the band, never the art; and a **2022 viewer** already treats the cover's numeral as a known field that had been wrong — external support, from release month, for the vol. 2 numeral error F2268-16 reports from 2024. |
 | F2268-24 | S2268-27 | vol. 1 has three release records (2019-09-22, 2019-09-24, one undated); vol. 2 two (2020-06-25, 2020-10-15) and **no front cover image**; no packaging field and no artwork relationship on any | The database record cannot date the cover files and holds no artwork credit; the only dated cover evidence remains the announcement posts and the release pages, not any catalogue. |
 | F2268-25 | S2268-44 | the 2019-09-21 AMA page: 0 occurrences of *album*, 1 of *soundtrack* (a fan's Baba Is You remark), 0 of *cover art* | One day before volume 1's release, the makers' public AMA was never asked about the soundtrack or its cover — the album was not part of the pre-release conversation. |
+| F2268-27 | S2268-29 (band replies) | "These videos are edited and mostly filmed by our wonderful bassplayer Riku Hyötyläinen. **He is also a professional graphic artist.**" (reply to @treese_, 5 years before 2026); "We don't know the other artists / groups auditioned. You can try to ask Nolla games for that info." | The band's own words name the member as a **professional graphic artist** and credit him with the videos' filming and editing — the band-side fact behind the cover credits. The same reply says the band does not know which other groups auditioned for Nolla, so the selection/brief is a Nolla-side matter the band cannot describe; and the band answered nine comments across the two documentaries, none about the artwork. |
 
 ## Ideas (unrun, nine)
 
@@ -358,13 +359,13 @@ Start `date -u` **21:19:33 UTC**, 2026-12-02; the first session ended at about 2
 minutes. **Second sitting 21:55:10–22:5x UTC**, reading the band's own upload record (see the section above) and
 then writing and checking. The checkpoints are in `results/gather_2268_20261202/RECEIPTS.md`.
 
-**Measured reading is about 34 + 40 = 74 minutes** (first sitting: five for stage 0/1, eight for the discography, ten
+**Measured reading is about 34 + 44 = 78 minutes** (first sitting: five for stage 0/1, eight for the discography, ten
 for the editions, six for the Finnish press, three for the cover artist, eleven for the references and eight for the
 closing record re-reads; second sitting: five for the MusicBrainz records and the channel, ten for the three
 making-of videos and their threads, ten for the release credit blocks and the three band video credits, six for the
 Finnish/English press, four for the AMA and the database checks, five for the reply threads and the preview comments,
-five for the refusal routes; overlaps removed). **Writing, checks, receipts and commit take about 35 minutes.** The
-120-minute reading floor is **not met** (shortfall about 46 minutes), and the reason is stated rather than padded: the
+five for the refusal routes and four for the band's comment replies; overlaps removed). **Writing, checks, receipts and commit take about 35 minutes.** The
+120-minute reading floor is **not met** (shortfall about 42 minutes), and the reason is stated rather than padded: the
 continuation capped the reading window at 110 minutes of wall clock from 21:19, so 120 minutes of reading was
 arithmetically impossible in this sitting; the corner itself was read out by 22:45 — every named place in the task has
 a body, a credited re-read or a dated refusal, and the remaining routes are search pages, login walls or Cloudflare.
