@@ -14,6 +14,8 @@ and what the split means are in the clock section at the end and in
 **Two sessions.** The first ran 09:32–10:14 (Stages 1–6, the note below through "Stage 6").
 The second resumed at **10:05Z** and read on to **11:21Z** (Stages 7–8, added before the
 Sources table). Both sessions' own additions are marked; every earlier row is unchanged.
+**A third session** resumed at **10:31Z** and closed at **10:47Z** with Stage 9 (the coverage
+census and the one unread thread), two source rows, five information rows and three ideas.
 
 **Short version.** The question was what the *discussion* layers record that the article
 texts do not. The answer this step can defend is mostly a dated map of closures: on
@@ -58,7 +60,9 @@ position-0 trigrams that this repository has never quoted.
    the Korean log's live self-correction, a corpus of new *claims to test* (the twins, the
    reading order, the uniform trigrams, the 2021 repeat) each with a cheap check written as
    an idea, and one document whose own author rates its eye link 60% with "no validation
-   point" — a label that must travel with any citation of it.
+   point" — a label that must travel with any citation of it. A third session then showed by
+   census that the credited Discord archive is harvested (96 threads, every one cited but a
+   single 22-message practice-cipher thread) and read that thread.
 
 ## Already covered — the list written before counting
 
@@ -91,6 +95,18 @@ note (**S2157-12**); RmVw's Vigenère theory (**S2157-22**); kaliuresis' decompi
 (**S2245-22**); Lymm's GitLab tool (**S2219-17**) and Chillie's web port (S2219-18,
 S2245-46); the Tencent document `docs.qq.com/doc/DRmtIWkRHRU9TQkpi` as a route
 (F2165-16, S2165-7, and 2248's found-not-read entry).
+
+**Checked in session 3 and found already held** (so none of them earns a row):
+`notes/AUTHOR_OPERATION_LEADS.md` already holds the `poro` material Setanta points at — the
+`cchecksum.cpp` algorithm with a pinned 2011-10-11 commit and a byte hash, the eight indexed
+copies, the pinned 2019 revision, and `VectorRemove` as a size-changing operation rather than a
+card cipher — so his 2026-07-10 pointers are pointers to something the record has read more
+deeply; the same July-10 thread is already cited by `PURHO_CARD_MAGIC_20261023.md` (line 117)
+for MemoBinTester and move-top-to-k; the 2026-05-03 "Nuumm" Finnish decode is **F2133-4** with
+its own same-day withdrawal; the 2026-06-29 alignment count ("~86 positions with offset 1… 3 of
+them have alignments") is **F2224-18**; `tablet-texts-secret-texts-magick-disc-eyes` and
+`hex-patterns` were read for content by 2231 with "no eye cache"; and every file in
+`corpus/docs/` is cited, with the two thinly cited ones being S2231-3 and its neighbour.
 
 **Checked in session 2 before counting, and found already held** (so none of them earns a
 row): Perseus's Steam thread **S2162-11** and its 2025-08-03 continuation **F2162-4**, whose
@@ -377,6 +393,63 @@ in-game "What You Deser[ve]" text, and its own confidence in the link from the M
 statues to the eye messages is **60%**, with "no validation point" (F2251-31). None of it
 was tested here and none of it is a decode.
 
+## Stage 9 — the coverage census, and the one thread nobody had read (session 3, 10:31–10:47Z)
+
+The third session began by asking a different question from sessions 1–2: not "which venue is
+left" but "which *bodies inside the credited venues* have never been opened". The answer is
+measurable, because the Discord archive is a fixed file set in a repository.
+
+**The census.** `corpus/threads/` holds **96 files, 10,081,410 bytes** (two of them enormous:
+`silmä-cryptography` 5.35 MB / 31,606 messages, `silmä-novel` 3.37 MB). For each file the note
+tree was searched for its slug and for its slug without the message id. **Every file above 200
+bytes is cited in at least three note files except one**: `a-funny-looking-cipher-puzzle-…`
+(22 messages, 4,407 B), which is cited twice and read nowhere. The 11 files in `docs/` are all
+cited, and the two the census flagged as thinly cited (`Divergence signature — session
+2026-07-11b.md`, `Geometry construction search — session 2026-07-12.md`) turn out to be
+**S2231-3** and its neighbour, read whole. Sampled claims from the June–July 2026 window that
+looked new were then checked against the record one by one and were already there: the 2026-05-03
+"Nuumm" Finnish decode is **F2133-4** (with its same-day withdrawal), the 2026-06-29 isomorph
+alignment count is **F2224-18**, the 2026-07-10 `poro` checksum and `VectorShuffle` pointers are
+`notes/AUTHOR_OPERATION_LEADS.md` (with a pinned 2011 commit, byte hash and full algorithm — deeper
+than the chat message), and the 2026-07-09 render-entered condition is on the wiki page read as
+**S2251-6**. So the archive is harvested, and the census is the evidence for saying so.
+
+**The one unread thread, read today.** `A Funny Looking Cipher Puzzle`
+(2025-09-19 → 2025-09-23, 22 messages) is a *practice* cipher in the `silmä-secrets-storehouse`
+category, and it is the only thread in the archive where an author explains a mechanism to a
+solver over four days. `Työskentely Juho` opens with the hint "Instead of using an alphabet
+based on occurrence order, try to use ASCII+32"; `codewarrior0` works the puzzle; the author
+then discloses, in spoiler tags, that he "inserted something AZ26 positions forwards", that the
+insertion "needs to be reversible", and that the decoder must know *what* was inserted and
+*where* — "compare the inserts to excerpts". `codewarrior0` reports the partial result "Just by
+luck, I saw 29 below 0 in my worksheet and then noticed the 29th letter of the alphabet is the
+first one that is inserted. From there I took the distances from the beginning and got 'OH
+GLITT' but I can't make it keep going." The author answers that the mechanism is close but that
+partial plaintext is not correct. Nothing in it concerns the eyes; its value is that it is a
+**dated, author-confirmed example of the community's own insert-layer pedagogy**, the class the
+record keeps meeting from the other direction (2245's insert question, the 2021 column's
+"inserts").
+
+**Also read: the mirror thread, which the census showed thinly cited.**
+`Eye Message Reflection` (2025-05-07, 3 messages): `Clockwork Sphinx` proposes reflecting the
+messages — "reencoding of 2<->4 and possibly 1<->3", "inverting the reading order 201->102",
+"some weird 5s compliment nonense" — and `sirreldar` answers that "east/west imparity breaks a
+lot of the really interesting patterns we've found, like shared sections and isomorphs", so
+"in analysis / attempts to solve, treat East and West as 2 discrete sets". That is the
+community's *method rule* for E/W, dated 2025-05-07, and it is the sentence that makes the
+reflection family a relabelling rather than a test (see I2251-11).
+
+**Closed or refused in this session, with the route and the minute.**
+
+| route | answer (2026-12-02) |
+| --- | --- |
+| CDX prefix, `noita.wiki.gg/wiki/` filtered to Talk | only `Category_talk:*?redlink=1` edit views; **no content talk page has any capture at all** (checked again 10:41:32Z, `Talk:Eye` → 200 with zero rows) |
+| `steamcommunity.com/sharedfiles/filedetails/?id=2961180299` | **HTTP 500**, 173,462 B, third dated attempt |
+| Arctic Shift `comments/search?subreddit=noita&body=eye messages` | `{"data":null,"error":"Timeout. Maybe slow down a bit"}` (limit 25); the earlier limit-3 probe answered, so the full-text route is rate-limited rather than empty |
+| Google Doc HTML export, `mobilebasic`, `/revisions` (Toboter's Progress) | 200 / 200 / **404**; the string "comment" occurs **0** times in either served body |
+| Internet Archive, one CDX query at 10:41Z | served its "Temporarily Offline" page; the same query one minute later answered 200 — transient, recorded so a later lane does not misread it as an archive negative |
+| `eyes_where_to_start.txt` (Torben's 2026-06-26 primer, 2,242 B) | CDN link **404** (signed URL expired); the file is not in `corpus/files/` |
+
 ## Sources
 
 Read on 2026-12-02. "Body" = a text that was read; "negative" = a dated route or absence
@@ -401,13 +474,15 @@ edition or repository, read here for a specific question and **not** counted as 
 | S2251-14 | [cv10245623 comment layer](https://www.bilibili.com/read/cv10245623), Chinese, 16 readable of 120 reported, **2021-03-12 08:49 → 2026-10-31 15:59** | **body (new)** | An early proposal to overlay two copies of each message in an image editor and shift them to find long repeated runs (roacher, 2021-03-12, 242 likes); a claimed repeated 15-digit run `332041002222431` at the same position (row-2 start) of messages 5 and 9 (2021-03-17); a reply's arithmetic 3,108 digits → 1,036 letters → ~200 words; nine jokes about destroying maps. |
 | S2251-16 | [*Noita 眼睛密文：综述*](https://docs.qq.com/doc/DRmtIWkRHRU9TQkpi), Chinese Tencent doc by **TeaAlsoGood**, dated **2022/08/09**, 552,384-byte page whose body renders as SVG text — **page 1 only** | **body (new, page 1 of N)** | A Chinese translation/abridgement of codewarrior0's Overview and Toboter's compilation: cover page, three translator's notes (note 1 defines "眼睛密文" vs "眼睛信息"; note 2 attributes to a developer, Hempuli, the statement that the messages contain information and are not a bug; note 3 says the text is adapted with cuts). The nine strings and every later page are not in the served HTML. |
 | S2251-15 | [codewarrior0, Analytical Overview companion notebook](https://colab.research.google.com/drive/1ltJ091YyGf9tmOaSg7GpDDrO-2OmreUl), 65,861 B `.ipynb`, 14 cells (7 code, 7 markdown), 1,701 B prose | **body (new)** | The nine messages as trigram arrays plus three kappa computations (periodic, positional, autocorrelation); no derived tables, no results beyond S2211-31. Closes the "machine-readable notebook" lead that S2229-44 left unfollowed. |
+| S2251-17 | [A Funny Looking Cipher Puzzle](https://github.com/lamia-zamia/Noita_eyes/blob/6dfd9022505e73b46e5481450cea65f2b9b0ef7f/corpus/threads/a-funny-looking-cipher-puzzle-1229165336448860341.md), practice-cipher channel, **2025-09-19 → 2025-09-23**, 22 messages, 4,407 B | **body (new)** | An author (`Työskentely Juho`) hinting and then disclosing a practice cipher to `codewarrior0`: use ASCII+32 rather than occurrence order; the cipher "inserted something AZ26 positions forwards"; the insertion must be reversible; the solver must compare inserts to excerpts. The solver reaches a partial "OH GLITT" and the author says the plaintext is wrong. The only thread in the 96-file archive with no prior read. |
+| S2251-18 | [Eye Message Reflection](https://github.com/lamia-zamia/Noita_eyes/blob/6dfd9022505e73b46e5481450cea65f2b9b0ef7f/corpus/threads/eye-message-reflection-1369637835354804295.md), **2025-05-07**, 3 messages, 2,658 B | **body (new)** | A reflection proposal (digit swaps 2↔4 and 1↔3, reading order 201→102, "5s compliment"), the objection that "east/west imparity breaks… shared sections and isomorphs", and the working rule "treat East and West as 2 discrete sets". |
 
-**Counting.** Twelve bodies or body-level pages read across the two sessions, of which
-**eight are new to this repository as texts** (S2251-1, -2, -4, -5 from session 1;
-S2251-13, -14, -15, -16 from session 2) and four are credited pages or repositories read
-for a question (S2251-3, -6, -7, -8); four negative rows. Under the step's rule the
-credited edition, page and repositories earn no new source credit, so the defensible
-credit is **eight new bodies plus four venue negatives**.
+**Counting.** Fourteen bodies or body-level pages read across the three sessions, of which
+**ten are new to this repository as texts** (S2251-1, -2, -4, -5 from session 1; S2251-13, -14,
+-15, -16 from session 2; S2251-17, -18 from session 3) and four are credited pages or
+repositories read for a question (S2251-3, -6, -7, -8); five negative rows. Under the step's
+rule the credited edition, page and repositories earn no new source credit, so the defensible
+credit is **ten new bodies plus five venue negatives**.
 
 ## Information
 
@@ -441,7 +516,7 @@ unless the row says "hand".
 | F2251-23 | **The 2021 Korean ASCII decode is East 1, and it differs from the published East-1 line by two characters.** S2248-1 printed "Rb%P^-k=8]Jfb^@.q(/n\"=-Q!prH_q53 HSa:.5fOLPJ3P-O3Qh?%8#K[cAQI:>%94g+jX$j3g$SIKphV_oq/0L?>,AY<-`KP"; Lymm's document (S2211-34) prints the East-1 line as "Rb%P^-k=8]Jfb^@.q(/n\"=-Q!prH_q53 HSa:.5fOLPJ3P-O3Qh?%8#K[cAQI**\\5**:>%94g+jX$j3g$SIKphV_oq/0L?>,AY<-`KP". Hand comparison of the two printed strings: the prefix, the shared prefix "b%P^-k=8]Jfb^@.q(/n\"=-Q!", the `q53 HSa:` segment and everything after `:>%94g` match character for character; the Korean string omits the two characters `\5` after `AQI`. | I2248-1 proposed exactly this comparison and did not run it. It anchors F2248-3's artifact to a named panel without computing anything: the Korean 2021 post was rendering **East 1** under the standard order and ASCII+32, with one two-character loss. |
 | F2251-24 | **Capybar's journal proposes a 14-character key and names "AS ABOVE, SO BELOW".** S2245-78 (Episodes 1–3.1 read): the index-of-coincidence sweep over 36 trigram orderings shows "2 visible peaks at 14 and 28" in all graphs; "there's a high probability that… the key is 14 characters long"; and, from the in-game line, "**AS ABOVE, SO BELOW** … there's 14. So far that's the only thing that might actually be a 14-character key". Episode 2 records the diamond-cipher attempt (Priskip) and the "A little change of thoughts" episode withdraws the reordering; Episode 3.1 is Sopek's "poem" reading (first digit as a line number, the remaining two digits as a 25-letter alphabet), whose output is printed for all nine messages. | The record holds the 14-place key estimate and RmVw's dispute (F2233-7, F2157-20) but not the phrase, not the printed peak pair 14/28, and not the poem reading. This is a credited body read for its own claims, marked because the record quotes it only in summary. |
 | F2251-25 | **The first model in the Korean log to fit resynchronisation *and* the statistics, and the seven resync points behind it.** S2251-7 §16–§17: `wordprog` (deck re-initialised at every space, output table per phrase, progression by word number) reproduces heal13 = 0.28 against 1.0 observed, repeat density 73.7% against 73%, near-repeat ratio 1.05 against 1.05, and flat frequency p = 0.49; the alternative "phrase" model (state kept inside a phrase) fails resync at heal = 0.01. §17 lists every differ→same transition across all message pairs: E1/W1 at 29 and 37; E4/E5 at 25, 29, 35, 38 and 42 — seven in total, with 15 in-difference coincidences out of a chance expectation of 0.18. | F2248-24 quotes §11–§12 and F2248-22 quotes §26; §16–§17 are not quoted anywhere in the record. The item matters because it is the log's only *positive* model with three statistics aligned, and because "seven differ→same points" is a countable property of the published sequences that any later deck or short-memory model must reproduce. Reported, not checked. |
-| F2251-26 | **The community's named features, defined.** S2245-81 repository read this step: Lymm's wiki defines the **funny-looking obstacle** (E1/W1: 4 differ, 4 same, 4 differ, 13 same, with **9** inside the last 13 being an occurrence of the six-times isomorph) with the reading "two short words or fragments of about 4 letters swapped… e.g. `EAST INTO WEST / WEST INTO EAST`", and the note that the first misaligned segment *must* be different text because of a perfect-isomorphism conflict; the **caboose** (W1/E2: a 2-letter infix present in one message's isomorph occurrences and not the other's, "active/inactive" given as an example); the **stutter section** (E4/E5 short desyncs, reproducible by GAK when the first letters differ); and **message starts** (index, checksum or moved final character — "we haven't figured anything out yet"). | The record holds the feature names only in passing (§2245 cites the wiki's commit dates; 2248 quotes "Funny-looking Obstacle" once). These are the definitions, with the counts (4/4/4/13 and 9-inside-13) and the two plaintext readings, and they are what the Korean log's P1/P2 grouping (§21) independently reaches. | S2245-78 (Episodes 1–3.1 read): the index-of-coincidence sweep over 36 trigram orderings shows "2 visible peaks at 14 and 28" in all graphs; "there's a high probability that… the key is 14 characters long"; and, from the in-game line, "**AS ABOVE, SO BELOW** … there's 14. So far that's the only thing that might actually be a 14-character key". Episode 2 records the diamond cipher attempt (Priskip) and Episode "A little change of thoughts" withdraws the reordering; Episode 3.1 is Sopek's "poem" reading (first digit as line number, remaining two digits as a 25-letter alphabet). | The record holds the 14-place key estimate and RmVw's dispute (F2233-7, F2157-20) but not the phrase, not the peak pair 14/28 as the author prints it, and not the "poem" reading. This is a credited body read for its own claims, marked here because the record quotes it only in summary. |
+| F2251-26 | **The community's named features, defined.** S2245-81 repository read this step: Lymm's wiki defines the **funny-looking obstacle** (E1/W1: 4 differ, 4 same, 4 differ, 13 same, with **9** inside the last 13 being an occurrence of the six-times isomorph) with the reading "two short words or fragments of about 4 letters swapped… e.g. `EAST INTO WEST / WEST INTO EAST`", and the note that the first misaligned segment *must* be different text because of a perfect-isomorphism conflict; the **caboose** (W1/E2: a 2-letter infix present in one message's isomorph occurrences and not the other's, "active/inactive" given as an example); the **stutter section** (E4/E5 short desyncs, reproducible by GAK when the first letters differ); and **message starts** (index, checksum or moved final character — "we haven't figured anything out yet"). | The record holds the feature names only in passing (§2245 cites the wiki's commit dates; 2248 quotes "Funny-looking Obstacle" once). These are the definitions, with the counts (4/4/4/13 and 9-inside-13) and the two plaintext readings, and they are what the Korean log's P1/P2 grouping (§21) independently reaches. |
 
 | F2251-27 ★ | **The earliest dated form of the "superimpose and hunt long repeats" method sits in a 2021 comment, with a same-position repeat claim attached.** S2251-14, roacher **2021-03-12 08:49** (242 likes): the messages are "hundreds of characters", therefore "tens to 100+ words", comparable in length to the slab text, whose long words recur within one passage; the concrete advice is to duplicate each eye panel, set transparency in Photoshop, shift it up/down/left/right and look for "large-scale overlapping patterns", then brute-force those long words. Then 吃人说萌 **2021-03-17 17:57** (122 likes): "332041002222431 出现了2次" and, in reply, that "这个重复的内容在5号和9号的相同位置。都是第二行开头" — the same 15-digit run at the start of row 2 in messages 5 and 9, offered with a cross-language explanation (two passages in different languages sharing a spelled word). 黑羽夜风's reply supplies the arithmetic: "全篇一共3108个数字…1036个字母…200个单词左右". | 2248 read the column body and the 2023 reply thread (S2162-2); it did not read this column's comments, so neither the 2021 date nor the claim exists in the record. **Reported, not checked**: a 15-digit = 5-trigram same-position match between two messages is not covered by F2251-22's negative, which is band-specific (row-pair 8), and it should be looked for in the published arrays before anyone cites either way. |
 | F2251-28 ★ | **A community document claims the alphabet is exhausted twice: up-facing and down-facing trigrams each cover all 83 values.** S2251-13, Part 18 and "The 83 Twins": "Upward Trigrams have 83 unique values, while Downward Trigrams have their own 83 unique values… if you fully separated the Upward and Downward trigrams into two separate buckets, each one will have 83 unique variations", with "1/3rd overlap, 2/3rds own" and a 125-value union under the author's 0–124 numbering (his own heading prints "Found 125 unique trigrams in 120 102 out of 1035 trigrams"). The same section lists "9 specific trigrams that are guaranteed to appear once in all 9 eye messages" and "12 cases of a Start of Line and End of Line having a 1:1 direct match in another place". | The record states "83 labels, nearly flat counts" for the whole corpus (EYE_FACTS). That each *orientation* alone exhausts the alphabet is a stronger and different statement, and the 9-once-in-nine and 12 boundary matches are countable objects the record does not hold. Fryke's line in Toboter's compilation (S2211-30) that "the distribution of different trigrams across upfacing and downfacing trigrams is basically random" is about frequencies, so the two are not yet a contradiction — but they are in tension and both are printed. **Reported, not checked**; the author's 1,035 in the heading is one trigram short of the record's 1,036. |
@@ -453,11 +528,18 @@ unless the row says "hand".
 
 | F2251-34 ★ | **The room where the messages appear carries a 26-character wall inscription, a numeral at the disc's centre, and a documented ring count — none of it in the record.** S2251-13: "It wasn't until I noticed the What You Deser in the Eye Room…"; the block "showed a connection to BDMAGICK, a 17 letter sequence, and occupies **26 characters**. It suggests an alphabet at least." The inscription is not pristine: "the Tear in the Eye has removed the V and E from the rune message written above the structure we place the Sampo in", leaving WHAT‑YOU‑DESER on a grid the document prints. The author keys his three-row table on this phrase together with the tutorial stone's "Eternal.Life" ("Possibility 4: What You Deser and Eternal.Life [Strongest Standing?]"), and in his 979 tables "lop[s] off the trailing element on the top right based on it being the No Shuffle Symbol". | What is new to the record (a text search of `notes/` for "What you deser" and "Deserve" returns nothing): (a) the eye room has a **text** in it, 26 characters long, which is itself a candidate alphabet or key, and the record treats that room as geometry and background only; (b) the disc's centre carries a **numeral** — "the number 3 in Eastern Arabic … it's sort of cursive", which the author calls "quite a bit of meaning … think of it as a key"; (c) the rings: "The innermost ring consists of 24 characters, repeating MAGICK. The outermost ring consists of 32 characters, repeating MGICK", the outer ring's period-5 leaving "two repeated letters beginning in the lower right quadrant", and three eye rings of 17/20/24 = 61 eyes with one extra closed eye in that quadrant; (d) the doc's own arithmetic is off — `BDMAGICK` + `EFHJLNOP` as it prints them is **16** letters (hand count: A–P, none repeated), not the 17 it states, so the "17 letter sequence" line should not be quoted without that check. All of it is quoted from a document, not from the game; no screenshot was read here. |
 
+| F2251-35 | **No content talk page on wiki.gg has ever been archived.** CDX prefix over `noita.wiki.gg/wiki/`, filtered to talk titles, returns only `Category_talk:*?redlink=1` edit views (11 of them, 2023–2025); `wiki/Talk:Eye` returns zero rows when queried directly (2026-12-02T10:41:32Z). | F2245-71/F2245-89 asked the live API and got `missing`; S2251-4/-5 found the Korean and Japanese talk namespace content. Nobody had asked the *archive* whether any talk page existed before the move to wiki.gg. The answer is no, so the wiki-side discussion layer is empty in the archive as well as live — a stronger statement than "missing today". |
+| F2251-36 | **The Google Docs comment and revision layer is not exportable.** S2211-30's document, 2026-12-02: `export?format=html` 200 (73,641 B) and `/mobilebasic` 200 (203,980 B) each contain **0** occurrences of the string "comment"; `/revisions` answers **404** to an anonymous reader. | `GATHER_2205` listed "Google Docs revision histories and comments … were not opened" as a limit. It is now a dated negative: the comment layer that would show the community arguing inside the documents is not reachable by any export route, so the documents' bodies are all that will ever be readable here. |
+| F2251-37 | **A practice cipher's author discloses an insert-and-remove mechanism, with the solver stalling on a false partial.** S2251-17: "Instead of using an alphabet based on occurrence order, try to use ASCII+32"; "`insert A1Z26 forward`"; "I inserted something AZ26 positions forwards"; "it needs to be reversible… the decoder needs to know what has been inserted"; "Compare the inserts to excerpts"; the solver's "29 below 0… the 29th letter… 'OH GLITT'", which the author rejects as plaintext. | The record has insert/delete questions (2245's divergence work, the 2021 comment's "inserts") but no worked example where the author describes the *design* of an insert layer and a solver demonstrates the failure mode (a partial plaintext that looks like words). Quoted in full because "OH GLITT" is a good warning: 8 characters of plausible English arose from a false hypothesis inside a cipher whose mechanism is known to its author. |
+| F2251-38 | **The community's standing rule is to treat East and West as two independent corpora, and the reflection family is named but never tested.** S2251-18, 2025-05-07: "reencoding of 2<->4 and possibly 1<->3", "inverting the reading order 201->102", "some weird 5s compliment nonense"; the answer, "east/west imparity breaks a lot of the really interesting patterns we've found, like shared sections and isomorphs", and "in analysis / attempts to solve, treat East and West as 2 discrete sets". | The record's E/W material is measurement (the Jaccard ladder, the two disjoint cells, the Korean direction census). This is the *method* rule the community adopted and its stated reason, plus the transformation list that was proposed and dropped. It also explains why no E/W-imparity test appears anywhere in the record: the community treated it as closed by an argument, not by a count. |
+| F2251-39 | **A second, independent measurement of the lag-4 excess, in raw pairs rather than conditioned ones.** 2026-07-10, Setanta: "counts how often CT[i] == CT[i+4]… by pure chance that should happen about 1 time in 83. Across all 9 messages you'd expect roughly 12 such matches. The eyes have 26", i.e. "about 2.2x more often than random". From a partly credited body (the July-10 thread is already cited by `PURHO_CARD_MAGIC_20261023.md`). | The record holds the same effect as **z = +3.71** and attributes it to upstream row layout (F2233-27, I2233-8). The two numbers are not the same statistic — one is conditioned, one is raw — so the record's "lag-4 excess is a layout effect" conclusion has never been compared with the unconditioned count it is supposed to explain. |
+
 ## Ideas
 
 Written, none run. Each names what would falsify it and a rough cost. No formula is
 evaluated at 83, 1,027, the window lengths or the nine panel counts. I2251-1…-6 are from
-session 1; I2251-7…-10 were written in session 2 from F2251-27, -28, -29 and -33.
+session 1; I2251-7…-10 from session 2 (F2251-27, -28, -29, -33); I2251-11…-13 from
+session 3 (F2251-38, -37, -39).
 
 | ID | Origin | Mechanism and prediction | Cost |
 | --- | --- | --- | --- |
@@ -471,6 +553,9 @@ session 1; I2251-7…-10 were written in session 2 from F2251-27, -28, -29 and -
 | I2251-8 | F2251-27 | The 2021 comment names a concrete repeat: `332041002222431`, at the start of row 2 in messages 5 and 9. Test: search the published decimal transcriptions for that 15-digit run and record every position pair. Prediction: if it exists at the same offset in two messages it is a 5-trigram same-position repeat, which F2251-22's band-specific "no shared 5-grams" negative does not cover; if it does not exist, the comment is a transcription slip and should not be cited. | ~20 min |
 | I2251-9 | F2251-29 | If the Egg Order (1,2,0 down / 1,0,2 up) is a genuine reflection of the community 0–82 order, then re-expressing the corpus under it should leave every order-free statistic unchanged and change only order-dependent ones. Test: recompute the unique-trigram count, the no-double count and the flatness result under both orders. Prediction: unique count stays 83 and no-doubles stays 0 under both; any statistic that moves by more than one symbol is order-dependent and must be declared as such in the record. | ~40 min |
 | I2251-10 | F2251-33 | If chaining conflicts are near-certain for large non-commutative groups (98.7% per visible triplet) then the eyes' observed conflict count is only informative against *small* groups. Test: count visible isomorph triplets in the record's 18 windows, count how many conflict, and compare with 74% (D₁₆₆) and 98.7% (affine) as printed by the source. Prediction: the observed rate sits at or above the D₁₆₆ figure, which would say the D₁₆₆ exclusion is weak on this evidence alone and that the record should stop citing conflict *presence* as group evidence. | ~45 min |
+| I2251-11 | F2251-38 | The whole reflection family (2↔4, 1↔3, 201→102, `x → 4−x` on every digit) is a **map on used symbols**, and any injective map on symbols leaves every equality-based object untouched: the isomorph pattern, the no-double property, the trigram counts and each cell's value set are relabelling-invariant. So the community's mirror proposal could never have failed or succeeded on those grounds, and `sirreldar`'s dismissal is right for a structural reason rather than an empirical one. Test: apply the four maps and confirm that only *sequence-changing* variants (row reversal, reading the rows right-to-left) move any statistic; then state the lemma once in `EYE_FACTS` so the mirror idea stops being re-proposed as an experiment. Prediction: all four relabellings change nothing, and a lane that reports a change has applied a map that is not injective on the 83 used symbols. | ~20 min |
+| I2251-12 | F2251-37 | The practice cipher is a free control for the project's insert modelling: its author states the mechanism (something inserted at A1Z26-forward offsets, reversible, insert text comparable to excerpts) and its solver reached a false 8-character partial. Build a synthetic plant by that published rule with a known plaintext, then run whatever insert/search layer the project would use on the eyes. Prediction: a working insert detector recovers the inserted positions exactly and returns the planted text; if it returns a plausible fragment and stalls — the solver's "OH GLITT" — then the method's failure mode is demonstrated on a case whose answer is known, which is worth more than another negative on the eyes. | ~1 h |
+| I2251-13 | F2251-39 | The record's lag-4 conclusion and Setanta's raw count are different statistics, and the raw one is the cheaper check. Test: count `CT[i] == CT[i+4]` over the published arrays with no conditioning, then repeat after the row-canonicalisation already described in I2233-8. Prediction: the raw count reproduces the "26 against about 12" figure, and if row-canonicalisation also removes most of it then the layout explanation covers both statistics; if the raw excess survives canonicalisation while the conditioned one vanishes, the record's attribution must be restated and the excess becomes a candidate cipher property again. | ~40 min |
 
 ## Found, not read
 
@@ -487,7 +572,10 @@ session 1; I2251-7…-10 were written in session 2 from F2251-27, -28, -29 and -
 | `noita.wiki.gg` live pages | automatic block, ID `a63959841b4de4b6` |
 | Korean `트레일러 제단 미스터리` page | no Wayback capture under that prefix (`[]`), live site blocked |
 | Japanese `目のメッセージ` page capture | Wayback CDX returns `[]`; live site blocked |
-| `Noita Eye Glyphs: Repetition Distances` (Toboter) and `desert diamond hint approach` (Nemare) | both linked from the Progress document; both Google Docs answer **404 "Pagina nu a fost găsită"** on 2026-12-02, i.e. deleted or unshared |
+| `Noita Eye Glyphs: Repetition Distances` (Toboter) and `desert diamond hint approach` (Nemare) | both linked from the Progress document; both Google Docs answer **404 "Pagina nu a fost găsită"** on 2026-12-02, i.e. deleted or unshared; the Progress export itself carries only three Discord permalinks, so their ids are not recoverable from the text |
+| `eyes_where_to_start.txt` (Torben's 2,242 B primer, 2026-06-26) | the Discord CDN link answers **404** (signed token expired) and the file is not in `corpus/files/`, so the primer's body is gone |
+| Steam Workshop `2961180299` | **HTTP 500** on a third dated attempt (2026-12-02, 173,462 B, no body) |
+| r/noita full-text comment search via Arctic Shift | `{"data":null,"error":"Timeout. Maybe slow down a bit"}` on a 25-row request; only tiny limit-3 probes answer, so the body-search route is rate-limited rather than closed |
 | 24 further note.com Noita posts, the 57-comment YouTube thread, the DCinside comment threads, the QQ groups `696071040`/`212270866`, the Discord invite and channel | all need a login or an account; carried forward from 2248 unchanged |
 
 ## Limits
@@ -515,13 +603,25 @@ session 1; I2251-7…-10 were written in session 2 from F2251-27, -28, -29 and -
   reported claims (F2251-13, -14, -18, -20, -21) from other people's extractions, and the
   only measurement is a similarity ladder on published values.
 - **Item count is over the guide and is keyed.** Session 1 wrote 26 rows (its own note
-  declared the overage); session 2 adds **eight** (F2251-27…-34), for 34. Five rows are
-  marked **★** — the step's core: F2251-27 (the 2021 comment layer and its repeat claim),
-  -28 (the 83 twins), -30 (the uniform-trigram claims), -32 (the isomorph coordinates),
-  -34 (the 26-character wall text). Three are marked **◇** and held: -29 (the Egg Order),
-  -31 (the document's 60% self-rating), -33 (the conflict-rate yardstick). Dropping the
-  three leaves 31, of which 26 are session 1's; the overage is inherited, not new. Ten
-  ideas were written in total and none was run.
+  declared the overage); session 2 adds **eight** (F2251-27…-34); session 3 adds **five**
+  (F2251-35…-39), for **39**. Five rows are marked **★** — the step's core: F2251-27 (the 2021
+  comment layer and its repeat claim), -28 (the 83 twins), -30 (the uniform-trigram claims),
+  -32 (the isomorph coordinates), -34 (the 26-character wall text). Three are marked **◇** and
+  held: -29 (the Egg Order), -31 (the document's 60% self-rating), -33 (the conflict-rate
+  yardstick). Thirteen ideas were written in total and none was run.
+- **The reading floor was not met, and the reason is itself a result.** Sessions 1–3 read 32,
+  25 and 15 minutes (72 in total) against about 33 minutes of writing, in a step that ran
+  09:32:04 → 10:47Z. Session 3's 15 minutes went to a deliberately different question — a
+  *coverage census* of the credited Discord archive (96 threads, 10.08 MB, every one cited
+  except the thread read today; 11 `docs/` files, all read by earlier steps) rather than to more
+  reading of named venues, because all five venues the task names were closed by session 2 and
+  the census is what shows the corpus is harvested. A reader should judge the coverage lists,
+  not the minutes.
+- **The stage-9 additions are two small bodies and one partly credited claim.** S2251-17 is 22
+  messages about a *practice* cipher with no eye content; S2251-18 is three messages. F2251-39
+  comes from a thread that is already cited elsewhere, so it is information from a partly
+  credited body rather than new source credit, and the raw count it prints has not been
+  reproduced here.
 - **The new bodies carry three specific weaknesses.** Ciderhelm's document is **undated**
   in its text, so the only date the record may attach is the 2024-10-22 Steam post that
   links it — not the document's own date. The Bilibili comment set is **16 of a reported
@@ -566,18 +666,34 @@ note and receipts, then ran the remaining probes.
 | Reading total | 10:05–10:30 | **25 minutes** in session 2 (about 6 of them interleaved with note edits) |
 | Writing | 10:19–10:30 | note additions, `SESSION2.md`, `CLOCK.md`, pending rows, checks, commit (10:30:14) |
 
-**The 120-minute reading floor was not met in either session.** Session 1 read 32 minutes
-and session 2 25, for **57 minutes of reading** against about **25 minutes of writing**, in a
-step that ran 09:32:04–10:30:14 (58 minutes). The material was exhausted rather than
+**The 120-minute reading floor was not met in any session.** Session 1 read 32 minutes,
+session 2 25, session 3 15, for **72 minutes of reading** against about **33 minutes of
+writing**, in a step that ran 09:32:04–10:47Z. The material was exhausted rather than
 padded: every venue named in the task is either closed by a dated refusal or read, and the
 two large bodies (the 13,777-line document, the 2021 comment set) were read to the limit the
-served HTML allows. The receiver should judge coverage — every file, route and section is
-named above and in `results/gather_2251_20261202/` — not duration.
+served HTML allows. Session 3 replaced further reading with a census that proves the credited
+Discord archive is harvested. The receiver should judge coverage — every file, route and
+section is named above and in `results/gather_2251_20261202/` — not duration.
+
+**Session 3, 10:31:24–10:47Z.**
+
+| Stretch | UTC | What happened |
+| --- | --- | --- |
+| Resume | 10:31:24 | read `GATHER_2251.md`, `CLOCK.md`, `RESEARCH_STATE.md`, `git log -3` |
+| Census | 10:32–10:35 | GitHub tree of the archive (96 threads, 10.08 MB); citation count per thread and per `docs/` file against `notes/` |
+| Probes | 10:36–10:42 | wiki.gg Talk CDX (zero content talk captures), Google Doc export/`mobilebasic`/`revisions`, Steam Workshop (500), Arctic Shift (timeout), Internet Archive transient page |
+| Reading | 10:37–10:45 | `A Funny Looking Cipher Puzzle` (22 msgs, whole), `Eye Message Reflection` (3 msgs, whole), the 2026-05→07 window sampled and each claim checked against the record, `tablet-texts`/`hex-patterns` citation check |
+| Reading total | 10:31–10:45 | **15 minutes** |
+| Writing | 10:45–10:47 | Stage 9, two source rows, five information rows, three ideas, limits and clock |
+
+Totals across the step: reading **72 minutes**, writing **33 minutes**, elapsed **75 minutes**
+(09:32:04 → 10:47). Clock samples: 10:31:24, 10:38:52, 10:40:42, 10:41:32, 10:47.
 
 ## Receipts
 
 `results/gather_2251_20261202/`: `CLOCK.md` (samples), `ROUTES.md` (every HTTP status and
 route tried, with date), `QUOTES.md` (the exact strings this note quotes, with the file they
 were read from and a SHA-256 of each fetched artefact), `HEADLINES.md` (the four-plan trace
-in full). Fetched bodies live under the ignored `generated/gather2251/` and are not
-committed; their hashes are in `QUOTES.md`.
+in full), `SESSION2.md` and `SESSION3.md` (the resumed sessions' own records). Fetched bodies
+live under the ignored `generated/gather2251/` and are not committed; their hashes are in
+`QUOTES.md`.

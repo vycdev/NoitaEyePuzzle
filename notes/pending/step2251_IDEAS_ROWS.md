@@ -15,7 +15,10 @@ does not, and a Korean research log that has just tested the nine position-0 tri
 A second session (10:05–11:21Z) then read what the first had left: the 2021 Chinese column's
 comments (16 of 120 served), a 257 KB community document that had never been in the record, the
 companion notebook one earlier step left unfollowed, and the page-1 cover of a 2022 Chinese
-translation. No readable Eye text appeared and nothing was decoded.
+translation. A third session (10:31–10:47Z) then counted instead of reading: of the 96-file
+Discord archive every thread is cited in the notes except one 22-message practice-cipher thread,
+which was read, and the Google Docs comment and revision layer turned out not to be exportable at
+all. No readable Eye text appeared and nothing was decoded.
 
 | # | Hypothesis | Result | One numerical line |
 | --- | --- | --- | --- |
@@ -35,6 +38,11 @@ translation. No readable Eye text appeared and nothing was decoded.
 | 13 | The community's 0–82 reading order is the only game-supported one. | **A rival is claimed**: the "Egg Order" (1,2,0 down / 1,0,2 up) from the intro cutscene's three ovals and two unused intro images "is an exact reflection of 83 Order"; the author's own caveat is that this says nothing about which is right. | 1 author / 2 orders |
 | 14 | The eye room holds only geometry. | **No, it holds a text**: a grid reading WHAT YOU DESERVE with the V and E removed by the Tear in the Eye, 26 characters, used by its author as the strongest key; the disc's centre also carries an Eastern Arabic 3. Neither appears anywhere in `notes/`. | 26 chars / 2 glyphs |
 | 15 | The 2026-02 experiment set's headline numbers are its own. | *(session 1, kept)* 86/19, 98/53, 110/51 and 114/24 each trace to a file; 114/24 is one baseline reused six times. | 4/4 traced |
+| 16 | Wiki.gg talk pages might carry eye arguments that the live API no longer shows. | **No archive either**: a CDX prefix over the whole wiki filtered to talk titles returns only `Category_talk:*` redlink edit views; `Talk:Eye` answers zero rows. So the wiki-side discussion layer is empty in the archive as well as live. | 0 content talk captures |
+| 17 | The community argued inside the Google documents. | **Not reachable**: the HTML export and `/mobilebasic` of Toboter's document contain the string "comment" 0 times and `/revisions` is 404, so the comment and revision layer is not exportable to an anonymous reader. | 2 exports / 0 comments |
+| 18 | The 2025 practice ciphers teach an insert-and-remove method. | **One author says so**: a 22-message thread (2025-09-19→23) has its author disclose "I inserted something AZ26 positions forwards", that the insertion must be reversible and comparable to excerpts; the solver's plausible 8-character partial ("OH GLITT") is rejected as wrong by the author. | 1 thread / 22 msgs |
+| 19 | East/West imparity was tested and failed. | **Argued, not tested**: the 2025-05-07 mirror proposal (2↔4, 1↔3, 201→102, 5s-complement) was dismissed because imparity "breaks… shared sections and isomorphs", with the standing rule "treat East and West as 2 discrete sets". Every one of those transforms is a relabelling, so it could never have moved an equality-based statistic. | 0 tests / 4 transforms |
+| 20 | The record's lag-4 excess and the community's raw distance-4 count are the same measurement. | **No, different statistics**: a 2026-07-10 post counts raw `CT[i]==CT[i+4]` pairs and reports "26" against "roughly 12" expected, while the record holds a conditioned z = +3.71 attributed to row layout. The attribution has never been checked against the unconditioned count. | 26 vs ~12 (raw) |
 
 Ideas written, none run: I2251-1 treat position 0 as a label and check that no published statistic
 depends on it (with the 1,027 = 1,036 − 9 collision flagged); I2251-2 price the East/West binned-overlap
@@ -45,3 +53,6 @@ I2251-7 test the "83 twins" as a support statement (each orientation's support =
 for the 2021 comment's 15-digit same-position repeat; I2251-9 re-express the corpus under the Egg
 Order and see which statistics move; I2251-10 count visible isomorph triplets and their conflicts
 against the 74% / 98.7% yardstick.
+I2251-11 state the relabelling lemma that makes the whole mirror family untestable on equality
+statistics; I2251-12 use the disclosed practice cipher as a known-answer control for insert
+detection; I2251-13 recount the raw distance-4 pairs and re-run the row-canonicalisation check.

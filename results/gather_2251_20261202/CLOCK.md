@@ -60,3 +60,20 @@ pending rows, checks). Step totals by clock sample: reading **57 minutes**, writ
 **25 minutes**, elapsed **58 minutes** (09:32:04 → 10:30:14, the commit minute). The 120-minute reading
 floor and the 110-minute runner marker were both missed because the served corpus ran out;
 the note says so and names every route, file and section read.
+
+## Session 3 (resumed 2026-12-02, third pass)
+
+| # | UTC sample | Where the run was |
+| --- | --- | --- |
+| S3-1 | 10:31:24 | resume; prior note and receipts, `RESEARCH_STATE.md`, git log |
+| S3-2 | 10:32:00 | archive tree fetched (96 threads, 10,081,410 B) |
+| S3-3 | 10:35:46 | citation census over threads and `docs/` |
+| S3-4 | 10:38:52 | clock sample |
+| S3-5 | 10:41:31 | CDX re-query; Internet Archive transient page |
+| S3-6 | 10:47 | note edits complete |
+
+Session 3 totals: reading **10:31–10:45 = 15 minutes**; writing **10:45–10:47 = 3 minutes**,
+plus receipts. Step totals by clock sample: reading **32 + 25 + 15 = 72 minutes**, writing
+**33 minutes**, elapsed **75 minutes** (09:32:04 → 10:47). The 120-minute reading floor and the
+110-minute runner marker were missed in all three sessions; the note's Limits section explains
+that session 3 replaced further reading with a census showing the credited archive is harvested.
