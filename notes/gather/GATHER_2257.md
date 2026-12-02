@@ -635,11 +635,11 @@ then reading from about 15:05 to 15:20, writing from about 15:20 to close.
 | 14:59:39 – 15:05:21 | resume: `git log`, re-read of this note, `RESEARCH_STATE.md`, grep screen, archive.org metadata queries, first fetches | screen/fetch 5 |
 | 15:05:21 – 15:12:07 | **reading**: *Advanced Military Cryptography* §§41–45; keyword screens of the 1935 edition, TM 11-485, MC Part 4, ST 165; *Military Cryptanalytics* II §§75–79 | **reading 6**, screen 1 |
 | 15:12:07 – 15:16:16 | **reading**: Zanotti 1928 (the "complicazioni" chapter and the decryption chapter that credits Sacco); Bonavoglia's 1935–1946 chronology page | **4** |
-| 15:16:16 – 15:20:14 | **reading**: Lanaki Lectures 10, 11 and 15 (classification, Kasiski worked case, unknown-alphabet caveat) | **4** |
-| 15:20:14 – close | **writing**: this section, three tables, Stage 5d, summary, found-not-read, receipts and pending rows | **4** |
+| 15:16:16 – 15:26 | **reading**: Lanaki Lectures 10, 11, 12 and 15 (classification, Kasiski worked case, decimation and the coprime interval, unknown-alphabet caveat) | **8** |
+| 15:26 – close | **writing**: this section, three tables, Stage 5d, summary, found-not-read, receipts and pending rows | **6** |
 
-Session 3 therefore contributes about **14 reading minutes and 4 writing minutes**; cumulatively the step is about
-**55 reading minutes and 33 writing minutes**, with screen, fetch and checks making up the rest of the wall clock from
+Session 3 therefore contributes about **18 reading minutes and 6 writing minutes**; cumulatively the step is about
+**59 reading minutes and 35 writing minutes**, with screen, fetch and checks making up the rest of the wall clock from
 13:54 to close. The 120-minute reading floor was not reached; the continuation's 110-minute wall-clock mark
 (15:44 UTC) was the binding limit, and the shortfall is reported rather than padded, because the remaining candidate
 bodies were refused at the provider (Sacco's manual in every edition and language, Konheim, Marks, Schmeh, Deavours,
@@ -756,7 +756,7 @@ published attack specific to irregular stepping.
 ### Stage 6b · The taxonomy's own course: Lanaki, Lectures 10 and 15
 
 The course that supplied F2228-23 was keyword-screened across its other lessons (10–12, 14–18 fetched and searched for
-"Sacco", "Kryha", "isomorph"). Two lessons add facts on this line.
+"Sacco", "Kryha", "isomorph"). Three lessons add facts on this line.
 
 **Lecture 10** prints the course's own classification, and it settles what "irregular" means there: polyalphabetic
 systems are either periodic or non-periodic, and under the periodic head come "(1) Multiple Alphabet Ciphers ... (2)
@@ -785,6 +785,17 @@ dictates that the larger number is the proper." Where no patent repetition exist
 position tally and a possibilities matrix, factoring every combination for the highest probable common factor. So the
 classical method's output is a *period* — and a heuristic choice among divisors — from which columns follow; it does not
 read off a per-position step value, and its ambiguity is resolved by convention rather than by evidence.
+
+**Lecture 12**, "Cryptanalysis of Viggy's Extended Family", states what the isomorph/indirect-symmetry route can and
+cannot deliver once the chains are closed. Decimation — "a process of selection and derivation of a sequence of
+equivalent components according to some fixed interval" — turns an equivalent primary component into the latent original,
+but only conditionally: "any displacement interval which has a factor in common with the number of letters in the primary
+sequence will yield a secondary alphabet from which no complete chain of 26 equivalents can be derived"; even intervals
+give "half chains or 13 letter chains"; components sliding in opposite directions act like the 13 interval; and "only
+12 /26 alphabets will yield a complete equivalent primary component". The original keyword sequence is then recovered
+only by guessing three letters that look sequent and chaining at the matching interval. So the classical yield is an
+*equivalent* component plus a decimation analysis, and the naming of the original is a keyword-recognition step, not part
+of the cipher-text attack.
 
 ### Stage 5d · Reconciliation, final
 
@@ -824,6 +835,7 @@ or fit was made.
 | S2257-30 | [Lanaki, ACA Classical Cryptography Course, Lecture 15, "Statistical Attacks"](https://www.cryptogram.org/downloads/LANAKI%20Crypto%20Lessons/LESSON15.pdf) | The lecture that states the volume requirement and the isomorph caveat for unknown alphabets; cites Candela 1946 | **new** |
 | S2257-31 | [Lanaki, ACA Classical Cryptography Course, Lecture 10, "Polyalphabetic Substitution Systems I"](https://www.cryptogram.org/downloads/LANAKI%20Crypto%20Lessons/LESSON10.pdf) | The course's own classification, which files irregular progressive ciphers under the periodic head | **new** |
 | S2257-32 | [Lanaki, ACA Classical Cryptography Course, Lecture 11, "Cryptanalysis of Viggy's Family"](https://www.cryptogram.org/downloads/LANAKI%20Crypto%20Lessons/LESSON11.pdf) | Worked Kasiski period-finding with deltas, factors and the divisor ambiguity | **new** |
+| S2257-33 | [Lanaki, ACA Classical Cryptography Course, Lecture 12, "Cryptanalysis of Viggy's Extended Family"](https://www.cryptogram.org/downloads/LANAKI%20Crypto%20Lessons/LESSON12.pdf) | Decimation, half chains, and Friedman's coprime-interval rule for complete equivalent components | **new** |
 | — | Lanaki Lectures 10–12, 14, 16–18 | Keyword-screened only: "Sacco" occurs in the shared bibliography, no Kryha material, no additional isomorph statement | not counted |
 | — | Friedman, *Advanced Military Cryptography*, 1935 edition (item `41760719079986`) | Checked for an isomorph section: 6 occurrences of "progressi…", 0 of "isomorph" | not counted; no isomorph material |
 | — | *Elementary Military Cryptography*, Special Text No. 165 (1935) | Keyword-screened: 0 occurrences of "progressive", "isomorph", "idiomorph" | not counted |
@@ -847,13 +859,14 @@ or fit was made.
 | F2257-49 | S2257-30 | For an unknown cipher alphabet, "Data for solution by indirect symmetry by detection of isomorphs cannot be expected, for isomorphs may not be produced by the system"; solution needs "sufficient text to permit analysis of columns for superimposition diagram"; "Each column requires 15 - 20 letters minimum"; then indirect symmetry and cross-product column merging apply. | A worked course's own volume requirement for the unknown-alphabet case, and its caveat that the isomorph supply is not guaranteed — both absent from the taxonomy row that sent the record here. |
 | F2257-50 | S2257-30 | Of a never-repeating random key: "No method of attack will solve this because the system is not uniquely solvable"; the problem "is better defined when the running key constitutes intelligent text, or if it is used to encipher more than one message, or if it is the secondary result of the interaction of two or more short primary keys which go thru cycles". | Merged with F2257-49 (same lecture, same point): states the uniqueness condition under which any attack on a keyed schedule can succeed — reuse, intelligibility, or a cyclic generator — which is exactly the structure the worked Kryha cases exploit. |
 | F2257-51 | S2257-31 | "Polyalphabetic substitution systems consists of two general types; periodic and non-periodic"; under the periodic head, "Progressive Alphabet Ciphers in which a primary cipher alphabet and its 25 secondary alphabets are used either in regular succession, sliding the components one letter at a time, or in irregular order according to a prearranged shift". | The row F2228-23 belongs to a class the course itself files as periodic, with irregularity meaning a prearranged shift pattern — narrower than a progressive cipher with arbitrary, aperiodic steps. |
-| F2257-52 | S2257-32 | The three-step periodic solution: find the period, consolidate distributions, solve monoalphabetically; in the worked 140-letter example the repetition deltas (29, 45, 53, 77, 39, 17, 40, 26, 31, 9, 10, 4) point to "either 5 or 10", resolved by "Practice dictates that the larger number is the proper"; with no patent repeats, a position tally and possibilities matrix replace factoring. | Shows the method's actual yield (a period, plus a heuristic among its divisors) and that its ambiguities are settled by convention, not evidence. |
+| F2257-53 | S2257-33 | Decimation derives "a sequence of equivalent components according to some fixed interval"; "any displacement interval which has a factor in common with the number of letters in the primary sequence will yield a secondary alphabet from which no complete chain of 26 equivalents can be derived"; even intervals give "half chains or 13 letter chains"; opposite-direction sliding acts like 13; the original keyword is then found by guessing three sequent letters and chaining. | Fixes the isomorph family's actual yield: an equivalent component plus a decimation analysis, with the original recovered only by keyword recognition — the same relabelling boundary the record already met, now with the arithmetic condition attached. |
+| F2257-52 | S2257-32 | The three-step periodic solution: find the period, consolidate distributions, solve monoalphabetically; in the worked 140-letter example the repetition deltas (29, 45, 53, 77, 39, 17, 40, 26, 31, 9, 10, 4) point to "either 5 or 10", resolved by "Practice dictates that the larger number is the proper"; with no patent repeats, a position tally and possibilities matrix replace factoring. | Merged with F2257-47 (same method's mechanics, different body): shows the method's actual yield (a period, plus a heuristic among its divisors) and that its ambiguities are settled by convention, not evidence. |
 
 **Counting.** The table has 52 rows, but the counted total is **25**, the cap for the step: 17 rows are marked
 *supporting* (later sections of bodies credited at 2132/2136/2214/2228/2244/2254), 4 are marked *background* or
-*route negative* (F2257-43, -44, -45, -48), and six rows are absorbed as restatements — F2257-6 and -8 into F2257-5 (the
+*route negative* (F2257-43, -44, -45, -48), and seven rows are absorbed as restatements — F2257-6 and -8 into F2257-5 (the
 Sacco bibliography), -12 and -14 into F2257-10 (the machine's stepping and its reputation), -30 into F2257-13 (the cost
-of the 1933/1930 attacks), and -50 into F2257-49 (the uniqueness point). No row was deleted; the
+of the 1933/1930 attacks), -50 into F2257-49 (the uniqueness point), and -52 into F2257-47 (the method's mechanics). No row was deleted; the
 count is a counting decision, not an edit of the evidence.
 
 ## Ideas (session 3 additions, unrun)

@@ -221,3 +221,8 @@ matched. OCR spellings kept as printed.
     expected, for isomorphs may not be produced by the system"; "Each column requires 15 - 20 letters minimum"; "No
     method of attack will solve this because the system is not uniquely solvable"; bibliography entry "[CAND] Candela,
     Rosario, 'Isomorphism and its Application in Cryptanalytics', Cardanus Press, NYC 1946".
+64. **Lanaki, Lecture 12**, `lanaki12.txt`: "Decimation is a process of selection and derivation of a sequence of
+    equivalent components according to some fixed interval"; "any displacement interval which has a factor in common with
+    the number of letters in the primary sequence will yield a secondary alphabet from which no complete chain of 26
+    equivalents can be derived"; "Even number of intervals for sliding the alphabets will yield half chains or 13 letter
+    chains"; "only 12 /26 alphabets will yield a complete equivalent primary component".
