@@ -46,7 +46,7 @@ note, the receipts, `git log -3`; the reading clock already stood at 108 minutes
 new source was opened), 10:49 (110 minutes reached; every body on the stage list was already in the tables),
 10:49–10:50 (lane-1 housekeeping only: the four pending handoffs present at close — steps 2248, 2249, 2251 and
 2252 — folded into `notes/IDEAS.md` as 48 unrun rows in a new section above the 2247 fold, then the four pending
-files deleted), 10:50 (budget check, research map rebuild and its test), 10:52 (commit and push). Nothing was
+files deleted), 10:50 (budget check, research map rebuild and its test), 10:51 (commit and push). Nothing was
 re-read from the stages; the only content added to this note in sitting 4 is this clock line and the housekeeping
 paragraph under the ledger fold below. Reading for the step therefore stands at the 106 minutes recorded in
 sitting 3, with the 110-minute target not reached by four minutes; the shortfall is stated, not padded.
