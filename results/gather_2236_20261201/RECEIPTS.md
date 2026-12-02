@@ -409,6 +409,7 @@ Deleted after the note: `generated/gather2236_s5/` (one PDF, one extracted text,
 1.9 MB). The hashes above are enough for a byte-exact refetch. Nothing was created outside `notes/` and
 `results/`.
 
-**Total.** About 111 minutes of measured wall clock (23:04:40 → 00:56) with about 107 minutes of reading
-across five sittings; the base task's 120-minute reading floor and the continuation's 00:54 marker are
-recorded as shortfalls rather than padded with re-reads.
+**Total.** 109.3 minutes of measured wall clock (23:04:40 → 00:54) across five sittings, with reading
+estimated at 90–95 minutes once each sitting's note-writing is subtracted; the base task's 120-minute
+reading floor was not reached and the continuation's 00:54 marker arrived at the commit. Both are recorded
+as shortfalls rather than padded with re-reads.

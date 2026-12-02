@@ -1358,7 +1358,9 @@ formulas only (n = 83, log n = 4.4188406), checked once with `python3 -c`:
 `B = 16*84*83 = 111552` so `(B+1) n log n = 4.09136e7`, and for n = 81 in 9 × 9, `(1441)(81)(log 81) =
 5.12924e5`; `e^{-2} = 0.1353353`, `e^{-1} = 0.3678794`. Output archived as `ARITHMETIC_S5.txt`.
 
-**Step total, all five sittings.** 23:04:40 to 00:56 = **111.3 minutes of measured wall clock**. Reading was
-about 39 + 30 + 21 + 13 + 4 = about **107 minutes**, writing, checks and receipts the rest. The base task's
-120-minute reading floor was not reached and the continuation's 110-minute marker (00:54) fell inside the
-writing pass; both are recorded as shortfalls rather than padded with re-reads of pages already transcribed.
+**Step total, all five sittings.** 23:04:40 to 00:54 = **109.3 minutes of measured wall clock**, of which the
+reading blocks were about 39 + 30 + 21 + 13 + 4; since each sitting's note-writing is inside its block, the
+reading alone is roughly 90–95 minutes by the clock (an estimate, not a stopwatch figure). The base task's
+120-minute reading floor was not reached, and the continuation's 110-minute marker (00:54) arrived as the
+last edits and the commit were being made; both are recorded as shortfalls rather than padded with re-reads
+of pages already transcribed.
