@@ -22,7 +22,8 @@ boundaries, not exclusive blocks.
 ## Stage 1 — record check (struck before counting)
 
 `grep -i` over `notes/IDEAS.md`, `notes/EYE_FACTS.md`, `notes/GATHER_SHORTLIST.md` and `notes/gather/*.md` for
-the twelve assigned terms. Matching lines (IDEAS / EYE_FACTS / SHORTLIST / gather files): vowel harmony 0/0/0/2;
+the twelve assigned terms, at 09:02 UTC before any edit in this step (so the counts are the pre-fold state and
+this note's own rows do not inflate them). Matching lines (IDEAS / EYE_FACTS / SHORTLIST / gather files): vowel harmony 0/0/0/2;
 agglutinat 0/0/0/0; morpholog 6/0/0/3; syllab 10/0/0/15; phonotactic 0/0/0/0; geminat 0/0/0/2; entropy
 50/2/0/16; redundan 51/5/1/14; unicity 17/1/2/9; "index of coincidence" 0/0/0/8; "word length" 9/0/0/10.
 
