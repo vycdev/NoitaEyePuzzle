@@ -2,9 +2,9 @@
 
 Task: invented and asemic scripts — what art and fiction say about a system that looks like writing (step 2261, lane 3).
 Full note: [`notes/gather/GATHER_2261.md`](../gather/GATHER_2261.md), receipts in
-`results/gather_2261_20261202/`. Read-only gathering: 53 source rows read (the Codex Seraphinianus, Xu Bing's *Book
+`results/gather_2261_20261202/`. Read-only gathering: 54 source rows read (the Codex Seraphinianus, Xu Bing's *Book
 from the Sky*, asemic theory, Tengwar and Klingon *pIqaD*, the Indus/Vinča/pseudo-Kufic/pseudo-Hebrew/pseudo-runes
-literature, Byblos/Phaistos/Linear A/Rongorongo/Ugaritic, Enochian, Dongba, glossolalia, Twombly and Dermisache), 119 information items, 10 unrun ideas, 12 found-not-read rows and 11 dated refusals.
+literature, Byblos/Phaistos/Linear A/Rongorongo/Ugaritic, Enochian, Dongba, Hildegard's lingua ignota, glossolalia, Twombly and Dermisache), 122 information items, 10 unrun ideas, 12 found-not-read rows and 11 dated refusals.
 Nothing was run, fitted, scored or measured; no Eye input file was opened and no glyph was counted.
 
 Two-sentence summary for the ledger: I read what makers of invented scripts and asemic writing say about meaning and

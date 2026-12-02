@@ -16,7 +16,7 @@ this corner supplies documented cases and stated criteria. It serves no decode a
 
 **Five-line summary.**
 
-1. Fifty-three source rows were read across four named places — the Codex Seraphinianus (maker interviews, the Decodex,
+1. Fifty-four source rows were read across four named places — the Codex Seraphinianus (maker interviews, the Decodex,
    a scholarly essay, a computable-analysis thesis, a transliteration study and a statistical appraisal), Xu Bing's
    *Book from the Sky* (the artist's own account of carving it, two museum accounts, a curator's essay), asemic theory
    (the movement's definition, two scholarly treatments and three reviews) and two constructed scripts with published
@@ -372,6 +372,7 @@ Each line is one published criterion, its source, and what it would look like on
 | S2261-51 | [Cy Twombly, Wikipedia](https://en.wikipedia.org/wiki/Cy_Twombly) | asemic painting and its reception | §works |
 | S2261-52 | [Mirtha Dermisache, Wikipedia](https://en.wikipedia.org/wiki/Mirtha_Dermisache) | a 500-page asemic book | full |
 | S2261-53 | [Dongba script, Wikipedia](https://en.wikipedia.org/wiki/Dongba_script) | a living mnemonic pictography with author-dependent meanings | §description |
+| S2261-54 | [Lingua ignota, Wikipedia](https://en.wikipedia.org/wiki/Lingua_ignota) | Hildegard's 23 invented letters and 1,011-word glossary | full |
 
 ## Information items (F2261-n)
 
@@ -498,6 +499,9 @@ Each item is one checkable fact, the reading date is 2026-12-02 for all, and the
 | F2261-117 | S2261-51: a curator defends asemic marks as ordered by personal, uncodified rules. | "the art lies not so much in the finesse of the individual mark, but in the orchestration of a previously uncodified set of personal 'rules' about where to act and where not" | The art-critical statement of authored order without a decodable system. |
 | F2261-118 | S2261-53: a living mnemonic script's glyph count is fluid and its texts personalised. | "There are about a thousand glyphs, but this number is fluid as new glyphs are coined… texts are often personalized by the author's unique use of symbols" | A real culture where the inventory and the readings vary by author. |
 | F2261-119 | S2261-53: Dongba was a ritual prompt, with a syllabary used for records. | "The script was originally used as a prompt for the recitation of ritual texts. For inventories, contracts, and letters, the geba script was used" | Two scripts for two jobs: a mnemonic one for ritual, a syllabic one for records. |
+| F2261-120 | S2261-54: Hildegard's invented alphabet has 23 letters covering the Latin letters. | "Hildegard used an alphabet of 23 letters denominated litterae ignotae"; "covers the same letters as the contemporary Latin alphabet rather than any peculiar sounds" | A documented case where an invented script is a straight substitution alphabet. |
+| F2261-121 | S2261-54: the language is a relexified Latin with no independent grammar. | "it appears to be a partial relexification of Latin… a code or language formed by substituting new vocabulary into an existing grammar" | A claimed sacred language that is the author's own language with new words. |
+| F2261-122 | S2261-54: the glossary is ordered by a scala naturae and lacks verbs and function words. | "The glossary is in a hierarchical order (scala naturae)… Lacking are most adjectives, numbers, and grammatical terms, as well as any verbs" | A word list can look systematic (ordered) while being unusable as a language. |
 
 ## Ideas (I2261-n) — none was run
 
