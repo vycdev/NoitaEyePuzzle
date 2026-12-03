@@ -1,0 +1,592 @@
+{
+  "utc_from_date": "2026-12-03T10:39:37Z",
+  "controls": {
+    "targeted_checks": 7,
+    "indexed_replacement_controls": 2
+  },
+  "source_benchmark": {
+    "distinct_islands_in_union_menu": 40389,
+    "repeated_islands_in_union_menu": 2482,
+    "counts": {
+      "25_to_34_letters": {
+        "footprints": 18,
+        "equal_island_pair_candidates": 36,
+        "disjoint_equal_island_pairs": 13,
+        "replacement_witnesses": 2,
+        "replacement_different_runos": 0
+      },
+      "one_or_two_lines": {
+        "footprints": 32913,
+        "equal_island_pair_candidates": 14880,
+        "disjoint_equal_island_pairs": 12978,
+        "insertion_or_omission_witnesses": 434,
+        "insertion_or_omission_different_runos": 213,
+        "insertion_or_omission_formula_covered": 148,
+        "insertion_or_omission_formula_enclosed": 136,
+        "replacement_witnesses": 586,
+        "replacement_different_runos": 94,
+        "replacement_formula_covered": 124,
+        "replacement_formula_enclosed": 38
+      }
+    },
+    "witness_change_distributions": {
+      "25_to_34_letters": {
+        "replacement": {
+          "-2": 1,
+          "2": 1
+        }
+      },
+      "one_or_two_lines": {
+        "insertion_or_omission": {
+          "-42": 13,
+          "-38": 28,
+          "-21": 13,
+          "21": 5,
+          "-17": 15,
+          "19": 17,
+          "-19": 37,
+          "17": 13,
+          "41": 18,
+          "39": 16,
+          "-41": 7,
+          "-39": 6,
+          "18": 9,
+          "22": 5,
+          "-22": 6,
+          "43": 17,
+          "-43": 13,
+          "20": 17,
+          "-40": 71,
+          "-18": 26,
+          "40": 46,
+          "-20": 4,
+          "-23": 1,
+          "16": 3,
+          "36": 3,
+          "-37": 14,
+          "-44": 1,
+          "38": 1,
+          "-24": 3,
+          "-16": 1,
+          "42": 5
+        },
+        "replacement": {
+          "-1": 113,
+          "1": 138,
+          "22": 6,
+          "-21": 5,
+          "-23": 4,
+          "16": 1,
+          "-2": 79,
+          "20": 5,
+          "24": 1,
+          "-18": 10,
+          "-3": 44,
+          "-4": 25,
+          "-5": 18,
+          "-20": 2,
+          "3": 29,
+          "2": 71,
+          "17": 3,
+          "-22": 4,
+          "-8": 2,
+          "8": 1,
+          "19": 3,
+          "5": 3,
+          "-19": 2,
+          "18": 3,
+          "-6": 10,
+          "10": 1,
+          "4": 2,
+          "21": 1
+        }
+      }
+    },
+    "formula_covered_minimum_radius": {
+      "25_to_34_letters": {},
+      "one_or_two_lines": {
+        "insertion_or_omission": {
+          "3": 94,
+          "2": 42,
+          "4": 1,
+          "20": 1,
+          "24": 1,
+          "21": 1,
+          "22": 1,
+          "18": 3,
+          "9": 1,
+          "13": 1,
+          "23": 1,
+          "5": 1
+        },
+        "replacement": {
+          "4": 18,
+          "5": 18,
+          "2": 7,
+          "3": 19,
+          "21": 1,
+          "7": 13,
+          "6": 15,
+          "18": 1,
+          "8": 9,
+          "11": 6,
+          "12": 3,
+          "22": 1,
+          "13": 1,
+          "10": 6,
+          "9": 6
+        }
+      }
+    },
+    "first_examples": [
+      {
+        "runos": [
+          45,
+          50
+        ],
+        "file_row_spans": [
+          [
+            20422,
+            20426
+          ],
+          [
+            22716,
+            22718
+          ]
+        ],
+        "early_lines": [
+          "KANTOIKOHTUAKOVOA"
+        ],
+        "late_lines": [
+          "KUUTASEITSEMÄNKAHEKSAN"
+        ],
+        "gap_lines": [
+          [
+            "VATSANTÄYTTÄVAIKEATA",
+            "KANTOIKUUTAKAKSIKOLME",
+            "NELJÄNNENKIVIIENNENKI"
+          ],
+          [
+            "VATSANTÄYTTÄVAIKEATA"
+          ]
+        ],
+        "widths": [
+          17,
+          22
+        ],
+        "menus": [
+          "one_or_two_lines"
+        ],
+        "changes": -42,
+        "edits": [
+          "insertion_or_omission"
+        ],
+        "formula_radius": null,
+        "both_spans_enclose_formula": false
+      },
+      {
+        "runos": [
+          45,
+          50
+        ],
+        "file_row_spans": [
+          [
+            20422,
+            20426
+          ],
+          [
+            22716,
+            22718
+          ]
+        ],
+        "early_lines": [
+          "KANTOIKOHTUAKOVOA",
+          "VATSANTÄYTTÄVAIKEATA"
+        ],
+        "late_lines": [
+          "KUUTASEITSEMÄNKAHEKSAN"
+        ],
+        "gap_lines": [
+          [
+            "KANTOIKUUTAKAKSIKOLME",
+            "NELJÄNNENKIVIIENNENKI"
+          ],
+          []
+        ],
+        "widths": [
+          37,
+          22
+        ],
+        "menus": [
+          "one_or_two_lines"
+        ],
+        "changes": -42,
+        "edits": [
+          "insertion_or_omission"
+        ],
+        "formula_radius": null,
+        "both_spans_enclose_formula": false
+      },
+      {
+        "runos": [
+          45,
+          50
+        ],
+        "file_row_spans": [
+          [
+            20423,
+            20426
+          ],
+          [
+            22717,
+            22718
+          ]
+        ],
+        "early_lines": [
+          "VATSANTÄYTTÄVAIKEATA"
+        ],
+        "late_lines": [
+          "KUUTASEITSEMÄNKAHEKSAN"
+        ],
+        "gap_lines": [
+          [
+            "KANTOIKUUTAKAKSIKOLME",
+            "NELJÄNNENKIVIIENNENKI"
+          ],
+          []
+        ],
+        "widths": [
+          20,
+          22
+        ],
+        "menus": [
+          "one_or_two_lines"
+        ],
+        "changes": -42,
+        "edits": [
+          "insertion_or_omission"
+        ],
+        "formula_radius": null,
+        "both_spans_enclose_formula": false
+      },
+      {
+        "runos": [
+          18,
+          30
+        ],
+        "file_row_spans": [
+          [
+            8025,
+            8028
+          ],
+          [
+            14950,
+            14951
+          ]
+        ],
+        "early_lines": [
+          "SANANVIRKKOINOINNIMESI"
+        ],
+        "late_lines": [
+          "TEHKÄMMESULASOVINTO"
+        ],
+        "gap_lines": [
+          [
+            "ITSELAUSUIJAPAKISI",
+            "OIONVANHAVÄINÄMÖINEN"
+          ],
+          []
+        ],
+        "widths": [
+          22,
+          19
+        ],
+        "menus": [
+          "one_or_two_lines"
+        ],
+        "changes": -38,
+        "edits": [
+          "insertion_or_omission"
+        ],
+        "formula_radius": 3,
+        "both_spans_enclose_formula": true
+      },
+      {
+        "runos": [
+          38,
+          38
+        ],
+        "file_row_spans": [
+          [
+            17790,
+            17794
+          ],
+          [
+            17802,
+            17806
+          ]
+        ],
+        "early_lines": [
+          "SANANVIRKKOINOINNIMESI",
+          "KUNETLASKENEMINUA"
+        ],
+        "late_lines": [
+          "SEONSEPPOILMARINEN"
+        ],
+        "gap_lines": [
+          [
+            "LAULAIMEMERENKALAKSI",
+            "SYVÄNAALLONSIIKASEKSI"
+          ],
+          [
+            "METSÄHÄNMENETTELEIME",
+            "KÄRPÄKSIKIVENKOLOHON"
+          ]
+        ],
+        "widths": [
+          39,
+          18
+        ],
+        "menus": [
+          "one_or_two_lines"
+        ],
+        "changes": -1,
+        "edits": [
+          "replacement"
+        ],
+        "formula_radius": 4,
+        "both_spans_enclose_formula": true
+      },
+      {
+        "runos": [
+          38,
+          38
+        ],
+        "file_row_spans": [
+          [
+            17802,
+            17806
+          ],
+          [
+            17814,
+            17818
+          ]
+        ],
+        "early_lines": [
+          "SANANVIRKKOINOINNIMESI",
+          "KUNETLASKENEMINUA"
+        ],
+        "late_lines": [
+          "SEONSEPPOILMARINEN"
+        ],
+        "gap_lines": [
+          [
+            "METSÄHÄNMENETTELEIME",
+            "KÄRPÄKSIKIVENKOLOHON"
+          ],
+          [
+            "KIURUNAKIVERTELEIME",
+            "TAAKSIPILVENPIILEMÄHÄN"
+          ]
+        ],
+        "widths": [
+          39,
+          18
+        ],
+        "menus": [
+          "one_or_two_lines"
+        ],
+        "changes": 1,
+        "edits": [
+          "replacement"
+        ],
+        "formula_radius": 4,
+        "both_spans_enclose_formula": true
+      },
+      {
+        "runos": [
+          38,
+          38
+        ],
+        "file_row_spans": [
+          [
+            17790,
+            17795
+          ],
+          [
+            17802,
+            17807
+          ]
+        ],
+        "early_lines": [
+          "SANANVIRKKOINOINNIMESI",
+          "KUNETLASKENEMINUA"
+        ],
+        "late_lines": [
+          "SEONSEPPOILMARINEN",
+          "ITSETUONSANOIKSIVIRKKI"
+        ],
+        "gap_lines": [
+          [
+            "LAULAIMEMERENKALAKSI",
+            "SYVÄNAALLONSIIKASEKSI"
+          ],
+          [
+            "METSÄHÄNMENETTELEIME",
+            "KÄRPÄKSIKIVENKOLOHON"
+          ]
+        ],
+        "widths": [
+          39,
+          40
+        ],
+        "menus": [
+          "one_or_two_lines"
+        ],
+        "changes": -1,
+        "edits": [
+          "replacement"
+        ],
+        "formula_radius": 5,
+        "both_spans_enclose_formula": true
+      },
+      {
+        "runos": [
+          38,
+          38
+        ],
+        "file_row_spans": [
+          [
+            17802,
+            17807
+          ],
+          [
+            17814,
+            17819
+          ]
+        ],
+        "early_lines": [
+          "SANANVIRKKOINOINNIMESI",
+          "KUNETLASKENEMINUA"
+        ],
+        "late_lines": [
+          "SEONSEPPOILMARINEN",
+          "ITSETUONSANOIKSIVIRKKI"
+        ],
+        "gap_lines": [
+          [
+            "METSÄHÄNMENETTELEIME",
+            "KÄRPÄKSIKIVENKOLOHON"
+          ],
+          [
+            "KIURUNAKIVERTELEIME",
+            "TAAKSIPILVENPIILEMÄHÄN"
+          ]
+        ],
+        "widths": [
+          39,
+          40
+        ],
+        "menus": [
+          "one_or_two_lines"
+        ],
+        "changes": 1,
+        "edits": [
+          "replacement"
+        ],
+        "formula_radius": 5,
+        "both_spans_enclose_formula": true
+      },
+      {
+        "runos": [
+          1,
+          7
+        ],
+        "file_row_spans": [
+          [
+            255,
+            257
+          ],
+          [
+            2455,
+            2458
+          ]
+        ],
+        "early_lines": [
+          "IÄKSENIILMANALLE"
+        ],
+        "late_lines": [
+          "AALTOJENAJELTAVAKSI"
+        ],
+        "gap_lines": [
+          [
+            "TUULENTUUITELTAVAKSI"
+          ],
+          [
+            "KUUKSIPÄIVÄKSIKULULLE",
+            "TUULTENTUUITELTAVAKSI"
+          ]
+        ],
+        "widths": [
+          16,
+          19
+        ],
+        "menus": [
+          "one_or_two_lines"
+        ],
+        "changes": 22,
+        "edits": [
+          "replacement"
+        ],
+        "formula_radius": null,
+        "both_spans_enclose_formula": false
+      },
+      {
+        "runos": [
+          1,
+          7
+        ],
+        "file_row_spans": [
+          [
+            255,
+            258
+          ],
+          [
+            2455,
+            2459
+          ]
+        ],
+        "early_lines": [
+          "IÄKSENIILMANALLE"
+        ],
+        "late_lines": [
+          "AALTOJENAJELTAVAKSI",
+          "NÄILLÄVÄLJILLÄVESILLÄ"
+        ],
+        "gap_lines": [
+          [
+            "TUULENTUUITELTAVAKSI"
+          ],
+          [
+            "KUUKSIPÄIVÄKSIKULULLE",
+            "TUULTENTUUITELTAVAKSI"
+          ]
+        ],
+        "widths": [
+          16,
+          40
+        ],
+        "menus": [
+          "one_or_two_lines"
+        ],
+        "changes": 22,
+        "edits": [
+          "replacement"
+        ],
+        "formula_radius": null,
+        "both_spans_enclose_formula": false
+      }
+    ]
+  },
+  "seconds_before_write": 0.932941958
+}

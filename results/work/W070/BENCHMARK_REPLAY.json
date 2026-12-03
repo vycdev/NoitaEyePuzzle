@@ -1,0 +1,261 @@
+{
+  "utc_from_date": "2026-12-03T10:40:49Z",
+  "verified_counts": {
+    "25_to_34_letters": {
+      "footprints": 18,
+      "equal_island_pair_candidates": 36,
+      "disjoint_equal_island_pairs": 13,
+      "replacement_witnesses": 2,
+      "replacement_different_runos": 0
+    },
+    "one_or_two_lines": {
+      "footprints": 32913,
+      "equal_island_pair_candidates": 14880,
+      "disjoint_equal_island_pairs": 12978,
+      "insertion_or_omission_witnesses": 434,
+      "insertion_or_omission_different_runos": 213,
+      "replacement_witnesses": 586,
+      "replacement_different_runos": 94,
+      "insertion_or_omission_formula_covered": 148,
+      "insertion_or_omission_formula_enclosed": 136,
+      "replacement_formula_covered": 124,
+      "replacement_formula_enclosed": 38
+    }
+  },
+  "independently_selected_examples": [
+    {
+      "menu": "one_or_two_lines",
+      "edit": "insertion_or_omission",
+      "witnesses": [
+        {
+          "runos": [
+            3,
+            7
+          ],
+          "source_rows": [
+            [
+              968,
+              969
+            ],
+            [
+              2627,
+              2629
+            ]
+          ],
+          "islands": [
+            [
+              "VAKAVANHAVÄINÄMÖINEN"
+            ],
+            [
+              "SANANVIRKKOINOINNIMESI"
+            ]
+          ],
+          "gaps": [
+            [],
+            [
+              "PÄÄTÄNSÄKOHOTTELEVI"
+            ]
+          ],
+          "signed_change": 19,
+          "cover_radius": 2,
+          "enclosing_radius": 2
+        },
+        {
+          "runos": [
+            3,
+            16
+          ],
+          "source_rows": [
+            [
+              968,
+              969
+            ],
+            [
+              6637,
+              6639
+            ]
+          ],
+          "islands": [
+            [
+              "VAKAVANHAVÄINÄMÖINEN"
+            ],
+            [
+              "SANANVIRKKOINOINNIMESI"
+            ]
+          ],
+          "gaps": [
+            [],
+            [
+              "TIETÄJÄIÄNIKUINEN"
+            ]
+          ],
+          "signed_change": 17,
+          "cover_radius": 2,
+          "enclosing_radius": 2
+        }
+      ]
+    },
+    {
+      "menu": "one_or_two_lines",
+      "edit": "replacement",
+      "witnesses": [
+        {
+          "runos": [
+            7,
+            16
+          ],
+          "source_rows": [
+            [
+              2627,
+              2629
+            ],
+            [
+              6637,
+              6639
+            ]
+          ],
+          "islands": [
+            [
+              "VAKAVANHAVÄINÄMÖINEN"
+            ],
+            [
+              "SANANVIRKKOINOINNIMESI"
+            ]
+          ],
+          "gaps": [
+            [
+              "PÄÄTÄNSÄKOHOTTELEVI"
+            ],
+            [
+              "TIETÄJÄIÄNIKUINEN"
+            ]
+          ],
+          "signed_change": -2,
+          "cover_radius": 2,
+          "enclosing_radius": 2
+        },
+        {
+          "runos": [
+            7,
+            37
+          ],
+          "source_rows": [
+            [
+              2627,
+              2629
+            ],
+            [
+              17598,
+              17601
+            ]
+          ],
+          "islands": [
+            [
+              "VAKAVANHAVÄINÄMÖINEN"
+            ],
+            [
+              "SANANVIRKKOINOINNIMESI"
+            ]
+          ],
+          "gaps": [
+            [
+              "PÄÄTÄNSÄKOHOTTELEVI"
+            ],
+            [
+              "KATSAHTIKUVOATUOTA",
+              "LUOPISILMÄTKULLANPÄÄLLE"
+            ]
+          ],
+          "signed_change": 22,
+          "cover_radius": 3,
+          "enclosing_radius": 3
+        }
+      ]
+    },
+    {
+      "menu": "25_to_34_letters",
+      "edit": "replacement",
+      "witnesses": [
+        {
+          "runos": [
+            46,
+            46
+          ],
+          "source_rows": [
+            [
+              21256,
+              21261
+            ],
+            [
+              21264,
+              21269
+            ]
+          ],
+          "islands": [
+            [
+              "ENOTAOSATTOMAKSI",
+              "ENKÄAIVANAINOAKSI"
+            ],
+            [
+              "ENOTAOSATTOMAKSI",
+              "ENKÄAIVANAINOAKSI"
+            ]
+          ],
+          "gaps": [
+            [
+              "OTANMAOTSOLTAKORVAN",
+              "KORVANENTISENAVUKSI"
+            ],
+            [
+              "OTANMAOTSANOTSOLTA",
+              "OTSANENTISENAVUKSI"
+            ]
+          ],
+          "signed_change": -2,
+          "cover_radius": null,
+          "enclosing_radius": null
+        },
+        {
+          "runos": [
+            46,
+            46
+          ],
+          "source_rows": [
+            [
+              21264,
+              21269
+            ],
+            [
+              21272,
+              21277
+            ]
+          ],
+          "islands": [
+            [
+              "ENOTAOSATTOMAKSI",
+              "ENKÄAIVANAINOAKSI"
+            ],
+            [
+              "ENOTAOSATTOMAKSI",
+              "ENKÄAIVANAINOAKSI"
+            ]
+          ],
+          "gaps": [
+            [
+              "OTANMAOTSANOTSOLTA",
+              "OTSANENTISENAVUKSI"
+            ],
+            [
+              "OTANMAOTSOLTAKIELEN",
+              "KIELENENTISENAVUKSI"
+            ]
+          ],
+          "signed_change": 2,
+          "cover_radius": null,
+          "enclosing_radius": null
+        }
+      ]
+    }
+  ],
+  "seconds_before_write": 1.3392734169999998
+}
