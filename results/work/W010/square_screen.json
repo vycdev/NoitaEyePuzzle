@@ -1,0 +1,585 @@
+{
+  "scanner_controls": {
+    "arbitrary_words": 9841,
+    "arbitrary_no_double_words": 766,
+    "arbitrary_no_double_words_with_ABAB": 444,
+    "fixtures": [
+      "distinct_ABAB",
+      "different_order",
+      "same_set_only",
+      "split_panel_first",
+      "split_panel_second",
+      "last_cell_h8"
+    ]
+  },
+  "ring_controls": {
+    "grid": [
+      {
+        "ring_slots": 2,
+        "letters": 1,
+        "cases": 2,
+        "private_ABA": 0,
+        "private_ABAB": 0,
+        "shared_ABAB": 0
+      },
+      {
+        "ring_slots": 2,
+        "letters": 2,
+        "cases": 64,
+        "private_ABA": 16,
+        "private_ABAB": 0,
+        "shared_ABAB": 8
+      },
+      {
+        "ring_slots": 2,
+        "letters": 3,
+        "cases": 648,
+        "private_ABA": 144,
+        "private_ABAB": 0,
+        "shared_ABAB": 108
+      },
+      {
+        "ring_slots": 3,
+        "letters": 1,
+        "cases": 3,
+        "private_ABA": 0,
+        "private_ABAB": 0,
+        "shared_ABAB": 0
+      },
+      {
+        "ring_slots": 3,
+        "letters": 2,
+        "cases": 144,
+        "private_ABA": 24,
+        "private_ABAB": 0,
+        "shared_ABAB": 0
+      },
+      {
+        "ring_slots": 3,
+        "letters": 3,
+        "cases": 2187,
+        "private_ABA": 324,
+        "private_ABAB": 0,
+        "shared_ABAB": 54
+      },
+      {
+        "ring_slots": 4,
+        "letters": 1,
+        "cases": 4,
+        "private_ABA": 0,
+        "private_ABAB": 0,
+        "shared_ABAB": 0
+      },
+      {
+        "ring_slots": 4,
+        "letters": 2,
+        "cases": 256,
+        "private_ABA": 32,
+        "private_ABAB": 0,
+        "shared_ABAB": 0
+      },
+      {
+        "ring_slots": 4,
+        "letters": 3,
+        "cases": 5184,
+        "private_ABA": 576,
+        "private_ABAB": 0,
+        "shared_ABAB": 72
+      },
+      {
+        "ring_slots": 5,
+        "letters": 1,
+        "cases": 5,
+        "private_ABA": 0,
+        "private_ABAB": 0,
+        "shared_ABAB": 0
+      },
+      {
+        "ring_slots": 5,
+        "letters": 2,
+        "cases": 400,
+        "private_ABA": 40,
+        "private_ABAB": 0,
+        "shared_ABAB": 0
+      },
+      {
+        "ring_slots": 5,
+        "letters": 3,
+        "cases": 10125,
+        "private_ABA": 900,
+        "private_ABAB": 0,
+        "shared_ABAB": 90
+      }
+    ],
+    "totals": {
+      "cases": 19022,
+      "private_ABA": 2056,
+      "private_ABAB": 0,
+      "shared_ABAB": 332
+    },
+    "first_shared_ABAB": {
+      "ring_slots": 2,
+      "readers": [
+        0,
+        1
+      ],
+      "source": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "output": [
+        0,
+        1,
+        0,
+        1
+      ]
+    },
+    "first_private_ABA": {
+      "ring_slots": 2,
+      "readers": [
+        0,
+        1
+      ],
+      "source": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "output": [
+        0,
+        1,
+        2,
+        1
+      ],
+      "start": 1
+    },
+    "one_site_private_output": [
+      0,
+      1,
+      0,
+      1
+    ]
+  },
+  "eye": {
+    "inputs_sha256": {
+      "data/derived/trigrams.csv": "5b29cbef844adecf90b8c77ee9f9a47b125c26d78c91017bce0d432a6d38a466",
+      "data/derived/messages.json": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08"
+    },
+    "panels": {
+      "E1": {
+        "body_length": 98,
+        "comparisons": {
+          "double": 97,
+          "literal": 2304,
+          "multiset": 528,
+          "ABAB": 95
+        },
+        "hits": {
+          "double": {
+            "count": 0,
+            "by_half_length": {},
+            "smallest_half_length": null,
+            "first_witness": null
+          },
+          "literal": {
+            "count": 0,
+            "by_half_length": {},
+            "smallest_half_length": null,
+            "first_witness": null
+          },
+          "multiset": {
+            "count": 0,
+            "by_half_length": {},
+            "smallest_half_length": null,
+            "first_witness": null
+          },
+          "reordered": {
+            "count": 0,
+            "by_half_length": {},
+            "smallest_half_length": null,
+            "first_witness": null
+          },
+          "ABAB": {
+            "count": 0,
+            "by_half_length": {},
+            "smallest_half_length": null,
+            "first_witness": null
+          }
+        }
+      },
+      "W1": {
+        "body_length": 102,
+        "comparisons": {
+          "double": 101,
+          "literal": 2500,
+          "multiset": 552,
+          "ABAB": 99
+        },
+        "hits": {
+          "double": {
+            "count": 0,
+            "by_half_length": {},
+            "smallest_half_length": null,
+            "first_witness": null
+          },
+          "literal": {
+            "count": 0,
+            "by_half_length": {},
+            "smallest_half_length": null,
+            "first_witness": null
+          },
+          "multiset": {
+            "count": 0,
+            "by_half_length": {},
+            "smallest_half_length": null,
+            "first_witness": null
+          },
+          "reordered": {
+            "count": 0,
+            "by_half_length": {},
+            "smallest_half_length": null,
+            "first_witness": null
+          },
+          "ABAB": {
+            "count": 0,
+            "by_half_length": {},
+            "smallest_half_length": null,
+            "first_witness": null
+          }
+        }
+      },
+      "E2": {
+        "body_length": 117,
+        "comparisons": {
+          "double": 116,
+          "literal": 3306,
+          "multiset": 642,
+          "ABAB": 114
+        },
+        "hits": {
+          "double": {
+            "count": 0,
+            "by_half_length": {},
+            "smallest_half_length": null,
+            "first_witness": null
+          },
+          "literal": {
+            "count": 0,
+            "by_half_length": {},
+            "smallest_half_length": null,
+            "first_witness": null
+          },
+          "multiset": {
+            "count": 0,
+            "by_half_length": {},
+            "smallest_half_length": null,
+            "first_witness": null
+          },
+          "reordered": {
+            "count": 0,
+            "by_half_length": {},
+            "smallest_half_length": null,
+            "first_witness": null
+          },
+          "ABAB": {
+            "count": 0,
+            "by_half_length": {},
+            "smallest_half_length": null,
+            "first_witness": null
+          }
+        }
+      },
+      "W2": {
+        "body_length": 101,
+        "comparisons": {
+          "double": 100,
+          "literal": 2450,
+          "multiset": 546,
+          "ABAB": 98
+        },
+        "hits": {
+          "double": {
+            "count": 0,
+            "by_half_length": {},
+            "smallest_half_length": null,
+            "first_witness": null
+          },
+          "literal": {
+            "count": 0,
+            "by_half_length": {},
+            "smallest_half_length": null,
+            "first_witness": null
+          },
+          "multiset": {
+            "count": 0,
+            "by_half_length": {},
+            "smallest_half_length": null,
+            "first_witness": null
+          },
+          "reordered": {
+            "count": 0,
+            "by_half_length": {},
+            "smallest_half_length": null,
+            "first_witness": null
+          },
+          "ABAB": {
+            "count": 0,
+            "by_half_length": {},
+            "smallest_half_length": null,
+            "first_witness": null
+          }
+        }
+      },
+      "E3": {
+        "body_length": 136,
+        "comparisons": {
+          "double": 135,
+          "literal": 4489,
+          "multiset": 756,
+          "ABAB": 133
+        },
+        "hits": {
+          "double": {
+            "count": 0,
+            "by_half_length": {},
+            "smallest_half_length": null,
+            "first_witness": null
+          },
+          "literal": {
+            "count": 0,
+            "by_half_length": {},
+            "smallest_half_length": null,
+            "first_witness": null
+          },
+          "multiset": {
+            "count": 0,
+            "by_half_length": {},
+            "smallest_half_length": null,
+            "first_witness": null
+          },
+          "reordered": {
+            "count": 0,
+            "by_half_length": {},
+            "smallest_half_length": null,
+            "first_witness": null
+          },
+          "ABAB": {
+            "count": 0,
+            "by_half_length": {},
+            "smallest_half_length": null,
+            "first_witness": null
+          }
+        }
+      },
+      "W3": {
+        "body_length": 123,
+        "comparisons": {
+          "double": 122,
+          "literal": 3660,
+          "multiset": 678,
+          "ABAB": 120
+        },
+        "hits": {
+          "double": {
+            "count": 0,
+            "by_half_length": {},
+            "smallest_half_length": null,
+            "first_witness": null
+          },
+          "literal": {
+            "count": 0,
+            "by_half_length": {},
+            "smallest_half_length": null,
+            "first_witness": null
+          },
+          "multiset": {
+            "count": 0,
+            "by_half_length": {},
+            "smallest_half_length": null,
+            "first_witness": null
+          },
+          "reordered": {
+            "count": 0,
+            "by_half_length": {},
+            "smallest_half_length": null,
+            "first_witness": null
+          },
+          "ABAB": {
+            "count": 0,
+            "by_half_length": {},
+            "smallest_half_length": null,
+            "first_witness": null
+          }
+        }
+      },
+      "E4": {
+        "body_length": 118,
+        "comparisons": {
+          "double": 117,
+          "literal": 3364,
+          "multiset": 648,
+          "ABAB": 115
+        },
+        "hits": {
+          "double": {
+            "count": 0,
+            "by_half_length": {},
+            "smallest_half_length": null,
+            "first_witness": null
+          },
+          "literal": {
+            "count": 0,
+            "by_half_length": {},
+            "smallest_half_length": null,
+            "first_witness": null
+          },
+          "multiset": {
+            "count": 0,
+            "by_half_length": {},
+            "smallest_half_length": null,
+            "first_witness": null
+          },
+          "reordered": {
+            "count": 0,
+            "by_half_length": {},
+            "smallest_half_length": null,
+            "first_witness": null
+          },
+          "ABAB": {
+            "count": 0,
+            "by_half_length": {},
+            "smallest_half_length": null,
+            "first_witness": null
+          }
+        }
+      },
+      "W4": {
+        "body_length": 119,
+        "comparisons": {
+          "double": 118,
+          "literal": 3422,
+          "multiset": 654,
+          "ABAB": 116
+        },
+        "hits": {
+          "double": {
+            "count": 0,
+            "by_half_length": {},
+            "smallest_half_length": null,
+            "first_witness": null
+          },
+          "literal": {
+            "count": 0,
+            "by_half_length": {},
+            "smallest_half_length": null,
+            "first_witness": null
+          },
+          "multiset": {
+            "count": 0,
+            "by_half_length": {},
+            "smallest_half_length": null,
+            "first_witness": null
+          },
+          "reordered": {
+            "count": 0,
+            "by_half_length": {},
+            "smallest_half_length": null,
+            "first_witness": null
+          },
+          "ABAB": {
+            "count": 0,
+            "by_half_length": {},
+            "smallest_half_length": null,
+            "first_witness": null
+          }
+        }
+      },
+      "E5": {
+        "body_length": 113,
+        "comparisons": {
+          "double": 112,
+          "literal": 3080,
+          "multiset": 618,
+          "ABAB": 110
+        },
+        "hits": {
+          "double": {
+            "count": 0,
+            "by_half_length": {},
+            "smallest_half_length": null,
+            "first_witness": null
+          },
+          "literal": {
+            "count": 0,
+            "by_half_length": {},
+            "smallest_half_length": null,
+            "first_witness": null
+          },
+          "multiset": {
+            "count": 0,
+            "by_half_length": {},
+            "smallest_half_length": null,
+            "first_witness": null
+          },
+          "reordered": {
+            "count": 0,
+            "by_half_length": {},
+            "smallest_half_length": null,
+            "first_witness": null
+          },
+          "ABAB": {
+            "count": 0,
+            "by_half_length": {},
+            "smallest_half_length": null,
+            "first_witness": null
+          }
+        }
+      }
+    },
+    "comparisons": {
+      "double": 1018,
+      "literal": 28575,
+      "multiset": 5622,
+      "ABAB": 1000
+    },
+    "hits": {
+      "double": {
+        "count": 0,
+        "by_half_length": {},
+        "smallest_half_length": null,
+        "first_witness": null
+      },
+      "literal": {
+        "count": 0,
+        "by_half_length": {},
+        "smallest_half_length": null,
+        "first_witness": null
+      },
+      "multiset": {
+        "count": 0,
+        "by_half_length": {},
+        "smallest_half_length": null,
+        "first_witness": null
+      },
+      "reordered": {
+        "count": 0,
+        "by_half_length": {},
+        "smallest_half_length": null,
+        "first_witness": null
+      },
+      "ABAB": {
+        "count": 0,
+        "by_half_length": {},
+        "smallest_half_length": null,
+        "first_witness": null
+      }
+    }
+  },
+  "seconds": {
+    "controls": 1.3293092499999999,
+    "eye": 0.1076745830000001
+  }
+}
