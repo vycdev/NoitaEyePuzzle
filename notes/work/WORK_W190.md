@@ -1,0 +1,104 @@
+# W190 — Separate traversal from stream splitting in the isomorph count (Codex worker, GPT-6.2 Sol, 2026-12-03T22:40:13Z–2026-12-03T22:54:03Z UTC)
+
+## Result
+
+The standard nine streams reproduce Lymm's 72 families, 194 occurrences and score 741.05 with Shared Sections enabled.
+Tuska's separate 18 streams reproduce all 28 published order examples and the 390 same-column matches, while the viewer gives 16 families, 33 occurrences and 79.26.
+Joining the two orientations **inside each physical row pair** gives nine streams and reproduces all three alternate viewer totals exactly: 22 families, 47 occurrences and 107.70.
+This identifies a nine-versus-nine recipe for the published 50-family deficit. The original viewer input is unavailable, the prespecified 18-stream comparison remains unresolved, and the reading order of the plaintext is unknown.
+
+## Test as fixed before running
+
+Fixed 2026-12-03T22:42:03Z before opening the derived panels or running any scanner. F2162-5 and F2224-16 report 72 families, 194 occurrences and viewer score 741.05 in standard order and 22, 47 and 107.70 in the alternate 18 halves. CHECK_2224 identifies the stream-count confound. Targeted searches for I2224-4, Tuska, the published deficit, and stream-splitting terms in IDEAS.md and the research map found no completed matched comparison. W160 reconstructs endpoint-anchored January/September/constructive catalogues with different selection rules and provides the repeat signatures to reuse. [F2162-5](../gather/GATHER_2162.md#information) · [F2224-16](../gather/GATHER_2224.md#information) · [CHECK_2224](../check/CHECK_2224.md#ideas) · [W160](WORK_W160.md)
+
+Rebuild all framed triangles from the paired physical rows in `data/derived/messages.json`, with natural panel order E1,W1,E2,W2,E3,W3,E4,W4,E5. Cross-check all coordinates, digits and values against the JSON and all available triangle fields against `data/derived/trigrams.csv`. The two accounts omit exact direction and viewer toggles, so consult the pinned public exchange and the latest mainline Isomorph Viewer revision as of the post. Tuska's examples put the even-indexed trigrams of each standard row pair in D left to right and the odd-indexed ones in U right to left, with row pairs top to bottom in both streams. Reversal is per row pair. D and U here are Tuska's labels, which need not match the data's geometric triangle names. Require exact agreement with the published E1/W1 first sections and all 24 posted seven-symbol slices at their printed stream offsets. Preserve frame cells as in the source. [Tuska and Lymm, April 18](https://github.com/lamia-zamia/Noita_eyes/blob/6dfd9022505e73b46e5481450cea65f2b9b0ef7f/corpus/threads/silm%C3%A4-cryptography-817530812454010910.md#L94169-L94283) · [Viewer generator](https://github.com/tomster12/isomorph-viewer/blob/bbce8433df01c0b9c250d0a1b4bbb33e7db5b0e6/index.js#L142-L242) · [Viewer filters](https://github.com/tomster12/isomorph-viewer/blob/bbce8433df01c0b9c250d0a1b4bbb33e7db5b0e6/index.js#L472-L578)
+
+Scan every contiguous window of length 2–40, inclusive, including each stream's final legal start. Both endpoints must repeat within the window. A family is its full canonical equality signature. Require at least two distinct repeated glyph types and at least two occurrences. Use the viewer defaults with Shared Sections, Remove Overlaps and Sub Patterns unchecked. Two different literal sequences are required. Overlapping occurrences count, and literal duplicates remain in a family once it qualifies. There are no extensions, subpattern additions or nested-family removals. Check score to two decimals using the viewer's truncated binomial sum and trial count `total length − stream count × width`, with the group score based on its counts before the optional display filter. It is a historical display score. For the historical replay only, predeclare the four Shared Sections × Remove Overlaps settings (both values each, Sub Patterns off) as a recipe diagnostic. Exact 72/194/741.05 and 22/47/107.70 under the default plus exact order samples unlock the matched comparison. A default reconstruction discrepancy earns a recipe report even if a diagnostic setting explains it. [Viewer defaults](https://github.com/tomster12/isomorph-viewer/blob/bbce8433df01c0b9c250d0a1b4bbb33e7db5b0e6/index.html#L42-L66)
+
+After the historical replay compare the four cells S9 (standard), S18 (cut the standard panel after exactly its alternate D length), A9 (D then U concatenated in each panel) and A18 (the separate D and U streams). Pair S18 and A18 have exactly the same stream lengths in the same order. Separately rerun A9 with join-spanning windows forbidden *before* grouping, and require equality to A18 after remapping offsets. For each cell report families, retained occurrences, eligible window counts and distinct unordered original-panel pairs supported by two nonliteral matched windows both excluding the physical frame cells. Deduplicate panel pairs across halves and families, and separately count distinct pairs of ordered physical windows. These pair counts describe catalogue support without assuming independent statistical observations. Keep both signed effects for cutting, both effects for traversal, and their interaction. Independently rescan with previous-occurrence distances, require exact family and start equality and replay every family unique to either member of each of the four factorial edges directly from the ordered physical triples. Report paired raw-window and catalogue differences for the join audit.
+
+The queue prediction passes if `D18 = families(S18) − families(A18) < 25`. Report the literal change from the historical 50 plus the direction of the difference. Eight synthetic cases with two renamed copies of a repeat pattern must recover the named wide family while joined and lose its named cross-cut occurrences after cutting. Use 99 shuffles with Python `random.Random(1902224)` that permute whole trigram values independently within each panel and geometric triangle orientation, preserving the exact stratum histograms and both coordinate orders. One draw feeds all four cells and the join audit. Use upper-tail plus-one ranks for `50 − D18` evaluated generically as `S9 − S18` on each draw, and residual `D18`. Two primary null contrasts use Holm at .05. A replayed positive contrast beyond this null after correction is a scoped structural SIGNAL. The quantitative prediction has its own strict threshold and can fail even if another contrast passes calibration. If both contrasts are ordinary under the null and the prediction fails, report NOTHING for this menu. A failed reconstruction or inconclusive replay is UNCLEAR. No readable text is sought.
+
+### Follow-up 1. Locate a source-recipe discrepancy
+
+Fixed 2026-12-03T22:46:09Z after the historical replay failed and before running these diagnostics. Restrict the work to reconstructing the two published arms. Independently enumerate the equality relation as all equal index pairs, trim to the repeated endpoints, and require identical family and occurrence sets to the canonical and previous-distance implementations. Recompute the display score by the viewer's direct binomial sum with double-precision early stopping. Verify ordering on both the physical row-pair partition and literal blocks of 26 standard trigrams, since Tuska's next-day clarification specifically says 26. Test three possible meanings of the separately published 338/390 column match counts, counting `g-1`, `g`, or `g*(g-1)/2` for each column–glyph group of size `g >= 2`. Require a common rule to match both reported totals. [April 18 column comparison](https://github.com/lamia-zamia/Noita_eyes/blob/6dfd9022505e73b46e5481450cea65f2b9b0ef7f/corpus/threads/silm%C3%A4-cryptography-817530812454010910.md#L94225-L94233) · [April 19 clarification](https://github.com/lamia-zamia/Noita_eyes/blob/6dfd9022505e73b46e5481450cea65f2b9b0ef7f/corpus/threads/silm%C3%A4-cryptography-817530812454010910.md#L94463-L94503)
+
+For the partial last 26-trigram block only, run all eight combinations of keeping/exchanging the two parity assignments and reversing/keeping each other's within-tail direction, plus one complete-blocks-only arm. Apply each policy uniformly to all panels. Record archive-example survival as well as viewer totals under shared sections retained and overlaps allowed, the compatible standard setting. Since the relative ordering of complete blocks is constrained by the archived examples, do not vary it. A tail policy is compatible only if it preserves all 28 order checks and reproduces all three alternate totals. Report every tested policy, including its loaded length and count of patterns with each multiplicity.
+
+On the canonical standard and fully populated alternate streams only, diagnose filter transcription with a shared cap in 38–42, repeated-type floors 1, 2 and 3, and one alternative interpretation of the threshold using at least two repeat links. Use the same filter in both arms, Shared Sections on, Remove Overlaps off. Single-link patterns have score zero under the viewer source. A recipe candidate needs exact displayed triples in both arms plus all 28 order examples. Separately test the effect of enabling the dated viewer's Sub Patterns option with the documented default distance 2, using its same-length internal repeat deletions. The option can admit singleton families but leaves already eligible family memberships intact when Remove Overlaps is off. Check both shared-section settings. Treat these finite diagnostics as source-recipe checks. Any numerical match found through this diagnostic menu provides compatibility evidence and leaves the original stopped comparison ungraded.
+
+### Follow-up 2. Test literal implementations of the alternate reading
+
+Fixed 2026-12-03T22:48:51Z after the recipe diagnostics, before computing these variant catalogues. Tuska's published examples and 338/390 calculation support the physical-row convention. Lymm's published implementation or input is absent. Test whether a second implementer could have interpreted the reversal or half assignment differently and produced exactly 22 families, 47 occurrences, a score of 107.70, and exactly two three-occurrence families with none higher. Test the complete 32-declaration menu on A18 only. Split each physical row pair by parity or at its contiguous ceiling midpoint. Preserve each track as a separate stream. Independently give each track forward scan, within-row reversal, reversed row order or whole-stream reversal. Keep the 40/2 viewer settings and the Shared Sections choice that reproduced the standard row of the report. Compare the candidate and occurrence sets from the two scanners, use both score implementations, and record example matches and pairwise column totals for each declaration. As a positive control require the catalogue's score and histogram of multiplicities to be invariant under whole reversal of both streams, with each family and occurrence remapped by order reversal. Exact tally-only matches with failed order checks identify a possible alternate implementation. A candidate matching every check is compatible with the public recipe and leaves the predeclared comparison ungraded.
+
+### Follow-up 3. Check row-local grouping and certify the scanner score bound
+
+Fixed 2026-12-03T22:50:10Z before these runs. Divides By Zero described a competing interpretation with one stream per panel and lower triangles following upper triangles on each line. Scan that recipe with the two orientations in either order and each orientation read left to right or right to left within each row pair, an eight-recipe menu. Each joins the orientations inside each row pair before visiting the next row. Use the same viewer settings and tally criterion as Follow-up 2. Keep the 18-stream column statistic as corroboration of Tuska's recipe. This rival is only a possible explanation of the reported viewer tally. [April 19 discussion](https://github.com/lamia-zamia/Noita_eyes/blob/6dfd9022505e73b46e5481450cea65f2b9b0ef7f/corpus/threads/silm%C3%A4-cryptography-817530812454010910.md#L94484-L94503)
+
+For the established 18 streams and lengths 2–40, upper-bound the dated viewer score by summing the unfiltered scores of every signature with two or more occurrences and at least one repeated type. This includes all positive-score groups for all viewer display settings: the minimum-type, Shared Sections and Remove Overlaps options only remove groups or occurrences after scoring, and Sub Patterns only adds singleton groups with score zero. Check the bound with both score methods. If it is below 107.70, those controls cannot account for the difference on this input. Save the two historical coordinate lists and replay every retained window from physical rows under the standard-compatible viewer setting. No crossed Eye catalogue or shuffle is opened by this follow-up.
+
+### Follow-up 4. Replay the row-local match and check the triplet discrepancy
+
+Fixed 2026-12-03T22:51:13Z after the row-local tally matched and before inspecting its families. Rebuild the selected row-local order by geometric triangle type and physical column. Compare it to the position-parity construction, replay every retained family at its physical coordinates, and independently enumerate all equal-pair signatures. List every family of at least three occurrences with length and number of distinct literal sequences. The remark about two short triplets is consistent with the arithmetic replay if only two triplets have nonidentical sequences and any additional triplet is literal-only. Also report the full literal and nonliteral counts so that this interpretation can be checked. These checks assess a reconstruction of the published recipe.
+
+## What was run
+
+Python 3.9.6, standard library only. All 1,036 framed trigrams and their 3,108 eye coordinates replayed from the paired rows. The CSV orientation partition and the literal 26-trigram block implementation gave identical order lists. Exact derived input hashes are in the historical receipt. The W160 import supplies the established canonical pattern alphabet and gap-to-pattern conversion.
+
+| Command | UTC start | Wall time | Scope |
+| --- | --- | ---: | --- |
+| `python3 -B scripts/work/W190/compare.py --historical-only` | 22:44:53 | 0.53 s | Four pairs of viewer settings and eight synthetic cross-cut cases |
+| `python3 -B scripts/work/W190/recipe.py` | 22:48:06 | 3.60 s | Three column rules, nine tail policies, 20 threshold settings, two Sub Patterns settings and independent equality-edge replay |
+| `python3 -B scripts/work/W190/reversal.py` | 22:49:27 | 3.30 s | 32 separate-stream reversal recipes and a whole-reversal control |
+| `python3 -B scripts/work/W190/score_bound.py` | 22:50:51 | 1.66 s | Eight row-local recipes, alternate score bound and historical coordinate replay |
+| `python3 -B scripts/work/W190/replay_row_local.py` | 22:52:01 | 0.61 s | Independent row-local geometry, equality-edge catalogue and all retained occurrences |
+
+The first equality-edge invocation stopped when an endpoint check admitted a repeat outside the candidate width. The corrected check applied the endpoint rule inside each window before output. It then agreed exactly with both existing scanners. The first public line-range fetch displayed one adjacent, unrelated conjecture line, which was unused. Historical answer files stayed closed. All six receipts reproduced byte for byte and total 630,949 bytes.
+
+[Historical replay](../../results/work/W190/historical.json) · [Recipe diagnostics](../../results/work/W190/recipe.json) · [Reversal menu](../../results/work/W190/reversal.json) · [Score bound and row-local menu](../../results/work/W190/score_bound.json) · [Historical coordinates](../../results/work/W190/historical_coordinates.json) · [Row-local coordinate replay](../../results/work/W190/row_local_replay.json)
+
+## Results
+
+### Historical counts and the reconstructed orders
+
+| Input and viewer setting | Stream count | Families | Occurrences | Viewer score | Same-column pairs |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Standard, defaults apart from 40/2 | 9 | 66 | 176 | 697.03 | 338 |
+| Standard, Shared Sections on | 9 | **72** | **194** | **741.05** | 338 |
+| Tuska's separate D and U, either Shared Sections setting | 18 | 16 | 33 | 79.26 | **390** |
+| D then reversed U **within each row pair**, Shared Sections on | 9 | **22** | **47** | **107.70** | 337 |
+
+All rows used the repeated endpoints, no subpatterns and overlaps allowed. Toggling overlap removal left both historical-arm results unchanged. All four printed first sections and all 24 printed slices matched Tuska's separate halves. At each column the formula `g*(g-1)/2` for each equally valued group recovered 338 and 390. Counting excess occurrences gave 187 and 230, and counting all positions in repeated groups gave 294 and 372. The viewer numbers and the two column counts therefore have reproducible recipes with different alternate stream constructions. The row-local recipe keeps the same nine stream lengths and panel boundaries as standard. The reconstructed 50-family deficit occurs with those boundaries already matched.
+
+### Source-recipe diagnostics
+
+- The independent equality-edge method matched all 1,727 eligible standard windows across 1,605 signatures and all 1,147 eligible Tuska windows across 1,130 signatures, before the two-occurrence and literal filters. All eight planted examples found the named cross-cut family while joined and lost the planted occurrences when the cuts were enforced.
+- Only the archived tail rule preserved all 28 examples among nine tail policies. Tail alternatives produced 16–17 families, 33–35 occurrences and 79.26–82.37. The 20 common cap and threshold settings and both Sub Patterns settings yielded zero joint matches. The permissive one-type policy admitted 33 families on the full 18-stream coordinate lists, of which 17 contributed a positive score. Their total of 81.34 upper-bounds the dated viewer's 18-stream score under its display toggles, below 107.70.
+- Zero of 32 separate-stream declarations matched the alternate tally. The forward/forward parity version gave 22 families, 48 occurrences, 96.66 and 360 same-column pairs. Whole reversal preserved all 16 families and 33 occurrences of the Tuska catalogue under exact endpoint remapping.
+- One of eight row-local declarations matched all three alternate numbers. The parity and geometric constructions yielded identical ordered coordinates. Three signature methods agreed on all 1,825 eligible windows across 1,800 signatures. Exact physical replay verified all 47 retained windows. Their nonliteral body witnesses span nine distinct unordered panel pairs and 28 distinct ordered-window pairs.
+
+### The three-occurrence remark
+
+The row-local catalogue has 19 two-occurrence families and three three-occurrence families. Each triplet has three distinct literal sequences, so the planned literal-only explanation fails. The three widths are 10, 10 and 18, consistent with two short triplets and one longer triplet. Switching Shared Sections off leaves this alternate catalogue unchanged.
+
+| Width | Signature | Panels |
+| ---: | --- | --- |
+| 10 | `A...A..B.B` | E1, W1, E3 |
+| 10 | `AB....B..A` | W1, E3, W4 |
+| 18 | `A......A.....B...B` | E1, W1, W4 |
+
+The threshold `D18 < 25` was ungraded. The prespecified stop left S18, A9, the Eye join audit and all 99 orientation-stratified shuffles unrun. The replay produced ciphertext catalogues only.
+
+## Limits
+
+The exact three-number fingerprint identifies one recipe in the row-local menu. It does not authenticate Lymm's input or establish that a finite set of alternative permutations exhausts the possible viewer recipes. The 81.34 ceiling applies to the dated scanner at width at most 40 on the specified 18 streams. Viewer scores here are recorded display values and provide no calibrated p-value.
+
+The published deficit has a nine-stream reconstruction. Whether a purpose-built matched cut removes more than half of the 50 families is UNKNOWN. Plaintext traversal is also UNKNOWN. No cipher key, readable output or owner recovery gate was tested.
+
+The work closed before the nominal hour because the archived halves, exact row-local tally, display-setting bound and window provenance were independently checked. The fixed reconstruction stop leaves additional Eye contrasts for a separately specified test.
+
+## Next
+
+Freeze a new matched-cut test on the independently reconstructed Tuska D/U coordinates with a target defined from the 16-family baseline and the nine-stream row-local replay as a separate comparator. Estimated 45–60 minutes including orientation-stratified controls.
+
+WORK_SUMMARY id=W190 verdict=UNCLEAR readable=no gate=none eye_data=yes minutes=14
