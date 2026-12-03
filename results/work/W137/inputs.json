@@ -1,0 +1,155 @@
+{
+  "answers": {
+    "bytes": 584435,
+    "path": "generated/work_W137/answers.json",
+    "sha256": "37a4cd03c3bb6be5ef2ebddf74ce4a64b9d62706b067ce7d4cbdd26e00e5d5b6"
+  },
+  "code": [
+    {
+      "bytes": 1472,
+      "path": "scripts/work/W137/common.py",
+      "sha256": "cd0c34cc9ffd3e54885bb91d6317eb722213ea91a9416eb4db4695cf7b0456c7"
+    },
+    {
+      "bytes": 10409,
+      "path": "scripts/work/W137/generate.py",
+      "sha256": "b720b70d2e6ab1c8cd634111b2bf72e4f504a7318797550aa34a88e8284de528"
+    },
+    {
+      "bytes": 2737,
+      "path": "scripts/work/W137/score.py",
+      "sha256": "2f43f68e82f165fa2f02e9df2009cf56218438d061e679201962ab4ab89a6900"
+    },
+    {
+      "bytes": 14418,
+      "path": "scripts/work/W137/replay.py",
+      "sha256": "cc66624ac0597146127d9f924410e733e5a4cad7701243ba98d66e49f255569f"
+    },
+    {
+      "bytes": 4053,
+      "path": "scripts/work/W099/model.py",
+      "sha256": "62ae29629e6c6f5a2e9a46bde98b7000a6de30b029fb9f60b9c8bae37812aa11"
+    },
+    {
+      "bytes": 11520,
+      "path": "scripts/work/W119/phase_neutral.py",
+      "sha256": "12bed3728367549b795f846d201fddb0b0241c0c719b7e47c1feebcf5615b33a"
+    },
+    {
+      "bytes": 10154,
+      "path": "scripts/work/W119/boundary.py",
+      "sha256": "82313890e281f73025cdf8c5099580a2fa840c6a39eda6fb147982fb972d3c2f"
+    }
+  ],
+  "end_utc": "2026-12-03T17:02:02Z",
+  "oracle": {
+    "bytes": 17037,
+    "path": "generated/work_W137/oracle.json",
+    "sha256": "bb9b230099895693ddc0190b31ff3a96ccdbde7504730569c50d2d2150e8675f"
+  },
+  "packets": {
+    "bytes": 112119,
+    "path": "generated/work_W137/packets.json",
+    "sha256": "eeb5de2224b99f4552b811d9b2f275b3c9111585ed12b5594242d7bec2ea6284"
+  },
+  "seconds": 2.586536208,
+  "source_draws": {
+    "EN": {
+      "alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "enrolled": 96,
+      "examined": 3733,
+      "menu": 251540,
+      "rejections": {
+        "deletionP11": {
+          "core_repeat_excess": 1445,
+          "deletion_double": 1,
+          "nonfresh": 29,
+          "source_double": 11
+        },
+        "deletionP18": {
+          "core_repeat_excess": 47,
+          "nonfresh": 2,
+          "source_double": 4
+        },
+        "insertionP11": {
+          "core_repeat_excess": 841,
+          "nonfresh": 8,
+          "source_double": 3
+        },
+        "insertionP18": {
+          "core_repeat_excess": 64,
+          "nonfresh": 4,
+          "source_double": 13
+        },
+        "substitutionP11": {
+          "core_repeat_excess": 1048,
+          "nonfresh": 6,
+          "source_double": 12
+        },
+        "substitutionP18": {
+          "core_repeat_excess": 68,
+          "nonfresh": 4,
+          "source_double": 12
+        },
+        "unrelated": {
+          "donor_double": 10,
+          "nonfresh": 3,
+          "same_rune": 2
+        }
+      }
+    },
+    "FI": {
+      "alphabet": "AEGHIJKLMNOPRSTUVYÄÖ",
+      "enrolled": 96,
+      "examined": 30304,
+      "menu": 206297,
+      "rejections": {
+        "deletionP11": {
+          "core_repeat_excess": 16223,
+          "deletion_double": 1,
+          "nonfresh": 395,
+          "source_double": 26
+        },
+        "deletionP18": {
+          "core_repeat_excess": 469,
+          "nonfresh": 38,
+          "source_double": 39
+        },
+        "insertionP11": {
+          "core_repeat_excess": 8072,
+          "nonfresh": 115,
+          "source_double": 12
+        },
+        "insertionP18": {
+          "core_repeat_excess": 295,
+          "nonfresh": 9,
+          "source_double": 18
+        },
+        "substitutionP11": {
+          "core_repeat_excess": 4268,
+          "nonfresh": 22,
+          "source_double": 8
+        },
+        "substitutionP18": {
+          "core_repeat_excess": 173,
+          "nonfresh": 3,
+          "source_double": 10
+        },
+        "unrelated": {
+          "donor_double": 12
+        }
+      }
+    }
+  },
+  "sources": {
+    "data/reference_texts/kalevala_english_pg5186.txt": {
+      "bytes": 870311,
+      "sha256": "e98322160b0161120f0d0ceda251ca7f12a38915d33db6d9517734f4489d6017"
+    },
+    "data/reference_texts/kalevala_finnish_pg7000.txt": {
+      "bytes": 658382,
+      "sha256": "23e57fdc123b738f49e31a68ceef2b74b77a83baa0359ffd820f682905283631"
+    }
+  },
+  "start_utc": "2026-12-03T17:02:00Z"
+}
