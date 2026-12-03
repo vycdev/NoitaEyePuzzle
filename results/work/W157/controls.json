@@ -1,0 +1,502 @@
+{
+  "utc": "2026-12-03T19:25:36Z",
+  "tiny": {
+    "exhaustive": [
+      {
+        "nonheld_slots": 6,
+        "menu": 0,
+        "bases_by_partition": {
+          "(2, 4)": 90,
+          "(1, 2, 3)": 120
+        },
+        "budget_allocation_rows": 2184,
+        "exact_feasible_rows": 182,
+        "hall_rejections": 1957,
+        "moment_rejections": 2002
+      },
+      {
+        "nonheld_slots": 6,
+        "menu": 1,
+        "bases_by_partition": {
+          "(2, 4)": 90,
+          "(1, 2, 3)": 120
+        },
+        "budget_allocation_rows": 2184,
+        "exact_feasible_rows": 49,
+        "hall_rejections": 2135,
+        "moment_rejections": 2135
+      },
+      {
+        "nonheld_slots": 6,
+        "menu": 2,
+        "bases_by_partition": {
+          "(2, 4)": 90,
+          "(1, 2, 3)": 120
+        },
+        "budget_allocation_rows": 2184,
+        "exact_feasible_rows": 135,
+        "hall_rejections": 1983,
+        "moment_rejections": 2049
+      },
+      {
+        "nonheld_slots": 6,
+        "menu": 3,
+        "bases_by_partition": {
+          "(2, 4)": 90,
+          "(1, 2, 3)": 120
+        },
+        "budget_allocation_rows": 2184,
+        "exact_feasible_rows": 52,
+        "hall_rejections": 2128,
+        "moment_rejections": 2130
+      },
+      {
+        "nonheld_slots": 8,
+        "menu": 0,
+        "bases_by_partition": {
+          "(2, 6)": 3360,
+          "(2, 2, 4)": 1260
+        },
+        "budget_allocation_rows": 736,
+        "exact_feasible_rows": 192,
+        "hall_rejections": 476,
+        "moment_rejections": 540
+      },
+      {
+        "nonheld_slots": 8,
+        "menu": 1,
+        "bases_by_partition": {
+          "(2, 6)": 3360,
+          "(2, 2, 4)": 1260
+        },
+        "budget_allocation_rows": 736,
+        "exact_feasible_rows": 27,
+        "hall_rejections": 677,
+        "moment_rejections": 709
+      },
+      {
+        "nonheld_slots": 8,
+        "menu": 2,
+        "bases_by_partition": {
+          "(2, 6)": 3360,
+          "(2, 2, 4)": 1260
+        },
+        "budget_allocation_rows": 736,
+        "exact_feasible_rows": 167,
+        "hall_rejections": 493,
+        "moment_rejections": 569
+      },
+      {
+        "nonheld_slots": 8,
+        "menu": 3,
+        "bases_by_partition": {
+          "(2, 6)": 3360,
+          "(2, 2, 4)": 1260
+        },
+        "budget_allocation_rows": 736,
+        "exact_feasible_rows": 44,
+        "hall_rejections": 631,
+        "moment_rejections": 691
+      }
+    ],
+    "strict_triples": [
+      {
+        "length": 4,
+        "old_floor": 3,
+        "new_floor": 4,
+        "labels": [
+          0,
+          1,
+          2
+        ],
+        "pair_sum": 3,
+        "joint_max": 2,
+        "offsets": [
+          0,
+          1,
+          2
+        ],
+        "shift_pairs": 6,
+        "minimum_union": 4,
+        "minimum_union_offsets": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "length": 6,
+        "old_floor": 3,
+        "new_floor": 4,
+        "labels": [
+          0,
+          1,
+          2
+        ],
+        "pair_sum": 3,
+        "joint_max": 2,
+        "offsets": [
+          0,
+          1,
+          2
+        ],
+        "shift_pairs": 20,
+        "minimum_union": 4,
+        "minimum_union_offsets": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "length": 8,
+        "old_floor": 3,
+        "new_floor": 4,
+        "labels": [
+          0,
+          1,
+          2
+        ],
+        "pair_sum": 3,
+        "joint_max": 2,
+        "offsets": [
+          0,
+          1,
+          2
+        ],
+        "shift_pairs": 42,
+        "minimum_union": 4,
+        "minimum_union_offsets": [
+          0,
+          1,
+          2
+        ]
+      }
+    ],
+    "empty_neighborhood": {
+      "groups": [],
+      "capacity": 0,
+      "labels": [
+        0
+      ]
+    },
+    "proper_subset_bottleneck": {
+      "groups": [
+        2
+      ],
+      "capacity": 2,
+      "labels": [
+        3,
+        4,
+        5
+      ]
+    }
+  },
+  "plants": [
+    {
+      "case": 0,
+      "hold_before": 53,
+      "hold_after": 2,
+      "observed_labels": 82,
+      "first_event_and_suffix_reencryptions": 914,
+      "suffix_recurrences": 906,
+      "designated": [
+        81,
+        17,
+        46,
+        56,
+        18,
+        29,
+        32,
+        67
+      ],
+      "allocation": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "old_floors": [
+        9,
+        5,
+        6
+      ],
+      "new_floors": [
+        9,
+        5,
+        6
+      ]
+    },
+    {
+      "case": 1,
+      "hold_before": 8,
+      "hold_after": 82,
+      "observed_labels": 82,
+      "first_event_and_suffix_reencryptions": 914,
+      "suffix_recurrences": 906,
+      "designated": [
+        39,
+        64,
+        20,
+        26,
+        69,
+        9,
+        66,
+        59
+      ],
+      "allocation": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "old_floors": [
+        9,
+        6,
+        6
+      ],
+      "new_floors": [
+        9,
+        6,
+        6
+      ]
+    },
+    {
+      "case": 2,
+      "hold_before": 34,
+      "hold_after": 47,
+      "observed_labels": 82,
+      "first_event_and_suffix_reencryptions": 914,
+      "suffix_recurrences": 906,
+      "designated": [
+        0,
+        6,
+        54,
+        4,
+        59,
+        78,
+        39,
+        2
+      ],
+      "allocation": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "old_floors": [
+        9,
+        5,
+        6
+      ],
+      "new_floors": [
+        9,
+        5,
+        6
+      ]
+    },
+    {
+      "case": 3,
+      "hold_before": 66,
+      "hold_after": 6,
+      "observed_labels": 82,
+      "first_event_and_suffix_reencryptions": 914,
+      "suffix_recurrences": 906,
+      "designated": [
+        31,
+        69,
+        82,
+        37,
+        58,
+        17,
+        30,
+        40
+      ],
+      "allocation": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "old_floors": [
+        9,
+        6,
+        6
+      ],
+      "new_floors": [
+        9,
+        6,
+        6
+      ]
+    },
+    {
+      "case": 4,
+      "hold_before": 67,
+      "hold_after": 32,
+      "observed_labels": 82,
+      "first_event_and_suffix_reencryptions": 914,
+      "suffix_recurrences": 906,
+      "designated": [
+        35,
+        18,
+        72,
+        14,
+        16,
+        79,
+        1,
+        11
+      ],
+      "allocation": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "old_floors": [
+        9,
+        6,
+        6
+      ],
+      "new_floors": [
+        9,
+        6,
+        6
+      ]
+    },
+    {
+      "case": 5,
+      "hold_before": 11,
+      "hold_after": 26,
+      "observed_labels": 82,
+      "first_event_and_suffix_reencryptions": 914,
+      "suffix_recurrences": 906,
+      "designated": [
+        75,
+        69,
+        15,
+        34,
+        49,
+        73,
+        77,
+        71
+      ],
+      "allocation": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "old_floors": [
+        9,
+        6,
+        6
+      ],
+      "new_floors": [
+        9,
+        6,
+        6
+      ]
+    },
+    {
+      "case": 6,
+      "hold_before": 41,
+      "hold_after": 14,
+      "observed_labels": 82,
+      "first_event_and_suffix_reencryptions": 914,
+      "suffix_recurrences": 906,
+      "designated": [
+        8,
+        18,
+        57,
+        21,
+        41,
+        16,
+        71,
+        78
+      ],
+      "allocation": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "old_floors": [
+        9,
+        6,
+        6
+      ],
+      "new_floors": [
+        9,
+        6,
+        6
+      ]
+    },
+    {
+      "case": 7,
+      "hold_before": 61,
+      "hold_after": 26,
+      "observed_labels": 82,
+      "first_event_and_suffix_reencryptions": 914,
+      "suffix_recurrences": 906,
+      "designated": [
+        47,
+        63,
+        74,
+        81,
+        36,
+        72,
+        78,
+        57
+      ],
+      "allocation": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "old_floors": [
+        9,
+        5,
+        6
+      ],
+      "new_floors": [
+        9,
+        5,
+        6
+      ]
+    }
+  ],
+  "cpu_seconds": 44.670689
+}

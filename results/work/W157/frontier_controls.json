@@ -1,0 +1,1657 @@
+{
+  "utc": "2026-12-03T19:29:26Z",
+  "tiny": [
+    {
+      "nonheld_slots": 6,
+      "case": 0,
+      "permutations": 720,
+      "matching_partition": 90,
+      "budget_rows": 10,
+      "exact_projection_profiles": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          2
+        ]
+      ]
+    },
+    {
+      "nonheld_slots": 6,
+      "case": 1,
+      "permutations": 720,
+      "matching_partition": 90,
+      "budget_rows": 10,
+      "exact_projection_profiles": [
+        [
+          2,
+          3
+        ]
+      ]
+    },
+    {
+      "nonheld_slots": 6,
+      "case": 2,
+      "permutations": 720,
+      "matching_partition": 90,
+      "budget_rows": 10,
+      "exact_projection_profiles": [
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ]
+    },
+    {
+      "nonheld_slots": 8,
+      "case": 0,
+      "permutations": 40320,
+      "matching_partition": 1260,
+      "budget_rows": 15,
+      "exact_projection_profiles": [
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          4,
+          2
+        ]
+      ]
+    },
+    {
+      "nonheld_slots": 8,
+      "case": 1,
+      "permutations": 40320,
+      "matching_partition": 1260,
+      "budget_rows": 15,
+      "exact_projection_profiles": [
+        [
+          4,
+          3
+        ]
+      ]
+    },
+    {
+      "nonheld_slots": 8,
+      "case": 2,
+      "permutations": 40320,
+      "matching_partition": 1260,
+      "budget_rows": 15,
+      "exact_projection_profiles": [
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ]
+      ]
+    }
+  ],
+  "plants": [
+    {
+      "case": 0,
+      "designated": [
+        79,
+        70,
+        74,
+        11,
+        6,
+        76,
+        0,
+        1
+      ],
+      "allocation": [
+        1,
+        1,
+        1,
+        2,
+        2,
+        2,
+        0,
+        0
+      ],
+      "triples": [
+        {
+          "length": 35,
+          "old_floor": 8,
+          "new_floor": 8,
+          "triples": [
+            {
+              "labels": [
+                79,
+                70,
+                74
+              ],
+              "pair_sum": 13,
+              "joint_max": 13,
+              "offsets": [
+                0,
+                1,
+                5
+              ],
+              "shift_pairs": 1122,
+              "minimum_union": 8,
+              "minimum_union_offsets": [
+                0,
+                1,
+                5
+              ]
+            }
+          ],
+          "largest_gap": 0,
+          "terms": [
+            18,
+            13,
+            211,
+            3785
+          ],
+          "corrected_moment": 8
+        },
+        {
+          "length": 37,
+          "old_floor": 8,
+          "new_floor": 8,
+          "triples": [
+            {
+              "labels": [
+                11,
+                6,
+                76
+              ],
+              "pair_sum": 12,
+              "joint_max": 12,
+              "offsets": [
+                0,
+                13,
+                28
+              ],
+              "shift_pairs": 1260,
+              "minimum_union": 8,
+              "minimum_union_offsets": [
+                0,
+                13,
+                28
+              ]
+            }
+          ],
+          "largest_gap": 0,
+          "terms": [
+            18,
+            12,
+            207,
+            3804
+          ],
+          "corrected_moment": 8
+        }
+      ],
+      "replays": 914
+    },
+    {
+      "case": 1,
+      "designated": [
+        14,
+        27,
+        36,
+        51,
+        73,
+        55,
+        2,
+        12
+      ],
+      "allocation": [
+        2,
+        1,
+        1,
+        1,
+        2,
+        2,
+        0,
+        1
+      ],
+      "triples": [
+        {
+          "length": 35,
+          "old_floor": 8,
+          "new_floor": 8,
+          "triples": [
+            {
+              "labels": [
+                27,
+                36,
+                51
+              ],
+              "pair_sum": 14,
+              "joint_max": 14,
+              "offsets": [
+                0,
+                29,
+                21
+              ],
+              "shift_pairs": 1122,
+              "minimum_union": 8,
+              "minimum_union_offsets": [
+                0,
+                29,
+                21
+              ]
+            },
+            {
+              "labels": [
+                27,
+                36,
+                12
+              ],
+              "pair_sum": 11,
+              "joint_max": 11,
+              "offsets": [
+                0,
+                29,
+                2
+              ],
+              "shift_pairs": 1122,
+              "minimum_union": 8,
+              "minimum_union_offsets": [
+                0,
+                29,
+                3
+              ]
+            },
+            {
+              "labels": [
+                27,
+                51,
+                12
+              ],
+              "pair_sum": 12,
+              "joint_max": 12,
+              "offsets": [
+                0,
+                21,
+                3
+              ],
+              "shift_pairs": 1122,
+              "minimum_union": 8,
+              "minimum_union_offsets": [
+                0,
+                21,
+                3
+              ]
+            },
+            {
+              "labels": [
+                36,
+                51,
+                12
+              ],
+              "pair_sum": 11,
+              "joint_max": 11,
+              "offsets": [
+                0,
+                22,
+                4
+              ],
+              "shift_pairs": 1122,
+              "minimum_union": 8,
+              "minimum_union_offsets": [
+                0,
+                27,
+                9
+              ]
+            }
+          ],
+          "largest_gap": 0,
+          "terms": [
+            23,
+            24,
+            193,
+            3294
+          ],
+          "corrected_moment": 8
+        },
+        {
+          "length": 37,
+          "old_floor": 8,
+          "new_floor": 8,
+          "triples": [
+            {
+              "labels": [
+                14,
+                73,
+                55
+              ],
+              "pair_sum": 13,
+              "joint_max": 13,
+              "offsets": [
+                0,
+                1,
+                31
+              ],
+              "shift_pairs": 1260,
+              "minimum_union": 8,
+              "minimum_union_offsets": [
+                0,
+                1,
+                31
+              ]
+            }
+          ],
+          "largest_gap": 0,
+          "terms": [
+            18,
+            13,
+            211,
+            4031
+          ],
+          "corrected_moment": 8
+        }
+      ],
+      "replays": 914
+    },
+    {
+      "case": 2,
+      "designated": [
+        27,
+        12,
+        62,
+        41,
+        44,
+        55,
+        7,
+        8
+      ],
+      "allocation": [
+        1,
+        1,
+        2,
+        1,
+        2,
+        2,
+        2,
+        2
+      ],
+      "triples": [
+        {
+          "length": 35,
+          "old_floor": 8,
+          "new_floor": 8,
+          "triples": [
+            {
+              "labels": [
+                27,
+                12,
+                41
+              ],
+              "pair_sum": 13,
+              "joint_max": 13,
+              "offsets": [
+                0,
+                33,
+                6
+              ],
+              "shift_pairs": 1122,
+              "minimum_union": 8,
+              "minimum_union_offsets": [
+                0,
+                33,
+                6
+              ]
+            }
+          ],
+          "largest_gap": 0,
+          "terms": [
+            18,
+            13,
+            216,
+            3648
+          ],
+          "corrected_moment": 8
+        },
+        {
+          "length": 37,
+          "old_floor": 8,
+          "new_floor": 8,
+          "triples": [
+            {
+              "labels": [
+                62,
+                44,
+                55
+              ],
+              "pair_sum": 13,
+              "joint_max": 13,
+              "offsets": [
+                0,
+                31,
+                2
+              ],
+              "shift_pairs": 1260,
+              "minimum_union": 8,
+              "minimum_union_offsets": [
+                0,
+                31,
+                2
+              ]
+            },
+            {
+              "labels": [
+                62,
+                44,
+                7
+              ],
+              "pair_sum": 12,
+              "joint_max": 12,
+              "offsets": [
+                0,
+                31,
+                6
+              ],
+              "shift_pairs": 1260,
+              "minimum_union": 8,
+              "minimum_union_offsets": [
+                0,
+                31,
+                6
+              ]
+            },
+            {
+              "labels": [
+                62,
+                44,
+                8
+              ],
+              "pair_sum": 13,
+              "joint_max": 13,
+              "offsets": [
+                0,
+                31,
+                24
+              ],
+              "shift_pairs": 1260,
+              "minimum_union": 8,
+              "minimum_union_offsets": [
+                0,
+                31,
+                24
+              ]
+            },
+            {
+              "labels": [
+                62,
+                55,
+                7
+              ],
+              "pair_sum": 14,
+              "joint_max": 14,
+              "offsets": [
+                0,
+                2,
+                6
+              ],
+              "shift_pairs": 1260,
+              "minimum_union": 8,
+              "minimum_union_offsets": [
+                0,
+                2,
+                6
+              ]
+            },
+            {
+              "labels": [
+                62,
+                55,
+                8
+              ],
+              "pair_sum": 14,
+              "joint_max": 14,
+              "offsets": [
+                0,
+                2,
+                24
+              ],
+              "shift_pairs": 1260,
+              "minimum_union": 8,
+              "minimum_union_offsets": [
+                0,
+                2,
+                24
+              ]
+            },
+            {
+              "labels": [
+                62,
+                7,
+                8
+              ],
+              "pair_sum": 13,
+              "joint_max": 13,
+              "offsets": [
+                0,
+                6,
+                24
+              ],
+              "shift_pairs": 1260,
+              "minimum_union": 8,
+              "minimum_union_offsets": [
+                0,
+                6,
+                24
+              ]
+            },
+            {
+              "labels": [
+                44,
+                55,
+                7
+              ],
+              "pair_sum": 13,
+              "joint_max": 13,
+              "offsets": [
+                0,
+                8,
+                12
+              ],
+              "shift_pairs": 1260,
+              "minimum_union": 8,
+              "minimum_union_offsets": [
+                0,
+                8,
+                12
+              ]
+            },
+            {
+              "labels": [
+                44,
+                55,
+                8
+              ],
+              "pair_sum": 14,
+              "joint_max": 14,
+              "offsets": [
+                0,
+                8,
+                30
+              ],
+              "shift_pairs": 1260,
+              "minimum_union": 8,
+              "minimum_union_offsets": [
+                0,
+                8,
+                30
+              ]
+            },
+            {
+              "labels": [
+                44,
+                7,
+                8
+              ],
+              "pair_sum": 14,
+              "joint_max": 14,
+              "offsets": [
+                0,
+                12,
+                30
+              ],
+              "shift_pairs": 1260,
+              "minimum_union": 8,
+              "minimum_union_offsets": [
+                0,
+                12,
+                30
+              ]
+            },
+            {
+              "labels": [
+                55,
+                7,
+                8
+              ],
+              "pair_sum": 15,
+              "joint_max": 15,
+              "offsets": [
+                0,
+                4,
+                22
+              ],
+              "shift_pairs": 1260,
+              "minimum_union": 7,
+              "minimum_union_offsets": [
+                0,
+                4,
+                22
+              ]
+            }
+          ],
+          "largest_gap": 0,
+          "terms": [
+            30,
+            45,
+            204,
+            3677
+          ],
+          "corrected_moment": 8
+        }
+      ],
+      "replays": 914
+    },
+    {
+      "case": 3,
+      "designated": [
+        37,
+        67,
+        2,
+        6,
+        15,
+        62,
+        13,
+        20
+      ],
+      "allocation": [
+        1,
+        2,
+        2,
+        1,
+        1,
+        2,
+        0,
+        1
+      ],
+      "triples": [
+        {
+          "length": 35,
+          "old_floor": 8,
+          "new_floor": 8,
+          "triples": [
+            {
+              "labels": [
+                37,
+                6,
+                15
+              ],
+              "pair_sum": 12,
+              "joint_max": 12,
+              "offsets": [
+                0,
+                1,
+                22
+              ],
+              "shift_pairs": 1122,
+              "minimum_union": 8,
+              "minimum_union_offsets": [
+                0,
+                1,
+                34
+              ]
+            },
+            {
+              "labels": [
+                37,
+                6,
+                20
+              ],
+              "pair_sum": 15,
+              "joint_max": 15,
+              "offsets": [
+                0,
+                1,
+                16
+              ],
+              "shift_pairs": 1122,
+              "minimum_union": 8,
+              "minimum_union_offsets": [
+                0,
+                1,
+                16
+              ]
+            },
+            {
+              "labels": [
+                37,
+                15,
+                20
+              ],
+              "pair_sum": 15,
+              "joint_max": 15,
+              "offsets": [
+                0,
+                34,
+                16
+              ],
+              "shift_pairs": 1122,
+              "minimum_union": 8,
+              "minimum_union_offsets": [
+                0,
+                34,
+                16
+              ]
+            },
+            {
+              "labels": [
+                6,
+                15,
+                20
+              ],
+              "pair_sum": 14,
+              "joint_max": 14,
+              "offsets": [
+                0,
+                33,
+                15
+              ],
+              "shift_pairs": 1122,
+              "minimum_union": 8,
+              "minimum_union_offsets": [
+                0,
+                33,
+                15
+              ]
+            }
+          ],
+          "largest_gap": 0,
+          "terms": [
+            25,
+            28,
+            211,
+            3557
+          ],
+          "corrected_moment": 8
+        },
+        {
+          "length": 37,
+          "old_floor": 7,
+          "new_floor": 7,
+          "triples": [
+            {
+              "labels": [
+                67,
+                2,
+                62
+              ],
+              "pair_sum": 15,
+              "joint_max": 15,
+              "offsets": [
+                0,
+                5,
+                12
+              ],
+              "shift_pairs": 1260,
+              "minimum_union": 7,
+              "minimum_union_offsets": [
+                0,
+                5,
+                12
+              ]
+            }
+          ],
+          "largest_gap": 0,
+          "terms": [
+            18,
+            15,
+            225,
+            3966
+          ],
+          "corrected_moment": 7
+        }
+      ],
+      "replays": 914
+    },
+    {
+      "case": 4,
+      "designated": [
+        31,
+        76,
+        9,
+        4,
+        78,
+        59,
+        1,
+        2
+      ],
+      "allocation": [
+        1,
+        1,
+        2,
+        1,
+        2,
+        2,
+        0,
+        1
+      ],
+      "triples": [
+        {
+          "length": 35,
+          "old_floor": 8,
+          "new_floor": 8,
+          "triples": [
+            {
+              "labels": [
+                31,
+                76,
+                4
+              ],
+              "pair_sum": 12,
+              "joint_max": 12,
+              "offsets": [
+                0,
+                11,
+                29
+              ],
+              "shift_pairs": 1122,
+              "minimum_union": 8,
+              "minimum_union_offsets": [
+                0,
+                11,
+                29
+              ]
+            },
+            {
+              "labels": [
+                31,
+                76,
+                2
+              ],
+              "pair_sum": 15,
+              "joint_max": 15,
+              "offsets": [
+                0,
+                11,
+                3
+              ],
+              "shift_pairs": 1122,
+              "minimum_union": 8,
+              "minimum_union_offsets": [
+                0,
+                11,
+                3
+              ]
+            },
+            {
+              "labels": [
+                31,
+                4,
+                2
+              ],
+              "pair_sum": 15,
+              "joint_max": 15,
+              "offsets": [
+                0,
+                29,
+                3
+              ],
+              "shift_pairs": 1122,
+              "minimum_union": 8,
+              "minimum_union_offsets": [
+                0,
+                29,
+                3
+              ]
+            },
+            {
+              "labels": [
+                76,
+                4,
+                2
+              ],
+              "pair_sum": 14,
+              "joint_max": 14,
+              "offsets": [
+                0,
+                18,
+                27
+              ],
+              "shift_pairs": 1122,
+              "minimum_union": 8,
+              "minimum_union_offsets": [
+                0,
+                18,
+                27
+              ]
+            }
+          ],
+          "largest_gap": 0,
+          "terms": [
+            25,
+            28,
+            206,
+            3505
+          ],
+          "corrected_moment": 8
+        },
+        {
+          "length": 37,
+          "old_floor": 8,
+          "new_floor": 8,
+          "triples": [
+            {
+              "labels": [
+                9,
+                78,
+                59
+              ],
+              "pair_sum": 13,
+              "joint_max": 13,
+              "offsets": [
+                0,
+                32,
+                5
+              ],
+              "shift_pairs": 1260,
+              "minimum_union": 8,
+              "minimum_union_offsets": [
+                0,
+                32,
+                5
+              ]
+            }
+          ],
+          "largest_gap": 0,
+          "terms": [
+            18,
+            13,
+            230,
+            3854
+          ],
+          "corrected_moment": 8
+        }
+      ],
+      "replays": 914
+    },
+    {
+      "case": 5,
+      "designated": [
+        67,
+        60,
+        0,
+        51,
+        64,
+        66,
+        7,
+        8
+      ],
+      "allocation": [
+        1,
+        1,
+        2,
+        2,
+        1,
+        2,
+        2,
+        0
+      ],
+      "triples": [
+        {
+          "length": 35,
+          "old_floor": 8,
+          "new_floor": 8,
+          "triples": [
+            {
+              "labels": [
+                67,
+                60,
+                64
+              ],
+              "pair_sum": 15,
+              "joint_max": 15,
+              "offsets": [
+                0,
+                6,
+                26
+              ],
+              "shift_pairs": 1122,
+              "minimum_union": 7,
+              "minimum_union_offsets": [
+                0,
+                6,
+                26
+              ]
+            }
+          ],
+          "largest_gap": 0,
+          "terms": [
+            18,
+            15,
+            193,
+            3574
+          ],
+          "corrected_moment": 7
+        },
+        {
+          "length": 37,
+          "old_floor": 8,
+          "new_floor": 8,
+          "triples": [
+            {
+              "labels": [
+                0,
+                51,
+                66
+              ],
+              "pair_sum": 12,
+              "joint_max": 12,
+              "offsets": [
+                0,
+                14,
+                1
+              ],
+              "shift_pairs": 1260,
+              "minimum_union": 8,
+              "minimum_union_offsets": [
+                0,
+                14,
+                1
+              ]
+            },
+            {
+              "labels": [
+                0,
+                51,
+                7
+              ],
+              "pair_sum": 10,
+              "joint_max": 10,
+              "offsets": [
+                0,
+                14,
+                6
+              ],
+              "shift_pairs": 1260,
+              "minimum_union": 8,
+              "minimum_union_offsets": [
+                0,
+                14,
+                6
+              ]
+            },
+            {
+              "labels": [
+                0,
+                66,
+                7
+              ],
+              "pair_sum": 11,
+              "joint_max": 11,
+              "offsets": [
+                0,
+                1,
+                6
+              ],
+              "shift_pairs": 1260,
+              "minimum_union": 8,
+              "minimum_union_offsets": [
+                0,
+                1,
+                6
+              ]
+            },
+            {
+              "labels": [
+                51,
+                66,
+                7
+              ],
+              "pair_sum": 11,
+              "joint_max": 11,
+              "offsets": [
+                0,
+                24,
+                29
+              ],
+              "shift_pairs": 1260,
+              "minimum_union": 8,
+              "minimum_union_offsets": [
+                0,
+                24,
+                29
+              ]
+            }
+          ],
+          "largest_gap": 0,
+          "terms": [
+            23,
+            22,
+            215,
+            3902
+          ],
+          "corrected_moment": 8
+        }
+      ],
+      "replays": 914
+    },
+    {
+      "case": 6,
+      "designated": [
+        33,
+        10,
+        57,
+        11,
+        53,
+        35,
+        2,
+        6
+      ],
+      "allocation": [
+        1,
+        1,
+        1,
+        2,
+        2,
+        2,
+        1,
+        2
+      ],
+      "triples": [
+        {
+          "length": 35,
+          "old_floor": 8,
+          "new_floor": 8,
+          "triples": [
+            {
+              "labels": [
+                33,
+                10,
+                57
+              ],
+              "pair_sum": 13,
+              "joint_max": 13,
+              "offsets": [
+                0,
+                21,
+                33
+              ],
+              "shift_pairs": 1122,
+              "minimum_union": 8,
+              "minimum_union_offsets": [
+                0,
+                21,
+                33
+              ]
+            },
+            {
+              "labels": [
+                33,
+                10,
+                2
+              ],
+              "pair_sum": 12,
+              "joint_max": 12,
+              "offsets": [
+                0,
+                21,
+                27
+              ],
+              "shift_pairs": 1122,
+              "minimum_union": 8,
+              "minimum_union_offsets": [
+                0,
+                21,
+                27
+              ]
+            },
+            {
+              "labels": [
+                33,
+                57,
+                2
+              ],
+              "pair_sum": 13,
+              "joint_max": 13,
+              "offsets": [
+                0,
+                33,
+                27
+              ],
+              "shift_pairs": 1122,
+              "minimum_union": 7,
+              "minimum_union_offsets": [
+                0,
+                33,
+                27
+              ]
+            },
+            {
+              "labels": [
+                10,
+                57,
+                2
+              ],
+              "pair_sum": 12,
+              "joint_max": 12,
+              "offsets": [
+                0,
+                12,
+                6
+              ],
+              "shift_pairs": 1122,
+              "minimum_union": 8,
+              "minimum_union_offsets": [
+                0,
+                12,
+                6
+              ]
+            }
+          ],
+          "largest_gap": 0,
+          "terms": [
+            23,
+            25,
+            208,
+            3523
+          ],
+          "corrected_moment": 8
+        },
+        {
+          "length": 37,
+          "old_floor": 8,
+          "new_floor": 8,
+          "triples": [
+            {
+              "labels": [
+                11,
+                53,
+                35
+              ],
+              "pair_sum": 13,
+              "joint_max": 13,
+              "offsets": [
+                0,
+                30,
+                26
+              ],
+              "shift_pairs": 1260,
+              "minimum_union": 8,
+              "minimum_union_offsets": [
+                0,
+                30,
+                26
+              ]
+            },
+            {
+              "labels": [
+                11,
+                53,
+                6
+              ],
+              "pair_sum": 15,
+              "joint_max": 15,
+              "offsets": [
+                0,
+                30,
+                35
+              ],
+              "shift_pairs": 1260,
+              "minimum_union": 8,
+              "minimum_union_offsets": [
+                0,
+                30,
+                35
+              ]
+            },
+            {
+              "labels": [
+                11,
+                35,
+                6
+              ],
+              "pair_sum": 16,
+              "joint_max": 16,
+              "offsets": [
+                0,
+                26,
+                35
+              ],
+              "shift_pairs": 1260,
+              "minimum_union": 8,
+              "minimum_union_offsets": [
+                0,
+                26,
+                35
+              ]
+            },
+            {
+              "labels": [
+                53,
+                35,
+                6
+              ],
+              "pair_sum": 14,
+              "joint_max": 14,
+              "offsets": [
+                0,
+                33,
+                5
+              ],
+              "shift_pairs": 1260,
+              "minimum_union": 8,
+              "minimum_union_offsets": [
+                0,
+                33,
+                5
+              ]
+            }
+          ],
+          "largest_gap": 0,
+          "terms": [
+            25,
+            29,
+            225,
+            3903
+          ],
+          "corrected_moment": 8
+        }
+      ],
+      "replays": 914
+    },
+    {
+      "case": 7,
+      "designated": [
+        70,
+        21,
+        1,
+        23,
+        52,
+        68,
+        7,
+        19
+      ],
+      "allocation": [
+        1,
+        1,
+        1,
+        2,
+        2,
+        2,
+        1,
+        1
+      ],
+      "triples": [
+        {
+          "length": 35,
+          "old_floor": 8,
+          "new_floor": 8,
+          "triples": [
+            {
+              "labels": [
+                70,
+                21,
+                1
+              ],
+              "pair_sum": 12,
+              "joint_max": 12,
+              "offsets": [
+                0,
+                28,
+                3
+              ],
+              "shift_pairs": 1122,
+              "minimum_union": 8,
+              "minimum_union_offsets": [
+                0,
+                28,
+                3
+              ]
+            },
+            {
+              "labels": [
+                70,
+                21,
+                7
+              ],
+              "pair_sum": 12,
+              "joint_max": 12,
+              "offsets": [
+                0,
+                28,
+                20
+              ],
+              "shift_pairs": 1122,
+              "minimum_union": 8,
+              "minimum_union_offsets": [
+                0,
+                28,
+                20
+              ]
+            },
+            {
+              "labels": [
+                70,
+                21,
+                19
+              ],
+              "pair_sum": 11,
+              "joint_max": 11,
+              "offsets": [
+                0,
+                28,
+                30
+              ],
+              "shift_pairs": 1122,
+              "minimum_union": 8,
+              "minimum_union_offsets": [
+                0,
+                28,
+                30
+              ]
+            },
+            {
+              "labels": [
+                70,
+                1,
+                7
+              ],
+              "pair_sum": 12,
+              "joint_max": 12,
+              "offsets": [
+                0,
+                3,
+                20
+              ],
+              "shift_pairs": 1122,
+              "minimum_union": 8,
+              "minimum_union_offsets": [
+                0,
+                3,
+                20
+              ]
+            },
+            {
+              "labels": [
+                70,
+                1,
+                19
+              ],
+              "pair_sum": 13,
+              "joint_max": 13,
+              "offsets": [
+                0,
+                3,
+                30
+              ],
+              "shift_pairs": 1122,
+              "minimum_union": 8,
+              "minimum_union_offsets": [
+                0,
+                3,
+                30
+              ]
+            },
+            {
+              "labels": [
+                70,
+                7,
+                19
+              ],
+              "pair_sum": 12,
+              "joint_max": 12,
+              "offsets": [
+                0,
+                20,
+                30
+              ],
+              "shift_pairs": 1122,
+              "minimum_union": 7,
+              "minimum_union_offsets": [
+                0,
+                20,
+                30
+              ]
+            },
+            {
+              "labels": [
+                21,
+                1,
+                7
+              ],
+              "pair_sum": 12,
+              "joint_max": 12,
+              "offsets": [
+                0,
+                10,
+                27
+              ],
+              "shift_pairs": 1122,
+              "minimum_union": 8,
+              "minimum_union_offsets": [
+                0,
+                10,
+                27
+              ]
+            },
+            {
+              "labels": [
+                21,
+                1,
+                19
+              ],
+              "pair_sum": 12,
+              "joint_max": 12,
+              "offsets": [
+                0,
+                10,
+                2
+              ],
+              "shift_pairs": 1122,
+              "minimum_union": 8,
+              "minimum_union_offsets": [
+                0,
+                10,
+                2
+              ]
+            },
+            {
+              "labels": [
+                21,
+                7,
+                19
+              ],
+              "pair_sum": 11,
+              "joint_max": 11,
+              "offsets": [
+                0,
+                27,
+                2
+              ],
+              "shift_pairs": 1122,
+              "minimum_union": 8,
+              "minimum_union_offsets": [
+                0,
+                27,
+                2
+              ]
+            },
+            {
+              "labels": [
+                1,
+                7,
+                19
+              ],
+              "pair_sum": 13,
+              "joint_max": 13,
+              "offsets": [
+                0,
+                17,
+                27
+              ],
+              "shift_pairs": 1122,
+              "minimum_union": 7,
+              "minimum_union_offsets": [
+                0,
+                17,
+                27
+              ]
+            }
+          ],
+          "largest_gap": 0,
+          "terms": [
+            28,
+            40,
+            206,
+            3488
+          ],
+          "corrected_moment": 8
+        },
+        {
+          "length": 37,
+          "old_floor": 8,
+          "new_floor": 8,
+          "triples": [
+            {
+              "labels": [
+                23,
+                52,
+                68
+              ],
+              "pair_sum": 13,
+              "joint_max": 13,
+              "offsets": [
+                0,
+                22,
+                21
+              ],
+              "shift_pairs": 1260,
+              "minimum_union": 8,
+              "minimum_union_offsets": [
+                0,
+                22,
+                21
+              ]
+            }
+          ],
+          "largest_gap": 0,
+          "terms": [
+            18,
+            13,
+            223,
+            3738
+          ],
+          "corrected_moment": 8
+        }
+      ],
+      "replays": 914
+    }
+  ]
+}
