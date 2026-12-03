@@ -1,0 +1,501 @@
+{
+  "W106_lower_bound_replay": {
+    "arrows": 359,
+    "components": 394,
+    "nonsingleton_components": 141,
+    "omitted_maps": [
+      9,
+      10,
+      14
+    ]
+  },
+  "aggregate_cpu_s": 42.303183000000004,
+  "catalog_audit": {
+    "cases": 587520,
+    "cpu_s": 0.140503,
+    "viable": 35940
+  },
+  "controls_cpu_s": 23.954513000000002,
+  "finish_utc": "2026-12-03T16:28:03Z",
+  "inputs": {
+    "aligned_pairs": 515,
+    "distinct_arrows": 440,
+    "inputs_sha256": {
+      "EYE_STRUCTURE.json": "40b6e806ca44fa5d99fff3b75470cdd00ed0f82a87889114c5ad9e94053274d5",
+      "MAPS.json": "e8ba8dbac7293e7adb1cb81c9c04c9e79966b3791e0d281429eddf9c83f132cc",
+      "data/derived/messages.json": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08",
+      "data/derived/trigrams.csv": "5b29cbef844adecf90b8c77ee9f9a47b125c26d78c91017bce0d432a6d38a466",
+      "notes/EYE_PASSAGE_CONTEXT_ATLAS_20261029.md": "23ea8cca8bb96d5bee26eada1702ffeadc6b15424a71be80dd795fcb53dbbf40"
+    },
+    "message_lengths": {
+      "east1": 99,
+      "east2": 118,
+      "east3": 137,
+      "east4": 119,
+      "east5": 114,
+      "west1": 103,
+      "west2": 102,
+      "west3": 124,
+      "west4": 120
+    },
+    "trigrams": 1036,
+    "windows": [
+      {
+        "arrows": 22,
+        "id": 1,
+        "source": [
+          "E1",
+          52,
+          77
+        ],
+        "target": [
+          "E2",
+          64,
+          89
+        ]
+      },
+      {
+        "arrows": 20,
+        "id": 2,
+        "source": [
+          "W1",
+          61,
+          86
+        ],
+        "target": [
+          "E2",
+          36,
+          61
+        ]
+      },
+      {
+        "arrows": 21,
+        "id": 3,
+        "source": [
+          "W1",
+          28,
+          56
+        ],
+        "target": [
+          "E2",
+          33,
+          61
+        ]
+      },
+      {
+        "arrows": 22,
+        "id": 4,
+        "source": [
+          "W1",
+          59,
+          86
+        ],
+        "target": [
+          "E2",
+          69,
+          96
+        ]
+      },
+      {
+        "arrows": 20,
+        "id": 5,
+        "source": [
+          "W1",
+          31,
+          56
+        ],
+        "target": [
+          "E2",
+          71,
+          96
+        ]
+      },
+      {
+        "arrows": 25,
+        "id": 6,
+        "source": [
+          "E3",
+          62,
+          90
+        ],
+        "target": [
+          "E4",
+          71,
+          99
+        ]
+      },
+      {
+        "arrows": 25,
+        "id": 7,
+        "source": [
+          "E3",
+          62,
+          90
+        ],
+        "target": [
+          "W4",
+          74,
+          102
+        ]
+      },
+      {
+        "arrows": 25,
+        "id": 8,
+        "source": [
+          "E3",
+          62,
+          90
+        ],
+        "target": [
+          "E5",
+          72,
+          100
+        ]
+      },
+      {
+        "arrows": 27,
+        "id": 9,
+        "source": [
+          "E4",
+          67,
+          101
+        ],
+        "target": [
+          "W4",
+          70,
+          104
+        ]
+      },
+      {
+        "arrows": 23,
+        "id": 10,
+        "source": [
+          "E4",
+          81,
+          107
+        ],
+        "target": [
+          "W4",
+          84,
+          110
+        ]
+      },
+      {
+        "arrows": 30,
+        "id": 11,
+        "source": [
+          "E4",
+          56,
+          89
+        ],
+        "target": [
+          "E5",
+          57,
+          90
+        ]
+      },
+      {
+        "arrows": 25,
+        "id": 12,
+        "source": [
+          "E4",
+          67,
+          97
+        ],
+        "target": [
+          "E5",
+          68,
+          98
+        ]
+      },
+      {
+        "arrows": 25,
+        "id": 13,
+        "source": [
+          "E4",
+          70,
+          98
+        ],
+        "target": [
+          "E5",
+          71,
+          99
+        ]
+      },
+      {
+        "arrows": 25,
+        "id": 14,
+        "source": [
+          "E4",
+          71,
+          99
+        ],
+        "target": [
+          "E5",
+          72,
+          100
+        ]
+      },
+      {
+        "arrows": 28,
+        "id": 15,
+        "source": [
+          "W4",
+          67,
+          100
+        ],
+        "target": [
+          "E5",
+          65,
+          98
+        ]
+      },
+      {
+        "arrows": 25,
+        "id": 16,
+        "source": [
+          "W4",
+          73,
+          101
+        ],
+        "target": [
+          "E5",
+          71,
+          99
+        ]
+      },
+      {
+        "arrows": 25,
+        "id": 17,
+        "source": [
+          "W4",
+          74,
+          102
+        ],
+        "target": [
+          "E5",
+          72,
+          100
+        ]
+      },
+      {
+        "arrows": 27,
+        "id": 18,
+        "source": [
+          "W4",
+          33,
+          66
+        ],
+        "target": [
+          "E5",
+          32,
+          65
+        ]
+      }
+    ]
+  },
+  "matched_orbits": 48960,
+  "one_transposed_class": {
+    "native": {
+      "cached": 4,
+      "collision": {
+        "anchor": [
+          0,
+          2,
+          5,
+          7
+        ],
+        "columns": [
+          [
+            2,
+            [
+              21,
+              26,
+              -1,
+              33
+            ]
+          ],
+          [
+            3,
+            [
+              15,
+              9,
+              35,
+              -1
+            ]
+          ]
+        ],
+        "vertices": [
+          [
+            3,
+            5
+          ],
+          [
+            6,
+            23
+          ],
+          [
+            4,
+            19
+          ],
+          [
+            5,
+            40
+          ],
+          [
+            3,
+            65
+          ]
+        ]
+      },
+      "collision_path_edges_replayed": 4,
+      "color_nodes": 0,
+      "completed": 1,
+      "coverage_bytes": 165,
+      "coverage_sha256": "1ac5803ff3443b6b5bc9d25b17e795f2df10055d728b97bc4568381edc212a47",
+      "cpu_s": 0.006576,
+      "distinct_prunes": 1579,
+      "entered": 1,
+      "join_trials": 2436,
+      "leaves": 0,
+      "local_prunes": 0,
+      "local_trials": 286,
+      "measured_cpu_s": 0.024522000000000155,
+      "populated": 1,
+      "status": "EXHAUSTED",
+      "walk_prunes": 813
+    },
+    "record": {
+      "anchor": [
+        0,
+        2,
+        5,
+        7
+      ],
+      "leaves": 0,
+      "sat": false,
+      "support": [
+        [
+          28,
+          794549,
+          28063257913
+        ],
+        [
+          3,
+          2434950,
+          1976327178452
+        ],
+        [
+          98,
+          95331394,
+          109965715409070
+        ],
+        [
+          24,
+          25522230,
+          31644150568346
+        ]
+      ]
+    }
+  },
+  "orbits_expected": 48960,
+  "pair_conflicts": {
+    "forward_0": 151,
+    "forward_1": 2,
+    "reverse_0": 153
+  },
+  "primary": {
+    "cached": 21760,
+    "closure_prunes": 541,
+    "color_nodes": 0,
+    "completed": 48960,
+    "coverage_bytes": 11968722,
+    "coverage_sha256": "11cf315a90d76efc4524ad11e7d8c67e1045ee0c9dc7d25d85157e9e856dbcec",
+    "cpu_s": 2.190513,
+    "dead_domains": 75172,
+    "depth": 1,
+    "entered": 48960,
+    "leaves": 0,
+    "local_rejected": 0,
+    "local_trials": 235884,
+    "local_viable": 235884,
+    "map_prunes": 1598960,
+    "measured_cpu_s": 2.2063089999999996,
+    "nodes": 49916,
+    "populated": 18309,
+    "square_cases": 587520,
+    "square_prunes": 535524,
+    "square_viable": 35940,
+    "status": "EXHAUSTED"
+  },
+  "start_utc": "2026-12-03T16:27:43Z",
+  "transposed": {
+    "cached": 21760,
+    "collision": {
+      "anchor": [
+        1,
+        3,
+        4,
+        6
+      ],
+      "columns": [
+        [
+          2,
+          [
+            13,
+            31,
+            -1,
+            8
+          ]
+        ],
+        [
+          3,
+          [
+            32,
+            19,
+            35,
+            -1
+          ]
+        ]
+      ],
+      "vertices": [
+        [
+          4,
+          44
+        ],
+        [
+          5,
+          22
+        ],
+        [
+          3,
+          73
+        ],
+        [
+          6,
+          22
+        ],
+        [
+          4,
+          3
+        ]
+      ]
+    },
+    "collision_path_edges_replayed": 4,
+    "color_nodes": 0,
+    "completed": 48960,
+    "coverage_bytes": 6801140,
+    "coverage_sha256": "74af5e299f8859da637cf7713aced56246c7c256b9d0b52d540f79fb4f0c9ca5",
+    "cpu_s": 12.920343,
+    "distinct_prunes": 7809639,
+    "entered": 48960,
+    "join_trials": 10860352,
+    "leaves": 0,
+    "local_prunes": 0,
+    "local_trials": 235884,
+    "measured_cpu_s": 12.944572999999998,
+    "populated": 18309,
+    "status": "EXHAUSTED",
+    "walk_prunes": 2651275
+  }
+}
