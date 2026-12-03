@@ -1,0 +1,1267 @@
+{
+  "control": {
+    "fix_16": {
+      "deletion": {
+        "AB_candidate_checks": 3680,
+        "changed": 918,
+        "correct_changed": 506,
+        "draws": 1024,
+        "empty_changed": 293,
+        "false_one_edit_changed": 0,
+        "lost_plant_changed": 294,
+        "wrong_singleton_changed": 1
+      },
+      "insertion": {
+        "AB_candidate_checks": 23648,
+        "changed": 918,
+        "correct_changed": 647,
+        "draws": 1024,
+        "empty_changed": 100,
+        "false_one_edit_changed": 0,
+        "lost_plant_changed": 136,
+        "wrong_singleton_changed": 31
+      },
+      "none": {
+        "AB_candidate_checks": 14464,
+        "changed": 918,
+        "correct_changed": 918,
+        "draws": 1024,
+        "empty_changed": 0,
+        "false_one_edit_changed": 0,
+        "lost_plant_changed": 0,
+        "wrong_singleton_changed": 0
+      },
+      "substitution": {
+        "AB_candidate_checks": 18112,
+        "changed": 918,
+        "correct_changed": 732,
+        "draws": 1024,
+        "empty_changed": 72,
+        "false_one_edit_changed": 0,
+        "lost_plant_changed": 126,
+        "wrong_singleton_changed": 26
+      },
+      "two_edits": {
+        "AB_candidate_checks": 7488,
+        "changed": 918,
+        "correct_changed": 652,
+        "draws": 1024,
+        "empty_changed": 266,
+        "false_one_edit_changed": 0,
+        "lost_plant_changed": 291,
+        "wrong_singleton_changed": 0
+      }
+    },
+    "fix_core": {
+      "deletion": {
+        "AB_candidate_checks": 3680,
+        "changed": 1024,
+        "correct_changed": 0,
+        "draws": 1024,
+        "empty_changed": 1024,
+        "false_one_edit_changed": 0,
+        "lost_plant_changed": 1024,
+        "wrong_singleton_changed": 0
+      },
+      "insertion": {
+        "AB_candidate_checks": 23648,
+        "changed": 1024,
+        "correct_changed": 0,
+        "draws": 1024,
+        "empty_changed": 1024,
+        "false_one_edit_changed": 0,
+        "lost_plant_changed": 1024,
+        "wrong_singleton_changed": 0
+      },
+      "none": {
+        "AB_candidate_checks": 14464,
+        "changed": 1024,
+        "correct_changed": 0,
+        "draws": 1024,
+        "empty_changed": 1022,
+        "false_one_edit_changed": 0,
+        "lost_plant_changed": 1024,
+        "wrong_singleton_changed": 2
+      },
+      "substitution": {
+        "AB_candidate_checks": 18112,
+        "changed": 1024,
+        "correct_changed": 0,
+        "draws": 1024,
+        "empty_changed": 1023,
+        "false_one_edit_changed": 0,
+        "lost_plant_changed": 1024,
+        "wrong_singleton_changed": 1
+      },
+      "two_edits": {
+        "AB_candidate_checks": 7488,
+        "changed": 1024,
+        "correct_changed": 1,
+        "draws": 1024,
+        "empty_changed": 1023,
+        "false_one_edit_changed": 0,
+        "lost_plant_changed": 1023,
+        "wrong_singleton_changed": 0
+      }
+    }
+  },
+  "draws": {
+    "fix_16 altered_carriers": 0,
+    "fix_16 changed": 918,
+    "fix_16 draws": 1024,
+    "fix_core altered_carriers": 2,
+    "fix_core changed": 1024,
+    "fix_core draws": 1024
+  },
+  "end_utc": "2026-12-03T19:56:29Z",
+  "mechanism": {
+    "W161-006": {
+      "arm": "substitution",
+      "minimal_bindings": [
+        [
+          36,
+          [
+            [
+              "T",
+              1
+            ],
+            45
+          ]
+        ]
+      ],
+      "resolved_at_flank_width": 3,
+      "rival_count": 11,
+      "subset_tests": 1
+    },
+    "W161-010": {
+      "arm": "deletion",
+      "minimum_moved_slots": 2,
+      "moved_bindings": [
+        [
+          "A",
+          1,
+          72,
+          41
+        ],
+        [
+          "S",
+          1,
+          41,
+          72
+        ]
+      ],
+      "remaining_rivals": 5,
+      "rival_count": 5,
+      "rival_type": "two_edits",
+      "variant": "EOUKKOTOMYRESCUEGODOFMERCYLENDTHYPEAENCEGIVETHESEVAPORBAT"
+    },
+    "W161-011": {
+      "arm": "deletion",
+      "minimal_bindings": [
+        [
+          34,
+          [
+            [
+              "I",
+              2
+            ],
+            34
+          ]
+        ],
+        [
+          37,
+          [
+            [
+              "C",
+              2
+            ],
+            5
+          ]
+        ]
+      ],
+      "resolved_at_flank_width": 4,
+      "rival_count": 8,
+      "subset_tests": 5
+    },
+    "W161-013": {
+      "arm": "substitution",
+      "minimal_bindings": [
+        [
+          55,
+          [
+            [
+              "T",
+              0
+            ],
+            39
+          ]
+        ]
+      ],
+      "resolved_at_flank_width": 22,
+      "rival_count": 9,
+      "subset_tests": 1
+    },
+    "W161-015": {
+      "arm": "insertion",
+      "minimal_bindings": [
+        [
+          37,
+          [
+            [
+              "C",
+              2
+            ],
+            5
+          ]
+        ]
+      ],
+      "resolved_at_flank_width": 4,
+      "rival_count": 28,
+      "subset_tests": 2
+    },
+    "W161-017": {
+      "arm": "insertion",
+      "minimum_moved_slots": 2,
+      "moved_bindings": [
+        [
+          "I",
+          1,
+          47,
+          26
+        ],
+        [
+          "L",
+          1,
+          26,
+          47
+        ]
+      ],
+      "remaining_rivals": 6,
+      "rival_count": 15,
+      "rival_type": "two_edits",
+      "variant": "ISKUNATUVASTARIEPSAHTIREKENSÄLUOKSELTYÖNNÄLTITYTÖNREKEHENKO"
+    },
+    "W161-019": {
+      "arm": "deletion",
+      "minimal_bindings": [
+        [
+          34,
+          [
+            [
+              "O",
+              2
+            ],
+            71
+          ]
+        ]
+      ],
+      "resolved_at_flank_width": 1,
+      "rival_count": 6,
+      "subset_tests": 1
+    },
+    "W161-021": {
+      "arm": "substitution",
+      "minimum_moved_slots": 2,
+      "moved_bindings": [
+        [
+          "F",
+          2,
+          18,
+          65
+        ],
+        [
+          "R",
+          2,
+          65,
+          18
+        ]
+      ],
+      "remaining_rivals": 4,
+      "rival_count": 12,
+      "rival_type": "two_edits",
+      "variant": "FECOMPANIONOFTHEBLACKSMITHOPENEDALLHAFYARDSANDSTABLESLEDHE"
+    },
+    "W161-022": {
+      "arm": "deletion",
+      "minimal_bindings": [
+        [
+          34,
+          [
+            [
+              "N",
+              2
+            ],
+            56
+          ]
+        ]
+      ],
+      "resolved_at_flank_width": 1,
+      "rival_count": 3,
+      "subset_tests": 1
+    },
+    "W161-034": {
+      "arm": "insertion",
+      "minimal_bindings": [
+        [
+          35,
+          [
+            [
+              "A",
+              2
+            ],
+            16
+          ]
+        ],
+        [
+          36,
+          [
+            [
+              "I",
+              2
+            ],
+            0
+          ]
+        ]
+      ],
+      "resolved_at_flank_width": 3,
+      "rival_count": 7,
+      "subset_tests": 5
+    },
+    "W161-036": {
+      "arm": "substitution",
+      "minimal_bindings": [
+        [
+          34,
+          [
+            [
+              "U",
+              0
+            ],
+            54
+          ]
+        ],
+        [
+          36,
+          [
+            [
+              "T",
+              2
+            ],
+            28
+          ]
+        ]
+      ],
+      "resolved_at_flank_width": 3,
+      "rival_count": 4,
+      "subset_tests": 3
+    },
+    "W161-038": {
+      "arm": "insertion",
+      "minimum_moved_slots": 2,
+      "moved_bindings": [
+        [
+          "D",
+          2,
+          9,
+          52
+        ],
+        [
+          "M",
+          2,
+          52,
+          9
+        ]
+      ],
+      "remaining_rivals": 4,
+      "rival_count": 10,
+      "rival_type": "two_edits",
+      "variant": "HOFSLUMBERONHISDOWNYPLACEOFRESTINGIPLDARINENHEATSHISBATHROO"
+    },
+    "W161-040": {
+      "arm": "substitution",
+      "minimal_bindings": [
+        [
+          35,
+          [
+            [
+              "A",
+              2
+            ],
+            16
+          ]
+        ],
+        [
+          36,
+          [
+            [
+              "I",
+              2
+            ],
+            0
+          ]
+        ],
+        [
+          37,
+          [
+            [
+              "V",
+              2
+            ],
+            30
+          ]
+        ]
+      ],
+      "resolved_at_flank_width": 4,
+      "rival_count": 34,
+      "subset_tests": 11
+    },
+    "W161-047": {
+      "arm": "insertion",
+      "minimum_moved_slots": 2,
+      "moved_bindings": [
+        [
+          "I",
+          0,
+          48,
+          26
+        ],
+        [
+          "O",
+          0,
+          26,
+          48
+        ]
+      ],
+      "remaining_rivals": 5,
+      "rival_count": 5,
+      "rival_type": "two_edits",
+      "variant": "SEMMELOUHIPOHJOLANEMÄNTÄTUOTUOSTAPAKHIINPAHASTUIKUTSUIPOHJO"
+    },
+    "W161-051": {
+      "arm": "insertion",
+      "minimum_moved_slots": 2,
+      "moved_bindings": [
+        [
+          "I",
+          2,
+          70,
+          48
+        ],
+        [
+          "L",
+          2,
+          48,
+          70
+        ]
+      ],
+      "remaining_rivals": 12,
+      "rival_count": 21,
+      "rival_type": "two_edits",
+      "variant": "YSICIANOMNIPRESENTGODOFMERCYTHOUWHPOIIVESTINTHEHEAVENSHASTE"
+    },
+    "W161-054": {
+      "arm": "substitution",
+      "minimal_bindings": [
+        [
+          34,
+          [
+            [
+              "I",
+              2
+            ],
+            48
+          ]
+        ],
+        [
+          35,
+          [
+            [
+              "L",
+              2
+            ],
+            53
+          ]
+        ]
+      ],
+      "resolved_at_flank_width": 2,
+      "rival_count": 48,
+      "subset_tests": 4
+    },
+    "W161-055": {
+      "arm": "substitution",
+      "minimal_bindings": [
+        [
+          37,
+          [
+            [
+              "T",
+              0
+            ],
+            8
+          ]
+        ]
+      ],
+      "resolved_at_flank_width": 4,
+      "rival_count": 3,
+      "subset_tests": 1
+    },
+    "W161-061": {
+      "arm": "insertion",
+      "minimal_bindings": [
+        [
+          34,
+          [
+            [
+              "L",
+              2
+            ],
+            6
+          ]
+        ],
+        [
+          35,
+          [
+            [
+              "H",
+              0
+            ],
+            71
+          ]
+        ]
+      ],
+      "resolved_at_flank_width": 2,
+      "rival_count": 107,
+      "subset_tests": 5
+    },
+    "W161-062": {
+      "arm": "insertion",
+      "minimal_bindings": [
+        [
+          35,
+          [
+            [
+              "D",
+              2
+            ],
+            19
+          ]
+        ]
+      ],
+      "resolved_at_flank_width": 2,
+      "rival_count": 5,
+      "subset_tests": 1
+    },
+    "W161-063": {
+      "arm": "deletion",
+      "minimal_bindings": [
+        [
+          35,
+          [
+            [
+              "L",
+              2
+            ],
+            53
+          ]
+        ]
+      ],
+      "resolved_at_flank_width": 2,
+      "rival_count": 4,
+      "subset_tests": 1
+    },
+    "W161-067": {
+      "arm": "insertion",
+      "minimal_bindings": [
+        [
+          35,
+          [
+            [
+              "R",
+              2
+            ],
+            54
+          ]
+        ]
+      ],
+      "resolved_at_flank_width": 2,
+      "rival_count": 8,
+      "subset_tests": 1
+    },
+    "W161-069": {
+      "arm": "deletion",
+      "minimal_bindings": [
+        [
+          36,
+          [
+            [
+              "O",
+              0
+            ],
+            50
+          ]
+        ]
+      ],
+      "resolved_at_flank_width": 3,
+      "rival_count": 3,
+      "subset_tests": 1
+    },
+    "W161-077": {
+      "arm": "insertion",
+      "minimal_bindings": [
+        [
+          36,
+          [
+            [
+              "A",
+              1
+            ],
+            9
+          ]
+        ]
+      ],
+      "resolved_at_flank_width": 3,
+      "rival_count": 6,
+      "subset_tests": 1
+    },
+    "W161-079": {
+      "arm": "deletion",
+      "minimum_moved_slots": 2,
+      "moved_bindings": [
+        [
+          "O",
+          0,
+          30,
+          41
+        ],
+        [
+          "R",
+          0,
+          41,
+          30
+        ]
+      ],
+      "remaining_rivals": 1,
+      "rival_count": 1,
+      "rival_type": "two_edits",
+      "variant": "IVOSESTAPUHKIPILVIENPUONNUTPÄÄLTÄTAVRSENKAHEKSANILMALTAYH"
+    },
+    "W161-080": {
+      "arm": "deletion",
+      "minimum_moved_slots": 2,
+      "moved_bindings": [
+        [
+          "C",
+          2,
+          20,
+          15
+        ],
+        [
+          "U",
+          2,
+          15,
+          20
+        ]
+      ],
+      "remaining_rivals": 2,
+      "rival_count": 2,
+      "rival_type": "two_edits",
+      "variant": "ISWONDERLAYTHISPRODIGYOFEVILTHATDESRCCTIONMAYOERTAKEHIMWH"
+    },
+    "W161-083": {
+      "arm": "insertion",
+      "minimum_moved_slots": 2,
+      "moved_bindings": [
+        [
+          "E",
+          0,
+          48,
+          53
+        ],
+        [
+          "T",
+          0,
+          53,
+          48
+        ]
+      ],
+      "remaining_rivals": 3,
+      "rival_count": 47,
+      "rival_type": "two_edits",
+      "variant": "KÖHÖNKÄETJUMALANKUHUNEISORMENISOPINÖTSOPIKOHONLUOJANSORMETL"
+    },
+    "W161-084": {
+      "arm": "deletion",
+      "minimal_bindings": [
+        [
+          36,
+          [
+            [
+              "T",
+              2
+            ],
+            28
+          ]
+        ],
+        [
+          37,
+          [
+            [
+              "A",
+              0
+            ],
+            34
+          ]
+        ]
+      ],
+      "resolved_at_flank_width": 4,
+      "rival_count": 9,
+      "subset_tests": 3
+    },
+    "W161-086": {
+      "arm": "substitution",
+      "minimum_moved_slots": 2,
+      "moved_bindings": [
+        [
+          "D",
+          2,
+          51,
+          76
+        ],
+        [
+          "G",
+          2,
+          76,
+          51
+        ]
+      ],
+      "remaining_rivals": 3,
+      "rival_count": 10,
+      "rival_type": "two_edits",
+      "variant": "OCKSTHATDARKENEDSUNLIGHTCAMEINMYRIHGSTOLISTENPERCHEDUPONTH"
+    },
+    "W161-094": {
+      "arm": "substitution",
+      "minimum_moved_slots": 2,
+      "moved_bindings": [
+        [
+          "B",
+          1,
+          48,
+          0
+        ],
+        [
+          "E",
+          1,
+          0,
+          48
+        ]
+      ],
+      "remaining_rivals": 56,
+      "rival_count": 196,
+      "rival_type": "two_edits",
+      "variant": "THROUGHTHEWILLOFTHEMAGICIANSTRIKESDNBBLOWANDBUILDSTHEFIRST"
+    },
+    "W161-095": {
+      "arm": "deletion",
+      "minimal_bindings": [
+        [
+          34,
+          [
+            [
+              "L",
+              2
+            ],
+            19
+          ]
+        ]
+      ],
+      "resolved_at_flank_width": 1,
+      "rival_count": 3,
+      "subset_tests": 1
+    },
+    "W161-096": {
+      "arm": "substitution",
+      "minimal_bindings": [
+        [
+          37,
+          [
+            [
+              "U",
+              1
+            ],
+            39
+          ]
+        ]
+      ],
+      "resolved_at_flank_width": 4,
+      "rival_count": 3,
+      "subset_tests": 1
+    },
+    "W161-099": {
+      "arm": "insertion",
+      "minimal_bindings": [
+        [
+          36,
+          [
+            [
+              "O",
+              0
+            ],
+            50
+          ]
+        ],
+        [
+          37,
+          [
+            [
+              "U",
+              1
+            ],
+            19
+          ]
+        ]
+      ],
+      "resolved_at_flank_width": 4,
+      "rival_count": 210,
+      "subset_tests": 6
+    },
+    "W161-100": {
+      "arm": "substitution",
+      "minimal_bindings": [
+        [
+          34,
+          [
+            [
+              "N",
+              2
+            ],
+            56
+          ]
+        ]
+      ],
+      "resolved_at_flank_width": 1,
+      "rival_count": 3,
+      "subset_tests": 1
+    },
+    "W161-101": {
+      "arm": "deletion",
+      "minimum_moved_slots": 2,
+      "moved_bindings": [
+        [
+          "T",
+          1,
+          53,
+          51
+        ],
+        [
+          "Ö",
+          1,
+          51,
+          53
+        ]
+      ],
+      "remaining_rivals": 1,
+      "rival_count": 2,
+      "rival_type": "two_edits",
+      "variant": "HÄNHÄMMENTYÄJOSSULLEVIHATULISIHAMPAHÖHALUTTELEISIVISKOVII"
+    },
+    "W161-102": {
+      "arm": "insertion",
+      "minimal_bindings": [
+        [
+          53,
+          [
+            [
+              "S",
+              0
+            ],
+            26
+          ]
+        ]
+      ],
+      "resolved_at_flank_width": 20,
+      "rival_count": 15,
+      "subset_tests": 1
+    },
+    "W161-105": {
+      "arm": "insertion",
+      "minimum_moved_slots": 2,
+      "moved_bindings": [
+        [
+          "G",
+          2,
+          22,
+          53
+        ],
+        [
+          "S",
+          2,
+          53,
+          22
+        ]
+      ],
+      "remaining_rivals": 3,
+      "rival_count": 4,
+      "rival_type": "two_edits",
+      "variant": "SITÄKALOAKUTAKILVOINPYYETÄHÄNVELJERKGETVESILLELÄKSIMIEHETNU"
+    },
+    "W161-110": {
+      "arm": "deletion",
+      "minimum_moved_slots": 2,
+      "moved_bindings": [
+        [
+          "F",
+          2,
+          18,
+          65
+        ],
+        [
+          "R",
+          2,
+          65,
+          18
+        ]
+      ],
+      "remaining_rivals": 4,
+      "rival_count": 8,
+      "rival_type": "two_edits",
+      "variant": "FECOMPANIONOFTHEBLACKSMITHOPENEDALLEFYARDSANDSTABLESLEDHE"
+    },
+    "W161-111": {
+      "arm": "substitution",
+      "minimal_bindings": [
+        [
+          34,
+          [
+            [
+              "L",
+              2
+            ],
+            19
+          ]
+        ]
+      ],
+      "resolved_at_flank_width": 1,
+      "rival_count": 6,
+      "subset_tests": 1
+    },
+    "W161-116": {
+      "arm": "substitution",
+      "minimal_bindings": [
+        [
+          35,
+          [
+            [
+              "I",
+              2
+            ],
+            45
+          ]
+        ]
+      ],
+      "resolved_at_flank_width": 2,
+      "rival_count": 3,
+      "subset_tests": 1
+    },
+    "W161-118": {
+      "arm": "substitution",
+      "minimal_bindings": [
+        [
+          35,
+          [
+            [
+              "R",
+              2
+            ],
+            54
+          ]
+        ]
+      ],
+      "resolved_at_flank_width": 2,
+      "rival_count": 1,
+      "subset_tests": 1
+    },
+    "W161-125": {
+      "arm": "deletion",
+      "minimal_bindings": [
+        [
+          34,
+          [
+            [
+              "N",
+              2
+            ],
+            40
+          ]
+        ],
+        [
+          36,
+          [
+            [
+              "T",
+              1
+            ],
+            63
+          ]
+        ]
+      ],
+      "resolved_at_flank_width": 3,
+      "rival_count": 9,
+      "subset_tests": 3
+    },
+    "W161-126": {
+      "arm": "insertion",
+      "minimum_moved_slots": 2,
+      "moved_bindings": [
+        [
+          "B",
+          1,
+          48,
+          0
+        ],
+        [
+          "E",
+          1,
+          0,
+          48
+        ]
+      ],
+      "remaining_rivals": 40,
+      "rival_count": 88,
+      "rival_type": "two_edits",
+      "variant": "THROUGHTHEWILLOFTHEMAGICIANSTRIKESONSEELOWANDBUILDSTHEFIRST"
+    },
+    "W161-128": {
+      "arm": "substitution",
+      "minimal_bindings": [
+        [
+          34,
+          [
+            [
+              "N",
+              2
+            ],
+            40
+          ]
+        ]
+      ],
+      "resolved_at_flank_width": 1,
+      "rival_count": 16,
+      "subset_tests": 1
+    },
+    "W161-129": {
+      "arm": "insertion",
+      "minimal_bindings": [
+        [
+          34,
+          [
+            [
+              "U",
+              0
+            ],
+            54
+          ]
+        ],
+        [
+          36,
+          [
+            [
+              "T",
+              2
+            ],
+            28
+          ]
+        ]
+      ],
+      "resolved_at_flank_width": 3,
+      "rival_count": 12,
+      "subset_tests": 3
+    },
+    "W161-130": {
+      "arm": "substitution",
+      "minimal_bindings": [
+        [
+          34,
+          [
+            [
+              "I",
+              2
+            ],
+            34
+          ]
+        ]
+      ],
+      "resolved_at_flank_width": 1,
+      "rival_count": 30,
+      "subset_tests": 1
+    },
+    "W161-134": {
+      "arm": "substitution",
+      "minimum_moved_slots": 2,
+      "moved_bindings": [
+        [
+          "D",
+          1,
+          77,
+          38
+        ],
+        [
+          "V",
+          1,
+          38,
+          77
+        ]
+      ],
+      "remaining_rivals": 8,
+      "rival_count": 9,
+      "rival_type": "two_edits",
+      "variant": "YSICIANOMNIPRESENTGODOFMERCYTHOUWHOHIDESTINTHEHEAVENSHASTE"
+    },
+    "W161-138": {
+      "arm": "deletion",
+      "minimum_moved_slots": 2,
+      "moved_bindings": [
+        [
+          "G",
+          1,
+          39,
+          70
+        ],
+        [
+          "S",
+          1,
+          70,
+          39
+        ]
+      ],
+      "remaining_rivals": 5,
+      "rival_count": 11,
+      "rival_type": "two_edits",
+      "variant": "OCKSTHATDARKENEDSUNLIGHTCAMEINMYRIDGTOLISTENPERCHEDUPONTH"
+    },
+    "W161-141": {
+      "arm": "deletion",
+      "minimal_bindings": [
+        [
+          36,
+          [
+            [
+              "I",
+              2
+            ],
+            0
+          ]
+        ]
+      ],
+      "resolved_at_flank_width": 3,
+      "rival_count": 1,
+      "subset_tests": 1
+    },
+    "W161-143": {
+      "arm": "insertion",
+      "minimal_bindings": [
+        [
+          34,
+          [
+            [
+              "N",
+              2
+            ],
+            40
+          ]
+        ],
+        [
+          36,
+          [
+            [
+              "T",
+              1
+            ],
+            63
+          ]
+        ]
+      ],
+      "resolved_at_flank_width": 3,
+      "rival_count": 10,
+      "subset_tests": 4
+    },
+    "W161-148": {
+      "arm": "deletion",
+      "minimal_bindings": [
+        [
+          37,
+          [
+            [
+              "T",
+              0
+            ],
+            8
+          ]
+        ]
+      ],
+      "resolved_at_flank_width": 4,
+      "rival_count": 3,
+      "subset_tests": 1
+    },
+    "W161-150": {
+      "arm": "deletion",
+      "minimal_bindings": [
+        [
+          35,
+          [
+            [
+              "L",
+              1
+            ],
+            4
+          ]
+        ]
+      ],
+      "resolved_at_flank_width": 2,
+      "rival_count": 2,
+      "subset_tests": 1
+    },
+    "W161-154": {
+      "arm": "deletion",
+      "minimum_moved_slots": 2,
+      "moved_bindings": [
+        [
+          "R",
+          1,
+          32,
+          29
+        ],
+        [
+          "U",
+          1,
+          29,
+          32
+        ]
+      ],
+      "remaining_rivals": 1,
+      "rival_count": 2,
+      "rival_type": "two_edits",
+      "variant": "INÖLÄNTUVILTASAITUVATTULETTOMAKSIPUTITVALKEATTOMAKSIJOOLI"
+    },
+    "W161-159": {
+      "arm": "substitution",
+      "minimal_bindings": [
+        [
+          36,
+          [
+            [
+              "O",
+              0
+            ],
+            50
+          ]
+        ]
+      ],
+      "resolved_at_flank_width": 3,
+      "rival_count": 72,
+      "subset_tests": 1
+    }
+  },
+  "seconds": 6.43629375,
+  "start_utc": "2026-12-03T19:56:22Z"
+}

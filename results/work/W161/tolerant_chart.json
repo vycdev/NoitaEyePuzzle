@@ -1,0 +1,475 @@
+{
+  "audits": {
+    "direct_brute_chart_candidate_pairs": 62700,
+    "surviving_sources_replayed": 11628
+  },
+  "control_examples": {
+    "fixed_core": {
+      "exact_assumption_type": "substitution",
+      "packet": "W161-003",
+      "swapped_types": [
+        [
+          "O",
+          2
+        ],
+        [
+          "R",
+          2
+        ]
+      ],
+      "union_types": [
+        "none",
+        "substitution"
+      ]
+    }
+  },
+  "end_utc": "2026-12-03T20:26:07Z",
+  "exact_copy_controls": {
+    "fixed_16": {
+      "abstained": 0,
+      "changed": 2460,
+      "clean": 2460
+    },
+    "fixed_core": {
+      "abstained": 2854,
+      "changed": 9129,
+      "clean": 6275,
+      "prior_false_now_abstained": 1262,
+      "prior_false_one_edit": 1262
+    }
+  },
+  "seconds": 18.007021708,
+  "start_utc": "2026-12-03T20:25:49Z",
+  "tallies": {
+    "0": {
+      "fixed_16": {
+        "deletion": {
+          "ambiguous": 7,
+          "baseline_AB_correct": 14,
+          "baseline_C24_correct": 25,
+          "correct": 25,
+          "packets": 32,
+          "wrong_one_edit": 0
+        },
+        "insertion": {
+          "ambiguous": 8,
+          "baseline_AB_correct": 15,
+          "baseline_C24_correct": 25,
+          "correct": 24,
+          "packets": 32,
+          "wrong_one_edit": 0
+        },
+        "none": {
+          "ambiguous": 0,
+          "baseline_AB_correct": 9,
+          "baseline_C24_correct": 32,
+          "correct": 32,
+          "packets": 32,
+          "wrong_one_edit": 0
+        },
+        "substitution": {
+          "ambiguous": 5,
+          "baseline_AB_correct": 14,
+          "baseline_C24_correct": 28,
+          "correct": 27,
+          "packets": 32,
+          "wrong_one_edit": 0
+        },
+        "two_edits": {
+          "ambiguous": 0,
+          "baseline_AB_correct": 32,
+          "baseline_C24_correct": 32,
+          "correct": 32,
+          "packets": 32,
+          "wrong_one_edit": 0
+        }
+      },
+      "fixed_core": {
+        "deletion": {
+          "ambiguous": 18,
+          "baseline_AB_correct": 14,
+          "baseline_C24_correct": 25,
+          "correct": 14,
+          "packets": 32,
+          "wrong_one_edit": 0
+        },
+        "insertion": {
+          "ambiguous": 17,
+          "baseline_AB_correct": 15,
+          "baseline_C24_correct": 25,
+          "correct": 15,
+          "packets": 32,
+          "wrong_one_edit": 0
+        },
+        "none": {
+          "ambiguous": 23,
+          "baseline_AB_correct": 9,
+          "baseline_C24_correct": 32,
+          "correct": 9,
+          "packets": 32,
+          "wrong_one_edit": 0
+        },
+        "substitution": {
+          "ambiguous": 18,
+          "baseline_AB_correct": 14,
+          "baseline_C24_correct": 28,
+          "correct": 14,
+          "packets": 32,
+          "wrong_one_edit": 0
+        },
+        "two_edits": {
+          "ambiguous": 0,
+          "baseline_AB_correct": 32,
+          "baseline_C24_correct": 32,
+          "correct": 32,
+          "packets": 32,
+          "wrong_one_edit": 0
+        }
+      }
+    },
+    "1": {
+      "fixed_16": {
+        "deletion": {
+          "ambiguous": 10,
+          "baseline_AB_correct": 7,
+          "baseline_C24_correct": 24,
+          "correct": 22,
+          "packets": 32,
+          "wrong_one_edit": 0
+        },
+        "insertion": {
+          "ambiguous": 11,
+          "baseline_AB_correct": 6,
+          "baseline_C24_correct": 21,
+          "correct": 21,
+          "packets": 32,
+          "wrong_one_edit": 0
+        },
+        "none": {
+          "ambiguous": 0,
+          "baseline_AB_correct": 4,
+          "baseline_C24_correct": 32,
+          "correct": 32,
+          "packets": 32,
+          "wrong_one_edit": 0
+        },
+        "substitution": {
+          "ambiguous": 9,
+          "baseline_AB_correct": 10,
+          "baseline_C24_correct": 23,
+          "correct": 23,
+          "packets": 32,
+          "wrong_one_edit": 0
+        },
+        "two_edits": {
+          "ambiguous": 0,
+          "baseline_AB_correct": 32,
+          "baseline_C24_correct": 32,
+          "correct": 32,
+          "packets": 32,
+          "wrong_one_edit": 0
+        }
+      },
+      "fixed_core": {
+        "deletion": {
+          "ambiguous": 25,
+          "baseline_AB_correct": 7,
+          "baseline_C24_correct": 24,
+          "correct": 7,
+          "packets": 32,
+          "wrong_one_edit": 0
+        },
+        "insertion": {
+          "ambiguous": 26,
+          "baseline_AB_correct": 6,
+          "baseline_C24_correct": 21,
+          "correct": 6,
+          "packets": 32,
+          "wrong_one_edit": 0
+        },
+        "none": {
+          "ambiguous": 28,
+          "baseline_AB_correct": 4,
+          "baseline_C24_correct": 32,
+          "correct": 4,
+          "packets": 32,
+          "wrong_one_edit": 0
+        },
+        "substitution": {
+          "ambiguous": 22,
+          "baseline_AB_correct": 10,
+          "baseline_C24_correct": 23,
+          "correct": 10,
+          "packets": 32,
+          "wrong_one_edit": 0
+        },
+        "two_edits": {
+          "ambiguous": 0,
+          "baseline_AB_correct": 32,
+          "baseline_C24_correct": 32,
+          "correct": 32,
+          "packets": 32,
+          "wrong_one_edit": 0
+        }
+      }
+    },
+    "2": {
+      "fixed_16": {
+        "deletion": {
+          "ambiguous": 4,
+          "baseline_AB_correct": 6,
+          "baseline_C24_correct": 28,
+          "correct": 28,
+          "packets": 32,
+          "wrong_one_edit": 0
+        },
+        "insertion": {
+          "ambiguous": 10,
+          "baseline_AB_correct": 8,
+          "baseline_C24_correct": 23,
+          "correct": 22,
+          "packets": 32,
+          "wrong_one_edit": 0
+        },
+        "none": {
+          "ambiguous": 0,
+          "baseline_AB_correct": 7,
+          "baseline_C24_correct": 32,
+          "correct": 32,
+          "packets": 32,
+          "wrong_one_edit": 0
+        },
+        "substitution": {
+          "ambiguous": 6,
+          "baseline_AB_correct": 12,
+          "baseline_C24_correct": 26,
+          "correct": 26,
+          "packets": 32,
+          "wrong_one_edit": 0
+        },
+        "two_edits": {
+          "ambiguous": 0,
+          "baseline_AB_correct": 29,
+          "baseline_C24_correct": 32,
+          "correct": 32,
+          "packets": 32,
+          "wrong_one_edit": 0
+        }
+      },
+      "fixed_core": {
+        "deletion": {
+          "ambiguous": 26,
+          "baseline_AB_correct": 6,
+          "baseline_C24_correct": 28,
+          "correct": 6,
+          "packets": 32,
+          "wrong_one_edit": 0
+        },
+        "insertion": {
+          "ambiguous": 24,
+          "baseline_AB_correct": 8,
+          "baseline_C24_correct": 23,
+          "correct": 8,
+          "packets": 32,
+          "wrong_one_edit": 0
+        },
+        "none": {
+          "ambiguous": 25,
+          "baseline_AB_correct": 7,
+          "baseline_C24_correct": 32,
+          "correct": 7,
+          "packets": 32,
+          "wrong_one_edit": 0
+        },
+        "substitution": {
+          "ambiguous": 20,
+          "baseline_AB_correct": 12,
+          "baseline_C24_correct": 26,
+          "correct": 12,
+          "packets": 32,
+          "wrong_one_edit": 0
+        },
+        "two_edits": {
+          "ambiguous": 2,
+          "baseline_AB_correct": 29,
+          "baseline_C24_correct": 32,
+          "correct": 30,
+          "packets": 32,
+          "wrong_one_edit": 0
+        }
+      }
+    },
+    "3": {
+      "fixed_16": {
+        "deletion": {
+          "ambiguous": 7,
+          "baseline_AB_correct": 10,
+          "baseline_C24_correct": 25,
+          "correct": 25,
+          "packets": 32,
+          "wrong_one_edit": 0
+        },
+        "insertion": {
+          "ambiguous": 4,
+          "baseline_AB_correct": 11,
+          "baseline_C24_correct": 30,
+          "correct": 28,
+          "packets": 32,
+          "wrong_one_edit": 0
+        },
+        "none": {
+          "ambiguous": 0,
+          "baseline_AB_correct": 6,
+          "baseline_C24_correct": 32,
+          "correct": 32,
+          "packets": 32,
+          "wrong_one_edit": 0
+        },
+        "substitution": {
+          "ambiguous": 10,
+          "baseline_AB_correct": 11,
+          "baseline_C24_correct": 25,
+          "correct": 22,
+          "packets": 32,
+          "wrong_one_edit": 0
+        },
+        "two_edits": {
+          "ambiguous": 2,
+          "baseline_AB_correct": 25,
+          "baseline_C24_correct": 30,
+          "correct": 30,
+          "packets": 32,
+          "wrong_one_edit": 0
+        }
+      },
+      "fixed_core": {
+        "deletion": {
+          "ambiguous": 22,
+          "baseline_AB_correct": 10,
+          "baseline_C24_correct": 25,
+          "correct": 10,
+          "packets": 32,
+          "wrong_one_edit": 0
+        },
+        "insertion": {
+          "ambiguous": 21,
+          "baseline_AB_correct": 11,
+          "baseline_C24_correct": 30,
+          "correct": 11,
+          "packets": 32,
+          "wrong_one_edit": 0
+        },
+        "none": {
+          "ambiguous": 26,
+          "baseline_AB_correct": 6,
+          "baseline_C24_correct": 32,
+          "correct": 6,
+          "packets": 32,
+          "wrong_one_edit": 0
+        },
+        "substitution": {
+          "ambiguous": 21,
+          "baseline_AB_correct": 11,
+          "baseline_C24_correct": 25,
+          "correct": 11,
+          "packets": 32,
+          "wrong_one_edit": 0
+        },
+        "two_edits": {
+          "ambiguous": 6,
+          "baseline_AB_correct": 25,
+          "baseline_C24_correct": 30,
+          "correct": 26,
+          "packets": 32,
+          "wrong_one_edit": 0
+        }
+      }
+    },
+    "4": {
+      "fixed_16": {
+        "deletion": {
+          "ambiguous": 7,
+          "baseline_AB_correct": 10,
+          "baseline_C24_correct": 25,
+          "correct": 25,
+          "packets": 32,
+          "wrong_one_edit": 0
+        },
+        "insertion": {
+          "ambiguous": 4,
+          "baseline_AB_correct": 13,
+          "baseline_C24_correct": 28,
+          "correct": 28,
+          "packets": 32,
+          "wrong_one_edit": 0
+        },
+        "none": {
+          "ambiguous": 0,
+          "baseline_AB_correct": 8,
+          "baseline_C24_correct": 32,
+          "correct": 32,
+          "packets": 32,
+          "wrong_one_edit": 0
+        },
+        "substitution": {
+          "ambiguous": 6,
+          "baseline_AB_correct": 11,
+          "baseline_C24_correct": 27,
+          "correct": 26,
+          "packets": 32,
+          "wrong_one_edit": 0
+        },
+        "two_edits": {
+          "ambiguous": 1,
+          "baseline_AB_correct": 30,
+          "baseline_C24_correct": 31,
+          "correct": 31,
+          "packets": 32,
+          "wrong_one_edit": 0
+        }
+      },
+      "fixed_core": {
+        "deletion": {
+          "ambiguous": 22,
+          "baseline_AB_correct": 10,
+          "baseline_C24_correct": 25,
+          "correct": 10,
+          "packets": 32,
+          "wrong_one_edit": 0
+        },
+        "insertion": {
+          "ambiguous": 19,
+          "baseline_AB_correct": 13,
+          "baseline_C24_correct": 28,
+          "correct": 13,
+          "packets": 32,
+          "wrong_one_edit": 0
+        },
+        "none": {
+          "ambiguous": 24,
+          "baseline_AB_correct": 8,
+          "baseline_C24_correct": 32,
+          "correct": 8,
+          "packets": 32,
+          "wrong_one_edit": 0
+        },
+        "substitution": {
+          "ambiguous": 21,
+          "baseline_AB_correct": 11,
+          "baseline_C24_correct": 27,
+          "correct": 11,
+          "packets": 32,
+          "wrong_one_edit": 0
+        },
+        "two_edits": {
+          "ambiguous": 1,
+          "baseline_AB_correct": 30,
+          "baseline_C24_correct": 31,
+          "correct": 31,
+          "packets": 32,
+          "wrong_one_edit": 0
+        }
+      }
+    }
+  }
+}

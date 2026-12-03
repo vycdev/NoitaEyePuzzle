@@ -1,0 +1,220 @@
+{
+  "audit": {
+    "fix_16 chart_swaps": 21026,
+    "fix_16 distinct_observation_checks": 115838,
+    "fix_16 source_checks": 1604400,
+    "fix_16 visible_swaps": 2460,
+    "fix_core chart_swaps": 27695,
+    "fix_core distinct_observation_checks": 702299,
+    "fix_core source_checks": 2190861,
+    "fix_core visible_swaps": 9129
+  },
+  "end_utc": "2026-12-03T20:22:27Z",
+  "seconds": 23.903401375,
+  "start_utc": "2026-12-03T20:22:03Z",
+  "tallies": {
+    "fix_16": {
+      "deletion": {
+        "empty": 339,
+        "false_one_edit": 0,
+        "lost_plant": 341,
+        "swaps": 21026,
+        "visible": 2460,
+        "wrong_singleton": 2
+      },
+      "insertion": {
+        "empty": 84,
+        "false_one_edit": 0,
+        "lost_plant": 130,
+        "swaps": 21026,
+        "visible": 2460,
+        "wrong_singleton": 41
+      },
+      "none": {
+        "empty": 0,
+        "false_one_edit": 0,
+        "lost_plant": 0,
+        "swaps": 21026,
+        "visible": 2460,
+        "wrong_singleton": 0
+      },
+      "substitution": {
+        "empty": 89,
+        "false_one_edit": 0,
+        "lost_plant": 160,
+        "swaps": 21026,
+        "visible": 2460,
+        "wrong_singleton": 26
+      },
+      "two_edits": {
+        "empty": 327,
+        "false_one_edit": 0,
+        "lost_plant": 355,
+        "swaps": 21026,
+        "visible": 2460,
+        "wrong_singleton": 0
+      }
+    },
+    "fix_core": {
+      "deletion": {
+        "empty": 5411,
+        "false_one_edit": 0,
+        "lost_plant": 5989,
+        "swaps": 27695,
+        "visible": 9129,
+        "wrong_singleton": 539
+      },
+      "insertion": {
+        "empty": 5138,
+        "false_one_edit": 0,
+        "lost_plant": 5872,
+        "swaps": 27695,
+        "visible": 9129,
+        "wrong_singleton": 691
+      },
+      "none": {
+        "empty": 5405,
+        "false_one_edit": 1262,
+        "lost_plant": 6669,
+        "swaps": 27695,
+        "visible": 9129,
+        "wrong_singleton": 1264
+      },
+      "substitution": {
+        "empty": 5229,
+        "false_one_edit": 0,
+        "lost_plant": 5900,
+        "swaps": 27695,
+        "visible": 9129,
+        "wrong_singleton": 626
+      },
+      "two_edits": {
+        "empty": 5795,
+        "false_one_edit": 0,
+        "lost_plant": 5849,
+        "swaps": 27695,
+        "visible": 9129,
+        "wrong_singleton": 0
+      }
+    }
+  },
+  "witness_examples": {
+    "fix_16 deletion two_edits": {
+      "packet": "W161-154",
+      "survivor_count": 1,
+      "type_a": [
+        "O",
+        1
+      ],
+      "type_b": [
+        "R",
+        1
+      ],
+      "witness_source": "INÖLÄNTUVILTASAITUVATTULETTOMAKSIPOTITVALKEATTOMAKSIJOOLI"
+    },
+    "fix_16 insertion two_edits": {
+      "packet": "W161-102",
+      "survivor_count": 15,
+      "type_a": [
+        "B",
+        2
+      ],
+      "type_b": [
+        "S",
+        0
+      ],
+      "witness_source": "EGATEPOSTSYIELDBENEATHHIMNOWHECLIMKBDTHEFIRTREEBRANCHESTHAT"
+    },
+    "fix_16 substitution two_edits": {
+      "packet": "W161-013",
+      "survivor_count": 6,
+      "type_a": [
+        "G",
+        0
+      ],
+      "type_b": [
+        "T",
+        0
+      ],
+      "witness_source": "SITÄKALOAKUTAKILVOINPYYETÄHÄNVELJEKHEKVESILLELÄKSIMIEHETNU"
+    },
+    "fix_core deletion two_edits": {
+      "packet": "W161-154",
+      "survivor_count": 1,
+      "type_a": [
+        "O",
+        1
+      ],
+      "type_b": [
+        "R",
+        1
+      ],
+      "witness_source": "INÖLÄNTUVILTASAITUVATTULETTOMAKSIPOTITVALKEATTOMAKSIJOOLI"
+    },
+    "fix_core insertion two_edits": {
+      "packet": "W161-067",
+      "survivor_count": 8,
+      "type_a": [
+        "O",
+        2
+      ],
+      "type_b": [
+        "R",
+        2
+      ],
+      "witness_source": "INÖLÄNTUVILTASAITUVATTULETTOMAKSIPIOGTITVALKEATTOMAKSIJOOLI"
+    },
+    "fix_core none substitution": {
+      "packet": "W161-023",
+      "survivor_count": 2,
+      "type_a": [
+        "A",
+        0
+      ],
+      "type_b": [
+        "O",
+        2
+      ],
+      "witness_source": "THEHEROQUICKRECALLINGSPEAKSTHEMASTERWIRDSOFKNOWLEDGEWORDST"
+    },
+    "fix_core none two_edits": {
+      "packet": "W161-097",
+      "survivor_count": 1,
+      "type_a": [
+        "C",
+        2
+      ],
+      "type_b": [
+        "I",
+        2
+      ],
+      "witness_source": "THICKETSSILVERLADENGUARDTHEMTHOUOKCNDIREATORSHIELDTHEMOMNI"
+    },
+    "fix_core substitution none": {
+      "packet": "W161-040",
+      "survivor_count": 1,
+      "type_a": [
+        "V",
+        2
+      ],
+      "type_b": [
+        "Y",
+        2
+      ],
+      "witness_source": "TOMANVERÄJÄTTÖMÄNKYHÄSITUONONNOSTITAIVOSEHENYLÖSPILVIHINKO"
+    },
+    "fix_core substitution two_edits": {
+      "packet": "W161-118",
+      "survivor_count": 1,
+      "type_a": [
+        "O",
+        2
+      ],
+      "type_b": [
+        "R",
+        2
+      ],
+      "witness_source": "INÖLÄNTUVILTASAITUVATTULETTOMAKSIPIOAITVALKEATTOMAKSIJOOLI"
+    }
+  }
+}
