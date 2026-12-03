@@ -1,0 +1,157 @@
+{
+  "status": "pass",
+  "input": "data/derived/messages.json",
+  "input_sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08",
+  "eye_receipt_sha256": "a06f48f6a2032682ea227934002c2d1e6a9f26d81814b7ac3d913e848674257a",
+  "physical_triangles_rebuilt": 1036,
+  "body_cells_compared": 1027,
+  "pairs_compared": 3403,
+  "incompatible_edges": 1802,
+  "clique_edges_verified": 190,
+  "primary_clique": [],
+  "primary_edges_verified_by_body": {
+    "east1": 0,
+    "west1": 0,
+    "east2": 0,
+    "west2": 0,
+    "east3": 0,
+    "west3": 0,
+    "east4": 0,
+    "west4": 0,
+    "east5": 0
+  },
+  "coloring_verified": true,
+  "physical_example": {
+    "pair": [
+      2,
+      5
+    ],
+    "body": "east3",
+    "witness": {
+      "body": 4,
+      "gaps": [
+        [
+          35,
+          40,
+          2
+        ],
+        [
+          40,
+          61,
+          2
+        ]
+      ],
+      "firsts": [
+        35,
+        106
+      ]
+    },
+    "triangles": [
+      {
+        "body_offset": 35,
+        "index": 36,
+        "row_pair": 1,
+        "type": "up",
+        "coordinates": [
+          [
+            2,
+            15
+          ],
+          [
+            2,
+            16
+          ],
+          [
+            3,
+            15
+          ]
+        ],
+        "digits": [
+          0,
+          0,
+          2
+        ],
+        "value": 2
+      },
+      {
+        "body_offset": 40,
+        "index": 41,
+        "row_pair": 1,
+        "type": "down",
+        "coordinates": [
+          [
+            3,
+            23
+          ],
+          [
+            3,
+            22
+          ],
+          [
+            2,
+            23
+          ]
+        ],
+        "digits": [
+          0,
+          0,
+          2
+        ],
+        "value": 2
+      },
+      {
+        "body_offset": 61,
+        "index": 62,
+        "row_pair": 2,
+        "type": "up",
+        "coordinates": [
+          [
+            4,
+            15
+          ],
+          [
+            4,
+            16
+          ],
+          [
+            5,
+            15
+          ]
+        ],
+        "digits": [
+          0,
+          0,
+          2
+        ],
+        "value": 2
+      },
+      {
+        "body_offset": 106,
+        "index": 107,
+        "row_pair": 4,
+        "type": "down",
+        "coordinates": [
+          [
+            9,
+            5
+          ],
+          [
+            9,
+            4
+          ],
+          [
+            8,
+            5
+          ]
+        ],
+        "digits": [
+          0,
+          1,
+          0
+        ],
+        "value": 5
+      }
+    ]
+  },
+  "wall_seconds": 0.084720875
+}
