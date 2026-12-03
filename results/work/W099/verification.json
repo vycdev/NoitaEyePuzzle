@@ -1,0 +1,125 @@
+{
+  "editions": {
+    "EN": {
+      "cipher_glyphs": 4800,
+      "clean_false_copy_witness_bodies": 136,
+      "conditioned_nulls": {
+        "case_replays": 179,
+        "exterior_pairs_counted": 6250662,
+        "source_pairs_replayed": 1597803
+      },
+      "false_copy_witness_bodies": 68,
+      "queries_exactly_replayed": 96,
+      "seeded_source_carrier_match_charts_tags_replay": true,
+      "strict_null_unsupported_absent_pairs": []
+    },
+    "FI": {
+      "cipher_glyphs": 4800,
+      "clean_false_copy_witness_bodies": 4,
+      "conditioned_nulls": {
+        "case_replays": 55,
+        "exterior_pairs_counted": 120817,
+        "source_pairs_replayed": 215
+      },
+      "false_copy_witness_bodies": 2,
+      "queries_exactly_replayed": 96,
+      "seeded_source_carrier_match_charts_tags_replay": true,
+      "strict_null_unsupported_absent_pairs": [
+        {
+          "left_pool": 0,
+          "line": 12625,
+          "right_pool": 866,
+          "rune": 26,
+          "text": "HYVÄILMANHYPPELEIKSETUOSSONKUTSU"
+        }
+      ]
+    }
+  },
+  "finish": "2026-12-03T13:40:55Z",
+  "inputs": {
+    "data/reference_texts/kalevala_english_pg5186.txt": {
+      "bytes": 870311,
+      "sha256": "e98322160b0161120f0d0ceda251ca7f12a38915d33db6d9517734f4489d6017"
+    },
+    "data/reference_texts/kalevala_finnish_pg7000.txt": {
+      "bytes": 658382,
+      "sha256": "23e57fdc123b738f49e31a68ceef2b74b77a83baa0359ffd820f682905283631"
+    }
+  },
+  "results": {
+    "body_support.json": {
+      "bytes": 98267,
+      "sha256": "e7fb08d1eb1771d326b4499d91221799b6defd33182515b7366aae420b829d72"
+    },
+    "census.json": {
+      "bytes": 126408,
+      "sha256": "bf4844eb6832a5a6c60e1b03371751b39d4eaefbca7388eab04d1be3336384d6"
+    },
+    "clean_false_copies.json": {
+      "bytes": 399359,
+      "sha256": "b175e9636bfbf352aeb514fbd0cc58bc86586a8593fc401168d8962ac4e4e3c6"
+    },
+    "exact_nulls.json": {
+      "bytes": 103377,
+      "sha256": "648577d948fbafa776f396b79f14e7dca94d7d6c9a5795224b18b7c64a4d156f"
+    },
+    "false_copies.json": {
+      "bytes": 356096,
+      "sha256": "06e2fed440b7c9d8d381385d2178f1c24e468ae54108cc4f675372147b189de8"
+    },
+    "free_tags.json": {
+      "bytes": 216792,
+      "sha256": "571531d1d50eeb49c28ebb1cb4c629547bb16d33303ad41e2a766aa1ef53d0cd"
+    },
+    "known_overlap.json": {
+      "bytes": 189697,
+      "sha256": "4224e48e0cf124ed71276dc163aae1a1ed3ed93e025ae7e3b182d1ea8edc1612"
+    },
+    "one_edit.json": {
+      "bytes": 195934,
+      "sha256": "c95308d7fe726e9664d4822632444d5347ca572e55a262a2852550403442d591"
+    },
+    "overlap_strata.json": {
+      "bytes": 9168,
+      "sha256": "a6830552150e35fb28167251874df5927ab3aee9f7cb2348b3e296f961f466dc"
+    },
+    "primary.json": {
+      "bytes": 467134,
+      "sha256": "e58b45b175fb4c61331b53ab3d5a50a7d9c0812ca4431829381898ae38034684"
+    },
+    "registration.json": {
+      "bytes": 535881,
+      "sha256": "3d59b34b27947c31a81a1bd3f90e6996bd1ac2f1d31c4dd29a6377a07fb842c7"
+    },
+    "strict_nulls.json": {
+      "bytes": 226452,
+      "sha256": "00fec2a216ee204b6d55ca0ea1fc1b3d741966b837e9370de89f6d0981966890"
+    },
+    "table_bank.json": {
+      "bytes": 113337,
+      "sha256": "40f6804c451ca890ac890b4318d5d21a6ee55ace433d1829dd8af640176e9299"
+    }
+  },
+  "script_sha256": {
+    "audit.py": "b971077e68b8089a9e30d46918fe0154abbfc36f83d7c425ec6b7f741b35554b",
+    "body_support.py": "c731cccccee90eacbd3b99ffd0a682faa33e618726b3d551fa747f154957d34c",
+    "clean_false_copies.py": "b8aa02f58c0722adad4f7d737f6babfcd0ca49382a820fabf363252c670f3d09",
+    "corpus_census.py": "d5e94c8f1f997719e8ddafc73c00c0745805737a103b3a7eb3a131af3f2d80e9",
+    "exact_nulls.py": "dd4dab754027aaf3a57062dfc97f741eac0129abe97945efacc9b7bddf0b531c",
+    "exact_sources.py": "38d740e953dfe38e623c0441dc016e693a1ed568cb6a6461bd9499b4a1cfa540",
+    "exact_tags.py": "85d09beb40cdd6021f12b05aec03f4d10e06053290f3e9365caed6a122db7463",
+    "false_copies.py": "3354e0e9fe2c605050f7e7d85ed5ef3e3078388d7967f6732cb4397b1d586b3b",
+    "free_tags.py": "99c1ba328d6f90ce1d81de9ddf974c91d3e6b8e93026aa1f2426d42ebe9cb5a5",
+    "known_overlap.py": "53503ddd87cc10463b6323a04aeca0018313f1af98ad185e7739b66c1a7f6cb2",
+    "model.py": "62ae29629e6c6f5a2e9a46bde98b7000a6de30b029fb9f60b9c8bae37812aa11",
+    "one_edit.py": "8138709f9d2f9d2c191836a92309da530a0c9e9622791e9c18d431568d603bb9",
+    "overlap_strata.py": "15c6069edb66e5db031691be743e94ed45d9ceaaf4a8b1cebb07d5e23029ffbc",
+    "paired.py": "2683e0399c39b993e97058a4126cc242eb59669cc1df82875b38633b958152b8",
+    "registration.py": "d3e24100b9ebdfa60b1c23f861f613ea1aca77f1f6bade700b757c289f0e82c1",
+    "strict_nulls.py": "9e7f2f53f08cf56edc0c08ab56769ee3c063cf3f3c3e53f7f9ca8dc7ce273d0d",
+    "table_bank.py": "929c08f529dfff688308e311852bfdaf37c72b454d73536c7b409f22d743ce4e",
+    "verify.py": "a78ed0738b88ddc3cf46a08c8f2cf25ffee8c558350d8cd37a982a28b094b903"
+  },
+  "seconds": 53.394363833,
+  "start": "2026-12-03T13:40:01Z"
+}
