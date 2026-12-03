@@ -1,0 +1,144 @@
+{
+  "command": "python3 -B scripts/work/W079/coupled_witness.py",
+  "protocol_sha256": "727c0b79a0dc90d24b5d9277eecb5a7ea187f034348a0ca13aeb0883fb39e5b9",
+  "script": {
+    "path": "scripts/work/W079/coupled_witness.py",
+    "bytes": 5707,
+    "sha256": "d99ad85865917d50c9249457fa5961c61362b499d15fd4633319106cf748ca64"
+  },
+  "input_pins": [
+    {
+      "path": "data/derived/trigrams.csv",
+      "bytes": 22756,
+      "sha256": "5b29cbef844adecf90b8c77ee9f9a47b125c26d78c91017bce0d432a6d38a466"
+    },
+    {
+      "path": "data/derived/messages.json",
+      "bytes": 834847,
+      "sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08"
+    }
+  ],
+  "tiny_controls": 2,
+  "counts": {
+    "2": {
+      "tested": 496,
+      "contradictions": 40
+    }
+  },
+  "witness": {
+    "outer_phases": [
+      2,
+      10
+    ],
+    "observations": [
+      {
+        "body": "east1",
+        "body_index": 2,
+        "rank": 48,
+        "outer_phase": 2,
+        "prev_rank": 5,
+        "prev_residue": 5
+      },
+      {
+        "body": "east1",
+        "body_index": 10,
+        "rank": 70,
+        "outer_phase": 10,
+        "prev_rank": 42,
+        "prev_residue": 18
+      },
+      {
+        "body": "east2",
+        "body_index": 66,
+        "rank": 54,
+        "outer_phase": 2,
+        "prev_rank": 34,
+        "prev_residue": 10
+      },
+      {
+        "body": "east2",
+        "body_index": 98,
+        "rank": 45,
+        "outer_phase": 2,
+        "prev_rank": 54,
+        "prev_residue": 6
+      },
+      {
+        "body": "west2",
+        "body_index": 10,
+        "rank": 60,
+        "outer_phase": 10,
+        "prev_rank": 42,
+        "prev_residue": 18
+      },
+      {
+        "body": "west2",
+        "body_index": 42,
+        "rank": 82,
+        "outer_phase": 10,
+        "prev_rank": 53,
+        "prev_residue": 5
+      },
+      {
+        "body": "west2",
+        "body_index": 98,
+        "rank": 63,
+        "outer_phase": 2,
+        "prev_rank": 53,
+        "prev_residue": 5
+      },
+      {
+        "body": "east3",
+        "body_index": 10,
+        "rank": 47,
+        "outer_phase": 10,
+        "prev_rank": 78,
+        "prev_residue": 6
+      },
+      {
+        "body": "east4",
+        "body_index": 74,
+        "rank": 75,
+        "outer_phase": 10,
+        "prev_rank": 18,
+        "prev_residue": 18
+      },
+      {
+        "body": "west4",
+        "body_index": 42,
+        "rank": 0,
+        "outer_phase": 10,
+        "prev_rank": 78,
+        "prev_residue": 6
+      },
+      {
+        "body": "east5",
+        "body_index": 66,
+        "rank": 75,
+        "outer_phase": 2,
+        "prev_rank": 34,
+        "prev_residue": 10
+      }
+    ],
+    "outer_tuples_eliminated_by_first_conflicting_inner_residue": {
+      "18": 6,
+      "5": 3,
+      "6": 12,
+      "10": 4
+    },
+    "compatible_outer_tuples_after_each_removal": [
+      1,
+      4,
+      1,
+      2,
+      5,
+      1,
+      1,
+      4,
+      6,
+      4,
+      1
+    ]
+  },
+  "elapsed_seconds": 1.346606916
+}
