@@ -1,0 +1,50 @@
+{
+  "utc": "2026-12-03T08:50:51Z",
+  "protocol_sha256": "cbaa4d8ed432c87598dc1e6eb70cafb8663598f3eb209ce335afcaac827e2ef3",
+  "inputs": [
+    {
+      "path": "data/reference_texts/kalevala_english_pg5186.txt",
+      "bytes": 870311,
+      "sha256": "e98322160b0161120f0d0ceda251ca7f12a38915d33db6d9517734f4489d6017"
+    },
+    {
+      "path": "scripts/near_class_recovery_gate_20261025.py",
+      "bytes": 31128,
+      "sha256": "c700d848fa21bfb71ba0f9d2927acf91b9f53a899cf10f9e957ab50d74bf4bbd"
+    },
+    {
+      "path": "scripts/work/W030/experiment.py",
+      "bytes": 17640,
+      "sha256": "278aa2105f324411061fa5c305d2b0ad0b2fea2a86a11e2578b6e0d920b9f98f"
+    },
+    {
+      "path": "scripts/work/W030/solve.py",
+      "bytes": 3464,
+      "sha256": "e3fd4e7b585566021e248087a348c65f96605b9353ee6c8d74501ee96793827e"
+    }
+  ],
+  "lengths": [
+    98,
+    102,
+    117,
+    101,
+    136,
+    123,
+    118,
+    119,
+    113
+  ],
+  "rungs": [
+    64,
+    136,
+    274
+  ],
+  "seed": 20261203030,
+  "commands": [
+    "python3 -B scripts/work/W030/experiment.py controls",
+    "python3 -B scripts/work/W030/experiment.py generate",
+    "python3 -B scripts/work/W030/solve.py generated/work_W030/solver/packet.json generated/work_W030/solver/predictions.json",
+    "python3 -B scripts/work/W030/experiment.py seal",
+    "python3 -B scripts/work/W030/experiment.py evaluate"
+  ]
+}
