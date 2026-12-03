@@ -1,0 +1,103 @@
+{
+  "audited_utc": "2026-12-03T22:36:18Z",
+  "bulk_outputs": [],
+  "closeout_replay": {
+    "boundary_differences": 20736,
+    "compensation_frame_cells": 8160,
+    "globally_disjoint_source_windows": 2176,
+    "latent_difference_cells": 3136,
+    "period_probe_difference_cells": 448
+  },
+  "commands": [
+    "python3 -B scripts/work/W186/primary.py freeze",
+    "python3 -B scripts/work/W186/primary.py run",
+    "python3 -B scripts/work/W186/replay.py",
+    "python3 -B scripts/work/W186/aliases.py",
+    "python3 -B scripts/work/W186/boundaries.py",
+    "python3 -B scripts/work/W186/latent.py freeze",
+    "python3 -B scripts/work/W186/latent.py run",
+    "python3 -B scripts/work/W186/period_probes.py",
+    "python3 -B scripts/work/W186/probe_coverage.py"
+  ],
+  "files": {
+    "data/reference_texts/kalevala_finnish_pg7000.txt": {
+      "sha256": "23e57fdc123b738f49e31a68ceef2b74b77a83baa0359ffd820f682905283631",
+      "size_bytes": 658382
+    },
+    "results/work/W186/aliases.json": {
+      "sha256": "c4bea2ec0afc93a9ea20b045d4b58e67869e9477a68fef8851f5cf18e55203c6",
+      "size_bytes": 74383
+    },
+    "results/work/W186/boundaries.json": {
+      "sha256": "a24446b89302e44f5bcc39184f436fa111f443bcdc96de034a40b261d090fa98",
+      "size_bytes": 220051
+    },
+    "results/work/W186/latent.json": {
+      "sha256": "bd40085bd48ea86e0be94468f402538c6727ccd253b06a2568a71a2f67f12b13",
+      "size_bytes": 65241
+    },
+    "results/work/W186/latent_plan.json": {
+      "sha256": "35e90985018cf7b191dea1f2380b0c47b9dbdc7959a6d5f0c639cd887ea7d25a",
+      "size_bytes": 17035
+    },
+    "results/work/W186/period_probes.json": {
+      "sha256": "cd425c760fe094fdf3fef8fdd5af38376601e03e6c0aa0754bad9372c3241b05",
+      "size_bytes": 257490
+    },
+    "results/work/W186/plan.json": {
+      "sha256": "cb37352088f92fd82d7e7f9507445ac53c710b966c282730f92084d2a2846c86",
+      "size_bytes": 34058
+    },
+    "results/work/W186/primary.json": {
+      "sha256": "219e0a0d3a187db6947ed91063a0cd6c019b6a710a3fb38bba00a0625693d827",
+      "size_bytes": 230210
+    },
+    "results/work/W186/probe_coverage.json": {
+      "sha256": "cd44345a0d598e7736c9aaecd2303d07c184ef98347616f10a31f674995e24e0",
+      "size_bytes": 38348
+    },
+    "results/work/W186/replay.json": {
+      "sha256": "ec9bb8801577e4eec4d9cd69aed2d7278f8dfd67549025dac5ee05cccb434097",
+      "size_bytes": 347
+    },
+    "scripts/work/W129/phase.py": {
+      "sha256": "27fddab91aa4c4ebd5849ce9b9fce8b72d309ab4c3fad1a8e068ead8917a2992",
+      "size_bytes": 6767
+    },
+    "scripts/work/W151/source.py": {
+      "sha256": "21b9abe9e76a5b3be36fcb020feb9010a7914c4a62c87dda4e92c9bdd18914c3",
+      "size_bytes": 6766
+    },
+    "scripts/work/W186/aliases.py": {
+      "sha256": "d79e8b986527f24461c248829874281cec52759b4344ba533e6ea3e2f08368c4",
+      "size_bytes": 9233
+    },
+    "scripts/work/W186/boundaries.py": {
+      "sha256": "06ae95f8d5baa52fbc7b5904326dee21e4a2921b8d183eaa5825a36e1d4e1ca5",
+      "size_bytes": 11108
+    },
+    "scripts/work/W186/latent.py": {
+      "sha256": "b6c9f5743d10d8b93eb9aa2bb19879224dd913af2424d27cc313b84853895118",
+      "size_bytes": 13220
+    },
+    "scripts/work/W186/period_probes.py": {
+      "sha256": "b2cdd573a4745e018f63d1d098e655bdeb7880b3a300f1dcda161d30dcde8c1f",
+      "size_bytes": 7879
+    },
+    "scripts/work/W186/primary.py": {
+      "sha256": "090916c0afad687e407b65ed914f3cade71edddc66ccf68ef62992f77c1e3a60",
+      "size_bytes": 10445
+    },
+    "scripts/work/W186/probe_coverage.py": {
+      "sha256": "030b087c678486645e674559b047152383bf3027f8b4f3713e733d1518ef54c4",
+      "size_bytes": 3886
+    },
+    "scripts/work/W186/replay.py": {
+      "sha256": "765b7516dbb5c715e30b8d93467540497f66cae6ec5908e6fbe9911f6765c06f",
+      "size_bytes": 8604
+    }
+  },
+  "frozen_primary_protocol_sha256": "78635bfca1b3d3d21c3054144d4bc32a2e5ece286bc1e57ec5966e224373ba3a",
+  "python_version": "3.9.6",
+  "regeneration_note": "Deterministic case contents. Regeneration updates run timestamps and the primary note commitment."
+}
