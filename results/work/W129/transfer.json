@@ -1,0 +1,6971 @@
+{
+  "start_utc": "2026-12-03T16:39:48Z",
+  "end_utc": "2026-12-03T16:46:20Z",
+  "elapsed_seconds": 391.9378575,
+  "source_sha256": "f1a8d11d991178daa2e44f280b0e8e0601d7673747a051743977515853cdf993",
+  "protocol_sha256": "9382fae09b3a3a05bf30cda1cd681b1f5db2b82a6de9433175f2e0ae80342b9f",
+  "expected": 144,
+  "completed": 144,
+  "grouping": [
+    "reset"
+  ],
+  "summary": [
+    {
+      "settings": [
+        "aligned"
+      ],
+      "packets": 48,
+      "flags": 41,
+      "flags_both_losses_worse_than_blind": 9,
+      "positive_twice": 42,
+      "nominal_correct": 48,
+      "local_correct": 48,
+      "exact_correct": 12,
+      "direct_correct": 10
+    },
+    {
+      "settings": [
+        "common_shift"
+      ],
+      "packets": 48,
+      "flags": 0,
+      "flags_both_losses_worse_than_blind": 0,
+      "positive_twice": 46,
+      "nominal_correct": 48,
+      "local_correct": 0,
+      "exact_correct": 0,
+      "direct_correct": 48
+    },
+    {
+      "settings": [
+        "staggered"
+      ],
+      "packets": 48,
+      "flags": 0,
+      "flags_both_losses_worse_than_blind": 0,
+      "positive_twice": 0,
+      "nominal_correct": 48,
+      "local_correct": 48,
+      "exact_correct": 12,
+      "direct_correct": 40
+    }
+  ],
+  "rows": [
+    {
+      "period": 36,
+      "winner": 36,
+      "tail_numerators": [
+        1,
+        1
+      ],
+      "positive_sets": 2,
+      "verdict": "SIGNAL",
+      "losses": [
+        3.8554475421296828,
+        3.982714611221098,
+        3.75845841618615
+      ],
+      "worse_than_blind": true,
+      "pair_counts": {
+        "test": [
+          12,
+          72,
+          80,
+          2119
+        ],
+        "early": [
+          2,
+          25,
+          13,
+          446
+        ],
+        "late": [
+          2,
+          19,
+          21,
+          613
+        ]
+      },
+      "audit": {
+        "nomination_counts": 39,
+        "test_counts": 3,
+        "predictive_losses": 3
+      },
+      "exact_shuffle_draws": 463,
+      "base": 3,
+      "mass": 0.85,
+      "share": 0.4,
+      "reset": "aligned",
+      "index": 0,
+      "true_period": 6,
+      "nominal_correct": true,
+      "local_correct": true,
+      "exact_correct": false,
+      "direct_winner": 6
+    },
+    {
+      "period": 36,
+      "winner": 72,
+      "tail_numerators": [
+        1,
+        1
+      ],
+      "positive_sets": 2,
+      "verdict": "UNCLEAR",
+      "losses": [
+        4.537595864957887,
+        4.507160753868838,
+        3.7654244379388753
+      ],
+      "worse_than_blind": true,
+      "pair_counts": {
+        "test": [
+          12,
+          72,
+          78,
+          2119
+        ],
+        "early": [
+          2,
+          25,
+          13,
+          446
+        ],
+        "late": [
+          2,
+          19,
+          21,
+          613
+        ]
+      },
+      "audit": null,
+      "exact_shuffle_draws": 467,
+      "base": 3,
+      "mass": 0.85,
+      "share": 0.4,
+      "reset": "common_shift",
+      "index": 0,
+      "true_period": 6,
+      "nominal_correct": true,
+      "local_correct": false,
+      "exact_correct": false,
+      "direct_winner": 6
+    },
+    {
+      "period": 36,
+      "winner": 36,
+      "tail_numerators": [
+        400,
+        400
+      ],
+      "positive_sets": 0,
+      "verdict": "NOTHING",
+      "losses": [
+        4.185264351071711,
+        4.251726910034063,
+        3.73640873747671
+      ],
+      "worse_than_blind": true,
+      "pair_counts": {
+        "test": [
+          0,
+          72,
+          63,
+          2119
+        ],
+        "early": [
+          0,
+          25,
+          18,
+          446
+        ],
+        "late": [
+          0,
+          19,
+          16,
+          613
+        ]
+      },
+      "audit": null,
+      "exact_shuffle_draws": 472,
+      "base": 3,
+      "mass": 0.85,
+      "share": 0.4,
+      "reset": "staggered",
+      "index": 0,
+      "true_period": 6,
+      "nominal_correct": true,
+      "local_correct": true,
+      "exact_correct": false,
+      "direct_winner": 6
+    },
+    {
+      "period": 10,
+      "winner": 10,
+      "tail_numerators": [
+        1,
+        1
+      ],
+      "positive_sets": 2,
+      "verdict": "SIGNAL",
+      "losses": [
+        3.360547988316427,
+        3.6649036155063435,
+        4.21980233566846
+      ],
+      "worse_than_blind": false,
+      "pair_counts": {
+        "test": [
+          22,
+          213,
+          33,
+          2119
+        ],
+        "early": [
+          4,
+          46,
+          5,
+          446
+        ],
+        "late": [
+          10,
+          61,
+          11,
+          613
+        ]
+      },
+      "audit": null,
+      "exact_shuffle_draws": 84,
+      "base": 5,
+      "mass": 0.85,
+      "share": 0.4,
+      "reset": "aligned",
+      "index": 0,
+      "true_period": 10,
+      "nominal_correct": true,
+      "local_correct": true,
+      "exact_correct": true,
+      "direct_winner": 10
+    },
+    {
+      "period": 10,
+      "winner": 20,
+      "tail_numerators": [
+        1,
+        1
+      ],
+      "positive_sets": 2,
+      "verdict": "UNCLEAR",
+      "losses": [
+        4.711302059705249,
+        4.593060455131493,
+        4.215781696073289
+      ],
+      "worse_than_blind": true,
+      "pair_counts": {
+        "test": [
+          18,
+          213,
+          28,
+          2119
+        ],
+        "early": [
+          3,
+          46,
+          7,
+          446
+        ],
+        "late": [
+          7,
+          61,
+          8,
+          613
+        ]
+      },
+      "audit": null,
+      "exact_shuffle_draws": 88,
+      "base": 5,
+      "mass": 0.85,
+      "share": 0.4,
+      "reset": "common_shift",
+      "index": 0,
+      "true_period": 10,
+      "nominal_correct": true,
+      "local_correct": false,
+      "exact_correct": false,
+      "direct_winner": 10
+    },
+    {
+      "period": 10,
+      "winner": 10,
+      "tail_numerators": [
+        259,
+        241
+      ],
+      "positive_sets": 1,
+      "verdict": "NOTHING",
+      "losses": [
+        4.010257977145067,
+        4.099629857193665,
+        4.1762029989519265
+      ],
+      "worse_than_blind": false,
+      "pair_counts": {
+        "test": [
+          3,
+          213,
+          42,
+          2119
+        ],
+        "early": [
+          1,
+          46,
+          4,
+          446
+        ],
+        "late": [
+          1,
+          61,
+          19,
+          613
+        ]
+      },
+      "audit": null,
+      "exact_shuffle_draws": 74,
+      "base": 5,
+      "mass": 0.85,
+      "share": 0.4,
+      "reset": "staggered",
+      "index": 0,
+      "true_period": 10,
+      "nominal_correct": true,
+      "local_correct": true,
+      "exact_correct": true,
+      "direct_winner": 10
+    },
+    {
+      "period": 28,
+      "winner": 28,
+      "tail_numerators": [
+        1,
+        1
+      ],
+      "positive_sets": 2,
+      "verdict": "SIGNAL",
+      "losses": [
+        3.6437463028880552,
+        3.8719401369652084,
+        4.1949802399413745
+      ],
+      "worse_than_blind": false,
+      "pair_counts": {
+        "test": [
+          14,
+          107,
+          53,
+          2119
+        ],
+        "early": [
+          3,
+          25,
+          10,
+          446
+        ],
+        "late": [
+          3,
+          29,
+          15,
+          613
+        ]
+      },
+      "audit": null,
+      "exact_shuffle_draws": 0,
+      "base": 7,
+      "mass": 0.85,
+      "share": 0.4,
+      "reset": "aligned",
+      "index": 0,
+      "true_period": 14,
+      "nominal_correct": true,
+      "local_correct": true,
+      "exact_correct": false,
+      "direct_winner": 7
+    },
+    {
+      "period": 28,
+      "winner": 56,
+      "tail_numerators": [
+        1,
+        1
+      ],
+      "positive_sets": 2,
+      "verdict": "UNCLEAR",
+      "losses": [
+        4.543231157794108,
+        4.484783109898583,
+        4.175232412233411
+      ],
+      "worse_than_blind": true,
+      "pair_counts": {
+        "test": [
+          16,
+          107,
+          42,
+          2119
+        ],
+        "early": [
+          3,
+          25,
+          11,
+          446
+        ],
+        "late": [
+          2,
+          29,
+          8,
+          613
+        ]
+      },
+      "audit": null,
+      "exact_shuffle_draws": 0,
+      "base": 7,
+      "mass": 0.85,
+      "share": 0.4,
+      "reset": "common_shift",
+      "index": 0,
+      "true_period": 14,
+      "nominal_correct": true,
+      "local_correct": false,
+      "exact_correct": false,
+      "direct_winner": 14
+    },
+    {
+      "period": 28,
+      "winner": 28,
+      "tail_numerators": [
+        335,
+        341
+      ],
+      "positive_sets": 0,
+      "verdict": "NOTHING",
+      "losses": [
+        4.065917822440681,
+        4.1639589719816,
+        4.220085353309602
+      ],
+      "worse_than_blind": false,
+      "pair_counts": {
+        "test": [
+          1,
+          107,
+          48,
+          2119
+        ],
+        "early": [
+          0,
+          25,
+          9,
+          446
+        ],
+        "late": [
+          0,
+          29,
+          13,
+          613
+        ]
+      },
+      "audit": null,
+      "exact_shuffle_draws": 2,
+      "base": 7,
+      "mass": 0.85,
+      "share": 0.4,
+      "reset": "staggered",
+      "index": 0,
+      "true_period": 14,
+      "nominal_correct": true,
+      "local_correct": true,
+      "exact_correct": false,
+      "direct_winner": 14
+    },
+    {
+      "period": 30,
+      "winner": 30,
+      "tail_numerators": [
+        9,
+        19
+      ],
+      "positive_sets": 2,
+      "verdict": "SIGNAL",
+      "losses": [
+        3.6665337308099524,
+        3.8213509414649693,
+        3.5518378772595307
+      ],
+      "worse_than_blind": true,
+      "pair_counts": {
+        "test": [
+          7,
+          84,
+          84,
+          2119
+        ],
+        "early": [
+          4,
+          25,
+          24,
+          446
+        ],
+        "late": [
+          1,
+          30,
+          19,
+          613
+        ]
+      },
+      "audit": null,
+      "exact_shuffle_draws": 434,
+      "base": 3,
+      "mass": 0.85,
+      "share": 0.4,
+      "reset": "aligned",
+      "index": 1,
+      "true_period": 6,
+      "nominal_correct": true,
+      "local_correct": true,
+      "exact_correct": false,
+      "direct_winner": 3
+    },
+    {
+      "period": 30,
+      "winner": 60,
+      "tail_numerators": [
+        1,
+        1
+      ],
+      "positive_sets": 2,
+      "verdict": "UNCLEAR",
+      "losses": [
+        4.551571575184785,
+        4.508726548421242,
+        3.610823995212982
+      ],
+      "worse_than_blind": true,
+      "pair_counts": {
+        "test": [
+          11,
+          84,
+          97,
+          2119
+        ],
+        "early": [
+          3,
+          25,
+          21,
+          446
+        ],
+        "late": [
+          4,
+          30,
+          25,
+          613
+        ]
+      },
+      "audit": null,
+      "exact_shuffle_draws": 421,
+      "base": 3,
+      "mass": 0.85,
+      "share": 0.4,
+      "reset": "common_shift",
+      "index": 1,
+      "true_period": 6,
+      "nominal_correct": true,
+      "local_correct": false,
+      "exact_correct": false,
+      "direct_winner": 6
+    },
+    {
+      "period": 30,
+      "winner": 30,
+      "tail_numerators": [
+        400,
+        400
+      ],
+      "positive_sets": 0,
+      "verdict": "NOTHING",
+      "losses": [
+        4.069616524159182,
+        4.125964568940993,
+        3.5577621019459573
+      ],
+      "worse_than_blind": true,
+      "pair_counts": {
+        "test": [
+          0,
+          84,
+          87,
+          2119
+        ],
+        "early": [
+          0,
+          25,
+          17,
+          446
+        ],
+        "late": [
+          0,
+          30,
+          21,
+          613
+        ]
+      },
+      "audit": null,
+      "exact_shuffle_draws": 436,
+      "base": 3,
+      "mass": 0.85,
+      "share": 0.4,
+      "reset": "staggered",
+      "index": 1,
+      "true_period": 6,
+      "nominal_correct": true,
+      "local_correct": true,
+      "exact_correct": false,
+      "direct_winner": 6
+    },
+    {
+      "period": 30,
+      "winner": 30,
+      "tail_numerators": [
+        2,
+        1
+      ],
+      "positive_sets": 1,
+      "verdict": "UNCLEAR",
+      "losses": [
+        3.841243098896762,
+        3.9923458353390755,
+        4.039648948037761
+      ],
+      "worse_than_blind": false,
+      "pair_counts": {
+        "test": [
+          7,
+          84,
+          46,
+          2119
+        ],
+        "early": [
+          0,
+          25,
+          7,
+          446
+        ],
+        "late": [
+          4,
+          30,
+          13,
+          613
+        ]
+      },
+      "audit": null,
+      "exact_shuffle_draws": 6,
+      "base": 5,
+      "mass": 0.85,
+      "share": 0.4,
+      "reset": "aligned",
+      "index": 1,
+      "true_period": 10,
+      "nominal_correct": true,
+      "local_correct": true,
+      "exact_correct": false,
+      "direct_winner": 5
+    },
+    {
+      "period": 30,
+      "winner": 60,
+      "tail_numerators": [
+        4,
+        8
+      ],
+      "positive_sets": 2,
+      "verdict": "UNCLEAR",
+      "losses": [
+        4.538335282550229,
+        4.508726548421242,
+        4.011545571567274
+      ],
+      "worse_than_blind": true,
+      "pair_counts": {
+        "test": [
+          5,
+          84,
+          44,
+          2119
+        ],
+        "early": [
+          2,
+          25,
+          11,
+          446
+        ],
+        "late": [
+          1,
+          30,
+          11,
+          613
+        ]
+      },
+      "audit": null,
+      "exact_shuffle_draws": 3,
+      "base": 5,
+      "mass": 0.85,
+      "share": 0.4,
+      "reset": "common_shift",
+      "index": 1,
+      "true_period": 10,
+      "nominal_correct": true,
+      "local_correct": false,
+      "exact_correct": false,
+      "direct_winner": 10
+    },
+    {
+      "period": 30,
+      "winner": 30,
+      "tail_numerators": [
+        400,
+        400
+      ],
+      "positive_sets": 0,
+      "verdict": "NOTHING",
+      "losses": [
+        4.209349713023705,
+        4.259596899089654,
+        4.032716388034148
+      ],
+      "worse_than_blind": true,
+      "pair_counts": {
+        "test": [
+          0,
+          84,
+          58,
+          2119
+        ],
+        "early": [
+          0,
+          25,
+          10,
+          446
+        ],
+        "late": [
+          0,
+          30,
+          20,
+          613
+        ]
+      },
+      "audit": null,
+      "exact_shuffle_draws": 8,
+      "base": 5,
+      "mass": 0.85,
+      "share": 0.4,
+      "reset": "staggered",
+      "index": 1,
+      "true_period": 10,
+      "nominal_correct": true,
+      "local_correct": true,
+      "exact_correct": false,
+      "direct_winner": 10
+    },
+    {
+      "period": 28,
+      "winner": 28,
+      "tail_numerators": [
+        1,
+        1
+      ],
+      "positive_sets": 2,
+      "verdict": "SIGNAL",
+      "losses": [
+        3.6105449552748974,
+        3.90081545747163,
+        4.155454220843409
+      ],
+      "worse_than_blind": false,
+      "pair_counts": {
+        "test": [
+          22,
+          107,
+          51,
+          2119
+        ],
+        "early": [
+          5,
+          25,
+          15,
+          446
+        ],
+        "late": [
+          3,
+          29,
+          13,
+          613
+        ]
+      },
+      "audit": null,
+      "exact_shuffle_draws": 0,
+      "base": 7,
+      "mass": 0.85,
+      "share": 0.4,
+      "reset": "aligned",
+      "index": 1,
+      "true_period": 14,
+      "nominal_correct": true,
+      "local_correct": true,
+      "exact_correct": false,
+      "direct_winner": 7
+    },
+    {
+      "period": 28,
+      "winner": 56,
+      "tail_numerators": [
+        1,
+        1
+      ],
+      "positive_sets": 2,
+      "verdict": "UNCLEAR",
+      "losses": [
+        4.573169792128904,
+        4.506370573383259,
+        4.2277512492604945
+      ],
+      "worse_than_blind": true,
+      "pair_counts": {
+        "test": [
+          22,
+          107,
+          49,
+          2119
+        ],
+        "early": [
+          5,
+          25,
+          13,
+          446
+        ],
+        "late": [
+          3,
+          29,
+          15,
+          613
+        ]
+      },
+      "audit": null,
+      "exact_shuffle_draws": 1,
+      "base": 7,
+      "mass": 0.85,
+      "share": 0.4,
+      "reset": "common_shift",
+      "index": 1,
+      "true_period": 14,
+      "nominal_correct": true,
+      "local_correct": false,
+      "exact_correct": false,
+      "direct_winner": 14
+    },
+    {
+      "period": 28,
+      "winner": 28,
+      "tail_numerators": [
+        338,
+        310
+      ],
+      "positive_sets": 0,
+      "verdict": "NOTHING",
+      "losses": [
+        4.0493651496560865,
+        4.182080386400591,
+        4.201682641678922
+      ],
+      "worse_than_blind": false,
+      "pair_counts": {
+        "test": [
+          1,
+          107,
+          47,
+          2119
+        ],
+        "early": [
+          0,
+          25,
+          13,
+          446
+        ],
+        "late": [
+          0,
+          29,
+          11,
+          613
+        ]
+      },
+      "audit": null,
+      "exact_shuffle_draws": 0,
+      "base": 7,
+      "mass": 0.85,
+      "share": 0.4,
+      "reset": "staggered",
+      "index": 1,
+      "true_period": 14,
+      "nominal_correct": true,
+      "local_correct": true,
+      "exact_correct": false,
+      "direct_winner": 14
+    },
+    {
+      "period": 30,
+      "winner": 30,
+      "tail_numerators": [
+        1,
+        3
+      ],
+      "positive_sets": 2,
+      "verdict": "SIGNAL",
+      "losses": [
+        3.7470734863520976,
+        3.966022918985609,
+        3.625299357822122
+      ],
+      "worse_than_blind": true,
+      "pair_counts": {
+        "test": [
+          10,
+          84,
+          71,
+          2119
+        ],
+        "early": [
+          2,
+          25,
+          18,
+          446
+        ],
+        "late": [
+          4,
+          30,
+          16,
+          613
+        ]
+      },
+      "audit": null,
+      "exact_shuffle_draws": 301,
+      "base": 3,
+      "mass": 0.85,
+      "share": 0.4,
+      "reset": "aligned",
+      "index": 2,
+      "true_period": 6,
+      "nominal_correct": true,
+      "local_correct": true,
+      "exact_correct": false,
+      "direct_winner": 6
+    },
+    {
+      "period": 30,
+      "winner": 60,
+      "tail_numerators": [
+        1,
+        1
+      ],
+      "positive_sets": 1,
+      "verdict": "UNCLEAR",
+      "losses": [
+        4.51328176999987,
+        4.470436743236327,
+        3.6229947040939607
+      ],
+      "worse_than_blind": true,
+      "pair_counts": {
+        "test": [
+          11,
+          84,
+          79,
+          2119
+        ],
+        "early": [
+          0,
+          25,
+          15,
+          446
+        ],
+        "late": [
+          6,
+          30,
+          21,
+          613
+        ]
+      },
+      "audit": null,
+      "exact_shuffle_draws": 324,
+      "base": 3,
+      "mass": 0.85,
+      "share": 0.4,
+      "reset": "common_shift",
+      "index": 2,
+      "true_period": 6,
+      "nominal_correct": true,
+      "local_correct": false,
+      "exact_correct": false,
+      "direct_winner": 6
+    },
+    {
+      "period": 30,
+      "winner": 30,
+      "tail_numerators": [
+        345,
+        344
+      ],
+      "positive_sets": 0,
+      "verdict": "NOTHING",
+      "losses": [
+        4.116449504282147,
+        4.214374995773372,
+        3.5769786310538962
+      ],
+      "worse_than_blind": true,
+      "pair_counts": {
+        "test": [
+          1,
+          84,
+          66,
+          2119
+        ],
+        "early": [
+          1,
+          25,
+          22,
+          446
+        ],
+        "late": [
+          0,
+          30,
+          12,
+          613
+        ]
+      },
+      "audit": null,
+      "exact_shuffle_draws": 301,
+      "base": 3,
+      "mass": 0.85,
+      "share": 0.4,
+      "reset": "staggered",
+      "index": 2,
+      "true_period": 6,
+      "nominal_correct": true,
+      "local_correct": true,
+      "exact_correct": false,
+      "direct_winner": 6
+    },
+    {
+      "period": 30,
+      "winner": 30,
+      "tail_numerators": [
+        1,
+        1
+      ],
+      "positive_sets": 2,
+      "verdict": "SIGNAL",
+      "losses": [
+        3.8808559747564635,
+        4.065459396643222,
+        4.00259489887991
+      ],
+      "worse_than_blind": false,
+      "pair_counts": {
+        "test": [
+          12,
+          84,
+          49,
+          2119
+        ],
+        "early": [
+          4,
+          25,
+          12,
+          446
+        ],
+        "late": [
+          3,
+          30,
+          15,
+          613
+        ]
+      },
+      "audit": null,
+      "exact_shuffle_draws": 41,
+      "base": 5,
+      "mass": 0.85,
+      "share": 0.4,
+      "reset": "aligned",
+      "index": 2,
+      "true_period": 10,
+      "nominal_correct": true,
+      "local_correct": true,
+      "exact_correct": false,
+      "direct_winner": 5
+    },
+    {
+      "period": 30,
+      "winner": 60,
+      "tail_numerators": [
+        1,
+        1
+      ],
+      "positive_sets": 2,
+      "verdict": "UNCLEAR",
+      "losses": [
+        4.559922746034905,
+        4.508726548421242,
+        4.057764778492347
+      ],
+      "worse_than_blind": true,
+      "pair_counts": {
+        "test": [
+          13,
+          84,
+          53,
+          2119
+        ],
+        "early": [
+          4,
+          25,
+          11,
+          446
+        ],
+        "late": [
+          3,
+          30,
+          18,
+          613
+        ]
+      },
+      "audit": null,
+      "exact_shuffle_draws": 38,
+      "base": 5,
+      "mass": 0.85,
+      "share": 0.4,
+      "reset": "common_shift",
+      "index": 2,
+      "true_period": 10,
+      "nominal_correct": true,
+      "local_correct": false,
+      "exact_correct": false,
+      "direct_winner": 10
+    },
+    {
+      "period": 30,
+      "winner": 30,
+      "tail_numerators": [
+        400,
+        400
+      ],
+      "positive_sets": 0,
+      "verdict": "NOTHING",
+      "losses": [
+        4.219951196008083,
+        4.271414119005459,
+        4.041286595330325
+      ],
+      "worse_than_blind": true,
+      "pair_counts": {
+        "test": [
+          0,
+          84,
+          46,
+          2119
+        ],
+        "early": [
+          0,
+          25,
+          6,
+          446
+        ],
+        "late": [
+          0,
+          30,
+          14,
+          613
+        ]
+      },
+      "audit": null,
+      "exact_shuffle_draws": 49,
+      "base": 5,
+      "mass": 0.85,
+      "share": 0.4,
+      "reset": "staggered",
+      "index": 2,
+      "true_period": 10,
+      "nominal_correct": true,
+      "local_correct": true,
+      "exact_correct": false,
+      "direct_winner": 10
+    },
+    {
+      "period": 28,
+      "winner": 28,
+      "tail_numerators": [
+        1,
+        1
+      ],
+      "positive_sets": 2,
+      "verdict": "SIGNAL",
+      "losses": [
+        3.663190787981831,
+        3.911991177212509,
+        4.113469592211095
+      ],
+      "worse_than_blind": false,
+      "pair_counts": {
+        "test": [
+          12,
+          107,
+          37,
+          2119
+        ],
+        "early": [
+          1,
+          25,
+          3,
+          446
+        ],
+        "late": [
+          5,
+          29,
+          16,
+          613
+        ]
+      },
+      "audit": null,
+      "exact_shuffle_draws": 1,
+      "base": 7,
+      "mass": 0.85,
+      "share": 0.4,
+      "reset": "aligned",
+      "index": 2,
+      "true_period": 14,
+      "nominal_correct": true,
+      "local_correct": true,
+      "exact_correct": false,
+      "direct_winner": 7
+    },
+    {
+      "period": 28,
+      "winner": 56,
+      "tail_numerators": [
+        1,
+        1
+      ],
+      "positive_sets": 2,
+      "verdict": "UNCLEAR",
+      "losses": [
+        4.573169792128904,
+        4.506370573383259,
+        4.155832759936556
+      ],
+      "worse_than_blind": true,
+      "pair_counts": {
+        "test": [
+          15,
+          107,
+          42,
+          2119
+        ],
+        "early": [
+          4,
+          25,
+          8,
+          446
+        ],
+        "late": [
+          4,
+          29,
+          13,
+          613
+        ]
+      },
+      "audit": null,
+      "exact_shuffle_draws": 0,
+      "base": 7,
+      "mass": 0.85,
+      "share": 0.4,
+      "reset": "common_shift",
+      "index": 2,
+      "true_period": 14,
+      "nominal_correct": true,
+      "local_correct": false,
+      "exact_correct": false,
+      "direct_winner": 14
+    },
+    {
+      "period": 28,
+      "winner": 28,
+      "tail_numerators": [
+        400,
+        400
+      ],
+      "positive_sets": 0,
+      "verdict": "NOTHING",
+      "losses": [
+        4.095418292387875,
+        4.210450279100989,
+        4.121563760402211
+      ],
+      "worse_than_blind": false,
+      "pair_counts": {
+        "test": [
+          0,
+          107,
+          32,
+          2119
+        ],
+        "early": [
+          0,
+          25,
+          9,
+          446
+        ],
+        "late": [
+          0,
+          29,
+          8,
+          613
+        ]
+      },
+      "audit": null,
+      "exact_shuffle_draws": 0,
+      "base": 7,
+      "mass": 0.85,
+      "share": 0.4,
+      "reset": "staggered",
+      "index": 2,
+      "true_period": 14,
+      "nominal_correct": true,
+      "local_correct": true,
+      "exact_correct": false,
+      "direct_winner": 7
+    },
+    {
+      "period": 30,
+      "winner": 30,
+      "tail_numerators": [
+        1,
+        1
+      ],
+      "positive_sets": 2,
+      "verdict": "SIGNAL",
+      "losses": [
+        3.8457323914658836,
+        3.988879786273392,
+        3.720711684418082
+      ],
+      "worse_than_blind": true,
+      "pair_counts": {
+        "test": [
+          21,
+          84,
+          94,
+          2119
+        ],
+        "early": [
+          9,
+          25,
+          20,
+          446
+        ],
+        "late": [
+          6,
+          30,
+          22,
+          613
+        ]
+      },
+      "audit": null,
+      "exact_shuffle_draws": 200,
+      "base": 3,
+      "mass": 0.85,
+      "share": 0.4,
+      "reset": "aligned",
+      "index": 3,
+      "true_period": 6,
+      "nominal_correct": true,
+      "local_correct": true,
+      "exact_correct": false,
+      "direct_winner": 6
+    },
+    {
+      "period": 30,
+      "winner": 60,
+      "tail_numerators": [
+        1,
+        1
+      ],
+      "positive_sets": 2,
+      "verdict": "UNCLEAR",
+      "losses": [
+        4.551571575184785,
+        4.500375377571122,
+        3.713920389478377
+      ],
+      "worse_than_blind": true,
+      "pair_counts": {
+        "test": [
+          15,
+          84,
+          87,
+          2119
+        ],
+        "early": [
+          4,
+          25,
+          20,
+          446
+        ],
+        "late": [
+          7,
+          30,
+          24,
+          613
+        ]
+      },
+      "audit": null,
+      "exact_shuffle_draws": 182,
+      "base": 3,
+      "mass": 0.85,
+      "share": 0.4,
+      "reset": "common_shift",
+      "index": 3,
+      "true_period": 6,
+      "nominal_correct": true,
+      "local_correct": false,
+      "exact_correct": false,
+      "direct_winner": 6
+    },
+    {
+      "period": 30,
+      "winner": 30,
+      "tail_numerators": [
+        400,
+        400
+      ],
+      "positive_sets": 0,
+      "verdict": "NOTHING",
+      "losses": [
+        4.160893835054605,
+        4.201916275682642,
+        3.7067613258005543
+      ],
+      "worse_than_blind": true,
+      "pair_counts": {
+        "test": [
+          0,
+          84,
+          89,
+          2119
+        ],
+        "early": [
+          0,
+          25,
+          25,
+          446
+        ],
+        "late": [
+          0,
+          30,
+          17,
+          613
+        ]
+      },
+      "audit": null,
+      "exact_shuffle_draws": 218,
+      "base": 3,
+      "mass": 0.85,
+      "share": 0.4,
+      "reset": "staggered",
+      "index": 3,
+      "true_period": 6,
+      "nominal_correct": true,
+      "local_correct": true,
+      "exact_correct": false,
+      "direct_winner": 6
+    },
+    {
+      "period": 30,
+      "winner": 30,
+      "tail_numerators": [
+        3,
+        3
+      ],
+      "positive_sets": 2,
+      "verdict": "SIGNAL",
+      "losses": [
+        3.7202028070203217,
+        3.8662871034967075,
+        3.9883433042122283
+      ],
+      "worse_than_blind": false,
+      "pair_counts": {
+        "test": [
+          6,
+          84,
+          45,
+          2119
+        ],
+        "early": [
+          2,
+          25,
+          11,
+          446
+        ],
+        "late": [
+          4,
+          30,
+          16,
+          613
+        ]
+      },
+      "audit": null,
+      "exact_shuffle_draws": 43,
+      "base": 5,
+      "mass": 0.85,
+      "share": 0.4,
+      "reset": "aligned",
+      "index": 3,
+      "true_period": 10,
+      "nominal_correct": true,
+      "local_correct": true,
+      "exact_correct": false,
+      "direct_winner": 5
+    },
+    {
+      "period": 30,
+      "winner": 60,
+      "tail_numerators": [
+        1,
+        2
+      ],
+      "positive_sets": 2,
+      "verdict": "UNCLEAR",
+      "losses": [
+        4.518166891784306,
+        4.492024206721003,
+        4.032962127161437
+      ],
+      "worse_than_blind": true,
+      "pair_counts": {
+        "test": [
+          8,
+          84,
+          46,
+          2119
+        ],
+        "early": [
+          2,
+          25,
+          12,
+          446
+        ],
+        "late": [
+          4,
+          30,
+          12,
+          613
+        ]
+      },
+      "audit": null,
+      "exact_shuffle_draws": 52,
+      "base": 5,
+      "mass": 0.85,
+      "share": 0.4,
+      "reset": "common_shift",
+      "index": 3,
+      "true_period": 10,
+      "nominal_correct": true,
+      "local_correct": false,
+      "exact_correct": false,
+      "direct_winner": 10
+    },
+    {
+      "period": 30,
+      "winner": 30,
+      "tail_numerators": [
+        400,
+        400
+      ],
+      "positive_sets": 0,
+      "verdict": "NOTHING",
+      "losses": [
+        4.115372593907031,
+        4.1494629364037,
+        3.9602909086880334
+      ],
+      "worse_than_blind": true,
+      "pair_counts": {
+        "test": [
+          0,
+          84,
+          41,
+          2119
+        ],
+        "early": [
+          0,
+          25,
+          7,
+          446
+        ],
+        "late": [
+          0,
+          30,
+          16,
+          613
+        ]
+      },
+      "audit": null,
+      "exact_shuffle_draws": 40,
+      "base": 5,
+      "mass": 0.85,
+      "share": 0.4,
+      "reset": "staggered",
+      "index": 3,
+      "true_period": 10,
+      "nominal_correct": true,
+      "local_correct": true,
+      "exact_correct": false,
+      "direct_winner": 10
+    },
+    {
+      "period": 14,
+      "winner": 14,
+      "tail_numerators": [
+        1,
+        1
+      ],
+      "positive_sets": 2,
+      "verdict": "SIGNAL",
+      "losses": [
+        3.29624414420889,
+        3.6691928904663174,
+        4.118058421425653
+      ],
+      "worse_than_blind": false,
+      "pair_counts": {
+        "test": [
+          25,
+          163,
+          39,
+          2119
+        ],
+        "early": [
+          5,
+          41,
+          8,
+          446
+        ],
+        "late": [
+          6,
+          44,
+          14,
+          613
+        ]
+      },
+      "audit": null,
+      "exact_shuffle_draws": 20,
+      "base": 7,
+      "mass": 0.85,
+      "share": 0.4,
+      "reset": "aligned",
+      "index": 3,
+      "true_period": 14,
+      "nominal_correct": true,
+      "local_correct": true,
+      "exact_correct": true,
+      "direct_winner": 7
+    },
+    {
+      "period": 14,
+      "winner": 28,
+      "tail_numerators": [
+        1,
+        1
+      ],
+      "positive_sets": 2,
+      "verdict": "UNCLEAR",
+      "losses": [
+        4.665831499733197,
+        4.556467450428664,
+        4.1055623851973975
+      ],
+      "worse_than_blind": true,
+      "pair_counts": {
+        "test": [
+          25,
+          163,
+          41,
+          2119
+        ],
+        "early": [
+          4,
+          41,
+          8,
+          446
+        ],
+        "late": [
+          6,
+          44,
+          10,
+          613
+        ]
+      },
+      "audit": null,
+      "exact_shuffle_draws": 16,
+      "base": 7,
+      "mass": 0.85,
+      "share": 0.4,
+      "reset": "common_shift",
+      "index": 3,
+      "true_period": 14,
+      "nominal_correct": true,
+      "local_correct": false,
+      "exact_correct": false,
+      "direct_winner": 14
+    },
+    {
+      "period": 14,
+      "winner": 14,
+      "tail_numerators": [
+        174,
+        175
+      ],
+      "positive_sets": 1,
+      "verdict": "NOTHING",
+      "losses": [
+        3.930176767949412,
+        4.076366882322003,
+        4.183670637345337
+      ],
+      "worse_than_blind": false,
+      "pair_counts": {
+        "test": [
+          3,
+          163,
+          38,
+          2119
+        ],
+        "early": [
+          0,
+          41,
+          6,
+          446
+        ],
+        "late": [
+          1,
+          44,
+          13,
+          613
+        ]
+      },
+      "audit": null,
+      "exact_shuffle_draws": 17,
+      "base": 7,
+      "mass": 0.85,
+      "share": 0.4,
+      "reset": "staggered",
+      "index": 3,
+      "true_period": 14,
+      "nominal_correct": true,
+      "local_correct": true,
+      "exact_correct": true,
+      "direct_winner": 7
+    },
+    {
+      "period": 12,
+      "winner": 12,
+      "tail_numerators": [
+        1,
+        1
+      ],
+      "positive_sets": 2,
+      "verdict": "SIGNAL",
+      "losses": [
+        3.188513791064209,
+        3.573738648134361,
+        3.533955151207732
+      ],
+      "worse_than_blind": false,
+      "pair_counts": {
+        "test": [
+          24,
+          186,
+          71,
+          2119
+        ],
+        "early": [
+          6,
+          42,
+          19,
+          446
+        ],
+        "late": [
+          7,
+          51,
+          20,
+          613
+        ]
+      },
+      "audit": null,
+      "exact_shuffle_draws": 358,
+      "base": 3,
+      "mass": 0.85,
+      "share": 0.4,
+      "reset": "aligned",
+      "index": 4,
+      "true_period": 6,
+      "nominal_correct": true,
+      "local_correct": true,
+      "exact_correct": false,
+      "direct_winner": 6
+    },
+    {
+      "period": 12,
+      "winner": 24,
+      "tail_numerators": [
+        1,
+        1
+      ],
+      "positive_sets": 2,
+      "verdict": "UNCLEAR",
+      "losses": [
+        4.671242659686282,
+        4.54508401127561,
+        3.518130492681586
+      ],
+      "worse_than_blind": true,
+      "pair_counts": {
+        "test": [
+          29,
+          186,
+          88,
+          2119
+        ],
+        "early": [
+          4,
+          42,
+          12,
+          446
+        ],
+        "late": [
+          9,
+          51,
+          27,
+          613
+        ]
+      },
+      "audit": null,
+      "exact_shuffle_draws": 331,
+      "base": 3,
+      "mass": 0.85,
+      "share": 0.4,
+      "reset": "common_shift",
+      "index": 4,
+      "true_period": 6,
+      "nominal_correct": true,
+      "local_correct": false,
+      "exact_correct": false,
+      "direct_winner": 6
+    },
+    {
+      "period": 12,
+      "winner": 12,
+      "tail_numerators": [
+        388,
+        382
+      ],
+      "positive_sets": 0,
+      "verdict": "NOTHING",
+      "losses": [
+        3.8536516987552214,
+        3.99996405005592,
+        3.581105964707496
+      ],
+      "worse_than_blind": true,
+      "pair_counts": {
+        "test": [
+          1,
+          186,
+          90,
+          2119
+        ],
+        "early": [
+          0,
+          42,
+          18,
+          446
+        ],
+        "late": [
+          1,
+          51,
+          21,
+          613
+        ]
+      },
+      "audit": null,
+      "exact_shuffle_draws": 360,
+      "base": 3,
+      "mass": 0.85,
+      "share": 0.4,
+      "reset": "staggered",
+      "index": 4,
+      "true_period": 6,
+      "nominal_correct": true,
+      "local_correct": true,
+      "exact_correct": false,
+      "direct_winner": 6
+    },
+    {
+      "period": 30,
+      "winner": 30,
+      "tail_numerators": [
+        1,
+        1
+      ],
+      "positive_sets": 2,
+      "verdict": "SIGNAL",
+      "losses": [
+        3.672255111044654,
+        3.8544698835809035,
+        3.9154223999046307
+      ],
+      "worse_than_blind": false,
+      "pair_counts": {
+        "test": [
+          15,
+          84,
+          45,
+          2119
+        ],
+        "early": [
+          5,
+          25,
+          14,
+          446
+        ],
+        "late": [
+          5,
+          30,
+          11,
+          613
+        ]
+      },
+      "audit": null,
+      "exact_shuffle_draws": 9,
+      "base": 5,
+      "mass": 0.85,
+      "share": 0.4,
+      "reset": "aligned",
+      "index": 4,
+      "true_period": 10,
+      "nominal_correct": true,
+      "local_correct": true,
+      "exact_correct": false,
+      "direct_winner": 5
+    },
+    {
+      "period": 30,
+      "winner": 60,
+      "tail_numerators": [
+        1,
+        1
+      ],
+      "positive_sets": 2,
+      "verdict": "UNCLEAR",
+      "losses": [
+        4.543220404334665,
+        4.492024206721003,
+        3.980791815302674
+      ],
+      "worse_than_blind": true,
+      "pair_counts": {
+        "test": [
+          18,
+          84,
+          64,
+          2119
+        ],
+        "early": [
+          5,
+          25,
+          15,
+          446
+        ],
+        "late": [
+          4,
+          30,
+          12,
+          613
+        ]
+      },
+      "audit": null,
+      "exact_shuffle_draws": 7,
+      "base": 5,
+      "mass": 0.85,
+      "share": 0.4,
+      "reset": "common_shift",
+      "index": 4,
+      "true_period": 10,
+      "nominal_correct": true,
+      "local_correct": false,
+      "exact_correct": false,
+      "direct_winner": 10
+    },
+    {
+      "period": 30,
+      "winner": 30,
+      "tail_numerators": [
+        400,
+        400
+      ],
+      "positive_sets": 0,
+      "verdict": "NOTHING",
+      "losses": [
+        4.1319388632383705,
+        4.192637863373052,
+        3.937373226334014
+      ],
+      "worse_than_blind": true,
+      "pair_counts": {
+        "test": [
+          0,
+          84,
+          53,
+          2119
+        ],
+        "early": [
+          0,
+          25,
+          15,
+          446
+        ],
+        "late": [
+          0,
+          30,
+          11,
+          613
+        ]
+      },
+      "audit": null,
+      "exact_shuffle_draws": 10,
+      "base": 5,
+      "mass": 0.85,
+      "share": 0.4,
+      "reset": "staggered",
+      "index": 4,
+      "true_period": 10,
+      "nominal_correct": true,
+      "local_correct": true,
+      "exact_correct": false,
+      "direct_winner": 10
+    },
+    {
+      "period": 14,
+      "winner": 14,
+      "tail_numerators": [
+        1,
+        1
+      ],
+      "positive_sets": 2,
+      "verdict": "SIGNAL",
+      "losses": [
+        3.4024595283533867,
+        3.6980145441010612,
+        4.154329701238609
+      ],
+      "worse_than_blind": false,
+      "pair_counts": {
+        "test": [
+          15,
+          163,
+          35,
+          2119
+        ],
+        "early": [
+          3,
+          41,
+          6,
+          446
+        ],
+        "late": [
+          6,
+          44,
+          15,
+          613
+        ]
+      },
+      "audit": null,
+      "exact_shuffle_draws": 1,
+      "base": 7,
+      "mass": 0.85,
+      "share": 0.4,
+      "reset": "aligned",
+      "index": 4,
+      "true_period": 14,
+      "nominal_correct": true,
+      "local_correct": true,
+      "exact_correct": true,
+      "direct_winner": 7
+    },
+    {
+      "period": 14,
+      "winner": 28,
+      "tail_numerators": [
+        1,
+        1
+      ],
+      "positive_sets": 2,
+      "verdict": "UNCLEAR",
+      "losses": [
+        4.662365450667513,
+        4.556467450428664,
+        4.203962543420929
+      ],
+      "worse_than_blind": true,
+      "pair_counts": {
+        "test": [
+          22,
+          163,
+          41,
+          2119
+        ],
+        "early": [
+          6,
+          41,
+          7,
+          446
+        ],
+        "late": [
+          8,
+          44,
+          16,
+          613
+        ]
+      },
+      "audit": null,
+      "exact_shuffle_draws": 0,
+      "base": 7,
+      "mass": 0.85,
+      "share": 0.4,
+      "reset": "common_shift",
+      "index": 4,
+      "true_period": 14,
+      "nominal_correct": true,
+      "local_correct": false,
+      "exact_correct": false,
+      "direct_winner": 14
+    },
+    {
+      "period": 14,
+      "winner": 14,
+      "tail_numerators": [
+        400,
+        400
+      ],
+      "positive_sets": 0,
+      "verdict": "NOTHING",
+      "losses": [
+        4.00975491392403,
+        4.132930525028964,
+        4.191981215022253
+      ],
+      "worse_than_blind": false,
+      "pair_counts": {
+        "test": [
+          0,
+          163,
+          36,
+          2119
+        ],
+        "early": [
+          0,
+          41,
+          6,
+          446
+        ],
+        "late": [
+          0,
+          44,
+          12,
+          613
+        ]
+      },
+      "audit": null,
+      "exact_shuffle_draws": 0,
+      "base": 7,
+      "mass": 0.85,
+      "share": 0.4,
+      "reset": "staggered",
+      "index": 4,
+      "true_period": 14,
+      "nominal_correct": true,
+      "local_correct": true,
+      "exact_correct": true,
+      "direct_winner": 14
+    },
+    {
+      "period": 36,
+      "winner": 36,
+      "tail_numerators": [
+        1,
+        2
+      ],
+      "positive_sets": 2,
+      "verdict": "SIGNAL",
+      "losses": [
+        3.7900572480474772,
+        3.8941817085665638,
+        3.60317307419966
+      ],
+      "worse_than_blind": true,
+      "pair_counts": {
+        "test": [
+          13,
+          72,
+          102,
+          2119
+        ],
+        "early": [
+          3,
+          25,
+          23,
+          446
+        ],
+        "late": [
+          2,
+          19,
+          22,
+          613
+        ]
+      },
+      "audit": null,
+      "exact_shuffle_draws": 477,
+      "base": 3,
+      "mass": 0.85,
+      "share": 0.4,
+      "reset": "aligned",
+      "index": 5,
+      "true_period": 6,
+      "nominal_correct": true,
+      "local_correct": true,
+      "exact_correct": false,
+      "direct_winner": 3
+    },
+    {
+      "period": 36,
+      "winner": 72,
+      "tail_numerators": [
+        1,
+        2
+      ],
+      "positive_sets": 2,
+      "verdict": "UNCLEAR",
+      "losses": [
+        4.537595864957887,
+        4.507160753868838,
+        3.570547149028156
+      ],
+      "worse_than_blind": true,
+      "pair_counts": {
+        "test": [
+          13,
+          72,
+          113,
+          2119
+        ],
+        "early": [
+          3,
+          25,
+          20,
+          446
+        ],
+        "late": [
+          3,
+          19,
+          36,
+          613
+        ]
+      },
+      "audit": null,
+      "exact_shuffle_draws": 533,
+      "base": 3,
+      "mass": 0.85,
+      "share": 0.4,
+      "reset": "common_shift",
+      "index": 5,
+      "true_period": 6,
+      "nominal_correct": true,
+      "local_correct": false,
+      "exact_correct": false,
+      "direct_winner": 6
+    },
+    {
+      "period": 36,
+      "winner": 36,
+      "tail_numerators": [
+        400,
+        400
+      ],
+      "positive_sets": 0,
+      "verdict": "NOTHING",
+      "losses": [
+        4.220237776106589,
+        4.255984128190318,
+        3.596730865297651
+      ],
+      "worse_than_blind": true,
+      "pair_counts": {
+        "test": [
+          0,
+          72,
+          95,
+          2119
+        ],
+        "early": [
+          0,
+          25,
+          22,
+          446
+        ],
+        "late": [
+          0,
+          19,
+          26,
+          613
+        ]
+      },
+      "audit": null,
+      "exact_shuffle_draws": 521,
+      "base": 3,
+      "mass": 0.85,
+      "share": 0.4,
+      "reset": "staggered",
+      "index": 5,
+      "true_period": 6,
+      "nominal_correct": true,
+      "local_correct": true,
+      "exact_correct": false,
+      "direct_winner": 6
+    },
+    {
+      "period": 40,
+      "winner": 40,
+      "tail_numerators": [
+        2,
+        7
+      ],
+      "positive_sets": 2,
+      "verdict": "SIGNAL",
+      "losses": [
+        3.854347599680188,
+        3.967569143276797,
+        3.9986706428289405
+      ],
+      "worse_than_blind": false,
+      "pair_counts": {
+        "test": [
+          7,
+          85,
+          50,
+          2119
+        ],
+        "early": [
+          1,
+          25,
+          9,
+          446
+        ],
+        "late": [
+          2,
+          18,
+          11,
+          613
+        ]
+      },
+      "audit": null,
+      "exact_shuffle_draws": 5,
+      "base": 5,
+      "mass": 0.85,
+      "share": 0.4,
+      "reset": "aligned",
+      "index": 5,
+      "true_period": 10,
+      "nominal_correct": true,
+      "local_correct": true,
+      "exact_correct": false,
+      "direct_winner": 5
+    },
+    {
+      "period": 40,
+      "winner": 80,
+      "tail_numerators": [
+        1,
+        4
+      ],
+      "positive_sets": 2,
+      "verdict": "UNCLEAR",
+      "losses": [
+        4.512070313586212,
+        4.483458025099682,
+        3.992204279148562
+      ],
+      "worse_than_blind": true,
+      "pair_counts": {
+        "test": [
+          7,
+          85,
+          46,
+          2119
+        ],
+        "early": [
+          1,
+          25,
+          7,
+          446
+        ],
+        "late": [
+          2,
+          18,
+          10,
+          613
+        ]
+      },
+      "audit": null,
+      "exact_shuffle_draws": 8,
+      "base": 5,
+      "mass": 0.85,
+      "share": 0.4,
+      "reset": "common_shift",
+      "index": 5,
+      "true_period": 10,
+      "nominal_correct": true,
+      "local_correct": false,
+      "exact_correct": false,
+      "direct_winner": 10
+    },
+    {
+      "period": 40,
+      "winner": 40,
+      "tail_numerators": [
+        400,
+        400
+      ],
+      "positive_sets": 0,
+      "verdict": "NOTHING",
+      "losses": [
+        4.16208511387826,
+        4.218895437870962,
+        3.9977675385356712
+      ],
+      "worse_than_blind": true,
+      "pair_counts": {
+        "test": [
+          0,
+          85,
+          48,
+          2119
+        ],
+        "early": [
+          0,
+          25,
+          14,
+          446
+        ],
+        "late": [
+          0,
+          18,
+          8,
+          613
+        ]
+      },
+      "audit": null,
+      "exact_shuffle_draws": 8,
+      "base": 5,
+      "mass": 0.85,
+      "share": 0.4,
+      "reset": "staggered",
+      "index": 5,
+      "true_period": 10,
+      "nominal_correct": true,
+      "local_correct": true,
+      "exact_correct": false,
+      "direct_winner": 10
+    },
+    {
+      "period": 14,
+      "winner": 14,
+      "tail_numerators": [
+        1,
+        1
+      ],
+      "positive_sets": 2,
+      "verdict": "SIGNAL",
+      "losses": [
+        3.4499167598188025,
+        3.705165120098551,
+        4.147287081858286
+      ],
+      "worse_than_blind": false,
+      "pair_counts": {
+        "test": [
+          20,
+          163,
+          50,
+          2119
+        ],
+        "early": [
+          5,
+          41,
+          10,
+          446
+        ],
+        "late": [
+          6,
+          44,
+          18,
+          613
+        ]
+      },
+      "audit": null,
+      "exact_shuffle_draws": 4,
+      "base": 7,
+      "mass": 0.85,
+      "share": 0.4,
+      "reset": "aligned",
+      "index": 5,
+      "true_period": 14,
+      "nominal_correct": true,
+      "local_correct": true,
+      "exact_correct": true,
+      "direct_winner": 7
+    },
+    {
+      "period": 14,
+      "winner": 28,
+      "tail_numerators": [
+        1,
+        1
+      ],
+      "positive_sets": 2,
+      "verdict": "UNCLEAR",
+      "losses": [
+        4.668028144995775,
+        4.551582328644228,
+        4.1531641124268805
+      ],
+      "worse_than_blind": true,
+      "pair_counts": {
+        "test": [
+          21,
+          163,
+          48,
+          2119
+        ],
+        "early": [
+          6,
+          41,
+          9,
+          446
+        ],
+        "late": [
+          3,
+          44,
+          12,
+          613
+        ]
+      },
+      "audit": null,
+      "exact_shuffle_draws": 3,
+      "base": 7,
+      "mass": 0.85,
+      "share": 0.4,
+      "reset": "common_shift",
+      "index": 5,
+      "true_period": 14,
+      "nominal_correct": true,
+      "local_correct": false,
+      "exact_correct": false,
+      "direct_winner": 14
+    },
+    {
+      "period": 14,
+      "winner": 14,
+      "tail_numerators": [
+        400,
+        400
+      ],
+      "positive_sets": 0,
+      "verdict": "NOTHING",
+      "losses": [
+        3.965581340450995,
+        4.080559591247243,
+        4.202158140359663
+      ],
+      "worse_than_blind": false,
+      "pair_counts": {
+        "test": [
+          0,
+          163,
+          38,
+          2119
+        ],
+        "early": [
+          0,
+          41,
+          8,
+          446
+        ],
+        "late": [
+          0,
+          44,
+          9,
+          613
+        ]
+      },
+      "audit": null,
+      "exact_shuffle_draws": 4,
+      "base": 7,
+      "mass": 0.85,
+      "share": 0.4,
+      "reset": "staggered",
+      "index": 5,
+      "true_period": 14,
+      "nominal_correct": true,
+      "local_correct": true,
+      "exact_correct": true,
+      "direct_winner": 14
+    },
+    {
+      "period": 30,
+      "winner": 30,
+      "tail_numerators": [
+        1,
+        1
+      ],
+      "positive_sets": 2,
+      "verdict": "SIGNAL",
+      "losses": [
+        3.868832664865925,
+        3.979601373963799,
+        3.842216199223968
+      ],
+      "worse_than_blind": true,
+      "pair_counts": {
+        "test": [
+          12,
+          84,
+          84,
+          2119
+        ],
+        "early": [
+          1,
+          25,
+          14,
+          446
+        ],
+        "late": [
+          4,
+          30,
+          24,
+          613
+        ]
+      },
+      "audit": null,
+      "exact_shuffle_draws": 415,
+      "base": 3,
+      "mass": 0.85,
+      "share": 0.4,
+      "reset": "aligned",
+      "index": 6,
+      "true_period": 6,
+      "nominal_correct": true,
+      "local_correct": true,
+      "exact_correct": false,
+      "direct_winner": 6
+    },
+    {
+      "period": 30,
+      "winner": 60,
+      "tail_numerators": [
+        1,
+        2
+      ],
+      "positive_sets": 2,
+      "verdict": "UNCLEAR",
+      "losses": [
+        4.559922746034905,
+        4.508726548421242,
+        3.739345835653143
+      ],
+      "worse_than_blind": true,
+      "pair_counts": {
+        "test": [
+          12,
+          84,
+          89,
+          2119
+        ],
+        "early": [
+          2,
+          25,
+          11,
+          446
+        ],
+        "late": [
+          4,
+          30,
+          27,
+          613
+        ]
+      },
+      "audit": null,
+      "exact_shuffle_draws": 400,
+      "base": 3,
+      "mass": 0.85,
+      "share": 0.4,
+      "reset": "common_shift",
+      "index": 6,
+      "true_period": 6,
+      "nominal_correct": true,
+      "local_correct": false,
+      "exact_correct": false,
+      "direct_winner": 6
+    },
+    {
+      "period": 30,
+      "winner": 30,
+      "tail_numerators": [
+        400,
+        400
+      ],
+      "positive_sets": 0,
+      "verdict": "NOTHING",
+      "losses": [
+        4.186931010123525,
+        4.227461619492282,
+        3.804596171809722
+      ],
+      "worse_than_blind": true,
+      "pair_counts": {
+        "test": [
+          0,
+          84,
+          64,
+          2119
+        ],
+        "early": [
+          0,
+          25,
+          15,
+          446
+        ],
+        "late": [
+          0,
+          30,
+          18,
+          613
+        ]
+      },
+      "audit": null,
+      "exact_shuffle_draws": 434,
+      "base": 3,
+      "mass": 0.85,
+      "share": 0.4,
+      "reset": "staggered",
+      "index": 6,
+      "true_period": 6,
+      "nominal_correct": true,
+      "local_correct": true,
+      "exact_correct": false,
+      "direct_winner": 6
+    },
+    {
+      "period": 10,
+      "winner": 10,
+      "tail_numerators": [
+        1,
+        1
+      ],
+      "positive_sets": 2,
+      "verdict": "SIGNAL",
+      "losses": [
+        3.190752322545921,
+        3.5129037106390193,
+        3.8811652612319927
+      ],
+      "worse_than_blind": false,
+      "pair_counts": {
+        "test": [
+          27,
+          213,
+          57,
+          2119
+        ],
+        "early": [
+          8,
+          46,
+          15,
+          446
+        ],
+        "late": [
+          4,
+          61,
+          12,
+          613
+        ]
+      },
+      "audit": null,
+      "exact_shuffle_draws": 3,
+      "base": 5,
+      "mass": 0.85,
+      "share": 0.4,
+      "reset": "aligned",
+      "index": 6,
+      "true_period": 10,
+      "nominal_correct": true,
+      "local_correct": true,
+      "exact_correct": true,
+      "direct_winner": 5
+    },
+    {
+      "period": 10,
+      "winner": 20,
+      "tail_numerators": [
+        1,
+        2
+      ],
+      "positive_sets": 2,
+      "verdict": "UNCLEAR",
+      "losses": [
+        4.759800272846635,
+        4.614647918616169,
+        3.9033456351228084
+      ],
+      "worse_than_blind": true,
+      "pair_counts": {
+        "test": [
+          29,
+          213,
+          54,
+          2119
+        ],
+        "early": [
+          7,
+          46,
+          12,
+          446
+        ],
+        "late": [
+          10,
+          61,
+          17,
+          613
+        ]
+      },
+      "audit": null,
+      "exact_shuffle_draws": 3,
+      "base": 5,
+      "mass": 0.85,
+      "share": 0.4,
+      "reset": "common_shift",
+      "index": 6,
+      "true_period": 10,
+      "nominal_correct": true,
+      "local_correct": false,
+      "exact_correct": false,
+      "direct_winner": 10
+    },
+    {
+      "period": 10,
+      "winner": 10,
+      "tail_numerators": [
+        359,
+        349
+      ],
+      "positive_sets": 0,
+      "verdict": "NOTHING",
+      "losses": [
+        3.927767247299955,
+        4.001748524623705,
+        3.8669554084335647
+      ],
+      "worse_than_blind": true,
+      "pair_counts": {
+        "test": [
+          1,
+          213,
+          51,
+          2119
+        ],
+        "early": [
+          0,
+          46,
+          8,
+          446
+        ],
+        "late": [
+          0,
+          61,
+          15,
+          613
+        ]
+      },
+      "audit": null,
+      "exact_shuffle_draws": 4,
+      "base": 5,
+      "mass": 0.85,
+      "share": 0.4,
+      "reset": "staggered",
+      "index": 6,
+      "true_period": 10,
+      "nominal_correct": true,
+      "local_correct": true,
+      "exact_correct": true,
+      "direct_winner": 10
+    },
+    {
+      "period": 28,
+      "winner": 28,
+      "tail_numerators": [
+        1,
+        1
+      ],
+      "positive_sets": 1,
+      "verdict": "UNCLEAR",
+      "losses": [
+        3.5823799438938777,
+        3.8313040176020703,
+        4.205869229549425
+      ],
+      "worse_than_blind": false,
+      "pair_counts": {
+        "test": [
+          11,
+          107,
+          32,
+          2119
+        ],
+        "early": [
+          0,
+          25,
+          4,
+          446
+        ],
+        "late": [
+          2,
+          29,
+          7,
+          613
+        ]
+      },
+      "audit": null,
+      "exact_shuffle_draws": 2,
+      "base": 7,
+      "mass": 0.85,
+      "share": 0.4,
+      "reset": "aligned",
+      "index": 6,
+      "true_period": 14,
+      "nominal_correct": true,
+      "local_correct": true,
+      "exact_correct": false,
+      "direct_winner": 7
+    },
+    {
+      "period": 28,
+      "winner": 56,
+      "tail_numerators": [
+        1,
+        1
+      ],
+      "positive_sets": 2,
+      "verdict": "UNCLEAR",
+      "losses": [
+        4.548116279578544,
+        4.4896682316830185,
+        4.209762727968104
+      ],
+      "worse_than_blind": true,
+      "pair_counts": {
+        "test": [
+          20,
+          107,
+          39,
+          2119
+        ],
+        "early": [
+          4,
+          25,
+          9,
+          446
+        ],
+        "late": [
+          4,
+          29,
+          11,
+          613
+        ]
+      },
+      "audit": null,
+      "exact_shuffle_draws": 1,
+      "base": 7,
+      "mass": 0.85,
+      "share": 0.4,
+      "reset": "common_shift",
+      "index": 6,
+      "true_period": 14,
+      "nominal_correct": true,
+      "local_correct": false,
+      "exact_correct": false,
+      "direct_winner": 14
+    },
+    {
+      "period": 28,
+      "winner": 28,
+      "tail_numerators": [
+        400,
+        400
+      ],
+      "positive_sets": 0,
+      "verdict": "NOTHING",
+      "losses": [
+        4.01765168371216,
+        4.1007517266152265,
+        4.222932536799832
+      ],
+      "worse_than_blind": false,
+      "pair_counts": {
+        "test": [
+          0,
+          107,
+          31,
+          2119
+        ],
+        "early": [
+          0,
+          25,
+          5,
+          446
+        ],
+        "late": [
+          0,
+          29,
+          13,
+          613
+        ]
+      },
+      "audit": null,
+      "exact_shuffle_draws": 0,
+      "base": 7,
+      "mass": 0.85,
+      "share": 0.4,
+      "reset": "staggered",
+      "index": 6,
+      "true_period": 14,
+      "nominal_correct": true,
+      "local_correct": true,
+      "exact_correct": false,
+      "direct_winner": 7
+    },
+    {
+      "period": 18,
+      "winner": 18,
+      "tail_numerators": [
+        6,
+        7
+      ],
+      "positive_sets": 2,
+      "verdict": "SIGNAL",
+      "losses": [
+        3.403074477934001,
+        3.7344236009873963,
+        3.5205606053832375
+      ],
+      "worse_than_blind": false,
+      "pair_counts": {
+        "test": [
+          12,
+          119,
+          98,
+          2119
+        ],
+        "early": [
+          2,
+          33,
+          13,
+          446
+        ],
+        "late": [
+          6,
+          31,
+          35,
+          613
+        ]
+      },
+      "audit": null,
+      "exact_shuffle_draws": 341,
+      "base": 3,
+      "mass": 0.85,
+      "share": 0.4,
+      "reset": "aligned",
+      "index": 7,
+      "true_period": 6,
+      "nominal_correct": true,
+      "local_correct": true,
+      "exact_correct": false,
+      "direct_winner": 3
+    },
+    {
+      "period": 18,
+      "winner": 36,
+      "tail_numerators": [
+        5,
+        5
+      ],
+      "positive_sets": 2,
+      "verdict": "UNCLEAR",
+      "losses": [
+        4.590780483856708,
+        4.501502705035549,
+        3.5908861336437248
+      ],
+      "worse_than_blind": true,
+      "pair_counts": {
+        "test": [
+          12,
+          119,
+          95,
+          2119
+        ],
+        "early": [
+          2,
+          33,
+          12,
+          446
+        ],
+        "late": [
+          7,
+          31,
+          42,
+          613
+        ]
+      },
+      "audit": null,
+      "exact_shuffle_draws": 363,
+      "base": 3,
+      "mass": 0.85,
+      "share": 0.4,
+      "reset": "common_shift",
+      "index": 7,
+      "true_period": 6,
+      "nominal_correct": true,
+      "local_correct": false,
+      "exact_correct": false,
+      "direct_winner": 6
+    },
+    {
+      "period": 18,
+      "winner": 18,
+      "tail_numerators": [
+        400,
+        400
+      ],
+      "positive_sets": 0,
+      "verdict": "NOTHING",
+      "losses": [
+        4.102179075984283,
+        4.209826032362792,
+        3.5373168172208325
+      ],
+      "worse_than_blind": true,
+      "pair_counts": {
+        "test": [
+          0,
+          119,
+          97,
+          2119
+        ],
+        "early": [
+          0,
+          33,
+          15,
+          446
+        ],
+        "late": [
+          0,
+          31,
+          35,
+          613
+        ]
+      },
+      "audit": null,
+      "exact_shuffle_draws": 339,
+      "base": 3,
+      "mass": 0.85,
+      "share": 0.4,
+      "reset": "staggered",
+      "index": 7,
+      "true_period": 6,
+      "nominal_correct": true,
+      "local_correct": true,
+      "exact_correct": false,
+      "direct_winner": 6
+    },
+    {
+      "period": 40,
+      "winner": 40,
+      "tail_numerators": [
+        1,
+        1
+      ],
+      "positive_sets": 2,
+      "verdict": "SIGNAL",
+      "losses": [
+        3.8578136487458736,
+        3.991203583108404,
+        4.103685657725539
+      ],
+      "worse_than_blind": false,
+      "pair_counts": {
+        "test": [
+          8,
+          85,
+          43,
+          2119
+        ],
+        "early": [
+          4,
+          25,
+          9,
+          446
+        ],
+        "late": [
+          3,
+          18,
+          10,
+          613
+        ]
+      },
+      "audit": null,
+      "exact_shuffle_draws": 34,
+      "base": 5,
+      "mass": 0.85,
+      "share": 0.4,
+      "reset": "aligned",
+      "index": 7,
+      "true_period": 10,
+      "nominal_correct": true,
+      "local_correct": true,
+      "exact_correct": false,
+      "direct_winner": 5
+    },
+    {
+      "period": 40,
+      "winner": 80,
+      "tail_numerators": [
+        2,
+        4
+      ],
+      "positive_sets": 2,
+      "verdict": "UNCLEAR",
+      "losses": [
+        4.520421484436331,
+        4.491809195949801,
+        4.092765386269608
+      ],
+      "worse_than_blind": true,
+      "pair_counts": {
+        "test": [
+          5,
+          85,
+          37,
+          2119
+        ],
+        "early": [
+          3,
+          25,
+          6,
+          446
+        ],
+        "late": [
+          1,
+          18,
+          10,
+          613
+        ]
+      },
+      "audit": null,
+      "exact_shuffle_draws": 36,
+      "base": 5,
+      "mass": 0.85,
+      "share": 0.4,
+      "reset": "common_shift",
+      "index": 7,
+      "true_period": 10,
+      "nominal_correct": true,
+      "local_correct": false,
+      "exact_correct": false,
+      "direct_winner": 10
+    },
+    {
+      "period": 40,
+      "winner": 40,
+      "tail_numerators": [
+        400,
+        400
+      ],
+      "positive_sets": 0,
+      "verdict": "NOTHING",
+      "losses": [
+        4.20022525014753,
+        4.240482901355636,
+        4.057588723240783
+      ],
+      "worse_than_blind": true,
+      "pair_counts": {
+        "test": [
+          0,
+          85,
+          44,
+          2119
+        ],
+        "early": [
+          0,
+          25,
+          7,
+          446
+        ],
+        "late": [
+          0,
+          18,
+          13,
+          613
+        ]
+      },
+      "audit": null,
+      "exact_shuffle_draws": 33,
+      "base": 5,
+      "mass": 0.85,
+      "share": 0.4,
+      "reset": "staggered",
+      "index": 7,
+      "true_period": 10,
+      "nominal_correct": true,
+      "local_correct": true,
+      "exact_correct": false,
+      "direct_winner": 10
+    },
+    {
+      "period": 14,
+      "winner": 14,
+      "tail_numerators": [
+        1,
+        1
+      ],
+      "positive_sets": 2,
+      "verdict": "SIGNAL",
+      "losses": [
+        3.332521255795618,
+        3.662396864703851,
+        4.118203065969784
+      ],
+      "worse_than_blind": false,
+      "pair_counts": {
+        "test": [
+          26,
+          163,
+          46,
+          2119
+        ],
+        "early": [
+          5,
+          41,
+          9,
+          446
+        ],
+        "late": [
+          6,
+          44,
+          12,
+          613
+        ]
+      },
+      "audit": null,
+      "exact_shuffle_draws": 1,
+      "base": 7,
+      "mass": 0.85,
+      "share": 0.4,
+      "reset": "aligned",
+      "index": 7,
+      "true_period": 14,
+      "nominal_correct": true,
+      "local_correct": true,
+      "exact_correct": true,
+      "direct_winner": 7
+    },
+    {
+      "period": 14,
+      "winner": 28,
+      "tail_numerators": [
+        1,
+        1
+      ],
+      "positive_sets": 2,
+      "verdict": "UNCLEAR",
+      "losses": [
+        4.679067792367753,
+        4.564818621278785,
+        4.1627473823183205
+      ],
+      "worse_than_blind": true,
+      "pair_counts": {
+        "test": [
+          24,
+          163,
+          45,
+          2119
+        ],
+        "early": [
+          4,
+          41,
+          8,
+          446
+        ],
+        "late": [
+          6,
+          44,
+          11,
+          613
+        ]
+      },
+      "audit": null,
+      "exact_shuffle_draws": 0,
+      "base": 7,
+      "mass": 0.85,
+      "share": 0.4,
+      "reset": "common_shift",
+      "index": 7,
+      "true_period": 14,
+      "nominal_correct": true,
+      "local_correct": false,
+      "exact_correct": false,
+      "direct_winner": 14
+    },
+    {
+      "period": 14,
+      "winner": 14,
+      "tail_numerators": [
+        400,
+        400
+      ],
+      "positive_sets": 0,
+      "verdict": "NOTHING",
+      "losses": [
+        3.9592470405732354,
+        4.092237984606737,
+        4.091479694657616
+      ],
+      "worse_than_blind": false,
+      "pair_counts": {
+        "test": [
+          0,
+          163,
+          33,
+          2119
+        ],
+        "early": [
+          0,
+          41,
+          10,
+          446
+        ],
+        "late": [
+          0,
+          44,
+          8,
+          613
+        ]
+      },
+      "audit": null,
+      "exact_shuffle_draws": 0,
+      "base": 7,
+      "mass": 0.85,
+      "share": 0.4,
+      "reset": "staggered",
+      "index": 7,
+      "true_period": 14,
+      "nominal_correct": true,
+      "local_correct": true,
+      "exact_correct": true,
+      "direct_winner": 14
+    },
+    {
+      "period": 36,
+      "winner": 36,
+      "tail_numerators": [
+        12,
+        8
+      ],
+      "positive_sets": 2,
+      "verdict": "SIGNAL",
+      "losses": [
+        3.936623778811995,
+        4.034008634627703,
+        3.7024975297614393
+      ],
+      "worse_than_blind": true,
+      "pair_counts": {
+        "test": [
+          5,
+          72,
+          64,
+          2119
+        ],
+        "early": [
+          2,
+          25,
+          10,
+          446
+        ],
+        "late": [
+          2,
+          19,
+          19,
+          613
+        ]
+      },
+      "audit": null,
+      "exact_shuffle_draws": 259,
+      "base": 3,
+      "mass": 0.85,
+      "share": 0.4,
+      "reset": "aligned",
+      "index": 8,
+      "true_period": 6,
+      "nominal_correct": true,
+      "local_correct": true,
+      "exact_correct": false,
+      "direct_winner": 6
+    },
+    {
+      "period": 36,
+      "winner": 72,
+      "tail_numerators": [
+        1,
+        3
+      ],
+      "positive_sets": 2,
+      "verdict": "UNCLEAR",
+      "losses": [
+        4.507657230623092,
+        4.493924461234283,
+        3.6887629552336847
+      ],
+      "worse_than_blind": true,
+      "pair_counts": {
+        "test": [
+          8,
+          72,
+          74,
+          2119
+        ],
+        "early": [
+          3,
+          25,
+          12,
+          446
+        ],
+        "late": [
+          1,
+          19,
+          23,
+          613
+        ]
+      },
+      "audit": null,
+      "exact_shuffle_draws": 242,
+      "base": 3,
+      "mass": 0.85,
+      "share": 0.4,
+      "reset": "common_shift",
+      "index": 8,
+      "true_period": 6,
+      "nominal_correct": true,
+      "local_correct": false,
+      "exact_correct": false,
+      "direct_winner": 6
+    },
+    {
+      "period": 36,
+      "winner": 36,
+      "tail_numerators": [
+        400,
+        400
+      ],
+      "positive_sets": 0,
+      "verdict": "NOTHING",
+      "losses": [
+        4.184144616184252,
+        4.248902361143306,
+        3.689787269119005
+      ],
+      "worse_than_blind": true,
+      "pair_counts": {
+        "test": [
+          0,
+          72,
+          61,
+          2119
+        ],
+        "early": [
+          0,
+          25,
+          11,
+          446
+        ],
+        "late": [
+          0,
+          19,
+          20,
+          613
+        ]
+      },
+      "audit": null,
+      "exact_shuffle_draws": 249,
+      "base": 3,
+      "mass": 0.85,
+      "share": 0.4,
+      "reset": "staggered",
+      "index": 8,
+      "true_period": 6,
+      "nominal_correct": true,
+      "local_correct": true,
+      "exact_correct": false,
+      "direct_winner": 6
+    },
+    {
+      "period": 40,
+      "winner": 40,
+      "tail_numerators": [
+        1,
+        1
+      ],
+      "positive_sets": 2,
+      "verdict": "SIGNAL",
+      "losses": [
+        3.877148045908881,
+        3.995460801264659,
+        4.037980858750707
+      ],
+      "worse_than_blind": false,
+      "pair_counts": {
+        "test": [
+          14,
+          85,
+          47,
+          2119
+        ],
+        "early": [
+          2,
+          25,
+          6,
+          446
+        ],
+        "late": [
+          4,
+          18,
+          13,
+          613
+        ]
+      },
+      "audit": null,
+      "exact_shuffle_draws": 25,
+      "base": 5,
+      "mass": 0.85,
+      "share": 0.4,
+      "reset": "aligned",
+      "index": 8,
+      "true_period": 10,
+      "nominal_correct": true,
+      "local_correct": true,
+      "exact_correct": false,
+      "direct_winner": 5
+    },
+    {
+      "period": 40,
+      "winner": 80,
+      "tail_numerators": [
+        1,
+        1
+      ],
+      "positive_sets": 2,
+      "verdict": "UNCLEAR",
+      "losses": [
+        4.512070313586212,
+        4.483458025099682,
+        3.97005568660548
+      ],
+      "worse_than_blind": true,
+      "pair_counts": {
+        "test": [
+          14,
+          85,
+          48,
+          2119
+        ],
+        "early": [
+          2,
+          25,
+          7,
+          446
+        ],
+        "late": [
+          4,
+          18,
+          13,
+          613
+        ]
+      },
+      "audit": null,
+      "exact_shuffle_draws": 31,
+      "base": 5,
+      "mass": 0.85,
+      "share": 0.4,
+      "reset": "common_shift",
+      "index": 8,
+      "true_period": 10,
+      "nominal_correct": true,
+      "local_correct": false,
+      "exact_correct": false,
+      "direct_winner": 10
+    },
+    {
+      "period": 40,
+      "winner": 40,
+      "tail_numerators": [
+        400,
+        400
+      ],
+      "positive_sets": 0,
+      "verdict": "NOTHING",
+      "losses": [
+        4.207456686110189,
+        4.266955486624746,
+        3.994059791750183
+      ],
+      "worse_than_blind": true,
+      "pair_counts": {
+        "test": [
+          0,
+          85,
+          46,
+          2119
+        ],
+        "early": [
+          0,
+          25,
+          7,
+          446
+        ],
+        "late": [
+          0,
+          18,
+          12,
+          613
+        ]
+      },
+      "audit": null,
+      "exact_shuffle_draws": 29,
+      "base": 5,
+      "mass": 0.85,
+      "share": 0.4,
+      "reset": "staggered",
+      "index": 8,
+      "true_period": 10,
+      "nominal_correct": true,
+      "local_correct": true,
+      "exact_correct": false,
+      "direct_winner": 10
+    },
+    {
+      "period": 14,
+      "winner": 14,
+      "tail_numerators": [
+        1,
+        1
+      ],
+      "positive_sets": 2,
+      "verdict": "SIGNAL",
+      "losses": [
+        3.437989783218614,
+        3.779711350668194,
+        4.2544362568553025
+      ],
+      "worse_than_blind": false,
+      "pair_counts": {
+        "test": [
+          23,
+          163,
+          42,
+          2119
+        ],
+        "early": [
+          5,
+          41,
+          9,
+          446
+        ],
+        "late": [
+          7,
+          44,
+          16,
+          613
+        ]
+      },
+      "audit": null,
+      "exact_shuffle_draws": 3,
+      "base": 7,
+      "mass": 0.85,
+      "share": 0.4,
+      "reset": "aligned",
+      "index": 8,
+      "true_period": 14,
+      "nominal_correct": true,
+      "local_correct": true,
+      "exact_correct": true,
+      "direct_winner": 7
+    },
+    {
+      "period": 14,
+      "winner": 28,
+      "tail_numerators": [
+        1,
+        1
+      ],
+      "positive_sets": 2,
+      "verdict": "UNCLEAR",
+      "losses": [
+        4.679067792367753,
+        4.556467450428664,
+        4.182125128173442
+      ],
+      "worse_than_blind": true,
+      "pair_counts": {
+        "test": [
+          19,
+          163,
+          37,
+          2119
+        ],
+        "early": [
+          5,
+          41,
+          8,
+          446
+        ],
+        "late": [
+          5,
+          44,
+          11,
+          613
+        ]
+      },
+      "audit": null,
+      "exact_shuffle_draws": 2,
+      "base": 7,
+      "mass": 0.85,
+      "share": 0.4,
+      "reset": "common_shift",
+      "index": 8,
+      "true_period": 14,
+      "nominal_correct": true,
+      "local_correct": false,
+      "exact_correct": false,
+      "direct_winner": 14
+    },
+    {
+      "period": 14,
+      "winner": 14,
+      "tail_numerators": [
+        292,
+        277
+      ],
+      "positive_sets": 1,
+      "verdict": "NOTHING",
+      "losses": [
+        4.070078924493204,
+        4.206767992005258,
+        4.248720248565719
+      ],
+      "worse_than_blind": false,
+      "pair_counts": {
+        "test": [
+          1,
+          163,
+          28,
+          2119
+        ],
+        "early": [
+          1,
+          41,
+          6,
+          446
+        ],
+        "late": [
+          0,
+          44,
+          14,
+          613
+        ]
+      },
+      "audit": null,
+      "exact_shuffle_draws": 0,
+      "base": 7,
+      "mass": 0.85,
+      "share": 0.4,
+      "reset": "staggered",
+      "index": 8,
+      "true_period": 14,
+      "nominal_correct": true,
+      "local_correct": true,
+      "exact_correct": true,
+      "direct_winner": 7
+    },
+    {
+      "period": 30,
+      "winner": 30,
+      "tail_numerators": [
+        1,
+        1
+      ],
+      "positive_sets": 2,
+      "verdict": "SIGNAL",
+      "losses": [
+        3.6875920468978207,
+        3.8850364215438797,
+        3.6957337679507667
+      ],
+      "worse_than_blind": false,
+      "pair_counts": {
+        "test": [
+          15,
+          84,
+          68,
+          2119
+        ],
+        "early": [
+          4,
+          25,
+          14,
+          446
+        ],
+        "late": [
+          4,
+          30,
+          20,
+          613
+        ]
+      },
+      "audit": null,
+      "exact_shuffle_draws": 331,
+      "base": 3,
+      "mass": 0.85,
+      "share": 0.4,
+      "reset": "aligned",
+      "index": 9,
+      "true_period": 6,
+      "nominal_correct": true,
+      "local_correct": true,
+      "exact_correct": false,
+      "direct_winner": 6
+    },
+    {
+      "period": 30,
+      "winner": 60,
+      "tail_numerators": [
+        1,
+        1
+      ],
+      "positive_sets": 2,
+      "verdict": "UNCLEAR",
+      "losses": [
+        4.503073362043398,
+        4.464282217648785,
+        3.6421032991732734
+      ],
+      "worse_than_blind": true,
+      "pair_counts": {
+        "test": [
+          15,
+          84,
+          105,
+          2119
+        ],
+        "early": [
+          2,
+          25,
+          21,
+          446
+        ],
+        "late": [
+          8,
+          30,
+          27,
+          613
+        ]
+      },
+      "audit": null,
+      "exact_shuffle_draws": 291,
+      "base": 3,
+      "mass": 0.85,
+      "share": 0.4,
+      "reset": "common_shift",
+      "index": 9,
+      "true_period": 6,
+      "nominal_correct": true,
+      "local_correct": false,
+      "exact_correct": false,
+      "direct_winner": 6
+    },
+    {
+      "period": 30,
+      "winner": 30,
+      "tail_numerators": [
+        400,
+        400
+      ],
+      "positive_sets": 0,
+      "verdict": "NOTHING",
+      "losses": [
+        4.072401002725004,
+        4.150240508947527,
+        3.660810967544891
+      ],
+      "worse_than_blind": true,
+      "pair_counts": {
+        "test": [
+          0,
+          84,
+          79,
+          2119
+        ],
+        "early": [
+          0,
+          25,
+          16,
+          446
+        ],
+        "late": [
+          0,
+          30,
+          22,
+          613
+        ]
+      },
+      "audit": null,
+      "exact_shuffle_draws": 317,
+      "base": 3,
+      "mass": 0.85,
+      "share": 0.4,
+      "reset": "staggered",
+      "index": 9,
+      "true_period": 6,
+      "nominal_correct": true,
+      "local_correct": true,
+      "exact_correct": false,
+      "direct_winner": 6
+    },
+    {
+      "period": 40,
+      "winner": 40,
+      "tail_numerators": [
+        5,
+        4
+      ],
+      "positive_sets": 2,
+      "verdict": "SIGNAL",
+      "losses": [
+        3.91090848819974,
+        3.992280493483521,
+        3.9528875606395233
+      ],
+      "worse_than_blind": false,
+      "pair_counts": {
+        "test": [
+          6,
+          85,
+          48,
+          2119
+        ],
+        "early": [
+          2,
+          25,
+          12,
+          446
+        ],
+        "late": [
+          2,
+          18,
+          9,
+          613
+        ]
+      },
+      "audit": null,
+      "exact_shuffle_draws": 10,
+      "base": 5,
+      "mass": 0.85,
+      "share": 0.4,
+      "reset": "aligned",
+      "index": 9,
+      "true_period": 10,
+      "nominal_correct": true,
+      "local_correct": true,
+      "exact_correct": false,
+      "direct_winner": 5
+    },
+    {
+      "period": 40,
+      "winner": 80,
+      "tail_numerators": [
+        1,
+        1
+      ],
+      "positive_sets": 2,
+      "verdict": "UNCLEAR",
+      "losses": [
+        4.515536362651895,
+        4.491809195949802,
+        3.9882719336790373
+      ],
+      "worse_than_blind": true,
+      "pair_counts": {
+        "test": [
+          9,
+          85,
+          51,
+          2119
+        ],
+        "early": [
+          4,
+          25,
+          13,
+          446
+        ],
+        "late": [
+          2,
+          18,
+          8,
+          613
+        ]
+      },
+      "audit": null,
+      "exact_shuffle_draws": 12,
+      "base": 5,
+      "mass": 0.85,
+      "share": 0.4,
+      "reset": "common_shift",
+      "index": 9,
+      "true_period": 10,
+      "nominal_correct": true,
+      "local_correct": false,
+      "exact_correct": false,
+      "direct_winner": 10
+    },
+    {
+      "period": 40,
+      "winner": 40,
+      "tail_numerators": [
+        400,
+        400
+      ],
+      "positive_sets": 0,
+      "verdict": "NOTHING",
+      "losses": [
+        4.2114145664351526,
+        4.259381888318455,
+        3.8997490221327413
+      ],
+      "worse_than_blind": true,
+      "pair_counts": {
+        "test": [
+          0,
+          85,
+          56,
+          2119
+        ],
+        "early": [
+          0,
+          25,
+          15,
+          446
+        ],
+        "late": [
+          0,
+          18,
+          17,
+          613
+        ]
+      },
+      "audit": null,
+      "exact_shuffle_draws": 15,
+      "base": 5,
+      "mass": 0.85,
+      "share": 0.4,
+      "reset": "staggered",
+      "index": 9,
+      "true_period": 10,
+      "nominal_correct": true,
+      "local_correct": true,
+      "exact_correct": false,
+      "direct_winner": 5
+    },
+    {
+      "period": 14,
+      "winner": 14,
+      "tail_numerators": [
+        1,
+        1
+      ],
+      "positive_sets": 2,
+      "verdict": "SIGNAL",
+      "losses": [
+        3.3725547159640583,
+        3.669860864419433,
+        4.300185698435342
+      ],
+      "worse_than_blind": false,
+      "pair_counts": {
+        "test": [
+          20,
+          163,
+          38,
+          2119
+        ],
+        "early": [
+          7,
+          41,
+          12,
+          446
+        ],
+        "late": [
+          7,
+          44,
+          11,
+          613
+        ]
+      },
+      "audit": null,
+      "exact_shuffle_draws": 8,
+      "base": 7,
+      "mass": 0.85,
+      "share": 0.4,
+      "reset": "aligned",
+      "index": 9,
+      "true_period": 14,
+      "nominal_correct": true,
+      "local_correct": true,
+      "exact_correct": true,
+      "direct_winner": 7
+    },
+    {
+      "period": 14,
+      "winner": 28,
+      "tail_numerators": [
+        1,
+        1
+      ],
+      "positive_sets": 2,
+      "verdict": "UNCLEAR",
+      "losses": [
+        4.679067792367753,
+        4.564818621278784,
+        4.344542478440006
+      ],
+      "worse_than_blind": true,
+      "pair_counts": {
+        "test": [
+          19,
+          163,
+          40,
+          2119
+        ],
+        "early": [
+          8,
+          41,
+          11,
+          446
+        ],
+        "late": [
+          2,
+          44,
+          7,
+          613
+        ]
+      },
+      "audit": null,
+      "exact_shuffle_draws": 2,
+      "base": 7,
+      "mass": 0.85,
+      "share": 0.4,
+      "reset": "common_shift",
+      "index": 9,
+      "true_period": 14,
+      "nominal_correct": true,
+      "local_correct": false,
+      "exact_correct": false,
+      "direct_winner": 14
+    },
+    {
+      "period": 14,
+      "winner": 14,
+      "tail_numerators": [
+        318,
+        294
+      ],
+      "positive_sets": 1,
+      "verdict": "NOTHING",
+      "losses": [
+        4.023904851471312,
+        4.131799947782169,
+        4.311772005115308
+      ],
+      "worse_than_blind": false,
+      "pair_counts": {
+        "test": [
+          1,
+          163,
+          37,
+          2119
+        ],
+        "early": [
+          1,
+          41,
+          8,
+          446
+        ],
+        "late": [
+          0,
+          44,
+          6,
+          613
+        ]
+      },
+      "audit": null,
+      "exact_shuffle_draws": 2,
+      "base": 7,
+      "mass": 0.85,
+      "share": 0.4,
+      "reset": "staggered",
+      "index": 9,
+      "true_period": 14,
+      "nominal_correct": true,
+      "local_correct": true,
+      "exact_correct": true,
+      "direct_winner": 14
+    },
+    {
+      "period": 24,
+      "winner": 24,
+      "tail_numerators": [
+        4,
+        6
+      ],
+      "positive_sets": 2,
+      "verdict": "SIGNAL",
+      "losses": [
+        3.729846102242295,
+        4.023264926280354,
+        3.734341115509262
+      ],
+      "worse_than_blind": false,
+      "pair_counts": {
+        "test": [
+          10,
+          91,
+          84,
+          2119
+        ],
+        "early": [
+          2,
+          25,
+          14,
+          446
+        ],
+        "late": [
+          1,
+          23,
+          23,
+          613
+        ]
+      },
+      "audit": null,
+      "exact_shuffle_draws": 247,
+      "base": 3,
+      "mass": 0.85,
+      "share": 0.4,
+      "reset": "aligned",
+      "index": 10,
+      "true_period": 6,
+      "nominal_correct": true,
+      "local_correct": true,
+      "exact_correct": false,
+      "direct_winner": 6
+    },
+    {
+      "period": 24,
+      "winner": 48,
+      "tail_numerators": [
+        1,
+        3
+      ],
+      "positive_sets": 2,
+      "verdict": "UNCLEAR",
+      "losses": [
+        4.581177171197948,
+        4.505749124702763,
+        3.7380399185974738
+      ],
+      "worse_than_blind": true,
+      "pair_counts": {
+        "test": [
+          10,
+          91,
+          80,
+          2119
+        ],
+        "early": [
+          2,
+          25,
+          14,
+          446
+        ],
+        "late": [
+          2,
+          23,
+          24,
+          613
+        ]
+      },
+      "audit": null,
+      "exact_shuffle_draws": 237,
+      "base": 3,
+      "mass": 0.85,
+      "share": 0.4,
+      "reset": "common_shift",
+      "index": 10,
+      "true_period": 6,
+      "nominal_correct": true,
+      "local_correct": false,
+      "exact_correct": false,
+      "direct_winner": 6
+    },
+    {
+      "period": 24,
+      "winner": 24,
+      "tail_numerators": [
+        400,
+        400
+      ],
+      "positive_sets": 0,
+      "verdict": "NOTHING",
+      "losses": [
+        4.083447019931576,
+        4.202896732289125,
+        3.732177451210363
+      ],
+      "worse_than_blind": true,
+      "pair_counts": {
+        "test": [
+          0,
+          91,
+          81,
+          2119
+        ],
+        "early": [
+          0,
+          25,
+          18,
+          446
+        ],
+        "late": [
+          0,
+          23,
+          18,
+          613
+        ]
+      },
+      "audit": null,
+      "exact_shuffle_draws": 215,
+      "base": 3,
+      "mass": 0.85,
+      "share": 0.4,
+      "reset": "staggered",
+      "index": 10,
+      "true_period": 6,
+      "nominal_correct": true,
+      "local_correct": true,
+      "exact_correct": false,
+      "direct_winner": 6
+    },
+    {
+      "period": 10,
+      "winner": 10,
+      "tail_numerators": [
+        1,
+        1
+      ],
+      "positive_sets": 1,
+      "verdict": "UNCLEAR",
+      "losses": [
+        3.264320294961414,
+        3.562078475245506,
+        3.951334045431444
+      ],
+      "worse_than_blind": false,
+      "pair_counts": {
+        "test": [
+          22,
+          213,
+          56,
+          2119
+        ],
+        "early": [
+          1,
+          46,
+          10,
+          446
+        ],
+        "late": [
+          9,
+          61,
+          22,
+          613
+        ]
+      },
+      "audit": null,
+      "exact_shuffle_draws": 17,
+      "base": 5,
+      "mass": 0.85,
+      "share": 0.4,
+      "reset": "aligned",
+      "index": 10,
+      "true_period": 10,
+      "nominal_correct": true,
+      "local_correct": true,
+      "exact_correct": true,
+      "direct_winner": 5
+    },
+    {
+      "period": 10,
+      "winner": 20,
+      "tail_numerators": [
+        1,
+        1
+      ],
+      "positive_sets": 2,
+      "verdict": "UNCLEAR",
+      "losses": [
+        4.708274175027165,
+        4.584709284281374,
+        3.9279807286934503
+      ],
+      "worse_than_blind": true,
+      "pair_counts": {
+        "test": [
+          23,
+          213,
+          56,
+          2119
+        ],
+        "early": [
+          1,
+          46,
+          8,
+          446
+        ],
+        "late": [
+          8,
+          61,
+          20,
+          613
+        ]
+      },
+      "audit": null,
+      "exact_shuffle_draws": 16,
+      "base": 5,
+      "mass": 0.85,
+      "share": 0.4,
+      "reset": "common_shift",
+      "index": 10,
+      "true_period": 10,
+      "nominal_correct": true,
+      "local_correct": false,
+      "exact_correct": false,
+      "direct_winner": 10
+    },
+    {
+      "period": 10,
+      "winner": 10,
+      "tail_numerators": [
+        400,
+        400
+      ],
+      "positive_sets": 0,
+      "verdict": "NOTHING",
+      "losses": [
+        4.029116795989575,
+        4.117641673021945,
+        3.9361497203063585
+      ],
+      "worse_than_blind": true,
+      "pair_counts": {
+        "test": [
+          0,
+          213,
+          56,
+          2119
+        ],
+        "early": [
+          0,
+          46,
+          8,
+          446
+        ],
+        "late": [
+          0,
+          61,
+          20,
+          613
+        ]
+      },
+      "audit": null,
+      "exact_shuffle_draws": 20,
+      "base": 5,
+      "mass": 0.85,
+      "share": 0.4,
+      "reset": "staggered",
+      "index": 10,
+      "true_period": 10,
+      "nominal_correct": true,
+      "local_correct": true,
+      "exact_correct": true,
+      "direct_winner": 10
+    },
+    {
+      "period": 28,
+      "winner": 28,
+      "tail_numerators": [
+        1,
+        1
+      ],
+      "positive_sets": 2,
+      "verdict": "SIGNAL",
+      "losses": [
+        3.6528750462820008,
+        3.9432128118971557,
+        4.123855540325047
+      ],
+      "worse_than_blind": false,
+      "pair_counts": {
+        "test": [
+          19,
+          107,
+          49,
+          2119
+        ],
+        "early": [
+          4,
+          25,
+          16,
+          446
+        ],
+        "late": [
+          9,
+          29,
+          16,
+          613
+        ]
+      },
+      "audit": null,
+      "exact_shuffle_draws": 2,
+      "base": 7,
+      "mass": 0.85,
+      "share": 0.4,
+      "reset": "aligned",
+      "index": 10,
+      "true_period": 14,
+      "nominal_correct": true,
+      "local_correct": true,
+      "exact_correct": false,
+      "direct_winner": 7
+    },
+    {
+      "period": 28,
+      "winner": 56,
+      "tail_numerators": [
+        1,
+        1
+      ],
+      "positive_sets": 2,
+      "verdict": "UNCLEAR",
+      "losses": [
+        4.534879986943989,
+        4.476431939048464,
+        4.183567114374189
+      ],
+      "worse_than_blind": true,
+      "pair_counts": {
+        "test": [
+          15,
+          107,
+          43,
+          2119
+        ],
+        "early": [
+          4,
+          25,
+          14,
+          446
+        ],
+        "late": [
+          4,
+          29,
+          9,
+          613
+        ]
+      },
+      "audit": null,
+      "exact_shuffle_draws": 4,
+      "base": 7,
+      "mass": 0.85,
+      "share": 0.4,
+      "reset": "common_shift",
+      "index": 10,
+      "true_period": 14,
+      "nominal_correct": true,
+      "local_correct": false,
+      "exact_correct": false,
+      "direct_winner": 14
+    },
+    {
+      "period": 28,
+      "winner": 28,
+      "tail_numerators": [
+        400,
+        400
+      ],
+      "positive_sets": 0,
+      "verdict": "NOTHING",
+      "losses": [
+        4.113977871194468,
+        4.216754473604177,
+        4.167910779601713
+      ],
+      "worse_than_blind": false,
+      "pair_counts": {
+        "test": [
+          0,
+          107,
+          37,
+          2119
+        ],
+        "early": [
+          0,
+          25,
+          10,
+          446
+        ],
+        "late": [
+          0,
+          29,
+          7,
+          613
+        ]
+      },
+      "audit": null,
+      "exact_shuffle_draws": 5,
+      "base": 7,
+      "mass": 0.85,
+      "share": 0.4,
+      "reset": "staggered",
+      "index": 10,
+      "true_period": 14,
+      "nominal_correct": true,
+      "local_correct": true,
+      "exact_correct": false,
+      "direct_winner": 7
+    },
+    {
+      "period": 30,
+      "winner": 30,
+      "tail_numerators": [
+        1,
+        5
+      ],
+      "positive_sets": 2,
+      "verdict": "SIGNAL",
+      "losses": [
+        3.8251822573714485,
+        4.033324117045848,
+        3.7746709427620213
+      ],
+      "worse_than_blind": true,
+      "pair_counts": {
+        "test": [
+          9,
+          84,
+          84,
+          2119
+        ],
+        "early": [
+          3,
+          25,
+          16,
+          446
+        ],
+        "late": [
+          3,
+          30,
+          21,
+          613
+        ]
+      },
+      "audit": null,
+      "exact_shuffle_draws": 501,
+      "base": 3,
+      "mass": 0.85,
+      "share": 0.4,
+      "reset": "aligned",
+      "index": 11,
+      "true_period": 6,
+      "nominal_correct": true,
+      "local_correct": true,
+      "exact_correct": false,
+      "direct_winner": 3
+    },
+    {
+      "period": 30,
+      "winner": 60,
+      "tail_numerators": [
+        2,
+        2
+      ],
+      "positive_sets": 2,
+      "verdict": "UNCLEAR",
+      "losses": [
+        4.526518062634426,
+        4.483673035870883,
+        3.7419409560419314
+      ],
+      "worse_than_blind": true,
+      "pair_counts": {
+        "test": [
+          9,
+          84,
+          85,
+          2119
+        ],
+        "early": [
+          3,
+          25,
+          16,
+          446
+        ],
+        "late": [
+          3,
+          30,
+          19,
+          613
+        ]
+      },
+      "audit": null,
+      "exact_shuffle_draws": 481,
+      "base": 3,
+      "mass": 0.85,
+      "share": 0.4,
+      "reset": "common_shift",
+      "index": 11,
+      "true_period": 6,
+      "nominal_correct": true,
+      "local_correct": false,
+      "exact_correct": false,
+      "direct_winner": 6
+    },
+    {
+      "period": 30,
+      "winner": 30,
+      "tail_numerators": [
+        400,
+        400
+      ],
+      "positive_sets": 0,
+      "verdict": "NOTHING",
+      "losses": [
+        4.1610999250293395,
+        4.274252264442962,
+        3.7700879129962854
+      ],
+      "worse_than_blind": true,
+      "pair_counts": {
+        "test": [
+          0,
+          84,
+          71,
+          2119
+        ],
+        "early": [
+          0,
+          25,
+          12,
+          446
+        ],
+        "late": [
+          0,
+          30,
+          17,
+          613
+        ]
+      },
+      "audit": null,
+      "exact_shuffle_draws": 484,
+      "base": 3,
+      "mass": 0.85,
+      "share": 0.4,
+      "reset": "staggered",
+      "index": 11,
+      "true_period": 6,
+      "nominal_correct": true,
+      "local_correct": true,
+      "exact_correct": false,
+      "direct_winner": 6
+    },
+    {
+      "period": 30,
+      "winner": 30,
+      "tail_numerators": [
+        1,
+        1
+      ],
+      "positive_sets": 2,
+      "verdict": "SIGNAL",
+      "losses": [
+        3.6322604918564414,
+        3.8703946527373163,
+        3.940147904739998
+      ],
+      "worse_than_blind": false,
+      "pair_counts": {
+        "test": [
+          9,
+          84,
+          50,
+          2119
+        ],
+        "early": [
+          5,
+          25,
+          14,
+          446
+        ],
+        "late": [
+          1,
+          30,
+          6,
+          613
+        ]
+      },
+      "audit": null,
+      "exact_shuffle_draws": 34,
+      "base": 5,
+      "mass": 0.85,
+      "share": 0.4,
+      "reset": "aligned",
+      "index": 11,
+      "true_period": 10,
+      "nominal_correct": true,
+      "local_correct": true,
+      "exact_correct": false,
+      "direct_winner": 5
+    },
+    {
+      "period": 30,
+      "winner": 60,
+      "tail_numerators": [
+        1,
+        4
+      ],
+      "positive_sets": 2,
+      "verdict": "UNCLEAR",
+      "losses": [
+        4.521632940849989,
+        4.483673035870883,
+        4.011053679307325
+      ],
+      "worse_than_blind": true,
+      "pair_counts": {
+        "test": [
+          9,
+          84,
+          55,
+          2119
+        ],
+        "early": [
+          3,
+          25,
+          11,
+          446
+        ],
+        "late": [
+          3,
+          30,
+          15,
+          613
+        ]
+      },
+      "audit": null,
+      "exact_shuffle_draws": 33,
+      "base": 5,
+      "mass": 0.85,
+      "share": 0.4,
+      "reset": "common_shift",
+      "index": 11,
+      "true_period": 10,
+      "nominal_correct": true,
+      "local_correct": false,
+      "exact_correct": false,
+      "direct_winner": 10
+    },
+    {
+      "period": 30,
+      "winner": 30,
+      "tail_numerators": [
+        400,
+        400
+      ],
+      "positive_sets": 0,
+      "verdict": "NOTHING",
+      "losses": [
+        4.080562434334544,
+        4.155125630731962,
+        3.9008587973370945
+      ],
+      "worse_than_blind": true,
+      "pair_counts": {
+        "test": [
+          0,
+          84,
+          68,
+          2119
+        ],
+        "early": [
+          0,
+          25,
+          17,
+          446
+        ],
+        "late": [
+          0,
+          30,
+          20,
+          613
+        ]
+      },
+      "audit": null,
+      "exact_shuffle_draws": 29,
+      "base": 5,
+      "mass": 0.85,
+      "share": 0.4,
+      "reset": "staggered",
+      "index": 11,
+      "true_period": 10,
+      "nominal_correct": true,
+      "local_correct": true,
+      "exact_correct": false,
+      "direct_winner": 10
+    },
+    {
+      "period": 28,
+      "winner": 28,
+      "tail_numerators": [
+        1,
+        1
+      ],
+      "positive_sets": 2,
+      "verdict": "SIGNAL",
+      "losses": [
+        3.707429028779554,
+        3.94257131172223,
+        4.24095697843162
+      ],
+      "worse_than_blind": false,
+      "pair_counts": {
+        "test": [
+          11,
+          107,
+          40,
+          2119
+        ],
+        "early": [
+          3,
+          25,
+          12,
+          446
+        ],
+        "late": [
+          3,
+          29,
+          9,
+          613
+        ]
+      },
+      "audit": null,
+      "exact_shuffle_draws": 1,
+      "base": 7,
+      "mass": 0.85,
+      "share": 0.4,
+      "reset": "aligned",
+      "index": 11,
+      "true_period": 14,
+      "nominal_correct": true,
+      "local_correct": true,
+      "exact_correct": false,
+      "direct_winner": 7
+    },
+    {
+      "period": 28,
+      "winner": 56,
+      "tail_numerators": [
+        1,
+        1
+      ],
+      "positive_sets": 2,
+      "verdict": "UNCLEAR",
+      "losses": [
+        4.559933499494349,
+        4.498019402533139,
+        4.175371640655669
+      ],
+      "worse_than_blind": true,
+      "pair_counts": {
+        "test": [
+          10,
+          107,
+          37,
+          2119
+        ],
+        "early": [
+          3,
+          25,
+          10,
+          446
+        ],
+        "late": [
+          3,
+          29,
+          11,
+          613
+        ]
+      },
+      "audit": null,
+      "exact_shuffle_draws": 1,
+      "base": 7,
+      "mass": 0.85,
+      "share": 0.4,
+      "reset": "common_shift",
+      "index": 11,
+      "true_period": 14,
+      "nominal_correct": true,
+      "local_correct": false,
+      "exact_correct": false,
+      "direct_winner": 14
+    },
+    {
+      "period": 28,
+      "winner": 28,
+      "tail_numerators": [
+        346,
+        345
+      ],
+      "positive_sets": 0,
+      "verdict": "NOTHING",
+      "losses": [
+        4.057074820331281,
+        4.178464668419262,
+        4.241293071156602
+      ],
+      "worse_than_blind": false,
+      "pair_counts": {
+        "test": [
+          1,
+          107,
+          53,
+          2119
+        ],
+        "early": [
+          0,
+          25,
+          8,
+          446
+        ],
+        "late": [
+          0,
+          29,
+          17,
+          613
+        ]
+      },
+      "audit": null,
+      "exact_shuffle_draws": 1,
+      "base": 7,
+      "mass": 0.85,
+      "share": 0.4,
+      "reset": "staggered",
+      "index": 11,
+      "true_period": 14,
+      "nominal_correct": true,
+      "local_correct": true,
+      "exact_correct": false,
+      "direct_winner": 14
+    },
+    {
+      "period": 30,
+      "winner": 30,
+      "tail_numerators": [
+        1,
+        1
+      ],
+      "positive_sets": 1,
+      "verdict": "UNCLEAR",
+      "losses": [
+        3.7424481214140766,
+        3.90203810107541,
+        3.633052644714466
+      ],
+      "worse_than_blind": true,
+      "pair_counts": {
+        "test": [
+          13,
+          84,
+          106,
+          2119
+        ],
+        "early": [
+          6,
+          25,
+          19,
+          446
+        ],
+        "late": [
+          1,
+          30,
+          27,
+          613
+        ]
+      },
+      "audit": null,
+      "exact_shuffle_draws": 361,
+      "base": 3,
+      "mass": 0.85,
+      "share": 0.4,
+      "reset": "aligned",
+      "index": 12,
+      "true_period": 6,
+      "nominal_correct": true,
+      "local_correct": true,
+      "exact_correct": false,
+      "direct_winner": 3
+    },
+    {
+      "period": 30,
+      "winner": 60,
+      "tail_numerators": [
+        2,
+        5
+      ],
+      "positive_sets": 2,
+      "verdict": "UNCLEAR",
+      "losses": [
+        4.526518062634426,
+        4.508726548421242,
+        3.6017884628672405
+      ],
+      "worse_than_blind": true,
+      "pair_counts": {
+        "test": [
+          9,
+          84,
+          90,
+          2119
+        ],
+        "early": [
+          1,
+          25,
+          14,
+          446
+        ],
+        "late": [
+          4,
+          30,
+          26,
+          613
+        ]
+      },
+      "audit": null,
+      "exact_shuffle_draws": 345,
+      "base": 3,
+      "mass": 0.85,
+      "share": 0.4,
+      "reset": "common_shift",
+      "index": 12,
+      "true_period": 6,
+      "nominal_correct": true,
+      "local_correct": false,
+      "exact_correct": false,
+      "direct_winner": 6
+    },
+    {
+      "period": 30,
+      "winner": 30,
+      "tail_numerators": [
+        400,
+        400
+      ],
+      "positive_sets": 0,
+      "verdict": "NOTHING",
+      "losses": [
+        4.163296570291917,
+        4.21295592305462,
+        3.6249245610571887
+      ],
+      "worse_than_blind": true,
+      "pair_counts": {
+        "test": [
+          0,
+          84,
+          89,
+          2119
+        ],
+        "early": [
+          0,
+          25,
+          14,
+          446
+        ],
+        "late": [
+          0,
+          30,
+          21,
+          613
+        ]
+      },
+      "audit": null,
+      "exact_shuffle_draws": 361,
+      "base": 3,
+      "mass": 0.85,
+      "share": 0.4,
+      "reset": "staggered",
+      "index": 12,
+      "true_period": 6,
+      "nominal_correct": true,
+      "local_correct": true,
+      "exact_correct": false,
+      "direct_winner": 6
+    },
+    {
+      "period": 10,
+      "winner": 10,
+      "tail_numerators": [
+        1,
+        1
+      ],
+      "positive_sets": 2,
+      "verdict": "SIGNAL",
+      "losses": [
+        3.2325599954265423,
+        3.5660126359796904,
+        3.996737058994146
+      ],
+      "worse_than_blind": false,
+      "pair_counts": {
+        "test": [
+          41,
+          213,
+          71,
+          2119
+        ],
+        "early": [
+          14,
+          46,
+          21,
+          446
+        ],
+        "late": [
+          8,
+          61,
+          17,
+          613
+        ]
+      },
+      "audit": null,
+      "exact_shuffle_draws": 15,
+      "base": 5,
+      "mass": 0.85,
+      "share": 0.4,
+      "reset": "aligned",
+      "index": 12,
+      "true_period": 10,
+      "nominal_correct": true,
+      "local_correct": true,
+      "exact_correct": true,
+      "direct_winner": 5
+    },
+    {
+      "period": 10,
+      "winner": 20,
+      "tail_numerators": [
+        1,
+        2
+      ],
+      "positive_sets": 2,
+      "verdict": "UNCLEAR",
+      "losses": [
+        4.776502614546875,
+        4.622999089466289,
+        3.900522963545772
+      ],
+      "worse_than_blind": true,
+      "pair_counts": {
+        "test": [
+          33,
+          213,
+          59,
+          2119
+        ],
+        "early": [
+          8,
+          46,
+          11,
+          446
+        ],
+        "late": [
+          11,
+          61,
+          19,
+          613
+        ]
+      },
+      "audit": null,
+      "exact_shuffle_draws": 15,
+      "base": 5,
+      "mass": 0.85,
+      "share": 0.4,
+      "reset": "common_shift",
+      "index": 12,
+      "true_period": 10,
+      "nominal_correct": true,
+      "local_correct": false,
+      "exact_correct": false,
+      "direct_winner": 10
+    },
+    {
+      "period": 10,
+      "winner": 10,
+      "tail_numerators": [
+        378,
+        362
+      ],
+      "positive_sets": 0,
+      "verdict": "NOTHING",
+      "losses": [
+        3.9034449885890203,
+        4.021973336448718,
+        3.9740034622253635
+      ],
+      "worse_than_blind": false,
+      "pair_counts": {
+        "test": [
+          2,
+          213,
+          72,
+          2119
+        ],
+        "early": [
+          0,
+          46,
+          11,
+          446
+        ],
+        "late": [
+          0,
+          61,
+          24,
+          613
+        ]
+      },
+      "audit": null,
+      "exact_shuffle_draws": 18,
+      "base": 5,
+      "mass": 0.85,
+      "share": 0.4,
+      "reset": "staggered",
+      "index": 12,
+      "true_period": 10,
+      "nominal_correct": true,
+      "local_correct": true,
+      "exact_correct": true,
+      "direct_winner": 10
+    },
+    {
+      "period": 14,
+      "winner": 14,
+      "tail_numerators": [
+        1,
+        1
+      ],
+      "positive_sets": 2,
+      "verdict": "SIGNAL",
+      "losses": [
+        3.5104004042539843,
+        3.7912292327527095,
+        4.2054296830601965
+      ],
+      "worse_than_blind": false,
+      "pair_counts": {
+        "test": [
+          23,
+          163,
+          60,
+          2119
+        ],
+        "early": [
+          5,
+          41,
+          12,
+          446
+        ],
+        "late": [
+          11,
+          44,
+          22,
+          613
+        ]
+      },
+      "audit": null,
+      "exact_shuffle_draws": 0,
+      "base": 7,
+      "mass": 0.85,
+      "share": 0.4,
+      "reset": "aligned",
+      "index": 12,
+      "true_period": 14,
+      "nominal_correct": true,
+      "local_correct": true,
+      "exact_correct": true,
+      "direct_winner": 7
+    },
+    {
+      "period": 14,
+      "winner": 28,
+      "tail_numerators": [
+        3,
+        1
+      ],
+      "positive_sets": 2,
+      "verdict": "UNCLEAR",
+      "losses": [
+        4.631934985073437,
+        4.534879986943989,
+        4.230537572955531
+      ],
+      "worse_than_blind": true,
+      "pair_counts": {
+        "test": [
+          13,
+          163,
+          44,
+          2119
+        ],
+        "early": [
+          4,
+          41,
+          10,
+          446
+        ],
+        "late": [
+          1,
+          44,
+          7,
+          613
+        ]
+      },
+      "audit": null,
+      "exact_shuffle_draws": 0,
+      "base": 7,
+      "mass": 0.85,
+      "share": 0.4,
+      "reset": "common_shift",
+      "index": 12,
+      "true_period": 14,
+      "nominal_correct": true,
+      "local_correct": false,
+      "exact_correct": false,
+      "direct_winner": 14
+    },
+    {
+      "period": 14,
+      "winner": 14,
+      "tail_numerators": [
+        308,
+        280
+      ],
+      "positive_sets": 0,
+      "verdict": "NOTHING",
+      "losses": [
+        3.9919651344390927,
+        4.122956945672769,
+        4.2431123623952764
+      ],
+      "worse_than_blind": false,
+      "pair_counts": {
+        "test": [
+          2,
+          163,
+          45,
+          2119
+        ],
+        "early": [
+          1,
+          41,
+          13,
+          446
+        ],
+        "late": [
+          0,
+          44,
+          10,
+          613
+        ]
+      },
+      "audit": null,
+      "exact_shuffle_draws": 1,
+      "base": 7,
+      "mass": 0.85,
+      "share": 0.4,
+      "reset": "staggered",
+      "index": 12,
+      "true_period": 14,
+      "nominal_correct": true,
+      "local_correct": true,
+      "exact_correct": true,
+      "direct_winner": 14
+    },
+    {
+      "period": 36,
+      "winner": 36,
+      "tail_numerators": [
+        1,
+        1
+      ],
+      "positive_sets": 1,
+      "verdict": "UNCLEAR",
+      "losses": [
+        3.835428820279405,
+        3.977051916892838,
+        3.658243067411581
+      ],
+      "worse_than_blind": true,
+      "pair_counts": {
+        "test": [
+          8,
+          72,
+          72,
+          2119
+        ],
+        "early": [
+          4,
+          25,
+          15,
+          446
+        ],
+        "late": [
+          0,
+          19,
+          18,
+          613
+        ]
+      },
+      "audit": null,
+      "exact_shuffle_draws": 407,
+      "base": 3,
+      "mass": 0.85,
+      "share": 0.4,
+      "reset": "aligned",
+      "index": 13,
+      "true_period": 6,
+      "nominal_correct": true,
+      "local_correct": true,
+      "exact_correct": false,
+      "direct_winner": 3
+    },
+    {
+      "period": 36,
+      "winner": 72,
+      "tail_numerators": [
+        2,
+        1
+      ],
+      "positive_sets": 2,
+      "verdict": "UNCLEAR",
+      "losses": [
+        4.495840010707289,
+        4.465404899618239,
+        3.655015837108514
+      ],
+      "worse_than_blind": true,
+      "pair_counts": {
+        "test": [
+          8,
+          72,
+          75,
+          2119
+        ],
+        "early": [
+          1,
+          25,
+          10,
+          446
+        ],
+        "late": [
+          2,
+          19,
+          22,
+          613
+        ]
+      },
+      "audit": null,
+      "exact_shuffle_draws": 368,
+      "base": 3,
+      "mass": 0.85,
+      "share": 0.4,
+      "reset": "common_shift",
+      "index": 13,
+      "true_period": 6,
+      "nominal_correct": true,
+      "local_correct": false,
+      "exact_correct": false,
+      "direct_winner": 6
+    },
+    {
+      "period": 36,
+      "winner": 36,
+      "tail_numerators": [
+        400,
+        400
+      ],
+      "positive_sets": 0,
+      "verdict": "NOTHING",
+      "losses": [
+        4.153278740389985,
+        4.233755164530717,
+        3.6718978239552698
+      ],
+      "worse_than_blind": true,
+      "pair_counts": {
+        "test": [
+          0,
+          72,
+          95,
+          2119
+        ],
+        "early": [
+          0,
+          25,
+          13,
+          446
+        ],
+        "late": [
+          0,
+          19,
+          34,
+          613
+        ]
+      },
+      "audit": null,
+      "exact_shuffle_draws": 387,
+      "base": 3,
+      "mass": 0.85,
+      "share": 0.4,
+      "reset": "staggered",
+      "index": 13,
+      "true_period": 6,
+      "nominal_correct": true,
+      "local_correct": true,
+      "exact_correct": false,
+      "direct_winner": 6
+    },
+    {
+      "period": 20,
+      "winner": 20,
+      "tail_numerators": [
+        1,
+        1
+      ],
+      "positive_sets": 2,
+      "verdict": "SIGNAL",
+      "losses": [
+        3.568246597379794,
+        3.8398554997892704,
+        3.9230957698495077
+      ],
+      "worse_than_blind": false,
+      "pair_counts": {
+        "test": [
+          22,
+          122,
+          64,
+          2119
+        ],
+        "early": [
+          4,
+          29,
+          14,
+          446
+        ],
+        "late": [
+          6,
+          32,
+          17,
+          613
+        ]
+      },
+      "audit": null,
+      "exact_shuffle_draws": 47,
+      "base": 5,
+      "mass": 0.85,
+      "share": 0.4,
+      "reset": "aligned",
+      "index": 13,
+      "true_period": 10,
+      "nominal_correct": true,
+      "local_correct": true,
+      "exact_correct": false,
+      "direct_winner": 5
+    },
+    {
+      "period": 20,
+      "winner": 40,
+      "tail_numerators": [
+        1,
+        1
+      ],
+      "positive_sets": 2,
+      "verdict": "UNCLEAR",
+      "losses": [
+        4.559655771731014,
+        4.503719142736092,
+        3.8634114174306333
+      ],
+      "worse_than_blind": true,
+      "pair_counts": {
+        "test": [
+          20,
+          122,
+          64,
+          2119
+        ],
+        "early": [
+          4,
+          29,
+          15,
+          446
+        ],
+        "late": [
+          5,
+          32,
+          19,
+          613
+        ]
+      },
+      "audit": null,
+      "exact_shuffle_draws": 49,
+      "base": 5,
+      "mass": 0.85,
+      "share": 0.4,
+      "reset": "common_shift",
+      "index": 13,
+      "true_period": 10,
+      "nominal_correct": true,
+      "local_correct": false,
+      "exact_correct": false,
+      "direct_winner": 10
+    },
+    {
+      "period": 20,
+      "winner": 20,
+      "tail_numerators": [
+        358,
+        334
+      ],
+      "positive_sets": 1,
+      "verdict": "NOTHING",
+      "losses": [
+        4.017328866589131,
+        4.146024272352946,
+        3.8876907538358494
+      ],
+      "worse_than_blind": true,
+      "pair_counts": {
+        "test": [
+          1,
+          122,
+          54,
+          2119
+        ],
+        "early": [
+          0,
+          29,
+          15,
+          446
+        ],
+        "late": [
+          1,
+          32,
+          13,
+          613
+        ]
+      },
+      "audit": null,
+      "exact_shuffle_draws": 51,
+      "base": 5,
+      "mass": 0.85,
+      "share": 0.4,
+      "reset": "staggered",
+      "index": 13,
+      "true_period": 10,
+      "nominal_correct": true,
+      "local_correct": true,
+      "exact_correct": false,
+      "direct_winner": 10
+    },
+    {
+      "period": 28,
+      "winner": 28,
+      "tail_numerators": [
+        1,
+        1
+      ],
+      "positive_sets": 2,
+      "verdict": "SIGNAL",
+      "losses": [
+        3.688968206204337,
+        3.9071060554280748,
+        4.15216753120694
+      ],
+      "worse_than_blind": false,
+      "pair_counts": {
+        "test": [
+          14,
+          107,
+          47,
+          2119
+        ],
+        "early": [
+          2,
+          25,
+          7,
+          446
+        ],
+        "late": [
+          8,
+          29,
+          18,
+          613
+        ]
+      },
+      "audit": null,
+      "exact_shuffle_draws": 0,
+      "base": 7,
+      "mass": 0.85,
+      "share": 0.4,
+      "reset": "aligned",
+      "index": 13,
+      "true_period": 14,
+      "nominal_correct": true,
+      "local_correct": true,
+      "exact_correct": false,
+      "direct_winner": 7
+    },
+    {
+      "period": 28,
+      "winner": 56,
+      "tail_numerators": [
+        1,
+        1
+      ],
+      "positive_sets": 2,
+      "verdict": "UNCLEAR",
+      "losses": [
+        4.548116279578544,
+        4.4813170608328985,
+        4.16170164768853
+      ],
+      "worse_than_blind": true,
+      "pair_counts": {
+        "test": [
+          18,
+          107,
+          42,
+          2119
+        ],
+        "early": [
+          5,
+          25,
+          14,
+          446
+        ],
+        "late": [
+          4,
+          29,
+          11,
+          613
+        ]
+      },
+      "audit": null,
+      "exact_shuffle_draws": 0,
+      "base": 7,
+      "mass": 0.85,
+      "share": 0.4,
+      "reset": "common_shift",
+      "index": 13,
+      "true_period": 14,
+      "nominal_correct": true,
+      "local_correct": false,
+      "exact_correct": false,
+      "direct_winner": 14
+    },
+    {
+      "period": 28,
+      "winner": 28,
+      "tail_numerators": [
+        400,
+        400
+      ],
+      "positive_sets": 0,
+      "verdict": "NOTHING",
+      "losses": [
+        4.125795091110271,
+        4.1910594608788925,
+        4.222084246370767
+      ],
+      "worse_than_blind": false,
+      "pair_counts": {
+        "test": [
+          0,
+          107,
+          42,
+          2119
+        ],
+        "early": [
+          0,
+          25,
+          11,
+          446
+        ],
+        "late": [
+          0,
+          29,
+          13,
+          613
+        ]
+      },
+      "audit": null,
+      "exact_shuffle_draws": 0,
+      "base": 7,
+      "mass": 0.85,
+      "share": 0.4,
+      "reset": "staggered",
+      "index": 13,
+      "true_period": 14,
+      "nominal_correct": true,
+      "local_correct": true,
+      "exact_correct": false,
+      "direct_winner": 7
+    },
+    {
+      "period": 36,
+      "winner": 36,
+      "tail_numerators": [
+        1,
+        2
+      ],
+      "positive_sets": 2,
+      "verdict": "SIGNAL",
+      "losses": [
+        3.737149393646778,
+        3.854758571947443,
+        3.654096728989642
+      ],
+      "worse_than_blind": true,
+      "pair_counts": {
+        "test": [
+          9,
+          72,
+          93,
+          2119
+        ],
+        "early": [
+          5,
+          25,
+          26,
+          446
+        ],
+        "late": [
+          1,
+          19,
+          20,
+          613
+        ]
+      },
+      "audit": null,
+      "exact_shuffle_draws": 412,
+      "base": 3,
+      "mass": 0.85,
+      "share": 0.4,
+      "reset": "aligned",
+      "index": 14,
+      "true_period": 6,
+      "nominal_correct": true,
+      "local_correct": true,
+      "exact_correct": false,
+      "direct_winner": 3
+    },
+    {
+      "period": 36,
+      "winner": 72,
+      "tail_numerators": [
+        1,
+        1
+      ],
+      "positive_sets": 2,
+      "verdict": "UNCLEAR",
+      "losses": [
+        4.504191181557409,
+        4.482107241318478,
+        3.689864986865158
+      ],
+      "worse_than_blind": true,
+      "pair_counts": {
+        "test": [
+          11,
+          72,
+          82,
+          2119
+        ],
+        "early": [
+          5,
+          25,
+          22,
+          446
+        ],
+        "late": [
+          2,
+          19,
+          20,
+          613
+        ]
+      },
+      "audit": null,
+      "exact_shuffle_draws": 425,
+      "base": 3,
+      "mass": 0.85,
+      "share": 0.4,
+      "reset": "common_shift",
+      "index": 14,
+      "true_period": 6,
+      "nominal_correct": true,
+      "local_correct": false,
+      "exact_correct": false,
+      "direct_winner": 6
+    },
+    {
+      "period": 36,
+      "winner": 36,
+      "tail_numerators": [
+        372,
+        371
+      ],
+      "positive_sets": 1,
+      "verdict": "NOTHING",
+      "losses": [
+        4.094518452420446,
+        4.159372199423465,
+        3.650746923802415
+      ],
+      "worse_than_blind": true,
+      "pair_counts": {
+        "test": [
+          1,
+          72,
+          95,
+          2119
+        ],
+        "early": [
+          0,
+          25,
+          23,
+          446
+        ],
+        "late": [
+          1,
+          19,
+          23,
+          613
+        ]
+      },
+      "audit": null,
+      "exact_shuffle_draws": 398,
+      "base": 3,
+      "mass": 0.85,
+      "share": 0.4,
+      "reset": "staggered",
+      "index": 14,
+      "true_period": 6,
+      "nominal_correct": true,
+      "local_correct": true,
+      "exact_correct": false,
+      "direct_winner": 6
+    },
+    {
+      "period": 30,
+      "winner": 30,
+      "tail_numerators": [
+        1,
+        1
+      ],
+      "positive_sets": 2,
+      "verdict": "SIGNAL",
+      "losses": [
+        3.749625890505056,
+        3.9571799168762087,
+        4.070121270186955
+      ],
+      "worse_than_blind": false,
+      "pair_counts": {
+        "test": [
+          10,
+          84,
+          37,
+          2119
+        ],
+        "early": [
+          3,
+          25,
+          5,
+          446
+        ],
+        "late": [
+          2,
+          30,
+          16,
+          613
+        ]
+      },
+      "audit": null,
+      "exact_shuffle_draws": 52,
+      "base": 5,
+      "mass": 0.85,
+      "share": 0.4,
+      "reset": "aligned",
+      "index": 14,
+      "true_period": 10,
+      "nominal_correct": true,
+      "local_correct": true,
+      "exact_correct": false,
+      "direct_winner": 5
+    },
+    {
+      "period": 30,
+      "winner": 60,
+      "tail_numerators": [
+        1,
+        1
+      ],
+      "positive_sets": 2,
+      "verdict": "UNCLEAR",
+      "losses": [
+        4.518166891784306,
+        4.475321865020763,
+        4.015844070961859
+      ],
+      "worse_than_blind": true,
+      "pair_counts": {
+        "test": [
+          12,
+          84,
+          46,
+          2119
+        ],
+        "early": [
+          4,
+          25,
+          9,
+          446
+        ],
+        "late": [
+          2,
+          30,
+          14,
+          613
+        ]
+      },
+      "audit": null,
+      "exact_shuffle_draws": 51,
+      "base": 5,
+      "mass": 0.85,
+      "share": 0.4,
+      "reset": "common_shift",
+      "index": 14,
+      "true_period": 10,
+      "nominal_correct": true,
+      "local_correct": false,
+      "exact_correct": false,
+      "direct_winner": 10
+    },
+    {
+      "period": 30,
+      "winner": 30,
+      "tail_numerators": [
+        400,
+        400
+      ],
+      "positive_sets": 0,
+      "verdict": "NOTHING",
+      "losses": [
+        4.173066813860788,
+        4.240206080867557,
+        4.09040061459857
+      ],
+      "worse_than_blind": true,
+      "pair_counts": {
+        "test": [
+          0,
+          84,
+          42,
+          2119
+        ],
+        "early": [
+          0,
+          25,
+          8,
+          446
+        ],
+        "late": [
+          0,
+          30,
+          12,
+          613
+        ]
+      },
+      "audit": null,
+      "exact_shuffle_draws": 49,
+      "base": 5,
+      "mass": 0.85,
+      "share": 0.4,
+      "reset": "staggered",
+      "index": 14,
+      "true_period": 10,
+      "nominal_correct": true,
+      "local_correct": true,
+      "exact_correct": false,
+      "direct_winner": 10
+    },
+    {
+      "period": 14,
+      "winner": 14,
+      "tail_numerators": [
+        1,
+        1
+      ],
+      "positive_sets": 2,
+      "verdict": "SIGNAL",
+      "losses": [
+        3.4173655837010677,
+        3.6757319135697815,
+        4.2849414233053
+      ],
+      "worse_than_blind": false,
+      "pair_counts": {
+        "test": [
+          15,
+          163,
+          27,
+          2119
+        ],
+        "early": [
+          3,
+          41,
+          5,
+          446
+        ],
+        "late": [
+          3,
+          44,
+          5,
+          613
+        ]
+      },
+      "audit": null,
+      "exact_shuffle_draws": 0,
+      "base": 7,
+      "mass": 0.85,
+      "share": 0.4,
+      "reset": "aligned",
+      "index": 14,
+      "true_period": 14,
+      "nominal_correct": true,
+      "local_correct": true,
+      "exact_correct": true,
+      "direct_winner": 7
+    },
+    {
+      "period": 14,
+      "winner": 28,
+      "tail_numerators": [
+        1,
+        1
+      ],
+      "positive_sets": 2,
+      "verdict": "UNCLEAR",
+      "losses": [
+        4.615724474632478,
+        4.5314139378783045,
+        4.3787729548318195
+      ],
+      "worse_than_blind": true,
+      "pair_counts": {
+        "test": [
+          16,
+          163,
+          31,
+          2119
+        ],
+        "early": [
+          3,
+          41,
+          4,
+          446
+        ],
+        "late": [
+          4,
+          44,
+          9,
+          613
+        ]
+      },
+      "audit": null,
+      "exact_shuffle_draws": 2,
+      "base": 7,
+      "mass": 0.85,
+      "share": 0.4,
+      "reset": "common_shift",
+      "index": 14,
+      "true_period": 14,
+      "nominal_correct": true,
+      "local_correct": false,
+      "exact_correct": false,
+      "direct_winner": 14
+    },
+    {
+      "period": 14,
+      "winner": 14,
+      "tail_numerators": [
+        400,
+        400
+      ],
+      "positive_sets": 0,
+      "verdict": "NOTHING",
+      "losses": [
+        3.9807457858960587,
+        4.079154115075236,
+        4.344358707114642
+      ],
+      "worse_than_blind": false,
+      "pair_counts": {
+        "test": [
+          0,
+          163,
+          39,
+          2119
+        ],
+        "early": [
+          0,
+          41,
+          6,
+          446
+        ],
+        "late": [
+          0,
+          44,
+          8,
+          613
+        ]
+      },
+      "audit": null,
+      "exact_shuffle_draws": 0,
+      "base": 7,
+      "mass": 0.85,
+      "share": 0.4,
+      "reset": "staggered",
+      "index": 14,
+      "true_period": 14,
+      "nominal_correct": true,
+      "local_correct": true,
+      "exact_correct": true,
+      "direct_winner": 7
+    },
+    {
+      "period": 36,
+      "winner": 36,
+      "tail_numerators": [
+        31,
+        42
+      ],
+      "positive_sets": 2,
+      "verdict": "NOTHING",
+      "losses": [
+        3.8557468799609738,
+        3.964948955692488,
+        3.6191209753449436
+      ],
+      "worse_than_blind": true,
+      "pair_counts": {
+        "test": [
+          6,
+          72,
+          100,
+          2119
+        ],
+        "early": [
+          1,
+          25,
+          15,
+          446
+        ],
+        "late": [
+          4,
+          19,
+          36,
+          613
+        ]
+      },
+      "audit": null,
+      "exact_shuffle_draws": 213,
+      "base": 3,
+      "mass": 0.85,
+      "share": 0.4,
+      "reset": "aligned",
+      "index": 15,
+      "true_period": 6,
+      "nominal_correct": true,
+      "local_correct": true,
+      "exact_correct": false,
+      "direct_winner": 6
+    },
+    {
+      "period": 36,
+      "winner": 72,
+      "tail_numerators": [
+        3,
+        4
+      ],
+      "positive_sets": 2,
+      "verdict": "UNCLEAR",
+      "losses": [
+        4.529244694107767,
+        4.498809583018718,
+        3.581315351087207
+      ],
+      "worse_than_blind": true,
+      "pair_counts": {
+        "test": [
+          9,
+          72,
+          107,
+          2119
+        ],
+        "early": [
+          2,
+          25,
+          18,
+          446
+        ],
+        "late": [
+          4,
+          19,
+          36,
+          613
+        ]
+      },
+      "audit": null,
+      "exact_shuffle_draws": 200,
+      "base": 3,
+      "mass": 0.85,
+      "share": 0.4,
+      "reset": "common_shift",
+      "index": 15,
+      "true_period": 6,
+      "nominal_correct": true,
+      "local_correct": false,
+      "exact_correct": false,
+      "direct_winner": 6
+    },
+    {
+      "period": 36,
+      "winner": 36,
+      "tail_numerators": [
+        378,
+        361
+      ],
+      "positive_sets": 0,
+      "verdict": "NOTHING",
+      "losses": [
+        4.23835919052558,
+        4.249679933687132,
+        3.6018313999589417
+      ],
+      "worse_than_blind": true,
+      "pair_counts": {
+        "test": [
+          1,
+          72,
+          91,
+          2119
+        ],
+        "early": [
+          0,
+          25,
+          19,
+          446
+        ],
+        "late": [
+          0,
+          19,
+          30,
+          613
+        ]
+      },
+      "audit": null,
+      "exact_shuffle_draws": 193,
+      "base": 3,
+      "mass": 0.85,
+      "share": 0.4,
+      "reset": "staggered",
+      "index": 15,
+      "true_period": 6,
+      "nominal_correct": true,
+      "local_correct": true,
+      "exact_correct": false,
+      "direct_winner": 6
+    },
+    {
+      "period": 40,
+      "winner": 40,
+      "tail_numerators": [
+        17,
+        37
+      ],
+      "positive_sets": 1,
+      "verdict": "NOTHING",
+      "losses": [
+        3.8617151080117478,
+        3.9495973977734495,
+        4.045058428532662
+      ],
+      "worse_than_blind": false,
+      "pair_counts": {
+        "test": [
+          4,
+          85,
+          44,
+          2119
+        ],
+        "early": [
+          1,
+          25,
+          10,
+          446
+        ],
+        "late": [
+          0,
+          18,
+          10,
+          613
+        ]
+      },
+      "audit": null,
+      "exact_shuffle_draws": 12,
+      "base": 5,
+      "mass": 0.85,
+      "share": 0.4,
+      "reset": "aligned",
+      "index": 15,
+      "true_period": 10,
+      "nominal_correct": true,
+      "local_correct": true,
+      "exact_correct": false,
+      "direct_winner": 5
+    },
+    {
+      "period": 40,
+      "winner": 80,
+      "tail_numerators": [
+        22,
+        33
+      ],
+      "positive_sets": 1,
+      "verdict": "NOTHING",
+      "losses": [
+        4.520421484436331,
+        4.491809195949802,
+        4.047434386213212
+      ],
+      "worse_than_blind": true,
+      "pair_counts": {
+        "test": [
+          4,
+          85,
+          45,
+          2119
+        ],
+        "early": [
+          1,
+          25,
+          9,
+          446
+        ],
+        "late": [
+          0,
+          18,
+          11,
+          613
+        ]
+      },
+      "audit": null,
+      "exact_shuffle_draws": 11,
+      "base": 5,
+      "mass": 0.85,
+      "share": 0.4,
+      "reset": "common_shift",
+      "index": 15,
+      "true_period": 10,
+      "nominal_correct": true,
+      "local_correct": false,
+      "exact_correct": false,
+      "direct_winner": 10
+    },
+    {
+      "period": 40,
+      "winner": 40,
+      "tail_numerators": [
+        400,
+        400
+      ],
+      "positive_sets": 0,
+      "verdict": "NOTHING",
+      "losses": [
+        4.157485733378371,
+        4.202970668714548,
+        4.023499191993774
+      ],
+      "worse_than_blind": true,
+      "pair_counts": {
+        "test": [
+          0,
+          85,
+          59,
+          2119
+        ],
+        "early": [
+          0,
+          25,
+          11,
+          446
+        ],
+        "late": [
+          0,
+          18,
+          12,
+          613
+        ]
+      },
+      "audit": null,
+      "exact_shuffle_draws": 8,
+      "base": 5,
+      "mass": 0.85,
+      "share": 0.4,
+      "reset": "staggered",
+      "index": 15,
+      "true_period": 10,
+      "nominal_correct": true,
+      "local_correct": true,
+      "exact_correct": false,
+      "direct_winner": 10
+    },
+    {
+      "period": 28,
+      "winner": 28,
+      "tail_numerators": [
+        1,
+        1
+      ],
+      "positive_sets": 2,
+      "verdict": "SIGNAL",
+      "losses": [
+        3.6992675971700133,
+        3.9726460184259267,
+        4.172458301746339
+      ],
+      "worse_than_blind": false,
+      "pair_counts": {
+        "test": [
+          16,
+          107,
+          31,
+          2119
+        ],
+        "early": [
+          3,
+          25,
+          4,
+          446
+        ],
+        "late": [
+          3,
+          29,
+          10,
+          613
+        ]
+      },
+      "audit": null,
+      "exact_shuffle_draws": 2,
+      "base": 7,
+      "mass": 0.85,
+      "share": 0.4,
+      "reset": "aligned",
+      "index": 15,
+      "true_period": 14,
+      "nominal_correct": true,
+      "local_correct": true,
+      "exact_correct": false,
+      "direct_winner": 7
+    },
+    {
+      "period": 28,
+      "winner": 56,
+      "tail_numerators": [
+        1,
+        1
+      ],
+      "positive_sets": 2,
+      "verdict": "UNCLEAR",
+      "losses": [
+        4.556467450428664,
+        4.498019402533139,
+        4.2045951061864155
+      ],
+      "worse_than_blind": true,
+      "pair_counts": {
+        "test": [
+          21,
+          107,
+          44,
+          2119
+        ],
+        "early": [
+          6,
+          25,
+          11,
+          446
+        ],
+        "late": [
+          7,
+          29,
+          14,
+          613
+        ]
+      },
+      "audit": null,
+      "exact_shuffle_draws": 1,
+      "base": 7,
+      "mass": 0.85,
+      "share": 0.4,
+      "reset": "common_shift",
+      "index": 15,
+      "true_period": 14,
+      "nominal_correct": true,
+      "local_correct": false,
+      "exact_correct": false,
+      "direct_winner": 14
+    },
+    {
+      "period": 28,
+      "winner": 28,
+      "tail_numerators": [
+        400,
+        400
+      ],
+      "positive_sets": 0,
+      "verdict": "NOTHING",
+      "losses": [
+        4.165354300098293,
+        4.250936729548483,
+        4.182651400688336
+      ],
+      "worse_than_blind": false,
+      "pair_counts": {
+        "test": [
+          0,
+          107,
+          32,
+          2119
+        ],
+        "early": [
+          0,
+          25,
+          6,
+          446
+        ],
+        "late": [
+          0,
+          29,
+          7,
+          613
+        ]
+      },
+      "audit": null,
+      "exact_shuffle_draws": 4,
+      "base": 7,
+      "mass": 0.85,
+      "share": 0.4,
+      "reset": "staggered",
+      "index": 15,
+      "true_period": 14,
+      "nominal_correct": true,
+      "local_correct": true,
+      "exact_correct": false,
+      "direct_winner": 14
+    }
+  ]
+}
