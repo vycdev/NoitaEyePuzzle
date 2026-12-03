@@ -1,0 +1,71 @@
+{
+  "missing_stages": [],
+  "result_sizes": {
+    "baseline": 114578,
+    "exact_replay": 6652,
+    "free_slopes": 28646,
+    "free_slopes_more_training": 17094,
+    "query_reveal": 154087,
+    "single_bridge": 103974,
+    "slope_ladder": 124829,
+    "window_ladder": 202829,
+    "wrong_crib": 680330
+  },
+  "total": {
+    "adjacent_equalities": 51,
+    "forecast_fields": 1116,
+    "source_windows": 128,
+    "transitions": 4096
+  },
+  "verified": {
+    "baseline": {
+      "adjacent_equalities": 4,
+      "forecast_fields": 8,
+      "source_windows": 16,
+      "transitions": 512
+    },
+    "free_slopes": {
+      "adjacent_equalities": 1,
+      "forecast_fields": 8,
+      "source_windows": 8,
+      "transitions": 256
+    },
+    "single_bridge": {
+      "adjacent_equalities": 23,
+      "forecast_fields": 32,
+      "source_windows": 32,
+      "transitions": 1024
+    },
+    "slope_ladder": {
+      "adjacent_equalities": 7,
+      "forecast_fields": 96,
+      "source_windows": 16,
+      "transitions": 512
+    },
+    "window_ladder": {
+      "adjacent_equalities": 10,
+      "forecast_fields": 192,
+      "source_windows": 32,
+      "transitions": 1024
+    },
+    "wrong_crib": {
+      "adjacent_equalities": 6,
+      "forecast_fields": 780,
+      "source_windows": 24,
+      "transitions": 768
+    }
+  },
+  "wrong_full_checks": {
+    "counts": {
+      "checked": 105,
+      "different_under_planted_key": 17,
+      "full_extensions": 24,
+      "prefix_only_witnesses": 17
+    },
+    "genuine_wrong_sites": {
+      "0": 12,
+      "1": 2,
+      "2": 3
+    }
+  }
+}
