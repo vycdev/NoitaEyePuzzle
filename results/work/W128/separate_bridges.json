@@ -1,0 +1,1669 @@
+{
+  "audits": {
+    "available_bridges_2": 128,
+    "full_earlier_aliases": 128,
+    "replayed_plant_tokens": 32768,
+    "verified_fits": 2304,
+    "verified_target_predictions": 73728
+  },
+  "counts": {
+    "independent": {
+      "0": {
+        "cut -1 family 1 conflict": 672,
+        "cut -1 family 1 exact": 1375,
+        "cut -1 family 1 uncovered": 1,
+        "cut -1 family 2 conflict": 672,
+        "cut -1 family 2 exact": 1298,
+        "cut -1 family 2 uncovered": 78,
+        "cut -1 refuted": 42,
+        "cut 0 family 1 exact": 2047,
+        "cut 0 family 1 uncovered": 1,
+        "cut 0 family 2 exact": 2007,
+        "cut 0 family 2 uncovered": 41,
+        "cut 1 family 1 conflict": 2048,
+        "cut 1 family 2 conflict": 2048,
+        "cut 1 refuted": 128,
+        "qualified": 42,
+        "true coverage": 128
+      },
+      "1": {
+        "cut -1 family 1 conflict": 2032,
+        "cut -1 family 1 exact": 16,
+        "cut -1 family 2 conflict": 2032,
+        "cut -1 family 2 exact": 15,
+        "cut -1 family 2 uncovered": 1,
+        "cut -1 refuted": 127,
+        "cut 0 family 1 exact": 2047,
+        "cut 0 family 1 uncovered": 1,
+        "cut 0 family 2 exact": 2007,
+        "cut 0 family 2 uncovered": 41,
+        "cut 1 family 1 conflict": 2048,
+        "cut 1 family 2 conflict": 2048,
+        "cut 1 refuted": 128,
+        "qualified": 127,
+        "true coverage": 128
+      },
+      "2": {
+        "cut -1 family 1 conflict": 2048,
+        "cut -1 family 2 conflict": 2048,
+        "cut -1 refuted": 128,
+        "cut 0 family 1 exact": 2047,
+        "cut 0 family 1 uncovered": 1,
+        "cut 0 family 2 exact": 2007,
+        "cut 0 family 2 uncovered": 41,
+        "cut 1 family 1 conflict": 2048,
+        "cut 1 family 2 conflict": 2048,
+        "cut 1 refuted": 128,
+        "qualified": 128,
+        "true coverage": 128
+      }
+    },
+    "seam-compatible": {
+      "0": {
+        "cut -1 family 1 exact": 2047,
+        "cut -1 family 1 uncovered": 1,
+        "cut -1 family 2 exact": 1946,
+        "cut -1 family 2 uncovered": 102,
+        "cut 0 family 1 exact": 2047,
+        "cut 0 family 1 uncovered": 1,
+        "cut 0 family 2 exact": 2007,
+        "cut 0 family 2 uncovered": 41,
+        "cut 1 family 1 conflict": 2048,
+        "cut 1 family 2 conflict": 2048,
+        "cut 1 refuted": 128,
+        "qualified": 0,
+        "true coverage": 128
+      },
+      "1": {
+        "cut -1 family 1 exact": 2047,
+        "cut -1 family 1 uncovered": 1,
+        "cut -1 family 2 exact": 1946,
+        "cut -1 family 2 uncovered": 102,
+        "cut 0 family 1 exact": 2047,
+        "cut 0 family 1 uncovered": 1,
+        "cut 0 family 2 exact": 2007,
+        "cut 0 family 2 uncovered": 41,
+        "cut 1 family 1 conflict": 2048,
+        "cut 1 family 2 conflict": 2048,
+        "cut 1 refuted": 128,
+        "qualified": 0,
+        "true coverage": 128
+      },
+      "2": {
+        "cut -1 family 1 exact": 2047,
+        "cut -1 family 1 uncovered": 1,
+        "cut -1 family 2 exact": 1946,
+        "cut -1 family 2 uncovered": 102,
+        "cut 0 family 1 exact": 2047,
+        "cut 0 family 1 uncovered": 1,
+        "cut 0 family 2 exact": 2007,
+        "cut 0 family 2 uncovered": 41,
+        "cut 1 family 1 conflict": 2048,
+        "cut 1 family 2 conflict": 2048,
+        "cut 1 refuted": 128,
+        "qualified": 0,
+        "true coverage": 128
+      }
+    }
+  },
+  "finished_utc": "2026-12-03T16:17:48Z",
+  "first_qualified_rung": 1,
+  "followup": "D",
+  "physical_conflict_examples": {
+    "independent rung 0 cut -1": [
+      1282002,
+      [
+        1,
+        "glyph",
+        [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          6,
+          "N",
+          74,
+          9153
+        ],
+        [
+          [
+            0,
+            7,
+            1,
+            0
+          ],
+          7,
+          "E",
+          74,
+          2929
+        ]
+      ]
+    ],
+    "independent rung 0 cut 1": [
+      1282001,
+      [
+        0,
+        "letter",
+        [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          1,
+          "A",
+          28,
+          5111
+        ],
+        [
+          [
+            0,
+            0,
+            0,
+            1
+          ],
+          8,
+          "A",
+          74,
+          11773
+        ]
+      ]
+    ],
+    "independent rung 1 cut -1": [
+      1282001,
+      [
+        1,
+        "letter",
+        [
+          [
+            0,
+            0,
+            0,
+            1
+          ],
+          8,
+          "A",
+          74,
+          11773
+        ],
+        [
+          "bridge-1",
+          8,
+          "A",
+          28,
+          100
+        ]
+      ]
+    ],
+    "independent rung 1 cut 1": [
+      1282001,
+      [
+        0,
+        "letter",
+        [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          1,
+          "A",
+          28,
+          5111
+        ],
+        [
+          [
+            0,
+            0,
+            0,
+            1
+          ],
+          8,
+          "A",
+          74,
+          11773
+        ]
+      ]
+    ],
+    "independent rung 2 cut -1": [
+      1282001,
+      [
+        1,
+        "letter",
+        [
+          [
+            0,
+            0,
+            0,
+            1
+          ],
+          8,
+          "A",
+          74,
+          11773
+        ],
+        [
+          "bridge-1",
+          8,
+          "A",
+          28,
+          100
+        ]
+      ]
+    ],
+    "independent rung 2 cut 1": [
+      1282001,
+      [
+        0,
+        "letter",
+        [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          1,
+          "A",
+          28,
+          5111
+        ],
+        [
+          [
+            0,
+            0,
+            0,
+            1
+          ],
+          8,
+          "A",
+          74,
+          11773
+        ]
+      ]
+    ],
+    "seam-compatible rung 0 cut 1": [
+      1282001,
+      [
+        0,
+        "letter",
+        [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          7,
+          "N",
+          64,
+          5111
+        ],
+        [
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          1,
+          "N",
+          19,
+          9107
+        ]
+      ]
+    ],
+    "seam-compatible rung 1 cut 1": [
+      1282001,
+      [
+        0,
+        "letter",
+        [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          7,
+          "N",
+          64,
+          5111
+        ],
+        [
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          1,
+          "N",
+          19,
+          9107
+        ]
+      ]
+    ],
+    "seam-compatible rung 2 cut 1": [
+      1282001,
+      [
+        0,
+        "letter",
+        [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          7,
+          "N",
+          64,
+          5111
+        ],
+        [
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          1,
+          "N",
+          19,
+          9107
+        ]
+      ]
+    ]
+  },
+  "primary_replay": {},
+  "seconds": 21.972046792,
+  "selections": {
+    "1282001": [
+      [
+        100,
+        "LAULAMAHAN"
+      ],
+      [
+        154,
+        "HEINÄN"
+      ]
+    ],
+    "1282002": [
+      [
+        100,
+        "LAULAMAHAN"
+      ],
+      [
+        154,
+        "HEINÄN"
+      ]
+    ],
+    "1282003": [
+      [
+        100,
+        "LAULAMAHAN"
+      ],
+      [
+        154,
+        "HEINÄN"
+      ]
+    ],
+    "1282004": [
+      [
+        100,
+        "LAULAMAHAN"
+      ],
+      [
+        154,
+        "HEINÄN"
+      ]
+    ],
+    "1282005": [
+      [
+        100,
+        "LAULAMAHAN"
+      ],
+      [
+        154,
+        "HEINÄN"
+      ]
+    ],
+    "1282006": [
+      [
+        100,
+        "LAULAMAHAN"
+      ],
+      [
+        154,
+        "HEINÄN"
+      ]
+    ],
+    "1282007": [
+      [
+        100,
+        "LAULAMAHAN"
+      ],
+      [
+        154,
+        "HEINÄN"
+      ]
+    ],
+    "1282008": [
+      [
+        100,
+        "LAULAMAHAN"
+      ],
+      [
+        154,
+        "HEINÄN"
+      ]
+    ],
+    "1282009": [
+      [
+        100,
+        "LAULAMAHAN"
+      ],
+      [
+        154,
+        "HEINÄN"
+      ]
+    ],
+    "1282010": [
+      [
+        100,
+        "LAULAMAHAN"
+      ],
+      [
+        154,
+        "HEINÄN"
+      ]
+    ],
+    "1282011": [
+      [
+        100,
+        "LAULAMAHAN"
+      ],
+      [
+        154,
+        "HEINÄN"
+      ]
+    ],
+    "1282012": [
+      [
+        100,
+        "LAULAMAHAN"
+      ],
+      [
+        154,
+        "HEINÄN"
+      ]
+    ],
+    "1282013": [
+      [
+        100,
+        "LAULAMAHAN"
+      ],
+      [
+        154,
+        "HEINÄN"
+      ]
+    ],
+    "1282014": [
+      [
+        100,
+        "LAULAMAHAN"
+      ],
+      [
+        154,
+        "HEINÄN"
+      ]
+    ],
+    "1282015": [
+      [
+        100,
+        "LAULAMAHAN"
+      ],
+      [
+        154,
+        "HEINÄN"
+      ]
+    ],
+    "1282016": [
+      [
+        100,
+        "LAULAMAHAN"
+      ],
+      [
+        154,
+        "HEINÄN"
+      ]
+    ],
+    "1282017": [
+      [
+        100,
+        "LAULAMAHAN"
+      ],
+      [
+        154,
+        "HEINÄN"
+      ]
+    ],
+    "1282018": [
+      [
+        100,
+        "LAULAMAHAN"
+      ],
+      [
+        154,
+        "HEINÄN"
+      ]
+    ],
+    "1282019": [
+      [
+        100,
+        "LAULAMAHAN"
+      ],
+      [
+        154,
+        "HEINÄN"
+      ]
+    ],
+    "1282020": [
+      [
+        100,
+        "LAULAMAHAN"
+      ],
+      [
+        154,
+        "HEINÄN"
+      ]
+    ],
+    "1282021": [
+      [
+        100,
+        "LAULAMAHAN"
+      ],
+      [
+        154,
+        "HEINÄN"
+      ]
+    ],
+    "1282022": [
+      [
+        100,
+        "LAULAMAHAN"
+      ],
+      [
+        154,
+        "HEINÄN"
+      ]
+    ],
+    "1282023": [
+      [
+        100,
+        "LAULAMAHAN"
+      ],
+      [
+        154,
+        "HEINÄN"
+      ]
+    ],
+    "1282024": [
+      [
+        100,
+        "LAULAMAHAN"
+      ],
+      [
+        154,
+        "HEINÄN"
+      ]
+    ],
+    "1282025": [
+      [
+        100,
+        "LAULAMAHAN"
+      ],
+      [
+        154,
+        "HEINÄN"
+      ]
+    ],
+    "1282026": [
+      [
+        100,
+        "LAULAMAHAN"
+      ],
+      [
+        154,
+        "HEINÄN"
+      ]
+    ],
+    "1282027": [
+      [
+        100,
+        "LAULAMAHAN"
+      ],
+      [
+        154,
+        "HEINÄN"
+      ]
+    ],
+    "1282028": [
+      [
+        100,
+        "LAULAMAHAN"
+      ],
+      [
+        154,
+        "HEINÄN"
+      ]
+    ],
+    "1282029": [
+      [
+        100,
+        "LAULAMAHAN"
+      ],
+      [
+        154,
+        "HEINÄN"
+      ]
+    ],
+    "1282030": [
+      [
+        100,
+        "LAULAMAHAN"
+      ],
+      [
+        154,
+        "HEINÄN"
+      ]
+    ],
+    "1282031": [
+      [
+        100,
+        "LAULAMAHAN"
+      ],
+      [
+        154,
+        "HEINÄN"
+      ]
+    ],
+    "1282032": [
+      [
+        100,
+        "LAULAMAHAN"
+      ],
+      [
+        154,
+        "HEINÄN"
+      ]
+    ],
+    "1282033": [
+      [
+        100,
+        "LAULAMAHAN"
+      ],
+      [
+        170,
+        "KERÄN"
+      ]
+    ],
+    "1282034": [
+      [
+        100,
+        "LAULAMAHAN"
+      ],
+      [
+        154,
+        "HEINÄN"
+      ]
+    ],
+    "1282035": [
+      [
+        100,
+        "LAULAMAHAN"
+      ],
+      [
+        154,
+        "HEINÄN"
+      ]
+    ],
+    "1282036": [
+      [
+        100,
+        "LAULAMAHAN"
+      ],
+      [
+        154,
+        "HEINÄN"
+      ]
+    ],
+    "1282037": [
+      [
+        100,
+        "LAULAMAHAN"
+      ],
+      [
+        154,
+        "HEINÄN"
+      ]
+    ],
+    "1282038": [
+      [
+        100,
+        "LAULAMAHAN"
+      ],
+      [
+        154,
+        "HEINÄN"
+      ]
+    ],
+    "1282039": [
+      [
+        100,
+        "LAULAMAHAN"
+      ],
+      [
+        154,
+        "HEINÄN"
+      ]
+    ],
+    "1282040": [
+      [
+        100,
+        "LAULAMAHAN"
+      ],
+      [
+        154,
+        "HEINÄN"
+      ]
+    ],
+    "1282041": [
+      [
+        100,
+        "LAULAMAHAN"
+      ],
+      [
+        154,
+        "HEINÄN"
+      ]
+    ],
+    "1282042": [
+      [
+        100,
+        "LAULAMAHAN"
+      ],
+      [
+        154,
+        "HEINÄN"
+      ]
+    ],
+    "1282043": [
+      [
+        100,
+        "LAULAMAHAN"
+      ],
+      [
+        154,
+        "HEINÄN"
+      ]
+    ],
+    "1282044": [
+      [
+        100,
+        "LAULAMAHAN"
+      ],
+      [
+        154,
+        "HEINÄN"
+      ]
+    ],
+    "1282045": [
+      [
+        100,
+        "LAULAMAHAN"
+      ],
+      [
+        154,
+        "HEINÄN"
+      ]
+    ],
+    "1282046": [
+      [
+        100,
+        "LAULAMAHAN"
+      ],
+      [
+        154,
+        "HEINÄN"
+      ]
+    ],
+    "1282047": [
+      [
+        100,
+        "LAULAMAHAN"
+      ],
+      [
+        154,
+        "HEINÄN"
+      ]
+    ],
+    "1282048": [
+      [
+        100,
+        "LAULAMAHAN"
+      ],
+      [
+        154,
+        "HEINÄN"
+      ]
+    ],
+    "1282049": [
+      [
+        100,
+        "LAULAMAHAN"
+      ],
+      [
+        154,
+        "HEINÄN"
+      ]
+    ],
+    "1282050": [
+      [
+        100,
+        "LAULAMAHAN"
+      ],
+      [
+        154,
+        "HEINÄN"
+      ]
+    ],
+    "1282051": [
+      [
+        100,
+        "LAULAMAHAN"
+      ],
+      [
+        154,
+        "HEINÄN"
+      ]
+    ],
+    "1282052": [
+      [
+        100,
+        "LAULAMAHAN"
+      ],
+      [
+        154,
+        "HEINÄN"
+      ]
+    ],
+    "1282053": [
+      [
+        100,
+        "LAULAMAHAN"
+      ],
+      [
+        154,
+        "HEINÄN"
+      ]
+    ],
+    "1282054": [
+      [
+        100,
+        "LAULAMAHAN"
+      ],
+      [
+        154,
+        "HEINÄN"
+      ]
+    ],
+    "1282055": [
+      [
+        100,
+        "LAULAMAHAN"
+      ],
+      [
+        154,
+        "HEINÄN"
+      ]
+    ],
+    "1282056": [
+      [
+        100,
+        "LAULAMAHAN"
+      ],
+      [
+        154,
+        "HEINÄN"
+      ]
+    ],
+    "1282057": [
+      [
+        100,
+        "LAULAMAHAN"
+      ],
+      [
+        154,
+        "HEINÄN"
+      ]
+    ],
+    "1282058": [
+      [
+        100,
+        "LAULAMAHAN"
+      ],
+      [
+        154,
+        "HEINÄN"
+      ]
+    ],
+    "1282059": [
+      [
+        100,
+        "LAULAMAHAN"
+      ],
+      [
+        154,
+        "HEINÄN"
+      ]
+    ],
+    "1282060": [
+      [
+        100,
+        "LAULAMAHAN"
+      ],
+      [
+        154,
+        "HEINÄN"
+      ]
+    ],
+    "1282061": [
+      [
+        100,
+        "LAULAMAHAN"
+      ],
+      [
+        154,
+        "HEINÄN"
+      ]
+    ],
+    "1282062": [
+      [
+        100,
+        "LAULAMAHAN"
+      ],
+      [
+        154,
+        "HEINÄN"
+      ]
+    ],
+    "1282063": [
+      [
+        100,
+        "LAULAMAHAN"
+      ],
+      [
+        154,
+        "HEINÄN"
+      ]
+    ],
+    "1282064": [
+      [
+        100,
+        "LAULAMAHAN"
+      ],
+      [
+        154,
+        "HEINÄN"
+      ]
+    ],
+    "1282065": [
+      [
+        100,
+        "LAULAMAHAN"
+      ],
+      [
+        154,
+        "HEINÄN"
+      ]
+    ],
+    "1282066": [
+      [
+        100,
+        "LAULAMAHAN"
+      ],
+      [
+        154,
+        "HEINÄN"
+      ]
+    ],
+    "1282067": [
+      [
+        100,
+        "LAULAMAHAN"
+      ],
+      [
+        154,
+        "HEINÄN"
+      ]
+    ],
+    "1282068": [
+      [
+        100,
+        "LAULAMAHAN"
+      ],
+      [
+        154,
+        "HEINÄN"
+      ]
+    ],
+    "1282069": [
+      [
+        100,
+        "LAULAMAHAN"
+      ],
+      [
+        154,
+        "HEINÄN"
+      ]
+    ],
+    "1282070": [
+      [
+        100,
+        "LAULAMAHAN"
+      ],
+      [
+        154,
+        "HEINÄN"
+      ]
+    ],
+    "1282071": [
+      [
+        100,
+        "LAULAMAHAN"
+      ],
+      [
+        154,
+        "HEINÄN"
+      ]
+    ],
+    "1282072": [
+      [
+        100,
+        "LAULAMAHAN"
+      ],
+      [
+        154,
+        "HEINÄN"
+      ]
+    ],
+    "1282073": [
+      [
+        100,
+        "LAULAMAHAN"
+      ],
+      [
+        154,
+        "HEINÄN"
+      ]
+    ],
+    "1282074": [
+      [
+        100,
+        "LAULAMAHAN"
+      ],
+      [
+        154,
+        "HEINÄN"
+      ]
+    ],
+    "1282075": [
+      [
+        100,
+        "LAULAMAHAN"
+      ],
+      [
+        154,
+        "HEINÄN"
+      ]
+    ],
+    "1282076": [
+      [
+        100,
+        "LAULAMAHAN"
+      ],
+      [
+        154,
+        "HEINÄN"
+      ]
+    ],
+    "1282077": [
+      [
+        100,
+        "LAULAMAHAN"
+      ],
+      [
+        154,
+        "HEINÄN"
+      ]
+    ],
+    "1282078": [
+      [
+        100,
+        "LAULAMAHAN"
+      ],
+      [
+        154,
+        "HEINÄN"
+      ]
+    ],
+    "1282079": [
+      [
+        100,
+        "LAULAMAHAN"
+      ],
+      [
+        154,
+        "HEINÄN"
+      ]
+    ],
+    "1282080": [
+      [
+        100,
+        "LAULAMAHAN"
+      ],
+      [
+        154,
+        "HEINÄN"
+      ]
+    ],
+    "1282081": [
+      [
+        100,
+        "LAULAMAHAN"
+      ],
+      [
+        154,
+        "HEINÄN"
+      ]
+    ],
+    "1282082": [
+      [
+        100,
+        "LAULAMAHAN"
+      ],
+      [
+        154,
+        "HEINÄN"
+      ]
+    ],
+    "1282083": [
+      [
+        100,
+        "LAULAMAHAN"
+      ],
+      [
+        154,
+        "HEINÄN"
+      ]
+    ],
+    "1282084": [
+      [
+        100,
+        "LAULAMAHAN"
+      ],
+      [
+        154,
+        "HEINÄN"
+      ]
+    ],
+    "1282085": [
+      [
+        100,
+        "LAULAMAHAN"
+      ],
+      [
+        154,
+        "HEINÄN"
+      ]
+    ],
+    "1282086": [
+      [
+        100,
+        "LAULAMAHAN"
+      ],
+      [
+        154,
+        "HEINÄN"
+      ]
+    ],
+    "1282087": [
+      [
+        100,
+        "LAULAMAHAN"
+      ],
+      [
+        154,
+        "HEINÄN"
+      ]
+    ],
+    "1282088": [
+      [
+        100,
+        "LAULAMAHAN"
+      ],
+      [
+        154,
+        "HEINÄN"
+      ]
+    ],
+    "1282089": [
+      [
+        100,
+        "LAULAMAHAN"
+      ],
+      [
+        154,
+        "HEINÄN"
+      ]
+    ],
+    "1282090": [
+      [
+        100,
+        "LAULAMAHAN"
+      ],
+      [
+        154,
+        "HEINÄN"
+      ]
+    ],
+    "1282091": [
+      [
+        100,
+        "LAULAMAHAN"
+      ],
+      [
+        154,
+        "HEINÄN"
+      ]
+    ],
+    "1282092": [
+      [
+        100,
+        "LAULAMAHAN"
+      ],
+      [
+        154,
+        "HEINÄN"
+      ]
+    ],
+    "1282093": [
+      [
+        100,
+        "LAULAMAHAN"
+      ],
+      [
+        154,
+        "HEINÄN"
+      ]
+    ],
+    "1282094": [
+      [
+        100,
+        "LAULAMAHAN"
+      ],
+      [
+        154,
+        "HEINÄN"
+      ]
+    ],
+    "1282095": [
+      [
+        100,
+        "LAULAMAHAN"
+      ],
+      [
+        154,
+        "HEINÄN"
+      ]
+    ],
+    "1282096": [
+      [
+        100,
+        "LAULAMAHAN"
+      ],
+      [
+        154,
+        "HEINÄN"
+      ]
+    ],
+    "1282097": [
+      [
+        100,
+        "LAULAMAHAN"
+      ],
+      [
+        154,
+        "HEINÄN"
+      ]
+    ],
+    "1282098": [
+      [
+        100,
+        "LAULAMAHAN"
+      ],
+      [
+        154,
+        "HEINÄN"
+      ]
+    ],
+    "1282099": [
+      [
+        100,
+        "LAULAMAHAN"
+      ],
+      [
+        154,
+        "HEINÄN"
+      ]
+    ],
+    "1282100": [
+      [
+        100,
+        "LAULAMAHAN"
+      ],
+      [
+        154,
+        "HEINÄN"
+      ]
+    ],
+    "1282101": [
+      [
+        100,
+        "LAULAMAHAN"
+      ],
+      [
+        154,
+        "HEINÄN"
+      ]
+    ],
+    "1282102": [
+      [
+        100,
+        "LAULAMAHAN"
+      ],
+      [
+        154,
+        "HEINÄN"
+      ]
+    ],
+    "1282103": [
+      [
+        100,
+        "LAULAMAHAN"
+      ],
+      [
+        154,
+        "HEINÄN"
+      ]
+    ],
+    "1282104": [
+      [
+        100,
+        "LAULAMAHAN"
+      ],
+      [
+        154,
+        "HEINÄN"
+      ]
+    ],
+    "1282105": [
+      [
+        100,
+        "LAULAMAHAN"
+      ],
+      [
+        154,
+        "HEINÄN"
+      ]
+    ],
+    "1282106": [
+      [
+        100,
+        "LAULAMAHAN"
+      ],
+      [
+        154,
+        "HEINÄN"
+      ]
+    ],
+    "1282107": [
+      [
+        100,
+        "LAULAMAHAN"
+      ],
+      [
+        154,
+        "HEINÄN"
+      ]
+    ],
+    "1282108": [
+      [
+        100,
+        "LAULAMAHAN"
+      ],
+      [
+        154,
+        "HEINÄN"
+      ]
+    ],
+    "1282109": [
+      [
+        100,
+        "LAULAMAHAN"
+      ],
+      [
+        154,
+        "HEINÄN"
+      ]
+    ],
+    "1282110": [
+      [
+        100,
+        "LAULAMAHAN"
+      ],
+      [
+        154,
+        "HEINÄN"
+      ]
+    ],
+    "1282111": [
+      [
+        100,
+        "LAULAMAHAN"
+      ],
+      [
+        154,
+        "HEINÄN"
+      ]
+    ],
+    "1282112": [
+      [
+        100,
+        "LAULAMAHAN"
+      ],
+      [
+        154,
+        "HEINÄN"
+      ]
+    ],
+    "1282113": [
+      [
+        100,
+        "LAULAMAHAN"
+      ],
+      [
+        154,
+        "HEINÄN"
+      ]
+    ],
+    "1282114": [
+      [
+        100,
+        "LAULAMAHAN"
+      ],
+      [
+        154,
+        "HEINÄN"
+      ]
+    ],
+    "1282115": [
+      [
+        100,
+        "LAULAMAHAN"
+      ],
+      [
+        154,
+        "HEINÄN"
+      ]
+    ],
+    "1282116": [
+      [
+        100,
+        "LAULAMAHAN"
+      ],
+      [
+        154,
+        "HEINÄN"
+      ]
+    ],
+    "1282117": [
+      [
+        100,
+        "LAULAMAHAN"
+      ],
+      [
+        154,
+        "HEINÄN"
+      ]
+    ],
+    "1282118": [
+      [
+        100,
+        "LAULAMAHAN"
+      ],
+      [
+        154,
+        "HEINÄN"
+      ]
+    ],
+    "1282119": [
+      [
+        100,
+        "LAULAMAHAN"
+      ],
+      [
+        154,
+        "HEINÄN"
+      ]
+    ],
+    "1282120": [
+      [
+        100,
+        "LAULAMAHAN"
+      ],
+      [
+        154,
+        "HEINÄN"
+      ]
+    ],
+    "1282121": [
+      [
+        100,
+        "LAULAMAHAN"
+      ],
+      [
+        154,
+        "HEINÄN"
+      ]
+    ],
+    "1282122": [
+      [
+        100,
+        "LAULAMAHAN"
+      ],
+      [
+        154,
+        "HEINÄN"
+      ]
+    ],
+    "1282123": [
+      [
+        100,
+        "LAULAMAHAN"
+      ],
+      [
+        154,
+        "HEINÄN"
+      ]
+    ],
+    "1282124": [
+      [
+        100,
+        "LAULAMAHAN"
+      ],
+      [
+        154,
+        "HEINÄN"
+      ]
+    ],
+    "1282125": [
+      [
+        100,
+        "LAULAMAHAN"
+      ],
+      [
+        154,
+        "HEINÄN"
+      ]
+    ],
+    "1282126": [
+      [
+        100,
+        "LAULAMAHAN"
+      ],
+      [
+        154,
+        "HEINÄN"
+      ]
+    ],
+    "1282127": [
+      [
+        100,
+        "LAULAMAHAN"
+      ],
+      [
+        154,
+        "HEINÄN"
+      ]
+    ],
+    "1282128": [
+      [
+        100,
+        "LAULAMAHAN"
+      ],
+      [
+        154,
+        "HEINÄN"
+      ]
+    ]
+  },
+  "started_utc": "2026-12-03T16:17:26Z",
+  "toy_cases": {}
+}

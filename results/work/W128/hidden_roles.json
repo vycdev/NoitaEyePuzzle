@@ -1,0 +1,495 @@
+{
+  "audit": {
+    "candidate_checks": 32245,
+    "distinct_full_completions": 122,
+    "fully_inverted_plant_tokens": 12288,
+    "legal_completion_replays": 11474
+  },
+  "counts": {
+    "0": {
+      "crossed qualifiers": 0,
+      "cut -1 calibration refuted": 0,
+      "cut 0 calibration refuted": 0,
+      "cut 1 calibration refuted": 0,
+      "family 1 crossed inconsistent": 1024,
+      "family 1 hidden-only ambiguous": 310,
+      "family 1 hidden-only cut-unique": 71,
+      "family 1 hidden-only interpretation-unique": 71,
+      "family 1 hidden-only uncovered": 24,
+      "family 1 hidden-only wrong": 690,
+      "family 1 true ambiguous": 310,
+      "family 1 true cut-unique": 71,
+      "family 1 true exact": 690,
+      "family 1 true interpretation-unique": 71,
+      "family 1 true uncovered": 24,
+      "family 2 crossed inconsistent": 1024,
+      "family 2 hidden-only ambiguous": 227,
+      "family 2 hidden-only cut-unique": 66,
+      "family 2 hidden-only interpretation-unique": 66,
+      "family 2 hidden-only uncovered": 27,
+      "family 2 hidden-only wrong": 770,
+      "family 2 true ambiguous": 227,
+      "family 2 true cut-unique": 66,
+      "family 2 true exact": 770,
+      "family 2 true interpretation-unique": 66,
+      "family 2 true uncovered": 27,
+      "true qualifiers": 12
+    },
+    "8": {
+      "crossed qualifiers": 0,
+      "cut -1 calibration refuted": 49,
+      "cut 0 calibration refuted": 0,
+      "cut 1 calibration refuted": 62,
+      "family 1 crossed inconsistent": 1024,
+      "family 1 hidden-only ambiguous": 7,
+      "family 1 hidden-only cut-unique": 924,
+      "family 1 hidden-only interpretation-unique": 924,
+      "family 1 hidden-only uncovered": 7,
+      "family 1 hidden-only wrong": 1010,
+      "family 1 true ambiguous": 7,
+      "family 1 true cut-unique": 924,
+      "family 1 true exact": 1010,
+      "family 1 true interpretation-unique": 924,
+      "family 1 true uncovered": 7,
+      "family 2 crossed inconsistent": 1024,
+      "family 2 hidden-only cut-unique": 929,
+      "family 2 hidden-only interpretation-unique": 929,
+      "family 2 hidden-only uncovered": 6,
+      "family 2 hidden-only wrong": 1018,
+      "family 2 true cut-unique": 929,
+      "family 2 true exact": 1018,
+      "family 2 true interpretation-unique": 929,
+      "family 2 true uncovered": 6,
+      "true qualifiers": 64
+    },
+    "24": {
+      "crossed qualifiers": 0,
+      "cut -1 calibration refuted": 63,
+      "cut 0 calibration refuted": 0,
+      "cut 1 calibration refuted": 64,
+      "family 1 crossed inconsistent": 1024,
+      "family 1 hidden-only ambiguous": 7,
+      "family 1 hidden-only cut-unique": 1002,
+      "family 1 hidden-only interpretation-unique": 1002,
+      "family 1 hidden-only wrong": 1017,
+      "family 1 true ambiguous": 7,
+      "family 1 true cut-unique": 1002,
+      "family 1 true exact": 1017,
+      "family 1 true interpretation-unique": 1002,
+      "family 2 crossed inconsistent": 1024,
+      "family 2 hidden-only cut-unique": 1008,
+      "family 2 hidden-only interpretation-unique": 1008,
+      "family 2 hidden-only wrong": 1024,
+      "family 2 true cut-unique": 1008,
+      "family 2 true exact": 1024,
+      "family 2 true interpretation-unique": 1008,
+      "true qualifiers": 64
+    },
+    "64": {
+      "crossed qualifiers": 0,
+      "cut -1 calibration refuted": 63,
+      "cut 0 calibration refuted": 0,
+      "cut 1 calibration refuted": 64,
+      "family 1 crossed inconsistent": 1024,
+      "family 1 hidden-only ambiguous": 7,
+      "family 1 hidden-only cut-unique": 1002,
+      "family 1 hidden-only interpretation-unique": 1002,
+      "family 1 hidden-only wrong": 1017,
+      "family 1 true ambiguous": 7,
+      "family 1 true cut-unique": 1002,
+      "family 1 true exact": 1017,
+      "family 1 true interpretation-unique": 1002,
+      "family 2 crossed inconsistent": 1024,
+      "family 2 hidden-only cut-unique": 1008,
+      "family 2 hidden-only interpretation-unique": 1008,
+      "family 2 hidden-only wrong": 1024,
+      "family 2 true cut-unique": 1008,
+      "family 2 true exact": 1024,
+      "family 2 true interpretation-unique": 1008,
+      "true qualifiers": 64
+    }
+  },
+  "examples": {
+    "0": {
+      "bases": [
+        "KOKKO",
+        "KULTAIKKUNO"
+      ],
+      "crossed_status": "inconsistent",
+      "crossed_three": [
+        [
+          42,
+          64,
+          42,
+          64,
+          0
+        ],
+        [
+          42,
+          64,
+          42,
+          64,
+          66,
+          73,
+          65
+        ],
+        [
+          42,
+          19,
+          37,
+          37,
+          21,
+          68,
+          42,
+          42,
+          19,
+          70,
+          64,
+          66,
+          73,
+          65
+        ]
+      ],
+      "family": 1,
+      "predicted": [
+        "KULLAIKKUNOSTA",
+        [
+          42,
+          19,
+          37,
+          37,
+          21,
+          68,
+          42,
+          42,
+          19,
+          70,
+          64,
+          66,
+          73,
+          65
+        ]
+      ],
+      "raw_three": [
+        [
+          42,
+          64,
+          42,
+          64,
+          0
+        ],
+        [
+          42,
+          64,
+          42,
+          64,
+          66,
+          73,
+          65
+        ],
+        [
+          42,
+          19,
+          37,
+          37,
+          21,
+          68,
+          42,
+          42,
+          19,
+          70,
+          64,
+          0
+        ]
+      ],
+      "seed": 1284001
+    },
+    "8": {
+      "bases": [
+        "ALKULUOTTEHI",
+        "MIEKKO"
+      ],
+      "crossed_status": "inconsistent",
+      "crossed_three": [
+        [
+          21,
+          37,
+          42,
+          19,
+          37,
+          19,
+          64,
+          51,
+          39,
+          74,
+          68,
+          0
+        ],
+        [
+          21,
+          37,
+          42,
+          19,
+          37,
+          19,
+          64,
+          51,
+          39,
+          74,
+          68,
+          66,
+          66,
+          65
+        ],
+        [
+          78,
+          68,
+          39,
+          42,
+          64,
+          66,
+          66,
+          65
+        ]
+      ],
+      "family": 1,
+      "predicted": [
+        "MIEKOSSA",
+        [
+          78,
+          68,
+          39,
+          42,
+          64,
+          66,
+          66,
+          65
+        ]
+      ],
+      "raw_three": [
+        [
+          21,
+          37,
+          42,
+          19,
+          37,
+          19,
+          64,
+          51,
+          39,
+          74,
+          68,
+          0
+        ],
+        [
+          21,
+          37,
+          42,
+          19,
+          37,
+          19,
+          64,
+          51,
+          39,
+          74,
+          68,
+          66,
+          66,
+          65
+        ],
+        [
+          78,
+          68,
+          39,
+          42,
+          64,
+          0
+        ]
+      ],
+      "seed": 1284001
+    },
+    "24": {
+      "bases": [
+        "KARTANO",
+        "LUMPEHI"
+      ],
+      "crossed_status": "inconsistent",
+      "crossed_three": [
+        [
+          42,
+          21,
+          27,
+          27,
+          21,
+          70,
+          64,
+          0
+        ],
+        [
+          42,
+          21,
+          27,
+          51,
+          21,
+          70,
+          64,
+          65
+        ],
+        [
+          37,
+          19,
+          78,
+          60,
+          39,
+          74,
+          68,
+          65
+        ]
+      ],
+      "family": 1,
+      "predicted": [
+        "LUMPEHIA",
+        [
+          37,
+          19,
+          78,
+          60,
+          39,
+          74,
+          68,
+          65
+        ]
+      ],
+      "raw_three": [
+        [
+          42,
+          21,
+          27,
+          27,
+          21,
+          70,
+          64,
+          0
+        ],
+        [
+          42,
+          21,
+          27,
+          51,
+          21,
+          70,
+          64,
+          65
+        ],
+        [
+          37,
+          19,
+          78,
+          78,
+          39,
+          74,
+          68,
+          0
+        ]
+      ],
+      "seed": 1284001
+    },
+    "64": {
+      "bases": [
+        "KARTANO",
+        "LUMPEHI"
+      ],
+      "crossed_status": "inconsistent",
+      "crossed_three": [
+        [
+          42,
+          21,
+          27,
+          27,
+          21,
+          70,
+          64,
+          0
+        ],
+        [
+          42,
+          21,
+          27,
+          51,
+          21,
+          70,
+          64,
+          65
+        ],
+        [
+          37,
+          19,
+          78,
+          60,
+          39,
+          74,
+          68,
+          65
+        ]
+      ],
+      "family": 1,
+      "predicted": [
+        "LUMPEHIA",
+        [
+          37,
+          19,
+          78,
+          60,
+          39,
+          74,
+          68,
+          65
+        ]
+      ],
+      "raw_three": [
+        [
+          42,
+          21,
+          27,
+          27,
+          21,
+          70,
+          64,
+          0
+        ],
+        [
+          42,
+          21,
+          27,
+          51,
+          21,
+          70,
+          64,
+          65
+        ],
+        [
+          37,
+          19,
+          78,
+          78,
+          39,
+          74,
+          68,
+          0
+        ]
+      ],
+      "seed": 1284001
+    }
+  },
+  "finished_utc": "2026-12-03T16:21:45Z",
+  "first_qualified_rung": 8,
+  "followup": "F",
+  "rungs": [
+    0,
+    8,
+    24,
+    64
+  ],
+  "seconds": 19.956967291,
+  "started_utc": "2026-12-03T16:21:25Z"
+}

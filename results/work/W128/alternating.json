@@ -1,0 +1,486 @@
+{
+  "audit": {
+    "candidate_checks": 27547,
+    "constructive_completions": 15923,
+    "distinct_full_completions": 153,
+    "flat_scalars_with_double": 5520,
+    "legal_completion_replays": 11594,
+    "partial_fit_replays": 34424,
+    "phased_tokens": 8192,
+    "physical_cells": 201915,
+    "two_completions_for_uncovered_row": 6736
+  },
+  "corpus_doubling": {
+    "pooled grids": 189,
+    "pooled grids crossing grades": 186,
+    "pooled grids within-role double": 188,
+    "potential_grade_rows": 38
+  },
+  "counts": {
+    "0": {
+      "crossed qualifiers": 0,
+      "family 1 crossed abstained": 1020,
+      "family 1 crossed has-model": 64,
+      "family 1 crossed wrong": 4,
+      "family 1 flat abstained": 346,
+      "family 1 flat exact": 678,
+      "family 1 flat has-model": 1024,
+      "family 1 phase abstained": 997,
+      "family 1 phase exact": 27,
+      "family 1 phase has-model": 1024,
+      "family 2 crossed abstained": 1020,
+      "family 2 crossed has-model": 53,
+      "family 2 crossed wrong": 4,
+      "family 2 flat abstained": 262,
+      "family 2 flat exact": 762,
+      "family 2 flat has-model": 1024,
+      "family 2 phase abstained": 1003,
+      "family 2 phase exact": 21,
+      "family 2 phase has-model": 1024,
+      "flat qualifiers": 17,
+      "phase qualifiers": 0
+    },
+    "8": {
+      "crossed qualifiers": 0,
+      "family 1 crossed abstained": 1024,
+      "family 1 crossed has-model": 0,
+      "family 1 flat abstained": 25,
+      "family 1 flat exact": 999,
+      "family 1 flat has-model": 1024,
+      "family 1 phase abstained": 547,
+      "family 1 phase exact": 477,
+      "family 1 phase has-model": 1024,
+      "family 2 crossed abstained": 1024,
+      "family 2 crossed has-model": 0,
+      "family 2 flat abstained": 11,
+      "family 2 flat exact": 1013,
+      "family 2 flat has-model": 1024,
+      "family 2 phase abstained": 534,
+      "family 2 phase exact": 490,
+      "family 2 phase has-model": 1024,
+      "flat qualifiers": 64,
+      "phase qualifiers": 6
+    },
+    "24": {
+      "crossed qualifiers": 0,
+      "family 1 crossed abstained": 1024,
+      "family 1 crossed has-model": 0,
+      "family 1 flat abstained": 14,
+      "family 1 flat exact": 1010,
+      "family 1 flat has-model": 1024,
+      "family 1 phase abstained": 180,
+      "family 1 phase exact": 844,
+      "family 1 phase has-model": 1024,
+      "family 2 crossed abstained": 1024,
+      "family 2 crossed has-model": 0,
+      "family 2 flat exact": 1024,
+      "family 2 flat has-model": 1024,
+      "family 2 phase abstained": 150,
+      "family 2 phase exact": 874,
+      "family 2 phase has-model": 1024,
+      "flat qualifiers": 64,
+      "phase qualifiers": 45
+    },
+    "64": {
+      "crossed qualifiers": 0,
+      "family 1 crossed abstained": 1024,
+      "family 1 crossed has-model": 0,
+      "family 1 flat abstained": 14,
+      "family 1 flat exact": 1010,
+      "family 1 flat has-model": 1024,
+      "family 1 phase abstained": 65,
+      "family 1 phase exact": 959,
+      "family 1 phase has-model": 1024,
+      "family 2 crossed abstained": 1024,
+      "family 2 crossed has-model": 0,
+      "family 2 flat exact": 1024,
+      "family 2 flat has-model": 1024,
+      "family 2 phase abstained": 35,
+      "family 2 phase exact": 989,
+      "family 2 phase has-model": 1024,
+      "flat qualifiers": 64,
+      "phase qualifiers": 62
+    }
+  },
+  "examples": {
+    "0": {
+      "family": 1,
+      "phase": [
+        [
+          1,
+          13,
+          51,
+          66,
+          59,
+          58,
+          19,
+          57,
+          35,
+          13,
+          44,
+          70,
+          78
+        ],
+        [
+          1,
+          13,
+          51,
+          66,
+          59,
+          58,
+          19,
+          57,
+          69,
+          13,
+          44,
+          70,
+          71
+        ],
+        [
+          43,
+          13,
+          35,
+          57,
+          52,
+          68,
+          59,
+          32
+        ]
+      ],
+      "phased_interpretations": [
+        [
+          [
+            0,
+            1,
+            [
+              "LAHTIRA",
+              "NT",
+              "NN",
+              "ASI"
+            ],
+            [
+              "KA",
+              "NT",
+              "NN",
+              "OSI"
+            ]
+          ],
+          -1,
+          "KANTOSIA",
+          [
+            43,
+            13,
+            35,
+            66,
+            52,
+            68,
+            59,
+            null
+          ]
+        ],
+        [
+          [
+            0,
+            1,
+            [
+              "LAHTIRA",
+              "NT",
+              "NN",
+              "ASI"
+            ],
+            [
+              "KA",
+              "NT",
+              "NN",
+              "OSI"
+            ]
+          ],
+          0,
+          "KANTOSIA",
+          [
+            43,
+            13,
+            35,
+            66,
+            52,
+            68,
+            59,
+            null
+          ]
+        ]
+      ],
+      "seed": 1285001,
+      "stems": [
+        "LAHTIRANTASI",
+        "KANTOSI"
+      ]
+    },
+    "8": {
+      "family": 1,
+      "phase": [
+        [
+          1,
+          13,
+          51,
+          66,
+          59,
+          58,
+          19,
+          57,
+          35,
+          13,
+          44,
+          70,
+          78
+        ],
+        [
+          1,
+          13,
+          51,
+          66,
+          59,
+          58,
+          19,
+          57,
+          69,
+          13,
+          44,
+          70,
+          71
+        ],
+        [
+          43,
+          13,
+          35,
+          57,
+          52,
+          68,
+          59,
+          32
+        ]
+      ],
+      "phased_interpretations": [
+        [
+          [
+            0,
+            1,
+            [
+              "LAHTIRA",
+              "NT",
+              "NN",
+              "ASI"
+            ],
+            [
+              "KA",
+              "NT",
+              "NN",
+              "OSI"
+            ]
+          ],
+          -1,
+          "KANTOSIA",
+          [
+            43,
+            13,
+            35,
+            66,
+            52,
+            68,
+            59,
+            13
+          ]
+        ],
+        [
+          [
+            0,
+            1,
+            [
+              "LAHTIRA",
+              "NT",
+              "NN",
+              "ASI"
+            ],
+            [
+              "KA",
+              "NT",
+              "NN",
+              "OSI"
+            ]
+          ],
+          0,
+          "KANTOSIA",
+          [
+            43,
+            13,
+            35,
+            66,
+            52,
+            68,
+            59,
+            null
+          ]
+        ]
+      ],
+      "seed": 1285001,
+      "stems": [
+        "LAHTIRANTASI",
+        "KANTOSI"
+      ]
+    },
+    "24": {
+      "family": 1,
+      "phase": [
+        [
+          21,
+          70,
+          59,
+          32,
+          69,
+          36,
+          25
+        ],
+        [
+          21,
+          70,
+          59,
+          32,
+          1,
+          36,
+          50,
+          40,
+          25
+        ],
+        [
+          59,
+          66,
+          7,
+          66,
+          69,
+          22,
+          21,
+          70,
+          25
+        ]
+      ],
+      "phased_interpretations": [
+        [
+          [
+            1,
+            2,
+            [
+              "VII",
+              "LT",
+              "LL",
+              "E"
+            ],
+            [
+              "ITE",
+              "TT",
+              "T",
+              "ÄVI"
+            ]
+          ],
+          0,
+          "ITETÄVISSÄ",
+          [
+            59,
+            66,
+            7,
+            66,
+            3,
+            79,
+            59,
+            40,
+            50,
+            null
+          ]
+        ]
+      ],
+      "seed": 1285001,
+      "stems": [
+        "VIILTE",
+        "ITETTÄVI"
+      ]
+    },
+    "64": {
+      "family": 1,
+      "phase": [
+        [
+          33,
+          68,
+          69,
+          8,
+          60,
+          25
+        ],
+        [
+          33,
+          68,
+          69,
+          7,
+          60,
+          47,
+          40,
+          25
+        ],
+        [
+          2,
+          68,
+          10,
+          35,
+          31,
+          76,
+          32,
+          25
+        ]
+      ],
+      "phased_interpretations": [
+        [
+          [
+            1,
+            2,
+            [
+              "ME",
+              "NT",
+              "NN",
+              "Y"
+            ],
+            [
+              "LEPI",
+              "KK",
+              "K",
+              "Ö"
+            ]
+          ],
+          0,
+          "LEPIKÖSSÄ",
+          [
+            2,
+            68,
+            10,
+            35,
+            31,
+            null,
+            40,
+            47,
+            null
+          ]
+        ]
+      ],
+      "seed": 1285002,
+      "stems": [
+        "MENTY",
+        "LEPIKKÖ"
+      ]
+    }
+  },
+  "finished_utc": "2026-12-03T16:25:09Z",
+  "first_qualified_rung": 64,
+  "followup": "G",
+  "seconds": 33.086774291,
+  "started_utc": "2026-12-03T16:24:36Z",
+  "toy": {
+    "cases": 390625,
+    "legal": 13505
+  }
+}
