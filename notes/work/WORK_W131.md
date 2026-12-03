@@ -1,0 +1,128 @@
+# W131 — Separate repeat-supported and whole-window affine obstructions (Codex worker, GPT-6.2 Sol, 2026-12-03T16:15:08Z–2026-12-03T16:56:17Z UTC)
+
+## Result
+
+All four repeat-supported maps admit a single affine chart, with all four multipliers equal to 1.
+The whole-window maps for 8, 10 and 14 contradict one common chart. Four added singleton arrows suffice for the composition proof.
+Each of the three reached whole-window pairs admits a chart even in the square-multiplier subgroup, so the joint contradiction can coexist with pairwise compatibility.
+The other three whole-window pairs and the matched-null comparison remain unresolved at the CPU cap. This tests the registered copying premise and supplies no plaintext.
+
+## Test as fixed before running
+
+Frozen at 2026-12-03T16:17:21Z, before opening the two derived Eye inputs or generating controls. The exact input allowlist is `data/derived/trigrams.csv` and `data/derived/messages.json`. Use the canonical forward body and W063's zero-based half-open slices, with body index 0 at glyph 66 and derived index 1. Reconstruct from the CSV and independently from the JSON, including re-extraction of the JSON's base-5 triangles with `scripts/corpus.py` and a check of the positional cells. Use only these four registrations and their direction.
+
+| Passage | Source | Target |
+|---:|---|---|
+| 8 | E4[71:97] | W4[74:100] |
+| 10 | E4[60:85] | E5[61:86] |
+| 14 | W4[71:96] | E5[69:94] |
+| 17 | W4[37:62] | E5[36:61] |
+
+Use I2229-1 in CHECK_2229 for the two premises. R retains an arrow type only if that exact source and target recur in its own registered passage. W retains every arrow type. Keep every supporting cell for replay. Check partial bijectivity. W063 already checked a shared fixed singleton and two blocks of 41, with affine actions on the two blocks over F41 as its stronger test. The October 29 passage-group audit and AFFNAME2 checked broader full-window affine obstructions, and AFFINEREP1282 checked repaired copy branches. CHECK_2229 records earlier repeat-only subgroup work and whole-window negatives. This test is the paired R/W comparison for these four exact registrations, on a common chart over F83, including unrestricted affine and verified injectivity.
+
+For each of the six unordered passage pairs, each premise, and all 82² ordered nonzero multiplier pairs in F83, subtract the equation of the first retained arrow from each subsequent arrow of the same map to eliminate its intercept. Set the two smallest occurring labels to 0 and 1. This gauge is without loss under a common affine postcomposition, which preserves both multipliers. With fewer than two occurring labels in tiny controls, add the lowest unused labels to obtain two gauge labels. Use exact modular elimination to derive the affine solution space. Reject if inconsistent or if two chart-coordinate forms coincide. Then search the free parameters by deterministic depth-first assignment using a fixed order of field values. Prune when an inequality becomes fully assigned and false. The cap is 5,000 attempted parameter assignments per surviving multiplier cell per route. Search exhaustion is a rejection, a checked injection is compatibility, and a cap leaves the cell unresolved. Unused labels can receive unused field values arbitrarily.
+
+Independently replay by keeping both intercepts, propagating direct affine equations along a spanning forest, and exactly eliminating the remaining cycle and gauge equations. Require agreement for each algebraic rejection, replay every discovered injection against all corresponding physical cells, and require an independent exhaustion for a branch-exhaustion exclusion. If either route supplies a valid injection it is conclusive. If an exclusion cannot be checked within the caps it remains unresolved. Count the quadratic-residue subgroup inside the same search (both multipliers square), 41² cells per pair and premise. A pair is compatible on a witnessed injection, excluded only when every cell of its family is checked out, and otherwise unknown. A single excluded pair rules out one common chart for all four maps at the same premise. A pairwise witness establishes compatibility of that pair only.
+
+When a pair survives R and is excluded at W within a family, add W-only arrows in increasing first relative aligned offset, breaking ties by passage ID. By monotonicity use binary search for the smallest added prefix with checked exclusion. Verify the last compatible prefix by injection and replay the adjacent excluded prefix with both exact routes. Report a bracket if a cap blocks adjacency. No threshold depends on the Eye results.
+
+Use the exhaustive F5 two-map oracle over all ordered pairs of partial bijections, reducing the first map by simultaneous relabeling and checking all second maps for each representative. Compare multiplier-by-multiplier feasibility with exhaustive bijective charts and known membership in the square subgroup. For F83 controls use eight independently drawn packets each of square-multiplier affine plants (seed 202612031311), unrestricted affine plants (202612031312), and unrestricted-permutation comparisons (202612031313), all with fixed original source supports and occurrence multiplicities. Apply one uniform chart per affine packet, independent maps within it, and retain known multipliers for checking. Run the same pair and evidence menu on each control packet. These comparisons condition on source supports and repeats, with no claim of a sampling model for selected Eye windows.
+
+The primary menu is 12 × 6,724 multiplier cells (80,688), including 12 × 1,681 in the subgroup, and the same menu per control packet. For a descriptive comparison use the number of six pairs with witnessed R compatibility and W exclusion per family, also showing the range allowed by caps. Only a beyond-null result adjusted across both families and the registered pair menu can count as a statistical SIGNAL. The eight permutations give descriptive comparison only (minimum add-one tail 1/9 even before adjustment). A verified R/W difference is a conditional algebraic result. Neither outcome recovers plaintext or enters the recovery gate. The aggregate solve and replay limit is 1,800 CPU seconds, with all caps reported. Use one compute process at a time.
+
+### Follow-up 1 — Preserve shared panel positions in the null
+
+Fixed at 2026-12-03T16:23:49Z, before running this companion. The source-support control does not preserve the 14 physical triangles in which passages 8, 14 and 10 overlap. Use W063's panel-position construction to keep these identities, every within-panel equality pattern, and both endpoints' exact labeled supports at R and W. In each of 63 draws (seed 202612031314), independently permute labels within each panel's strata of membership in those source and target supports. Apply one permutation to each panel throughout its rows, without resampling any draw. Also use eight fresh positive packets on the same position graph (four QR and four unrestricted affine, seed 202612031315). Draw legal maps 8, 14 and 17 and set 10 to the composition of 8 then 14. Use random component-root labels and independently check physical placements, true multipliers and all outputs. Check positivity at the planted slopes and run the complete original menu on each null. This varies cross-panel label identities given the observed within-panel patterns and is a conditional sensitivity test. It does not resample passage selection.
+
+For each family keep the original score, the count among all six pairs of witnessed R compatibility with W exclusion. Use the maximum of the two scores as the sole omnibus tail across the two overlapping families. Calculate the conservative add-one upper tail with the Eye score's lower bound and each null score's upper bound. An upper tail at most .05 qualifies as a structural SIGNAL within this conditional null only. An unresolved comparison stays unknown if the lower and upper tails span .05. No individual pair receives a statistical claim. Reuse the same 5,000-branch cells and shared 1,800 CPU-second ceiling. Report the two score distributions, caps, invariant audits and exact physical witness replays. The original eight nulls and their interpretation stay fixed.
+
+### Follow-up 2 — Join the repeat arrows and localize the added evidence
+
+Fixed at 2026-12-03T16:26:32Z, before running this companion. Test one chart for all four R maps, then R plus each individual W-only arrow across the four maps, with its registered passage and physical occurrence intact. Search the fixed 625 slope tuples from {1, 2, 3, 4, 82}⁴, including the all-translation tuple, with the original elimination, caps and replay. A witnessed tuple establishes joint compatibility. A miss in this restricted slope menu leaves unrestricted feasibility unknown. Include an independent check of the intersection of exact pair slope dispositions wherever needed to exclude an impossible combination. Verify small-menu completeness on F5 by the already fixed pair oracle and explicitly replay each joint witness and its extension to the unused field coordinates. Use the same eight overlap plants as supplied-multiplier four-map positive controls. No new statistical claim follows from this menu.
+
+For the earliest verified R-to-W cut in full AGL, choose the pair with the fewest added arrows, breaking ties by passage IDs. With the R arrows fixed, test each singleton in that prefix by itself and then delete singleton arrows in original order whenever both exact routes still exclude the resulting set. Repeat for the earliest QR cut only if its pair and prefix differ from the selected AGL cut. Show a physical injection for each single deletion from any reported inclusion-minimal retained set. Capped deletion tests leave minimality unknown. If all individual singleton additions to joint R have witnesses, an incompatible two-singleton set certifies that two is the minimum over these four registrations for the relevant family.
+
+Independently seek short algebraic certificates on R, W, the adjacent original prefixes and any reduced core for each selected pair. Use reduced words of at most six arrows in the two maps and their inverses (1,456 formal words per case). A partial word with an impossible affine cycle inventory, or two partial words with the same signed generator counts that agree at one start and disagree at another, certifies exclusion. For two words with different signed counts require two agreements and one disagreement. Rewalk every certificate through the registered positions. A miss in the word menu leaves the exact elimination outcome unchanged. Replay these checks on the two known affine cohorts with full W arrows as positives. The singleton minimization and word audit reuse the cumulative 1,800 CPU-second ceiling.
+
+Four-map implementation control fixed at 2026-12-03T16:27:20Z. On 128 seeded F5 packets (202612031316) with four arbitrary partial bijections, compare all 256 multiplier tuples in each packet with exhaustive charts, in addition to the pair oracle. Use both injective and disproved toy cells.
+
+### Execution corrections before the first Eye classifications
+
+Recorded at 2026-12-03T16:32:49Z. The initial F5 transport hit an EOF-state error at the end of the last case. The corrected transport passed the exhaustive F5 control. The first F83 control batch then reached a legal planted W cell at (61, 61) that capped in both searches. The harness treated that cap as a failed assertion and exited before any Eye classification. The child output was lost with the parent assertion. Count a capped search as unresolved, verify the supplied chart directly at every planted slope, and flag any algebraic exclusion of a planted chart as an implementation error. Save the Eye endpoints and control packets separately. A conservative 720 CPU seconds is reserved against the combined 1,800-second cap for the interrupted invocations. The two evidence levels, menu, positive and null seeds, and decision rules do not change.
+
+The rerun uses the original deterministic coordinate-availability search for up to 100 attempts, then propagates collision inequalities as soon as the last variable in their difference is assigned. Both passes together use at most 5,000 attempted assignments per route and multiplier tuple. In the second pass keep the last free variable unequal to every value that would equate two coordinates, with ascending field values again. This addresses the observed control cap without using any Eye classification. Complete exhaustion in either valid search rules out the cell on that route. Reverify F5 against exhaustive charts and keep both the route status and known planted-slope cap in the receipts.
+
+Budget checkpoint rule fixed at 2026-12-03T16:36:25Z. For the cohort comparisons only, stop a case after a verified QR injection settles existence in both families. The full multiplier menu remains eligible. Record untouched cells separately from global CPU caps, and never stop a case whose remaining cells could change either family decision. Keep full scans on the Eye endpoints and on every reported exclusion. This preserves the comparison statistic and leaves more budget for the panel-matched null. Prioritize the eight unrestricted permutations in the fixed-support controls.
+
+### Follow-up 3 — Independent short-word census on the full comparison
+
+Fixed at 2026-12-03T16:39:23Z. Apply the same length-six walk-proof menu to all six R/W pairs. First enumerate all 6,806 legal single-map affine permutations to check both analytic cycle inventories against list-of-images orbit counts. Then use the registered rows for every walk. For each family and pair with a W certificate and no R certificate, find the earliest registered singleton prefix with a short-word certificate and replay its actual rows. This cutoff is for the proof menu only. An absent certificate proves nothing about embeddability, and these certificates are reported alongside the original multiplier census without replacing its cap counts or the null score. Repeat the walk check on the 16 known affine support-matched packets before interpreting the Eye certificates.
+
+### Follow-up 4 — Try component packing on unresolved whole-window cells
+
+Fixed at 2026-12-03T16:41:28Z. If a W family has no witness and at least one branch-capped multiplier cell, try the first 64 such cells in the original order, sharing work between families. Keep the two map intercepts explicit. Walk each label component from a free root, eliminate the root where a cycle or gauge equation determines it, and solve the remaining two-intercept system. For each surviving intercept choice, represent a component placement by its field-coordinate bitmask. Pack disjoint placements by smallest currently supported component first, extending unconstrained singleton components arbitrarily. Try at most 5,000 branches per multiplier tuple. Verify all charts on the original CSV and JSON rows. Use a witness only to settle compatibility in this follow-up, and leave an unsuccessful attempt unknown for the primary screen. Audit the packing status against all bijective charts on 128 seeded F5 two-map packets (202612031317), including all 16 slope pairs in each, and replay the supplied map that exposed the original cap. Limit this companion to 20 CPU seconds within the cumulative cap. Skip Eye packing if no eligible unknown remains or the shared budget is exhausted.
+
+### Follow-up 5 — Check the joint composition obstruction across evidence levels
+
+Fixed at 2026-12-03T16:46:31Z. W063 identified the 8→14 physical alignment with 10 and a four-step inverse discrepancy under its block model. Test the sharper identity in AGL(1,83). If two distinct starts have the same observed output under 10 as under 8 followed by 14, the two full affine actions agree everywhere. Under that identity, close the three partial maps by inferring the third edge of every triangle from the other two. Contradictory inputs or outputs in one map give an exact joint exclusion. Independently rewalk the two original agreement triangles and compare the documented inverse-14 walk with inverse 14, inverse 14, inverse 8, then 10. Run this conditional certificate at R and W and locate the first chronological singleton prefix under this rule. Greedily drop singleton arrows from this prefix while retaining the proof, and verify that each deletion loses the proof. Minimality applies to this certificate, not to all affine obstructions. Check all eight position-overlap affine plants on the identical three-map rule and replay the proof edges on the independent physical input. No new statistical claim follows from this test.
+
+The independent all-translation replay was specified at 2026-12-03T16:48:24Z. Use shifts (2, 6, 4, 1) in passage order 8, 10, 14, 17. Gauge labels 21 and 25 to 0 and 1, use the forced coordinates from the repeat triangles and choose distinct unused coordinates for the other components. Check all R physical rows and complete the chart with the unused coordinates. This is a fixed witness check within Follow-up 2.
+
+The minimum-size composition test was fixed at 2026-12-03T16:51:54Z. Starting with R's one observed agreement triangle, any closure proof under this rule must add the missing singleton edges of at least one other observed agreement triangle. Enumerate these required sets from W, then all completions of size at most three. Check the four-singleton candidate that uses the agreement at start 40 and the conflict at start 26. If the candidate excludes and all smaller completions pass closure, four is the exact minimum for this proof rule. The search says nothing about a different obstruction using fewer arrows.
+
+## What was run
+
+Python 3 on PATH handled the corpus and receipts. Its environment lacked NumPy, so the exact enumeration used the installed Apple clang C++17 compiler with `-O3` and no external dependencies. The differenced route uses leftmost-pivot modular echelon elimination. The independent route keeps the shifts, substitutes direct and inverse edges along a spanning forest, then uses rightmost-pivot reduced elimination. On a forced merge each route checked the other's conflicting coordinates. Both routes tested injectivity and replayed every found chart on the retained physical cells. [Finite solver](../../scripts/work/W131/solve.cpp) · [Corpus and run driver](../../scripts/work/W131/screen.py)
+
+`python3 -B scripts/work/W131/screen.py main --prior-cpu 720` ran the exhaustive F5 check, the supplied-chart controls and the Eye endpoints. The F5 enumeration covers 36 first-map relabeling orbits and 55,656 representative ordered map pairs, with all 16 slope tuples in each. Orbit weighting covers 2,390,116 ordered partial-map pairs and 38,241,856 multiplier cells. Affine postcomposition normalizes each injective chart without changing its multipliers.
+
+`python3 -B scripts/work/W131/word_sweep.py` and `python3 -B scripts/work/W131/triangle.py` ran the independent short proofs. They used 1.279 and 0.096 CPU seconds, respectively. These short Python checks overlapped the native process within the job's two-process limit and count toward the shared budget. [Short-word script](../../scripts/work/W131/word_sweep.py) · [Composition proof script](../../scripts/work/W131/triangle.py)
+
+## Results
+
+The CSV positions and the JSON's reconstructed physical triangles agree on all 101 aligned cells. The four passages have 23, 24, 24 and 23 distinct arrows, respectively. Seven arrow types occur twice in their own passage (three for 8, one for 10, one for 14 and two for 17). The other 87 arrow types occur once.
+
+### Joint chart under R
+
+A common translation chart exists for **all four R maps**. The common naming sends labels 21, 25, 26, 34, 40, 48, 57, 60, 66, 67 and 81 to 0, 1, 81, 6, 2, 8, 5, 78, 80, 4 and 7, respectively. The four shifts for 8, 10, 14 and 17 are 2, 6, 4 and 1. This checks all 14 physical occurrences and extends injectively to the other 72 labels. The four multipliers are 1, so it is a witness in both affine families. [Full chart and physical replay](../../results/work/W131/joint_repeat_witness.json) · [Replay script](../../scripts/work/W131/joint.py)
+
+### Joint obstruction under W
+
+The three W maps 8, 10 and 14 have an exact composition obstruction. The R arrows already supply the agreement triangle 60→66→25 with 10 sending 60→25. Adding the 49→38→51 triangle and the 10 arrow 49→51 establishes a second agreement. Two distinct agreements force the entire affine map 10 to equal 14 composed after 8. The arrows 8 sending 26→21 and 14 sending 21→73 then force 10 to send 26→73, while its registered arrow sends 26→54.
+
+The first chronological prefix provable by this three-map rule has 58 of the 66 singleton arrows. Deletion reduces it to five singleton arrows, and removing any one loses this proof. The pairwise audit uses a different, two-map endpoint. W063's inverse walks independently disagree at start 22, reaching 73 and 54 under the same affine identity. All eight overlap-preserving affine plants pass the composition check. The length-six two-map word census supplies no certificate in any of the 12 R/W cases. Its independent full-permutation orbit check covers all 6,806 affine maps, and no fully affine positive pair among 96 controls receives a false certificate in its planted family. [Composition receipt](../../results/work/W131/triangle.json) · [Short-word receipt](../../results/work/W131/word_sweep.json)
+
+
+A second certificate uses only four singletons. The R agreement at start 60 and the added agreement at 40 force map 10 to equal 14 after 8. At start 26, the resulting composition sends 26→73 while 10 sends 26→54. There is one non-R agreement requiring two singletons and there are 13 requiring three. The 78 possible smaller completions that could establish a second agreement all lose this composition proof. This gives an exact minimum of four under the specified closure rule. [Four-singleton certificate](../../results/work/W131/triangle.json)
+
+### Pairwise census
+
+Every row has a witnessed R chart in both families by restricting the joint R chart. The numerical census independently completed the first three R pairs and found a witness in all 20,172 of their AGL multiplier cells and all 5,043 of their QR cells. The table gives the outcome and multiplier counts at W. A valid injection settles existence even if some other cells are unresolved.
+
+| Pair | W decision | AGL witness / forced merge / branch cap / unrun | QR witness / forced merge / branch cap / unrun |
+|---|---|---:|---:|
+| 8, 10 | Compatible in both | 1,980 / 438 / 4,306 / 0 | 491 / 68 / 1,122 / 0 |
+| 8, 14 | Compatible in both | 207 / 6,517 / 0 / 0 | 59 / 1,622 / 0 / 0 |
+| 8, 17 | Compatible in both | 4 / 138 / 3,654 / 2,928 | 1 / 2 / 1,063 / 615 |
+| 10, 14 | UNKNOWN | 0 / 0 / 0 / 6,724 | 0 / 0 / 0 / 1,681 |
+| 10, 17 | UNKNOWN | 0 / 0 / 0 / 6,724 | 0 / 0 / 0 / 1,681 |
+| 14, 17 | UNKNOWN | 0 / 0 / 0 / 6,724 | 0 / 0 / 0 / 1,681 |
+
+The selected QR witnesses use multipliers (1, 4), (1, 11) and (36, 1) for the three completed decisions. Each replays all 51 aligned cells of its pair. The two exact elimination routes agreed on every reported forced merge. No pair qualifies for a numerical singleton-prefix cutoff because no W pair was proved excluded. The composition cutoff at 58 is a different, three-map certificate. The registered pair score is bounded by 0 to 3 in each family. [Pair traces and selected charts](../../results/work/W131/main.json)
+
+### Controls and budget
+
+The exhaustive F5 oracle agrees on all 890,496 representative multiplier cells. On the 16 F83 plants with fixed source supports (eight QR and eight unrestricted), the supplied chart replays at all 192 pair-by-premise cases. At the planted slopes both routes found injections in all 96 R cases. At W, at least one route found an injection in 25 cases and both capped in 71. None of the searches rejected a supplied chart. The full eight fixed-support permutation controls have no retained dispositions from the interrupted batch. The panel-stratified 63-draw comparison and the optional joint one-singleton and component-packing searches did not run within the remaining budget. The eight overlap-preserving positive controls did run for the three-map certificate.
+
+The corrected native stage used 1,078.201 CPU seconds and took 1,142.615 wall seconds. Including 720 CPU seconds reserved for the interrupted invocations and the short independent checks, the accounting total was about 1,799.72 CPU seconds. This exhausted the useful solve budget before the nominal hour. No readable output was selected or tested.
+
+## Limits
+
+The joint exclusion holds for one shared F83 naming and the fixed maps on these physical registrations under W. It depends on taking the singletons as genuine transport evidence. The repeat-only witness establishes mathematical compatibility and leaves the copy premise unvalidated. Neither result identifies the cipher or its source text. The four-singleton minimum applies to the composition proof rule. The three unrun W pairs, the pairwise transition score and its comparison with either permutation null remain unresolved.
+
+## Next
+
+- Use fixed-intercept component packing to settle the three unrun W pairs and replay against the planted cases that capped. Allow 45 minutes under a fresh budget.
+- Run the fixed-support and panel-stratified permutation comparisons with the same pair score after the remaining Eye pairs are classified. Allow 45–60 minutes.
+
+WORK_SUMMARY id=W131 verdict=UNCLEAR readable=no gate=none eye_data=yes minutes=41

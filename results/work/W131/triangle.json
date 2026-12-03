@@ -1,0 +1,416 @@
+{
+  "R": {
+    "agreement_triples": [
+      [
+        60,
+        66,
+        25
+      ]
+    ],
+    "status": "identity unproved"
+  },
+  "W": {
+    "agreement_triples": [
+      [
+        18,
+        47,
+        45
+      ],
+      [
+        22,
+        43,
+        23
+      ],
+      [
+        33,
+        77,
+        62
+      ],
+      [
+        40,
+        67,
+        21
+      ],
+      [
+        42,
+        54,
+        20
+      ],
+      [
+        43,
+        34,
+        80
+      ],
+      [
+        49,
+        38,
+        51
+      ],
+      [
+        57,
+        5,
+        6
+      ],
+      [
+        59,
+        23,
+        12
+      ],
+      [
+        60,
+        66,
+        25
+      ],
+      [
+        63,
+        31,
+        76
+      ],
+      [
+        65,
+        11,
+        40
+      ],
+      [
+        67,
+        73,
+        22
+      ],
+      [
+        75,
+        53,
+        42
+      ],
+      [
+        79,
+        63,
+        9
+      ]
+    ],
+    "contradiction": {
+      "implied": [
+        26,
+        73
+      ],
+      "implied_from": [
+        [
+          8,
+          26,
+          21
+        ],
+        [
+          14,
+          21,
+          73
+        ]
+      ],
+      "map": 10,
+      "prior": [
+        26,
+        54
+      ],
+      "prior_proof": [
+        "observed",
+        10,
+        6
+      ]
+    },
+    "inferences": [
+      {
+        "arrow": [
+          77,
+          41
+        ],
+        "implied_from": [
+          [
+            8,
+            77,
+            79
+          ],
+          [
+            14,
+            79,
+            41
+          ]
+        ],
+        "map": 10
+      },
+      {
+        "arrow": [
+          7,
+          10
+        ],
+        "implied_from": [
+          [
+            8,
+            7,
+            6
+          ],
+          [
+            14,
+            6,
+            10
+          ]
+        ],
+        "map": 10
+      },
+      {
+        "arrow": [
+          3,
+          44
+        ],
+        "implied_from": [
+          [
+            8,
+            3,
+            22
+          ],
+          [
+            14,
+            22,
+            44
+          ]
+        ],
+        "map": 10
+      }
+    ],
+    "replayed_inferences": 4,
+    "status": "excluded"
+  },
+  "core_proof": {
+    "agreement_triples": [
+      [
+        49,
+        38,
+        51
+      ],
+      [
+        60,
+        66,
+        25
+      ]
+    ],
+    "contradiction": {
+      "implied": [
+        26,
+        73
+      ],
+      "implied_from": [
+        [
+          8,
+          26,
+          21
+        ],
+        [
+          14,
+          21,
+          73
+        ]
+      ],
+      "map": 10,
+      "prior": [
+        26,
+        54
+      ],
+      "prior_proof": [
+        "observed",
+        10,
+        6
+      ]
+    },
+    "inferences": [],
+    "replayed_inferences": 1,
+    "status": "excluded"
+  },
+  "core_singletons": [
+    [
+      6,
+      10,
+      [
+        26,
+        54
+      ]
+    ],
+    [
+      10,
+      8,
+      [
+        49,
+        38
+      ]
+    ],
+    [
+      13,
+      14,
+      [
+        38,
+        51
+      ]
+    ],
+    [
+      21,
+      10,
+      [
+        49,
+        51
+      ]
+    ],
+    [
+      21,
+      14,
+      [
+        21,
+        73
+      ]
+    ]
+  ],
+  "first_prefix": 58,
+  "historical_walk_replay": {
+    "conflicts": {
+      "22": {
+        "outputs": [
+          73,
+          54
+        ],
+        "walks": [
+          [
+            [
+              14,
+              10,
+              22,
+              73
+            ]
+          ],
+          [
+            [
+              14,
+              10,
+              22,
+              73
+            ],
+            [
+              14,
+              21,
+              73,
+              21
+            ],
+            [
+              8,
+              18,
+              21,
+              26
+            ],
+            [
+              10,
+              6,
+              26,
+              54
+            ]
+          ]
+        ]
+      }
+    },
+    "words": [
+      [
+        -14
+      ],
+      [
+        -14,
+        -14,
+        -8,
+        10
+      ]
+    ]
+  },
+  "minimum_proof": {
+    "certificate": {
+      "agreement_triples": [
+        [
+          40,
+          67,
+          21
+        ],
+        [
+          60,
+          66,
+          25
+        ]
+      ],
+      "contradiction": {
+        "implied": [
+          26,
+          73
+        ],
+        "implied_from": [
+          [
+            8,
+            26,
+            21
+          ],
+          [
+            14,
+            21,
+            73
+          ]
+        ],
+        "map": 10,
+        "prior": [
+          26,
+          54
+        ],
+        "prior_proof": [
+          "observed",
+          10,
+          6
+        ]
+      },
+      "inferences": [],
+      "replayed_inferences": 1,
+      "status": "excluded"
+    },
+    "certificate_arrows": [
+      [
+        6,
+        10,
+        [
+          26,
+          54
+        ]
+      ],
+      [
+        15,
+        14,
+        [
+          67,
+          21
+        ]
+      ],
+      [
+        21,
+        14,
+        [
+          21,
+          73
+        ]
+      ],
+      [
+        23,
+        10,
+        [
+          40,
+          21
+        ]
+      ]
+    ],
+    "minimum_singletons": 4,
+    "required_singletons_per_agreement": {
+      "2": 1,
+      "3": 13
+    },
+    "smaller_completions_checked": 78
+  },
+  "plant_statuses": {
+    "closure consistent": 8
+  },
+  "time_cpu_seconds": 0.10901499999999997
+}
