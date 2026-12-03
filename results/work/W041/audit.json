@@ -1,0 +1,940 @@
+{
+  "source": "data/derived/trigrams.csv",
+  "csv_sha256": "5b29cbef844adecf90b8c77ee9f9a47b125c26d78c91017bce0d432a6d38a466",
+  "panel_lengths": {
+    "E1": 99,
+    "W1": 103,
+    "E2": 118,
+    "W2": 102,
+    "E3": 137,
+    "W3": 124,
+    "E4": 119,
+    "W4": 120,
+    "E5": 114
+  },
+  "coordinates": "zero-based CSV index including marker; occurrence is panel, start, width",
+  "controls": {
+    "plant_signature": "AB.AB",
+    "historical_trials": 13,
+    "corrected_trials": 19,
+    "gains": [
+      [
+        "longer",
+        4,
+        5
+      ],
+      [
+        "terminal",
+        3,
+        5
+      ]
+    ],
+    "wrong_repeat_rejected": true,
+    "same_panel_terminal_recovered": true,
+    "independent_agreement": true
+  },
+  "independent_agreement": true,
+  "menu": {
+    "registry_rows": 18,
+    "distinct_signatures": 12,
+    "registered_occurrences": 29,
+    "historical_legal_trials": 5739,
+    "corrected_legal_trials": 6402
+  },
+  "counts": {
+    "historical_row_hits": 48,
+    "corrected_row_hits": 48,
+    "historical_physical_hits": 30,
+    "corrected_physical_hits": 30,
+    "per_row_gain_union": 0,
+    "net_physical_gains": 0,
+    "net_registered_gains": 0,
+    "net_atlas_new_gains": 0,
+    "net_gain_signatures": 0,
+    "atlas_new_full_bijections_with_two_repeated_labels": 0
+  },
+  "gains_by_signature": {
+    "...............A.B.CB.AC.": [],
+    "..A.....BCD.ED.BE.CA.....": [],
+    ".AB..C...A.DEF.BF.DB.EC.....": [],
+    "....A.....BCD.ED.BE.CA.....": [],
+    ".A...A......B.....C...C..B..": [],
+    "ABC..D...D......E.A...F...FB.EC.F.": [],
+    "..A.....B...B..A..B.......": [],
+    "..A.....A..B....C...C........B...": [],
+    "AB...C...C......D.A...E...EB.D": [],
+    "..A...A......B.....C...C..B.": [],
+    "...AB...C...C......D.A...E...EB.D": [],
+    "..A..BAC........B..DE.F....E.DF.C": []
+  },
+  "gain_records": [],
+  "net_gains": [],
+  "registry": {
+    "P01": {
+      "anchor": [
+        "E1",
+        53,
+        25
+      ],
+      "registered_target": [
+        "E2",
+        65,
+        25
+      ],
+      "signature": "...............A.B.CB.AC.",
+      "historical_legal_trials": 613,
+      "corrected_legal_trials": 767,
+      "historical_hits": [
+        [
+          "E1",
+          53,
+          25
+        ],
+        [
+          "E2",
+          65,
+          25
+        ]
+      ],
+      "corrected_hits": [
+        [
+          "E1",
+          53,
+          25
+        ],
+        [
+          "E2",
+          65,
+          25
+        ]
+      ]
+    },
+    "P02": {
+      "anchor": [
+        "W1",
+        62,
+        25
+      ],
+      "registered_target": [
+        "E2",
+        37,
+        25
+      ],
+      "signature": "..A.....BCD.ED.BE.CA.....",
+      "historical_legal_trials": 562,
+      "corrected_legal_trials": 683,
+      "historical_hits": [
+        [
+          "E2",
+          37,
+          25
+        ],
+        [
+          "E2",
+          72,
+          25
+        ],
+        [
+          "W1",
+          62,
+          25
+        ]
+      ],
+      "corrected_hits": [
+        [
+          "E2",
+          37,
+          25
+        ],
+        [
+          "E2",
+          72,
+          25
+        ],
+        [
+          "W1",
+          62,
+          25
+        ]
+      ]
+    },
+    "P03": {
+      "anchor": [
+        "W1",
+        29,
+        28
+      ],
+      "registered_target": [
+        "E2",
+        34,
+        28
+      ],
+      "signature": ".AB..C...A.DEF.BF.DB.EC.....",
+      "historical_legal_trials": 571,
+      "corrected_legal_trials": 692,
+      "historical_hits": [
+        [
+          "E2",
+          34,
+          28
+        ],
+        [
+          "W1",
+          29,
+          28
+        ]
+      ],
+      "corrected_hits": [
+        [
+          "E2",
+          34,
+          28
+        ],
+        [
+          "W1",
+          29,
+          28
+        ]
+      ]
+    },
+    "P04": {
+      "anchor": [
+        "W1",
+        60,
+        27
+      ],
+      "registered_target": [
+        "E2",
+        70,
+        27
+      ],
+      "signature": "....A.....BCD.ED.BE.CA.....",
+      "historical_legal_trials": 548,
+      "corrected_legal_trials": 669,
+      "historical_hits": [
+        [
+          "E2",
+          70,
+          27
+        ],
+        [
+          "W1",
+          60,
+          27
+        ]
+      ],
+      "corrected_hits": [
+        [
+          "E2",
+          70,
+          27
+        ],
+        [
+          "W1",
+          60,
+          27
+        ]
+      ]
+    },
+    "P05": {
+      "anchor": [
+        "W1",
+        32,
+        25
+      ],
+      "registered_target": [
+        "E2",
+        72,
+        25
+      ],
+      "signature": "..A.....BCD.ED.BE.CA.....",
+      "historical_legal_trials": 592,
+      "corrected_legal_trials": 713,
+      "historical_hits": [
+        [
+          "E2",
+          37,
+          25
+        ],
+        [
+          "E2",
+          72,
+          25
+        ],
+        [
+          "W1",
+          32,
+          25
+        ],
+        [
+          "W1",
+          62,
+          25
+        ]
+      ],
+      "corrected_hits": [
+        [
+          "E2",
+          37,
+          25
+        ],
+        [
+          "E2",
+          72,
+          25
+        ],
+        [
+          "W1",
+          32,
+          25
+        ],
+        [
+          "W1",
+          62,
+          25
+        ]
+      ]
+    },
+    "P06": {
+      "anchor": [
+        "E3",
+        63,
+        28
+      ],
+      "registered_target": [
+        "E4",
+        72,
+        28
+      ],
+      "signature": ".A...A......B.....C...C..B..",
+      "historical_legal_trials": 415,
+      "corrected_legal_trials": 416,
+      "historical_hits": [
+        [
+          "E3",
+          63,
+          28
+        ],
+        [
+          "E4",
+          72,
+          28
+        ],
+        [
+          "E5",
+          73,
+          28
+        ],
+        [
+          "W4",
+          75,
+          28
+        ]
+      ],
+      "corrected_hits": [
+        [
+          "E3",
+          63,
+          28
+        ],
+        [
+          "E4",
+          72,
+          28
+        ],
+        [
+          "E5",
+          73,
+          28
+        ],
+        [
+          "W4",
+          75,
+          28
+        ]
+      ]
+    },
+    "P07": {
+      "anchor": [
+        "E3",
+        63,
+        28
+      ],
+      "registered_target": [
+        "W4",
+        75,
+        28
+      ],
+      "signature": ".A...A......B.....C...C..B..",
+      "historical_legal_trials": 415,
+      "corrected_legal_trials": 416,
+      "historical_hits": [
+        [
+          "E3",
+          63,
+          28
+        ],
+        [
+          "E4",
+          72,
+          28
+        ],
+        [
+          "E5",
+          73,
+          28
+        ],
+        [
+          "W4",
+          75,
+          28
+        ]
+      ],
+      "corrected_hits": [
+        [
+          "E3",
+          63,
+          28
+        ],
+        [
+          "E4",
+          72,
+          28
+        ],
+        [
+          "E5",
+          73,
+          28
+        ],
+        [
+          "W4",
+          75,
+          28
+        ]
+      ]
+    },
+    "P08": {
+      "anchor": [
+        "E3",
+        63,
+        28
+      ],
+      "registered_target": [
+        "E5",
+        73,
+        28
+      ],
+      "signature": ".A...A......B.....C...C..B..",
+      "historical_legal_trials": 415,
+      "corrected_legal_trials": 416,
+      "historical_hits": [
+        [
+          "E3",
+          63,
+          28
+        ],
+        [
+          "E4",
+          72,
+          28
+        ],
+        [
+          "E5",
+          73,
+          28
+        ],
+        [
+          "W4",
+          75,
+          28
+        ]
+      ],
+      "corrected_hits": [
+        [
+          "E3",
+          63,
+          28
+        ],
+        [
+          "E4",
+          72,
+          28
+        ],
+        [
+          "E5",
+          73,
+          28
+        ],
+        [
+          "W4",
+          75,
+          28
+        ]
+      ]
+    },
+    "P09": {
+      "anchor": [
+        "E4",
+        68,
+        34
+      ],
+      "registered_target": [
+        "W4",
+        71,
+        34
+      ],
+      "signature": "ABC..D...D......E.A...F...FB.EC.F.",
+      "historical_legal_trials": 183,
+      "corrected_legal_trials": 186,
+      "historical_hits": [
+        [
+          "E4",
+          68,
+          34
+        ],
+        [
+          "W4",
+          71,
+          34
+        ]
+      ],
+      "corrected_hits": [
+        [
+          "E4",
+          68,
+          34
+        ],
+        [
+          "W4",
+          71,
+          34
+        ]
+      ]
+    },
+    "P10": {
+      "anchor": [
+        "E4",
+        82,
+        26
+      ],
+      "registered_target": [
+        "W4",
+        85,
+        26
+      ],
+      "signature": "..A.....B...B..A..B.......",
+      "historical_legal_trials": 193,
+      "corrected_legal_trials": 196,
+      "historical_hits": [
+        [
+          "E4",
+          82,
+          26
+        ],
+        [
+          "W4",
+          85,
+          26
+        ]
+      ],
+      "corrected_hits": [
+        [
+          "E4",
+          82,
+          26
+        ],
+        [
+          "W4",
+          85,
+          26
+        ]
+      ]
+    },
+    "P11": {
+      "anchor": [
+        "E4",
+        57,
+        33
+      ],
+      "registered_target": [
+        "E5",
+        58,
+        33
+      ],
+      "signature": "..A.....A..B....C...C........B...",
+      "historical_legal_trials": 197,
+      "corrected_legal_trials": 200,
+      "historical_hits": [
+        [
+          "E4",
+          57,
+          33
+        ],
+        [
+          "E5",
+          58,
+          33
+        ]
+      ],
+      "corrected_hits": [
+        [
+          "E4",
+          57,
+          33
+        ],
+        [
+          "E5",
+          58,
+          33
+        ]
+      ]
+    },
+    "P12": {
+      "anchor": [
+        "E4",
+        68,
+        30
+      ],
+      "registered_target": [
+        "E5",
+        69,
+        30
+      ],
+      "signature": "AB...C...C......D.A...E...EB.D",
+      "historical_legal_trials": 195,
+      "corrected_legal_trials": 198,
+      "historical_hits": [
+        [
+          "E4",
+          68,
+          30
+        ],
+        [
+          "E5",
+          69,
+          30
+        ],
+        [
+          "W4",
+          71,
+          30
+        ]
+      ],
+      "corrected_hits": [
+        [
+          "E4",
+          68,
+          30
+        ],
+        [
+          "E5",
+          69,
+          30
+        ],
+        [
+          "W4",
+          71,
+          30
+        ]
+      ]
+    },
+    "P13": {
+      "anchor": [
+        "E4",
+        71,
+        28
+      ],
+      "registered_target": [
+        "E5",
+        72,
+        28
+      ],
+      "signature": "..A...A......B.....C...C..B.",
+      "historical_legal_trials": 198,
+      "corrected_legal_trials": 201,
+      "historical_hits": [
+        [
+          "E4",
+          71,
+          28
+        ],
+        [
+          "E5",
+          72,
+          28
+        ],
+        [
+          "W4",
+          74,
+          28
+        ]
+      ],
+      "corrected_hits": [
+        [
+          "E4",
+          71,
+          28
+        ],
+        [
+          "E5",
+          72,
+          28
+        ],
+        [
+          "W4",
+          74,
+          28
+        ]
+      ]
+    },
+    "P14": {
+      "anchor": [
+        "E4",
+        72,
+        28
+      ],
+      "registered_target": [
+        "E5",
+        73,
+        28
+      ],
+      "signature": ".A...A......B.....C...C..B..",
+      "historical_legal_trials": 197,
+      "corrected_legal_trials": 200,
+      "historical_hits": [
+        [
+          "E4",
+          72,
+          28
+        ],
+        [
+          "E5",
+          73,
+          28
+        ],
+        [
+          "W4",
+          75,
+          28
+        ]
+      ],
+      "corrected_hits": [
+        [
+          "E4",
+          72,
+          28
+        ],
+        [
+          "E5",
+          73,
+          28
+        ],
+        [
+          "W4",
+          75,
+          28
+        ]
+      ]
+    },
+    "P15": {
+      "anchor": [
+        "W4",
+        68,
+        33
+      ],
+      "registered_target": [
+        "E5",
+        66,
+        33
+      ],
+      "signature": "...AB...C...C......D.A...E...EB.D",
+      "historical_legal_trials": 101,
+      "corrected_legal_trials": 102,
+      "historical_hits": [
+        [
+          "E5",
+          66,
+          33
+        ],
+        [
+          "W4",
+          68,
+          33
+        ]
+      ],
+      "corrected_hits": [
+        [
+          "E5",
+          66,
+          33
+        ],
+        [
+          "W4",
+          68,
+          33
+        ]
+      ]
+    },
+    "P16": {
+      "anchor": [
+        "W4",
+        74,
+        28
+      ],
+      "registered_target": [
+        "E5",
+        72,
+        28
+      ],
+      "signature": "..A...A......B.....C...C..B.",
+      "historical_legal_trials": 105,
+      "corrected_legal_trials": 106,
+      "historical_hits": [
+        [
+          "E5",
+          72,
+          28
+        ],
+        [
+          "W4",
+          74,
+          28
+        ]
+      ],
+      "corrected_hits": [
+        [
+          "E5",
+          72,
+          28
+        ],
+        [
+          "W4",
+          74,
+          28
+        ]
+      ]
+    },
+    "P17": {
+      "anchor": [
+        "W4",
+        75,
+        28
+      ],
+      "registered_target": [
+        "E5",
+        73,
+        28
+      ],
+      "signature": ".A...A......B.....C...C..B..",
+      "historical_legal_trials": 104,
+      "corrected_legal_trials": 105,
+      "historical_hits": [
+        [
+          "E5",
+          73,
+          28
+        ],
+        [
+          "W4",
+          75,
+          28
+        ]
+      ],
+      "corrected_hits": [
+        [
+          "E5",
+          73,
+          28
+        ],
+        [
+          "W4",
+          75,
+          28
+        ]
+      ]
+    },
+    "P18": {
+      "anchor": [
+        "W4",
+        34,
+        33
+      ],
+      "registered_target": [
+        "E5",
+        33,
+        33
+      ],
+      "signature": "..A..BAC........B..DE.F....E.DF.C",
+      "historical_legal_trials": 135,
+      "corrected_legal_trials": 136,
+      "historical_hits": [
+        [
+          "E5",
+          33,
+          33
+        ],
+        [
+          "W4",
+          34,
+          33
+        ]
+      ],
+      "corrected_hits": [
+        [
+          "E5",
+          33,
+          33
+        ],
+        [
+          "W4",
+          34,
+          33
+        ]
+      ]
+    }
+  },
+  "null": {
+    "status": "complete",
+    "completed_draws": 199,
+    "seed": 4102159,
+    "shuffle_cap": 1000,
+    "locked_positions": {
+      "E1": 26,
+      "W1": 56,
+      "E2": 61,
+      "W2": 1,
+      "E3": 29,
+      "W3": 1,
+      "E4": 52,
+      "W4": 77,
+      "E5": 69
+    },
+    "total_attempts": {
+      "E1": 580,
+      "W1": 411,
+      "E2": 327,
+      "W2": 628,
+      "E3": 809,
+      "W3": 848,
+      "E4": 440,
+      "W4": 346,
+      "E5": 365
+    },
+    "max_attempts": {
+      "E1": 15,
+      "W1": 7,
+      "E2": 6,
+      "W2": 17,
+      "E3": 18,
+      "W3": 22,
+      "E4": 9,
+      "W4": 8,
+      "E5": 7
+    },
+    "scores": {
+      "0": 199
+    },
+    "at_least_observed": 199,
+    "inclusive_add_one_tail": 1.0
+  }
+}
