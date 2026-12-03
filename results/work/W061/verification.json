@@ -1,0 +1,189 @@
+{
+  "status": "pass",
+  "physical_input_sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08",
+  "eye_receipt_sha256": "9f8d9a437ddd7ce7917c3cbc41e9fc7cad7ecf0b4a3ec05993dc5aa33c1dc042",
+  "physical_triangles_rebuilt": 1036,
+  "body_cells_compared": 1027,
+  "strict_pairs_compared": 3403,
+  "strict_edges": 3088,
+  "coloring_bodies_audited": 9,
+  "clique_edges_verified": 1081,
+  "clique_cutoff_checks": 27025,
+  "pool_lower_bound": 38,
+  "examples": [
+    {
+      "body": "east1",
+      "certificate": {
+        "pair": [
+          0,
+          5
+        ],
+        "body": 0,
+        "left": 51,
+        "right": 64,
+        "partner": 31
+      },
+      "triangles": {
+        "51": {
+          "index": 52,
+          "row_pair": 2,
+          "type": "up",
+          "coordinates": [
+            [
+              4,
+              0
+            ],
+            [
+              4,
+              1
+            ],
+            [
+              5,
+              0
+            ]
+          ],
+          "digits": [
+            0,
+            1,
+            0
+          ],
+          "value": 5
+        },
+        "64": {
+          "index": 65,
+          "row_pair": 2,
+          "type": "down",
+          "coordinates": [
+            [
+              5,
+              20
+            ],
+            [
+              5,
+              19
+            ],
+            [
+              4,
+              20
+            ]
+          ],
+          "digits": [
+            0,
+            1,
+            0
+          ],
+          "value": 5
+        },
+        "31": {
+          "index": 32,
+          "row_pair": 1,
+          "type": "up",
+          "coordinates": [
+            [
+              2,
+              9
+            ],
+            [
+              2,
+              10
+            ],
+            [
+              3,
+              9
+            ]
+          ],
+          "digits": [
+            0,
+            0,
+            0
+          ],
+          "value": 0
+        }
+      }
+    },
+    {
+      "body": "east1",
+      "saved_coloring_conflict": [
+        [
+          [
+            28,
+            33
+          ],
+          [
+            [
+              57,
+              91,
+              28
+            ]
+          ]
+        ],
+        [
+          [
+            33,
+            64
+          ],
+          [
+            [
+              57,
+              91,
+              64
+            ]
+          ]
+        ]
+      ],
+      "triangles": {
+        "57": {
+          "index": 58,
+          "row_pair": 2,
+          "type": "up",
+          "coordinates": [
+            [
+              4,
+              9
+            ],
+            [
+              4,
+              10
+            ],
+            [
+              5,
+              9
+            ]
+          ],
+          "digits": [
+            1,
+            1,
+            3
+          ],
+          "value": 33
+        },
+        "91": {
+          "index": 92,
+          "row_pair": 3,
+          "type": "up",
+          "coordinates": [
+            [
+              6,
+              21
+            ],
+            [
+              6,
+              22
+            ],
+            [
+              7,
+              21
+            ]
+          ],
+          "digits": [
+            1,
+            1,
+            3
+          ],
+          "value": 33
+        }
+      }
+    }
+  ],
+  "wall_seconds": 0.579368083
+}

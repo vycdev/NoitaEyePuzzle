@@ -1,0 +1,443 @@
+{
+  "hand_controls": [
+    {
+      "case": "different labels",
+      "word": [
+        0,
+        2,
+        0,
+        2,
+        1,
+        3
+      ],
+      "pools": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "options": [
+        0,
+        0
+      ],
+      "audit": {
+        "faulty_pairs": 2,
+        "pairs_with_multiple_faults": 0,
+        "implication_options": 0,
+        "literal_options": 0,
+        "minimal_implication_conflict": [
+          [
+            [
+              0,
+              1
+            ],
+            [
+              [
+                0,
+                2,
+                1
+              ]
+            ]
+          ],
+          [
+            [
+              2,
+              3
+            ],
+            [
+              [
+                1,
+                3,
+                3
+              ]
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "case": "disjoint gaps",
+      "word": [
+        0,
+        2,
+        0,
+        1,
+        2,
+        0,
+        2
+      ],
+      "pools": [
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "options": [
+        0,
+        0
+      ],
+      "audit": {
+        "faulty_pairs": 2,
+        "pairs_with_multiple_faults": 0,
+        "implication_options": 0,
+        "literal_options": 0,
+        "minimal_implication_conflict": [
+          [
+            [
+              0,
+              1
+            ],
+            [
+              [
+                0,
+                2,
+                1
+              ]
+            ]
+          ],
+          [
+            [
+              1,
+              2
+            ],
+            [
+              [
+                4,
+                6,
+                1
+              ]
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "case": "clean pair",
+      "word": [
+        1,
+        0,
+        2,
+        0,
+        1,
+        2
+      ],
+      "pools": [
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "options": [
+        2,
+        0
+      ],
+      "audit": {
+        "faulty_pairs": 1,
+        "pairs_with_multiple_faults": 0,
+        "implication_options": 2,
+        "literal_options": 0,
+        "minimal_implication_conflict": null
+      }
+    },
+    {
+      "case": "joint repair",
+      "word": [
+        0,
+        2,
+        0,
+        1,
+        2
+      ],
+      "pools": [
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "options": [
+        2,
+        1
+      ],
+      "audit": {
+        "faulty_pairs": 1,
+        "pairs_with_multiple_faults": 0,
+        "implication_options": 2,
+        "literal_options": 1,
+        "minimal_implication_conflict": null
+      }
+    },
+    {
+      "case": "absent partner",
+      "word": [
+        0,
+        2,
+        0
+      ],
+      "pools": [
+        [
+          0,
+          1
+        ],
+        [
+          2
+        ]
+      ],
+      "options": [
+        13,
+        13
+      ],
+      "audit": {
+        "faulty_pairs": 0,
+        "pairs_with_multiple_faults": 0,
+        "implication_options": 13,
+        "literal_options": 13,
+        "minimal_implication_conflict": null
+      }
+    },
+    {
+      "case": "different bodies have independent omissions",
+      "status": "pass"
+    }
+  ],
+  "exhaustive": {
+    "words": 364,
+    "partitions": 5,
+    "packets": 1964,
+    "literal_insertions_enumerated": 31895,
+    "search_statuses": {
+      "witness": 11358,
+      "exhausted": 366,
+      "root_infeasible": 60
+    },
+    "zero_budget": "capped"
+  },
+  "plants_and_shuffles": [
+    {
+      "seeds": [
+        61001,
+        61101,
+        61201,
+        61301
+      ],
+      "planted_omissions": [
+        {
+          "offset": 79,
+          "label": 28,
+          "eligible_draws": 15
+        },
+        {
+          "offset": 64,
+          "label": 17,
+          "eligible_draws": 19
+        },
+        {
+          "offset": 106,
+          "label": 64,
+          "eligible_draws": 34
+        },
+        {
+          "offset": 66,
+          "label": 38,
+          "eligible_draws": 18
+        },
+        {
+          "offset": 73,
+          "label": 34,
+          "eligible_draws": 53
+        },
+        {
+          "offset": 98,
+          "label": 3,
+          "eligible_draws": 40
+        },
+        {
+          "offset": 80,
+          "label": 66,
+          "eligible_draws": 35
+        },
+        {
+          "offset": 82,
+          "label": 76,
+          "eligible_draws": 36
+        },
+        {
+          "offset": 83,
+          "label": 11,
+          "eligible_draws": 30
+        }
+      ],
+      "reconstructed_cells": 820,
+      "literal_plant_witness": true,
+      "renamed_plant_witness": true,
+      "decoy_shuffle_attempts": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "decoy_invalid_implication_bodies": 8,
+      "decoy_invalid_literal_bodies": 8,
+      "decoy_clique": 29,
+      "decoy_pool_lower_bound": 20
+    },
+    {
+      "seeds": [
+        61002,
+        61102,
+        61202,
+        61302
+      ],
+      "planted_omissions": [
+        {
+          "offset": 56,
+          "label": 11,
+          "eligible_draws": 15
+        },
+        {
+          "offset": 74,
+          "label": 43,
+          "eligible_draws": 19
+        },
+        {
+          "offset": 66,
+          "label": 6,
+          "eligible_draws": 34
+        },
+        {
+          "offset": 80,
+          "label": 48,
+          "eligible_draws": 18
+        },
+        {
+          "offset": 113,
+          "label": 10,
+          "eligible_draws": 53
+        },
+        {
+          "offset": 104,
+          "label": 23,
+          "eligible_draws": 40
+        },
+        {
+          "offset": 67,
+          "label": 76,
+          "eligible_draws": 35
+        },
+        {
+          "offset": 63,
+          "label": 48,
+          "eligible_draws": 36
+        },
+        {
+          "offset": 72,
+          "label": 76,
+          "eligible_draws": 30
+        }
+      ],
+      "reconstructed_cells": 820,
+      "literal_plant_witness": true,
+      "renamed_plant_witness": true,
+      "decoy_shuffle_attempts": [
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        1,
+        1
+      ],
+      "decoy_invalid_implication_bodies": 8,
+      "decoy_invalid_literal_bodies": 8,
+      "decoy_clique": 29,
+      "decoy_pool_lower_bound": 20
+    },
+    {
+      "seeds": [
+        61003,
+        61103,
+        61203,
+        61303
+      ],
+      "planted_omissions": [
+        {
+          "offset": 56,
+          "label": 71,
+          "eligible_draws": 15
+        },
+        {
+          "offset": 59,
+          "label": 73,
+          "eligible_draws": 19
+        },
+        {
+          "offset": 83,
+          "label": 22,
+          "eligible_draws": 34
+        },
+        {
+          "offset": 63,
+          "label": 49,
+          "eligible_draws": 18
+        },
+        {
+          "offset": 102,
+          "label": 34,
+          "eligible_draws": 53
+        },
+        {
+          "offset": 61,
+          "label": 0,
+          "eligible_draws": 40
+        },
+        {
+          "offset": 83,
+          "label": 28,
+          "eligible_draws": 35
+        },
+        {
+          "offset": 60,
+          "label": 9,
+          "eligible_draws": 36
+        },
+        {
+          "offset": 78,
+          "label": 62,
+          "eligible_draws": 30
+        }
+      ],
+      "reconstructed_cells": 820,
+      "literal_plant_witness": true,
+      "renamed_plant_witness": true,
+      "decoy_shuffle_attempts": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        1
+      ],
+      "decoy_invalid_implication_bodies": 9,
+      "decoy_invalid_literal_bodies": 9,
+      "decoy_clique": 29,
+      "decoy_pool_lower_bound": 20
+    }
+  ],
+  "wall_seconds": 6.868490167
+}
