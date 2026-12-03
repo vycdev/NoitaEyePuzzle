@@ -1,0 +1,4448 @@
+{
+  "corroborated": false,
+  "counts": {
+    "reused": {
+      "unambiguous": 8,
+      "plant_found": 16,
+      "reused_qualified": 16,
+      "key_multiplicity": {
+        "1": 8,
+        "2": 7,
+        "4": 1
+      }
+    },
+    "independent": {
+      "unambiguous": 16,
+      "plant_found": 16,
+      "reused_qualified": 0,
+      "key_multiplicity": {
+        "1": 8,
+        "2": 6,
+        "4": 2
+      }
+    },
+    "single": {
+      "unambiguous": 16,
+      "plant_found": 16,
+      "reused_qualified": 0,
+      "key_multiplicity": {
+        "1": 8,
+        "2": 8
+      }
+    },
+    "near": {
+      "unambiguous": 15,
+      "plant_found": 16,
+      "reused_qualified": 0,
+      "key_multiplicity": {
+        "1": 8,
+        "2": 7,
+        "4": 1
+      }
+    }
+  },
+  "single_order_menu": 46200,
+  "two_order_menu_including_reuse": 1651636800,
+  "oracles": {
+    "width_2_one": {
+      "models": 6,
+      "packets": 3
+    },
+    "width_2_three": {
+      "models": 6,
+      "packets": 3
+    },
+    "width_3_one": {
+      "models": 42,
+      "packets": 3
+    },
+    "width_3_three": {
+      "models": 42,
+      "packets": 3
+    },
+    "width_4_one": {
+      "models": 600,
+      "packets": 3
+    },
+    "width_4_three": {
+      "models": 600,
+      "packets": 3
+    }
+  },
+  "seal": {
+    "packet": {
+      "bytes": 25473,
+      "sha256": "378a524287e485001fb978c8660632fc0891416e96ebcdaf94bd5c5f6dff1793"
+    },
+    "predictions": {
+      "bytes": 199975,
+      "sha256": "e6683b8ca5474eaeceb2a730e7da912c4719c78746c81e2ae41832b6ff5c1081"
+    }
+  },
+  "pins": {
+    "protocol": {
+      "bytes": 2584,
+      "sha256": "e319d3e495e1dbe617c5e31f81c475e09a620dee9cdb631209a3d953d0549c77"
+    },
+    "competing": {
+      "bytes": 14157,
+      "sha256": "3d7421be905d0d27479fa0980ee4104274fb9318e8382c57545d4a69d22692a3"
+    },
+    "primary": {
+      "protocol": {
+        "bytes": 4470,
+        "sha256": "f553a208b97252f1881d4e550084706a96f33ecafadb6205c77e2979b13d8898"
+      },
+      "rank_transfer": {
+        "bytes": 14187,
+        "sha256": "84eaff06b8e39787e9f4bcacb8c5243cd2ee7b1db024b47d53ce709db3441cd0"
+      },
+      "w020": {
+        "bytes": 9345,
+        "sha256": "b62f0419810f2e1a7a2728ad39cd11dc33c6a1681508ee512da539c8fa129eb9"
+      }
+    }
+  },
+  "cases": [
+    {
+      "id": "reused_1",
+      "actual_orders": [
+        [
+          3,
+          2,
+          1,
+          4,
+          0
+        ],
+        [
+          3,
+          2,
+          1,
+          4,
+          0
+        ]
+      ],
+      "generating_class": "reused",
+      "plant_found": true,
+      "unambiguous": true,
+      "model_counts": {
+        "single": 0,
+        "reused": 1,
+        "distinct": 0
+      },
+      "holdout_maps": {
+        "single": 0,
+        "reused": 1,
+        "distinct": 0
+      },
+      "exact_holdout_classes": [
+        "reused"
+      ],
+      "reused_qualified": true,
+      "matches": [
+        [
+          [
+            3,
+            2,
+            1,
+            4,
+            0
+          ],
+          [
+            3,
+            2,
+            1,
+            4,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "independent_1",
+      "actual_orders": [
+        [
+          3,
+          2,
+          1,
+          4,
+          0
+        ],
+        [
+          4,
+          2,
+          1,
+          0,
+          3
+        ]
+      ],
+      "generating_class": "distinct",
+      "plant_found": true,
+      "unambiguous": true,
+      "model_counts": {
+        "single": 0,
+        "reused": 0,
+        "distinct": 1
+      },
+      "holdout_maps": {
+        "single": 0,
+        "reused": 0,
+        "distinct": 1
+      },
+      "exact_holdout_classes": [
+        "distinct"
+      ],
+      "reused_qualified": false,
+      "matches": [
+        [
+          [
+            3,
+            2,
+            1,
+            4,
+            0
+          ],
+          [
+            4,
+            2,
+            1,
+            0,
+            3
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "single_1",
+      "actual_orders": [
+        [
+          3,
+          2,
+          1,
+          4,
+          0
+        ]
+      ],
+      "generating_class": "single",
+      "plant_found": true,
+      "unambiguous": true,
+      "model_counts": {
+        "single": 1,
+        "reused": 0,
+        "distinct": 0
+      },
+      "holdout_maps": {
+        "single": 1,
+        "reused": 0,
+        "distinct": 0
+      },
+      "exact_holdout_classes": [
+        "single"
+      ],
+      "reused_qualified": false,
+      "matches": [
+        [
+          [
+            3,
+            2,
+            1,
+            4,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "reused_2",
+      "actual_orders": [
+        [
+          3,
+          4,
+          0,
+          2,
+          1
+        ],
+        [
+          3,
+          4,
+          0,
+          2,
+          1
+        ]
+      ],
+      "generating_class": "reused",
+      "plant_found": true,
+      "unambiguous": true,
+      "model_counts": {
+        "single": 0,
+        "reused": 1,
+        "distinct": 0
+      },
+      "holdout_maps": {
+        "single": 0,
+        "reused": 1,
+        "distinct": 0
+      },
+      "exact_holdout_classes": [
+        "reused"
+      ],
+      "reused_qualified": true,
+      "matches": [
+        [
+          [
+            3,
+            4,
+            0,
+            2,
+            1
+          ],
+          [
+            3,
+            4,
+            0,
+            2,
+            1
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "independent_2",
+      "actual_orders": [
+        [
+          3,
+          4,
+          0,
+          2,
+          1
+        ],
+        [
+          2,
+          3,
+          1,
+          4,
+          0
+        ]
+      ],
+      "generating_class": "distinct",
+      "plant_found": true,
+      "unambiguous": true,
+      "model_counts": {
+        "single": 0,
+        "reused": 0,
+        "distinct": 1
+      },
+      "holdout_maps": {
+        "single": 0,
+        "reused": 0,
+        "distinct": 1
+      },
+      "exact_holdout_classes": [
+        "distinct"
+      ],
+      "reused_qualified": false,
+      "matches": [
+        [
+          [
+            3,
+            4,
+            0,
+            2,
+            1
+          ],
+          [
+            2,
+            3,
+            1,
+            4,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "single_2",
+      "actual_orders": [
+        [
+          3,
+          4,
+          0,
+          2,
+          1
+        ]
+      ],
+      "generating_class": "single",
+      "plant_found": true,
+      "unambiguous": true,
+      "model_counts": {
+        "single": 1,
+        "reused": 0,
+        "distinct": 0
+      },
+      "holdout_maps": {
+        "single": 1,
+        "reused": 0,
+        "distinct": 0
+      },
+      "exact_holdout_classes": [
+        "single"
+      ],
+      "reused_qualified": false,
+      "matches": [
+        [
+          [
+            3,
+            4,
+            0,
+            2,
+            1
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "reused_3",
+      "actual_orders": [
+        [
+          4,
+          3,
+          0,
+          1,
+          2
+        ],
+        [
+          4,
+          3,
+          0,
+          1,
+          2
+        ]
+      ],
+      "generating_class": "reused",
+      "plant_found": true,
+      "unambiguous": true,
+      "model_counts": {
+        "single": 0,
+        "reused": 1,
+        "distinct": 0
+      },
+      "holdout_maps": {
+        "single": 0,
+        "reused": 1,
+        "distinct": 0
+      },
+      "exact_holdout_classes": [
+        "reused"
+      ],
+      "reused_qualified": true,
+      "matches": [
+        [
+          [
+            4,
+            3,
+            0,
+            1,
+            2
+          ],
+          [
+            4,
+            3,
+            0,
+            1,
+            2
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "independent_3",
+      "actual_orders": [
+        [
+          4,
+          3,
+          0,
+          1,
+          2
+        ],
+        [
+          3,
+          0,
+          1,
+          4,
+          2
+        ]
+      ],
+      "generating_class": "distinct",
+      "plant_found": true,
+      "unambiguous": true,
+      "model_counts": {
+        "single": 0,
+        "reused": 0,
+        "distinct": 1
+      },
+      "holdout_maps": {
+        "single": 0,
+        "reused": 0,
+        "distinct": 1
+      },
+      "exact_holdout_classes": [
+        "distinct"
+      ],
+      "reused_qualified": false,
+      "matches": [
+        [
+          [
+            4,
+            3,
+            0,
+            1,
+            2
+          ],
+          [
+            3,
+            0,
+            1,
+            4,
+            2
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "single_3",
+      "actual_orders": [
+        [
+          4,
+          3,
+          0,
+          1,
+          2
+        ]
+      ],
+      "generating_class": "single",
+      "plant_found": true,
+      "unambiguous": true,
+      "model_counts": {
+        "single": 1,
+        "reused": 0,
+        "distinct": 0
+      },
+      "holdout_maps": {
+        "single": 1,
+        "reused": 0,
+        "distinct": 0
+      },
+      "exact_holdout_classes": [
+        "single"
+      ],
+      "reused_qualified": false,
+      "matches": [
+        [
+          [
+            4,
+            3,
+            0,
+            1,
+            2
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "reused_4",
+      "actual_orders": [
+        [
+          4,
+          0,
+          2,
+          3,
+          1
+        ],
+        [
+          4,
+          0,
+          2,
+          3,
+          1
+        ]
+      ],
+      "generating_class": "reused",
+      "plant_found": true,
+      "unambiguous": true,
+      "model_counts": {
+        "single": 0,
+        "reused": 1,
+        "distinct": 0
+      },
+      "holdout_maps": {
+        "single": 0,
+        "reused": 1,
+        "distinct": 0
+      },
+      "exact_holdout_classes": [
+        "reused"
+      ],
+      "reused_qualified": true,
+      "matches": [
+        [
+          [
+            4,
+            0,
+            2,
+            3,
+            1
+          ],
+          [
+            4,
+            0,
+            2,
+            3,
+            1
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "independent_4",
+      "actual_orders": [
+        [
+          4,
+          0,
+          2,
+          3,
+          1
+        ],
+        [
+          0,
+          4,
+          2,
+          3,
+          1
+        ]
+      ],
+      "generating_class": "distinct",
+      "plant_found": true,
+      "unambiguous": true,
+      "model_counts": {
+        "single": 0,
+        "reused": 0,
+        "distinct": 1
+      },
+      "holdout_maps": {
+        "single": 0,
+        "reused": 0,
+        "distinct": 1
+      },
+      "exact_holdout_classes": [
+        "distinct"
+      ],
+      "reused_qualified": false,
+      "matches": [
+        [
+          [
+            4,
+            0,
+            2,
+            3,
+            1
+          ],
+          [
+            0,
+            4,
+            2,
+            3,
+            1
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "single_4",
+      "actual_orders": [
+        [
+          4,
+          0,
+          2,
+          3,
+          1
+        ]
+      ],
+      "generating_class": "single",
+      "plant_found": true,
+      "unambiguous": true,
+      "model_counts": {
+        "single": 1,
+        "reused": 0,
+        "distinct": 0
+      },
+      "holdout_maps": {
+        "single": 1,
+        "reused": 0,
+        "distinct": 0
+      },
+      "exact_holdout_classes": [
+        "single"
+      ],
+      "reused_qualified": false,
+      "matches": [
+        [
+          [
+            4,
+            0,
+            2,
+            3,
+            1
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "reused_5",
+      "actual_orders": [
+        [
+          4,
+          5,
+          3,
+          0,
+          2,
+          1
+        ],
+        [
+          4,
+          5,
+          3,
+          0,
+          2,
+          1
+        ]
+      ],
+      "generating_class": "reused",
+      "plant_found": true,
+      "unambiguous": true,
+      "model_counts": {
+        "single": 0,
+        "reused": 1,
+        "distinct": 0
+      },
+      "holdout_maps": {
+        "single": 0,
+        "reused": 1,
+        "distinct": 0
+      },
+      "exact_holdout_classes": [
+        "reused"
+      ],
+      "reused_qualified": true,
+      "matches": [
+        [
+          [
+            4,
+            5,
+            3,
+            0,
+            2,
+            1
+          ],
+          [
+            4,
+            5,
+            3,
+            0,
+            2,
+            1
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "independent_5",
+      "actual_orders": [
+        [
+          4,
+          5,
+          3,
+          0,
+          2,
+          1
+        ],
+        [
+          1,
+          5,
+          2,
+          3,
+          4,
+          0
+        ]
+      ],
+      "generating_class": "distinct",
+      "plant_found": true,
+      "unambiguous": true,
+      "model_counts": {
+        "single": 0,
+        "reused": 0,
+        "distinct": 1
+      },
+      "holdout_maps": {
+        "single": 0,
+        "reused": 0,
+        "distinct": 1
+      },
+      "exact_holdout_classes": [
+        "distinct"
+      ],
+      "reused_qualified": false,
+      "matches": [
+        [
+          [
+            4,
+            5,
+            3,
+            0,
+            2,
+            1
+          ],
+          [
+            1,
+            5,
+            2,
+            3,
+            4,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "single_5",
+      "actual_orders": [
+        [
+          4,
+          5,
+          3,
+          0,
+          2,
+          1
+        ]
+      ],
+      "generating_class": "single",
+      "plant_found": true,
+      "unambiguous": true,
+      "model_counts": {
+        "single": 1,
+        "reused": 0,
+        "distinct": 0
+      },
+      "holdout_maps": {
+        "single": 1,
+        "reused": 0,
+        "distinct": 0
+      },
+      "exact_holdout_classes": [
+        "single"
+      ],
+      "reused_qualified": false,
+      "matches": [
+        [
+          [
+            4,
+            5,
+            3,
+            0,
+            2,
+            1
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "reused_6",
+      "actual_orders": [
+        [
+          0,
+          2,
+          3,
+          4,
+          5,
+          1
+        ],
+        [
+          0,
+          2,
+          3,
+          4,
+          5,
+          1
+        ]
+      ],
+      "generating_class": "reused",
+      "plant_found": true,
+      "unambiguous": true,
+      "model_counts": {
+        "single": 0,
+        "reused": 1,
+        "distinct": 0
+      },
+      "holdout_maps": {
+        "single": 0,
+        "reused": 1,
+        "distinct": 0
+      },
+      "exact_holdout_classes": [
+        "reused"
+      ],
+      "reused_qualified": true,
+      "matches": [
+        [
+          [
+            0,
+            2,
+            3,
+            4,
+            5,
+            1
+          ],
+          [
+            0,
+            2,
+            3,
+            4,
+            5,
+            1
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "independent_6",
+      "actual_orders": [
+        [
+          0,
+          2,
+          3,
+          4,
+          5,
+          1
+        ],
+        [
+          0,
+          3,
+          2,
+          5,
+          4,
+          1
+        ]
+      ],
+      "generating_class": "distinct",
+      "plant_found": true,
+      "unambiguous": true,
+      "model_counts": {
+        "single": 0,
+        "reused": 0,
+        "distinct": 1
+      },
+      "holdout_maps": {
+        "single": 0,
+        "reused": 0,
+        "distinct": 1
+      },
+      "exact_holdout_classes": [
+        "distinct"
+      ],
+      "reused_qualified": false,
+      "matches": [
+        [
+          [
+            0,
+            2,
+            3,
+            4,
+            5,
+            1
+          ],
+          [
+            0,
+            3,
+            2,
+            5,
+            4,
+            1
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "single_6",
+      "actual_orders": [
+        [
+          0,
+          2,
+          3,
+          4,
+          5,
+          1
+        ]
+      ],
+      "generating_class": "single",
+      "plant_found": true,
+      "unambiguous": true,
+      "model_counts": {
+        "single": 1,
+        "reused": 0,
+        "distinct": 0
+      },
+      "holdout_maps": {
+        "single": 1,
+        "reused": 0,
+        "distinct": 0
+      },
+      "exact_holdout_classes": [
+        "single"
+      ],
+      "reused_qualified": false,
+      "matches": [
+        [
+          [
+            0,
+            2,
+            3,
+            4,
+            5,
+            1
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "reused_7",
+      "actual_orders": [
+        [
+          4,
+          0,
+          2,
+          1,
+          3,
+          5
+        ],
+        [
+          4,
+          0,
+          2,
+          1,
+          3,
+          5
+        ]
+      ],
+      "generating_class": "reused",
+      "plant_found": true,
+      "unambiguous": true,
+      "model_counts": {
+        "single": 0,
+        "reused": 1,
+        "distinct": 0
+      },
+      "holdout_maps": {
+        "single": 0,
+        "reused": 1,
+        "distinct": 0
+      },
+      "exact_holdout_classes": [
+        "reused"
+      ],
+      "reused_qualified": true,
+      "matches": [
+        [
+          [
+            4,
+            0,
+            2,
+            1,
+            3,
+            5
+          ],
+          [
+            4,
+            0,
+            2,
+            1,
+            3,
+            5
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "independent_7",
+      "actual_orders": [
+        [
+          4,
+          0,
+          2,
+          1,
+          3,
+          5
+        ],
+        [
+          4,
+          0,
+          2,
+          5,
+          3,
+          1
+        ]
+      ],
+      "generating_class": "distinct",
+      "plant_found": true,
+      "unambiguous": true,
+      "model_counts": {
+        "single": 0,
+        "reused": 0,
+        "distinct": 1
+      },
+      "holdout_maps": {
+        "single": 0,
+        "reused": 0,
+        "distinct": 1
+      },
+      "exact_holdout_classes": [
+        "distinct"
+      ],
+      "reused_qualified": false,
+      "matches": [
+        [
+          [
+            4,
+            0,
+            2,
+            1,
+            3,
+            5
+          ],
+          [
+            4,
+            0,
+            2,
+            5,
+            3,
+            1
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "single_7",
+      "actual_orders": [
+        [
+          4,
+          0,
+          2,
+          1,
+          3,
+          5
+        ]
+      ],
+      "generating_class": "single",
+      "plant_found": true,
+      "unambiguous": true,
+      "model_counts": {
+        "single": 1,
+        "reused": 0,
+        "distinct": 0
+      },
+      "holdout_maps": {
+        "single": 1,
+        "reused": 0,
+        "distinct": 0
+      },
+      "exact_holdout_classes": [
+        "single"
+      ],
+      "reused_qualified": false,
+      "matches": [
+        [
+          [
+            4,
+            0,
+            2,
+            1,
+            3,
+            5
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "reused_8",
+      "actual_orders": [
+        [
+          4,
+          1,
+          3,
+          5,
+          2,
+          0
+        ],
+        [
+          4,
+          1,
+          3,
+          5,
+          2,
+          0
+        ]
+      ],
+      "generating_class": "reused",
+      "plant_found": true,
+      "unambiguous": true,
+      "model_counts": {
+        "single": 0,
+        "reused": 1,
+        "distinct": 0
+      },
+      "holdout_maps": {
+        "single": 0,
+        "reused": 1,
+        "distinct": 0
+      },
+      "exact_holdout_classes": [
+        "reused"
+      ],
+      "reused_qualified": true,
+      "matches": [
+        [
+          [
+            4,
+            1,
+            3,
+            5,
+            2,
+            0
+          ],
+          [
+            4,
+            1,
+            3,
+            5,
+            2,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "independent_8",
+      "actual_orders": [
+        [
+          4,
+          1,
+          3,
+          5,
+          2,
+          0
+        ],
+        [
+          2,
+          5,
+          1,
+          3,
+          4,
+          0
+        ]
+      ],
+      "generating_class": "distinct",
+      "plant_found": true,
+      "unambiguous": true,
+      "model_counts": {
+        "single": 0,
+        "reused": 0,
+        "distinct": 1
+      },
+      "holdout_maps": {
+        "single": 0,
+        "reused": 0,
+        "distinct": 1
+      },
+      "exact_holdout_classes": [
+        "distinct"
+      ],
+      "reused_qualified": false,
+      "matches": [
+        [
+          [
+            4,
+            1,
+            3,
+            5,
+            2,
+            0
+          ],
+          [
+            2,
+            5,
+            1,
+            3,
+            4,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "single_8",
+      "actual_orders": [
+        [
+          4,
+          1,
+          3,
+          5,
+          2,
+          0
+        ]
+      ],
+      "generating_class": "single",
+      "plant_found": true,
+      "unambiguous": true,
+      "model_counts": {
+        "single": 1,
+        "reused": 0,
+        "distinct": 0
+      },
+      "holdout_maps": {
+        "single": 1,
+        "reused": 0,
+        "distinct": 0
+      },
+      "exact_holdout_classes": [
+        "single"
+      ],
+      "reused_qualified": false,
+      "matches": [
+        [
+          [
+            4,
+            1,
+            3,
+            5,
+            2,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "reused_9",
+      "actual_orders": [
+        [
+          1,
+          0,
+          3,
+          4,
+          2,
+          5,
+          6
+        ],
+        [
+          1,
+          0,
+          3,
+          4,
+          2,
+          5,
+          6
+        ]
+      ],
+      "generating_class": "reused",
+      "plant_found": true,
+      "unambiguous": false,
+      "model_counts": {
+        "single": 0,
+        "reused": 1,
+        "distinct": 1
+      },
+      "holdout_maps": {
+        "single": 0,
+        "reused": 1,
+        "distinct": 1
+      },
+      "exact_holdout_classes": [
+        "reused"
+      ],
+      "reused_qualified": true,
+      "matches": [
+        [
+          [
+            1,
+            0,
+            3,
+            4,
+            2,
+            5,
+            6
+          ],
+          [
+            1,
+            0,
+            3,
+            4,
+            2,
+            5,
+            6
+          ]
+        ],
+        [
+          [
+            1,
+            0,
+            3,
+            4,
+            2,
+            5,
+            6
+          ],
+          [
+            1,
+            0,
+            3,
+            4,
+            5,
+            2,
+            6
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "independent_9",
+      "actual_orders": [
+        [
+          1,
+          0,
+          3,
+          4,
+          2,
+          5,
+          6
+        ],
+        [
+          6,
+          1,
+          3,
+          4,
+          2,
+          5,
+          0
+        ]
+      ],
+      "generating_class": "distinct",
+      "plant_found": true,
+      "unambiguous": true,
+      "model_counts": {
+        "single": 0,
+        "reused": 0,
+        "distinct": 2
+      },
+      "holdout_maps": {
+        "single": 0,
+        "reused": 0,
+        "distinct": 2
+      },
+      "exact_holdout_classes": [
+        "distinct"
+      ],
+      "reused_qualified": false,
+      "matches": [
+        [
+          [
+            1,
+            0,
+            3,
+            4,
+            2,
+            5,
+            6
+          ],
+          [
+            6,
+            1,
+            3,
+            4,
+            2,
+            5,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            0,
+            3,
+            4,
+            2,
+            5,
+            6
+          ],
+          [
+            6,
+            1,
+            3,
+            4,
+            5,
+            2,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "single_9",
+      "actual_orders": [
+        [
+          1,
+          0,
+          3,
+          4,
+          2,
+          5,
+          6
+        ]
+      ],
+      "generating_class": "single",
+      "plant_found": true,
+      "unambiguous": true,
+      "model_counts": {
+        "single": 2,
+        "reused": 0,
+        "distinct": 0
+      },
+      "holdout_maps": {
+        "single": 2,
+        "reused": 0,
+        "distinct": 0
+      },
+      "exact_holdout_classes": [
+        "single"
+      ],
+      "reused_qualified": false,
+      "matches": [
+        [
+          [
+            1,
+            0,
+            3,
+            4,
+            2,
+            5,
+            6
+          ]
+        ],
+        [
+          [
+            1,
+            0,
+            3,
+            4,
+            5,
+            2,
+            6
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "reused_10",
+      "actual_orders": [
+        [
+          4,
+          0,
+          3,
+          2,
+          1,
+          6,
+          5
+        ],
+        [
+          4,
+          0,
+          3,
+          2,
+          1,
+          6,
+          5
+        ]
+      ],
+      "generating_class": "reused",
+      "plant_found": true,
+      "unambiguous": false,
+      "model_counts": {
+        "single": 0,
+        "reused": 1,
+        "distinct": 1
+      },
+      "holdout_maps": {
+        "single": 0,
+        "reused": 1,
+        "distinct": 1
+      },
+      "exact_holdout_classes": [
+        "reused"
+      ],
+      "reused_qualified": true,
+      "matches": [
+        [
+          [
+            4,
+            0,
+            3,
+            2,
+            1,
+            6,
+            5
+          ],
+          [
+            4,
+            0,
+            3,
+            2,
+            1,
+            6,
+            5
+          ]
+        ],
+        [
+          [
+            4,
+            0,
+            3,
+            2,
+            1,
+            6,
+            5
+          ],
+          [
+            4,
+            0,
+            3,
+            2,
+            6,
+            1,
+            5
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "independent_10",
+      "actual_orders": [
+        [
+          4,
+          0,
+          3,
+          2,
+          1,
+          6,
+          5
+        ],
+        [
+          5,
+          4,
+          6,
+          1,
+          0,
+          2,
+          3
+        ]
+      ],
+      "generating_class": "distinct",
+      "plant_found": true,
+      "unambiguous": true,
+      "model_counts": {
+        "single": 0,
+        "reused": 0,
+        "distinct": 2
+      },
+      "holdout_maps": {
+        "single": 0,
+        "reused": 0,
+        "distinct": 2
+      },
+      "exact_holdout_classes": [
+        "distinct"
+      ],
+      "reused_qualified": false,
+      "matches": [
+        [
+          [
+            4,
+            0,
+            3,
+            2,
+            1,
+            6,
+            5
+          ],
+          [
+            5,
+            4,
+            6,
+            1,
+            0,
+            2,
+            3
+          ]
+        ],
+        [
+          [
+            4,
+            0,
+            3,
+            2,
+            1,
+            6,
+            5
+          ],
+          [
+            5,
+            4,
+            6,
+            1,
+            2,
+            0,
+            3
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "single_10",
+      "actual_orders": [
+        [
+          4,
+          0,
+          3,
+          2,
+          1,
+          6,
+          5
+        ]
+      ],
+      "generating_class": "single",
+      "plant_found": true,
+      "unambiguous": true,
+      "model_counts": {
+        "single": 2,
+        "reused": 0,
+        "distinct": 0
+      },
+      "holdout_maps": {
+        "single": 2,
+        "reused": 0,
+        "distinct": 0
+      },
+      "exact_holdout_classes": [
+        "single"
+      ],
+      "reused_qualified": false,
+      "matches": [
+        [
+          [
+            4,
+            0,
+            3,
+            2,
+            1,
+            6,
+            5
+          ]
+        ],
+        [
+          [
+            4,
+            0,
+            3,
+            2,
+            6,
+            1,
+            5
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "reused_11",
+      "actual_orders": [
+        [
+          3,
+          0,
+          5,
+          6,
+          1,
+          4,
+          2
+        ],
+        [
+          3,
+          0,
+          5,
+          6,
+          1,
+          4,
+          2
+        ]
+      ],
+      "generating_class": "reused",
+      "plant_found": true,
+      "unambiguous": false,
+      "model_counts": {
+        "single": 0,
+        "reused": 1,
+        "distinct": 1
+      },
+      "holdout_maps": {
+        "single": 0,
+        "reused": 1,
+        "distinct": 1
+      },
+      "exact_holdout_classes": [
+        "reused"
+      ],
+      "reused_qualified": true,
+      "matches": [
+        [
+          [
+            3,
+            0,
+            5,
+            6,
+            1,
+            4,
+            2
+          ],
+          [
+            3,
+            0,
+            5,
+            6,
+            1,
+            4,
+            2
+          ]
+        ],
+        [
+          [
+            3,
+            0,
+            5,
+            6,
+            1,
+            4,
+            2
+          ],
+          [
+            3,
+            0,
+            5,
+            6,
+            4,
+            1,
+            2
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "independent_11",
+      "actual_orders": [
+        [
+          3,
+          0,
+          5,
+          6,
+          1,
+          4,
+          2
+        ],
+        [
+          6,
+          2,
+          3,
+          5,
+          0,
+          1,
+          4
+        ]
+      ],
+      "generating_class": "distinct",
+      "plant_found": true,
+      "unambiguous": true,
+      "model_counts": {
+        "single": 0,
+        "reused": 0,
+        "distinct": 2
+      },
+      "holdout_maps": {
+        "single": 0,
+        "reused": 0,
+        "distinct": 2
+      },
+      "exact_holdout_classes": [
+        "distinct"
+      ],
+      "reused_qualified": false,
+      "matches": [
+        [
+          [
+            3,
+            0,
+            5,
+            6,
+            1,
+            4,
+            2
+          ],
+          [
+            6,
+            2,
+            3,
+            5,
+            0,
+            1,
+            4
+          ]
+        ],
+        [
+          [
+            3,
+            0,
+            5,
+            6,
+            1,
+            4,
+            2
+          ],
+          [
+            6,
+            2,
+            3,
+            5,
+            1,
+            0,
+            4
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "single_11",
+      "actual_orders": [
+        [
+          3,
+          0,
+          5,
+          6,
+          1,
+          4,
+          2
+        ]
+      ],
+      "generating_class": "single",
+      "plant_found": true,
+      "unambiguous": true,
+      "model_counts": {
+        "single": 2,
+        "reused": 0,
+        "distinct": 0
+      },
+      "holdout_maps": {
+        "single": 2,
+        "reused": 0,
+        "distinct": 0
+      },
+      "exact_holdout_classes": [
+        "single"
+      ],
+      "reused_qualified": false,
+      "matches": [
+        [
+          [
+            3,
+            0,
+            5,
+            6,
+            1,
+            4,
+            2
+          ]
+        ],
+        [
+          [
+            3,
+            0,
+            5,
+            6,
+            4,
+            1,
+            2
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "reused_12",
+      "actual_orders": [
+        [
+          2,
+          5,
+          1,
+          4,
+          6,
+          3,
+          0
+        ],
+        [
+          2,
+          5,
+          1,
+          4,
+          6,
+          3,
+          0
+        ]
+      ],
+      "generating_class": "reused",
+      "plant_found": true,
+      "unambiguous": false,
+      "model_counts": {
+        "single": 0,
+        "reused": 1,
+        "distinct": 1
+      },
+      "holdout_maps": {
+        "single": 0,
+        "reused": 1,
+        "distinct": 1
+      },
+      "exact_holdout_classes": [
+        "reused"
+      ],
+      "reused_qualified": true,
+      "matches": [
+        [
+          [
+            2,
+            5,
+            1,
+            4,
+            6,
+            3,
+            0
+          ],
+          [
+            2,
+            5,
+            1,
+            4,
+            3,
+            6,
+            0
+          ]
+        ],
+        [
+          [
+            2,
+            5,
+            1,
+            4,
+            6,
+            3,
+            0
+          ],
+          [
+            2,
+            5,
+            1,
+            4,
+            6,
+            3,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "independent_12",
+      "actual_orders": [
+        [
+          2,
+          5,
+          1,
+          4,
+          6,
+          3,
+          0
+        ],
+        [
+          3,
+          6,
+          4,
+          0,
+          1,
+          2,
+          5
+        ]
+      ],
+      "generating_class": "distinct",
+      "plant_found": true,
+      "unambiguous": true,
+      "model_counts": {
+        "single": 0,
+        "reused": 0,
+        "distinct": 2
+      },
+      "holdout_maps": {
+        "single": 0,
+        "reused": 0,
+        "distinct": 2
+      },
+      "exact_holdout_classes": [
+        "distinct"
+      ],
+      "reused_qualified": false,
+      "matches": [
+        [
+          [
+            2,
+            5,
+            1,
+            4,
+            6,
+            3,
+            0
+          ],
+          [
+            3,
+            6,
+            4,
+            0,
+            1,
+            2,
+            5
+          ]
+        ],
+        [
+          [
+            2,
+            5,
+            1,
+            4,
+            6,
+            3,
+            0
+          ],
+          [
+            3,
+            6,
+            4,
+            0,
+            2,
+            1,
+            5
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "single_12",
+      "actual_orders": [
+        [
+          2,
+          5,
+          1,
+          4,
+          6,
+          3,
+          0
+        ]
+      ],
+      "generating_class": "single",
+      "plant_found": true,
+      "unambiguous": true,
+      "model_counts": {
+        "single": 2,
+        "reused": 0,
+        "distinct": 0
+      },
+      "holdout_maps": {
+        "single": 2,
+        "reused": 0,
+        "distinct": 0
+      },
+      "exact_holdout_classes": [
+        "single"
+      ],
+      "reused_qualified": false,
+      "matches": [
+        [
+          [
+            2,
+            5,
+            1,
+            4,
+            3,
+            6,
+            0
+          ]
+        ],
+        [
+          [
+            2,
+            5,
+            1,
+            4,
+            6,
+            3,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "reused_13",
+      "actual_orders": [
+        [
+          3,
+          4,
+          6,
+          1,
+          7,
+          2,
+          5,
+          0
+        ],
+        [
+          3,
+          4,
+          6,
+          1,
+          7,
+          2,
+          5,
+          0
+        ]
+      ],
+      "generating_class": "reused",
+      "plant_found": true,
+      "unambiguous": false,
+      "model_counts": {
+        "single": 0,
+        "reused": 1,
+        "distinct": 1
+      },
+      "holdout_maps": {
+        "single": 0,
+        "reused": 1,
+        "distinct": 1
+      },
+      "exact_holdout_classes": [
+        "reused"
+      ],
+      "reused_qualified": true,
+      "matches": [
+        [
+          [
+            3,
+            4,
+            6,
+            1,
+            7,
+            2,
+            5,
+            0
+          ],
+          [
+            3,
+            4,
+            6,
+            1,
+            7,
+            2,
+            5,
+            0
+          ]
+        ],
+        [
+          [
+            3,
+            4,
+            6,
+            1,
+            7,
+            2,
+            5,
+            0
+          ],
+          [
+            3,
+            4,
+            6,
+            1,
+            7,
+            5,
+            2,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "independent_13",
+      "actual_orders": [
+        [
+          3,
+          4,
+          6,
+          1,
+          7,
+          2,
+          5,
+          0
+        ],
+        [
+          6,
+          3,
+          2,
+          0,
+          5,
+          1,
+          7,
+          4
+        ]
+      ],
+      "generating_class": "distinct",
+      "plant_found": true,
+      "unambiguous": true,
+      "model_counts": {
+        "single": 0,
+        "reused": 0,
+        "distinct": 2
+      },
+      "holdout_maps": {
+        "single": 0,
+        "reused": 0,
+        "distinct": 2
+      },
+      "exact_holdout_classes": [
+        "distinct"
+      ],
+      "reused_qualified": false,
+      "matches": [
+        [
+          [
+            3,
+            4,
+            6,
+            1,
+            7,
+            2,
+            5,
+            0
+          ],
+          [
+            6,
+            3,
+            2,
+            0,
+            5,
+            1,
+            7,
+            4
+          ]
+        ],
+        [
+          [
+            3,
+            4,
+            6,
+            1,
+            7,
+            2,
+            5,
+            0
+          ],
+          [
+            6,
+            3,
+            2,
+            0,
+            5,
+            7,
+            1,
+            4
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "single_13",
+      "actual_orders": [
+        [
+          3,
+          4,
+          6,
+          1,
+          7,
+          2,
+          5,
+          0
+        ]
+      ],
+      "generating_class": "single",
+      "plant_found": true,
+      "unambiguous": true,
+      "model_counts": {
+        "single": 2,
+        "reused": 0,
+        "distinct": 0
+      },
+      "holdout_maps": {
+        "single": 2,
+        "reused": 0,
+        "distinct": 0
+      },
+      "exact_holdout_classes": [
+        "single"
+      ],
+      "reused_qualified": false,
+      "matches": [
+        [
+          [
+            3,
+            4,
+            6,
+            1,
+            7,
+            2,
+            5,
+            0
+          ]
+        ],
+        [
+          [
+            3,
+            4,
+            6,
+            1,
+            7,
+            5,
+            2,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "reused_14",
+      "actual_orders": [
+        [
+          1,
+          2,
+          7,
+          3,
+          4,
+          6,
+          5,
+          0
+        ],
+        [
+          1,
+          2,
+          7,
+          3,
+          4,
+          6,
+          5,
+          0
+        ]
+      ],
+      "generating_class": "reused",
+      "plant_found": true,
+      "unambiguous": false,
+      "model_counts": {
+        "single": 0,
+        "reused": 1,
+        "distinct": 1
+      },
+      "holdout_maps": {
+        "single": 0,
+        "reused": 1,
+        "distinct": 1
+      },
+      "exact_holdout_classes": [
+        "reused"
+      ],
+      "reused_qualified": true,
+      "matches": [
+        [
+          [
+            1,
+            2,
+            7,
+            3,
+            4,
+            6,
+            5,
+            0
+          ],
+          [
+            1,
+            2,
+            7,
+            3,
+            4,
+            5,
+            6,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            2,
+            7,
+            3,
+            4,
+            6,
+            5,
+            0
+          ],
+          [
+            1,
+            2,
+            7,
+            3,
+            4,
+            6,
+            5,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "independent_14",
+      "actual_orders": [
+        [
+          1,
+          2,
+          7,
+          3,
+          4,
+          6,
+          5,
+          0
+        ],
+        [
+          2,
+          3,
+          1,
+          5,
+          7,
+          0,
+          6,
+          4
+        ]
+      ],
+      "generating_class": "distinct",
+      "plant_found": true,
+      "unambiguous": true,
+      "model_counts": {
+        "single": 0,
+        "reused": 0,
+        "distinct": 4
+      },
+      "holdout_maps": {
+        "single": 0,
+        "reused": 0,
+        "distinct": 4
+      },
+      "exact_holdout_classes": [
+        "distinct"
+      ],
+      "reused_qualified": false,
+      "matches": [
+        [
+          [
+            1,
+            2,
+            6,
+            3,
+            4,
+            7,
+            5,
+            0
+          ],
+          [
+            2,
+            3,
+            1,
+            5,
+            7,
+            0,
+            6,
+            4
+          ]
+        ],
+        [
+          [
+            1,
+            2,
+            6,
+            3,
+            4,
+            7,
+            5,
+            0
+          ],
+          [
+            2,
+            3,
+            1,
+            5,
+            7,
+            6,
+            0,
+            4
+          ]
+        ],
+        [
+          [
+            1,
+            2,
+            7,
+            3,
+            4,
+            6,
+            5,
+            0
+          ],
+          [
+            2,
+            3,
+            1,
+            5,
+            7,
+            0,
+            6,
+            4
+          ]
+        ],
+        [
+          [
+            1,
+            2,
+            7,
+            3,
+            4,
+            6,
+            5,
+            0
+          ],
+          [
+            2,
+            3,
+            1,
+            5,
+            7,
+            6,
+            0,
+            4
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "single_14",
+      "actual_orders": [
+        [
+          1,
+          2,
+          7,
+          3,
+          4,
+          6,
+          5,
+          0
+        ]
+      ],
+      "generating_class": "single",
+      "plant_found": true,
+      "unambiguous": true,
+      "model_counts": {
+        "single": 2,
+        "reused": 0,
+        "distinct": 0
+      },
+      "holdout_maps": {
+        "single": 2,
+        "reused": 0,
+        "distinct": 0
+      },
+      "exact_holdout_classes": [
+        "single"
+      ],
+      "reused_qualified": false,
+      "matches": [
+        [
+          [
+            1,
+            2,
+            7,
+            3,
+            4,
+            5,
+            6,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            2,
+            7,
+            3,
+            4,
+            6,
+            5,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "reused_15",
+      "actual_orders": [
+        [
+          6,
+          7,
+          5,
+          4,
+          2,
+          1,
+          3,
+          0
+        ],
+        [
+          6,
+          7,
+          5,
+          4,
+          2,
+          1,
+          3,
+          0
+        ]
+      ],
+      "generating_class": "reused",
+      "plant_found": true,
+      "unambiguous": false,
+      "model_counts": {
+        "single": 0,
+        "reused": 1,
+        "distinct": 3
+      },
+      "holdout_maps": {
+        "single": 0,
+        "reused": 1,
+        "distinct": 3
+      },
+      "exact_holdout_classes": [
+        "reused"
+      ],
+      "reused_qualified": true,
+      "matches": [
+        [
+          [
+            6,
+            7,
+            2,
+            4,
+            5,
+            1,
+            3,
+            0
+          ],
+          [
+            6,
+            7,
+            5,
+            4,
+            2,
+            1,
+            3,
+            0
+          ]
+        ],
+        [
+          [
+            6,
+            7,
+            2,
+            4,
+            5,
+            1,
+            3,
+            0
+          ],
+          [
+            6,
+            7,
+            5,
+            4,
+            2,
+            3,
+            1,
+            0
+          ]
+        ],
+        [
+          [
+            6,
+            7,
+            5,
+            4,
+            2,
+            1,
+            3,
+            0
+          ],
+          [
+            6,
+            7,
+            5,
+            4,
+            2,
+            1,
+            3,
+            0
+          ]
+        ],
+        [
+          [
+            6,
+            7,
+            5,
+            4,
+            2,
+            1,
+            3,
+            0
+          ],
+          [
+            6,
+            7,
+            5,
+            4,
+            2,
+            3,
+            1,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "independent_15",
+      "actual_orders": [
+        [
+          6,
+          7,
+          5,
+          4,
+          2,
+          1,
+          3,
+          0
+        ],
+        [
+          5,
+          1,
+          2,
+          3,
+          0,
+          4,
+          6,
+          7
+        ]
+      ],
+      "generating_class": "distinct",
+      "plant_found": true,
+      "unambiguous": true,
+      "model_counts": {
+        "single": 0,
+        "reused": 0,
+        "distinct": 2
+      },
+      "holdout_maps": {
+        "single": 0,
+        "reused": 0,
+        "distinct": 2
+      },
+      "exact_holdout_classes": [
+        "distinct"
+      ],
+      "reused_qualified": false,
+      "matches": [
+        [
+          [
+            6,
+            7,
+            5,
+            4,
+            2,
+            1,
+            3,
+            0
+          ],
+          [
+            5,
+            1,
+            2,
+            3,
+            0,
+            4,
+            6,
+            7
+          ]
+        ],
+        [
+          [
+            6,
+            7,
+            5,
+            4,
+            2,
+            1,
+            3,
+            0
+          ],
+          [
+            5,
+            1,
+            2,
+            3,
+            0,
+            6,
+            4,
+            7
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "single_15",
+      "actual_orders": [
+        [
+          6,
+          7,
+          5,
+          4,
+          2,
+          1,
+          3,
+          0
+        ]
+      ],
+      "generating_class": "single",
+      "plant_found": true,
+      "unambiguous": true,
+      "model_counts": {
+        "single": 2,
+        "reused": 0,
+        "distinct": 0
+      },
+      "holdout_maps": {
+        "single": 2,
+        "reused": 0,
+        "distinct": 0
+      },
+      "exact_holdout_classes": [
+        "single"
+      ],
+      "reused_qualified": false,
+      "matches": [
+        [
+          [
+            6,
+            7,
+            5,
+            4,
+            2,
+            1,
+            3,
+            0
+          ]
+        ],
+        [
+          [
+            6,
+            7,
+            5,
+            4,
+            2,
+            3,
+            1,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "reused_16",
+      "actual_orders": [
+        [
+          0,
+          5,
+          3,
+          4,
+          6,
+          2,
+          7,
+          1
+        ],
+        [
+          0,
+          5,
+          3,
+          4,
+          6,
+          2,
+          7,
+          1
+        ]
+      ],
+      "generating_class": "reused",
+      "plant_found": true,
+      "unambiguous": false,
+      "model_counts": {
+        "single": 0,
+        "reused": 1,
+        "distinct": 1
+      },
+      "holdout_maps": {
+        "single": 0,
+        "reused": 1,
+        "distinct": 1
+      },
+      "exact_holdout_classes": [
+        "reused"
+      ],
+      "reused_qualified": true,
+      "matches": [
+        [
+          [
+            0,
+            5,
+            3,
+            4,
+            6,
+            2,
+            7,
+            1
+          ],
+          [
+            0,
+            5,
+            3,
+            4,
+            6,
+            2,
+            7,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            5,
+            3,
+            4,
+            6,
+            2,
+            7,
+            1
+          ],
+          [
+            0,
+            5,
+            3,
+            4,
+            6,
+            7,
+            2,
+            1
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "independent_16",
+      "actual_orders": [
+        [
+          0,
+          5,
+          3,
+          4,
+          6,
+          2,
+          7,
+          1
+        ],
+        [
+          4,
+          2,
+          3,
+          5,
+          6,
+          7,
+          1,
+          0
+        ]
+      ],
+      "generating_class": "distinct",
+      "plant_found": true,
+      "unambiguous": true,
+      "model_counts": {
+        "single": 0,
+        "reused": 0,
+        "distinct": 4
+      },
+      "holdout_maps": {
+        "single": 0,
+        "reused": 0,
+        "distinct": 4
+      },
+      "exact_holdout_classes": [
+        "distinct"
+      ],
+      "reused_qualified": false,
+      "matches": [
+        [
+          [
+            0,
+            5,
+            2,
+            4,
+            6,
+            3,
+            7,
+            1
+          ],
+          [
+            4,
+            2,
+            3,
+            5,
+            6,
+            1,
+            7,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            5,
+            2,
+            4,
+            6,
+            3,
+            7,
+            1
+          ],
+          [
+            4,
+            2,
+            3,
+            5,
+            6,
+            7,
+            1,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            5,
+            3,
+            4,
+            6,
+            2,
+            7,
+            1
+          ],
+          [
+            4,
+            2,
+            3,
+            5,
+            6,
+            1,
+            7,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            5,
+            3,
+            4,
+            6,
+            2,
+            7,
+            1
+          ],
+          [
+            4,
+            2,
+            3,
+            5,
+            6,
+            7,
+            1,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "single_16",
+      "actual_orders": [
+        [
+          0,
+          5,
+          3,
+          4,
+          6,
+          2,
+          7,
+          1
+        ]
+      ],
+      "generating_class": "single",
+      "plant_found": true,
+      "unambiguous": true,
+      "model_counts": {
+        "single": 2,
+        "reused": 0,
+        "distinct": 0
+      },
+      "holdout_maps": {
+        "single": 2,
+        "reused": 0,
+        "distinct": 0
+      },
+      "exact_holdout_classes": [
+        "single"
+      ],
+      "reused_qualified": false,
+      "matches": [
+        [
+          [
+            0,
+            5,
+            3,
+            4,
+            6,
+            2,
+            7,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            5,
+            3,
+            4,
+            6,
+            7,
+            2,
+            1
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "N01",
+      "actual_orders": [
+        [
+          4,
+          3,
+          0,
+          2,
+          1
+        ],
+        [
+          4,
+          0,
+          3,
+          2,
+          1
+        ]
+      ],
+      "generating_class": "distinct",
+      "plant_found": true,
+      "unambiguous": true,
+      "model_counts": {
+        "single": 0,
+        "reused": 0,
+        "distinct": 1
+      },
+      "holdout_maps": {
+        "single": 0,
+        "reused": 0,
+        "distinct": 1
+      },
+      "exact_holdout_classes": [
+        "distinct"
+      ],
+      "reused_qualified": false,
+      "matches": [
+        [
+          [
+            4,
+            3,
+            0,
+            2,
+            1
+          ],
+          [
+            4,
+            0,
+            3,
+            2,
+            1
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "N02",
+      "actual_orders": [
+        [
+          0,
+          2,
+          3,
+          1,
+          4
+        ],
+        [
+          2,
+          0,
+          3,
+          1,
+          4
+        ]
+      ],
+      "generating_class": "distinct",
+      "plant_found": true,
+      "unambiguous": true,
+      "model_counts": {
+        "single": 0,
+        "reused": 0,
+        "distinct": 1
+      },
+      "holdout_maps": {
+        "single": 0,
+        "reused": 0,
+        "distinct": 1
+      },
+      "exact_holdout_classes": [
+        "distinct"
+      ],
+      "reused_qualified": false,
+      "matches": [
+        [
+          [
+            0,
+            2,
+            3,
+            1,
+            4
+          ],
+          [
+            2,
+            0,
+            3,
+            1,
+            4
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "N03",
+      "actual_orders": [
+        [
+          4,
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          4,
+          1,
+          2,
+          3
+        ]
+      ],
+      "generating_class": "distinct",
+      "plant_found": true,
+      "unambiguous": true,
+      "model_counts": {
+        "single": 0,
+        "reused": 0,
+        "distinct": 1
+      },
+      "holdout_maps": {
+        "single": 0,
+        "reused": 0,
+        "distinct": 1
+      },
+      "exact_holdout_classes": [
+        "distinct"
+      ],
+      "reused_qualified": false,
+      "matches": [
+        [
+          [
+            4,
+            0,
+            1,
+            2,
+            3
+          ],
+          [
+            0,
+            4,
+            1,
+            2,
+            3
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "N04",
+      "actual_orders": [
+        [
+          4,
+          1,
+          2,
+          3,
+          0
+        ],
+        [
+          4,
+          1,
+          3,
+          2,
+          0
+        ]
+      ],
+      "generating_class": "distinct",
+      "plant_found": true,
+      "unambiguous": true,
+      "model_counts": {
+        "single": 0,
+        "reused": 0,
+        "distinct": 1
+      },
+      "holdout_maps": {
+        "single": 0,
+        "reused": 0,
+        "distinct": 1
+      },
+      "exact_holdout_classes": [
+        "distinct"
+      ],
+      "reused_qualified": false,
+      "matches": [
+        [
+          [
+            4,
+            1,
+            2,
+            3,
+            0
+          ],
+          [
+            4,
+            1,
+            3,
+            2,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "N05",
+      "actual_orders": [
+        [
+          1,
+          0,
+          3,
+          5,
+          4,
+          2
+        ],
+        [
+          1,
+          3,
+          0,
+          5,
+          4,
+          2
+        ]
+      ],
+      "generating_class": "distinct",
+      "plant_found": true,
+      "unambiguous": true,
+      "model_counts": {
+        "single": 0,
+        "reused": 0,
+        "distinct": 1
+      },
+      "holdout_maps": {
+        "single": 0,
+        "reused": 0,
+        "distinct": 1
+      },
+      "exact_holdout_classes": [
+        "distinct"
+      ],
+      "reused_qualified": false,
+      "matches": [
+        [
+          [
+            1,
+            0,
+            3,
+            5,
+            4,
+            2
+          ],
+          [
+            1,
+            3,
+            0,
+            5,
+            4,
+            2
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "N06",
+      "actual_orders": [
+        [
+          4,
+          0,
+          3,
+          1,
+          2,
+          5
+        ],
+        [
+          4,
+          0,
+          3,
+          1,
+          5,
+          2
+        ]
+      ],
+      "generating_class": "distinct",
+      "plant_found": true,
+      "unambiguous": true,
+      "model_counts": {
+        "single": 0,
+        "reused": 0,
+        "distinct": 1
+      },
+      "holdout_maps": {
+        "single": 0,
+        "reused": 0,
+        "distinct": 1
+      },
+      "exact_holdout_classes": [
+        "distinct"
+      ],
+      "reused_qualified": false,
+      "matches": [
+        [
+          [
+            4,
+            0,
+            3,
+            1,
+            2,
+            5
+          ],
+          [
+            4,
+            0,
+            3,
+            1,
+            5,
+            2
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "N07",
+      "actual_orders": [
+        [
+          3,
+          0,
+          4,
+          1,
+          2,
+          5
+        ],
+        [
+          3,
+          0,
+          1,
+          4,
+          2,
+          5
+        ]
+      ],
+      "generating_class": "distinct",
+      "plant_found": true,
+      "unambiguous": true,
+      "model_counts": {
+        "single": 0,
+        "reused": 0,
+        "distinct": 1
+      },
+      "holdout_maps": {
+        "single": 0,
+        "reused": 0,
+        "distinct": 1
+      },
+      "exact_holdout_classes": [
+        "distinct"
+      ],
+      "reused_qualified": false,
+      "matches": [
+        [
+          [
+            3,
+            0,
+            4,
+            1,
+            2,
+            5
+          ],
+          [
+            3,
+            0,
+            1,
+            4,
+            2,
+            5
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "N08",
+      "actual_orders": [
+        [
+          2,
+          1,
+          4,
+          5,
+          3,
+          0
+        ],
+        [
+          2,
+          1,
+          4,
+          3,
+          5,
+          0
+        ]
+      ],
+      "generating_class": "distinct",
+      "plant_found": true,
+      "unambiguous": true,
+      "model_counts": {
+        "single": 0,
+        "reused": 0,
+        "distinct": 1
+      },
+      "holdout_maps": {
+        "single": 0,
+        "reused": 0,
+        "distinct": 1
+      },
+      "exact_holdout_classes": [
+        "distinct"
+      ],
+      "reused_qualified": false,
+      "matches": [
+        [
+          [
+            2,
+            1,
+            4,
+            5,
+            3,
+            0
+          ],
+          [
+            2,
+            1,
+            4,
+            3,
+            5,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "N09",
+      "actual_orders": [
+        [
+          4,
+          1,
+          6,
+          5,
+          3,
+          2,
+          0
+        ],
+        [
+          4,
+          1,
+          6,
+          5,
+          2,
+          3,
+          0
+        ]
+      ],
+      "generating_class": "distinct",
+      "plant_found": true,
+      "unambiguous": false,
+      "model_counts": {
+        "single": 0,
+        "reused": 1,
+        "distinct": 1
+      },
+      "holdout_maps": {
+        "single": 0,
+        "reused": 1,
+        "distinct": 1
+      },
+      "exact_holdout_classes": [
+        "distinct"
+      ],
+      "reused_qualified": false,
+      "matches": [
+        [
+          [
+            4,
+            1,
+            6,
+            5,
+            3,
+            2,
+            0
+          ],
+          [
+            4,
+            1,
+            6,
+            5,
+            2,
+            3,
+            0
+          ]
+        ],
+        [
+          [
+            4,
+            1,
+            6,
+            5,
+            3,
+            2,
+            0
+          ],
+          [
+            4,
+            1,
+            6,
+            5,
+            3,
+            2,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "N10",
+      "actual_orders": [
+        [
+          5,
+          0,
+          2,
+          1,
+          3,
+          4,
+          6
+        ],
+        [
+          5,
+          2,
+          0,
+          1,
+          3,
+          4,
+          6
+        ]
+      ],
+      "generating_class": "distinct",
+      "plant_found": true,
+      "unambiguous": true,
+      "model_counts": {
+        "single": 0,
+        "reused": 0,
+        "distinct": 2
+      },
+      "holdout_maps": {
+        "single": 0,
+        "reused": 0,
+        "distinct": 2
+      },
+      "exact_holdout_classes": [
+        "distinct"
+      ],
+      "reused_qualified": false,
+      "matches": [
+        [
+          [
+            5,
+            0,
+            2,
+            1,
+            3,
+            4,
+            6
+          ],
+          [
+            5,
+            2,
+            0,
+            1,
+            3,
+            4,
+            6
+          ]
+        ],
+        [
+          [
+            5,
+            0,
+            2,
+            1,
+            3,
+            4,
+            6
+          ],
+          [
+            5,
+            2,
+            0,
+            1,
+            4,
+            3,
+            6
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "N11",
+      "actual_orders": [
+        [
+          6,
+          3,
+          4,
+          2,
+          1,
+          5,
+          0
+        ],
+        [
+          6,
+          3,
+          2,
+          4,
+          1,
+          5,
+          0
+        ]
+      ],
+      "generating_class": "distinct",
+      "plant_found": true,
+      "unambiguous": true,
+      "model_counts": {
+        "single": 0,
+        "reused": 0,
+        "distinct": 2
+      },
+      "holdout_maps": {
+        "single": 0,
+        "reused": 0,
+        "distinct": 2
+      },
+      "exact_holdout_classes": [
+        "distinct"
+      ],
+      "reused_qualified": false,
+      "matches": [
+        [
+          [
+            6,
+            3,
+            4,
+            2,
+            1,
+            5,
+            0
+          ],
+          [
+            6,
+            3,
+            2,
+            4,
+            1,
+            5,
+            0
+          ]
+        ],
+        [
+          [
+            6,
+            3,
+            4,
+            2,
+            1,
+            5,
+            0
+          ],
+          [
+            6,
+            3,
+            2,
+            4,
+            5,
+            1,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "N12",
+      "actual_orders": [
+        [
+          5,
+          4,
+          0,
+          3,
+          2,
+          1,
+          6
+        ],
+        [
+          5,
+          4,
+          3,
+          0,
+          2,
+          1,
+          6
+        ]
+      ],
+      "generating_class": "distinct",
+      "plant_found": true,
+      "unambiguous": true,
+      "model_counts": {
+        "single": 0,
+        "reused": 0,
+        "distinct": 2
+      },
+      "holdout_maps": {
+        "single": 0,
+        "reused": 0,
+        "distinct": 2
+      },
+      "exact_holdout_classes": [
+        "distinct"
+      ],
+      "reused_qualified": false,
+      "matches": [
+        [
+          [
+            5,
+            4,
+            0,
+            3,
+            2,
+            1,
+            6
+          ],
+          [
+            5,
+            4,
+            3,
+            0,
+            1,
+            2,
+            6
+          ]
+        ],
+        [
+          [
+            5,
+            4,
+            0,
+            3,
+            2,
+            1,
+            6
+          ],
+          [
+            5,
+            4,
+            3,
+            0,
+            2,
+            1,
+            6
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "N13",
+      "actual_orders": [
+        [
+          0,
+          4,
+          3,
+          7,
+          2,
+          5,
+          1,
+          6
+        ],
+        [
+          4,
+          0,
+          3,
+          7,
+          2,
+          5,
+          1,
+          6
+        ]
+      ],
+      "generating_class": "distinct",
+      "plant_found": true,
+      "unambiguous": true,
+      "model_counts": {
+        "single": 0,
+        "reused": 0,
+        "distinct": 4
+      },
+      "holdout_maps": {
+        "single": 0,
+        "reused": 0,
+        "distinct": 4
+      },
+      "exact_holdout_classes": [
+        "distinct"
+      ],
+      "reused_qualified": false,
+      "matches": [
+        [
+          [
+            0,
+            4,
+            3,
+            5,
+            2,
+            7,
+            1,
+            6
+          ],
+          [
+            4,
+            0,
+            3,
+            7,
+            2,
+            1,
+            5,
+            6
+          ]
+        ],
+        [
+          [
+            0,
+            4,
+            3,
+            5,
+            2,
+            7,
+            1,
+            6
+          ],
+          [
+            4,
+            0,
+            3,
+            7,
+            2,
+            5,
+            1,
+            6
+          ]
+        ],
+        [
+          [
+            0,
+            4,
+            3,
+            7,
+            2,
+            5,
+            1,
+            6
+          ],
+          [
+            4,
+            0,
+            3,
+            7,
+            2,
+            1,
+            5,
+            6
+          ]
+        ],
+        [
+          [
+            0,
+            4,
+            3,
+            7,
+            2,
+            5,
+            1,
+            6
+          ],
+          [
+            4,
+            0,
+            3,
+            7,
+            2,
+            5,
+            1,
+            6
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "N14",
+      "actual_orders": [
+        [
+          6,
+          2,
+          0,
+          1,
+          5,
+          4,
+          3,
+          7
+        ],
+        [
+          6,
+          2,
+          0,
+          5,
+          1,
+          4,
+          3,
+          7
+        ]
+      ],
+      "generating_class": "distinct",
+      "plant_found": true,
+      "unambiguous": true,
+      "model_counts": {
+        "single": 0,
+        "reused": 0,
+        "distinct": 2
+      },
+      "holdout_maps": {
+        "single": 0,
+        "reused": 0,
+        "distinct": 2
+      },
+      "exact_holdout_classes": [
+        "distinct"
+      ],
+      "reused_qualified": false,
+      "matches": [
+        [
+          [
+            6,
+            2,
+            0,
+            1,
+            5,
+            4,
+            3,
+            7
+          ],
+          [
+            6,
+            2,
+            0,
+            5,
+            1,
+            3,
+            4,
+            7
+          ]
+        ],
+        [
+          [
+            6,
+            2,
+            0,
+            1,
+            5,
+            4,
+            3,
+            7
+          ],
+          [
+            6,
+            2,
+            0,
+            5,
+            1,
+            4,
+            3,
+            7
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "N15",
+      "actual_orders": [
+        [
+          7,
+          2,
+          4,
+          6,
+          3,
+          1,
+          0,
+          5
+        ],
+        [
+          7,
+          2,
+          6,
+          4,
+          3,
+          1,
+          0,
+          5
+        ]
+      ],
+      "generating_class": "distinct",
+      "plant_found": true,
+      "unambiguous": true,
+      "model_counts": {
+        "single": 0,
+        "reused": 0,
+        "distinct": 2
+      },
+      "holdout_maps": {
+        "single": 0,
+        "reused": 0,
+        "distinct": 2
+      },
+      "exact_holdout_classes": [
+        "distinct"
+      ],
+      "reused_qualified": false,
+      "matches": [
+        [
+          [
+            7,
+            2,
+            4,
+            6,
+            3,
+            1,
+            0,
+            5
+          ],
+          [
+            7,
+            2,
+            6,
+            4,
+            3,
+            0,
+            1,
+            5
+          ]
+        ],
+        [
+          [
+            7,
+            2,
+            4,
+            6,
+            3,
+            1,
+            0,
+            5
+          ],
+          [
+            7,
+            2,
+            6,
+            4,
+            3,
+            1,
+            0,
+            5
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "N16",
+      "actual_orders": [
+        [
+          1,
+          4,
+          6,
+          2,
+          7,
+          3,
+          5,
+          0
+        ],
+        [
+          1,
+          4,
+          6,
+          7,
+          2,
+          3,
+          5,
+          0
+        ]
+      ],
+      "generating_class": "distinct",
+      "plant_found": true,
+      "unambiguous": true,
+      "model_counts": {
+        "single": 0,
+        "reused": 0,
+        "distinct": 2
+      },
+      "holdout_maps": {
+        "single": 0,
+        "reused": 0,
+        "distinct": 2
+      },
+      "exact_holdout_classes": [
+        "distinct"
+      ],
+      "reused_qualified": false,
+      "matches": [
+        [
+          [
+            1,
+            4,
+            6,
+            2,
+            7,
+            3,
+            5,
+            0
+          ],
+          [
+            1,
+            4,
+            6,
+            7,
+            2,
+            3,
+            5,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            4,
+            6,
+            2,
+            7,
+            3,
+            5,
+            0
+          ],
+          [
+            1,
+            4,
+            6,
+            7,
+            2,
+            5,
+            3,
+            0
+          ]
+        ]
+      ]
+    }
+  ]
+}
