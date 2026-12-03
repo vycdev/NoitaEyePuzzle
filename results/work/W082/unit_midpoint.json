@@ -1,0 +1,102 @@
+{
+  "matrix": {
+    "6": {
+      "even_phase": {
+        "exact_windows": 0,
+        "has_rival_contradiction": 0,
+        "qualified": 0,
+        "unit_predictions_wrong": 1136
+      },
+      "no_switch": {
+        "exact_windows": 250,
+        "has_rival_contradiction": 0,
+        "qualified": 0,
+        "unit_predictions_wrong": 0
+      },
+      "unit_boundary": {
+        "exact_windows": 250,
+        "has_rival_contradiction": 128,
+        "qualified": 19,
+        "unit_predictions_wrong": 0
+      }
+    },
+    "16": {
+      "even_phase": {
+        "exact_windows": 1,
+        "has_rival_contradiction": 0,
+        "qualified": 0,
+        "unit_predictions_wrong": 1399
+      },
+      "no_switch": {
+        "exact_windows": 582,
+        "has_rival_contradiction": 0,
+        "qualified": 0,
+        "unit_predictions_wrong": 0
+      },
+      "unit_boundary": {
+        "exact_windows": 582,
+        "has_rival_contradiction": 128,
+        "qualified": 107,
+        "unit_predictions_wrong": 0
+      }
+    },
+    "24": {
+      "even_phase": {
+        "exact_windows": 1,
+        "has_rival_contradiction": 0,
+        "qualified": 0,
+        "unit_predictions_wrong": 1454
+      },
+      "no_switch": {
+        "exact_windows": 672,
+        "has_rival_contradiction": 0,
+        "qualified": 0,
+        "unit_predictions_wrong": 0
+      },
+      "unit_boundary": {
+        "exact_windows": 672,
+        "has_rival_contradiction": 128,
+        "qualified": 122,
+        "unit_predictions_wrong": 0
+      }
+    }
+  },
+  "qualifying": {
+    "6": {
+      "even_phase": 0,
+      "no_switch": 0,
+      "unit_boundary": 19
+    },
+    "16": {
+      "even_phase": 0,
+      "no_switch": 0,
+      "unit_boundary": 107
+    },
+    "24": {
+      "even_phase": 0,
+      "no_switch": 0,
+      "unit_boundary": 122
+    }
+  },
+  "recipe": "python3 -B scripts/work/W082/unit_midpoint.py",
+  "runtime_seconds": 6.394533,
+  "seeds": [
+    829001,
+    829128
+  ],
+  "target_rungs": [
+    16,
+    24
+  ],
+  "training_rungs": [
+    6,
+    16,
+    24
+  ],
+  "work_replayed": {
+    "finite_marker_layouts": 12,
+    "physical_glyphs": 483840,
+    "replayed_anchor_positions": 618240,
+    "replayed_target_positions_two_parses": 69120
+  }
+}

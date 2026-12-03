@@ -1,0 +1,982 @@
+{
+  "book_sha256": "e98322160b0161120f0d0ceda251ca7f12a38915d33db6d9517734f4489d6017",
+  "bulk": {
+    "main_answers.json": {
+      "bytes": 194630,
+      "sha256": "c31c6a103ab67cc59613ec08a543a6f5471f0c6a8f0f8545bbe12a8244da9c1a"
+    },
+    "main_inputs.json": {
+      "bytes": 208546,
+      "sha256": "ef9fb1ebbdaa481dbd31f6a2f9eb9c6f337a7dd8121fa1d774aa5ba7ba7b14e8"
+    },
+    "main_predictions.json": {
+      "bytes": 335773,
+      "sha256": "a07ea13d10a1c956af4db9a37f0a02f025585cf59a91ac01d0de2da4ee32237c"
+    }
+  },
+  "four_cell_qualified": false,
+  "four_fit_qualifying_packets": {
+    "four": 0,
+    "one": 0,
+    "persistent": 0
+  },
+  "matrix": {
+    "four": {
+      "four": {
+        "boundary_cells": {
+          "correct": 198,
+          "missing": 42
+        },
+        "boundary_outcomes": {
+          "coverage_only": 31,
+          "hit": 17
+        },
+        "consistent_packets": 8,
+        "interior_cells": {
+          "correct": 146
+        },
+        "qualifying_packets": 0,
+        "withheld_hits": 17
+      },
+      "one": {
+        "boundary_cells": {},
+        "boundary_outcomes": {
+          "inconsistent": 48
+        },
+        "consistent_packets": 0,
+        "interior_cells": {},
+        "qualifying_packets": 0,
+        "withheld_hits": 0
+      },
+      "persistent": {
+        "boundary_cells": {},
+        "boundary_outcomes": {
+          "inconsistent": 48
+        },
+        "consistent_packets": 0,
+        "interior_cells": {},
+        "qualifying_packets": 0,
+        "withheld_hits": 0
+      }
+    },
+    "one": {
+      "four": {
+        "boundary_cells": {},
+        "boundary_outcomes": {
+          "inconsistent": 48
+        },
+        "consistent_packets": 0,
+        "interior_cells": {},
+        "qualifying_packets": 0,
+        "withheld_hits": 0
+      },
+      "one": {
+        "boundary_cells": {
+          "correct": 206,
+          "missing": 34
+        },
+        "boundary_outcomes": {
+          "coverage_only": 34,
+          "hit": 14
+        },
+        "consistent_packets": 8,
+        "interior_cells": {
+          "correct": 146
+        },
+        "qualifying_packets": 1,
+        "withheld_hits": 14
+      },
+      "persistent": {
+        "boundary_cells": {},
+        "boundary_outcomes": {
+          "inconsistent": 48
+        },
+        "consistent_packets": 0,
+        "interior_cells": {},
+        "qualifying_packets": 0,
+        "withheld_hits": 0
+      }
+    },
+    "persistent": {
+      "four": {
+        "boundary_cells": {},
+        "boundary_outcomes": {
+          "inconsistent": 48
+        },
+        "consistent_packets": 0,
+        "interior_cells": {},
+        "qualifying_packets": 0,
+        "withheld_hits": 0
+      },
+      "one": {
+        "boundary_cells": {},
+        "boundary_outcomes": {
+          "inconsistent": 48
+        },
+        "consistent_packets": 0,
+        "interior_cells": {},
+        "qualifying_packets": 0,
+        "withheld_hits": 0
+      },
+      "persistent": {
+        "boundary_cells": {
+          "correct": 230,
+          "missing": 10
+        },
+        "boundary_outcomes": {
+          "coverage_only": 8,
+          "hit": 40
+        },
+        "consistent_packets": 8,
+        "interior_cells": {
+          "correct": 143,
+          "missing": 3
+        },
+        "qualifying_packets": 7,
+        "withheld_hits": 40
+      }
+    }
+  },
+  "normalized_verse_letters": 15407,
+  "packets": [
+    {
+      "models": {
+        "four": {
+          "boundary_outcomes": {
+            "inconsistent": 6
+          },
+          "fit": false,
+          "hits": 0
+        },
+        "one": {
+          "boundary_cells": {
+            "correct": 25,
+            "missing": 5
+          },
+          "boundary_outcomes": {
+            "coverage_only": 5,
+            "hit": 1
+          },
+          "fit": true,
+          "hits": 1,
+          "interior_cells": {
+            "correct": 18
+          }
+        },
+        "persistent": {
+          "boundary_outcomes": {
+            "inconsistent": 6
+          },
+          "fit": false,
+          "hits": 0
+        }
+      },
+      "planted": "one",
+      "seed": 82001
+    },
+    {
+      "models": {
+        "four": {
+          "boundary_cells": {
+            "correct": 25,
+            "missing": 5
+          },
+          "boundary_outcomes": {
+            "coverage_only": 3,
+            "hit": 3
+          },
+          "fit": true,
+          "hits": 3,
+          "interior_cells": {
+            "correct": 18
+          }
+        },
+        "one": {
+          "boundary_outcomes": {
+            "inconsistent": 6
+          },
+          "fit": false,
+          "hits": 0
+        },
+        "persistent": {
+          "boundary_outcomes": {
+            "inconsistent": 6
+          },
+          "fit": false,
+          "hits": 0
+        }
+      },
+      "planted": "four",
+      "seed": 82001
+    },
+    {
+      "models": {
+        "four": {
+          "boundary_outcomes": {
+            "inconsistent": 6
+          },
+          "fit": false,
+          "hits": 0
+        },
+        "one": {
+          "boundary_outcomes": {
+            "inconsistent": 6
+          },
+          "fit": false,
+          "hits": 0
+        },
+        "persistent": {
+          "boundary_cells": {
+            "correct": 27,
+            "missing": 3
+          },
+          "boundary_outcomes": {
+            "coverage_only": 3,
+            "hit": 3
+          },
+          "fit": true,
+          "hits": 3,
+          "interior_cells": {
+            "correct": 18
+          }
+        }
+      },
+      "planted": "persistent",
+      "seed": 82001
+    },
+    {
+      "models": {
+        "four": {
+          "boundary_outcomes": {
+            "inconsistent": 6
+          },
+          "fit": false,
+          "hits": 0
+        },
+        "one": {
+          "boundary_cells": {
+            "correct": 25,
+            "missing": 5
+          },
+          "boundary_outcomes": {
+            "coverage_only": 5,
+            "hit": 1
+          },
+          "fit": true,
+          "hits": 1,
+          "interior_cells": {
+            "correct": 16
+          }
+        },
+        "persistent": {
+          "boundary_outcomes": {
+            "inconsistent": 6
+          },
+          "fit": false,
+          "hits": 0
+        }
+      },
+      "planted": "one",
+      "seed": 82002
+    },
+    {
+      "models": {
+        "four": {
+          "boundary_cells": {
+            "correct": 24,
+            "missing": 6
+          },
+          "boundary_outcomes": {
+            "coverage_only": 5,
+            "hit": 1
+          },
+          "fit": true,
+          "hits": 1,
+          "interior_cells": {
+            "correct": 16
+          }
+        },
+        "one": {
+          "boundary_outcomes": {
+            "inconsistent": 6
+          },
+          "fit": false,
+          "hits": 0
+        },
+        "persistent": {
+          "boundary_outcomes": {
+            "inconsistent": 6
+          },
+          "fit": false,
+          "hits": 0
+        }
+      },
+      "planted": "four",
+      "seed": 82002
+    },
+    {
+      "models": {
+        "four": {
+          "boundary_outcomes": {
+            "inconsistent": 6
+          },
+          "fit": false,
+          "hits": 0
+        },
+        "one": {
+          "boundary_outcomes": {
+            "inconsistent": 6
+          },
+          "fit": false,
+          "hits": 0
+        },
+        "persistent": {
+          "boundary_cells": {
+            "correct": 30
+          },
+          "boundary_outcomes": {
+            "hit": 6
+          },
+          "fit": true,
+          "hits": 6,
+          "interior_cells": {
+            "correct": 16
+          }
+        }
+      },
+      "planted": "persistent",
+      "seed": 82002
+    },
+    {
+      "models": {
+        "four": {
+          "boundary_outcomes": {
+            "inconsistent": 6
+          },
+          "fit": false,
+          "hits": 0
+        },
+        "one": {
+          "boundary_cells": {
+            "correct": 26,
+            "missing": 4
+          },
+          "boundary_outcomes": {
+            "coverage_only": 4,
+            "hit": 2
+          },
+          "fit": true,
+          "hits": 2,
+          "interior_cells": {
+            "correct": 22
+          }
+        },
+        "persistent": {
+          "boundary_outcomes": {
+            "inconsistent": 6
+          },
+          "fit": false,
+          "hits": 0
+        }
+      },
+      "planted": "one",
+      "seed": 82003
+    },
+    {
+      "models": {
+        "four": {
+          "boundary_cells": {
+            "correct": 24,
+            "missing": 6
+          },
+          "boundary_outcomes": {
+            "coverage_only": 4,
+            "hit": 2
+          },
+          "fit": true,
+          "hits": 2,
+          "interior_cells": {
+            "correct": 22
+          }
+        },
+        "one": {
+          "boundary_outcomes": {
+            "inconsistent": 6
+          },
+          "fit": false,
+          "hits": 0
+        },
+        "persistent": {
+          "boundary_outcomes": {
+            "inconsistent": 6
+          },
+          "fit": false,
+          "hits": 0
+        }
+      },
+      "planted": "four",
+      "seed": 82003
+    },
+    {
+      "models": {
+        "four": {
+          "boundary_outcomes": {
+            "inconsistent": 6
+          },
+          "fit": false,
+          "hits": 0
+        },
+        "one": {
+          "boundary_outcomes": {
+            "inconsistent": 6
+          },
+          "fit": false,
+          "hits": 0
+        },
+        "persistent": {
+          "boundary_cells": {
+            "correct": 30
+          },
+          "boundary_outcomes": {
+            "hit": 6
+          },
+          "fit": true,
+          "hits": 6,
+          "interior_cells": {
+            "correct": 20,
+            "missing": 2
+          }
+        }
+      },
+      "planted": "persistent",
+      "seed": 82003
+    },
+    {
+      "models": {
+        "four": {
+          "boundary_outcomes": {
+            "inconsistent": 6
+          },
+          "fit": false,
+          "hits": 0
+        },
+        "one": {
+          "boundary_cells": {
+            "correct": 25,
+            "missing": 5
+          },
+          "boundary_outcomes": {
+            "coverage_only": 5,
+            "hit": 1
+          },
+          "fit": true,
+          "hits": 1,
+          "interior_cells": {
+            "correct": 16
+          }
+        },
+        "persistent": {
+          "boundary_outcomes": {
+            "inconsistent": 6
+          },
+          "fit": false,
+          "hits": 0
+        }
+      },
+      "planted": "one",
+      "seed": 82004
+    },
+    {
+      "models": {
+        "four": {
+          "boundary_cells": {
+            "correct": 22,
+            "missing": 8
+          },
+          "boundary_outcomes": {
+            "coverage_only": 5,
+            "hit": 1
+          },
+          "fit": true,
+          "hits": 1,
+          "interior_cells": {
+            "correct": 16
+          }
+        },
+        "one": {
+          "boundary_outcomes": {
+            "inconsistent": 6
+          },
+          "fit": false,
+          "hits": 0
+        },
+        "persistent": {
+          "boundary_outcomes": {
+            "inconsistent": 6
+          },
+          "fit": false,
+          "hits": 0
+        }
+      },
+      "planted": "four",
+      "seed": 82004
+    },
+    {
+      "models": {
+        "four": {
+          "boundary_outcomes": {
+            "inconsistent": 6
+          },
+          "fit": false,
+          "hits": 0
+        },
+        "one": {
+          "boundary_outcomes": {
+            "inconsistent": 6
+          },
+          "fit": false,
+          "hits": 0
+        },
+        "persistent": {
+          "boundary_cells": {
+            "correct": 30
+          },
+          "boundary_outcomes": {
+            "hit": 6
+          },
+          "fit": true,
+          "hits": 6,
+          "interior_cells": {
+            "correct": 16
+          }
+        }
+      },
+      "planted": "persistent",
+      "seed": 82004
+    },
+    {
+      "models": {
+        "four": {
+          "boundary_outcomes": {
+            "inconsistent": 6
+          },
+          "fit": false,
+          "hits": 0
+        },
+        "one": {
+          "boundary_cells": {
+            "correct": 25,
+            "missing": 5
+          },
+          "boundary_outcomes": {
+            "coverage_only": 5,
+            "hit": 1
+          },
+          "fit": true,
+          "hits": 1,
+          "interior_cells": {
+            "correct": 22
+          }
+        },
+        "persistent": {
+          "boundary_outcomes": {
+            "inconsistent": 6
+          },
+          "fit": false,
+          "hits": 0
+        }
+      },
+      "planted": "one",
+      "seed": 82005
+    },
+    {
+      "models": {
+        "four": {
+          "boundary_cells": {
+            "correct": 27,
+            "missing": 3
+          },
+          "boundary_outcomes": {
+            "coverage_only": 3,
+            "hit": 3
+          },
+          "fit": true,
+          "hits": 3,
+          "interior_cells": {
+            "correct": 22
+          }
+        },
+        "one": {
+          "boundary_outcomes": {
+            "inconsistent": 6
+          },
+          "fit": false,
+          "hits": 0
+        },
+        "persistent": {
+          "boundary_outcomes": {
+            "inconsistent": 6
+          },
+          "fit": false,
+          "hits": 0
+        }
+      },
+      "planted": "four",
+      "seed": 82005
+    },
+    {
+      "models": {
+        "four": {
+          "boundary_outcomes": {
+            "inconsistent": 6
+          },
+          "fit": false,
+          "hits": 0
+        },
+        "one": {
+          "boundary_outcomes": {
+            "inconsistent": 6
+          },
+          "fit": false,
+          "hits": 0
+        },
+        "persistent": {
+          "boundary_cells": {
+            "correct": 28,
+            "missing": 2
+          },
+          "boundary_outcomes": {
+            "coverage_only": 2,
+            "hit": 4
+          },
+          "fit": true,
+          "hits": 4,
+          "interior_cells": {
+            "correct": 21,
+            "missing": 1
+          }
+        }
+      },
+      "planted": "persistent",
+      "seed": 82005
+    },
+    {
+      "models": {
+        "four": {
+          "boundary_outcomes": {
+            "inconsistent": 6
+          },
+          "fit": false,
+          "hits": 0
+        },
+        "one": {
+          "boundary_cells": {
+            "correct": 26,
+            "missing": 4
+          },
+          "boundary_outcomes": {
+            "coverage_only": 4,
+            "hit": 2
+          },
+          "fit": true,
+          "hits": 2,
+          "interior_cells": {
+            "correct": 22
+          }
+        },
+        "persistent": {
+          "boundary_outcomes": {
+            "inconsistent": 6
+          },
+          "fit": false,
+          "hits": 0
+        }
+      },
+      "planted": "one",
+      "seed": 82006
+    },
+    {
+      "models": {
+        "four": {
+          "boundary_cells": {
+            "correct": 26,
+            "missing": 4
+          },
+          "boundary_outcomes": {
+            "coverage_only": 4,
+            "hit": 2
+          },
+          "fit": true,
+          "hits": 2,
+          "interior_cells": {
+            "correct": 22
+          }
+        },
+        "one": {
+          "boundary_outcomes": {
+            "inconsistent": 6
+          },
+          "fit": false,
+          "hits": 0
+        },
+        "persistent": {
+          "boundary_outcomes": {
+            "inconsistent": 6
+          },
+          "fit": false,
+          "hits": 0
+        }
+      },
+      "planted": "four",
+      "seed": 82006
+    },
+    {
+      "models": {
+        "four": {
+          "boundary_outcomes": {
+            "inconsistent": 6
+          },
+          "fit": false,
+          "hits": 0
+        },
+        "one": {
+          "boundary_outcomes": {
+            "inconsistent": 6
+          },
+          "fit": false,
+          "hits": 0
+        },
+        "persistent": {
+          "boundary_cells": {
+            "correct": 30
+          },
+          "boundary_outcomes": {
+            "hit": 6
+          },
+          "fit": true,
+          "hits": 6,
+          "interior_cells": {
+            "correct": 22
+          }
+        }
+      },
+      "planted": "persistent",
+      "seed": 82006
+    },
+    {
+      "models": {
+        "four": {
+          "boundary_outcomes": {
+            "inconsistent": 6
+          },
+          "fit": false,
+          "hits": 0
+        },
+        "one": {
+          "boundary_cells": {
+            "correct": 26,
+            "missing": 4
+          },
+          "boundary_outcomes": {
+            "coverage_only": 4,
+            "hit": 2
+          },
+          "fit": true,
+          "hits": 2,
+          "interior_cells": {
+            "correct": 12
+          }
+        },
+        "persistent": {
+          "boundary_outcomes": {
+            "inconsistent": 6
+          },
+          "fit": false,
+          "hits": 0
+        }
+      },
+      "planted": "one",
+      "seed": 82007
+    },
+    {
+      "models": {
+        "four": {
+          "boundary_cells": {
+            "correct": 26,
+            "missing": 4
+          },
+          "boundary_outcomes": {
+            "coverage_only": 3,
+            "hit": 3
+          },
+          "fit": true,
+          "hits": 3,
+          "interior_cells": {
+            "correct": 12
+          }
+        },
+        "one": {
+          "boundary_outcomes": {
+            "inconsistent": 6
+          },
+          "fit": false,
+          "hits": 0
+        },
+        "persistent": {
+          "boundary_outcomes": {
+            "inconsistent": 6
+          },
+          "fit": false,
+          "hits": 0
+        }
+      },
+      "planted": "four",
+      "seed": 82007
+    },
+    {
+      "models": {
+        "four": {
+          "boundary_outcomes": {
+            "inconsistent": 6
+          },
+          "fit": false,
+          "hits": 0
+        },
+        "one": {
+          "boundary_outcomes": {
+            "inconsistent": 6
+          },
+          "fit": false,
+          "hits": 0
+        },
+        "persistent": {
+          "boundary_cells": {
+            "correct": 28,
+            "missing": 2
+          },
+          "boundary_outcomes": {
+            "coverage_only": 1,
+            "hit": 5
+          },
+          "fit": true,
+          "hits": 5,
+          "interior_cells": {
+            "correct": 12
+          }
+        }
+      },
+      "planted": "persistent",
+      "seed": 82007
+    },
+    {
+      "models": {
+        "four": {
+          "boundary_outcomes": {
+            "inconsistent": 6
+          },
+          "fit": false,
+          "hits": 0
+        },
+        "one": {
+          "boundary_cells": {
+            "correct": 28,
+            "missing": 2
+          },
+          "boundary_outcomes": {
+            "coverage_only": 2,
+            "hit": 4
+          },
+          "fit": true,
+          "hits": 4,
+          "interior_cells": {
+            "correct": 18
+          }
+        },
+        "persistent": {
+          "boundary_outcomes": {
+            "inconsistent": 6
+          },
+          "fit": false,
+          "hits": 0
+        }
+      },
+      "planted": "one",
+      "seed": 82008
+    },
+    {
+      "models": {
+        "four": {
+          "boundary_cells": {
+            "correct": 24,
+            "missing": 6
+          },
+          "boundary_outcomes": {
+            "coverage_only": 4,
+            "hit": 2
+          },
+          "fit": true,
+          "hits": 2,
+          "interior_cells": {
+            "correct": 18
+          }
+        },
+        "one": {
+          "boundary_outcomes": {
+            "inconsistent": 6
+          },
+          "fit": false,
+          "hits": 0
+        },
+        "persistent": {
+          "boundary_outcomes": {
+            "inconsistent": 6
+          },
+          "fit": false,
+          "hits": 0
+        }
+      },
+      "planted": "four",
+      "seed": 82008
+    },
+    {
+      "models": {
+        "four": {
+          "boundary_outcomes": {
+            "inconsistent": 6
+          },
+          "fit": false,
+          "hits": 0
+        },
+        "one": {
+          "boundary_outcomes": {
+            "inconsistent": 6
+          },
+          "fit": false,
+          "hits": 0
+        },
+        "persistent": {
+          "boundary_cells": {
+            "correct": 27,
+            "missing": 3
+          },
+          "boundary_outcomes": {
+            "coverage_only": 2,
+            "hit": 4
+          },
+          "fit": true,
+          "hits": 4,
+          "interior_cells": {
+            "correct": 18
+          }
+        }
+      },
+      "planted": "persistent",
+      "seed": 82008
+    }
+  ],
+  "recipe": [
+    "python3 -B scripts/work/W082/screen.py generate",
+    "python3 -B scripts/work/W082/screen.py select",
+    "python3 -B scripts/work/W082/screen.py score --seal a07ea13d10a1c956af4db9a37f0a02f025585cf59a91ac01d0de2da4ee32237c"
+  ]
+}
