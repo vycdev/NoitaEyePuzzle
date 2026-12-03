@@ -1,0 +1,2567 @@
+{
+  "answers_sha256": "5c17ba1670eaae650b9faf8a9f28df80d7fc5078f746a44b9ed898cf8a7831a8",
+  "audit_wall_seconds": 1.805094875,
+  "emissions": 1472,
+  "forecast_wall_seconds": 184.4537525,
+  "forecasts_sha256": "956229abfac8de184d41d72e4aef0adb5aced4701d9fcb9e62aec95d40d08abc",
+  "public_sha256": "e51d8e4b03bd013bdbd7b4a6997b8a83d51c6a2a15d165a2aa7cdc52369b901d",
+  "rows": {
+    "EN0/mixed": {
+      "assignments": 0,
+      "branches": {},
+      "cpu_seconds": 3.0641220000000002,
+      "status": "UNSAT"
+    },
+    "EN0/plant": {
+      "assignments": 1,
+      "branches": {
+        "66,60": 1
+      },
+      "cpu_seconds": 2.878333,
+      "forecast_result": {
+        "cross_window": 6,
+        "errors": 0,
+        "forecasts": 9
+      },
+      "forecasts": [
+        [
+          null,
+          null,
+          1,
+          11,
+          null,
+          null,
+          null,
+          null,
+          42,
+          35,
+          null,
+          null
+        ],
+        [
+          null,
+          57,
+          null,
+          null,
+          67,
+          null,
+          33,
+          45,
+          null,
+          null,
+          13,
+          null
+        ]
+      ],
+      "known_slopes": {
+        "cross_window": 6,
+        "errors": 0,
+        "forecasts": 9,
+        "forecasts_by_window": [
+          [
+            null,
+            null,
+            1,
+            11,
+            null,
+            null,
+            null,
+            null,
+            42,
+            35,
+            null,
+            null
+          ],
+          [
+            null,
+            57,
+            null,
+            null,
+            67,
+            null,
+            33,
+            45,
+            null,
+            null,
+            13,
+            null
+          ]
+        ],
+        "held_out": [
+          [
+            38,
+            46,
+            1,
+            11,
+            41,
+            29,
+            69,
+            74,
+            42,
+            35,
+            8,
+            34
+          ],
+          [
+            17,
+            57,
+            46,
+            82,
+            67,
+            37,
+            33,
+            45,
+            59,
+            2,
+            13,
+            65
+          ]
+        ],
+        "local": 0,
+        "local_by_window": [
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        ],
+        "oracle_cross": 6,
+        "oracle_full": 24,
+        "oracle_local": 3,
+        "oracle_pooled": 9,
+        "shared_names": 3
+      },
+      "source": [
+        {
+          "index": 1190,
+          "last_line": 16054,
+          "line": 16053,
+          "rune": 28
+        },
+        {
+          "index": 9053,
+          "last_line": 16683,
+          "line": 16682,
+          "rune": 29
+        }
+      ],
+      "status": "SAT",
+      "true_hidden_slopes": [
+        66,
+        60
+      ]
+    },
+    "EN1/mixed": {
+      "assignments": 0,
+      "branches": {},
+      "cpu_seconds": 2.5086499999999994,
+      "status": "UNSAT"
+    },
+    "EN1/plant": {
+      "assignments": 1,
+      "branches": {
+        "15,49": 1
+      },
+      "cpu_seconds": 2.955108,
+      "forecast_result": {
+        "cross_window": 5,
+        "errors": 0,
+        "forecasts": 8
+      },
+      "forecasts": [
+        [
+          null,
+          61,
+          74,
+          null,
+          40,
+          64,
+          null,
+          null,
+          null,
+          null,
+          46,
+          null
+        ],
+        [
+          null,
+          null,
+          12,
+          40,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          82
+        ]
+      ],
+      "known_slopes": {
+        "cross_window": 5,
+        "errors": 0,
+        "forecasts": 8,
+        "forecasts_by_window": [
+          [
+            null,
+            61,
+            74,
+            null,
+            40,
+            64,
+            null,
+            null,
+            null,
+            null,
+            46,
+            null
+          ],
+          [
+            null,
+            null,
+            12,
+            40,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            82
+          ]
+        ],
+        "held_out": [
+          [
+            29,
+            61,
+            74,
+            28,
+            40,
+            64,
+            6,
+            81,
+            6,
+            30,
+            46,
+            58
+          ],
+          [
+            28,
+            58,
+            12,
+            40,
+            8,
+            38,
+            7,
+            21,
+            51,
+            63,
+            51,
+            82
+          ]
+        ],
+        "local": 1,
+        "local_by_window": [
+          [
+            null,
+            null,
+            74,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        ],
+        "oracle_cross": 5,
+        "oracle_full": 24,
+        "oracle_local": 3,
+        "oracle_pooled": 8,
+        "shared_names": 3
+      },
+      "source": [
+        {
+          "index": 370,
+          "last_line": 16970,
+          "line": 16969,
+          "rune": 30
+        },
+        {
+          "index": 12580,
+          "last_line": 13127,
+          "line": 13126,
+          "rune": 23
+        }
+      ],
+      "status": "SAT",
+      "true_hidden_slopes": [
+        15,
+        49
+      ]
+    },
+    "EN2/mixed": {
+      "assignments": 0,
+      "branches": {},
+      "cpu_seconds": 2.8435679999999994,
+      "status": "UNSAT"
+    },
+    "EN2/plant": {
+      "assignments": 1,
+      "branches": {
+        "77,11": 1
+      },
+      "cpu_seconds": 3.2378540000000005,
+      "forecast_result": {
+        "cross_window": 5,
+        "errors": 0,
+        "forecasts": 12
+      },
+      "forecasts": [
+        [
+          13,
+          null,
+          null,
+          46,
+          9,
+          33,
+          null,
+          null,
+          null,
+          6,
+          null,
+          null
+        ],
+        [
+          null,
+          70,
+          4,
+          null,
+          null,
+          82,
+          39,
+          null,
+          4,
+          null,
+          68,
+          2
+        ]
+      ],
+      "known_slopes": {
+        "cross_window": 5,
+        "errors": 0,
+        "forecasts": 12,
+        "forecasts_by_window": [
+          [
+            13,
+            null,
+            null,
+            46,
+            9,
+            33,
+            null,
+            null,
+            null,
+            6,
+            null,
+            null
+          ],
+          [
+            null,
+            70,
+            4,
+            null,
+            null,
+            82,
+            39,
+            null,
+            4,
+            null,
+            68,
+            2
+          ]
+        ],
+        "held_out": [
+          [
+            13,
+            76,
+            21,
+            46,
+            9,
+            33,
+            69,
+            11,
+            3,
+            6,
+            29,
+            47
+          ],
+          [
+            1,
+            70,
+            4,
+            67,
+            77,
+            82,
+            39,
+            67,
+            4,
+            1,
+            68,
+            2
+          ]
+        ],
+        "local": 0,
+        "local_by_window": [
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        ],
+        "oracle_cross": 5,
+        "oracle_full": 24,
+        "oracle_local": 7,
+        "oracle_pooled": 12,
+        "shared_names": 6
+      },
+      "source": [
+        {
+          "index": 5813,
+          "last_line": 14301,
+          "line": 14300,
+          "rune": 25
+        },
+        {
+          "index": 14600,
+          "last_line": 14641,
+          "line": 14640,
+          "rune": 25
+        }
+      ],
+      "status": "SAT",
+      "true_hidden_slopes": [
+        77,
+        11
+      ]
+    },
+    "EN3/mixed": {
+      "assignments": 0,
+      "branches": {},
+      "cpu_seconds": 2.908332999999999,
+      "status": "UNSAT"
+    },
+    "EN3/plant": {
+      "assignments": 1,
+      "branches": {
+        "47,63": 1
+      },
+      "cpu_seconds": 3.001811,
+      "forecast_result": {
+        "cross_window": 3,
+        "errors": 0,
+        "forecasts": 8
+      },
+      "forecasts": [
+        [
+          null,
+          50,
+          null,
+          null,
+          49,
+          31,
+          null,
+          null,
+          null,
+          null,
+          null,
+          57
+        ],
+        [
+          null,
+          25,
+          null,
+          null,
+          null,
+          null,
+          null,
+          23,
+          null,
+          24,
+          32,
+          null
+        ]
+      ],
+      "known_slopes": {
+        "cross_window": 3,
+        "errors": 0,
+        "forecasts": 8,
+        "forecasts_by_window": [
+          [
+            null,
+            50,
+            null,
+            null,
+            49,
+            31,
+            null,
+            null,
+            null,
+            null,
+            null,
+            57
+          ],
+          [
+            null,
+            25,
+            null,
+            null,
+            null,
+            null,
+            null,
+            23,
+            null,
+            24,
+            32,
+            null
+          ]
+        ],
+        "held_out": [
+          [
+            54,
+            50,
+            76,
+            59,
+            49,
+            31,
+            71,
+            70,
+            10,
+            78,
+            7,
+            57
+          ],
+          [
+            75,
+            25,
+            61,
+            21,
+            73,
+            30,
+            29,
+            23,
+            77,
+            24,
+            32,
+            79
+          ]
+        ],
+        "local": 2,
+        "local_by_window": [
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            null,
+            25,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            24,
+            null,
+            null
+          ]
+        ],
+        "oracle_cross": 3,
+        "oracle_full": 24,
+        "oracle_local": 5,
+        "oracle_pooled": 8,
+        "shared_names": 3
+      },
+      "source": [
+        {
+          "index": 17749,
+          "last_line": 13335,
+          "line": 13334,
+          "rune": 23
+        },
+        {
+          "index": 14739,
+          "last_line": 15353,
+          "line": 15352,
+          "rune": 26
+        }
+      ],
+      "status": "SAT",
+      "true_hidden_slopes": [
+        47,
+        63
+      ]
+    },
+    "EN4/mixed": {
+      "assignments": 0,
+      "branches": {},
+      "cpu_seconds": 3.250108000000001,
+      "status": "UNSAT"
+    },
+    "EN4/plant": {
+      "assignments": 1,
+      "branches": {
+        "5,62": 1
+      },
+      "cpu_seconds": 2.8122219999999984,
+      "forecast_result": {
+        "cross_window": 4,
+        "errors": 0,
+        "forecasts": 9
+      },
+      "forecasts": [
+        [
+          20,
+          null,
+          null,
+          null,
+          null,
+          null,
+          76,
+          62,
+          33,
+          null,
+          10,
+          null
+        ],
+        [
+          45,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          59,
+          null,
+          0,
+          37,
+          null
+        ]
+      ],
+      "known_slopes": {
+        "cross_window": 4,
+        "errors": 0,
+        "forecasts": 9,
+        "forecasts_by_window": [
+          [
+            20,
+            null,
+            null,
+            null,
+            null,
+            null,
+            76,
+            62,
+            33,
+            null,
+            10,
+            null
+          ],
+          [
+            45,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            59,
+            null,
+            0,
+            37,
+            null
+          ]
+        ],
+        "held_out": [
+          [
+            20,
+            31,
+            67,
+            48,
+            35,
+            14,
+            76,
+            62,
+            33,
+            22,
+            10,
+            28
+          ],
+          [
+            45,
+            52,
+            79,
+            54,
+            75,
+            12,
+            48,
+            59,
+            72,
+            0,
+            37,
+            73
+          ]
+        ],
+        "local": 3,
+        "local_by_window": [
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            76,
+            62,
+            null,
+            null,
+            10,
+            null
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        ],
+        "oracle_cross": 4,
+        "oracle_full": 24,
+        "oracle_local": 5,
+        "oracle_pooled": 9,
+        "shared_names": 1
+      },
+      "source": [
+        {
+          "index": 13456,
+          "last_line": 14598,
+          "line": 14597,
+          "rune": 25
+        },
+        {
+          "index": 6618,
+          "last_line": 16264,
+          "line": 16263,
+          "rune": 28
+        }
+      ],
+      "status": "SAT",
+      "true_hidden_slopes": [
+        5,
+        62
+      ]
+    },
+    "EN5/mixed": {
+      "assignments": 0,
+      "branches": {},
+      "cpu_seconds": 2.9951539999999994,
+      "status": "UNSAT"
+    },
+    "EN5/plant": {
+      "assignments": 20,
+      "branches": {
+        "68,28": 20
+      },
+      "cpu_seconds": 3.0147440000000003,
+      "forecast_result": {
+        "cross_window": 2,
+        "errors": 0,
+        "forecasts": 4
+      },
+      "forecasts": [
+        [
+          48,
+          66,
+          null,
+          59,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          79,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      ],
+      "known_slopes": {
+        "cross_window": 2,
+        "errors": 0,
+        "forecasts": 4,
+        "forecasts_by_window": [
+          [
+            48,
+            66,
+            null,
+            59,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            null,
+            null,
+            null,
+            79,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        ],
+        "held_out": [
+          [
+            48,
+            66,
+            63,
+            59,
+            63,
+            12,
+            56,
+            71,
+            56,
+            10,
+            21,
+            10
+          ],
+          [
+            30,
+            43,
+            30,
+            79,
+            43,
+            60,
+            43,
+            61,
+            10,
+            15,
+            18,
+            39
+          ]
+        ],
+        "local": 2,
+        "local_by_window": [
+          [
+            48,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            null,
+            null,
+            null,
+            79,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        ],
+        "oracle_cross": 2,
+        "oracle_full": 24,
+        "oracle_local": 3,
+        "oracle_pooled": 5,
+        "shared_names": 2
+      },
+      "source": [
+        {
+          "index": 279,
+          "last_line": 16328,
+          "line": 16327,
+          "rune": 29
+        },
+        {
+          "index": 18078,
+          "last_line": 13349,
+          "line": 13348,
+          "rune": 23
+        }
+      ],
+      "status": "SAT",
+      "true_hidden_slopes": [
+        68,
+        28
+      ]
+    },
+    "EN6/mixed": {
+      "assignments": 0,
+      "branches": {},
+      "cpu_seconds": 3.429427000000004,
+      "status": "UNSAT"
+    },
+    "EN6/plant": {
+      "assignments": 1,
+      "branches": {
+        "70,1": 1
+      },
+      "cpu_seconds": 3.180221000000003,
+      "forecast_result": {
+        "cross_window": 4,
+        "errors": 0,
+        "forecasts": 9
+      },
+      "forecasts": [
+        [
+          null,
+          null,
+          71,
+          12,
+          null,
+          82,
+          null,
+          8,
+          null,
+          17,
+          66,
+          39
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          34,
+          null,
+          18
+        ]
+      ],
+      "known_slopes": {
+        "cross_window": 4,
+        "errors": 0,
+        "forecasts": 9,
+        "forecasts_by_window": [
+          [
+            null,
+            null,
+            71,
+            12,
+            null,
+            82,
+            null,
+            8,
+            null,
+            17,
+            66,
+            39
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            34,
+            null,
+            18
+          ]
+        ],
+        "held_out": [
+          [
+            48,
+            27,
+            71,
+            12,
+            53,
+            82,
+            21,
+            8,
+            10,
+            17,
+            66,
+            39
+          ],
+          [
+            65,
+            54,
+            53,
+            11,
+            75,
+            72,
+            62,
+            31,
+            13,
+            34,
+            13,
+            18
+          ]
+        ],
+        "local": 1,
+        "local_by_window": [
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            18
+          ]
+        ],
+        "oracle_cross": 4,
+        "oracle_full": 24,
+        "oracle_local": 5,
+        "oracle_pooled": 9,
+        "shared_names": 2
+      },
+      "source": [
+        {
+          "index": 3130,
+          "last_line": 11752,
+          "line": 11751,
+          "rune": 21
+        },
+        {
+          "index": 7283,
+          "last_line": 16611,
+          "line": 16610,
+          "rune": 29
+        }
+      ],
+      "status": "SAT",
+      "true_hidden_slopes": [
+        70,
+        1
+      ]
+    },
+    "EN7/mixed": {
+      "assignments": 1,
+      "branches": {
+        "71,44": 1
+      },
+      "cpu_seconds": 13.456522,
+      "status": "SAT"
+    },
+    "EN7/plant": {
+      "assignments": 1,
+      "branches": {
+        "27,50": 1
+      },
+      "cpu_seconds": 3.0079700000000003,
+      "forecast_result": {
+        "cross_window": 5,
+        "errors": 0,
+        "forecasts": 11
+      },
+      "forecasts": [
+        [
+          null,
+          67,
+          29,
+          80,
+          81,
+          58,
+          null,
+          67,
+          null,
+          null,
+          79,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          49,
+          67,
+          null,
+          null,
+          null,
+          14,
+          null,
+          81
+        ]
+      ],
+      "known_slopes": {
+        "cross_window": 5,
+        "errors": 0,
+        "forecasts": 11,
+        "forecasts_by_window": [
+          [
+            null,
+            67,
+            29,
+            80,
+            81,
+            58,
+            null,
+            67,
+            null,
+            null,
+            79,
+            null
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            49,
+            67,
+            null,
+            null,
+            null,
+            14,
+            null,
+            81
+          ]
+        ],
+        "held_out": [
+          [
+            25,
+            67,
+            29,
+            80,
+            81,
+            58,
+            72,
+            67,
+            53,
+            65,
+            79,
+            54
+          ],
+          [
+            18,
+            45,
+            2,
+            39,
+            49,
+            67,
+            57,
+            40,
+            11,
+            14,
+            77,
+            81
+          ]
+        ],
+        "local": 0,
+        "local_by_window": [
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        ],
+        "oracle_cross": 5,
+        "oracle_full": 24,
+        "oracle_local": 6,
+        "oracle_pooled": 11,
+        "shared_names": 5
+      },
+      "source": [
+        {
+          "index": 4481,
+          "last_line": 17140,
+          "line": 17139,
+          "rune": 30
+        },
+        {
+          "index": 6181,
+          "last_line": 11879,
+          "line": 11878,
+          "rune": 21
+        }
+      ],
+      "status": "SAT",
+      "true_hidden_slopes": [
+        27,
+        50
+      ]
+    },
+    "FI0/mixed": {
+      "assignments": 0,
+      "branches": {},
+      "cpu_seconds": 2.906769000000004,
+      "status": "UNSAT"
+    },
+    "FI0/plant": {
+      "assignments": 1,
+      "branches": {
+        "12,25": 1
+      },
+      "cpu_seconds": 3.0313519999999983,
+      "forecast_result": {
+        "cross_window": 3,
+        "errors": 0,
+        "forecasts": 6
+      },
+      "forecasts": [
+        [
+          null,
+          8,
+          null,
+          null,
+          null,
+          0,
+          null,
+          null,
+          61,
+          68,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          19,
+          null,
+          null,
+          8,
+          null
+        ]
+      ],
+      "known_slopes": {
+        "cross_window": 3,
+        "errors": 0,
+        "forecasts": 6,
+        "forecasts_by_window": [
+          [
+            null,
+            8,
+            null,
+            null,
+            null,
+            0,
+            null,
+            null,
+            61,
+            68,
+            null,
+            null
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            19,
+            null,
+            null,
+            8,
+            null
+          ]
+        ],
+        "held_out": [
+          [
+            76,
+            8,
+            33,
+            53,
+            20,
+            0,
+            4,
+            40,
+            61,
+            68,
+            36,
+            15
+          ],
+          [
+            60,
+            50,
+            47,
+            58,
+            31,
+            29,
+            9,
+            19,
+            75,
+            33,
+            8,
+            37
+          ]
+        ],
+        "local": 0,
+        "local_by_window": [
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        ],
+        "oracle_cross": 3,
+        "oracle_full": 24,
+        "oracle_local": 3,
+        "oracle_pooled": 6,
+        "shared_names": 3
+      },
+      "source": [
+        {
+          "index": 9494,
+          "last_line": 11735,
+          "line": 11734,
+          "rune": 24
+        },
+        {
+          "index": 1409,
+          "last_line": 11861,
+          "line": 11859,
+          "rune": 25
+        }
+      ],
+      "status": "SAT",
+      "true_hidden_slopes": [
+        12,
+        25
+      ]
+    },
+    "FI1/mixed": {
+      "assignments": 0,
+      "branches": {},
+      "cpu_seconds": 2.825903999999994,
+      "status": "UNSAT"
+    },
+    "FI1/plant": {
+      "assignments": 1,
+      "branches": {
+        "35,42": 1
+      },
+      "cpu_seconds": 3.156758999999994,
+      "forecast_result": {
+        "cross_window": 6,
+        "errors": 0,
+        "forecasts": 12
+      },
+      "forecasts": [
+        [
+          59,
+          null,
+          70,
+          null,
+          null,
+          null,
+          null,
+          null,
+          6,
+          63,
+          null,
+          null
+        ],
+        [
+          4,
+          65,
+          21,
+          4,
+          null,
+          null,
+          6,
+          60,
+          null,
+          6,
+          null,
+          68
+        ]
+      ],
+      "known_slopes": {
+        "cross_window": 6,
+        "errors": 0,
+        "forecasts": 12,
+        "forecasts_by_window": [
+          [
+            59,
+            null,
+            70,
+            null,
+            null,
+            null,
+            null,
+            null,
+            6,
+            63,
+            null,
+            null
+          ],
+          [
+            4,
+            65,
+            21,
+            4,
+            null,
+            null,
+            6,
+            60,
+            null,
+            6,
+            null,
+            68
+          ]
+        ],
+        "held_out": [
+          [
+            59,
+            38,
+            70,
+            16,
+            38,
+            41,
+            69,
+            80,
+            6,
+            63,
+            49,
+            24
+          ],
+          [
+            4,
+            65,
+            21,
+            4,
+            78,
+            26,
+            6,
+            60,
+            24,
+            6,
+            74,
+            68
+          ]
+        ],
+        "local": 5,
+        "local_by_window": [
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            4,
+            null,
+            null,
+            4,
+            null,
+            null,
+            6,
+            null,
+            null,
+            6,
+            null,
+            68
+          ]
+        ],
+        "oracle_cross": 6,
+        "oracle_full": 24,
+        "oracle_local": 6,
+        "oracle_pooled": 12,
+        "shared_names": 3
+      },
+      "source": [
+        {
+          "index": 15724,
+          "last_line": 11206,
+          "line": 11204,
+          "rune": 23
+        },
+        {
+          "index": 7453,
+          "last_line": 10252,
+          "line": 10251,
+          "rune": 22
+        }
+      ],
+      "status": "SAT",
+      "true_hidden_slopes": [
+        35,
+        42
+      ]
+    },
+    "FI2/mixed": {
+      "assignments": 0,
+      "branches": {},
+      "cpu_seconds": 2.926473999999999,
+      "status": "UNSAT"
+    },
+    "FI2/plant": {
+      "assignments": 1,
+      "branches": {
+        "74,12": 1
+      },
+      "cpu_seconds": 2.8476770000000045,
+      "forecast_result": {
+        "cross_window": 6,
+        "errors": 0,
+        "forecasts": 8
+      },
+      "forecasts": [
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          10,
+          19
+        ],
+        [
+          46,
+          19,
+          null,
+          null,
+          21,
+          22,
+          null,
+          38,
+          null,
+          null,
+          33,
+          null
+        ]
+      ],
+      "known_slopes": {
+        "cross_window": 6,
+        "errors": 0,
+        "forecasts": 8,
+        "forecasts_by_window": [
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            10,
+            19
+          ],
+          [
+            46,
+            19,
+            null,
+            null,
+            21,
+            22,
+            null,
+            38,
+            null,
+            null,
+            33,
+            null
+          ]
+        ],
+        "held_out": [
+          [
+            62,
+            66,
+            37,
+            11,
+            4,
+            1,
+            44,
+            3,
+            57,
+            15,
+            10,
+            19
+          ],
+          [
+            46,
+            19,
+            6,
+            61,
+            21,
+            22,
+            56,
+            38,
+            4,
+            60,
+            33,
+            18
+          ]
+        ],
+        "local": 1,
+        "local_by_window": [
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            38,
+            null,
+            null,
+            null,
+            null
+          ]
+        ],
+        "oracle_cross": 6,
+        "oracle_full": 24,
+        "oracle_local": 2,
+        "oracle_pooled": 8,
+        "shared_names": 2
+      },
+      "source": [
+        {
+          "index": 230,
+          "last_line": 9440,
+          "line": 9439,
+          "rune": 21
+        },
+        {
+          "index": 557,
+          "last_line": 11284,
+          "line": 11282,
+          "rune": 24
+        }
+      ],
+      "status": "SAT",
+      "true_hidden_slopes": [
+        74,
+        12
+      ]
+    },
+    "FI3/mixed": {
+      "assignments": 0,
+      "branches": {},
+      "cpu_seconds": 3.2430869999999885,
+      "status": "UNSAT"
+    },
+    "FI3/plant": {
+      "assignments": 1,
+      "branches": {
+        "66,32": 1
+      },
+      "cpu_seconds": 3.2088329999999985,
+      "forecast_result": {
+        "cross_window": 6,
+        "errors": 0,
+        "forecasts": 10
+      },
+      "forecasts": [
+        [
+          null,
+          50,
+          7,
+          null,
+          null,
+          20,
+          null,
+          null,
+          38,
+          null,
+          60,
+          null
+        ],
+        [
+          53,
+          33,
+          35,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          65,
+          80,
+          null
+        ]
+      ],
+      "known_slopes": {
+        "cross_window": 6,
+        "errors": 0,
+        "forecasts": 10,
+        "forecasts_by_window": [
+          [
+            null,
+            50,
+            7,
+            null,
+            null,
+            20,
+            null,
+            null,
+            38,
+            null,
+            60,
+            null
+          ],
+          [
+            53,
+            33,
+            35,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            65,
+            80,
+            null
+          ]
+        ],
+        "held_out": [
+          [
+            41,
+            50,
+            7,
+            36,
+            75,
+            20,
+            39,
+            1,
+            38,
+            41,
+            60,
+            75
+          ],
+          [
+            53,
+            33,
+            35,
+            13,
+            62,
+            56,
+            4,
+            62,
+            73,
+            65,
+            80,
+            27
+          ]
+        ],
+        "local": 2,
+        "local_by_window": [
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            null,
+            33,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            65,
+            null,
+            null
+          ]
+        ],
+        "oracle_cross": 6,
+        "oracle_full": 24,
+        "oracle_local": 4,
+        "oracle_pooled": 10,
+        "shared_names": 3
+      },
+      "source": [
+        {
+          "index": 4338,
+          "last_line": 14872,
+          "line": 14871,
+          "rune": 30
+        },
+        {
+          "index": 2149,
+          "last_line": 14151,
+          "line": 14149,
+          "rune": 29
+        }
+      ],
+      "status": "SAT",
+      "true_hidden_slopes": [
+        66,
+        32
+      ]
+    },
+    "FI4/mixed": {
+      "assignments": 0,
+      "branches": {},
+      "cpu_seconds": 3.326121999999998,
+      "status": "UNSAT"
+    },
+    "FI4/plant": {
+      "cpu_seconds": 60.041833999999994,
+      "source": [
+        {
+          "index": 4027,
+          "last_line": 9631,
+          "line": 9630,
+          "rune": 21
+        },
+        {
+          "index": 10928,
+          "last_line": 13083,
+          "line": 13082,
+          "rune": 26
+        }
+      ],
+      "status": "CAP",
+      "true_hidden_slopes": [
+        38,
+        53
+      ]
+    },
+    "FI5/mixed": {
+      "assignments": 0,
+      "branches": {},
+      "cpu_seconds": 3.049114000000003,
+      "status": "UNSAT"
+    },
+    "FI5/plant": {
+      "assignments": 1,
+      "branches": {
+        "62,38": 1
+      },
+      "cpu_seconds": 3.4195399999999836,
+      "forecast_result": {
+        "cross_window": 8,
+        "errors": 0,
+        "forecasts": 16
+      },
+      "forecasts": [
+        [
+          52,
+          21,
+          52,
+          29,
+          null,
+          76,
+          51,
+          null,
+          56,
+          26,
+          null,
+          71
+        ],
+        [
+          null,
+          null,
+          null,
+          81,
+          5,
+          81,
+          3,
+          null,
+          21,
+          79,
+          null,
+          79
+        ]
+      ],
+      "known_slopes": {
+        "cross_window": 8,
+        "errors": 0,
+        "forecasts": 16,
+        "forecasts_by_window": [
+          [
+            52,
+            21,
+            52,
+            29,
+            null,
+            76,
+            51,
+            null,
+            56,
+            26,
+            null,
+            71
+          ],
+          [
+            null,
+            null,
+            null,
+            81,
+            5,
+            81,
+            3,
+            null,
+            21,
+            79,
+            null,
+            79
+          ]
+        ],
+        "held_out": [
+          [
+            52,
+            21,
+            52,
+            29,
+            11,
+            76,
+            51,
+            63,
+            56,
+            26,
+            1,
+            71
+          ],
+          [
+            63,
+            37,
+            63,
+            81,
+            5,
+            81,
+            3,
+            82,
+            21,
+            79,
+            11,
+            79
+          ]
+        ],
+        "local": 0,
+        "local_by_window": [
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        ],
+        "oracle_cross": 8,
+        "oracle_full": 24,
+        "oracle_local": 8,
+        "oracle_pooled": 16,
+        "shared_names": 6
+      },
+      "source": [
+        {
+          "index": 6333,
+          "last_line": 14362,
+          "line": 14361,
+          "rune": 29
+        },
+        {
+          "index": 10153,
+          "last_line": 14555,
+          "line": 14553,
+          "rune": 29
+        }
+      ],
+      "status": "SAT",
+      "true_hidden_slopes": [
+        62,
+        38
+      ]
+    },
+    "FI6/mixed": {
+      "assignments": 0,
+      "branches": {},
+      "cpu_seconds": 2.946050000000014,
+      "status": "UNSAT"
+    },
+    "FI6/plant": {
+      "assignments": 7,
+      "branches": {
+        "25,26": 1,
+        "4,20": 1,
+        "45,7": 1,
+        "48,56": 1,
+        "61,7": 1,
+        "67,34": 1,
+        "81,59": 1
+      },
+      "cpu_seconds": 13.272256999999996,
+      "forecast_result": {
+        "cross_window": 0,
+        "errors": 0,
+        "forecasts": 0
+      },
+      "forecasts": [
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      ],
+      "known_slopes": {
+        "cross_window": 4,
+        "errors": 0,
+        "forecasts": 8,
+        "forecasts_by_window": [
+          [
+            66,
+            16,
+            null,
+            8,
+            66,
+            null,
+            48,
+            null,
+            76,
+            null,
+            null,
+            63
+          ],
+          [
+            null,
+            null,
+            null,
+            45,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        ],
+        "held_out": [
+          [
+            66,
+            16,
+            56,
+            8,
+            66,
+            11,
+            48,
+            55,
+            76,
+            36,
+            34,
+            63
+          ],
+          [
+            49,
+            47,
+            40,
+            45,
+            32,
+            54,
+            46,
+            17,
+            6,
+            18,
+            33,
+            52
+          ]
+        ],
+        "local": 0,
+        "local_by_window": [
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        ],
+        "oracle_cross": 4,
+        "oracle_full": 24,
+        "oracle_local": 4,
+        "oracle_pooled": 8,
+        "shared_names": 2
+      },
+      "source": [
+        {
+          "index": 5497,
+          "last_line": 10152,
+          "line": 10150,
+          "rune": 22
+        },
+        {
+          "index": 3130,
+          "last_line": 14809,
+          "line": 14807,
+          "rune": 30
+        }
+      ],
+      "status": "SAT",
+      "true_hidden_slopes": [
+        25,
+        26
+      ]
+    },
+    "FI7/mixed": {
+      "assignments": 0,
+      "branches": {},
+      "cpu_seconds": 3.173199000000011,
+      "status": "UNSAT"
+    },
+    "FI7/plant": {
+      "assignments": 1,
+      "branches": {
+        "34,53": 1
+      },
+      "cpu_seconds": 3.25299099999998,
+      "forecast_result": {
+        "cross_window": 3,
+        "errors": 0,
+        "forecasts": 11
+      },
+      "forecasts": [
+        [
+          6,
+          null,
+          72,
+          null,
+          null,
+          null,
+          4,
+          null,
+          22,
+          null,
+          77,
+          null
+        ],
+        [
+          22,
+          null,
+          null,
+          4,
+          null,
+          null,
+          null,
+          22,
+          58,
+          null,
+          6,
+          58
+        ]
+      ],
+      "known_slopes": {
+        "cross_window": 3,
+        "errors": 0,
+        "forecasts": 11,
+        "forecasts_by_window": [
+          [
+            6,
+            null,
+            72,
+            null,
+            null,
+            null,
+            4,
+            null,
+            22,
+            null,
+            77,
+            null
+          ],
+          [
+            22,
+            null,
+            null,
+            4,
+            null,
+            null,
+            null,
+            22,
+            58,
+            null,
+            6,
+            58
+          ]
+        ],
+        "held_out": [
+          [
+            6,
+            32,
+            72,
+            47,
+            32,
+            57,
+            4,
+            65,
+            22,
+            38,
+            77,
+            57
+          ],
+          [
+            22,
+            20,
+            57,
+            4,
+            16,
+            67,
+            81,
+            22,
+            58,
+            35,
+            6,
+            58
+          ]
+        ],
+        "local": 8,
+        "local_by_window": [
+          [
+            6,
+            null,
+            72,
+            null,
+            null,
+            null,
+            4,
+            null,
+            null,
+            null,
+            77,
+            null
+          ],
+          [
+            22,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            22,
+            58,
+            null,
+            null,
+            58
+          ]
+        ],
+        "oracle_cross": 3,
+        "oracle_full": 24,
+        "oracle_local": 8,
+        "oracle_pooled": 11,
+        "shared_names": 3
+      },
+      "source": [
+        {
+          "index": 10844,
+          "last_line": 10962,
+          "line": 10960,
+          "rune": 23
+        },
+        {
+          "index": 8190,
+          "last_line": 10825,
+          "line": 10824,
+          "rune": 23
+        }
+      ],
+      "status": "SAT",
+      "true_hidden_slopes": [
+        34,
+        53
+      ]
+    }
+  },
+  "witnesses": 23
+}

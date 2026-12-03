@@ -1,0 +1,4461 @@
+{
+  "answers_sha256": "02f632c228975b7d511b8f6c5d554b0b8099a9e67891528ffd123512849f5e6a",
+  "audit_wall_seconds": 91.80240575,
+  "audited_emissions": 8672,
+  "audited_witnesses": 250,
+  "forecast_wall_seconds": 0.44590604200000006,
+  "forecasts_sha256": "f2f5ebf4aff3b2281256d244b38cbad11346238643250477400a4556a21d95cf",
+  "public_sha256": "9dc2a720def0381f3f421125e0d44b772c7592e819567d48679c855c7d4a5349",
+  "rows": {
+    "EN0/alias": {
+      "control": {
+        "swapped_labels": [
+          15,
+          1
+        ]
+      },
+      "cpu_seconds": 0.00759700000000002,
+      "models": {
+        "joint": {
+          "assignments": 0,
+          "dimension": 0,
+          "names": 34,
+          "rank": 6,
+          "reason": "forced forbidden equality",
+          "status": "UNSAT"
+        },
+        "left": {
+          "assignments": 16,
+          "counterexample_queries": 1,
+          "dimension": 1,
+          "names": 18,
+          "rank": 4,
+          "status": "SAT"
+        },
+        "right": {
+          "assignments": 1185,
+          "counterexample_queries": 3,
+          "dimension": 2,
+          "names": 19,
+          "rank": 3,
+          "status": "SAT"
+        }
+      }
+    },
+    "EN0/mixed": {
+      "control": {
+        "right_selectors": [
+          56,
+          61,
+          36,
+          35
+        ]
+      },
+      "cpu_seconds": 0.005623000000000017,
+      "models": {
+        "joint": {
+          "assignments": 0,
+          "dimension": 0,
+          "names": 33,
+          "rank": 6,
+          "reason": "linear inconsistency",
+          "status": "UNSAT"
+        },
+        "left": {
+          "assignments": 16,
+          "counterexample_queries": 1,
+          "dimension": 1,
+          "names": 18,
+          "rank": 4,
+          "status": "SAT"
+        },
+        "right": {
+          "assignments": 1343,
+          "counterexample_queries": 2,
+          "dimension": 2,
+          "names": 19,
+          "rank": 3,
+          "status": "SAT"
+        }
+      }
+    },
+    "EN0/plant": {
+      "cpu_seconds": 0.008285999999999988,
+      "forecast_result": {
+        "cross_window": 3,
+        "errors": 0,
+        "forecasts": 10,
+        "forecasts_by_window": [
+          [
+            null,
+            null,
+            null,
+            79,
+            66,
+            null,
+            17,
+            null,
+            null,
+            18,
+            null,
+            62
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            23,
+            null,
+            17,
+            58,
+            null,
+            46,
+            null,
+            40
+          ]
+        ],
+        "held_out": [
+          [
+            1,
+            64,
+            47,
+            79,
+            66,
+            52,
+            17,
+            24,
+            31,
+            18,
+            36,
+            62
+          ],
+          [
+            49,
+            21,
+            1,
+            67,
+            23,
+            74,
+            17,
+            58,
+            41,
+            46,
+            8,
+            40
+          ]
+        ],
+        "local": 0,
+        "local_by_window": [
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        ],
+        "oracle_cross": 3,
+        "oracle_full": 24,
+        "oracle_local": 7,
+        "oracle_pooled": 10,
+        "shared_names": 4
+      },
+      "models": {
+        "joint": {
+          "assignments": 1,
+          "counterexample_queries": 0,
+          "dimension": 0,
+          "names": 33,
+          "rank": 6,
+          "status": "SAT"
+        },
+        "left": {
+          "assignments": 16,
+          "counterexample_queries": 1,
+          "dimension": 1,
+          "names": 18,
+          "rank": 4,
+          "status": "SAT"
+        },
+        "right": {
+          "assignments": 1185,
+          "counterexample_queries": 3,
+          "dimension": 2,
+          "names": 19,
+          "rank": 3,
+          "status": "SAT"
+        }
+      },
+      "source": [
+        {
+          "index": 6081,
+          "last_line": 14312,
+          "line": 14310,
+          "rune": 25
+        },
+        {
+          "index": 8284,
+          "last_line": 11961,
+          "line": 11959,
+          "rune": 21
+        }
+      ]
+    },
+    "EN0/wrong_crib": {
+      "control": {
+        "swapped_actions_at": 0
+      },
+      "cpu_seconds": 0.007463999999999998,
+      "models": {
+        "joint": {
+          "assignments": 0,
+          "dimension": 0,
+          "names": 33,
+          "rank": 6,
+          "reason": "forced forbidden equality",
+          "status": "UNSAT"
+        },
+        "left": {
+          "assignments": 16,
+          "counterexample_queries": 1,
+          "dimension": 1,
+          "names": 18,
+          "rank": 4,
+          "status": "SAT"
+        },
+        "right": {
+          "assignments": 1422,
+          "counterexample_queries": 1,
+          "dimension": 2,
+          "names": 19,
+          "rank": 3,
+          "status": "SAT"
+        }
+      }
+    },
+    "EN1/alias": {
+      "control": {
+        "swapped_labels": [
+          18,
+          0
+        ]
+      },
+      "cpu_seconds": 0.007358000000000003,
+      "models": {
+        "joint": {
+          "assignments": 0,
+          "dimension": 0,
+          "names": 34,
+          "rank": 6,
+          "reason": "forced forbidden equality",
+          "status": "UNSAT"
+        },
+        "left": {
+          "assignments": 1111,
+          "counterexample_queries": 2,
+          "dimension": 2,
+          "names": 19,
+          "rank": 3,
+          "status": "SAT"
+        },
+        "right": {
+          "assignments": 15,
+          "counterexample_queries": 1,
+          "dimension": 1,
+          "names": 18,
+          "rank": 4,
+          "status": "SAT"
+        }
+      }
+    },
+    "EN1/mixed": {
+      "control": {
+        "right_selectors": [
+          46,
+          52,
+          77,
+          2
+        ]
+      },
+      "cpu_seconds": 0.0069140000000000035,
+      "models": {
+        "joint": {
+          "assignments": 0,
+          "dimension": 0,
+          "names": 34,
+          "rank": 6,
+          "reason": "linear inconsistency",
+          "status": "UNSAT"
+        },
+        "left": {
+          "assignments": 1111,
+          "counterexample_queries": 2,
+          "dimension": 2,
+          "names": 19,
+          "rank": 3,
+          "status": "SAT"
+        },
+        "right": {
+          "assignments": 1090,
+          "counterexample_queries": 1,
+          "dimension": 2,
+          "names": 19,
+          "rank": 3,
+          "status": "SAT"
+        }
+      }
+    },
+    "EN1/plant": {
+      "cpu_seconds": 0.008223000000000008,
+      "forecast_result": {
+        "cross_window": 1,
+        "errors": 0,
+        "forecasts": 6,
+        "forecasts_by_window": [
+          [
+            null,
+            null,
+            null,
+            null,
+            18,
+            null,
+            36,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            null,
+            null,
+            69,
+            67,
+            null,
+            null,
+            null,
+            null,
+            null,
+            22,
+            30,
+            null
+          ]
+        ],
+        "held_out": [
+          [
+            19,
+            14,
+            45,
+            46,
+            18,
+            31,
+            36,
+            78,
+            4,
+            19,
+            26,
+            68
+          ],
+          [
+            49,
+            48,
+            69,
+            67,
+            17,
+            58,
+            10,
+            74,
+            55,
+            22,
+            30,
+            17
+          ]
+        ],
+        "local": 0,
+        "local_by_window": [
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        ],
+        "oracle_cross": 1,
+        "oracle_full": 24,
+        "oracle_local": 5,
+        "oracle_pooled": 6,
+        "shared_names": 4
+      },
+      "models": {
+        "joint": {
+          "assignments": 1,
+          "counterexample_queries": 0,
+          "dimension": 0,
+          "names": 33,
+          "rank": 6,
+          "status": "SAT"
+        },
+        "left": {
+          "assignments": 1111,
+          "counterexample_queries": 2,
+          "dimension": 2,
+          "names": 19,
+          "rank": 3,
+          "status": "SAT"
+        },
+        "right": {
+          "assignments": 15,
+          "counterexample_queries": 1,
+          "dimension": 1,
+          "names": 18,
+          "rank": 4,
+          "status": "SAT"
+        }
+      },
+      "source": [
+        {
+          "index": 12701,
+          "last_line": 15272,
+          "line": 15271,
+          "rune": 26
+        },
+        {
+          "index": 1737,
+          "last_line": 15637,
+          "line": 15635,
+          "rune": 27
+        }
+      ]
+    },
+    "EN1/wrong_crib": {
+      "control": {
+        "swapped_actions_at": 0
+      },
+      "cpu_seconds": 0.008377999999999997,
+      "models": {
+        "joint": {
+          "assignments": 0,
+          "dimension": 0,
+          "names": 33,
+          "rank": 6,
+          "reason": "forced forbidden equality",
+          "status": "UNSAT"
+        },
+        "left": {
+          "assignments": 1111,
+          "counterexample_queries": 2,
+          "dimension": 2,
+          "names": 19,
+          "rank": 3,
+          "status": "SAT"
+        },
+        "right": {
+          "assignments": 20,
+          "counterexample_queries": 6,
+          "dimension": 1,
+          "names": 18,
+          "rank": 4,
+          "status": "SAT"
+        }
+      }
+    },
+    "EN2/alias": {
+      "control": {
+        "swapped_labels": [
+          50,
+          0
+        ]
+      },
+      "cpu_seconds": 0.005398999999999987,
+      "models": {
+        "joint": {
+          "assignments": 0,
+          "dimension": 0,
+          "names": 33,
+          "rank": 6,
+          "reason": "forced forbidden equality",
+          "status": "UNSAT"
+        },
+        "left": {
+          "assignments": 21,
+          "counterexample_queries": 3,
+          "dimension": 1,
+          "names": 18,
+          "rank": 4,
+          "status": "SAT"
+        },
+        "right": {
+          "assignments": 1,
+          "counterexample_queries": 0,
+          "dimension": 0,
+          "names": 17,
+          "rank": 5,
+          "status": "SAT"
+        }
+      }
+    },
+    "EN2/mixed": {
+      "control": {
+        "right_selectors": [
+          59,
+          55,
+          5,
+          31
+        ]
+      },
+      "cpu_seconds": 0.005274000000000001,
+      "models": {
+        "joint": {
+          "assignments": 0,
+          "dimension": 0,
+          "names": 31,
+          "rank": 6,
+          "reason": "linear inconsistency",
+          "status": "UNSAT"
+        },
+        "left": {
+          "assignments": 21,
+          "counterexample_queries": 3,
+          "dimension": 1,
+          "names": 18,
+          "rank": 4,
+          "status": "SAT"
+        },
+        "right": {
+          "assignments": 18,
+          "counterexample_queries": 3,
+          "dimension": 1,
+          "names": 18,
+          "rank": 4,
+          "status": "SAT"
+        }
+      }
+    },
+    "EN2/plant": {
+      "cpu_seconds": 0.005959999999999993,
+      "forecast_result": {
+        "cross_window": 6,
+        "errors": 0,
+        "forecasts": 8,
+        "forecasts_by_window": [
+          [
+            null,
+            82,
+            null,
+            null,
+            62,
+            null,
+            null,
+            14,
+            null,
+            null,
+            58,
+            null
+          ],
+          [
+            63,
+            79,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            23,
+            null,
+            79
+          ]
+        ],
+        "held_out": [
+          [
+            26,
+            82,
+            44,
+            42,
+            62,
+            34,
+            41,
+            14,
+            65,
+            34,
+            58,
+            42
+          ],
+          [
+            63,
+            79,
+            4,
+            18,
+            27,
+            54,
+            34,
+            49,
+            18,
+            23,
+            69,
+            79
+          ]
+        ],
+        "local": 1,
+        "local_by_window": [
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            23,
+            null,
+            null
+          ]
+        ],
+        "oracle_cross": 6,
+        "oracle_full": 24,
+        "oracle_local": 2,
+        "oracle_pooled": 8,
+        "shared_names": 3
+      },
+      "models": {
+        "joint": {
+          "assignments": 1,
+          "counterexample_queries": 0,
+          "dimension": 0,
+          "names": 32,
+          "rank": 6,
+          "status": "SAT"
+        },
+        "left": {
+          "assignments": 21,
+          "counterexample_queries": 3,
+          "dimension": 1,
+          "names": 18,
+          "rank": 4,
+          "status": "SAT"
+        },
+        "right": {
+          "assignments": 1,
+          "counterexample_queries": 0,
+          "dimension": 0,
+          "names": 17,
+          "rank": 5,
+          "status": "SAT"
+        }
+      },
+      "source": [
+        {
+          "index": 9,
+          "last_line": 11625,
+          "line": 11624,
+          "rune": 21
+        },
+        {
+          "index": 5666,
+          "last_line": 15798,
+          "line": 15797,
+          "rune": 27
+        }
+      ]
+    },
+    "EN2/wrong_crib": {
+      "control": {
+        "swapped_actions_at": 0
+      },
+      "cpu_seconds": 0.003961999999999993,
+      "models": {
+        "joint": {
+          "assignments": 0,
+          "dimension": 0,
+          "names": 32,
+          "rank": 6,
+          "reason": "linear inconsistency",
+          "status": "UNSAT"
+        },
+        "left": {
+          "assignments": 21,
+          "counterexample_queries": 3,
+          "dimension": 1,
+          "names": 18,
+          "rank": 4,
+          "status": "SAT"
+        },
+        "right": {
+          "assignments": 1,
+          "counterexample_queries": 0,
+          "dimension": 0,
+          "names": 17,
+          "rank": 5,
+          "status": "SAT"
+        }
+      }
+    },
+    "EN3/alias": {
+      "control": {
+        "swapped_labels": [
+          33,
+          0
+        ]
+      },
+      "cpu_seconds": 0.007298000000000027,
+      "models": {
+        "joint": {
+          "assignments": 0,
+          "dimension": 0,
+          "names": 35,
+          "rank": 6,
+          "reason": "forced forbidden equality",
+          "status": "UNSAT"
+        },
+        "left": {
+          "assignments": 17,
+          "counterexample_queries": 2,
+          "dimension": 1,
+          "names": 18,
+          "rank": 4,
+          "status": "SAT"
+        },
+        "right": {
+          "assignments": 17,
+          "counterexample_queries": 2,
+          "dimension": 1,
+          "names": 18,
+          "rank": 4,
+          "status": "SAT"
+        }
+      }
+    },
+    "EN3/mixed": {
+      "control": {
+        "right_selectors": [
+          2,
+          33,
+          44,
+          17
+        ]
+      },
+      "cpu_seconds": 0.005062000000000011,
+      "models": {
+        "joint": {
+          "assignments": 0,
+          "dimension": 0,
+          "names": 32,
+          "rank": 6,
+          "reason": "linear inconsistency",
+          "status": "UNSAT"
+        },
+        "left": {
+          "assignments": 17,
+          "counterexample_queries": 2,
+          "dimension": 1,
+          "names": 18,
+          "rank": 4,
+          "status": "SAT"
+        },
+        "right": {
+          "assignments": 15,
+          "counterexample_queries": 1,
+          "dimension": 1,
+          "names": 18,
+          "rank": 4,
+          "status": "SAT"
+        }
+      }
+    },
+    "EN3/plant": {
+      "cpu_seconds": 0.007305999999999979,
+      "forecast_result": {
+        "cross_window": 4,
+        "errors": 0,
+        "forecasts": 8,
+        "forecasts_by_window": [
+          [
+            null,
+            null,
+            8,
+            null,
+            null,
+            61,
+            null,
+            null,
+            null,
+            27,
+            68,
+            null
+          ],
+          [
+            null,
+            null,
+            9,
+            null,
+            null,
+            39,
+            null,
+            null,
+            null,
+            null,
+            61,
+            6
+          ]
+        ],
+        "held_out": [
+          [
+            38,
+            73,
+            8,
+            5,
+            18,
+            61,
+            77,
+            56,
+            67,
+            27,
+            68,
+            51
+          ],
+          [
+            40,
+            19,
+            9,
+            41,
+            29,
+            39,
+            21,
+            16,
+            52,
+            45,
+            61,
+            6
+          ]
+        ],
+        "local": 0,
+        "local_by_window": [
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        ],
+        "oracle_cross": 4,
+        "oracle_full": 24,
+        "oracle_local": 4,
+        "oracle_pooled": 8,
+        "shared_names": 2
+      },
+      "models": {
+        "joint": {
+          "assignments": 1,
+          "counterexample_queries": 0,
+          "dimension": 0,
+          "names": 34,
+          "rank": 6,
+          "status": "SAT"
+        },
+        "left": {
+          "assignments": 17,
+          "counterexample_queries": 2,
+          "dimension": 1,
+          "names": 18,
+          "rank": 4,
+          "status": "SAT"
+        },
+        "right": {
+          "assignments": 17,
+          "counterexample_queries": 2,
+          "dimension": 1,
+          "names": 18,
+          "rank": 4,
+          "status": "SAT"
+        }
+      },
+      "source": [
+        {
+          "index": 19070,
+          "last_line": 13389,
+          "line": 13388,
+          "rune": 23
+        },
+        {
+          "index": 13904,
+          "last_line": 13180,
+          "line": 13178,
+          "rune": 23
+        }
+      ]
+    },
+    "EN3/wrong_crib": {
+      "control": {
+        "swapped_actions_at": 0
+      },
+      "cpu_seconds": 0.007413000000000003,
+      "models": {
+        "joint": {
+          "assignments": 1,
+          "counterexample_queries": 0,
+          "dimension": 0,
+          "names": 34,
+          "rank": 6,
+          "status": "SAT"
+        },
+        "left": {
+          "assignments": 17,
+          "counterexample_queries": 2,
+          "dimension": 1,
+          "names": 18,
+          "rank": 4,
+          "status": "SAT"
+        },
+        "right": {
+          "assignments": 16,
+          "counterexample_queries": 1,
+          "dimension": 1,
+          "names": 18,
+          "rank": 4,
+          "status": "SAT"
+        }
+      }
+    },
+    "EN4/alias": {
+      "control": {
+        "swapped_labels": [
+          14,
+          0
+        ]
+      },
+      "cpu_seconds": 0.007688000000000028,
+      "models": {
+        "joint": {
+          "assignments": 0,
+          "dimension": 0,
+          "names": 33,
+          "rank": 6,
+          "reason": "forced forbidden equality",
+          "status": "UNSAT"
+        },
+        "left": {
+          "assignments": 1166,
+          "counterexample_queries": 3,
+          "dimension": 2,
+          "names": 19,
+          "rank": 3,
+          "status": "SAT"
+        },
+        "right": {
+          "assignments": 19,
+          "counterexample_queries": 0,
+          "dimension": 1,
+          "names": 18,
+          "rank": 4,
+          "status": "SAT"
+        }
+      }
+    },
+    "EN4/mixed": {
+      "control": {
+        "right_selectors": [
+          2,
+          71,
+          24,
+          30
+        ]
+      },
+      "cpu_seconds": 0.007362999999999953,
+      "models": {
+        "joint": {
+          "assignments": 0,
+          "dimension": 0,
+          "names": 35,
+          "rank": 6,
+          "reason": "linear inconsistency",
+          "status": "UNSAT"
+        },
+        "left": {
+          "assignments": 1166,
+          "counterexample_queries": 3,
+          "dimension": 2,
+          "names": 19,
+          "rank": 3,
+          "status": "SAT"
+        },
+        "right": {
+          "assignments": 1099,
+          "counterexample_queries": 3,
+          "dimension": 2,
+          "names": 19,
+          "rank": 3,
+          "status": "SAT"
+        }
+      }
+    },
+    "EN4/plant": {
+      "cpu_seconds": 0.007633000000000001,
+      "forecast_result": {
+        "cross_window": 6,
+        "errors": 0,
+        "forecasts": 11,
+        "forecasts_by_window": [
+          [
+            null,
+            null,
+            null,
+            null,
+            9,
+            35,
+            null,
+            22,
+            null,
+            null,
+            65,
+            56
+          ],
+          [
+            null,
+            11,
+            41,
+            11,
+            null,
+            30,
+            77,
+            null,
+            null,
+            7,
+            null,
+            null
+          ]
+        ],
+        "held_out": [
+          [
+            18,
+            63,
+            45,
+            61,
+            9,
+            35,
+            13,
+            22,
+            29,
+            55,
+            65,
+            56
+          ],
+          [
+            38,
+            11,
+            41,
+            11,
+            79,
+            30,
+            77,
+            42,
+            72,
+            7,
+            18,
+            13
+          ]
+        ],
+        "local": 0,
+        "local_by_window": [
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        ],
+        "oracle_cross": 6,
+        "oracle_full": 24,
+        "oracle_local": 5,
+        "oracle_pooled": 11,
+        "shared_names": 5
+      },
+      "models": {
+        "joint": {
+          "assignments": 1,
+          "counterexample_queries": 0,
+          "dimension": 0,
+          "names": 32,
+          "rank": 6,
+          "status": "SAT"
+        },
+        "left": {
+          "assignments": 1166,
+          "counterexample_queries": 3,
+          "dimension": 2,
+          "names": 19,
+          "rank": 3,
+          "status": "SAT"
+        },
+        "right": {
+          "assignments": 19,
+          "counterexample_queries": 0,
+          "dimension": 1,
+          "names": 18,
+          "rank": 4,
+          "status": "SAT"
+        }
+      },
+      "source": [
+        {
+          "index": 2668,
+          "last_line": 15673,
+          "line": 15672,
+          "rune": 27
+        },
+        {
+          "index": 6637,
+          "last_line": 15837,
+          "line": 15836,
+          "rune": 27
+        }
+      ]
+    },
+    "EN4/wrong_crib": {
+      "control": {
+        "swapped_actions_at": 0
+      },
+      "cpu_seconds": 0.005771999999999999,
+      "models": {
+        "joint": {
+          "assignments": 0,
+          "dimension": 0,
+          "names": 32,
+          "rank": 6,
+          "reason": "linear inconsistency",
+          "status": "UNSAT"
+        },
+        "left": {
+          "assignments": 1166,
+          "counterexample_queries": 3,
+          "dimension": 2,
+          "names": 19,
+          "rank": 3,
+          "status": "SAT"
+        },
+        "right": {
+          "assignments": 18,
+          "counterexample_queries": 1,
+          "dimension": 1,
+          "names": 18,
+          "rank": 4,
+          "status": "SAT"
+        }
+      }
+    },
+    "EN5/alias": {
+      "control": {
+        "swapped_labels": [
+          57,
+          0
+        ]
+      },
+      "cpu_seconds": 0.007903999999999967,
+      "models": {
+        "joint": {
+          "assignments": 0,
+          "dimension": 0,
+          "names": 35,
+          "rank": 6,
+          "reason": "forced forbidden equality",
+          "status": "UNSAT"
+        },
+        "left": {
+          "assignments": 1019,
+          "counterexample_queries": 4,
+          "dimension": 2,
+          "names": 19,
+          "rank": 3,
+          "status": "SAT"
+        },
+        "right": {
+          "assignments": 29,
+          "counterexample_queries": 3,
+          "dimension": 1,
+          "names": 17,
+          "rank": 4,
+          "status": "SAT"
+        }
+      }
+    },
+    "EN5/mixed": {
+      "control": {
+        "right_selectors": [
+          72,
+          21,
+          69,
+          13
+        ]
+      },
+      "cpu_seconds": 0.00629200000000002,
+      "models": {
+        "joint": {
+          "assignments": 0,
+          "dimension": 0,
+          "names": 30,
+          "rank": 6,
+          "reason": "linear inconsistency",
+          "status": "UNSAT"
+        },
+        "left": {
+          "assignments": 1019,
+          "counterexample_queries": 4,
+          "dimension": 2,
+          "names": 19,
+          "rank": 3,
+          "status": "SAT"
+        },
+        "right": {
+          "assignments": 23,
+          "counterexample_queries": 2,
+          "dimension": 1,
+          "names": 17,
+          "rank": 4,
+          "status": "SAT"
+        }
+      }
+    },
+    "EN5/plant": {
+      "cpu_seconds": 0.008425000000000016,
+      "forecast_result": {
+        "cross_window": 6,
+        "errors": 0,
+        "forecasts": 13,
+        "forecasts_by_window": [
+          [
+            null,
+            59,
+            42,
+            80,
+            2,
+            12,
+            null,
+            54,
+            28,
+            2,
+            null,
+            null
+          ],
+          [
+            33,
+            null,
+            75,
+            null,
+            null,
+            80,
+            42,
+            null,
+            null,
+            32,
+            null,
+            null
+          ]
+        ],
+        "held_out": [
+          [
+            24,
+            59,
+            42,
+            80,
+            2,
+            12,
+            53,
+            54,
+            28,
+            2,
+            64,
+            11
+          ],
+          [
+            33,
+            20,
+            75,
+            64,
+            51,
+            80,
+            42,
+            21,
+            22,
+            32,
+            79,
+            64
+          ]
+        ],
+        "local": 0,
+        "local_by_window": [
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        ],
+        "oracle_cross": 6,
+        "oracle_full": 24,
+        "oracle_local": 7,
+        "oracle_pooled": 13,
+        "shared_names": 2
+      },
+      "models": {
+        "joint": {
+          "assignments": 1,
+          "counterexample_queries": 0,
+          "dimension": 0,
+          "names": 34,
+          "rank": 6,
+          "status": "SAT"
+        },
+        "left": {
+          "assignments": 1019,
+          "counterexample_queries": 4,
+          "dimension": 2,
+          "names": 19,
+          "rank": 3,
+          "status": "SAT"
+        },
+        "right": {
+          "assignments": 29,
+          "counterexample_queries": 3,
+          "dimension": 1,
+          "names": 17,
+          "rank": 4,
+          "status": "SAT"
+        }
+      },
+      "source": [
+        {
+          "index": 6079,
+          "last_line": 16244,
+          "line": 16243,
+          "rune": 28
+        },
+        {
+          "index": 8913,
+          "last_line": 16678,
+          "line": 16677,
+          "rune": 29
+        }
+      ]
+    },
+    "EN5/wrong_crib": {
+      "control": {
+        "swapped_actions_at": 1
+      },
+      "cpu_seconds": 0.004161000000000026,
+      "models": {
+        "joint": {
+          "assignments": 0,
+          "dimension": 0,
+          "names": 34,
+          "rank": 6,
+          "reason": "linear inconsistency",
+          "status": "UNSAT"
+        },
+        "left": {
+          "assignments": 1019,
+          "counterexample_queries": 4,
+          "dimension": 2,
+          "names": 19,
+          "rank": 3,
+          "status": "SAT"
+        },
+        "right": {
+          "assignments": 0,
+          "dimension": 2,
+          "names": 17,
+          "rank": 3,
+          "reason": "linear inconsistency",
+          "status": "UNSAT"
+        }
+      }
+    },
+    "EN6/alias": {
+      "control": {
+        "swapped_labels": [
+          63,
+          0
+        ]
+      },
+      "cpu_seconds": 0.003774999999999973,
+      "models": {
+        "joint": {
+          "assignments": 0,
+          "dimension": 0,
+          "names": 30,
+          "rank": 6,
+          "reason": "forced forbidden equality",
+          "status": "UNSAT"
+        },
+        "left": {
+          "assignments": 1,
+          "counterexample_queries": 0,
+          "dimension": 0,
+          "names": 16,
+          "rank": 5,
+          "status": "SAT"
+        },
+        "right": {
+          "assignments": 1,
+          "counterexample_queries": 0,
+          "dimension": 0,
+          "names": 16,
+          "rank": 5,
+          "status": "SAT"
+        }
+      }
+    },
+    "EN6/mixed": {
+      "control": {
+        "right_selectors": [
+          60,
+          1,
+          54,
+          38
+        ]
+      },
+      "cpu_seconds": 0.0023949999999999805,
+      "models": {
+        "joint": {
+          "assignments": 0,
+          "dimension": 0,
+          "names": 31,
+          "rank": 6,
+          "reason": "linear inconsistency",
+          "status": "UNSAT"
+        },
+        "left": {
+          "assignments": 1,
+          "counterexample_queries": 0,
+          "dimension": 0,
+          "names": 16,
+          "rank": 5,
+          "status": "SAT"
+        },
+        "right": {
+          "assignments": 1,
+          "counterexample_queries": 0,
+          "dimension": 0,
+          "names": 17,
+          "rank": 5,
+          "status": "SAT"
+        }
+      }
+    },
+    "EN6/plant": {
+      "cpu_seconds": 0.0041080000000000005,
+      "forecast_result": {
+        "cross_window": 5,
+        "errors": 0,
+        "forecasts": 10,
+        "forecasts_by_window": [
+          [
+            null,
+            18,
+            null,
+            null,
+            null,
+            47,
+            null,
+            38,
+            47,
+            null,
+            79,
+            null
+          ],
+          [
+            20,
+            null,
+            3,
+            74,
+            null,
+            null,
+            null,
+            65,
+            null,
+            65,
+            null,
+            null
+          ]
+        ],
+        "held_out": [
+          [
+            24,
+            18,
+            75,
+            12,
+            73,
+            47,
+            72,
+            38,
+            47,
+            27,
+            79,
+            9
+          ],
+          [
+            20,
+            2,
+            3,
+            74,
+            24,
+            50,
+            7,
+            65,
+            12,
+            65,
+            17,
+            54
+          ]
+        ],
+        "local": 5,
+        "local_by_window": [
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            47,
+            null,
+            null,
+            47,
+            null,
+            79,
+            null
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            65,
+            null,
+            65,
+            null,
+            null
+          ]
+        ],
+        "oracle_cross": 5,
+        "oracle_full": 24,
+        "oracle_local": 5,
+        "oracle_pooled": 10,
+        "shared_names": 3
+      },
+      "models": {
+        "joint": {
+          "assignments": 1,
+          "counterexample_queries": 0,
+          "dimension": 0,
+          "names": 29,
+          "rank": 6,
+          "status": "SAT"
+        },
+        "left": {
+          "assignments": 1,
+          "counterexample_queries": 0,
+          "dimension": 0,
+          "names": 16,
+          "rank": 5,
+          "status": "SAT"
+        },
+        "right": {
+          "assignments": 1,
+          "counterexample_queries": 0,
+          "dimension": 0,
+          "names": 16,
+          "rank": 5,
+          "status": "SAT"
+        }
+      },
+      "source": [
+        {
+          "index": 12750,
+          "last_line": 12599,
+          "line": 12598,
+          "rune": 22
+        },
+        {
+          "index": 2514,
+          "last_line": 14173,
+          "line": 14171,
+          "rune": 25
+        }
+      ]
+    },
+    "EN6/wrong_crib": {
+      "control": {
+        "swapped_actions_at": 0
+      },
+      "cpu_seconds": 0.003983000000000014,
+      "models": {
+        "joint": {
+          "assignments": 1,
+          "counterexample_queries": 0,
+          "dimension": 0,
+          "names": 29,
+          "rank": 6,
+          "status": "SAT"
+        },
+        "left": {
+          "assignments": 1,
+          "counterexample_queries": 0,
+          "dimension": 0,
+          "names": 16,
+          "rank": 5,
+          "status": "SAT"
+        },
+        "right": {
+          "assignments": 1,
+          "counterexample_queries": 0,
+          "dimension": 0,
+          "names": 16,
+          "rank": 5,
+          "status": "SAT"
+        }
+      }
+    },
+    "EN7/alias": {
+      "control": {
+        "swapped_labels": [
+          60,
+          0
+        ]
+      },
+      "cpu_seconds": 0.004993000000000025,
+      "models": {
+        "joint": {
+          "assignments": 0,
+          "dimension": 0,
+          "names": 31,
+          "rank": 6,
+          "reason": "forced forbidden equality",
+          "status": "UNSAT"
+        },
+        "left": {
+          "assignments": 1,
+          "counterexample_queries": 0,
+          "dimension": 0,
+          "names": 15,
+          "rank": 5,
+          "status": "SAT"
+        },
+        "right": {
+          "assignments": 35,
+          "counterexample_queries": 2,
+          "dimension": 1,
+          "names": 17,
+          "rank": 4,
+          "status": "SAT"
+        }
+      }
+    },
+    "EN7/mixed": {
+      "control": {
+        "right_selectors": [
+          76,
+          50,
+          5,
+          54
+        ]
+      },
+      "cpu_seconds": 0.006498999999999977,
+      "models": {
+        "joint": {
+          "assignments": 0,
+          "dimension": 0,
+          "names": 31,
+          "rank": 6,
+          "reason": "linear inconsistency",
+          "status": "UNSAT"
+        },
+        "left": {
+          "assignments": 1,
+          "counterexample_queries": 0,
+          "dimension": 0,
+          "names": 15,
+          "rank": 5,
+          "status": "SAT"
+        },
+        "right": {
+          "assignments": 65236,
+          "counterexample_queries": 5,
+          "dimension": 3,
+          "names": 20,
+          "rank": 2,
+          "status": "SAT"
+        }
+      }
+    },
+    "EN7/plant": {
+      "cpu_seconds": 0.005299999999999971,
+      "forecast_result": {
+        "cross_window": 5,
+        "errors": 0,
+        "forecasts": 13,
+        "forecasts_by_window": [
+          [
+            79,
+            null,
+            79,
+            67,
+            14,
+            null,
+            14,
+            5,
+            null,
+            43,
+            null,
+            null
+          ],
+          [
+            null,
+            null,
+            null,
+            57,
+            null,
+            null,
+            32,
+            null,
+            67,
+            58,
+            37,
+            58
+          ]
+        ],
+        "held_out": [
+          [
+            79,
+            12,
+            79,
+            67,
+            14,
+            56,
+            14,
+            5,
+            54,
+            43,
+            73,
+            35
+          ],
+          [
+            59,
+            81,
+            41,
+            57,
+            46,
+            27,
+            32,
+            70,
+            67,
+            58,
+            37,
+            58
+          ]
+        ],
+        "local": 7,
+        "local_by_window": [
+          [
+            79,
+            null,
+            79,
+            67,
+            14,
+            null,
+            14,
+            null,
+            null,
+            43,
+            null,
+            null
+          ],
+          [
+            null,
+            null,
+            null,
+            57,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        ],
+        "oracle_cross": 5,
+        "oracle_full": 24,
+        "oracle_local": 8,
+        "oracle_pooled": 13,
+        "shared_names": 2
+      },
+      "models": {
+        "joint": {
+          "assignments": 1,
+          "counterexample_queries": 0,
+          "dimension": 0,
+          "names": 30,
+          "rank": 6,
+          "status": "SAT"
+        },
+        "left": {
+          "assignments": 1,
+          "counterexample_queries": 0,
+          "dimension": 0,
+          "names": 15,
+          "rank": 5,
+          "status": "SAT"
+        },
+        "right": {
+          "assignments": 35,
+          "counterexample_queries": 2,
+          "dimension": 1,
+          "names": 17,
+          "rank": 4,
+          "status": "SAT"
+        }
+      },
+      "source": [
+        {
+          "index": 12354,
+          "last_line": 14020,
+          "line": 14019,
+          "rune": 24
+        },
+        {
+          "index": 9840,
+          "last_line": 15156,
+          "line": 15155,
+          "rune": 26
+        }
+      ]
+    },
+    "EN7/wrong_crib": {
+      "control": {
+        "swapped_actions_at": 0
+      },
+      "cpu_seconds": 0.0035600000000000076,
+      "models": {
+        "joint": {
+          "assignments": 0,
+          "dimension": 0,
+          "names": 30,
+          "rank": 6,
+          "reason": "forced forbidden equality",
+          "status": "UNSAT"
+        },
+        "left": {
+          "assignments": 1,
+          "counterexample_queries": 0,
+          "dimension": 0,
+          "names": 15,
+          "rank": 5,
+          "status": "SAT"
+        },
+        "right": {
+          "assignments": 0,
+          "dimension": 1,
+          "names": 17,
+          "rank": 4,
+          "reason": "forced forbidden equality",
+          "status": "UNSAT"
+        }
+      }
+    },
+    "FI0/alias": {
+      "control": {
+        "swapped_labels": [
+          26,
+          1
+        ]
+      },
+      "cpu_seconds": 0.00769000000000003,
+      "models": {
+        "joint": {
+          "assignments": 0,
+          "dimension": 0,
+          "names": 32,
+          "rank": 6,
+          "reason": "forced forbidden equality",
+          "status": "UNSAT"
+        },
+        "left": {
+          "assignments": 962,
+          "counterexample_queries": 2,
+          "dimension": 2,
+          "names": 19,
+          "rank": 3,
+          "status": "SAT"
+        },
+        "right": {
+          "assignments": 21,
+          "counterexample_queries": 1,
+          "dimension": 1,
+          "names": 18,
+          "rank": 4,
+          "status": "SAT"
+        }
+      }
+    },
+    "FI0/mixed": {
+      "control": {
+        "right_selectors": [
+          30,
+          2,
+          17,
+          57
+        ]
+      },
+      "cpu_seconds": 0.006471999999999978,
+      "models": {
+        "joint": {
+          "assignments": 0,
+          "dimension": 0,
+          "names": 33,
+          "rank": 6,
+          "reason": "linear inconsistency",
+          "status": "UNSAT"
+        },
+        "left": {
+          "assignments": 962,
+          "counterexample_queries": 2,
+          "dimension": 2,
+          "names": 19,
+          "rank": 3,
+          "status": "SAT"
+        },
+        "right": {
+          "assignments": 1060,
+          "counterexample_queries": 1,
+          "dimension": 2,
+          "names": 19,
+          "rank": 3,
+          "status": "SAT"
+        }
+      }
+    },
+    "FI0/plant": {
+      "cpu_seconds": 0.007612000000000008,
+      "forecast_result": {
+        "cross_window": 4,
+        "errors": 0,
+        "forecasts": 7,
+        "forecasts_by_window": [
+          [
+            48,
+            null,
+            null,
+            45,
+            59,
+            50,
+            null,
+            null,
+            null,
+            65,
+            null,
+            null
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            56,
+            null,
+            80,
+            null
+          ]
+        ],
+        "held_out": [
+          [
+            48,
+            23,
+            32,
+            45,
+            59,
+            50,
+            53,
+            6,
+            4,
+            65,
+            74,
+            54
+          ],
+          [
+            58,
+            40,
+            15,
+            49,
+            36,
+            7,
+            53,
+            38,
+            56,
+            55,
+            80,
+            5
+          ]
+        ],
+        "local": 0,
+        "local_by_window": [
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        ],
+        "oracle_cross": 4,
+        "oracle_full": 24,
+        "oracle_local": 3,
+        "oracle_pooled": 7,
+        "shared_names": 6
+      },
+      "models": {
+        "joint": {
+          "assignments": 1,
+          "counterexample_queries": 0,
+          "dimension": 0,
+          "names": 31,
+          "rank": 6,
+          "status": "SAT"
+        },
+        "left": {
+          "assignments": 962,
+          "counterexample_queries": 2,
+          "dimension": 2,
+          "names": 19,
+          "rank": 3,
+          "status": "SAT"
+        },
+        "right": {
+          "assignments": 21,
+          "counterexample_queries": 1,
+          "dimension": 1,
+          "names": 18,
+          "rank": 4,
+          "status": "SAT"
+        }
+      },
+      "source": [
+        {
+          "index": 9578,
+          "last_line": 14525,
+          "line": 14524,
+          "rune": 29
+        },
+        {
+          "index": 10326,
+          "last_line": 10935,
+          "line": 10933,
+          "rune": 23
+        }
+      ]
+    },
+    "FI0/wrong_crib": {
+      "control": {
+        "swapped_actions_at": 2
+      },
+      "cpu_seconds": 0.007256999999999958,
+      "models": {
+        "joint": {
+          "assignments": 0,
+          "dimension": 0,
+          "names": 31,
+          "rank": 6,
+          "reason": "forced forbidden equality",
+          "status": "UNSAT"
+        },
+        "left": {
+          "assignments": 962,
+          "counterexample_queries": 2,
+          "dimension": 2,
+          "names": 19,
+          "rank": 3,
+          "status": "SAT"
+        },
+        "right": {
+          "assignments": 21,
+          "counterexample_queries": 2,
+          "dimension": 1,
+          "names": 18,
+          "rank": 4,
+          "status": "SAT"
+        }
+      }
+    },
+    "FI1/alias": {
+      "control": {
+        "swapped_labels": [
+          8,
+          0
+        ]
+      },
+      "cpu_seconds": 0.009870999999999963,
+      "models": {
+        "joint": {
+          "assignments": 0,
+          "dimension": 0,
+          "names": 36,
+          "rank": 6,
+          "reason": "forced forbidden equality",
+          "status": "UNSAT"
+        },
+        "left": {
+          "assignments": 72111,
+          "counterexample_queries": 2,
+          "dimension": 3,
+          "names": 20,
+          "rank": 2,
+          "status": "SAT"
+        },
+        "right": {
+          "assignments": 68967,
+          "counterexample_queries": 2,
+          "dimension": 3,
+          "names": 20,
+          "rank": 2,
+          "status": "SAT"
+        }
+      }
+    },
+    "FI1/mixed": {
+      "control": {
+        "right_selectors": [
+          14,
+          53,
+          24,
+          73
+        ]
+      },
+      "cpu_seconds": 0.005587999999999982,
+      "models": {
+        "joint": {
+          "assignments": 0,
+          "dimension": 0,
+          "names": 33,
+          "rank": 6,
+          "reason": "linear inconsistency",
+          "status": "UNSAT"
+        },
+        "left": {
+          "assignments": 72111,
+          "counterexample_queries": 2,
+          "dimension": 3,
+          "names": 20,
+          "rank": 2,
+          "status": "SAT"
+        },
+        "right": {
+          "assignments": 79,
+          "counterexample_queries": 1,
+          "dimension": 1,
+          "names": 18,
+          "rank": 4,
+          "status": "SAT"
+        }
+      }
+    },
+    "FI1/plant": {
+      "cpu_seconds": 0.010481999999999991,
+      "forecast_result": {
+        "cross_window": 3,
+        "errors": 0,
+        "forecasts": 8,
+        "forecasts_by_window": [
+          [
+            null,
+            null,
+            12,
+            null,
+            null,
+            null,
+            null,
+            3,
+            60,
+            null,
+            null,
+            null
+          ],
+          [
+            null,
+            46,
+            null,
+            null,
+            null,
+            null,
+            18,
+            39,
+            46,
+            null,
+            21,
+            null
+          ]
+        ],
+        "held_out": [
+          [
+            31,
+            45,
+            12,
+            64,
+            43,
+            13,
+            54,
+            3,
+            60,
+            16,
+            33,
+            63
+          ],
+          [
+            49,
+            46,
+            19,
+            43,
+            54,
+            42,
+            18,
+            39,
+            46,
+            66,
+            21,
+            9
+          ]
+        ],
+        "local": 0,
+        "local_by_window": [
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        ],
+        "oracle_cross": 3,
+        "oracle_full": 24,
+        "oracle_local": 5,
+        "oracle_pooled": 8,
+        "shared_names": 5
+      },
+      "models": {
+        "joint": {
+          "assignments": 1,
+          "counterexample_queries": 0,
+          "dimension": 0,
+          "names": 35,
+          "rank": 6,
+          "status": "SAT"
+        },
+        "left": {
+          "assignments": 72111,
+          "counterexample_queries": 2,
+          "dimension": 3,
+          "names": 20,
+          "rank": 2,
+          "status": "SAT"
+        },
+        "right": {
+          "assignments": 68967,
+          "counterexample_queries": 2,
+          "dimension": 3,
+          "names": 20,
+          "rank": 2,
+          "status": "SAT"
+        }
+      },
+      "source": [
+        {
+          "index": 3290,
+          "last_line": 11956,
+          "line": 11955,
+          "rune": 25
+        },
+        {
+          "index": 12320,
+          "last_line": 12409,
+          "line": 12407,
+          "rune": 25
+        }
+      ]
+    },
+    "FI1/wrong_crib": {
+      "control": {
+        "swapped_actions_at": 0
+      },
+      "cpu_seconds": 0.008574000000000026,
+      "models": {
+        "joint": {
+          "assignments": 0,
+          "dimension": 0,
+          "names": 35,
+          "rank": 6,
+          "reason": "linear inconsistency",
+          "status": "UNSAT"
+        },
+        "left": {
+          "assignments": 72111,
+          "counterexample_queries": 2,
+          "dimension": 3,
+          "names": 20,
+          "rank": 2,
+          "status": "SAT"
+        },
+        "right": {
+          "assignments": 65728,
+          "counterexample_queries": 4,
+          "dimension": 3,
+          "names": 20,
+          "rank": 2,
+          "status": "SAT"
+        }
+      }
+    },
+    "FI2/alias": {
+      "control": {
+        "swapped_labels": [
+          11,
+          1
+        ]
+      },
+      "cpu_seconds": 0.009884000000000004,
+      "models": {
+        "joint": {
+          "assignments": 0,
+          "dimension": 0,
+          "names": 33,
+          "rank": 6,
+          "reason": "forced forbidden equality",
+          "status": "UNSAT"
+        },
+        "left": {
+          "assignments": 12,
+          "counterexample_queries": 4,
+          "dimension": 1,
+          "names": 18,
+          "rank": 4,
+          "status": "SAT"
+        },
+        "right": {
+          "assignments": 73163,
+          "counterexample_queries": 5,
+          "dimension": 3,
+          "names": 20,
+          "rank": 2,
+          "status": "SAT"
+        }
+      }
+    },
+    "FI2/mixed": {
+      "control": {
+        "right_selectors": [
+          61,
+          76,
+          81,
+          59
+        ]
+      },
+      "cpu_seconds": 0.013985999999999998,
+      "models": {
+        "joint": {
+          "assignments": 0,
+          "dimension": 1,
+          "names": 37,
+          "rank": 5,
+          "reason": "exhausted legal domain",
+          "status": "UNSAT"
+        },
+        "left": {
+          "assignments": 12,
+          "counterexample_queries": 4,
+          "dimension": 1,
+          "names": 18,
+          "rank": 4,
+          "status": "SAT"
+        },
+        "right": {
+          "assignments": 73163,
+          "counterexample_queries": 5,
+          "dimension": 3,
+          "names": 20,
+          "rank": 2,
+          "status": "SAT"
+        }
+      }
+    },
+    "FI2/plant": {
+      "cpu_seconds": 0.010035000000000016,
+      "forecast_result": {
+        "cross_window": 4,
+        "errors": 0,
+        "forecasts": 11,
+        "forecasts_by_window": [
+          [
+            null,
+            null,
+            22,
+            null,
+            63,
+            null,
+            null,
+            73,
+            5,
+            74,
+            null,
+            19
+          ],
+          [
+            null,
+            null,
+            11,
+            null,
+            null,
+            25,
+            63,
+            30,
+            null,
+            null,
+            null,
+            80
+          ]
+        ],
+        "held_out": [
+          [
+            54,
+            33,
+            22,
+            3,
+            63,
+            68,
+            43,
+            73,
+            5,
+            74,
+            4,
+            19
+          ],
+          [
+            39,
+            16,
+            11,
+            36,
+            47,
+            25,
+            63,
+            30,
+            8,
+            66,
+            70,
+            80
+          ]
+        ],
+        "local": 0,
+        "local_by_window": [
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        ],
+        "oracle_cross": 4,
+        "oracle_full": 24,
+        "oracle_local": 7,
+        "oracle_pooled": 11,
+        "shared_names": 6
+      },
+      "models": {
+        "joint": {
+          "assignments": 1,
+          "counterexample_queries": 0,
+          "dimension": 0,
+          "names": 32,
+          "rank": 6,
+          "status": "SAT"
+        },
+        "left": {
+          "assignments": 12,
+          "counterexample_queries": 4,
+          "dimension": 1,
+          "names": 18,
+          "rank": 4,
+          "status": "SAT"
+        },
+        "right": {
+          "assignments": 73163,
+          "counterexample_queries": 5,
+          "dimension": 3,
+          "names": 20,
+          "rank": 2,
+          "status": "SAT"
+        }
+      },
+      "source": [
+        {
+          "index": 6152,
+          "last_line": 10185,
+          "line": 10183,
+          "rune": 22
+        },
+        {
+          "index": 4690,
+          "last_line": 14891,
+          "line": 14889,
+          "rune": 30
+        }
+      ]
+    },
+    "FI2/wrong_crib": {
+      "control": {
+        "swapped_actions_at": 0
+      },
+      "cpu_seconds": 0.009021000000000001,
+      "models": {
+        "joint": {
+          "assignments": 1,
+          "counterexample_queries": 0,
+          "dimension": 0,
+          "names": 32,
+          "rank": 6,
+          "status": "SAT"
+        },
+        "left": {
+          "assignments": 12,
+          "counterexample_queries": 4,
+          "dimension": 1,
+          "names": 18,
+          "rank": 4,
+          "status": "SAT"
+        },
+        "right": {
+          "assignments": 73869,
+          "counterexample_queries": 2,
+          "dimension": 3,
+          "names": 20,
+          "rank": 2,
+          "status": "SAT"
+        }
+      }
+    },
+    "FI3/alias": {
+      "control": {
+        "swapped_labels": [
+          55,
+          0
+        ]
+      },
+      "cpu_seconds": 0.007423999999999986,
+      "models": {
+        "joint": {
+          "assignments": 0,
+          "dimension": 0,
+          "names": 33,
+          "rank": 6,
+          "reason": "forced forbidden equality",
+          "status": "UNSAT"
+        },
+        "left": {
+          "assignments": 68391,
+          "counterexample_queries": 4,
+          "dimension": 3,
+          "names": 20,
+          "rank": 2,
+          "status": "SAT"
+        },
+        "right": {
+          "assignments": 1,
+          "counterexample_queries": 0,
+          "dimension": 0,
+          "names": 16,
+          "rank": 5,
+          "status": "SAT"
+        }
+      }
+    },
+    "FI3/mixed": {
+      "control": {
+        "right_selectors": [
+          57,
+          20,
+          47,
+          42
+        ]
+      },
+      "cpu_seconds": 0.00594100000000003,
+      "models": {
+        "joint": {
+          "assignments": 0,
+          "dimension": 0,
+          "names": 33,
+          "rank": 6,
+          "reason": "linear inconsistency",
+          "status": "UNSAT"
+        },
+        "left": {
+          "assignments": 68391,
+          "counterexample_queries": 4,
+          "dimension": 3,
+          "names": 20,
+          "rank": 2,
+          "status": "SAT"
+        },
+        "right": {
+          "assignments": 1,
+          "counterexample_queries": 0,
+          "dimension": 0,
+          "names": 16,
+          "rank": 5,
+          "status": "SAT"
+        }
+      }
+    },
+    "FI3/plant": {
+      "cpu_seconds": 0.007946000000000009,
+      "forecast_result": {
+        "cross_window": 5,
+        "errors": 0,
+        "forecasts": 12,
+        "forecasts_by_window": [
+          [
+            null,
+            35,
+            55,
+            null,
+            null,
+            null,
+            75,
+            null,
+            15,
+            3,
+            null,
+            null
+          ],
+          [
+            18,
+            null,
+            21,
+            null,
+            null,
+            3,
+            null,
+            72,
+            28,
+            8,
+            75,
+            null
+          ]
+        ],
+        "held_out": [
+          [
+            46,
+            35,
+            55,
+            31,
+            40,
+            47,
+            75,
+            49,
+            15,
+            3,
+            10,
+            82
+          ],
+          [
+            18,
+            57,
+            21,
+            74,
+            41,
+            3,
+            29,
+            72,
+            28,
+            8,
+            75,
+            52
+          ]
+        ],
+        "local": 3,
+        "local_by_window": [
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            72,
+            null,
+            8,
+            75,
+            null
+          ]
+        ],
+        "oracle_cross": 5,
+        "oracle_full": 24,
+        "oracle_local": 7,
+        "oracle_pooled": 12,
+        "shared_names": 4
+      },
+      "models": {
+        "joint": {
+          "assignments": 1,
+          "counterexample_queries": 0,
+          "dimension": 0,
+          "names": 32,
+          "rank": 6,
+          "status": "SAT"
+        },
+        "left": {
+          "assignments": 68391,
+          "counterexample_queries": 4,
+          "dimension": 3,
+          "names": 20,
+          "rank": 2,
+          "status": "SAT"
+        },
+        "right": {
+          "assignments": 1,
+          "counterexample_queries": 0,
+          "dimension": 0,
+          "names": 16,
+          "rank": 5,
+          "status": "SAT"
+        }
+      },
+      "source": [
+        {
+          "index": 8191,
+          "last_line": 9841,
+          "line": 9840,
+          "rune": 21
+        },
+        {
+          "index": 917,
+          "last_line": 13789,
+          "line": 13787,
+          "rune": 28
+        }
+      ]
+    },
+    "FI3/wrong_crib": {
+      "control": {
+        "swapped_actions_at": 0
+      },
+      "cpu_seconds": 0.007730999999999988,
+      "models": {
+        "joint": {
+          "assignments": 1,
+          "counterexample_queries": 0,
+          "dimension": 0,
+          "names": 32,
+          "rank": 6,
+          "status": "SAT"
+        },
+        "left": {
+          "assignments": 68391,
+          "counterexample_queries": 4,
+          "dimension": 3,
+          "names": 20,
+          "rank": 2,
+          "status": "SAT"
+        },
+        "right": {
+          "assignments": 1,
+          "counterexample_queries": 0,
+          "dimension": 0,
+          "names": 16,
+          "rank": 5,
+          "status": "SAT"
+        }
+      }
+    },
+    "FI4/alias": {
+      "control": {
+        "swapped_labels": [
+          35,
+          0
+        ]
+      },
+      "cpu_seconds": 0.008650000000000047,
+      "models": {
+        "joint": {
+          "assignments": 0,
+          "dimension": 0,
+          "names": 35,
+          "rank": 6,
+          "reason": "forced forbidden equality",
+          "status": "UNSAT"
+        },
+        "left": {
+          "assignments": 73733,
+          "counterexample_queries": 2,
+          "dimension": 3,
+          "names": 20,
+          "rank": 2,
+          "status": "SAT"
+        },
+        "right": {
+          "assignments": 17,
+          "counterexample_queries": 2,
+          "dimension": 1,
+          "names": 18,
+          "rank": 4,
+          "status": "SAT"
+        }
+      }
+    },
+    "FI4/mixed": {
+      "control": {
+        "right_selectors": [
+          80,
+          36,
+          50,
+          58
+        ]
+      },
+      "cpu_seconds": 0.005359000000000003,
+      "models": {
+        "joint": {
+          "assignments": 0,
+          "dimension": 0,
+          "names": 33,
+          "rank": 6,
+          "reason": "linear inconsistency",
+          "status": "UNSAT"
+        },
+        "left": {
+          "assignments": 73733,
+          "counterexample_queries": 2,
+          "dimension": 3,
+          "names": 20,
+          "rank": 2,
+          "status": "SAT"
+        },
+        "right": {
+          "assignments": 1,
+          "counterexample_queries": 0,
+          "dimension": 0,
+          "names": 17,
+          "rank": 5,
+          "status": "SAT"
+        }
+      }
+    },
+    "FI4/plant": {
+      "cpu_seconds": 0.008936,
+      "forecast_result": {
+        "cross_window": 5,
+        "errors": 0,
+        "forecasts": 11,
+        "forecasts_by_window": [
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            25,
+            5,
+            32,
+            null,
+            67,
+            22
+          ],
+          [
+            35,
+            77,
+            null,
+            null,
+            19,
+            null,
+            54,
+            35,
+            null,
+            null,
+            null,
+            18
+          ]
+        ],
+        "held_out": [
+          [
+            21,
+            15,
+            9,
+            79,
+            71,
+            74,
+            25,
+            5,
+            32,
+            15,
+            67,
+            22
+          ],
+          [
+            35,
+            77,
+            40,
+            74,
+            19,
+            41,
+            54,
+            35,
+            38,
+            13,
+            71,
+            18
+          ]
+        ],
+        "local": 0,
+        "local_by_window": [
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        ],
+        "oracle_cross": 5,
+        "oracle_full": 24,
+        "oracle_local": 6,
+        "oracle_pooled": 11,
+        "shared_names": 4
+      },
+      "models": {
+        "joint": {
+          "assignments": 1,
+          "counterexample_queries": 0,
+          "dimension": 0,
+          "names": 34,
+          "rank": 6,
+          "status": "SAT"
+        },
+        "left": {
+          "assignments": 73733,
+          "counterexample_queries": 2,
+          "dimension": 3,
+          "names": 20,
+          "rank": 2,
+          "status": "SAT"
+        },
+        "right": {
+          "assignments": 17,
+          "counterexample_queries": 2,
+          "dimension": 1,
+          "names": 18,
+          "rank": 4,
+          "status": "SAT"
+        }
+      },
+      "source": [
+        {
+          "index": 318,
+          "last_line": 9889,
+          "line": 9887,
+          "rune": 22
+        },
+        {
+          "index": 13355,
+          "last_line": 11087,
+          "line": 11086,
+          "rune": 23
+        }
+      ]
+    },
+    "FI4/wrong_crib": {
+      "control": {
+        "swapped_actions_at": 1
+      },
+      "cpu_seconds": 0.005488000000000048,
+      "models": {
+        "joint": {
+          "assignments": 0,
+          "dimension": 0,
+          "names": 34,
+          "rank": 6,
+          "reason": "linear inconsistency",
+          "status": "UNSAT"
+        },
+        "left": {
+          "assignments": 73733,
+          "counterexample_queries": 2,
+          "dimension": 3,
+          "names": 20,
+          "rank": 2,
+          "status": "SAT"
+        },
+        "right": {
+          "assignments": 0,
+          "dimension": 1,
+          "names": 18,
+          "rank": 4,
+          "reason": "forced forbidden equality",
+          "status": "UNSAT"
+        }
+      }
+    },
+    "FI5/alias": {
+      "control": {
+        "swapped_labels": [
+          80,
+          0
+        ]
+      },
+      "cpu_seconds": 0.008492999999999973,
+      "models": {
+        "joint": {
+          "assignments": 0,
+          "dimension": 0,
+          "names": 32,
+          "rank": 6,
+          "reason": "forced forbidden equality",
+          "status": "UNSAT"
+        },
+        "left": {
+          "assignments": 20,
+          "counterexample_queries": 1,
+          "dimension": 1,
+          "names": 18,
+          "rank": 4,
+          "status": "SAT"
+        },
+        "right": {
+          "assignments": 65486,
+          "counterexample_queries": 3,
+          "dimension": 3,
+          "names": 20,
+          "rank": 2,
+          "status": "SAT"
+        }
+      }
+    },
+    "FI5/mixed": {
+      "control": {
+        "right_selectors": [
+          39,
+          33,
+          75,
+          31
+        ]
+      },
+      "cpu_seconds": 0.004942000000000002,
+      "models": {
+        "joint": {
+          "assignments": 0,
+          "dimension": 0,
+          "names": 32,
+          "rank": 6,
+          "reason": "linear inconsistency",
+          "status": "UNSAT"
+        },
+        "left": {
+          "assignments": 20,
+          "counterexample_queries": 1,
+          "dimension": 1,
+          "names": 18,
+          "rank": 4,
+          "status": "SAT"
+        },
+        "right": {
+          "assignments": 18,
+          "counterexample_queries": 2,
+          "dimension": 1,
+          "names": 18,
+          "rank": 4,
+          "status": "SAT"
+        }
+      }
+    },
+    "FI5/plant": {
+      "cpu_seconds": 0.008947000000000038,
+      "forecast_result": {
+        "cross_window": 4,
+        "errors": 0,
+        "forecasts": 11,
+        "forecasts_by_window": [
+          [
+            null,
+            null,
+            null,
+            43,
+            41,
+            76,
+            80,
+            9,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            null,
+            null,
+            48,
+            31,
+            15,
+            null,
+            41,
+            71,
+            null,
+            null,
+            null,
+            71
+          ]
+        ],
+        "held_out": [
+          [
+            55,
+            70,
+            28,
+            43,
+            41,
+            76,
+            80,
+            9,
+            54,
+            77,
+            39,
+            58
+          ],
+          [
+            58,
+            12,
+            48,
+            31,
+            15,
+            27,
+            41,
+            71,
+            29,
+            28,
+            52,
+            71
+          ]
+        ],
+        "local": 0,
+        "local_by_window": [
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        ],
+        "oracle_cross": 4,
+        "oracle_full": 24,
+        "oracle_local": 7,
+        "oracle_pooled": 11,
+        "shared_names": 7
+      },
+      "models": {
+        "joint": {
+          "assignments": 1,
+          "counterexample_queries": 0,
+          "dimension": 0,
+          "names": 31,
+          "rank": 6,
+          "status": "SAT"
+        },
+        "left": {
+          "assignments": 20,
+          "counterexample_queries": 1,
+          "dimension": 1,
+          "names": 18,
+          "rank": 4,
+          "status": "SAT"
+        },
+        "right": {
+          "assignments": 65486,
+          "counterexample_queries": 3,
+          "dimension": 3,
+          "names": 20,
+          "rank": 2,
+          "status": "SAT"
+        }
+      },
+      "source": [
+        {
+          "index": 11307,
+          "last_line": 13102,
+          "line": 13100,
+          "rune": 26
+        },
+        {
+          "index": 2715,
+          "last_line": 10010,
+          "line": 10009,
+          "rune": 22
+        }
+      ]
+    },
+    "FI5/wrong_crib": {
+      "control": {
+        "swapped_actions_at": 0
+      },
+      "cpu_seconds": 0.009751999999999983,
+      "models": {
+        "joint": {
+          "assignments": 1,
+          "counterexample_queries": 0,
+          "dimension": 0,
+          "names": 31,
+          "rank": 6,
+          "status": "SAT"
+        },
+        "left": {
+          "assignments": 20,
+          "counterexample_queries": 1,
+          "dimension": 1,
+          "names": 18,
+          "rank": 4,
+          "status": "SAT"
+        },
+        "right": {
+          "assignments": 64229,
+          "counterexample_queries": 5,
+          "dimension": 3,
+          "names": 20,
+          "rank": 2,
+          "status": "SAT"
+        }
+      }
+    },
+    "FI6/alias": {
+      "control": {
+        "swapped_labels": [
+          63,
+          0
+        ]
+      },
+      "cpu_seconds": 0.00539999999999996,
+      "models": {
+        "joint": {
+          "assignments": 0,
+          "dimension": 0,
+          "names": 29,
+          "rank": 6,
+          "reason": "forced forbidden equality",
+          "status": "UNSAT"
+        },
+        "left": {
+          "assignments": 2198,
+          "counterexample_queries": 2,
+          "dimension": 2,
+          "names": 16,
+          "rank": 3,
+          "status": "SAT"
+        },
+        "right": {
+          "assignments": 1,
+          "counterexample_queries": 0,
+          "dimension": 0,
+          "names": 15,
+          "rank": 5,
+          "status": "SAT"
+        }
+      }
+    },
+    "FI6/mixed": {
+      "control": {
+        "right_selectors": [
+          14,
+          1,
+          45,
+          63
+        ]
+      },
+      "cpu_seconds": 0.005118999999999985,
+      "models": {
+        "joint": {
+          "assignments": 0,
+          "dimension": 0,
+          "names": 29,
+          "rank": 6,
+          "reason": "linear inconsistency",
+          "status": "UNSAT"
+        },
+        "left": {
+          "assignments": 2198,
+          "counterexample_queries": 2,
+          "dimension": 2,
+          "names": 16,
+          "rank": 3,
+          "status": "SAT"
+        },
+        "right": {
+          "assignments": 13,
+          "counterexample_queries": 3,
+          "dimension": 1,
+          "names": 18,
+          "rank": 4,
+          "status": "SAT"
+        }
+      }
+    },
+    "FI6/plant": {
+      "cpu_seconds": 0.00539400000000001,
+      "forecast_result": {
+        "cross_window": 4,
+        "errors": 0,
+        "forecasts": 11,
+        "forecasts_by_window": [
+          [
+            null,
+            null,
+            null,
+            23,
+            47,
+            63,
+            null,
+            63,
+            null,
+            11,
+            null,
+            null
+          ],
+          [
+            null,
+            11,
+            60,
+            null,
+            11,
+            null,
+            57,
+            null,
+            null,
+            3,
+            null,
+            34
+          ]
+        ],
+        "held_out": [
+          [
+            48,
+            24,
+            48,
+            23,
+            47,
+            63,
+            59,
+            63,
+            6,
+            11,
+            6,
+            26
+          ],
+          [
+            38,
+            11,
+            60,
+            44,
+            11,
+            2,
+            57,
+            44,
+            48,
+            3,
+            41,
+            34
+          ]
+        ],
+        "local": 3,
+        "local_by_window": [
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            null,
+            null,
+            60,
+            null,
+            null,
+            null,
+            57,
+            null,
+            null,
+            3,
+            null,
+            null
+          ]
+        ],
+        "oracle_cross": 4,
+        "oracle_full": 24,
+        "oracle_local": 7,
+        "oracle_pooled": 11,
+        "shared_names": 3
+      },
+      "models": {
+        "joint": {
+          "assignments": 1,
+          "counterexample_queries": 0,
+          "dimension": 0,
+          "names": 28,
+          "rank": 6,
+          "status": "SAT"
+        },
+        "left": {
+          "assignments": 2198,
+          "counterexample_queries": 2,
+          "dimension": 2,
+          "names": 16,
+          "rank": 3,
+          "status": "SAT"
+        },
+        "right": {
+          "assignments": 1,
+          "counterexample_queries": 0,
+          "dimension": 0,
+          "names": 15,
+          "rank": 5,
+          "status": "SAT"
+        }
+      },
+      "source": [
+        {
+          "index": 586,
+          "last_line": 9459,
+          "line": 9457,
+          "rune": 21
+        },
+        {
+          "index": 5872,
+          "last_line": 12829,
+          "line": 12827,
+          "rune": 26
+        }
+      ]
+    },
+    "FI6/wrong_crib": {
+      "control": {
+        "swapped_actions_at": 1
+      },
+      "cpu_seconds": 0.0029649999999999954,
+      "models": {
+        "joint": {
+          "assignments": 0,
+          "dimension": 0,
+          "names": 28,
+          "rank": 6,
+          "reason": "linear inconsistency",
+          "status": "UNSAT"
+        },
+        "left": {
+          "assignments": 2198,
+          "counterexample_queries": 2,
+          "dimension": 2,
+          "names": 16,
+          "rank": 3,
+          "status": "SAT"
+        },
+        "right": {
+          "assignments": 0,
+          "dimension": 0,
+          "names": 15,
+          "rank": 5,
+          "reason": "linear inconsistency",
+          "status": "UNSAT"
+        }
+      }
+    },
+    "FI7/alias": {
+      "control": {
+        "swapped_labels": [
+          53,
+          2
+        ]
+      },
+      "cpu_seconds": 0.006268000000000051,
+      "models": {
+        "joint": {
+          "assignments": 0,
+          "dimension": 0,
+          "names": 29,
+          "rank": 6,
+          "reason": "forced forbidden equality",
+          "status": "UNSAT"
+        },
+        "left": {
+          "assignments": 1896,
+          "counterexample_queries": 1,
+          "dimension": 2,
+          "names": 16,
+          "rank": 3,
+          "status": "SAT"
+        },
+        "right": {
+          "assignments": 18,
+          "counterexample_queries": 2,
+          "dimension": 1,
+          "names": 18,
+          "rank": 4,
+          "status": "SAT"
+        }
+      }
+    },
+    "FI7/mixed": {
+      "control": {
+        "right_selectors": [
+          44,
+          19,
+          11,
+          20
+        ]
+      },
+      "cpu_seconds": 0.006418000000000035,
+      "models": {
+        "joint": {
+          "assignments": 0,
+          "dimension": 0,
+          "names": 30,
+          "rank": 6,
+          "reason": "linear inconsistency",
+          "status": "UNSAT"
+        },
+        "left": {
+          "assignments": 1896,
+          "counterexample_queries": 1,
+          "dimension": 2,
+          "names": 16,
+          "rank": 3,
+          "status": "SAT"
+        },
+        "right": {
+          "assignments": 61035,
+          "counterexample_queries": 2,
+          "dimension": 3,
+          "names": 20,
+          "rank": 2,
+          "status": "SAT"
+        }
+      }
+    },
+    "FI7/plant": {
+      "cpu_seconds": 0.006641000000000008,
+      "forecast_result": {
+        "cross_window": 2,
+        "errors": 0,
+        "forecasts": 6,
+        "forecasts_by_window": [
+          [
+            null,
+            null,
+            null,
+            0,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            55
+          ],
+          [
+            null,
+            53,
+            81,
+            null,
+            81,
+            null,
+            null,
+            null,
+            null,
+            null,
+            72,
+            null
+          ]
+        ],
+        "held_out": [
+          [
+            68,
+            40,
+            14,
+            0,
+            79,
+            51,
+            37,
+            77,
+            64,
+            34,
+            82,
+            55
+          ],
+          [
+            36,
+            53,
+            81,
+            30,
+            81,
+            82,
+            29,
+            34,
+            66,
+            23,
+            72,
+            7
+          ]
+        ],
+        "local": 0,
+        "local_by_window": [
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        ],
+        "oracle_cross": 2,
+        "oracle_full": 24,
+        "oracle_local": 4,
+        "oracle_pooled": 6,
+        "shared_names": 6
+      },
+      "models": {
+        "joint": {
+          "assignments": 1,
+          "counterexample_queries": 0,
+          "dimension": 0,
+          "names": 28,
+          "rank": 6,
+          "status": "SAT"
+        },
+        "left": {
+          "assignments": 1896,
+          "counterexample_queries": 1,
+          "dimension": 2,
+          "names": 16,
+          "rank": 3,
+          "status": "SAT"
+        },
+        "right": {
+          "assignments": 18,
+          "counterexample_queries": 2,
+          "dimension": 1,
+          "names": 18,
+          "rank": 4,
+          "status": "SAT"
+        }
+      },
+      "source": [
+        {
+          "index": 9226,
+          "last_line": 11723,
+          "line": 11721,
+          "rune": 24
+        },
+        {
+          "index": 3669,
+          "last_line": 10058,
+          "line": 10056,
+          "rune": 22
+        }
+      ]
+    },
+    "FI7/wrong_crib": {
+      "control": {
+        "swapped_actions_at": 0
+      },
+      "cpu_seconds": 0.004471000000000003,
+      "models": {
+        "joint": {
+          "assignments": 0,
+          "dimension": 0,
+          "names": 28,
+          "rank": 6,
+          "reason": "linear inconsistency",
+          "status": "UNSAT"
+        },
+        "left": {
+          "assignments": 1896,
+          "counterexample_queries": 1,
+          "dimension": 2,
+          "names": 16,
+          "rank": 3,
+          "status": "SAT"
+        },
+        "right": {
+          "assignments": 20,
+          "counterexample_queries": 2,
+          "dimension": 1,
+          "names": 18,
+          "rank": 4,
+          "status": "SAT"
+        }
+      }
+    }
+  },
+  "tiny_census": [
+    {
+      "assignments": 6,
+      "model": "left",
+      "packet": "0/plant"
+    },
+    {
+      "assignments": 6,
+      "model": "right",
+      "packet": "0/plant"
+    },
+    {
+      "assignments": 6,
+      "model": "joint",
+      "packet": "0/plant"
+    },
+    {
+      "assignments": 4,
+      "model": "left",
+      "packet": "1/plant"
+    },
+    {
+      "assignments": 6,
+      "model": "right",
+      "packet": "1/plant"
+    },
+    {
+      "assignments": 2,
+      "model": "joint",
+      "packet": "1/plant"
+    },
+    {
+      "assignments": 2,
+      "model": "left",
+      "packet": "2/plant"
+    },
+    {
+      "assignments": 2,
+      "model": "right",
+      "packet": "2/plant"
+    },
+    {
+      "assignments": 2,
+      "model": "joint",
+      "packet": "2/plant"
+    },
+    {
+      "assignments": 1,
+      "model": "left",
+      "packet": "3/plant"
+    },
+    {
+      "assignments": 2,
+      "model": "right",
+      "packet": "3/plant"
+    },
+    {
+      "assignments": 1,
+      "model": "joint",
+      "packet": "3/plant"
+    },
+    {
+      "assignments": 6,
+      "model": "left",
+      "packet": "4/plant"
+    },
+    {
+      "assignments": 6,
+      "model": "right",
+      "packet": "4/plant"
+    },
+    {
+      "assignments": 6,
+      "model": "joint",
+      "packet": "4/plant"
+    },
+    {
+      "assignments": 2,
+      "model": "left",
+      "packet": "5/plant"
+    },
+    {
+      "assignments": 4,
+      "model": "right",
+      "packet": "5/plant"
+    },
+    {
+      "assignments": 1,
+      "model": "joint",
+      "packet": "5/plant"
+    },
+    {
+      "assignments": 2,
+      "model": "left",
+      "packet": "6/plant"
+    },
+    {
+      "assignments": 2,
+      "model": "right",
+      "packet": "6/plant"
+    },
+    {
+      "assignments": 1,
+      "model": "joint",
+      "packet": "6/plant"
+    },
+    {
+      "assignments": 1,
+      "model": "left",
+      "packet": "7/plant"
+    },
+    {
+      "assignments": 6,
+      "model": "right",
+      "packet": "7/plant"
+    },
+    {
+      "assignments": 1,
+      "model": "joint",
+      "packet": "7/plant"
+    },
+    {
+      "assignments": 6,
+      "model": "left",
+      "packet": "8/mixed"
+    },
+    {
+      "assignments": 6,
+      "model": "right",
+      "packet": "8/mixed"
+    },
+    {
+      "assignments": 12,
+      "model": "joint",
+      "packet": "8/mixed"
+    },
+    {
+      "assignments": 6,
+      "model": "left",
+      "packet": "9/mixed"
+    },
+    {
+      "assignments": 4,
+      "model": "right",
+      "packet": "9/mixed"
+    },
+    {
+      "assignments": 0,
+      "model": "joint",
+      "packet": "9/mixed"
+    },
+    {
+      "assignments": 2,
+      "model": "left",
+      "packet": "10/mixed"
+    },
+    {
+      "assignments": 4,
+      "model": "right",
+      "packet": "10/mixed"
+    },
+    {
+      "assignments": 0,
+      "model": "joint",
+      "packet": "10/mixed"
+    },
+    {
+      "assignments": 2,
+      "model": "left",
+      "packet": "11/mixed"
+    },
+    {
+      "assignments": 2,
+      "model": "right",
+      "packet": "11/mixed"
+    },
+    {
+      "assignments": 0,
+      "model": "joint",
+      "packet": "11/mixed"
+    },
+    {
+      "assignments": 6,
+      "model": "left",
+      "packet": "12/mixed"
+    },
+    {
+      "assignments": 6,
+      "model": "right",
+      "packet": "12/mixed"
+    },
+    {
+      "assignments": 8,
+      "model": "joint",
+      "packet": "12/mixed"
+    },
+    {
+      "assignments": 6,
+      "model": "left",
+      "packet": "13/mixed"
+    },
+    {
+      "assignments": 4,
+      "model": "right",
+      "packet": "13/mixed"
+    },
+    {
+      "assignments": 2,
+      "model": "joint",
+      "packet": "13/mixed"
+    },
+    {
+      "assignments": 4,
+      "model": "left",
+      "packet": "14/mixed"
+    },
+    {
+      "assignments": 2,
+      "model": "right",
+      "packet": "14/mixed"
+    },
+    {
+      "assignments": 0,
+      "model": "joint",
+      "packet": "14/mixed"
+    },
+    {
+      "assignments": 1,
+      "model": "left",
+      "packet": "15/mixed"
+    },
+    {
+      "assignments": 2,
+      "model": "right",
+      "packet": "15/mixed"
+    },
+    {
+      "assignments": 0,
+      "model": "joint",
+      "packet": "15/mixed"
+    },
+    {
+      "assignments": 6,
+      "model": "left",
+      "packet": "16/alias"
+    },
+    {
+      "assignments": 6,
+      "model": "right",
+      "packet": "16/alias"
+    },
+    {
+      "assignments": 6,
+      "model": "joint",
+      "packet": "16/alias"
+    },
+    {
+      "assignments": 2,
+      "model": "left",
+      "packet": "17/alias"
+    },
+    {
+      "assignments": 6,
+      "model": "right",
+      "packet": "17/alias"
+    },
+    {
+      "assignments": 0,
+      "model": "joint",
+      "packet": "17/alias"
+    },
+    {
+      "assignments": 2,
+      "model": "left",
+      "packet": "18/alias"
+    },
+    {
+      "assignments": 4,
+      "model": "right",
+      "packet": "18/alias"
+    },
+    {
+      "assignments": 0,
+      "model": "joint",
+      "packet": "18/alias"
+    },
+    {
+      "assignments": 1,
+      "model": "left",
+      "packet": "19/alias"
+    },
+    {
+      "assignments": 1,
+      "model": "right",
+      "packet": "19/alias"
+    },
+    {
+      "assignments": 0,
+      "model": "joint",
+      "packet": "19/alias"
+    },
+    {
+      "assignments": 6,
+      "model": "left",
+      "packet": "20/alias"
+    },
+    {
+      "assignments": 6,
+      "model": "right",
+      "packet": "20/alias"
+    },
+    {
+      "assignments": 12,
+      "model": "joint",
+      "packet": "20/alias"
+    },
+    {
+      "assignments": 2,
+      "model": "left",
+      "packet": "21/alias"
+    },
+    {
+      "assignments": 2,
+      "model": "right",
+      "packet": "21/alias"
+    },
+    {
+      "assignments": 2,
+      "model": "joint",
+      "packet": "21/alias"
+    },
+    {
+      "assignments": 4,
+      "model": "left",
+      "packet": "22/alias"
+    },
+    {
+      "assignments": 2,
+      "model": "right",
+      "packet": "22/alias"
+    },
+    {
+      "assignments": 0,
+      "model": "joint",
+      "packet": "22/alias"
+    },
+    {
+      "assignments": 1,
+      "model": "left",
+      "packet": "23/alias"
+    },
+    {
+      "assignments": 1,
+      "model": "right",
+      "packet": "23/alias"
+    },
+    {
+      "assignments": 0,
+      "model": "joint",
+      "packet": "23/alias"
+    },
+    {
+      "assignments": 6,
+      "model": "left",
+      "packet": "24/wrong_crib"
+    },
+    {
+      "assignments": 6,
+      "model": "right",
+      "packet": "24/wrong_crib"
+    },
+    {
+      "assignments": 0,
+      "model": "joint",
+      "packet": "24/wrong_crib"
+    },
+    {
+      "assignments": 6,
+      "model": "left",
+      "packet": "25/wrong_crib"
+    },
+    {
+      "assignments": 4,
+      "model": "right",
+      "packet": "25/wrong_crib"
+    },
+    {
+      "assignments": 0,
+      "model": "joint",
+      "packet": "25/wrong_crib"
+    },
+    {
+      "assignments": 6,
+      "model": "left",
+      "packet": "26/wrong_crib"
+    },
+    {
+      "assignments": 6,
+      "model": "right",
+      "packet": "26/wrong_crib"
+    },
+    {
+      "assignments": 1,
+      "model": "joint",
+      "packet": "26/wrong_crib"
+    },
+    {
+      "assignments": 2,
+      "model": "left",
+      "packet": "27/wrong_crib"
+    },
+    {
+      "assignments": 0,
+      "model": "right",
+      "packet": "27/wrong_crib"
+    },
+    {
+      "assignments": 0,
+      "model": "joint",
+      "packet": "27/wrong_crib"
+    },
+    {
+      "assignments": 6,
+      "model": "left",
+      "packet": "28/wrong_crib"
+    },
+    {
+      "assignments": 6,
+      "model": "right",
+      "packet": "28/wrong_crib"
+    },
+    {
+      "assignments": 4,
+      "model": "joint",
+      "packet": "28/wrong_crib"
+    },
+    {
+      "assignments": 4,
+      "model": "left",
+      "packet": "29/wrong_crib"
+    },
+    {
+      "assignments": 4,
+      "model": "right",
+      "packet": "29/wrong_crib"
+    },
+    {
+      "assignments": 0,
+      "model": "joint",
+      "packet": "29/wrong_crib"
+    },
+    {
+      "assignments": 1,
+      "model": "left",
+      "packet": "30/wrong_crib"
+    },
+    {
+      "assignments": 2,
+      "model": "right",
+      "packet": "30/wrong_crib"
+    },
+    {
+      "assignments": 1,
+      "model": "joint",
+      "packet": "30/wrong_crib"
+    },
+    {
+      "assignments": 2,
+      "model": "left",
+      "packet": "31/wrong_crib"
+    },
+    {
+      "assignments": 1,
+      "model": "right",
+      "packet": "31/wrong_crib"
+    },
+    {
+      "assignments": 1,
+      "model": "joint",
+      "packet": "31/wrong_crib"
+    }
+  ]
+}

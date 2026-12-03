@@ -1,0 +1,4627 @@
+{
+  "answers_sha256": "74c11759b5dee0504bcf7dc86920ba7287342d906ee9e6505efd625c8e340339",
+  "audit_wall_seconds": 96.386257625,
+  "draws": {
+    "EN0": {
+      "key_attempts": 1,
+      "mixed_attempts": 3,
+      "unavailable": []
+    },
+    "EN1": {
+      "key_attempts": 3,
+      "mixed_attempts": 2,
+      "unavailable": []
+    },
+    "EN2": {
+      "key_attempts": 5,
+      "mixed_attempts": 3,
+      "unavailable": []
+    },
+    "EN3": {
+      "key_attempts": 2,
+      "mixed_attempts": 2,
+      "unavailable": []
+    },
+    "EN4": {
+      "key_attempts": 1,
+      "mixed_attempts": 3,
+      "unavailable": []
+    },
+    "EN5": {
+      "key_attempts": 3,
+      "mixed_attempts": 1,
+      "unavailable": []
+    },
+    "EN6": {
+      "key_attempts": 5,
+      "mixed_attempts": 2,
+      "unavailable": []
+    },
+    "EN7": {
+      "key_attempts": 7,
+      "mixed_attempts": 1,
+      "unavailable": []
+    },
+    "FI0": {
+      "key_attempts": 2,
+      "mixed_attempts": 1,
+      "unavailable": []
+    },
+    "FI1": {
+      "key_attempts": 1,
+      "mixed_attempts": 1,
+      "unavailable": []
+    },
+    "FI2": {
+      "key_attempts": 2,
+      "mixed_attempts": 1,
+      "unavailable": []
+    },
+    "FI3": {
+      "key_attempts": 1,
+      "mixed_attempts": 2,
+      "unavailable": []
+    },
+    "FI4": {
+      "key_attempts": 2,
+      "mixed_attempts": 1,
+      "unavailable": []
+    },
+    "FI5": {
+      "key_attempts": 1,
+      "mixed_attempts": 1,
+      "unavailable": []
+    },
+    "FI6": {
+      "key_attempts": 3,
+      "mixed_attempts": 1,
+      "unavailable": []
+    },
+    "FI7": {
+      "key_attempts": 6,
+      "mixed_attempts": 1,
+      "unavailable": []
+    }
+  },
+  "emissions": 8704,
+  "forecast_wall_seconds": 1.522278083,
+  "forecasts_sha256": "d4c86ee250dd3e7a8d20822f05b099e41e755541f86826ce63b78eb45443db48",
+  "public_sha256": "f856640093c6f7c6ecf33b4080b28e27024c5d1d0c9c8fef9699d1a55e1ee3f5",
+  "rows": {
+    "EN0/mixed_one": {
+      "actual_shift": 38,
+      "counts": {
+        "joint": 0,
+        "left": 1,
+        "right": 34
+      },
+      "cpu_seconds": 0.0034210000000000074,
+      "oracle_shift_counts": [
+        3,
+        5
+      ]
+    },
+    "EN0/mixed_zero": {
+      "actual_shift": 3,
+      "counts": {
+        "joint": 0,
+        "left": 1,
+        "right": 34
+      },
+      "cpu_seconds": 0.003487000000000018,
+      "oracle_shift_counts": [
+        3,
+        5
+      ]
+    },
+    "EN0/one": {
+      "actual_shift": 75,
+      "counts": {
+        "joint": 1,
+        "left": 1,
+        "right": 27
+      },
+      "cpu_seconds": 0.005909999999999999,
+      "forecast_result": {
+        "cross_window": 1,
+        "errors": 0,
+        "forecasts": 7,
+        "forecasts_by_window": [
+          [
+            null,
+            40,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            6,
+            70,
+            null
+          ],
+          [
+            null,
+            8,
+            null,
+            null,
+            42,
+            null,
+            null,
+            null,
+            null,
+            72,
+            65,
+            null
+          ]
+        ],
+        "held_out": [
+          [
+            1,
+            40,
+            67,
+            1,
+            16,
+            9,
+            5,
+            80,
+            16,
+            6,
+            70,
+            12
+          ],
+          [
+            67,
+            8,
+            38,
+            35,
+            42,
+            77,
+            60,
+            33,
+            51,
+            72,
+            65,
+            44
+          ]
+        ],
+        "local": 3,
+        "local_by_window": [
+          [
+            null,
+            40,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            6,
+            70,
+            null
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        ],
+        "oracle_cross": 1,
+        "oracle_full": 24,
+        "oracle_local": 6,
+        "oracle_pooled": 7,
+        "shared_names": 1
+      },
+      "oracle_shift_counts": [
+        2,
+        5
+      ],
+      "source": [
+        {
+          "index": 1167,
+          "last_line": 14808,
+          "line": 14807,
+          "rune": 26
+        },
+        {
+          "index": 13714,
+          "last_line": 14607,
+          "line": 14606,
+          "rune": 25
+        }
+      ]
+    },
+    "EN0/zero": {
+      "actual_shift": 25,
+      "counts": {
+        "joint": 2,
+        "left": 1,
+        "right": 27
+      },
+      "cpu_seconds": 0.008588000000000012,
+      "forecast_result": {
+        "cross_window": 0,
+        "errors": 0,
+        "forecasts": 6,
+        "forecasts_by_window": [
+          [
+            null,
+            40,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            6,
+            70,
+            null
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            20,
+            null,
+            null,
+            null,
+            null,
+            48,
+            72,
+            null
+          ]
+        ],
+        "held_out": [
+          [
+            1,
+            40,
+            67,
+            1,
+            16,
+            9,
+            5,
+            80,
+            16,
+            6,
+            70,
+            12
+          ],
+          [
+            75,
+            12,
+            14,
+            70,
+            20,
+            24,
+            46,
+            54,
+            0,
+            48,
+            72,
+            69
+          ]
+        ],
+        "local": 3,
+        "local_by_window": [
+          [
+            null,
+            40,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            6,
+            70,
+            null
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        ],
+        "oracle_cross": 4,
+        "oracle_full": 24,
+        "oracle_local": 6,
+        "oracle_pooled": 10,
+        "shared_names": 0
+      },
+      "oracle_shift_counts": [
+        2,
+        5
+      ],
+      "source": [
+        {
+          "index": 1167,
+          "last_line": 14808,
+          "line": 14807,
+          "rune": 26
+        },
+        {
+          "index": 13714,
+          "last_line": 14607,
+          "line": 14606,
+          "rune": 25
+        }
+      ]
+    },
+    "EN1/mixed_one": {
+      "actual_shift": 64,
+      "counts": {
+        "joint": 0,
+        "left": 1454,
+        "right": 11
+      },
+      "cpu_seconds": 0.007602999999999999,
+      "oracle_shift_counts": [
+        1,
+        5
+      ]
+    },
+    "EN1/mixed_zero": {
+      "actual_shift": 32,
+      "counts": {
+        "joint": 0,
+        "left": 1454,
+        "right": 11
+      },
+      "cpu_seconds": 0.007276000000000005,
+      "oracle_shift_counts": [
+        1,
+        5
+      ]
+    },
+    "EN1/one": {
+      "actual_shift": 30,
+      "counts": {
+        "joint": 1,
+        "left": 1454,
+        "right": 1
+      },
+      "cpu_seconds": 0.0067110000000000225,
+      "forecast_result": {
+        "cross_window": 3,
+        "errors": 0,
+        "forecasts": 11,
+        "forecasts_by_window": [
+          [
+            6,
+            null,
+            6,
+            null,
+            45,
+            null,
+            null,
+            31,
+            null,
+            1,
+            null,
+            null
+          ],
+          [
+            6,
+            null,
+            null,
+            70,
+            null,
+            37,
+            null,
+            37,
+            52,
+            80,
+            null,
+            null
+          ]
+        ],
+        "held_out": [
+          [
+            6,
+            81,
+            6,
+            53,
+            45,
+            53,
+            3,
+            31,
+            33,
+            1,
+            82,
+            53
+          ],
+          [
+            6,
+            33,
+            65,
+            70,
+            33,
+            37,
+            65,
+            37,
+            52,
+            80,
+            46,
+            58
+          ]
+        ],
+        "local": 4,
+        "local_by_window": [
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            6,
+            null,
+            null,
+            null,
+            null,
+            37,
+            null,
+            37,
+            null,
+            80,
+            null,
+            null
+          ]
+        ],
+        "oracle_cross": 3,
+        "oracle_full": 24,
+        "oracle_local": 8,
+        "oracle_pooled": 11,
+        "shared_names": 1
+      },
+      "oracle_shift_counts": [
+        2,
+        9
+      ],
+      "source": [
+        {
+          "index": 11465,
+          "last_line": 17420,
+          "line": 17419,
+          "rune": 30
+        },
+        {
+          "index": 5807,
+          "last_line": 16234,
+          "line": 16233,
+          "rune": 28
+        }
+      ]
+    },
+    "EN1/zero": {
+      "actual_shift": 18,
+      "counts": {
+        "joint": 2,
+        "left": 1454,
+        "right": 1
+      },
+      "cpu_seconds": 0.008813999999999989,
+      "forecast_result": {
+        "cross_window": 0,
+        "errors": 0,
+        "forecasts": 8,
+        "forecasts_by_window": [
+          [
+            6,
+            null,
+            6,
+            null,
+            45,
+            null,
+            null,
+            31,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            22,
+            null,
+            null,
+            null,
+            null,
+            73,
+            null,
+            73,
+            null,
+            18,
+            null,
+            null
+          ]
+        ],
+        "held_out": [
+          [
+            6,
+            81,
+            6,
+            53,
+            45,
+            53,
+            3,
+            31,
+            33,
+            1,
+            82,
+            53
+          ],
+          [
+            22,
+            3,
+            80,
+            66,
+            3,
+            73,
+            80,
+            73,
+            39,
+            18,
+            53,
+            0
+          ]
+        ],
+        "local": 4,
+        "local_by_window": [
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            22,
+            null,
+            null,
+            null,
+            null,
+            73,
+            null,
+            73,
+            null,
+            18,
+            null,
+            null
+          ]
+        ],
+        "oracle_cross": 2,
+        "oracle_full": 24,
+        "oracle_local": 8,
+        "oracle_pooled": 10,
+        "shared_names": 0
+      },
+      "oracle_shift_counts": [
+        2,
+        9
+      ],
+      "source": [
+        {
+          "index": 11465,
+          "last_line": 17420,
+          "line": 17419,
+          "rune": 30
+        },
+        {
+          "index": 5807,
+          "last_line": 16234,
+          "line": 16233,
+          "rune": 28
+        }
+      ]
+    },
+    "EN2/mixed_one": {
+      "actual_shift": 28,
+      "counts": {
+        "joint": 0,
+        "left": 1,
+        "right": 1
+      },
+      "cpu_seconds": 0.0024059999999999637,
+      "oracle_shift_counts": [
+        1,
+        8
+      ]
+    },
+    "EN2/mixed_zero": {
+      "actual_shift": 14,
+      "counts": {
+        "joint": 0,
+        "left": 1,
+        "right": 1
+      },
+      "cpu_seconds": 0.002356999999999998,
+      "oracle_shift_counts": [
+        1,
+        8
+      ]
+    },
+    "EN2/one": {
+      "actual_shift": 12,
+      "counts": {
+        "joint": 1,
+        "left": 1,
+        "right": 1
+      },
+      "cpu_seconds": 0.004596000000000017,
+      "forecast_result": {
+        "cross_window": 3,
+        "errors": 0,
+        "forecasts": 5,
+        "forecasts_by_window": [
+          [
+            null,
+            null,
+            null,
+            null,
+            29,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            69
+          ],
+          [
+            null,
+            null,
+            null,
+            29,
+            null,
+            17,
+            null,
+            null,
+            null,
+            null,
+            60,
+            null
+          ]
+        ],
+        "held_out": [
+          [
+            81,
+            14,
+            76,
+            14,
+            29,
+            52,
+            23,
+            52,
+            15,
+            32,
+            12,
+            69
+          ],
+          [
+            64,
+            24,
+            62,
+            29,
+            64,
+            17,
+            6,
+            82,
+            6,
+            49,
+            60,
+            12
+          ]
+        ],
+        "local": 2,
+        "local_by_window": [
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            69
+          ],
+          [
+            null,
+            null,
+            null,
+            29,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        ],
+        "oracle_cross": 3,
+        "oracle_full": 24,
+        "oracle_local": 2,
+        "oracle_pooled": 5,
+        "shared_names": 1
+      },
+      "oracle_shift_counts": [
+        3,
+        3
+      ],
+      "source": [
+        {
+          "index": 323,
+          "last_line": 14774,
+          "line": 14773,
+          "rune": 26
+        },
+        {
+          "index": 13686,
+          "last_line": 15311,
+          "line": 15310,
+          "rune": 26
+        }
+      ]
+    },
+    "EN2/zero": {
+      "actual_shift": 25,
+      "counts": {
+        "joint": 3,
+        "left": 1,
+        "right": 1
+      },
+      "cpu_seconds": 0.0070129999999999915,
+      "forecast_result": {
+        "cross_window": 0,
+        "errors": 0,
+        "forecasts": 2,
+        "forecasts_by_window": [
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            69
+          ],
+          [
+            null,
+            null,
+            null,
+            54,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        ],
+        "held_out": [
+          [
+            81,
+            14,
+            76,
+            14,
+            29,
+            52,
+            23,
+            52,
+            15,
+            32,
+            12,
+            69
+          ],
+          [
+            39,
+            1,
+            77,
+            54,
+            39,
+            19,
+            24,
+            31,
+            24,
+            69,
+            12,
+            42
+          ]
+        ],
+        "local": 2,
+        "local_by_window": [
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            69
+          ],
+          [
+            null,
+            null,
+            null,
+            54,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        ],
+        "oracle_cross": 6,
+        "oracle_full": 24,
+        "oracle_local": 2,
+        "oracle_pooled": 8,
+        "shared_names": 0
+      },
+      "oracle_shift_counts": [
+        3,
+        3
+      ],
+      "source": [
+        {
+          "index": 323,
+          "last_line": 14774,
+          "line": 14773,
+          "rune": 26
+        },
+        {
+          "index": 13686,
+          "last_line": 15311,
+          "line": 15310,
+          "rune": 26
+        }
+      ]
+    },
+    "EN3/mixed_one": {
+      "actual_shift": 47,
+      "counts": {
+        "joint": 0,
+        "left": 958,
+        "right": 1
+      },
+      "cpu_seconds": 0.005880999999999914,
+      "oracle_shift_counts": [
+        2,
+        5
+      ]
+    },
+    "EN3/mixed_zero": {
+      "actual_shift": 36,
+      "counts": {
+        "joint": 0,
+        "left": 958,
+        "right": 1
+      },
+      "cpu_seconds": 0.005815000000000015,
+      "oracle_shift_counts": [
+        2,
+        5
+      ]
+    },
+    "EN3/one": {
+      "actual_shift": 59,
+      "counts": {
+        "joint": 1,
+        "left": 958,
+        "right": 61399
+      },
+      "cpu_seconds": 0.568578,
+      "forecast_result": {
+        "cross_window": 4,
+        "errors": 0,
+        "forecasts": 12,
+        "forecasts_by_window": [
+          [
+            20,
+            50,
+            null,
+            51,
+            null,
+            null,
+            null,
+            13,
+            null,
+            null,
+            null,
+            42
+          ],
+          [
+            42,
+            47,
+            26,
+            35,
+            9,
+            null,
+            null,
+            null,
+            36,
+            null,
+            45,
+            null
+          ]
+        ],
+        "held_out": [
+          [
+            20,
+            50,
+            68,
+            51,
+            28,
+            67,
+            57,
+            13,
+            23,
+            25,
+            74,
+            42
+          ],
+          [
+            42,
+            47,
+            26,
+            35,
+            9,
+            74,
+            57,
+            14,
+            36,
+            60,
+            45,
+            30
+          ]
+        ],
+        "local": 0,
+        "local_by_window": [
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        ],
+        "oracle_cross": 4,
+        "oracle_full": 24,
+        "oracle_local": 8,
+        "oracle_pooled": 12,
+        "shared_names": 1
+      },
+      "oracle_shift_counts": [
+        1,
+        1
+      ],
+      "source": [
+        {
+          "index": 1330,
+          "last_line": 12673,
+          "line": 12672,
+          "rune": 23
+        },
+        {
+          "index": 1897,
+          "last_line": 16083,
+          "line": 16082,
+          "rune": 28
+        }
+      ]
+    },
+    "EN3/zero": {
+      "actual_shift": 14,
+      "counts": {
+        "joint": 38,
+        "left": 958,
+        "right": 61399
+      },
+      "cpu_seconds": 0.126479,
+      "forecast_result": {
+        "cross_window": 0,
+        "errors": 0,
+        "forecasts": 0,
+        "forecasts_by_window": [
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        ],
+        "held_out": [
+          [
+            20,
+            50,
+            68,
+            51,
+            28,
+            67,
+            57,
+            13,
+            23,
+            25,
+            74,
+            42
+          ],
+          [
+            11,
+            5,
+            32,
+            82,
+            39,
+            58,
+            33,
+            41,
+            67,
+            47,
+            54,
+            23
+          ]
+        ],
+        "local": 0,
+        "local_by_window": [
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        ],
+        "oracle_cross": 5,
+        "oracle_full": 24,
+        "oracle_local": 8,
+        "oracle_pooled": 13,
+        "shared_names": 0
+      },
+      "oracle_shift_counts": [
+        1,
+        1
+      ],
+      "source": [
+        {
+          "index": 1330,
+          "last_line": 12673,
+          "line": 12672,
+          "rune": 23
+        },
+        {
+          "index": 1897,
+          "last_line": 16083,
+          "line": 16082,
+          "rune": 28
+        }
+      ]
+    },
+    "EN4/mixed_one": {
+      "actual_shift": 26,
+      "counts": {
+        "joint": 0,
+        "left": 1,
+        "right": 20
+      },
+      "cpu_seconds": 0.004001000000000032,
+      "oracle_shift_counts": [
+        1,
+        6
+      ]
+    },
+    "EN4/mixed_zero": {
+      "actual_shift": 23,
+      "counts": {
+        "joint": 0,
+        "left": 1,
+        "right": 20
+      },
+      "cpu_seconds": 0.0037890000000000423,
+      "oracle_shift_counts": [
+        1,
+        6
+      ]
+    },
+    "EN4/one": {
+      "actual_shift": 73,
+      "counts": {
+        "joint": 1,
+        "left": 1,
+        "right": 64063
+      },
+      "cpu_seconds": 0.0070910000000000695,
+      "forecast_result": {
+        "cross_window": 6,
+        "errors": 0,
+        "forecasts": 11,
+        "forecasts_by_window": [
+          [
+            37,
+            null,
+            27,
+            57,
+            null,
+            1,
+            null,
+            null,
+            78,
+            56,
+            null,
+            82
+          ],
+          [
+            null,
+            null,
+            null,
+            56,
+            null,
+            null,
+            75,
+            null,
+            52,
+            6,
+            null,
+            null
+          ]
+        ],
+        "held_out": [
+          [
+            37,
+            64,
+            27,
+            57,
+            41,
+            1,
+            19,
+            47,
+            78,
+            56,
+            80,
+            82
+          ],
+          [
+            41,
+            14,
+            19,
+            56,
+            2,
+            50,
+            75,
+            47,
+            52,
+            6,
+            58,
+            5
+          ]
+        ],
+        "local": 2,
+        "local_by_window": [
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            1,
+            null,
+            null,
+            null,
+            56,
+            null,
+            null
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        ],
+        "oracle_cross": 6,
+        "oracle_full": 24,
+        "oracle_local": 5,
+        "oracle_pooled": 11,
+        "shared_names": 1
+      },
+      "oracle_shift_counts": [
+        1,
+        2
+      ],
+      "source": [
+        {
+          "index": 5703,
+          "last_line": 14993,
+          "line": 14991,
+          "rune": 26
+        },
+        {
+          "index": 20714,
+          "last_line": 13455,
+          "line": 13452,
+          "rune": 23
+        }
+      ]
+    },
+    "EN4/zero": {
+      "actual_shift": 59,
+      "counts": {
+        "joint": 1,
+        "left": 1,
+        "right": 64063
+      },
+      "cpu_seconds": 0.010057000000000094,
+      "forecast_result": {
+        "cross_window": 6,
+        "errors": 0,
+        "forecasts": 11,
+        "forecasts_by_window": [
+          [
+            37,
+            64,
+            null,
+            null,
+            null,
+            1,
+            19,
+            null,
+            null,
+            56,
+            80,
+            null
+          ],
+          [
+            null,
+            null,
+            73,
+            null,
+            8,
+            null,
+            80,
+            null,
+            39,
+            3,
+            null,
+            null
+          ]
+        ],
+        "held_out": [
+          [
+            37,
+            64,
+            27,
+            57,
+            41,
+            1,
+            19,
+            47,
+            78,
+            56,
+            80,
+            82
+          ],
+          [
+            28,
+            63,
+            73,
+            4,
+            8,
+            17,
+            80,
+            50,
+            39,
+            3,
+            7,
+            52
+          ]
+        ],
+        "local": 2,
+        "local_by_window": [
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            1,
+            null,
+            null,
+            null,
+            56,
+            null,
+            null
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        ],
+        "oracle_cross": 6,
+        "oracle_full": 24,
+        "oracle_local": 5,
+        "oracle_pooled": 11,
+        "shared_names": 0
+      },
+      "oracle_shift_counts": [
+        1,
+        2
+      ],
+      "source": [
+        {
+          "index": 5703,
+          "last_line": 14993,
+          "line": 14991,
+          "rune": 26
+        },
+        {
+          "index": 20714,
+          "last_line": 13455,
+          "line": 13452,
+          "rune": 23
+        }
+      ]
+    },
+    "EN5/mixed_one": {
+      "actual_shift": 12,
+      "counts": {
+        "joint": 0,
+        "left": 970,
+        "right": 1154
+      },
+      "cpu_seconds": 0.012824999999999864,
+      "oracle_shift_counts": [
+        1,
+        6
+      ]
+    },
+    "EN5/mixed_zero": {
+      "actual_shift": 29,
+      "counts": {
+        "joint": 1,
+        "left": 970,
+        "right": 1154
+      },
+      "cpu_seconds": 0.035043000000000046,
+      "oracle_shift_counts": [
+        1,
+        6
+      ]
+    },
+    "EN5/one": {
+      "actual_shift": 53,
+      "counts": {
+        "joint": 1,
+        "left": 970,
+        "right": 1
+      },
+      "cpu_seconds": 0.006917000000000062,
+      "forecast_result": {
+        "cross_window": 9,
+        "errors": 0,
+        "forecasts": 13,
+        "forecasts_by_window": [
+          [
+            77,
+            null,
+            31,
+            64,
+            null,
+            null,
+            null,
+            null,
+            null,
+            26,
+            18,
+            42
+          ],
+          [
+            67,
+            null,
+            36,
+            50,
+            57,
+            null,
+            50,
+            null,
+            null,
+            42,
+            1,
+            null
+          ]
+        ],
+        "held_out": [
+          [
+            77,
+            82,
+            31,
+            64,
+            34,
+            15,
+            65,
+            82,
+            62,
+            26,
+            18,
+            42
+          ],
+          [
+            67,
+            43,
+            36,
+            50,
+            57,
+            21,
+            50,
+            66,
+            2,
+            42,
+            1,
+            15
+          ]
+        ],
+        "local": 1,
+        "local_by_window": [
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            42,
+            null,
+            null
+          ]
+        ],
+        "oracle_cross": 9,
+        "oracle_full": 24,
+        "oracle_local": 4,
+        "oracle_pooled": 13,
+        "shared_names": 1
+      },
+      "oracle_shift_counts": [
+        1,
+        6
+      ],
+      "source": [
+        {
+          "index": 9949,
+          "last_line": 15970,
+          "line": 15968,
+          "rune": 27
+        },
+        {
+          "index": 1464,
+          "last_line": 14132,
+          "line": 14131,
+          "rune": 25
+        }
+      ]
+    },
+    "EN5/zero": {
+      "actual_shift": 54,
+      "counts": {
+        "joint": 1,
+        "left": 970,
+        "right": 1
+      },
+      "cpu_seconds": 0.008939999999999948,
+      "forecast_result": {
+        "cross_window": 5,
+        "errors": 0,
+        "forecasts": 9,
+        "forecasts_by_window": [
+          [
+            77,
+            null,
+            31,
+            64,
+            null,
+            15,
+            null,
+            null,
+            null,
+            26,
+            18,
+            null
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            31,
+            null,
+            null,
+            null,
+            5,
+            null,
+            67
+          ]
+        ],
+        "held_out": [
+          [
+            77,
+            82,
+            31,
+            64,
+            34,
+            15,
+            65,
+            82,
+            62,
+            26,
+            18,
+            42
+          ],
+          [
+            2,
+            74,
+            14,
+            60,
+            65,
+            31,
+            60,
+            39,
+            82,
+            5,
+            38,
+            67
+          ]
+        ],
+        "local": 1,
+        "local_by_window": [
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            5,
+            null,
+            null
+          ]
+        ],
+        "oracle_cross": 5,
+        "oracle_full": 24,
+        "oracle_local": 4,
+        "oracle_pooled": 9,
+        "shared_names": 0
+      },
+      "oracle_shift_counts": [
+        1,
+        6
+      ],
+      "source": [
+        {
+          "index": 9949,
+          "last_line": 15970,
+          "line": 15968,
+          "rune": 27
+        },
+        {
+          "index": 1464,
+          "last_line": 14132,
+          "line": 14131,
+          "rune": 25
+        }
+      ]
+    },
+    "EN6/mixed_one": {
+      "actual_shift": 3,
+      "counts": {
+        "joint": 0,
+        "left": 1,
+        "right": 67507
+      },
+      "cpu_seconds": 0.007684000000000024,
+      "oracle_shift_counts": [
+        1,
+        5
+      ]
+    },
+    "EN6/mixed_zero": {
+      "actual_shift": 76,
+      "counts": {
+        "joint": 0,
+        "left": 1,
+        "right": 67507
+      },
+      "cpu_seconds": 0.010226000000000068,
+      "oracle_shift_counts": [
+        1,
+        5
+      ]
+    },
+    "EN6/one": {
+      "actual_shift": 45,
+      "counts": {
+        "joint": 1,
+        "left": 1,
+        "right": 14
+      },
+      "cpu_seconds": 0.006781000000000148,
+      "forecast_result": {
+        "cross_window": 6,
+        "errors": 0,
+        "forecasts": 11,
+        "forecasts_by_window": [
+          [
+            55,
+            null,
+            null,
+            37,
+            null,
+            null,
+            null,
+            null,
+            null,
+            53,
+            26,
+            null
+          ],
+          [
+            null,
+            null,
+            null,
+            56,
+            75,
+            69,
+            null,
+            56,
+            null,
+            18,
+            33,
+            11
+          ]
+        ],
+        "held_out": [
+          [
+            55,
+            65,
+            1,
+            37,
+            63,
+            22,
+            79,
+            60,
+            44,
+            53,
+            26,
+            35
+          ],
+          [
+            73,
+            35,
+            58,
+            56,
+            75,
+            69,
+            46,
+            56,
+            58,
+            18,
+            33,
+            11
+          ]
+        ],
+        "local": 1,
+        "local_by_window": [
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            53,
+            null,
+            null
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        ],
+        "oracle_cross": 6,
+        "oracle_full": 24,
+        "oracle_local": 5,
+        "oracle_pooled": 11,
+        "shared_names": 1
+      },
+      "oracle_shift_counts": [
+        2,
+        3
+      ],
+      "source": [
+        {
+          "index": 7673,
+          "last_line": 11937,
+          "line": 11936,
+          "rune": 21
+        },
+        {
+          "index": 7472,
+          "last_line": 12921,
+          "line": 12920,
+          "rune": 23
+        }
+      ]
+    },
+    "EN6/zero": {
+      "actual_shift": 39,
+      "counts": {
+        "joint": 2,
+        "left": 1,
+        "right": 14
+      },
+      "cpu_seconds": 0.008979999999999988,
+      "forecast_result": {
+        "cross_window": 0,
+        "errors": 0,
+        "forecasts": 5,
+        "forecasts_by_window": [
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            53,
+            null,
+            null
+          ],
+          [
+            null,
+            null,
+            null,
+            34,
+            49,
+            null,
+            null,
+            34,
+            null,
+            null,
+            null,
+            21
+          ]
+        ],
+        "held_out": [
+          [
+            55,
+            65,
+            1,
+            37,
+            63,
+            22,
+            79,
+            60,
+            44,
+            53,
+            26,
+            35
+          ],
+          [
+            40,
+            62,
+            29,
+            34,
+            49,
+            33,
+            54,
+            34,
+            29,
+            56,
+            14,
+            21
+          ]
+        ],
+        "local": 1,
+        "local_by_window": [
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            53,
+            null,
+            null
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        ],
+        "oracle_cross": 3,
+        "oracle_full": 24,
+        "oracle_local": 5,
+        "oracle_pooled": 8,
+        "shared_names": 0
+      },
+      "oracle_shift_counts": [
+        2,
+        3
+      ],
+      "source": [
+        {
+          "index": 7673,
+          "last_line": 11937,
+          "line": 11936,
+          "rune": 21
+        },
+        {
+          "index": 7472,
+          "last_line": 12921,
+          "line": 12920,
+          "rune": 23
+        }
+      ]
+    },
+    "EN7/mixed_one": {
+      "actual_shift": 15,
+      "counts": {
+        "joint": 0,
+        "left": 1,
+        "right": 32
+      },
+      "cpu_seconds": 0.003395000000000037,
+      "oracle_shift_counts": [
+        2,
+        7
+      ]
+    },
+    "EN7/mixed_zero": {
+      "actual_shift": 39,
+      "counts": {
+        "joint": 0,
+        "left": 1,
+        "right": 32
+      },
+      "cpu_seconds": 0.003374999999999906,
+      "oracle_shift_counts": [
+        2,
+        7
+      ]
+    },
+    "EN7/one": {
+      "actual_shift": 19,
+      "counts": {
+        "joint": 1,
+        "left": 1,
+        "right": 1250
+      },
+      "cpu_seconds": 0.006488999999999967,
+      "forecast_result": {
+        "cross_window": 4,
+        "errors": 0,
+        "forecasts": 6,
+        "forecasts_by_window": [
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            null,
+            71,
+            24,
+            null,
+            null,
+            4,
+            null,
+            28,
+            81,
+            null,
+            null,
+            20
+          ]
+        ],
+        "held_out": [
+          [
+            59,
+            1,
+            2,
+            51,
+            56,
+            19,
+            76,
+            6,
+            41,
+            45,
+            6,
+            36
+          ],
+          [
+            75,
+            71,
+            24,
+            58,
+            3,
+            4,
+            9,
+            28,
+            81,
+            33,
+            53,
+            20
+          ]
+        ],
+        "local": 0,
+        "local_by_window": [
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        ],
+        "oracle_cross": 4,
+        "oracle_full": 24,
+        "oracle_local": 2,
+        "oracle_pooled": 6,
+        "shared_names": 1
+      },
+      "oracle_shift_counts": [
+        1,
+        6
+      ],
+      "source": [
+        {
+          "index": 9414,
+          "last_line": 12008,
+          "line": 12007,
+          "rune": 21
+        },
+        {
+          "index": 7291,
+          "last_line": 14358,
+          "line": 14357,
+          "rune": 25
+        }
+      ]
+    },
+    "EN7/zero": {
+      "actual_shift": 6,
+      "counts": {
+        "joint": 1,
+        "left": 1,
+        "right": 1250
+      },
+      "cpu_seconds": 0.008951999999999849,
+      "forecast_result": {
+        "cross_window": 5,
+        "errors": 0,
+        "forecasts": 7,
+        "forecasts_by_window": [
+          [
+            null,
+            null,
+            null,
+            51,
+            null,
+            null,
+            null,
+            null,
+            null,
+            45,
+            null,
+            null
+          ],
+          [
+            null,
+            null,
+            null,
+            5,
+            32,
+            27,
+            null,
+            74,
+            null,
+            24,
+            null,
+            null
+          ]
+        ],
+        "held_out": [
+          [
+            59,
+            1,
+            2,
+            51,
+            56,
+            19,
+            76,
+            6,
+            41,
+            45,
+            6,
+            36
+          ],
+          [
+            67,
+            41,
+            82,
+            5,
+            32,
+            27,
+            48,
+            74,
+            6,
+            24,
+            40,
+            79
+          ]
+        ],
+        "local": 0,
+        "local_by_window": [
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        ],
+        "oracle_cross": 5,
+        "oracle_full": 24,
+        "oracle_local": 2,
+        "oracle_pooled": 7,
+        "shared_names": 0
+      },
+      "oracle_shift_counts": [
+        1,
+        6
+      ],
+      "source": [
+        {
+          "index": 9414,
+          "last_line": 12008,
+          "line": 12007,
+          "rune": 21
+        },
+        {
+          "index": 7291,
+          "last_line": 14358,
+          "line": 14357,
+          "rune": 25
+        }
+      ]
+    },
+    "FI0/mixed_one": {
+      "actual_shift": 35,
+      "counts": {
+        "joint": 0,
+        "left": 23,
+        "right": 79
+      },
+      "cpu_seconds": 0.004087000000000174,
+      "oracle_shift_counts": [
+        2,
+        7
+      ]
+    },
+    "FI0/mixed_zero": {
+      "actual_shift": 57,
+      "counts": {
+        "joint": 0,
+        "left": 23,
+        "right": 79
+      },
+      "cpu_seconds": 0.004093000000000124,
+      "oracle_shift_counts": [
+        2,
+        7
+      ]
+    },
+    "FI0/one": {
+      "actual_shift": 72,
+      "counts": {
+        "joint": 1,
+        "left": 23,
+        "right": 74813
+      },
+      "cpu_seconds": 0.014807000000000015,
+      "forecast_result": {
+        "cross_window": 8,
+        "errors": 0,
+        "forecasts": 11,
+        "forecasts_by_window": [
+          [
+            null,
+            77,
+            5,
+            null,
+            null,
+            null,
+            62,
+            47,
+            77,
+            null,
+            62,
+            null
+          ],
+          [
+            null,
+            null,
+            15,
+            26,
+            48,
+            null,
+            7,
+            null,
+            10,
+            null,
+            null,
+            null
+          ]
+        ],
+        "held_out": [
+          [
+            13,
+            77,
+            5,
+            46,
+            35,
+            33,
+            62,
+            47,
+            77,
+            42,
+            62,
+            61
+          ],
+          [
+            73,
+            76,
+            15,
+            26,
+            48,
+            73,
+            7,
+            1,
+            10,
+            42,
+            75,
+            16
+          ]
+        ],
+        "local": 0,
+        "local_by_window": [
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        ],
+        "oracle_cross": 8,
+        "oracle_full": 24,
+        "oracle_local": 3,
+        "oracle_pooled": 11,
+        "shared_names": 1
+      },
+      "oracle_shift_counts": [
+        1,
+        4
+      ],
+      "source": [
+        {
+          "index": 14151,
+          "last_line": 12500,
+          "line": 12498,
+          "rune": 25
+        },
+        {
+          "index": 2550,
+          "last_line": 10533,
+          "line": 10531,
+          "rune": 23
+        }
+      ]
+    },
+    "FI0/zero": {
+      "actual_shift": 46,
+      "counts": {
+        "joint": 1,
+        "left": 23,
+        "right": 74813
+      },
+      "cpu_seconds": 0.045329000000000175,
+      "forecast_result": {
+        "cross_window": 6,
+        "errors": 0,
+        "forecasts": 9,
+        "forecasts_by_window": [
+          [
+            null,
+            null,
+            null,
+            46,
+            null,
+            null,
+            62,
+            47,
+            null,
+            null,
+            62,
+            null
+          ],
+          [
+            null,
+            34,
+            74,
+            70,
+            null,
+            null,
+            null,
+            11,
+            43,
+            null,
+            null,
+            null
+          ]
+        ],
+        "held_out": [
+          [
+            13,
+            77,
+            5,
+            46,
+            35,
+            33,
+            62,
+            47,
+            77,
+            42,
+            62,
+            61
+          ],
+          [
+            10,
+            34,
+            74,
+            70,
+            71,
+            10,
+            9,
+            11,
+            43,
+            53,
+            0,
+            1
+          ]
+        ],
+        "local": 0,
+        "local_by_window": [
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        ],
+        "oracle_cross": 6,
+        "oracle_full": 24,
+        "oracle_local": 3,
+        "oracle_pooled": 9,
+        "shared_names": 0
+      },
+      "oracle_shift_counts": [
+        1,
+        4
+      ],
+      "source": [
+        {
+          "index": 14151,
+          "last_line": 12500,
+          "line": 12498,
+          "rune": 25
+        },
+        {
+          "index": 2550,
+          "last_line": 10533,
+          "line": 10531,
+          "rune": 23
+        }
+      ]
+    },
+    "FI1/mixed_one": {
+      "actual_shift": 11,
+      "counts": {
+        "joint": 0,
+        "left": 1496,
+        "right": 1
+      },
+      "cpu_seconds": 0.004200000000000204,
+      "oracle_shift_counts": [
+        1,
+        3
+      ]
+    },
+    "FI1/mixed_zero": {
+      "actual_shift": 59,
+      "counts": {
+        "joint": 0,
+        "left": 1496,
+        "right": 1
+      },
+      "cpu_seconds": 0.004089999999999927,
+      "oracle_shift_counts": [
+        1,
+        3
+      ]
+    },
+    "FI1/one": {
+      "actual_shift": 60,
+      "counts": {
+        "joint": 1,
+        "left": 1496,
+        "right": 1
+      },
+      "cpu_seconds": 0.006229999999999958,
+      "forecast_result": {
+        "cross_window": 4,
+        "errors": 0,
+        "forecasts": 11,
+        "forecasts_by_window": [
+          [
+            null,
+            null,
+            null,
+            null,
+            73,
+            null,
+            45,
+            33,
+            34,
+            null,
+            null,
+            18
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            63,
+            18,
+            77,
+            null,
+            null,
+            51,
+            73,
+            22
+          ]
+        ],
+        "held_out": [
+          [
+            9,
+            24,
+            72,
+            36,
+            73,
+            30,
+            45,
+            33,
+            34,
+            39,
+            61,
+            18
+          ],
+          [
+            66,
+            80,
+            60,
+            58,
+            63,
+            18,
+            77,
+            64,
+            70,
+            51,
+            73,
+            22
+          ]
+        ],
+        "local": 3,
+        "local_by_window": [
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            63,
+            null,
+            77,
+            null,
+            null,
+            51,
+            null,
+            null
+          ]
+        ],
+        "oracle_cross": 4,
+        "oracle_full": 24,
+        "oracle_local": 7,
+        "oracle_pooled": 11,
+        "shared_names": 1
+      },
+      "oracle_shift_counts": [
+        5,
+        5
+      ],
+      "source": [
+        {
+          "index": 993,
+          "last_line": 14093,
+          "line": 14091,
+          "rune": 29
+        },
+        {
+          "index": 16488,
+          "last_line": 11244,
+          "line": 11243,
+          "rune": 23
+        }
+      ]
+    },
+    "FI1/zero": {
+      "actual_shift": 73,
+      "counts": {
+        "joint": 5,
+        "left": 1496,
+        "right": 1
+      },
+      "cpu_seconds": 0.008718000000000004,
+      "forecast_result": {
+        "cross_window": 0,
+        "errors": 0,
+        "forecasts": 7,
+        "forecasts_by_window": [
+          [
+            null,
+            null,
+            null,
+            null,
+            73,
+            null,
+            45,
+            33,
+            null,
+            null,
+            null,
+            18
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            68,
+            null,
+            11,
+            null,
+            null,
+            19,
+            null,
+            null
+          ]
+        ],
+        "held_out": [
+          [
+            9,
+            24,
+            72,
+            36,
+            73,
+            30,
+            45,
+            33,
+            34,
+            39,
+            61,
+            18
+          ],
+          [
+            65,
+            78,
+            1,
+            52,
+            68,
+            49,
+            11,
+            66,
+            27,
+            19,
+            38,
+            56
+          ]
+        ],
+        "local": 3,
+        "local_by_window": [
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            68,
+            null,
+            11,
+            null,
+            null,
+            19,
+            null,
+            null
+          ]
+        ],
+        "oracle_cross": 5,
+        "oracle_full": 24,
+        "oracle_local": 7,
+        "oracle_pooled": 12,
+        "shared_names": 0
+      },
+      "oracle_shift_counts": [
+        5,
+        5
+      ],
+      "source": [
+        {
+          "index": 993,
+          "last_line": 14093,
+          "line": 14091,
+          "rune": 29
+        },
+        {
+          "index": 16488,
+          "last_line": 11244,
+          "line": 11243,
+          "rune": 23
+        }
+      ]
+    },
+    "FI2/mixed_one": {
+      "actual_shift": 80,
+      "counts": {
+        "joint": 0,
+        "left": 13,
+        "right": 1
+      },
+      "cpu_seconds": 0.0040199999999999125,
+      "oracle_shift_counts": [
+        2,
+        9
+      ]
+    },
+    "FI2/mixed_zero": {
+      "actual_shift": 59,
+      "counts": {
+        "joint": 0,
+        "left": 13,
+        "right": 1
+      },
+      "cpu_seconds": 0.003971000000000169,
+      "oracle_shift_counts": [
+        2,
+        9
+      ]
+    },
+    "FI2/one": {
+      "actual_shift": 36,
+      "counts": {
+        "joint": 1,
+        "left": 13,
+        "right": 1
+      },
+      "cpu_seconds": 0.006204000000000098,
+      "forecast_result": {
+        "cross_window": 5,
+        "errors": 0,
+        "forecasts": 9,
+        "forecasts_by_window": [
+          [
+            null,
+            null,
+            47,
+            null,
+            null,
+            76,
+            null,
+            50,
+            null,
+            59,
+            null,
+            null
+          ],
+          [
+            54,
+            15,
+            null,
+            null,
+            4,
+            43,
+            null,
+            null,
+            null,
+            null,
+            15,
+            null
+          ]
+        ],
+        "held_out": [
+          [
+            79,
+            34,
+            47,
+            64,
+            3,
+            76,
+            37,
+            50,
+            19,
+            59,
+            34,
+            3
+          ],
+          [
+            54,
+            15,
+            18,
+            42,
+            4,
+            43,
+            55,
+            45,
+            60,
+            58,
+            15,
+            31
+          ]
+        ],
+        "local": 2,
+        "local_by_window": [
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            4,
+            43,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        ],
+        "oracle_cross": 5,
+        "oracle_full": 24,
+        "oracle_local": 4,
+        "oracle_pooled": 9,
+        "shared_names": 1
+      },
+      "oracle_shift_counts": [
+        1,
+        3
+      ],
+      "source": [
+        {
+          "index": 2653,
+          "last_line": 14176,
+          "line": 14175,
+          "rune": 29
+        },
+        {
+          "index": 3492,
+          "last_line": 11966,
+          "line": 11965,
+          "rune": 25
+        }
+      ]
+    },
+    "FI2/zero": {
+      "actual_shift": 81,
+      "counts": {
+        "joint": 1,
+        "left": 13,
+        "right": 1
+      },
+      "cpu_seconds": 0.008678999999999881,
+      "forecast_result": {
+        "cross_window": 3,
+        "errors": 0,
+        "forecasts": 7,
+        "forecasts_by_window": [
+          [
+            null,
+            null,
+            47,
+            null,
+            null,
+            76,
+            null,
+            50,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            55,
+            10,
+            null,
+            15,
+            null,
+            28,
+            null,
+            null
+          ]
+        ],
+        "held_out": [
+          [
+            79,
+            34,
+            47,
+            64,
+            3,
+            76,
+            37,
+            50,
+            19,
+            59,
+            34,
+            3
+          ],
+          [
+            37,
+            82,
+            30,
+            39,
+            55,
+            10,
+            5,
+            15,
+            0,
+            28,
+            82,
+            77
+          ]
+        ],
+        "local": 2,
+        "local_by_window": [
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            55,
+            10,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        ],
+        "oracle_cross": 3,
+        "oracle_full": 24,
+        "oracle_local": 4,
+        "oracle_pooled": 7,
+        "shared_names": 0
+      },
+      "oracle_shift_counts": [
+        1,
+        3
+      ],
+      "source": [
+        {
+          "index": 2653,
+          "last_line": 14176,
+          "line": 14175,
+          "rune": 29
+        },
+        {
+          "index": 3492,
+          "last_line": 11966,
+          "line": 11965,
+          "rune": 25
+        }
+      ]
+    },
+    "FI3/mixed_one": {
+      "actual_shift": 39,
+      "counts": {
+        "joint": 0,
+        "left": 1,
+        "right": 1132
+      },
+      "cpu_seconds": 0.0037769999999999193,
+      "oracle_shift_counts": [
+        1,
+        3
+      ]
+    },
+    "FI3/mixed_zero": {
+      "actual_shift": 82,
+      "counts": {
+        "joint": 0,
+        "left": 1,
+        "right": 1132
+      },
+      "cpu_seconds": 0.003731000000000151,
+      "oracle_shift_counts": [
+        1,
+        3
+      ]
+    },
+    "FI3/one": {
+      "actual_shift": 13,
+      "counts": {
+        "joint": 1,
+        "left": 1,
+        "right": 17
+      },
+      "cpu_seconds": 0.005950000000000122,
+      "forecast_result": {
+        "cross_window": 2,
+        "errors": 0,
+        "forecasts": 9,
+        "forecasts_by_window": [
+          [
+            null,
+            null,
+            null,
+            23,
+            null,
+            null,
+            null,
+            49,
+            8,
+            null,
+            null,
+            null
+          ],
+          [
+            null,
+            7,
+            null,
+            36,
+            null,
+            36,
+            43,
+            3,
+            null,
+            49,
+            null,
+            null
+          ]
+        ],
+        "held_out": [
+          [
+            41,
+            21,
+            46,
+            23,
+            20,
+            51,
+            14,
+            49,
+            8,
+            77,
+            72,
+            54
+          ],
+          [
+            67,
+            7,
+            71,
+            36,
+            35,
+            36,
+            43,
+            3,
+            4,
+            49,
+            4,
+            68
+          ]
+        ],
+        "local": 1,
+        "local_by_window": [
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            8,
+            null,
+            null,
+            null
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        ],
+        "oracle_cross": 2,
+        "oracle_full": 24,
+        "oracle_local": 7,
+        "oracle_pooled": 9,
+        "shared_names": 1
+      },
+      "oracle_shift_counts": [
+        3,
+        7
+      ],
+      "source": [
+        {
+          "index": 296,
+          "last_line": 10416,
+          "line": 10415,
+          "rune": 23
+        },
+        {
+          "index": 770,
+          "last_line": 11829,
+          "line": 11827,
+          "rune": 25
+        }
+      ]
+    },
+    "FI3/zero": {
+      "actual_shift": 39,
+      "counts": {
+        "joint": 3,
+        "left": 1,
+        "right": 17
+      },
+      "cpu_seconds": 0.009051000000000142,
+      "forecast_result": {
+        "cross_window": 0,
+        "errors": 0,
+        "forecasts": 7,
+        "forecasts_by_window": [
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            8,
+            null,
+            null,
+            null
+          ],
+          [
+            null,
+            5,
+            null,
+            50,
+            null,
+            50,
+            75,
+            23,
+            null,
+            72,
+            null,
+            null
+          ]
+        ],
+        "held_out": [
+          [
+            41,
+            21,
+            46,
+            23,
+            20,
+            51,
+            14,
+            49,
+            8,
+            77,
+            72,
+            54
+          ],
+          [
+            1,
+            5,
+            41,
+            50,
+            28,
+            50,
+            75,
+            23,
+            81,
+            72,
+            81,
+            9
+          ]
+        ],
+        "local": 1,
+        "local_by_window": [
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            8,
+            null,
+            null,
+            null
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        ],
+        "oracle_cross": 5,
+        "oracle_full": 24,
+        "oracle_local": 7,
+        "oracle_pooled": 12,
+        "shared_names": 0
+      },
+      "oracle_shift_counts": [
+        3,
+        7
+      ],
+      "source": [
+        {
+          "index": 296,
+          "last_line": 10416,
+          "line": 10415,
+          "rune": 23
+        },
+        {
+          "index": 770,
+          "last_line": 11829,
+          "line": 11827,
+          "rune": 25
+        }
+      ]
+    },
+    "FI4/mixed_one": {
+      "actual_shift": 60,
+      "counts": {
+        "joint": 0,
+        "left": 1,
+        "right": 1260
+      },
+      "cpu_seconds": 0.0036999999999998145,
+      "oracle_shift_counts": [
+        1,
+        2
+      ]
+    },
+    "FI4/mixed_zero": {
+      "actual_shift": 0,
+      "counts": {
+        "joint": 0,
+        "left": 1,
+        "right": 1260
+      },
+      "cpu_seconds": 0.0037199999999999456,
+      "oracle_shift_counts": [
+        1,
+        2
+      ]
+    },
+    "FI4/one": {
+      "actual_shift": 21,
+      "counts": {
+        "joint": 1,
+        "left": 1,
+        "right": 21
+      },
+      "cpu_seconds": 0.006426000000000043,
+      "forecast_result": {
+        "cross_window": 6,
+        "errors": 0,
+        "forecasts": 12,
+        "forecasts_by_window": [
+          [
+            null,
+            76,
+            null,
+            null,
+            60,
+            53,
+            39,
+            26,
+            70,
+            null,
+            null,
+            29
+          ],
+          [
+            null,
+            null,
+            39,
+            59,
+            null,
+            null,
+            72,
+            66,
+            null,
+            null,
+            25,
+            null
+          ]
+        ],
+        "held_out": [
+          [
+            65,
+            76,
+            47,
+            49,
+            60,
+            53,
+            39,
+            26,
+            70,
+            82,
+            80,
+            29
+          ],
+          [
+            14,
+            63,
+            39,
+            59,
+            15,
+            41,
+            72,
+            66,
+            23,
+            62,
+            25,
+            80
+          ]
+        ],
+        "local": 2,
+        "local_by_window": [
+          [
+            null,
+            null,
+            null,
+            null,
+            60,
+            null,
+            null,
+            null,
+            70,
+            null,
+            null,
+            null
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        ],
+        "oracle_cross": 6,
+        "oracle_full": 24,
+        "oracle_local": 6,
+        "oracle_pooled": 12,
+        "shared_names": 1
+      },
+      "oracle_shift_counts": [
+        1,
+        9
+      ],
+      "source": [
+        {
+          "index": 8446,
+          "last_line": 15082,
+          "line": 15080,
+          "rune": 30
+        },
+        {
+          "index": 2236,
+          "last_line": 9986,
+          "line": 9984,
+          "rune": 22
+        }
+      ]
+    },
+    "FI4/zero": {
+      "actual_shift": 27,
+      "counts": {
+        "joint": 1,
+        "left": 1,
+        "right": 21
+      },
+      "cpu_seconds": 0.008950000000000014,
+      "forecast_result": {
+        "cross_window": 8,
+        "errors": 0,
+        "forecasts": 14,
+        "forecasts_by_window": [
+          [
+            null,
+            null,
+            47,
+            null,
+            60,
+            53,
+            39,
+            null,
+            70,
+            82,
+            null,
+            29
+          ],
+          [
+            null,
+            70,
+            82,
+            32,
+            null,
+            null,
+            15,
+            null,
+            13,
+            null,
+            47,
+            52
+          ]
+        ],
+        "held_out": [
+          [
+            65,
+            76,
+            47,
+            49,
+            60,
+            53,
+            39,
+            26,
+            70,
+            82,
+            80,
+            29
+          ],
+          [
+            26,
+            70,
+            82,
+            32,
+            2,
+            33,
+            15,
+            77,
+            13,
+            40,
+            47,
+            52
+          ]
+        ],
+        "local": 2,
+        "local_by_window": [
+          [
+            null,
+            null,
+            null,
+            null,
+            60,
+            null,
+            null,
+            null,
+            70,
+            null,
+            null,
+            null
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        ],
+        "oracle_cross": 8,
+        "oracle_full": 24,
+        "oracle_local": 6,
+        "oracle_pooled": 14,
+        "shared_names": 0
+      },
+      "oracle_shift_counts": [
+        1,
+        9
+      ],
+      "source": [
+        {
+          "index": 8446,
+          "last_line": 15082,
+          "line": 15080,
+          "rune": 30
+        },
+        {
+          "index": 2236,
+          "last_line": 9986,
+          "line": 9984,
+          "rune": 22
+        }
+      ]
+    },
+    "FI5/mixed_one": {
+      "actual_shift": 57,
+      "counts": {
+        "joint": 0,
+        "left": 21,
+        "right": 19
+      },
+      "cpu_seconds": 0.004874999999999963,
+      "oracle_shift_counts": [
+        1,
+        3
+      ]
+    },
+    "FI5/mixed_zero": {
+      "actual_shift": 22,
+      "counts": {
+        "joint": 0,
+        "left": 21,
+        "right": 19
+      },
+      "cpu_seconds": 0.00487700000000002,
+      "oracle_shift_counts": [
+        1,
+        3
+      ]
+    },
+    "FI5/one": {
+      "actual_shift": 28,
+      "counts": {
+        "joint": 1,
+        "left": 21,
+        "right": 1
+      },
+      "cpu_seconds": 0.006000999999999923,
+      "forecast_result": {
+        "cross_window": 7,
+        "errors": 0,
+        "forecasts": 9,
+        "forecasts_by_window": [
+          [
+            null,
+            14,
+            null,
+            null,
+            null,
+            null,
+            82,
+            null,
+            72,
+            73,
+            null,
+            68
+          ],
+          [
+            null,
+            null,
+            37,
+            null,
+            59,
+            61,
+            64,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        ],
+        "held_out": [
+          [
+            28,
+            14,
+            39,
+            60,
+            26,
+            12,
+            82,
+            54,
+            72,
+            73,
+            34,
+            68
+          ],
+          [
+            28,
+            58,
+            37,
+            40,
+            59,
+            61,
+            64,
+            60,
+            43,
+            30,
+            45,
+            65
+          ]
+        ],
+        "local": 1,
+        "local_by_window": [
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            59,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        ],
+        "oracle_cross": 7,
+        "oracle_full": 24,
+        "oracle_local": 2,
+        "oracle_pooled": 9,
+        "shared_names": 1
+      },
+      "oracle_shift_counts": [
+        1,
+        6
+      ],
+      "source": [
+        {
+          "index": 4914,
+          "last_line": 11504,
+          "line": 11503,
+          "rune": 24
+        },
+        {
+          "index": 4642,
+          "last_line": 10107,
+          "line": 10106,
+          "rune": 22
+        }
+      ]
+    },
+    "FI5/zero": {
+      "actual_shift": 49,
+      "counts": {
+        "joint": 1,
+        "left": 21,
+        "right": 1
+      },
+      "cpu_seconds": 0.008331000000000088,
+      "forecast_result": {
+        "cross_window": 6,
+        "errors": 0,
+        "forecasts": 8,
+        "forecasts_by_window": [
+          [
+            null,
+            null,
+            39,
+            null,
+            26,
+            null,
+            null,
+            54,
+            72,
+            null,
+            34,
+            null
+          ],
+          [
+            66,
+            70,
+            null,
+            null,
+            32,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        ],
+        "held_out": [
+          [
+            28,
+            14,
+            39,
+            60,
+            26,
+            12,
+            82,
+            54,
+            72,
+            73,
+            34,
+            68
+          ],
+          [
+            66,
+            70,
+            3,
+            27,
+            32,
+            60,
+            65,
+            79,
+            36,
+            14,
+            68,
+            80
+          ]
+        ],
+        "local": 1,
+        "local_by_window": [
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            32,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        ],
+        "oracle_cross": 6,
+        "oracle_full": 24,
+        "oracle_local": 2,
+        "oracle_pooled": 8,
+        "shared_names": 0
+      },
+      "oracle_shift_counts": [
+        1,
+        6
+      ],
+      "source": [
+        {
+          "index": 4914,
+          "last_line": 11504,
+          "line": 11503,
+          "rune": 24
+        },
+        {
+          "index": 4642,
+          "last_line": 10107,
+          "line": 10106,
+          "rune": 22
+        }
+      ]
+    },
+    "FI6/mixed_one": {
+      "actual_shift": 31,
+      "counts": {
+        "joint": 0,
+        "left": 20,
+        "right": 79
+      },
+      "cpu_seconds": 0.003735000000000044,
+      "oracle_shift_counts": [
+        1,
+        2
+      ]
+    },
+    "FI6/mixed_zero": {
+      "actual_shift": 48,
+      "counts": {
+        "joint": 0,
+        "left": 20,
+        "right": 79
+      },
+      "cpu_seconds": 0.0036929999999999463,
+      "oracle_shift_counts": [
+        1,
+        2
+      ]
+    },
+    "FI6/one": {
+      "actual_shift": 81,
+      "counts": {
+        "joint": 1,
+        "left": 20,
+        "right": 79
+      },
+      "cpu_seconds": 0.005870000000000042,
+      "forecast_result": {
+        "cross_window": 5,
+        "errors": 0,
+        "forecasts": 8,
+        "forecasts_by_window": [
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            0,
+            3,
+            null,
+            null,
+            73,
+            15
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            34,
+            62,
+            70,
+            null,
+            null,
+            null,
+            64,
+            null
+          ]
+        ],
+        "held_out": [
+          [
+            4,
+            13,
+            11,
+            26,
+            49,
+            67,
+            0,
+            3,
+            26,
+            71,
+            73,
+            15
+          ],
+          [
+            69,
+            27,
+            44,
+            80,
+            34,
+            62,
+            70,
+            82,
+            19,
+            13,
+            64,
+            11
+          ]
+        ],
+        "local": 2,
+        "local_by_window": [
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            34,
+            null,
+            null,
+            null,
+            null,
+            null,
+            64,
+            null
+          ]
+        ],
+        "oracle_cross": 5,
+        "oracle_full": 24,
+        "oracle_local": 3,
+        "oracle_pooled": 8,
+        "shared_names": 1
+      },
+      "oracle_shift_counts": [
+        1,
+        6
+      ],
+      "source": [
+        {
+          "index": 2035,
+          "last_line": 10506,
+          "line": 10504,
+          "rune": 23
+        },
+        {
+          "index": 14101,
+          "last_line": 13241,
+          "line": 13240,
+          "rune": 26
+        }
+      ]
+    },
+    "FI6/zero": {
+      "actual_shift": 45,
+      "counts": {
+        "joint": 1,
+        "left": 20,
+        "right": 79
+      },
+      "cpu_seconds": 0.008134000000000086,
+      "forecast_result": {
+        "cross_window": 6,
+        "errors": 0,
+        "forecasts": 9,
+        "forecasts_by_window": [
+          [
+            null,
+            null,
+            null,
+            null,
+            49,
+            null,
+            0,
+            null,
+            null,
+            71,
+            73,
+            null
+          ],
+          [
+            null,
+            42,
+            null,
+            null,
+            0,
+            null,
+            null,
+            12,
+            63,
+            null,
+            21,
+            null
+          ]
+        ],
+        "held_out": [
+          [
+            4,
+            13,
+            11,
+            26,
+            49,
+            67,
+            0,
+            3,
+            26,
+            71,
+            73,
+            15
+          ],
+          [
+            17,
+            42,
+            78,
+            18,
+            0,
+            31,
+            67,
+            12,
+            63,
+            64,
+            21,
+            60
+          ]
+        ],
+        "local": 2,
+        "local_by_window": [
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            0,
+            null,
+            null,
+            null,
+            null,
+            null,
+            21,
+            null
+          ]
+        ],
+        "oracle_cross": 6,
+        "oracle_full": 24,
+        "oracle_local": 3,
+        "oracle_pooled": 9,
+        "shared_names": 0
+      },
+      "oracle_shift_counts": [
+        1,
+        6
+      ],
+      "source": [
+        {
+          "index": 2035,
+          "last_line": 10506,
+          "line": 10504,
+          "rune": 23
+        },
+        {
+          "index": 14101,
+          "last_line": 13241,
+          "line": 13240,
+          "rune": 26
+        }
+      ]
+    },
+    "FI7/mixed_one": {
+      "actual_shift": 82,
+      "counts": {
+        "joint": 0,
+        "left": 1,
+        "right": 79
+      },
+      "cpu_seconds": 0.0029129999999999434,
+      "oracle_shift_counts": [
+        1,
+        2
+      ]
+    },
+    "FI7/mixed_zero": {
+      "actual_shift": 73,
+      "counts": {
+        "joint": 0,
+        "left": 1,
+        "right": 79
+      },
+      "cpu_seconds": 0.002766999999999964,
+      "oracle_shift_counts": [
+        1,
+        2
+      ]
+    },
+    "FI7/one": {
+      "actual_shift": 76,
+      "counts": {
+        "joint": 1,
+        "left": 1,
+        "right": 1659
+      },
+      "cpu_seconds": 0.006423999999999985,
+      "forecast_result": {
+        "cross_window": 5,
+        "errors": 0,
+        "forecasts": 8,
+        "forecasts_by_window": [
+          [
+            null,
+            null,
+            null,
+            null,
+            46,
+            null,
+            14,
+            13,
+            null,
+            null,
+            33,
+            52
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            61,
+            77,
+            null,
+            29,
+            null,
+            null,
+            null,
+            null
+          ]
+        ],
+        "held_out": [
+          [
+            39,
+            75,
+            9,
+            76,
+            46,
+            25,
+            14,
+            13,
+            47,
+            60,
+            33,
+            52
+          ],
+          [
+            65,
+            67,
+            50,
+            67,
+            61,
+            77,
+            9,
+            29,
+            9,
+            41,
+            63,
+            12
+          ]
+        ],
+        "local": 3,
+        "local_by_window": [
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            14,
+            null,
+            null,
+            null,
+            null,
+            52
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            61,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        ],
+        "oracle_cross": 5,
+        "oracle_full": 24,
+        "oracle_local": 3,
+        "oracle_pooled": 8,
+        "shared_names": 1
+      },
+      "oracle_shift_counts": [
+        3,
+        7
+      ],
+      "source": [
+        {
+          "index": 4055,
+          "last_line": 13520,
+          "line": 13519,
+          "rune": 27
+        },
+        {
+          "index": 3197,
+          "last_line": 10034,
+          "line": 10033,
+          "rune": 22
+        }
+      ]
+    },
+    "FI7/zero": {
+      "actual_shift": 17,
+      "counts": {
+        "joint": 3,
+        "left": 1,
+        "right": 1659
+      },
+      "cpu_seconds": 0.008593000000000073,
+      "forecast_result": {
+        "cross_window": 0,
+        "errors": 0,
+        "forecasts": 3,
+        "forecasts_by_window": [
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            14,
+            null,
+            null,
+            null,
+            null,
+            52
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            70,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        ],
+        "held_out": [
+          [
+            39,
+            75,
+            9,
+            76,
+            46,
+            25,
+            14,
+            13,
+            47,
+            60,
+            33,
+            52
+          ],
+          [
+            67,
+            3,
+            30,
+            3,
+            70,
+            72,
+            43,
+            21,
+            43,
+            82,
+            75,
+            24
+          ]
+        ],
+        "local": 3,
+        "local_by_window": [
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            14,
+            null,
+            null,
+            null,
+            null,
+            52
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            70,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        ],
+        "oracle_cross": 6,
+        "oracle_full": 24,
+        "oracle_local": 3,
+        "oracle_pooled": 9,
+        "shared_names": 0
+      },
+      "oracle_shift_counts": [
+        3,
+        7
+      ],
+      "source": [
+        {
+          "index": 4055,
+          "last_line": 13520,
+          "line": 13519,
+          "rune": 27
+        },
+        {
+          "index": 3197,
+          "last_line": 10034,
+          "line": 10033,
+          "rune": 22
+        }
+      ]
+    }
+  },
+  "tiny": [
+    {
+      "q": 5,
+      "subset_pairs": 676,
+      "zero_share_menu_size_histogram": {
+        "0": 476,
+        "1": 150,
+        "2": 50
+      }
+    },
+    {
+      "q": 7,
+      "subset_pairs": 14400,
+      "zero_share_menu_size_histogram": {
+        "0": 9696,
+        "1": 2646,
+        "2": 1323,
+        "3": 588,
+        "4": 147
+      }
+    }
+  ],
+  "witnesses": 231
+}
