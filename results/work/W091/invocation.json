@@ -1,0 +1,79 @@
+{
+  "command": [
+    "/Library/Developer/CommandLineTools/usr/bin/python3",
+    "-B",
+    "/Users/vycdev/code/NoitaEyePuzzle-work3/scripts/work/W060/solver.py",
+    "/Users/vycdev/code/NoitaEyePuzzle-work3/generated/work_W091/packet.json",
+    "/Users/vycdev/code/NoitaEyePuzzle-work3/generated/work_W091/EN.f64",
+    "/Users/vycdev/code/NoitaEyePuzzle-work3/generated/work_W091/FI.f64"
+  ],
+  "frozen": {
+    "bytes": 1649,
+    "path": "results/work/W060/freeze.json",
+    "sha256": "59b06bfe53f08262b64ac3b8f21dea896ed0f1c78125e7533c9f0f7894b56baa"
+  },
+  "gate_receipt": {
+    "bytes": 10355,
+    "path": "results/work/W060/receipt.json",
+    "sha256": "20f3256ed2cd87d0a83c652706f29bb1f7d0fb78cbbd3b6c59594f91a1c399c3"
+  },
+  "inputs": [
+    {
+      "bytes": 22756,
+      "path": "data/derived/trigrams.csv",
+      "sha256": "5b29cbef844adecf90b8c77ee9f9a47b125c26d78c91017bce0d432a6d38a466"
+    },
+    {
+      "bytes": 834847,
+      "path": "data/derived/messages.json",
+      "sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08"
+    }
+  ],
+  "packet": {
+    "bytes": 10293,
+    "path": "generated/work_W091/packet.json",
+    "sha256": "14de2f3e4f43627591263cbff131d8f67260a987e61d3d3c617dd5c8bf7e1059"
+  },
+  "tables": [
+    {
+      "edition": "EN",
+      "frozen": {
+        "bytes": 4574296,
+        "path": "generated/work_W060/EN.f64",
+        "sha256": "08d6e65fc8f327da4b98730f25371b9dc2e443b639c73ead44d2a3cc966c25a1"
+      },
+      "path_used": "generated/work_W091/EN.f64",
+      "source": "reconstructed",
+      "training_characters": 414692
+    },
+    {
+      "edition": "FI",
+      "frozen": {
+        "bytes": 4574296,
+        "path": "generated/work_W060/FI.f64",
+        "sha256": "fa23c135d093067a592360d64a5a75f9b993a4e96d54e34dac66fd952e730946"
+      },
+      "path_used": "generated/work_W091/FI.f64",
+      "source": "reconstructed",
+      "training_characters": 293309
+    }
+  ],
+  "utc": "2026-12-03T12:17:56Z",
+  "w091_protocol_scripts": [
+    {
+      "bytes": 10803,
+      "path": "scripts/work/W091/run.py",
+      "sha256": "55dbba03859a948977bf8fe2671bcaab15ae603684d016b41172d1e021f84201"
+    },
+    {
+      "bytes": 5919,
+      "path": "scripts/work/W091/framing.py",
+      "sha256": "fabebecaaae2d4fce78fbde57ffc71741f29a88d06663ec2a7edb8134efc1b9a"
+    },
+    {
+      "bytes": 3681,
+      "path": "scripts/work/W091/controls.py",
+      "sha256": "83d6c2e3eb856d5538288c98cc6e9b574406ed4c667a43ac16788549f83cdf91"
+    }
+  ]
+}
