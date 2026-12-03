@@ -1,0 +1,2326 @@
+{
+  "verdict": "SIGNAL",
+  "literal_replay_ok": true,
+  "all_link_control_ok": true,
+  "orders_scanned_per_sieve": {
+    "all_links": 20640,
+    "non_wrap": 20640,
+    "even_non_wrap": 20640
+  },
+  "counts": {
+    "all_links": {
+      "positive": {
+        "pass": 8,
+        "links": 8,
+        "cut_offsets": 8,
+        "signed_cuts": 8
+      },
+      "permuted": {
+        "pass": 0,
+        "links": 0,
+        "cut_offsets": 1,
+        "signed_cuts": 0
+      },
+      "sign_reversed": {
+        "pass": 0,
+        "links": 8,
+        "cut_offsets": 8,
+        "signed_cuts": 0
+      }
+    },
+    "non_wrap": {
+      "positive": {
+        "pass": 8,
+        "links": 8,
+        "cut_offsets": 8,
+        "signed_cuts": 8
+      },
+      "permuted": {
+        "pass": 0,
+        "links": 0,
+        "cut_offsets": 1,
+        "signed_cuts": 0
+      },
+      "sign_reversed": {
+        "pass": 0,
+        "links": 8,
+        "cut_offsets": 8,
+        "signed_cuts": 0
+      }
+    },
+    "even_non_wrap": {
+      "positive": {
+        "pass": 0,
+        "links": 0,
+        "cut_offsets": 0,
+        "signed_cuts": 0
+      },
+      "permuted": {
+        "pass": 0,
+        "links": 0,
+        "cut_offsets": 0,
+        "signed_cuts": 0
+      },
+      "sign_reversed": {
+        "pass": 0,
+        "links": 0,
+        "cut_offsets": 0,
+        "signed_cuts": 0
+      }
+    }
+  },
+  "cases": [
+    {
+      "case": 1,
+      "width": 5,
+      "planted_order": [
+        4,
+        0,
+        3,
+        2,
+        1
+      ],
+      "permuted_order": [
+        2,
+        0,
+        3,
+        4,
+        1
+      ],
+      "disclosure_audit_ok": true,
+      "positive_links": [
+        [
+          2,
+          21
+        ],
+        [
+          3,
+          22
+        ],
+        [
+          6,
+          15
+        ],
+        [
+          7,
+          16
+        ],
+        [
+          8,
+          17
+        ],
+        [
+          11,
+          7
+        ],
+        [
+          12,
+          8
+        ],
+        [
+          15,
+          2
+        ],
+        [
+          16,
+          3
+        ],
+        [
+          19,
+          11
+        ],
+        [
+          20,
+          12
+        ]
+      ],
+      "positive_cuts": [
+        [
+          4,
+          -1,
+          1
+        ],
+        [
+          9,
+          1,
+          -1
+        ],
+        [
+          13,
+          1,
+          1
+        ],
+        [
+          18,
+          1,
+          -1
+        ]
+      ],
+      "menus": {
+        "all_links": {
+          "orders_scanned": 120,
+          "surviving_orders": [
+            [
+              4,
+              0,
+              3,
+              2,
+              1
+            ]
+          ],
+          "distinct_predictions": 1,
+          "training_links": 11,
+          "literal_sieve_agrees": true,
+          "literal_predictions_agree": true,
+          "plant_survives": true,
+          "scores": {
+            "positive": {
+              "pass": true,
+              "links": true,
+              "cut_offsets": true,
+              "signed_cuts": true
+            },
+            "permuted": {
+              "pass": false,
+              "links": false,
+              "cut_offsets": false,
+              "signed_cuts": false
+            },
+            "sign_reversed": {
+              "pass": false,
+              "links": true,
+              "cut_offsets": true,
+              "signed_cuts": false
+            }
+          }
+        },
+        "non_wrap": {
+          "orders_scanned": 120,
+          "surviving_orders": [
+            [
+              4,
+              0,
+              3,
+              2,
+              1
+            ]
+          ],
+          "distinct_predictions": 1,
+          "training_links": 9,
+          "literal_sieve_agrees": true,
+          "literal_predictions_agree": true,
+          "plant_survives": true,
+          "scores": {
+            "positive": {
+              "pass": true,
+              "links": true,
+              "cut_offsets": true,
+              "signed_cuts": true
+            },
+            "permuted": {
+              "pass": false,
+              "links": false,
+              "cut_offsets": false,
+              "signed_cuts": false
+            },
+            "sign_reversed": {
+              "pass": false,
+              "links": true,
+              "cut_offsets": true,
+              "signed_cuts": false
+            }
+          }
+        },
+        "even_non_wrap": {
+          "orders_scanned": 120,
+          "surviving_orders": [
+            [
+              0,
+              3,
+              2,
+              1,
+              4
+            ],
+            [
+              2,
+              0,
+              4,
+              3,
+              1
+            ],
+            [
+              4,
+              0,
+              3,
+              2,
+              1
+            ]
+          ],
+          "distinct_predictions": 3,
+          "training_links": 5,
+          "literal_sieve_agrees": true,
+          "literal_predictions_agree": true,
+          "plant_survives": true,
+          "scores": {
+            "positive": {
+              "pass": false,
+              "links": false,
+              "cut_offsets": false,
+              "signed_cuts": false
+            },
+            "permuted": {
+              "pass": false,
+              "links": false,
+              "cut_offsets": false,
+              "signed_cuts": false
+            },
+            "sign_reversed": {
+              "pass": false,
+              "links": false,
+              "cut_offsets": false,
+              "signed_cuts": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "case": 2,
+      "width": 5,
+      "planted_order": [
+        4,
+        2,
+        3,
+        0,
+        1
+      ],
+      "permuted_order": [
+        0,
+        3,
+        4,
+        2,
+        1
+      ],
+      "disclosure_audit_ok": true,
+      "positive_links": [
+        [
+          2,
+          21
+        ],
+        [
+          3,
+          22
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          10,
+          16
+        ],
+        [
+          11,
+          17
+        ],
+        [
+          14,
+          6
+        ],
+        [
+          15,
+          7
+        ],
+        [
+          16,
+          8
+        ],
+        [
+          19,
+          11
+        ],
+        [
+          20,
+          12
+        ]
+      ],
+      "positive_cuts": [
+        [
+          4,
+          -1,
+          1
+        ],
+        [
+          9,
+          1,
+          -1
+        ],
+        [
+          13,
+          1,
+          1
+        ],
+        [
+          18,
+          1,
+          -1
+        ]
+      ],
+      "menus": {
+        "all_links": {
+          "orders_scanned": 120,
+          "surviving_orders": [
+            [
+              4,
+              2,
+              3,
+              0,
+              1
+            ]
+          ],
+          "distinct_predictions": 1,
+          "training_links": 11,
+          "literal_sieve_agrees": true,
+          "literal_predictions_agree": true,
+          "plant_survives": true,
+          "scores": {
+            "positive": {
+              "pass": true,
+              "links": true,
+              "cut_offsets": true,
+              "signed_cuts": true
+            },
+            "permuted": {
+              "pass": false,
+              "links": false,
+              "cut_offsets": false,
+              "signed_cuts": false
+            },
+            "sign_reversed": {
+              "pass": false,
+              "links": true,
+              "cut_offsets": true,
+              "signed_cuts": false
+            }
+          }
+        },
+        "non_wrap": {
+          "orders_scanned": 120,
+          "surviving_orders": [
+            [
+              4,
+              2,
+              3,
+              0,
+              1
+            ]
+          ],
+          "distinct_predictions": 1,
+          "training_links": 9,
+          "literal_sieve_agrees": true,
+          "literal_predictions_agree": true,
+          "plant_survives": true,
+          "scores": {
+            "positive": {
+              "pass": true,
+              "links": true,
+              "cut_offsets": true,
+              "signed_cuts": true
+            },
+            "permuted": {
+              "pass": false,
+              "links": false,
+              "cut_offsets": false,
+              "signed_cuts": false
+            },
+            "sign_reversed": {
+              "pass": false,
+              "links": true,
+              "cut_offsets": true,
+              "signed_cuts": false
+            }
+          }
+        },
+        "even_non_wrap": {
+          "orders_scanned": 120,
+          "surviving_orders": [
+            [
+              0,
+              3,
+              4,
+              1,
+              2
+            ],
+            [
+              2,
+              3,
+              4,
+              0,
+              1
+            ],
+            [
+              4,
+              2,
+              3,
+              0,
+              1
+            ]
+          ],
+          "distinct_predictions": 3,
+          "training_links": 5,
+          "literal_sieve_agrees": true,
+          "literal_predictions_agree": true,
+          "plant_survives": true,
+          "scores": {
+            "positive": {
+              "pass": false,
+              "links": false,
+              "cut_offsets": false,
+              "signed_cuts": false
+            },
+            "permuted": {
+              "pass": false,
+              "links": false,
+              "cut_offsets": false,
+              "signed_cuts": false
+            },
+            "sign_reversed": {
+              "pass": false,
+              "links": false,
+              "cut_offsets": false,
+              "signed_cuts": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "case": 3,
+      "width": 5,
+      "planted_order": [
+        0,
+        1,
+        4,
+        3,
+        2
+      ],
+      "permuted_order": [
+        0,
+        3,
+        4,
+        2,
+        1
+      ],
+      "disclosure_audit_ok": true,
+      "positive_links": [
+        [
+          2,
+          20
+        ],
+        [
+          3,
+          21
+        ],
+        [
+          4,
+          22
+        ],
+        [
+          7,
+          16
+        ],
+        [
+          8,
+          17
+        ],
+        [
+          11,
+          8
+        ],
+        [
+          12,
+          9
+        ],
+        [
+          15,
+          3
+        ],
+        [
+          16,
+          4
+        ],
+        [
+          19,
+          12
+        ],
+        [
+          20,
+          13
+        ]
+      ],
+      "positive_cuts": [
+        [
+          5,
+          1,
+          -1
+        ],
+        [
+          10,
+          -1,
+          1
+        ],
+        [
+          14,
+          -1,
+          -1
+        ],
+        [
+          18,
+          1,
+          1
+        ]
+      ],
+      "menus": {
+        "all_links": {
+          "orders_scanned": 120,
+          "surviving_orders": [
+            [
+              0,
+              1,
+              4,
+              3,
+              2
+            ]
+          ],
+          "distinct_predictions": 1,
+          "training_links": 11,
+          "literal_sieve_agrees": true,
+          "literal_predictions_agree": true,
+          "plant_survives": true,
+          "scores": {
+            "positive": {
+              "pass": true,
+              "links": true,
+              "cut_offsets": true,
+              "signed_cuts": true
+            },
+            "permuted": {
+              "pass": false,
+              "links": false,
+              "cut_offsets": false,
+              "signed_cuts": false
+            },
+            "sign_reversed": {
+              "pass": false,
+              "links": true,
+              "cut_offsets": true,
+              "signed_cuts": false
+            }
+          }
+        },
+        "non_wrap": {
+          "orders_scanned": 120,
+          "surviving_orders": [
+            [
+              0,
+              1,
+              4,
+              3,
+              2
+            ]
+          ],
+          "distinct_predictions": 1,
+          "training_links": 9,
+          "literal_sieve_agrees": true,
+          "literal_predictions_agree": true,
+          "plant_survives": true,
+          "scores": {
+            "positive": {
+              "pass": true,
+              "links": true,
+              "cut_offsets": true,
+              "signed_cuts": true
+            },
+            "permuted": {
+              "pass": false,
+              "links": false,
+              "cut_offsets": false,
+              "signed_cuts": false
+            },
+            "sign_reversed": {
+              "pass": false,
+              "links": true,
+              "cut_offsets": true,
+              "signed_cuts": false
+            }
+          }
+        },
+        "even_non_wrap": {
+          "orders_scanned": 120,
+          "surviving_orders": [
+            [
+              0,
+              1,
+              2,
+              4,
+              3
+            ],
+            [
+              0,
+              1,
+              4,
+              3,
+              2
+            ],
+            [
+              1,
+              2,
+              3,
+              0,
+              4
+            ],
+            [
+              4,
+              0,
+              1,
+              3,
+              2
+            ]
+          ],
+          "distinct_predictions": 4,
+          "training_links": 5,
+          "literal_sieve_agrees": true,
+          "literal_predictions_agree": true,
+          "plant_survives": true,
+          "scores": {
+            "positive": {
+              "pass": false,
+              "links": false,
+              "cut_offsets": false,
+              "signed_cuts": false
+            },
+            "permuted": {
+              "pass": false,
+              "links": false,
+              "cut_offsets": false,
+              "signed_cuts": false
+            },
+            "sign_reversed": {
+              "pass": false,
+              "links": false,
+              "cut_offsets": false,
+              "signed_cuts": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "case": 4,
+      "width": 5,
+      "planted_order": [
+        0,
+        4,
+        2,
+        3,
+        1
+      ],
+      "permuted_order": [
+        0,
+        2,
+        1,
+        3,
+        4
+      ],
+      "disclosure_audit_ok": true,
+      "positive_links": [
+        [
+          2,
+          11
+        ],
+        [
+          3,
+          12
+        ],
+        [
+          4,
+          13
+        ],
+        [
+          7,
+          21
+        ],
+        [
+          8,
+          22
+        ],
+        [
+          11,
+          7
+        ],
+        [
+          12,
+          8
+        ],
+        [
+          15,
+          3
+        ],
+        [
+          16,
+          4
+        ],
+        [
+          19,
+          16
+        ],
+        [
+          20,
+          17
+        ]
+      ],
+      "positive_cuts": [
+        [
+          5,
+          1,
+          1
+        ],
+        [
+          9,
+          -1,
+          1
+        ],
+        [
+          14,
+          1,
+          -1
+        ],
+        [
+          18,
+          1,
+          -1
+        ]
+      ],
+      "menus": {
+        "all_links": {
+          "orders_scanned": 120,
+          "surviving_orders": [
+            [
+              0,
+              4,
+              2,
+              3,
+              1
+            ]
+          ],
+          "distinct_predictions": 1,
+          "training_links": 11,
+          "literal_sieve_agrees": true,
+          "literal_predictions_agree": true,
+          "plant_survives": true,
+          "scores": {
+            "positive": {
+              "pass": true,
+              "links": true,
+              "cut_offsets": true,
+              "signed_cuts": true
+            },
+            "permuted": {
+              "pass": false,
+              "links": false,
+              "cut_offsets": false,
+              "signed_cuts": false
+            },
+            "sign_reversed": {
+              "pass": false,
+              "links": true,
+              "cut_offsets": true,
+              "signed_cuts": false
+            }
+          }
+        },
+        "non_wrap": {
+          "orders_scanned": 120,
+          "surviving_orders": [
+            [
+              0,
+              4,
+              2,
+              3,
+              1
+            ]
+          ],
+          "distinct_predictions": 1,
+          "training_links": 9,
+          "literal_sieve_agrees": true,
+          "literal_predictions_agree": true,
+          "plant_survives": true,
+          "scores": {
+            "positive": {
+              "pass": true,
+              "links": true,
+              "cut_offsets": true,
+              "signed_cuts": true
+            },
+            "permuted": {
+              "pass": false,
+              "links": false,
+              "cut_offsets": false,
+              "signed_cuts": false
+            },
+            "sign_reversed": {
+              "pass": false,
+              "links": true,
+              "cut_offsets": true,
+              "signed_cuts": false
+            }
+          }
+        },
+        "even_non_wrap": {
+          "orders_scanned": 120,
+          "surviving_orders": [
+            [
+              0,
+              2,
+              3,
+              4,
+              1
+            ],
+            [
+              0,
+              4,
+              2,
+              3,
+              1
+            ]
+          ],
+          "distinct_predictions": 2,
+          "training_links": 5,
+          "literal_sieve_agrees": true,
+          "literal_predictions_agree": true,
+          "plant_survives": true,
+          "scores": {
+            "positive": {
+              "pass": false,
+              "links": false,
+              "cut_offsets": false,
+              "signed_cuts": false
+            },
+            "permuted": {
+              "pass": false,
+              "links": false,
+              "cut_offsets": false,
+              "signed_cuts": false
+            },
+            "sign_reversed": {
+              "pass": false,
+              "links": false,
+              "cut_offsets": false,
+              "signed_cuts": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "case": 5,
+      "width": 7,
+      "planted_order": [
+        0,
+        2,
+        5,
+        3,
+        4,
+        1,
+        6
+      ],
+      "permuted_order": [
+        2,
+        4,
+        1,
+        5,
+        6,
+        3,
+        0
+      ],
+      "disclosure_audit_ok": true,
+      "positive_links": [
+        [
+          2,
+          7
+        ],
+        [
+          3,
+          8
+        ],
+        [
+          4,
+          9
+        ],
+        [
+          7,
+          20
+        ],
+        [
+          8,
+          21
+        ],
+        [
+          11,
+          3
+        ],
+        [
+          12,
+          4
+        ],
+        [
+          15,
+          12
+        ],
+        [
+          16,
+          13
+        ],
+        [
+          19,
+          29
+        ],
+        [
+          20,
+          30
+        ],
+        [
+          23,
+          16
+        ],
+        [
+          24,
+          17
+        ],
+        [
+          27,
+          25
+        ],
+        [
+          28,
+          26
+        ]
+      ],
+      "positive_cuts": [
+        [
+          5,
+          1,
+          1
+        ],
+        [
+          10,
+          1,
+          -1
+        ],
+        [
+          14,
+          1,
+          -1
+        ],
+        [
+          18,
+          1,
+          1
+        ],
+        [
+          22,
+          -1,
+          -1
+        ],
+        [
+          27,
+          -1,
+          1
+        ]
+      ],
+      "menus": {
+        "all_links": {
+          "orders_scanned": 5040,
+          "surviving_orders": [
+            [
+              0,
+              2,
+              5,
+              3,
+              4,
+              1,
+              6
+            ]
+          ],
+          "distinct_predictions": 1,
+          "training_links": 15,
+          "literal_sieve_agrees": true,
+          "literal_predictions_agree": true,
+          "plant_survives": true,
+          "scores": {
+            "positive": {
+              "pass": true,
+              "links": true,
+              "cut_offsets": true,
+              "signed_cuts": true
+            },
+            "permuted": {
+              "pass": false,
+              "links": false,
+              "cut_offsets": false,
+              "signed_cuts": false
+            },
+            "sign_reversed": {
+              "pass": false,
+              "links": true,
+              "cut_offsets": true,
+              "signed_cuts": false
+            }
+          }
+        },
+        "non_wrap": {
+          "orders_scanned": 5040,
+          "surviving_orders": [
+            [
+              0,
+              2,
+              5,
+              3,
+              4,
+              1,
+              6
+            ]
+          ],
+          "distinct_predictions": 1,
+          "training_links": 13,
+          "literal_sieve_agrees": true,
+          "literal_predictions_agree": true,
+          "plant_survives": true,
+          "scores": {
+            "positive": {
+              "pass": true,
+              "links": true,
+              "cut_offsets": true,
+              "signed_cuts": true
+            },
+            "permuted": {
+              "pass": false,
+              "links": false,
+              "cut_offsets": false,
+              "signed_cuts": false
+            },
+            "sign_reversed": {
+              "pass": false,
+              "links": true,
+              "cut_offsets": true,
+              "signed_cuts": false
+            }
+          }
+        },
+        "even_non_wrap": {
+          "orders_scanned": 5040,
+          "surviving_orders": [
+            [
+              0,
+              2,
+              5,
+              3,
+              4,
+              1,
+              6
+            ],
+            [
+              0,
+              2,
+              6,
+              3,
+              5,
+              1,
+              4
+            ],
+            [
+              0,
+              3,
+              6,
+              4,
+              5,
+              1,
+              2
+            ],
+            [
+              0,
+              4,
+              3,
+              5,
+              2,
+              1,
+              6
+            ],
+            [
+              0,
+              5,
+              3,
+              6,
+              2,
+              1,
+              4
+            ],
+            [
+              0,
+              5,
+              4,
+              6,
+              3,
+              1,
+              2
+            ]
+          ],
+          "distinct_predictions": 6,
+          "training_links": 7,
+          "literal_sieve_agrees": true,
+          "literal_predictions_agree": true,
+          "plant_survives": true,
+          "scores": {
+            "positive": {
+              "pass": false,
+              "links": false,
+              "cut_offsets": false,
+              "signed_cuts": false
+            },
+            "permuted": {
+              "pass": false,
+              "links": false,
+              "cut_offsets": false,
+              "signed_cuts": false
+            },
+            "sign_reversed": {
+              "pass": false,
+              "links": false,
+              "cut_offsets": false,
+              "signed_cuts": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "case": 6,
+      "width": 7,
+      "planted_order": [
+        5,
+        0,
+        6,
+        1,
+        2,
+        3,
+        4
+      ],
+      "permuted_order": [
+        5,
+        0,
+        6,
+        2,
+        1,
+        3,
+        4
+      ],
+      "disclosure_audit_ok": true,
+      "positive_links": [
+        [
+          2,
+          7
+        ],
+        [
+          3,
+          8
+        ],
+        [
+          6,
+          20
+        ],
+        [
+          7,
+          21
+        ],
+        [
+          8,
+          22
+        ],
+        [
+          11,
+          16
+        ],
+        [
+          12,
+          17
+        ],
+        [
+          15,
+          25
+        ],
+        [
+          16,
+          26
+        ],
+        [
+          19,
+          29
+        ],
+        [
+          20,
+          30
+        ],
+        [
+          23,
+          2
+        ],
+        [
+          24,
+          3
+        ],
+        [
+          27,
+          11
+        ],
+        [
+          28,
+          12
+        ]
+      ],
+      "positive_cuts": [
+        [
+          4,
+          1,
+          1
+        ],
+        [
+          9,
+          1,
+          1
+        ],
+        [
+          13,
+          -1,
+          -1
+        ],
+        [
+          18,
+          -1,
+          1
+        ],
+        [
+          23,
+          1,
+          -1
+        ],
+        [
+          27,
+          1,
+          1
+        ]
+      ],
+      "menus": {
+        "all_links": {
+          "orders_scanned": 5040,
+          "surviving_orders": [
+            [
+              5,
+              0,
+              6,
+              1,
+              2,
+              3,
+              4
+            ]
+          ],
+          "distinct_predictions": 1,
+          "training_links": 15,
+          "literal_sieve_agrees": true,
+          "literal_predictions_agree": true,
+          "plant_survives": true,
+          "scores": {
+            "positive": {
+              "pass": true,
+              "links": true,
+              "cut_offsets": true,
+              "signed_cuts": true
+            },
+            "permuted": {
+              "pass": false,
+              "links": false,
+              "cut_offsets": true,
+              "signed_cuts": false
+            },
+            "sign_reversed": {
+              "pass": false,
+              "links": true,
+              "cut_offsets": true,
+              "signed_cuts": false
+            }
+          }
+        },
+        "non_wrap": {
+          "orders_scanned": 5040,
+          "surviving_orders": [
+            [
+              5,
+              0,
+              6,
+              1,
+              2,
+              3,
+              4
+            ]
+          ],
+          "distinct_predictions": 1,
+          "training_links": 13,
+          "literal_sieve_agrees": true,
+          "literal_predictions_agree": true,
+          "plant_survives": true,
+          "scores": {
+            "positive": {
+              "pass": true,
+              "links": true,
+              "cut_offsets": true,
+              "signed_cuts": true
+            },
+            "permuted": {
+              "pass": false,
+              "links": false,
+              "cut_offsets": true,
+              "signed_cuts": false
+            },
+            "sign_reversed": {
+              "pass": false,
+              "links": true,
+              "cut_offsets": true,
+              "signed_cuts": false
+            }
+          }
+        },
+        "even_non_wrap": {
+          "orders_scanned": 5040,
+          "surviving_orders": [
+            [
+              3,
+              0,
+              4,
+              1,
+              5,
+              6,
+              2
+            ],
+            [
+              3,
+              0,
+              6,
+              1,
+              4,
+              5,
+              2
+            ],
+            [
+              4,
+              0,
+              2,
+              1,
+              5,
+              6,
+              3
+            ],
+            [
+              4,
+              5,
+              0,
+              6,
+              1,
+              2,
+              3
+            ],
+            [
+              5,
+              0,
+              6,
+              1,
+              2,
+              3,
+              4
+            ],
+            [
+              6,
+              0,
+              2,
+              1,
+              3,
+              4,
+              5
+            ],
+            [
+              6,
+              0,
+              4,
+              1,
+              2,
+              3,
+              5
+            ],
+            [
+              6,
+              3,
+              0,
+              4,
+              1,
+              2,
+              5
+            ]
+          ],
+          "distinct_predictions": 8,
+          "training_links": 7,
+          "literal_sieve_agrees": true,
+          "literal_predictions_agree": true,
+          "plant_survives": true,
+          "scores": {
+            "positive": {
+              "pass": false,
+              "links": false,
+              "cut_offsets": false,
+              "signed_cuts": false
+            },
+            "permuted": {
+              "pass": false,
+              "links": false,
+              "cut_offsets": false,
+              "signed_cuts": false
+            },
+            "sign_reversed": {
+              "pass": false,
+              "links": false,
+              "cut_offsets": false,
+              "signed_cuts": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "case": 7,
+      "width": 7,
+      "planted_order": [
+        6,
+        2,
+        4,
+        0,
+        3,
+        5,
+        1
+      ],
+      "permuted_order": [
+        3,
+        1,
+        6,
+        5,
+        0,
+        2,
+        4
+      ],
+      "disclosure_audit_ok": true,
+      "positive_links": [
+        [
+          2,
+          29
+        ],
+        [
+          3,
+          30
+        ],
+        [
+          6,
+          11
+        ],
+        [
+          7,
+          12
+        ],
+        [
+          10,
+          2
+        ],
+        [
+          11,
+          3
+        ],
+        [
+          14,
+          6
+        ],
+        [
+          15,
+          7
+        ],
+        [
+          16,
+          8
+        ],
+        [
+          19,
+          24
+        ],
+        [
+          20,
+          25
+        ],
+        [
+          23,
+          16
+        ],
+        [
+          24,
+          17
+        ],
+        [
+          27,
+          20
+        ],
+        [
+          28,
+          21
+        ]
+      ],
+      "positive_cuts": [
+        [
+          4,
+          -1,
+          1
+        ],
+        [
+          9,
+          1,
+          1
+        ],
+        [
+          13,
+          -1,
+          1
+        ],
+        [
+          18,
+          1,
+          -1
+        ],
+        [
+          22,
+          1,
+          -1
+        ],
+        [
+          26,
+          1,
+          -1
+        ]
+      ],
+      "menus": {
+        "all_links": {
+          "orders_scanned": 5040,
+          "surviving_orders": [
+            [
+              6,
+              2,
+              4,
+              0,
+              3,
+              5,
+              1
+            ]
+          ],
+          "distinct_predictions": 1,
+          "training_links": 15,
+          "literal_sieve_agrees": true,
+          "literal_predictions_agree": true,
+          "plant_survives": true,
+          "scores": {
+            "positive": {
+              "pass": true,
+              "links": true,
+              "cut_offsets": true,
+              "signed_cuts": true
+            },
+            "permuted": {
+              "pass": false,
+              "links": false,
+              "cut_offsets": false,
+              "signed_cuts": false
+            },
+            "sign_reversed": {
+              "pass": false,
+              "links": true,
+              "cut_offsets": true,
+              "signed_cuts": false
+            }
+          }
+        },
+        "non_wrap": {
+          "orders_scanned": 5040,
+          "surviving_orders": [
+            [
+              6,
+              2,
+              4,
+              0,
+              3,
+              5,
+              1
+            ]
+          ],
+          "distinct_predictions": 1,
+          "training_links": 13,
+          "literal_sieve_agrees": true,
+          "literal_predictions_agree": true,
+          "plant_survives": true,
+          "scores": {
+            "positive": {
+              "pass": true,
+              "links": true,
+              "cut_offsets": true,
+              "signed_cuts": true
+            },
+            "permuted": {
+              "pass": false,
+              "links": false,
+              "cut_offsets": false,
+              "signed_cuts": false
+            },
+            "sign_reversed": {
+              "pass": false,
+              "links": true,
+              "cut_offsets": true,
+              "signed_cuts": false
+            }
+          }
+        },
+        "even_non_wrap": {
+          "orders_scanned": 5040,
+          "surviving_orders": [
+            [
+              0,
+              1,
+              3,
+              5,
+              2,
+              4,
+              6
+            ],
+            [
+              0,
+              1,
+              5,
+              3,
+              2,
+              6,
+              4
+            ],
+            [
+              0,
+              3,
+              1,
+              5,
+              4,
+              2,
+              6
+            ],
+            [
+              0,
+              3,
+              5,
+              1,
+              4,
+              6,
+              2
+            ],
+            [
+              0,
+              5,
+              1,
+              3,
+              6,
+              2,
+              4
+            ],
+            [
+              0,
+              5,
+              3,
+              1,
+              6,
+              4,
+              2
+            ],
+            [
+              2,
+              0,
+              3,
+              5,
+              1,
+              4,
+              6
+            ],
+            [
+              2,
+              0,
+              5,
+              3,
+              1,
+              6,
+              4
+            ],
+            [
+              2,
+              3,
+              0,
+              5,
+              4,
+              1,
+              6
+            ],
+            [
+              2,
+              3,
+              5,
+              0,
+              4,
+              6,
+              1
+            ],
+            [
+              2,
+              5,
+              0,
+              3,
+              6,
+              1,
+              4
+            ],
+            [
+              2,
+              5,
+              3,
+              0,
+              6,
+              4,
+              1
+            ],
+            [
+              4,
+              0,
+              2,
+              5,
+              1,
+              3,
+              6
+            ],
+            [
+              4,
+              0,
+              5,
+              2,
+              1,
+              6,
+              3
+            ],
+            [
+              4,
+              2,
+              0,
+              5,
+              3,
+              1,
+              6
+            ],
+            [
+              4,
+              2,
+              5,
+              0,
+              3,
+              6,
+              1
+            ],
+            [
+              4,
+              5,
+              0,
+              2,
+              6,
+              1,
+              3
+            ],
+            [
+              4,
+              5,
+              2,
+              0,
+              6,
+              3,
+              1
+            ],
+            [
+              6,
+              0,
+              2,
+              4,
+              1,
+              3,
+              5
+            ],
+            [
+              6,
+              0,
+              4,
+              2,
+              1,
+              5,
+              3
+            ],
+            [
+              6,
+              2,
+              0,
+              4,
+              3,
+              1,
+              5
+            ],
+            [
+              6,
+              2,
+              4,
+              0,
+              3,
+              5,
+              1
+            ],
+            [
+              6,
+              4,
+              0,
+              2,
+              5,
+              1,
+              3
+            ],
+            [
+              6,
+              4,
+              2,
+              0,
+              5,
+              3,
+              1
+            ]
+          ],
+          "distinct_predictions": 24,
+          "training_links": 7,
+          "literal_sieve_agrees": true,
+          "literal_predictions_agree": true,
+          "plant_survives": true,
+          "scores": {
+            "positive": {
+              "pass": false,
+              "links": false,
+              "cut_offsets": false,
+              "signed_cuts": false
+            },
+            "permuted": {
+              "pass": false,
+              "links": false,
+              "cut_offsets": false,
+              "signed_cuts": false
+            },
+            "sign_reversed": {
+              "pass": false,
+              "links": false,
+              "cut_offsets": false,
+              "signed_cuts": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "case": 8,
+      "width": 7,
+      "planted_order": [
+        2,
+        3,
+        1,
+        6,
+        5,
+        4,
+        0
+      ],
+      "permuted_order": [
+        1,
+        3,
+        4,
+        2,
+        5,
+        6,
+        0
+      ],
+      "disclosure_audit_ok": true,
+      "positive_links": [
+        [
+          2,
+          24
+        ],
+        [
+          3,
+          25
+        ],
+        [
+          6,
+          20
+        ],
+        [
+          7,
+          21
+        ],
+        [
+          10,
+          7
+        ],
+        [
+          11,
+          8
+        ],
+        [
+          14,
+          12
+        ],
+        [
+          15,
+          13
+        ],
+        [
+          18,
+          29
+        ],
+        [
+          19,
+          30
+        ],
+        [
+          22,
+          16
+        ],
+        [
+          23,
+          17
+        ],
+        [
+          26,
+          2
+        ],
+        [
+          27,
+          3
+        ],
+        [
+          28,
+          4
+        ]
+      ],
+      "positive_cuts": [
+        [
+          5,
+          1,
+          -1
+        ],
+        [
+          9,
+          1,
+          -1
+        ],
+        [
+          14,
+          -1,
+          1
+        ],
+        [
+          18,
+          -1,
+          -1
+        ],
+        [
+          22,
+          1,
+          1
+        ],
+        [
+          26,
+          -1,
+          1
+        ]
+      ],
+      "menus": {
+        "all_links": {
+          "orders_scanned": 5040,
+          "surviving_orders": [
+            [
+              2,
+              3,
+              1,
+              6,
+              5,
+              4,
+              0
+            ]
+          ],
+          "distinct_predictions": 1,
+          "training_links": 15,
+          "literal_sieve_agrees": true,
+          "literal_predictions_agree": true,
+          "plant_survives": true,
+          "scores": {
+            "positive": {
+              "pass": true,
+              "links": true,
+              "cut_offsets": true,
+              "signed_cuts": true
+            },
+            "permuted": {
+              "pass": false,
+              "links": false,
+              "cut_offsets": false,
+              "signed_cuts": false
+            },
+            "sign_reversed": {
+              "pass": false,
+              "links": true,
+              "cut_offsets": true,
+              "signed_cuts": false
+            }
+          }
+        },
+        "non_wrap": {
+          "orders_scanned": 5040,
+          "surviving_orders": [
+            [
+              2,
+              3,
+              1,
+              6,
+              5,
+              4,
+              0
+            ]
+          ],
+          "distinct_predictions": 1,
+          "training_links": 13,
+          "literal_sieve_agrees": true,
+          "literal_predictions_agree": true,
+          "plant_survives": true,
+          "scores": {
+            "positive": {
+              "pass": true,
+              "links": true,
+              "cut_offsets": true,
+              "signed_cuts": true
+            },
+            "permuted": {
+              "pass": false,
+              "links": false,
+              "cut_offsets": false,
+              "signed_cuts": false
+            },
+            "sign_reversed": {
+              "pass": false,
+              "links": true,
+              "cut_offsets": true,
+              "signed_cuts": false
+            }
+          }
+        },
+        "even_non_wrap": {
+          "orders_scanned": 5040,
+          "surviving_orders": [
+            [
+              2,
+              3,
+              0,
+              1,
+              5,
+              4,
+              6
+            ],
+            [
+              2,
+              3,
+              1,
+              4,
+              6,
+              5,
+              0
+            ],
+            [
+              2,
+              3,
+              1,
+              6,
+              5,
+              4,
+              0
+            ],
+            [
+              3,
+              4,
+              1,
+              2,
+              6,
+              5,
+              0
+            ],
+            [
+              4,
+              5,
+              0,
+              1,
+              3,
+              2,
+              6
+            ],
+            [
+              4,
+              5,
+              1,
+              6,
+              3,
+              2,
+              0
+            ],
+            [
+              5,
+              6,
+              1,
+              2,
+              4,
+              3,
+              0
+            ],
+            [
+              5,
+              6,
+              1,
+              4,
+              3,
+              2,
+              0
+            ]
+          ],
+          "distinct_predictions": 8,
+          "training_links": 7,
+          "literal_sieve_agrees": true,
+          "literal_predictions_agree": true,
+          "plant_survives": true,
+          "scores": {
+            "positive": {
+              "pass": false,
+              "links": false,
+              "cut_offsets": false,
+              "signed_cuts": false
+            },
+            "permuted": {
+              "pass": false,
+              "links": false,
+              "cut_offsets": false,
+              "signed_cuts": false
+            },
+            "sign_reversed": {
+              "pass": false,
+              "links": false,
+              "cut_offsets": false,
+              "signed_cuts": false
+            }
+          }
+        }
+      }
+    }
+  ],
+  "commitment": {
+    "bytes": 955,
+    "sha256": "0df300b7e68df0e12b03e20f5bcbc08152fb5852991861407a98f239618dea88"
+  },
+  "pins": {
+    "frozen": {
+      "note_protocol": {
+        "bytes": 3869,
+        "sha256": "f2e9fb73038d66600c2d7ba762e080552039ed4fa7a2d5dc804fddeae98acf1d"
+      },
+      "w035_script": {
+        "bytes": 11673,
+        "sha256": "72ad228cf570e758b866be136a01f4a27a20062ed17eb430ba471a3086c5a2fb"
+      },
+      "w020_script": {
+        "bytes": 9345,
+        "sha256": "b62f0419810f2e1a7a2728ad39cd11dc33c6a1681508ee512da539c8fa129eb9"
+      }
+    },
+    "training": {
+      "all_links": {
+        "bytes": 4917,
+        "sha256": "f11acd85ff40a72e8f66ed6c3dafc2fa8ec9eee774e18aac9d0e6c7763a2f6ba"
+      },
+      "non_wrap": {
+        "bytes": 4295,
+        "sha256": "2921ae5ae7e66f536026bf808150da262976d849be530eb841c135f28c687d89"
+      },
+      "even_non_wrap": {
+        "bytes": 2717,
+        "sha256": "05d802e49e10831c6ccde7dead8e1f6b627ece4e8024cf2e84094ef32c31a5c5"
+      }
+    },
+    "holdouts": {
+      "bytes": 66043,
+      "sha256": "5b85c291c252112770cb1d1814e0e6cf1bd912fdf201df588551d0673c02380f"
+    }
+  },
+  "prediction_seals": {
+    "all_links": {
+      "training": {
+        "bytes": 4917,
+        "sha256": "f11acd85ff40a72e8f66ed6c3dafc2fa8ec9eee774e18aac9d0e6c7763a2f6ba"
+      },
+      "predictions": {
+        "bytes": 12251,
+        "sha256": "fad451dcaf99b27c8da92ab304096147e57e770dd881e3c8ba3a6cc2481d5bea"
+      },
+      "seconds": 0.49391604100000003
+    },
+    "non_wrap": {
+      "training": {
+        "bytes": 4295,
+        "sha256": "2921ae5ae7e66f536026bf808150da262976d849be530eb841c135f28c687d89"
+      },
+      "predictions": {
+        "bytes": 12251,
+        "sha256": "6d30a825b50114a66015d5f00a8abd7bad5f838fe7668cb34f449910f1a833b4"
+      },
+      "seconds": 0.495278958
+    },
+    "even_non_wrap": {
+      "training": {
+        "bytes": 2717,
+        "sha256": "05d802e49e10831c6ccde7dead8e1f6b627ece4e8024cf2e84094ef32c31a5c5"
+      },
+      "predictions": {
+        "bytes": 91551,
+        "sha256": "4a8db8560172fb38c308f6128e7854136dd464ee3e4837092ba65f0f33868c81"
+      },
+      "seconds": 0.530022792
+    }
+  },
+  "grade_seconds": 2.769058834
+}
