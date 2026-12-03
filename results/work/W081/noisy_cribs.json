@@ -1,0 +1,3263 @@
+{
+  "cohorts": {
+    "11": {
+      "aggregate": {
+        "one": {
+          "0": {
+            "correct": 192,
+            "false": 0,
+            "kept_true_deletion": 16,
+            "no_consistent_deletion": 0,
+            "packets_with_false": 0,
+            "qualifies": 11,
+            "survivors": 768
+          },
+          "32": {
+            "correct": 192,
+            "false": 0,
+            "kept_true_deletion": 16,
+            "no_consistent_deletion": 0,
+            "packets_with_false": 0,
+            "qualifies": 11,
+            "survivors": 167
+          },
+          "8": {
+            "correct": 192,
+            "false": 0,
+            "kept_true_deletion": 16,
+            "no_consistent_deletion": 0,
+            "packets_with_false": 0,
+            "qualifies": 11,
+            "survivors": 167
+          }
+        },
+        "two": {
+          "0": {
+            "correct": 509,
+            "false": 4668,
+            "no_consistent_deletion": 0,
+            "packets_with_false": 11,
+            "survivors": 768
+          },
+          "32": {
+            "correct": 24,
+            "false": 0,
+            "no_consistent_deletion": 11,
+            "packets_with_false": 0,
+            "survivors": 54
+          },
+          "8": {
+            "correct": 49,
+            "false": 8,
+            "no_consistent_deletion": 10,
+            "packets_with_false": 1,
+            "survivors": 55
+          }
+        },
+        "zero": {
+          "0": {
+            "correct": 137,
+            "false": 0,
+            "no_consistent_deletion": 0,
+            "packets_with_false": 0,
+            "survivors": 768
+          },
+          "32": {
+            "correct": 137,
+            "false": 0,
+            "no_consistent_deletion": 0,
+            "packets_with_false": 0,
+            "survivors": 768
+          },
+          "8": {
+            "correct": 137,
+            "false": 0,
+            "no_consistent_deletion": 0,
+            "packets_with_false": 0,
+            "survivors": 768
+          }
+        }
+      },
+      "completed": 16,
+      "oracle": {
+        "correct": 239,
+        "false": 0
+      },
+      "packets": [
+        {
+          "actual_heldout_returns": 49,
+          "candidate_corruptions": 48,
+          "changed_ordinals": [
+            8,
+            19
+          ],
+          "counts": [
+            48,
+            32,
+            512
+          ],
+          "oracle": {
+            "correct": 7,
+            "false": 0
+          },
+          "raw_single_error": {
+            "correct": 49,
+            "false": 463
+          },
+          "scans": [
+            567,
+            32,
+            548
+          ],
+          "seed": 20261203084101,
+          "status": "COMPLETE",
+          "stress": {
+            "one": {
+              "0": {
+                "correct": 7,
+                "false": 0,
+                "kept_true_deletion": 1,
+                "no_consistent_deletion": 0,
+                "qualifies": true,
+                "survivors": 48
+              },
+              "32": {
+                "correct": 7,
+                "false": 0,
+                "kept_true_deletion": 1,
+                "no_consistent_deletion": 0,
+                "qualifies": true,
+                "survivors": 1
+              },
+              "8": {
+                "correct": 7,
+                "false": 0,
+                "kept_true_deletion": 1,
+                "no_consistent_deletion": 0,
+                "qualifies": true,
+                "survivors": 1
+              }
+            },
+            "two": {
+              "0": {
+                "correct": 49,
+                "false": 463,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              },
+              "32": {
+                "correct": 0,
+                "false": 0,
+                "no_consistent_deletion": 1,
+                "survivors": 0
+              },
+              "8": {
+                "correct": 0,
+                "false": 0,
+                "no_consistent_deletion": 1,
+                "survivors": 0
+              }
+            },
+            "zero": {
+              "0": {
+                "correct": 7,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              },
+              "32": {
+                "correct": 7,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              },
+              "8": {
+                "correct": 7,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              }
+            }
+          }
+        },
+        {
+          "actual_heldout_returns": 23,
+          "candidate_corruptions": 48,
+          "changed_ordinals": [
+            25,
+            17
+          ],
+          "counts": [
+            48,
+            32,
+            512
+          ],
+          "oracle": {
+            "correct": 3,
+            "false": 0
+          },
+          "raw_single_error": {
+            "correct": 23,
+            "false": 489
+          },
+          "scans": [
+            531,
+            35,
+            549
+          ],
+          "seed": 20261203084102,
+          "status": "COMPLETE",
+          "stress": {
+            "one": {
+              "0": {
+                "correct": 3,
+                "false": 0,
+                "kept_true_deletion": 1,
+                "no_consistent_deletion": 0,
+                "qualifies": true,
+                "survivors": 48
+              },
+              "32": {
+                "correct": 3,
+                "false": 0,
+                "kept_true_deletion": 1,
+                "no_consistent_deletion": 0,
+                "qualifies": true,
+                "survivors": 1
+              },
+              "8": {
+                "correct": 3,
+                "false": 0,
+                "kept_true_deletion": 1,
+                "no_consistent_deletion": 0,
+                "qualifies": true,
+                "survivors": 1
+              }
+            },
+            "two": {
+              "0": {
+                "correct": 23,
+                "false": 489,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              },
+              "32": {
+                "correct": 0,
+                "false": 0,
+                "no_consistent_deletion": 1,
+                "survivors": 0
+              },
+              "8": {
+                "correct": 0,
+                "false": 0,
+                "no_consistent_deletion": 1,
+                "survivors": 0
+              }
+            },
+            "zero": {
+              "0": {
+                "correct": 2,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              },
+              "32": {
+                "correct": 2,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              },
+              "8": {
+                "correct": 2,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              }
+            }
+          }
+        },
+        {
+          "actual_heldout_returns": 80,
+          "candidate_corruptions": 48,
+          "changed_ordinals": [
+            10,
+            48
+          ],
+          "counts": [
+            48,
+            32,
+            512
+          ],
+          "oracle": {
+            "correct": 28,
+            "false": 0
+          },
+          "raw_single_error": {
+            "correct": 80,
+            "false": 432
+          },
+          "scans": [
+            321,
+            54,
+            572
+          ],
+          "seed": 20261203084103,
+          "status": "COMPLETE",
+          "stress": {
+            "one": {
+              "0": {
+                "correct": 28,
+                "false": 0,
+                "kept_true_deletion": 1,
+                "no_consistent_deletion": 0,
+                "qualifies": true,
+                "survivors": 48
+              },
+              "32": {
+                "correct": 28,
+                "false": 0,
+                "kept_true_deletion": 1,
+                "no_consistent_deletion": 0,
+                "qualifies": true,
+                "survivors": 1
+              },
+              "8": {
+                "correct": 28,
+                "false": 0,
+                "kept_true_deletion": 1,
+                "no_consistent_deletion": 0,
+                "qualifies": true,
+                "survivors": 1
+              }
+            },
+            "two": {
+              "0": {
+                "correct": 80,
+                "false": 432,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              },
+              "32": {
+                "correct": 0,
+                "false": 0,
+                "no_consistent_deletion": 1,
+                "survivors": 0
+              },
+              "8": {
+                "correct": 0,
+                "false": 0,
+                "no_consistent_deletion": 1,
+                "survivors": 0
+              }
+            },
+            "zero": {
+              "0": {
+                "correct": 28,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              },
+              "32": {
+                "correct": 28,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              },
+              "8": {
+                "correct": 28,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              }
+            }
+          }
+        },
+        {
+          "actual_heldout_returns": 31,
+          "candidate_corruptions": 48,
+          "changed_ordinals": [
+            30,
+            3
+          ],
+          "counts": [
+            48,
+            32,
+            512
+          ],
+          "oracle": {
+            "correct": 0,
+            "false": 0
+          },
+          "raw_single_error": {
+            "correct": 31,
+            "false": 481
+          },
+          "scans": [
+            743,
+            41,
+            548
+          ],
+          "seed": 20261203084104,
+          "status": "COMPLETE",
+          "stress": {
+            "one": {
+              "0": {
+                "correct": 0,
+                "false": 0,
+                "kept_true_deletion": 1,
+                "no_consistent_deletion": 0,
+                "qualifies": false,
+                "survivors": 48
+              },
+              "32": {
+                "correct": 0,
+                "false": 0,
+                "kept_true_deletion": 1,
+                "no_consistent_deletion": 0,
+                "qualifies": false,
+                "survivors": 1
+              },
+              "8": {
+                "correct": 0,
+                "false": 0,
+                "kept_true_deletion": 1,
+                "no_consistent_deletion": 0,
+                "qualifies": false,
+                "survivors": 1
+              }
+            },
+            "two": {
+              "0": {
+                "correct": 31,
+                "false": 481,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              },
+              "32": {
+                "correct": 0,
+                "false": 0,
+                "no_consistent_deletion": 1,
+                "survivors": 0
+              },
+              "8": {
+                "correct": 0,
+                "false": 0,
+                "no_consistent_deletion": 1,
+                "survivors": 0
+              }
+            },
+            "zero": {
+              "0": {
+                "correct": 0,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              },
+              "32": {
+                "correct": 0,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              },
+              "8": {
+                "correct": 0,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              }
+            }
+          }
+        },
+        {
+          "actual_heldout_returns": 50,
+          "candidate_corruptions": 48,
+          "changed_ordinals": [
+            41,
+            47
+          ],
+          "counts": [
+            48,
+            32,
+            512
+          ],
+          "oracle": {
+            "correct": 20,
+            "false": 0
+          },
+          "raw_single_error": {
+            "correct": 50,
+            "false": 462
+          },
+          "scans": [
+            450,
+            32,
+            577
+          ],
+          "seed": 20261203084105,
+          "status": "COMPLETE",
+          "stress": {
+            "one": {
+              "0": {
+                "correct": 20,
+                "false": 0,
+                "kept_true_deletion": 1,
+                "no_consistent_deletion": 0,
+                "qualifies": true,
+                "survivors": 48
+              },
+              "32": {
+                "correct": 20,
+                "false": 0,
+                "kept_true_deletion": 1,
+                "no_consistent_deletion": 0,
+                "qualifies": true,
+                "survivors": 1
+              },
+              "8": {
+                "correct": 20,
+                "false": 0,
+                "kept_true_deletion": 1,
+                "no_consistent_deletion": 0,
+                "qualifies": true,
+                "survivors": 1
+              }
+            },
+            "two": {
+              "0": {
+                "correct": 50,
+                "false": 462,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              },
+              "32": {
+                "correct": 0,
+                "false": 0,
+                "no_consistent_deletion": 1,
+                "survivors": 0
+              },
+              "8": {
+                "correct": 0,
+                "false": 0,
+                "no_consistent_deletion": 1,
+                "survivors": 0
+              }
+            },
+            "zero": {
+              "0": {
+                "correct": 20,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              },
+              "32": {
+                "correct": 20,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              },
+              "8": {
+                "correct": 20,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              }
+            }
+          }
+        },
+        {
+          "actual_heldout_returns": 47,
+          "candidate_corruptions": 48,
+          "changed_ordinals": [
+            15,
+            12
+          ],
+          "counts": [
+            48,
+            32,
+            512
+          ],
+          "oracle": {
+            "correct": 1,
+            "false": 0
+          },
+          "raw_single_error": {
+            "correct": 47,
+            "false": 465
+          },
+          "scans": [
+            580,
+            35,
+            556
+          ],
+          "seed": 20261203084106,
+          "status": "COMPLETE",
+          "stress": {
+            "one": {
+              "0": {
+                "correct": 1,
+                "false": 0,
+                "kept_true_deletion": 1,
+                "no_consistent_deletion": 0,
+                "qualifies": false,
+                "survivors": 48
+              },
+              "32": {
+                "correct": 1,
+                "false": 0,
+                "kept_true_deletion": 1,
+                "no_consistent_deletion": 0,
+                "qualifies": false,
+                "survivors": 2
+              },
+              "8": {
+                "correct": 1,
+                "false": 0,
+                "kept_true_deletion": 1,
+                "no_consistent_deletion": 0,
+                "qualifies": false,
+                "survivors": 2
+              }
+            },
+            "two": {
+              "0": {
+                "correct": 1,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              },
+              "32": {
+                "correct": 1,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 1
+              },
+              "8": {
+                "correct": 1,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 1
+              }
+            },
+            "zero": {
+              "0": {
+                "correct": 0,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              },
+              "32": {
+                "correct": 0,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              },
+              "8": {
+                "correct": 0,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              }
+            }
+          }
+        },
+        {
+          "actual_heldout_returns": 40,
+          "candidate_corruptions": 48,
+          "changed_ordinals": [
+            5,
+            39
+          ],
+          "counts": [
+            48,
+            32,
+            512
+          ],
+          "oracle": {
+            "correct": 40,
+            "false": 0
+          },
+          "raw_single_error": {
+            "correct": 40,
+            "false": 472
+          },
+          "scans": [
+            568,
+            33,
+            562
+          ],
+          "seed": 20261203084107,
+          "status": "COMPLETE",
+          "stress": {
+            "one": {
+              "0": {
+                "correct": 11,
+                "false": 0,
+                "kept_true_deletion": 1,
+                "no_consistent_deletion": 0,
+                "qualifies": false,
+                "survivors": 48
+              },
+              "32": {
+                "correct": 11,
+                "false": 0,
+                "kept_true_deletion": 1,
+                "no_consistent_deletion": 0,
+                "qualifies": false,
+                "survivors": 9
+              },
+              "8": {
+                "correct": 11,
+                "false": 0,
+                "kept_true_deletion": 1,
+                "no_consistent_deletion": 0,
+                "qualifies": false,
+                "survivors": 9
+              }
+            },
+            "two": {
+              "0": {
+                "correct": 3,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              },
+              "32": {
+                "correct": 3,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 3
+              },
+              "8": {
+                "correct": 3,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 3
+              }
+            },
+            "zero": {
+              "0": {
+                "correct": 11,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              },
+              "32": {
+                "correct": 11,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              },
+              "8": {
+                "correct": 11,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              }
+            }
+          }
+        },
+        {
+          "actual_heldout_returns": 51,
+          "candidate_corruptions": 48,
+          "changed_ordinals": [
+            2,
+            17
+          ],
+          "counts": [
+            48,
+            32,
+            512
+          ],
+          "oracle": {
+            "correct": 14,
+            "false": 0
+          },
+          "raw_single_error": {
+            "correct": 14,
+            "false": 0
+          },
+          "scans": [
+            663,
+            34,
+            548
+          ],
+          "seed": 20261203084108,
+          "status": "COMPLETE",
+          "stress": {
+            "one": {
+              "0": {
+                "correct": 2,
+                "false": 0,
+                "kept_true_deletion": 1,
+                "no_consistent_deletion": 0,
+                "qualifies": false,
+                "survivors": 48
+              },
+              "32": {
+                "correct": 2,
+                "false": 0,
+                "kept_true_deletion": 1,
+                "no_consistent_deletion": 0,
+                "qualifies": false,
+                "survivors": 48
+              },
+              "8": {
+                "correct": 2,
+                "false": 0,
+                "kept_true_deletion": 1,
+                "no_consistent_deletion": 0,
+                "qualifies": false,
+                "survivors": 48
+              }
+            },
+            "two": {
+              "0": {
+                "correct": 14,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              },
+              "32": {
+                "correct": 14,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 1
+              },
+              "8": {
+                "correct": 14,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 1
+              }
+            },
+            "zero": {
+              "0": {
+                "correct": 2,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              },
+              "32": {
+                "correct": 2,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              },
+              "8": {
+                "correct": 2,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              }
+            }
+          }
+        },
+        {
+          "actual_heldout_returns": 54,
+          "candidate_corruptions": 48,
+          "changed_ordinals": [
+            24,
+            32
+          ],
+          "counts": [
+            48,
+            32,
+            512
+          ],
+          "oracle": {
+            "correct": 25,
+            "false": 0
+          },
+          "raw_single_error": {
+            "correct": 54,
+            "false": 458
+          },
+          "scans": [
+            474,
+            39,
+            553
+          ],
+          "seed": 20261203084109,
+          "status": "COMPLETE",
+          "stress": {
+            "one": {
+              "0": {
+                "correct": 25,
+                "false": 0,
+                "kept_true_deletion": 1,
+                "no_consistent_deletion": 0,
+                "qualifies": true,
+                "survivors": 48
+              },
+              "32": {
+                "correct": 25,
+                "false": 0,
+                "kept_true_deletion": 1,
+                "no_consistent_deletion": 0,
+                "qualifies": true,
+                "survivors": 1
+              },
+              "8": {
+                "correct": 25,
+                "false": 0,
+                "kept_true_deletion": 1,
+                "no_consistent_deletion": 0,
+                "qualifies": true,
+                "survivors": 1
+              }
+            },
+            "two": {
+              "0": {
+                "correct": 25,
+                "false": 8,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              },
+              "32": {
+                "correct": 0,
+                "false": 0,
+                "no_consistent_deletion": 1,
+                "survivors": 0
+              },
+              "8": {
+                "correct": 25,
+                "false": 8,
+                "no_consistent_deletion": 0,
+                "survivors": 1
+              }
+            },
+            "zero": {
+              "0": {
+                "correct": 25,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              },
+              "32": {
+                "correct": 25,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              },
+              "8": {
+                "correct": 25,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              }
+            }
+          }
+        },
+        {
+          "actual_heldout_returns": 51,
+          "candidate_corruptions": 48,
+          "changed_ordinals": [
+            5,
+            41
+          ],
+          "counts": [
+            48,
+            32,
+            512
+          ],
+          "oracle": {
+            "correct": 22,
+            "false": 0
+          },
+          "raw_single_error": {
+            "correct": 51,
+            "false": 461
+          },
+          "scans": [
+            528,
+            39,
+            575
+          ],
+          "seed": 20261203084110,
+          "status": "COMPLETE",
+          "stress": {
+            "one": {
+              "0": {
+                "correct": 21,
+                "false": 0,
+                "kept_true_deletion": 1,
+                "no_consistent_deletion": 0,
+                "qualifies": true,
+                "survivors": 48
+              },
+              "32": {
+                "correct": 21,
+                "false": 0,
+                "kept_true_deletion": 1,
+                "no_consistent_deletion": 0,
+                "qualifies": true,
+                "survivors": 2
+              },
+              "8": {
+                "correct": 21,
+                "false": 0,
+                "kept_true_deletion": 1,
+                "no_consistent_deletion": 0,
+                "qualifies": true,
+                "survivors": 2
+              }
+            },
+            "two": {
+              "0": {
+                "correct": 51,
+                "false": 461,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              },
+              "32": {
+                "correct": 0,
+                "false": 0,
+                "no_consistent_deletion": 1,
+                "survivors": 0
+              },
+              "8": {
+                "correct": 0,
+                "false": 0,
+                "no_consistent_deletion": 1,
+                "survivors": 0
+              }
+            },
+            "zero": {
+              "0": {
+                "correct": 5,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              },
+              "32": {
+                "correct": 5,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              },
+              "8": {
+                "correct": 5,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              }
+            }
+          }
+        },
+        {
+          "actual_heldout_returns": 41,
+          "candidate_corruptions": 36,
+          "changed_ordinals": [
+            8,
+            37
+          ],
+          "counts": [
+            48,
+            32,
+            512
+          ],
+          "oracle": {
+            "correct": 33,
+            "false": 0
+          },
+          "raw_single_error": {
+            "correct": 41,
+            "false": 471
+          },
+          "scans": [
+            599,
+            35,
+            556
+          ],
+          "seed": 20261203084111,
+          "status": "COMPLETE",
+          "stress": {
+            "one": {
+              "0": {
+                "correct": 33,
+                "false": 0,
+                "kept_true_deletion": 1,
+                "no_consistent_deletion": 0,
+                "qualifies": true,
+                "survivors": 48
+              },
+              "32": {
+                "correct": 33,
+                "false": 0,
+                "kept_true_deletion": 1,
+                "no_consistent_deletion": 0,
+                "qualifies": true,
+                "survivors": 1
+              },
+              "8": {
+                "correct": 33,
+                "false": 0,
+                "kept_true_deletion": 1,
+                "no_consistent_deletion": 0,
+                "qualifies": true,
+                "survivors": 1
+              }
+            },
+            "two": {
+              "0": {
+                "correct": 41,
+                "false": 471,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              },
+              "32": {
+                "correct": 0,
+                "false": 0,
+                "no_consistent_deletion": 1,
+                "survivors": 0
+              },
+              "8": {
+                "correct": 0,
+                "false": 0,
+                "no_consistent_deletion": 1,
+                "survivors": 0
+              }
+            },
+            "zero": {
+              "0": {
+                "correct": 4,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              },
+              "32": {
+                "correct": 4,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              },
+              "8": {
+                "correct": 4,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              }
+            }
+          }
+        },
+        {
+          "actual_heldout_returns": 44,
+          "candidate_corruptions": 48,
+          "changed_ordinals": [
+            25,
+            1
+          ],
+          "counts": [
+            48,
+            32,
+            512
+          ],
+          "oracle": {
+            "correct": 7,
+            "false": 0
+          },
+          "raw_single_error": {
+            "correct": 44,
+            "false": 468
+          },
+          "scans": [
+            548,
+            39,
+            572
+          ],
+          "seed": 20261203084112,
+          "status": "COMPLETE",
+          "stress": {
+            "one": {
+              "0": {
+                "correct": 7,
+                "false": 0,
+                "kept_true_deletion": 1,
+                "no_consistent_deletion": 0,
+                "qualifies": true,
+                "survivors": 48
+              },
+              "32": {
+                "correct": 7,
+                "false": 0,
+                "kept_true_deletion": 1,
+                "no_consistent_deletion": 0,
+                "qualifies": true,
+                "survivors": 1
+              },
+              "8": {
+                "correct": 7,
+                "false": 0,
+                "kept_true_deletion": 1,
+                "no_consistent_deletion": 0,
+                "qualifies": true,
+                "survivors": 1
+              }
+            },
+            "two": {
+              "0": {
+                "correct": 44,
+                "false": 468,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              },
+              "32": {
+                "correct": 0,
+                "false": 0,
+                "no_consistent_deletion": 1,
+                "survivors": 0
+              },
+              "8": {
+                "correct": 0,
+                "false": 0,
+                "no_consistent_deletion": 1,
+                "survivors": 0
+              }
+            },
+            "zero": {
+              "0": {
+                "correct": 6,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              },
+              "32": {
+                "correct": 6,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              },
+              "8": {
+                "correct": 6,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              }
+            }
+          }
+        },
+        {
+          "actual_heldout_returns": 49,
+          "candidate_corruptions": 39,
+          "changed_ordinals": [
+            1,
+            28
+          ],
+          "counts": [
+            48,
+            32,
+            512
+          ],
+          "oracle": {
+            "correct": 7,
+            "false": 0
+          },
+          "raw_single_error": {
+            "correct": 7,
+            "false": 0
+          },
+          "scans": [
+            686,
+            35,
+            558
+          ],
+          "seed": 20261203084113,
+          "status": "COMPLETE",
+          "stress": {
+            "one": {
+              "0": {
+                "correct": 2,
+                "false": 0,
+                "kept_true_deletion": 1,
+                "no_consistent_deletion": 0,
+                "qualifies": false,
+                "survivors": 48
+              },
+              "32": {
+                "correct": 2,
+                "false": 0,
+                "kept_true_deletion": 1,
+                "no_consistent_deletion": 0,
+                "qualifies": false,
+                "survivors": 48
+              },
+              "8": {
+                "correct": 2,
+                "false": 0,
+                "kept_true_deletion": 1,
+                "no_consistent_deletion": 0,
+                "qualifies": false,
+                "survivors": 48
+              }
+            },
+            "two": {
+              "0": {
+                "correct": 2,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              },
+              "32": {
+                "correct": 2,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              },
+              "8": {
+                "correct": 2,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              }
+            },
+            "zero": {
+              "0": {
+                "correct": 2,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              },
+              "32": {
+                "correct": 2,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              },
+              "8": {
+                "correct": 2,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              }
+            }
+          }
+        },
+        {
+          "actual_heldout_returns": 36,
+          "candidate_corruptions": 48,
+          "changed_ordinals": [
+            23,
+            43
+          ],
+          "counts": [
+            48,
+            32,
+            512
+          ],
+          "oracle": {
+            "correct": 4,
+            "false": 0
+          },
+          "raw_single_error": {
+            "correct": 4,
+            "false": 0
+          },
+          "scans": [
+            575,
+            35,
+            557
+          ],
+          "seed": 20261203084114,
+          "status": "COMPLETE",
+          "stress": {
+            "one": {
+              "0": {
+                "correct": 4,
+                "false": 0,
+                "kept_true_deletion": 1,
+                "no_consistent_deletion": 0,
+                "qualifies": true,
+                "survivors": 48
+              },
+              "32": {
+                "correct": 4,
+                "false": 0,
+                "kept_true_deletion": 1,
+                "no_consistent_deletion": 0,
+                "qualifies": true,
+                "survivors": 48
+              },
+              "8": {
+                "correct": 4,
+                "false": 0,
+                "kept_true_deletion": 1,
+                "no_consistent_deletion": 0,
+                "qualifies": true,
+                "survivors": 48
+              }
+            },
+            "two": {
+              "0": {
+                "correct": 4,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              },
+              "32": {
+                "correct": 4,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 1
+              },
+              "8": {
+                "correct": 4,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 1
+              }
+            },
+            "zero": {
+              "0": {
+                "correct": 4,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              },
+              "32": {
+                "correct": 4,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              },
+              "8": {
+                "correct": 4,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              }
+            }
+          }
+        },
+        {
+          "actual_heldout_returns": 53,
+          "candidate_corruptions": 48,
+          "changed_ordinals": [
+            26,
+            15
+          ],
+          "counts": [
+            48,
+            32,
+            512
+          ],
+          "oracle": {
+            "correct": 22,
+            "false": 0
+          },
+          "raw_single_error": {
+            "correct": 53,
+            "false": 459
+          },
+          "scans": [
+            407,
+            36,
+            550
+          ],
+          "seed": 20261203084115,
+          "status": "COMPLETE",
+          "stress": {
+            "one": {
+              "0": {
+                "correct": 22,
+                "false": 0,
+                "kept_true_deletion": 1,
+                "no_consistent_deletion": 0,
+                "qualifies": true,
+                "survivors": 48
+              },
+              "32": {
+                "correct": 22,
+                "false": 0,
+                "kept_true_deletion": 1,
+                "no_consistent_deletion": 0,
+                "qualifies": true,
+                "survivors": 1
+              },
+              "8": {
+                "correct": 22,
+                "false": 0,
+                "kept_true_deletion": 1,
+                "no_consistent_deletion": 0,
+                "qualifies": true,
+                "survivors": 1
+              }
+            },
+            "two": {
+              "0": {
+                "correct": 53,
+                "false": 459,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              },
+              "32": {
+                "correct": 0,
+                "false": 0,
+                "no_consistent_deletion": 1,
+                "survivors": 0
+              },
+              "8": {
+                "correct": 0,
+                "false": 0,
+                "no_consistent_deletion": 1,
+                "survivors": 0
+              }
+            },
+            "zero": {
+              "0": {
+                "correct": 16,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              },
+              "32": {
+                "correct": 16,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              },
+              "8": {
+                "correct": 16,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              }
+            }
+          }
+        },
+        {
+          "actual_heldout_returns": 38,
+          "candidate_corruptions": 48,
+          "changed_ordinals": [
+            29,
+            23
+          ],
+          "counts": [
+            48,
+            32,
+            512
+          ],
+          "oracle": {
+            "correct": 6,
+            "false": 0
+          },
+          "raw_single_error": {
+            "correct": 38,
+            "false": 474
+          },
+          "scans": [
+            494,
+            38,
+            550
+          ],
+          "seed": 20261203084116,
+          "status": "COMPLETE",
+          "stress": {
+            "one": {
+              "0": {
+                "correct": 6,
+                "false": 0,
+                "kept_true_deletion": 1,
+                "no_consistent_deletion": 0,
+                "qualifies": true,
+                "survivors": 48
+              },
+              "32": {
+                "correct": 6,
+                "false": 0,
+                "kept_true_deletion": 1,
+                "no_consistent_deletion": 0,
+                "qualifies": true,
+                "survivors": 1
+              },
+              "8": {
+                "correct": 6,
+                "false": 0,
+                "kept_true_deletion": 1,
+                "no_consistent_deletion": 0,
+                "qualifies": true,
+                "survivors": 1
+              }
+            },
+            "two": {
+              "0": {
+                "correct": 38,
+                "false": 474,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              },
+              "32": {
+                "correct": 0,
+                "false": 0,
+                "no_consistent_deletion": 1,
+                "survivors": 0
+              },
+              "8": {
+                "correct": 0,
+                "false": 0,
+                "no_consistent_deletion": 1,
+                "survivors": 0
+              }
+            },
+            "zero": {
+              "0": {
+                "correct": 5,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              },
+              "32": {
+                "correct": 5,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              },
+              "8": {
+                "correct": 5,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              }
+            }
+          }
+        }
+      ],
+      "qualifies": false,
+      "raw_single_error": {
+        "correct": 626,
+        "false": 6055,
+        "packets_with_false": 13
+      }
+    },
+    "83": {
+      "aggregate": {
+        "one": {
+          "0": {
+            "correct": 1,
+            "false": 0,
+            "kept_true_deletion": 16,
+            "no_consistent_deletion": 0,
+            "packets_with_false": 0,
+            "qualifies": 0,
+            "survivors": 768
+          },
+          "32": {
+            "correct": 1,
+            "false": 0,
+            "kept_true_deletion": 16,
+            "no_consistent_deletion": 0,
+            "packets_with_false": 0,
+            "qualifies": 0,
+            "survivors": 631
+          },
+          "8": {
+            "correct": 1,
+            "false": 0,
+            "kept_true_deletion": 16,
+            "no_consistent_deletion": 0,
+            "packets_with_false": 0,
+            "qualifies": 0,
+            "survivors": 631
+          }
+        },
+        "two": {
+          "0": {
+            "correct": 1,
+            "false": 0,
+            "no_consistent_deletion": 0,
+            "packets_with_false": 0,
+            "survivors": 768
+          },
+          "32": {
+            "correct": 1,
+            "false": 0,
+            "no_consistent_deletion": 0,
+            "packets_with_false": 0,
+            "survivors": 492
+          },
+          "8": {
+            "correct": 1,
+            "false": 0,
+            "no_consistent_deletion": 0,
+            "packets_with_false": 0,
+            "survivors": 492
+          }
+        },
+        "zero": {
+          "0": {
+            "correct": 1,
+            "false": 0,
+            "no_consistent_deletion": 0,
+            "packets_with_false": 0,
+            "survivors": 768
+          },
+          "32": {
+            "correct": 1,
+            "false": 0,
+            "no_consistent_deletion": 0,
+            "packets_with_false": 0,
+            "survivors": 768
+          },
+          "8": {
+            "correct": 1,
+            "false": 0,
+            "no_consistent_deletion": 0,
+            "packets_with_false": 0,
+            "survivors": 768
+          }
+        }
+      },
+      "completed": 16,
+      "oracle": {
+        "correct": 5,
+        "false": 0
+      },
+      "packets": [
+        {
+          "actual_heldout_returns": 2,
+          "candidate_corruptions": 34,
+          "changed_ordinals": [
+            6,
+            10
+          ],
+          "counts": [
+            48,
+            32,
+            512
+          ],
+          "oracle": {
+            "correct": 1,
+            "false": 0
+          },
+          "raw_single_error": {
+            "correct": 1,
+            "false": 0
+          },
+          "scans": [
+            4994,
+            32,
+            549
+          ],
+          "seed": 20261203084301,
+          "status": "COMPLETE",
+          "stress": {
+            "one": {
+              "0": {
+                "correct": 0,
+                "false": 0,
+                "kept_true_deletion": 1,
+                "no_consistent_deletion": 0,
+                "qualifies": false,
+                "survivors": 48
+              },
+              "32": {
+                "correct": 0,
+                "false": 0,
+                "kept_true_deletion": 1,
+                "no_consistent_deletion": 0,
+                "qualifies": false,
+                "survivors": 48
+              },
+              "8": {
+                "correct": 0,
+                "false": 0,
+                "kept_true_deletion": 1,
+                "no_consistent_deletion": 0,
+                "qualifies": false,
+                "survivors": 48
+              }
+            },
+            "two": {
+              "0": {
+                "correct": 0,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              },
+              "32": {
+                "correct": 0,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 2
+              },
+              "8": {
+                "correct": 0,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 2
+              }
+            },
+            "zero": {
+              "0": {
+                "correct": 0,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              },
+              "32": {
+                "correct": 0,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              },
+              "8": {
+                "correct": 0,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              }
+            }
+          }
+        },
+        {
+          "actual_heldout_returns": 3,
+          "candidate_corruptions": 48,
+          "changed_ordinals": [
+            32,
+            38
+          ],
+          "counts": [
+            48,
+            32,
+            512
+          ],
+          "oracle": {
+            "correct": 0,
+            "false": 0
+          },
+          "raw_single_error": {
+            "correct": 0,
+            "false": 0
+          },
+          "scans": [
+            4719,
+            34,
+            547
+          ],
+          "seed": 20261203084302,
+          "status": "COMPLETE",
+          "stress": {
+            "one": {
+              "0": {
+                "correct": 0,
+                "false": 0,
+                "kept_true_deletion": 1,
+                "no_consistent_deletion": 0,
+                "qualifies": false,
+                "survivors": 48
+              },
+              "32": {
+                "correct": 0,
+                "false": 0,
+                "kept_true_deletion": 1,
+                "no_consistent_deletion": 0,
+                "qualifies": false,
+                "survivors": 48
+              },
+              "8": {
+                "correct": 0,
+                "false": 0,
+                "kept_true_deletion": 1,
+                "no_consistent_deletion": 0,
+                "qualifies": false,
+                "survivors": 48
+              }
+            },
+            "two": {
+              "0": {
+                "correct": 0,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              },
+              "32": {
+                "correct": 0,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 2
+              },
+              "8": {
+                "correct": 0,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 2
+              }
+            },
+            "zero": {
+              "0": {
+                "correct": 0,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              },
+              "32": {
+                "correct": 0,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              },
+              "8": {
+                "correct": 0,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              }
+            }
+          }
+        },
+        {
+          "actual_heldout_returns": 7,
+          "candidate_corruptions": 48,
+          "changed_ordinals": [
+            38,
+            10
+          ],
+          "counts": [
+            48,
+            32,
+            512
+          ],
+          "oracle": {
+            "correct": 0,
+            "false": 0
+          },
+          "raw_single_error": {
+            "correct": 7,
+            "false": 505
+          },
+          "scans": [
+            8199,
+            32,
+            573
+          ],
+          "seed": 20261203084303,
+          "status": "COMPLETE",
+          "stress": {
+            "one": {
+              "0": {
+                "correct": 0,
+                "false": 0,
+                "kept_true_deletion": 1,
+                "no_consistent_deletion": 0,
+                "qualifies": false,
+                "survivors": 48
+              },
+              "32": {
+                "correct": 0,
+                "false": 0,
+                "kept_true_deletion": 1,
+                "no_consistent_deletion": 0,
+                "qualifies": false,
+                "survivors": 1
+              },
+              "8": {
+                "correct": 0,
+                "false": 0,
+                "kept_true_deletion": 1,
+                "no_consistent_deletion": 0,
+                "qualifies": false,
+                "survivors": 1
+              }
+            },
+            "two": {
+              "0": {
+                "correct": 0,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              },
+              "32": {
+                "correct": 0,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 1
+              },
+              "8": {
+                "correct": 0,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 1
+              }
+            },
+            "zero": {
+              "0": {
+                "correct": 0,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              },
+              "32": {
+                "correct": 0,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              },
+              "8": {
+                "correct": 0,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              }
+            }
+          }
+        },
+        {
+          "actual_heldout_returns": 3,
+          "candidate_corruptions": 48,
+          "changed_ordinals": [
+            8,
+            48
+          ],
+          "counts": [
+            48,
+            32,
+            512
+          ],
+          "oracle": {
+            "correct": 1,
+            "false": 0
+          },
+          "raw_single_error": {
+            "correct": 3,
+            "false": 509
+          },
+          "scans": [
+            3669,
+            32,
+            552
+          ],
+          "seed": 20261203084304,
+          "status": "COMPLETE",
+          "stress": {
+            "one": {
+              "0": {
+                "correct": 1,
+                "false": 0,
+                "kept_true_deletion": 1,
+                "no_consistent_deletion": 0,
+                "qualifies": false,
+                "survivors": 48
+              },
+              "32": {
+                "correct": 1,
+                "false": 0,
+                "kept_true_deletion": 1,
+                "no_consistent_deletion": 0,
+                "qualifies": false,
+                "survivors": 3
+              },
+              "8": {
+                "correct": 1,
+                "false": 0,
+                "kept_true_deletion": 1,
+                "no_consistent_deletion": 0,
+                "qualifies": false,
+                "survivors": 3
+              }
+            },
+            "two": {
+              "0": {
+                "correct": 1,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              },
+              "32": {
+                "correct": 1,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 3
+              },
+              "8": {
+                "correct": 1,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 3
+              }
+            },
+            "zero": {
+              "0": {
+                "correct": 1,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              },
+              "32": {
+                "correct": 1,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              },
+              "8": {
+                "correct": 1,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              }
+            }
+          }
+        },
+        {
+          "actual_heldout_returns": 6,
+          "candidate_corruptions": 48,
+          "changed_ordinals": [
+            36,
+            30
+          ],
+          "counts": [
+            48,
+            32,
+            512
+          ],
+          "oracle": {
+            "correct": 1,
+            "false": 0
+          },
+          "raw_single_error": {
+            "correct": 1,
+            "false": 0
+          },
+          "scans": [
+            5192,
+            32,
+            572
+          ],
+          "seed": 20261203084305,
+          "status": "COMPLETE",
+          "stress": {
+            "one": {
+              "0": {
+                "correct": 0,
+                "false": 0,
+                "kept_true_deletion": 1,
+                "no_consistent_deletion": 0,
+                "qualifies": false,
+                "survivors": 48
+              },
+              "32": {
+                "correct": 0,
+                "false": 0,
+                "kept_true_deletion": 1,
+                "no_consistent_deletion": 0,
+                "qualifies": false,
+                "survivors": 48
+              },
+              "8": {
+                "correct": 0,
+                "false": 0,
+                "kept_true_deletion": 1,
+                "no_consistent_deletion": 0,
+                "qualifies": false,
+                "survivors": 48
+              }
+            },
+            "two": {
+              "0": {
+                "correct": 0,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              },
+              "32": {
+                "correct": 0,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              },
+              "8": {
+                "correct": 0,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              }
+            },
+            "zero": {
+              "0": {
+                "correct": 0,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              },
+              "32": {
+                "correct": 0,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              },
+              "8": {
+                "correct": 0,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              }
+            }
+          }
+        },
+        {
+          "actual_heldout_returns": 5,
+          "candidate_corruptions": 48,
+          "changed_ordinals": [
+            43,
+            26
+          ],
+          "counts": [
+            48,
+            32,
+            512
+          ],
+          "oracle": {
+            "correct": 1,
+            "false": 0
+          },
+          "raw_single_error": {
+            "correct": 1,
+            "false": 0
+          },
+          "scans": [
+            6344,
+            33,
+            557
+          ],
+          "seed": 20261203084306,
+          "status": "COMPLETE",
+          "stress": {
+            "one": {
+              "0": {
+                "correct": 0,
+                "false": 0,
+                "kept_true_deletion": 1,
+                "no_consistent_deletion": 0,
+                "qualifies": false,
+                "survivors": 48
+              },
+              "32": {
+                "correct": 0,
+                "false": 0,
+                "kept_true_deletion": 1,
+                "no_consistent_deletion": 0,
+                "qualifies": false,
+                "survivors": 48
+              },
+              "8": {
+                "correct": 0,
+                "false": 0,
+                "kept_true_deletion": 1,
+                "no_consistent_deletion": 0,
+                "qualifies": false,
+                "survivors": 48
+              }
+            },
+            "two": {
+              "0": {
+                "correct": 0,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              },
+              "32": {
+                "correct": 0,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              },
+              "8": {
+                "correct": 0,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              }
+            },
+            "zero": {
+              "0": {
+                "correct": 0,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              },
+              "32": {
+                "correct": 0,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              },
+              "8": {
+                "correct": 0,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              }
+            }
+          }
+        },
+        {
+          "actual_heldout_returns": 5,
+          "candidate_corruptions": 48,
+          "changed_ordinals": [
+            25,
+            31
+          ],
+          "counts": [
+            48,
+            32,
+            512
+          ],
+          "oracle": {
+            "correct": 0,
+            "false": 0
+          },
+          "raw_single_error": {
+            "correct": 0,
+            "false": 0
+          },
+          "scans": [
+            6065,
+            33,
+            554
+          ],
+          "seed": 20261203084307,
+          "status": "COMPLETE",
+          "stress": {
+            "one": {
+              "0": {
+                "correct": 0,
+                "false": 0,
+                "kept_true_deletion": 1,
+                "no_consistent_deletion": 0,
+                "qualifies": false,
+                "survivors": 48
+              },
+              "32": {
+                "correct": 0,
+                "false": 0,
+                "kept_true_deletion": 1,
+                "no_consistent_deletion": 0,
+                "qualifies": false,
+                "survivors": 48
+              },
+              "8": {
+                "correct": 0,
+                "false": 0,
+                "kept_true_deletion": 1,
+                "no_consistent_deletion": 0,
+                "qualifies": false,
+                "survivors": 48
+              }
+            },
+            "two": {
+              "0": {
+                "correct": 0,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              },
+              "32": {
+                "correct": 0,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              },
+              "8": {
+                "correct": 0,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              }
+            },
+            "zero": {
+              "0": {
+                "correct": 0,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              },
+              "32": {
+                "correct": 0,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              },
+              "8": {
+                "correct": 0,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              }
+            }
+          }
+        },
+        {
+          "actual_heldout_returns": 3,
+          "candidate_corruptions": 48,
+          "changed_ordinals": [
+            26,
+            21
+          ],
+          "counts": [
+            48,
+            32,
+            512
+          ],
+          "oracle": {
+            "correct": 0,
+            "false": 0
+          },
+          "raw_single_error": {
+            "correct": 0,
+            "false": 0
+          },
+          "scans": [
+            6386,
+            32,
+            545
+          ],
+          "seed": 20261203084308,
+          "status": "COMPLETE",
+          "stress": {
+            "one": {
+              "0": {
+                "correct": 0,
+                "false": 0,
+                "kept_true_deletion": 1,
+                "no_consistent_deletion": 0,
+                "qualifies": false,
+                "survivors": 48
+              },
+              "32": {
+                "correct": 0,
+                "false": 0,
+                "kept_true_deletion": 1,
+                "no_consistent_deletion": 0,
+                "qualifies": false,
+                "survivors": 48
+              },
+              "8": {
+                "correct": 0,
+                "false": 0,
+                "kept_true_deletion": 1,
+                "no_consistent_deletion": 0,
+                "qualifies": false,
+                "survivors": 48
+              }
+            },
+            "two": {
+              "0": {
+                "correct": 0,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              },
+              "32": {
+                "correct": 0,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              },
+              "8": {
+                "correct": 0,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              }
+            },
+            "zero": {
+              "0": {
+                "correct": 0,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              },
+              "32": {
+                "correct": 0,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              },
+              "8": {
+                "correct": 0,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              }
+            }
+          }
+        },
+        {
+          "actual_heldout_returns": 5,
+          "candidate_corruptions": 48,
+          "changed_ordinals": [
+            47,
+            37
+          ],
+          "counts": [
+            48,
+            32,
+            512
+          ],
+          "oracle": {
+            "correct": 0,
+            "false": 0
+          },
+          "raw_single_error": {
+            "correct": 0,
+            "false": 0
+          },
+          "scans": [
+            4907,
+            32,
+            544
+          ],
+          "seed": 20261203084309,
+          "status": "COMPLETE",
+          "stress": {
+            "one": {
+              "0": {
+                "correct": 0,
+                "false": 0,
+                "kept_true_deletion": 1,
+                "no_consistent_deletion": 0,
+                "qualifies": false,
+                "survivors": 48
+              },
+              "32": {
+                "correct": 0,
+                "false": 0,
+                "kept_true_deletion": 1,
+                "no_consistent_deletion": 0,
+                "qualifies": false,
+                "survivors": 48
+              },
+              "8": {
+                "correct": 0,
+                "false": 0,
+                "kept_true_deletion": 1,
+                "no_consistent_deletion": 0,
+                "qualifies": false,
+                "survivors": 48
+              }
+            },
+            "two": {
+              "0": {
+                "correct": 0,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              },
+              "32": {
+                "correct": 0,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              },
+              "8": {
+                "correct": 0,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              }
+            },
+            "zero": {
+              "0": {
+                "correct": 0,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              },
+              "32": {
+                "correct": 0,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              },
+              "8": {
+                "correct": 0,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              }
+            }
+          }
+        },
+        {
+          "actual_heldout_returns": 5,
+          "candidate_corruptions": 48,
+          "changed_ordinals": [
+            47,
+            30
+          ],
+          "counts": [
+            48,
+            32,
+            512
+          ],
+          "oracle": {
+            "correct": 0,
+            "false": 0
+          },
+          "raw_single_error": {
+            "correct": 0,
+            "false": 0
+          },
+          "scans": [
+            5188,
+            33,
+            567
+          ],
+          "seed": 20261203084310,
+          "status": "COMPLETE",
+          "stress": {
+            "one": {
+              "0": {
+                "correct": 0,
+                "false": 0,
+                "kept_true_deletion": 1,
+                "no_consistent_deletion": 0,
+                "qualifies": false,
+                "survivors": 48
+              },
+              "32": {
+                "correct": 0,
+                "false": 0,
+                "kept_true_deletion": 1,
+                "no_consistent_deletion": 0,
+                "qualifies": false,
+                "survivors": 48
+              },
+              "8": {
+                "correct": 0,
+                "false": 0,
+                "kept_true_deletion": 1,
+                "no_consistent_deletion": 0,
+                "qualifies": false,
+                "survivors": 48
+              }
+            },
+            "two": {
+              "0": {
+                "correct": 0,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              },
+              "32": {
+                "correct": 0,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              },
+              "8": {
+                "correct": 0,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              }
+            },
+            "zero": {
+              "0": {
+                "correct": 0,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              },
+              "32": {
+                "correct": 0,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              },
+              "8": {
+                "correct": 0,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              }
+            }
+          }
+        },
+        {
+          "actual_heldout_returns": 3,
+          "candidate_corruptions": 48,
+          "changed_ordinals": [
+            31,
+            1
+          ],
+          "counts": [
+            48,
+            32,
+            512
+          ],
+          "oracle": {
+            "correct": 1,
+            "false": 0
+          },
+          "raw_single_error": {
+            "correct": 1,
+            "false": 0
+          },
+          "scans": [
+            5058,
+            32,
+            545
+          ],
+          "seed": 20261203084311,
+          "status": "COMPLETE",
+          "stress": {
+            "one": {
+              "0": {
+                "correct": 0,
+                "false": 0,
+                "kept_true_deletion": 1,
+                "no_consistent_deletion": 0,
+                "qualifies": false,
+                "survivors": 48
+              },
+              "32": {
+                "correct": 0,
+                "false": 0,
+                "kept_true_deletion": 1,
+                "no_consistent_deletion": 0,
+                "qualifies": false,
+                "survivors": 48
+              },
+              "8": {
+                "correct": 0,
+                "false": 0,
+                "kept_true_deletion": 1,
+                "no_consistent_deletion": 0,
+                "qualifies": false,
+                "survivors": 48
+              }
+            },
+            "two": {
+              "0": {
+                "correct": 0,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              },
+              "32": {
+                "correct": 0,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              },
+              "8": {
+                "correct": 0,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              }
+            },
+            "zero": {
+              "0": {
+                "correct": 0,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              },
+              "32": {
+                "correct": 0,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              },
+              "8": {
+                "correct": 0,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              }
+            }
+          }
+        },
+        {
+          "actual_heldout_returns": 5,
+          "candidate_corruptions": 48,
+          "changed_ordinals": [
+            12,
+            11
+          ],
+          "counts": [
+            48,
+            32,
+            512
+          ],
+          "oracle": {
+            "correct": 0,
+            "false": 0
+          },
+          "raw_single_error": {
+            "correct": 0,
+            "false": 0
+          },
+          "scans": [
+            4888,
+            32,
+            569
+          ],
+          "seed": 20261203084312,
+          "status": "COMPLETE",
+          "stress": {
+            "one": {
+              "0": {
+                "correct": 0,
+                "false": 0,
+                "kept_true_deletion": 1,
+                "no_consistent_deletion": 0,
+                "qualifies": false,
+                "survivors": 48
+              },
+              "32": {
+                "correct": 0,
+                "false": 0,
+                "kept_true_deletion": 1,
+                "no_consistent_deletion": 0,
+                "qualifies": false,
+                "survivors": 48
+              },
+              "8": {
+                "correct": 0,
+                "false": 0,
+                "kept_true_deletion": 1,
+                "no_consistent_deletion": 0,
+                "qualifies": false,
+                "survivors": 48
+              }
+            },
+            "two": {
+              "0": {
+                "correct": 0,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              },
+              "32": {
+                "correct": 0,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              },
+              "8": {
+                "correct": 0,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              }
+            },
+            "zero": {
+              "0": {
+                "correct": 0,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              },
+              "32": {
+                "correct": 0,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              },
+              "8": {
+                "correct": 0,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              }
+            }
+          }
+        },
+        {
+          "actual_heldout_returns": 7,
+          "candidate_corruptions": 48,
+          "changed_ordinals": [
+            13,
+            18
+          ],
+          "counts": [
+            48,
+            32,
+            512
+          ],
+          "oracle": {
+            "correct": 0,
+            "false": 0
+          },
+          "raw_single_error": {
+            "correct": 0,
+            "false": 0
+          },
+          "scans": [
+            5439,
+            32,
+            554
+          ],
+          "seed": 20261203084313,
+          "status": "COMPLETE",
+          "stress": {
+            "one": {
+              "0": {
+                "correct": 0,
+                "false": 0,
+                "kept_true_deletion": 1,
+                "no_consistent_deletion": 0,
+                "qualifies": false,
+                "survivors": 48
+              },
+              "32": {
+                "correct": 0,
+                "false": 0,
+                "kept_true_deletion": 1,
+                "no_consistent_deletion": 0,
+                "qualifies": false,
+                "survivors": 48
+              },
+              "8": {
+                "correct": 0,
+                "false": 0,
+                "kept_true_deletion": 1,
+                "no_consistent_deletion": 0,
+                "qualifies": false,
+                "survivors": 48
+              }
+            },
+            "two": {
+              "0": {
+                "correct": 0,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              },
+              "32": {
+                "correct": 0,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              },
+              "8": {
+                "correct": 0,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              }
+            },
+            "zero": {
+              "0": {
+                "correct": 0,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              },
+              "32": {
+                "correct": 0,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              },
+              "8": {
+                "correct": 0,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              }
+            }
+          }
+        },
+        {
+          "actual_heldout_returns": 7,
+          "candidate_corruptions": 48,
+          "changed_ordinals": [
+            2,
+            3
+          ],
+          "counts": [
+            48,
+            32,
+            512
+          ],
+          "oracle": {
+            "correct": 0,
+            "false": 0
+          },
+          "raw_single_error": {
+            "correct": 7,
+            "false": 505
+          },
+          "scans": [
+            5676,
+            34,
+            556
+          ],
+          "seed": 20261203084314,
+          "status": "COMPLETE",
+          "stress": {
+            "one": {
+              "0": {
+                "correct": 0,
+                "false": 0,
+                "kept_true_deletion": 1,
+                "no_consistent_deletion": 0,
+                "qualifies": false,
+                "survivors": 48
+              },
+              "32": {
+                "correct": 0,
+                "false": 0,
+                "kept_true_deletion": 1,
+                "no_consistent_deletion": 0,
+                "qualifies": false,
+                "survivors": 3
+              },
+              "8": {
+                "correct": 0,
+                "false": 0,
+                "kept_true_deletion": 1,
+                "no_consistent_deletion": 0,
+                "qualifies": false,
+                "survivors": 3
+              }
+            },
+            "two": {
+              "0": {
+                "correct": 0,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              },
+              "32": {
+                "correct": 0,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 3
+              },
+              "8": {
+                "correct": 0,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 3
+              }
+            },
+            "zero": {
+              "0": {
+                "correct": 0,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              },
+              "32": {
+                "correct": 0,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              },
+              "8": {
+                "correct": 0,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              }
+            }
+          }
+        },
+        {
+          "actual_heldout_returns": 6,
+          "candidate_corruptions": 48,
+          "changed_ordinals": [
+            15,
+            2
+          ],
+          "counts": [
+            48,
+            32,
+            512
+          ],
+          "oracle": {
+            "correct": 0,
+            "false": 0
+          },
+          "raw_single_error": {
+            "correct": 0,
+            "false": 0
+          },
+          "scans": [
+            3790,
+            33,
+            543
+          ],
+          "seed": 20261203084315,
+          "status": "COMPLETE",
+          "stress": {
+            "one": {
+              "0": {
+                "correct": 0,
+                "false": 0,
+                "kept_true_deletion": 1,
+                "no_consistent_deletion": 0,
+                "qualifies": false,
+                "survivors": 48
+              },
+              "32": {
+                "correct": 0,
+                "false": 0,
+                "kept_true_deletion": 1,
+                "no_consistent_deletion": 0,
+                "qualifies": false,
+                "survivors": 48
+              },
+              "8": {
+                "correct": 0,
+                "false": 0,
+                "kept_true_deletion": 1,
+                "no_consistent_deletion": 0,
+                "qualifies": false,
+                "survivors": 48
+              }
+            },
+            "two": {
+              "0": {
+                "correct": 0,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              },
+              "32": {
+                "correct": 0,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              },
+              "8": {
+                "correct": 0,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              }
+            },
+            "zero": {
+              "0": {
+                "correct": 0,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              },
+              "32": {
+                "correct": 0,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              },
+              "8": {
+                "correct": 0,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              }
+            }
+          }
+        },
+        {
+          "actual_heldout_returns": 0,
+          "candidate_corruptions": 48,
+          "changed_ordinals": [
+            45,
+            34
+          ],
+          "counts": [
+            48,
+            32,
+            512
+          ],
+          "oracle": {
+            "correct": 0,
+            "false": 0
+          },
+          "raw_single_error": {
+            "correct": 0,
+            "false": 0
+          },
+          "scans": [
+            5243,
+            32,
+            553
+          ],
+          "seed": 20261203084316,
+          "status": "COMPLETE",
+          "stress": {
+            "one": {
+              "0": {
+                "correct": 0,
+                "false": 0,
+                "kept_true_deletion": 1,
+                "no_consistent_deletion": 0,
+                "qualifies": false,
+                "survivors": 48
+              },
+              "32": {
+                "correct": 0,
+                "false": 0,
+                "kept_true_deletion": 1,
+                "no_consistent_deletion": 0,
+                "qualifies": false,
+                "survivors": 48
+              },
+              "8": {
+                "correct": 0,
+                "false": 0,
+                "kept_true_deletion": 1,
+                "no_consistent_deletion": 0,
+                "qualifies": false,
+                "survivors": 48
+              }
+            },
+            "two": {
+              "0": {
+                "correct": 0,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              },
+              "32": {
+                "correct": 0,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 1
+              },
+              "8": {
+                "correct": 0,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 1
+              }
+            },
+            "zero": {
+              "0": {
+                "correct": 0,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              },
+              "32": {
+                "correct": 0,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              },
+              "8": {
+                "correct": 0,
+                "false": 0,
+                "no_consistent_deletion": 0,
+                "survivors": 48
+              }
+            }
+          }
+        }
+      ],
+      "qualifies": false,
+      "raw_single_error": {
+        "correct": 21,
+        "false": 1519,
+        "packets_with_false": 3
+      }
+    }
+  },
+  "detail_sha256": "89b44456aa7aa07060058e1474330a982ba2416e631bcb8a3fe788b0d2ea7547",
+  "seconds": 66.91243704200001,
+  "written_utc": "2026-12-03T11:44:24Z"
+}
