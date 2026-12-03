@@ -1,0 +1,4632 @@
+{
+  "protocol_section_sha256": "e4ba22d60e11b7bb3850c108a5f29397b68886ce63509166c84c7d131a5979cc",
+  "source_sha256": {
+    "scripts/work/W018/hidden_trifid.py": "12b83ffbd828dbf5c1c414130ca594951a07042e8bb06eaf48104aefdb691060",
+    "scripts/work/W018/replay_closure.py": "12c29a0794120ea7824ba4d1607bd7d0e32107de41b3e38ca3e29ec3995784b3",
+    "scripts/work/W033/screen.py": "7ff09185ae5c1d3f3e8b255e843852e26d44c60ecc2d3fddcc2fe5f16e69273a",
+    "scripts/work/W033/replay.py": "a49fb0219f6ffc5c0915953bb3ed1132c4626069fc5a73f43a1208e8dbf71d0a"
+  },
+  "cases": [
+    {
+      "seed": 202612030330,
+      "ciphertext": [
+        [
+          49,
+          16,
+          19,
+          53,
+          9,
+          27,
+          47,
+          79,
+          72,
+          41,
+          41,
+          57,
+          0,
+          35,
+          52,
+          64,
+          17,
+          34,
+          25,
+          31,
+          23,
+          9,
+          78,
+          62,
+          44,
+          33
+        ],
+        [
+          49,
+          15,
+          4,
+          0,
+          63,
+          49,
+          13,
+          79,
+          73,
+          57,
+          22,
+          43,
+          38,
+          12,
+          34,
+          30,
+          63,
+          46,
+          56,
+          44,
+          65,
+          39,
+          45,
+          60,
+          59,
+          6
+        ],
+        [
+          68,
+          26,
+          77,
+          55,
+          77,
+          69,
+          39,
+          72,
+          76,
+          22,
+          11,
+          58,
+          80,
+          3,
+          14,
+          67,
+          1,
+          48,
+          32,
+          34,
+          23,
+          9,
+          66,
+          1,
+          8,
+          23
+        ]
+      ],
+      "occupied_labels": 59,
+      "true": {
+        "periods": [
+          3,
+          5,
+          7
+        ],
+        "shift": 0,
+        "known_chart_mismatches": [
+          0,
+          0
+        ],
+        "all_direct_pairs": [],
+        "known_chart_matches_source": true,
+        "stages": {
+          "training": {
+            "classes": 219,
+            "colliding_labels": [],
+            "rejected": false
+          },
+          "combined": {
+            "classes": 192,
+            "colliding_labels": [],
+            "rejected": false
+          }
+        }
+      },
+      "rivals": [
+        {
+          "periods": [
+            3,
+            7,
+            5
+          ],
+          "shift": 0,
+          "known_chart_mismatches": [
+            11,
+            12
+          ],
+          "all_direct_pairs": [
+            [
+              14,
+              52
+            ],
+            [
+              15,
+              53
+            ],
+            [
+              22,
+              41
+            ],
+            [
+              64,
+              67
+            ],
+            [
+              66,
+              78
+            ]
+          ],
+          "eligible": false
+        },
+        {
+          "periods": [
+            5,
+            3,
+            7
+          ],
+          "shift": 0,
+          "known_chart_mismatches": [
+            12,
+            11
+          ],
+          "all_direct_pairs": [
+            [
+              34,
+              48
+            ]
+          ],
+          "eligible": false
+        },
+        {
+          "periods": [
+            5,
+            7,
+            3
+          ],
+          "shift": 0,
+          "known_chart_mismatches": [
+            11,
+            12
+          ],
+          "all_direct_pairs": [
+            [
+              14,
+              52
+            ],
+            [
+              64,
+              67
+            ],
+            [
+              66,
+              78
+            ]
+          ],
+          "eligible": false
+        },
+        {
+          "periods": [
+            7,
+            3,
+            5
+          ],
+          "shift": 0,
+          "known_chart_mismatches": [
+            11,
+            12
+          ],
+          "all_direct_pairs": [
+            [
+              0,
+              16
+            ],
+            [
+              22,
+              41
+            ],
+            [
+              34,
+              48
+            ]
+          ],
+          "eligible": false
+        },
+        {
+          "periods": [
+            7,
+            5,
+            3
+          ],
+          "shift": 0,
+          "known_chart_mismatches": [
+            12,
+            12
+          ],
+          "all_direct_pairs": [
+            [
+              31,
+              48
+            ]
+          ],
+          "eligible": false
+        },
+        {
+          "periods": [
+            3,
+            5,
+            7
+          ],
+          "shift": 1,
+          "known_chart_mismatches": [
+            12,
+            11
+          ],
+          "all_direct_pairs": [
+            [
+              4,
+              16
+            ],
+            [
+              17,
+              48
+            ],
+            [
+              57,
+              72
+            ]
+          ],
+          "eligible": false
+        },
+        {
+          "periods": [
+            3,
+            5,
+            7
+          ],
+          "shift": 2,
+          "known_chart_mismatches": [
+            12,
+            12
+          ],
+          "all_direct_pairs": [
+            [
+              0,
+              14
+            ],
+            [
+              19,
+              63
+            ],
+            [
+              49,
+              53
+            ],
+            [
+              64,
+              67
+            ]
+          ],
+          "eligible": false
+        },
+        {
+          "periods": [
+            3,
+            5,
+            7
+          ],
+          "shift": 3,
+          "known_chart_mismatches": [
+            12,
+            11
+          ],
+          "all_direct_pairs": [
+            [
+              9,
+              25
+            ],
+            [
+              9,
+              79
+            ],
+            [
+              23,
+              34
+            ],
+            [
+              34,
+              52
+            ],
+            [
+              41,
+              49
+            ]
+          ],
+          "eligible": false
+        },
+        {
+          "periods": [
+            3,
+            5,
+            7
+          ],
+          "shift": 4,
+          "known_chart_mismatches": [
+            11,
+            12
+          ],
+          "all_direct_pairs": [
+            [
+              4,
+              41
+            ],
+            [
+              27,
+              57
+            ],
+            [
+              35,
+              48
+            ]
+          ],
+          "eligible": false
+        },
+        {
+          "periods": [
+            3,
+            5,
+            7
+          ],
+          "shift": 5,
+          "known_chart_mismatches": [
+            12,
+            12
+          ],
+          "all_direct_pairs": [
+            [
+              0,
+              67
+            ],
+            [
+              9,
+              14
+            ],
+            [
+              57,
+              63
+            ]
+          ],
+          "eligible": false
+        },
+        {
+          "periods": [
+            3,
+            5,
+            7
+          ],
+          "shift": 6,
+          "known_chart_mismatches": [
+            10,
+            12
+          ],
+          "all_direct_pairs": [
+            [
+              9,
+              64
+            ],
+            [
+              16,
+              79
+            ],
+            [
+              23,
+              52
+            ],
+            [
+              34,
+              62
+            ],
+            [
+              47,
+              49
+            ]
+          ],
+          "eligible": false
+        },
+        {
+          "periods": [
+            3,
+            5,
+            7
+          ],
+          "shift": 7,
+          "known_chart_mismatches": [
+            12,
+            12
+          ],
+          "all_direct_pairs": [
+            [
+              4,
+              79
+            ],
+            [
+              19,
+              57
+            ],
+            [
+              48,
+              78
+            ]
+          ],
+          "eligible": false
+        },
+        {
+          "periods": [
+            3,
+            5,
+            7
+          ],
+          "shift": 8,
+          "known_chart_mismatches": [
+            11,
+            12
+          ],
+          "all_direct_pairs": [
+            [
+              9,
+              67
+            ],
+            [
+              14,
+              25
+            ],
+            [
+              41,
+              49
+            ],
+            [
+              63,
+              72
+            ]
+          ],
+          "eligible": false
+        },
+        {
+          "periods": [
+            3,
+            5,
+            7
+          ],
+          "shift": 9,
+          "known_chart_mismatches": [
+            12,
+            11
+          ],
+          "all_direct_pairs": [
+            [
+              0,
+              9
+            ],
+            [
+              23,
+              34
+            ],
+            [
+              23,
+              62
+            ],
+            [
+              41,
+              79
+            ],
+            [
+              49,
+              53
+            ]
+          ],
+          "eligible": false
+        },
+        {
+          "periods": [
+            3,
+            5,
+            7
+          ],
+          "shift": 10,
+          "known_chart_mismatches": [
+            12,
+            12
+          ],
+          "all_direct_pairs": [
+            [
+              4,
+              9
+            ],
+            [
+              31,
+              48
+            ]
+          ],
+          "eligible": false
+        },
+        {
+          "periods": [
+            3,
+            5,
+            7
+          ],
+          "shift": 11,
+          "known_chart_mismatches": [
+            12,
+            11
+          ],
+          "all_direct_pairs": [
+            [
+              14,
+              64
+            ],
+            [
+              25,
+              67
+            ],
+            [
+              27,
+              63
+            ],
+            [
+              47,
+              49
+            ]
+          ],
+          "eligible": false
+        }
+      ]
+    },
+    {
+      "seed": 202612030331,
+      "ciphertext": [
+        [
+          20,
+          19,
+          16,
+          25,
+          59,
+          23,
+          41,
+          59,
+          78,
+          50,
+          29,
+          48,
+          67,
+          55,
+          17,
+          80,
+          10,
+          76,
+          2,
+          7,
+          19,
+          75,
+          36,
+          70,
+          31,
+          59
+        ],
+        [
+          20,
+          4,
+          13,
+          61,
+          36,
+          66,
+          43,
+          59,
+          36,
+          30,
+          1,
+          79,
+          47,
+          32,
+          80,
+          73,
+          5,
+          36,
+          56,
+          19,
+          8,
+          42,
+          75,
+          7,
+          29,
+          82
+        ],
+        [
+          58,
+          30,
+          27,
+          22,
+          6,
+          47,
+          60,
+          17,
+          14,
+          59,
+          46,
+          32,
+          0,
+          45,
+          81,
+          51,
+          9,
+          64,
+          18,
+          76,
+          19,
+          75,
+          7,
+          51,
+          59,
+          36
+        ]
+      ],
+      "occupied_labels": 53,
+      "true": {
+        "periods": [
+          3,
+          5,
+          7
+        ],
+        "shift": 0,
+        "known_chart_mismatches": [
+          0,
+          0
+        ],
+        "all_direct_pairs": [],
+        "known_chart_matches_source": true,
+        "stages": {
+          "training": {
+            "classes": 219,
+            "colliding_labels": [],
+            "rejected": false
+          },
+          "combined": {
+            "classes": 192,
+            "colliding_labels": [],
+            "rejected": false
+          }
+        }
+      },
+      "rivals": [
+        {
+          "periods": [
+            3,
+            7,
+            5
+          ],
+          "shift": 0,
+          "known_chart_mismatches": [
+            11,
+            11
+          ],
+          "all_direct_pairs": [
+            [
+              1,
+              29
+            ],
+            [
+              4,
+              25
+            ],
+            [
+              7,
+              36
+            ],
+            [
+              17,
+              81
+            ],
+            [
+              51,
+              80
+            ]
+          ],
+          "eligible": false
+        },
+        {
+          "periods": [
+            5,
+            3,
+            7
+          ],
+          "shift": 0,
+          "known_chart_mismatches": [
+            12,
+            11
+          ],
+          "all_direct_pairs": [
+            [
+              64,
+              76
+            ]
+          ],
+          "eligible": false
+        },
+        {
+          "periods": [
+            5,
+            7,
+            3
+          ],
+          "shift": 0,
+          "known_chart_mismatches": [
+            11,
+            12
+          ],
+          "all_direct_pairs": [
+            [
+              7,
+              36
+            ],
+            [
+              17,
+              81
+            ],
+            [
+              51,
+              80
+            ]
+          ],
+          "eligible": false
+        },
+        {
+          "periods": [
+            7,
+            3,
+            5
+          ],
+          "shift": 0,
+          "known_chart_mismatches": [
+            12,
+            12
+          ],
+          "all_direct_pairs": [
+            [
+              1,
+              29
+            ],
+            [
+              19,
+              61
+            ],
+            [
+              64,
+              76
+            ]
+          ],
+          "eligible": false
+        },
+        {
+          "periods": [
+            7,
+            5,
+            3
+          ],
+          "shift": 0,
+          "known_chart_mismatches": [
+            12,
+            12
+          ],
+          "all_direct_pairs": [
+            [
+              7,
+              64
+            ]
+          ],
+          "eligible": false
+        },
+        {
+          "periods": [
+            3,
+            5,
+            7
+          ],
+          "shift": 1,
+          "known_chart_mismatches": [
+            11,
+            12
+          ],
+          "all_direct_pairs": [
+            [
+              10,
+              64
+            ],
+            [
+              13,
+              19
+            ],
+            [
+              30,
+              78
+            ]
+          ],
+          "eligible": false
+        },
+        {
+          "periods": [
+            3,
+            5,
+            7
+          ],
+          "shift": 2,
+          "known_chart_mismatches": [
+            11,
+            11
+          ],
+          "all_direct_pairs": [
+            [
+              16,
+              36
+            ],
+            [
+              25,
+              66
+            ],
+            [
+              51,
+              80
+            ],
+            [
+              67,
+              81
+            ]
+          ],
+          "eligible": false
+        },
+        {
+          "periods": [
+            3,
+            5,
+            7
+          ],
+          "shift": 3,
+          "known_chart_mismatches": [
+            11,
+            12
+          ],
+          "all_direct_pairs": [
+            [
+              2,
+              75
+            ],
+            [
+              17,
+              76
+            ],
+            [
+              19,
+              76
+            ],
+            [
+              20,
+              50
+            ]
+          ],
+          "eligible": false
+        },
+        {
+          "periods": [
+            3,
+            5,
+            7
+          ],
+          "shift": 4,
+          "known_chart_mismatches": [
+            10,
+            11
+          ],
+          "all_direct_pairs": [
+            [
+              13,
+              29
+            ],
+            [
+              23,
+              30
+            ],
+            [
+              55,
+              64
+            ]
+          ],
+          "eligible": false
+        },
+        {
+          "periods": [
+            3,
+            5,
+            7
+          ],
+          "shift": 5,
+          "known_chart_mismatches": [
+            12,
+            12
+          ],
+          "all_direct_pairs": [
+            [
+              20,
+              66
+            ],
+            [
+              36,
+              48
+            ],
+            [
+              51,
+              67
+            ],
+            [
+              75,
+              81
+            ]
+          ],
+          "eligible": false
+        },
+        {
+          "periods": [
+            3,
+            5,
+            7
+          ],
+          "shift": 6,
+          "known_chart_mismatches": [
+            12,
+            12
+          ],
+          "all_direct_pairs": [
+            [
+              17,
+              19
+            ],
+            [
+              19,
+              59
+            ],
+            [
+              20,
+              41
+            ],
+            [
+              70,
+              76
+            ],
+            [
+              75,
+              80
+            ]
+          ],
+          "eligible": false
+        },
+        {
+          "periods": [
+            3,
+            5,
+            7
+          ],
+          "shift": 7,
+          "known_chart_mismatches": [
+            12,
+            12
+          ],
+          "all_direct_pairs": [
+            [
+              13,
+              59
+            ],
+            [
+              16,
+              30
+            ],
+            [
+              36,
+              64
+            ]
+          ],
+          "eligible": false
+        },
+        {
+          "periods": [
+            3,
+            5,
+            7
+          ],
+          "shift": 8,
+          "known_chart_mismatches": [
+            10,
+            11
+          ],
+          "all_direct_pairs": [
+            [
+              2,
+              81
+            ],
+            [
+              36,
+              78
+            ],
+            [
+              50,
+              66
+            ],
+            [
+              51,
+              75
+            ]
+          ],
+          "eligible": false
+        },
+        {
+          "periods": [
+            3,
+            5,
+            7
+          ],
+          "shift": 9,
+          "known_chart_mismatches": [
+            11,
+            12
+          ],
+          "all_direct_pairs": [
+            [
+              19,
+              70
+            ],
+            [
+              19,
+              76
+            ],
+            [
+              20,
+              25
+            ],
+            [
+              29,
+              59
+            ],
+            [
+              67,
+              75
+            ]
+          ],
+          "eligible": false
+        },
+        {
+          "periods": [
+            3,
+            5,
+            7
+          ],
+          "shift": 10,
+          "known_chart_mismatches": [
+            11,
+            11
+          ],
+          "all_direct_pairs": [
+            [
+              7,
+              64
+            ],
+            [
+              13,
+              59
+            ],
+            [
+              30,
+              48
+            ]
+          ],
+          "eligible": false
+        },
+        {
+          "periods": [
+            3,
+            5,
+            7
+          ],
+          "shift": 11,
+          "known_chart_mismatches": [
+            11,
+            12
+          ],
+          "all_direct_pairs": [
+            [
+              2,
+              51
+            ],
+            [
+              23,
+              36
+            ],
+            [
+              41,
+              66
+            ],
+            [
+              80,
+              81
+            ]
+          ],
+          "eligible": false
+        }
+      ]
+    },
+    {
+      "seed": 202612030332,
+      "ciphertext": [
+        [
+          33,
+          0,
+          69,
+          15,
+          11,
+          44,
+          4,
+          59,
+          43,
+          62,
+          52,
+          71,
+          4,
+          3,
+          81,
+          29,
+          82,
+          46,
+          29,
+          48,
+          82,
+          10,
+          0,
+          37,
+          61,
+          72
+        ],
+        [
+          33,
+          1,
+          67,
+          81,
+          33,
+          66,
+          42,
+          59,
+          65,
+          21,
+          39,
+          44,
+          41,
+          1,
+          30,
+          44,
+          51,
+          52,
+          7,
+          43,
+          3,
+          71,
+          50,
+          8,
+          60,
+          18
+        ],
+        [
+          20,
+          74,
+          31,
+          0,
+          48,
+          64,
+          65,
+          68,
+          23,
+          33,
+          23,
+          8,
+          71,
+          63,
+          45,
+          37,
+          74,
+          18,
+          37,
+          46,
+          82,
+          10,
+          68,
+          31,
+          48,
+          23
+        ]
+      ],
+      "occupied_labels": 45,
+      "true": {
+        "periods": [
+          3,
+          5,
+          7
+        ],
+        "shift": 0,
+        "known_chart_mismatches": [
+          0,
+          0
+        ],
+        "all_direct_pairs": [],
+        "known_chart_matches_source": true,
+        "stages": {
+          "training": {
+            "classes": 219,
+            "colliding_labels": [],
+            "rejected": false
+          },
+          "combined": {
+            "classes": 194,
+            "colliding_labels": [],
+            "rejected": false
+          }
+        }
+      },
+      "rivals": [
+        {
+          "periods": [
+            3,
+            7,
+            5
+          ],
+          "shift": 0,
+          "known_chart_mismatches": [
+            12,
+            11
+          ],
+          "all_direct_pairs": [
+            [
+              0,
+              68
+            ],
+            [
+              1,
+              15
+            ],
+            [
+              29,
+              37
+            ],
+            [
+              39,
+              52
+            ],
+            [
+              45,
+              81
+            ]
+          ],
+          "eligible": false
+        },
+        {
+          "periods": [
+            5,
+            3,
+            7
+          ],
+          "shift": 0,
+          "known_chart_mismatches": [
+            12,
+            9
+          ],
+          "all_direct_pairs": [
+            [
+              18,
+              46
+            ]
+          ],
+          "eligible": false
+        },
+        {
+          "periods": [
+            5,
+            7,
+            3
+          ],
+          "shift": 0,
+          "known_chart_mismatches": [
+            12,
+            11
+          ],
+          "all_direct_pairs": [
+            [
+              0,
+              68
+            ],
+            [
+              29,
+              37
+            ],
+            [
+              45,
+              81
+            ]
+          ],
+          "eligible": false
+        },
+        {
+          "periods": [
+            7,
+            3,
+            5
+          ],
+          "shift": 0,
+          "known_chart_mismatches": [
+            11,
+            12
+          ],
+          "all_direct_pairs": [
+            [
+              0,
+              81
+            ],
+            [
+              18,
+              46
+            ],
+            [
+              39,
+              52
+            ]
+          ],
+          "eligible": false
+        },
+        {
+          "periods": [
+            7,
+            5,
+            3
+          ],
+          "shift": 0,
+          "known_chart_mismatches": [
+            12,
+            11
+          ],
+          "all_direct_pairs": [
+            [
+              18,
+              48
+            ]
+          ],
+          "eligible": false
+        },
+        {
+          "periods": [
+            3,
+            5,
+            7
+          ],
+          "shift": 1,
+          "known_chart_mismatches": [
+            12,
+            12
+          ],
+          "all_direct_pairs": [
+            [
+              0,
+              67
+            ],
+            [
+              18,
+              82
+            ],
+            [
+              21,
+              43
+            ]
+          ],
+          "eligible": false
+        },
+        {
+          "periods": [
+            3,
+            5,
+            7
+          ],
+          "shift": 2,
+          "known_chart_mismatches": [
+            12,
+            11
+          ],
+          "all_direct_pairs": [
+            [
+              4,
+              45
+            ],
+            [
+              15,
+              66
+            ],
+            [
+              29,
+              37
+            ],
+            [
+              33,
+              69
+            ]
+          ],
+          "eligible": false
+        },
+        {
+          "periods": [
+            3,
+            5,
+            7
+          ],
+          "shift": 3,
+          "known_chart_mismatches": [
+            12,
+            12
+          ],
+          "all_direct_pairs": [
+            [
+              10,
+              29
+            ],
+            [
+              11,
+              59
+            ],
+            [
+              33,
+              62
+            ],
+            [
+              46,
+              81
+            ],
+            [
+              46,
+              82
+            ]
+          ],
+          "eligible": false
+        },
+        {
+          "periods": [
+            3,
+            5,
+            7
+          ],
+          "shift": 4,
+          "known_chart_mismatches": [
+            12,
+            12
+          ],
+          "all_direct_pairs": [
+            [
+              3,
+              18
+            ],
+            [
+              21,
+              44
+            ],
+            [
+              52,
+              67
+            ]
+          ],
+          "eligible": false
+        },
+        {
+          "periods": [
+            3,
+            5,
+            7
+          ],
+          "shift": 5,
+          "known_chart_mismatches": [
+            11,
+            12
+          ],
+          "all_direct_pairs": [
+            [
+              4,
+              37
+            ],
+            [
+              10,
+              45
+            ],
+            [
+              33,
+              66
+            ],
+            [
+              33,
+              71
+            ]
+          ],
+          "eligible": false
+        },
+        {
+          "periods": [
+            3,
+            5,
+            7
+          ],
+          "shift": 6,
+          "known_chart_mismatches": [
+            10,
+            12
+          ],
+          "all_direct_pairs": [
+            [
+              0,
+              59
+            ],
+            [
+              4,
+              33
+            ],
+            [
+              10,
+              29
+            ],
+            [
+              37,
+              46
+            ],
+            [
+              81,
+              82
+            ]
+          ],
+          "eligible": false
+        },
+        {
+          "periods": [
+            3,
+            5,
+            7
+          ],
+          "shift": 7,
+          "known_chart_mismatches": [
+            11,
+            12
+          ],
+          "all_direct_pairs": [
+            [
+              0,
+              18
+            ],
+            [
+              21,
+              69
+            ],
+            [
+              59,
+              67
+            ]
+          ],
+          "eligible": false
+        },
+        {
+          "periods": [
+            3,
+            5,
+            7
+          ],
+          "shift": 8,
+          "known_chart_mismatches": [
+            12,
+            12
+          ],
+          "all_direct_pairs": [
+            [
+              10,
+              37
+            ],
+            [
+              29,
+              45
+            ],
+            [
+              33,
+              43
+            ],
+            [
+              62,
+              66
+            ]
+          ],
+          "eligible": false
+        },
+        {
+          "periods": [
+            3,
+            5,
+            7
+          ],
+          "shift": 9,
+          "known_chart_mismatches": [
+            12,
+            12
+          ],
+          "all_direct_pairs": [
+            [
+              4,
+              10
+            ],
+            [
+              15,
+              33
+            ],
+            [
+              37,
+              82
+            ],
+            [
+              46,
+              82
+            ],
+            [
+              52,
+              59
+            ]
+          ],
+          "eligible": false
+        },
+        {
+          "periods": [
+            3,
+            5,
+            7
+          ],
+          "shift": 10,
+          "known_chart_mismatches": [
+            12,
+            11
+          ],
+          "all_direct_pairs": [
+            [
+              11,
+              67
+            ],
+            [
+              18,
+              48
+            ],
+            [
+              21,
+              71
+            ]
+          ],
+          "eligible": false
+        },
+        {
+          "periods": [
+            3,
+            5,
+            7
+          ],
+          "shift": 11,
+          "known_chart_mismatches": [
+            12,
+            12
+          ],
+          "all_direct_pairs": [
+            [
+              4,
+              66
+            ],
+            [
+              29,
+              37
+            ],
+            [
+              29,
+              45
+            ],
+            [
+              33,
+              44
+            ]
+          ],
+          "eligible": false
+        }
+      ]
+    },
+    {
+      "seed": 202612030333,
+      "ciphertext": [
+        [
+          68,
+          69,
+          43,
+          44,
+          0,
+          68,
+          20,
+          60,
+          19,
+          57,
+          36,
+          37,
+          32,
+          41,
+          69,
+          61,
+          73,
+          30,
+          46,
+          73,
+          9,
+          8,
+          68,
+          46,
+          44,
+          24
+        ],
+        [
+          68,
+          8,
+          54,
+          59,
+          63,
+          63,
+          82,
+          60,
+          13,
+          75,
+          48,
+          4,
+          76,
+          12,
+          81,
+          45,
+          5,
+          40,
+          1,
+          42,
+          54,
+          38,
+          3,
+          10,
+          72,
+          65
+        ],
+        [
+          64,
+          66,
+          53,
+          49,
+          68,
+          72,
+          76,
+          68,
+          26,
+          29,
+          44,
+          41,
+          45,
+          75,
+          59,
+          66,
+          49,
+          51,
+          34,
+          30,
+          9,
+          8,
+          31,
+          19,
+          71,
+          54
+        ]
+      ],
+      "occupied_labels": 51,
+      "true": {
+        "periods": [
+          3,
+          5,
+          7
+        ],
+        "shift": 0,
+        "known_chart_mismatches": [
+          0,
+          0
+        ],
+        "all_direct_pairs": [],
+        "known_chart_matches_source": true,
+        "stages": {
+          "training": {
+            "classes": 219,
+            "colliding_labels": [],
+            "rejected": false
+          },
+          "combined": {
+            "classes": 194,
+            "colliding_labels": [],
+            "rejected": false
+          }
+        }
+      },
+      "rivals": [
+        {
+          "periods": [
+            3,
+            7,
+            5
+          ],
+          "shift": 0,
+          "known_chart_mismatches": [
+            10,
+            11
+          ],
+          "all_direct_pairs": [
+            [
+              8,
+              44
+            ],
+            [
+              31,
+              68
+            ],
+            [
+              36,
+              48
+            ],
+            [
+              59,
+              69
+            ],
+            [
+              61,
+              66
+            ]
+          ],
+          "eligible": false
+        },
+        {
+          "periods": [
+            5,
+            3,
+            7
+          ],
+          "shift": 0,
+          "known_chart_mismatches": [
+            11,
+            12
+          ],
+          "all_direct_pairs": [
+            [
+              30,
+              51
+            ]
+          ],
+          "eligible": false
+        },
+        {
+          "periods": [
+            5,
+            7,
+            3
+          ],
+          "shift": 0,
+          "known_chart_mismatches": [
+            12,
+            10
+          ],
+          "all_direct_pairs": [
+            [
+              31,
+              68
+            ],
+            [
+              59,
+              69
+            ],
+            [
+              61,
+              66
+            ]
+          ],
+          "eligible": false
+        },
+        {
+          "periods": [
+            7,
+            3,
+            5
+          ],
+          "shift": 0,
+          "known_chart_mismatches": [
+            12,
+            12
+          ],
+          "all_direct_pairs": [
+            [
+              30,
+              51
+            ],
+            [
+              36,
+              48
+            ],
+            [
+              59,
+              69
+            ]
+          ],
+          "eligible": false
+        },
+        {
+          "periods": [
+            7,
+            5,
+            3
+          ],
+          "shift": 0,
+          "known_chart_mismatches": [
+            11,
+            12
+          ],
+          "all_direct_pairs": [
+            [
+              51,
+              73
+            ]
+          ],
+          "eligible": false
+        },
+        {
+          "periods": [
+            3,
+            5,
+            7
+          ],
+          "shift": 1,
+          "known_chart_mismatches": [
+            11,
+            12
+          ],
+          "all_direct_pairs": [
+            [
+              19,
+              75
+            ],
+            [
+              51,
+              73
+            ],
+            [
+              54,
+              69
+            ]
+          ],
+          "eligible": false
+        },
+        {
+          "periods": [
+            3,
+            5,
+            7
+          ],
+          "shift": 2,
+          "known_chart_mismatches": [
+            10,
+            12
+          ],
+          "all_direct_pairs": [
+            [
+              32,
+              59
+            ],
+            [
+              43,
+              63
+            ],
+            [
+              44,
+              63
+            ],
+            [
+              61,
+              66
+            ]
+          ],
+          "eligible": false
+        },
+        {
+          "periods": [
+            3,
+            5,
+            7
+          ],
+          "shift": 3,
+          "known_chart_mismatches": [
+            11,
+            11
+          ],
+          "all_direct_pairs": [
+            [
+              0,
+              60
+            ],
+            [
+              8,
+              46
+            ],
+            [
+              9,
+              30
+            ],
+            [
+              30,
+              69
+            ],
+            [
+              57,
+              68
+            ]
+          ],
+          "eligible": false
+        },
+        {
+          "periods": [
+            3,
+            5,
+            7
+          ],
+          "shift": 4,
+          "known_chart_mismatches": [
+            11,
+            12
+          ],
+          "all_direct_pairs": [
+            [
+              36,
+              54
+            ],
+            [
+              41,
+              51
+            ],
+            [
+              68,
+              75
+            ]
+          ],
+          "eligible": false
+        },
+        {
+          "periods": [
+            3,
+            5,
+            7
+          ],
+          "shift": 5,
+          "known_chart_mismatches": [
+            12,
+            12
+          ],
+          "all_direct_pairs": [
+            [
+              8,
+              59
+            ],
+            [
+              32,
+              66
+            ],
+            [
+              37,
+              63
+            ],
+            [
+              63,
+              68
+            ]
+          ],
+          "eligible": false
+        },
+        {
+          "periods": [
+            3,
+            5,
+            7
+          ],
+          "shift": 6,
+          "known_chart_mismatches": [
+            12,
+            12
+          ],
+          "all_direct_pairs": [
+            [
+              8,
+              61
+            ],
+            [
+              9,
+              69
+            ],
+            [
+              20,
+              68
+            ],
+            [
+              30,
+              46
+            ],
+            [
+              60,
+              69
+            ]
+          ],
+          "eligible": false
+        },
+        {
+          "periods": [
+            3,
+            5,
+            7
+          ],
+          "shift": 7,
+          "known_chart_mismatches": [
+            12,
+            12
+          ],
+          "all_direct_pairs": [
+            [
+              43,
+              75
+            ],
+            [
+              51,
+              68
+            ],
+            [
+              54,
+              60
+            ]
+          ],
+          "eligible": false
+        },
+        {
+          "periods": [
+            3,
+            5,
+            7
+          ],
+          "shift": 8,
+          "known_chart_mismatches": [
+            11,
+            12
+          ],
+          "all_direct_pairs": [
+            [
+              8,
+              66
+            ],
+            [
+              19,
+              63
+            ],
+            [
+              46,
+              59
+            ],
+            [
+              57,
+              63
+            ]
+          ],
+          "eligible": false
+        },
+        {
+          "periods": [
+            3,
+            5,
+            7
+          ],
+          "shift": 9,
+          "known_chart_mismatches": [
+            11,
+            11
+          ],
+          "all_direct_pairs": [
+            [
+              8,
+              32
+            ],
+            [
+              9,
+              30
+            ],
+            [
+              9,
+              46
+            ],
+            [
+              36,
+              60
+            ],
+            [
+              44,
+              68
+            ]
+          ],
+          "eligible": false
+        },
+        {
+          "periods": [
+            3,
+            5,
+            7
+          ],
+          "shift": 10,
+          "known_chart_mismatches": [
+            10,
+            12
+          ],
+          "all_direct_pairs": [
+            [
+              0,
+              54
+            ],
+            [
+              37,
+              75
+            ],
+            [
+              51,
+              73
+            ]
+          ],
+          "eligible": false
+        },
+        {
+          "periods": [
+            3,
+            5,
+            7
+          ],
+          "shift": 11,
+          "known_chart_mismatches": [
+            11,
+            12
+          ],
+          "all_direct_pairs": [
+            [
+              20,
+              63
+            ],
+            [
+              46,
+              66
+            ],
+            [
+              59,
+              61
+            ],
+            [
+              63,
+              68
+            ]
+          ],
+          "eligible": false
+        }
+      ]
+    },
+    {
+      "seed": 202612030334,
+      "ciphertext": [
+        [
+          77,
+          10,
+          21,
+          66,
+          60,
+          49,
+          49,
+          54,
+          5,
+          71,
+          36,
+          29,
+          71,
+          50,
+          58,
+          53,
+          76,
+          23,
+          31,
+          44,
+          56,
+          47,
+          11,
+          51,
+          27,
+          71
+        ],
+        [
+          77,
+          70,
+          53,
+          68,
+          13,
+          13,
+          30,
+          54,
+          55,
+          12,
+          62,
+          54,
+          56,
+          4,
+          1,
+          25,
+          58,
+          4,
+          0,
+          56,
+          63,
+          32,
+          45,
+          52,
+          4,
+          57
+        ],
+        [
+          40,
+          46,
+          1,
+          54,
+          3,
+          73,
+          19,
+          69,
+          11,
+          65,
+          74,
+          25,
+          41,
+          18,
+          35,
+          27,
+          30,
+          7,
+          34,
+          23,
+          56,
+          47,
+          9,
+          17,
+          49,
+          13
+        ]
+      ],
+      "occupied_labels": 54,
+      "true": {
+        "periods": [
+          3,
+          5,
+          7
+        ],
+        "shift": 0,
+        "known_chart_mismatches": [
+          0,
+          0
+        ],
+        "all_direct_pairs": [],
+        "known_chart_matches_source": true,
+        "stages": {
+          "training": {
+            "classes": 221,
+            "colliding_labels": [],
+            "rejected": false
+          },
+          "combined": {
+            "classes": 194,
+            "colliding_labels": [],
+            "rejected": false
+          }
+        }
+      },
+      "rivals": [
+        {
+          "periods": [
+            3,
+            7,
+            5
+          ],
+          "shift": 0,
+          "known_chart_mismatches": [
+            11,
+            12
+          ],
+          "all_direct_pairs": [
+            [
+              9,
+              11
+            ],
+            [
+              27,
+              53
+            ],
+            [
+              35,
+              58
+            ],
+            [
+              36,
+              62
+            ],
+            [
+              66,
+              70
+            ]
+          ],
+          "eligible": false
+        },
+        {
+          "periods": [
+            5,
+            3,
+            7
+          ],
+          "shift": 0,
+          "known_chart_mismatches": [
+            11,
+            12
+          ],
+          "all_direct_pairs": [
+            [
+              7,
+              23
+            ]
+          ],
+          "eligible": false
+        },
+        {
+          "periods": [
+            5,
+            7,
+            3
+          ],
+          "shift": 0,
+          "known_chart_mismatches": [
+            11,
+            12
+          ],
+          "all_direct_pairs": [
+            [
+              9,
+              11
+            ],
+            [
+              27,
+              53
+            ],
+            [
+              35,
+              58
+            ]
+          ],
+          "eligible": false
+        },
+        {
+          "periods": [
+            7,
+            3,
+            5
+          ],
+          "shift": 0,
+          "known_chart_mismatches": [
+            12,
+            12
+          ],
+          "all_direct_pairs": [
+            [
+              7,
+              23
+            ],
+            [
+              10,
+              68
+            ],
+            [
+              36,
+              62
+            ]
+          ],
+          "eligible": false
+        },
+        {
+          "periods": [
+            7,
+            5,
+            3
+          ],
+          "shift": 0,
+          "known_chart_mismatches": [
+            12,
+            11
+          ],
+          "all_direct_pairs": [
+            [
+              7,
+              44
+            ]
+          ],
+          "eligible": false
+        },
+        {
+          "periods": [
+            3,
+            5,
+            7
+          ],
+          "shift": 1,
+          "known_chart_mismatches": [
+            11,
+            11
+          ],
+          "all_direct_pairs": [
+            [
+              5,
+              12
+            ],
+            [
+              7,
+              76
+            ],
+            [
+              10,
+              53
+            ]
+          ],
+          "eligible": false
+        },
+        {
+          "periods": [
+            3,
+            5,
+            7
+          ],
+          "shift": 2,
+          "known_chart_mismatches": [
+            12,
+            12
+          ],
+          "all_direct_pairs": [
+            [
+              13,
+              21
+            ],
+            [
+              13,
+              66
+            ],
+            [
+              27,
+              53
+            ],
+            [
+              35,
+              71
+            ]
+          ],
+          "eligible": false
+        },
+        {
+          "periods": [
+            3,
+            5,
+            7
+          ],
+          "shift": 3,
+          "known_chart_mismatches": [
+            12,
+            12
+          ],
+          "all_direct_pairs": [
+            [
+              23,
+              56
+            ],
+            [
+              23,
+              58
+            ],
+            [
+              31,
+              47
+            ],
+            [
+              54,
+              60
+            ],
+            [
+              71,
+              77
+            ]
+          ],
+          "eligible": false
+        },
+        {
+          "periods": [
+            3,
+            5,
+            7
+          ],
+          "shift": 4,
+          "known_chart_mismatches": [
+            11,
+            12
+          ],
+          "all_direct_pairs": [
+            [
+              7,
+              50
+            ],
+            [
+              12,
+              49
+            ],
+            [
+              36,
+              53
+            ]
+          ],
+          "eligible": false
+        },
+        {
+          "periods": [
+            3,
+            5,
+            7
+          ],
+          "shift": 5,
+          "known_chart_mismatches": [
+            12,
+            12
+          ],
+          "all_direct_pairs": [
+            [
+              13,
+              29
+            ],
+            [
+              13,
+              77
+            ],
+            [
+              27,
+              71
+            ],
+            [
+              35,
+              47
+            ]
+          ],
+          "eligible": false
+        },
+        {
+          "periods": [
+            3,
+            5,
+            7
+          ],
+          "shift": 6,
+          "known_chart_mismatches": [
+            12,
+            12
+          ],
+          "all_direct_pairs": [
+            [
+              10,
+              54
+            ],
+            [
+              23,
+              51
+            ],
+            [
+              47,
+              53
+            ],
+            [
+              49,
+              77
+            ],
+            [
+              56,
+              58
+            ]
+          ],
+          "eligible": false
+        },
+        {
+          "periods": [
+            3,
+            5,
+            7
+          ],
+          "shift": 7,
+          "known_chart_mismatches": [
+            12,
+            12
+          ],
+          "all_direct_pairs": [
+            [
+              7,
+              11
+            ],
+            [
+              12,
+              21
+            ],
+            [
+              53,
+              54
+            ]
+          ],
+          "eligible": false
+        },
+        {
+          "periods": [
+            3,
+            5,
+            7
+          ],
+          "shift": 8,
+          "known_chart_mismatches": [
+            11,
+            12
+          ],
+          "all_direct_pairs": [
+            [
+              5,
+              13
+            ],
+            [
+              13,
+              71
+            ],
+            [
+              27,
+              47
+            ],
+            [
+              31,
+              35
+            ]
+          ],
+          "eligible": false
+        },
+        {
+          "periods": [
+            3,
+            5,
+            7
+          ],
+          "shift": 9,
+          "known_chart_mismatches": [
+            12,
+            12
+          ],
+          "all_direct_pairs": [
+            [
+              23,
+              56
+            ],
+            [
+              36,
+              54
+            ],
+            [
+              47,
+              71
+            ],
+            [
+              51,
+              56
+            ],
+            [
+              66,
+              77
+            ]
+          ],
+          "eligible": false
+        },
+        {
+          "periods": [
+            3,
+            5,
+            7
+          ],
+          "shift": 10,
+          "known_chart_mismatches": [
+            12,
+            12
+          ],
+          "all_direct_pairs": [
+            [
+              7,
+              44
+            ],
+            [
+              12,
+              29
+            ],
+            [
+              53,
+              60
+            ]
+          ],
+          "eligible": false
+        },
+        {
+          "periods": [
+            3,
+            5,
+            7
+          ],
+          "shift": 11,
+          "known_chart_mismatches": [
+            11,
+            11
+          ],
+          "all_direct_pairs": [
+            [
+              13,
+              49
+            ],
+            [
+              27,
+              31
+            ],
+            [
+              35,
+              53
+            ]
+          ],
+          "eligible": false
+        }
+      ]
+    },
+    {
+      "seed": 202612030335,
+      "ciphertext": [
+        [
+          21,
+          76,
+          44,
+          3,
+          52,
+          38,
+          17,
+          24,
+          61,
+          56,
+          29,
+          28,
+          13,
+          45,
+          6,
+          36,
+          60,
+          31,
+          75,
+          19,
+          29,
+          51,
+          59,
+          50,
+          47,
+          27
+        ],
+        [
+          21,
+          0,
+          3,
+          53,
+          46,
+          68,
+          72,
+          24,
+          20,
+          25,
+          16,
+          82,
+          57,
+          29,
+          20,
+          71,
+          1,
+          21,
+          12,
+          40,
+          47,
+          4,
+          48,
+          1,
+          9,
+          74
+        ],
+        [
+          32,
+          43,
+          10,
+          76,
+          40,
+          5,
+          26,
+          7,
+          14,
+          59,
+          47,
+          37,
+          28,
+          55,
+          46,
+          51,
+          56,
+          30,
+          62,
+          31,
+          29,
+          51,
+          34,
+          31,
+          10,
+          49
+        ]
+      ],
+      "occupied_labels": 56,
+      "true": {
+        "periods": [
+          3,
+          5,
+          7
+        ],
+        "shift": 0,
+        "known_chart_mismatches": [
+          0,
+          0
+        ],
+        "all_direct_pairs": [],
+        "known_chart_matches_source": true,
+        "stages": {
+          "training": {
+            "classes": 219,
+            "colliding_labels": [],
+            "rejected": false
+          },
+          "combined": {
+            "classes": 192,
+            "colliding_labels": [],
+            "rejected": false
+          }
+        }
+      },
+      "rivals": [
+        {
+          "periods": [
+            3,
+            7,
+            5
+          ],
+          "shift": 0,
+          "known_chart_mismatches": [
+            12,
+            12
+          ],
+          "all_direct_pairs": [
+            [
+              0,
+              3
+            ],
+            [
+              6,
+              46
+            ],
+            [
+              16,
+              29
+            ],
+            [
+              34,
+              59
+            ],
+            [
+              36,
+              51
+            ]
+          ],
+          "eligible": false
+        },
+        {
+          "periods": [
+            5,
+            3,
+            7
+          ],
+          "shift": 0,
+          "known_chart_mismatches": [
+            12,
+            10
+          ],
+          "all_direct_pairs": [
+            [
+              30,
+              31
+            ]
+          ],
+          "eligible": false
+        },
+        {
+          "periods": [
+            5,
+            7,
+            3
+          ],
+          "shift": 0,
+          "known_chart_mismatches": [
+            11,
+            12
+          ],
+          "all_direct_pairs": [
+            [
+              6,
+              46
+            ],
+            [
+              34,
+              59
+            ],
+            [
+              36,
+              51
+            ]
+          ],
+          "eligible": false
+        },
+        {
+          "periods": [
+            7,
+            3,
+            5
+          ],
+          "shift": 0,
+          "known_chart_mismatches": [
+            12,
+            12
+          ],
+          "all_direct_pairs": [
+            [
+              16,
+              29
+            ],
+            [
+              30,
+              31
+            ],
+            [
+              53,
+              76
+            ]
+          ],
+          "eligible": false
+        },
+        {
+          "periods": [
+            7,
+            5,
+            3
+          ],
+          "shift": 0,
+          "known_chart_mismatches": [
+            12,
+            12
+          ],
+          "all_direct_pairs": [
+            [
+              19,
+              30
+            ]
+          ],
+          "eligible": false
+        },
+        {
+          "periods": [
+            3,
+            5,
+            7
+          ],
+          "shift": 1,
+          "known_chart_mismatches": [
+            12,
+            12
+          ],
+          "all_direct_pairs": [
+            [
+              3,
+              76
+            ],
+            [
+              25,
+              61
+            ],
+            [
+              30,
+              60
+            ]
+          ],
+          "eligible": false
+        },
+        {
+          "periods": [
+            3,
+            5,
+            7
+          ],
+          "shift": 2,
+          "known_chart_mismatches": [
+            12,
+            11
+          ],
+          "all_direct_pairs": [
+            [
+              3,
+              68
+            ],
+            [
+              13,
+              46
+            ],
+            [
+              36,
+              51
+            ],
+            [
+              44,
+              46
+            ]
+          ],
+          "eligible": false
+        },
+        {
+          "periods": [
+            3,
+            5,
+            7
+          ],
+          "shift": 3,
+          "known_chart_mismatches": [
+            12,
+            12
+          ],
+          "all_direct_pairs": [
+            [
+              6,
+              31
+            ],
+            [
+              21,
+              56
+            ],
+            [
+              24,
+              52
+            ],
+            [
+              29,
+              31
+            ],
+            [
+              51,
+              75
+            ]
+          ],
+          "eligible": false
+        },
+        {
+          "periods": [
+            3,
+            5,
+            7
+          ],
+          "shift": 4,
+          "known_chart_mismatches": [
+            12,
+            12
+          ],
+          "all_direct_pairs": [
+            [
+              3,
+              29
+            ],
+            [
+              25,
+              38
+            ],
+            [
+              30,
+              45
+            ]
+          ],
+          "eligible": false
+        },
+        {
+          "periods": [
+            3,
+            5,
+            7
+          ],
+          "shift": 5,
+          "known_chart_mismatches": [
+            12,
+            12
+          ],
+          "all_direct_pairs": [
+            [
+              13,
+              51
+            ],
+            [
+              21,
+              68
+            ],
+            [
+              28,
+              46
+            ],
+            [
+              46,
+              51
+            ]
+          ],
+          "eligible": false
+        },
+        {
+          "periods": [
+            3,
+            5,
+            7
+          ],
+          "shift": 6,
+          "known_chart_mismatches": [
+            12,
+            12
+          ],
+          "all_direct_pairs": [
+            [
+              6,
+              29
+            ],
+            [
+              17,
+              21
+            ],
+            [
+              24,
+              76
+            ],
+            [
+              31,
+              50
+            ],
+            [
+              36,
+              51
+            ]
+          ],
+          "eligible": false
+        },
+        {
+          "periods": [
+            3,
+            5,
+            7
+          ],
+          "shift": 7,
+          "known_chart_mismatches": [
+            12,
+            12
+          ],
+          "all_direct_pairs": [
+            [
+              3,
+              24
+            ],
+            [
+              25,
+              44
+            ],
+            [
+              30,
+              59
+            ]
+          ],
+          "eligible": false
+        },
+        {
+          "periods": [
+            3,
+            5,
+            7
+          ],
+          "shift": 8,
+          "known_chart_mismatches": [
+            12,
+            12
+          ],
+          "all_direct_pairs": [
+            [
+              46,
+              61
+            ],
+            [
+              46,
+              75
+            ],
+            [
+              56,
+              68
+            ]
+          ],
+          "eligible": false
+        },
+        {
+          "periods": [
+            3,
+            5,
+            7
+          ],
+          "shift": 9,
+          "known_chart_mismatches": [
+            12,
+            12
+          ],
+          "all_direct_pairs": [
+            [
+              3,
+              21
+            ],
+            [
+              13,
+              51
+            ],
+            [
+              24,
+              29
+            ],
+            [
+              29,
+              31
+            ],
+            [
+              29,
+              50
+            ]
+          ],
+          "eligible": false
+        },
+        {
+          "periods": [
+            3,
+            5,
+            7
+          ],
+          "shift": 10,
+          "known_chart_mismatches": [
+            12,
+            11
+          ],
+          "all_direct_pairs": [
+            [
+              3,
+              52
+            ],
+            [
+              19,
+              30
+            ],
+            [
+              25,
+              28
+            ]
+          ],
+          "eligible": false
+        },
+        {
+          "periods": [
+            3,
+            5,
+            7
+          ],
+          "shift": 11,
+          "known_chart_mismatches": [
+            12,
+            12
+          ],
+          "all_direct_pairs": [
+            [
+              17,
+              68
+            ],
+            [
+              36,
+              46
+            ],
+            [
+              38,
+              46
+            ],
+            [
+              51,
+              75
+            ]
+          ],
+          "eligible": false
+        }
+      ]
+    },
+    {
+      "seed": 202612030336,
+      "ciphertext": [
+        [
+          14,
+          25,
+          44,
+          70,
+          36,
+          5,
+          23,
+          26,
+          60,
+          81,
+          15,
+          57,
+          81,
+          0,
+          60,
+          41,
+          8,
+          47,
+          37,
+          34,
+          67,
+          23,
+          73,
+          60,
+          80,
+          41
+        ],
+        [
+          14,
+          70,
+          17,
+          28,
+          9,
+          66,
+          68,
+          26,
+          49,
+          73,
+          6,
+          14,
+          1,
+          57,
+          82,
+          40,
+          72,
+          45,
+          17,
+          56,
+          77,
+          33,
+          33,
+          39,
+          17,
+          66
+        ],
+        [
+          69,
+          66,
+          25,
+          13,
+          21,
+          56,
+          82,
+          5,
+          27,
+          77,
+          64,
+          59,
+          54,
+          47,
+          81,
+          38,
+          57,
+          55,
+          18,
+          47,
+          67,
+          23,
+          13,
+          58,
+          32,
+          58
+        ]
+      ],
+      "occupied_labels": 49,
+      "true": {
+        "periods": [
+          3,
+          5,
+          7
+        ],
+        "shift": 0,
+        "known_chart_mismatches": [
+          0,
+          0
+        ],
+        "all_direct_pairs": [],
+        "known_chart_matches_source": true,
+        "stages": {
+          "training": {
+            "classes": 223,
+            "colliding_labels": [],
+            "rejected": false
+          },
+          "combined": {
+            "classes": 197,
+            "colliding_labels": [],
+            "rejected": false
+          }
+        }
+      },
+      "rivals": [
+        {
+          "periods": [
+            3,
+            7,
+            5
+          ],
+          "shift": 0,
+          "known_chart_mismatches": [
+            12,
+            12
+          ],
+          "all_direct_pairs": [
+            [
+              6,
+              15
+            ],
+            [
+              13,
+              73
+            ],
+            [
+              38,
+              41
+            ],
+            [
+              60,
+              81
+            ]
+          ],
+          "eligible": false
+        },
+        {
+          "periods": [
+            5,
+            3,
+            7
+          ],
+          "shift": 0,
+          "known_chart_mismatches": [
+            11,
+            12
+          ],
+          "all_direct_pairs": [
+            [
+              47,
+              55
+            ]
+          ],
+          "eligible": false
+        },
+        {
+          "periods": [
+            5,
+            7,
+            3
+          ],
+          "shift": 0,
+          "known_chart_mismatches": [
+            12,
+            12
+          ],
+          "all_direct_pairs": [
+            [
+              13,
+              73
+            ],
+            [
+              38,
+              41
+            ],
+            [
+              60,
+              81
+            ]
+          ],
+          "eligible": false
+        },
+        {
+          "periods": [
+            7,
+            3,
+            5
+          ],
+          "shift": 0,
+          "known_chart_mismatches": [
+            12,
+            12
+          ],
+          "all_direct_pairs": [
+            [
+              6,
+              15
+            ],
+            [
+              25,
+              28
+            ],
+            [
+              47,
+              55
+            ]
+          ],
+          "eligible": false
+        },
+        {
+          "periods": [
+            7,
+            5,
+            3
+          ],
+          "shift": 0,
+          "known_chart_mismatches": [
+            12,
+            12
+          ],
+          "all_direct_pairs": [
+            [
+              34,
+              55
+            ]
+          ],
+          "eligible": false
+        },
+        {
+          "periods": [
+            3,
+            5,
+            7
+          ],
+          "shift": 1,
+          "known_chart_mismatches": [
+            12,
+            12
+          ],
+          "all_direct_pairs": [
+            [
+              8,
+              55
+            ],
+            [
+              17,
+              25
+            ],
+            [
+              60,
+              73
+            ]
+          ],
+          "eligible": false
+        },
+        {
+          "periods": [
+            3,
+            5,
+            7
+          ],
+          "shift": 2,
+          "known_chart_mismatches": [
+            10,
+            11
+          ],
+          "all_direct_pairs": [
+            [
+              9,
+              44
+            ],
+            [
+              38,
+              41
+            ],
+            [
+              66,
+              70
+            ]
+          ],
+          "eligible": false
+        },
+        {
+          "periods": [
+            3,
+            5,
+            7
+          ],
+          "shift": 3,
+          "known_chart_mismatches": [
+            12,
+            11
+          ],
+          "all_direct_pairs": [
+            [
+              14,
+              81
+            ],
+            [
+              23,
+              37
+            ],
+            [
+              26,
+              36
+            ],
+            [
+              47,
+              60
+            ],
+            [
+              47,
+              67
+            ]
+          ],
+          "eligible": false
+        },
+        {
+          "periods": [
+            3,
+            5,
+            7
+          ],
+          "shift": 4,
+          "known_chart_mismatches": [
+            11,
+            11
+          ],
+          "all_direct_pairs": [
+            [
+              0,
+              55
+            ],
+            [
+              5,
+              73
+            ],
+            [
+              15,
+              17
+            ]
+          ],
+          "eligible": false
+        },
+        {
+          "periods": [
+            3,
+            5,
+            7
+          ],
+          "shift": 5,
+          "known_chart_mismatches": [
+            11,
+            11
+          ],
+          "all_direct_pairs": [
+            [
+              9,
+              57
+            ],
+            [
+              14,
+              66
+            ],
+            [
+              23,
+              81
+            ],
+            [
+              38,
+              81
+            ]
+          ],
+          "eligible": false
+        },
+        {
+          "periods": [
+            3,
+            5,
+            7
+          ],
+          "shift": 6,
+          "known_chart_mismatches": [
+            12,
+            12
+          ],
+          "all_direct_pairs": [
+            [
+              14,
+              23
+            ],
+            [
+              23,
+              41
+            ],
+            [
+              25,
+              26
+            ],
+            [
+              47,
+              60
+            ],
+            [
+              60,
+              67
+            ]
+          ],
+          "eligible": false
+        },
+        {
+          "periods": [
+            3,
+            5,
+            7
+          ],
+          "shift": 7,
+          "known_chart_mismatches": [
+            11,
+            11
+          ],
+          "all_direct_pairs": [
+            [
+              17,
+              26
+            ],
+            [
+              44,
+              73
+            ],
+            [
+              55,
+              73
+            ]
+          ],
+          "eligible": false
+        },
+        {
+          "periods": [
+            3,
+            5,
+            7
+          ],
+          "shift": 8,
+          "known_chart_mismatches": [
+            11,
+            11
+          ],
+          "all_direct_pairs": [
+            [
+              9,
+              60
+            ],
+            [
+              23,
+              38
+            ],
+            [
+              37,
+              81
+            ],
+            [
+              66,
+              81
+            ]
+          ],
+          "eligible": false
+        },
+        {
+          "periods": [
+            3,
+            5,
+            7
+          ],
+          "shift": 9,
+          "known_chart_mismatches": [
+            12,
+            11
+          ],
+          "all_direct_pairs": [
+            [
+              14,
+              70
+            ],
+            [
+              15,
+              26
+            ],
+            [
+              23,
+              81
+            ],
+            [
+              47,
+              67
+            ],
+            [
+              60,
+              67
+            ]
+          ],
+          "eligible": false
+        },
+        {
+          "periods": [
+            3,
+            5,
+            7
+          ],
+          "shift": 10,
+          "known_chart_mismatches": [
+            10,
+            11
+          ],
+          "all_direct_pairs": [
+            [
+              17,
+              36
+            ],
+            [
+              34,
+              55
+            ],
+            [
+              57,
+              73
+            ]
+          ],
+          "eligible": false
+        },
+        {
+          "periods": [
+            3,
+            5,
+            7
+          ],
+          "shift": 11,
+          "known_chart_mismatches": [
+            12,
+            12
+          ],
+          "all_direct_pairs": [
+            [
+              5,
+              9
+            ],
+            [
+              23,
+              66
+            ],
+            [
+              37,
+              38
+            ],
+            [
+              41,
+              81
+            ]
+          ],
+          "eligible": false
+        }
+      ]
+    },
+    {
+      "seed": 202612030337,
+      "ciphertext": [
+        [
+          47,
+          24,
+          26,
+          26,
+          0,
+          27,
+          27,
+          8,
+          15,
+          17,
+          35,
+          41,
+          45,
+          79,
+          47,
+          28,
+          1,
+          25,
+          81,
+          82,
+          44,
+          72,
+          39,
+          63,
+          12,
+          10
+        ],
+        [
+          47,
+          30,
+          54,
+          25,
+          11,
+          11,
+          43,
+          8,
+          17,
+          47,
+          13,
+          8,
+          74,
+          60,
+          56,
+          28,
+          57,
+          52,
+          14,
+          25,
+          56,
+          9,
+          78,
+          67,
+          14,
+          76
+        ],
+        [
+          49,
+          38,
+          51,
+          5,
+          21,
+          64,
+          64,
+          24,
+          70,
+          43,
+          76,
+          73,
+          82,
+          71,
+          18,
+          61,
+          32,
+          59,
+          35,
+          25,
+          44,
+          72,
+          50,
+          45,
+          31,
+          54
+        ]
+      ],
+      "occupied_labels": 53,
+      "true": {
+        "periods": [
+          3,
+          5,
+          7
+        ],
+        "shift": 0,
+        "known_chart_mismatches": [
+          0,
+          0
+        ],
+        "all_direct_pairs": [],
+        "known_chart_matches_source": true,
+        "stages": {
+          "training": {
+            "classes": 222,
+            "colliding_labels": [],
+            "rejected": false
+          },
+          "combined": {
+            "classes": 195,
+            "colliding_labels": [],
+            "rejected": false
+          }
+        }
+      },
+      "rivals": [
+        {
+          "periods": [
+            3,
+            7,
+            5
+          ],
+          "shift": 0,
+          "known_chart_mismatches": [
+            12,
+            12
+          ],
+          "all_direct_pairs": [
+            [
+              13,
+              35
+            ],
+            [
+              18,
+              47
+            ],
+            [
+              26,
+              30
+            ],
+            [
+              28,
+              61
+            ],
+            [
+              39,
+              50
+            ]
+          ],
+          "eligible": false
+        },
+        {
+          "periods": [
+            5,
+            3,
+            7
+          ],
+          "shift": 0,
+          "known_chart_mismatches": [
+            12,
+            12
+          ],
+          "all_direct_pairs": [
+            [
+              25,
+              59
+            ]
+          ],
+          "eligible": false
+        },
+        {
+          "periods": [
+            5,
+            7,
+            3
+          ],
+          "shift": 0,
+          "known_chart_mismatches": [
+            10,
+            12
+          ],
+          "all_direct_pairs": [
+            [
+              18,
+              47
+            ],
+            [
+              28,
+              61
+            ],
+            [
+              39,
+              50
+            ]
+          ],
+          "eligible": false
+        },
+        {
+          "periods": [
+            7,
+            3,
+            5
+          ],
+          "shift": 0,
+          "known_chart_mismatches": [
+            12,
+            12
+          ],
+          "all_direct_pairs": [
+            [
+              13,
+              35
+            ],
+            [
+              24,
+              25
+            ],
+            [
+              25,
+              59
+            ]
+          ],
+          "eligible": false
+        },
+        {
+          "periods": [
+            7,
+            5,
+            3
+          ],
+          "shift": 0,
+          "known_chart_mismatches": [
+            12,
+            12
+          ],
+          "all_direct_pairs": [
+            [
+              59,
+              82
+            ]
+          ],
+          "eligible": false
+        },
+        {
+          "periods": [
+            3,
+            5,
+            7
+          ],
+          "shift": 1,
+          "known_chart_mismatches": [
+            11,
+            12
+          ],
+          "all_direct_pairs": [
+            [
+              1,
+              59
+            ],
+            [
+              15,
+              47
+            ],
+            [
+              24,
+              54
+            ]
+          ],
+          "eligible": false
+        },
+        {
+          "periods": [
+            3,
+            5,
+            7
+          ],
+          "shift": 2,
+          "known_chart_mismatches": [
+            12,
+            12
+          ],
+          "all_direct_pairs": [
+            [
+              11,
+              26
+            ],
+            [
+              18,
+              45
+            ],
+            [
+              28,
+              61
+            ]
+          ],
+          "eligible": false
+        },
+        {
+          "periods": [
+            3,
+            5,
+            7
+          ],
+          "shift": 3,
+          "known_chart_mismatches": [
+            11,
+            11
+          ],
+          "all_direct_pairs": [
+            [
+              0,
+              8
+            ],
+            [
+              17,
+              47
+            ],
+            [
+              25,
+              44
+            ],
+            [
+              25,
+              47
+            ],
+            [
+              72,
+              81
+            ]
+          ],
+          "eligible": false
+        },
+        {
+          "periods": [
+            3,
+            5,
+            7
+          ],
+          "shift": 4,
+          "known_chart_mismatches": [
+            12,
+            12
+          ],
+          "all_direct_pairs": [
+            [
+              27,
+              47
+            ],
+            [
+              35,
+              54
+            ],
+            [
+              59,
+              79
+            ]
+          ],
+          "eligible": false
+        },
+        {
+          "periods": [
+            3,
+            5,
+            7
+          ],
+          "shift": 5,
+          "known_chart_mismatches": [
+            12,
+            11
+          ],
+          "all_direct_pairs": [
+            [
+              11,
+              41
+            ],
+            [
+              11,
+              47
+            ],
+            [
+              18,
+              72
+            ],
+            [
+              45,
+              61
+            ]
+          ],
+          "eligible": false
+        },
+        {
+          "periods": [
+            3,
+            5,
+            7
+          ],
+          "shift": 6,
+          "known_chart_mismatches": [
+            12,
+            12
+          ],
+          "all_direct_pairs": [
+            [
+              8,
+              24
+            ],
+            [
+              25,
+              63
+            ],
+            [
+              27,
+              47
+            ],
+            [
+              28,
+              72
+            ],
+            [
+              44,
+              47
+            ]
+          ],
+          "eligible": false
+        },
+        {
+          "periods": [
+            3,
+            5,
+            7
+          ],
+          "shift": 7,
+          "known_chart_mismatches": [
+            12,
+            11
+          ],
+          "all_direct_pairs": [
+            [
+              8,
+              54
+            ],
+            [
+              26,
+              47
+            ],
+            [
+              39,
+              59
+            ]
+          ],
+          "eligible": false
+        },
+        {
+          "periods": [
+            3,
+            5,
+            7
+          ],
+          "shift": 8,
+          "known_chart_mismatches": [
+            12,
+            12
+          ],
+          "all_direct_pairs": [
+            [
+              11,
+              15
+            ],
+            [
+              11,
+              17
+            ],
+            [
+              18,
+              81
+            ],
+            [
+              61,
+              72
+            ]
+          ],
+          "eligible": false
+        },
+        {
+          "periods": [
+            3,
+            5,
+            7
+          ],
+          "shift": 9,
+          "known_chart_mismatches": [
+            11,
+            11
+          ],
+          "all_direct_pairs": [
+            [
+              8,
+              35
+            ],
+            [
+              25,
+              44
+            ],
+            [
+              26,
+              47
+            ],
+            [
+              44,
+              63
+            ],
+            [
+              45,
+              72
+            ]
+          ],
+          "eligible": false
+        },
+        {
+          "periods": [
+            3,
+            5,
+            7
+          ],
+          "shift": 10,
+          "known_chart_mismatches": [
+            12,
+            12
+          ],
+          "all_direct_pairs": [
+            [
+              0,
+              54
+            ],
+            [
+              41,
+              47
+            ],
+            [
+              59,
+              82
+            ]
+          ],
+          "eligible": false
+        },
+        {
+          "periods": [
+            3,
+            5,
+            7
+          ],
+          "shift": 11,
+          "known_chart_mismatches": [
+            11,
+            12
+          ],
+          "all_direct_pairs": [
+            [
+              11,
+              27
+            ],
+            [
+              18,
+              28
+            ],
+            [
+              61,
+              81
+            ]
+          ],
+          "eligible": false
+        }
+      ]
+    }
+  ],
+  "runtime_seconds": 0.058778874999999994
+}
