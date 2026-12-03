@@ -1,0 +1,55 @@
+"""Fresh, authored supplied-setting inputs for W156."""
+
+
+LENGTHS = (98, 102, 117, 101, 136, 123, 118, 119, 113)
+FRAMES = (0, 98, 11, 72, 81, 6, 43, 107, 22)
+SOURCES = (
+    "AFTER THE FERRY LEFT, THE HARBOR MASTER WALKED TO THE END OF THE PIER AND "
+    "CHECKED THE LAMPS. THE WIND HAD TURNED DURING THE NIGHT. BY SUNRISE THE "
+    "SMALL BOATS WOULD HAVE A CLEAR PASSAGE TO THE BAY.",
+    "KUN VIIMEINEN LAUTTA LÄHTI, SATAMAMESTARI KÄVELI LAITURIN PÄÄHÄN JA "
+    "TARKISTI LAMPUT. TUULI OLI KÄÄNTYNYT YÖLLÄ. AAMULLA PIENET VENEET "
+    "PÄÄSISIVÄT ESTEETTÄ LAHDELLE.",
+    "THE OLD CLOCK STOPPED JUST BEFORE THE BELL. MIRA TOOK DOWN THE CASE, "
+    "FOUND A LOOSE SPRING AND PUT IT BACK IN PLACE. THE NEXT HOUR RANG "
+    "CLEARLY ENOUGH TO HEAR FROM THE SQUARE.",
+    "VANHA KELLO PYSÄHTYI JUURI ENNEN LYÖNTIÄ. MIRA AVASI KOTELON, LÖYSI "
+    "IRRONNEEN JOUSEN JA PANI SEN PAIKALLEEN. SEURAAVA TASATUNTI KUULUI "
+    "KIRKKAASTI TORILLE ASTI.",
+    "THE PAPER MAP SHOWED TWO TRACKS THROUGH THE WOOD. THE NORTHERN ONE "
+    "REACHED THE MILL, BUT THE OTHER ENDED AT A SMALL FIELD. WE MARKED "
+    "THE FORK IN PENCIL BEFORE TURNING BACK.",
+    "PAPERIKARTTAAN OLI MERKITTY KAKSI REITTIÄ METSÄN LÄPI. POHJOINEN POLKU "
+    "JOHTI MYLLYLLE, MUTTA TOINEN PÄÄTTYI PIENELLE PELLOLLE. MERKITSIMME "
+    "HAARAN LYIJYKYNÄLLÄ ENNEN PALUUTA.",
+    "THE GARDENER SET THE SEED BOXES UNDER THE WINDOW. SHE MEASURED THE "
+    "SOIL, WATERED TWO OF THE TRAYS AND LEFT THE THIRD DRY. EACH BOX "
+    "CARRIED A LABEL WITH THE DAY OF SOWING.",
+    "PUUTARHURI ASETTI SIEMENLAATIKOT IKKUNAN ALLE. HÄN MITTASI MULLAN, "
+    "KASTELI KAKSI ALUSTAA JA JÄTTI KOLMANNEN KUIVAKSI. JOKAISEEN "
+    "LAATIKKOON OLI MERKITTY KYLVÖPÄIVÄ.",
+    "RAIN MADE THE FOOTPATH SLIPPERY. WE WAITED UNDER THE BRIDGE UNTIL "
+    "THE CLOUD PASSED, THEN FOLLOWED THE STONE WALL HOME. THERE WERE "
+    "NO FRESH TRACKS OUTSIDE THE GATE.",
+)
+
+
+def build(names, packet):
+    starts = ("THE ARCHIVE OPENS AT SIX", "ARKISTO AVATAAN KELLO 6.")
+    assert all(len(opening) == 24 for opening in starts)
+    texts = {
+        name: list(SOURCES[(packet + index) % len(SOURCES)][:size])
+        for index, (name, size) in enumerate(zip(names, LENGTHS))
+    }
+    for name in names[:2]:
+        texts[name][:24] = starts[packet % 2]
+    copies = (
+        ("same-27", "east1", 28, "east2", 34, 27),
+        ("opposite-28", "west1", 29, "west2", 38, 28),
+        ("opposite-33", "east3", 50, "east4", 57, 33),
+        ("same-34", "west3", 56, "east5", 68, 34),
+    )
+    for _, left, start, right, target, size in copies:
+        texts[right][target:target + size] = texts[left][start:start + size]
+    assert tuple(map(len, texts.values())) == LENGTHS
+    return {name: "".join(text) for name, text in texts.items()}, copies
