@@ -1,0 +1,681 @@
+{
+  "input_sha256": {
+    "data/derived/trigrams.csv": "5b29cbef844adecf90b8c77ee9f9a47b125c26d78c91017bce0d432a6d38a466",
+    "data/derived/messages.json": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08"
+  },
+  "natural_order": [
+    "E1",
+    "W1",
+    "E2",
+    "W2",
+    "E3",
+    "W3",
+    "E4",
+    "W4",
+    "E5"
+  ],
+  "body_lengths": [
+    98,
+    102,
+    117,
+    101,
+    136,
+    123,
+    118,
+    119,
+    113
+  ],
+  "discarded_raw_index_0": [
+    50,
+    80,
+    36,
+    76,
+    63,
+    34,
+    27,
+    77,
+    33
+  ],
+  "label_count": 83,
+  "max_joint_menu": 131072,
+  "packet_cap_s": 10,
+  "control_seconds": 1.164679292,
+  "tiny": {
+    "single_bodies": 13120,
+    "local_origin_checks": 26240,
+    "local_cycles_replayed": 5160,
+    "packet_seed": 1600600,
+    "packet_counts": {
+      "SAT": 77,
+      "UNSAT": 179
+    },
+    "fixtures": {
+      "both_origins_blocked": {
+        "status": "UNSAT",
+        "local": [
+          [
+            {
+              "pair_occurrences": 3,
+              "distinct_edges": 3,
+              "odd_cycle": {
+                "glyphs": [
+                  1,
+                  0,
+                  2,
+                  1
+                ],
+                "body_starts": [
+                  0,
+                  2,
+                  4
+                ]
+              }
+            },
+            {
+              "pair_occurrences": 3,
+              "distinct_edges": 3,
+              "odd_cycle": {
+                "glyphs": [
+                  2,
+                  1,
+                  0,
+                  2
+                ],
+                "body_starts": [
+                  1,
+                  3,
+                  5
+                ]
+              }
+            }
+          ]
+        ],
+        "joint_menu_after_local_pruning": 0,
+        "branch_attempts": 0,
+        "union_conflicts": 0
+      },
+      "requires_two_partitions": {
+        "status": "SAT",
+        "local": [
+          [
+            {
+              "pair_occurrences": 4,
+              "distinct_edges": 2,
+              "odd_cycle": null
+            },
+            {
+              "pair_occurrences": 3,
+              "distinct_edges": 3,
+              "odd_cycle": {
+                "glyphs": [
+                  2,
+                  1,
+                  0,
+                  2
+                ],
+                "body_starts": [
+                  1,
+                  3,
+                  5
+                ]
+              }
+            }
+          ],
+          [
+            {
+              "pair_occurrences": 4,
+              "distinct_edges": 2,
+              "odd_cycle": null
+            },
+            {
+              "pair_occurrences": 3,
+              "distinct_edges": 3,
+              "odd_cycle": {
+                "glyphs": [
+                  2,
+                  0,
+                  1,
+                  2
+                ],
+                "body_starts": [
+                  1,
+                  3,
+                  5
+                ]
+              }
+            }
+          ]
+        ],
+        "joint_menu_after_local_pruning": 2,
+        "branch_attempts": 3,
+        "union_conflicts": 1,
+        "witness": {
+          "origins": [
+            0,
+            0
+          ],
+          "partitions": [
+            0,
+            1
+          ],
+          "colors_by_glyph": [
+            [
+              0,
+              1,
+              1,
+              0
+            ],
+            [
+              1,
+              0,
+              1,
+              0
+            ]
+          ]
+        }
+      },
+      "requires_three_partitions": {
+        "status": "UNSAT",
+        "local": [
+          [
+            {
+              "pair_occurrences": 4,
+              "distinct_edges": 2,
+              "odd_cycle": null
+            },
+            {
+              "pair_occurrences": 3,
+              "distinct_edges": 3,
+              "odd_cycle": {
+                "glyphs": [
+                  2,
+                  1,
+                  0,
+                  2
+                ],
+                "body_starts": [
+                  1,
+                  3,
+                  5
+                ]
+              }
+            }
+          ],
+          [
+            {
+              "pair_occurrences": 4,
+              "distinct_edges": 2,
+              "odd_cycle": null
+            },
+            {
+              "pair_occurrences": 3,
+              "distinct_edges": 3,
+              "odd_cycle": {
+                "glyphs": [
+                  2,
+                  0,
+                  1,
+                  2
+                ],
+                "body_starts": [
+                  1,
+                  3,
+                  5
+                ]
+              }
+            }
+          ],
+          [
+            {
+              "pair_occurrences": 4,
+              "distinct_edges": 2,
+              "odd_cycle": null
+            },
+            {
+              "pair_occurrences": 3,
+              "distinct_edges": 3,
+              "odd_cycle": {
+                "glyphs": [
+                  1,
+                  0,
+                  2,
+                  1
+                ],
+                "body_starts": [
+                  1,
+                  3,
+                  5
+                ]
+              }
+            }
+          ]
+        ],
+        "joint_menu_after_local_pruning": 4,
+        "branch_attempts": 5,
+        "union_conflicts": 3
+      }
+    }
+  },
+  "plant_count": 16,
+  "eye": {
+    "status": "UNSAT",
+    "local": [
+      [
+        {
+          "pair_occurrences": 49,
+          "distinct_edges": 49,
+          "odd_cycle": {
+            "glyphs": [
+              81,
+              14,
+              21,
+              81
+            ],
+            "body_starts": [
+              14,
+              36,
+              28
+            ]
+          }
+        },
+        {
+          "pair_occurrences": 48,
+          "distinct_edges": 48,
+          "odd_cycle": {
+            "glyphs": [
+              70,
+              42,
+              48,
+              19,
+              21,
+              70
+            ],
+            "body_starts": [
+              9,
+              41,
+              43,
+              29,
+              37
+            ]
+          }
+        }
+      ],
+      [
+        {
+          "pair_occurrences": 51,
+          "distinct_edges": 51,
+          "odd_cycle": {
+            "glyphs": [
+              17,
+              46,
+              9,
+              62,
+              48,
+              13,
+              68,
+              81,
+              21,
+              17
+            ],
+            "body_starts": [
+              70,
+              78,
+              98,
+              2,
+              44,
+              76,
+              68,
+              28,
+              74
+            ]
+          }
+        },
+        {
+          "pair_occurrences": 50,
+          "distinct_edges": 50,
+          "odd_cycle": {
+            "glyphs": [
+              70,
+              42,
+              48,
+              19,
+              21,
+              70
+            ],
+            "body_starts": [
+              9,
+              41,
+              43,
+              29,
+              37
+            ]
+          }
+        }
+      ],
+      [
+        {
+          "pair_occurrences": 58,
+          "distinct_edges": 58,
+          "odd_cycle": {
+            "glyphs": [
+              10,
+              77,
+              45,
+              10
+            ],
+            "body_starts": [
+              60,
+              98,
+              56
+            ]
+          }
+        },
+        {
+          "pair_occurrences": 58,
+          "distinct_edges": 58,
+          "odd_cycle": {
+            "glyphs": [
+              77,
+              26,
+              45,
+              24,
+              61,
+              64,
+              13,
+              62,
+              66,
+              77
+            ],
+            "body_starts": [
+              59,
+              111,
+              57,
+              7,
+              101,
+              45,
+              3,
+              11,
+              71
+            ]
+          }
+        }
+      ],
+      [
+        {
+          "pair_occurrences": 50,
+          "distinct_edges": 50,
+          "odd_cycle": null
+        },
+        {
+          "pair_occurrences": 50,
+          "distinct_edges": 49,
+          "odd_cycle": null
+        }
+      ],
+      [
+        {
+          "pair_occurrences": 68,
+          "distinct_edges": 68,
+          "odd_cycle": {
+            "glyphs": [
+              47,
+              36,
+              5,
+              66,
+              73,
+              71,
+              60,
+              47
+            ],
+            "body_starts": [
+              100,
+              106,
+              0,
+              78,
+              130,
+              14,
+              10
+            ]
+          }
+        },
+        {
+          "pair_occurrences": 67,
+          "distinct_edges": 66,
+          "odd_cycle": {
+            "glyphs": [
+              4,
+              6,
+              2,
+              59,
+              64,
+              69,
+              1,
+              56,
+              58,
+              4
+            ],
+            "body_starts": [
+              103,
+              61,
+              35,
+              93,
+              111,
+              125,
+              43,
+              67,
+              115
+            ]
+          }
+        }
+      ],
+      [
+        {
+          "pair_occurrences": 61,
+          "distinct_edges": 61,
+          "odd_cycle": {
+            "glyphs": [
+              74,
+              75,
+              49,
+              32,
+              11,
+              74
+            ],
+            "body_starts": [
+              116,
+              2,
+              34,
+              22,
+              6
+            ]
+          }
+        },
+        {
+          "pair_occurrences": 61,
+          "distinct_edges": 60,
+          "odd_cycle": {
+            "glyphs": [
+              19,
+              43,
+              46,
+              49,
+              5,
+              37,
+              13,
+              11,
+              48,
+              19
+            ],
+            "body_starts": [
+              25,
+              63,
+              33,
+              1,
+              77,
+              81,
+              7,
+              95,
+              11
+            ]
+          }
+        }
+      ],
+      [
+        {
+          "pair_occurrences": 59,
+          "distinct_edges": 59,
+          "odd_cycle": {
+            "glyphs": [
+              40,
+              2,
+              54,
+              79,
+              69,
+              57,
+              4,
+              40
+            ],
+            "body_starts": [
+              8,
+              4,
+              34,
+              54,
+              94,
+              68,
+              96
+            ]
+          }
+        },
+        {
+          "pair_occurrences": 58,
+          "distinct_edges": 58,
+          "odd_cycle": {
+            "glyphs": [
+              26,
+              57,
+              79,
+              75,
+              18,
+              59,
+              78,
+              26
+            ],
+            "body_starts": [
+              93,
+              67,
+              35,
+              73,
+              13,
+              115,
+              65
+            ]
+          }
+        }
+      ],
+      [
+        {
+          "pair_occurrences": 59,
+          "distinct_edges": 58,
+          "odd_cycle": null
+        },
+        {
+          "pair_occurrences": 59,
+          "distinct_edges": 59,
+          "odd_cycle": {
+            "glyphs": [
+              57,
+              30,
+              40,
+              29,
+              21,
+              14,
+              60,
+              47,
+              66,
+              43,
+              19,
+              57
+            ],
+            "body_starts": [
+              53,
+              117,
+              7,
+              101,
+              65,
+              103,
+              19,
+              75,
+              45,
+              73,
+              29
+            ]
+          }
+        }
+      ],
+      [
+        {
+          "pair_occurrences": 56,
+          "distinct_edges": 56,
+          "odd_cycle": {
+            "glyphs": [
+              55,
+              54,
+              5,
+              60,
+              34,
+              55
+            ],
+            "body_starts": [
+              38,
+              34,
+              70,
+              28,
+              64
+            ]
+          }
+        },
+        {
+          "pair_occurrences": 56,
+          "distinct_edges": 55,
+          "odd_cycle": {
+            "glyphs": [
+              62,
+              21,
+              72,
+              62
+            ],
+            "body_starts": [
+              83,
+              97,
+              41
+            ]
+          }
+        }
+      ]
+    ],
+    "joint_menu_after_local_pruning": 0,
+    "branch_attempts": 0,
+    "union_conflicts": 0,
+    "independent_joint": {
+      "status": "UNSAT",
+      "assignments_replayed": 0
+    },
+    "elapsed_s": 0.005594832999999966
+  },
+  "null_seconds": 2.0172982919999995,
+  "null_counts": {
+    "SAT": 0,
+    "UNSAT": 199,
+    "UNKNOWN": 0
+  },
+  "null_survival_bounds": [
+    0.0,
+    0.0
+  ],
+  "eye_upper_rank_bounds": [
+    1.0,
+    1.0
+  ],
+  "verdict": "NOTHING",
+  "elapsed_s": 3.2108898330000004
+}
