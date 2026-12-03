@@ -1,0 +1,92 @@
+{
+  "command": "python3 -B scripts/work/W135/interrupted_copy.py",
+  "start": "2026-12-03T17:23:30Z",
+  "end": "2026-12-03T17:24:07Z",
+  "elapsed_seconds": 37.260032416,
+  "protocol": {
+    "bytes": 1961,
+    "sha256": "e2c68e8c6aa7d654ad4b294aab1b45e8dac783c9db6d67e7101fd38e093f8fc3"
+  },
+  "controls": {
+    "tiny_exhaustive_traces": 96,
+    "tiny_admitted": 84,
+    "full_gear_copy_plants": 16
+  },
+  "node_cap_per_direction_window": 50000,
+  "results": [
+    {
+      "rows": [
+        "P01"
+      ],
+      "direction": "forward",
+      "cells": 25,
+      "nodes": 14999,
+      "admitted": 12,
+      "exhausted": 5,
+      "capped": 0
+    },
+    {
+      "rows": [
+        "P01"
+      ],
+      "direction": "reverse",
+      "cells": 25,
+      "nodes": 22737,
+      "admitted": 12,
+      "exhausted": 5,
+      "capped": 0
+    },
+    {
+      "rows": [
+        "P09",
+        "P10"
+      ],
+      "direction": "forward",
+      "cells": 40,
+      "nodes": 306,
+      "admitted": 16,
+      "exhausted": 1,
+      "capped": 0
+    },
+    {
+      "rows": [
+        "P09",
+        "P10"
+      ],
+      "direction": "reverse",
+      "cells": 40,
+      "nodes": 293,
+      "admitted": 16,
+      "exhausted": 1,
+      "capped": 0
+    },
+    {
+      "rows": [
+        "P11",
+        "P12",
+        "P13",
+        "P14"
+      ],
+      "direction": "forward",
+      "cells": 43,
+      "nodes": 8575,
+      "admitted": 16,
+      "exhausted": 1,
+      "capped": 0
+    },
+    {
+      "rows": [
+        "P11",
+        "P12",
+        "P13",
+        "P14"
+      ],
+      "direction": "reverse",
+      "cells": 43,
+      "nodes": 389,
+      "admitted": 16,
+      "exhausted": 1,
+      "capped": 0
+    }
+  ]
+}
