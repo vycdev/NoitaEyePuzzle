@@ -1,0 +1,598 @@
+{
+  "start_utc": "2026-12-03T22:34:48Z",
+  "end_utc": "2026-12-03T23:30:08Z",
+  "summary": "WORK_SUMMARY id=W188 verdict=UNCLEAR readable=no gate=none eye_data=no minutes=55",
+  "python": "3.9.6 with standard library only",
+  "native": "Apple clang 21.0.0, C++17 -O3",
+  "command_prefix": "python3 -B scripts/work/W188/",
+  "run_instructions": [
+    "Run recipes in their listed order from a clean writable checkout with empty W188 output directories and create generated/work_W188/tmp.",
+    "Use the printed SHA-256 for each <seal> argument and the protocol snapshots for the pre-result note versions.",
+    "Reuse the pinned book bytes and the existing repository scripts named by the freeze manifests.",
+    "For the reader replay, use the literal tab-separated choices from generated/work_W188/reader/choices.txt; the same choices and reasons are also retained in reader.json.",
+    "Timestamps and elapsed durations differ on regeneration."
+  ],
+  "gutenberg_43_public_mirror": "https://raw.githubusercontent.com/GITenberg/The-Strange-Case-of-Dr.-Jekyll-and-Mr.-Hyde_43/master/43-0.txt",
+  "recipes": {
+    "primary": [
+      "experiment.py freeze",
+      "experiment.py calibrate",
+      "experiment.py prepare",
+      "experiment.py score",
+      "verify.py <seal>"
+    ],
+    "near_controls": [
+      "near_controls.py prepare",
+      "near_controls.py score_stage",
+      "near_controls.py reveal <seal>"
+    ],
+    "profiles": [
+      "profiles.py score",
+      "profiles.py reveal <seal>"
+    ],
+    "fresh": [
+      "fresh.py pin_fresh",
+      "fresh.py prepare",
+      "fresh.py score_stage",
+      "fresh.py reveal <seal>"
+    ],
+    "domains": [
+      "domains.py"
+    ],
+    "natural": [
+      "natural.py prepare",
+      "natural.py score_stage",
+      "natural.py reveal <seal>"
+    ],
+    "compensate": [
+      "compensate.py prepare",
+      "compensate.py score_stage",
+      "compensate.py reveal <seal>"
+    ],
+    "memorization": [
+      "memorization.py score_stage",
+      "memorization.py reveal <seal>"
+    ],
+    "prose": [
+      "prose.py prepare",
+      "prose.py score_stage",
+      "prose.py reveal <seal>"
+    ],
+    "exact_null": [
+      "exact_null.py runes",
+      "exact_null.py prose"
+    ],
+    "reader": [
+      "reader.py prepare",
+      "reader.py display 1 24",
+      "reader.py seal",
+      "reader.py reveal <seal>"
+    ],
+    "two_sided": [
+      "two_sided.py score_stage",
+      "two_sided.py reveal <seal>"
+    ],
+    "final_replays": [
+      "replay_draws.py",
+      "score_replay.py"
+    ]
+  },
+  "reports": [
+    {
+      "path": "notes/work/WORK_W188.md",
+      "bytes": 46709,
+      "sha256": "75b4af0a226f10e59175e2b5821f1935e820e5bf87b233a143883b0ed1a2e6b3"
+    },
+    {
+      "path": "results/work/W188/compensate.json",
+      "bytes": 20555,
+      "sha256": "323a5b51ca50df78fed92c21b6ca63f21a1f37e4e24fcf45f99fbb68e7180704"
+    },
+    {
+      "path": "results/work/W188/domains.json",
+      "bytes": 15203,
+      "sha256": "b30a184793aec6b3aa4b7b1e4cf04ffb5e64bba00af9e0a6aef38cf8fe2679bf"
+    },
+    {
+      "path": "results/work/W188/exact_null_prose.json",
+      "bytes": 4825,
+      "sha256": "833bd5edf37bc34cf9b09523db3e6de400c051d890707b5d8af681acbc8a0df5"
+    },
+    {
+      "path": "results/work/W188/exact_null_runes.json",
+      "bytes": 8034,
+      "sha256": "75e6569c433245eb9fdb33e3999ba8fad6b44b81421af7a63e69c026d86902fe"
+    },
+    {
+      "path": "results/work/W188/fresh.json",
+      "bytes": 47546,
+      "sha256": "3c85e3fcc303ed67df7fc59489bdd3f8d8f9a053df88ca51257139bd13559642"
+    },
+    {
+      "path": "results/work/W188/memorization.json",
+      "bytes": 899,
+      "sha256": "823499aea7a955ac390c3549711f62a275993982653dbdb17a0e1298a34672c0"
+    },
+    {
+      "path": "results/work/W188/natural.json",
+      "bytes": 63801,
+      "sha256": "cefa6894406d36d22a49bbd779dd514e025bc9cc37cd5f9d2277f929a23b1292"
+    },
+    {
+      "path": "results/work/W188/near_controls.json",
+      "bytes": 9216,
+      "sha256": "df1537a35d013e95c3d9febd1dbbeaf8c85bed92770a850214cc6e056b1d2470"
+    },
+    {
+      "path": "results/work/W188/primary.json",
+      "bytes": 132684,
+      "sha256": "44b0689d94e62b0e2618e4cc74b4168714d2a19a8d3931babe6393688200aa25"
+    },
+    {
+      "path": "results/work/W188/profiles.json",
+      "bytes": 1785,
+      "sha256": "0e86c869bda1543472f575416a7df345a299f2080163582c20f595bbc2a2a223"
+    },
+    {
+      "path": "results/work/W188/proposal_replay.json",
+      "bytes": 27625,
+      "sha256": "62e3932bf62a43c3740335122bfd9976740b4e307f500553dece42fab908cbd8"
+    },
+    {
+      "path": "results/work/W188/prose.json",
+      "bytes": 34967,
+      "sha256": "ed0b4d715a1d7d3fa2b6ed40be8b08de65517b40211ecdfdd91293acd8c670df"
+    },
+    {
+      "path": "results/work/W188/reader.json",
+      "bytes": 8114,
+      "sha256": "d931a6748ee8196ed8886fb8b8350f8c20ed02e1b4ce3a7ef464086e96220e35"
+    },
+    {
+      "path": "results/work/W188/score_replay.json",
+      "bytes": 452,
+      "sha256": "31a8a6475725322ae61ab77bb383be4e7549aa5a7486408f3d15c7a084898f45"
+    },
+    {
+      "path": "results/work/W188/two_sided.json",
+      "bytes": 1084,
+      "sha256": "ee9043ac8ee962a6a586199cfc0c6783922f3bdaddd909b4f9a4cd728c18c32d"
+    }
+  ],
+  "source_files": [
+    {
+      "path": "data/reference_texts/kalevala_manifest.json",
+      "bytes": 879,
+      "sha256": "6b76f4f0c4193b28683bb2e35b9de187d2a81c87df04589acc4fbfaa1b51f9ee"
+    },
+    {
+      "path": "data/reference_texts/kalevala_english_pg5186.txt",
+      "bytes": 870311,
+      "sha256": "e98322160b0161120f0d0ceda251ca7f12a38915d33db6d9517734f4489d6017"
+    },
+    {
+      "path": "data/reference_texts/kalevala_finnish_pg7000.txt",
+      "bytes": 658382,
+      "sha256": "23e57fdc123b738f49e31a68ceef2b74b77a83baa0359ffd820f682905283631"
+    },
+    {
+      "path": "data/raw/gutenberg_45046_finnish.txt",
+      "bytes": 539923,
+      "sha256": "b386d3d4aefce523a7e35f6401dce9441b0c4825234516b0d1bbeb3b2ab6bab2"
+    },
+    {
+      "path": "generated/work_W188/prose_pg43.txt",
+      "bytes": 163048,
+      "sha256": "31df0a9af1bce24ccbb5ab3ccb659603353accde5b7e40f7c5b887fb88173d48"
+    }
+  ],
+  "scripts": [
+    {
+      "path": "scripts/work/W188/compensate.py",
+      "bytes": 11380,
+      "sha256": "a070149811ef7ff610346270980299c00d74d98b9d4f1bdc5339bb5ff89f9c74"
+    },
+    {
+      "path": "scripts/work/W188/domains.py",
+      "bytes": 8226,
+      "sha256": "61d24fac39170eb34bfbe04d44d02bfbf4a1ea2e28d48bb69b46df72671c8128"
+    },
+    {
+      "path": "scripts/work/W188/exact_null.py",
+      "bytes": 7730,
+      "sha256": "3ef933957a00978cf18976fc91e0ec0dff193b798a5a837e2bb58eca75cde8a2"
+    },
+    {
+      "path": "scripts/work/W188/experiment.py",
+      "bytes": 16336,
+      "sha256": "d1451885ca7faa0f68d38053262f0189e740c5ce779411edc2dcb2f731fb115f"
+    },
+    {
+      "path": "scripts/work/W188/fresh.py",
+      "bytes": 22323,
+      "sha256": "86adc5176ad15eb1edf2b60280360773c22ef2834d75dcf8db1f25af1020a743"
+    },
+    {
+      "path": "scripts/work/W188/memorization.py",
+      "bytes": 8410,
+      "sha256": "8afc3d746e354401bcac0dfbddf7e4c3adf44d624a9a83b28a97516369d4a14f"
+    },
+    {
+      "path": "scripts/work/W188/models.py",
+      "bytes": 2839,
+      "sha256": "9871036b0716a4dc2e0f4375677c84f9ab49e735395884c5ecc3c47171e49bc4"
+    },
+    {
+      "path": "scripts/work/W188/native_tail.cpp",
+      "bytes": 2711,
+      "sha256": "8c45e5146918101a7f1be5e3c372510e19174f4a8423ce52a47b2fbf184aacee"
+    },
+    {
+      "path": "scripts/work/W188/natural.py",
+      "bytes": 11194,
+      "sha256": "0fc8c127937e3b13045b3466b353046ad05e87207d0c59715e510543197018ea"
+    },
+    {
+      "path": "scripts/work/W188/near_controls.py",
+      "bytes": 8567,
+      "sha256": "fbb108ded2c8e591d07304f1a91fa3dfbf1f4a699c6ed201d15bc98965d54b54"
+    },
+    {
+      "path": "scripts/work/W188/profiles.py",
+      "bytes": 9981,
+      "sha256": "14b9ac011cfcbb0eb7278a96bff1d167d75dc65714799af353458d88e5a48551"
+    },
+    {
+      "path": "scripts/work/W188/prose.py",
+      "bytes": 14308,
+      "sha256": "48dab112a8f029666c5138339cc29efb429d08efdaed69e5da6a73a5b89c4d23"
+    },
+    {
+      "path": "scripts/work/W188/reader.py",
+      "bytes": 4528,
+      "sha256": "0ababd93346f87c420b4fa2477d723bd42bacda3b1ad3f7642b18fdfe8eed517"
+    },
+    {
+      "path": "scripts/work/W188/reference_tail.cpp",
+      "bytes": 1733,
+      "sha256": "d305bd9ba4d52b64d13bc6546d418d9740eef1e9624304b43d9568b06db7cdc4"
+    },
+    {
+      "path": "scripts/work/W188/replay_draws.py",
+      "bytes": 5838,
+      "sha256": "5ef0715175859c3a2197858ca33660cbdff05ee0914e4306a28bdc0b5016b923"
+    },
+    {
+      "path": "scripts/work/W188/score_replay.py",
+      "bytes": 7441,
+      "sha256": "4539c5b6a3f3a53d66e641745bc987e6c5f5966e9a153705d851c0c92a60870b"
+    },
+    {
+      "path": "scripts/work/W188/two_sided.py",
+      "bytes": 6789,
+      "sha256": "3712bc059e3176d33ef7ff3b82fef6398ac537a7338abb650f8c8d5334310559"
+    },
+    {
+      "path": "scripts/work/W188/verify.py",
+      "bytes": 18112,
+      "sha256": "a055b3582621da64a6d1f6d0126fb76ab8c3aa4255f6df337d322285948c7e10"
+    }
+  ],
+  "generated": [
+    {
+      "path": "generated/work_W188/calibration.json",
+      "bytes": 9546,
+      "sha256": "ce638deb2bcaac77ab8e228ea0e7fc38ca6f5ef16bb854fb31ac7ec189db1455"
+    },
+    {
+      "path": "generated/work_W188/compensate/cases.jsonl",
+      "bytes": 15936,
+      "sha256": "1569b6d3de5fc35aadc94874b75f25530eb01d8ea0d2d3cb3cdc61e8a20600f5"
+    },
+    {
+      "path": "generated/work_W188/compensate/evaluator.jsonl",
+      "bytes": 4432652,
+      "sha256": "de9d5fd061f03a77d37d454a4d11cb03e3ea1ad0a2dbfeb2d7767df5efd96813"
+    },
+    {
+      "path": "generated/work_W188/compensate/freeze.json",
+      "bytes": 713,
+      "sha256": "aada92e3641f30596f40ac3ccc0360fa50a0ad25dcfb689aea814968e526a2d3"
+    },
+    {
+      "path": "generated/work_W188/compensate/protocol.md",
+      "bytes": 20794,
+      "sha256": "26c7a4f2c665ef9fbdcd0eda6f7183fd26ce615b624d34c747b0d773c7c2c554"
+    },
+    {
+      "path": "generated/work_W188/compensate/seal.json",
+      "bytes": 13367,
+      "sha256": "f02dd6f8d4bd593ee7da67c2001c98c75da85fbc68f77c596741015c09bd428e"
+    },
+    {
+      "path": "generated/work_W188/compensate/time.json",
+      "bytes": 76,
+      "sha256": "dbea90a25d29c99b5c8fe9e0e5999eee1ec9e6b046178a18d7fb4aed1fcd50ba"
+    },
+    {
+      "path": "generated/work_W188/evaluator.json",
+      "bytes": 11382869,
+      "sha256": "6394d20397b6be9a020975453c5b442c4c9bd5ef98b328ee519b16f113fa4710"
+    },
+    {
+      "path": "generated/work_W188/exact_null/exact_null_v1.py",
+      "bytes": 7785,
+      "sha256": "4a51ac03af5294375d27acdba8824778dab97b8fd81b130fabc43adbc1a72e09"
+    },
+    {
+      "path": "generated/work_W188/exact_null/prose_freeze.json",
+      "bytes": 460,
+      "sha256": "b57aac46fd86669d9b225a292652195cbbe0495a131d9b7e6bc7715dcf93de7f"
+    },
+    {
+      "path": "generated/work_W188/exact_null/prose_protocol.md",
+      "bytes": 26182,
+      "sha256": "d7d359093cb939d63d3dd10606cb89d64db001bef55baae9e90d21d0fff6d6a8"
+    },
+    {
+      "path": "generated/work_W188/exact_null/runes_freeze.json",
+      "bytes": 460,
+      "sha256": "abc179b93c0b92f9fecf8f29b7c4b42c54ded40c2724c827751d6b2cebdee2fd"
+    },
+    {
+      "path": "generated/work_W188/exact_null/runes_freeze_v1.json",
+      "bytes": 460,
+      "sha256": "b8f87d8a93778cb5bd6f36b787489f730c26d9a1e59b28dc2a6dea702cd018b8"
+    },
+    {
+      "path": "generated/work_W188/exact_null/runes_protocol.md",
+      "bytes": 26182,
+      "sha256": "d7d359093cb939d63d3dd10606cb89d64db001bef55baae9e90d21d0fff6d6a8"
+    },
+    {
+      "path": "generated/work_W188/exact_null/runes_protocol_v1.md",
+      "bytes": 26182,
+      "sha256": "d7d359093cb939d63d3dd10606cb89d64db001bef55baae9e90d21d0fff6d6a8"
+    },
+    {
+      "path": "generated/work_W188/freeze.json",
+      "bytes": 3023,
+      "sha256": "753dee81777da056f870311eba78683110b410f6f48c3625bd8f66a00bba8f32"
+    },
+    {
+      "path": "generated/work_W188/fresh/freeze.json",
+      "bytes": 1354,
+      "sha256": "a816b4650206455e4292289cca2164d3d17d4bd9d1c5be4161d5848146878be0"
+    },
+    {
+      "path": "generated/work_W188/fresh/labels.jsonl",
+      "bytes": 51581404,
+      "sha256": "5ddce9b9042ae30f18cddb9113b3abe0817022535503b51ddde39defec040f1e"
+    },
+    {
+      "path": "generated/work_W188/fresh/packets.jsonl",
+      "bytes": 461684,
+      "sha256": "45e07cfe5fcf46f417b7f732119e8b3acd63bbd8b5ffc833454b93348fc12af0"
+    },
+    {
+      "path": "generated/work_W188/fresh/preparation.json",
+      "bytes": 380,
+      "sha256": "ce283f2d25cbc75843fe6c5d7fe92544f263f0f5d03596ed1f67a051b0ab819f"
+    },
+    {
+      "path": "generated/work_W188/fresh/protocol.md",
+      "bytes": 14723,
+      "sha256": "e6c52cbd472958e41e1975f51f6f813a1b33aa74f86342b195713ce24ac707a1"
+    },
+    {
+      "path": "generated/work_W188/fresh/seal.json",
+      "bytes": 380524,
+      "sha256": "8c358a004d414858331d0eb7f54808465204c24cf13b0c0866c40584826fb707"
+    },
+    {
+      "path": "generated/work_W188/inputs.json",
+      "bytes": 355735,
+      "sha256": "10d5df5ab566b3f2305d6bf34e9e389f1266c9bd87178c1d94c3b479fb12d423"
+    },
+    {
+      "path": "generated/work_W188/memorization/freeze.json",
+      "bytes": 458,
+      "sha256": "f0d565e718bde2cdbcb28468cc869ec73b839e52928891444f9125e98a40f77d"
+    },
+    {
+      "path": "generated/work_W188/memorization/protocol.md",
+      "bytes": 22611,
+      "sha256": "1e97336e4ca63541a181fb5d45a5bb2706baac1be4265e7eea17d572edca478f"
+    },
+    {
+      "path": "generated/work_W188/memorization/seal.json",
+      "bytes": 39122,
+      "sha256": "c754b6e166b4256a5828445ebc8d89aee5ac796f520af324352854a3caeaeead"
+    },
+    {
+      "path": "generated/work_W188/natural/freeze.json",
+      "bytes": 591,
+      "sha256": "0901ef02485489b3f85dbff3df0ea9b8eb5e446ef3ce834d1755687db1d57f38"
+    },
+    {
+      "path": "generated/work_W188/natural/labels.json",
+      "bytes": 67917,
+      "sha256": "40669762dd4acc5c1f63ca5d143d15cf18060cb9884722558bcd55c9d054da49"
+    },
+    {
+      "path": "generated/work_W188/natural/protocol.md",
+      "bytes": 18341,
+      "sha256": "e225e06ca90f9237f08943ccd0260e95eb25210e041be26887cc8473165e05df"
+    },
+    {
+      "path": "generated/work_W188/natural/seal.json",
+      "bytes": 43184,
+      "sha256": "6719bf3a989ea221f7063941a35b603e555294fce75227116f647b9425a33ef8"
+    },
+    {
+      "path": "generated/work_W188/natural/selectors.json",
+      "bytes": 62764,
+      "sha256": "3b47547df10fe7e320e18bb2c9069ac436acc078c7ee6f80c73474c1306f5399"
+    },
+    {
+      "path": "generated/work_W188/natural/time.json",
+      "bytes": 52,
+      "sha256": "f5c3a61c8ab342850fb5bf5aeaed311b09e6488194edee96752e7e7879387a1f"
+    },
+    {
+      "path": "generated/work_W188/near_examples.json",
+      "bytes": 4388,
+      "sha256": "8d9968b243d2083e4f2d4d830721fcd3c35c431ecfea4e58cacfde38d03952e8"
+    },
+    {
+      "path": "generated/work_W188/near_inputs.json",
+      "bytes": 31912,
+      "sha256": "8d95b21ec1181f3967f33cc1b4978627ad52337198707a5d496eaae663151193"
+    },
+    {
+      "path": "generated/work_W188/near_labels.json",
+      "bytes": 71210,
+      "sha256": "5a93b89845108e76c9f7e066400a64ad0d52182141471d37b3034cb7dc7f2212"
+    },
+    {
+      "path": "generated/work_W188/near_seal.json",
+      "bytes": 13456,
+      "sha256": "d15cbbe25622b5dfd69afa4966f55be50aaf7d2507452aa19a5bf024c2e5c8e3"
+    },
+    {
+      "path": "generated/work_W188/preparation.json",
+      "bytes": 481,
+      "sha256": "9c9c94a7ac247fbb28a6ba3a9fba42ddbba1b0032662ea29990143395f608da8"
+    },
+    {
+      "path": "generated/work_W188/profile_seal.json",
+      "bytes": 3641168,
+      "sha256": "0a6581d12e7e67a56cbbbe8d4dd9048c872d415f9b0216b5a48763739cb9e04f"
+    },
+    {
+      "path": "generated/work_W188/prose/cases.jsonl",
+      "bytes": 539253,
+      "sha256": "7193dec9a8d71c6f3c8ee3e2d6e2a3373e2ad461357ddce0e0970a1bff706f71"
+    },
+    {
+      "path": "generated/work_W188/prose/freeze.json",
+      "bytes": 859,
+      "sha256": "2860623e8e6a8ba2f04a66c76d06d22b2d020fdbb1022ce54d5d1e12afbc8c0b"
+    },
+    {
+      "path": "generated/work_W188/prose/labels.jsonl",
+      "bytes": 23363399,
+      "sha256": "f14f27745f3531a404302ef90ad5105f61f8e4a89b9a59153161349f61271af4"
+    },
+    {
+      "path": "generated/work_W188/prose/protocol.md",
+      "bytes": 24603,
+      "sha256": "06c63269980b0540eeb537b038ce0d74ddf80d7897b055d87e6447a4258c3a3c"
+    },
+    {
+      "path": "generated/work_W188/prose/seal.json",
+      "bytes": 259825,
+      "sha256": "b77e7b44aa452ceab155475cf10a8c0d51a138e1f28d2a80d7122ec088db12bd"
+    },
+    {
+      "path": "generated/work_W188/prose/time.json",
+      "bytes": 68,
+      "sha256": "b982b425fce807bf06c876d788e649fb59c2088ee5b5eb938cfca46027c24bfa"
+    },
+    {
+      "path": "generated/work_W188/prose_pg43.txt",
+      "bytes": 163048,
+      "sha256": "31df0a9af1bce24ccbb5ab3ccb659603353accde5b7e40f7c5b887fb88173d48"
+    },
+    {
+      "path": "generated/work_W188/protocol.md",
+      "bytes": 8079,
+      "sha256": "56942cc4beb1289709beb4b8fa2a22b121481abb151291e0e3f839e360ce1496"
+    },
+    {
+      "path": "generated/work_W188/reader/answer_links.json",
+      "bytes": 1970,
+      "sha256": "7d04d2be2c436635743dd523930ac939c6aaa2022d8c9e6079123c58c1d7c10e"
+    },
+    {
+      "path": "generated/work_W188/reader/choices.txt",
+      "bytes": 1441,
+      "sha256": "3e00339296be27d2e8ce032e401cf41ea1cd0e849ef1081b5192dbe56d87c623"
+    },
+    {
+      "path": "generated/work_W188/reader/display.json",
+      "bytes": 7371,
+      "sha256": "8fc9c5a7b1d18fd22fe3c30bdba8ebb05bb546349f9037d519c5d946129b128b"
+    },
+    {
+      "path": "generated/work_W188/reader/seal.json",
+      "bytes": 2329,
+      "sha256": "b647b1821e06e41c824d042e3e7ea373a610275417183840d2c4546c5fec2e05"
+    },
+    {
+      "path": "generated/work_W188/reference",
+      "bytes": 41304,
+      "sha256": "61cc5c3b2cf4e9aa1408bcfffa70f28369ff11188e86ca72f2f5bda3c8920a5d"
+    },
+    {
+      "path": "generated/work_W188/reference.cpp",
+      "bytes": 4323,
+      "sha256": "bf53713027febaea0967634616e24dc2c7f67698f58e3786191d6007203a0a73"
+    },
+    {
+      "path": "generated/work_W188/reference_freeze.json",
+      "bytes": 717,
+      "sha256": "64df3bb2193f6f1d8a36f8265777e2f952306f047132ac2b96fccb482b745ead"
+    },
+    {
+      "path": "generated/work_W188/reference_protocol.md",
+      "bytes": 16544,
+      "sha256": "45563826e0428c571a0635cae00d89c4217fcb25bdf56a3adab8547865ee4d7a"
+    },
+    {
+      "path": "generated/work_W188/replay_draws/freeze.json",
+      "bytes": 993,
+      "sha256": "bf66dabb7f0427094a5404bdf765853d048a5dc40157cff29d5f8ea844474e69"
+    },
+    {
+      "path": "generated/work_W188/replay_draws/protocol.md",
+      "bytes": 43886,
+      "sha256": "8fcc24186cf4d3dde6d45ff75338dc3e18d7e397eab9266b1d854ec40dcc5a98"
+    },
+    {
+      "path": "generated/work_W188/ring",
+      "bytes": 38888,
+      "sha256": "c9caedfa3e5732470802efe539d2824a88bed5ee600c509569e174cbc415f4a4"
+    },
+    {
+      "path": "generated/work_W188/ring.cpp",
+      "bytes": 5595,
+      "sha256": "b043d20a419b1c950b8394842b8522b3b595c132bb4e2a0d186edf02f577f930"
+    },
+    {
+      "path": "generated/work_W188/score_replay/freeze.json",
+      "bytes": 457,
+      "sha256": "d1a3c722ecae3e653329a3c3a2ecea1f28ed845cb379a823570bb0c236f843d1"
+    },
+    {
+      "path": "generated/work_W188/seal.json",
+      "bytes": 137892,
+      "sha256": "de74c25c8ff345d300b2b4eae738f87ad26b1a94063487e9408c1bf7618dc458"
+    },
+    {
+      "path": "generated/work_W188/two_sided/freeze.json",
+      "bytes": 590,
+      "sha256": "71bec3356869239a592a20cc9af56186f5be1d0530b17f34d849165c7cdfe639"
+    },
+    {
+      "path": "generated/work_W188/two_sided/protocol.md",
+      "bytes": 29368,
+      "sha256": "e58077ec8c526e68bf593dce0d91087f768edad18a3264a127860ab2da38f82c"
+    },
+    {
+      "path": "generated/work_W188/two_sided/seal.json",
+      "bytes": 230295,
+      "sha256": "d8420d57cfac585b5e049c2240a082dd2506499bc4bdb321d40118ac087c1697"
+    }
+  ]
+}
