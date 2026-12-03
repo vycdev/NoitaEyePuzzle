@@ -1,0 +1,420 @@
+{
+  "lower_cost": 13,
+  "witness_cost": 13,
+  "witness": [
+    {
+      "dyad": [
+        "E3",
+        "E5"
+      ],
+      "added_occurrences": [
+        [
+          "E3",
+          30,
+          1
+        ],
+        [
+          "E3",
+          58,
+          1
+        ],
+        [
+          "E5",
+          25,
+          2
+        ],
+        [
+          "E5",
+          73,
+          1
+        ]
+      ],
+      "covered_transports": [
+        {
+          "arrows": [
+            [
+              20,
+              21
+            ],
+            [
+              58,
+              25
+            ]
+          ],
+          "baseline_counts": [
+            1,
+            2,
+            1,
+            1
+          ],
+          "augmented_counts": [
+            1,
+            3,
+            1,
+            3
+          ],
+          "rows": [
+            "P08"
+          ]
+        },
+        {
+          "arrows": [
+            [
+              30,
+              73
+            ],
+            [
+              58,
+              25
+            ]
+          ],
+          "baseline_counts": [
+            0,
+            2,
+            0,
+            1
+          ],
+          "augmented_counts": [
+            1,
+            3,
+            1,
+            3
+          ],
+          "rows": [
+            "P08"
+          ]
+        }
+      ]
+    },
+    {
+      "dyad": [
+        "E4",
+        "W4"
+      ],
+      "added_occurrences": [
+        [
+          "E4",
+          4,
+          1
+        ],
+        [
+          "E4",
+          26,
+          2
+        ],
+        [
+          "W4",
+          37,
+          2
+        ],
+        [
+          "W4",
+          63,
+          2
+        ],
+        [
+          "W4",
+          66,
+          1
+        ]
+      ],
+      "covered_transports": [
+        {
+          "arrows": [
+            [
+              4,
+              37
+            ],
+            [
+              26,
+              21
+            ]
+          ],
+          "baseline_counts": [
+            1,
+            0,
+            0,
+            2
+          ],
+          "augmented_counts": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "rows": [
+            "P09",
+            "P10"
+          ]
+        },
+        {
+          "arrows": [
+            [
+              4,
+              37
+            ],
+            [
+              60,
+              66
+            ]
+          ],
+          "baseline_counts": [
+            1,
+            2,
+            0,
+            1
+          ],
+          "augmented_counts": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "rows": [
+            "P09"
+          ]
+        },
+        {
+          "arrows": [
+            [
+              4,
+              37
+            ],
+            [
+              79,
+              63
+            ]
+          ],
+          "baseline_counts": [
+            1,
+            2,
+            0,
+            0
+          ],
+          "augmented_counts": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "rows": [
+            "P09",
+            "P10"
+          ]
+        },
+        {
+          "arrows": [
+            [
+              26,
+              21
+            ],
+            [
+              60,
+              66
+            ]
+          ],
+          "baseline_counts": [
+            0,
+            2,
+            2,
+            1
+          ],
+          "augmented_counts": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "rows": [
+            "P09"
+          ]
+        },
+        {
+          "arrows": [
+            [
+              26,
+              21
+            ],
+            [
+              79,
+              63
+            ]
+          ],
+          "baseline_counts": [
+            0,
+            2,
+            2,
+            0
+          ],
+          "augmented_counts": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "rows": [
+            "P09",
+            "P10"
+          ]
+        },
+        {
+          "arrows": [
+            [
+              60,
+              66
+            ],
+            [
+              79,
+              63
+            ]
+          ],
+          "baseline_counts": [
+            2,
+            2,
+            1,
+            0
+          ],
+          "augmented_counts": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "rows": [
+            "P09"
+          ]
+        }
+      ]
+    }
+  ],
+  "edge_bundle_checks": 111,
+  "independent_proof": {
+    "exact": true,
+    "split_budget_assignments": 624,
+    "states": 96919
+  },
+  "dyads": [
+    {
+      "dyad": [
+        "E1",
+        "E2"
+      ],
+      "first_cost_at_threshold": {
+        "1": 8,
+        "2": 10,
+        "3": 12
+      },
+      "next_possible_cost": 12,
+      "states": 75
+    },
+    {
+      "dyad": [
+        "E3",
+        "E4"
+      ],
+      "first_cost_at_threshold": {
+        "1": 3,
+        "2": 5,
+        "3": 7
+      },
+      "next_possible_cost": 7,
+      "states": 29
+    },
+    {
+      "dyad": [
+        "E3",
+        "E5"
+      ],
+      "first_cost_at_threshold": {
+        "1": 3,
+        "2": 5,
+        "3": 7
+      },
+      "next_possible_cost": 7,
+      "states": 48
+    },
+    {
+      "dyad": [
+        "E3",
+        "W4"
+      ],
+      "first_cost_at_threshold": {
+        "1": 3,
+        "2": 5,
+        "3": 6
+      },
+      "next_possible_cost": 6,
+      "states": 33
+    },
+    {
+      "dyad": [
+        "E4",
+        "E5"
+      ],
+      "first_cost_at_threshold": {
+        "1": 3,
+        "2": 4,
+        "3": 5,
+        "4": 7,
+        "5": 8,
+        "6": 8,
+        "7": 10
+      },
+      "next_possible_cost": 10,
+      "states": 2756
+    },
+    {
+      "dyad": [
+        "E4",
+        "W4"
+      ],
+      "first_cost_at_threshold": {
+        "1": 3,
+        "2": 4,
+        "3": 5,
+        "4": 8,
+        "5": 8,
+        "6": 8,
+        "7": 11
+      },
+      "next_possible_cost": 11,
+      "states": 4817
+    },
+    {
+      "dyad": [
+        "W1",
+        "E2"
+      ],
+      "first_cost_at_threshold": {
+        "1": 5,
+        "2": 6,
+        "3": 8,
+        "4": 10,
+        "5": 12,
+        "6": 12
+      },
+      "next_possible_cost": 13,
+      "states": 50000
+    },
+    {
+      "dyad": [
+        "W4",
+        "E5"
+      ],
+      "first_cost_at_threshold": {
+        "1": 4,
+        "2": 5,
+        "3": 7,
+        "4": 9,
+        "5": 11,
+        "6": 11,
+        "7": 13
+      },
+      "next_possible_cost": 13,
+      "states": 21098
+    }
+  ],
+  "start_utc": "2026-12-03T20:12:35Z",
+  "end_utc": "2026-12-03T20:15:26Z",
+  "seconds": 170.635318
+}
