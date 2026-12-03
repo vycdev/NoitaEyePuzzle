@@ -1,0 +1,63 @@
+{
+  "work_item": "W072",
+  "stage": "closeout-verification",
+  "started_utc": "2026-12-03T11:20:46Z",
+  "finished_utc": "2026-12-03T11:21:45Z",
+  "elapsed_seconds": 59.031797,
+  "command": "python3 -B scripts/work/W072/verify.py",
+  "verifier_sha256": "192acb69bb91dcf9606b7e61232fe3e7a9d4a7b592319c7d2db2e5fb318f6256",
+  "corpus_inputs": {
+    "data/reference_texts/kalevala_english_pg5186.txt": {
+      "sha256": "e98322160b0161120f0d0ceda251ca7f12a38915d33db6d9517734f4489d6017",
+      "bytes": 870311
+    },
+    "data/reference_texts/kalevala_finnish_pg7000.txt": {
+      "sha256": "23e57fdc123b738f49e31a68ceef2b74b77a83baa0359ffd820f682905283631",
+      "bytes": 658382
+    }
+  },
+  "archived_result_sha256": {
+    "primary": "5a14e4c967aaa0476cd3d97b2f934578c9190c2a485e9d4b453729d9f4b76fb6",
+    "census": "644882a483326a3e1bef8c1fcc1e7086cd0cee5e708db9affef6ea7e7b4ac831",
+    "oracle": "24d7fa0b915fc04afb692a2f0b1d01e4a2934715733bddc9e88ee96a45ef5490",
+    "neighbors": "e0b039cf2f0ed8a5f696e4a82eb5cb17cdf021781cd39fea1b2c38ec5e027fa6",
+    "joint": "3228039d1893838ac64a2141f4c3cf624a64c996fda4c7e69ec898cfc4f71345",
+    "anchor_budget": "bd450e92bb29e921d96917333384d9f3a16c7abbad8416ed2c1a9cca1da851ba",
+    "sensitivity": "4a4314a1f1ebb7621794c6df24001130eae8bad21b540ddbe306c1e8388bec47",
+    "copy_probability": "e2cb58eff420a380294c9452458e70ce1569d82f5dadb715c0da40bb1e3e24f9",
+    "redacted_chart": "d9d25ef44f3b25f627231ec4b1d76d48004e85624c28f7d191fe5191f4b4d9c5",
+    "one_mask": "1e0e00317dc8dc3fabd450f1140f76f69ce7755c7145a66274f11514687e23f5"
+  },
+  "archived_result_sizes": {
+    "primary": 62945,
+    "census": 10697,
+    "oracle": 14827,
+    "neighbors": 7188,
+    "joint": 384174,
+    "anchor_budget": 40943,
+    "sensitivity": 4790,
+    "copy_probability": 4929,
+    "redacted_chart": 3145,
+    "one_mask": 3479
+  },
+  "scripts_sha256_by_relative_path": {
+    "scripts/work/W012/screen.py": "ca061ef5ce31e8ad43fe086d366d1992cccdfbfe86d958237572f35b929e7e7f",
+    "scripts/work/W072/replay.py": "7de712d08cf0e25069e303d82883cd7496539bbfef626f6769a1da6572cc5e76",
+    "scripts/work/W072/census.py": "a3671754b6367abe5236fa8bba31ac21ab1bf7aa55c9cd79ea48f734fb2962ab",
+    "scripts/work/W072/screen.py": "02841364b8515911d5c71ba53261fc027a41abc39ea0c9ec54b54ea2dca7f047",
+    "scripts/work/W072/oracle.py": "b1d1bd4c45746b25b41517cfc4d8de5f92fbd6eafca41ccf259f77ac29e66fe2",
+    "scripts/work/W072/neighbors.py": "6f1483c039dfd7586b240d39d2aae375dc1b3527f009fc2b80e15cefe9ff103e",
+    "scripts/work/W072/joint.py": "e19195f001cb30e79bcd0f1457f38099347772e5633da9d0b09bc864c369e546",
+    "scripts/work/W072/anchor_budget.py": "d2a473cb8761f4b6829398da66a5d44251792bb2f0e8768fb2b278d08c8d9792",
+    "scripts/work/W072/sensitivity.py": "dbb7cb7154368949e68f760cd2df70653bd7f3373e26d23467d2a66705c31f1a",
+    "scripts/work/W072/copy_probability.py": "c795461f5b10db885a9015379ec331d974dba6b3f7947932aea9394c598019db",
+    "scripts/work/W072/redacted_chart.py": "57c07760d5591b53885ab7f041e44658c1ef2cedd8db2cca0cda9e5e47bd7e39",
+    "scripts/work/W072/one_mask.py": "87643f935eed68a3e90bc61f8cbf18f722dce8e1cdfb345b67800722845b317c"
+  },
+  "primary_exact_rerun": {
+    "elapsed_seconds": 58.840034,
+    "audited_queries": 2000,
+    "all_scientific_fields_equal": true
+  },
+  "primary_receipt_note": "The primary receipt used basenames for two screen.py files and retained W012's hash. Census and subsequent stages separately pin the W072 implementation. This audit records both full paths and preserves the original primary receipt."
+}

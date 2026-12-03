@@ -1,0 +1,342 @@
+{
+  "work_item": "W072",
+  "stage": "equality-oracle",
+  "started_utc": "2026-12-03T10:56:49Z",
+  "finished_utc": "2026-12-03T10:57:01Z",
+  "elapsed_seconds": 12.21528,
+  "command": "python3 -B scripts/work/W072/oracle.py",
+  "inputs": {
+    "data/reference_texts/kalevala_english_pg5186.txt": {
+      "sha256": "e98322160b0161120f0d0ceda251ca7f12a38915d33db6d9517734f4489d6017",
+      "bytes": 870311
+    },
+    "data/reference_texts/kalevala_finnish_pg7000.txt": {
+      "sha256": "23e57fdc123b738f49e31a68ceef2b74b77a83baa0359ffd820f682905283631",
+      "bytes": 658382
+    }
+  },
+  "protocol_sha256": "b70d0e9cd5ed79287003bccd4ac8338703ebccb556ad38ff8b761aabd1f1077d",
+  "scripts": {
+    "oracle.py": "b1d1bd4c45746b25b41517cfc4d8de5f92fbd6eafca41ccf259f77ac29e66fe2",
+    "census.py": "a3671754b6367abe5236fa8bba31ac21ab1bf7aa55c9cd79ea48f734fb2962ab",
+    "screen.py": "02841364b8515911d5c71ba53261fc027a41abc39ea0c9ec54b54ea2dca7f047",
+    "replay.py": "7de712d08cf0e25069e303d82883cd7496539bbfef626f6769a1da6572cc5e76"
+  },
+  "shortlist_limit": 10,
+  "false_accept_limit": 0.05,
+  "tiny_allocation_vertices_checks": 31,
+  "books": {
+    "EN": {
+      "25": {
+        "complete_source_pool": {
+          "distinct_sources": 1901,
+          "physical_source_lines": 2026,
+          "availability": 0.7698135181094787,
+          "one_to_ten_candidate_rule_unconditional": 0.7654321937815419,
+          "queryless_top10_by_line_prior": 0.02912142152023692,
+          "queryless_best_if_known_available": 0.03508847442282105,
+          "top10_unconditional": 0.7695409909813905,
+          "top10_conditional": 0.999645982927453,
+          "controls": {
+            "shuffle": {
+              "null_1_to_10": 0.8908560505489349,
+              "null_has_any_candidate": 0.8920998870061898,
+              "oracle_outcome": {
+                "maximum": 0.1327415141851573,
+                "null_mass_spent": 0.05,
+                "free_patterns": 0,
+                "whole_paid_patterns": 1686,
+                "fraction_of_last_pattern": 0.8327291261030865,
+                "dual_price": 1.967795637505983,
+                "dual_value_minus_maximum": -1.4155343563970746e-15
+              },
+              "oracle_shortlist_unconditional": 0.1327415141851573,
+              "oracle_shortlist_conditional": 0.1724333375063953,
+              "oracle_detection_conditional": 0.1727873545789422
+            }
+          }
+        },
+        "even_source_pool": {
+          "distinct_sources": 1068,
+          "physical_source_lines": 1119,
+          "availability": 0.7676855217547909,
+          "one_to_ten_candidate_rule_unconditional": 0.7676855217547909,
+          "queryless_top10_by_line_prior": 0.032171581769437,
+          "queryless_best_if_known_available": 0.03836051218845391,
+          "top10_unconditional": 0.7676855217547909,
+          "top10_conditional": 1.0,
+          "controls": {
+            "shuffle": {
+              "null_1_to_10": 0.7262315298479446,
+              "null_has_any_candidate": 0.7262315298479446,
+              "oracle_outcome": {
+                "maximum": 0.15703404716590794,
+                "null_mass_spent": 0.05,
+                "free_patterns": 0,
+                "whole_paid_patterns": 1698,
+                "fraction_of_last_pattern": 0.804980707718645,
+                "dual_price": 2.329082352380988,
+                "dual_value_minus_maximum": -1.0824674490095276e-15
+              },
+              "oracle_shortlist_unconditional": 0.15703404716590794,
+              "oracle_shortlist_conditional": 0.20455517619631067,
+              "oracle_detection_conditional": 0.20455517619631067
+            },
+            "odd": {
+              "null_1_to_10": 0.7629811533181112,
+              "null_has_any_candidate": 0.7629811533181112,
+              "oracle_outcome": {
+                "maximum": 0.38786644236608564,
+                "null_mass_spent": 0.05,
+                "free_patterns": 8167,
+                "whole_paid_patterns": 2569,
+                "fraction_of_last_pattern": 0.09157398735542993,
+                "dual_price": 1.8461157841841889,
+                "dual_value_minus_maximum": 0.0
+              },
+              "oracle_shortlist_unconditional": 0.38786644236608564,
+              "oracle_shortlist_conditional": 0.505241314802307,
+              "oracle_detection_conditional": 0.505241314802307
+            }
+          }
+        },
+        "odd_source_absent_lines": 867,
+        "odd_overlap_removed_lines": 40,
+        "odd_source_availability": 0.7740203325233564
+      },
+      "26": {
+        "complete_source_pool": {
+          "distinct_sources": 1962,
+          "physical_source_lines": 2070,
+          "availability": 0.6636951628956246,
+          "one_to_ten_candidate_rule_unconditional": 0.6624377701138371,
+          "queryless_top10_by_line_prior": 0.0391304347826087,
+          "queryless_best_if_known_available": 0.033874415685393275,
+          "top10_unconditional": 0.6635823676736069,
+          "top10_conditional": 0.9998300496548361,
+          "controls": {
+            "shuffle": {
+              "null_1_to_10": 0.8487275862364522,
+              "null_has_any_candidate": 0.8490278031729165,
+              "oracle_outcome": {
+                "maximum": 0.11803710658048101,
+                "null_mass_spent": 0.05,
+                "free_patterns": 0,
+                "whole_paid_patterns": 2026,
+                "fraction_of_last_pattern": 0.665807525377218,
+                "dual_price": 1.7902208933438564,
+                "dual_value_minus_maximum": -2.2343238370581275e-15
+              },
+              "oracle_shortlist_unconditional": 0.11803710658048101,
+              "oracle_shortlist_conditional": 0.1778483755486463,
+              "oracle_detection_conditional": 0.17801832589381003
+            }
+          }
+        },
+        "even_source_pool": {
+          "distinct_sources": 1104,
+          "physical_source_lines": 1155,
+          "availability": 0.6594201644725571,
+          "one_to_ten_candidate_rule_unconditional": 0.6592378511984779,
+          "queryless_top10_by_line_prior": 0.03982683982683983,
+          "queryless_best_if_known_available": 0.03773712215787883,
+          "top10_unconditional": 0.6594175086416837,
+          "top10_conditional": 0.9999959724754921,
+          "controls": {
+            "shuffle": {
+              "null_1_to_10": 0.6623556962991028,
+              "null_has_any_candidate": 0.6623795605416508,
+              "oracle_outcome": {
+                "maximum": 0.14258447117679002,
+                "null_mass_spent": 0.05,
+                "free_patterns": 0,
+                "whole_paid_patterns": 2032,
+                "fraction_of_last_pattern": 0.27246970954092276,
+                "dual_price": 2.128990471287558,
+                "dual_value_minus_maximum": 5.551115123125783e-15
+              },
+              "oracle_shortlist_unconditional": 0.14258447117679002,
+              "oracle_shortlist_conditional": 0.2162270413596427,
+              "oracle_detection_conditional": 0.21623106888415058
+            },
+            "odd": {
+              "null_1_to_10": 0.7000666210204772,
+              "null_has_any_candidate": 0.7002182137534387,
+              "oracle_outcome": {
+                "maximum": 0.37222994508377116,
+                "null_mass_spent": 0.05,
+                "free_patterns": 10550,
+                "whole_paid_patterns": 2692,
+                "fraction_of_last_pattern": 0.6270431944635466,
+                "dual_price": 1.506326308412919,
+                "dual_value_minus_maximum": 2.220446049250313e-16
+              },
+              "oracle_shortlist_unconditional": 0.37222994508377116,
+              "oracle_shortlist_conditional": 0.564480683391753,
+              "oracle_detection_conditional": 0.564480683391753
+            }
+          }
+        },
+        "odd_source_absent_lines": 869,
+        "odd_overlap_removed_lines": 46,
+        "odd_source_availability": 0.6776766482233805
+      }
+    },
+    "FI": {
+      "25": {
+        "complete_source_pool": {
+          "distinct_sources": 1643,
+          "physical_source_lines": 1767,
+          "availability": 0.37453247767029313,
+          "one_to_ten_candidate_rule_unconditional": 0.37414581511094985,
+          "queryless_top10_by_line_prior": 0.03735144312393888,
+          "queryless_best_if_known_available": 0.045870807441804454,
+          "top10_unconditional": 0.37451463537796936,
+          "top10_conditional": 0.9999523611612142,
+          "controls": {
+            "shuffle": {
+              "null_1_to_10": 0.6543738227362225,
+              "null_has_any_candidate": 0.6544868050890127,
+              "oracle_outcome": {
+                "maximum": 0.08360110993177028,
+                "null_mass_spent": 0.05,
+                "free_patterns": 0,
+                "whole_paid_patterns": 1698,
+                "fraction_of_last_pattern": 0.11030196609532787,
+                "dual_price": 1.2520152391376602,
+                "dual_value_minus_maximum": -1.304512053934559e-15
+              },
+              "oracle_shortlist_unconditional": 0.08360110993177028,
+              "oracle_shortlist_conditional": 0.22321458062007019,
+              "oracle_detection_conditional": 0.22326221945885594
+            }
+          }
+        },
+        "even_source_pool": {
+          "distinct_sources": 943,
+          "physical_source_lines": 1005,
+          "availability": 0.3603070233255466,
+          "one_to_ten_candidate_rule_unconditional": 0.3603070233255466,
+          "queryless_top10_by_line_prior": 0.04378109452736319,
+          "queryless_best_if_known_available": 0.06557517610817662,
+          "top10_unconditional": 0.3603070233255466,
+          "top10_conditional": 1.0,
+          "controls": {
+            "shuffle": {
+              "null_1_to_10": 0.4540499846624423,
+              "null_has_any_candidate": 0.4540499846624423,
+              "oracle_outcome": {
+                "maximum": 0.10364595812702267,
+                "null_mass_spent": 0.05,
+                "free_patterns": 0,
+                "whole_paid_patterns": 1719,
+                "fraction_of_last_pattern": 0.4303104061025389,
+                "dual_price": 1.4917889673454734,
+                "dual_value_minus_maximum": 5.967448757360216e-16
+              },
+              "oracle_shortlist_unconditional": 0.10364595812702267,
+              "oracle_shortlist_conditional": 0.287660110453567,
+              "oracle_detection_conditional": 0.287660110453567
+            },
+            "odd": {
+              "null_1_to_10": 0.5100105241862422,
+              "null_has_any_candidate": 0.5100105241862422,
+              "oracle_outcome": {
+                "maximum": 0.2579761294989834,
+                "null_mass_spent": 0.05,
+                "free_patterns": 8876,
+                "whole_paid_patterns": 1281,
+                "fraction_of_last_pattern": 0.9283601222817728,
+                "dual_price": 0.6612628836125457,
+                "dual_value_minus_maximum": 1.1102230246251565e-16
+              },
+              "oracle_shortlist_unconditional": 0.2579761294989834,
+              "oracle_shortlist_conditional": 0.7159897331945577,
+              "oracle_detection_conditional": 0.7159897331945577
+            }
+          }
+        },
+        "odd_source_absent_lines": 723,
+        "odd_overlap_removed_lines": 39,
+        "odd_source_availability": 0.3989427154038601
+      },
+      "26": {
+        "complete_source_pool": {
+          "distinct_sources": 1673,
+          "physical_source_lines": 1774,
+          "availability": 0.2840310437604174,
+          "one_to_ten_candidate_rule_unconditional": 0.2840310437604174,
+          "queryless_top10_by_line_prior": 0.02649379932356257,
+          "queryless_best_if_known_available": 0.06567577568324996,
+          "top10_unconditional": 0.2840310437604174,
+          "top10_conditional": 1.0,
+          "controls": {
+            "shuffle": {
+              "null_1_to_10": 0.5420157067170381,
+              "null_has_any_candidate": 0.5420157067170381,
+              "oracle_outcome": {
+                "maximum": 0.07587932307496192,
+                "null_mass_spent": 0.05,
+                "free_patterns": 0,
+                "whole_paid_patterns": 2024,
+                "fraction_of_last_pattern": 0.6183821766692768,
+                "dual_price": 1.0425964470271243,
+                "dual_value_minus_maximum": 3.0531133177191805e-16
+              },
+              "oracle_shortlist_unconditional": 0.07587932307496192,
+              "oracle_shortlist_conditional": 0.26715151298379475,
+              "oracle_detection_conditional": 0.26715151298379475
+            }
+          }
+        },
+        "even_source_pool": {
+          "distinct_sources": 957,
+          "physical_source_lines": 1006,
+          "availability": 0.28532366948695925,
+          "one_to_ten_candidate_rule_unconditional": 0.2853236694869592,
+          "queryless_top10_by_line_prior": 0.03578528827037773,
+          "queryless_best_if_known_available": 0.09594695047686942,
+          "top10_unconditional": 0.2853236694869592,
+          "top10_conditional": 0.9999999999999998,
+          "controls": {
+            "shuffle": {
+              "null_1_to_10": 0.3548532219841679,
+              "null_has_any_candidate": 0.3548532219841679,
+              "oracle_outcome": {
+                "maximum": 0.10015008449618994,
+                "null_mass_spent": 0.05,
+                "free_patterns": 0,
+                "whole_paid_patterns": 2046,
+                "fraction_of_last_pattern": 0.12578211203477177,
+                "dual_price": 1.323627409156336,
+                "dual_value_minus_maximum": 1.817990202823694e-15
+              },
+              "oracle_shortlist_unconditional": 0.10015008449618994,
+              "oracle_shortlist_conditional": 0.35100517484676225,
+              "oracle_detection_conditional": 0.35100517484676225
+            },
+            "odd": {
+              "null_1_to_10": 0.3936330158936594,
+              "null_has_any_candidate": 0.3936330158936594,
+              "oracle_outcome": {
+                "maximum": 0.22707191093006854,
+                "null_mass_spent": 0.05,
+                "free_patterns": 9294,
+                "whole_paid_patterns": 1159,
+                "fraction_of_last_pattern": 0.352657359622461,
+                "dual_price": 0.47092596659924785,
+                "dual_value_minus_maximum": 0.0
+              },
+              "oracle_shortlist_unconditional": 0.22707191093006854,
+              "oracle_shortlist_conditional": 0.7958397259448077,
+              "oracle_detection_conditional": 0.7958397259448077
+            }
+          }
+        },
+        "odd_source_absent_lines": 738,
+        "odd_overlap_removed_lines": 30,
+        "odd_source_availability": 0.283610754419421
+      }
+    }
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "work_item": "W072",
+  "stage": "isomorphic-copy-probability",
+  "started_utc": "2026-12-03T11:11:50Z",
+  "finished_utc": "2026-12-03T11:12:21Z",
+  "elapsed_seconds": 30.693025,
+  "command": "python3 -B scripts/work/W072/copy_probability.py",
+  "inputs": {
+    "data/reference_texts/kalevala_english_pg5186.txt": {
+      "sha256": "e98322160b0161120f0d0ceda251ca7f12a38915d33db6d9517734f4489d6017",
+      "bytes": 870311
+    },
+    "data/reference_texts/kalevala_finnish_pg7000.txt": {
+      "sha256": "23e57fdc123b738f49e31a68ceef2b74b77a83baa0359ffd820f682905283631",
+      "bytes": 658382
+    }
+  },
+  "prior_receipt_sha256": "644882a483326a3e1bef8c1fcc1e7086cd0cee5e708db9affef6ea7e7b4ac831",
+  "protocol_sha256": "c290115f6590f6ddf409b56e67ba3f306daae57e2c0b5a26971b8bc8d1b2de64",
+  "scripts": {
+    "copy_probability.py": "c795461f5b10db885a9015379ec331d974dba6b3f7947932aea9394c598019db",
+    "neighbors.py": "6f1483c039dfd7586b240d39d2aae375dc1b3527f009fc2b80e15cefe9ff103e",
+    "screen.py": "02841364b8515911d5c71ba53261fc027a41abc39ea0c9ec54b54ea2dca7f047",
+    "census.py": "a3671754b6367abe5236fa8bba31ac21ab1bf7aa55c9cd79ea48f734fb2962ab",
+    "replay.py": "7de712d08cf0e25069e303d82883cd7496539bbfef626f6769a1da6572cc5e76"
+  },
+  "books": {
+    "EN": {
+      "25": {
+        "source_lines": 2026,
+        "distinct_sources": 1901,
+        "patterns_with_positive_copy_mass": 30217,
+        "two_admissions_same_source": 0.7501042031818365,
+        "same_source_two_admissions_and_equal_pattern": 0.01717101062833432,
+        "same_source_match_conditional_on_two_admissions": 0.0228915003482147,
+        "different_sources_two_admissions": 0.5925110054824733,
+        "different_sources_two_admissions_and_equal_pattern": 2.115438666673833e-05,
+        "different_sources_match_conditional_on_two_admissions": 3.5702943018775845e-05,
+        "same_source_shuffle_match_conditional_on_two_admissions": 3.867795508259252e-05,
+        "exchangeable_chartrename_checks": 24,
+        "copy_1_to_10_conditional_on_equal_pattern": 0.0003315662382559949,
+        "copy_1_to_10_per_planned_pair": 5.693327401090517e-06,
+        "minimum_effect_passed": false
+      },
+      "26": {
+        "source_lines": 2070,
+        "distinct_sources": 1962,
+        "patterns_with_positive_copy_mass": 34120,
+        "two_admissions_same_source": 0.6355620334848047,
+        "same_source_two_admissions_and_equal_pattern": 0.013904613830689758,
+        "same_source_match_conditional_on_two_admissions": 0.021877665905325347,
+        "different_sources_two_admissions": 0.440443959837044,
+        "different_sources_two_admissions_and_equal_pattern": 1.2819239998524284e-05,
+        "different_sources_match_conditional_on_two_admissions": 2.9105269154484856e-05,
+        "same_source_shuffle_match_conditional_on_two_admissions": 3.249139682267478e-05,
+        "exchangeable_chartrename_checks": 24,
+        "copy_1_to_10_conditional_on_equal_pattern": 0.0015600161342195981,
+        "copy_1_to_10_per_planned_pair": 2.1691421915968993e-05,
+        "minimum_effect_passed": false
+      }
+    },
+    "FI": {
+      "25": {
+        "source_lines": 1767,
+        "distinct_sources": 1643,
+        "patterns_with_positive_copy_mass": 22102,
+        "two_admissions_same_source": 0.33784333681317896,
+        "same_source_two_admissions_and_equal_pattern": 0.007957828555416723,
+        "same_source_match_conditional_on_two_admissions": 0.023554789123508016,
+        "different_sources_two_admissions": 0.14016362903011248,
+        "different_sources_two_admissions_and_equal_pattern": 5.183773955203478e-06,
+        "different_sources_match_conditional_on_two_admissions": 3.698373102261648e-05,
+        "same_source_shuffle_match_conditional_on_two_admissions": 3.961121956439462e-05,
+        "exchangeable_chartrename_checks": 24,
+        "copy_1_to_10_conditional_on_equal_pattern": 0.7478110033541888,
+        "copy_1_to_10_per_planned_pair": 0.005950951756546794,
+        "minimum_effect_passed": false
+      },
+      "26": {
+        "source_lines": 1774,
+        "distinct_sources": 1673,
+        "patterns_with_positive_copy_mass": 21650,
+        "two_admissions_same_source": 0.24623659416050747,
+        "same_source_two_admissions_and_equal_pattern": 0.005423871825112881,
+        "same_source_match_conditional_on_two_admissions": 0.02202707458493099,
+        "different_sources_two_admissions": 0.08053757515209811,
+        "different_sources_two_admissions_and_equal_pattern": 2.5178151936386737e-06,
+        "different_sources_match_conditional_on_two_admissions": 3.1262614858762374e-05,
+        "same_source_shuffle_match_conditional_on_two_admissions": 3.360081457872904e-05,
+        "exchangeable_chartrename_checks": 24,
+        "copy_1_to_10_conditional_on_equal_pattern": 0.9101102238592088,
+        "copy_1_to_10_per_planned_pair": 0.00493632120093714,
+        "minimum_effect_passed": false
+      }
+    }
+  }
+}

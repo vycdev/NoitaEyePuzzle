@@ -1,0 +1,118 @@
+{
+  "work_item": "W072",
+  "stage": "tag-choice-and-source-sensitivity",
+  "started_utc": "2026-12-03T11:09:41Z",
+  "finished_utc": "2026-12-03T11:10:09Z",
+  "elapsed_seconds": 27.376948,
+  "command": "python3 -B scripts/work/W072/sensitivity.py",
+  "inputs": {
+    "data/reference_texts/kalevala_english_pg5186.txt": {
+      "sha256": "e98322160b0161120f0d0ceda251ca7f12a38915d33db6d9517734f4489d6017",
+      "bytes": 870311
+    },
+    "data/reference_texts/kalevala_finnish_pg7000.txt": {
+      "sha256": "23e57fdc123b738f49e31a68ceef2b74b77a83baa0359ffd820f682905283631",
+      "bytes": 658382
+    }
+  },
+  "prior_receipts": {
+    "primary.json": "5a14e4c967aaa0476cd3d97b2f934578c9190c2a485e9d4b453729d9f4b76fb6",
+    "census.json": "644882a483326a3e1bef8c1fcc1e7086cd0cee5e708db9affef6ea7e7b4ac831",
+    "joint.json": "3228039d1893838ac64a2141f4c3cf624a64c996fda4c7e69ec898cfc4f71345"
+  },
+  "protocol_sha256": "942f5176f48aa124eff63622b3ea829e93ce625420f9e28a0deee9b6df16bdd9",
+  "scripts": {
+    "sensitivity.py": "dbb7cb7154368949e68f760cd2df70653bd7f3373e26d23467d2a66705c31f1a",
+    "neighbors.py": "6f1483c039dfd7586b240d39d2aae375dc1b3527f009fc2b80e15cefe9ff103e",
+    "census.py": "a3671754b6367abe5236fa8bba31ac21ab1bf7aa55c9cd79ea48f734fb2962ab",
+    "screen.py": "02841364b8515911d5c71ba53261fc027a41abc39ea0c9ec54b54ea2dca7f047"
+  },
+  "books": {
+    "EN": {
+      "widths": {
+        "25": {
+          "source_lines": 2026,
+          "possible_lines": 1627,
+          "distinct_source_texts_replayed": 1901,
+          "lines_with_a_usable_pattern": 30,
+          "deliberate_tag_selection_ceiling": 0.014807502467917079,
+          "shape_null_fractions": {
+            "triple": 0.0016939582156973462,
+            "two_pairs": 0.0017117425539198905
+          },
+          "deliberate_tag_null_lower_bound": 0.0016939582156973462,
+          "deliberate_tag_choice_can_reach_both": false,
+          "redraw_first_success_probability": 0.9999999977584776,
+          "redraw_1_to_10_rate": 0.0003103036739346998,
+          "redraw_null_1_to_10_rate": 0.0017105151920713227,
+          "redraw_reaches_both": false
+        },
+        "26": {
+          "source_lines": 2070,
+          "possible_lines": 1485,
+          "distinct_source_texts_replayed": 1962,
+          "lines_with_a_usable_pattern": 124,
+          "deliberate_tag_selection_ceiling": 0.05990338164251208,
+          "shape_null_fractions": {
+            "triple": 0.005928853754940711,
+            "two_pairs": 0.006043007377177837
+          },
+          "deliberate_tag_null_lower_bound": 0.005928853754940711,
+          "deliberate_tag_choice_can_reach_both": false,
+          "redraw_first_success_probability": 0.9999964173400298,
+          "redraw_1_to_10_rate": 0.001942652097800536,
+          "redraw_null_1_to_10_rate": 0.006035754939379253,
+          "redraw_reaches_both": false
+        }
+      },
+      "joint_admission": {
+        "expected_admitted_fraction": 0.5110367087826843,
+        "ordered_line_pairs_summed": 3993929,
+        "observed_admitted_fraction": 0.5143229166666666
+      }
+    },
+    "FI": {
+      "widths": {
+        "25": {
+          "source_lines": 1767,
+          "possible_lines": 795,
+          "distinct_source_texts_replayed": 1643,
+          "lines_with_a_usable_pattern": 795,
+          "deliberate_tag_selection_ceiling": 0.44991511035653653,
+          "shape_null_fractions": {
+            "triple": 0.7261434217955957,
+            "two_pairs": 0.881298434533628
+          },
+          "deliberate_tag_null_lower_bound": 0.7261434217955957,
+          "deliberate_tag_choice_can_reach_both": false,
+          "redraw_first_success_probability": 0.9765458376034601,
+          "redraw_1_to_10_rate": 0.7385542505474462,
+          "redraw_null_1_to_10_rate": 0.8720919294311688,
+          "redraw_reaches_both": false
+        },
+        "26": {
+          "source_lines": 1774,
+          "possible_lines": 664,
+          "distinct_source_texts_replayed": 1673,
+          "lines_with_a_usable_pattern": 664,
+          "deliberate_tag_selection_ceiling": 0.3742953776775648,
+          "shape_null_fractions": {
+            "triple": 0.8809288537549407,
+            "two_pairs": 0.9547166849788102
+          },
+          "deliberate_tag_null_lower_bound": 0.8809288537549407,
+          "deliberate_tag_choice_can_reach_both": false,
+          "redraw_first_success_probability": 0.8475887148494502,
+          "redraw_1_to_10_rate": 0.7839580525112111,
+          "redraw_null_1_to_10_rate": 0.9499061408393334,
+          "redraw_reaches_both": false
+        }
+      },
+      "joint_admission": {
+        "expected_admitted_fraction": 0.10616054436723757,
+        "ordered_line_pairs_summed": 2983124,
+        "observed_admitted_fraction": 0.12239583333333333
+      }
+    }
+  }
+}
