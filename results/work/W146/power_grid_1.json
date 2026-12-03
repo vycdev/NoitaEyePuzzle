@@ -1,0 +1,211 @@
+{
+  "shard": 1,
+  "score_replay_cases": 16,
+  "max_independent_score_error": 1.1368683772161603e-13,
+  "cells": [
+    {
+      "cell": 19,
+      "arm": "stable_bank",
+      "effect": 0.6,
+      "cases": 512,
+      "rng_stages": [
+        219,
+        319,
+        419
+      ],
+      "between": {
+        "completed": 512,
+        "target_cases": 512,
+        "any_pass": 13,
+        "any_wilson_95": [
+          0.014897398253755445,
+          0.04295266073319965
+        ],
+        "methods": {
+          "original_max_pair": {
+            "power": 5,
+            "with_holm_only": 20,
+            "split_above": 141,
+            "wilson_95": [
+              0.004178301706740295,
+              0.02265447527155489
+            ],
+            "median_nominal_p": 0.457
+          },
+          "pooled_max_assignment": {
+            "power": 11,
+            "with_holm_only": 18,
+            "split_above": 158,
+            "wilson_95": [
+              0.012038074956831065,
+              0.03805766352795906
+            ],
+            "median_nominal_p": 0.416
+          }
+        }
+      },
+      "within": {
+        "completed": 512,
+        "target_cases": 512,
+        "any_pass": 20,
+        "any_wilson_95": [
+          0.0254270798652394,
+          0.05956310087929313
+        ],
+        "methods": {
+          "original_ten_bin": {
+            "power": 10,
+            "with_holm_only": 11,
+            "split_above": 132,
+            "wilson_95": [
+              0.010642921854633282,
+              0.03557565637907435
+            ],
+            "median_nominal_p": 0.492
+          },
+          "separate_body_midpoint_sum": {
+            "power": 8,
+            "with_holm_only": 8,
+            "split_above": 111,
+            "wilson_95": [
+              0.007938224978408945,
+              0.03052603275313371
+            ],
+            "median_nominal_p": 0.532
+          },
+          "pooled_max_orientation": {
+            "power": 3,
+            "with_holm_only": 5,
+            "split_above": 131,
+            "wilson_95": [
+              0.0019946757921860915,
+              0.017083780683944113
+            ],
+            "median_nominal_p": 0.552
+          }
+        }
+      },
+      "status": "complete",
+      "cap_case": null,
+      "maximum_permutation_proposals": 14320,
+      "cache": {
+        "bytes": 13702,
+        "sha256": "104232132b032d14107213e4f098cee207693fb11e53915e879594bc44a0bc8d"
+      },
+      "runtime_seconds": 653.9353687078692
+    },
+    {
+      "cell": 7,
+      "arm": "within",
+      "effect": 0.3,
+      "cases": 384,
+      "rng_stages": [
+        207,
+        307,
+        407
+      ],
+      "between": null,
+      "within": {
+        "completed": 384,
+        "target_cases": 384,
+        "any_pass": 317,
+        "any_wilson_95": [
+          0.7843884286153568,
+          0.8602048563835514
+        ],
+        "methods": {
+          "original_ten_bin": {
+            "power": 33,
+            "with_holm_only": 36,
+            "split_above": 157,
+            "wilson_95": [
+              0.06184545964219032,
+              0.11823188183919844
+            ],
+            "median_nominal_p": 0.316
+          },
+          "separate_body_midpoint_sum": {
+            "power": 165,
+            "with_holm_only": 167,
+            "split_above": 318,
+            "wilson_95": [
+              0.38111226835517237,
+              0.47965558208506337
+            ],
+            "median_nominal_p": 0.043
+          },
+          "pooled_max_orientation": {
+            "power": 303,
+            "with_holm_only": 329,
+            "split_above": 333,
+            "wilson_95": [
+              0.7454960241946053,
+              0.8269028128844252
+            ],
+            "median_nominal_p": 0.001
+          }
+        }
+      },
+      "status": "complete",
+      "cap_case": null,
+      "maximum_permutation_proposals": 7024,
+      "cache": {
+        "bytes": 5796,
+        "sha256": "18083ac74d47b8aadc6296490a0144572cab276dee3be82cdc432894034ef6a4"
+      },
+      "runtime_seconds": 252.9349577499088
+    },
+    {
+      "cell": 5,
+      "arm": "between",
+      "effect": 0.9,
+      "cases": 384,
+      "rng_stages": [
+        205,
+        305,
+        405
+      ],
+      "between": {
+        "completed": 178,
+        "target_cases": 384,
+        "any_pass": 178,
+        "any_wilson_95": [
+          0.978874681023748,
+          0.9999999999999999
+        ],
+        "methods": {
+          "original_max_pair": {
+            "power": 178,
+            "with_holm_only": 178,
+            "split_above": 178,
+            "wilson_95": [
+              0.978874681023748,
+              0.9999999999999999
+            ],
+            "median_nominal_p": 0.001
+          },
+          "pooled_max_assignment": {
+            "power": 178,
+            "with_holm_only": 178,
+            "split_above": 178,
+            "wilson_95": [
+              0.978874681023748,
+              0.9999999999999999
+            ],
+            "median_nominal_p": 0.001
+          }
+        }
+      },
+      "within": null,
+      "status": "time_limit",
+      "cap_case": null,
+      "maximum_permutation_proposals": 0,
+      "cache": {
+        "bytes": 303,
+        "sha256": "8a1e54e439ba6634563c974a479fcb8539979eb576b25655f98a02487bb2abbb"
+      },
+      "runtime_seconds": 108.61900816694833
+    }
+  ],
+  "runtime_seconds": 1018.1353892909829
+}
