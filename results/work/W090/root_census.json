@@ -1,0 +1,510 @@
+{
+  "started_utc": "2026-12-03T12:12:34Z",
+  "ended_utc": "2026-12-03T12:12:43Z",
+  "wall_seconds": 8.502906833,
+  "protocol_sha256": "07796004e7d514a8322249384ca73f7bc01fb460328d75e31d5273a3b836664b",
+  "script_sha256": "0e3429555e210f8e0704995ee9f2b32f79b9e437df2742c73ca50f3856db306a",
+  "directed_rooted_pairs": 893025,
+  "true_move_pairs": 44640,
+  "distant_rooted_pairs": 847440,
+  "rooting_count_histogram": {
+    "9": 105
+  },
+  "ordered_distinct_signature_pairs": 10920,
+  "ordered_distinct_signature_pairs_with_move": 3150,
+  "ordered_distinct_signature_pairs_with_move_and_distant": 3150,
+  "move_rootings_per_distinct_move_compatible_pair": {
+    "9": 360,
+    "11": 2160,
+    "24": 630
+  },
+  "true_move_with_unchanged_signature": {
+    "exact": "82321/1480050",
+    "decimal": 0.05562041822911388
+  },
+  "unchanged_signature_true_move_pairs": 2520,
+  "oracle": {
+    "min_distant_at_75pct_true": {
+      "exact": "774966563/4307320952",
+      "decimal": 0.17991846245870372
+    },
+    "max_true_at_12_5pct_distant": {
+      "exact": "424848509/725224500",
+      "decimal": 0.5858165423258591
+    },
+    "dense_existential_true": {
+      "exact": "1397729/1480050",
+      "decimal": 0.9443795817708861
+    },
+    "dense_existential_distant": {
+      "exact": "2367/9416",
+      "decimal": 0.25138062871707734
+    }
+  },
+  "packet_diagnoses": {
+    "one_move": [
+      {
+        "packet": 1,
+        "generating_roots": [
+          "(0,(1,(((2,5),3),4)))",
+          "(0,((1,4),((2,5),3)))"
+        ],
+        "planted_quartet_differences": 3,
+        "rooted_same": false,
+        "unrooted_same": false,
+        "status": true,
+        "witness": {
+          "left": "(((((0,1),4),3),2),5)",
+          "right": "((((0,(1,4)),3),2),5)",
+          "cut": [
+            0
+          ],
+          "graft_into": [
+            1,
+            4
+          ]
+        },
+        "witness_matches_topologies": [
+          true,
+          true
+        ],
+        "legal_distant_rootings_of_truth": 57
+      },
+      {
+        "packet": 2,
+        "generating_roots": [
+          "((((0,3),(2,4)),5),1)",
+          "(((0,3),((1,4),2)),5)"
+        ],
+        "planted_quartet_differences": 7,
+        "rooted_same": false,
+        "unrooted_same": false,
+        "status": true,
+        "witness": {
+          "left": "((((0,3),(1,5)),2),4)",
+          "right": "(((((0,3),5),2),1),4)",
+          "cut": [
+            1
+          ],
+          "graft_into": [
+            0,
+            2,
+            3,
+            5
+          ]
+        },
+        "witness_matches_topologies": [
+          true,
+          true
+        ],
+        "legal_distant_rootings_of_truth": 70
+      },
+      {
+        "packet": 3,
+        "generating_roots": [
+          "(((0,((2,5),3)),4),1)",
+          "((0,((2,5),3)),(1,4))"
+        ],
+        "planted_quartet_differences": 0,
+        "rooted_same": false,
+        "unrooted_same": true,
+        "status": false,
+        "witness": null,
+        "witness_matches_topologies": null,
+        "legal_distant_rootings_of_truth": 48
+      },
+      {
+        "packet": 4,
+        "generating_roots": [
+          "((((0,3),1),5),(2,4))",
+          "((((0,3),(2,4)),1),5)"
+        ],
+        "planted_quartet_differences": 4,
+        "rooted_same": false,
+        "unrooted_same": false,
+        "status": true,
+        "witness": {
+          "left": "(((((0,3),1),5),2),4)",
+          "right": "((((0,3),(1,5)),2),4)",
+          "cut": [
+            0,
+            3
+          ],
+          "graft_into": [
+            1,
+            5
+          ]
+        },
+        "witness_matches_topologies": [
+          true,
+          true
+        ],
+        "legal_distant_rootings_of_truth": 57
+      },
+      {
+        "packet": 5,
+        "generating_roots": [
+          "(0,(((1,(2,3)),4),5))",
+          "(0,((1,((2,4),3)),5))"
+        ],
+        "planted_quartet_differences": 7,
+        "rooted_same": false,
+        "unrooted_same": false,
+        "status": true,
+        "witness": {
+          "left": "(((((0,5),4),1),2),3)",
+          "right": "((((0,5),1),(2,4)),3)",
+          "cut": [
+            4
+          ],
+          "graft_into": [
+            2
+          ]
+        },
+        "witness_matches_topologies": [
+          true,
+          true
+        ],
+        "legal_distant_rootings_of_truth": 70
+      },
+      {
+        "packet": 6,
+        "generating_roots": [
+          "((((0,4),3),(1,5)),2)",
+          "((((0,4),(1,3)),5),2)"
+        ],
+        "planted_quartet_differences": 7,
+        "rooted_same": false,
+        "unrooted_same": false,
+        "status": true,
+        "witness": {
+          "left": "(((((0,4),3),2),1),5)",
+          "right": "((((0,4),(1,3)),2),5)",
+          "cut": [
+            1
+          ],
+          "graft_into": [
+            3
+          ]
+        },
+        "witness_matches_topologies": [
+          true,
+          true
+        ],
+        "legal_distant_rootings_of_truth": 70
+      },
+      {
+        "packet": 7,
+        "generating_roots": [
+          "(((((0,4),3),5),1),2)",
+          "((((0,3),5),1),(2,4))"
+        ],
+        "planted_quartet_differences": 10,
+        "rooted_same": false,
+        "unrooted_same": false,
+        "status": true,
+        "witness": {
+          "left": "(((((0,4),3),5),1),2)",
+          "right": "(((((0,3),5),1),2),4)",
+          "cut": [
+            4
+          ],
+          "graft_into": [
+            0,
+            1,
+            2,
+            3,
+            5
+          ]
+        },
+        "witness_matches_topologies": [
+          true,
+          true
+        ],
+        "legal_distant_rootings_of_truth": 70
+      },
+      {
+        "packet": 8,
+        "generating_roots": [
+          "((0,((1,5),(3,4))),2)",
+          "((0,(((1,3),5),4)),2)"
+        ],
+        "planted_quartet_differences": 7,
+        "rooted_same": false,
+        "unrooted_same": false,
+        "status": true,
+        "witness": {
+          "left": "((((0,2),(1,5)),3),4)",
+          "right": "(((0,2),((1,3),5)),4)",
+          "cut": [
+            3
+          ],
+          "graft_into": [
+            1
+          ]
+        },
+        "witness_matches_topologies": [
+          true,
+          true
+        ],
+        "legal_distant_rootings_of_truth": 70
+      }
+    ],
+    "fixed": [
+      {
+        "packet": 1,
+        "generating_roots": [
+          "((((0,4),1),(2,3)),5)",
+          "((((0,4),1),(2,3)),5)"
+        ],
+        "planted_quartet_differences": 0,
+        "rooted_same": true,
+        "unrooted_same": true,
+        "status": false,
+        "witness": null,
+        "witness_matches_topologies": null,
+        "legal_distant_rootings_of_truth": 48
+      },
+      {
+        "packet": 2,
+        "generating_roots": [
+          "((((0,4),1),2),(3,5))",
+          "((((0,4),1),2),(3,5))"
+        ],
+        "planted_quartet_differences": 0,
+        "rooted_same": true,
+        "unrooted_same": true,
+        "status": false,
+        "witness": null,
+        "witness_matches_topologies": null,
+        "legal_distant_rootings_of_truth": 48
+      },
+      {
+        "packet": 3,
+        "generating_roots": [
+          "((0,4),(((1,2),5),3))",
+          "((0,4),(((1,2),5),3))"
+        ],
+        "planted_quartet_differences": 0,
+        "rooted_same": true,
+        "unrooted_same": true,
+        "status": false,
+        "witness": null,
+        "witness_matches_topologies": null,
+        "legal_distant_rootings_of_truth": 48
+      },
+      {
+        "packet": 4,
+        "generating_roots": [
+          "((((0,1),5),(3,4)),2)",
+          "((((0,1),5),(3,4)),2)"
+        ],
+        "planted_quartet_differences": 0,
+        "rooted_same": true,
+        "unrooted_same": true,
+        "status": false,
+        "witness": null,
+        "witness_matches_topologies": null,
+        "legal_distant_rootings_of_truth": 48
+      },
+      {
+        "packet": 5,
+        "generating_roots": [
+          "(((((0,4),1),2),3),5)",
+          "(((((0,4),1),2),3),5)"
+        ],
+        "planted_quartet_differences": 0,
+        "rooted_same": true,
+        "unrooted_same": true,
+        "status": false,
+        "witness": null,
+        "witness_matches_topologies": null,
+        "legal_distant_rootings_of_truth": 48
+      },
+      {
+        "packet": 6,
+        "generating_roots": [
+          "((((0,1),4),5),(2,3))",
+          "((((0,1),4),5),(2,3))"
+        ],
+        "planted_quartet_differences": 0,
+        "rooted_same": true,
+        "unrooted_same": true,
+        "status": false,
+        "witness": null,
+        "witness_matches_topologies": null,
+        "legal_distant_rootings_of_truth": 48
+      },
+      {
+        "packet": 7,
+        "generating_roots": [
+          "((((0,2),1),5),(3,4))",
+          "((((0,2),1),5),(3,4))"
+        ],
+        "planted_quartet_differences": 0,
+        "rooted_same": true,
+        "unrooted_same": true,
+        "status": false,
+        "witness": null,
+        "witness_matches_topologies": null,
+        "legal_distant_rootings_of_truth": 48
+      },
+      {
+        "packet": 8,
+        "generating_roots": [
+          "(((0,((2,4),3)),1),5)",
+          "(((0,((2,4),3)),1),5)"
+        ],
+        "planted_quartet_differences": 0,
+        "rooted_same": true,
+        "unrooted_same": true,
+        "status": false,
+        "witness": null,
+        "witness_matches_topologies": null,
+        "legal_distant_rootings_of_truth": 48
+      }
+    ],
+    "distant": [
+      {
+        "packet": 1,
+        "generating_roots": [
+          "((((0,3),1),(2,4)),5)",
+          "((0,(((1,4),3),5)),2)"
+        ],
+        "planted_quartet_differences": 13,
+        "rooted_same": false,
+        "unrooted_same": false,
+        "status": false,
+        "witness": null,
+        "witness_matches_topologies": null,
+        "legal_distant_rootings_of_truth": 81
+      },
+      {
+        "packet": 2,
+        "generating_roots": [
+          "((((0,4),(1,3)),2),5)",
+          "(((0,3),(2,4)),(1,5))"
+        ],
+        "planted_quartet_differences": 12,
+        "rooted_same": false,
+        "unrooted_same": false,
+        "status": false,
+        "witness": null,
+        "witness_matches_topologies": null,
+        "legal_distant_rootings_of_truth": 81
+      },
+      {
+        "packet": 3,
+        "generating_roots": [
+          "((((0,1),5),3),(2,4))",
+          "(0,((((1,2),4),3),5))"
+        ],
+        "planted_quartet_differences": 10,
+        "rooted_same": false,
+        "unrooted_same": false,
+        "status": true,
+        "witness": {
+          "left": "(((((0,1),5),3),2),4)",
+          "right": "((((0,5),3),(1,2)),4)",
+          "cut": [
+            1
+          ],
+          "graft_into": [
+            2
+          ]
+        },
+        "witness_matches_topologies": [
+          true,
+          true
+        ],
+        "legal_distant_rootings_of_truth": 70
+      },
+      {
+        "packet": 4,
+        "generating_roots": [
+          "((((0,5),2),(1,4)),3)",
+          "(((((0,4),1),3),5),2)"
+        ],
+        "planted_quartet_differences": 10,
+        "rooted_same": false,
+        "unrooted_same": false,
+        "status": true,
+        "witness": {
+          "left": "(((((0,5),2),3),1),4)",
+          "right": "((0,(1,((2,5),3))),4)",
+          "cut": [
+            0
+          ],
+          "graft_into": [
+            1,
+            2,
+            3,
+            5
+          ]
+        },
+        "witness_matches_topologies": [
+          true,
+          true
+        ],
+        "legal_distant_rootings_of_truth": 70
+      },
+      {
+        "packet": 5,
+        "generating_roots": [
+          "(((0,4),(1,(2,3))),5)",
+          "(((((0,5),2),4),1),3)"
+        ],
+        "planted_quartet_differences": 10,
+        "rooted_same": false,
+        "unrooted_same": false,
+        "status": false,
+        "witness": null,
+        "witness_matches_topologies": null,
+        "legal_distant_rootings_of_truth": 81
+      },
+      {
+        "packet": 6,
+        "generating_roots": [
+          "(((0,2),((1,3),5)),4)",
+          "(((((0,3),4),1),5),2)"
+        ],
+        "planted_quartet_differences": 13,
+        "rooted_same": false,
+        "unrooted_same": false,
+        "status": false,
+        "witness": null,
+        "witness_matches_topologies": null,
+        "legal_distant_rootings_of_truth": 81
+      },
+      {
+        "packet": 7,
+        "generating_roots": [
+          "(((0,4),(3,5)),(1,2))",
+          "(((0,2),((3,4),5)),1)"
+        ],
+        "planted_quartet_differences": 10,
+        "rooted_same": false,
+        "unrooted_same": false,
+        "status": false,
+        "witness": null,
+        "witness_matches_topologies": null,
+        "legal_distant_rootings_of_truth": 81
+      },
+      {
+        "packet": 8,
+        "generating_roots": [
+          "(((((0,4),5),2),3),1)",
+          "(((((0,1),3),5),4),2)"
+        ],
+        "planted_quartet_differences": 12,
+        "rooted_same": false,
+        "unrooted_same": false,
+        "status": false,
+        "witness": null,
+        "witness_matches_topologies": null,
+        "legal_distant_rootings_of_truth": 81
+      }
+    ]
+  },
+  "independent_pair_census": true
+}

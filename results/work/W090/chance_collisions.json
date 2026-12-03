@@ -1,0 +1,376 @@
+{
+  "started_utc": "2026-12-03T12:22:22Z",
+  "ended_utc": "2026-12-03T12:22:41Z",
+  "wall_seconds": 19.280648458,
+  "protocol_sha256": "1bede6d7bd8efa7c99377d140e9f004ccffa2a2a9be7243be542397e6dd0794d",
+  "script_sha256": "7d3799af23f258dcf46a7a3f7eb24d01701f38c4bc2e08f8eaa418e26733f478",
+  "seeds": [
+    9002138,
+    9002139,
+    9002140
+  ],
+  "arms": {
+    "one_move": {
+      "pairs": 256,
+      "inactive_clocks": 23096,
+      "packets_with_extra_evidence": 98,
+      "paired_flags": {
+        "10": 60,
+        "00": 29,
+        "11": 167
+      },
+      "overview": {
+        "clean": {
+          "flag": 227,
+          "adequate": 256,
+          "incompatible_flanks": 0,
+          "extra_incidences": 0,
+          "extra_clocks": 0
+        },
+        "chance": {
+          "flag": 167,
+          "adequate": 256,
+          "incompatible_flanks": 72,
+          "extra_incidences": 128,
+          "extra_clocks": 122
+        }
+      },
+      "first_created": null,
+      "first_lost": {
+        "replicate": 0,
+        "generating_trees": [
+          "((((0,(2,3)),5),4),1)",
+          "(((0,((1,2),3)),5),4)"
+        ],
+        "informative_clocks": 32,
+        "clean": {
+          "flag": true,
+          "adequate": true,
+          "incompatible_flanks": 0,
+          "extra_incidences": 0,
+          "extra_clocks": 0,
+          "extras": {},
+          "output": {
+            "splits": [
+              7,
+              11
+            ],
+            "clocks": [
+              12,
+              20
+            ],
+            "incidences": [
+              12,
+              20
+            ],
+            "supporting_trees": [
+              27,
+              9
+            ],
+            "combined_trees": 0,
+            "adequate": true,
+            "witness": {
+              "left": "((((0,(2,3)),5),1),4)",
+              "right": "(((0,((1,2),3)),5),4)",
+              "cut": [
+                1
+              ],
+              "graft_into": [
+                2
+              ]
+            },
+            "score": 7
+          }
+        },
+        "chance": {
+          "flag": false,
+          "adequate": true,
+          "incompatible_flanks": 1,
+          "extra_incidences": 1,
+          "extra_clocks": 1,
+          "extras": {
+            "03|25": [
+              101
+            ]
+          },
+          "output": {
+            "splits": [
+              7,
+              12
+            ],
+            "clocks": [
+              12,
+              21
+            ],
+            "incidences": [
+              12,
+              21
+            ],
+            "supporting_trees": [
+              27,
+              0
+            ],
+            "combined_trees": 0,
+            "adequate": true,
+            "witness": null,
+            "score": 0
+          }
+        }
+      }
+    },
+    "fixed": {
+      "pairs": 256,
+      "inactive_clocks": 23114,
+      "packets_with_extra_evidence": 111,
+      "paired_flags": {
+        "00": 253,
+        "01": 3
+      },
+      "overview": {
+        "clean": {
+          "flag": 0,
+          "adequate": 256,
+          "incompatible_flanks": 0,
+          "extra_incidences": 0,
+          "extra_clocks": 0
+        },
+        "chance": {
+          "flag": 3,
+          "adequate": 256,
+          "incompatible_flanks": 80,
+          "extra_incidences": 144,
+          "extra_clocks": 142
+        }
+      },
+      "first_created": {
+        "replicate": 90,
+        "generating_trees": [
+          "(((0,(2,3)),(1,5)),4)",
+          "(((0,(2,3)),(1,5)),4)"
+        ],
+        "informative_clocks": 30,
+        "clean": {
+          "flag": false,
+          "adequate": true,
+          "incompatible_flanks": 0,
+          "extra_incidences": 0,
+          "extra_clocks": 0,
+          "extras": {},
+          "output": {
+            "splits": [
+              10,
+              10
+            ],
+            "clocks": [
+              15,
+              15
+            ],
+            "incidences": [
+              15,
+              15
+            ],
+            "supporting_trees": [
+              9,
+              27
+            ],
+            "combined_trees": 9,
+            "adequate": true,
+            "witness": null,
+            "score": 0
+          }
+        },
+        "chance": {
+          "flag": true,
+          "adequate": true,
+          "incompatible_flanks": 0,
+          "extra_incidences": 1,
+          "extra_clocks": 1,
+          "extras": {
+            "03|25": [
+              118
+            ]
+          },
+          "output": {
+            "splits": [
+              10,
+              11
+            ],
+            "clocks": [
+              15,
+              16
+            ],
+            "incidences": [
+              15,
+              16
+            ],
+            "supporting_trees": [
+              9,
+              9
+            ],
+            "combined_trees": 0,
+            "adequate": true,
+            "witness": {
+              "left": "((((0,(2,3)),4),1),5)",
+              "right": "(((((0,3),2),4),1),5)",
+              "cut": [
+                0
+              ],
+              "graft_into": [
+                3
+              ]
+            },
+            "score": 10
+          }
+        }
+      },
+      "first_lost": null
+    },
+    "distant": {
+      "pairs": 256,
+      "inactive_clocks": 23182,
+      "packets_with_extra_evidence": 114,
+      "paired_flags": {
+        "00": 174,
+        "10": 35,
+        "11": 47
+      },
+      "overview": {
+        "clean": {
+          "flag": 82,
+          "adequate": 256,
+          "incompatible_flanks": 0,
+          "extra_incidences": 0,
+          "extra_clocks": 0
+        },
+        "chance": {
+          "flag": 47,
+          "adequate": 256,
+          "incompatible_flanks": 90,
+          "extra_incidences": 163,
+          "extra_clocks": 157
+        }
+      },
+      "first_created": null,
+      "first_lost": {
+        "replicate": 1,
+        "generating_trees": [
+          "((0,(((2,5),3),4)),1)",
+          "((0,4),((1,3),(2,5)))"
+        ],
+        "informative_clocks": 34,
+        "clean": {
+          "flag": true,
+          "adequate": true,
+          "incompatible_flanks": 0,
+          "extra_incidences": 0,
+          "extra_clocks": 0,
+          "extras": {},
+          "output": {
+            "splits": [
+              13,
+              10
+            ],
+            "clocks": [
+              18,
+              16
+            ],
+            "incidences": [
+              18,
+              16
+            ],
+            "supporting_trees": [
+              9,
+              9
+            ],
+            "combined_trees": 0,
+            "adequate": true,
+            "witness": {
+              "left": "(((((0,1),4),3),2),5)",
+              "right": "((((0,4),(1,3)),2),5)",
+              "cut": [
+                1
+              ],
+              "graft_into": [
+                3
+              ]
+            },
+            "score": 10
+          }
+        },
+        "chance": {
+          "flag": false,
+          "adequate": true,
+          "incompatible_flanks": 2,
+          "extra_incidences": 2,
+          "extra_clocks": 2,
+          "extras": {
+            "03|12": [
+              54
+            ],
+            "02|14": [
+              74
+            ]
+          },
+          "output": {
+            "splits": [
+              14,
+              11
+            ],
+            "clocks": [
+              19,
+              17
+            ],
+            "incidences": [
+              19,
+              17
+            ],
+            "supporting_trees": [
+              0,
+              0
+            ],
+            "combined_trees": 0,
+            "adequate": true,
+            "witness": null,
+            "score": 0
+          }
+        }
+      }
+    }
+  },
+  "exact_iid_clock": {
+    "probability_nonempty": {
+      "exact": "24411400/3939040643",
+      "decimal": 0.006197295791649439
+    },
+    "expected_incidences": {
+      "exact": "3690/571787",
+      "decimal": 0.00645345207218772
+    },
+    "exact_multiplicity_numerators": {
+      "0": 324914227169,
+      "1": 1984629600,
+      "3": 41346450,
+      "6": 102090,
+      "9": 68060
+    },
+    "denominator": 326940373369
+  },
+  "ideal_8_per_arm_gate": {
+    "one_move_pass": {
+      "exact": "7615360379430215800934349729407239938130575334327/7675202513470412574658217439436416679687500000000",
+      "decimal": 0.9922031850058457
+    },
+    "distant_pass": {
+      "exact": "22470632401007742921377214246265/61791907031128081133506706538496",
+      "decimal": 0.36365008753796857
+    },
+    "fixed_pass": {
+      "exact": "1",
+      "decimal": 1.0
+    },
+    "combined_pass": {
+      "exact": "34224392737475045246314929143001321587479011425578988476024234551411191937207731/94853080031488861524062546424046799130449827558325100060557574144000000000000000",
+      "decimal": 0.36081477508282706
+    }
+  }
+}
