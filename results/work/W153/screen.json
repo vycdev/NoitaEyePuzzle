@@ -1,0 +1,3827 @@
+{
+  "audit": {
+    "audit_cpu_seconds": 471.162527,
+    "audit_wall_seconds": 534.033257542,
+    "counts": {
+      "f5_candidates": 13568,
+      "f83_emissions": 20352,
+      "f83_pruned": 768,
+      "f83_survivors": 318,
+      "f83_witnesses": 318
+    },
+    "interrupted_audit_cpu_upper_bound": 330.0,
+    "seal": {
+      "forecasts_sha256": "ab2d4dc05001ed67a5a7c5b0925690e1182807cee75e84cab83b8edd0a46e982",
+      "public_sha256": "3937c6b994ed36872e581128736652e4c851dc8ef503e702fbfdf4696280f027"
+    },
+    "solve_cpu_seconds": 121.98064400000001,
+    "solve_wall_seconds": 122.883857208,
+    "trial_cpu_seconds": 923.1431709999999,
+    "trial_wall_seconds": 986.91711475
+  },
+  "cases": {
+    "EN0": {
+      "arms": {
+        "clean": {
+          "errors": [],
+          "id": "a8de52d4bb05de84",
+          "rounds": {
+            "20": {
+              "correct_unique": false,
+              "excluded": false,
+              "named": [
+                [
+                  27,
+                  59,
+                  59
+                ],
+                [
+                  29,
+                  63,
+                  63
+                ],
+                [
+                  31,
+                  53,
+                  53
+                ]
+              ],
+              "survivors": [
+                218,
+                897,
+                1656
+              ],
+              "true_index": 897,
+              "true_retained": true,
+              "wrong_unique": false
+            },
+            "26": {
+              "correct_unique": true,
+              "excluded": false,
+              "named": [
+                [
+                  27,
+                  59,
+                  59
+                ],
+                [
+                  29,
+                  63,
+                  63
+                ],
+                [
+                  31,
+                  53,
+                  53
+                ]
+              ],
+              "survivors": [
+                897
+              ],
+              "true_index": 897,
+              "true_retained": true,
+              "wrong_unique": false
+            }
+          }
+        },
+        "one": {
+          "errors": [
+            [
+              18,
+              2,
+              0
+            ]
+          ],
+          "id": "2f7894f4057c4ace",
+          "rounds": {
+            "20": {
+              "correct_unique": true,
+              "excluded": false,
+              "named": [
+                [
+                  27,
+                  59,
+                  59
+                ],
+                [
+                  29,
+                  63,
+                  63
+                ],
+                [
+                  31,
+                  53,
+                  53
+                ]
+              ],
+              "survivors": [
+                897
+              ],
+              "true_index": 897,
+              "true_retained": true,
+              "wrong_unique": false
+            },
+            "26": {
+              "correct_unique": true,
+              "excluded": false,
+              "named": [
+                [
+                  27,
+                  59,
+                  59
+                ],
+                [
+                  29,
+                  63,
+                  63
+                ],
+                [
+                  31,
+                  53,
+                  53
+                ]
+              ],
+              "survivors": [
+                897
+              ],
+              "true_index": 897,
+              "true_retained": true,
+              "wrong_unique": false
+            }
+          }
+        },
+        "three": {
+          "errors": [
+            [
+              1,
+              2,
+              1
+            ],
+            [
+              10,
+              0,
+              2
+            ],
+            [
+              15,
+              2,
+              1
+            ]
+          ],
+          "id": "4a5b2aadcc0eb1eb",
+          "rounds": {
+            "20": {
+              "correct_unique": false,
+              "excluded": true,
+              "named": [],
+              "survivors": [],
+              "true_index": null,
+              "true_retained": null,
+              "wrong_unique": false
+            },
+            "26": {
+              "correct_unique": false,
+              "excluded": true,
+              "named": [],
+              "survivors": [],
+              "true_index": null,
+              "true_retained": null,
+              "wrong_unique": false
+            }
+          }
+        },
+        "two": {
+          "errors": [
+            [
+              2,
+              2,
+              1
+            ],
+            [
+              16,
+              0,
+              1
+            ]
+          ],
+          "id": "60de7a8559cce563",
+          "rounds": {
+            "20": {
+              "correct_unique": true,
+              "excluded": false,
+              "named": [
+                [
+                  27,
+                  59,
+                  59
+                ],
+                [
+                  29,
+                  63,
+                  63
+                ],
+                [
+                  31,
+                  53,
+                  53
+                ]
+              ],
+              "survivors": [
+                1515
+              ],
+              "true_index": 1515,
+              "true_retained": true,
+              "wrong_unique": false
+            },
+            "26": {
+              "correct_unique": true,
+              "excluded": false,
+              "named": [
+                [
+                  27,
+                  59,
+                  59
+                ],
+                [
+                  29,
+                  63,
+                  63
+                ],
+                [
+                  31,
+                  53,
+                  53
+                ]
+              ],
+              "survivors": [
+                1515
+              ],
+              "true_index": 1515,
+              "true_retained": true,
+              "wrong_unique": false
+            }
+          }
+        }
+      },
+      "source": [
+        {
+          "index": 6756,
+          "last_line": 20241,
+          "line": 20240,
+          "rune": 38
+        },
+        {
+          "index": 8851,
+          "last_line": 20633,
+          "line": 20631,
+          "rune": 39
+        }
+      ]
+    },
+    "EN1": {
+      "arms": {
+        "clean": {
+          "errors": [],
+          "id": "7ec4d0c605566520",
+          "rounds": {
+            "20": {
+              "correct_unique": false,
+              "excluded": false,
+              "named": [],
+              "survivors": [
+                111,
+                940,
+                944,
+                945,
+                946,
+                947,
+                948,
+                949,
+                951,
+                963,
+                972,
+                974,
+                976,
+                977,
+                978,
+                979,
+                982,
+                983,
+                984,
+                985,
+                1548,
+                1657,
+                1711
+              ],
+              "true_index": 974,
+              "true_retained": true,
+              "wrong_unique": false
+            },
+            "26": {
+              "correct_unique": false,
+              "excluded": false,
+              "named": [
+                [
+                  27,
+                  9,
+                  9
+                ],
+                [
+                  28,
+                  49,
+                  49
+                ],
+                [
+                  29,
+                  4,
+                  4
+                ]
+              ],
+              "survivors": [
+                111,
+                974,
+                1548,
+                1657,
+                1711
+              ],
+              "true_index": 974,
+              "true_retained": true,
+              "wrong_unique": false
+            }
+          }
+        },
+        "one": {
+          "errors": [
+            [
+              12,
+              0,
+              3
+            ]
+          ],
+          "id": "65a350839d3e3559",
+          "rounds": {
+            "20": {
+              "correct_unique": false,
+              "excluded": false,
+              "named": [],
+              "survivors": [
+                838,
+                843,
+                845,
+                847,
+                848
+              ],
+              "true_index": 845,
+              "true_retained": true,
+              "wrong_unique": false
+            },
+            "26": {
+              "correct_unique": true,
+              "excluded": false,
+              "named": [
+                [
+                  27,
+                  9,
+                  9
+                ],
+                [
+                  28,
+                  49,
+                  49
+                ],
+                [
+                  29,
+                  4,
+                  4
+                ]
+              ],
+              "survivors": [
+                845
+              ],
+              "true_index": 845,
+              "true_retained": true,
+              "wrong_unique": false
+            }
+          }
+        },
+        "three": {
+          "errors": [
+            [
+              2,
+              1,
+              2
+            ],
+            [
+              7,
+              1,
+              3
+            ],
+            [
+              10,
+              2,
+              0
+            ]
+          ],
+          "id": "45559062f54d36b0",
+          "rounds": {
+            "20": {
+              "correct_unique": false,
+              "excluded": true,
+              "named": [],
+              "survivors": [],
+              "true_index": null,
+              "true_retained": null,
+              "wrong_unique": false
+            },
+            "26": {
+              "correct_unique": false,
+              "excluded": true,
+              "named": [],
+              "survivors": [],
+              "true_index": null,
+              "true_retained": null,
+              "wrong_unique": false
+            }
+          }
+        },
+        "two": {
+          "errors": [
+            [
+              17,
+              2,
+              3
+            ],
+            [
+              19,
+              2,
+              1
+            ]
+          ],
+          "id": "82ce56040fcc9f86",
+          "rounds": {
+            "20": {
+              "correct_unique": false,
+              "excluded": false,
+              "named": [],
+              "survivors": [
+                111,
+                942,
+                945,
+                947,
+                957,
+                966,
+                968,
+                970,
+                979,
+                980,
+                981,
+                982,
+                984,
+                1657,
+                1711
+              ],
+              "true_index": 968,
+              "true_retained": true,
+              "wrong_unique": false
+            },
+            "26": {
+              "correct_unique": true,
+              "excluded": false,
+              "named": [
+                [
+                  27,
+                  9,
+                  9
+                ],
+                [
+                  28,
+                  49,
+                  49
+                ],
+                [
+                  29,
+                  4,
+                  4
+                ]
+              ],
+              "survivors": [
+                968
+              ],
+              "true_index": 968,
+              "true_retained": true,
+              "wrong_unique": false
+            }
+          }
+        }
+      },
+      "source": [
+        {
+          "index": 3573,
+          "last_line": 19088,
+          "line": 19087,
+          "rune": 35
+        },
+        {
+          "index": 2193,
+          "last_line": 19031,
+          "line": 19030,
+          "rune": 35
+        }
+      ]
+    },
+    "EN2": {
+      "arms": {
+        "clean": {
+          "errors": [],
+          "id": "07f966e741f94697",
+          "rounds": {
+            "20": {
+              "correct_unique": true,
+              "excluded": false,
+              "named": [
+                [
+                  28,
+                  79,
+                  79
+                ],
+                [
+                  29,
+                  55,
+                  55
+                ],
+                [
+                  30,
+                  0,
+                  0
+                ]
+              ],
+              "survivors": [
+                707
+              ],
+              "true_index": 707,
+              "true_retained": true,
+              "wrong_unique": false
+            },
+            "26": {
+              "correct_unique": true,
+              "excluded": false,
+              "named": [
+                [
+                  28,
+                  79,
+                  79
+                ],
+                [
+                  29,
+                  55,
+                  55
+                ],
+                [
+                  30,
+                  0,
+                  0
+                ]
+              ],
+              "survivors": [
+                707
+              ],
+              "true_index": 707,
+              "true_retained": true,
+              "wrong_unique": false
+            }
+          }
+        },
+        "one": {
+          "errors": [
+            [
+              13,
+              0,
+              2
+            ]
+          ],
+          "id": "0367a7d5022ab282",
+          "rounds": {
+            "20": {
+              "correct_unique": true,
+              "excluded": false,
+              "named": [
+                [
+                  28,
+                  79,
+                  79
+                ],
+                [
+                  29,
+                  55,
+                  55
+                ],
+                [
+                  30,
+                  0,
+                  0
+                ]
+              ],
+              "survivors": [
+                623
+              ],
+              "true_index": 623,
+              "true_retained": true,
+              "wrong_unique": false
+            },
+            "26": {
+              "correct_unique": true,
+              "excluded": false,
+              "named": [
+                [
+                  28,
+                  79,
+                  79
+                ],
+                [
+                  29,
+                  55,
+                  55
+                ],
+                [
+                  30,
+                  0,
+                  0
+                ]
+              ],
+              "survivors": [
+                623
+              ],
+              "true_index": 623,
+              "true_retained": true,
+              "wrong_unique": false
+            }
+          }
+        },
+        "three": {
+          "errors": [
+            [
+              0,
+              0,
+              2
+            ],
+            [
+              9,
+              0,
+              1
+            ],
+            [
+              11,
+              2,
+              1
+            ]
+          ],
+          "id": "926a6db53b7e6cad",
+          "rounds": {
+            "20": {
+              "correct_unique": false,
+              "excluded": true,
+              "named": [],
+              "survivors": [],
+              "true_index": null,
+              "true_retained": null,
+              "wrong_unique": false
+            },
+            "26": {
+              "correct_unique": false,
+              "excluded": true,
+              "named": [],
+              "survivors": [],
+              "true_index": null,
+              "true_retained": null,
+              "wrong_unique": false
+            }
+          }
+        },
+        "two": {
+          "errors": [
+            [
+              6,
+              3,
+              1
+            ],
+            [
+              17,
+              0,
+              1
+            ]
+          ],
+          "id": "b9a12fcaa313651b",
+          "rounds": {
+            "20": {
+              "correct_unique": true,
+              "excluded": false,
+              "named": [
+                [
+                  28,
+                  79,
+                  79
+                ],
+                [
+                  29,
+                  55,
+                  55
+                ],
+                [
+                  30,
+                  0,
+                  0
+                ]
+              ],
+              "survivors": [
+                1016
+              ],
+              "true_index": 1016,
+              "true_retained": true,
+              "wrong_unique": false
+            },
+            "26": {
+              "correct_unique": true,
+              "excluded": false,
+              "named": [
+                [
+                  28,
+                  79,
+                  79
+                ],
+                [
+                  29,
+                  55,
+                  55
+                ],
+                [
+                  30,
+                  0,
+                  0
+                ]
+              ],
+              "survivors": [
+                1016
+              ],
+              "true_index": 1016,
+              "true_retained": true,
+              "wrong_unique": false
+            }
+          }
+        }
+      },
+      "source": [
+        {
+          "index": 1765,
+          "last_line": 18752,
+          "line": 18751,
+          "rune": 34
+        },
+        {
+          "index": 6700,
+          "last_line": 17754,
+          "line": 17753,
+          "rune": 31
+        }
+      ]
+    },
+    "EN3": {
+      "arms": {
+        "clean": {
+          "errors": [],
+          "id": "51614262273e0c69",
+          "rounds": {
+            "20": {
+              "correct_unique": false,
+              "excluded": false,
+              "named": [],
+              "survivors": [
+                933,
+                934,
+                935,
+                937,
+                939,
+                940,
+                941,
+                945,
+                946,
+                947,
+                948,
+                965,
+                966,
+                968,
+                969,
+                970,
+                973,
+                974,
+                975,
+                976,
+                978,
+                983,
+                984,
+                986,
+                988,
+                989,
+                1713
+              ],
+              "true_index": 973,
+              "true_retained": true,
+              "wrong_unique": false
+            },
+            "26": {
+              "correct_unique": false,
+              "excluded": false,
+              "named": [
+                [
+                  27,
+                  65,
+                  65
+                ],
+                [
+                  29,
+                  10,
+                  10
+                ]
+              ],
+              "survivors": [
+                973,
+                1713
+              ],
+              "true_index": 973,
+              "true_retained": true,
+              "wrong_unique": false
+            }
+          }
+        },
+        "one": {
+          "errors": [
+            [
+              2,
+              3,
+              2
+            ]
+          ],
+          "id": "8f89b57eb3884c2d",
+          "rounds": {
+            "20": {
+              "correct_unique": false,
+              "excluded": false,
+              "named": [],
+              "survivors": [
+                1566,
+                1567,
+                1570,
+                1571,
+                1573,
+                1574,
+                1575,
+                1577
+              ],
+              "true_index": 1573,
+              "true_retained": true,
+              "wrong_unique": false
+            },
+            "26": {
+              "correct_unique": true,
+              "excluded": false,
+              "named": [
+                [
+                  27,
+                  65,
+                  65
+                ],
+                [
+                  29,
+                  10,
+                  10
+                ]
+              ],
+              "survivors": [
+                1573
+              ],
+              "true_index": 1573,
+              "true_retained": true,
+              "wrong_unique": false
+            }
+          }
+        },
+        "three": {
+          "errors": [
+            [
+              6,
+              1,
+              0
+            ],
+            [
+              13,
+              3,
+              1
+            ],
+            [
+              18,
+              2,
+              1
+            ]
+          ],
+          "id": "a86fcee30c0ef211",
+          "rounds": {
+            "20": {
+              "correct_unique": false,
+              "excluded": false,
+              "named": [
+                [
+                  26,
+                  41,
+                  15
+                ],
+                [
+                  27,
+                  72,
+                  65
+                ]
+              ],
+              "survivors": [
+                1286
+              ],
+              "true_index": null,
+              "true_retained": null,
+              "wrong_unique": true
+            },
+            "26": {
+              "correct_unique": false,
+              "excluded": true,
+              "named": [],
+              "survivors": [],
+              "true_index": null,
+              "true_retained": null,
+              "wrong_unique": false
+            }
+          }
+        },
+        "two": {
+          "errors": [
+            [
+              2,
+              3,
+              0
+            ],
+            [
+              10,
+              0,
+              3
+            ]
+          ],
+          "id": "74f23c8e870ab24b",
+          "rounds": {
+            "20": {
+              "correct_unique": false,
+              "excluded": false,
+              "named": [
+                [
+                  27,
+                  65,
+                  65
+                ]
+              ],
+              "survivors": [
+                986,
+                1555
+              ],
+              "true_index": 1555,
+              "true_retained": true,
+              "wrong_unique": false
+            },
+            "26": {
+              "correct_unique": true,
+              "excluded": false,
+              "named": [
+                [
+                  27,
+                  65,
+                  65
+                ],
+                [
+                  29,
+                  10,
+                  10
+                ]
+              ],
+              "survivors": [
+                1555
+              ],
+              "true_index": 1555,
+              "true_retained": true,
+              "wrong_unique": false
+            }
+          }
+        }
+      },
+      "source": [
+        {
+          "index": 4166,
+          "last_line": 19871,
+          "line": 19870,
+          "rune": 37
+        },
+        {
+          "index": 893,
+          "last_line": 20308,
+          "line": 20307,
+          "rune": 39
+        }
+      ]
+    },
+    "EN4": {
+      "arms": {
+        "clean": {
+          "errors": [],
+          "id": "2d716c66c23357b3",
+          "rounds": {
+            "20": {
+              "correct_unique": false,
+              "excluded": false,
+              "named": [
+                [
+                  26,
+                  12,
+                  12
+                ],
+                [
+                  31,
+                  23,
+                  23
+                ]
+              ],
+              "survivors": [
+                852,
+                1655,
+                1715
+              ],
+              "true_index": 852,
+              "true_retained": true,
+              "wrong_unique": false
+            },
+            "26": {
+              "correct_unique": false,
+              "excluded": false,
+              "named": [
+                [
+                  26,
+                  12,
+                  12
+                ],
+                [
+                  31,
+                  23,
+                  23
+                ]
+              ],
+              "survivors": [
+                852,
+                1655,
+                1715
+              ],
+              "true_index": 852,
+              "true_retained": true,
+              "wrong_unique": false
+            }
+          }
+        },
+        "one": {
+          "errors": [
+            [
+              19,
+              3,
+              1
+            ]
+          ],
+          "id": "5f06a6b65b411e8e",
+          "rounds": {
+            "20": {
+              "correct_unique": true,
+              "excluded": false,
+              "named": [
+                [
+                  26,
+                  12,
+                  12
+                ],
+                [
+                  31,
+                  23,
+                  23
+                ]
+              ],
+              "survivors": [
+                852
+              ],
+              "true_index": 852,
+              "true_retained": true,
+              "wrong_unique": false
+            },
+            "26": {
+              "correct_unique": true,
+              "excluded": false,
+              "named": [
+                [
+                  26,
+                  12,
+                  12
+                ],
+                [
+                  31,
+                  23,
+                  23
+                ]
+              ],
+              "survivors": [
+                852
+              ],
+              "true_index": 852,
+              "true_retained": true,
+              "wrong_unique": false
+            }
+          }
+        },
+        "three": {
+          "errors": [
+            [
+              1,
+              2,
+              3
+            ],
+            [
+              6,
+              3,
+              2
+            ],
+            [
+              18,
+              3,
+              2
+            ]
+          ],
+          "id": "ac6605ab6f05cbb3",
+          "rounds": {
+            "20": {
+              "correct_unique": false,
+              "excluded": true,
+              "named": [],
+              "survivors": [],
+              "true_index": null,
+              "true_retained": null,
+              "wrong_unique": false
+            },
+            "26": {
+              "correct_unique": false,
+              "excluded": true,
+              "named": [],
+              "survivors": [],
+              "true_index": null,
+              "true_retained": null,
+              "wrong_unique": false
+            }
+          }
+        },
+        "two": {
+          "errors": [
+            [
+              7,
+              2,
+              3
+            ],
+            [
+              8,
+              0,
+              3
+            ]
+          ],
+          "id": "bc105b3325ef83a6",
+          "rounds": {
+            "20": {
+              "correct_unique": true,
+              "excluded": false,
+              "named": [
+                [
+                  26,
+                  12,
+                  12
+                ],
+                [
+                  31,
+                  23,
+                  23
+                ]
+              ],
+              "survivors": [
+                650
+              ],
+              "true_index": 650,
+              "true_retained": true,
+              "wrong_unique": false
+            },
+            "26": {
+              "correct_unique": true,
+              "excluded": false,
+              "named": [
+                [
+                  26,
+                  12,
+                  12
+                ],
+                [
+                  31,
+                  23,
+                  23
+                ]
+              ],
+              "survivors": [
+                650
+              ],
+              "true_index": 650,
+              "true_retained": true,
+              "wrong_unique": false
+            }
+          }
+        }
+      },
+      "source": [
+        {
+          "index": 623,
+          "last_line": 20297,
+          "line": 20296,
+          "rune": 39
+        },
+        {
+          "index": 2205,
+          "last_line": 20363,
+          "line": 20361,
+          "rune": 39
+        }
+      ]
+    },
+    "EN5": {
+      "arms": {
+        "clean": {
+          "errors": [],
+          "id": "ccbaeafbec2333de",
+          "rounds": {
+            "20": {
+              "correct_unique": true,
+              "excluded": false,
+              "named": [],
+              "survivors": [
+                722
+              ],
+              "true_index": 722,
+              "true_retained": true,
+              "wrong_unique": false
+            },
+            "26": {
+              "correct_unique": true,
+              "excluded": false,
+              "named": [],
+              "survivors": [
+                722
+              ],
+              "true_index": 722,
+              "true_retained": true,
+              "wrong_unique": false
+            }
+          }
+        },
+        "one": {
+          "errors": [
+            [
+              1,
+              0,
+              2
+            ]
+          ],
+          "id": "e308f32fb29b1819",
+          "rounds": {
+            "20": {
+              "correct_unique": true,
+              "excluded": false,
+              "named": [],
+              "survivors": [
+                26
+              ],
+              "true_index": 26,
+              "true_retained": true,
+              "wrong_unique": false
+            },
+            "26": {
+              "correct_unique": true,
+              "excluded": false,
+              "named": [],
+              "survivors": [
+                26
+              ],
+              "true_index": 26,
+              "true_retained": true,
+              "wrong_unique": false
+            }
+          }
+        },
+        "three": {
+          "errors": [
+            [
+              7,
+              0,
+              3
+            ],
+            [
+              10,
+              3,
+              2
+            ],
+            [
+              16,
+              2,
+              1
+            ]
+          ],
+          "id": "f0b6ff28151ea8b8",
+          "rounds": {
+            "20": {
+              "correct_unique": false,
+              "excluded": true,
+              "named": [],
+              "survivors": [],
+              "true_index": null,
+              "true_retained": null,
+              "wrong_unique": false
+            },
+            "26": {
+              "correct_unique": false,
+              "excluded": true,
+              "named": [],
+              "survivors": [],
+              "true_index": null,
+              "true_retained": null,
+              "wrong_unique": false
+            }
+          }
+        },
+        "two": {
+          "errors": [
+            [
+              6,
+              0,
+              3
+            ],
+            [
+              17,
+              0,
+              1
+            ]
+          ],
+          "id": "a25e165b911fa4cb",
+          "rounds": {
+            "20": {
+              "correct_unique": true,
+              "excluded": false,
+              "named": [],
+              "survivors": [
+                482
+              ],
+              "true_index": 482,
+              "true_retained": true,
+              "wrong_unique": false
+            },
+            "26": {
+              "correct_unique": true,
+              "excluded": false,
+              "named": [],
+              "survivors": [
+                482
+              ],
+              "true_index": 482,
+              "true_retained": true,
+              "wrong_unique": false
+            }
+          }
+        }
+      },
+      "source": [
+        {
+          "index": 1769,
+          "last_line": 20774,
+          "line": 20773,
+          "rune": 40
+        },
+        {
+          "index": 4506,
+          "last_line": 20144,
+          "line": 20143,
+          "rune": 38
+        }
+      ]
+    },
+    "EN6": {
+      "arms": {
+        "clean": {
+          "errors": [],
+          "id": "ba73eacc0e716cbc",
+          "rounds": {
+            "20": {
+              "correct_unique": false,
+              "excluded": false,
+              "named": [
+                [
+                  28,
+                  40,
+                  40
+                ],
+                [
+                  29,
+                  6,
+                  6
+                ]
+              ],
+              "survivors": [
+                580,
+                1655
+              ],
+              "true_index": 580,
+              "true_retained": true,
+              "wrong_unique": false
+            },
+            "26": {
+              "correct_unique": false,
+              "excluded": false,
+              "named": [
+                [
+                  28,
+                  40,
+                  40
+                ],
+                [
+                  29,
+                  6,
+                  6
+                ]
+              ],
+              "survivors": [
+                580,
+                1655
+              ],
+              "true_index": 580,
+              "true_retained": true,
+              "wrong_unique": false
+            }
+          }
+        },
+        "one": {
+          "errors": [
+            [
+              7,
+              2,
+              1
+            ]
+          ],
+          "id": "39bd7cbc66cd0c3a",
+          "rounds": {
+            "20": {
+              "correct_unique": true,
+              "excluded": false,
+              "named": [
+                [
+                  28,
+                  40,
+                  40
+                ],
+                [
+                  29,
+                  6,
+                  6
+                ]
+              ],
+              "survivors": [
+                1051
+              ],
+              "true_index": 1051,
+              "true_retained": true,
+              "wrong_unique": false
+            },
+            "26": {
+              "correct_unique": true,
+              "excluded": false,
+              "named": [
+                [
+                  28,
+                  40,
+                  40
+                ],
+                [
+                  29,
+                  6,
+                  6
+                ]
+              ],
+              "survivors": [
+                1051
+              ],
+              "true_index": 1051,
+              "true_retained": true,
+              "wrong_unique": false
+            }
+          }
+        },
+        "three": {
+          "errors": [
+            [
+              1,
+              2,
+              0
+            ],
+            [
+              3,
+              1,
+              3
+            ],
+            [
+              17,
+              2,
+              0
+            ]
+          ],
+          "id": "f779204d2f90a68f",
+          "rounds": {
+            "20": {
+              "correct_unique": false,
+              "excluded": true,
+              "named": [],
+              "survivors": [],
+              "true_index": null,
+              "true_retained": null,
+              "wrong_unique": false
+            },
+            "26": {
+              "correct_unique": false,
+              "excluded": true,
+              "named": [],
+              "survivors": [],
+              "true_index": null,
+              "true_retained": null,
+              "wrong_unique": false
+            }
+          }
+        },
+        "two": {
+          "errors": [
+            [
+              12,
+              1,
+              0
+            ],
+            [
+              17,
+              2,
+              1
+            ]
+          ],
+          "id": "e8901492f75be546",
+          "rounds": {
+            "20": {
+              "correct_unique": true,
+              "excluded": false,
+              "named": [
+                [
+                  28,
+                  40,
+                  40
+                ],
+                [
+                  29,
+                  6,
+                  6
+                ]
+              ],
+              "survivors": [
+                723
+              ],
+              "true_index": 723,
+              "true_retained": true,
+              "wrong_unique": false
+            },
+            "26": {
+              "correct_unique": true,
+              "excluded": false,
+              "named": [
+                [
+                  28,
+                  40,
+                  40
+                ],
+                [
+                  29,
+                  6,
+                  6
+                ]
+              ],
+              "survivors": [
+                723
+              ],
+              "true_index": 723,
+              "true_retained": true,
+              "wrong_unique": false
+            }
+          }
+        }
+      },
+      "source": [
+        {
+          "index": 1968,
+          "last_line": 19414,
+          "line": 19413,
+          "rune": 36
+        },
+        {
+          "index": 8349,
+          "last_line": 20612,
+          "line": 20610,
+          "rune": 39
+        }
+      ]
+    },
+    "EN7": {
+      "arms": {
+        "clean": {
+          "errors": [],
+          "id": "2d543c45e0f257b1",
+          "rounds": {
+            "20": {
+              "correct_unique": true,
+              "excluded": false,
+              "named": [
+                [
+                  27,
+                  72,
+                  72
+                ],
+                [
+                  29,
+                  4,
+                  4
+                ]
+              ],
+              "survivors": [
+                939
+              ],
+              "true_index": 939,
+              "true_retained": true,
+              "wrong_unique": false
+            },
+            "26": {
+              "correct_unique": true,
+              "excluded": false,
+              "named": [
+                [
+                  27,
+                  72,
+                  72
+                ],
+                [
+                  29,
+                  4,
+                  4
+                ]
+              ],
+              "survivors": [
+                939
+              ],
+              "true_index": 939,
+              "true_retained": true,
+              "wrong_unique": false
+            }
+          }
+        },
+        "one": {
+          "errors": [
+            [
+              11,
+              2,
+              1
+            ]
+          ],
+          "id": "995c2d655018de87",
+          "rounds": {
+            "20": {
+              "correct_unique": true,
+              "excluded": false,
+              "named": [
+                [
+                  27,
+                  72,
+                  72
+                ],
+                [
+                  29,
+                  4,
+                  4
+                ]
+              ],
+              "survivors": [
+                1017
+              ],
+              "true_index": 1017,
+              "true_retained": true,
+              "wrong_unique": false
+            },
+            "26": {
+              "correct_unique": true,
+              "excluded": false,
+              "named": [
+                [
+                  27,
+                  72,
+                  72
+                ],
+                [
+                  29,
+                  4,
+                  4
+                ]
+              ],
+              "survivors": [
+                1017
+              ],
+              "true_index": 1017,
+              "true_retained": true,
+              "wrong_unique": false
+            }
+          }
+        },
+        "three": {
+          "errors": [
+            [
+              2,
+              0,
+              1
+            ],
+            [
+              3,
+              0,
+              2
+            ],
+            [
+              12,
+              3,
+              2
+            ]
+          ],
+          "id": "2de338191e6efe32",
+          "rounds": {
+            "20": {
+              "correct_unique": false,
+              "excluded": true,
+              "named": [],
+              "survivors": [],
+              "true_index": null,
+              "true_retained": null,
+              "wrong_unique": false
+            },
+            "26": {
+              "correct_unique": false,
+              "excluded": true,
+              "named": [],
+              "survivors": [],
+              "true_index": null,
+              "true_retained": null,
+              "wrong_unique": false
+            }
+          }
+        },
+        "two": {
+          "errors": [
+            [
+              8,
+              3,
+              1
+            ],
+            [
+              11,
+              2,
+              3
+            ]
+          ],
+          "id": "04b905d31cfac588",
+          "rounds": {
+            "20": {
+              "correct_unique": true,
+              "excluded": false,
+              "named": [
+                [
+                  27,
+                  72,
+                  72
+                ],
+                [
+                  29,
+                  4,
+                  4
+                ]
+              ],
+              "survivors": [
+                1116
+              ],
+              "true_index": 1116,
+              "true_retained": true,
+              "wrong_unique": false
+            },
+            "26": {
+              "correct_unique": true,
+              "excluded": false,
+              "named": [
+                [
+                  27,
+                  72,
+                  72
+                ],
+                [
+                  29,
+                  4,
+                  4
+                ]
+              ],
+              "survivors": [
+                1116
+              ],
+              "true_index": 1116,
+              "true_retained": true,
+              "wrong_unique": false
+            }
+          }
+        }
+      },
+      "source": [
+        {
+          "index": 6945,
+          "last_line": 19227,
+          "line": 19226,
+          "rune": 35
+        },
+        {
+          "index": 6234,
+          "last_line": 19588,
+          "line": 19586,
+          "rune": 36
+        }
+      ]
+    },
+    "FI0": {
+      "arms": {
+        "clean": {
+          "errors": [],
+          "id": "fda19b45df185a4e",
+          "rounds": {
+            "20": {
+              "correct_unique": false,
+              "excluded": false,
+              "named": [
+                [
+                  26,
+                  0,
+                  0
+                ],
+                [
+                  29,
+                  48,
+                  48
+                ],
+                [
+                  30,
+                  0,
+                  0
+                ]
+              ],
+              "survivors": [
+                56,
+                699,
+                812,
+                1447
+              ],
+              "true_index": 812,
+              "true_retained": true,
+              "wrong_unique": false
+            },
+            "26": {
+              "correct_unique": false,
+              "excluded": false,
+              "named": [
+                [
+                  26,
+                  0,
+                  0
+                ],
+                [
+                  29,
+                  48,
+                  48
+                ],
+                [
+                  30,
+                  0,
+                  0
+                ]
+              ],
+              "survivors": [
+                56,
+                699,
+                812,
+                1447
+              ],
+              "true_index": 812,
+              "true_retained": true,
+              "wrong_unique": false
+            }
+          }
+        },
+        "one": {
+          "errors": [
+            [
+              18,
+              0,
+              3
+            ]
+          ],
+          "id": "c95d91e3aecd468d",
+          "rounds": {
+            "20": {
+              "correct_unique": true,
+              "excluded": false,
+              "named": [
+                [
+                  26,
+                  0,
+                  0
+                ],
+                [
+                  29,
+                  48,
+                  48
+                ],
+                [
+                  30,
+                  0,
+                  0
+                ],
+                [
+                  31,
+                  79,
+                  79
+                ]
+              ],
+              "survivors": [
+                812
+              ],
+              "true_index": 812,
+              "true_retained": true,
+              "wrong_unique": false
+            },
+            "26": {
+              "correct_unique": true,
+              "excluded": false,
+              "named": [
+                [
+                  26,
+                  0,
+                  0
+                ],
+                [
+                  29,
+                  48,
+                  48
+                ],
+                [
+                  30,
+                  0,
+                  0
+                ],
+                [
+                  31,
+                  79,
+                  79
+                ]
+              ],
+              "survivors": [
+                812
+              ],
+              "true_index": 812,
+              "true_retained": true,
+              "wrong_unique": false
+            }
+          }
+        },
+        "three": {
+          "errors": [
+            [
+              4,
+              3,
+              2
+            ],
+            [
+              14,
+              0,
+              3
+            ],
+            [
+              15,
+              1,
+              2
+            ]
+          ],
+          "id": "b7082968fb54e5a0",
+          "rounds": {
+            "20": {
+              "correct_unique": false,
+              "excluded": true,
+              "named": [],
+              "survivors": [],
+              "true_index": null,
+              "true_retained": null,
+              "wrong_unique": false
+            },
+            "26": {
+              "correct_unique": false,
+              "excluded": true,
+              "named": [],
+              "survivors": [],
+              "true_index": null,
+              "true_retained": null,
+              "wrong_unique": false
+            }
+          }
+        },
+        "two": {
+          "errors": [
+            [
+              4,
+              3,
+              0
+            ],
+            [
+              17,
+              2,
+              3
+            ]
+          ],
+          "id": "dca94741a5a0f0f5",
+          "rounds": {
+            "20": {
+              "correct_unique": false,
+              "excluded": false,
+              "named": [
+                [
+                  26,
+                  0,
+                  0
+                ],
+                [
+                  29,
+                  48,
+                  48
+                ],
+                [
+                  30,
+                  0,
+                  0
+                ],
+                [
+                  31,
+                  79,
+                  79
+                ]
+              ],
+              "survivors": [
+                1319,
+                1463
+              ],
+              "true_index": 1319,
+              "true_retained": true,
+              "wrong_unique": false
+            },
+            "26": {
+              "correct_unique": false,
+              "excluded": false,
+              "named": [
+                [
+                  26,
+                  0,
+                  0
+                ],
+                [
+                  29,
+                  48,
+                  48
+                ],
+                [
+                  30,
+                  0,
+                  0
+                ],
+                [
+                  31,
+                  79,
+                  79
+                ]
+              ],
+              "survivors": [
+                1319,
+                1463
+              ],
+              "true_index": 1319,
+              "true_retained": true,
+              "wrong_unique": false
+            }
+          }
+        }
+      },
+      "source": [
+        {
+          "index": 471,
+          "last_line": 16668,
+          "line": 16666,
+          "rune": 35
+        },
+        {
+          "index": 144,
+          "last_line": 16097,
+          "line": 16096,
+          "rune": 33
+        }
+      ]
+    },
+    "FI1": {
+      "arms": {
+        "clean": {
+          "errors": [],
+          "id": "5a28d66e7a3528ff",
+          "rounds": {
+            "20": {
+              "correct_unique": false,
+              "excluded": false,
+              "named": [],
+              "survivors": [
+                54,
+                164,
+                225,
+                409,
+                736,
+                737,
+                740,
+                742,
+                748,
+                749,
+                750,
+                751,
+                756,
+                757,
+                766,
+                767,
+                1153,
+                1197,
+                1412,
+                1461,
+                1576,
+                1577,
+                1578,
+                1579,
+                1582,
+                1703,
+                1736,
+                1738,
+                1739,
+                1740,
+                1741,
+                1744
+              ],
+              "true_index": 748,
+              "true_retained": true,
+              "wrong_unique": false
+            },
+            "26": {
+              "correct_unique": false,
+              "excluded": false,
+              "named": [
+                [
+                  31,
+                  37,
+                  37
+                ]
+              ],
+              "survivors": [
+                54,
+                225,
+                748,
+                1461
+              ],
+              "true_index": 748,
+              "true_retained": true,
+              "wrong_unique": false
+            }
+          }
+        },
+        "one": {
+          "errors": [
+            [
+              9,
+              0,
+              2
+            ]
+          ],
+          "id": "aa3c8bb19020e0b8",
+          "rounds": {
+            "20": {
+              "correct_unique": false,
+              "excluded": false,
+              "named": [],
+              "survivors": [
+                499,
+                500,
+                502,
+                503,
+                504,
+                505,
+                1123,
+                1394,
+                1561,
+                1723
+              ],
+              "true_index": 502,
+              "true_retained": true,
+              "wrong_unique": false
+            },
+            "26": {
+              "correct_unique": true,
+              "excluded": false,
+              "named": [
+                [
+                  26,
+                  40,
+                  40
+                ],
+                [
+                  31,
+                  37,
+                  37
+                ]
+              ],
+              "survivors": [
+                502
+              ],
+              "true_index": 502,
+              "true_retained": true,
+              "wrong_unique": false
+            }
+          }
+        },
+        "three": {
+          "errors": [
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              7,
+              1,
+              0
+            ],
+            [
+              14,
+              0,
+              1
+            ]
+          ],
+          "id": "0c70a9bc90718c25",
+          "rounds": {
+            "20": {
+              "correct_unique": false,
+              "excluded": true,
+              "named": [],
+              "survivors": [],
+              "true_index": null,
+              "true_retained": null,
+              "wrong_unique": false
+            },
+            "26": {
+              "correct_unique": false,
+              "excluded": true,
+              "named": [],
+              "survivors": [],
+              "true_index": null,
+              "true_retained": null,
+              "wrong_unique": false
+            }
+          }
+        },
+        "two": {
+          "errors": [
+            [
+              0,
+              3,
+              2
+            ],
+            [
+              1,
+              0,
+              1
+            ]
+          ],
+          "id": "857aaf3386629d16",
+          "rounds": {
+            "20": {
+              "correct_unique": false,
+              "excluded": false,
+              "named": [],
+              "survivors": [
+                101,
+                164,
+                236,
+                1619,
+                1700,
+                1713,
+                1770
+              ],
+              "true_index": 1713,
+              "true_retained": true,
+              "wrong_unique": false
+            },
+            "26": {
+              "correct_unique": true,
+              "excluded": false,
+              "named": [
+                [
+                  26,
+                  40,
+                  40
+                ],
+                [
+                  31,
+                  37,
+                  37
+                ]
+              ],
+              "survivors": [
+                1713
+              ],
+              "true_index": 1713,
+              "true_retained": true,
+              "wrong_unique": false
+            }
+          }
+        }
+      },
+      "source": [
+        {
+          "index": 4108,
+          "last_line": 18617,
+          "line": 18615,
+          "rune": 40
+        },
+        {
+          "index": 1148,
+          "last_line": 16147,
+          "line": 16146,
+          "rune": 33
+        }
+      ]
+    },
+    "FI2": {
+      "arms": {
+        "clean": {
+          "errors": [],
+          "id": "bb97c81f7e7f4a14",
+          "rounds": {
+            "20": {
+              "correct_unique": false,
+              "excluded": false,
+              "named": [],
+              "survivors": [
+                817,
+                820
+              ],
+              "true_index": 817,
+              "true_retained": true,
+              "wrong_unique": false
+            },
+            "26": {
+              "correct_unique": true,
+              "excluded": false,
+              "named": [
+                [
+                  26,
+                  43,
+                  43
+                ],
+                [
+                  30,
+                  68,
+                  68
+                ]
+              ],
+              "survivors": [
+                817
+              ],
+              "true_index": 817,
+              "true_retained": true,
+              "wrong_unique": false
+            }
+          }
+        },
+        "one": {
+          "errors": [
+            [
+              19,
+              0,
+              3
+            ]
+          ],
+          "id": "9643a7b174f4c532",
+          "rounds": {
+            "20": {
+              "correct_unique": false,
+              "excluded": false,
+              "named": [],
+              "survivors": [
+                817,
+                820
+              ],
+              "true_index": 817,
+              "true_retained": true,
+              "wrong_unique": false
+            },
+            "26": {
+              "correct_unique": true,
+              "excluded": false,
+              "named": [
+                [
+                  26,
+                  43,
+                  43
+                ],
+                [
+                  30,
+                  68,
+                  68
+                ]
+              ],
+              "survivors": [
+                817
+              ],
+              "true_index": 817,
+              "true_retained": true,
+              "wrong_unique": false
+            }
+          }
+        },
+        "three": {
+          "errors": [
+            [
+              1,
+              0,
+              2
+            ],
+            [
+              8,
+              3,
+              2
+            ],
+            [
+              12,
+              0,
+              3
+            ]
+          ],
+          "id": "351b1fa4983ef7d9",
+          "rounds": {
+            "20": {
+              "correct_unique": false,
+              "excluded": true,
+              "named": [],
+              "survivors": [],
+              "true_index": null,
+              "true_retained": null,
+              "wrong_unique": false
+            },
+            "26": {
+              "correct_unique": false,
+              "excluded": true,
+              "named": [],
+              "survivors": [],
+              "true_index": null,
+              "true_retained": null,
+              "wrong_unique": false
+            }
+          }
+        },
+        "two": {
+          "errors": [
+            [
+              3,
+              2,
+              0
+            ],
+            [
+              4,
+              0,
+              1
+            ]
+          ],
+          "id": "b5de1395e163ac64",
+          "rounds": {
+            "20": {
+              "correct_unique": true,
+              "excluded": false,
+              "named": [
+                [
+                  26,
+                  43,
+                  43
+                ],
+                [
+                  30,
+                  68,
+                  68
+                ]
+              ],
+              "survivors": [
+                1508
+              ],
+              "true_index": 1508,
+              "true_retained": true,
+              "wrong_unique": false
+            },
+            "26": {
+              "correct_unique": true,
+              "excluded": false,
+              "named": [
+                [
+                  26,
+                  43,
+                  43
+                ],
+                [
+                  30,
+                  68,
+                  68
+                ]
+              ],
+              "survivors": [
+                1508
+              ],
+              "true_index": 1508,
+              "true_retained": true,
+              "wrong_unique": false
+            }
+          }
+        }
+      },
+      "source": [
+        {
+          "index": 1385,
+          "last_line": 16159,
+          "line": 16158,
+          "rune": 33
+        },
+        {
+          "index": 7928,
+          "last_line": 15939,
+          "line": 15937,
+          "rune": 32
+        }
+      ]
+    },
+    "FI3": {
+      "arms": {
+        "clean": {
+          "errors": [],
+          "id": "8c7057be4539c47c",
+          "rounds": {
+            "20": {
+              "correct_unique": false,
+              "excluded": false,
+              "named": [],
+              "survivors": [
+                139,
+                140,
+                142,
+                143,
+                144,
+                921,
+                922,
+                924,
+                925,
+                926,
+                927,
+                928,
+                929,
+                930,
+                933,
+                934,
+                1066,
+                1068,
+                1072,
+                1073,
+                1089,
+                1656
+              ],
+              "true_index": 921,
+              "true_retained": true,
+              "wrong_unique": false
+            },
+            "26": {
+              "correct_unique": false,
+              "excluded": false,
+              "named": [
+                [
+                  26,
+                  63,
+                  63
+                ],
+                [
+                  28,
+                  65,
+                  65
+                ],
+                [
+                  31,
+                  32,
+                  32
+                ]
+              ],
+              "survivors": [
+                140,
+                921,
+                1656
+              ],
+              "true_index": 921,
+              "true_retained": true,
+              "wrong_unique": false
+            }
+          }
+        },
+        "one": {
+          "errors": [
+            [
+              9,
+              1,
+              3
+            ]
+          ],
+          "id": "59ef7dcf189a1384",
+          "rounds": {
+            "20": {
+              "correct_unique": false,
+              "excluded": false,
+              "named": [],
+              "survivors": [
+                126,
+                711,
+                712,
+                714,
+                715,
+                716,
+                1101,
+                1153,
+                1155
+              ],
+              "true_index": 711,
+              "true_retained": true,
+              "wrong_unique": false
+            },
+            "26": {
+              "correct_unique": false,
+              "excluded": false,
+              "named": [
+                [
+                  26,
+                  63,
+                  63
+                ],
+                [
+                  28,
+                  65,
+                  65
+                ],
+                [
+                  31,
+                  32,
+                  32
+                ]
+              ],
+              "survivors": [
+                126,
+                711
+              ],
+              "true_index": 711,
+              "true_retained": true,
+              "wrong_unique": false
+            }
+          }
+        },
+        "three": {
+          "errors": [
+            [
+              2,
+              0,
+              1
+            ],
+            [
+              7,
+              2,
+              1
+            ],
+            [
+              16,
+              0,
+              1
+            ]
+          ],
+          "id": "177c317284bdcfde",
+          "rounds": {
+            "20": {
+              "correct_unique": false,
+              "excluded": true,
+              "named": [],
+              "survivors": [],
+              "true_index": null,
+              "true_retained": null,
+              "wrong_unique": false
+            },
+            "26": {
+              "correct_unique": false,
+              "excluded": true,
+              "named": [],
+              "survivors": [],
+              "true_index": null,
+              "true_retained": null,
+              "wrong_unique": false
+            }
+          }
+        },
+        "two": {
+          "errors": [
+            [
+              3,
+              2,
+              0
+            ],
+            [
+              6,
+              3,
+              0
+            ]
+          ],
+          "id": "66dd891ecf89ebce",
+          "rounds": {
+            "20": {
+              "correct_unique": true,
+              "excluded": false,
+              "named": [
+                [
+                  26,
+                  63,
+                  63
+                ],
+                [
+                  30,
+                  62,
+                  62
+                ],
+                [
+                  31,
+                  32,
+                  32
+                ]
+              ],
+              "survivors": [
+                1391
+              ],
+              "true_index": 1391,
+              "true_retained": true,
+              "wrong_unique": false
+            },
+            "26": {
+              "correct_unique": true,
+              "excluded": false,
+              "named": [
+                [
+                  26,
+                  63,
+                  63
+                ],
+                [
+                  28,
+                  65,
+                  65
+                ],
+                [
+                  30,
+                  62,
+                  62
+                ],
+                [
+                  31,
+                  32,
+                  32
+                ]
+              ],
+              "survivors": [
+                1391
+              ],
+              "true_index": 1391,
+              "true_retained": true,
+              "wrong_unique": false
+            }
+          }
+        }
+      },
+      "source": [
+        {
+          "index": 5383,
+          "last_line": 15426,
+          "line": 15424,
+          "rune": 31
+        },
+        {
+          "index": 9392,
+          "last_line": 16014,
+          "line": 16013,
+          "rune": 32
+        }
+      ]
+    },
+    "FI4": {
+      "arms": {
+        "clean": {
+          "errors": [],
+          "id": "1a97474af9d02056",
+          "rounds": {
+            "20": {
+              "correct_unique": false,
+              "excluded": false,
+              "named": [],
+              "survivors": [
+                830,
+                831,
+                833,
+                835,
+                836,
+                837,
+                838,
+                839,
+                840,
+                841,
+                842,
+                843,
+                844,
+                845
+              ],
+              "true_index": 830,
+              "true_retained": true,
+              "wrong_unique": false
+            },
+            "26": {
+              "correct_unique": true,
+              "excluded": false,
+              "named": [
+                [
+                  27,
+                  10,
+                  10
+                ],
+                [
+                  31,
+                  55,
+                  55
+                ]
+              ],
+              "survivors": [
+                830
+              ],
+              "true_index": 830,
+              "true_retained": true,
+              "wrong_unique": false
+            }
+          }
+        },
+        "one": {
+          "errors": [
+            [
+              9,
+              1,
+              3
+            ]
+          ],
+          "id": "e23da390d6d59a2c",
+          "rounds": {
+            "20": {
+              "correct_unique": false,
+              "excluded": false,
+              "named": [],
+              "survivors": [
+                680,
+                681,
+                683,
+                685,
+                686
+              ],
+              "true_index": 680,
+              "true_retained": true,
+              "wrong_unique": false
+            },
+            "26": {
+              "correct_unique": true,
+              "excluded": false,
+              "named": [
+                [
+                  27,
+                  10,
+                  10
+                ],
+                [
+                  31,
+                  55,
+                  55
+                ]
+              ],
+              "survivors": [
+                680
+              ],
+              "true_index": 680,
+              "true_retained": true,
+              "wrong_unique": false
+            }
+          }
+        },
+        "three": {
+          "errors": [
+            [
+              8,
+              2,
+              0
+            ],
+            [
+              12,
+              1,
+              2
+            ],
+            [
+              15,
+              3,
+              1
+            ]
+          ],
+          "id": "f03610769e59496e",
+          "rounds": {
+            "20": {
+              "correct_unique": false,
+              "excluded": true,
+              "named": [],
+              "survivors": [],
+              "true_index": null,
+              "true_retained": null,
+              "wrong_unique": false
+            },
+            "26": {
+              "correct_unique": false,
+              "excluded": true,
+              "named": [],
+              "survivors": [],
+              "true_index": null,
+              "true_retained": null,
+              "wrong_unique": false
+            }
+          }
+        },
+        "two": {
+          "errors": [
+            [
+              0,
+              1,
+              3
+            ],
+            [
+              17,
+              2,
+              1
+            ]
+          ],
+          "id": "baadd656823179c4",
+          "rounds": {
+            "20": {
+              "correct_unique": true,
+              "excluded": false,
+              "named": [
+                [
+                  27,
+                  10,
+                  10
+                ],
+                [
+                  31,
+                  55,
+                  55
+                ]
+              ],
+              "survivors": [
+                89
+              ],
+              "true_index": 89,
+              "true_retained": true,
+              "wrong_unique": false
+            },
+            "26": {
+              "correct_unique": true,
+              "excluded": false,
+              "named": [
+                [
+                  27,
+                  10,
+                  10
+                ],
+                [
+                  31,
+                  55,
+                  55
+                ]
+              ],
+              "survivors": [
+                89
+              ],
+              "true_index": 89,
+              "true_retained": true,
+              "wrong_unique": false
+            }
+          }
+        }
+      },
+      "source": [
+        {
+          "index": 2042,
+          "last_line": 17496,
+          "line": 17494,
+          "rune": 37
+        },
+        {
+          "index": 3592,
+          "last_line": 15338,
+          "line": 15336,
+          "rune": 31
+        }
+      ]
+    },
+    "FI5": {
+      "arms": {
+        "clean": {
+          "errors": [],
+          "id": "bbdac45957fe29e6",
+          "rounds": {
+            "20": {
+              "correct_unique": false,
+              "excluded": false,
+              "named": [],
+              "survivors": [
+                620,
+                621,
+                622,
+                623,
+                628,
+                630,
+                631
+              ],
+              "true_index": 628,
+              "true_retained": true,
+              "wrong_unique": false
+            },
+            "26": {
+              "correct_unique": true,
+              "excluded": false,
+              "named": [
+                [
+                  27,
+                  80,
+                  80
+                ],
+                [
+                  28,
+                  29,
+                  29
+                ],
+                [
+                  30,
+                  3,
+                  3
+                ]
+              ],
+              "survivors": [
+                628
+              ],
+              "true_index": 628,
+              "true_retained": true,
+              "wrong_unique": false
+            }
+          }
+        },
+        "one": {
+          "errors": [
+            [
+              17,
+              0,
+              3
+            ]
+          ],
+          "id": "1241c02a68756f3e",
+          "rounds": {
+            "20": {
+              "correct_unique": false,
+              "excluded": false,
+              "named": [],
+              "survivors": [
+                620,
+                622,
+                624,
+                625
+              ],
+              "true_index": 622,
+              "true_retained": true,
+              "wrong_unique": false
+            },
+            "26": {
+              "correct_unique": true,
+              "excluded": false,
+              "named": [
+                [
+                  27,
+                  80,
+                  80
+                ],
+                [
+                  28,
+                  29,
+                  29
+                ],
+                [
+                  30,
+                  3,
+                  3
+                ]
+              ],
+              "survivors": [
+                622
+              ],
+              "true_index": 622,
+              "true_retained": true,
+              "wrong_unique": false
+            }
+          }
+        },
+        "three": {
+          "errors": [
+            [
+              0,
+              2,
+              0
+            ],
+            [
+              1,
+              0,
+              3
+            ],
+            [
+              13,
+              2,
+              0
+            ]
+          ],
+          "id": "35873a6bc0f9142d",
+          "rounds": {
+            "20": {
+              "correct_unique": false,
+              "excluded": true,
+              "named": [],
+              "survivors": [],
+              "true_index": null,
+              "true_retained": null,
+              "wrong_unique": false
+            },
+            "26": {
+              "correct_unique": false,
+              "excluded": true,
+              "named": [],
+              "survivors": [],
+              "true_index": null,
+              "true_retained": null,
+              "wrong_unique": false
+            }
+          }
+        },
+        "two": {
+          "errors": [
+            [
+              10,
+              1,
+              3
+            ],
+            [
+              18,
+              2,
+              0
+            ]
+          ],
+          "id": "a8fadd33828c93df",
+          "rounds": {
+            "20": {
+              "correct_unique": false,
+              "excluded": false,
+              "named": [],
+              "survivors": [
+                491,
+                492,
+                493,
+                494,
+                496
+              ],
+              "true_index": 496,
+              "true_retained": true,
+              "wrong_unique": false
+            },
+            "26": {
+              "correct_unique": true,
+              "excluded": false,
+              "named": [
+                [
+                  27,
+                  80,
+                  80
+                ],
+                [
+                  28,
+                  29,
+                  29
+                ],
+                [
+                  30,
+                  3,
+                  3
+                ]
+              ],
+              "survivors": [
+                496
+              ],
+              "true_index": 496,
+              "true_retained": true,
+              "wrong_unique": false
+            }
+          }
+        }
+      },
+      "source": [
+        {
+          "index": 589,
+          "last_line": 15185,
+          "line": 15184,
+          "rune": 31
+        },
+        {
+          "index": 2891,
+          "last_line": 17539,
+          "line": 17537,
+          "rune": 37
+        }
+      ]
+    },
+    "FI6": {
+      "arms": {
+        "clean": {
+          "errors": [],
+          "id": "f619fd9c288c99d4",
+          "rounds": {
+            "20": {
+              "correct_unique": false,
+              "excluded": false,
+              "named": [],
+              "survivors": [
+                883,
+                888
+              ],
+              "true_index": 883,
+              "true_retained": true,
+              "wrong_unique": false
+            },
+            "26": {
+              "correct_unique": true,
+              "excluded": false,
+              "named": [
+                [
+                  26,
+                  37,
+                  37
+                ],
+                [
+                  27,
+                  46,
+                  46
+                ],
+                [
+                  29,
+                  11,
+                  11
+                ]
+              ],
+              "survivors": [
+                883
+              ],
+              "true_index": 883,
+              "true_retained": true,
+              "wrong_unique": false
+            }
+          }
+        },
+        "one": {
+          "errors": [
+            [
+              6,
+              2,
+              1
+            ]
+          ],
+          "id": "61f7933cfac87bb9",
+          "rounds": {
+            "20": {
+              "correct_unique": true,
+              "excluded": false,
+              "named": [
+                [
+                  26,
+                  37,
+                  37
+                ],
+                [
+                  27,
+                  46,
+                  46
+                ],
+                [
+                  29,
+                  11,
+                  11
+                ]
+              ],
+              "survivors": [
+                1300
+              ],
+              "true_index": 1300,
+              "true_retained": true,
+              "wrong_unique": false
+            },
+            "26": {
+              "correct_unique": true,
+              "excluded": false,
+              "named": [
+                [
+                  26,
+                  37,
+                  37
+                ],
+                [
+                  27,
+                  46,
+                  46
+                ],
+                [
+                  29,
+                  11,
+                  11
+                ]
+              ],
+              "survivors": [
+                1300
+              ],
+              "true_index": 1300,
+              "true_retained": true,
+              "wrong_unique": false
+            }
+          }
+        },
+        "three": {
+          "errors": [
+            [
+              11,
+              2,
+              1
+            ],
+            [
+              14,
+              2,
+              0
+            ],
+            [
+              17,
+              2,
+              0
+            ]
+          ],
+          "id": "00d45c6ea5b69ab4",
+          "rounds": {
+            "20": {
+              "correct_unique": false,
+              "excluded": true,
+              "named": [],
+              "survivors": [],
+              "true_index": null,
+              "true_retained": null,
+              "wrong_unique": false
+            },
+            "26": {
+              "correct_unique": false,
+              "excluded": true,
+              "named": [],
+              "survivors": [],
+              "true_index": null,
+              "true_retained": null,
+              "wrong_unique": false
+            }
+          }
+        },
+        "two": {
+          "errors": [
+            [
+              11,
+              2,
+              3
+            ],
+            [
+              19,
+              0,
+              3
+            ]
+          ],
+          "id": "cbcbf8679dccecc2",
+          "rounds": {
+            "20": {
+              "correct_unique": true,
+              "excluded": false,
+              "named": [
+                [
+                  26,
+                  37,
+                  37
+                ],
+                [
+                  27,
+                  46,
+                  46
+                ],
+                [
+                  29,
+                  11,
+                  11
+                ]
+              ],
+              "survivors": [
+                814
+              ],
+              "true_index": 814,
+              "true_retained": true,
+              "wrong_unique": false
+            },
+            "26": {
+              "correct_unique": true,
+              "excluded": false,
+              "named": [
+                [
+                  26,
+                  37,
+                  37
+                ],
+                [
+                  27,
+                  46,
+                  46
+                ],
+                [
+                  29,
+                  11,
+                  11
+                ]
+              ],
+              "survivors": [
+                814
+              ],
+              "true_index": 814,
+              "true_retained": true,
+              "wrong_unique": false
+            }
+          }
+        }
+      },
+      "source": [
+        {
+          "index": 2605,
+          "last_line": 16219,
+          "line": 16218,
+          "rune": 33
+        },
+        {
+          "index": 1174,
+          "last_line": 18038,
+          "line": 18036,
+          "rune": 39
+        }
+      ]
+    },
+    "FI7": {
+      "arms": {
+        "clean": {
+          "errors": [],
+          "id": "f4f3f14a3e7c687c",
+          "rounds": {
+            "20": {
+              "correct_unique": false,
+              "excluded": false,
+              "named": [],
+              "survivors": [
+                787,
+                791,
+                793,
+                794,
+                795,
+                797,
+                798,
+                800,
+                1656
+              ],
+              "true_index": 794,
+              "true_retained": true,
+              "wrong_unique": false
+            },
+            "26": {
+              "correct_unique": false,
+              "excluded": false,
+              "named": [
+                [
+                  27,
+                  43,
+                  43
+                ]
+              ],
+              "survivors": [
+                794,
+                1656
+              ],
+              "true_index": 794,
+              "true_retained": true,
+              "wrong_unique": false
+            }
+          }
+        },
+        "one": {
+          "errors": [
+            [
+              13,
+              3,
+              2
+            ]
+          ],
+          "id": "0b63dd07f95ae95c",
+          "rounds": {
+            "20": {
+              "correct_unique": false,
+              "excluded": false,
+              "named": [],
+              "survivors": [
+                887,
+                888,
+                890,
+                891
+              ],
+              "true_index": 887,
+              "true_retained": true,
+              "wrong_unique": false
+            },
+            "26": {
+              "correct_unique": true,
+              "excluded": false,
+              "named": [
+                [
+                  27,
+                  43,
+                  43
+                ]
+              ],
+              "survivors": [
+                887
+              ],
+              "true_index": 887,
+              "true_retained": true,
+              "wrong_unique": false
+            }
+          }
+        },
+        "three": {
+          "errors": [
+            [
+              1,
+              2,
+              1
+            ],
+            [
+              13,
+              3,
+              2
+            ],
+            [
+              17,
+              3,
+              2
+            ]
+          ],
+          "id": "a793148b5dc0ea55",
+          "rounds": {
+            "20": {
+              "correct_unique": false,
+              "excluded": true,
+              "named": [],
+              "survivors": [],
+              "true_index": null,
+              "true_retained": null,
+              "wrong_unique": false
+            },
+            "26": {
+              "correct_unique": false,
+              "excluded": true,
+              "named": [],
+              "survivors": [],
+              "true_index": null,
+              "true_retained": null,
+              "wrong_unique": false
+            }
+          }
+        },
+        "two": {
+          "errors": [
+            [
+              4,
+              0,
+              3
+            ],
+            [
+              5,
+              0,
+              1
+            ]
+          ],
+          "id": "f10ab312f2fb349c",
+          "rounds": {
+            "20": {
+              "correct_unique": true,
+              "excluded": false,
+              "named": [],
+              "survivors": [
+                266
+              ],
+              "true_index": 266,
+              "true_retained": true,
+              "wrong_unique": false
+            },
+            "26": {
+              "correct_unique": true,
+              "excluded": false,
+              "named": [
+                [
+                  27,
+                  43,
+                  43
+                ]
+              ],
+              "survivors": [
+                266
+              ],
+              "true_index": 266,
+              "true_retained": true,
+              "wrong_unique": false
+            }
+          }
+        }
+      },
+      "source": [
+        {
+          "index": 7801,
+          "last_line": 18373,
+          "line": 18372,
+          "rune": 39
+        },
+        {
+          "index": 2027,
+          "last_line": 18081,
+          "line": 18080,
+          "rune": 39
+        }
+      ]
+    }
+  },
+  "manifest": {
+    "answers.json": {
+      "bytes": 97452,
+      "sha256": "abccc07f918e36e6d10c9a4f4869bd178932146a5fd2c475c319ee4fa10a7cb4"
+    },
+    "audit.json": {
+      "bytes": 1023201,
+      "sha256": "84bca146bfa6ef3334976667faed1556ae902c9f99629f9db00e3315938b3300"
+    },
+    "forecasts.json": {
+      "bytes": 2413616,
+      "sha256": "ab2d4dc05001ed67a5a7c5b0925690e1182807cee75e84cab83b8edd0a46e982"
+    },
+    "public.json": {
+      "bytes": 159839,
+      "sha256": "3937c6b994ed36872e581128736652e4c851dc8ef503e702fbfdf4696280f027"
+    },
+    "seal.json": {
+      "bytes": 180,
+      "sha256": "ed798d6b6f02fb16572d960d1f0c372dd2c4dc5fdbaf9bbc859dac4778476062"
+    }
+  },
+  "qualified": false,
+  "summary": {
+    "20": {
+      "clean": {
+        "correct_unique": 3,
+        "excluded": 0,
+        "named": 15,
+        "right_names": 15,
+        "survivors": 153,
+        "true_retained": 16,
+        "wrong_unique": 0
+      },
+      "one": {
+        "correct_unique": 8,
+        "excluded": 0,
+        "named": 19,
+        "right_names": 19,
+        "survivors": 55,
+        "true_retained": 16,
+        "wrong_unique": 0
+      },
+      "three": {
+        "correct_unique": 0,
+        "excluded": 15,
+        "named": 2,
+        "right_names": 0,
+        "survivors": 1,
+        "true_retained": 0,
+        "wrong_unique": 1
+      },
+      "two": {
+        "correct_unique": 11,
+        "excluded": 0,
+        "named": 27,
+        "right_names": 27,
+        "survivors": 42,
+        "true_retained": 16,
+        "wrong_unique": 0
+      }
+    },
+    "26": {
+      "clean": {
+        "correct_unique": 8,
+        "excluded": 0,
+        "named": 35,
+        "right_names": 35,
+        "survivors": 33,
+        "true_retained": 16,
+        "wrong_unique": 0
+      },
+      "one": {
+        "correct_unique": 15,
+        "excluded": 0,
+        "named": 37,
+        "right_names": 37,
+        "survivors": 17,
+        "true_retained": 16,
+        "wrong_unique": 0
+      },
+      "three": {
+        "correct_unique": 0,
+        "excluded": 16,
+        "named": 0,
+        "right_names": 0,
+        "survivors": 0,
+        "true_retained": 0,
+        "wrong_unique": 0
+      },
+      "two": {
+        "correct_unique": 15,
+        "excluded": 0,
+        "named": 38,
+        "right_names": 38,
+        "survivors": 17,
+        "true_retained": 16,
+        "wrong_unique": 0
+      }
+    }
+  }
+}
