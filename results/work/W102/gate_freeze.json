@@ -1,0 +1,87 @@
+{
+  "utc": "2026-12-03T13:44:32Z",
+  "protocol": {
+    "bytes": 4540,
+    "sha256": "f9cebd8e19a55a1d281296e345347202558ffad9b084251d74ba293faaafed8a"
+  },
+  "score_tables": {
+    "EN": {
+      "path": "generated/work_W102/synthetic_gate/scores_EN.bin",
+      "bytes": 4574296,
+      "sha256": "c6c92cf819d168e313026b81d9188879006b1c47b0936c7965c9945c48190abf"
+    },
+    "FI": {
+      "path": "generated/work_W102/synthetic_gate/scores_FI.bin",
+      "bytes": 4574296,
+      "sha256": "57f7d351924890d28b6bdf883d9eab16ed18ab4d3bb3c9ba7295b1a2bd7a37a9"
+    }
+  },
+  "inputs": {
+    "scripts/work/W102/gate_solver.py": {
+      "bytes": 4945,
+      "sha256": "129c0a53d7e7f8f5a483b4afe19a40b3ec57cb378a8fdd11a905d0f5ac9859bd"
+    },
+    "scripts/work/W102/sealed_evaluator.py": {
+      "bytes": 14127,
+      "sha256": "24f00aed164a05e9cfecc1121d0634d84dc8d2ffa5ab1c6e9ee466fa430ab910"
+    },
+    "scripts/work/W102/run.py": {
+      "bytes": 11043,
+      "sha256": "75e316d68b6228d69cacc8a5b142815f29d2f57c2da37f01c758c89f8096f3d5"
+    },
+    "scripts/work/W102/dial.py": {
+      "bytes": 2890,
+      "sha256": "e498ee3fc1258b3888a4f9eb20ae85a8d850b2c4343d3fe4bbefae3892ee1ee0"
+    },
+    "scripts/work/W102/mechanical.py": {
+      "bytes": 1887,
+      "sha256": "1e3c460c02894f4aa7020a20e0db16c88108a06f2a5c714d60893385d94263ec"
+    },
+    "scripts/work/W102/repeated_reset.py": {
+      "bytes": 8632,
+      "sha256": "e63e64054352243a7255b0b955fd61d3fe8f613ab57097ef943a6dde6293aafe"
+    },
+    "scripts/work/W102/interior_resets.py": {
+      "bytes": 9277,
+      "sha256": "9ac3877d4b1bdd3d761e1756e9e26b1b486df77b06b3672c535dd9a1d3b45a42"
+    },
+    "scripts/work/W102/source_returns.py": {
+      "bytes": 10112,
+      "sha256": "ea1a3f8523754f81a014342ab59f38da45d05416764cc4d73fc2aa53fd235450"
+    },
+    "scripts/work/W102/controls.py": {
+      "bytes": 5106,
+      "sha256": "57f0012107a45d429242d891b9fe54cee866b61016e4e7a4ccfa8fc75e401c2a"
+    },
+    "scripts/work/W060/gate.py": {
+      "bytes": 15741,
+      "sha256": "8b0516395d3d7c284a711aa7783639fd5ad5cc1371a8737887dc5e7bc0d5da84"
+    },
+    "scripts/work/W060/solver.py": {
+      "bytes": 4302,
+      "sha256": "b7952a1e65732415f26803ef01100d008a6f83988de6392a670ed9e04f9c5a5b"
+    },
+    "scripts/work/W060/replay.py": {
+      "bytes": 1294,
+      "sha256": "fb7ed87304307951096403b2e63116dd7a03ec00bf619bebc7fd1781f013117b"
+    },
+    "scripts/work/W091/framing.py": {
+      "bytes": 5919,
+      "sha256": "fabebecaaae2d4fce78fbde57ffc71741f29a88d06663ec2a7edb8134efc1b9a"
+    },
+    "data/reference_texts/kalevala_english_pg5186.txt": {
+      "bytes": 870311,
+      "sha256": "e98322160b0161120f0d0ceda251ca7f12a38915d33db6d9517734f4489d6017"
+    },
+    "data/reference_texts/kalevala_finnish_pg7000.txt": {
+      "bytes": 658382,
+      "sha256": "23e57fdc123b738f49e31a68ceef2b74b77a83baa0359ffd820f682905283631"
+    }
+  },
+  "menu_size": 5647320,
+  "cpu_limit_seconds": 300,
+  "reused_reset_checks": {
+    "physical_reset_pairs": 41832,
+    "legal_exact_decode_pairs": 32680
+  }
+}

@@ -1,0 +1,938 @@
+{
+  "protocol": {
+    "bytes": 1886,
+    "sha256": "825788aa0cfac76a1dff5dffc4e14baa53830a3fd3f519db6b0ce678b06a69a5"
+  },
+  "code": {
+    "bytes": 8632,
+    "sha256": "e63e64054352243a7255b0b955fd61d3fe8f613ab57097ef943a6dde6293aafe"
+  },
+  "input_pins": {
+    "data/derived/trigrams.csv": {
+      "bytes": 22756,
+      "sha256": "5b29cbef844adecf90b8c77ee9f9a47b125c26d78c91017bce0d432a6d38a466"
+    },
+    "data/derived/messages.json": {
+      "bytes": 834847,
+      "sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08"
+    }
+  },
+  "tiny_controls": {
+    "exhaustive_packet_direction_cut_cases": 11122,
+    "empty": 9287,
+    "nonempty": 1835
+  },
+  "supplied_controls": {
+    "FRANCE/cw": {
+      "common_cut": 34,
+      "different_cuts": 41
+    },
+    "FRANCE/ccw": {
+      "common_cut": 19,
+      "different_cuts": 7
+    },
+    "KIRJOKANSI/cw": {
+      "common_cut": 18,
+      "different_cuts": 45
+    },
+    "KIRJOKANSI/ccw": {
+      "common_cut": 14,
+      "different_cuts": 39
+    },
+    "KOLMISILMÄ/cw": {
+      "common_cut": 31,
+      "different_cuts": 12
+    },
+    "KOLMISILMÄ/ccw": {
+      "common_cut": 16,
+      "different_cuts": 21
+    }
+  },
+  "eye": {
+    "FRANCE/cw": {
+      "body_clock": {
+        "cuts_checked": 135,
+        "literal_legal_cuts": 0,
+        "some_reset_legal_cuts": 0,
+        "max_legal_resets_per_cut": 0,
+        "cut_reset_pairs": 0
+      },
+      "row_pair": {
+        "cuts_checked": 5,
+        "literal_legal_cuts": 0,
+        "some_reset_legal_cuts": 0,
+        "max_legal_resets_per_cut": 0,
+        "cut_reset_pairs": 0
+      }
+    },
+    "FRANCE/ccw": {
+      "body_clock": {
+        "cuts_checked": 135,
+        "literal_legal_cuts": 0,
+        "some_reset_legal_cuts": 3,
+        "max_legal_resets_per_cut": 31,
+        "cut_reset_pairs": 50
+      },
+      "row_pair": {
+        "cuts_checked": 5,
+        "literal_legal_cuts": 0,
+        "some_reset_legal_cuts": 0,
+        "max_legal_resets_per_cut": 0,
+        "cut_reset_pairs": 0
+      }
+    },
+    "KIRJOKANSI/cw": {
+      "body_clock": {
+        "cuts_checked": 135,
+        "literal_legal_cuts": 0,
+        "some_reset_legal_cuts": 0,
+        "max_legal_resets_per_cut": 0,
+        "cut_reset_pairs": 0
+      },
+      "row_pair": {
+        "cuts_checked": 5,
+        "literal_legal_cuts": 0,
+        "some_reset_legal_cuts": 0,
+        "max_legal_resets_per_cut": 0,
+        "cut_reset_pairs": 0
+      }
+    },
+    "KIRJOKANSI/ccw": {
+      "body_clock": {
+        "cuts_checked": 135,
+        "literal_legal_cuts": 0,
+        "some_reset_legal_cuts": 0,
+        "max_legal_resets_per_cut": 0,
+        "cut_reset_pairs": 0
+      },
+      "row_pair": {
+        "cuts_checked": 5,
+        "literal_legal_cuts": 0,
+        "some_reset_legal_cuts": 0,
+        "max_legal_resets_per_cut": 0,
+        "cut_reset_pairs": 0
+      }
+    },
+    "KOLMISILMÄ/cw": {
+      "body_clock": {
+        "cuts_checked": 135,
+        "literal_legal_cuts": 0,
+        "some_reset_legal_cuts": 0,
+        "max_legal_resets_per_cut": 0,
+        "cut_reset_pairs": 0
+      },
+      "row_pair": {
+        "cuts_checked": 5,
+        "literal_legal_cuts": 0,
+        "some_reset_legal_cuts": 0,
+        "max_legal_resets_per_cut": 0,
+        "cut_reset_pairs": 0
+      }
+    },
+    "KOLMISILMÄ/ccw": {
+      "body_clock": {
+        "cuts_checked": 135,
+        "literal_legal_cuts": 0,
+        "some_reset_legal_cuts": 0,
+        "max_legal_resets_per_cut": 0,
+        "cut_reset_pairs": 0
+      },
+      "row_pair": {
+        "cuts_checked": 5,
+        "literal_legal_cuts": 0,
+        "some_reset_legal_cuts": 0,
+        "max_legal_resets_per_cut": 0,
+        "cut_reset_pairs": 0
+      }
+    }
+  },
+  "nulls": {
+    "null_1": {
+      "FRANCE/cw": {
+        "body_clock": {
+          "cuts_checked": 135,
+          "literal_legal_cuts": 0,
+          "some_reset_legal_cuts": 1,
+          "max_legal_resets_per_cut": 10,
+          "cut_reset_pairs": 10
+        },
+        "row_pair": {
+          "cuts_checked": 5,
+          "literal_legal_cuts": 0,
+          "some_reset_legal_cuts": 0,
+          "max_legal_resets_per_cut": 0,
+          "cut_reset_pairs": 0
+        }
+      },
+      "FRANCE/ccw": {
+        "body_clock": {
+          "cuts_checked": 135,
+          "literal_legal_cuts": 0,
+          "some_reset_legal_cuts": 1,
+          "max_legal_resets_per_cut": 1,
+          "cut_reset_pairs": 1
+        },
+        "row_pair": {
+          "cuts_checked": 5,
+          "literal_legal_cuts": 0,
+          "some_reset_legal_cuts": 0,
+          "max_legal_resets_per_cut": 0,
+          "cut_reset_pairs": 0
+        }
+      },
+      "KIRJOKANSI/cw": {
+        "body_clock": {
+          "cuts_checked": 135,
+          "literal_legal_cuts": 0,
+          "some_reset_legal_cuts": 1,
+          "max_legal_resets_per_cut": 8,
+          "cut_reset_pairs": 8
+        },
+        "row_pair": {
+          "cuts_checked": 5,
+          "literal_legal_cuts": 0,
+          "some_reset_legal_cuts": 1,
+          "max_legal_resets_per_cut": 8,
+          "cut_reset_pairs": 8
+        }
+      },
+      "KIRJOKANSI/ccw": {
+        "body_clock": {
+          "cuts_checked": 135,
+          "literal_legal_cuts": 0,
+          "some_reset_legal_cuts": 0,
+          "max_legal_resets_per_cut": 0,
+          "cut_reset_pairs": 0
+        },
+        "row_pair": {
+          "cuts_checked": 5,
+          "literal_legal_cuts": 0,
+          "some_reset_legal_cuts": 0,
+          "max_legal_resets_per_cut": 0,
+          "cut_reset_pairs": 0
+        }
+      },
+      "KOLMISILMÄ/cw": {
+        "body_clock": {
+          "cuts_checked": 135,
+          "literal_legal_cuts": 0,
+          "some_reset_legal_cuts": 0,
+          "max_legal_resets_per_cut": 0,
+          "cut_reset_pairs": 0
+        },
+        "row_pair": {
+          "cuts_checked": 5,
+          "literal_legal_cuts": 0,
+          "some_reset_legal_cuts": 0,
+          "max_legal_resets_per_cut": 0,
+          "cut_reset_pairs": 0
+        }
+      },
+      "KOLMISILMÄ/ccw": {
+        "body_clock": {
+          "cuts_checked": 135,
+          "literal_legal_cuts": 0,
+          "some_reset_legal_cuts": 0,
+          "max_legal_resets_per_cut": 0,
+          "cut_reset_pairs": 0
+        },
+        "row_pair": {
+          "cuts_checked": 5,
+          "literal_legal_cuts": 0,
+          "some_reset_legal_cuts": 0,
+          "max_legal_resets_per_cut": 0,
+          "cut_reset_pairs": 0
+        }
+      }
+    },
+    "null_2": {
+      "FRANCE/cw": {
+        "body_clock": {
+          "cuts_checked": 135,
+          "literal_legal_cuts": 0,
+          "some_reset_legal_cuts": 0,
+          "max_legal_resets_per_cut": 0,
+          "cut_reset_pairs": 0
+        },
+        "row_pair": {
+          "cuts_checked": 5,
+          "literal_legal_cuts": 0,
+          "some_reset_legal_cuts": 0,
+          "max_legal_resets_per_cut": 0,
+          "cut_reset_pairs": 0
+        }
+      },
+      "FRANCE/ccw": {
+        "body_clock": {
+          "cuts_checked": 135,
+          "literal_legal_cuts": 0,
+          "some_reset_legal_cuts": 0,
+          "max_legal_resets_per_cut": 0,
+          "cut_reset_pairs": 0
+        },
+        "row_pair": {
+          "cuts_checked": 5,
+          "literal_legal_cuts": 0,
+          "some_reset_legal_cuts": 0,
+          "max_legal_resets_per_cut": 0,
+          "cut_reset_pairs": 0
+        }
+      },
+      "KIRJOKANSI/cw": {
+        "body_clock": {
+          "cuts_checked": 135,
+          "literal_legal_cuts": 0,
+          "some_reset_legal_cuts": 0,
+          "max_legal_resets_per_cut": 0,
+          "cut_reset_pairs": 0
+        },
+        "row_pair": {
+          "cuts_checked": 5,
+          "literal_legal_cuts": 0,
+          "some_reset_legal_cuts": 0,
+          "max_legal_resets_per_cut": 0,
+          "cut_reset_pairs": 0
+        }
+      },
+      "KIRJOKANSI/ccw": {
+        "body_clock": {
+          "cuts_checked": 135,
+          "literal_legal_cuts": 0,
+          "some_reset_legal_cuts": 2,
+          "max_legal_resets_per_cut": 10,
+          "cut_reset_pairs": 13
+        },
+        "row_pair": {
+          "cuts_checked": 5,
+          "literal_legal_cuts": 0,
+          "some_reset_legal_cuts": 1,
+          "max_legal_resets_per_cut": 10,
+          "cut_reset_pairs": 10
+        }
+      },
+      "KOLMISILMÄ/cw": {
+        "body_clock": {
+          "cuts_checked": 135,
+          "literal_legal_cuts": 0,
+          "some_reset_legal_cuts": 0,
+          "max_legal_resets_per_cut": 0,
+          "cut_reset_pairs": 0
+        },
+        "row_pair": {
+          "cuts_checked": 5,
+          "literal_legal_cuts": 0,
+          "some_reset_legal_cuts": 0,
+          "max_legal_resets_per_cut": 0,
+          "cut_reset_pairs": 0
+        }
+      },
+      "KOLMISILMÄ/ccw": {
+        "body_clock": {
+          "cuts_checked": 135,
+          "literal_legal_cuts": 0,
+          "some_reset_legal_cuts": 0,
+          "max_legal_resets_per_cut": 0,
+          "cut_reset_pairs": 0
+        },
+        "row_pair": {
+          "cuts_checked": 5,
+          "literal_legal_cuts": 0,
+          "some_reset_legal_cuts": 0,
+          "max_legal_resets_per_cut": 0,
+          "cut_reset_pairs": 0
+        }
+      }
+    },
+    "null_3": {
+      "FRANCE/cw": {
+        "body_clock": {
+          "cuts_checked": 135,
+          "literal_legal_cuts": 0,
+          "some_reset_legal_cuts": 0,
+          "max_legal_resets_per_cut": 0,
+          "cut_reset_pairs": 0
+        },
+        "row_pair": {
+          "cuts_checked": 5,
+          "literal_legal_cuts": 0,
+          "some_reset_legal_cuts": 0,
+          "max_legal_resets_per_cut": 0,
+          "cut_reset_pairs": 0
+        }
+      },
+      "FRANCE/ccw": {
+        "body_clock": {
+          "cuts_checked": 135,
+          "literal_legal_cuts": 0,
+          "some_reset_legal_cuts": 0,
+          "max_legal_resets_per_cut": 0,
+          "cut_reset_pairs": 0
+        },
+        "row_pair": {
+          "cuts_checked": 5,
+          "literal_legal_cuts": 0,
+          "some_reset_legal_cuts": 0,
+          "max_legal_resets_per_cut": 0,
+          "cut_reset_pairs": 0
+        }
+      },
+      "KIRJOKANSI/cw": {
+        "body_clock": {
+          "cuts_checked": 135,
+          "literal_legal_cuts": 0,
+          "some_reset_legal_cuts": 0,
+          "max_legal_resets_per_cut": 0,
+          "cut_reset_pairs": 0
+        },
+        "row_pair": {
+          "cuts_checked": 5,
+          "literal_legal_cuts": 0,
+          "some_reset_legal_cuts": 0,
+          "max_legal_resets_per_cut": 0,
+          "cut_reset_pairs": 0
+        }
+      },
+      "KIRJOKANSI/ccw": {
+        "body_clock": {
+          "cuts_checked": 135,
+          "literal_legal_cuts": 0,
+          "some_reset_legal_cuts": 0,
+          "max_legal_resets_per_cut": 0,
+          "cut_reset_pairs": 0
+        },
+        "row_pair": {
+          "cuts_checked": 5,
+          "literal_legal_cuts": 0,
+          "some_reset_legal_cuts": 0,
+          "max_legal_resets_per_cut": 0,
+          "cut_reset_pairs": 0
+        }
+      },
+      "KOLMISILMÄ/cw": {
+        "body_clock": {
+          "cuts_checked": 135,
+          "literal_legal_cuts": 0,
+          "some_reset_legal_cuts": 0,
+          "max_legal_resets_per_cut": 0,
+          "cut_reset_pairs": 0
+        },
+        "row_pair": {
+          "cuts_checked": 5,
+          "literal_legal_cuts": 0,
+          "some_reset_legal_cuts": 0,
+          "max_legal_resets_per_cut": 0,
+          "cut_reset_pairs": 0
+        }
+      },
+      "KOLMISILMÄ/ccw": {
+        "body_clock": {
+          "cuts_checked": 135,
+          "literal_legal_cuts": 0,
+          "some_reset_legal_cuts": 2,
+          "max_legal_resets_per_cut": 27,
+          "cut_reset_pairs": 37
+        },
+        "row_pair": {
+          "cuts_checked": 5,
+          "literal_legal_cuts": 0,
+          "some_reset_legal_cuts": 0,
+          "max_legal_resets_per_cut": 0,
+          "cut_reset_pairs": 0
+        }
+      }
+    },
+    "null_4": {
+      "FRANCE/cw": {
+        "body_clock": {
+          "cuts_checked": 135,
+          "literal_legal_cuts": 0,
+          "some_reset_legal_cuts": 0,
+          "max_legal_resets_per_cut": 0,
+          "cut_reset_pairs": 0
+        },
+        "row_pair": {
+          "cuts_checked": 5,
+          "literal_legal_cuts": 0,
+          "some_reset_legal_cuts": 0,
+          "max_legal_resets_per_cut": 0,
+          "cut_reset_pairs": 0
+        }
+      },
+      "FRANCE/ccw": {
+        "body_clock": {
+          "cuts_checked": 135,
+          "literal_legal_cuts": 0,
+          "some_reset_legal_cuts": 0,
+          "max_legal_resets_per_cut": 0,
+          "cut_reset_pairs": 0
+        },
+        "row_pair": {
+          "cuts_checked": 5,
+          "literal_legal_cuts": 0,
+          "some_reset_legal_cuts": 0,
+          "max_legal_resets_per_cut": 0,
+          "cut_reset_pairs": 0
+        }
+      },
+      "KIRJOKANSI/cw": {
+        "body_clock": {
+          "cuts_checked": 135,
+          "literal_legal_cuts": 0,
+          "some_reset_legal_cuts": 0,
+          "max_legal_resets_per_cut": 0,
+          "cut_reset_pairs": 0
+        },
+        "row_pair": {
+          "cuts_checked": 5,
+          "literal_legal_cuts": 0,
+          "some_reset_legal_cuts": 0,
+          "max_legal_resets_per_cut": 0,
+          "cut_reset_pairs": 0
+        }
+      },
+      "KIRJOKANSI/ccw": {
+        "body_clock": {
+          "cuts_checked": 135,
+          "literal_legal_cuts": 0,
+          "some_reset_legal_cuts": 0,
+          "max_legal_resets_per_cut": 0,
+          "cut_reset_pairs": 0
+        },
+        "row_pair": {
+          "cuts_checked": 5,
+          "literal_legal_cuts": 0,
+          "some_reset_legal_cuts": 0,
+          "max_legal_resets_per_cut": 0,
+          "cut_reset_pairs": 0
+        }
+      },
+      "KOLMISILMÄ/cw": {
+        "body_clock": {
+          "cuts_checked": 135,
+          "literal_legal_cuts": 0,
+          "some_reset_legal_cuts": 0,
+          "max_legal_resets_per_cut": 0,
+          "cut_reset_pairs": 0
+        },
+        "row_pair": {
+          "cuts_checked": 5,
+          "literal_legal_cuts": 0,
+          "some_reset_legal_cuts": 0,
+          "max_legal_resets_per_cut": 0,
+          "cut_reset_pairs": 0
+        }
+      },
+      "KOLMISILMÄ/ccw": {
+        "body_clock": {
+          "cuts_checked": 135,
+          "literal_legal_cuts": 0,
+          "some_reset_legal_cuts": 0,
+          "max_legal_resets_per_cut": 0,
+          "cut_reset_pairs": 0
+        },
+        "row_pair": {
+          "cuts_checked": 5,
+          "literal_legal_cuts": 0,
+          "some_reset_legal_cuts": 0,
+          "max_legal_resets_per_cut": 0,
+          "cut_reset_pairs": 0
+        }
+      }
+    },
+    "null_5": {
+      "FRANCE/cw": {
+        "body_clock": {
+          "cuts_checked": 135,
+          "literal_legal_cuts": 0,
+          "some_reset_legal_cuts": 0,
+          "max_legal_resets_per_cut": 0,
+          "cut_reset_pairs": 0
+        },
+        "row_pair": {
+          "cuts_checked": 5,
+          "literal_legal_cuts": 0,
+          "some_reset_legal_cuts": 0,
+          "max_legal_resets_per_cut": 0,
+          "cut_reset_pairs": 0
+        }
+      },
+      "FRANCE/ccw": {
+        "body_clock": {
+          "cuts_checked": 135,
+          "literal_legal_cuts": 0,
+          "some_reset_legal_cuts": 0,
+          "max_legal_resets_per_cut": 0,
+          "cut_reset_pairs": 0
+        },
+        "row_pair": {
+          "cuts_checked": 5,
+          "literal_legal_cuts": 0,
+          "some_reset_legal_cuts": 0,
+          "max_legal_resets_per_cut": 0,
+          "cut_reset_pairs": 0
+        }
+      },
+      "KIRJOKANSI/cw": {
+        "body_clock": {
+          "cuts_checked": 135,
+          "literal_legal_cuts": 0,
+          "some_reset_legal_cuts": 3,
+          "max_legal_resets_per_cut": 27,
+          "cut_reset_pairs": 58
+        },
+        "row_pair": {
+          "cuts_checked": 5,
+          "literal_legal_cuts": 0,
+          "some_reset_legal_cuts": 0,
+          "max_legal_resets_per_cut": 0,
+          "cut_reset_pairs": 0
+        }
+      },
+      "KIRJOKANSI/ccw": {
+        "body_clock": {
+          "cuts_checked": 135,
+          "literal_legal_cuts": 0,
+          "some_reset_legal_cuts": 0,
+          "max_legal_resets_per_cut": 0,
+          "cut_reset_pairs": 0
+        },
+        "row_pair": {
+          "cuts_checked": 5,
+          "literal_legal_cuts": 0,
+          "some_reset_legal_cuts": 0,
+          "max_legal_resets_per_cut": 0,
+          "cut_reset_pairs": 0
+        }
+      },
+      "KOLMISILMÄ/cw": {
+        "body_clock": {
+          "cuts_checked": 135,
+          "literal_legal_cuts": 0,
+          "some_reset_legal_cuts": 0,
+          "max_legal_resets_per_cut": 0,
+          "cut_reset_pairs": 0
+        },
+        "row_pair": {
+          "cuts_checked": 5,
+          "literal_legal_cuts": 0,
+          "some_reset_legal_cuts": 0,
+          "max_legal_resets_per_cut": 0,
+          "cut_reset_pairs": 0
+        }
+      },
+      "KOLMISILMÄ/ccw": {
+        "body_clock": {
+          "cuts_checked": 135,
+          "literal_legal_cuts": 0,
+          "some_reset_legal_cuts": 0,
+          "max_legal_resets_per_cut": 0,
+          "cut_reset_pairs": 0
+        },
+        "row_pair": {
+          "cuts_checked": 5,
+          "literal_legal_cuts": 0,
+          "some_reset_legal_cuts": 0,
+          "max_legal_resets_per_cut": 0,
+          "cut_reset_pairs": 0
+        }
+      }
+    },
+    "null_6": {
+      "FRANCE/cw": {
+        "body_clock": {
+          "cuts_checked": 135,
+          "literal_legal_cuts": 0,
+          "some_reset_legal_cuts": 0,
+          "max_legal_resets_per_cut": 0,
+          "cut_reset_pairs": 0
+        },
+        "row_pair": {
+          "cuts_checked": 5,
+          "literal_legal_cuts": 0,
+          "some_reset_legal_cuts": 0,
+          "max_legal_resets_per_cut": 0,
+          "cut_reset_pairs": 0
+        }
+      },
+      "FRANCE/ccw": {
+        "body_clock": {
+          "cuts_checked": 135,
+          "literal_legal_cuts": 0,
+          "some_reset_legal_cuts": 0,
+          "max_legal_resets_per_cut": 0,
+          "cut_reset_pairs": 0
+        },
+        "row_pair": {
+          "cuts_checked": 5,
+          "literal_legal_cuts": 0,
+          "some_reset_legal_cuts": 0,
+          "max_legal_resets_per_cut": 0,
+          "cut_reset_pairs": 0
+        }
+      },
+      "KIRJOKANSI/cw": {
+        "body_clock": {
+          "cuts_checked": 135,
+          "literal_legal_cuts": 0,
+          "some_reset_legal_cuts": 0,
+          "max_legal_resets_per_cut": 0,
+          "cut_reset_pairs": 0
+        },
+        "row_pair": {
+          "cuts_checked": 5,
+          "literal_legal_cuts": 0,
+          "some_reset_legal_cuts": 0,
+          "max_legal_resets_per_cut": 0,
+          "cut_reset_pairs": 0
+        }
+      },
+      "KIRJOKANSI/ccw": {
+        "body_clock": {
+          "cuts_checked": 135,
+          "literal_legal_cuts": 0,
+          "some_reset_legal_cuts": 1,
+          "max_legal_resets_per_cut": 18,
+          "cut_reset_pairs": 18
+        },
+        "row_pair": {
+          "cuts_checked": 5,
+          "literal_legal_cuts": 0,
+          "some_reset_legal_cuts": 0,
+          "max_legal_resets_per_cut": 0,
+          "cut_reset_pairs": 0
+        }
+      },
+      "KOLMISILMÄ/cw": {
+        "body_clock": {
+          "cuts_checked": 135,
+          "literal_legal_cuts": 0,
+          "some_reset_legal_cuts": 0,
+          "max_legal_resets_per_cut": 0,
+          "cut_reset_pairs": 0
+        },
+        "row_pair": {
+          "cuts_checked": 5,
+          "literal_legal_cuts": 0,
+          "some_reset_legal_cuts": 0,
+          "max_legal_resets_per_cut": 0,
+          "cut_reset_pairs": 0
+        }
+      },
+      "KOLMISILMÄ/ccw": {
+        "body_clock": {
+          "cuts_checked": 135,
+          "literal_legal_cuts": 0,
+          "some_reset_legal_cuts": 1,
+          "max_legal_resets_per_cut": 24,
+          "cut_reset_pairs": 24
+        },
+        "row_pair": {
+          "cuts_checked": 5,
+          "literal_legal_cuts": 0,
+          "some_reset_legal_cuts": 0,
+          "max_legal_resets_per_cut": 0,
+          "cut_reset_pairs": 0
+        }
+      }
+    },
+    "null_7": {
+      "FRANCE/cw": {
+        "body_clock": {
+          "cuts_checked": 135,
+          "literal_legal_cuts": 0,
+          "some_reset_legal_cuts": 0,
+          "max_legal_resets_per_cut": 0,
+          "cut_reset_pairs": 0
+        },
+        "row_pair": {
+          "cuts_checked": 5,
+          "literal_legal_cuts": 0,
+          "some_reset_legal_cuts": 0,
+          "max_legal_resets_per_cut": 0,
+          "cut_reset_pairs": 0
+        }
+      },
+      "FRANCE/ccw": {
+        "body_clock": {
+          "cuts_checked": 135,
+          "literal_legal_cuts": 0,
+          "some_reset_legal_cuts": 0,
+          "max_legal_resets_per_cut": 0,
+          "cut_reset_pairs": 0
+        },
+        "row_pair": {
+          "cuts_checked": 5,
+          "literal_legal_cuts": 0,
+          "some_reset_legal_cuts": 0,
+          "max_legal_resets_per_cut": 0,
+          "cut_reset_pairs": 0
+        }
+      },
+      "KIRJOKANSI/cw": {
+        "body_clock": {
+          "cuts_checked": 135,
+          "literal_legal_cuts": 0,
+          "some_reset_legal_cuts": 0,
+          "max_legal_resets_per_cut": 0,
+          "cut_reset_pairs": 0
+        },
+        "row_pair": {
+          "cuts_checked": 5,
+          "literal_legal_cuts": 0,
+          "some_reset_legal_cuts": 0,
+          "max_legal_resets_per_cut": 0,
+          "cut_reset_pairs": 0
+        }
+      },
+      "KIRJOKANSI/ccw": {
+        "body_clock": {
+          "cuts_checked": 135,
+          "literal_legal_cuts": 0,
+          "some_reset_legal_cuts": 0,
+          "max_legal_resets_per_cut": 0,
+          "cut_reset_pairs": 0
+        },
+        "row_pair": {
+          "cuts_checked": 5,
+          "literal_legal_cuts": 0,
+          "some_reset_legal_cuts": 0,
+          "max_legal_resets_per_cut": 0,
+          "cut_reset_pairs": 0
+        }
+      },
+      "KOLMISILMÄ/cw": {
+        "body_clock": {
+          "cuts_checked": 135,
+          "literal_legal_cuts": 0,
+          "some_reset_legal_cuts": 0,
+          "max_legal_resets_per_cut": 0,
+          "cut_reset_pairs": 0
+        },
+        "row_pair": {
+          "cuts_checked": 5,
+          "literal_legal_cuts": 0,
+          "some_reset_legal_cuts": 0,
+          "max_legal_resets_per_cut": 0,
+          "cut_reset_pairs": 0
+        }
+      },
+      "KOLMISILMÄ/ccw": {
+        "body_clock": {
+          "cuts_checked": 135,
+          "literal_legal_cuts": 0,
+          "some_reset_legal_cuts": 0,
+          "max_legal_resets_per_cut": 0,
+          "cut_reset_pairs": 0
+        },
+        "row_pair": {
+          "cuts_checked": 5,
+          "literal_legal_cuts": 0,
+          "some_reset_legal_cuts": 0,
+          "max_legal_resets_per_cut": 0,
+          "cut_reset_pairs": 0
+        }
+      }
+    },
+    "null_8": {
+      "FRANCE/cw": {
+        "body_clock": {
+          "cuts_checked": 135,
+          "literal_legal_cuts": 0,
+          "some_reset_legal_cuts": 0,
+          "max_legal_resets_per_cut": 0,
+          "cut_reset_pairs": 0
+        },
+        "row_pair": {
+          "cuts_checked": 5,
+          "literal_legal_cuts": 0,
+          "some_reset_legal_cuts": 0,
+          "max_legal_resets_per_cut": 0,
+          "cut_reset_pairs": 0
+        }
+      },
+      "FRANCE/ccw": {
+        "body_clock": {
+          "cuts_checked": 135,
+          "literal_legal_cuts": 0,
+          "some_reset_legal_cuts": 2,
+          "max_legal_resets_per_cut": 15,
+          "cut_reset_pairs": 16
+        },
+        "row_pair": {
+          "cuts_checked": 5,
+          "literal_legal_cuts": 0,
+          "some_reset_legal_cuts": 0,
+          "max_legal_resets_per_cut": 0,
+          "cut_reset_pairs": 0
+        }
+      },
+      "KIRJOKANSI/cw": {
+        "body_clock": {
+          "cuts_checked": 135,
+          "literal_legal_cuts": 0,
+          "some_reset_legal_cuts": 0,
+          "max_legal_resets_per_cut": 0,
+          "cut_reset_pairs": 0
+        },
+        "row_pair": {
+          "cuts_checked": 5,
+          "literal_legal_cuts": 0,
+          "some_reset_legal_cuts": 0,
+          "max_legal_resets_per_cut": 0,
+          "cut_reset_pairs": 0
+        }
+      },
+      "KIRJOKANSI/ccw": {
+        "body_clock": {
+          "cuts_checked": 135,
+          "literal_legal_cuts": 0,
+          "some_reset_legal_cuts": 3,
+          "max_legal_resets_per_cut": 41,
+          "cut_reset_pairs": 66
+        },
+        "row_pair": {
+          "cuts_checked": 5,
+          "literal_legal_cuts": 0,
+          "some_reset_legal_cuts": 0,
+          "max_legal_resets_per_cut": 0,
+          "cut_reset_pairs": 0
+        }
+      },
+      "KOLMISILMÄ/cw": {
+        "body_clock": {
+          "cuts_checked": 135,
+          "literal_legal_cuts": 0,
+          "some_reset_legal_cuts": 3,
+          "max_legal_resets_per_cut": 55,
+          "cut_reset_pairs": 101
+        },
+        "row_pair": {
+          "cuts_checked": 5,
+          "literal_legal_cuts": 0,
+          "some_reset_legal_cuts": 0,
+          "max_legal_resets_per_cut": 0,
+          "cut_reset_pairs": 0
+        }
+      },
+      "KOLMISILMÄ/ccw": {
+        "body_clock": {
+          "cuts_checked": 135,
+          "literal_legal_cuts": 0,
+          "some_reset_legal_cuts": 0,
+          "max_legal_resets_per_cut": 0,
+          "cut_reset_pairs": 0
+        },
+        "row_pair": {
+          "cuts_checked": 5,
+          "literal_legal_cuts": 0,
+          "some_reset_legal_cuts": 0,
+          "max_legal_resets_per_cut": 0,
+          "cut_reset_pairs": 0
+        }
+      }
+    }
+  },
+  "begun_utc": "2026-12-03T13:38:14Z",
+  "finished_utc": "2026-12-03T13:38:40Z",
+  "elapsed_seconds": 25.484267541
+}
