@@ -1,0 +1,2091 @@
+{
+  "command": "python3 -B scripts/work/W073/cursors.py",
+  "protocol_sha256": "a31ed5857e0c2ef4a7785ada2850527b702b334b6accb4376300c95bf2470f0e",
+  "known_answers": {
+    "known_vectors": 5,
+    "known_vector_length": 40,
+    "exact_periods": 5,
+    "body_lengths": [
+      251,
+      340,
+      291
+    ],
+    "body_roundtrips": 60,
+    "wrong_reset_packet_inequalities": 20
+  },
+  "schedules": {
+    "visits/printed": 240,
+    "visits/reversed": 240,
+    "all_cells/printed": 60,
+    "all_cells/reversed": 60,
+    "visits/fixed_pond": 4
+  },
+  "eye_replays": 180,
+  "null_replays": 35640,
+  "eye_diagnostics": {
+    "include_reset/visits/printed": {
+      "head_cells": 384,
+      "longest_head_run": 6
+    },
+    "include_reset/visits/reversed": {
+      "head_cells": 352,
+      "longest_head_run": 7
+    },
+    "include_reset/all_cells/printed": {
+      "head_cells": 370,
+      "longest_head_run": 5
+    },
+    "include_reset/all_cells/reversed": {
+      "head_cells": 360,
+      "longest_head_run": 7
+    },
+    "include_reset/visits/fixed_pond": {
+      "head_cells": 357,
+      "longest_head_run": 7
+    },
+    "include_carry/visits/printed": {
+      "head_cells": 361,
+      "longest_head_run": 8
+    },
+    "include_carry/visits/reversed": {
+      "head_cells": 370,
+      "longest_head_run": 8
+    },
+    "include_carry/all_cells/printed": {
+      "head_cells": 358,
+      "longest_head_run": 7
+    },
+    "include_carry/all_cells/reversed": {
+      "head_cells": 363,
+      "longest_head_run": 8
+    },
+    "include_carry/visits/fixed_pond": {
+      "head_cells": 354,
+      "longest_head_run": 6
+    },
+    "skip_reset/visits/printed": {
+      "head_cells": 348,
+      "longest_head_run": 7
+    },
+    "skip_reset/visits/reversed": {
+      "head_cells": 379,
+      "longest_head_run": 5
+    },
+    "skip_reset/all_cells/printed": {
+      "head_cells": 356,
+      "longest_head_run": 6
+    },
+    "skip_reset/all_cells/reversed": {
+      "head_cells": 377,
+      "longest_head_run": 5
+    },
+    "skip_reset/visits/fixed_pond": {
+      "head_cells": 359,
+      "longest_head_run": 6
+    },
+    "skip_carry/visits/printed": {
+      "head_cells": 372,
+      "longest_head_run": 9
+    },
+    "skip_carry/visits/reversed": {
+      "head_cells": 365,
+      "longest_head_run": 6
+    },
+    "skip_carry/all_cells/printed": {
+      "head_cells": 369,
+      "longest_head_run": 11
+    },
+    "skip_carry/all_cells/reversed": {
+      "head_cells": 362,
+      "longest_head_run": 6
+    },
+    "skip_carry/visits/fixed_pond": {
+      "head_cells": 365,
+      "longest_head_run": 8
+    }
+  },
+  "null_diagnostic_min_median_max": {
+    "primary": {
+      "include_reset/visits/printed": {
+        "head_cells": [
+          339,
+          365,
+          387
+        ],
+        "longest_head_run": [
+          4,
+          6,
+          11
+        ]
+      },
+      "include_reset/visits/reversed": {
+        "head_cells": [
+          341,
+          364,
+          387
+        ],
+        "longest_head_run": [
+          4,
+          6,
+          9
+        ]
+      },
+      "include_reset/all_cells/printed": {
+        "head_cells": [
+          338,
+          364,
+          387
+        ],
+        "longest_head_run": [
+          4,
+          6,
+          10
+        ]
+      },
+      "include_reset/all_cells/reversed": {
+        "head_cells": [
+          344,
+          369,
+          393
+        ],
+        "longest_head_run": [
+          5,
+          6,
+          9
+        ]
+      },
+      "include_reset/visits/fixed_pond": {
+        "head_cells": [
+          344,
+          365,
+          383
+        ],
+        "longest_head_run": [
+          4,
+          6,
+          11
+        ]
+      },
+      "include_carry/visits/printed": {
+        "head_cells": [
+          343,
+          365,
+          395
+        ],
+        "longest_head_run": [
+          4,
+          6,
+          11
+        ]
+      },
+      "include_carry/visits/reversed": {
+        "head_cells": [
+          341,
+          364,
+          386
+        ],
+        "longest_head_run": [
+          4,
+          6,
+          14
+        ]
+      },
+      "include_carry/all_cells/printed": {
+        "head_cells": [
+          339,
+          364,
+          390
+        ],
+        "longest_head_run": [
+          4,
+          6,
+          10
+        ]
+      },
+      "include_carry/all_cells/reversed": {
+        "head_cells": [
+          342,
+          367,
+          388
+        ],
+        "longest_head_run": [
+          4,
+          6,
+          14
+        ]
+      },
+      "include_carry/visits/fixed_pond": {
+        "head_cells": [
+          337,
+          362,
+          380
+        ],
+        "longest_head_run": [
+          4,
+          6,
+          10
+        ]
+      },
+      "skip_reset/visits/printed": {
+        "head_cells": [
+          341,
+          363,
+          389
+        ],
+        "longest_head_run": [
+          4,
+          6,
+          13
+        ]
+      },
+      "skip_reset/visits/reversed": {
+        "head_cells": [
+          341,
+          362,
+          380
+        ],
+        "longest_head_run": [
+          4,
+          6,
+          12
+        ]
+      },
+      "skip_reset/all_cells/printed": {
+        "head_cells": [
+          336,
+          363,
+          385
+        ],
+        "longest_head_run": [
+          4,
+          6,
+          12
+        ]
+      },
+      "skip_reset/all_cells/reversed": {
+        "head_cells": [
+          339,
+          363,
+          384
+        ],
+        "longest_head_run": [
+          4,
+          6,
+          12
+        ]
+      },
+      "skip_reset/visits/fixed_pond": {
+        "head_cells": [
+          340,
+          358,
+          376
+        ],
+        "longest_head_run": [
+          4,
+          6,
+          12
+        ]
+      },
+      "skip_carry/visits/printed": {
+        "head_cells": [
+          343,
+          364,
+          385
+        ],
+        "longest_head_run": [
+          4,
+          6,
+          10
+        ]
+      },
+      "skip_carry/visits/reversed": {
+        "head_cells": [
+          338,
+          363,
+          387
+        ],
+        "longest_head_run": [
+          4,
+          6,
+          9
+        ]
+      },
+      "skip_carry/all_cells/printed": {
+        "head_cells": [
+          339,
+          363,
+          383
+        ],
+        "longest_head_run": [
+          4,
+          6,
+          12
+        ]
+      },
+      "skip_carry/all_cells/reversed": {
+        "head_cells": [
+          331,
+          363,
+          390
+        ],
+        "longest_head_run": [
+          4,
+          6,
+          10
+        ]
+      },
+      "skip_carry/visits/fixed_pond": {
+        "head_cells": [
+          345,
+          359,
+          380
+        ],
+        "longest_head_run": [
+          4,
+          6,
+          12
+        ]
+      }
+    },
+    "prefix_locked": {
+      "include_reset/visits/printed": {
+        "head_cells": [
+          348,
+          370,
+          395
+        ],
+        "longest_head_run": [
+          5,
+          6,
+          10
+        ]
+      },
+      "include_reset/visits/reversed": {
+        "head_cells": [
+          326,
+          355,
+          377
+        ],
+        "longest_head_run": [
+          5,
+          6,
+          9
+        ]
+      },
+      "include_reset/all_cells/printed": {
+        "head_cells": [
+          350,
+          367,
+          392
+        ],
+        "longest_head_run": [
+          4,
+          6,
+          10
+        ]
+      },
+      "include_reset/all_cells/reversed": {
+        "head_cells": [
+          334,
+          358,
+          376
+        ],
+        "longest_head_run": [
+          6,
+          6,
+          8
+        ]
+      },
+      "include_reset/visits/fixed_pond": {
+        "head_cells": [
+          346,
+          360,
+          381
+        ],
+        "longest_head_run": [
+          4,
+          6,
+          9
+        ]
+      },
+      "include_carry/visits/printed": {
+        "head_cells": [
+          345,
+          365,
+          391
+        ],
+        "longest_head_run": [
+          4,
+          6,
+          9
+        ]
+      },
+      "include_carry/visits/reversed": {
+        "head_cells": [
+          341,
+          360,
+          380
+        ],
+        "longest_head_run": [
+          4,
+          6,
+          11
+        ]
+      },
+      "include_carry/all_cells/printed": {
+        "head_cells": [
+          342,
+          361,
+          385
+        ],
+        "longest_head_run": [
+          5,
+          6,
+          11
+        ]
+      },
+      "include_carry/all_cells/reversed": {
+        "head_cells": [
+          342,
+          362,
+          385
+        ],
+        "longest_head_run": [
+          4,
+          6,
+          11
+        ]
+      },
+      "include_carry/visits/fixed_pond": {
+        "head_cells": [
+          341,
+          361,
+          373
+        ],
+        "longest_head_run": [
+          4,
+          6,
+          9
+        ]
+      },
+      "skip_reset/visits/printed": {
+        "head_cells": [
+          341,
+          357,
+          379
+        ],
+        "longest_head_run": [
+          4,
+          6,
+          10
+        ]
+      },
+      "skip_reset/visits/reversed": {
+        "head_cells": [
+          343,
+          362,
+          387
+        ],
+        "longest_head_run": [
+          5,
+          6,
+          11
+        ]
+      },
+      "skip_reset/all_cells/printed": {
+        "head_cells": [
+          338,
+          360,
+          382
+        ],
+        "longest_head_run": [
+          5,
+          6,
+          9
+        ]
+      },
+      "skip_reset/all_cells/reversed": {
+        "head_cells": [
+          358,
+          374,
+          395
+        ],
+        "longest_head_run": [
+          5,
+          6,
+          10
+        ]
+      },
+      "skip_reset/visits/fixed_pond": {
+        "head_cells": [
+          350,
+          365,
+          386
+        ],
+        "longest_head_run": [
+          4,
+          6,
+          10
+        ]
+      },
+      "skip_carry/visits/printed": {
+        "head_cells": [
+          353,
+          374,
+          401
+        ],
+        "longest_head_run": [
+          4,
+          6,
+          10
+        ]
+      },
+      "skip_carry/visits/reversed": {
+        "head_cells": [
+          345,
+          364,
+          384
+        ],
+        "longest_head_run": [
+          4,
+          6,
+          10
+        ]
+      },
+      "skip_carry/all_cells/printed": {
+        "head_cells": [
+          342,
+          367,
+          392
+        ],
+        "longest_head_run": [
+          4,
+          6,
+          9
+        ]
+      },
+      "skip_carry/all_cells/reversed": {
+        "head_cells": [
+          342,
+          366,
+          386
+        ],
+        "longest_head_run": [
+          4,
+          6,
+          10
+        ]
+      },
+      "skip_carry/visits/fixed_pond": {
+        "head_cells": [
+          346,
+          364,
+          376
+        ],
+        "longest_head_run": [
+          5,
+          6,
+          9
+        ]
+      }
+    }
+  },
+  "prefix_locked_null_packets": [
+    {
+      "replicate": 1,
+      "seed": 14183273453723114729,
+      "attempts": [
+        1,
+        3,
+        3,
+        3,
+        2,
+        1,
+        3,
+        1,
+        4
+      ]
+    },
+    {
+      "replicate": 2,
+      "seed": 4593543259085371327,
+      "attempts": [
+        1,
+        2,
+        3,
+        1,
+        1,
+        1,
+        1,
+        2,
+        2
+      ]
+    },
+    {
+      "replicate": 3,
+      "seed": 2025727436084532299,
+      "attempts": [
+        1,
+        6,
+        1,
+        1,
+        6,
+        1,
+        3,
+        1,
+        4
+      ]
+    },
+    {
+      "replicate": 4,
+      "seed": 17915053802149397681,
+      "attempts": [
+        3,
+        6,
+        1,
+        1,
+        1,
+        4,
+        1,
+        5,
+        3
+      ]
+    },
+    {
+      "replicate": 5,
+      "seed": 1665470746619127978,
+      "attempts": [
+        1,
+        1,
+        6,
+        1,
+        2,
+        6,
+        9,
+        4,
+        2
+      ]
+    },
+    {
+      "replicate": 6,
+      "seed": 15352659261482055475,
+      "attempts": [
+        3,
+        1,
+        1,
+        1,
+        3,
+        2,
+        1,
+        8,
+        2
+      ]
+    },
+    {
+      "replicate": 7,
+      "seed": 11565569547759742919,
+      "attempts": [
+        1,
+        4,
+        2,
+        2,
+        4,
+        10,
+        3,
+        2,
+        2
+      ]
+    },
+    {
+      "replicate": 8,
+      "seed": 5459119906242057056,
+      "attempts": [
+        2,
+        7,
+        2,
+        3,
+        5,
+        1,
+        5,
+        1,
+        2
+      ]
+    },
+    {
+      "replicate": 9,
+      "seed": 1102734094171478276,
+      "attempts": [
+        4,
+        1,
+        4,
+        2,
+        2,
+        7,
+        3,
+        2,
+        1
+      ]
+    },
+    {
+      "replicate": 10,
+      "seed": 1200973786125785881,
+      "attempts": [
+        1,
+        4,
+        1,
+        7,
+        9,
+        3,
+        7,
+        6,
+        1
+      ]
+    },
+    {
+      "replicate": 11,
+      "seed": 17992954114843703772,
+      "attempts": [
+        5,
+        4,
+        2,
+        1,
+        1,
+        2,
+        1,
+        2,
+        2
+      ]
+    },
+    {
+      "replicate": 12,
+      "seed": 15283874991161162001,
+      "attempts": [
+        1,
+        4,
+        2,
+        2,
+        5,
+        3,
+        3,
+        1,
+        1
+      ]
+    },
+    {
+      "replicate": 13,
+      "seed": 14047642770333777101,
+      "attempts": [
+        3,
+        5,
+        2,
+        6,
+        1,
+        6,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "replicate": 14,
+      "seed": 18049775214807863638,
+      "attempts": [
+        1,
+        6,
+        4,
+        1,
+        4,
+        1,
+        5,
+        3,
+        1
+      ]
+    },
+    {
+      "replicate": 15,
+      "seed": 9531481797844708133,
+      "attempts": [
+        1,
+        1,
+        1,
+        1,
+        2,
+        3,
+        3,
+        2,
+        2
+      ]
+    },
+    {
+      "replicate": 16,
+      "seed": 214659487142575306,
+      "attempts": [
+        5,
+        6,
+        2,
+        1,
+        1,
+        1,
+        4,
+        3,
+        4
+      ]
+    },
+    {
+      "replicate": 17,
+      "seed": 6044321141330482597,
+      "attempts": [
+        2,
+        3,
+        3,
+        2,
+        12,
+        5,
+        6,
+        4,
+        2
+      ]
+    },
+    {
+      "replicate": 18,
+      "seed": 13132556854615170717,
+      "attempts": [
+        2,
+        5,
+        4,
+        3,
+        1,
+        2,
+        2,
+        4,
+        5
+      ]
+    },
+    {
+      "replicate": 19,
+      "seed": 17053623690275957874,
+      "attempts": [
+        1,
+        2,
+        7,
+        1,
+        11,
+        2,
+        1,
+        4,
+        1
+      ]
+    },
+    {
+      "replicate": 20,
+      "seed": 12231023985082381382,
+      "attempts": [
+        5,
+        4,
+        4,
+        1,
+        1,
+        1,
+        2,
+        1,
+        6
+      ]
+    },
+    {
+      "replicate": 21,
+      "seed": 2426250280061190545,
+      "attempts": [
+        1,
+        1,
+        2,
+        1,
+        2,
+        1,
+        4,
+        1,
+        2
+      ]
+    },
+    {
+      "replicate": 22,
+      "seed": 9399664888588272307,
+      "attempts": [
+        2,
+        5,
+        1,
+        2,
+        1,
+        2,
+        1,
+        4,
+        1
+      ]
+    },
+    {
+      "replicate": 23,
+      "seed": 294097995162821615,
+      "attempts": [
+        2,
+        2,
+        9,
+        3,
+        5,
+        2,
+        2,
+        1,
+        5
+      ]
+    },
+    {
+      "replicate": 24,
+      "seed": 10418284770609108764,
+      "attempts": [
+        1,
+        1,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "replicate": 25,
+      "seed": 9141579058336628366,
+      "attempts": [
+        2,
+        1,
+        4,
+        1,
+        3,
+        3,
+        1,
+        4,
+        2
+      ]
+    },
+    {
+      "replicate": 26,
+      "seed": 3574689154224069076,
+      "attempts": [
+        5,
+        4,
+        1,
+        1,
+        1,
+        1,
+        1,
+        10,
+        3
+      ]
+    },
+    {
+      "replicate": 27,
+      "seed": 18357137869503177847,
+      "attempts": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        4,
+        1,
+        1,
+        4
+      ]
+    },
+    {
+      "replicate": 28,
+      "seed": 6463546570328966222,
+      "attempts": [
+        1,
+        3,
+        3,
+        1,
+        1,
+        2,
+        1,
+        6,
+        3
+      ]
+    },
+    {
+      "replicate": 29,
+      "seed": 4018892742245744215,
+      "attempts": [
+        4,
+        1,
+        18,
+        2,
+        13,
+        14,
+        4,
+        1,
+        1
+      ]
+    },
+    {
+      "replicate": 30,
+      "seed": 16809314127230014820,
+      "attempts": [
+        5,
+        2,
+        3,
+        1,
+        2,
+        1,
+        8,
+        1,
+        1
+      ]
+    },
+    {
+      "replicate": 31,
+      "seed": 15506731941981729616,
+      "attempts": [
+        3,
+        10,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1,
+        1
+      ]
+    },
+    {
+      "replicate": 32,
+      "seed": 16763308494906593011,
+      "attempts": [
+        3,
+        2,
+        1,
+        2,
+        8,
+        1,
+        5,
+        1,
+        1
+      ]
+    },
+    {
+      "replicate": 33,
+      "seed": 9867259330205110845,
+      "attempts": [
+        1,
+        1,
+        1,
+        1,
+        5,
+        2,
+        3,
+        1,
+        1
+      ]
+    },
+    {
+      "replicate": 34,
+      "seed": 2819822051667698571,
+      "attempts": [
+        1,
+        2,
+        2,
+        1,
+        2,
+        1,
+        6,
+        2,
+        1
+      ]
+    },
+    {
+      "replicate": 35,
+      "seed": 17121127018066933040,
+      "attempts": [
+        2,
+        2,
+        3,
+        2,
+        2,
+        2,
+        3,
+        4,
+        2
+      ]
+    },
+    {
+      "replicate": 36,
+      "seed": 155784082680265137,
+      "attempts": [
+        2,
+        7,
+        4,
+        2,
+        1,
+        2,
+        5,
+        1,
+        4
+      ]
+    },
+    {
+      "replicate": 37,
+      "seed": 13455885897355722652,
+      "attempts": [
+        7,
+        5,
+        3,
+        1,
+        3,
+        1,
+        8,
+        3,
+        7
+      ]
+    },
+    {
+      "replicate": 38,
+      "seed": 8680217535966470687,
+      "attempts": [
+        1,
+        2,
+        2,
+        3,
+        3,
+        1,
+        3,
+        4,
+        2
+      ]
+    },
+    {
+      "replicate": 39,
+      "seed": 6459044398967208131,
+      "attempts": [
+        2,
+        8,
+        1,
+        7,
+        1,
+        2,
+        3,
+        2,
+        1
+      ]
+    },
+    {
+      "replicate": 40,
+      "seed": 16618844222255159473,
+      "attempts": [
+        1,
+        1,
+        3,
+        2,
+        4,
+        1,
+        6,
+        1,
+        5
+      ]
+    },
+    {
+      "replicate": 41,
+      "seed": 9696828185706807354,
+      "attempts": [
+        1,
+        3,
+        4,
+        1,
+        2,
+        1,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "replicate": 42,
+      "seed": 1436261465635226299,
+      "attempts": [
+        2,
+        7,
+        6,
+        1,
+        6,
+        4,
+        6,
+        12,
+        2
+      ]
+    },
+    {
+      "replicate": 43,
+      "seed": 4635355729139805801,
+      "attempts": [
+        4,
+        1,
+        2,
+        6,
+        5,
+        2,
+        2,
+        1,
+        4
+      ]
+    },
+    {
+      "replicate": 44,
+      "seed": 8322885772560150117,
+      "attempts": [
+        1,
+        1,
+        1,
+        2,
+        4,
+        1,
+        2,
+        3,
+        5
+      ]
+    },
+    {
+      "replicate": 45,
+      "seed": 3527596163948085192,
+      "attempts": [
+        1,
+        5,
+        5,
+        1,
+        1,
+        6,
+        2,
+        6,
+        1
+      ]
+    },
+    {
+      "replicate": 46,
+      "seed": 9004021608078085033,
+      "attempts": [
+        4,
+        2,
+        1,
+        1,
+        1,
+        1,
+        5,
+        18,
+        1
+      ]
+    },
+    {
+      "replicate": 47,
+      "seed": 13719730525474387590,
+      "attempts": [
+        1,
+        1,
+        2,
+        3,
+        2,
+        1,
+        5,
+        3,
+        4
+      ]
+    },
+    {
+      "replicate": 48,
+      "seed": 4426594760829801393,
+      "attempts": [
+        4,
+        1,
+        3,
+        2,
+        1,
+        1,
+        2,
+        5,
+        2
+      ]
+    },
+    {
+      "replicate": 49,
+      "seed": 67944029301204173,
+      "attempts": [
+        5,
+        1,
+        3,
+        2,
+        2,
+        1,
+        5,
+        5,
+        1
+      ]
+    },
+    {
+      "replicate": 50,
+      "seed": 563984160124098704,
+      "attempts": [
+        5,
+        9,
+        6,
+        1,
+        2,
+        5,
+        3,
+        4,
+        7
+      ]
+    },
+    {
+      "replicate": 51,
+      "seed": 17822932502433519652,
+      "attempts": [
+        4,
+        2,
+        5,
+        2,
+        6,
+        2,
+        2,
+        1,
+        3
+      ]
+    },
+    {
+      "replicate": 52,
+      "seed": 8190109568369997151,
+      "attempts": [
+        2,
+        1,
+        1,
+        1,
+        3,
+        4,
+        1,
+        4,
+        2
+      ]
+    },
+    {
+      "replicate": 53,
+      "seed": 6299605950627989244,
+      "attempts": [
+        3,
+        4,
+        2,
+        5,
+        1,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "replicate": 54,
+      "seed": 10588879527872232307,
+      "attempts": [
+        3,
+        1,
+        1,
+        1,
+        5,
+        4,
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "replicate": 55,
+      "seed": 7013278309949931852,
+      "attempts": [
+        1,
+        5,
+        2,
+        2,
+        3,
+        3,
+        4,
+        7,
+        1
+      ]
+    },
+    {
+      "replicate": 56,
+      "seed": 15950423233146303695,
+      "attempts": [
+        1,
+        2,
+        5,
+        7,
+        2,
+        1,
+        2,
+        7,
+        1
+      ]
+    },
+    {
+      "replicate": 57,
+      "seed": 3312488950435024247,
+      "attempts": [
+        1,
+        3,
+        3,
+        4,
+        1,
+        1,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "replicate": 58,
+      "seed": 3479870839447988990,
+      "attempts": [
+        3,
+        6,
+        1,
+        2,
+        8,
+        2,
+        4,
+        1,
+        2
+      ]
+    },
+    {
+      "replicate": 59,
+      "seed": 15792079809374852202,
+      "attempts": [
+        1,
+        3,
+        1,
+        5,
+        5,
+        5,
+        2,
+        1,
+        4
+      ]
+    },
+    {
+      "replicate": 60,
+      "seed": 11333054292477341172,
+      "attempts": [
+        1,
+        1,
+        5,
+        3,
+        2,
+        3,
+        1,
+        5,
+        1
+      ]
+    },
+    {
+      "replicate": 61,
+      "seed": 8435787108472622543,
+      "attempts": [
+        1,
+        6,
+        1,
+        2,
+        3,
+        7,
+        2,
+        6,
+        6
+      ]
+    },
+    {
+      "replicate": 62,
+      "seed": 15249264064191425399,
+      "attempts": [
+        1,
+        2,
+        6,
+        2,
+        2,
+        1,
+        11,
+        2,
+        3
+      ]
+    },
+    {
+      "replicate": 63,
+      "seed": 15016329270789226609,
+      "attempts": [
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        3,
+        1
+      ]
+    },
+    {
+      "replicate": 64,
+      "seed": 13272511534486403831,
+      "attempts": [
+        4,
+        7,
+        4,
+        1,
+        1,
+        3,
+        3,
+        4,
+        1
+      ]
+    },
+    {
+      "replicate": 65,
+      "seed": 3551854187517554306,
+      "attempts": [
+        1,
+        1,
+        12,
+        5,
+        2,
+        1,
+        5,
+        2,
+        1
+      ]
+    },
+    {
+      "replicate": 66,
+      "seed": 13299540918324155028,
+      "attempts": [
+        4,
+        1,
+        1,
+        1,
+        4,
+        1,
+        5,
+        6,
+        8
+      ]
+    },
+    {
+      "replicate": 67,
+      "seed": 10572965200072139396,
+      "attempts": [
+        2,
+        4,
+        2,
+        1,
+        4,
+        3,
+        3,
+        1,
+        2
+      ]
+    },
+    {
+      "replicate": 68,
+      "seed": 13767561346080553073,
+      "attempts": [
+        3,
+        5,
+        5,
+        2,
+        1,
+        4,
+        3,
+        2,
+        2
+      ]
+    },
+    {
+      "replicate": 69,
+      "seed": 12294654650864902556,
+      "attempts": [
+        1,
+        2,
+        3,
+        3,
+        6,
+        2,
+        4,
+        2,
+        1
+      ]
+    },
+    {
+      "replicate": 70,
+      "seed": 15747655741939765593,
+      "attempts": [
+        9,
+        7,
+        4,
+        2,
+        7,
+        1,
+        6,
+        4,
+        1
+      ]
+    },
+    {
+      "replicate": 71,
+      "seed": 10602725248736582997,
+      "attempts": [
+        4,
+        3,
+        1,
+        2,
+        3,
+        3,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "replicate": 72,
+      "seed": 16372096686273691826,
+      "attempts": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        3,
+        1,
+        3,
+        3
+      ]
+    },
+    {
+      "replicate": 73,
+      "seed": 14340824245635846048,
+      "attempts": [
+        2,
+        1,
+        1,
+        5,
+        4,
+        1,
+        3,
+        3,
+        1
+      ]
+    },
+    {
+      "replicate": 74,
+      "seed": 17699367122659739541,
+      "attempts": [
+        1,
+        1,
+        2,
+        5,
+        2,
+        6,
+        3,
+        4,
+        12
+      ]
+    },
+    {
+      "replicate": 75,
+      "seed": 4881224772391515576,
+      "attempts": [
+        2,
+        7,
+        1,
+        2,
+        1,
+        1,
+        6,
+        1,
+        1
+      ]
+    },
+    {
+      "replicate": 76,
+      "seed": 8503176918132888598,
+      "attempts": [
+        1,
+        2,
+        2,
+        1,
+        1,
+        2,
+        2,
+        2,
+        1
+      ]
+    },
+    {
+      "replicate": 77,
+      "seed": 648034468502881937,
+      "attempts": [
+        3,
+        1,
+        4,
+        1,
+        1,
+        2,
+        1,
+        5,
+        4
+      ]
+    },
+    {
+      "replicate": 78,
+      "seed": 13704882571639432461,
+      "attempts": [
+        2,
+        1,
+        4,
+        3,
+        5,
+        2,
+        9,
+        3,
+        1
+      ]
+    },
+    {
+      "replicate": 79,
+      "seed": 7238707336620530423,
+      "attempts": [
+        1,
+        6,
+        1,
+        4,
+        6,
+        5,
+        4,
+        1,
+        1
+      ]
+    },
+    {
+      "replicate": 80,
+      "seed": 7775615985285445113,
+      "attempts": [
+        1,
+        1,
+        4,
+        1,
+        2,
+        1,
+        4,
+        2,
+        2
+      ]
+    },
+    {
+      "replicate": 81,
+      "seed": 12640255130061427967,
+      "attempts": [
+        1,
+        4,
+        2,
+        2,
+        1,
+        1,
+        1,
+        11,
+        1
+      ]
+    },
+    {
+      "replicate": 82,
+      "seed": 17917197727246213423,
+      "attempts": [
+        2,
+        1,
+        6,
+        8,
+        4,
+        1,
+        4,
+        3,
+        2
+      ]
+    },
+    {
+      "replicate": 83,
+      "seed": 1882300830740497344,
+      "attempts": [
+        1,
+        6,
+        6,
+        1,
+        2,
+        3,
+        4,
+        2,
+        1
+      ]
+    },
+    {
+      "replicate": 84,
+      "seed": 2520332567849191811,
+      "attempts": [
+        6,
+        2,
+        3,
+        1,
+        3,
+        1,
+        2,
+        2,
+        1
+      ]
+    },
+    {
+      "replicate": 85,
+      "seed": 5330740486687176032,
+      "attempts": [
+        2,
+        1,
+        3,
+        1,
+        2,
+        3,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "replicate": 86,
+      "seed": 15757396086333835267,
+      "attempts": [
+        5,
+        6,
+        2,
+        3,
+        8,
+        1,
+        2,
+        3,
+        2
+      ]
+    },
+    {
+      "replicate": 87,
+      "seed": 8864729083376164315,
+      "attempts": [
+        1,
+        2,
+        1,
+        1,
+        7,
+        8,
+        8,
+        1,
+        1
+      ]
+    },
+    {
+      "replicate": 88,
+      "seed": 17588778138359048255,
+      "attempts": [
+        5,
+        1,
+        1,
+        4,
+        1,
+        2,
+        4,
+        3,
+        1
+      ]
+    },
+    {
+      "replicate": 89,
+      "seed": 13512427640084994810,
+      "attempts": [
+        3,
+        1,
+        4,
+        4,
+        1,
+        3,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "replicate": 90,
+      "seed": 7982710555776707548,
+      "attempts": [
+        3,
+        3,
+        1,
+        1,
+        3,
+        1,
+        2,
+        1,
+        4
+      ]
+    },
+    {
+      "replicate": 91,
+      "seed": 5146407958171285498,
+      "attempts": [
+        2,
+        1,
+        4,
+        1,
+        1,
+        12,
+        1,
+        2,
+        1
+      ]
+    },
+    {
+      "replicate": 92,
+      "seed": 13886101579804681330,
+      "attempts": [
+        1,
+        2,
+        2,
+        4,
+        1,
+        4,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "replicate": 93,
+      "seed": 814312628171461014,
+      "attempts": [
+        2,
+        1,
+        2,
+        7,
+        5,
+        1,
+        7,
+        7,
+        1
+      ]
+    },
+    {
+      "replicate": 94,
+      "seed": 9111654921984256881,
+      "attempts": [
+        8,
+        1,
+        3,
+        1,
+        4,
+        6,
+        2,
+        3,
+        1
+      ]
+    },
+    {
+      "replicate": 95,
+      "seed": 2418020122339069381,
+      "attempts": [
+        2,
+        1,
+        2,
+        5,
+        3,
+        2,
+        1,
+        1,
+        8
+      ]
+    },
+    {
+      "replicate": 96,
+      "seed": 17357183049101567791,
+      "attempts": [
+        4,
+        5,
+        2,
+        2,
+        1,
+        5,
+        1,
+        3,
+        8
+      ]
+    },
+    {
+      "replicate": 97,
+      "seed": 16393563991724078212,
+      "attempts": [
+        2,
+        3,
+        3,
+        1,
+        3,
+        2,
+        3,
+        1,
+        1
+      ]
+    },
+    {
+      "replicate": 98,
+      "seed": 6998564716143574624,
+      "attempts": [
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        5,
+        2,
+        7
+      ]
+    },
+    {
+      "replicate": 99,
+      "seed": 15744259757028704226,
+      "attempts": [
+        1,
+        1,
+        2,
+        1,
+        4,
+        1,
+        3,
+        3,
+        2
+      ]
+    }
+  ],
+  "eye_output": {
+    "path": "generated/work_W073/scratch/cursor_eye.json",
+    "bytes": 25520,
+    "sha256": "10da2704833ff2ac62a1b0ad2def26551877346dd3749e6053f76730317a5f8e"
+  },
+  "null_output": {
+    "path": "generated/work_W073/scratch/cursor_null.json",
+    "bytes": 5149868,
+    "sha256": "560753ebe6a6f02875ab174a6b935c76e778ea04e61f2f04e153dfb566f9adbd"
+  },
+  "elapsed_seconds": 15.173815125
+}

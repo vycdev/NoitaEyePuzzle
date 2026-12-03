@@ -1,0 +1,176 @@
+{
+  "command": "python3 -B scripts/work/W073/footprint.py",
+  "protocol_sha256": "a53bfb7b9e8541d4ae50bdaf7654de35070518173f6c7ff14033dffb2776f189",
+  "csv_sha256": "5b29cbef844adecf90b8c77ee9f9a47b125c26d78c91017bce0d432a6d38a466",
+  "messages_sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08",
+  "controls": {
+    "positive_packets": 96,
+    "overflow_cases": 3,
+    "tiny_subset_sizes": 5
+  },
+  "inventories": {
+    "letters_space": "ABCDEFGHIJKLMNOPQRSTUVWXYZÅÄÖ ",
+    "with_punctuation": "ABCDEFGHIJKLMNOPQRSTUVWXYZÅÄÖ .,!?;:'\"-()",
+    "with_digits": "ABCDEFGHIJKLMNOPQRSTUVWXYZÅÄÖ .,!?;:'\"-()0123456789",
+    "all": "ABCDEFGHIJKLMNOPQRSTUVWXYZÅÄÖ !\"#$%&'()*+,-./0123456789:;<=>?@[\\]^_`abcdefghijklmno"
+  },
+  "bounds": {
+    "include_reset/shared": {
+      "group_count": 20,
+      "cells": 1027,
+      "distinct_glyph_count_range": [
+        30,
+        39
+      ],
+      "min_outside": {
+        "letters_space": {
+          "sorted_chart": 506,
+          "arbitrary_phase_permutations": 88
+        },
+        "with_punctuation": {
+          "sorted_chart": 341,
+          "arbitrary_phase_permutations": 0
+        },
+        "with_digits": {
+          "sorted_chart": 223,
+          "arbitrary_phase_permutations": 0
+        },
+        "all": {
+          "sorted_chart": 0,
+          "arbitrary_phase_permutations": 0
+        }
+      }
+    },
+    "include_carry/shared": {
+      "group_count": 20,
+      "cells": 1027,
+      "distinct_glyph_count_range": [
+        31,
+        44
+      ],
+      "min_outside": {
+        "letters_space": {
+          "sorted_chart": 529,
+          "arbitrary_phase_permutations": 157
+        },
+        "with_punctuation": {
+          "sorted_chart": 368,
+          "arbitrary_phase_permutations": 4
+        },
+        "with_digits": {
+          "sorted_chart": 245,
+          "arbitrary_phase_permutations": 0
+        },
+        "all": {
+          "sorted_chart": 0,
+          "arbitrary_phase_permutations": 0
+        }
+      }
+    },
+    "skip_reset/shared": {
+      "group_count": 20,
+      "cells": 1018,
+      "distinct_glyph_count_range": [
+        30,
+        39
+      ],
+      "min_outside": {
+        "letters_space": {
+          "sorted_chart": 502,
+          "arbitrary_phase_permutations": 87
+        },
+        "with_punctuation": {
+          "sorted_chart": 341,
+          "arbitrary_phase_permutations": 0
+        },
+        "with_digits": {
+          "sorted_chart": 223,
+          "arbitrary_phase_permutations": 0
+        },
+        "all": {
+          "sorted_chart": 0,
+          "arbitrary_phase_permutations": 0
+        }
+      }
+    },
+    "skip_carry/shared": {
+      "group_count": 20,
+      "cells": 1018,
+      "distinct_glyph_count_range": [
+        35,
+        41
+      ],
+      "min_outside": {
+        "letters_space": {
+          "sorted_chart": 533,
+          "arbitrary_phase_permutations": 180
+        },
+        "with_punctuation": {
+          "sorted_chart": 370,
+          "arbitrary_phase_permutations": 0
+        },
+        "with_digits": {
+          "sorted_chart": 254,
+          "arbitrary_phase_permutations": 0
+        },
+        "all": {
+          "sorted_chart": 0,
+          "arbitrary_phase_permutations": 0
+        }
+      }
+    },
+    "include_reset/by_body": {
+      "group_count": 180,
+      "cells": 1027,
+      "distinct_glyph_count_range": [
+        4,
+        7
+      ],
+      "min_outside": {
+        "letters_space": {
+          "sorted_chart": 308,
+          "arbitrary_phase_permutations": 0
+        },
+        "with_punctuation": {
+          "sorted_chart": 96,
+          "arbitrary_phase_permutations": 0
+        },
+        "with_digits": {
+          "sorted_chart": 29,
+          "arbitrary_phase_permutations": 0
+        },
+        "all": {
+          "sorted_chart": 0,
+          "arbitrary_phase_permutations": 0
+        }
+      }
+    },
+    "skip_reset/by_body": {
+      "group_count": 180,
+      "cells": 1018,
+      "distinct_glyph_count_range": [
+        4,
+        7
+      ],
+      "min_outside": {
+        "letters_space": {
+          "sorted_chart": 303,
+          "arbitrary_phase_permutations": 0
+        },
+        "with_punctuation": {
+          "sorted_chart": 94,
+          "arbitrary_phase_permutations": 0
+        },
+        "with_digits": {
+          "sorted_chart": 28,
+          "arbitrary_phase_permutations": 0
+        },
+        "all": {
+          "sorted_chart": 0,
+          "arbitrary_phase_permutations": 0
+        }
+      }
+    }
+  },
+  "elapsed_seconds": 23.393207874999998
+}
