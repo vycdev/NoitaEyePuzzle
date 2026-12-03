@@ -487,3 +487,245 @@ Unless a row specifies a different frame, use the canonical forward trigram orde
 - Work: Use AGENTS.md, notes/gather/GATHER_2257.md F2257-10 and data/reference_texts/kalevala_english_pg5186.txt and kalevala_finnish_pg7000.txt. Use W004's alphabet and a shared reset: c[t]=a·p[t]+b+g[t] mod 83, where g[0]=0 and g advances after each glyph on the printed gear sequence, with one common unknown start phase. Exhaust a=1–82, b=0–82 and the 17 starts. Select the sole output by the greater of two character-trigram log likelihoods from the first half of each edition's runes with add-one smoothing over W004's alphabet, breaking ties by phase, a, b. Normalize with NFC, uppercase, runs of unsupported characters to one space, and collapsed spaces. Evaluate two English and two Finnish plants with nine disjoint windows of lengths (98,102,117,101,136,123,118,119,113) drawn from the latter half of the same edition. Draw one uniform legal key per case. Redraw only source-window positions within each body to avoid ciphertext doubles, with 256 proposals per body per case. Pair each case with an independently shuffled directed-bigram trail per body keeping its endpoints and exact bigram counts. Freeze code, budget, controls and rule before an evaluator draws fresh secret seeds. Release ciphertext packets with anonymous IDs only and seal one output per packet before unmasking source, keys and control assignments. Cap each packet at five process minutes. Independently replay all nine streams under the recovered key, certify any residual plaintext differences by replay under legal keys, and grade exact recovery whenever the model's plaintext equivalence class is trivial. Gate pass requires ≥98% correct and the equivalence certificate on ≥3/4, full exact re-encryption for each counted plant and no readable control on inspection of the sealed full outputs. A cap cannot count as a plant success. A broken or readable null prevents a pass. Use generated inputs only, and report any pass for owner review without running the Eyes.
 - Cost: 90 minutes; Kind: synthetic gate
 - Why here: Gives one narrowly specified, independently sourced progression a genuine blinded recovery check.
+
+## Batch 3 (2026-12-03T09:41:31Z, ranking job by worker 2)
+
+### W061 — Enforce one shared omission in each cyclic-pool body
+- From: I2158-1 (NEW AND SOUND, 3/5). W043 found a 22-coloring of the pairwise relaxation.
+- Claim: A single missing draw must satisfy all same-pool alternation faults in a body at once.
+- Sharpest prediction: Every one-fault projection within a pool names the same missing glyph and an insertion interval with a common gap.
+- Work: Use notes/work/WORK_W043.md, scripts/work/W043/screen.py, data/derived/trigrams.csv and data/derived/messages.json. Keep cutoff 24 and the both-labels-present guard. For each body give the possible insertion one label and one gap, or no insertion. Two faults force different pools. One fault forces different pools unless the insertion supplies its opposite label in its open physical gap. Try W043's 22-coloring first, then a capped feasibility search over at most 30 pools with these implications and interchangeable colors. Limit search to 20 CPU minutes. On tiny bodies exhaust literal insertions and colorings, including two individually repairable gaps that require different labels. Replay three W043-style plants and independently verify any target certificate from physical positions. Proved infeasibility excludes the relaxation for cutoffs up to 24. A witness establishes joint compatibility under the guard. A cap is UNCLEAR.
+- Cost: 90 minutes; Kind: family test
+- Why here: Decides whether the one omission permitted by W043 can actually serve every pair that needs it.
+
+### W062 — Separate ciphertext feedback from clock-phase effects
+- From: I2257-9 (NEW AND SOUND, 2/5). W044 flagged all seven scorable history-blind controls.
+- Claim: A lag-conditioned collision excess should distinguish output-selected charts from phase-selected charts after conditioning on clock phase.
+- Sharpest prediction: The true feedback lag wins among 2–10 on fresh plants, while history-blind period-2, -4 and -8 controls stay below the same threshold.
+- Work: Use notes/work/WORK_W044.md, scripts/work/W044/conditional_lag.py and data/reference_texts/kalevala_english_pg5186.txt. Make four fresh paired packets per lag/period 2, 4 and 8 with W044's chart laws and lengths. Redraw a nonoverlapping verse window and virtual history on a double, holding each packet's charts fixed, with 256 proposals per body. Keep W044's six/three split. Count only cross-split pairs with the same clock residue mod 8. Sum W044's four integer count components across those eight strata before computing the excess. Compare each packet to 199 independent per-body permutations within those eight residue classes, rejecting any double and capping at 10,000 attempts per body. Charge the largest score over all nine lags in every null. Audit residue histograms and exact forward replay. Require ≥9/12 uniquely correct lag calls at inclusive tail ≤.05, ≤1/12 history-blind flags and ≥100 distinct null packets per comparison. Failed discrimination closes this statistic at the planned dose. Incomplete calibration is UNCLEAR. Use synthetic data only.
+- Cost: 75 minutes; Kind: synthetic gate
+- Why here: Addresses the specific false-positive mechanism that blocked the earlier autokey screen.
+
+### W063 — Test the binomial block invariant without a glyph chart
+- From: I2247-6 (NEW AND SOUND, 3/5). W005 rejected the fixed sorted chart.
+- Claim: Even under an arbitrary shared naming, the four claimed transports must fix a common zero and act on two 41-label blocks.
+- Sharpest prediction: One common singleton and balanced bipartition must satisfy all partial arrows, with one preserve-or-swap bit per map.
+- Work: Use notes/work/WORK_W005.md, notes/COPY_CORES_20261105.md passages 8, 10, 14 and 17 and data/derived/messages.json. Keep W005's trimmed cells and forward arrows. Enumerate 83 zero candidates and the 16 vectors of map bits. Reject an arrow incident to the chosen zero unless both endpoints are zero. On the other 82 labels, propagate XOR equations, then use subset-sum over component orientations to require exactly 41 labels per side. Compare to exhaustive balanced namings at orders 5 and 7, eight arbitrarily renamed products of W005 maps and eight unrestricted partial-arrow packets at the same supports. Independently replay the equations and any balanced witness. Zero witnesses excludes the joint four-transport premise for the binomial family in every chart. A witness retains this necessary condition.
+- Cost: 60 minutes; Kind: family test
+- Why here: Turns four chart-specific failures into a possible chart-independent exclusion.
+
+### W064 — Check greedy extensions at the last two-Clear survivor
+- From: I2140-3 (NEW AND SOUND, 3/5). W031 left one forward 30-seed survivor with separate body charts.
+- Claim: An availability-compatible sequence may still force the same LZW dictionary extension twice before a reset.
+- Sharpest prediction: Forward E3 with Clear labels 53 and 63 and one omitted initial code must permit every greedy extension to be new within its segment.
+- Work: Use notes/work/WORK_W031.md, scripts/work/W031/audit_deadlines.py and data/derived/trigrams.csv. Keep D=30 and only forward E3. For each visible label–index candidate in its first-use domain, test availability by matching after reserving that slot. Treat the omitted initial index as any seed, allowing it to alias a later visible seed. For forced indices track each phrase's first seed by its creation parent, including the legal next-index case, and propagate equality through forced parents. Look for two nonterminal boundaries in one segment whose current indices and following first seeds must both agree. Validate the rule on exhaustive tiny canonical streams, a legal next-index case and a decoder-accepted non-greedy stream. Use a second derivation of any forced assignments and duplicate extension. A forced duplicate eliminates the sole survivor and closes the W031 cap. If none is forced, report UNCLEAR for greedy feasibility. Do not select a chart or decode the target.
+- Cost: 75 minutes; Kind: family test
+- Why here: One certificate can settle the only surviving two-Clear setting at the 30-entry cap.
+
+### W065 — Try the Three-Eye names in a shared-partner deck
+- From: I2143-2 (NEW AND SOUND, 2/5), F2143-15 and F2253-19. The literal partner stream is an adaptation.
+- Claim: The three names of Kolmisilmä's parts could drive a shared clock-indexed deck swap.
+- Sharpest prediction: A single supplied deck and swap schedule decode intact English or Finnish bodies and replay every glyph.
+- Work: Use notes/gather/GATHER_2143.md F2143-15, notes/gather/GATHER_2253.md F2253-19, notes/work/WORK_W004.md and data/derived/trigrams.csv. Use W004's alphabet and sorted chart. For each body reset to increasing card ranks or the same deck stably moved to front by the distinct W004 ranks of KOLMISILMÄ. At clock t read the card in plaintext slot p, then swap that site with the rank of the t-th cyclic character of KOIPISILMÄSYDÄN. The declared decoy reverses the three whole words. Use all four settings, inverse slot lookup, a full supplied-key plant per setting and 99 histogram/no-double body shuffles. Require two complete coherent bodies, coherent continuation elsewhere and independent exact replay of all nine under one setting. Zero verified readings closes the literal menu.
+- Cost: 60 minutes; Kind: cipher trial
+- Why here: A reversible use of the documented read-then-swap order with a named, finite key source.
+
+### W066 — Try the printed Hitt schedules with two lore alphabets
+- From: I2257-12 (NEW AND SOUND, 3/5), F2257-27, F2257-28 and F2216-34. The lore alphabets are fixed adaptations.
+- Claim: Two documented irregular shift schedules supply complete progression drivers when paired with fixed lore alphabets.
+- Sharpest prediction: A printed schedule and one literal mixed alphabet give coherent bodies under a common reset.
+- Work: Use notes/gather/GATHER_2257.md F2257-27 and F2257-28, notes/gather/GATHER_2216.md F2216-34, notes/work/WORK_W004.md and data/derived/trigrams.csv. Use exactly the 17 increments whose sum is 43 in F2257-27 and the 23 shifts printed in F2257-28, treating both as post-emission increments in this adaptation. For each schedule use SAMMAS or KIRJOKANSI to build a ciphertext order by moving its distinct W004 character ranks to the front of 0–82. From each observed card's index in that order subtract the cumulative increment mod 83, starting at zero per body. Treat the reversed schedule as the sole decoy per cell. Check the transcribed lists and independent known-answer replay, then apply the menu to 99 bodywise histogram/no-double shuffles. Require two complete coherent bodies, coherent continuation elsewhere and exact replay of all nine under one printed setting. Zero closes this supplied-key menu.
+- Cost: 60 minutes; Kind: cipher trial
+- Why here: Tests two independently printed progressions with no fitted phase or alphabet.
+
+### W067 — Qualify a hidden triplet chart across bodies
+- From: I2139-3 (NEW AND SOUND, 3/5). W049 qualified the recurrence with the chart supplied.
+- Claim: The missing-to-doubled recurrence may constrain the glyph classes strongly enough to predict unseen bodies.
+- Sharpest prediction: A balanced chart selected on six synthetic bodies predicts all triplet types and imperfect-triplet links in the other three.
+- Work: Use notes/work/WORK_W049.md and scripts/work/W049/screen.py. Generate eight fresh W049 no-double plants and eight paired class-permuted nulls under its fixed law. Hide class chart and phase. On the first six bodies enforce class sizes 28/28/27 and legal complete triplet profiles, plus the recurrence on consecutive imperfect triplets. Search phases 0–2, then increasing label and class order, fixing the two interchangeable size-28 names by symmetry. Select the first solution and seal its predictions before reading bodies 7–9. Cap search at 60 CPU seconds per packet. Require zero held-out violations and ≥8 recurrence links for ≥7/8 plants and ≤1/8 nulls. Verify against exhaustive tiny assignments and independently replay all selected charts. A cap leaves its packet UNKNOWN and blocks qualification if it could change the decision. No Eye input.
+- Cost: 90 minutes; Kind: synthetic gate
+- Why here: Checks the missing premise behind a useful diagnostic before treating the hidden chart as recoverable.
+
+### W068 — Check whether alternating overlaps leave 83 codewords
+- From: I2155-2 (NEW AND SOUND, 3/5).
+- Claim: Alternating single- and double-character overlaps may force different observed labels onto the same codeword, regardless of the character names.
+- Sharpest prediction: Some common width and body phase vector must leave every pair of labels distinguishable and, at width 5, respect the 30-character bound for the unshared central component.
+- Work: Use notes/check/CHECK_2155.md, notes/OVERLAP_FAMILY_BOUND.md and data/derived/messages.json. Use the first eight bodies, widths 3–5 and every independent starting parity. For each adjacent codeword pair tie its left suffix to its right prefix with overlaps alternating 1 and 2, using one coordinate per label and component. Reject any two distinct labels with identical vectors of equality classes. At width 5 also reject any set of over 30 labels whose components 0,1,3,4 agree by forced equality. Validate using constructed codewords and exhaustive tiny component assignments. Replay each type of contradiction from physical adjacencies. Zero surviving settings excludes the stated overlapping codebook. A passing setting retains only the checked conditions.
+- Cost: 75 minutes; Kind: family test
+- Why here: Can rule out alternate overlap widths and all source names with one finite screen.
+
+### W069 — Test whether a messenger clause resumes after variable slots
+- From: I2266-12 (NEW AND SOUND, 2/5) and F2266-39. W036 closed one literal transliteration.
+- Claim: An invocation followed by a variable recipient can still be tested as a structure without choosing the words.
+- Sharpest prediction: All nine bodies share a six-glyph resumed clause beginning at cells 5–15, with at least two distinct starts.
+- Work: Use notes/work/WORK_W036.md, notes/check/CHECK_2266.md and data/derived/trigrams.csv. Fix body cell 0 as the shared invocation anchor, treat intervening cells as latent, and enumerate the six-glyph windows starting at 5–15 inclusive. Intersect the distinct literal strings across nine bodies. Retain a string only if one placement per body uses at least two starts and the string is absent from [0,5) as a start in every body. Use a nine-body variable-slot positive, a single corrupted clause and 399 common per-clock label permutations over [1,21) that retain the literal opening tree and reject adjacent doubles. Grade the number of qualifying strings. Zero closes this literal resumption shape. An independently replayed witness with inclusive tail ≤.05 gives a structural lead.
+- Cost: 60 minutes; Kind: crib/template
+- Why here: Carries the messenger-form prediction beyond the spelling that already failed.
+
+### W070 — Test whole-line variation around a Finnish speech formula
+- From: I2134-1 (NEW AND SOUND, 4/5), F2134-2 through F2134-4 and F2253-4. This is a fixed single-edition pilot.
+- Claim: Whole-line reuse around a common runosong formula can create shifted islands with offset changes that are sums of complete line lengths.
+- Sharpest prediction: Two intact islands flank a whole-line edit, and the change in offset is reproduced in a held-out occurrence of the speech formula.
+- Work: Use notes/gather/GATHER_2134.md, notes/gather/GATHER_2253.md F2253-4, data/reference_texts/kalevala_finnish_pg7000.txt and notes/EYE_PASSAGE_CONTEXT_ATLAS_20261029.md. Take the first three exact standalone occurrences of SANAN VIRKKOI NOIN NIMESI in runo 3, with up to six verse lines on either side. Preserve line boundaries, uppercase and keep only A–Z, Ä and Ö within lines. With the formula lines aligned, enumerate exact islands of one or more complete consecutive lines with normalized width 25–34. Count ordered nonoverlapping island pairs whose inter-island displacement changes by the length of one or two consecutive full intervening lines on one side. Seal predictions from occurrences 1 and 2 before scoring 1 versus 3. Compare the signed displacement changes with the published same-body-pair, nonoverlapping atlas intervals in forward order. Use a hand-planted full-line insertion and 199 whole-line shuffles preserving the formula and each window's lines. Require at least one held-out replay and a matching atlas change at inclusive tail ≤.05 for a source-geometry lead. No held-out replay closes this fixed pilot. Do not assign plaintext to the Eyes.
+- Cost: 75 minutes; Kind: crib/template
+- Why here: Measures a verse-specific copy geometry absent from word-bounded corpus matching.
+
+### W071 — Check whether two states per checksum residue suffice
+- From: I2135-3 (NEW AND SOUND, 3/5).
+- Claim: The known state-count lower bound can miss forced merges between successor states.
+- Sharpest prediction: Some common bias must permit a deterministic partition using at most two complete states per occupied residue.
+- Work: Use notes/CHECKSUM_STATE_SPLITS.md and data/derived/messages.json, with its common reset, first eight bodies and all 101 biases. Build the prefix trie and give each node a binary class within its integrated residue. Opposite classes are mandatory when an incoming label at either node is outgoing from the other. If same-residue nodes share a class and an outgoing label, enforce equal successor classes. Solve the resulting Boolean constraints with one worker and a 20-minute total solve cap. Validate on all binary partitions of small tries and a legal noninjective potential machine. Independently replay the first satisfying automaton's transitions and repeat-free property, or replay checked contradictions for all biases before excluding the cap. A witness retains the state-cap model. An unresolved bias leaves the exclusion UNCLEAR. No plaintext or decoding key is searched.
+- Cost: 90 minutes; Kind: family test
+- Why here: Adds the deterministic-successor condition absent from the published checksum bound.
+
+### W072 — Profile homophonic crib matches at Eye copy widths
+- From: I2228-2 (NEW AND SOUND, 2/5). W012's bijection could not reach Eye-window glyph richness.
+- Claim: A bounded homophonic encoding can yield short, rich ciphertext windows without making every plausible crib compatible.
+- Sharpest prediction: The source window is retained under the relaxed repeat and capacity rule, while most planted windows admit a small number of wrong corpus matches.
+- Work: Use notes/work/WORK_W012.md and data/reference_texts/kalevala_english_pg5186.txt and data/reference_texts/kalevala_finnish_pg7000.txt. Normalize as W012. Make eight fresh samples per language, four width 25 and four width 26, from starts of distinct verse lines in the latter half of each edition by rune. Draw each letter's glyph independently from three disjoint homophones, rejecting adjacent doubles and requiring 23 distinct glyphs at width 25 or 24 at width 26. Cap sampling at 512 proposals per cell, retaining failures. Enumerate word-bounded windows of the same width in the edition. Require each repeated glyph to name the same letter and forbid more than three distinct glyphs per letter. Compare counts to 199 matched no-double shuffles of the planted equality pattern and to the one-to-one rule. Independently replay all planted cases and grade only if every available plant is retained, ≥6/8 per language have at most ten distinct strings, and ≥95% of null windows fail the same candidate-count-and-nonempty criterion. Failed selectivity closes this crib method at the declared dose. No Eye input.
+- Cost: 75 minutes; Kind: synthetic gate
+- Why here: Finds out whether the smallest useful relaxation avoids both W012's capacity failure and a flood of false cribs.
+
+### W073 — Try the Music Machine locations in five-character blocks
+- From: I2244-1 (NEW AND SOUND, 2/5, supplied-driver motivation), F2134-10 and F2213-38.
+- Claim: The ordered place riddle supplies four literal keys for a five-character shift schedule.
+- Sharpest prediction: The printed location order produces readable bodies under one reset convention and independently replays all nine.
+- Work: Use notes/gather/GATHER_2213.md F2213-38, notes/gather/GATHER_2134.md F2134-10, notes/work/WORK_W004.md and data/derived/trigrams.csv. Use W004's alphabet and sorted chart. In block b=floor(t/5), choose POND, TREE, LEDGE or SUN by b mod 4 in printed order. Subtract the W004 rank of character (t mod 5) mod word_length within the current key word, restarting both clocks per body. Use reversed location order and fixed POND as the only decoys. Check block boundaries with independent known-answer encodes and apply all three settings to 99 histogram/no-double shuffles. Require two complete coherent bodies, coherent continuation elsewhere and exact replay of all nine under printed order. Zero closes this literal rule.
+- Cost: 60 minutes; Kind: cipher trial
+- Why here: Combines a shipped ordered clue with a documented five-character cadence in one small menu.
+
+### W074 — Price conflicts in near-miss passage windows
+- From: I2240-6 and I2240-19 (both NEW AND SOUND, 3/5).
+- Claim: A damaged copy can have a small positive best-bijection cost and few independent conflicts even when it fails an exact isomorph search.
+- Sharpest prediction: Repeat-rich rejected neighboring windows cluster at one pair replacement more often than matched shifted controls.
+- Work: Use notes/EYE_PASSAGE_CONTEXT_ATLAS_20261029.md, notes/CONFLICT_WINDOW_CERTIFICATE_20261101.md and data/derived/trigrams.csv. For each P01–P18 keep its source fixed and shift the target start by −2, −1, +1 or +2, without changing width. Drop out-of-body windows, exact isomorphs and pairs with fewer than two repeating labels on either side. Use maximum-weight bipartite matching on observed label-pair counts for the minimum number of incompatible cells. Independently build disjoint two-cell conflict witnesses in lexicographic physical order. Verify matching cost by brute force on tiny positive and unrelated examples. Use 399 independent circular suffix shifts from cell 24, rejecting double joins, with the same exclusions. Compare the fraction of eligible pairs at cost one, scoring empty menus as zero. Require cost-one hits in at least two body pairs and inclusive tail ≤.05 for a lead. Zero cost-one hits closes the stated near-miss signature.
+- Cost: 75 minutes; Kind: structural test
+- Why here: Can distinguish a small damaged-copy set from exact-isomorph tails and the deletion rules that already failed.
+
+### W075 — Test three shared charts against the saved passage maps
+- From: I2239-7 (NEW AND SOUND, 3/5).
+- Claim: Three common charts may suffice to account for the 18 partial passage maps as transitions between charts.
+- Sharpest prediction: Each saved map can be assigned a directed chart pair with no collisions in any of the three charts.
+- Work: Use notes/PASSAGE_MAP_GROUP_STRUCTURE_20261029.md and results/passage_map_group_structure_20261029/EYE_STRUCTURE.json, using its 18 forward arrows without adding copy ties. With q0 fixed to identity, map x→y assigned i→j enforces qi(x)=qj(y). Use equality closure and reject components containing two different labels of one chart. At complete pair assignments complete the component coloring, with q0 labels fixing colors and different components in any one chart requiring different colors, so all three charts extend to bijections. Fix the earliest nonidentity map to 0→1 by symmetry. Limit total search to 20 CPU minutes. Validate on exhaustive order-4 controls and a generated three-chart 83-label witness. Replay all arrows under any resulting charts. A three-chart witness attains the prior lower bound. Checked infeasibility raises it to four under the same copy assumptions. A cap stays UNCLEAR.
+- Cost: 90 minutes; Kind: family test
+- Why here: Tightens a broad structural bound without assigning any plaintext.
+
+### W076 — Distinguish cyclic Latin moves by partial commutators
+- From: I2246-2 (NEW AND SOUND, 3/5). W038's proper-cycle screen rejected only 2/8 alternatives at 48 cells per move.
+- Claim: Partial common-base ratios can expose noncommutation without seeing a whole cycle.
+- Sharpest prediction: Two ratios with the same base letter yield different destinations around a fully observed four-edge square in noncyclic plants.
+- Work: Use notes/work/WORK_W038.md and scripts/work/W038/qualify.py. Generate eight fresh paired Parker and independently isotoped cyclic controls by W038's process, disclosing 24 and 48 independently drawn rows per letter and the complete moves. For each of six base letters c, build observed ratios M_b ∘ M_c⁻¹ from common disclosed rows. For each pair of ratios test every shared input with both two-step orders defined. Independently replay each square from its constituent cells and verify the ratio identities on tiny cyclic charts. Qualify on at least 6/8 Parker witnesses at dose 48 and zero cyclic witnesses at any dose. Complete-only or weaker partial results are UNCLEAR. No Eye input.
+- Cost: 60 minutes; Kind: synthetic gate
+- Why here: Tests W038's exact obstruction with a certificate that needs just four ratio edges.
+
+### W077 — Measure Parker detection of one mislabelled transition
+- From: I2246-14 and I2246-15 (both NEW AND SOUND, 4/5). W013 succeeded on clean traces and systematic corruptions.
+- Claim: One incorrect letter attribution may be detectable before most of a move is known.
+- Sharpest prediction: A single wrong letter breaks a difference or injectivity constraint when enough clean transitions surround it.
+- Work: Use notes/work/WORK_W013.md and scripts/work/W013/qualify.py. Generate eight fresh Parker traces with W013's constructor, then take nested prefixes containing the first 12, 24 and 32 distinct differences. For each dose make one arm changing only the letter of the lower-middle transition in sequence to the next rank mod 83, keeping both glyphs unchanged. Use an unaltered packet and a common additive relabelling of all three columns as controls. Check the three W013 consistency constraints and independently replay all contradictions. At dose 24 require rejection in at least 6/8 single-error cases and zero clean or relabelled rejections across doses. A lower success count closes that dose for this error law, and the 12/32 cells report sensitivity. No Eye input.
+- Cost: 60 minutes; Kind: synthetic gate
+- Why here: Establishes when a potentially useful cipher-family filter can tolerate realistic uncertainty in attribution.
+
+### W078 — Try the locked-research quote under alternating alphabets
+- From: I2216-2 (NEW AND SOUND, 1/5, documentary comparison) and F2216-30. W042 closed one fixed substitution.
+- Claim: Two alternating alphabets allow naturally doubled letters to yield distinct adjacent glyphs while preserving equations within each phase.
+- Sharpest prediction: Both phase maps trained on the opening half of the note exactly predict previously unseen cells of the locked-research clause.
+- Work: Use notes/work/WORK_W042.md, notes/gather/GATHER_2216.md F2216-30 and data/derived/trigrams.csv. Keep W042's exact normalization, body starts 0, 9 and 24, and training boundary after BEHIND. Hold two separate injective partial maps for even and odd body clocks. Require at least six predicted withheld letters in each phase, zero wrong predictions and global consistency within each phase on the whole quote. Grade the number of eligible matches across all bodies and starts. Use a mapped no-double two-chart plant, a single withheld corruption and 199 within-phase histogram shuffles of the quote's two pieces. Replay any match independently. Zero closes the fixed quote and starts under this two-phase model. A replayed qualifying match at inclusive tail ≤.05 gives a conditional crib lead. Leave everything outside the quote untouched.
+- Cost: 60 minutes; Kind: crib/template
+- Why here: Tests a concrete workaround for the known adjacent-double obstruction while keeping a long independent confirmation.
+
+### W079 — Try the two Magick rings as a ciphertext-feedback key
+- From: I2244-1 (NEW AND SOUND, 2/5, supplied-driver motivation) and F2213-45 (ring spellings confirmed).
+- Claim: The two independently attested letter rings supply one clock driver and one driver indexed by the previous glyph.
+- Sharpest prediction: The recorded outer and inner spellings, in those roles, give coherent bodies under a common reset.
+- Work: Use notes/gather/GATHER_2213.md F2213-45, notes/work/WORK_W004.md and data/derived/trigrams.csv. In W004's chart and alphabet set c[-1]=0 per body. Subtract the outer MGICK letter at t mod 5 and inner MAGICK letter at c[t−1] mod 6 from c[t] mod 83. Use two decoys, swapping the ring roles with their actual lengths and replacing the previous-glyph index with t mod 6. Check a full supplied-key plant per setting and 99 bodywise histogram/no-double shuffles. Require two complete coherent bodies, coherent continuation elsewhere and independent exact replay of all nine under the recorded ring roles. Zero closes this fixed menu.
+- Cost: 60 minutes; Kind: cipher trial
+- Why here: Gives the clock and the feedback index distinct spellings from the same artwork.
+
+### W080 — Compare reset-marker clocks on registered copies
+- From: I2257-1 (NEW AND SOUND, 2/5).
+- Claim: A shared printed reset glyph would align the starts of copied passages by resetting their local clocks.
+- Sharpest prediction: One marker gives the same positive age at both starts of every eligible passage in several different body pairs.
+- Work: Use notes/check/CHECK_2257.md, notes/EYE_PASSAGE_CONTEXT_ATLAS_20261029.md and data/derived/trigrams.csv. For all 83 labels and P01–P18, measure each start from the last strictly preceding occurrence of that label at or after body cell 24. A missing marker gives no hit. Deduplicate identical endpoint starts and count distinct (unordered body pair, signed offset) with equal positive ages. Require hits in at least four distinct body pairs and no unequal age among the pairs with markers on both sides. Check one hand-built equal-age plant with three offsets and a 1-cell age violation. Use 399 independent circular rotations of each suffix starting at 24, rejecting double joins, with the entire marker menu reapplied and atlas coordinates fixed. One replayed marker at inclusive tail ≤.05 is a conditional lead. Zero qualifying markers closes this copy-start reset signature.
+- Cost: 60 minutes; Kind: structural test
+- Why here: Tests a reset clock without guessing its letter or treating every repeat as a reset.
+
+### W081 — Predict same-reader returns from new cribbed action words
+- From: I2163-1 (NEW AND SOUND, 3/5).
+- Claim: Independently cribbed reader returns can imply additional returns by composing or inverting the observed action words.
+- Sharpest prediction: Words inferred as new loops predict equality at a withheld reader even when their literal word was never supplied in training.
+- Work: Use notes/check/CHECK_2163.md, notes/EYE_FACTS.md fact 25 and data/reference_texts/kalevala_english_pg5186.txt. Make eight fresh 11-slot permutation plants with four independently sampled letter actions and a supplied common reader. Use Rune II projected A–Z rank mod 4 as the word bank. Among words of lengths 3–8 take the first 12 distinct actual loops for training in source order. Fold their labelled loop graph with inverse edges. Withhold the first 48 distinct later words, excluding literal training words and their inverses. Compare a corrupted graph made by changing the last action in every other training word to the next action mod 4, and exact word reuse as a coverage baseline. Verify predictions via direct chronological products. Require at least two newly predicted loops and no false equality in ≥6/8 true plants, with corrupt graphs meeting that rule in ≤1/8. A cap of 50,000 scanned words per packet keeps shortages explicit. No Eye input.
+- Cost: 75 minutes; Kind: synthetic gate
+- Why here: Measures how many exact constraints can be inferred from cribbed returns.
+
+### W082 — Qualify a four-cell switch at unit boundaries
+- From: I2137-2 (NEW AND SOUND, 3/5).
+- Claim: A printed marker could change the chart for one four-cell unit only when it occurs between units.
+- Sharpest prediction: An inferred switched chart predicts cells 1–4 after a boundary marker and the ordinary chart resumes at cell 5, while an interior marker has no switching effect.
+- Work: Use notes/check/CHECK_2137.md and data/reference_texts/kalevala_english_pg5186.txt. Draw eight seeded packets of 12 disjoint 40-letter Rune IV excerpts. Set ordinary unit width two. Insert one standalone marker between units at a uniformly selected even boundary from 8 through 30 inclusive and replace one encoded within-unit glyph by the same marker at an odd position before it. Give the worker the underlying letters and marker identity, masking the overwritten interior letter. Compare switch lengths one, four and persistent, learning each ordinary and switched partial chart on the first six examples. Withhold the other six. Build matched packets for the one-cell and persistent laws using the same plaintext and charts. Verify marker placement and every predicted position independently. Qualify the exact four-cell rule with all post-boundary cells 1–5 both covered and correct in at least four withheld examples of ≥6/8 plants and ≤1/8 each competing law. No Eye data.
+- Cost: 75 minutes; Kind: synthetic gate
+- Why here: Checks whether a finite chart change leaves a detectable return point before searching real markers.
+
+### W083 — Test royal salutations against their matching closings
+- From: I2266-18 (NEW AND SOUND, 2/5, paired-field motivation) and F2266-71 (two documented head-and-foot pairs).
+- Claim: The quoted royal and republican forms link the address to a closing containing repeated role words.
+- Sharpest prediction: Letters learned from a literal head predict its own documented closing in the same body, and the two forms can coexist in one chart.
+- Work: Use notes/gather/GATHER_2266.md F2266-71, notes/check/CHECK_2266.md and data/derived/trigrams.csv. Try only SIR MY BROTHER paired with YOUR GOOD BROTHER, and MY GREAT AND GOOD FRIEND paired with YOUR GOOD FRIEND. Preserve spaces as symbols and replace each repeated run of the same letter within a word by one copy in both forms. Anchor greetings at body starts 0 or 2 and closings flush to the body end; require one common start convention. Learn one injective chart from the heads, then require at least five predicted closing cells per matched body and full pair consistency. The positive decision requires one body for each form with a common chart. Include crossed closings, two supplied-chart plants and 199 independent histogram-preserving closing shuffles, repeating the full menu. Zero closes these literal normalized pairs. A replayed joint witness at inclusive tail ≤.05 gives a conditional crib lead.
+- Cost: 60 minutes; Kind: crib/template
+- Why here: A head-to-foot confirmation constrains the crib more sharply than another opening-only name test.
+
+### W084 — Test whether a slot generator reproduces openings and late copies
+- From: I2261-1 (NEW AND SOUND, 4/5) and I2261-5 (NEW AND SOUND, 3/5).
+- Claim: Reusable display slots might account for both the opening forks and exact-looking copy windows without requiring shared prose.
+- Sharpest prediction: A fixed recipe chosen without fitting the copy catalogue reproducibly gives deep opening branches and repeat-rich shifted copies in the same packets.
+- Work: Use notes/check/CHECK_2261.md, notes/EYE_FACTS.md and notes/EYE_PASSAGE_CONTEXT_ATLAS_20261029.md. Work with published target summaries only and nine nominal body lengths. Generate 256 packets with one uniform shared head glyph followed by four slots of widths 3, 5, 11 and 7, each supplied by an independently random bank of four no-double blocks and chosen independently by body and slot. The rest uses a shared bank of 16 no-double blocks with each block length drawn uniformly from 8–16; draw blocks uniformly until the body is full, redrawing a block on a double join. Compare to 256 length/inventory-matched random no-double tails with the same sampled heads. Require all 83 glyphs to occur in an accepted packet, with a cap of 1,024 proposals per arm. Grade joint hits with at least two distinct 3-body shared-prefix groups of length ≥19 and at least three distinct body pairs with an off-clock equal-partition window of length 25–34 after cell 27 and at least two repeating labels. Use an inserted-copy sentinel to verify indexing and independent signature replay. A lead needs ≥16/256 joint slot-grammar hits and ≤2/256 baseline hits. Report failed joint reproduction against this recipe only.
+- Cost: 75 minutes; Kind: other
+- Why here: Tests a cheap nonprose alternative without conditioning the generator on the observed late alignments.
+
+### W085 — Check the published nibble readout for out-of-range values
+- From: I2159-2 (NEW AND SOUND, 2/5) and F2159-13.
+- Claim: The published vector projection may emit a 17th code or omit trailing cells before its alleged four-bit packing.
+- Sharpest prediction: The documented 0–15 rule must represent every retained projected code and account for every physical row tail.
+- Work: Use notes/gather/GATHER_2159.md F2159-13/S2159-37, notes/check/CHECK_2159.md, scripts/corpus.py and data/derived/messages.json. Use the exact pinned vectorizer linked by the checker to settle its direction, normalization and grouping conventions. Reproduce its arithmetic on abstract triples and the two-up/one-left code-16 control, a row of odd length and a decimal-parser control. Then replay the projection on the archived physical rows of all nine panels under the source's declared grouping, checking each consumed cell against the independent geometry. Report code-16 coordinates and omitted tails. Any retained code 16 rules out one literal nibble per projected glyph, and any unaccounted tail rules out the stated lossless framing. Report the first verified counterexample for each failure mode. If neither occurs, retain only the fixed nibble-capacity and row-tail conditions.
+- Cost: 60 minutes; Kind: family test
+- Why here: Can settle a specific public readout whose prose and implementation disagree.
+
+### W086 — Test uniform-pupil glyphs as terminal markers
+- From: I2209-3 (NEW AND SOUND, 2/5).
+- Claim: A closing delimiter could use a small visual class even though the last glyph need not be identical across bodies.
+- Sharpest prediction: All-three-pupils-equal trigrams occur disproportionately at body ends compared with orientation-matched positions in the same panels.
+- Work: Use notes/check/CHECK_2209.md and data/derived/trigrams.csv. Prespecify the class as the five equal-digit triples within theoretical base five, including only observed members when computing counts. Compare the last body cell of each panel with its cells after index 24 having the same stored triangle orientation. Compute the exact tail for terminal membership count under one independent uniformly chosen eligible position per body, allowing the last position. Verify the class by digit equality and independent numeric conversion. Use planted same-class endings with unequal labels and a middle-only control. Require at least four terminal hits and an exact upper tail ≤.05 for a lead. Fewer than four closes this terminal-count prediction. Other complete outcomes remain descriptive.
+- Cost: 60 minutes; Kind: structural test
+- Why here: Tests a fixed visual terminator beyond the literal agreement and checksum screens.
+
+### W087 — Check all-distinct coefficients across parity-restricted decks
+- From: I2157-1 (NEW AND SOUND, 2/5).
+- Claim: Restricting to one deck parity may still leave a linear difference projection unable to fit the published 83-label range.
+- Sharpest prediction: Every normalized distinct coefficient quadruple gives at least six residues across its even permutations, enough to force the full F101 range.
+- Work: Use notes/LINEAR_DECK_RANGE.md, notes/gather/GATHER_2157.md I2157-1 and notes/check/CHECK_2157.md. Check all ordered (0,1,x,y) with x and y distinct and outside {0,1}, assigning 0–3 to the four positions in each even permutation. Independently compute even permutations once by inversions and once by generators. Audit the affine normalization and the 20 disjoint blocks of four plus three parity-repair positions, and verify Cauchy–Davenport gives all 101 values if every block has at least six. Check the parity argument on tiny explicit decks. A verified proof closes the all-distinct coefficient case over either entire parity coset. A smaller block image falsifies this proof route and leaves the family open. Use the published support count only.
+- Cost: 60 minutes; Kind: family test
+- Why here: The finite quadruple check can complete a universal range obstruction left by the existing proof.
+
+### W088 — Try the three missing words as a plaintext-autokey primer
+- From: I2244-1 (NEW AND SOUND, 2/5, supplied-driver motivation) and F2253-16 (documented lines from runos 16–17).
+- Claim: The explicit three-word clue and its reported recovery supply literal Finnish primers for a plaintext-dependent recurrence.
+- Sharpest prediction: One printed phrase seeds readable full bodies with a single common-reset autokey rule.
+- Work: Use notes/gather/GATHER_2253.md F2253-16, data/reference_texts/kalevala_finnish_pg7000.txt, notes/work/WORK_W004.md and data/derived/trigrams.csv. Use the exact full primers UUPUIKOLMEASANOA, SAINSANATSALASTAILMI and JULKILUOTTEHETLOVESTA. Remove whitespace and punctuation, retain letter order and use W004 ranks. For primer length L decrypt c[t] by subtracting primer[t] when t<L and the recovered p[t−L] otherwise, modulo 83. Reset per body. Reversed primers are the sole decoys. Check independent forward replay on each positive and apply all settings to 99 bodywise histogram/no-double shuffles. Require two complete coherent bodies, coherent continuation elsewhere and exact replay of all nine under a printed primer. Zero closes this finite menu.
+- Cost: 60 minutes; Kind: cipher trial
+- Why here: Uses literal source phrases about missing words to drive a plaintext-autokey law that can be tried without a fit.
+
+### W089 — Measure what exact-bigram decoys can fool
+- From: I2249-1 (NEW AND SOUND, 3/5), motivated by W028's easier shuffle controls.
+- Claim: Preserving all directed bigrams defeats any score based on bigram counts, while a character trigram model may still rank genuine prose higher.
+- Sharpest prediction: The trigram score picks the original in most fresh English and Finnish pairs whose unigram and bigram scores tie exactly.
+- Work: Use notes/check/CHECK_2249.md, notes/work/WORK_W028.md and data/reference_texts/kalevala_english_pg5186.txt and data/reference_texts/kalevala_finnish_pg7000.txt. Train separate add-one character-trigram models on the first halves by rune, using NFC uppercase, A–Z plus Å, Ä and Ö, and collapsed spaces. For each language draw 16 nine-body packets at nominal lengths from the latter half, disjoint within each packet. Create one decoy by independently reordering each body's directed outgoing bigram edges and finding an Euler trail with its original endpoints. Allow 32 attempts per body for a different string, keeping failed cases. Independently verify all bigram tables and baseline score ties. Test the original versus its decoy by summed held-out trigram log likelihood under that language's model, with the comparison sealed before revealing original membership. Qualify if the original wins ≥14/16 in each language and every complete bigram baseline ties. A completed lower count closes this scorer check at the declared dose. This is scorer qualification only.
+- Cost: 75 minutes; Kind: synthetic gate
+- Why here: Prevents an easy decoy baseline from making a future recovery score look stronger than it is.
+
+### W090 — Check whether one physical seam changes a quartet tree
+- From: I2133-4 (NEW AND SOUND, 2/5).
+- Claim: One physical splice would leave compatible quartet splits on each side, with the two trees one subtree move apart.
+- Sharpest prediction: Several independently informative raw-glyph quartet splits change in precisely the way predicted by one rooted subtree prune-and-regraft at a common seam ordinal.
+- Work: Use notes/check/CHECK_2133.md, notes/ROWLAYOUT_20261126.md and data/derived/trigrams.csv. First generate eight six-leaf packets from two rooted binary trees one move apart and eight each from a fixed tree and two independently sampled trees with no one-move connection. Label sites using one random informative quartet split displayed by the generating tree, assigning the other leaves distinct labels and enforcing no adjacent doubles. Calibrate on 60 sites each side, collect only unambiguous AB|CD four-leaf patterns, deduplicate site and split and require ≥4 distinct splits per side. Enumerate trees on the first six bodies in canonical order and compare induced unrooted quartets, with the move tested on rooted trees. Qualify if at least 6/8 one-move plants and ≤1/8 controls in each arm have incompatible combined splits plus two one-move trees supporting the sides. Only if qualified, apply the same literal split rule at the first three native row-pair seam ordinals, using equal body clocks on a side only when all four cells are on that side in their respective panels. Compare the whole three-seam menu to 199 independent bodywise circular shifts after cell 24 with no double at joins. Require a replayed witness and inclusive tail ≤.05 for a lead. Too few split sites leaves UNCLEAR.
+- Cost: 90 minutes; Kind: structural test
+- Why here: Turns a broad splice suggestion into a bounded layout-dependent test with explicit discrimination controls.
