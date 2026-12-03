@@ -1,0 +1,204 @@
+{
+  "bulk": {
+    "generated/work_W174/evaluator.json": {
+      "bytes": 148971,
+      "sha256": "1d3f7339f10d9729e080455dea6e24c1c8306ae196e7a13c98bfffe15510b7cc"
+    },
+    "generated/work_W174/matched_hint_evaluator.json": {
+      "bytes": 97901,
+      "sha256": "907f45c318d194d97f1a9d7eae5dbf2aa092091a83da6c2393d4695f6ea0d53e"
+    },
+    "generated/work_W174/matched_hint_forecasts.json": {
+      "bytes": 78616,
+      "sha256": "40bd15fab4e930df3a2da5556c79566efe832e8cf9e8b2e6a35733b9d35e3154"
+    },
+    "generated/work_W174/matched_hint_public.json": {
+      "bytes": 88041,
+      "sha256": "989e471077ba5d2825366b833299335a6778397dc7d2a153bd3ebb36d9fb2205"
+    },
+    "generated/work_W174/matched_hint_seal.json": {
+      "bytes": 166,
+      "sha256": "183b670f44a909961fc6bdc760cb91defc0ba0a2cfa1b94f1acc47a2effe5333"
+    },
+    "generated/work_W174/overlap_evaluator.json": {
+      "bytes": 153317,
+      "sha256": "83e5be39b5483216e858e0715ed7ec0fe55e57aa11fca6fe03cec422b6dfef04"
+    },
+    "generated/work_W174/overlap_forecasts.json": {
+      "bytes": 4775172,
+      "sha256": "f4ad7878d1c8fb94a9615fabaf8320b47de8367c2c6a56898aa4d555a4cd36a9"
+    },
+    "generated/work_W174/overlap_public.json": {
+      "bytes": 173547,
+      "sha256": "f1c97cf987d495b207a0696fb83dad45e9ec11364b43d42b01fe31d574a1f939"
+    },
+    "generated/work_W174/overlap_seal.json": {
+      "bytes": 166,
+      "sha256": "ea961abebb5fcd39395b0e46e2d95c4ec20b1283981c01e5d01870fa82c4125f"
+    },
+    "generated/work_W174/probe_evaluator.json": {
+      "bytes": 130500,
+      "sha256": "68db25fc46df6167b90d58466fd9f171b62dfc9d64c47d84ad290a1ab328cc26"
+    },
+    "generated/work_W174/probe_forecasts.json": {
+      "bytes": 484549,
+      "sha256": "215293eddcb0a7a0c1a9d6b315db460e2f969d8b0b7f847e9eda04153d3d2ea3"
+    },
+    "generated/work_W174/probe_public.json": {
+      "bytes": 184566,
+      "sha256": "84621d3377f65430c4c4e6c3be638ce802ff166d9485d8a6935aa0108d1b7503"
+    },
+    "generated/work_W174/probe_seal.json": {
+      "bytes": 166,
+      "sha256": "df148e550c5f1dbf35edec42bdc4928c98562c88bd42b0f591fba68006248f7a"
+    },
+    "generated/work_W174/public.json": {
+      "bytes": 209475,
+      "sha256": "8859d5d841e2689b2f43a53281f6e43920977b85ad1a4abf13cb4162a9548b79"
+    },
+    "generated/work_W174/radius_five.json": {
+      "bytes": 8229610,
+      "sha256": "e87abbe3d4f390c7f1a87217ffca7f72a69c1e14c6bc33732eadb95a4c5e0ca5"
+    },
+    "generated/work_W174/seal.json": {
+      "bytes": 166,
+      "sha256": "fccbed33b50229189b7a396008d3dda1ff9c0bb3bb190f86fd960678d6058cfe"
+    },
+    "generated/work_W174/words_and_forecasts.json": {
+      "bytes": 151067,
+      "sha256": "38a54f0e0b6a291ac485dcc08256a8da498383bdc67c5b53c8aaf2447d8cd724"
+    }
+  },
+  "commands": [
+    "python3 -B scripts/work/W174/reset_screen.py",
+    "python3 -B scripts/work/W174/calibration.py",
+    "python3 -B scripts/work/W174/robustness.py",
+    "python3 -B scripts/work/W174/probe.py",
+    "python3 -B scripts/work/W174/map_aliases.py",
+    "python3 -B scripts/work/W174/overlap.py",
+    "python3 -B scripts/work/W174/matched_hint.py"
+  ],
+  "compiler": "Apple clang 21.0.0 (clang-2100.3.34.2)",
+  "inputs": {
+    "data/reference_texts/kalevala_english_pg5186.txt": {
+      "bytes": 870311,
+      "sha256": "e98322160b0161120f0d0ceda251ca7f12a38915d33db6d9517734f4489d6017"
+    },
+    "data/reference_texts/kalevala_finnish_pg7000.txt": {
+      "bytes": 658382,
+      "sha256": "23e57fdc123b738f49e31a68ceef2b74b77a83baa0359ffd820f682905283631"
+    },
+    "scripts/affine_gak.py": {
+      "bytes": 15085,
+      "sha256": "f4372310824ff76f3f995c19ab37a14e194870bd55719d6379188f28082297bc"
+    },
+    "scripts/work/W133/exact.py": {
+      "bytes": 8964,
+      "sha256": "e860d89f5539837044bceaa00181bcb37e11166f1dacb8a614751e9f670a746f"
+    },
+    "scripts/work/W133/packets.py": {
+      "bytes": 9749,
+      "sha256": "17c4a75aa0cbed3b9c8c9954f7f848dcfbff57289d4d4438ec483297f0fa4c2b"
+    },
+    "scripts/work/W133/repair.py": {
+      "bytes": 7722,
+      "sha256": "089da18a7792a507a45ee3249efe4f3f93e269e159f7a6e7319b9fabbbf35633"
+    },
+    "scripts/work/W133/run.py": {
+      "bytes": 14010,
+      "sha256": "22ae0a4d86e227f6651bc33af1d2bb283d50ff1db184c94f7b17b59b447fc16d"
+    },
+    "scripts/work/W153/forward_search.cpp": {
+      "bytes": 11064,
+      "sha256": "997886cfb5b9506189499d62f8d8ae05aa52aaca902306f1e3758466236b12aa"
+    },
+    "scripts/work/W153/full_disclosure.py": {
+      "bytes": 5456,
+      "sha256": "eaa154987a5826e8aaa9dcf99362b270d421f9290f919b40d7581f186f5662b9"
+    },
+    "scripts/work/W153/reset_compensation.py": {
+      "bytes": 7053,
+      "sha256": "ec2a55b36f41d56e8b00df2cb5971ee22dbc4f185da4e24a0510c09afde5e154"
+    },
+    "scripts/work/W153/screen.py": {
+      "bytes": 18458,
+      "sha256": "b9b83589d6ce69263d6daad451e4032f70193f0cac44a73c254f123d341fd721"
+    },
+    "scripts/work/W153/sensitivity.py": {
+      "bytes": 14331,
+      "sha256": "0923be09d327211fa1010c792aea884f58a1176890622e0c5deef4aa136794de"
+    }
+  },
+  "nonoverlapping_source_windows_per_language": 96,
+  "python": "3.9.6",
+  "receipts": {
+    "results/work/W174/calibration.json": {
+      "bytes": 392367,
+      "sha256": "b74dbdfa178da7cafee650acb902b003b1bc007cfc1317e1a806baaa80f7b3fb"
+    },
+    "results/work/W174/main.json": {
+      "bytes": 341709,
+      "sha256": "cd93c6116a4e2617998214b36c4e54c29bf36e5f214ca3be5273334a749c856e"
+    },
+    "results/work/W174/map_aliases.json": {
+      "bytes": 80610,
+      "sha256": "96fce0e49562076cdd69ca175239828cf84c9c1093cc1f308424422be2927ee9"
+    },
+    "results/work/W174/matched_hint.json": {
+      "bytes": 105701,
+      "sha256": "d41ecb2cfb99f666355412e9d637d7a2926625f53ac75d8c19423b6e432a82e2"
+    },
+    "results/work/W174/overlap.json": {
+      "bytes": 341241,
+      "sha256": "ad49899f924ffcdb50454397a23c92721a5b547f6e6897df3b07787963dc2132"
+    },
+    "results/work/W174/probes.json": {
+      "bytes": 428750,
+      "sha256": "dfd1677087f5825959fab8a3a801de58daccb1f0ea32eddbfc36961fdff625ef"
+    },
+    "results/work/W174/robustness.json": {
+      "bytes": 96696,
+      "sha256": "00794ce1d1da570e48c01ada09cace55cf832dc81b735d4ea3d26354b43dfd3b"
+    }
+  },
+  "scripts": {
+    "scripts/work/W174/calibration.py": {
+      "bytes": 8986,
+      "sha256": "ab9ab78f1e42cdf2d8a6794269354b4009a45cf4f0fa4b9f587cc400d574e3f2"
+    },
+    "scripts/work/W174/forward.cpp": {
+      "bytes": 5876,
+      "sha256": "57cd8d02ae54a2b7864e33e3f602c043e10763d3a5a711eee49b2bf4f9135214"
+    },
+    "scripts/work/W174/map_aliases.py": {
+      "bytes": 11261,
+      "sha256": "12510ca779a655822fc6a5ef1e4d58abbc3057a4b1169044f25e0c91846e0d96"
+    },
+    "scripts/work/W174/matched_hint.py": {
+      "bytes": 11011,
+      "sha256": "5239d04fbdfb5409a73841b75b3e44a21a1e4ad172be755a2a318a90f8a94c9f"
+    },
+    "scripts/work/W174/overlap.py": {
+      "bytes": 13154,
+      "sha256": "fba7404fba4dcaf77b7c22d6784b9da516823a42d7ee82006ab28235b639b04a"
+    },
+    "scripts/work/W174/probe.py": {
+      "bytes": 13724,
+      "sha256": "d2fef3a2ff0b5d725dcbffecb3db4f8a773ce5d042be9890391f3dcaab173a71"
+    },
+    "scripts/work/W174/reset_screen.py": {
+      "bytes": 22304,
+      "sha256": "b855e420edf5ee80fe572d80229c9ef4c9b235a1372ae322541de716d7679c8b"
+    },
+    "scripts/work/W174/robustness.py": {
+      "bytes": 12801,
+      "sha256": "e6e12504d62bd255b57348cddf255ae5142ef29f42018fcdc3766ee505e7d919"
+    }
+  },
+  "setup": [
+    "mkdir -p generated/work_W174 results/work/W174",
+    "printf '*\\n' > generated/work_W174/.gitignore",
+    "export TMPDIR=\"$PWD/generated/work_W174\""
+  ],
+  "trial_cpu_seconds": 1962.560642
+}
