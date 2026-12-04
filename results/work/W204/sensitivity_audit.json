@@ -1,0 +1,64 @@
+{
+  "sensitivity": {
+    "forward_split_offsets": [
+      7
+    ],
+    "reversible_status_change_offsets": [
+      6,
+      7
+    ],
+    "transport_disjoint_edges": 12,
+    "retained_event_blocks": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ]
+    ],
+    "aligned_pairs_linking_blocks": [
+      [
+        59,
+        32
+      ]
+    ]
+  },
+  "controls": {
+    "exhaustive": {
+      "3": {
+        "tested": 52488,
+        "accepted": 15066,
+        "depth": 3
+      },
+      "5": {
+        "tested": 62500,
+        "accepted": 32180,
+        "depth": 2
+      }
+    },
+    "per_letter_pass_but_joint_fail": [
+      "proper_cycle",
+      "repeated_input_globally",
+      "repeated_output_globally"
+    ]
+  },
+  "synthetic": {
+    "matched_pairs": 48,
+    "total_draws": 198,
+    "maximum_draws": 14,
+    "observed_transitions": 2688,
+    "full_state_action_replays": 179280,
+    "full_hidden_reachability_checks": 48
+  },
+  "seconds": 4.58557725
+}
