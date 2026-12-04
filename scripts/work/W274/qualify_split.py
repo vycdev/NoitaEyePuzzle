@@ -130,8 +130,9 @@ def paired_panel(rng, generator, groups, phase, length, specified_cut):
     return cut, zero, reset
 
 
-def fixture(seed, generator):
-    offset = seed - SEEDS.start
+def fixture(seed, generator, offset=None):
+    if offset is None:
+        offset = seed - SEEDS.start
     rng = Random(seed)
     inventory = list(LABELS)
     rng.shuffle(inventory)

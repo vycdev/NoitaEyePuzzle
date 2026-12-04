@@ -1,4 +1,11 @@
-# W274 — Split the capped three-class reset branch by cut location (Codex worker, GPT-6.2 Sol, 2026-12-04T06:50:41Z–pending UTC)
+# W274 — Split the capped three-class reset branch by cut location (Codex worker, GPT-6.2 Sol, 2026-12-04T18:38:43Z–2026-12-04T19:41:09Z UTC)
+
+## Result
+
+I resumed the saved W274 run and completed the nine W1 phase-and-cut branches in both original solvers.
+All 18 calls capped, as did the three repeated-sign checks of an intact W1.
+The E1 phase-zero branch remains unresolved, with zero checked exclusions and zero chart witnesses.
+On 69 of 96 genuine-reset plants, the supplied full chart fitted both cut halves at the generating phase.
 
 ## Test as fixed before running
 
@@ -21,8 +28,93 @@ Registered 2026-12-04T07:06:14Z before running this companion. Start it if the f
 
 Qualify on every signed count word through length four and 64 three-panel fixtures at seed 274402 over four labels, exhausting the anchored charts and literal cuts as the oracle. Require physical carry and prefix-state replay before counting any projected witness. A CP-SAT infeasibility status would remain unverified and would not close a branch. If a distinct verified projected phase vector appears, send it to the registered full-law search after the main arm, using only the unused portion of the shared 540 CPU seconds. If all alternate queries cap, the branch decisions stay at the independently checked primary results.
 
+### Follow-up 3 — Complete the interrupted branch menu
+
+Registered 2026-12-04T18:40:00Z before starting any new Eye branch. The prior W274 work at revision `9804550d4` left two linked-carry and five endpoint-band checkpoints, all UNKNOWN. Preserve those rows and verify their order and the saved linked-carry formula digests against the physical reconstruction. Resume only the missing seven linked-carry and four endpoint-band branches, in the original order within each arm and with the original solver settings, limits, and decision rules. Use at most one process per arm. Independently rebuild all nine branch formulas after completion and apply the original shared proof and full-law follow-up allowance if triggered. The continuation keeps the original fixed inputs and criteria.
+
+### Follow-up 4 — What the W1 cut split identifies on paired plants
+
+Registered 2026-12-04T18:41:24Z before generating any follow-up fixture. For a supplied chart, a neutral triplet carries the missing state unchanged. A conflict between consecutive nonneutral triplets forces a separating cut anywhere between those triplets. For the projection the conflict is equal signs, and for three classes it is an outgoing missing class different from the next doubled class. An individually illegal triplet or two unbridgeable links rejects the tape. Compare this cut-interval rule with literal carry on all binary count words through six triplets and all three-class profiles through five, including every legal cut. Check where the two W1 cut halves can both use the same supplied chart and phase. Use 96 fresh continuous/reset pairs at seeds 274500–274595 from the same paired law, repeating the original twelve phase and cut placements in order. Evaluate all three W1 phases with the other eight panels at their generating phases. Report same-phase no-cut/early/late eligibility, cross-half ambiguity and alternative-phase eligibility at each model layer. A reset counts as localized when only its planted cut half is legal at the planted phase. These are finite control counts.
+
+On the first 12 pairs, compare exact projection witness rates for a free chart and W1 split against the same formula with the W1 phase and cut unrestricted. Use the paired plant's own W1 predicate, retaining every other phase and cut in both arms. Use the W252 short-window carry clauses and fresh proof-producing Glucose42 instances, 12 solver CPU seconds per query, with no transfer of Eye-specific clauses. Reverse the order of the two arms on alternating seeds. Qualify each planted assignment by independent literal replay, count only in-budget independently replayed solutions, and leave all caps UNKNOWN. Report paired witness transitions and membership agreement. The finite comparison measures whether the W1 split helps within this synthetic budget. It does not consume any Eye allowance.
+
+### Follow-up 5 — Reject a valid proof at the wrong W1 cut scope
+
+Registered 2026-12-04T18:44:15Z before rerunning the proof fixture. Regenerate the declared non-root control and compare its seed, branch formula hashes and proof digest with the retained receipt. Reconstruct the two formulas from slices of the saved synthetic bodies. The independently replayed proof must close its registered negative branch. It must fail on the neighboring branch with the independently verified witness, and the same proof with its empty-clause line removed must fail on the negative branch. Allow five seconds per replay. This checks both formula scope and completeness without any Eye solver call.
+
+### Follow-up 6 — Test branch predicates without arbitrary cut positions
+
+Registered 2026-12-04T18:49:54Z after the 96-pair localization test and before running this synthetic model. Adapt W236's repeated-sign encoding, which places a marker at the right nonneutral triplet of an incompatible link. Deny any marker in the no-cut branch. In the late branch, deny markers at or before the midpoint. In the early branch, a marker after the midpoint requires every triplet from the midpoint up to the marker to be neutral. A continuous trace can use either nonempty interior branch by inserting an unchanged state at one legal cut. Derive and replay an actual allowed cut from the solved chart and phase. Compare all nine branch decisions against direct literal replay for every one of 16 anchored charts on each of 128 fresh three-panel no-double packets at seeds 274700–274827. Also compare decisions with the chart free, and reconstruct all feasible witnesses. Add one explicit short-tape case with an empty interior branch and one neutral gap spanning the midpoint. On the first 12 pairs from Follow-up 4, supply the chart and other eight generating phases, check all nine W1 branches by literal replay, and record encoding sizes alongside the unstrengthened linked-carry model under exactly the same branch. Require exact agreement. The size comparison carries no speed claim. This tests an equivalent projection encoding on synthetic data without any Eye solver call.
+
+### Follow-up 7 — Test whether W1 can stay intact in the repeated-sign encoding
+
+Registered 2026-12-04T19:01:48Z before any repeated-sign Eye search. Proceed only if Follow-up 6 passes and both original Eye encodings yield no witness or proof. Test the three no-cut branches in phase order with 120 solver CPU seconds each, using the repeated-sign formulation. Keep E1 phase 0, glyph 64 anchored, and every other phase and cut live. Reuse the W252 chart-only conflict clause from each independently replayed disjoint interval pair. For the selected intact W1 phase, either individual interval's signed support also gives a chart conflict because it would require an interior cut. Transfer only those two kinds of clauses. Independently rebuild the formulas from physical tapes, recheck every transferred support, and apply the original decision and proof rules. Charge direct witness replay, reverse unit propagation and any full-chart follow-up to the original unused 540-second reserve. Require checked closures in all three no-cut branches to conclude that W1 needs a genuine reset under E1 phase 0. Keep early and late branches under their original grades.
+
 ## What was run
 
-- Python 3.12.15 and PySAT 1.9.dev17 came from the existing `~/eyeloop/venv`. The two searchers each use one solver worker. With `TMPDIR=$PWD/generated/work_W274`, run `~/eyeloop/venv/bin/python -B` with [qualify_split.py](../../scripts/work/W274/qualify_split.py), [split_reset.py](../../scripts/work/W274/split_reset.py) and argument `eye`, [nonroot_proof.py](../../scripts/work/W274/nonroot_proof.py), and [endpoint_bands.py](../../scripts/work/W274/endpoint_bands.py). Run the split driver with `audit` to rebuild the saved projection formulas after search. The generated directory has a local ignore rule to keep proof payloads out of staging.
-- The independent reader rebuilt 1,036 physical trigrams and 1,027 body labels. There were 25 admitted tapes before the split. W1 truncates to 26, 25 and 25 complete triplets by phase. Each branch retains 2,187 choices for the other seven free phases. The three no-cut branches contain one W1 cut choice each. The early branches have 13, 12 and 12 choices, and the late branches have 12 each. Their disjoint union has 6,561 phase vectors and 98,873,962,098,912,000 phase-and-cut vectors. [Framing and partition](../../results/work/W274/framing.json)
+- Python 3.12.15, PySAT 1.9.dev17 and OR-Tools 9.15.6755 came from the existing `~/eyeloop/venv`. Both Eye solvers used one search worker. With `TMPDIR=$PWD/generated/work_W274`, run `~/eyeloop/venv/bin/python -B` with [qualify_split.py](../../scripts/work/W274/qualify_split.py), [split_reset.py](../../scripts/work/W274/split_reset.py) and argument `eye`, [nonroot_proof.py](../../scripts/work/W274/nonroot_proof.py), and [endpoint_bands.py](../../scripts/work/W274/endpoint_bands.py). The continuation used `eye --resume` and `--resume` on the respective search drivers. Run the linked-carry driver with `audit` and the endpoint-band driver with `--audit` to rebuild the saved models. The generated directory has a local ignore rule for proof payloads.
+- The independent reader rebuilt 1,036 physical trigrams and 1,027 body labels. There were 25 admitted tapes before the split. W1 truncates to 26, 25 and 25 complete triplets by phase. Each branch retains 2,187 choices for the other seven free phases. The three no-cut branches contain one W1 cut choice each. The early branches have 13, 12 and 12 choices, and the late branches have 12 each. The nine branches partition 98,873,962,098,912,000 phase-and-cut vectors across 6,561 distinct phase vectors. [Framing and partition](../../results/work/W274/framing.json)
 - The sealed W252 interval archive was present at its exact path in the worker-2 checkout. Its bytes and SHA-256 matched the W252 Eye receipt. The two W274 reconstructions independently checked all 1,427 recorded interval pairs with weighted physical glyph counts. The resulting unrestricted carry formula has 3,732 variables and 176,477 clauses. Its SHA-256 matches W252's recorded carry formula. A portable copy of the signed interval records is included here. [Transferred records](../../results/work/W274/w252_intervals.json)
+- The cut-interval, proof-scope and repeated-sign qualification commands use [cut_controls.py](../../scripts/work/W274/cut_controls.py), [proof_scope.py](../../scripts/work/W274/proof_scope.py), and [sign_branches.py](../../scripts/work/W274/sign_branches.py) with the same Python and temporary directory. These default commands use synthetic inputs. The repeated-sign driver takes `--eye-no-cut` for the separately registered intact-W1 follow-up.
+
+## Results
+
+### Original Eye branch menu
+
+| W1 branch | Linked-carry CPU seconds | Carry conflicts | Endpoint-band wall seconds | Band conflicts | Decisions |
+| --- | ---: | ---: | ---: | ---: | --- |
+| Phase 0, no cut | 366.672 | 1,258,734 | 120.004 | 56,774 | UNKNOWN / UNKNOWN |
+| Phase 0, early | 362.836 | 1,274,854 | 120.002 | 47,121 | UNKNOWN / UNKNOWN |
+| Phase 0, late | 364.024 | 1,415,382 | 120.001 | 52,957 | UNKNOWN / UNKNOWN |
+| Phase 1, no cut | 362.910 | 1,242,471 | 120.002 | 85,881 | UNKNOWN / UNKNOWN |
+| Phase 1, early | 361.515 | 1,225,916 | 120.032 | 63,596 | UNKNOWN / UNKNOWN |
+| Phase 1, late | 361.281 | 1,176,404 | 120.010 | 64,244 | UNKNOWN / UNKNOWN |
+| Phase 2, no cut | 360.213 | 1,224,318 | 120.002 | 83,974 | UNKNOWN / UNKNOWN |
+| Phase 2, early | 361.285 | 1,252,129 | 120.041 | 65,301 | UNKNOWN / UNKNOWN |
+| Phase 2, late | 360.242 | 1,268,512 | 120.063 | 78,182 | UNKNOWN / UNKNOWN |
+
+The linked-carry calls used 3,260.977 CPU seconds across both runs. The seven new branches and their load checks took 3,159.600 wall seconds. The nine endpoint-band calls used 898.464 CPU seconds and 1,080.157 wall seconds. The elapsed values include native deadline return delays. Both arms preserved every prior checkpoint. The physical replay reproduced all nine saved linked-carry formula digests and the dimensions of all nine endpoint-band models. The original arms produced zero projection witnesses and zero proof candidates, so they left the full-law budget unused. [Linked-carry decisions](../../results/work/W274/eye.json), [linked-carry replay](../../results/work/W274/audit.json), [endpoint-band decisions](../../results/work/W274/endpoint_bands.json), [endpoint-band rebuild](../../results/work/W274/endpoint_audit.json)
+
+### Qualification and proof scope
+
+- The original qualification passed 50 partition-size cases, 30,096 binary chart/phase/cut cases, and 43,210 full-profile cut checks. The two-layer paired menu used 12 seed pairs and two corruptions per pair, giving 96 supplied-chart formula decisions. It covered all nine positive branch predicates and verified 12,740 cut replays. The 24 positive full charts re-emitted 19,110 physical-order synthetic glyphs. The endpoint-band model agreed with literal decisions on 1,020 signed-word branch cases and 576 joint cases. [Main qualification](../../results/work/W274/qualification.json), [endpoint-band qualification](../../results/work/W274/endpoint_qualification.json)
+- The non-root fixture chose seed 274308. Its no-cut proof replayed four RUP additions to the empty clause, and its neighboring late-cut witness replayed. The regenerated proof matched the saved digest. The same proof failed in the viable branch and the truncated proof failed in the original branch. [Non-root fixture](../../results/work/W274/nonroot_proof.json), [proof-scope replay](../../results/work/W274/proof_scope.json)
+
+### Cut localization on paired plants
+
+A bad link between successive nonneutral triplets at indices \(j<i\) allows physical cuts \(j+1\) through \(i\). An unchanged state crosses every intervening neutral triplet. Separate bad links require disjoint cut intervals. Literal entering-state replay agreed with this interval calculation on 5,461 binary words and 111,111 full profile words, covering 30,949 and 543,211 cut checks respectively.
+
+| Supplied chart on 96 genuine-reset plants | Only early | Only late | Both halves, reset needed | Both halves and no cut | Some other W1 phase fits |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Anchored projection | 3 | 10 | 53 | 30 | 44 |
+| Full three-class chart | 12 | 15 | 69 | 0 | 0 |
+
+The first four count columns use the generating W1 phase. All 96 continuous partners allow no cut and both halves at that phase under both layers. An alternative W1 phase fits 28 continuous partners in the projection and zero under the full chart. A seed replay checked every pair for absence of adjacent repeats, identical physical prefixes through the reset cut, and matching unordered class counts in all 25,465 triplets. The split assigns each phase-and-cut vector to one branch while frequently allowing the same planted chart and phase to satisfy both halves. [Cut intervals and per-phase results](../../results/work/W274/cut_localization.json)
+
+All 24 free-chart comparisons were UNKNOWN in both the unrestricted and W1-split queries, despite independently qualified planted witnesses. The 48 calls used 640.870 measured solver CPU seconds and returned after 12.023–24.377 seconds each because the native search returns control at a search-quantum boundary. The 12-second decision rule treated every call as capped. These controls leave any search advantage from the split unresolved. [Paired solver sensitivity](../../results/work/W274/cut_sensitivity.json)
+
+### Repeated-sign branch qualification
+
+The sign branch predicates agreed with literal replay on 18,720 supplied-chart queries, 1,170 free-chart queries, and 216 full-size supplied-chart queries. Every satisfying case replayed an admissible physical cut. On the full-size fixtures the sign encoding used 3,037 variables and 93,562–94,312 clauses. The bare carry encoding used 3,732 variables and 85,332–85,764 clauses. The sign qualification took 47.348 CPU seconds. [Sign encoding qualification](../../results/work/W274/sign_branches.json)
+
+### Repeated-sign Eye checks with W1 intact
+
+| W1 phase | Variables | Clauses | Transferred clauses | Conflicts | Solver CPU seconds | Decision |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| 0 | 3,037 | 95,503 | 1,480 | 713,678 | 123.462 | UNKNOWN |
+| 1 | 3,037 | 95,512 | 1,490 | 711,097 | 123.092 | UNKNOWN |
+| 2 | 3,037 | 95,497 | 1,475 | 669,852 | 120.485 | UNKNOWN |
+
+Each formula independently rechecked all 1,427 interval records against physical triplets before solving. The three calls used 367.039 CPU seconds and the full follow-up took 408.739 wall seconds. Each returned past the native CPU limit without a solution or proof candidate. The original 540-second replay and full-law reserve stayed available. There was no selected chart or text to read. [Intact-W1 receipts](../../results/work/W274/sign_eye.json)
+
+## Limits
+
+The Eye queries covered the registered framing, E1 phase 0, glyph 64 in the projected class, one optional intact-trace cut per panel, and every complete triplet after the trim. E1 phases 1 and 2 sit outside this menu. Every Eye branch remains UNKNOWN. The intact-W1 check leaves open whether W1 needs a real carry break. Full three-class compatibility, chart identification, and plaintext remain unresolved.
+
+The localization and sensitivity counts describe the fixed synthetic generators. Each Eye encoding tests necessary projected constraints. A compatible projection would still require a separately replayed shared three-class chart and legal one-hot histories.
+
+## Next
+
+- On fresh unaided plants, condition on W1 and E2 phases while representing each panel's required reset by an incompatible nonneutral link. Compare checked decisions with the W1-only split at equal CPU before spending further Eye time. Estimated cost 60–90 minutes.
+
+WORK_SUMMARY id=W274 verdict=UNCLEAR readable=no gate=none eye_data=yes minutes=62

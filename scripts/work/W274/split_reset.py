@@ -176,7 +176,14 @@ def write_json(name, content, compact=False):
     target = RESULTS / name
     body = json.dumps(content, indent=None if compact else 2,
                       separators=(",", ":") if compact else None) + "\n"
-    target.write_text(body, encoding="utf-8")
+    with tempfile.NamedTemporaryFile(mode="w", encoding="utf-8", dir=GENERATED, delete=False) as stream:
+        temporary = Path(stream.name)
+        try:
+            stream.write(body)
+            stream.flush()
+            temporary.replace(target)
+        finally:
+            temporary.unlink(missing_ok=True)
 
 
 def solve(clauses, cap, name, proof=True):
@@ -321,6 +328,7 @@ def full_followups(original, tapes, physical, projected, allowance, receipt_name
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("stage", choices=("eye", "audit"))
+    parser.add_argument("--resume", action="store_true", help="keep the consecutive branch checkpoints")
     args = parser.parse_args()
     prepare()
     if prior.read(RESULTS / "qualification.json")["status"] != "PASS":
@@ -332,8 +340,9 @@ def main():
         audit_saved(tapes, physical, replay, clauses)
         return
     print("qualified Eye framing and branch partition", flush=True)
-    rows = []
-    for branch in BRANCHES:
+    rows = prior.read(RESULTS / "projection.json") if args.resume else []
+    verify_checkpoints(rows, tapes, physical, replay, clauses)
+    for branch in BRANCHES[len(rows):]:
         print("starting", branch.name, flush=True)
         row = projection_branch(tapes, physical, base, replay, clauses, branch)
         rows.append(row)
@@ -365,19 +374,31 @@ def main():
 
 def audit_saved(tapes, physical, replay, clauses):
     rows = prior.read(RESULTS / "projection.json")
-    checked = []
-    for branch, row in zip(BRANCHES, rows, strict=True):
+    if len(rows) != len(BRANCHES):
+        raise ValueError("a branch is missing from the completed projection menu")
+    checked = verify_checkpoints(rows, tapes, physical, replay, clauses)
+    write_json("audit.json", {"physical_projection_formula_hashes_rebuilt": checked})
+    print("independent branch digest replay", len(checked), flush=True)
+
+
+def verify_checkpoints(rows, tapes, physical, replay, clauses):
+    if len(rows) > len(BRANCHES):
+        raise ValueError("saved projection includes branches outside the original menu")
+    checked = {}
+    for branch, row in zip(BRANCHES[:len(rows)], rows, strict=True):
         rebuilt = [*clauses, *independent_branch_clauses(replay.panels[W1], branch)]
-        if row["branch"] != branch.name or formula_hash(rebuilt) != row["formula_sha256"]:
+        digest = formula_hash(rebuilt)
+        if (row["branch"] != branch.name or digest != row["formula_sha256"] or
+                row["clauses"] != len(rebuilt) or row["variables"] != replay.size or
+                row["cap"] != SOLVE_CAP):
             raise ValueError("saved projection branch does not match physical reconstruction")
         if "witness" in row:
             require_branch(row["witness"], branch, tapes)
             fresh_trace = band_replay(tapes, physical, row["witness"], classes=1)
             if json.loads(json.dumps(fresh_trace)) != row["physical_replay"]:
                 raise ValueError("saved physical witness does not replay")
-        checked.append(branch.name)
-    write_json("audit.json", {"physical_projection_formula_hashes_rebuilt": checked})
-    print("independent branch digest replay", len(checked), flush=True)
+        checked[branch.name] = digest
+    return checked
 
 
 if __name__ == "__main__":

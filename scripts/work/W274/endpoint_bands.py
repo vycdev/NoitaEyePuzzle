@@ -1,7 +1,9 @@
 """Independent endpoint-band projection for the W274 branch menu."""
 
 import argparse
+import hashlib
 import itertools
+import json
 from random import Random
 from time import perf_counter, process_time
 
@@ -140,14 +142,18 @@ def qualify():
             "joint_chart_phase_cut_checks": joint, "cpu_seconds": process_time() - begin}
 
 
-def eye():
+def eye(resume=False):
     started = perf_counter()
     _, arrays, tapes, physical, framing = split.eye_inputs()
     framed = prior.read(split.RESULTS / "framing.json")
     if arrays != tapes or framing["inputs"] != framed["inputs"]:
         raise ValueError("independent CP-SAT framing differs from the original audit")
-    rows = []
-    for branch in split.BRANCHES:
+    saved = prior.read(split.RESULTS / "endpoint_bands.json") if resume else {}
+    rows = saved.get("results", [])
+    if ([row["branch"] for row in rows] != [branch.name for branch in split.BRANCHES[:len(rows)]] or
+            any(row["wall_cap"] != EYE_WALL_CAP for row in rows)):
+        raise ValueError("saved endpoint-band rows do not match the original menu")
+    for branch in split.BRANCHES[len(rows):]:
         model, membership, panels = assemble(tapes, split.LABELS, split.ANCHOR, branch)
         begin = process_time()
         solver, code = solve(model, EYE_WALL_CAP)
@@ -162,7 +168,8 @@ def eye():
             row["witness"] = witness
             row["status"] = "SAT"
         rows.append(row)
-        split.write_json("endpoint_bands.json", {"results": rows, "wall_seconds": perf_counter() - started})
+        split.write_json("endpoint_bands.json", {"results": rows,
+                         "wall_seconds": saved.get("wall_seconds", 0) + perf_counter() - started})
         print(branch.name, row["status"], row["native_status"], round(row["solve_cpu"], 3), flush=True)
 
 
@@ -194,18 +201,50 @@ def follow_alternate_witnesses():
                                            "attempts": followed})
 
 
+def audit_saved():
+    _, arrays, tapes, physical, framing = split.eye_inputs()
+    saved_framing = prior.read(split.RESULTS / "framing.json")
+    if arrays != tapes or framing["inputs"] != saved_framing["inputs"]:
+        raise ValueError("endpoint-band audit framing differs from the original audit")
+    checked = {}
+    saved = prior.read(split.RESULTS / "endpoint_bands.json")["results"]
+    for branch, row in zip(split.BRANCHES, saved, strict=True):
+        model, _, _ = assemble(tapes, split.LABELS, split.ANCHOR, branch)
+        if (row["branch"], row["variables"], row["constraints"], row["wall_cap"]) != (
+                branch.name, len(model.proto.variables), len(model.proto.constraints), EYE_WALL_CAP):
+            raise ValueError("independently rebuilt endpoint-band model differs from its receipt")
+        if "witness" in row:
+            split.require_branch(row["witness"], branch, tapes)
+            trace = split.band_replay(tapes, physical, row["witness"], classes=1)
+            if json.loads(json.dumps(trace)) != row["physical_replay"]:
+                raise ValueError("saved endpoint-band witness does not replay")
+        checked[branch.name] = hashlib.sha256(str(model.proto).encode()).hexdigest()
+    split.write_json("endpoint_audit.json", {"regenerated_model_text_sha256": checked})
+    print("independent endpoint-band model replay", len(checked), flush=True)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--full", action="store_true", help="follow verified alternate witnesses")
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument("--full", action="store_true", help="follow verified alternate witnesses")
+    mode.add_argument("--resume", action="store_true", help="keep the consecutive branch checkpoints")
+    mode.add_argument("--audit", action="store_true", help="rebuild the saved endpoint-band branch models")
     args = parser.parse_args()
     split.prepare()
     if args.full:
         follow_alternate_witnesses()
         return
-    qualification = qualify()
-    split.write_json("endpoint_qualification.json", qualification)
-    print("qualified endpoint bands", qualification, flush=True)
-    eye()
+    if args.audit:
+        audit_saved()
+        return
+    if args.resume:
+        if prior.read(split.RESULTS / "endpoint_qualification.json")["status"] != "PASS":
+            raise ValueError("endpoint-band qualification must pass before reading Eye inputs")
+    else:
+        qualification = qualify()
+        split.write_json("endpoint_qualification.json", qualification)
+        print("qualified endpoint bands", qualification, flush=True)
+    eye(resume=args.resume)
 
 
 if __name__ == "__main__":
