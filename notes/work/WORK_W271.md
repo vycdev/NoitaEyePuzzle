@@ -1,4 +1,14 @@
-# W271 — Decide the five 48-site fixed-hold allocations (Codex worker, GPT-6.2 Sol, 2026-12-04T06:39:21Z–pending UTC)
+# W271 — Decide the five 48-site fixed-hold allocations (Codex worker, GPT-6.2 Sol, 2026-12-04T18:38:35Z–2026-12-04T18:52:40Z UTC)
+
+## Result
+
+Four of the five 48-site allocations are excluded under the fixed-hold suffix model.
+The remaining allocation is (10,19,19). The continuation ruled out the first 39 of 48 possible starting labels for its length-35 cycle in two traversals.
+Both traversals capped at the same next label. The proven minimum is at least 48 sites, and whether 48 sites suffice remains open.
+The test produced no readable text.
+
+The earlier worker's protocol and measurements below are preserved from commit `11b90ed54`. Worker 1's continuation and final results follow them.
+
 
 <!-- Primary protocol fixed 2026-12-04T06:40:15Z before qualification or fresh Eye measurements. -->
 
@@ -144,3 +154,61 @@ Fixed at 2026-12-04T07:15:10Z after the 35-cycle ceiling-18 exclusion and before
 ### Follow-up 13 — Close the unfinished late anchors of the 37-cycle ceiling-18 check
 
 Fixed at 2026-12-04T07:17:10Z after the 37-cycle alternate traversal exhausted 157,935,019 supports at ceiling 18 and before any forced-mask check on that cycle. Retain the primary traversal's first 32 fully exhausted anchors. Recheck anchors 32 through 45 in increasing order with Follow-up 12's forced-label-set cover and the primary label-to-origin matching engine. The alternate traversal has already independently exhausted the full unpruned support menu. A closure requires every remaining anchor covered and every cover's matching test exhausted. Charge the exact unfinished work to the remaining aggregate share of the existing (10,20,18) allocation, about 10 CPU seconds. If it caps, preserve the original and additional stopping frontiers.
+<!-- Worker 1 continuation fixed 2026-12-04T18:45:18Z before searching the unfinished center. -->
+
+## Worker 1 continuation
+
+The checkout already contained worker 6's exact W271 test at commit `11b90ed54`. Its last `decision.json` predates the completed 37-cycle ceiling-18 continuation. The two independent searches and the continuation receipt cover four allocations, leaving (10,19,19). The center's second-label experiment was specified in Follow-up 12 and has no saved result. That unfinished experiment is the primary continuation. Keep the four other allocations' earlier decisions, the original framing and the frozen (10,19,19) limits. Use the existing center script unchanged and charge its reported cost to the earlier ledger. Rebuild the demand tape and independently verify the origin-based and label-set covers, all visit counts, and all prior terminal support premises before deciding the frontier. If the center supplies a marginal placement only, replay the physical tape and leave the allocation open until a disjoint second cycle is verified. A cap is UNKNOWN. This continuation adds no new quintuplet cuts.
+
+Prior to discovering the already tracked record, worker 1 qualified a duplicate setup and started the first allocation. The duplicate entry point was withdrawn before it could launch another allocation. The original qualification and work note were restored from Git. The duplicate run supplies no result or premise for the continuation and its CPU cost is disclosed separately.
+<!-- Independent continuation audit fixed 2026-12-04T18:46:46Z before running the audit. -->
+
+### Follow-up 14 — Reconcile terminal support covers with the current frontier
+
+Keep the earlier decision receipt immutable. Regenerate the closure ledger with the center and 37-cycle continuation receipts, checking every completed historical support count from the literal demand sets and the binomial support menu. For each pruned anchor, independently use Python sets of modular demand residues to reconstruct the required forced-origin or forced-label-set masks. Verify the occupancy premise, minimize the mask cover by inclusion, and compare the mask digest, exact completion count, last completed mask and exhaustive status. Check that the selected origin and label set minimize the prescribed completion counts with the frozen tie rules. A partial row can never certify an allocation. Make the independent cover check reject a mutated mask digest and an incomplete visit count. This is a receipt and proof-premise audit with no new matching search. Charge it to Follow-up 1's independent replay allowance.
+<!-- Partial-support follow-up fixed 2026-12-04T18:49:21Z before running the new method. -->
+
+### Follow-up 15 — Reject families of supports before listing individual masks
+
+The two center traversals capped at zero-based anchor ranks 36 and 38. Keep their independently completed prefixes. For each unfinished anchor, enumerate omitted sites of an exact 19-site support, while maintaining a matching of distinct later labels to every nonzero origin. Omission only removes edges. When a partial omitted-site set already has no full matching, reject all its completions and count them by the binomial coefficient for the remaining sites. Check the original two match directions with independent adjacency construction and opposite site orders. Require each exhausted anchor's visits plus counted completions to cover its full unpruned support menu. A branch with a full matching and no more sites to omit yields a marginal witness. Use two independent terminal results, including the saved prefixes, for any center exclusion. Do not retry the archived incomplete anchor with the old algorithm.
+
+Use the center allocation's unspent CPU within 420 seconds after its saved 99.402-second pass and earlier 312.033-second charge. Give each direction half of the remaining budget, after reserving 0.4 seconds for receipt and replay work, with no transfer between directions. Charge fresh compilation and exhaustive synthetic qualification to a separate allowance of 30 CPU seconds. Before the new Eye run, require agreement on both match directions for every universal anchor at the previous 7/3 fixture thresholds, plus one independently seeded random 7/3 fixture. Include an all-singleton Hall-failure fixture and its saturated positive at lengths 7 and 3. Verify full support counts and every returned positive marginal from literal shifts. Keep partially searched anchors open. This test adds no quintuplet cuts and uses the same fixed-hold suffix frame.
+
+
+## Continuation run and results
+
+Ran the archived `center_supports.py` unchanged, the new `partial_supports.py` with its C++ matching kernel, and `continue_audit.py` using Python 3.12.15 from `~/eyeloop/venv/bin/python`. All native compilation and scratch files stayed in `generated/work_W271/`. The repeat qualification and duplicate first-allocation attempt used 17.67 and 47.923 CPU seconds, respectively. Their receipts are in the ignored duplicate directory. The unrelated historical qualification and prior W271 decision receipts were restored or retained byte-for-byte.
+
+```sh
+export TMPDIR="$PWD/generated/work_W271"
+export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1
+~/eyeloop/venv/bin/python -B scripts/work/W271/center_supports.py
+~/eyeloop/venv/bin/python -B scripts/work/W271/partial_supports.py
+~/eyeloop/venv/bin/python -B scripts/work/W271/continue_audit.py
+```
+
+| Allocation | Independent terminal result |
+| --- | --- |
+| (10,17,21) | 35-cycle ceiling 17 exhausted |
+| (10,18,20) | 35-cycle ceiling 18 exhausted |
+| (10,19,19) | UNKNOWN after both length-35 searches capped at rank 39 |
+| (10,20,18) | 37-cycle ceiling 18 exhausted |
+| (10,21,17) | 37-cycle ceiling 17 exhausted |
+
+The 37-cycle continuation already on disk completed its 14 late anchors with 12,015,593 pruned support visits. The other traversal exhausted 157,935,019 unpruned supports. The final audit independently rebuilt all 14 forced-label-set covers from physical ticks and incorporated this saved closure. Both long cycles therefore require at least 19 sites regardless of how labels are assigned. [Archived continuation](../../results/work/W271/continued_ceiling18.json) · [Reconciled decision](../../results/work/W271/decision_worker1.json)
+
+The frozen center experiment used 99.402 aggregate CPU seconds and 126.488 elapsed seconds. The forced-origin and forced-label-set traversals exhausted 36 and 38 anchors and visited 54,480,464 and 68,316,205 support completions, respectively, including work on the two incomplete anchors. The independent audit matched every visited anchor's forced-mask premises. It rejected a corrupt mask digest, a missing visit and a missing completed mask. The center experiment's tiny controls agreed on 80 threshold decisions and eight matching checks. [Frozen center run](../../results/work/W271/center_supports.json)
+
+The partial-support follow-up used 8.169 aggregate CPU seconds and 15.106 elapsed seconds after qualification. Its two match directions agreed with exhaustive truth on 160 thresholds, evenly split between positives and negatives, and eight Hall-deficient or saturated controls. It finished primary ranks 36–38 and independent rank 38, covering all 5,311,735 support masks per completed anchor through disjoint pruned families. At rank 39, the two directions accounted for 4,072,877 and 3,044,050 of 5,311,735 support masks. The two counts may overlap and cannot be added. The center used 419.604 of its 420 aggregate CPU seconds including prior work. The exact unresolved frontier is (10,19,19) with length-35 starting ranks 39–47. All 35 labels of any surviving membership must come from the remaining 43 ranked labels. This leaves an upper bound of 145,008,513 possible length-35 memberships before other constraints. [Partial-support run](../../results/work/W271/partial_supports.json) · [Anchor audit](../../results/work/W271/decision_worker1.json)
+
+The physical tape was reconstructed again through the independent CSV address pass and the JSON-orientation pass. It agrees with the archived 906-event frame and odd-tick premises. The reconciliation audited 40 saved quintuplet covers. No fresh quintuplet cut was added in the continuation, and no new full physical placement or plaintext was found. The three new result files total 24,727 bytes.
+
+## Limits
+
+The exclusions and 48-site lower bound apply to the eight declared suffixes under common reset, hold 66 and the cycle partition 2+2+2+2+2+35+37. The last nine length-35 anchor ranks retain the center allocation as UNKNOWN. Its CPU cap leaves less than half a second, so no further exact matching test remains within this work item's budget. Other partitions, the ninth suffix and plaintext remain outside this decision.
+
+## Next
+
+- Resume the two partial-support traversals on anchor ranks 39–47 at the center ceiling with a fresh allowance of about 60 aggregate CPU seconds. If both exhaust, the floor rises to 49. If a length-35 marginal fits, a separate complementary membership and origin check would need about 140 aggregate CPU seconds.
+
+WORK_SUMMARY id=W271 verdict=UNCLEAR readable=no gate=none eye_data=yes minutes=14
