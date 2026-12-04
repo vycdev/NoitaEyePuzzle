@@ -14,7 +14,7 @@ from functools import lru_cache
 
 from fixtures import (
     ALPHABET, ARMS, BANK, BULK, LENGTHS, NOTE, READERS, RESULT, ROOT, SEEDS, SIZE, WIDTH,
-    independent_paragraphs, menu, model, partition, reencrypt, source, stream, verify_origins,
+    independent_paragraphs, menu, model, partition, reencrypt, select_indices, source, stream, verify_origins,
 )
 from engine import encode, flatten
 from profiles import analyze, bank_profiles, encode_frozen_bank, match, translated_deck, wire_profile
@@ -138,11 +138,10 @@ def near_sweep(bank, openings, encoded, member, indexes, seed):
 
 def primary_audit(indexes, bank):
     output = []
-    for seed in SEEDS:
+    for seed, present_index in zip(SEEDS, select_indices()):
         ticket = BULK / f"ticket-{seed}"
         prefix = load(ticket / "prefix.json.gz")
         fitted = load(ticket / "fit.sealed.json.gz") if (ticket / "fit.sealed.json.gz").exists() else None
-        answers = load(ticket / "answers.private.json.gz")
         for arm in ARMS:
             if arm not in prefix["wires"]:
                 continue
@@ -155,7 +154,7 @@ def primary_audit(indexes, bank):
                 assert pairs == expected
             for member, setting in pairs:
                 translated_deck(bank[member], observed, menu()[setting], SIZE)
-            truth_id = answers["present" if arm == "clone" else arm]["index"]
+            truth_id = present_index if arm != "absent" else None
             members = sorted({member for member, _ in pairs})
             output.append({"seed": seed, "arm": arm, "training_seal_compared": fitted is not None,
                            "members": members, "settings": len(pairs), "truth_index": truth_id,

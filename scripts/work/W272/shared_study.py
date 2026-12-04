@@ -25,7 +25,7 @@ SEEDS = range(272410, 272434)
 WORK = BULK / "shared"
 PLAN = WORK / "present-indices.private.json"
 OUT = RESULT / "shared"
-fast_study.SEEDS, fast_study.DIRECTORY, fast_study.RESULT = SEEDS, WORK, OUT
+fast_study.SEEDS, fast_study.DIRECTORY, fast_study.RESULT, fast_study.PLAN = SEEDS, WORK, OUT, PLAN
 fixtures.SEEDS, fixtures.PLAN = SEEDS, PLAN
 study = fast_study.study
 
