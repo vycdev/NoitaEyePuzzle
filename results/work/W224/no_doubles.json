@@ -1,0 +1,96 @@
+{
+  "started": "2026-12-04T02:23:06Z",
+  "ended": "2026-12-04T02:23:38Z",
+  "status": "complete",
+  "seconds": 31.929637791,
+  "protocol": {
+    "bytes": 2618,
+    "sha256": "b0ef7e1c6425f9ab72765929e8b83c0fe179a53b47be1aebdc65576f42b59d2b"
+  },
+  "inputs": {
+    "data/derived/trigrams.csv": {
+      "bytes": 22756,
+      "sha256": "5b29cbef844adecf90b8c77ee9f9a47b125c26d78c91017bce0d432a6d38a466"
+    },
+    "data/derived/messages.json": {
+      "bytes": 834847,
+      "sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08"
+    }
+  },
+  "counter_source": {
+    "bytes": 6801,
+    "sha256": "d1b51173c756c4576736495663d348c9bcf0a88a30fbb912420bf80d31e33705"
+  },
+  "controls": {
+    "exhaustive_intervals": 81,
+    "exhaustive_tiny_cases": 256,
+    "planted_packets": 16,
+    "plant_minimum_range": [
+      25,
+      29
+    ]
+  },
+  "clock_origins": 782,
+  "adjacent_steps": 135,
+  "support_windows": 1564,
+  "relative_assignments_each_route": 831047040,
+  "ranges": {
+    "0:1": {
+      "capacity_range": [
+        23,
+        23
+      ],
+      "lower_bound_range": [
+        34,
+        40
+      ],
+      "strict_gaps": 391,
+      "min_gap": 11,
+      "lower_bound_over_30": 391
+    },
+    "0:-1": {
+      "capacity_range": [
+        0,
+        0
+      ],
+      "lower_bound_range": [
+        33,
+        41
+      ],
+      "strict_gaps": 391,
+      "min_gap": 33,
+      "lower_bound_over_30": 391
+    },
+    "24:1": {
+      "capacity_range": [
+        23,
+        23
+      ],
+      "lower_bound_range": [
+        30,
+        37
+      ],
+      "strict_gaps": 391,
+      "min_gap": 7,
+      "lower_bound_over_30": 390
+    },
+    "24:-1": {
+      "capacity_range": [
+        0,
+        0
+      ],
+      "lower_bound_range": [
+        30,
+        38
+      ],
+      "strict_gaps": 391,
+      "min_gap": 30,
+      "lower_bound_over_30": 388
+    }
+  },
+  "witnesses": {
+    "path": "generated/work_W224/no_double_witnesses.json",
+    "bytes": 1893321,
+    "sha256": "5fb77e1f3d6c7a0fbc1fcbae5c45fcbe184ea61b2f06760b935d07e3a4ea9c34"
+  }
+}

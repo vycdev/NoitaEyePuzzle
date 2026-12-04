@@ -1,0 +1,2485 @@
+{
+  "started": "2026-12-04T02:13:56Z",
+  "ended": "2026-12-04T02:14:10Z",
+  "seconds": 13.573147,
+  "protocol": {
+    "bytes": 2449,
+    "sha256": "27bee8e766fad31d9e5bf2c1f53c142ad6df3eb941976fa0a8d68ad5b8aec90a"
+  },
+  "inputs": {
+    "data/derived/trigrams.csv": {
+      "bytes": 22756,
+      "sha256": "5b29cbef844adecf90b8c77ee9f9a47b125c26d78c91017bce0d432a6d38a466"
+    },
+    "data/derived/messages.json": {
+      "bytes": 834847,
+      "sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08"
+    }
+  },
+  "atlas": {
+    "bytes": 9698,
+    "sha256": "23ea8cca8bb96d5bee26eada1702ffeadc6b15424a71be80dd795fcb53dbbf40"
+  },
+  "controls": {
+    "exhaustive_tiny_cases": 256,
+    "tiny_grades": [
+      [
+        0,
+        29
+      ],
+      [
+        1,
+        68
+      ],
+      [
+        2,
+        59
+      ],
+      [
+        3,
+        100
+      ]
+    ],
+    "supplied_chart_plants": [
+      [
+        0,
+        0,
+        16
+      ],
+      [
+        1,
+        0,
+        8
+      ],
+      [
+        1,
+        1,
+        8
+      ],
+      [
+        2,
+        0,
+        4
+      ],
+      [
+        2,
+        1,
+        8
+      ],
+      [
+        2,
+        2,
+        4
+      ]
+    ],
+    "forced_three_difference_fixture": 1
+  },
+  "registrations": [
+    [
+      "P01",
+      0,
+      52,
+      2,
+      64,
+      25
+    ],
+    [
+      "P02",
+      1,
+      61,
+      2,
+      36,
+      25
+    ],
+    [
+      "P03",
+      1,
+      28,
+      2,
+      33,
+      28
+    ],
+    [
+      "P04",
+      1,
+      59,
+      2,
+      69,
+      27
+    ],
+    [
+      "P05",
+      1,
+      31,
+      2,
+      71,
+      25
+    ],
+    [
+      "P06",
+      4,
+      62,
+      6,
+      71,
+      28
+    ],
+    [
+      "P07",
+      4,
+      62,
+      7,
+      74,
+      28
+    ],
+    [
+      "P08",
+      4,
+      62,
+      8,
+      72,
+      28
+    ],
+    [
+      "P09",
+      6,
+      67,
+      7,
+      70,
+      34
+    ],
+    [
+      "P10",
+      6,
+      81,
+      7,
+      84,
+      26
+    ],
+    [
+      "P11",
+      6,
+      56,
+      8,
+      57,
+      33
+    ],
+    [
+      "P12",
+      6,
+      67,
+      8,
+      68,
+      30
+    ],
+    [
+      "P13",
+      6,
+      70,
+      8,
+      71,
+      28
+    ],
+    [
+      "P14",
+      6,
+      71,
+      8,
+      72,
+      28
+    ],
+    [
+      "P15",
+      7,
+      67,
+      8,
+      65,
+      33
+    ],
+    [
+      "P16",
+      7,
+      73,
+      8,
+      71,
+      28
+    ],
+    [
+      "P17",
+      7,
+      74,
+      8,
+      72,
+      28
+    ],
+    [
+      "P18",
+      7,
+      33,
+      8,
+      32,
+      33
+    ]
+  ],
+  "origins": 782,
+  "checks": 14076,
+  "signed_proof_nodes": 75065,
+  "fixed_menu": [
+    {
+      "setting": [
+        "tandem",
+        "SAMPO",
+        1,
+        "after"
+      ],
+      "windows": [
+        {
+          "window": "P01",
+          "length": 25,
+          "agreements": 0,
+          "first_mismatch": {
+            "offset": 0,
+            "a_cell": 52,
+            "b_cell": 64,
+            "a_glyph": 24,
+            "b_glyph": 61,
+            "expected_slot_delta": 7,
+            "actual_slot_delta": 37
+          }
+        },
+        {
+          "window": "P02",
+          "length": 25,
+          "agreements": 0,
+          "first_mismatch": {
+            "offset": 0,
+            "a_cell": 61,
+            "b_cell": 36,
+            "a_glyph": 73,
+            "b_glyph": 78,
+            "expected_slot_delta": 57,
+            "actual_slot_delta": 5
+          }
+        },
+        {
+          "window": "P03",
+          "length": 28,
+          "agreements": 3,
+          "first_mismatch": {
+            "offset": 0,
+            "a_cell": 28,
+            "b_cell": 33,
+            "a_glyph": 81,
+            "b_glyph": 57,
+            "expected_slot_delta": 70,
+            "actual_slot_delta": 59
+          }
+        },
+        {
+          "window": "P04",
+          "length": 27,
+          "agreements": 1,
+          "first_mismatch": {
+            "offset": 0,
+            "a_cell": 59,
+            "b_cell": 69,
+            "a_glyph": 1,
+            "b_glyph": 15,
+            "expected_slot_delta": 55,
+            "actual_slot_delta": 81
+          }
+        },
+        {
+          "window": "P05",
+          "length": 25,
+          "agreements": 0,
+          "first_mismatch": {
+            "offset": 0,
+            "a_cell": 31,
+            "b_cell": 71,
+            "a_glyph": 0,
+            "b_glyph": 66,
+            "expected_slot_delta": 74,
+            "actual_slot_delta": 65
+          }
+        },
+        {
+          "window": "P06",
+          "length": 28,
+          "agreements": 0,
+          "first_mismatch": {
+            "offset": 0,
+            "a_cell": 62,
+            "b_cell": 71,
+            "a_glyph": 6,
+            "b_glyph": 22,
+            "expected_slot_delta": 40,
+            "actual_slot_delta": 12
+          }
+        },
+        {
+          "window": "P07",
+          "length": 28,
+          "agreements": 0,
+          "first_mismatch": {
+            "offset": 0,
+            "a_cell": 62,
+            "b_cell": 74,
+            "a_glyph": 6,
+            "b_glyph": 43,
+            "expected_slot_delta": 82,
+            "actual_slot_delta": 33
+          }
+        },
+        {
+          "window": "P08",
+          "length": 28,
+          "agreements": 0,
+          "first_mismatch": {
+            "offset": 0,
+            "a_cell": 62,
+            "b_cell": 72,
+            "a_glyph": 6,
+            "b_glyph": 23,
+            "expected_slot_delta": 53,
+            "actual_slot_delta": 13
+          }
+        },
+        {
+          "window": "P09",
+          "length": 34,
+          "agreements": 1,
+          "first_mismatch": {
+            "offset": 0,
+            "a_cell": 67,
+            "b_cell": 70,
+            "a_glyph": 79,
+            "b_glyph": 63,
+            "expected_slot_delta": 45,
+            "actual_slot_delta": 67
+          }
+        },
+        {
+          "window": "P10",
+          "length": 26,
+          "agreements": 1,
+          "first_mismatch": {
+            "offset": 0,
+            "a_cell": 81,
+            "b_cell": 84,
+            "a_glyph": 49,
+            "b_glyph": 38,
+            "expected_slot_delta": 41,
+            "actual_slot_delta": 72
+          }
+        },
+        {
+          "window": "P11",
+          "length": 33,
+          "agreements": 1,
+          "first_mismatch": {
+            "offset": 0,
+            "a_cell": 56,
+            "b_cell": 57,
+            "a_glyph": 25,
+            "b_glyph": 26,
+            "expected_slot_delta": 16,
+            "actual_slot_delta": 1
+          }
+        },
+        {
+          "window": "P12",
+          "length": 30,
+          "agreements": 1,
+          "first_mismatch": {
+            "offset": 0,
+            "a_cell": 67,
+            "b_cell": 68,
+            "a_glyph": 79,
+            "b_glyph": 9,
+            "expected_slot_delta": 16,
+            "actual_slot_delta": 17
+          }
+        },
+        {
+          "window": "P13",
+          "length": 28,
+          "agreements": 1,
+          "first_mismatch": {
+            "offset": 0,
+            "a_cell": 70,
+            "b_cell": 71,
+            "a_glyph": 56,
+            "b_glyph": 5,
+            "expected_slot_delta": 16,
+            "actual_slot_delta": 36
+          }
+        },
+        {
+          "window": "P14",
+          "length": 28,
+          "agreements": 1,
+          "first_mismatch": {
+            "offset": 0,
+            "a_cell": 71,
+            "b_cell": 72,
+            "a_glyph": 22,
+            "b_glyph": 23,
+            "expected_slot_delta": 13,
+            "actual_slot_delta": 1
+          }
+        },
+        {
+          "window": "P15",
+          "length": 33,
+          "agreements": 0,
+          "first_mismatch": {
+            "offset": 0,
+            "a_cell": 67,
+            "b_cell": 65,
+            "a_glyph": 8,
+            "b_glyph": 34,
+            "expected_slot_delta": 61,
+            "actual_slot_delta": 22
+          }
+        },
+        {
+          "window": "P16",
+          "length": 28,
+          "agreements": 0,
+          "first_mismatch": {
+            "offset": 0,
+            "a_cell": 73,
+            "b_cell": 71,
+            "a_glyph": 19,
+            "b_glyph": 5,
+            "expected_slot_delta": 54,
+            "actual_slot_delta": 73
+          }
+        },
+        {
+          "window": "P17",
+          "length": 28,
+          "agreements": 0,
+          "first_mismatch": {
+            "offset": 0,
+            "a_cell": 74,
+            "b_cell": 72,
+            "a_glyph": 43,
+            "b_glyph": 23,
+            "expected_slot_delta": 54,
+            "actual_slot_delta": 63
+          }
+        },
+        {
+          "window": "P18",
+          "length": 33,
+          "agreements": 0,
+          "first_mismatch": {
+            "offset": 0,
+            "a_cell": 33,
+            "b_cell": 32,
+            "a_glyph": 18,
+            "b_glyph": 27,
+            "expected_slot_delta": 71,
+            "actual_slot_delta": 27
+          }
+        }
+      ],
+      "agreements": 10
+    },
+    {
+      "setting": [
+        "tandem",
+        "SAMPO",
+        1,
+        "before"
+      ],
+      "windows": [
+        {
+          "window": "P01",
+          "length": 25,
+          "agreements": 0,
+          "first_mismatch": {
+            "offset": 0,
+            "a_cell": 52,
+            "b_cell": 64,
+            "a_glyph": 24,
+            "b_glyph": 61,
+            "expected_slot_delta": 8,
+            "actual_slot_delta": 37
+          }
+        },
+        {
+          "window": "P02",
+          "length": 25,
+          "agreements": 0,
+          "first_mismatch": {
+            "offset": 0,
+            "a_cell": 61,
+            "b_cell": 36,
+            "a_glyph": 73,
+            "b_glyph": 78,
+            "expected_slot_delta": 56,
+            "actual_slot_delta": 5
+          }
+        },
+        {
+          "window": "P03",
+          "length": 28,
+          "agreements": 1,
+          "first_mismatch": {
+            "offset": 0,
+            "a_cell": 28,
+            "b_cell": 33,
+            "a_glyph": 81,
+            "b_glyph": 57,
+            "expected_slot_delta": 73,
+            "actual_slot_delta": 59
+          }
+        },
+        {
+          "window": "P04",
+          "length": 27,
+          "agreements": 0,
+          "first_mismatch": {
+            "offset": 0,
+            "a_cell": 59,
+            "b_cell": 69,
+            "a_glyph": 1,
+            "b_glyph": 15,
+            "expected_slot_delta": 55,
+            "actual_slot_delta": 81
+          }
+        },
+        {
+          "window": "P05",
+          "length": 25,
+          "agreements": 0,
+          "first_mismatch": {
+            "offset": 0,
+            "a_cell": 31,
+            "b_cell": 71,
+            "a_glyph": 0,
+            "b_glyph": 66,
+            "expected_slot_delta": 71,
+            "actual_slot_delta": 65
+          }
+        },
+        {
+          "window": "P06",
+          "length": 28,
+          "agreements": 0,
+          "first_mismatch": {
+            "offset": 0,
+            "a_cell": 62,
+            "b_cell": 71,
+            "a_glyph": 6,
+            "b_glyph": 22,
+            "expected_slot_delta": 37,
+            "actual_slot_delta": 12
+          }
+        },
+        {
+          "window": "P07",
+          "length": 28,
+          "agreements": 0,
+          "first_mismatch": {
+            "offset": 0,
+            "a_cell": 62,
+            "b_cell": 74,
+            "a_glyph": 6,
+            "b_glyph": 43,
+            "expected_slot_delta": 81,
+            "actual_slot_delta": 33
+          }
+        },
+        {
+          "window": "P08",
+          "length": 28,
+          "agreements": 0,
+          "first_mismatch": {
+            "offset": 0,
+            "a_cell": 62,
+            "b_cell": 72,
+            "a_glyph": 6,
+            "b_glyph": 23,
+            "expected_slot_delta": 53,
+            "actual_slot_delta": 13
+          }
+        },
+        {
+          "window": "P09",
+          "length": 34,
+          "agreements": 0,
+          "first_mismatch": {
+            "offset": 0,
+            "a_cell": 67,
+            "b_cell": 70,
+            "a_glyph": 79,
+            "b_glyph": 63,
+            "expected_slot_delta": 45,
+            "actual_slot_delta": 67
+          }
+        },
+        {
+          "window": "P10",
+          "length": 26,
+          "agreements": 0,
+          "first_mismatch": {
+            "offset": 0,
+            "a_cell": 81,
+            "b_cell": 84,
+            "a_glyph": 49,
+            "b_glyph": 38,
+            "expected_slot_delta": 42,
+            "actual_slot_delta": 72
+          }
+        },
+        {
+          "window": "P11",
+          "length": 33,
+          "agreements": 2,
+          "first_mismatch": {
+            "offset": 0,
+            "a_cell": 56,
+            "b_cell": 57,
+            "a_glyph": 25,
+            "b_glyph": 26,
+            "expected_slot_delta": 14,
+            "actual_slot_delta": 1
+          }
+        },
+        {
+          "window": "P12",
+          "length": 30,
+          "agreements": 2,
+          "first_mismatch": {
+            "offset": 1,
+            "a_cell": 68,
+            "b_cell": 69,
+            "a_glyph": 57,
+            "b_glyph": 6,
+            "expected_slot_delta": 12,
+            "actual_slot_delta": 36
+          }
+        },
+        {
+          "window": "P13",
+          "length": 28,
+          "agreements": 1,
+          "first_mismatch": {
+            "offset": 0,
+            "a_cell": 70,
+            "b_cell": 71,
+            "a_glyph": 56,
+            "b_glyph": 5,
+            "expected_slot_delta": 13,
+            "actual_slot_delta": 36
+          }
+        },
+        {
+          "window": "P14",
+          "length": 28,
+          "agreements": 1,
+          "first_mismatch": {
+            "offset": 0,
+            "a_cell": 71,
+            "b_cell": 72,
+            "a_glyph": 22,
+            "b_glyph": 23,
+            "expected_slot_delta": 16,
+            "actual_slot_delta": 1
+          }
+        },
+        {
+          "window": "P15",
+          "length": 33,
+          "agreements": 0,
+          "first_mismatch": {
+            "offset": 0,
+            "a_cell": 67,
+            "b_cell": 65,
+            "a_glyph": 8,
+            "b_glyph": 34,
+            "expected_slot_delta": 57,
+            "actual_slot_delta": 22
+          }
+        },
+        {
+          "window": "P16",
+          "length": 28,
+          "agreements": 0,
+          "first_mismatch": {
+            "offset": 0,
+            "a_cell": 73,
+            "b_cell": 71,
+            "a_glyph": 19,
+            "b_glyph": 5,
+            "expected_slot_delta": 54,
+            "actual_slot_delta": 73
+          }
+        },
+        {
+          "window": "P17",
+          "length": 28,
+          "agreements": 0,
+          "first_mismatch": {
+            "offset": 0,
+            "a_cell": 74,
+            "b_cell": 72,
+            "a_glyph": 43,
+            "b_glyph": 23,
+            "expected_slot_delta": 55,
+            "actual_slot_delta": 63
+          }
+        },
+        {
+          "window": "P18",
+          "length": 33,
+          "agreements": 0,
+          "first_mismatch": {
+            "offset": 0,
+            "a_cell": 33,
+            "b_cell": 32,
+            "a_glyph": 18,
+            "b_glyph": 27,
+            "expected_slot_delta": 65,
+            "actual_slot_delta": 27
+          }
+        }
+      ],
+      "agreements": 7
+    },
+    {
+      "setting": [
+        "tandem",
+        "SAMPO",
+        -1,
+        "after"
+      ],
+      "windows": [
+        {
+          "window": "P01",
+          "length": 25,
+          "agreements": 0,
+          "first_mismatch": {
+            "offset": 0,
+            "a_cell": 52,
+            "b_cell": 64,
+            "a_glyph": 24,
+            "b_glyph": 61,
+            "expected_slot_delta": 19,
+            "actual_slot_delta": 37
+          }
+        },
+        {
+          "window": "P02",
+          "length": 25,
+          "agreements": 0,
+          "first_mismatch": {
+            "offset": 0,
+            "a_cell": 61,
+            "b_cell": 36,
+            "a_glyph": 73,
+            "b_glyph": 78,
+            "expected_slot_delta": 57,
+            "actual_slot_delta": 5
+          }
+        },
+        {
+          "window": "P03",
+          "length": 28,
+          "agreements": 0,
+          "first_mismatch": {
+            "offset": 0,
+            "a_cell": 28,
+            "b_cell": 33,
+            "a_glyph": 81,
+            "b_glyph": 57,
+            "expected_slot_delta": 12,
+            "actual_slot_delta": 59
+          }
+        },
+        {
+          "window": "P04",
+          "length": 27,
+          "agreements": 0,
+          "first_mismatch": {
+            "offset": 0,
+            "a_cell": 59,
+            "b_cell": 69,
+            "a_glyph": 1,
+            "b_glyph": 15,
+            "expected_slot_delta": 6,
+            "actual_slot_delta": 81
+          }
+        },
+        {
+          "window": "P05",
+          "length": 25,
+          "agreements": 0,
+          "first_mismatch": {
+            "offset": 0,
+            "a_cell": 31,
+            "b_cell": 71,
+            "a_glyph": 0,
+            "b_glyph": 66,
+            "expected_slot_delta": 48,
+            "actual_slot_delta": 65
+          }
+        },
+        {
+          "window": "P06",
+          "length": 28,
+          "agreements": 1,
+          "first_mismatch": {
+            "offset": 0,
+            "a_cell": 62,
+            "b_cell": 71,
+            "a_glyph": 6,
+            "b_glyph": 22,
+            "expected_slot_delta": 7,
+            "actual_slot_delta": 12
+          }
+        },
+        {
+          "window": "P07",
+          "length": 28,
+          "agreements": 0,
+          "first_mismatch": {
+            "offset": 0,
+            "a_cell": 62,
+            "b_cell": 74,
+            "a_glyph": 6,
+            "b_glyph": 43,
+            "expected_slot_delta": 13,
+            "actual_slot_delta": 33
+          }
+        },
+        {
+          "window": "P08",
+          "length": 28,
+          "agreements": 0,
+          "first_mismatch": {
+            "offset": 0,
+            "a_cell": 62,
+            "b_cell": 72,
+            "a_glyph": 6,
+            "b_glyph": 23,
+            "expected_slot_delta": 10,
+            "actual_slot_delta": 13
+          }
+        },
+        {
+          "window": "P09",
+          "length": 34,
+          "agreements": 1,
+          "first_mismatch": {
+            "offset": 0,
+            "a_cell": 67,
+            "b_cell": 70,
+            "a_glyph": 79,
+            "b_glyph": 63,
+            "expected_slot_delta": 1,
+            "actual_slot_delta": 67
+          }
+        },
+        {
+          "window": "P10",
+          "length": 26,
+          "agreements": 1,
+          "first_mismatch": {
+            "offset": 0,
+            "a_cell": 81,
+            "b_cell": 84,
+            "a_glyph": 49,
+            "b_glyph": 38,
+            "expected_slot_delta": 5,
+            "actual_slot_delta": 72
+          }
+        },
+        {
+          "window": "P11",
+          "length": 33,
+          "agreements": 0,
+          "first_mismatch": {
+            "offset": 0,
+            "a_cell": 56,
+            "b_cell": 57,
+            "a_glyph": 25,
+            "b_glyph": 26,
+            "expected_slot_delta": 2,
+            "actual_slot_delta": 1
+          }
+        },
+        {
+          "window": "P12",
+          "length": 30,
+          "agreements": 0,
+          "first_mismatch": {
+            "offset": 0,
+            "a_cell": 67,
+            "b_cell": 68,
+            "a_glyph": 79,
+            "b_glyph": 9,
+            "expected_slot_delta": 81,
+            "actual_slot_delta": 17
+          }
+        },
+        {
+          "window": "P13",
+          "length": 28,
+          "agreements": 0,
+          "first_mismatch": {
+            "offset": 0,
+            "a_cell": 70,
+            "b_cell": 71,
+            "a_glyph": 56,
+            "b_glyph": 5,
+            "expected_slot_delta": 2,
+            "actual_slot_delta": 36
+          }
+        },
+        {
+          "window": "P14",
+          "length": 28,
+          "agreements": 0,
+          "first_mismatch": {
+            "offset": 0,
+            "a_cell": 71,
+            "b_cell": 72,
+            "a_glyph": 22,
+            "b_glyph": 23,
+            "expected_slot_delta": 3,
+            "actual_slot_delta": 1
+          }
+        },
+        {
+          "window": "P15",
+          "length": 33,
+          "agreements": 1,
+          "first_mismatch": {
+            "offset": 0,
+            "a_cell": 67,
+            "b_cell": 65,
+            "a_glyph": 8,
+            "b_glyph": 34,
+            "expected_slot_delta": 0,
+            "actual_slot_delta": 22
+          }
+        },
+        {
+          "window": "P16",
+          "length": 28,
+          "agreements": 1,
+          "first_mismatch": {
+            "offset": 0,
+            "a_cell": 73,
+            "b_cell": 71,
+            "a_glyph": 19,
+            "b_glyph": 5,
+            "expected_slot_delta": 76,
+            "actual_slot_delta": 73
+          }
+        },
+        {
+          "window": "P17",
+          "length": 28,
+          "agreements": 1,
+          "first_mismatch": {
+            "offset": 0,
+            "a_cell": 74,
+            "b_cell": 72,
+            "a_glyph": 43,
+            "b_glyph": 23,
+            "expected_slot_delta": 80,
+            "actual_slot_delta": 63
+          }
+        },
+        {
+          "window": "P18",
+          "length": 33,
+          "agreements": 0,
+          "first_mismatch": {
+            "offset": 0,
+            "a_cell": 33,
+            "b_cell": 32,
+            "a_glyph": 18,
+            "b_glyph": 27,
+            "expected_slot_delta": 81,
+            "actual_slot_delta": 27
+          }
+        }
+      ],
+      "agreements": 6
+    },
+    {
+      "setting": [
+        "tandem",
+        "SAMPO",
+        -1,
+        "before"
+      ],
+      "windows": [
+        {
+          "window": "P01",
+          "length": 25,
+          "agreements": 1,
+          "first_mismatch": {
+            "offset": 0,
+            "a_cell": 52,
+            "b_cell": 64,
+            "a_glyph": 24,
+            "b_glyph": 61,
+            "expected_slot_delta": 18,
+            "actual_slot_delta": 37
+          }
+        },
+        {
+          "window": "P02",
+          "length": 25,
+          "agreements": 1,
+          "first_mismatch": {
+            "offset": 0,
+            "a_cell": 61,
+            "b_cell": 36,
+            "a_glyph": 73,
+            "b_glyph": 78,
+            "expected_slot_delta": 52,
+            "actual_slot_delta": 5
+          }
+        },
+        {
+          "window": "P03",
+          "length": 28,
+          "agreements": 0,
+          "first_mismatch": {
+            "offset": 0,
+            "a_cell": 28,
+            "b_cell": 33,
+            "a_glyph": 81,
+            "b_glyph": 57,
+            "expected_slot_delta": 9,
+            "actual_slot_delta": 59
+          }
+        },
+        {
+          "window": "P04",
+          "length": 27,
+          "agreements": 0,
+          "first_mismatch": {
+            "offset": 0,
+            "a_cell": 59,
+            "b_cell": 69,
+            "a_glyph": 1,
+            "b_glyph": 15,
+            "expected_slot_delta": 6,
+            "actual_slot_delta": 81
+          }
+        },
+        {
+          "window": "P05",
+          "length": 25,
+          "agreements": 0,
+          "first_mismatch": {
+            "offset": 0,
+            "a_cell": 31,
+            "b_cell": 71,
+            "a_glyph": 0,
+            "b_glyph": 66,
+            "expected_slot_delta": 47,
+            "actual_slot_delta": 65
+          }
+        },
+        {
+          "window": "P06",
+          "length": 28,
+          "agreements": 0,
+          "first_mismatch": {
+            "offset": 0,
+            "a_cell": 62,
+            "b_cell": 71,
+            "a_glyph": 6,
+            "b_glyph": 22,
+            "expected_slot_delta": 6,
+            "actual_slot_delta": 12
+          }
+        },
+        {
+          "window": "P07",
+          "length": 28,
+          "agreements": 0,
+          "first_mismatch": {
+            "offset": 0,
+            "a_cell": 62,
+            "b_cell": 74,
+            "a_glyph": 6,
+            "b_glyph": 43,
+            "expected_slot_delta": 12,
+            "actual_slot_delta": 33
+          }
+        },
+        {
+          "window": "P08",
+          "length": 28,
+          "agreements": 0,
+          "first_mismatch": {
+            "offset": 0,
+            "a_cell": 62,
+            "b_cell": 72,
+            "a_glyph": 6,
+            "b_glyph": 23,
+            "expected_slot_delta": 10,
+            "actual_slot_delta": 13
+          }
+        },
+        {
+          "window": "P09",
+          "length": 34,
+          "agreements": 0,
+          "first_mismatch": {
+            "offset": 0,
+            "a_cell": 67,
+            "b_cell": 70,
+            "a_glyph": 79,
+            "b_glyph": 63,
+            "expected_slot_delta": 5,
+            "actual_slot_delta": 67
+          }
+        },
+        {
+          "window": "P10",
+          "length": 26,
+          "agreements": 0,
+          "first_mismatch": {
+            "offset": 0,
+            "a_cell": 81,
+            "b_cell": 84,
+            "a_glyph": 49,
+            "b_glyph": 38,
+            "expected_slot_delta": 2,
+            "actual_slot_delta": 72
+          }
+        },
+        {
+          "window": "P11",
+          "length": 33,
+          "agreements": 0,
+          "first_mismatch": {
+            "offset": 0,
+            "a_cell": 56,
+            "b_cell": 57,
+            "a_glyph": 25,
+            "b_glyph": 26,
+            "expected_slot_delta": 2,
+            "actual_slot_delta": 1
+          }
+        },
+        {
+          "window": "P12",
+          "length": 30,
+          "agreements": 0,
+          "first_mismatch": {
+            "offset": 0,
+            "a_cell": 67,
+            "b_cell": 68,
+            "a_glyph": 79,
+            "b_glyph": 9,
+            "expected_slot_delta": 3,
+            "actual_slot_delta": 17
+          }
+        },
+        {
+          "window": "P13",
+          "length": 28,
+          "agreements": 0,
+          "first_mismatch": {
+            "offset": 0,
+            "a_cell": 70,
+            "b_cell": 71,
+            "a_glyph": 56,
+            "b_glyph": 5,
+            "expected_slot_delta": 3,
+            "actual_slot_delta": 36
+          }
+        },
+        {
+          "window": "P14",
+          "length": 28,
+          "agreements": 0,
+          "first_mismatch": {
+            "offset": 0,
+            "a_cell": 71,
+            "b_cell": 72,
+            "a_glyph": 22,
+            "b_glyph": 23,
+            "expected_slot_delta": 4,
+            "actual_slot_delta": 1
+          }
+        },
+        {
+          "window": "P15",
+          "length": 33,
+          "agreements": 0,
+          "first_mismatch": {
+            "offset": 0,
+            "a_cell": 67,
+            "b_cell": 65,
+            "a_glyph": 8,
+            "b_glyph": 34,
+            "expected_slot_delta": 2,
+            "actual_slot_delta": 22
+          }
+        },
+        {
+          "window": "P16",
+          "length": 28,
+          "agreements": 0,
+          "first_mismatch": {
+            "offset": 0,
+            "a_cell": 73,
+            "b_cell": 71,
+            "a_glyph": 19,
+            "b_glyph": 5,
+            "expected_slot_delta": 80,
+            "actual_slot_delta": 73
+          }
+        },
+        {
+          "window": "P17",
+          "length": 28,
+          "agreements": 0,
+          "first_mismatch": {
+            "offset": 0,
+            "a_cell": 74,
+            "b_cell": 72,
+            "a_glyph": 43,
+            "b_glyph": 23,
+            "expected_slot_delta": 81,
+            "actual_slot_delta": 63
+          }
+        },
+        {
+          "window": "P18",
+          "length": 33,
+          "agreements": 0,
+          "first_mismatch": {
+            "offset": 0,
+            "a_cell": 33,
+            "b_cell": 32,
+            "a_glyph": 18,
+            "b_glyph": 27,
+            "expected_slot_delta": 0,
+            "actual_slot_delta": 27
+          }
+        }
+      ],
+      "agreements": 2
+    },
+    {
+      "setting": [
+        "tandem",
+        "KOLMISILMÄ",
+        1,
+        "after"
+      ],
+      "windows": [
+        {
+          "window": "P01",
+          "length": 25,
+          "agreements": 0,
+          "first_mismatch": {
+            "offset": 0,
+            "a_cell": 52,
+            "b_cell": 64,
+            "a_glyph": 24,
+            "b_glyph": 61,
+            "expected_slot_delta": 7,
+            "actual_slot_delta": 36
+          }
+        },
+        {
+          "window": "P02",
+          "length": 25,
+          "agreements": 0,
+          "first_mismatch": {
+            "offset": 0,
+            "a_cell": 61,
+            "b_cell": 36,
+            "a_glyph": 73,
+            "b_glyph": 78,
+            "expected_slot_delta": 57,
+            "actual_slot_delta": 5
+          }
+        },
+        {
+          "window": "P03",
+          "length": 28,
+          "agreements": 2,
+          "first_mismatch": {
+            "offset": 0,
+            "a_cell": 28,
+            "b_cell": 33,
+            "a_glyph": 81,
+            "b_glyph": 57,
+            "expected_slot_delta": 70,
+            "actual_slot_delta": 59
+          }
+        },
+        {
+          "window": "P04",
+          "length": 27,
+          "agreements": 1,
+          "first_mismatch": {
+            "offset": 0,
+            "a_cell": 59,
+            "b_cell": 69,
+            "a_glyph": 1,
+            "b_glyph": 15,
+            "expected_slot_delta": 55,
+            "actual_slot_delta": 9
+          }
+        },
+        {
+          "window": "P05",
+          "length": 25,
+          "agreements": 0,
+          "first_mismatch": {
+            "offset": 0,
+            "a_cell": 31,
+            "b_cell": 71,
+            "a_glyph": 0,
+            "b_glyph": 66,
+            "expected_slot_delta": 74,
+            "actual_slot_delta": 59
+          }
+        },
+        {
+          "window": "P06",
+          "length": 28,
+          "agreements": 0,
+          "first_mismatch": {
+            "offset": 0,
+            "a_cell": 62,
+            "b_cell": 71,
+            "a_glyph": 6,
+            "b_glyph": 22,
+            "expected_slot_delta": 40,
+            "actual_slot_delta": 10
+          }
+        },
+        {
+          "window": "P07",
+          "length": 28,
+          "agreements": 1,
+          "first_mismatch": {
+            "offset": 0,
+            "a_cell": 62,
+            "b_cell": 74,
+            "a_glyph": 6,
+            "b_glyph": 43,
+            "expected_slot_delta": 82,
+            "actual_slot_delta": 30
+          }
+        },
+        {
+          "window": "P08",
+          "length": 28,
+          "agreements": 0,
+          "first_mismatch": {
+            "offset": 0,
+            "a_cell": 62,
+            "b_cell": 72,
+            "a_glyph": 6,
+            "b_glyph": 23,
+            "expected_slot_delta": 53,
+            "actual_slot_delta": 11
+          }
+        },
+        {
+          "window": "P09",
+          "length": 34,
+          "agreements": 0,
+          "first_mismatch": {
+            "offset": 0,
+            "a_cell": 67,
+            "b_cell": 70,
+            "a_glyph": 79,
+            "b_glyph": 63,
+            "expected_slot_delta": 45,
+            "actual_slot_delta": 67
+          }
+        },
+        {
+          "window": "P10",
+          "length": 26,
+          "agreements": 1,
+          "first_mismatch": {
+            "offset": 0,
+            "a_cell": 81,
+            "b_cell": 84,
+            "a_glyph": 49,
+            "b_glyph": 38,
+            "expected_slot_delta": 41,
+            "actual_slot_delta": 72
+          }
+        },
+        {
+          "window": "P11",
+          "length": 33,
+          "agreements": 0,
+          "first_mismatch": {
+            "offset": 0,
+            "a_cell": 56,
+            "b_cell": 57,
+            "a_glyph": 25,
+            "b_glyph": 26,
+            "expected_slot_delta": 16,
+            "actual_slot_delta": 1
+          }
+        },
+        {
+          "window": "P12",
+          "length": 30,
+          "agreements": 0,
+          "first_mismatch": {
+            "offset": 0,
+            "a_cell": 67,
+            "b_cell": 68,
+            "a_glyph": 79,
+            "b_glyph": 9,
+            "expected_slot_delta": 16,
+            "actual_slot_delta": 19
+          }
+        },
+        {
+          "window": "P13",
+          "length": 28,
+          "agreements": 0,
+          "first_mismatch": {
+            "offset": 0,
+            "a_cell": 70,
+            "b_cell": 71,
+            "a_glyph": 56,
+            "b_glyph": 5,
+            "expected_slot_delta": 16,
+            "actual_slot_delta": 39
+          }
+        },
+        {
+          "window": "P14",
+          "length": 28,
+          "agreements": 0,
+          "first_mismatch": {
+            "offset": 0,
+            "a_cell": 71,
+            "b_cell": 72,
+            "a_glyph": 22,
+            "b_glyph": 23,
+            "expected_slot_delta": 13,
+            "actual_slot_delta": 1
+          }
+        },
+        {
+          "window": "P15",
+          "length": 33,
+          "agreements": 0,
+          "first_mismatch": {
+            "offset": 0,
+            "a_cell": 67,
+            "b_cell": 65,
+            "a_glyph": 8,
+            "b_glyph": 34,
+            "expected_slot_delta": 61,
+            "actual_slot_delta": 30
+          }
+        },
+        {
+          "window": "P16",
+          "length": 28,
+          "agreements": 0,
+          "first_mismatch": {
+            "offset": 0,
+            "a_cell": 73,
+            "b_cell": 71,
+            "a_glyph": 19,
+            "b_glyph": 5,
+            "expected_slot_delta": 54,
+            "actual_slot_delta": 75
+          }
+        },
+        {
+          "window": "P17",
+          "length": 28,
+          "agreements": 0,
+          "first_mismatch": {
+            "offset": 0,
+            "a_cell": 74,
+            "b_cell": 72,
+            "a_glyph": 43,
+            "b_glyph": 23,
+            "expected_slot_delta": 54,
+            "actual_slot_delta": 64
+          }
+        },
+        {
+          "window": "P18",
+          "length": 33,
+          "agreements": 0,
+          "first_mismatch": {
+            "offset": 0,
+            "a_cell": 33,
+            "b_cell": 32,
+            "a_glyph": 18,
+            "b_glyph": 27,
+            "expected_slot_delta": 71,
+            "actual_slot_delta": 1
+          }
+        }
+      ],
+      "agreements": 5
+    },
+    {
+      "setting": [
+        "tandem",
+        "KOLMISILMÄ",
+        1,
+        "before"
+      ],
+      "windows": [
+        {
+          "window": "P01",
+          "length": 25,
+          "agreements": 0,
+          "first_mismatch": {
+            "offset": 0,
+            "a_cell": 52,
+            "b_cell": 64,
+            "a_glyph": 24,
+            "b_glyph": 61,
+            "expected_slot_delta": 8,
+            "actual_slot_delta": 36
+          }
+        },
+        {
+          "window": "P02",
+          "length": 25,
+          "agreements": 0,
+          "first_mismatch": {
+            "offset": 0,
+            "a_cell": 61,
+            "b_cell": 36,
+            "a_glyph": 73,
+            "b_glyph": 78,
+            "expected_slot_delta": 56,
+            "actual_slot_delta": 5
+          }
+        },
+        {
+          "window": "P03",
+          "length": 28,
+          "agreements": 1,
+          "first_mismatch": {
+            "offset": 0,
+            "a_cell": 28,
+            "b_cell": 33,
+            "a_glyph": 81,
+            "b_glyph": 57,
+            "expected_slot_delta": 73,
+            "actual_slot_delta": 59
+          }
+        },
+        {
+          "window": "P04",
+          "length": 27,
+          "agreements": 1,
+          "first_mismatch": {
+            "offset": 0,
+            "a_cell": 59,
+            "b_cell": 69,
+            "a_glyph": 1,
+            "b_glyph": 15,
+            "expected_slot_delta": 55,
+            "actual_slot_delta": 9
+          }
+        },
+        {
+          "window": "P05",
+          "length": 25,
+          "agreements": 0,
+          "first_mismatch": {
+            "offset": 0,
+            "a_cell": 31,
+            "b_cell": 71,
+            "a_glyph": 0,
+            "b_glyph": 66,
+            "expected_slot_delta": 71,
+            "actual_slot_delta": 59
+          }
+        },
+        {
+          "window": "P06",
+          "length": 28,
+          "agreements": 0,
+          "first_mismatch": {
+            "offset": 0,
+            "a_cell": 62,
+            "b_cell": 71,
+            "a_glyph": 6,
+            "b_glyph": 22,
+            "expected_slot_delta": 37,
+            "actual_slot_delta": 10
+          }
+        },
+        {
+          "window": "P07",
+          "length": 28,
+          "agreements": 0,
+          "first_mismatch": {
+            "offset": 0,
+            "a_cell": 62,
+            "b_cell": 74,
+            "a_glyph": 6,
+            "b_glyph": 43,
+            "expected_slot_delta": 81,
+            "actual_slot_delta": 30
+          }
+        },
+        {
+          "window": "P08",
+          "length": 28,
+          "agreements": 0,
+          "first_mismatch": {
+            "offset": 0,
+            "a_cell": 62,
+            "b_cell": 72,
+            "a_glyph": 6,
+            "b_glyph": 23,
+            "expected_slot_delta": 53,
+            "actual_slot_delta": 11
+          }
+        },
+        {
+          "window": "P09",
+          "length": 34,
+          "agreements": 0,
+          "first_mismatch": {
+            "offset": 0,
+            "a_cell": 67,
+            "b_cell": 70,
+            "a_glyph": 79,
+            "b_glyph": 63,
+            "expected_slot_delta": 45,
+            "actual_slot_delta": 67
+          }
+        },
+        {
+          "window": "P10",
+          "length": 26,
+          "agreements": 0,
+          "first_mismatch": {
+            "offset": 0,
+            "a_cell": 81,
+            "b_cell": 84,
+            "a_glyph": 49,
+            "b_glyph": 38,
+            "expected_slot_delta": 42,
+            "actual_slot_delta": 72
+          }
+        },
+        {
+          "window": "P11",
+          "length": 33,
+          "agreements": 1,
+          "first_mismatch": {
+            "offset": 0,
+            "a_cell": 56,
+            "b_cell": 57,
+            "a_glyph": 25,
+            "b_glyph": 26,
+            "expected_slot_delta": 14,
+            "actual_slot_delta": 1
+          }
+        },
+        {
+          "window": "P12",
+          "length": 30,
+          "agreements": 1,
+          "first_mismatch": {
+            "offset": 0,
+            "a_cell": 67,
+            "b_cell": 68,
+            "a_glyph": 79,
+            "b_glyph": 9,
+            "expected_slot_delta": 17,
+            "actual_slot_delta": 19
+          }
+        },
+        {
+          "window": "P13",
+          "length": 28,
+          "agreements": 1,
+          "first_mismatch": {
+            "offset": 0,
+            "a_cell": 70,
+            "b_cell": 71,
+            "a_glyph": 56,
+            "b_glyph": 5,
+            "expected_slot_delta": 13,
+            "actual_slot_delta": 39
+          }
+        },
+        {
+          "window": "P14",
+          "length": 28,
+          "agreements": 1,
+          "first_mismatch": {
+            "offset": 0,
+            "a_cell": 71,
+            "b_cell": 72,
+            "a_glyph": 22,
+            "b_glyph": 23,
+            "expected_slot_delta": 16,
+            "actual_slot_delta": 1
+          }
+        },
+        {
+          "window": "P15",
+          "length": 33,
+          "agreements": 0,
+          "first_mismatch": {
+            "offset": 0,
+            "a_cell": 67,
+            "b_cell": 65,
+            "a_glyph": 8,
+            "b_glyph": 34,
+            "expected_slot_delta": 57,
+            "actual_slot_delta": 30
+          }
+        },
+        {
+          "window": "P16",
+          "length": 28,
+          "agreements": 0,
+          "first_mismatch": {
+            "offset": 0,
+            "a_cell": 73,
+            "b_cell": 71,
+            "a_glyph": 19,
+            "b_glyph": 5,
+            "expected_slot_delta": 54,
+            "actual_slot_delta": 75
+          }
+        },
+        {
+          "window": "P17",
+          "length": 28,
+          "agreements": 0,
+          "first_mismatch": {
+            "offset": 0,
+            "a_cell": 74,
+            "b_cell": 72,
+            "a_glyph": 43,
+            "b_glyph": 23,
+            "expected_slot_delta": 55,
+            "actual_slot_delta": 64
+          }
+        },
+        {
+          "window": "P18",
+          "length": 33,
+          "agreements": 0,
+          "first_mismatch": {
+            "offset": 0,
+            "a_cell": 33,
+            "b_cell": 32,
+            "a_glyph": 18,
+            "b_glyph": 27,
+            "expected_slot_delta": 65,
+            "actual_slot_delta": 1
+          }
+        }
+      ],
+      "agreements": 6
+    },
+    {
+      "setting": [
+        "tandem",
+        "KOLMISILMÄ",
+        -1,
+        "after"
+      ],
+      "windows": [
+        {
+          "window": "P01",
+          "length": 25,
+          "agreements": 1,
+          "first_mismatch": {
+            "offset": 0,
+            "a_cell": 52,
+            "b_cell": 64,
+            "a_glyph": 24,
+            "b_glyph": 61,
+            "expected_slot_delta": 19,
+            "actual_slot_delta": 36
+          }
+        },
+        {
+          "window": "P02",
+          "length": 25,
+          "agreements": 0,
+          "first_mismatch": {
+            "offset": 0,
+            "a_cell": 61,
+            "b_cell": 36,
+            "a_glyph": 73,
+            "b_glyph": 78,
+            "expected_slot_delta": 57,
+            "actual_slot_delta": 5
+          }
+        },
+        {
+          "window": "P03",
+          "length": 28,
+          "agreements": 0,
+          "first_mismatch": {
+            "offset": 0,
+            "a_cell": 28,
+            "b_cell": 33,
+            "a_glyph": 81,
+            "b_glyph": 57,
+            "expected_slot_delta": 12,
+            "actual_slot_delta": 59
+          }
+        },
+        {
+          "window": "P04",
+          "length": 27,
+          "agreements": 0,
+          "first_mismatch": {
+            "offset": 0,
+            "a_cell": 59,
+            "b_cell": 69,
+            "a_glyph": 1,
+            "b_glyph": 15,
+            "expected_slot_delta": 6,
+            "actual_slot_delta": 9
+          }
+        },
+        {
+          "window": "P05",
+          "length": 25,
+          "agreements": 0,
+          "first_mismatch": {
+            "offset": 0,
+            "a_cell": 31,
+            "b_cell": 71,
+            "a_glyph": 0,
+            "b_glyph": 66,
+            "expected_slot_delta": 48,
+            "actual_slot_delta": 59
+          }
+        },
+        {
+          "window": "P06",
+          "length": 28,
+          "agreements": 1,
+          "first_mismatch": {
+            "offset": 0,
+            "a_cell": 62,
+            "b_cell": 71,
+            "a_glyph": 6,
+            "b_glyph": 22,
+            "expected_slot_delta": 7,
+            "actual_slot_delta": 10
+          }
+        },
+        {
+          "window": "P07",
+          "length": 28,
+          "agreements": 0,
+          "first_mismatch": {
+            "offset": 0,
+            "a_cell": 62,
+            "b_cell": 74,
+            "a_glyph": 6,
+            "b_glyph": 43,
+            "expected_slot_delta": 13,
+            "actual_slot_delta": 30
+          }
+        },
+        {
+          "window": "P08",
+          "length": 28,
+          "agreements": 0,
+          "first_mismatch": {
+            "offset": 0,
+            "a_cell": 62,
+            "b_cell": 72,
+            "a_glyph": 6,
+            "b_glyph": 23,
+            "expected_slot_delta": 10,
+            "actual_slot_delta": 11
+          }
+        },
+        {
+          "window": "P09",
+          "length": 34,
+          "agreements": 1,
+          "first_mismatch": {
+            "offset": 0,
+            "a_cell": 67,
+            "b_cell": 70,
+            "a_glyph": 79,
+            "b_glyph": 63,
+            "expected_slot_delta": 1,
+            "actual_slot_delta": 67
+          }
+        },
+        {
+          "window": "P10",
+          "length": 26,
+          "agreements": 1,
+          "first_mismatch": {
+            "offset": 0,
+            "a_cell": 81,
+            "b_cell": 84,
+            "a_glyph": 49,
+            "b_glyph": 38,
+            "expected_slot_delta": 5,
+            "actual_slot_delta": 72
+          }
+        },
+        {
+          "window": "P11",
+          "length": 33,
+          "agreements": 0,
+          "first_mismatch": {
+            "offset": 0,
+            "a_cell": 56,
+            "b_cell": 57,
+            "a_glyph": 25,
+            "b_glyph": 26,
+            "expected_slot_delta": 2,
+            "actual_slot_delta": 1
+          }
+        },
+        {
+          "window": "P12",
+          "length": 30,
+          "agreements": 0,
+          "first_mismatch": {
+            "offset": 0,
+            "a_cell": 67,
+            "b_cell": 68,
+            "a_glyph": 79,
+            "b_glyph": 9,
+            "expected_slot_delta": 81,
+            "actual_slot_delta": 19
+          }
+        },
+        {
+          "window": "P13",
+          "length": 28,
+          "agreements": 0,
+          "first_mismatch": {
+            "offset": 0,
+            "a_cell": 70,
+            "b_cell": 71,
+            "a_glyph": 56,
+            "b_glyph": 5,
+            "expected_slot_delta": 2,
+            "actual_slot_delta": 39
+          }
+        },
+        {
+          "window": "P14",
+          "length": 28,
+          "agreements": 0,
+          "first_mismatch": {
+            "offset": 0,
+            "a_cell": 71,
+            "b_cell": 72,
+            "a_glyph": 22,
+            "b_glyph": 23,
+            "expected_slot_delta": 3,
+            "actual_slot_delta": 1
+          }
+        },
+        {
+          "window": "P15",
+          "length": 33,
+          "agreements": 1,
+          "first_mismatch": {
+            "offset": 0,
+            "a_cell": 67,
+            "b_cell": 65,
+            "a_glyph": 8,
+            "b_glyph": 34,
+            "expected_slot_delta": 0,
+            "actual_slot_delta": 30
+          }
+        },
+        {
+          "window": "P16",
+          "length": 28,
+          "agreements": 1,
+          "first_mismatch": {
+            "offset": 0,
+            "a_cell": 73,
+            "b_cell": 71,
+            "a_glyph": 19,
+            "b_glyph": 5,
+            "expected_slot_delta": 76,
+            "actual_slot_delta": 75
+          }
+        },
+        {
+          "window": "P17",
+          "length": 28,
+          "agreements": 1,
+          "first_mismatch": {
+            "offset": 0,
+            "a_cell": 74,
+            "b_cell": 72,
+            "a_glyph": 43,
+            "b_glyph": 23,
+            "expected_slot_delta": 80,
+            "actual_slot_delta": 64
+          }
+        },
+        {
+          "window": "P18",
+          "length": 33,
+          "agreements": 0,
+          "first_mismatch": {
+            "offset": 0,
+            "a_cell": 33,
+            "b_cell": 32,
+            "a_glyph": 18,
+            "b_glyph": 27,
+            "expected_slot_delta": 81,
+            "actual_slot_delta": 1
+          }
+        }
+      ],
+      "agreements": 7
+    },
+    {
+      "setting": [
+        "tandem",
+        "KOLMISILMÄ",
+        -1,
+        "before"
+      ],
+      "windows": [
+        {
+          "window": "P01",
+          "length": 25,
+          "agreements": 0,
+          "first_mismatch": {
+            "offset": 0,
+            "a_cell": 52,
+            "b_cell": 64,
+            "a_glyph": 24,
+            "b_glyph": 61,
+            "expected_slot_delta": 18,
+            "actual_slot_delta": 36
+          }
+        },
+        {
+          "window": "P02",
+          "length": 25,
+          "agreements": 1,
+          "first_mismatch": {
+            "offset": 0,
+            "a_cell": 61,
+            "b_cell": 36,
+            "a_glyph": 73,
+            "b_glyph": 78,
+            "expected_slot_delta": 52,
+            "actual_slot_delta": 5
+          }
+        },
+        {
+          "window": "P03",
+          "length": 28,
+          "agreements": 0,
+          "first_mismatch": {
+            "offset": 0,
+            "a_cell": 28,
+            "b_cell": 33,
+            "a_glyph": 81,
+            "b_glyph": 57,
+            "expected_slot_delta": 9,
+            "actual_slot_delta": 59
+          }
+        },
+        {
+          "window": "P04",
+          "length": 27,
+          "agreements": 0,
+          "first_mismatch": {
+            "offset": 0,
+            "a_cell": 59,
+            "b_cell": 69,
+            "a_glyph": 1,
+            "b_glyph": 15,
+            "expected_slot_delta": 6,
+            "actual_slot_delta": 9
+          }
+        },
+        {
+          "window": "P05",
+          "length": 25,
+          "agreements": 0,
+          "first_mismatch": {
+            "offset": 0,
+            "a_cell": 31,
+            "b_cell": 71,
+            "a_glyph": 0,
+            "b_glyph": 66,
+            "expected_slot_delta": 47,
+            "actual_slot_delta": 59
+          }
+        },
+        {
+          "window": "P06",
+          "length": 28,
+          "agreements": 0,
+          "first_mismatch": {
+            "offset": 0,
+            "a_cell": 62,
+            "b_cell": 71,
+            "a_glyph": 6,
+            "b_glyph": 22,
+            "expected_slot_delta": 6,
+            "actual_slot_delta": 10
+          }
+        },
+        {
+          "window": "P07",
+          "length": 28,
+          "agreements": 0,
+          "first_mismatch": {
+            "offset": 0,
+            "a_cell": 62,
+            "b_cell": 74,
+            "a_glyph": 6,
+            "b_glyph": 43,
+            "expected_slot_delta": 12,
+            "actual_slot_delta": 30
+          }
+        },
+        {
+          "window": "P08",
+          "length": 28,
+          "agreements": 0,
+          "first_mismatch": {
+            "offset": 0,
+            "a_cell": 62,
+            "b_cell": 72,
+            "a_glyph": 6,
+            "b_glyph": 23,
+            "expected_slot_delta": 10,
+            "actual_slot_delta": 11
+          }
+        },
+        {
+          "window": "P09",
+          "length": 34,
+          "agreements": 1,
+          "first_mismatch": {
+            "offset": 0,
+            "a_cell": 67,
+            "b_cell": 70,
+            "a_glyph": 79,
+            "b_glyph": 63,
+            "expected_slot_delta": 5,
+            "actual_slot_delta": 67
+          }
+        },
+        {
+          "window": "P10",
+          "length": 26,
+          "agreements": 1,
+          "first_mismatch": {
+            "offset": 0,
+            "a_cell": 81,
+            "b_cell": 84,
+            "a_glyph": 49,
+            "b_glyph": 38,
+            "expected_slot_delta": 2,
+            "actual_slot_delta": 72
+          }
+        },
+        {
+          "window": "P11",
+          "length": 33,
+          "agreements": 0,
+          "first_mismatch": {
+            "offset": 0,
+            "a_cell": 56,
+            "b_cell": 57,
+            "a_glyph": 25,
+            "b_glyph": 26,
+            "expected_slot_delta": 2,
+            "actual_slot_delta": 1
+          }
+        },
+        {
+          "window": "P12",
+          "length": 30,
+          "agreements": 0,
+          "first_mismatch": {
+            "offset": 0,
+            "a_cell": 67,
+            "b_cell": 68,
+            "a_glyph": 79,
+            "b_glyph": 9,
+            "expected_slot_delta": 3,
+            "actual_slot_delta": 19
+          }
+        },
+        {
+          "window": "P13",
+          "length": 28,
+          "agreements": 0,
+          "first_mismatch": {
+            "offset": 0,
+            "a_cell": 70,
+            "b_cell": 71,
+            "a_glyph": 56,
+            "b_glyph": 5,
+            "expected_slot_delta": 3,
+            "actual_slot_delta": 39
+          }
+        },
+        {
+          "window": "P14",
+          "length": 28,
+          "agreements": 0,
+          "first_mismatch": {
+            "offset": 0,
+            "a_cell": 71,
+            "b_cell": 72,
+            "a_glyph": 22,
+            "b_glyph": 23,
+            "expected_slot_delta": 4,
+            "actual_slot_delta": 1
+          }
+        },
+        {
+          "window": "P15",
+          "length": 33,
+          "agreements": 0,
+          "first_mismatch": {
+            "offset": 0,
+            "a_cell": 67,
+            "b_cell": 65,
+            "a_glyph": 8,
+            "b_glyph": 34,
+            "expected_slot_delta": 2,
+            "actual_slot_delta": 30
+          }
+        },
+        {
+          "window": "P16",
+          "length": 28,
+          "agreements": 0,
+          "first_mismatch": {
+            "offset": 0,
+            "a_cell": 73,
+            "b_cell": 71,
+            "a_glyph": 19,
+            "b_glyph": 5,
+            "expected_slot_delta": 80,
+            "actual_slot_delta": 75
+          }
+        },
+        {
+          "window": "P17",
+          "length": 28,
+          "agreements": 0,
+          "first_mismatch": {
+            "offset": 0,
+            "a_cell": 74,
+            "b_cell": 72,
+            "a_glyph": 43,
+            "b_glyph": 23,
+            "expected_slot_delta": 81,
+            "actual_slot_delta": 64
+          }
+        },
+        {
+          "window": "P18",
+          "length": 33,
+          "agreements": 0,
+          "first_mismatch": {
+            "offset": 0,
+            "a_cell": 33,
+            "b_cell": 32,
+            "a_glyph": 18,
+            "b_glyph": 27,
+            "expected_slot_delta": 0,
+            "actual_slot_delta": 1
+          }
+        }
+      ],
+      "agreements": 3
+    }
+  ],
+  "groups": {
+    "all": {
+      "surviving_common_origins_at_bound": [
+        0,
+        0,
+        0
+      ],
+      "min_disqualified_windows_by_bound": [
+        16,
+        15,
+        12
+      ]
+    },
+    "early": {
+      "surviving_common_origins_at_bound": [
+        0,
+        0,
+        0
+      ],
+      "min_disqualified_windows_by_bound": [
+        5,
+        5,
+        4
+      ]
+    },
+    "late": {
+      "surviving_common_origins_at_bound": [
+        0,
+        0,
+        0
+      ],
+      "min_disqualified_windows_by_bound": [
+        11,
+        10,
+        7
+      ]
+    }
+  },
+  "windows": {
+    "P01": [
+      0,
+      0,
+      6,
+      776
+    ],
+    "P02": [
+      0,
+      0,
+      5,
+      777
+    ],
+    "P03": [
+      0,
+      0,
+      0,
+      782
+    ],
+    "P04": [
+      0,
+      0,
+      1,
+      781
+    ],
+    "P05": [
+      0,
+      0,
+      0,
+      782
+    ],
+    "P06": [
+      1,
+      13,
+      127,
+      641
+    ],
+    "P07": [
+      0,
+      1,
+      73,
+      708
+    ],
+    "P08": [
+      0,
+      7,
+      118,
+      657
+    ],
+    "P09": [
+      0,
+      0,
+      1,
+      781
+    ],
+    "P10": [
+      0,
+      10,
+      91,
+      681
+    ],
+    "P11": [
+      0,
+      15,
+      95,
+      672
+    ],
+    "P12": [
+      0,
+      0,
+      8,
+      774
+    ],
+    "P13": [
+      1,
+      13,
+      121,
+      647
+    ],
+    "P14": [
+      1,
+      13,
+      121,
+      647
+    ],
+    "P15": [
+      0,
+      0,
+      4,
+      778
+    ],
+    "P16": [
+      1,
+      7,
+      93,
+      681
+    ],
+    "P17": [
+      1,
+      7,
+      93,
+      681
+    ],
+    "P18": [
+      0,
+      0,
+      1,
+      781
+    ]
+  },
+  "certificates": {
+    "path": "generated/work_W224/copy_certificates.json",
+    "bytes": 19253332,
+    "sha256": "82a6635c882466b985bfcc613bdc4bc19fd9f647a82a280d92b752cc48a11181"
+  }
+}

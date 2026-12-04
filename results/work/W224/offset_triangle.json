@@ -1,0 +1,242 @@
+{
+  "started": "2026-12-04T02:20:50Z",
+  "ended": "2026-12-04T02:21:11Z",
+  "seconds": 21.640911250000002,
+  "protocol": {
+    "bytes": 2473,
+    "sha256": "fcaeabbed39e95b7dad98ff724eeae30c2b9e009922e36e8e007dd5569118ccd"
+  },
+  "inputs": {
+    "data/derived/trigrams.csv": {
+      "bytes": 22756,
+      "sha256": "5b29cbef844adecf90b8c77ee9f9a47b125c26d78c91017bce0d432a6d38a466"
+    },
+    "data/derived/messages.json": {
+      "bytes": 834847,
+      "sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08"
+    }
+  },
+  "controls": {
+    "exhaustive_small_joins": [
+      [
+        false,
+        29
+      ],
+      [
+        true,
+        227
+      ]
+    ],
+    "planted_triangle_count": 24,
+    "planted_window_checks": [
+      [
+        [
+          0,
+          0
+        ],
+        72
+      ],
+      [
+        [
+          1,
+          0
+        ],
+        61
+      ],
+      [
+        [
+          1,
+          1
+        ],
+        11
+      ],
+      [
+        [
+          2,
+          0
+        ],
+        55
+      ],
+      [
+        [
+          2,
+          1
+        ],
+        16
+      ],
+      [
+        [
+          2,
+          2
+        ],
+        1
+      ]
+    ],
+    "repeated_arrow_mutations": 3
+  },
+  "sign_alias_checks": 2751858,
+  "groups": {
+    "W1-E2": {
+      "group": [
+        "P02",
+        "P03",
+        "P04",
+        "P05"
+      ],
+      "best_worst": [
+        4,
+        3
+      ],
+      "smallest_two_difference_contradictions": [
+        {
+          "windows": [
+            "P02",
+            "P03",
+            "P04"
+          ],
+          "best_worst": [
+            3,
+            3
+          ]
+        },
+        {
+          "windows": [
+            "P02",
+            "P03",
+            "P05"
+          ],
+          "best_worst": [
+            3,
+            3
+          ]
+        },
+        {
+          "windows": [
+            "P02",
+            "P04",
+            "P05"
+          ],
+          "best_worst": [
+            3,
+            3
+          ]
+        },
+        {
+          "windows": [
+            "P03",
+            "P04",
+            "P05"
+          ],
+          "best_worst": [
+            3,
+            3
+          ]
+        }
+      ]
+    },
+    "W4-E5": {
+      "group": [
+        "P15",
+        "P16",
+        "P17",
+        "P18"
+      ],
+      "best_worst": [
+        2,
+        2
+      ],
+      "smallest_two_difference_contradictions": []
+    }
+  },
+  "triangle": [
+    {
+      "sign": 1,
+      "status": "complete",
+      "candidate_origin_triples": 15,
+      "surviving_origin_triples": 15,
+      "relative_displacement_joins": 66589,
+      "edges": [
+        {
+          "edge": [
+            "E4",
+            "W4"
+          ],
+          "origin_pairs": 15,
+          "signed_proof_nodes": 45,
+          "window_checks": 2475,
+          "tested_offsets": 1245,
+          "allowed_offsets": 1230
+        },
+        {
+          "edge": [
+            "W4",
+            "E5"
+          ],
+          "origin_pairs": 15,
+          "signed_proof_nodes": 8065,
+          "window_checks": 4387,
+          "tested_offsets": 1245,
+          "allowed_offsets": 973
+        },
+        {
+          "edge": [
+            "E4",
+            "E5"
+          ],
+          "origin_pairs": 15,
+          "signed_proof_nodes": 8652,
+          "window_checks": 4427,
+          "tested_offsets": 1245,
+          "allowed_offsets": 1040
+        }
+      ]
+    },
+    {
+      "sign": -1,
+      "status": "complete",
+      "candidate_origin_triples": 7,
+      "surviving_origin_triples": 7,
+      "relative_displacement_joins": 33925,
+      "edges": [
+        {
+          "edge": [
+            "E4",
+            "W4"
+          ],
+          "origin_pairs": 7,
+          "signed_proof_nodes": 21,
+          "window_checks": 1155,
+          "tested_offsets": 581,
+          "allowed_offsets": 574
+        },
+        {
+          "edge": [
+            "W4",
+            "E5"
+          ],
+          "origin_pairs": 7,
+          "signed_proof_nodes": 3050,
+          "window_checks": 2077,
+          "tested_offsets": 581,
+          "allowed_offsets": 475
+        },
+        {
+          "edge": [
+            "E4",
+            "E5"
+          ],
+          "origin_pairs": 7,
+          "signed_proof_nodes": 2782,
+          "window_checks": 2123,
+          "tested_offsets": 581,
+          "allowed_offsets": 505
+        }
+      ]
+    }
+  ],
+  "proofs": {
+    "path": "generated/work_W224/offset_triangle_proofs.json",
+    "bytes": 965456,
+    "sha256": "d64b97151d7c8e188d1afa075c6170ac5236a07d3610ee7cc7943ad0ff38ab11"
+  }
+}
