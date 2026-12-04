@@ -1,0 +1,10801 @@
+{
+  "stage": "across_words",
+  "inputs": {
+    "data/reference_texts/kalevala_finnish_pg7000.txt": "23e57fdc123b738f49e31a68ceef2b74b77a83baa0359ffd820f682905283631",
+    "data/derived/trigrams.csv": "5b29cbef844adecf90b8c77ee9f9a47b125c26d78c91017bce0d432a6d38a466",
+    "data/derived/messages.json": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08"
+  },
+  "source_lines": [
+    577,
+    606
+  ],
+  "source_words": [
+    [
+      "UROS",
+      "SILMÄNLUONTIANSA"
+    ],
+    [
+      "SYLTÄ",
+      "OLI",
+      "SILMIEN",
+      "VÄLITSE"
+    ]
+  ],
+  "modes": {
+    "across_words": [
+      {
+        "letters": "UROSILMÄNLUONTIANSA",
+        "root": [
+          3,
+          4,
+          5,
+          6
+        ],
+        "word_lengths": [
+          4,
+          16
+        ]
+      },
+      {
+        "letters": "SYLTÄOLISILMIENVÄLITSE",
+        "root": [
+          8,
+          9,
+          10,
+          11
+        ],
+        "word_lengths": [
+          5,
+          3,
+          7,
+          7
+        ]
+      }
+    ]
+  },
+  "rows": {
+    "east1": {
+      "values": 98,
+      "starts": [
+        0,
+        25,
+        51,
+        77
+      ]
+    },
+    "west1": {
+      "values": 102,
+      "starts": [
+        0,
+        25,
+        51,
+        77
+      ]
+    },
+    "east2": {
+      "values": 117,
+      "starts": [
+        0,
+        25,
+        51,
+        77,
+        103
+      ]
+    },
+    "west2": {
+      "values": 101,
+      "starts": [
+        0,
+        25,
+        51,
+        77
+      ]
+    },
+    "east3": {
+      "values": 136,
+      "starts": [
+        0,
+        25,
+        51,
+        77,
+        103,
+        129
+      ]
+    },
+    "west3": {
+      "values": 123,
+      "starts": [
+        0,
+        25,
+        51,
+        77,
+        103
+      ]
+    },
+    "east4": {
+      "values": 118,
+      "starts": [
+        0,
+        25,
+        51,
+        77,
+        103
+      ]
+    },
+    "west4": {
+      "values": 119,
+      "starts": [
+        0,
+        25,
+        51,
+        77,
+        103
+      ]
+    },
+    "east5": {
+      "values": 113,
+      "starts": [
+        0,
+        25,
+        51,
+        77,
+        103
+      ]
+    }
+  },
+  "physical_replay": {
+    "pupils": 3108,
+    "raw_trigrams": 1036,
+    "body_trigrams": 1027,
+    "frames": [
+      50,
+      80,
+      36,
+      76,
+      63,
+      34,
+      27,
+      77,
+      33
+    ],
+    "row_pairs": 43,
+    "body_adjacencies_equal": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "plants": {
+    "counts": {
+      "shared_found": 24,
+      "split_rejected": 24
+    },
+    "split_kind": "new_letter_swap",
+    "cases": [
+      {
+        "placement": [
+          [
+            4,
+            77
+          ],
+          [
+            5,
+            25
+          ],
+          0,
+          [
+            3,
+            25
+          ]
+        ],
+        "forecasts": [
+          {
+            "correct": 18,
+            "root_correct": 4,
+            "cross_violations": 0
+          },
+          {
+            "correct": 18,
+            "root_correct": 4,
+            "cross_violations": 2
+          }
+        ]
+      },
+      {
+        "placement": [
+          [
+            5,
+            77
+          ],
+          [
+            4,
+            77
+          ],
+          1,
+          [
+            2,
+            0
+          ]
+        ],
+        "forecasts": [
+          {
+            "correct": 18,
+            "root_correct": 4,
+            "cross_violations": 0
+          },
+          {
+            "correct": 18,
+            "root_correct": 4,
+            "cross_violations": 1
+          }
+        ]
+      },
+      {
+        "placement": [
+          [
+            1,
+            25
+          ],
+          [
+            3,
+            77
+          ],
+          0,
+          [
+            7,
+            77
+          ]
+        ],
+        "forecasts": [
+          {
+            "correct": 18,
+            "root_correct": 4,
+            "cross_violations": 0
+          },
+          {
+            "correct": 18,
+            "root_correct": 4,
+            "cross_violations": 1
+          }
+        ]
+      },
+      {
+        "placement": [
+          [
+            1,
+            0
+          ],
+          [
+            3,
+            25
+          ],
+          1,
+          [
+            7,
+            0
+          ]
+        ],
+        "forecasts": [
+          {
+            "correct": 18,
+            "root_correct": 4,
+            "cross_violations": 0
+          },
+          {
+            "correct": 18,
+            "root_correct": 4,
+            "cross_violations": 2
+          }
+        ]
+      },
+      {
+        "placement": [
+          [
+            1,
+            51
+          ],
+          [
+            7,
+            25
+          ],
+          0,
+          [
+            2,
+            77
+          ]
+        ],
+        "forecasts": [
+          {
+            "correct": 18,
+            "root_correct": 4,
+            "cross_violations": 0
+          },
+          {
+            "correct": 18,
+            "root_correct": 4,
+            "cross_violations": 2
+          }
+        ]
+      },
+      {
+        "placement": [
+          [
+            1,
+            25
+          ],
+          [
+            6,
+            77
+          ],
+          1,
+          [
+            3,
+            0
+          ]
+        ],
+        "forecasts": [
+          {
+            "correct": 18,
+            "root_correct": 4,
+            "cross_violations": 0
+          },
+          {
+            "correct": 18,
+            "root_correct": 4,
+            "cross_violations": 2
+          }
+        ]
+      },
+      {
+        "placement": [
+          [
+            0,
+            0
+          ],
+          [
+            6,
+            0
+          ],
+          0,
+          [
+            3,
+            0
+          ]
+        ],
+        "forecasts": [
+          {
+            "correct": 18,
+            "root_correct": 4,
+            "cross_violations": 0
+          },
+          {
+            "correct": 18,
+            "root_correct": 4,
+            "cross_violations": 2
+          }
+        ]
+      },
+      {
+        "placement": [
+          [
+            2,
+            25
+          ],
+          [
+            0,
+            25
+          ],
+          1,
+          [
+            8,
+            51
+          ]
+        ],
+        "forecasts": [
+          {
+            "correct": 18,
+            "root_correct": 4,
+            "cross_violations": 0
+          },
+          {
+            "correct": 18,
+            "root_correct": 4,
+            "cross_violations": 2
+          }
+        ]
+      },
+      {
+        "placement": [
+          [
+            2,
+            77
+          ],
+          [
+            5,
+            0
+          ],
+          0,
+          [
+            3,
+            51
+          ]
+        ],
+        "forecasts": [
+          {
+            "correct": 18,
+            "root_correct": 4,
+            "cross_violations": 0
+          },
+          {
+            "correct": 18,
+            "root_correct": 4,
+            "cross_violations": 4
+          }
+        ]
+      },
+      {
+        "placement": [
+          [
+            3,
+            77
+          ],
+          [
+            1,
+            25
+          ],
+          1,
+          [
+            4,
+            77
+          ]
+        ],
+        "forecasts": [
+          {
+            "correct": 18,
+            "root_correct": 4,
+            "cross_violations": 0
+          },
+          {
+            "correct": 18,
+            "root_correct": 4,
+            "cross_violations": 2
+          }
+        ]
+      },
+      {
+        "placement": [
+          [
+            6,
+            0
+          ],
+          [
+            8,
+            25
+          ],
+          0,
+          [
+            0,
+            0
+          ]
+        ],
+        "forecasts": [
+          {
+            "correct": 18,
+            "root_correct": 4,
+            "cross_violations": 0
+          },
+          {
+            "correct": 18,
+            "root_correct": 4,
+            "cross_violations": 2
+          }
+        ]
+      },
+      {
+        "placement": [
+          [
+            6,
+            25
+          ],
+          [
+            2,
+            77
+          ],
+          1,
+          [
+            8,
+            77
+          ]
+        ],
+        "forecasts": [
+          {
+            "correct": 18,
+            "root_correct": 4,
+            "cross_violations": 0
+          },
+          {
+            "correct": 18,
+            "root_correct": 4,
+            "cross_violations": 2
+          }
+        ]
+      },
+      {
+        "placement": [
+          [
+            0,
+            77
+          ],
+          [
+            6,
+            25
+          ],
+          0,
+          [
+            4,
+            0
+          ]
+        ],
+        "forecasts": [
+          {
+            "correct": 18,
+            "root_correct": 4,
+            "cross_violations": 0
+          },
+          {
+            "correct": 18,
+            "root_correct": 4,
+            "cross_violations": 2
+          }
+        ]
+      },
+      {
+        "placement": [
+          [
+            6,
+            25
+          ],
+          [
+            0,
+            51
+          ],
+          1,
+          [
+            4,
+            25
+          ]
+        ],
+        "forecasts": [
+          {
+            "correct": 18,
+            "root_correct": 4,
+            "cross_violations": 0
+          },
+          {
+            "correct": 18,
+            "root_correct": 4,
+            "cross_violations": 2
+          }
+        ]
+      },
+      {
+        "placement": [
+          [
+            8,
+            51
+          ],
+          [
+            1,
+            0
+          ],
+          0,
+          [
+            0,
+            51
+          ]
+        ],
+        "forecasts": [
+          {
+            "correct": 18,
+            "root_correct": 4,
+            "cross_violations": 0
+          },
+          {
+            "correct": 18,
+            "root_correct": 4,
+            "cross_violations": 2
+          }
+        ]
+      },
+      {
+        "placement": [
+          [
+            5,
+            77
+          ],
+          [
+            4,
+            51
+          ],
+          1,
+          [
+            1,
+            51
+          ]
+        ],
+        "forecasts": [
+          {
+            "correct": 18,
+            "root_correct": 4,
+            "cross_violations": 0
+          },
+          {
+            "correct": 18,
+            "root_correct": 4,
+            "cross_violations": 1
+          }
+        ]
+      },
+      {
+        "placement": [
+          [
+            5,
+            51
+          ],
+          [
+            4,
+            0
+          ],
+          0,
+          [
+            1,
+            77
+          ]
+        ],
+        "forecasts": [
+          {
+            "correct": 18,
+            "root_correct": 4,
+            "cross_violations": 0
+          },
+          {
+            "correct": 18,
+            "root_correct": 4,
+            "cross_violations": 2
+          }
+        ]
+      },
+      {
+        "placement": [
+          [
+            8,
+            25
+          ],
+          [
+            7,
+            25
+          ],
+          1,
+          [
+            5,
+            77
+          ]
+        ],
+        "forecasts": [
+          {
+            "correct": 18,
+            "root_correct": 4,
+            "cross_violations": 0
+          },
+          {
+            "correct": 18,
+            "root_correct": 4,
+            "cross_violations": 4
+          }
+        ]
+      },
+      {
+        "placement": [
+          [
+            6,
+            77
+          ],
+          [
+            3,
+            77
+          ],
+          0,
+          [
+            4,
+            77
+          ]
+        ],
+        "forecasts": [
+          {
+            "correct": 18,
+            "root_correct": 4,
+            "cross_violations": 0
+          },
+          {
+            "correct": 18,
+            "root_correct": 4,
+            "cross_violations": 2
+          }
+        ]
+      },
+      {
+        "placement": [
+          [
+            3,
+            51
+          ],
+          [
+            2,
+            0
+          ],
+          1,
+          [
+            5,
+            0
+          ]
+        ],
+        "forecasts": [
+          {
+            "correct": 18,
+            "root_correct": 4,
+            "cross_violations": 0
+          },
+          {
+            "correct": 18,
+            "root_correct": 4,
+            "cross_violations": 4
+          }
+        ]
+      },
+      {
+        "placement": [
+          [
+            2,
+            0
+          ],
+          [
+            0,
+            51
+          ],
+          0,
+          [
+            4,
+            51
+          ]
+        ],
+        "forecasts": [
+          {
+            "correct": 18,
+            "root_correct": 4,
+            "cross_violations": 0
+          },
+          {
+            "correct": 18,
+            "root_correct": 4,
+            "cross_violations": 2
+          }
+        ]
+      },
+      {
+        "placement": [
+          [
+            2,
+            25
+          ],
+          [
+            6,
+            25
+          ],
+          1,
+          [
+            1,
+            77
+          ]
+        ],
+        "forecasts": [
+          {
+            "correct": 18,
+            "root_correct": 4,
+            "cross_violations": 0
+          },
+          {
+            "correct": 18,
+            "root_correct": 4,
+            "cross_violations": 2
+          }
+        ]
+      },
+      {
+        "placement": [
+          [
+            1,
+            25
+          ],
+          [
+            6,
+            25
+          ],
+          0,
+          [
+            4,
+            77
+          ]
+        ],
+        "forecasts": [
+          {
+            "correct": 18,
+            "root_correct": 4,
+            "cross_violations": 0
+          },
+          {
+            "correct": 18,
+            "root_correct": 4,
+            "cross_violations": 2
+          }
+        ]
+      },
+      {
+        "placement": [
+          [
+            5,
+            25
+          ],
+          [
+            3,
+            25
+          ],
+          1,
+          [
+            2,
+            0
+          ]
+        ],
+        "forecasts": [
+          {
+            "correct": 18,
+            "root_correct": 4,
+            "cross_violations": 0
+          },
+          {
+            "correct": 18,
+            "root_correct": 4,
+            "cross_violations": 2
+          }
+        ]
+      }
+    ]
+  },
+  "eye": [
+    {
+      "menu": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            25
+          ],
+          [
+            0,
+            51
+          ],
+          [
+            0,
+            77
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            25
+          ],
+          [
+            1,
+            51
+          ],
+          [
+            1,
+            77
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            2,
+            25
+          ],
+          [
+            2,
+            51
+          ],
+          [
+            2,
+            77
+          ],
+          [
+            3,
+            0
+          ],
+          [
+            3,
+            25
+          ],
+          [
+            3,
+            51
+          ],
+          [
+            3,
+            77
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            4,
+            25
+          ],
+          [
+            4,
+            51
+          ],
+          [
+            4,
+            77
+          ],
+          [
+            4,
+            103
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            5,
+            25
+          ],
+          [
+            5,
+            51
+          ],
+          [
+            5,
+            77
+          ],
+          [
+            5,
+            103
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            6,
+            25
+          ],
+          [
+            6,
+            51
+          ],
+          [
+            6,
+            77
+          ],
+          [
+            7,
+            0
+          ],
+          [
+            7,
+            25
+          ],
+          [
+            7,
+            51
+          ],
+          [
+            7,
+            77
+          ],
+          [
+            8,
+            0
+          ],
+          [
+            8,
+            25
+          ],
+          [
+            8,
+            51
+          ],
+          [
+            8,
+            77
+          ]
+        ],
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            25
+          ],
+          [
+            0,
+            51
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            25
+          ],
+          [
+            1,
+            51
+          ],
+          [
+            1,
+            77
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            2,
+            25
+          ],
+          [
+            2,
+            51
+          ],
+          [
+            2,
+            77
+          ],
+          [
+            3,
+            0
+          ],
+          [
+            3,
+            25
+          ],
+          [
+            3,
+            51
+          ],
+          [
+            3,
+            77
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            4,
+            25
+          ],
+          [
+            4,
+            51
+          ],
+          [
+            4,
+            77
+          ],
+          [
+            4,
+            103
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            5,
+            25
+          ],
+          [
+            5,
+            51
+          ],
+          [
+            5,
+            77
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            6,
+            25
+          ],
+          [
+            6,
+            51
+          ],
+          [
+            6,
+            77
+          ],
+          [
+            7,
+            0
+          ],
+          [
+            7,
+            25
+          ],
+          [
+            7,
+            51
+          ],
+          [
+            7,
+            77
+          ],
+          [
+            8,
+            0
+          ],
+          [
+            8,
+            25
+          ],
+          [
+            8,
+            51
+          ],
+          [
+            8,
+            77
+          ]
+        ]
+      ],
+      "solos": [
+        [],
+        []
+      ],
+      "forced": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        14,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "forecast_trials": {},
+      "pairs": [],
+      "triples": []
+    }
+  ],
+  "eye_score": [
+    0,
+    0
+  ],
+  "upper_tail": [
+    400,
+    400
+  ],
+  "null_proposals": 4192,
+  "distinct_null_source_pairs": 399,
+  "nulls": [
+    {
+      "source": [
+        [
+          "UORS",
+          "SILMILAÄTNUONSAN"
+        ],
+        [
+          "LÄSTY",
+          "ILO",
+          "SILMEIN",
+          "TIESLÄV"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "ORUS",
+          "SILMLNÄIATNOUNAS"
+        ],
+        [
+          "TYSÄL",
+          "IOL",
+          "SILMENI",
+          "SLEVITÄ"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "OURS",
+          "SILMILNUTOSANANÄ"
+        ],
+        [
+          "YLTSÄ",
+          "OIL",
+          "SILMEIN",
+          "VTIEÄSL"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "ROUS",
+          "SILMAONANÄILNUTS"
+        ],
+        [
+          "LYSTÄ",
+          "OLI",
+          "SILMENI",
+          "VTISEÄL"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "ORUS",
+          "SILMÄUTANASONLNI"
+        ],
+        [
+          "SLYTÄ",
+          "LIO",
+          "SILMINE",
+          "ÄLSEIVT"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UROS",
+          "SILMÄINOUALNSANT"
+        ],
+        [
+          "YSÄTL",
+          "OIL",
+          "SILMNEI",
+          "LÄSITEV"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "RUOS",
+          "SILMNANINLOTAÄSU"
+        ],
+        [
+          "TLSYÄ",
+          "LIO",
+          "SILMNIE",
+          "ÄVLSIET"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UORS",
+          "SILMITNALNANOÄUS"
+        ],
+        [
+          "LTÄYS",
+          "OLI",
+          "SILMEIN",
+          "IÄLSVET"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "OURS",
+          "SILMANSÄNATLNOUI"
+        ],
+        [
+          "TSÄLY",
+          "ILO",
+          "SILMENI",
+          "TÄIEVSL"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "OURS",
+          "SILMNUONATLAÄISN"
+        ],
+        [
+          "TYÄSL",
+          "IOL",
+          "SILMENI",
+          "ETLVÄIS"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UROS",
+          "SILMINLOUASNTNAÄ"
+        ],
+        [
+          "LÄYTS",
+          "LIO",
+          "SILMNEI",
+          "TESVÄIL"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UROS",
+          "SILMÄOIUNANLSANT"
+        ],
+        [
+          "TÄLSY",
+          "LIO",
+          "SILMNIE",
+          "VELTSIÄ"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UROS",
+          "SILMTNSÄIAOAUNLN"
+        ],
+        [
+          "YTLÄS",
+          "OIL",
+          "SILMENI",
+          "VLEIÄTS"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UROS",
+          "SILMOLANTANSNUIÄ"
+        ],
+        [
+          "LYTSÄ",
+          "OLI",
+          "SILMINE",
+          "VSTÄLIE"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "ROUS",
+          "SILMNTIÄASNOANLU"
+        ],
+        [
+          "YÄLTS",
+          "OIL",
+          "SILMNEI",
+          "EILSTÄV"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "ROUS",
+          "SILMOISNTNALÄNUA"
+        ],
+        [
+          "SYTÄL",
+          "IOL",
+          "SILMINE",
+          "TILSVÄE"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "OURS",
+          "SILMNOSÄNAILTAUN"
+        ],
+        [
+          "TSÄYL",
+          "ILO",
+          "SILMEIN",
+          "SVILÄET"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "ROUS",
+          "SILMUIÄSNONLNATA"
+        ],
+        [
+          "ÄSTLY",
+          "ILO",
+          "SILMINE",
+          "TIELSÄV"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UORS",
+          "SILMNLÄUNONAITAS"
+        ],
+        [
+          "SLÄYT",
+          "OLI",
+          "SILMNIE",
+          "ITÄSEVL"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "ORUS",
+          "SILMÄUNLIANOTSNA"
+        ],
+        [
+          "TYSLÄ",
+          "LIO",
+          "SILMIEN",
+          "SVLÄTIE"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "ROUS",
+          "SILMTNIUSAOLÄNAN"
+        ],
+        [
+          "YÄSLT",
+          "IOL",
+          "SILMIEN",
+          "ISLEVÄT"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UROS",
+          "SILMISNANUOALÄNT"
+        ],
+        [
+          "SÄYLT",
+          "OLI",
+          "SILMNIE",
+          "SÄLTEVI"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UROS",
+          "SILMAONANUILÄTNS"
+        ],
+        [
+          "LYÄST",
+          "OIL",
+          "SILMEIN",
+          "ILEVSÄT"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "OURS",
+          "SILMNAUNTSILOÄNA"
+        ],
+        [
+          "TLYSÄ",
+          "OLI",
+          "SILMNIE",
+          "SÄITLEV"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "RUOS",
+          "SILMTUAONÄILANSN"
+        ],
+        [
+          "TÄYLS",
+          "OIL",
+          "SILMIEN",
+          "TISLVEÄ"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UORS",
+          "SILMLUAONANTSNIÄ"
+        ],
+        [
+          "LYSÄT",
+          "LOI",
+          "SILMNEI",
+          "SETVÄIL"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UROS",
+          "SILMÄNLSTNOUANIA"
+        ],
+        [
+          "LYSTÄ",
+          "LOI",
+          "SILMINE",
+          "VÄLITSE"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UORS",
+          "SILMNUTNÄANOISLA"
+        ],
+        [
+          "ÄSLYT",
+          "LOI",
+          "SILMNIE",
+          "IVÄSLET"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UROS",
+          "SILMULAONISÄNANT"
+        ],
+        [
+          "STLYÄ",
+          "OLI",
+          "SILMINE",
+          "VTÄLSIE"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "OURS",
+          "SILMSÄNANIAULTON"
+        ],
+        [
+          "ÄYTSL",
+          "IOL",
+          "SILMEIN",
+          "VILÄSTE"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "ORUS",
+          "SILMNUALÄNSTONIA"
+        ],
+        [
+          "STLÄY",
+          "ILO",
+          "SILMEIN",
+          "ÄSTVEIL"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UORS",
+          "SILMNAÄASLNTINOU"
+        ],
+        [
+          "ÄLTSY",
+          "ILO",
+          "SILMNEI",
+          "ETSIVÄL"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "RUOS",
+          "SILMONUNSTANLÄIA"
+        ],
+        [
+          "YSTLÄ",
+          "LOI",
+          "SILMENI",
+          "TILÄEVS"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "OURS",
+          "SILMSNOIAÄLUANTN"
+        ],
+        [
+          "TÄSYL",
+          "OLI",
+          "SILMENI",
+          "TEVLÄIS"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "ORUS",
+          "SILMAOSIATLNÄNUN"
+        ],
+        [
+          "STÄLY",
+          "ILO",
+          "SILMINE",
+          "ÄSETVIL"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "RUOS",
+          "SILMANLITNSONUÄA"
+        ],
+        [
+          "YSÄTL",
+          "IOL",
+          "SILMENI",
+          "TSELVÄI"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "RUOS",
+          "SILMIAUNANOLSNÄT"
+        ],
+        [
+          "ÄTLYS",
+          "IOL",
+          "SILMNEI",
+          "SVIELTÄ"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "OURS",
+          "SILMNANOSALUÄTIN"
+        ],
+        [
+          "SÄTLY",
+          "OLI",
+          "SILMNIE",
+          "LETÄVIS"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UORS",
+          "SILMOÄSANIAULNTN"
+        ],
+        [
+          "YSÄTL",
+          "OIL",
+          "SILMNIE",
+          "SÄLEVIT"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "RUOS",
+          "SILMNASIALUNOÄNT"
+        ],
+        [
+          "TLYSÄ",
+          "LIO",
+          "SILMNIE",
+          "IÄLETVS"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "ORUS",
+          "SILMÄTANLAINOSUN"
+        ],
+        [
+          "SÄYTL",
+          "OLI",
+          "SILMINE",
+          "SVTLIÄE"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "RUOS",
+          "SILMNTÄSOAINAULN"
+        ],
+        [
+          "LYSTÄ",
+          "LIO",
+          "SILMEIN",
+          "SÄVELIT"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "OURS",
+          "SILMNSNALTÄIOANU"
+        ],
+        [
+          "ÄLSTY",
+          "IOL",
+          "SILMENI",
+          "ESTVILÄ"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UROS",
+          "SILMNTONASNULAIÄ"
+        ],
+        [
+          "STLYÄ",
+          "LIO",
+          "SILMEIN",
+          "IELVSTÄ"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UROS",
+          "SILMÄNAONLTASUNI"
+        ],
+        [
+          "ÄLSTY",
+          "OIL",
+          "SILMIEN",
+          "SÄIELVT"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "ROUS",
+          "SILMANONÄIAULSNT"
+        ],
+        [
+          "LYTÄS",
+          "LOI",
+          "SILMEIN",
+          "ILSVEÄT"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "OURS",
+          "SILMOTSAINALNUÄN"
+        ],
+        [
+          "TYÄSL",
+          "ILO",
+          "SILMNEI",
+          "EILVÄST"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "ROUS",
+          "SILMUNSAILNÄNAOT"
+        ],
+        [
+          "SYTÄL",
+          "OIL",
+          "SILMEIN",
+          "ETSLÄVI"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "ROUS",
+          "SILMATAUNLOÄNINS"
+        ],
+        [
+          "YTLÄS",
+          "IOL",
+          "SILMENI",
+          "SVIELTÄ"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UROS",
+          "SILMÄIOTALANSNUN"
+        ],
+        [
+          "SÄTYL",
+          "IOL",
+          "SILMNEI",
+          "ÄVITESL"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "RUOS",
+          "SILMATSNÄUOLNINA"
+        ],
+        [
+          "SLTÄY",
+          "ILO",
+          "SILMIEN",
+          "LSÄITEV"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "ORUS",
+          "SILMNISNLATAUOÄN"
+        ],
+        [
+          "YTÄSL",
+          "IOL",
+          "SILMIEN",
+          "VÄITELS"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UORS",
+          "SILMSLNOIANTUÄNA"
+        ],
+        [
+          "ÄSLYT",
+          "LOI",
+          "SILMIEN",
+          "TIEÄLVS"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "RUOS",
+          "SILMINUNAONSLAÄT"
+        ],
+        [
+          "TLYSÄ",
+          "OLI",
+          "SILMIEN",
+          "ITEÄLVS"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UROS",
+          "SILMINOANSÄLTAUN"
+        ],
+        [
+          "ÄTYSL",
+          "OIL",
+          "SILMINE",
+          "ÄVISTLE"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "OURS",
+          "SILMNÄNASOANUILT"
+        ],
+        [
+          "YLSTÄ",
+          "LOI",
+          "SILMEIN",
+          "ESÄIVLT"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "ROUS",
+          "SILMOATNUNLÄINAS"
+        ],
+        [
+          "ÄLYST",
+          "OLI",
+          "SILMEIN",
+          "LTVÄIES"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "ORUS",
+          "SILMILUNSAOÄNTNA"
+        ],
+        [
+          "ÄLTSY",
+          "ILO",
+          "SILMIEN",
+          "VESTILÄ"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UROS",
+          "SILMNIÄNUOANALST"
+        ],
+        [
+          "YSLTÄ",
+          "IOL",
+          "SILMINE",
+          "LESVÄIT"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "RUOS",
+          "SILMANONUSTLNÄAI"
+        ],
+        [
+          "STYLÄ",
+          "LOI",
+          "SILMEIN",
+          "TIÄVLES"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "OURS",
+          "SILMTNLOIAUÄNASN"
+        ],
+        [
+          "LÄSYT",
+          "ILO",
+          "SILMNIE",
+          "LVTESIÄ"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "RUOS",
+          "SILMAINÄOSTLNAUN"
+        ],
+        [
+          "YTSÄL",
+          "OIL",
+          "SILMINE",
+          "VISÄTLE"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UORS",
+          "SILMTANONSÄLNUIA"
+        ],
+        [
+          "TYLÄS",
+          "OLI",
+          "SILMENI",
+          "ETISLVÄ"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "OURS",
+          "SILMNALUITSNAONÄ"
+        ],
+        [
+          "ÄSLTY",
+          "ILO",
+          "SILMNIE",
+          "LÄITSVE"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UROS",
+          "SILMLUNÄSNTIANAO"
+        ],
+        [
+          "SLYTÄ",
+          "OLI",
+          "SILMIEN",
+          "VTÄILES"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UROS",
+          "SILMNINÄNSUTAOAL"
+        ],
+        [
+          "SÄYLT",
+          "OLI",
+          "SILMEIN",
+          "ÄVETLSI"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UROS",
+          "SILMÄLATIAONUNSN"
+        ],
+        [
+          "YTLÄS",
+          "ILO",
+          "SILMIEN",
+          "TÄIELSV"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "ORUS",
+          "SILMNÄAOLTNUNSAI"
+        ],
+        [
+          "ÄYLST",
+          "IOL",
+          "SILMNIE",
+          "VITÄSEL"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UROS",
+          "SILMNTNUAIOSNALÄ"
+        ],
+        [
+          "ÄLTYS",
+          "LOI",
+          "SILMEIN",
+          "ÄIVLTES"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "ORUS",
+          "SILMNSNLÄTOAUNIA"
+        ],
+        [
+          "YTLÄS",
+          "LOI",
+          "SILMINE",
+          "VISÄLET"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UROS",
+          "SILMOAUNTNSILANÄ"
+        ],
+        [
+          "SYTLÄ",
+          "IOL",
+          "SILMNIE",
+          "TLEISVÄ"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UROS",
+          "SILMSUONINÄTALAN"
+        ],
+        [
+          "ÄYLTS",
+          "LIO",
+          "SILMINE",
+          "IELSÄVT"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UORS",
+          "SILMAUNANIOÄTNSL"
+        ],
+        [
+          "ÄSLTY",
+          "ILO",
+          "SILMEIN",
+          "ÄEILSTV"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "OURS",
+          "SILMIÄUNAOLTANSN"
+        ],
+        [
+          "LÄSTY",
+          "OLI",
+          "SILMENI",
+          "STLVEIÄ"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UROS",
+          "SILMNOUNAÄNITALS"
+        ],
+        [
+          "TYLÄS",
+          "OIL",
+          "SILMENI",
+          "SIELVÄT"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "ROUS",
+          "SILMUATOSNINAÄNL"
+        ],
+        [
+          "SLÄTY",
+          "ILO",
+          "SILMNEI",
+          "ÄTVELIS"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UROS",
+          "SILMLNIÄOUASNTNA"
+        ],
+        [
+          "ÄYTSL",
+          "ILO",
+          "SILMIEN",
+          "ÄTISEVL"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UORS",
+          "SILMINLONÄASTAUN"
+        ],
+        [
+          "LYTSÄ",
+          "ILO",
+          "SILMNIE",
+          "ILSETÄV"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "OURS",
+          "SILMIÄTUNANALSNO"
+        ],
+        [
+          "YTLSÄ",
+          "OLI",
+          "SILMINE",
+          "LSÄVEIT"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "ROUS",
+          "SILMSNANIÄUNTAOL"
+        ],
+        [
+          "YSLTÄ",
+          "OIL",
+          "SILMIEN",
+          "VLITEÄS"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UROS",
+          "SILMASTNÄNOINALU"
+        ],
+        [
+          "YTÄLS",
+          "OLI",
+          "SILMNEI",
+          "LTVSIÄE"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "OURS",
+          "SILMNINANTLSOÄUA"
+        ],
+        [
+          "LYÄTS",
+          "LOI",
+          "SILMEIN",
+          "VLEISTÄ"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "ROUS",
+          "SILMAOIÄANULTNSN"
+        ],
+        [
+          "SLÄTY",
+          "IOL",
+          "SILMINE",
+          "VLÄESTI"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "OURS",
+          "SILMNSÄNLAOTUAIN"
+        ],
+        [
+          "YTSLÄ",
+          "LOI",
+          "SILMNIE",
+          "ÄTEILVS"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "RUOS",
+          "SILMNIAUÄTNLOSAN"
+        ],
+        [
+          "YSTLÄ",
+          "LOI",
+          "SILMINE",
+          "VÄLSIET"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UROS",
+          "SILMNAULNIOAÄNTS"
+        ],
+        [
+          "SÄYTL",
+          "IOL",
+          "SILMNEI",
+          "EISVÄTL"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UORS",
+          "SILMNOUÄATSNILAN"
+        ],
+        [
+          "LYSÄT",
+          "LOI",
+          "SILMEIN",
+          "ELIÄVTS"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UROS",
+          "SILMNLIÄAONSTUNA"
+        ],
+        [
+          "YSÄLT",
+          "IOL",
+          "SILMEIN",
+          "SVIÄELT"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "ORUS",
+          "SILMLÄONIANTASNU"
+        ],
+        [
+          "ÄSLYT",
+          "OLI",
+          "SILMEIN",
+          "IELSTVÄ"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UORS",
+          "SILMLNASIOUNANTÄ"
+        ],
+        [
+          "YÄTLS",
+          "OIL",
+          "SILMIEN",
+          "TÄLSEIV"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UORS",
+          "SILMLTNINOSNAUAÄ"
+        ],
+        [
+          "SYLÄT",
+          "OIL",
+          "SILMNIE",
+          "SÄETVLI"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "ROUS",
+          "SILMNÄUONATLINAS"
+        ],
+        [
+          "YÄLST",
+          "OLI",
+          "SILMNIE",
+          "VITELÄS"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UORS",
+          "SILMILNAÄUNTNOSA"
+        ],
+        [
+          "STLYÄ",
+          "OIL",
+          "SILMINE",
+          "LSTÄIEV"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "ROUS",
+          "SILMÄAOTNLINSAUN"
+        ],
+        [
+          "YTÄLS",
+          "ILO",
+          "SILMINE",
+          "TEVÄSLI"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "ORUS",
+          "SILMAINOTLSÄNUAN"
+        ],
+        [
+          "YÄLST",
+          "IOL",
+          "SILMENI",
+          "ELÄVSTI"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UROS",
+          "SILMINOTNÄASNLUA"
+        ],
+        [
+          "YLTÄS",
+          "OIL",
+          "SILMEIN",
+          "VTEÄLIS"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "OURS",
+          "SILMAÄONTULINSNA"
+        ],
+        [
+          "TÄYLS",
+          "ILO",
+          "SILMENI",
+          "ÄVEISLT"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "ROUS",
+          "SILMLNSNAUOIATNÄ"
+        ],
+        [
+          "ÄTLSY",
+          "LIO",
+          "SILMINE",
+          "SÄTVLIE"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UORS",
+          "SILMUONIASTANLNÄ"
+        ],
+        [
+          "ÄSLYT",
+          "LIO",
+          "SILMINE",
+          "ITEÄLVS"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UROS",
+          "SILMALINONÄNSTUA"
+        ],
+        [
+          "SÄTYL",
+          "OIL",
+          "SILMNIE",
+          "TSEIÄLV"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "OURS",
+          "SILMANUIÄTNSANLO"
+        ],
+        [
+          "TLÄYS",
+          "IOL",
+          "SILMNEI",
+          "EILTVSÄ"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UORS",
+          "SILMNÄIOANASTLUN"
+        ],
+        [
+          "TLSYÄ",
+          "OLI",
+          "SILMIEN",
+          "ILÄEVST"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UORS",
+          "SILMNTÄOUIASNLNA"
+        ],
+        [
+          "TYSLÄ",
+          "OLI",
+          "SILMIEN",
+          "ELIVSÄT"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "RUOS",
+          "SILMIAONLANTNUSÄ"
+        ],
+        [
+          "TSLYÄ",
+          "LOI",
+          "SILMNIE",
+          "VLTISÄE"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "OURS",
+          "SILMIUNTÄONLANSA"
+        ],
+        [
+          "STÄLY",
+          "IOL",
+          "SILMEIN",
+          "TIEVSLÄ"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "RUOS",
+          "SILMNLÄNTANIUAOS"
+        ],
+        [
+          "TSLÄY",
+          "OIL",
+          "SILMEIN",
+          "IESTLÄV"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "ROUS",
+          "SILMÄNANOIUANLST"
+        ],
+        [
+          "YSLTÄ",
+          "LOI",
+          "SILMIEN",
+          "SIVTÄLE"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UROS",
+          "SILMIOSTALNÄNUAN"
+        ],
+        [
+          "YTÄLS",
+          "LOI",
+          "SILMIEN",
+          "ILVTSEÄ"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UORS",
+          "SILMINUANASTONLÄ"
+        ],
+        [
+          "TSLYÄ",
+          "LOI",
+          "SILMENI",
+          "SÄTLEIV"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "ORUS",
+          "SILMNTLSNÄAUIANO"
+        ],
+        [
+          "YLÄST",
+          "OIL",
+          "SILMNIE",
+          "ÄSEIVLT"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "RUOS",
+          "SILMNIUNLNASÄATO"
+        ],
+        [
+          "TSÄLY",
+          "IOL",
+          "SILMIEN",
+          "ÄTEILVS"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UROS",
+          "SILMASTNÄNULOANI"
+        ],
+        [
+          "ÄSTYL",
+          "OLI",
+          "SILMNEI",
+          "ÄLSVEIT"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UROS",
+          "SILMANTNLANSOÄUI"
+        ],
+        [
+          "YLSÄT",
+          "LIO",
+          "SILMNEI",
+          "LVÄESTI"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UROS",
+          "SILMÄIULNONATNAS"
+        ],
+        [
+          "YSÄLT",
+          "LIO",
+          "SILMINE",
+          "VSLÄTIE"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UORS",
+          "SILMÄSNUOTLIANAN"
+        ],
+        [
+          "LYSÄT",
+          "IOL",
+          "SILMIEN",
+          "ÄLVETIS"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "RUOS",
+          "SILMUALNTNSAINÄO"
+        ],
+        [
+          "ÄTYSL",
+          "IOL",
+          "SILMEIN",
+          "EVIÄTSL"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "RUOS",
+          "SILMOLNÄSTAUNANI"
+        ],
+        [
+          "TSLYÄ",
+          "OIL",
+          "SILMIEN",
+          "EIVLTSÄ"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "OURS",
+          "SILMONLÄUNAISTAN"
+        ],
+        [
+          "SÄTLY",
+          "LOI",
+          "SILMENI",
+          "VELTISÄ"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "OURS",
+          "SILMASLANUOIÄNTN"
+        ],
+        [
+          "ÄYLTS",
+          "IOL",
+          "SILMNIE",
+          "TSÄILVE"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UROS",
+          "SILMÄINATUNLNAOS"
+        ],
+        [
+          "STYLÄ",
+          "OIL",
+          "SILMEIN",
+          "VÄLSTIE"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "RUOS",
+          "SILMUTASLNAÄINON"
+        ],
+        [
+          "YLTSÄ",
+          "OLI",
+          "SILMNIE",
+          "STIVEÄL"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UORS",
+          "SILMIASANÄONLNTU"
+        ],
+        [
+          "TÄSLY",
+          "OIL",
+          "SILMENI",
+          "VTILÄSE"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "RUOS",
+          "SILMÄANONTAISULN"
+        ],
+        [
+          "ÄSYLT",
+          "LOI",
+          "SILMNIE",
+          "VELSTÄI"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "ORUS",
+          "SILMAUNSTONAÄLIN"
+        ],
+        [
+          "TLÄYS",
+          "OIL",
+          "SILMNEI",
+          "VILEÄST"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "ORUS",
+          "SILMTUNINSOÄANLA"
+        ],
+        [
+          "TÄLYS",
+          "OLI",
+          "SILMINE",
+          "ITEÄLVS"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "ORUS",
+          "SILMATINSNALUÄON"
+        ],
+        [
+          "LÄYST",
+          "ILO",
+          "SILMENI",
+          "TÄEIVSL"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "RUOS",
+          "SILMIAÄNTNOUASNL"
+        ],
+        [
+          "STLÄY",
+          "OLI",
+          "SILMEIN",
+          "SEVIÄLT"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UORS",
+          "SILMANIÄULNOATSN"
+        ],
+        [
+          "LTYSÄ",
+          "LIO",
+          "SILMINE",
+          "TILVEÄS"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "ROUS",
+          "SILMITNSANOANÄLU"
+        ],
+        [
+          "YTLÄS",
+          "LIO",
+          "SILMNEI",
+          "VÄLTEIS"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "OURS",
+          "SILMNISNLANUÄOTA"
+        ],
+        [
+          "SYLÄT",
+          "OIL",
+          "SILMEIN",
+          "ISLÄETV"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "ORUS",
+          "SILMNULONSÄANTIA"
+        ],
+        [
+          "ÄSLTY",
+          "LOI",
+          "SILMNEI",
+          "SÄLEVTI"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "ORUS",
+          "SILMLAÄOTNUNIASN"
+        ],
+        [
+          "ÄSLTY",
+          "IOL",
+          "SILMIEN",
+          "VSTEIÄL"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UROS",
+          "SILMNSATNIÄOAULN"
+        ],
+        [
+          "YLTÄS",
+          "LOI",
+          "SILMENI",
+          "LÄITEVS"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "ROUS",
+          "SILMNOAINÄNSLTUA"
+        ],
+        [
+          "ÄLSTY",
+          "OIL",
+          "SILMINE",
+          "LSÄTVIE"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "RUOS",
+          "SILMTIOLUANÄNANS"
+        ],
+        [
+          "ÄYLTS",
+          "ILO",
+          "SILMEIN",
+          "ÄTSILVE"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "ORUS",
+          "SILMAOÄNASLTNIUN"
+        ],
+        [
+          "YTLSÄ",
+          "LOI",
+          "SILMNIE",
+          "SEÄIVLT"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "OURS",
+          "SILMNTSALIÄONANU"
+        ],
+        [
+          "YÄLTS",
+          "LIO",
+          "SILMNIE",
+          "VILSÄET"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "OURS",
+          "SILMNTNSAUÄOLANI"
+        ],
+        [
+          "ÄYTSL",
+          "ILO",
+          "SILMNIE",
+          "VLEÄIST"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UROS",
+          "SILMSNUAIATÄLNON"
+        ],
+        [
+          "SYÄLT",
+          "OLI",
+          "SILMENI",
+          "LTÄSEIV"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UORS",
+          "SILMNANUTSLÄAONI"
+        ],
+        [
+          "ÄSLYT",
+          "IOL",
+          "SILMNIE",
+          "TLEISVÄ"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "ORUS",
+          "SILMUSANOTNILNÄA"
+        ],
+        [
+          "LTSYÄ",
+          "OIL",
+          "SILMIEN",
+          "SÄTELVI"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "ORUS",
+          "SILMLNUTAÄAONSIN"
+        ],
+        [
+          "LÄTSY",
+          "OLI",
+          "SILMIEN",
+          "TVÄSLIE"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "RUOS",
+          "SILMTOUNANLÄISAN"
+        ],
+        [
+          "LYTSÄ",
+          "OLI",
+          "SILMNIE",
+          "TVÄSILE"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UROS",
+          "SILMUNÄATAINLOSN"
+        ],
+        [
+          "LTÄYS",
+          "IOL",
+          "SILMINE",
+          "ILESÄVT"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UORS",
+          "SILMSIÄALONANUNT"
+        ],
+        [
+          "YÄTSL",
+          "IOL",
+          "SILMEIN",
+          "LEITÄSV"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "ORUS",
+          "SILMNOULSATÄANIN"
+        ],
+        [
+          "YÄLST",
+          "OIL",
+          "SILMNIE",
+          "VEISTÄL"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "RUOS",
+          "SILMÄNALONTUANIS"
+        ],
+        [
+          "STLÄY",
+          "LOI",
+          "SILMNIE",
+          "TÄLSEVI"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "RUOS",
+          "SILMANILNSUONTÄA"
+        ],
+        [
+          "SYLÄT",
+          "LIO",
+          "SILMNIE",
+          "VSTEIÄL"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "ORUS",
+          "SILMASNÄTLUNONAI"
+        ],
+        [
+          "TYÄLS",
+          "OIL",
+          "SILMIEN",
+          "TÄILSVE"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "OURS",
+          "SILMTLUINANÄASNO"
+        ],
+        [
+          "ÄTSYL",
+          "OLI",
+          "SILMNIE",
+          "LESTVIÄ"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UORS",
+          "SILMNILSUNÄTANAO"
+        ],
+        [
+          "LÄTSY",
+          "ILO",
+          "SILMNIE",
+          "VLESTIÄ"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "ORUS",
+          "SILMLONITAÄUNSNA"
+        ],
+        [
+          "LÄSTY",
+          "OIL",
+          "SILMEIN",
+          "SIVÄLTE"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "ORUS",
+          "SILMALNUISNTONÄA"
+        ],
+        [
+          "ÄLYTS",
+          "IOL",
+          "SILMIEN",
+          "ITVSEÄL"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "OURS",
+          "SILMNTLIÄANOANUS"
+        ],
+        [
+          "LSYTÄ",
+          "ILO",
+          "SILMENI",
+          "TILVSEÄ"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UROS",
+          "SILMUSNOÄNATLAIN"
+        ],
+        [
+          "ÄLYST",
+          "OIL",
+          "SILMNEI",
+          "VTÄSLIE"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "ORUS",
+          "SILMNATIANÄSNLOU"
+        ],
+        [
+          "YLSÄT",
+          "ILO",
+          "SILMEIN",
+          "ÄVILSTE"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "RUOS",
+          "SILMNÄILAUTASNON"
+        ],
+        [
+          "LYÄTS",
+          "OIL",
+          "SILMNIE",
+          "ÄTEVSLI"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "ORUS",
+          "SILMNOANATSNULIÄ"
+        ],
+        [
+          "YTLÄS",
+          "OIL",
+          "SILMENI",
+          "VLISÄTE"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UORS",
+          "SILMLNUÄTASINONA"
+        ],
+        [
+          "TSYLÄ",
+          "ILO",
+          "SILMENI",
+          "TLSEÄIV"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UROS",
+          "SILMATLNAIÄONSUN"
+        ],
+        [
+          "LSTYÄ",
+          "OIL",
+          "SILMEIN",
+          "ÄTVSEIL"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UROS",
+          "SILMNISANUATLNÄO"
+        ],
+        [
+          "TLYSÄ",
+          "LIO",
+          "SILMNEI",
+          "LTEIVÄS"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UROS",
+          "SILMUTANSNLÄNOIA"
+        ],
+        [
+          "YÄSLT",
+          "IOL",
+          "SILMIEN",
+          "VLTÄEIS"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "ROUS",
+          "SILMASNÄINOUATNL"
+        ],
+        [
+          "STYÄL",
+          "OLI",
+          "SILMNEI",
+          "ELÄVTSI"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "OURS",
+          "SILMNUONANALTSIÄ"
+        ],
+        [
+          "ÄSTLY",
+          "ILO",
+          "SILMNEI",
+          "ESLTIÄV"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "ORUS",
+          "SILMTAINSONLNAUÄ"
+        ],
+        [
+          "YTSLÄ",
+          "OLI",
+          "SILMNEI",
+          "TEISVLÄ"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "RUOS",
+          "SILMUTALAÄSNONIN"
+        ],
+        [
+          "LTYÄS",
+          "ILO",
+          "SILMNEI",
+          "SÄLTVEI"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "RUOS",
+          "SILMNUNAOAITLSNÄ"
+        ],
+        [
+          "ÄLSYT",
+          "IOL",
+          "SILMENI",
+          "SETVLIÄ"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UROS",
+          "SILMNOSANLNUATIÄ"
+        ],
+        [
+          "ÄTSYL",
+          "OIL",
+          "SILMEIN",
+          "STÄIELV"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UROS",
+          "SILMOUÄASLNTNAIN"
+        ],
+        [
+          "STYLÄ",
+          "IOL",
+          "SILMENI",
+          "TVISELÄ"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "OURS",
+          "SILMANSTNILOAÄUN"
+        ],
+        [
+          "YÄSTL",
+          "OLI",
+          "SILMIEN",
+          "STELIÄV"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "OURS",
+          "SILMILANUNSOÄNAT"
+        ],
+        [
+          "TLSYÄ",
+          "OLI",
+          "SILMIEN",
+          "LVESIÄT"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "ORUS",
+          "SILMAUÄNTAILNONS"
+        ],
+        [
+          "ÄLYTS",
+          "ILO",
+          "SILMIEN",
+          "LÄSETIV"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "ROUS",
+          "SILMLINATSUNÄNOA"
+        ],
+        [
+          "SLÄYT",
+          "OIL",
+          "SILMNEI",
+          "SEIÄLTV"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "ROUS",
+          "SILMSLANÄTOAINUN"
+        ],
+        [
+          "SÄTYL",
+          "OLI",
+          "SILMIEN",
+          "VIÄTSEL"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UORS",
+          "SILMLUNTAINÄNOAS"
+        ],
+        [
+          "ÄSYLT",
+          "ILO",
+          "SILMENI",
+          "VSETLÄI"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "OURS",
+          "SILMNANOUTNSILÄA"
+        ],
+        [
+          "LTSYÄ",
+          "OIL",
+          "SILMEIN",
+          "TLSEVIÄ"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "RUOS",
+          "SILMIOANÄNASTUNL"
+        ],
+        [
+          "ÄYSTL",
+          "ILO",
+          "SILMNEI",
+          "LVITSÄE"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UORS",
+          "SILMOISNÄTNALNUA"
+        ],
+        [
+          "YSÄTL",
+          "OLI",
+          "SILMEIN",
+          "ÄTVLISE"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "OURS",
+          "SILMSTNALNANÄUIO"
+        ],
+        [
+          "LSYTÄ",
+          "OLI",
+          "SILMNEI",
+          "SETLÄIV"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "ROUS",
+          "SILMOTUNANÄALISN"
+        ],
+        [
+          "TÄLYS",
+          "LIO",
+          "SILMEIN",
+          "ITVSLEÄ"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UORS",
+          "SILMNAINSTNUOALÄ"
+        ],
+        [
+          "LTÄSY",
+          "LIO",
+          "SILMEIN",
+          "ESÄTVIL"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "OURS",
+          "SILMATIÄAOSNUNLN"
+        ],
+        [
+          "SLYTÄ",
+          "OLI",
+          "SILMEIN",
+          "LVTÄESI"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "RUOS",
+          "SILMÄITANOSULNAN"
+        ],
+        [
+          "LÄTSY",
+          "ILO",
+          "SILMEIN",
+          "SVTELÄI"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "RUOS",
+          "SILMALNINÄOTASUN"
+        ],
+        [
+          "SÄLTY",
+          "LOI",
+          "SILMEIN",
+          "ILTSEVÄ"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UROS",
+          "SILMSNÄOTANUIALN"
+        ],
+        [
+          "SLÄYT",
+          "OLI",
+          "SILMIEN",
+          "TLÄEIVS"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "ROUS",
+          "SILMLÄNANOUSTIAN"
+        ],
+        [
+          "TLSYÄ",
+          "OIL",
+          "SILMIEN",
+          "ÄTIVSLE"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UORS",
+          "SILMNÄLUNOITASNA"
+        ],
+        [
+          "YTLÄS",
+          "LIO",
+          "SILMIEN",
+          "LVTIÄES"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "ROUS",
+          "SILMSNUTIONLANAÄ"
+        ],
+        [
+          "ÄTSYL",
+          "OLI",
+          "SILMINE",
+          "VTEIÄSL"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UORS",
+          "SILMILSONTNAÄANU"
+        ],
+        [
+          "TÄYLS",
+          "OLI",
+          "SILMEIN",
+          "LSTÄVIE"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "OURS",
+          "SILMNONILNSAÄTUA"
+        ],
+        [
+          "LTYSÄ",
+          "OLI",
+          "SILMEIN",
+          "IVLTESÄ"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "ORUS",
+          "SILMALNONTÄSAINU"
+        ],
+        [
+          "SYÄTL",
+          "OLI",
+          "SILMEIN",
+          "ÄVSTLEI"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "ROUS",
+          "SILMÄNONANLAUSTI"
+        ],
+        [
+          "YTÄSL",
+          "OLI",
+          "SILMIEN",
+          "ESLVTIÄ"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "ROUS",
+          "SILMALINUOSNÄATN"
+        ],
+        [
+          "LSÄTY",
+          "LOI",
+          "SILMIEN",
+          "ITESÄLV"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "OURS",
+          "SILMAUÄNILTONANS"
+        ],
+        [
+          "STLYÄ",
+          "LIO",
+          "SILMENI",
+          "SLTIÄVE"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "OURS",
+          "SILMSOATNILNANUÄ"
+        ],
+        [
+          "LSÄYT",
+          "LIO",
+          "SILMIEN",
+          "ÄTLVESI"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UORS",
+          "SILMOANLTNÄSANUI"
+        ],
+        [
+          "TYÄLS",
+          "LOI",
+          "SILMENI",
+          "SVELTIÄ"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "ROUS",
+          "SILMÄTAONINALSUN"
+        ],
+        [
+          "STYLÄ",
+          "ILO",
+          "SILMNIE",
+          "STVLÄEI"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "OURS",
+          "SILMNLUONANASÄTI"
+        ],
+        [
+          "YSLÄT",
+          "IOL",
+          "SILMNIE",
+          "VELÄTIS"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UORS",
+          "SILMTNASÄULANONI"
+        ],
+        [
+          "SLÄYT",
+          "LIO",
+          "SILMINE",
+          "ÄTLEISV"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "OURS",
+          "SILMUÄNATNSANIOL"
+        ],
+        [
+          "ÄYSLT",
+          "OIL",
+          "SILMEIN",
+          "STELIVÄ"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "RUOS",
+          "SILMNAÄNOTNSLIUA"
+        ],
+        [
+          "TÄYLS",
+          "ILO",
+          "SILMINE",
+          "TSVEÄIL"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "ORUS",
+          "SILMTLONAUNSANÄI"
+        ],
+        [
+          "YSTLÄ",
+          "OIL",
+          "SILMIEN",
+          "LÄTISEV"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UROS",
+          "SILMUTLNSAIÄONAN"
+        ],
+        [
+          "YSTLÄ",
+          "LOI",
+          "SILMENI",
+          "TESLIVÄ"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "ORUS",
+          "SILMTANOSULNÄINA"
+        ],
+        [
+          "ÄLSYT",
+          "OIL",
+          "SILMENI",
+          "SELITÄV"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "ROUS",
+          "SILMSNTAOANLNÄUI"
+        ],
+        [
+          "ÄLTYS",
+          "LIO",
+          "SILMEIN",
+          "ÄETISLV"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UROS",
+          "SILMNTUNOSLIANÄA"
+        ],
+        [
+          "ÄYSLT",
+          "OIL",
+          "SILMENI",
+          "ÄEISTVL"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "ROUS",
+          "SILMANIALÄUNTSNO"
+        ],
+        [
+          "SLYÄT",
+          "OIL",
+          "SILMENI",
+          "VSLÄIET"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "ORUS",
+          "SILMINSOÄNLATANU"
+        ],
+        [
+          "LSYTÄ",
+          "IOL",
+          "SILMEIN",
+          "IÄETVLS"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UROS",
+          "SILMNTNÄAULNOISA"
+        ],
+        [
+          "LYTSÄ",
+          "IOL",
+          "SILMNEI",
+          "TÄISVEL"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UROS",
+          "SILMANÄNOIALSNUT"
+        ],
+        [
+          "ÄYLTS",
+          "OIL",
+          "SILMENI",
+          "SÄTELVI"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "OURS",
+          "SILMANUNLNTASÄIO"
+        ],
+        [
+          "SÄLTY",
+          "IOL",
+          "SILMIEN",
+          "EVÄLITS"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UORS",
+          "SILMUANIÄNOASLNT"
+        ],
+        [
+          "TSYÄL",
+          "IOL",
+          "SILMENI",
+          "VSLIÄTE"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UROS",
+          "SILMNUOANIATSLÄN"
+        ],
+        [
+          "YTSLÄ",
+          "OLI",
+          "SILMNEI",
+          "VTÄEILS"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "OURS",
+          "SILMNAUANOILTSÄN"
+        ],
+        [
+          "TSLÄY",
+          "ILO",
+          "SILMEIN",
+          "SLEIÄVT"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "RUOS",
+          "SILMATNALIOUNSÄN"
+        ],
+        [
+          "TLÄSY",
+          "LIO",
+          "SILMINE",
+          "TLVESIÄ"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "ORUS",
+          "SILMANOISAÄNUNLT"
+        ],
+        [
+          "SLTÄY",
+          "LOI",
+          "SILMENI",
+          "ÄVTELSI"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "ORUS",
+          "SILMOUSANANINLTÄ"
+        ],
+        [
+          "SLTYÄ",
+          "IOL",
+          "SILMNEI",
+          "ÄLITVES"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "ORUS",
+          "SILMUANTLNIASOÄN"
+        ],
+        [
+          "ÄYTLS",
+          "OLI",
+          "SILMEIN",
+          "LSVETÄI"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "ROUS",
+          "SILMÄUAOSNITNLAN"
+        ],
+        [
+          "LÄYTS",
+          "LOI",
+          "SILMNIE",
+          "ÄETISLV"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UROS",
+          "SILMANINSTALÄOUN"
+        ],
+        [
+          "ÄSLTY",
+          "OIL",
+          "SILMEIN",
+          "ÄTLESVI"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "ORUS",
+          "SILMTÄNSANANLOIU"
+        ],
+        [
+          "STLYÄ",
+          "ILO",
+          "SILMEIN",
+          "LSEÄTIV"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "OURS",
+          "SILMTNANSLAOÄUNI"
+        ],
+        [
+          "YTLÄS",
+          "OIL",
+          "SILMNEI",
+          "EÄLSITV"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UORS",
+          "SILMNTSÄOLUNAIAN"
+        ],
+        [
+          "ÄYLST",
+          "OLI",
+          "SILMENI",
+          "LVSEÄTI"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "RUOS",
+          "SILMUNSITÄNOLANA"
+        ],
+        [
+          "YTLÄS",
+          "OIL",
+          "SILMENI",
+          "ÄLETIVS"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "RUOS",
+          "SILMÄTNSINUNAOLA"
+        ],
+        [
+          "ÄLYST",
+          "IOL",
+          "SILMEIN",
+          "ETSVLIÄ"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UROS",
+          "SILMNANLAINÄUTSO"
+        ],
+        [
+          "TYLÄS",
+          "OIL",
+          "SILMIEN",
+          "ITELÄVS"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "ORUS",
+          "SILMNUOLASÄAINTN"
+        ],
+        [
+          "TÄLSY",
+          "ILO",
+          "SILMENI",
+          "TILVSÄE"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "OURS",
+          "SILMLAUNOSTINÄAN"
+        ],
+        [
+          "LYSÄT",
+          "OIL",
+          "SILMNIE",
+          "STIÄVEL"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UORS",
+          "SILMALÄNTASNUION"
+        ],
+        [
+          "ÄSYLT",
+          "OLI",
+          "SILMEIN",
+          "LIVTSÄE"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UORS",
+          "SILMNAINLUÄTSNOA"
+        ],
+        [
+          "LYÄST",
+          "OIL",
+          "SILMENI",
+          "SÄTEVIL"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UORS",
+          "SILMNISATNOÄNALU"
+        ],
+        [
+          "LÄSYT",
+          "OLI",
+          "SILMEIN",
+          "ILVSTÄE"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "ROUS",
+          "SILMIANTNULNAÄOS"
+        ],
+        [
+          "YÄTSL",
+          "IOL",
+          "SILMEIN",
+          "STIVLÄE"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UORS",
+          "SILMULTNANSONAÄI"
+        ],
+        [
+          "LYTSÄ",
+          "OIL",
+          "SILMENI",
+          "ÄTESILV"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UROS",
+          "SILMSNAÄNLNAUTIO"
+        ],
+        [
+          "TSYLÄ",
+          "OLI",
+          "SILMIEN",
+          "SVIÄETL"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "OURS",
+          "SILMUNLANATINSOÄ"
+        ],
+        [
+          "YTLÄS",
+          "ILO",
+          "SILMENI",
+          "LÄVTSEI"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "ROUS",
+          "SILMÄONASULINATN"
+        ],
+        [
+          "TSLÄY",
+          "ILO",
+          "SILMEIN",
+          "ÄSTLEIV"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UROS",
+          "SILMTNUÄANALSNIO"
+        ],
+        [
+          "ÄTLSY",
+          "OIL",
+          "SILMIEN",
+          "ÄISELVT"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UORS",
+          "SILMÄOUANTILSNAN"
+        ],
+        [
+          "SLÄTY",
+          "ILO",
+          "SILMIEN",
+          "TELIVÄS"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UROS",
+          "SILMTSNANONÄIALU"
+        ],
+        [
+          "YTÄLS",
+          "LIO",
+          "SILMNIE",
+          "SIÄTLEV"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "RUOS",
+          "SILMOÄNSALTNIUAN"
+        ],
+        [
+          "LYSÄT",
+          "LIO",
+          "SILMENI",
+          "ÄLSITVE"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UORS",
+          "SILMTLAINUSÄANON"
+        ],
+        [
+          "LYÄST",
+          "OIL",
+          "SILMNEI",
+          "VIÄETLS"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "OURS",
+          "SILMÄNSTIOLNANAU"
+        ],
+        [
+          "YLSTÄ",
+          "IOL",
+          "SILMEIN",
+          "STLEIÄV"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UORS",
+          "SILMNASÄTAOLUNIN"
+        ],
+        [
+          "ÄTYSL",
+          "OLI",
+          "SILMENI",
+          "ÄLTVESI"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "ORUS",
+          "SILMNTNUONSIAÄAL"
+        ],
+        [
+          "LÄTSY",
+          "OLI",
+          "SILMINE",
+          "TÄELISV"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "RUOS",
+          "SILMUÄNIATLNANOS"
+        ],
+        [
+          "TSYLÄ",
+          "IOL",
+          "SILMNIE",
+          "SEVÄTIL"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "OURS",
+          "SILMINUATOANÄLSN"
+        ],
+        [
+          "LSTÄY",
+          "ILO",
+          "SILMINE",
+          "IEÄSTLV"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UROS",
+          "SILMANÄALUTNOSIN"
+        ],
+        [
+          "YSÄLT",
+          "ILO",
+          "SILMNEI",
+          "SVLÄEIT"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UORS",
+          "SILMNUNASILNOATÄ"
+        ],
+        [
+          "ÄLSTY",
+          "IOL",
+          "SILMEIN",
+          "EÄISVTL"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "OURS",
+          "SILMANSALUNOTÄIN"
+        ],
+        [
+          "ÄSLYT",
+          "OIL",
+          "SILMINE",
+          "SILTEVÄ"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UORS",
+          "SILMONANTLNÄIUSA"
+        ],
+        [
+          "LSÄTY",
+          "OIL",
+          "SILMNEI",
+          "ÄISLVET"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "OURS",
+          "SILMOSUINAÄNALNT"
+        ],
+        [
+          "SLYÄT",
+          "ILO",
+          "SILMENI",
+          "SLTEIVÄ"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "ROUS",
+          "SILMITNANÄAOLSUN"
+        ],
+        [
+          "TÄLSY",
+          "LIO",
+          "SILMIEN",
+          "ESLTIÄV"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UROS",
+          "SILMNUOTNAIASÄLN"
+        ],
+        [
+          "YSLTÄ",
+          "OIL",
+          "SILMNEI",
+          "ÄELISVT"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UORS",
+          "SILMTANSÄLIONUAN"
+        ],
+        [
+          "YLSÄT",
+          "IOL",
+          "SILMEIN",
+          "TIEÄVLS"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "ROUS",
+          "SILMSONLAIUNAÄTN"
+        ],
+        [
+          "ÄSLYT",
+          "LIO",
+          "SILMINE",
+          "IVSTLEÄ"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "ORUS",
+          "SILMNATÄLSANUION"
+        ],
+        [
+          "TLÄYS",
+          "LIO",
+          "SILMIEN",
+          "ISTVLÄE"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "OURS",
+          "SILMNASUÄANOTNLI"
+        ],
+        [
+          "TSLÄY",
+          "LIO",
+          "SILMEIN",
+          "LIEÄSVT"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UROS",
+          "SILMANÄNUASIOLNT"
+        ],
+        [
+          "SYÄTL",
+          "IOL",
+          "SILMENI",
+          "TÄIEVLS"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "ORUS",
+          "SILMLIOTANANSÄUN"
+        ],
+        [
+          "LSYÄT",
+          "OLI",
+          "SILMIEN",
+          "SÄLTVIE"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UROS",
+          "SILMIAÄNUATNSNLO"
+        ],
+        [
+          "YÄLST",
+          "OIL",
+          "SILMEIN",
+          "TVSEÄIL"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "OURS",
+          "SILMÄNAIONASTNUL"
+        ],
+        [
+          "SÄYLT",
+          "IOL",
+          "SILMINE",
+          "ÄEVSLTI"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UORS",
+          "SILMÄSANAIONULTN"
+        ],
+        [
+          "LYSTÄ",
+          "OLI",
+          "SILMNEI",
+          "LÄVSEIT"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UORS",
+          "SILMAUOSNIATLNÄN"
+        ],
+        [
+          "ÄLTYS",
+          "LIO",
+          "SILMIEN",
+          "SETLVÄI"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UROS",
+          "SILMNUAÄNTNOLSIA"
+        ],
+        [
+          "LYSTÄ",
+          "LOI",
+          "SILMENI",
+          "LSÄIETV"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "OURS",
+          "SILMIUSLÄNAOTNAN"
+        ],
+        [
+          "SYLTÄ",
+          "OIL",
+          "SILMINE",
+          "SÄITLVE"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "OURS",
+          "SILMSAULNONIÄATN"
+        ],
+        [
+          "ÄYSTL",
+          "ILO",
+          "SILMINE",
+          "TÄVSLEI"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UROS",
+          "SILMNALNUATNIÄSO"
+        ],
+        [
+          "SÄLYT",
+          "LIO",
+          "SILMEIN",
+          "ELÄSIVT"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "ROUS",
+          "SILMANOTLNUÄIANS"
+        ],
+        [
+          "ÄYSLT",
+          "IOL",
+          "SILMNEI",
+          "TEILÄVS"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "ROUS",
+          "SILMLSOUNTIANANÄ"
+        ],
+        [
+          "YÄSTL",
+          "IOL",
+          "SILMEIN",
+          "TVÄIESL"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "ROUS",
+          "SILMÄALNSIAUONTN"
+        ],
+        [
+          "TYLÄS",
+          "IOL",
+          "SILMINE",
+          "ÄESLITV"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "OURS",
+          "SILMNIOLANANTSUÄ"
+        ],
+        [
+          "TSLÄY",
+          "OLI",
+          "SILMENI",
+          "EÄLSIVT"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "OURS",
+          "SILMSONÄATUANILN"
+        ],
+        [
+          "YSLTÄ",
+          "LOI",
+          "SILMIEN",
+          "ÄISLVET"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UORS",
+          "SILMTSAOLANUINÄN"
+        ],
+        [
+          "LYTÄS",
+          "LIO",
+          "SILMNIE",
+          "ÄITELSV"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UROS",
+          "SILMNANUIÄTASNOL"
+        ],
+        [
+          "LTYSÄ",
+          "OIL",
+          "SILMINE",
+          "ILTSVÄE"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "OURS",
+          "SILMULNATAOINSNÄ"
+        ],
+        [
+          "LTÄSY",
+          "LOI",
+          "SILMINE",
+          "TSLÄVEI"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "RUOS",
+          "SILMINONANLTAÄUS"
+        ],
+        [
+          "SYTLÄ",
+          "OLI",
+          "SILMEIN",
+          "EÄSIVTL"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UORS",
+          "SILMSTIUNÄANANLO"
+        ],
+        [
+          "TLYÄS",
+          "LOI",
+          "SILMENI",
+          "VSELÄIT"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "RUOS",
+          "SILMNÄIULANOTANS"
+        ],
+        [
+          "LÄYST",
+          "LIO",
+          "SILMIEN",
+          "ÄLTIVSE"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "ORUS",
+          "SILMUNTLSAÄNOINA"
+        ],
+        [
+          "LÄTYS",
+          "LOI",
+          "SILMINE",
+          "TVEISLÄ"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "ORUS",
+          "SILMNLTÄANOIUNSA"
+        ],
+        [
+          "STYÄL",
+          "ILO",
+          "SILMENI",
+          "VELTISÄ"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "OURS",
+          "SILMALATNSNINOÄU"
+        ],
+        [
+          "ÄYSLT",
+          "LOI",
+          "SILMNEI",
+          "SÄVTILE"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "ORUS",
+          "SILMOIANÄANLUSNT"
+        ],
+        [
+          "LÄTYS",
+          "OIL",
+          "SILMNEI",
+          "ÄLITVSE"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "ROUS",
+          "SILMINUAÄLTNSAON"
+        ],
+        [
+          "YLTSÄ",
+          "ILO",
+          "SILMNIE",
+          "TLEVSIÄ"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "ROUS",
+          "SILMUSLNATANOINÄ"
+        ],
+        [
+          "SÄYLT",
+          "LOI",
+          "SILMENI",
+          "LESVTÄI"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "OURS",
+          "SILMOSAUNINANÄTL"
+        ],
+        [
+          "LÄTSY",
+          "LIO",
+          "SILMNEI",
+          "TIEVSÄL"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "ROUS",
+          "SILMNITNAUOÄLNSA"
+        ],
+        [
+          "TSÄLY",
+          "LOI",
+          "SILMINE",
+          "SLÄVTIE"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UORS",
+          "SILMNLIASONTAÄNU"
+        ],
+        [
+          "TLYÄS",
+          "IOL",
+          "SILMEIN",
+          "ÄEILTVS"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "ROUS",
+          "SILMANSAITNÄNOUL"
+        ],
+        [
+          "TSLÄY",
+          "LIO",
+          "SILMINE",
+          "VÄEITLS"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "ORUS",
+          "SILMLNOTIANSUNÄA"
+        ],
+        [
+          "TLSÄY",
+          "LIO",
+          "SILMIEN",
+          "ELTSVIÄ"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UROS",
+          "SILMNÄANAOUNSLIT"
+        ],
+        [
+          "ÄLTYS",
+          "LOI",
+          "SILMEIN",
+          "ÄTLVESI"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "OURS",
+          "SILMUNÄTNALISNOA"
+        ],
+        [
+          "LYSTÄ",
+          "LIO",
+          "SILMIEN",
+          "LIVSETÄ"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UROS",
+          "SILMONANÄNUTSALI"
+        ],
+        [
+          "SÄTYL",
+          "ILO",
+          "SILMNIE",
+          "IÄTSLVE"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "RUOS",
+          "SILMANSNAIÄNOLTU"
+        ],
+        [
+          "TLSÄY",
+          "LOI",
+          "SILMNEI",
+          "VÄSIELT"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UORS",
+          "SILMUNTNÄALONSIA"
+        ],
+        [
+          "YTÄSL",
+          "OLI",
+          "SILMIEN",
+          "IÄLSETV"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "ORUS",
+          "SILMTNUISNANÄLAO"
+        ],
+        [
+          "STÄLY",
+          "IOL",
+          "SILMNIE",
+          "VEITSÄL"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "ROUS",
+          "SILMSTIAUOLNÄNAN"
+        ],
+        [
+          "LYTSÄ",
+          "LIO",
+          "SILMENI",
+          "VILESTÄ"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "OURS",
+          "SILMLNIASAUNTÄON"
+        ],
+        [
+          "TÄLYS",
+          "IOL",
+          "SILMENI",
+          "ÄELVIST"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "ROUS",
+          "SILMUNOIALAÄNTSN"
+        ],
+        [
+          "LTSYÄ",
+          "ILO",
+          "SILMEIN",
+          "SEVITÄL"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "OURS",
+          "SILMNSUTANILÄANO"
+        ],
+        [
+          "LSTÄY",
+          "IOL",
+          "SILMINE",
+          "ÄLTSEVI"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UORS",
+          "SILMÄIAUNANONSTL"
+        ],
+        [
+          "STYLÄ",
+          "LOI",
+          "SILMIEN",
+          "TLSÄIVE"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "OURS",
+          "SILMNOAIALNTSUNÄ"
+        ],
+        [
+          "ÄLSYT",
+          "IOL",
+          "SILMNEI",
+          "SEVTLIÄ"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UORS",
+          "SILMOUILANTÄANSN"
+        ],
+        [
+          "YTLSÄ",
+          "LIO",
+          "SILMIEN",
+          "SLTIÄEV"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UROS",
+          "SILMTNALNÄSAUION"
+        ],
+        [
+          "TYSÄL",
+          "OLI",
+          "SILMNEI",
+          "ÄILTESV"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "OURS",
+          "SILMATUNLANSOÄNI"
+        ],
+        [
+          "TSYÄL",
+          "ILO",
+          "SILMIEN",
+          "LSIVTEÄ"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "RUOS",
+          "SILMTLIÄNSANAUON"
+        ],
+        [
+          "LYÄTS",
+          "LOI",
+          "SILMNIE",
+          "IVSLETÄ"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "RUOS",
+          "SILMNUÄANLAINSTO"
+        ],
+        [
+          "YTÄSL",
+          "OLI",
+          "SILMENI",
+          "ÄISETLV"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UROS",
+          "SILMSNATIAOUÄNLN"
+        ],
+        [
+          "SLÄYT",
+          "LOI",
+          "SILMEIN",
+          "TIÄVLSE"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "OURS",
+          "SILMNLAÄUNITNAOS"
+        ],
+        [
+          "YLÄTS",
+          "IOL",
+          "SILMIEN",
+          "ÄSITVLE"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UROS",
+          "SILMUATONILNSANÄ"
+        ],
+        [
+          "LTYÄS",
+          "LIO",
+          "SILMEIN",
+          "SVLTEÄI"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UROS",
+          "SILMÄNUNTSLOIANA"
+        ],
+        [
+          "YTÄSL",
+          "ILO",
+          "SILMEIN",
+          "VÄILSET"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "OURS",
+          "SILMNOLNÄSATAIUN"
+        ],
+        [
+          "YTSLÄ",
+          "LIO",
+          "SILMINE",
+          "LVISETÄ"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "ROUS",
+          "SILMANÄSNTNIUAOL"
+        ],
+        [
+          "ÄSLTY",
+          "OLI",
+          "SILMENI",
+          "TSVIELÄ"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "ROUS",
+          "SILMITUÄANAONSNL"
+        ],
+        [
+          "ÄSYLT",
+          "OIL",
+          "SILMNEI",
+          "SVEILTÄ"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "ORUS",
+          "SILMINAÄUSNLOATN"
+        ],
+        [
+          "ÄLYST",
+          "ILO",
+          "SILMNIE",
+          "ÄLTIVSE"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UROS",
+          "SILMUÄLIASNOTNAN"
+        ],
+        [
+          "LÄTYS",
+          "ILO",
+          "SILMENI",
+          "VSELTÄI"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "ROUS",
+          "SILMAIOLNSNAUTNÄ"
+        ],
+        [
+          "YTÄLS",
+          "OLI",
+          "SILMNEI",
+          "LÄTVEIS"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "OURS",
+          "SILMLNOTUNANASÄI"
+        ],
+        [
+          "LÄTSY",
+          "OIL",
+          "SILMEIN",
+          "ITLVÄSE"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "RUOS",
+          "SILMOAUTNINANSLÄ"
+        ],
+        [
+          "SÄYTL",
+          "OIL",
+          "SILMNEI",
+          "ETÄLVIS"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UROS",
+          "SILMTONASÄNUINLA"
+        ],
+        [
+          "ÄTLYS",
+          "OLI",
+          "SILMINE",
+          "TILÄESV"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "RUOS",
+          "SILMNATIOANSUNÄL"
+        ],
+        [
+          "LTÄSY",
+          "OLI",
+          "SILMEIN",
+          "SVÄETLI"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "ROUS",
+          "SILMTUNOSALÄNANI"
+        ],
+        [
+          "ÄLYST",
+          "OIL",
+          "SILMENI",
+          "ETVÄLIS"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UORS",
+          "SILMNLUTNAOSNÄIA"
+        ],
+        [
+          "TÄLYS",
+          "ILO",
+          "SILMNIE",
+          "ÄSVEILT"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "ROUS",
+          "SILMIAUAONTNSÄLN"
+        ],
+        [
+          "ÄTSLY",
+          "IOL",
+          "SILMIEN",
+          "ISTEVÄL"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "OURS",
+          "SILMLNSITAÄOUNAN"
+        ],
+        [
+          "TSLYÄ",
+          "LOI",
+          "SILMINE",
+          "ITSLVÄE"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "ROUS",
+          "SILMOTÄNUNAIALNS"
+        ],
+        [
+          "ÄSYTL",
+          "IOL",
+          "SILMIEN",
+          "TIÄLESV"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UORS",
+          "SILMNANIÄTUANLOS"
+        ],
+        [
+          "LÄYST",
+          "LIO",
+          "SILMIEN",
+          "VELTSÄI"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UORS",
+          "SILMUONTSANANIÄL"
+        ],
+        [
+          "SYÄLT",
+          "OLI",
+          "SILMENI",
+          "TIÄVLES"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UROS",
+          "SILMOALNISNUNTÄA"
+        ],
+        [
+          "YLSTÄ",
+          "LOI",
+          "SILMENI",
+          "LIÄSTVE"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "RUOS",
+          "SILMNOLUIASÄTNAN"
+        ],
+        [
+          "TYLSÄ",
+          "OLI",
+          "SILMEIN",
+          "SILEÄVT"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "ROUS",
+          "SILMAONTÄANILNSU"
+        ],
+        [
+          "TSÄLY",
+          "ILO",
+          "SILMNEI",
+          "SVILÄET"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "ORUS",
+          "SILMNINUAÄTSLOAN"
+        ],
+        [
+          "STYÄL",
+          "IOL",
+          "SILMINE",
+          "VLIÄTSE"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "RUOS",
+          "SILMSNAULONANÄTI"
+        ],
+        [
+          "TLÄSY",
+          "LIO",
+          "SILMNEI",
+          "ESVTÄIL"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "ROUS",
+          "SILMSANUTONÄANIL"
+        ],
+        [
+          "LÄYST",
+          "OLI",
+          "SILMIEN",
+          "ELTVÄIS"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "RUOS",
+          "SILMIAÄONSNLATNU"
+        ],
+        [
+          "ÄLYTS",
+          "LIO",
+          "SILMINE",
+          "TISEVLÄ"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UORS",
+          "SILMOTNUNLSNAÄIA"
+        ],
+        [
+          "TÄSYL",
+          "ILO",
+          "SILMINE",
+          "LÄTVIES"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "ORUS",
+          "SILMOUNATLÄANINS"
+        ],
+        [
+          "TLSYÄ",
+          "LOI",
+          "SILMNIE",
+          "VTILÄSE"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "ROUS",
+          "SILMNIOAÄANTULNS"
+        ],
+        [
+          "TLSYÄ",
+          "LIO",
+          "SILMNEI",
+          "VTELSÄI"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "ROUS",
+          "SILMNAUINLTÄSAON"
+        ],
+        [
+          "SLTÄY",
+          "OIL",
+          "SILMINE",
+          "VTEÄISL"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UORS",
+          "SILMATNÄUSINOLAN"
+        ],
+        [
+          "SÄTLY",
+          "LIO",
+          "SILMIEN",
+          "LÄVSITE"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UROS",
+          "SILMASNILTÄNONAU"
+        ],
+        [
+          "TÄLYS",
+          "ILO",
+          "SILMEIN",
+          "ESTILÄV"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UROS",
+          "SILMNLOSTNINUAÄA"
+        ],
+        [
+          "ÄYSTL",
+          "ILO",
+          "SILMIEN",
+          "ISTÄVLE"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "ORUS",
+          "SILMSANTÄONLUANI"
+        ],
+        [
+          "SÄLYT",
+          "OIL",
+          "SILMINE",
+          "ÄTVSELI"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UORS",
+          "SILMAÄNLNAISTUON"
+        ],
+        [
+          "LYSTÄ",
+          "OIL",
+          "SILMIEN",
+          "LTESÄIV"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "RUOS",
+          "SILMNLNIUOATAÄSN"
+        ],
+        [
+          "LÄTSY",
+          "OIL",
+          "SILMEIN",
+          "VSIÄELT"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "OURS",
+          "SILMUAÄNTAILNSON"
+        ],
+        [
+          "LYSÄT",
+          "IOL",
+          "SILMEIN",
+          "ÄVILTES"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UORS",
+          "SILMNALNTUAINÄOS"
+        ],
+        [
+          "ÄYLTS",
+          "LIO",
+          "SILMNIE",
+          "VITSLÄE"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UORS",
+          "SILMONATULNÄNASI"
+        ],
+        [
+          "ÄLTYS",
+          "ILO",
+          "SILMNIE",
+          "SILVÄTE"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "OURS",
+          "SILMIUNLONSÄANTA"
+        ],
+        [
+          "ÄSYLT",
+          "LIO",
+          "SILMENI",
+          "ÄESTLIV"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "ROUS",
+          "SILMÄSALONIUANTN"
+        ],
+        [
+          "LSTÄY",
+          "LOI",
+          "SILMEIN",
+          "ÄSITLVE"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "OURS",
+          "SILMILNASÄTNOAUN"
+        ],
+        [
+          "TYLÄS",
+          "IOL",
+          "SILMEIN",
+          "LSITVÄE"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "ROUS",
+          "SILMLSNÄTNAUNOAI"
+        ],
+        [
+          "SLÄTY",
+          "LIO",
+          "SILMNIE",
+          "ÄSILTVE"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "RUOS",
+          "SILMNÄSNILNAUAOT"
+        ],
+        [
+          "YSLTÄ",
+          "OLI",
+          "SILMNIE",
+          "TISÄELV"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "RUOS",
+          "SILMLUINANANOTSÄ"
+        ],
+        [
+          "STYÄL",
+          "IOL",
+          "SILMNIE",
+          "VÄTLIES"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UORS",
+          "SILMOÄUNSANAINTL"
+        ],
+        [
+          "TSÄLY",
+          "IOL",
+          "SILMINE",
+          "VTÄIESL"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "RUOS",
+          "SILMSÄANUNOLNIAT"
+        ],
+        [
+          "ÄLYTS",
+          "OIL",
+          "SILMNIE",
+          "ÄVESILT"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UORS",
+          "SILMNTNALOÄISUAN"
+        ],
+        [
+          "ÄLSYT",
+          "OIL",
+          "SILMIEN",
+          "LVSIÄTE"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UORS",
+          "SILMLNATAOSUNÄNI"
+        ],
+        [
+          "TYÄSL",
+          "ILO",
+          "SILMNIE",
+          "VÄSITLE"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "OURS",
+          "SILMLANTSONINUAÄ"
+        ],
+        [
+          "LTSÄY",
+          "LOI",
+          "SILMNIE",
+          "LVESIÄT"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "ROUS",
+          "SILMLTANIÄNOSNAU"
+        ],
+        [
+          "ÄTSLY",
+          "ILO",
+          "SILMIEN",
+          "TESVLÄI"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UROS",
+          "SILMSÄLNANOUNIAT"
+        ],
+        [
+          "LÄTSY",
+          "IOL",
+          "SILMIEN",
+          "IVEÄSLT"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UORS",
+          "SILMAOINANSULÄNT"
+        ],
+        [
+          "STÄLY",
+          "LOI",
+          "SILMNIE",
+          "IVÄSETL"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "RUOS",
+          "SILMANOLINSNTÄAU"
+        ],
+        [
+          "SYÄTL",
+          "OLI",
+          "SILMINE",
+          "SLTIÄVE"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "RUOS",
+          "SILMTNUANAIOÄLNS"
+        ],
+        [
+          "TÄSYL",
+          "ILO",
+          "SILMIEN",
+          "ISÄTVLE"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UROS",
+          "SILMUNLSANTNAIÄO"
+        ],
+        [
+          "ÄTSLY",
+          "LIO",
+          "SILMIEN",
+          "VÄLISET"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "RUOS",
+          "SILMTLOAUNÄNIASN"
+        ],
+        [
+          "LYTSÄ",
+          "OLI",
+          "SILMIEN",
+          "LVTÄISE"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "ORUS",
+          "SILMSTOLNANIAUNÄ"
+        ],
+        [
+          "YTSLÄ",
+          "LIO",
+          "SILMIEN",
+          "LÄISEVT"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "ROUS",
+          "SILMNANUTLNSÄAOI"
+        ],
+        [
+          "YLSÄT",
+          "LIO",
+          "SILMEIN",
+          "LESTIVÄ"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "OURS",
+          "SILMNONLAUSNAÄIT"
+        ],
+        [
+          "SYLÄT",
+          "ILO",
+          "SILMINE",
+          "ÄETLVIS"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UORS",
+          "SILMLSNANINUTOÄA"
+        ],
+        [
+          "YÄTSL",
+          "ILO",
+          "SILMINE",
+          "ÄTILVES"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "ORUS",
+          "SILMNOTINAÄSLUNA"
+        ],
+        [
+          "LTSYÄ",
+          "ILO",
+          "SILMENI",
+          "TÄSIVLE"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "RUOS",
+          "SILMÄSAOUNTALNIN"
+        ],
+        [
+          "YLÄST",
+          "LIO",
+          "SILMIEN",
+          "ILSVÄTE"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "ROUS",
+          "SILMLITNSUANÄNAO"
+        ],
+        [
+          "SYÄTL",
+          "IOL",
+          "SILMENI",
+          "SILTÄVE"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "OURS",
+          "SILMANSNOALITUÄN"
+        ],
+        [
+          "YÄLTS",
+          "OLI",
+          "SILMEIN",
+          "LÄESTIV"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UORS",
+          "SILMNÄONTINSAULA"
+        ],
+        [
+          "YLÄST",
+          "ILO",
+          "SILMNEI",
+          "STVLÄIE"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "RUOS",
+          "SILMNUANIÄNASTLO"
+        ],
+        [
+          "LYSÄT",
+          "OIL",
+          "SILMIEN",
+          "TIÄVSEL"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UROS",
+          "SILMSTNLAÄNIANOU"
+        ],
+        [
+          "LÄSYT",
+          "LOI",
+          "SILMNIE",
+          "SÄVTIEL"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UROS",
+          "SILMNTINÄSALNOAU"
+        ],
+        [
+          "STÄLY",
+          "OLI",
+          "SILMNIE",
+          "LVSIETÄ"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UROS",
+          "SILMANSONUAILNTÄ"
+        ],
+        [
+          "SLTYÄ",
+          "LIO",
+          "SILMNIE",
+          "VSTÄLEI"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "RUOS",
+          "SILMASUNLNÄTOANI"
+        ],
+        [
+          "LTÄYS",
+          "OLI",
+          "SILMIEN",
+          "STILÄVE"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UORS",
+          "SILMNALUINTAOÄSN"
+        ],
+        [
+          "TÄYSL",
+          "OLI",
+          "SILMENI",
+          "LIVTESÄ"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UROS",
+          "SILMLOÄNANASITNU"
+        ],
+        [
+          "YLTÄS",
+          "OLI",
+          "SILMEIN",
+          "EISÄTVL"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UROS",
+          "SILMNAILNUOÄASTN"
+        ],
+        [
+          "YLSÄT",
+          "LIO",
+          "SILMINE",
+          "TÄSIVLE"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "RUOS",
+          "SILMIUTNLANÄSOAN"
+        ],
+        [
+          "YTLÄS",
+          "LOI",
+          "SILMENI",
+          "VÄSETIL"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "OURS",
+          "SILMATÄNINONUSAL"
+        ],
+        [
+          "SÄLYT",
+          "LIO",
+          "SILMNIE",
+          "ILÄVEST"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "ROUS",
+          "SILMANLUÄIOTNSNA"
+        ],
+        [
+          "LTSÄY",
+          "IOL",
+          "SILMEIN",
+          "ÄESLITV"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UORS",
+          "SILMAÄUNTOAINSNL"
+        ],
+        [
+          "SLYTÄ",
+          "OLI",
+          "SILMENI",
+          "LTVSEÄI"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UROS",
+          "SILMLSANOINUATNÄ"
+        ],
+        [
+          "LTSYÄ",
+          "LIO",
+          "SILMNIE",
+          "TSVELIÄ"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UROS",
+          "SILMTAÄLNUAONINS"
+        ],
+        [
+          "TYLSÄ",
+          "LOI",
+          "SILMNIE",
+          "LESITÄV"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UROS",
+          "SILMÄNSANOTULIAN"
+        ],
+        [
+          "YÄSTL",
+          "OIL",
+          "SILMNIE",
+          "IÄVSLTE"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "ROUS",
+          "SILMUNIAÄNSTALON"
+        ],
+        [
+          "TÄYLS",
+          "LIO",
+          "SILMNEI",
+          "LSTVÄEI"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UROS",
+          "SILMINÄSNAONUTAL"
+        ],
+        [
+          "LTSYÄ",
+          "OLI",
+          "SILMENI",
+          "SVETLIÄ"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "ORUS",
+          "SILMANOUITANSÄNL"
+        ],
+        [
+          "ÄTLYS",
+          "ILO",
+          "SILMENI",
+          "LESVTÄI"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UORS",
+          "SILMNAOSTUÄLNINA"
+        ],
+        [
+          "ÄLSTY",
+          "LOI",
+          "SILMIEN",
+          "ÄETSILV"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UROS",
+          "SILMAUNTANINOÄLS"
+        ],
+        [
+          "SÄYTL",
+          "ILO",
+          "SILMNIE",
+          "VTIESÄL"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "ORUS",
+          "SILMÄNOAUALNTINS"
+        ],
+        [
+          "SLTYÄ",
+          "IOL",
+          "SILMEIN",
+          "TEVLISÄ"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "ORUS",
+          "SILMATLNSIOÄNAUN"
+        ],
+        [
+          "SYTLÄ",
+          "LOI",
+          "SILMIEN",
+          "TIELVSÄ"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "ROUS",
+          "SILMANITÄSOLNUNA"
+        ],
+        [
+          "TLSÄY",
+          "IOL",
+          "SILMIEN",
+          "ITVEÄSL"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "UORS",
+          "SILMNUINLNOÄATSA"
+        ],
+        [
+          "YTÄLS",
+          "ILO",
+          "SILMEIN",
+          "ESVÄTIL"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": [
+        [
+          "OURS",
+          "SILMSNÄNOATUILNA"
+        ],
+        [
+          "ÄYLTS",
+          "OLI",
+          "SILMEIN",
+          "TEVIÄLS"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "solos": [
+        [
+          0,
+          0
+        ]
+      ]
+    }
+  ],
+  "elapsed_seconds": 2.024815958
+}
