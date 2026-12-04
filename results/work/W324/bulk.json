@@ -1,0 +1,27 @@
+{
+  "recorded_utc": "2026-12-04T23:55:50Z",
+  "python": "3.9.6",
+  "commands_from_repository_root": [
+    "mkdir -p generated/work_W324 results/work/W324",
+    "python3 -B scripts/work/W324/plants.py generate",
+    "python3 -B scripts/work/W324/plants.py score",
+    "python3 -B scripts/work/W324/replay.py plants",
+    "python3 -B scripts/work/W324/role_orbit.py",
+    "python3 -B scripts/work/W324/trial.py",
+    "python3 -B scripts/work/W324/replay.py eye"
+  ],
+  "files": {
+    "generated/work_W324/packets.json": {
+      "bytes": 135426,
+      "sha256": "4eae1144918f998fd0b21d479ac076f20032e4cd99c579f9ea387f2f441324cb"
+    },
+    "generated/work_W324/answers.json": {
+      "bytes": 68582,
+      "sha256": "3d7b49b43d6215b85b145b2b0b7c4550211e65673f490a3665905bd3aae4431c"
+    },
+    "generated/work_W324/scored.json": {
+      "bytes": 512296,
+      "sha256": "5efc420d525d3e17773a747c87ecea146ffe54d23bdeaeb2c3ec40cf35c52101"
+    }
+  }
+}
