@@ -1,0 +1,558 @@
+{
+  "utc_start": "2026-12-03T23:47:28Z",
+  "utc_end": "2026-12-03T23:50:00Z",
+  "elapsed_seconds": 151.583500041,
+  "source_pins": [
+    {
+      "path": "data/reference_texts/kalevala_english_pg5186.txt",
+      "bytes": 870311,
+      "sha256": "e98322160b0161120f0d0ceda251ca7f12a38915d33db6d9517734f4489d6017"
+    },
+    {
+      "path": "data/reference_texts/kalevala_finnish_pg7000.txt",
+      "bytes": 658382,
+      "sha256": "23e57fdc123b738f49e31a68ceef2b74b77a83baa0359ffd820f682905283631"
+    }
+  ],
+  "atlas_pin": {
+    "path": "notes/EYE_PASSAGE_CONTEXT_ATLAS_20261029.md",
+    "bytes": 9698,
+    "sha256": "23ea8cca8bb96d5bee26eada1702ffeadc6b15424a71be80dd795fcb53dbbf40"
+  },
+  "seed": 20262203201,
+  "geometry_cells": {
+    "full": [
+      74,
+      78,
+      93,
+      77,
+      112,
+      99,
+      94,
+      95,
+      89
+    ],
+    "masked": [
+      49,
+      23,
+      33,
+      77,
+      84,
+      99,
+      43,
+      19,
+      21
+    ]
+  },
+  "qualification": {
+    "full": [
+      {
+        "steps": [
+          1,
+          2,
+          3
+        ],
+        "correct_flags": 16,
+        "paired_flags": 0,
+        "wrong_flags": 0,
+        "qualified": false
+      },
+      {
+        "steps": [
+          2,
+          5,
+          7,
+          3,
+          1
+        ],
+        "correct_flags": 23,
+        "paired_flags": 0,
+        "wrong_flags": 0,
+        "qualified": true
+      }
+    ],
+    "masked": [
+      {
+        "steps": [
+          1,
+          2,
+          3
+        ],
+        "correct_flags": 5,
+        "paired_flags": 0,
+        "wrong_flags": 0,
+        "qualified": false
+      },
+      {
+        "steps": [
+          2,
+          5,
+          7,
+          3,
+          1
+        ],
+        "correct_flags": 5,
+        "paired_flags": 0,
+        "wrong_flags": 0,
+        "qualified": false
+      }
+    ]
+  },
+  "eye": {
+    "full": {
+      "seeds": [
+        18093500060226322790,
+        199090004868327130
+      ],
+      "counts": [
+        {
+          "training": {
+            "targets": 560,
+            "controls": 1150,
+            "panel_pairs": 15,
+            "strata": 45,
+            "lags": [
+              [
+                -83,
+                18
+              ],
+              [
+                -41,
+                202
+              ],
+              [
+                41,
+                273
+              ],
+              [
+                83,
+                67
+              ]
+            ],
+            "matched_targets": 9,
+            "expected_from_matched_lags": 5.188608058608058,
+            "expected_exact": "141649/27300",
+            "excess": 0.006806057038199895,
+            "powered": true
+          },
+          "holdout": {
+            "targets": 122,
+            "controls": 246,
+            "panel_pairs": 3,
+            "strata": 12,
+            "lags": [
+              [
+                -83,
+                10
+              ],
+              [
+                -41,
+                54
+              ],
+              [
+                41,
+                50
+              ],
+              [
+                83,
+                8
+              ]
+            ],
+            "matched_targets": 0,
+            "expected_from_matched_lags": 1.5285714285714285,
+            "expected_exact": "107/70",
+            "excess": -0.01252927400468384,
+            "powered": true
+          },
+          "tail_numerators": {
+            "permutation": 398,
+            "circular": 400
+          },
+          "flag": false
+        },
+        {
+          "training": {
+            "targets": 1278,
+            "controls": 5166,
+            "panel_pairs": 15,
+            "strata": 160,
+            "lags": [
+              [
+                -93,
+                4
+              ],
+              [
+                -69,
+                41
+              ],
+              [
+                -68,
+                41
+              ],
+              [
+                -47,
+                101
+              ],
+              [
+                -24,
+                166
+              ],
+              [
+                -23,
+                176
+              ],
+              [
+                23,
+                210
+              ],
+              [
+                24,
+                201
+              ],
+              [
+                47,
+                144
+              ],
+              [
+                68,
+                84
+              ],
+              [
+                69,
+                84
+              ],
+              [
+                93,
+                26
+              ]
+            ],
+            "matched_targets": 13,
+            "expected_from_matched_lags": 14.86850301727524,
+            "expected_exact": "118316112519136629/7957499983802600",
+            "excess": -0.0014620524391825037,
+            "powered": true
+          },
+          "holdout": {
+            "targets": 276,
+            "controls": 1122,
+            "panel_pairs": 3,
+            "strata": 32,
+            "lags": [
+              [
+                -93,
+                1
+              ],
+              [
+                -69,
+                16
+              ],
+              [
+                -68,
+                15
+              ],
+              [
+                -47,
+                27
+              ],
+              [
+                -24,
+                42
+              ],
+              [
+                -23,
+                42
+              ],
+              [
+                23,
+                40
+              ],
+              [
+                24,
+                40
+              ],
+              [
+                47,
+                25
+              ],
+              [
+                68,
+                13
+              ],
+              [
+                69,
+                14
+              ],
+              [
+                93,
+                1
+              ]
+            ],
+            "matched_targets": 1,
+            "expected_from_matched_lags": 3.175747855715768,
+            "expected_exact": "245950099/77446356",
+            "excess": -0.007883144404767275,
+            "powered": true
+          },
+          "tail_numerators": {
+            "permutation": 385,
+            "circular": 389
+          },
+          "flag": false
+        }
+      ],
+      "reference_sizes": {
+        "permutation": 399,
+        "circular": 399
+      }
+    },
+    "masked": {
+      "seeds": [
+        15256257867376968468,
+        14455972993370043819
+      ],
+      "counts": [
+        {
+          "training": {
+            "targets": 249,
+            "controls": 517,
+            "panel_pairs": 15,
+            "strata": 41,
+            "lags": [
+              [
+                -83,
+                18
+              ],
+              [
+                -41,
+                93
+              ],
+              [
+                41,
+                93
+              ],
+              [
+                83,
+                45
+              ]
+            ],
+            "matched_targets": 6,
+            "expected_from_matched_lags": 1.9019138755980862,
+            "expected_exact": "795/418",
+            "excess": 0.01645817720643339,
+            "powered": true
+          },
+          "holdout": {
+            "targets": 13,
+            "controls": 30,
+            "panel_pairs": 3,
+            "strata": 6,
+            "lags": [
+              [
+                -83,
+                6
+              ],
+              [
+                83,
+                7
+              ]
+            ],
+            "matched_targets": 0,
+            "expected_from_matched_lags": 0.0,
+            "expected_exact": "0",
+            "excess": 0.0,
+            "powered": true
+          },
+          "tail_numerators": {},
+          "flag": false
+        },
+        {
+          "training": {
+            "targets": 597,
+            "controls": 2387,
+            "panel_pairs": 15,
+            "strata": 151,
+            "lags": [
+              [
+                -93,
+                4
+              ],
+              [
+                -69,
+                38
+              ],
+              [
+                -68,
+                38
+              ],
+              [
+                -47,
+                53
+              ],
+              [
+                -24,
+                63
+              ],
+              [
+                -23,
+                62
+              ],
+              [
+                23,
+                89
+              ],
+              [
+                24,
+                76
+              ],
+              [
+                47,
+                52
+              ],
+              [
+                68,
+                52
+              ],
+              [
+                69,
+                50
+              ],
+              [
+                93,
+                20
+              ]
+            ],
+            "matched_targets": 9,
+            "expected_from_matched_lags": 8.637428544836856,
+            "expected_exact": "1648313998979/190833879600",
+            "excess": 0.0006073223704575258,
+            "powered": true
+          },
+          "holdout": {
+            "targets": 15,
+            "controls": 69,
+            "panel_pairs": 3,
+            "strata": 11,
+            "lags": [
+              [
+                -93,
+                1
+              ],
+              [
+                -24,
+                2
+              ],
+              [
+                -23,
+                3
+              ],
+              [
+                47,
+                1
+              ],
+              [
+                68,
+                3
+              ],
+              [
+                69,
+                4
+              ],
+              [
+                93,
+                1
+              ]
+            ],
+            "matched_targets": 0,
+            "expected_from_matched_lags": 0.14285714285714285,
+            "expected_exact": "1/7",
+            "excess": -0.009523809523809525,
+            "powered": true
+          },
+          "tail_numerators": {},
+          "flag": false
+        }
+      ],
+      "reference_sizes": {}
+    }
+  },
+  "w129_period_17": {
+    "0": {
+      "opportunities": 42,
+      "matches": 7,
+      "rotation_opportunities": [
+        42,
+        42
+      ],
+      "rotation_matches": [
+        7,
+        7
+      ]
+    },
+    "85": {
+      "opportunities": 41,
+      "matches": 0,
+      "rotation_opportunities": [
+        0,
+        0
+      ],
+      "rotation_matches": [
+        0,
+        0
+      ]
+    },
+    "34": {
+      "opportunities": 2,
+      "matches": 0,
+      "rotation_opportunities": [
+        0,
+        0
+      ],
+      "rotation_matches": [
+        0,
+        0
+      ]
+    },
+    "17": {
+      "opportunities": 21,
+      "matches": 1,
+      "rotation_opportunities": [
+        0,
+        0
+      ],
+      "rotation_matches": [
+        0,
+        0
+      ]
+    },
+    "68": {
+      "opportunities": 23,
+      "matches": 0,
+      "rotation_opportunities": [
+        0,
+        3
+      ],
+      "rotation_matches": [
+        0,
+        0
+      ]
+    },
+    "51": {
+      "opportunities": 8,
+      "matches": 0,
+      "rotation_opportunities": [
+        0,
+        0
+      ],
+      "rotation_matches": [
+        0,
+        0
+      ]
+    }
+  },
+  "calibration_reference_packets": 114912,
+  "case_archive": {
+    "path": "generated/work_W201/scratch/lag_cases.json",
+    "bytes": 400037,
+    "sha256": "dc2050c6d2cb429340ce4d1a0efc74899bb404fe3a6eb6e7b12df642bfd5c382"
+  }
+}
