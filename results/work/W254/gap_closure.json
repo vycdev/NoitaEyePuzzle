@@ -1,0 +1,9024 @@
+{
+  "chain": {
+    "clean": {
+      "complete": true,
+      "conflict": null,
+      "cpu_seconds": 0.014917000000000014,
+      "deduced_arrows": 5,
+      "passes": 2,
+      "relators": [
+        {
+          "fixed_labels": [
+            0,
+            2
+          ],
+          "word": [
+            0,
+            3
+          ]
+        },
+        {
+          "fixed_labels": [
+            4,
+            6
+          ],
+          "word": [
+            2,
+            5
+          ]
+        }
+      ],
+      "reverse_order_replay": true,
+      "trace": [
+        {
+          "gap": 0,
+          "letter": 0,
+          "source": 4,
+          "start": 4,
+          "target": 5,
+          "word": [
+            0,
+            3
+          ]
+        },
+        {
+          "gap": 0,
+          "letter": 0,
+          "source": 6,
+          "start": 6,
+          "target": 7,
+          "word": [
+            0,
+            3
+          ]
+        },
+        {
+          "gap": 1,
+          "letter": 3,
+          "source": 11,
+          "start": 10,
+          "target": 10,
+          "word": [
+            0,
+            3
+          ]
+        },
+        {
+          "gap": 1,
+          "letter": 5,
+          "source": 1,
+          "start": 0,
+          "target": 0,
+          "word": [
+            2,
+            5
+          ]
+        },
+        {
+          "gap": 1,
+          "letter": 5,
+          "source": 3,
+          "start": 2,
+          "target": 2,
+          "word": [
+            2,
+            5
+          ]
+        }
+      ]
+    },
+    "mutant": {
+      "complete": true,
+      "conflict": {
+        "gap": 1,
+        "kind": "range_conflict",
+        "letter": 5,
+        "present_source": 12,
+        "source": 11,
+        "start": 10,
+        "target": 10,
+        "word": [
+          2,
+          5
+        ]
+      },
+      "cpu_seconds": 0.013029000000000013,
+      "deduced_arrows": 5,
+      "passes": 1,
+      "relators": [
+        {
+          "fixed_labels": [
+            0,
+            2
+          ],
+          "word": [
+            0,
+            3
+          ]
+        },
+        {
+          "fixed_labels": [
+            4,
+            6
+          ],
+          "word": [
+            2,
+            5
+          ]
+        }
+      ],
+      "reverse_order_replay": true,
+      "trace": [
+        {
+          "gap": 0,
+          "letter": 0,
+          "source": 4,
+          "start": 4,
+          "target": 5,
+          "word": [
+            0,
+            3
+          ]
+        },
+        {
+          "gap": 0,
+          "letter": 0,
+          "source": 6,
+          "start": 6,
+          "target": 7,
+          "word": [
+            0,
+            3
+          ]
+        },
+        {
+          "gap": 1,
+          "letter": 3,
+          "source": 11,
+          "start": 10,
+          "target": 10,
+          "word": [
+            0,
+            3
+          ]
+        },
+        {
+          "gap": 1,
+          "letter": 5,
+          "source": 1,
+          "start": 0,
+          "target": 0,
+          "word": [
+            2,
+            5
+          ]
+        },
+        {
+          "gap": 1,
+          "letter": 5,
+          "source": 3,
+          "start": 2,
+          "target": 2,
+          "word": [
+            2,
+            5
+          ]
+        }
+      ]
+    },
+    "mutant_triple_check": {
+      "collision_endpoint_pairs": 0,
+      "collision_fibres": 0,
+      "complete": true,
+      "component_size_histogram": {
+        "2": 36
+      },
+      "cpu_seconds": 0.0024260000000000115,
+      "forward_edges": 36,
+      "independent_component_equality": true,
+      "largest_component": 2,
+      "occupied_components": 36,
+      "occupied_vertices": 72,
+      "off_support_singletons": 551214,
+      "shortest_complete": true,
+      "witness": null
+    }
+  },
+  "cpu_cap": 1200,
+  "plants": [
+    {
+      "case": 0,
+      "clean": {
+        "complete": true,
+        "conflict": null,
+        "cpu_seconds": 0.046318000000000026,
+        "deduced_arrows": 7,
+        "passes": 2,
+        "relators": [
+          {
+            "fixed_labels": [
+              37,
+              39
+            ],
+            "word": [
+              0,
+              6,
+              9,
+              9
+            ]
+          },
+          {
+            "fixed_labels": [
+              7,
+              75
+            ],
+            "word": [
+              1,
+              8,
+              0,
+              6,
+              9,
+              9,
+              9,
+              0
+            ]
+          },
+          {
+            "fixed_labels": [
+              12,
+              8
+            ],
+            "word": [
+              3,
+              8,
+              5,
+              2,
+              7
+            ]
+          },
+          {
+            "fixed_labels": [
+              4,
+              57
+            ],
+            "word": [
+              4,
+              1,
+              2,
+              7,
+              3,
+              8,
+              5,
+              0,
+              5
+            ]
+          },
+          {
+            "fixed_labels": [
+              20,
+              23
+            ],
+            "word": [
+              5,
+              8,
+              6,
+              0,
+              6,
+              9,
+              9,
+              7,
+              9,
+              4
+            ]
+          },
+          {
+            "fixed_labels": [
+              2,
+              75
+            ],
+            "word": [
+              6,
+              8,
+              7,
+              1,
+              8,
+              7
+            ]
+          },
+          {
+            "fixed_labels": [
+              2,
+              57
+            ],
+            "word": [
+              6,
+              9,
+              6,
+              6,
+              0,
+              6,
+              9,
+              9,
+              7,
+              7,
+              8,
+              7
+            ]
+          },
+          {
+            "fixed_labels": [
+              0,
+              69
+            ],
+            "word": [
+              7,
+              2,
+              4,
+              0,
+              6,
+              9,
+              9,
+              5,
+              3,
+              6
+            ]
+          }
+        ],
+        "reverse_order_replay": false,
+        "trace": [
+          {
+            "gap": 3,
+            "letter": 9,
+            "source": 14,
+            "start": 6,
+            "target": 6,
+            "word": [
+              0,
+              6,
+              9,
+              9
+            ]
+          },
+          {
+            "gap": 0,
+            "letter": 0,
+            "source": 11,
+            "start": 11,
+            "target": 2,
+            "word": [
+              0,
+              6,
+              9,
+              9
+            ]
+          },
+          {
+            "gap": 1,
+            "letter": 6,
+            "source": 7,
+            "start": 58,
+            "target": 48,
+            "word": [
+              0,
+              6,
+              9,
+              9
+            ]
+          },
+          {
+            "gap": 1,
+            "letter": 6,
+            "source": 74,
+            "start": 71,
+            "target": 32,
+            "word": [
+              0,
+              6,
+              9,
+              9
+            ]
+          },
+          {
+            "gap": 1,
+            "letter": 6,
+            "source": 69,
+            "start": 81,
+            "target": 38,
+            "word": [
+              0,
+              6,
+              9,
+              9
+            ]
+          },
+          {
+            "gap": 4,
+            "letter": 7,
+            "source": 23,
+            "start": 13,
+            "target": 13,
+            "word": [
+              3,
+              8,
+              5,
+              2,
+              7
+            ]
+          },
+          {
+            "gap": 1,
+            "letter": 8,
+            "source": 57,
+            "start": 22,
+            "target": 65,
+            "word": [
+              3,
+              8,
+              5,
+              2,
+              7
+            ]
+          }
+        ]
+      },
+      "menu": "A-E",
+      "mutant": {
+        "complete": true,
+        "conflict": {
+          "end": 52,
+          "kind": "moved",
+          "start": 1,
+          "word": [
+            0,
+            0
+          ]
+        },
+        "cpu_seconds": 0.04040100000000002,
+        "deduced_arrows": 0,
+        "passes": 1,
+        "relators": [
+          {
+            "fixed_labels": [
+              16,
+              31
+            ],
+            "word": [
+              0,
+              0
+            ]
+          },
+          {
+            "fixed_labels": [
+              37,
+              39
+            ],
+            "word": [
+              0,
+              6,
+              9,
+              9
+            ]
+          },
+          {
+            "fixed_labels": [
+              7,
+              75
+            ],
+            "word": [
+              1,
+              8,
+              0,
+              6,
+              9,
+              9,
+              9,
+              0
+            ]
+          },
+          {
+            "fixed_labels": [
+              12,
+              8
+            ],
+            "word": [
+              3,
+              8,
+              5,
+              2,
+              7
+            ]
+          },
+          {
+            "fixed_labels": [
+              4,
+              57
+            ],
+            "word": [
+              4,
+              1,
+              2,
+              7,
+              3,
+              8,
+              5,
+              0,
+              5
+            ]
+          },
+          {
+            "fixed_labels": [
+              20,
+              23
+            ],
+            "word": [
+              5,
+              8,
+              6,
+              0,
+              6,
+              9,
+              9,
+              7,
+              9,
+              4
+            ]
+          },
+          {
+            "fixed_labels": [
+              2,
+              75
+            ],
+            "word": [
+              6,
+              8,
+              7,
+              1,
+              8,
+              7
+            ]
+          },
+          {
+            "fixed_labels": [
+              2,
+              57
+            ],
+            "word": [
+              6,
+              9,
+              6,
+              6,
+              0,
+              6,
+              9,
+              9,
+              7,
+              7,
+              8,
+              7
+            ]
+          },
+          {
+            "fixed_labels": [
+              0,
+              69
+            ],
+            "word": [
+              7,
+              2,
+              4,
+              0,
+              6,
+              9,
+              9,
+              5,
+              3,
+              6
+            ]
+          }
+        ],
+        "reverse_order_replay": false,
+        "trace": []
+      }
+    },
+    {
+      "case": 1,
+      "clean": {
+        "complete": true,
+        "conflict": null,
+        "cpu_seconds": 0.03698299999999999,
+        "deduced_arrows": 0,
+        "passes": 1,
+        "relators": [],
+        "reverse_order_replay": false,
+        "trace": []
+      },
+      "menu": "A-E",
+      "mutant": {
+        "complete": true,
+        "conflict": {
+          "gap": 1,
+          "kind": "range_conflict",
+          "letter": 0,
+          "present_source": 67,
+          "source": 33,
+          "start": 10,
+          "target": 59,
+          "word": [
+            0,
+            0,
+            0
+          ]
+        },
+        "cpu_seconds": 0.036890000000000034,
+        "deduced_arrows": 0,
+        "passes": 1,
+        "relators": [
+          {
+            "fixed_labels": [
+              22,
+              68
+            ],
+            "word": [
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "reverse_order_replay": false,
+        "trace": []
+      }
+    },
+    {
+      "case": 2,
+      "clean": {
+        "complete": true,
+        "conflict": null,
+        "cpu_seconds": 0.04094800000000004,
+        "deduced_arrows": 4,
+        "passes": 2,
+        "relators": [
+          {
+            "fixed_labels": [
+              19,
+              62
+            ],
+            "word": [
+              5,
+              6,
+              9,
+              6,
+              9,
+              4
+            ]
+          },
+          {
+            "fixed_labels": [
+              0,
+              26
+            ],
+            "word": [
+              8,
+              2,
+              6,
+              9,
+              6,
+              9,
+              3,
+              9
+            ]
+          },
+          {
+            "fixed_labels": [
+              11,
+              29
+            ],
+            "word": [
+              8,
+              6,
+              6,
+              9,
+              6,
+              9,
+              7,
+              9
+            ]
+          }
+        ],
+        "reverse_order_replay": false,
+        "trace": [
+          {
+            "gap": 3,
+            "letter": 6,
+            "source": 35,
+            "start": 33,
+            "target": 54,
+            "word": [
+              5,
+              6,
+              9,
+              6,
+              9,
+              4
+            ]
+          },
+          {
+            "gap": 4,
+            "letter": 9,
+            "source": 44,
+            "start": 52,
+            "target": 31,
+            "word": [
+              5,
+              6,
+              9,
+              6,
+              9,
+              4
+            ]
+          },
+          {
+            "gap": 4,
+            "letter": 9,
+            "source": 73,
+            "start": 58,
+            "target": 68,
+            "word": [
+              5,
+              6,
+              9,
+              6,
+              9,
+              4
+            ]
+          },
+          {
+            "gap": 4,
+            "letter": 9,
+            "source": 70,
+            "start": 59,
+            "target": 59,
+            "word": [
+              5,
+              6,
+              9,
+              6,
+              9,
+              4
+            ]
+          }
+        ]
+      },
+      "menu": "A-E",
+      "mutant": {
+        "complete": true,
+        "conflict": {
+          "gap": 3,
+          "kind": "range_conflict",
+          "letter": 0,
+          "present_source": 15,
+          "source": 37,
+          "start": 5,
+          "target": 25,
+          "word": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "cpu_seconds": 0.03866999999999998,
+        "deduced_arrows": 0,
+        "passes": 1,
+        "relators": [
+          {
+            "fixed_labels": [
+              21,
+              72
+            ],
+            "word": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "fixed_labels": [
+              19,
+              62
+            ],
+            "word": [
+              5,
+              6,
+              9,
+              6,
+              9,
+              4
+            ]
+          },
+          {
+            "fixed_labels": [
+              0,
+              26
+            ],
+            "word": [
+              8,
+              2,
+              6,
+              9,
+              6,
+              9,
+              3,
+              9
+            ]
+          },
+          {
+            "fixed_labels": [
+              11,
+              29
+            ],
+            "word": [
+              8,
+              6,
+              6,
+              9,
+              6,
+              9,
+              7,
+              9
+            ]
+          }
+        ],
+        "reverse_order_replay": false,
+        "trace": []
+      }
+    },
+    {
+      "case": 3,
+      "clean": {
+        "complete": true,
+        "conflict": null,
+        "cpu_seconds": 0.039749000000000034,
+        "deduced_arrows": 0,
+        "passes": 1,
+        "relators": [],
+        "reverse_order_replay": false,
+        "trace": []
+      },
+      "menu": "A-E",
+      "mutant": {
+        "complete": true,
+        "conflict": {
+          "gap": 6,
+          "kind": "range_conflict",
+          "letter": 0,
+          "present_source": 55,
+          "source": 46,
+          "start": 0,
+          "target": 0,
+          "word": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "cpu_seconds": 0.040078999999999976,
+        "deduced_arrows": 0,
+        "passes": 1,
+        "relators": [
+          {
+            "fixed_labels": [
+              28,
+              34
+            ],
+            "word": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "reverse_order_replay": false,
+        "trace": []
+      }
+    },
+    {
+      "case": 4,
+      "clean": {
+        "complete": true,
+        "conflict": null,
+        "cpu_seconds": 0.042385000000000006,
+        "deduced_arrows": 0,
+        "passes": 1,
+        "relators": [
+          {
+            "fixed_labels": [
+              7,
+              39
+            ],
+            "word": [
+              6,
+              8,
+              1,
+              8,
+              2,
+              4,
+              7,
+              8,
+              4,
+              7,
+              8,
+              3,
+              9,
+              0,
+              9,
+              7
+            ]
+          }
+        ],
+        "reverse_order_replay": false,
+        "trace": []
+      },
+      "menu": "A-E",
+      "mutant": {
+        "complete": true,
+        "conflict": {
+          "gap": 1,
+          "kind": "range_conflict",
+          "letter": 0,
+          "present_source": 78,
+          "source": 68,
+          "start": 0,
+          "target": 0,
+          "word": [
+            0,
+            0
+          ]
+        },
+        "cpu_seconds": 0.047678,
+        "deduced_arrows": 0,
+        "passes": 1,
+        "relators": [
+          {
+            "fixed_labels": [
+              18,
+              35
+            ],
+            "word": [
+              0,
+              0
+            ]
+          },
+          {
+            "fixed_labels": [
+              7,
+              39
+            ],
+            "word": [
+              6,
+              8,
+              1,
+              8,
+              2,
+              4,
+              7,
+              8,
+              4,
+              7,
+              8,
+              3,
+              9,
+              0,
+              9,
+              7
+            ]
+          }
+        ],
+        "reverse_order_replay": false,
+        "trace": []
+      }
+    },
+    {
+      "case": 5,
+      "clean": {
+        "complete": true,
+        "conflict": null,
+        "cpu_seconds": 0.038368999999999986,
+        "deduced_arrows": 0,
+        "passes": 1,
+        "relators": [],
+        "reverse_order_replay": false,
+        "trace": []
+      },
+      "menu": "A-E",
+      "mutant": {
+        "complete": true,
+        "conflict": {
+          "end": 15,
+          "kind": "moved",
+          "start": 0,
+          "word": [
+            0,
+            0,
+            0
+          ]
+        },
+        "cpu_seconds": 0.03816400000000009,
+        "deduced_arrows": 0,
+        "passes": 1,
+        "relators": [
+          {
+            "fixed_labels": [
+              33,
+              39
+            ],
+            "word": [
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "reverse_order_replay": false,
+        "trace": []
+      }
+    },
+    {
+      "case": 6,
+      "clean": {
+        "complete": true,
+        "conflict": null,
+        "cpu_seconds": 0.050634999999999986,
+        "deduced_arrows": 10,
+        "passes": 2,
+        "relators": [
+          {
+            "fixed_labels": [
+              2,
+              38
+            ],
+            "word": [
+              2,
+              7,
+              2,
+              2,
+              6,
+              2,
+              6,
+              2,
+              7,
+              3,
+              7,
+              2,
+              7,
+              2,
+              2,
+              6,
+              4,
+              0,
+              4,
+              6,
+              5,
+              6,
+              9,
+              6,
+              9,
+              9,
+              4,
+              7,
+              5,
+              1,
+              5,
+              7,
+              3,
+              3,
+              6,
+              3,
+              6,
+              2,
+              6,
+              3,
+              7,
+              3,
+              7,
+              3,
+              3,
+              6,
+              3
+            ]
+          },
+          {
+            "fixed_labels": [
+              1,
+              77
+            ],
+            "word": [
+              4,
+              6,
+              8,
+              7,
+              9,
+              5
+            ]
+          },
+          {
+            "fixed_labels": [
+              2,
+              28
+            ],
+            "word": [
+              5,
+              6,
+              5,
+              6,
+              9,
+              6,
+              9,
+              9,
+              4,
+              7,
+              4
+            ]
+          },
+          {
+            "fixed_labels": [
+              3,
+              31
+            ],
+            "word": [
+              6,
+              9,
+              7,
+              8
+            ]
+          },
+          {
+            "fixed_labels": [
+              1,
+              11
+            ],
+            "word": [
+              7,
+              7,
+              3,
+              6,
+              9,
+              7,
+              8,
+              2,
+              6,
+              6
+            ]
+          },
+          {
+            "fixed_labels": [
+              4,
+              11
+            ],
+            "word": [
+              7,
+              7,
+              8,
+              6,
+              9,
+              6
+            ]
+          },
+          {
+            "fixed_labels": [
+              18,
+              13
+            ],
+            "word": [
+              7,
+              8,
+              6,
+              9
+            ]
+          },
+          {
+            "fixed_labels": [
+              1,
+              24
+            ],
+            "word": [
+              8,
+              6,
+              5,
+              6,
+              3,
+              7,
+              8,
+              6,
+              9,
+              2,
+              7,
+              4,
+              7,
+              9
+            ]
+          }
+        ],
+        "reverse_order_replay": false,
+        "trace": [
+          {
+            "gap": 2,
+            "letter": 8,
+            "source": 44,
+            "start": 17,
+            "target": 33,
+            "word": [
+              4,
+              6,
+              8,
+              7,
+              9,
+              5
+            ]
+          },
+          {
+            "gap": 2,
+            "letter": 8,
+            "source": 74,
+            "start": 21,
+            "target": 4,
+            "word": [
+              4,
+              6,
+              8,
+              7,
+              9,
+              5
+            ]
+          },
+          {
+            "gap": 3,
+            "letter": 7,
+            "source": 42,
+            "start": 53,
+            "target": 20,
+            "word": [
+              4,
+              6,
+              8,
+              7,
+              9,
+              5
+            ]
+          },
+          {
+            "gap": 1,
+            "letter": 6,
+            "source": 60,
+            "start": 54,
+            "target": 40,
+            "word": [
+              4,
+              6,
+              8,
+              7,
+              9,
+              5
+            ]
+          },
+          {
+            "gap": 1,
+            "letter": 9,
+            "source": 44,
+            "start": 7,
+            "target": 14,
+            "word": [
+              6,
+              9,
+              7,
+              8
+            ]
+          },
+          {
+            "gap": 2,
+            "letter": 7,
+            "source": 60,
+            "start": 48,
+            "target": 10,
+            "word": [
+              6,
+              9,
+              7,
+              8
+            ]
+          },
+          {
+            "gap": 1,
+            "letter": 9,
+            "source": 49,
+            "start": 56,
+            "target": 11,
+            "word": [
+              6,
+              9,
+              7,
+              8
+            ]
+          },
+          {
+            "gap": 1,
+            "letter": 9,
+            "source": 47,
+            "start": 78,
+            "target": 62,
+            "word": [
+              6,
+              9,
+              7,
+              8
+            ]
+          },
+          {
+            "gap": 1,
+            "letter": 8,
+            "source": 54,
+            "start": 63,
+            "target": 10,
+            "word": [
+              7,
+              8,
+              6,
+              9
+            ]
+          },
+          {
+            "gap": 0,
+            "letter": 7,
+            "source": 79,
+            "start": 79,
+            "target": 11,
+            "word": [
+              7,
+              8,
+              6,
+              9
+            ]
+          }
+        ]
+      },
+      "menu": "A-E",
+      "mutant": {
+        "complete": true,
+        "conflict": {
+          "gap": 2,
+          "kind": "range_conflict",
+          "letter": 0,
+          "present_source": 8,
+          "source": 22,
+          "start": 0,
+          "target": 58,
+          "word": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "cpu_seconds": 0.041927999999999965,
+        "deduced_arrows": 0,
+        "passes": 1,
+        "relators": [
+          {
+            "fixed_labels": [
+              12,
+              23
+            ],
+            "word": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "fixed_labels": [
+              2,
+              38
+            ],
+            "word": [
+              2,
+              7,
+              2,
+              2,
+              6,
+              2,
+              6,
+              2,
+              7,
+              3,
+              7,
+              2,
+              7,
+              2,
+              2,
+              6,
+              4,
+              0,
+              4,
+              6,
+              5,
+              6,
+              9,
+              6,
+              9,
+              9,
+              4,
+              7,
+              5,
+              1,
+              5,
+              7,
+              3,
+              3,
+              6,
+              3,
+              6,
+              2,
+              6,
+              3,
+              7,
+              3,
+              7,
+              3,
+              3,
+              6,
+              3
+            ]
+          },
+          {
+            "fixed_labels": [
+              1,
+              77
+            ],
+            "word": [
+              4,
+              6,
+              8,
+              7,
+              9,
+              5
+            ]
+          },
+          {
+            "fixed_labels": [
+              2,
+              28
+            ],
+            "word": [
+              5,
+              6,
+              5,
+              6,
+              9,
+              6,
+              9,
+              9,
+              4,
+              7,
+              4
+            ]
+          },
+          {
+            "fixed_labels": [
+              3,
+              31
+            ],
+            "word": [
+              6,
+              9,
+              7,
+              8
+            ]
+          },
+          {
+            "fixed_labels": [
+              1,
+              11
+            ],
+            "word": [
+              7,
+              7,
+              3,
+              6,
+              9,
+              7,
+              8,
+              2,
+              6,
+              6
+            ]
+          },
+          {
+            "fixed_labels": [
+              4,
+              11
+            ],
+            "word": [
+              7,
+              7,
+              8,
+              6,
+              9,
+              6
+            ]
+          },
+          {
+            "fixed_labels": [
+              18,
+              13
+            ],
+            "word": [
+              7,
+              8,
+              6,
+              9
+            ]
+          },
+          {
+            "fixed_labels": [
+              1,
+              24
+            ],
+            "word": [
+              8,
+              6,
+              5,
+              6,
+              3,
+              7,
+              8,
+              6,
+              9,
+              2,
+              7,
+              4,
+              7,
+              9
+            ]
+          }
+        ],
+        "reverse_order_replay": false,
+        "trace": []
+      }
+    },
+    {
+      "case": 7,
+      "clean": {
+        "complete": true,
+        "conflict": null,
+        "cpu_seconds": 0.09879399999999994,
+        "deduced_arrows": 0,
+        "passes": 1,
+        "relators": [
+          {
+            "fixed_labels": [
+              1,
+              5
+            ],
+            "word": [
+              3,
+              8,
+              7,
+              8,
+              3,
+              9,
+              5,
+              3,
+              5,
+              2,
+              4,
+              2,
+              2,
+              8,
+              3,
+              5,
+              2,
+              4,
+              2,
+              2,
+              8,
+              4,
+              8,
+              2,
+              9,
+              6,
+              9,
+              2
+            ]
+          },
+          {
+            "fixed_labels": [
+              1,
+              5
+            ],
+            "word": [
+              3,
+              8,
+              7,
+              8,
+              3,
+              9,
+              5,
+              3,
+              5,
+              2,
+              4,
+              2,
+              7,
+              7,
+              4,
+              6,
+              9,
+              2,
+              7,
+              4,
+              4,
+              8,
+              2,
+              8,
+              3,
+              3,
+              3,
+              8,
+              7,
+              8,
+              3,
+              9,
+              3,
+              6,
+              9,
+              9,
+              2,
+              5,
+              8,
+              8,
+              3,
+              9,
+              9,
+              4,
+              8,
+              4,
+              9,
+              9,
+              6,
+              5,
+              6,
+              3,
+              8,
+              7,
+              5,
+              6,
+              6,
+              2,
+              8,
+              4,
+              8,
+              2,
+              9,
+              6,
+              9,
+              2
+            ]
+          },
+          {
+            "fixed_labels": [
+              1,
+              5
+            ],
+            "word": [
+              3,
+              8,
+              7,
+              8,
+              3,
+              9,
+              5,
+              3,
+              5,
+              2,
+              4,
+              2,
+              7,
+              7,
+              4,
+              6,
+              9,
+              2,
+              7,
+              4,
+              7,
+              8,
+              8,
+              5,
+              5,
+              2,
+              6,
+              0,
+              4,
+              7,
+              9,
+              2,
+              8,
+              3,
+              6,
+              9,
+              9,
+              5,
+              3,
+              8,
+              4,
+              2,
+              7,
+              8,
+              6,
+              5,
+              1,
+              7,
+              3,
+              4,
+              4,
+              9,
+              9,
+              6,
+              5,
+              6,
+              3,
+              8,
+              7,
+              5,
+              6,
+              6,
+              3,
+              5,
+              3,
+              4,
+              2,
+              4,
+              8,
+              2,
+              9,
+              6,
+              9,
+              2
+            ]
+          },
+          {
+            "fixed_labels": [
+              1,
+              5
+            ],
+            "word": [
+              3,
+              8,
+              7,
+              8,
+              3,
+              9,
+              5,
+              3,
+              5,
+              2,
+              4,
+              2,
+              7,
+              7,
+              4,
+              6,
+              9,
+              2,
+              7,
+              4,
+              7,
+              8,
+              8,
+              5,
+              9,
+              5,
+              8,
+              3,
+              8,
+              7,
+              8,
+              2,
+              6,
+              3,
+              3,
+              8,
+              8,
+              8,
+              3,
+              9,
+              5,
+              2,
+              8,
+              3,
+              8,
+              3,
+              9,
+              4,
+              3,
+              6,
+              9,
+              6,
+              3,
+              5,
+              3,
+              4,
+              2,
+              4,
+              8,
+              2,
+              9,
+              6,
+              9,
+              2
+            ]
+          },
+          {
+            "fixed_labels": [
+              1,
+              5
+            ],
+            "word": [
+              3,
+              8,
+              7,
+              8,
+              3,
+              9,
+              5,
+              3,
+              5,
+              2,
+              4,
+              2,
+              7,
+              7,
+              4,
+              6,
+              9,
+              2,
+              7,
+              4,
+              7,
+              8,
+              8,
+              5,
+              9,
+              5,
+              8,
+              3,
+              8,
+              7,
+              8,
+              2,
+              9,
+              2,
+              8,
+              3,
+              8,
+              7,
+              3,
+              1,
+              4,
+              3,
+              7,
+              4,
+              7,
+              2,
+              5,
+              9,
+              6,
+              9,
+              2,
+              2,
+              2,
+              2,
+              2,
+              5,
+              8,
+              8,
+              3,
+              9,
+              9,
+              4,
+              8,
+              4,
+              9,
+              9,
+              6,
+              5,
+              6,
+              3,
+              8,
+              7,
+              5,
+              6,
+              6,
+              2,
+              8,
+              4,
+              8,
+              2,
+              9,
+              6,
+              9,
+              2
+            ]
+          },
+          {
+            "fixed_labels": [
+              1,
+              5
+            ],
+            "word": [
+              3,
+              8,
+              7,
+              8,
+              3,
+              9,
+              5,
+              3,
+              5,
+              2,
+              4,
+              2,
+              7,
+              7,
+              4,
+              6,
+              9,
+              2,
+              7,
+              4,
+              7,
+              8,
+              8,
+              5,
+              9,
+              5,
+              8,
+              3,
+              8,
+              7,
+              8,
+              2,
+              9,
+              2,
+              8,
+              3,
+              8,
+              7,
+              3,
+              1,
+              4,
+              3,
+              9,
+              3,
+              6,
+              6,
+              6,
+              5,
+              3,
+              9,
+              6,
+              8,
+              8,
+              3,
+              6,
+              8,
+              8,
+              3,
+              8,
+              4,
+              2,
+              8,
+              7,
+              8,
+              4,
+              2,
+              2,
+              5,
+              8,
+              8,
+              3,
+              9,
+              9,
+              4,
+              8,
+              4,
+              9,
+              9,
+              6,
+              5,
+              6,
+              3,
+              8,
+              7,
+              5,
+              6,
+              6,
+              3,
+              5,
+              3,
+              4,
+              2,
+              4,
+              8,
+              2,
+              9,
+              6,
+              9,
+              2
+            ]
+          },
+          {
+            "fixed_labels": [
+              1,
+              5
+            ],
+            "word": [
+              3,
+              8,
+              7,
+              8,
+              3,
+              9,
+              5,
+              3,
+              5,
+              2,
+              4,
+              2,
+              7,
+              7,
+              4,
+              6,
+              9,
+              2,
+              7,
+              4,
+              7,
+              8,
+              8,
+              5,
+              9,
+              5,
+              8,
+              3,
+              8,
+              7,
+              8,
+              2,
+              9,
+              2,
+              8,
+              3,
+              8,
+              7,
+              4,
+              8,
+              0,
+              4,
+              9,
+              2,
+              9,
+              4,
+              9,
+              3,
+              8,
+              3,
+              9,
+              6,
+              9,
+              2,
+              9,
+              4,
+              8,
+              4,
+              9,
+              9,
+              6,
+              5,
+              6,
+              3,
+              8,
+              7,
+              5,
+              6,
+              6,
+              3,
+              5,
+              3,
+              4,
+              2,
+              4,
+              8,
+              2,
+              9,
+              6,
+              9,
+              2
+            ]
+          },
+          {
+            "fixed_labels": [
+              1,
+              5
+            ],
+            "word": [
+              3,
+              8,
+              7,
+              8,
+              3,
+              9,
+              5,
+              3,
+              5,
+              2,
+              4,
+              2,
+              7,
+              7,
+              4,
+              6,
+              9,
+              2,
+              7,
+              4,
+              7,
+              8,
+              8,
+              5,
+              9,
+              5,
+              8,
+              3,
+              8,
+              7,
+              8,
+              2,
+              9,
+              5,
+              3,
+              8,
+              4,
+              2,
+              2,
+              2,
+              5,
+              8,
+              8,
+              3,
+              9,
+              9,
+              4,
+              8,
+              4,
+              9,
+              9,
+              6,
+              5,
+              6,
+              3,
+              8,
+              7,
+              5,
+              6,
+              6,
+              2,
+              8,
+              4,
+              8,
+              2,
+              9,
+              6,
+              9,
+              2
+            ]
+          },
+          {
+            "fixed_labels": [
+              1,
+              5
+            ],
+            "word": [
+              3,
+              8,
+              7,
+              8,
+              3,
+              9,
+              5,
+              3,
+              5,
+              2,
+              4,
+              2,
+              7,
+              7,
+              4,
+              6,
+              9,
+              2,
+              7,
+              4,
+              7,
+              8,
+              8,
+              5,
+              9,
+              5,
+              8,
+              8,
+              2,
+              9,
+              9,
+              4,
+              3,
+              3,
+              3,
+              5,
+              9,
+              2,
+              4,
+              8,
+              3,
+              9,
+              6,
+              9,
+              2,
+              9,
+              4,
+              8,
+              4,
+              9,
+              9,
+              6,
+              5,
+              6,
+              3,
+              8,
+              7,
+              5,
+              6,
+              6,
+              2,
+              8,
+              4,
+              8,
+              2,
+              9,
+              6,
+              9,
+              2
+            ]
+          },
+          {
+            "fixed_labels": [
+              1,
+              5
+            ],
+            "word": [
+              3,
+              8,
+              7,
+              8,
+              3,
+              9,
+              5,
+              3,
+              5,
+              2,
+              4,
+              2,
+              7,
+              7,
+              4,
+              6,
+              9,
+              2,
+              7,
+              4,
+              7,
+              8,
+              8,
+              5,
+              9,
+              5,
+              8,
+              8,
+              2,
+              9,
+              9,
+              4,
+              3,
+              3,
+              5,
+              9,
+              5,
+              6,
+              6,
+              2,
+              7,
+              3,
+              4,
+              4,
+              9,
+              2,
+              6,
+              3,
+              4,
+              3,
+              8,
+              8,
+              8,
+              3,
+              9,
+              5,
+              2,
+              8,
+              3,
+              8,
+              3,
+              9,
+              4,
+              3,
+              6,
+              9,
+              6,
+              2,
+              8,
+              4,
+              8,
+              2,
+              9,
+              6,
+              9,
+              2
+            ]
+          },
+          {
+            "fixed_labels": [
+              1,
+              5
+            ],
+            "word": [
+              3,
+              8,
+              7,
+              8,
+              3,
+              9,
+              5,
+              3,
+              5,
+              2,
+              4,
+              2,
+              7,
+              7,
+              4,
+              6,
+              9,
+              2,
+              7,
+              4,
+              7,
+              8,
+              8,
+              5,
+              9,
+              5,
+              8,
+              8,
+              2,
+              9,
+              9,
+              4,
+              3,
+              8,
+              8,
+              7,
+              2,
+              8,
+              2,
+              9,
+              6,
+              9,
+              2,
+              2,
+              2,
+              9,
+              3,
+              9,
+              5,
+              5,
+              6,
+              3,
+              8,
+              7,
+              5,
+              6,
+              6,
+              2,
+              8,
+              4,
+              8,
+              2,
+              9,
+              6,
+              9,
+              2
+            ]
+          },
+          {
+            "fixed_labels": [
+              1,
+              5
+            ],
+            "word": [
+              3,
+              8,
+              7,
+              8,
+              3,
+              9,
+              5,
+              3,
+              5,
+              2,
+              4,
+              2,
+              7,
+              8,
+              7,
+              2,
+              5,
+              8,
+              2,
+              9,
+              2,
+              9,
+              3,
+              4,
+              8,
+              2,
+              9,
+              9,
+              9,
+              2,
+              5,
+              2,
+              7,
+              3,
+              8,
+              5,
+              5,
+              2,
+              6,
+              3,
+              7,
+              7,
+              4,
+              8,
+              4,
+              2,
+              2,
+              5,
+              8,
+              8,
+              3,
+              9,
+              9,
+              4,
+              8,
+              4,
+              9,
+              9,
+              6,
+              5,
+              6,
+              3,
+              8,
+              7,
+              5,
+              6,
+              6,
+              2,
+              8,
+              4,
+              8,
+              2,
+              9,
+              6,
+              9,
+              2
+            ]
+          },
+          {
+            "fixed_labels": [
+              1,
+              5
+            ],
+            "word": [
+              3,
+              8,
+              7,
+              8,
+              3,
+              9,
+              5,
+              3,
+              5,
+              2,
+              4,
+              3,
+              5,
+              9,
+              3,
+              6,
+              3,
+              8,
+              3,
+              6,
+              2,
+              2,
+              8,
+              4,
+              8,
+              2,
+              9,
+              6,
+              9,
+              2
+            ]
+          },
+          {
+            "fixed_labels": [
+              1,
+              5
+            ],
+            "word": [
+              3,
+              8,
+              7,
+              8,
+              3,
+              9,
+              5,
+              3,
+              5,
+              2,
+              4,
+              7,
+              2,
+              9,
+              2,
+              7,
+              2,
+              8,
+              4,
+              2,
+              2,
+              2,
+              8,
+              4,
+              8,
+              2,
+              9,
+              6,
+              9,
+              2
+            ]
+          },
+          {
+            "fixed_labels": [
+              1,
+              5
+            ],
+            "word": [
+              3,
+              8,
+              7,
+              8,
+              3,
+              9,
+              5,
+              9,
+              3,
+              7,
+              7,
+              4,
+              6,
+              9,
+              2,
+              7,
+              4,
+              7,
+              8,
+              8,
+              5,
+              5,
+              2,
+              6,
+              0,
+              4,
+              7,
+              9,
+              2,
+              8,
+              3,
+              6,
+              9,
+              9,
+              5,
+              3,
+              8,
+              4,
+              2,
+              7,
+              8,
+              6,
+              5,
+              1,
+              7,
+              3,
+              4,
+              4,
+              9,
+              9,
+              6,
+              5,
+              6,
+              3,
+              8,
+              7,
+              5,
+              6,
+              6,
+              2,
+              8,
+              4,
+              8,
+              2,
+              9,
+              6,
+              9,
+              2
+            ]
+          },
+          {
+            "fixed_labels": [
+              1,
+              5
+            ],
+            "word": [
+              3,
+              8,
+              7,
+              8,
+              3,
+              9,
+              5,
+              9,
+              3,
+              7,
+              7,
+              4,
+              6,
+              9,
+              2,
+              7,
+              4,
+              7,
+              8,
+              8,
+              5,
+              9,
+              5,
+              8,
+              3,
+              8,
+              7,
+              8,
+              2,
+              6,
+              3,
+              3,
+              8,
+              8,
+              8,
+              3,
+              9,
+              5,
+              2,
+              8,
+              3,
+              8,
+              3,
+              9,
+              4,
+              3,
+              6,
+              9,
+              6,
+              2,
+              8,
+              4,
+              8,
+              2,
+              9,
+              6,
+              9,
+              2
+            ]
+          },
+          {
+            "fixed_labels": [
+              1,
+              5
+            ],
+            "word": [
+              3,
+              8,
+              7,
+              8,
+              3,
+              9,
+              5,
+              9,
+              3,
+              7,
+              7,
+              4,
+              6,
+              9,
+              2,
+              7,
+              4,
+              7,
+              8,
+              8,
+              5,
+              9,
+              5,
+              8,
+              3,
+              8,
+              7,
+              8,
+              2,
+              9,
+              2,
+              8,
+              3,
+              8,
+              7,
+              3,
+              1,
+              4,
+              3,
+              7,
+              4,
+              7,
+              2,
+              5,
+              9,
+              6,
+              9,
+              2,
+              2,
+              5,
+              9,
+              2,
+              4,
+              8,
+              3,
+              9,
+              6,
+              9,
+              2,
+              9,
+              4,
+              8,
+              4,
+              9,
+              9,
+              6,
+              5,
+              6,
+              3,
+              8,
+              7,
+              5,
+              6,
+              6,
+              2,
+              8,
+              4,
+              8,
+              2,
+              9,
+              6,
+              9,
+              2
+            ]
+          },
+          {
+            "fixed_labels": [
+              1,
+              5
+            ],
+            "word": [
+              3,
+              8,
+              7,
+              8,
+              3,
+              9,
+              5,
+              9,
+              3,
+              7,
+              7,
+              4,
+              6,
+              9,
+              2,
+              7,
+              4,
+              7,
+              8,
+              8,
+              5,
+              9,
+              5,
+              8,
+              3,
+              8,
+              7,
+              8,
+              2,
+              9,
+              2,
+              8,
+              3,
+              8,
+              7,
+              3,
+              1,
+              4,
+              3,
+              9,
+              3,
+              6,
+              6,
+              6,
+              5,
+              3,
+              9,
+              6,
+              8,
+              8,
+              3,
+              6,
+              8,
+              8,
+              3,
+              8,
+              4,
+              2,
+              8,
+              7,
+              8,
+              4,
+              2,
+              2,
+              5,
+              8,
+              8,
+              3,
+              9,
+              9,
+              4,
+              8,
+              4,
+              9,
+              9,
+              6,
+              5,
+              6,
+              3,
+              8,
+              7,
+              5,
+              6,
+              6,
+              2,
+              8,
+              4,
+              8,
+              2,
+              9,
+              6,
+              9,
+              2
+            ]
+          },
+          {
+            "fixed_labels": [
+              1,
+              5
+            ],
+            "word": [
+              3,
+              8,
+              7,
+              8,
+              3,
+              9,
+              5,
+              9,
+              3,
+              7,
+              7,
+              4,
+              6,
+              9,
+              2,
+              7,
+              4,
+              7,
+              8,
+              8,
+              5,
+              9,
+              5,
+              8,
+              3,
+              8,
+              7,
+              8,
+              2,
+              9,
+              2,
+              8,
+              3,
+              8,
+              7,
+              4,
+              8,
+              0,
+              4,
+              9,
+              2,
+              9,
+              4,
+              9,
+              3,
+              8,
+              3,
+              9,
+              6,
+              9,
+              2,
+              9,
+              4,
+              8,
+              4,
+              9,
+              9,
+              6,
+              5,
+              6,
+              3,
+              8,
+              7,
+              5,
+              6,
+              6,
+              2,
+              8,
+              4,
+              8,
+              2,
+              9,
+              6,
+              9,
+              2
+            ]
+          }
+        ],
+        "reverse_order_replay": false,
+        "trace": []
+      },
+      "menu": "A-E",
+      "mutant": {
+        "complete": true,
+        "conflict": {
+          "gap": 4,
+          "kind": "range_conflict",
+          "letter": 0,
+          "present_source": 7,
+          "source": 51,
+          "start": 4,
+          "target": 77,
+          "word": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "cpu_seconds": 0.07502999999999993,
+        "deduced_arrows": 0,
+        "passes": 1,
+        "relators": [
+          {
+            "fixed_labels": [
+              0,
+              6
+            ],
+            "word": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "fixed_labels": [
+              1,
+              5
+            ],
+            "word": [
+              3,
+              8,
+              7,
+              8,
+              3,
+              9,
+              5,
+              3,
+              5,
+              2,
+              4,
+              2,
+              2,
+              8,
+              3,
+              5,
+              2,
+              4,
+              2,
+              2,
+              8,
+              4,
+              8,
+              2,
+              9,
+              6,
+              9,
+              2
+            ]
+          },
+          {
+            "fixed_labels": [
+              1,
+              5
+            ],
+            "word": [
+              3,
+              8,
+              7,
+              8,
+              3,
+              9,
+              5,
+              3,
+              5,
+              2,
+              4,
+              2,
+              7,
+              7,
+              4,
+              6,
+              9,
+              2,
+              7,
+              4,
+              4,
+              8,
+              2,
+              8,
+              3,
+              3,
+              3,
+              8,
+              7,
+              8,
+              3,
+              9,
+              3,
+              6,
+              9,
+              9,
+              2,
+              5,
+              8,
+              8,
+              3,
+              9,
+              9,
+              4,
+              8,
+              4,
+              9,
+              9,
+              6,
+              5,
+              6,
+              3,
+              8,
+              7,
+              5,
+              6,
+              6,
+              2,
+              8,
+              4,
+              8,
+              2,
+              9,
+              6,
+              9,
+              2
+            ]
+          },
+          {
+            "fixed_labels": [
+              1,
+              5
+            ],
+            "word": [
+              3,
+              8,
+              7,
+              8,
+              3,
+              9,
+              5,
+              3,
+              5,
+              2,
+              4,
+              2,
+              7,
+              7,
+              4,
+              6,
+              9,
+              2,
+              7,
+              4,
+              7,
+              8,
+              8,
+              5,
+              5,
+              2,
+              6,
+              0,
+              4,
+              7,
+              9,
+              2,
+              8,
+              3,
+              6,
+              9,
+              9,
+              5,
+              3,
+              8,
+              4,
+              2,
+              7,
+              8,
+              6,
+              5,
+              1,
+              7,
+              3,
+              4,
+              4,
+              9,
+              9,
+              6,
+              5,
+              6,
+              3,
+              8,
+              7,
+              5,
+              6,
+              6,
+              3,
+              5,
+              3,
+              4,
+              2,
+              4,
+              8,
+              2,
+              9,
+              6,
+              9,
+              2
+            ]
+          },
+          {
+            "fixed_labels": [
+              1,
+              5
+            ],
+            "word": [
+              3,
+              8,
+              7,
+              8,
+              3,
+              9,
+              5,
+              3,
+              5,
+              2,
+              4,
+              2,
+              7,
+              7,
+              4,
+              6,
+              9,
+              2,
+              7,
+              4,
+              7,
+              8,
+              8,
+              5,
+              9,
+              5,
+              8,
+              3,
+              8,
+              7,
+              8,
+              2,
+              6,
+              3,
+              3,
+              8,
+              8,
+              8,
+              3,
+              9,
+              5,
+              2,
+              8,
+              3,
+              8,
+              3,
+              9,
+              4,
+              3,
+              6,
+              9,
+              6,
+              3,
+              5,
+              3,
+              4,
+              2,
+              4,
+              8,
+              2,
+              9,
+              6,
+              9,
+              2
+            ]
+          },
+          {
+            "fixed_labels": [
+              1,
+              5
+            ],
+            "word": [
+              3,
+              8,
+              7,
+              8,
+              3,
+              9,
+              5,
+              3,
+              5,
+              2,
+              4,
+              2,
+              7,
+              7,
+              4,
+              6,
+              9,
+              2,
+              7,
+              4,
+              7,
+              8,
+              8,
+              5,
+              9,
+              5,
+              8,
+              3,
+              8,
+              7,
+              8,
+              2,
+              9,
+              2,
+              8,
+              3,
+              8,
+              7,
+              3,
+              1,
+              4,
+              3,
+              7,
+              4,
+              7,
+              2,
+              5,
+              9,
+              6,
+              9,
+              2,
+              2,
+              2,
+              2,
+              2,
+              5,
+              8,
+              8,
+              3,
+              9,
+              9,
+              4,
+              8,
+              4,
+              9,
+              9,
+              6,
+              5,
+              6,
+              3,
+              8,
+              7,
+              5,
+              6,
+              6,
+              2,
+              8,
+              4,
+              8,
+              2,
+              9,
+              6,
+              9,
+              2
+            ]
+          },
+          {
+            "fixed_labels": [
+              1,
+              5
+            ],
+            "word": [
+              3,
+              8,
+              7,
+              8,
+              3,
+              9,
+              5,
+              3,
+              5,
+              2,
+              4,
+              2,
+              7,
+              7,
+              4,
+              6,
+              9,
+              2,
+              7,
+              4,
+              7,
+              8,
+              8,
+              5,
+              9,
+              5,
+              8,
+              3,
+              8,
+              7,
+              8,
+              2,
+              9,
+              2,
+              8,
+              3,
+              8,
+              7,
+              3,
+              1,
+              4,
+              3,
+              9,
+              3,
+              6,
+              6,
+              6,
+              5,
+              3,
+              9,
+              6,
+              8,
+              8,
+              3,
+              6,
+              8,
+              8,
+              3,
+              8,
+              4,
+              2,
+              8,
+              7,
+              8,
+              4,
+              2,
+              2,
+              5,
+              8,
+              8,
+              3,
+              9,
+              9,
+              4,
+              8,
+              4,
+              9,
+              9,
+              6,
+              5,
+              6,
+              3,
+              8,
+              7,
+              5,
+              6,
+              6,
+              3,
+              5,
+              3,
+              4,
+              2,
+              4,
+              8,
+              2,
+              9,
+              6,
+              9,
+              2
+            ]
+          },
+          {
+            "fixed_labels": [
+              1,
+              5
+            ],
+            "word": [
+              3,
+              8,
+              7,
+              8,
+              3,
+              9,
+              5,
+              3,
+              5,
+              2,
+              4,
+              2,
+              7,
+              7,
+              4,
+              6,
+              9,
+              2,
+              7,
+              4,
+              7,
+              8,
+              8,
+              5,
+              9,
+              5,
+              8,
+              3,
+              8,
+              7,
+              8,
+              2,
+              9,
+              2,
+              8,
+              3,
+              8,
+              7,
+              4,
+              8,
+              0,
+              4,
+              9,
+              2,
+              9,
+              4,
+              9,
+              3,
+              8,
+              3,
+              9,
+              6,
+              9,
+              2,
+              9,
+              4,
+              8,
+              4,
+              9,
+              9,
+              6,
+              5,
+              6,
+              3,
+              8,
+              7,
+              5,
+              6,
+              6,
+              3,
+              5,
+              3,
+              4,
+              2,
+              4,
+              8,
+              2,
+              9,
+              6,
+              9,
+              2
+            ]
+          },
+          {
+            "fixed_labels": [
+              1,
+              5
+            ],
+            "word": [
+              3,
+              8,
+              7,
+              8,
+              3,
+              9,
+              5,
+              3,
+              5,
+              2,
+              4,
+              2,
+              7,
+              7,
+              4,
+              6,
+              9,
+              2,
+              7,
+              4,
+              7,
+              8,
+              8,
+              5,
+              9,
+              5,
+              8,
+              3,
+              8,
+              7,
+              8,
+              2,
+              9,
+              5,
+              3,
+              8,
+              4,
+              2,
+              2,
+              2,
+              5,
+              8,
+              8,
+              3,
+              9,
+              9,
+              4,
+              8,
+              4,
+              9,
+              9,
+              6,
+              5,
+              6,
+              3,
+              8,
+              7,
+              5,
+              6,
+              6,
+              2,
+              8,
+              4,
+              8,
+              2,
+              9,
+              6,
+              9,
+              2
+            ]
+          },
+          {
+            "fixed_labels": [
+              1,
+              5
+            ],
+            "word": [
+              3,
+              8,
+              7,
+              8,
+              3,
+              9,
+              5,
+              3,
+              5,
+              2,
+              4,
+              2,
+              7,
+              7,
+              4,
+              6,
+              9,
+              2,
+              7,
+              4,
+              7,
+              8,
+              8,
+              5,
+              9,
+              5,
+              8,
+              8,
+              2,
+              9,
+              9,
+              4,
+              3,
+              3,
+              3,
+              5,
+              9,
+              2,
+              4,
+              8,
+              3,
+              9,
+              6,
+              9,
+              2,
+              9,
+              4,
+              8,
+              4,
+              9,
+              9,
+              6,
+              5,
+              6,
+              3,
+              8,
+              7,
+              5,
+              6,
+              6,
+              2,
+              8,
+              4,
+              8,
+              2,
+              9,
+              6,
+              9,
+              2
+            ]
+          },
+          {
+            "fixed_labels": [
+              1,
+              5
+            ],
+            "word": [
+              3,
+              8,
+              7,
+              8,
+              3,
+              9,
+              5,
+              3,
+              5,
+              2,
+              4,
+              2,
+              7,
+              7,
+              4,
+              6,
+              9,
+              2,
+              7,
+              4,
+              7,
+              8,
+              8,
+              5,
+              9,
+              5,
+              8,
+              8,
+              2,
+              9,
+              9,
+              4,
+              3,
+              3,
+              5,
+              9,
+              5,
+              6,
+              6,
+              2,
+              7,
+              3,
+              4,
+              4,
+              9,
+              2,
+              6,
+              3,
+              4,
+              3,
+              8,
+              8,
+              8,
+              3,
+              9,
+              5,
+              2,
+              8,
+              3,
+              8,
+              3,
+              9,
+              4,
+              3,
+              6,
+              9,
+              6,
+              2,
+              8,
+              4,
+              8,
+              2,
+              9,
+              6,
+              9,
+              2
+            ]
+          },
+          {
+            "fixed_labels": [
+              1,
+              5
+            ],
+            "word": [
+              3,
+              8,
+              7,
+              8,
+              3,
+              9,
+              5,
+              3,
+              5,
+              2,
+              4,
+              2,
+              7,
+              7,
+              4,
+              6,
+              9,
+              2,
+              7,
+              4,
+              7,
+              8,
+              8,
+              5,
+              9,
+              5,
+              8,
+              8,
+              2,
+              9,
+              9,
+              4,
+              3,
+              8,
+              8,
+              7,
+              2,
+              8,
+              2,
+              9,
+              6,
+              9,
+              2,
+              2,
+              2,
+              9,
+              3,
+              9,
+              5,
+              5,
+              6,
+              3,
+              8,
+              7,
+              5,
+              6,
+              6,
+              2,
+              8,
+              4,
+              8,
+              2,
+              9,
+              6,
+              9,
+              2
+            ]
+          },
+          {
+            "fixed_labels": [
+              1,
+              5
+            ],
+            "word": [
+              3,
+              8,
+              7,
+              8,
+              3,
+              9,
+              5,
+              3,
+              5,
+              2,
+              4,
+              2,
+              7,
+              8,
+              7,
+              2,
+              5,
+              8,
+              2,
+              9,
+              2,
+              9,
+              3,
+              4,
+              8,
+              2,
+              9,
+              9,
+              9,
+              2,
+              5,
+              2,
+              7,
+              3,
+              8,
+              5,
+              5,
+              2,
+              6,
+              3,
+              7,
+              7,
+              4,
+              8,
+              4,
+              2,
+              2,
+              5,
+              8,
+              8,
+              3,
+              9,
+              9,
+              4,
+              8,
+              4,
+              9,
+              9,
+              6,
+              5,
+              6,
+              3,
+              8,
+              7,
+              5,
+              6,
+              6,
+              2,
+              8,
+              4,
+              8,
+              2,
+              9,
+              6,
+              9,
+              2
+            ]
+          },
+          {
+            "fixed_labels": [
+              1,
+              5
+            ],
+            "word": [
+              3,
+              8,
+              7,
+              8,
+              3,
+              9,
+              5,
+              3,
+              5,
+              2,
+              4,
+              3,
+              5,
+              9,
+              3,
+              6,
+              3,
+              8,
+              3,
+              6,
+              2,
+              2,
+              8,
+              4,
+              8,
+              2,
+              9,
+              6,
+              9,
+              2
+            ]
+          },
+          {
+            "fixed_labels": [
+              1,
+              5
+            ],
+            "word": [
+              3,
+              8,
+              7,
+              8,
+              3,
+              9,
+              5,
+              3,
+              5,
+              2,
+              4,
+              7,
+              2,
+              9,
+              2,
+              7,
+              2,
+              8,
+              4,
+              2,
+              2,
+              2,
+              8,
+              4,
+              8,
+              2,
+              9,
+              6,
+              9,
+              2
+            ]
+          },
+          {
+            "fixed_labels": [
+              1,
+              5
+            ],
+            "word": [
+              3,
+              8,
+              7,
+              8,
+              3,
+              9,
+              5,
+              9,
+              3,
+              7,
+              7,
+              4,
+              6,
+              9,
+              2,
+              7,
+              4,
+              7,
+              8,
+              8,
+              5,
+              5,
+              2,
+              6,
+              0,
+              4,
+              7,
+              9,
+              2,
+              8,
+              3,
+              6,
+              9,
+              9,
+              5,
+              3,
+              8,
+              4,
+              2,
+              7,
+              8,
+              6,
+              5,
+              1,
+              7,
+              3,
+              4,
+              4,
+              9,
+              9,
+              6,
+              5,
+              6,
+              3,
+              8,
+              7,
+              5,
+              6,
+              6,
+              2,
+              8,
+              4,
+              8,
+              2,
+              9,
+              6,
+              9,
+              2
+            ]
+          },
+          {
+            "fixed_labels": [
+              1,
+              5
+            ],
+            "word": [
+              3,
+              8,
+              7,
+              8,
+              3,
+              9,
+              5,
+              9,
+              3,
+              7,
+              7,
+              4,
+              6,
+              9,
+              2,
+              7,
+              4,
+              7,
+              8,
+              8,
+              5,
+              9,
+              5,
+              8,
+              3,
+              8,
+              7,
+              8,
+              2,
+              6,
+              3,
+              3,
+              8,
+              8,
+              8,
+              3,
+              9,
+              5,
+              2,
+              8,
+              3,
+              8,
+              3,
+              9,
+              4,
+              3,
+              6,
+              9,
+              6,
+              2,
+              8,
+              4,
+              8,
+              2,
+              9,
+              6,
+              9,
+              2
+            ]
+          },
+          {
+            "fixed_labels": [
+              1,
+              5
+            ],
+            "word": [
+              3,
+              8,
+              7,
+              8,
+              3,
+              9,
+              5,
+              9,
+              3,
+              7,
+              7,
+              4,
+              6,
+              9,
+              2,
+              7,
+              4,
+              7,
+              8,
+              8,
+              5,
+              9,
+              5,
+              8,
+              3,
+              8,
+              7,
+              8,
+              2,
+              9,
+              2,
+              8,
+              3,
+              8,
+              7,
+              3,
+              1,
+              4,
+              3,
+              7,
+              4,
+              7,
+              2,
+              5,
+              9,
+              6,
+              9,
+              2,
+              2,
+              5,
+              9,
+              2,
+              4,
+              8,
+              3,
+              9,
+              6,
+              9,
+              2,
+              9,
+              4,
+              8,
+              4,
+              9,
+              9,
+              6,
+              5,
+              6,
+              3,
+              8,
+              7,
+              5,
+              6,
+              6,
+              2,
+              8,
+              4,
+              8,
+              2,
+              9,
+              6,
+              9,
+              2
+            ]
+          },
+          {
+            "fixed_labels": [
+              1,
+              5
+            ],
+            "word": [
+              3,
+              8,
+              7,
+              8,
+              3,
+              9,
+              5,
+              9,
+              3,
+              7,
+              7,
+              4,
+              6,
+              9,
+              2,
+              7,
+              4,
+              7,
+              8,
+              8,
+              5,
+              9,
+              5,
+              8,
+              3,
+              8,
+              7,
+              8,
+              2,
+              9,
+              2,
+              8,
+              3,
+              8,
+              7,
+              3,
+              1,
+              4,
+              3,
+              9,
+              3,
+              6,
+              6,
+              6,
+              5,
+              3,
+              9,
+              6,
+              8,
+              8,
+              3,
+              6,
+              8,
+              8,
+              3,
+              8,
+              4,
+              2,
+              8,
+              7,
+              8,
+              4,
+              2,
+              2,
+              5,
+              8,
+              8,
+              3,
+              9,
+              9,
+              4,
+              8,
+              4,
+              9,
+              9,
+              6,
+              5,
+              6,
+              3,
+              8,
+              7,
+              5,
+              6,
+              6,
+              2,
+              8,
+              4,
+              8,
+              2,
+              9,
+              6,
+              9,
+              2
+            ]
+          },
+          {
+            "fixed_labels": [
+              1,
+              5
+            ],
+            "word": [
+              3,
+              8,
+              7,
+              8,
+              3,
+              9,
+              5,
+              9,
+              3,
+              7,
+              7,
+              4,
+              6,
+              9,
+              2,
+              7,
+              4,
+              7,
+              8,
+              8,
+              5,
+              9,
+              5,
+              8,
+              3,
+              8,
+              7,
+              8,
+              2,
+              9,
+              2,
+              8,
+              3,
+              8,
+              7,
+              4,
+              8,
+              0,
+              4,
+              9,
+              2,
+              9,
+              4,
+              9,
+              3,
+              8,
+              3,
+              9,
+              6,
+              9,
+              2,
+              9,
+              4,
+              8,
+              4,
+              9,
+              9,
+              6,
+              5,
+              6,
+              3,
+              8,
+              7,
+              5,
+              6,
+              6,
+              2,
+              8,
+              4,
+              8,
+              2,
+              9,
+              6,
+              9,
+              2
+            ]
+          }
+        ],
+        "reverse_order_replay": false,
+        "trace": []
+      }
+    },
+    {
+      "case": 0,
+      "clean": {
+        "complete": true,
+        "conflict": null,
+        "cpu_seconds": 0.023172999999999888,
+        "deduced_arrows": 0,
+        "passes": 1,
+        "relators": [],
+        "reverse_order_replay": false,
+        "trace": []
+      },
+      "menu": "W1-E2",
+      "mutant": {
+        "complete": true,
+        "conflict": {
+          "gap": 0,
+          "kind": "range_conflict",
+          "letter": 0,
+          "present_source": 38,
+          "source": 7,
+          "start": 7,
+          "target": 31,
+          "word": [
+            0,
+            0
+          ]
+        },
+        "cpu_seconds": 0.023480999999999863,
+        "deduced_arrows": 3,
+        "passes": 1,
+        "relators": [
+          {
+            "fixed_labels": [
+              18,
+              22
+            ],
+            "word": [
+              0,
+              0
+            ]
+          }
+        ],
+        "reverse_order_replay": false,
+        "trace": [
+          {
+            "gap": 1,
+            "letter": 0,
+            "source": 40,
+            "start": 1,
+            "target": 1,
+            "word": [
+              0,
+              0
+            ]
+          },
+          {
+            "gap": 0,
+            "letter": 0,
+            "source": 3,
+            "start": 3,
+            "target": 29,
+            "word": [
+              0,
+              0
+            ]
+          },
+          {
+            "gap": 1,
+            "letter": 0,
+            "source": 15,
+            "start": 4,
+            "target": 4,
+            "word": [
+              0,
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "case": 1,
+      "clean": {
+        "complete": true,
+        "conflict": null,
+        "cpu_seconds": 0.024410000000000043,
+        "deduced_arrows": 10,
+        "passes": 2,
+        "relators": [
+          {
+            "fixed_labels": [
+              5,
+              20
+            ],
+            "word": [
+              4,
+              6,
+              6,
+              5
+            ]
+          },
+          {
+            "fixed_labels": [
+              2,
+              3
+            ],
+            "word": [
+              5,
+              6,
+              6,
+              4
+            ]
+          },
+          {
+            "fixed_labels": [
+              1,
+              55
+            ],
+            "word": [
+              6,
+              4,
+              4,
+              6,
+              6,
+              5,
+              5,
+              7
+            ]
+          },
+          {
+            "fixed_labels": [
+              10,
+              21
+            ],
+            "word": [
+              6,
+              6
+            ]
+          },
+          {
+            "fixed_labels": [
+              4,
+              7
+            ],
+            "word": [
+              7,
+              5,
+              6,
+              6,
+              4,
+              6
+            ]
+          }
+        ],
+        "reverse_order_replay": false,
+        "trace": [
+          {
+            "gap": 2,
+            "letter": 6,
+            "source": 15,
+            "start": 2,
+            "target": 17,
+            "word": [
+              4,
+              6,
+              6,
+              5
+            ]
+          },
+          {
+            "gap": 1,
+            "letter": 6,
+            "source": 74,
+            "start": 16,
+            "target": 42,
+            "word": [
+              4,
+              6,
+              6,
+              5
+            ]
+          },
+          {
+            "gap": 2,
+            "letter": 6,
+            "source": 7,
+            "start": 21,
+            "target": 69,
+            "word": [
+              4,
+              6,
+              6,
+              5
+            ]
+          },
+          {
+            "gap": 2,
+            "letter": 6,
+            "source": 4,
+            "start": 55,
+            "target": 76,
+            "word": [
+              4,
+              6,
+              6,
+              5
+            ]
+          },
+          {
+            "gap": 2,
+            "letter": 6,
+            "source": 14,
+            "start": 62,
+            "target": 3,
+            "word": [
+              4,
+              6,
+              6,
+              5
+            ]
+          },
+          {
+            "gap": 2,
+            "letter": 6,
+            "source": 9,
+            "start": 65,
+            "target": 36,
+            "word": [
+              4,
+              6,
+              6,
+              5
+            ]
+          },
+          {
+            "gap": 1,
+            "letter": 6,
+            "source": 51,
+            "start": 8,
+            "target": 16,
+            "word": [
+              5,
+              6,
+              6,
+              4
+            ]
+          },
+          {
+            "gap": 2,
+            "letter": 6,
+            "source": 6,
+            "start": 18,
+            "target": 0,
+            "word": [
+              5,
+              6,
+              6,
+              4
+            ]
+          },
+          {
+            "gap": 1,
+            "letter": 6,
+            "source": 37,
+            "start": 22,
+            "target": 1,
+            "word": [
+              5,
+              6,
+              6,
+              4
+            ]
+          },
+          {
+            "gap": 1,
+            "letter": 6,
+            "source": 48,
+            "start": 30,
+            "target": 23,
+            "word": [
+              5,
+              6,
+              6,
+              4
+            ]
+          }
+        ]
+      },
+      "menu": "W1-E2",
+      "mutant": {
+        "complete": true,
+        "conflict": {
+          "gap": 2,
+          "kind": "range_conflict",
+          "letter": 0,
+          "present_source": 66,
+          "source": 50,
+          "start": 49,
+          "target": 49,
+          "word": [
+            0,
+            0,
+            0
+          ]
+        },
+        "cpu_seconds": 0.023163000000000045,
+        "deduced_arrows": 2,
+        "passes": 1,
+        "relators": [
+          {
+            "fixed_labels": [
+              19,
+              44
+            ],
+            "word": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "fixed_labels": [
+              5,
+              20
+            ],
+            "word": [
+              4,
+              6,
+              6,
+              5
+            ]
+          },
+          {
+            "fixed_labels": [
+              2,
+              3
+            ],
+            "word": [
+              5,
+              6,
+              6,
+              4
+            ]
+          },
+          {
+            "fixed_labels": [
+              1,
+              55
+            ],
+            "word": [
+              6,
+              4,
+              4,
+              6,
+              6,
+              5,
+              5,
+              7
+            ]
+          },
+          {
+            "fixed_labels": [
+              10,
+              21
+            ],
+            "word": [
+              6,
+              6
+            ]
+          },
+          {
+            "fixed_labels": [
+              4,
+              7
+            ],
+            "word": [
+              7,
+              5,
+              6,
+              6,
+              4,
+              6
+            ]
+          }
+        ],
+        "reverse_order_replay": false,
+        "trace": [
+          {
+            "gap": 2,
+            "letter": 0,
+            "source": 35,
+            "start": 9,
+            "target": 9,
+            "word": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "gap": 1,
+            "letter": 0,
+            "source": 77,
+            "start": 24,
+            "target": 47,
+            "word": [
+              0,
+              0,
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "case": 2,
+      "clean": {
+        "complete": true,
+        "conflict": null,
+        "cpu_seconds": 0.0229020000000002,
+        "deduced_arrows": 0,
+        "passes": 1,
+        "relators": [],
+        "reverse_order_replay": false,
+        "trace": []
+      },
+      "menu": "W1-E2",
+      "mutant": {
+        "complete": true,
+        "conflict": {
+          "gap": 1,
+          "kind": "range_conflict",
+          "letter": 0,
+          "present_source": 74,
+          "source": 17,
+          "start": 4,
+          "target": 14,
+          "word": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "cpu_seconds": 0.022936999999999985,
+        "deduced_arrows": 0,
+        "passes": 1,
+        "relators": [
+          {
+            "fixed_labels": [
+              67,
+              68
+            ],
+            "word": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "reverse_order_replay": false,
+        "trace": []
+      }
+    },
+    {
+      "case": 3,
+      "clean": {
+        "complete": true,
+        "conflict": null,
+        "cpu_seconds": 0.02270799999999995,
+        "deduced_arrows": 0,
+        "passes": 1,
+        "relators": [],
+        "reverse_order_replay": false,
+        "trace": []
+      },
+      "menu": "W1-E2",
+      "mutant": {
+        "complete": true,
+        "conflict": {
+          "end": 41,
+          "kind": "moved",
+          "start": 0,
+          "word": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "cpu_seconds": 0.024124000000000034,
+        "deduced_arrows": 0,
+        "passes": 1,
+        "relators": [
+          {
+            "fixed_labels": [
+              12,
+              34
+            ],
+            "word": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "reverse_order_replay": false,
+        "trace": []
+      }
+    },
+    {
+      "case": 4,
+      "clean": {
+        "complete": true,
+        "conflict": null,
+        "cpu_seconds": 0.023102999999999874,
+        "deduced_arrows": 0,
+        "passes": 1,
+        "relators": [],
+        "reverse_order_replay": false,
+        "trace": []
+      },
+      "menu": "W1-E2",
+      "mutant": {
+        "complete": true,
+        "conflict": {
+          "gap": 1,
+          "kind": "range_conflict",
+          "letter": 0,
+          "present_source": 23,
+          "source": 40,
+          "start": 9,
+          "target": 9,
+          "word": [
+            0,
+            0
+          ]
+        },
+        "cpu_seconds": 0.02327199999999996,
+        "deduced_arrows": 3,
+        "passes": 1,
+        "relators": [
+          {
+            "fixed_labels": [
+              70,
+              79
+            ],
+            "word": [
+              0,
+              0
+            ]
+          }
+        ],
+        "reverse_order_replay": false,
+        "trace": [
+          {
+            "gap": 1,
+            "letter": 0,
+            "source": 61,
+            "start": 2,
+            "target": 2,
+            "word": [
+              0,
+              0
+            ]
+          },
+          {
+            "gap": 1,
+            "letter": 0,
+            "source": 78,
+            "start": 4,
+            "target": 4,
+            "word": [
+              0,
+              0
+            ]
+          },
+          {
+            "gap": 1,
+            "letter": 0,
+            "source": 33,
+            "start": 8,
+            "target": 8,
+            "word": [
+              0,
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "case": 5,
+      "clean": {
+        "complete": true,
+        "conflict": null,
+        "cpu_seconds": 0.022598000000000118,
+        "deduced_arrows": 0,
+        "passes": 1,
+        "relators": [],
+        "reverse_order_replay": false,
+        "trace": []
+      },
+      "menu": "W1-E2",
+      "mutant": {
+        "complete": true,
+        "conflict": {
+          "gap": 0,
+          "kind": "range_conflict",
+          "letter": 0,
+          "present_source": 46,
+          "source": 1,
+          "start": 1,
+          "target": 79,
+          "word": [
+            0,
+            0,
+            0
+          ]
+        },
+        "cpu_seconds": 0.02317799999999992,
+        "deduced_arrows": 0,
+        "passes": 1,
+        "relators": [
+          {
+            "fixed_labels": [
+              39,
+              65
+            ],
+            "word": [
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "reverse_order_replay": false,
+        "trace": []
+      }
+    },
+    {
+      "case": 6,
+      "clean": {
+        "complete": true,
+        "conflict": null,
+        "cpu_seconds": 0.022942999999999936,
+        "deduced_arrows": 0,
+        "passes": 1,
+        "relators": [],
+        "reverse_order_replay": false,
+        "trace": []
+      },
+      "menu": "W1-E2",
+      "mutant": {
+        "complete": true,
+        "conflict": {
+          "gap": 3,
+          "kind": "range_conflict",
+          "letter": 0,
+          "present_source": 43,
+          "source": 12,
+          "start": 0,
+          "target": 27,
+          "word": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "cpu_seconds": 0.023175999999999863,
+        "deduced_arrows": 0,
+        "passes": 1,
+        "relators": [
+          {
+            "fixed_labels": [
+              7,
+              15
+            ],
+            "word": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "reverse_order_replay": false,
+        "trace": []
+      }
+    },
+    {
+      "case": 7,
+      "clean": {
+        "complete": true,
+        "conflict": null,
+        "cpu_seconds": 0.023086000000000162,
+        "deduced_arrows": 0,
+        "passes": 1,
+        "relators": [],
+        "reverse_order_replay": false,
+        "trace": []
+      },
+      "menu": "W1-E2",
+      "mutant": {
+        "complete": true,
+        "conflict": {
+          "gap": 5,
+          "kind": "range_conflict",
+          "letter": 0,
+          "present_source": 33,
+          "source": 57,
+          "start": 10,
+          "target": 28,
+          "word": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "cpu_seconds": 0.023541999999999952,
+        "deduced_arrows": 0,
+        "passes": 1,
+        "relators": [
+          {
+            "fixed_labels": [
+              17,
+              20
+            ],
+            "word": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "reverse_order_replay": false,
+        "trace": []
+      }
+    }
+  ],
+  "results": {
+    "A-E": {
+      "ids": [
+        2,
+        8,
+        11,
+        14,
+        17
+      ],
+      "result": {
+        "complete": true,
+        "conflict": null,
+        "cpu_seconds": 0.2056150000000001,
+        "deduced_arrows": 0,
+        "passes": 1,
+        "relators": [
+          {
+            "fixed_labels": [
+              19,
+              20
+            ],
+            "word": [
+              4,
+              4,
+              16,
+              28,
+              23,
+              5,
+              5
+            ]
+          },
+          {
+            "fixed_labels": [
+              13,
+              21
+            ],
+            "word": [
+              4,
+              16,
+              16,
+              28,
+              23,
+              17,
+              5
+            ]
+          },
+          {
+            "fixed_labels": [
+              13,
+              21
+            ],
+            "word": [
+              4,
+              16,
+              22,
+              16,
+              16,
+              28,
+              23,
+              17,
+              23,
+              17,
+              5
+            ]
+          },
+          {
+            "fixed_labels": [
+              13,
+              21
+            ],
+            "word": [
+              4,
+              16,
+              22,
+              16,
+              28,
+              23,
+              23,
+              17,
+              5
+            ]
+          },
+          {
+            "fixed_labels": [
+              13,
+              44
+            ],
+            "word": [
+              4,
+              16,
+              23,
+              16,
+              28,
+              17,
+              5
+            ]
+          },
+          {
+            "fixed_labels": [
+              0,
+              13
+            ],
+            "word": [
+              4,
+              16,
+              28,
+              23,
+              5
+            ]
+          },
+          {
+            "fixed_labels": [
+              13,
+              54
+            ],
+            "word": [
+              4,
+              16,
+              35,
+              16,
+              28,
+              23,
+              34,
+              17,
+              5
+            ]
+          },
+          {
+            "fixed_labels": [
+              13,
+              42
+            ],
+            "word": [
+              4,
+              17,
+              17,
+              4,
+              23,
+              16,
+              28,
+              5,
+              16,
+              16,
+              5
+            ]
+          },
+          {
+            "fixed_labels": [
+              13,
+              42
+            ],
+            "word": [
+              4,
+              17,
+              17,
+              22,
+              29,
+              16,
+              5
+            ]
+          },
+          {
+            "fixed_labels": [
+              14,
+              13
+            ],
+            "word": [
+              4,
+              17,
+              22,
+              29,
+              5
+            ]
+          },
+          {
+            "fixed_labels": [
+              0,
+              21
+            ],
+            "word": [
+              4,
+              22,
+              4,
+              23,
+              16,
+              28,
+              5,
+              23,
+              5
+            ]
+          },
+          {
+            "fixed_labels": [
+              19,
+              59
+            ],
+            "word": [
+              4,
+              35,
+              17,
+              22,
+              29,
+              34,
+              5
+            ]
+          },
+          {
+            "fixed_labels": [
+              10,
+              63
+            ],
+            "word": [
+              5,
+              16,
+              23,
+              16,
+              28,
+              17,
+              4
+            ]
+          },
+          {
+            "fixed_labels": [
+              10,
+              26
+            ],
+            "word": [
+              5,
+              16,
+              28,
+              23,
+              4
+            ]
+          },
+          {
+            "fixed_labels": [
+              6,
+              26
+            ],
+            "word": [
+              5,
+              17,
+              22,
+              29,
+              4
+            ]
+          },
+          {
+            "fixed_labels": [
+              3,
+              13
+            ],
+            "word": [
+              5,
+              23,
+              16,
+              28,
+              4
+            ]
+          },
+          {
+            "fixed_labels": [
+              3,
+              19
+            ],
+            "word": [
+              5,
+              23,
+              23,
+              16,
+              28,
+              22,
+              4
+            ]
+          },
+          {
+            "fixed_labels": [
+              16,
+              49
+            ],
+            "word": [
+              5,
+              28,
+              17,
+              22,
+              29,
+              29,
+              4
+            ]
+          },
+          {
+            "fixed_labels": [
+              23,
+              56
+            ],
+            "word": [
+              16,
+              5,
+              23,
+              16,
+              28,
+              4,
+              17
+            ]
+          },
+          {
+            "fixed_labels": [
+              3,
+              33
+            ],
+            "word": [
+              16,
+              16,
+              4,
+              16,
+              4,
+              16,
+              16,
+              28,
+              23,
+              17,
+              5,
+              17,
+              5,
+              17,
+              17
+            ]
+          },
+          {
+            "fixed_labels": [
+              3,
+              33
+            ],
+            "word": [
+              16,
+              16,
+              4,
+              16,
+              4,
+              16,
+              28,
+              23,
+              5,
+              17,
+              5,
+              17,
+              17
+            ]
+          },
+          {
+            "fixed_labels": [
+              3,
+              33
+            ],
+            "word": [
+              16,
+              16,
+              4,
+              16,
+              28,
+              23,
+              5,
+              17,
+              17
+            ]
+          },
+          {
+            "fixed_labels": [
+              3,
+              33
+            ],
+            "word": [
+              16,
+              16,
+              16,
+              28,
+              23,
+              17,
+              17
+            ]
+          },
+          {
+            "fixed_labels": [
+              3,
+              77
+            ],
+            "word": [
+              16,
+              16,
+              16,
+              35,
+              16,
+              28,
+              23,
+              34,
+              17,
+              17,
+              17
+            ]
+          },
+          {
+            "fixed_labels": [
+              3,
+              79
+            ],
+            "word": [
+              16,
+              16,
+              16,
+              35,
+              22,
+              5,
+              17,
+              22,
+              29,
+              4,
+              23,
+              34,
+              17,
+              17,
+              17
+            ]
+          },
+          {
+            "fixed_labels": [
+              3,
+              13
+            ],
+            "word": [
+              16,
+              16,
+              28,
+              23,
+              17
+            ]
+          },
+          {
+            "fixed_labels": [
+              3,
+              31
+            ],
+            "word": [
+              16,
+              16,
+              34,
+              23,
+              16,
+              28,
+              35,
+              17,
+              17
+            ]
+          },
+          {
+            "fixed_labels": [
+              3,
+              63
+            ],
+            "word": [
+              16,
+              22,
+              16,
+              5,
+              16,
+              28,
+              23,
+              4,
+              17,
+              23,
+              17
+            ]
+          },
+          {
+            "fixed_labels": [
+              3,
+              31
+            ],
+            "word": [
+              16,
+              22,
+              17,
+              22,
+              29,
+              23,
+              17
+            ]
+          },
+          {
+            "fixed_labels": [
+              3,
+              7
+            ],
+            "word": [
+              16,
+              23,
+              16,
+              28,
+              17
+            ]
+          },
+          {
+            "fixed_labels": [
+              3,
+              59
+            ],
+            "word": [
+              16,
+              23,
+              17,
+              5,
+              23,
+              16,
+              28,
+              4,
+              16,
+              22,
+              17
+            ]
+          },
+          {
+            "fixed_labels": [
+              3,
+              59
+            ],
+            "word": [
+              16,
+              23,
+              17,
+              5,
+              23,
+              23,
+              16,
+              28,
+              22,
+              4,
+              16,
+              22,
+              17
+            ]
+          },
+          {
+            "fixed_labels": [
+              3,
+              59
+            ],
+            "word": [
+              16,
+              23,
+              17,
+              22,
+              29,
+              22,
+              17
+            ]
+          },
+          {
+            "fixed_labels": [
+              3,
+              63
+            ],
+            "word": [
+              16,
+              23,
+              17,
+              23,
+              16,
+              28,
+              16,
+              22,
+              17
+            ]
+          },
+          {
+            "fixed_labels": [
+              3,
+              59
+            ],
+            "word": [
+              16,
+              23,
+              28,
+              4,
+              16,
+              16,
+              28,
+              23,
+              17,
+              5,
+              29,
+              22,
+              17
+            ]
+          },
+          {
+            "fixed_labels": [
+              3,
+              67
+            ],
+            "word": [
+              16,
+              23,
+              28,
+              4,
+              16,
+              28,
+              23,
+              5,
+              29,
+              22,
+              17
+            ]
+          },
+          {
+            "fixed_labels": [
+              3,
+              67
+            ],
+            "word": [
+              16,
+              23,
+              28,
+              4,
+              22,
+              17,
+              22,
+              29,
+              23,
+              5,
+              29,
+              22,
+              17
+            ]
+          },
+          {
+            "fixed_labels": [
+              3,
+              67
+            ],
+            "word": [
+              16,
+              23,
+              28,
+              4,
+              22,
+              17,
+              34,
+              17,
+              22,
+              29,
+              35,
+              16,
+              23,
+              5,
+              29,
+              22,
+              17
+            ]
+          },
+          {
+            "fixed_labels": [
+              3,
+              67
+            ],
+            "word": [
+              16,
+              23,
+              28,
+              4,
+              22,
+              28,
+              17,
+              22,
+              29,
+              29,
+              23,
+              5,
+              29,
+              22,
+              17
+            ]
+          },
+          {
+            "fixed_labels": [
+              3,
+              67
+            ],
+            "word": [
+              16,
+              23,
+              28,
+              4,
+              22,
+              28,
+              28,
+              35,
+              4,
+              34,
+              17,
+              22,
+              29,
+              35,
+              5,
+              34,
+              29,
+              29,
+              23,
+              5,
+              29,
+              22,
+              17
+            ]
+          },
+          {
+            "fixed_labels": [
+              3,
+              67
+            ],
+            "word": [
+              16,
+              23,
+              28,
+              17,
+              22,
+              29,
+              29,
+              22,
+              17
+            ]
+          },
+          {
+            "fixed_labels": [
+              3,
+              7
+            ],
+            "word": [
+              16,
+              23,
+              35,
+              17,
+              22,
+              29,
+              34,
+              22,
+              17
+            ]
+          },
+          {
+            "fixed_labels": [
+              3,
+              4
+            ],
+            "word": [
+              16,
+              28,
+              23
+            ]
+          },
+          {
+            "fixed_labels": [
+              3,
+              7
+            ],
+            "word": [
+              16,
+              29,
+              23,
+              5,
+              17,
+              22,
+              29,
+              4,
+              22,
+              28,
+              17
+            ]
+          },
+          {
+            "fixed_labels": [
+              3,
+              7
+            ],
+            "word": [
+              16,
+              29,
+              23,
+              5,
+              17,
+              23,
+              16,
+              28,
+              16,
+              4,
+              22,
+              28,
+              17
+            ]
+          },
+          {
+            "fixed_labels": [
+              3,
+              67
+            ],
+            "word": [
+              16,
+              29,
+              23,
+              5,
+              28,
+              17,
+              22,
+              29,
+              29,
+              4,
+              22,
+              28,
+              17
+            ]
+          },
+          {
+            "fixed_labels": [
+              3,
+              7
+            ],
+            "word": [
+              16,
+              29,
+              23,
+              5,
+              34,
+              23,
+              16,
+              28,
+              35,
+              4,
+              22,
+              28,
+              17
+            ]
+          },
+          {
+            "fixed_labels": [
+              3,
+              7
+            ],
+            "word": [
+              16,
+              29,
+              23,
+              5,
+              34,
+              29,
+              23,
+              16,
+              28,
+              28,
+              35,
+              4,
+              22,
+              28,
+              17
+            ]
+          },
+          {
+            "fixed_labels": [
+              3,
+              7
+            ],
+            "word": [
+              16,
+              29,
+              23,
+              5,
+              34,
+              29,
+              23,
+              35,
+              17,
+              22,
+              29,
+              34,
+              22,
+              28,
+              35,
+              4,
+              22,
+              28,
+              17
+            ]
+          },
+          {
+            "fixed_labels": [
+              3,
+              7
+            ],
+            "word": [
+              16,
+              29,
+              23,
+              16,
+              28,
+              28,
+              17
+            ]
+          },
+          {
+            "fixed_labels": [
+              3,
+              7
+            ],
+            "word": [
+              16,
+              29,
+              29,
+              4,
+              16,
+              28,
+              23,
+              5,
+              28,
+              28,
+              17
+            ]
+          },
+          {
+            "fixed_labels": [
+              3,
+              7
+            ],
+            "word": [
+              16,
+              29,
+              29,
+              4,
+              22,
+              17,
+              22,
+              29,
+              23,
+              5,
+              28,
+              28,
+              17
+            ]
+          },
+          {
+            "fixed_labels": [
+              3,
+              7
+            ],
+            "word": [
+              16,
+              29,
+              29,
+              4,
+              22,
+              28,
+              28,
+              17,
+              22,
+              29,
+              29,
+              29,
+              23,
+              5,
+              28,
+              28,
+              17
+            ]
+          },
+          {
+            "fixed_labels": [
+              21,
+              69
+            ],
+            "word": [
+              17,
+              5,
+              16,
+              28,
+              23,
+              4,
+              16
+            ]
+          },
+          {
+            "fixed_labels": [
+              17,
+              63
+            ],
+            "word": [
+              17,
+              17,
+              5,
+              16,
+              28,
+              23,
+              4,
+              16,
+              16
+            ]
+          },
+          {
+            "fixed_labels": [
+              17,
+              63
+            ],
+            "word": [
+              17,
+              17,
+              17,
+              22,
+              29,
+              16,
+              16
+            ]
+          },
+          {
+            "fixed_labels": [
+              17,
+              29
+            ],
+            "word": [
+              17,
+              17,
+              22,
+              29,
+              16
+            ]
+          },
+          {
+            "fixed_labels": [
+              5,
+              6
+            ],
+            "word": [
+              17,
+              22,
+              29
+            ]
+          },
+          {
+            "fixed_labels": [
+              5,
+              21
+            ],
+            "word": [
+              17,
+              34,
+              17,
+              22,
+              29,
+              35,
+              16
+            ]
+          },
+          {
+            "fixed_labels": [
+              3,
+              42
+            ],
+            "word": [
+              22,
+              4,
+              4,
+              16,
+              28,
+              23,
+              5,
+              5,
+              23
+            ]
+          },
+          {
+            "fixed_labels": [
+              3,
+              40
+            ],
+            "word": [
+              22,
+              4,
+              16,
+              16,
+              28,
+              23,
+              17,
+              5,
+              23
+            ]
+          },
+          {
+            "fixed_labels": [
+              3,
+              60
+            ],
+            "word": [
+              22,
+              4,
+              16,
+              23,
+              16,
+              28,
+              17,
+              5,
+              23
+            ]
+          },
+          {
+            "fixed_labels": [
+              18,
+              69
+            ],
+            "word": [
+              22,
+              5,
+              5,
+              17,
+              5,
+              17,
+              22,
+              29,
+              4,
+              16,
+              4,
+              4,
+              23
+            ]
+          },
+          {
+            "fixed_labels": [
+              18,
+              69
+            ],
+            "word": [
+              22,
+              5,
+              5,
+              17,
+              22,
+              29,
+              4,
+              4,
+              23
+            ]
+          },
+          {
+            "fixed_labels": [
+              18,
+              69
+            ],
+            "word": [
+              22,
+              5,
+              16,
+              28,
+              23,
+              4,
+              23
+            ]
+          },
+          {
+            "fixed_labels": [
+              18,
+              57
+            ],
+            "word": [
+              22,
+              5,
+              17,
+              22,
+              29,
+              4,
+              23
+            ]
+          },
+          {
+            "fixed_labels": [
+              31,
+              65
+            ],
+            "word": [
+              22,
+              16,
+              16,
+              28,
+              23,
+              17,
+              23
+            ]
+          },
+          {
+            "fixed_labels": [
+              4,
+              31
+            ],
+            "word": [
+              22,
+              16,
+              28,
+              23,
+              23
+            ]
+          },
+          {
+            "fixed_labels": [
+              5,
+              21
+            ],
+            "word": [
+              23,
+              5,
+              17,
+              22,
+              29,
+              4,
+              22
+            ]
+          },
+          {
+            "fixed_labels": [
+              5,
+              21
+            ],
+            "word": [
+              23,
+              5,
+              29,
+              16,
+              23,
+              5,
+              17,
+              22,
+              29,
+              4,
+              22,
+              17,
+              28,
+              4,
+              22
+            ]
+          },
+          {
+            "fixed_labels": [
+              5,
+              21
+            ],
+            "word": [
+              23,
+              5,
+              29,
+              16,
+              23,
+              5,
+              28,
+              17,
+              22,
+              29,
+              29,
+              4,
+              22,
+              17,
+              28,
+              4,
+              22
+            ]
+          },
+          {
+            "fixed_labels": [
+              5,
+              21
+            ],
+            "word": [
+              23,
+              5,
+              29,
+              16,
+              23,
+              16,
+              28,
+              17,
+              28,
+              4,
+              22
+            ]
+          },
+          {
+            "fixed_labels": [
+              5,
+              21
+            ],
+            "word": [
+              23,
+              5,
+              29,
+              16,
+              28,
+              23,
+              28,
+              4,
+              22
+            ]
+          },
+          {
+            "fixed_labels": [
+              5,
+              21
+            ],
+            "word": [
+              23,
+              5,
+              29,
+              22,
+              17,
+              22,
+              29,
+              23,
+              28,
+              4,
+              22
+            ]
+          },
+          {
+            "fixed_labels": [
+              5,
+              70
+            ],
+            "word": [
+              23,
+              5,
+              34,
+              23,
+              16,
+              28,
+              35,
+              4,
+              22
+            ]
+          },
+          {
+            "fixed_labels": [
+              5,
+              70
+            ],
+            "word": [
+              23,
+              5,
+              34,
+              23,
+              23,
+              16,
+              28,
+              22,
+              35,
+              4,
+              22
+            ]
+          },
+          {
+            "fixed_labels": [
+              5,
+              70
+            ],
+            "word": [
+              23,
+              5,
+              34,
+              23,
+              23,
+              23,
+              16,
+              28,
+              22,
+              22,
+              35,
+              4,
+              22
+            ]
+          },
+          {
+            "fixed_labels": [
+              5,
+              70
+            ],
+            "word": [
+              23,
+              5,
+              34,
+              23,
+              23,
+              23,
+              17,
+              17,
+              17,
+              17,
+              22,
+              29,
+              16,
+              16,
+              16,
+              22,
+              22,
+              22,
+              35,
+              4,
+              22
+            ]
+          },
+          {
+            "fixed_labels": [
+              5,
+              70
+            ],
+            "word": [
+              23,
+              5,
+              34,
+              23,
+              23,
+              23,
+              17,
+              17,
+              17,
+              22,
+              29,
+              16,
+              16,
+              22,
+              22,
+              22,
+              35,
+              4,
+              22
+            ]
+          },
+          {
+            "fixed_labels": [
+              5,
+              70
+            ],
+            "word": [
+              23,
+              5,
+              34,
+              23,
+              23,
+              23,
+              17,
+              17,
+              22,
+              29,
+              16,
+              22,
+              22,
+              22,
+              35,
+              4,
+              22
+            ]
+          },
+          {
+            "fixed_labels": [
+              5,
+              70
+            ],
+            "word": [
+              23,
+              5,
+              34,
+              23,
+              23,
+              23,
+              17,
+              22,
+              29,
+              22,
+              22,
+              22,
+              35,
+              4,
+              22
+            ]
+          },
+          {
+            "fixed_labels": [
+              5,
+              70
+            ],
+            "word": [
+              23,
+              5,
+              34,
+              23,
+              23,
+              23,
+              35,
+              16,
+              28,
+              23,
+              34,
+              22,
+              22,
+              22,
+              35,
+              4,
+              22
+            ]
+          },
+          {
+            "fixed_labels": [
+              5,
+              70
+            ],
+            "word": [
+              23,
+              5,
+              34,
+              23,
+              23,
+              23,
+              35,
+              22,
+              16,
+              28,
+              23,
+              23,
+              34,
+              22,
+              22,
+              22,
+              35,
+              4,
+              22
+            ]
+          },
+          {
+            "fixed_labels": [
+              5,
+              70
+            ],
+            "word": [
+              23,
+              5,
+              34,
+              23,
+              29,
+              16,
+              28,
+              23,
+              28,
+              22,
+              35,
+              4,
+              22
+            ]
+          },
+          {
+            "fixed_labels": [
+              5,
+              6
+            ],
+            "word": [
+              23,
+              16,
+              28
+            ]
+          },
+          {
+            "fixed_labels": [
+              9,
+              33
+            ],
+            "word": [
+              23,
+              17,
+              5,
+              16,
+              16,
+              28,
+              23,
+              17,
+              4,
+              16,
+              22
+            ]
+          },
+          {
+            "fixed_labels": [
+              9,
+              31
+            ],
+            "word": [
+              23,
+              17,
+              5,
+              16,
+              28,
+              23,
+              4,
+              16,
+              22
+            ]
+          },
+          {
+            "fixed_labels": [
+              9,
+              31
+            ],
+            "word": [
+              23,
+              17,
+              17,
+              22,
+              29,
+              16,
+              22
+            ]
+          },
+          {
+            "fixed_labels": [
+              9,
+              23
+            ],
+            "word": [
+              23,
+              17,
+              22,
+              29,
+              22
+            ]
+          },
+          {
+            "fixed_labels": [
+              8,
+              20
+            ],
+            "word": [
+              23,
+              23,
+              16,
+              28,
+              22
+            ]
+          },
+          {
+            "fixed_labels": [
+              6,
+              17
+            ],
+            "word": [
+              28,
+              5,
+              16,
+              28,
+              23,
+              4,
+              29
+            ]
+          },
+          {
+            "fixed_labels": [
+              5,
+              47
+            ],
+            "word": [
+              28,
+              5,
+              17,
+              22,
+              29,
+              4,
+              29
+            ]
+          },
+          {
+            "fixed_labels": [
+              11,
+              34
+            ],
+            "word": [
+              28,
+              5,
+              23,
+              16,
+              28,
+              4,
+              29
+            ]
+          },
+          {
+            "fixed_labels": [
+              11,
+              69
+            ],
+            "word": [
+              28,
+              16,
+              16,
+              28,
+              23,
+              17,
+              29
+            ]
+          },
+          {
+            "fixed_labels": [
+              11,
+              73
+            ],
+            "word": [
+              28,
+              16,
+              16,
+              29,
+              23,
+              16,
+              28,
+              28,
+              17,
+              17,
+              29
+            ]
+          },
+          {
+            "fixed_labels": [
+              11,
+              73
+            ],
+            "word": [
+              28,
+              16,
+              16,
+              29,
+              23,
+              23,
+              16,
+              28,
+              22,
+              28,
+              17,
+              17,
+              29
+            ]
+          },
+          {
+            "fixed_labels": [
+              11,
+              32
+            ],
+            "word": [
+              28,
+              16,
+              28,
+              23,
+              29
+            ]
+          },
+          {
+            "fixed_labels": [
+              8,
+              37
+            ],
+            "word": [
+              28,
+              17,
+              4,
+              16,
+              23,
+              16,
+              28,
+              17,
+              5,
+              16,
+              29
+            ]
+          },
+          {
+            "fixed_labels": [
+              8,
+              37
+            ],
+            "word": [
+              28,
+              17,
+              4,
+              16,
+              28,
+              23,
+              5,
+              16,
+              29
+            ]
+          },
+          {
+            "fixed_labels": [
+              8,
+              21
+            ],
+            "word": [
+              28,
+              17,
+              17,
+              22,
+              29,
+              16,
+              29
+            ]
+          },
+          {
+            "fixed_labels": [
+              8,
+              21
+            ],
+            "word": [
+              28,
+              17,
+              17,
+              23,
+              16,
+              28,
+              16,
+              16,
+              29
+            ]
+          },
+          {
+            "fixed_labels": [
+              5,
+              8
+            ],
+            "word": [
+              28,
+              17,
+              22,
+              29,
+              29
+            ]
+          },
+          {
+            "fixed_labels": [
+              8,
+              21
+            ],
+            "word": [
+              28,
+              17,
+              28,
+              17,
+              22,
+              29,
+              29,
+              16,
+              29
+            ]
+          },
+          {
+            "fixed_labels": [
+              8,
+              67
+            ],
+            "word": [
+              28,
+              17,
+              28,
+              34,
+              28,
+              17,
+              28,
+              34
+            ]
+          },
+          {
+            "fixed_labels": [
+              17,
+              32
+            ],
+            "word": [
+              28,
+              22,
+              16,
+              28,
+              23,
+              23,
+              29
+            ]
+          },
+          {
+            "fixed_labels": [
+              11,
+              73
+            ],
+            "word": [
+              28,
+              22,
+              17,
+              22,
+              29,
+              23,
+              29
+            ]
+          },
+          {
+            "fixed_labels": [
+              5,
+              21
+            ],
+            "word": [
+              28,
+              28,
+              35,
+              4,
+              34,
+              17,
+              22,
+              29,
+              35,
+              5,
+              34,
+              29,
+              29
+            ]
+          },
+          {
+            "fixed_labels": [
+              5,
+              51
+            ],
+            "word": [
+              28,
+              28,
+              35,
+              16,
+              28,
+              23,
+              34,
+              29,
+              29
+            ]
+          },
+          {
+            "fixed_labels": [
+              6,
+              77
+            ],
+            "word": [
+              28,
+              35,
+              4,
+              16,
+              28,
+              23,
+              5,
+              34,
+              29
+            ]
+          },
+          {
+            "fixed_labels": [
+              6,
+              17
+            ],
+            "word": [
+              28,
+              35,
+              16,
+              28,
+              23,
+              34,
+              29
+            ]
+          },
+          {
+            "fixed_labels": [
+              5,
+              41
+            ],
+            "word": [
+              29,
+              4,
+              4,
+              23,
+              16,
+              28,
+              5,
+              5,
+              28
+            ]
+          },
+          {
+            "fixed_labels": [
+              5,
+              41
+            ],
+            "word": [
+              29,
+              4,
+              16,
+              28,
+              23,
+              5,
+              28
+            ]
+          },
+          {
+            "fixed_labels": [
+              9,
+              62
+            ],
+            "word": [
+              29,
+              5,
+              16,
+              16,
+              28,
+              23,
+              17,
+              4,
+              28
+            ]
+          },
+          {
+            "fixed_labels": [
+              9,
+              12
+            ],
+            "word": [
+              29,
+              16,
+              5,
+              16,
+              28,
+              23,
+              4,
+              17,
+              28
+            ]
+          },
+          {
+            "fixed_labels": [
+              9,
+              62
+            ],
+            "word": [
+              29,
+              16,
+              16,
+              16,
+              28,
+              23,
+              17,
+              17,
+              28
+            ]
+          },
+          {
+            "fixed_labels": [
+              9,
+              44
+            ],
+            "word": [
+              29,
+              16,
+              16,
+              28,
+              23,
+              17,
+              28
+            ]
+          },
+          {
+            "fixed_labels": [
+              9,
+              44
+            ],
+            "word": [
+              29,
+              16,
+              16,
+              35,
+              16,
+              28,
+              23,
+              34,
+              17,
+              17,
+              28
+            ]
+          },
+          {
+            "fixed_labels": [
+              9,
+              44
+            ],
+            "word": [
+              29,
+              16,
+              16,
+              35,
+              22,
+              5,
+              17,
+              22,
+              29,
+              4,
+              23,
+              34,
+              17,
+              17,
+              28
+            ]
+          },
+          {
+            "fixed_labels": [
+              9,
+              21
+            ],
+            "word": [
+              29,
+              16,
+              23,
+              16,
+              28,
+              17,
+              28
+            ]
+          },
+          {
+            "fixed_labels": [
+              9,
+              21
+            ],
+            "word": [
+              29,
+              16,
+              28,
+              23,
+              28
+            ]
+          },
+          {
+            "fixed_labels": [
+              9,
+              23
+            ],
+            "word": [
+              29,
+              16,
+              35,
+              16,
+              28,
+              23,
+              34,
+              17,
+              28
+            ]
+          },
+          {
+            "fixed_labels": [
+              8,
+              12
+            ],
+            "word": [
+              29,
+              23,
+              16,
+              28,
+              28
+            ]
+          },
+          {
+            "fixed_labels": [
+              12,
+              34
+            ],
+            "word": [
+              29,
+              23,
+              23,
+              16,
+              28,
+              22,
+              28
+            ]
+          },
+          {
+            "fixed_labels": [
+              8,
+              44
+            ],
+            "word": [
+              29,
+              23,
+              35,
+              17,
+              22,
+              29,
+              34,
+              22,
+              28
+            ]
+          },
+          {
+            "fixed_labels": [
+              12,
+              6
+            ],
+            "word": [
+              29,
+              29,
+              4,
+              16,
+              28,
+              23,
+              5,
+              28,
+              28
+            ]
+          },
+          {
+            "fixed_labels": [
+              12,
+              6
+            ],
+            "word": [
+              29,
+              29,
+              4,
+              22,
+              17,
+              22,
+              29,
+              23,
+              5,
+              28,
+              28
+            ]
+          },
+          {
+            "fixed_labels": [
+              12,
+              31
+            ],
+            "word": [
+              29,
+              34,
+              17,
+              22,
+              29,
+              35,
+              28
+            ]
+          },
+          {
+            "fixed_labels": [
+              12,
+              31
+            ],
+            "word": [
+              29,
+              34,
+              28,
+              17,
+              22,
+              29,
+              29,
+              35,
+              28
+            ]
+          },
+          {
+            "fixed_labels": [
+              5,
+              33
+            ],
+            "word": [
+              29,
+              35,
+              16,
+              28,
+              23,
+              34,
+              28
+            ]
+          },
+          {
+            "fixed_labels": [
+              5,
+              6
+            ],
+            "word": [
+              29,
+              35,
+              28,
+              17,
+              22,
+              29,
+              29,
+              34,
+              28
+            ]
+          },
+          {
+            "fixed_labels": [
+              0,
+              23
+            ],
+            "word": [
+              34,
+              16,
+              23,
+              5,
+              17,
+              22,
+              29,
+              4,
+              22,
+              17,
+              35
+            ]
+          },
+          {
+            "fixed_labels": [
+              0,
+              23
+            ],
+            "word": [
+              34,
+              16,
+              23,
+              5,
+              28,
+              17,
+              22,
+              29,
+              29,
+              4,
+              22,
+              17,
+              35
+            ]
+          },
+          {
+            "fixed_labels": [
+              0,
+              23
+            ],
+            "word": [
+              34,
+              16,
+              23,
+              16,
+              28,
+              17,
+              35
+            ]
+          },
+          {
+            "fixed_labels": [
+              0,
+              50
+            ],
+            "word": [
+              34,
+              16,
+              23,
+              35,
+              17,
+              22,
+              29,
+              34,
+              22,
+              17,
+              35
+            ]
+          },
+          {
+            "fixed_labels": [
+              0,
+              23
+            ],
+            "word": [
+              34,
+              16,
+              28,
+              23,
+              35
+            ]
+          },
+          {
+            "fixed_labels": [
+              24,
+              23
+            ],
+            "word": [
+              34,
+              17,
+              22,
+              29,
+              35
+            ]
+          },
+          {
+            "fixed_labels": [
+              0,
+              66
+            ],
+            "word": [
+              34,
+              22,
+              28,
+              35,
+              16,
+              28,
+              23,
+              34,
+              29,
+              23,
+              35
+            ]
+          },
+          {
+            "fixed_labels": [
+              0,
+              50
+            ],
+            "word": [
+              34,
+              22,
+              35,
+              4,
+              16,
+              4,
+              16,
+              28,
+              23,
+              5,
+              17,
+              5,
+              34,
+              23,
+              35
+            ]
+          },
+          {
+            "fixed_labels": [
+              0,
+              50
+            ],
+            "word": [
+              34,
+              22,
+              35,
+              4,
+              16,
+              4,
+              22,
+              17,
+              22,
+              29,
+              23,
+              5,
+              17,
+              5,
+              34,
+              23,
+              35
+            ]
+          },
+          {
+            "fixed_labels": [
+              0,
+              50
+            ],
+            "word": [
+              34,
+              22,
+              35,
+              4,
+              16,
+              4,
+              22,
+              28,
+              28,
+              17,
+              22,
+              29,
+              29,
+              29,
+              23,
+              5,
+              17,
+              5,
+              34,
+              23,
+              35
+            ]
+          },
+          {
+            "fixed_labels": [
+              0,
+              50
+            ],
+            "word": [
+              34,
+              22,
+              35,
+              4,
+              16,
+              28,
+              23,
+              5,
+              34,
+              23,
+              35
+            ]
+          },
+          {
+            "fixed_labels": [
+              0,
+              50
+            ],
+            "word": [
+              34,
+              22,
+              35,
+              4,
+              22,
+              17,
+              22,
+              29,
+              23,
+              5,
+              34,
+              23,
+              35
+            ]
+          },
+          {
+            "fixed_labels": [
+              0,
+              50
+            ],
+            "word": [
+              34,
+              22,
+              35,
+              4,
+              22,
+              17,
+              35,
+              17,
+              22,
+              29,
+              34,
+              16,
+              23,
+              5,
+              34,
+              23,
+              35
+            ]
+          },
+          {
+            "fixed_labels": [
+              0,
+              50
+            ],
+            "word": [
+              34,
+              22,
+              35,
+              4,
+              22,
+              28,
+              17,
+              22,
+              29,
+              29,
+              23,
+              5,
+              34,
+              23,
+              35
+            ]
+          },
+          {
+            "fixed_labels": [
+              0,
+              50
+            ],
+            "word": [
+              34,
+              22,
+              35,
+              17,
+              22,
+              29,
+              34,
+              23,
+              35
+            ]
+          },
+          {
+            "fixed_labels": [
+              0,
+              50
+            ],
+            "word": [
+              34,
+              22,
+              35,
+              17,
+              23,
+              16,
+              28,
+              16,
+              34,
+              23,
+              35
+            ]
+          },
+          {
+            "fixed_labels": [
+              0,
+              17
+            ],
+            "word": [
+              34,
+              23,
+              16,
+              28,
+              35
+            ]
+          },
+          {
+            "fixed_labels": [
+              0,
+              54
+            ],
+            "word": [
+              34,
+              23,
+              23,
+              16,
+              28,
+              22,
+              35
+            ]
+          },
+          {
+            "fixed_labels": [
+              0,
+              54
+            ],
+            "word": [
+              34,
+              23,
+              23,
+              23,
+              16,
+              28,
+              22,
+              22,
+              35
+            ]
+          },
+          {
+            "fixed_labels": [
+              0,
+              54
+            ],
+            "word": [
+              34,
+              23,
+              23,
+              23,
+              17,
+              17,
+              17,
+              17,
+              22,
+              29,
+              16,
+              16,
+              16,
+              22,
+              22,
+              22,
+              35
+            ]
+          },
+          {
+            "fixed_labels": [
+              0,
+              54
+            ],
+            "word": [
+              34,
+              23,
+              23,
+              23,
+              17,
+              17,
+              17,
+              22,
+              29,
+              16,
+              16,
+              22,
+              22,
+              22,
+              35
+            ]
+          },
+          {
+            "fixed_labels": [
+              0,
+              54
+            ],
+            "word": [
+              34,
+              23,
+              23,
+              23,
+              17,
+              17,
+              22,
+              29,
+              16,
+              22,
+              22,
+              22,
+              35
+            ]
+          },
+          {
+            "fixed_labels": [
+              0,
+              54
+            ],
+            "word": [
+              34,
+              23,
+              23,
+              23,
+              17,
+              22,
+              29,
+              22,
+              22,
+              22,
+              35
+            ]
+          },
+          {
+            "fixed_labels": [
+              0,
+              54
+            ],
+            "word": [
+              34,
+              23,
+              23,
+              23,
+              35,
+              16,
+              28,
+              23,
+              34,
+              22,
+              22,
+              22,
+              35
+            ]
+          },
+          {
+            "fixed_labels": [
+              0,
+              54
+            ],
+            "word": [
+              34,
+              23,
+              23,
+              23,
+              35,
+              22,
+              16,
+              28,
+              23,
+              23,
+              34,
+              22,
+              22,
+              22,
+              35
+            ]
+          },
+          {
+            "fixed_labels": [
+              0,
+              54
+            ],
+            "word": [
+              34,
+              23,
+              29,
+              16,
+              28,
+              23,
+              28,
+              22,
+              35
+            ]
+          },
+          {
+            "fixed_labels": [
+              0,
+              39
+            ],
+            "word": [
+              34,
+              29,
+              5,
+              16,
+              28,
+              23,
+              4,
+              28,
+              35
+            ]
+          },
+          {
+            "fixed_labels": [
+              0,
+              39
+            ],
+            "word": [
+              34,
+              29,
+              5,
+              17,
+              17,
+              22,
+              29,
+              16,
+              4,
+              28,
+              35
+            ]
+          },
+          {
+            "fixed_labels": [
+              0,
+              39
+            ],
+            "word": [
+              34,
+              29,
+              5,
+              17,
+              22,
+              29,
+              4,
+              28,
+              35
+            ]
+          },
+          {
+            "fixed_labels": [
+              0,
+              39
+            ],
+            "word": [
+              34,
+              29,
+              16,
+              4,
+              16,
+              16,
+              28,
+              23,
+              17,
+              5,
+              17,
+              28,
+              35
+            ]
+          },
+          {
+            "fixed_labels": [
+              0,
+              39
+            ],
+            "word": [
+              34,
+              29,
+              16,
+              4,
+              16,
+              28,
+              23,
+              5,
+              17,
+              28,
+              35
+            ]
+          },
+          {
+            "fixed_labels": [
+              0,
+              39
+            ],
+            "word": [
+              34,
+              29,
+              16,
+              28,
+              23,
+              28,
+              35
+            ]
+          },
+          {
+            "fixed_labels": [
+              10,
+              72
+            ],
+            "word": [
+              35,
+              4,
+              16,
+              23,
+              16,
+              28,
+              17,
+              5,
+              34
+            ]
+          },
+          {
+            "fixed_labels": [
+              10,
+              72
+            ],
+            "word": [
+              35,
+              4,
+              16,
+              28,
+              23,
+              5,
+              34
+            ]
+          },
+          {
+            "fixed_labels": [
+              10,
+              27
+            ],
+            "word": [
+              35,
+              16,
+              28,
+              23,
+              34
+            ]
+          },
+          {
+            "fixed_labels": [
+              8,
+              58
+            ],
+            "word": [
+              35,
+              17,
+              4,
+              17,
+              17,
+              22,
+              29,
+              16,
+              5,
+              16,
+              34
+            ]
+          },
+          {
+            "fixed_labels": [
+              5,
+              10
+            ],
+            "word": [
+              35,
+              17,
+              17,
+              22,
+              29,
+              16,
+              34
+            ]
+          },
+          {
+            "fixed_labels": [
+              5,
+              71
+            ],
+            "word": [
+              35,
+              17,
+              17,
+              23,
+              16,
+              28,
+              16,
+              16,
+              34
+            ]
+          },
+          {
+            "fixed_labels": [
+              5,
+              8
+            ],
+            "word": [
+              35,
+              17,
+              22,
+              29,
+              34
+            ]
+          },
+          {
+            "fixed_labels": [
+              8,
+              57
+            ],
+            "word": [
+              35,
+              17,
+              23,
+              16,
+              28,
+              16,
+              34
+            ]
+          },
+          {
+            "fixed_labels": [
+              5,
+              71
+            ],
+            "word": [
+              35,
+              28,
+              16,
+              16,
+              28,
+              23,
+              17,
+              29,
+              34
+            ]
+          },
+          {
+            "fixed_labels": [
+              5,
+              71
+            ],
+            "word": [
+              35,
+              28,
+              16,
+              28,
+              23,
+              29,
+              34
+            ]
+          },
+          {
+            "fixed_labels": [
+              5,
+              10
+            ],
+            "word": [
+              35,
+              28,
+              17,
+              22,
+              29,
+              29,
+              34
+            ]
+          },
+          {
+            "fixed_labels": [
+              19,
+              58
+            ],
+            "word": [
+              35,
+              28,
+              17,
+              23,
+              16,
+              28,
+              16,
+              29,
+              34
+            ]
+          },
+          {
+            "fixed_labels": [
+              5,
+              71
+            ],
+            "word": [
+              35,
+              28,
+              22,
+              16,
+              5,
+              16,
+              28,
+              23,
+              4,
+              17,
+              23,
+              29,
+              34
+            ]
+          },
+          {
+            "fixed_labels": [
+              8,
+              67
+            ],
+            "word": [
+              35,
+              29,
+              16,
+              28,
+              23,
+              28,
+              34
+            ]
+          }
+        ],
+        "reverse_order_replay": true,
+        "trace": []
+      }
+    },
+    "W1-E2": {
+      "ids": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "result": {
+        "complete": true,
+        "conflict": null,
+        "cpu_seconds": 0.05616500000000002,
+        "deduced_arrows": 0,
+        "passes": 1,
+        "relators": [
+          {
+            "fixed_labels": [
+              17,
+              25
+            ],
+            "word": [
+              2,
+              4,
+              3,
+              6,
+              9,
+              3
+            ]
+          },
+          {
+            "fixed_labels": [
+              9,
+              68
+            ],
+            "word": [
+              2,
+              5,
+              3,
+              4,
+              3,
+              6,
+              9,
+              2,
+              4,
+              3
+            ]
+          },
+          {
+            "fixed_labels": [
+              9,
+              13
+            ],
+            "word": [
+              2,
+              5,
+              3,
+              6,
+              9,
+              4,
+              4,
+              3
+            ]
+          },
+          {
+            "fixed_labels": [
+              6,
+              9
+            ],
+            "word": [
+              2,
+              5,
+              8,
+              7
+            ]
+          },
+          {
+            "fixed_labels": [
+              3,
+              24
+            ],
+            "word": [
+              3,
+              6,
+              3,
+              6,
+              9,
+              4,
+              7,
+              2
+            ]
+          },
+          {
+            "fixed_labels": [
+              3,
+              16
+            ],
+            "word": [
+              3,
+              6,
+              4,
+              3,
+              6,
+              9,
+              7,
+              2
+            ]
+          },
+          {
+            "fixed_labels": [
+              3,
+              6
+            ],
+            "word": [
+              3,
+              6,
+              9,
+              4
+            ]
+          },
+          {
+            "fixed_labels": [
+              3,
+              10
+            ],
+            "word": [
+              3,
+              7,
+              2,
+              4,
+              3,
+              6,
+              9,
+              3,
+              6,
+              2
+            ]
+          },
+          {
+            "fixed_labels": [
+              3,
+              10
+            ],
+            "word": [
+              3,
+              7,
+              2,
+              5,
+              8,
+              2
+            ]
+          },
+          {
+            "fixed_labels": [
+              0,
+              13
+            ],
+            "word": [
+              4,
+              3,
+              6,
+              9
+            ]
+          },
+          {
+            "fixed_labels": [
+              0,
+              81
+            ],
+            "word": [
+              4,
+              7,
+              2,
+              4,
+              3,
+              6,
+              9,
+              3,
+              6,
+              5
+            ]
+          },
+          {
+            "fixed_labels": [
+              0,
+              25
+            ],
+            "word": [
+              4,
+              7,
+              2,
+              5,
+              8,
+              5
+            ]
+          },
+          {
+            "fixed_labels": [
+              0,
+              79
+            ],
+            "word": [
+              4,
+              7,
+              2,
+              7,
+              2,
+              5,
+              8,
+              3,
+              6,
+              5
+            ]
+          },
+          {
+            "fixed_labels": [
+              0,
+              81
+            ],
+            "word": [
+              4,
+              7,
+              2,
+              8,
+              4,
+              3,
+              6,
+              9,
+              9,
+              3,
+              6,
+              5
+            ]
+          },
+          {
+            "fixed_labels": [
+              0,
+              81
+            ],
+            "word": [
+              4,
+              7,
+              2,
+              8,
+              8,
+              4,
+              3,
+              6,
+              9,
+              9,
+              9,
+              3,
+              6,
+              5
+            ]
+          },
+          {
+            "fixed_labels": [
+              0,
+              79
+            ],
+            "word": [
+              4,
+              7,
+              2,
+              9,
+              3,
+              6,
+              9,
+              4,
+              8,
+              3,
+              6,
+              5
+            ]
+          },
+          {
+            "fixed_labels": [
+              3,
+              63
+            ],
+            "word": [
+              5,
+              2,
+              4,
+              3,
+              6,
+              9,
+              3,
+              4
+            ]
+          },
+          {
+            "fixed_labels": [
+              3,
+              24
+            ],
+            "word": [
+              5,
+              2,
+              5,
+              8,
+              7,
+              4
+            ]
+          },
+          {
+            "fixed_labels": [
+              6,
+              16
+            ],
+            "word": [
+              5,
+              3,
+              6,
+              9,
+              4,
+              4
+            ]
+          },
+          {
+            "fixed_labels": [
+              16,
+              19
+            ],
+            "word": [
+              5,
+              7,
+              2,
+              5,
+              8,
+              4
+            ]
+          },
+          {
+            "fixed_labels": [
+              16,
+              29
+            ],
+            "word": [
+              5,
+              9,
+              3,
+              6,
+              9,
+              4,
+              8,
+              4
+            ]
+          },
+          {
+            "fixed_labels": [
+              1,
+              13
+            ],
+            "word": [
+              6,
+              2,
+              5,
+              8,
+              7,
+              7
+            ]
+          },
+          {
+            "fixed_labels": [
+              1,
+              13
+            ],
+            "word": [
+              6,
+              2,
+              7,
+              2,
+              5,
+              8,
+              3,
+              7
+            ]
+          },
+          {
+            "fixed_labels": [
+              0,
+              3
+            ],
+            "word": [
+              7,
+              2,
+              5,
+              8
+            ]
+          },
+          {
+            "fixed_labels": [
+              0,
+              23
+            ],
+            "word": [
+              7,
+              3,
+              6,
+              9,
+              4,
+              6
+            ]
+          },
+          {
+            "fixed_labels": [
+              0,
+              22
+            ],
+            "word": [
+              7,
+              4,
+              3,
+              6,
+              9,
+              6
+            ]
+          },
+          {
+            "fixed_labels": [
+              11,
+              22
+            ],
+            "word": [
+              7,
+              4,
+              7,
+              2,
+              5,
+              8,
+              5,
+              6
+            ]
+          },
+          {
+            "fixed_labels": [
+              4,
+              5
+            ],
+            "word": [
+              7,
+              7,
+              2,
+              4,
+              3,
+              6,
+              9,
+              3,
+              6,
+              6
+            ]
+          },
+          {
+            "fixed_labels": [
+              4,
+              5
+            ],
+            "word": [
+              7,
+              7,
+              2,
+              5,
+              8,
+              6
+            ]
+          },
+          {
+            "fixed_labels": [
+              0,
+              22
+            ],
+            "word": [
+              7,
+              8,
+              3,
+              6,
+              9,
+              4,
+              9,
+              6
+            ]
+          },
+          {
+            "fixed_labels": [
+              0,
+              22
+            ],
+            "word": [
+              7,
+              8,
+              4,
+              3,
+              6,
+              9,
+              9,
+              6
+            ]
+          },
+          {
+            "fixed_labels": [
+              0,
+              26
+            ],
+            "word": [
+              9,
+              2,
+              5,
+              2,
+              5,
+              3,
+              6,
+              9,
+              4,
+              4,
+              3,
+              4,
+              3,
+              8
+            ]
+          },
+          {
+            "fixed_labels": [
+              0,
+              26
+            ],
+            "word": [
+              9,
+              2,
+              5,
+              2,
+              5,
+              8,
+              7,
+              4,
+              3,
+              8
+            ]
+          },
+          {
+            "fixed_labels": [
+              0,
+              65
+            ],
+            "word": [
+              9,
+              2,
+              5,
+              3,
+              6,
+              9,
+              4,
+              4,
+              3,
+              8
+            ]
+          },
+          {
+            "fixed_labels": [
+              0,
+              26
+            ],
+            "word": [
+              9,
+              2,
+              5,
+              8,
+              7,
+              8
+            ]
+          },
+          {
+            "fixed_labels": [
+              3,
+              18
+            ],
+            "word": [
+              9,
+              3,
+              6,
+              9,
+              4,
+              8
+            ]
+          }
+        ],
+        "reverse_order_replay": true,
+        "trace": []
+      }
+    }
+  }
+}
