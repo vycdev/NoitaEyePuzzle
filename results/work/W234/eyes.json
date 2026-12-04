@@ -1,0 +1,2011 @@
+{
+  "cells": 1027,
+  "cpu_seconds": 150.67974099999998,
+  "elapsed_seconds": 231.25909575,
+  "end_utc": "2026-12-04T03:14:02Z",
+  "identity_overlap": 27,
+  "inputs_sha256": {
+    "messages.json": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08",
+    "trigrams.csv": "5b29cbef844adecf90b8c77ee9f9a47b125c26d78c91017bce0d432a6d38a466"
+  },
+  "pins": {
+    "protocol_sha256": "452645023cc0b0efde97d5c2572169afccf4d8f52b8295f849842ee5ee48939a",
+    "scripts_sha256": {
+      "scripts/corpus.py": "f181ddfac2318e56cce598e9bf19a5be28845ff552bad3b0d9d46ee5b2f5f5c3",
+      "scripts/work/W086/replay.py": "407d443346f1ef815dacb998cb6fdaf2494e3cf807ac24e0b7d26ef38972982a",
+      "scripts/work/W093/packed.py": "7bd201f9a570fd1546ed613c039e337db461dac0a522ebb48c79eba2fedbd0ef",
+      "scripts/work/W093/rotor.py": "68460845eac8c449f4d9af4f988741aa1b7280476873fd899fb5f61b7cec4db8",
+      "scripts/work/W093/screen.py": "92baacae55206f45f8630a05df587aac8c32082407c254fcf59813b5a0506445",
+      "scripts/work/W136/controls.py": "fec13e2ab0c85e3043da1d2fbff572e2761ede1b2594f4901e95ddae7b34d166",
+      "scripts/work/W136/literal.py": "884aabc59609ecc121bdd423df3f37ab176fb19ffc1b7d52b198d83b6f739a57",
+      "scripts/work/W136/roles.py": "b3a573da1c6902ba50ef9b7928e4e39ee0007f73dcf8ddb8c45083b5391672d2",
+      "scripts/work/W136/search.py": "ad854b70ddceb16b3c81f88bf57b235c02e21a5ad0b0916a7c55132b941e0713",
+      "scripts/work/W234/plants.py": "b9a11c810a8a01f9b77c07294890b0c54b8983cdc6bc6d162dfde12d242b1b68",
+      "scripts/work/W234/rotor.py": "b774dcc0c3c4da176fe00b7ed67039306e260ccd671c8cffb75cbd8bc5fe3fa9",
+      "scripts/work/W234/run.py": "cc0742c78ed842360a21511e302eaf4d8c17e9ab50a35946eaecf1c5bfe400ba"
+    }
+  },
+  "rows": [
+    {
+      "common": "count",
+      "common_detail": {
+        "domains": {},
+        "grade": "count",
+        "max_support": 14,
+        "origins": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "overlaps": {
+          "1": [
+            65
+          ],
+          "2": [
+            9,
+            77
+          ],
+          "3": [
+            41
+          ],
+          "4": [
+            13,
+            23
+          ],
+          "5": [
+            2
+          ],
+          "6": [
+            29,
+            79
+          ],
+          "7": [
+            42
+          ],
+          "8": [
+            33,
+            42
+          ],
+          "9": [
+            28
+          ],
+          "10": [
+            26,
+            60
+          ],
+          "11": [
+            69
+          ],
+          "12": [
+            48
+          ],
+          "13": [
+            5,
+            14,
+            21,
+            48
+          ],
+          "14": [
+            68
+          ],
+          "15": [
+            60,
+            67
+          ],
+          "18": [
+            47,
+            61
+          ],
+          "19": [
+            14,
+            42
+          ],
+          "20": [
+            14
+          ],
+          "21": [
+            17
+          ],
+          "22": [
+            11,
+            49,
+            59,
+            74
+          ],
+          "23": [
+            11
+          ],
+          "24": [
+            11,
+            80
+          ],
+          "25": [
+            25,
+            63,
+            76
+          ],
+          "26": [
+            52,
+            63
+          ],
+          "28": [
+            81
+          ],
+          "29": [
+            53
+          ],
+          "30": [
+            22
+          ],
+          "32": [
+            40,
+            46
+          ],
+          "33": [
+            40
+          ],
+          "34": [
+            39,
+            49,
+            54
+          ],
+          "35": [
+            49
+          ],
+          "38": [
+            70
+          ],
+          "42": [
+            42,
+            69
+          ],
+          "43": [
+            80
+          ],
+          "45": [
+            43
+          ],
+          "46": [
+            64
+          ],
+          "50": [
+            26,
+            47
+          ],
+          "51": [
+            24
+          ],
+          "52": [
+            34
+          ],
+          "53": [
+            68
+          ],
+          "56": [
+            10
+          ],
+          "57": [
+            10,
+            45
+          ],
+          "62": [
+            30,
+            81
+          ],
+          "65": [
+            25
+          ],
+          "66": [
+            54
+          ],
+          "69": [
+            4,
+            63,
+            68
+          ],
+          "70": [
+            4
+          ],
+          "74": [
+            37,
+            43
+          ],
+          "75": [
+            64
+          ],
+          "76": [
+            0
+          ],
+          "78": [
+            66
+          ],
+          "81": [
+            20
+          ]
+        }
+      },
+      "cpu_seconds": 0.028622999999999954,
+      "pair_counts": {
+        "count": 2943,
+        "passes": 45
+      },
+      "pairs": [
+        {
+          "bodies": [
+            0,
+            1
+          ],
+          "counts": {
+            "count": 77,
+            "passes": 6
+          },
+          "passed": "0xa820800000080000"
+        },
+        {
+          "bodies": [
+            0,
+            2
+          ],
+          "counts": {
+            "count": 82,
+            "passes": 1
+          },
+          "passed": "0x80000"
+        },
+        {
+          "bodies": [
+            0,
+            3
+          ],
+          "counts": {
+            "count": 81,
+            "passes": 2
+          },
+          "passed": "0x100000000100"
+        },
+        {
+          "bodies": [
+            0,
+            4
+          ],
+          "counts": {
+            "count": 83
+          },
+          "passed": "0x0"
+        },
+        {
+          "bodies": [
+            0,
+            5
+          ],
+          "counts": {
+            "count": 83
+          },
+          "passed": "0x0"
+        },
+        {
+          "bodies": [
+            0,
+            6
+          ],
+          "counts": {
+            "count": 82,
+            "passes": 1
+          },
+          "passed": "0x10000"
+        },
+        {
+          "bodies": [
+            0,
+            7
+          ],
+          "counts": {
+            "count": 78,
+            "passes": 5
+          },
+          "passed": "0x100000402840000000"
+        },
+        {
+          "bodies": [
+            0,
+            8
+          ],
+          "counts": {
+            "count": 81,
+            "passes": 2
+          },
+          "passed": "0x10000000100000"
+        },
+        {
+          "bodies": [
+            1,
+            2
+          ],
+          "counts": {
+            "count": 80,
+            "passes": 3
+          },
+          "passed": "0x500000000200"
+        },
+        {
+          "bodies": [
+            1,
+            3
+          ],
+          "counts": {
+            "count": 81,
+            "passes": 2
+          },
+          "passed": "0x40000800000000000000"
+        },
+        {
+          "bodies": [
+            1,
+            4
+          ],
+          "counts": {
+            "count": 83
+          },
+          "passed": "0x0"
+        },
+        {
+          "bodies": [
+            1,
+            5
+          ],
+          "counts": {
+            "count": 83
+          },
+          "passed": "0x0"
+        },
+        {
+          "bodies": [
+            1,
+            6
+          ],
+          "counts": {
+            "count": 82,
+            "passes": 1
+          },
+          "passed": "0x400000000"
+        },
+        {
+          "bodies": [
+            1,
+            7
+          ],
+          "counts": {
+            "count": 79,
+            "passes": 4
+          },
+          "passed": "0x1c0040000000"
+        },
+        {
+          "bodies": [
+            1,
+            8
+          ],
+          "counts": {
+            "count": 82,
+            "passes": 1
+          },
+          "passed": "0x800000000000000"
+        },
+        {
+          "bodies": [
+            2,
+            3
+          ],
+          "counts": {
+            "count": 80,
+            "passes": 3
+          },
+          "passed": "0x200200100000000000"
+        },
+        {
+          "bodies": [
+            2,
+            4
+          ],
+          "counts": {
+            "count": 83
+          },
+          "passed": "0x0"
+        },
+        {
+          "bodies": [
+            2,
+            5
+          ],
+          "counts": {
+            "count": 83
+          },
+          "passed": "0x0"
+        },
+        {
+          "bodies": [
+            2,
+            6
+          ],
+          "counts": {
+            "count": 83
+          },
+          "passed": "0x0"
+        },
+        {
+          "bodies": [
+            2,
+            7
+          ],
+          "counts": {
+            "count": 83
+          },
+          "passed": "0x0"
+        },
+        {
+          "bodies": [
+            2,
+            8
+          ],
+          "counts": {
+            "count": 83
+          },
+          "passed": "0x0"
+        },
+        {
+          "bodies": [
+            3,
+            4
+          ],
+          "counts": {
+            "count": 83
+          },
+          "passed": "0x0"
+        },
+        {
+          "bodies": [
+            3,
+            5
+          ],
+          "counts": {
+            "count": 83
+          },
+          "passed": "0x0"
+        },
+        {
+          "bodies": [
+            3,
+            6
+          ],
+          "counts": {
+            "count": 82,
+            "passes": 1
+          },
+          "passed": "0x8000000000"
+        },
+        {
+          "bodies": [
+            3,
+            7
+          ],
+          "counts": {
+            "count": 79,
+            "passes": 4
+          },
+          "passed": "0x280004000000400000000"
+        },
+        {
+          "bodies": [
+            3,
+            8
+          ],
+          "counts": {
+            "count": 81,
+            "passes": 2
+          },
+          "passed": "0x100000000010000000000"
+        },
+        {
+          "bodies": [
+            4,
+            5
+          ],
+          "counts": {
+            "count": 83
+          },
+          "passed": "0x0"
+        },
+        {
+          "bodies": [
+            4,
+            6
+          ],
+          "counts": {
+            "count": 83
+          },
+          "passed": "0x0"
+        },
+        {
+          "bodies": [
+            4,
+            7
+          ],
+          "counts": {
+            "count": 83
+          },
+          "passed": "0x0"
+        },
+        {
+          "bodies": [
+            4,
+            8
+          ],
+          "counts": {
+            "count": 83
+          },
+          "passed": "0x0"
+        },
+        {
+          "bodies": [
+            5,
+            6
+          ],
+          "counts": {
+            "count": 83
+          },
+          "passed": "0x0"
+        },
+        {
+          "bodies": [
+            5,
+            7
+          ],
+          "counts": {
+            "count": 83
+          },
+          "passed": "0x0"
+        },
+        {
+          "bodies": [
+            5,
+            8
+          ],
+          "counts": {
+            "count": 83
+          },
+          "passed": "0x0"
+        },
+        {
+          "bodies": [
+            6,
+            7
+          ],
+          "counts": {
+            "count": 83
+          },
+          "passed": "0x0"
+        },
+        {
+          "bodies": [
+            6,
+            8
+          ],
+          "counts": {
+            "count": 79,
+            "passes": 4
+          },
+          "passed": "0x1000000000002a000"
+        },
+        {
+          "bodies": [
+            7,
+            8
+          ],
+          "counts": {
+            "count": 80,
+            "passes": 3
+          },
+          "passed": "0x10000800004"
+        }
+      ],
+      "survivor_detail": [],
+      "tree": {
+        "counts_by_depth": [
+          {
+            "passes": 1
+          },
+          {
+            "empty_domain": 6,
+            "nodes": 1,
+            "passes": 6
+          },
+          {},
+          {},
+          {},
+          {},
+          {},
+          {},
+          {}
+        ],
+        "last_checked": [
+          0,
+          63
+        ],
+        "status": "exhausted",
+        "survivors": []
+      }
+    },
+    {
+      "common": "count",
+      "common_detail": {
+        "domains": {},
+        "grade": "count",
+        "max_support": 14,
+        "origins": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "overlaps": {
+          "1": [
+            65
+          ],
+          "2": [
+            9,
+            77
+          ],
+          "3": [
+            41
+          ],
+          "4": [
+            13,
+            23
+          ],
+          "5": [
+            2
+          ],
+          "6": [
+            29,
+            79
+          ],
+          "7": [
+            42
+          ],
+          "8": [
+            33,
+            42
+          ],
+          "9": [
+            28
+          ],
+          "10": [
+            26,
+            60
+          ],
+          "11": [
+            69
+          ],
+          "12": [
+            48
+          ],
+          "13": [
+            5,
+            14,
+            21,
+            48
+          ],
+          "14": [
+            68
+          ],
+          "15": [
+            60,
+            67
+          ],
+          "18": [
+            47,
+            61
+          ],
+          "19": [
+            14,
+            42
+          ],
+          "20": [
+            14
+          ],
+          "21": [
+            17
+          ],
+          "22": [
+            11,
+            49,
+            59,
+            74
+          ],
+          "23": [
+            11
+          ],
+          "24": [
+            11,
+            80
+          ],
+          "25": [
+            25,
+            63,
+            76
+          ],
+          "26": [
+            52,
+            63
+          ],
+          "28": [
+            81
+          ],
+          "29": [
+            53
+          ],
+          "30": [
+            22
+          ],
+          "32": [
+            40,
+            46
+          ],
+          "33": [
+            40
+          ],
+          "34": [
+            39,
+            49,
+            54
+          ],
+          "35": [
+            49
+          ],
+          "38": [
+            70
+          ],
+          "42": [
+            42,
+            69
+          ],
+          "43": [
+            80
+          ],
+          "45": [
+            43
+          ],
+          "46": [
+            64
+          ],
+          "50": [
+            26,
+            47
+          ],
+          "51": [
+            24
+          ],
+          "52": [
+            34
+          ],
+          "53": [
+            68
+          ],
+          "56": [
+            10
+          ],
+          "57": [
+            10,
+            45
+          ],
+          "62": [
+            30,
+            81
+          ],
+          "65": [
+            25
+          ],
+          "66": [
+            54
+          ],
+          "69": [
+            4,
+            63,
+            68
+          ],
+          "70": [
+            4
+          ],
+          "74": [
+            37,
+            43
+          ],
+          "75": [
+            64
+          ],
+          "76": [
+            0
+          ],
+          "78": [
+            66
+          ],
+          "81": [
+            20
+          ]
+        }
+      },
+      "cpu_seconds": 11.251845,
+      "pair_counts": {
+        "count": 225,
+        "glyph": 431,
+        "passes": 2332
+      },
+      "pairs": [
+        {
+          "bodies": [
+            0,
+            1
+          ],
+          "counts": {
+            "count": 4,
+            "glyph": 5,
+            "passes": 74
+          },
+          "passed": "0x3f7fffffbf6fffffafefd"
+        },
+        {
+          "bodies": [
+            0,
+            2
+          ],
+          "counts": {
+            "count": 9,
+            "glyph": 4,
+            "passes": 70
+          },
+          "passed": "0x3fbf5ffdfedfaf7fffebd"
+        },
+        {
+          "bodies": [
+            0,
+            3
+          ],
+          "counts": {
+            "count": 2,
+            "glyph": 3,
+            "passes": 78
+          },
+          "passed": "0x7ffdeefffffffdffffdff"
+        },
+        {
+          "bodies": [
+            0,
+            4
+          ],
+          "counts": {
+            "count": 6,
+            "glyph": 13,
+            "passes": 64
+          },
+          "passed": "0x7dfb78dfeffd78b93ffbf"
+        },
+        {
+          "bodies": [
+            0,
+            5
+          ],
+          "counts": {
+            "count": 8,
+            "glyph": 23,
+            "passes": 52
+          },
+          "passed": "0x7db7d255f237d97555fe2"
+        },
+        {
+          "bodies": [
+            0,
+            6
+          ],
+          "counts": {
+            "count": 5,
+            "glyph": 3,
+            "passes": 75
+          },
+          "passed": "0x1fffff7d7fffffdfffefd"
+        },
+        {
+          "bodies": [
+            0,
+            7
+          ],
+          "counts": {
+            "count": 2,
+            "glyph": 13,
+            "passes": 68
+          },
+          "passed": "0x3effe9fd57dfffff57dfd"
+        },
+        {
+          "bodies": [
+            0,
+            8
+          ],
+          "counts": {
+            "count": 1,
+            "glyph": 9,
+            "passes": 73
+          },
+          "passed": "0x7fff6bffd7ffbfd5effff"
+        },
+        {
+          "bodies": [
+            1,
+            2
+          ],
+          "counts": {
+            "count": 4,
+            "glyph": 9,
+            "passes": 70
+          },
+          "passed": "0x3f7ffffd7ffebf7abfebd"
+        },
+        {
+          "bodies": [
+            1,
+            3
+          ],
+          "counts": {
+            "count": 6,
+            "glyph": 8,
+            "passes": 69
+          },
+          "passed": "0x7fffd7fdeff5a8fbff9ff"
+        },
+        {
+          "bodies": [
+            1,
+            4
+          ],
+          "counts": {
+            "count": 5,
+            "glyph": 19,
+            "passes": 59
+          },
+          "passed": "0x7dffeced2bfd70bb15ffb"
+        },
+        {
+          "bodies": [
+            1,
+            5
+          ],
+          "counts": {
+            "count": 7,
+            "glyph": 25,
+            "passes": 51
+          },
+          "passed": "0x11b69fef5fffd97848fa0"
+        },
+        {
+          "bodies": [
+            1,
+            6
+          ],
+          "counts": {
+            "count": 1,
+            "glyph": 4,
+            "passes": 78
+          },
+          "passed": "0x6ffffffff9fffffeffeff"
+        },
+        {
+          "bodies": [
+            1,
+            7
+          ],
+          "counts": {
+            "count": 2,
+            "glyph": 9,
+            "passes": 72
+          },
+          "passed": "0x7effedf5fffffdff57dfb"
+        },
+        {
+          "bodies": [
+            1,
+            8
+          ],
+          "counts": {
+            "count": 3,
+            "glyph": 4,
+            "passes": 76
+          },
+          "passed": "0x3fff7ffffbffffffeffad"
+        },
+        {
+          "bodies": [
+            2,
+            3
+          ],
+          "counts": {
+            "count": 6,
+            "glyph": 8,
+            "passes": 69
+          },
+          "passed": "0x3fdbdfefefdffff6d6bfb"
+        },
+        {
+          "bodies": [
+            2,
+            4
+          ],
+          "counts": {
+            "count": 8,
+            "glyph": 15,
+            "passes": 60
+          },
+          "passed": "0x55ffecffefeb692d97f75"
+        },
+        {
+          "bodies": [
+            2,
+            5
+          ],
+          "counts": {
+            "count": 5,
+            "glyph": 28,
+            "passes": 50
+          },
+          "passed": "0x5f0141edf5ffffc90be98"
+        },
+        {
+          "bodies": [
+            2,
+            6
+          ],
+          "counts": {
+            "count": 7,
+            "glyph": 7,
+            "passes": 69
+          },
+          "passed": "0x3fcffffd5eff5effcf7fd"
+        },
+        {
+          "bodies": [
+            2,
+            7
+          ],
+          "counts": {
+            "count": 3,
+            "glyph": 7,
+            "passes": 73
+          },
+          "passed": "0x7eff4fefaffafffffdfff"
+        },
+        {
+          "bodies": [
+            2,
+            8
+          ],
+          "counts": {
+            "count": 9,
+            "glyph": 8,
+            "passes": 66
+          },
+          "passed": "0x57a76bffffffd55feaffe"
+        },
+        {
+          "bodies": [
+            3,
+            4
+          ],
+          "counts": {
+            "count": 9,
+            "glyph": 18,
+            "passes": 56
+          },
+          "passed": "0x3ebe1a2fb7a597fdff8fa"
+        },
+        {
+          "bodies": [
+            3,
+            5
+          ],
+          "counts": {
+            "count": 7,
+            "glyph": 11,
+            "passes": 65
+          },
+          "passed": "0x1ffffe12bddbdffd7fefd"
+        },
+        {
+          "bodies": [
+            3,
+            6
+          ],
+          "counts": {
+            "count": 5,
+            "glyph": 9,
+            "passes": 69
+          },
+          "passed": "0x3ffdefefffffd76bafeaf"
+        },
+        {
+          "bodies": [
+            3,
+            7
+          ],
+          "counts": {
+            "count": 1,
+            "glyph": 5,
+            "passes": 77
+          },
+          "passed": "0x7ffffd7f7fffdffffffbd"
+        },
+        {
+          "bodies": [
+            3,
+            8
+          ],
+          "counts": {
+            "count": 3,
+            "glyph": 8,
+            "passes": 72
+          },
+          "passed": "0x7ff577ffffffdead6ffff"
+        },
+        {
+          "bodies": [
+            4,
+            5
+          ],
+          "counts": {
+            "count": 17,
+            "glyph": 21,
+            "passes": 45
+          },
+          "passed": "0x2976fb7c5d4852054fabd"
+        },
+        {
+          "bodies": [
+            4,
+            6
+          ],
+          "counts": {
+            "count": 12,
+            "glyph": 27,
+            "passes": 44
+          },
+          "passed": "0xd5ad42d8e0b8f5567abd"
+        },
+        {
+          "bodies": [
+            4,
+            7
+          ],
+          "counts": {
+            "count": 11,
+            "glyph": 10,
+            "passes": 62
+          },
+          "passed": "0xf5fdf7fffeaff6eadab5"
+        },
+        {
+          "bodies": [
+            4,
+            8
+          ],
+          "counts": {
+            "count": 11,
+            "glyph": 8,
+            "passes": 64
+          },
+          "passed": "0xb5f7ffb7fdfff5eebbbc"
+        },
+        {
+          "bodies": [
+            5,
+            6
+          ],
+          "counts": {
+            "count": 11,
+            "glyph": 22,
+            "passes": 50
+          },
+          "passed": "0x35212e0ff521d7ff5fdf4"
+        },
+        {
+          "bodies": [
+            5,
+            7
+          ],
+          "counts": {
+            "count": 11,
+            "glyph": 18,
+            "passes": 54
+          },
+          "passed": "0x12ce9f7fd7fe75ddbf501"
+        },
+        {
+          "bodies": [
+            5,
+            8
+          ],
+          "counts": {
+            "count": 10,
+            "glyph": 13,
+            "passes": 60
+          },
+          "passed": "0x2fc77cdc8bfde7ffd7dbd"
+        },
+        {
+          "bodies": [
+            6,
+            7
+          ],
+          "counts": {
+            "count": 4,
+            "glyph": 13,
+            "passes": 66
+          },
+          "passed": "0x3efff7cfffc255eeffffd"
+        },
+        {
+          "bodies": [
+            6,
+            8
+          ],
+          "counts": {
+            "count": 4,
+            "glyph": 11,
+            "passes": 68
+          },
+          "passed": "0x2fbf5fffeffff0febaffd"
+        },
+        {
+          "bodies": [
+            7,
+            8
+          ],
+          "counts": {
+            "count": 6,
+            "glyph": 13,
+            "passes": 64
+          },
+          "passed": "0x2fdd5f7babffffbe7af3d"
+        }
+      ],
+      "survivor_detail": [],
+      "tree": {
+        "counts_by_depth": [
+          {
+            "passes": 1
+          },
+          {
+            "nodes": 1,
+            "passes": 74
+          },
+          {
+            "count": 918,
+            "glyph": 1591,
+            "nodes": 74,
+            "passes": 1863
+          },
+          {
+            "count": 61105,
+            "glyph": 31360,
+            "nodes": 1863,
+            "passes": 7972
+          },
+          {
+            "count": 162008,
+            "glyph": 14978,
+            "nodes": 7972,
+            "passes": 624
+          },
+          {
+            "count": 5228,
+            "glyph": 89,
+            "nodes": 624
+          },
+          {},
+          {},
+          {}
+        ],
+        "last_checked": [
+          0,
+          81,
+          81,
+          82
+        ],
+        "status": "exhausted",
+        "survivors": []
+      }
+    },
+    {
+      "common": "count",
+      "common_detail": {
+        "domains": {},
+        "grade": "count",
+        "max_support": 14,
+        "origins": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "overlaps": {
+          "1": [
+            65
+          ],
+          "2": [
+            9,
+            77
+          ],
+          "3": [
+            41
+          ],
+          "4": [
+            13,
+            23
+          ],
+          "5": [
+            2
+          ],
+          "6": [
+            29,
+            79
+          ],
+          "7": [
+            42
+          ],
+          "8": [
+            33,
+            42
+          ],
+          "9": [
+            28
+          ],
+          "10": [
+            26,
+            60
+          ],
+          "11": [
+            69
+          ],
+          "12": [
+            48
+          ],
+          "13": [
+            5,
+            14,
+            21,
+            48
+          ],
+          "14": [
+            68
+          ],
+          "15": [
+            60,
+            67
+          ],
+          "18": [
+            47,
+            61
+          ],
+          "19": [
+            14,
+            42
+          ],
+          "20": [
+            14
+          ],
+          "21": [
+            17
+          ],
+          "22": [
+            11,
+            49,
+            59,
+            74
+          ],
+          "23": [
+            11
+          ],
+          "24": [
+            11,
+            80
+          ],
+          "25": [
+            25,
+            63,
+            76
+          ],
+          "26": [
+            52,
+            63
+          ],
+          "28": [
+            81
+          ],
+          "29": [
+            53
+          ],
+          "30": [
+            22
+          ],
+          "32": [
+            40,
+            46
+          ],
+          "33": [
+            40
+          ],
+          "34": [
+            39,
+            49,
+            54
+          ],
+          "35": [
+            49
+          ],
+          "38": [
+            70
+          ],
+          "42": [
+            42,
+            69
+          ],
+          "43": [
+            80
+          ],
+          "45": [
+            43
+          ],
+          "46": [
+            64
+          ],
+          "50": [
+            26,
+            47
+          ],
+          "51": [
+            24
+          ],
+          "52": [
+            34
+          ],
+          "53": [
+            68
+          ],
+          "56": [
+            10
+          ],
+          "57": [
+            10,
+            45
+          ],
+          "62": [
+            30,
+            81
+          ],
+          "65": [
+            25
+          ],
+          "66": [
+            54
+          ],
+          "69": [
+            4,
+            63,
+            68
+          ],
+          "70": [
+            4
+          ],
+          "74": [
+            37,
+            43
+          ],
+          "75": [
+            64
+          ],
+          "76": [
+            0
+          ],
+          "78": [
+            66
+          ],
+          "81": [
+            20
+          ]
+        }
+      },
+      "cpu_seconds": 139.349389,
+      "pair_counts": {
+        "count": 4,
+        "glyph": 343,
+        "passes": 2641
+      },
+      "pairs": [
+        {
+          "bodies": [
+            0,
+            1
+          ],
+          "counts": {
+            "glyph": 8,
+            "passes": 75
+          },
+          "passed": "0x3f7fffffbf6fffffafffd"
+        },
+        {
+          "bodies": [
+            0,
+            2
+          ],
+          "counts": {
+            "glyph": 5,
+            "passes": 78
+          },
+          "passed": "0x3fbfffffffdfff7fffffd"
+        },
+        {
+          "bodies": [
+            0,
+            3
+          ],
+          "counts": {
+            "glyph": 2,
+            "passes": 81
+          },
+          "passed": "0x7fffefffffffffffffdff"
+        },
+        {
+          "bodies": [
+            0,
+            4
+          ],
+          "counts": {
+            "glyph": 6,
+            "passes": 77
+          },
+          "passed": "0x7ffbfbfffffd7afffffff"
+        },
+        {
+          "bodies": [
+            0,
+            5
+          ],
+          "counts": {
+            "glyph": 15,
+            "passes": 68
+          },
+          "passed": "0x7fffd257fffff97775fef"
+        },
+        {
+          "bodies": [
+            0,
+            6
+          ],
+          "counts": {
+            "glyph": 4,
+            "passes": 79
+          },
+          "passed": "0x7ffffffd7fffffdfffeff"
+        },
+        {
+          "bodies": [
+            0,
+            7
+          ],
+          "counts": {
+            "glyph": 12,
+            "passes": 71
+          },
+          "passed": "0x3fffe9fd57ffffff57ffd"
+        },
+        {
+          "bodies": [
+            0,
+            8
+          ],
+          "counts": {
+            "glyph": 7,
+            "passes": 76
+          },
+          "passed": "0x7fffebffdfffffd5effff"
+        },
+        {
+          "bodies": [
+            1,
+            2
+          ],
+          "counts": {
+            "glyph": 10,
+            "passes": 73
+          },
+          "passed": "0x3fffffff7ffebf7abfefd"
+        },
+        {
+          "bodies": [
+            1,
+            3
+          ],
+          "counts": {
+            "glyph": 7,
+            "passes": 76
+          },
+          "passed": "0x7ffffffffff5a9ffffdff"
+        },
+        {
+          "bodies": [
+            1,
+            4
+          ],
+          "counts": {
+            "glyph": 14,
+            "passes": 69
+          },
+          "passed": "0x7ffffffd6bfd70ffd5ffb"
+        },
+        {
+          "bodies": [
+            1,
+            5
+          ],
+          "counts": {
+            "glyph": 18,
+            "passes": 65
+          },
+          "passed": "0x15fffffffffff97a4afa9"
+        },
+        {
+          "bodies": [
+            1,
+            6
+          ],
+          "counts": {
+            "glyph": 2,
+            "passes": 81
+          },
+          "passed": "0x7ffffffffdffffffffeff"
+        },
+        {
+          "bodies": [
+            1,
+            7
+          ],
+          "counts": {
+            "glyph": 6,
+            "passes": 77
+          },
+          "passed": "0x7ffffdf5ffffffff57fff"
+        },
+        {
+          "bodies": [
+            1,
+            8
+          ],
+          "counts": {
+            "glyph": 1,
+            "passes": 82
+          },
+          "passed": "0x7fffffffffffffffeffff"
+        },
+        {
+          "bodies": [
+            2,
+            3
+          ],
+          "counts": {
+            "glyph": 6,
+            "passes": 77
+          },
+          "passed": "0x7ffbffeffffffff6febff"
+        },
+        {
+          "bodies": [
+            2,
+            4
+          ],
+          "counts": {
+            "glyph": 12,
+            "passes": 71
+          },
+          "passed": "0x55ffffffefebe9fffff75"
+        },
+        {
+          "bodies": [
+            2,
+            5
+          ],
+          "counts": {
+            "glyph": 22,
+            "passes": 61
+          },
+          "passed": "0x7f4945fff5ffffe92bebd"
+        },
+        {
+          "bodies": [
+            2,
+            6
+          ],
+          "counts": {
+            "glyph": 8,
+            "passes": 75
+          },
+          "passed": "0x3fffffff5eff5effffffd"
+        },
+        {
+          "bodies": [
+            2,
+            7
+          ],
+          "counts": {
+            "glyph": 4,
+            "passes": 79
+          },
+          "passed": "0x7fff5ffffffafffffffff"
+        },
+        {
+          "bodies": [
+            2,
+            8
+          ],
+          "counts": {
+            "count": 1,
+            "glyph": 4,
+            "passes": 78
+          },
+          "passed": "0x7fefffffffffd5ffffffe"
+        },
+        {
+          "bodies": [
+            3,
+            4
+          ],
+          "counts": {
+            "count": 1,
+            "glyph": 12,
+            "passes": 70
+          },
+          "passed": "0x7ebf3aafffafffffffafe"
+        },
+        {
+          "bodies": [
+            3,
+            5
+          ],
+          "counts": {
+            "glyph": 9,
+            "passes": 74
+          },
+          "passed": "0x7ffffe92bffffffd7ffff"
+        },
+        {
+          "bodies": [
+            3,
+            6
+          ],
+          "counts": {
+            "glyph": 10,
+            "passes": 73
+          },
+          "passed": "0x3ffdefffffffff6befeaf"
+        },
+        {
+          "bodies": [
+            3,
+            7
+          ],
+          "counts": {
+            "glyph": 2,
+            "passes": 81
+          },
+          "passed": "0x7fffff7ffffffffffffbf"
+        },
+        {
+          "bodies": [
+            3,
+            8
+          ],
+          "counts": {
+            "glyph": 5,
+            "passes": 78
+          },
+          "passed": "0x7ffff7ffffffffad7ffff"
+        },
+        {
+          "bodies": [
+            4,
+            5
+          ],
+          "counts": {
+            "count": 1,
+            "glyph": 15,
+            "passes": 67
+          },
+          "passed": "0x7ffffffd7f495f5f5fafd"
+        },
+        {
+          "bodies": [
+            4,
+            6
+          ],
+          "counts": {
+            "glyph": 25,
+            "passes": 58
+          },
+          "passed": "0x3f5ad4bf8eab8f55ffffd"
+        },
+        {
+          "bodies": [
+            4,
+            7
+          ],
+          "counts": {
+            "glyph": 8,
+            "passes": 75
+          },
+          "passed": "0x7f5fffffffebffffafebf"
+        },
+        {
+          "bodies": [
+            4,
+            8
+          ],
+          "counts": {
+            "glyph": 7,
+            "passes": 76
+          },
+          "passed": "0x2f5fffffffffff5efffff"
+        },
+        {
+          "bodies": [
+            5,
+            6
+          ],
+          "counts": {
+            "glyph": 17,
+            "passes": 66
+          },
+          "passed": "0x3fa92ffff521ffffffffd"
+        },
+        {
+          "bodies": [
+            5,
+            7
+          ],
+          "counts": {
+            "count": 1,
+            "glyph": 15,
+            "passes": 67
+          },
+          "passed": "0x3affdfffd7fff5ffffd01"
+        },
+        {
+          "bodies": [
+            5,
+            8
+          ],
+          "counts": {
+            "glyph": 8,
+            "passes": 75
+          },
+          "passed": "0x2fdffffebfffeffffffbd"
+        },
+        {
+          "bodies": [
+            6,
+            7
+          ],
+          "counts": {
+            "glyph": 11,
+            "passes": 72
+          },
+          "passed": "0x3fffffdfffe255ffffffd"
+        },
+        {
+          "bodies": [
+            6,
+            8
+          ],
+          "counts": {
+            "glyph": 14,
+            "passes": 69
+          },
+          "passed": "0x2fff5fffeffff0febaffd"
+        },
+        {
+          "bodies": [
+            7,
+            8
+          ],
+          "counts": {
+            "glyph": 12,
+            "passes": 71
+          },
+          "passed": "0x3ffd5ffbabffffbffaffd"
+        }
+      ],
+      "survivor_detail": [],
+      "tree": {
+        "counts_by_depth": [
+          {
+            "passes": 1
+          },
+          {
+            "nodes": 1,
+            "passes": 75
+          },
+          {
+            "count": 34,
+            "glyph": 2240,
+            "nodes": 75,
+            "passes": 2861,
+            "site": 11
+          },
+          {
+            "count": 10716,
+            "glyph": 153526,
+            "nodes": 2861,
+            "passes": 32022,
+            "site": 389
+          },
+          {
+            "count": 364894,
+            "glyph": 1082660,
+            "nodes": 32022,
+            "passes": 20582,
+            "site": 1593
+          },
+          {
+            "count": 296998,
+            "glyph": 284164,
+            "nodes": 20582,
+            "passes": 856,
+            "site": 203
+          },
+          {
+            "count": 21114,
+            "glyph": 8479,
+            "nodes": 856,
+            "passes": 1,
+            "site": 2
+          },
+          {
+            "count": 32,
+            "glyph": 6,
+            "nodes": 1
+          },
+          {}
+        ],
+        "last_checked": [
+          0,
+          81,
+          81,
+          82
+        ],
+        "status": "exhausted",
+        "survivors": []
+      }
+    }
+  ],
+  "start_utc": "2026-12-04T03:10:11Z"
+}
