@@ -1,0 +1,157 @@
+{
+  "status": "PASS",
+  "seed": 274308,
+  "menu_size": 384,
+  "tried": 8,
+  "bodies": [
+    [
+      3,
+      2,
+      1,
+      2,
+      0,
+      3,
+      2,
+      0,
+      2,
+      0,
+      1,
+      3,
+      4,
+      2,
+      3,
+      0,
+      3,
+      1,
+      3
+    ],
+    [
+      0,
+      2,
+      1,
+      3,
+      0,
+      1,
+      3,
+      0,
+      2,
+      0,
+      3,
+      4,
+      1,
+      2,
+      0,
+      4,
+      2,
+      4
+    ],
+    [
+      1,
+      0,
+      3,
+      1,
+      3,
+      1,
+      3,
+      4,
+      1,
+      3,
+      1,
+      4,
+      1,
+      2,
+      0,
+      2
+    ]
+  ],
+  "feasible_branches": [
+    "p0_late",
+    "p1_early",
+    "p1_late",
+    "p2_early",
+    "p2_late",
+    "p2_none"
+  ],
+  "results": {
+    "negative": {
+      "status": "UNSAT",
+      "native_status": "UNSAT_CANDIDATE",
+      "solve_cpu": 0.015021000000000062,
+      "cap": 5,
+      "solve_wall": 0.031101000029593706,
+      "stats": {
+        "restarts": 1,
+        "conflicts": 4,
+        "decisions": 40,
+        "propagations": 162
+      },
+      "proof": {
+        "path": "generated/work_W274/nonroot_negative.rup.gz",
+        "bytes": 3351,
+        "sha256": "be1c728875a5624d3e41084498545d2f0dc5460950f042a693c6331eb4b6bbbd"
+      },
+      "branch": "p0_none",
+      "formula_sha256": "8cbe49d758c84b6658e154dd594ae7db07496ea79d87164159931be87b073ba0",
+      "rup": {
+        "status": "UNSAT",
+        "verified_additions": 4,
+        "deletions": 1099,
+        "rebuilds": 0,
+        "peak_active_learned": 3,
+        "seconds": 0.023211332969367504,
+        "cpu_seconds": 0.013203999999999994
+      }
+    },
+    "positive": {
+      "status": "SAT",
+      "native_status": "SAT",
+      "solve_cpu": 0.014614000000000016,
+      "cap": 5,
+      "solve_wall": 0.02893804106861353,
+      "stats": {
+        "restarts": 1,
+        "conflicts": 0,
+        "decisions": 53,
+        "propagations": 164
+      },
+      "proof": null,
+      "branch": "p0_late",
+      "formula_sha256": "5d7c6f325c75c98cf0fca9b30ef310f531e90a2cc06968a20d04c33ef172159c",
+      "witness": {
+        "chart": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            -1
+          ],
+          [
+            2,
+            -1
+          ],
+          [
+            3,
+            -1
+          ],
+          [
+            4,
+            0
+          ]
+        ],
+        "phases": [
+          0,
+          0,
+          0
+        ],
+        "cuts": [
+          1,
+          5,
+          2
+        ]
+      }
+    }
+  },
+  "cpu_seconds": 0.598569
+}

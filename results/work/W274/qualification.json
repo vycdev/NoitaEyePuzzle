@@ -1,0 +1,756 @@
+{
+  "status": "PASS",
+  "tiny": {
+    "tape_size_partition_checks": 50,
+    "exhaustive_binary_chart_phase_branch_cuts": 30096,
+    "full_profile_cut_checks": 43210,
+    "two_cut_negatives": 96
+  },
+  "proof_fixtures": [
+    {
+      "status": "UNSAT_CANDIDATE",
+      "native_status": "UNSAT_CANDIDATE",
+      "solve_cpu": 0.0027329999999996524,
+      "cap": 3,
+      "solve_wall": 0.004187040962278843,
+      "stats": {
+        "restarts": 0,
+        "conflicts": 0,
+        "decisions": 0,
+        "propagations": 57
+      },
+      "proof": {
+        "path": "generated/work_W274/qualify_p0_none.rup.gz",
+        "bytes": 20,
+        "sha256": "ac73670af3abed54ac6fb4695131f4099be9fbe39d6076c5d0264a6bbdae9d83"
+      },
+      "branch": "p0_none",
+      "expected": false,
+      "formula_sha256": "c6d89e8175f526978467bf37292a1aeaa6820b204b1edcad3b8eaf7dad46035a",
+      "rup": {
+        "status": "UNSAT",
+        "method": "independent base unit propagation",
+        "cpu_seconds": 0.01850499999999977
+      }
+    },
+    {
+      "status": "UNSAT_CANDIDATE",
+      "native_status": "UNSAT_CANDIDATE",
+      "solve_cpu": 0.0024000000000001798,
+      "cap": 3,
+      "solve_wall": 0.004768334096297622,
+      "stats": {
+        "restarts": 0,
+        "conflicts": 0,
+        "decisions": 0,
+        "propagations": 37
+      },
+      "proof": {
+        "path": "generated/work_W274/qualify_p0_early.rup.gz",
+        "bytes": 20,
+        "sha256": "ac73670af3abed54ac6fb4695131f4099be9fbe39d6076c5d0264a6bbdae9d83"
+      },
+      "branch": "p0_early",
+      "expected": false,
+      "formula_sha256": "2975ca3714090ad9029b854d57c77547ef2bb6b432b2945f51d01979843c1e64",
+      "rup": {
+        "status": "UNSAT",
+        "method": "independent base unit propagation",
+        "cpu_seconds": 0.012035000000000018
+      }
+    },
+    {
+      "status": "UNSAT_CANDIDATE",
+      "native_status": "UNSAT_CANDIDATE",
+      "solve_cpu": 0.0022780000000000022,
+      "cap": 3,
+      "solve_wall": 0.00313187506981194,
+      "stats": {
+        "restarts": 0,
+        "conflicts": 0,
+        "decisions": 0,
+        "propagations": 53
+      },
+      "proof": {
+        "path": "generated/work_W274/qualify_p0_late.rup.gz",
+        "bytes": 20,
+        "sha256": "ac73670af3abed54ac6fb4695131f4099be9fbe39d6076c5d0264a6bbdae9d83"
+      },
+      "branch": "p0_late",
+      "expected": false,
+      "formula_sha256": "585a6b6340d540f672acd2cfe2aeba12c58431370ef527e783f2e4caf91992b2",
+      "rup": {
+        "status": "UNSAT",
+        "method": "independent base unit propagation",
+        "cpu_seconds": 0.011787999999999688
+      }
+    },
+    {
+      "status": "UNSAT_CANDIDATE",
+      "native_status": "UNSAT_CANDIDATE",
+      "solve_cpu": 0.002413999999999916,
+      "cap": 3,
+      "solve_wall": 0.0034467079676687717,
+      "stats": {
+        "restarts": 0,
+        "conflicts": 0,
+        "decisions": 0,
+        "propagations": 55
+      },
+      "proof": {
+        "path": "generated/work_W274/qualify_p1_none.rup.gz",
+        "bytes": 20,
+        "sha256": "ac73670af3abed54ac6fb4695131f4099be9fbe39d6076c5d0264a6bbdae9d83"
+      },
+      "branch": "p1_none",
+      "expected": false,
+      "formula_sha256": "08dec3b16c5024ce76652566a209beba0fd2e23af0259a42ee35f5032a53b4c8",
+      "rup": {
+        "status": "UNSAT",
+        "method": "independent base unit propagation",
+        "cpu_seconds": 0.012570999999999888
+      }
+    },
+    {
+      "status": "SAT",
+      "native_status": "SAT",
+      "solve_cpu": 0.01321299999999992,
+      "cap": 3,
+      "solve_wall": 0.01399320806376636,
+      "stats": {
+        "restarts": 1,
+        "conflicts": 0,
+        "decisions": 39,
+        "propagations": 122
+      },
+      "proof": null,
+      "branch": "p1_early",
+      "expected": true,
+      "formula_sha256": "36ecfeff377219bb9de4f78c09e82d1321ded7fb14971aac735f951ef0d25056"
+    },
+    {
+      "status": "SAT",
+      "native_status": "SAT",
+      "solve_cpu": 0.012598999999999805,
+      "cap": 3,
+      "solve_wall": 0.014038583030924201,
+      "stats": {
+        "restarts": 1,
+        "conflicts": 0,
+        "decisions": 40,
+        "propagations": 122
+      },
+      "proof": null,
+      "branch": "p1_late",
+      "expected": true,
+      "formula_sha256": "95262fc3158d57dd1d7e4024c645926b37b89e34eaca5e6e14652294e0cd73c8"
+    },
+    {
+      "status": "UNSAT_CANDIDATE",
+      "native_status": "UNSAT_CANDIDATE",
+      "solve_cpu": 0.002326999999999746,
+      "cap": 3,
+      "solve_wall": 0.005622624885290861,
+      "stats": {
+        "restarts": 0,
+        "conflicts": 0,
+        "decisions": 0,
+        "propagations": 55
+      },
+      "proof": {
+        "path": "generated/work_W274/qualify_p2_none.rup.gz",
+        "bytes": 20,
+        "sha256": "ac73670af3abed54ac6fb4695131f4099be9fbe39d6076c5d0264a6bbdae9d83"
+      },
+      "branch": "p2_none",
+      "expected": false,
+      "formula_sha256": "14fec6cf053894650b479be7166785479d53707e633662b731022ba34f89716b",
+      "rup": {
+        "status": "UNSAT",
+        "method": "independent base unit propagation",
+        "cpu_seconds": 0.013071000000000055
+      }
+    },
+    {
+      "status": "SAT",
+      "native_status": "SAT",
+      "solve_cpu": 0.012717999999999563,
+      "cap": 3,
+      "solve_wall": 0.013807374984025955,
+      "stats": {
+        "restarts": 1,
+        "conflicts": 0,
+        "decisions": 40,
+        "propagations": 122
+      },
+      "proof": null,
+      "branch": "p2_early",
+      "expected": true,
+      "formula_sha256": "3c87764ed629a34948b26d1b962f3258a696271470e6a2219e7b018e39d7f3db"
+    },
+    {
+      "status": "UNSAT_CANDIDATE",
+      "native_status": "UNSAT_CANDIDATE",
+      "solve_cpu": 0.0024440000000001127,
+      "cap": 3,
+      "solve_wall": 0.004345499910414219,
+      "stats": {
+        "restarts": 0,
+        "conflicts": 0,
+        "decisions": 0,
+        "propagations": 46
+      },
+      "proof": {
+        "path": "generated/work_W274/qualify_p2_late.rup.gz",
+        "bytes": 20,
+        "sha256": "ac73670af3abed54ac6fb4695131f4099be9fbe39d6076c5d0264a6bbdae9d83"
+      },
+      "branch": "p2_late",
+      "expected": false,
+      "formula_sha256": "f0c6a31d8549ff1e9b789d8575cc995d97490f6378c4048ba34bab2510228e93",
+      "rup": {
+        "status": "UNSAT",
+        "method": "independent base unit propagation",
+        "cpu_seconds": 0.011890999999999874
+      }
+    }
+  ],
+  "fixtures": {
+    "counts": {
+      "matched_triplet_profiles": 3185,
+      "supplied_cut_replays": 12740,
+      "full_size_formula_decisions": 96,
+      "full_plant_reemitted_glyphs": 19110
+    },
+    "positive_coverage": {
+      "p0_none": 4,
+      "p0_early": 2,
+      "p1_none": 4,
+      "p1_early": 2,
+      "p2_none": 4,
+      "p2_early": 2,
+      "p0_late": 2,
+      "p1_late": 2,
+      "p2_late": 2
+    },
+    "packets": [
+      {
+        "seed": 274000,
+        "phases": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "planted_cuts": [
+          12,
+          13,
+          18,
+          16,
+          16,
+          16,
+          13,
+          20,
+          16
+        ],
+        "arms": {
+          "zero": {
+            "expected": true,
+            "branch": "p0_none"
+          },
+          "reset": {
+            "expected": true,
+            "branch": "p0_early"
+          },
+          "illegal_triplet": {
+            "expected": false,
+            "branch": "p0_early"
+          },
+          "two_cut_conflict": {
+            "expected": false,
+            "branch": "p0_early"
+          }
+        }
+      },
+      {
+        "seed": 274001,
+        "phases": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "planted_cuts": [
+          12,
+          12,
+          18,
+          16,
+          24,
+          15,
+          12,
+          20,
+          16
+        ],
+        "arms": {
+          "zero": {
+            "expected": true,
+            "branch": "p1_none"
+          },
+          "reset": {
+            "expected": true,
+            "branch": "p1_early"
+          },
+          "illegal_triplet": {
+            "expected": false,
+            "branch": "p1_early"
+          },
+          "two_cut_conflict": {
+            "expected": false,
+            "branch": "p1_early"
+          }
+        }
+      },
+      {
+        "seed": 274002,
+        "phases": [
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "planted_cuts": [
+          10,
+          12,
+          11,
+          16,
+          14,
+          12,
+          16,
+          19,
+          11
+        ],
+        "arms": {
+          "zero": {
+            "expected": true,
+            "branch": "p2_none"
+          },
+          "reset": {
+            "expected": true,
+            "branch": "p2_early"
+          },
+          "illegal_triplet": {
+            "expected": false,
+            "branch": "p2_early"
+          },
+          "two_cut_conflict": {
+            "expected": false,
+            "branch": "p2_early"
+          }
+        }
+      },
+      {
+        "seed": 274003,
+        "phases": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "planted_cuts": [
+          11,
+          14,
+          15,
+          10,
+          22,
+          16,
+          14,
+          19,
+          15
+        ],
+        "arms": {
+          "zero": {
+            "expected": true,
+            "branch": "p0_none"
+          },
+          "reset": {
+            "expected": true,
+            "branch": "p0_late"
+          },
+          "illegal_triplet": {
+            "expected": false,
+            "branch": "p0_late"
+          },
+          "two_cut_conflict": {
+            "expected": false,
+            "branch": "p0_late"
+          }
+        }
+      },
+      {
+        "seed": 274004,
+        "phases": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "planted_cuts": [
+          13,
+          13,
+          15,
+          12,
+          21,
+          20,
+          19,
+          13,
+          18
+        ],
+        "arms": {
+          "zero": {
+            "expected": true,
+            "branch": "p1_none"
+          },
+          "reset": {
+            "expected": true,
+            "branch": "p1_late"
+          },
+          "illegal_triplet": {
+            "expected": false,
+            "branch": "p1_late"
+          },
+          "two_cut_conflict": {
+            "expected": false,
+            "branch": "p1_late"
+          }
+        }
+      },
+      {
+        "seed": 274005,
+        "phases": [
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "planted_cuts": [
+          8,
+          13,
+          12,
+          15,
+          13,
+          22,
+          12,
+          20,
+          13
+        ],
+        "arms": {
+          "zero": {
+            "expected": true,
+            "branch": "p2_none"
+          },
+          "reset": {
+            "expected": true,
+            "branch": "p2_late"
+          },
+          "illegal_triplet": {
+            "expected": false,
+            "branch": "p2_late"
+          },
+          "two_cut_conflict": {
+            "expected": false,
+            "branch": "p2_late"
+          }
+        }
+      },
+      {
+        "seed": 274006,
+        "phases": [
+          0,
+          0,
+          2,
+          0,
+          2,
+          0,
+          0,
+          1,
+          2
+        ],
+        "planted_cuts": [
+          12,
+          13,
+          20,
+          9,
+          22,
+          19,
+          18,
+          14,
+          15
+        ],
+        "arms": {
+          "zero": {
+            "expected": true,
+            "branch": "p0_none"
+          },
+          "reset": {
+            "expected": true,
+            "branch": "p0_early"
+          },
+          "illegal_triplet": {
+            "expected": false,
+            "branch": "p0_early"
+          },
+          "two_cut_conflict": {
+            "expected": false,
+            "branch": "p0_early"
+          }
+        }
+      },
+      {
+        "seed": 274007,
+        "phases": [
+          0,
+          1,
+          0,
+          2,
+          2,
+          0,
+          0,
+          0,
+          0
+        ],
+        "planted_cuts": [
+          11,
+          12,
+          17,
+          13,
+          20,
+          19,
+          16,
+          11,
+          11
+        ],
+        "arms": {
+          "zero": {
+            "expected": true,
+            "branch": "p1_none"
+          },
+          "reset": {
+            "expected": true,
+            "branch": "p1_early"
+          },
+          "illegal_triplet": {
+            "expected": false,
+            "branch": "p1_early"
+          },
+          "two_cut_conflict": {
+            "expected": false,
+            "branch": "p1_early"
+          }
+        }
+      },
+      {
+        "seed": 274008,
+        "phases": [
+          0,
+          2,
+          0,
+          1,
+          0,
+          0,
+          2,
+          0,
+          1
+        ],
+        "planted_cuts": [
+          8,
+          12,
+          18,
+          9,
+          17,
+          19,
+          10,
+          14,
+          14
+        ],
+        "arms": {
+          "zero": {
+            "expected": true,
+            "branch": "p2_none"
+          },
+          "reset": {
+            "expected": true,
+            "branch": "p2_early"
+          },
+          "illegal_triplet": {
+            "expected": false,
+            "branch": "p2_early"
+          },
+          "two_cut_conflict": {
+            "expected": false,
+            "branch": "p2_early"
+          }
+        }
+      },
+      {
+        "seed": 274009,
+        "phases": [
+          0,
+          0,
+          2,
+          1,
+          0,
+          2,
+          2,
+          0,
+          1
+        ],
+        "planted_cuts": [
+          9,
+          14,
+          13,
+          16,
+          15,
+          12,
+          16,
+          15,
+          11
+        ],
+        "arms": {
+          "zero": {
+            "expected": true,
+            "branch": "p0_none"
+          },
+          "reset": {
+            "expected": true,
+            "branch": "p0_late"
+          },
+          "illegal_triplet": {
+            "expected": false,
+            "branch": "p0_late"
+          },
+          "two_cut_conflict": {
+            "expected": false,
+            "branch": "p0_late"
+          }
+        }
+      },
+      {
+        "seed": 274010,
+        "phases": [
+          0,
+          1,
+          2,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "planted_cuts": [
+          11,
+          13,
+          18,
+          15,
+          13,
+          16,
+          18,
+          19,
+          19
+        ],
+        "arms": {
+          "zero": {
+            "expected": true,
+            "branch": "p1_none"
+          },
+          "reset": {
+            "expected": true,
+            "branch": "p1_late"
+          },
+          "illegal_triplet": {
+            "expected": false,
+            "branch": "p1_late"
+          },
+          "two_cut_conflict": {
+            "expected": false,
+            "branch": "p1_late"
+          }
+        }
+      },
+      {
+        "seed": 274011,
+        "phases": [
+          0,
+          2,
+          2,
+          2,
+          0,
+          2,
+          1,
+          2,
+          0
+        ],
+        "planted_cuts": [
+          14,
+          13,
+          18,
+          12,
+          19,
+          13,
+          17,
+          17,
+          16
+        ],
+        "arms": {
+          "zero": {
+            "expected": true,
+            "branch": "p2_none"
+          },
+          "reset": {
+            "expected": true,
+            "branch": "p2_late"
+          },
+          "illegal_triplet": {
+            "expected": false,
+            "branch": "p2_late"
+          },
+          "two_cut_conflict": {
+            "expected": false,
+            "branch": "p2_late"
+          }
+        }
+      }
+    ]
+  },
+  "cpu_seconds": 78.522214
+}
