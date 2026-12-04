@@ -1,0 +1,136 @@
+{
+  "bulk": {
+    "generated/work_W297/scratch/counts.json": {
+      "sha256": "8a77957268b67fb85cc1bfd22bc379b4490bc08be04f493a8cdb718279cfc574",
+      "size": 82926
+    },
+    "generated/work_W297/scratch/development_cases.json": {
+      "sha256": "bea48a200de88fc91b188aa2165f90f97e355c0fd87ee914c14fa084bbfd37cc",
+      "size": 147067
+    },
+    "generated/work_W297/scratch/development_solved.json": {
+      "sha256": "9d9016d56744adcfd69de5c1df642f0c063f923313e4294abf69a210d9def815",
+      "size": 45438
+    },
+    "generated/work_W297/scratch/distinct_close_review.json": {
+      "sha256": "fe59484d25ccb660d4adaffcba1720d2e20d9ee0830dcfe7c9f6dc6b9a938aab",
+      "size": 20437
+    },
+    "generated/work_W297/scratch/euler_exact_review.json": {
+      "sha256": "ab262c70d8dba7b016835c3c7c974806510579b908d37214770cbc51613b126e",
+      "size": 12
+    },
+    "generated/work_W297/scratch/euler_witness_review.json": {
+      "sha256": "0c540fc9effe4a1e001483a1c09bb1909f72ef173bc4fc90b415cec02eb7c6f9",
+      "size": 64212
+    },
+    "generated/work_W297/scratch/fresh_input.json": {
+      "sha256": "c480ba3ba74dfb52ce2a52e15d0f4aa8a834067a1ca6ac8165f557a06608fa41",
+      "size": 119446
+    },
+    "generated/work_W297/scratch/fresh_solved.json": {
+      "sha256": "84e5fca8496bbcec7704d83f25fda59716782b3209ec052e7965d680b2c7f378",
+      "size": 30948
+    },
+    "generated/work_W297/scratch/judgments.json": {
+      "sha256": "0b4652cd1932299fb4b34eda7e43544dc494547665de5a2847f1a27c0e7a9280",
+      "size": 498
+    },
+    "generated/work_W297/scratch/legal_control_review.json": {
+      "sha256": "f37760da3ba4044ebe07b5c900bd572bae67cd9e463559abf716e7b8a668f149",
+      "size": 87518
+    },
+    "generated/work_W297/scratch/repeat_free_review.json": {
+      "sha256": "ab262c70d8dba7b016835c3c7c974806510579b908d37214770cbc51613b126e",
+      "size": 12
+    },
+    "generated/work_W297/scratch/reveal.json": {
+      "sha256": "cda999795d60e36d6ac376448de03e989080a8873f88f550ead91d9de2bf7145",
+      "size": 49823
+    },
+    "generated/work_W297/scratch/scored_control_review.json": {
+      "sha256": "ab45c40836e47773825c38ac3654a6fd4688e6d1dd1fb463366ce4bdf1fafdfd",
+      "size": 116661
+    }
+  },
+  "created_utc": "2026-12-04T21:17:14Z",
+  "reproduction": {
+    "development": "python3 -B scripts/work/W297/gate.py calibrate",
+    "development_sweeps_in_dependency_order": [
+      "python3 -B scripts/work/W297/ambiguity.py",
+      "python3 -B scripts/work/W297/reach.py",
+      "python3 -B scripts/work/W297/legal_controls.py",
+      "python3 -B scripts/work/W297/repeat_free.py",
+      "python3 -B scripts/work/W297/distance.py",
+      "python3 -B scripts/work/W297/masked_reach.py",
+      "python3 -B scripts/work/W297/euler_exact.py",
+      "python3 -B scripts/work/W297/euler_witness.py",
+      "python3 -B scripts/work/W297/scored_controls.py"
+    ],
+    "frozen_case_from_compact_receipts": "python3 -B scripts/work/W297/archive_replay.py",
+    "notes": "Write-once runs require empty output paths. The original freeze is needed for frozen-selector stress scripts. Gate holdout creates a new salt. Archive replay reconstructs the recorded salt, inputs, and stable outputs.",
+    "sealed_local_case": "python3 -B scripts/work/W297/gate.py reconstruct"
+  },
+  "scripts": {
+    "scripts/work/W297/ambiguity.py": {
+      "sha256": "69d81498487dd20df6cfa173136c65604bdcc24e81f54ba020f863e53ead1f41",
+      "size": 7287
+    },
+    "scripts/work/W297/archive_replay.py": {
+      "sha256": "8971e864ca0dc194322bc59492f09ef4937df5dfb351b91dd3d26647f2498005",
+      "size": 4870
+    },
+    "scripts/work/W297/audit.py": {
+      "sha256": "2dbb554b1de31ac9c8cefbc2a783db108b74d4fde91f7e4c9a0df931184688f0",
+      "size": 12316
+    },
+    "scripts/work/W297/clock_search.py": {
+      "sha256": "b75a8bfe49e0b16559073b71d7f8cd8527ffa55e108ca2f6f498161e5c5c4400",
+      "size": 5899
+    },
+    "scripts/work/W297/distance.py": {
+      "sha256": "f1619e244bc2d92cb551e0ae197ead6fd2168ef93dec21dfe5a411aaaba0ddf4",
+      "size": 9420
+    },
+    "scripts/work/W297/euler_exact.py": {
+      "sha256": "9d184fac681c717208261ca2a789a1ee0b69266660013dfed3da83335f4b4680",
+      "size": 10153
+    },
+    "scripts/work/W297/euler_witness.py": {
+      "sha256": "1595a45097a7cd306fd79f9dcd2c8ac64dc74f5b066dd0a700010393ef7eaca9",
+      "size": 5395
+    },
+    "scripts/work/W297/gate.py": {
+      "sha256": "5f0716b2b14347945807290f7fb731774108332328b1ffca6d1173254048582a",
+      "size": 16506
+    },
+    "scripts/work/W297/legal_controls.py": {
+      "sha256": "1149bc9be4d3351929e023c03fbc6426d6c99a1e7acf9c641796a1370d50dca8",
+      "size": 6976
+    },
+    "scripts/work/W297/masked_reach.py": {
+      "sha256": "993035d57b5bc728e1f062afedd1290122ab916e538f632922be8e49acad2feb",
+      "size": 5793
+    },
+    "scripts/work/W297/protocol.py": {
+      "sha256": "779d5900a37fbe2b7bb97ed902fce0622286150edf3d916f7142b5bfbde5b380",
+      "size": 1583
+    },
+    "scripts/work/W297/reach.py": {
+      "sha256": "0432e63eced5fe52cf4b4ba1a4dc6c215032d3b040f5ac4ee0a1497bb6219bf6",
+      "size": 7411
+    },
+    "scripts/work/W297/repeat_free.py": {
+      "sha256": "be74f89906499fee23b5382a01c9de9ae8e0f6296ff5281a9ca48b9278b5c804",
+      "size": 10809
+    },
+    "scripts/work/W297/sampling.py": {
+      "sha256": "5306ff69c45b259acffd677b3af7d71f16ea6346b27a0ac8db1ae2354a71c69a",
+      "size": 3577
+    },
+    "scripts/work/W297/scored_controls.py": {
+      "sha256": "abd66a97f2811069bf1c80159cd1f3abfd06ef3784b5568b1a80764ea859ec7d",
+      "size": 6972
+    }
+  }
+}
