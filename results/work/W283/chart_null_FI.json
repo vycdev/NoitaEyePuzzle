@@ -1,0 +1,259 @@
+{
+  "census_counts": {
+    "full_same_core": {
+      "actual_retained": 4,
+      "actual_zero": 4,
+      "baseline_false": 4
+    },
+    "full_strict": {
+      "actual_retained": 1,
+      "actual_zero": 1,
+      "baseline_false": 1
+    },
+    "removed": {
+      "actual_retained": 7,
+      "actual_zero": 7,
+      "baseline_false": 7
+    },
+    "strict_overlap": {
+      "actual_retained": 1,
+      "actual_zero": 1,
+      "baseline_false": 1
+    }
+  },
+  "census_expected_counts": {
+    "full_same_core": {
+      "uniform_full_chart": {
+        "expected_invalid_bit_vectors": {
+          "exact": "0",
+          "value": 0.0
+        },
+        "expected_singletons": {
+          "exact": "1064/295",
+          "value": 3.606779661016949
+        }
+      },
+      "uniform_same_bit_count": {
+        "expected_invalid_bit_vectors": {
+          "exact": "0",
+          "value": 0.0
+        },
+        "expected_singletons": {
+          "exact": "4",
+          "value": 4.0
+        }
+      }
+    },
+    "full_strict": {
+      "uniform_full_chart": {
+        "expected_invalid_bit_vectors": {
+          "exact": "0",
+          "value": 0.0
+        },
+        "expected_singletons": {
+          "exact": "266/295",
+          "value": 0.9016949152542373
+        }
+      },
+      "uniform_same_bit_count": {
+        "expected_invalid_bit_vectors": {
+          "exact": "0",
+          "value": 0.0
+        },
+        "expected_singletons": {
+          "exact": "1",
+          "value": 1.0
+        }
+      }
+    },
+    "removed": {
+      "uniform_full_chart": {
+        "expected_invalid_bit_vectors": {
+          "exact": "0",
+          "value": 0.0
+        },
+        "expected_singletons": {
+          "exact": "3743/590",
+          "value": 6.34406779661017
+        }
+      },
+      "uniform_same_bit_count": {
+        "expected_invalid_bit_vectors": {
+          "exact": "0",
+          "value": 0.0
+        },
+        "expected_singletons": {
+          "exact": "7",
+          "value": 7.0
+        }
+      }
+    },
+    "strict_overlap": {
+      "uniform_full_chart": {
+        "expected_invalid_bit_vectors": {
+          "exact": "0",
+          "value": 0.0
+        },
+        "expected_singletons": {
+          "exact": "266/295",
+          "value": 0.9016949152542373
+        }
+      },
+      "uniform_same_bit_count": {
+        "expected_invalid_bit_vectors": {
+          "exact": "0",
+          "value": 0.0
+        },
+        "expected_singletons": {
+          "exact": "1",
+          "value": 1.0
+        }
+      }
+    }
+  },
+  "cpu_seconds": 2.391541,
+  "end": "2026-12-04T19:46:03Z",
+  "inventory": 60,
+  "language": "FI",
+  "layout_cache": {
+    "currsize": 3,
+    "hits": 82,
+    "maxsize": null,
+    "misses": 3
+  },
+  "primary_counts": {
+    "copy": {
+      "actual_zero": 21,
+      "invalid_fixed_permutation": 0,
+      "invalid_real": 0,
+      "queries": 24
+    },
+    "donor": {
+      "actual_zero": 22,
+      "invalid_fixed_permutation": 1,
+      "invalid_real": 0,
+      "queries": 24
+    },
+    "removed": {
+      "actual_zero": 21,
+      "invalid_fixed_permutation": 0,
+      "invalid_real": 0,
+      "queries": 24
+    }
+  },
+  "primary_expected_counts": {
+    "copy": {
+      "column_shuffle": {
+        "expected_invalid_bit_vectors": {
+          "exact": "1357/3456",
+          "value": 0.39265046296296297
+        },
+        "expected_singletons": {
+          "exact": "123257/6912",
+          "value": 17.83232060185185
+        },
+        "expected_truths_retained": {
+          "exact": "30817/1728",
+          "value": 17.833912037037038
+        }
+      },
+      "uniform_full_chart": {
+        "expected_invalid_bit_vectors": {
+          "exact": "0",
+          "value": 0.0
+        },
+        "expected_singletons": {
+          "exact": "5624/295",
+          "value": 19.064406779661017
+        },
+        "expected_truths_retained": {
+          "exact": "67489/3540",
+          "value": 19.064689265536725
+        }
+      },
+      "uniform_same_bit_count": {
+        "expected_invalid_bit_vectors": {
+          "exact": "0",
+          "value": 0.0
+        },
+        "expected_singletons": {
+          "exact": "64/3",
+          "value": 21.333333333333332
+        },
+        "expected_truths_retained": {
+          "exact": "43/2",
+          "value": 21.5
+        }
+      }
+    },
+    "donor": {
+      "column_shuffle": {
+        "expected_invalid_bit_vectors": {
+          "exact": "905/4608",
+          "value": 0.19639756944444445
+        },
+        "expected_singletons": {
+          "exact": "0",
+          "value": 0.0
+        }
+      },
+      "uniform_full_chart": {
+        "expected_invalid_bit_vectors": {
+          "exact": "0",
+          "value": 0.0
+        },
+        "expected_singletons": {
+          "exact": "0",
+          "value": 0.0
+        }
+      },
+      "uniform_same_bit_count": {
+        "expected_invalid_bit_vectors": {
+          "exact": "0",
+          "value": 0.0
+        },
+        "expected_singletons": {
+          "exact": "0",
+          "value": 0.0
+        }
+      }
+    },
+    "removed": {
+      "column_shuffle": {
+        "expected_invalid_bit_vectors": {
+          "exact": "1357/3456",
+          "value": 0.39265046296296297
+        },
+        "expected_singletons": {
+          "exact": "0",
+          "value": 0.0
+        }
+      },
+      "uniform_full_chart": {
+        "expected_invalid_bit_vectors": {
+          "exact": "0",
+          "value": 0.0
+        },
+        "expected_singletons": {
+          "exact": "0",
+          "value": 0.0
+        }
+      },
+      "uniform_same_bit_count": {
+        "expected_invalid_bit_vectors": {
+          "exact": "0",
+          "value": 0.0
+        },
+        "expected_singletons": {
+          "exact": "0",
+          "value": 0.0
+        }
+      }
+    }
+  },
+  "protocol": {
+    "bytes": 11843,
+    "sha256": "17758e69afc105a93739e1d78371f2775af7ba591981513ffab05af9b81f6199"
+  },
+  "start": "2026-12-04T19:46:01Z"
+}
