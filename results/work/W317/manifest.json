@@ -1,0 +1,347 @@
+{
+  "commands": [
+    "python3 -B scripts/work/W317/fixture.py",
+    "python3 -B scripts/work/W317/fit.py",
+    "python3 -B scripts/work/W317/w317_replay.py",
+    "python3 -B scripts/work/W317/tiny_control.py",
+    "python3 -B scripts/work/W317/w317_reveal.py",
+    "python3 -B scripts/work/W317/frequency.py primary",
+    "python3 -B scripts/work/W317/frequency.py independent",
+    "python3 -B scripts/work/W317/ambiguity.py",
+    "python3 -B scripts/work/W317/prefix_bound.py primary",
+    "python3 -B scripts/work/W317/prefix_bound.py independent",
+    "python3 -B scripts/work/W317/trade_faults.py primary",
+    "python3 -B scripts/work/W317/trade_faults.py independent",
+    "python3 -B scripts/work/W317/queries.py plan",
+    "python3 -B scripts/work/W317/queries.py reveal",
+    "python3 -B scripts/work/W317/grouped.py primary",
+    "python3 -B scripts/work/W317/grouped.py independent",
+    "python3 -B scripts/work/W317/grouped.py primary --prefix 11",
+    "python3 -B scripts/work/W317/wider.py",
+    "python3 -B scripts/work/W317/grouped.py primary --prefix 15 --punctured-only",
+    "python3 -B scripts/work/W317/grouped.py independent --prefix 15 --punctured-only",
+    "python3 -B scripts/work/W317/grouped.py primary --prefix 14 --punctured-only",
+    "python3 -B scripts/work/W317/grouped.py independent --prefix 14 --punctured-only"
+  ],
+  "dependencies": "standard library and repository sources",
+  "end_utc": "2026-12-04T23:54:05Z",
+  "ignored_generated": [
+    {
+      "bytes": 311,
+      "path": "generated/work_W317/input_commitment.json",
+      "sha256": "b2485a04f23bc41405100561b43c0851da45d7b8d71c8b3dd74aac46f34cab9e"
+    },
+    {
+      "bytes": 11698,
+      "path": "generated/work_W317/input.json",
+      "sha256": "a6fdae62ca192890796225602ac2d9224b6257f5edf8c0ece05faf8d8667467d"
+    },
+    {
+      "bytes": 1456305,
+      "path": "generated/work_W317/answers.json",
+      "sha256": "8e4d84f65e6686cec019b1fbaf60e3d3c7a36e6c50c012923c7b488c7a22d1fc"
+    },
+    {
+      "bytes": 466141,
+      "path": "generated/work_W317/fit_sealed.json",
+      "sha256": "c6e0e08349496681bf5a942dd0ec15b30142ce9bf526f64485e9a7e56a72c322"
+    },
+    {
+      "bytes": 461198,
+      "path": "generated/work_W317/replay_sealed.json",
+      "sha256": "d070fe8628eed55273118831982d8c36d7227fb368584f061146e094c2401e13"
+    },
+    {
+      "bytes": 676180,
+      "path": "generated/work_W317/query_plan_sealed.json",
+      "sha256": "ee8cd90be555a9222059ef652d4c92c1fb4c9da7b7fcc6736cc17f66f4b8a138"
+    }
+  ],
+  "input_sources": [
+    {
+      "bytes": 55262,
+      "path": "notes/work/WORK_W130.md",
+      "sha256": "93756932c46351480dba8cf2257708057b2cb10447e1b8e6613003310e8872f6"
+    },
+    {
+      "bytes": 38057,
+      "path": "notes/work/WORK_W289.md",
+      "sha256": "8ad473dd015ca006339c622ad1797171edc2072273ee1e6d5cc9ed42a9bcc95e"
+    },
+    {
+      "bytes": 8781,
+      "path": "results/work/W130/trade_cover.json",
+      "sha256": "da51d5717cc0ee51b6ea0a9ba14e03f04f0c6aa063dc633070e2034ef9716130"
+    },
+    {
+      "bytes": 8507,
+      "path": "scripts/work/W289/prefix.py",
+      "sha256": "aedd4e8c64676c74c63d1c8d53e122ada172c8889a77ec46018df7334da2d27a"
+    },
+    {
+      "bytes": 7499,
+      "path": "scripts/work/W289/prefix_replay.py",
+      "sha256": "5e988998d9d6793562325e1c2796e3cbe8cd91e8db3eadcd47ab215215ef56dc"
+    },
+    {
+      "bytes": 3556,
+      "path": "scripts/work/W289/fixture.py",
+      "sha256": "8635722be99c9668911ec22906c35c4ed072da9957b04d77ff1e80af7c552739"
+    },
+    {
+      "bytes": 6782,
+      "path": "scripts/work/W289/solver.py",
+      "sha256": "86c07425ab3168de7b8191bdc7786a10ffa49f44b1946f56d9f7af25be2f7338"
+    },
+    {
+      "bytes": 5364,
+      "path": "scripts/work/W289/chart_queries.py",
+      "sha256": "eecd768bd7076e8b76f938a08d8ae9b7071c83606726ad576964619c006808e6"
+    },
+    {
+      "bytes": 1749,
+      "path": "scripts/work/W289/protocol.py",
+      "sha256": "6de7a671c7e05092a3617ea5ebea7153e68983dd3f3b5136dbd90d87bfb8cb51"
+    },
+    {
+      "bytes": 9402,
+      "path": "scripts/work/W289/aliases.py",
+      "sha256": "b85848960a272d4ab19542f56c8cd9fa84cbe5931e40f3f45cbb55c5785d0ef0"
+    },
+    {
+      "bytes": 12374,
+      "path": "scripts/work/W289/exhaustive.py",
+      "sha256": "88446e9dba1932e56284f4b6128cc55c47414785ab8cf846254ee9af8328340e"
+    },
+    {
+      "bytes": 10143,
+      "path": "scripts/work/W289/audit.py",
+      "sha256": "6f7b5c1b6029e247cd716aee9c2fe73c965839850358cac09754996be0ae5648"
+    },
+    {
+      "bytes": 6105,
+      "path": "scripts/work/W289/tiny.py",
+      "sha256": "2ae30efb628db5c83270253bd4fd405e791172f4c923268799c046c2b943d94b"
+    },
+    {
+      "bytes": 2423,
+      "path": "scripts/work/W130/algebra.py",
+      "sha256": "d772c0729018ff4e56171c28c4144868cb7db86a959fc1aa41aa16064a415a9a"
+    },
+    {
+      "bytes": 6356,
+      "path": "scripts/work/W130/family.py",
+      "sha256": "4b286648d15b3a6a4b480fcddd2669d306c2ba8580ea31db5f1f04f5b90c3b6c"
+    },
+    {
+      "bytes": 9385,
+      "path": "scripts/work/W130/hyperbola.py",
+      "sha256": "7defd71061ef992d2d7e1e731a8400316f7145e82961a9c986cb79ab5c7446ec"
+    },
+    {
+      "bytes": 3794,
+      "path": "scripts/work/W130/independent_replay.py",
+      "sha256": "27471ad8efd11d532294ee7a6902820e1f74bd3368a66f44222ebdb0d8d209c4"
+    },
+    {
+      "bytes": 5133,
+      "path": "scripts/work/W130/partial_replay.py",
+      "sha256": "e7426b02f23973d75171b5691a5bdb1dc0881d5494e4bc6de9a7ae620573277e"
+    },
+    {
+      "bytes": 10490,
+      "path": "scripts/work/W130/screen.py",
+      "sha256": "4e0bd5abc985b4b72968742d8c6856a9ee10f2b0f439ad35655edead6685fc59"
+    }
+  ],
+  "python": "3.9.6",
+  "receipts": [
+    {
+      "bytes": 452,
+      "path": "results/work/W317/ambiguity.json",
+      "sha256": "48aa95b30e0017a8e7f46b9b2e595f50c72e507f78412aa29fec78a8d21d822f"
+    },
+    {
+      "bytes": 2034,
+      "path": "results/work/W317/frequency_independent.json",
+      "sha256": "e04e7c3d0cf7a125846cb118791c11b8a5dc503d332e064ea622b8b24f22c61f"
+    },
+    {
+      "bytes": 2030,
+      "path": "results/work/W317/frequency_primary.json",
+      "sha256": "a55996aef2a08bbec39306710c7acad3e3f6810b1db5f3c5944adfdf43fdd766"
+    },
+    {
+      "bytes": 568,
+      "path": "results/work/W317/grouped_11_primary.json",
+      "sha256": "9377da567157e058669177159915f8694e31a8f78ff25563f17f64a917340632"
+    },
+    {
+      "bytes": 11315,
+      "path": "results/work/W317/grouped_14_independent.json",
+      "sha256": "b9286565dd5770effe15e4c74e2351341f579124ab7bb7274ea073820d9a2635"
+    },
+    {
+      "bytes": 17084,
+      "path": "results/work/W317/grouped_14_primary.json",
+      "sha256": "b3eec1be9f21e0384630ab3334976e056d9767f783261980607602c7caea3469"
+    },
+    {
+      "bytes": 28648,
+      "path": "results/work/W317/grouped_15_independent.json",
+      "sha256": "7bd2e2ffe21de256a74832b091d408aa3fb67a1fd80451ce38b703f25020bf38"
+    },
+    {
+      "bytes": 28648,
+      "path": "results/work/W317/grouped_15_primary.json",
+      "sha256": "e9dffe6686dd94d98571a1ca3f8b2a3eb2afa8b07403314667fd1603627fb8d3"
+    },
+    {
+      "bytes": 25344,
+      "path": "results/work/W317/grouped_independent.json",
+      "sha256": "d80831d79bde4a3b965280e07418a69c8f9d45596d3f1a8b0d5f89cbdc33f13e"
+    },
+    {
+      "bytes": 20596,
+      "path": "results/work/W317/grouped_primary.json",
+      "sha256": "290117e7dc99315921aab7fbf5008e76030d4143c6f9bf53061bfa4c32779eb0"
+    },
+    {
+      "bytes": 124852,
+      "path": "results/work/W317/main.json",
+      "sha256": "392a65f04139b6488c94ca4c126d02cc83e1ab58f37636160dd1d64ad4b419b9"
+    },
+    {
+      "bytes": 481,
+      "path": "results/work/W317/prefix_independent.json",
+      "sha256": "9404c2b486f068ad76ae636d5923e08dd256b6eb2cebadbbea8c982fdef68673"
+    },
+    {
+      "bytes": 736,
+      "path": "results/work/W317/prefix_primary.json",
+      "sha256": "4802e11d87578efe1d8de1ed6d7ab3a3cc53af79fad656b3c44bd9e7e1126b88"
+    },
+    {
+      "bytes": 43724,
+      "path": "results/work/W317/queries.json",
+      "sha256": "f45bc93a461762cbb39da2738c2240636b1de89fa31b55d2cb7a8f5c50c05ff5"
+    },
+    {
+      "bytes": 1717,
+      "path": "results/work/W317/tiny.json",
+      "sha256": "5773e70d1fcd8fccfcdbbf6120febb3dd6bd1368e520df9f15a4fdec3cf28c52"
+    },
+    {
+      "bytes": 3738,
+      "path": "results/work/W317/trade_faults_independent.json",
+      "sha256": "f7c7a44f802bd722e2090555a9f253d85b6bf1e655786ad6ea1be79fc9b5ba3c"
+    },
+    {
+      "bytes": 4608,
+      "path": "results/work/W317/trade_faults_primary.json",
+      "sha256": "0b0c7b660af73852c4524be3356a6d261a1b1ad69c9414da839f13f8693d2ec6"
+    },
+    {
+      "bytes": 1110,
+      "path": "results/work/W317/wider.json",
+      "sha256": "6257673cd77c91246f5a596b3cbb4bb8e6db7a200e1323bac58a1420b0a0bd71"
+    }
+  ],
+  "regeneration": "Run from the repository root. Case values and candidate counts are deterministic. Seals include CPU timing, and time caps may change checkpoint coverage. Fresh grouped runs use the cached implementation.",
+  "scope": "synthetic tables only",
+  "seed": 20261204317,
+  "start_utc": "2026-12-04T22:38:17Z",
+  "validation": {
+    "default_solver_seal_regression": [
+      "packet-01",
+      "packet-02",
+      "packet-08"
+    ],
+    "eligible_supports_checked": 9271,
+    "packet_direction_counts": [
+      6,
+      6,
+      6,
+      6
+    ],
+    "support_profiles_checked": 441,
+    "verified_grouped_pair_counts": {
+      "12": 66,
+      "14_cap_overlap": 37,
+      "15": 105
+    }
+  },
+  "work_item": "W317",
+  "worker_sources": [
+    {
+      "bytes": 37602,
+      "path": "notes/work/WORK_W317.md",
+      "sha256": "a401898272b294835fd6dcb87e67b2f6630ee44aba12bbe35cb85909731fdfbe"
+    },
+    {
+      "bytes": 9462,
+      "path": "scripts/work/W317/ambiguity.py",
+      "sha256": "155618f7c06d886cccde5eb5e9b051fe83f50f4a1453f8aa7e5e86de57c71061"
+    },
+    {
+      "bytes": 1475,
+      "path": "scripts/work/W317/common.py",
+      "sha256": "71f0d03c8c6386b68e26bdce10bcea397f9345451c8f2e295dc9bb48b7765898"
+    },
+    {
+      "bytes": 4659,
+      "path": "scripts/work/W317/fit.py",
+      "sha256": "a0603fe4324cee4143187d7643ff022bdc5435a73400be2bf66cbc10c06f2967"
+    },
+    {
+      "bytes": 3618,
+      "path": "scripts/work/W317/fixture.py",
+      "sha256": "c6c95df9ce611006cd4448db5071ebbfa1ef8b206a7f4dde5af36f89bcee0136"
+    },
+    {
+      "bytes": 2920,
+      "path": "scripts/work/W317/frequency.py",
+      "sha256": "5691e7997d8e5381b4eaccc11f25cc33bf48da8c2309902d48de3b32b6d21c90"
+    },
+    {
+      "bytes": 14694,
+      "path": "scripts/work/W317/grouped.py",
+      "sha256": "49e642611b37b2fb83ca20cf424ac4a9e1fd6461ec378316b3b4faf7e85a2cf1"
+    },
+    {
+      "bytes": 15011,
+      "path": "scripts/work/W317/prefix_bound.py",
+      "sha256": "8906f6c6bc0d8ab8644b2699e63f4b857fcd74c3cd3f6f886c0a983808eaa911"
+    },
+    {
+      "bytes": 9839,
+      "path": "scripts/work/W317/queries.py",
+      "sha256": "f8661db6078c9e75193f98505b8e1835aee6da30d9f046808bbd88b0a24ca8f4"
+    },
+    {
+      "bytes": 4762,
+      "path": "scripts/work/W317/tiny_control.py",
+      "sha256": "9d62f67696475532ed29a1eb1df720b22f341096563c2375770dc986a9d1fcf3"
+    },
+    {
+      "bytes": 11398,
+      "path": "scripts/work/W317/trade_faults.py",
+      "sha256": "aad05e5b512d47371e219e3b22d3eb8bf9f066245111bdef81e6b2c47eb4aa78"
+    },
+    {
+      "bytes": 7030,
+      "path": "scripts/work/W317/w317_replay.py",
+      "sha256": "4e9961d3029db350bfc8f44f801a781a52be414b8aa0502a6e6b3af7d453432a"
+    },
+    {
+      "bytes": 9600,
+      "path": "scripts/work/W317/w317_reveal.py",
+      "sha256": "85be24fc00feba3b561eaf6c8b49aa86b22b7b11b90177e139eab58c4e5a602b"
+    },
+    {
+      "bytes": 2607,
+      "path": "scripts/work/W317/wider.py",
+      "sha256": "f6f7aab9600b86de672fbd3fd82bd1c478f3345c8f9b47dd21b592902f8ba494"
+    }
+  ]
+}
