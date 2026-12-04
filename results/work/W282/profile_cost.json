@@ -1,0 +1,5620 @@
+{
+  "start_utc": "2026-12-04T20:01:08Z",
+  "end_utc": "2026-12-04T20:01:53Z",
+  "seconds": 44.478924,
+  "protocol_sha256": "71f682940c9ef2dd00d5dc7e31b0f885d60fe37aa1b998aae1d78fb8273761ea",
+  "code": [
+    {
+      "path": "scripts/work/W282/profile_cost.py",
+      "bytes": 9467,
+      "sha256": "cf2d7da3a966415874b91af157af8a0322a55896ab7c81b773071f1a7fddf9d1"
+    },
+    {
+      "path": "scripts/work/W282/body_frontier.py",
+      "bytes": 9414,
+      "sha256": "4e0fc02f38be22a6af316783b9569791477a76dd8ed87ff280b246825fe83abe"
+    },
+    {
+      "path": "scripts/work/W282/chart_capacity.py",
+      "bytes": 11156,
+      "sha256": "2f230c6f3dbf89f3db84b420b780b427f78a4264ecdfcec6b5a6725646d7f0a0"
+    },
+    {
+      "path": "scripts/work/W282/alphabet_bound.py",
+      "bytes": 11453,
+      "sha256": "b999c18ca064b0f64919bc347962676440d912ab2971fcf3711226def35bb8f4"
+    },
+    {
+      "path": "scripts/work/W282/trial.py",
+      "bytes": 12597,
+      "sha256": "c796454709c4bb59ec55728a99611dfd13e7a652774398da3d3cc95e4970183a"
+    },
+    {
+      "path": "scripts/work/W282/replay.py",
+      "bytes": 3846,
+      "sha256": "8a7662bde6ca0dcabec65f81fedcd81b7923c869fa6131d0ed000cc6df663bdb"
+    }
+  ],
+  "inputs": [
+    {
+      "path": "data/derived/messages.json",
+      "bytes": 834847,
+      "sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08"
+    },
+    {
+      "path": "data/derived/trigrams.csv",
+      "bytes": 22756,
+      "sha256": "5b29cbef844adecf90b8c77ee9f9a47b125c26d78c91017bce0d432a6d38a466"
+    }
+  ],
+  "seed": 20261203291,
+  "controls": {
+    "tiny_permutation_optima": 96,
+    "tiny_tight_bounds": 96,
+    "two_glyph_shortage_control": 2,
+    "supplied_chart_pairs": 16
+  },
+  "cases": [
+    {
+      "setting": "UL-NSEW/+1",
+      "profile_size": 41,
+      "min_pair_bound": 4,
+      "exact_minimum_certified": true,
+      "determinant_trials": [
+        {
+          "bodies": [
+            "east1",
+            "west1"
+          ],
+          "seed": 14962376778483718131,
+          "residues": [
+            [
+              37381637,
+              581782115
+            ]
+          ]
+        }
+      ],
+      "by_pair": [
+        {
+          "bodies": [
+            "east1",
+            "west1"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 4,
+          "updates": 2
+        },
+        {
+          "bodies": [
+            "east1",
+            "east2"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 5,
+          "updates": 2
+        },
+        {
+          "bodies": [
+            "east1",
+            "west2"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 11,
+          "updates": 11
+        },
+        {
+          "bodies": [
+            "east1",
+            "east3"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 12,
+          "updates": 12
+        },
+        {
+          "bodies": [
+            "east1",
+            "west3"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 13,
+          "updates": 13
+        },
+        {
+          "bodies": [
+            "east1",
+            "east4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 10,
+          "updates": 10
+        },
+        {
+          "bodies": [
+            "east1",
+            "west4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 14,
+          "updates": 14
+        },
+        {
+          "bodies": [
+            "east1",
+            "east5"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 10,
+          "updates": 10
+        },
+        {
+          "bodies": [
+            "west1",
+            "east2"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 12,
+          "updates": 12
+        },
+        {
+          "bodies": [
+            "west1",
+            "west2"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 5,
+          "updates": 5
+        },
+        {
+          "bodies": [
+            "west1",
+            "east3"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 17,
+          "updates": 17
+        },
+        {
+          "bodies": [
+            "west1",
+            "west3"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 9,
+          "updates": 9
+        },
+        {
+          "bodies": [
+            "west1",
+            "east4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 11,
+          "updates": 11
+        },
+        {
+          "bodies": [
+            "west1",
+            "west4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 13,
+          "updates": 13
+        },
+        {
+          "bodies": [
+            "west1",
+            "east5"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 9,
+          "updates": 9
+        },
+        {
+          "bodies": [
+            "east2",
+            "west2"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 7,
+          "updates": 7
+        },
+        {
+          "bodies": [
+            "east2",
+            "east3"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 13,
+          "updates": 13
+        },
+        {
+          "bodies": [
+            "east2",
+            "west3"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 16,
+          "updates": 16
+        },
+        {
+          "bodies": [
+            "east2",
+            "east4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 10,
+          "updates": 10
+        },
+        {
+          "bodies": [
+            "east2",
+            "west4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 17,
+          "updates": 17
+        },
+        {
+          "bodies": [
+            "east2",
+            "east5"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 10,
+          "updates": 10
+        },
+        {
+          "bodies": [
+            "west2",
+            "east3"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 15,
+          "updates": 15
+        },
+        {
+          "bodies": [
+            "west2",
+            "west3"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 14,
+          "updates": 14
+        },
+        {
+          "bodies": [
+            "west2",
+            "east4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 13,
+          "updates": 13
+        },
+        {
+          "bodies": [
+            "west2",
+            "west4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 13,
+          "updates": 13
+        },
+        {
+          "bodies": [
+            "west2",
+            "east5"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 11,
+          "updates": 11
+        },
+        {
+          "bodies": [
+            "east3",
+            "west3"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 28,
+          "updates": 28
+        },
+        {
+          "bodies": [
+            "east3",
+            "east4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 12,
+          "updates": 12
+        },
+        {
+          "bodies": [
+            "east3",
+            "west4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 16,
+          "updates": 16
+        },
+        {
+          "bodies": [
+            "east3",
+            "east5"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 22,
+          "updates": 13
+        },
+        {
+          "bodies": [
+            "west3",
+            "east4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 13,
+          "updates": 13
+        },
+        {
+          "bodies": [
+            "west3",
+            "west4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 14,
+          "updates": 14
+        },
+        {
+          "bodies": [
+            "west3",
+            "east5"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 14,
+          "updates": 14
+        },
+        {
+          "bodies": [
+            "east4",
+            "west4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 11,
+          "updates": 11
+        },
+        {
+          "bodies": [
+            "east4",
+            "east5"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 9,
+          "updates": 9
+        },
+        {
+          "bodies": [
+            "west4",
+            "east5"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 16,
+          "updates": 11
+        }
+      ]
+    },
+    {
+      "setting": "UL-NSEW/-1",
+      "profile_size": 41,
+      "min_pair_bound": 2,
+      "exact_minimum_certified": true,
+      "determinant_trials": [
+        {
+          "bodies": [
+            "east1",
+            "west1"
+          ],
+          "seed": 8317175699569009350,
+          "residues": [
+            [
+              554112101,
+              960759874
+            ]
+          ]
+        }
+      ],
+      "by_pair": [
+        {
+          "bodies": [
+            "east1",
+            "west1"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 2,
+          "updates": 2
+        },
+        {
+          "bodies": [
+            "east1",
+            "east2"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 2,
+          "updates": 2
+        },
+        {
+          "bodies": [
+            "east1",
+            "west2"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 8,
+          "updates": 8
+        },
+        {
+          "bodies": [
+            "east1",
+            "east3"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 8,
+          "updates": 8
+        },
+        {
+          "bodies": [
+            "east1",
+            "west3"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 12,
+          "updates": 12
+        },
+        {
+          "bodies": [
+            "east1",
+            "east4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 9,
+          "updates": 9
+        },
+        {
+          "bodies": [
+            "east1",
+            "west4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 12,
+          "updates": 12
+        },
+        {
+          "bodies": [
+            "east1",
+            "east5"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 9,
+          "updates": 9
+        },
+        {
+          "bodies": [
+            "west1",
+            "east2"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 11,
+          "updates": 11
+        },
+        {
+          "bodies": [
+            "west1",
+            "west2"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 8,
+          "updates": 8
+        },
+        {
+          "bodies": [
+            "west1",
+            "east3"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 12,
+          "updates": 12
+        },
+        {
+          "bodies": [
+            "west1",
+            "west3"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 8,
+          "updates": 8
+        },
+        {
+          "bodies": [
+            "west1",
+            "east4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 9,
+          "updates": 9
+        },
+        {
+          "bodies": [
+            "west1",
+            "west4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 11,
+          "updates": 11
+        },
+        {
+          "bodies": [
+            "west1",
+            "east5"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 9,
+          "updates": 9
+        },
+        {
+          "bodies": [
+            "east2",
+            "west2"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 8,
+          "updates": 8
+        },
+        {
+          "bodies": [
+            "east2",
+            "east3"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 22,
+          "updates": 22
+        },
+        {
+          "bodies": [
+            "east2",
+            "west3"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 16,
+          "updates": 16
+        },
+        {
+          "bodies": [
+            "east2",
+            "east4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 10,
+          "updates": 10
+        },
+        {
+          "bodies": [
+            "east2",
+            "west4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 16,
+          "updates": 16
+        },
+        {
+          "bodies": [
+            "east2",
+            "east5"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 12,
+          "updates": 12
+        },
+        {
+          "bodies": [
+            "west2",
+            "east3"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 15,
+          "updates": 15
+        },
+        {
+          "bodies": [
+            "west2",
+            "west3"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 13,
+          "updates": 13
+        },
+        {
+          "bodies": [
+            "west2",
+            "east4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 12,
+          "updates": 12
+        },
+        {
+          "bodies": [
+            "west2",
+            "west4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 13,
+          "updates": 13
+        },
+        {
+          "bodies": [
+            "west2",
+            "east5"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 16,
+          "updates": 16
+        },
+        {
+          "bodies": [
+            "east3",
+            "west3"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 28,
+          "updates": 26
+        },
+        {
+          "bodies": [
+            "east3",
+            "east4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 12,
+          "updates": 12
+        },
+        {
+          "bodies": [
+            "east3",
+            "west4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 15,
+          "updates": 15
+        },
+        {
+          "bodies": [
+            "east3",
+            "east5"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 15,
+          "updates": 7
+        },
+        {
+          "bodies": [
+            "west3",
+            "east4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 12,
+          "updates": 12
+        },
+        {
+          "bodies": [
+            "west3",
+            "west4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 15,
+          "updates": 15
+        },
+        {
+          "bodies": [
+            "west3",
+            "east5"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 23,
+          "updates": 18
+        },
+        {
+          "bodies": [
+            "east4",
+            "west4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 11,
+          "updates": 11
+        },
+        {
+          "bodies": [
+            "east4",
+            "east5"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 7,
+          "updates": 7
+        },
+        {
+          "bodies": [
+            "west4",
+            "east5"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 18,
+          "updates": 7
+        }
+      ]
+    },
+    {
+      "setting": "UL-NSWE/+1",
+      "profile_size": 41,
+      "min_pair_bound": 4,
+      "exact_minimum_certified": true,
+      "determinant_trials": [
+        {
+          "bodies": [
+            "east1",
+            "east2"
+          ],
+          "seed": 13353254894242450604,
+          "residues": [
+            [
+              618752540,
+              668059690
+            ]
+          ]
+        }
+      ],
+      "by_pair": [
+        {
+          "bodies": [
+            "east1",
+            "west1"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 5,
+          "updates": 2
+        },
+        {
+          "bodies": [
+            "east1",
+            "east2"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 4,
+          "updates": 4
+        },
+        {
+          "bodies": [
+            "east1",
+            "west2"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 11,
+          "updates": 11
+        },
+        {
+          "bodies": [
+            "east1",
+            "east3"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 10,
+          "updates": 10
+        },
+        {
+          "bodies": [
+            "east1",
+            "west3"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 12,
+          "updates": 12
+        },
+        {
+          "bodies": [
+            "east1",
+            "east4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 7,
+          "updates": 2
+        },
+        {
+          "bodies": [
+            "east1",
+            "west4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 11,
+          "updates": 11
+        },
+        {
+          "bodies": [
+            "east1",
+            "east5"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 10,
+          "updates": 10
+        },
+        {
+          "bodies": [
+            "west1",
+            "east2"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 9,
+          "updates": 9
+        },
+        {
+          "bodies": [
+            "west1",
+            "west2"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 11,
+          "updates": 11
+        },
+        {
+          "bodies": [
+            "west1",
+            "east3"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 14,
+          "updates": 14
+        },
+        {
+          "bodies": [
+            "west1",
+            "west3"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 6,
+          "updates": 6
+        },
+        {
+          "bodies": [
+            "west1",
+            "east4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 12,
+          "updates": 12
+        },
+        {
+          "bodies": [
+            "west1",
+            "west4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 13,
+          "updates": 13
+        },
+        {
+          "bodies": [
+            "west1",
+            "east5"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 10,
+          "updates": 10
+        },
+        {
+          "bodies": [
+            "east2",
+            "west2"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 10,
+          "updates": 10
+        },
+        {
+          "bodies": [
+            "east2",
+            "east3"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 15,
+          "updates": 15
+        },
+        {
+          "bodies": [
+            "east2",
+            "west3"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 14,
+          "updates": 14
+        },
+        {
+          "bodies": [
+            "east2",
+            "east4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 12,
+          "updates": 12
+        },
+        {
+          "bodies": [
+            "east2",
+            "west4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 18,
+          "updates": 18
+        },
+        {
+          "bodies": [
+            "east2",
+            "east5"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 13,
+          "updates": 13
+        },
+        {
+          "bodies": [
+            "west2",
+            "east3"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 18,
+          "updates": 18
+        },
+        {
+          "bodies": [
+            "west2",
+            "west3"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 16,
+          "updates": 16
+        },
+        {
+          "bodies": [
+            "west2",
+            "east4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 10,
+          "updates": 10
+        },
+        {
+          "bodies": [
+            "west2",
+            "west4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 14,
+          "updates": 14
+        },
+        {
+          "bodies": [
+            "west2",
+            "east5"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 13,
+          "updates": 13
+        },
+        {
+          "bodies": [
+            "east3",
+            "west3"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 16,
+          "updates": 16
+        },
+        {
+          "bodies": [
+            "east3",
+            "east4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 11,
+          "updates": 11
+        },
+        {
+          "bodies": [
+            "east3",
+            "west4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 16,
+          "updates": 16
+        },
+        {
+          "bodies": [
+            "east3",
+            "east5"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 15,
+          "updates": 7
+        },
+        {
+          "bodies": [
+            "west3",
+            "east4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 17,
+          "updates": 17
+        },
+        {
+          "bodies": [
+            "west3",
+            "west4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 17,
+          "updates": 17
+        },
+        {
+          "bodies": [
+            "west3",
+            "east5"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 12,
+          "updates": 12
+        },
+        {
+          "bodies": [
+            "east4",
+            "west4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 11,
+          "updates": 11
+        },
+        {
+          "bodies": [
+            "east4",
+            "east5"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 11,
+          "updates": 11
+        },
+        {
+          "bodies": [
+            "west4",
+            "east5"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 19,
+          "updates": 7
+        }
+      ]
+    },
+    {
+      "setting": "UL-NSWE/-1",
+      "profile_size": 41,
+      "min_pair_bound": 3,
+      "exact_minimum_certified": true,
+      "determinant_trials": [
+        {
+          "bodies": [
+            "east1",
+            "west1"
+          ],
+          "seed": 16024240158756418576,
+          "residues": [
+            [
+              984727938,
+              149767883
+            ]
+          ]
+        }
+      ],
+      "by_pair": [
+        {
+          "bodies": [
+            "east1",
+            "west1"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 3,
+          "updates": 3
+        },
+        {
+          "bodies": [
+            "east1",
+            "east2"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 3,
+          "updates": 3
+        },
+        {
+          "bodies": [
+            "east1",
+            "west2"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 9,
+          "updates": 9
+        },
+        {
+          "bodies": [
+            "east1",
+            "east3"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 6,
+          "updates": 6
+        },
+        {
+          "bodies": [
+            "east1",
+            "west3"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 10,
+          "updates": 10
+        },
+        {
+          "bodies": [
+            "east1",
+            "east4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 7,
+          "updates": 7
+        },
+        {
+          "bodies": [
+            "east1",
+            "west4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 12,
+          "updates": 12
+        },
+        {
+          "bodies": [
+            "east1",
+            "east5"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 10,
+          "updates": 10
+        },
+        {
+          "bodies": [
+            "west1",
+            "east2"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 7,
+          "updates": 7
+        },
+        {
+          "bodies": [
+            "west1",
+            "west2"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 8,
+          "updates": 8
+        },
+        {
+          "bodies": [
+            "west1",
+            "east3"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 15,
+          "updates": 15
+        },
+        {
+          "bodies": [
+            "west1",
+            "west3"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 5,
+          "updates": 5
+        },
+        {
+          "bodies": [
+            "west1",
+            "east4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 10,
+          "updates": 10
+        },
+        {
+          "bodies": [
+            "west1",
+            "west4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 13,
+          "updates": 13
+        },
+        {
+          "bodies": [
+            "west1",
+            "east5"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 10,
+          "updates": 10
+        },
+        {
+          "bodies": [
+            "east2",
+            "west2"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 10,
+          "updates": 10
+        },
+        {
+          "bodies": [
+            "east2",
+            "east3"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 13,
+          "updates": 13
+        },
+        {
+          "bodies": [
+            "east2",
+            "west3"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 14,
+          "updates": 14
+        },
+        {
+          "bodies": [
+            "east2",
+            "east4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 12,
+          "updates": 12
+        },
+        {
+          "bodies": [
+            "east2",
+            "west4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 23,
+          "updates": 23
+        },
+        {
+          "bodies": [
+            "east2",
+            "east5"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 13,
+          "updates": 13
+        },
+        {
+          "bodies": [
+            "west2",
+            "east3"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 14,
+          "updates": 14
+        },
+        {
+          "bodies": [
+            "west2",
+            "west3"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 14,
+          "updates": 14
+        },
+        {
+          "bodies": [
+            "west2",
+            "east4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 10,
+          "updates": 10
+        },
+        {
+          "bodies": [
+            "west2",
+            "west4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 14,
+          "updates": 14
+        },
+        {
+          "bodies": [
+            "west2",
+            "east5"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 12,
+          "updates": 12
+        },
+        {
+          "bodies": [
+            "east3",
+            "west3"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 17,
+          "updates": 17
+        },
+        {
+          "bodies": [
+            "east3",
+            "east4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 10,
+          "updates": 10
+        },
+        {
+          "bodies": [
+            "east3",
+            "west4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 14,
+          "updates": 14
+        },
+        {
+          "bodies": [
+            "east3",
+            "east5"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 14,
+          "updates": 5
+        },
+        {
+          "bodies": [
+            "west3",
+            "east4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 16,
+          "updates": 16
+        },
+        {
+          "bodies": [
+            "west3",
+            "west4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 19,
+          "updates": 19
+        },
+        {
+          "bodies": [
+            "west3",
+            "east5"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 13,
+          "updates": 13
+        },
+        {
+          "bodies": [
+            "east4",
+            "west4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 11,
+          "updates": 11
+        },
+        {
+          "bodies": [
+            "east4",
+            "east5"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 10,
+          "updates": 10
+        },
+        {
+          "bodies": [
+            "west4",
+            "east5"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 18,
+          "updates": 9
+        }
+      ]
+    },
+    {
+      "setting": "UR-NSEW/+1",
+      "profile_size": 41,
+      "min_pair_bound": 0,
+      "exact_minimum_certified": false,
+      "determinant_trials": [
+        {
+          "bodies": [
+            "east1",
+            "west2"
+          ],
+          "seed": 7403480066582202648,
+          "residues": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        }
+      ],
+      "by_pair": [
+        {
+          "bodies": [
+            "east1",
+            "west1"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 2,
+          "updates": 2
+        },
+        {
+          "bodies": [
+            "east1",
+            "east2"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 5,
+          "updates": 4
+        },
+        {
+          "bodies": [
+            "east1",
+            "west2"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 0,
+          "updates": 0
+        },
+        {
+          "bodies": [
+            "east1",
+            "east3"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 7,
+          "updates": 7
+        },
+        {
+          "bodies": [
+            "east1",
+            "west3"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 8,
+          "updates": 8
+        },
+        {
+          "bodies": [
+            "east1",
+            "east4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 9,
+          "updates": 2
+        },
+        {
+          "bodies": [
+            "east1",
+            "west4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 9,
+          "updates": 9
+        },
+        {
+          "bodies": [
+            "east1",
+            "east5"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 7,
+          "updates": 7
+        },
+        {
+          "bodies": [
+            "west1",
+            "east2"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 10,
+          "updates": 3
+        },
+        {
+          "bodies": [
+            "west1",
+            "west2"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 7,
+          "updates": 7
+        },
+        {
+          "bodies": [
+            "west1",
+            "east3"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 12,
+          "updates": 12
+        },
+        {
+          "bodies": [
+            "west1",
+            "west3"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 7,
+          "updates": 7
+        },
+        {
+          "bodies": [
+            "west1",
+            "east4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 11,
+          "updates": 11
+        },
+        {
+          "bodies": [
+            "west1",
+            "west4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 11,
+          "updates": 11
+        },
+        {
+          "bodies": [
+            "west1",
+            "east5"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 10,
+          "updates": 10
+        },
+        {
+          "bodies": [
+            "east2",
+            "west2"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 9,
+          "updates": 9
+        },
+        {
+          "bodies": [
+            "east2",
+            "east3"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 17,
+          "updates": 17
+        },
+        {
+          "bodies": [
+            "east2",
+            "west3"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 11,
+          "updates": 11
+        },
+        {
+          "bodies": [
+            "east2",
+            "east4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 14,
+          "updates": 14
+        },
+        {
+          "bodies": [
+            "east2",
+            "west4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 18,
+          "updates": 18
+        },
+        {
+          "bodies": [
+            "east2",
+            "east5"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 13,
+          "updates": 13
+        },
+        {
+          "bodies": [
+            "west2",
+            "east3"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 15,
+          "updates": 15
+        },
+        {
+          "bodies": [
+            "west2",
+            "west3"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 14,
+          "updates": 14
+        },
+        {
+          "bodies": [
+            "west2",
+            "east4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 10,
+          "updates": 10
+        },
+        {
+          "bodies": [
+            "west2",
+            "west4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 10,
+          "updates": 10
+        },
+        {
+          "bodies": [
+            "west2",
+            "east5"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 12,
+          "updates": 12
+        },
+        {
+          "bodies": [
+            "east3",
+            "west3"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 27,
+          "updates": 27
+        },
+        {
+          "bodies": [
+            "east3",
+            "east4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 12,
+          "updates": 12
+        },
+        {
+          "bodies": [
+            "east3",
+            "west4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 16,
+          "updates": 16
+        },
+        {
+          "bodies": [
+            "east3",
+            "east5"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 20,
+          "updates": 19
+        },
+        {
+          "bodies": [
+            "west3",
+            "east4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 13,
+          "updates": 13
+        },
+        {
+          "bodies": [
+            "west3",
+            "west4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 16,
+          "updates": 16
+        },
+        {
+          "bodies": [
+            "west3",
+            "east5"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 15,
+          "updates": 15
+        },
+        {
+          "bodies": [
+            "east4",
+            "west4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 13,
+          "updates": 13
+        },
+        {
+          "bodies": [
+            "east4",
+            "east5"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 11,
+          "updates": 11
+        },
+        {
+          "bodies": [
+            "west4",
+            "east5"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 16,
+          "updates": 5
+        }
+      ]
+    },
+    {
+      "setting": "UR-NSEW/-1",
+      "profile_size": 41,
+      "min_pair_bound": 2,
+      "exact_minimum_certified": true,
+      "determinant_trials": [
+        {
+          "bodies": [
+            "east1",
+            "west1"
+          ],
+          "seed": 2690464663776450443,
+          "residues": [
+            [
+              91577577,
+              82165737
+            ]
+          ]
+        }
+      ],
+      "by_pair": [
+        {
+          "bodies": [
+            "east1",
+            "west1"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 2,
+          "updates": 2
+        },
+        {
+          "bodies": [
+            "east1",
+            "east2"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 2,
+          "updates": 2
+        },
+        {
+          "bodies": [
+            "east1",
+            "west2"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 6,
+          "updates": 6
+        },
+        {
+          "bodies": [
+            "east1",
+            "east3"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 9,
+          "updates": 9
+        },
+        {
+          "bodies": [
+            "east1",
+            "west3"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 8,
+          "updates": 8
+        },
+        {
+          "bodies": [
+            "east1",
+            "east4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 7,
+          "updates": 7
+        },
+        {
+          "bodies": [
+            "east1",
+            "west4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 8,
+          "updates": 8
+        },
+        {
+          "bodies": [
+            "east1",
+            "east5"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 7,
+          "updates": 7
+        },
+        {
+          "bodies": [
+            "west1",
+            "east2"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 8,
+          "updates": 7
+        },
+        {
+          "bodies": [
+            "west1",
+            "west2"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 6,
+          "updates": 6
+        },
+        {
+          "bodies": [
+            "west1",
+            "east3"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 12,
+          "updates": 12
+        },
+        {
+          "bodies": [
+            "west1",
+            "west3"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 7,
+          "updates": 7
+        },
+        {
+          "bodies": [
+            "west1",
+            "east4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 9,
+          "updates": 9
+        },
+        {
+          "bodies": [
+            "west1",
+            "west4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 10,
+          "updates": 10
+        },
+        {
+          "bodies": [
+            "west1",
+            "east5"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 8,
+          "updates": 8
+        },
+        {
+          "bodies": [
+            "east2",
+            "west2"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 8,
+          "updates": 8
+        },
+        {
+          "bodies": [
+            "east2",
+            "east3"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 14,
+          "updates": 14
+        },
+        {
+          "bodies": [
+            "east2",
+            "west3"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 11,
+          "updates": 11
+        },
+        {
+          "bodies": [
+            "east2",
+            "east4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 13,
+          "updates": 13
+        },
+        {
+          "bodies": [
+            "east2",
+            "west4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 18,
+          "updates": 18
+        },
+        {
+          "bodies": [
+            "east2",
+            "east5"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 12,
+          "updates": 12
+        },
+        {
+          "bodies": [
+            "west2",
+            "east3"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 18,
+          "updates": 18
+        },
+        {
+          "bodies": [
+            "west2",
+            "west3"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 15,
+          "updates": 15
+        },
+        {
+          "bodies": [
+            "west2",
+            "east4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 10,
+          "updates": 10
+        },
+        {
+          "bodies": [
+            "west2",
+            "west4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 11,
+          "updates": 11
+        },
+        {
+          "bodies": [
+            "west2",
+            "east5"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 12,
+          "updates": 12
+        },
+        {
+          "bodies": [
+            "east3",
+            "west3"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 26,
+          "updates": 25
+        },
+        {
+          "bodies": [
+            "east3",
+            "east4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 10,
+          "updates": 10
+        },
+        {
+          "bodies": [
+            "east3",
+            "west4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 15,
+          "updates": 15
+        },
+        {
+          "bodies": [
+            "east3",
+            "east5"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 14,
+          "updates": 4
+        },
+        {
+          "bodies": [
+            "west3",
+            "east4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 12,
+          "updates": 12
+        },
+        {
+          "bodies": [
+            "west3",
+            "west4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 16,
+          "updates": 16
+        },
+        {
+          "bodies": [
+            "west3",
+            "east5"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 13,
+          "updates": 13
+        },
+        {
+          "bodies": [
+            "east4",
+            "west4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 10,
+          "updates": 10
+        },
+        {
+          "bodies": [
+            "east4",
+            "east5"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 10,
+          "updates": 10
+        },
+        {
+          "bodies": [
+            "west4",
+            "east5"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 15,
+          "updates": 4
+        }
+      ]
+    },
+    {
+      "setting": "UR-NSWE/+1",
+      "profile_size": 41,
+      "min_pair_bound": 4,
+      "exact_minimum_certified": true,
+      "determinant_trials": [
+        {
+          "bodies": [
+            "east1",
+            "west1"
+          ],
+          "seed": 7683514022989171576,
+          "residues": [
+            [
+              339255329,
+              551125645
+            ]
+          ]
+        }
+      ],
+      "by_pair": [
+        {
+          "bodies": [
+            "east1",
+            "west1"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 4,
+          "updates": 2
+        },
+        {
+          "bodies": [
+            "east1",
+            "east2"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 4,
+          "updates": 4
+        },
+        {
+          "bodies": [
+            "east1",
+            "west2"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 8,
+          "updates": 8
+        },
+        {
+          "bodies": [
+            "east1",
+            "east3"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 11,
+          "updates": 11
+        },
+        {
+          "bodies": [
+            "east1",
+            "west3"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 9,
+          "updates": 9
+        },
+        {
+          "bodies": [
+            "east1",
+            "east4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 11,
+          "updates": 11
+        },
+        {
+          "bodies": [
+            "east1",
+            "west4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 12,
+          "updates": 12
+        },
+        {
+          "bodies": [
+            "east1",
+            "east5"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 9,
+          "updates": 9
+        },
+        {
+          "bodies": [
+            "west1",
+            "east2"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 13,
+          "updates": 13
+        },
+        {
+          "bodies": [
+            "west1",
+            "west2"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 8,
+          "updates": 8
+        },
+        {
+          "bodies": [
+            "west1",
+            "east3"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 20,
+          "updates": 20
+        },
+        {
+          "bodies": [
+            "west1",
+            "west3"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 9,
+          "updates": 9
+        },
+        {
+          "bodies": [
+            "west1",
+            "east4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 12,
+          "updates": 12
+        },
+        {
+          "bodies": [
+            "west1",
+            "west4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 10,
+          "updates": 10
+        },
+        {
+          "bodies": [
+            "west1",
+            "east5"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 12,
+          "updates": 12
+        },
+        {
+          "bodies": [
+            "east2",
+            "west2"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 11,
+          "updates": 11
+        },
+        {
+          "bodies": [
+            "east2",
+            "east3"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 17,
+          "updates": 17
+        },
+        {
+          "bodies": [
+            "east2",
+            "west3"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 13,
+          "updates": 13
+        },
+        {
+          "bodies": [
+            "east2",
+            "east4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 11,
+          "updates": 11
+        },
+        {
+          "bodies": [
+            "east2",
+            "west4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 19,
+          "updates": 19
+        },
+        {
+          "bodies": [
+            "east2",
+            "east5"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 15,
+          "updates": 15
+        },
+        {
+          "bodies": [
+            "west2",
+            "east3"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 16,
+          "updates": 16
+        },
+        {
+          "bodies": [
+            "west2",
+            "west3"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 14,
+          "updates": 14
+        },
+        {
+          "bodies": [
+            "west2",
+            "east4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 12,
+          "updates": 12
+        },
+        {
+          "bodies": [
+            "west2",
+            "west4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 9,
+          "updates": 9
+        },
+        {
+          "bodies": [
+            "west2",
+            "east5"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 15,
+          "updates": 15
+        },
+        {
+          "bodies": [
+            "east3",
+            "west3"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 31,
+          "updates": 29
+        },
+        {
+          "bodies": [
+            "east3",
+            "east4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 14,
+          "updates": 14
+        },
+        {
+          "bodies": [
+            "east3",
+            "west4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 19,
+          "updates": 19
+        },
+        {
+          "bodies": [
+            "east3",
+            "east5"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 13,
+          "updates": 11
+        },
+        {
+          "bodies": [
+            "west3",
+            "east4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 14,
+          "updates": 14
+        },
+        {
+          "bodies": [
+            "west3",
+            "west4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 16,
+          "updates": 16
+        },
+        {
+          "bodies": [
+            "west3",
+            "east5"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 14,
+          "updates": 14
+        },
+        {
+          "bodies": [
+            "east4",
+            "west4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 11,
+          "updates": 11
+        },
+        {
+          "bodies": [
+            "east4",
+            "east5"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 8,
+          "updates": 3
+        },
+        {
+          "bodies": [
+            "west4",
+            "east5"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 14,
+          "updates": 6
+        }
+      ]
+    },
+    {
+      "setting": "UR-NSWE/-1",
+      "profile_size": 41,
+      "min_pair_bound": 3,
+      "exact_minimum_certified": true,
+      "determinant_trials": [
+        {
+          "bodies": [
+            "east1",
+            "west1"
+          ],
+          "seed": 4799784778609097173,
+          "residues": [
+            [
+              85550564,
+              375682086
+            ]
+          ]
+        }
+      ],
+      "by_pair": [
+        {
+          "bodies": [
+            "east1",
+            "west1"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 3,
+          "updates": 3
+        },
+        {
+          "bodies": [
+            "east1",
+            "east2"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 5,
+          "updates": 5
+        },
+        {
+          "bodies": [
+            "east1",
+            "west2"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 9,
+          "updates": 9
+        },
+        {
+          "bodies": [
+            "east1",
+            "east3"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 10,
+          "updates": 10
+        },
+        {
+          "bodies": [
+            "east1",
+            "west3"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 10,
+          "updates": 10
+        },
+        {
+          "bodies": [
+            "east1",
+            "east4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 10,
+          "updates": 10
+        },
+        {
+          "bodies": [
+            "east1",
+            "west4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 10,
+          "updates": 10
+        },
+        {
+          "bodies": [
+            "east1",
+            "east5"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 10,
+          "updates": 10
+        },
+        {
+          "bodies": [
+            "west1",
+            "east2"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 10,
+          "updates": 10
+        },
+        {
+          "bodies": [
+            "west1",
+            "west2"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 7,
+          "updates": 7
+        },
+        {
+          "bodies": [
+            "west1",
+            "east3"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 14,
+          "updates": 14
+        },
+        {
+          "bodies": [
+            "west1",
+            "west3"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 10,
+          "updates": 10
+        },
+        {
+          "bodies": [
+            "west1",
+            "east4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 12,
+          "updates": 12
+        },
+        {
+          "bodies": [
+            "west1",
+            "west4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 9,
+          "updates": 9
+        },
+        {
+          "bodies": [
+            "west1",
+            "east5"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 12,
+          "updates": 12
+        },
+        {
+          "bodies": [
+            "east2",
+            "west2"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 9,
+          "updates": 9
+        },
+        {
+          "bodies": [
+            "east2",
+            "east3"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 15,
+          "updates": 15
+        },
+        {
+          "bodies": [
+            "east2",
+            "west3"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 13,
+          "updates": 13
+        },
+        {
+          "bodies": [
+            "east2",
+            "east4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 11,
+          "updates": 11
+        },
+        {
+          "bodies": [
+            "east2",
+            "west4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 25,
+          "updates": 25
+        },
+        {
+          "bodies": [
+            "east2",
+            "east5"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 13,
+          "updates": 13
+        },
+        {
+          "bodies": [
+            "west2",
+            "east3"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 16,
+          "updates": 16
+        },
+        {
+          "bodies": [
+            "west2",
+            "west3"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 15,
+          "updates": 15
+        },
+        {
+          "bodies": [
+            "west2",
+            "east4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 11,
+          "updates": 11
+        },
+        {
+          "bodies": [
+            "west2",
+            "west4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 11,
+          "updates": 11
+        },
+        {
+          "bodies": [
+            "west2",
+            "east5"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 13,
+          "updates": 13
+        },
+        {
+          "bodies": [
+            "east3",
+            "west3"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 32,
+          "updates": 30
+        },
+        {
+          "bodies": [
+            "east3",
+            "east4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 10,
+          "updates": 10
+        },
+        {
+          "bodies": [
+            "east3",
+            "west4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 18,
+          "updates": 18
+        },
+        {
+          "bodies": [
+            "east3",
+            "east5"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 24,
+          "updates": 14
+        },
+        {
+          "bodies": [
+            "west3",
+            "east4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 14,
+          "updates": 14
+        },
+        {
+          "bodies": [
+            "west3",
+            "west4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 15,
+          "updates": 15
+        },
+        {
+          "bodies": [
+            "west3",
+            "east5"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 12,
+          "updates": 12
+        },
+        {
+          "bodies": [
+            "east4",
+            "west4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 12,
+          "updates": 12
+        },
+        {
+          "bodies": [
+            "east4",
+            "east5"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 6,
+          "updates": 6
+        },
+        {
+          "bodies": [
+            "west4",
+            "east5"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 13,
+          "updates": 4
+        }
+      ]
+    },
+    {
+      "setting": "UL-NSEW/+1",
+      "profile_size": 51,
+      "min_pair_bound": 0,
+      "exact_minimum_certified": true,
+      "determinant_trials": [
+        {
+          "bodies": [
+            "east1",
+            "west1"
+          ],
+          "seed": 11134529834490020869,
+          "residues": [
+            [
+              656020364,
+              579686371
+            ]
+          ]
+        }
+      ],
+      "by_pair": [
+        {
+          "bodies": [
+            "east1",
+            "west1"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 0,
+          "updates": 0
+        },
+        {
+          "bodies": [
+            "east1",
+            "east2"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 0,
+          "updates": 0
+        },
+        {
+          "bodies": [
+            "east1",
+            "west2"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 7,
+          "updates": 7
+        },
+        {
+          "bodies": [
+            "east1",
+            "east3"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 7,
+          "updates": 7
+        },
+        {
+          "bodies": [
+            "east1",
+            "west3"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 9,
+          "updates": 9
+        },
+        {
+          "bodies": [
+            "east1",
+            "east4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 6,
+          "updates": 2
+        },
+        {
+          "bodies": [
+            "east1",
+            "west4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 8,
+          "updates": 3
+        },
+        {
+          "bodies": [
+            "east1",
+            "east5"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 5,
+          "updates": 2
+        },
+        {
+          "bodies": [
+            "west1",
+            "east2"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 7,
+          "updates": 7
+        },
+        {
+          "bodies": [
+            "west1",
+            "west2"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 1,
+          "updates": 1
+        },
+        {
+          "bodies": [
+            "west1",
+            "east3"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 9,
+          "updates": 9
+        },
+        {
+          "bodies": [
+            "west1",
+            "west3"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 4,
+          "updates": 2
+        },
+        {
+          "bodies": [
+            "west1",
+            "east4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 6,
+          "updates": 6
+        },
+        {
+          "bodies": [
+            "west1",
+            "west4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 7,
+          "updates": 3
+        },
+        {
+          "bodies": [
+            "west1",
+            "east5"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 5,
+          "updates": 2
+        },
+        {
+          "bodies": [
+            "east2",
+            "west2"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 3,
+          "updates": 2
+        },
+        {
+          "bodies": [
+            "east2",
+            "east3"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 9,
+          "updates": 9
+        },
+        {
+          "bodies": [
+            "east2",
+            "west3"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 9,
+          "updates": 9
+        },
+        {
+          "bodies": [
+            "east2",
+            "east4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 5,
+          "updates": 2
+        },
+        {
+          "bodies": [
+            "east2",
+            "west4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 10,
+          "updates": 10
+        },
+        {
+          "bodies": [
+            "east2",
+            "east5"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 5,
+          "updates": 2
+        },
+        {
+          "bodies": [
+            "west2",
+            "east3"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 11,
+          "updates": 11
+        },
+        {
+          "bodies": [
+            "west2",
+            "west3"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 9,
+          "updates": 9
+        },
+        {
+          "bodies": [
+            "west2",
+            "east4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 9,
+          "updates": 9
+        },
+        {
+          "bodies": [
+            "west2",
+            "west4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 10,
+          "updates": 10
+        },
+        {
+          "bodies": [
+            "west2",
+            "east5"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 8,
+          "updates": 8
+        },
+        {
+          "bodies": [
+            "east3",
+            "west3"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 11,
+          "updates": 11
+        },
+        {
+          "bodies": [
+            "east3",
+            "east4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 7,
+          "updates": 7
+        },
+        {
+          "bodies": [
+            "east3",
+            "west4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 9,
+          "updates": 9
+        },
+        {
+          "bodies": [
+            "east3",
+            "east5"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 11,
+          "updates": 4
+        },
+        {
+          "bodies": [
+            "west3",
+            "east4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 9,
+          "updates": 9
+        },
+        {
+          "bodies": [
+            "west3",
+            "west4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 11,
+          "updates": 11
+        },
+        {
+          "bodies": [
+            "west3",
+            "east5"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 9,
+          "updates": 9
+        },
+        {
+          "bodies": [
+            "east4",
+            "west4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 6,
+          "updates": 5
+        },
+        {
+          "bodies": [
+            "east4",
+            "east5"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 5,
+          "updates": 2
+        },
+        {
+          "bodies": [
+            "west4",
+            "east5"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 12,
+          "updates": 10
+        }
+      ]
+    },
+    {
+      "setting": "UL-NSEW/-1",
+      "profile_size": 51,
+      "min_pair_bound": 0,
+      "exact_minimum_certified": true,
+      "determinant_trials": [
+        {
+          "bodies": [
+            "east1",
+            "west1"
+          ],
+          "seed": 10638922295611945529,
+          "residues": [
+            [
+              377960194,
+              310314036
+            ]
+          ]
+        }
+      ],
+      "by_pair": [
+        {
+          "bodies": [
+            "east1",
+            "west1"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 0,
+          "updates": 0
+        },
+        {
+          "bodies": [
+            "east1",
+            "east2"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 0,
+          "updates": 0
+        },
+        {
+          "bodies": [
+            "east1",
+            "west2"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 6,
+          "updates": 6
+        },
+        {
+          "bodies": [
+            "east1",
+            "east3"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 5,
+          "updates": 2
+        },
+        {
+          "bodies": [
+            "east1",
+            "west3"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 8,
+          "updates": 8
+        },
+        {
+          "bodies": [
+            "east1",
+            "east4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 5,
+          "updates": 2
+        },
+        {
+          "bodies": [
+            "east1",
+            "west4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 7,
+          "updates": 2
+        },
+        {
+          "bodies": [
+            "east1",
+            "east5"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 4,
+          "updates": 3
+        },
+        {
+          "bodies": [
+            "west1",
+            "east2"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 5,
+          "updates": 5
+        },
+        {
+          "bodies": [
+            "west1",
+            "west2"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 1,
+          "updates": 1
+        },
+        {
+          "bodies": [
+            "west1",
+            "east3"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 9,
+          "updates": 9
+        },
+        {
+          "bodies": [
+            "west1",
+            "west3"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 3,
+          "updates": 2
+        },
+        {
+          "bodies": [
+            "west1",
+            "east4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 4,
+          "updates": 4
+        },
+        {
+          "bodies": [
+            "west1",
+            "west4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 6,
+          "updates": 2
+        },
+        {
+          "bodies": [
+            "west1",
+            "east5"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 4,
+          "updates": 2
+        },
+        {
+          "bodies": [
+            "east2",
+            "west2"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 2,
+          "updates": 2
+        },
+        {
+          "bodies": [
+            "east2",
+            "east3"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 8,
+          "updates": 4
+        },
+        {
+          "bodies": [
+            "east2",
+            "west3"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 9,
+          "updates": 9
+        },
+        {
+          "bodies": [
+            "east2",
+            "east4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 4,
+          "updates": 2
+        },
+        {
+          "bodies": [
+            "east2",
+            "west4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 8,
+          "updates": 8
+        },
+        {
+          "bodies": [
+            "east2",
+            "east5"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 6,
+          "updates": 2
+        },
+        {
+          "bodies": [
+            "west2",
+            "east3"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 9,
+          "updates": 9
+        },
+        {
+          "bodies": [
+            "west2",
+            "west3"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 8,
+          "updates": 8
+        },
+        {
+          "bodies": [
+            "west2",
+            "east4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 8,
+          "updates": 8
+        },
+        {
+          "bodies": [
+            "west2",
+            "west4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 9,
+          "updates": 9
+        },
+        {
+          "bodies": [
+            "west2",
+            "east5"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 8,
+          "updates": 8
+        },
+        {
+          "bodies": [
+            "east3",
+            "west3"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 16,
+          "updates": 13
+        },
+        {
+          "bodies": [
+            "east3",
+            "east4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 6,
+          "updates": 6
+        },
+        {
+          "bodies": [
+            "east3",
+            "west4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 9,
+          "updates": 9
+        },
+        {
+          "bodies": [
+            "east3",
+            "east5"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 10,
+          "updates": 5
+        },
+        {
+          "bodies": [
+            "west3",
+            "east4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 8,
+          "updates": 3
+        },
+        {
+          "bodies": [
+            "west3",
+            "west4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 10,
+          "updates": 10
+        },
+        {
+          "bodies": [
+            "west3",
+            "east5"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 7,
+          "updates": 7
+        },
+        {
+          "bodies": [
+            "east4",
+            "west4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 5,
+          "updates": 2
+        },
+        {
+          "bodies": [
+            "east4",
+            "east5"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 5,
+          "updates": 2
+        },
+        {
+          "bodies": [
+            "west4",
+            "east5"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 10,
+          "updates": 5
+        }
+      ]
+    },
+    {
+      "setting": "UL-NSWE/+1",
+      "profile_size": 51,
+      "min_pair_bound": 1,
+      "exact_minimum_certified": true,
+      "determinant_trials": [
+        {
+          "bodies": [
+            "east1",
+            "west1"
+          ],
+          "seed": 2713267961284930262,
+          "residues": [
+            [
+              325689583,
+              964915569
+            ]
+          ]
+        }
+      ],
+      "by_pair": [
+        {
+          "bodies": [
+            "east1",
+            "west1"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 1,
+          "updates": 1
+        },
+        {
+          "bodies": [
+            "east1",
+            "east2"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 1,
+          "updates": 1
+        },
+        {
+          "bodies": [
+            "east1",
+            "west2"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 8,
+          "updates": 8
+        },
+        {
+          "bodies": [
+            "east1",
+            "east3"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 6,
+          "updates": 6
+        },
+        {
+          "bodies": [
+            "east1",
+            "west3"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 7,
+          "updates": 7
+        },
+        {
+          "bodies": [
+            "east1",
+            "east4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 5,
+          "updates": 2
+        },
+        {
+          "bodies": [
+            "east1",
+            "west4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 7,
+          "updates": 3
+        },
+        {
+          "bodies": [
+            "east1",
+            "east5"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 6,
+          "updates": 3
+        },
+        {
+          "bodies": [
+            "west1",
+            "east2"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 5,
+          "updates": 5
+        },
+        {
+          "bodies": [
+            "west1",
+            "west2"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 6,
+          "updates": 6
+        },
+        {
+          "bodies": [
+            "west1",
+            "east3"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 10,
+          "updates": 10
+        },
+        {
+          "bodies": [
+            "west1",
+            "west3"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 3,
+          "updates": 2
+        },
+        {
+          "bodies": [
+            "west1",
+            "east4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 6,
+          "updates": 6
+        },
+        {
+          "bodies": [
+            "west1",
+            "west4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 9,
+          "updates": 9
+        },
+        {
+          "bodies": [
+            "west1",
+            "east5"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 7,
+          "updates": 7
+        },
+        {
+          "bodies": [
+            "east2",
+            "west2"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 5,
+          "updates": 5
+        },
+        {
+          "bodies": [
+            "east2",
+            "east3"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 11,
+          "updates": 11
+        },
+        {
+          "bodies": [
+            "east2",
+            "west3"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 11,
+          "updates": 11
+        },
+        {
+          "bodies": [
+            "east2",
+            "east4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 7,
+          "updates": 7
+        },
+        {
+          "bodies": [
+            "east2",
+            "west4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 11,
+          "updates": 11
+        },
+        {
+          "bodies": [
+            "east2",
+            "east5"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 8,
+          "updates": 8
+        },
+        {
+          "bodies": [
+            "west2",
+            "east3"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 9,
+          "updates": 9
+        },
+        {
+          "bodies": [
+            "west2",
+            "west3"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 12,
+          "updates": 12
+        },
+        {
+          "bodies": [
+            "west2",
+            "east4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 8,
+          "updates": 8
+        },
+        {
+          "bodies": [
+            "west2",
+            "west4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 11,
+          "updates": 11
+        },
+        {
+          "bodies": [
+            "west2",
+            "east5"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 9,
+          "updates": 9
+        },
+        {
+          "bodies": [
+            "east3",
+            "west3"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 11,
+          "updates": 11
+        },
+        {
+          "bodies": [
+            "east3",
+            "east4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 7,
+          "updates": 7
+        },
+        {
+          "bodies": [
+            "east3",
+            "west4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 10,
+          "updates": 10
+        },
+        {
+          "bodies": [
+            "east3",
+            "east5"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 11,
+          "updates": 11
+        },
+        {
+          "bodies": [
+            "west3",
+            "east4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 10,
+          "updates": 10
+        },
+        {
+          "bodies": [
+            "west3",
+            "west4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 11,
+          "updates": 11
+        },
+        {
+          "bodies": [
+            "west3",
+            "east5"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 9,
+          "updates": 9
+        },
+        {
+          "bodies": [
+            "east4",
+            "west4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 7,
+          "updates": 2
+        },
+        {
+          "bodies": [
+            "east4",
+            "east5"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 7,
+          "updates": 3
+        },
+        {
+          "bodies": [
+            "west4",
+            "east5"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 14,
+          "updates": 5
+        }
+      ]
+    },
+    {
+      "setting": "UL-NSWE/-1",
+      "profile_size": 51,
+      "min_pair_bound": 0,
+      "exact_minimum_certified": true,
+      "determinant_trials": [
+        {
+          "bodies": [
+            "east1",
+            "west1"
+          ],
+          "seed": 9564713641576771560,
+          "residues": [
+            [
+              434739393,
+              999832088
+            ]
+          ]
+        }
+      ],
+      "by_pair": [
+        {
+          "bodies": [
+            "east1",
+            "west1"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 0,
+          "updates": 0
+        },
+        {
+          "bodies": [
+            "east1",
+            "east2"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 1,
+          "updates": 1
+        },
+        {
+          "bodies": [
+            "east1",
+            "west2"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 6,
+          "updates": 2
+        },
+        {
+          "bodies": [
+            "east1",
+            "east3"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 6,
+          "updates": 3
+        },
+        {
+          "bodies": [
+            "east1",
+            "west3"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 8,
+          "updates": 8
+        },
+        {
+          "bodies": [
+            "east1",
+            "east4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 5,
+          "updates": 2
+        },
+        {
+          "bodies": [
+            "east1",
+            "west4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 6,
+          "updates": 2
+        },
+        {
+          "bodies": [
+            "east1",
+            "east5"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 5,
+          "updates": 2
+        },
+        {
+          "bodies": [
+            "west1",
+            "east2"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 4,
+          "updates": 4
+        },
+        {
+          "bodies": [
+            "west1",
+            "west2"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 4,
+          "updates": 4
+        },
+        {
+          "bodies": [
+            "west1",
+            "east3"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 9,
+          "updates": 9
+        },
+        {
+          "bodies": [
+            "west1",
+            "west3"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 3,
+          "updates": 2
+        },
+        {
+          "bodies": [
+            "west1",
+            "east4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 5,
+          "updates": 5
+        },
+        {
+          "bodies": [
+            "west1",
+            "west4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 8,
+          "updates": 8
+        },
+        {
+          "bodies": [
+            "west1",
+            "east5"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 7,
+          "updates": 7
+        },
+        {
+          "bodies": [
+            "east2",
+            "west2"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 4,
+          "updates": 4
+        },
+        {
+          "bodies": [
+            "east2",
+            "east3"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 10,
+          "updates": 10
+        },
+        {
+          "bodies": [
+            "east2",
+            "west3"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 9,
+          "updates": 9
+        },
+        {
+          "bodies": [
+            "east2",
+            "east4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 6,
+          "updates": 6
+        },
+        {
+          "bodies": [
+            "east2",
+            "west4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 8,
+          "updates": 8
+        },
+        {
+          "bodies": [
+            "east2",
+            "east5"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 7,
+          "updates": 7
+        },
+        {
+          "bodies": [
+            "west2",
+            "east3"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 8,
+          "updates": 8
+        },
+        {
+          "bodies": [
+            "west2",
+            "west3"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 10,
+          "updates": 10
+        },
+        {
+          "bodies": [
+            "west2",
+            "east4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 8,
+          "updates": 8
+        },
+        {
+          "bodies": [
+            "west2",
+            "west4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 10,
+          "updates": 10
+        },
+        {
+          "bodies": [
+            "west2",
+            "east5"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 8,
+          "updates": 8
+        },
+        {
+          "bodies": [
+            "east3",
+            "west3"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 15,
+          "updates": 15
+        },
+        {
+          "bodies": [
+            "east3",
+            "east4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 7,
+          "updates": 7
+        },
+        {
+          "bodies": [
+            "east3",
+            "west4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 7,
+          "updates": 7
+        },
+        {
+          "bodies": [
+            "east3",
+            "east5"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 11,
+          "updates": 4
+        },
+        {
+          "bodies": [
+            "west3",
+            "east4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 10,
+          "updates": 10
+        },
+        {
+          "bodies": [
+            "west3",
+            "west4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 10,
+          "updates": 10
+        },
+        {
+          "bodies": [
+            "west3",
+            "east5"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 9,
+          "updates": 9
+        },
+        {
+          "bodies": [
+            "east4",
+            "west4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 7,
+          "updates": 2
+        },
+        {
+          "bodies": [
+            "east4",
+            "east5"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 6,
+          "updates": 2
+        },
+        {
+          "bodies": [
+            "west4",
+            "east5"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 12,
+          "updates": 5
+        }
+      ]
+    },
+    {
+      "setting": "UR-NSEW/+1",
+      "profile_size": 51,
+      "min_pair_bound": 0,
+      "exact_minimum_certified": true,
+      "determinant_trials": [
+        {
+          "bodies": [
+            "east1",
+            "west1"
+          ],
+          "seed": 6011089711678744850,
+          "residues": [
+            [
+              175103218,
+              251891478
+            ]
+          ]
+        }
+      ],
+      "by_pair": [
+        {
+          "bodies": [
+            "east1",
+            "west1"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 0,
+          "updates": 0
+        },
+        {
+          "bodies": [
+            "east1",
+            "east2"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 1,
+          "updates": 1
+        },
+        {
+          "bodies": [
+            "east1",
+            "west2"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 0,
+          "updates": 0
+        },
+        {
+          "bodies": [
+            "east1",
+            "east3"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 4,
+          "updates": 2
+        },
+        {
+          "bodies": [
+            "east1",
+            "west3"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 3,
+          "updates": 3
+        },
+        {
+          "bodies": [
+            "east1",
+            "east4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 5,
+          "updates": 3
+        },
+        {
+          "bodies": [
+            "east1",
+            "west4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 4,
+          "updates": 2
+        },
+        {
+          "bodies": [
+            "east1",
+            "east5"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 4,
+          "updates": 2
+        },
+        {
+          "bodies": [
+            "west1",
+            "east2"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 5,
+          "updates": 2
+        },
+        {
+          "bodies": [
+            "west1",
+            "west2"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 2,
+          "updates": 2
+        },
+        {
+          "bodies": [
+            "west1",
+            "east3"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 7,
+          "updates": 7
+        },
+        {
+          "bodies": [
+            "west1",
+            "west3"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 4,
+          "updates": 3
+        },
+        {
+          "bodies": [
+            "west1",
+            "east4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 6,
+          "updates": 6
+        },
+        {
+          "bodies": [
+            "west1",
+            "west4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 7,
+          "updates": 7
+        },
+        {
+          "bodies": [
+            "west1",
+            "east5"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 6,
+          "updates": 2
+        },
+        {
+          "bodies": [
+            "east2",
+            "west2"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 4,
+          "updates": 4
+        },
+        {
+          "bodies": [
+            "east2",
+            "east3"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 12,
+          "updates": 12
+        },
+        {
+          "bodies": [
+            "east2",
+            "west3"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 7,
+          "updates": 7
+        },
+        {
+          "bodies": [
+            "east2",
+            "east4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 8,
+          "updates": 8
+        },
+        {
+          "bodies": [
+            "east2",
+            "west4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 13,
+          "updates": 13
+        },
+        {
+          "bodies": [
+            "east2",
+            "east5"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 9,
+          "updates": 3
+        },
+        {
+          "bodies": [
+            "west2",
+            "east3"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 7,
+          "updates": 7
+        },
+        {
+          "bodies": [
+            "west2",
+            "west3"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 10,
+          "updates": 10
+        },
+        {
+          "bodies": [
+            "west2",
+            "east4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 7,
+          "updates": 7
+        },
+        {
+          "bodies": [
+            "west2",
+            "west4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 7,
+          "updates": 3
+        },
+        {
+          "bodies": [
+            "west2",
+            "east5"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 8,
+          "updates": 2
+        },
+        {
+          "bodies": [
+            "east3",
+            "west3"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 12,
+          "updates": 12
+        },
+        {
+          "bodies": [
+            "east3",
+            "east4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 7,
+          "updates": 7
+        },
+        {
+          "bodies": [
+            "east3",
+            "west4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 10,
+          "updates": 10
+        },
+        {
+          "bodies": [
+            "east3",
+            "east5"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 9,
+          "updates": 9
+        },
+        {
+          "bodies": [
+            "west3",
+            "east4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 8,
+          "updates": 8
+        },
+        {
+          "bodies": [
+            "west3",
+            "west4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 11,
+          "updates": 11
+        },
+        {
+          "bodies": [
+            "west3",
+            "east5"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 7,
+          "updates": 7
+        },
+        {
+          "bodies": [
+            "east4",
+            "west4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 9,
+          "updates": 2
+        },
+        {
+          "bodies": [
+            "east4",
+            "east5"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 7,
+          "updates": 3
+        },
+        {
+          "bodies": [
+            "west4",
+            "east5"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 12,
+          "updates": 3
+        }
+      ]
+    },
+    {
+      "setting": "UR-NSEW/-1",
+      "profile_size": 51,
+      "min_pair_bound": 0,
+      "exact_minimum_certified": true,
+      "determinant_trials": [
+        {
+          "bodies": [
+            "east1",
+            "west1"
+          ],
+          "seed": 15584445294616552879,
+          "residues": [
+            [
+              168097916,
+              226810796
+            ]
+          ]
+        }
+      ],
+      "by_pair": [
+        {
+          "bodies": [
+            "east1",
+            "west1"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 0,
+          "updates": 0
+        },
+        {
+          "bodies": [
+            "east1",
+            "east2"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 0,
+          "updates": 0
+        },
+        {
+          "bodies": [
+            "east1",
+            "west2"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 0,
+          "updates": 0
+        },
+        {
+          "bodies": [
+            "east1",
+            "east3"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 4,
+          "updates": 3
+        },
+        {
+          "bodies": [
+            "east1",
+            "west3"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 0,
+          "updates": 0
+        },
+        {
+          "bodies": [
+            "east1",
+            "east4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 3,
+          "updates": 2
+        },
+        {
+          "bodies": [
+            "east1",
+            "west4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 4,
+          "updates": 3
+        },
+        {
+          "bodies": [
+            "east1",
+            "east5"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 4,
+          "updates": 2
+        },
+        {
+          "bodies": [
+            "west1",
+            "east2"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 3,
+          "updates": 2
+        },
+        {
+          "bodies": [
+            "west1",
+            "west2"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 0,
+          "updates": 0
+        },
+        {
+          "bodies": [
+            "west1",
+            "east3"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 7,
+          "updates": 4
+        },
+        {
+          "bodies": [
+            "west1",
+            "west3"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 3,
+          "updates": 2
+        },
+        {
+          "bodies": [
+            "west1",
+            "east4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 4,
+          "updates": 4
+        },
+        {
+          "bodies": [
+            "west1",
+            "west4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 5,
+          "updates": 2
+        },
+        {
+          "bodies": [
+            "west1",
+            "east5"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 4,
+          "updates": 2
+        },
+        {
+          "bodies": [
+            "east2",
+            "west2"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 2,
+          "updates": 2
+        },
+        {
+          "bodies": [
+            "east2",
+            "east3"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 9,
+          "updates": 9
+        },
+        {
+          "bodies": [
+            "east2",
+            "west3"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 6,
+          "updates": 5
+        },
+        {
+          "bodies": [
+            "east2",
+            "east4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 6,
+          "updates": 6
+        },
+        {
+          "bodies": [
+            "east2",
+            "west4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 10,
+          "updates": 10
+        },
+        {
+          "bodies": [
+            "east2",
+            "east5"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 7,
+          "updates": 2
+        },
+        {
+          "bodies": [
+            "west2",
+            "east3"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 7,
+          "updates": 7
+        },
+        {
+          "bodies": [
+            "west2",
+            "west3"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 9,
+          "updates": 9
+        },
+        {
+          "bodies": [
+            "west2",
+            "east4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 6,
+          "updates": 6
+        },
+        {
+          "bodies": [
+            "west2",
+            "west4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 7,
+          "updates": 4
+        },
+        {
+          "bodies": [
+            "west2",
+            "east5"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 7,
+          "updates": 3
+        },
+        {
+          "bodies": [
+            "east3",
+            "west3"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 9,
+          "updates": 9
+        },
+        {
+          "bodies": [
+            "east3",
+            "east4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 7,
+          "updates": 7
+        },
+        {
+          "bodies": [
+            "east3",
+            "west4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 9,
+          "updates": 9
+        },
+        {
+          "bodies": [
+            "east3",
+            "east5"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 9,
+          "updates": 4
+        },
+        {
+          "bodies": [
+            "west3",
+            "east4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 7,
+          "updates": 7
+        },
+        {
+          "bodies": [
+            "west3",
+            "west4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 10,
+          "updates": 10
+        },
+        {
+          "bodies": [
+            "west3",
+            "east5"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 6,
+          "updates": 6
+        },
+        {
+          "bodies": [
+            "east4",
+            "west4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 8,
+          "updates": 3
+        },
+        {
+          "bodies": [
+            "east4",
+            "east5"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 6,
+          "updates": 2
+        },
+        {
+          "bodies": [
+            "west4",
+            "east5"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 12,
+          "updates": 4
+        }
+      ]
+    },
+    {
+      "setting": "UR-NSWE/+1",
+      "profile_size": 51,
+      "min_pair_bound": 0,
+      "exact_minimum_certified": true,
+      "determinant_trials": [
+        {
+          "bodies": [
+            "east1",
+            "west1"
+          ],
+          "seed": 454181124618536214,
+          "residues": [
+            [
+              226169521,
+              213549798
+            ]
+          ]
+        }
+      ],
+      "by_pair": [
+        {
+          "bodies": [
+            "east1",
+            "west1"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 0,
+          "updates": 0
+        },
+        {
+          "bodies": [
+            "east1",
+            "east2"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 1,
+          "updates": 1
+        },
+        {
+          "bodies": [
+            "east1",
+            "west2"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 5,
+          "updates": 2
+        },
+        {
+          "bodies": [
+            "east1",
+            "east3"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 5,
+          "updates": 5
+        },
+        {
+          "bodies": [
+            "east1",
+            "west3"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 5,
+          "updates": 5
+        },
+        {
+          "bodies": [
+            "east1",
+            "east4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 7,
+          "updates": 2
+        },
+        {
+          "bodies": [
+            "east1",
+            "west4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 7,
+          "updates": 7
+        },
+        {
+          "bodies": [
+            "east1",
+            "east5"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 5,
+          "updates": 2
+        },
+        {
+          "bodies": [
+            "west1",
+            "east2"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 5,
+          "updates": 5
+        },
+        {
+          "bodies": [
+            "west1",
+            "west2"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 3,
+          "updates": 3
+        },
+        {
+          "bodies": [
+            "west1",
+            "east3"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 9,
+          "updates": 9
+        },
+        {
+          "bodies": [
+            "west1",
+            "west3"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 4,
+          "updates": 3
+        },
+        {
+          "bodies": [
+            "west1",
+            "east4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 5,
+          "updates": 5
+        },
+        {
+          "bodies": [
+            "west1",
+            "west4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 6,
+          "updates": 2
+        },
+        {
+          "bodies": [
+            "west1",
+            "east5"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 6,
+          "updates": 2
+        },
+        {
+          "bodies": [
+            "east2",
+            "west2"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 5,
+          "updates": 5
+        },
+        {
+          "bodies": [
+            "east2",
+            "east3"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 11,
+          "updates": 11
+        },
+        {
+          "bodies": [
+            "east2",
+            "west3"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 7,
+          "updates": 7
+        },
+        {
+          "bodies": [
+            "east2",
+            "east4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 8,
+          "updates": 8
+        },
+        {
+          "bodies": [
+            "east2",
+            "west4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 11,
+          "updates": 11
+        },
+        {
+          "bodies": [
+            "east2",
+            "east5"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 9,
+          "updates": 2
+        },
+        {
+          "bodies": [
+            "west2",
+            "east3"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 9,
+          "updates": 9
+        },
+        {
+          "bodies": [
+            "west2",
+            "west3"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 10,
+          "updates": 4
+        },
+        {
+          "bodies": [
+            "west2",
+            "east4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 8,
+          "updates": 8
+        },
+        {
+          "bodies": [
+            "west2",
+            "west4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 5,
+          "updates": 2
+        },
+        {
+          "bodies": [
+            "west2",
+            "east5"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 10,
+          "updates": 2
+        },
+        {
+          "bodies": [
+            "east3",
+            "west3"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 13,
+          "updates": 13
+        },
+        {
+          "bodies": [
+            "east3",
+            "east4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 8,
+          "updates": 8
+        },
+        {
+          "bodies": [
+            "east3",
+            "west4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 10,
+          "updates": 10
+        },
+        {
+          "bodies": [
+            "east3",
+            "east5"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 9,
+          "updates": 9
+        },
+        {
+          "bodies": [
+            "west3",
+            "east4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 8,
+          "updates": 8
+        },
+        {
+          "bodies": [
+            "west3",
+            "west4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 12,
+          "updates": 12
+        },
+        {
+          "bodies": [
+            "west3",
+            "east5"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 8,
+          "updates": 8
+        },
+        {
+          "bodies": [
+            "east4",
+            "west4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 8,
+          "updates": 2
+        },
+        {
+          "bodies": [
+            "east4",
+            "east5"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 5,
+          "updates": 4
+        },
+        {
+          "bodies": [
+            "west4",
+            "east5"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 11,
+          "updates": 4
+        }
+      ]
+    },
+    {
+      "setting": "UR-NSWE/-1",
+      "profile_size": 51,
+      "min_pair_bound": 0,
+      "exact_minimum_certified": true,
+      "determinant_trials": [
+        {
+          "bodies": [
+            "east1",
+            "west1"
+          ],
+          "seed": 8864250359359093375,
+          "residues": [
+            [
+              506146774,
+              14431568
+            ]
+          ]
+        }
+      ],
+      "by_pair": [
+        {
+          "bodies": [
+            "east1",
+            "west1"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 0,
+          "updates": 0
+        },
+        {
+          "bodies": [
+            "east1",
+            "east2"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 1,
+          "updates": 1
+        },
+        {
+          "bodies": [
+            "east1",
+            "west2"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 5,
+          "updates": 2
+        },
+        {
+          "bodies": [
+            "east1",
+            "east3"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 4,
+          "updates": 2
+        },
+        {
+          "bodies": [
+            "east1",
+            "west3"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 0,
+          "updates": 0
+        },
+        {
+          "bodies": [
+            "east1",
+            "east4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 6,
+          "updates": 2
+        },
+        {
+          "bodies": [
+            "east1",
+            "west4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 6,
+          "updates": 6
+        },
+        {
+          "bodies": [
+            "east1",
+            "east5"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 4,
+          "updates": 3
+        },
+        {
+          "bodies": [
+            "west1",
+            "east2"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 4,
+          "updates": 4
+        },
+        {
+          "bodies": [
+            "west1",
+            "west2"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 3,
+          "updates": 2
+        },
+        {
+          "bodies": [
+            "west1",
+            "east3"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 8,
+          "updates": 8
+        },
+        {
+          "bodies": [
+            "west1",
+            "west3"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 3,
+          "updates": 3
+        },
+        {
+          "bodies": [
+            "west1",
+            "east4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 5,
+          "updates": 5
+        },
+        {
+          "bodies": [
+            "west1",
+            "west4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 6,
+          "updates": 2
+        },
+        {
+          "bodies": [
+            "west1",
+            "east5"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 5,
+          "updates": 3
+        },
+        {
+          "bodies": [
+            "east2",
+            "west2"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 4,
+          "updates": 4
+        },
+        {
+          "bodies": [
+            "east2",
+            "east3"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 9,
+          "updates": 9
+        },
+        {
+          "bodies": [
+            "east2",
+            "west3"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 6,
+          "updates": 6
+        },
+        {
+          "bodies": [
+            "east2",
+            "east4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 7,
+          "updates": 7
+        },
+        {
+          "bodies": [
+            "east2",
+            "west4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 9,
+          "updates": 9
+        },
+        {
+          "bodies": [
+            "east2",
+            "east5"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 7,
+          "updates": 3
+        },
+        {
+          "bodies": [
+            "west2",
+            "east3"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 6,
+          "updates": 6
+        },
+        {
+          "bodies": [
+            "west2",
+            "west3"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 8,
+          "updates": 5
+        },
+        {
+          "bodies": [
+            "west2",
+            "east4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 7,
+          "updates": 7
+        },
+        {
+          "bodies": [
+            "west2",
+            "west4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 5,
+          "updates": 4
+        },
+        {
+          "bodies": [
+            "west2",
+            "east5"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 9,
+          "updates": 4
+        },
+        {
+          "bodies": [
+            "east3",
+            "west3"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 13,
+          "updates": 13
+        },
+        {
+          "bodies": [
+            "east3",
+            "east4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 7,
+          "updates": 7
+        },
+        {
+          "bodies": [
+            "east3",
+            "west4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 10,
+          "updates": 10
+        },
+        {
+          "bodies": [
+            "east3",
+            "east5"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 8,
+          "updates": 7
+        },
+        {
+          "bodies": [
+            "west3",
+            "east4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 7,
+          "updates": 7
+        },
+        {
+          "bodies": [
+            "west3",
+            "west4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 10,
+          "updates": 10
+        },
+        {
+          "bodies": [
+            "west3",
+            "east5"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 8,
+          "updates": 8
+        },
+        {
+          "bodies": [
+            "east4",
+            "west4"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 7,
+          "updates": 3
+        },
+        {
+          "bodies": [
+            "east4",
+            "east5"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 4,
+          "updates": 3
+        },
+        {
+          "bodies": [
+            "west4",
+            "east5"
+          ],
+          "initial_bound": 0,
+          "lower_bound": 10,
+          "updates": 4
+        }
+      ]
+    }
+  ],
+  "bulk": {
+    "path": "generated/work_W282/scratch/profile_duals.json",
+    "bytes": 1489468,
+    "sha256": "cdd2f90c33214db97f5146b6d209032df6ab5eb4e444128d3cf4db9028897a51"
+  }
+}
