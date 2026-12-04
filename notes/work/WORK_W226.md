@@ -1,0 +1,109 @@
+# W226 — Test the Old Uighur letter-name omission at Eye forks (Codex worker, GPT-6.2 Sol, 2026-12-04 02:23:26–02:45:08 UTC)
+
+## Result
+
+Cells 8, 19 and 23 have no first mismatches in the standard Eye body framing. They are the right numeric coordinates if the common glyph 66 is also removed.
+At the published forks, none of 54 trials matched the ASANGU greeting or a single glyph in the required shifted resumption. BITIG and OTUG are new negatives. The SOZ replay agrees with W006.
+The inventory and opening tree make every two-pair witness impossible when the first two cells are fixed. Pooled-inventory shuffles remove that obstruction, and three verified paths reach planted witnesses under those looser constraints.
+Delaying resumption by up to 12 cells gives no six-cell shifted rejoin. All six exact same-clock windows are in the previously documented E1/W1 run.
+This closes the stated literal template screen. An insertion whose glyphs change under a position-dependent or stateful encoder remains open.
+
+## Test as fixed before running
+
+Fixed 2026-12-04T02:25:52Z, before opening either canonical Eye table. Inputs are the W226 queue entry, AGENTS.md, the current research brief, the data conventions, F2266-74/75 and I2266-23, their checker, the published Eye facts and divergence profiles, and `data/derived/{messages.json,trigrams.csv}`. The [Moriyasu source record](../gather/GATHER_2266.md) gives terms for letters, including attested *äsängü bitig*. The [checker](../check/CHECK_2266.md) qualifies the directional use of *söz* and salutation claims. The three juxtaposed forms here are compatibility hypotheses. The scholarship establishes neither a mandatory neighboring token nor a link to the game.
+
+Drop raw index 0 and keep the natural nine-message order. Test each unordered pair whose first unequal cell is exactly 8, 19 or 23 and whose preceding six cells are shared. Use both long/short directions, with each of three terms, whenever all cells exist. Unicode uppercase and NFKD ASCII folding of ÄSÄNGÜ, BITIG, SÖZ and ÖTÜG gives ASANGU, BITIG, SOZ and OTUG. Require ASANGU at `[d-6,d)`; the other 83-label cells outside the literal greeting, inserted term and equal continuation remain unnamed. For a width-`k` term, compare long `[d+k,d+k+6)` against short `[d,d+6)` for six literal equalities. Require the exact full gap `[d,d+k)` to satisfy the greeting-and-term equality pattern under one injective chart. No key is fitted or output on the Eyes. The forward and reverse chart requirements can be tested using equality and inequality of observed symbols alone.
+
+Hold out every term position whose letter is already in the greeting or occurs earlier in the term. The training bindings are the greeting and first occurrences of letters new to the term. Test the held-out glyphs at their predetermined coordinates. Count a prediction once per (term, offset, letter), even across repeated uses of that term. New letters only impose consistency and injectivity. A joint witness uses two body-disjoint supporting pairs, one common chart and at least two distinct held-out predictions between them. The whole-menu statistic is the maximum prediction count over chart-compatible body-disjoint witness pairs, or zero when no two exist. Report per-term theoretical prediction counts and any lack of two feasible predictions explicitly.
+
+Use 24 synthetic positive packets and 24 matched substitution packets with the nine public lengths and published named opening-tree topology, placing the three relevant nodes at the queue coordinates. Balance the three combinations of target depths with eight cases each. Each positive has two disjoint declared pairs sharing one randomized injective chart. In the matched control keep the term and greeting, substitute the term over the first `k` continuation cells, require a six-cell same-clock rejoin at `d+k` and force the first shifted comparison to fail. Fix the positive and negative masks together and choose the first feasible orientation from a seeded order. Verify all declared synthetic windows by encoding with the supplied chart. Require 24/24 intended positives, 0/24 substitution packets with a joint hit and complete agreement with an independent decision route.
+
+For the 399 whole-menu shuffles reuse the [W194 reversible tree walk](../../scripts/work/W194/tree_control.py) with 4,096 steps, conditioning on the first two body glyphs, all 36 exact fork depths, each panel's full label histogram, lengths and absence of adjacent doubles. Do one walk from the Eyes to a common ancestor, then take 399 independently seeded walks of the same length from that ancestor (`W226|tree|ancestor`, `W226|tree|1` through `399`). Validate the invariants and tabulate scored-cell mobility. Use the inclusive upper tail with denominator 400 on the whole-menu statistic. SIGNAL requires both a joint witness and adjusted tail ≤ .05 with passing controls. The adjustment is Bonferroni across the two predeclared coordinate arms. A complete runnable arm with no exact local witnesses is negative in scope. An empty coordinate arm has a framing failure and no inferential weight. An isolated exact witness, failed controls or incomplete menu is UNCLEAR for that arm. Chart/term compatibility alone cannot establish language, readability or a decoder.
+
+The targeted `notes/IDEAS.md` and `data/research-map.json` searches found the broader [related-text work](../RELATED_TEXT_MODELS_20261025.md) and post-fork same-clock work ([Eye fact 43](../EYE_FACTS.md)). [W194](WORK_W194.md) tested a same-clock two-slot crossing. [W006](WORK_W006.md) already rejected literal gaps of widths 1–3 with four-cell flanks at the published forks, so its zero entails a negative for corrected SOZ with six-cell flanks. The width-four OTUG and width-five BITIG arms, explicit spelling constraints and shared-chart body-disjoint recurrence are W226's new tests. Replay SOZ as a check of the nested scope.
+
+### Follow-up 1 — Published fork convention
+
+Fixed 2026-12-04T02:25:52Z. The [published divergence profiles](../DIVERGENCE_PROFILES_AND_TEXT_HUNT_20261023.md) and [W006](WORK_W006.md) already put the first mismatches at zero-based body cells 9, 20 and 24. Repeat the entire fixed screen there, using the same Eye shuffle packets and paired synthetic seed slots shifted to those three fork depths. Report both coordinate arms, the complete forward/reverse count, and a per-term funnel for literal right flanks, greeting shape, held-out recurrence, and remaining chart consistency. This is the substantive documented-fork test if the queue coordinates have no eligible pairs.
+
+## What was run
+
+Each Python command used Python 3.9.6 with `python3 -B` and the script path below. The standalone CSV audit used Node v24.22.2 with `node`. The two Eye inputs and the fixed primary note section are SHA-256 pinned in the primary receipt. No new public text was downloaded.
+
+| Script | UTC start on 2026-12-04 | Runtime | Scope |
+|---|---:|---:|---|
+| [run.py](../../scripts/work/W226/run.py) `--plants-only` | 02:29:04 | 2.324 s | Qualified both 24-packet insertion and substitution suites before Eye input |
+| [run.py](../../scripts/work/W226/run.py) | 02:29:16 | 23.565 s | Two coordinate arms, 399 shuffles and 96 synthetic packet evaluations |
+| [delayed.py](../../scripts/work/W226/delayed.py) | 02:33:04 | 30.126 s | 702 shifted windows, 135 same-clock windows, 72 plants and 798 control sheets |
+| [inventory.py](../../scripts/work/W226/inventory.py) | 02:34:57 | 7.175 s | 54 local and 672 joint geometries, two equality-closure routes and 512 tiny matching checks |
+| [repeat_count.py](../../scripts/work/W226/repeat_count.py) | 02:38:18 | 0.172 s | Direct repeat profile for all 21 body-disjoint placements before term choices |
+| [pooled.py](../../scripts/work/W226/pooled.py) | 02:39:23 | 27.174 s | 399 pooled-inventory shuffles with the unchanged 54-layout menu |
+| [pooled_support.py](../../scripts/work/W226/pooled_support.py) | 02:40:37 | 0.311 s | Three reachable positives with full forward and reverse move replay |
+| [verify.mjs](../../scripts/work/W226/verify.mjs) | 02:42:52 | 0.092 s | Standalone canonical CSV replay of 1,036 raw cells, all score windows and 268 direction-specific path moves |
+
+### Follow-up 2 — Delayed rejoin versus same-clock substitution
+
+Fixed 2026-12-04T02:31:37Z, after the initial rejoin count was zero and before opening the additional windows. At each published fork and each width 3, 4 or 5 test lags `q=0..12`. Compare the six cells starting at `d+k+q` on the long side with those at `d+q` on the short side. The substitution comparison uses `d+k+q` on both sides. Score the maximum number of literal equalities in a six-cell window and count exact six-cell hits, deduplicating same-clock repeats. A six-cell shifted hit after delay is only evidence for a nearby bare flank. The earlier failed ASANGU pattern still applies. No width outside the named terms is added. Reproduce the matches with a direct coordinate-list replay independent of the window counter. Use 36 exact shifted and 36 exact substitution controls spanning all three forks, all three widths, both orientations and delays 1 and 12. Each control must pass its designated six-cell comparison and fail the counterpart at that same layout.
+
+Replay the 399 tree draws from the main study and add 399 independent exact-prefix shuffles (`W226|fixed-prefix|1` through `399`). The second null keeps each body's observed prefix through its last first mismatch inclusive. Shuffle each remaining suffix uniformly over its inventory, rejecting adjacent doubles including at the join, with 4,096 attempts per body. This keeps more observed structure than the tree walk. Evaluate full-menu inclusive upper tails for the maximum equality count, correcting across shifted and same-clock arms within each null. A bare-flank result is descriptive for W226, even if it is unusual, because the named greeting and replicated chart are prerequisites.
+
+### Follow-up 3 — Feasibility in the matched-inventory fiber
+
+Fixed 2026-12-04T02:31:37Z, before testing capacities. Enumerate every published-fork orientation and term, and every body-disjoint two-witness assignment with at least two held-out predictions. Test whether the required equality classes and inequalities can coexist with the known opening tree and no doubles, independent of the actual scored labels. Then condition on the primary null's first two glyphs and per-body inventories. For each mandated letter, count how many instances its equality class forces in each body. Remove its impossible glyphs by required counts or by conflict with a fixed adjacent or sibling glyph. Enforce all-different matching across the letter classes. A failed Hall condition proves this assignment infeasible. A matching alone does not guarantee completion. Replay both the equality closure and the matching decision independently, including direct Hall-subset checks.
+
+For any remaining layouts, seek a verified example by placing a sampled feasible chart into a synthetic prefix and filling other prefix classes under the remaining capacities and all inequalities, then filling suffixes from their remaining inventories. Use up to 100 seeded prefix/coloring attempts and at most 4,096 suffix permutations per row/attempt. Try layouts in natural menu order until there is one witness per unordered fork-depth pair, or five chart-feasible layouts have been attempted for that depth pair, whichever comes first. This constructs stand-ins from public geometry and histograms only. No assignment is fitted to any observed template cells. A full replay proves fiber-level support. A capped search or reachable-component question remains UNKNOWN. The result is a sensitivity check on the primary null, with no change to the Eye lead rule.
+
+### Follow-up 4 — Repeat-count certificate and pooled-inventory control
+
+Fixed 2026-12-04T02:37:05Z after every two-pair layout failed the per-body inventory check on A. Drop the term, shifted rejoin, all other letters and the fixed first two glyphs from the capacity argument. For every disjoint pair of placements, count distinct inherited A coordinates in each body using each fork's full parent membership. Recompute the same requirements by tracing all pairwise prefix paths. Scan the 83 labels for the number meeting every count and report the minimum sum of deficient counts as a lower bound on glyph replacements. An empty set proves the obstruction already follows from the greeting and body inventories, regardless of terms or later glyphs.
+
+Relax the null to preserve the **pooled** 83-label inventory while keeping the first two cells, all exact fork depths, lengths and no doubles. Use the same parallel-chain design, 4,096 moves and 399 draws with seeds `W226|pool|ancestor` and `W226|pool|1` through `399`. Tail moves exchange two uniformly selected tail cells anywhere in the sheet. Prefix moves recolor a single child group by swapping with a uniformly sampled set of equally many donor cells from the pooled tail. Reject sibling collisions and adjacent doubles, including across simultaneous exchanges. Accept a feasible prefix proposal with probability equal to the smaller of one and the ratio of forward to reverse donor-set counts. Audit detailed balance and fiber membership on enumerated tiny sheets. Score the unchanged published-fork menu, replay every grade independently and report the inclusive tail and mobility. This comparison checks the effect of releasing the specific inventory constraint. It does not modify the primary tail or lead rule.
+
+To establish positive support in the observed sheet's reachable pooled fiber, seek paths using only its legal move types. Try the first five published-menu layouts per unordered fork-depth pair, at most 30 seeded attempts per layout. Within each, color only the required literal and resumed-flank classes, using eligible swaps with tail donors beyond body cell 34. Preserve the seed order, record the first success per depth pair and replay its moves both ways with independent fork and inventory checks. A passing path proves reachable support. No path within the budget remains UNKNOWN for reachability. These are deliberately changed synthetic controls.
+
+### Follow-up 5 — Standalone coordinate and repeat-count replay
+
+Fixed 2026-12-04T02:41:24Z. The inventory-only replay left one glyph possible for each two-fork assignment involving cell 24, while the original inventory proof reserved the first two cells. Audit the distinction directly. Recompute profiles using the canonical CSV without calling a Python scorer, then count capacity from full rows and from suffixes after the two fixed cells. Also verify the alternative coordinate convention obtained by removing the common body glyph at raw index 1. Its numeric cells 8, 19 and 23 must select the identical physical windows as published cells 9, 20 and 24. Recheck all local greeting and term flags, exact and delayed rejoin counts and absolute offsets, and both-way replay of every pooled support path. This is a verification pass with no alteration of either inference rule.
+
+## Results
+
+**Framing and local screen.** The 36 pairs first differ at body depths 2, 5, 9, 20 and 24, with counts 18, 9, 3, 3 and 3. The 1,027 body values agree across the JSON values, independently reconstructed physical triangles and CSV. The standalone audit also verified the extra-trim convention cell by cell. Each of the three six-cell left flanks has six different glyphs. ASANGU requires the first and third to agree. Independently of the greeting failure, the shifted right alignment has zero matching cells in all 54 accepted layouts. There are no selected Eye text outputs to read. [Primary receipt](../../results/work/W226/screen.json) · [Standalone replay](../../results/work/W226/verify.json)
+
+| Term | Held-out positions in the term, zero-based | Eye layouts at published forks | With ASANGU shape | With six-cell shifted flank |
+|---|---|---:|---:|---:|
+| BITIG | 3 (I), 4 (G) | 18 | 0 | 0 |
+| SOZ | 0 (S) | 18 | 0 | 0 |
+| OTUG | 2 (U), 3 (G) | 18 | 0 | 0 |
+
+SOZ can contribute one distinct recurrence to a joint witness. Repeating SOZ in a second pair cannot bring that count to two. BITIG and OTUG each admit two different predicted letters under the declared transliteration. Each coordinate arm passed all 24 exact insertion packets and rejected all 24 substitution packets. The selected plant pairs scored 3 in 16 packets and 4 in eight packets per arm. Full supplied-chart replay and the independent deletion-and-bipartite-contact check agreed.
+
+**Whole-menu controls.** All 399 per-body-inventory draws had zero local and joint hits. The adjusted inclusive upper tail at the Eye score of zero was 1.000. The draws changed 128–152 of 152 relevant cells, median 139. Fifteen draws had some ASANGU-shaped flanks. The exact joint decision was nevertheless invariant for the inventory reason below. The pooled draws changed 136–152 scored cells, median 148, and changed all nine body inventories in each draw. All 399 had zero exact shift or local witness and the pooled tail was 1.000. Fourteen draws had at least one greeting-shaped flank. Detailed-balance replay covered 96 states and 352 nonself transitions in the per-body null kernel and 236 states and 1,256 transitions in the pooled kernel. [Primary receipt](../../results/work/W226/screen.json) · [Pooled receipt](../../results/work/W226/pooled.json)
+
+**Delayed resumption.** In 702 shifted layouts, 663 had zero matches, 36 had one and three had two. The three ties at two were adjacent, overlapping E4/E5 windows with the length-four shift. No shifted layout matched all six. Six of 135 distinct same-clock windows matched exactly, all in E1/W1 at starts 36–41 within the known `[36,49)` run. Both 36-packet diagnostic control arms passed exactly as intended. The row-specific prefix reference held cells through 24, 24, 24, 5, 9, 5, 20, 20 and 20 in natural order and needed at most 25 proposals for any suffix. [Delayed receipt](../../results/work/W226/delayed.json) · [Earlier same-clock record](../DIVERGENCE_PROFILES_AND_TEXT_HUNT_20261023.md)
+
+| Maximum of six matching cells | Eye | Tree null at least as high | Adjusted upper tail | Fixed-prefix null at least as high | Adjusted upper tail |
+|---|---:|---:|---:|---:|---:|
+| Shifted | 2 | 164/399 | .825 | 175/399 | .880 |
+| Same clock | 6 | 0/399 | .005 | 0/399 | .005 |
+
+**Why the primary null cannot pass jointly.** The exact tree and no-doubles conditions permitted all 672 eligible joint placements as symbolic geometries. Each of the 54 local layouts also passed the necessary chart-inventory check. Every joint layout had an empty domain for A. The simplest certificate counts the two A positions of each ASANGU across all bodies that inherit those coordinates from the prefix tree. Even before registering any term or continuation constraints, keeping the first two body cells removes the last possible common A. The figure in the last column counts missing per-body copies for the closest possible A glyph. It is a lower bound and ignores any repairs to the other letters. [Inventory receipt](../../results/work/W226/inventory.json) · [Repeat counts](../../results/work/W226/repeat_count.json) · [Standalone replay](../../results/work/W226/verify.json)
+
+| Forks | Body-disjoint placements before orientations and terms | Eligible joint layouts | A glyphs with counts alone | A glyphs after reserving cells 0 and 1 | Minimum deficit after reservation |
+|---|---:|---:|---|---:|---:|
+| 9 and 20 | 3 | 96 | 0 | 0 | 2 |
+| 9 and 24 | 9 | 288 | 66 only | 0 | 2 |
+| 20 and 24 | 9 | 288 | 66 only | 0 | 1 |
+
+For forks 9 and 20, E4, W4 and E5 would each need four copies of A because they inherit two separate greetings. For forks involving 24 the only glyph with enough copies in the full profiles is 66, which is already present at body cell 0 in every panel. Pooled capacities permit positive controls without changing the opening geometry. The first attempted layout and seed for each fork pair reached two joint predictions in 45, 44 and 45 legal moves, respectively. All moves replay in both directions in Python and from the CSV in Node. These endpoints are deliberate synthetic controls. [Pooled path receipts](../../results/work/W226/pooled_support.json)
+
+## Limits
+
+The Eye negative covers the specified three spellings immediately after ASANGU, a stationary injective chart, the published forks, and literal six-cell continuations. The delay comparison tests literal offsets of 3–5 through the stated 12-cell lag and leaves intervening material unconstrained. The six overlapping same-clock hits are one known run and provide no new insertion evidence. The inventory obstruction applies to the two-body-disjoint-pair rule under a single shared chart and the declared inventory constraints. The pooled paths prove reachability, and 399 draws with zero hits give no estimate of the full fiber's mixing time or fraction of positive states.
+
+The published-fork screen, delayed control and capacity certificate exhaust the useful literal checks for this item before the hour. The observed greeting fails on its own and the shifted rejoin fails even after dropping the word and chart constraints. Further searches would have to move the fork or replace a stated mechanism. Whether an encoder can hide a source insertion remains UNKNOWN. No readable text, fitted Eye key or recovery gate is reported.
+
+## Next
+
+No further literal expansion within W226. A separate synthetic test could measure whether a supplied stateful encoder preserves insertion-specific recurrence after the gap. That would need a new frozen prediction and about 45 minutes.
+
+WORK_SUMMARY id=W226 verdict=NOTHING readable=no gate=none eye_data=yes minutes=22
