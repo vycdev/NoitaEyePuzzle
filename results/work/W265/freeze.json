@@ -1,0 +1,227 @@
+{
+  "alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZÅÄÖ ",
+  "arms": [
+    "plant",
+    "rail_shuffle",
+    "palette_swap"
+  ],
+  "cpu_limit_seconds": 120,
+  "files": [
+    {
+      "bytes": 6782,
+      "path": "scripts/work/W265/solver.py",
+      "sha256": "2fc17f28aeb9d16421d987b6a9ae0be2730b816703eac32c446e92faad8bb3d0"
+    },
+    {
+      "bytes": 3956,
+      "path": "scripts/work/W265/replay.py",
+      "sha256": "7901cafd3d3900aee8bd50a4b67d1e271adcd2ee26e810326e598bcb6ebf7be2"
+    },
+    {
+      "bytes": 25748,
+      "path": "scripts/work/W265/gate.py",
+      "sha256": "a2746434a3826ad92f9d4c20f1a8752f78e0990f2b0d80bdb8dac52eb1cfc33a"
+    },
+    {
+      "bytes": 870311,
+      "path": "data/reference_texts/kalevala_english_pg5186.txt",
+      "sha256": "e98322160b0161120f0d0ceda251ca7f12a38915d33db6d9517734f4489d6017"
+    },
+    {
+      "bytes": 539923,
+      "path": "data/raw/gutenberg_45046_finnish.txt",
+      "sha256": "b386d3d4aefce523a7e35f6401dce9441b0c4825234516b0d1bbeb3b2ab6bab2"
+    }
+  ],
+  "fresh_draws": [
+    "EN:fresh_1",
+    "EN:fresh_2",
+    "FI:fresh_1",
+    "FI:fresh_2"
+  ],
+  "lengths": [
+    98,
+    102,
+    117,
+    101,
+    136,
+    123,
+    118,
+    119,
+    113
+  ],
+  "menu": 14400,
+  "minimum_correct": 1007,
+  "modulus": 83,
+  "palette_swap_steps": 16384,
+  "prefix": 24,
+  "protocol_sha256": "82d6fdcb1d77335860980c5e91edf3b7b0a36a172e09815ba3ab1c5c2e406942",
+  "python": "3.9.6",
+  "score_model": {
+    "bytes": 1025793,
+    "path": "generated/work_W265/scoring.json",
+    "sha256": "22c97982569fdbacbe9379982981135990021398521d26514cde8f24bcb598fc"
+  },
+  "score_scale": 1000000000,
+  "shuffle_cap": 8192,
+  "solver_command": "python3 -I -B -S scripts/work/W265/solver.py generated/work_W265/scoring.json < packet.json",
+  "source_definitions": {
+    "EN": {
+      "normalized_chars": 710301,
+      "normalized_sha256": "0a12fa418c94ce04327535cba8016ce1e7ef2d2364667f7ec5680c4d07e57e41",
+      "section_ends": [
+        8354,
+        21536,
+        42366,
+        61295,
+        69603,
+        77440,
+        89906,
+        98910,
+        117765,
+        135009,
+        149086,
+        166090,
+        175655,
+        191352,
+        213715,
+        228082,
+        246491,
+        269476,
+        286503,
+        306687,
+        320303,
+        336351,
+        363677,
+        380100,
+        401286,
+        425349,
+        438255,
+        447696,
+        466908,
+        482344,
+        494102,
+        509045,
+        517756,
+        525354,
+        536737,
+        547469,
+        554684,
+        563669,
+        576328,
+        586755,
+        594553,
+        610412,
+        622282,
+        631727,
+        640768,
+        658654,
+        670194,
+        680545,
+        694569,
+        710301
+      ],
+      "sections": 50,
+      "split_intervals": {
+        "develop": [
+          355150,
+          532725
+        ],
+        "fresh_1": [
+          532725,
+          621513
+        ],
+        "fresh_2": [
+          621513,
+          710301
+        ],
+        "train": [
+          0,
+          355150
+        ]
+      }
+    },
+    "FI": {
+      "normalized_chars": 462850,
+      "normalized_sha256": "25d217df7997e01b69be3db76b1c30ef36d099f00fb986061a93bc6a152b362e",
+      "section_ends": [
+        7315,
+        17657,
+        39027,
+        44596,
+        62137,
+        71655,
+        83181,
+        87997,
+        101210,
+        112408,
+        117321,
+        132457,
+        148986,
+        163250,
+        169510,
+        174608,
+        181938,
+        188565,
+        196165,
+        208664,
+        217624,
+        224818,
+        240499,
+        247703,
+        252974,
+        262166,
+        278953,
+        284849,
+        291605,
+        306823,
+        319750,
+        325200,
+        337085,
+        346521,
+        358695,
+        366473,
+        370838,
+        376517,
+        384807,
+        387349,
+        395085,
+        405473,
+        412251,
+        425799,
+        434935,
+        448500,
+        456446,
+        457638,
+        461084,
+        462850
+      ],
+      "sections": 50,
+      "split_intervals": {
+        "develop": [
+          231425,
+          347137
+        ],
+        "fresh_1": [
+          347137,
+          404993
+        ],
+        "fresh_2": [
+          404993,
+          462850
+        ],
+        "train": [
+          0,
+          231425
+        ]
+      }
+    }
+  },
+  "thresholds": {
+    "EN": -2776087847135,
+    "FI": -2769113137584
+  },
+  "trigrams": 1009,
+  "utc": "2026-12-04T06:22:03Z",
+  "window_cap": 8192
+}
