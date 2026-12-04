@@ -1,0 +1,173 @@
+{
+  "canonical": {
+    "thresholds": 96,
+    "positive": 60,
+    "negative": 36,
+    "fixed_memberships": 1200,
+    "coupled": [
+      {
+        "ceilings": [
+          5,
+          2
+        ],
+        "memberships": 120,
+        "feasible": 0
+      },
+      {
+        "ceilings": [
+          6,
+          2
+        ],
+        "memberships": 120,
+        "feasible": 36
+      },
+      {
+        "ceilings": [
+          7,
+          2
+        ],
+        "memberships": 120,
+        "feasible": 40
+      },
+      {
+        "ceilings": [
+          6,
+          3
+        ],
+        "memberships": 120,
+        "feasible": 116
+      },
+      {
+        "ceilings": [
+          7,
+          3
+        ],
+        "memberships": 120,
+        "feasible": 120
+      }
+    ],
+    "canonical_failures_5_2_6_2_7_2": [
+      [
+        0,
+        null
+      ],
+      [
+        6,
+        null
+      ],
+      [
+        null,
+        null
+      ]
+    ]
+  },
+  "fresh": {
+    "thresholds": 96,
+    "positive": 54,
+    "negative": 42,
+    "fixed_memberships": 1200,
+    "coupled": [
+      {
+        "ceilings": [
+          5,
+          2
+        ],
+        "memberships": 120,
+        "feasible": 29
+      },
+      {
+        "ceilings": [
+          6,
+          2
+        ],
+        "memberships": 120,
+        "feasible": 29
+      },
+      {
+        "ceilings": [
+          7,
+          2
+        ],
+        "memberships": 120,
+        "feasible": 29
+      },
+      {
+        "ceilings": [
+          6,
+          3
+        ],
+        "memberships": 120,
+        "feasible": 120
+      },
+      {
+        "ceilings": [
+          7,
+          3
+        ],
+        "memberships": 120,
+        "feasible": 120
+      }
+    ],
+    "canonical_failures_5_2_6_2_7_2": [
+      [
+        null,
+        0
+      ],
+      [
+        null,
+        0
+      ],
+      [
+        null,
+        0
+      ]
+    ]
+  },
+  "fresh_seed": "W293|exhaustive-7-3|0",
+  "corruption": {
+    "singleton_thresholds": 8,
+    "mutations_rejected": [
+      "false_hall",
+      "missing_last",
+      "repeated_prefix",
+      "truncated_record"
+    ]
+  },
+  "physical": {
+    "read_sites": [
+      7,
+      2
+    ],
+    "events": 28,
+    "wrong_origin_rejected": true
+  },
+  "cpu_seconds": 7.796828999999999,
+  "elapsed_seconds": 8.2458311249502,
+  "utc": "2026-12-04T20:31:40Z",
+  "local_source_pins": {
+    "check_cover.cpp": {
+      "bytes": 6762,
+      "sha256": "7594d4462c11869ee1daa2b9d13ca16243459d1dce4e4299ac3e0b1ec4b643c3"
+    },
+    "controls293.py": {
+      "bytes": 5233,
+      "sha256": "594badbf3a4817f300cf5355aa31b02da065a80805eddc1ca74bd6882e01c6f2"
+    },
+    "engine.py": {
+      "bytes": 6456,
+      "sha256": "53230810a2c6874ebfe2c14baec1c73ff8bf55676f508c68f4d9a277b0150872"
+    },
+    "framing.py": {
+      "bytes": 8857,
+      "sha256": "a6fe2d7ead19671ca6ac2211579b36f731f4b11ddc7710d4a1bab01cb01deac5"
+    },
+    "run.py": {
+      "bytes": 8786,
+      "sha256": "ca2df19d10f36068a1ae84406e78762f610e0a81b084b331040b73145c9b7591"
+    },
+    "support_cover.cpp": {
+      "bytes": 10201,
+      "sha256": "3fdb98a5798e87538c25344e12a2561d28b9eeb2b70b48913448fff13478277c"
+    }
+  }
+}
