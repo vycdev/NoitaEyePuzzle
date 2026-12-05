@@ -1,0 +1,1455 @@
+{
+  "freeze": {
+    "utc": "2026-12-05T12:20:20Z",
+    "protocol_sha256": "03c6831d338c30f750ca7a37c5edde9b8c65dbc3220f9b2d1d29ef6c33485e3d",
+    "seed": 2026120541905,
+    "scripts": {
+      "wheel.py": "999047042c46db27addf3479ac2489d7a19f4ff3ad4f70ad22b83f44629915d3",
+      "trial.py": "9606eacaaff395210f5c42cd9154761db9940669aed8e3efbeb6e0d81a380ba3",
+      "source_repairs.py": "7eeaa422008212282c6b397e3061b3bb192cb28573b0910ea77a07a0ad5a5d93",
+      "support.py": "0a5293ad6a50427dddb02900489286ea9f4c8d3c4258dcd5e0b32200818c0de0"
+    }
+  },
+  "seconds": 10.273675417061895,
+  "end_utc": "2026-12-05T12:20:30Z",
+  "hashes": {
+    "data/reference_texts/kalevala_english_pg5186.txt": "e98322160b0161120f0d0ceda251ca7f12a38915d33db6d9517734f4489d6017",
+    "data/reference_texts/kalevala_finnish_pg7000.txt": "23e57fdc123b738f49e31a68ceef2b74b77a83baa0359ffd820f682905283631",
+    "data/derived/trigrams.csv": "5b29cbef844adecf90b8c77ee9f9a47b125c26d78c91017bce0d432a6d38a466",
+    "data/derived/messages.json": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08",
+    "notes/EYE_PASSAGE_CONTEXT_ATLAS_20261029.md": "23ea8cca8bb96d5bee26eada1702ffeadc6b15424a71be80dd795fcb53dbbf40"
+  },
+  "tiny": {
+    "cases": 96,
+    "legal_packets_tested": 50616,
+    "shapes": 20
+  },
+  "settings": {
+    "track-panel-MWYA": {
+      "coverage": {
+        "FI22": {
+          "distinct_signatures": 1,
+          "zero_start_payload_missing": [
+            48,
+            62,
+            66,
+            74
+          ],
+          "zero_start_canonical_missing": [
+            48,
+            62,
+            74
+          ],
+          "starts_by_canonical_missing": {
+            "3": 144
+          },
+          "starts_by_payload_missing": {
+            "4": 144
+          },
+          "parity_layouts": 1,
+          "witness": true,
+          "outside": 3,
+          "witness_sha256": "590e1d24eb59924337b2a5c378f758c0b257d634fbf463a6fc3f2f16b7306406"
+        },
+        "EN28": {
+          "distinct_signatures": 1,
+          "zero_start_payload_missing": [
+            66,
+            74
+          ],
+          "zero_start_canonical_missing": [
+            74
+          ],
+          "starts_by_canonical_missing": {
+            "1": 144
+          },
+          "starts_by_payload_missing": {
+            "2": 144
+          },
+          "parity_layouts": 1,
+          "witness": true,
+          "outside": 1,
+          "witness_sha256": "deb44f0843a5f26e990ae5cd6a8334f601dba5d4130ba03a89d5886b4b55b5b8"
+        },
+        "A30": {
+          "distinct_signatures": 1,
+          "zero_start_payload_missing": [
+            66,
+            74
+          ],
+          "zero_start_canonical_missing": [
+            74
+          ],
+          "starts_by_canonical_missing": {
+            "1": 144
+          },
+          "starts_by_payload_missing": {
+            "2": 144
+          },
+          "parity_layouts": 1,
+          "witness": true,
+          "outside": 1,
+          "witness_sha256": "2bd7c73b542e140fe0b42f91abaaac89e9a449eb8314ecc5ec51e317c98d0733"
+        },
+        "A37": {
+          "distinct_signatures": 1,
+          "zero_start_payload_missing": [
+            66
+          ],
+          "zero_start_canonical_missing": [],
+          "starts_by_canonical_missing": {
+            "0": 144
+          },
+          "starts_by_payload_missing": {
+            "1": 144
+          },
+          "parity_layouts": 1,
+          "witness": true,
+          "outside": 0,
+          "witness_sha256": "41c885f941a31e3d05a0316e4652f789486bfe271509a64a6223e6cf454e0fee"
+        },
+        "P83": {
+          "distinct_signatures": 1,
+          "zero_start_payload_missing": [],
+          "zero_start_canonical_missing": [],
+          "starts_by_canonical_missing": {
+            "0": 144
+          },
+          "starts_by_payload_missing": {
+            "0": 144
+          },
+          "parity_layouts": 1,
+          "witness": true,
+          "outside": 0,
+          "witness_sha256": "64083d5a10fd60f27b467bbdded5cf7f020af265dac940d01206e214239f7689"
+        }
+      },
+      "tiles": {
+        "EN-7": {
+          "edits": 10,
+          "no_double_min": 10,
+          "initially_missing": 6,
+          "non_A30_repair_cells": 9,
+          "A30_collision_only_oracle": 10,
+          "cipher_sha256": "12c6d38320d6dd3242d90ebb5c4901ea398e36b7ad973771898181b4316f5d9c"
+        },
+        "EN-8": {
+          "edits": 13,
+          "no_double_min": 13,
+          "initially_missing": 6,
+          "non_A30_repair_cells": 10,
+          "A30_collision_only_oracle": 13,
+          "cipher_sha256": "b4f43b38d28245cbb2f9caf9e67b65b01263e7ff502f180aa1714dd59c3fbc72"
+        },
+        "EN-9": {
+          "edits": 22,
+          "no_double_min": 22,
+          "initially_missing": 6,
+          "non_A30_repair_cells": 15,
+          "A30_collision_only_oracle": 22,
+          "cipher_sha256": "360da8d05966eef636ec282f6b70fc52a7a380a64d10e77717dcd99331523fa1"
+        },
+        "EN-10": {
+          "edits": 5,
+          "no_double_min": 5,
+          "initially_missing": 5,
+          "non_A30_repair_cells": 5,
+          "A30_collision_only_oracle": 5,
+          "cipher_sha256": "c9f16b227ce27697ceb105bd671c2597e378b0ab263d391adf423514ad444739"
+        },
+        "FI-7": {
+          "edits": 37,
+          "no_double_min": 37,
+          "initially_missing": 7,
+          "non_A30_repair_cells": 23,
+          "A30_collision_only_oracle": 37,
+          "cipher_sha256": "e068adda089003152f7f840dff4a4631a17523ce9b9ad26b3a52ae58ca902309"
+        },
+        "FI-8": {
+          "edits": 38,
+          "no_double_min": 38,
+          "initially_missing": 9,
+          "non_A30_repair_cells": 27,
+          "A30_collision_only_oracle": 38,
+          "cipher_sha256": "059423b4dee522cb0d6c146abaf28aef5f49eff5f6f5b5c3d412656b47548b75"
+        },
+        "FI-9": {
+          "edits": 32,
+          "no_double_min": 32,
+          "initially_missing": 8,
+          "non_A30_repair_cells": 24,
+          "A30_collision_only_oracle": 32,
+          "cipher_sha256": "f97e764c2b0ba270961af7c8d5ce3d3a95e48389b7946fef3e0162bd30bb3081"
+        },
+        "FI-10": {
+          "edits": 29,
+          "no_double_min": 29,
+          "initially_missing": 7,
+          "non_A30_repair_cells": 15,
+          "A30_collision_only_oracle": 29,
+          "cipher_sha256": "cbd29231acebf77511f391d0a7a227f2d561df6595f788f2cd612c307c163981"
+        }
+      }
+    },
+    "track-panel-ESA": {
+      "coverage": {
+        "FI22": {
+          "distinct_signatures": 1,
+          "zero_start_payload_missing": [
+            66,
+            68,
+            71,
+            73,
+            78,
+            80
+          ],
+          "zero_start_canonical_missing": [
+            68,
+            71,
+            73,
+            78,
+            80
+          ],
+          "starts_by_canonical_missing": {
+            "5": 144
+          },
+          "starts_by_payload_missing": {
+            "6": 144
+          },
+          "parity_layouts": 1,
+          "witness": true,
+          "outside": 5,
+          "witness_sha256": "6f46b907e16938be5452ba95d342752ed43eec98b5e883b36a3ba819129a2003"
+        },
+        "EN28": {
+          "distinct_signatures": 1,
+          "zero_start_payload_missing": [
+            68,
+            71,
+            73,
+            78
+          ],
+          "zero_start_canonical_missing": [
+            68,
+            71,
+            73,
+            78
+          ],
+          "starts_by_canonical_missing": {
+            "4": 144
+          },
+          "starts_by_payload_missing": {
+            "4": 144
+          },
+          "parity_layouts": 1,
+          "witness": true,
+          "outside": 4,
+          "witness_sha256": "a321ad21160f467588a5c5f198c39e0b29221f9434f3ee938cee66defada12b5"
+        },
+        "A30": {
+          "distinct_signatures": 1,
+          "zero_start_payload_missing": [
+            68,
+            73,
+            78
+          ],
+          "zero_start_canonical_missing": [
+            68,
+            73,
+            78
+          ],
+          "starts_by_canonical_missing": {
+            "3": 144
+          },
+          "starts_by_payload_missing": {
+            "3": 144
+          },
+          "parity_layouts": 1,
+          "witness": true,
+          "outside": 3,
+          "witness_sha256": "ff71fc13909ace838661b6c9bfeace3a74dd74a1de6a39b04be36199c9d56fbf"
+        },
+        "A37": {
+          "distinct_signatures": 1,
+          "zero_start_payload_missing": [],
+          "zero_start_canonical_missing": [],
+          "starts_by_canonical_missing": {
+            "0": 144
+          },
+          "starts_by_payload_missing": {
+            "0": 144
+          },
+          "parity_layouts": 1,
+          "witness": true,
+          "outside": 0,
+          "witness_sha256": "4ca26b7536d3cfeeccfec7d6e1ebd1910ee44b8298dbd5f90668103e974b9303"
+        },
+        "P83": {
+          "distinct_signatures": 1,
+          "zero_start_payload_missing": [],
+          "zero_start_canonical_missing": [],
+          "starts_by_canonical_missing": {
+            "0": 144
+          },
+          "starts_by_payload_missing": {
+            "0": 144
+          },
+          "parity_layouts": 1,
+          "witness": true,
+          "outside": 0,
+          "witness_sha256": "64083d5a10fd60f27b467bbdded5cf7f020af265dac940d01206e214239f7689"
+        }
+      },
+      "tiles": {
+        "EN-7": {
+          "edits": 16,
+          "no_double_min": 16,
+          "initially_missing": 9,
+          "non_A30_repair_cells": 14,
+          "A30_collision_only_oracle": 16,
+          "cipher_sha256": "b1e1c90f3a34445869cba440c3eda95017bf4f44c9a6534a1aa0ea323a180267"
+        },
+        "EN-8": {
+          "edits": 21,
+          "no_double_min": 21,
+          "initially_missing": 9,
+          "non_A30_repair_cells": 17,
+          "A30_collision_only_oracle": 21,
+          "cipher_sha256": "655d825db171db96088146b2ade4be45db01de8edf18fcc0c14ecd33af7daef9"
+        },
+        "EN-9": {
+          "edits": 27,
+          "no_double_min": 27,
+          "initially_missing": 10,
+          "non_A30_repair_cells": 22,
+          "A30_collision_only_oracle": 27,
+          "cipher_sha256": "20fc88f2e267c9c6f0e152868d8e9b5f4492922e4803196e1f5502bf3bc1c21c"
+        },
+        "EN-10": {
+          "edits": 13,
+          "no_double_min": 13,
+          "initially_missing": 8,
+          "non_A30_repair_cells": 13,
+          "A30_collision_only_oracle": 13,
+          "cipher_sha256": "3acaa6ad027bc91bbd5a22f67b3a6e6f5c03262f84c628cde96118d0d83c66b6"
+        },
+        "FI-7": {
+          "edits": 40,
+          "no_double_min": 40,
+          "initially_missing": 8,
+          "non_A30_repair_cells": 35,
+          "A30_collision_only_oracle": 40,
+          "cipher_sha256": "4df16df5d44e36a20d69bf2e0ac91b098559c370adc60989c8e3b85f8e9c253a"
+        },
+        "FI-8": {
+          "edits": 42,
+          "no_double_min": 42,
+          "initially_missing": 9,
+          "non_A30_repair_cells": 33,
+          "A30_collision_only_oracle": 42,
+          "cipher_sha256": "5401f5ddf107032c32ec60b83a9cf0a7d47f02d141386db393dff72f92f629ec"
+        },
+        "FI-9": {
+          "edits": 45,
+          "no_double_min": 45,
+          "initially_missing": 8,
+          "non_A30_repair_cells": 39,
+          "A30_collision_only_oracle": 45,
+          "cipher_sha256": "0130f23079d647e02131ae69256533afdbeda27ecc9fa50d57cadd8bdfb1112b"
+        },
+        "FI-10": {
+          "edits": 29,
+          "no_double_min": 29,
+          "initially_missing": 9,
+          "non_A30_repair_cells": 24,
+          "A30_collision_only_oracle": 29,
+          "cipher_sha256": "ace78abd11df4ee43a273fa42963b854b3489aeea1f86464c2b0af023c91b965"
+        }
+      }
+    },
+    "track-row-MWYA": {
+      "coverage": {
+        "FI22": {
+          "distinct_signatures": 1,
+          "zero_start_payload_missing": [
+            48,
+            62,
+            66,
+            74
+          ],
+          "zero_start_canonical_missing": [
+            48,
+            62,
+            74
+          ],
+          "starts_by_canonical_missing": {
+            "3": 144
+          },
+          "starts_by_payload_missing": {
+            "4": 144
+          },
+          "parity_layouts": 1,
+          "witness": true,
+          "outside": 3,
+          "witness_sha256": "0ca73d8354c27b046a63310b7ced75ee57e7bdc8603bd39cf53eb98e68664a6f"
+        },
+        "EN28": {
+          "distinct_signatures": 1,
+          "zero_start_payload_missing": [
+            66,
+            74
+          ],
+          "zero_start_canonical_missing": [
+            74
+          ],
+          "starts_by_canonical_missing": {
+            "1": 144
+          },
+          "starts_by_payload_missing": {
+            "2": 144
+          },
+          "parity_layouts": 1,
+          "witness": true,
+          "outside": 1,
+          "witness_sha256": "d1ef45c6ee8dcb048c0a788589109e952adad3011eceafe0bafebe44dc3cc17a"
+        },
+        "A30": {
+          "distinct_signatures": 1,
+          "zero_start_payload_missing": [
+            66,
+            74
+          ],
+          "zero_start_canonical_missing": [
+            74
+          ],
+          "starts_by_canonical_missing": {
+            "1": 144
+          },
+          "starts_by_payload_missing": {
+            "2": 144
+          },
+          "parity_layouts": 1,
+          "witness": true,
+          "outside": 1,
+          "witness_sha256": "9d08ba47d6ea0b17c611396804b8f5fb7510498f4c2bf57103352529036a8194"
+        },
+        "A37": {
+          "distinct_signatures": 1,
+          "zero_start_payload_missing": [
+            66
+          ],
+          "zero_start_canonical_missing": [],
+          "starts_by_canonical_missing": {
+            "0": 144
+          },
+          "starts_by_payload_missing": {
+            "1": 144
+          },
+          "parity_layouts": 1,
+          "witness": true,
+          "outside": 0,
+          "witness_sha256": "95f8674ad8e0f655b2827d76b14b45881a14a0c96282ec9a47bcd555b89eb556"
+        },
+        "P83": {
+          "distinct_signatures": 1,
+          "zero_start_payload_missing": [],
+          "zero_start_canonical_missing": [],
+          "starts_by_canonical_missing": {
+            "0": 144
+          },
+          "starts_by_payload_missing": {
+            "0": 144
+          },
+          "parity_layouts": 1,
+          "witness": true,
+          "outside": 0,
+          "witness_sha256": "64083d5a10fd60f27b467bbdded5cf7f020af265dac940d01206e214239f7689"
+        }
+      },
+      "tiles": {
+        "EN-7": {
+          "edits": 13,
+          "no_double_min": 13,
+          "initially_missing": 4,
+          "non_A30_repair_cells": 6,
+          "A30_collision_only_oracle": 13,
+          "cipher_sha256": "08df88613aaf55b0e30a3f36b5fe0ae5d5e327381a7b4746956ad08c184a2871"
+        },
+        "EN-8": {
+          "edits": 12,
+          "no_double_min": 12,
+          "initially_missing": 4,
+          "non_A30_repair_cells": 10,
+          "A30_collision_only_oracle": 12,
+          "cipher_sha256": "431921ff9e174f61a1fbde2f73974d79c21a96af602c5409ee9ea9bad30ec4f3"
+        },
+        "EN-9": {
+          "edits": 18,
+          "no_double_min": 18,
+          "initially_missing": 6,
+          "non_A30_repair_cells": 15,
+          "A30_collision_only_oracle": 18,
+          "cipher_sha256": "9d7337ac39fc6447f7b759c8ccc29686aab6d63bd5dbba8a8ecfa7db4b8338d8"
+        },
+        "EN-10": {
+          "edits": 9,
+          "no_double_min": 9,
+          "initially_missing": 5,
+          "non_A30_repair_cells": 5,
+          "A30_collision_only_oracle": 9,
+          "cipher_sha256": "57519140aab31136c237c6a3d0d516e359895d5a7d69c936928daa075a7db8de"
+        },
+        "FI-7": {
+          "edits": 38,
+          "no_double_min": 38,
+          "initially_missing": 7,
+          "non_A30_repair_cells": 24,
+          "A30_collision_only_oracle": 38,
+          "cipher_sha256": "697ba2318cdfdf53aa9b2a871b2c0f793c079f0468718da637505696196e9b7a"
+        },
+        "FI-8": {
+          "edits": 37,
+          "no_double_min": 37,
+          "initially_missing": 9,
+          "non_A30_repair_cells": 29,
+          "A30_collision_only_oracle": 37,
+          "cipher_sha256": "c7f8627d2860e27f19eda450454a01a8336b04f5afb6e388db7ffb271f2e156e"
+        },
+        "FI-9": {
+          "edits": 32,
+          "no_double_min": 32,
+          "initially_missing": 9,
+          "non_A30_repair_cells": 21,
+          "A30_collision_only_oracle": 32,
+          "cipher_sha256": "02b27c12ffb9193876e04ec80c8dca834e6fde24245a601143776b8366ebd3a1"
+        },
+        "FI-10": {
+          "edits": 35,
+          "no_double_min": 35,
+          "initially_missing": 9,
+          "non_A30_repair_cells": 22,
+          "A30_collision_only_oracle": 35,
+          "cipher_sha256": "156f7f7cedf9997aa54846620989e0d231add6e89d15d670bc226a40ed1b280f"
+        }
+      }
+    },
+    "track-row-ESA": {
+      "coverage": {
+        "FI22": {
+          "distinct_signatures": 1,
+          "zero_start_payload_missing": [
+            66,
+            68,
+            71,
+            73,
+            78,
+            80
+          ],
+          "zero_start_canonical_missing": [
+            68,
+            71,
+            73,
+            78,
+            80
+          ],
+          "starts_by_canonical_missing": {
+            "5": 144
+          },
+          "starts_by_payload_missing": {
+            "6": 144
+          },
+          "parity_layouts": 1,
+          "witness": true,
+          "outside": 5,
+          "witness_sha256": "e00c283ecabffbae3bea7867441b33371d8564637323b26a99808da89f6df011"
+        },
+        "EN28": {
+          "distinct_signatures": 1,
+          "zero_start_payload_missing": [
+            68,
+            71,
+            73,
+            78
+          ],
+          "zero_start_canonical_missing": [
+            68,
+            71,
+            73,
+            78
+          ],
+          "starts_by_canonical_missing": {
+            "4": 144
+          },
+          "starts_by_payload_missing": {
+            "4": 144
+          },
+          "parity_layouts": 1,
+          "witness": true,
+          "outside": 4,
+          "witness_sha256": "9405c173e39779f593499d98449c22f911a86dc87187a86fada64e5c6e36b35d"
+        },
+        "A30": {
+          "distinct_signatures": 1,
+          "zero_start_payload_missing": [
+            68,
+            73,
+            78
+          ],
+          "zero_start_canonical_missing": [
+            68,
+            73,
+            78
+          ],
+          "starts_by_canonical_missing": {
+            "3": 144
+          },
+          "starts_by_payload_missing": {
+            "3": 144
+          },
+          "parity_layouts": 1,
+          "witness": true,
+          "outside": 3,
+          "witness_sha256": "a7eb77584964c634e2dea2cf33478294bb70625091aeb33ee05fd61a4f060d8c"
+        },
+        "A37": {
+          "distinct_signatures": 1,
+          "zero_start_payload_missing": [],
+          "zero_start_canonical_missing": [],
+          "starts_by_canonical_missing": {
+            "0": 144
+          },
+          "starts_by_payload_missing": {
+            "0": 144
+          },
+          "parity_layouts": 1,
+          "witness": true,
+          "outside": 0,
+          "witness_sha256": "abe16cf9f1ef8a758c3cbb8599ad4d541a28778d9c4ac07deb12df31caec59d3"
+        },
+        "P83": {
+          "distinct_signatures": 1,
+          "zero_start_payload_missing": [],
+          "zero_start_canonical_missing": [],
+          "starts_by_canonical_missing": {
+            "0": 144
+          },
+          "starts_by_payload_missing": {
+            "0": 144
+          },
+          "parity_layouts": 1,
+          "witness": true,
+          "outside": 0,
+          "witness_sha256": "64083d5a10fd60f27b467bbdded5cf7f020af265dac940d01206e214239f7689"
+        }
+      },
+      "tiles": {
+        "EN-7": {
+          "edits": 14,
+          "no_double_min": 14,
+          "initially_missing": 8,
+          "non_A30_repair_cells": 13,
+          "A30_collision_only_oracle": 14,
+          "cipher_sha256": "19ae6c98a1b40f82c42e04d6e1af4373dd2b5e50a6654e8226f0c74831315a5e"
+        },
+        "EN-8": {
+          "edits": 16,
+          "no_double_min": 16,
+          "initially_missing": 8,
+          "non_A30_repair_cells": 14,
+          "A30_collision_only_oracle": 16,
+          "cipher_sha256": "fd8fed6ca40d12d2298d2264eea2668b2bee10d9f30e1556d28827c3c21dcdd1"
+        },
+        "EN-9": {
+          "edits": 26,
+          "no_double_min": 26,
+          "initially_missing": 8,
+          "non_A30_repair_cells": 19,
+          "A30_collision_only_oracle": 26,
+          "cipher_sha256": "86a0a0323f80b5016a1d6b9be63622ba56e6384b7836d3fc060f92437003d19b"
+        },
+        "EN-10": {
+          "edits": 14,
+          "no_double_min": 14,
+          "initially_missing": 7,
+          "non_A30_repair_cells": 14,
+          "A30_collision_only_oracle": 14,
+          "cipher_sha256": "c0d7e1a0c28ad26dcb11dd3288608b1a805ff76979ff736faf6213b250e857bf"
+        },
+        "FI-7": {
+          "edits": 44,
+          "no_double_min": 44,
+          "initially_missing": 8,
+          "non_A30_repair_cells": 39,
+          "A30_collision_only_oracle": 44,
+          "cipher_sha256": "c5ee7bdfce6171f6378d1c3b9518e829d9f984aecbf3e44aa56431bf8cea86b1"
+        },
+        "FI-8": {
+          "edits": 45,
+          "no_double_min": 45,
+          "initially_missing": 9,
+          "non_A30_repair_cells": 35,
+          "A30_collision_only_oracle": 45,
+          "cipher_sha256": "fe79be5284395d1e2a0b78b069c12e79e410111bf078cc43306004b1e4f51f54"
+        },
+        "FI-9": {
+          "edits": 36,
+          "no_double_min": 36,
+          "initially_missing": 10,
+          "non_A30_repair_cells": 31,
+          "A30_collision_only_oracle": 36,
+          "cipher_sha256": "686c11049f75cc74af708cb124f21f8858c428498e39f4af240d92c4f488a37d"
+        },
+        "FI-10": {
+          "edits": 29,
+          "no_double_min": 29,
+          "initially_missing": 7,
+          "non_A30_repair_cells": 27,
+          "A30_collision_only_oracle": 29,
+          "cipher_sha256": "cd5866ff24446b578de65db1b7601c37134b47e3673e880425e025fcfc619999"
+        }
+      }
+    },
+    "together-panel-MWYA": {
+      "coverage": {
+        "FI22": {
+          "distinct_signatures": 3,
+          "zero_start_payload_missing": [
+            48,
+            62,
+            66,
+            74
+          ],
+          "zero_start_canonical_missing": [
+            48,
+            62,
+            74
+          ],
+          "starts_by_canonical_missing": {
+            "3": 72,
+            "6": 36,
+            "22": 36
+          },
+          "starts_by_payload_missing": {
+            "4": 72,
+            "7": 36,
+            "23": 36
+          },
+          "parity_layouts": 2,
+          "witness": true,
+          "outside": 3,
+          "witness_sha256": "eb10640d7b7cd604f3a6ea8fd5bcaad3e7e02cb39e6da23f3787867096fcb1b4"
+        },
+        "EN28": {
+          "distinct_signatures": 3,
+          "zero_start_payload_missing": [
+            66,
+            74
+          ],
+          "zero_start_canonical_missing": [
+            74
+          ],
+          "starts_by_canonical_missing": {
+            "1": 72,
+            "4": 36,
+            "18": 36
+          },
+          "starts_by_payload_missing": {
+            "2": 72,
+            "5": 36,
+            "19": 36
+          },
+          "parity_layouts": 2,
+          "witness": true,
+          "outside": 1,
+          "witness_sha256": "7e6f267bd37c7c82016877bd7988b37efc358645ce142e35488b093c8c88de9f"
+        },
+        "A30": {
+          "distinct_signatures": 3,
+          "zero_start_payload_missing": [
+            66,
+            74
+          ],
+          "zero_start_canonical_missing": [
+            74
+          ],
+          "starts_by_canonical_missing": {
+            "1": 72,
+            "2": 36,
+            "17": 36
+          },
+          "starts_by_payload_missing": {
+            "2": 72,
+            "3": 36,
+            "18": 36
+          },
+          "parity_layouts": 2,
+          "witness": true,
+          "outside": 1,
+          "witness_sha256": "7e6d28c50ce613b245b3436cdb220f0173478211824e9925c25790cb6e34a1e8"
+        },
+        "A37": {
+          "distinct_signatures": 2,
+          "zero_start_payload_missing": [
+            66
+          ],
+          "zero_start_canonical_missing": [],
+          "starts_by_canonical_missing": {
+            "0": 108,
+            "8": 36
+          },
+          "starts_by_payload_missing": {
+            "1": 108,
+            "9": 36
+          },
+          "parity_layouts": 1,
+          "witness": true,
+          "outside": 0,
+          "witness_sha256": "054f34a30e2adcf05cf3cde741d714bb9bbb58655660fe3613be827a690e6b83"
+        },
+        "P83": {
+          "distinct_signatures": 1,
+          "zero_start_payload_missing": [],
+          "zero_start_canonical_missing": [],
+          "starts_by_canonical_missing": {
+            "0": 144
+          },
+          "starts_by_payload_missing": {
+            "0": 144
+          },
+          "parity_layouts": 1,
+          "witness": true,
+          "outside": 0,
+          "witness_sha256": "64083d5a10fd60f27b467bbdded5cf7f020af265dac940d01206e214239f7689"
+        }
+      },
+      "tiles": {
+        "EN-7": {
+          "edits": 12,
+          "no_double_min": 12,
+          "initially_missing": 4,
+          "non_A30_repair_cells": 6,
+          "A30_collision_only_oracle": 12,
+          "cipher_sha256": "3dd926d015e3c5cb572dccdc5c861e4e5c2dede77ded82bdbe0da8f37732cd27"
+        },
+        "EN-8": {
+          "edits": 14,
+          "no_double_min": 14,
+          "initially_missing": 5,
+          "non_A30_repair_cells": 8,
+          "A30_collision_only_oracle": 14,
+          "cipher_sha256": "03c2da60162698da37a4af125fdfdba2a5c6df1bc418a506ef0fdab8f2df118e"
+        },
+        "EN-9": {
+          "edits": 10,
+          "no_double_min": 10,
+          "initially_missing": 5,
+          "non_A30_repair_cells": 7,
+          "A30_collision_only_oracle": 10,
+          "cipher_sha256": "046dc76fd7257da698b9adb174edeba68cc7d7d9de23fee1e6e6c187cbb9aecd"
+        },
+        "EN-10": {
+          "edits": 6,
+          "no_double_min": 6,
+          "initially_missing": 4,
+          "non_A30_repair_cells": 4,
+          "A30_collision_only_oracle": 6,
+          "cipher_sha256": "e621b69a1240f788cd462ee3b4c5e49b703545353a8bccdd79c151c150ca1baa"
+        },
+        "FI-7": {
+          "edits": 12,
+          "no_double_min": 12,
+          "initially_missing": 7,
+          "non_A30_repair_cells": 9,
+          "A30_collision_only_oracle": 12,
+          "cipher_sha256": "24ea81c4aa08e7b2e987944b17abc0b5aa6cdc6d88398efb22e15eebbff1a845"
+        },
+        "FI-8": {
+          "edits": 16,
+          "no_double_min": 16,
+          "initially_missing": 9,
+          "non_A30_repair_cells": 11,
+          "A30_collision_only_oracle": 16,
+          "cipher_sha256": "eccfa35cfb6a9adcae4d1e449d0b17b3c49b0b51f004070fcfea7a81fb1b5b35"
+        },
+        "FI-9": {
+          "edits": 13,
+          "no_double_min": 13,
+          "initially_missing": 7,
+          "non_A30_repair_cells": 10,
+          "A30_collision_only_oracle": 13,
+          "cipher_sha256": "ca2098700bc2ddee6f3d9104b45015d0839fbb8b2fe2ab097c0ab19887fe741d"
+        },
+        "FI-10": {
+          "edits": 13,
+          "no_double_min": 13,
+          "initially_missing": 7,
+          "non_A30_repair_cells": 8,
+          "A30_collision_only_oracle": 13,
+          "cipher_sha256": "5fee645009e1088947cceefdb4bb0ae6ecf7d70d7b35c78a4cc8a923d0d13f1c"
+        }
+      }
+    },
+    "together-panel-ESA": {
+      "coverage": {
+        "FI22": {
+          "distinct_signatures": 3,
+          "zero_start_payload_missing": [
+            66,
+            68,
+            71,
+            73,
+            78,
+            80
+          ],
+          "zero_start_canonical_missing": [
+            68,
+            71,
+            73,
+            78,
+            80
+          ],
+          "starts_by_canonical_missing": {
+            "5": 72,
+            "15": 36,
+            "12": 36
+          },
+          "starts_by_payload_missing": {
+            "6": 72,
+            "16": 36,
+            "13": 36
+          },
+          "parity_layouts": 2,
+          "witness": true,
+          "outside": 5,
+          "witness_sha256": "e9500b05bb1bb280ea510bb45087037c7f4abc17f0f630fb5091aaebc2a1e4b2"
+        },
+        "EN28": {
+          "distinct_signatures": 3,
+          "zero_start_payload_missing": [
+            68,
+            71,
+            73,
+            78
+          ],
+          "zero_start_canonical_missing": [
+            68,
+            71,
+            73,
+            78
+          ],
+          "starts_by_canonical_missing": {
+            "4": 72,
+            "12": 36,
+            "6": 36
+          },
+          "starts_by_payload_missing": {
+            "4": 72,
+            "12": 36,
+            "7": 36
+          },
+          "parity_layouts": 2,
+          "witness": true,
+          "outside": 4,
+          "witness_sha256": "e2d43df5398ce5c65affe5463f95805477a93e77399ac7edad949acc2fbb076d"
+        },
+        "A30": {
+          "distinct_signatures": 3,
+          "zero_start_payload_missing": [
+            68,
+            73,
+            78
+          ],
+          "zero_start_canonical_missing": [
+            68,
+            73,
+            78
+          ],
+          "starts_by_canonical_missing": {
+            "3": 72,
+            "10": 36,
+            "5": 36
+          },
+          "starts_by_payload_missing": {
+            "3": 72,
+            "10": 36,
+            "6": 36
+          },
+          "parity_layouts": 2,
+          "witness": true,
+          "outside": 3,
+          "witness_sha256": "6185b4cd2170f6ff09cc90a8fa3c19c617bb409f0e7adf42b25d1f77f669f1b1"
+        },
+        "A37": {
+          "distinct_signatures": 3,
+          "zero_start_payload_missing": [],
+          "zero_start_canonical_missing": [],
+          "starts_by_canonical_missing": {
+            "0": 108,
+            "4": 36
+          },
+          "starts_by_payload_missing": {
+            "0": 72,
+            "4": 36,
+            "1": 36
+          },
+          "parity_layouts": 2,
+          "witness": true,
+          "outside": 0,
+          "witness_sha256": "0215dd34f3e09655af6141dfab069203eb34c11f0fb1a0902535ab19dfee1933"
+        },
+        "P83": {
+          "distinct_signatures": 1,
+          "zero_start_payload_missing": [],
+          "zero_start_canonical_missing": [],
+          "starts_by_canonical_missing": {
+            "0": 144
+          },
+          "starts_by_payload_missing": {
+            "0": 144
+          },
+          "parity_layouts": 1,
+          "witness": true,
+          "outside": 0,
+          "witness_sha256": "64083d5a10fd60f27b467bbdded5cf7f020af265dac940d01206e214239f7689"
+        }
+      },
+      "tiles": {
+        "EN-7": {
+          "edits": 15,
+          "no_double_min": 15,
+          "initially_missing": 6,
+          "non_A30_repair_cells": 13,
+          "A30_collision_only_oracle": 15,
+          "cipher_sha256": "d1a762cb0373008f869864bef04dece127b0ab7091a91939942c44682f5353a0"
+        },
+        "EN-8": {
+          "edits": 14,
+          "no_double_min": 14,
+          "initially_missing": 8,
+          "non_A30_repair_cells": 10,
+          "A30_collision_only_oracle": 14,
+          "cipher_sha256": "8af4b08108ff2d0d8bb1d7eb3f1f9e997ce9f1efa92401d092ca043ef207dd2e"
+        },
+        "EN-9": {
+          "edits": 19,
+          "no_double_min": 19,
+          "initially_missing": 9,
+          "non_A30_repair_cells": 15,
+          "A30_collision_only_oracle": 19,
+          "cipher_sha256": "e5ef39d43de31aeaed457d26107eec0926907ba1ca31c8e5709283ebbacbfdb5"
+        },
+        "EN-10": {
+          "edits": 14,
+          "no_double_min": 14,
+          "initially_missing": 8,
+          "non_A30_repair_cells": 11,
+          "A30_collision_only_oracle": 14,
+          "cipher_sha256": "de3765dfb4a6dfd7493f46d35ae3d48776578b35e5c9d9bf2eddd085d8eb323c"
+        },
+        "FI-7": {
+          "edits": 22,
+          "no_double_min": 22,
+          "initially_missing": 7,
+          "non_A30_repair_cells": 21,
+          "A30_collision_only_oracle": 22,
+          "cipher_sha256": "233ea591a96df8aba0b9207f1c1c482f0427cfef126a362c4a2604c6572052fc"
+        },
+        "FI-8": {
+          "edits": 17,
+          "no_double_min": 17,
+          "initially_missing": 9,
+          "non_A30_repair_cells": 15,
+          "A30_collision_only_oracle": 17,
+          "cipher_sha256": "532aefc93a1e92ce72b0d23d52d0b735c635a9a077179bdfe9f9fd68392e1363"
+        },
+        "FI-9": {
+          "edits": 30,
+          "no_double_min": 30,
+          "initially_missing": 10,
+          "non_A30_repair_cells": 29,
+          "A30_collision_only_oracle": 30,
+          "cipher_sha256": "1539ad1eb0986efa2c6b95d3d3664f868aa1569c635e3ba4fc9e4961366f9902"
+        },
+        "FI-10": {
+          "edits": 17,
+          "no_double_min": 17,
+          "initially_missing": 6,
+          "non_A30_repair_cells": 16,
+          "A30_collision_only_oracle": 17,
+          "cipher_sha256": "c4b6d4f94f4aac6cf9f7545a0655e98214e64bb926f2003608030b71524eea3d"
+        }
+      }
+    },
+    "together-row-MWYA": {
+      "coverage": {
+        "FI22": {
+          "distinct_signatures": 3,
+          "zero_start_payload_missing": [
+            48,
+            62,
+            66,
+            74
+          ],
+          "zero_start_canonical_missing": [
+            48,
+            62,
+            74
+          ],
+          "starts_by_canonical_missing": {
+            "3": 72,
+            "6": 36,
+            "22": 36
+          },
+          "starts_by_payload_missing": {
+            "4": 72,
+            "7": 36,
+            "23": 36
+          },
+          "parity_layouts": 2,
+          "witness": true,
+          "outside": 3,
+          "witness_sha256": "e035d5967937834df8e7b3b241490810b7af6857382c9f8dd203743d52f22203"
+        },
+        "EN28": {
+          "distinct_signatures": 3,
+          "zero_start_payload_missing": [
+            66,
+            74
+          ],
+          "zero_start_canonical_missing": [
+            74
+          ],
+          "starts_by_canonical_missing": {
+            "1": 72,
+            "4": 36,
+            "18": 36
+          },
+          "starts_by_payload_missing": {
+            "2": 72,
+            "5": 36,
+            "19": 36
+          },
+          "parity_layouts": 2,
+          "witness": true,
+          "outside": 1,
+          "witness_sha256": "2379dda000032ba8e7769163cd35ecafa3bb59a1e626a07e422380f525a1a94f"
+        },
+        "A30": {
+          "distinct_signatures": 3,
+          "zero_start_payload_missing": [
+            66,
+            74
+          ],
+          "zero_start_canonical_missing": [
+            74
+          ],
+          "starts_by_canonical_missing": {
+            "1": 72,
+            "2": 36,
+            "17": 36
+          },
+          "starts_by_payload_missing": {
+            "2": 72,
+            "3": 36,
+            "18": 36
+          },
+          "parity_layouts": 2,
+          "witness": true,
+          "outside": 1,
+          "witness_sha256": "c95538e08658e680f787b7eb13e8d232f0c2f97fb2d1737759998005062a0c1d"
+        },
+        "A37": {
+          "distinct_signatures": 2,
+          "zero_start_payload_missing": [
+            66
+          ],
+          "zero_start_canonical_missing": [],
+          "starts_by_canonical_missing": {
+            "0": 108,
+            "8": 36
+          },
+          "starts_by_payload_missing": {
+            "1": 108,
+            "9": 36
+          },
+          "parity_layouts": 1,
+          "witness": true,
+          "outside": 0,
+          "witness_sha256": "a22934ea629ed3bac16526ed7157f83ae492751ac34a731c344b8e12d7715c08"
+        },
+        "P83": {
+          "distinct_signatures": 1,
+          "zero_start_payload_missing": [],
+          "zero_start_canonical_missing": [],
+          "starts_by_canonical_missing": {
+            "0": 144
+          },
+          "starts_by_payload_missing": {
+            "0": 144
+          },
+          "parity_layouts": 1,
+          "witness": true,
+          "outside": 0,
+          "witness_sha256": "64083d5a10fd60f27b467bbdded5cf7f020af265dac940d01206e214239f7689"
+        }
+      },
+      "tiles": {
+        "EN-7": {
+          "edits": 8,
+          "no_double_min": 8,
+          "initially_missing": 6,
+          "non_A30_repair_cells": 6,
+          "A30_collision_only_oracle": 8,
+          "cipher_sha256": "097dfe4bbfec7e05c321745d971b33c1ef1a3f8f1594b5f7a1d0ad04f79b477e"
+        },
+        "EN-8": {
+          "edits": 15,
+          "no_double_min": 15,
+          "initially_missing": 7,
+          "non_A30_repair_cells": 9,
+          "A30_collision_only_oracle": 15,
+          "cipher_sha256": "c4f3d11f7b5cb763f6d1756365780644edeef5277c2bf82f45b7a061b5f4faa6"
+        },
+        "EN-9": {
+          "edits": 11,
+          "no_double_min": 11,
+          "initially_missing": 4,
+          "non_A30_repair_cells": 6,
+          "A30_collision_only_oracle": 11,
+          "cipher_sha256": "b61fc57090542daa8fd0821a30b959ad84e8832a508689880587f2e093a6eab0"
+        },
+        "EN-10": {
+          "edits": 9,
+          "no_double_min": 9,
+          "initially_missing": 3,
+          "non_A30_repair_cells": 6,
+          "A30_collision_only_oracle": 9,
+          "cipher_sha256": "babd4ca3f5591c9ed19c6be57ec53c2ee44b616010dd8b328528ae631810081e"
+        },
+        "FI-7": {
+          "edits": 10,
+          "no_double_min": 10,
+          "initially_missing": 8,
+          "non_A30_repair_cells": 8,
+          "A30_collision_only_oracle": 10,
+          "cipher_sha256": "a368bfc5e1315a6581fcfdfe9c4026e79d450be1e8018a0f953bf15d593a7b44"
+        },
+        "FI-8": {
+          "edits": 13,
+          "no_double_min": 13,
+          "initially_missing": 9,
+          "non_A30_repair_cells": 10,
+          "A30_collision_only_oracle": 13,
+          "cipher_sha256": "03eefd516d1f73d600fdca7743273047e619fd89a9e2f6b4e237f27558b8df9f"
+        },
+        "FI-9": {
+          "edits": 12,
+          "no_double_min": 12,
+          "initially_missing": 6,
+          "non_A30_repair_cells": 9,
+          "A30_collision_only_oracle": 12,
+          "cipher_sha256": "7237367ef7e394e881e62750fab0fce5ea86ee727ec8a67aa7d9927cc80c638a"
+        },
+        "FI-10": {
+          "edits": 14,
+          "no_double_min": 14,
+          "initially_missing": 6,
+          "non_A30_repair_cells": 10,
+          "A30_collision_only_oracle": 14,
+          "cipher_sha256": "4827f8bd47d6d83ae64b2b72b700f471c9cee124b1d83beae5f87aa3aab0937c"
+        }
+      }
+    },
+    "together-row-ESA": {
+      "coverage": {
+        "FI22": {
+          "distinct_signatures": 3,
+          "zero_start_payload_missing": [
+            66,
+            68,
+            71,
+            73,
+            78,
+            80
+          ],
+          "zero_start_canonical_missing": [
+            68,
+            71,
+            73,
+            78,
+            80
+          ],
+          "starts_by_canonical_missing": {
+            "5": 72,
+            "15": 36,
+            "12": 36
+          },
+          "starts_by_payload_missing": {
+            "6": 72,
+            "16": 36,
+            "13": 36
+          },
+          "parity_layouts": 2,
+          "witness": true,
+          "outside": 5,
+          "witness_sha256": "e456d9d17ca234b4e768ad69267f7827da650b2f71fc7ec17023ff36877e5b03"
+        },
+        "EN28": {
+          "distinct_signatures": 3,
+          "zero_start_payload_missing": [
+            68,
+            71,
+            73,
+            78
+          ],
+          "zero_start_canonical_missing": [
+            68,
+            71,
+            73,
+            78
+          ],
+          "starts_by_canonical_missing": {
+            "4": 72,
+            "12": 36,
+            "6": 36
+          },
+          "starts_by_payload_missing": {
+            "4": 72,
+            "12": 36,
+            "7": 36
+          },
+          "parity_layouts": 2,
+          "witness": true,
+          "outside": 4,
+          "witness_sha256": "db7ac2bc733942a4d1344c02be9bc783768ab403f5e0e295c985e94a9ef513c6"
+        },
+        "A30": {
+          "distinct_signatures": 3,
+          "zero_start_payload_missing": [
+            68,
+            73,
+            78
+          ],
+          "zero_start_canonical_missing": [
+            68,
+            73,
+            78
+          ],
+          "starts_by_canonical_missing": {
+            "3": 72,
+            "10": 36,
+            "5": 36
+          },
+          "starts_by_payload_missing": {
+            "3": 72,
+            "10": 36,
+            "6": 36
+          },
+          "parity_layouts": 2,
+          "witness": true,
+          "outside": 3,
+          "witness_sha256": "7b619a2033fe31e37f40a9760c7c8a2e0f7d8ddc173278b2b7d168d1ecaa19bd"
+        },
+        "A37": {
+          "distinct_signatures": 3,
+          "zero_start_payload_missing": [],
+          "zero_start_canonical_missing": [],
+          "starts_by_canonical_missing": {
+            "0": 108,
+            "4": 36
+          },
+          "starts_by_payload_missing": {
+            "0": 72,
+            "4": 36,
+            "1": 36
+          },
+          "parity_layouts": 2,
+          "witness": true,
+          "outside": 0,
+          "witness_sha256": "b1dd0756d46fbda1463bcbed9c68dd655e3d1d4d0288642c8c684e8409af8c21"
+        },
+        "P83": {
+          "distinct_signatures": 1,
+          "zero_start_payload_missing": [],
+          "zero_start_canonical_missing": [],
+          "starts_by_canonical_missing": {
+            "0": 144
+          },
+          "starts_by_payload_missing": {
+            "0": 144
+          },
+          "parity_layouts": 1,
+          "witness": true,
+          "outside": 0,
+          "witness_sha256": "64083d5a10fd60f27b467bbdded5cf7f020af265dac940d01206e214239f7689"
+        }
+      },
+      "tiles": {
+        "EN-7": {
+          "edits": 26,
+          "no_double_min": 26,
+          "initially_missing": 6,
+          "non_A30_repair_cells": 22,
+          "A30_collision_only_oracle": 26,
+          "cipher_sha256": "07d2ef75c1f51b489cd787137ee3d9caf0754e4c75cbfb115367699acb53ebca"
+        },
+        "EN-8": {
+          "edits": 22,
+          "no_double_min": 22,
+          "initially_missing": 8,
+          "non_A30_repair_cells": 18,
+          "A30_collision_only_oracle": 22,
+          "cipher_sha256": "53e2a854d892ef0641cee56937a7250cb10eceba6007cb2f972090a0d7ff0bcc"
+        },
+        "EN-9": {
+          "edits": 16,
+          "no_double_min": 16,
+          "initially_missing": 8,
+          "non_A30_repair_cells": 11,
+          "A30_collision_only_oracle": 16,
+          "cipher_sha256": "9d41d0a580cf04273e0124d7ac1dcd3508564b042baf6accbbcc5430758b1ba5"
+        },
+        "EN-10": {
+          "edits": 21,
+          "no_double_min": 21,
+          "initially_missing": 7,
+          "non_A30_repair_cells": 19,
+          "A30_collision_only_oracle": 21,
+          "cipher_sha256": "3c0ae46b52cc19ca87f076498328e01d53f7818e3c973e1b3c90dc6af3045f69"
+        },
+        "FI-7": {
+          "edits": 17,
+          "no_double_min": 17,
+          "initially_missing": 8,
+          "non_A30_repair_cells": 15,
+          "A30_collision_only_oracle": 17,
+          "cipher_sha256": "baf4f613f917465bc2be9df6a5b4d993ea4340eb60dfe488e38913b0dd467c23"
+        },
+        "FI-8": {
+          "edits": 16,
+          "no_double_min": 16,
+          "initially_missing": 11,
+          "non_A30_repair_cells": 11,
+          "A30_collision_only_oracle": 16,
+          "cipher_sha256": "4c1ef485459131f5d53a49616cc2674071917323a7c657d650f0009e89dc3654"
+        },
+        "FI-9": {
+          "edits": 22,
+          "no_double_min": 22,
+          "initially_missing": 8,
+          "non_A30_repair_cells": 20,
+          "A30_collision_only_oracle": 22,
+          "cipher_sha256": "101779d800428612b08849d3b09300c6deea28c458bb07d7848e80e5a0a8def4"
+        },
+        "FI-10": {
+          "edits": 18,
+          "no_double_min": 18,
+          "initially_missing": 8,
+          "non_A30_repair_cells": 16,
+          "A30_collision_only_oracle": 18,
+          "cipher_sha256": "a859461a4f43cf56284f264bf9b977de412b3b71d9c097f5996bc024da552b20"
+        }
+      }
+    }
+  }
+}

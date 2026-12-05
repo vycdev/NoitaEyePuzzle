@@ -1,0 +1,1117 @@
+{
+  "freeze": {
+    "utc": "2026-12-05T12:10:18Z",
+    "protocol_sha256": "0d8a3b643ece8f6c85d36369966e8707f0736e51c509a45d58309e73d514e814",
+    "seed": 2026120541901,
+    "n": 1999,
+    "scripts": {
+      "wheel.py": "999047042c46db27addf3479ac2489d7a19f4ff3ad4f70ad22b83f44629915d3",
+      "trial.py": "9606eacaaff395210f5c42cd9154761db9940669aed8e3efbeb6e0d81a380ba3",
+      "relabel.py": "310dbac04190ba76a405cfe297c7feb34bcdd17e143f28fba5f86a030ec86cc9"
+    }
+  },
+  "seconds": 6.650393583113328,
+  "end_utc": "2026-12-05T12:10:25Z",
+  "hashes": {
+    "data/derived/trigrams.csv": "5b29cbef844adecf90b8c77ee9f9a47b125c26d78c91017bce0d432a6d38a466",
+    "data/derived/messages.json": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08",
+    "notes/EYE_PASSAGE_CONTEXT_ATLAS_20261029.md": "23ea8cca8bb96d5bee26eada1702ffeadc6b15424a71be80dd795fcb53dbbf40",
+    "data/reference_texts/kalevala_english_pg5186.txt": "e98322160b0161120f0d0ceda251ca7f12a38915d33db6d9517734f4489d6017",
+    "data/reference_texts/kalevala_finnish_pg7000.txt": "23e57fdc123b738f49e31a68ceef2b74b77a83baa0359ffd820f682905283631"
+  },
+  "menu": {
+    "track-panel-MWYA": {
+      "A30": 388,
+      "EN-pairs": 71,
+      "FI-pairs": 44,
+      "atlas-copy": 4,
+      "atlas-opportunities": 315
+    },
+    "track-panel-ESA": {
+      "A30": 351,
+      "EN-pairs": 58,
+      "FI-pairs": 39,
+      "atlas-copy": 7,
+      "atlas-opportunities": 315
+    },
+    "track-row-MWYA": {
+      "A30": 400,
+      "EN-pairs": 98,
+      "FI-pairs": 59,
+      "atlas-copy": 4,
+      "atlas-opportunities": 307
+    },
+    "track-row-ESA": {
+      "A30": 362,
+      "EN-pairs": 61,
+      "FI-pairs": 44,
+      "atlas-copy": 1,
+      "atlas-opportunities": 307
+    },
+    "together-panel-MWYA": {
+      "A30": 387,
+      "EN-pairs": 76,
+      "FI-pairs": 46,
+      "atlas-copy": 1,
+      "atlas-opportunities": 312
+    },
+    "together-panel-ESA": {
+      "A30": 362,
+      "EN-pairs": 59,
+      "FI-pairs": 39,
+      "atlas-copy": 3,
+      "atlas-opportunities": 312
+    },
+    "together-row-MWYA": {
+      "A30": 378,
+      "EN-pairs": 75,
+      "FI-pairs": 61,
+      "atlas-copy": 2,
+      "atlas-opportunities": 320
+    },
+    "together-row-ESA": {
+      "A30": 348,
+      "EN-pairs": 56,
+      "FI-pairs": 36,
+      "atlas-copy": 4,
+      "atlas-opportunities": 320
+    }
+  },
+  "tests": {
+    "A30": {
+      "eye": 400,
+      "null_min": 346,
+      "null_max": 441,
+      "tail": 0.233,
+      "holm": 0.932
+    },
+    "EN-pairs": {
+      "eye": 98,
+      "null_min": 64,
+      "null_max": 123,
+      "tail": 0.093,
+      "holm": 0.46499999999999997
+    },
+    "FI-pairs": {
+      "eye": 61,
+      "null_min": 39,
+      "null_max": 92,
+      "tail": 0.562,
+      "holm": 1.0
+    },
+    "atlas-copy": {
+      "eye": 7,
+      "null_min": 2,
+      "null_max": 15,
+      "tail": 0.499,
+      "holm": 1.0
+    },
+    "track-A30-gain": {
+      "eye": 22,
+      "null_min": -35,
+      "null_max": 76,
+      "tail": 0.436,
+      "holm": 1.0
+    }
+  },
+  "source_positives": {
+    "EN-track-panel-MWYA-ordered": {
+      "correct_counts": [
+        1018,
+        1009,
+        772,
+        20
+      ],
+      "positive_tails": [
+        0.005,
+        0.005,
+        0.005,
+        0.005
+      ],
+      "possible_copies": 313,
+      "null_max_ranges": [
+        [
+          358,
+          59,
+          45,
+          3,
+          -50
+        ],
+        [
+          482,
+          143,
+          109,
+          11,
+          137
+        ]
+      ]
+    },
+    "EN-track-panel-MWYA-copied": {
+      "correct_counts": [
+        1018,
+        1009,
+        769,
+        312
+      ],
+      "positive_tails": [
+        0.005,
+        0.005,
+        0.005,
+        0.005
+      ],
+      "possible_copies": 312,
+      "null_max_ranges": [
+        [
+          359,
+          67,
+          46,
+          3,
+          -47
+        ],
+        [
+          491,
+          142,
+          111,
+          16,
+          125
+        ]
+      ]
+    },
+    "EN-track-panel-ESA-ordered": {
+      "correct_counts": [
+        1018,
+        1009,
+        772,
+        20
+      ],
+      "positive_tails": [
+        0.005,
+        0.005,
+        0.005,
+        0.005
+      ],
+      "possible_copies": 313,
+      "null_max_ranges": [
+        [
+          357,
+          65,
+          46,
+          3,
+          -37
+        ],
+        [
+          486,
+          148,
+          115,
+          12,
+          150
+        ]
+      ]
+    },
+    "EN-track-panel-ESA-copied": {
+      "correct_counts": [
+        1018,
+        1009,
+        769,
+        312
+      ],
+      "positive_tails": [
+        0.005,
+        0.005,
+        0.005,
+        0.005
+      ],
+      "possible_copies": 312,
+      "null_max_ranges": [
+        [
+          364,
+          66,
+          46,
+          3,
+          -34
+        ],
+        [
+          500,
+          142,
+          116,
+          13,
+          153
+        ]
+      ]
+    },
+    "EN-track-row-MWYA-ordered": {
+      "correct_counts": [
+        1018,
+        1009,
+        772,
+        21
+      ],
+      "positive_tails": [
+        0.005,
+        0.005,
+        0.005,
+        0.005
+      ],
+      "possible_copies": 302,
+      "null_max_ranges": [
+        [
+          338,
+          61,
+          45,
+          3,
+          -51
+        ],
+        [
+          495,
+          132,
+          109,
+          12,
+          107
+        ]
+      ]
+    },
+    "EN-track-row-MWYA-copied": {
+      "correct_counts": [
+        1018,
+        1009,
+        769,
+        303
+      ],
+      "positive_tails": [
+        0.005,
+        0.005,
+        0.005,
+        0.005
+      ],
+      "possible_copies": 303,
+      "null_max_ranges": [
+        [
+          349,
+          60,
+          44,
+          3,
+          -47
+        ],
+        [
+          480,
+          130,
+          105,
+          15,
+          106
+        ]
+      ]
+    },
+    "EN-track-row-ESA-ordered": {
+      "correct_counts": [
+        1018,
+        1009,
+        772,
+        21
+      ],
+      "positive_tails": [
+        0.005,
+        0.005,
+        0.005,
+        0.005
+      ],
+      "possible_copies": 302,
+      "null_max_ranges": [
+        [
+          365,
+          69,
+          45,
+          4,
+          -47
+        ],
+        [
+          499,
+          144,
+          117,
+          11,
+          143
+        ]
+      ]
+    },
+    "EN-track-row-ESA-copied": {
+      "correct_counts": [
+        1018,
+        1009,
+        769,
+        304
+      ],
+      "positive_tails": [
+        0.005,
+        0.005,
+        0.005,
+        0.005
+      ],
+      "possible_copies": 304,
+      "null_max_ranges": [
+        [
+          362,
+          65,
+          46,
+          3,
+          -39
+        ],
+        [
+          507,
+          144,
+          103,
+          14,
+          135
+        ]
+      ]
+    },
+    "EN-together-panel-MWYA-ordered": {
+      "correct_counts": [
+        1018,
+        1009,
+        772,
+        21
+      ],
+      "positive_tails": [
+        0.005,
+        0.005,
+        0.005,
+        0.005
+      ],
+      "possible_copies": 309,
+      "null_max_ranges": [
+        [
+          349,
+          63,
+          45,
+          3,
+          -45
+        ],
+        [
+          487,
+          148,
+          97,
+          12,
+          123
+        ]
+      ]
+    },
+    "EN-together-panel-MWYA-copied": {
+      "correct_counts": [
+        1018,
+        1009,
+        769,
+        308
+      ],
+      "positive_tails": [
+        0.005,
+        0.005,
+        0.005,
+        0.005
+      ],
+      "possible_copies": 308,
+      "null_max_ranges": [
+        [
+          351,
+          65,
+          44,
+          3,
+          -40
+        ],
+        [
+          503,
+          147,
+          105,
+          14,
+          122
+        ]
+      ]
+    },
+    "EN-together-panel-ESA-ordered": {
+      "correct_counts": [
+        1018,
+        1009,
+        772,
+        21
+      ],
+      "positive_tails": [
+        0.005,
+        0.005,
+        0.005,
+        0.005
+      ],
+      "possible_copies": 304,
+      "null_max_ranges": [
+        [
+          354,
+          61,
+          46,
+          3,
+          -34
+        ],
+        [
+          499,
+          159,
+          103,
+          12,
+          124
+        ]
+      ]
+    },
+    "EN-together-panel-ESA-copied": {
+      "correct_counts": [
+        1018,
+        1009,
+        769,
+        308
+      ],
+      "positive_tails": [
+        0.005,
+        0.005,
+        0.005,
+        0.005
+      ],
+      "possible_copies": 308,
+      "null_max_ranges": [
+        [
+          357,
+          64,
+          43,
+          4,
+          -36
+        ],
+        [
+          505,
+          149,
+          119,
+          16,
+          143
+        ]
+      ]
+    },
+    "EN-together-row-MWYA-ordered": {
+      "correct_counts": [
+        1018,
+        1009,
+        772,
+        20
+      ],
+      "positive_tails": [
+        0.005,
+        0.005,
+        0.005,
+        0.005
+      ],
+      "possible_copies": 314,
+      "null_max_ranges": [
+        [
+          355,
+          63,
+          46,
+          3,
+          -37
+        ],
+        [
+          488,
+          136,
+          118,
+          12,
+          136
+        ]
+      ]
+    },
+    "EN-together-row-MWYA-copied": {
+      "correct_counts": [
+        1018,
+        1009,
+        769,
+        315
+      ],
+      "positive_tails": [
+        0.005,
+        0.005,
+        0.005,
+        0.005
+      ],
+      "possible_copies": 315,
+      "null_max_ranges": [
+        [
+          349,
+          68,
+          44,
+          3,
+          -31
+        ],
+        [
+          481,
+          138,
+          110,
+          15,
+          115
+        ]
+      ]
+    },
+    "EN-together-row-ESA-ordered": {
+      "correct_counts": [
+        1018,
+        1009,
+        772,
+        20
+      ],
+      "positive_tails": [
+        0.005,
+        0.005,
+        0.005,
+        0.005
+      ],
+      "possible_copies": 314,
+      "null_max_ranges": [
+        [
+          357,
+          66,
+          48,
+          4,
+          -32
+        ],
+        [
+          504,
+          160,
+          123,
+          12,
+          119
+        ]
+      ]
+    },
+    "EN-together-row-ESA-copied": {
+      "correct_counts": [
+        1018,
+        1009,
+        769,
+        317
+      ],
+      "positive_tails": [
+        0.005,
+        0.005,
+        0.005,
+        0.005
+      ],
+      "possible_copies": 317,
+      "null_max_ranges": [
+        [
+          360,
+          61,
+          49,
+          3,
+          -22
+        ],
+        [
+          509,
+          155,
+          119,
+          14,
+          122
+        ]
+      ]
+    },
+    "FI-track-panel-MWYA-ordered": {
+      "correct_counts": [
+        1018,
+        944,
+        1009,
+        22
+      ],
+      "positive_tails": [
+        0.005,
+        0.005,
+        0.005,
+        0.005
+      ],
+      "possible_copies": 312,
+      "null_max_ranges": [
+        [
+          331,
+          58,
+          40,
+          3,
+          -28
+        ],
+        [
+          467,
+          142,
+          116,
+          12,
+          127
+        ]
+      ]
+    },
+    "FI-track-panel-MWYA-copied": {
+      "correct_counts": [
+        1018,
+        963,
+        1009,
+        312
+      ],
+      "positive_tails": [
+        0.005,
+        0.005,
+        0.005,
+        0.005
+      ],
+      "possible_copies": 312,
+      "null_max_ranges": [
+        [
+          339,
+          56,
+          36,
+          3,
+          -43
+        ],
+        [
+          478,
+          137,
+          121,
+          13,
+          106
+        ]
+      ]
+    },
+    "FI-track-panel-ESA-ordered": {
+      "correct_counts": [
+        1018,
+        944,
+        1009,
+        20
+      ],
+      "positive_tails": [
+        0.005,
+        0.005,
+        0.005,
+        0.005
+      ],
+      "possible_copies": 305,
+      "null_max_ranges": [
+        [
+          353,
+          60,
+          49,
+          3,
+          -23
+        ],
+        [
+          488,
+          141,
+          113,
+          12,
+          123
+        ]
+      ]
+    },
+    "FI-track-panel-ESA-copied": {
+      "correct_counts": [
+        1018,
+        963,
+        1009,
+        311
+      ],
+      "positive_tails": [
+        0.005,
+        0.005,
+        0.005,
+        0.005
+      ],
+      "possible_copies": 311,
+      "null_max_ranges": [
+        [
+          358,
+          66,
+          47,
+          3,
+          -32
+        ],
+        [
+          490,
+          154,
+          114,
+          12,
+          121
+        ]
+      ]
+    },
+    "FI-track-row-MWYA-ordered": {
+      "correct_counts": [
+        1018,
+        944,
+        1009,
+        21
+      ],
+      "positive_tails": [
+        0.005,
+        0.005,
+        0.005,
+        0.005
+      ],
+      "possible_copies": 306,
+      "null_max_ranges": [
+        [
+          351,
+          63,
+          45,
+          4,
+          -34
+        ],
+        [
+          498,
+          142,
+          108,
+          12,
+          117
+        ]
+      ]
+    },
+    "FI-track-row-MWYA-copied": {
+      "correct_counts": [
+        1018,
+        963,
+        1009,
+        305
+      ],
+      "positive_tails": [
+        0.005,
+        0.005,
+        0.005,
+        0.005
+      ],
+      "possible_copies": 305,
+      "null_max_ranges": [
+        [
+          339,
+          67,
+          41,
+          4,
+          -25
+        ],
+        [
+          483,
+          143,
+          105,
+          12,
+          102
+        ]
+      ]
+    },
+    "FI-track-row-ESA-ordered": {
+      "correct_counts": [
+        1018,
+        944,
+        1009,
+        20
+      ],
+      "positive_tails": [
+        0.005,
+        0.005,
+        0.005,
+        0.005
+      ],
+      "possible_copies": 304,
+      "null_max_ranges": [
+        [
+          362,
+          69,
+          50,
+          3,
+          -24
+        ],
+        [
+          494,
+          156,
+          126,
+          12,
+          120
+        ]
+      ]
+    },
+    "FI-track-row-ESA-copied": {
+      "correct_counts": [
+        1018,
+        963,
+        1009,
+        303
+      ],
+      "positive_tails": [
+        0.005,
+        0.005,
+        0.005,
+        0.005
+      ],
+      "possible_copies": 303,
+      "null_max_ranges": [
+        [
+          360,
+          67,
+          44,
+          3,
+          -24
+        ],
+        [
+          497,
+          144,
+          126,
+          14,
+          117
+        ]
+      ]
+    },
+    "FI-together-panel-MWYA-ordered": {
+      "correct_counts": [
+        1018,
+        944,
+        1009,
+        19
+      ],
+      "positive_tails": [
+        0.005,
+        0.005,
+        0.005,
+        0.005
+      ],
+      "possible_copies": 309,
+      "null_max_ranges": [
+        [
+          351,
+          62,
+          39,
+          4,
+          -35
+        ],
+        [
+          488,
+          151,
+          111,
+          13,
+          113
+        ]
+      ]
+    },
+    "FI-together-panel-MWYA-copied": {
+      "correct_counts": [
+        1018,
+        963,
+        1009,
+        302
+      ],
+      "positive_tails": [
+        0.005,
+        0.005,
+        0.005,
+        0.005
+      ],
+      "possible_copies": 302,
+      "null_max_ranges": [
+        [
+          351,
+          61,
+          41,
+          3,
+          -28
+        ],
+        [
+          467,
+          145,
+          109,
+          15,
+          123
+        ]
+      ]
+    },
+    "FI-together-panel-ESA-ordered": {
+      "correct_counts": [
+        1018,
+        944,
+        1009,
+        20
+      ],
+      "positive_tails": [
+        0.005,
+        0.005,
+        0.005,
+        0.005
+      ],
+      "possible_copies": 308,
+      "null_max_ranges": [
+        [
+          348,
+          58,
+          45,
+          3,
+          -23
+        ],
+        [
+          497,
+          137,
+          106,
+          11,
+          133
+        ]
+      ]
+    },
+    "FI-together-panel-ESA-copied": {
+      "correct_counts": [
+        1018,
+        963,
+        1009,
+        311
+      ],
+      "positive_tails": [
+        0.005,
+        0.005,
+        0.005,
+        0.005
+      ],
+      "possible_copies": 311,
+      "null_max_ranges": [
+        [
+          356,
+          61,
+          46,
+          3,
+          -30
+        ],
+        [
+          498,
+          143,
+          113,
+          16,
+          131
+        ]
+      ]
+    },
+    "FI-together-row-MWYA-ordered": {
+      "correct_counts": [
+        1018,
+        944,
+        1009,
+        21
+      ],
+      "positive_tails": [
+        0.005,
+        0.005,
+        0.005,
+        0.005
+      ],
+      "possible_copies": 317,
+      "null_max_ranges": [
+        [
+          337,
+          58,
+          41,
+          3,
+          -31
+        ],
+        [
+          468,
+          146,
+          103,
+          11,
+          121
+        ]
+      ]
+    },
+    "FI-together-row-MWYA-copied": {
+      "correct_counts": [
+        1018,
+        963,
+        1009,
+        312
+      ],
+      "positive_tails": [
+        0.005,
+        0.005,
+        0.005,
+        0.005
+      ],
+      "possible_copies": 312,
+      "null_max_ranges": [
+        [
+          341,
+          59,
+          42,
+          4,
+          -37
+        ],
+        [
+          479,
+          152,
+          108,
+          11,
+          110
+        ]
+      ]
+    },
+    "FI-together-row-ESA-ordered": {
+      "correct_counts": [
+        1018,
+        944,
+        1009,
+        22
+      ],
+      "positive_tails": [
+        0.005,
+        0.005,
+        0.005,
+        0.005
+      ],
+      "possible_copies": 313,
+      "null_max_ranges": [
+        [
+          351,
+          56,
+          45,
+          2,
+          -45
+        ],
+        [
+          491,
+          144,
+          121,
+          12,
+          121
+        ]
+      ]
+    },
+    "FI-together-row-ESA-copied": {
+      "correct_counts": [
+        1018,
+        963,
+        1009,
+        317
+      ],
+      "positive_tails": [
+        0.005,
+        0.005,
+        0.005,
+        0.005
+      ],
+      "possible_copies": 317,
+      "null_max_ranges": [
+        [
+          350,
+          62,
+          46,
+          3,
+          -48
+        ],
+        [
+          494,
+          145,
+          115,
+          14,
+          125
+        ]
+      ]
+    }
+  },
+  "calibrated_copy": [
+    "panel",
+    "row"
+  ],
+  "invariance_checked": 32,
+  "scalar_checked": 9
+}
