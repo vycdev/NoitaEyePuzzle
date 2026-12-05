@@ -1,0 +1,66 @@
+--- screen_initial.py
++++ screen.py
+@@ -10,6 +10,8 @@
+ from collections import Counter
+ from pathlib import Path
+ from random import Random
++
++from conditional import ConditionalShuffle
+ 
+ ROOT = Path(__file__).resolve().parents[3]
+ ATLAS = ROOT / "notes/EYE_PASSAGE_CONTEXT_ATLAS_20261029.md"
+@@ -74,7 +76,7 @@
+     return literal, reordered
+ 
+ 
+-def draw_null(word, seed):
++def draw_null(word, seed, conditioned=False):
+     original = sorted(word)
+     expected = Counter(word)
+     rng = Random(seed)
+@@ -82,22 +84,28 @@
+     width_frequency = Counter()
+     proposals = 0
+     identities = 0
++    sampler = ConditionalShuffle(word) if conditioned else None
+     for _ in range(DRAWS):
+-        for _ in range(ATTEMPT_CAP):
+-            sample = original.copy()
+-            rng.shuffle(sample)
+-            proposals += 1
+-            if no_doubles(sample):
+-                break
++        if sampler is not None:
++            sample, attempts = sampler.draw(rng, ATTEMPT_CAP)
++            proposals += attempts
+         else:
+-            raise TimeoutError(f"no accepted shuffle: {seed}")
+-        assert Counter(sample) == expected
++            for _ in range(ATTEMPT_CAP):
++                sample = original.copy()
++                rng.shuffle(sample)
++                proposals += 1
++                if no_doubles(sample):
++                    break
++            else:
++                raise TimeoutError(f"no accepted shuffle: {seed}")
++        assert Counter(sample) == expected and no_doubles(sample)
+         identities += sample == word
+         _, _, rows = census(sample)
+         scores[metric(rows)] += 1
+         width_frequency.update(map(tuple, hits(rows)))
+     return {
+         "seed": seed, "draws": DRAWS, "proposals": proposals, "identity_draws": identities,
++        "sampler": "conditioned" if conditioned else "shuffle_rejection",
+         "scores": [[*score, count] for score, count in sorted(scores.items())],
+         "width_frequencies": [[*key, count] for key, count in sorted(width_frequency.items())],
+     }
+@@ -150,7 +158,7 @@
+         neg_menu = census(near)[2]
+         expected = [[w * d, "reordered"] for d in range(k - 1, 0, -1) if k % d == 0]
+         assert hits(pos_menu) == expected and not hits(neg_menu)
+-        bank = draw_null(positive, f"W323|plant-null|{k}|{w}")
++        bank = draw_null(positive, f"W323|plant-null|{k}|{w}", conditioned=True)
+         output.append({
+             "k": k, "width": w, "bag_counts": counts, "exchange": exchange,
+             "positive": positive, "near": near,
