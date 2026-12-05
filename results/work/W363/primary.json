@@ -1,0 +1,1521 @@
+{
+  "reveal_utc": "2026-12-05T04:10:14Z",
+  "seconds": {
+    "prepare": 3.9098429589999997,
+    "score": 16.488115915999998,
+    "replay": 32.734135292,
+    "evaluate": 2.695578709
+  },
+  "menu": [
+    "spaced-10",
+    "spaced-20",
+    "spaced-50",
+    "unspaced-10",
+    "unspaced-20",
+    "unspaced-50"
+  ],
+  "replicates": {
+    "histogram": 32,
+    "block_label": 999,
+    "bootstrap": 10000
+  },
+  "source_pins": {
+    "EN": {
+      "sha256": "e98322160b0161120f0d0ceda251ca7f12a38915d33db6d9517734f4489d6017",
+      "bytes": 870311
+    },
+    "FI": {
+      "sha256": "23e57fdc123b738f49e31a68ceef2b74b77a83baa0359ffd820f682905283631",
+      "bytes": 658382
+    },
+    "KIVI": {
+      "sha256": "b87d2858e94d87c346b99efc3a8346c8344d2a0a99ed0ca2eb04cba82e313db7",
+      "bytes": 691477
+    }
+  },
+  "source_alphabets": {
+    "EN": {
+      "spaced": " ABCDEFGHIJKLMNOPQRSTUVWXYZÈÉ",
+      "unspaced": "ABCDEFGHIJKLMNOPQRSTUVWXYZÈÉ"
+    },
+    "FI": {
+      "spaced": " AEGHIJKLMNOPRSTUVYÄÖ",
+      "unspaced": "AEGHIJKLMNOPRSTUVYÄÖ"
+    },
+    "KIVI": {
+      "spaced": " ABCDEFGHIJKLMNOPRSTUVYZÄÖ",
+      "unspaced": "ABCDEFGHIJKLMNOPRSTUVYZÄÖ"
+    }
+  },
+  "evaluation_counts": {
+    "EN": {
+      "26": 4,
+      "27": 4,
+      "28": 4,
+      "29": 4,
+      "30": 4,
+      "31": 4,
+      "32": 4,
+      "33": 4,
+      "34": 4,
+      "35": 4,
+      "36": 4,
+      "37": 4,
+      "38": 4,
+      "39": 4,
+      "40": 4,
+      "41": 4,
+      "42": 4,
+      "43": 4,
+      "44": 4,
+      "45": 4,
+      "46": 4,
+      "47": 3,
+      "48": 3,
+      "49": 3,
+      "50": 3
+    },
+    "FI": {
+      "26": 4,
+      "27": 4,
+      "28": 4,
+      "29": 4,
+      "30": 4,
+      "31": 4,
+      "32": 4,
+      "33": 4,
+      "34": 4,
+      "35": 4,
+      "36": 4,
+      "37": 4,
+      "38": 4,
+      "39": 4,
+      "40": 4,
+      "41": 4,
+      "42": 4,
+      "43": 4,
+      "44": 4,
+      "45": 4,
+      "46": 4,
+      "47": 3,
+      "48": 3,
+      "49": 3,
+      "50": 3
+    },
+    "KIVI": {
+      "14": 29,
+      "11": 20,
+      "10": 5,
+      "13": 28,
+      "12": 14
+    }
+  },
+  "qualification": [],
+  "results": {
+    "epic": {
+      "spaced-10": {
+        "natural": {
+          "repeat": {
+            "EN": {
+              "hits": 76,
+              "ties": 0,
+              "n": 96,
+              "accuracy": 0.7916666666666666
+            },
+            "FI": {
+              "hits": 53,
+              "ties": 0,
+              "n": 96,
+              "accuracy": 0.5520833333333334
+            },
+            "balanced": 0.671875
+          },
+          "distinct": {
+            "EN": {
+              "hits": 72,
+              "ties": 0,
+              "n": 96,
+              "accuracy": 0.75
+            },
+            "FI": {
+              "hits": 46,
+              "ties": 0,
+              "n": 96,
+              "accuracy": 0.4791666666666667
+            },
+            "balanced": 0.6145833333333334
+          },
+          "known": {
+            "EN": {
+              "hits": 93,
+              "ties": 0,
+              "n": 96,
+              "accuracy": 0.96875
+            },
+            "FI": {
+              "hits": 96,
+              "ties": 0,
+              "n": 96,
+              "accuracy": 1.0
+            },
+            "balanced": 0.984375
+          }
+        },
+        "histogram": {
+          "EN": {
+            "unchanged_shape": 259,
+            "n": 3072,
+            "repeat_mean": 0.6223958333333334,
+            "predictions_unchanged": 1896,
+            "distinct_mean": 0.75
+          },
+          "FI": {
+            "unchanged_shape": 143,
+            "n": 3072,
+            "repeat_mean": 0.5260416666666666,
+            "predictions_unchanged": 1846,
+            "distinct_mean": 0.4791666666666667
+          },
+          "repeat_balanced": [
+            0.5161458333333334,
+            0.5755208333333333,
+            0.6233072916666667
+          ],
+          "repeat_balanced_range": [
+            0.5,
+            0.6354166666666666
+          ]
+        },
+        "block_label_null": {
+          "repeat": {
+            "quantiles": [
+              0.4114583333333333,
+              0.4947916666666667,
+              0.5989583333333334
+            ],
+            "inclusive_max_tail": 0.006
+          },
+          "distinct": {
+            "quantiles": [
+              0.4166666666666667,
+              0.5,
+              0.59375
+            ],
+            "inclusive_max_tail": 0.041
+          },
+          "known": {
+            "quantiles": [
+              0.3072916666666667,
+              0.5052083333333334,
+              0.6927083333333334
+            ],
+            "inclusive_max_tail": 0.001
+          }
+        },
+        "bootstrap": {
+          "repeat": [
+            0.6105263157894737,
+            0.6735767991407089,
+            0.7291666666666666
+          ],
+          "distinct": [
+            0.5412371134020618,
+            0.6145833333333334,
+            0.6894736842105263
+          ],
+          "known": [
+            0.9646464646464646,
+            0.9845360824742269,
+            1.0
+          ]
+        },
+        "repeat_advantage_over_distinct": 0.05729166666666663,
+        "qualifies": false
+      },
+      "spaced-20": {
+        "natural": {
+          "repeat": {
+            "EN": {
+              "hits": 66,
+              "ties": 0,
+              "n": 96,
+              "accuracy": 0.6875
+            },
+            "FI": {
+              "hits": 71,
+              "ties": 0,
+              "n": 96,
+              "accuracy": 0.7395833333333334
+            },
+            "balanced": 0.7135416666666667
+          },
+          "distinct": {
+            "EN": {
+              "hits": 61,
+              "ties": 0,
+              "n": 96,
+              "accuracy": 0.6354166666666666
+            },
+            "FI": {
+              "hits": 58,
+              "ties": 0,
+              "n": 96,
+              "accuracy": 0.6041666666666666
+            },
+            "balanced": 0.6197916666666666
+          },
+          "known": {
+            "EN": {
+              "hits": 96,
+              "ties": 0,
+              "n": 96,
+              "accuracy": 1.0
+            },
+            "FI": {
+              "hits": 96,
+              "ties": 0,
+              "n": 96,
+              "accuracy": 1.0
+            },
+            "balanced": 1.0
+          }
+        },
+        "histogram": {
+          "EN": {
+            "unchanged_shape": 0,
+            "n": 3072,
+            "repeat_mean": 0.2828776041666667,
+            "predictions_unchanged": 1319,
+            "distinct_mean": 0.6354166666666666
+          },
+          "FI": {
+            "unchanged_shape": 0,
+            "n": 3072,
+            "repeat_mean": 0.76171875,
+            "predictions_unchanged": 1952,
+            "distinct_mean": 0.6041666666666666
+          },
+          "repeat_balanced": [
+            0.4692708333333333,
+            0.5260416666666666,
+            0.563671875
+          ],
+          "repeat_balanced_range": [
+            0.453125,
+            0.5677083333333334
+          ]
+        },
+        "block_label_null": {
+          "repeat": {
+            "quantiles": [
+              0.4010416666666667,
+              0.5052083333333334,
+              0.609375
+            ],
+            "inclusive_max_tail": 0.001
+          },
+          "distinct": {
+            "quantiles": [
+              0.4114583333333333,
+              0.4947916666666667,
+              0.5786458333333329
+            ],
+            "inclusive_max_tail": 0.036
+          },
+          "known": {
+            "quantiles": [
+              0.3119791666666667,
+              0.5104166666666666,
+              0.6979166666666666
+            ],
+            "inclusive_max_tail": 0.001
+          }
+        },
+        "bootstrap": {
+          "repeat": [
+            0.654639175257732,
+            0.7142857142857143,
+            0.7680412371134021
+          ],
+          "distinct": [
+            0.546875,
+            0.6197916666666666,
+            0.6907408422899756
+          ],
+          "known": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "repeat_advantage_over_distinct": 0.09375000000000011,
+        "qualifies": false
+      },
+      "spaced-50": {
+        "natural": {
+          "repeat": {
+            "EN": {
+              "hits": 76,
+              "ties": 0,
+              "n": 96,
+              "accuracy": 0.7916666666666666
+            },
+            "FI": {
+              "hits": 70,
+              "ties": 0,
+              "n": 96,
+              "accuracy": 0.7291666666666666
+            },
+            "balanced": 0.7604166666666666
+          },
+          "distinct": {
+            "EN": {
+              "hits": 57,
+              "ties": 0,
+              "n": 96,
+              "accuracy": 0.59375
+            },
+            "FI": {
+              "hits": 75,
+              "ties": 0,
+              "n": 96,
+              "accuracy": 0.78125
+            },
+            "balanced": 0.6875
+          },
+          "known": {
+            "EN": {
+              "hits": 96,
+              "ties": 0,
+              "n": 96,
+              "accuracy": 1.0
+            },
+            "FI": {
+              "hits": 96,
+              "ties": 0,
+              "n": 96,
+              "accuracy": 1.0
+            },
+            "balanced": 1.0
+          }
+        },
+        "histogram": {
+          "EN": {
+            "unchanged_shape": 0,
+            "n": 3072,
+            "repeat_mean": 0.08561197916666667,
+            "predictions_unchanged": 789,
+            "distinct_mean": 0.59375
+          },
+          "FI": {
+            "unchanged_shape": 0,
+            "n": 3072,
+            "repeat_mean": 0.921875,
+            "predictions_unchanged": 2152,
+            "distinct_mean": 0.78125
+          },
+          "repeat_balanced": [
+            0.465234375,
+            0.5104166666666666,
+            0.5376302083333333
+          ],
+          "repeat_balanced_range": [
+            0.453125,
+            0.5416666666666666
+          ]
+        },
+        "block_label_null": {
+          "repeat": {
+            "quantiles": [
+              0.3854166666666667,
+              0.5,
+              0.625
+            ],
+            "inclusive_max_tail": 0.001
+          },
+          "distinct": {
+            "quantiles": [
+              0.3958333333333333,
+              0.5,
+              0.5942708333333329
+            ],
+            "inclusive_max_tail": 0.003
+          },
+          "known": {
+            "quantiles": [
+              0.3119791666666667,
+              0.5104166666666666,
+              0.6979166666666666
+            ],
+            "inclusive_max_tail": 0.001
+          }
+        },
+        "bootstrap": {
+          "repeat": [
+            0.7021276595744681,
+            0.7606382978723404,
+            0.8158029001074112
+          ],
+          "distinct": [
+            0.6182795698924731,
+            0.6875,
+            0.7602040816326531
+          ],
+          "known": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "repeat_advantage_over_distinct": 0.07291666666666663,
+        "qualifies": false
+      },
+      "unspaced-10": {
+        "natural": {
+          "repeat": {
+            "EN": {
+              "hits": 69,
+              "ties": 0,
+              "n": 96,
+              "accuracy": 0.71875
+            },
+            "FI": {
+              "hits": 60,
+              "ties": 0,
+              "n": 96,
+              "accuracy": 0.625
+            },
+            "balanced": 0.671875
+          },
+          "distinct": {
+            "EN": {
+              "hits": 72,
+              "ties": 0,
+              "n": 96,
+              "accuracy": 0.75
+            },
+            "FI": {
+              "hits": 59,
+              "ties": 0,
+              "n": 96,
+              "accuracy": 0.6145833333333334
+            },
+            "balanced": 0.6822916666666667
+          },
+          "known": {
+            "EN": {
+              "hits": 91,
+              "ties": 0,
+              "n": 96,
+              "accuracy": 0.9479166666666666
+            },
+            "FI": {
+              "hits": 96,
+              "ties": 0,
+              "n": 96,
+              "accuracy": 1.0
+            },
+            "balanced": 0.9739583333333333
+          }
+        },
+        "histogram": {
+          "EN": {
+            "unchanged_shape": 344,
+            "n": 3072,
+            "repeat_mean": 0.6341145833333334,
+            "predictions_unchanged": 1914,
+            "distinct_mean": 0.75
+          },
+          "FI": {
+            "unchanged_shape": 41,
+            "n": 3072,
+            "repeat_mean": 0.576171875,
+            "predictions_unchanged": 1852,
+            "distinct_mean": 0.6145833333333334
+          },
+          "repeat_balanced": [
+            0.5653645833333334,
+            0.6067708333333333,
+            0.6493489583333334
+          ],
+          "repeat_balanced_range": [
+            0.5572916666666666,
+            0.6614583333333334
+          ]
+        },
+        "block_label_null": {
+          "repeat": {
+            "quantiles": [
+              0.4114583333333333,
+              0.4947916666666667,
+              0.5885416666666666
+            ],
+            "inclusive_max_tail": 0.006
+          },
+          "distinct": {
+            "quantiles": [
+              0.4114583333333333,
+              0.4947916666666667,
+              0.5989583333333334
+            ],
+            "inclusive_max_tail": 0.003
+          },
+          "known": {
+            "quantiles": [
+              0.3171875,
+              0.5052083333333334,
+              0.6927083333333334
+            ],
+            "inclusive_max_tail": 0.001
+          }
+        },
+        "bootstrap": {
+          "repeat": [
+            0.6134020618556701,
+            0.6720430107526881,
+            0.7287234042553191
+          ],
+          "distinct": [
+            0.6223404255319149,
+            0.6822916666666666,
+            0.7445652173913043
+          ],
+          "known": [
+            0.953125,
+            0.9742268041237113,
+            0.9945054945054945
+          ]
+        },
+        "repeat_advantage_over_distinct": -0.01041666666666674,
+        "qualifies": false
+      },
+      "unspaced-20": {
+        "natural": {
+          "repeat": {
+            "EN": {
+              "hits": 76,
+              "ties": 0,
+              "n": 96,
+              "accuracy": 0.7916666666666666
+            },
+            "FI": {
+              "hits": 63,
+              "ties": 0,
+              "n": 96,
+              "accuracy": 0.65625
+            },
+            "balanced": 0.7239583333333333
+          },
+          "distinct": {
+            "EN": {
+              "hits": 72,
+              "ties": 0,
+              "n": 96,
+              "accuracy": 0.75
+            },
+            "FI": {
+              "hits": 71,
+              "ties": 0,
+              "n": 96,
+              "accuracy": 0.7395833333333334
+            },
+            "balanced": 0.7447916666666667
+          },
+          "known": {
+            "EN": {
+              "hits": 96,
+              "ties": 0,
+              "n": 96,
+              "accuracy": 1.0
+            },
+            "FI": {
+              "hits": 96,
+              "ties": 0,
+              "n": 96,
+              "accuracy": 1.0
+            },
+            "balanced": 1.0
+          }
+        },
+        "histogram": {
+          "EN": {
+            "unchanged_shape": 0,
+            "n": 3072,
+            "repeat_mean": 0.501953125,
+            "predictions_unchanged": 1700,
+            "distinct_mean": 0.75
+          },
+          "FI": {
+            "unchanged_shape": 0,
+            "n": 3072,
+            "repeat_mean": 0.6920572916666666,
+            "predictions_unchanged": 1928,
+            "distinct_mean": 0.7395833333333334
+          },
+          "repeat_balanced": [
+            0.5509114583333333,
+            0.59375,
+            0.6447916666666665
+          ],
+          "repeat_balanced_range": [
+            0.546875,
+            0.6770833333333334
+          ]
+        },
+        "block_label_null": {
+          "repeat": {
+            "quantiles": [
+              0.390625,
+              0.5052083333333334,
+              0.6197916666666666
+            ],
+            "inclusive_max_tail": 0.001
+          },
+          "distinct": {
+            "quantiles": [
+              0.390625,
+              0.5052083333333334,
+              0.6197916666666666
+            ],
+            "inclusive_max_tail": 0.001
+          },
+          "known": {
+            "quantiles": [
+              0.3119791666666667,
+              0.5104166666666666,
+              0.6979166666666666
+            ],
+            "inclusive_max_tail": 0.001
+          }
+        },
+        "bootstrap": {
+          "repeat": [
+            0.6595744680851063,
+            0.7239583333333334,
+            0.7900080645161289
+          ],
+          "distinct": [
+            0.6855670103092784,
+            0.7447916666666666,
+            0.8052631578947368
+          ],
+          "known": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "repeat_advantage_over_distinct": -0.02083333333333348,
+        "qualifies": false
+      },
+      "unspaced-50": {
+        "natural": {
+          "repeat": {
+            "EN": {
+              "hits": 77,
+              "ties": 0,
+              "n": 96,
+              "accuracy": 0.8020833333333334
+            },
+            "FI": {
+              "hits": 72,
+              "ties": 0,
+              "n": 96,
+              "accuracy": 0.75
+            },
+            "balanced": 0.7760416666666667
+          },
+          "distinct": {
+            "EN": {
+              "hits": 55,
+              "ties": 0,
+              "n": 96,
+              "accuracy": 0.5729166666666666
+            },
+            "FI": {
+              "hits": 81,
+              "ties": 0,
+              "n": 96,
+              "accuracy": 0.84375
+            },
+            "balanced": 0.7083333333333333
+          },
+          "known": {
+            "EN": {
+              "hits": 96,
+              "ties": 0,
+              "n": 96,
+              "accuracy": 1.0
+            },
+            "FI": {
+              "hits": 96,
+              "ties": 0,
+              "n": 96,
+              "accuracy": 1.0
+            },
+            "balanced": 1.0
+          }
+        },
+        "histogram": {
+          "EN": {
+            "unchanged_shape": 0,
+            "n": 3072,
+            "repeat_mean": 0.3697916666666667,
+            "predictions_unchanged": 1378,
+            "distinct_mean": 0.5729166666666666
+          },
+          "FI": {
+            "unchanged_shape": 0,
+            "n": 3072,
+            "repeat_mean": 0.7903645833333334,
+            "predictions_unchanged": 2096,
+            "distinct_mean": 0.84375
+          },
+          "repeat_balanced": [
+            0.5149739583333334,
+            0.5807291666666667,
+            0.626171875
+          ],
+          "repeat_balanced_range": [
+            0.4947916666666667,
+            0.6302083333333334
+          ]
+        },
+        "block_label_null": {
+          "repeat": {
+            "quantiles": [
+              0.3802083333333333,
+              0.5052083333333334,
+              0.6197916666666666
+            ],
+            "inclusive_max_tail": 0.001
+          },
+          "distinct": {
+            "quantiles": [
+              0.40625,
+              0.5,
+              0.59375
+            ],
+            "inclusive_max_tail": 0.001
+          },
+          "known": {
+            "quantiles": [
+              0.3119791666666667,
+              0.5104166666666666,
+              0.6979166666666666
+            ],
+            "inclusive_max_tail": 0.001
+          }
+        },
+        "bootstrap": {
+          "repeat": [
+            0.7171717171717171,
+            0.776595744680851,
+            0.8297872340425532
+          ],
+          "distinct": [
+            0.6581632653061225,
+            0.7083333333333334,
+            0.7582908163265298
+          ],
+          "known": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "repeat_advantage_over_distinct": 0.06770833333333348,
+        "qualifies": false
+      }
+    },
+    "kivi": {
+      "spaced-10": {
+        "natural": {
+          "repeat": {
+            "EN": {
+              "hits": 76,
+              "ties": 0,
+              "n": 96,
+              "accuracy": 0.7916666666666666
+            },
+            "FI": {
+              "hits": 47,
+              "ties": 0,
+              "n": 96,
+              "accuracy": 0.4895833333333333
+            },
+            "balanced": 0.640625
+          },
+          "distinct": {
+            "EN": {
+              "hits": 72,
+              "ties": 0,
+              "n": 96,
+              "accuracy": 0.75
+            },
+            "FI": {
+              "hits": 48,
+              "ties": 0,
+              "n": 96,
+              "accuracy": 0.5
+            },
+            "balanced": 0.625
+          },
+          "known": {
+            "EN": {
+              "hits": 93,
+              "ties": 0,
+              "n": 96,
+              "accuracy": 0.96875
+            },
+            "FI": {
+              "hits": 92,
+              "ties": 0,
+              "n": 96,
+              "accuracy": 0.9583333333333334
+            },
+            "balanced": 0.9635416666666667
+          }
+        },
+        "histogram": {
+          "EN": {
+            "unchanged_shape": 259,
+            "n": 3072,
+            "repeat_mean": 0.6223958333333334,
+            "predictions_unchanged": 1896,
+            "distinct_mean": 0.75
+          },
+          "FI": {
+            "unchanged_shape": 79,
+            "n": 3072,
+            "repeat_mean": 0.5432942708333334,
+            "predictions_unchanged": 1941,
+            "distinct_mean": 0.5
+          },
+          "repeat_balanced": [
+            0.5260416666666666,
+            0.5833333333333334,
+            0.6401041666666666
+          ],
+          "repeat_balanced_range": [
+            0.5260416666666666,
+            0.65625
+          ]
+        },
+        "block_label_null": {
+          "repeat": {
+            "quantiles": [
+              0.4213541666666667,
+              0.4947916666666667,
+              0.5885416666666666
+            ],
+            "inclusive_max_tail": 0.041
+          },
+          "distinct": {
+            "quantiles": [
+              0.4166666666666667,
+              0.5,
+              0.5833333333333334
+            ],
+            "inclusive_max_tail": 0.018
+          },
+          "known": {
+            "quantiles": [
+              0.3171875,
+              0.5052083333333334,
+              0.6822916666666666
+            ],
+            "inclusive_max_tail": 0.001
+          }
+        }
+      },
+      "spaced-20": {
+        "natural": {
+          "repeat": {
+            "EN": {
+              "hits": 66,
+              "ties": 0,
+              "n": 96,
+              "accuracy": 0.6875
+            },
+            "FI": {
+              "hits": 73,
+              "ties": 0,
+              "n": 96,
+              "accuracy": 0.7604166666666666
+            },
+            "balanced": 0.7239583333333333
+          },
+          "distinct": {
+            "EN": {
+              "hits": 61,
+              "ties": 0,
+              "n": 96,
+              "accuracy": 0.6354166666666666
+            },
+            "FI": {
+              "hits": 55,
+              "ties": 0,
+              "n": 96,
+              "accuracy": 0.5729166666666666
+            },
+            "balanced": 0.6041666666666666
+          },
+          "known": {
+            "EN": {
+              "hits": 96,
+              "ties": 0,
+              "n": 96,
+              "accuracy": 1.0
+            },
+            "FI": {
+              "hits": 96,
+              "ties": 0,
+              "n": 96,
+              "accuracy": 1.0
+            },
+            "balanced": 1.0
+          }
+        },
+        "histogram": {
+          "EN": {
+            "unchanged_shape": 0,
+            "n": 3072,
+            "repeat_mean": 0.2828776041666667,
+            "predictions_unchanged": 1319,
+            "distinct_mean": 0.6354166666666666
+          },
+          "FI": {
+            "unchanged_shape": 0,
+            "n": 3072,
+            "repeat_mean": 0.7731119791666666,
+            "predictions_unchanged": 2043,
+            "distinct_mean": 0.5729166666666666
+          },
+          "repeat_balanced": [
+            0.480859375,
+            0.5286458333333333,
+            0.5897135416666667
+          ],
+          "repeat_balanced_range": [
+            0.46875,
+            0.59375
+          ]
+        },
+        "block_label_null": {
+          "repeat": {
+            "quantiles": [
+              0.3901041666666667,
+              0.4947916666666667,
+              0.6197916666666666
+            ],
+            "inclusive_max_tail": 0.001
+          },
+          "distinct": {
+            "quantiles": [
+              0.40625,
+              0.5,
+              0.5833333333333334
+            ],
+            "inclusive_max_tail": 0.055
+          },
+          "known": {
+            "quantiles": [
+              0.3119791666666667,
+              0.5104166666666666,
+              0.6979166666666666
+            ],
+            "inclusive_max_tail": 0.001
+          }
+        }
+      },
+      "spaced-50": {
+        "natural": {
+          "repeat": {
+            "EN": {
+              "hits": 76,
+              "ties": 0,
+              "n": 96,
+              "accuracy": 0.7916666666666666
+            },
+            "FI": {
+              "hits": 84,
+              "ties": 0,
+              "n": 96,
+              "accuracy": 0.875
+            },
+            "balanced": 0.8333333333333333
+          },
+          "distinct": {
+            "EN": {
+              "hits": 57,
+              "ties": 0,
+              "n": 96,
+              "accuracy": 0.59375
+            },
+            "FI": {
+              "hits": 65,
+              "ties": 0,
+              "n": 96,
+              "accuracy": 0.6770833333333334
+            },
+            "balanced": 0.6354166666666667
+          },
+          "known": {
+            "EN": {
+              "hits": 96,
+              "ties": 0,
+              "n": 96,
+              "accuracy": 1.0
+            },
+            "FI": {
+              "hits": 96,
+              "ties": 0,
+              "n": 96,
+              "accuracy": 1.0
+            },
+            "balanced": 1.0
+          }
+        },
+        "histogram": {
+          "EN": {
+            "unchanged_shape": 0,
+            "n": 3072,
+            "repeat_mean": 0.08561197916666667,
+            "predictions_unchanged": 789,
+            "distinct_mean": 0.59375
+          },
+          "FI": {
+            "unchanged_shape": 0,
+            "n": 3072,
+            "repeat_mean": 0.9085286458333334,
+            "predictions_unchanged": 2463,
+            "distinct_mean": 0.6770833333333334
+          },
+          "repeat_balanced": [
+            0.4727864583333333,
+            0.49739583333333337,
+            0.53125
+          ],
+          "repeat_balanced_range": [
+            0.46875,
+            0.53125
+          ]
+        },
+        "block_label_null": {
+          "repeat": {
+            "quantiles": [
+              0.3541666666666667,
+              0.5,
+              0.6458333333333334
+            ],
+            "inclusive_max_tail": 0.001
+          },
+          "distinct": {
+            "quantiles": [
+              0.4166666666666667,
+              0.5,
+              0.5729166666666666
+            ],
+            "inclusive_max_tail": 0.009
+          },
+          "known": {
+            "quantiles": [
+              0.3119791666666667,
+              0.5104166666666666,
+              0.6979166666666666
+            ],
+            "inclusive_max_tail": 0.001
+          }
+        }
+      },
+      "unspaced-10": {
+        "natural": {
+          "repeat": {
+            "EN": {
+              "hits": 69,
+              "ties": 0,
+              "n": 96,
+              "accuracy": 0.71875
+            },
+            "FI": {
+              "hits": 47,
+              "ties": 0,
+              "n": 96,
+              "accuracy": 0.4895833333333333
+            },
+            "balanced": 0.6041666666666666
+          },
+          "distinct": {
+            "EN": {
+              "hits": 72,
+              "ties": 0,
+              "n": 96,
+              "accuracy": 0.75
+            },
+            "FI": {
+              "hits": 54,
+              "ties": 0,
+              "n": 96,
+              "accuracy": 0.5625
+            },
+            "balanced": 0.65625
+          },
+          "known": {
+            "EN": {
+              "hits": 91,
+              "ties": 0,
+              "n": 96,
+              "accuracy": 0.9479166666666666
+            },
+            "FI": {
+              "hits": 93,
+              "ties": 0,
+              "n": 96,
+              "accuracy": 0.96875
+            },
+            "balanced": 0.9583333333333333
+          }
+        },
+        "histogram": {
+          "EN": {
+            "unchanged_shape": 344,
+            "n": 3072,
+            "repeat_mean": 0.6341145833333334,
+            "predictions_unchanged": 1914,
+            "distinct_mean": 0.75
+          },
+          "FI": {
+            "unchanged_shape": 41,
+            "n": 3072,
+            "repeat_mean": 0.5791015625,
+            "predictions_unchanged": 1847,
+            "distinct_mean": 0.5625
+          },
+          "repeat_balanced": [
+            0.561328125,
+            0.6041666666666666,
+            0.64296875
+          ],
+          "repeat_balanced_range": [
+            0.5572916666666666,
+            0.6510416666666666
+          ]
+        },
+        "block_label_null": {
+          "repeat": {
+            "quantiles": [
+              0.4166666666666667,
+              0.5,
+              0.5833333333333334
+            ],
+            "inclusive_max_tail": 0.122
+          },
+          "distinct": {
+            "quantiles": [
+              0.4166666666666667,
+              0.5,
+              0.5833333333333334
+            ],
+            "inclusive_max_tail": 0.004
+          },
+          "known": {
+            "quantiles": [
+              0.3223958333333334,
+              0.5,
+              0.6875
+            ],
+            "inclusive_max_tail": 0.001
+          }
+        }
+      },
+      "unspaced-20": {
+        "natural": {
+          "repeat": {
+            "EN": {
+              "hits": 76,
+              "ties": 0,
+              "n": 96,
+              "accuracy": 0.7916666666666666
+            },
+            "FI": {
+              "hits": 66,
+              "ties": 0,
+              "n": 96,
+              "accuracy": 0.6875
+            },
+            "balanced": 0.7395833333333333
+          },
+          "distinct": {
+            "EN": {
+              "hits": 72,
+              "ties": 0,
+              "n": 96,
+              "accuracy": 0.75
+            },
+            "FI": {
+              "hits": 66,
+              "ties": 0,
+              "n": 96,
+              "accuracy": 0.6875
+            },
+            "balanced": 0.71875
+          },
+          "known": {
+            "EN": {
+              "hits": 96,
+              "ties": 0,
+              "n": 96,
+              "accuracy": 1.0
+            },
+            "FI": {
+              "hits": 96,
+              "ties": 0,
+              "n": 96,
+              "accuracy": 1.0
+            },
+            "balanced": 1.0
+          }
+        },
+        "histogram": {
+          "EN": {
+            "unchanged_shape": 0,
+            "n": 3072,
+            "repeat_mean": 0.501953125,
+            "predictions_unchanged": 1700,
+            "distinct_mean": 0.75
+          },
+          "FI": {
+            "unchanged_shape": 0,
+            "n": 3072,
+            "repeat_mean": 0.681640625,
+            "predictions_unchanged": 1962,
+            "distinct_mean": 0.6875
+          },
+          "repeat_balanced": [
+            0.5490885416666667,
+            0.5911458333333333,
+            0.6365885416666667
+          ],
+          "repeat_balanced_range": [
+            0.5208333333333334,
+            0.640625
+          ]
+        },
+        "block_label_null": {
+          "repeat": {
+            "quantiles": [
+              0.3953125,
+              0.5,
+              0.6041666666666666
+            ],
+            "inclusive_max_tail": 0.001
+          },
+          "distinct": {
+            "quantiles": [
+              0.4057291666666667,
+              0.5,
+              0.6041666666666666
+            ],
+            "inclusive_max_tail": 0.001
+          },
+          "known": {
+            "quantiles": [
+              0.3119791666666667,
+              0.5104166666666666,
+              0.6979166666666666
+            ],
+            "inclusive_max_tail": 0.001
+          }
+        }
+      },
+      "unspaced-50": {
+        "natural": {
+          "repeat": {
+            "EN": {
+              "hits": 77,
+              "ties": 0,
+              "n": 96,
+              "accuracy": 0.8020833333333334
+            },
+            "FI": {
+              "hits": 80,
+              "ties": 0,
+              "n": 96,
+              "accuracy": 0.8333333333333334
+            },
+            "balanced": 0.8177083333333334
+          },
+          "distinct": {
+            "EN": {
+              "hits": 55,
+              "ties": 0,
+              "n": 96,
+              "accuracy": 0.5729166666666666
+            },
+            "FI": {
+              "hits": 77,
+              "ties": 0,
+              "n": 96,
+              "accuracy": 0.8020833333333334
+            },
+            "balanced": 0.6875
+          },
+          "known": {
+            "EN": {
+              "hits": 96,
+              "ties": 0,
+              "n": 96,
+              "accuracy": 1.0
+            },
+            "FI": {
+              "hits": 96,
+              "ties": 0,
+              "n": 96,
+              "accuracy": 1.0
+            },
+            "balanced": 1.0
+          }
+        },
+        "histogram": {
+          "EN": {
+            "unchanged_shape": 0,
+            "n": 3072,
+            "repeat_mean": 0.3697916666666667,
+            "predictions_unchanged": 1378,
+            "distinct_mean": 0.5729166666666666
+          },
+          "FI": {
+            "unchanged_shape": 0,
+            "n": 3072,
+            "repeat_mean": 0.755859375,
+            "predictions_unchanged": 2152,
+            "distinct_mean": 0.8020833333333334
+          },
+          "repeat_balanced": [
+            0.498828125,
+            0.5625,
+            0.6169270833333333
+          ],
+          "repeat_balanced_range": [
+            0.4947916666666667,
+            0.625
+          ]
+        },
+        "block_label_null": {
+          "repeat": {
+            "quantiles": [
+              0.359375,
+              0.5052083333333334,
+              0.640625
+            ],
+            "inclusive_max_tail": 0.001
+          },
+          "distinct": {
+            "quantiles": [
+              0.40625,
+              0.5,
+              0.59375
+            ],
+            "inclusive_max_tail": 0.001
+          },
+          "known": {
+            "quantiles": [
+              0.3119791666666667,
+              0.5104166666666666,
+              0.6979166666666666
+            ],
+            "inclusive_max_tail": 0.001
+          }
+        }
+      }
+    }
+  },
+  "replay": {
+    "utc": "2026-12-05T04:10:11Z",
+    "seconds": 32.734135292,
+    "training_roots": {
+      "EN": 3570,
+      "FI": 2492
+    },
+    "natural_scored_windows": 1728,
+    "matched_histogram_controls": 55296,
+    "frame_and_body_cells": 47808,
+    "max_absolute_margin_difference": 1.7053025658242404e-13,
+    "distinct_patterns_all_three_sources": {
+      "spaced-10": 231,
+      "spaced-20": 288,
+      "spaced-50": 288,
+      "unspaced-10": 247,
+      "unspaced-20": 288,
+      "unspaced-50": 288
+    },
+    "evaluator_payload_sha256": "e592d5d9eb1101d27d0d81c461860afcd50735d55c9f9af864f568d2edae9434",
+    "seal": {
+      "bytes": 755,
+      "sha256": "96cf2b2e00a53ae1fa1eead576dd56a3ce739f31a1c8ec72159c98e3eb459fce"
+    }
+  },
+  "freeze": {
+    "utc": "2026-12-05T04:09:18Z",
+    "protocol": {
+      "bytes": 6501,
+      "sha256": "48aa90e29676d3d0b91e5237cb1816fff74a51862de788aaa3e2137c8ff979f4"
+    },
+    "code": {
+      "corpus.py": {
+        "bytes": 5230,
+        "sha256": "058fe12d89e43b144334238065aaa8f792429ee94dc2949289db3c92743142f3"
+      },
+      "model.py": {
+        "bytes": 2506,
+        "sha256": "244baee9fa07087773fc9f42789fe26cc8645ac9a5c6994a1ec27cb64d4bc47c"
+      },
+      "run.py": {
+        "bytes": 8100,
+        "sha256": "3b5faa7f36e46fb42aab09b38b33bd69ce6c66c9940323c73a556c8c8074e261"
+      },
+      "replay.py": {
+        "bytes": 12816,
+        "sha256": "fbb4692a787b744bf0b79fc45ff0bfbc737475d0b336e14d26692f4c80a39ebb"
+      },
+      "evaluate.py": {
+        "bytes": 8291,
+        "sha256": "2fbc260602367979a1f8b410d199cb4d072e9ac2f0fd28d827ce9e590a052504"
+      }
+    }
+  },
+  "stages_utc": {
+    "prepare": "2026-12-05T04:09:22Z",
+    "seal": "2026-12-05T04:09:38Z",
+    "replay": "2026-12-05T04:10:11Z"
+  },
+  "packet_digests": {
+    "train": {
+      "bytes": 400665,
+      "sha256": "925667048a605b23d9854e8bdba5cbdd7bf6bd68c31616ac4534098c059ab837"
+    },
+    "anonymous": {
+      "bytes": 40709,
+      "sha256": "ea0d66ca3f7687ebd077dfe2dd18ea84514a18c77394e5f5c848ef5440922b99"
+    },
+    "named": {
+      "bytes": 20303,
+      "sha256": "672f65afed63f8c4a625159105477f543926d11dfa0787a5183018f275f46144"
+    },
+    "evaluator": {
+      "bytes": 42955,
+      "sha256": "f2f61f1d5ff6d39d7db58b5b982fc2870c85e23fb714d7beb1a68074428e9ac9"
+    }
+  },
+  "prediction_digests": {
+    "predictions": {
+      "bytes": 840305,
+      "sha256": "0b1bf2b92cf13dc2387257d5e716654b313740201285ceff7bc81ffe8ad3bef2"
+    },
+    "counts": {
+      "bytes": 157968,
+      "sha256": "5a2d8c3c3c555a0522f2c934b9192880bc2e5e9862585ad40b2c30db31d7ba2d"
+    }
+  }
+}

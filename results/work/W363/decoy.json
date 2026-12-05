@@ -1,0 +1,1720 @@
+{
+  "reveal_utc": "2026-12-05T04:42:05Z",
+  "source_pins": {
+    "EN": {
+      "sha256": "e98322160b0161120f0d0ceda251ca7f12a38915d33db6d9517734f4489d6017",
+      "bytes": 870311
+    },
+    "FI": {
+      "sha256": "23e57fdc123b738f49e31a68ceef2b74b77a83baa0359ffd820f682905283631",
+      "bytes": 658382
+    },
+    "TALES_EN": {
+      "sha256": "377ebb8ca06cd8bc0b1015ddb54766c44f50dece731c53bb030f1cc00f54092a",
+      "bytes": 560164
+    },
+    "TALES_FI": {
+      "sha256": "b386d3d4aefce523a7e35f6401dce9441b0c4825234516b0d1bbeb3b2ab6bab2",
+      "bytes": 539923
+    }
+  },
+  "menu": [
+    "spaced-24",
+    "spaced-50",
+    "unspaced-24",
+    "unspaced-50"
+  ],
+  "bank_size": 8,
+  "seconds": {
+    "prepare": 17.5253135,
+    "score": 17.572646208,
+    "replay": 68.233620458,
+    "evaluate": 0.542160084
+  },
+  "metrics": {
+    "spaced-24": {
+      "fixed": {
+        "EN": {
+          "natural": {
+            "n": 192,
+            "correct": 101,
+            "wrong": 0
+          },
+          "decoy": {
+            "histogram": {
+              "n": 1536,
+              "banks": 192,
+              "banks_called": 183,
+              "single_called": 531,
+              "changed": 1536,
+              "changed_called": 531,
+              "banks_with_changed": 192,
+              "banks_changed_called": 183
+            },
+            "euler": {
+              "n": 1536,
+              "banks": 192,
+              "banks_called": 165,
+              "single_called": 698,
+              "changed": 1529,
+              "changed_called": 692,
+              "banks_with_changed": 192,
+              "banks_changed_called": 165
+            }
+          }
+        },
+        "FI": {
+          "natural": {
+            "n": 192,
+            "correct": 53,
+            "wrong": 8
+          },
+          "decoy": {
+            "histogram": {
+              "n": 1536,
+              "banks": 192,
+              "banks_called": 183,
+              "single_called": 576,
+              "changed": 1536,
+              "changed_called": 576,
+              "banks_with_changed": 192,
+              "banks_changed_called": 183
+            },
+            "euler": {
+              "n": 1536,
+              "banks": 192,
+              "banks_called": 160,
+              "single_called": 551,
+              "changed": 1529,
+              "changed_called": 549,
+              "banks_with_changed": 192,
+              "banks_changed_called": 160
+            }
+          }
+        },
+        "TALES_EN": {
+          "natural": {
+            "n": 192,
+            "correct": 108,
+            "wrong": 0
+          },
+          "decoy": {
+            "histogram": {
+              "n": 1536,
+              "banks": 192,
+              "banks_called": 186,
+              "single_called": 563,
+              "changed": 1536,
+              "changed_called": 563,
+              "banks_with_changed": 192,
+              "banks_changed_called": 186
+            },
+            "euler": {
+              "n": 1536,
+              "banks": 192,
+              "banks_called": 160,
+              "single_called": 634,
+              "changed": 1529,
+              "changed_called": 629,
+              "banks_with_changed": 192,
+              "banks_changed_called": 160
+            }
+          }
+        },
+        "TALES_FI": {
+          "natural": {
+            "n": 192,
+            "correct": 60,
+            "wrong": 16
+          },
+          "decoy": {
+            "histogram": {
+              "n": 1536,
+              "banks": 192,
+              "banks_called": 189,
+              "single_called": 623,
+              "changed": 1536,
+              "changed_called": 623,
+              "banks_with_changed": 192,
+              "banks_changed_called": 189
+            },
+            "euler": {
+              "n": 1536,
+              "banks": 192,
+              "banks_called": 155,
+              "single_called": 556,
+              "changed": 1527,
+              "changed_called": 552,
+              "banks_with_changed": 192,
+              "banks_changed_called": 155
+            }
+          }
+        }
+      },
+      "oracle": {
+        "epics": {
+          "cutoffs": [
+            -1.686724814826191,
+            1.505459517271674
+          ],
+          "feasible_retention": true,
+          "breakpoints": 384,
+          "by_source": {
+            "EN": {
+              "natural": {
+                "n": 192,
+                "correct": 58,
+                "wrong": 0
+              },
+              "decoy": {
+                "histogram": {
+                  "n": 1536,
+                  "banks": 192,
+                  "banks_called": 177,
+                  "single_called": 483,
+                  "changed": 1536,
+                  "changed_called": 483,
+                  "banks_with_changed": 192,
+                  "banks_changed_called": 177
+                },
+                "euler": {
+                  "n": 1536,
+                  "banks": 192,
+                  "banks_called": 122,
+                  "single_called": 343,
+                  "changed": 1529,
+                  "changed_called": 339,
+                  "banks_with_changed": 192,
+                  "banks_changed_called": 122
+                }
+              }
+            },
+            "FI": {
+              "natural": {
+                "n": 192,
+                "correct": 58,
+                "wrong": 5
+              },
+              "decoy": {
+                "histogram": {
+                  "n": 1536,
+                  "banks": 192,
+                  "banks_called": 175,
+                  "single_called": 533,
+                  "changed": 1536,
+                  "changed_called": 533,
+                  "banks_with_changed": 192,
+                  "banks_changed_called": 175
+                },
+                "euler": {
+                  "n": 1536,
+                  "banks": 192,
+                  "banks_called": 137,
+                  "single_called": 495,
+                  "changed": 1529,
+                  "changed_called": 493,
+                  "banks_with_changed": 192,
+                  "banks_changed_called": 137
+                }
+              }
+            }
+          },
+          "qual": false
+        },
+        "tales": {
+          "cutoffs": [
+            -1.8000178350030593,
+            1.9649962469179654
+          ],
+          "feasible_retention": true,
+          "breakpoints": 384,
+          "by_source": {
+            "TALES_EN": {
+              "natural": {
+                "n": 192,
+                "correct": 58,
+                "wrong": 0
+              },
+              "decoy": {
+                "histogram": {
+                  "n": 1536,
+                  "banks": 192,
+                  "banks_called": 175,
+                  "single_called": 436,
+                  "changed": 1536,
+                  "changed_called": 436,
+                  "banks_with_changed": 192,
+                  "banks_changed_called": 175
+                },
+                "euler": {
+                  "n": 1536,
+                  "banks": 192,
+                  "banks_called": 107,
+                  "single_called": 287,
+                  "changed": 1529,
+                  "changed_called": 286,
+                  "banks_with_changed": 192,
+                  "banks_changed_called": 107
+                }
+              }
+            },
+            "TALES_FI": {
+              "natural": {
+                "n": 192,
+                "correct": 58,
+                "wrong": 1
+              },
+              "decoy": {
+                "histogram": {
+                  "n": 1536,
+                  "banks": 192,
+                  "banks_called": 172,
+                  "single_called": 458,
+                  "changed": 1536,
+                  "changed_called": 458,
+                  "banks_with_changed": 192,
+                  "banks_changed_called": 172
+                },
+                "euler": {
+                  "n": 1536,
+                  "banks": 192,
+                  "banks_called": 125,
+                  "single_called": 427,
+                  "changed": 1527,
+                  "changed_called": 426,
+                  "banks_with_changed": 192,
+                  "banks_changed_called": 125
+                }
+              }
+            }
+          },
+          "qual": false
+        },
+        "common": {
+          "cutoffs": [
+            -1.686724814826191,
+            1.505459517271674
+          ],
+          "feasible_retention": true,
+          "breakpoints": 768,
+          "by_source": {
+            "EN": {
+              "natural": {
+                "n": 192,
+                "correct": 58,
+                "wrong": 0
+              },
+              "decoy": {
+                "histogram": {
+                  "n": 1536,
+                  "banks": 192,
+                  "banks_called": 177,
+                  "single_called": 483,
+                  "changed": 1536,
+                  "changed_called": 483,
+                  "banks_with_changed": 192,
+                  "banks_changed_called": 177
+                },
+                "euler": {
+                  "n": 1536,
+                  "banks": 192,
+                  "banks_called": 122,
+                  "single_called": 343,
+                  "changed": 1529,
+                  "changed_called": 339,
+                  "banks_with_changed": 192,
+                  "banks_changed_called": 122
+                }
+              }
+            },
+            "FI": {
+              "natural": {
+                "n": 192,
+                "correct": 58,
+                "wrong": 5
+              },
+              "decoy": {
+                "histogram": {
+                  "n": 1536,
+                  "banks": 192,
+                  "banks_called": 175,
+                  "single_called": 533,
+                  "changed": 1536,
+                  "changed_called": 533,
+                  "banks_with_changed": 192,
+                  "banks_changed_called": 175
+                },
+                "euler": {
+                  "n": 1536,
+                  "banks": 192,
+                  "banks_called": 137,
+                  "single_called": 495,
+                  "changed": 1529,
+                  "changed_called": 493,
+                  "banks_with_changed": 192,
+                  "banks_changed_called": 137
+                }
+              }
+            },
+            "TALES_EN": {
+              "natural": {
+                "n": 192,
+                "correct": 68,
+                "wrong": 1
+              },
+              "decoy": {
+                "histogram": {
+                  "n": 1536,
+                  "banks": 192,
+                  "banks_called": 182,
+                  "single_called": 538,
+                  "changed": 1536,
+                  "changed_called": 538,
+                  "banks_with_changed": 192,
+                  "banks_changed_called": 182
+                },
+                "euler": {
+                  "n": 1536,
+                  "banks": 192,
+                  "banks_called": 120,
+                  "single_called": 343,
+                  "changed": 1529,
+                  "changed_called": 341,
+                  "banks_with_changed": 192,
+                  "banks_changed_called": 120
+                }
+              }
+            },
+            "TALES_FI": {
+              "natural": {
+                "n": 192,
+                "correct": 71,
+                "wrong": 3
+              },
+              "decoy": {
+                "histogram": {
+                  "n": 1536,
+                  "banks": 192,
+                  "banks_called": 185,
+                  "single_called": 570,
+                  "changed": 1536,
+                  "changed_called": 570,
+                  "banks_with_changed": 192,
+                  "banks_changed_called": 185
+                },
+                "euler": {
+                  "n": 1536,
+                  "banks": 192,
+                  "banks_called": 149,
+                  "single_called": 553,
+                  "changed": 1527,
+                  "changed_called": 549,
+                  "banks_with_changed": 192,
+                  "banks_changed_called": 149
+                }
+              }
+            }
+          },
+          "qual": false
+        }
+      },
+      "fixed_pass": {
+        "epics": false,
+        "tales": false,
+        "common": false
+      }
+    },
+    "spaced-50": {
+      "fixed": {
+        "EN": {
+          "natural": {
+            "n": 192,
+            "correct": 90,
+            "wrong": 1
+          },
+          "decoy": {
+            "histogram": {
+              "n": 1536,
+              "banks": 192,
+              "banks_called": 192,
+              "single_called": 1053,
+              "changed": 1536,
+              "changed_called": 1053,
+              "banks_with_changed": 192,
+              "banks_changed_called": 192
+            },
+            "euler": {
+              "n": 1536,
+              "banks": 192,
+              "banks_called": 162,
+              "single_called": 429,
+              "changed": 1536,
+              "changed_called": 429,
+              "banks_with_changed": 192,
+              "banks_changed_called": 162
+            }
+          }
+        },
+        "FI": {
+          "natural": {
+            "n": 192,
+            "correct": 121,
+            "wrong": 1
+          },
+          "decoy": {
+            "histogram": {
+              "n": 1536,
+              "banks": 192,
+              "banks_called": 192,
+              "single_called": 1095,
+              "changed": 1536,
+              "changed_called": 1095,
+              "banks_with_changed": 192,
+              "banks_changed_called": 192
+            },
+            "euler": {
+              "n": 1536,
+              "banks": 192,
+              "banks_called": 171,
+              "single_called": 796,
+              "changed": 1536,
+              "changed_called": 796,
+              "banks_with_changed": 192,
+              "banks_changed_called": 171
+            }
+          }
+        },
+        "TALES_EN": {
+          "natural": {
+            "n": 192,
+            "correct": 105,
+            "wrong": 1
+          },
+          "decoy": {
+            "histogram": {
+              "n": 1536,
+              "banks": 192,
+              "banks_called": 192,
+              "single_called": 1136,
+              "changed": 1536,
+              "changed_called": 1136,
+              "banks_with_changed": 192,
+              "banks_changed_called": 192
+            },
+            "euler": {
+              "n": 1536,
+              "banks": 192,
+              "banks_called": 164,
+              "single_called": 446,
+              "changed": 1536,
+              "changed_called": 446,
+              "banks_with_changed": 192,
+              "banks_changed_called": 164
+            }
+          }
+        },
+        "TALES_FI": {
+          "natural": {
+            "n": 192,
+            "correct": 138,
+            "wrong": 0
+          },
+          "decoy": {
+            "histogram": {
+              "n": 1536,
+              "banks": 192,
+              "banks_called": 192,
+              "single_called": 1087,
+              "changed": 1536,
+              "changed_called": 1087,
+              "banks_with_changed": 192,
+              "banks_changed_called": 192
+            },
+            "euler": {
+              "n": 1536,
+              "banks": 192,
+              "banks_called": 181,
+              "single_called": 1020,
+              "changed": 1536,
+              "changed_called": 1020,
+              "banks_with_changed": 192,
+              "banks_changed_called": 181
+            }
+          }
+        }
+      },
+      "oracle": {
+        "epics": {
+          "cutoffs": [
+            -2.368779087019369,
+            2.817830814197833
+          ],
+          "feasible_retention": true,
+          "breakpoints": 384,
+          "by_source": {
+            "EN": {
+              "natural": {
+                "n": 192,
+                "correct": 58,
+                "wrong": 0
+              },
+              "decoy": {
+                "histogram": {
+                  "n": 1536,
+                  "banks": 192,
+                  "banks_called": 187,
+                  "single_called": 566,
+                  "changed": 1536,
+                  "changed_called": 566,
+                  "banks_with_changed": 192,
+                  "banks_changed_called": 187
+                },
+                "euler": {
+                  "n": 1536,
+                  "banks": 192,
+                  "banks_called": 94,
+                  "single_called": 168,
+                  "changed": 1536,
+                  "changed_called": 168,
+                  "banks_with_changed": 192,
+                  "banks_changed_called": 94
+                }
+              }
+            },
+            "FI": {
+              "natural": {
+                "n": 192,
+                "correct": 58,
+                "wrong": 0
+              },
+              "decoy": {
+                "histogram": {
+                  "n": 1536,
+                  "banks": 192,
+                  "banks_called": 184,
+                  "single_called": 603,
+                  "changed": 1536,
+                  "changed_called": 603,
+                  "banks_with_changed": 192,
+                  "banks_changed_called": 184
+                },
+                "euler": {
+                  "n": 1536,
+                  "banks": 192,
+                  "banks_called": 115,
+                  "single_called": 338,
+                  "changed": 1536,
+                  "changed_called": 338,
+                  "banks_with_changed": 192,
+                  "banks_changed_called": 115
+                }
+              }
+            }
+          },
+          "qual": false
+        },
+        "tales": {
+          "cutoffs": [
+            -2.5414037962211884,
+            3.675360691168936
+          ],
+          "feasible_retention": true,
+          "breakpoints": 384,
+          "by_source": {
+            "TALES_EN": {
+              "natural": {
+                "n": 192,
+                "correct": 58,
+                "wrong": 0
+              },
+              "decoy": {
+                "histogram": {
+                  "n": 1536,
+                  "banks": 192,
+                  "banks_called": 181,
+                  "single_called": 493,
+                  "changed": 1536,
+                  "changed_called": 493,
+                  "banks_with_changed": 192,
+                  "banks_changed_called": 181
+                },
+                "euler": {
+                  "n": 1536,
+                  "banks": 192,
+                  "banks_called": 70,
+                  "single_called": 114,
+                  "changed": 1536,
+                  "changed_called": 114,
+                  "banks_with_changed": 192,
+                  "banks_changed_called": 70
+                }
+              }
+            },
+            "TALES_FI": {
+              "natural": {
+                "n": 192,
+                "correct": 58,
+                "wrong": 0
+              },
+              "decoy": {
+                "histogram": {
+                  "n": 1536,
+                  "banks": 192,
+                  "banks_called": 180,
+                  "single_called": 450,
+                  "changed": 1536,
+                  "changed_called": 450,
+                  "banks_with_changed": 192,
+                  "banks_changed_called": 180
+                },
+                "euler": {
+                  "n": 1536,
+                  "banks": 192,
+                  "banks_called": 129,
+                  "single_called": 458,
+                  "changed": 1536,
+                  "changed_called": 458,
+                  "banks_with_changed": 192,
+                  "banks_changed_called": 129
+                }
+              }
+            }
+          },
+          "qual": false
+        },
+        "common": {
+          "cutoffs": [
+            -2.368779087019369,
+            2.817830814197833
+          ],
+          "feasible_retention": true,
+          "breakpoints": 768,
+          "by_source": {
+            "EN": {
+              "natural": {
+                "n": 192,
+                "correct": 58,
+                "wrong": 0
+              },
+              "decoy": {
+                "histogram": {
+                  "n": 1536,
+                  "banks": 192,
+                  "banks_called": 187,
+                  "single_called": 566,
+                  "changed": 1536,
+                  "changed_called": 566,
+                  "banks_with_changed": 192,
+                  "banks_changed_called": 187
+                },
+                "euler": {
+                  "n": 1536,
+                  "banks": 192,
+                  "banks_called": 94,
+                  "single_called": 168,
+                  "changed": 1536,
+                  "changed_called": 168,
+                  "banks_with_changed": 192,
+                  "banks_changed_called": 94
+                }
+              }
+            },
+            "FI": {
+              "natural": {
+                "n": 192,
+                "correct": 58,
+                "wrong": 0
+              },
+              "decoy": {
+                "histogram": {
+                  "n": 1536,
+                  "banks": 192,
+                  "banks_called": 184,
+                  "single_called": 603,
+                  "changed": 1536,
+                  "changed_called": 603,
+                  "banks_with_changed": 192,
+                  "banks_changed_called": 184
+                },
+                "euler": {
+                  "n": 1536,
+                  "banks": 192,
+                  "banks_called": 115,
+                  "single_called": 338,
+                  "changed": 1536,
+                  "changed_called": 338,
+                  "banks_with_changed": 192,
+                  "banks_changed_called": 115
+                }
+              }
+            },
+            "TALES_EN": {
+              "natural": {
+                "n": 192,
+                "correct": 71,
+                "wrong": 0
+              },
+              "decoy": {
+                "histogram": {
+                  "n": 1536,
+                  "banks": 192,
+                  "banks_called": 186,
+                  "single_called": 640,
+                  "changed": 1536,
+                  "changed_called": 640,
+                  "banks_with_changed": 192,
+                  "banks_changed_called": 186
+                },
+                "euler": {
+                  "n": 1536,
+                  "banks": 192,
+                  "banks_called": 99,
+                  "single_called": 171,
+                  "changed": 1536,
+                  "changed_called": 171,
+                  "banks_with_changed": 192,
+                  "banks_changed_called": 99
+                }
+              }
+            },
+            "TALES_FI": {
+              "natural": {
+                "n": 192,
+                "correct": 77,
+                "wrong": 0
+              },
+              "decoy": {
+                "histogram": {
+                  "n": 1536,
+                  "banks": 192,
+                  "banks_called": 186,
+                  "single_called": 559,
+                  "changed": 1536,
+                  "changed_called": 559,
+                  "banks_with_changed": 192,
+                  "banks_changed_called": 186
+                },
+                "euler": {
+                  "n": 1536,
+                  "banks": 192,
+                  "banks_called": 150,
+                  "single_called": 561,
+                  "changed": 1536,
+                  "changed_called": 561,
+                  "banks_with_changed": 192,
+                  "banks_changed_called": 150
+                }
+              }
+            }
+          },
+          "qual": false
+        }
+      },
+      "fixed_pass": {
+        "epics": false,
+        "tales": false,
+        "common": false
+      }
+    },
+    "unspaced-24": {
+      "fixed": {
+        "EN": {
+          "natural": {
+            "n": 192,
+            "correct": 78,
+            "wrong": 2
+          },
+          "decoy": {
+            "histogram": {
+              "n": 1536,
+              "banks": 192,
+              "banks_called": 175,
+              "single_called": 455,
+              "changed": 1536,
+              "changed_called": 455,
+              "banks_with_changed": 192,
+              "banks_changed_called": 175
+            },
+            "euler": {
+              "n": 1536,
+              "banks": 192,
+              "banks_called": 133,
+              "single_called": 559,
+              "changed": 1529,
+              "changed_called": 553,
+              "banks_with_changed": 192,
+              "banks_changed_called": 133
+            }
+          }
+        },
+        "FI": {
+          "natural": {
+            "n": 192,
+            "correct": 40,
+            "wrong": 10
+          },
+          "decoy": {
+            "histogram": {
+              "n": 1536,
+              "banks": 192,
+              "banks_called": 166,
+              "single_called": 381,
+              "changed": 1536,
+              "changed_called": 381,
+              "banks_with_changed": 192,
+              "banks_changed_called": 166
+            },
+            "euler": {
+              "n": 1536,
+              "banks": 192,
+              "banks_called": 129,
+              "single_called": 331,
+              "changed": 1527,
+              "changed_called": 331,
+              "banks_with_changed": 192,
+              "banks_changed_called": 129
+            }
+          }
+        },
+        "TALES_EN": {
+          "natural": {
+            "n": 192,
+            "correct": 68,
+            "wrong": 2
+          },
+          "decoy": {
+            "histogram": {
+              "n": 1536,
+              "banks": 192,
+              "banks_called": 168,
+              "single_called": 414,
+              "changed": 1536,
+              "changed_called": 414,
+              "banks_with_changed": 192,
+              "banks_changed_called": 168
+            },
+            "euler": {
+              "n": 1536,
+              "banks": 192,
+              "banks_called": 136,
+              "single_called": 513,
+              "changed": 1525,
+              "changed_called": 505,
+              "banks_with_changed": 192,
+              "banks_changed_called": 135
+            }
+          }
+        },
+        "TALES_FI": {
+          "natural": {
+            "n": 192,
+            "correct": 41,
+            "wrong": 4
+          },
+          "decoy": {
+            "histogram": {
+              "n": 1536,
+              "banks": 192,
+              "banks_called": 167,
+              "single_called": 396,
+              "changed": 1536,
+              "changed_called": 396,
+              "banks_with_changed": 192,
+              "banks_changed_called": 167
+            },
+            "euler": {
+              "n": 1536,
+              "banks": 192,
+              "banks_called": 128,
+              "single_called": 414,
+              "changed": 1528,
+              "changed_called": 413,
+              "banks_with_changed": 192,
+              "banks_changed_called": 127
+            }
+          }
+        }
+      },
+      "oracle": {
+        "epics": {
+          "cutoffs": [
+            -1.8768007668853615,
+            1.140571544320959
+          ],
+          "feasible_retention": true,
+          "breakpoints": 384,
+          "by_source": {
+            "EN": {
+              "natural": {
+                "n": 192,
+                "correct": 58,
+                "wrong": 3
+              },
+              "decoy": {
+                "histogram": {
+                  "n": 1536,
+                  "banks": 192,
+                  "banks_called": 166,
+                  "single_called": 369,
+                  "changed": 1536,
+                  "changed_called": 369,
+                  "banks_with_changed": 192,
+                  "banks_changed_called": 166
+                },
+                "euler": {
+                  "n": 1536,
+                  "banks": 192,
+                  "banks_called": 113,
+                  "single_called": 398,
+                  "changed": 1529,
+                  "changed_called": 392,
+                  "banks_with_changed": 192,
+                  "banks_changed_called": 113
+                }
+              }
+            },
+            "FI": {
+              "natural": {
+                "n": 192,
+                "correct": 58,
+                "wrong": 4
+              },
+              "decoy": {
+                "histogram": {
+                  "n": 1536,
+                  "banks": 192,
+                  "banks_called": 162,
+                  "single_called": 415,
+                  "changed": 1536,
+                  "changed_called": 415,
+                  "banks_with_changed": 192,
+                  "banks_changed_called": 162
+                },
+                "euler": {
+                  "n": 1536,
+                  "banks": 192,
+                  "banks_called": 122,
+                  "single_called": 403,
+                  "changed": 1527,
+                  "changed_called": 403,
+                  "banks_with_changed": 192,
+                  "banks_changed_called": 122
+                }
+              }
+            }
+          },
+          "qual": false
+        },
+        "tales": {
+          "cutoffs": [
+            -1.650857327578139,
+            1.0655767677214731
+          ],
+          "feasible_retention": true,
+          "breakpoints": 384,
+          "by_source": {
+            "TALES_EN": {
+              "natural": {
+                "n": 192,
+                "correct": 58,
+                "wrong": 8
+              },
+              "decoy": {
+                "histogram": {
+                  "n": 1536,
+                  "banks": 192,
+                  "banks_called": 170,
+                  "single_called": 432,
+                  "changed": 1536,
+                  "changed_called": 432,
+                  "banks_with_changed": 192,
+                  "banks_changed_called": 170
+                },
+                "euler": {
+                  "n": 1536,
+                  "banks": 192,
+                  "banks_called": 135,
+                  "single_called": 456,
+                  "changed": 1525,
+                  "changed_called": 449,
+                  "banks_with_changed": 192,
+                  "banks_changed_called": 135
+                }
+              }
+            },
+            "TALES_FI": {
+              "natural": {
+                "n": 192,
+                "correct": 58,
+                "wrong": 3
+              },
+              "decoy": {
+                "histogram": {
+                  "n": 1536,
+                  "banks": 192,
+                  "banks_called": 171,
+                  "single_called": 491,
+                  "changed": 1536,
+                  "changed_called": 491,
+                  "banks_with_changed": 192,
+                  "banks_changed_called": 171
+                },
+                "euler": {
+                  "n": 1536,
+                  "banks": 192,
+                  "banks_called": 145,
+                  "single_called": 535,
+                  "changed": 1528,
+                  "changed_called": 534,
+                  "banks_with_changed": 192,
+                  "banks_changed_called": 144
+                }
+              }
+            }
+          },
+          "qual": false
+        },
+        "common": {
+          "cutoffs": [
+            -1.650857327578139,
+            1.0655767677214731
+          ],
+          "feasible_retention": true,
+          "breakpoints": 768,
+          "by_source": {
+            "EN": {
+              "natural": {
+                "n": 192,
+                "correct": 70,
+                "wrong": 3
+              },
+              "decoy": {
+                "histogram": {
+                  "n": 1536,
+                  "banks": 192,
+                  "banks_called": 176,
+                  "single_called": 463,
+                  "changed": 1536,
+                  "changed_called": 463,
+                  "banks_with_changed": 192,
+                  "banks_changed_called": 176
+                },
+                "euler": {
+                  "n": 1536,
+                  "banks": 192,
+                  "banks_called": 135,
+                  "single_called": 533,
+                  "changed": 1529,
+                  "changed_called": 527,
+                  "banks_with_changed": 192,
+                  "banks_changed_called": 135
+                }
+              }
+            },
+            "FI": {
+              "natural": {
+                "n": 192,
+                "correct": 61,
+                "wrong": 7
+              },
+              "decoy": {
+                "histogram": {
+                  "n": 1536,
+                  "banks": 192,
+                  "banks_called": 173,
+                  "single_called": 486,
+                  "changed": 1536,
+                  "changed_called": 486,
+                  "banks_with_changed": 192,
+                  "banks_changed_called": 173
+                },
+                "euler": {
+                  "n": 1536,
+                  "banks": 192,
+                  "banks_called": 138,
+                  "single_called": 457,
+                  "changed": 1527,
+                  "changed_called": 457,
+                  "banks_with_changed": 192,
+                  "banks_changed_called": 138
+                }
+              }
+            },
+            "TALES_EN": {
+              "natural": {
+                "n": 192,
+                "correct": 58,
+                "wrong": 8
+              },
+              "decoy": {
+                "histogram": {
+                  "n": 1536,
+                  "banks": 192,
+                  "banks_called": 170,
+                  "single_called": 432,
+                  "changed": 1536,
+                  "changed_called": 432,
+                  "banks_with_changed": 192,
+                  "banks_changed_called": 170
+                },
+                "euler": {
+                  "n": 1536,
+                  "banks": 192,
+                  "banks_called": 135,
+                  "single_called": 456,
+                  "changed": 1525,
+                  "changed_called": 449,
+                  "banks_with_changed": 192,
+                  "banks_changed_called": 135
+                }
+              }
+            },
+            "TALES_FI": {
+              "natural": {
+                "n": 192,
+                "correct": 58,
+                "wrong": 3
+              },
+              "decoy": {
+                "histogram": {
+                  "n": 1536,
+                  "banks": 192,
+                  "banks_called": 171,
+                  "single_called": 491,
+                  "changed": 1536,
+                  "changed_called": 491,
+                  "banks_with_changed": 192,
+                  "banks_changed_called": 171
+                },
+                "euler": {
+                  "n": 1536,
+                  "banks": 192,
+                  "banks_called": 145,
+                  "single_called": 535,
+                  "changed": 1528,
+                  "changed_called": 534,
+                  "banks_with_changed": 192,
+                  "banks_changed_called": 144
+                }
+              }
+            }
+          },
+          "qual": false
+        }
+      },
+      "fixed_pass": {
+        "epics": false,
+        "tales": false,
+        "common": false
+      }
+    },
+    "unspaced-50": {
+      "fixed": {
+        "EN": {
+          "natural": {
+            "n": 192,
+            "correct": 110,
+            "wrong": 1
+          },
+          "decoy": {
+            "histogram": {
+              "n": 1536,
+              "banks": 192,
+              "banks_called": 179,
+              "single_called": 457,
+              "changed": 1536,
+              "changed_called": 457,
+              "banks_with_changed": 192,
+              "banks_changed_called": 179
+            },
+            "euler": {
+              "n": 1536,
+              "banks": 192,
+              "banks_called": 160,
+              "single_called": 642,
+              "changed": 1536,
+              "changed_called": 642,
+              "banks_with_changed": 192,
+              "banks_changed_called": 160
+            }
+          }
+        },
+        "FI": {
+          "natural": {
+            "n": 192,
+            "correct": 78,
+            "wrong": 4
+          },
+          "decoy": {
+            "histogram": {
+              "n": 1536,
+              "banks": 192,
+              "banks_called": 186,
+              "single_called": 612,
+              "changed": 1536,
+              "changed_called": 612,
+              "banks_with_changed": 192,
+              "banks_changed_called": 186
+            },
+            "euler": {
+              "n": 1536,
+              "banks": 192,
+              "banks_called": 148,
+              "single_called": 558,
+              "changed": 1536,
+              "changed_called": 558,
+              "banks_with_changed": 192,
+              "banks_changed_called": 148
+            }
+          }
+        },
+        "TALES_EN": {
+          "natural": {
+            "n": 192,
+            "correct": 85,
+            "wrong": 2
+          },
+          "decoy": {
+            "histogram": {
+              "n": 1536,
+              "banks": 192,
+              "banks_called": 175,
+              "single_called": 466,
+              "changed": 1536,
+              "changed_called": 466,
+              "banks_with_changed": 192,
+              "banks_changed_called": 175
+            },
+            "euler": {
+              "n": 1536,
+              "banks": 192,
+              "banks_called": 151,
+              "single_called": 586,
+              "changed": 1536,
+              "changed_called": 586,
+              "banks_with_changed": 192,
+              "banks_changed_called": 151
+            }
+          }
+        },
+        "TALES_FI": {
+          "natural": {
+            "n": 192,
+            "correct": 91,
+            "wrong": 2
+          },
+          "decoy": {
+            "histogram": {
+              "n": 1536,
+              "banks": 192,
+              "banks_called": 183,
+              "single_called": 542,
+              "changed": 1536,
+              "changed_called": 542,
+              "banks_with_changed": 192,
+              "banks_changed_called": 183
+            },
+            "euler": {
+              "n": 1536,
+              "banks": 192,
+              "banks_called": 166,
+              "single_called": 728,
+              "changed": 1536,
+              "changed_called": 728,
+              "banks_with_changed": 192,
+              "banks_changed_called": 166
+            }
+          }
+        }
+      },
+      "oracle": {
+        "epics": {
+          "cutoffs": [
+            -2.7153994209830508,
+            2.167098629148643
+          ],
+          "feasible_retention": true,
+          "breakpoints": 384,
+          "by_source": {
+            "EN": {
+              "natural": {
+                "n": 192,
+                "correct": 58,
+                "wrong": 0
+              },
+              "decoy": {
+                "histogram": {
+                  "n": 1536,
+                  "banks": 192,
+                  "banks_called": 143,
+                  "single_called": 253,
+                  "changed": 1536,
+                  "changed_called": 253,
+                  "banks_with_changed": 192,
+                  "banks_changed_called": 143
+                },
+                "euler": {
+                  "n": 1536,
+                  "banks": 192,
+                  "banks_called": 112,
+                  "single_called": 298,
+                  "changed": 1536,
+                  "changed_called": 298,
+                  "banks_with_changed": 192,
+                  "banks_changed_called": 112
+                }
+              }
+            },
+            "FI": {
+              "natural": {
+                "n": 192,
+                "correct": 58,
+                "wrong": 0
+              },
+              "decoy": {
+                "histogram": {
+                  "n": 1536,
+                  "banks": 192,
+                  "banks_called": 163,
+                  "single_called": 419,
+                  "changed": 1536,
+                  "changed_called": 419,
+                  "banks_with_changed": 192,
+                  "banks_changed_called": 163
+                },
+                "euler": {
+                  "n": 1536,
+                  "banks": 192,
+                  "banks_called": 114,
+                  "single_called": 383,
+                  "changed": 1536,
+                  "changed_called": 383,
+                  "banks_with_changed": 192,
+                  "banks_changed_called": 114
+                }
+              }
+            }
+          },
+          "qual": false
+        },
+        "tales": {
+          "cutoffs": [
+            -2.552420942001082,
+            2.365360164675619
+          ],
+          "feasible_retention": true,
+          "breakpoints": 384,
+          "by_source": {
+            "TALES_EN": {
+              "natural": {
+                "n": 192,
+                "correct": 58,
+                "wrong": 1
+              },
+              "decoy": {
+                "histogram": {
+                  "n": 1536,
+                  "banks": 192,
+                  "banks_called": 144,
+                  "single_called": 268,
+                  "changed": 1536,
+                  "changed_called": 268,
+                  "banks_with_changed": 192,
+                  "banks_changed_called": 144
+                },
+                "euler": {
+                  "n": 1536,
+                  "banks": 192,
+                  "banks_called": 104,
+                  "single_called": 323,
+                  "changed": 1536,
+                  "changed_called": 323,
+                  "banks_with_changed": 192,
+                  "banks_changed_called": 104
+                }
+              }
+            },
+            "TALES_FI": {
+              "natural": {
+                "n": 192,
+                "correct": 58,
+                "wrong": 1
+              },
+              "decoy": {
+                "histogram": {
+                  "n": 1536,
+                  "banks": 192,
+                  "banks_called": 151,
+                  "single_called": 320,
+                  "changed": 1536,
+                  "changed_called": 320,
+                  "banks_with_changed": 192,
+                  "banks_changed_called": 151
+                },
+                "euler": {
+                  "n": 1536,
+                  "banks": 192,
+                  "banks_called": 130,
+                  "single_called": 478,
+                  "changed": 1536,
+                  "changed_called": 478,
+                  "banks_with_changed": 192,
+                  "banks_changed_called": 130
+                }
+              }
+            }
+          },
+          "qual": false
+        },
+        "common": {
+          "cutoffs": [
+            -2.552420942001082,
+            2.167098629148643
+          ],
+          "feasible_retention": true,
+          "breakpoints": 768,
+          "by_source": {
+            "EN": {
+              "natural": {
+                "n": 192,
+                "correct": 68,
+                "wrong": 0
+              },
+              "decoy": {
+                "histogram": {
+                  "n": 1536,
+                  "banks": 192,
+                  "banks_called": 147,
+                  "single_called": 268,
+                  "changed": 1536,
+                  "changed_called": 268,
+                  "banks_with_changed": 192,
+                  "banks_changed_called": 147
+                },
+                "euler": {
+                  "n": 1536,
+                  "banks": 192,
+                  "banks_called": 119,
+                  "single_called": 367,
+                  "changed": 1536,
+                  "changed_called": 367,
+                  "banks_with_changed": 192,
+                  "banks_changed_called": 119
+                }
+              }
+            },
+            "FI": {
+              "natural": {
+                "n": 192,
+                "correct": 58,
+                "wrong": 0
+              },
+              "decoy": {
+                "histogram": {
+                  "n": 1536,
+                  "banks": 192,
+                  "banks_called": 164,
+                  "single_called": 426,
+                  "changed": 1536,
+                  "changed_called": 426,
+                  "banks_with_changed": 192,
+                  "banks_changed_called": 164
+                },
+                "euler": {
+                  "n": 1536,
+                  "banks": 192,
+                  "banks_called": 114,
+                  "single_called": 394,
+                  "changed": 1536,
+                  "changed_called": 394,
+                  "banks_with_changed": 192,
+                  "banks_changed_called": 114
+                }
+              }
+            },
+            "TALES_EN": {
+              "natural": {
+                "n": 192,
+                "correct": 58,
+                "wrong": 1
+              },
+              "decoy": {
+                "histogram": {
+                  "n": 1536,
+                  "banks": 192,
+                  "banks_called": 145,
+                  "single_called": 287,
+                  "changed": 1536,
+                  "changed_called": 287,
+                  "banks_with_changed": 192,
+                  "banks_changed_called": 145
+                },
+                "euler": {
+                  "n": 1536,
+                  "banks": 192,
+                  "banks_called": 108,
+                  "single_called": 327,
+                  "changed": 1536,
+                  "changed_called": 327,
+                  "banks_with_changed": 192,
+                  "banks_changed_called": 108
+                }
+              }
+            },
+            "TALES_FI": {
+              "natural": {
+                "n": 192,
+                "correct": 61,
+                "wrong": 1
+              },
+              "decoy": {
+                "histogram": {
+                  "n": 1536,
+                  "banks": 192,
+                  "banks_called": 158,
+                  "single_called": 361,
+                  "changed": 1536,
+                  "changed_called": 361,
+                  "banks_with_changed": 192,
+                  "banks_changed_called": 158
+                },
+                "euler": {
+                  "n": 1536,
+                  "banks": 192,
+                  "banks_called": 137,
+                  "single_called": 532,
+                  "changed": 1536,
+                  "changed_called": 532,
+                  "banks_with_changed": 192,
+                  "banks_changed_called": 137
+                }
+              }
+            }
+          },
+          "qual": false
+        }
+      },
+      "fixed_pass": {
+        "epics": false,
+        "tales": false,
+        "common": false
+      }
+    }
+  },
+  "pre_reveal": {
+    "freeze": {
+      "utc": "2026-12-05T04:37:36Z",
+      "protocol": {
+        "bytes": 32519,
+        "sha256": "3af69e104c88f276df9db64824b6e0d53f8f39a8503a40066cb94e51d972252e"
+      },
+      "code": {
+        "corpus.py": {
+          "bytes": 5230,
+          "sha256": "058fe12d89e43b144334238065aaa8f792429ee94dc2949289db3c92743142f3"
+        },
+        "run.py": {
+          "bytes": 8100,
+          "sha256": "3b5faa7f36e46fb42aab09b38b33bd69ce6c66c9940323c73a556c8c8074e261"
+        },
+        "model.py": {
+          "bytes": 2506,
+          "sha256": "244baee9fa07087773fc9f42789fe26cc8645ac9a5c6994a1ec27cb64d4bc47c"
+        },
+        "replay.py": {
+          "bytes": 12816,
+          "sha256": "fbb4692a787b744bf0b79fc45ff0bfbc737475d0b336e14d26692f4c80a39ebb"
+        },
+        "decompose.py": {
+          "bytes": 6885,
+          "sha256": "4538e389c50b897b0ccf97b62260005ef0b39be324ee7773c745181f8b2352ff"
+        },
+        "decompose_run.py": {
+          "bytes": 8204,
+          "sha256": "772d691fdfd25dd730edae45c4d46be03f1f2c0a85d5d51ac1f20f9de4151710"
+        },
+        "decompose_replay.py": {
+          "bytes": 12982,
+          "sha256": "bd12b724ed09c33c4685470d8a2a1cabd80f38ddd7d7bcf9b43d35bbb70004e3"
+        },
+        "local_shape.py": {
+          "bytes": 2729,
+          "sha256": "7e0a0c87e1ab746a89eb00b2b47177e8a64e76ada518a83ae71871ee54fe4733"
+        },
+        "local_corpus.py": {
+          "bytes": 2784,
+          "sha256": "6f814d1de526f411f03b73a7f7c1ed595c9285cd44db15cad655669ecd146837"
+        },
+        "local_run.py": {
+          "bytes": 10306,
+          "sha256": "b24d968b7f9215ad4d50ce256f94a03fb7ab229e3a839404136c25bb015c3b77"
+        },
+        "local_replay.py": {
+          "bytes": 13014,
+          "sha256": "6ed781b644325b63b05ceedc7fa305582a78b5e50db5a9b94d2dc341b59cb2ab"
+        },
+        "decoy.py": {
+          "bytes": 8448,
+          "sha256": "35aab9790c6749f464da97153264b34b06fbd22d5b036e346798b494d2923ce4"
+        },
+        "decoy_replay.py": {
+          "bytes": 7213,
+          "sha256": "08f8a6a7b1bf849e88b1eae21b220c09843f64317db3a4b229b6fe3f1c93e9ba"
+        },
+        "decoy_eval.py": {
+          "bytes": 5751,
+          "sha256": "5e974819cf69ca54272e99243162893a514bad9a150e96af4f955cc16e938c59"
+        },
+        "../W089/decoys.py": {
+          "bytes": 5227,
+          "sha256": "d0dfd7b335d672fd797ec44272d7731019ef51b9b5db3f3e8692980c356ae9d8"
+        }
+      }
+    },
+    "seal": {
+      "utc": "2026-12-05T04:38:12Z",
+      "seconds": 17.572646208,
+      "predictions": {
+        "bytes": 540504,
+        "sha256": "988912fc143391ea9d591fe10b0b705b420795058421c5f0886c538bf1dfa3a1"
+      },
+      "source_seal": {
+        "bytes": 1026,
+        "sha256": "e93ccbfab92d51548c9b11a5a408b6490ac0bea8d7af203ee9ee9c4eab4c67cb"
+      },
+      "frozen_thresholds": {
+        "spaced-24": [
+          -1.1779388708937282,
+          1.7840279170313535
+        ],
+        "spaced-50": [
+          -1.9803380383726608,
+          0.7720394706456183
+        ],
+        "unspaced-24": [
+          -1.5400809707371368,
+          1.5771210720614834
+        ],
+        "unspaced-50": [
+          -2.0054733002482035,
+          1.5605294370672986
+        ]
+      }
+    },
+    "replay": {
+      "utc": "2026-12-05T04:42:04Z",
+      "seconds": 68.233620458,
+      "counts": {
+        "natural": 3072,
+        "histogram": 24576,
+        "euler": 24576
+      },
+      "max_absolute_error": 3.2862601528904634e-14,
+      "seal": {
+        "bytes": 658,
+        "sha256": "542f02314c3c959cbca0de28f05ead91ce147f980b27efcab2e365f8bc6c83e8"
+      },
+      "evaluator_payload_sha256": "8adf64a8512877de03ae484cbaa4209d5fe2a762d429c73cd380372edb071a4d"
+    }
+  }
+}
