@@ -1,0 +1,3494 @@
+{
+  "started_utc": "2026-12-05T01:35:52Z",
+  "controls_qualified_utc": "2026-12-05T01:35:54Z",
+  "finished_utc": "2026-12-05T01:36:03Z",
+  "wall_seconds": 11.031480083,
+  "python": "3.9.6",
+  "command": "python3 -B scripts/work/W340/trial.py run",
+  "protocol_sha256": "c98a7e3a28e5f1aea5cc962f162139f105e968f4fb4f4002c8f93df1fbb300db",
+  "code": [
+    {
+      "path": "scripts/work/W340/trial.py",
+      "bytes": 18535,
+      "sha256": "d4e2863851b371b85d9a6c9232f904cdb1a95dd8891de5c4b639a58472863026"
+    },
+    {
+      "path": "scripts/work/W340/replay.py",
+      "bytes": 4986,
+      "sha256": "53722a90b985f3b92901d9d0fccc6f6e2b759e301feed1b4ff891fc30f7756fa"
+    }
+  ],
+  "inputs": [
+    {
+      "path": "data/derived/trigrams.csv",
+      "bytes": 22756,
+      "sha256": "5b29cbef844adecf90b8c77ee9f9a47b125c26d78c91017bce0d432a6d38a466"
+    },
+    {
+      "path": "data/derived/messages.json",
+      "bytes": 834847,
+      "sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08"
+    }
+  ],
+  "source_check": {
+    "receipt": {
+      "path": "results/developer_prior_puzzles_20261025/CONTROLS.json",
+      "bytes": 804,
+      "sha256": "bbd00b4f5f15163d08404267b52509063395098a30353bd114627cade442397b"
+    },
+    "fresh_replay": "pass",
+    "source": {
+      "path": "generated/work_W340/cessation_public.txt",
+      "bytes": 16611,
+      "sha256": "c47811558a08de4ee8e964cb39d7ea92b8d15514a0c1c7e329f64331c0385656"
+    },
+    "printed_schedule": "1100111101001111001010010101101",
+    "effective_schedule": "110011110100111100101001010110",
+    "decoded_bytes": 57,
+    "events": 482,
+    "emissions_by_index": [
+      15,
+      3,
+      25,
+      18,
+      16,
+      2,
+      2,
+      1,
+      27,
+      15,
+      25,
+      12,
+      25,
+      3,
+      2,
+      1,
+      27,
+      21,
+      17,
+      25,
+      11,
+      25,
+      12,
+      21,
+      23,
+      15,
+      25,
+      15,
+      2,
+      25
+    ],
+    "non_emitting_resets": 26,
+    "min_max_consumed_index": [
+      0,
+      29
+    ],
+    "first_symbol_correction": [
+      2,
+      3
+    ]
+  },
+  "plants": [
+    {
+      "setting": "printed/separate/retained",
+      "bodies_exact": 9,
+      "lengths": [
+        132,
+        109,
+        136,
+        127,
+        126,
+        105,
+        127,
+        107,
+        31
+      ],
+      "rails_on_short_body": [
+        13,
+        18
+      ],
+      "gapped_transitions_by_rail": [
+        281,
+        288
+      ],
+      "negative_rank_steps": 473,
+      "wrong_setting_changed_bodies": {
+        "printed/separate/external": 9,
+        "printed/shared/retained": 9,
+        "printed/shared/external": 9,
+        "reversed/separate/retained": 9,
+        "reversed/separate/external": 9,
+        "reversed/shared/retained": 9,
+        "reversed/shared/external": 9,
+        "alternating/separate/retained": 9,
+        "alternating/separate/external": 9
+      },
+      "mutated_physical_rejected": true,
+      "same_input_verified": true
+    },
+    {
+      "setting": "printed/separate/external",
+      "bodies_exact": 9,
+      "lengths": [
+        131,
+        108,
+        135,
+        126,
+        125,
+        104,
+        126,
+        106,
+        31
+      ],
+      "rails_on_short_body": [
+        13,
+        18
+      ],
+      "gapped_transitions_by_rail": [
+        280,
+        287
+      ],
+      "negative_rank_steps": 453,
+      "wrong_setting_changed_bodies": {
+        "printed/separate/retained": 9,
+        "printed/shared/retained": 9,
+        "printed/shared/external": 9,
+        "reversed/separate/retained": 9,
+        "reversed/separate/external": 9,
+        "reversed/shared/retained": 9,
+        "reversed/shared/external": 9,
+        "alternating/separate/retained": 9,
+        "alternating/separate/external": 9
+      },
+      "mutated_physical_rejected": true,
+      "same_input_verified": true
+    },
+    {
+      "setting": "printed/shared/retained",
+      "bodies_exact": 9,
+      "lengths": [
+        132,
+        109,
+        136,
+        127,
+        126,
+        105,
+        127,
+        107,
+        31
+      ],
+      "rails_on_short_body": [
+        13,
+        18
+      ],
+      "gapped_transitions_by_rail": [
+        281,
+        288
+      ],
+      "negative_rank_steps": 477,
+      "wrong_setting_changed_bodies": {
+        "printed/separate/retained": 9,
+        "printed/separate/external": 9,
+        "printed/shared/external": 9,
+        "reversed/separate/retained": 9,
+        "reversed/separate/external": 9,
+        "reversed/shared/retained": 9,
+        "reversed/shared/external": 9,
+        "alternating/separate/retained": 9,
+        "alternating/separate/external": 9
+      },
+      "mutated_physical_rejected": true,
+      "same_input_verified": true
+    },
+    {
+      "setting": "printed/shared/external",
+      "bodies_exact": 9,
+      "lengths": [
+        131,
+        108,
+        135,
+        126,
+        125,
+        104,
+        126,
+        106,
+        31
+      ],
+      "rails_on_short_body": [
+        13,
+        18
+      ],
+      "gapped_transitions_by_rail": [
+        280,
+        287
+      ],
+      "negative_rank_steps": 456,
+      "wrong_setting_changed_bodies": {
+        "printed/separate/retained": 9,
+        "printed/separate/external": 9,
+        "printed/shared/retained": 9,
+        "reversed/separate/retained": 9,
+        "reversed/separate/external": 9,
+        "reversed/shared/retained": 9,
+        "reversed/shared/external": 9,
+        "alternating/separate/retained": 9,
+        "alternating/separate/external": 9
+      },
+      "mutated_physical_rejected": true,
+      "same_input_verified": true
+    },
+    {
+      "setting": "reversed/separate/retained",
+      "bodies_exact": 9,
+      "lengths": [
+        132,
+        109,
+        136,
+        127,
+        126,
+        105,
+        127,
+        107,
+        31
+      ],
+      "rails_on_short_body": [
+        14,
+        17
+      ],
+      "gapped_transitions_by_rail": [
+        301,
+        298
+      ],
+      "negative_rank_steps": 464,
+      "wrong_setting_changed_bodies": {
+        "printed/separate/retained": 9,
+        "printed/separate/external": 9,
+        "printed/shared/retained": 9,
+        "printed/shared/external": 9,
+        "reversed/separate/external": 9,
+        "reversed/shared/retained": 9,
+        "reversed/shared/external": 9,
+        "alternating/separate/retained": 9,
+        "alternating/separate/external": 9
+      },
+      "mutated_physical_rejected": true,
+      "same_input_verified": true
+    },
+    {
+      "setting": "reversed/separate/external",
+      "bodies_exact": 9,
+      "lengths": [
+        131,
+        108,
+        135,
+        126,
+        125,
+        104,
+        126,
+        106,
+        31
+      ],
+      "rails_on_short_body": [
+        14,
+        17
+      ],
+      "gapped_transitions_by_rail": [
+        299,
+        294
+      ],
+      "negative_rank_steps": 455,
+      "wrong_setting_changed_bodies": {
+        "printed/separate/retained": 9,
+        "printed/separate/external": 9,
+        "printed/shared/retained": 9,
+        "printed/shared/external": 9,
+        "reversed/separate/retained": 9,
+        "reversed/shared/retained": 9,
+        "reversed/shared/external": 9,
+        "alternating/separate/retained": 9,
+        "alternating/separate/external": 9
+      },
+      "mutated_physical_rejected": true,
+      "same_input_verified": true
+    },
+    {
+      "setting": "reversed/shared/retained",
+      "bodies_exact": 9,
+      "lengths": [
+        132,
+        109,
+        136,
+        127,
+        126,
+        105,
+        127,
+        107,
+        31
+      ],
+      "rails_on_short_body": [
+        14,
+        17
+      ],
+      "gapped_transitions_by_rail": [
+        301,
+        298
+      ],
+      "negative_rank_steps": 470,
+      "wrong_setting_changed_bodies": {
+        "printed/separate/retained": 9,
+        "printed/separate/external": 9,
+        "printed/shared/retained": 9,
+        "printed/shared/external": 9,
+        "reversed/separate/retained": 9,
+        "reversed/separate/external": 9,
+        "reversed/shared/external": 9,
+        "alternating/separate/retained": 9,
+        "alternating/separate/external": 9
+      },
+      "mutated_physical_rejected": true,
+      "same_input_verified": true
+    },
+    {
+      "setting": "reversed/shared/external",
+      "bodies_exact": 9,
+      "lengths": [
+        131,
+        108,
+        135,
+        126,
+        125,
+        104,
+        126,
+        106,
+        31
+      ],
+      "rails_on_short_body": [
+        14,
+        17
+      ],
+      "gapped_transitions_by_rail": [
+        299,
+        294
+      ],
+      "negative_rank_steps": 457,
+      "wrong_setting_changed_bodies": {
+        "printed/separate/retained": 9,
+        "printed/separate/external": 9,
+        "printed/shared/retained": 9,
+        "printed/shared/external": 9,
+        "reversed/separate/retained": 9,
+        "reversed/separate/external": 9,
+        "reversed/shared/retained": 9,
+        "alternating/separate/retained": 9,
+        "alternating/separate/external": 9
+      },
+      "mutated_physical_rejected": true,
+      "same_input_verified": true
+    },
+    {
+      "setting": "alternating/separate/retained",
+      "bodies_exact": 9,
+      "lengths": [
+        132,
+        109,
+        136,
+        127,
+        126,
+        105,
+        127,
+        107,
+        3
+      ],
+      "rails_on_short_body": [
+        2,
+        1
+      ],
+      "gapped_transitions_by_rail": [
+        480,
+        474
+      ],
+      "negative_rank_steps": 473,
+      "wrong_setting_changed_bodies": {
+        "printed/separate/retained": 9,
+        "printed/separate/external": 9,
+        "printed/shared/retained": 9,
+        "printed/shared/external": 9,
+        "reversed/separate/retained": 9,
+        "reversed/separate/external": 9,
+        "reversed/shared/retained": 9,
+        "reversed/shared/external": 9,
+        "alternating/separate/external": 9
+      },
+      "mutated_physical_rejected": true,
+      "same_input_verified": true
+    },
+    {
+      "setting": "alternating/separate/external",
+      "bodies_exact": 9,
+      "lengths": [
+        131,
+        108,
+        135,
+        126,
+        125,
+        104,
+        126,
+        106,
+        3
+      ],
+      "rails_on_short_body": [
+        2,
+        1
+      ],
+      "gapped_transitions_by_rail": [
+        475,
+        471
+      ],
+      "negative_rank_steps": 461,
+      "wrong_setting_changed_bodies": {
+        "printed/separate/retained": 9,
+        "printed/separate/external": 9,
+        "printed/shared/retained": 9,
+        "printed/shared/external": 9,
+        "reversed/separate/retained": 9,
+        "reversed/separate/external": 9,
+        "reversed/shared/retained": 9,
+        "reversed/shared/external": 9,
+        "alternating/separate/retained": 9
+      },
+      "mutated_physical_rejected": true,
+      "same_input_verified": true
+    }
+  ],
+  "chart": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82
+  ],
+  "alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZÅÄÖ !\"#$%&'()*+,-./0123456789:;<=>?@[\\]^_`abcdefghijklmno",
+  "menu": [
+    {
+      "label": "printed/separate/retained",
+      "route": "printed",
+      "bits": "110011110100111100101001010110",
+      "shared": false,
+      "start": 1
+    },
+    {
+      "label": "printed/separate/external",
+      "route": "printed",
+      "bits": "110011110100111100101001010110",
+      "shared": false,
+      "start": 2
+    },
+    {
+      "label": "printed/shared/retained",
+      "route": "printed",
+      "bits": "110011110100111100101001010110",
+      "shared": true,
+      "start": 1
+    },
+    {
+      "label": "printed/shared/external",
+      "route": "printed",
+      "bits": "110011110100111100101001010110",
+      "shared": true,
+      "start": 2
+    },
+    {
+      "label": "reversed/separate/retained",
+      "route": "reversed",
+      "bits": "011010100101001111001011110011",
+      "shared": false,
+      "start": 1
+    },
+    {
+      "label": "reversed/separate/external",
+      "route": "reversed",
+      "bits": "011010100101001111001011110011",
+      "shared": false,
+      "start": 2
+    },
+    {
+      "label": "reversed/shared/retained",
+      "route": "reversed",
+      "bits": "011010100101001111001011110011",
+      "shared": true,
+      "start": 1
+    },
+    {
+      "label": "reversed/shared/external",
+      "route": "reversed",
+      "bits": "011010100101001111001011110011",
+      "shared": true,
+      "start": 2
+    },
+    {
+      "label": "alternating/separate/retained",
+      "route": "alternating",
+      "bits": "01",
+      "shared": false,
+      "start": 1
+    },
+    {
+      "label": "alternating/separate/external",
+      "route": "alternating",
+      "bits": "01",
+      "shared": false,
+      "start": 2
+    }
+  ],
+  "raw_lengths": {
+    "east1": 99,
+    "west1": 103,
+    "east2": 118,
+    "west2": 102,
+    "east3": 137,
+    "west3": 124,
+    "east4": 119,
+    "west4": 120,
+    "east5": 114
+  },
+  "frame_values": {
+    "east1": 50,
+    "west1": 80,
+    "east2": 36,
+    "west2": 76,
+    "east3": 63,
+    "west3": 34,
+    "east4": 27,
+    "west4": 77,
+    "east5": 33
+  },
+  "native_pupil_count": 3108,
+  "eye_replayed": 90,
+  "eye_identity_repeat": true,
+  "eye_density": [
+    382,
+    373,
+    392,
+    366,
+    386,
+    387,
+    361,
+    361,
+    356,
+    385
+  ],
+  "master_seed": 20261203340,
+  "null_receipts": {
+    "histogram": [
+      {
+        "case": 1,
+        "seeds": [
+          15695782990018973818
+        ],
+        "histogram_attempts": [
+          5,
+          3,
+          6,
+          1,
+          2,
+          2,
+          1,
+          4,
+          4
+        ],
+        "changed_cells": [
+          93,
+          99,
+          112,
+          95,
+          132,
+          118,
+          117,
+          115,
+          110
+        ],
+        "density_counts": [
+          364,
+          374,
+          385,
+          373,
+          393,
+          382,
+          396,
+          393,
+          355,
+          359
+        ]
+      },
+      {
+        "case": 2,
+        "seeds": [
+          11385950025040249173
+        ],
+        "histogram_attempts": [
+          1,
+          5,
+          7,
+          5,
+          5,
+          5,
+          2,
+          15,
+          1
+        ],
+        "changed_cells": [
+          97,
+          96,
+          115,
+          97,
+          134,
+          116,
+          113,
+          116,
+          107
+        ],
+        "density_counts": [
+          371,
+          364,
+          382,
+          396,
+          362,
+          372,
+          367,
+          360,
+          357,
+          383
+        ]
+      },
+      {
+        "case": 3,
+        "seeds": [
+          4384092317235216783,
+          591507544711366611
+        ],
+        "histogram_attempts": [
+          2,
+          2,
+          3,
+          5,
+          1,
+          7,
+          7,
+          3,
+          23
+        ],
+        "changed_cells": [
+          94,
+          100,
+          115,
+          99,
+          132,
+          120,
+          111,
+          114,
+          110
+        ],
+        "density_counts": [
+          370,
+          364,
+          363,
+          369,
+          375,
+          391,
+          380,
+          388,
+          349,
+          347
+        ]
+      },
+      {
+        "case": 4,
+        "seeds": [
+          8805693214376224578
+        ],
+        "histogram_attempts": [
+          6,
+          2,
+          2,
+          9,
+          4,
+          2,
+          2,
+          2,
+          1
+        ],
+        "changed_cells": [
+          95,
+          98,
+          112,
+          97,
+          133,
+          116,
+          115,
+          113,
+          106
+        ],
+        "density_counts": [
+          371,
+          372,
+          368,
+          371,
+          372,
+          343,
+          364,
+          368,
+          377,
+          397
+        ]
+      },
+      {
+        "case": 5,
+        "seeds": [
+          6716897383607750657
+        ],
+        "histogram_attempts": [
+          3,
+          1,
+          4,
+          5,
+          8,
+          1,
+          4,
+          1,
+          1
+        ],
+        "changed_cells": [
+          96,
+          99,
+          115,
+          98,
+          134,
+          121,
+          114,
+          116,
+          111
+        ],
+        "density_counts": [
+          384,
+          392,
+          372,
+          379,
+          371,
+          367,
+          365,
+          366,
+          384,
+          376
+        ]
+      },
+      {
+        "case": 6,
+        "seeds": [
+          8159136869973854933,
+          1439135964780217676
+        ],
+        "histogram_attempts": [
+          6,
+          5,
+          1,
+          1,
+          2,
+          8,
+          4,
+          1,
+          6
+        ],
+        "changed_cells": [
+          95,
+          100,
+          114,
+          98,
+          134,
+          119,
+          116,
+          116,
+          107
+        ],
+        "density_counts": [
+          381,
+          354,
+          378,
+          365,
+          366,
+          335,
+          379,
+          339,
+          367,
+          360
+        ]
+      },
+      {
+        "case": 7,
+        "seeds": [
+          6380010060124205331
+        ],
+        "histogram_attempts": [
+          2,
+          3,
+          9,
+          1,
+          5,
+          2,
+          3,
+          2,
+          5
+        ],
+        "changed_cells": [
+          95,
+          100,
+          115,
+          99,
+          132,
+          121,
+          112,
+          117,
+          107
+        ],
+        "density_counts": [
+          381,
+          373,
+          357,
+          373,
+          333,
+          362,
+          357,
+          349,
+          384,
+          346
+        ]
+      },
+      {
+        "case": 8,
+        "seeds": [
+          1560199157751674123
+        ],
+        "histogram_attempts": [
+          5,
+          1,
+          6,
+          4,
+          2,
+          9,
+          11,
+          7,
+          8
+        ],
+        "changed_cells": [
+          97,
+          97,
+          112,
+          99,
+          134,
+          117,
+          112,
+          117,
+          109
+        ],
+        "density_counts": [
+          342,
+          369,
+          351,
+          359,
+          358,
+          357,
+          343,
+          364,
+          356,
+          357
+        ]
+      },
+      {
+        "case": 9,
+        "seeds": [
+          4751713891236894888
+        ],
+        "histogram_attempts": [
+          2,
+          1,
+          1,
+          1,
+          12,
+          4,
+          1,
+          5,
+          10
+        ],
+        "changed_cells": [
+          94,
+          96,
+          114,
+          99,
+          131,
+          119,
+          115,
+          114,
+          111
+        ],
+        "density_counts": [
+          385,
+          359,
+          400,
+          375,
+          384,
+          356,
+          422,
+          380,
+          360,
+          365
+        ]
+      },
+      {
+        "case": 10,
+        "seeds": [
+          1012313375357098737
+        ],
+        "histogram_attempts": [
+          1,
+          2,
+          4,
+          2,
+          2,
+          5,
+          1,
+          6,
+          6
+        ],
+        "changed_cells": [
+          95,
+          100,
+          113,
+          95,
+          132,
+          120,
+          115,
+          115,
+          109
+        ],
+        "density_counts": [
+          348,
+          385,
+          370,
+          389,
+          385,
+          359,
+          397,
+          365,
+          361,
+          350
+        ]
+      },
+      {
+        "case": 11,
+        "seeds": [
+          2557553364989141827
+        ],
+        "histogram_attempts": [
+          3,
+          1,
+          2,
+          2,
+          4,
+          4,
+          2,
+          8,
+          2
+        ],
+        "changed_cells": [
+          94,
+          100,
+          116,
+          97,
+          133,
+          120,
+          117,
+          117,
+          110
+        ],
+        "density_counts": [
+          373,
+          386,
+          355,
+          375,
+          381,
+          330,
+          388,
+          362,
+          388,
+          362
+        ]
+      },
+      {
+        "case": 12,
+        "seeds": [
+          9512054565406956288
+        ],
+        "histogram_attempts": [
+          6,
+          2,
+          8,
+          2,
+          2,
+          2,
+          9,
+          3,
+          1
+        ],
+        "changed_cells": [
+          96,
+          97,
+          113,
+          99,
+          132,
+          120,
+          114,
+          118,
+          109
+        ],
+        "density_counts": [
+          367,
+          355,
+          365,
+          358,
+          375,
+          350,
+          378,
+          358,
+          395,
+          353
+        ]
+      },
+      {
+        "case": 13,
+        "seeds": [
+          11106792435233534529
+        ],
+        "histogram_attempts": [
+          1,
+          6,
+          12,
+          3,
+          9,
+          2,
+          2,
+          1,
+          5
+        ],
+        "changed_cells": [
+          96,
+          98,
+          110,
+          97,
+          132,
+          119,
+          116,
+          116,
+          111
+        ],
+        "density_counts": [
+          372,
+          383,
+          349,
+          384,
+          341,
+          328,
+          372,
+          344,
+          357,
+          328
+        ]
+      },
+      {
+        "case": 14,
+        "seeds": [
+          15010654657408125475
+        ],
+        "histogram_attempts": [
+          7,
+          4,
+          6,
+          4,
+          3,
+          2,
+          2,
+          4,
+          7
+        ],
+        "changed_cells": [
+          95,
+          97,
+          113,
+          99,
+          129,
+          120,
+          113,
+          113,
+          107
+        ],
+        "density_counts": [
+          385,
+          391,
+          395,
+          395,
+          366,
+          378,
+          391,
+          387,
+          375,
+          364
+        ]
+      },
+      {
+        "case": 15,
+        "seeds": [
+          10088459872011831310
+        ],
+        "histogram_attempts": [
+          2,
+          3,
+          4,
+          1,
+          3,
+          1,
+          3,
+          3,
+          1
+        ],
+        "changed_cells": [
+          96,
+          98,
+          113,
+          97,
+          133,
+          119,
+          115,
+          117,
+          111
+        ],
+        "density_counts": [
+          402,
+          390,
+          374,
+          375,
+          364,
+          356,
+          375,
+          362,
+          393,
+          364
+        ]
+      },
+      {
+        "case": 16,
+        "seeds": [
+          3035943141938818516
+        ],
+        "histogram_attempts": [
+          10,
+          2,
+          1,
+          4,
+          6,
+          7,
+          1,
+          1,
+          1
+        ],
+        "changed_cells": [
+          95,
+          97,
+          116,
+          98,
+          135,
+          122,
+          113,
+          118,
+          109
+        ],
+        "density_counts": [
+          359,
+          344,
+          387,
+          344,
+          381,
+          381,
+          377,
+          373,
+          344,
+          371
+        ]
+      },
+      {
+        "case": 17,
+        "seeds": [
+          11332158422741610393
+        ],
+        "histogram_attempts": [
+          2,
+          4,
+          3,
+          2,
+          8,
+          4,
+          16,
+          2,
+          2
+        ],
+        "changed_cells": [
+          90,
+          96,
+          114,
+          96,
+          132,
+          121,
+          115,
+          115,
+          111
+        ],
+        "density_counts": [
+          358,
+          362,
+          358,
+          345,
+          376,
+          390,
+          377,
+          369,
+          336,
+          354
+        ]
+      },
+      {
+        "case": 18,
+        "seeds": [
+          7646805648344500602
+        ],
+        "histogram_attempts": [
+          1,
+          2,
+          4,
+          1,
+          5,
+          11,
+          7,
+          3,
+          1
+        ],
+        "changed_cells": [
+          94,
+          96,
+          113,
+          99,
+          133,
+          121,
+          114,
+          117,
+          109
+        ],
+        "density_counts": [
+          370,
+          394,
+          365,
+          397,
+          372,
+          367,
+          381,
+          384,
+          351,
+          371
+        ]
+      },
+      {
+        "case": 19,
+        "seeds": [
+          12421040364966538632
+        ],
+        "histogram_attempts": [
+          1,
+          1,
+          7,
+          3,
+          2,
+          1,
+          2,
+          2,
+          8
+        ],
+        "changed_cells": [
+          95,
+          101,
+          114,
+          97,
+          131,
+          120,
+          112,
+          117,
+          110
+        ],
+        "density_counts": [
+          369,
+          343,
+          374,
+          369,
+          364,
+          375,
+          366,
+          347,
+          366,
+          381
+        ]
+      },
+      {
+        "case": 20,
+        "seeds": [
+          7738767070310961482
+        ],
+        "histogram_attempts": [
+          1,
+          6,
+          12,
+          10,
+          6,
+          1,
+          2,
+          1,
+          4
+        ],
+        "changed_cells": [
+          96,
+          98,
+          115,
+          97,
+          129,
+          119,
+          113,
+          118,
+          110
+        ],
+        "density_counts": [
+          348,
+          404,
+          366,
+          391,
+          374,
+          359,
+          368,
+          365,
+          363,
+          383
+        ]
+      },
+      {
+        "case": 21,
+        "seeds": [
+          4737795871109317211
+        ],
+        "histogram_attempts": [
+          9,
+          1,
+          5,
+          2,
+          15,
+          1,
+          6,
+          1,
+          3
+        ],
+        "changed_cells": [
+          97,
+          100,
+          115,
+          98,
+          133,
+          118,
+          114,
+          116,
+          111
+        ],
+        "density_counts": [
+          347,
+          372,
+          367,
+          383,
+          366,
+          387,
+          368,
+          378,
+          380,
+          371
+        ]
+      },
+      {
+        "case": 22,
+        "seeds": [
+          9379056181722738192
+        ],
+        "histogram_attempts": [
+          2,
+          4,
+          10,
+          1,
+          18,
+          1,
+          10,
+          6,
+          6
+        ],
+        "changed_cells": [
+          91,
+          98,
+          112,
+          98,
+          134,
+          119,
+          110,
+          117,
+          112
+        ],
+        "density_counts": [
+          367,
+          362,
+          366,
+          363,
+          379,
+          356,
+          362,
+          380,
+          375,
+          335
+        ]
+      },
+      {
+        "case": 23,
+        "seeds": [
+          2921912950147965669
+        ],
+        "histogram_attempts": [
+          2,
+          2,
+          2,
+          4,
+          19,
+          1,
+          1,
+          1,
+          1
+        ],
+        "changed_cells": [
+          92,
+          99,
+          115,
+          97,
+          130,
+          120,
+          116,
+          114,
+          110
+        ],
+        "density_counts": [
+          400,
+          406,
+          393,
+          407,
+          373,
+          376,
+          401,
+          392,
+          361,
+          374
+        ]
+      },
+      {
+        "case": 24,
+        "seeds": [
+          17910259825792493371
+        ],
+        "histogram_attempts": [
+          8,
+          3,
+          1,
+          1,
+          2,
+          2,
+          2,
+          1,
+          2
+        ],
+        "changed_cells": [
+          95,
+          99,
+          115,
+          98,
+          132,
+          119,
+          114,
+          113,
+          106
+        ],
+        "density_counts": [
+          374,
+          343,
+          359,
+          363,
+          368,
+          358,
+          357,
+          350,
+          356,
+          394
+        ]
+      },
+      {
+        "case": 25,
+        "seeds": [
+          7318611702587234677,
+          4521780368039652284
+        ],
+        "histogram_attempts": [
+          5,
+          1,
+          2,
+          2,
+          3,
+          2,
+          2,
+          1,
+          2
+        ],
+        "changed_cells": [
+          95,
+          98,
+          114,
+          97,
+          132,
+          122,
+          117,
+          116,
+          110
+        ],
+        "density_counts": [
+          369,
+          345,
+          360,
+          362,
+          366,
+          355,
+          367,
+          363,
+          350,
+          385
+        ]
+      },
+      {
+        "case": 26,
+        "seeds": [
+          10966119467709944285
+        ],
+        "histogram_attempts": [
+          1,
+          18,
+          1,
+          1,
+          3,
+          1,
+          14,
+          4,
+          4
+        ],
+        "changed_cells": [
+          96,
+          99,
+          113,
+          97,
+          134,
+          120,
+          115,
+          117,
+          108
+        ],
+        "density_counts": [
+          346,
+          387,
+          349,
+          398,
+          382,
+          375,
+          363,
+          384,
+          390,
+          380
+        ]
+      },
+      {
+        "case": 27,
+        "seeds": [
+          5887460373242395380
+        ],
+        "histogram_attempts": [
+          8,
+          1,
+          5,
+          2,
+          3,
+          3,
+          1,
+          1,
+          3
+        ],
+        "changed_cells": [
+          93,
+          99,
+          114,
+          98,
+          134,
+          119,
+          116,
+          117,
+          108
+        ],
+        "density_counts": [
+          352,
+          325,
+          349,
+          359,
+          346,
+          383,
+          354,
+          342,
+          354,
+          353
+        ]
+      },
+      {
+        "case": 28,
+        "seeds": [
+          16628124569775652300
+        ],
+        "histogram_attempts": [
+          1,
+          11,
+          3,
+          1,
+          11,
+          1,
+          2,
+          5,
+          3
+        ],
+        "changed_cells": [
+          95,
+          98,
+          114,
+          100,
+          134,
+          120,
+          116,
+          112,
+          108
+        ],
+        "density_counts": [
+          374,
+          342,
+          346,
+          389,
+          345,
+          388,
+          342,
+          376,
+          361,
+          369
+        ]
+      },
+      {
+        "case": 29,
+        "seeds": [
+          4624132806567899805
+        ],
+        "histogram_attempts": [
+          5,
+          12,
+          6,
+          2,
+          1,
+          5,
+          4,
+          9,
+          1
+        ],
+        "changed_cells": [
+          94,
+          98,
+          116,
+          99,
+          132,
+          122,
+          114,
+          117,
+          108
+        ],
+        "density_counts": [
+          363,
+          365,
+          395,
+          348,
+          376,
+          381,
+          382,
+          379,
+          374,
+          370
+        ]
+      },
+      {
+        "case": 30,
+        "seeds": [
+          8843030926122665055
+        ],
+        "histogram_attempts": [
+          1,
+          3,
+          7,
+          4,
+          1,
+          17,
+          3,
+          2,
+          15
+        ],
+        "changed_cells": [
+          91,
+          97,
+          115,
+          97,
+          129,
+          120,
+          113,
+          116,
+          108
+        ],
+        "density_counts": [
+          337,
+          382,
+          359,
+          387,
+          359,
+          339,
+          389,
+          351,
+          360,
+          376
+        ]
+      },
+      {
+        "case": 31,
+        "seeds": [
+          518757242738372524
+        ],
+        "histogram_attempts": [
+          5,
+          6,
+          4,
+          1,
+          8,
+          6,
+          4,
+          5,
+          3
+        ],
+        "changed_cells": [
+          92,
+          98,
+          114,
+          95,
+          134,
+          120,
+          114,
+          117,
+          110
+        ],
+        "density_counts": [
+          391,
+          367,
+          381,
+          371,
+          366,
+          366,
+          370,
+          361,
+          358,
+          372
+        ]
+      },
+      {
+        "case": 32,
+        "seeds": [
+          13159801760829522143,
+          5237502325449072918
+        ],
+        "histogram_attempts": [
+          1,
+          8,
+          1,
+          1,
+          17,
+          1,
+          15,
+          2,
+          3
+        ],
+        "changed_cells": [
+          95,
+          99,
+          113,
+          98,
+          132,
+          120,
+          116,
+          114,
+          109
+        ],
+        "density_counts": [
+          394,
+          383,
+          370,
+          381,
+          380,
+          382,
+          360,
+          377,
+          375,
+          387
+        ]
+      },
+      {
+        "case": 33,
+        "seeds": [
+          1332023173509857901
+        ],
+        "histogram_attempts": [
+          2,
+          1,
+          6,
+          6,
+          13,
+          3,
+          3,
+          5,
+          3
+        ],
+        "changed_cells": [
+          95,
+          98,
+          113,
+          100,
+          130,
+          120,
+          113,
+          117,
+          107
+        ],
+        "density_counts": [
+          364,
+          392,
+          370,
+          376,
+          404,
+          386,
+          414,
+          381,
+          383,
+          380
+        ]
+      },
+      {
+        "case": 34,
+        "seeds": [
+          10605948226403064242
+        ],
+        "histogram_attempts": [
+          1,
+          2,
+          12,
+          1,
+          10,
+          4,
+          3,
+          1,
+          1
+        ],
+        "changed_cells": [
+          96,
+          99,
+          115,
+          96,
+          131,
+          120,
+          115,
+          114,
+          110
+        ],
+        "density_counts": [
+          407,
+          336,
+          379,
+          358,
+          352,
+          358,
+          355,
+          352,
+          393,
+          383
+        ]
+      },
+      {
+        "case": 35,
+        "seeds": [
+          3420837056714401858
+        ],
+        "histogram_attempts": [
+          2,
+          2,
+          5,
+          2,
+          3,
+          2,
+          5,
+          6,
+          1
+        ],
+        "changed_cells": [
+          95,
+          98,
+          113,
+          99,
+          130,
+          121,
+          115,
+          113,
+          110
+        ],
+        "density_counts": [
+          343,
+          377,
+          356,
+          392,
+          335,
+          398,
+          366,
+          393,
+          366,
+          367
+        ]
+      },
+      {
+        "case": 36,
+        "seeds": [
+          1868022288223850919
+        ],
+        "histogram_attempts": [
+          3,
+          6,
+          2,
+          2,
+          4,
+          3,
+          6,
+          4,
+          1
+        ],
+        "changed_cells": [
+          93,
+          100,
+          115,
+          99,
+          133,
+          119,
+          115,
+          114,
+          109
+        ],
+        "density_counts": [
+          375,
+          394,
+          375,
+          354,
+          357,
+          366,
+          352,
+          360,
+          391,
+          372
+        ]
+      },
+      {
+        "case": 37,
+        "seeds": [
+          3534834810979002770,
+          8238354298972992414
+        ],
+        "histogram_attempts": [
+          2,
+          14,
+          2,
+          2,
+          4,
+          3,
+          2,
+          12,
+          1
+        ],
+        "changed_cells": [
+          95,
+          100,
+          112,
+          94,
+          132,
+          120,
+          115,
+          117,
+          106
+        ],
+        "density_counts": [
+          364,
+          353,
+          355,
+          347,
+          361,
+          366,
+          373,
+          365,
+          359,
+          393
+        ]
+      },
+      {
+        "case": 38,
+        "seeds": [
+          16004930869648202320,
+          18321770286713273070,
+          6287426549604640439
+        ],
+        "histogram_attempts": [
+          6,
+          6,
+          3,
+          1,
+          18,
+          5,
+          1,
+          5,
+          3
+        ],
+        "changed_cells": [
+          95,
+          98,
+          113,
+          98,
+          133,
+          117,
+          116,
+          116,
+          112
+        ],
+        "density_counts": [
+          352,
+          358,
+          353,
+          330,
+          379,
+          340,
+          363,
+          351,
+          368,
+          340
+        ]
+      },
+      {
+        "case": 39,
+        "seeds": [
+          11195763637781534592
+        ],
+        "histogram_attempts": [
+          6,
+          4,
+          6,
+          1,
+          7,
+          4,
+          12,
+          4,
+          5
+        ],
+        "changed_cells": [
+          92,
+          100,
+          114,
+          99,
+          133,
+          120,
+          117,
+          118,
+          110
+        ],
+        "density_counts": [
+          387,
+          360,
+          391,
+          373,
+          366,
+          403,
+          390,
+          386,
+          388,
+          340
+        ]
+      }
+    ],
+    "euler": [
+      {
+        "case": 1,
+        "seeds": [
+          17941695358412811860
+        ],
+        "histogram_attempts": null,
+        "changed_cells": [
+          70,
+          73,
+          86,
+          73,
+          108,
+          95,
+          85,
+          87,
+          88
+        ],
+        "density_counts": [
+          395,
+          383,
+          410,
+          388,
+          394,
+          399,
+          400,
+          377,
+          392,
+          385
+        ]
+      },
+      {
+        "case": 2,
+        "seeds": [
+          12470000482294478527
+        ],
+        "histogram_attempts": null,
+        "changed_cells": [
+          71,
+          71,
+          84,
+          75,
+          110,
+          88,
+          88,
+          92,
+          87
+        ],
+        "density_counts": [
+          365,
+          343,
+          372,
+          382,
+          374,
+          414,
+          342,
+          376,
+          397,
+          385
+        ]
+      },
+      {
+        "case": 3,
+        "seeds": [
+          9740044787761755032
+        ],
+        "histogram_attempts": null,
+        "changed_cells": [
+          68,
+          66,
+          81,
+          67,
+          100,
+          93,
+          85,
+          83,
+          84
+        ],
+        "density_counts": [
+          396,
+          371,
+          389,
+          370,
+          388,
+          391,
+          372,
+          348,
+          406,
+          425
+        ]
+      },
+      {
+        "case": 4,
+        "seeds": [
+          14533903827931614138
+        ],
+        "histogram_attempts": null,
+        "changed_cells": [
+          72,
+          75,
+          77,
+          71,
+          104,
+          97,
+          83,
+          94,
+          82
+        ],
+        "density_counts": [
+          385,
+          391,
+          396,
+          395,
+          357,
+          385,
+          373,
+          364,
+          387,
+          383
+        ]
+      },
+      {
+        "case": 5,
+        "seeds": [
+          11152636485973445079
+        ],
+        "histogram_attempts": null,
+        "changed_cells": [
+          66,
+          74,
+          80,
+          74,
+          105,
+          98,
+          85,
+          91,
+          79
+        ],
+        "density_counts": [
+          390,
+          371,
+          390,
+          377,
+          360,
+          398,
+          360,
+          349,
+          394,
+          377
+        ]
+      },
+      {
+        "case": 6,
+        "seeds": [
+          1150860748118796190
+        ],
+        "histogram_attempts": null,
+        "changed_cells": [
+          72,
+          74,
+          80,
+          66,
+          107,
+          98,
+          91,
+          92,
+          80
+        ],
+        "density_counts": [
+          384,
+          342,
+          374,
+          364,
+          375,
+          406,
+          368,
+          366,
+          405,
+          378
+        ]
+      },
+      {
+        "case": 7,
+        "seeds": [
+          6221232734468665588
+        ],
+        "histogram_attempts": null,
+        "changed_cells": [
+          70,
+          66,
+          86,
+          75,
+          107,
+          97,
+          80,
+          94,
+          86
+        ],
+        "density_counts": [
+          410,
+          373,
+          403,
+          406,
+          408,
+          391,
+          381,
+          367,
+          380,
+          404
+        ]
+      },
+      {
+        "case": 8,
+        "seeds": [
+          8490619427690710758
+        ],
+        "histogram_attempts": null,
+        "changed_cells": [
+          64,
+          73,
+          86,
+          74,
+          110,
+          98,
+          84,
+          91,
+          72
+        ],
+        "density_counts": [
+          390,
+          391,
+          400,
+          375,
+          361,
+          382,
+          347,
+          351,
+          373,
+          406
+        ]
+      },
+      {
+        "case": 9,
+        "seeds": [
+          12922197235020067854
+        ],
+        "histogram_attempts": null,
+        "changed_cells": [
+          68,
+          62,
+          83,
+          67,
+          105,
+          97,
+          91,
+          92,
+          83
+        ],
+        "density_counts": [
+          368,
+          359,
+          371,
+          370,
+          384,
+          408,
+          350,
+          371,
+          389,
+          412
+        ]
+      },
+      {
+        "case": 10,
+        "seeds": [
+          16923502531072533508
+        ],
+        "histogram_attempts": null,
+        "changed_cells": [
+          67,
+          73,
+          73,
+          72,
+          103,
+          98,
+          90,
+          92,
+          79
+        ],
+        "density_counts": [
+          363,
+          371,
+          369,
+          380,
+          380,
+          401,
+          347,
+          360,
+          401,
+          363
+        ]
+      },
+      {
+        "case": 11,
+        "seeds": [
+          15028358268292566673
+        ],
+        "histogram_attempts": null,
+        "changed_cells": [
+          69,
+          66,
+          82,
+          67,
+          107,
+          96,
+          92,
+          93,
+          82
+        ],
+        "density_counts": [
+          394,
+          371,
+          387,
+          387,
+          389,
+          407,
+          377,
+          388,
+          376,
+          381
+        ]
+      },
+      {
+        "case": 12,
+        "seeds": [
+          4818202802224561563
+        ],
+        "histogram_attempts": null,
+        "changed_cells": [
+          70,
+          68,
+          78,
+          49,
+          104,
+          82,
+          84,
+          80,
+          84
+        ],
+        "density_counts": [
+          392,
+          383,
+          385,
+          379,
+          375,
+          391,
+          358,
+          354,
+          357,
+          388
+        ]
+      },
+      {
+        "case": 13,
+        "seeds": [
+          10452488351950896569
+        ],
+        "histogram_attempts": null,
+        "changed_cells": [
+          70,
+          69,
+          82,
+          67,
+          109,
+          81,
+          77,
+          91,
+          85
+        ],
+        "density_counts": [
+          392,
+          361,
+          369,
+          383,
+          376,
+          398,
+          370,
+          349,
+          399,
+          391
+        ]
+      },
+      {
+        "case": 14,
+        "seeds": [
+          13391728026949836239
+        ],
+        "histogram_attempts": null,
+        "changed_cells": [
+          69,
+          69,
+          82,
+          70,
+          108,
+          97,
+          87,
+          94,
+          81
+        ],
+        "density_counts": [
+          384,
+          378,
+          391,
+          388,
+          367,
+          388,
+          355,
+          355,
+          396,
+          401
+        ]
+      },
+      {
+        "case": 15,
+        "seeds": [
+          7069291478162268467
+        ],
+        "histogram_attempts": null,
+        "changed_cells": [
+          62,
+          71,
+          83,
+          62,
+          108,
+          97,
+          86,
+          86,
+          87
+        ],
+        "density_counts": [
+          368,
+          378,
+          394,
+          386,
+          398,
+          404,
+          355,
+          378,
+          401,
+          373
+        ]
+      },
+      {
+        "case": 16,
+        "seeds": [
+          15571874069713753108
+        ],
+        "histogram_attempts": null,
+        "changed_cells": [
+          71,
+          72,
+          72,
+          57,
+          105,
+          95,
+          80,
+          90,
+          79
+        ],
+        "density_counts": [
+          382,
+          374,
+          383,
+          372,
+          372,
+          380,
+          345,
+          349,
+          399,
+          389
+        ]
+      },
+      {
+        "case": 17,
+        "seeds": [
+          3992481959486371955
+        ],
+        "histogram_attempts": null,
+        "changed_cells": [
+          70,
+          66,
+          80,
+          73,
+          104,
+          97,
+          88,
+          89,
+          88
+        ],
+        "density_counts": [
+          376,
+          386,
+          368,
+          385,
+          380,
+          406,
+          358,
+          362,
+          398,
+          371
+        ]
+      },
+      {
+        "case": 18,
+        "seeds": [
+          4056699756890082807
+        ],
+        "histogram_attempts": null,
+        "changed_cells": [
+          71,
+          75,
+          82,
+          71,
+          108,
+          98,
+          85,
+          93,
+          88
+        ],
+        "density_counts": [
+          399,
+          347,
+          401,
+          371,
+          388,
+          388,
+          377,
+          376,
+          392,
+          388
+        ]
+      },
+      {
+        "case": 19,
+        "seeds": [
+          8168941757872454911
+        ],
+        "histogram_attempts": null,
+        "changed_cells": [
+          68,
+          74,
+          85,
+          75,
+          108,
+          98,
+          91,
+          92,
+          83
+        ],
+        "density_counts": [
+          363,
+          364,
+          363,
+          369,
+          380,
+          397,
+          342,
+          355,
+          397,
+          398
+        ]
+      },
+      {
+        "case": 20,
+        "seeds": [
+          14283006729972896494
+        ],
+        "histogram_attempts": null,
+        "changed_cells": [
+          68,
+          71,
+          85,
+          74,
+          107,
+          95,
+          88,
+          92,
+          85
+        ],
+        "density_counts": [
+          365,
+          361,
+          369,
+          358,
+          382,
+          425,
+          369,
+          359,
+          385,
+          398
+        ]
+      },
+      {
+        "case": 21,
+        "seeds": [
+          923473956714744791
+        ],
+        "histogram_attempts": null,
+        "changed_cells": [
+          71,
+          71,
+          85,
+          72,
+          105,
+          94,
+          88,
+          93,
+          80
+        ],
+        "density_counts": [
+          360,
+          358,
+          361,
+          360,
+          398,
+          391,
+          348,
+          375,
+          389,
+          388
+        ]
+      },
+      {
+        "case": 22,
+        "seeds": [
+          9741039875441260541
+        ],
+        "histogram_attempts": null,
+        "changed_cells": [
+          63,
+          72,
+          79,
+          68,
+          105,
+          78,
+          84,
+          84,
+          74
+        ],
+        "density_counts": [
+          389,
+          397,
+          380,
+          380,
+          369,
+          402,
+          339,
+          363,
+          393,
+          385
+        ]
+      },
+      {
+        "case": 23,
+        "seeds": [
+          8687113427931498943
+        ],
+        "histogram_attempts": null,
+        "changed_cells": [
+          68,
+          76,
+          81,
+          74,
+          104,
+          92,
+          88,
+          88,
+          86
+        ],
+        "density_counts": [
+          383,
+          368,
+          394,
+          377,
+          389,
+          419,
+          347,
+          373,
+          392,
+          407
+        ]
+      },
+      {
+        "case": 24,
+        "seeds": [
+          18216035778455914134
+        ],
+        "histogram_attempts": null,
+        "changed_cells": [
+          68,
+          63,
+          84,
+          63,
+          108,
+          92,
+          83,
+          90,
+          84
+        ],
+        "density_counts": [
+          370,
+          366,
+          379,
+          376,
+          409,
+          397,
+          369,
+          361,
+          375,
+          410
+        ]
+      },
+      {
+        "case": 25,
+        "seeds": [
+          3596835481196085877
+        ],
+        "histogram_attempts": null,
+        "changed_cells": [
+          67,
+          66,
+          81,
+          51,
+          105,
+          96,
+          87,
+          91,
+          84
+        ],
+        "density_counts": [
+          405,
+          364,
+          396,
+          394,
+          384,
+          403,
+          366,
+          379,
+          392,
+          387
+        ]
+      },
+      {
+        "case": 26,
+        "seeds": [
+          5607782516505671823
+        ],
+        "histogram_attempts": null,
+        "changed_cells": [
+          70,
+          73,
+          84,
+          68,
+          108,
+          97,
+          84,
+          87,
+          75
+        ],
+        "density_counts": [
+          383,
+          347,
+          361,
+          372,
+          370,
+          384,
+          367,
+          365,
+          380,
+          364
+        ]
+      },
+      {
+        "case": 27,
+        "seeds": [
+          7789170043480191898
+        ],
+        "histogram_attempts": null,
+        "changed_cells": [
+          69,
+          71,
+          83,
+          74,
+          106,
+          96,
+          83,
+          92,
+          83
+        ],
+        "density_counts": [
+          375,
+          376,
+          392,
+          376,
+          381,
+          389,
+          357,
+          380,
+          410,
+          374
+        ]
+      },
+      {
+        "case": 28,
+        "seeds": [
+          10800237476167970914
+        ],
+        "histogram_attempts": null,
+        "changed_cells": [
+          66,
+          67,
+          81,
+          67,
+          105,
+          98,
+          76,
+          83,
+          85
+        ],
+        "density_counts": [
+          373,
+          363,
+          386,
+          382,
+          373,
+          388,
+          368,
+          363,
+          365,
+          391
+        ]
+      },
+      {
+        "case": 29,
+        "seeds": [
+          11247738552783762968
+        ],
+        "histogram_attempts": null,
+        "changed_cells": [
+          66,
+          73,
+          81,
+          66,
+          109,
+          98,
+          90,
+          93,
+          83
+        ],
+        "density_counts": [
+          350,
+          371,
+          367,
+          375,
+          359,
+          410,
+          348,
+          373,
+          392,
+          388
+        ]
+      },
+      {
+        "case": 30,
+        "seeds": [
+          10968576578296922490
+        ],
+        "histogram_attempts": null,
+        "changed_cells": [
+          62,
+          71,
+          76,
+          75,
+          108,
+          84,
+          91,
+          84,
+          74
+        ],
+        "density_counts": [
+          397,
+          355,
+          419,
+          373,
+          385,
+          400,
+          362,
+          384,
+          390,
+          388
+        ]
+      },
+      {
+        "case": 31,
+        "seeds": [
+          9046986359670205104
+        ],
+        "histogram_attempts": null,
+        "changed_cells": [
+          59,
+          60,
+          81,
+          72,
+          108,
+          97,
+          84,
+          93,
+          88
+        ],
+        "density_counts": [
+          401,
+          386,
+          399,
+          375,
+          361,
+          401,
+          372,
+          358,
+          384,
+          419
+        ]
+      },
+      {
+        "case": 32,
+        "seeds": [
+          16947915541930856535
+        ],
+        "histogram_attempts": null,
+        "changed_cells": [
+          70,
+          71,
+          79,
+          68,
+          109,
+          93,
+          92,
+          94,
+          83
+        ],
+        "density_counts": [
+          375,
+          364,
+          379,
+          370,
+          406,
+          398,
+          372,
+          365,
+          363,
+          399
+        ]
+      },
+      {
+        "case": 33,
+        "seeds": [
+          163691453160578723
+        ],
+        "histogram_attempts": null,
+        "changed_cells": [
+          62,
+          67,
+          86,
+          70,
+          100,
+          91,
+          83,
+          88,
+          79
+        ],
+        "density_counts": [
+          373,
+          385,
+          384,
+          374,
+          395,
+          411,
+          365,
+          381,
+          365,
+          415
+        ]
+      },
+      {
+        "case": 34,
+        "seeds": [
+          17100426016044486942
+        ],
+        "histogram_attempts": null,
+        "changed_cells": [
+          65,
+          71,
+          78,
+          74,
+          103,
+          98,
+          87,
+          89,
+          81
+        ],
+        "density_counts": [
+          388,
+          369,
+          383,
+          389,
+          413,
+          389,
+          370,
+          363,
+          378,
+          392
+        ]
+      },
+      {
+        "case": 35,
+        "seeds": [
+          7323031093590745878
+        ],
+        "histogram_attempts": null,
+        "changed_cells": [
+          68,
+          71,
+          80,
+          72,
+          108,
+          90,
+          91,
+          93,
+          83
+        ],
+        "density_counts": [
+          415,
+          373,
+          397,
+          373,
+          390,
+          409,
+          346,
+          359,
+          390,
+          373
+        ]
+      },
+      {
+        "case": 36,
+        "seeds": [
+          7699573470355517810
+        ],
+        "histogram_attempts": null,
+        "changed_cells": [
+          65,
+          70,
+          82,
+          71,
+          104,
+          90,
+          90,
+          92,
+          86
+        ],
+        "density_counts": [
+          382,
+          357,
+          372,
+          366,
+          382,
+          393,
+          375,
+          345,
+          372,
+          366
+        ]
+      },
+      {
+        "case": 37,
+        "seeds": [
+          8263216002333104070
+        ],
+        "histogram_attempts": null,
+        "changed_cells": [
+          69,
+          73,
+          82,
+          63,
+          107,
+          97,
+          91,
+          88,
+          83
+        ],
+        "density_counts": [
+          374,
+          357,
+          386,
+          329,
+          377,
+          410,
+          341,
+          354,
+          377,
+          381
+        ]
+      },
+      {
+        "case": 38,
+        "seeds": [
+          9751711752261296349
+        ],
+        "histogram_attempts": null,
+        "changed_cells": [
+          68,
+          69,
+          82,
+          75,
+          106,
+          91,
+          89,
+          93,
+          82
+        ],
+        "density_counts": [
+          362,
+          379,
+          372,
+          366,
+          410,
+          392,
+          396,
+          357,
+          381,
+          377
+        ]
+      },
+      {
+        "case": 39,
+        "seeds": [
+          1951791497321150789
+        ],
+        "histogram_attempts": null,
+        "changed_cells": [
+          66,
+          73,
+          79,
+          71,
+          108,
+          89,
+          91,
+          94,
+          80
+        ],
+        "density_counts": [
+          375,
+          376,
+          392,
+          366,
+          396,
+          395,
+          362,
+          368,
+          371,
+          390
+        ]
+      }
+    ]
+  },
+  "null_read_selections": {
+    "histogram": [
+      [
+        34,
+        15
+      ],
+      [
+        23,
+        20
+      ],
+      [
+        9,
+        14
+      ],
+      [
+        23,
+        26
+      ],
+      [
+        33,
+        1
+      ],
+      [
+        39,
+        35
+      ],
+      [
+        9,
+        33
+      ],
+      [
+        1,
+        35
+      ],
+      [
+        12,
+        15
+      ],
+      [
+        4,
+        24
+      ]
+    ],
+    "euler": [
+      [
+        35,
+        7
+      ],
+      [
+        22,
+        4
+      ],
+      [
+        30,
+        1
+      ],
+      [
+        7,
+        4
+      ],
+      [
+        34,
+        38
+      ],
+      [
+        20,
+        23
+      ],
+      [
+        1,
+        38
+      ],
+      [
+        11,
+        30
+      ],
+      [
+        27,
+        3
+      ],
+      [
+        3,
+        31
+      ]
+    ]
+  },
+  "null_replayed": 7020,
+  "bulk": {
+    "path": "generated/work_W340/outputs.json",
+    "bytes": 1036749,
+    "sha256": "b73c602a256adc74cb7625270a68dcfe87ec8483ce8f9be68d8cc63d244042c1"
+  }
+}
