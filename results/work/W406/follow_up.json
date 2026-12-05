@@ -1,0 +1,336 @@
+{
+  "primary_replay": {
+    "carriers": 18,
+    "controls": 13,
+    "trigrams": 1036,
+    "pupils": 3108
+  },
+  "synthetic_edit_controls": {
+    "single_edit_comparisons": 340,
+    "single_edit_positive": 128,
+    "single_edit_ambiguous": 48,
+    "two_edit_comparisons": 84
+  },
+  "two_deletion_audit": {
+    "carrier_comparisons": 252,
+    "comparisons_eligible_by_length": 14,
+    "matches": [
+      {
+        "setting": "canonical",
+        "carrier": "east1/raw",
+        "deleted_from": "carrier",
+        "offsets": [
+          61,
+          62
+        ],
+        "bytes": "\\5",
+        "deleted_triangles": [
+          {
+            "index": 61,
+            "row_pair": 2,
+            "type": "down",
+            "coordinates": [
+              [
+                5,
+                14
+              ],
+              [
+                5,
+                13
+              ],
+              [
+                4,
+                14
+              ]
+            ],
+            "digits": [
+              2,
+              2,
+              0
+            ],
+            "value": 60
+          },
+          {
+            "index": 62,
+            "row_pair": 2,
+            "type": "up",
+            "coordinates": [
+              [
+                4,
+                15
+              ],
+              [
+                4,
+                16
+              ],
+              [
+                5,
+                15
+              ]
+            ],
+            "digits": [
+              0,
+              4,
+              1
+            ],
+            "value": 21
+          }
+        ]
+      }
+    ],
+    "prior_two_omission_prediction_holds": true
+  },
+  "tail_order_audit": {
+    "tail_start": 61,
+    "unequal_byte_transpositions": 698,
+    "passing_controls": [
+      {
+        "swapped_offsets": [
+          61,
+          62
+        ],
+        "deletion_witnesses": [
+          [
+            61,
+            62
+          ]
+        ]
+      },
+      {
+        "swapped_offsets": [
+          61,
+          63
+        ],
+        "deletion_witnesses": [
+          [
+            62,
+            63
+          ]
+        ]
+      },
+      {
+        "swapped_offsets": [
+          62,
+          63
+        ],
+        "deletion_witnesses": [
+          [
+            61,
+            63
+          ]
+        ]
+      }
+    ]
+  },
+  "census_scope_audit": {
+    "configurations": 129024,
+    "numberings_per_configuration": 120,
+    "conceptual_settings": 15482880,
+    "total_compatible": 2226,
+    "vector_matches": [
+      {
+        "panels": [
+          "east1",
+          "east2",
+          "east3",
+          "east4",
+          "east5"
+        ],
+        "scopes": [
+          "raw",
+          "raw",
+          "raw",
+          "raw",
+          "raw"
+        ],
+        "direction_to_reported_slot": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    ],
+    "size_matches": [
+      {
+        "panels": [
+          "east1",
+          "east2",
+          "east3",
+          "east4",
+          "east5"
+        ],
+        "scopes": [
+          "raw",
+          "raw",
+          "raw",
+          "raw",
+          "raw"
+        ]
+      },
+      {
+        "panels": [
+          "east1",
+          "east2",
+          "east3",
+          "west4",
+          "east5"
+        ],
+        "scopes": [
+          "raw",
+          "raw",
+          "raw",
+          "drop_index_0",
+          "raw"
+        ]
+      },
+      {
+        "panels": [
+          "east1",
+          "east2",
+          "east3",
+          "west4",
+          "east5"
+        ],
+        "scopes": [
+          "raw",
+          "raw",
+          "raw",
+          "drop_index_1",
+          "raw"
+        ]
+      },
+      {
+        "panels": [
+          "east1",
+          "east3",
+          "east4",
+          "west4",
+          "east5"
+        ],
+        "scopes": [
+          "raw",
+          "raw",
+          "raw",
+          "drop_both",
+          "raw"
+        ]
+      },
+      {
+        "panels": [
+          "east1",
+          "east3",
+          "east4",
+          "west4",
+          "east5"
+        ],
+        "scopes": [
+          "raw",
+          "raw",
+          "drop_index_0",
+          "drop_index_0",
+          "raw"
+        ]
+      },
+      {
+        "panels": [
+          "east1",
+          "east3",
+          "east4",
+          "west4",
+          "east5"
+        ],
+        "scopes": [
+          "raw",
+          "raw",
+          "drop_index_0",
+          "drop_index_1",
+          "raw"
+        ]
+      },
+      {
+        "panels": [
+          "east1",
+          "east3",
+          "east4",
+          "west4",
+          "east5"
+        ],
+        "scopes": [
+          "raw",
+          "raw",
+          "drop_index_1",
+          "drop_index_0",
+          "raw"
+        ]
+      },
+      {
+        "panels": [
+          "east1",
+          "east3",
+          "east4",
+          "west4",
+          "east5"
+        ],
+        "scopes": [
+          "raw",
+          "raw",
+          "drop_index_1",
+          "drop_index_1",
+          "raw"
+        ]
+      }
+    ],
+    "joint_matches": [
+      {
+        "panels": [
+          "east1",
+          "east2",
+          "east3",
+          "east4",
+          "east5"
+        ],
+        "scopes": [
+          "raw",
+          "raw",
+          "raw",
+          "raw",
+          "raw"
+        ],
+        "direction_to_reported_slot": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    ]
+  },
+  "text_transport_audit": {
+    "comparisons": 1008,
+    "synthetic_cases": 6,
+    "matches": [
+      {
+        "carrier_menu": "canonical",
+        "carrier": "east1/raw",
+        "transport": "octal_and_strip_c0_del",
+        "escape_events": [
+          {
+            "offset": 61,
+            "before_hex": "5c35",
+            "after_hex": "05"
+          }
+        ],
+        "stripped_after_escape": [
+          {
+            "offset": 61,
+            "byte": 5
+          }
+        ]
+      }
+    ]
+  },
+  "elapsed_seconds": 4.709428333000001
+}
