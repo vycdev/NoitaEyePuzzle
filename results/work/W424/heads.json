@@ -1,0 +1,85 @@
+{
+  "utc_start": "2026-12-05T13:19:38Z",
+  "utc_end": "2026-12-05T13:20:01Z",
+  "wall_seconds": 22.952440792,
+  "opening_pair_count": 36,
+  "comparisons_per_candidate": 240,
+  "small_exhaustive": {
+    "3": {
+      "candidate_stem_suffix_cases": 1404,
+      "displacement_sizes": {
+        "2": 24,
+        "3": 12
+      }
+    },
+    "4": {
+      "candidate_stem_suffix_cases": 24192,
+      "displacement_sizes": {
+        "2": 144,
+        "3": 144
+      }
+    },
+    "5": {
+      "candidate_stem_suffix_cases": 372000,
+      "displacement_sizes": {
+        "2": 960,
+        "3": 1440
+      }
+    }
+  },
+  "arms": [
+    {
+      "arm": "uniform-sparse",
+      "draws": 500,
+      "absent_guard_glyph_count": 45,
+      "positive_probability_exact": "45/83",
+      "positive_probability": 0.5421686746987951,
+      "raw_distinct_heads_passed": 273,
+      "raw_damaged_head_passed": 0,
+      "supplied_key_bodies_replayed": 18,
+      "supplied_safe_guard": 1,
+      "supplied_damaged_head": 36,
+      "first_supplied_damaged_e1_w1_mismatch_raw_clock": 2
+    },
+    {
+      "arm": "repeated-label-sparse",
+      "draws": 500,
+      "absent_guard_glyph_count": 58,
+      "positive_probability_exact": "58/83",
+      "positive_probability": 0.6987951807228916,
+      "raw_distinct_heads_passed": 346,
+      "raw_damaged_head_passed": 0,
+      "supplied_key_bodies_replayed": 18,
+      "supplied_safe_guard": 1,
+      "supplied_damaged_head": 57,
+      "first_supplied_damaged_e1_w1_mismatch_raw_clock": 2
+    },
+    {
+      "arm": "affine-sparse",
+      "draws": 500,
+      "absent_guard_glyph_count": 49,
+      "positive_probability_exact": "49/83",
+      "positive_probability": 0.5903614457831325,
+      "raw_distinct_heads_passed": 308,
+      "raw_damaged_head_passed": 0,
+      "supplied_key_bodies_replayed": 18,
+      "supplied_safe_guard": 2,
+      "supplied_damaged_head": 52,
+      "first_supplied_damaged_e1_w1_mismatch_raw_clock": 2
+    },
+    {
+      "arm": "uniform-dense",
+      "draws": 500,
+      "absent_guard_glyph_count": 53,
+      "positive_probability_exact": "53/83",
+      "positive_probability": 0.6385542168674698,
+      "raw_distinct_heads_passed": 345,
+      "raw_damaged_head_passed": 0,
+      "supplied_key_bodies_replayed": 18,
+      "supplied_safe_guard": 3,
+      "supplied_damaged_head": 22,
+      "first_supplied_damaged_e1_w1_mismatch_raw_clock": 2
+    }
+  ],
+  "eye_candidates_evaluated": 0
+}

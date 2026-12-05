@@ -1,0 +1,321 @@
+{
+  "utc_start": "2026-12-05T13:19:31Z",
+  "utc_end": "2026-12-05T13:19:37Z",
+  "wall_seconds": 6.679775125,
+  "raw_size": 91,
+  "unique_size": 38,
+  "multiplicity_histogram": {
+    "2": 32,
+    "3": 3,
+    "5": 2,
+    "8": 1
+  },
+  "chain_containing_clock_zero": {
+    "representative_panel": 0,
+    "nodes": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        0,
+        6
+      ],
+      [
+        0,
+        7
+      ],
+      [
+        0,
+        8
+      ],
+      [
+        0,
+        9
+      ],
+      [
+        0,
+        10
+      ],
+      [
+        0,
+        11
+      ],
+      [
+        0,
+        12
+      ],
+      [
+        0,
+        13
+      ],
+      [
+        0,
+        14
+      ],
+      [
+        0,
+        15
+      ],
+      [
+        0,
+        16
+      ],
+      [
+        0,
+        17
+      ],
+      [
+        0,
+        18
+      ],
+      [
+        0,
+        19
+      ],
+      [
+        0,
+        20
+      ],
+      [
+        0,
+        21
+      ],
+      [
+        0,
+        22
+      ],
+      [
+        0,
+        23
+      ]
+    ]
+  },
+  "small_exhaustive": {
+    "3": {
+      "words": 363,
+      "base_word_pairs": 2178,
+      "words_allowing_a_constant_slot": 23
+    },
+    "4": {
+      "words": 1364,
+      "base_word_pairs": 32736,
+      "words_allowing_a_constant_slot": 62
+    },
+    "5": {
+      "words": 3905,
+      "base_word_pairs": 468600,
+      "words_allowing_a_constant_slot": 193
+    }
+  },
+  "arms": [
+    {
+      "arm": "uniform-sparse",
+      "deduplicated_score_histogram": {
+        "0": 308,
+        "1": 149,
+        "2": 35,
+        "3": 7,
+        "4": 1
+      },
+      "known_reset_relative_path": [
+        0,
+        52,
+        72,
+        80,
+        44,
+        13,
+        57,
+        27,
+        55,
+        56,
+        77,
+        32,
+        37,
+        81,
+        21,
+        60,
+        42,
+        25,
+        71,
+        0,
+        8,
+        35,
+        10,
+        54,
+        67
+      ],
+      "conflict": {
+        "clock": 19,
+        "axis": "source",
+        "site": 0,
+        "first": 52,
+        "second": 8
+      },
+      "forced_arrows": null,
+      "mandatory_path_exact_fraction": "0",
+      "mandatory_path_exact_probability": 0.0,
+      "path_and_common_slot_in_bank_fraction": "0"
+    },
+    {
+      "arm": "repeated-label-sparse",
+      "deduplicated_score_histogram": {
+        "0": 365,
+        "1": 78,
+        "2": 45,
+        "3": 6,
+        "4": 5,
+        "5": 1
+      },
+      "known_reset_relative_path": [
+        0,
+        9,
+        78,
+        28,
+        13,
+        56,
+        19,
+        63,
+        71,
+        21,
+        76,
+        18,
+        37,
+        53,
+        2,
+        23,
+        17,
+        51,
+        54,
+        6,
+        1,
+        3,
+        68,
+        80,
+        50
+      ],
+      "conflict": null,
+      "forced_arrows": 24,
+      "mandatory_path_exact_fraction": "1/3427701501712863893165126311066730496000000",
+      "mandatory_path_exact_probability": 2.9174068964298318e-43,
+      "path_and_common_slot_in_bank_fraction": "1/10537008320080285301211314215501430784000000"
+    },
+    {
+      "arm": "affine-sparse",
+      "deduplicated_score_histogram": {
+        "0": 27,
+        "1": 307,
+        "2": 131,
+        "3": 33,
+        "4": 2
+      },
+      "known_reset_relative_path": [
+        0,
+        51,
+        48,
+        26,
+        46,
+        44,
+        59,
+        60,
+        28,
+        22,
+        63,
+        41,
+        19,
+        17,
+        69,
+        39,
+        53,
+        75,
+        79,
+        38,
+        19,
+        17,
+        12,
+        0,
+        58
+      ],
+      "conflict": {
+        "clock": 19,
+        "axis": "destination",
+        "site": 19,
+        "first": 41,
+        "second": 38
+      },
+      "forced_arrows": null,
+      "mandatory_path_exact_fraction": "0",
+      "mandatory_path_exact_probability": 0.0,
+      "path_and_common_slot_in_bank_fraction": "0"
+    },
+    {
+      "arm": "uniform-dense",
+      "deduplicated_score_histogram": {
+        "0": 331,
+        "1": 135,
+        "2": 31,
+        "3": 2,
+        "4": 1
+      },
+      "known_reset_relative_path": [
+        0,
+        52,
+        62,
+        63,
+        71,
+        52,
+        67,
+        51,
+        43,
+        4,
+        7,
+        15,
+        61,
+        65,
+        51,
+        48,
+        28,
+        66,
+        62,
+        25,
+        67,
+        72,
+        36,
+        3,
+        60
+      ],
+      "conflict": {
+        "clock": 4,
+        "axis": "destination",
+        "site": 52,
+        "first": 0,
+        "second": 71
+      },
+      "forced_arrows": null,
+      "mandatory_path_exact_fraction": "0",
+      "mandatory_path_exact_probability": 0.0,
+      "path_and_common_slot_in_bank_fraction": "0"
+    }
+  ],
+  "candidate_draws_replayed": 2000
+}
