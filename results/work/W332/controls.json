@@ -1,0 +1,916 @@
+{
+  "qualified": true,
+  "seed": 20261205332,
+  "tiny": {
+    "F5 all pairs with at most two arrows each": {
+      "cases": 51076,
+      "feasible": 51076,
+      "excluded": 0,
+      "negative_slope_calls_checked": 118980,
+      "finite_branch_proofs": 8640,
+      "native_cpu_seconds": 6.071602,
+      "python_cpu_seconds": 11.590681
+    },
+    "F7 all pairs on the two prescribed domains": {
+      "cases": 1764,
+      "feasible": 1764,
+      "excluded": 0,
+      "negative_slope_calls_checked": 4622,
+      "finite_branch_proofs": 0,
+      "native_cpu_seconds": 0.38109899999999985,
+      "python_cpu_seconds": 0.6163370000000015
+    },
+    "F7 all four-arrow injections on the prescribed domain": {
+      "cases": 840,
+      "feasible": 708,
+      "excluded": 132,
+      "negative_slope_calls_checked": 1535,
+      "finite_branch_proofs": 24,
+      "native_cpu_seconds": 0.06142199999999942,
+      "python_cpu_seconds": 1.3935449999999996
+    }
+  },
+  "tiny_slope_calls_by_kind": {
+    "I": 36335,
+    "C": 80138,
+    "E": 8664,
+    "W": 53548
+  },
+  "tiny_branch_examples": [
+    {
+      "prime": 5,
+      "arrows": {
+        "0": {
+          "0": 0,
+          "1": 2
+        },
+        "1": {
+          "0": 3,
+          "2": 4
+        }
+      },
+      "slopes": [
+        2,
+        1
+      ],
+      "entry": [
+        "E",
+        1,
+        [
+          4,
+          []
+        ]
+      ]
+    },
+    {
+      "prime": 5,
+      "arrows": {
+        "0": {
+          "0": 0,
+          "1": 2
+        },
+        "1": {
+          "0": 4,
+          "2": 3
+        }
+      },
+      "slopes": [
+        2,
+        1
+      ],
+      "entry": [
+        "E",
+        1,
+        [
+          4,
+          []
+        ]
+      ]
+    },
+    {
+      "prime": 5,
+      "arrows": {
+        "0": {
+          "0": 0,
+          "1": 2
+        },
+        "1": {
+          "0": 2,
+          "3": 4
+        }
+      },
+      "slopes": [
+        2,
+        1
+      ],
+      "entry": [
+        "E",
+        1,
+        [
+          4,
+          []
+        ]
+      ]
+    },
+    {
+      "prime": 5,
+      "arrows": {
+        "0": {
+          "0": 0,
+          "1": 2
+        },
+        "1": {
+          "0": 2,
+          "3": 4
+        }
+      },
+      "slopes": [
+        2,
+        2
+      ],
+      "entry": [
+        "E",
+        1,
+        [
+          4,
+          []
+        ]
+      ]
+    },
+    {
+      "prime": 5,
+      "arrows": {
+        "0": {
+          "0": 0,
+          "1": 2
+        },
+        "1": {
+          "0": 2,
+          "3": 4
+        }
+      },
+      "slopes": [
+        2,
+        3
+      ],
+      "entry": [
+        "E",
+        1,
+        [
+          4,
+          []
+        ]
+      ]
+    },
+    {
+      "prime": 5,
+      "arrows": {
+        "0": {
+          "0": 0,
+          "1": 2
+        },
+        "1": {
+          "0": 4,
+          "3": 0
+        }
+      },
+      "slopes": [
+        2,
+        1
+      ],
+      "entry": [
+        "E",
+        1,
+        [
+          4,
+          []
+        ]
+      ]
+    },
+    {
+      "prime": 5,
+      "arrows": {
+        "0": {
+          "0": 0,
+          "1": 2
+        },
+        "1": {
+          "0": 4,
+          "3": 1
+        }
+      },
+      "slopes": [
+        2,
+        1
+      ],
+      "entry": [
+        "E",
+        1,
+        [
+          4,
+          []
+        ]
+      ]
+    },
+    {
+      "prime": 5,
+      "arrows": {
+        "0": {
+          "0": 0,
+          "1": 2
+        },
+        "1": {
+          "0": 4,
+          "3": 3
+        }
+      },
+      "slopes": [
+        2,
+        2
+      ],
+      "entry": [
+        "E",
+        1,
+        [
+          4,
+          []
+        ]
+      ]
+    }
+  ],
+  "matched": {
+    "A-E": {
+      "positive": [
+        {
+          "feasible": true,
+          "arrow_counts": [
+            21,
+            27,
+            25,
+            28,
+            27
+          ],
+          "triple_edges_checked_without_collision": null,
+          "modular_factor_sizes": [
+            2,
+            41
+          ],
+          "slope_tuples": 82,
+          "counts": {
+            "I": 0,
+            "C": 0,
+            "E": 0,
+            "W": 1
+          },
+          "verified_rejections": 0,
+          "native_cpu_seconds": 1.0752500000000005,
+          "python_cpu_seconds": 0.15638500000000022
+        },
+        {
+          "feasible": true,
+          "arrow_counts": [
+            21,
+            27,
+            25,
+            28,
+            27
+          ],
+          "triple_edges_checked_without_collision": null,
+          "modular_factor_sizes": [
+            2,
+            41
+          ],
+          "slope_tuples": 82,
+          "counts": {
+            "I": 0,
+            "C": 0,
+            "E": 0,
+            "W": 1
+          },
+          "verified_rejections": 0,
+          "native_cpu_seconds": 7.384314999999999,
+          "python_cpu_seconds": 0.1533320000000007
+        },
+        {
+          "feasible": true,
+          "arrow_counts": [
+            21,
+            27,
+            25,
+            28,
+            27
+          ],
+          "triple_edges_checked_without_collision": null,
+          "modular_factor_sizes": [
+            1,
+            1
+          ],
+          "slope_tuples": 1,
+          "counts": {
+            "I": 0,
+            "C": 0,
+            "E": 0,
+            "W": 1
+          },
+          "verified_rejections": 0,
+          "native_cpu_seconds": 0.010032999999999959,
+          "python_cpu_seconds": 0.13462400000000052
+        },
+        {
+          "feasible": true,
+          "arrow_counts": [
+            21,
+            27,
+            25,
+            28,
+            27
+          ],
+          "triple_edges_checked_without_collision": null,
+          "modular_factor_sizes": [
+            1,
+            1
+          ],
+          "slope_tuples": 1,
+          "counts": {
+            "I": 0,
+            "C": 0,
+            "E": 0,
+            "W": 1
+          },
+          "verified_rejections": 0,
+          "native_cpu_seconds": 0.008442000000000505,
+          "python_cpu_seconds": 0.12013999999999925
+        },
+        {
+          "feasible": true,
+          "arrow_counts": [
+            21,
+            27,
+            25,
+            28,
+            27
+          ],
+          "triple_edges_checked_without_collision": null,
+          "modular_factor_sizes": [
+            2,
+            41
+          ],
+          "slope_tuples": 82,
+          "counts": {
+            "I": 0,
+            "C": 1,
+            "E": 0,
+            "W": 1
+          },
+          "verified_rejections": 0,
+          "native_cpu_seconds": 0.010696999999998624,
+          "python_cpu_seconds": 0.15343900000000055
+        },
+        {
+          "feasible": true,
+          "arrow_counts": [
+            21,
+            27,
+            25,
+            28,
+            27
+          ],
+          "triple_edges_checked_without_collision": null,
+          "modular_factor_sizes": [
+            2,
+            41
+          ],
+          "slope_tuples": 82,
+          "counts": {
+            "I": 0,
+            "C": 0,
+            "E": 0,
+            "W": 1
+          },
+          "verified_rejections": 0,
+          "native_cpu_seconds": 0.010162000000001115,
+          "python_cpu_seconds": 0.1509910000000012
+        },
+        {
+          "feasible": true,
+          "arrow_counts": [
+            21,
+            27,
+            25,
+            28,
+            27
+          ],
+          "triple_edges_checked_without_collision": null,
+          "modular_factor_sizes": [
+            2,
+            41
+          ],
+          "slope_tuples": 82,
+          "counts": {
+            "I": 63,
+            "C": 0,
+            "E": 0,
+            "W": 1
+          },
+          "verified_rejections": 0,
+          "native_cpu_seconds": 0.015292000000000527,
+          "python_cpu_seconds": 0.14190999999999931
+        },
+        {
+          "feasible": true,
+          "arrow_counts": [
+            21,
+            27,
+            25,
+            28,
+            27
+          ],
+          "triple_edges_checked_without_collision": null,
+          "modular_factor_sizes": [
+            2,
+            41
+          ],
+          "slope_tuples": 82,
+          "counts": {
+            "I": 31,
+            "C": 0,
+            "E": 0,
+            "W": 1
+          },
+          "verified_rejections": 0,
+          "native_cpu_seconds": 0.013073999999999586,
+          "python_cpu_seconds": 0.14193600000000117
+        }
+      ],
+      "negative": [
+        {
+          "cycle_length": 3,
+          "feasible": false,
+          "arrow_counts": [
+            21,
+            27,
+            25,
+            28,
+            27
+          ],
+          "triple_edges_checked_without_collision": 76536,
+          "modular_factor_sizes": [
+            1,
+            1
+          ],
+          "slope_tuples": 1,
+          "counts": {
+            "I": 0,
+            "C": 1,
+            "E": 0,
+            "W": 0
+          },
+          "verified_rejections": 1,
+          "native_cpu_seconds": 0.008045000000000968,
+          "python_cpu_seconds": 0.8091729999999995
+        },
+        {
+          "cycle_length": 5,
+          "feasible": false,
+          "arrow_counts": [
+            21,
+            27,
+            25,
+            28,
+            27
+          ],
+          "triple_edges_checked_without_collision": 76536,
+          "modular_factor_sizes": [
+            1,
+            1
+          ],
+          "slope_tuples": 1,
+          "counts": {
+            "I": 0,
+            "C": 1,
+            "E": 0,
+            "W": 0
+          },
+          "verified_rejections": 1,
+          "native_cpu_seconds": 0.007655999999998997,
+          "python_cpu_seconds": 0.806849999999999
+        },
+        {
+          "cycle_length": 3,
+          "feasible": false,
+          "arrow_counts": [
+            21,
+            27,
+            25,
+            28,
+            27
+          ],
+          "triple_edges_checked_without_collision": 76536,
+          "modular_factor_sizes": [
+            1,
+            1
+          ],
+          "slope_tuples": 1,
+          "counts": {
+            "I": 0,
+            "C": 1,
+            "E": 0,
+            "W": 0
+          },
+          "verified_rejections": 1,
+          "native_cpu_seconds": 0.0074710000000006715,
+          "python_cpu_seconds": 0.8158979999999971
+        },
+        {
+          "cycle_length": 5,
+          "feasible": false,
+          "arrow_counts": [
+            21,
+            27,
+            25,
+            28,
+            27
+          ],
+          "triple_edges_checked_without_collision": 76536,
+          "modular_factor_sizes": [
+            1,
+            1
+          ],
+          "slope_tuples": 1,
+          "counts": {
+            "I": 0,
+            "C": 1,
+            "E": 0,
+            "W": 0
+          },
+          "verified_rejections": 1,
+          "native_cpu_seconds": 0.008793000000000717,
+          "python_cpu_seconds": 0.815332999999999
+        }
+      ]
+    },
+    "W1-E2": {
+      "positive": [
+        {
+          "feasible": true,
+          "arrow_counts": [
+            20,
+            21,
+            22,
+            20
+          ],
+          "triple_edges_checked_without_collision": null,
+          "modular_factor_sizes": [
+            2,
+            41
+          ],
+          "slope_tuples": 82,
+          "counts": {
+            "I": 0,
+            "C": 0,
+            "E": 0,
+            "W": 1
+          },
+          "verified_rejections": 0,
+          "native_cpu_seconds": 0.011824999999999974,
+          "python_cpu_seconds": 0.11449899999999857
+        },
+        {
+          "feasible": true,
+          "arrow_counts": [
+            20,
+            21,
+            22,
+            20
+          ],
+          "triple_edges_checked_without_collision": null,
+          "modular_factor_sizes": [
+            2,
+            41
+          ],
+          "slope_tuples": 82,
+          "counts": {
+            "I": 0,
+            "C": 0,
+            "E": 0,
+            "W": 1
+          },
+          "verified_rejections": 0,
+          "native_cpu_seconds": 0.01174699999999973,
+          "python_cpu_seconds": 0.11540199999999956
+        },
+        {
+          "feasible": true,
+          "arrow_counts": [
+            20,
+            21,
+            22,
+            20
+          ],
+          "triple_edges_checked_without_collision": null,
+          "modular_factor_sizes": [
+            1,
+            1
+          ],
+          "slope_tuples": 1,
+          "counts": {
+            "I": 0,
+            "C": 0,
+            "E": 0,
+            "W": 1
+          },
+          "verified_rejections": 0,
+          "native_cpu_seconds": 0.29885899999999843,
+          "python_cpu_seconds": 0.11099000000000103
+        },
+        {
+          "feasible": true,
+          "arrow_counts": [
+            20,
+            21,
+            22,
+            20
+          ],
+          "triple_edges_checked_without_collision": null,
+          "modular_factor_sizes": [
+            1,
+            1
+          ],
+          "slope_tuples": 1,
+          "counts": {
+            "I": 0,
+            "C": 0,
+            "E": 0,
+            "W": 1
+          },
+          "verified_rejections": 0,
+          "native_cpu_seconds": 0.01641900000000085,
+          "python_cpu_seconds": 0.11211600000000033
+        },
+        {
+          "feasible": true,
+          "arrow_counts": [
+            20,
+            21,
+            22,
+            20
+          ],
+          "triple_edges_checked_without_collision": null,
+          "modular_factor_sizes": [
+            2,
+            41
+          ],
+          "slope_tuples": 82,
+          "counts": {
+            "I": 0,
+            "C": 1,
+            "E": 0,
+            "W": 1
+          },
+          "verified_rejections": 0,
+          "native_cpu_seconds": 0.012852999999999781,
+          "python_cpu_seconds": 0.11556399999999911
+        },
+        {
+          "feasible": true,
+          "arrow_counts": [
+            20,
+            21,
+            22,
+            20
+          ],
+          "triple_edges_checked_without_collision": null,
+          "modular_factor_sizes": [
+            2,
+            41
+          ],
+          "slope_tuples": 82,
+          "counts": {
+            "I": 0,
+            "C": 1,
+            "E": 0,
+            "W": 1
+          },
+          "verified_rejections": 0,
+          "native_cpu_seconds": 0.011554000000000286,
+          "python_cpu_seconds": 0.11506100000000075
+        },
+        {
+          "feasible": true,
+          "arrow_counts": [
+            20,
+            21,
+            22,
+            20
+          ],
+          "triple_edges_checked_without_collision": null,
+          "modular_factor_sizes": [
+            2,
+            41
+          ],
+          "slope_tuples": 82,
+          "counts": {
+            "I": 60,
+            "C": 3,
+            "E": 0,
+            "W": 1
+          },
+          "verified_rejections": 0,
+          "native_cpu_seconds": 0.01746799999999915,
+          "python_cpu_seconds": 0.1146029999999989
+        },
+        {
+          "feasible": true,
+          "arrow_counts": [
+            20,
+            21,
+            22,
+            20
+          ],
+          "triple_edges_checked_without_collision": null,
+          "modular_factor_sizes": [
+            2,
+            41
+          ],
+          "slope_tuples": 82,
+          "counts": {
+            "I": 0,
+            "C": 9,
+            "E": 22,
+            "W": 1
+          },
+          "verified_rejections": 0,
+          "native_cpu_seconds": 11.258107000000003,
+          "python_cpu_seconds": 0.3256830000000015
+        }
+      ],
+      "negative": [
+        {
+          "cycle_length": 3,
+          "feasible": false,
+          "arrow_counts": [
+            20,
+            21,
+            22,
+            20
+          ],
+          "triple_edges_checked_without_collision": 30900,
+          "modular_factor_sizes": [
+            1,
+            1
+          ],
+          "slope_tuples": 1,
+          "counts": {
+            "I": 0,
+            "C": 1,
+            "E": 0,
+            "W": 0
+          },
+          "verified_rejections": 1,
+          "native_cpu_seconds": 0.007413999999997145,
+          "python_cpu_seconds": 0.3802500000000002
+        },
+        {
+          "cycle_length": 5,
+          "feasible": false,
+          "arrow_counts": [
+            20,
+            21,
+            22,
+            20
+          ],
+          "triple_edges_checked_without_collision": 30900,
+          "modular_factor_sizes": [
+            1,
+            1
+          ],
+          "slope_tuples": 1,
+          "counts": {
+            "I": 0,
+            "C": 1,
+            "E": 0,
+            "W": 0
+          },
+          "verified_rejections": 1,
+          "native_cpu_seconds": 0.008036000000000598,
+          "python_cpu_seconds": 0.3809100000000001
+        },
+        {
+          "cycle_length": 3,
+          "feasible": false,
+          "arrow_counts": [
+            20,
+            21,
+            22,
+            20
+          ],
+          "triple_edges_checked_without_collision": 30900,
+          "modular_factor_sizes": [
+            1,
+            1
+          ],
+          "slope_tuples": 1,
+          "counts": {
+            "I": 0,
+            "C": 1,
+            "E": 0,
+            "W": 0
+          },
+          "verified_rejections": 1,
+          "native_cpu_seconds": 0.007282999999997486,
+          "python_cpu_seconds": 0.3867319999999985
+        },
+        {
+          "cycle_length": 5,
+          "feasible": false,
+          "arrow_counts": [
+            20,
+            21,
+            22,
+            20
+          ],
+          "triple_edges_checked_without_collision": 30900,
+          "modular_factor_sizes": [
+            1,
+            1
+          ],
+          "slope_tuples": 1,
+          "counts": {
+            "I": 0,
+            "C": 1,
+            "E": 0,
+            "W": 0
+          },
+          "verified_rejections": 1,
+          "native_cpu_seconds": 0.008638000000004808,
+          "python_cpu_seconds": 0.38233499999999765
+        }
+      ]
+    }
+  },
+  "standalone_cycles": {
+    "3": {
+      "feasible": false,
+      "arrow_counts": [
+        4
+      ],
+      "triple_edges_checked_without_collision": 24,
+      "modular_factor_sizes": [
+        1,
+        1
+      ],
+      "slope_tuples": 1,
+      "counts": {
+        "I": 0,
+        "C": 1,
+        "E": 0,
+        "W": 0
+      },
+      "verified_rejections": 1,
+      "native_cpu_seconds": 0.006656999999997026,
+      "python_cpu_seconds": 0.06745500000000249
+    },
+    "2": {
+      "feasible": true,
+      "arrow_counts": [
+        3
+      ],
+      "triple_edges_checked_without_collision": 6,
+      "modular_factor_sizes": [
+        1,
+        1
+      ],
+      "slope_tuples": 1,
+      "counts": {
+        "I": 0,
+        "C": 0,
+        "E": 0,
+        "W": 1
+      },
+      "verified_rejections": 0,
+      "native_cpu_seconds": 0.006599999999998829,
+      "python_cpu_seconds": 0.06769699999999901
+    },
+    "41": {
+      "feasible": true,
+      "arrow_counts": [
+        42
+      ],
+      "triple_edges_checked_without_collision": 68880,
+      "modular_factor_sizes": [
+        1,
+        41
+      ],
+      "slope_tuples": 41,
+      "counts": {
+        "I": 0,
+        "C": 1,
+        "E": 0,
+        "W": 1
+      },
+      "verified_rejections": 0,
+      "native_cpu_seconds": 0.007726000000001676,
+      "python_cpu_seconds": 0.4224519999999998
+    }
+  }
+}
