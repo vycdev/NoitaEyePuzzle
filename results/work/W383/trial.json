@@ -1,0 +1,2483 @@
+{
+  "inputs": [
+    {
+      "path": "data/derived/messages.json",
+      "bytes": 834847,
+      "sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08"
+    },
+    {
+      "path": "data/derived/trigrams.csv",
+      "bytes": 22756,
+      "sha256": "5b29cbef844adecf90b8c77ee9f9a47b125c26d78c91017bce0d432a6d38a466"
+    },
+    {
+      "path": "data/reference_texts/kalevala_english_pg5186.txt",
+      "bytes": 870311,
+      "sha256": "e98322160b0161120f0d0ceda251ca7f12a38915d33db6d9517734f4489d6017"
+    },
+    {
+      "path": "data/reference_texts/kalevala_finnish_pg7000.txt",
+      "bytes": 658382,
+      "sha256": "23e57fdc123b738f49e31a68ceef2b74b77a83baa0359ffd820f682905283631"
+    }
+  ],
+  "alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZÅÄÖ !\"#$%&'()*+,-./0123456789:;<=>?@[\\]^_`abcdefghijklmno",
+  "bank": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82
+  ],
+  "prefixes": [
+    "OIL",
+    "RADIOCTVELQU"
+  ],
+  "literal_charts": [
+    "OILABCDEFGHJKMNPQRSTUVWXYZÅÄÖ !\"#$%&'()*+,-./0123456789:;<=>?@[\\]^_`abcdefghijklmno",
+    "RADIOCTVELQUBFGHJKMNPSWXYZÅÄÖ !\"#$%&'()*+,-./0123456789:;<=>?@[\\]^_`abcdefghijklmno"
+  ],
+  "training_counts": {
+    "EN": 414692,
+    "FI": 293309
+  },
+  "scored_trigrams": 1000,
+  "geometry": {
+    "E1": {
+      "wire": 99,
+      "payload": 97,
+      "external": [
+        50,
+        66
+      ],
+      "row_pairs": [
+        {
+          "row_pair": 0,
+          "row_lengths": [
+            39,
+            39
+          ],
+          "midpoint_sum_x2": 77,
+          "cells": 26,
+          "payload_left": 11,
+          "payload_right": 13
+        },
+        {
+          "row_pair": 1,
+          "row_lengths": [
+            39,
+            39
+          ],
+          "midpoint_sum_x2": 77,
+          "cells": 26,
+          "payload_left": 13,
+          "payload_right": 13
+        },
+        {
+          "row_pair": 2,
+          "row_lengths": [
+            39,
+            39
+          ],
+          "midpoint_sum_x2": 77,
+          "cells": 26,
+          "payload_left": 13,
+          "payload_right": 13
+        },
+        {
+          "row_pair": 3,
+          "row_lengths": [
+            32,
+            31
+          ],
+          "midpoint_sum_x2": 62,
+          "cells": 21,
+          "payload_left": 11,
+          "payload_right": 10
+        }
+      ]
+    },
+    "W1": {
+      "wire": 103,
+      "payload": 101,
+      "external": [
+        80,
+        66
+      ],
+      "row_pairs": [
+        {
+          "row_pair": 0,
+          "row_lengths": [
+            39,
+            39
+          ],
+          "midpoint_sum_x2": 77,
+          "cells": 26,
+          "payload_left": 11,
+          "payload_right": 13
+        },
+        {
+          "row_pair": 1,
+          "row_lengths": [
+            39,
+            39
+          ],
+          "midpoint_sum_x2": 77,
+          "cells": 26,
+          "payload_left": 13,
+          "payload_right": 13
+        },
+        {
+          "row_pair": 2,
+          "row_lengths": [
+            39,
+            39
+          ],
+          "midpoint_sum_x2": 77,
+          "cells": 26,
+          "payload_left": 13,
+          "payload_right": 13
+        },
+        {
+          "row_pair": 3,
+          "row_lengths": [
+            38,
+            37
+          ],
+          "midpoint_sum_x2": 74,
+          "cells": 25,
+          "payload_left": 13,
+          "payload_right": 12
+        }
+      ]
+    },
+    "E2": {
+      "wire": 118,
+      "payload": 116,
+      "external": [
+        36,
+        66
+      ],
+      "row_pairs": [
+        {
+          "row_pair": 0,
+          "row_lengths": [
+            39,
+            39
+          ],
+          "midpoint_sum_x2": 77,
+          "cells": 26,
+          "payload_left": 11,
+          "payload_right": 13
+        },
+        {
+          "row_pair": 1,
+          "row_lengths": [
+            39,
+            39
+          ],
+          "midpoint_sum_x2": 77,
+          "cells": 26,
+          "payload_left": 13,
+          "payload_right": 13
+        },
+        {
+          "row_pair": 2,
+          "row_lengths": [
+            39,
+            39
+          ],
+          "midpoint_sum_x2": 77,
+          "cells": 26,
+          "payload_left": 13,
+          "payload_right": 13
+        },
+        {
+          "row_pair": 3,
+          "row_lengths": [
+            39,
+            39
+          ],
+          "midpoint_sum_x2": 77,
+          "cells": 26,
+          "payload_left": 13,
+          "payload_right": 13
+        },
+        {
+          "row_pair": 4,
+          "row_lengths": [
+            21,
+            21
+          ],
+          "midpoint_sum_x2": 41,
+          "cells": 14,
+          "payload_left": 7,
+          "payload_right": 7
+        }
+      ]
+    },
+    "W2": {
+      "wire": 102,
+      "payload": 100,
+      "external": [
+        76,
+        66
+      ],
+      "row_pairs": [
+        {
+          "row_pair": 0,
+          "row_lengths": [
+            39,
+            39
+          ],
+          "midpoint_sum_x2": 77,
+          "cells": 26,
+          "payload_left": 11,
+          "payload_right": 13
+        },
+        {
+          "row_pair": 1,
+          "row_lengths": [
+            39,
+            39
+          ],
+          "midpoint_sum_x2": 77,
+          "cells": 26,
+          "payload_left": 13,
+          "payload_right": 13
+        },
+        {
+          "row_pair": 2,
+          "row_lengths": [
+            39,
+            39
+          ],
+          "midpoint_sum_x2": 77,
+          "cells": 26,
+          "payload_left": 13,
+          "payload_right": 13
+        },
+        {
+          "row_pair": 3,
+          "row_lengths": [
+            36,
+            36
+          ],
+          "midpoint_sum_x2": 71,
+          "cells": 24,
+          "payload_left": 12,
+          "payload_right": 12
+        }
+      ]
+    },
+    "E3": {
+      "wire": 137,
+      "payload": 135,
+      "external": [
+        63,
+        66
+      ],
+      "row_pairs": [
+        {
+          "row_pair": 0,
+          "row_lengths": [
+            39,
+            39
+          ],
+          "midpoint_sum_x2": 77,
+          "cells": 26,
+          "payload_left": 11,
+          "payload_right": 13
+        },
+        {
+          "row_pair": 1,
+          "row_lengths": [
+            39,
+            39
+          ],
+          "midpoint_sum_x2": 77,
+          "cells": 26,
+          "payload_left": 13,
+          "payload_right": 13
+        },
+        {
+          "row_pair": 2,
+          "row_lengths": [
+            39,
+            39
+          ],
+          "midpoint_sum_x2": 77,
+          "cells": 26,
+          "payload_left": 13,
+          "payload_right": 13
+        },
+        {
+          "row_pair": 3,
+          "row_lengths": [
+            39,
+            39
+          ],
+          "midpoint_sum_x2": 77,
+          "cells": 26,
+          "payload_left": 13,
+          "payload_right": 13
+        },
+        {
+          "row_pair": 4,
+          "row_lengths": [
+            39,
+            39
+          ],
+          "midpoint_sum_x2": 77,
+          "cells": 26,
+          "payload_left": 13,
+          "payload_right": 13
+        },
+        {
+          "row_pair": 5,
+          "row_lengths": [
+            11,
+            10
+          ],
+          "midpoint_sum_x2": 20,
+          "cells": 7,
+          "payload_left": 4,
+          "payload_right": 3
+        }
+      ]
+    },
+    "W3": {
+      "wire": 124,
+      "payload": 122,
+      "external": [
+        34,
+        66
+      ],
+      "row_pairs": [
+        {
+          "row_pair": 0,
+          "row_lengths": [
+            39,
+            39
+          ],
+          "midpoint_sum_x2": 77,
+          "cells": 26,
+          "payload_left": 11,
+          "payload_right": 13
+        },
+        {
+          "row_pair": 1,
+          "row_lengths": [
+            39,
+            39
+          ],
+          "midpoint_sum_x2": 77,
+          "cells": 26,
+          "payload_left": 13,
+          "payload_right": 13
+        },
+        {
+          "row_pair": 2,
+          "row_lengths": [
+            39,
+            39
+          ],
+          "midpoint_sum_x2": 77,
+          "cells": 26,
+          "payload_left": 13,
+          "payload_right": 13
+        },
+        {
+          "row_pair": 3,
+          "row_lengths": [
+            39,
+            39
+          ],
+          "midpoint_sum_x2": 77,
+          "cells": 26,
+          "payload_left": 13,
+          "payload_right": 13
+        },
+        {
+          "row_pair": 4,
+          "row_lengths": [
+            30,
+            30
+          ],
+          "midpoint_sum_x2": 59,
+          "cells": 20,
+          "payload_left": 10,
+          "payload_right": 10
+        }
+      ]
+    },
+    "E4": {
+      "wire": 119,
+      "payload": 117,
+      "external": [
+        27,
+        66
+      ],
+      "row_pairs": [
+        {
+          "row_pair": 0,
+          "row_lengths": [
+            39,
+            39
+          ],
+          "midpoint_sum_x2": 77,
+          "cells": 26,
+          "payload_left": 11,
+          "payload_right": 13
+        },
+        {
+          "row_pair": 1,
+          "row_lengths": [
+            39,
+            39
+          ],
+          "midpoint_sum_x2": 77,
+          "cells": 26,
+          "payload_left": 13,
+          "payload_right": 13
+        },
+        {
+          "row_pair": 2,
+          "row_lengths": [
+            39,
+            39
+          ],
+          "midpoint_sum_x2": 77,
+          "cells": 26,
+          "payload_left": 13,
+          "payload_right": 13
+        },
+        {
+          "row_pair": 3,
+          "row_lengths": [
+            39,
+            39
+          ],
+          "midpoint_sum_x2": 77,
+          "cells": 26,
+          "payload_left": 13,
+          "payload_right": 13
+        },
+        {
+          "row_pair": 4,
+          "row_lengths": [
+            23,
+            22
+          ],
+          "midpoint_sum_x2": 44,
+          "cells": 15,
+          "payload_left": 8,
+          "payload_right": 7
+        }
+      ]
+    },
+    "W4": {
+      "wire": 120,
+      "payload": 118,
+      "external": [
+        77,
+        66
+      ],
+      "row_pairs": [
+        {
+          "row_pair": 0,
+          "row_lengths": [
+            39,
+            39
+          ],
+          "midpoint_sum_x2": 77,
+          "cells": 26,
+          "payload_left": 11,
+          "payload_right": 13
+        },
+        {
+          "row_pair": 1,
+          "row_lengths": [
+            39,
+            39
+          ],
+          "midpoint_sum_x2": 77,
+          "cells": 26,
+          "payload_left": 13,
+          "payload_right": 13
+        },
+        {
+          "row_pair": 2,
+          "row_lengths": [
+            39,
+            39
+          ],
+          "midpoint_sum_x2": 77,
+          "cells": 26,
+          "payload_left": 13,
+          "payload_right": 13
+        },
+        {
+          "row_pair": 3,
+          "row_lengths": [
+            39,
+            39
+          ],
+          "midpoint_sum_x2": 77,
+          "cells": 26,
+          "payload_left": 13,
+          "payload_right": 13
+        },
+        {
+          "row_pair": 4,
+          "row_lengths": [
+            24,
+            24
+          ],
+          "midpoint_sum_x2": 47,
+          "cells": 16,
+          "payload_left": 8,
+          "payload_right": 8
+        }
+      ]
+    },
+    "E5": {
+      "wire": 114,
+      "payload": 112,
+      "external": [
+        33,
+        66
+      ],
+      "row_pairs": [
+        {
+          "row_pair": 0,
+          "row_lengths": [
+            39,
+            39
+          ],
+          "midpoint_sum_x2": 77,
+          "cells": 26,
+          "payload_left": 11,
+          "payload_right": 13
+        },
+        {
+          "row_pair": 1,
+          "row_lengths": [
+            39,
+            39
+          ],
+          "midpoint_sum_x2": 77,
+          "cells": 26,
+          "payload_left": 13,
+          "payload_right": 13
+        },
+        {
+          "row_pair": 2,
+          "row_lengths": [
+            39,
+            39
+          ],
+          "midpoint_sum_x2": 77,
+          "cells": 26,
+          "payload_left": 13,
+          "payload_right": 13
+        },
+        {
+          "row_pair": 3,
+          "row_lengths": [
+            39,
+            39
+          ],
+          "midpoint_sum_x2": 77,
+          "cells": 26,
+          "payload_left": 13,
+          "payload_right": 13
+        },
+        {
+          "row_pair": 4,
+          "row_lengths": [
+            15,
+            15
+          ],
+          "midpoint_sum_x2": 29,
+          "cells": 10,
+          "payload_left": 5,
+          "payload_right": 5
+        }
+      ]
+    }
+  },
+  "plants": [
+    {
+      "arm": "literal-opposite",
+      "language": "EN",
+      "plaintext": "AFTER THE RAIN THE KEEPER OPENED THE GATE. TWO SISTERS CROSSED THE BRIDGE AND CARRIED THEIR LANTERN INTO THE QUIET ORCHARD.",
+      "row_pairs": [
+        17,
+        24,
+        21,
+        34,
+        29
+      ],
+      "midpoint_sums": [
+        50,
+        71,
+        62,
+        101,
+        86
+      ],
+      "frame_and_indicator": [
+        105,
+        66
+      ],
+      "pulse_pair": 2,
+      "pulse_left": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51
+      ],
+      "pulse_right": [
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61
+      ],
+      "pulse_raw_value_before_after": [
+        19,
+        20
+      ],
+      "pulse_plaintext_changes": [
+        41,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61
+      ],
+      "pulse_rank_steps": [
+        1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ]
+    },
+    {
+      "arm": "literal-opposite",
+      "language": "FI",
+      "plaintext": "SATEEN JÄLKEEN VARTIJA AVASI PORTIN. KAKSI SISARTA KULKI SILLAN YLI JA KANTOI LYHDYN HILJAISEEN TARHAAN ENNEN AAMUNKOITTOA.",
+      "row_pairs": [
+        18,
+        27,
+        19,
+        30,
+        31
+      ],
+      "midpoint_sums": [
+        53,
+        80,
+        56,
+        89,
+        92
+      ],
+      "frame_and_indicator": [
+        105,
+        66
+      ],
+      "pulse_pair": 1,
+      "pulse_left": [
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "pulse_right": [
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44
+      ],
+      "pulse_raw_value_before_after": [
+        14,
+        8
+      ],
+      "pulse_plaintext_changes": [
+        18,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44
+      ],
+      "pulse_rank_steps": [
+        1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ]
+    },
+    {
+      "arm": "swapped-opposite",
+      "language": "EN",
+      "plaintext": "AFTER THE RAIN THE KEEPER OPENED THE GATE. TWO SISTERS CROSSED THE BRIDGE AND CARRIED THEIR LANTERN INTO THE QUIET ORCHARD.",
+      "row_pairs": [
+        17,
+        24,
+        21,
+        34,
+        29
+      ],
+      "midpoint_sums": [
+        50,
+        71,
+        62,
+        101,
+        86
+      ],
+      "frame_and_indicator": [
+        105,
+        66
+      ],
+      "pulse_pair": 2,
+      "pulse_left": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51
+      ],
+      "pulse_right": [
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61
+      ],
+      "pulse_raw_value_before_after": [
+        13,
+        15
+      ],
+      "pulse_plaintext_changes": [
+        41,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61
+      ],
+      "pulse_rank_steps": [
+        1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ]
+    },
+    {
+      "arm": "swapped-opposite",
+      "language": "FI",
+      "plaintext": "SATEEN JÄLKEEN VARTIJA AVASI PORTIN. KAKSI SISARTA KULKI SILLAN YLI JA KANTOI LYHDYN HILJAISEEN TARHAAN ENNEN AAMUNKOITTOA.",
+      "row_pairs": [
+        18,
+        27,
+        19,
+        30,
+        31
+      ],
+      "midpoint_sums": [
+        53,
+        80,
+        56,
+        89,
+        92
+      ],
+      "frame_and_indicator": [
+        105,
+        66
+      ],
+      "pulse_pair": 1,
+      "pulse_left": [
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "pulse_right": [
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44
+      ],
+      "pulse_raw_value_before_after": [
+        17,
+        0
+      ],
+      "pulse_plaintext_changes": [
+        18,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44
+      ],
+      "pulse_rank_steps": [
+        1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ]
+    },
+    {
+      "arm": "literal-emitter",
+      "language": "EN",
+      "plaintext": "AFTER THE RAIN THE KEEPER OPENED THE GATE. TWO SISTERS CROSSED THE BRIDGE AND CARRIED THEIR LANTERN INTO THE QUIET ORCHARD.",
+      "row_pairs": [
+        17,
+        24,
+        21,
+        34,
+        29
+      ],
+      "midpoint_sums": [
+        50,
+        71,
+        62,
+        101,
+        86
+      ],
+      "frame_and_indicator": [
+        105,
+        66
+      ],
+      "pulse_pair": 2,
+      "pulse_left": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51
+      ],
+      "pulse_right": [
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61
+      ],
+      "pulse_raw_value_before_after": [
+        19,
+        20
+      ],
+      "pulse_plaintext_changes": [
+        41,
+        42
+      ],
+      "pulse_rank_steps": [
+        1,
+        -1
+      ]
+    },
+    {
+      "arm": "literal-emitter",
+      "language": "FI",
+      "plaintext": "SATEEN JÄLKEEN VARTIJA AVASI PORTIN. KAKSI SISARTA KULKI SILLAN YLI JA KANTOI LYHDYN HILJAISEEN TARHAAN ENNEN AAMUNKOITTOA.",
+      "row_pairs": [
+        18,
+        27,
+        19,
+        30,
+        31
+      ],
+      "midpoint_sums": [
+        53,
+        80,
+        56,
+        89,
+        92
+      ],
+      "frame_and_indicator": [
+        105,
+        66
+      ],
+      "pulse_pair": 1,
+      "pulse_left": [
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "pulse_right": [
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44
+      ],
+      "pulse_raw_value_before_after": [
+        14,
+        8
+      ],
+      "pulse_plaintext_changes": [
+        18,
+        19
+      ],
+      "pulse_rank_steps": [
+        1,
+        -1
+      ]
+    }
+  ],
+  "literal_measurements": {
+    "literal-opposite": {
+      "scores": {
+        "EN": -4.495423828402444,
+        "FI": -4.498650513414735
+      },
+      "ordinary": {
+        "E1": 46,
+        "W1": 42,
+        "E2": 46,
+        "W2": 39,
+        "E3": 55,
+        "W3": 47,
+        "E4": 37,
+        "W4": 39,
+        "E5": 39
+      }
+    },
+    "swapped-opposite": {
+      "scores": {
+        "EN": -4.509685263817321,
+        "FI": -4.4901487659605515
+      },
+      "ordinary": {
+        "E1": 32,
+        "W1": 36,
+        "E2": 41,
+        "W2": 35,
+        "E3": 54,
+        "W3": 49,
+        "E4": 33,
+        "W4": 43,
+        "E5": 47
+      }
+    },
+    "literal-emitter": {
+      "scores": {
+        "EN": -4.497908037385611,
+        "FI": -4.477206452323372
+      },
+      "ordinary": {
+        "E1": 40,
+        "W1": 39,
+        "E2": 43,
+        "W2": 34,
+        "E3": 48,
+        "W3": 51,
+        "E4": 48,
+        "W4": 41,
+        "E5": 40
+      }
+    }
+  },
+  "literal_maximum": [
+    -4.477206452323372,
+    "literal-emitter",
+    "FI"
+  ],
+  "comparison": {
+    "key_order": {
+      "maxima": [
+        {
+          "draw": 1,
+          "maximum": -4.479285958616178,
+          "arm": "swapped-opposite",
+          "language": "FI"
+        },
+        {
+          "draw": 2,
+          "maximum": -4.469510709133359,
+          "arm": "swapped-opposite",
+          "language": "FI"
+        },
+        {
+          "draw": 3,
+          "maximum": -4.479394354338926,
+          "arm": "literal-emitter",
+          "language": "FI"
+        },
+        {
+          "draw": 4,
+          "maximum": -4.481877271761882,
+          "arm": "swapped-opposite",
+          "language": "FI"
+        },
+        {
+          "draw": 5,
+          "maximum": -4.476329779374486,
+          "arm": "literal-emitter",
+          "language": "FI"
+        },
+        {
+          "draw": 6,
+          "maximum": -4.483928085017396,
+          "arm": "literal-emitter",
+          "language": "FI"
+        },
+        {
+          "draw": 7,
+          "maximum": -4.48492036517992,
+          "arm": "swapped-opposite",
+          "language": "FI"
+        },
+        {
+          "draw": 8,
+          "maximum": -4.474734144874455,
+          "arm": "literal-emitter",
+          "language": "FI"
+        },
+        {
+          "draw": 9,
+          "maximum": -4.471672163248119,
+          "arm": "swapped-opposite",
+          "language": "FI"
+        },
+        {
+          "draw": 10,
+          "maximum": -4.478041681825582,
+          "arm": "swapped-opposite",
+          "language": "FI"
+        },
+        {
+          "draw": 11,
+          "maximum": -4.471394546065594,
+          "arm": "literal-emitter",
+          "language": "FI"
+        },
+        {
+          "draw": 12,
+          "maximum": -4.4850652750522535,
+          "arm": "literal-emitter",
+          "language": "FI"
+        },
+        {
+          "draw": 13,
+          "maximum": -4.478787247018643,
+          "arm": "swapped-opposite",
+          "language": "FI"
+        },
+        {
+          "draw": 14,
+          "maximum": -4.478746283592486,
+          "arm": "literal-emitter",
+          "language": "FI"
+        },
+        {
+          "draw": 15,
+          "maximum": -4.474317086588875,
+          "arm": "literal-emitter",
+          "language": "FI"
+        },
+        {
+          "draw": 16,
+          "maximum": -4.477701412263942,
+          "arm": "swapped-opposite",
+          "language": "FI"
+        },
+        {
+          "draw": 17,
+          "maximum": -4.481441997067497,
+          "arm": "literal-emitter",
+          "language": "FI"
+        },
+        {
+          "draw": 18,
+          "maximum": -4.480973202169441,
+          "arm": "swapped-opposite",
+          "language": "FI"
+        },
+        {
+          "draw": 19,
+          "maximum": -4.486638621722145,
+          "arm": "literal-emitter",
+          "language": "FI"
+        },
+        {
+          "draw": 20,
+          "maximum": -4.48233097134098,
+          "arm": "literal-emitter",
+          "language": "FI"
+        },
+        {
+          "draw": 21,
+          "maximum": -4.473703887877067,
+          "arm": "literal-emitter",
+          "language": "FI"
+        },
+        {
+          "draw": 22,
+          "maximum": -4.483223431911278,
+          "arm": "literal-emitter",
+          "language": "FI"
+        },
+        {
+          "draw": 23,
+          "maximum": -4.47389314829744,
+          "arm": "literal-emitter",
+          "language": "FI"
+        },
+        {
+          "draw": 24,
+          "maximum": -4.475239450871322,
+          "arm": "literal-emitter",
+          "language": "FI"
+        },
+        {
+          "draw": 25,
+          "maximum": -4.482125210347893,
+          "arm": "literal-emitter",
+          "language": "FI"
+        },
+        {
+          "draw": 26,
+          "maximum": -4.4841776469098935,
+          "arm": "swapped-opposite",
+          "language": "FI"
+        },
+        {
+          "draw": 27,
+          "maximum": -4.482493027462116,
+          "arm": "literal-emitter",
+          "language": "FI"
+        },
+        {
+          "draw": 28,
+          "maximum": -4.480520779937674,
+          "arm": "literal-emitter",
+          "language": "FI"
+        },
+        {
+          "draw": 29,
+          "maximum": -4.481061216413919,
+          "arm": "literal-emitter",
+          "language": "FI"
+        },
+        {
+          "draw": 30,
+          "maximum": -4.478247573915032,
+          "arm": "literal-emitter",
+          "language": "FI"
+        },
+        {
+          "draw": 31,
+          "maximum": -4.465422934915048,
+          "arm": "swapped-opposite",
+          "language": "FI"
+        },
+        {
+          "draw": 32,
+          "maximum": -4.474972607141595,
+          "arm": "literal-emitter",
+          "language": "FI"
+        },
+        {
+          "draw": 33,
+          "maximum": -4.483837203305786,
+          "arm": "literal-emitter",
+          "language": "FI"
+        },
+        {
+          "draw": 34,
+          "maximum": -4.4780462894269455,
+          "arm": "literal-emitter",
+          "language": "FI"
+        },
+        {
+          "draw": 35,
+          "maximum": -4.472063438800131,
+          "arm": "literal-emitter",
+          "language": "FI"
+        },
+        {
+          "draw": 36,
+          "maximum": -4.476268264654794,
+          "arm": "literal-emitter",
+          "language": "FI"
+        },
+        {
+          "draw": 37,
+          "maximum": -4.464774166693205,
+          "arm": "swapped-opposite",
+          "language": "FI"
+        },
+        {
+          "draw": 38,
+          "maximum": -4.474097420756937,
+          "arm": "literal-emitter",
+          "language": "FI"
+        },
+        {
+          "draw": 39,
+          "maximum": -4.485335675243612,
+          "arm": "literal-emitter",
+          "language": "FI"
+        },
+        {
+          "draw": 40,
+          "maximum": -4.468024856008132,
+          "arm": "literal-emitter",
+          "language": "FI"
+        },
+        {
+          "draw": 41,
+          "maximum": -4.472604842238416,
+          "arm": "literal-emitter",
+          "language": "FI"
+        },
+        {
+          "draw": 42,
+          "maximum": -4.483231805594048,
+          "arm": "literal-emitter",
+          "language": "FI"
+        },
+        {
+          "draw": 43,
+          "maximum": -4.47956997840255,
+          "arm": "literal-emitter",
+          "language": "FI"
+        },
+        {
+          "draw": 44,
+          "maximum": -4.490538828700551,
+          "arm": "swapped-opposite",
+          "language": "FI"
+        },
+        {
+          "draw": 45,
+          "maximum": -4.477730331970899,
+          "arm": "swapped-opposite",
+          "language": "FI"
+        },
+        {
+          "draw": 46,
+          "maximum": -4.477181755875263,
+          "arm": "literal-emitter",
+          "language": "FI"
+        },
+        {
+          "draw": 47,
+          "maximum": -4.483946894311557,
+          "arm": "swapped-opposite",
+          "language": "FI"
+        },
+        {
+          "draw": 48,
+          "maximum": -4.479914392746987,
+          "arm": "literal-emitter",
+          "language": "FI"
+        },
+        {
+          "draw": 49,
+          "maximum": -4.477602015952589,
+          "arm": "literal-emitter",
+          "language": "FI"
+        },
+        {
+          "draw": 50,
+          "maximum": -4.4861902140840195,
+          "arm": "literal-emitter",
+          "language": "FI"
+        },
+        {
+          "draw": 51,
+          "maximum": -4.474540066201038,
+          "arm": "literal-emitter",
+          "language": "FI"
+        },
+        {
+          "draw": 52,
+          "maximum": -4.468265600928134,
+          "arm": "swapped-opposite",
+          "language": "FI"
+        },
+        {
+          "draw": 53,
+          "maximum": -4.4828830792900565,
+          "arm": "literal-emitter",
+          "language": "FI"
+        },
+        {
+          "draw": 54,
+          "maximum": -4.486696293586651,
+          "arm": "swapped-opposite",
+          "language": "FI"
+        },
+        {
+          "draw": 55,
+          "maximum": -4.478606942179058,
+          "arm": "literal-emitter",
+          "language": "FI"
+        },
+        {
+          "draw": 56,
+          "maximum": -4.474541975084289,
+          "arm": "literal-emitter",
+          "language": "FI"
+        },
+        {
+          "draw": 57,
+          "maximum": -4.467963446554647,
+          "arm": "swapped-opposite",
+          "language": "FI"
+        },
+        {
+          "draw": 58,
+          "maximum": -4.47181390971932,
+          "arm": "swapped-opposite",
+          "language": "FI"
+        },
+        {
+          "draw": 59,
+          "maximum": -4.488646102443538,
+          "arm": "literal-opposite",
+          "language": "FI"
+        },
+        {
+          "draw": 60,
+          "maximum": -4.482162789673272,
+          "arm": "literal-emitter",
+          "language": "FI"
+        },
+        {
+          "draw": 61,
+          "maximum": -4.47214064555228,
+          "arm": "literal-emitter",
+          "language": "FI"
+        },
+        {
+          "draw": 62,
+          "maximum": -4.476635721780384,
+          "arm": "literal-emitter",
+          "language": "FI"
+        },
+        {
+          "draw": 63,
+          "maximum": -4.482915786838415,
+          "arm": "literal-emitter",
+          "language": "FI"
+        },
+        {
+          "draw": 64,
+          "maximum": -4.4774239510120095,
+          "arm": "literal-emitter",
+          "language": "FI"
+        },
+        {
+          "draw": 65,
+          "maximum": -4.4747583580766,
+          "arm": "literal-emitter",
+          "language": "FI"
+        },
+        {
+          "draw": 66,
+          "maximum": -4.487966392053031,
+          "arm": "swapped-opposite",
+          "language": "FI"
+        },
+        {
+          "draw": 67,
+          "maximum": -4.479997491149915,
+          "arm": "literal-emitter",
+          "language": "FI"
+        },
+        {
+          "draw": 68,
+          "maximum": -4.4671650746110165,
+          "arm": "swapped-opposite",
+          "language": "FI"
+        },
+        {
+          "draw": 69,
+          "maximum": -4.487368457084292,
+          "arm": "swapped-opposite",
+          "language": "FI"
+        },
+        {
+          "draw": 70,
+          "maximum": -4.478621331966856,
+          "arm": "literal-emitter",
+          "language": "FI"
+        },
+        {
+          "draw": 71,
+          "maximum": -4.480424583346346,
+          "arm": "literal-emitter",
+          "language": "FI"
+        },
+        {
+          "draw": 72,
+          "maximum": -4.474525770408988,
+          "arm": "literal-emitter",
+          "language": "FI"
+        },
+        {
+          "draw": 73,
+          "maximum": -4.4901712037632855,
+          "arm": "literal-emitter",
+          "language": "FI"
+        },
+        {
+          "draw": 74,
+          "maximum": -4.47940433757395,
+          "arm": "literal-emitter",
+          "language": "FI"
+        },
+        {
+          "draw": 75,
+          "maximum": -4.489965616789921,
+          "arm": "literal-emitter",
+          "language": "FI"
+        },
+        {
+          "draw": 76,
+          "maximum": -4.488429391865455,
+          "arm": "swapped-opposite",
+          "language": "FI"
+        },
+        {
+          "draw": 77,
+          "maximum": -4.49203519367346,
+          "arm": "literal-emitter",
+          "language": "FI"
+        },
+        {
+          "draw": 78,
+          "maximum": -4.475735643389452,
+          "arm": "literal-emitter",
+          "language": "FI"
+        },
+        {
+          "draw": 79,
+          "maximum": -4.4713523365387,
+          "arm": "literal-emitter",
+          "language": "FI"
+        },
+        {
+          "draw": 80,
+          "maximum": -4.479732067970573,
+          "arm": "literal-emitter",
+          "language": "FI"
+        },
+        {
+          "draw": 81,
+          "maximum": -4.474143457938974,
+          "arm": "swapped-opposite",
+          "language": "FI"
+        },
+        {
+          "draw": 82,
+          "maximum": -4.47469697517886,
+          "arm": "literal-emitter",
+          "language": "FI"
+        },
+        {
+          "draw": 83,
+          "maximum": -4.467933641180531,
+          "arm": "literal-emitter",
+          "language": "FI"
+        },
+        {
+          "draw": 84,
+          "maximum": -4.488276277914494,
+          "arm": "literal-emitter",
+          "language": "FI"
+        },
+        {
+          "draw": 85,
+          "maximum": -4.477516877960663,
+          "arm": "literal-emitter",
+          "language": "FI"
+        },
+        {
+          "draw": 86,
+          "maximum": -4.4639444747192405,
+          "arm": "swapped-opposite",
+          "language": "FI"
+        },
+        {
+          "draw": 87,
+          "maximum": -4.476874823711695,
+          "arm": "literal-emitter",
+          "language": "FI"
+        },
+        {
+          "draw": 88,
+          "maximum": -4.487192721470744,
+          "arm": "swapped-opposite",
+          "language": "FI"
+        },
+        {
+          "draw": 89,
+          "maximum": -4.476544087698915,
+          "arm": "literal-emitter",
+          "language": "FI"
+        },
+        {
+          "draw": 90,
+          "maximum": -4.482563932183658,
+          "arm": "literal-emitter",
+          "language": "FI"
+        },
+        {
+          "draw": 91,
+          "maximum": -4.476163148298142,
+          "arm": "literal-emitter",
+          "language": "FI"
+        },
+        {
+          "draw": 92,
+          "maximum": -4.479516706362174,
+          "arm": "swapped-opposite",
+          "language": "FI"
+        },
+        {
+          "draw": 93,
+          "maximum": -4.475429887358233,
+          "arm": "swapped-opposite",
+          "language": "FI"
+        },
+        {
+          "draw": 94,
+          "maximum": -4.47326375915888,
+          "arm": "swapped-opposite",
+          "language": "FI"
+        },
+        {
+          "draw": 95,
+          "maximum": -4.487598974527804,
+          "arm": "literal-emitter",
+          "language": "FI"
+        },
+        {
+          "draw": 96,
+          "maximum": -4.472122102440898,
+          "arm": "swapped-opposite",
+          "language": "FI"
+        },
+        {
+          "draw": 97,
+          "maximum": -4.473162396833264,
+          "arm": "literal-emitter",
+          "language": "FI"
+        },
+        {
+          "draw": 98,
+          "maximum": -4.4874353558566265,
+          "arm": "literal-emitter",
+          "language": "FI"
+        },
+        {
+          "draw": 99,
+          "maximum": -4.489234068897076,
+          "arm": "literal-emitter",
+          "language": "FI"
+        }
+      ],
+      "distinct_text_packets": 297,
+      "at_least_observed": 41,
+      "inclusive_p": 0.42,
+      "winning_draw": {
+        "draw": 86,
+        "maximum": -4.4639444747192405,
+        "arm": "swapped-opposite",
+        "language": "FI"
+      },
+      "bulk": {
+        "path": "generated/work_W383/key_order_controls.json",
+        "bytes": 391014,
+        "sha256": "1e1a939f0c92153f50c43ffdcf889cf2e54fc46367ebdb88d209e660c8137635"
+      }
+    },
+    "labels": {
+      "maxima": [
+        {
+          "draw": 1,
+          "maximum": -4.46123966897164,
+          "arm": "literal-emitter",
+          "language": "FI"
+        },
+        {
+          "draw": 2,
+          "maximum": -4.478342262517544,
+          "arm": "swapped-opposite",
+          "language": "FI"
+        },
+        {
+          "draw": 3,
+          "maximum": -4.477348416782223,
+          "arm": "literal-emitter",
+          "language": "FI"
+        },
+        {
+          "draw": 4,
+          "maximum": -4.479833050502022,
+          "arm": "swapped-opposite",
+          "language": "FI"
+        },
+        {
+          "draw": 5,
+          "maximum": -4.472875735124527,
+          "arm": "literal-opposite",
+          "language": "FI"
+        },
+        {
+          "draw": 6,
+          "maximum": -4.47575133809601,
+          "arm": "swapped-opposite",
+          "language": "FI"
+        },
+        {
+          "draw": 7,
+          "maximum": -4.497510884850409,
+          "arm": "swapped-opposite",
+          "language": "FI"
+        },
+        {
+          "draw": 8,
+          "maximum": -4.461054414544671,
+          "arm": "literal-emitter",
+          "language": "FI"
+        },
+        {
+          "draw": 9,
+          "maximum": -4.468930943260178,
+          "arm": "swapped-opposite",
+          "language": "FI"
+        },
+        {
+          "draw": 10,
+          "maximum": -4.497445966550392,
+          "arm": "literal-emitter",
+          "language": "FI"
+        },
+        {
+          "draw": 11,
+          "maximum": -4.472188652717855,
+          "arm": "swapped-opposite",
+          "language": "FI"
+        },
+        {
+          "draw": 12,
+          "maximum": -4.472045214724846,
+          "arm": "literal-opposite",
+          "language": "FI"
+        },
+        {
+          "draw": 13,
+          "maximum": -4.484149349973915,
+          "arm": "literal-opposite",
+          "language": "FI"
+        },
+        {
+          "draw": 14,
+          "maximum": -4.470595641591295,
+          "arm": "literal-emitter",
+          "language": "FI"
+        },
+        {
+          "draw": 15,
+          "maximum": -4.468019921244025,
+          "arm": "literal-opposite",
+          "language": "FI"
+        },
+        {
+          "draw": 16,
+          "maximum": -4.4984156125506,
+          "arm": "literal-opposite",
+          "language": "FI"
+        },
+        {
+          "draw": 17,
+          "maximum": -4.474947949743931,
+          "arm": "literal-emitter",
+          "language": "FI"
+        },
+        {
+          "draw": 18,
+          "maximum": -4.4756339620245775,
+          "arm": "swapped-opposite",
+          "language": "FI"
+        },
+        {
+          "draw": 19,
+          "maximum": -4.470772305624015,
+          "arm": "swapped-opposite",
+          "language": "FI"
+        },
+        {
+          "draw": 20,
+          "maximum": -4.489793052716947,
+          "arm": "literal-opposite",
+          "language": "EN"
+        },
+        {
+          "draw": 21,
+          "maximum": -4.473300726131509,
+          "arm": "swapped-opposite",
+          "language": "FI"
+        },
+        {
+          "draw": 22,
+          "maximum": -4.47948879456961,
+          "arm": "literal-emitter",
+          "language": "EN"
+        },
+        {
+          "draw": 23,
+          "maximum": -4.47064027386546,
+          "arm": "swapped-opposite",
+          "language": "FI"
+        },
+        {
+          "draw": 24,
+          "maximum": -4.4818376536999445,
+          "arm": "literal-emitter",
+          "language": "FI"
+        },
+        {
+          "draw": 25,
+          "maximum": -4.480864245009778,
+          "arm": "swapped-opposite",
+          "language": "FI"
+        },
+        {
+          "draw": 26,
+          "maximum": -4.466562918553483,
+          "arm": "literal-emitter",
+          "language": "FI"
+        },
+        {
+          "draw": 27,
+          "maximum": -4.491184844909071,
+          "arm": "swapped-opposite",
+          "language": "FI"
+        },
+        {
+          "draw": 28,
+          "maximum": -4.4677142598623565,
+          "arm": "swapped-opposite",
+          "language": "FI"
+        },
+        {
+          "draw": 29,
+          "maximum": -4.47263520024269,
+          "arm": "literal-emitter",
+          "language": "FI"
+        },
+        {
+          "draw": 30,
+          "maximum": -4.487112147180278,
+          "arm": "literal-opposite",
+          "language": "FI"
+        },
+        {
+          "draw": 31,
+          "maximum": -4.499099688340102,
+          "arm": "literal-emitter",
+          "language": "FI"
+        },
+        {
+          "draw": 32,
+          "maximum": -4.47447065671709,
+          "arm": "literal-emitter",
+          "language": "EN"
+        },
+        {
+          "draw": 33,
+          "maximum": -4.485852924577057,
+          "arm": "literal-emitter",
+          "language": "FI"
+        },
+        {
+          "draw": 34,
+          "maximum": -4.486535221394936,
+          "arm": "swapped-opposite",
+          "language": "FI"
+        },
+        {
+          "draw": 35,
+          "maximum": -4.480834462541405,
+          "arm": "swapped-opposite",
+          "language": "EN"
+        },
+        {
+          "draw": 36,
+          "maximum": -4.474944065445497,
+          "arm": "swapped-opposite",
+          "language": "FI"
+        },
+        {
+          "draw": 37,
+          "maximum": -4.469132731840795,
+          "arm": "swapped-opposite",
+          "language": "FI"
+        },
+        {
+          "draw": 38,
+          "maximum": -4.4984875998429406,
+          "arm": "swapped-opposite",
+          "language": "FI"
+        },
+        {
+          "draw": 39,
+          "maximum": -4.490916396350034,
+          "arm": "swapped-opposite",
+          "language": "FI"
+        },
+        {
+          "draw": 40,
+          "maximum": -4.478922894905306,
+          "arm": "literal-opposite",
+          "language": "FI"
+        },
+        {
+          "draw": 41,
+          "maximum": -4.4786903121090615,
+          "arm": "swapped-opposite",
+          "language": "FI"
+        },
+        {
+          "draw": 42,
+          "maximum": -4.490219847997523,
+          "arm": "literal-emitter",
+          "language": "FI"
+        },
+        {
+          "draw": 43,
+          "maximum": -4.465085925780469,
+          "arm": "swapped-opposite",
+          "language": "FI"
+        },
+        {
+          "draw": 44,
+          "maximum": -4.500535498459476,
+          "arm": "literal-emitter",
+          "language": "FI"
+        },
+        {
+          "draw": 45,
+          "maximum": -4.465788874520582,
+          "arm": "literal-emitter",
+          "language": "FI"
+        },
+        {
+          "draw": 46,
+          "maximum": -4.48178521812744,
+          "arm": "literal-opposite",
+          "language": "FI"
+        },
+        {
+          "draw": 47,
+          "maximum": -4.474814773166666,
+          "arm": "swapped-opposite",
+          "language": "FI"
+        },
+        {
+          "draw": 48,
+          "maximum": -4.473100177172636,
+          "arm": "swapped-opposite",
+          "language": "FI"
+        },
+        {
+          "draw": 49,
+          "maximum": -4.4533255115434285,
+          "arm": "swapped-opposite",
+          "language": "FI"
+        },
+        {
+          "draw": 50,
+          "maximum": -4.472731011216103,
+          "arm": "literal-emitter",
+          "language": "FI"
+        },
+        {
+          "draw": 51,
+          "maximum": -4.47970546841031,
+          "arm": "literal-opposite",
+          "language": "FI"
+        },
+        {
+          "draw": 52,
+          "maximum": -4.487855498610468,
+          "arm": "literal-emitter",
+          "language": "FI"
+        },
+        {
+          "draw": 53,
+          "maximum": -4.482851724299167,
+          "arm": "literal-opposite",
+          "language": "FI"
+        },
+        {
+          "draw": 54,
+          "maximum": -4.486733226061951,
+          "arm": "literal-emitter",
+          "language": "FI"
+        },
+        {
+          "draw": 55,
+          "maximum": -4.459709633543426,
+          "arm": "swapped-opposite",
+          "language": "FI"
+        },
+        {
+          "draw": 56,
+          "maximum": -4.471261445227143,
+          "arm": "literal-emitter",
+          "language": "FI"
+        },
+        {
+          "draw": 57,
+          "maximum": -4.47606891043538,
+          "arm": "literal-opposite",
+          "language": "FI"
+        },
+        {
+          "draw": 58,
+          "maximum": -4.478243379652773,
+          "arm": "literal-emitter",
+          "language": "FI"
+        },
+        {
+          "draw": 59,
+          "maximum": -4.472994850397027,
+          "arm": "literal-opposite",
+          "language": "FI"
+        },
+        {
+          "draw": 60,
+          "maximum": -4.48537167149765,
+          "arm": "swapped-opposite",
+          "language": "FI"
+        },
+        {
+          "draw": 61,
+          "maximum": -4.457109498467175,
+          "arm": "literal-opposite",
+          "language": "FI"
+        },
+        {
+          "draw": 62,
+          "maximum": -4.479869474990171,
+          "arm": "swapped-opposite",
+          "language": "FI"
+        },
+        {
+          "draw": 63,
+          "maximum": -4.494482651034489,
+          "arm": "swapped-opposite",
+          "language": "FI"
+        },
+        {
+          "draw": 64,
+          "maximum": -4.482949325684581,
+          "arm": "literal-opposite",
+          "language": "FI"
+        },
+        {
+          "draw": 65,
+          "maximum": -4.471515272021613,
+          "arm": "literal-emitter",
+          "language": "FI"
+        },
+        {
+          "draw": 66,
+          "maximum": -4.479519159469482,
+          "arm": "swapped-opposite",
+          "language": "FI"
+        },
+        {
+          "draw": 67,
+          "maximum": -4.452495691588419,
+          "arm": "swapped-opposite",
+          "language": "FI"
+        },
+        {
+          "draw": 68,
+          "maximum": -4.47440152596838,
+          "arm": "literal-opposite",
+          "language": "FI"
+        },
+        {
+          "draw": 69,
+          "maximum": -4.486859332487343,
+          "arm": "literal-emitter",
+          "language": "FI"
+        },
+        {
+          "draw": 70,
+          "maximum": -4.481305662576549,
+          "arm": "literal-emitter",
+          "language": "FI"
+        },
+        {
+          "draw": 71,
+          "maximum": -4.482696839922502,
+          "arm": "swapped-opposite",
+          "language": "FI"
+        },
+        {
+          "draw": 72,
+          "maximum": -4.489138042029786,
+          "arm": "literal-opposite",
+          "language": "FI"
+        },
+        {
+          "draw": 73,
+          "maximum": -4.485835501333567,
+          "arm": "swapped-opposite",
+          "language": "FI"
+        },
+        {
+          "draw": 74,
+          "maximum": -4.4984440243967905,
+          "arm": "swapped-opposite",
+          "language": "EN"
+        },
+        {
+          "draw": 75,
+          "maximum": -4.471106296171201,
+          "arm": "swapped-opposite",
+          "language": "FI"
+        },
+        {
+          "draw": 76,
+          "maximum": -4.483252727621597,
+          "arm": "literal-opposite",
+          "language": "FI"
+        },
+        {
+          "draw": 77,
+          "maximum": -4.4806804210118925,
+          "arm": "swapped-opposite",
+          "language": "FI"
+        },
+        {
+          "draw": 78,
+          "maximum": -4.489488104565615,
+          "arm": "swapped-opposite",
+          "language": "FI"
+        },
+        {
+          "draw": 79,
+          "maximum": -4.485703225983916,
+          "arm": "literal-opposite",
+          "language": "FI"
+        },
+        {
+          "draw": 80,
+          "maximum": -4.495373908817834,
+          "arm": "literal-emitter",
+          "language": "FI"
+        },
+        {
+          "draw": 81,
+          "maximum": -4.4734335520167186,
+          "arm": "swapped-opposite",
+          "language": "FI"
+        },
+        {
+          "draw": 82,
+          "maximum": -4.487089116695923,
+          "arm": "literal-emitter",
+          "language": "FI"
+        },
+        {
+          "draw": 83,
+          "maximum": -4.485513592227128,
+          "arm": "literal-emitter",
+          "language": "FI"
+        },
+        {
+          "draw": 84,
+          "maximum": -4.490331623116047,
+          "arm": "literal-emitter",
+          "language": "FI"
+        },
+        {
+          "draw": 85,
+          "maximum": -4.470679919252752,
+          "arm": "literal-emitter",
+          "language": "FI"
+        },
+        {
+          "draw": 86,
+          "maximum": -4.477491159770757,
+          "arm": "swapped-opposite",
+          "language": "FI"
+        },
+        {
+          "draw": 87,
+          "maximum": -4.467448639083081,
+          "arm": "literal-opposite",
+          "language": "FI"
+        },
+        {
+          "draw": 88,
+          "maximum": -4.463786239364802,
+          "arm": "literal-emitter",
+          "language": "FI"
+        },
+        {
+          "draw": 89,
+          "maximum": -4.478188001243323,
+          "arm": "literal-emitter",
+          "language": "FI"
+        },
+        {
+          "draw": 90,
+          "maximum": -4.476616298530671,
+          "arm": "literal-opposite",
+          "language": "FI"
+        },
+        {
+          "draw": 91,
+          "maximum": -4.48549686849344,
+          "arm": "literal-emitter",
+          "language": "FI"
+        },
+        {
+          "draw": 92,
+          "maximum": -4.471765336488252,
+          "arm": "literal-emitter",
+          "language": "FI"
+        },
+        {
+          "draw": 93,
+          "maximum": -4.472795976436302,
+          "arm": "swapped-opposite",
+          "language": "EN"
+        },
+        {
+          "draw": 94,
+          "maximum": -4.486371254960765,
+          "arm": "swapped-opposite",
+          "language": "FI"
+        },
+        {
+          "draw": 95,
+          "maximum": -4.476750898971605,
+          "arm": "literal-emitter",
+          "language": "EN"
+        },
+        {
+          "draw": 96,
+          "maximum": -4.469990085679767,
+          "arm": "literal-opposite",
+          "language": "FI"
+        },
+        {
+          "draw": 97,
+          "maximum": -4.466573331220096,
+          "arm": "swapped-opposite",
+          "language": "FI"
+        },
+        {
+          "draw": 98,
+          "maximum": -4.4849351689950705,
+          "arm": "literal-opposite",
+          "language": "FI"
+        },
+        {
+          "draw": 99,
+          "maximum": -4.505550172942568,
+          "arm": "swapped-opposite",
+          "language": "FI"
+        }
+      ],
+      "distinct_text_packets": 297,
+      "at_least_observed": 45,
+      "inclusive_p": 0.46,
+      "winning_draw": {
+        "draw": 67,
+        "maximum": -4.452495691588419,
+        "arm": "swapped-opposite",
+        "language": "FI"
+      },
+      "bulk": {
+        "path": "generated/work_W383/labels_controls.json",
+        "bytes": 521589,
+        "sha256": "f3239c27dcc6adb19ccf92144e736fd8328400eaf7fd3f034a4ec85fbb3fe6d3"
+      }
+    }
+  },
+  "literal_packets": {
+    "literal-opposite": {
+      "E1": "I3[Oh Y@-c_5UhbgI_iRH(Aao+\\nVTD+6^ÅAV.URVP[VhU[W0EIYG.>`$4,?VÅ!\". GÄJgÅJYGÅb,.me9\\lnPQ/NMAP*KB1Z!",
+      "W1": "I3[Oh Y@-c_5UhbgI_iRH(ARC!7nVTDZÅ9UAV&MJNH9N`M9OJg>j].lÖe]E!fX`^Bi#4'O6Ec6='OL1`<%[oPMf[F(KR^e0dNH/[4",
+      "E2": "I3[Oh Y@-c_5UhbgI_iRH(A<i7L3_mW]<+4kGM=I4-oQV_\"6_^J4\"OQM0YÅjM?nH\\AQ'4(MXd_>6DC,e<UX<^,XSe$EiRbjE0'aQ:7Q/96U\\Z@kOW HD",
+      "W2": "I4h9b1#E-?ÅceT91jAb+ +di%Z'P;:ULB[OoLYJ+$[W?iX6^?<2k%Z[SM4[]7nC3/B ^%7IFON1F&#5JEZB(2.ÅiADPS$\\nWdnkÖ",
+      "E3": "I4h9F? +k2?<48-c2m bÄ;,XmO?OnW&5+*F>37OÅSN$jF!ÖY@D0h:*?-OGW<FJ=OaK;9@_XjNJE[F_f!dQN!^(UOWD/bEo]VW0S>cXHJRI'l\\E]bP.H*(Ma0*CZ>5i^ÄUdfZI>m",
+      "W3": "I4h9XgCOÖÅTmQGbJ_?X4#],8T.Tn-H[L14#6iF)fj!OÅ([g+?`ÅÖ,a<%6MbcBJ1QjMUQihGDI&K<(I):(O+ZLVC]I)BÄ6!6H/ÅUo]1&5@*CF_468j`!ba3SY3]",
+      "E4": "I4h9F? +F:L$e%nP4Å?H<6Z%ÖiH%?\\=mR9lh3ÅÄ@%'>TX-2a]T0=ablZ)0f2a5%m!@\"J.I<M;ÄkM>`\\-4$+^ljKGÅO_!@JVh.=@9Tj)eC*^?ZJLmoIfJU",
+      "W4": "I4h9F? +F:L$e%nP4Å?fUKZC:Qo&<TE_SÄ*Rg<P\\9?B,T-+O<oY5<!dhÅa9<;5d&473jdZ=o6FÖJ8%_Xf\"9)j`C\\lFNn-?^nEg=ÖUn?Ao/!HU-g6cKC5lb",
+      "E5": "I4h9F? +F:L$e%nP4Å?1Ue<%Öi>%?\\lÄN9I43YZW#-*cÄhÖS(XK%#!\"TÅB%1K!dA[Uo/-F,68fcZZNWiU6[V+L,M/(5m%(@k9'?EZP-_]g@0A[/@"
+    },
+    "swapped-opposite": {
+      "E1": "N3[Th Y@-c_+K@>[i;_HhÄ^=o+\\nHGB+6^ÅEHo>;?9\"?Å>\"@B.NYC.>`$4,?HÅ!*;6T$WE)W5T)o,.me9\\lnUK/ONlQ+Lm2Å\"",
+      "W1": "N3[Th Y@-c_+K@>[i;_HhÄ^HJ!7nHGBZÅ9LEHi8593Z9U8Z:5#>j].lÖe]M!fX`7iaY,ÖG?l<?]ÖTQ1`<%[oURf[FKfm07U6icT-Å",
+      "E2": "N3[Th Y@-c_+K@>[i;_HhÄ^2i7Q3_mW]<+4kCR<U3,nKP^!5^]O4\"TKR0YÅjR?ni4bC'!WnJ<70(BJ,e<LX<^,XVe%AnSciA1(bR;8K/96L\\ZbK (/WS",
+      "W2": "N4h9b1#M-?Å<>G,$]c;W!W=\\%Z'U;:LQD[ToQLlÄU4J2=K);2/2k%Z[VR4[]7nJ$ ]O`T(ifon\"f&#5OMZD(2.ÅiadAUN3_D;_\\T",
+      "E3": "N4h9F? +k2?7/3(^-cY?W6'SmT?TnW&5+*F>3-EQIDP`kN#M6i0h:*?-TCW<FO=D[l53:?RdCML;F_f!dKS!^(LTWI1gJEbÅÄ5X]h0IOAN'l\\M]bU.I\" E;(\"gR6-?>TLdfZR_G",
+      "W3": "N4h9XgJTÖÅGiMC^F[;T+0?!1G.Gn-I[Q14#6iZ<KO`%1doL_mEÅÖ,a<%6RbcDO1E[AIE>=jglXn2(N):(T+ZQHJ]NZdO\"R\"j&NHb6 &5@*JF_468E?X[@,LR,<",
+      "E4": "N4h9F? +F:QS[VdJ*L5m2,HVÖiI%?\\=mA9lh3-.H57d&*=\\lf&0=ablZ)0f2a5%m!@\"J-I<M8ÄkM>`\\-4$+^ljPCÅN^ ?IUg,<?3Si)eJ*^?ZOoacl@mV",
+      "W4": "N4h9F? +F:QS[VdJ*L5\\YAHh:Ko&<GM_VÄ*Ago+BlEÅ_/`^*oYY5<!dhÅa9<;5d&0_1jdZ8o]FÖJ8%_Xf\"9)j`J\\liGF&8=FhB6VNF?Eo/!IL-k2gOG\\Af",
+      "E5": "N4h9F? +F:QS[VdJ*L5'Y[2VÖi>%?\\lÄS9N43OPMW# :R^SIÄNP%#!\"GÅD%1P!dB\\VA+)G(79gdÅZSWiL6[H+Q,R/0;F-0]Di/\\M$X-_]g@0A[/@"
+    },
+    "literal-emitter": {
+      "E1": "I*N%?'j'\\Äk[79iEQ<JXe 0`o+WRWm_'KN.;Uc>lDi1,8Ä,-W,IP]'PH3PgS.EDNLa>U]]%^O]T-,B'g]IPBQAÄ\"ncOX8f/@E",
+      "W1": "I*N%?'j'\\Äk[79iEQ<JXe 0QCÄVÖWm_VAÄ3[Uc>lDi1,8Ä,-j]>Rb@&\".gWZ-#.OSg)Qb?'&^\\G?Ol%Ue>ÄTPl?dZJ:G2G:ZYi'Rb",
+      "E2": "I*N%?'j'\\Äk[79iEQ<JXe 0;i=,'RNY,h^IÖKK0#+h*QE/2TOnJ*]^Bk#@B5R2U@:TPTMc<K2jhgDn)!`0C$H=]j8-8dX6HJ+f\"!)lQÄJl6-/JQSHG?k",
+      "W2": "I+Z@O>a9(R33B %g!Fa8dK!E%fK@+n2fe?%`L/`!hÖ-(P ÄNjl2!)f')i'MBcÖD_k*Ä&6R)lIn#,&lR,jU=&Jk^4^CLCO RX3Jl#",
+      "E3": "I+Z@$96K(6MhgDdÄ>#\"*+Ö`]mQ0'_XMOen38d\"/LgjT.KYmk'Y0 [_U]9gP%!D3Q8Y0mGE*8Skj<F?G*+ÄlQ%9^iH\\+YRj]*AW:+K&HBHfÄ-_X>EÖÄ1=m<:>i0W$fZd/U5B%&5U",
+      "W3": "I+Z@65KLNmh3Se[W;i0Z^\">LTX=@.29\"%C^SY=#%D&_LKYL3TGÅBMÅd>Q.;ANH'.?RHk>nNlEÅ<1(8 Q]>Z`aJ\\@Ål0ZX@U)']i@]]&OK?0C?^BBAe0)n[7FXP",
+      "E4": "I+Z@$96K24)U)/1Q$>$ 4i;IÖ2NÅZCjVT'Yk:9A$:BW-DSEUk(0MJAJÖMGÄ;U]_0#!7?$23(.85Q>Hk@G_GYNmPkT[61!!L85OCh2<)$M'Zj2_maBI]SK",
+      "W4": "I+Z@$96K24)U)/1Q$>$M eO>:.^&V/`@%IL?;n+2fFX*?Wm;-YYZG:+D$,aCniUfNCkÖi'#X6'W\\8\\\"*4+W_)eR?POH`.REPFb_7g??Wn/a>MV&>SWg2Öe",
+      "E5": "I+Z@$96K24)U)/1Q$>$a;6`>Ö2^<ZCP!a+'+n9AlJJl!*2&eSaKXmmAcG<#L1T+:@+@/m0&JBTl(ZcI8Å!K,S8 8\"fM 'CXQ=]XÅUe-XmJbZ(@]Q"
+    }
+  },
+  "review": {
+    "path": "generated/work_W383/review.json",
+    "bytes": 6306,
+    "sha256": "b5890b6c35b3967d1e903ca53ec29ef86a14c34edee9b010b37ad58f1b7f5bdc"
+  },
+  "wall_seconds": 11.515371541
+}
