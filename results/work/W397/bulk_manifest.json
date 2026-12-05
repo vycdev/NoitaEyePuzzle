@@ -1,0 +1,42 @@
+{
+  "files": {
+    "generated/work_W397/scratch/challenge.json": {
+      "sha256": "124f91ecafdf74709c4eb4fac66d31a1ccd6fd25b8d268781cb392eab8955318",
+      "size": 635320
+    },
+    "generated/work_W397/scratch/judgments.json": {
+      "sha256": "5d195cb5b1e745fada6e43ed818fc56c43511184a28cf0f115dcea933e33715e",
+      "size": 2241
+    },
+    "generated/work_W397/scratch/reveal.json": {
+      "sha256": "8e6ac076229c63e5d1a85f47d7be92e8e38ce181f98b810fc7c6e34488438dbb",
+      "size": 48429
+    },
+    "generated/work_W397/scratch/seal_pending.json": {
+      "sha256": "b1aace535918b324685b71392c9fc5e0233cf97a2717ceead14c656f7d380380",
+      "size": 549
+    },
+    "generated/work_W397/scratch/solved.json": {
+      "sha256": "696fec49e66c39a3d1ce0de521a55fee19f83be114b4f9854ef5902ac9339dd8",
+      "size": 18757
+    },
+    "generated/work_W397/scratch/stress_EN.jsonl": {
+      "sha256": "6924feac52eddf89d52425b93db7983f1a075d98b80ab729055621d28c5a016f",
+      "size": 1024919
+    },
+    "generated/work_W397/scratch/stress_FI.jsonl": {
+      "sha256": "b04951da9a201c9b4859c642bdc208af783e2fe83dcc46286cab1f70e3f3c0e1",
+      "size": 1007495
+    }
+  },
+  "frozen_settings": {
+    "sha256": "a512199ae8b6be80b0c2aba301c8db84ca22f5b97a8cd88079e6d60a45cb4097",
+    "size": 3378
+  },
+  "gate_regeneration": "From scripts/work/W397, import gate. Rebuild books and counts with gate.checked_books(). Call gate.assemble(books, counts, evaluation salt, pinned freeze SHA-256). Run gate.solve_for on the challenge. Review dates, recorded judgments and measured CPU fields describe the original run.",
+  "gate_verification": "python3 -B scripts/work/W397/gate.py verify",
+  "stress_regeneration": [
+    "python3 -B scripts/work/W397/stress.py EN",
+    "python3 -B scripts/work/W397/stress.py FI"
+  ]
+}
