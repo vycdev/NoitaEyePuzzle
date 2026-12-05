@@ -1,0 +1,37 @@
+{
+  "recorded_utc": "2026-12-05T05:49:14Z",
+  "amendments": [
+    {
+      "stage": "primary independent replay",
+      "original": "generated/work_W376/replay_as_frozen.py",
+      "original_sha256": "de3ea14bdcd16ee831a4c2603d5a7bcc3b47172a5bf8239f930773660c3a4b0b",
+      "final": "scripts/work/W376/replay.py",
+      "final_sha256": "1ae5bcd24b857bb884a38ea61f12eb5bcaaa3577203a40bf7787817198308114",
+      "correction": "Check induced matching certificates in local indices"
+    },
+    {
+      "stage": "supplied-component audit",
+      "original": "generated/work_W376/ablate_first_launch.py",
+      "original_sha256": "f3da83ecce005cce1181d04c582d1da80c02d4ef04da577a9931d6f97361b11c",
+      "final": "scripts/work/W376/ablate.py",
+      "final_sha256": "2d9bd268c516b4b3713a22a11fc71976e514331bc598ff8cc88c4b568400edda",
+      "correction": "Check induced matching certificates in local indices after the selection seal"
+    },
+    {
+      "stage": "calibration audit",
+      "original": "generated/work_W376/calibrate_as_frozen.py",
+      "original_sha256": "45f0c89758e2cf6eeac957b739e94ba0abd11f0f7dcc01ab557439b8e3fccb62",
+      "final": "scripts/work/W376/calibrate.py",
+      "final_sha256": "a7a02b9633a4e65dad529ba53def90710db5d2194105664fe406a1028a8a5f44",
+      "correction": "Import defaultdict for contribution bookkeeping"
+    },
+    {
+      "stage": "congruence entry point",
+      "original": "generated/work_W376/congruence_as_frozen.py",
+      "original_sha256": "6c03bd695271b235e6522805579b61699d9d3c04b943057555f0fa423205cb70",
+      "final": "scripts/work/W376/congruence.py",
+      "final_sha256": "e1736e4c5f4a6b64c9114056a7203a0a8ba11625732ec012edbbf3bd945b8fc0",
+      "correction": "Resolve the W376 distinct helper before loading dependencies"
+    }
+  ]
+}

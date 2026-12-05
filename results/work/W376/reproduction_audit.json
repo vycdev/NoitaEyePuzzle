@@ -1,0 +1,118 @@
+{
+  "rebuilds": {
+    "regenerate_transfer": {
+      "suites": [
+        "primary",
+        "ablation",
+        "calibration",
+        "transfer"
+      ],
+      "verified": {
+        "bulk/primary_training.json": "identical",
+        "bulk/primary_holdout.json": "identical",
+        "bulk/primary_answers.json": "identical",
+        "bulk/primary_selection.json": "scientific content identical",
+        "results/primary_generation.json": "scientific content identical",
+        "results/primary_selection_seal.json": "scientific content identical",
+        "results/primary_scores.json": "identical",
+        "results/primary_score_seal.json": "scientific content identical",
+        "results/primary_audit.json": "scientific content identical",
+        "bulk/ablation_selection.json": "scientific content identical",
+        "results/ablation_seal.json": "scientific content identical",
+        "results/ablation_audit.json": "scientific content identical",
+        "bulk/calibration_selection.json": "identical",
+        "results/calibration_selection_seal.json": "scientific content identical",
+        "results/calibration_scores.json": "identical",
+        "results/calibration_score_seal.json": "scientific content identical",
+        "results/calibration_audit.json": "scientific content identical",
+        "bulk/transfer_training.json": "identical",
+        "bulk/transfer_holdout.json": "identical",
+        "bulk/transfer_answers.json": "identical",
+        "bulk/transfer_registration.json": "identical",
+        "bulk/transfer_selection.json": "scientific content identical",
+        "bulk/transfer_registered.json": "identical",
+        "results/transfer_generation.json": "scientific content identical",
+        "results/transfer_registration_input.json": "identical",
+        "results/transfer_selection_seal.json": "scientific content identical",
+        "results/transfer_registration_seal.json": "scientific content identical",
+        "results/transfer_scores.json": "identical",
+        "results/transfer_score_seal.json": "scientific content identical",
+        "results/transfer_audit.json": "scientific content identical"
+      },
+      "stages": [
+        "ablate.audit",
+        "ablate.select",
+        "calibrate.audit",
+        "calibrate.score",
+        "calibrate.select",
+        "predictor.score.primary",
+        "predictor.select.primary",
+        "protocol.generate",
+        "replay.primary",
+        "transfer.audit",
+        "transfer.generate",
+        "transfer.register",
+        "transfer.score",
+        "transfer.select"
+      ],
+      "completed_utc": "2026-12-05T06:09:20Z",
+      "verification_sha256": "b02ca5f7605fc9329aa445f4613a3ed600f38d363c9fdeaebb3ec1ed5ae06fe2"
+    },
+    "regenerate_controls": {
+      "suites": [
+        "distinct",
+        "shape",
+        "congruence"
+      ],
+      "verified": {
+        "bulk/distinct_training.json": "identical",
+        "bulk/distinct_holdout.json": "identical",
+        "bulk/distinct_answers.json": "identical",
+        "bulk/distinct_selection.json": "scientific content identical",
+        "results/distinct_generation.json": "scientific content identical",
+        "results/distinct_selection_seal.json": "scientific content identical",
+        "results/distinct_scores.json": "identical",
+        "results/distinct_score_seal.json": "scientific content identical",
+        "results/distinct_audit.json": "scientific content identical",
+        "bulk/shape_selection.json": "identical",
+        "results/shape_selection_seal.json": "scientific content identical",
+        "results/shape_scores.json": "identical",
+        "results/shape_score_seal.json": "scientific content identical",
+        "results/shape_audit.json": "scientific content identical",
+        "bulk/congruence_training.json": "identical",
+        "bulk/congruence_holdout.json": "identical",
+        "bulk/congruence_answers.json": "identical",
+        "bulk/congruence_selection.json": "scientific content identical",
+        "results/congruence_cutoffs.json": "scientific content identical",
+        "results/congruence_generation.json": "scientific content identical",
+        "results/congruence_selection_seal.json": "scientific content identical",
+        "results/congruence_scores.json": "identical",
+        "results/congruence_score_seal.json": "scientific content identical",
+        "results/congruence_discrepancies.json": "identical",
+        "results/congruence_discrepancy_seal.json": "scientific content identical",
+        "results/congruence_audit.json": "scientific content identical"
+      },
+      "stages": [
+        "congruence.audit",
+        "congruence.calibrate",
+        "congruence.generate",
+        "congruence.separate",
+        "distinct.audit",
+        "distinct.generate",
+        "predictor.score.congruence",
+        "predictor.score.distinct",
+        "predictor.select.congruence",
+        "predictor.select.distinct",
+        "shape.audit",
+        "shape.score",
+        "shape.select"
+      ],
+      "completed_utc": "2026-12-05T06:11:31Z",
+      "verification_sha256": "a1cee13485453f15cd658b91a1e0de192caee50020b9a7551706eb0a759ab2b5"
+    }
+  },
+  "manifest_only_verification_counts": {
+    "identical": 24,
+    "scientific content identical": 32
+  }
+}
