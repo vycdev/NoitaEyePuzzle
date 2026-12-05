@@ -1,0 +1,146 @@
+{
+  "batch_limit_cpu_s": 180,
+  "build": {
+    "bytes": 2861,
+    "path": "results/work/W412/native_build.json",
+    "sha256": "f649c1df9e79724a9e8878e32c5d0ccad7d2e35034496ae9b059c0e3bbb57b30"
+  },
+  "conflicts": 420,
+  "continuation_limit_cpu_s": 540,
+  "gate": "W412 supplied-crib only, 3/4 plants >=1007/1027 and legal replay; 0/8 readable controls",
+  "launch_cpu_s": [
+    355,
+    535,
+    175
+  ],
+  "limit_moves": 32,
+  "namespace": "W412/20261205/early-v1",
+  "proposal_limit_cpu_s": 360,
+  "protocol": {
+    "bytes": 6376,
+    "path": "results/work/W412/protocol.md",
+    "sha256": "b22fcb6e505f72b757626105abc871ec03870b49cbff8601529c6e08ba7c4388"
+  },
+  "pysat": "1.9.dev17",
+  "python": "3.12.15",
+  "scripts": [
+    {
+      "bytes": 7829,
+      "path": "scripts/work/W412/cohort.py",
+      "sha256": "35b0890b37aeadd7849d0ed1ba751140e5a510a6f836b0fe2c08e0adfc7ac565"
+    },
+    {
+      "bytes": 13434,
+      "path": "scripts/work/W412/schedule.py",
+      "sha256": "cd716e481571d03a0896383d1a508bd4529db024d405bf1dcbd4ee6572465656"
+    },
+    {
+      "bytes": 431,
+      "path": "scripts/work/W412/build.py",
+      "sha256": "0b30b5368d4f39a0b3bb66f71c243474063b5a08616f0db6bd1d2e2c5d72b341"
+    }
+  ],
+  "support": [
+    {
+      "bytes": 5576,
+      "path": "scripts/work/W393/ambiguity.py",
+      "sha256": "f59eabb2a1f907417ff0607d9988c20143b15befe9f907e672423c4be35c315f"
+    },
+    {
+      "bytes": 5819,
+      "path": "scripts/work/W393/audit.py",
+      "sha256": "b72015bca660d34cc4159e81b59eecfa75b7e5a3922df380497feb6fa478ae7d"
+    },
+    {
+      "bytes": 3250,
+      "path": "scripts/work/W393/crib_control.py",
+      "sha256": "cb12c60615c987395f15d5dfa097753fd057b28dffeb4a233dc9d83f73351f0e"
+    },
+    {
+      "bytes": 4883,
+      "path": "scripts/work/W393/factored.py",
+      "sha256": "9182c32688c8bfd7f4ff94ce63786e5ba4a39634ee1ca46f957c2afdf89d0db3"
+    },
+    {
+      "bytes": 8541,
+      "path": "scripts/work/W393/followup.py",
+      "sha256": "931f457a6460d1bc8abddf5bbf177222522693b2127cb08891a91919084ede18"
+    },
+    {
+      "bytes": 8588,
+      "path": "scripts/work/W393/native.py",
+      "sha256": "4ad78ecc8e71a11a379dd444fad89a92efff30b95450cc5d8a1683e97de5193e"
+    },
+    {
+      "bytes": 7470,
+      "path": "scripts/work/W393/packets.py",
+      "sha256": "f45f9075c65b357ad09677deb734be927d446e8a3f2b2d9031aa7e79780e90cf"
+    },
+    {
+      "bytes": 15260,
+      "path": "scripts/work/W393/run.py",
+      "sha256": "c57962cab26fc646edb46c57d455751a52faede3aeb9cf5ac1d459e4db82a35a"
+    },
+    {
+      "bytes": 12322,
+      "path": "scripts/mp2130_engine.py",
+      "sha256": "572e0b75fd113377a4362e28ff0277650ea56ed7a6d0188779c672b783a5375d"
+    },
+    {
+      "bytes": 7017,
+      "path": "scripts/mp2130_formula.py",
+      "sha256": "3ec3caacb42e6664b67d24354eb0b340331987cc61adb334d9c45bba51c14e90"
+    },
+    {
+      "bytes": 7506,
+      "path": "scripts/cc2123_chain.py",
+      "sha256": "6848d1f2f7d2c6e990cc1e013e1cad9347863e5fb08931caa5321f44c573eb76"
+    },
+    {
+      "bytes": 14808,
+      "path": "scripts/cc2123_baseline.py",
+      "sha256": "4d20ffa383eb6d3f2dc00309f9cca6af185700a0e28ea21ecc45e2040f42b2c3"
+    },
+    {
+      "bytes": 4192,
+      "path": "scripts/cc2123_common.py",
+      "sha256": "498ab852f08ab28ad1b465e98670a31e0b8265d00e005e3b3fe08dd1bf768b88"
+    },
+    {
+      "bytes": 11840,
+      "path": "scripts/cc2123_opening.py",
+      "sha256": "5b7c1ea9a81d22fa541ef73ba17ce64b48439c34123a6ca3b83e2e5f9bd333e6"
+    },
+    {
+      "bytes": 24992,
+      "path": "scripts/cd2089_run.py",
+      "sha256": "1b410b9a59cc9a942e7d2d76e9ce4cf38aad868fc8dad934d52d320c565f5daf"
+    },
+    {
+      "bytes": 8709,
+      "path": "scripts/pl1988_model.py",
+      "sha256": "c13174e024906089b23a7ddb2bc9446bf5508e20ebcbf7d60d2c5f27edad6abf"
+    },
+    {
+      "bytes": 10398,
+      "path": "scripts/dr2012_model.py",
+      "sha256": "4f4b71806efdaab3edcdb65ce1d7dd04deb7a78f92d994b70a0da024e6e4aa60"
+    },
+    {
+      "bytes": 6284,
+      "path": "scripts/ft1578_runtime.py",
+      "sha256": "c02b12285ee337c20a07a20f7af103939054ab2938fae7484aa6c416fce027ac"
+    },
+    {
+      "bytes": 7168,
+      "path": "scripts/br2061_grade.py",
+      "sha256": "678189445d36f704fe8d626d88f78d651ef38f892e20b2d92617e4b043b50013"
+    },
+    {
+      "bytes": 5208,
+      "path": "scripts/jl1966_cases.py",
+      "sha256": "4a8e5731048c4754a860dd71cfc33a49820783687570e20a9113b90d375dd0c8"
+    }
+  ],
+  "utc": "2026-12-05T10:22:49Z"
+}

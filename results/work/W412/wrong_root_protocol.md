@@ -1,0 +1,2 @@
+Additional independent wrong-root replay fixed at 2026-12-05T11:00:35Z after primary grading but before checking the outstanding contradiction. Reconstruct the separator-board anchors and reader offsets from the wrong-root wire and crib. In addition to equal-glyph offset cycles and coincident reader sites, search for two different glyphs forced to occupy one slot on one board. A conflict with replayable coordinates certifies all widths for that opening. Missing a conflict leaves the independent certificate unresolved.
+
