@@ -1,0 +1,817 @@
+{
+  "selector_source": {
+    "W170": "comparison = (row['ordinary_letters'], -j, -i)\nif assignment not in selected or comparison > selected[assignment][0]:\n                selected[assignment] = (comparison, {'replicate': i, 'setting': j, **row})",
+    "W222": "if mask not in best or counts['ordinary'] > best[mask][0]:\n                best[mask] = (counts['ordinary'], replicate, index, packet)",
+    "W279": "selected = max(range(NULL_COUNT), key=control_counts.__getitem__)",
+    "W279-row": "1"
+  },
+  "W170": {
+    "counts": {
+      "strict_draw_changes": 24
+    },
+    "examples": [
+      {
+        "group": 0,
+        "before": [
+          445,
+          1,
+          1
+        ],
+        "after": [
+          446,
+          2,
+          1
+        ],
+        "positive_witness": {
+          "raw_index": 6,
+          "raw_rank_move": [
+            34,
+            1
+          ],
+          "output_indices": [
+            5
+          ],
+          "output_before": " ",
+          "output_after": "F",
+          "delta": 1
+        },
+        "stub_winner": [
+          136,
+          1,
+          5
+        ]
+      },
+      {
+        "group": 1,
+        "before": [
+          430,
+          1,
+          7
+        ],
+        "after": [
+          431,
+          2,
+          7
+        ],
+        "positive_witness": {
+          "raw_index": 6,
+          "raw_rank_move": [
+            34,
+            1
+          ],
+          "output_indices": [
+            5
+          ],
+          "output_before": " ",
+          "output_after": "C",
+          "delta": 1
+        },
+        "stub_winner": [
+          136,
+          1,
+          7
+        ]
+      }
+    ]
+  },
+  "W222": {
+    "counts": {
+      "strict_draw_changes": 36
+    },
+    "examples": [
+      {
+        "group": "original",
+        "before": [
+          524,
+          1,
+          1
+        ],
+        "after": [
+          525,
+          2,
+          1
+        ],
+        "positive_witness": {
+          "raw_index": 18,
+          "raw_rank_move": [
+            0,
+            15
+          ],
+          "output_indices": [
+            17
+          ],
+          "output_before": "b",
+          "output_after": "A",
+          "delta": 1
+        },
+        "stub_winner": [
+          636,
+          1,
+          1
+        ]
+      },
+      {
+        "group": "zero",
+        "before": [
+          485,
+          1,
+          5
+        ],
+        "after": [
+          486,
+          2,
+          5
+        ],
+        "positive_witness": {
+          "raw_index": 10,
+          "raw_rank_move": [
+            2,
+            3
+          ],
+          "output_indices": [
+            9
+          ],
+          "output_before": "o",
+          "output_after": "A",
+          "delta": 1
+        },
+        "stub_winner": [
+          636,
+          1,
+          5
+        ]
+      },
+      {
+        "group": "complement",
+        "before": [
+          478,
+          1,
+          10
+        ],
+        "after": [
+          479,
+          2,
+          10
+        ],
+        "positive_witness": {
+          "raw_index": 8,
+          "raw_rank_move": [
+            36,
+            1
+          ],
+          "output_indices": [
+            6
+          ],
+          "output_before": "!",
+          "output_after": "B",
+          "delta": 1
+        },
+        "stub_winner": [
+          636,
+          1,
+          9
+        ]
+      }
+    ]
+  },
+  "W279": {
+    "counts": {
+      "strict_draw_changes": 216
+    },
+    "examples": [
+      {
+        "group": 1,
+        "before": [
+          511,
+          1,
+          1
+        ],
+        "after": [
+          512,
+          2,
+          1
+        ],
+        "positive_witness": {
+          "raw_index": 28,
+          "raw_rank_move": [
+            0,
+            28
+          ],
+          "output_indices": [
+            26,
+            27
+          ],
+          "output_before": "Ö:",
+          "output_after": " A",
+          "delta": 1
+        },
+        "stub_winner": [
+          634,
+          1,
+          1
+        ]
+      },
+      {
+        "group": 2,
+        "before": [
+          291,
+          1,
+          2
+        ],
+        "after": [
+          292,
+          2,
+          2
+        ],
+        "positive_witness": {
+          "raw_index": 4,
+          "raw_rank_move": [
+            42,
+            55
+          ],
+          "output_indices": [
+            2,
+            3
+          ],
+          "output_before": "Dc",
+          "output_after": "EA",
+          "delta": 1
+        },
+        "stub_winner": [
+          634,
+          1,
+          2
+        ]
+      },
+      {
+        "group": 3,
+        "before": [
+          512,
+          1,
+          3
+        ],
+        "after": [
+          513,
+          2,
+          3
+        ],
+        "positive_witness": {
+          "raw_index": 28,
+          "raw_rank_move": [
+            0,
+            28
+          ],
+          "output_indices": [
+            27
+          ],
+          "output_before": ":",
+          "output_after": "A",
+          "delta": 1
+        },
+        "stub_winner": [
+          634,
+          1,
+          3
+        ]
+      },
+      {
+        "group": 4,
+        "before": [
+          153,
+          1,
+          4
+        ],
+        "after": [
+          154,
+          2,
+          4
+        ],
+        "positive_witness": {
+          "raw_index": 2,
+          "raw_rank_move": [
+            57,
+            1
+          ],
+          "output_indices": [
+            1
+          ],
+          "output_before": ";",
+          "output_after": "A",
+          "delta": 1
+        },
+        "stub_winner": [
+          634,
+          1,
+          4
+        ]
+      },
+      {
+        "group": 5,
+        "before": [
+          114,
+          1,
+          5
+        ],
+        "after": [
+          115,
+          2,
+          5
+        ],
+        "positive_witness": {
+          "raw_index": 2,
+          "raw_rank_move": [
+            57,
+            82
+          ],
+          "output_indices": [
+            1
+          ],
+          "output_before": "=",
+          "output_after": "A",
+          "delta": 1
+        },
+        "stub_winner": [
+          634,
+          1,
+          5
+        ]
+      },
+      {
+        "group": 6,
+        "before": [
+          144,
+          1,
+          6
+        ],
+        "after": [
+          145,
+          2,
+          6
+        ],
+        "positive_witness": {
+          "raw_index": 2,
+          "raw_rank_move": [
+            57,
+            1
+          ],
+          "output_indices": [
+            1
+          ],
+          "output_before": ";",
+          "output_after": "A",
+          "delta": 1
+        },
+        "stub_winner": [
+          634,
+          1,
+          6
+        ]
+      },
+      {
+        "group": 7,
+        "before": [
+          311,
+          1,
+          7
+        ],
+        "after": [
+          312,
+          2,
+          7
+        ],
+        "positive_witness": {
+          "raw_index": 2,
+          "raw_rank_move": [
+            57,
+            3
+          ],
+          "output_indices": [
+            1
+          ],
+          "output_before": ":",
+          "output_after": "B",
+          "delta": 1
+        },
+        "stub_winner": [
+          634,
+          1,
+          7
+        ]
+      },
+      {
+        "group": 8,
+        "before": [
+          231,
+          1,
+          8
+        ],
+        "after": [
+          232,
+          2,
+          8
+        ],
+        "positive_witness": {
+          "raw_index": 2,
+          "raw_rank_move": [
+            57,
+            82
+          ],
+          "output_indices": [
+            0,
+            1
+          ],
+          "output_before": "/=",
+          "output_after": "0A",
+          "delta": 1
+        },
+        "stub_winner": [
+          634,
+          1,
+          8
+        ]
+      },
+      {
+        "group": 9,
+        "before": [
+          311,
+          1,
+          9
+        ],
+        "after": [
+          312,
+          2,
+          9
+        ],
+        "positive_witness": {
+          "raw_index": 2,
+          "raw_rank_move": [
+            57,
+            1
+          ],
+          "output_indices": [
+            1
+          ],
+          "output_before": ";",
+          "output_after": "A",
+          "delta": 1
+        },
+        "stub_winner": [
+          634,
+          1,
+          9
+        ]
+      },
+      {
+        "group": 10,
+        "before": [
+          317,
+          1,
+          10
+        ],
+        "after": [
+          318,
+          2,
+          10
+        ],
+        "positive_witness": {
+          "raw_index": 2,
+          "raw_rank_move": [
+            57,
+            1
+          ],
+          "output_indices": [
+            1
+          ],
+          "output_before": ";",
+          "output_after": "A",
+          "delta": 1
+        },
+        "stub_winner": [
+          634,
+          1,
+          10
+        ]
+      },
+      {
+        "group": 11,
+        "before": [
+          231,
+          1,
+          11
+        ],
+        "after": [
+          232,
+          2,
+          11
+        ],
+        "positive_witness": {
+          "raw_index": 2,
+          "raw_rank_move": [
+            57,
+            82
+          ],
+          "output_indices": [
+            1,
+            2
+          ],
+          "output_before": "=C",
+          "output_after": "AD",
+          "delta": 1
+        },
+        "stub_winner": [
+          634,
+          1,
+          11
+        ]
+      },
+      {
+        "group": 12,
+        "before": [
+          316,
+          1,
+          12
+        ],
+        "after": [
+          317,
+          2,
+          12
+        ],
+        "positive_witness": {
+          "raw_index": 2,
+          "raw_rank_move": [
+            57,
+            1
+          ],
+          "output_indices": [
+            1
+          ],
+          "output_before": ";",
+          "output_after": "A",
+          "delta": 1
+        },
+        "stub_winner": [
+          634,
+          1,
+          12
+        ]
+      },
+      {
+        "group": 13,
+        "before": [
+          386,
+          1,
+          13
+        ],
+        "after": [
+          387,
+          2,
+          13
+        ],
+        "positive_witness": {
+          "raw_index": 2,
+          "raw_rank_move": [
+            57,
+            0
+          ],
+          "output_indices": [
+            1
+          ],
+          "output_before": "<",
+          "output_after": "A",
+          "delta": 1
+        },
+        "stub_winner": [
+          634,
+          1,
+          13
+        ]
+      },
+      {
+        "group": 14,
+        "before": [
+          275,
+          1,
+          14
+        ],
+        "after": [
+          276,
+          2,
+          14
+        ],
+        "positive_witness": {
+          "raw_index": 2,
+          "raw_rank_move": [
+            57,
+            0
+          ],
+          "output_indices": [
+            1
+          ],
+          "output_before": "<",
+          "output_after": "A",
+          "delta": 1
+        },
+        "stub_winner": [
+          634,
+          1,
+          14
+        ]
+      },
+      {
+        "group": 15,
+        "before": [
+          386,
+          1,
+          15
+        ],
+        "after": [
+          387,
+          2,
+          15
+        ],
+        "positive_witness": {
+          "raw_index": 2,
+          "raw_rank_move": [
+            57,
+            0
+          ],
+          "output_indices": [
+            1
+          ],
+          "output_before": "<",
+          "output_after": "A",
+          "delta": 1
+        },
+        "stub_winner": [
+          634,
+          1,
+          15
+        ]
+      },
+      {
+        "group": 16,
+        "before": [
+          217,
+          1,
+          16
+        ],
+        "after": [
+          218,
+          2,
+          16
+        ],
+        "positive_witness": {
+          "raw_index": 2,
+          "raw_rank_move": [
+            57,
+            1
+          ],
+          "output_indices": [
+            1
+          ],
+          "output_before": ";",
+          "output_after": "A",
+          "delta": 1
+        },
+        "stub_winner": [
+          634,
+          1,
+          16
+        ]
+      },
+      {
+        "group": 17,
+        "before": [
+          191,
+          1,
+          17
+        ],
+        "after": [
+          192,
+          2,
+          17
+        ],
+        "positive_witness": {
+          "raw_index": 2,
+          "raw_rank_move": [
+            57,
+            82
+          ],
+          "output_indices": [
+            1,
+            2
+          ],
+          "output_before": "=C",
+          "output_after": "AD",
+          "delta": 1
+        },
+        "stub_winner": [
+          634,
+          1,
+          17
+        ]
+      },
+      {
+        "group": 18,
+        "before": [
+          211,
+          1,
+          18
+        ],
+        "after": [
+          212,
+          2,
+          18
+        ],
+        "positive_witness": {
+          "raw_index": 2,
+          "raw_rank_move": [
+            57,
+            1
+          ],
+          "output_indices": [
+            1
+          ],
+          "output_before": ";",
+          "output_after": "A",
+          "delta": 1
+        },
+        "stub_winner": [
+          634,
+          1,
+          18
+        ]
+      }
+    ]
+  },
+  "W222_text_deduplication": {
+    "raw_index": 18,
+    "raw_rank_move": [
+      0,
+      15
+    ],
+    "output_indices": [
+      17
+    ],
+    "output_before": "b",
+    "output_after": "A",
+    "delta": 1
+  },
+  "W279-row": [
+    {
+      "setting": [
+        2,
+        "big",
+        "subtract"
+      ],
+      "aligned_null_panels": 936,
+      "changed_text_with_exact_tied_score": 936
+    },
+    {
+      "setting": [
+        2,
+        "little",
+        "subtract"
+      ],
+      "aligned_null_panels": 936,
+      "changed_text_with_exact_tied_score": 936
+    },
+    {
+      "setting": [
+        3,
+        "big",
+        "subtract"
+      ],
+      "aligned_null_panels": 936,
+      "changed_text_with_exact_tied_score": 936
+    },
+    {
+      "setting": [
+        3,
+        "little",
+        "subtract"
+      ],
+      "aligned_null_panels": 936,
+      "changed_text_with_exact_tied_score": 936
+    },
+    {
+      "setting": [
+        4,
+        "big",
+        "subtract"
+      ],
+      "aligned_null_panels": 936,
+      "changed_text_with_exact_tied_score": 936
+    },
+    {
+      "setting": [
+        4,
+        "little",
+        "subtract"
+      ],
+      "aligned_null_panels": 936,
+      "changed_text_with_exact_tied_score": 936
+    }
+  ],
+  "seconds": 87.515193
+}

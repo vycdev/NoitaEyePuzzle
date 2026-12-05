@@ -1,0 +1,86 @@
+{
+  "reader_admission": {
+    "valid_packet": {
+      "W004": "admitted",
+      "W170": "admitted",
+      "W222": "admitted",
+      "W279": "admitted"
+    },
+    "legal_raw_frame_change": {
+      "W004": "admitted",
+      "W170": "admitted",
+      "W222": "admitted",
+      "W279": "admitted"
+    },
+    "wrong_fixed_body_marker": {
+      "W004": "AssertionError",
+      "W170": "AssertionError",
+      "W222": "AssertionError",
+      "W279": "AssertionError"
+    },
+    "adjacent_body_double": {
+      "W004": "AssertionError",
+      "W170": "AssertionError",
+      "W222": "AssertionError",
+      "W279": "AssertionError"
+    },
+    "raw_frame_equals_body_marker": {
+      "W004": "AssertionError",
+      "W170": "admitted",
+      "W222": "admitted",
+      "W279": "admitted"
+    },
+    "numeric_vs_digits_disagree": {
+      "W004": "AssertionError",
+      "W170": "AssertionError",
+      "W222": "AssertionError",
+      "W279": "AssertionError"
+    },
+    "physical_pupil_disagrees": {
+      "W004": "admitted",
+      "W170": "AssertionError",
+      "W222": "AssertionError",
+      "W279": "AssertionError"
+    },
+    "csv_shorter_than_physical": {
+      "W004": "admitted",
+      "W170": "AssertionError",
+      "W222": "AssertionError",
+      "W279": "AssertionError"
+    }
+  },
+  "decoder_admission": {
+    "W004": {
+      "missing_rank": "ValueError",
+      "84_label_chart": "AssertionError",
+      "82_label_chart": "AssertionError",
+      "false_replay_or_reference": "AssertionError"
+    },
+    "W170": {
+      "missing_rank": "KeyError",
+      "84_label_chart": "AssertionError",
+      "82_label_chart": "AssertionError",
+      "false_replay_or_reference": "AssertionError"
+    },
+    "W222": {
+      "missing_rank": "KeyError",
+      "84_label_chart": "AssertionError",
+      "82_label_chart": "AssertionError",
+      "false_replay_or_reference": "AssertionError"
+    },
+    "W279": {
+      "missing_rank": "ValueError",
+      "84_label_chart": "AssertionError",
+      "82_label_chart": "AssertionError",
+      "false_replay_or_reference": "AssertionError"
+    },
+    "W279-row": {
+      "missing_rank": "ValueError",
+      "84_label_chart": "AssertionError",
+      "82_label_chart": "AssertionError",
+      "false_replay_or_reference": "AssertionError",
+      "incorrect_physical_spans": "AssertionError"
+    }
+  },
+  "runtime_seconds": 3.8588593749999998
+}
