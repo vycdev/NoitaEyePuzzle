@@ -1,0 +1,9397 @@
+{
+  "seal": {
+    "views_sha256": "04241c8f90f1d3c709e5e77195a1c3236d3911e4de624be0d10e718873fcabf5",
+    "scores_sha256": "55949708543e421dfcbf2adb66aed52b649e9149c9aa950c7fa6e487397277f1",
+    "scorer_sha256": "e793e063f6050624449511ff326a8052b66d324de678c64f9448b4827cae07df",
+    "tickets": 192
+  },
+  "answers_sha256": "4117ac0a4a10d60b1532641cbc6a940b7b1472f935c54d582ac1e680d33009ae",
+  "protocol_sha256": "977f68cc1fb6c47f6804c7d5f78f79ed872b580be21b357add3dc12454bbb75c",
+  "audited_tickets": 192,
+  "audited_bodies": 1728,
+  "audited_directional_scores": 1152,
+  "tiny_tail_comparisons": 4490,
+  "source_counts": {
+    "EN-25": {
+      "eligible": 926,
+      "replaced": 257,
+      "raw_letters": 16391,
+      "tokens": 16134,
+      "words": 3698,
+      "nominal": 16432,
+      "prefix_replaced": 83,
+      "suffix_replaced": 174,
+      "shuffled_changed_words": 3126,
+      "interior_changed_cut_bodies": 134
+    },
+    "EN-50": {
+      "eligible": 940,
+      "replaced": 503,
+      "raw_letters": 16626,
+      "tokens": 16123,
+      "words": 3751,
+      "nominal": 16432,
+      "prefix_replaced": 173,
+      "suffix_replaced": 330,
+      "shuffled_changed_words": 3173,
+      "interior_changed_cut_bodies": 142
+    },
+    "FI-25": {
+      "eligible": 1693,
+      "replaced": 445,
+      "raw_letters": 16411,
+      "tokens": 15966,
+      "words": 2513,
+      "nominal": 16432,
+      "prefix_replaced": 186,
+      "suffix_replaced": 259,
+      "shuffled_changed_words": 2409,
+      "interior_changed_cut_bodies": 142
+    },
+    "FI-50": {
+      "eligible": 1731,
+      "replaced": 901,
+      "raw_letters": 16866,
+      "tokens": 15965,
+      "words": 2583,
+      "nominal": 16432,
+      "prefix_replaced": 378,
+      "suffix_replaced": 523,
+      "shuffled_changed_words": 2473,
+      "interior_changed_cut_bodies": 144
+    }
+  },
+  "sources": {
+    "EN": {
+      "sha256": "e98322160b0161120f0d0ceda251ca7f12a38915d33db6d9517734f4489d6017",
+      "inventory": [
+        [
+          [
+            "TH",
+            785
+          ],
+          [
+            "WA",
+            584
+          ],
+          [
+            "ST",
+            546
+          ],
+          [
+            "MA",
+            474
+          ],
+          [
+            "CO",
+            430
+          ],
+          [
+            "BR",
+            384
+          ],
+          [
+            "MO",
+            376
+          ],
+          [
+            "BE",
+            371
+          ]
+        ],
+        [
+          [
+            "ER",
+            1666
+          ],
+          [
+            "ED",
+            1303
+          ],
+          [
+            "NG",
+            1200
+          ],
+          [
+            "ES",
+            999
+          ],
+          [
+            "EN",
+            969
+          ],
+          [
+            "RS",
+            584
+          ],
+          [
+            "DS",
+            500
+          ],
+          [
+            "ST",
+            428
+          ]
+        ]
+      ]
+    },
+    "FI": {
+      "sha256": "23e57fdc123b738f49e31a68ceef2b74b77a83baa0359ffd820f682905283631",
+      "inventory": [
+        [
+          [
+            "KA",
+            925
+          ],
+          [
+            "TU",
+            675
+          ],
+          [
+            "VA",
+            646
+          ],
+          [
+            "SA",
+            614
+          ],
+          [
+            "KU",
+            554
+          ],
+          [
+            "LA",
+            546
+          ],
+          [
+            "SI",
+            534
+          ],
+          [
+            "KO",
+            481
+          ]
+        ],
+        [
+          [
+            "EN",
+            2073
+          ],
+          [
+            "AN",
+            1272
+          ],
+          [
+            "TA",
+            1175
+          ],
+          [
+            "SI",
+            1122
+          ],
+          [
+            "TÄ",
+            720
+          ],
+          [
+            "LE",
+            619
+          ],
+          [
+            "SA",
+            584
+          ],
+          [
+            "IN",
+            577
+          ]
+        ]
+      ]
+    }
+  },
+  "summary": [
+    {
+      "edition": "EN",
+      "dose": 25,
+      "arm": "edge",
+      "edges": [
+        3,
+        7,
+        2
+      ],
+      "no_cut": [
+        0,
+        0,
+        0
+      ],
+      "frequency": [
+        0,
+        3,
+        0
+      ],
+      "truth_supported_joint": 2,
+      "train_role_census": [
+        [
+          42,
+          56,
+          42
+        ],
+        [
+          70,
+          77,
+          70
+        ]
+      ],
+      "frequency_fractional_hits_size": [
+        112.0,
+        256
+      ],
+      "median_heldout_tail": [
+        0.225,
+        0.02222222222222222
+      ]
+    },
+    {
+      "edition": "EN",
+      "dose": 25,
+      "arm": "interior",
+      "edges": [
+        1,
+        0,
+        0
+      ],
+      "no_cut": [
+        0,
+        0,
+        0
+      ],
+      "frequency": [
+        0,
+        0,
+        0
+      ],
+      "truth_supported_joint": 0,
+      "train_role_census": [
+        [
+          0,
+          16,
+          42
+        ],
+        [
+          0,
+          7,
+          70
+        ]
+      ],
+      "frequency_fractional_hits_size": [
+        112.0,
+        256
+      ],
+      "median_heldout_tail": [
+        1.0,
+        1.0
+      ],
+      "plant_only_null_only_both_neither": [
+        2,
+        0,
+        0,
+        14
+      ]
+    },
+    {
+      "edition": "EN",
+      "dose": 25,
+      "arm": "shuffled",
+      "edges": [
+        0,
+        0,
+        0
+      ],
+      "no_cut": [
+        0,
+        0,
+        0
+      ],
+      "frequency": [
+        0,
+        0,
+        0
+      ],
+      "truth_supported_joint": 0,
+      "train_role_census": [
+        [
+          9,
+          18,
+          42
+        ],
+        [
+          5,
+          17,
+          70
+        ]
+      ],
+      "frequency_fractional_hits_size": [
+        112.0,
+        256
+      ],
+      "median_heldout_tail": [
+        1.0,
+        1.0
+      ],
+      "plant_only_null_only_both_neither": [
+        2,
+        0,
+        0,
+        14
+      ]
+    },
+    {
+      "edition": "EN",
+      "dose": 50,
+      "arm": "edge",
+      "edges": [
+        8,
+        15,
+        8
+      ],
+      "no_cut": [
+        0,
+        0,
+        0
+      ],
+      "frequency": [
+        2,
+        6,
+        0
+      ],
+      "truth_supported_joint": 8,
+      "train_role_census": [
+        [
+          75,
+          89,
+          75
+        ],
+        [
+          96,
+          103,
+          96
+        ]
+      ],
+      "frequency_fractional_hits_size": [
+        171.0,
+        256
+      ],
+      "median_heldout_tail": [
+        0.035416666666666666,
+        7.602013901743615e-05
+      ]
+    },
+    {
+      "edition": "EN",
+      "dose": 50,
+      "arm": "interior",
+      "edges": [
+        1,
+        0,
+        0
+      ],
+      "no_cut": [
+        0,
+        0,
+        0
+      ],
+      "frequency": [
+        0,
+        0,
+        0
+      ],
+      "truth_supported_joint": 0,
+      "train_role_census": [
+        [
+          0,
+          14,
+          75
+        ],
+        [
+          0,
+          7,
+          96
+        ]
+      ],
+      "frequency_fractional_hits_size": [
+        171.0,
+        256
+      ],
+      "median_heldout_tail": [
+        1.0,
+        1.0
+      ],
+      "plant_only_null_only_both_neither": [
+        8,
+        0,
+        0,
+        8
+      ]
+    },
+    {
+      "edition": "EN",
+      "dose": 50,
+      "arm": "shuffled",
+      "edges": [
+        0,
+        0,
+        0
+      ],
+      "no_cut": [
+        0,
+        0,
+        0
+      ],
+      "frequency": [
+        0,
+        1,
+        0
+      ],
+      "truth_supported_joint": 0,
+      "train_role_census": [
+        [
+          8,
+          26,
+          75
+        ],
+        [
+          9,
+          25,
+          96
+        ]
+      ],
+      "frequency_fractional_hits_size": [
+        171.0,
+        256
+      ],
+      "median_heldout_tail": [
+        1.0,
+        1.0
+      ],
+      "plant_only_null_only_both_neither": [
+        8,
+        0,
+        0,
+        8
+      ]
+    },
+    {
+      "edition": "FI",
+      "dose": 25,
+      "arm": "edge",
+      "edges": [
+        9,
+        14,
+        8
+      ],
+      "no_cut": [
+        0,
+        0,
+        0
+      ],
+      "frequency": [
+        0,
+        3,
+        0
+      ],
+      "truth_supported_joint": 8,
+      "train_role_census": [
+        [
+          79,
+          79,
+          79
+        ],
+        [
+          90,
+          91,
+          90
+        ]
+      ],
+      "frequency_fractional_hits_size": [
+        169.0,
+        256
+      ],
+      "median_heldout_tail": [
+        0.02361111111111111,
+        0.0009207589285714286
+      ]
+    },
+    {
+      "edition": "FI",
+      "dose": 25,
+      "arm": "interior",
+      "edges": [
+        0,
+        0,
+        0
+      ],
+      "no_cut": [
+        0,
+        0,
+        0
+      ],
+      "frequency": [
+        0,
+        0,
+        0
+      ],
+      "truth_supported_joint": 0,
+      "train_role_census": [
+        [
+          0,
+          0,
+          79
+        ],
+        [
+          0,
+          1,
+          90
+        ]
+      ],
+      "frequency_fractional_hits_size": [
+        169.0,
+        256
+      ],
+      "median_heldout_tail": [
+        1.0,
+        1.0
+      ],
+      "plant_only_null_only_both_neither": [
+        8,
+        0,
+        0,
+        8
+      ]
+    },
+    {
+      "edition": "FI",
+      "dose": 25,
+      "arm": "shuffled",
+      "edges": [
+        0,
+        0,
+        0
+      ],
+      "no_cut": [
+        0,
+        0,
+        0
+      ],
+      "frequency": [
+        0,
+        0,
+        0
+      ],
+      "truth_supported_joint": 0,
+      "train_role_census": [
+        [
+          10,
+          16,
+          79
+        ],
+        [
+          3,
+          10,
+          90
+        ]
+      ],
+      "frequency_fractional_hits_size": [
+        169.0,
+        256
+      ],
+      "median_heldout_tail": [
+        1.0,
+        1.0
+      ],
+      "plant_only_null_only_both_neither": [
+        8,
+        0,
+        0,
+        8
+      ]
+    },
+    {
+      "edition": "FI",
+      "dose": 50,
+      "arm": "edge",
+      "edges": [
+        16,
+        16,
+        16
+      ],
+      "no_cut": [
+        0,
+        0,
+        0
+      ],
+      "frequency": [
+        1,
+        0,
+        0
+      ],
+      "truth_supported_joint": 16,
+      "train_role_census": [
+        [
+          104,
+          104,
+          104
+        ],
+        [
+          111,
+          112,
+          111
+        ]
+      ],
+      "frequency_fractional_hits_size": [
+        210.66666666666666,
+        256
+      ],
+      "median_heldout_tail": [
+        1.273148148148148e-06,
+        5.316118959058774e-09
+      ]
+    },
+    {
+      "edition": "FI",
+      "dose": 50,
+      "arm": "interior",
+      "edges": [
+        0,
+        0,
+        0
+      ],
+      "no_cut": [
+        0,
+        0,
+        0
+      ],
+      "frequency": [
+        0,
+        0,
+        0
+      ],
+      "truth_supported_joint": 0,
+      "train_role_census": [
+        [
+          0,
+          0,
+          104
+        ],
+        [
+          0,
+          1,
+          111
+        ]
+      ],
+      "frequency_fractional_hits_size": [
+        210.5,
+        256
+      ],
+      "median_heldout_tail": [
+        1.0,
+        1.0
+      ],
+      "plant_only_null_only_both_neither": [
+        16,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "edition": "FI",
+      "dose": 50,
+      "arm": "shuffled",
+      "edges": [
+        0,
+        0,
+        0
+      ],
+      "no_cut": [
+        0,
+        0,
+        0
+      ],
+      "frequency": [
+        0,
+        0,
+        0
+      ],
+      "truth_supported_joint": 0,
+      "train_role_census": [
+        [
+          7,
+          14,
+          104
+        ],
+        [
+          7,
+          18,
+          111
+        ]
+      ],
+      "frequency_fractional_hits_size": [
+        210.66666666666669,
+        256
+      ],
+      "median_heldout_tail": [
+        1.0,
+        1.0
+      ],
+      "plant_only_null_only_both_neither": [
+        16,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "tickets": [
+    {
+      "ticket": "t000",
+      "edition": "FI",
+      "packet": 14,
+      "dose": 25,
+      "arm": "interior",
+      "mode": {
+        "edges": [
+          false,
+          false
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 0,
+          "ranked": 0,
+          "available": 4,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        },
+        {
+          "learned": 0,
+          "ranked": 0,
+          "available": 5,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        }
+      ],
+      "frequency_inventory": [
+        9.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t001",
+      "edition": "EN",
+      "packet": 0,
+      "dose": 50,
+      "arm": "shuffled",
+      "mode": {
+        "edges": [
+          false,
+          false
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 0,
+          "ranked": 2,
+          "available": 5,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 3,
+          "tail": 1.0
+        },
+        {
+          "learned": 0,
+          "ranked": 2,
+          "available": 6,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 1,
+          "tail": 1.0
+        }
+      ],
+      "frequency_inventory": [
+        11.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t002",
+      "edition": "FI",
+      "packet": 4,
+      "dose": 50,
+      "arm": "shuffled",
+      "mode": {
+        "edges": [
+          false,
+          false
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 0,
+          "ranked": 1,
+          "available": 8,
+          "true_holdout_hits": 0,
+          "hits": 1,
+          "total": 2,
+          "tail": 0.4444444444444444
+        },
+        {
+          "learned": 0,
+          "ranked": 3,
+          "available": 6,
+          "true_holdout_hits": 0,
+          "hits": 2,
+          "total": 7,
+          "tail": 0.2686090534979424
+        }
+      ],
+      "frequency_inventory": [
+        13.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t003",
+      "edition": "FI",
+      "packet": 14,
+      "dose": 25,
+      "arm": "edge",
+      "mode": {
+        "edges": [
+          true,
+          true
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 4,
+          "ranked": 4,
+          "available": 4,
+          "true_holdout_hits": 3,
+          "hits": 3,
+          "total": 3,
+          "tail": 0.010416666666666666
+        },
+        {
+          "learned": 5,
+          "ranked": 5,
+          "available": 5,
+          "true_holdout_hits": 3,
+          "hits": 3,
+          "total": 3,
+          "tail": 0.0011904761904761906
+        }
+      ],
+      "frequency_inventory": [
+        9.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t004",
+      "edition": "EN",
+      "packet": 3,
+      "dose": 50,
+      "arm": "interior",
+      "mode": {
+        "edges": [
+          false,
+          false
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 0,
+          "ranked": 1,
+          "available": 3,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        },
+        {
+          "learned": 0,
+          "ranked": 1,
+          "available": 6,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        }
+      ],
+      "frequency_inventory": [
+        9.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t005",
+      "edition": "EN",
+      "packet": 4,
+      "dose": 50,
+      "arm": "interior",
+      "mode": {
+        "edges": [
+          true,
+          false
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 0,
+          "ranked": 2,
+          "available": 5,
+          "true_holdout_hits": 0,
+          "hits": 8,
+          "total": 9,
+          "tail": 1.54320987654321e-05
+        },
+        {
+          "learned": 0,
+          "ranked": 0,
+          "available": 5,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        }
+      ],
+      "frequency_inventory": [
+        10.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t006",
+      "edition": "EN",
+      "packet": 12,
+      "dose": 50,
+      "arm": "edge",
+      "mode": {
+        "edges": [
+          false,
+          true
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 4,
+          "ranked": 4,
+          "available": 4,
+          "true_holdout_hits": 1,
+          "hits": 1,
+          "total": 1,
+          "tail": 0.25
+        },
+        {
+          "learned": 7,
+          "ranked": 7,
+          "available": 7,
+          "true_holdout_hits": 5,
+          "hits": 5,
+          "total": 5,
+          "tail": 0.0002380952380952381
+        }
+      ],
+      "frequency_inventory": [
+        11.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t007",
+      "edition": "FI",
+      "packet": 10,
+      "dose": 25,
+      "arm": "interior",
+      "mode": {
+        "edges": [
+          false,
+          false
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 0,
+          "ranked": 0,
+          "available": 5,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        },
+        {
+          "learned": 0,
+          "ranked": 0,
+          "available": 6,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        }
+      ],
+      "frequency_inventory": [
+        11.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t008",
+      "edition": "EN",
+      "packet": 5,
+      "dose": 25,
+      "arm": "interior",
+      "mode": {
+        "edges": [
+          false,
+          false
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 0,
+          "ranked": 0,
+          "available": 4,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        },
+        {
+          "learned": 0,
+          "ranked": 0,
+          "available": 3,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        }
+      ],
+      "frequency_inventory": [
+        7.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t009",
+      "edition": "EN",
+      "packet": 12,
+      "dose": 25,
+      "arm": "interior",
+      "mode": {
+        "edges": [
+          false,
+          false
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 0,
+          "ranked": 0,
+          "available": 1,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        },
+        {
+          "learned": 0,
+          "ranked": 0,
+          "available": 5,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        }
+      ],
+      "frequency_inventory": [
+        6.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t010",
+      "edition": "EN",
+      "packet": 11,
+      "dose": 50,
+      "arm": "interior",
+      "mode": {
+        "edges": [
+          false,
+          false
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 0,
+          "ranked": 2,
+          "available": 1,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        },
+        {
+          "learned": 0,
+          "ranked": 1,
+          "available": 5,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        }
+      ],
+      "frequency_inventory": [
+        6.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t011",
+      "edition": "FI",
+      "packet": 7,
+      "dose": 50,
+      "arm": "edge",
+      "mode": {
+        "edges": [
+          true,
+          true
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 6,
+          "ranked": 6,
+          "available": 6,
+          "true_holdout_hits": 3,
+          "hits": 3,
+          "total": 3,
+          "tail": 0.007142857142857143
+        },
+        {
+          "learned": 8,
+          "ranked": 8,
+          "available": 8,
+          "true_holdout_hits": 8,
+          "hits": 8,
+          "total": 8,
+          "tail": 1.9683799445704207e-07
+        }
+      ],
+      "frequency_inventory": [
+        14.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t012",
+      "edition": "FI",
+      "packet": 9,
+      "dose": 25,
+      "arm": "shuffled",
+      "mode": {
+        "edges": [
+          false,
+          false
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 0,
+          "ranked": 1,
+          "available": 6,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        },
+        {
+          "learned": 0,
+          "ranked": 0,
+          "available": 4,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        }
+      ],
+      "frequency_inventory": [
+        10.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t013",
+      "edition": "EN",
+      "packet": 11,
+      "dose": 25,
+      "arm": "shuffled",
+      "mode": {
+        "edges": [
+          false,
+          false
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 0,
+          "ranked": 2,
+          "available": 0,
+          "true_holdout_hits": 0,
+          "hits": 1,
+          "total": 1,
+          "tail": 0.16666666666666666
+        },
+        {
+          "learned": 0,
+          "ranked": 1,
+          "available": 5,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        }
+      ],
+      "frequency_inventory": [
+        5.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t014",
+      "edition": "EN",
+      "packet": 13,
+      "dose": 50,
+      "arm": "edge",
+      "mode": {
+        "edges": [
+          true,
+          true
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          true
+        ]
+      },
+      "truth": [
+        {
+          "learned": 5,
+          "ranked": 6,
+          "available": 5,
+          "true_holdout_hits": 2,
+          "hits": 3,
+          "total": 3,
+          "tail": 0.011111111111111112
+        },
+        {
+          "learned": 8,
+          "ranked": 8,
+          "available": 8,
+          "true_holdout_hits": 8,
+          "hits": 8,
+          "total": 8,
+          "tail": 4.96031746031746e-07
+        }
+      ],
+      "frequency_inventory": [
+        13.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t015",
+      "edition": "EN",
+      "packet": 15,
+      "dose": 25,
+      "arm": "edge",
+      "mode": {
+        "edges": [
+          false,
+          false
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 3,
+          "ranked": 4,
+          "available": 3,
+          "true_holdout_hits": 0,
+          "hits": 2,
+          "total": 3,
+          "tail": 0.10833333333333334
+        },
+        {
+          "learned": 5,
+          "ranked": 5,
+          "available": 5,
+          "true_holdout_hits": 1,
+          "hits": 1,
+          "total": 1,
+          "tail": 0.14285714285714285
+        }
+      ],
+      "frequency_inventory": [
+        8.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t016",
+      "edition": "FI",
+      "packet": 8,
+      "dose": 50,
+      "arm": "shuffled",
+      "mode": {
+        "edges": [
+          false,
+          false
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 1,
+          "ranked": 2,
+          "available": 7,
+          "true_holdout_hits": 0,
+          "hits": 1,
+          "total": 4,
+          "tail": 0.43125
+        },
+        {
+          "learned": 0,
+          "ranked": 0,
+          "available": 7,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        }
+      ],
+      "frequency_inventory": [
+        14.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t017",
+      "edition": "FI",
+      "packet": 9,
+      "dose": 50,
+      "arm": "edge",
+      "mode": {
+        "edges": [
+          true,
+          true
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 6,
+          "ranked": 6,
+          "available": 6,
+          "true_holdout_hits": 7,
+          "hits": 7,
+          "total": 7,
+          "tail": 1.0582010582010582e-06
+        },
+        {
+          "learned": 7,
+          "ranked": 7,
+          "available": 7,
+          "true_holdout_hits": 8,
+          "hits": 8,
+          "total": 8,
+          "tail": 3.9192631785224376e-07
+        }
+      ],
+      "frequency_inventory": [
+        13.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t018",
+      "edition": "EN",
+      "packet": 9,
+      "dose": 50,
+      "arm": "edge",
+      "mode": {
+        "edges": [
+          false,
+          true
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 4,
+          "ranked": 4,
+          "available": 4,
+          "true_holdout_hits": 1,
+          "hits": 1,
+          "total": 1,
+          "tail": 0.25
+        },
+        {
+          "learned": 5,
+          "ranked": 5,
+          "available": 5,
+          "true_holdout_hits": 3,
+          "hits": 3,
+          "total": 3,
+          "tail": 0.0025974025974025974
+        }
+      ],
+      "frequency_inventory": [
+        9.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t019",
+      "edition": "EN",
+      "packet": 15,
+      "dose": 25,
+      "arm": "shuffled",
+      "mode": {
+        "edges": [
+          false,
+          false
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 2,
+          "ranked": 3,
+          "available": 3,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        },
+        {
+          "learned": 3,
+          "ranked": 3,
+          "available": 5,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 1,
+          "tail": 1.0
+        }
+      ],
+      "frequency_inventory": [
+        8.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t020",
+      "edition": "EN",
+      "packet": 14,
+      "dose": 50,
+      "arm": "edge",
+      "mode": {
+        "edges": [
+          true,
+          true
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 5,
+          "ranked": 6,
+          "available": 5,
+          "true_holdout_hits": 2,
+          "hits": 2,
+          "total": 2,
+          "tail": 0.020833333333333332
+        },
+        {
+          "learned": 8,
+          "ranked": 8,
+          "available": 8,
+          "true_holdout_hits": 10,
+          "hits": 10,
+          "total": 10,
+          "tail": 2.050395775594188e-08
+        }
+      ],
+      "frequency_inventory": [
+        13.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t021",
+      "edition": "FI",
+      "packet": 6,
+      "dose": 25,
+      "arm": "edge",
+      "mode": {
+        "edges": [
+          true,
+          true
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 5,
+          "ranked": 5,
+          "available": 5,
+          "true_holdout_hits": 4,
+          "hits": 4,
+          "total": 4,
+          "tail": 0.00036075036075036075
+        },
+        {
+          "learned": 6,
+          "ranked": 6,
+          "available": 6,
+          "true_holdout_hits": 5,
+          "hits": 5,
+          "total": 5,
+          "tail": 7.8125e-05
+        }
+      ],
+      "frequency_inventory": [
+        11.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t022",
+      "edition": "EN",
+      "packet": 1,
+      "dose": 50,
+      "arm": "interior",
+      "mode": {
+        "edges": [
+          false,
+          false
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 0,
+          "ranked": 0,
+          "available": 5,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        },
+        {
+          "learned": 0,
+          "ranked": 1,
+          "available": 5,
+          "true_holdout_hits": 0,
+          "hits": 1,
+          "total": 3,
+          "tail": 0.5428571428571428
+        }
+      ],
+      "frequency_inventory": [
+        10.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t023",
+      "edition": "EN",
+      "packet": 2,
+      "dose": 25,
+      "arm": "edge",
+      "mode": {
+        "edges": [
+          false,
+          false
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 3,
+          "ranked": 4,
+          "available": 3,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        },
+        {
+          "learned": 4,
+          "ranked": 4,
+          "available": 4,
+          "true_holdout_hits": 2,
+          "hits": 2,
+          "total": 2,
+          "tail": 0.041666666666666664
+        }
+      ],
+      "frequency_inventory": [
+        7.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t024",
+      "edition": "EN",
+      "packet": 10,
+      "dose": 25,
+      "arm": "edge",
+      "mode": {
+        "edges": [
+          false,
+          true
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          true
+        ]
+      },
+      "truth": [
+        {
+          "learned": 2,
+          "ranked": 3,
+          "available": 2,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        },
+        {
+          "learned": 6,
+          "ranked": 6,
+          "available": 6,
+          "true_holdout_hits": 4,
+          "hits": 4,
+          "total": 4,
+          "tail": 0.0008333333333333334
+        }
+      ],
+      "frequency_inventory": [
+        8.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t025",
+      "edition": "EN",
+      "packet": 13,
+      "dose": 25,
+      "arm": "shuffled",
+      "mode": {
+        "edges": [
+          false,
+          false
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 0,
+          "ranked": 1,
+          "available": 3,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        },
+        {
+          "learned": 0,
+          "ranked": 1,
+          "available": 6,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 1,
+          "tail": 1.0
+        }
+      ],
+      "frequency_inventory": [
+        9.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t026",
+      "edition": "FI",
+      "packet": 2,
+      "dose": 25,
+      "arm": "shuffled",
+      "mode": {
+        "edges": [
+          false,
+          false
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 0,
+          "ranked": 0,
+          "available": 5,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        },
+        {
+          "learned": 0,
+          "ranked": 0,
+          "available": 4,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        }
+      ],
+      "frequency_inventory": [
+        9.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t027",
+      "edition": "FI",
+      "packet": 12,
+      "dose": 25,
+      "arm": "shuffled",
+      "mode": {
+        "edges": [
+          false,
+          false
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 2,
+          "ranked": 2,
+          "available": 4,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 1,
+          "tail": 1.0
+        },
+        {
+          "learned": 0,
+          "ranked": 0,
+          "available": 6,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        }
+      ],
+      "frequency_inventory": [
+        10.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t028",
+      "edition": "FI",
+      "packet": 7,
+      "dose": 50,
+      "arm": "interior",
+      "mode": {
+        "edges": [
+          false,
+          false
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 0,
+          "ranked": 0,
+          "available": 6,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        },
+        {
+          "learned": 0,
+          "ranked": 0,
+          "available": 8,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        }
+      ],
+      "frequency_inventory": [
+        14.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t029",
+      "edition": "FI",
+      "packet": 0,
+      "dose": 50,
+      "arm": "edge",
+      "mode": {
+        "edges": [
+          true,
+          true
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 8,
+          "ranked": 8,
+          "available": 8,
+          "true_holdout_hits": 9,
+          "hits": 9,
+          "total": 9,
+          "tail": 4.81000481000481e-08
+        },
+        {
+          "learned": 7,
+          "ranked": 8,
+          "available": 7,
+          "true_holdout_hits": 6,
+          "hits": 7,
+          "total": 8,
+          "tail": 1.5460729746444033e-05
+        }
+      ],
+      "frequency_inventory": [
+        14.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t030",
+      "edition": "EN",
+      "packet": 6,
+      "dose": 25,
+      "arm": "edge",
+      "mode": {
+        "edges": [
+          false,
+          false
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 2,
+          "ranked": 2,
+          "available": 2,
+          "true_holdout_hits": 1,
+          "hits": 1,
+          "total": 1,
+          "tail": 0.2
+        },
+        {
+          "learned": 4,
+          "ranked": 4,
+          "available": 4,
+          "true_holdout_hits": 1,
+          "hits": 1,
+          "total": 1,
+          "tail": 0.25
+        }
+      ],
+      "frequency_inventory": [
+        6.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t031",
+      "edition": "FI",
+      "packet": 8,
+      "dose": 25,
+      "arm": "shuffled",
+      "mode": {
+        "edges": [
+          false,
+          false
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 0,
+          "ranked": 1,
+          "available": 7,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        },
+        {
+          "learned": 0,
+          "ranked": 0,
+          "available": 6,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        }
+      ],
+      "frequency_inventory": [
+        13.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t032",
+      "edition": "FI",
+      "packet": 5,
+      "dose": 50,
+      "arm": "shuffled",
+      "mode": {
+        "edges": [
+          false,
+          false
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 0,
+          "ranked": 0,
+          "available": 7,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        },
+        {
+          "learned": 2,
+          "ranked": 4,
+          "available": 7,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 7,
+          "tail": 1.0
+        }
+      ],
+      "frequency_inventory": [
+        14.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t033",
+      "edition": "FI",
+      "packet": 12,
+      "dose": 50,
+      "arm": "interior",
+      "mode": {
+        "edges": [
+          false,
+          false
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 0,
+          "ranked": 0,
+          "available": 7,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        },
+        {
+          "learned": 0,
+          "ranked": 0,
+          "available": 7,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        }
+      ],
+      "frequency_inventory": [
+        13.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t034",
+      "edition": "EN",
+      "packet": 1,
+      "dose": 25,
+      "arm": "interior",
+      "mode": {
+        "edges": [
+          false,
+          false
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 0,
+          "ranked": 0,
+          "available": 3,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        },
+        {
+          "learned": 0,
+          "ranked": 1,
+          "available": 4,
+          "true_holdout_hits": 0,
+          "hits": 1,
+          "total": 2,
+          "tail": 0.42857142857142855
+        }
+      ],
+      "frequency_inventory": [
+        7.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t035",
+      "edition": "FI",
+      "packet": 9,
+      "dose": 25,
+      "arm": "edge",
+      "mode": {
+        "edges": [
+          true,
+          true
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 6,
+          "ranked": 6,
+          "available": 6,
+          "true_holdout_hits": 3,
+          "hits": 3,
+          "total": 3,
+          "tail": 0.001851851851851852
+        },
+        {
+          "learned": 4,
+          "ranked": 4,
+          "available": 4,
+          "true_holdout_hits": 4,
+          "hits": 4,
+          "total": 4,
+          "tail": 0.0005291005291005291
+        }
+      ],
+      "frequency_inventory": [
+        10.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t036",
+      "edition": "FI",
+      "packet": 13,
+      "dose": 50,
+      "arm": "edge",
+      "mode": {
+        "edges": [
+          true,
+          true
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 7,
+          "ranked": 7,
+          "available": 7,
+          "true_holdout_hits": 6,
+          "hits": 6,
+          "total": 6,
+          "tail": 3.255208333333333e-05
+        },
+        {
+          "learned": 7,
+          "ranked": 7,
+          "available": 7,
+          "true_holdout_hits": 11,
+          "hits": 11,
+          "total": 11,
+          "tail": 2.6095946234835125e-10
+        }
+      ],
+      "frequency_inventory": [
+        13.666666666666666,
+        16
+      ]
+    },
+    {
+      "ticket": "t037",
+      "edition": "FI",
+      "packet": 12,
+      "dose": 50,
+      "arm": "edge",
+      "mode": {
+        "edges": [
+          true,
+          true
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 7,
+          "ranked": 7,
+          "available": 7,
+          "true_holdout_hits": 14,
+          "hits": 14,
+          "total": 14,
+          "tail": 1.0582010582010582e-10
+        },
+        {
+          "learned": 7,
+          "ranked": 7,
+          "available": 7,
+          "true_holdout_hits": 7,
+          "hits": 7,
+          "total": 7,
+          "tail": 5.102040816326531e-06
+        }
+      ],
+      "frequency_inventory": [
+        13.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t038",
+      "edition": "FI",
+      "packet": 8,
+      "dose": 50,
+      "arm": "interior",
+      "mode": {
+        "edges": [
+          false,
+          false
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 0,
+          "ranked": 0,
+          "available": 7,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        },
+        {
+          "learned": 0,
+          "ranked": 0,
+          "available": 7,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        }
+      ],
+      "frequency_inventory": [
+        14.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t039",
+      "edition": "EN",
+      "packet": 5,
+      "dose": 25,
+      "arm": "edge",
+      "mode": {
+        "edges": [
+          false,
+          false
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 4,
+          "ranked": 4,
+          "available": 4,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        },
+        {
+          "learned": 3,
+          "ranked": 3,
+          "available": 3,
+          "true_holdout_hits": 2,
+          "hits": 2,
+          "total": 2,
+          "tail": 0.027777777777777776
+        }
+      ],
+      "frequency_inventory": [
+        7.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t040",
+      "edition": "EN",
+      "packet": 10,
+      "dose": 50,
+      "arm": "interior",
+      "mode": {
+        "edges": [
+          false,
+          false
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 0,
+          "ranked": 1,
+          "available": 5,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        },
+        {
+          "learned": 0,
+          "ranked": 0,
+          "available": 7,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        }
+      ],
+      "frequency_inventory": [
+        12.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t041",
+      "edition": "FI",
+      "packet": 1,
+      "dose": 25,
+      "arm": "shuffled",
+      "mode": {
+        "edges": [
+          false,
+          false
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 0,
+          "ranked": 0,
+          "available": 3,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        },
+        {
+          "learned": 0,
+          "ranked": 0,
+          "available": 5,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        }
+      ],
+      "frequency_inventory": [
+        8.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t042",
+      "edition": "EN",
+      "packet": 4,
+      "dose": 50,
+      "arm": "shuffled",
+      "mode": {
+        "edges": [
+          false,
+          false
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 3,
+          "ranked": 6,
+          "available": 5,
+          "true_holdout_hits": 0,
+          "hits": 1,
+          "total": 1,
+          "tail": 0.25
+        },
+        {
+          "learned": 0,
+          "ranked": 2,
+          "available": 5,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 1,
+          "tail": 1.0
+        }
+      ],
+      "frequency_inventory": [
+        10.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t043",
+      "edition": "EN",
+      "packet": 5,
+      "dose": 50,
+      "arm": "interior",
+      "mode": {
+        "edges": [
+          false,
+          false
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 0,
+          "ranked": 0,
+          "available": 6,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        },
+        {
+          "learned": 0,
+          "ranked": 0,
+          "available": 6,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        }
+      ],
+      "frequency_inventory": [
+        12.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t044",
+      "edition": "EN",
+      "packet": 11,
+      "dose": 50,
+      "arm": "shuffled",
+      "mode": {
+        "edges": [
+          false,
+          false
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 0,
+          "ranked": 1,
+          "available": 1,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 2,
+          "tail": 1.0
+        },
+        {
+          "learned": 0,
+          "ranked": 2,
+          "available": 5,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        }
+      ],
+      "frequency_inventory": [
+        6.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t045",
+      "edition": "FI",
+      "packet": 7,
+      "dose": 25,
+      "arm": "interior",
+      "mode": {
+        "edges": [
+          false,
+          false
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 0,
+          "ranked": 0,
+          "available": 5,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        },
+        {
+          "learned": 0,
+          "ranked": 0,
+          "available": 7,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        }
+      ],
+      "frequency_inventory": [
+        12.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t046",
+      "edition": "FI",
+      "packet": 0,
+      "dose": 50,
+      "arm": "interior",
+      "mode": {
+        "edges": [
+          false,
+          false
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 0,
+          "ranked": 0,
+          "available": 8,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        },
+        {
+          "learned": 0,
+          "ranked": 1,
+          "available": 7,
+          "true_holdout_hits": 0,
+          "hits": 1,
+          "total": 2,
+          "tail": 0.25
+        }
+      ],
+      "frequency_inventory": [
+        15.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t047",
+      "edition": "EN",
+      "packet": 9,
+      "dose": 25,
+      "arm": "shuffled",
+      "mode": {
+        "edges": [
+          false,
+          false
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 0,
+          "ranked": 0,
+          "available": 2,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        },
+        {
+          "learned": 0,
+          "ranked": 0,
+          "available": 4,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        }
+      ],
+      "frequency_inventory": [
+        6.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t048",
+      "edition": "EN",
+      "packet": 9,
+      "dose": 50,
+      "arm": "interior",
+      "mode": {
+        "edges": [
+          false,
+          false
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 0,
+          "ranked": 0,
+          "available": 4,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        },
+        {
+          "learned": 0,
+          "ranked": 0,
+          "available": 5,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        }
+      ],
+      "frequency_inventory": [
+        9.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t049",
+      "edition": "FI",
+      "packet": 1,
+      "dose": 25,
+      "arm": "interior",
+      "mode": {
+        "edges": [
+          false,
+          false
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 0,
+          "ranked": 0,
+          "available": 3,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        },
+        {
+          "learned": 0,
+          "ranked": 0,
+          "available": 5,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        }
+      ],
+      "frequency_inventory": [
+        8.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t050",
+      "edition": "FI",
+      "packet": 11,
+      "dose": 50,
+      "arm": "edge",
+      "mode": {
+        "edges": [
+          true,
+          true
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 5,
+          "ranked": 5,
+          "available": 5,
+          "true_holdout_hits": 8,
+          "hits": 8,
+          "total": 8,
+          "tail": 5.840248187186963e-08
+        },
+        {
+          "learned": 7,
+          "ranked": 7,
+          "available": 7,
+          "true_holdout_hits": 10,
+          "hits": 10,
+          "total": 10,
+          "tail": 4.121821251450881e-09
+        }
+      ],
+      "frequency_inventory": [
+        12.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t051",
+      "edition": "EN",
+      "packet": 9,
+      "dose": 25,
+      "arm": "interior",
+      "mode": {
+        "edges": [
+          false,
+          false
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 0,
+          "ranked": 0,
+          "available": 2,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        },
+        {
+          "learned": 0,
+          "ranked": 0,
+          "available": 4,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        }
+      ],
+      "frequency_inventory": [
+        6.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t052",
+      "edition": "EN",
+      "packet": 8,
+      "dose": 50,
+      "arm": "shuffled",
+      "mode": {
+        "edges": [
+          false,
+          false
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 0,
+          "ranked": 0,
+          "available": 6,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        },
+        {
+          "learned": 0,
+          "ranked": 1,
+          "available": 5,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 3,
+          "tail": 1.0
+        }
+      ],
+      "frequency_inventory": [
+        11.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t053",
+      "edition": "FI",
+      "packet": 9,
+      "dose": 25,
+      "arm": "interior",
+      "mode": {
+        "edges": [
+          false,
+          false
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 0,
+          "ranked": 0,
+          "available": 6,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        },
+        {
+          "learned": 0,
+          "ranked": 0,
+          "available": 4,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        }
+      ],
+      "frequency_inventory": [
+        10.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t054",
+      "edition": "FI",
+      "packet": 3,
+      "dose": 50,
+      "arm": "interior",
+      "mode": {
+        "edges": [
+          false,
+          false
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 0,
+          "ranked": 0,
+          "available": 7,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        },
+        {
+          "learned": 0,
+          "ranked": 0,
+          "available": 8,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        }
+      ],
+      "frequency_inventory": [
+        13.5,
+        16
+      ]
+    },
+    {
+      "ticket": "t055",
+      "edition": "EN",
+      "packet": 3,
+      "dose": 25,
+      "arm": "edge",
+      "mode": {
+        "edges": [
+          false,
+          false
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 2,
+          "ranked": 3,
+          "available": 2,
+          "true_holdout_hits": 2,
+          "hits": 2,
+          "total": 2,
+          "tail": 0.05
+        },
+        {
+          "learned": 5,
+          "ranked": 6,
+          "available": 5,
+          "true_holdout_hits": 2,
+          "hits": 2,
+          "total": 2,
+          "tail": 0.027777777777777776
+        }
+      ],
+      "frequency_inventory": [
+        7.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t056",
+      "edition": "FI",
+      "packet": 10,
+      "dose": 50,
+      "arm": "interior",
+      "mode": {
+        "edges": [
+          false,
+          false
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 0,
+          "ranked": 0,
+          "available": 6,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        },
+        {
+          "learned": 0,
+          "ranked": 0,
+          "available": 7,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        }
+      ],
+      "frequency_inventory": [
+        13.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t057",
+      "edition": "EN",
+      "packet": 0,
+      "dose": 25,
+      "arm": "edge",
+      "mode": {
+        "edges": [
+          false,
+          false
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 3,
+          "ranked": 4,
+          "available": 3,
+          "true_holdout_hits": 2,
+          "hits": 2,
+          "total": 2,
+          "tail": 0.03125
+        },
+        {
+          "learned": 4,
+          "ranked": 5,
+          "available": 4,
+          "true_holdout_hits": 1,
+          "hits": 1,
+          "total": 1,
+          "tail": 0.2
+        }
+      ],
+      "frequency_inventory": [
+        7.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t058",
+      "edition": "EN",
+      "packet": 0,
+      "dose": 50,
+      "arm": "interior",
+      "mode": {
+        "edges": [
+          false,
+          false
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 0,
+          "ranked": 1,
+          "available": 5,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        },
+        {
+          "learned": 0,
+          "ranked": 1,
+          "available": 6,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        }
+      ],
+      "frequency_inventory": [
+        11.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t059",
+      "edition": "FI",
+      "packet": 2,
+      "dose": 25,
+      "arm": "edge",
+      "mode": {
+        "edges": [
+          true,
+          true
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 5,
+          "ranked": 5,
+          "available": 5,
+          "true_holdout_hits": 2,
+          "hits": 2,
+          "total": 2,
+          "tail": 0.022222222222222223
+        },
+        {
+          "learned": 4,
+          "ranked": 4,
+          "available": 4,
+          "true_holdout_hits": 3,
+          "hits": 3,
+          "total": 3,
+          "tail": 0.001984126984126984
+        }
+      ],
+      "frequency_inventory": [
+        9.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t060",
+      "edition": "EN",
+      "packet": 3,
+      "dose": 50,
+      "arm": "shuffled",
+      "mode": {
+        "edges": [
+          false,
+          false
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 0,
+          "ranked": 1,
+          "available": 3,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        },
+        {
+          "learned": 1,
+          "ranked": 1,
+          "available": 6,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        }
+      ],
+      "frequency_inventory": [
+        9.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t061",
+      "edition": "FI",
+      "packet": 11,
+      "dose": 50,
+      "arm": "interior",
+      "mode": {
+        "edges": [
+          false,
+          false
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 0,
+          "ranked": 0,
+          "available": 5,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        },
+        {
+          "learned": 0,
+          "ranked": 0,
+          "available": 7,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        }
+      ],
+      "frequency_inventory": [
+        12.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t062",
+      "edition": "FI",
+      "packet": 14,
+      "dose": 50,
+      "arm": "interior",
+      "mode": {
+        "edges": [
+          false,
+          false
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 0,
+          "ranked": 0,
+          "available": 5,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        },
+        {
+          "learned": 0,
+          "ranked": 0,
+          "available": 7,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        }
+      ],
+      "frequency_inventory": [
+        12.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t063",
+      "edition": "EN",
+      "packet": 5,
+      "dose": 25,
+      "arm": "shuffled",
+      "mode": {
+        "edges": [
+          false,
+          false
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 1,
+          "ranked": 1,
+          "available": 4,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        },
+        {
+          "learned": 0,
+          "ranked": 0,
+          "available": 3,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        }
+      ],
+      "frequency_inventory": [
+        7.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t064",
+      "edition": "FI",
+      "packet": 13,
+      "dose": 25,
+      "arm": "shuffled",
+      "mode": {
+        "edges": [
+          false,
+          false
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 2,
+          "ranked": 2,
+          "available": 4,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        },
+        {
+          "learned": 1,
+          "ranked": 1,
+          "available": 6,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        }
+      ],
+      "frequency_inventory": [
+        10.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t065",
+      "edition": "EN",
+      "packet": 15,
+      "dose": 50,
+      "arm": "interior",
+      "mode": {
+        "edges": [
+          false,
+          false
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 0,
+          "ranked": 1,
+          "available": 6,
+          "true_holdout_hits": 0,
+          "hits": 3,
+          "total": 4,
+          "tail": 0.03333333333333333
+        },
+        {
+          "learned": 0,
+          "ranked": 0,
+          "available": 7,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        }
+      ],
+      "frequency_inventory": [
+        13.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t066",
+      "edition": "EN",
+      "packet": 6,
+      "dose": 50,
+      "arm": "edge",
+      "mode": {
+        "edges": [
+          false,
+          true
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 6,
+          "ranked": 6,
+          "available": 6,
+          "true_holdout_hits": 2,
+          "hits": 2,
+          "total": 2,
+          "tail": 0.05
+        },
+        {
+          "learned": 4,
+          "ranked": 4,
+          "available": 4,
+          "true_holdout_hits": 4,
+          "hits": 4,
+          "total": 4,
+          "tail": 0.0020833333333333333
+        }
+      ],
+      "frequency_inventory": [
+        10.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t067",
+      "edition": "EN",
+      "packet": 14,
+      "dose": 25,
+      "arm": "shuffled",
+      "mode": {
+        "edges": [
+          false,
+          false
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 2,
+          "ranked": 2,
+          "available": 3,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        },
+        {
+          "learned": 0,
+          "ranked": 0,
+          "available": 5,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        }
+      ],
+      "frequency_inventory": [
+        8.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t068",
+      "edition": "FI",
+      "packet": 0,
+      "dose": 25,
+      "arm": "edge",
+      "mode": {
+        "edges": [
+          true,
+          false
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 6,
+          "ranked": 6,
+          "available": 6,
+          "true_holdout_hits": 4,
+          "hits": 4,
+          "total": 4,
+          "tail": 0.0009090909090909091
+        },
+        {
+          "learned": 7,
+          "ranked": 8,
+          "available": 7,
+          "true_holdout_hits": 1,
+          "hits": 2,
+          "total": 3,
+          "tail": 0.06785714285714285
+        }
+      ],
+      "frequency_inventory": [
+        13.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t069",
+      "edition": "FI",
+      "packet": 1,
+      "dose": 50,
+      "arm": "shuffled",
+      "mode": {
+        "edges": [
+          false,
+          false
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 0,
+          "ranked": 0,
+          "available": 5,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        },
+        {
+          "learned": 0,
+          "ranked": 0,
+          "available": 7,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        }
+      ],
+      "frequency_inventory": [
+        12.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t070",
+      "edition": "EN",
+      "packet": 6,
+      "dose": 50,
+      "arm": "interior",
+      "mode": {
+        "edges": [
+          false,
+          false
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 0,
+          "ranked": 0,
+          "available": 6,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        },
+        {
+          "learned": 0,
+          "ranked": 0,
+          "available": 4,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        }
+      ],
+      "frequency_inventory": [
+        10.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t071",
+      "edition": "EN",
+      "packet": 2,
+      "dose": 25,
+      "arm": "interior",
+      "mode": {
+        "edges": [
+          false,
+          false
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 0,
+          "ranked": 1,
+          "available": 3,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        },
+        {
+          "learned": 0,
+          "ranked": 0,
+          "available": 4,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        }
+      ],
+      "frequency_inventory": [
+        7.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t072",
+      "edition": "EN",
+      "packet": 3,
+      "dose": 25,
+      "arm": "interior",
+      "mode": {
+        "edges": [
+          false,
+          false
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 0,
+          "ranked": 1,
+          "available": 2,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        },
+        {
+          "learned": 0,
+          "ranked": 1,
+          "available": 5,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        }
+      ],
+      "frequency_inventory": [
+        7.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t073",
+      "edition": "FI",
+      "packet": 11,
+      "dose": 25,
+      "arm": "interior",
+      "mode": {
+        "edges": [
+          false,
+          false
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 0,
+          "ranked": 0,
+          "available": 5,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        },
+        {
+          "learned": 0,
+          "ranked": 0,
+          "available": 7,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        }
+      ],
+      "frequency_inventory": [
+        12.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t074",
+      "edition": "FI",
+      "packet": 2,
+      "dose": 50,
+      "arm": "interior",
+      "mode": {
+        "edges": [
+          false,
+          false
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 0,
+          "ranked": 0,
+          "available": 7,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        },
+        {
+          "learned": 0,
+          "ranked": 0,
+          "available": 6,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        }
+      ],
+      "frequency_inventory": [
+        13.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t075",
+      "edition": "EN",
+      "packet": 7,
+      "dose": 25,
+      "arm": "shuffled",
+      "mode": {
+        "edges": [
+          false,
+          false
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 0,
+          "ranked": 0,
+          "available": 4,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        },
+        {
+          "learned": 0,
+          "ranked": 0,
+          "available": 3,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        }
+      ],
+      "frequency_inventory": [
+        7.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t076",
+      "edition": "EN",
+      "packet": 13,
+      "dose": 25,
+      "arm": "edge",
+      "mode": {
+        "edges": [
+          false,
+          true
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 3,
+          "ranked": 4,
+          "available": 3,
+          "true_holdout_hits": 1,
+          "hits": 2,
+          "total": 2,
+          "tail": 0.047619047619047616
+        },
+        {
+          "learned": 6,
+          "ranked": 6,
+          "available": 6,
+          "true_holdout_hits": 4,
+          "hits": 4,
+          "total": 4,
+          "tail": 0.0008333333333333334
+        }
+      ],
+      "frequency_inventory": [
+        9.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t077",
+      "edition": "FI",
+      "packet": 15,
+      "dose": 25,
+      "arm": "shuffled",
+      "mode": {
+        "edges": [
+          false,
+          false
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 2,
+          "ranked": 2,
+          "available": 6,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        },
+        {
+          "learned": 1,
+          "ranked": 2,
+          "available": 5,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 2,
+          "tail": 1.0
+        }
+      ],
+      "frequency_inventory": [
+        11.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t078",
+      "edition": "EN",
+      "packet": 12,
+      "dose": 50,
+      "arm": "shuffled",
+      "mode": {
+        "edges": [
+          false,
+          false
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 1,
+          "ranked": 2,
+          "available": 4,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        },
+        {
+          "learned": 2,
+          "ranked": 2,
+          "available": 7,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 2,
+          "tail": 1.0
+        }
+      ],
+      "frequency_inventory": [
+        11.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t079",
+      "edition": "FI",
+      "packet": 7,
+      "dose": 25,
+      "arm": "shuffled",
+      "mode": {
+        "edges": [
+          false,
+          false
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 0,
+          "ranked": 0,
+          "available": 5,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        },
+        {
+          "learned": 0,
+          "ranked": 1,
+          "available": 7,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        }
+      ],
+      "frequency_inventory": [
+        12.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t080",
+      "edition": "EN",
+      "packet": 4,
+      "dose": 25,
+      "arm": "edge",
+      "mode": {
+        "edges": [
+          true,
+          true
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 4,
+          "ranked": 6,
+          "available": 4,
+          "true_holdout_hits": 1,
+          "hits": 8,
+          "total": 9,
+          "tail": 1.0802469135802469e-05
+        },
+        {
+          "learned": 3,
+          "ranked": 3,
+          "available": 3,
+          "true_holdout_hits": 3,
+          "hits": 3,
+          "total": 3,
+          "tail": 0.008333333333333333
+        }
+      ],
+      "frequency_inventory": [
+        7.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t081",
+      "edition": "EN",
+      "packet": 0,
+      "dose": 50,
+      "arm": "edge",
+      "mode": {
+        "edges": [
+          true,
+          true
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 5,
+          "ranked": 6,
+          "available": 5,
+          "true_holdout_hits": 3,
+          "hits": 3,
+          "total": 3,
+          "tail": 0.0078125
+        },
+        {
+          "learned": 6,
+          "ranked": 7,
+          "available": 6,
+          "true_holdout_hits": 7,
+          "hits": 7,
+          "total": 7,
+          "tail": 1.7536475869809203e-06
+        }
+      ],
+      "frequency_inventory": [
+        11.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t082",
+      "edition": "FI",
+      "packet": 9,
+      "dose": 50,
+      "arm": "shuffled",
+      "mode": {
+        "edges": [
+          false,
+          false
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 0,
+          "ranked": 0,
+          "available": 6,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        },
+        {
+          "learned": 1,
+          "ranked": 1,
+          "available": 7,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        }
+      ],
+      "frequency_inventory": [
+        13.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t083",
+      "edition": "EN",
+      "packet": 0,
+      "dose": 25,
+      "arm": "shuffled",
+      "mode": {
+        "edges": [
+          false,
+          false
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 0,
+          "ranked": 0,
+          "available": 3,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        },
+        {
+          "learned": 0,
+          "ranked": 4,
+          "available": 4,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 2,
+          "tail": 1.0
+        }
+      ],
+      "frequency_inventory": [
+        7.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t084",
+      "edition": "FI",
+      "packet": 6,
+      "dose": 25,
+      "arm": "shuffled",
+      "mode": {
+        "edges": [
+          false,
+          false
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 0,
+          "ranked": 1,
+          "available": 5,
+          "true_holdout_hits": 0,
+          "hits": 1,
+          "total": 1,
+          "tail": 0.25
+        },
+        {
+          "learned": 0,
+          "ranked": 0,
+          "available": 6,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        }
+      ],
+      "frequency_inventory": [
+        11.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t085",
+      "edition": "FI",
+      "packet": 6,
+      "dose": 50,
+      "arm": "interior",
+      "mode": {
+        "edges": [
+          false,
+          false
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 0,
+          "ranked": 0,
+          "available": 6,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        },
+        {
+          "learned": 0,
+          "ranked": 0,
+          "available": 7,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        }
+      ],
+      "frequency_inventory": [
+        13.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t086",
+      "edition": "FI",
+      "packet": 13,
+      "dose": 25,
+      "arm": "edge",
+      "mode": {
+        "edges": [
+          false,
+          true
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          true
+        ]
+      },
+      "truth": [
+        {
+          "learned": 4,
+          "ranked": 4,
+          "available": 4,
+          "true_holdout_hits": 1,
+          "hits": 1,
+          "total": 1,
+          "tail": 0.125
+        },
+        {
+          "learned": 6,
+          "ranked": 6,
+          "available": 6,
+          "true_holdout_hits": 6,
+          "hits": 6,
+          "total": 6,
+          "tail": 3.5072951739618407e-06
+        }
+      ],
+      "frequency_inventory": [
+        10.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t087",
+      "edition": "EN",
+      "packet": 2,
+      "dose": 25,
+      "arm": "shuffled",
+      "mode": {
+        "edges": [
+          false,
+          false
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 2,
+          "ranked": 3,
+          "available": 3,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        },
+        {
+          "learned": 0,
+          "ranked": 0,
+          "available": 4,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        }
+      ],
+      "frequency_inventory": [
+        7.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t088",
+      "edition": "FI",
+      "packet": 10,
+      "dose": 25,
+      "arm": "shuffled",
+      "mode": {
+        "edges": [
+          false,
+          false
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 1,
+          "ranked": 1,
+          "available": 5,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 2,
+          "tail": 1.0
+        },
+        {
+          "learned": 0,
+          "ranked": 2,
+          "available": 6,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        }
+      ],
+      "frequency_inventory": [
+        11.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t089",
+      "edition": "EN",
+      "packet": 14,
+      "dose": 25,
+      "arm": "interior",
+      "mode": {
+        "edges": [
+          false,
+          false
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 0,
+          "ranked": 1,
+          "available": 3,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        },
+        {
+          "learned": 0,
+          "ranked": 0,
+          "available": 5,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        }
+      ],
+      "frequency_inventory": [
+        8.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t090",
+      "edition": "FI",
+      "packet": 2,
+      "dose": 25,
+      "arm": "interior",
+      "mode": {
+        "edges": [
+          false,
+          false
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 0,
+          "ranked": 0,
+          "available": 5,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        },
+        {
+          "learned": 0,
+          "ranked": 0,
+          "available": 4,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        }
+      ],
+      "frequency_inventory": [
+        9.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t091",
+      "edition": "FI",
+      "packet": 4,
+      "dose": 25,
+      "arm": "interior",
+      "mode": {
+        "edges": [
+          false,
+          false
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 0,
+          "ranked": 0,
+          "available": 4,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        },
+        {
+          "learned": 0,
+          "ranked": 0,
+          "available": 5,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        }
+      ],
+      "frequency_inventory": [
+        9.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t092",
+      "edition": "FI",
+      "packet": 14,
+      "dose": 25,
+      "arm": "shuffled",
+      "mode": {
+        "edges": [
+          false,
+          false
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 0,
+          "ranked": 0,
+          "available": 4,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        },
+        {
+          "learned": 0,
+          "ranked": 1,
+          "available": 5,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        }
+      ],
+      "frequency_inventory": [
+        9.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t093",
+      "edition": "EN",
+      "packet": 4,
+      "dose": 25,
+      "arm": "shuffled",
+      "mode": {
+        "edges": [
+          false,
+          false
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 1,
+          "ranked": 1,
+          "available": 4,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 1,
+          "tail": 1.0
+        },
+        {
+          "learned": 0,
+          "ranked": 1,
+          "available": 3,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        }
+      ],
+      "frequency_inventory": [
+        7.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t094",
+      "edition": "EN",
+      "packet": 10,
+      "dose": 50,
+      "arm": "shuffled",
+      "mode": {
+        "edges": [
+          false,
+          false
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 0,
+          "ranked": 1,
+          "available": 5,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        },
+        {
+          "learned": 0,
+          "ranked": 0,
+          "available": 7,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        }
+      ],
+      "frequency_inventory": [
+        12.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t095",
+      "edition": "EN",
+      "packet": 15,
+      "dose": 50,
+      "arm": "edge",
+      "mode": {
+        "edges": [
+          true,
+          true
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 6,
+          "ranked": 7,
+          "available": 6,
+          "true_holdout_hits": 3,
+          "hits": 5,
+          "total": 6,
+          "tail": 0.002
+        },
+        {
+          "learned": 7,
+          "ranked": 7,
+          "available": 7,
+          "true_holdout_hits": 4,
+          "hits": 4,
+          "total": 4,
+          "tail": 0.0005830903790087463
+        }
+      ],
+      "frequency_inventory": [
+        13.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t096",
+      "edition": "EN",
+      "packet": 6,
+      "dose": 25,
+      "arm": "shuffled",
+      "mode": {
+        "edges": [
+          false,
+          false
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 0,
+          "ranked": 0,
+          "available": 2,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        },
+        {
+          "learned": 0,
+          "ranked": 1,
+          "available": 4,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        }
+      ],
+      "frequency_inventory": [
+        6.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t097",
+      "edition": "EN",
+      "packet": 7,
+      "dose": 25,
+      "arm": "edge",
+      "mode": {
+        "edges": [
+          true,
+          false
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 4,
+          "ranked": 5,
+          "available": 4,
+          "true_holdout_hits": 3,
+          "hits": 3,
+          "total": 3,
+          "tail": 0.010416666666666666
+        },
+        {
+          "learned": 3,
+          "ranked": 4,
+          "available": 3,
+          "true_holdout_hits": 2,
+          "hits": 6,
+          "total": 8,
+          "tail": 0.0011217656705539358
+        }
+      ],
+      "frequency_inventory": [
+        7.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t098",
+      "edition": "FI",
+      "packet": 15,
+      "dose": 25,
+      "arm": "interior",
+      "mode": {
+        "edges": [
+          false,
+          false
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 0,
+          "ranked": 0,
+          "available": 6,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        },
+        {
+          "learned": 0,
+          "ranked": 0,
+          "available": 5,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        }
+      ],
+      "frequency_inventory": [
+        11.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t099",
+      "edition": "EN",
+      "packet": 1,
+      "dose": 50,
+      "arm": "shuffled",
+      "mode": {
+        "edges": [
+          false,
+          false
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 1,
+          "ranked": 3,
+          "available": 5,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 2,
+          "tail": 1.0
+        },
+        {
+          "learned": 1,
+          "ranked": 3,
+          "available": 5,
+          "true_holdout_hits": 1,
+          "hits": 1,
+          "total": 1,
+          "tail": 0.2
+        }
+      ],
+      "frequency_inventory": [
+        10.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t100",
+      "edition": "FI",
+      "packet": 4,
+      "dose": 50,
+      "arm": "interior",
+      "mode": {
+        "edges": [
+          false,
+          false
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 0,
+          "ranked": 0,
+          "available": 8,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        },
+        {
+          "learned": 0,
+          "ranked": 0,
+          "available": 6,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        }
+      ],
+      "frequency_inventory": [
+        13.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t101",
+      "edition": "EN",
+      "packet": 11,
+      "dose": 25,
+      "arm": "interior",
+      "mode": {
+        "edges": [
+          false,
+          false
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 0,
+          "ranked": 2,
+          "available": 0,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        },
+        {
+          "learned": 0,
+          "ranked": 1,
+          "available": 5,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        }
+      ],
+      "frequency_inventory": [
+        5.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t102",
+      "edition": "FI",
+      "packet": 12,
+      "dose": 25,
+      "arm": "interior",
+      "mode": {
+        "edges": [
+          false,
+          false
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 0,
+          "ranked": 0,
+          "available": 4,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        },
+        {
+          "learned": 0,
+          "ranked": 0,
+          "available": 6,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        }
+      ],
+      "frequency_inventory": [
+        10.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t103",
+      "edition": "FI",
+      "packet": 0,
+      "dose": 25,
+      "arm": "interior",
+      "mode": {
+        "edges": [
+          false,
+          false
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 0,
+          "ranked": 0,
+          "available": 6,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        },
+        {
+          "learned": 0,
+          "ranked": 1,
+          "available": 7,
+          "true_holdout_hits": 0,
+          "hits": 1,
+          "total": 2,
+          "tail": 0.25
+        }
+      ],
+      "frequency_inventory": [
+        13.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t104",
+      "edition": "EN",
+      "packet": 8,
+      "dose": 25,
+      "arm": "interior",
+      "mode": {
+        "edges": [
+          false,
+          false
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 0,
+          "ranked": 2,
+          "available": 3,
+          "true_holdout_hits": 0,
+          "hits": 7,
+          "total": 9,
+          "tail": 0.00013020833333333333
+        },
+        {
+          "learned": 0,
+          "ranked": 2,
+          "available": 4,
+          "true_holdout_hits": 0,
+          "hits": 3,
+          "total": 4,
+          "tail": 0.03571428571428571
+        }
+      ],
+      "frequency_inventory": [
+        7.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t105",
+      "edition": "FI",
+      "packet": 10,
+      "dose": 25,
+      "arm": "edge",
+      "mode": {
+        "edges": [
+          true,
+          true
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 5,
+          "ranked": 5,
+          "available": 5,
+          "true_holdout_hits": 2,
+          "hits": 2,
+          "total": 2,
+          "tail": 0.022222222222222223
+        },
+        {
+          "learned": 6,
+          "ranked": 6,
+          "available": 6,
+          "true_holdout_hits": 8,
+          "hits": 8,
+          "total": 8,
+          "tail": 1.1837121212121212e-06
+        }
+      ],
+      "frequency_inventory": [
+        11.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t106",
+      "edition": "EN",
+      "packet": 14,
+      "dose": 50,
+      "arm": "interior",
+      "mode": {
+        "edges": [
+          false,
+          false
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 0,
+          "ranked": 1,
+          "available": 5,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        },
+        {
+          "learned": 0,
+          "ranked": 0,
+          "available": 8,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        }
+      ],
+      "frequency_inventory": [
+        13.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t107",
+      "edition": "EN",
+      "packet": 0,
+      "dose": 25,
+      "arm": "interior",
+      "mode": {
+        "edges": [
+          false,
+          false
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 0,
+          "ranked": 2,
+          "available": 3,
+          "true_holdout_hits": 0,
+          "hits": 3,
+          "total": 4,
+          "tail": 0.030357142857142857
+        },
+        {
+          "learned": 0,
+          "ranked": 1,
+          "available": 4,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        }
+      ],
+      "frequency_inventory": [
+        7.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t108",
+      "edition": "EN",
+      "packet": 14,
+      "dose": 25,
+      "arm": "edge",
+      "mode": {
+        "edges": [
+          false,
+          true
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          true
+        ]
+      },
+      "truth": [
+        {
+          "learned": 3,
+          "ranked": 4,
+          "available": 3,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        },
+        {
+          "learned": 5,
+          "ranked": 5,
+          "available": 5,
+          "true_holdout_hits": 3,
+          "hits": 3,
+          "total": 3,
+          "tail": 0.010416666666666666
+        }
+      ],
+      "frequency_inventory": [
+        8.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t109",
+      "edition": "FI",
+      "packet": 7,
+      "dose": 50,
+      "arm": "shuffled",
+      "mode": {
+        "edges": [
+          false,
+          false
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 0,
+          "ranked": 1,
+          "available": 6,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        },
+        {
+          "learned": 0,
+          "ranked": 2,
+          "available": 8,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 2,
+          "tail": 1.0
+        }
+      ],
+      "frequency_inventory": [
+        14.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t110",
+      "edition": "FI",
+      "packet": 12,
+      "dose": 50,
+      "arm": "shuffled",
+      "mode": {
+        "edges": [
+          false,
+          false
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 1,
+          "ranked": 3,
+          "available": 7,
+          "true_holdout_hits": 1,
+          "hits": 1,
+          "total": 3,
+          "tail": 0.4791666666666667
+        },
+        {
+          "learned": 0,
+          "ranked": 0,
+          "available": 7,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        }
+      ],
+      "frequency_inventory": [
+        13.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t111",
+      "edition": "EN",
+      "packet": 7,
+      "dose": 50,
+      "arm": "shuffled",
+      "mode": {
+        "edges": [
+          false,
+          false
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 1,
+          "ranked": 1,
+          "available": 5,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 1,
+          "tail": 1.0
+        },
+        {
+          "learned": 0,
+          "ranked": 1,
+          "available": 5,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        }
+      ],
+      "frequency_inventory": [
+        10.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t112",
+      "edition": "FI",
+      "packet": 5,
+      "dose": 25,
+      "arm": "edge",
+      "mode": {
+        "edges": [
+          false,
+          false
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 5,
+          "ranked": 5,
+          "available": 5,
+          "true_holdout_hits": 2,
+          "hits": 2,
+          "total": 2,
+          "tail": 0.0625
+        },
+        {
+          "learned": 6,
+          "ranked": 6,
+          "available": 6,
+          "true_holdout_hits": 2,
+          "hits": 2,
+          "total": 2,
+          "tail": 0.02857142857142857
+        }
+      ],
+      "frequency_inventory": [
+        11.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t113",
+      "edition": "FI",
+      "packet": 14,
+      "dose": 50,
+      "arm": "edge",
+      "mode": {
+        "edges": [
+          true,
+          true
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 5,
+          "ranked": 5,
+          "available": 5,
+          "true_holdout_hits": 6,
+          "hits": 6,
+          "total": 6,
+          "tail": 2.8935185185185186e-05
+        },
+        {
+          "learned": 7,
+          "ranked": 7,
+          "available": 7,
+          "true_holdout_hits": 12,
+          "hits": 12,
+          "total": 12,
+          "tail": 4.1335978835978836e-11
+        }
+      ],
+      "frequency_inventory": [
+        12.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t114",
+      "edition": "FI",
+      "packet": 4,
+      "dose": 25,
+      "arm": "edge",
+      "mode": {
+        "edges": [
+          false,
+          true
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          true
+        ]
+      },
+      "truth": [
+        {
+          "learned": 4,
+          "ranked": 4,
+          "available": 4,
+          "true_holdout_hits": 1,
+          "hits": 1,
+          "total": 1,
+          "tail": 0.2
+        },
+        {
+          "learned": 5,
+          "ranked": 5,
+          "available": 5,
+          "true_holdout_hits": 5,
+          "hits": 5,
+          "total": 5,
+          "tail": 0.00021701388888888888
+        }
+      ],
+      "frequency_inventory": [
+        9.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t115",
+      "edition": "EN",
+      "packet": 11,
+      "dose": 50,
+      "arm": "edge",
+      "mode": {
+        "edges": [
+          true,
+          true
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 1,
+          "ranked": 3,
+          "available": 1,
+          "true_holdout_hits": 3,
+          "hits": 3,
+          "total": 3,
+          "tail": 0.004629629629629629
+        },
+        {
+          "learned": 5,
+          "ranked": 6,
+          "available": 5,
+          "true_holdout_hits": 10,
+          "hits": 10,
+          "total": 10,
+          "tail": 3.499342123680748e-08
+        }
+      ],
+      "frequency_inventory": [
+        6.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t116",
+      "edition": "EN",
+      "packet": 9,
+      "dose": 50,
+      "arm": "shuffled",
+      "mode": {
+        "edges": [
+          false,
+          false
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 0,
+          "ranked": 2,
+          "available": 4,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 1,
+          "tail": 1.0
+        },
+        {
+          "learned": 0,
+          "ranked": 2,
+          "available": 5,
+          "true_holdout_hits": 0,
+          "hits": 1,
+          "total": 1,
+          "tail": 0.25
+        }
+      ],
+      "frequency_inventory": [
+        9.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t117",
+      "edition": "EN",
+      "packet": 10,
+      "dose": 25,
+      "arm": "interior",
+      "mode": {
+        "edges": [
+          false,
+          false
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 0,
+          "ranked": 1,
+          "available": 2,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        },
+        {
+          "learned": 0,
+          "ranked": 0,
+          "available": 6,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        }
+      ],
+      "frequency_inventory": [
+        8.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t118",
+      "edition": "EN",
+      "packet": 2,
+      "dose": 50,
+      "arm": "shuffled",
+      "mode": {
+        "edges": [
+          false,
+          false
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 0,
+          "ranked": 2,
+          "available": 4,
+          "true_holdout_hits": 0,
+          "hits": 1,
+          "total": 3,
+          "tail": 0.4514285714285714
+        },
+        {
+          "learned": 0,
+          "ranked": 1,
+          "available": 7,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        }
+      ],
+      "frequency_inventory": [
+        11.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t119",
+      "edition": "FI",
+      "packet": 13,
+      "dose": 50,
+      "arm": "shuffled",
+      "mode": {
+        "edges": [
+          false,
+          false
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 1,
+          "ranked": 2,
+          "available": 7,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 4,
+          "tail": 1.0
+        },
+        {
+          "learned": 0,
+          "ranked": 1,
+          "available": 7,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 2,
+          "tail": 1.0
+        }
+      ],
+      "frequency_inventory": [
+        13.666666666666666,
+        16
+      ]
+    },
+    {
+      "ticket": "t120",
+      "edition": "FI",
+      "packet": 1,
+      "dose": 25,
+      "arm": "edge",
+      "mode": {
+        "edges": [
+          true,
+          true
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 3,
+          "ranked": 3,
+          "available": 3,
+          "true_holdout_hits": 2,
+          "hits": 2,
+          "total": 2,
+          "tail": 0.025
+        },
+        {
+          "learned": 5,
+          "ranked": 5,
+          "available": 5,
+          "true_holdout_hits": 3,
+          "hits": 3,
+          "total": 3,
+          "tail": 0.001851851851851852
+        }
+      ],
+      "frequency_inventory": [
+        8.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t121",
+      "edition": "EN",
+      "packet": 12,
+      "dose": 25,
+      "arm": "edge",
+      "mode": {
+        "edges": [
+          false,
+          true
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 1,
+          "ranked": 1,
+          "available": 1,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        },
+        {
+          "learned": 5,
+          "ranked": 5,
+          "available": 5,
+          "true_holdout_hits": 2,
+          "hits": 2,
+          "total": 2,
+          "tail": 0.023809523809523808
+        }
+      ],
+      "frequency_inventory": [
+        6.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t122",
+      "edition": "FI",
+      "packet": 3,
+      "dose": 25,
+      "arm": "interior",
+      "mode": {
+        "edges": [
+          false,
+          false
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 0,
+          "ranked": 0,
+          "available": 5,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        },
+        {
+          "learned": 0,
+          "ranked": 0,
+          "available": 5,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        }
+      ],
+      "frequency_inventory": [
+        10.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t123",
+      "edition": "EN",
+      "packet": 8,
+      "dose": 50,
+      "arm": "edge",
+      "mode": {
+        "edges": [
+          true,
+          true
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          true,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 6,
+          "ranked": 8,
+          "available": 6,
+          "true_holdout_hits": 5,
+          "hits": 12,
+          "total": 14,
+          "tail": 4.867183927754915e-08
+        },
+        {
+          "learned": 5,
+          "ranked": 7,
+          "available": 5,
+          "true_holdout_hits": 3,
+          "hits": 6,
+          "total": 7,
+          "tail": 0.00043154761904761905
+        }
+      ],
+      "frequency_inventory": [
+        11.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t124",
+      "edition": "FI",
+      "packet": 10,
+      "dose": 50,
+      "arm": "shuffled",
+      "mode": {
+        "edges": [
+          false,
+          false
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 1,
+          "ranked": 1,
+          "available": 6,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        },
+        {
+          "learned": 1,
+          "ranked": 1,
+          "available": 7,
+          "true_holdout_hits": 1,
+          "hits": 1,
+          "total": 2,
+          "tail": 0.4375
+        }
+      ],
+      "frequency_inventory": [
+        13.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t125",
+      "edition": "EN",
+      "packet": 12,
+      "dose": 50,
+      "arm": "interior",
+      "mode": {
+        "edges": [
+          false,
+          false
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 0,
+          "ranked": 0,
+          "available": 4,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        },
+        {
+          "learned": 0,
+          "ranked": 0,
+          "available": 7,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        }
+      ],
+      "frequency_inventory": [
+        11.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t126",
+      "edition": "FI",
+      "packet": 7,
+      "dose": 25,
+      "arm": "edge",
+      "mode": {
+        "edges": [
+          false,
+          true
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          true
+        ]
+      },
+      "truth": [
+        {
+          "learned": 5,
+          "ranked": 5,
+          "available": 5,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        },
+        {
+          "learned": 7,
+          "ranked": 7,
+          "available": 7,
+          "true_holdout_hits": 5,
+          "hits": 5,
+          "total": 5,
+          "tail": 0.00011022927689594356
+        }
+      ],
+      "frequency_inventory": [
+        12.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t127",
+      "edition": "FI",
+      "packet": 15,
+      "dose": 50,
+      "arm": "edge",
+      "mode": {
+        "edges": [
+          true,
+          true
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 7,
+          "ranked": 7,
+          "available": 7,
+          "true_holdout_hits": 8,
+          "hits": 8,
+          "total": 8,
+          "tail": 3.4722222222222224e-07
+        },
+        {
+          "learned": 6,
+          "ranked": 6,
+          "available": 6,
+          "true_holdout_hits": 11,
+          "hits": 11,
+          "total": 11,
+          "tail": 6.510416666666667e-09
+        }
+      ],
+      "frequency_inventory": [
+        13.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t128",
+      "edition": "FI",
+      "packet": 11,
+      "dose": 25,
+      "arm": "shuffled",
+      "mode": {
+        "edges": [
+          false,
+          false
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 0,
+          "ranked": 1,
+          "available": 5,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        },
+        {
+          "learned": 1,
+          "ranked": 2,
+          "available": 7,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 2,
+          "tail": 1.0
+        }
+      ],
+      "frequency_inventory": [
+        12.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t129",
+      "edition": "EN",
+      "packet": 8,
+      "dose": 25,
+      "arm": "edge",
+      "mode": {
+        "edges": [
+          true,
+          true
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 3,
+          "ranked": 5,
+          "available": 3,
+          "true_holdout_hits": 1,
+          "hits": 8,
+          "total": 10,
+          "tail": 3.3275462962962965e-05
+        },
+        {
+          "learned": 4,
+          "ranked": 6,
+          "available": 4,
+          "true_holdout_hits": 2,
+          "hits": 5,
+          "total": 6,
+          "tail": 0.0018601190476190475
+        }
+      ],
+      "frequency_inventory": [
+        7.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t130",
+      "edition": "EN",
+      "packet": 13,
+      "dose": 50,
+      "arm": "interior",
+      "mode": {
+        "edges": [
+          false,
+          false
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 0,
+          "ranked": 1,
+          "available": 5,
+          "true_holdout_hits": 0,
+          "hits": 1,
+          "total": 1,
+          "tail": 0.3333333333333333
+        },
+        {
+          "learned": 0,
+          "ranked": 0,
+          "available": 8,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        }
+      ],
+      "frequency_inventory": [
+        13.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t131",
+      "edition": "EN",
+      "packet": 14,
+      "dose": 50,
+      "arm": "shuffled",
+      "mode": {
+        "edges": [
+          false,
+          false
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 1,
+          "ranked": 1,
+          "available": 5,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 1,
+          "tail": 1.0
+        },
+        {
+          "learned": 1,
+          "ranked": 1,
+          "available": 8,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        }
+      ],
+      "frequency_inventory": [
+        13.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t132",
+      "edition": "EN",
+      "packet": 3,
+      "dose": 25,
+      "arm": "shuffled",
+      "mode": {
+        "edges": [
+          false,
+          false
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 0,
+          "ranked": 0,
+          "available": 2,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        },
+        {
+          "learned": 0,
+          "ranked": 2,
+          "available": 5,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 1,
+          "tail": 1.0
+        }
+      ],
+      "frequency_inventory": [
+        7.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t133",
+      "edition": "FI",
+      "packet": 3,
+      "dose": 50,
+      "arm": "edge",
+      "mode": {
+        "edges": [
+          true,
+          true
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 7,
+          "ranked": 7,
+          "available": 7,
+          "true_holdout_hits": 8,
+          "hits": 8,
+          "total": 8,
+          "tail": 1.4880952380952381e-06
+        },
+        {
+          "learned": 8,
+          "ranked": 8,
+          "available": 8,
+          "true_holdout_hits": 12,
+          "hits": 12,
+          "total": 12,
+          "tail": 4.4735907831145924e-10
+        }
+      ],
+      "frequency_inventory": [
+        14.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t134",
+      "edition": "FI",
+      "packet": 13,
+      "dose": 50,
+      "arm": "interior",
+      "mode": {
+        "edges": [
+          false,
+          false
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 0,
+          "ranked": 0,
+          "available": 7,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        },
+        {
+          "learned": 0,
+          "ranked": 0,
+          "available": 7,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        }
+      ],
+      "frequency_inventory": [
+        13.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t135",
+      "edition": "EN",
+      "packet": 6,
+      "dose": 50,
+      "arm": "shuffled",
+      "mode": {
+        "edges": [
+          false,
+          false
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          true
+        ]
+      },
+      "truth": [
+        {
+          "learned": 0,
+          "ranked": 1,
+          "available": 6,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 1,
+          "tail": 1.0
+        },
+        {
+          "learned": 0,
+          "ranked": 1,
+          "available": 4,
+          "true_holdout_hits": 0,
+          "hits": 1,
+          "total": 1,
+          "tail": 0.25
+        }
+      ],
+      "frequency_inventory": [
+        10.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t136",
+      "edition": "EN",
+      "packet": 1,
+      "dose": 50,
+      "arm": "edge",
+      "mode": {
+        "edges": [
+          false,
+          false
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          true
+        ]
+      },
+      "truth": [
+        {
+          "learned": 5,
+          "ranked": 5,
+          "available": 5,
+          "true_holdout_hits": 1,
+          "hits": 1,
+          "total": 1,
+          "tail": 0.25
+        },
+        {
+          "learned": 5,
+          "ranked": 6,
+          "available": 5,
+          "true_holdout_hits": 6,
+          "hits": 7,
+          "total": 9,
+          "tail": 0.00028055555555555554
+        }
+      ],
+      "frequency_inventory": [
+        10.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t137",
+      "edition": "FI",
+      "packet": 12,
+      "dose": 25,
+      "arm": "edge",
+      "mode": {
+        "edges": [
+          false,
+          true
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 4,
+          "ranked": 4,
+          "available": 4,
+          "true_holdout_hits": 2,
+          "hits": 2,
+          "total": 2,
+          "tail": 0.03333333333333333
+        },
+        {
+          "learned": 6,
+          "ranked": 6,
+          "available": 6,
+          "true_holdout_hits": 4,
+          "hits": 4,
+          "total": 4,
+          "tail": 0.0006510416666666666
+        }
+      ],
+      "frequency_inventory": [
+        10.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t138",
+      "edition": "EN",
+      "packet": 10,
+      "dose": 50,
+      "arm": "edge",
+      "mode": {
+        "edges": [
+          false,
+          true
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          true
+        ]
+      },
+      "truth": [
+        {
+          "learned": 5,
+          "ranked": 6,
+          "available": 5,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        },
+        {
+          "learned": 7,
+          "ranked": 7,
+          "available": 7,
+          "true_holdout_hits": 8,
+          "hits": 8,
+          "total": 8,
+          "tail": 1.020408163265306e-06
+        }
+      ],
+      "frequency_inventory": [
+        12.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t139",
+      "edition": "FI",
+      "packet": 5,
+      "dose": 25,
+      "arm": "shuffled",
+      "mode": {
+        "edges": [
+          false,
+          false
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 2,
+          "ranked": 3,
+          "available": 5,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 2,
+          "tail": 1.0
+        },
+        {
+          "learned": 0,
+          "ranked": 0,
+          "available": 6,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        }
+      ],
+      "frequency_inventory": [
+        11.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t140",
+      "edition": "FI",
+      "packet": 9,
+      "dose": 50,
+      "arm": "interior",
+      "mode": {
+        "edges": [
+          false,
+          false
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 0,
+          "ranked": 0,
+          "available": 6,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        },
+        {
+          "learned": 0,
+          "ranked": 0,
+          "available": 7,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        }
+      ],
+      "frequency_inventory": [
+        13.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t141",
+      "edition": "FI",
+      "packet": 15,
+      "dose": 25,
+      "arm": "edge",
+      "mode": {
+        "edges": [
+          false,
+          true
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 6,
+          "ranked": 6,
+          "available": 6,
+          "true_holdout_hits": 2,
+          "hits": 2,
+          "total": 2,
+          "tail": 0.05
+        },
+        {
+          "learned": 5,
+          "ranked": 5,
+          "available": 5,
+          "true_holdout_hits": 3,
+          "hits": 3,
+          "total": 3,
+          "tail": 0.006666666666666667
+        }
+      ],
+      "frequency_inventory": [
+        11.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t142",
+      "edition": "EN",
+      "packet": 5,
+      "dose": 50,
+      "arm": "edge",
+      "mode": {
+        "edges": [
+          false,
+          true
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          true
+        ]
+      },
+      "truth": [
+        {
+          "learned": 6,
+          "ranked": 6,
+          "available": 6,
+          "true_holdout_hits": 1,
+          "hits": 1,
+          "total": 1,
+          "tail": 0.25
+        },
+        {
+          "learned": 6,
+          "ranked": 6,
+          "available": 6,
+          "true_holdout_hits": 7,
+          "hits": 7,
+          "total": 7,
+          "tail": 1.7178588607160037e-06
+        }
+      ],
+      "frequency_inventory": [
+        12.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t143",
+      "edition": "FI",
+      "packet": 1,
+      "dose": 50,
+      "arm": "interior",
+      "mode": {
+        "edges": [
+          false,
+          false
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 0,
+          "ranked": 0,
+          "available": 5,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        },
+        {
+          "learned": 0,
+          "ranked": 0,
+          "available": 7,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        }
+      ],
+      "frequency_inventory": [
+        12.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t144",
+      "edition": "EN",
+      "packet": 6,
+      "dose": 25,
+      "arm": "interior",
+      "mode": {
+        "edges": [
+          false,
+          false
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 0,
+          "ranked": 1,
+          "available": 2,
+          "true_holdout_hits": 0,
+          "hits": 3,
+          "total": 5,
+          "tail": 0.083125
+        },
+        {
+          "learned": 0,
+          "ranked": 0,
+          "available": 4,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        }
+      ],
+      "frequency_inventory": [
+        6.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t145",
+      "edition": "EN",
+      "packet": 7,
+      "dose": 50,
+      "arm": "interior",
+      "mode": {
+        "edges": [
+          false,
+          false
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 0,
+          "ranked": 1,
+          "available": 5,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        },
+        {
+          "learned": 0,
+          "ranked": 1,
+          "available": 5,
+          "true_holdout_hits": 0,
+          "hits": 4,
+          "total": 6,
+          "tail": 0.023716517857142856
+        }
+      ],
+      "frequency_inventory": [
+        10.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t146",
+      "edition": "FI",
+      "packet": 13,
+      "dose": 25,
+      "arm": "interior",
+      "mode": {
+        "edges": [
+          false,
+          false
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 0,
+          "ranked": 0,
+          "available": 4,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        },
+        {
+          "learned": 0,
+          "ranked": 0,
+          "available": 6,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        }
+      ],
+      "frequency_inventory": [
+        10.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t147",
+      "edition": "EN",
+      "packet": 15,
+      "dose": 50,
+      "arm": "shuffled",
+      "mode": {
+        "edges": [
+          false,
+          false
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 0,
+          "ranked": 1,
+          "available": 6,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 2,
+          "tail": 1.0
+        },
+        {
+          "learned": 2,
+          "ranked": 2,
+          "available": 7,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        }
+      ],
+      "frequency_inventory": [
+        13.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t148",
+      "edition": "FI",
+      "packet": 8,
+      "dose": 25,
+      "arm": "edge",
+      "mode": {
+        "edges": [
+          true,
+          true
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 7,
+          "ranked": 7,
+          "available": 7,
+          "true_holdout_hits": 3,
+          "hits": 3,
+          "total": 3,
+          "tail": 0.0020833333333333333
+        },
+        {
+          "learned": 6,
+          "ranked": 6,
+          "available": 6,
+          "true_holdout_hits": 3,
+          "hits": 3,
+          "total": 3,
+          "tail": 0.0022222222222222222
+        }
+      ],
+      "frequency_inventory": [
+        13.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t149",
+      "edition": "EN",
+      "packet": 7,
+      "dose": 50,
+      "arm": "edge",
+      "mode": {
+        "edges": [
+          true,
+          true
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          true,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 5,
+          "ranked": 6,
+          "available": 5,
+          "true_holdout_hits": 5,
+          "hits": 5,
+          "total": 5,
+          "tail": 0.00043402777777777775
+        },
+        {
+          "learned": 5,
+          "ranked": 6,
+          "available": 5,
+          "true_holdout_hits": 4,
+          "hits": 8,
+          "total": 10,
+          "tail": 6.385685651811745e-05
+        }
+      ],
+      "frequency_inventory": [
+        10.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t150",
+      "edition": "FI",
+      "packet": 5,
+      "dose": 25,
+      "arm": "interior",
+      "mode": {
+        "edges": [
+          false,
+          false
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 0,
+          "ranked": 0,
+          "available": 5,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        },
+        {
+          "learned": 0,
+          "ranked": 0,
+          "available": 6,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        }
+      ],
+      "frequency_inventory": [
+        11.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t151",
+      "edition": "EN",
+      "packet": 3,
+      "dose": 50,
+      "arm": "edge",
+      "mode": {
+        "edges": [
+          false,
+          true
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          true
+        ]
+      },
+      "truth": [
+        {
+          "learned": 3,
+          "ranked": 4,
+          "available": 3,
+          "true_holdout_hits": 2,
+          "hits": 2,
+          "total": 2,
+          "tail": 0.0625
+        },
+        {
+          "learned": 6,
+          "ranked": 7,
+          "available": 6,
+          "true_holdout_hits": 5,
+          "hits": 5,
+          "total": 5,
+          "tail": 8.818342151675486e-05
+        }
+      ],
+      "frequency_inventory": [
+        9.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t152",
+      "edition": "EN",
+      "packet": 2,
+      "dose": 50,
+      "arm": "interior",
+      "mode": {
+        "edges": [
+          false,
+          false
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 0,
+          "ranked": 1,
+          "available": 4,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        },
+        {
+          "learned": 0,
+          "ranked": 0,
+          "available": 7,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        }
+      ],
+      "frequency_inventory": [
+        11.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t153",
+      "edition": "FI",
+      "packet": 8,
+      "dose": 25,
+      "arm": "interior",
+      "mode": {
+        "edges": [
+          false,
+          false
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 0,
+          "ranked": 0,
+          "available": 7,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        },
+        {
+          "learned": 0,
+          "ranked": 0,
+          "available": 6,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        }
+      ],
+      "frequency_inventory": [
+        13.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t154",
+      "edition": "FI",
+      "packet": 0,
+      "dose": 25,
+      "arm": "shuffled",
+      "mode": {
+        "edges": [
+          false,
+          false
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 1,
+          "ranked": 2,
+          "available": 6,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 1,
+          "tail": 1.0
+        },
+        {
+          "learned": 0,
+          "ranked": 0,
+          "available": 7,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        }
+      ],
+      "frequency_inventory": [
+        13.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t155",
+      "edition": "EN",
+      "packet": 13,
+      "dose": 25,
+      "arm": "interior",
+      "mode": {
+        "edges": [
+          false,
+          false
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 0,
+          "ranked": 1,
+          "available": 3,
+          "true_holdout_hits": 0,
+          "hits": 1,
+          "total": 1,
+          "tail": 0.3333333333333333
+        },
+        {
+          "learned": 0,
+          "ranked": 0,
+          "available": 6,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        }
+      ],
+      "frequency_inventory": [
+        9.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t156",
+      "edition": "EN",
+      "packet": 8,
+      "dose": 50,
+      "arm": "interior",
+      "mode": {
+        "edges": [
+          false,
+          false
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 0,
+          "ranked": 2,
+          "available": 6,
+          "true_holdout_hits": 0,
+          "hits": 7,
+          "total": 9,
+          "tail": 0.0001470871913580247
+        },
+        {
+          "learned": 0,
+          "ranked": 2,
+          "available": 5,
+          "true_holdout_hits": 0,
+          "hits": 3,
+          "total": 4,
+          "tail": 0.03571428571428571
+        }
+      ],
+      "frequency_inventory": [
+        11.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t157",
+      "edition": "FI",
+      "packet": 6,
+      "dose": 50,
+      "arm": "edge",
+      "mode": {
+        "edges": [
+          true,
+          true
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 6,
+          "ranked": 6,
+          "available": 6,
+          "true_holdout_hits": 9,
+          "hits": 9,
+          "total": 9,
+          "tail": 7.045905483405483e-08
+        },
+        {
+          "learned": 7,
+          "ranked": 7,
+          "available": 7,
+          "true_holdout_hits": 15,
+          "hits": 15,
+          "total": 15,
+          "tail": 7.535204475308642e-13
+        }
+      ],
+      "frequency_inventory": [
+        13.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t158",
+      "edition": "EN",
+      "packet": 10,
+      "dose": 25,
+      "arm": "shuffled",
+      "mode": {
+        "edges": [
+          false,
+          false
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 0,
+          "ranked": 1,
+          "available": 2,
+          "true_holdout_hits": 0,
+          "hits": 1,
+          "total": 3,
+          "tail": 0.4375
+        },
+        {
+          "learned": 1,
+          "ranked": 2,
+          "available": 6,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        }
+      ],
+      "frequency_inventory": [
+        8.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t159",
+      "edition": "EN",
+      "packet": 8,
+      "dose": 25,
+      "arm": "shuffled",
+      "mode": {
+        "edges": [
+          false,
+          false
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 1,
+          "ranked": 3,
+          "available": 3,
+          "true_holdout_hits": 0,
+          "hits": 1,
+          "total": 2,
+          "tail": 0.4
+        },
+        {
+          "learned": 0,
+          "ranked": 0,
+          "available": 4,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        }
+      ],
+      "frequency_inventory": [
+        7.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t160",
+      "edition": "EN",
+      "packet": 5,
+      "dose": 50,
+      "arm": "shuffled",
+      "mode": {
+        "edges": [
+          false,
+          false
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 1,
+          "ranked": 1,
+          "available": 6,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        },
+        {
+          "learned": 2,
+          "ranked": 3,
+          "available": 6,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 2,
+          "tail": 1.0
+        }
+      ],
+      "frequency_inventory": [
+        12.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t161",
+      "edition": "EN",
+      "packet": 7,
+      "dose": 25,
+      "arm": "interior",
+      "mode": {
+        "edges": [
+          false,
+          false
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 0,
+          "ranked": 1,
+          "available": 4,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        },
+        {
+          "learned": 0,
+          "ranked": 1,
+          "available": 3,
+          "true_holdout_hits": 0,
+          "hits": 4,
+          "total": 6,
+          "tail": 0.023716517857142856
+        }
+      ],
+      "frequency_inventory": [
+        7.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t162",
+      "edition": "FI",
+      "packet": 2,
+      "dose": 50,
+      "arm": "shuffled",
+      "mode": {
+        "edges": [
+          false,
+          false
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 1,
+          "ranked": 1,
+          "available": 7,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 1,
+          "tail": 1.0
+        },
+        {
+          "learned": 0,
+          "ranked": 1,
+          "available": 6,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        }
+      ],
+      "frequency_inventory": [
+        13.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t163",
+      "edition": "FI",
+      "packet": 6,
+      "dose": 25,
+      "arm": "interior",
+      "mode": {
+        "edges": [
+          false,
+          false
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 0,
+          "ranked": 0,
+          "available": 5,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        },
+        {
+          "learned": 0,
+          "ranked": 0,
+          "available": 6,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        }
+      ],
+      "frequency_inventory": [
+        11.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t164",
+      "edition": "FI",
+      "packet": 10,
+      "dose": 50,
+      "arm": "edge",
+      "mode": {
+        "edges": [
+          true,
+          true
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 6,
+          "ranked": 6,
+          "available": 6,
+          "true_holdout_hits": 5,
+          "hits": 5,
+          "total": 5,
+          "tail": 0.00022222222222222223
+        },
+        {
+          "learned": 7,
+          "ranked": 7,
+          "available": 7,
+          "true_holdout_hits": 16,
+          "hits": 16,
+          "total": 16,
+          "tail": 6.165167297979798e-12
+        }
+      ],
+      "frequency_inventory": [
+        13.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t165",
+      "edition": "FI",
+      "packet": 3,
+      "dose": 25,
+      "arm": "edge",
+      "mode": {
+        "edges": [
+          false,
+          true
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 5,
+          "ranked": 5,
+          "available": 5,
+          "true_holdout_hits": 2,
+          "hits": 2,
+          "total": 2,
+          "tail": 0.027777777777777776
+        },
+        {
+          "learned": 5,
+          "ranked": 5,
+          "available": 5,
+          "true_holdout_hits": 5,
+          "hits": 5,
+          "total": 5,
+          "tail": 0.0001984126984126984
+        }
+      ],
+      "frequency_inventory": [
+        10.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t166",
+      "edition": "FI",
+      "packet": 8,
+      "dose": 50,
+      "arm": "edge",
+      "mode": {
+        "edges": [
+          true,
+          true
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 7,
+          "ranked": 7,
+          "available": 7,
+          "true_holdout_hits": 4,
+          "hits": 4,
+          "total": 4,
+          "tail": 0.0003968253968253968
+        },
+        {
+          "learned": 7,
+          "ranked": 7,
+          "available": 7,
+          "true_holdout_hits": 12,
+          "hits": 12,
+          "total": 12,
+          "tail": 5.2724462800993416e-11
+        }
+      ],
+      "frequency_inventory": [
+        14.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t167",
+      "edition": "EN",
+      "packet": 4,
+      "dose": 25,
+      "arm": "interior",
+      "mode": {
+        "edges": [
+          true,
+          false
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 0,
+          "ranked": 2,
+          "available": 4,
+          "true_holdout_hits": 0,
+          "hits": 8,
+          "total": 9,
+          "tail": 1.1666666666666666e-05
+        },
+        {
+          "learned": 0,
+          "ranked": 0,
+          "available": 3,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        }
+      ],
+      "frequency_inventory": [
+        7.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t168",
+      "edition": "FI",
+      "packet": 11,
+      "dose": 50,
+      "arm": "shuffled",
+      "mode": {
+        "edges": [
+          false,
+          false
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 0,
+          "ranked": 0,
+          "available": 5,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        },
+        {
+          "learned": 1,
+          "ranked": 1,
+          "available": 7,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        }
+      ],
+      "frequency_inventory": [
+        12.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t169",
+      "edition": "FI",
+      "packet": 15,
+      "dose": 50,
+      "arm": "interior",
+      "mode": {
+        "edges": [
+          false,
+          false
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 0,
+          "ranked": 0,
+          "available": 7,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        },
+        {
+          "learned": 0,
+          "ranked": 0,
+          "available": 6,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        }
+      ],
+      "frequency_inventory": [
+        13.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t170",
+      "edition": "EN",
+      "packet": 13,
+      "dose": 50,
+      "arm": "shuffled",
+      "mode": {
+        "edges": [
+          false,
+          false
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 0,
+          "ranked": 1,
+          "available": 5,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 1,
+          "tail": 1.0
+        },
+        {
+          "learned": 0,
+          "ranked": 1,
+          "available": 8,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        }
+      ],
+      "frequency_inventory": [
+        13.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t171",
+      "edition": "FI",
+      "packet": 6,
+      "dose": 50,
+      "arm": "shuffled",
+      "mode": {
+        "edges": [
+          false,
+          false
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 0,
+          "ranked": 0,
+          "available": 6,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        },
+        {
+          "learned": 2,
+          "ranked": 3,
+          "available": 7,
+          "true_holdout_hits": 3,
+          "hits": 3,
+          "total": 5,
+          "tail": 0.05472222222222222
+        }
+      ],
+      "frequency_inventory": [
+        13.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t172",
+      "edition": "FI",
+      "packet": 5,
+      "dose": 50,
+      "arm": "interior",
+      "mode": {
+        "edges": [
+          false,
+          false
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 0,
+          "ranked": 0,
+          "available": 7,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        },
+        {
+          "learned": 0,
+          "ranked": 0,
+          "available": 7,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        }
+      ],
+      "frequency_inventory": [
+        14.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t173",
+      "edition": "FI",
+      "packet": 4,
+      "dose": 25,
+      "arm": "shuffled",
+      "mode": {
+        "edges": [
+          false,
+          false
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 0,
+          "ranked": 0,
+          "available": 4,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        },
+        {
+          "learned": 0,
+          "ranked": 1,
+          "available": 5,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        }
+      ],
+      "frequency_inventory": [
+        9.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t174",
+      "edition": "EN",
+      "packet": 1,
+      "dose": 25,
+      "arm": "shuffled",
+      "mode": {
+        "edges": [
+          false,
+          false
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 0,
+          "ranked": 0,
+          "available": 3,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        },
+        {
+          "learned": 1,
+          "ranked": 1,
+          "available": 4,
+          "true_holdout_hits": 1,
+          "hits": 1,
+          "total": 1,
+          "tail": 0.16666666666666666
+        }
+      ],
+      "frequency_inventory": [
+        7.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t175",
+      "edition": "EN",
+      "packet": 12,
+      "dose": 25,
+      "arm": "shuffled",
+      "mode": {
+        "edges": [
+          false,
+          false
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 0,
+          "ranked": 1,
+          "available": 1,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 1,
+          "tail": 1.0
+        },
+        {
+          "learned": 0,
+          "ranked": 1,
+          "available": 5,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        }
+      ],
+      "frequency_inventory": [
+        6.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t176",
+      "edition": "EN",
+      "packet": 9,
+      "dose": 25,
+      "arm": "edge",
+      "mode": {
+        "edges": [
+          false,
+          false
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 2,
+          "ranked": 2,
+          "available": 2,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        },
+        {
+          "learned": 4,
+          "ranked": 4,
+          "available": 4,
+          "true_holdout_hits": 1,
+          "hits": 1,
+          "total": 1,
+          "tail": 0.14285714285714285
+        }
+      ],
+      "frequency_inventory": [
+        6.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t177",
+      "edition": "FI",
+      "packet": 2,
+      "dose": 50,
+      "arm": "edge",
+      "mode": {
+        "edges": [
+          true,
+          true
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 7,
+          "ranked": 7,
+          "available": 7,
+          "true_holdout_hits": 6,
+          "hits": 6,
+          "total": 6,
+          "tail": 1.9290123456790123e-05
+        },
+        {
+          "learned": 6,
+          "ranked": 6,
+          "available": 6,
+          "true_holdout_hits": 11,
+          "hits": 11,
+          "total": 11,
+          "tail": 2.1870888273004676e-09
+        }
+      ],
+      "frequency_inventory": [
+        13.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t178",
+      "edition": "FI",
+      "packet": 11,
+      "dose": 25,
+      "arm": "edge",
+      "mode": {
+        "edges": [
+          true,
+          true
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 5,
+          "ranked": 5,
+          "available": 5,
+          "true_holdout_hits": 5,
+          "hits": 5,
+          "total": 5,
+          "tail": 4.1649312786339026e-05
+        },
+        {
+          "learned": 7,
+          "ranked": 7,
+          "available": 7,
+          "true_holdout_hits": 3,
+          "hits": 3,
+          "total": 3,
+          "tail": 0.001984126984126984
+        }
+      ],
+      "frequency_inventory": [
+        12.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t179",
+      "edition": "EN",
+      "packet": 15,
+      "dose": 25,
+      "arm": "interior",
+      "mode": {
+        "edges": [
+          false,
+          false
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 0,
+          "ranked": 1,
+          "available": 3,
+          "true_holdout_hits": 0,
+          "hits": 3,
+          "total": 4,
+          "tail": 0.032
+        },
+        {
+          "learned": 0,
+          "ranked": 0,
+          "available": 5,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        }
+      ],
+      "frequency_inventory": [
+        8.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t180",
+      "edition": "FI",
+      "packet": 15,
+      "dose": 50,
+      "arm": "shuffled",
+      "mode": {
+        "edges": [
+          false,
+          false
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 0,
+          "ranked": 0,
+          "available": 7,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        },
+        {
+          "learned": 0,
+          "ranked": 0,
+          "available": 6,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        }
+      ],
+      "frequency_inventory": [
+        13.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t181",
+      "edition": "EN",
+      "packet": 4,
+      "dose": 50,
+      "arm": "edge",
+      "mode": {
+        "edges": [
+          true,
+          true
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 5,
+          "ranked": 7,
+          "available": 5,
+          "true_holdout_hits": 1,
+          "hits": 8,
+          "total": 9,
+          "tail": 1.3181584362139918e-05
+        },
+        {
+          "learned": 5,
+          "ranked": 5,
+          "available": 5,
+          "true_holdout_hits": 7,
+          "hits": 7,
+          "total": 7,
+          "tail": 7.2337962962962966e-06
+        }
+      ],
+      "frequency_inventory": [
+        10.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t182",
+      "edition": "FI",
+      "packet": 3,
+      "dose": 50,
+      "arm": "shuffled",
+      "mode": {
+        "edges": [
+          false,
+          false
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 2,
+          "ranked": 2,
+          "available": 7,
+          "true_holdout_hits": 1,
+          "hits": 1,
+          "total": 1,
+          "tail": 0.25
+        },
+        {
+          "learned": 0,
+          "ranked": 0,
+          "available": 8,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        }
+      ],
+      "frequency_inventory": [
+        14.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t183",
+      "edition": "FI",
+      "packet": 14,
+      "dose": 50,
+      "arm": "shuffled",
+      "mode": {
+        "edges": [
+          false,
+          false
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 0,
+          "ranked": 0,
+          "available": 5,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        },
+        {
+          "learned": 0,
+          "ranked": 0,
+          "available": 7,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        }
+      ],
+      "frequency_inventory": [
+        12.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t184",
+      "edition": "EN",
+      "packet": 1,
+      "dose": 25,
+      "arm": "edge",
+      "mode": {
+        "edges": [
+          false,
+          false
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 3,
+          "ranked": 3,
+          "available": 3,
+          "true_holdout_hits": 1,
+          "hits": 1,
+          "total": 1,
+          "tail": 0.25
+        },
+        {
+          "learned": 4,
+          "ranked": 5,
+          "available": 4,
+          "true_holdout_hits": 3,
+          "hits": 4,
+          "total": 6,
+          "tail": 0.020634920634920634
+        }
+      ],
+      "frequency_inventory": [
+        7.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t185",
+      "edition": "FI",
+      "packet": 4,
+      "dose": 50,
+      "arm": "edge",
+      "mode": {
+        "edges": [
+          true,
+          true
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          true,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 8,
+          "ranked": 8,
+          "available": 8,
+          "true_holdout_hits": 12,
+          "hits": 12,
+          "total": 12,
+          "tail": 6.123848716441309e-10
+        },
+        {
+          "learned": 6,
+          "ranked": 6,
+          "available": 6,
+          "true_holdout_hits": 9,
+          "hits": 9,
+          "total": 9,
+          "tail": 3.4446649029982366e-07
+        }
+      ],
+      "frequency_inventory": [
+        13.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t186",
+      "edition": "EN",
+      "packet": 2,
+      "dose": 50,
+      "arm": "edge",
+      "mode": {
+        "edges": [
+          false,
+          true
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          true
+        ]
+      },
+      "truth": [
+        {
+          "learned": 4,
+          "ranked": 5,
+          "available": 4,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        },
+        {
+          "learned": 7,
+          "ranked": 7,
+          "available": 7,
+          "true_holdout_hits": 5,
+          "hits": 5,
+          "total": 5,
+          "tail": 0.0002380952380952381
+        }
+      ],
+      "frequency_inventory": [
+        11.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t187",
+      "edition": "EN",
+      "packet": 11,
+      "dose": 25,
+      "arm": "edge",
+      "mode": {
+        "edges": [
+          false,
+          true
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          true
+        ]
+      },
+      "truth": [
+        {
+          "learned": 0,
+          "ranked": 2,
+          "available": 0,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        },
+        {
+          "learned": 5,
+          "ranked": 6,
+          "available": 5,
+          "true_holdout_hits": 5,
+          "hits": 5,
+          "total": 5,
+          "tail": 0.00011337868480725624
+        }
+      ],
+      "frequency_inventory": [
+        5.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t188",
+      "edition": "FI",
+      "packet": 1,
+      "dose": 50,
+      "arm": "edge",
+      "mode": {
+        "edges": [
+          true,
+          true
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 5,
+          "ranked": 5,
+          "available": 5,
+          "true_holdout_hits": 7,
+          "hits": 7,
+          "total": 7,
+          "tail": 4.409171075837742e-06
+        },
+        {
+          "learned": 7,
+          "ranked": 7,
+          "available": 7,
+          "true_holdout_hits": 8,
+          "hits": 8,
+          "total": 8,
+          "tail": 2.449539486576524e-07
+        }
+      ],
+      "frequency_inventory": [
+        12.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t189",
+      "edition": "FI",
+      "packet": 5,
+      "dose": 50,
+      "arm": "edge",
+      "mode": {
+        "edges": [
+          true,
+          true
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 7,
+          "ranked": 7,
+          "available": 7,
+          "true_holdout_hits": 9,
+          "hits": 9,
+          "total": 9,
+          "tail": 1.0416666666666667e-06
+        },
+        {
+          "learned": 7,
+          "ranked": 7,
+          "available": 7,
+          "true_holdout_hits": 8,
+          "hits": 8,
+          "total": 8,
+          "tail": 3.968253968253968e-06
+        }
+      ],
+      "frequency_inventory": [
+        14.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t190",
+      "edition": "FI",
+      "packet": 3,
+      "dose": 25,
+      "arm": "shuffled",
+      "mode": {
+        "edges": [
+          false,
+          false
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 0,
+          "ranked": 0,
+          "available": 5,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        },
+        {
+          "learned": 0,
+          "ranked": 0,
+          "available": 5,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        }
+      ],
+      "frequency_inventory": [
+        10.0,
+        16
+      ]
+    },
+    {
+      "ticket": "t191",
+      "edition": "FI",
+      "packet": 0,
+      "dose": 50,
+      "arm": "shuffled",
+      "mode": {
+        "edges": [
+          false,
+          false
+        ],
+        "no_cut": [
+          false,
+          false
+        ],
+        "frequency": [
+          false,
+          false
+        ]
+      },
+      "truth": [
+        {
+          "learned": 0,
+          "ranked": 1,
+          "available": 8,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 0,
+          "tail": 1.0
+        },
+        {
+          "learned": 0,
+          "ranked": 1,
+          "available": 7,
+          "true_holdout_hits": 0,
+          "hits": 0,
+          "total": 2,
+          "tail": 1.0
+        }
+      ],
+      "frequency_inventory": [
+        14.0,
+        16
+      ]
+    }
+  ],
+  "replay_seconds": 3.223857
+}
