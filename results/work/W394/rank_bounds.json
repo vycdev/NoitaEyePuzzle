@@ -1,0 +1,912 @@
+{
+  "utc_start": "2026-12-05T07:02:50Z",
+  "source_alphabets": {
+    "letters_space": "ABCDEFGHIJKLMNOPQRSTUVWXYZÅÄÖ ",
+    "with_digits_punctuation": "ABCDEFGHIJKLMNOPQRSTUVWXYZÅÄÖ !\"'(),-.0123456789:;?"
+  },
+  "inputs": [
+    {
+      "path": "data/derived/messages.json",
+      "bytes": 834847,
+      "sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08"
+    },
+    {
+      "path": "data/derived/trigrams.csv",
+      "bytes": 22756,
+      "sha256": "5b29cbef844adecf90b8c77ee9f9a47b125c26d78c91017bce0d432a6d38a466"
+    },
+    {
+      "path": "scripts/work/W394/rank_bounds.py",
+      "bytes": 8355,
+      "sha256": "d11851f42c75e68844d9c9abcbb0f666c5f7e0ac60cd57f08003cd57579fed7d"
+    }
+  ],
+  "seed": 394120531,
+  "fixed_phase_schedule": {
+    "ascending-reset": {
+      "letters_space": {
+        "groups": {
+          "SLIME": {
+            "lower_bound": 52,
+            "labels_contributing": 34
+          },
+          "BLOOD": {
+            "lower_bound": 43,
+            "labels_contributing": 30
+          },
+          "SAND": {
+            "lower_bound": 60,
+            "labels_contributing": 46
+          },
+          "CHAOTICPOLYMORPH": {
+            "lower_bound": 49,
+            "labels_contributing": 41
+          }
+        },
+        "lower_bound": 204
+      },
+      "with_digits_punctuation": {
+        "groups": {
+          "SLIME": {
+            "lower_bound": 4,
+            "labels_contributing": 3
+          },
+          "BLOOD": {
+            "lower_bound": 0,
+            "labels_contributing": 0
+          },
+          "SAND": {
+            "lower_bound": 4,
+            "labels_contributing": 4
+          },
+          "CHAOTICPOLYMORPH": {
+            "lower_bound": 0,
+            "labels_contributing": 0
+          }
+        },
+        "lower_bound": 8
+      }
+    },
+    "descending-reset": {
+      "letters_space": {
+        "groups": {
+          "SLIME": {
+            "lower_bound": 55,
+            "labels_contributing": 40
+          },
+          "BLOOD": {
+            "lower_bound": 60,
+            "labels_contributing": 46
+          },
+          "SAND": {
+            "lower_bound": 43,
+            "labels_contributing": 30
+          },
+          "CHAOTICPOLYMORPH": {
+            "lower_bound": 49,
+            "labels_contributing": 31
+          }
+        },
+        "lower_bound": 207
+      },
+      "with_digits_punctuation": {
+        "groups": {
+          "SLIME": {
+            "lower_bound": 0,
+            "labels_contributing": 0
+          },
+          "BLOOD": {
+            "lower_bound": 4,
+            "labels_contributing": 4
+          },
+          "SAND": {
+            "lower_bound": 0,
+            "labels_contributing": 0
+          },
+          "CHAOTICPOLYMORPH": {
+            "lower_bound": 1,
+            "labels_contributing": 1
+          }
+        },
+        "lower_bound": 5
+      }
+    },
+    "ascending-carry": {
+      "letters_space": {
+        "groups": {
+          "SLIME": {
+            "lower_bound": 59,
+            "labels_contributing": 35
+          },
+          "BLOOD": {
+            "lower_bound": 44,
+            "labels_contributing": 30
+          },
+          "SAND": {
+            "lower_bound": 60,
+            "labels_contributing": 46
+          },
+          "CHAOTICPOLYMORPH": {
+            "lower_bound": 49,
+            "labels_contributing": 41
+          }
+        },
+        "lower_bound": 212
+      },
+      "with_digits_punctuation": {
+        "groups": {
+          "SLIME": {
+            "lower_bound": 2,
+            "labels_contributing": 1
+          },
+          "BLOOD": {
+            "lower_bound": 0,
+            "labels_contributing": 0
+          },
+          "SAND": {
+            "lower_bound": 4,
+            "labels_contributing": 4
+          },
+          "CHAOTICPOLYMORPH": {
+            "lower_bound": 0,
+            "labels_contributing": 0
+          }
+        },
+        "lower_bound": 6
+      }
+    },
+    "descending-carry": {
+      "letters_space": {
+        "groups": {
+          "SLIME": {
+            "lower_bound": 55,
+            "labels_contributing": 40
+          },
+          "BLOOD": {
+            "lower_bound": 60,
+            "labels_contributing": 46
+          },
+          "SAND": {
+            "lower_bound": 44,
+            "labels_contributing": 30
+          },
+          "CHAOTICPOLYMORPH": {
+            "lower_bound": 47,
+            "labels_contributing": 30
+          }
+        },
+        "lower_bound": 206
+      },
+      "with_digits_punctuation": {
+        "groups": {
+          "SLIME": {
+            "lower_bound": 0,
+            "labels_contributing": 0
+          },
+          "BLOOD": {
+            "lower_bound": 4,
+            "labels_contributing": 4
+          },
+          "SAND": {
+            "lower_bound": 0,
+            "labels_contributing": 0
+          },
+          "CHAOTICPOLYMORPH": {
+            "lower_bound": 2,
+            "labels_contributing": 2
+          }
+        },
+        "lower_bound": 6
+      }
+    },
+    "name-reset": {
+      "letters_space": {
+        "groups": {
+          "SLIME": {
+            "lower_bound": 55,
+            "labels_contributing": 40
+          },
+          "BLOOD": {
+            "lower_bound": 46,
+            "labels_contributing": 33
+          },
+          "SAND": {
+            "lower_bound": 60,
+            "labels_contributing": 46
+          },
+          "CHAOTICPOLYMORPH": {
+            "lower_bound": 48,
+            "labels_contributing": 36
+          }
+        },
+        "lower_bound": 209
+      },
+      "with_digits_punctuation": {
+        "groups": {
+          "SLIME": {
+            "lower_bound": 0,
+            "labels_contributing": 0
+          },
+          "BLOOD": {
+            "lower_bound": 2,
+            "labels_contributing": 2
+          },
+          "SAND": {
+            "lower_bound": 4,
+            "labels_contributing": 4
+          },
+          "CHAOTICPOLYMORPH": {
+            "lower_bound": 1,
+            "labels_contributing": 1
+          }
+        },
+        "lower_bound": 7
+      }
+    },
+    "name-carry": {
+      "letters_space": {
+        "groups": {
+          "SLIME": {
+            "lower_bound": 55,
+            "labels_contributing": 40
+          },
+          "BLOOD": {
+            "lower_bound": 57,
+            "labels_contributing": 38
+          },
+          "SAND": {
+            "lower_bound": 60,
+            "labels_contributing": 46
+          },
+          "CHAOTICPOLYMORPH": {
+            "lower_bound": 49,
+            "labels_contributing": 37
+          }
+        },
+        "lower_bound": 221
+      },
+      "with_digits_punctuation": {
+        "groups": {
+          "SLIME": {
+            "lower_bound": 0,
+            "labels_contributing": 0
+          },
+          "BLOOD": {
+            "lower_bound": 1,
+            "labels_contributing": 1
+          },
+          "SAND": {
+            "lower_bound": 4,
+            "labels_contributing": 4
+          },
+          "CHAOTICPOLYMORPH": {
+            "lower_bound": 1,
+            "labels_contributing": 1
+          }
+        },
+        "lower_bound": 6
+      }
+    }
+  },
+  "shared_native_ordinals": {
+    "letters_space": {
+      "groups": {
+        "0": {
+          "room_rates": 17,
+          "all_nonzero_rates": 0,
+          "zero_step": 0
+        },
+        "1": {
+          "room_rates": 41,
+          "all_nonzero_rates": 0,
+          "zero_step": 0
+        },
+        "2": {
+          "room_rates": 47,
+          "all_nonzero_rates": 0,
+          "zero_step": 0
+        },
+        "3": {
+          "room_rates": 49,
+          "all_nonzero_rates": 0,
+          "zero_step": 0
+        },
+        "4": {
+          "room_rates": 13,
+          "all_nonzero_rates": 0,
+          "zero_step": 0
+        },
+        "5": {
+          "room_rates": 0,
+          "all_nonzero_rates": 0,
+          "zero_step": 0
+        }
+      },
+      "lower_bounds": {
+        "room_rates": 167,
+        "all_nonzero_rates": 0,
+        "zero_step": 0
+      }
+    },
+    "with_digits_punctuation": {
+      "groups": {
+        "0": {
+          "room_rates": 0,
+          "all_nonzero_rates": 0,
+          "zero_step": 0
+        },
+        "1": {
+          "room_rates": 0,
+          "all_nonzero_rates": 0,
+          "zero_step": 0
+        },
+        "2": {
+          "room_rates": 0,
+          "all_nonzero_rates": 0,
+          "zero_step": 0
+        },
+        "3": {
+          "room_rates": 0,
+          "all_nonzero_rates": 0,
+          "zero_step": 0
+        },
+        "4": {
+          "room_rates": 0,
+          "all_nonzero_rates": 0,
+          "zero_step": 0
+        },
+        "5": {
+          "room_rates": 0,
+          "all_nonzero_rates": 0,
+          "zero_step": 0
+        }
+      },
+      "lower_bounds": {
+        "room_rates": 0,
+        "all_nonzero_rates": 0,
+        "zero_step": 0
+      }
+    }
+  },
+  "separate_native_pairs": {
+    "letters_space": {
+      "groups": {
+        "E1-0": {
+          "room_rates": 1,
+          "all_nonzero_rates": 0,
+          "zero_step": 0
+        },
+        "E1-1": {
+          "room_rates": 1,
+          "all_nonzero_rates": 0,
+          "zero_step": 0
+        },
+        "E1-2": {
+          "room_rates": 1,
+          "all_nonzero_rates": 0,
+          "zero_step": 0
+        },
+        "E1-3": {
+          "room_rates": 0,
+          "all_nonzero_rates": 0,
+          "zero_step": 0
+        },
+        "W1-0": {
+          "room_rates": 1,
+          "all_nonzero_rates": 0,
+          "zero_step": 0
+        },
+        "W1-1": {
+          "room_rates": 1,
+          "all_nonzero_rates": 0,
+          "zero_step": 0
+        },
+        "W1-2": {
+          "room_rates": 1,
+          "all_nonzero_rates": 0,
+          "zero_step": 0
+        },
+        "W1-3": {
+          "room_rates": 1,
+          "all_nonzero_rates": 0,
+          "zero_step": 0
+        },
+        "E2-0": {
+          "room_rates": 1,
+          "all_nonzero_rates": 0,
+          "zero_step": 0
+        },
+        "E2-1": {
+          "room_rates": 1,
+          "all_nonzero_rates": 0,
+          "zero_step": 0
+        },
+        "E2-2": {
+          "room_rates": 0,
+          "all_nonzero_rates": 0,
+          "zero_step": 0
+        },
+        "E2-3": {
+          "room_rates": 2,
+          "all_nonzero_rates": 0,
+          "zero_step": 0
+        },
+        "E2-4": {
+          "room_rates": 0,
+          "all_nonzero_rates": 0,
+          "zero_step": 0
+        },
+        "W2-0": {
+          "room_rates": 0,
+          "all_nonzero_rates": 0,
+          "zero_step": 0
+        },
+        "W2-1": {
+          "room_rates": 1,
+          "all_nonzero_rates": 0,
+          "zero_step": 0
+        },
+        "W2-2": {
+          "room_rates": 1,
+          "all_nonzero_rates": 0,
+          "zero_step": 0
+        },
+        "W2-3": {
+          "room_rates": 0,
+          "all_nonzero_rates": 0,
+          "zero_step": 0
+        },
+        "E3-0": {
+          "room_rates": 1,
+          "all_nonzero_rates": 0,
+          "zero_step": 0
+        },
+        "E3-1": {
+          "room_rates": 0,
+          "all_nonzero_rates": 0,
+          "zero_step": 0
+        },
+        "E3-2": {
+          "room_rates": 0,
+          "all_nonzero_rates": 0,
+          "zero_step": 0
+        },
+        "E3-3": {
+          "room_rates": 0,
+          "all_nonzero_rates": 0,
+          "zero_step": 0
+        },
+        "E3-4": {
+          "room_rates": 1,
+          "all_nonzero_rates": 0,
+          "zero_step": 0
+        },
+        "E3-5": {
+          "room_rates": 0,
+          "all_nonzero_rates": 0,
+          "zero_step": 0
+        },
+        "W3-0": {
+          "room_rates": 0,
+          "all_nonzero_rates": 0,
+          "zero_step": 0
+        },
+        "W3-1": {
+          "room_rates": 0,
+          "all_nonzero_rates": 0,
+          "zero_step": 0
+        },
+        "W3-2": {
+          "room_rates": 0,
+          "all_nonzero_rates": 0,
+          "zero_step": 0
+        },
+        "W3-3": {
+          "room_rates": 1,
+          "all_nonzero_rates": 0,
+          "zero_step": 0
+        },
+        "W3-4": {
+          "room_rates": 0,
+          "all_nonzero_rates": 0,
+          "zero_step": 0
+        },
+        "E4-0": {
+          "room_rates": 1,
+          "all_nonzero_rates": 0,
+          "zero_step": 0
+        },
+        "E4-1": {
+          "room_rates": 1,
+          "all_nonzero_rates": 0,
+          "zero_step": 0
+        },
+        "E4-2": {
+          "room_rates": 1,
+          "all_nonzero_rates": 0,
+          "zero_step": 0
+        },
+        "E4-3": {
+          "room_rates": 1,
+          "all_nonzero_rates": 0,
+          "zero_step": 0
+        },
+        "E4-4": {
+          "room_rates": 0,
+          "all_nonzero_rates": 0,
+          "zero_step": 0
+        },
+        "W4-0": {
+          "room_rates": 0,
+          "all_nonzero_rates": 0,
+          "zero_step": 0
+        },
+        "W4-1": {
+          "room_rates": 0,
+          "all_nonzero_rates": 0,
+          "zero_step": 0
+        },
+        "W4-2": {
+          "room_rates": 0,
+          "all_nonzero_rates": 0,
+          "zero_step": 0
+        },
+        "W4-3": {
+          "room_rates": 1,
+          "all_nonzero_rates": 0,
+          "zero_step": 0
+        },
+        "W4-4": {
+          "room_rates": 0,
+          "all_nonzero_rates": 0,
+          "zero_step": 0
+        },
+        "E5-0": {
+          "room_rates": 1,
+          "all_nonzero_rates": 0,
+          "zero_step": 0
+        },
+        "E5-1": {
+          "room_rates": 0,
+          "all_nonzero_rates": 0,
+          "zero_step": 0
+        },
+        "E5-2": {
+          "room_rates": 1,
+          "all_nonzero_rates": 0,
+          "zero_step": 0
+        },
+        "E5-3": {
+          "room_rates": 0,
+          "all_nonzero_rates": 0,
+          "zero_step": 0
+        },
+        "E5-4": {
+          "room_rates": 0,
+          "all_nonzero_rates": 0,
+          "zero_step": 0
+        }
+      },
+      "lower_bounds": {
+        "room_rates": 23,
+        "all_nonzero_rates": 0,
+        "zero_step": 0
+      }
+    },
+    "with_digits_punctuation": {
+      "groups": {
+        "E1-0": {
+          "room_rates": 0,
+          "all_nonzero_rates": 0,
+          "zero_step": 0
+        },
+        "E1-1": {
+          "room_rates": 0,
+          "all_nonzero_rates": 0,
+          "zero_step": 0
+        },
+        "E1-2": {
+          "room_rates": 0,
+          "all_nonzero_rates": 0,
+          "zero_step": 0
+        },
+        "E1-3": {
+          "room_rates": 0,
+          "all_nonzero_rates": 0,
+          "zero_step": 0
+        },
+        "W1-0": {
+          "room_rates": 0,
+          "all_nonzero_rates": 0,
+          "zero_step": 0
+        },
+        "W1-1": {
+          "room_rates": 0,
+          "all_nonzero_rates": 0,
+          "zero_step": 0
+        },
+        "W1-2": {
+          "room_rates": 0,
+          "all_nonzero_rates": 0,
+          "zero_step": 0
+        },
+        "W1-3": {
+          "room_rates": 0,
+          "all_nonzero_rates": 0,
+          "zero_step": 0
+        },
+        "E2-0": {
+          "room_rates": 0,
+          "all_nonzero_rates": 0,
+          "zero_step": 0
+        },
+        "E2-1": {
+          "room_rates": 0,
+          "all_nonzero_rates": 0,
+          "zero_step": 0
+        },
+        "E2-2": {
+          "room_rates": 0,
+          "all_nonzero_rates": 0,
+          "zero_step": 0
+        },
+        "E2-3": {
+          "room_rates": 0,
+          "all_nonzero_rates": 0,
+          "zero_step": 0
+        },
+        "E2-4": {
+          "room_rates": 0,
+          "all_nonzero_rates": 0,
+          "zero_step": 0
+        },
+        "W2-0": {
+          "room_rates": 0,
+          "all_nonzero_rates": 0,
+          "zero_step": 0
+        },
+        "W2-1": {
+          "room_rates": 0,
+          "all_nonzero_rates": 0,
+          "zero_step": 0
+        },
+        "W2-2": {
+          "room_rates": 0,
+          "all_nonzero_rates": 0,
+          "zero_step": 0
+        },
+        "W2-3": {
+          "room_rates": 0,
+          "all_nonzero_rates": 0,
+          "zero_step": 0
+        },
+        "E3-0": {
+          "room_rates": 0,
+          "all_nonzero_rates": 0,
+          "zero_step": 0
+        },
+        "E3-1": {
+          "room_rates": 0,
+          "all_nonzero_rates": 0,
+          "zero_step": 0
+        },
+        "E3-2": {
+          "room_rates": 0,
+          "all_nonzero_rates": 0,
+          "zero_step": 0
+        },
+        "E3-3": {
+          "room_rates": 0,
+          "all_nonzero_rates": 0,
+          "zero_step": 0
+        },
+        "E3-4": {
+          "room_rates": 0,
+          "all_nonzero_rates": 0,
+          "zero_step": 0
+        },
+        "E3-5": {
+          "room_rates": 0,
+          "all_nonzero_rates": 0,
+          "zero_step": 0
+        },
+        "W3-0": {
+          "room_rates": 0,
+          "all_nonzero_rates": 0,
+          "zero_step": 0
+        },
+        "W3-1": {
+          "room_rates": 0,
+          "all_nonzero_rates": 0,
+          "zero_step": 0
+        },
+        "W3-2": {
+          "room_rates": 0,
+          "all_nonzero_rates": 0,
+          "zero_step": 0
+        },
+        "W3-3": {
+          "room_rates": 0,
+          "all_nonzero_rates": 0,
+          "zero_step": 0
+        },
+        "W3-4": {
+          "room_rates": 0,
+          "all_nonzero_rates": 0,
+          "zero_step": 0
+        },
+        "E4-0": {
+          "room_rates": 0,
+          "all_nonzero_rates": 0,
+          "zero_step": 0
+        },
+        "E4-1": {
+          "room_rates": 0,
+          "all_nonzero_rates": 0,
+          "zero_step": 0
+        },
+        "E4-2": {
+          "room_rates": 0,
+          "all_nonzero_rates": 0,
+          "zero_step": 0
+        },
+        "E4-3": {
+          "room_rates": 0,
+          "all_nonzero_rates": 0,
+          "zero_step": 0
+        },
+        "E4-4": {
+          "room_rates": 0,
+          "all_nonzero_rates": 0,
+          "zero_step": 0
+        },
+        "W4-0": {
+          "room_rates": 0,
+          "all_nonzero_rates": 0,
+          "zero_step": 0
+        },
+        "W4-1": {
+          "room_rates": 0,
+          "all_nonzero_rates": 0,
+          "zero_step": 0
+        },
+        "W4-2": {
+          "room_rates": 0,
+          "all_nonzero_rates": 0,
+          "zero_step": 0
+        },
+        "W4-3": {
+          "room_rates": 0,
+          "all_nonzero_rates": 0,
+          "zero_step": 0
+        },
+        "W4-4": {
+          "room_rates": 0,
+          "all_nonzero_rates": 0,
+          "zero_step": 0
+        },
+        "E5-0": {
+          "room_rates": 0,
+          "all_nonzero_rates": 0,
+          "zero_step": 0
+        },
+        "E5-1": {
+          "room_rates": 0,
+          "all_nonzero_rates": 0,
+          "zero_step": 0
+        },
+        "E5-2": {
+          "room_rates": 0,
+          "all_nonzero_rates": 0,
+          "zero_step": 0
+        },
+        "E5-3": {
+          "room_rates": 0,
+          "all_nonzero_rates": 0,
+          "zero_step": 0
+        },
+        "E5-4": {
+          "room_rates": 0,
+          "all_nonzero_rates": 0,
+          "zero_step": 0
+        }
+      },
+      "lower_bounds": {
+        "room_rates": 0,
+        "all_nonzero_rates": 0,
+        "zero_step": 0
+      }
+    }
+  },
+  "local_relabel_shared_ordinal": {
+    "letters_space": {
+      "groups": {
+        "0": {
+          "room_rates": 40,
+          "all_nonzero_rates": 0,
+          "zero_step": 0
+        },
+        "1": {
+          "room_rates": 48,
+          "all_nonzero_rates": 0,
+          "zero_step": 0
+        },
+        "2": {
+          "room_rates": 46,
+          "all_nonzero_rates": 0,
+          "zero_step": 0
+        },
+        "3": {
+          "room_rates": 45,
+          "all_nonzero_rates": 0,
+          "zero_step": 0
+        },
+        "4": {
+          "room_rates": 11,
+          "all_nonzero_rates": 0,
+          "zero_step": 0
+        },
+        "5": {
+          "room_rates": 0,
+          "all_nonzero_rates": 0,
+          "zero_step": 0
+        }
+      },
+      "lower_bounds": {
+        "room_rates": 190,
+        "all_nonzero_rates": 0,
+        "zero_step": 0
+      }
+    },
+    "with_digits_punctuation": {
+      "groups": {
+        "0": {
+          "room_rates": 1,
+          "all_nonzero_rates": 0,
+          "zero_step": 0
+        },
+        "1": {
+          "room_rates": 1,
+          "all_nonzero_rates": 0,
+          "zero_step": 0
+        },
+        "2": {
+          "room_rates": 1,
+          "all_nonzero_rates": 0,
+          "zero_step": 0
+        },
+        "3": {
+          "room_rates": 1,
+          "all_nonzero_rates": 0,
+          "zero_step": 0
+        },
+        "4": {
+          "room_rates": 0,
+          "all_nonzero_rates": 0,
+          "zero_step": 0
+        },
+        "5": {
+          "room_rates": 0,
+          "all_nonzero_rates": 0,
+          "zero_step": 0
+        }
+      },
+      "lower_bounds": {
+        "room_rates": 4,
+        "all_nonzero_rates": 0,
+        "zero_step": 0
+      }
+    }
+  },
+  "checks": {
+    "positive_panels": 12,
+    "disjoint_interval_lower_bound": 1,
+    "wrapped_overlap_lower_bound": 0,
+    "source_rank_membership_chart_invariant": true,
+    "shared_preserved_by_global_relabel": true,
+    "local_preserved_by_local_relabel": true
+  },
+  "wall_seconds": 211.236253916,
+  "cpu_seconds": 165.177901,
+  "utc_end": "2026-12-05T07:06:21Z"
+}

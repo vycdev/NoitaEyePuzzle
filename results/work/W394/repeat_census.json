@@ -1,0 +1,2292 @@
+{
+  "utc_start": "2026-12-05T07:00:24Z",
+  "menus": [
+    [
+      5,
+      7,
+      7,
+      9
+    ],
+    [
+      9,
+      7,
+      7,
+      5
+    ]
+  ],
+  "seed": 394120521,
+  "inputs": [
+    {
+      "path": "data/derived/trigrams.csv",
+      "bytes": 22756,
+      "sha256": "5b29cbef844adecf90b8c77ee9f9a47b125c26d78c91017bce0d432a6d38a466"
+    },
+    {
+      "path": "data/derived/messages.json",
+      "bytes": 834847,
+      "sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08"
+    },
+    {
+      "path": "data/reference_texts/kalevala_english_pg5186.txt",
+      "bytes": 870311,
+      "sha256": "e98322160b0161120f0d0ceda251ca7f12a38915d33db6d9517734f4489d6017"
+    },
+    {
+      "path": "data/reference_texts/kalevala_finnish_pg7000.txt",
+      "bytes": 658382,
+      "sha256": "23e57fdc123b738f49e31a68ceef2b74b77a83baa0359ffd820f682905283631"
+    },
+    {
+      "path": "scripts/work/W394/repeat_census.py",
+      "bytes": 7409,
+      "sha256": "6d7cd54ef5ec5fba15890fcaaf045165b7060bbfb4b235a1aabbc9e4ed679833"
+    },
+    {
+      "path": "scripts/work/W394/repeat_masks.py",
+      "bytes": 3792,
+      "sha256": "b809556f269ea3916970f6180952648a1fd12ddc8131340bfefb367fa5b49b1d"
+    },
+    {
+      "path": "scripts/work/W394/repeat_reference.py",
+      "bytes": 5672,
+      "sha256": "1cb771bf512ebbd34dd78388df22f1e99214ba97c6d05c373a3d3a9408cf6095"
+    }
+  ],
+  "fixed_controls": {
+    "toy_menus": 432,
+    "toy_windows_checked": 11650,
+    "full_natural_fixture_pairs": 48,
+    "relabelled_fixture_pairs": 48,
+    "nonadjacent_repeat_decoy": "passed adjacency and failed the exact drive-5 law"
+  },
+  "streams": {
+    "EN-spaced": {
+      "length": 319189,
+      "panels": {
+        "E1": {
+          "positions": 319093,
+          "matches": {
+            "asc": {
+              "count": 0,
+              "sha256": "9b3355f8c3d7ef4dfb3af163f3ae4d5688bc6d639d937cc81b44d49340c77e8f"
+            },
+            "desc": {
+              "count": 0,
+              "sha256": "9b3355f8c3d7ef4dfb3af163f3ae4d5688bc6d639d937cc81b44d49340c77e8f"
+            },
+            "room": {
+              "count": 0,
+              "sha256": "9b3355f8c3d7ef4dfb3af163f3ae4d5688bc6d639d937cc81b44d49340c77e8f"
+            },
+            "any": {
+              "count": 0,
+              "sha256": "9b3355f8c3d7ef4dfb3af163f3ae4d5688bc6d639d937cc81b44d49340c77e8f"
+            }
+          },
+          "adjacent_only": {
+            "asc": 20039,
+            "desc": 20005,
+            "room": 249251
+          },
+          "at_most_failed_rows": {
+            "room": [
+              0,
+              0,
+              0,
+              1578
+            ],
+            "any": [
+              0,
+              0,
+              0,
+              31568
+            ]
+          },
+          "per_native_pair_window_counts": [
+            {
+              "room": 0,
+              "any": 0
+            },
+            {
+              "room": 0,
+              "any": 0
+            },
+            {
+              "room": 0,
+              "any": 1
+            },
+            {
+              "room": 1578,
+              "any": 31567
+            }
+          ]
+        },
+        "W1": {
+          "positions": 319089,
+          "matches": {
+            "asc": {
+              "count": 0,
+              "sha256": "9b3355f8c3d7ef4dfb3af163f3ae4d5688bc6d639d937cc81b44d49340c77e8f"
+            },
+            "desc": {
+              "count": 0,
+              "sha256": "9b3355f8c3d7ef4dfb3af163f3ae4d5688bc6d639d937cc81b44d49340c77e8f"
+            },
+            "room": {
+              "count": 0,
+              "sha256": "9b3355f8c3d7ef4dfb3af163f3ae4d5688bc6d639d937cc81b44d49340c77e8f"
+            },
+            "any": {
+              "count": 0,
+              "sha256": "9b3355f8c3d7ef4dfb3af163f3ae4d5688bc6d639d937cc81b44d49340c77e8f"
+            }
+          },
+          "adjacent_only": {
+            "asc": 18218,
+            "desc": 18961,
+            "room": 243018
+          },
+          "at_most_failed_rows": {
+            "room": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "any": [
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "per_native_pair_window_counts": [
+            {
+              "room": 0,
+              "any": 0
+            },
+            {
+              "room": 0,
+              "any": 0
+            },
+            {
+              "room": 0,
+              "any": 0
+            },
+            {
+              "room": 0,
+              "any": 0
+            }
+          ]
+        },
+        "E2": {
+          "positions": 319074,
+          "matches": {
+            "asc": {
+              "count": 0,
+              "sha256": "3b73abaa03a1d8b9c60add2335fcd0da586c5041c8da2f7f8edf9bf9d71c034e"
+            },
+            "desc": {
+              "count": 0,
+              "sha256": "3b73abaa03a1d8b9c60add2335fcd0da586c5041c8da2f7f8edf9bf9d71c034e"
+            },
+            "room": {
+              "count": 0,
+              "sha256": "3b73abaa03a1d8b9c60add2335fcd0da586c5041c8da2f7f8edf9bf9d71c034e"
+            },
+            "any": {
+              "count": 0,
+              "sha256": "3b73abaa03a1d8b9c60add2335fcd0da586c5041c8da2f7f8edf9bf9d71c034e"
+            }
+          },
+          "adjacent_only": {
+            "asc": 14871,
+            "desc": 14021,
+            "room": 238877
+          },
+          "at_most_failed_rows": {
+            "room": [
+              0,
+              0,
+              0,
+              5
+            ],
+            "any": [
+              0,
+              0,
+              0,
+              101
+            ]
+          },
+          "per_native_pair_window_counts": [
+            {
+              "room": 0,
+              "any": 0
+            },
+            {
+              "room": 0,
+              "any": 0
+            },
+            {
+              "room": 5,
+              "any": 101
+            },
+            {
+              "room": 0,
+              "any": 0
+            },
+            {
+              "room": 224623,
+              "any": 319074
+            }
+          ]
+        },
+        "W2": {
+          "positions": 319090,
+          "matches": {
+            "asc": {
+              "count": 0,
+              "sha256": "9b3355f8c3d7ef4dfb3af163f3ae4d5688bc6d639d937cc81b44d49340c77e8f"
+            },
+            "desc": {
+              "count": 0,
+              "sha256": "9b3355f8c3d7ef4dfb3af163f3ae4d5688bc6d639d937cc81b44d49340c77e8f"
+            },
+            "room": {
+              "count": 0,
+              "sha256": "9b3355f8c3d7ef4dfb3af163f3ae4d5688bc6d639d937cc81b44d49340c77e8f"
+            },
+            "any": {
+              "count": 0,
+              "sha256": "9b3355f8c3d7ef4dfb3af163f3ae4d5688bc6d639d937cc81b44d49340c77e8f"
+            }
+          },
+          "adjacent_only": {
+            "asc": 18663,
+            "desc": 19217,
+            "room": 244671
+          },
+          "at_most_failed_rows": {
+            "room": [
+              0,
+              0,
+              0,
+              487
+            ],
+            "any": [
+              0,
+              0,
+              1,
+              12725
+            ]
+          },
+          "per_native_pair_window_counts": [
+            {
+              "room": 0,
+              "any": 0
+            },
+            {
+              "room": 0,
+              "any": 2
+            },
+            {
+              "room": 0,
+              "any": 0
+            },
+            {
+              "room": 487,
+              "any": 12724
+            }
+          ]
+        },
+        "E3": {
+          "positions": 319055,
+          "matches": {
+            "asc": {
+              "count": 0,
+              "sha256": "22ed75abac59b2e6373fe49f5211487c4eb98a6a48e5b3399538d6dce5609745"
+            },
+            "desc": {
+              "count": 0,
+              "sha256": "22ed75abac59b2e6373fe49f5211487c4eb98a6a48e5b3399538d6dce5609745"
+            },
+            "room": {
+              "count": 0,
+              "sha256": "22ed75abac59b2e6373fe49f5211487c4eb98a6a48e5b3399538d6dce5609745"
+            },
+            "any": {
+              "count": 0,
+              "sha256": "22ed75abac59b2e6373fe49f5211487c4eb98a6a48e5b3399538d6dce5609745"
+            }
+          },
+          "adjacent_only": {
+            "asc": 9943,
+            "desc": 8410,
+            "room": 224555
+          },
+          "at_most_failed_rows": {
+            "room": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "any": [
+              0,
+              0,
+              0,
+              4
+            ]
+          },
+          "per_native_pair_window_counts": [
+            {
+              "room": 0,
+              "any": 0
+            },
+            {
+              "room": 0,
+              "any": 0
+            },
+            {
+              "room": 57,
+              "any": 6863
+            },
+            {
+              "room": 0,
+              "any": 106
+            },
+            {
+              "room": 0,
+              "any": 0
+            },
+            {
+              "room": 312701,
+              "any": 319055
+            }
+          ]
+        },
+        "W3": {
+          "positions": 319068,
+          "matches": {
+            "asc": {
+              "count": 0,
+              "sha256": "be61b2e84c9c1cd78e6addf6db27ca4cd0ca9e6c80e79653ca0a72748b3cd84a"
+            },
+            "desc": {
+              "count": 0,
+              "sha256": "be61b2e84c9c1cd78e6addf6db27ca4cd0ca9e6c80e79653ca0a72748b3cd84a"
+            },
+            "room": {
+              "count": 0,
+              "sha256": "be61b2e84c9c1cd78e6addf6db27ca4cd0ca9e6c80e79653ca0a72748b3cd84a"
+            },
+            "any": {
+              "count": 0,
+              "sha256": "be61b2e84c9c1cd78e6addf6db27ca4cd0ca9e6c80e79653ca0a72748b3cd84a"
+            }
+          },
+          "adjacent_only": {
+            "asc": 13559,
+            "desc": 12098,
+            "room": 233346
+          },
+          "at_most_failed_rows": {
+            "room": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "any": [
+              0,
+              0,
+              0,
+              771
+            ]
+          },
+          "per_native_pair_window_counts": [
+            {
+              "room": 0,
+              "any": 1
+            },
+            {
+              "room": 0,
+              "any": 0
+            },
+            {
+              "room": 56,
+              "any": 6945
+            },
+            {
+              "room": 0,
+              "any": 0
+            },
+            {
+              "room": 1518,
+              "any": 36756
+            }
+          ]
+        },
+        "E4": {
+          "positions": 319073,
+          "matches": {
+            "asc": {
+              "count": 0,
+              "sha256": "3b73abaa03a1d8b9c60add2335fcd0da586c5041c8da2f7f8edf9bf9d71c034e"
+            },
+            "desc": {
+              "count": 0,
+              "sha256": "3b73abaa03a1d8b9c60add2335fcd0da586c5041c8da2f7f8edf9bf9d71c034e"
+            },
+            "room": {
+              "count": 0,
+              "sha256": "3b73abaa03a1d8b9c60add2335fcd0da586c5041c8da2f7f8edf9bf9d71c034e"
+            },
+            "any": {
+              "count": 0,
+              "sha256": "3b73abaa03a1d8b9c60add2335fcd0da586c5041c8da2f7f8edf9bf9d71c034e"
+            }
+          },
+          "adjacent_only": {
+            "asc": 14649,
+            "desc": 13684,
+            "room": 238217
+          },
+          "at_most_failed_rows": {
+            "room": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "any": [
+              0,
+              0,
+              0,
+              7
+            ]
+          },
+          "per_native_pair_window_counts": [
+            {
+              "room": 0,
+              "any": 3
+            },
+            {
+              "room": 0,
+              "any": 4
+            },
+            {
+              "room": 0,
+              "any": 0
+            },
+            {
+              "room": 0,
+              "any": 0
+            },
+            {
+              "room": 200638,
+              "any": 319073
+            }
+          ]
+        },
+        "W4": {
+          "positions": 319072,
+          "matches": {
+            "asc": {
+              "count": 0,
+              "sha256": "be61b2e84c9c1cd78e6addf6db27ca4cd0ca9e6c80e79653ca0a72748b3cd84a"
+            },
+            "desc": {
+              "count": 0,
+              "sha256": "be61b2e84c9c1cd78e6addf6db27ca4cd0ca9e6c80e79653ca0a72748b3cd84a"
+            },
+            "room": {
+              "count": 0,
+              "sha256": "be61b2e84c9c1cd78e6addf6db27ca4cd0ca9e6c80e79653ca0a72748b3cd84a"
+            },
+            "any": {
+              "count": 0,
+              "sha256": "be61b2e84c9c1cd78e6addf6db27ca4cd0ca9e6c80e79653ca0a72748b3cd84a"
+            }
+          },
+          "adjacent_only": {
+            "asc": 14426,
+            "desc": 13344,
+            "room": 237429
+          },
+          "at_most_failed_rows": {
+            "room": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "any": [
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "per_native_pair_window_counts": [
+            {
+              "room": 0,
+              "any": 3
+            },
+            {
+              "room": 0,
+              "any": 3
+            },
+            {
+              "room": 0,
+              "any": 0
+            },
+            {
+              "room": 0,
+              "any": 4
+            },
+            {
+              "room": 11,
+              "any": 1200
+            }
+          ]
+        },
+        "E5": {
+          "positions": 319078,
+          "matches": {
+            "asc": {
+              "count": 0,
+              "sha256": "3b73abaa03a1d8b9c60add2335fcd0da586c5041c8da2f7f8edf9bf9d71c034e"
+            },
+            "desc": {
+              "count": 0,
+              "sha256": "3b73abaa03a1d8b9c60add2335fcd0da586c5041c8da2f7f8edf9bf9d71c034e"
+            },
+            "room": {
+              "count": 0,
+              "sha256": "3b73abaa03a1d8b9c60add2335fcd0da586c5041c8da2f7f8edf9bf9d71c034e"
+            },
+            "any": {
+              "count": 0,
+              "sha256": "3b73abaa03a1d8b9c60add2335fcd0da586c5041c8da2f7f8edf9bf9d71c034e"
+            }
+          },
+          "adjacent_only": {
+            "asc": 15747,
+            "desc": 15363,
+            "room": 240642
+          },
+          "at_most_failed_rows": {
+            "room": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "any": [
+              0,
+              0,
+              0,
+              75
+            ]
+          },
+          "per_native_pair_window_counts": [
+            {
+              "room": 0,
+              "any": 0
+            },
+            {
+              "room": 1,
+              "any": 124
+            },
+            {
+              "room": 0,
+              "any": 0
+            },
+            {
+              "room": 0,
+              "any": 0
+            },
+            {
+              "room": 1126,
+              "any": 193739
+            }
+          ]
+        }
+      },
+      "wall_seconds": 159.486467833
+    },
+    "EN-letters": {
+      "length": 252965,
+      "panels": {
+        "E1": {
+          "positions": 252869,
+          "matches": {
+            "asc": {
+              "count": 0,
+              "sha256": "f2b6be5a04f132f78b1532eb32fa9be6c24c7f2433128b5d7b7dcba5c6138ede"
+            },
+            "desc": {
+              "count": 0,
+              "sha256": "f2b6be5a04f132f78b1532eb32fa9be6c24c7f2433128b5d7b7dcba5c6138ede"
+            },
+            "room": {
+              "count": 0,
+              "sha256": "f2b6be5a04f132f78b1532eb32fa9be6c24c7f2433128b5d7b7dcba5c6138ede"
+            },
+            "any": {
+              "count": 0,
+              "sha256": "f2b6be5a04f132f78b1532eb32fa9be6c24c7f2433128b5d7b7dcba5c6138ede"
+            }
+          },
+          "adjacent_only": {
+            "asc": 12771,
+            "desc": 12976,
+            "room": 158632
+          },
+          "at_most_failed_rows": {
+            "room": [
+              0,
+              0,
+              0,
+              2131
+            ],
+            "any": [
+              0,
+              0,
+              1,
+              25240
+            ]
+          },
+          "per_native_pair_window_counts": [
+            {
+              "room": 0,
+              "any": 4
+            },
+            {
+              "room": 0,
+              "any": 0
+            },
+            {
+              "room": 0,
+              "any": 0
+            },
+            {
+              "room": 2131,
+              "any": 25237
+            }
+          ]
+        },
+        "W1": {
+          "positions": 252865,
+          "matches": {
+            "asc": {
+              "count": 0,
+              "sha256": "f2b6be5a04f132f78b1532eb32fa9be6c24c7f2433128b5d7b7dcba5c6138ede"
+            },
+            "desc": {
+              "count": 0,
+              "sha256": "f2b6be5a04f132f78b1532eb32fa9be6c24c7f2433128b5d7b7dcba5c6138ede"
+            },
+            "room": {
+              "count": 0,
+              "sha256": "f2b6be5a04f132f78b1532eb32fa9be6c24c7f2433128b5d7b7dcba5c6138ede"
+            },
+            "any": {
+              "count": 0,
+              "sha256": "f2b6be5a04f132f78b1532eb32fa9be6c24c7f2433128b5d7b7dcba5c6138ede"
+            }
+          },
+          "adjacent_only": {
+            "asc": 11294,
+            "desc": 11844,
+            "room": 151955
+          },
+          "at_most_failed_rows": {
+            "room": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "any": [
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "per_native_pair_window_counts": [
+            {
+              "room": 0,
+              "any": 0
+            },
+            {
+              "room": 0,
+              "any": 0
+            },
+            {
+              "room": 0,
+              "any": 0
+            },
+            {
+              "room": 0,
+              "any": 0
+            }
+          ]
+        },
+        "E2": {
+          "positions": 252850,
+          "matches": {
+            "asc": {
+              "count": 0,
+              "sha256": "99d3cc14ceb9bad872bd7d9cc4b178dd5b4ec02661e88b799d42d77c23549069"
+            },
+            "desc": {
+              "count": 0,
+              "sha256": "99d3cc14ceb9bad872bd7d9cc4b178dd5b4ec02661e88b799d42d77c23549069"
+            },
+            "room": {
+              "count": 0,
+              "sha256": "99d3cc14ceb9bad872bd7d9cc4b178dd5b4ec02661e88b799d42d77c23549069"
+            },
+            "any": {
+              "count": 0,
+              "sha256": "99d3cc14ceb9bad872bd7d9cc4b178dd5b4ec02661e88b799d42d77c23549069"
+            }
+          },
+          "adjacent_only": {
+            "asc": 7922,
+            "desc": 8010,
+            "room": 146709
+          },
+          "at_most_failed_rows": {
+            "room": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "any": [
+              0,
+              0,
+              0,
+              72
+            ]
+          },
+          "per_native_pair_window_counts": [
+            {
+              "room": 0,
+              "any": 4
+            },
+            {
+              "room": 0,
+              "any": 0
+            },
+            {
+              "room": 0,
+              "any": 68
+            },
+            {
+              "room": 0,
+              "any": 0
+            },
+            {
+              "room": 187675,
+              "any": 252850
+            }
+          ]
+        },
+        "W2": {
+          "positions": 252866,
+          "matches": {
+            "asc": {
+              "count": 0,
+              "sha256": "f2b6be5a04f132f78b1532eb32fa9be6c24c7f2433128b5d7b7dcba5c6138ede"
+            },
+            "desc": {
+              "count": 0,
+              "sha256": "f2b6be5a04f132f78b1532eb32fa9be6c24c7f2433128b5d7b7dcba5c6138ede"
+            },
+            "room": {
+              "count": 0,
+              "sha256": "f2b6be5a04f132f78b1532eb32fa9be6c24c7f2433128b5d7b7dcba5c6138ede"
+            },
+            "any": {
+              "count": 0,
+              "sha256": "f2b6be5a04f132f78b1532eb32fa9be6c24c7f2433128b5d7b7dcba5c6138ede"
+            }
+          },
+          "adjacent_only": {
+            "asc": 11638,
+            "desc": 12115,
+            "room": 153689
+          },
+          "at_most_failed_rows": {
+            "room": [
+              0,
+              0,
+              0,
+              264
+            ],
+            "any": [
+              0,
+              0,
+              0,
+              10332
+            ]
+          },
+          "per_native_pair_window_counts": [
+            {
+              "room": 0,
+              "any": 0
+            },
+            {
+              "room": 0,
+              "any": 1
+            },
+            {
+              "room": 0,
+              "any": 0
+            },
+            {
+              "room": 264,
+              "any": 10331
+            }
+          ]
+        },
+        "E3": {
+          "positions": 252831,
+          "matches": {
+            "asc": {
+              "count": 0,
+              "sha256": "cfb5b4a4cc4354cbe7f8b2dec13da3ebca59cb9c9bdf824ad09d3de6a371431d"
+            },
+            "desc": {
+              "count": 0,
+              "sha256": "cfb5b4a4cc4354cbe7f8b2dec13da3ebca59cb9c9bdf824ad09d3de6a371431d"
+            },
+            "room": {
+              "count": 0,
+              "sha256": "cfb5b4a4cc4354cbe7f8b2dec13da3ebca59cb9c9bdf824ad09d3de6a371431d"
+            },
+            "any": {
+              "count": 0,
+              "sha256": "cfb5b4a4cc4354cbe7f8b2dec13da3ebca59cb9c9bdf824ad09d3de6a371431d"
+            }
+          },
+          "adjacent_only": {
+            "asc": 4812,
+            "desc": 4523,
+            "room": 131282
+          },
+          "at_most_failed_rows": {
+            "room": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "any": [
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "per_native_pair_window_counts": [
+            {
+              "room": 0,
+              "any": 0
+            },
+            {
+              "room": 0,
+              "any": 0
+            },
+            {
+              "room": 13,
+              "any": 5308
+            },
+            {
+              "room": 0,
+              "any": 70
+            },
+            {
+              "room": 0,
+              "any": 0
+            },
+            {
+              "room": 247960,
+              "any": 252831
+            }
+          ]
+        },
+        "W3": {
+          "positions": 252844,
+          "matches": {
+            "asc": {
+              "count": 0,
+              "sha256": "6a815a16582ff736e38fdd6a9a5453867c5adf41a8e35a1bbc129f9aab03f94a"
+            },
+            "desc": {
+              "count": 0,
+              "sha256": "6a815a16582ff736e38fdd6a9a5453867c5adf41a8e35a1bbc129f9aab03f94a"
+            },
+            "room": {
+              "count": 0,
+              "sha256": "6a815a16582ff736e38fdd6a9a5453867c5adf41a8e35a1bbc129f9aab03f94a"
+            },
+            "any": {
+              "count": 0,
+              "sha256": "6a815a16582ff736e38fdd6a9a5453867c5adf41a8e35a1bbc129f9aab03f94a"
+            }
+          },
+          "adjacent_only": {
+            "asc": 6881,
+            "desc": 6754,
+            "room": 140348
+          },
+          "at_most_failed_rows": {
+            "room": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "any": [
+              0,
+              0,
+              0,
+              618
+            ]
+          },
+          "per_native_pair_window_counts": [
+            {
+              "room": 0,
+              "any": 1
+            },
+            {
+              "room": 0,
+              "any": 0
+            },
+            {
+              "room": 15,
+              "any": 5383
+            },
+            {
+              "room": 0,
+              "any": 0
+            },
+            {
+              "room": 701,
+              "any": 29617
+            }
+          ]
+        },
+        "E4": {
+          "positions": 252849,
+          "matches": {
+            "asc": {
+              "count": 0,
+              "sha256": "99d3cc14ceb9bad872bd7d9cc4b178dd5b4ec02661e88b799d42d77c23549069"
+            },
+            "desc": {
+              "count": 0,
+              "sha256": "99d3cc14ceb9bad872bd7d9cc4b178dd5b4ec02661e88b799d42d77c23549069"
+            },
+            "room": {
+              "count": 0,
+              "sha256": "99d3cc14ceb9bad872bd7d9cc4b178dd5b4ec02661e88b799d42d77c23549069"
+            },
+            "any": {
+              "count": 0,
+              "sha256": "99d3cc14ceb9bad872bd7d9cc4b178dd5b4ec02661e88b799d42d77c23549069"
+            }
+          },
+          "adjacent_only": {
+            "asc": 7737,
+            "desc": 7777,
+            "room": 145876
+          },
+          "at_most_failed_rows": {
+            "room": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "any": [
+              0,
+              0,
+              0,
+              3
+            ]
+          },
+          "per_native_pair_window_counts": [
+            {
+              "room": 0,
+              "any": 2
+            },
+            {
+              "room": 0,
+              "any": 1
+            },
+            {
+              "room": 0,
+              "any": 0
+            },
+            {
+              "room": 0,
+              "any": 0
+            },
+            {
+              "room": 169686,
+              "any": 252849
+            }
+          ]
+        },
+        "W4": {
+          "positions": 252848,
+          "matches": {
+            "asc": {
+              "count": 0,
+              "sha256": "6a815a16582ff736e38fdd6a9a5453867c5adf41a8e35a1bbc129f9aab03f94a"
+            },
+            "desc": {
+              "count": 0,
+              "sha256": "6a815a16582ff736e38fdd6a9a5453867c5adf41a8e35a1bbc129f9aab03f94a"
+            },
+            "room": {
+              "count": 0,
+              "sha256": "6a815a16582ff736e38fdd6a9a5453867c5adf41a8e35a1bbc129f9aab03f94a"
+            },
+            "any": {
+              "count": 0,
+              "sha256": "6a815a16582ff736e38fdd6a9a5453867c5adf41a8e35a1bbc129f9aab03f94a"
+            }
+          },
+          "adjacent_only": {
+            "asc": 7557,
+            "desc": 7562,
+            "room": 144956
+          },
+          "at_most_failed_rows": {
+            "room": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "any": [
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "per_native_pair_window_counts": [
+            {
+              "room": 0,
+              "any": 1
+            },
+            {
+              "room": 0,
+              "any": 3
+            },
+            {
+              "room": 0,
+              "any": 0
+            },
+            {
+              "room": 0,
+              "any": 0
+            },
+            {
+              "room": 5,
+              "any": 773
+            }
+          ]
+        },
+        "E5": {
+          "positions": 252854,
+          "matches": {
+            "asc": {
+              "count": 0,
+              "sha256": "99d3cc14ceb9bad872bd7d9cc4b178dd5b4ec02661e88b799d42d77c23549069"
+            },
+            "desc": {
+              "count": 0,
+              "sha256": "99d3cc14ceb9bad872bd7d9cc4b178dd5b4ec02661e88b799d42d77c23549069"
+            },
+            "room": {
+              "count": 0,
+              "sha256": "99d3cc14ceb9bad872bd7d9cc4b178dd5b4ec02661e88b799d42d77c23549069"
+            },
+            "any": {
+              "count": 0,
+              "sha256": "99d3cc14ceb9bad872bd7d9cc4b178dd5b4ec02661e88b799d42d77c23549069"
+            }
+          },
+          "adjacent_only": {
+            "asc": 8768,
+            "desc": 8943,
+            "room": 149072
+          },
+          "at_most_failed_rows": {
+            "room": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "any": [
+              0,
+              0,
+              0,
+              67
+            ]
+          },
+          "per_native_pair_window_counts": [
+            {
+              "room": 0,
+              "any": 0
+            },
+            {
+              "room": 0,
+              "any": 102
+            },
+            {
+              "room": 0,
+              "any": 0
+            },
+            {
+              "room": 0,
+              "any": 0
+            },
+            {
+              "room": 769,
+              "any": 153039
+            }
+          ]
+        }
+      },
+      "wall_seconds": 131.36879062500003
+    },
+    "FI-spaced": {
+      "length": 251085,
+      "panels": {
+        "E1": {
+          "positions": 250989,
+          "matches": {
+            "asc": {
+              "count": 0,
+              "sha256": "58bdcd438b0e83dad17201796bd170591f5b615d851fbb9938f557baf2eb1404"
+            },
+            "desc": {
+              "count": 0,
+              "sha256": "58bdcd438b0e83dad17201796bd170591f5b615d851fbb9938f557baf2eb1404"
+            },
+            "room": {
+              "count": 0,
+              "sha256": "58bdcd438b0e83dad17201796bd170591f5b615d851fbb9938f557baf2eb1404"
+            },
+            "any": {
+              "count": 0,
+              "sha256": "58bdcd438b0e83dad17201796bd170591f5b615d851fbb9938f557baf2eb1404"
+            }
+          },
+          "adjacent_only": {
+            "asc": 20451,
+            "desc": 20743,
+            "room": 194095
+          },
+          "at_most_failed_rows": {
+            "room": [
+              0,
+              0,
+              0,
+              1199
+            ],
+            "any": [
+              0,
+              0,
+              1,
+              24425
+            ]
+          },
+          "per_native_pair_window_counts": [
+            {
+              "room": 0,
+              "any": 3
+            },
+            {
+              "room": 0,
+              "any": 0
+            },
+            {
+              "room": 0,
+              "any": 0
+            },
+            {
+              "room": 1199,
+              "any": 24423
+            }
+          ]
+        },
+        "W1": {
+          "positions": 250985,
+          "matches": {
+            "asc": {
+              "count": 0,
+              "sha256": "58bdcd438b0e83dad17201796bd170591f5b615d851fbb9938f557baf2eb1404"
+            },
+            "desc": {
+              "count": 0,
+              "sha256": "58bdcd438b0e83dad17201796bd170591f5b615d851fbb9938f557baf2eb1404"
+            },
+            "room": {
+              "count": 0,
+              "sha256": "58bdcd438b0e83dad17201796bd170591f5b615d851fbb9938f557baf2eb1404"
+            },
+            "any": {
+              "count": 0,
+              "sha256": "58bdcd438b0e83dad17201796bd170591f5b615d851fbb9938f557baf2eb1404"
+            }
+          },
+          "adjacent_only": {
+            "asc": 18289,
+            "desc": 19585,
+            "room": 189190
+          },
+          "at_most_failed_rows": {
+            "room": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "any": [
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "per_native_pair_window_counts": [
+            {
+              "room": 0,
+              "any": 0
+            },
+            {
+              "room": 0,
+              "any": 0
+            },
+            {
+              "room": 0,
+              "any": 0
+            },
+            {
+              "room": 0,
+              "any": 0
+            }
+          ]
+        },
+        "E2": {
+          "positions": 250970,
+          "matches": {
+            "asc": {
+              "count": 0,
+              "sha256": "5e4e717c27e5ea8206ec1792482e89e4877585ba27c807a24009b900b1a91cc7"
+            },
+            "desc": {
+              "count": 0,
+              "sha256": "5e4e717c27e5ea8206ec1792482e89e4877585ba27c807a24009b900b1a91cc7"
+            },
+            "room": {
+              "count": 0,
+              "sha256": "5e4e717c27e5ea8206ec1792482e89e4877585ba27c807a24009b900b1a91cc7"
+            },
+            "any": {
+              "count": 0,
+              "sha256": "5e4e717c27e5ea8206ec1792482e89e4877585ba27c807a24009b900b1a91cc7"
+            }
+          },
+          "adjacent_only": {
+            "asc": 14668,
+            "desc": 14046,
+            "room": 185532
+          },
+          "at_most_failed_rows": {
+            "room": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "any": [
+              0,
+              0,
+              0,
+              95
+            ]
+          },
+          "per_native_pair_window_counts": [
+            {
+              "room": 0,
+              "any": 3
+            },
+            {
+              "room": 0,
+              "any": 0
+            },
+            {
+              "room": 2,
+              "any": 92
+            },
+            {
+              "room": 0,
+              "any": 0
+            },
+            {
+              "room": 172549,
+              "any": 250970
+            }
+          ]
+        },
+        "W2": {
+          "positions": 250986,
+          "matches": {
+            "asc": {
+              "count": 0,
+              "sha256": "58bdcd438b0e83dad17201796bd170591f5b615d851fbb9938f557baf2eb1404"
+            },
+            "desc": {
+              "count": 0,
+              "sha256": "58bdcd438b0e83dad17201796bd170591f5b615d851fbb9938f557baf2eb1404"
+            },
+            "room": {
+              "count": 0,
+              "sha256": "58bdcd438b0e83dad17201796bd170591f5b615d851fbb9938f557baf2eb1404"
+            },
+            "any": {
+              "count": 0,
+              "sha256": "58bdcd438b0e83dad17201796bd170591f5b615d851fbb9938f557baf2eb1404"
+            }
+          },
+          "adjacent_only": {
+            "asc": 18800,
+            "desc": 19864,
+            "room": 190516
+          },
+          "at_most_failed_rows": {
+            "room": [
+              0,
+              0,
+              0,
+              476
+            ],
+            "any": [
+              0,
+              0,
+              0,
+              10410
+            ]
+          },
+          "per_native_pair_window_counts": [
+            {
+              "room": 0,
+              "any": 0
+            },
+            {
+              "room": 0,
+              "any": 2
+            },
+            {
+              "room": 0,
+              "any": 0
+            },
+            {
+              "room": 476,
+              "any": 10408
+            }
+          ]
+        },
+        "E3": {
+          "positions": 250951,
+          "matches": {
+            "asc": {
+              "count": 0,
+              "sha256": "0eb77c72a6a2811b098c053e0b54b55234a60eeef206d90c0408b2794b8eedc5"
+            },
+            "desc": {
+              "count": 0,
+              "sha256": "0eb77c72a6a2811b098c053e0b54b55234a60eeef206d90c0408b2794b8eedc5"
+            },
+            "room": {
+              "count": 0,
+              "sha256": "0eb77c72a6a2811b098c053e0b54b55234a60eeef206d90c0408b2794b8eedc5"
+            },
+            "any": {
+              "count": 0,
+              "sha256": "0eb77c72a6a2811b098c053e0b54b55234a60eeef206d90c0408b2794b8eedc5"
+            }
+          },
+          "adjacent_only": {
+            "asc": 9874,
+            "desc": 8366,
+            "room": 174058
+          },
+          "at_most_failed_rows": {
+            "room": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "any": [
+              0,
+              0,
+              0,
+              3
+            ]
+          },
+          "per_native_pair_window_counts": [
+            {
+              "room": 0,
+              "any": 0
+            },
+            {
+              "room": 0,
+              "any": 0
+            },
+            {
+              "room": 107,
+              "any": 5369
+            },
+            {
+              "room": 2,
+              "any": 91
+            },
+            {
+              "room": 0,
+              "any": 0
+            },
+            {
+              "room": 245311,
+              "any": 250951
+            }
+          ]
+        },
+        "W3": {
+          "positions": 250964,
+          "matches": {
+            "asc": {
+              "count": 0,
+              "sha256": "f93f3819e7ad674fa02294f3852daee6f1ceb95b734ae0827e4ca12d1440e92c"
+            },
+            "desc": {
+              "count": 0,
+              "sha256": "f93f3819e7ad674fa02294f3852daee6f1ceb95b734ae0827e4ca12d1440e92c"
+            },
+            "room": {
+              "count": 0,
+              "sha256": "f93f3819e7ad674fa02294f3852daee6f1ceb95b734ae0827e4ca12d1440e92c"
+            },
+            "any": {
+              "count": 0,
+              "sha256": "f93f3819e7ad674fa02294f3852daee6f1ceb95b734ae0827e4ca12d1440e92c"
+            }
+          },
+          "adjacent_only": {
+            "asc": 13369,
+            "desc": 12039,
+            "room": 180940
+          },
+          "at_most_failed_rows": {
+            "room": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "any": [
+              0,
+              0,
+              0,
+              675
+            ]
+          },
+          "per_native_pair_window_counts": [
+            {
+              "room": 0,
+              "any": 5
+            },
+            {
+              "room": 0,
+              "any": 0
+            },
+            {
+              "room": 108,
+              "any": 5359
+            },
+            {
+              "room": 0,
+              "any": 0
+            },
+            {
+              "room": 1333,
+              "any": 29057
+            }
+          ]
+        },
+        "E4": {
+          "positions": 250969,
+          "matches": {
+            "asc": {
+              "count": 0,
+              "sha256": "5e4e717c27e5ea8206ec1792482e89e4877585ba27c807a24009b900b1a91cc7"
+            },
+            "desc": {
+              "count": 0,
+              "sha256": "5e4e717c27e5ea8206ec1792482e89e4877585ba27c807a24009b900b1a91cc7"
+            },
+            "room": {
+              "count": 0,
+              "sha256": "5e4e717c27e5ea8206ec1792482e89e4877585ba27c807a24009b900b1a91cc7"
+            },
+            "any": {
+              "count": 0,
+              "sha256": "5e4e717c27e5ea8206ec1792482e89e4877585ba27c807a24009b900b1a91cc7"
+            }
+          },
+          "adjacent_only": {
+            "asc": 14449,
+            "desc": 13696,
+            "room": 184924
+          },
+          "at_most_failed_rows": {
+            "room": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "any": [
+              0,
+              0,
+              0,
+              6
+            ]
+          },
+          "per_native_pair_window_counts": [
+            {
+              "room": 0,
+              "any": 3
+            },
+            {
+              "room": 0,
+              "any": 3
+            },
+            {
+              "room": 0,
+              "any": 0
+            },
+            {
+              "room": 0,
+              "any": 0
+            },
+            {
+              "room": 153482,
+              "any": 250969
+            }
+          ]
+        },
+        "W4": {
+          "positions": 250968,
+          "matches": {
+            "asc": {
+              "count": 0,
+              "sha256": "f93f3819e7ad674fa02294f3852daee6f1ceb95b734ae0827e4ca12d1440e92c"
+            },
+            "desc": {
+              "count": 0,
+              "sha256": "f93f3819e7ad674fa02294f3852daee6f1ceb95b734ae0827e4ca12d1440e92c"
+            },
+            "room": {
+              "count": 0,
+              "sha256": "f93f3819e7ad674fa02294f3852daee6f1ceb95b734ae0827e4ca12d1440e92c"
+            },
+            "any": {
+              "count": 0,
+              "sha256": "f93f3819e7ad674fa02294f3852daee6f1ceb95b734ae0827e4ca12d1440e92c"
+            }
+          },
+          "adjacent_only": {
+            "asc": 14229,
+            "desc": 13350,
+            "room": 184244
+          },
+          "at_most_failed_rows": {
+            "room": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "any": [
+              0,
+              0,
+              0,
+              1
+            ]
+          },
+          "per_native_pair_window_counts": [
+            {
+              "room": 0,
+              "any": 0
+            },
+            {
+              "room": 0,
+              "any": 3
+            },
+            {
+              "room": 0,
+              "any": 0
+            },
+            {
+              "room": 0,
+              "any": 2
+            },
+            {
+              "room": 15,
+              "any": 877
+            }
+          ]
+        },
+        "E5": {
+          "positions": 250974,
+          "matches": {
+            "asc": {
+              "count": 0,
+              "sha256": "5e4e717c27e5ea8206ec1792482e89e4877585ba27c807a24009b900b1a91cc7"
+            },
+            "desc": {
+              "count": 0,
+              "sha256": "5e4e717c27e5ea8206ec1792482e89e4877585ba27c807a24009b900b1a91cc7"
+            },
+            "room": {
+              "count": 0,
+              "sha256": "5e4e717c27e5ea8206ec1792482e89e4877585ba27c807a24009b900b1a91cc7"
+            },
+            "any": {
+              "count": 0,
+              "sha256": "5e4e717c27e5ea8206ec1792482e89e4877585ba27c807a24009b900b1a91cc7"
+            }
+          },
+          "adjacent_only": {
+            "asc": 15560,
+            "desc": 15528,
+            "room": 187141
+          },
+          "at_most_failed_rows": {
+            "room": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "any": [
+              0,
+              0,
+              0,
+              54
+            ]
+          },
+          "per_native_pair_window_counts": [
+            {
+              "room": 0,
+              "any": 0
+            },
+            {
+              "room": 3,
+              "any": 80
+            },
+            {
+              "room": 0,
+              "any": 0
+            },
+            {
+              "room": 0,
+              "any": 0
+            },
+            {
+              "room": 1824,
+              "any": 151109
+            }
+          ]
+        }
+      },
+      "wall_seconds": 130.338378584
+    },
+    "FI-letters": {
+      "length": 207722,
+      "panels": {
+        "E1": {
+          "positions": 207626,
+          "matches": {
+            "asc": {
+              "count": 0,
+              "sha256": "74c077987e419f41e1bb78e5b7c30e5abe432115e77cb201cc419e38146754a6"
+            },
+            "desc": {
+              "count": 0,
+              "sha256": "74c077987e419f41e1bb78e5b7c30e5abe432115e77cb201cc419e38146754a6"
+            },
+            "room": {
+              "count": 0,
+              "sha256": "74c077987e419f41e1bb78e5b7c30e5abe432115e77cb201cc419e38146754a6"
+            },
+            "any": {
+              "count": 0,
+              "sha256": "74c077987e419f41e1bb78e5b7c30e5abe432115e77cb201cc419e38146754a6"
+            }
+          },
+          "adjacent_only": {
+            "asc": 9445,
+            "desc": 8942,
+            "room": 128136
+          },
+          "at_most_failed_rows": {
+            "room": [
+              0,
+              0,
+              0,
+              1669
+            ],
+            "any": [
+              0,
+              0,
+              0,
+              20950
+            ]
+          },
+          "per_native_pair_window_counts": [
+            {
+              "room": 0,
+              "any": 0
+            },
+            {
+              "room": 0,
+              "any": 0
+            },
+            {
+              "room": 0,
+              "any": 0
+            },
+            {
+              "room": 1669,
+              "any": 20950
+            }
+          ]
+        },
+        "W1": {
+          "positions": 207622,
+          "matches": {
+            "asc": {
+              "count": 0,
+              "sha256": "127d11e3a27e50a95f5abc8b77bf3ad10f66bd1a7776bbce1d7a90140425a3ac"
+            },
+            "desc": {
+              "count": 0,
+              "sha256": "127d11e3a27e50a95f5abc8b77bf3ad10f66bd1a7776bbce1d7a90140425a3ac"
+            },
+            "room": {
+              "count": 0,
+              "sha256": "127d11e3a27e50a95f5abc8b77bf3ad10f66bd1a7776bbce1d7a90140425a3ac"
+            },
+            "any": {
+              "count": 0,
+              "sha256": "127d11e3a27e50a95f5abc8b77bf3ad10f66bd1a7776bbce1d7a90140425a3ac"
+            }
+          },
+          "adjacent_only": {
+            "asc": 8213,
+            "desc": 8295,
+            "room": 122702
+          },
+          "at_most_failed_rows": {
+            "room": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "any": [
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "per_native_pair_window_counts": [
+            {
+              "room": 0,
+              "any": 0
+            },
+            {
+              "room": 0,
+              "any": 0
+            },
+            {
+              "room": 0,
+              "any": 0
+            },
+            {
+              "room": 0,
+              "any": 0
+            }
+          ]
+        },
+        "E2": {
+          "positions": 207607,
+          "matches": {
+            "asc": {
+              "count": 0,
+              "sha256": "4d6b9d080ec42bf385751d62ee53b0319d24eec3198eef80ddb4937c46c07bae"
+            },
+            "desc": {
+              "count": 0,
+              "sha256": "4d6b9d080ec42bf385751d62ee53b0319d24eec3198eef80ddb4937c46c07bae"
+            },
+            "room": {
+              "count": 0,
+              "sha256": "4d6b9d080ec42bf385751d62ee53b0319d24eec3198eef80ddb4937c46c07bae"
+            },
+            "any": {
+              "count": 0,
+              "sha256": "4d6b9d080ec42bf385751d62ee53b0319d24eec3198eef80ddb4937c46c07bae"
+            }
+          },
+          "adjacent_only": {
+            "asc": 6288,
+            "desc": 5250,
+            "room": 118156
+          },
+          "at_most_failed_rows": {
+            "room": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "any": [
+              0,
+              0,
+              0,
+              64
+            ]
+          },
+          "per_native_pair_window_counts": [
+            {
+              "room": 0,
+              "any": 0
+            },
+            {
+              "room": 0,
+              "any": 0
+            },
+            {
+              "room": 0,
+              "any": 64
+            },
+            {
+              "room": 0,
+              "any": 0
+            },
+            {
+              "room": 153575,
+              "any": 207607
+            }
+          ]
+        },
+        "W2": {
+          "positions": 207623,
+          "matches": {
+            "asc": {
+              "count": 0,
+              "sha256": "127d11e3a27e50a95f5abc8b77bf3ad10f66bd1a7776bbce1d7a90140425a3ac"
+            },
+            "desc": {
+              "count": 0,
+              "sha256": "127d11e3a27e50a95f5abc8b77bf3ad10f66bd1a7776bbce1d7a90140425a3ac"
+            },
+            "room": {
+              "count": 0,
+              "sha256": "127d11e3a27e50a95f5abc8b77bf3ad10f66bd1a7776bbce1d7a90140425a3ac"
+            },
+            "any": {
+              "count": 0,
+              "sha256": "127d11e3a27e50a95f5abc8b77bf3ad10f66bd1a7776bbce1d7a90140425a3ac"
+            }
+          },
+          "adjacent_only": {
+            "asc": 8517,
+            "desc": 8443,
+            "room": 124123
+          },
+          "at_most_failed_rows": {
+            "room": [
+              0,
+              0,
+              0,
+              179
+            ],
+            "any": [
+              0,
+              0,
+              0,
+              8767
+            ]
+          },
+          "per_native_pair_window_counts": [
+            {
+              "room": 0,
+              "any": 0
+            },
+            {
+              "room": 0,
+              "any": 0
+            },
+            {
+              "room": 0,
+              "any": 0
+            },
+            {
+              "room": 179,
+              "any": 8767
+            }
+          ]
+        },
+        "E3": {
+          "positions": 207588,
+          "matches": {
+            "asc": {
+              "count": 0,
+              "sha256": "54f8f8388d38d11272df36898be9dbc5efb67eda2a789a922ed47d7eb472d19b"
+            },
+            "desc": {
+              "count": 0,
+              "sha256": "54f8f8388d38d11272df36898be9dbc5efb67eda2a789a922ed47d7eb472d19b"
+            },
+            "room": {
+              "count": 0,
+              "sha256": "54f8f8388d38d11272df36898be9dbc5efb67eda2a789a922ed47d7eb472d19b"
+            },
+            "any": {
+              "count": 0,
+              "sha256": "54f8f8388d38d11272df36898be9dbc5efb67eda2a789a922ed47d7eb472d19b"
+            }
+          },
+          "adjacent_only": {
+            "asc": 3907,
+            "desc": 2576,
+            "room": 105456
+          },
+          "at_most_failed_rows": {
+            "room": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "any": [
+              0,
+              0,
+              0,
+              2
+            ]
+          },
+          "per_native_pair_window_counts": [
+            {
+              "room": 0,
+              "any": 0
+            },
+            {
+              "room": 0,
+              "any": 0
+            },
+            {
+              "room": 58,
+              "any": 4859
+            },
+            {
+              "room": 0,
+              "any": 63
+            },
+            {
+              "room": 0,
+              "any": 0
+            },
+            {
+              "room": 203934,
+              "any": 207588
+            }
+          ]
+        },
+        "W3": {
+          "positions": 207601,
+          "matches": {
+            "asc": {
+              "count": 0,
+              "sha256": "4d6b9d080ec42bf385751d62ee53b0319d24eec3198eef80ddb4937c46c07bae"
+            },
+            "desc": {
+              "count": 0,
+              "sha256": "4d6b9d080ec42bf385751d62ee53b0319d24eec3198eef80ddb4937c46c07bae"
+            },
+            "room": {
+              "count": 0,
+              "sha256": "4d6b9d080ec42bf385751d62ee53b0319d24eec3198eef80ddb4937c46c07bae"
+            },
+            "any": {
+              "count": 0,
+              "sha256": "4d6b9d080ec42bf385751d62ee53b0319d24eec3198eef80ddb4937c46c07bae"
+            }
+          },
+          "adjacent_only": {
+            "asc": 5607,
+            "desc": 4122,
+            "room": 112673
+          },
+          "at_most_failed_rows": {
+            "room": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "any": [
+              0,
+              0,
+              0,
+              589
+            ]
+          },
+          "per_native_pair_window_counts": [
+            {
+              "room": 0,
+              "any": 0
+            },
+            {
+              "room": 0,
+              "any": 0
+            },
+            {
+              "room": 58,
+              "any": 4793
+            },
+            {
+              "room": 0,
+              "any": 0
+            },
+            {
+              "room": 499,
+              "any": 24721
+            }
+          ]
+        },
+        "E4": {
+          "positions": 207606,
+          "matches": {
+            "asc": {
+              "count": 0,
+              "sha256": "4d6b9d080ec42bf385751d62ee53b0319d24eec3198eef80ddb4937c46c07bae"
+            },
+            "desc": {
+              "count": 0,
+              "sha256": "4d6b9d080ec42bf385751d62ee53b0319d24eec3198eef80ddb4937c46c07bae"
+            },
+            "room": {
+              "count": 0,
+              "sha256": "4d6b9d080ec42bf385751d62ee53b0319d24eec3198eef80ddb4937c46c07bae"
+            },
+            "any": {
+              "count": 0,
+              "sha256": "4d6b9d080ec42bf385751d62ee53b0319d24eec3198eef80ddb4937c46c07bae"
+            }
+          },
+          "adjacent_only": {
+            "asc": 6173,
+            "desc": 5054,
+            "room": 117431
+          },
+          "at_most_failed_rows": {
+            "room": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "any": [
+              0,
+              0,
+              0,
+              3
+            ]
+          },
+          "per_native_pair_window_counts": [
+            {
+              "room": 0,
+              "any": 3
+            },
+            {
+              "room": 0,
+              "any": 0
+            },
+            {
+              "room": 0,
+              "any": 0
+            },
+            {
+              "room": 0,
+              "any": 0
+            },
+            {
+              "room": 138596,
+              "any": 207606
+            }
+          ]
+        },
+        "W4": {
+          "positions": 207605,
+          "matches": {
+            "asc": {
+              "count": 0,
+              "sha256": "4d6b9d080ec42bf385751d62ee53b0319d24eec3198eef80ddb4937c46c07bae"
+            },
+            "desc": {
+              "count": 0,
+              "sha256": "4d6b9d080ec42bf385751d62ee53b0319d24eec3198eef80ddb4937c46c07bae"
+            },
+            "room": {
+              "count": 0,
+              "sha256": "4d6b9d080ec42bf385751d62ee53b0319d24eec3198eef80ddb4937c46c07bae"
+            },
+            "any": {
+              "count": 0,
+              "sha256": "4d6b9d080ec42bf385751d62ee53b0319d24eec3198eef80ddb4937c46c07bae"
+            }
+          },
+          "adjacent_only": {
+            "asc": 6059,
+            "desc": 4845,
+            "room": 116611
+          },
+          "at_most_failed_rows": {
+            "room": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "any": [
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "per_native_pair_window_counts": [
+            {
+              "room": 0,
+              "any": 1
+            },
+            {
+              "room": 0,
+              "any": 4
+            },
+            {
+              "room": 0,
+              "any": 0
+            },
+            {
+              "room": 0,
+              "any": 2
+            },
+            {
+              "room": 3,
+              "any": 659
+            }
+          ]
+        },
+        "E5": {
+          "positions": 207611,
+          "matches": {
+            "asc": {
+              "count": 0,
+              "sha256": "14e00d9e9973f6f5d40040017f343b83f9613779f7e60ee28db223728627a749"
+            },
+            "desc": {
+              "count": 0,
+              "sha256": "14e00d9e9973f6f5d40040017f343b83f9613779f7e60ee28db223728627a749"
+            },
+            "room": {
+              "count": 0,
+              "sha256": "14e00d9e9973f6f5d40040017f343b83f9613779f7e60ee28db223728627a749"
+            },
+            "any": {
+              "count": 0,
+              "sha256": "14e00d9e9973f6f5d40040017f343b83f9613779f7e60ee28db223728627a749"
+            }
+          },
+          "adjacent_only": {
+            "asc": 6750,
+            "desc": 6070,
+            "room": 120298
+          },
+          "at_most_failed_rows": {
+            "room": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "any": [
+              0,
+              0,
+              0,
+              42
+            ]
+          },
+          "per_native_pair_window_counts": [
+            {
+              "room": 0,
+              "any": 0
+            },
+            {
+              "room": 0,
+              "any": 65
+            },
+            {
+              "room": 0,
+              "any": 0
+            },
+            {
+              "room": 0,
+              "any": 0
+            },
+            {
+              "room": 1093,
+              "any": 127189
+            }
+          ]
+        }
+      },
+      "wall_seconds": 137.931647167
+    }
+  },
+  "cpu_limit": 1800,
+  "wall_seconds": 561.280725917,
+  "cpu_seconds": 419.037193,
+  "utc_end": "2026-12-05T07:09:45Z"
+}
