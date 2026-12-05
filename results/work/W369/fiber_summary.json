@@ -1,0 +1,146 @@
+{
+  "draws_per_panel": 4096,
+  "trails": 75497472,
+  "power": {
+    "mixture": {
+      "n": 512,
+      "rates": {
+        "full": {
+          "calls": 428,
+          "rate": 0.8359375,
+          "interval": [
+            0.8013798695270152,
+            0.8654916936591729
+          ]
+        },
+        "graph": {
+          "calls": 330,
+          "rate": 0.64453125,
+          "interval": [
+            0.6021349532568827,
+            0.6847749053232215
+          ]
+        },
+        "order": {
+          "calls": 329,
+          "rate": 0.642578125,
+          "interval": [
+            0.6001462477523658,
+            0.6828864505766559
+          ]
+        }
+      },
+      "paired_to_first": {
+        "graph": {
+          "reference_only": 109,
+          "comparison_only": 11
+        },
+        "order": {
+          "reference_only": 110,
+          "comparison_only": 11
+        }
+      }
+    },
+    "fixed": {
+      "n": 512,
+      "rates": {
+        "full": {
+          "calls": 20,
+          "rate": 0.0390625,
+          "interval": [
+            0.0254270798652394,
+            0.05956310087929313
+          ]
+        },
+        "graph": {
+          "calls": 28,
+          "rate": 0.0546875,
+          "interval": [
+            0.03810443399268586,
+            0.07790302876050659
+          ]
+        },
+        "order": {
+          "calls": 25,
+          "rate": 0.048828125,
+          "interval": [
+            0.033289430544156826,
+            0.07108655145578816
+          ]
+        }
+      },
+      "paired_to_first": {
+        "graph": {
+          "reference_only": 10,
+          "comparison_only": 18
+        },
+        "order": {
+          "reference_only": 13,
+          "comparison_only": 18
+        }
+      }
+    }
+  },
+  "stability": {
+    "mixture": {
+      "qualified_ess": 11,
+      "minimum_ess": 1.297857408824725,
+      "median_minimum_ess": 13.595328003432464,
+      "halves_median_difference": 0.20272477786434706,
+      "halves_95p_difference": 1.0959169236981552,
+      "means": {
+        "full": 6.052871611213611,
+        "graph": 4.003337541404499,
+        "order": 2.0495340698091113
+      },
+      "precision_passed": false
+    },
+    "fixed": {
+      "qualified_ess": 0,
+      "minimum_ess": 1.1401031464615805,
+      "median_minimum_ess": 10.443042935453878,
+      "halves_median_difference": 0.12498994284078435,
+      "halves_95p_difference": 0.6110203685540228,
+      "means": {
+        "full": -2.792597477830312,
+        "graph": -1.471465721177935,
+        "order": -1.321131756652377
+      },
+      "precision_passed": false
+    }
+  },
+  "conditioning_loss_qualified": false,
+  "cutoffs": {
+    "full": [
+      0.7950105771155904,
+      2472911652859245952
+    ],
+    "graph": [
+      0.9549503825381862,
+      3545641565465916525
+    ],
+    "order": [
+      1.175334135853177,
+      7582767510388145807
+    ]
+  },
+  "independent_replay": {
+    "packets": 6,
+    "trails": 221184,
+    "maximum_replay_error": {
+      "full": 9.094947017729282e-13,
+      "graph": 1.2505552149377763e-12,
+      "order": 1.3073986337985843e-12,
+      "half0": 1.3073986337985843e-12,
+      "half1": 9.094947017729282e-13,
+      "min_ess": 3.5349501104064984e-13
+    }
+  },
+  "tiny_exact": {
+    "panel_fiber_sizes": [
+      6,
+      3
+    ],
+    "joint_exact_paths": 18
+  }
+}

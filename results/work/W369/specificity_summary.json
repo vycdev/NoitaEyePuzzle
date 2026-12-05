@@ -1,0 +1,112 @@
+{
+  "cut_original": [
+    0.6351281895304055,
+    5244628855610185965
+  ],
+  "cut_broader": [
+    0.5764763040574508,
+    8524666872916280616
+  ],
+  "broader_cutoffs_by_calibration_law": {
+    "fixed": [
+      0.5764763040574508,
+      8524666872916280616
+    ],
+    "equal weight": [
+      -12.612467080773968,
+      2276119068854109040
+    ],
+    "independent panel rates": [
+      0.38024689950907486,
+      16489674612523656901
+    ]
+  },
+  "nominal_false_call_rate": 0.04978038067349927,
+  "independent_coverage_dp": 0.9956514478389371,
+  "coverage_error": 2.3425705819590803e-14,
+  "replay_panels": 1008,
+  "replay_log_likelihood_max_error": 1.8189894035458565e-12,
+  "heldout": {
+    "shared mixture": {
+      "n": 1024,
+      "fixed_call_count": 846,
+      "fixed_rate_interval": [
+        0.8017532317222641,
+        0.8481524461110056
+      ],
+      "broader_call_count": 797,
+      "broader_rate_interval": [
+        0.7518650527860818,
+        0.8026951812932052
+      ]
+    },
+    "fixed": {
+      "n": 1024,
+      "fixed_call_count": 40,
+      "fixed_rate_interval": [
+        0.02881619768758143,
+        0.05275422166180988
+      ],
+      "broader_call_count": 41,
+      "broader_rate_interval": [
+        0.029650034605617378,
+        0.053866210126508274
+      ]
+    },
+    "equal weight": {
+      "n": 1024,
+      "fixed_call_count": 1024,
+      "fixed_rate_interval": [
+        0.9962625959599825,
+        1.0
+      ],
+      "broader_call_count": 0,
+      "broader_rate_interval": [
+        0.0,
+        0.0037374040400176777
+      ]
+    },
+    "independent panel rates": {
+      "n": 1024,
+      "fixed_call_count": 235,
+      "fixed_rate_interval": [
+        0.20477595105351737,
+        0.25623041792907036
+      ],
+      "broader_call_count": 55,
+      "broader_rate_interval": [
+        0.04149582875413907,
+        0.06926197133626735
+      ]
+    }
+  },
+  "component": {
+    "slow": {
+      "n": 541,
+      "fixed_call_count": 531,
+      "fixed_rate_interval": [
+        0.9663121729798932,
+        0.9899293016092489
+      ],
+      "broader_call_count": 482,
+      "broader_rate_interval": [
+        0.8618678704838661,
+        0.9145047662746887
+      ]
+    },
+    "fast": {
+      "n": 483,
+      "fixed_call_count": 315,
+      "fixed_rate_interval": [
+        0.6086486632017445,
+        0.693297683676944
+      ],
+      "broader_call_count": 315,
+      "broader_rate_interval": [
+        0.6086486632017445,
+        0.693297683676944
+      ]
+    }
+  },
+  "qualification": true
+}
