@@ -1,0 +1,109 @@
+{
+  "utc": "2026-12-05T01:36:45Z",
+  "python": "Python 3.9.6",
+  "inputs": [
+    {
+      "path": "data/derived/messages.json",
+      "bytes": 834847,
+      "sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08"
+    },
+    {
+      "path": "data/derived/trigrams.csv",
+      "bytes": 22756,
+      "sha256": "5b29cbef844adecf90b8c77ee9f9a47b125c26d78c91017bce0d432a6d38a466"
+    },
+    {
+      "path": "scripts/corpus.py",
+      "bytes": 8938,
+      "sha256": "f181ddfac2318e56cce598e9bf19a5be28845ff552bad3b0d9d46ee5b2f5f5c3"
+    },
+    {
+      "path": "notes/EYE_PASSAGE_CONTEXT_ATLAS_20261029.md",
+      "bytes": 9698,
+      "sha256": "23ea8cca8bb96d5bee26eada1702ffeadc6b15424a71be80dd795fcb53dbbf40"
+    },
+    {
+      "path": "results/eye_passage_context_atlas_20261029/ATLAS.json",
+      "bytes": 135310,
+      "sha256": "038c140648fca0d9157cf801ea6f4b132619c87cefa26cac2fadcea7cc39ecf6"
+    },
+    {
+      "path": "notes/gather/GATHER_2140.md",
+      "bytes": 128020,
+      "sha256": "be8823b9773738bb8b3b9f146508861e6d5297d6d67bf5c7a6adbdcadc4e6fd5"
+    },
+    {
+      "path": "notes/check/CHECK_2140.md",
+      "bytes": 25469,
+      "sha256": "cbe5cffc3c658baf2bc6bce7ca4c31ccf26317fe21c42fecf3bfbac08bd3f925"
+    }
+  ],
+  "scripts": [
+    {
+      "path": "scripts/work/W339/anchored.py",
+      "bytes": 10614,
+      "sha256": "6d0de86f4d88589cfe719363179c41afb39f19addfaa66c041618f85f595cddc"
+    },
+    {
+      "path": "scripts/work/W339/mask_bound.py",
+      "bytes": 6968,
+      "sha256": "7152cccebc5ee4bcb650f89e713795eba1516239b0f4854b4b8057b394b9393f"
+    },
+    {
+      "path": "scripts/work/W339/oracle.py",
+      "bytes": 3229,
+      "sha256": "51f2d1abec8cad7285c27a16ac6a502a9c4231604da5fa16bd66dffb0d3309ff"
+    },
+    {
+      "path": "scripts/work/W339/replay.py",
+      "bytes": 12351,
+      "sha256": "ce4a24b78514ac2d5dd7e2610e93da354d9e1f5554f8f9e0d6d563be03baca5a"
+    },
+    {
+      "path": "scripts/work/W339/replay_anchored.py",
+      "bytes": 10270,
+      "sha256": "ae659fa3caf459097c5bd0e9439223c30b2d80cc6c49e984686a0f8cd664a856"
+    },
+    {
+      "path": "scripts/work/W339/replay_two.py",
+      "bytes": 10859,
+      "sha256": "79c2d2135143e039fd0def2536398d34ce02e49ef73e7b7321a037002215f31b"
+    },
+    {
+      "path": "scripts/work/W339/stereo.py",
+      "bytes": 11824,
+      "sha256": "73993aa174bc4b77f7c4046db12d1cd3f9e3a57c55e565876b6e32b5b6a3e21c"
+    },
+    {
+      "path": "scripts/work/W339/two_rows.py",
+      "bytes": 11257,
+      "sha256": "64d718e799b9f0c8817b3c18a56ffab0805cad9eb484d4c938ce02e2c1121564"
+    }
+  ],
+  "generated": [
+    {
+      "path": "generated/work_W339/control_packets.json",
+      "bytes": 1199248,
+      "sha256": "25880d51fc7112ba186a4a1393445937b80c1fcdc5e7d630be049ee1ec80b541",
+      "regenerate": "python3 -B scripts/work/W339/stereo.py controls"
+    },
+    {
+      "path": "generated/work_W339/two_row_control_packets.json",
+      "bytes": 1394979,
+      "sha256": "0ba149eefec4d9142eb11efe8e0657a843b92dc0c541499d3aebb313a187bade",
+      "regenerate": "python3 -B scripts/work/W339/two_rows.py geometry && python3 -B scripts/work/W339/two_rows.py controls"
+    },
+    {
+      "path": "generated/work_W339/anchored_packets.json",
+      "bytes": 515259,
+      "sha256": "57483ee6e92b9092c628288a5f31abd961fecddcaca96b900d8690f9313eccaf",
+      "regenerate": "python3 -B scripts/work/W339/anchored.py controls"
+    },
+    {
+      "path": "generated/work_W339/anchored_null_pair_width_scores.json",
+      "bytes": 613613,
+      "sha256": "a851392da9564fc8a313f211d89971de78bd7b1f8cc95465dae5f57ba4ade0be",
+      "regenerate": "python3 -B scripts/work/W339/anchored.py eye"
+    }
+  ]
+}
