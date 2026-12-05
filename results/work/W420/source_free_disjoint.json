@@ -1,0 +1,57 @@
+{
+  "controls": {
+    "positives_survive": 24,
+    "sham_pairs_excluded": 72
+  },
+  "body_start": 9,
+  "length": 19,
+  "pairs": [
+    {
+      "holdouts": [
+        "east4",
+        "west4"
+      ],
+      "status": "excluded",
+      "raw_capacity": 13,
+      "single_event_ceiling": 11,
+      "checks": {
+        "verified_glyph_collisions": 4,
+        "blocked_individually": 4,
+        "nodes": 1,
+        "capacity_prunes": 1
+      }
+    },
+    {
+      "holdouts": [
+        "east4",
+        "east5"
+      ],
+      "status": "excluded",
+      "raw_capacity": 12,
+      "single_event_ceiling": 11,
+      "checks": {
+        "verified_glyph_collisions": 2,
+        "blocked_individually": 2,
+        "nodes": 1,
+        "capacity_prunes": 1
+      }
+    },
+    {
+      "holdouts": [
+        "west4",
+        "east5"
+      ],
+      "status": "excluded",
+      "raw_capacity": 13,
+      "single_event_ceiling": 12,
+      "checks": {
+        "verified_glyph_collisions": 16,
+        "blocked_individually": 2,
+        "nodes": 177,
+        "capacity_prunes": 82
+      }
+    }
+  ],
+  "node_cap_per_pair": 25000,
+  "seconds": 2.7073275
+}
