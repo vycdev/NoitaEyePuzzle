@@ -1,0 +1,2308 @@
+{
+  "seeds": {
+    "primary": 4272026120512,
+    "independent": 4272026120513
+  },
+  "message_order": [
+    "east1",
+    "west1",
+    "east2",
+    "west2",
+    "east3",
+    "west3",
+    "east4",
+    "west4",
+    "east5"
+  ],
+  "later_anchors_by_panel": [
+    25,
+    55,
+    60,
+    0,
+    28,
+    0,
+    51,
+    76,
+    68
+  ],
+  "free_cells_by_panel": [
+    49,
+    23,
+    33,
+    77,
+    84,
+    99,
+    43,
+    19,
+    21
+  ],
+  "free_labels_by_group": [
+    14,
+    62,
+    44,
+    62,
+    4
+  ],
+  "gaps_per_panel": [
+    2,
+    3,
+    3,
+    1,
+    2,
+    1,
+    2,
+    3,
+    2
+  ],
+  "atlas_sha256": "23ea8cca8bb96d5bee26eada1702ffeadc6b15424a71be80dd795fcb53dbbf40",
+  "exact_grouped_mean_rank": "8633031947/591976",
+  "methods": {
+    "primary": {
+      "grouped": {
+        "unconditional": {
+          "draws": 100000,
+          "eye_hits": 28375,
+          "eye_inclusive_p": 0.28375716242837573,
+          "eye_hit_wilson_95": [
+            0.2809642069892011,
+            0.2865524066819911
+          ],
+          "eye_score": 155.44693281402147,
+          "null_mean_score": 151.60273811100296
+        },
+        "full_coverage": {
+          "draws": 100000,
+          "eye_hits": 28375,
+          "eye_inclusive_p": 0.28375716242837573,
+          "eye_hit_wilson_95": [
+            0.2809642069892011,
+            0.2865524066819911
+          ],
+          "eye_score": 155.44693281402147,
+          "null_mean_score": 151.60273811100296,
+          "holm_p": 0.28375716242837573
+        },
+        "rank_sd": 82.71458737837754,
+        "score_sd": 6.684820596305098,
+        "exact_mean_z": 0.0704434926969584
+      },
+      "bridge": {
+        "unconditional": {
+          "draws": 100000,
+          "eye_hits": 3229,
+          "eye_inclusive_p": 0.03229967700322997,
+          "eye_hit_wilson_95": [
+            0.031212233116095296,
+            0.03340369927767713
+          ],
+          "eye_score": 155.44693281402147,
+          "null_mean_score": 128.7797052190847
+        },
+        "full_coverage": {
+          "draws": 99584,
+          "eye_hits": 3203,
+          "eye_inclusive_p": 0.032173520108450065,
+          "eye_hit_wilson_95": [
+            0.03108590335174187,
+            0.033277791703052007
+          ],
+          "eye_score": 155.44693281402147,
+          "null_mean_score": 128.74360871898966,
+          "holm_p": 0.06434704021690013
+        },
+        "rank_sd": 170.54692268979818,
+        "score_sd": 13.783246916507544
+      }
+    },
+    "independent": {
+      "grouped": {
+        "unconditional": {
+          "draws": 100000,
+          "eye_hits": 28446,
+          "eye_inclusive_p": 0.28446715532844674,
+          "eye_hit_wilson_95": [
+            0.28167207323196014,
+            0.28726448589261216
+          ],
+          "eye_score": 155.44693281402147,
+          "null_mean_score": 151.6193138656281
+        },
+        "full_coverage": {
+          "draws": 100000,
+          "eye_hits": 28446,
+          "eye_inclusive_p": 0.28446715532844674,
+          "eye_hit_wilson_95": [
+            0.28167207323196014,
+            0.28726448589261216
+          ],
+          "eye_score": 155.44693281402147,
+          "null_mean_score": 151.6193138656281,
+          "holm_p": 0.28446715532844674
+        },
+        "rank_sd": 82.17527360657537,
+        "score_sd": 6.641234381057211,
+        "exact_mean_z": 0.8601738228477466
+      },
+      "bridge": {
+        "unconditional": {
+          "draws": 100000,
+          "eye_hits": 3362,
+          "eye_inclusive_p": 0.03362966370336297,
+          "eye_hit_wilson_95": [
+            0.03252061868932535,
+            0.03475521152556761
+          ],
+          "eye_score": 155.44693281402147,
+          "null_mean_score": 128.81957269717623
+        },
+        "full_coverage": {
+          "draws": 99605,
+          "eye_hits": 3323,
+          "eye_inclusive_p": 0.03337148364556352,
+          "eye_hit_wilson_95": [
+            0.0322644223216254,
+            0.03449512794952001
+          ],
+          "eye_score": 155.44693281402147,
+          "null_mean_score": 128.78628807743848,
+          "holm_p": 0.06674296729112704
+        },
+        "rank_sd": 171.15542047644644,
+        "score_sd": 13.832424439673861
+      }
+    }
+  },
+  "robust_departures": {
+    "grouped": false,
+    "bridge": false
+  },
+  "bridge_controls": {
+    "control": {
+      "complete": 1991,
+      "hits": 115,
+      "wilson_95": [
+        0.048338818741724646,
+        0.06888426070988049
+      ]
+    },
+    "shift_05": {
+      "complete": 1987,
+      "hits": 327,
+      "wilson_95": [
+        0.14891638138229008,
+        0.18151749415613516
+      ]
+    },
+    "shift_15": {
+      "complete": 1980,
+      "hits": 1886,
+      "wilson_95": [
+        0.9422504631370944,
+        0.9610475257381178
+      ]
+    }
+  },
+  "grouped_controls": {
+    "uniform": {
+      "completed": 256,
+      "unknown": 0,
+      "rejects": 16,
+      "wilson_95": [
+        0.03883364112851165,
+        0.09910223324412584
+      ],
+      "cases": [
+        {
+          "hits": 458,
+          "proposed": 998
+        },
+        {
+          "hits": 42,
+          "proposed": 998
+        },
+        {
+          "hits": 422,
+          "proposed": 998
+        },
+        {
+          "hits": 376,
+          "proposed": 998
+        },
+        {
+          "hits": 220,
+          "proposed": 998
+        },
+        {
+          "hits": 12,
+          "proposed": 998
+        },
+        {
+          "hits": 358,
+          "proposed": 998
+        },
+        {
+          "hits": 400,
+          "proposed": 998
+        },
+        {
+          "hits": 419,
+          "proposed": 998
+        },
+        {
+          "hits": 118,
+          "proposed": 998
+        },
+        {
+          "hits": 437,
+          "proposed": 998
+        },
+        {
+          "hits": 69,
+          "proposed": 998
+        },
+        {
+          "hits": 266,
+          "proposed": 998
+        },
+        {
+          "hits": 129,
+          "proposed": 998
+        },
+        {
+          "hits": 9,
+          "proposed": 998
+        },
+        {
+          "hits": 64,
+          "proposed": 998
+        },
+        {
+          "hits": 483,
+          "proposed": 998
+        },
+        {
+          "hits": 243,
+          "proposed": 998
+        },
+        {
+          "hits": 0,
+          "proposed": 998
+        },
+        {
+          "hits": 456,
+          "proposed": 998
+        },
+        {
+          "hits": 365,
+          "proposed": 998
+        },
+        {
+          "hits": 210,
+          "proposed": 998
+        },
+        {
+          "hits": 185,
+          "proposed": 998
+        },
+        {
+          "hits": 373,
+          "proposed": 998
+        },
+        {
+          "hits": 265,
+          "proposed": 998
+        },
+        {
+          "hits": 184,
+          "proposed": 998
+        },
+        {
+          "hits": 132,
+          "proposed": 998
+        },
+        {
+          "hits": 115,
+          "proposed": 998
+        },
+        {
+          "hits": 321,
+          "proposed": 998
+        },
+        {
+          "hits": 326,
+          "proposed": 998
+        },
+        {
+          "hits": 348,
+          "proposed": 998
+        },
+        {
+          "hits": 323,
+          "proposed": 998
+        },
+        {
+          "hits": 318,
+          "proposed": 998
+        },
+        {
+          "hits": 382,
+          "proposed": 998
+        },
+        {
+          "hits": 132,
+          "proposed": 998
+        },
+        {
+          "hits": 109,
+          "proposed": 998
+        },
+        {
+          "hits": 290,
+          "proposed": 998
+        },
+        {
+          "hits": 118,
+          "proposed": 998
+        },
+        {
+          "hits": 492,
+          "proposed": 998
+        },
+        {
+          "hits": 320,
+          "proposed": 998
+        },
+        {
+          "hits": 314,
+          "proposed": 998
+        },
+        {
+          "hits": 39,
+          "proposed": 998
+        },
+        {
+          "hits": 326,
+          "proposed": 998
+        },
+        {
+          "hits": 229,
+          "proposed": 998
+        },
+        {
+          "hits": 228,
+          "proposed": 998
+        },
+        {
+          "hits": 70,
+          "proposed": 998
+        },
+        {
+          "hits": 499,
+          "proposed": 998
+        },
+        {
+          "hits": 22,
+          "proposed": 998
+        },
+        {
+          "hits": 489,
+          "proposed": 998
+        },
+        {
+          "hits": 72,
+          "proposed": 998
+        },
+        {
+          "hits": 1,
+          "proposed": 998
+        },
+        {
+          "hits": 305,
+          "proposed": 998
+        },
+        {
+          "hits": 300,
+          "proposed": 998
+        },
+        {
+          "hits": 314,
+          "proposed": 998
+        },
+        {
+          "hits": 205,
+          "proposed": 998
+        },
+        {
+          "hits": 64,
+          "proposed": 998
+        },
+        {
+          "hits": 69,
+          "proposed": 998
+        },
+        {
+          "hits": 483,
+          "proposed": 998
+        },
+        {
+          "hits": 6,
+          "proposed": 998
+        },
+        {
+          "hits": 405,
+          "proposed": 998
+        },
+        {
+          "hits": 299,
+          "proposed": 998
+        },
+        {
+          "hits": 209,
+          "proposed": 998
+        },
+        {
+          "hits": 185,
+          "proposed": 998
+        },
+        {
+          "hits": 166,
+          "proposed": 998
+        },
+        {
+          "hits": 261,
+          "proposed": 998
+        },
+        {
+          "hits": 306,
+          "proposed": 998
+        },
+        {
+          "hits": 59,
+          "proposed": 998
+        },
+        {
+          "hits": 116,
+          "proposed": 998
+        },
+        {
+          "hits": 174,
+          "proposed": 998
+        },
+        {
+          "hits": 158,
+          "proposed": 998
+        },
+        {
+          "hits": 196,
+          "proposed": 998
+        },
+        {
+          "hits": 17,
+          "proposed": 998
+        },
+        {
+          "hits": 10,
+          "proposed": 998
+        },
+        {
+          "hits": 83,
+          "proposed": 998
+        },
+        {
+          "hits": 184,
+          "proposed": 998
+        },
+        {
+          "hits": 62,
+          "proposed": 998
+        },
+        {
+          "hits": 469,
+          "proposed": 998
+        },
+        {
+          "hits": 452,
+          "proposed": 998
+        },
+        {
+          "hits": 180,
+          "proposed": 998
+        },
+        {
+          "hits": 144,
+          "proposed": 998
+        },
+        {
+          "hits": 146,
+          "proposed": 998
+        },
+        {
+          "hits": 38,
+          "proposed": 998
+        },
+        {
+          "hits": 364,
+          "proposed": 998
+        },
+        {
+          "hits": 485,
+          "proposed": 998
+        },
+        {
+          "hits": 407,
+          "proposed": 998
+        },
+        {
+          "hits": 16,
+          "proposed": 998
+        },
+        {
+          "hits": 498,
+          "proposed": 998
+        },
+        {
+          "hits": 21,
+          "proposed": 998
+        },
+        {
+          "hits": 254,
+          "proposed": 998
+        },
+        {
+          "hits": 408,
+          "proposed": 998
+        },
+        {
+          "hits": 378,
+          "proposed": 998
+        },
+        {
+          "hits": 284,
+          "proposed": 998
+        },
+        {
+          "hits": 368,
+          "proposed": 998
+        },
+        {
+          "hits": 363,
+          "proposed": 998
+        },
+        {
+          "hits": 10,
+          "proposed": 998
+        },
+        {
+          "hits": 170,
+          "proposed": 998
+        },
+        {
+          "hits": 297,
+          "proposed": 998
+        },
+        {
+          "hits": 171,
+          "proposed": 998
+        },
+        {
+          "hits": 35,
+          "proposed": 998
+        },
+        {
+          "hits": 404,
+          "proposed": 998
+        },
+        {
+          "hits": 387,
+          "proposed": 998
+        },
+        {
+          "hits": 123,
+          "proposed": 998
+        },
+        {
+          "hits": 268,
+          "proposed": 998
+        },
+        {
+          "hits": 70,
+          "proposed": 998
+        },
+        {
+          "hits": 418,
+          "proposed": 998
+        },
+        {
+          "hits": 45,
+          "proposed": 998
+        },
+        {
+          "hits": 6,
+          "proposed": 998
+        },
+        {
+          "hits": 426,
+          "proposed": 998
+        },
+        {
+          "hits": 287,
+          "proposed": 998
+        },
+        {
+          "hits": 398,
+          "proposed": 998
+        },
+        {
+          "hits": 213,
+          "proposed": 998
+        },
+        {
+          "hits": 424,
+          "proposed": 998
+        },
+        {
+          "hits": 165,
+          "proposed": 998
+        },
+        {
+          "hits": 27,
+          "proposed": 998
+        },
+        {
+          "hits": 59,
+          "proposed": 998
+        },
+        {
+          "hits": 66,
+          "proposed": 998
+        },
+        {
+          "hits": 97,
+          "proposed": 998
+        },
+        {
+          "hits": 52,
+          "proposed": 998
+        },
+        {
+          "hits": 329,
+          "proposed": 998
+        },
+        {
+          "hits": 200,
+          "proposed": 998
+        },
+        {
+          "hits": 461,
+          "proposed": 998
+        },
+        {
+          "hits": 95,
+          "proposed": 998
+        },
+        {
+          "hits": 202,
+          "proposed": 998
+        },
+        {
+          "hits": 43,
+          "proposed": 998
+        },
+        {
+          "hits": 215,
+          "proposed": 998
+        },
+        {
+          "hits": 379,
+          "proposed": 998
+        },
+        {
+          "hits": 202,
+          "proposed": 998
+        },
+        {
+          "hits": 197,
+          "proposed": 998
+        },
+        {
+          "hits": 421,
+          "proposed": 998
+        },
+        {
+          "hits": 229,
+          "proposed": 998
+        },
+        {
+          "hits": 485,
+          "proposed": 998
+        },
+        {
+          "hits": 244,
+          "proposed": 998
+        },
+        {
+          "hits": 306,
+          "proposed": 998
+        },
+        {
+          "hits": 287,
+          "proposed": 998
+        },
+        {
+          "hits": 326,
+          "proposed": 998
+        },
+        {
+          "hits": 101,
+          "proposed": 998
+        },
+        {
+          "hits": 159,
+          "proposed": 998
+        },
+        {
+          "hits": 458,
+          "proposed": 998
+        },
+        {
+          "hits": 56,
+          "proposed": 998
+        },
+        {
+          "hits": 113,
+          "proposed": 998
+        },
+        {
+          "hits": 194,
+          "proposed": 998
+        },
+        {
+          "hits": 470,
+          "proposed": 998
+        },
+        {
+          "hits": 8,
+          "proposed": 998
+        },
+        {
+          "hits": 111,
+          "proposed": 998
+        },
+        {
+          "hits": 218,
+          "proposed": 998
+        },
+        {
+          "hits": 183,
+          "proposed": 998
+        },
+        {
+          "hits": 425,
+          "proposed": 998
+        },
+        {
+          "hits": 89,
+          "proposed": 998
+        },
+        {
+          "hits": 454,
+          "proposed": 998
+        },
+        {
+          "hits": 258,
+          "proposed": 998
+        },
+        {
+          "hits": 494,
+          "proposed": 998
+        },
+        {
+          "hits": 336,
+          "proposed": 998
+        },
+        {
+          "hits": 304,
+          "proposed": 998
+        },
+        {
+          "hits": 241,
+          "proposed": 998
+        },
+        {
+          "hits": 272,
+          "proposed": 998
+        },
+        {
+          "hits": 24,
+          "proposed": 998
+        },
+        {
+          "hits": 197,
+          "proposed": 998
+        },
+        {
+          "hits": 287,
+          "proposed": 998
+        },
+        {
+          "hits": 75,
+          "proposed": 998
+        },
+        {
+          "hits": 437,
+          "proposed": 998
+        },
+        {
+          "hits": 192,
+          "proposed": 998
+        },
+        {
+          "hits": 369,
+          "proposed": 998
+        },
+        {
+          "hits": 209,
+          "proposed": 998
+        },
+        {
+          "hits": 64,
+          "proposed": 998
+        },
+        {
+          "hits": 496,
+          "proposed": 998
+        },
+        {
+          "hits": 104,
+          "proposed": 998
+        },
+        {
+          "hits": 136,
+          "proposed": 998
+        },
+        {
+          "hits": 391,
+          "proposed": 998
+        },
+        {
+          "hits": 136,
+          "proposed": 998
+        },
+        {
+          "hits": 430,
+          "proposed": 998
+        },
+        {
+          "hits": 444,
+          "proposed": 998
+        },
+        {
+          "hits": 368,
+          "proposed": 998
+        },
+        {
+          "hits": 489,
+          "proposed": 998
+        },
+        {
+          "hits": 82,
+          "proposed": 998
+        },
+        {
+          "hits": 426,
+          "proposed": 998
+        },
+        {
+          "hits": 358,
+          "proposed": 998
+        },
+        {
+          "hits": 229,
+          "proposed": 998
+        },
+        {
+          "hits": 329,
+          "proposed": 998
+        },
+        {
+          "hits": 215,
+          "proposed": 998
+        },
+        {
+          "hits": 339,
+          "proposed": 998
+        },
+        {
+          "hits": 216,
+          "proposed": 998
+        },
+        {
+          "hits": 455,
+          "proposed": 998
+        },
+        {
+          "hits": 472,
+          "proposed": 998
+        },
+        {
+          "hits": 435,
+          "proposed": 998
+        },
+        {
+          "hits": 444,
+          "proposed": 998
+        },
+        {
+          "hits": 216,
+          "proposed": 998
+        },
+        {
+          "hits": 74,
+          "proposed": 998
+        },
+        {
+          "hits": 118,
+          "proposed": 998
+        },
+        {
+          "hits": 480,
+          "proposed": 998
+        },
+        {
+          "hits": 418,
+          "proposed": 998
+        },
+        {
+          "hits": 395,
+          "proposed": 998
+        },
+        {
+          "hits": 180,
+          "proposed": 998
+        },
+        {
+          "hits": 30,
+          "proposed": 998
+        },
+        {
+          "hits": 395,
+          "proposed": 998
+        },
+        {
+          "hits": 69,
+          "proposed": 998
+        },
+        {
+          "hits": 122,
+          "proposed": 998
+        },
+        {
+          "hits": 212,
+          "proposed": 998
+        },
+        {
+          "hits": 442,
+          "proposed": 998
+        },
+        {
+          "hits": 165,
+          "proposed": 998
+        },
+        {
+          "hits": 301,
+          "proposed": 998
+        },
+        {
+          "hits": 289,
+          "proposed": 998
+        },
+        {
+          "hits": 471,
+          "proposed": 998
+        },
+        {
+          "hits": 445,
+          "proposed": 998
+        },
+        {
+          "hits": 288,
+          "proposed": 998
+        },
+        {
+          "hits": 327,
+          "proposed": 998
+        },
+        {
+          "hits": 154,
+          "proposed": 998
+        },
+        {
+          "hits": 335,
+          "proposed": 998
+        },
+        {
+          "hits": 438,
+          "proposed": 998
+        },
+        {
+          "hits": 164,
+          "proposed": 998
+        },
+        {
+          "hits": 241,
+          "proposed": 998
+        },
+        {
+          "hits": 458,
+          "proposed": 998
+        },
+        {
+          "hits": 260,
+          "proposed": 998
+        },
+        {
+          "hits": 309,
+          "proposed": 998
+        },
+        {
+          "hits": 294,
+          "proposed": 998
+        },
+        {
+          "hits": 9,
+          "proposed": 998
+        },
+        {
+          "hits": 321,
+          "proposed": 998
+        },
+        {
+          "hits": 465,
+          "proposed": 998
+        },
+        {
+          "hits": 85,
+          "proposed": 998
+        },
+        {
+          "hits": 40,
+          "proposed": 998
+        },
+        {
+          "hits": 300,
+          "proposed": 998
+        },
+        {
+          "hits": 167,
+          "proposed": 998
+        },
+        {
+          "hits": 451,
+          "proposed": 998
+        },
+        {
+          "hits": 389,
+          "proposed": 998
+        },
+        {
+          "hits": 237,
+          "proposed": 998
+        },
+        {
+          "hits": 86,
+          "proposed": 998
+        },
+        {
+          "hits": 8,
+          "proposed": 998
+        },
+        {
+          "hits": 494,
+          "proposed": 998
+        },
+        {
+          "hits": 457,
+          "proposed": 998
+        },
+        {
+          "hits": 288,
+          "proposed": 998
+        },
+        {
+          "hits": 207,
+          "proposed": 998
+        },
+        {
+          "hits": 284,
+          "proposed": 998
+        },
+        {
+          "hits": 201,
+          "proposed": 998
+        },
+        {
+          "hits": 359,
+          "proposed": 998
+        },
+        {
+          "hits": 317,
+          "proposed": 998
+        },
+        {
+          "hits": 459,
+          "proposed": 998
+        },
+        {
+          "hits": 83,
+          "proposed": 998
+        },
+        {
+          "hits": 305,
+          "proposed": 998
+        },
+        {
+          "hits": 337,
+          "proposed": 998
+        },
+        {
+          "hits": 182,
+          "proposed": 998
+        },
+        {
+          "hits": 67,
+          "proposed": 998
+        },
+        {
+          "hits": 441,
+          "proposed": 998
+        },
+        {
+          "hits": 385,
+          "proposed": 998
+        },
+        {
+          "hits": 405,
+          "proposed": 998
+        },
+        {
+          "hits": 251,
+          "proposed": 998
+        },
+        {
+          "hits": 485,
+          "proposed": 998
+        },
+        {
+          "hits": 223,
+          "proposed": 998
+        },
+        {
+          "hits": 286,
+          "proposed": 998
+        },
+        {
+          "hits": 494,
+          "proposed": 998
+        },
+        {
+          "hits": 292,
+          "proposed": 998
+        },
+        {
+          "hits": 89,
+          "proposed": 998
+        },
+        {
+          "hits": 296,
+          "proposed": 998
+        },
+        {
+          "hits": 295,
+          "proposed": 998
+        },
+        {
+          "hits": 447,
+          "proposed": 998
+        },
+        {
+          "hits": 384,
+          "proposed": 998
+        },
+        {
+          "hits": 263,
+          "proposed": 998
+        },
+        {
+          "hits": 92,
+          "proposed": 998
+        }
+      ]
+    },
+    "shift_15": {
+      "completed": 256,
+      "unknown": 0,
+      "rejects": 232,
+      "wilson_95": [
+        0.8642979648370562,
+        0.9361901518169232
+      ],
+      "cases": [
+        {
+          "hits": 21,
+          "proposed": 998
+        },
+        {
+          "hits": 2,
+          "proposed": 998
+        },
+        {
+          "hits": 0,
+          "proposed": 998
+        },
+        {
+          "hits": 6,
+          "proposed": 998
+        },
+        {
+          "hits": 7,
+          "proposed": 998
+        },
+        {
+          "hits": 1,
+          "proposed": 998
+        },
+        {
+          "hits": 4,
+          "proposed": 998
+        },
+        {
+          "hits": 0,
+          "proposed": 998
+        },
+        {
+          "hits": 13,
+          "proposed": 998
+        },
+        {
+          "hits": 0,
+          "proposed": 998
+        },
+        {
+          "hits": 0,
+          "proposed": 998
+        },
+        {
+          "hits": 3,
+          "proposed": 998
+        },
+        {
+          "hits": 0,
+          "proposed": 998
+        },
+        {
+          "hits": 20,
+          "proposed": 998
+        },
+        {
+          "hits": 14,
+          "proposed": 998
+        },
+        {
+          "hits": 3,
+          "proposed": 998
+        },
+        {
+          "hits": 3,
+          "proposed": 998
+        },
+        {
+          "hits": 1,
+          "proposed": 998
+        },
+        {
+          "hits": 2,
+          "proposed": 998
+        },
+        {
+          "hits": 0,
+          "proposed": 998
+        },
+        {
+          "hits": 0,
+          "proposed": 998
+        },
+        {
+          "hits": 0,
+          "proposed": 998
+        },
+        {
+          "hits": 0,
+          "proposed": 998
+        },
+        {
+          "hits": 0,
+          "proposed": 998
+        },
+        {
+          "hits": 12,
+          "proposed": 998
+        },
+        {
+          "hits": 0,
+          "proposed": 998
+        },
+        {
+          "hits": 27,
+          "proposed": 998
+        },
+        {
+          "hits": 29,
+          "proposed": 998
+        },
+        {
+          "hits": 4,
+          "proposed": 998
+        },
+        {
+          "hits": 5,
+          "proposed": 998
+        },
+        {
+          "hits": 16,
+          "proposed": 998
+        },
+        {
+          "hits": 0,
+          "proposed": 998
+        },
+        {
+          "hits": 2,
+          "proposed": 998
+        },
+        {
+          "hits": 119,
+          "proposed": 998
+        },
+        {
+          "hits": 4,
+          "proposed": 998
+        },
+        {
+          "hits": 0,
+          "proposed": 998
+        },
+        {
+          "hits": 0,
+          "proposed": 998
+        },
+        {
+          "hits": 4,
+          "proposed": 998
+        },
+        {
+          "hits": 8,
+          "proposed": 998
+        },
+        {
+          "hits": 5,
+          "proposed": 998
+        },
+        {
+          "hits": 38,
+          "proposed": 998
+        },
+        {
+          "hits": 6,
+          "proposed": 998
+        },
+        {
+          "hits": 0,
+          "proposed": 998
+        },
+        {
+          "hits": 0,
+          "proposed": 998
+        },
+        {
+          "hits": 0,
+          "proposed": 998
+        },
+        {
+          "hits": 0,
+          "proposed": 998
+        },
+        {
+          "hits": 0,
+          "proposed": 998
+        },
+        {
+          "hits": 1,
+          "proposed": 998
+        },
+        {
+          "hits": 8,
+          "proposed": 998
+        },
+        {
+          "hits": 2,
+          "proposed": 998
+        },
+        {
+          "hits": 0,
+          "proposed": 998
+        },
+        {
+          "hits": 1,
+          "proposed": 998
+        },
+        {
+          "hits": 5,
+          "proposed": 998
+        },
+        {
+          "hits": 0,
+          "proposed": 998
+        },
+        {
+          "hits": 7,
+          "proposed": 998
+        },
+        {
+          "hits": 6,
+          "proposed": 998
+        },
+        {
+          "hits": 0,
+          "proposed": 998
+        },
+        {
+          "hits": 0,
+          "proposed": 998
+        },
+        {
+          "hits": 0,
+          "proposed": 998
+        },
+        {
+          "hits": 4,
+          "proposed": 998
+        },
+        {
+          "hits": 1,
+          "proposed": 998
+        },
+        {
+          "hits": 0,
+          "proposed": 998
+        },
+        {
+          "hits": 48,
+          "proposed": 998
+        },
+        {
+          "hits": 26,
+          "proposed": 998
+        },
+        {
+          "hits": 0,
+          "proposed": 998
+        },
+        {
+          "hits": 0,
+          "proposed": 998
+        },
+        {
+          "hits": 2,
+          "proposed": 998
+        },
+        {
+          "hits": 0,
+          "proposed": 998
+        },
+        {
+          "hits": 0,
+          "proposed": 998
+        },
+        {
+          "hits": 0,
+          "proposed": 998
+        },
+        {
+          "hits": 0,
+          "proposed": 998
+        },
+        {
+          "hits": 2,
+          "proposed": 998
+        },
+        {
+          "hits": 2,
+          "proposed": 998
+        },
+        {
+          "hits": 31,
+          "proposed": 998
+        },
+        {
+          "hits": 1,
+          "proposed": 998
+        },
+        {
+          "hits": 8,
+          "proposed": 998
+        },
+        {
+          "hits": 13,
+          "proposed": 998
+        },
+        {
+          "hits": 0,
+          "proposed": 998
+        },
+        {
+          "hits": 17,
+          "proposed": 998
+        },
+        {
+          "hits": 0,
+          "proposed": 998
+        },
+        {
+          "hits": 0,
+          "proposed": 998
+        },
+        {
+          "hits": 0,
+          "proposed": 998
+        },
+        {
+          "hits": 0,
+          "proposed": 998
+        },
+        {
+          "hits": 0,
+          "proposed": 998
+        },
+        {
+          "hits": 13,
+          "proposed": 998
+        },
+        {
+          "hits": 8,
+          "proposed": 998
+        },
+        {
+          "hits": 7,
+          "proposed": 998
+        },
+        {
+          "hits": 0,
+          "proposed": 998
+        },
+        {
+          "hits": 2,
+          "proposed": 998
+        },
+        {
+          "hits": 0,
+          "proposed": 998
+        },
+        {
+          "hits": 1,
+          "proposed": 998
+        },
+        {
+          "hits": 45,
+          "proposed": 998
+        },
+        {
+          "hits": 0,
+          "proposed": 998
+        },
+        {
+          "hits": 0,
+          "proposed": 998
+        },
+        {
+          "hits": 3,
+          "proposed": 998
+        },
+        {
+          "hits": 3,
+          "proposed": 998
+        },
+        {
+          "hits": 0,
+          "proposed": 998
+        },
+        {
+          "hits": 7,
+          "proposed": 998
+        },
+        {
+          "hits": 0,
+          "proposed": 998
+        },
+        {
+          "hits": 0,
+          "proposed": 998
+        },
+        {
+          "hits": 5,
+          "proposed": 998
+        },
+        {
+          "hits": 0,
+          "proposed": 998
+        },
+        {
+          "hits": 0,
+          "proposed": 998
+        },
+        {
+          "hits": 0,
+          "proposed": 998
+        },
+        {
+          "hits": 5,
+          "proposed": 998
+        },
+        {
+          "hits": 8,
+          "proposed": 998
+        },
+        {
+          "hits": 4,
+          "proposed": 998
+        },
+        {
+          "hits": 0,
+          "proposed": 998
+        },
+        {
+          "hits": 2,
+          "proposed": 998
+        },
+        {
+          "hits": 4,
+          "proposed": 998
+        },
+        {
+          "hits": 0,
+          "proposed": 998
+        },
+        {
+          "hits": 29,
+          "proposed": 998
+        },
+        {
+          "hits": 7,
+          "proposed": 998
+        },
+        {
+          "hits": 40,
+          "proposed": 998
+        },
+        {
+          "hits": 43,
+          "proposed": 998
+        },
+        {
+          "hits": 0,
+          "proposed": 998
+        },
+        {
+          "hits": 1,
+          "proposed": 998
+        },
+        {
+          "hits": 0,
+          "proposed": 998
+        },
+        {
+          "hits": 1,
+          "proposed": 998
+        },
+        {
+          "hits": 8,
+          "proposed": 998
+        },
+        {
+          "hits": 19,
+          "proposed": 998
+        },
+        {
+          "hits": 0,
+          "proposed": 998
+        },
+        {
+          "hits": 7,
+          "proposed": 998
+        },
+        {
+          "hits": 46,
+          "proposed": 998
+        },
+        {
+          "hits": 13,
+          "proposed": 998
+        },
+        {
+          "hits": 0,
+          "proposed": 998
+        },
+        {
+          "hits": 0,
+          "proposed": 998
+        },
+        {
+          "hits": 2,
+          "proposed": 998
+        },
+        {
+          "hits": 0,
+          "proposed": 998
+        },
+        {
+          "hits": 5,
+          "proposed": 998
+        },
+        {
+          "hits": 11,
+          "proposed": 998
+        },
+        {
+          "hits": 37,
+          "proposed": 998
+        },
+        {
+          "hits": 1,
+          "proposed": 998
+        },
+        {
+          "hits": 0,
+          "proposed": 998
+        },
+        {
+          "hits": 19,
+          "proposed": 998
+        },
+        {
+          "hits": 1,
+          "proposed": 998
+        },
+        {
+          "hits": 1,
+          "proposed": 998
+        },
+        {
+          "hits": 0,
+          "proposed": 998
+        },
+        {
+          "hits": 58,
+          "proposed": 998
+        },
+        {
+          "hits": 2,
+          "proposed": 998
+        },
+        {
+          "hits": 3,
+          "proposed": 998
+        },
+        {
+          "hits": 53,
+          "proposed": 998
+        },
+        {
+          "hits": 2,
+          "proposed": 998
+        },
+        {
+          "hits": 56,
+          "proposed": 998
+        },
+        {
+          "hits": 3,
+          "proposed": 998
+        },
+        {
+          "hits": 2,
+          "proposed": 998
+        },
+        {
+          "hits": 13,
+          "proposed": 998
+        },
+        {
+          "hits": 4,
+          "proposed": 998
+        },
+        {
+          "hits": 5,
+          "proposed": 998
+        },
+        {
+          "hits": 5,
+          "proposed": 998
+        },
+        {
+          "hits": 0,
+          "proposed": 998
+        },
+        {
+          "hits": 0,
+          "proposed": 998
+        },
+        {
+          "hits": 3,
+          "proposed": 998
+        },
+        {
+          "hits": 5,
+          "proposed": 998
+        },
+        {
+          "hits": 5,
+          "proposed": 998
+        },
+        {
+          "hits": 0,
+          "proposed": 998
+        },
+        {
+          "hits": 38,
+          "proposed": 998
+        },
+        {
+          "hits": 8,
+          "proposed": 998
+        },
+        {
+          "hits": 9,
+          "proposed": 998
+        },
+        {
+          "hits": 18,
+          "proposed": 998
+        },
+        {
+          "hits": 5,
+          "proposed": 998
+        },
+        {
+          "hits": 0,
+          "proposed": 998
+        },
+        {
+          "hits": 15,
+          "proposed": 998
+        },
+        {
+          "hits": 0,
+          "proposed": 998
+        },
+        {
+          "hits": 9,
+          "proposed": 998
+        },
+        {
+          "hits": 0,
+          "proposed": 998
+        },
+        {
+          "hits": 291,
+          "proposed": 998
+        },
+        {
+          "hits": 0,
+          "proposed": 998
+        },
+        {
+          "hits": 0,
+          "proposed": 998
+        },
+        {
+          "hits": 0,
+          "proposed": 998
+        },
+        {
+          "hits": 1,
+          "proposed": 998
+        },
+        {
+          "hits": 0,
+          "proposed": 998
+        },
+        {
+          "hits": 29,
+          "proposed": 998
+        },
+        {
+          "hits": 1,
+          "proposed": 998
+        },
+        {
+          "hits": 0,
+          "proposed": 998
+        },
+        {
+          "hits": 1,
+          "proposed": 998
+        },
+        {
+          "hits": 0,
+          "proposed": 998
+        },
+        {
+          "hits": 23,
+          "proposed": 998
+        },
+        {
+          "hits": 2,
+          "proposed": 998
+        },
+        {
+          "hits": 21,
+          "proposed": 998
+        },
+        {
+          "hits": 4,
+          "proposed": 998
+        },
+        {
+          "hits": 0,
+          "proposed": 998
+        },
+        {
+          "hits": 0,
+          "proposed": 998
+        },
+        {
+          "hits": 19,
+          "proposed": 998
+        },
+        {
+          "hits": 1,
+          "proposed": 998
+        },
+        {
+          "hits": 67,
+          "proposed": 998
+        },
+        {
+          "hits": 3,
+          "proposed": 998
+        },
+        {
+          "hits": 0,
+          "proposed": 998
+        },
+        {
+          "hits": 1,
+          "proposed": 998
+        },
+        {
+          "hits": 0,
+          "proposed": 998
+        },
+        {
+          "hits": 17,
+          "proposed": 998
+        },
+        {
+          "hits": 4,
+          "proposed": 998
+        },
+        {
+          "hits": 7,
+          "proposed": 998
+        },
+        {
+          "hits": 7,
+          "proposed": 998
+        },
+        {
+          "hits": 3,
+          "proposed": 998
+        },
+        {
+          "hits": 12,
+          "proposed": 998
+        },
+        {
+          "hits": 7,
+          "proposed": 998
+        },
+        {
+          "hits": 6,
+          "proposed": 998
+        },
+        {
+          "hits": 0,
+          "proposed": 998
+        },
+        {
+          "hits": 1,
+          "proposed": 998
+        },
+        {
+          "hits": 2,
+          "proposed": 998
+        },
+        {
+          "hits": 18,
+          "proposed": 998
+        },
+        {
+          "hits": 2,
+          "proposed": 998
+        },
+        {
+          "hits": 10,
+          "proposed": 998
+        },
+        {
+          "hits": 0,
+          "proposed": 998
+        },
+        {
+          "hits": 0,
+          "proposed": 998
+        },
+        {
+          "hits": 6,
+          "proposed": 998
+        },
+        {
+          "hits": 0,
+          "proposed": 998
+        },
+        {
+          "hits": 3,
+          "proposed": 998
+        },
+        {
+          "hits": 11,
+          "proposed": 998
+        },
+        {
+          "hits": 117,
+          "proposed": 998
+        },
+        {
+          "hits": 89,
+          "proposed": 998
+        },
+        {
+          "hits": 0,
+          "proposed": 998
+        },
+        {
+          "hits": 2,
+          "proposed": 998
+        },
+        {
+          "hits": 13,
+          "proposed": 998
+        },
+        {
+          "hits": 0,
+          "proposed": 998
+        },
+        {
+          "hits": 15,
+          "proposed": 998
+        },
+        {
+          "hits": 2,
+          "proposed": 998
+        },
+        {
+          "hits": 0,
+          "proposed": 998
+        },
+        {
+          "hits": 2,
+          "proposed": 998
+        },
+        {
+          "hits": 0,
+          "proposed": 998
+        },
+        {
+          "hits": 0,
+          "proposed": 998
+        },
+        {
+          "hits": 0,
+          "proposed": 998
+        },
+        {
+          "hits": 2,
+          "proposed": 998
+        },
+        {
+          "hits": 11,
+          "proposed": 998
+        },
+        {
+          "hits": 1,
+          "proposed": 998
+        },
+        {
+          "hits": 0,
+          "proposed": 998
+        },
+        {
+          "hits": 3,
+          "proposed": 998
+        },
+        {
+          "hits": 11,
+          "proposed": 998
+        },
+        {
+          "hits": 364,
+          "proposed": 998
+        },
+        {
+          "hits": 0,
+          "proposed": 998
+        },
+        {
+          "hits": 0,
+          "proposed": 998
+        },
+        {
+          "hits": 0,
+          "proposed": 998
+        },
+        {
+          "hits": 0,
+          "proposed": 998
+        },
+        {
+          "hits": 1,
+          "proposed": 998
+        },
+        {
+          "hits": 0,
+          "proposed": 998
+        },
+        {
+          "hits": 4,
+          "proposed": 998
+        },
+        {
+          "hits": 5,
+          "proposed": 998
+        },
+        {
+          "hits": 44,
+          "proposed": 998
+        },
+        {
+          "hits": 0,
+          "proposed": 998
+        },
+        {
+          "hits": 14,
+          "proposed": 998
+        },
+        {
+          "hits": 0,
+          "proposed": 998
+        },
+        {
+          "hits": 1,
+          "proposed": 998
+        },
+        {
+          "hits": 0,
+          "proposed": 998
+        },
+        {
+          "hits": 0,
+          "proposed": 998
+        },
+        {
+          "hits": 2,
+          "proposed": 998
+        },
+        {
+          "hits": 0,
+          "proposed": 998
+        },
+        {
+          "hits": 0,
+          "proposed": 998
+        },
+        {
+          "hits": 3,
+          "proposed": 998
+        },
+        {
+          "hits": 5,
+          "proposed": 998
+        },
+        {
+          "hits": 2,
+          "proposed": 998
+        },
+        {
+          "hits": 4,
+          "proposed": 998
+        },
+        {
+          "hits": 3,
+          "proposed": 998
+        },
+        {
+          "hits": 2,
+          "proposed": 998
+        },
+        {
+          "hits": 0,
+          "proposed": 998
+        },
+        {
+          "hits": 7,
+          "proposed": 998
+        }
+      ]
+    },
+    "passes_control_size_and_power": true
+  },
+  "generated_rank_banks": {
+    "atlas_primary_grouped.npz": {
+      "bytes": 154673,
+      "sha256": "6186a1afb5252a4f8d564dd44c5ca96875c6997bf33cea57cb01004e68bff066"
+    },
+    "atlas_primary_bridge.npz": {
+      "bytes": 174240,
+      "sha256": "0a6f7d1a661daef79ea2fe5976d2097ed2bb0d71c7fc6c28fa0a9d1fa8b94515"
+    },
+    "atlas_independent_grouped.npz": {
+      "bytes": 154433,
+      "sha256": "9f1b15b75b4a2d95461db535e6f2c70cae12b49d9a1caa16bbfe9640eed9247e"
+    },
+    "atlas_independent_bridge.npz": {
+      "bytes": 174240,
+      "sha256": "a8b4940eb38849ab0fd6a5d2d4930cc9058db87405a494d5711d1a4a59c8ec4a"
+    },
+    "atlas_primary_control.npz": {
+      "bytes": 4139,
+      "sha256": "b42dd6188e05dafc95da7ee327ab635c155f59d44b9106e5e9015766ed69c3ae"
+    },
+    "atlas_primary_shift_05.npz": {
+      "bytes": 4179,
+      "sha256": "905e81dd205292807d131286df260876df101ac089bc211cdbf25d95de1d7c2c"
+    },
+    "atlas_primary_shift_15.npz": {
+      "bytes": 4320,
+      "sha256": "202989f30b48bc8e809356223797956eea2f7bb47f66e0d51c87d6cbb22394ed"
+    }
+  }
+}

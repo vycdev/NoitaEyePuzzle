@@ -1,0 +1,167 @@
+{
+  "seeds": {
+    "primary": 4272026120514,
+    "independent": 4272026120515
+  },
+  "fixed_cells": [
+    40,
+    42,
+    46,
+    44,
+    49,
+    57,
+    54,
+    47,
+    47
+  ],
+  "free_cells": [
+    58,
+    60,
+    71,
+    57,
+    87,
+    66,
+    64,
+    72,
+    66
+  ],
+  "runs": [
+    12,
+    15,
+    16,
+    17,
+    21,
+    23,
+    21,
+    17,
+    14
+  ],
+  "exact_unconditional_mean_rank": "15481632606884106229303534123593665639719284709647661575678857150357261429194055164183593318722857/1076590703401712079395598840533818739384611656137699384103088905585661757314171220966400000000",
+  "panel_score_bin": [
+    700,
+    720
+  ],
+  "methods": {
+    "primary": {
+      "unconditional": {
+        "draws": 100000,
+        "eye_hits": 5533,
+        "eye_inclusive_p": 0.05533944660553394,
+        "eye_hit_wilson_95": [
+          0.05393000986894029,
+          0.05676415244860431
+        ],
+        "eye_score": 155.44693281402147,
+        "null_mean_score": 135.19741554040888
+      },
+      "full_coverage": {
+        "draws": 99859,
+        "eye_hits": 5510,
+        "eye_inclusive_p": 0.055187262167033846,
+        "eye_hit_wilson_95": [
+          0.053778677655383904,
+          0.056611146004565426
+        ],
+        "eye_score": 155.44693281402147,
+        "null_mean_score": 135.18421991561195
+      },
+      "exact_mean_z": 0.42701328493967605,
+      "opening_descriptive_same_panel_bin": {
+        "draws": 20100,
+        "eye_hits": 363,
+        "eye_inclusive_p": 0.01810855181334262,
+        "eye_hit_wilson_95": [
+          0.01630868991575116,
+          0.019994892179026617
+        ],
+        "eye_score": 155.44693281402147,
+        "null_mean_score": 123.349393732409
+      }
+    },
+    "independent": {
+      "unconditional": {
+        "draws": 100000,
+        "eye_hits": 5523,
+        "eye_inclusive_p": 0.05523944760552395,
+        "eye_hit_wilson_95": [
+          0.05383121969723042,
+          0.056662950302936714
+        ],
+        "eye_score": 155.44693281402147,
+        "null_mean_score": 135.2228004479066
+      },
+      "full_coverage": {
+        "draws": 99876,
+        "eye_hits": 5505,
+        "eye_inclusive_p": 0.055127807202859515,
+        "eye_hit_wilson_95": [
+          0.05372006210015437,
+          0.05655085241027337
+        ],
+        "eye_score": 155.44693281402147,
+        "null_mean_score": 135.21075644997472
+      },
+      "exact_mean_z": 1.0880535024376583,
+      "opening_descriptive_same_panel_bin": {
+        "draws": 20059,
+        "eye_hits": 390,
+        "eye_inclusive_p": 0.019491525423728815,
+        "eye_hit_wilson_95": [
+          0.01762185922559989,
+          0.021447455080129997
+        ],
+        "eye_score": 155.44693281402147,
+        "null_mean_score": 123.55396468441472
+      }
+    }
+  },
+  "replicated_named_occurrence_departure": false,
+  "controls": {
+    "control": {
+      "completed": 1998,
+      "hits": 116,
+      "wilson_95": [
+        0.04862691886200825,
+        0.06918533733915508
+      ]
+    },
+    "shift_05": {
+      "completed": 1998,
+      "hits": 178,
+      "wilson_95": [
+        0.07737361852042188,
+        0.10238160496899498
+      ]
+    },
+    "shift_15": {
+      "completed": 1990,
+      "hits": 1947,
+      "wilson_95": [
+        0.971021899864073,
+        0.983918620394828
+      ]
+    }
+  },
+  "generated_rank_banks": {
+    "named_primary_null.npz": {
+      "bytes": 170760,
+      "sha256": "47d357eaecf332fb993307e3f13ea63adecdc83d7b52575c5776cac9f53b0058"
+    },
+    "named_independent_null.npz": {
+      "bytes": 170697,
+      "sha256": "fd8c949993c603303fe8d94cdeb7599603ca84ffd41ec1d461ba2ad8a5c9e853"
+    },
+    "named_primary_control.npz": {
+      "bytes": 4090,
+      "sha256": "90c64de51757d3ac47d2cc2f1971a24043dd74c529fbebab905cb3384ec94f2c"
+    },
+    "named_primary_shift_05.npz": {
+      "bytes": 4092,
+      "sha256": "ed0eef1269674309078ad7d5fd57fd9289dd725ebd0ee0512e67aacee167b3bb"
+    },
+    "named_primary_shift_15.npz": {
+      "bytes": 4342,
+      "sha256": "b5cadd059f3de38edbb040e8a3093fd570e496d39228064da116ba0f440e55fe"
+    }
+  }
+}
