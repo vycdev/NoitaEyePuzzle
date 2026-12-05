@@ -1,0 +1,528 @@
+{
+  "utc": "2026-12-05T01:00:57Z",
+  "id": "W327",
+  "reproduction": "sh scripts/work/W327/reproduce.sh",
+  "scoped_results_bytes_excluding_manifest": 2254084,
+  "largest_result_bytes_excluding_manifest": 237287,
+  "bulk_omits_regeneration_mirror": true,
+  "eye_data": false,
+  "gate": "none",
+  "sources": [
+    {
+      "file": "data/reference_texts/kalevala_english_pg5186.txt",
+      "bytes": 870311,
+      "sha256": "e98322160b0161120f0d0ceda251ca7f12a38915d33db6d9517734f4489d6017"
+    },
+    {
+      "file": "data/reference_texts/kalevala_finnish_pg7000.txt",
+      "bytes": 658382,
+      "sha256": "23e57fdc123b738f49e31a68ceef2b74b77a83baa0359ffd820f682905283631"
+    }
+  ],
+  "scripts": [
+    {
+      "file": "scripts/work/W327/audit.py",
+      "bytes": 15796,
+      "sha256": "8d080bfa406dfac131f722d5bfdde85e85c3739f8fc01df5c44e70fdc34521d0"
+    },
+    {
+      "file": "scripts/work/W327/bench.py",
+      "bytes": 16682,
+      "sha256": "685437a52b13433ab80736a0a7c5c9e468d6a227f4d99f3bf5c455508f2bf900"
+    },
+    {
+      "file": "scripts/work/W327/clock_control.py",
+      "bytes": 9400,
+      "sha256": "45dab5f76cfdb630b041183a67f72d0f4bd3cab9b9e1c2d4c6fa429dfc4c3584"
+    },
+    {
+      "file": "scripts/work/W327/conditional.py",
+      "bytes": 12846,
+      "sha256": "e49b48553128faf6ac0e7f7aa332d044e4885d6fc81e4022caa4d428e997be5e"
+    },
+    {
+      "file": "scripts/work/W327/conditional_audit.py",
+      "bytes": 12804,
+      "sha256": "d0b800de6456be0ceff7ec8ceb415687c5d4caffcef43f2f3f4cd76ef529f452"
+    },
+    {
+      "file": "scripts/work/W327/constrained.py",
+      "bytes": 21018,
+      "sha256": "42d55e961756adb4b796ae521e7031cf46c423fe935a5beda238cbc204425973"
+    },
+    {
+      "file": "scripts/work/W327/cover_native.cpp",
+      "bytes": 9198,
+      "sha256": "88f4dcdd7601f20dce80549c9bd207861180ee1e2d23381877d4b350ef596e21"
+    },
+    {
+      "file": "scripts/work/W327/flat.py",
+      "bytes": 11162,
+      "sha256": "1c35eed8b5347547a1c8dcd049715db3ebb11a7e0755c6fccee896b90af7a684"
+    },
+    {
+      "file": "scripts/work/W327/flat_audit.py",
+      "bytes": 11277,
+      "sha256": "0040352ca8781be3afd0a09cc2ba2c013ccb141e01c12677ddd35389b723a875"
+    },
+    {
+      "file": "scripts/work/W327/incidence.py",
+      "bytes": 13435,
+      "sha256": "6f3100827b4d5fdbc5909adfafcf35931dc32f9c31740c0596c225695e9637ef"
+    },
+    {
+      "file": "scripts/work/W327/incidence_audit.py",
+      "bytes": 9668,
+      "sha256": "4cde5eb1d5fd48c0af1ae7b0667a81c2ed9064a7553f1dbe26030e9c6bb2e381"
+    },
+    {
+      "file": "scripts/work/W327/incidence_prices.py",
+      "bytes": 6784,
+      "sha256": "21b39ee2ae2ef949357a3753001019726038ac5fef05bbed8ba7f9227a6ea383"
+    },
+    {
+      "file": "scripts/work/W327/native_legal.py",
+      "bytes": 9554,
+      "sha256": "89b7849ae9fa9dc4fe3675e2d90ebf4d0c330a389c1477330eedc8e2631f1de0"
+    },
+    {
+      "file": "scripts/work/W327/optimize.py",
+      "bytes": 14511,
+      "sha256": "9ef49f6a6ea8b0071704f2d7007a3a073ea233cd37e9566cbab0c86809fa86e8"
+    },
+    {
+      "file": "scripts/work/W327/orientation.py",
+      "bytes": 12515,
+      "sha256": "9e2c6a5d3b51fcadffc2127dfe06546f88b29fea002f0b90053f984f13bd4fae"
+    },
+    {
+      "file": "scripts/work/W327/orientation_slips.py",
+      "bytes": 10112,
+      "sha256": "959404956e04da35209b33d6008584ed49f86b61533e89794db7d721a811886c"
+    },
+    {
+      "file": "scripts/work/W327/partition.cpp",
+      "bytes": 6956,
+      "sha256": "82b2c610b625d2ca9456cb8331854942c5e290f1d6e9eff42d1040ee315b6982"
+    },
+    {
+      "file": "scripts/work/W327/population.py",
+      "bytes": 10967,
+      "sha256": "bca6368c5c705cc6e7b13901d3fe38ef5187af97e2d8870f36a5ed48a51a4a63"
+    },
+    {
+      "file": "scripts/work/W327/price_check.cpp",
+      "bytes": 2347,
+      "sha256": "ea25a11afbd9e58e27a0e88b8ae86bcd5a35dfbdcc2b7f98571b1eba74ed9416"
+    },
+    {
+      "file": "scripts/work/W327/profiles.py",
+      "bytes": 13583,
+      "sha256": "1a5dde56c873578a4dfb1326c4a5ba2d3e6b264c89d0c443e6bbfdc44de86c4a"
+    },
+    {
+      "file": "scripts/work/W327/reproduce.sh",
+      "bytes": 1922,
+      "sha256": "0c6206281c47b74619c361ac259065cfef0d9cacb5a7193a03c437055f60302a"
+    },
+    {
+      "file": "scripts/work/W327/transfer.py",
+      "bytes": 7092,
+      "sha256": "6ed56b13c6f0d4bdd8179fddb1c6268fdbc4700aec2124e306d29904adc1626a"
+    }
+  ],
+  "results": [
+    {
+      "file": "results/work/W327/calibration.json",
+      "bytes": 9086,
+      "sha256": "dbdedfad288e9d45d84e18a5f23bc0edc49899418d4d1d8558d2406406cd37af"
+    },
+    {
+      "file": "results/work/W327/clock_control.json",
+      "bytes": 39623,
+      "sha256": "d50071176f3e3b25b5bf0cded21f74f3642b220e6d229833e8a2c427383fc9a4"
+    },
+    {
+      "file": "results/work/W327/closeout_verify.json",
+      "bytes": 1136,
+      "sha256": "f1868a0e95a7864662432c4783dbc47c6624f7247fbef3a28ef9f88314b50ab7"
+    },
+    {
+      "file": "results/work/W327/conditional_calibration.json",
+      "bytes": 19960,
+      "sha256": "b30c76ee380e203d10221bd8edf0f65dc28fdd1ef72f6af6d70f05513a441cd6"
+    },
+    {
+      "file": "results/work/W327/conditional_draw.json",
+      "bytes": 282,
+      "sha256": "c3ba1ca2df6167f291c7200cee3bc90421ad5bab00334f132fc97e2d195a7193"
+    },
+    {
+      "file": "results/work/W327/conditional_graded.json",
+      "bytes": 89776,
+      "sha256": "2287da86745536c2d1010568251876b7a48660212dedd0cfb7550278cc3dd0f5"
+    },
+    {
+      "file": "results/work/W327/conditional_replay.json",
+      "bytes": 258,
+      "sha256": "c6a7fea6ff8d9ba427139aae3a6f9bec97b08561d6f064f59280bd7b87ad41dc"
+    },
+    {
+      "file": "results/work/W327/conditional_selection.json",
+      "bytes": 117441,
+      "sha256": "9c0a727a6840b863244581901e75d87748cd8bd7ff78e4fe1f984c46ae8059a0"
+    },
+    {
+      "file": "results/work/W327/constrained_audit.json",
+      "bytes": 155,
+      "sha256": "2a94a83405e2b9f57216cc276bcc5a0144efcc423b6625ee1f4e69dfd24fa828"
+    },
+    {
+      "file": "results/work/W327/constrained_fit.json",
+      "bytes": 73655,
+      "sha256": "5c5d056234732acaab78e6db9ff7777ea9071df9009a4b7a15eb9e0c2f83bd04"
+    },
+    {
+      "file": "results/work/W327/constrained_grade.json",
+      "bytes": 28917,
+      "sha256": "f97023d7e90e65000b7b733df04623dc445026e2c94cd61ec7783f944ae77cd6"
+    },
+    {
+      "file": "results/work/W327/constrained_qualify.json",
+      "bytes": 73,
+      "sha256": "787b9bb21799017dd3fc85073d99e3aade15639ba07e2a99d4c5dd6684f884f1"
+    },
+    {
+      "file": "results/work/W327/draw.json",
+      "bytes": 295,
+      "sha256": "f04ba29b418ddf2f3b948e563b68cfb1e2f580fd914fc2698533be6dd9549974"
+    },
+    {
+      "file": "results/work/W327/finnish_calibration.json",
+      "bytes": 20027,
+      "sha256": "f49ded176aad44646a28d2dd86bb08d7f2467972870c7207c7cc107de53c05b4"
+    },
+    {
+      "file": "results/work/W327/finnish_draw.json",
+      "bytes": 282,
+      "sha256": "a061ab0dada10a8b0442c657129cd04efe982af7f30d9f38439a69bce6569b27"
+    },
+    {
+      "file": "results/work/W327/finnish_graded.json",
+      "bytes": 89817,
+      "sha256": "56132106497f702e739ffef1809ab59f3907e4037c88a13163b81c216000d142"
+    },
+    {
+      "file": "results/work/W327/finnish_replay.json",
+      "bytes": 252,
+      "sha256": "dc7958c647a5d2d24795f11b354e37ba495425de91e49c67aa4b3a200c77ffdb"
+    },
+    {
+      "file": "results/work/W327/finnish_selection.json",
+      "bytes": 117498,
+      "sha256": "ead4b300ec4fdc5604cc7c34034f442d58ae7e53ed84db4945270358ad008dcf"
+    },
+    {
+      "file": "results/work/W327/finnish_with_english_graded.json",
+      "bytes": 89909,
+      "sha256": "5152531ebf4164634b89253945d3018be4a7d08b543aea96481aeb3b5b849aec"
+    },
+    {
+      "file": "results/work/W327/finnish_with_english_replay.json",
+      "bytes": 129,
+      "sha256": "f3fd8b6258fbf65f899cf1e2375bfca400dc79ba5571dbb6b424d8c2ad9201d4"
+    },
+    {
+      "file": "results/work/W327/finnish_with_english_selection.json",
+      "bytes": 117536,
+      "sha256": "69c682de629b5ffba4e36b950a956cfa4949252885436894a5336b9960154e63"
+    },
+    {
+      "file": "results/work/W327/flat_calibration.json",
+      "bytes": 5233,
+      "sha256": "86399edf6a9a039c4dcb0f19896463afed1810fe0f43b82f983d1f5aa394b7e9"
+    },
+    {
+      "file": "results/work/W327/flat_draw.json",
+      "bytes": 1327,
+      "sha256": "13d506bbf458e92655bc5ac7bb49d6158c1a83cc775cab17d3333e3a88ecf48d"
+    },
+    {
+      "file": "results/work/W327/flat_graded.json",
+      "bytes": 102010,
+      "sha256": "03b12e68b5148f26dd3fbca2e72787bdee5540b5dce232cf1867a06677546e6e"
+    },
+    {
+      "file": "results/work/W327/flat_replay.json",
+      "bytes": 193,
+      "sha256": "05422d821197c1690820376b5d4032080f3084eb3ff0100ab473167370ab97ae"
+    },
+    {
+      "file": "results/work/W327/flat_selection.json",
+      "bytes": 98469,
+      "sha256": "7780e35c4bb387d45a9498f84c5c1f677264d07685d1e9ff9ad8027a04307c33"
+    },
+    {
+      "file": "results/work/W327/incidence_audit.json",
+      "bytes": 580,
+      "sha256": "7d230b29fe6b19ade2c9c526c961ed9c45d93d320e962e6eabf967766502a4df"
+    },
+    {
+      "file": "results/work/W327/incidence_english_draw.json",
+      "bytes": 7048,
+      "sha256": "3f2f92e34211170fef6d3a6f8192794ee714663f276d9dd8103bd46a51e29847"
+    },
+    {
+      "file": "results/work/W327/incidence_english_grade.json",
+      "bytes": 76278,
+      "sha256": "eb3a90f00d8a7d5263b333b0340c754e1a8efe7563de3268a2e9139629fdc684"
+    },
+    {
+      "file": "results/work/W327/incidence_english_select.json",
+      "bytes": 155016,
+      "sha256": "dd9f508a0cb54a232bc6cce15166f1c4783e9dc812ac1467dc54b05d816084f7"
+    },
+    {
+      "file": "results/work/W327/incidence_flat_draw.json",
+      "bytes": 7232,
+      "sha256": "020f685e11d24b87166e5633332655eaee9a93b2fda5de05c7b6f099dc8109c7"
+    },
+    {
+      "file": "results/work/W327/incidence_flat_grade.json",
+      "bytes": 76138,
+      "sha256": "4cab12a55159000fdaff625e8c11633e0deb693d0ce0f0ee4f6ddff2693f6e87"
+    },
+    {
+      "file": "results/work/W327/incidence_flat_select.json",
+      "bytes": 155108,
+      "sha256": "52d578da641302901fa170262fb5e5f8f4eb501499a960f13ee7d04a75652abb"
+    },
+    {
+      "file": "results/work/W327/incidence_population.json",
+      "bytes": 1433,
+      "sha256": "2c9712d15bf7c96828f3b68fea181c695912aba206e55a321ff23c21da219e4c"
+    },
+    {
+      "file": "results/work/W327/incidence_prices.json",
+      "bytes": 16863,
+      "sha256": "dccfbd515b82dc148616b059dd674c4dc20d193930cacd996b16ee539fef578c"
+    },
+    {
+      "file": "results/work/W327/main.json",
+      "bytes": 61816,
+      "sha256": "1374b5b56a3160b0fd10208114d12ca36013c039404d7e440aff80721a21610f"
+    },
+    {
+      "file": "results/work/W327/native_legal_combine.json",
+      "bytes": 509,
+      "sha256": "889872415ef2d2e9f61ade7119c737a9719710c34a1a5a9dced7de51432260ef"
+    },
+    {
+      "file": "results/work/W327/native_legal_fit.json",
+      "bytes": 29967,
+      "sha256": "b072809747bf69b0490c26549eedb9ac624b02917046933b6462d291a727e0fb"
+    },
+    {
+      "file": "results/work/W327/native_legal_qualify.json",
+      "bytes": 118,
+      "sha256": "f30173d88fbbab7a84403daade0a1db0a2ab059016565f070fbd897ccfb3fea6"
+    },
+    {
+      "file": "results/work/W327/optimization.json",
+      "bytes": 143358,
+      "sha256": "fb90a2ddba543fca501af4c9a778eaac97c983f971cd502e1528ac16222239e4"
+    },
+    {
+      "file": "results/work/W327/optimization_verify.json",
+      "bytes": 187,
+      "sha256": "9fa87f702b64a613e137a411c687a877cb5419b3684c87006f4bea11a2bb2233"
+    },
+    {
+      "file": "results/work/W327/orientation_audit.json",
+      "bytes": 122,
+      "sha256": "bffda3fd5275b219140c571bb33702fc577fc372f8a0760a8d52f20c9fccf5bf"
+    },
+    {
+      "file": "results/work/W327/orientation_draw.json",
+      "bytes": 202,
+      "sha256": "1f19d15f540f95c397dfec3c4ed595d57b9d7b058840bd8841e4b1d9e0515da3"
+    },
+    {
+      "file": "results/work/W327/orientation_fit.json",
+      "bytes": 55730,
+      "sha256": "f524c4dcf72bd6d70ecc498d8643db9cda0549c3cfdc09e9662c3546e425e28c"
+    },
+    {
+      "file": "results/work/W327/orientation_grade.json",
+      "bytes": 20453,
+      "sha256": "95e35d1049ef3fd9b20bfcc964df2afdfddb3c934d6e45d4eae6b31f1158d1dc"
+    },
+    {
+      "file": "results/work/W327/orientation_slips_audit.json",
+      "bytes": 146,
+      "sha256": "83229150c7e187c866b9f5c18b8a90fa42fe3fbf6feb354d9fdc0fc8cfe65b1c"
+    },
+    {
+      "file": "results/work/W327/orientation_slips_draw.json",
+      "bytes": 202,
+      "sha256": "fc6563edd4498788dd987d8449d37bbffedbc178b95626f3d0635a782bf399e3"
+    },
+    {
+      "file": "results/work/W327/orientation_slips_fit.json",
+      "bytes": 237287,
+      "sha256": "bbbf96a178c6e4141db3eec437bdd43150d7ebe7e2b926e2195aeec996df4b44"
+    },
+    {
+      "file": "results/work/W327/orientation_slips_grade.json",
+      "bytes": 30447,
+      "sha256": "3877a1e5659dc8dc88193922463ce7e69be2b2afa05db3c63b1f2426c1c9f2cb"
+    },
+    {
+      "file": "results/work/W327/population.json",
+      "bytes": 7903,
+      "sha256": "e50c5c50a33efae5c953328a141bbcc4c397182778f77eead8060a1a4a2e4c64"
+    },
+    {
+      "file": "results/work/W327/profiles_audit.json",
+      "bytes": 271,
+      "sha256": "a946feabaf64427aeb04ff979501bee02063d1f88423b8692c4ded9780dc6fde"
+    },
+    {
+      "file": "results/work/W327/profiles_fit.json",
+      "bytes": 58175,
+      "sha256": "5c4cf5e047634009e6e7c9481b0cdde93ba89a43cde54b7f5c4c66a1d61abe90"
+    },
+    {
+      "file": "results/work/W327/profiles_grade.json",
+      "bytes": 27824,
+      "sha256": "da8b78f9767ed879970adedd02af956a1860edb02b13c16f13685fff38a1d1ba"
+    },
+    {
+      "file": "results/work/W327/profiles_qualify.json",
+      "bytes": 73,
+      "sha256": "eaeb57aef56f23fac43f00b6f995dbbe243d6dafe0aec3786da4432ffb6466ac"
+    },
+    {
+      "file": "results/work/W327/qualify.json",
+      "bytes": 183,
+      "sha256": "242382a48ec6f738bff703e90ca88aaca1f5ae18bb9a2f47ebff1554552389ff"
+    },
+    {
+      "file": "results/work/W327/replay.json",
+      "bytes": 276,
+      "sha256": "d9f0b19e4cd8cf0e17ba611dfe70f9bde7070499e7b25d1dbbe42d5551f7a514"
+    },
+    {
+      "file": "results/work/W327/selection.json",
+      "bytes": 59800,
+      "sha256": "0338eb2e22690b4d506cc73579f386b82629bbad8c1913384413202f61625bd6"
+    }
+  ],
+  "bulk_files": [
+    {
+      "file": "generated/work_W327/conditional_held.json",
+      "bytes": 414181,
+      "sha256": "7ee9e24d5903ea0c01c78e4cec2f321f80153bcbb832698b6e0627fe25bf67c8"
+    },
+    {
+      "file": "generated/work_W327/conditional_train.json",
+      "bytes": 156090,
+      "sha256": "b7e234e67342be39c6172707507d0f478df90a5309e17dca98b1bc7df6c1c7e8"
+    },
+    {
+      "file": "generated/work_W327/constrained_fit_partial.json",
+      "bytes": 898,
+      "sha256": "6c019688fe26ade4f3d17fc67843a4cbf3655d466152ab7fb7cc4f2904938f9f"
+    },
+    {
+      "file": "generated/work_W327/cover_native",
+      "bytes": 42240,
+      "sha256": "13e0b11bc07738c8bde435b2a00a6928cc0d2d50a8f821d06756acec8546e2af"
+    },
+    {
+      "file": "generated/work_W327/finnish_held.json",
+      "bytes": 414217,
+      "sha256": "b125e9f42d84f612cfe083d30138bccf459ec03670400252de115f64a65a292e"
+    },
+    {
+      "file": "generated/work_W327/finnish_train.json",
+      "bytes": 156032,
+      "sha256": "6dd0e3573c6dcdc5483f71b3e0ebfefd611688886781d44f3b92a182563e7c10"
+    },
+    {
+      "file": "generated/work_W327/flat_held.json",
+      "bytes": 508550,
+      "sha256": "ae7424a302bc2b5bdaac7f14af05103f63c7c9175357e2e5b3d5481dad063265"
+    },
+    {
+      "file": "generated/work_W327/flat_train.json",
+      "bytes": 194462,
+      "sha256": "9d88e4dcc6a769d25db7977dad524198e72f0e6cf9a43936981a4643a270e086"
+    },
+    {
+      "file": "generated/work_W327/held_and_truth.json",
+      "bytes": 304590,
+      "sha256": "0777a02d0d1b43fd37c74cc03f1d908d3970e694e57b6e73fddbd2aba49b34ab"
+    },
+    {
+      "file": "generated/work_W327/incidence_english_hold.json",
+      "bytes": 411689,
+      "sha256": "ffc32f3ffbdc77234df75b4a90595209ae2e10557a854b76b2225b4d6097fd01"
+    },
+    {
+      "file": "generated/work_W327/incidence_english_train.json",
+      "bytes": 155524,
+      "sha256": "b671c7e9e56db4cb788cf87859a422638ba40b6f419a196da50b5797d2c656da"
+    },
+    {
+      "file": "generated/work_W327/incidence_flat_hold.json",
+      "bytes": 475391,
+      "sha256": "49ecb67498e37165395dd0ac7d5ac18fa40ef92fbe6a66c2ec8b87c6ad128d3d"
+    },
+    {
+      "file": "generated/work_W327/incidence_flat_train.json",
+      "bytes": 155683,
+      "sha256": "fffd78f4c84dafd5e7ce630648b97d8d97517bad3b5d9a31b7934ab6cefb1022"
+    },
+    {
+      "file": "generated/work_W327/native_legal_combined.json",
+      "bytes": 75535,
+      "sha256": "2cbdfdbebc0bc33aa046613f5d90f35becee2a4f3bb17db53240ea92de9d0cda"
+    },
+    {
+      "file": "generated/work_W327/orientation_held.json",
+      "bytes": 185797,
+      "sha256": "671187a923847fb7dee6156ff734c734b2da1d6682586ad36a21a75e64e1a54d"
+    },
+    {
+      "file": "generated/work_W327/orientation_slips_held.json",
+      "bytes": 248276,
+      "sha256": "fbc14bd9f5f30756d6c6f5a6ffe034b5dedf53c7ded7fa70a6485307a9e9ab75"
+    },
+    {
+      "file": "generated/work_W327/orientation_slips_train.json",
+      "bytes": 162693,
+      "sha256": "74e8c47e01aa74bd4ff43e97ed76d749907774c45957f02811aeb9d58d67cfc3"
+    },
+    {
+      "file": "generated/work_W327/orientation_train.json",
+      "bytes": 124132,
+      "sha256": "e80308467523e3eaf262dc935cfd11f32d24f207736c1765993c7197c3ab9114"
+    },
+    {
+      "file": "generated/work_W327/partition",
+      "bytes": 59592,
+      "sha256": "645940bb588f8b3ad5936f20576541986a57cc711fbb865713bc9026c82e8ef2"
+    },
+    {
+      "file": "generated/work_W327/price_check",
+      "bytes": 36600,
+      "sha256": "20da20900585634577f20b44c90ad73879c96ac99e968699954ec95cc2e3f4c3"
+    },
+    {
+      "file": "generated/work_W327/train.json",
+      "bytes": 116629,
+      "sha256": "29a5252e283ac722d0fee5a9b5a269844e5330e961f2f6ca77efab23aa7ea49e"
+    }
+  ]
+}
