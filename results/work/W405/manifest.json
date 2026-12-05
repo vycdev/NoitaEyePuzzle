@@ -1,0 +1,211 @@
+{
+  "created_utc": "2026-12-05T09:31:56Z",
+  "python": "3.9.6 standard library",
+  "compiler": "Apple clang 21.0.0, C++17, arm64",
+  "local_reuse": [
+    "scripts/work/W369/model.hpp",
+    "scripts/work/W369/source_replay.py"
+  ],
+  "random_masters": {
+    "primary": [
+      405120501,
+      405120502
+    ],
+    "diagnostic": [
+      405120511
+    ],
+    "exposure": [
+      405120521
+    ],
+    "coupling": [
+      405120531
+    ],
+    "indicators": [
+      405120541,
+      405120542
+    ],
+    "power": [
+      405120551
+    ],
+    "static_order": [
+      405120561,
+      405120562
+    ]
+  },
+  "regenerate_sequentially": [
+    "mkdir -p generated/work_W405 results/work/W405",
+    "export TMPDIR=\"$PWD/generated/work_W405\"",
+    "python3 -B scripts/work/W405/geometry.py head",
+    "c++ -std=c++17 -O3 -Wall -Wextra -Wpedantic scripts/work/W405/screen.cpp -o generated/work_W405/screen",
+    "generated/work_W405/screen primary generated/work_W405",
+    "python3 -B scripts/work/W405/replay.py primary",
+    "c++ -std=c++17 -O3 -Wall -Wextra -Wpedantic scripts/work/W405/diagnostic.cpp -o generated/work_W405/diagnostic",
+    "generated/work_W405/diagnostic generated/work_W405",
+    "python3 -B scripts/work/W405/diagnostic_report.py",
+    "c++ -std=c++17 -O3 -Wall -Wextra -Wpedantic scripts/work/W405/exposure.cpp -o generated/work_W405/exposure",
+    "generated/work_W405/exposure 0 generated/work_W405",
+    "generated/work_W405/exposure 1 generated/work_W405",
+    "generated/work_W405/exposure 2 generated/work_W405",
+    "generated/work_W405/exposure 3 generated/work_W405",
+    "python3 -B scripts/work/W405/exposure_report.py",
+    "c++ -std=c++17 -O3 -Wall -Wextra -Wpedantic scripts/work/W405/coupling.cpp -o generated/work_W405/coupling",
+    "generated/work_W405/coupling generated/work_W405",
+    "python3 -B scripts/work/W405/coupling_report.py",
+    "c++ -std=c++17 -O3 -Wall -Wextra -Wpedantic scripts/work/W405/indicators.cpp -o generated/work_W405/indicators",
+    "generated/work_W405/indicators generated/work_W405",
+    "python3 -B scripts/work/W405/indicators_report.py",
+    "c++ -std=c++17 -O3 -Wall -Wextra -Wpedantic scripts/work/W405/power.cpp -o generated/work_W405/power",
+    "generated/work_W405/power generated/work_W405",
+    "python3 -B scripts/work/W405/power_report.py",
+    "c++ -std=c++17 -O3 -Wall -Wextra -Wpedantic scripts/work/W405/static_order.cpp -o generated/work_W405/static_order",
+    "generated/work_W405/static_order generated/work_W405",
+    "python3 -B scripts/work/W405/static_order_report.py"
+  ],
+  "bulk_artifacts": [
+    {
+      "file": "generated/work_W405/head.bin",
+      "bytes": 225,
+      "sha256": "6735d67d855f0b701399c0e6d0c2d7c8f9b718a5cc8c18f7e6f682093e58fb2b"
+    },
+    {
+      "file": "generated/work_W405/layout.json",
+      "bytes": 23528,
+      "sha256": "2af4f0010d163ec823c56d6d4ead67b8f849fdaeb630b1fbe2848a311dcf8d96"
+    },
+    {
+      "file": "generated/work_W405/primary.tsv",
+      "bytes": 1156659,
+      "sha256": "9efce2be7ddc80ce0ef5e42b83f95e53c3cd1e506c75e94b0b72eee6c19ee839"
+    },
+    {
+      "file": "generated/work_W405/primary_packets.bin",
+      "bytes": 1458688,
+      "sha256": "78267103b0fa2a50ff962babdabaec1de8266ea2e7af94c9700a554ce5257ead"
+    },
+    {
+      "file": "generated/work_W405/primary_permutations.bin",
+      "bytes": 10624,
+      "sha256": "7e778ef11e3d158fd016a0b63fa1a36eb750a4b7a602385c2ba792b9abde02c5"
+    },
+    {
+      "file": "generated/work_W405/diagnostic.tsv",
+      "bytes": 32130371,
+      "sha256": "49140920b6dde15c50b870d294fe92a784fedc3305a8f92432bb09201e4a0dcb"
+    },
+    {
+      "file": "generated/work_W405/diagnostic_packets.bin",
+      "bytes": 127303680,
+      "sha256": "84459cc60d6f95316adbe995bfa40ecdbf01c30f3d54728abb1d5a3b1f20c98c"
+    },
+    {
+      "file": "generated/work_W405/diagnostic_coverage.tsv",
+      "bytes": 306,
+      "sha256": "3df0b3114f813510ba7e3b2fd00a2689d3c351ebf2d71273e54bfb98a05548fd"
+    },
+    {
+      "file": "generated/work_W405/coupling.tsv",
+      "bytes": 57256100,
+      "sha256": "fe06e334d789f2b9dbb9c583da670603fa5a023bd59225b98796d2e877281dab"
+    },
+    {
+      "file": "generated/work_W405/coupling_coverage.tsv",
+      "bytes": 485,
+      "sha256": "b1f6d3bbf8b657dd7752468483ed0f66e09d56539af39e937787f0405d16ed3c"
+    },
+    {
+      "file": "generated/work_W405/coupling_examples.bin",
+      "bytes": 273504,
+      "sha256": "2bf7bc9e6254df79aeb076daad4015e138bd060a9b9d1e8511172220b1619300"
+    },
+    {
+      "file": "generated/work_W405/indicators.tsv",
+      "bytes": 18080995,
+      "sha256": "cfcd0d814a10c19e1ccb381dfa637e9c93dfda59360f73db58b77afa78710386"
+    },
+    {
+      "file": "generated/work_W405/indicators_examples.bin",
+      "bytes": 512994,
+      "sha256": "4f2a0af94bd4af8cfec24fd0844e741c75292b4d6eda68e9d86a8c9122cda4ce"
+    },
+    {
+      "file": "generated/work_W405/power.tsv",
+      "bytes": 41947517,
+      "sha256": "681d478ebbe4286ea693894d4a4ea7a5b70c9e2a585c2582af223b28c31090c6"
+    },
+    {
+      "file": "generated/work_W405/power_examples.bin",
+      "bytes": 2212896,
+      "sha256": "52aa560a9f49570e11face48efe91c1fd81bbebb54ad2e486fc2bb6a7fb64e2f"
+    },
+    {
+      "file": "generated/work_W405/static_order.tsv",
+      "bytes": 13543539,
+      "sha256": "8e241101bd2acac7d60104e24aee8446b34f0b8a9a7339c6b31bf8236a4af1e2"
+    },
+    {
+      "file": "generated/work_W405/static_examples.bin",
+      "bytes": 5420352,
+      "sha256": "90ee297f7868b4766e09979e954ad0c023d1fddc5f0e0b908f498b976541c33b"
+    },
+    {
+      "file": "generated/work_W405/exposure0.tsv",
+      "bytes": 8015427,
+      "sha256": "0039792e4a2762c4a08f1d9d0ec5f9e1972f0dbc2722cbef13df2166ee908512"
+    },
+    {
+      "file": "generated/work_W405/exposure0_coverage.tsv",
+      "bytes": 270,
+      "sha256": "2db0a4db03030731fad01b1ca8e916e5221c854b28d0564b630b3d09f38a4c25"
+    },
+    {
+      "file": "generated/work_W405/exposure0_examples.bin",
+      "bytes": 310296,
+      "sha256": "97df5095404d9abc849b50013bd1142713063e81508620a7ff69b3c56ecbad1a"
+    },
+    {
+      "file": "generated/work_W405/exposure1.tsv",
+      "bytes": 8291329,
+      "sha256": "16ddd29c3906a806e0c44926ca490d9e3132851426e7fb092996aea4cb0aa915"
+    },
+    {
+      "file": "generated/work_W405/exposure1_coverage.tsv",
+      "bytes": 271,
+      "sha256": "aa59732b94e4ca860c5eecddaff3cd75a8c5ad1e54aa4a4f52aadac5175276af"
+    },
+    {
+      "file": "generated/work_W405/exposure1_examples.bin",
+      "bytes": 348096,
+      "sha256": "ce80de86b3d740d3afdcbd38fe9fdaca01891c49967b20212e1067696fdfaaaa"
+    },
+    {
+      "file": "generated/work_W405/exposure2.tsv",
+      "bytes": 8015204,
+      "sha256": "48367ea27a69cf0ce58e10710daa14f26aec3296cbc94cc41cadae3000fd8e19"
+    },
+    {
+      "file": "generated/work_W405/exposure2_coverage.tsv",
+      "bytes": 265,
+      "sha256": "49cc74236935a6de60a6bcde06757b4a7c8d1844c0ad7758727a88d309544419"
+    },
+    {
+      "file": "generated/work_W405/exposure2_examples.bin",
+      "bytes": 582792,
+      "sha256": "91548abad69192106b8ea9b6cb717eab2d4dbc153ae03979eaa32ee34b2abc1e"
+    },
+    {
+      "file": "generated/work_W405/exposure3.tsv",
+      "bytes": 8844635,
+      "sha256": "40aceb6a51fa7cd67d5ccf57a690def40fc06f5b3702529c1f9caa6eee75b63a"
+    },
+    {
+      "file": "generated/work_W405/exposure3_coverage.tsv",
+      "bytes": 262,
+      "sha256": "c897764a2ac27e2446e7daaaef938243438f8788cc8551e96f04befe11c21bd7"
+    },
+    {
+      "file": "generated/work_W405/exposure3_examples.bin",
+      "bytes": 696192,
+      "sha256": "382f114263b593fdc60a77ad86af5dfc40e7f8c833bab96e4afcb85f0bc64110"
+    }
+  ]
+}

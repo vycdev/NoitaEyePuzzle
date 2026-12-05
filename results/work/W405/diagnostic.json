@@ -1,0 +1,808 @@
+{
+  "cutoffs": {
+    "primary": {
+      "0": 5.404220759810414
+    },
+    "guarded_max": {
+      "0": 2.9612382444697687
+    },
+    "averaged_chart": {
+      "0": 2.9612382444697687
+    },
+    "supplied_chart": {
+      "0": 2.7584124323120705,
+      "1": 2.6113340910983425,
+      "2": 2.9612382444697687
+    },
+    "supplied_independent_only": {
+      "0": 3.0725938826417405,
+      "1": 2.970910886773254,
+      "2": 3.28027525931293
+    }
+  },
+  "stratum_cutoffs": {
+    "primary_first_fixed": 5.402468149438391,
+    "primary_first_independent": 5.396914945501521,
+    "primary_middle_fixed": 5.393565620851859,
+    "primary_middle_independent": 5.385455096175519,
+    "primary_last_fixed": 5.399335338778656,
+    "primary_last_independent": 5.404220759810414,
+    "guarded_max_first_fixed": 1.9979846422479568,
+    "guarded_max_first_independent": 2.7584124323120705,
+    "guarded_max_first_equal": -5.346453872697111,
+    "guarded_max_middle_fixed": 1.9076868290876519,
+    "guarded_max_middle_independent": 2.6113340910983425,
+    "guarded_max_middle_equal": -5.3737412331634005,
+    "guarded_max_last_fixed": 1.7425099244860576,
+    "guarded_max_last_independent": 2.9612382444697687,
+    "guarded_max_last_equal": -5.595661980278237,
+    "averaged_chart_first_fixed": 1.9861083655864604,
+    "averaged_chart_first_independent": 2.755072926356206,
+    "averaged_chart_first_equal": -6.445065593520212,
+    "averaged_chart_middle_fixed": 1.8995038717462194,
+    "averaged_chart_middle_independent": 2.6113340910983425,
+    "averaged_chart_middle_equal": -6.468375214958087,
+    "averaged_chart_last_fixed": 1.7425099244860576,
+    "averaged_chart_last_independent": 2.9612382444697687,
+    "averaged_chart_last_equal": -6.694272920276035,
+    "supplied_chart_first_fixed": 1.9861083655864604,
+    "supplied_chart_first_independent": 2.7584124323120705,
+    "supplied_chart_first_equal": -7.62050115894499,
+    "supplied_chart_middle_fixed": 1.9004072245670613,
+    "supplied_chart_middle_independent": 2.6113340910983425,
+    "supplied_chart_middle_equal": -7.72741682562355,
+    "supplied_chart_last_fixed": 1.7425099244860576,
+    "supplied_chart_last_independent": 2.9612382444697687,
+    "supplied_chart_last_equal": -7.853719765058486,
+    "supplied_independent_only_first_independent": 3.0725938826417405,
+    "supplied_independent_only_middle_independent": 2.970910886773254,
+    "supplied_independent_only_last_independent": 3.28027525931293
+  },
+  "fresh": {
+    "first_fixed": {
+      "n": 4096,
+      "rejections": 5,
+      "primary_winners": {
+        "last": 1996,
+        "middle": 2100
+      },
+      "primary": {
+        "calls": 42,
+        "wilson95": [
+          0.0075951384729317185,
+          0.013830436077446488
+        ],
+        "winner_among_calls": {
+          "last": 16,
+          "middle": 26
+        }
+      },
+      "guarded_max": {
+        "calls": 10,
+        "wilson95": [
+          0.0013266895763215114,
+          0.004488525246046776
+        ]
+      },
+      "averaged_chart": {
+        "calls": 10,
+        "wilson95": [
+          0.0013266895763215114,
+          0.004488525246046776
+        ]
+      },
+      "supplied_chart": {
+        "calls": 15,
+        "wilson95": [
+          0.0022205922771783037,
+          0.006033741252691535
+        ]
+      },
+      "supplied_independent_only": {
+        "calls": 253,
+        "wilson95": [
+          0.05479790466622641,
+          0.0695584793407172
+        ]
+      }
+    },
+    "first_independent": {
+      "n": 4096,
+      "rejections": 4,
+      "primary_winners": {
+        "middle": 1905,
+        "last": 2191
+      },
+      "primary": {
+        "calls": 36,
+        "wilson95": [
+          0.0063554247170378156,
+          0.012143207384338533
+        ],
+        "winner_among_calls": {
+          "last": 19,
+          "middle": 17
+        }
+      },
+      "guarded_max": {
+        "calls": 33,
+        "wilson95": [
+          0.005742596283406021,
+          0.011292564593469397
+        ]
+      },
+      "averaged_chart": {
+        "calls": 32,
+        "wilson95": [
+          0.005539509852396456,
+          0.011007827282978652
+        ]
+      },
+      "supplied_chart": {
+        "calls": 40,
+        "wilson95": [
+          0.007179999699176743,
+          0.013269927368200844
+        ]
+      },
+      "supplied_independent_only": {
+        "calls": 50,
+        "wilson95": [
+          0.009271887142588631,
+          0.016056277339792056
+        ]
+      }
+    },
+    "first_shared": {
+      "n": 4096,
+      "rejections": 11,
+      "primary_winners": {
+        "last": 2046,
+        "middle": 1894,
+        "first": 156
+      },
+      "primary": {
+        "calls": 36,
+        "wilson95": [
+          0.0063554247170378156,
+          0.012143207384338533
+        ],
+        "component": {
+          ".01": {
+            "n": 2080,
+            "calls": 14
+          },
+          ".10": {
+            "n": 2016,
+            "calls": 22
+          }
+        },
+        "winner_among_calls": {
+          "last": 15,
+          "middle": 21
+        }
+      },
+      "guarded_max": {
+        "calls": 1610,
+        "wilson95": [
+          0.3782153382028615,
+          0.40811786302000275
+        ],
+        "component": {
+          ".01": {
+            "n": 2080,
+            "calls": 1100
+          },
+          ".10": {
+            "n": 2016,
+            "calls": 510
+          }
+        }
+      },
+      "averaged_chart": {
+        "calls": 1608,
+        "wilson95": [
+          0.3777307913852624,
+          0.4076267623546012
+        ],
+        "component": {
+          ".01": {
+            "n": 2080,
+            "calls": 1100
+          },
+          ".10": {
+            "n": 2016,
+            "calls": 508
+          }
+        }
+      },
+      "supplied_chart": {
+        "calls": 1766,
+        "wilson95": [
+          0.4160574579843948,
+          0.4463762469125178
+        ],
+        "component": {
+          ".01": {
+            "n": 2080,
+            "calls": 1210
+          },
+          ".10": {
+            "n": 2016,
+            "calls": 556
+          }
+        }
+      },
+      "supplied_independent_only": {
+        "calls": 2072,
+        "wilson95": [
+          0.4905498915166626,
+          0.5211578782793448
+        ],
+        "component": {
+          ".01": {
+            "n": 2080,
+            "calls": 1039
+          },
+          ".10": {
+            "n": 2016,
+            "calls": 1033
+          }
+        }
+      }
+    },
+    "first_equal": {
+      "n": 4096,
+      "rejections": 3,
+      "primary_winners": {
+        "first": 1245,
+        "middle": 1519,
+        "last": 1332
+      },
+      "primary": {
+        "calls": 52,
+        "wilson95": [
+          0.009694640437114613,
+          0.016609171528266693
+        ],
+        "winner_among_calls": {
+          "middle": 24,
+          "last": 18,
+          "first": 10
+        }
+      },
+      "guarded_max": {
+        "calls": 0,
+        "wilson95": [
+          0.0,
+          0.0009369774073651883
+        ]
+      },
+      "averaged_chart": {
+        "calls": 0,
+        "wilson95": [
+          0.0,
+          0.0009369774073651883
+        ]
+      },
+      "supplied_chart": {
+        "calls": 0,
+        "wilson95": [
+          0.0,
+          0.0009369774073651883
+        ]
+      },
+      "supplied_independent_only": {
+        "calls": 3968,
+        "wilson95": [
+          0.9629667829716362,
+          0.9736548007089589
+        ]
+      }
+    },
+    "middle_fixed": {
+      "n": 4096,
+      "rejections": 5,
+      "primary_winners": {
+        "first": 1833,
+        "last": 2262,
+        "middle": 1
+      },
+      "primary": {
+        "calls": 22,
+        "wilson95": [
+          0.003549740342702483,
+          0.008119359377669525
+        ],
+        "winner_among_calls": {
+          "first": 7,
+          "last": 15
+        }
+      },
+      "guarded_max": {
+        "calls": 13,
+        "wilson95": [
+          0.0018557872990695211,
+          0.005422898747799696
+        ]
+      },
+      "averaged_chart": {
+        "calls": 13,
+        "wilson95": [
+          0.0018557872990695211,
+          0.005422898747799696
+        ]
+      },
+      "supplied_chart": {
+        "calls": 20,
+        "wilson95": [
+          0.003163159870482778,
+          0.007530292366888611
+        ]
+      },
+      "supplied_independent_only": {
+        "calls": 249,
+        "wilson95": [
+          0.05387680089594814,
+          0.06852828814499423
+        ]
+      }
+    },
+    "middle_independent": {
+      "n": 4096,
+      "rejections": 5,
+      "primary_winners": {
+        "first": 1780,
+        "last": 2313,
+        "middle": 3
+      },
+      "primary": {
+        "calls": 31,
+        "wilson95": [
+          0.005337063044036356,
+          0.010722450349838443
+        ],
+        "winner_among_calls": {
+          "last": 17,
+          "first": 14
+        }
+      },
+      "guarded_max": {
+        "calls": 31,
+        "wilson95": [
+          0.005337063044036356,
+          0.010722450349838443
+        ]
+      },
+      "averaged_chart": {
+        "calls": 31,
+        "wilson95": [
+          0.005337063044036356,
+          0.010722450349838443
+        ]
+      },
+      "supplied_chart": {
+        "calls": 46,
+        "wilson95": [
+          0.008430482402087882,
+          0.014946387114291564
+        ]
+      },
+      "supplied_independent_only": {
+        "calls": 45,
+        "wilson95": [
+          0.008221047888752987,
+          0.01466799788612615
+        ]
+      }
+    },
+    "middle_shared": {
+      "n": 4096,
+      "rejections": 10,
+      "primary_winners": {
+        "last": 2224,
+        "middle": 203,
+        "first": 1669
+      },
+      "primary": {
+        "calls": 26,
+        "wilson95": [
+          0.004335565780323295,
+          0.009284828906049952
+        ],
+        "component": {
+          ".01": {
+            "n": 2078,
+            "calls": 10
+          },
+          ".10": {
+            "n": 2018,
+            "calls": 16
+          }
+        },
+        "winner_among_calls": {
+          "last": 19,
+          "first": 7
+        }
+      },
+      "guarded_max": {
+        "calls": 1632,
+        "wilson95": [
+          0.3835463833590903,
+          0.41351894017678076
+        ],
+        "component": {
+          ".01": {
+            "n": 2078,
+            "calls": 1139
+          },
+          ".10": {
+            "n": 2018,
+            "calls": 493
+          }
+        }
+      },
+      "averaged_chart": {
+        "calls": 1632,
+        "wilson95": [
+          0.3835463833590903,
+          0.41351894017678076
+        ],
+        "component": {
+          ".01": {
+            "n": 2078,
+            "calls": 1139
+          },
+          ".10": {
+            "n": 2018,
+            "calls": 493
+          }
+        }
+      },
+      "supplied_chart": {
+        "calls": 1908,
+        "wilson95": [
+          0.45058306330369663,
+          0.48112161288626
+        ],
+        "component": {
+          ".01": {
+            "n": 2078,
+            "calls": 1293
+          },
+          ".10": {
+            "n": 2018,
+            "calls": 615
+          }
+        }
+      },
+      "supplied_independent_only": {
+        "calls": 2226,
+        "wilson95": [
+          0.5281691324255098,
+          0.5586634935615454
+        ],
+        "component": {
+          ".01": {
+            "n": 2078,
+            "calls": 1136
+          },
+          ".10": {
+            "n": 2018,
+            "calls": 1090
+          }
+        }
+      }
+    },
+    "middle_equal": {
+      "n": 4096,
+      "rejections": 2,
+      "primary_winners": {
+        "middle": 1531,
+        "last": 1332,
+        "first": 1233
+      },
+      "primary": {
+        "calls": 51,
+        "wilson95": [
+          0.009483101104023409,
+          0.016332887119857586
+        ],
+        "winner_among_calls": {
+          "last": 14,
+          "middle": 25,
+          "first": 12
+        }
+      },
+      "guarded_max": {
+        "calls": 0,
+        "wilson95": [
+          0.0,
+          0.0009369774073651883
+        ]
+      },
+      "averaged_chart": {
+        "calls": 0,
+        "wilson95": [
+          0.0,
+          0.0009369774073651883
+        ]
+      },
+      "supplied_chart": {
+        "calls": 0,
+        "wilson95": [
+          0.0,
+          0.0009369774073651883
+        ]
+      },
+      "supplied_independent_only": {
+        "calls": 4025,
+        "wilson95": [
+          0.9781932525333582,
+          0.9862342844127546
+        ]
+      }
+    },
+    "last_fixed": {
+      "n": 4096,
+      "rejections": 8,
+      "primary_winners": {
+        "middle": 2263,
+        "first": 1833
+      },
+      "primary": {
+        "calls": 35,
+        "wilson95": [
+          0.006150578678096598,
+          0.011860229681779438
+        ],
+        "winner_among_calls": {
+          "middle": 27,
+          "first": 8
+        }
+      },
+      "guarded_max": {
+        "calls": 13,
+        "wilson95": [
+          0.0018557872990695211,
+          0.005422898747799696
+        ]
+      },
+      "averaged_chart": {
+        "calls": 13,
+        "wilson95": [
+          0.0018557872990695211,
+          0.005422898747799696
+        ]
+      },
+      "supplied_chart": {
+        "calls": 13,
+        "wilson95": [
+          0.0018557872990695211,
+          0.005422898747799696
+        ]
+      },
+      "supplied_independent_only": {
+        "calls": 199,
+        "wilson95": [
+          0.042412305300026897,
+          0.05560159666589998
+        ]
+      }
+    },
+    "last_independent": {
+      "n": 4096,
+      "rejections": 6,
+      "primary_winners": {
+        "first": 1864,
+        "middle": 2232
+      },
+      "primary": {
+        "calls": 39,
+        "wilson95": [
+          0.006973116704285115,
+          0.01298898662159216
+        ],
+        "winner_among_calls": {
+          "middle": 27,
+          "first": 12
+        }
+      },
+      "guarded_max": {
+        "calls": 23,
+        "wilson95": [
+          0.003744712895050349,
+          0.00841221056682197
+        ]
+      },
+      "averaged_chart": {
+        "calls": 23,
+        "wilson95": [
+          0.003744712895050349,
+          0.00841221056682197
+        ]
+      },
+      "supplied_chart": {
+        "calls": 23,
+        "wilson95": [
+          0.003744712895050349,
+          0.00841221056682197
+        ]
+      },
+      "supplied_independent_only": {
+        "calls": 21,
+        "wilson95": [
+          0.0033558642108143656,
+          0.007825411768057334
+        ]
+      }
+    },
+    "last_shared": {
+      "n": 4096,
+      "rejections": 11,
+      "primary_winners": {
+        "first": 1729,
+        "middle": 2222,
+        "last": 145
+      },
+      "primary": {
+        "calls": 45,
+        "wilson95": [
+          0.008221047888752987,
+          0.01466799788612615
+        ],
+        "component": {
+          ".01": {
+            "n": 2060,
+            "calls": 19
+          },
+          ".10": {
+            "n": 2036,
+            "calls": 26
+          }
+        },
+        "winner_among_calls": {
+          "first": 14,
+          "middle": 31
+        }
+      },
+      "guarded_max": {
+        "calls": 1627,
+        "wilson95": [
+          0.3823346166829072,
+          0.4122915881454623
+        ],
+        "component": {
+          ".01": {
+            "n": 2060,
+            "calls": 1139
+          },
+          ".10": {
+            "n": 2036,
+            "calls": 488
+          }
+        }
+      },
+      "averaged_chart": {
+        "calls": 1624,
+        "wilson95": [
+          0.38160760333866844,
+          0.41155513026520013
+        ],
+        "component": {
+          ".01": {
+            "n": 2060,
+            "calls": 1139
+          },
+          ".10": {
+            "n": 2036,
+            "calls": 485
+          }
+        }
+      },
+      "supplied_chart": {
+        "calls": 1627,
+        "wilson95": [
+          0.3823346166829072,
+          0.4122915881454623
+        ],
+        "component": {
+          ".01": {
+            "n": 2060,
+            "calls": 1139
+          },
+          ".10": {
+            "n": 2036,
+            "calls": 488
+          }
+        }
+      },
+      "supplied_independent_only": {
+        "calls": 1929,
+        "wilson95": [
+          0.4556952784212732,
+          0.4862536963401899
+        ],
+        "component": {
+          ".01": {
+            "n": 2060,
+            "calls": 987
+          },
+          ".10": {
+            "n": 2036,
+            "calls": 942
+          }
+        }
+      }
+    },
+    "last_equal": {
+      "n": 4096,
+      "rejections": 6,
+      "primary_winners": {
+        "last": 1292,
+        "middle": 1590,
+        "first": 1214
+      },
+      "primary": {
+        "calls": 60,
+        "wilson95": [
+          0.011397663032941428,
+          0.018808738864442356
+        ],
+        "winner_among_calls": {
+          "last": 22,
+          "middle": 25,
+          "first": 13
+        }
+      },
+      "guarded_max": {
+        "calls": 0,
+        "wilson95": [
+          0.0,
+          0.0009369774073651883
+        ]
+      },
+      "averaged_chart": {
+        "calls": 0,
+        "wilson95": [
+          0.0,
+          0.0009369774073651883
+        ]
+      },
+      "supplied_chart": {
+        "calls": 0,
+        "wilson95": [
+          0.0,
+          0.0009369774073651883
+        ]
+      },
+      "supplied_independent_only": {
+        "calls": 3878,
+        "wilson95": [
+          0.9394747174237471,
+          0.9532427295218201
+        ]
+      }
+    }
+  },
+  "qualified": {
+    "primary": false,
+    "guarded_max": false,
+    "averaged_chart": false,
+    "supplied_chart": false,
+    "supplied_independent_only": false
+  },
+  "material_improvement": {
+    "guarded_max": false,
+    "averaged_chart": false
+  },
+  "audit": {
+    "audited_packets": 278,
+    "cutoff_owners": 26,
+    "max_backward_error": 1.8189894035458565e-12,
+    "coverage_error": 4.8960835385969403e-14,
+    "alternate_score_error": 9.654499422140361e-13
+  },
+  "equal_weight_log_likelihood": -3573.8480697935447,
+  "sampled_packets": 122880
+}

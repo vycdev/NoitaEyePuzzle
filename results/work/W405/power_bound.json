@@ -1,0 +1,129 @@
+{
+  "simultaneous_best_power_bounds": {
+    "first": {
+      "log_t": 3.0725938826417405,
+      "shared_replicates": 262144,
+      "expected_residual_estimate": 0.2912561633258111,
+      "alpha_times_t": 0.21597852374528187,
+      "unadjusted_bound_estimate": 0.507234687071093,
+      "simultaneous_99pct_upper": 0.5106151917246131,
+      "sampling_allowance": 0.0033805046535200886,
+      "below_70_128": true,
+      "shared_calls": {
+        "n": 262144,
+        "calls": 135882,
+        "wilson95": [
+          0.5164357008795625,
+          0.5202611490600207
+        ]
+      },
+      "independent_calls": {
+        "n": 65536,
+        "calls": 677,
+        "wilson95": [
+          0.009584272939731972,
+          0.011133529065844113
+        ]
+      }
+    },
+    "middle": {
+      "log_t": 2.970910886773254,
+      "shared_replicates": 262144,
+      "expected_residual_estimate": 0.3249075849502292,
+      "alpha_times_t": 0.19509682616598528,
+      "unadjusted_bound_estimate": 0.5200044111162145,
+      "simultaneous_99pct_upper": 0.5233849157697347,
+      "sampling_allowance": 0.0033805046535200886,
+      "below_70_128": true,
+      "shared_calls": {
+        "n": 262144,
+        "calls": 145293,
+        "wilson95": [
+          0.5523453003709334,
+          0.5561507293568864
+        ]
+      },
+      "independent_calls": {
+        "n": 65536,
+        "calls": 794,
+        "wilson95": [
+          0.011306021171826676,
+          0.012982128194858368
+        ]
+      }
+    },
+    "last": {
+      "log_t": 3.28027525931293,
+      "shared_replicates": 262144,
+      "expected_residual_estimate": 0.2470342440946555,
+      "alpha_times_t": 0.26583088935692734,
+      "unadjusted_bound_estimate": 0.5128651334515828,
+      "simultaneous_99pct_upper": 0.5162456381051029,
+      "sampling_allowance": 0.0033805046535200886,
+      "below_70_128": true,
+      "shared_calls": {
+        "n": 262144,
+        "calls": 123111,
+        "wilson95": [
+          0.46772116044418505,
+          0.47154211972857546
+        ]
+      },
+      "independent_calls": {
+        "n": 65536,
+        "calls": 582,
+        "wilson95": [
+          0.008190567339188914,
+          0.009628234672324341
+        ]
+      }
+    },
+    "pooled": {
+      "log_t": 3.0725938826417405,
+      "shared_replicates": 786432,
+      "expected_residual_estimate": 0.29554666866116536,
+      "alpha_times_t": 0.21597852374528187,
+      "unadjusted_bound_estimate": 0.5115251924064472,
+      "simultaneous_99pct_upper": 0.5134769276781538,
+      "sampling_allowance": 0.0019517352717066056,
+      "below_70_128": true,
+      "shared_calls": {
+        "n": 786432,
+        "calls": 411415,
+        "wilson95": [
+          0.5220372348334884,
+          0.5242449894513084
+        ]
+      },
+      "independent_calls": {
+        "n": 196608,
+        "calls": 2096,
+        "wilson95": [
+          0.010216314451510902,
+          0.011124421832165535
+        ]
+      }
+    }
+  },
+  "size": 0.01,
+  "power_target": 0.546875,
+  "audit": {
+    "seed_replayed_packets": 2136,
+    "maximum_backward_error": 1.3642420526593924e-12,
+    "independent_normalizer_error": 4.8960835385969403e-14,
+    "alternate_residual_error": 1.1102230246251565e-16,
+    "exact_log_ratio_limits": {
+      "first": 5.545269800547954,
+      "middle": 5.545276435951301,
+      "last": 5.545270291388983
+    }
+  },
+  "proposal_rejections": {
+    "first_10": 479,
+    "first_11": 123,
+    "middle_10": 554,
+    "middle_11": 137,
+    "last_10": 554,
+    "last_11": 101
+  }
+}
