@@ -1,0 +1,280 @@
+{
+  "work_item": "W353",
+  "verified_utc": "2026-12-05T03:17:21Z",
+  "runtime": "Python 3.9.6 standard library, invoked with -B",
+  "commands": [
+    "mkdir -p generated/work_W353 results/work/W353",
+    "python3 -B scripts/work/W353/screen.py",
+    "python3 -B scripts/work/W353/carriers.py generate",
+    "python3 -B scripts/work/W353/carriers.py score",
+    "python3 -B scripts/work/W353/carriers.py grade",
+    "python3 -B scripts/work/W353/audit.py",
+    "python3 -B scripts/work/W353/ceiling.py",
+    "python3 -B scripts/work/W353/aligned.py generate",
+    "python3 -B scripts/work/W353/aligned.py score",
+    "python3 -B scripts/work/W353/aligned.py grade",
+    "python3 -B scripts/work/W353/whole_null.py",
+    "python3 -B scripts/work/W353/pooled.py",
+    "python3 -B scripts/work/W353/repeated_conflict.py generate",
+    "python3 -B scripts/work/W353/repeated_conflict.py score",
+    "python3 -B scripts/work/W353/repeated_conflict.py grade",
+    "python3 -B scripts/work/W353/width_ablation.py generate",
+    "python3 -B scripts/work/W353/width_ablation.py score",
+    "python3 -B scripts/work/W353/width_ablation.py grade",
+    "python3 -B scripts/work/W353/width_ablation.py aliases"
+  ],
+  "inputs": [
+    {
+      "path": "data/derived/messages.json",
+      "bytes": 834847,
+      "sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08"
+    },
+    {
+      "path": "data/derived/trigrams.csv",
+      "bytes": 22756,
+      "sha256": "5b29cbef844adecf90b8c77ee9f9a47b125c26d78c91017bce0d432a6d38a466"
+    },
+    {
+      "path": "notes/EYE_PASSAGE_CONTEXT_ATLAS_20261029.md",
+      "bytes": 9698,
+      "sha256": "23ea8cca8bb96d5bee26eada1702ffeadc6b15424a71be80dd795fcb53dbbf40"
+    },
+    {
+      "path": "results/eye_passage_context_atlas_20261029/ATLAS.json",
+      "bytes": 135310,
+      "sha256": "038c140648fca0d9157cf801ea6f4b132619c87cefa26cac2fadcea7cc39ecf6"
+    },
+    {
+      "path": "scripts/corpus.py",
+      "bytes": 8938,
+      "sha256": "f181ddfac2318e56cce598e9bf19a5be28845ff552bad3b0d9d46ee5b2f5f5c3"
+    },
+    {
+      "path": "scripts/class_xgak.py",
+      "bytes": 12164,
+      "sha256": "07cdb783b707343a348f031b4c439938bbbff651239ff8bd98cdb9530aade6fd"
+    },
+    {
+      "path": "scripts/lag4_isomorph_precision.py",
+      "bytes": 33692,
+      "sha256": "73d0b5a7353080c1ee7eb031bf42f80db2fcab39c67511acc6f137f1ae2266c6"
+    },
+    {
+      "path": "scripts/work/W344/screen.py",
+      "bytes": 11607,
+      "sha256": "7adb08f700724040ee10394a2c2cae765460f5f3a51abb53855d62ec6527fb1c"
+    }
+  ],
+  "scripts": [
+    {
+      "path": "scripts/work/W353/aligned.py",
+      "bytes": 13114,
+      "sha256": "d7deaabc3b9bfc387d7639ce9d7f7c000fc1943d0460556e376db1a8fb67c089"
+    },
+    {
+      "path": "scripts/work/W353/audit.py",
+      "bytes": 18793,
+      "sha256": "af6bdbd667c0d4892fbc2537df70a16e2fa79d51441c1069057a3fe8702cd913"
+    },
+    {
+      "path": "scripts/work/W353/carriers.py",
+      "bytes": 9868,
+      "sha256": "3996abef1657af909902b534f72ef73a45d72feba09977d13cf5380425ec94e4"
+    },
+    {
+      "path": "scripts/work/W353/ceiling.py",
+      "bytes": 7354,
+      "sha256": "02b3e3b5c0111312596614235fde5bfb093cab10cd980553778f8e02aa498784"
+    },
+    {
+      "path": "scripts/work/W353/pooled.py",
+      "bytes": 14105,
+      "sha256": "e7c3161d29e02ad6ebd11327624fdfa12759daf689505e06a2fce6b9d0c2423f"
+    },
+    {
+      "path": "scripts/work/W353/repeated_conflict.py",
+      "bytes": 11460,
+      "sha256": "b450f766ef52a0a77800b040def0f7b7045095b287dbf0cb3365a6b27077099b"
+    },
+    {
+      "path": "scripts/work/W353/screen.py",
+      "bytes": 15788,
+      "sha256": "e702737f3f934f5267c5db82e2198895b35c6f9a97dfb468687f7f9192eced5b"
+    },
+    {
+      "path": "scripts/work/W353/whole_null.py",
+      "bytes": 10383,
+      "sha256": "e5d905a293c4d2b5b83e109b27bba06e75db682f2d7d2db2b64122e8218de8e6"
+    },
+    {
+      "path": "scripts/work/W353/width_ablation.py",
+      "bytes": 6686,
+      "sha256": "cf7cb5af5d8f65473f6e938db0aae206796efcf0824695394231cc05e2c2cc0f"
+    }
+  ],
+  "generated_ignored": [
+    {
+      "path": "generated/work_W353/eye_null_tapes.json",
+      "bytes": 1187027,
+      "sha256": "ceebaef981f89c864142bf26d49fdb53ee4566a047242c05c2aeaa496bd44aee"
+    },
+    {
+      "path": "generated/work_W353/whole_null_tapes.json",
+      "bytes": 1187027,
+      "sha256": "ffe16d3473e926635b6a81fca9c3f40d04163d5953b695e399240287d635675f"
+    },
+    {
+      "path": "generated/work_W353/carrier_inputs.json",
+      "bytes": 144724,
+      "sha256": "86eb2458f4a946fd7ef5c02059f8684240eb6965e38bbbdade9e693389b5c0ad"
+    },
+    {
+      "path": "generated/work_W353/carrier_truth.json",
+      "bytes": 61520,
+      "sha256": "07cfee855fcb98ec1f14aba9ca417317f66353d116dc33e12cd9ea96ea30f57b"
+    },
+    {
+      "path": "generated/work_W353/carrier_scored.json",
+      "bytes": 54443,
+      "sha256": "500aefd6ade7387b3df5039e209ece4d04aee52f0a645372afe1cc8587bad92d"
+    },
+    {
+      "path": "generated/work_W353/aligned_inputs.json",
+      "bytes": 144840,
+      "sha256": "ca17e0cc424b43177d8a81b4977fdfed9ef69488914c18ec5b4e663d55bafbda"
+    },
+    {
+      "path": "generated/work_W353/aligned_truth.json",
+      "bytes": 57976,
+      "sha256": "a548dede8361ad73365e26b5cc48613e5692f278cb0cd54b18d00739b4f23914"
+    },
+    {
+      "path": "generated/work_W353/aligned_scored.json",
+      "bytes": 46621,
+      "sha256": "c4720fd926abef4fd0b58084c36ccba6bccaef13fc490c6b4b018fdcbe22345d"
+    },
+    {
+      "path": "generated/work_W353/repeated_inputs.json",
+      "bytes": 144784,
+      "sha256": "0689b3a654e0b2cd985133f7855a4a0e83e9d9eb41987cd5e1040897cc9fcda8"
+    },
+    {
+      "path": "generated/work_W353/repeated_truth.json",
+      "bytes": 61587,
+      "sha256": "69ef2c336e96768cb937a24a5a5dd5a9fac39ba25e06d098b58059356a08074d"
+    },
+    {
+      "path": "generated/work_W353/repeated_scored.json",
+      "bytes": 26701,
+      "sha256": "108aa5d289a99b7ab865ed2f518e7bd800912a162badcf207e8548ff81d74d59"
+    },
+    {
+      "path": "generated/work_W353/width_inputs.json",
+      "bytes": 144876,
+      "sha256": "37916147d58473207710baa82add078acdbccca7dadd34042c809316a5838da6"
+    },
+    {
+      "path": "generated/work_W353/width_truth.json",
+      "bytes": 58004,
+      "sha256": "2d4c51729f84af0f45a5d804c61d48b3a21034dd47bf8f9a74f6366e96b603fb"
+    },
+    {
+      "path": "generated/work_W353/width_scored.json",
+      "bytes": 90476,
+      "sha256": "24b1031ad95888acad29528438bf65634e6c37b29ddcb33260f3559d7de679d7"
+    }
+  ],
+  "results": [
+    {
+      "path": "results/work/W353/eye.json",
+      "bytes": 99029,
+      "sha256": "2fa5939730bb5d91b9aceebc88cebb1e429a207eae50678488777947f9261a49"
+    },
+    {
+      "path": "results/work/W353/audit.json",
+      "bytes": 656,
+      "sha256": "368891c63da0ff0c0bdb43257840166871843062c56711e86c7b66b02287f2f0"
+    },
+    {
+      "path": "results/work/W353/ceiling.json",
+      "bytes": 14231,
+      "sha256": "f76c19a5907d3700ea83e8ae3e0f5525d7161075fb6f3b63f2770fe4ed4abb8a"
+    },
+    {
+      "path": "results/work/W353/calibration.json",
+      "bytes": 43418,
+      "sha256": "1270aabf9030ecbec203db11f51f9926efbcd46b9067e3eb64b2b39ccb9216d3"
+    },
+    {
+      "path": "results/work/W353/aligned.json",
+      "bytes": 6600,
+      "sha256": "64815c1224c8ad9b833e85dfbf284dd24db720e81df23dec9fa0659fc4044c08"
+    },
+    {
+      "path": "results/work/W353/whole_null.json",
+      "bytes": 90119,
+      "sha256": "285575c0a8147be0a3495088ca0874839adbef7c7cb6a0de139c82b0aed4296a"
+    },
+    {
+      "path": "results/work/W353/pooled.json",
+      "bytes": 15837,
+      "sha256": "f912cd8bd33519d791f69ec32d22e6382caa44825a90e6dc0ac77ef68d20de60"
+    },
+    {
+      "path": "results/work/W353/repeated.json",
+      "bytes": 6444,
+      "sha256": "da8df64f5da888a2bedf4335f5edbec86cce063de222801ad758acb8a36c9e04"
+    },
+    {
+      "path": "results/work/W353/width_ablation.json",
+      "bytes": 5238,
+      "sha256": "813927c3ba7717a0b8a4cc65d6488de1815a2b39976bda2921d41ce225f2db7a"
+    },
+    {
+      "path": "results/work/W353/width_aliases.json",
+      "bytes": 2982,
+      "sha256": "5d4b69895160b7c89f25c7f5b3022054fe98d6c6bea22a4201cf6d3fd3ffa9f9"
+    },
+    {
+      "path": "results/work/W353/carrier_inputs.json",
+      "bytes": 330,
+      "sha256": "1b62d9abc1121cdf63ff8923804038dac389a20f943d317a98a883e7c6cfbca2"
+    },
+    {
+      "path": "results/work/W353/carrier_seal.json",
+      "bytes": 114,
+      "sha256": "ea387cc27019292b5d71ca943332b34a56cf4475ac4995ee91a382c7b9acc399"
+    },
+    {
+      "path": "results/work/W353/aligned_inputs.json",
+      "bytes": 317,
+      "sha256": "397ddb2d0ef4e53d0d17778198435917775b11b3115ac09d19069e6c2a898c79"
+    },
+    {
+      "path": "results/work/W353/aligned_seal.json",
+      "bytes": 114,
+      "sha256": "6e646e7555d98d364939d27cc8c2e88d0d3422fe0c2f9c975f964983d6d56dc3"
+    },
+    {
+      "path": "results/work/W353/repeated_inputs.json",
+      "bytes": 186,
+      "sha256": "32f8b36f0fe38da2737db5baa46cedbeafe803e8cbf794087641a8624f8a82be"
+    },
+    {
+      "path": "results/work/W353/repeated_seal.json",
+      "bytes": 114,
+      "sha256": "d61e1f08407017b2994e3de424b81a259e9e1c9e9ffc629c4047d9e2a36f4de5"
+    },
+    {
+      "path": "results/work/W353/width_inputs.json",
+      "bytes": 208,
+      "sha256": "fd2bc010819c86f8701d25a28c0b71fdf85b0e590adce632d07b39dbafa4fdef"
+    },
+    {
+      "path": "results/work/W353/width_seal.json",
+      "bytes": 114,
+      "sha256": "ba8e1450a84539ca4e1fc3d816e293a496a15d8f0f442cc17d5339baca6eaa23"
+    }
+  ],
+  "reproduction_note": "Timing fields vary. The receipt pins cover the original files and the generated tapes and scores are deterministic."
+}
