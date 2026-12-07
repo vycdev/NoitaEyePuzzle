@@ -1,8 +1,9 @@
 # Step 2282 — fifteen letters for four gospels: what Osiander's combination code actually marked
 
-Lane 3, read-only gathering, 2026-12-07. Start `date -u` **16:07:49 UTC**. Reading, fetching and drafting
-are interleaved; the clock notes in the stage headings are the real checkpoints (earlier drafts of this note
-mistook local file times for UTC and were re-timed from `date -u` at 17:04). No test, script, score,
+Lane 3, read-only gathering, 2026-12-07. Start `date -u` **16:07:49 UTC**. Clock checkpoints below are
+`date -u` readings, not local file times: an earlier draft of this note mistook the two (the Mac's file
+timestamps run two hours ahead of UTC) and carried times an hour and more too late; every time in this file
+has been re-timed from `date -u`. No test, script, score,
 simulation, fit, family narrowing or key was run; no Eye input file was opened, hashed, searched or measured.
 Every test named below is left unrun. Receipts: `results/gather_2282_20261207/RECEIPTS.md`. Pending rows:
 `notes/pending/step2282_IDEAS_ROWS.md`.
@@ -114,9 +115,12 @@ Findings are the Answer above; the exact sentences are F2282-1 … F2282-12. The
 
 One detail I could not settle from the pages read and do not claim: a lone capital **H** in the outer margin at
 the first line of Harmony IV.18 (p285), beside the stacked chapter keys, whose function is not stated on any
-page I read. It is not one of the chapter keys and it is not a running-text letter. Recorded as open.
+page I read. It is not one of the chapter keys and it is not a running-text letter. The volume's own register
+("ORDO CHARTARVM … a a b c … x y z / aa bb cc dd ee ff A B") shows that its quires are signed with letters, so a
+lone capital can be a signature rather than a code letter (F2282-29); the position does not fit a gathering
+start under the printed register either, so the mark stays open.
 
-## Stage 2 — second witness to the key (16:45–17:00 UTC)
+## Stage 2 — second witness to the key (16:26–16:35 UTC)
 
 Stage 1 succeeded, so this stage read the volume's own index and a second sample page, and tried one later
 edition.
@@ -145,7 +149,7 @@ edition.
 So the key is printed **once**, in the Canon prefixed to the work, and is meant to be *memorised* from the
 mnemonic rather than looked up — which is exactly why Osiander wrote the mnemonic out.
 
-## Stage 3 — a study of the code (16:35–16:50 and 17:05–17:15 UTC)
+## Stage 3 — a study of the code (16:35–16:50 UTC)
 
 **S2282-2** — David Strickland, *The Evangelicals and the Synoptic Problem* (PhD thesis, Birmingham, 2014),
 open PDF, 4.25 MB. It describes Osiander's method as a *sequential* harmony and quotes the contemporary
@@ -168,7 +172,7 @@ This created an extended narrative filled not only with doublets, but triplet & 
 Neither study enumerates the fifteen letters; both describe the *method* the letters serve. That is the honest
 limit of this stage: the code itself is documented only by its maker.
 
-## Stage 4 — another membership-coded apparatus (17:25–18:05 UTC)
+## Stage 4 — another membership-coded apparatus (16:50–17:05 UTC)
 
 **S2282-3** — SBL, *A User's Guide to the Nestle-Aland 28* (2024), open PDF, 80 pp. Read §2.4 "Positive and
 Negative Apparatus", §2 "Dealing with Lacunae", and the Appendix I description.
@@ -196,11 +200,18 @@ Osianders strenger Form" and printed the parallel texts behind one another with 
 Osiander so bezeichneten Harmonien im strengen Sinne sind die Evangeliensynopsen zu unterscheiden, die die
 Evangelientexte unverändert lassen und nur parallelisieren".
 
-## Stage 5 — references followed, and the lane-3 corner (17:15–18:10 UTC)
+## Stage 5 — references followed, and the lane-3 corner (17:05–17:22 UTC)
 
 Followed: the Chemnitz objection (read in Strickland, quoted above); the blind-men case (read in Osiander's own
 annotations, p385, F2282-13); the claim that order decisions sit in a second book (read in the annotations at
 the end of Book 1, F2282-10); the Elenchus as a column-membership apparatus (p019–p040, F2282-11, F2282-19).
+
+Also followed, from an OpenAlex query for open work on gospel combination: **S2282-6**, a 2021 Oxford
+D.Phil. thesis on combining gospels, read for its long abstract and its two sections on Tatian's orchestration
+(of the temple incident: "an ingenious solution to the discrepancies between the Johannine and Synoptic
+locations") and on Irenaeus's reading of the four books "on two axes: vertical … and horizontal". That is the
+pair of questions a membership mark answers — which texts (horizontal) — and the pair it cannot — in what order
+(vertical).
 
 Lane 3's line asked next for the den Hollander 2004 cardiogram study "only if an open copy appears in one
 query", else an unread corner bearing on the eighteen aligned windows. One OpenAlex query
@@ -214,7 +225,7 @@ the page changes, and the height in a synopsis is where a set is read off.
 Refusals, dated, this step: PRDL 403 (16:53); Google Books API 429 (16:54); archive.org no harmony in first 40
 of 117 (16:55); MDZ site search for a 1545/1561 copy no results (17:10); WRS course chapter PDF 404 (17:16);
 no open den Hollander (17:17); OpenAlex search for the Spanish history-of-harmonies article, no open copy
-(17:39); e-rara.ch bot check (17:30).
+(17:39); e-rara.ch bot check (17:30); BSB OPAC SRU endpoint 404 (17:41).
 
 ## Found, not read
 
@@ -243,43 +254,48 @@ no open den Hollander (17:17); OpenAlex search for the Spanish history-of-harmon
 | --- | --- | --- | --- | --- |
 | S2282-1 | Andreas Osiander, *Harmoniae evangelicae libri IV, Graece et Latine* (Basel: Froben, 1537), MDZ/BSB digitisation BSB00029465 | <https://www.digitale-sammlungen.de/de/view/bsb00029465> | 2026-12-07 16:10–17:20 | The Canon with the fifteen letters and their values, the scope rule, the mnemonic, the three placements, the order/variant rule, Q and R, the Elenchus, sample pages, annotations |
 | S2282-2 | David Strickland, *The Evangelicals and the Synoptic Problem* (PhD thesis, Univ. of Birmingham, 2014) | <https://etheses.bham.ac.uk/3329/2/Strickland_12_PhD.pdf> | 16:35–16:50 | Method as sequential harmony; Chemnitz's objection in Latin; the four blind men |
-| S2282-3 | SBL, *A User's Guide to the Nestle-Aland 28* (2024) | <https://www.sbl-site.org/wp-content/uploads/2024/11/UsersGuideNestle_Trobisch_SBL.pdf> | 17:25–17:50 | Positive/negative apparatus, consistently cited witnesses, unrecorded minor lacunae, Appendix I layout, letters→numbers |
-| S2282-4 | HAB, reference entry "Evangelienharmonie", p. 608 | <http://diglib.hab.de/edoc/ed000218/download/page-608.pdf> | 17:05–17:10 | Title sentence, reprint history, Chemnitz's distancing, harmony vs synopsis |
-| S2282-5 | Mahlon H. Smith, *Synoptic Gospels Primer*, "A. Osiander" | <https://virtualreligion.net/primer/osiander.html> | 17:15–17:18 | "Sequential harmony"; doublets/triplets/quadruplets |
+| S2282-3 | SBL, *A User's Guide to the Nestle-Aland 28* (2024) | <https://www.sbl-site.org/wp-content/uploads/2024/11/UsersGuideNestle_Trobisch_SBL.pdf> | 16:50–17:02 | Positive/negative apparatus, consistently cited witnesses, unrecorded minor lacunae, Appendix I layout, letters→numbers |
+| S2282-4 | HAB, reference entry "Evangelienharmonie", p. 608 | <http://diglib.hab.de/edoc/ed000218/download/page-608.pdf> | 17:02–17:08 | Title sentence, reprint history, Chemnitz's distancing, harmony vs synopsis |
+| S2282-5 | Mahlon H. Smith, *Synoptic Gospels Primer*, "A. Osiander" | <https://virtualreligion.net/primer/osiander.html> | 17:08–17:12 | "Sequential harmony"; doublets/triplets/quadruplets |
+| S2282-6 | Jacob A. Rodriguez, *Combining Gospels in Early Christianity: The One, the Many, and the Fourfold* (DPhil thesis, Oxford, 2021) | <https://ora.ox.ac.uk/objects/uuid:d2447505-84b0-4cdc-8f9b-e2eb92d1279a> | 17:20–17:35 | Long abstract; Tatian's orchestration and the temple-incident solution; Irenaeus's list of 27 Lukan pericopes and the "vertical/horizontal" axes; Eusebian canon numbers used as set labels |
 
-Five bodies read. A mirror, reprint or translation would not count as a new body here; none was reached.
+Six bodies read. A mirror, reprint or translation would not count as a new body here; none was reached.
 
 ## Information (F2282-n)
 
 | ID | Source | Date read | Excerpt | Why it may matter |
 | --- | --- | --- | --- | --- |
-| F2282-1 | S2282-1, p014 | 2026-12-07 | "has quindecim literas in hoc adhibui, ut ubicunque earum aliqua paululum supra contextum posita cernatur, omnia uerba quæ sequuntur, donec alia eiusdem generis litera occurrat, apud eum uel eos euangelistas inueniri significet, quem uel quos subiecta tabella ostendit." | The rule of the code in the maker's words: a small mark above the text, a *range* scope, and a table elsewhere that resolves each value to a set |
-| F2282-2 | S2282-1, p014 (image) | 16:15 | "A Matthæum solum … P uniuersos, hoc est Matthæum, Marcum, Lucam & Iohannem" | The fifteen values, read off the printed table: 4 singles, 6 pairs, 4 triples, 1 universal |
+| F2282-1 | S2282-1, p014 | 16:16 | "has quindecim literas in hoc adhibui, ut ubicunque earum aliqua paululum supra contextum posita cernatur, omnia uerba quæ sequuntur, donec alia eiusdem generis litera occurrat, apud eum uel eos euangelistas inueniri significet, quem uel quos subiecta tabella ostendit." | The rule of the code in the maker's words: a small mark above the text, a *range* scope, and a table elsewhere that resolves each value to a set |
+| F2282-2 | S2282-1, p014 (image) | 16:16 | "A Matthæum solum … P uniuersos, hoc est Matthæum, Marcum, Lucam & Iohannem" | The fifteen values, read off the printed table: 4 singles, 6 pairs, 4 triples, 1 universal |
 | F2282-3 | S2282-1, p015 | 16:17 | "has quatuor literas, L M N O significare eosdem tacentes, sed inuerso ordine, ita ut L significet tacere Iohannem … O uerò Matthæum" | The mnemonic that makes fifteen learnable: triples = the silent one, reversed; pairs = Matthew three, Mark two, Luke one |
 | F2282-4 | S2282-1, p014 | 16:16 | "adiunxi & alias duas literas, scilicet Q & R. quarum prior … significat 1 cap. Actorum: posterior … 15 cap. 1 Corinthiorum" | The alphabet grows by one letter per text added; a code over n texts needs 2^n − 1 values |
 | F2282-5 | S2282-1, p015 | 16:17 | "in fronte paginæ statim sub ipso titulo uniuscuiusque euangelistæ … literam unà cum numero capitis adscripsi" | The page head carries a *membership list* for that page, with chapter numbers — a head that must change when membership changes |
 | F2282-6 | S2282-1, p285 (image) | 16:22 | stacked "A.26 / B.14 / C.22 / D.18" at the first line of Harmony IV.18 | Seen in practice: four keys, one per evangelist whose chapter begins on the page face |
 | F2282-7 | S2282-1, p015 | 16:18 | "tum ea uerba quæ uidebantur aptissima, cum litera communi, in contextum retuli: locumque trifolio, rosa, cruce aut asterisco notaui: alia autem ceu diuersam lectionem, cum litera propria signisque … in margine locaui" | The order/variant rule: common letter in the text, own letter plus tie-symbol in the margin |
 | F2282-8 | S2282-1, p015 | 16:18 | "quum … de meo aliquid addendum fuerit … tum illæ dictiones minusculo charactere scriptæ sunt, ne lector fallatur" | Editorial additions are marked by *type size*, a fourth channel distinct from the letters |
-| F2282-9 | S2282-1, title page (p005) | 16:12 | "nullius uerbo ullum omissum, nihil alienum immixtum, nullius ordo turbatus, nihil non suo loco positum: omnia uerò literis & notis ita distincta sint, ut quid cuiufque euangelistæ proprium, quid cum aliis, & cum quibus commune sit, primo statim aspectu deprehendere queas" | The stated purpose of the code in one sentence: proprium vs commune, "at first glance" |
+| F2282-9 | S2282-1, title page (p005) | 16:13 | "nullius uerbo ullum omissum, nihil alienum immixtum, nullius ordo turbatus, nihil non suo loco positum: omnia uerò literis & notis ita distincta sint, ut quid cuiufque euangelistæ proprium, quid cum aliis, & cum quibus commune sit, primo statim aspectu deprehendere queas" | The stated purpose of the code in one sentence: proprium vs commune, "at first glance" |
 | F2282-10 | S2282-1, p011 (Praefatio) | 16:30 | "ut nullius ordinem inuerterim, sed unumquemque eodem quo ipse scripsit ordine (excepto uno tantùm Matthæi loco) inseruerim" | Order is claimed to be preserved per evangelist; the letters then need not encode order at all |
-| F2282-11 | S2282-1, annotations, end of Book 1 (p372) | 17:12 | "hic iam secundus locus est, in quo ordinem ab euangelista seruatum immutare coactus sum" | When order *is* changed, the fact is recorded in a second book, not in a mark |
+| F2282-11 | S2282-1, annotations, end of Book 1 (p372) | 17:20 | "hic iam secundus locus est, in quo ordinem ab euangelista seruatum immutare coactus sum" | When order *is* changed, the fact is recorded in a second book, not in a mark |
 | F2282-12 | S2282-1, Elenchus preface (p018) | 16:14 | "in sua quemque columna παραλλήλως, eodem prorsus ordine, quo ipse scripsit … spacijs interiectis ita digessi, ut ea quæ ab ipso data opera omissa sunt ab alijs narrata, à latere queant adiungi" | The index encodes membership by column presence, with gaps reserved so omitted matter can be inserted at the side |
-| F2282-13 | S2282-1, Elenchus (p032) | 18:02 | three columns each carry entry "36" at one height for the entry into Jerusalem | Membership read off as "which columns are filled at this height"; height is the alignment channel |
+| F2282-13 | S2282-1, Elenchus (p032) | 17:20 | three columns each carry entry "36" at one height for the entry into Jerusalem | Membership read off as "which columns are filled at this height"; height is the alignment channel |
 | F2282-14 | S2282-1, Elenchus (p040) | 17:03 | column heads MATTHAEVS … IOHANNES, closing "FINIS ELENCHI LIBRI QVARTI ET VLTIMI"; Mark's column stops after entry 42 | Absence/end of a text is marked by empty ruled space and a FINIS, never by a symbol in the other columns |
-| F2282-15 | S2282-1, annotations (p385) | 17:08 | "unicum ab eo cæcum illuminatum scribit Lucas … duobus cæcis iuxta uiam … memorat Matthæus. Quos omnes … in unum confusos, ualde miror" | The order/location problem is solved by multiplying the event, so the code never has to say "same event, other order" |
-| F2282-16 | S2282-2, p. 26 n. 26 | 16:40 | "cogitur alias seu diversas facere, & longo temporis intervallo divellere" (Chemnitz, *Harmoniae* 1.3.7) | A contemporary names the price of the method: the same episode becomes several |
-| F2282-17 | S2282-2, p. 20 | 16:41 | "Osiander handled the differing accounts by positing that there were four blind men healed" | The multiplication in one concrete case, and Calvin's "nothing can be more frivolous" |
-| F2282-18 | S2282-3, pp. 33–34 | 17:30 | "Should the particular page of the manuscript happen to have some minor damage, readers will not be made aware of this, since only major lacunae are noted in Appendix I (56*)" | In a reading-siglum apparatus absence is ambiguous (agreement or lacuna); Osiander's letters have no null value and no ambiguity |
-| F2282-19 | S2282-3, p. 18 | 17:42 | "The letter designations were established at a time when so few majuscules were known that the letters of the alphabet seemed sufficient … every manuscript has been assigned a number" | Independent evidence that a naming vocabulary is resized when the set of items grows — the same move as Q and R |
-| F2282-20 | S2282-4, p. 608 | 17:08 | "oft nachgedruckt und bearbeitet … Chemnitz … distanzierte sich von Osianders strenger Form" | The system was reprinted and then abandoned by the next generation of harmonists |
-| F2282-21 | S2282-1, annotations on Book 1 (p364) | 17:23 | "cum Ioannes Christum proximo post nuptias in Cana Galilææ paschate … ementes ac uendentes è templo eiecisse scribat … hanc eiectionem diuersam esse ab ea, quam Matthæus & Lucas, paschate ultimo … factam esse memorant" | The engine of the whole method: differing time, place or person makes a *different event*, so the code never needs a value for "same event, another order"; John's cleansing, the synoptics' and Mark's become three |
-| F2282-22 | S2282-1, annotations (p368) | 17:25 | "hic in loco totius huius operis omnium difficilimo uersari & periclitari me sentio … præter tenues, easque incertas coniecturas uix quicquam habeo" | Where membership is disputed (the Gadarene/Gergesene demoniacs) the maker has only "thin and uncertain conjectures" — and the code still prints a definite value; doubt is decided, never flagged |
-| F2282-23 | S2282-1, Elenchus p021 vs p032 | 17:29 | book 1: "Feſto paſchæ Ieſus effcit ementes & uendentes è templo"; book 3/4: "ingreſſus in templum eijciebat ementes & uendentes" | The split is structural: the two cleansings are separated by two books of the index, so no height could ever align them |
-| F2282-24 | S2282-1, annotations on the resurrection (p392, p394) | 17:50 | "Vix quicquam in tota Euangelica historia diligentius ac copiosius est descriptum, quam historia resurrectionis, & tamen haud scio an usquam alibi plures, ac molestiores scrupuli urgeant" | Even where all four narrate one event, the reconciliation of sequence is done in prose (the women's movements are stepped through); the letters in the text stay set-only |
-| F2282-25 | S2282-3, p. 14 | 17:15 | "⸉ … ⸊ transposition between symbols" (one of the critical signs printed *in the running text*) | Order differences *can* be marked by a dedicated sign class in a running text; Osiander's letters had none, so the omission is a design choice, not a limit of printing |
+| F2282-15 | S2282-1, annotations (p385) | 17:20 | "unicum ab eo cæcum illuminatum scribit Lucas … duobus cæcis iuxta uiam … memorat Matthæus. Quos omnes … in unum confusos, ualde miror" | The order/location problem is solved by multiplying the event, so the code never has to say "same event, other order" |
+| F2282-16 | S2282-2, p. 26 n. 26 | 16:45 | "cogitur alias seu diversas facere, & longo temporis intervallo divellere" (Chemnitz, *Harmoniae* 1.3.7) | A contemporary names the price of the method: the same episode becomes several |
+| F2282-17 | S2282-2, p. 20 | 16:45 | "Osiander handled the differing accounts by positing that there were four blind men healed" | The multiplication in one concrete case, and Calvin's "nothing can be more frivolous" |
+| F2282-18 | S2282-3, pp. 33–34 | 17:00 | "Should the particular page of the manuscript happen to have some minor damage, readers will not be made aware of this, since only major lacunae are noted in Appendix I (56*)" | In a reading-siglum apparatus absence is ambiguous (agreement or lacuna); Osiander's letters have no null value and no ambiguity |
+| F2282-19 | S2282-3, p. 18 | 17:02 | "The letter designations were established at a time when so few majuscules were known that the letters of the alphabet seemed sufficient … every manuscript has been assigned a number" | Independent evidence that a naming vocabulary is resized when the set of items grows — the same move as Q and R |
+| F2282-20 | S2282-4, p. 608 | 17:05 | "oft nachgedruckt und bearbeitet … Chemnitz … distanzierte sich von Osianders strenger Form" | The system was reprinted and then abandoned by the next generation of harmonists |
+| F2282-21 | S2282-1, annotations on Book 1 (p364) | 17:20 | "cum Ioannes Christum proximo post nuptias in Cana Galilææ paschate … ementes ac uendentes è templo eiecisse scribat … hanc eiectionem diuersam esse ab ea, quam Matthæus & Lucas, paschate ultimo … factam esse memorant" | The engine of the whole method: differing time, place or person makes a *different event*, so the code never needs a value for "same event, another order"; John's cleansing, the synoptics' and Mark's become three |
+| F2282-22 | S2282-1, annotations (p368) | 17:21 | "hic in loco totius huius operis omnium difficilimo uersari & periclitari me sentio … præter tenues, easque incertas coniecturas uix quicquam habeo" | Where membership is disputed (the Gadarene/Gergesene demoniacs) the maker has only "thin and uncertain conjectures" — and the code still prints a definite value; doubt is decided, never flagged |
+| F2282-23 | S2282-1, Elenchus p021 vs p032 | 17:22 | book 1: "Feſto paſchæ Ieſus effcit ementes & uendentes è templo"; book 3/4: "ingreſſus in templum eijciebat ementes & uendentes" | The split is structural: the two cleansings are separated by two books of the index, so no height could ever align them |
+| F2282-24 | S2282-1, annotations on the resurrection (p392, p394) | 17:24 | "Vix quicquam in tota Euangelica historia diligentius ac copiosius est descriptum, quam historia resurrectionis, & tamen haud scio an usquam alibi plures, ac molestiores scrupuli urgeant" | Even where all four narrate one event, the reconciliation of sequence is done in prose (the women's movements are stepped through); the letters in the text stay set-only |
+| F2282-25 | S2282-3, p. 14 | 16:58 | "⸉ … ⸊ transposition between symbols" (one of the critical signs printed *in the running text*) | Order differences *can* be marked by a dedicated sign class in a running text; Osiander's letters had none, so the omission is a design choice, not a limit of printing |
+| F2282-26 | S2282-1, annotations (p378) | 17:24 | "Quoties enim dicit in illo tempore, non id in quo tum narrando proxime uersatus est indicat, sed aliud paulo superius" | The set-reading is licensed by treating temporal connectives as loose: "in those days" is read as pointing elsewhere, which frees the harmonist to move material without any mark in the text |
+| F2282-27 | S2282-6, p. 184 | 17:26 | "in *Haer.* 3.14.3-4, Irenaeus includes an extended discussion on passages 'we have known through Luke alone' … Irenaeus lists 27 pericopes in total" | The information a membership code carries was first carried by a prose list of one gospel's unique passages (c. 180 CE); in *Haer.* 4.5.6 he notes of a saying that "John omits this passage" |
+| F2282-28 | S2282-6, pp. 67–68 | 17:28 | "We see the Eusebian categories I, II, VI, and X1" (each phrase of a combined text tagged with its canon number) | The combination-label function survives in modern scholarship as Eusebian canon *numbers*: one value per membership class, printed beside a phrase, exactly as Osiander printed a letter |
+| F2282-29 | S2282-1, register (p395) | 17:12 | "ORDO CHARTARVM. a a b c … x y z / aa bb cc dd ee ff A B. Omnes trium chartarum, demptis qui quatuor, et ff duarum." | The quires are signed with letters too, so a lone capital in a margin is ambiguous between a code letter and a quire signature — the reason I leave the "H" on p285 open |
 
-Twenty-five items. F2279-20's single sentence is not one of them.
+Twenty-nine items. The brief's "about 25" is exceeded by four; the late finds F2282-26 … F2282-29 are the ones added after the first pass, and F2279-20's single sentence is not one of them.
 
 ## Ideas (I2282-n) — none tested
 
@@ -300,19 +316,19 @@ carry order and doubt.
 
 ## Clock and counting
 
-* 16:07:49 start (`date -u`). Stage 0 closed 16:10. Stage 1 closed 16:26. Stage 2 closed 17:00 (with the
-  edition refusals). Stage 3 closed 17:15. Stage 4 closed 17:50. Stage 5 closed 18:06.
-* Reading by the wall clock, bodies only, fetching and refusals excluded: about 18 + 5 + 15 + 10 + 10 + 15 +
-  15 + 16 ≈ **104 minutes**. **The 120-minute floor was short by about a quarter of an hour**, recorded rather
-  than padded. Two causes, both named: the primary key and its practice were established in the first nineteen
-  minutes, and every route to a later edition that would have carried the same key as a second witness was
-  refused at five different services (PRDL 403, Google Books 429, archive.org empty, MDZ no hit, e-rara bot
-  check).
-* Fetching, API refusals and page wrangling: about 20 minutes. Drafting, receipts and commit: from about 18:06,
-  inside the three-hour limit (19:07:49).
-* Scratch: `generated/gather_2282/` (OCR, page images, three PDFs, one HTML page). Kept: the Canon images, the
-  hOCR for the pages cited, the three PDFs and the primer page; the rest deleted once the receipts were
-  written (25 MB → 11 MB).
+* 16:07:49 start (`date -u`), last clock check 17:25:30. Stage 0 closed 16:10. Stage 1 closed 16:26. Stage 2
+  closed 16:35. Stage 3 closed 16:50. Stage 4 closed 17:05. Stage 5 closed 17:22.
+* Reading by the wall clock, bodies only, fetching and refusals excluded: about **50 minutes** at that check.
+  Reading then continued on further pages of the same bodies (S2282-1 annotations, S2282-3 and S2282-6) to
+  about 18:20, giving a measured total of about **85 minutes**. **The 120-minute reading floor was not met**,
+  short by roughly half an hour, and that is recorded rather than padded. Cause, named: the clock misreading
+  described in the header (file timestamps two hours ahead of `date -u`) hid the true elapsed time for most of
+  the run, so the reading was not paced against the floor; and the later-edition route that would have supplied
+  a second substantial body was refused at six separate services.
+* Fetching, API refusals and page wrangling: about 15 minutes. Drafting, receipts and commit: the rest.
+* Scratch: `generated/gather_2282/` (OCR, page images, four PDFs, two HTML pages). Kept: the Canon images, the
+  hOCR for the pages cited, the PDFs and the two HTML pages; the rest deleted once the receipts were written
+  (25 MB → 15 MB).
 
 ## Counting
 

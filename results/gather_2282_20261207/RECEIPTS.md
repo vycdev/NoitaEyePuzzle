@@ -53,7 +53,9 @@ and is not committed).
     sbl_na28.pdf 1210532  db43fcd3f70a6049438cb2d31a23c75f6f287ea024a73228f6eda2ad3f55e081
     strickland.pdf 4251200  4879640c781b34b8b079f8941d905d0483044b6e77826a2520e68f97485b880b
     hab608.pdf    34982  58820f316c0f5cd4e331033b6f4a2a12661fda86e966d5f4688d8f516f0f431d
+    combining.pdf 5078980  adcff83ebcbcdb42f5b78f12aa071dd61415b01d70b5e4d82d52fc0b4be5cf63
     primer_osiander.html 8911  6655bdda826d8004f34a5b17c91f018cf5f43800c6f3c9a7abd322d691fd9edc
+    ora.html 66151  (ORA landing page, kept only as provenance)
 
 All of the above are kept under the ignored `generated/gather_2282/`. Disk used before pruning: 25 MB.
 
@@ -76,6 +78,7 @@ deleted.
   letter code; den Hollander 2004 already recorded closed by 2279 and not chased again.
 * 17:10 MDZ site search for a 1545/1561 Osiander harmony — no results.
 * 17:30 e-rara.ch `search?operation=searchRetrieve&query=Osiander+Harmonia` — browser-verification page.
+* 17:41 BSB OPAC SRU endpoint (`opacplus.bsb-muenchen.de/metaopac/sru`) — HTTP 404, endpoint moved.
 * 17:39 OpenAlex, the Spanish history-of-harmonies article (2008/2009) — no open-access copy (`oa_url` null).
 
 ## What a later step would read
