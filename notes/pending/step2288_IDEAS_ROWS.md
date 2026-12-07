@@ -11,6 +11,8 @@ predicts something about the published glyphs or the way they were made, not abo
 | I2288-4 | If the word-progressive model is right, the 20/22/24 agreements plus the "east-4 position 24 must be a one-letter word" condition require word starts at exactly those positions. | A stem crib across east-4/east-5 25–41 should succeed when word starts are assumed at 20, 22, 24 and fail otherwise, keeping the observed equal/different pattern. | Declare the boundary rule, then run the stem crib on Finnish and English corpora; ~2 h. | NOT TESTED. |
 | I2288-5 | The rare glyphs are stamped header cells, so their occurrences should be confined to fixed header columns: comp-1's four labels (14, 32, 55, 59) at T1 offsets 14/15 and T3 offsets 11/14, and comp-2's two (18, 80) at T3 offset 15 and West 1's first position (FR202, July 2026). | A sweep of the nine published bodies should find those six labels only at those columns, or at the analogous header offsets of the other groups; one occurrence in a message body, outside the header band, refutes the placement as stated. | Read the nine bodies' glyph positions from the published transcription and tabulate where the six labels occur; ~45 min, no key fitting. | NOT TESTED. |
 | I2288-6 | East 3 raw 63–108 is one continuous plaintext whose partner walls change at 91 (the Noita Research Lab join, 2026-12-02). | If the join is a real copy, a crib over 63–108 must read as one unbroken text with no word-boundary restart at 91, and the same 46 positions must be recoverable from the six partner murals at their stated offsets (E4 72, W4 75, E5 73; E1 58, W1 60, E2 70) up to glyph renaming. | Build the 46-cell alignment table from the published coordinates and test one Finnish/English crib across the whole span with word boundaries free; ~2 h, no key fitting. | NOT TESTED. |
+| I2288-7 | One glyph decides which way East 3's printed bands run: the January eight-glyph pattern survives only in the ordinary traversal, and the three candidate orders predict different values at the cell after raw 129. | An independent read of that cell must match exactly one of the three published candidates (20 at raw 130 under the ordinary order, 45 at raw 52, 80 at raw 26), and that match fixes the order any distress crib on East 3 should assume. | Identify the printed glyph after raw 129 from an independent image or transcript; ~30 min, no cipher work. Needs an image read, which the gathering step forbids. | NOT TESTED. |
+| I2288-8 | The 23- and 19-move copies were produced by a deterministic direction rule rather than independent signs, so the sign of a raw edge cannot depend on where in the copy you start. | Within the two three-panel families, every reciprocal raw pair the corpus contains must be traversed in opposite directions; one reciprocal pair traversed the same way inside a copy refutes the rule for that family. | Tabulate the reciprocal pairs inside the two copy families and their sign under a declared rule; ~45 min, a count, no key fitting. | NOT TESTED. |
 
 ## Two-sentence summary for the ledger
 
@@ -26,6 +28,13 @@ appeared, and the log's six new scripts were read in full and change no number. 
 read three July 2026 field reports the record had only sampled: they add two items on the
 reliability of the published transcription, one claimed "closure" that reduces the puzzle to four
 plaintext header values without giving any of them, and one placement idea; none is a window delta.
+A fourth pass re-read the one live carrier's commit log (nothing after 5 December) and four more
+reports from that ledger — an exclusion of offsets that depend only on East/West or on three
+triplet groupings, an edit-distance floor on all thirty-six panel pairs, the eight-glyph pattern
+that favours the ordinary East 3 band order, and a bound on how the copied paths' directions could
+have been chosen. The note now claims 36 sources, 33 items and eight ideas, over the ~25-item
+guidance because the ledger's unread reports are genuine structural statements on named
+properties; the reading span reached about 87 minutes, still short of the 120-minute floor.
 
 ## Where each row comes from
 
@@ -33,3 +42,7 @@ plaintext header values without giving any of them, and one placement idea; none
 - I2288-2 and I2288-3: §30 (2026-12-03) and the Reddit post's fixed-point observation (2026-12-04),
   read against the record's deck-model notes.
 - I2288-5: `Null-H3x/Eyes` Field Report 202 (July 2026), read in the third pass.
+- I2288-7: the Noita Research Lab's "A documented eight-glyph pattern distinguishes three East 3
+  band orders" (undated, pre-window), read in the fourth pass.
+- I2288-8: the same ledger's "Copied raw paths constrain independent direction choices" (undated,
+  pre-window), read in the fourth pass.
