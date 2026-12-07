@@ -23,3 +23,31 @@ All fetched 2026-12-07 between 07:54 and 08:21 UTC with a plain research User-Ag
 | `batey_wiki.txt` | 16250 | `4186c0eecbaa9d5c5342f722c70ccc65762ab5b72d54e6689a55a194ef1c4ad0` | https://en.wikipedia.org/wiki/Mavis_Batey (text extracted) | S2272-17 |
 | `histocrypt2018.pdf` | 1390204 | `04e18f08e17a1abed0fc3c8637029c3878a136cf9dd5661adfd9fb97c88747f9` | https://uu.diva-portal.org/smash/get/diva2:1251386/FULLTEXT01.pdf | S2272-18 (partial: pp. 120-134 passages) |
 | `schluessel_m.pdf` | 3416176 | `93b2f6db52e747cc9d235da5b4589e6516144e749992f46bc368bb07d297de87` | https://www.cryptomuseum.com/crypto/enigma/files/schluessel_m.pdf | not counted: scanned, no text layer |
+
+## Continuation (second sitting, 08:28–09:00 UTC)
+
+All fetched 2026-12-07 between 08:31 and 08:56 UTC with the same plain client, one request per URL.
+Wikipedia pages were pulled as raw wikitext (`action=raw`) and are listed as `.wiki`; long ones were
+also flattened to text when quoted.
+
+| Saved file | Bytes | SHA-256 | Source URL | Counted as |
+| --- | --- | --- | --- | --- |
+| `cryptdict.pdf` (+ `cryptdict.txt`) | 367808 / 177889 | `a26ea340f516258ff071eb0732887b1a276535c348742285923d3ad2b0c33e20` / `623781cb79c54f8b05827875dc0d462075624d818a76161262ded06be9c029a2` | https://www.codesandciphers.org.uk/documents/cryptdict/cryptxtt.pdf | S2272-27 |
+| `Known-plaintext_attack.wiki` | 9757 | `a79d976de139dad68299d33b8e07b39171bb01514aa110f033456c7f9000b84c` | https://en.wikipedia.org/wiki/Known-plaintext_attack | S2272-29 |
+| `Gardening_cryptanalysis.wiki` | 4252 | `9ac1cac5382bd76be61f19b4a74a73d6c320965b5d545aa20a9b7afa28e9fdf1` | https://en.wikipedia.org/wiki/Gardening_(cryptanalysis) | S2272-30 |
+| `Russian_copulation.wiki` | 2782 | `3b535d543ebfbd5f5814cf151aada87a1f1245df894256bb44e7b8c0fdc4192a` | https://en.wikipedia.org/wiki/Russian_copulation | S2272-31 |
+| `jn25_structure.html` (+ `jn25_structure.txt`) | 81879 / 76876 | `129a59016613293a5c84a88dc212013bbc92fd236046a0ca355985cbee815131` / `cce55da9edd83bb8d6185ee6a3c9c4763cf964b3c4f925594cd162302fee4e26` | http://www.ibiblio.org/hyperwar/PTO/Magic/JN-25/JN-25.1.html | S2272-21 |
+| `Japanese_naval_codes.wiki` | 16747 | `7138f6a3f483b456efc97e8a2da93da4bf4ac52d3dd4197c909cfdd87fc4489d` | https://en.wikipedia.org/wiki/Japanese_naval_codes | S2272-20 |
+| `venona_overview.pdf` (+ `venona_overview.txt`) | 235824 / 8342 | `1f35304f5b2f6339decf002954dce20d54b1d22b5950d14bde216a553176445b` / `a04a5df8f5897c1f1a027aa35910b99ffdee9ccdba68377c197d5f4df98f13fc` | https://web.archive.org/web/20160304100650id_/https://www.nsa.gov/public_info/_files/crypto_almanac_50th/VENONA_An_Overview.pdf | S2272-23 |
+| `Venona_project.wiki` | 72901 | `c08d7c3cd52b22da258b44938e3b47825dcba77c38e2336c7e835f9a91591a79` | https://en.wikipedia.org/wiki/Venona_project | S2272-22 |
+| `HollowNickel.wiki` | 10349 | `bd543ffe6ecab280fc3f915b4a641998938b3a2cc54bddd2f55e252169b3aed3` | https://en.wikipedia.org/wiki/Hollow_Nickel_Case | S2272-26 |
+| `Zimmermann2.wiki` | 42463 | `59351d5411dc5451eb2e036b8eba0eaa4c20272e2e50dc973541d43266e77c61` | https://en.wikipedia.org/wiki/Zimmermann_telegram | S2272-24 |
+| `Vengeance.wiki` | 46245 | `9ab880f0c66f71dd7af2648a722be70634e2ac78229eb9030620499b7e8b97af` | https://en.wikipedia.org/wiki/Operation_Vengeance | S2272-25 |
+| `Cryptanalysis.wiki` | 45991 | `6d428c285ebea966b7f63321054e44c02607010fc9dff10be0e7eeb55789f087` | https://en.wikipedia.org/wiki/Cryptanalysis | not counted: definitions duplicated by S2272-27 |
+| `jpn_army_diplo.wiki` | 12853 | `9b5eb31ccd0a66a664ccfc1b7d4a795a6b1484a137098682afede9f9ea7a0df4` | https://en.wikipedia.org/wiki/Japanese_army_and_diplomatic_codes | S2272-28 |
+| `rijnveld_blue.pdf` (+ `rijnveld_blue.txt`) | 529082 / 143001 | `8c12408551dcd5f9de40c34465fc339cffcd6434e136e8095255685e2a913c64` / `d6ac0b1868f2c373653587e18b1e04345e089b71d45a9407ec8c73c5659c84cf` | https://joostrijneveld.nl/theses/japanesebluecode/20130705_bsc_japanese_blue_code.pdf | S2272-19 |
+| `Kasiski_examination.wiki` | 8670 | `74b76284b11bcafa028c6bdb8ae6cfb01514dcde64e32e27b8b21a4e019d13bb` | https://en.wikipedia.org/wiki/Kasiski_examination | skimmed, not counted: method already covered |
+
+Two error pages fetched by mistake were deleted after checking (a `Zimmermann_Telegram` redirect stub
+and a `Hollow_Nickel_case` 404); the NSA `venona_story.pdf` URL returned a 534-byte HTML page, deleted
+after the check. Nothing above is tracked in Git.
