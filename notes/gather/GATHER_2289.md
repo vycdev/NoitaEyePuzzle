@@ -11,11 +11,13 @@ Clock (`date -u`): start **2026-12-07 21:10:10 UTC**, hard stop 00:10:10. Readin
 stop at 180. The measured reading span and the writing span are in [§Clock](#clock-and-limits).
 Checkpoints: `results/gather_2289_20261207/CHECKPOINTS.txt`. Downloads: ignored `generated/gather_2289/`.
 
-**Counts: 60 sources / 54 information items / 8 ideas (none tested).** The first session produced 33 / 25 / 3
+**Counts: 68 sources / 60 information items / 8 ideas (none tested).** The first session produced 33 / 25 / 3
 (21:10–21:56 UTC); the second continuation produced 8 / 2 / 2 (21:57–22:18); the third continuation produced
 8 / 11 / 1 (22:19 onward); the fourth produced 6 / 11 / 1 (22:36 onward), in
-[§Fourth session](#fourth-session-the-continuation-2236-utc-onward); and the fifth (22:47–23:00) produced
-5 / 5 / 1, in [§Fifth session](#fifth-session-the-continuation-2247-utc-onward). Rows above the soft cap of about 25 were
+[§Fourth session](#fourth-session-the-continuation-2236-utc-onward); the fifth (22:47–23:00) produced
+5 / 5 / 1, in [§Fifth session](#fifth-session-the-continuation-2247-utc-onward); and the sixth
+(22:57–23:10) produced **8 / 6 / 0**, in [§Sixth session](#sixth-session-the-continuation-2257-utc-onward) —
+no idea, because each of its three candidates was already in the record. Rows above the soft cap of about 25 were
 added deliberately, and [§Clock](#clock-and-limits) corrects the first session's clock table, which recorded
 planned times rather than the clock.
 
@@ -25,7 +27,12 @@ planned times rather than the clock.
    3 December and is on private set intersection; the arXiv `cs.CR` listing is current to 4 December and
    carries nothing on classical, homophonic, small-alphabet or deck ciphers, on cipher identification, or
    on ciphertext-only attack of that kind (F2289-1, F2289-2). GitHub's identification space moved only in
-   its READMEs (F2289-6, F2289-7).
+   its READMEs (F2289-6, F2289-7), and its *code* still had not moved on a sixth read — a push date of
+   2026-12-05 resolves to a last commit of 2026-11-06 (F2289-56). The one identification-side body found in a
+   route the record had never entered — a proceedings series that stops at 2023 on its own host — gives the
+   state of the art for *identifying a cipher alphabet*: two documents with the **same** alphabet score
+   **20.94 %** similarity because their hands differ, and its authors say no ground truth for alphabet
+   similarity exists (F2289-58).
 2. **The delta that matters is a solved instrument question, posted nineteen hours before this step
    started.** On a community research project on the Cicada 3301 *Liber Primus*, a contributor's
    marginalised session likelihood crossed a pre-registered gate on two sealed seeds (power 0.855, false
@@ -915,6 +922,61 @@ record, 22:56 onward this section. Reading in this session: **about 10 minutes**
 minutes**, against the task's 120-minute floor and the continuation's 110-minute stop, and the shortfall is
 recorded rather than padded (see [§Clock](#clock-and-limits)).
 
+## Sixth session, the continuation (22:57 UTC onward)
+
+The continuation asked for reading to 110 minutes after 21:10 (23:00) and then the close; the clock check
+showed the step at 107 minutes of wall clock but only about 96 minutes of measured reading, so this session
+read on past 23:00 rather than closing under the task's 120-minute floor. Nothing listed in the note was
+re-opened; the HistoCrypt proceedings were not among the earlier sources, so that route was tried first.
+
+**The one place the identification-side literature is still publishing is a proceedings series the record had
+not entered.** The LiU ECP journal for HistoCrypt lists six issues and **stops at 2023**; the 2024–2026
+volumes are not on that host, which is why five date-window reads never met them. Two bodies were read from
+it. (a) Magnifico, Megyesi, Souibgui, Chen & Fornés, *Lost in Transcription of Graphic Signs in Ciphers*
+(HistoCrypt 2022, pp. 153–158) measures two automatic readers on three decrypted ciphers and reports **symbol
+error rates of 0.638 / 0.350 / 0.800** for unsupervised clustering and **0.150 / 0.104 / 0.754** for a few-shot
+model, on inventories of 34, 100 and 55 symbols respectively (F2289-55). The transition that matters is that
+the *unseen* cipher sits at 0.75–0.80 for both readers, and the paper attributes the low error on the second
+cipher to its meticulous writing, not to its alphabet. Two consequences for I2289-5: a transcript-noise rate of
+35–80 % is the published order for an unfamiliar hand, so the mechanism *can* destroy large numbers of
+adjacencies; but the eyes are rendered from a font rather than handwritten, which is exactly the condition
+under which the paper's readers do best, so the noise account loses its footing here rather than gaining it.
+(b) Chen, Souibgui, Fornés & Megyesi, *Unsupervised Alphabet Matching in Historical Encrypted Manuscript
+Images* (HistoCrypt 2021, pp. 34–37) is the identification-side body: it clusters cipher images by symbol
+appearance to guess the underlying alphabet, and its measured table gives similarity in **2.77–62.91 %** with
+the highest pair at 62.91 % — but the decisive row is the failure: two Vatican ciphers and a French cipher
+that **share the same alphabet (Arabic digits)** score **20.94 %**, because the writer's hand differs. The
+paper states that no ground truth for alphabet similarity exists and that its evaluation was visual
+(F2289-58). So the state of the art in *identifying a cipher alphabet* returns a low score for documents whose
+alphabets are identical, and its authors say the yardstick is unset.
+
+**The in-window tool space is still an ordered trial list, now with one live repository.** `bee-san/Ciphey`'s
+`pushed_at` reads 2026-12-05, but its last commit is **2026-11-06** (dependency and CI work), so a push date is
+not code movement (F2289-56). The repository that did commit in the window — `fosterchild1/Cryptographer`,
+2026-12-03 — is a .NET console that runs **30 named encodings and ciphers** in layers and prints a decode when
+one fits; every entry is a known method, several need a supplied key, and nothing scores, ranks against a null
+or names an unknown cipher (F2289-57). Two more GitHub queries (`cipher type classification`, `unknown cipher
+detection`) return 3 and 1 repositories, newest 2022 and 2016.
+
+**Two refinements of standing claims, and two refusals.** The Puzzling thread "The number in the margin is VI"
+that stage 3 met was already held at F2289-9 (margin `VI` → ROT-6 → a Virgil line), so it is a duplicate and is
+not counted again. `crypto.SE` carries **six** questions after 1 December (a KEM-combiner proof question, an RSA
+one-byte question, a small-signature question, a post-quantum-to-SAT question, an LWE hybrid argument, an
+HSM/PIN-block question) and none asks to identify a classical cipher (F2289-59). Refused on 2026-12-07:
+`su.diva-portal.org` behind an Anubis proof-of-work gate (HTTP 200, "Access Denied" body — no bypass
+attempted) and `dspace.ut.ee` timed out a third time (40 s), so the HistoCrypt 2026 alphabet-identification
+paper stays a title. The arXiv body that paper's lineage builds on was read as an abstract only: Méndez et al.,
+*Structured Analysis and Comparison of Alphabets in Historical Handwritten Ciphers* (arXiv 2410.21913, ECCV24
+AI4DH workshop) proposes a *Cipher Similarity Index* and claims its value "indicates a probability that the
+underlying cipher is similar" — a probability with no calibration reported in the abstract, which is the same
+gap F2289-3 and F2289-6 describe for classifiers (F2289-60, abstract-level).
+
+**No new idea is recorded, and the reason is worth a line.** The three candidate ideas this session produced
+were each already in the record or already refuted by it: a transcript-noise account of the doublet deficit,
+which the eyes' font-rendered glyphs argue against; an alphabet-similarity yardstick for comparing the two
+label sets, which presupposes a ground truth the 2021 body says does not exist; and a margin-number-as-shift
+reading, which is F2289-9's own example. Ideas stay at eight, and padding them is not worth a row.
+
 ## Sources (S2289-n)
 
 | id | body | link | read | date |
@@ -979,6 +1041,14 @@ recorded rather than padded (see [§Clock](#clock-and-limits)).
 | S2289-58 | Crossref REST API, `filter=from-pub-date:2026-12-02,until-pub-date:2026-12-08`, four subject queries | <https://api.crossref.org/works?query.bibliographic=classical+cipher+cryptanalysis&filter=from-pub-date:2026-12-02> | totals 218/206/279/1,491; 28 graded in-window titles | 2026-12-07 |
 | S2289-59 | Bruton & Megyesi, *From Statistics to Neural Networks: … Automatic Key Extraction* (HistoCrypt 2025), abstract | <https://dspace.ut.ee/bitstreams/875c6148-a7fd-4e68-93a6-0e01f0a93391/download> | **abstract only** — body timed out twice; DECODE counts and the alignment premise | 2025-06-01 |
 | S2289-60 | Megyesi, publications-by-date list (2026), text-extracted | <https://www.su.se/download/18.6f0acc5f19a7bc9dc1f83996/1788859926464/Publications%20by%20date%20by%20Be%C3%A1ta%20Megyesi.pdf> | 2025–2027 entries; HistoCrypt 2026 contents; the DescryptTool entry | 2026 |
+| S2289-61 | LiU ECP journal, HistoCrypt proceedings archive and its six issue pages | <https://ecp.ep.liu.se/index.php/histocrypt/issue/archive> | archive listing, all six issue contents; **series stops at 2023** | 2026-12-07 |
+| S2289-62 | Magnifico, Megyesi, Souibgui, Chen & Fornés, *Lost in Transcription of Graphic Signs in Ciphers* (HistoCrypt 2022, 153–158) | <https://ecp.ep.liu.se/index.php/histocrypt/article/view/403> | PDF in full (6 pp.): data, both methods, Table 1 SER, timing | 2022-06-09 |
+| S2289-63 | GitHub search API, `cipher type classification` and `unknown cipher detection` | <https://api.github.com/search/repositories?q=unknown+cipher+detection&sort=updated> | totals 3 and 1; all rows pre-2023 | 2026-12-07 |
+| S2289-64 | `bee-san/Ciphey`, repository metadata and eight most recent commits | <https://api.github.com/repos/bee-san/Ciphey/commits> | metadata, commit dates and messages | 2026-12-07 |
+| S2289-65 | `fosterchild1/Cryptographer`, README and six most recent commits | <https://github.com/fosterchild1/Cryptographer> | README in full; commit log | 2026-12-07 |
+| S2289-66 | Chen, Souibgui, Fornés & Megyesi, *Unsupervised Alphabet Matching in Historical Encrypted Manuscript Images* (HistoCrypt 2021, 34–37) | <https://ecp.ep.liu.se/index.php/histocrypt/article/view/154> | PDF in full (4 pp.): method, Table 1 similarity, §4, §5 | 2021-08-09 |
+| S2289-67 | Méndez et al., *Structured Analysis and Comparison of Alphabets in Historical Handwritten Ciphers* (arXiv 2410.21913) | <https://arxiv.org/abs/2410.21913> | **abstract only**; CSI definition and the probability claim | 2024-10-29 |
+| S2289-68 | Stack Exchange API, in-window listings: `cryptography` questions since 2026-12-01; `puzzling` cipher-tagged since 2026-12-01 | <https://api.stackexchange.com/2.3/questions?site=cryptography&fromdate=1796083200> | titles, dates, answer and accepted flags | 2026-12-07 |
 
 ## Information (F2289-n)
 
@@ -1038,6 +1108,12 @@ recorded rather than padded (see [§Clock](#clock-and-limits)).
 | F2289-52 | **Crossref's 2–7 December window, third read, holds no historical or homophonic cipher body.** Totals 218/206/279/1,491 for four subjects; the cipher-shaped in-window titles are a lightweight block cipher's differential/linear evaluation (12-03), a hyperchaotic image cipher with an "audited key space" (12-03), an ML detector for *tampered S-boxes* in PRESENT (12-05), a survey "from Caesar's cipher to quantum keys" (12-02), and the ACTS article and corrigendum already held. | S2289-58 | **new (dated negative)** |
 | F2289-53 | **The largest archival cipher database matches a key to only about one document in seven.** DECODE holds **3,285 ciphertexts and 5,717 keys, 13.9 % fully decrypted or matched to a key**; the 2025 HistoCrypt method attacks the *alignment* of a ciphertext against its plaintext twin in the same hand to rebuild the key — i.e. the pairing that identification is supposed to supply is assumed as input, not produced. | S2289-59 | **new (base rate; abstract only)** |
 | F2289-54 | **Four identification-side titles exist in the 2026 HistoCrypt proceedings, all dated June 2026 (outside the window).** Automatic *alphabet identification* of images of handwritten ciphers (pp. 208–213); document-layout baseline for cipher keys (pp. 100–111); joint transcription-and-decryption vs the traditional pipeline (pp. 1–11); Copiale from pixels (already held at S2289-37). Only the alphabet-identification title is record-absent, and a title was not read as a body. | S2289-60 | **new (pointer only, not counted as a body)** |
+| F2289-55 | Automatic transcription of historical ciphers has published symbol error rates of **0.638 / 0.350 / 0.800** (unsupervised clustering) and **0.150 / 0.104 / 0.754** (few-shot) on inventories of **34 / 100 / 55** symbols; the unseen cipher is worst for both, the meticulously written one best, and the clustering route needs the user to *set* the cluster count, i.e. the inventory is an input rather than a discovery. | S2289-62 | **new body** |
+| F2289-56 | A push date is not code movement: `bee-san/Ciphey` shows `pushed_at` 2026-12-05 while its last commit is 2026-11-06, so the identification-tool space's *code* still has not moved in the 2–7 December window (consistent with F2289-6). | S2289-64 | new, dated |
+| F2289-57 | The only identification-adjacent repository committing inside the window (2026-12-03) runs **30 named encodings and ciphers** in layers and prints whichever decode fits; several entries require a supplied key, and there is no score, no ranking against a null and no step that names an unknown cipher. Two further queries (`cipher type classification`, `unknown cipher detection`) return 3 and 1 repositories, newest 2022 and 2016. | S2289-63, -65 | **new tool, read** |
+| F2289-58 | Image-level alphabet matching gives **2.77–62.91 %** similarity across ciphers and, decisively, **20.94 %** to documents that **share the same cipher alphabet** (Arabic digits) but were written in different hands; its authors state there is no ground truth for alphabet similarity and that the evaluation was visual. So the published state of the art in *identifying a cipher alphabet* scores low exactly when the alphabets agree. | S2289-66 | **new body** |
+| F2289-59 | `crypto.SE` carries **six** questions after 1 December (KEM-combiner proof, RSA one-byte, small signatures, post-quantum-as-SAT, LWE hybrid argument, HSM PIN block); none asks how to identify or attack a classical or unknown cipher. `puzzling.SE` has four cipher-tagged threads, and the one with a worked answer (margin `VI` → ROT-6 → a Virgil line) is already held at F2289-9, so it is not counted twice. | S2289-68 | dated negative, confirms F2289-9 |
+| F2289-60 | The *Cipher Similarity Index* proposes comparing cipher alphabets by visual features and asserts that its value "indicates a probability that the underlying cipher is similar" — a probability with **no calibration reported in the abstract**, the same gap as the classifier benchmark's tiers and the archival base rate. | S2289-67 | new, abstract-level |
 
 Six further items are carried in the prose and are not numbered, to stay inside the cap: the Zodiac
 "the solver's top text outscored the true text on every null cipher" and the two-sided fluency calibration
@@ -1100,9 +1176,26 @@ Voynich layout result) — shifted isomorphs and boundary shifts are already in 
 | GitHub / GitLab identification-tool activity | 2132 (the tool line), F2289-6/-7 (README-only movement) | **held as a negative and now widened**: the fifth session measured the whole `homophonic cipher` repository space by push date and found no in-window code (F2289-50); this is a third independent read of a negative, not a new subject |
 | "A solver solves a cipher" | 2249, 2252, S2289-40 (the three columns) | **held**; F2289-51 is a concrete case in which the *type* is given and only completion remains, which the record's three-column rule already covers — it gains an example, not a rule |
 | How often an archival cipher is recovered at all | — | **new**: the record holds solver success rates but no corpus-wide base rate; F2289-53 supplies 13.9 % matched (3,285 / 5,717 keys) and names alignment-against-a-twin as the only route that raises it |
-| Alphabet identification from images | 2132's tool line; ALTAR_GLYPH_IDENTIFICATION (2026-10-23) | **held as a question, unread as a body**: the HistoCrypt 2026 alphabet-identification title (F2289-54) is the one record-absent pointer here and was not opened |
+| Alphabet identification from images | 2132's tool line; ALTAR_GLYPH_IDENTIFICATION (2026-10-23) | **now read in the 2021 predecessor (S2289-66)**: F2289-58 gives the measured failure — same alphabet, different hand, 20.94 % — plus the authors' statement that no ground-truth yardstick exists. This is a *sharper* version of the screen the altar-glyph line already applies, and it earns one item, not a mechanism |
+| Transcription error as an explanation for the repeat deficit | 2223 (deliberate vs production artefact, no mechanism); I2289-5 | **held as a hypothesis and now priced**: F2289-55 gives the published error range (0.15–0.80 SER) at inventories of 34–100 symbols, which supplies the magnitude I2289-5 needed — and the same body's best case (cleanly written, 0.10) is the condition the eyes' font rendering resembles, which weakens rather than supports the account |
+| A push date as evidence of activity | F2289-6, F2289-50 | **corrected**: F2289-56 shows `pushed_at` 2026-12-05 with a last commit of 2026-11-06, so the earlier "moved only in its READMEs" phrasing was right for the wrong reason on this repository; the conclusion is unchanged |
 
 ## Found, not read (not counted)
+
+Added by the sixth session:
+
+- **The HistoCrypt 2024, 2025 and 2026 proceedings volumes** — the LiU ECP host carries only the six issues
+  through 2023 (`ecp.ep.liu.se/index.php/histocrypt/issue/archive`, checked 2026-12-07), so the 2025
+  key-extraction paper and the June 2026 volume have no reachable body from here. The 2025 title was queried in
+  Crossref by author and title and is **not deposited**; the 2026 volume's DiVA record refused.
+- ***Exploring the Automatic Alphabet Identification of Images of Handwritten Ciphers*** (Reinares, Fornés,
+  De Gregorio & Megyesi, HistoCrypt 2026, 208–213) — third route tried and refused: `dspace.ut.ee` bitstream
+  timed out at 40 s and `su.diva-portal.org` served an Anubis proof-of-work "Access Denied" page (HTTP 200,
+  body is the gate). Its arXiv lineage was read as an abstract only (S2289-67).
+- **`old.reddit.com/r/cryptography/new`** — HTTP 200 but a login/JS shell ("Welcome to Reddit", zero thread
+  nodes), so r/cryptography stays unread across all six sessions; the JSON route's 403 is unchanged.
+- **The *Cipher Similarity Index* paper's body** (arXiv 2410.21913) — the PDF was not fetched; the abstract
+  states the metric and the probability claim, and the measured comparison table is unread.
 
 Added by the fifth session:
 
@@ -1365,6 +1458,30 @@ fourth session plus about 9 MB from this session (a 414 KB publication list, two
 one text extraction), all untracked. Nothing is above 1 GiB, so **nothing was deleted**; every route is listed in
 `results/gather_2289_20261207/ROUTES.txt` so the bulk can be rebuilt. No file outside the repository was written.
 
+### Sixth session (from 22:57)
+
+| UTC | what |
+|---|---|
+| 22:57:23 | `date -u`; `git log -3`; note headings, header counts, receipts listing |
+| 22:58 | GitHub `cipher type classification` / `unknown cipher detection` (totals 3 / 1) |
+| 22:58–22:59 | HistoCrypt ECP archive and its six issue pages; series stops at 2023 |
+| 22:59 | *Lost in Transcription* article page; PDF (`article/download/403/361`), text extracted, Table 1 |
+| 23:00 | Reddit `old.reddit.com/r/cryptography/new` — served a login shell, no threads (refusal) |
+| 23:00–23:01 | Crossref author+title query for the HistoCrypt 2025 body (not deposited); `bee-san/Ciphey` metadata and commits; `fosterchild1/Cryptographer` commits and README |
+| 23:01 | `crypto.SE` and `puzzling.SE` in-window listings; thread 142639 body and answer (found already held at F2289-9) |
+| 23:01–23:02 | `su.diva-portal.org` Anubis denial; `dspace.ut.ee` timeout (third); arXiv 2410.21913 abstract |
+| 23:02–23:03 | *Unsupervised Alphabet Matching* PDF, text extracted, Table 1 and §4–5 |
+| 23:03–23:08 | note written: section, eight sources, six items, no idea, screen and clock rows, receipts |
+
+**Measurements on the clock.** The session ran **22:57–23:08 UTC**, about **7 minutes of reading** and 5 of
+writing up — deliberately short, because the step was already at 107 minutes of wall clock when it began. The
+step's whole span is **21:10:10–23:08 = 118 minutes**, of which the measured reading is **about 103 minutes**.
+That is **17 minutes short of the task's 120-minute floor**; the continuation had asked for a close at 23:00
+(110 minutes), so the deficit is inherited from the earlier sessions rather than created here, and it is
+recorded rather than padded. Stopping short is the honest choice: the four delta routes have now returned dated
+negatives on six independent reads each, and the two bodies this session added came from a series the record
+had never entered, not from more searching of the same indexes.
+
 
 
 1. The public cryptography and puzzle-design literature published nothing between 2 and 7 December that
@@ -1372,7 +1489,8 @@ one text extraction), all untracked. Nothing is above 1 GiB, so **nothing was de
    reads, the two revision indexes and a publisher-side journal index hold nothing in the window, and on the fifth
    session's repository-level read the identification-tool space did not move its *code* either — no repository
    under `homophonic cipher` was pushed after 27 November, and the only in-window repositories are three classroom
-   cryptogram solvers.
+   cryptogram solvers — and the sixth read confirmed it on a repository whose push date (5 December) resolves to a
+   last commit of 6 November.
 2. What did change, on 7 December itself, is *method*: a community project on another unsolved cipher showed
    that an anomaly's positions carry information once the test integrates over unknown change points instead of
    scanning for them; it posted two challenges the same day that make a negative admissible only with a filled
@@ -1401,7 +1519,11 @@ one text extraction), all untracked. Nothing is above 1 GiB, so **nothing was de
    every order statistic is at the null — and, from the fifth session, that recoverability is a property of the
    corpus because it needs a twin, which the record's own devise may or may not supply). The next place to read
    is the released corpus itself, where the claimed membership test can be checked against a corpus whose
-   answer is known.
+   answer is known. The sixth session added the one identification-side measurement the record lacked: on the
+   published state of the art, two ciphertexts with the *same* alphabet score 20.94 % similarity because their
+   hands differ, and its authors state that no ground truth for alphabet similarity exists — so "what alphabet is
+   this" is a judgement in the literature, not a test, which is worth knowing before any claim that a label
+   inventory was *found*.
 
 ## NEXT
 

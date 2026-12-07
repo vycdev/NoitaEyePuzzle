@@ -67,3 +67,15 @@ sets. What did change is method, and the one new number worth keeping is a base 
 cipher database — a key is matched to about one document in seven, and the only published route that raises it is
 alignment against a plaintext twin in the same hand — which makes the record's own devise the one thing that could
 decide whether the eyes are recoverable at all.
+
+## Sixth session (2026-12-07, from 22:57 UTC): no row added
+
+No idea row is added by this lane's sixth session, and none is padded in. Three candidates came up and each
+died on the record: (a) an account of the doublet deficit as transcription noise — the new body gives the
+published magnitude (symbol error rate 0.15–0.80 at inventories of 34–100 signs) but its *best* case is a
+cleanly written source, which is the condition the eyes' font rendering resembles, so the account is weakened
+rather than supported; (b) an alphabet-similarity yardstick for comparing the two label sets — the 2021 body
+that would supply it reports 20.94 % for two documents whose alphabets are identical and states that no ground
+truth for alphabet similarity exists, so the yardstick would be an invented scale; (c) a margin-number-as-shift
+reading, which is already the record's own example at F2289-9. I2289-5 should be read with (a) in mind: its
+price is now a published number, and its premise is weaker for font-rendered glyphs than for handwriting.

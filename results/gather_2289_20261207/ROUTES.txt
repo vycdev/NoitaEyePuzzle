@@ -134,3 +134,13 @@ GET api.crossref.org/works/10.1080/01611194.2026.2693460                        
 GET dspace.ut.ee bitstream .../875c6148.../download (twice)                        -> TIMEOUT 40 s, 45 s
 GET hdl.handle.net/10062/122099                                                    -> TIMEOUT 25 s
 GET export.arxiv.org/api/query?search_query=all:DescryptTool                       -> 0 entries
+
+--- session 6 routes (2026-12-07 22:57-23:08 UTC) ---
+HistoCrypt proceedings host (LiU ECP) archive: https://ecp.ep.liu.se/index.php/histocrypt/issue/archive
+  -> six issues, newest 2023 (77=2023, 49=2022, 15=2021, 18=2020, 17=2019, 16=2018). 2024-2026 volumes
+     are NOT on this host; that is why five date-window reads never met them.
+PDF pattern for this host: /index.php/histocrypt/article/download/<article>/<galley>
+  article 403/361 = Lost in Transcription (2022); article 154/110/53 = Unsupervised Alphabet Matching (2021).
+GitHub: api.github.com/search/repositories?q=<+>&sort=updated; repo commit logs via /repos/<o>/<r>/commits.
+Stack Exchange: api.stackexchange.com/2.3/questions?site=cryptography&fromdate=1796083200 (Unix for 2026-12-01).
+Refused: su.diva-portal.org (Anubis PoW), dspace.ut.ee (40 s timeout), old.reddit.com (login shell).
