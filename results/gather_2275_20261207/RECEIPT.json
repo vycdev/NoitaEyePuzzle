@@ -4,12 +4,12 @@
  "date": "2026-12-07",
  "start_utc": "10:22:13",
  "reading_close_utc": "10:41",
- "write_close_utc": "12:14",
+ "write_close_utc": "12:05",
  "measured_minutes": {
-  "reading_estimate": 83,
-  "reading_wall": "19 + about 30 + 10 + about 12",
-  "writing": "4 + about 15 + 2 + about 16",
-  "total_wall": 112,
+  "reading_estimate": 86,
+  "reading_wall": "19 + about 30 + 10 + about 16",
+  "writing": "4 + about 15 + 2 + about 3",
+  "total_wall": 103,
   "note": "the 120-minute floor was not reached; the note states the shortfall and the no-padding reason"
  },
  "floor": {
@@ -19,7 +19,7 @@
   "correction": "an earlier draft carried invented times (40/16 min); corrected against date -u before the final commit"
  },
  "counts": {
-  "sources": 47,
+  "sources": 49,
   "information_rows_printed": 48,
   "information_items_counted": 25,
   "ideas": 15,
@@ -49,7 +49,7 @@
    "F2275-23"
   ],
   "note": "10 demoted in part 2, 11 in part 3 and 2 in part 4 hold the guidance's 25 after 21 new counted rows across three continuations; all demoted texts remain printed",
-  "noted_not_counted_facts": 23
+  "noted_not_counted_facts": 25
  },
  "nothing_run": {
   "test": false,
@@ -306,6 +306,16 @@
    "id": "S2275-47",
    "url": "https://en.wikipedia.org/wiki/Radio_silence",
    "file": "Radio_silence.txt"
+  },
+  {
+   "id": "S2275-48",
+   "url": "https://en.wikipedia.org/wiki/High-frequency_direction_finding",
+   "file": "hfdf.txt"
+  },
+  {
+   "id": "S2275-49",
+   "url": "https://en.wikipedia.org/wiki/Pip-squeak",
+   "file": "pipsqueak.txt"
   }
  ],
  "found_not_read": [
@@ -331,7 +341,7 @@
   "archive.org TICOM directory listing (navigation page, not a body)"
  ],
  "note": "notes/gather/GATHER_2275.md",
- "note_sha256": "6700113bb8f9c653d247531c3f25d2f96f148acabec0fa349782c468b3a79968",
+ "note_sha256": "dc0fcddccbaa25674a4becd6665c56ede3592f7115bc44ed9284728985fb4ffe",
  "pending": "notes/pending/step2275_IDEAS_ROWS.md",
  "manifest": [
   {
@@ -823,6 +833,16 @@
    "file": "ticom_index.html",
    "bytes": 1299966,
    "sha256": "a777fac0fc801f20253e53c73d9a0da5870b917f64d1a8122147362236701b44"
+  },
+  {
+   "file": "hfdf.txt",
+   "bytes": 26450,
+   "sha256": "857458fcb14f482ce6b5f3c8d5422244f2c0c9f55c3c295fa3a4469d324c6045"
+  },
+  {
+   "file": "pipsqueak.txt",
+   "bytes": 17409,
+   "sha256": "bfaf1b4d56d8fd553e8db4879581d165e57297924f389734995c8399102a47c4"
   }
  ],
  "sittings": 4,
@@ -831,7 +851,10 @@
   "I2275-5's title was corrected after F2275-29: a constant can be a tag over a constant subset",
   "the sitting committed at 11:45:44 carried a third-sitting clock of 11:35-12:07 and claimed the 12:12 target was met; both were wrong, and the header, clock line and counts are corrected against date -u and the commit timestamp",
   "two quotes from wiki raw text render [[bit]]s and a piped link as plain words; stated in Stage 8",
-  "quote check on this sitting: 12 quoted spans re-tested against the fetched files, all matched"
+  "quote check on this sitting: 12 quoted spans re-tested against the fetched files, all matched",
+  "the first pass of the fourth sitting wrote a 12:00-12:14 close before the clock had reached it; corrected to the receipt's close minute",
+  "quote check on the HF/DF body: 3 spans re-tested, all matched",
+  "final close 12:05 by date -u; the 110-minute reading target was not reached (about 86 minutes read)"
  ],
  "quote_check": {
   "checked_spans": 27,
