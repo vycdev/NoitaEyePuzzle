@@ -38,8 +38,10 @@ All times are `date -u` readings, not file times.
 | ~23:00 | 3 Swapper | Wikipedia article (raw): terminals and Watchers, no cipher |
 | ~23:02 | 2 ESA | Something Awful LP thread page 9: Hempuli's 2016-04-18 statement on the alien language, the "somewhat confused" design and the obscurity tuning; page 9's earlier posts |
 | ~23:04 | 2 ESA | Thread pages 6–8 checked for further dev posts: none on the language (page 6 has the LP's Outpost episode with Hempuli discussing decisions, no transcript) |
+| ~23:05 | 2 ESA | Thread pages 1–5 checked: page 3 relays the maker's "George Melons" answer ("both are space games"); pages 1–2/4–5 have no developer statement on the language |
+| ~23:11 | 3 Swapper | 2013 "Hidden Cipher Texts" thread read whole on both pages: no developer-badged post; "array of strings" is the player's inference from Jubert's prior-day post |
 | ~23:06 | refusals | StrategyWiki and Giant Bomb (Cloudflare), `en.namu.wiki` (Cloudflare), an HG101 guessed URL (404), blog month-archive parameters (latest posts only) |
-| ~23:08 | background | The Stack 2025-06-15 ESA post (reputation for a secret layer, not reached); Honest Gamers review date corrected to 2017-12-28 |
+| ~23:08 | background | The Stack 2025-06-15 ESA post (reputation for a secret layer, not reached); Outsider Gaming 2025-07-07 list (ESA/Noita/TUNIC framing); Honest Gamers review date corrected to 2017-12-28 |
 | ~23:12 | note | Fourth-session edits: sources 91–94, F2290-14/-16/-27/-28/-30 extended, I2290-10, counts, summary, refusals, quotes |
 | ~23:19 | finish | 110 minutes of step wall-clock reached at 23:19; note, manifest, budget, research map, commit and push |
 
@@ -71,14 +73,14 @@ NamuWiki via Wayback, GameFAQs, Steam achievement names, Kloonigames search, the
 refusals or nothing new, and no page was opened merely to fill the clock.
 
 **Session 4** (22:56–23:19 UTC) started from the committed note and read only new bodies: the Kloonigames
-prototype index, Wikipedia's *The Swapper* article, the Something Awful Let's Play thread's page 9 (the maker's 2016
-statement), pages 6–8 checked for further developer posts, and a 2025 player blog. That is about **15 minutes of
-reading** (22:57–23:12), bringing the step's measured reading to roughly **93 minutes**. The continuation's condition —
+prototype index, Wikipedia's *The Swapper* article, the Something Awful Let's Play thread's pages 1–9 (the maker's 2016
+statement and his "George Melons" answer), a 2025 player blog and a 2025 list article. That is about **17 minutes of
+reading** (22:57–23:14), bringing the step's measured reading to roughly **95 minutes**. The continuation's condition —
 finish after 110 minutes of step wall-clock have passed — was met at 23:19 UTC; the 120-minute reading floor was not, and
 that shortfall is stated rather than padded. The fourth session's remaining routes were refusals (Cloudflare on
 StrategyWiki, Giant Bomb and `en.namu.wiki`; one 404) or a blog parameter that served only the latest posts.
 
-All fetched bodies stay under `generated/gather_2290/` (about 24 MB); nothing exceeded the 1 GiB deletion threshold, so
+All fetched bodies stay under `generated/gather_2290/` (about 25 MB); nothing exceeded the 1 GiB deletion threshold, so
 nothing was deleted.
 
 ## Refusals

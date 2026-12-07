@@ -18,7 +18,7 @@ built a cipher for the nine bodies.
 Clock: start **2026-12-07 21:29:55 UTC**, hard stop **2026-12-08 00:29:55 UTC**, with a 120-minute reading floor and a
 180-minute stop. The step ran in **four sessions the same day** (21:29–22:04, 22:04–22:40, 22:33–23:00 and 22:56–23:22
 UTC: every continuation started from the committed note and read only new bodies, and the fourth session stopped after
-110 minutes of step wall-clock had passed at 23:19, with about 93 minutes of measured reading in total; the receipt
+110 minutes of step wall-clock had passed at 23:19, with about 95 minutes of measured reading in total; the receipt
 states the shortfall plainly). Clock samples, the
 reading/writing split and the sources read are in
 [`CHECKPOINTS.md`](../../results/gather_2290_20261207/CHECKPOINTS.md). Reading was done on public no-login pages, one or
@@ -307,9 +307,11 @@ The 2013 claim conflated them.
 thread: the Watchers "aren't especially designed with completionists in mind, because at various stages they will change
 what they're thinking, and the only way to know this has happened is to regularly check your map … Watchers change when we
 need them to change; text logs are positioned where they make sense in the story". He calls it "a conscious decision".
-That is a statement about the **authored** changes. No maker statement specifically about the random display was found;
-the nearest is a player's paraphrase in the 2013 cipher thread, "One of the developers mentioned yesterday … No hidden
-messages there, just an array of strings", whose original post could not be located.
+That is a statement about the **authored** changes. No maker statement specifically about the random display was found.
+The 2013 cipher thread's "One of the developers mentioned yesterday … No hidden messages there, just an array of strings"
+is now resolved: the full two-page thread was read in the fourth session, and it contains **no developer-badged post**.
+"Yesterday" is Jubert's 2013-05-31 Watcher #9 post, and "just an array of strings" is the **player's own inference** from
+it, not a quotation of the developer (S2290-38, ○).
 
 **Second pass: the authored layer has a size, and the log labels its own change.** Jubert's own May 2013 devlog for the
 game's site (read through a Wayback capture) budgets the writing as "a minimalist, text-only 3,000-word script" that
@@ -362,7 +364,7 @@ outside tile artists, not a glyph designer.
 | ESA script, why and how hard | **Diegetic, and tuned late in both directions.** 2016-04-18: "thematically weird to return to normal text as you get deeper to the obscure puzzles"; the alien-ending design "ended up somewhat confused, because I was at first going all-in with making it very obscure … but then got afraid that no-one would see said content and added more hints"; the language "would of course have been equally annoying" regardless. | [S2290-91](#sources) (Let's Play thread, page 9) |
 | ESA hidden strings | A player reports "Hampuli confirmed that it's just an easter egg" (2015-05-07); no first-party post found. | [S2290-5](#sources) (I found a thing thread) |
 | Swapper text changes | Tom Jubert [developer], 2013-05-31: Watchers "change when we need them to change; text logs are positioned where they make sense in the story"; a conscious choice. | [S2290-17](#sources) (Watcher #9 thread) |
-| Swapper "cipher" | **No statement found.** Routes tried: Facepalm's site and 2013 blog (S2235-2/3), Jubert's two post-mortems and dev diary (S2238-49/50/53), Harjola's 2013–21 accounts and talks (S2235-15/18, S2238-35), the 2013 thread, and today's searches for the paraphrase's original post. | dated negatives |
+| Swapper "cipher" | **No statement found; the paraphrase is not one.** The full 2013 thread (read fourth session) has no developer-badged post; "one of the developers mentioned yesterday" refers to Jubert's 2013-05-31 Watcher #9 post, and "just an array of strings" is the player's inference. Routes tried: Facepalm's site and 2013 blog (S2235-2/3), Jubert's two post-mortems and dev diary (S2238-49/50/53), Harjola's 2013–21 accounts and talks (S2235-15/18, S2238-35), the 2013 thread, and searches for an original post. | dated negatives |
 | Crayon | **No hidden text, so no statement.** The only "secret" in Purho's Crayon postmortem is the joke "what's the secret at winning at the IGF" (held at S2238-26). | held |
 | ESA script, second pass | **Speed and obscurity.** 2015-04-23: "I'm going to update some of that stuff tomorrow to make parts of it a bit obscure". 2015-06-12: the clock numberings "started off as a bug but I left it in to make the puzzle stuff intentionally more obtuse". 2015-06-13: "Here's the Z" (image link) and "MYSTERY PRESERVED!!". | [S2290-48](#sources), [S2290-49](#sources) |
 | ESA hint chain | **Gated hints.** 2016-02-14: "If you have done the asteroid ending, the room with 100 in it should have another hint about where to apply the crown"; 2016-05-01: the alien ending "quite literally just adds 100%" to completion, and "some of the plot flags are really obscure though and easy to miss". | [S2290-53](#sources) |
@@ -386,8 +388,8 @@ outside tile artists, not a glyph designer.
 
 ## Counts
 
-**New bodies read: 82** (▲ S2290-1…-34 in the first session, S2290-47…-73 in the second, S2290-74…-90 in the third,
-S2290-91…-94 in the fourth; -94 is background and feeds no item); **already-credited bodies re-read: 11** (○
+**New bodies read: 83** (▲ S2290-1…-34 in the first session, S2290-47…-73 in the second, S2290-74…-90 in the third,
+S2290-91…-95 in the fourth; -94 and -95 are background and feed no item); **already-credited bodies re-read: 11** (○
 S2290-35…-43, -45, -46); **refused routes: 15, one row** (✕, extended again in the fourth session). **Counted information
 items: 34** — no new row was opened in the fourth session to stay inside the item budget; the maker's 2016 statement and
 the two catalogue bodies extend existing rows instead (F2290-14, -16, -27, -30). **Unrun ideas: 10** (I2290-10 added).
@@ -395,7 +397,7 @@ About twenty further Hempuli game pages were
 read at description level and are listed as background without credit; six ESA-tagged blog posts are counted once through
 the tag archive that links them, and the Steam news feed is one body of 60 items. Reading ran about **31 minutes** in the
 first session, about **25 minutes** in the second, about **38 minutes** in the third (22:34–23:12 UTC, new bodies only)
-and about **15 minutes** in the fourth, for roughly **93 minutes** in total — below the 120-minute reading floor, though
+and about **17 minutes** in the fourth, for roughly **95 minutes** in total — below the 120-minute reading floor, though
 the fourth session finished after 110 minutes of step wall-clock had elapsed at 23:19 UTC as the continuation required.
 No page was opened merely to fill the clock; the fourth session's remaining routes were refusals (Cloudflare on three
 wikis, one 404) or a blog archive parameter that served only the latest posts.
@@ -484,14 +486,15 @@ wikis, one 404) or a blog archive parameter that served only the latest posts.
 | S2290-88 ▲ | [Eurogamer, "The Swapper review", 2013](https://www.eurogamer.net/the-swapper-review), read 2026-12-07 | The story and puzzle paragraphs: "concerned not so much with aliens and gadgetry, but the effects these things have on the soul"; the Braid comparison; no mention of hidden text, the Watchers' display or a cipher. |
 | S2290-89 ▲ | [PC Gamer, "The Swapper review", 2013](https://www.pcgamer.com/the-swapper-review/), read 2026-12-07 | The story and verdict paragraphs: "Delivered through the many terminals littering the space station Thebeus"; "Low-key, effective storytelling and a hyperfocus on puzzles … less is more"; no mention of hidden text or a cipher. |
 | S2290-90 ▲ | [Cheatbook, "The Swapper Cheats, Tips for Puzzles and Secrets", Cheatbook-DataBase 2026, read 2026-12-07](https://cheatbook.de/files/theswapper.htm) | The route sections and "Satellite and Solar Panel Order for Watcher Readings": the same stones give distinct Memory Log entries at different story states (27 and 28 separately; 32–37 before the final panel release; 38–43 after; then 44–51 on revisits), and "Secrets: The Ten Hidden Messages from Home". |
-| S2290-91 ▲ | [Something Awful Forums, "Metroid? What's that? Let's Play Environmental Station Alpha!", page 9, posts 2016-04-17/18](https://forums.somethingawful.com/showthread.php?noseen=0&pagenumber=9&perpage=40&threadid=3757968) | The page's Hempuli posts, including the 2016-04-18 statement on why the alien language fills the postgame, the design being "somewhat confused", obscurity dialled up then hints added; the player's "impenetrable" complaint; the Final Fantasy X Primers / La-Mulana Rosetta-tablet / translation-powerup suggestions. This resolves the earlier Anubis refusal on page 9. |
+| S2290-91 ▲ | [Something Awful Forums, "Metroid? What's that? Let's Play Environmental Station Alpha!", pages 3, 6–9, posts 2016-01-20 to 2016-04-18](https://forums.somethingawful.com/showthread.php?noseen=0&pagenumber=9&perpage=40&threadid=3757968) | The page 9 Hempuli posts, including the 2016-04-18 statement on why the alien language fills the postgame, the design being "somewhat confused", obscurity dialled up then hints added; the player's "impenetrable" complaint; the Final Fantasy X Primers / La-Mulana Rosetta-tablet / translation-powerup suggestions. Page 3 relays the maker's own answer on the hidden "George Melons" name: "I've no idea why that of all things but I guess 2012 me just thought, heh, both are space games." Pages 1–8 carry no further developer statement about the language (page 6 mentions the Outpost episode where he discusses decisions, with no transcript). This resolves the earlier Anubis refusal on page 9. |
 | S2290-92 ▲ | [Kloonigames, "Big List o' Games", read 2026-12-07](https://www.kloonigames.com/blog/games) | The whole index: forty prototypes, title links only, "Here's a list of all the prototype games that I've created"; no title or line advertises a code, secret message or alphabet. |
 | S2290-93 ▲ | [Wikipedia, "The Swapper", raw wikitext, read 2026-12-07](https://en.wikipedia.org/wiki/The_Swapper) | The whole article: gameplay, plot, development and reception; "The plot is slowly revealed through messages on data terminals and the Watchers on the station"; no cipher, hidden text or post-merge display. |
 | S2290-94 ▲ | [The Stack, "Environmental Station Alpha", 2025-06-15](https://www.wurb.com/stack/2025/06/15/environmental-station-alpha) | The whole post and its comment: a player cites the game's reputation "alongside the likes of Tunic and Animal Well for its secret puzzle layer" and has not reached it. Background only; nothing about writing, so it feeds no item. |
+| S2290-95 ▲ | [Outsider Gaming, "6 Multi-layered Games With Hidden Content After the Main Story", 2025-07-07](https://outsidergaming.com/games-with-hidden-post-game-content) | The article's six entries: the ESA paragraph ("cryptic terminals, coded alien language … players have taken notes in real life, deciphered languages by hand") and the Noita paragraph ("cryptic symbols … left for the player to decipher"); TUNIC's invented glyph manual. Background: a 2025 genre framing, no new maker statement and nothing about how any text was made. |
 | S2290-35 ○ | [Steam guide, "Alien Language Cypher", 2015-04-26](https://steamcommunity.com/sharedfiles/filedetails/?id=432988231) | Re-read whole: the table page, the Z-rune thanks, the comments, Hempuli's "Way cool!". Already S2213-10. |
 | S2290-36 ○ | [Steam guide, "Comprehensive Postgame Guide", 2015-06-04](https://steamcommunity.com/sharedfiles/filedetails/?id=455408513) | Re-read whole: the eagle, the four scenery letters, `MWYA`, the maze, `ESA` and the thirteen eye-confirmed signs. Already S2213-11. |
 | S2290-37 ○ | [Teikari, "Environmental Station Alpha – post-release thoughts", 2015-05-22](https://www.hempuli.com/blog/index.php?rule=id&ruleid=283) | Re-read whole: the secret-puzzle section and the "many eyes" caption; no mention of the alphabet. Already S2238-23. |
-| S2290-38 ○ | [Steam discussion, "Hidden Cipher Texts // Meaning?", 2013-06-01, 18 comments, pages 1–2](https://steamcommunity.com/app/231160/discussions/0/846954921890218744/) | Re-read both pages: the claim, the alphabet-recital "clue", the changing-text reports, the screenshots and the 2017 random-character construction. Held in DEV_STATEMENTS. |
+| S2290-38 ○ | [Steam discussion, "Hidden Cipher Texts // Meaning?", 2013-06-01, 18 comments, pages 1–2](https://steamcommunity.com/app/231160/discussions/0/846954921890218744/) | Re-read both pages whole in the fourth session: the claim, the alphabet-recital "clue", the changing-text reports, the screenshots, the 2017 random-character construction, and **no developer-badged post**; "one of the developers mentioned yesterday" is Jubert's 2013-05-31 post and "just an array of strings" is the player's inference. Held in DEV_STATEMENTS. |
 | S2290-39 ○ | [TV Tropes, *Environmental Station Alpha*](https://tvtropes.org/pmwiki/pmwiki.php/VideoGame/EnvironmentalStationAlpha), read through the 2026-11-09 Wayback capture | Re-read the Easter Egg, Shout-Out, Guide Dang It and Bragging Rights sections: the George Melons and "That's it, folks!" strings, the glitch mode, the eye motif. Already S2259-28. |
 | S2290-40 ○ | [TV Tropes, *The Swapper*](https://tvtropes.org/pmwiki/pmwiki.php/VideoGame/TheSwapper), read through the 2026-10-29 Wayback capture | Re-read the Watcher and ending entries: the 124-orb dialogue change. Already S2259-39. |
 | S2290-41 ○ | [GameFAQs, *The Swapper* Log/Message List](https://gamefaqs.gamespot.com/vita/821408-the-swapper/faqs/72074), 2014-08-05, updated 2015-07-30 | Re-read the 23 Logs and 10 Messages; all English documents. Already S2259-17. |
@@ -510,6 +513,11 @@ Two Kloonigames pages were read at listing level in the third session and decide
 and the **"20 Years of Kloonigames"** post of 2026-09-08, whose maker remarks — "I don't know if any human is reading this",
 "an act of human resistance to keep this blog running" — are about blogging to an unseeable audience, not about text inside
 a game.
+
+Two Jubert interviews were read at the end of the fourth session and decide nothing new: the 2014 Gameverse Q&A (its
+questions cover narrative design in FTL, Penumbra and The Swapper without a hidden-text claim) and the 2016 National
+Centre for Writing interview, whose only relevant line is that on *The Swapper* "95% of the game is done before I come
+onboard" — narrative layered onto a finished game, not a cipher.
 
 ## Information
 
@@ -604,11 +612,18 @@ F2290-30 gains the 2016 account of the **same reversal** seen in the 2015 podcas
 very obscure … but then got afraid that no-one would see said content and added more hints", with the design "somewhat
 confused" as a result (S2290-91). F2290-14 gains Wikipedia's neutral summary that the plot "is slowly revealed through
 messages on data terminals and the Watchers on the station", with no cipher (S2290-93). F2290-16 gains the maker's own
-prototype index of **forty titles**, none advertising a code, alphabet or hidden message (S2290-92). F2290-28 gains an
+prototype index of **forty titles**, none advertising a code, alphabet or hidden message (S2290-92). F2290-5 gains the
+maker's own explanation of the hidden "George Melons" name, relayed in the Let's Play thread — it is a Space Station 13
+sprite credit, and "I've no idea why that of all things but I guess 2012 me just thought, heh, both are space games"
+(S2290-91): the hidden names are **personal references with no message**, chosen on a whim. F2290-28 gains an
 aside from the same 2015 post-mortem, read again for the eye: under a replaced boss image he writes "I'm not sure why the
 game has so many eyes" — the maker's eye motif is **habitual and unexplained by him**, not a designed symbol system
 (S2290-37, ○). F2290-30 gains his comparison of the postgame to "people eventually figure[ing] out stuff like the secret
 stars in Braid", and his admission that he "initially didn't plan to include this much post-endgame content" (S2290-37, ○).
+F2290-31 gains the **unannounced** character of the 2024 inscription: the 2024-10-11 port announcement and the maker's
+own 2024-10-23 blog post list only achievements, Mac/Linux and Steam Deck support, gamepad support, bugfixes, 60 FPS and
+the Steam Overlay — no new content, no letters, no pillars (S2290-66, S2290-47, both ○). The maker wrote on the old
+statue without announcing it.
 
 ## Ideas (unrun; each has a prediction and a cost)
 
@@ -630,8 +645,10 @@ None was run. Each predicts something about the published eye glyphs or how they
 
 ## Found, not read
 
-- **The original developer post paraphrased in the 2013 Swapper thread** ("No hidden messages there, just an array of strings"). The paraphrase is in S2290-14's sibling thread; the original could not be located through Steam's own search
-  or a web search. It is recorded as a paraphrase, not a quote.
+- **The developer post paraphrased in the 2013 Swapper thread** — now resolved, not outstanding: the full two-page thread
+  was read in the fourth session and has no developer-badged post. "One of the developers mentioned yesterday" is Jubert's
+  2013-05-31 Watcher #9 post, and "No hidden messages there, just an array of strings" is the player's own inference, not
+  a quotation. It is recorded as a paraphrase of a developer statement that does not exist in that form.
 - **The r/noita comment identifying Noita's cave doodle as a *Crayon Physics Deluxe* background.** Reddit served a
   JavaScript shell to every endpoint tried, so the comment is found, not read; the wiki (S2290-62) instead calls the
   doodle a memorial for a band and a friend. The two identifications are not reconciled here.
