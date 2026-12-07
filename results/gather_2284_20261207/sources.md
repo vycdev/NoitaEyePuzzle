@@ -11,3 +11,16 @@
 
 Refused/unread (dated in the note): FUP hosts (Anubis), openedition (Anubis), valdoise (Anubis), Saarland
 repository (403), Lowe 1998 (not available), Telma (maintenance), Indre (script only), Gross monograph (no open copy).
+
+Second sitting (continuation 1):
+10. S2284-10  UZH ad fontes, "Thuner Missivenbestand, Chirograph": https://www.adfontes.uzh.ch/33110/training/deutsche-transkriptionsuebungen/thuner-missivenbestand-chirograph
+11. S2284-11  Bertrand/Mineo/Riviere, "Le chirographe: un art du contrat au Moyen Age" (2022), ORBilu: https://orbilu.uni.lu/bitstream/10993/52290/1/BERTRAND-MINEO-RIVIERE_2022P.E.M_Ep3.pdf
+12. S2284-12  L. Verriest, "Les devises des chartes-parties des greffes scabinaux de Tournai", BCRH 75 (1906) 7-15 (IA scan): https://archive.org/details/bulletindelacom11unkngoog
+13. S2284-13  [Tassin/Toustain], Nouveau traite de diplomatique I (1750) 356-381: https://archive.org/details/b30454578_0001
+14. S2284-14  Archives de l'Etat, Inventaire des archives de la ville de Nivelles (BE-A0542): https://agatha.arch.be/data/ead/BE-A0542_707376_708977/annexes/BE-A0542_707376_708977_fre.ead.pdf
+15. S2284-15  TNA Discovery catalogue (API sample): https://discovery.nationalarchives.gov.uk/
+16. S2284-16  Gross, Visualisierte Gegenseitigkeit, front matter + contents: https://www.mgh.de/storage/app/media/Blog-PDF/Gross_Inhalt.pdf
+17. S2284-17  Deutsches Rechtsworterbuch, Kerbbrief / Kerbzettel: https://drw-www.adw.uni-heidelberg.de/drw-cgi/zeige?index=lemmata&term=Kerbbrief
+
+Refused in the second sitting: Persee docAsPDF (Altcha), ORBilu 53326/64408 (restricted), Academia (403),
+Brepols (403), DPEJ (Cloudflare), Gredos (HTML), openedition (Anubis), Saarland repository (Anubis).

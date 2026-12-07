@@ -10,8 +10,9 @@ once, with a placement test), **I2275-7** (folded into I2280-7: both are "a chec
 I2280-7 carries the attestation), **I2278-5** (folded into I2281-1, whose prediction already places the first
 divergence right after the head), **I2274-20** (deferred: needs published images), **I2270-1** (no stated
 prediction about the glyphs), and **I2263-14** and **I2264-4** (both rest on a shorthand inventory the record does
-not have). Below the twenty: this step's **I2284-1** and **I2284-2** (a devise's graphic break; which half the
-office kept) and step 2276's seven, held until their slots are ranked. Nothing was run; **every entry is unrun**.
+not have). Below the twenty: this step's **I2284-1**, **I2284-2** and **I2284-3** (a devise's graphic break; which
+half the office kept; a series mark rather than one shared label) and step 2276's seven, held until their slots are
+ranked. Nothing was run; **every entry is unrun**.
 
 1. **I2281-1** (unrun, with I2281-9 merged) — The head is a devise, not a text: a short word written once between
    two copies and cut through, belonging to neither body and meaningless on one half. The shared run is short,
