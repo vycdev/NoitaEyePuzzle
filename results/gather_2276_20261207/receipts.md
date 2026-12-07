@@ -15,10 +15,17 @@ file was opened, hashed, searched or measured. Note: `notes/gather/GATHER_2276.m
 | stage 3 (canon tables) | 12:36–12:50 |
 | stage 4 (what a gap means) | 12:50–13:10 |
 | stage 5 (marginal apparatus) | 13:10–13:30 |
-| stage 6 (references) | 13:30–13:45 |
-| writing | 13:45–14:10 |
+| stage 6 (references) | 13:30–13:38 |
+| session 1 last commit | 13:38 |
+| stage 7 (Robertson, continuation) | 13:39–13:47 |
+| writing (continuation) | 13:48–14:12 |
 
-Reading ≈ 101 min by the clock, of which seventeen printed pages were examined image by image; the brief's 120-minute reading floor was not met (about 19 minutes short) and that is recorded, not padded. Writing ≈ 25 min.
+Reading, measured by `date -u`: session 1 read from 12:04 to its last commit at 13:38, so **at most 94 min**
+and some of that was writing; session 2 read 13:39–13:47 (**8 min**, one page image). Total reading is
+therefore between about 90 and 102 minutes by the clock. The earlier note claimed reading to 13:45 and writing
+to 14:10, which is later than the clock at commit; that claim is superseded here. The brief's 120-minute
+reading floor was **not** met, by at least 18 minutes, and the shortfall is recorded, not padded. Writing this
+session ≈ 24 min (13:48–14:12).
 
 ## Requests made (polite, generic client `research-reader/1.0`, a few at a time)
 
@@ -32,6 +39,11 @@ Reading ≈ 101 min by the clock, of which seventeen printed pages were examined
 - Refused or empty: `horizontallinesy0000unse` (HTTP 401), `degruyterbrill.com` DOI 10.1515/9783110625844-003
   (HTTP 202, empty), `codexsinaiticus.org` (no response), `newadvent.org/cathen/07145a.htm` (404),
   `cora.ucc.ie` PDF (200 but image-only).
+- Continuation session: `archive.org/advancedsearch.php` (two queries), `archive.org/metadata/` for
+  `synopsisoffourgo0000unse_h1z4`, `synopsislatinaqu0000unse`, `qparallelssynops0000klop` and
+  `harmonyofgospels00robeuoft`; `archive.org/download/harmonyofgospels00robeuoft/harmonyofgospels00robeuoft_djvu.txt`
+  and `/page/n46_w800.jpg`, `/page/n73_w800.jpg`. The three modern items returned
+  `access-restricted-item: true` and their text downloads returned nothing.
 
 ## Files kept under ignored `generated/gather_2276/` (SHA-256, first 16 hex)
 
@@ -55,22 +67,24 @@ Reading ≈ 101 min by the clock, of which seventeen printed pages were examined
 | h40.jpg, h43.jpg (Huck pp. 34, 37) | 476472, 589240 | a1a38fc4d8b30f94, (see `shasum` log) |
 | s221.jpg, s228.jpg (Stevens pp. 206, 213) | 112253, 95559 | 7864452d97506a9e, 8cc9043de143a445 |
 | gp40.jpg, gp41.jpg (Throckmorton pp. 9, 10) | 211828, 182653 | (see `shasum` log) |
-| h43.jpg (Huck p. 37) | 589240 | (see `shasum` log) |
-| rb_127.jpg (Rushbrooke p. 114A) | 257007 | (see `shasum` log) |
 | rb_t3.jpg (Rushbrooke p. 100) | 268177 | 8c04081009a982a4 |
 | rb_127.jpg (Rushbrooke p. 114A) | 257007 | (see `shasum` log) |
+| robe.txt (Robertson OCR) | 931711 | 7e68db40dd1ab65a |
+| robp26.jpg (Robertson p. 26) | 470995 | 835abe78361489f7 |
 | W529.html, W532.html | 16504, 16346 | 2ce4f43cd44755e5, 5b3aa042051219cc |
 
 Total kept: about 16 MB. Deleted this run: `mullins1.pdf` (52 MB, no text layer), `hast3.txt` (7 MB, wrong
 volume), `tis2.txt` (1884 Tischendorf OCR, broken mapping), `westcott.txt` (canon history, not used), the
-Gospel Parallels catalogue HTML set, the blank-page image, and the error pages. Nothing above 1 GiB; no bulk
-copy of any book retained.
+Gospel Parallels catalogue HTML set, the blank-page image, and the error pages. Deleted in the continuation:
+`maur.txt` (a 0-byte failed fetch) and `rob26.jpg` (the half-title leaf). Nothing above 1 GiB; no bulk copy of
+any book retained.
 
 ## Verification performed
 
 - Every quotation in the note was re-checked against the saved OCR text or against the page image it came
   from; the two index quotations (Table I legend, and its row for p. 5) were read from the table pages
-  themselves.
+  themselves. The Robertson quotations were checked against `robe.txt`, and the description of its p. 26
+  (single full-width column, centred citations, no rules or blanks) against the page image `robp26.jpg`.
 - `python scripts/check_artifact_budget.py` run on the staged changes (see commit message for its result).
 - No edit to `notes/IDEAS.md`, `README.md`, `AGENTS.md`, `data/research-map.json` or `research-map.html`; the
   research-map build was not run; `notes/pending/step2273_IDEAS_ROWS.md` left untouched.

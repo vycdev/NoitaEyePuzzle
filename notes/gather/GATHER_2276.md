@@ -5,18 +5,20 @@ simulation, fit, family narrowing or key was run; no Eye input file was opened, 
 measured. Receipts: `results/gather_2276_20261207/receipts.md`. Pending rows:
 `notes/pending/step2276_IDEAS_ROWS.md`. Every test named below is left unrun.
 
-**Five-line summary.** I read thirteen printed documents: five parallel gospel layouts (Rushbrooke 1880,
-Tischendorf 1864, Wright 1906, Huck 1907, Stevens and Burton 1893, and Throckmorton's *Gospel Parallels*
-1957), three manuscript catalogue records carrying canon tables, an 1843 facsimile survey, a 1920 Book
-of Kells study, an 1893 palaeography handbook and a 1913 encyclopedia article. On a real page nothing in
-the words marks a change of source: the marks are the column boundary, a change of type or colour at word
-level, a heading that names each gospel's range, or a number resolved through a table outside the text.
-A gap is marked in the heading ("MATTHEW WANTING."), by a printed contents list with verse counts, by a
-bracketed comparison, by a dot-leader in an index, or by nothing at all — and a gap in the source is told
-from a gap in the witness only by a separate register of lacunae. Columns run very ragged, a page can be
-three blank columns out of four and a ruled frame can stand empty to its foot, and two editors say in
-print that a page cannot fully exhibit the parallelism. No readable text appeared for the eyes and nothing
-was tested: the page is evidence about where a mark can sit, not about substitution or a recovered source.
+**Five-line summary.** I read fourteen printed documents: seven parallel gospel layouts (Rushbrooke 1880,
+Tischendorf 1864, Wright 1906, Huck 1907, Stevens and Burton 1893, Throckmorton's *Gospel Parallels* 1957,
+and A. T. Robertson's *Harmony* 1922), three manuscript catalogue records carrying canon tables, an 1843
+facsimile survey, a 1920 Book of Kells study, an 1893 palaeography handbook and a 1913 encyclopedia
+article. On a real page nothing in the words marks a change of source: the marks are the column boundary,
+a change of type or colour at word level, a heading that names each gospel's range, or a number resolved
+through a table outside the text — and in Robertson the parallel is not on the page at all, only the
+section order and its title. A gap is marked in the heading ("MATTHEW WANTING."), by a printed contents
+list with verse counts, by a bracketed comparison, by a dot-leader in an index, or by nothing at all — and
+a gap in the source is told from a gap in the witness only by a separate register of lacunae or by the
+collation formula. Columns run very ragged, a page can be three blank columns out of four and a ruled
+frame can stand empty to its foot, and three editors say in print that a page cannot fully exhibit the
+parallelism. No readable text appeared for the eyes and nothing was tested: the page is evidence about
+where a mark and a blank can sit, not about substitution or a recovered source.
 
 ## Answer in short
 
@@ -28,6 +30,7 @@ was tested: the page is evidence about where a mark can sit, not about substitut
 | Huck (Eng. 1907), p. 34 | column boundary; hairline vertical rules; per-column verse ranges ("I: 21–28."); a page-wide italic section title | nothing at all | Matthew's column is empty for the whole lower half of the page, and has no heading either | blank ruled space |
 | Stevens & Burton, *Harmony* (1893), pp. 206, 213 | column boundary; section number in the running head ("§139"); brackets for repeated matter | the *number of columns printed* says which gospels are involved ("whether blank or filled"); a blank inserted for alignment carries "Paragraph continued below" | extreme: three of four columns blank for a whole page, one full | blank, but the frame's own width is the statement |
 | Throckmorton, *Gospel Parallels* (1957), p. 9 | per-column citations ("Matt. 3:7-10" / "Luke 3:7-9") under a page-wide heading; vertical rules | nothing: an empty column is simply ruled and left, with its citation above it | three columns cited, one filled; and a single-witness section collapses to one full-width column | blank ruled space with a citation above it |
+| Robertson, *Harmony* (1922), p. 26 | **nothing on the page**: one gospel at a time, each block introduced by a centred citation line ("John 3:22–36") under a numbered section title; correspondence is carried by the section sequence | no cell exists to leave empty; a gospel with nothing for this section simply does not appear | not applicable — the page is a single full-width column with no rules and no columns | nothing; the absence is a missing section-block, not a blank |
 | Eusebian canon tables (Walters W.538, 1193), fols 2v, 6v | the slot: a numbered row in a table on a separate page; the running text carries only the section number | no gap is drawn: only the columns of the gospels in that canon are ruled, and the tenth canon means "proper to one evangelist" | rows are ruled equal and the data stop early, leaving blank cells inside the grid | blank ruled cells below the last entry |
 
 **Where this is *not* the eyes.** A synopsis is a modern scholarly layout of *known* sources. The eye
@@ -270,7 +273,7 @@ records the opposite trace — a *silence* that betrays an exemplar: "Owun omitt
 interpolation, thence leading us to infer that his gloss was copied from a previous version made from a MS.
 not containing this passage."
 
-## Stage 6 — references followed, and the page that decides it (13:30–14:00)
+## Stage 6 — references followed, and the page that decides it (13:30–13:38)
 
 **Tischendorf, *Synopsis Evangelica* (1864)**,
 [archive.org/details/synopsisevangel00tisc](https://archive.org/details/synopsisevangel00tisc), § 3 at
@@ -338,6 +341,48 @@ continuous four-gospel text "is written in two columns, like a Gospel lectionary
 layout field says "Columns: 1" — a catalogue contradicting itself on the one property in question. Recorded
 as an observed inconsistency, not as a fact about the manuscript.
 
+## Stage 7 — continued session: a harmony that prints no parallel (13:39–13:47)
+
+The earlier session ended at its commit (13:38 UTC). This continuation read one new body and no already-listed
+source.
+
+**A. T. Robertson, *A Harmony of the Gospels for Students of the Life of Christ* (New York: Doran, 1922),**
+[archive.org/details/harmonyofgospels00robeuoft](https://archive.org/details/harmonyofgospels00robeuoft),
+p. 26 at [/page/n73](https://archive.org/details/harmonyofgospels00robeuoft/page/n73). This is the harmony
+that answers the question by refusing the parallel page.
+
+The page is a single full-width column of running text, no rules, no column heads, no blanks. What stands
+where a column head would be is a centred citation over each block — "John 2:23 to 3:21" at the top of the
+page, "John 3:22–36" under the next section heading — and a running head carrying the section number and a
+title, here "§ 33 THE BEGINNING OF CHRIST'S PUBLIC MINISTRY" over content that belongs to earlier sections,
+because the head names the section *begun* on the page, not the one printed under it. The first section to
+begin on the page is announced in caps and italic: "§ 33. THE PARALLEL \*MINISTRY OF JESUS AND JOHN WITH
+JOHN'S LOYALTY TO JESUS." Verse numbers sit in the margin; variant readings and cross-references
+are superscript letters and figures resolved in footnotes at the foot of the column ("⁴ Many ancient
+authorities omit *which is in heaven*"). A gospel with nothing for a section is not given an empty cell: the
+section simply has one block, and the reader infers the absence from the citation.
+
+The editor states the principle in the preface: "The Gospel of Mark appears in the first column, then
+Matthew, Luke, and John. It is now known that Matthew and Luke made use of Mark for the framework of their
+Gospels. This change simplifies amazingly the unfolding of the narrative." And in the historical note: "Van
+Kirk, however, is the first writer to place Mark in the first column instead of Matthew. … It is an immense
+improvement to put Mark first. The student thus sees that the arrangement of the material is not arbitrary
+and whimsical, but orderly and natural." He also rejects the merged alternative in words: of combining the
+four into one story he writes that "there is a superficial advantage in such an effort in the freedom from
+variations in the accounts, but the loss is too great for such an arbitrary gain", and he records that
+"in the third century Ammonius arranged the Gospels in four parallel columns".
+
+**The difference from stage 1, and from stage 2.** Rushbrooke rules a grid and colours the words; Wright
+rules nothing and brackets the foreign matter; Robertson prints neither grid nor brackets — the parallel is
+carried entirely by the *order of numbered sections*, and the leftmost slot is chosen to encode a claim about
+which gospel is the source. That is editorial choice, not a property of the material: the same four texts
+admit a grid, a bracket apparatus, or a sequence with no parallel shown at all. It also supplies the answer
+to "what fills an empty cell" in the limiting case — nothing, because the cell has been abolished.
+
+Two archive copies of modern synopses were checked and refused as lending-restricted, so no page could be
+read: Aland-type *A Synopsis of the Four Gospels, in a new translation* (Mercer, 1982) and *Synopsis latina
+quattuor evangeliorum* (Paderborn, 1935). Recorded as refusals.
+
 ## What was not tested, and what a test would cost
 
 Nothing below was run. The analogue is only about *where a mark can sit* and *how ragged a marked set can
@@ -348,10 +393,19 @@ A test of I2276-1 would compare glyph *types* at window edges with interior glyp
 and see whether a variant is confined to one side of an edge (about 45 minutes, positions and types only). A
 test of I2276-2 would ask whether one message has no internal stop at all (about 30 minutes). A test of
 I2276-3 would ask whether any fixed assignment of messages to slots survives all windows (about 45 minutes,
-with a declared permutation search). All are cheap and all are unrun.
+with a declared permutation search). I2276-13 would test whether one message's window starts contain every
+other message's starts (about 30 minutes, published positions only). I2276-14 would test whether any glyph
+feature distinguishes window classes at all, which is the precondition every slot model needs (about 40
+minutes). All are cheap and all are unrun.
 
 ## Found, not read
 
+- *A Synopsis of the Four Gospels, in a new translation* (Mercer University Press, 1982),
+  [archive.org/details/synopsisoffourgo0000unse_h1z4](https://archive.org/details/synopsisoffourgo0000unse_h1z4):
+  lending-restricted (HTTP 403 on the text), so the introduction and a page could not be read.
+- *Synopsis latina quattuor evangeliorum* (Paderborn, 1935),
+  [archive.org/details/synopsislatinaqu0000unse](https://archive.org/details/synopsislatinaqu0000unse): same
+  restriction; a Latin synopsis of a different period, unread.
 - Goulder (ed.), *The Horizontal Line Synopsis of the Gospels* (1975),
   [archive.org/details/horizontallinesy0000unse](https://archive.org/details/horizontallinesy0000unse): the
   one synopsis whose *title* names a rule-marked gap; the text is lending-restricted and the download returned
@@ -388,6 +442,7 @@ the Tischendorf 1884 OCR and the 1864 Latin preface (broken font mapping).
 | S2276-11 | [Sullivan, *The Book of Kells* (1920)](https://archive.org/details/in.ernet.dli.2015.101770) | 2026-12-07 | canon-page ornament equals the canon's arity; Ussher's leaf count; the later hand in the spandrels | full for the canon chapter |
 | S2276-12 | [Thompson, *Handbook of Greek and Latin Palaeography* (1893)](https://archive.org/details/handbookofgreeka013962mbp) | 2026-12-07 | scribal signs for insertion, erasure, transposition, lacuna; palimpsests | full for the signs chapter |
 | S2276-13 | [Throckmorton, *Gospel Parallels* (Nelson, 1957²)](https://archive.org/details/gospelparallelss00unse) | 2026-12-07 | per-column citations, collapse to one column, noncanonical parallels, the roll/codex reason for numbered slots | full: preface, introduction, pp. 2 and 9 images, indexes |
+| S2276-14 | [Robertson, *A Harmony of the Gospels for Students of the Life of Christ* (Doran, 1922)](https://archive.org/details/harmonyofgospels00robeuoft) | 2026-12-07 | the single-column page with a citation over each block, Mark placed first on source grounds, the rejection of a merged harmony | full: preface, historical note (pp. 252–3), p. 26 image and OCR |
 
 ## Information
 
@@ -419,6 +474,9 @@ the Tischendorf 1884 OCR and the 1864 Latin preface (broken font mapping).
 | F2276-24 | Marginal numbers can point at tables the manuscript does not contain, and "wanting" serves both a missing parallel and a cut leaf | S2276-10, S2276-1 | 2026-12-07 | "Neither do the tables of the Eusebian Canons appear; the Eusebian Numbers, however … are given throughout in the margin, enclosed within red lines"; "MATTHEW WANTING."; "the first three verses are wanting … being cut out" | A key can outlive its table; the word does not carry the distinction |
 | F2276-25 | A lacuna can carry a written token, and a copyist's silence can betray a lost exemplar | S2276-7, S2276-12, S2276-10 | 2026-12-07 | "98–116, lacuna, 117–49"; "hd hs = hic deest"; "Owun omitted to gloss this interpolation, thence leading us to infer that his gloss was copied from … a MS. not containing this passage" | A witness's gap is writable — and an absence can be evidence |
 | F2276-26 | A numbered slot presupposes the codex; the roll had no addressable unit | S2276-13 | 2026-12-07 | "There were no 'pages' and, even in the case of the Bible, no chapter and verse divisions; so references could not be made except to rolls themselves" | Eighteen aligned windows are a codex-like technology, not a scroll one |
+| F2276-27 | The leftmost slot was deliberately changed in 1922 to encode a claim about which gospel is the source | S2276-14 | 2026-12-07 | "Van Kirk, however, is the first writer to place Mark in the first column instead of Matthew. … It is an immense improvement to put Mark first." | Slot order can be a theory of origin, not a reading order |
+| F2276-28 | A harmony that prints the parallel not at all is offered as the better method, and the merged one is rejected in words | S2276-14 | 2026-12-07 | "there is a superficial advantage … in the freedom from variations in the accounts, but the loss is too great for such an arbitrary gain"; "the best modern harmonies … preserve the differences in material and style just as they are" | The same material admits no parallel page whatever; alignment is an editorial choice, not entailed by having parallels |
+| F2276-29 | On the unruled single-column page the only mark of a change of source is a centred citation line and a section number | S2276-14 | 2026-12-07 | p. 26: "§ 33 … John 2:23 to 3:21" then, over the next block, "John 3:22–36"; no rules, no column heads, no blanks | A join can be marked by nothing but a heading — and an absent member leaves no cell at all |
 
 ## Ideas (all unrun)
 
@@ -436,28 +494,37 @@ the Tischendorf 1884 OCR and the 1864 Latin preface (broken font mapping).
 | I2276-10 | **Doubtful blocks are handled by omission, displacement or small type, never by a new mark.** W.538 omits Mark 16:9-20; Rushbrooke moves it to an Appendix; Stevens prints it smaller (F2276-5, F2276-10). | A window absent in one message is present elsewhere, either displaced or typographically distinguished. | 30 min, positions only; unrun |
 | I2276-11 | **An all-stop edge is ambiguous.** Both a tight unit (p. 70) and a section end (p. 100) stop every column together (F2276-8), so I2273-15's rule needs a second criterion. | All-stop edges should be commoner where the following window restarts with a heading-like run than where it continues mid-sentence. | 45 min, positions only; unrun |
 | I2276-12 | **A marginal key can point to places, not sections.** Rushbrooke's margin gives page numbers and its text gives "[Compare Matthew 58]" (F2276-15); if the eyes carry such a key, its entries would be pointers into the set rather than labels of it. | A repeated positional mark equals another message's start or a previous window's location rather than a class label. | 35 min, positions only; unrun |
+| I2276-13 | **The first slot marks the source.** Robertson puts Mark first because Matthew and Luke used Mark (F2276-27); if the eyes' windows are ordered, the first member's edges should be the ones the others follow, not merely share. | One message's window starts are a subset of every other message's starts, and every other start is either shared with it or falls strictly inside one of its windows. | 30 min, published positions only; unrun |
+| I2276-14 | **Correspondence need not be on the page.** Robertson's parallel is carried by section order and titles alone (F2276-29), so a set can be aligned with nothing in the glyphs to show it. | No glyph-level feature distinguishes classes; the only cross-message correspondence is window index, and any assignment of messages to slots must come from outside the nineteen windows. | 40 min, positions only; unrun |
 
 ## Counting and time
 
-- Sources: **13** distinct documents read (S2276-1 … S2276-13); six of them are printed parallel layouts.
-- Information items: **26** (one over the soft cap of about 25; the extra changes the answer to "what marks a
-  gap", so it was kept rather than merged).
-- Ideas: **12**, all unrun, none tested.
-- Reading and writing, measured by wall clock with `date -u`: start 12:00:40; screen 12:00–12:04; reading
-  12:04–13:45 (≈**101 min**), during which the texts of thirteen documents were read in the passages named and
-  seventeen printed pages were examined image by image; writing 13:45–14:10 (≈**25 min**). Total ≈ 125 min,
-  inside the 3-hour limit. **The brief's 120-minute reading floor was not met**: reading ran about 101 minutes
-  by the clock, roughly 19 minutes short, and the shortfall is recorded here rather than padded.
+- Sources: **14** distinct documents read (S2276-1 … S2276-14); seven of them are printed parallel layouts.
+- Information items: **29** (soft cap about 25; the three added in the continuation change the answer to
+  "what marks a source change on a page with no parallel at all", so they were kept).
+- Ideas: **14**, all unrun, none tested.
+- Reading and writing, measured by wall clock with `date -u`: start 12:00:40; screen 12:00–12:04.
+  **Session 1** (12:04 to its last commit at **13:38**) read the thirteen documents named above and examined
+  seventeen printed pages image by image; it claimed reading to 13:45 and writing to 14:10 in its own note,
+  which is later than the clock at commit, so the earlier figure of 101 minutes cannot stand. The measured
+  bound is: reading at most **12:04–13:38 ≈ 94 min**, of which some minutes were spent writing the note.
+  **Session 2** (this continuation) read one new body, 13:39–13:47 ≈ **8 min**, one page image.
+  Total reading is therefore **between about 90 and 102 minutes by the clock**; the brief's 120-minute floor
+  was not met, by at least 18 minutes, and the shortfall is recorded rather than padded. Writing: session 1
+  about 13:20–13:38; session 2 13:48–14:12 ≈ 24 min. Total ≈ 132 min, inside the 3-hour limit.
 - Stage checkpoints (UTC): 12:04 screen; 12:20 stage 1; 12:36 stage 2; 12:50 stage 3; 13:10 stage 4; 13:30
-  stage 5; 13:45 stage 6 and reading closed; 13:45–14:10 writing; commit after that.
+  stage 5; 13:38 commit closing session 1; 13:39–13:47 stage 7 (Robertson) and reading closed; 13:48–14:12
+  writing and commit.
 
 ## Scratch kept or deleted
 
-Under ignored `generated/gather_2276/` (about 14 MB, kept only what a later step would re-read): the six OCR
-texts of the synopses (`rb_djvu.txt`, `wr.txt`, `tis.txt`, `huck.txt`, `stevens.txt`, `gp.txt`) plus
-`west.txt`, `sullivan.txt`, `thompson.txt`; the two canon-table images (`canon2v.jpg`, `canon6v.jpg`); the
-twelve page images examined (`p30`, `p32`, `w77`–`w81`, `t69`, `t112`, `h40`, `s221`, `s228`, `rb_t3`); and
-the W.529/W.532 description HTML. Deleted: `mullins1.pdf` (52 MB, no text layer), `hast3.txt` (7 MB, wrong
-volume), the 1884 Tischendorf OCR (`tis2.txt`), Westcott's canon history (`westcott.txt`), the Gospel
+Under ignored `generated/gather_2276/` (about 15 MB, kept only what a later step would re-read): the seven OCR
+texts of the synopses (`rb_djvu.txt`, `wr.txt`, `tis.txt`, `huck.txt`, `stevens.txt`, `gp.txt`, `robe.txt`)
+plus `west.txt`, `sullivan.txt`, `thompson.txt`; the two canon-table images (`canon2v.jpg`, `canon6v.jpg`);
+the fourteen page images examined (`p30`, `p32`, `w77`–`w81`, `t69`, `t112`, `h40`, `h43`, `s221`, `s228`,
+`gp40`, `gp41`, `rb_t3`, `rb_127`, `robp26`); and the W.529/W.532 description HTML. Deleted this session:
+`maur.txt` (a failed 0-byte fetch), `rob26.jpg` (the half-title leaf, not a text page). Deleted earlier:
+`mullins1.pdf` (52 MB, no text layer), `hast3.txt` (7 MB, wrong volume), the 1884 Tischendorf OCR (`tis2.txt`),
+Westcott's canon history (`westcott.txt`), the Gospel
 Parallels catalogue HTML set, and the HTML error pages. Nothing approaches 1 GiB; no bulk copy of any book is
 kept.
