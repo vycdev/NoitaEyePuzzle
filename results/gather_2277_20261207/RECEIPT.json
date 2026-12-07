@@ -17,7 +17,8 @@
   "reported": 94,
   "brief_floor": 120,
   "met": false,
-  "reason": "sittings 3-5 read lane 2's own next corner because every brief-named place was already read in sittings 1-2: the WMO GTS manual and NWS white paper (class-constrained first slot, one-use rule) in sitting 3, the ARRL NTS chapters (the one body-derived head field in daily use) in sitting 4, and the WMO-No. 9 Volume C1 Annex I registry that the GTS centre field is allocated from in sitting 5; still 26 minutes below the 120-minute floor, reported not padded; the continuation's own stop rule (110 minutes after 12:32 UTC) ended reading at 14:22 UTC; no measured account of a tail-position check group was found"
+  "reason": "sittings 3-5 read lane 2's own next corner because every brief-named place was already read in sittings 1-2: the WMO GTS manual and NWS white paper (class-constrained first slot, one-use rule) in sitting 3, the ARRL NTS chapters (the one body-derived head field in daily use) in sitting 4, and the WMO-No. 9 Volume C1 Annex I registry that the GTS centre field is allocated from in sitting 5; still 26 minutes below the 120-minute floor, reported not padded; the continuation's own stop rule (110 minutes after 12:32 UTC) ended reading at 14:22 UTC; no measured account of a tail-position check group was found",
+  "sixth_sitting_reading_minutes": 0
  },
  "sources": [
   {
@@ -130,7 +131,7 @@
    "url": "https://www.k8lgn.com/uploads/1/4/4/2/144230043/message_insructions.pdf",
    "also": "https://www.arrl.org/files/file/Public%20Service/MPG204A.pdf",
    "bytes": 292969,
-   "what": "ARRL NTS Methods and Practices Guidelines ch.1 Message Format (33 pp) and ch.2 Sending on Voice (102 pp); one publication, two chapters, counted once; also the HXA\u2013HXG handling instructions as head slots that instruct the handler",
+   "what": "ARRL NTS Methods and Practices Guidelines ch.1 Message Format (33 pp) and ch.2 Sending on Voice (102 pp); one publication, two chapters, counted once; also the HXA–HXG handling instructions as head slots that instruct the handler",
    "sha256": "9fbd5a54de332bed4fd00c4e3dd5a846ba0780bef0d981ff37c5c7673c24b7f5",
    "edition_note": "mirror of W3YVQ ch.1 plus arrl.org ch.2"
   },
@@ -448,7 +449,7 @@
    "reading_minutes": 11,
    "read": [
     "S2277-20",
-    "deeper pass on S2277-20 (HXA\u2013HXG handling instructions)"
+    "deeper pass on S2277-20 (HXA–HXG handling instructions)"
    ],
    "items_added": 1,
    "ideas_added": 2
@@ -467,6 +468,17 @@
     "F2277-33"
    ],
    "stopped_by": "note completed two minutes before the continuation stop rule (110 minutes after 12:32 UTC)"
+  },
+  {
+   "start_utc": "2026-12-07T14:21:08Z",
+   "close_utc": "2026-12-07T14:28:00Z",
+   "reading_minutes": 0,
+   "purpose": "verification only: opened after the continuation stop rule (14:22 UTC) had fallen due; read the note, git log, receipt and pending rows; re-ran the artifact-budget check (PASS)",
+   "sources_opened": [],
+   "edits": [
+    "tightened the pending ledger summary to two sentences",
+    "recorded the verification sitting in the note and here"
+   ]
   }
  ],
  "discarded": [

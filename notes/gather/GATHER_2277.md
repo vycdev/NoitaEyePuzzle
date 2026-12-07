@@ -4,7 +4,8 @@ Lane 2, step 2277. **Reading only.** `date -u` **2026-12-07 12:33:06 UTC** start
 13:05:49 UTC after about 27 minutes of reading; resumed 13:06:48 UTC and closed again at
 **13:41:19 UTC**; third sitting 13:43:20 UTC to **14:05 UTC**; fourth sitting 14:04:37 UTC to
 **14:20 UTC**; fifth sitting **14:15 UTC** to **14:20:27 UTC**, two minutes short of the continuation's own stop rule
-(110 minutes after 12:32 UTC, by the wall clock). About 107 minutes of wall clock and about
+(110 minutes after 12:32 UTC, by the wall clock); a sixth, verification-only sitting at 14:21 UTC added no
+source and no reading time. About 107 minutes of wall clock and about
 94 minutes of reading — 26 minutes under the 120-minute floor, reported rather than padded. Neither the
 third nor the fourth sitting could find a *measured* account of a tail-position check group; every fresh
 body that was open and readable spoke to the head field instead, so the time went into one more such body
@@ -407,7 +408,19 @@ are estimates and the totals are rounded down.
   (110 minutes after 12:32 UTC) was two minutes away. Folded the
   material into F2277-33, wrote I2277-14, updated the summary, record and receipts.
 
-**Totals.** Wall clock about **107 minutes** across five sittings; reading about **94 minutes**. That is
+**Sixth sitting (verification only).**
+
+- **14:21:08 UTC** — a later continuation opened after the stop rule had already fallen due (110
+  minutes after 12:32 UTC = 14:22 UTC). It read this note, `git log -3`, the receipt and
+  `notes/pending/step2277_IDEAS_ROWS.md`, re-ran the artifact-budget check (PASS, metadata only) and
+  found the note, the 21 sources, the 25 information rows and the 14 ideas complete and committed. No
+  source was opened, so **no reading time and no new source** are claimed for it; its only edit was to
+  tighten the pending ledger summary to the two sentences the housekeeping rule asks for and to
+  record this sitting here. Because the stop rule had passed, the 120-minute reading floor was not
+  made up in this sitting either: it stays at about 94 minutes and is reported, not padded.
+
+**Totals.** Wall clock about **107 minutes** across five reading sittings (plus a verification-only
+sixth); reading about **94 minutes**. That is
 **26 minutes below the 120-minute floor** and is reported rather than padded; the continuation also set
 its own harder stop — "keep reading until 110 minutes have passed since 12:32 UTC" — which fell due at
 14:22 UTC, two minutes after the last source was put down. What no sitting could do
