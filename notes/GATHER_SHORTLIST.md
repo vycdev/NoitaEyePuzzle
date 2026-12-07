@@ -8,7 +8,10 @@ keeps **I2284-4** and strikes **I2284-1, -2 and -3**, and step 2283's pending ro
 extension of **I2280-7**. Two rows enter the twenty — **I2284-4** (a shared opening may be a written series) and
 **I2283-1** (a count is a function of its declared list, so a head cannot be a surviving count over bodies of
 different length) — and two leave: **I2284-2** is struck, and **I2263-8** makes way as the weakest remaining
-slot. Nothing was run; **every entry is unrun** and none is a plan.
+slot. **Refreshed again after the 2285 fold:** **I2285-1** (a reading variant is two-way) and **I2285-2** (a
+difference can be a parsing aid) enter at ranks 9–10, since both are concrete thirty-minute position tests on
+the windows' small differences; **I2274-5** and **I2278-2** leave for the tail below. Nothing was run; **every
+entry is unrun** and none is a plan.
 
 1. **I2281-1** (unrun, with I2281-9 merged) — The head is a devise, not a text: a short word written once between
    two copies and cut through, belonging to neither body and meaningless on one half. The shared run is short,
@@ -35,32 +38,34 @@ slot. Nothing was run; **every entry is unrun** and none is a plan.
    its declared list, so a constant head can be a check only if nothing in it would have to differ between bodies
    of different length; a head whose length or interior tracks body length behaves like a count, not a label
    (20 min, published positions and lengths only).
-9. **I2281-5** (unrun) — Where the copies differ says which job each copy had: most differing positions fall in
-   the last part of a window and the openings agree; an even spread argues for two independent texts (30 min,
-   published positions only).
-10. **I2281-10** (unrun) — Two originals from one register, neither copied: agreement highest over an interior,
+9. **I2285-1** (unrun) — A reading variant is two-way: for each recurring differing pair (a,b) among the eighteen
+   windows both a→b and b→a occur somewhere, and the direction counts are not overwhelmingly one-sided; a one-way
+   distribution argues for copying, not reading (30 min, positions only).
+10. **I2285-2** (unrun) — A difference can be a parsing aid: differing positions are isolated single-label
+    substitutions with identical flanks, no adjacent differences, no length changes, a small number per window;
+    blocks or indels argue for refitting, not reading (30 min, positions only).
+11. **I2281-5** (unrun) — Where the copies differ says which job each copy had: most differing positions fall in
+    the last part of a window and the openings agree; an even spread argues for two independent texts (30 min,
+    published positions only).
+12. **I2281-10** (unrun) — Two originals from one register, neither copied: agreement highest over an interior,
     operative stretch, lower at opening and close, no donor body in pairwise agreement (1 h, positions only).
-11. **I2281-11** (unrun) — One frequent sign replaced throughout by a rule (Ps 14 // 53): one label maps to one
+13. **I2281-11** (unrun) — One frequent sign replaced throughout by a rule (Ps 14 // 53): one label maps to one
     other far above chance wherever it occurs, and the relabelled label is a frequent one (45 min).
-12. **I2281-13** (unrun) — A duplicate's differences come in a few repeated kinds: the number of distinct
+14. **I2281-13** (unrun) — A duplicate's differences come in a few repeated kinds: the number of distinct
     label-pairs among differing positions is much smaller than the number of differing positions (45 min).
-13. **I2281-12** (unrun) — A divergent block is fitted to its new surroundings: differences fall in the region
+15. **I2281-12** (unrun) — A divergent block is fitted to its new surroundings: differences fall in the region
     whose neighbours are themselves unlike the other messages, in few contiguous places (1 h).
-14. **I2278-1** (unrun) — The address slot: every filing practice read keeps the addressee as its heading and
+16. **I2278-1** (unrun) — The address slot: every filing practice read keeps the addressee as its heading and
     drops the rest of the frame, so if the nine are filed copies of one dispatch the only divergence should be one
     short, address-shaped substitution per copy, never recurring (30 min, positions and lengths only).
-15. **I2258-1** (unrun) — Positional exclusion: no trigram's first two eyes are both left or both down; ten
+17. **I2258-1** (unrun) — Positional exclusion: no trigram's first two eyes are both left or both down; ten
     specific absent trigrams are predicted if the 2023 remark holds (15 min, naming-free).
-16. **I2261-15** (unrun) — In-game use audit: does any surface besides the message display reuse a panel mark?
+18. **I2261-15** (unrun) — In-game use audit: does any surface besides the message display reuse a panel mark?
     (1 h, reading only).
-17. **I2266-14** (unrun) — Obligatory opening, dispensable closing: a shared closing run would refute the letter
+19. **I2266-14** (unrun) — Obligatory opening, dispensable closing: a shared closing run would refute the letter
     model and move the reading to the charter (1 h, positions only).
-18. **I2266-16** (unrun) — One text, nine addressees: the first divergent stretch should be short and rank-keyed
+20. **I2266-16** (unrun) — One text, nine addressees: the first divergent stretch should be short and rank-keyed
     with shared material resuming (1.5 h, positions only).
-19. **I2274-5** (unrun) — The explicit as fallback: cross-branch equality should rise toward the tail and be
-    highest where the heads diverge (45 min, positions only).
-20. **I2278-2** (unrun) — An abbreviation keeps the edges of what it cuts: some later run should begin with the
-    head's first glyphs, break off, and resume with its last glyphs (25 min, positions only).
 
 ## Step 2284 refresh — the ranked twenty (December 7, 2026) — **superseded at 2287**
 

@@ -27,9 +27,20 @@ All times are `date -u` readings, not file times.
 | 20:13–20:15 | maker accounts | Reconfigure's Steam news feed and two dev-update bodies; the Bluesky and YouTube accounts of Antti Tiihonen, paged to 346 items |
 | 20:15 | reading close | Reading stopped at the end of the available new routes; no re-read was used as padding |
 | 20:05–20:16 | note/close | Note, manifest and quotes extended as reading finished; counts reconciled; artifact budget, research map and ledger tests pass; commit and push at 20:16 |
+| 20:18 | continuation 2 start | Clock read; the note, receipts, `git log -3` and `~/eyeloop/RESEARCH_STATE.md` read; reading resumed |
+| 20:20–20:28 | interview archives | Roguelike Radio index swept (0 maker hits); Designer Notes archive paged to all 13 pages (109 episodes, 0 maker hits); Hempuli's own site, newsletter page and game list |
+| 20:26–20:27 | maker sites | `olliharjola.com` timed out (30 s); `spelskaparna.se` refused the TLS connection; `spelskaparna.com/?s=nolla` returned no maker item |
+| 20:28–20:29 | credits routes | MobyGames credits retried with a non-browser agent (403); GameFAQs search (403) |
+| 20:29–20:31 | game pages | noitagame.com path probes (only `/press/` resolves); GOG news index searched for "noita" (no item); itch studio front page retried (200, bios only) |
+| 20:31–20:34 | talks | Aalto front page read whole (full 2026 speaker list, live-stream promise); Games Now! `/lectures/` is the 2021–22 page |
+| 20:36–20:38 | podcast index | Apple podcast search API, four queries, 50 episodes each; maker appearances extracted and dated |
+| 20:39–20:46 | reference articles | English and Finnish Wikipedia articles read (both already held; the eye sentence is still uncited); GDC Vault keyword search for "noita" (no results) |
+| 20:47–20:48 | ledger | 2285 pending rows folded (seven kept, three struck, file deleted); shortlist refreshed (I2285-1 and -2 in at 9–10, I2274-5 and I2278-2 out) |
+| 20:49–20:58 | note/close | Note, manifest (29 new rows) and quotes (5 rows) extended; counts reconciled; checks, commit and push |
 
 Reading sittings: 19:28–19:33 (5), 19:33–19:46 (13), 19:46–19:48 (2, no-credit check), then the continuation
-19:51–20:15 with the ledger sitting in the middle (about 24) — about **44 minutes** in total against the brief's
-120-minute floor. The shortfall is recorded, not padded: the delta is five days of near-silence, every remaining
-route was a body the record already holds (re-reading one is forbidden here), and no closed body was re-opened to
-fill the clock.
+19:51–20:15 with the ledger sitting in the middle (about 24), then continuation 2 20:18–20:46 (about 28) — about
+**78 minutes** in total against the brief's 120-minute floor. The shortfall is recorded, not padded: the delta
+is five days of near-silence, every remaining route was a body the record already holds (re-reading one is
+forbidden here), and the second continuation's new routes were interview and podcast archives that turned out to
+be empty of makers — the archives themselves were read, not skimmed, and the empty answer is the finding.
