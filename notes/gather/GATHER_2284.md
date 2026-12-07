@@ -568,7 +568,7 @@ further bodies were duplicative. The shortfall against the brief's 120-minute fl
 minutes**, stated rather than padded; nothing was re-read to reach a number, since a re-read is not a new body.
 
 Writing and bookkeeping measured: first sitting 17:15–17:32; second sitting from about 17:57 into the 18:0x; third
-sitting from about 18:35 to 18:5x — this note's revision, the receipts, the ledger row and summary, the shortlist
+sitting from about 18:23 to 18:5x — this note's revision, the receipts, the ledger row and summary, the shortlist
 line, the artifact check, the research map and the commits.
 
 *What was kept, and why.* Only compact text is committed: this note, `results/gather_2284_20261207/` (checkpoints,
