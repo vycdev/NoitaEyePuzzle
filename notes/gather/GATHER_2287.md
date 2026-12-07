@@ -417,6 +417,24 @@ first glyph (label 66)"), step 2285's seven rows are folded, and the shortlist s
 file `notes/pending/step2286_IDEAS_ROWS.md` is **left unfolded**: the journal has no "Iteration 2286 result" yet,
 and the rule is to fold nothing from a step without a review entry.
 
+## Continuation 6 (21:09–21:17 UTC, reading closed)
+
+Re-read only this note, the lane state (`~/eyeloop/RESEARCH_STATE.md`) and the journal's 2286/2289 entries; no
+external body named in the brief is still unread, so the remaining minutes went to the two reply routes the note
+left open on the maker accounts. Olli Harjola's Mastodon thread of 2026-12-07 has **zero descendants**
+(`api/v1/statuses/117745653630059727/context`); the 2026-12-02 thread's single exchange is the one already quoted
+in F2287-9 (`@springogeek` on memory allocation, Harjola "me neither…"); his Bluesky feed's newest post remains
+2025-09-04 ("Local fungal lifeforms"), so neither network carries a later maker reply. Reading therefore closes at
+110 minutes from 19:27 (about 105 minutes of body reading plus the 2287 note itself), 15 short of the 120-minute
+floor; the shortfall is stated, not padded, and every named route is either in the Sources/Refusals tables or in
+the "Found, not read" list. No counts changed: **43 sources, 25 information items, 0 ideas**.
+
+**Lane-1 ledger.** Confirmed in this sitting: I2283-1 folded and its pending file gone; I2284-4 kept with -1/-2/-3
+struck; I2271-2/-3/-10/-12 struck and I2271-1 free of "after 66"; the shortlist's current section is the twenty
+(ranks 1–20) with I2283-1 and I2284-4 in it and no struck row. The zero-row `notes/pending/step2286_IDEAS_ROWS.md`
+is **deleted** now that the journal carries "Iteration 2286 result" and the review says it holds no rows; step
+2288's pending file stays until 2288 is reviewed.
+
 ## Five-line summary
 
 I checked what the makers and the game published in the five days after 2 December, first on the official record — the release-note page, the Steam news feed and its RSS copy, an archived copy of the Steam database taken on 3 December, the itch page and devlog, both storefront build lists, GOG's own changelog copy and the live store description — and then on the makers' own accounts, including Arvi Teikari's personal video channel, and on whole-network searches of Bluesky, Mastodon, two news indexes and a date-sorted video search. Nothing new about the game appeared: the newest official release note is still 25 January 2025, the newest build at Steam and GOG is still that same day's build with only a modding tag-limit change, and the Steam database shows the game's public record last changed on 16 November 2026. The only posts after 2 December are Arvi Teikari's monthly blog update of 5 December about his own games, four short Bluesky posts and two Mastodon items, and one Mastodon image post by Olli Harjola on 7 December captioned "the beatings will continue until morale improves", whose picture is a diagram of beat frequency; none mentions the game, its secrets, the eyes, the glyphs or the panels. Searches of the whole Bluesky network turn up exactly one post about the puzzle in the window — a player's joke of 3 December, "switching all my encryption from rsa to whatever the noita eyes puzzle is" — and the only maker appearance near the window is Nolla co-founder Antti Tiihonen's 9 November 2026 Aalto lecture on the 3D pixel-art pipeline of his own game Reconfigure, which has no recording or abstract and is about neither Noita nor hidden text. No new interview or podcast episode about the game was found, the two long-form designer-interview archives contain no Nolla maker, the three maker podcast episodes that do exist are audio only, nothing readable appeared and nothing was tested; the next cheap move is to keep this delta sweep as a short recurring check and spend research time on the glyph evidence itself.
