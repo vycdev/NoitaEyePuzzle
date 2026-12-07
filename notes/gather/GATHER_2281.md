@@ -5,7 +5,8 @@ Reading only, 2026-12-07 (lane 1). Start `date -u` **15:02:37 UTC**; a continuat
 **16:02:47 UTC** and read eleven further bodies between 16:04 and 16:19 UTC; a fourth sitting resumed at
 **16:20:26 UTC** and read five further bodies between 16:22 and 16:32 UTC; a fifth sitting resumed at
 **16:34:15 UTC** and read two further bodies between 16:35 and 16:41 UTC; a sixth sitting resumed at
-**16:42:04 UTC** and read three further bodies between 16:43 and 16:45 UTC (see the closing record for the
+**16:42:04 UTC** and read three further bodies between 16:43 and 16:45 UTC; a seventh sitting resumed at
+**16:47:49 UTC** and read one further body between 16:48 and 16:52 UTC (see the closing record for the
 corrected times). The sittings stopped short of the brief's
 120-minute floor; the shortfall, its cause and the arithmetic are recorded in the closing section rather
 than padded.
@@ -15,11 +16,12 @@ or the panel counts into a formula. Reading and writing minutes, the refusals an
 closing record.
 
 **Five-line summary (plain English).**
-1. I read fifty-seven public descriptions and studies of a document on which the same text is written twice —
+1. I read fifty-eight public descriptions and studies of a document on which the same text is written twice —
    the Greek and Roman double papyri of the Judaean desert, the Roman bronze diploma, the medieval chirograph
    and final concord, the Spanish *carta partida por abc*, a notary's register against its engrossment, the
-   split tally, a critical edition of manuscripts that contain one New Testament letter twice, and the case of
-   one psalm that stands twice inside the same Psalter with an exchanged divine name.
+   split tally, a critical edition of manuscripts that contain one New Testament letter twice, one psalm that
+   stands twice inside the same Psalter with an exchanged divine name, and one poem that stands twice in the
+   Hebrew Bible, once in Samuel and once in the Psalter.
 2. The same shape recurs: one copy is closed and sealed and one is left open, the open copy is what a reader
    reads, and the sealed copy is what a court opens.
 3. The copies are not identical by design: the sealed one is often cut down to a date, an amount or a single
@@ -30,7 +32,7 @@ closing record.
    duplicate is a duplicate only if it is word-for-word identical and then the older one is the original, and on
    the alphabet-cut charter neither half governs because both are originals.
 5. Nothing here decrypts anything; what it gives is a documented grammar for a deliberate duplicate whose copies
-   differ slightly, and twelve tests that could be run on the published glyph positions.
+   differ slightly, and thirteen tests that could be run on the published glyph positions.
 
 **The answer in short.**
 
@@ -375,7 +377,45 @@ only copy that can be read without destroying what it proves.
 
 
 
-Screened `notes/IDEAS.md`, `notes/EYE_FACTS.md`, `notes/GATHER_SHORTLIST.md` and all `notes/gather/*.md` for
+## What the seventh sitting added (16:48–16:52 UTC)
+
+The sixth sitting read the chancery pair, where the same act is issued closed and open with the text unchanged.
+The seventh took the hardest remaining case of stage 5: one poem written twice **in two different books**, where
+neither copy is a document, no seal or cut exists, and the only question a reader can ask is which readings are
+older and whether age makes them better.
+
+*A long duplicate's differences are mostly mechanical, and the editor says so with a count.* The collation essay
+finds **129 variants** between 2 Sam 22 and Ps 18 and classes them: differences of diction 25 (19.5%), defective
+against plene spellings 24 (18.8%), waw-related 14 (10.9%), material without a counterpart 13 (10.2%), suffix 12
+(9.4%), maqqef 12 (9.4%), and a tail of verbal pointing, he, nun, dagesh, gender, number and word order
+(F2281-78). So nearly half the divergence of a recognised duplicate is *orthographic or mechanical* — how a word
+is spelled, whether a waw is written, whether a pronoun suffix is there — and only about a fifth is word choice.
+
+*The older copy does not govern.* The essay's conclusion is the quoted judgement this stage was looking for:
+"Though 2 Sam 22 is indicative of older age, in several instances Ps 18 provides readings which have greater
+external or internal validity. Thus, greater age is not a conclusive argument for textual superiority. Rather,
+as this collation has demonstrated, each variant reading deserves a thorough consideration, regardless of the
+condition of its source" (F2281-79). That is a **sixth answer** to which copy governs, and it is the one a
+reader of a repeated passage with scattered small differences actually needs: not the older, not the longer,
+not the sealed, not the granting party — the better reading at each place, decided one at a time.
+
+*Each copy drifts toward the idiom of the book it sits in.* The essay's mechanism is "the texts' preference for
+familiarity": in v. 5 Samuel has the rare *breakers of death* while the Psalm has *chords of death*, which
+"closely resembles Ps 116:3"; in vv. 26–27 Samuel uses *gibbôr*, a word whose occurrences cluster in the Samuel
+corpus, while the Psalm uses the common *geber*. And the Psalm "is the text that most often incorporates parallel
+material. Often, Psalm 18 duplicates material from other portions of the song; in other instances, Ps 18 clearly
+evinces a connection with Ps 116" (F2281-80). So the divergence is not random and not only error: **each copy
+tends toward the vocabulary of its home** — narrative Samuel toward the court's words, liturgical Psalms toward
+the worship vocabulary and toward phrases it already uses elsewhere in the same book.
+
+**What it changes in the answer.** The answer in short stands, with one addition. To the five documented answers
+about governing, add (vi) *neither by age*: where the two copies are versions rather than instruments, the editor
+weighs each difference on its own merits and the later copy can win (F2281-79). And the essay supplies the
+mechanism the Psalter pair at the fifth sitting only implied (F2281-71, -74): a divergent duplicate drifts toward
+its own surroundings, both in diction and by importing material from elsewhere in the same book — which locates
+each difference by the copy's *home*, not by its distance from the start, its length, or its hand.
+
+
 `double document`, `diploma`, `diplomatic`, `charta partita`, `carta partita`, `indenture`, `Babatha`,
 `P. Yadin`, `sealed copy`, `duplicate`, `doublet`, `two copies`, `copy on one`.
 
@@ -447,6 +487,14 @@ the original. None reads a duplicate written on one object. The corner was open.
 - **dokumen.pub copies of Geiger's *Die Handschriften aus der Judäischen Wüste* and of Koffmahn's
   *Doppelurkunden*** — seen only as search excerpts; these are unauthorised re-hosts, so they were not opened.
   Koffmahn is reached only through S2281-49's quotation.
+- **"Psalm 18 in the Peshitta. Is there a relationship with the Septuagint?"** (Estudios Bíblicos 80, open at
+  `repositorio.sandamaso.es`) — the bitstream URL returned an HTML page (456,780 B) instead of the PDF,
+  16:49 UTC. Only the search client's rendering was seen: it reports 59 variants between the two Syriac copies,
+  of which P-2Sam 22 agrees with the Hebrew Ps 18 in 55, and 32 verses identical between P-2Sam 22 and P-Ps 18 —
+  a pair translated twice yet agreeing more with each other than the Hebrew pair does. Uncounted; worth a later
+  read with a working endpoint.
+- **Theron Young, "Psalm 18 and 2 Samuel 22: Two Versions of the Same Song"** (De Gruyter chapter) — only the
+  publisher's preview and the citing essay's quotations; the chapter itself was not opened.
 
 ## Sources (S2281-n)
 
@@ -509,13 +557,15 @@ the original. None reads a duplicate written on one object. The corner was open.
 | S2281-55 | B. K., A. C. J., "Bolla", *Enciclopedia Italiana* (Treccani, 1930): <https://www.treccani.it/enciclopedia/bolla_(Enciclopedia-Italiana)> — the whole entry | The papal bull: the seal as its name, and the *scrittura bollatica* that became illegible and needed a transcription beside it |
 | S2281-56 | Wikipedia, "Letters patent": <https://en.wikipedia.org/wiki/Letters_patent> — the "Meaning" section | The open letter (patent) and its defined opposite, the sealed letter (close), as two forms of one act |
 | S2281-57 | Wikipedia, "Letters close": <https://en.wikipedia.org/wiki/Letters_close> — the lead, the papal section and the English section | The sealed letter: folded, cords threaded through, address on the dorse, and the seal's proof destroyed by opening |
+| S2281-58 | "Psalm 18: A Liturgical Counterpart to 2 Samuel 22", 18-page essay hosted on a WordPress blog (no author or date stated; it cites Cross–Freedman 1953, Young 2005 and Smelik–Smelik 2001): <https://thepersistenceofsong.wordpress.com/wp-content/uploads/2011/06/2sam22vsps18.pdf> — the collation table, the diction and alternative-hypotheses sections, the conclusions | A 129-variant collation of one poem written twice in two books: the class counts, the "preference for familiarity" mechanism, and the judgement that age does not decide |
 
 ## Information (F2281-n)
 
-Seventy-seven rows in all (F2281-1 … -77; the running total was miscalled "sixty-one" up to the
+Eighty rows in all (F2281-1 … -80; the running total was miscalled "sixty-one" up to the
 fourth sitting, and the table itself is the count): twenty-nine from the first sitting, seventeen added
 by the second sitting (15:36–16:05 UTC), fifteen by the third (16:04–16:19 UTC), nine by the fourth
-(16:22–16:32 UTC), four by the fifth (16:35–16:41 UTC) and three by the sixth (16:43–16:45 UTC), where
+(16:22–16:32 UTC), four by the fifth (16:35–16:41 UTC), three by the sixth (16:43–16:45 UTC) and three
+by the seventh (16:48–16:52 UTC), where
 pairs of one-point passages are merged into single rows. The brief's
 guide of about twenty-five items was already exceeded in the first sitting; the new rows are merged
 rather than split, and no row restates one of the 2278 items kept at the review or F2266-1/F2271-60.
@@ -599,6 +649,10 @@ rather than split, and no row restates one of the 2278 items kept at the review 
 | F2281-75 | S2281-56 | 2026-12-07 | "The opposite of letters patent are letters close (Latin: *litterae clausae*), which are personal in nature and sealed so that only the recipient can read their contents. Letters patent are thus comparable to other kinds of open letter in that their audience is wide." It "is not clear how the contents of letters patent became widely published before collection by the addressee, for example whether they were left after sealing by the king for inspection during a certain period by courtiers in a royal palace" | **One act, two forms, differing only in closure:** the text need not change at all between the open and the closed copy, and the open one's publication may be a *display window* before issue rather than a second writing — an alternative to every model in which the second copy exists as a separate document |
 | F2281-76 | S2281-57 | 2026-12-07 | Letters close were "delivered folded and sealed, so that only the recipient could read their contents"; the cords "were often threaded through the letter to keep it folded, with the address written on the dorse (back) of the document (endorsed) for the entrusted deliverers to read"; "It was necessary to break the seal to open and read the letter, and so its arrival with the seal intact showed that it had not been intercepted or tampered with. However, once the seal was broken, it could no longer confirm the authenticity of the document." From 1204 copies were transcribed onto the Close Rolls, yet "examples of actual letters close, as opposed to the recorded copies in the Close Rolls, are extremely rare" | **The proof is spent by the act of reading:** the sealed copy authenticates only while unread, so the readable copy *must* be a different piece of writing — the strongest documented reason for an open twin; and the address on the dorse is a field the closed copy carries on the outside while the text is inside, the physical counterpart of a head that is not part of the body |
 | F2281-77 | S2281-55 | 2026-12-07 | By the end of the sixteenth century the papal chancery hand "prende una forma così bizzarra ed artificiosa, che riesce illeggibile, sì da rendere necessaria l'aggiunta della trascrizione per rendere comprensibile il testo" (it became illegible, so a transcription had to be added beside it); abolished by Leo XIII in 1878 | **A formal script can stop being text and become a mark of type**, with a plain transcription supplied beside it: the limiting case of a devise, and a real object where one writing declares the kind and another carries the reading |
+| F2281-78 | S2281-58 | 2026-12-07 | The collation of 2 Sam 22 against Ps 18 (a pair "called double transmission texts") finds **129 variants**: diction 25 (19.5%), defective vs plene spellings 24 (18.8%), waw-related 14 (10.9%), material without a counterpart 13 (10.2%), suffix 12 (9.4%), maqqef 12 (9.4%), then verbal pointing 6, he 4, nun 4, dagesh 3, miscellaneous 3, gender 3, metrical deletion 2, number 2, word order 2 | **The composition of a duplicate's divergence, counted:** about half is orthographic or mechanical and only about a fifth is word choice — so a repeated passage with many small differences is consistent with a faithful duplicate, and a reader should expect the differences to be of a few repeated *kinds*, not unique in each place |
+| F2281-79 | S2281-58 | 2026-12-07 | "Though 2 Sam 22 is indicative of older age, in several instances Ps 18 provides readings which have greater external or internal validity. Thus, greater age is not a conclusive argument for textual superiority. Rather ... each variant reading deserves a thorough consideration, regardless of the condition of its source" | **The sixth answer to which copy governs:** neither, and not by age — where the two are versions of one composition the editor weighs every difference separately, and the later copy can carry the better reading; the direct counter-rule to F2281-47's "the oldest is the original" |
+| F2281-80 | S2281-58 | 2026-12-07 | The "texts' preference for familiarity": Samuel reads rare *breakers of death* where the Psalm reads *chords of death*, which "closely resembles Ps 116:3"; Samuel's *gibbôr* clusters in the Samuel corpus, the Psalm's *geber* is the common word; and "Psalm 18 is the text that most often incorporates parallel material. Often, Psalm 18 duplicates material from other portions of the song; in other instances, Ps 18 clearly evinces a connection with Ps 116" | **Each copy drifts toward the idiom of its home:** the divergent side is predicted by the *book the copy sits in*, and the second copy can import material from elsewhere in the same book — so a difference can be a quotation, not a slip, and its donor lies in the copy's own surroundings |
+
 
 ## Ideas (I2281-n, all unrun)
 
@@ -616,6 +670,7 @@ rather than split, and no row restates one of the 2278 items kept at the review 
 | I2281-10 | **Two originals from one register, neither copied from the other.** Notarial *munda* were drawn separately from an abbreviated register, years apart, and each is an original; the mark of a copy appears only for a foreign instrument (F2281-64). If the nine were produced that way, their shared material is a core and their freedom is in the frame, with no copying direction. | Agreement across the nine should be highest over an interior, operative stretch and lower in the opening and closing positions, and no single body should be derivable line-parallel from another (no consistent donor in pairwise agreement). Agreement uniform along the whole body, or one body that donates to the rest, argues for a copying chain instead. Distinct from I2281-5 (where the difference lies *within* a window) and I2281-8 (whether one body is shorter): this asks where agreement sits *across all nine* and whether a donor exists. | 1 h, published positions only | unrun |
 | I2281-11 | **A deliberate duplicate can replace one frequent sign throughout, by a rule.** In Psalms 14 // 53 one divine name is exchanged for another in every occurrence (three *Elohim* and four *Yahweh* against seven *Elohim*) while the rest of the text is near-verbatim (F2281-71). If the eighteen aligned windows are such a pair, the divergence should include a *consistent one-for-one relabelling of one frequent label*, not only scattered substitutions. | Two predictions: across aligned pairs, one label of the corpus should map to one other label far above chance and wherever it occurs, while the remaining differing positions are rare and scattered; and the relabelled label should be among the corpus's more frequent ones. Differences spread evenly over all labels, with no label-level pairing that holds wherever it occurs, argue against a systematic renaming and for copying noise. Distinct from I2281-2 (which side differs), I2281-5 (where in the window) and I2281-6 (whether the pair is complementary): this asks whether the difference is *rule-governed at the label level*. | 45 min, published positions only; no scoring | unrun |
 | I2281-12 | **A duplicate's divergent block is fitted to its new surroundings.** Ps 53's rewritten passage is explained by its new place in the cluster 52–55 and by a new military image, not by a slip (F2281-74), and the sound of the old line is kept (F2281-73). If the aligned windows are such a pair, the differences should cluster where the window's *neighbouring* material differs, not where the window is long or late. | Two predictions: within a message, differences between the two copies of a window should fall in the region whose adjacent material (just before or after the window) is itself unlike the other messages; and the differing positions should be few, contiguous, and scored as one block rather than as isolated single-position swaps. Differences sprinkled evenly through the window regardless of its neighbours argue against a context-fitted copy. Distinct from I2281-5 (end-weighted within a window) because the prediction is set by the *neighbours*, and from I2281-11 (label-level rule) because it is positional. | 1 h, published positions only; no scoring | unrun |
+| I2281-13 | **A duplicate's differences come in a few repeated kinds, not one-off accidents.** In the best-collated long pair about half of 129 variants are orthographic classes — spelling fuller or shorter, a conjunction present or absent, a suffix present or absent — and the same correspondences recur at many places (F2281-78). If the aligned windows are two copies rather than two texts, their differences should likewise be *repeated pair-types*, not a long tail of unique substitutions. | The number of distinct label-pair correspondences among the differing positions should be much smaller than the number of differing positions, and the most frequent few pairs should cover most of the difference; a long tail in which nearly every differing position has its own pair argues for two independently composed texts, not a duplicate. Distinct from I2281-11 (one *frequent label* renamed throughout, a single global rule) and from I2281-6 (a bijection between the sides): this asks only how the differences are *distributed over pair-types*, including mechanical-looking near-neighbours. | 45 min, published positions only; no scoring | unrun |
 
 **Pointer on I2281-2.** The fourth sitting's F2281-63 gives the other order: in P. Yadin 18 the upper copy carries the interlinear correction and the lower integrates it, so "written last" is not fixed by the material. The row stays unrun with this qualification; F2281-59 already records that the best-observed pair slips both ways.
 
@@ -807,4 +862,29 @@ carried by I2281-6; I2256-15 stays in the ledger unrun with this pointer, not re
 - Scratch: `results/gather_2281_20261207/generated/s6/` holds three fetched pages (175 KB, 240 KB, 168 KB)
   and their extracted texts, with `scratch_manifest_s6.json`; the step's total scratch is about 9.6 MB. Nothing
   was deleted this sitting; nothing near 1 GiB was downloaded.
+
+### Seventh sitting (resumed 16:47:49 UTC; reading window closed at the 16:52 stop)
+
+- Prior state read first (16:47–16:48): this note, `git log -3`, `results/gather_2281_20261207/`, the lane-1
+  lines of `~/eyeloop/RESEARCH_STATE.md` and `notes/pending/`. No source already listed was re-read.
+- **Reading 16:48–16:52 UTC (about 4 min), one body:** the anonymous 18-page collation essay "Psalm 18: A
+  Liturgical Counterpart to 2 Samuel 22" (S2281-58) — the variant table, the diction section, the alternative
+  hypotheses and the conclusions. It was chosen because it is the one remaining case of a long text written
+  twice **in two different books**, which no earlier body at this step supplied.
+- **Measured reading, seventh sitting: about 4 minutes.** Step total **about 73 minutes** by the sitting
+  estimates (20 + 22 + 11 + 10 + 6 + 3 + 4, rounded down). Clock at resume **16:47:49 UTC**, at close
+  **16:52 UTC**: the whole step then has 109 minutes of wall clock, so no reading total above about 75 minutes
+  is consistent with the elapsed time. The brief's 120-minute floor is still not met, and the binding cause is
+  unchanged: the continuation instruction fixed 110 minutes from 15:02 as the outside limit, and 109 had
+  already elapsed when this session began. This sitting could add only the minutes left inside that rule.
+- **Measured writing, seventh sitting:** 16:52–17:10 UTC (about 18 min) for the new section, one source row,
+  three information rows, one idea, the refusal additions, the count corrections and this record, plus the
+  ledger row, the receipts and the checks.
+- **Ledger duty, sixth instalment:** nothing new to fold. 2277, 2278 and 2279 are folded; `notes/pending/step2280_IDEAS_ROWS.md`
+  stays **unfolded** — `~/eyeloop/journal.md` still carries only the 2280 *plan*, no review row, and the rule
+  forbids folding unreviewed rows. `notes/IDEAS.md` gains I2281-13; the shortlist's twenty are unchanged (none
+  of this step's rows is accepted yet).
+- Scratch: `results/gather_2281_20261207/generated/s7/` keeps the 61 KB PDF (18 pp.) and its 33 KB extracted
+  text, with a manifest; the 457 KB HTML that answered the Peshitta URL was deleted after the refusal was
+  recorded, since it contains no body. Step total scratch about 9.7 MB; nothing near 1 GiB.
 

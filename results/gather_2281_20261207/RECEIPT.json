@@ -6,13 +6,13 @@
  "start_utc": "15:02:37",
  "continuation_resumed_utc": "15:35:42",
  "counts": {
-  "sources_read": 54,
-  "information_items": 74,
-  "ideas": 12,
-  "refusals_recorded": 26,
-  "sittings": 5,
-  "reading_minutes_measured": 66,
-  "writing_minutes_measured": 70
+  "sources_read": 58,
+  "information_items": 80,
+  "ideas": 13,
+  "refusals_recorded": 28,
+  "sittings": 7,
+  "reading_minutes_measured": 73,
+  "writing_minutes_measured": "about 50 (whole-step wall clock minus measured reading; fetching, checks and commit included)"
  },
  "sitting_1": {
   "sources": "S2281-1 to -22, information F2281-1 to -29, ideas I2281-1 to -4",
@@ -47,7 +47,7 @@
  "reading_minutes_total": 60,
  "reading_floor_minutes": 120,
  "shortfall_recorded": true,
- "shortfall_reason": "two causes, both stated rather than padded: (1) the continuation's own instruction stops reading at 110 minutes after 15:02, which caps the step at 110 minutes and, with 20 already spent, makes the 120-minute floor unreachable; (2) returns collapsed in the second sitting — of sixteen fetch attempts eight were refused (Anubis twice, 404 twice, HTTP 202 with 0 bytes, a 404 page from a PDF host, a restricted body, a Cloudflare stand-in), and the corner was answered by the bodies read",
+ "shortfall_reason": "two causes, both stated rather than padded: (1) the continuation's own instruction stops reading at 110 minutes after 15:02, which caps the step at 110 minutes and, with 20 already spent, makes the 120-minute floor unreachable; (2) returns collapsed in the second sitting \u2014 of sixteen fetch attempts eight were refused (Anubis twice, 404 twice, HTTP 202 with 0 bytes, a 404 page from a PDF host, a restricted body, a Cloudflare stand-in), and the corner was answered by the bodies read",
  "ledger_duty": {
   "status": "completed in sitting 1 and verified; 2279 fold done in sitting 3; 2280 pending NOT folded (no review row in journal)",
   "folded_2277": {
@@ -252,5 +252,14 @@
   ],
   "correction": "the Information header said 'sixty-one' rows while the table held seventy; corrected to seventy-four in place",
   "scratch": "results/gather_2281_20261207/generated/s5/ (two PDFs, 266 KB + 279 KB, plus extracted text)"
+ },
+ "sitting_7": {
+  "resumed_utc": "16:47:49",
+  "sources": "S2281-58 (Psalm 18 // 2 Samuel 22 collation essay)",
+  "information": "F2281-78 to -80",
+  "ideas": "I2281-13",
+  "reading_minutes_measured": 4,
+  "scratch": "generated/s7/ (61 KB PDF + 33 KB extracted text), manifest scratch_manifest_s7.json",
+  "note": "reading window closed at the continuation rule's 16:52 stop; step reading total 73 min, below the brief's 120-min floor"
  }
 }
