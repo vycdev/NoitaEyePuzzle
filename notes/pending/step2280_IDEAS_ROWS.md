@@ -15,11 +15,10 @@ screened explicitly. Result: the corner is genuinely unread — there is no hit 
 `date-group check`, `date-check group` or `M-325`; `check group` appears only in 2160's Barker worksheet
 and 2272's garble-table row; `Yardley` only in 2272's refusal note.
 
-Counts for the journal line: **9 sources read / 26 claimed information rows (plus seven background
-rows) / 5 ideas**. The brief caps items at about 25; 26 are claimed because the last of them — the
-head/tail indicator pair in 10101, where the rear indicator gives the end-point and so checks the
-body's length — is the single most decisive reading of the run, and seven rows are marked † and
-explicitly not claimed.
+Counts for the journal line: **9 sources read / 25 claimed information rows (plus eight background
+rows) / 6 ideas**. The brief caps items at about 25 and exactly 25 are claimed; eight further rows are marked † and
+explicitly not claimed. The decisive reading of the run is the head/tail indicator pair in 10101,
+where the rear indicator gives the end-point and so checks the body's length without a count.
 
 ## Idea rows
 
@@ -30,6 +29,8 @@ explicitly not claimed.
 | I2280-3 | The redundancy, if any, is a *limitation* rather than a field: if the maker used a self-checking group convention (wA+xB+yC+zD = constant) or a code limitation of the sum-parity kind, every aligned window of a declared width satisfies one exact relation and no tail field exists to find. | A small set of relations holds for every aligned window and fails for the same windows under relabelling; coefficients identical for all groups. Boundary: W357's torsion lattice proves obstructions on declared rows, it does not propose this convention. | 1 h | unrun |
 | I2280-4 | The date is a keyed structural parameter, not a field: attested twice — blanks "inserted according to the date", and "the units digit of the date governs the location of the indicator in the first 10 groups". If the maker keyed a width, a blank count or a *position* to the date, the nine share one date-determined statistic and differ only where their assumed dates differ. | A small structural statistic constant across the nine, taking a few discrete values on a monthly grid; a shared run at offsets that order consistently with an assumed date order, and no single offset fits all nine. Does not restate I2275-7: the date is outside the covered set. | 2 h | unrun |
 | I2280-5 | A code text leaves range limitations in every group: if the eyes are code rather than cipher, each group's positions show restricted value ranges (as one Japanese code limited its first place to 4–9 and its second to 0–5), uniform across bodies. | Position-wise value ranges inside each group narrower than the full alphabet and identical across the nine; relabelled windows lose the restriction; effect survives a body-shuffle control. | 45 min | unrun |
+
+| I2280-6 | The constant head is a *tandem group*: if the head run is an immediate repetition of one code group — the glossary's definition, "an immediate repetition of a plain-code group which serves as a garble check" — its length is exactly twice a declared group width and its two halves are identical glyph for glyph. | The head run splits into two identical halves at exactly one interior offset; matched runs of the same length drawn from the bodies do not split identically, and relabelled controls destroy the split. Overlaps I2277-8 only where that row asserts the glyph appears once per copy. | 20 min | unrun |
 
 ## What the readings settled (for the fold)
 
