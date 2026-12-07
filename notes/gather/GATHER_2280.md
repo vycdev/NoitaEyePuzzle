@@ -1,9 +1,11 @@
 # Gather 2280 — The check at the end: what a date-group check carries, and what a message without one loses
 
 Lane 2, step 2280. **Reading only.** `date -u` **2026-12-07 14:37:37 UTC** start; the first sitting
-closed at 15:36, a **second sitting** ran 15:43–16:05 to finish the corner, and a **third sitting**
-(16:08–16:19) read two further bodies and corrected the timing record (the continuations said not to
-start over, so nothing listed below was re-read). Stage checkpoints are in
+closed at 15:36, a **second sitting** ran 15:43–16:05 to finish the corner, a **third sitting**
+(16:08–16:19) read two further bodies and corrected the timing record, and a **fourth sitting**
+(16:20–16:23) tested one of this note's own claims against two passages in bodies already on disk and
+recorded two dated negatives (the continuations said not to start over, so nothing listed below was
+re-read). Stage checkpoints are in
 `results/gather_2280_20261207/checkpoints.txt`; the closing figures are in the timing table at the
 foot of this note and are taken from `date -u`, not estimated. I read fewer sources more deeply:
 **fourteen** bodies (fifteen source rows, one of which is a draft of another), most of them in full or
@@ -371,6 +373,40 @@ recorded, which is the practice that makes a tail count a poor crib unless the b
 known. This is still a reception log: it measures what was sent and what a monitoring station could
 check, not what the addressee did.
 
+## Stage 8 (fourth sitting) — testing this note's own two claims against texts already on disk
+
+Two claims made above were worth one check each, both against bodies already read (no fetch, no new
+source, so nothing here adds to the source count):
+
+1. *"An enciphered message always carries a numerical group count"* (F2280-44 †) is the note's strongest
+   statement about what the eyes' corpus would have been under, so I looked for an attested exception
+   class in the same 1944 manual. Two candidates failed. `CDE` is not a cryptographic class at all but a
+   **commercial tariff indicator** — "Every code message must bear the indicator CDE in the preamble
+   after the check … not to be included in the check (word count)" (DNC 5, art. 244b, tariff chapter) —
+   so the passage in which something is "not counted" is about *charging*, not about crypto.
+   The one-time-pad articles are equally silent: the pad "offers the ultimate in inherent security" and
+   "is used when appropriate for certain special, liaison, and intelligence purposes" (arts. 4201a,
+   4211–4214), with no statement that such traffic omits the count. **Dated negative, 2026-12-07:** this
+   manual contains no class of enciphered traffic exempt from the count. The claim stands as written,
+   with the caveat that it is one service's rule and not a law.
+2. *"A head-only constant is the standard discriminant position"* (F2280-47 †) needs one qualifier the
+   manual itself supplies, and it is the qualifier that matters for the eyes. Identification has **two**
+   methods, and a constant head is only one: "the use of the form of the message itself. For example,
+   the last group of the message may contain a repeat of the group count or the indicators may be
+   peculiar in their formation, or they may be placed in a unique position. Any distinction of this sort
+   will serve. The second method is the addition of a discriminant to the message, generally as a part
+   of the text, most often as the first group … **It may be enciphered.** Where a discriminant is
+   lacking, it is often the task of the traffic analyst to determine means of identifying systems and to
+   isolate homogeneous traffic" (§33; again at §51a, "if there is no discriminant, it is necessary to
+   make use of other features … sorted down by net and then studied for individual peculiarities"; and
+   §71b, systems "where discriminants do not form an obvious guide"). Three consequences. (i) A system
+   with **no** discriminant is an ordinary case, handled by sorting on net and text type — so "no head
+   constant" would not have made the corpus unidentifiable. (ii) A discriminant "may be enciphered",
+   i.e. a constant run *inside* the cipher text is attested, which is the eyes' shape. (iii) But the
+   manual's own list of the cheap alternatives is exactly what the eyes lack: no tail repeat of a count,
+   no peculiar indicator formation, no unique position — one head field and nothing else, which is the
+   *first* method failing and the second method used once.
+
 ## Method notes (not ideas)
 
 - **M1 — the remainder test, stated and not evaluated.** MC Part III uses the group count's remainder
@@ -397,6 +433,7 @@ check, not what the addressee did.
 | a British or Italian *procedure* with a closing check | not found after four searches of the full-text index; dated negative, see stage 4. |
 | Sissons, Part VI.3 "Errors in Encyphering" | **expunged in the source**: "The expungements in this part were made by the NAA on 17 February 1998, pursuant to Australian Archives Act §33(1)(a) and (c)". The one section that would describe error handling and checks is withheld. |
 | M-134-C (SIGABA) history | one table heading, "Daily Rotor Assembly and Check Group"; no operating text. Skim only. |
+| an attested *exempt* class of enciphered traffic, i.e. a counter-example to "encrypted messages must always indicate a numerical group count" | searched the 1944 manual's own tariff and one-time-pad chapters, 2026-12-07: `CDE` is a commercial tariff indicator (art. 244b), not a crypto class, and the pad articles say nothing about counts. **Dated negative**: no exempt class in that service's rules. |
 
 ## Found, not read
 
@@ -448,7 +485,8 @@ Claimed items: **31** — 25 from the first sitting, F2280-35, -39 and -43 from 
 F2280-50, -51 and -52 from the third; that is six over the brief's "at most about 25", and the overage is kept because each
 brief success test (the tail procedure, the codified drop list, the check-versus-count distinction, one
 measured terminal repeat, and one measured computed tail field) is served by exactly one of them. Rows marked † are background
-and are *not* claimed, as the brief requires; F2280-3 was merged into F2280-1 and the number is retired.
+and are *not* claimed, as the brief requires — twenty-one of them, the last being F2280-53 from the
+fourth sitting; F2280-3 was merged into F2280-1 and the number is retired.
 
 | # | Source, place, date | Excerpt | Why it may matter |
 |---|---|---|---|
@@ -503,6 +541,7 @@ and are *not* claimed, as the brief requires; F2280-3 was merged into F2280-1 an
 | F2280-50 | S2280-14, M01b logs for 02-10, 1942 and 1831 UTC | "Note: 983 sent preamble, 984 in postamble" with `477 983 34` … `984 34 000`; and the repair lines `R R 33W BT 6TU6 6TU6 AR (Cont'd repeat groups)`, `RR RPT 54W K (Cont'd repeat groups)` | A live 2014 log of the tail repeat: the count declared before the body, repeated after it between fixed head/tail control tokens and before the terminator, and the end field the operator re-sends when reception fails. Measured in use, not prescribed — the modern counterpart the second sitting could only list. |
 | F2280-51 | S2280-15, message log for a 2025 transmission (page 38 in the extract) | "after a first \"38250\" serial-GC postamble (message #38, 250 groups), there is a second \"38251\" serial-GC postamble stacked on top of it (message #38, 251 groups). The 5-group header at the beginning reports 252 groups, thus actually ignoring the second serial-GC postamble." | The computed tail field caught in the act: one five-figure group carrying serial (38) and count (250) together, a stacked duplicate that disagrees by one, and a header that counts 252 because it includes the two framing groups. Head and tail count different sets in live traffic — I2275-7's rule, unnamed, in a real log. |
 | F2280-52 | S2280-15, two further log notes | "it does *not* feature a serial-GC postamble" (same digital mode, message received); "Test transmissions commonly use rounded group counts such as 250." | The tail is expected but not guaranteed, and its absence is logged as a station property rather than a garble; and a rounded count defeats a count-as-crib unless the body is independently known. The two limits a "no close" argument has to carry. |
+| F2280-53 † | S2280-13, §33, §51a, §71b | "the use of the form of the message itself. For example, the last group of the message may contain a repeat of the group count or the indicators may be peculiar in their formation, or they may be placed in a unique position. Any distinction of this sort will serve. The second method is the addition of a discriminant … most often as the first group … It may be enciphered. Where a discriminant is lacking, it is often the task of the traffic analyst to determine means of identifying systems" — §51a: "if there is no discriminant, it is necessary to make use of other features … sorted down by net and then studied for individual peculiarities" | Background, and the one qualifier on the note's own head claim: identification has two methods and a constant first group is the *usual*, not the necessary, one; a system with no discriminant is ordinary, and a discriminant may itself be enciphered. So the eyes' constant head is attested as a discriminant *inside* the cipher, while the manual's three cheap tail-side alternatives — a count repeat at the end, peculiar indicator formation, a unique position — are all absent: the head method used once, the form method not at all. |
 
 ## Ideas
 
@@ -539,14 +578,17 @@ set; I2280-5 is a claim about the glyph value ranges, not about any key; I2280-6
 | second-sitting writing, checking, commit | 16:05–16:07 | 2 |
 | third sitting: note, receipts and `git log -3` re-read; *Numbers and Oddities* 205 and 339 read; Enigma 2000 route dead (404), Wayback index 503 | 16:08–16:19 | 11 |
 | third-sitting corrections, note, pending rows, checks, commit | 16:19–16:40 | ~21 |
+| fourth sitting: note/receipts/`git log`; `dnc5full.txt` art. 244b and arts. 4201a–4214; `ta.txt` §33, §51a, §71b | 16:20–16:23 | 3 |
+| fourth-sitting writing, stage 8 row, timing correction, checks, commit | 16:23–16:40 | ~17 |
 
-Wall clock across all three sittings: 14:37:37 → 16:19 at the close of reading (**102 minutes**,
-measured at `date -u`), of which reading is about **81 minutes** (50 in the first sitting, 20 in the
-second, 11 in the third) and the rest is writing, the duplicate screen, route tests and setup. That is
-still below the continuation's 110 minutes and the brief's 120 reading minutes, and the shortfall is
+Wall clock across all four sittings: 14:37:37 → 16:23 at the close of reading (**106 minutes**,
+measured at `date -u`), of which reading is about **84 minutes** (50 in the first sitting, 20 in the
+second, 11 in the third, 3 in the fourth) and the rest is writing, the duplicate screen, route tests and
+setup. That is still below the brief's 120 reading minutes, by about a third, and the shortfall is
 reported rather than padded: the third sitting spent about a third of its time on two dead routes
-(Enigma 2000's 404s, the Wayback index 503) and two full-text searches that produced no body, and
-those minutes are not counted as reading. The binding constraint was again the owner's per-look output budget —
+(Enigma 2000's 404s, the Wayback index 503) and two full-text searches that produced no body, and the
+fourth spent part of its three minutes on a false lead (`CDE`, a tariff indicator), none of which is
+counted as reading. The binding constraint was again the owner's per-look output budget —
 every fresh look is capped at about 150 lines or 8 KB, and fourteen bodies plus the full-text searches
 took roughly 70 such looks. What the shorter read bought is depth: the decisive passages (DNC 5 §6223,
 §6272, §6321, the `CK24`/`GR 38` message, TA §23 and §33) were each read twice, and the second reading

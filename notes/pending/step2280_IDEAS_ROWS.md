@@ -1,7 +1,8 @@
 # Step 2280 pending rows (lane 2) — the check at the end: what a date-group check carries, and what a message without one loses
 
 Reading-only step, 2026-12-07, lane 2. Start `date -u` **14:37:37 UTC**; first sitting closed 15:36, a
-second sitting ran 15:43–16:05, and a third sitting ran 16:08–16:19 (nothing already read was re-read);
+second sitting ran 15:43–16:05, a third sitting ran 16:08–16:19, and a fourth sitting ran 16:20–16:23
+(nothing already read was re-read);
 stages checkpointed to `results/gather_2280_20261207/checkpoints.txt`. Nothing was run: no test, script,
 score, simulation, fit or key; no eye input file was opened, hashed, searched or measured; no arithmetic
 at 83, 1,027, the window lengths or the panel counts — the two places where such a formula belongs are
@@ -16,16 +17,26 @@ screened explicitly. Result: the corner is genuinely unread — there is no hit 
 `date-group check`, `date-check group` or `M-325`; `check group` appears only in 2160's Barker worksheet
 and 2272's garble-table row; `Yardley` only in 2272's refusal note.
 
-Counts for the journal line: **14 sources read / 31 claimed information rows (plus twenty background
+Counts for the journal line: **14 sources read / 31 claimed information rows (plus twenty-one background
 rows) / 7 ideas**. The brief caps items at about 25 and 31 are claimed: six over, with the overage named
 in the note (the tail procedure, the codified drop list, the check-versus-count row, the live 2014 tail
 repeat, and the 2025 serial-GC field with its absence and rounding limits) — each is the one row that
-serves a brief success test. Twenty further rows are marked † and explicitly not claimed. The decisive
+serves a brief success test. Twenty-one further rows are marked † and explicitly not claimed; the
+newest is F2280-53, the 1950s traffic-analysis manual's rule that identification has *two* methods —
+"the form of the message itself" or an added discriminant "most often as the first group … It may be
+enciphered" — with systems carrying no discriminant an ordinary case sorted out by net. That is the one
+qualifier on 2277's head reading: a constant first group is the usual, not the necessary, marker, and it
+may sit inside the cipher; but the manual's three cheap tail-side alternatives (a count repeat at the
+end, peculiar indicator formation, a unique position) are all absent from the corpus. The fourth
+sitting also recorded a dated negative: no class of enciphered traffic exempt from the count exists in
+the 1944 Navy rules (`CDE` is a commercial tariff indicator, not a crypto class). The decisive
 reading is the worked US Navy message ending `… BT 221915 GR 11 K`, a count repeated immediately after
 the date-time group in the message ending under an explicit rule; the second is the same office's
 abbreviated form, which drops the group count, then the date, then the time group when speed matters;
 the third is the 2025 monitoring log's `38250`, one terminal group carrying serial 38 and count 250
 beside a header that says 252.
+Reading time measured at `date -u`: 84 minutes of the brief's 120, across 106 minutes of wall clock;
+the shortfall is stated in the note's timing section rather than padded.
 
 ## Idea rows
 
