@@ -1,9 +1,11 @@
 # Step 2278 — A filed copy against the original: what a chancery register keeps of the letter it records
 
 Reading only, 2026-12-07 (lane 1). Start `date -u` **12:41:20 UTC**; the first sitting closed at **13:45 UTC**;
-the continuation ran **13:46–14:18 UTC**; the step closed at **14:25 UTC**. Measured reading is about **96
-minutes** across the two sittings (64 + 32) — below the brief's 120-minute floor and below the continuation's
-110-minute mark; the shortfall is recorded, not padded. The first sitting completed
+the second ran **13:46–14:18 UTC**; the third ran **14:19–14:28 UTC** (about eight of its nine minutes were
+reading); the step closed at **14:29 UTC**. Measured reading is about **104 minutes** across three sittings
+(64 + 32 + 8), with two one-minute gaps — below the brief's 120-minute floor and short of the continuation's
+110-minute mark by about six minutes; the shortfall is recorded, not padded. The third sitting read Zutshi's 2009 article on the surviving fragments of Urban VI's registers of
+common letters, argument and specimen passages. The first sitting completed
 the six stages (Savill's article entire; the ÖAW fragment's introduction, apparatus and specimen letters;
 Heckel's chapters i–v and the Exkurs; Lea's formulary text and large parts of its long introduction; the
 Plumpton introduction and six letters; Wiedemann's legate sections; the Fordham note entire); the second read
@@ -13,7 +15,7 @@ at the introduction and specimen-entry level. No
 eye input file was opened, hashed, searched or measured; no test, script, score, simulation, fit or key;
 no arithmetic at 83, 1,027, the window lengths or the panel counts.
 
-**Counts for the journal line: 13 sources read (12 counted), 50 information items, 8 ideas.** Five further
+**Counts for the journal line: 14 sources read (13 counted), 55 information items, 9 ideas.** Five further
 bodies were refused or unavailable, each with a dated reason, and are listed as found-not-read.
 
 The corner this step was given: step 2274's F2274-59 said a chancery register abbreviates or drops the
@@ -412,6 +414,35 @@ the book.
 
 ---
 
+## Third sitting — what survives of the file itself (14:19–14:31 UTC)
+
+Zutshi, "Unpublished Fragments of the Registers of Common Letters of Pope Urban VI (1378)", in a Festschrift
+for Brigide Schwarz (2009), read for its argument and the passages describing the fragment's make-up, not for
+its appendix of texts. The article describes the three kinds of register (common letters, secret, chamber) and
+then the material remains of one pope's common-letter series: **38 folios** known to survive, 35 of them in
+MS Ottob. lat. 1443 and three elsewhere. The passages read establish four things about the file as a physical
+object, all of them about what the *entry* carries rather than what the letter said:
+
+1. The paper registers of common letters were the working record, and the parchment Vatican Registers were a
+   second-stage copy of them that "from the pontificate of Innocent VI … became increasingly selective" — so
+   the surviving series is itself a selection of a selection.
+2. What is preserved is judged to be "the pope's original register, not a copy of it", because the changes in
+   hand and ink show it was "maintained intermittently, as the letters became available for copying, rather
+   than being written in one go."
+3. Each entry is preceded by a **tax mark** recording the amount payable for registration or `Gratis` /
+   `Gratis pro deo`; a secretary's name (P. Ber., B. Franc.) can stand to the right of the entry; in the ninth
+   year the sum was written so as to interrupt the registrator's name (`N. XXIII de Bento` for Nicolaus de
+   Benevento).
+4. The letters were **grouped by subject matter** under headings — `De litteris communibus`,
+   `De prebendis vacantibus anno nono` — though "not all the letters fall into this category".
+
+So the filed entry's own apparatus is a tax note, a secretary's or registrator's name, and a subject heading;
+the heading is written *above* the entries and can be inaccurate for its group, while the text runs below it.
+This is the strongest statement met in the step about where a file's classification lives: not in the text it
+files.
+
+---
+
 ## Sources (S2278-n)
 
 | id | source | what was read | counted |
@@ -429,6 +460,7 @@ the book.
 | S2278-11 | *Episcopal Registers, Diocese of Worcester: Register of Bishop Godfrey Giffard*, ed. J. W. Willis Bund, Worcestershire Historical Society (1902): <https://archive.org/details/episcopalregiste00worc> | The introduction: the Stubbs definition of an episcopal register, its contents and the dependence of its shape on the bishop, the edition's calendar rule, and the table of registers | yes |
 | S2278-12 | *Letter-Book of Gabriel Harvey, A.D. 1573–1580*, ed. Edward John Long Scott, Camden Society (1884): <https://archive.org/details/letterbookgabri00harvgoog> | The preface (the volume's three parts, scribal hands, transposed and excised leaves, the duplicated letter, the missing works) and the first letters, including the "Benevolo" letter and its heading | yes |
 | S2278-13 | *Registrum sive Liber irrotularius et consuetudinarius Prioratus Beatae Mariae Wigorniensis*, ed. William Hale Hale, Camden Society (1865): <https://archive.org/details/resgistrumsiveli00worc> | The preface (the volume's discovery and nature), the *Elenchus contentorum*, and the introduction's account of its documents, precedents of forms, charters and descriptive rental | yes |
+| S2278-14 | Zutshi, "Unpublished Fragments of the Registers of Common Letters of Pope Urban VI (1378)", in *Papsturkunden des Mittelalters* Festschrift (2009): <https://www.regionalgeschichte.net/wp-content/uploads/2026/04/Zutshi.pdf> | The argument and the passages describing the three register series, the surviving 38 folios, the tax marks, secretaries' names and subject headings; not the appendix of texts | yes |
 
 ## Information (F2278-n)
 
@@ -483,9 +515,14 @@ the book.
 | F2278-47 | S2278-12 | The book's heading for a letter is a descriptive summary ("To his very unfrendly frende that procurid ye edition of his so slender and extemporall devises"), while the letter's own address is a pen-name ("Magnifico Signor Benevolo"). | The file's name for a letter and the letter's own address are separate; either can be withheld or replaced. |
 | F2278-48 | S2278-13 | The Worcester Priory register "contains documents of many kinds": public acts (Magna Carta, Forest Charter, Provisions of Merton), "Precedents of forms to be observed upon the vacancy of a Bishopric", charters, plea records, and a "Descriptive Rental". | A register can be a mixed volume: form book, charter chest and rental in one. |
 | F2278-49 | S2278-13 | The rental leaves "the space left for" each quarter's amount, and "there is scarcely an instance in which the amount received from the manor in each quarter of the year has been inserted in the space left for it." | A file can be a form whose slots stay empty; the blank is a record of what was not supplied. |
-| F2278-50 | S2278-9 | An outgoing letter to the king opens "Excellentissimo principum … domino suo E. Dei gratia regi Anglorum …" and cuts the writer to "Frater W. etc." | In a house's own letter book the sender is the constant and is abbreviated; the addressee is written out. |
+| F2278-50 | S2278-9 | An outgoing letter to the king opens "Excellentissimo principum … domino suo E. … Dei gratia regi Anglorum …" and cuts the writer to "Frater W. etc." | In a house's own letter book the sender is the constant and is abbreviated; the addressee is written out. |
+| F2278-51 | S2278-14 | The parchment Vatican Registers are second-stage copies of the paper Avignon Registers, and "from the pontificate of Innocent VI (1352–1362) the copying became increasingly selective". | A surviving file can be a selection made at a later date from a working record, so absence from it is not absence from the series. |
+| F2278-52 | S2278-14 | Of Urban VI's common-letter registers "only thirty-eight folios … are known to survive", 35 in MS Ottob. lat. 1443; the fragments are absent from the standard register lists and from the study of *membra disiecta*. | What a file keeps can be a handful of leaves, unknown to the standard finding aids. |
+| F2278-53 | S2278-14 | The leaves are judged to be "the pope's original register, not a copy of it", because changes of hand and ink show it "was maintained intermittently, as the letters became available for copying, rather than being written in one go". | The working file is written piecemeal in real time; its order is the order in which texts became available, not the order of the letters' content. |
+| F2278-54 | S2278-14 | Each entry is preceded by a tax mark (a sum, or `Gratis`/`Gratis pro deo`), a secretary's name can stand to its right, and the letters are grouped under subject headings (`De litteris communibus`, `De prebendis vacantibus anno nono`) whose scope is imperfect — "not all the letters fall into this category". | The file's classification is apparatus written above the entry (tax, official, heading), and the heading can misdescribe the group it heads. |
+| F2278-55 | S2278-14 | The three earliest letters in the fragment are dated the day of Urban's coronation (18 April 1378); yet "in late May or early June there was still no means of sealing papal letters with either the leaden bulla or the private seal. Only in late July was a matrix for the bulla produced and did Urban sign petitions." | Registration could run ahead of the sealed issued letter: the file records what was drafted and taxed, not only what was sealed. |
 
-*(50 rows, 50 counted. Two further facts were noted but not counted as items: the chancery's "about 10–20
+*(55 rows, 55 counted. Two further facts were noted but not counted as items: the chancery's "about 10–20
 percent of letters" copied into the registers (S2278-7, a single borrowed statistic), and Pandulf's 1219
 letter surviving in the original at TNA SC 1/1/43 (S2278-6, an original whose function was to carry a
 Lateran canon).)*
@@ -502,18 +539,21 @@ Lateran canon).)*
 | I2278-6 | **Two files of one house overlap without nesting.** Worcester duplicates "much" of the Sede Vacante register "and some few things which are not in the Register" (F2278-31). | If the nine are copies drawn from two overlapping files, pairwise shared material should be non-nested — each message should keep stretches the others lack, including near the head — and no message's shared set should be contained in another's. A strict prefix sharing (everything shared sits before the first divergence) fits copies of one dispatch, not two files. | 45 min, positions only | unrun |
 | I2278-7 | **A file's own name for a text is marginal and classed, and a class recurs.** Worcester's margins give a small closed vocabulary of genres and quote the incipit beside them (F2278-33), while the papal register heads by address (F2278-17). | If the shared head is a class mark, the same short run should head messages of another content class as well, so the nine should split into a few head-runs each shared by a subset (or one class covering all nine with uniform rhetoric). A run confined to the very first position of all nine, with no second class anywhere, fits a written opening rather than a class label. | 30 min, positions and types only | unrun |
 | I2278-8 | **A file can be doctored after entry, and the doctor's scar is local.** The Worcester register's sentence "stating why it was so has been very carefully erased" (F2278-39); the papal rules also show entries changed after registration with the change never sent back (F2278-20, -28). | If the shared head had been removed from filed copies, the removal would leave a local scar: a glyph adjacency at the first split that occurs nowhere else, or a run that begins mid-formula. A clean boundary whose bigrams occur elsewhere fits an untouched text; a unique adjacency at the split fits surgical removal. | 30 min, published positions only | unrun |
+| I2278-9 | **A file written as texts arrive abbreviates backwards.** The Urban VI fragments show the register "maintained intermittently, as the letters became available for copying", and the papal entries shorten repeated material by reference to what is already entered (`ut supra`, `In eundem modum`, F2278-9, F2278-53). | If the nine were entered one after another into one working file, a recurring run should be written out in the first entry that needs it and cut, or referred back to, in the later ones — an order-dependent shortening, not a constant. A head of identical length and content in all nine, with no first-full/later-short gradient, argues that each copy brought its own head and that the nine were not serially registered. | 25 min, positions and lengths only, order as published | unrun |
 
 ## Five-line summary
 
-1. I read thirteen public documents about how a filed copy behaves — Savill's study of Gregory the Great's
+1. I read fourteen public documents about how a filed copy behaves — Savill's study of Gregory the Great's
    register, the Vienna edition of Innocent III's register fragment, Heckel's 1908 comparison of papal,
    English, French and Sicilian registers, Lea's penitentiary form book, the Plumpton letter book, a 2025
    article on papal legates, a Fordham note on a register page, Ottenthal's edition of the papal chancery
    rules, the Worcester priors' letter book, the Worcester Sede Vacante and Giffard registers, Gabriel
-   Harvey's letter book and the Worcester Priory register — and ran nothing.
+   Harvey's letter book, the Worcester Priory register and Zutshi's article on the surviving leaves of Urban
+   VI's common-letter register — and ran nothing.
 2. The answer is sharp and consistent: a register keeps the *addressee* as its heading and finding key, the
    *case*, and sometimes the *date*, and drops the pope's or king's titles, the greeting, the close and every
-   formula the chancery's model book already supplied — because a fixed formula says nothing.
+   formula the chancery's model book already supplied — because a fixed formula says nothing; the entry's own
+   apparatus is a tax mark, an official's name and a subject heading written above the text.
 3. Two letters were read in both forms: Innocent III to Fano against the copy sent to Pesaro (fourteen
    differences, of which one is the whole protocol), and Innocent III to Ely and Bury against the Glastonbury
    cartularies (the register has only the second half; the cartulary supplies the greeting).
@@ -548,8 +588,14 @@ Lateran canon).)*
   reports Heckel's tension rather than hiding it. Either way the *drop-list* is the same.
 - The Plumpton figures are the editor's own counts of Dodsworth's transcripts, not a modern census.
 - Correction made in the continuation: the first sitting's header said the reading was about 60 minutes and short
-  of the floor. The step in fact ran two sittings (64 + 63 = 127 minutes) and the header is corrected. The first
-  receipt's `verification_sitting_utc` was written from a stale clock and is corrected to the real times.
+  of the floor. The step in fact ran three sittings (64 + 32 + 8 = 104 minutes) and the header states them; an
+  earlier draft of this bullet said "64 + 63 = 127", which double-counted the second sitting and is corrected
+  here. The first receipt's `verification_sitting_utc` was written from a stale clock and is corrected to the
+  real times.
+- Zutshi (2009) was read for its argument and the passages describing the fragment, not for its appendix of
+  texts; the "38 folios" count is his statement about known survivals at the time of writing, not a modern
+  census. The article's publication venue (a Festschrift for Brigide Schwarz) is given from the PDF's running
+  head, not from the volume's title page, which I did not see.
 - The Worcester volumes are calendars and abstracts, not transcripts: the Sede Vacante register prints the
   Latin entries with an English calendar around them, and the Giffard volume is explicitly "a Kalendar, not a
   transcript" (F2278-42). Quotations from them are the editor's translation or abstract; the two registers were
@@ -567,8 +613,9 @@ Lateran canon).)*
 
 `results/gather_2278_20261207/` holds: `RECEIPT.json` (clock, counts, refusals), `SAVILL_QUOTES.md` (the
 sentences quoted, with page numbers), `COLLATION_FANO_PESARO.md` (the 14 variants transcribed from the
-apparatus), `READS_2278B.md` (the continuation quotations from Ottenthal and the Worcester book), and `raw/`
-(the OpenAlex, Unpaywall and Crossref responses used to locate the open copies).
+apparatus), `READS_2278B.md` (the second sitting's quotations from Ottenthal and the Worcester book),
+`READS_2278C.md` (the third sitting's quotations from Zutshi 2009, with the PDF's hash and the three failed
+routes), and `raw/` (the OpenAlex, Unpaywall and Crossref responses used to locate the open copies).
 Ignored working files under `generated/gather_2278/`: the Savill PDF and its text, the ÖAW volume PDF and
 text, Heckel's volume text, Lea's text, the Plumpton text, the Wiedemann PDF and the Fordham page, plus the
 four continuation texts (Ottenthal, the Worcester letter book, the Sede Vacante register, the Giffard register)

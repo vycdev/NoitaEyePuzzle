@@ -1,16 +1,18 @@
 <!-- Step 2278 rows, lane 1, 2026-12-07. Reading only: no test, score, fit or measurement was run. -->
 
-**Daily summary, 2026-12-07 (step 2278, lane 1).** I read thirteen public documents about what a filed copy keeps
+**Daily summary, 2026-12-07 (step 2278, lane 1).** I read fourteen public documents about what a filed copy keeps
 of the letter it records — the Vienna edition of Innocent III's register fragment (which prints, for one letter,
 the register entry against the copy the recipient kept), Savill's study of Gregory the Great's register,
 Heckel's 1908 comparison of papal, English, French, Sicilian and Aragonese register practice, a thirteenth-century
 papal penitentiary form book, the Plumpton family letter book, a 2025 article on a papal legate, a Fordham
 note on a register page, Ottenthal's edition of the papal chancery rules, the Worcester priors' letter book,
-the Worcester Sede Vacante and Giffard registers, Gabriel Harvey's letter book and the Worcester Priory
-register — and ran nothing. The answer is the same in every chancery
+the Worcester Sede Vacante and Giffard registers, Gabriel Harvey's letter book, the Worcester Priory
+register and Zutshi's article on the surviving leaves of Urban VI's common-letter register — and ran nothing.
+The answer is the same in every chancery
 read: the filed copy keeps the *addressee*, the case and sometimes the date, and drops the sender's titles, the
 greeting, the close and every formula the office's model book already supplied, because a fixed formula carries
-no news, while the papal rules make registration the last act of issue and put the date of expedition in the
+no news; what the entry itself adds is a tax mark, an official's name and a subject heading written above the
+text, while the papal rules make registration the last act of issue and put the date of expedition in the
 margin. Read in both forms, Innocent III's letter to Fano differs from the copy sent to Pesaro at fourteen
 points, of which one is the whole protocol and thirteen are body readings, and the letter to Ely and Bury
 survives in the register only from the middle of its body, the greeting coming from a Glastonbury cartulary.
@@ -25,8 +27,8 @@ text.
 ## Step 2278 — what a filed copy keeps (reading only)
 
 Full note: [GATHER_2278](gather/GATHER_2278.md); receipts in `results/gather_2278_20261207/`.
-**13 sources read (12 counted), 50 information items, 8 ideas.** Start 12:41 UTC; two sittings
-(12:41–13:45, 13:46–14:18; about 96 minutes, shortfall recorded). No eye input opened, hashed, searched or measured; no test, script or arithmetic at
+**14 sources read (13 counted), 55 information items, 9 ideas.** Start 12:41 UTC; three sittings
+(12:41–13:45, 13:46–14:18, 14:19–14:28; about 104 minutes, shortfall recorded). No eye input opened, hashed, searched or measured; no test, script or arithmetic at
 83, 1,027, the window lengths or the panel counts.
 
 | ID | Question | Result | One numerical line |
@@ -49,8 +51,9 @@ Full note: [GATHER_2278](gather/GATHER_2278.md); receipts in `results/gather_227
 | T2278-16 | What does an episcopal register define itself as? | Stubbs: "Every Bishop kept … a register of all his official acts"; the registers are "official journals … of all their Episcopal acts", with documents added "as shewing the cause or the authority for any action" | 1 definition, 2 classes of entry |
 | T2278-17 | Can a letter book hold letters never sent, and what survives a cut leaf? | Harvey's book has 25 fair copies beside unsent Spenser drafts ("quite impossible to decide" if they passed), transposed pages and four cut leaves; the lost matter is known from "a marginal note … intended to form the heading" | 1 heading outlives its text |
 | T2278-18 | What does a personal file do with the same letter twice? | It **abbreviates the repeat**: "This letter is undated. It occurs again in an abbreviated form on page 182"; and one file can hold a form book and a rental whose quarterly slots are left empty | 1 abbreviated duplicate, 1 unfilled form |
+| T2278-19 | What survives of the file itself, and what does an entry add? | Of Urban VI's common-letter registers **38 folios** survive, judged "the pope's original register, not a copy"; each entry is preceded by a **tax mark**, may carry a secretary's name, and sits under a subject heading that "not all the letters" fit | 38 folios, 2 apparatus fields |
 
-**New ideas (I2278-1…-8).** None was tested; each predicts something about the published glyphs.
+**New ideas (I2278-1…-9).** None was tested; each predicts something about the published glyphs.
 
 | ID | Hypothesis | Prediction about glyph 66, the splits or the aligned windows | Rough cost | Status |
 | --- | --- | --- | --- | --- |
@@ -62,6 +65,31 @@ Full note: [GATHER_2278](gather/GATHER_2278.md); receipts in `results/gather_227
 | I2278-6 | **Two files of one house overlap without nesting.** Worcester duplicates "much" of the Sede Vacante register "and some few things which are not in the Register" (F2278-31). | If the nine are copies drawn from two overlapping files, pairwise shared material should be non-nested — each message should keep stretches the others lack, including near the head — and no message's shared set should be contained in another's. A strict prefix sharing fits copies of one dispatch, not two files. | 45 min, positions only | unrun |
 | I2278-7 | **A file's own name for a text is marginal and classed, and a class recurs.** Worcester's margins give a small closed vocabulary of genres and quote the incipit beside them (F2278-33), while the papal register heads by address (F2278-17). | If the shared head is a class mark, the same short run should head messages of another content class as well, so the nine should split into a few head-runs each shared by a subset (or one class covering all nine with uniform rhetoric). A run confined to the very first position of all nine, with no second class anywhere, fits a written opening rather than a class label. | 30 min, positions only | unrun |
 | I2278-8 | **A file can be doctored after entry, and the doctor's scar is local.** The Worcester register's sentence "stating why it was so has been very carefully erased" (F2278-39); the papal rules also show entries changed after registration with the change never sent back (F2278-20, -28). | If the shared head had been removed from filed copies, the removal would leave a local scar: a glyph adjacency at the first split that occurs nowhere else, or a run that begins mid-formula. A clean boundary whose bigrams occur elsewhere fits an untouched text; a unique adjacency at the split fits surgical removal. | 30 min, published positions only | unrun |
+| I2278-9 | **A file written as texts arrive abbreviates backwards.** The Urban VI fragments show the register "maintained intermittently, as the letters became available for copying" (F2278-53), and papal entries shorten repeated material by reference to what is already entered (`ut supra`, `In eundem modum`, F2278-9). | If the nine were entered one after another into one working file, a recurring run should be written out in the first entry needing it and cut, or referred back to, in later ones — an order-dependent shortening. A head of identical length and content in all nine, with no first-full/later-short gradient, argues that each copy brought its own head and the nine were not serially registered. | 25 min, positions and lengths only, order as published | unrun |
+
+## Folded from step 2276 (lane 3) — seven accepted rows, seven struck
+
+Source: `notes/gather/GATHER_2276.md` (printed gospel parallels and canon tables), folded from
+`notes/pending/step2276_IDEAS_ROWS.md`. Reading only; none run.
+
+| ID | Hypothesis | Prediction about the published glyphs | Rough cost | Status |
+| --- | --- | --- | --- | --- |
+| I2276-1 | **Slot-relative mark:** one glyph feature can carry different information in different columns (Rushbrooke's spaced type means a different relation in each column). | A rare variant is confined to one side of an edge in one window class and to the other side in another; one fixed meaning everywhere argues against a slot-relative label. | 45 min, positions and types only | unrun |
+| I2276-2 | **One complete member:** every printed parallel reads one column whole and inserts the rest. | Exactly one message lacks an internal window edge that the others have, or its edge set is a proper subset of theirs. | 30 min, positions only | unrun |
+| I2276-3 | **Permuted slot identity:** the column order is re-assigned per section (Tischendorf prints Matthew+Luke in one section, Mark+Matthew in another). | For at least one window the message-to-slot assignment that fits the others fails; one assignment fitting every window argues against a re-assignable grid. | 45 min plus a declared permutation search | unrun |
+| I2276-10 | **Doubtful blocks are handled by omission, displacement or small type, never a new mark** (Mark 16:9–20 omitted, moved to an appendix, or printed small). | A window absent in one message is present elsewhere, displaced or typographically distinguished; uniform treatment argues against a copy-with-editorial-marks reading. | 30 min, positions only | unrun |
+| I2276-12 | **A marginal key points to places, not sections:** Rushbrooke's margin gives page numbers and its text "[Compare Matthew 58]". | A repeated positional mark equals another message's start or a previous window's location rather than a class label. | 35 min, positions only | unrun |
+| I2276-13 | **The first slot marks the source:** Robertson puts Mark first in 1922 because Matthew and Luke used Mark's framework. | One message's window starts are a subset of every other's, and every other start is shared with it or falls strictly inside one of its windows; a symmetric edge set argues against a priority-ordered set. | 30 min, published positions only | unrun |
+| I2276-14 | **Correspondence need not be on the page:** Robertson's parallel is carried by numbered section order and titles alone, with no grid, rules or blanks. | No glyph-level feature distinguishes window classes at all, and any assignment of messages to slots must come from outside the nineteen windows. | 40 min, positions only | unrun |
+
+**Struck (seven):** ~~I2276-4~~ blank-as-alignment → **I2276-10**; ~~-5~~ frame width is data → **I2276-2**;
+~~-6~~ paragraph-level grid → **I2276-14**; ~~-7~~ counts drift by convention → **I2276-12**;
+~~-8~~ a lacuna has a token → **I2276-10**; ~~-9~~ decoration states arity → **I2276-2**; ~~-11~~ an all-stop edge
+is ambiguous → **I2276-14**.
+
+**Still pending:** `notes/pending/step2277_IDEAS_ROWS.md` (lane 2) is not folded here because neither that
+file nor `RESEARCH_STATE.md` names which of its thirteen rows were accepted; it stays for a later fold
+once the accepted subset is recorded.
 
 <!-- Step 2274 rows, lane 1, 2026-12-07. Reading only: no test, score, fit or measurement was run. -->
 
