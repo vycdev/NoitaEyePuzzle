@@ -87,8 +87,8 @@ keyed to producer or rank, never a sentence of the message.**
 
 Reading only. Full note with links, quotations and read scope: [GATHER_2274](gather/GATHER_2274.md); receipts in
 `results/gather_2274_20261207/`. **50 source rows, 25 counted information items (of 66 numbered rows), 18 unrun
-ideas**; 18 idea rows and 18 question rows below. Measured wall-clock reading about 86 minutes over four sittings (10:23–10:45,
-10:52–11:28, 11:38–11:52 and 11:52–12:06 UTC); twelve named bodies could not be fetched and are listed in the note with the
+ideas**; 18 idea rows and 18 question rows below. Measured wall-clock reading about 78 minutes over four sittings (10:23–10:45,
+10:52–11:28, 11:38–11:52 and 11:52–11:58 UTC); twelve named bodies could not be fetched and are listed in the note with the
 reason (a saints'-lives incipit index whose host no longer resolves, and the register-versus-original study behind
 a Cloudflare challenge among them), so the brief's 120-minute reading floor was not met and that is recorded, not
 padded. Nothing was run and no eye input was opened, hashed, searched or measured.

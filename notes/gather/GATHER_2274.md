@@ -21,7 +21,7 @@ second key outside it — a shelfmark, an author, a number, a date or a register
 shared opening as sufficient identity; the Classical answer to exactly that problem is the *secundo folio*, the
 opening words of the second leaf, recorded because a copy's opening words cannot tell it from another copy, and
 the papyri show the weaker device actually at work: a title in the left margin, sometimes in another hand,
-sometimes added long after the text. The third sitting added four last bodies: the oldest library catalogue, which
+sometimes added long after the text. The third sitting added four last bodies and one supporting page: the oldest library catalogue, which
 sorted by genre and *author* and carried the first line as one field among seven; the painted label on a Roman
 wine jar, which states commodity, weight and owner in a fixed grammar whose case marks each field's role and which
 may carry a slogan that is not the commodity; the Torah portion, which is *named* by one or two distinctive words
@@ -134,13 +134,13 @@ seal — and only the last two fit a run identical in every member.
 | the last bodies and deep reads | 11:20 | 11:28 | Mallan on Dio's book indices, the *Graduale Romanum* alphabetical index via GregoBase, Holford's "Reading a Manuscript Description", the MLGB3 introduction; then the Murano lemma counts and the rest of the Plaine & Easie guidelines |
 | ledger, shortlist and checks | 11:34 | 11:37 | Tier 1 rows and daily summary updated, shortlist refreshed, artifact budget, map and tests, commit, push |
 | **second continuation**: the Sumerian index, the five title places, the marginal hand, the register | 11:38 | 11:52 | ETCSL essay, complete catalogue and the Ur III catalogue N1; Barbiero on Roman comic titles; Prodi on lyric titles; the German diplomatics article on registers |
-| **third continuation**: the first library catalogue, the jar label, the lectionary name and the class seal | 11:52 | 12:06 | Wikipedia "Pinakes", "Titulus pictus", "Decretals of Gregory IX", "Weekly Torah portion", "Thus have I heard" |
-| note, receipts, ledger and checks (third continuation) | 12:06 | 12:30 | new rows S2274-46…-50 and F2274-62…-66, ideas I2274-17/-18, counts and demotions; budget, map and tests; commit, push |
+| **third continuation**: the first library catalogue, the jar label, the lectionary name and the class seal | 11:52 | 11:58 | Wikipedia "Pinakes", "Titulus pictus", "Decretals of Gregory IX", "Weekly Torah portion", "Thus have I heard" |
+| note, receipts, ledger and checks (third continuation) | 11:58 | 12:05 | new rows S2274-46…-50 and F2274-62…-66, ideas I2274-17/-18, counts and demotions; budget, map and tests; commit, push |
 
-Reading time measured: **about 86 minutes** of wall clock across 50 source rows. The first sitting
+Reading time measured: **about 78 minutes** of wall clock across 50 source rows. The first sitting
 (10:23–10:45) gave 22 minutes; the first continuation read from 10:52 to about 11:28 with no idle waiting;
-the second continuation read from 11:38 to 11:52; the third read from 11:52 to 12:06; the rest of the step was
-writing, the ledger and the checks. The task's 120-minute reading floor was **not met** (86 against 120) and the
+the second continuation read from 11:38 to 11:52; the third read from 11:52 to 11:58; the rest of the step was
+writing, the ledger and the checks. The task's 120-minute reading floor was **not met** (78 against 120) and the
 shortfall is recorded rather than padded. Causes, in order: twelve requested or named bodies could not be opened
 at all (three hosts did not answer, four refused with a challenge or 403, one PDF would not parse, one file was
 paywalled, three pages do not exist); the earlier session ended early at 75 minutes; and this continuation was

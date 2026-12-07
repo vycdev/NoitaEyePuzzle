@@ -21,11 +21,11 @@ eye input file was opened, hashed, searched or measured.
 | note, ledger, shortlist, checks | 11:28–11:37 |
 | **second continuation**: Sumerian index, five title places, marginal hand, register | 11:38–11:52 |
 | note, receipts, ledger, checks (second continuation) | 11:52–12:20 |
-| **third continuation**: Pinakes, the jar label, the Liber Extra order, the Torah portion, "thus have I heard" | 11:52–12:06 |
-| note, receipts, ledger, checks (third continuation) | 12:06–12:35 |
+| **third continuation**: Pinakes, the jar label, the Liber Extra order, the Torah portion, "thus have I heard" | 11:52–11:58 |
+| note, receipts, ledger, checks (third continuation) | 11:58–12:05 |
 
-Reading measured ≈86 min across 50 source rows in four sittings (10:23–10:45, 10:52–11:28, 11:38–11:52 and
-11:52–12:06); writing, folding and checks ≈75 min. The task's 120-minute reading floor was **not met** (86 against 120) and is
+Reading measured ≈78 min across 50 source rows in four sittings (10:23–10:45, 10:52–11:28, 11:38–11:52 and
+11:52–11:58); writing, folding and checks ≈68 min. The task's 120-minute reading floor was **not met** (78 against 120) and is
 reported as a shortfall, not padded: twelve named bodies refused or would not parse (below), the first session
 ended early, and this continuation was told to stop reading at 110 minutes from the 10:22 start.
 
