@@ -187,8 +187,8 @@ Twenty-nine rows; ten earlier rows were merged rather than split (noted in the r
   ledger fold (9 minutes) and to writing. No further body would have changed the answer, so more reader-minutes
   were not manufactured by re-reading. A later step that wants 180 minutes of reading should be given a corner
   whose answer is not reached in twenty.
-- **Measured writing:** ledger fold 9 minutes (15:17–15:26); note two passes and receipts **15:33–15:52 UTC**;
-  checks and commit after that. Exact close time is the commit timestamp.
+- **Measured writing:** ledger fold 9 minutes (15:17–15:26); note, receipt and checks **15:27–15:34 UTC**;
+  committed at 15:34 UTC (commit `b479d4764`, pushed after a rebase onto lane 3's 2279 commits).
 - Scratch: `results/gather_2281_20261207/generated/` holds 57 fetched files (HTML and PDF), 16,933,228 bytes, ignored, with a
   SHA-256 manifest at `results/gather_2281_20261207/scratch_manifest.json`. Kept because a later lane-1 step on
   "the duplicate that differs" will want S2281-4, -5, -8, -9, -10, -14, -17 without re-fetching; nothing near
