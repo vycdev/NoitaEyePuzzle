@@ -7,14 +7,14 @@ used and nothing was logged in to; nothing was posted or purchased. Every statem
 page or public API response that was read. There is no decode attempt here by design.
 
 Clock: start `date -u` **2026-12-07 19:27:31 UTC**; hard stop 22:27:31 UTC; a 120-minute reading floor and a
-180-minute stop. Checkpoints are in `results/gather_2287_20261207/CHECKPOINTS.md`. Reading achieved: **about 27
-minutes** of source reading across three sittings (19:28–19:33 the held-note screen; 19:33–19:46 the official
-record and the maker feeds; 19:46–19:50 the port README and the Reddit and podcast indexes), plus a two-minute
-check at 19:50 of Arvi Teikari's September 2026 design essays, which the record already holds at S2262-2 and which
-therefore earn no credit. The shortfall against the 120-minute floor is recorded, not padded: the delta is five
-days of near-silence, and after these bodies the only remaining routes were bodies the earlier sweeps already hold
-— re-reading one is forbidden here and earned nothing when checked — or engine-level fan material that decides
-nothing about the game's text. Downloads stay under ignored `generated/gather_2287/`; compact receipts under
+180-minute stop. Checkpoints are in `results/gather_2287_20261207/CHECKPOINTS.md`. Reading achieved: **about 20
+minutes** of source reading in two sittings (19:28–19:33 the held-note screen; 19:33–19:46 the official record, the
+maker feeds and the indexes), plus a two-minute check at 19:46 of Arvi Teikari's September 2026 design essays, which
+the record already holds at S2262-2 and which therefore earn no credit. The shortfall against the 120-minute floor
+is recorded, not padded: the delta is five days of near-silence, and after these bodies the only remaining routes
+were bodies the earlier sweeps already hold — re-reading one is forbidden here and earned nothing when checked — or
+engine-level fan material that decides nothing about the game's text. Downloads stay under ignored
+`generated/gather_2287/`; compact receipts under
 [`results/gather_2287_20261207/`](../../results/gather_2287_20261207/).
 
 ## What the question was
