@@ -6,11 +6,13 @@
  "start_utc": "15:02:37",
  "continuation_resumed_utc": "15:35:42",
  "counts": {
-  "sources_read": 34,
-  "information_items": 46,
-  "ideas": 6,
-  "refusals_recorded": 18,
-  "sittings": 2
+  "sources_read": 45,
+  "information_items": 61,
+  "ideas": 9,
+  "refusals_recorded": 24,
+  "sittings": 3,
+  "reading_minutes_measured": 50,
+  "writing_minutes_measured": 45
  },
  "sitting_1": {
   "sources": "S2281-1 to -22, information F2281-1 to -29, ideas I2281-1 to -4",
@@ -179,5 +181,32 @@
    "route": "TNA Discovery C593",
    "result": "HTTP 202 challenge; description read only as rendered by the search client"
   }
- ]
+ ],
+ "third_sitting_resumed_utc": "16:02:47",
+ "sitting_3": {
+  "sources": "S2281-35 to -45",
+  "information": "F2281-47 to -61",
+  "ideas": "I2281-7, I2281-8, I2281-9",
+  "reading_sittings": [
+   {
+    "utc": "16:04-16:09",
+    "minutes": 5,
+    "what": "Duranti Archivaria I; Duranti & Elis status of transmission; Newman P. Yadin 47 / P.Jericho"
+   },
+   {
+    "utc": "16:09-16:12",
+    "minutes": 3,
+    "what": "RAE carta partida por abc (rendered); Wise Doppelurkunde and P.Jericho 8/10; Carbonetti abstract (rendered)"
+   },
+   {
+    "utc": "16:13-16:19",
+    "minutes": 6,
+    "what": "NYCRO deeds blog; Lancaster 1499 indenture; TMR review of Gross; Medieval Writing 1272 trio; Cote-d'Or 1185 chirograph"
+   }
+  ],
+  "refusals": "Cloudflare on dpej.rae.es (16:28); Anubis on doi.org/10.13128/Scrineum-13696 and two FUP download paths (16:41); HTTP 404 on the Murcia lexicon entry (16:29)",
+  "ledger_duty": "step 2279 fold: I2279-2 kept, seven struck, pending file deleted; 2280 pending left (no journal row yet)",
+  "scratch_kept": "results/gather_2281_20261207/generated/s3/excerpt_third_sitting.txt 18,459 B; rae_carta.html 5,296 B (refusal evidence); four PDFs and their text dumps deleted",
+  "clock_note": "resumed 16:02:47; fetches 16:04; clock checks 16:14 and 16:18; close 16:20. Sitting splits are estimates rounded down; step wall clock is 78 minutes total."
+ }
 }

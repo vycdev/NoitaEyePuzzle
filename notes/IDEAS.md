@@ -1,9 +1,10 @@
 <!-- Step 2281 rows, lane 1, 2026-12-07. Reading only: no test, score, fit or measurement was run. -->
 
-**Daily summary, 2026-12-07 (step 2281, lane 1).** I read thirty-four public descriptions and studies of one
+**Daily summary, 2026-12-07 (step 2281, lane 1).** I read forty-five public descriptions and studies of one
 object on which the same text is written twice, from the Greek and Roman papyri of the Judaean desert through the
-bronze military diploma to the medieval cut charter, a notary's register set against its fair copy, the split
-wooden tally and a modern edition of a manuscript that holds one New Testament letter twice. In most of them one
+bronze military diploma to the medieval cut charter, the Spanish alphabet-cut deed, a notary's register set against
+its fair copy, the split wooden tally and a modern edition of a manuscript that holds one New Testament letter
+twice. In most of them one
 copy is closed and one is left open, the open copy is the one people read and the closed copy is the one a court
 opens, and the closed copy is often the one that survives worst because a rolled-up text is what gets lost. The
 copies are meant to differ: the kept copy often holds only the operative core, without the closing formulae, while
@@ -11,23 +12,38 @@ the issued copy holds the formulae and the reasons, and an office copy can be ma
 shortened form, so a small difference can be evidence of the job rather than of fraud. Which copy wins is not one
 rule, because the English counterpart rule gives precedence to the grantor's part and lets a clear mistake displace
 it, the parties may agree which piece is the original, and a copy kept back in an ark exists so that a falsified
-copy in circulation can be caught. Nothing readable came out of this, and the next test I would run is whether the
-differences between the matched windows sit at the ends of the windows, where a block of formulae would fall, using
-only the published positions and costing about half an hour.
+copy in circulation can be caught. Two later bodies sharpened this: the archival theorists say two copies count as
+two originals only when they are word-for-word identical, and then the older one is the original, while a copy made
+for an act that travels to someone belongs to the receiver and a copy made to last belongs to the maker; and on the
+alphabet-cut deed neither half is a copy, because both pieces are originals that prove themselves by fitting
+together, with the alphabet itself written large between them and cut through. Two later bodies went further: the
+cut can outlive the duplicate — letters later put two full texts on separate sheets and still jagged the top edges
+as a symbol — and the duplicate was often a picture for people who could not read either copy. Nothing readable came out of this,
+and the next test I would run is whether the differences between the matched windows sit at the ends of the windows,
+where a block of formulae would fall, using only the published positions and costing about half an hour.
 
-## Gathered from step 2281 (lane 1) — six rows, all unrun
+## Gathered from step 2281 (lane 1) — nine rows, all unrun
 
 Source: `notes/gather/GATHER_2281.md` (a text written twice on one object). Reading only; none was run. Rows 1–4
-are the first sitting; rows 5–6 come from the continuation (15:36–16:03 UTC).
+are the first sitting; rows 5–6 come from the second (15:36–16:03 UTC); rows 7–9 from the third (16:04–16:30 UTC).
 
 | ID | Hypothesis | Prediction about the published glyphs | Rough cost | Status |
 | --- | --- | --- | --- | --- |
 | I2281-1 | **The head is a devise, not a text.** A devise is a short word written once between two copies and cut through; it belongs to neither body and is meaningless on one half. | The shared run is short, recurs nowhere in the bodies and is not drawn from the body's label distribution; the first divergence after it begins both texts. A run of ordinary body glyphs in ordinary proportions argues it is text. | 45 min, positions and counts only | unrun |
-| I2281-2 | **The sealed copy is the careless one.** In every object read the sealed copy is written last, smaller and more abbreviated, and its errors are the later ones. | Variants within each aligned pair concentrate on one side far above equal sharing, and that side has lower local glyph variety. Even sharing argues for two independent copies. | 1 h, positions only | unrun |
+| I2281-2 | **The sealed copy is the careless one.** In every object read the sealed copy is written last, smaller and more abbreviated, and its errors are the later ones. *(Qualified: the best-described surviving pair, the 1185 Dijon chirograph, slips both ways — line-filling and a forgotten cedilla on either side.)* | Variants within each aligned pair concentrate on one side far above equal sharing, and that side has lower local glyph variety. Even sharing argues for two independent copies. | 1 h, positions only | unrun |
 | I2281-3 | **A designed duplicate divides the content.** Sealed copies keep the operative minimum (parties, amount, date) and drop remedies; open copies keep the full text. | The shared head is built from the corpus's most repeated labels (a date or a name recurs; a narrative does not), and the first divergence enters narrative-like material. | 45 min, counts only | unrun |
 | I2281-4 | **A duplicate is licensed to differ in one slot per recipient.** Pairs were adapted to their recipients; one deed has one language inside and another outside; a court copy adds one field. | One short near-equal divergence per message at one position, bodies shared; any court-style copy carries one extra short field. Multiple divergence slots or a growing gradient argue against it. | 1 h, positions only | unrun |
 | I2281-5 | **Where the copies differ says which job each copy had.** The kept copy holds the operative core and the issued copy the formulae, so the divergence falls in an end-block (Altamura 1344; Chancery's systematic abbreviation). | Per aligned pair, most differing positions fall in the last part of the window and the openings agree; an even spread argues for two independently written texts. | 30 min, published positions only | unrun |
 | I2281-6 | **A duplicate can be a division, and a division's halves are complementary, not noisy.** In the split tally one mark is cut into two halves, so each side keeps a different half of every mark and one pairing relates the two sides. | The two sides' label sets are complementary subsets (union larger than either), and differing pairs follow a single bijection rather than scattered substitutions. Two full label sets with arbitrary differences argues for a relabelled copy. | 1 h, positions only, no scoring | unrun |
+
+| I2281-7 | **The closure is counted, and the count is the content.** The sealed copy's witness field is one mark per knot, a short count is a named defect ("bald writ"), and one missing slot may be filled after the fact. | The shared head's length repeats as a count elsewhere in the corpus (a run of equal length, or a number of distinct marks equal to the head's length), and where a head is shorter the difference is a whole slot, not a cut glyph. A head length varying with no matching count argues it is text. | 45 min, lengths and counts only | unrun |
+| I2281-8 | **Space or time decides which copy may be abridged.** A duplicate made to travel belongs to the receiver, an archive copy to the maker; the two are the same document only when nothing but order separates them. | No message should be systematically shorter or more formulaic: the nine bodies should be equal-length within a small band with no abbreviation gradient, which argues for nine simultaneous originals rather than a kept/issued pair. A derivable shorter copy fits a made-for-the-archive duplicate. | 30 min, published lengths only | unrun |
+
+| I2281-9 | **A devise need not sit inside the repeated passage.** The cut survives as a bare symbol after the duplicate leaves the sheet, so a device can declare the *type* of a document while nothing is repeated under it. | The shared head should not itself appear as one of the aligned windows, and window alignments should begin after it; head positions recurring inside the alignments argues the head is written text. | 25 min, published positions only | unrun |
+
+**Cross-reference.** I2281-8 compares the nine to each other; I2281-5 asks where inside a window a difference
+falls; I2281-2 asks which side differs; I2281-9 asks whether the head stands outside the windows altogether.
+None restates another.
 
 **Pointer:** I2256-15 ("split-record/tally test") predicted *unsystematic* differences for a tally reading; the
 tally's halves are complementary by construction, so I2281-6 carries the corrected signature and I2256-15 stays
@@ -142,7 +158,22 @@ F2277's three-letter tail modifier (a real service forbids one head over several
 value visible → answered by F2277's character-perfect head check; ~~I2277-14~~ entry outlives its
 referent → background to **I2277-10** (F2277-33).
 
-**Still pending:** `notes/pending/step2279_IDEAS_ROWS.md` (lane 3) is not touched here.
+## Folded from step 2279 (lane 3) — one accepted row, seven struck
+
+Source: `notes/gather/GATHER_2279.md` (a harmony without columns). Folded 2026-12-07 by lane 1 from
+`notes/pending/step2279_IDEAS_ROWS.md`, which was then deleted. Reading only; nothing run.
+
+| ID | Hypothesis | Prediction about the published glyphs | Rough cost | Status |
+| --- | --- | --- | --- | --- |
+| I2279-2 | **A combination label, not a slot label.** Osiander's harmony used fifteen letters to denote which gospels stand in each pericope, so a mark can name the *set* present rather than a position. | Window marks take a small fixed set of values, one per membership pattern actually used, repeat across windows with the same membership, and never split by position within a window. | 45 min, published positions only | unrun |
+
+**Struck (seven).** ~~I2279-1~~ mark-on-the-parallel is a reading of a printed underline, not a prediction
+about glyphs (background to **I2276-14**); ~~I2279-3~~ incipit-marked/end-unmarked is answered by the record's
+shared-opening-with-no-shared-close fact; ~~I2279-4~~ three grades of correspondence is a control design, not an
+idea, and restates **I2276-2**; ~~I2279-5~~ the flattened bold/paragraphus contrast restates **I2279-2**'s
+set-label move at one remove; ~~I2279-6~~ a seam drawn inside a unit restates **I2276-2**; ~~I2279-7~~ a pointer
+where the parallel will not fit restates **I2276-12**; ~~I2279-8~~ the doubled address in Broadus restates
+**I2279-2** (the same alignment carried twice, once by membership).
 
 ## Folded from step 2276 (lane 3) — seven accepted rows, seven struck
 

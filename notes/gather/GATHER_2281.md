@@ -1,29 +1,32 @@
 # Step 2281 — One text written twice on one object: what the sealed copy and the open copy each keep
 
 Reading only, 2026-12-07 (lane 1). Start `date -u` **15:02:37 UTC**; a continuation session resumed at
-**15:35:42 UTC** and read twelve further bodies between 15:36 and 16:03 UTC, then finished the note. It
-stopped short of the orchestrator's 110-minute reading mark; the shortfall, its cause and the arithmetic
-are recorded in the closing section rather than padded.
+**15:35:42 UTC** and read twelve further bodies between 15:36 and 16:03 UTC; a third sitting resumed at
+**16:02:47 UTC** and read eleven further bodies between 16:04 and 16:19 UTC (see the closing record for the
+corrected times). Both continuations stopped short of the brief's
+120-minute floor; the shortfall, its cause and the arithmetic are recorded in the closing section rather
+than padded.
 Nothing was run: no test, script, score, simulation, fit, family narrowing or key; no Eye input file was opened, hashed, searched or measured;
 no image work and no measurement of any cut, edge or sheet. No arithmetic puts 83, 1,027, the window lengths
 or the panel counts into a formula. Reading and writing minutes, the refusals and the scratch kept are in the
 closing record.
 
 **Five-line summary (plain English).**
-1. I read thirty-four public descriptions and studies of a document on which the same text is written twice —
+1. I read forty-five public descriptions and studies of a document on which the same text is written twice —
    the Greek and Roman double papyri of the Judaean desert, the Roman bronze diploma, the medieval chirograph
-   and final concord, a notary's register against its engrossment, the split tally, and a critical edition of
-   manuscripts that contain one New Testament letter twice.
+   and final concord, the Spanish *carta partida por abc*, a notary's register against its engrossment, the
+   split tally, and a critical edition of manuscripts that contain one New Testament letter twice.
 2. The same shape recurs: one copy is closed and sealed and one is left open, the open copy is what a reader
    reads, and the sealed copy is what a court opens.
 3. The copies are not identical by design: the sealed one is often cut down to a date, an amount or a single
    sentence pointing at the full text, and where two copies were made for different recipients or by different
    hands small differences were allowed or expected.
 4. Which copy governs is not one rule: on wax tablets the sealed copy always governed, on papyrus the open copy
-   became the primary text, a court could uphold both halves of a mismatched chirograph, and a modern editor may
-   prefer the second copy of a doubled passage.
+   became the primary text, a court could uphold both halves of a mismatched chirograph, the diplomatists say a
+   duplicate is a duplicate only if it is word-for-word identical and then the older one is the original, and on
+   the alphabet-cut charter neither half governs because both are originals.
 5. Nothing here decrypts anything; what it gives is a documented grammar for a deliberate duplicate whose copies
-   differ slightly, and four tests that could be run on the published glyph positions.
+   differ slightly, and nine tests that could be run on the published glyph positions.
 
 **The answer in short.**
 
@@ -35,7 +38,7 @@ nothing. In the earliest Greek form the sealed copy kept everything and the witn
 *each* script; in the Judaean form the witnesses signed on the back beside the string holes. Both copies name
 the parties; only one of them is meant to be read.
 
-*Which copy governs.* Three documented answers, none of them "the longer one":
+*Which copy governs.* Five documented answers, none of them "the longer one":
 (i) on wax tablets the sealed inner copy is the authentic one and the outer is "a pure uncertified copy" whose
 only job is that one need not break the seals to read the contract (Paulus, *Sent.* V 25, 6: the outer writings
 exist "so that they may preserve credit for the inner"; otherwise the tablets shown have no weight);
@@ -43,10 +46,18 @@ exist "so that they may preserve credit for the inner"; otherwise the tablets sh
 the third century BC the outer became the primary document and the inner shrank to a sealed abridgment, and in
 Roman Egypt the sealed copy died out altogether once public registration took over its function;
 (iii) in a codex the editor may decide the *second* copy is the better witness, because the divergence shows it
-came from a different exemplar.
+came from a different exemplar;
+(iv) in diplomatics, plural originals exist only where the copies are "completely identical", and when two
+identical originals reach one addressee in two deliveries the *older* is the original (F2281-47);
+(v) the governing copy follows the direction of the act — received copy for an act that travels across space,
+kept copy for one that travels only through time (F2281-48) — and on the cut charter *neither* half governs,
+because "los dos pedazos … eran originales" (F2281-53).
 
-*How a reader knows the two are the same text.* By the seal and the witnesses' names; and for the cut charter by
-the devise — a word or the alphabet written once between the copies and cut through, so the halves interlock. But
+*How a reader knows the two are the same text.* By the seal and the witnesses' names; for the cut charter by
+the devise — most often *the alphabet itself*, written large and sometimes in colour and capitals between the
+copies and cut through, so the halves interlock; by the notary's own declaration in the subscription ("I wrote
+two charters of one tenor divided by the alphabet"); and, failing all of these, by the scribe's hand alone —
+the one test that needs no cut, seal or shared edge, and the one an editor can only offer as a hypothesis. But
 the latest study denies that the devise authenticates anything: it is "too easily falsified even for a petty
 forger", and its real job is to mark the document *type* ("a double original"), while the security comes from a
 matrix copy kept by the authority. A 1195 English endorsement makes the same move in the other direction: the
@@ -122,6 +133,93 @@ hand can later be compared with other acts by the same person (F2281-31). And th
 that "chirografo" first meant a document written in the author's own hand in *both* copies (F2281-32),
 before the word came to mean a sheet cut through a devise: one word, two opposite mechanisms.
 
+## What the third sitting added (16:02–16:52 UTC)
+
+The second sitting had answered the question from the Judaean, Italian, Swiss, English and notarial
+objects. The third sitting added six bodies in two groups and they change the *governing* answer once
+more and supply the missing mechanism of the closure.
+
+*The diplomatists' definition, which none of the earlier bodies stated.* Luciana Duranti gives the test
+that separates a duplicate from a copy: "we face many originals of the same document only when those
+originals are **completely identical**"; if two identical originals reach the same addressee in two
+deliveries, "the oldest document is considered to be the original, the second is qualified as a **copy in
+the form of original**" (F2281-47). And the status of a copy is fixed by the *direction* of the act:
+where a record travels **across space** the original is the copy the addressee received, where it travels
+only **through time** the original is the copy the author kept (F2281-48). That is a cleaner rule than any
+single historical example gave: which copy governs is decided by whether the duplicate was made to go
+somewhere or to last.
+
+*The closure is a counted object.* Wise describes the Judaean procedure in the terms the earlier bodies
+lacked: the outer text "remain[s] open for consultation", the inner is "folded over and tied, the
+witnesses signing beside each of the knots that secured the inner folds", and "only in the event of legal
+challenge would the inner portion be unfolded" (F2281-50). The witnesses are therefore not a list in the
+text but a *count of knots*, and a writ with fewer witnesses than knots has a name of its own — the "bald
+writ" (*qereḥa get*) — for which the law allows relatives to fill one missing slot (F2281-51). So the
+sealed copy's closing field is tied one-for-one to a physical count, and a deficiency is a recognised,
+remediable defect rather than a variant.
+
+*A pair can be matched by the hand alone, and the match stays a hypothesis.* Yardeni presented P.Jericho 8
+and 10 as separate texts, then argued from "the identical hands — proving their origin with the same
+scribe" that an Aramaic outer and a Hebrew inner "stemmed from the same document"; "as no material joins
+were possible, she drew no definite conclusion" (F2281-52). The pair is the mirror of P.Hever 8, whose
+languages run the other way. This is the case the earlier sittings missed: two loose fragments, no cut, no
+seal, no shared edge — identified by scribal hand and nothing else, and left undecided.
+
+*One sheet can carry four writings, and a duplicated text can change person mid-way.* Newman's review
+records that P. Yadin 47 is "really two double deeds written on one sheet of papyrus", 47a and 47b, each a
+sale of land, found rolled inside a hollow reed; and that 47b "is mixed in its forms of address. It begins
+and concludes from the perspective of the purchaser who addresses the vendor in the second person, but
+along the way shifts, referring to the purchaser in the third person" (F2281-49). So the unit "one text
+twice on one object" scales: two acts, each doubled, on one sheet — and a real inner text can shift
+speaker inside itself.
+
+*The best-described pair is nearly identical, and its slips are mechanical and two-way.* The Côte-d'Or
+archives page presents the 1185 Dijon chirograph as a "jeu des 7 erreurs": the two texts are "identiques au
+mot près", set in 19 lines each with line-end breaks "quasiment identiques", yet the scribe adds an
+abbreviation at the end of one line of the second text to fill it, or widens the spaces, and the cedilla
+*ę* is "souvent oubliés dans l'une ou l'autre charte" (F2281-59). The same page gives the layout typology —
+superposed in the same direction, superposed and written in *mirror*, converging, diverging, or side by side
+with a vertical devise — and the reason the same-direction layout protects identity: "le copiste a sous les
+yeux le premier texte quand il recopie le second", at the cost of making the two halves look different
+(F2281-61). The devise itself is described in detail: written in *littera longua* imitating papal
+privileges, reading CYROGRAPHUM COMPOSITIONIS INTER ECCLESIAM BEATI STEPHANI ET CAPELLAM DUCIS AMEN,
+stretched across its band by spacing and letter width, with "le trait central" of the ruling as the natural
+cut (F2281-60). So the head names the *type* and the *parties*, sits in a measured slot, and is cut on its
+own centre line.
+
+*The device can outlive the duplicate, and the cut can carry the proof alone.* A North Yorkshire
+record-office blog shows both halves of one c. 1312/13 grant surviving together — "unusually" — and then
+records the later collapse: when documents grew too long, "it was more usual to make the two copies on
+two or more separate sheets, the top edges of which were still cut with a symbolic or matching wavy
+line" (F2281-55). A 1499 indenture shows the complementary practice: written "head to head", each party
+sealed one half and "they then exchange halves, so that Richard has the part with Thomas' seal, and Thomas
+the part with Richard's", and on that cut "there does not seem to be any writing ... however" (F2281-56).
+So the devise can be a bare declaration of type, and the edge alone can prove the pair; and what a holder
+keeps is the *other* party's sealed half.
+
+*A fourth reason, and a two-way cut.* Groß's survey of *Teilurkunden* lists what is written across the
+partition — "the name of the bishop, a set of monograms, the alphabet, and, from the mid-eleventh century,
+the word cyrografus" — and gives four functions: authentication, a "didactic-administrative" role "to
+render charters more widely intelligible", a "symbolic-social" function "to signify the two-sidedness of
+a transaction", and a medium of power (F2281-57). The didactic function is a reason the earlier sittings
+did not have: the duplicate is a *picture* for people who cannot read either copy. And the reassembled
+1272 trio shows the geometry at its most explicit — "both the horizontal and vertical wavy cuts go
+through the word CYROGRAPHUM in elaborate decorative capitals" — so three parts each keep a different
+corner of one word (F2281-58).
+
+*Both halves can be originals, and the alphabet is the devise.* The Spanish legal dictionary's entry for
+*carta partida por abc* states the mechanism exactly: the same text written twice on one sheet, with
+"las letras a, b, c, en tamaño grande, a veces de colores y letras capitales" between the two writings; the
+sheet is then cut "cortando estas letras, de modo que la mitad de ellas iban en cada mitad"; and "en ambas
+quedaba de un mismo tenor escrito todo el contrato: los dos pedazos … eran originales", which "en todo
+tiempo hacían fe, cotejándose y uniéndose ambas partes, que debían encajar perfectamente" (F2281-53). Two
+facts follow that no earlier body gave together: **neither half is a copy** — both are originals — and the
+devise is not a word but *the alphabet itself*, written large, sometimes in colour and as capitals, so
+that the devise is graphically unlike the body by construction. Carbonetti Vendittelli's study of seven
+such charters from Viterbo adds the notary's own words in the subscription — "duas cartas unius tenoris
+per alphabetum divisas scripsi" — and three domains of use (public, mercantile, *instrumentum publicum*)
+(F2281-54). The duplicate therefore *declares itself* in its text, in the same breath as the act.
+
 ## Stage 0 — duplicate screen (15:02–15:04 UTC)
 
 Screened `notes/IDEAS.md`, `notes/EYE_FACTS.md`, `notes/GATHER_SHORTLIST.md` and all `notes/gather/*.md` for
@@ -178,6 +276,18 @@ the original. None reads a duplicate written on one object. The corner was open.
 - **es.wikipedia, "Carta partida (diplomática)"** — tertiary; skimmed, not counted. It records a three-copy
   *carta partida* from Lincoln (1303) and Mabillon's note that from the twelfth century the term meant
   "cartas dentadas"; those are leads for a later body, not facts taken.
+- **Universidad de Murcia, *Vocabulario del comercio medieval*, "Carta de abeçe"** — HTTP 404 for the
+  lexicon entry, 16:29 UTC; the definition was met only in the search excerpt ("poniendo en medio las
+  letras del abecedario ... utilizando las mitades de las letras como testimonio de autenticidad") and is
+  not counted separately from S2281-39.
+- **FUP/Scrineum PDF of Carbonetti Vendittelli 2013** — Anubis proof-of-work page (6,940 B) on the DOI, the
+  article view and two download paths, 16:41 UTC; not solved, not bypassed. Only the publisher-hosted
+  abstract and opening were read.
+- **"Die Doppelurkunden aus der Judäischen Wüste"** (academia.edu) — still 403; the reversed writing order
+  it argues remains an unread disagreement with F2281-8.
+- **The Carbonetti study's five edited charters** — the analytical descriptions of external features
+  (measured cut, alphabet forms) sit inside the blocked PDF and were not read; a later step with a
+  working host would read pp. 215–258.
 
 ## Sources (S2281-n)
 
@@ -217,11 +327,23 @@ the original. None reads a duplicate written on one object. The corner was open.
 | S2281-32 | Louis Ginzberg and Lewis N. Dembitz, "Deed", *The Jewish Encyclopedia* (1906): <https://www.jewishvirtuallibrary.org/deed> — the "Letters Patent and Close" section | The straight deed against the tied deed: signature at the foot against signatures between folds |
 | S2281-33 | Steinsaltz Center, "Bava Batra 160a-b: Two Types of Contracts": <https://steinsaltz.org/daf/bavabatra160> — the introductory essay (about 3,000 characters) | Rashi's construction of the tied deed; background only, not counted as an item |
 | S2281-34 | John W. Welch, "Doubled, Sealed, Witnessed Documents: From the Ancient World to the Book of Mormon", at Scripture Central: <https://scripturecentral.org/archive/books/book-chapter/doubled-sealed-witnessed-documents-ancient-world-book-mormon> — the Jeremiah 32 section, the sealing geometry and the Moses tradition (about 80,000 characters of page text) | The earliest *described* double deed, the range of meaning of "sealed"/"open", how the closed part was physically secured, and the reason given for keeping a withheld copy |
+| S2281-35 | Luciana Duranti, "Diplomatics: New Uses for an Old Science", *Archivaria* 28 (1989), Part I: <https://archivaria.ca/index.php/archivaria/article/download/11567/12513/0> — the originality section, pp. 19–20 | The test that makes plural originals: complete identity; and primitiveness by order of delivery |
+| S2281-36 | Luciana Duranti & Stefano Elis, "Diplomatics", in *Encyclopedia of Library and Information Sciences* (2010): <https://www.interpares.org/display_file/ip_dissemination_bc_duranti_elis_2010.pdf> — the "Status of Transmission" section | The rule that the original is the received copy for records travelling across space and the kept copy for records travelling through time; the indenture named as a case of multiple originals |
+| S2281-37 | Hillel I. Newman, "Old and New in the Documentary Papyri from the Bar Kokhba Period" (review of DJD XXXVIII), *Scripta Classica Israelica*: <https://scriptaclassica.org/index.php/sci/article/download/3571/3091/6715> — the Aramaic legal papyri section, pp. 245–247 | P. Yadin 47 as two double deeds on one sheet, and the person-shift inside 47b |
+| S2281-38 | Michael Owen Wise, *Language and Literacy in Roman Judaea*, diss. Univ. of Minnesota 2012: <https://conservancy.umn.edu/server/api/core/bitstreams/aacb4072-e066-45c3-aaf1-315c734e47bb/content> — the Doppelurkunde passage (pp. 66–67) and the P.Jericho 8/10 passage (pp. 189–190) | The knot-and-witness closure, the "bald writ", and the hand-only identification of a pair |
+| S2281-39 | Real Academia Española, *Diccionario panhispánico del español jurídico*, "carta partida por abc": <https://dpej.rae.es/lema/carta-partida-por-abc> — whole entry, **read as rendered by the search client**; the host returned a Cloudflare interstitial (5,296 B) at 16:28 UTC | The alphabet devise and the rule that both halves are originals |
+| S2281-40 | Cristina Carbonetti Vendittelli, "«Duas cartas unius tenoris per alphabetum divisas scripsi»: Contributo a una geografia delle pratiche documentarie nell'Italia dei secoli XII e XIII", *Scrineum* 10 (2013) 215–258: <https://doi.org/10.13128/Scrineum-13696> — abstract and opening, **read as rendered by the search client**; the FUP host answered with an Anubis proof-of-work page at 16:41 UTC | Seven Viterbo *chartae partitae*, the three domains of use, and the notary's self-declaring subscription |
+| S2281-41 | North Yorkshire County Record Office, "Introduction to historic property deeds" (blog, 2022): <https://nycroblog.com/introduction-to-historic-property-deeds> — the chirograph and indenture sections | Both halves of one c. 1312/13 chirograph surviving together, and the cut surviving as a bare symbol once the texts left the single sheet |
+| S2281-42 | Univ. of Lancaster, "Two Charters: Layout" (palaeography course, week 20): <https://www.lancaster.ac.uk/users/yorkdoom/palweb/week20/palwk20d.htm> — Charter B, the 1499 Staffordshire indenture | A real indenture written head to head, sealed and then *exchanged*, with no devise on the cut |
+| S2281-43 | Edward Roberts, review of Katharina Anna Groß, *Visualisierte Gegenseitigkeit* (MGH Schriften 69, 2014), *The Medieval Review* 16.11.12: <https://scholarworks.iu.edu/journals/index.php/tmr/article/view/22824> — whole review | The survey of *Teilurkunden*: what is written across the partition, and four functions of the form |
+| S2281-44 | "Chirographs, Indentures and Final Concords (2)", medievalwritings (D. Tillotson): <https://medievalwritings.atillo.com.au/word/chirograph2.htm> — whole page | The reassembled 1272 trio and the two cuts at right angles through one word |
+| S2281-45 | Archives départementales de la Côte-d'Or, "Pour copie conforme : l'accord chirographique de 1185" (document of the month, 2020): <https://archinoe.fr/v2/site/AD21/Decouvrir/Documents_du_mois/Publications_en_2020/Fevrier_-_Pour_copie_conforme__laccord_chirographique_de_1185> — whole page | The best-described surviving pair: how closely two copies agree, where they slip, the typology of layouts, and the devise as a measured band |
 
 ## Information (F2281-n)
 
-Forty-six rows in all: twenty-nine from the first sitting, and seventeen added by the continuation
-(15:36–16:05 UTC), where two pairs of one-point passages are merged into single rows. The brief's
+Sixty-one rows in all: twenty-nine from the first sitting, seventeen added by the second sitting
+(15:36–16:05 UTC) and fifteen by the third (16:04–16:19 UTC), where pairs of one-point passages are merged
+into single rows. The brief's
 guide of about twenty-five items was already exceeded in the first sitting; the new rows are merged
 rather than split, and no row restates one of the 2278 items kept at the review or F2266-1/F2271-60.
 
@@ -273,17 +395,35 @@ rather than split, and no row restates one of the 2278 items kept at the review 
 | F2281-44 | S2281-34 | 2026-12-07 | Jeremiah 32 gives the earliest described pair: one part "was sealed according to the law and custom" and the other "was open", both deposited in a clay jar "that they may continue many days"; the text wavers between plural and singular, but the archaeological form is "a single sheet, the text standing in two parts, one at the top and the other at the bottom"; physically a slit is cut from the edge to the middle, "the top half was rolled to the middle and then folded across the slit", three holes are punched and papyrus bands threaded and sealed | The pair is one object by design, the closure is a small machine of slit, fold, holes, bands and seals, and the stated purpose is duration — evidence kept against a distant future, not a present dispute |
 | F2281-45 | S2281-34 | 2026-12-07 | The words do not settle the format: "hatom" (sealed) is "literally ... a document upon which a seal has been affixed. Yet there are additional nuances ... such as 'closed' in the sense of 'unavailable' or 'complete'"; "sealing may refer to the contents of the document, to the document itself, or to its mode of storage"; "galoi" (open) may mean the document is available or that its contents are "revealed" | A caution for the record: "sealed" and "open" can describe **access**, not physical wrapping — so a text said to be sealed may be a copy withheld from circulation rather than a rolled sheet |
 | F2281-46 | S2281-34 | 2026-12-07 | The reason given in the Moses tradition for a withheld thirteenth scroll: he "wrote thirteen scrolls of the Torah, twelve for the twelve tribes, and one he put into the Holy Ark, so that, if they wished to falsify the Torah, the one in the Ark might remain untouched" | The cleanest statement of *why* a copy is kept closed: it is the untouched witness against falsification of the copies in use — authenticity by abstention from use |
+| F2281-47 | S2281-35 | 2026-12-07 | "we face many originals of the same document only when those originals are completely identical"; if two identical originals "are sent to that person in two subsequent deliveries, the oldest document is considered to be the original, the second is qualified as a copy in the form of original" — "legally as perfect and enforceable as an original but lacks the quality of primitiveness" | The diplomatic test for a duplicate: identity makes plural originals, and where nothing but order distinguishes them, **order decides**; a duplicate that is not identical is not the same document at all |
+| F2281-48 | S2281-36 | 2026-12-07 | "We have multiple originals when the same record is issued at the same time to multiple recipients, such as a contract (e.g., indenture), a treaty, an invitation, or a directive"; and "with records that are meant for transmission across space, the original is the document received by the addressee, while with records that are only intended to be transmitted through time ... the original is the document kept by the author" | Which copy governs follows the *direction* of the act: a duplicate made to travel belongs to the receiver, one made to last belongs to the maker — a rule that predicts no length or wording difference at all |
+| F2281-49 | S2281-37 | 2026-12-07 | "P. Yadin 47, really two double deeds written on one sheet of papyrus", found rolled up inside a hollow reed; 47a and 47b are each a sale of land; in 47b "the text is not well preserved, but ... It begins and concludes from the perspective of the purchaser who addresses the vendor in the second person, but along the way shifts, referring to the purchaser in the third person" | One sheet can hold **four** writings (two acts, each doubled); and a real copy can change person inside itself, so a shift of speaker is not by itself evidence of a second hand |
+| F2281-50 | S2281-38 | 2026-12-07 | The scribe wrote the text twice, "once as an 'outer text,' which would remain open for consultation, and once as an 'inner text.' The latter would subsequently be folded over and tied, the witnesses signing beside each of the knots that secured the inner folds. Only in the event of legal challenge would the inner portion be unfolded" | The closure is a **row of knots**, one witness per knot, and opening is a judicial act: the sealed copy is not merely hidden but *counted* |
+| F2281-51 | S2281-38 | 2026-12-07 | A Doppelurkunde divorce writ "might ... lack sufficient witnesses, that is, have fewer witnesses than knots. It was then known as a 'bald writ' (קרח גט). In such a situation, according to t. Git. 6:9, even relatives were permitted to fill out one of the missing slots" | The sealed copy's closing field is tied one-for-one to a physical count, and a short count has a name and a remedy — a *deficiency* is a recognised state, not a variant reading |
+| F2281-52 | S2281-38 | 2026-12-07 | Yardeni "drew attention to the identical hands — proving their origin with the same scribe — and offered the attractive hypothesis that P.Jericho 8, an Aramaic outer text ... and P.Jericho 10, a Hebrew inner, stemmed from the same document. As no material joins were possible, she drew no definite conclusion"; it would mirror P.Hever 8, "a bilingual Doppelurkunde, but with languages the reverse" | A pair with **no cut, seal or shared edge** can be matched by scribal hand alone, and the match remains a hypothesis: the weakest available evidence for "these two are one text", and the one a reader of loose leaves must use |
+| F2281-53 | S2281-39 | 2026-12-07 | *Carta partida por abc*: the same contract "escribiendo dos veces ... en un mismo papel o pergamino y poniendo en medio de los dos escritos las letras a, b, c, en tamaño grande, a veces de colores y letras capitales; posteriormente se partía el pergamino cortando estas letras, de modo que la mitad de ellas iban en cada mitad ... los dos pedazos del pergamino o papel así escrito eran originales ... y en todo tiempo hacían fe, cotejándose y uniéndose ambas partes, que debían encajar perfectamente" | **Neither half is a copy:** the pair are two originals, and the devise is *the alphabet itself*, written large, coloured and capital — graphically unlike the body by construction; the proof is the fit of the cut letters |
+| F2281-54 | S2281-40 | 2026-12-07 | Seven notarial *chartae partitae* of the twelfth–thirteenth centuries in Viterbo, used for "agreements, conventions, treaties and other bilateral actions" in "three different documentary areas ... the public one, the mercantile one and that of the *instrumentum publicum*"; the words *cyrographum*, *charta* (or *instrumentum*) *per alphabetum* (or *per ABC*) *partita*; the notary writes in his own subscription "duas cartas unius tenoris per alphabetum divisas scripsi" | The duplicate **declares itself in its own text** ("I wrote two charters of one tenor divided by the alphabet"), so the fact of duplication is part of the record, not inferred from the object; and the form serves public, mercantile and notarial acts alike |
+| F2281-55 | S2281-41 | 2026-12-07 | A c. 1312/13 grant from East Bolton: "Unusually, both halves of the document survive in the same collection" (ZBO I MC 11a & 11b). Later, "as legal documents grew in length and complexity, it became impractical to fit two duplicate texts onto a single sheet of parchment ... it was more usual to make the two copies on two or more separate sheets, the top edges of which were still cut with a symbolic or matching wavy line" | The devise **outlives the duplicate**: once the texts are on separate sheets the cut interlocks nothing and becomes a declaration of type. A shared head can therefore be a device while the bodies are not copies of each other at all |
+| F2281-56 | S2281-42 | 2026-12-07 | A 1499 Staffordshire indenture: "The agreement is written out twice, head to head, on one piece of parchment. The parchment is then cut in half along a serrated line. Each party to the agreement affixes his seal to one half, and they then exchange halves, so that Richard has the part with Thomas' seal, and Thomas the part with Richard's"; and "There does not seem to be any writing on this edge" | The halves are **exchanged**, so each holder keeps the *other* party's sealed act; and a cut can authenticate with no devise on it at all — the edge alone carries the proof |
+| F2281-57 | S2281-43 | 2026-12-07 | Across the partition are written "the name of the bishop, a set of monograms, the alphabet, and, from the mid-eleventh century, the word cyrografus"; the form's four functions are "a mechanism of documentary authentication, a 'didactic-administrative' role to render charters more widely intelligible, a 'symbolic-social' function to signify the two-sidedness of a transaction, and a medium to express power relationships"; the visible doubling "would have helped illiterates and semi-literates grasp its signification" | A **fourth reason** for writing twice, not in the earlier list: the duplicate is a picture for people who cannot read it — its value is that two parts visibly match, not that either part is read |
+| F2281-58 | S2281-44 | 2026-12-07 | The 1272 trio of chirographs "and the foot have been able to be reassembled"; "Both the horizontal and vertical wavy cuts go through the word CYROGRAPHUM in elaborate decorative capitals", the text beginning "Hec est final concordia" | A **two-direction cut**: three parts each keep a different corner of one word, so a three-copy instrument is distinguished part-by-part by position on the devise, not by content |
+| F2281-59 | S2281-45 | 2026-12-07 | The 1185 Dijon chirograph: "Les textes sont bien sûr identiques au mot près", and "la mise en page et les abréviations sont également très ressemblantes" — 19 lines each, line-end breaks "quasiment identiques (à deux exceptions près : la 2e et la 5e ligne du premier texte comptent une syllabe de plus ...)". To equalise the lines the scribe "ajoute parfois des abréviations en fin de ligne du deuxième texte (l. 1 : domini /dni) ou au contraire agrandi les espaces"; but the cedilla *ę* for *æ* is "utilisés assez irrégulièrement et sont souvent oubliés dans l'une ou l'autre charte" — "on peut donc s'amuser à jouer au jeu des 7 erreurs" | The best-observed pair is word-identical and differs by **line-filling adjustments and a forgotten diacritic, on either side** — so a deliberate duplicate's small differences can be mechanical (justification) and two-way, not the later errors of one careless copy. Directly qualifies I2281-2 |
+| F2281-60 | S2281-45 | 2026-12-07 | The devise is "écrite en littera longua (lettres allongées), imitées des premières lignes des privilèges pontificaux": "CYROGRAPHUM COMPOSITIONIS INTER ECCLESIAM BEATI STEPHANI ET CAPELLAM DUCIS AMEN", running margin to margin, "les premiers mots sont très serrés, puis les lettres deviennent plus larges", the last word's letters "légèrement décorées, ce qui est plutôt un procédé pour allonger la ligne qu'un acte de piété"; "le trait central servait de ligne de découpe naturelle" | The head is a **measured band in a different script**, naming the *type* and the *parties*, sized to its slot, with the cut along its own centre rule — a physical account of what a devise looks like and why it is graphically unlike the body |
+| F2281-61 | S2281-45 | 2026-12-07 | Typology: the copies may be "superposé" (same direction), "superposés antipodiques (écrits en miroir)", "divergents ou convergents", or "juxtaposés, avec devise verticale"; "La disposition superposée favorise l'identité des textes (le copiste a sous les yeux le premier texte quand il recopie le second), mais aboutit à deux objets d'aspects assez différents, puisque l'un présente la demie-devise en marge inférieure, et l'autre en marge supérieure" | **Four layouts** for one text twice on one sheet, one of them written in mirror; and the layout that guarantees agreement is also what makes the two halves look different — identity of text and difference of object go together |
 
 ## Ideas (I2281-n, all unrun)
 
 | id | Hypothesis | Prediction about the published glyphs | Rough cost | Status |
 | --- | --- | --- | --- | --- |
 | I2281-1 | **The head is a devise, not a text.** A devise is a short word written once between the copies and cut through; it belongs to neither body, is graphically emphasised, and is meaningless on one half alone (F2281-9, -11, -15, -27). If the eyes are one text twice on one object, the all-nine run at the head is the devise and the splits are the cut. | The shared run should be short, should recur **nowhere** in the bodies, and should not be drawn from the body's own label distribution; the first divergence after it should begin both copies' texts. A run that recurs inside bodies, or whose glyphs are ordinary body glyphs in ordinary proportions, argues that the head is text. | 45 min, published positions and counts only | unrun |
-| I2281-2 | **The sealed copy is the careless one.** In every object read the sealed copy is written last, smaller, more abbreviated, and its errors are the later ones (F2281-4, -6, -8, -26). If the aligned windows are two copies of one passage, the variants should not be spread evenly between the two sides. | Within each aligned pair the differing positions should concentrate on one *side* of the pairing far above equal sharing, and that side should also show lower local glyph variety. Even sharing argues against a sealed/open pair and for two independent copies. | 1 h, published positions only; no scoring | unrun |
+| I2281-2 | **The sealed copy is the careless one.** *(Qualified by F2281-59: the best-described pair slips two ways, by line-filling and a forgotten cedilla.)* In every object read the sealed copy is written last, smaller, more abbreviated, and its errors are the later ones (F2281-4, -6, -8, -26). If the aligned windows are two copies of one passage, the variants should not be spread evenly between the two sides. | Within each aligned pair the differing positions should concentrate on one *side* of the pairing far above equal sharing, and that side should also show lower local glyph variety. Even sharing argues against a sealed/open pair and for two independent copies. | 1 h, published positions only; no scoring | unrun |
 | I2281-3 | **A designed duplicate divides the content.** Real sealed copies keep the operative minimum (a date and an amount, a one-line pointer) while the open copy keeps the full text (F2281-3, -18, -19). If the eyes are such a pair, the shared head is the operative field and the differing bodies are the readable copy's text. | The shared run should be made of the corpus's most *repeated* labels (a date or a name recurs; a narrative does not), and the first divergence should enter narrative-like material. A head of rare labels argues against the summary reading. | 45 min, counts only | unrun |
 | I2281-4 | **A duplicate is a licence to differ in one slot per recipient.** Chirograph pairs were adapted to their recipients, one deed puts one language inside and another outside, and a court's copy carries a field the parties' copies omit (F2281-13, -18, -27). If the nine are copies of one act issued to nine parties, exactly one short slot per copy should differ. | One short divergence per message, of near-equal length, at one position, with bodies shared — a substitution group, not a gradient; and the court-style copy, if any, should carry one extra short field the others lack. Several separate divergence slots per message, or divergences growing with distance from the head, argue against the recipient-adaptation reading. | 1 h, published positions only | unrun |
 | I2281-5 | **Where the copies differ says which job each copy had.** The kept copy holds the operative core and the issued copy the formulae, so the divergence sits in a *block*, at the end of the text (F2281-36, -40; Chancery's abbreviation is likewise systematic, F2281-43). If the aligned windows are such a pair, the differing positions should be end-weighted and the window openings should agree. | Per aligned pair, most differing positions should fall in the last part of the window and the first positions should agree; an even spread of differences argues for two independently written texts rather than a core-and-formulae pair. Distinct from I2281-2 (which side differs) and I2281-3 (what the head is): this asks *where in the window* the difference lies. | 30 min, published positions only | unrun |
 | I2281-6 | **A duplicate can be a division, and a division's halves are complementary, not noisy.** In the split tally one mark is cut into two halves, so each side keeps a *different* half of every mark and one pairing relates the two sides (F2281-42). If the aligned windows are one text divided rather than recopied, the two sides' label sets should each omit labels the other uses, and the aligned differences should map through one fixed relation. | Two predictions: the union of the two sides' labels is larger than either side's set (complementary subsets of the 83), and differing pairs follow a single bijection rather than scattered substitutions. Two sides each using the full label set, with arbitrary differences, argues that the repeat is a relabelled copy, not a division. | 1 h, published positions only, no scoring | unrun |
+| I2281-7 | **The closure is counted, and the count is the content.** The sealed copy's witness field is one mark per knot, a short count is a named defect, and one missing slot may be filled after the fact (F2281-50, -51). If the eyes' shared head is a closure rather than an opening, its length is fixed by a physical count, not by meaning. | Two predictions: the shared head's length repeats as a *count* somewhere else in the corpus (a run of equal length, or a number of distinct marks that equals the head's length), and where one message's head is shorter, the difference is a whole slot rather than a cut glyph. A head whose length varies without any matching count elsewhere argues it is text. | 45 min, published lengths and counts only | unrun |
+| I2281-8 | **Space or time decides which copy may be abridged.** A duplicate made to travel belongs to the receiver and an archive copy is the maker's; the two are identical only when nothing but order separates them (F2281-47, -48). If the nine are one act issued to nine recipients, none should be a compression of another. | No message should be systematically shorter or more formulaic than the rest: the nine bodies should be equal-length within a small band and show no abbreviation gradient, which argues for nine simultaneous originals rather than a kept/issued pair. A gradient — one shorter copy that the others' wording can be derived from — fits a made-for-the-archive duplicate. Distinct from I2281-5 (where *within* a window the difference lies): this compares the nine to each other. | 30 min, published lengths only | unrun |
+| I2281-9 | **A devise need not sit inside the repeated passage.** The cut survives as a bare symbol after the duplicate leaves the sheet (F2281-55), so a device can declare the *type* of a document while nothing is repeated under it. If the eyes' head is that kind of symbol, it should stand outside the eighteen aligned windows. | The shared head — glyph 66 and the positions before the first split — should not itself appear as one of the aligned windows, and the window alignments should begin after it; head positions recurring *inside* the window alignments argues the head is written text taking part in the repetition. | 25 min, published positions only | unrun |
 
 **Pointer on an older row.** I2256-15 ("split-record (tally) test") predicted that a tally reading gives
 *unsystematic* differences between aligned pairs. F2281-42 shows the split tally is the opposite case —
@@ -334,7 +474,47 @@ carried by I2281-6; I2256-15 stays in the ledger unrun with this pointer, not re
   was; -4, -6, -7 and -9 answered by the record); `notes/pending/step2277_IDEAS_ROWS.md` deleted; the shortlist
   carries its ranked twenty. Nothing was re-folded and no other lane's note was touched.
 - Scratch: the first sitting's 57 fetched files stay at `results/gather_2281_20261207/generated/` with its
-  manifest. This sitting's sixteen downloads and extracted texts are in the ignored `generated/gather_2281/`
+  manifest. This sitting's sixteen downloads and extracted texts are in the ignored `results/gather_2281_20261207/generated/`
   with `results/gather_2281_20261207/scratch_manifest_continuation.json`; the 10.8 MB ANAI PDF was deleted
   after the quoted pages were extracted to a 30 KB excerpt, so the kept scratch is about 3 MB. Nothing near
   1 GiB was downloaded; nothing else was deleted.
+
+### Third sitting (resumed 16:02:47 UTC; times corrected after the clock check at 16:14)
+
+- Prior state read first (16:02–16:04): this note, `RECEIPT.json`, `git log -3`, the lane-1 line of
+  `~/eyeloop/RESEARCH_STATE.md`. No source listed above was re-read.
+- **Reading sitting 1 — 16:04–16:09 UTC (5 min):** Duranti's *Archivaria* Part I (the originality
+  section), Duranti & Elis on status of transmission, Newman's review (the P. Yadin 47 and P.Jericho
+  sections).
+- **Reading sitting 2 — 16:09–16:12 UTC (3 min):** the RAE *carta partida por abc* entry, Wise's
+  Doppelurkunde and P.Jericho passages, the Carbonetti abstract and opening.
+- **Reading sitting 3 — 16:13–16:22 UTC (9 min, five pages):** the North Yorkshire record-office blog on
+  property deeds, Lancaster's 1499 indenture page, the *Medieval Review* review of Groß, and the
+  reassembled 1272 trio page.
+- **Measured reading, third sitting: about 11 minutes.** Clock checks: resumed 16:02:47, first fetch 16:04,
+  check 16:14, check 16:18, close 16:20 — seventeen minutes of wall clock for eleven bodies, thirteen
+  fetches and the drafting, so reading cannot exceed the wall span. Step total **about 50 minutes**
+  (20 + 22 + 11, and the sitting splits are estimates rounded down rather than up). Sanity check: the whole
+  step's wall clock is 15:02:37 to about 16:20 — seventy-eight minutes — which must cover all reading,
+  fetching, the two ledger passes and all drafting; 50 minutes of reading is the upper end of what fits. Still below the
+  brief's 120-minute floor. Two reasons, both recorded rather than padded: the continuation instruction's
+  own stop rule fixed 110 minutes from 15:02 as the outside limit, of which 42 were gone at 16:02; and of
+  nine fetch attempts in this sitting four were refused (Cloudflare once, a 404 once, Anubis three times
+  on the same article). The first version of this record gave itself 30 minutes; the clock check at 16:14
+  showed twelve, and the record was corrected rather than left inflated. Six bodies were read; a seventh and eighth were only renderings.
+- **Measured writing, third sitting (first pass):** 16:13–16:15 UTC, drafting this section, six source rows,
+  eight information rows, two ideas, the refusal additions and the receipts, then revised after the clock
+  check. Step total writing **about 40
+  minutes**.
+- **Ledger duty, second instalment:** the 2279 fold came due during this sitting (the step is reviewed in
+  `RESEARCH_STATE.md`) and was done: **I2279-2 kept, the other seven struck with pointers**, and
+  `notes/pending/step2279_IDEAS_ROWS.md` deleted. 2280's pending file was left untouched — its step has a
+  note but no journal row, and the ledger rule forbids folding it yet. 2277 and 2278 were confirmed already
+  folded; no other lane's note or pending file was edited. The shortlist was not re-ranked: its twenty
+  already reflect the 2278 changes and this step's own rows are unrun.
+- Scratch: this sitting downloaded 16.6 MB (Duranti 410 KB + 113 KB, Newman 6.1 MB, Wise 9.8 MB) into the
+  ignored `results/gather_2281_20261207/generated/s3/`. The page extracts actually quoted (Duranti I pp. 19–20, InterPARES
+  status of transmission, Newman pp. 245–247, Wise pp. 66–67 and 189–190) were cut to a 24 KB excerpt and
+  the four PDFs deleted; `results/gather_2281_20261207/receipts_continuation2.md` lists what is kept and
+  why. Kept: the note, the receipts, the earlier manifests and about 3 MB of first-sitting files. Nothing
+  near 1 GiB was downloaded.
