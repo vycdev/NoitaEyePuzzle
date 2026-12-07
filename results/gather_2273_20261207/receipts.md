@@ -1,0 +1,78 @@
+# Receipts — step 2273 (lane 3)
+
+Read-only gathering, 2026-12-07. No test, script, score, simulation, fit, family narrowing or key was run;
+no Eye input file was opened, hashed, searched or measured; nothing was fitted to the eyes. Start `date -u`
+**2026-12-07 09:58:56 UTC**. Note: `notes/gather/GATHER_2273.md`; pending rows:
+`notes/pending/step2273_IDEAS_ROWS.md`.
+
+## 1. What was produced
+
+| Path | What it is | Status |
+| --- | --- | --- |
+| `notes/gather/GATHER_2273.md` | the note: five-line summary, answer, screen, five stages, sources, information, ideas, time, limits | new |
+| `notes/pending/step2273_IDEAS_ROWS.md` | eight Tier 1 rows and the ten ideas, for lane 1 | new |
+| `results/gather_2273_20261207/receipts.md` | this file | new |
+| `.gitignore` | one line appended: `/generated/gather_2273/` | edit |
+
+Nothing else in the repository was modified. `notes/IDEAS.md`, `README.md`, `AGENTS.md`,
+`data/research-map.json`, `research-map.html` and `notes/GATHER_SHORTLIST.md` were **not** touched; the
+research-map build was **not** run. `notes/pending/step2270_IDEAS_ROWS.md` was left in place for lane 1.
+
+## 2. Counts claimed
+
+- Sources: **19** listed (S2273-1 … S2273-19), of which seventeen fed an accepted item; one body (Okáčová
+  2010) is listed under "Skimmed, not counted" and earns nothing. Two more (S2273-5 Section I, S2273-13
+  *Manipulus* Editions) supplied a definition or a correction rather than a numbered item and are marked so.
+- Information items: **26** (F2273-1 … F2273-26), four of them merges of two related facts.
+- Ideas: **10** (I2273-1 … I2273-10). None tested.
+- Genres read: gospel harmony, Virgilian/Greek cento, florilegium (two collections), compiled chronicle
+  (two cases), plus one seam-reconstruction study.
+
+## 3. What was fetched, and where it lives
+
+All downloads are under the ignored `generated/gather_2273/` and are kept only because a named later step
+may want the exact text: the note's quotations can be re-checked against them without re-fetching.
+Roughly 2.1 MB in total (mostly PDFs and HTML-to-text extractions).
+
+| File | Source | Form |
+| --- | --- | --- |
+| `gedsh_diatessaron.txt/.html` | e-GEDSH "Diatessaron" | article text |
+| `anf_intro_Introduction.txt`, `anf_intro_Introductory_Notes.txt`, `anf_subs.txt`, `anf_sec1.txt`, `anf_sec52.txt` (+ html) | Hogg's *Diatessaron* apparatus on Wikisource | translation text |
+| `budaragina.pdf/.txt` | Budaragina 2017, *Philologia Classica* | 6 pp. PDF |
+| `cullhed2012.pdf/.txt` | *Samlaren* review of Cullhed | 8 pp. PDF |
+| `bmcr_usher.html/.txt` | BMCR review of Usher | article text |
+| `manipulus_about.txt`, `manipulus_preface.txt`, `manipulus_editions.txt`, `manipulus_ira.txt`, `lem_Accidia.txt`, `lem_Abstinencia.txt` | *Manipulus florum* project and edition | article/edition text |
+| `scotichronicon.txt` | *Manipulus*/*Scotichronicon* project | article text |
+| `sacra_parallela_review.pdf/.txt` | Poirier 2019, *LThPh* | 7 pp. PDF |
+| `jerome_intro.txt` | Pearse, preface to Jerome's *Chronicle* | article text |
+| `bately1991.pdf/.txt` | Bately 1991 monograph | 106 pp. PDF |
+| `hobson1904.txt` | Hobson 1904 (archive.org full text) | book text |
+| `hill_earliestlifeofch0000tati.txt` | Hill 1894 (archive.org full text) | book text |
+| `facts_scratch.md`, `pdftxt.py` | working notes and the PDF-to-text helper used | scratch |
+
+Four attempted fetches failed and are recorded in the note under "Found, not read": the WKU repository
+(Barker 2020; Cloudflare challenge), the Durham repository (redaction-critical reading; 403), Brill
+(*Arabic Diatessaron Project*; 403), and the OUP open-access chapter on the Vergilian cento (Cloudflare).
+Efforts were polite: a generic user-agent, a handful of requests per host, no retries against a challenge.
+
+## 4. Time
+
+| segment | UTC | minutes |
+| --- | --- | --- |
+| start and duplicate screen | 09:58:56 – 10:06 | 7 (screen) |
+| stages 1–5 first reading pass | 10:06 – 10:30 | 24 |
+| deeper reading of the same bodies and the seam-reconstruction study | 10:30 – 11:50 | 80 |
+| quote verification against the saved files | 11:50 – 12:05 | 15 |
+| writing note, pending rows and receipts | 12:05 – 12:40 | 35 |
+
+Reading ≈ 119 minutes; writing ≈ 35 minutes; total inside the three-hour limit (hard stop 12:58 UTC).
+
+## 5. Controls observed
+
+- No arithmetic put the eyes' own parameters (83, 1,027, window lengths, panel counts) into a formula.
+- No source formula was evaluated against the eyes; the cento's verbatim-line property is explicitly
+  distinguished from the eyes' relabelled matches in the note's answer and limits.
+- Every source row carries a link; every information row names its source and the date read.
+- No file outside this repository was written; nothing was installed; no external posting, login,
+  download requiring a login, or contact occurred.
+- Bulk outputs stayed under `generated/`; the kept material is the minimum needed to re-check a quotation.
