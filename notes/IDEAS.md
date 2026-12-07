@@ -85,9 +85,9 @@ keyed to producer or rank, never a sentence of the message.**
 # Step 2274 — texts known by their opening words: incipit, index, and the title that is not a message
 
 Reading only. Full note with links, quotations and read scope: [GATHER_2274](gather/GATHER_2274.md); receipts in
-`results/gather_2274_20261207/`. **57 source rows, 25 counted information items (of 76 numbered rows), 23 unrun
-ideas**; 23 idea rows and 18 question rows below. Measured wall-clock reading about 100 minutes over six sittings (10:23–10:45,
-10:52–11:28, 11:38–11:52, 11:52–11:58, 12:01–12:10 and 12:09–12:22 UTC); fifteen named bodies could not be fetched and are listed in
+`results/gather_2274_20261207/`. **59 source rows, 25 counted information items (of 80 numbered rows), 24 unrun
+ideas**; 24 idea rows and 18 question rows below. Measured wall-clock reading about 108 minutes over six sittings (10:23–10:45,
+10:52–11:28, 11:38–11:52, 11:52–11:58, 12:01–12:10 and 12:09–12:36 UTC); seventeen named bodies could not be fetched and are listed in
 the note with the reason (a saints'-lives incipit index whose host no longer resolves, the register-versus-original
 study behind a Cloudflare challenge, and Buzi's 2022 Coptic-titles article behind another among them), so the
 brief's 120-minute reading floor was not met and that is recorded, not padded. Nothing was run and no eye input was opened, hashed, searched or measured.
@@ -120,7 +120,7 @@ second folio), so a heading shared by all nine members can name the work and sti
 | T2274-17 | Does the earliest library catalogue key on the opening? | **NO**: the *Pinakes* sorted by genre and then "alphabetized by author", and held "the first line of the work" as one field of seven, beside biography, summary, origin and doubts | 1 catalogue, 7 fields |
 | T2274-18 | Can a shared opening be a seal rather than a name? | **YES**: "Thus have I heard" opens a whole class of Buddhist texts as a "seal of authenticity", called "the generic preface" in Chinese exegesis; the individual title sits outside it | 1 formula, 1 quotation |
 
-## Ideas (I2274-1…-23, all unrun)
+## Ideas (I2274-1…-24, all unrun)
 
 | ID | Hypothesis | Prediction about glyph 66, the splits or the aligned windows | Rough cost | Status |
 | --- | --- | --- | --- | --- |
@@ -147,6 +147,7 @@ second folio), so a heading shared by all nine members can name the work and sti
 | I2274-21 | Redundancy test: a label need not say what the text already says — P46's titles omit Paul because "his name is the first word in each letter". | If the shared head names the work and each body then names itself, the head's content should overlap the body's first glyphs after the split; a head with no overlap says something the bodies do not, which fits a name given from outside. | 1 h, positions only | unrun |
 | I2274-22 | Epithet rule: alike names are separated by a word appended to the name ("Ajax the whip-carrier", "Oedipus Tyrannus"), while the official record keeps the bare name. | If the nine share a name and are told apart by a per-copy word, that word should sit at the *end* of the shared run, contiguous with the divergence, not scattered through it; the distinct c0 is a second candidate position. | 30 min, published positions only | unrun |
 | I2274-23 | Catch-line: a *versus reclamans* is the opening line of the next book written after the last line of the previous one, and the Hippocratic catch-lines point to the *wrong* treatises because they come from an older edition in another order. | If the shared run were a catch-line it would sit at a *tail* and name the *next* message, so the head of each message should match a run in another message's tail; a run identical at every head and absent from the tails argues against it. | 30 min, published positions only | unrun |
+| I2274-24 | Supplementation test: a label that only repeats the text is derivative (an editor's or compiler's), while one that supplies what the text lacks is not, and a competent label avoids saying what the text already says. | The two rules point opposite ways, so the *kind* of overlap matters: if every element of the shared run recurs in the bodies it fits a derived or editorial head; if the run carries what no body supplies — a name, an owner, a number — it fits an authored label. | 1 h, positions only | unrun |
 
 ## Folded from step 2273 (lane 3) — nine accepted rows, none run
 

@@ -30,18 +30,19 @@ eye input file was opened, hashed, searched or measured.
 | Verhasselt (GRBS), the Tübingen "Paratexts" page | 12:11–12:19 |
 | Schironi, *ΤΟ ΜΕΓΑ ΒΙΒΛΙΟΝ* (ISAW/NYU open-access copy) | 12:16–12:22 |
 | Cioffi (*Lexis*), Allen et al. (*Classics@*) | 12:19–12:22 |
+| Buzi (*Religions* 13/476, MDPI copy), Condorelli (RET Supplément 8) | 12:28–12:36 |
 | note, ledger, receipts and checks (fifth continuation) | 12:22– |
 
 
-Reading measured ≈100 min across 57 source rows in six sittings (10:23–10:45, 10:52–11:28, 11:38–11:52,
-11:52–11:58, 12:01–12:10 and 12:09–12:22); writing, folding and checks ≈60 min. The task's 120-minute reading
-floor was **not met** (about 100 against 120) and is reported as a shortfall, not padded: fifteen named bodies
+Reading measured ≈108 min across 59 source rows in six sittings (10:23–10:45, 10:52–11:28, 11:38–11:52,
+11:52–11:58, 12:01–12:10 and 12:09–12:36); writing, folding and checks ≈75 min. The task's 120-minute reading
+floor was **not met** (about 108 against 120) and is reported as a shortfall, not padded: seventeen named bodies
 refused or would not parse (below), the first session ended early, and the fifth was told to stop reading once
 110 minutes had passed since the 10:22 start, a mark already past when it opened.
 
 ## Fetches (all under ignored `generated/gather_2274/`)
 
-57 source rows read. Requests used one generic user agent, `research-gather/1.0`, a few at a time; no request was
+59 source rows read. Requests used one generic user agent, `research-gather/1.0`, a few at a time; no request was
 retried more than once.
 
 Failures retained and reported:
@@ -90,7 +91,7 @@ Ostrowski's 4.7 MB PDF; the rest are small pages.
 
 ## Scratch kept and deleted
 
-`generated/gather_2274/` holds 210 files, 39 MB: the fetched pages, the PDFs and their extracted `.txt`. Kept for
+`generated/gather_2274/` holds 212 files, 40 MB: the fetched pages, the PDFs and their extracted `.txt`. Kept for
 a named later step: the ETCSL catalogue and the Ur III catalogue transliteration (the Sumerian index row), the
 Barbiero and Prodi PDFs (title versus opening; the marginal-title seam), Schironi's extracted text (the
 end-title/beginning-title chronology and the Hyperides marginal title), and the German register article (lane 1's
@@ -98,8 +99,8 @@ next corner, register versus recipient's original). Deleted in this sitting: the
 archive.org scan (20 MB, no usable text layer) and the NYU/ISAW high-resolution copy (159 MB) — after the text
 extract `schironi_hi.txt` (508 KB) was written, because the extract is what the note quotes and the scan can be
 fetched again from the link in the source row. Nothing else was deleted: the total is far below the 1 GiB
-threshold. `FETCH_MANIFEST.txt` was regenerated at the end of the fifth sitting and now lists all 210 files with
-the first MiB of each hashed. The fifth sitting's own fetches are `nt_papyri_titles.pdf`/`.txt`,
+threshold. `FETCH_MANIFEST.txt` was regenerated at the end of the fifth sitting and now lists all 212 files with
+the first MiB of each hashed. The fifth sitting's own fetches are `nt_papyri_titles.pdf`/`.txt`, `buzi_religions.pdf`/`.txt`, `ret_supp8.pdf`/`.txt` (1.6 MB, of which pp. 209–223 were read),
 `grbs_dicaearchus.pdf`/`.txt`, `tueb_paratexts.html`/`.txt`, `cioffi_lexis.pdf`/`.txt`,
 `schironi_hi.txt`, `classics_tint.html`/`.txt`, `schironi_meta.json`, `nyu_viewer.html` and the refused
 `buzi_nt_coptic_titles.pdf` (a Cloudflare page saved under a `.pdf` name, 5.6 KB).

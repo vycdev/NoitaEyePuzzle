@@ -6,7 +6,7 @@
 
 Reading-only step, 2026-12-07, measured with `date -u`: start **10:22:12 UTC**; first sitting 10:23–10:45;
 continuations 10:52–11:28, 11:38–11:52, 11:52–11:58, 12:01–12:10 and 12:09–12:22; note and ledger to about 12:45.
-Measured reading is about **100 minutes** across 57 source rows; fifteen named bodies refused or could not be
+Measured reading is about **108 minutes** across 59 source rows; seventeen named bodies refused or could not be
 parsed and are listed in the note with reasons, so the brief's 120-minute reading floor was not met and that is
 recorded, not padded. Nothing
 was run: no test, script, score, simulation, fit, family narrowing or key, and no eye input file was opened,
@@ -48,9 +48,10 @@ suppressed, it stopped identifying anything until an outside device reconnected 
 | I2274-21 | Redundancy test: a label need not say what the text already says (P46's titles omit Paul because "his name is the first word in each letter"). | If the head names the work and each body names itself, the head's content should overlap the body's first glyphs after the split; no overlap says something the bodies do not. | 1 h, positions only | unrun |
 | I2274-22 | Epithet rule: alike names are separated by a word appended to the name ("Ajax the whip-carrier"), and the official record keeps the bare name. | The per-copy word should sit at the end of the shared run, contiguous with the divergence, not scattered through it; the distinct c0 is a second candidate position. | 30 min, published positions only | unrun |
 | I2274-23 | Catch-line: a *versus reclamans* is the opening line of the next book written after the last line of the previous one, and the Hippocratic catch-lines point to the wrong treatises. | A catch-line sits at a *tail* and names the next message, so the head of each message should match a run in another message's tail; a run identical at every head and absent from the tails argues against it. | 30 min, published positions only | unrun |
+| I2274-24 | Supplementation test: a label that only repeats the text is derivative (an editor's or compiler's), while one that supplies what the text lacks is not. | If every element of the shared run recurs in the bodies it fits a derived or editorial head; if the run carries what no body supplies (a name, an owner, a number) it fits an authored label. | 1 h, positions only | unrun |
 
-Sources for these rows: `notes/gather/GATHER_2274.md` rows S2274-1…-57, F2274-1…-76 (25 counted, the rest
-background) and I2274-1…-23. The bodies that decided the most are TEI P5 §11.6 (incipit exclusive of rubric;
+Sources for these rows: `notes/gather/GATHER_2274.md` rows S2274-1…-59, F2274-1…-80 (25 counted, the rest
+background) and I2274-1…-24. The bodies that decided the most are TEI P5 §11.6 (incipit exclusive of rubric;
 the Bodleian rubric/incipit pair), the National Diet Library incunabula glossary ("incipit" as the heading
 sentence), DIMEV (normalised heading, sub-decimal numbers, "See" links, first and last lines), the *In Principio*
 manual (incipit more stable than title; one work may have several), the Cantus ID and variant rules (text-plus-
