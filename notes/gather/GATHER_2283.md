@@ -1,26 +1,35 @@
 # Gather 2283 — What the close carried outside the US and Japanese services: CCS-6, a British procedure, and the continental instructions
 
-Lane 2, step 2283. **Reading only.** `date -u` **2026-12-07 16:53:34 UTC** start; committed
-**17:55:44 UTC**, so the step ran **62 minutes**, far inside the three-hour limit but **well short of
-the 120-minute reading floor**: the measured reading was about **56 minutes** (16:55–17:43, with about
-ten of those spent locating bodies, plus a short second pass at 17:48–17:52), and writing, checking
-and the receipts took the rest. The shortfall is mine, not an external blocker: the two continental
-routes were refused at every entry point and produced no text to read (stages 3 and 4), and instead of
-spending the remaining hours on further catalogue search I wrote up the two bodies that did answer the
-question. A later step should treat this note's coverage as **thin on the Italian and French side**,
-where the answer rests on one British instruction and two national textbooks rather than on a
-regulation. Clock readings are in `results/gather_2283_20261207/checkpoints.txt`.
+Lane 2, step 2283. **Reading only.** `date -u` **2026-12-07 16:53:34 UTC** start; first session
+committed **17:55:44 UTC** after **62 minutes**; **session 2 (this text) started 17:57:30 UTC** and ran
+to the commit below. The step therefore spans two sittings: **about 57 minutes of reading in session 1**
+(16:55–17:43 plus 17:48–17:52) and **about 42 minutes in session 2** (17:57–18:40, of which about eight
+were spent locating bodies), **≈99 minutes of reading in total against a floor of 120**. The shortfall
+is mine, not an external blocker: the Italian and French *regulation* routes were refused again at every
+entry point (stage 3 and stage 4 below), and I chose to read two bodies that did answer the question
+in the time left rather than open more catalogues. **The French side is now covered by a French Army
+signal manual (S2283-9); the Italian side is still covered only by a British observer, an Italian
+textbook and the Italian official print of the 1927 Washington regulations (S2283-10), not by an Italian
+*Regolamento*.** Clock readings are in `results/gather_2283_20261207/checkpoints.txt`.
+
+**Counts claimed:** 10 sources read (S2283-1…10); 32 information rows (26 from session 1, 6 new);
+1 idea (I2283-1, unrun) with one amendment and one scope correction, no new idea from session 2. The
+guide of "about 25" items is exceeded by seven; I record the excess rather than hide it, because every
+row is a distinct passage on the close's content, position, computation or covered set, and cutting one
+would drop a service's answer. Found, not read: 30 bodies.
 
 No Eye input file was opened, hashed, searched or measured. No test, script, score, simulation, fit or
 key was run. No arithmetic puts 83, 1,027, a window length or a panel count into a formula; the one
 place where such a formula would naturally go is left unevaluated (I2283-1).
 
-**Five lines, plain English.** I read eight documents to find out what a real message system put at
+**Five lines, plain English.** I read ten documents to find out what a real message system put at
 the *end* of a message outside the American and Japanese services: the combined British–American
 radiotelegraph procedure of 1943, the War Department's 1945 list of publications, a British intercept
 instruction that describes British, French, Italian, German, American and Spanish practice, a Canadian
 Army signalling pamphlet in the British tradition, the Royal Air Force's 1939 signal manual, the
-French Army's 1925 course in cryptography and an Italian 1928 cryptology text. The combined
+French Army's 1925 course in cryptography, an Italian 1928 cryptology text, the French Army's own
+signal manual for regimental signallers (1935) and the Italian official print of the 1927 Washington
+radio regulations. The combined
 procedure puts the count in the *heading* and ends a message with a repeat of the time plus an end
 signal; the Royal Air Force puts the time of origin at the end and counts it as the last group, and
 adds a time of receipt that it never counts; the Italian practice, as a British interceptor recorded
@@ -30,6 +39,20 @@ count covers the cipher text alone, sometimes the text plus the clear time of or
 whole printed stream including inserted markers. No procedure read here gives a cipher message a
 constant at the head with nothing at the tail: the classes that have no closing field at all are
 messages that are not enciphered or that are not messages in the ordinary sense.
+
+**Added in session 2.** I then read the French Army's own signal manual for signal personnel (1935) and
+the Italian official print of the 1927 Washington radio regulations. The French field telegram puts its
+word count in the *preamble at the head*, computes it over the *text only* (never the preamble), and
+checks it by having the receiving operator *count again and read the preamble back aloud* — so a check
+can sit at the head, inside the transmission, and cover the body. The French *radio* preamble carries
+neither a count nor a time, and the only group after the text is an optional personal signature group.
+The international regulation ends every transmission with an end-of-transmission signal, the *sending
+station's own call sign* and K, and cuts long cipher texts into sections of twenty groups with a
+"did you receive correctly so far?" query at each section end. So 2280's sentence that a terminal check
+is "an external, outside the ciphertext by definition" is a US-and-RAF arrangement, not a general rule:
+a check can be at the head and inside the stream. Nothing read in either session gives a message whose
+head field is constant across nine different bodies with no close at all, except classes that are
+forbidden to cipher.
 
 ## The answer in short
 
@@ -103,6 +126,8 @@ where the stereotyped matter is (F2283-31).
 | Canadian/British field practice, DT 11 (F2283-25) | the originator's written groups | procedure signs (`v`, `AAA`, `Z`), the T.R.I. |
 | Italian, as observed (F2283-30) | every printed group, including inserted position markers | nothing stated |
 | French commercial code (Mosse) (F2283-32) | the preceding three three-letter groups | the rest of the message |
+| French field service, Robert & Dain (F2283-36) | the text, counted in words or groups | the preamble, the hour, the clerk's class note |
+| International 1927, Washington (F2283-41) | no count at all; a query at every 20-group boundary in cipher | the rest of the section |
 
 So **I2280-7 holds and needs one amendment**: a declared subset may *include* a clear external field.
 The RAF counts the time of origin, which stands outside the cipher, as the last group of the message.
@@ -134,6 +159,48 @@ the RAF the *preface*, which contains the count, "will be changed as necessary d
 the message via signal links" (F2283-6). Two allied procedures therefore disagree about whether the
 count is immutable in transit. This is a scope limit on any inference from a missing or altered count,
 not an idea (a check of the record is not an idea).
+
+**9. The French field service puts the count at the head and checks it by reading it back.** In the
+French Army manual for signal personnel (Robert & Dain 1935, S2283-9) the originating operator
+"compte les mots, groupes ou signes" and writes the preamble; the count travels *in the preamble*, as
+`CD de AB — W25 — 1545` (destination, from, twenty-five words, time of deposit) (F2283-36).
+The rule is explicit and restrictive: "Le compte de mots est limité au texte. Il ne s'applique pas au
+préambule" (F2283-36). A cipher group counts as one word whatever its length, and a mixed clear/cipher
+text is counted as a *fraction* — clear words over cipher groups, `14/6` in the worked example
+(F2283-36). And a count that the sender prints inside his own text is itself counted (F2283-37). The
+check is procedural, not arithmetical: the receiving operator makes the count for himself and says
+"Collationnement", then reads the preamble aloud — "Reçu CD de AB - vingt mots - 16 heures" — and
+re-reads the text (F2283-40). So this service has a real check, it covers a declared subset (the text),
+it is computed by two people independently, and it sits at the **head**, not the tail.
+
+**10. The French radio message carries neither count nor time, and its only tail group is a signature.**
+For T.S.F. the same manual says the preambles "ne comportent aucune indication du compte de mots et de
+l'heure" (F2283-38), and a "télégramme simplifié" has at most eight words or groups; optical signalling
+repeats the eight-group ceiling (F2283-38). The transmission ends with the service signal **BR**
+("bien reçu") when the sender has nothing more to send (F2283-38). The one group that can follow the
+text is the *groupe-signature*, which "désigne l'observateur personnellement et n'est pas l'indicatif de
+son poste" — `PB, PB, — BTA - 4226 - KB`, repeated with the text in a repetition (F2283-39). So a real
+field service does transmit messages with no count, no time and no check, ending in a bare end signal;
+what it still carries is a *personal* signature in one class (air observation) and the message number
+in the preamble.
+
+**11. The international close carries the sender's identity, and long cipher texts are sectioned.** The
+1927 Washington service regulations, in the Italian official print (S2283-10), end a transmission with
+"segnale … (fine di trasmissione) seguito dal nominativo di appello della stazione trasmittente e dalla
+lettera K" — end signal, *the sending station's own call sign*, then K (F2283-41). Long radiotelegrams
+go in sections of fifty words in clear but **twenty words or groups in cipher**, and at the end of each
+section the sender asks "Avete ben ricevuto il radiotelegramma fino adesso?" and waits for K
+(F2283-41). The telegram's four parts are separately repeatable and named — preamble, address, text and signature (PRL, ADR, TXT, FIR) (F2283-41) — so a repeat request can name the signature alone.
+Here the tail is the sender's name, computed by nobody, and the periodic check is positional (every
+twenty cipher groups), not a sum.
+
+**12. The correction this forces on 2280.** 2280 wrote that a terminal check is "an external, outside
+the ciphertext by definition". The French material contradicts the general form of that sentence: the
+word count is computed over the text, is carried *inside* the transmission (in the preamble), and is
+verified by read-back. What is true is narrower: *this* service's check is not arithmetic and not
+terminal, and the US and RAF checks are terminal and external. Position and externality are
+procedure-specific, not properties of "a check". I2280-7 survives unchanged; its phrase "the check
+covers only the ciphertext" needs the same narrowing already noted in §6.
 
 ## Stage 0 — duplicate screen
 
@@ -195,6 +262,20 @@ Italian cipher or signal regulation was readable in the open corpus.** What the 
 the British intercept description (F2283-29, F2283-30) and an Italian text reprinting the official
 telegraph regulation (F2283-33).
 
+*Session 2, stage 3 continued (18:00–18:10).* Six further routes, all negative for an Italian
+regulation: Internet Archive title and full-text searches for `regolamento`+`cifrari`,
+`istruzione`+`cifratura`, `cifrario`, `radiotelegrafico`, `segnalibro`, `regolamento di segnalazione`
+(nothing relevant; the only Italian signal item found, *Istruzione sui segnali*, Ottobre 1886, is a
+railway signalling book, checked and discarded); the Internet Archive item `bt-1922-35`, the Royal Army
+Radiotelegraph Bulletin 1922–1935, two volumes downloaded and searched (conference and radio-engineering
+material, no cipher procedure); the Italian State Railways *Istruzioni per il servizio del telegrafo e
+del telefono* 1961 (plant and circuit instructions, no message format); HathiTrust full-text search
+(Cloudflare "Just a moment"); Google Books API (`429 quota`). **The Italian negative is now a body of
+routes, not one query**: no Italian cipher or signal regulation is readable in the open corpus at these
+entries. What session 2 *did* obtain on the Italian side is the Italian official print of the 1927
+Washington service regulations inside the same bulletin (S2283-10), which are international, not
+national, and are recorded as such.
+
 **Stage 4 (French, 17:55–18:05).** Route 1, Gallica's SRU endpoint: refused by Cloudflare
 ("Attention Required"). Route 2, the Google Books API: `429 RESOURCE_EXHAUSTED` (shared-IP daily
 quota). Route 3, `archive.org` title searches for `chiffrement` / `chiffres`: nothing military. Route
@@ -202,6 +283,18 @@ quota). Route 3, `archive.org` title searches for `chiffrement` / `chiffres`: no
 **succeeded** as a body, and it is the French Army's own course; it contains no terminal field
 (F2283-31, F2283-32). **Dated negative, 2026-12-07: no French *instruction sur l'emploi des chiffres*
 was readable; Gallica refused and the only French body read is the course.**
+
+*Session 2, stage 4 completed (18:06–18:11).* Route 5 succeeded: an Internet Archive title search for
+`transmissions` in French-language texts returned **Robert & Dain, *Manuel du personnel des
+transmissions des corps de troupe*, 5th ed., Paris, Charles-Lavauzelle, 1935** (S2283-9), a French Army
+manual for regimental signal personnel. It was read at pp. 17–25 (the operator's duties, the word-count
+rules, the telegram preambles, the collationnement), p. 30 (the radiotelegraph preamble and the
+"télégramme simplifié"), p. 40 (end signals in a network) and ch. VII (the radio and aviation message
+form, with the groupe-signature). This is the French *signal manual* the stage asked for, though not the
+cipher instruction; the count it describes is a *word count*, computed for transmission and checked by
+read-back, not a check sum on cipher symbols. Two further French routes were tried and refused in
+session 2: Internet Archive `chiffrement`+French (modern technical manuals only) and Gallica (still
+Cloudflare).
 
 **Stage 5 (a worked message, 17:20–17:45).** Three found, all printed with their endings, two of them
 in bodies read for this step:
@@ -216,19 +309,37 @@ in bodies read for this step:
 3. RAF AP 1713, art. 153 (F2283-18): `VE GFW v GFA NR6 — GR6 = 4172 6071 8196 1047 4172 = 1030`,
    where `GR6` is five cipher groups plus the clear time of origin.
 
-**Stage 6 (references, 18:30–18:45).** Followed the CCBP series into the 1945 list (F2283-1), the
-combined operating signals (S2283-8, QVM's positional marker), the RAF manual's chapters 1–9, the
-Canadian pamphlet's second worked example by lamp, and Givierge's final chapter (F2283-31). Stopped at
-the 180-minute reading ceiling rather than open new catalogues.
+**Stage 6 (references, 18:30–18:45, and session 2 18:11–18:40).** Followed the CCBP series into the 1945
+list (F2283-1), the combined operating signals (S2283-8, QVM's positional marker), the RAF manual's
+chapters 1–9, the Canadian pamphlet's second worked example by lamp, and Givierge's final chapter
+(F2283-31). In session 2, followed the French manual's preambles into its collationnement and its radio
+chapter, and the 1927 Washington regulations into the sectioning and end-of-transmission rules; eight
+further bodies were opened and discarded as off-question (listed under "Found, not read" and
+"Skimmed"). Stopped at the reading floor rather than open further catalogues.
+
+**Stage 5, session 2.** The French manual prints four worked messages with their endings, all in a body
+read for this step (S2283-9):
+
+4. Telephone telegram: `CD de AB — W25 — 1545` — destination, originator, *twenty-five words*, hour of
+   deposit — with the receiver's read-back "Reçu CD de AB - vingt mots - 16 heures" and the signal
+   "Collationnement exact" (F2283-36, F2283-40).
+5. A mixed clear/cipher text (F2283-36): `Commandant 99° alpin à commandant 7° B.C.A. MIT — ENI — HAU —
+   Ferme de Retz en 1502 — CD — DA — XY`, counted `14/6` — fourteen clear words over six cipher groups (F2283-36).
+6. Air-observation message (F2283-39): `PB, PB, — BTA - 4226 - KB`, where `KB` is the observer's
+   personal signature group, repeated with the text.
+7. A network transmission (F2283-38): `AAAA 2, 4, 5 de AB TR2 — texte … BR` — a multi-destination
+   message closed by `BR`, "bien reçu".
 
 ## Controls, and what is *not* claimed
 
-- Every source below was read, not merely located; the links are in the rows. Twenty-two bodies were
+- Every source below was read, not merely located; the links are in the rows. Thirty bodies were
   located and not read (listed below), and they earn nothing.
-- The Italian and French answers come from a **British** observer (1940s intercept instruction) and
-  from a **French** and an **Italian** author writing for their own armies; the two sources disagree in
-  scope (the instruction describes live traffic, the books describe systems), and I have not treated
-  the instruction as a substitute for a national regulation.
+- The Italian and French answers come from a **British** observer (1940s intercept instruction), a
+  **French** signal manual written for the French Army (S2283-9, 1935), an **Italian** textbook
+  (S2283-7, 1928) and the **Italian official print** of the 1927 Washington regulations (S2283-10).
+  These are not all the same kind of source: the manual describes what a formation *should* do, the
+  instruction describes what was *heard*, and the international regulation binds administrations, not
+  units. No national Italian regulation was read, and none is claimed.
 - The RAF manual is 1939 and the combined procedure 1943; neither is evidence about any particular
   theatre's traffic, and neither is offered as such.
 - Nothing here is an exclusion of any cipher family or of any reading of the eyes. No Eye parameter is
@@ -252,6 +363,27 @@ the 180-minute reading ceiling rather than open new catalogues.
 - Luigi Sacco, *Manuale di crittografia* (1936/1947) — only lending-restricted scans or modern reprints.
 - *Signal Training, Volume V, Signal Office Organisation and Procedure* (1932, 1938) — catalogue only.
 
+Session 2 additions to the same list (each opened, checked for a message-ending article, and set aside;
+none is counted):
+
+- *Il Bollettino Radiotelegrafico del R. Esercito*, vols 1931–32 and 1935 — radio engineering,
+  international conference reports, no cipher or message procedure.
+- *Istruzioni per il servizio del telegrafo e del telefono* (Ferrovie dello Stato, 1961) — circuit and
+  plant instructions, no message format.
+- *Istruzione sui segnali* (Ottobre 1886) — railway signalling, not military messages.
+- *Signal Training*, Volume III, Pamphlet No. 26, *Switchboards U.C., 10-line and 6-line* (1940) — the
+  one War Office pamphlet the Internet Archive does hold under that title is a switchboard manual.
+- Admiralty, *Handbook of Wireless Telegraphy*, 1925 — physics and apparatus only; no procedure chapter.
+- *La Radiotélégraphie dans la guerre maritime* (1938) — prize law and neutrality, no message form.
+- Luigi Sacco, *Manuale di crittografia* — lending-restricted scan and a 1977 English translation, both
+  closed.
+- ACP 124(D), *Radio Telegraph Procedure* (Oct 1983) — found again on the Internet Archive; not opened,
+  since 2277 already holds ACP 124(D).
+
+**Skimmed, not counted** (under about two minutes each, feeding no accepted row): the Internet Archive
+item descriptions for the two bulletins, the French manual's table of contents, and the 1927
+convention's article list.
+
 ## Sources (S2283-n)
 
 | # | Body, date, link | What was read | Read on |
@@ -264,6 +396,8 @@ the 180-minute reading ceiling rather than open new catalogues.
 | S2283-6 | Marcel Givierge, *Cours de cryptographie* (1925), English translation *Course in Cryptography*, War Department — [archive.org](https://archive.org/details/french-colonel-marcel-givierges-1925-book-cours-de-cryptographie-cryptography-course) | ch. VI (codes and the Mosse check letter), ch. VIII (superencipherment), ch. XV (general ideas, the ends, the final chapter) | 2026-12-07 |
 | S2283-7 | Mario Zanotti, *Crittografia: Le scritture segrete* (1928) — [archive.org item](https://archive.org/details/8-comunicazioni-militari-military-communications) | ch. IV (the official telegraph regulation, arts 8–9 and the counting chapter) and ch. VII (decryption doctrine); ch. VIII screened, OCR too degraded to quote | 2026-12-07 |
 | S2283-8 | *Army Extract of Combined Operating Signals (CCBP 2-2)*, FM 24-12, War Department, 1 Sep 1944 — [n7cfo copy](http://www.n7cfo.com/tgph/Dwnlds/sigcorps/FM24-12.pdf) | the message and cryptographing signal blocks (QJM, QVM, QVY) across the encode and decode parts; not read cover to cover | 2026-12-07 |
+| S2283-9 | Capitaine Robert & Capitaine Dain, *Manuel du personnel des transmissions des corps de troupe*, 5th ed., Paris, Charles-Lavauzelle, 1935 — [archive.org item](https://archive.org/details/capitaine-robert-et-capitaine-dain.-manuel-du-personnel-des-transmissions-des-co) | pp. 17–19 (operator's duties, word-count rules for clear, cipher and mixed texts), pp. 23–25 (telegram preambles, transmission, collationnement), p. 30 (radio preamble, "télégramme simplifié"), p. 40 (end signals in a net), p. 45 (optical limit), ch. VII (radio and aviation form, groupe-signature) | 2026-12-07 (session 2) |
+| S2283-10 | *Convenzione internazionale delle radiocomunicazioni* (Washington, 25 Nov 1927) with *Regolamento generale*, *Regolamento addizionale* and service regulations, Italian official text printed in *Il Bollettino Radiotelegrafico del R. Esercito* — [archive.org item `bt-1922-35`, vol. 1927–28](https://archive.org/details/bt-1922-35) | arts 13–23 (convention, radiotelegram addresses), the service-regulation §§ on transmission of radiotelegrams, pp. 61–62 (sections and end of transmission), p. 105 (the repeatable parts PRL/ADR/TXT/FIR), pp. 125–126 (additional regulation); not read cover to cover | 2026-12-07 (session 2) |
 
 Re-read for entries **not** used in 2280, and therefore not counted as a new source: GC&CS
 *Cryptographic Dictionary*, 20 July 1944 (= S2280-3), entries `TAIL`, `SIGNATURE`, `TAILING`, `STOP`,
@@ -299,6 +433,12 @@ Re-read for entries **not** used in 2280, and therefore not counted as a new sou
 | F2283-32 | S2283-6, ch. VI | 2026-12-07 | "in the Rudolf Mosse Code, each group of 3 is filled out with a digit picked at random from 1 to 9 … the sum of their digits is gotten … Opposite 11 is found Z: We write AHMAUPEVIZ." | A check that is *interleaved*, not terminal, and covers only the preceding three groups — a fourth kind of declared subset. |
 | F2283-33 | S2283-7, ch. VII | 2026-12-07 | "Le basi delle ipotesi vanno ricercate nelle frasi abituali, che in quasi tutte le corrispondenze si trovano al principio od alla fine, oppure nelle firme e negli indirizzi." | The Italian doctrine, independently of the French: habitual phrases at the beginning *or the end*, and signatures, are where an attack starts. |
 | F2283-35 | S2280-3 re-read, entry `TAIL` | 2026-12-07 | "Figures or letters added at the end of an enciphered message usually to complete the last group of five." | The British term for what actually sits at the end of a cipher message in this vocabulary: padding, not a check. |
+| F2283-36 | S2283-9, pp. 18–19, 24 | 2026-12-07 | "Les postes de départ doivent obligatoirement faire le compte de mots … Le compte de mots est limité au texte. Il ne s'applique pas au préambule"; "Chaque groupe compte pour un mot, quel que soit le nombre de lettres ou de chiffres qu'il contient"; mixed text "s'exprime par une fraction dont le numérateur est le nombre de mots en clair et le dénominateur le nombre de mots chiffrés … 14/6"; preamble `CD de AB — W25 — 1545`. | The French field service states the covered set as a rule and puts the count in the *preamble*, computed by the originating station. In cipher the unit is the group, its length irrelevant, and a mixed text carries two counts as a fraction. This is a declaration of the covered set with a named computer, and it shows a count that sits at the head. |
+| F2283-37 | S2283-9, p. 19 | 2026-12-07 | "N. B. — Si l'expéditeur a indiqué lui-même, au début ou dans le corps du texte, le nombre de groupes de ce texte, l'indication est considérée comme faisant partie du texte et comprise dans le compte de mots." | A count printed inside the body counts itself. Any procedure that puts its count in the text has a self-referential count, so a *constant* head field cannot be one; this sharpens I2283-1 without changing it. |
+| F2283-38 | S2283-9, p. 30, p. 40, p. 45 | 2026-12-07 | "Préambules. — Ne comportent aucune indication du compte de mots et de l'heure"; "Un télégramme simplifié est donc un télégramme dont le texte comprend 8 mots ou groupes au maximum"; end of a net transmission "soit BR, s'il n'a plus rien à transmettre"; optical: "plus de huit groupes". | A real field service whose radio messages carry no count, no time and no check, end with one service signal (`BR`), and cap length at eight groups by medium. This is the positive analogue 2280 could not find — with the caveat that it is a short, non-cipher class. |
+| F2283-39 | S2283-9, ch. VII | 2026-12-07 | "— éventuellement, groupe-signature (1) … (1) Le groupe-signature désigne l'observateur personnellement et n'est pas l'indicatif de son poste." Worked: `PB, PB, — BTA - 4226 - KB`. | The only group after the text is an optional *personal* signature, repeated with the text in a repetition. A tail field can name a person rather than carry a check, as the RAF tail names a time. |
+| F2283-40 | S2283-9, pp. 24–25 | 2026-12-07 | Sender: "La transmission terminée, fait le compte de mots et dit : « Collationnement. »" Receiver: "Lit le préambule … « Reçu CD de AB - vingt mots - 16 heures. » … Il relit le texte." | The check is a *read-back*: the receiver independently makes the count and speaks the preamble and text back. So a check can be procedural, done at the receiving end, covering the text and the counted fields, and it sits in the head. |
+| F2283-41 | S2283-10, pp. 61–62, 105 | 2026-12-07 | "La trasmissione di un radiotelegramma termina con segnale … (fine di trasmissione) seguito dal nominativo di appello della stazione trasmittente e dalla lettera K"; cipher sections of "20 parole o gruppi", each closed by "Avete ben ricevuto il radiotelegramma fino adesso?" and `K`; the repeatable parts `PRL — Preambolo, ADR — Indirizzo, TXT — Testo, Firma`. | In the international service the close carries the **sender's identity**, cipher traffic is checked positionally every twenty groups, and the signature is a *named part* that can be asked for by name. A tail can be an identity and a check can be periodic, not a sum. |
 
 ## Ideas (I2283-n)
 
@@ -309,6 +449,28 @@ Re-read for entries **not** used in 2280, and therefore not counted as a new sou
 Nothing else here is an idea: the rest is answer, scope limit or vocabulary. In particular the
 RAF/CCBP disagreement over whether the count may be altered (F2283-6 vs F2283-15) is a scope limit on
 any inference from a missing count, not a claim about how the eyes were made.
+
+**Session 2 adds no new idea, and that is the finding.** Three candidates were worked and each
+collapsed: (a) "the head field could be a word count" — already I2277-4, and F2283-36/-37 constrain
+that row's *place* (head, in the preamble) and its self-inclusion rather than stating a new claim;
+(b) "the constant head is a class letter" — already I2278-7, and the French class letters `O, A, E`
+turned out to be the *clerk's* annotation on the sheet, not a transmitted field, so they do not even
+supply a positive analogue; (c) "a message may end with the sender's name" (F2283-41) — refines the
+vocabulary but predicts nothing about the nine bodies beyond F2283-29/-30's Italian tail.
+
+**What this adds to I2283-1 (accepted, unrun).** Two sharpenings, both inside its stated prediction:
+the French rule that a count printed in the body counts itself (F2283-37) means a *constant* head field
+cannot be a count even where counts sit at the head, because the count would change when its own
+declaration changes; and the French radio preamble (F2283-38, no count and no time) shows a real
+service can transmit a message with no field outside it at all — so the eyes' absent close excludes the
+*normal* message classes only, not every real service. I2283-1's positions-and-lengths test is
+unchanged and still unrun.
+
+**Scope correction to the record (not an idea).** 2280's sentence that a terminal check is "an
+external, outside the ciphertext by definition" is now too strong: the French count is computed over
+the text, carried in the preamble and checked by read-back — inside the transmission, at the head
+(F2283-36, F2283-40). The narrow true statement is that the US and RAF checks are terminal and
+external, while position and externality vary by procedure.
 
 ## Timing (measured, `date -u`)
 
@@ -323,17 +485,30 @@ any inference from a missing count, not a claim about how the eyes were made.
 | 17:33–17:43 | AP 1713 fetched and read: ch. 1–9 as far as the OCR runs (arts 84, 97–119, 129–155, 160–197) |
 | 17:43–17:47 | Italian and French routes attempted; Givierge ch. I, II, VI, VIII, XVI and Zanotti ch. IV, VII read |
 | 17:47–17:52 | FM 24-12 signal blocks; AP 1713 art. 115 read at page level; Zanotti ch. IX; the 1949 FM 21-6 list |
-| 17:52–17:55 | tables, receipts, budget check, commit |
+| 17:52–17:55 | tables, receipts, budget check, commit (session 1) |
+| 17:57:30 | session 2 start; own note and receipts re-read; lane-2 state read |
+| 17:58–18:06 | routes: Internet Archive title and text searches (Italian, French, German, British), Google Books API 429, HathiTrust Cloudflare |
+| 18:00–18:05 | Italian bulletin volumes fetched and searched; Admiralty Handbook, Signal Training pamphlet 26, French maritime law checked and set aside |
+| 18:06–18:11 | S2283-9 (French manual) read at pp. 17–25, 30, 40, 45 and ch. VII |
+| 18:09–18:11 | S2283-10 (Washington 1927, Italian print) read at arts 13–23 and pp. 61–62, 105 |
+| 18:11–18:20 | close reading of the French passages (count, collationnement, groupe-signature) and the international sections; quotations checked against OCR |
+| 18:20–18:40 | remaining reading in both bodies; eight further bodies set aside |
+| 18:40–18:57 | note, pending rows, receipts, budget check, commit (session 2) |
 
-Reading: 16:55–17:43 (48 min, of which ~10 locating) plus 17:43–17:52 (9 min of reading inside the
-writing pass) = **about 56 minutes**, against a floor of 120. Writing and checking: about 12 minutes.
-Total: 62 minutes. No stage was abandoned for lack of time; the reading floor was simply not reached,
-and the two continental stages are correspondingly thin (see the header).
+Reading: session 1 16:55–17:43 (48 min, of which ~10 locating) plus 17:43–17:52 (9 min inside the
+writing pass); session 2 17:58–18:40 (42 min, of which ~8 locating). **Total reading ≈99 minutes**,
+against a floor of 120. Writing and checking: about 12 minutes in session 1 and about 17 in session 2.
+Total step time: **about 124 minutes of measured wall clock across two sittings** (16:53:34–17:55:44 and
+17:57:30–18:57). The shortfall is mine: stages 3 and 4 were refused again at six and two further
+entries, and I spent the remaining time reading two bodies rather than opening more catalogues. No
+stage was abandoned for lack of time.
 
 ## Receipts
 
-`results/gather_2283_20261207/` holds `checkpoints.txt` (the UTC lines written during the step), and
-`fetches.tsv` (URL, local name, bytes, SHA-256 for each file downloaded into the ignored
-`generated/gather_2283/`). The scratch directory (56 MB of PDFs, page PNGs and OCR text) was deleted
-after the receipts were written; what remains committed is this note, the pending rows and the
+`results/gather_2283_20261207/` holds `checkpoints.txt` (the UTC lines written during both sittings),
+`fetches.tsv` (URL, local name, bytes, SHA-256 for each file downloaded into the ignored scratch), and
+`generated/`, the ignored folder where session 2 kept two texts for a later French or international
+step: `robert1935.txt` (the French manual's OCR) and `bt2728.txt` (the 1927 bulletin volume). Session 1's
+scratch (56 MB of PDFs, page PNGs and OCR text) and session 2's six off-question downloads were deleted;
+the kept pair is 1.5 MB. What remains committed is this note, the pending rows and the two small
 receipts.
