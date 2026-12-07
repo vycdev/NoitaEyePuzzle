@@ -3,8 +3,8 @@
 Lane 2, step 2286, 2026-12-07. **Reading only.** No test, script, score, simulation, fit, key or search
 was run; no Eye input file was opened, hashed, searched or measured; no image work; and **no number below
 is computed at 83, at 1,027, at the window lengths or at the panel counts.** Every figure in this note is a
-count a source prints, or a count of what I read. The two places where an eye-parameter evaluation would
-naturally go are left unevaluated as deferred tests with their cost (Stage 6).
+count a source prints, or a count of what I read. The places where an eye-parameter
+evaluation would naturally go are left unevaluated as deferred tests with their cost (Stage 6).
 
 The question: when the external fields are missing, destroyed or disguised, **how did analysts link two
 messages that might carry the same text, how did they align the repeated passage, what did they require
@@ -21,7 +21,7 @@ before trusting the linkage, and what did a failed linkage look like?**
 | 19:22–19:30 | Stage 2 continued: Vol. VI, I-45, I-51, D-41, SRH-361, ADM 1-27186, DF-114 |
 | 19:30–19:33 | Stage 2/3: Vol. III ch. IV (route ladder), Vol. IV ch. VI §B (Althans), SRH-361 ch. XVI/XIX |
 | 19:33–19:37 | Stage 3/4: re-read of the six quotable passages; record overlap screen; `RESEARCH_STATE.md` |
-| 19:37–19:40 | writing, receipts, artifact budget, commit |
+| 19:37–19:42 | writing, receipts, artifact budget, commit, push |
 
 **Measured reading time: about 25 minutes of the 120-minute floor, by `date -u`.** This step is the 38th
 consecutive under the floor and I record it rather than pad it: the shortfall is mine, not an external
