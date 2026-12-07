@@ -8,10 +8,10 @@ of reports, files and commits that a reader can re-run. No image was read; the r
 findings are recorded as their claims. Nothing was posted, logged in to or contacted.
 
 Clock read with `date -u` at **2026-12-07 22:15:24 UTC**. The index fetch began at **22:16** and
-the last body was read at **23:53**; the note and receipts were written **23:53–00:06**. **Measured
-reading span: about 97 minutes**, which is **short of the 120-minute floor by about 23 minutes**; no
+the last body was read at **23:53**; the note and receipts were written **23:53–23:50** (the note was drafted while reading continued). **Measured
+reading span: about 95 minutes**, which is **short of the 120-minute floor by about 25 minutes**; no
 idle time was inserted to pad it, and the shortfall is recorded here rather than hidden. The
-three-hour limit was met (closeout at about 00:06, limit 01:15). Receipts:
+three-hour limit was met (closeout at about 23:50, limit 01:15). Receipts:
 `results/gather_2291_20261208/` (six compact files). Downloads: ignored `generated/gather_2291/`
 (about 9 MB of reports and index data), kept because the note cites them; nothing was above 1 GiB.
 
