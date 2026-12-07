@@ -11,8 +11,8 @@ Clock (`date -u`): start **2026-12-07 21:10:10 UTC**, hard stop 00:10:10. Readin
 stop at 180. The measured reading span and the writing span are in [§Clock](#clock-and-limits).
 Checkpoints: `results/gather_2289_20261207/CHECKPOINTS.txt`. Downloads: ignored `generated/gather_2289/`.
 
-**Counts: 39 sources / 27 information items / 5 ideas (none tested).** The first session produced 33 / 25 / 3
-(21:10–21:56 UTC); the continuation of the same step produced 6 / 2 / 2 and is in
+**Counts: 41 sources / 27 information items / 5 ideas (none tested).** The first session produced 33 / 25 / 3
+(21:10–21:56 UTC); the continuation of the same step produced 8 / 2 / 2 and is in
 [§Second session](#second-session-the-continuation-2157-utc-onward). Two numbered rows were added against the
 soft cap of about 25, and [§Clock](#clock-and-limits) corrects the first session's clock table, which recorded
 planned times rather than the clock.
