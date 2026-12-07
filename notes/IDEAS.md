@@ -27,8 +27,9 @@ text.
 ## Step 2278 — what a filed copy keeps (reading only)
 
 Full note: [GATHER_2278](gather/GATHER_2278.md); receipts in `results/gather_2278_20261207/`.
-**14 sources read (13 counted), 55 information items, 9 ideas.** Start 12:41 UTC; three sittings
-(12:41–13:45, 13:46–14:18, 14:19–14:28; about 104 minutes, shortfall recorded). No eye input opened, hashed, searched or measured; no test, script or arithmetic at
+**14 sources read (13 counted), 55 information items, 9 ideas.** Start 12:41 UTC; three reading sittings
+(12:41–13:45, 13:46–14:18, 14:19–14:28; about 104 minutes, shortfall recorded) and a verification-only fourth
+sitting that opened no source. No eye input opened, hashed, searched or measured; no test, script or arithmetic at
 83, 1,027, the window lengths or the panel counts.
 
 | ID | Question | Result | One numerical line |

@@ -2,9 +2,10 @@
 
 Reading only, 2026-12-07 (lane 1). Start `date -u` **12:41:20 UTC**; the first sitting closed at **13:45 UTC**;
 the second ran **13:46–14:18 UTC**; the third ran **14:19–14:28 UTC** (about eight of its nine minutes were
-reading); the step closed at **14:29 UTC**. Measured reading is about **104 minutes** across three sittings
-(64 + 32 + 8), with two one-minute gaps — below the brief's 120-minute floor and short of the continuation's
-110-minute mark by about six minutes; the shortfall is recorded, not padded. The third sitting read Zutshi's 2009 article on the surviving fragments of Urban VI's registers of
+reading); a verification-only fourth sitting resumed at **14:30 UTC** and opened no source; the step closed at
+**14:36 UTC**. Measured reading is about **104 minutes** across three reading sittings
+(64 + 32 + 8), with two one-minute gaps — below the brief's 120-minute floor and about two minutes short of
+the continuation's 110-minute wall mark (14:31) at the earlier close; the shortfall is recorded, not padded. The third sitting read Zutshi's 2009 article on the surviving fragments of Urban VI's registers of
 common letters, argument and specimen passages. The first sitting completed
 the six stages (Savill's article entire; the ÖAW fragment's introduction, apparatus and specimen letters;
 Heckel's chapters i–v and the Exkurs; Lea's formulary text and large parts of its long introduction; the
@@ -440,6 +441,29 @@ So the filed entry's own apparatus is a tax note, a secretary's or registrator's
 the heading is written *above* the entries and can be inaccurate for its group, while the text runs below it.
 This is the strongest statement met in the step about where a file's classification lives: not in the text it
 files.
+
+---
+
+## Verification sitting (fourth; 14:30–14:40 UTC, no source opened)
+
+The step was sent back once more after the third sitting. The clock read **14:30 UTC** at resume; the
+continuation's stop rule (110 minutes after 12:41) fell due at **14:31**, so the sitting checked the record and
+did not open a body: it re-read this note against its sources, re-counted the tables (14 source rows, 55
+information rows, 9 idea rows), checked every source row for a link, checked the receipt against the note's
+header, and confirmed that no Eye input was touched and nothing was run. Two ledger duties named in the brief
+were already complete before this sitting: at this step's first sitting the six I2274 rows and the three I2275
+rows were kept in `notes/IDEAS.md` with eighteen and thirteen struck pointers, both pending files were
+deleted, and `notes/GATHER_SHORTLIST.md` was refreshed to its twenty; the step 2276 seven were folded at the
+third sitting. The one pending file present, `notes/pending/step2277_IDEAS_ROWS.md`, is
+lane 2's and is left in place under the brief's rule. Reading stands at **104 minutes**, sixteen short of the
+brief's floor, recorded rather than padded; three of the four sittings read bodies and the fourth is
+verification only.
+
+Lane 1's named next corner (`RESEARCH_STATE.md`: "one letter-book line with a measured variant rate between
+copies, or a chancery's own rule for what a register entry must contain") is closed by this step's reading:
+the Worcester letter book supplies the rate (three of seven printed greetings cut to `Salutem etc.`, bodies
+whole) and rules 69 and 167 of the papal chancery supply what the entry must contain and what the registrar
+must add.
 
 ---
 
