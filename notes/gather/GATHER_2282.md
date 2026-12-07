@@ -334,15 +334,15 @@ carry order and doubt.
 
 * 16:07:49 start (`date -u`); clock checks at 16:25, 16:44, 17:04, 17:16, 17:22, 17:25, 17:28, 17:31, 17:34, 17:39. Stage 0 closed 16:10. Stage 1 closed 16:26. Stage 2 closed 16:35. Stage 3 closed 16:50. Stage 4
   closed 17:05. Stage 5 closed 17:39.
-* Reading by the wall clock, bodies only, fetching and refusals excluded: about **72 minutes**. **The
-  120-minute reading floor was not met**, short by about three quarters of an hour, and that is recorded rather than padded.
+* Reading by the wall clock, bodies only, fetching and refusals excluded: about **60 minutes**. **The
+  120-minute reading floor was not met**, short by about an hour, and that is recorded rather than padded.
   Cause, named: this run twice mistook the Mac's local file timestamps (two hours ahead of UTC) for `date -u`
   readings, so the true elapsed time was hidden until 17:04 and again at 17:22; the reading was never paced
   against the floor. The later-edition route that would have supplied one more substantial body was also
   refused at seven services, so the reading pool was the 1537 volume plus five studies, read until further
   pages of the same apparatus were yielding nothing new.
-* Fetching, API refusals and page wrangling: about 18 minutes. Drafting, receipts and commit: the remainder,
-  inside the three-hour limit (19:07:49).
+* Fetching, API refusals and page wrangling: about 14 minutes. Drafting, receipts and commits: about 18
+  minutes. Total 91 minutes to the last reading check (17:39), inside the three-hour limit (19:07:49).
 * Scratch: `generated/gather_2282/` (OCR, page images, four PDFs, two HTML pages). Kept: the Canon images, the
   hOCR for the pages cited, the four PDFs and the two HTML pages; the rest deleted once the receipts were
   written (25 MB → 21 MB).
