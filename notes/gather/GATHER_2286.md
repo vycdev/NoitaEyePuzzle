@@ -33,7 +33,7 @@ device by device. The bodies below are dated, linked and hashed, so a later sitt
 reading without re-fetching.
 
 **Counts claimed:** 10 sources (S2286-1…10); 24 information rows (F2286-1…24); **0 new ideas**, with the
-reason stated in Stage 5. Found, not read: 19 bodies, listed and not counted.
+reason stated in Stage 5. Found, not read: 28 bodies, listed and not counted.
 
 ## Five lines, plain English
 
@@ -215,13 +215,15 @@ the rule that a depth is the lever, and the depth counts, are not.
 
 **No named editor.** The reachable text credits no individual editor: the volume is an Army Security Agency
 staff product signed by direction of the Chief, 1 May 1946. The interrogations it digests are cited only by
-TICOM number (I-20, I-31, I-37, I-51, I-57, I-64, I-69, I-78, I-84, I-88, I-89, I-93, I-95, I-105, I-112,
-I-118, I-119, I-146, I-147, I-152, I-175, D-60, DF 15). **Twelve of those numbers were searched in the same
-collection and are not present under those names** (it holds I-39, I-45, I-51, I-56, I-33, I-114, I-127,
-I-150, I-153, I-165, I-191, I-197 and the DF/D/Hw series); six are present and were read or used (I-45,
-I-51, D-41, DF-114, and the sibling volumes 3, 4, 6). The specific methods reports (I-20 on the depth
-increaser, I-89 Rohrbach's strip report, I-37 and D-60 on machinery) are therefore **cited and not
-reachable here**; what they contain is summarised in the volume itself, which is what is counted below.
+TICOM number — twenty-two I-numbers (I-20, I-31, I-37, I-51, I-57, I-64, I-69, I-78, I-84, I-88, I-89,
+I-93, I-95, I-105, I-112, I-118, I-119, I-146, I-147, I-152, I-175) and two D-numbers (D-60, DF 15).
+**Exactly one of those numbers, I-51, is present in the same collection under its own name**, and it was
+read; the collection holds I-9, I-14, I-19a-g, I-30, I-33, I-39, I-43, I-47, I-56, I-114, I-127, I-150,
+I-153, I-165, I-168, I-169, I-173, I-191, I-197, I-198 and I-354 instead. The three reports that matter most
+for this question — **I-20** on the depth increaser, **I-37** and **D-60** on the machinery, **I-89**
+(Rohrbach's own strip-cipher paper) — are therefore cited and not reachable here; what they contain is
+summarised in the volume itself, which is what is counted below, and in the sibling volumes 3, 4 and 6,
+which were read.
 
 ## Stage 2 — the method chapters, and the one worked case that answers the question
 
@@ -456,13 +458,15 @@ bodies (2272, 2275, 2277, 2280, 2283) not to be re-read. Totals at the time of r
 
 ## Found, not read (not counted)
 
-Nineteen bodies were located and left: the twelve TICOM numbers the volume cites and does not reproduce
-(I-20, I-31, I-37, I-57, I-64, I-69, I-78, I-84, I-88, I-89, I-93, I-95, I-105, I-112, I-118, I-119, I-146,
-I-147, I-152, I-175 — of which none is present under that name in the collection); SRH-366 (the American
-strip-cipher device history, opened and found to be a design history with a single "depth" mention);
-Vol. 5 (GAF Sigint) and Vol. 8 (Miscellaneous), opened for a table of contents only; the 1918 *Signal
-Training Part VI* and the four War Office signal pamphlets, left alone per 2283; and the Pers ZS report I-89
-(Rohrbach's strip paper), which is the one body that would most likely add a worked strip alignment.
+Twenty-eight bodies were located and left, and none is counted: the twenty cited TICOM numbers that this
+collection does not hold under their own names (I-20, I-31, I-37, I-57, I-64, I-69, I-78, I-84, I-88, I-89,
+I-93, I-95, I-105, I-112, I-118, I-119, I-146, I-147, I-152, I-175) plus D-60 and DF 15; SRH-366 (the
+American strip-cipher device history, opened and found to be a design history with one "depth" mention);
+Vol. 5 (GAF Sigint) and Vol. 8 (Miscellaneous), opened for a table of contents only; I-56 (German diplomatic
+ciphers), read far enough to establish it describes the German procedure and not an attack; I-33 (Baudot
+traffic analysis), fetched and not opened beyond its head; and the 1918 *Signal Training Part VI* together
+with the four War Office signal pamphlets, left alone per 2283. The one body that would most likely add a
+worked strip alignment is I-89, Rohrbach's own paper on the American strip cipher.
 
 ## Receipts
 
