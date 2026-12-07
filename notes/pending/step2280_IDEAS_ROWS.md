@@ -1,8 +1,9 @@
 # Step 2280 pending rows (lane 2) — the check at the end: what a date-group check carries, and what a message without one loses
 
 Reading-only step, 2026-12-07, lane 2. Start `date -u` **14:37:37 UTC**; first sitting closed 15:36, a
-second sitting ran 15:43–16:05, a third sitting ran 16:08–16:19, and a fourth sitting ran 16:20–16:23
-(nothing already read was re-read);
+second sitting ran 15:43–16:05, a third sitting ran 16:08–16:19, a fourth sitting ran 16:20–16:23, and a
+fifth sitting (16:24–16:31) read nothing — it resumed after the reading window had closed and only
+verified and closed the record (nothing already read was re-read);
 stages checkpointed to `results/gather_2280_20261207/checkpoints.txt`. Nothing was run: no test, script,
 score, simulation, fit or key; no eye input file was opened, hashed, searched or measured; no arithmetic
 at 83, 1,027, the window lengths or the panel counts — the two places where such a formula belongs are
@@ -35,8 +36,19 @@ the date-time group in the message ending under an explicit rule; the second is 
 abbreviated form, which drops the group count, then the date, then the time group when speed matters;
 the third is the 2025 monitoring log's `38250`, one terminal group carrying serial 38 and count 250
 beside a header that says 252.
-Reading time measured at `date -u`: 84 minutes of the brief's 120, across 106 minutes of wall clock;
-the shortfall is stated in the note's timing section rather than padded.
+Reading time measured at `date -u`: 84 minutes of the brief's 120, across 113 minutes of wall clock (five
+sittings; the last read nothing because it resumed after the reading window had closed); the shortfall
+is stated in the note's timing section rather than padded.
+
+## Two-sentence summary for the IDEAS fold
+
+I read fourteen documents about how real message systems ended a message, and a date-check group turns
+out to carry the day of the month plus a count of the groups sent, everything but itself, and to sit in a
+named outside-the-cipher slot at the end. A 1944 US Navy procedure shows it in a worked message
+(`… BT 221915 GR 11 K`), a 1943 message-centre memorandum shows who counts it and that the receiving desk
+checks it before decrypting, and the service's own "abbreviated form" drops the count, the date and the
+time group in that order when speed matters, so a text with no close is a hurried message rather than a
+concealed one.
 
 ## Idea rows
 

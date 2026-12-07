@@ -2,10 +2,11 @@
 
 Lane 2, step 2280. **Reading only.** `date -u` **2026-12-07 14:37:37 UTC** start; the first sitting
 closed at 15:36, a **second sitting** ran 15:43–16:05 to finish the corner, a **third sitting**
-(16:08–16:19) read two further bodies and corrected the timing record, and a **fourth sitting**
+(16:08–16:19) read two further bodies and corrected the timing record, a **fourth sitting**
 (16:20–16:23) tested one of this note's own claims against two passages in bodies already on disk and
-recorded two dated negatives (the continuations said not to start over, so nothing listed below was
-re-read). Stage checkpoints are in
+recorded two dated negatives, and a **fifth sitting** (16:24–16:31) read nothing, because its
+continuation resumed after the reading window had already closed; it verified and closed the record
+(the continuations said not to start over, so nothing listed below was re-read). Stage checkpoints are in
 `results/gather_2280_20261207/checkpoints.txt`; the closing figures are in the timing table at the
 foot of this note and are taken from `date -u`, not estimated. I read fewer sources more deeply:
 **fourteen** bodies (fifteen source rows, one of which is a draft of another), most of them in full or
@@ -407,6 +408,28 @@ source, so nothing here adds to the source count):
    no peculiar indicator formation, no unique position — one head field and nothing else, which is the
    *first* method failing and the second method used once.
 
+## Stage 9 (fifth sitting) — closeout after the reading window
+
+The continuation that resumed this step began at **16:24 UTC**, one minute before the point it set for
+closing the reading window (110 minutes after the 14:37:37 start, i.e. 16:27), and the fourth sitting had
+already closed reading at 16:23. So this sitting added **no source and no item**: there was no interval in
+which a new body could be read honestly, and re-opening a page already on disk would have bought nothing
+under the counting rules. What it did was verify the record: the note's tables were re-counted against
+their own numbering (15 source rows, one a draft of S2280-1; 31 claimed items plus 21 † background rows;
+7 ideas, all unrun), `git log -3` was read to confirm the earlier sittings' commits, and the working tree
+was confirmed clean apart from this sitting's own edits. No file outside this step's three was touched;
+no test, script, score, simulation, fit or key was run at any point in the five sittings.
+
+Final figures, measured by `date -u`: wall clock **14:37:37 → 16:31** (about **113 minutes**), of which
+reading was about **84 minutes** — 50 in the first sitting, 20 in the second, 11 in the third, 3 in the
+fourth — and the remainder was the duplicate screen, the two-stage note, route tests, checks and commits.
+The brief asked for 120–180 minutes of reading out of a three-hour limit; the shortfall is about
+**36 minutes** and is reported, not padded with re-reads. Its causes are named in the timing note below
+and are the same in each sitting: the per-look output budget fixed by the owner (about 150 lines or 8 KB)
+governs how much of a page can be seen at once, and three of the five sittings lost time to dead routes
+(Enigma 2000's 404s, the Wayback index's 503, the `americanblackcha00yard` refusal) or to full-text
+searches that returned no body.
+
 ## Method notes (not ideas)
 
 - **M1 — the remainder test, stated and not evaluated.** MC Part III uses the group count's remainder
@@ -572,23 +595,25 @@ set; I2280-5 is a claim about the glyph value ranges, not about any key; I2280-6
 | stage 2: M-325 manual; TO 16-1-110; Arlington Hall memorandum | 14:41–15:00 | 19 |
 | stage 3: Bletchley dictionary; MC Part III; Sissons; Yardley; Coast Guard | 14:46–15:34 | 48 |
 | stage 4/5 and follow-ups (JBC/NE/JBD/SOSOS; head designators; NU; appendices) | 15:15–15:38 | 23 |
-| first-sitting writing, checking, commit | 15:36–15:43 | 7 |
+| first-sitting writing, checking, commit | 15:36–15:39 | 3 |
 | second sitting: re-read own note, receipts, `git log -3`; no source re-read | 15:43–15:45 | 2 |
 | stage 6: DNC 5 (ch. 6 and ch. 4), DNC 5(B) §9042, NAVPERS 10245, TM 32-250 | 15:45–16:05 | 20 |
-| second-sitting writing, checking, commit | 16:05–16:07 | 2 |
+| second-sitting writing, checking, commit | 16:05–16:08 | 3 |
 | third sitting: note, receipts and `git log -3` re-read; *Numbers and Oddities* 205 and 339 read; Enigma 2000 route dead (404), Wayback index 503 | 16:08–16:19 | 11 |
-| third-sitting corrections, note, pending rows, checks, commit | 16:19–16:40 | ~21 |
+| third-sitting corrections, note, pending rows, checks, commit | 16:19 (committed 16:19:30) | ~1 |
 | fourth sitting: note/receipts/`git log`; `dnc5full.txt` art. 244b and arts. 4201a–4214; `ta.txt` §33, §51a, §71b | 16:20–16:23 | 3 |
-| fourth-sitting writing, stage 8 row, timing correction, checks, commit | 16:23–16:40 | ~17 |
+| fourth-sitting writing, stage 8 row, timing correction, checks, commit | 16:23–16:24 (committed 16:24:09) | ~1 |
+| fifth sitting: re-count of the tables, `git log -3`, tree check, stage 9 row, timing/checks/commit — **no reading** | 16:24–16:31 | — |
 
-Wall clock across all four sittings: 14:37:37 → 16:23 at the close of reading (**106 minutes**,
-measured at `date -u`), of which reading is about **84 minutes** (50 in the first sitting, 20 in the
-second, 11 in the third, 3 in the fourth) and the rest is writing, the duplicate screen, route tests and
-setup. That is still below the brief's 120 reading minutes, by about a third, and the shortfall is
+Wall clock across all five sittings: 14:37:37 → 16:31 at the close (**113 minutes**, measured at
+`date -u`), of which reading is about **84 minutes** (50 in the first sitting, 20 in the second, 11 in
+the third, 3 in the fourth, none in the fifth) and the rest is writing, the duplicate screen, route tests
+and setup. That is still below the brief's 120 reading minutes, by about 36, and the shortfall is
 reported rather than padded: the third sitting spent about a third of its time on two dead routes
-(Enigma 2000's 404s, the Wayback index 503) and two full-text searches that produced no body, and the
-fourth spent part of its three minutes on a false lead (`CDE`, a tariff indicator), none of which is
-counted as reading. The binding constraint was again the owner's per-look output budget —
+(Enigma 2000's 404s, the Wayback index 503) and two full-text searches that produced no body, the
+fourth spent part of its three minutes on a false lead (`CDE`, a tariff indicator), and the fifth began
+after the window had closed, none of which is counted as reading. The binding constraint was again the
+owner's per-look output budget —
 every fresh look is capped at about 150 lines or 8 KB, and fourteen bodies plus the full-text searches
 took roughly 70 such looks. What the shorter read bought is depth: the decisive passages (DNC 5 §6223,
 §6272, §6321, the `CK24`/`GR 38` message, TA §23 and §33) were each read twice, and the second reading
