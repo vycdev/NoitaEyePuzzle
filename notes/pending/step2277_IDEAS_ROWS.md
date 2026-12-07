@@ -1,7 +1,7 @@
 # Step 2277 pending rows (lane 2) — a head-only field: what a procedure checks, and what traffic analysis got
 
 Reading-only step, three sittings, 2026-12-07. Start `date -u` **12:33:06 UTC**; first sitting closed
-13:05:49 UTC; resumed 13:06:48 UTC; third sitting 13:43:20 UTC to 14:12 UTC (closed when no further new
+13:05:49 UTC; resumed 13:06:48 UTC; third sitting 13:43:20 UTC to 14:20 UTC (closed when no further new
 body of the lane's named corner could be fetched and read, the time going into a deeper pass instead). Close
 time and the reading total are in the note's reading record
 and in `results/gather_2277_20261207/RECEIPT.json`, both taken from `date -u`. Nothing was run: no
@@ -20,7 +20,7 @@ S2275-8/9/37 (1931, 1939 and 1991 field manuals), 2191's Burke *It Wasn't All Ma
 "found, not read" note on *Radioman 3 & 2* (1950 edition, lending-restricted, HTTP 401 — this step
 reads the body for the first time from the 1964 edition, and says so).
 
-Counts for the journal line: **18 sources read / 25 information rows / 11 ideas**. The information
+Counts for the journal line: **19 sources read / 25 information rows / 11 ideas**. The information
 table is at the 25-item cap, so earlier rows were merged:
 F2277-4 into -3, -5 into -1, -7 into -6, -10 into -8, -15 into -13, -16 into -12, -22 into -21, and in
 the third sitting F2277-2 into -28 and F2277-13 into -30. Row IDs are not consecutive by
@@ -36,12 +36,13 @@ URL returned **HTTP 200 with a 9,771-byte GIF**, so the amateur "check" field st
 WMO-No. 9 Volume C1 (the published catalogue of every legal heading) and WMO-No. 386 Volume II
 (monitoring statistics) were met as references and not opened.
 
-**Two-sentence summary for the ledger.** I read eighteen public documents on where a real message
+**Two-sentence summary for the ledger.** I read nineteen public documents on where a real message
 service puts a check, what subset it covers, and what a head-only label actually bought when traffic
 analysts measured it — the ACP 12x/131 procedure family and the ships' call-sign book, the 1929 US
 Navy communication instructions, a 1943 US Navy communication-security pamphlet, a 1964 US Navy
 training manual, a British Air Ministry signal book, a 1970 US Army cryptanalytics manual, a 1950s Navy training pamphlet, NSA's traffic-analysis history and its *Net
-Reconstruction* article, and a 1947 covername study with a 1958 foreign sign list. The authenticator
+Reconstruction* article, and a 1947 covername study with a 1958 foreign sign list, the WMO manual on the global meteorological
+telecommunication system and a 2015 US weather-service white paper on its headings. The authenticator
 turns out not to be arithmetic at all but "usually two randomly selected letters" from a held list,
 obligatory only on suspicion or challenge and waivable, so it proves a station was heard and never
 that the words are right; every message-based service puts it at the tail, the only body-derived head

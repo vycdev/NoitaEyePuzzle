@@ -3,10 +3,10 @@
  "lane": 2,
  "task": "head-only field: procedure position/coverage and a measured traffic-analysis case",
  "start_utc": "2026-12-07T12:33:06Z",
- "close_utc": "2026-12-07T14:12:00Z",
+ "close_utc": "2026-12-07T14:20:00Z",
  "mode": "reading only",
  "counts": {
-  "sources_read": 18,
+  "sources_read": 19,
   "information_items": 25,
   "ideas": 11,
   "tests_run": 0,
@@ -14,10 +14,10 @@
   "eye_input_files_opened": 0
  },
  "reading_minutes": {
-  "reported": 79,
+  "reported": 90,
   "brief_floor": 120,
   "met": false,
-  "reason": "sitting 3 read the lane's own next corner (new body S2277-18: WMO GTS manual) because every brief-named place was already read in sittings 1-2; no second new body of that corner could be located, so the sitting closed at 14:07 rather than re-reading; 42 minutes below the first floor"
+  "reason": "sitting 3 read lane 2's own next corner (new bodies S2277-18 WMO GTS manual and S2277-19 NWS message-management white paper, with a deeper second pass) because every brief-named place was already read in sittings 1-2; 30 minutes below the first floor, reported not padded"
  },
  "sources": [
   {
@@ -117,6 +117,13 @@
    "bytes": 4508192,
    "what": "WMO Manual on the Global Telecommunication System, WMO-No. 386 Vol I, 2009 edition (294 pp)",
    "sha256": "f917abf74c90f2cd288c3a8a863901617db34b5fa633cc7d024276a13c6c6085"
+  },
+  {
+   "id": "S2277-19",
+   "url": "https://www.weather.gov/media/iscs/150608_Final_1.0_White%20Paper_WMO%20Message%20Management.pdf",
+   "bytes": 478569,
+   "what": "WMO Message Management for Dissemination Services, NWS white paper, June 2015 (31 pp)",
+   "sha256": "22594bcffd49d77e981beffcf1afcfa167566a7b1bd2793d2d9ed6e2e3376ad2"
   }
  ],
  "refusals": [
@@ -372,11 +379,12 @@
   },
   {
    "start_utc": "2026-12-07T13:43:20Z",
-   "close_utc": "2026-12-07T14:12:00Z",
-   "reading_minutes": 22,
+   "close_utc": "2026-12-07T14:20:00Z",
+   "reading_minutes": 33,
    "read": [
     "S2277-18",
-    "deeper pass on S2277-18 (functions of centres and delay budgets, implicit acknowledgement, QSL acknowledgement format, CCCC change rule)"
+    "deeper pass on S2277-18 (delay budgets, implicit acknowledgement, QSL format, CCCC change rule)",
+    "S2277-19"
    ],
    "rows_added": [
     "F2277-33",
