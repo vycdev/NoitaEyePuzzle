@@ -193,7 +193,9 @@ S2250, S2265, S2268): the English article's eye sentence still carries a `[citat
 community wording traced at I2232-2, and the Finnish article cites only a 2020 review, an early-access news item,
 the press kit and MobyGames. The studio's itch front page (S2287-34's neighbour, read 20:31) gives only the three
 maker bios the press kit holds ("We're a bunch of nerds working on Noita in Helsinki"), and the GOG news index has
-no Noita item at all; neither earns a row.
+no Noita item at all; neither earns a row. The Steam publisher listing for "Nolla Games" (read 20:47) returns
+exactly two apps, 881100 (Noita) and 1161410 ("Noita Official Soundtrack"), so the studio has published nothing
+else on Steam; the soundtrack app is the album line already closed at S2268 and earns no row either.
 
 ## Found, not read
 
@@ -295,7 +297,7 @@ I checked what the makers and the game published in the five days after 2 Decemb
 ## Receipts
 
 - `CHECKPOINTS.md` — sampled `date -u` at each stage and the reading sittings.
-- `MANIFEST.tsv` — every fetched body, its byte count and SHA-256 (104 rows, 12,763,482 bytes total, duplicate
+- `MANIFEST.tsv` — every fetched body, its byte count and SHA-256 (107 rows, 14,089,642 bytes total, duplicate
   rows only where a page was deliberately re-fetched), plus the exact URL and query for each; bodies stay under
   ignored `generated/gather_2287/`.
 - `QUOTES.tsv` — each quotation above with its source, date and link.
