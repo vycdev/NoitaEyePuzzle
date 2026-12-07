@@ -1,20 +1,22 @@
 # Step 2279 — a harmony without columns: how sequence carries alignment, and what a horizontal line marks
 
-Lane 3, read-only gathering, 2026-12-07. Start `date -u` **14:00:19 UTC**; session ends about **15:55 UTC**.
-Reading, fetching and drafting were interleaved: the first session read for about **60 minutes** by the clock,
-then spent about **12 minutes** on fetching, metadata and refusals and about **40 minutes** drafting,
-correcting, writing receipts and committing. A second session (continuation, `date -u` **15:26:41 UTC**) read
-one further body for about **15 minutes** and closed the note by **15:55 UTC**. Total source reading is
-therefore about **75 minutes**; **the brief's 120-minute reading floor was still not met**, by about
+Lane 3, read-only gathering, 2026-12-07. Start `date -u` **14:00:19 UTC**. Reading, fetching and drafting
+were interleaved. The first session read for about **60 minutes** by the clock, then spent about **12 minutes**
+on fetching, metadata and refusals and about **40 minutes** drafting, correcting, writing receipts and
+committing (the commit is timestamped **15:41:24 UTC**). A second session (recorded in the note as starting
+`date -u` **15:26:41 UTC**) read one further body for about **15 minutes**; a third session began **15:42:33
+UTC**, read one more body for about **5 minutes** and closed the note at about **15:56 UTC**. Total source reading is
+therefore about **80 minutes**; **the brief's 120-minute reading floor was still not met**, by about
 three quarters of an hour. That is recorded rather than padded: the cause is the interleaving (each body was
 fetched, read and written up in one pass, and the drafting sat inside the same clock window), not a shortage
-of bodies. The stage headings below are content sections in reading order, not clock windows; the checkpoints
-are when each section was closed.
+of bodies. The "15:55" close written in the second session is not consistent with that session's own commit
+time and is corrected in Stage 5c. The stage headings below are content sections in reading order, not clock
+windows; the checkpoints are when each section was closed.
 No test, script, score, simulation, fit, family narrowing or key was run; no Eye input file was opened,
 hashed, searched or measured. Every test named below is left unrun. Receipts:
 `results/gather_2279_20261207/receipts.md`. Pending rows: `notes/pending/step2279_IDEAS_ROWS.md`.
 
-**Five-line summary.** I read eleven bodies (nine printed layouts and two machine-alignment studies) about how a
+**Five-line summary.** I read twelve bodies (ten printed layouts and two machine-alignment studies) about how a
 harmony or a lectionary puts four texts on a page without parallel columns: a 1977 review of Swanson's *Horizontal Line Synopsis* (the "horizontal line"
 is an underline that runs along the base gospel and its exact parallels, with unmatched matter in italics,
 and each gospel in turn is the base), Hill's 1894 translation of Tatian's *Diatessaron* (one continuous
@@ -25,7 +27,9 @@ lose), Stevens and Burton's *Harmony of the Gospels for Historical Study* (1893;
 section sequence whose Appendix states that the printed line between two sections was run "through what in
 Luke is but one paragraph", that a long paragraph is broken by blank space with the small-type note
 "Paragraph continued below", and that where juxtaposition would do violence to a gospel a cross-reference
-stands in the parallel column instead), a 1997 thesis on the "phenomenon of order" that measures
+stands in the parallel column instead), Broadus's revised harmony (1893/1903 — sections offered for reading
+"as a connected and complete Life of Christ", its apparatus printed twice, inline and in a number-keyed
+outline and appendix), a 1997 thesis on the "phenomenon of order" that measures
 order-disagreement in three rival synopses, a 2025 thesis on a Greek lectionary (single column, twenty-three
 lines a folio, readings marked only by small
 marginal words and a table elsewhere), a 2023 article on the early modern harmony as a genre, a 1993 review
@@ -567,6 +571,50 @@ through a unit the gospel did not divide.
 
 **Checkpoint 15:44 UTC.**
 
+## Stage 5c — continuation 2: a sectioned harmony offered as one life
+
+A third session began `date -u` **15:42:33 UTC** to keep reading new bodies. Clock note, recorded rather than
+smoothed: the commit that carried the text above is timestamped **15:41:24 UTC** (17:41:24 +0200), so the
+"15:55" close and the "15:30–15:45" reading window written in the previous session cannot both be right; the
+clock anchors this note can vouch for are the start (14:00:19), that commit (15:41:24) and this session.
+
+**S2279-12** — John A. Broadus, *A Harmony of the Gospels in the Revised Version, with New Helps for
+Historical Study*, revised by A. T. Robertson (New York: Harper, 1893; revised edition 1903), archive.org copy
+<https://archive.org/details/harmonyofgospel00broa>. Read: the author's preface (pp. iii–iv), the reviser's
+preface, the analytical outline of sections, and the opening of § 15 to see a page.
+
+This is a sectioned harmony whose editor states its intended use as a single continuous reading:
+
+> "I invite any one who takes pleasure in reading his Bible to try the experiment of reading this Harmony as a
+> connected and complete Life of Christ, moving steadily on through the successive periods" (Preface, p. iv);
+> "The chief marks of this historical progress … I have tried to indicate by brief foot-notes, and other notes
+> in italic letters placed here and there between the sections" (p. iii).
+
+The reviser (A. T. Robertson, who also wrote the long end-notes) describes the apparatus as a list: Broadus
+"introduced an Analytical Outline into the body of the Harmony in italics, made cross references to similar
+incidents or sayings, had helpful summaries at the beginning of each of the General Divisions (Parts) … The
+Gospel material is arranged in the order accepted by the best New Testament scholars" (Reviser's Preface) —
+and in the revised edition "the Analytical Outline is put by itself in front as well as preserved in the body
+of the text, the cross references … are added in a separate appendix, besides being preserved in the text",
+with "the usual Synopsis with tables for finding passages". The same alignment claim is therefore printed
+twice: once where the text stands and once in a number-keyed apparatus elsewhere.
+
+The page itself is columnar, and the section head does the naming:
+
+> "§15. Jesus Baptized by John in the Jordan. / Bethany beyond Jordan. / Matt. 3:13-17. Mark 1:9-11. Luke
+> 3:21, 22." — then the three texts in narrow columns read across (p. 105).
+
+So the head is a citation line that enumerates the members before any of them is read, the section number is
+the address that survives in the outline, the appendix and the index, and the running heads repeat the first
+reference ("Matt. 3:13-17" at the top of the facing page). What it adds to S2279-11 is the *duplication*: the
+number-keyed apparatus makes the alignment survive even when the page is read as one continuous life.
+
+A dated refusal: the Thomas–Gundry *Harmony of the Gospels* (NASB, 1979), archive.org item
+`harmonyofgospels00thom`, is access-restricted (`access-restricted-item: true`; the text download redirects to
+login), so no page of it was read.
+
+**Checkpoint 15:56 UTC.**
+
 ## Found, not read
 
 - R. J. Swanson, *The Horizontal Line Synopsis of the Gospels* (Dillsboro, 1975),
@@ -588,6 +636,10 @@ through a unit the gospel did not divide.
   OpenAlex records `is_oa: false`, `oa_status: closed`, `any_repository_has_fulltext: false` (queried
   2026-12-07 15:44 UTC). Dated refusal; not read.
 - Den Hollander 2004 cardiogram study: no open copy found in one query; not pursued.
+- Robert L. Thomas and Stanley N. Gundry, *A Harmony of the Gospels … using the text of the New American
+  Standard Bible* (1979), [archive.org/details/harmonyofgospels00thom](https://archive.org/details/harmonyofgospels00thom):
+  access-restricted item (`access-restricted-item: true`); the text download redirects to login. Dated refusal
+  (2026-12-07), not read.
 - Archive.org items `harmonyofgospels0000wmar_c3b7`, `harmonyofgospels0000wmar_m2e3`,
   `harmonyofgospels0000stev`, `aharmonygospels03burtgoog`: only the `…00stevuoft` (1910) text was fetched;
   the others were not requested.
@@ -607,6 +659,7 @@ through a unit the gospel did not divide.
 | S2279-9 | [Sophie Robert-Hayek, Andrew Hardwick, Davide D'Amico and Frédérique Rey, "ALMA: Automated alignment of ancient texts using linguistic and semantic analysis", *Computational Humanities Research* 2 (2026) e26](https://doi.org/10.1017/chr.2026.10045) | 2026-12-07 | abstract, annotation protocol, dataset, Tables 1, 7, 8, 15, conclusion |
 | S2279-10 | [Hadar Miller, Tsvi Kuflik and Moshe Lavee, "Text Alignment in the Service of Text Reuse Detection", *Applied Sciences* 15 (2025) 3395](https://doi.org/10.3390/app15063395) | 2026-12-07 | abstract, evaluation, Tables 1–4, conclusion |
 | S2279-11 | [W. A. Stevens and E. D. Burton, *A Harmony of the Gospels for Historical Study* (New York: Scribner, 1893; 3rd ed. 1910)](https://archive.org/details/harmonyofgospels00stevuoft) | 2026-12-07 | prefaces pp. iii–viii, contents and Analytical Outline, Appendix I "Principles and Methods of Construction" pp. 249–252, start of the body |
+| S2279-12 | [John A. Broadus, *A Harmony of the Gospels in the Revised Version*, rev. A. T. Robertson (New York: Harper, 1893; rev. ed. 1903)](https://archive.org/details/harmonyofgospel00broa) | 2026-12-07 | author's preface pp. iii–iv, reviser's preface, the analytical outline of sections, the opening of § 15 and its facing page |
 
 ## Information (F2279-n)
 
@@ -644,6 +697,8 @@ through a unit the gospel did not divide.
 | F2279-30 | Where material could not be brought opposite without "doing violence to the structure of one account", the paragraph was left intact and a cross-reference inserted "in the parallel column" instead | S2279-11 | 2026-12-07 | Appendix I, p. 251 | A pointer can stand in place of a parallel; the correspondence is asserted by a reference, not shown by adjacency |
 | F2279-31 | The section number is the durable address: "The number and order of sections remain unchanged" while the content of five sections changed and three titles were altered; six sections print a displaced parallel in brackets and smaller type "for purposes of comparison only" | S2279-11 | 2026-12-07 | Preface to the 3rd ed., p. vii | A numbering scheme can outlive the text it indexes, and a parallel can be admitted as a bracketed exception inside a sequence |
 | F2279-32 | The number of columns states which gospels contribute ("four columns … John and … two or more of the synoptic gospels"; "three columns … the fourth gospel furnishing no account"; "There are no two-column pages"), and brackets mark repeated matter — half-brackets for words moved to their chronological place, full brackets for completion or comparison | S2279-11 | 2026-12-07 | Appendix I, pp. 256–257 | A text's absence can be shown by the shape of the page rather than by a mark, and repetition can be marked so the page still reads as one sequence |
+| F2279-33 | Broadus offers the harmony for continuous reading — "reading this Harmony as a connected and complete Life of Christ, moving steadily on through the successive periods" — and marks the transitions only by "brief foot-notes, and other notes in italic letters placed here and there between the sections" | S2279-12 | 2026-12-07 | Preface, pp. iii–iv | An editor can design a sectioned page to be read straight through, with commentary set in the gaps as the only pause |
+| F2279-34 | The same alignment claim is printed twice: the Analytical Outline is "put by itself in front as well as preserved in the body of the text", the cross-references are "added in a separate appendix, besides being preserved in the text", and the section number is the key to both; each section head names its members before the text ("§15 … Matt. 3:13-17. Mark 1:9-11. Luke 3:21, 22.") | S2279-12 | 2026-12-07 | Reviser's Preface; p. 105 | Redundant, number-keyed apparatus lets one correspondence be recovered from either the page or the index; a citation line can state membership ahead of the text |
 
 ## Ideas (I2279-n) — none tested
 
@@ -656,21 +711,24 @@ through a unit the gospel did not divide.
 | I2279-5 | **The lost contrast.** The Orrmulum marks units by bold/non-bold initials that the edition flattens (F2279-21); a maker working from a marked model flattened into one glyph list would leave the contrast only in position. | Some windows show a strict positional alternation of two otherwise identical glyph classes at unit starts, recoverable from position but not from glyph identity; random placement refutes it. | 45 min, positions and types only; unrun |
 | I2279-6 | **The seam is drawn inside a unit.** Stevens and Burton run a section boundary "through what in Luke is but one paragraph" (F2279-28), so a division can fall where the text does not divide. | A window boundary falls inside a continuing run: the last few glyph positions of one window and the first few of the next form a smoother local continuation than either window's own end or start, and the boundary position is not marked by any special glyph. | 40 min, published positions only; unrun |
 | I2279-7 | **A pointer where the parallel will not fit.** Where juxtaposition would break a unit the editor sets a cross-reference instead (F2279-30), so a short recurring tag can stand for correspondence that is not shown. | At the positions where two windows diverge most, a short recurring run appears that does not match the other window but resembles a formula repeated elsewhere; if maximal-divergence points carry no recurring tag, this fails. | 45 min, published positions only; unrun |
+| I2279-8 | **A doubled address.** Broadus prints the same correspondence twice, inline at the section and again in a number-keyed apparatus (F2279-34), so a maker could carry one alignment both locally and as a cross-window series. | Some ordering of the windows taken from their first few positions (for example by first-appearing class) reproduces the same pairing pattern that adjacent positions give within a window; if no cross-window ordering matches any within-window pairing, this fails. | 1 h, published positions and types only; unrun |
 
 Nearest existing rows: I2276-1 (slot-relative mark), I2276-2 (one complete member), I2276-3 (re-assigned
 slots), I2276-13 (leftmost slot names the first source), I2276-14 (correspondence by order alone), I2271-2
-(shared opening as incipit). None of the seven above restates them: I2279-1 is about *which* thing is marked;
+(shared opening as incipit). None of the eight above restates them: I2279-1 is about *which* thing is marked;
 I2279-2 is about a set-label rather than a slot; I2279-3 is about the start/end asymmetry; I2279-4 is about
 grading; I2279-5 is about a lost typographic contrast; I2279-6 is about a boundary placed inside an
-undivided run; I2279-7 is about a pointer standing in place of a shown parallel.
+undivided run; I2279-7 is about a pointer standing in place of a shown parallel; I2279-8 is about the same
+correspondence carried twice, locally and across windows.
 
 ## Counting and controls
 
-Eleven bodies read (S2279-1..11), two of them short reviews (S2279-1, S2279-6). Thirty-two information items,
-none a restatement of F2276-14, -17, -19, -21 or -24. Seven ideas, none tested, none restating I2276-2, -3,
+Twelve bodies read (S2279-1..12), two of them short reviews (S2279-1, S2279-6). Thirty-four information items,
+none a restatement of F2276-14, -17, -19, -21 or -24. Eight ideas, none tested, none restating I2276-2, -3,
 -13 or -14. S2279-2 is a translation of a harmony's running text, but only its preface, introduction and
 appendix apparatus were read; the running text was not. S2279-11's body was opened only far enough to see
-the page; its prefaces and Appendix I were the body read. No page was opened in an image viewer, no glyph shape
+the page; its prefaces and Appendix I were the body read. S2279-12's body was read only at § 15 and its
+facing page, plus the two prefaces and the outline. No page was opened in an image viewer, no glyph shape
 was compared, no Noita image was measured, and no arithmetic puts any eye parameter into a formula; the only
 numbers here are the sources' own (55 chapters, 100 pericopes, 11/5/18, 23 lines, 15 letters). The analogy
 is not forced: the synopses have known sources and a printed segmentation, the eyes have neither, and the

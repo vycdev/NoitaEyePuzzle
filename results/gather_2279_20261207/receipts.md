@@ -76,3 +76,21 @@ L-functions) and was discarded unused; no source row rests on it.
 Kept: this receipt. Deleted at close: `sb.txt` (0.88 MB, the archive.org text of S2279-11), `oa1.json`,
 `cr1.json`, `oa2.json`, `oa3.json`, `vecalign.html`, `arx.xml`, `ia.json` — all re-derivable from the log
 above. Nothing retained is needed by a later step; every claim carries its link and page.
+
+## Continuation 2 (2026-12-07, 15:42:33–15:56 UTC)
+
+`date -u` at session start: **15:42:33**. Read one further body (S2279-12) for about **5 minutes** — its two
+prefaces, the section outline and § 15 with its facing page — and recorded one dated refusal. About **10
+minutes** writing, receipts and commit. Reading total for the step: about **80 minutes** (floor still unmet,
+recorded not padded).
+
+| # | URL | status | bytes | note |
+| --- | --- | --- | --- | --- |
+| 19 | https://api.crossref.org/works?query.bibliographic=Goulder+horizontal+line+synopsis | 200 | 1,x00 | confirms the 1975 title is Swanson's; no Goulder-authored synopsis appears |
+| 20 | https://archive.org/advancedsearch.php?q=title:(harmony of the gospels) AND creator:(Thomas) | 200 | 744 | identifiers for the Thomas–Gundry harmony |
+| 21 | https://archive.org/metadata/harmonyofgospels00thom | 200 | 13,684 | `access-restricted-item: true`; dated refusal, no text fetched |
+| 22 | https://archive.org/download/harmonyofgospel00broa/harmonyofgospel00broa_djvu.txt | 200 | 895,971 | S2279-12, SHA-256 0b9dde84d4a2c72e… |
+
+Deleted at close: `broadus.txt`, `cr_goulder.json`, `ia_thomas.json`, `thom_meta.json`. Kept: this receipt.
+No scratch above 1 GiB was created; the only large file of the whole step was the 156 MB Murdoch thesis,
+already deleted by the first session.
