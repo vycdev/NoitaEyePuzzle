@@ -1,7 +1,8 @@
 # Pending rows from step 2286 (lane 2) — for lane 1 to fold into `notes/IDEAS.md`
 
 Step 2286, lane 2, 2026-12-07. Gathering only; nothing tested. Full note: `notes/gather/GATHER_2286.md`.
-Counts (both sittings): 18 sources (S2286-1…18), 29 information rows (F2286-1…29), **0 new ideas** (reason below).
+Counts (three sittings): 27 sources (S2286-1…27), 40 information rows (F2286-1…40), **0 new ideas** (reason below).
+Nothing was tested; no eye input was opened, hashed or measured; no arithmetic was done at an eye parameter.
 
 ## Two-sentence plain-English summary
 
@@ -20,6 +21,16 @@ I-89) shows the drill in full: the pairing is manufactured from identical openin
 threshold is calibrated on synthetic text and printed against its chance value, two statistics must agree
 jointly, and the surviving grouping must reproduce when split — a test whose measured false-line rate fell
 from 30% to 7% to 2.5% as the group was refined.
+The third sitting then found the step the record lacked, in a German lecture report on solving American
+machine traffic: before reading anything, the analyst **screened the pair for whether it was worth working
+on at all**, using a weighted sum over interval triples with printed boundaries (50,000 or more makes depth
+probable, under 40,000 speaks against) and an independent doublet-frequency count (6–8% in a depth against
+about 3% in plain text, 2.5% for a pair offset by one); a single guess was then confirmed not by a score but
+by **containment** — the derived key material had to be a section of the machine's known key sequences — or
+by fitting the letters already placed in the key square. Its limits are equally concrete: a pair can pass
+every criterion and still not be workable, on a continuous-key cipher a single dropped symbol destroys the
+alignment so only exact procedural copies are usable, and the services that knew all this abolished the
+fixed opening altogether.
 
 ## Tier 1 rows (no test run)
 
@@ -30,6 +41,19 @@ from 30% to 7% to 2.5% as the group was refined.
 | 2286 / 3 | A depth yields text and the key *at those positions* and not the generator | A contemporary statement about a specific machine | Read | **GATHERED** | Vol. II ch. III: "'pure key' did not provide data whereby the wheel settings and pin patterns could [be recovered]"; Russian teleprinter "read… but the machine itself was not solved" |
 | 2286 / 4 | The historical signature of a state change inside one message is a *split*: a conjunction of checks valid on a prefix and broken after a point | A worked source names the split rather than treating it as noise | Read | **GATHERED** | I-45: "conditions are fulfilled separately for a left and a right part of the rows of figures" |
 | 2286 / 5 | Pure statistics without a crib was demonstrable but unused in practice | A contemporary agency says so | Read | **GATHERED** | Vol. III: Pearson X2 route demonstrated on an artificial 5,000-letter message; "No actual traffic was ever solved by this method" |
+| 2286 / 11 | A pair of candidate messages was first *screened* for "is this a depth at all" by a calibrated statistic with printed accept/reject boundaries, before any reading | A worked report prints the statistic, the normalisation and two thresholds plus an uncertainty band | Read (records only) | **GATHERED**, not tested | DF-120: weighted interval triples from the 300 commonest trigraphs, normalised per 100 positions — "50,000 or more make depth probable. Values under 40,000 speak against"; "scattering … especially in short messages" |
+| 2286 / 12 | A second, independent and cruder screening criterion existed beside the first (doublet frequency) | A worked report prints both and the value for an off-set pair | Read | **GATHERED** | DF-120: plain English ≈3% doublets; "between 6 and 8 percent … signifies depth"; 2.5% for a pair offset by one |
+| 2286 / 13 | A single guess was confirmed not by a score but by *containment* in a known key set | A worked report states the test and its failure | Read | **GATHERED** | I-175: derived pin sequels must be "sections of these sequels"; otherwise "the table is wrong and the supposed word is not there" |
+| 2286 / 14 | A proposed word is also checked against already-placed neighbours in the key square | A worked report gives an example where the neighbourhood rejects a plausible word | Read | **GATHERED** | I-191: "COOБЩИТЕ" not "ПОДОШИТЕ", because the neighbours begin with the other letter |
+| 2286 / 15 | Repetition is enough to rebuild a key table only within one fixed setting; the work is an iterative loop (partial key → more repeats → more key) | A solver describes the loop in that form | Read | **GATHERED** | I-191: "when these had been only partially recovered one could find further repeats and word structure"; "clearing away the poly-equivalence" |
+| 2286 / 16 | On a continuous-key (progressive) cipher, linkage exists only through exact copies made by procedure, and one dropped symbol destroys the alignment | A solver states the practice rule | Read | **GATHERED** | I-169: "broken when messages are received on the same key"; "any omission of cipher text … can mean loss of the key"; work only on "perfectly received" messages |
+| 2286 / 17 | Even a genuine repeat drifts: relayed retransmissions differ in punctuation and restarts | A worked case says so | Read | **GATHERED** | I-153: "basically the same but almost certainly with several alterations in punctuation, different mistakes and restarts" |
+| 2286 / 18 | A fixed opening at the head is manufactured by enciphering the preamble with the body; its check then sits outside the cipher | A worked case states both halves | Read | **GATHERED** | I-30: "preambles … always enciphered which resulted in stereotyped and known beginnings"; the constant letter "sent in clear and repeated three times" |
+| 2286 / 19 | A pair can pass every screening criterion and still be unworkable; a break-in can be "an accident" | A worked failure prints the numbers and the outcome | Read | **GATHERED** | DF-120: 51,000 on 170 letters, all criteria favourable, two break-ins, "a whole day dragging … without any success" until a proper name |
+| 2286 / 20 | A target aware of the method abolishes the levers (no fixed opening, no nulls, mid-sentence starts, numbers as doubled letters) | A contemporary report lists the countermeasures | Read | **GATHERED** | DF-120 §D |
+| 2286 / 21 | The repeat screen can find nothing on a real pool, and a captured table can do its work instead | Two independent cases | Read | **GATHERED** | I-100: "very few repeats" on ~400 messages, then a captured table; I-102: British met "without any success at all" for the whole war |
+
+
 
 | 2286 / 6 | Row length is a security parameter: rows long enough for statistical matching are split in half to defeat it | A service's own security study states the experiment and the adopted split | Read (records only) | **GATHERED**, not tested | SRH-366: 30-letter generatrices matchable; 15-letter halves "no longer as successful" (Friedman, 1 Oct 1937); Friedman memo: 25-letter lines "extremely difficult", 30 easier |
 | 2286 / 7 | When indicators are disguised, stereotyped traffic yields candidate overlaps at offsets fixed by the line length, checked by a second plaintext property | A worked case names the offset rule and the check | Read | **GATHERED** | Vol. 5: overlap "some multiple of five apart"; "validity tested by the use of known high frequency differences"; relative indicator table from 0000 |
@@ -49,6 +73,9 @@ already holds is not an idea):
 2. *"Matching offsets should be closed under composition, because the derived quantity is a schedule."*
    F2240-10 already holds the composition algebra for the bijections, and 2255 exhausted the chaining
    question.
+3. *"Where two copies of one text are offset, the alignment is restored by deleting one symbol at the
+   divergence"* (the third sitting's offset rule). The record already holds windows of differing lengths
+   and the 246-pair alignment after relabelling, so the prediction is implied by accepted facts.
 
 ## Not an idea, recorded for the reviewer
 
@@ -56,5 +83,7 @@ The material supplies four **rules for judging a reading**, which the standing r
 table but which a later step may want: (a) two independent statistics must peak at one offset; (b) the
 offset relation recovered from one pair must predict a third window; (c) a candidate must beat a bank of
 per-position distributions, not just its partner; (d) a conjunction of relations must hold across the span;
-(e) a proposed grouping must reproduce when split (the continuation's addition).
+(e) a proposed grouping must reproduce when split (the continuation's addition); (f) a candidate pair must
+pass the calibrated depth criterion with its boundary and its stated uncertainty band (the third sitting's
+addition).
 Each is written up with its cost in `notes/gather/GATHER_2286.md` Stage 6 and none was run.
