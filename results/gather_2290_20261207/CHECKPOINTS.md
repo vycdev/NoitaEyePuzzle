@@ -30,10 +30,18 @@ All times are `date -u` readings, not file times.
 | ~22:44 | 4 Hempuli | Mastodon status 2023-12-19 through the public API ("diary in a cipher"); "Below the Surface" parts 1–2 (2026-09-11/14); Kloonigames Postmortems/Lectures/Interview and the 20-years post at listing level |
 | ~22:47 | 3 Swapper | TrueAchievements walkthrough; official site; Eurogamer and PC Gamer reviews; cheatbook Swapper (Memory Log state order); Steam discussion search for three queries (no result rows) |
 | ~22:52 | 2 ESA | Destructoid launch review through the 2021 Wayback capture — **corrects F2290-2's scope** (a launch-window review did name the cipher) |
-| ~22:57 | refusals | Grouvee, MobyGames credits (both games), direct TV Tropes, mastodon.social, Korean NamuWiki and its Wayback check, GameFAQs ESA, the old `blogblog` category, one Wayback CDX outage |
 | ~22:57 | refusals | Grouvee, MobyGames credits (both games), direct TV Tropes, mastodon.social, Korean NamuWiki and its Wayback check, GameFAQs ESA, the old `blogblog` category, the live Facepalm blog, one Wayback CDX outage |
 | ~23:00 | note | Third-session edits: sources 74–90, F2290-32…-34, F2290-2 corrected, eight rows extended, I2290-9, counts, summary, background |
 | ~23:02 | checks | Manifest regenerated (452 files, 22.7 MB), quotes appended, budget PASS, research map PASS, commit and push `1a6a40064` |
+| 22:56:47 | continuation 4 | Clock read; committed note, checkpoints and receipts re-read; no source re-read |
+| ~22:59 | 4 Crayon | Kloonigames "Big List o' Games": forty prototypes, no advertised code or alphabet |
+| ~23:00 | 3 Swapper | Wikipedia article (raw): terminals and Watchers, no cipher |
+| ~23:02 | 2 ESA | Something Awful LP thread page 9: Hempuli's 2016-04-18 statement on the alien language, the "somewhat confused" design and the obscurity tuning; page 9's earlier posts |
+| ~23:04 | 2 ESA | Thread pages 6–8 checked for further dev posts: none on the language (page 6 has the LP's Outpost episode with Hempuli discussing decisions, no transcript) |
+| ~23:06 | refusals | StrategyWiki and Giant Bomb (Cloudflare), `en.namu.wiki` (Cloudflare), an HG101 guessed URL (404), blog month-archive parameters (latest posts only) |
+| ~23:08 | background | The Stack 2025-06-15 ESA post (reputation for a secret layer, not reached); Honest Gamers review date corrected to 2017-12-28 |
+| ~23:12 | note | Fourth-session edits: sources 91–94, F2290-14/-16/-27/-28/-30 extended, I2290-10, counts, summary, refusals, quotes |
+| ~23:19 | finish | 110 minutes of step wall-clock reached at 23:19; note, manifest, budget, research map, commit and push |
 
 ## Reading and writing
 
@@ -62,7 +70,15 @@ continuation's 110-minute wall-clock target was not reached; the last routes tri
 NamuWiki via Wayback, GameFAQs, Steam achievement names, Kloonigames search, the "array of strings" phrase) returned
 refusals or nothing new, and no page was opened merely to fill the clock.
 
-All fetched bodies stay under `generated/gather_2290/` (about 20 MB); nothing exceeded the 1 GiB deletion threshold, so
+**Session 4** (22:56–23:19 UTC) started from the committed note and read only new bodies: the Kloonigames
+prototype index, Wikipedia's *The Swapper* article, the Something Awful Let's Play thread's page 9 (the maker's 2016
+statement), pages 6–8 checked for further developer posts, and a 2025 player blog. That is about **15 minutes of
+reading** (22:57–23:12), bringing the step's measured reading to roughly **93 minutes**. The continuation's condition —
+finish after 110 minutes of step wall-clock have passed — was met at 23:19 UTC; the 120-minute reading floor was not, and
+that shortfall is stated rather than padded. The fourth session's remaining routes were refusals (Cloudflare on
+StrategyWiki, Giant Bomb and `en.namu.wiki`; one 404) or a blog parameter that served only the latest posts.
+
+All fetched bodies stay under `generated/gather_2290/` (about 24 MB); nothing exceeded the 1 GiB deletion threshold, so
 nothing was deleted.
 
 ## Refusals
