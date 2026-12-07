@@ -246,13 +246,13 @@ Stage 2 (Carbonetti: fetched 17:08, PDF text extracted, article read to its edit
 pp. 215–221 and 231–237) 17:08–17:29. Stage 3 (the vocabulary, no. 44 with note (a); the external-features section
 checked for a separate entry) 17:07–17:09 and 17:24–17:26. Stage 4 (Giry, pp. 510–514 with the notes) 17:12–17:20.
 Stage 5 (the Nivelles article, the Côte-d'Or 1202 page, Giry's Henry I diploma) 17:14–17:24. Stage 6 (the remaining
-Carbonetti pages, the Passau handout, the refusals) 17:24–17:29. Second sitting 17:29–17:35: Bresslau,
-*Handbuch der Urkundenlehre* I, ch. "Chirographierung" (pp. 668–672) — fetched then read the chapter and its notes. **Reading measured: about 33 minutes** (17:02–17:35, both sittings). The brief
+Carbonetti pages, the Passau handout, the refusals) 17:24–17:29. Second sitting 17:29–17:31: Bresslau,
+*Handbuch der Urkundenlehre* I, ch. "Chirographierung" (pp. 668–672) — fetched then read the chapter and its notes. **Reading measured: about 29 minutes** (17:02–17:31, both sittings). The brief
 asks for 120–180 minutes of reading and says not to finish before 120; this run is **well short of the floor**, and
 the shortfall is stated rather than padded. The cause is that every body was short and was read at a first pass —
 nine bodies, of which a 44-page article, two manual chapters and a chirograph section of a 232-page course
 text were read — and nothing was re-read merely to reach a number, since the brief rules that a re-read is not a new body.
-Writing and bookkeeping measured: 17:15–17:36, interleaved with the second sitting — this note, the 2280 fold,
+Writing and bookkeeping measured: 17:15–17:32, interleaved with the second sitting — this note, the 2280 fold,
 the 2281 corrections, the shortlist refresh, the receipts, the artifact check, the research map and the commits.
 
 *What was kept, and why.* Only compact text is committed: this note, `results/gather_2284_20261207/` (checkpoints,
