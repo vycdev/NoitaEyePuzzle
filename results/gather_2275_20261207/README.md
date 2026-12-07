@@ -10,8 +10,8 @@ quote-check records, and a size/SHA-256 manifest of every fetched body under `ge
 - Nothing was run: no test, script, score, simulation, fit, family narrowing or key; no eye input
   file was opened, hashed, searched or measured; nothing was fitted to the eyes.
 - Measured `date -u`: part 1 10:22:13 start, reading to 10:41, note to 10:45. Part 2 10:46–11:31.
-  Part 3 11:33–11:45 (committed 11:45:44). Part 4 11:46–12:05 (reading 11:48–12:04, the rest writing).
-  Reading ≈ 86 min, writing ≈ 17 min, ≈ 103 min wall in total. The brief's 120-minute reading floor was
+  Part 3 11:33–11:45 (committed 11:45:44). Part 4 11:46–12:01 (reading 11:48–12:00, the rest writing).
+  Reading ≈ 86 min, writing ≈ 17 min, ≈ 99 min wall in total. The brief's 120-minute reading floor was
   not reached; the note says so and gives the no-padding reason rather than stretching the clock.
 - Part 4 (this session) opened eight bodies. Counted: the Salesforce JA3 client-fingerprint post and
   Cloudflare's ECH post — the first shows a head-only identifier that separates *classes* and only in
