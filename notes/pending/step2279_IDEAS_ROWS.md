@@ -28,7 +28,7 @@ measured literature shows the recoverable order changes threefold with the edito
 segmentation (Aland 11, Huck-Greeven 5, Orchard 18 disagreements between Matthew and Mark).
 
 Final counts for the step: **12 bodies (S2279-1..12), 34 information items (F2279-1..34), 8 ideas
-(I2279-1..8), none tested**. Three sessions: 14:00:19 UTC start; second about 15:26; third 15:42:33–15:56.
+(I2279-1..8), none tested**. Three sessions: 14:00:19 UTC start; second about 15:26; third 15:42:33–15:52.
 About **80 minutes of reading** in total, so the 120-minute floor was still not met (recorded, not padded).
 A preceding session's "15:55" close is corrected in the note's Stage 5c, which carries this session's body.
 

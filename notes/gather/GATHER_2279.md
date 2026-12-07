@@ -5,7 +5,7 @@ were interleaved. The first session read for about **60 minutes** by the clock, 
 on fetching, metadata and refusals and about **40 minutes** drafting, correcting, writing receipts and
 committing (the commit is timestamped **15:41:24 UTC**). A second session (recorded in the note as starting
 `date -u` **15:26:41 UTC**) read one further body for about **15 minutes**; a third session began **15:42:33
-UTC**, read one more body for about **5 minutes** and closed the note at about **15:56 UTC**. Total source reading is
+UTC**, read one more body for about **5 minutes** and closed the note at **15:52 UTC**. Total source reading is
 therefore about **80 minutes**; **the brief's 120-minute reading floor was still not met**, by about
 three quarters of an hour. That is recorded rather than padded: the cause is the interleaving (each body was
 fetched, read and written up in one pass, and the drafting sat inside the same clock window), not a shortage
@@ -613,7 +613,7 @@ A dated refusal: the Thomas–Gundry *Harmony of the Gospels* (NASB, 1979), arch
 `harmonyofgospels00thom`, is access-restricted (`access-restricted-item: true`; the text download redirects to
 login), so no page of it was read.
 
-**Checkpoint 15:56 UTC.**
+**Checkpoint 15:52 UTC.**
 
 ## Found, not read
 

@@ -77,7 +77,7 @@ Kept: this receipt. Deleted at close: `sb.txt` (0.88 MB, the archive.org text of
 `cr1.json`, `oa2.json`, `oa3.json`, `vecalign.html`, `arx.xml`, `ia.json` — all re-derivable from the log
 above. Nothing retained is needed by a later step; every claim carries its link and page.
 
-## Continuation 2 (2026-12-07, 15:42:33–15:56 UTC)
+## Continuation 2 (2026-12-07, 15:42:33–15:52 UTC)
 
 `date -u` at session start: **15:42:33**. Read one further body (S2279-12) for about **5 minutes** — its two
 prefaces, the section outline and § 15 with its facing page — and recorded one dated refusal. About **10
