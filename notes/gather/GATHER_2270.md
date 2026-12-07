@@ -594,9 +594,9 @@ main weakness: the split below is by what was actually happening, not by clean s
 | continuation reading | 09:14:30–09:31 | Howe–Windram review; Bamberg route found and Geissbühler read in full; Schöller review refused at Cloudflare |
 | continuation drafting | 09:31–09:37 | the new stage-3 block, five items, two ideas, the edits to answer and limits |
 | second interruption | 09:37–09:39:53 | session ended again; resumed with the note re-read |
-| third sitting | 09:39:53–09:50 | no new body available or reachable within the brief's 09:43 reading marker; the time went to closing checks (artifact budget, receipts, commit, push) |
+| third sitting | 09:39:53–09:45 | no new body available or reachable within the brief's 09:43 reading marker; the time went to closing checks (artifact budget, receipts, commit, push) |
 
-Split of the whole step (from the 07:53:57 start sample to the close-out sample; about 116 minutes
+Split of the whole step (from the 07:53:57 start sample to the close-out sample; about 110 minutes
 elapsed): **reading about 67 minutes** (the first sitting's 50 plus 17 on resumption: Geissbühler read
 in full, the Howe–Windram section read twice, metadata checked), fetching and refusals about 15,
 drafting and bookkeeping about 34. **The 120-minute reading floor was not met; the shortfall is about
