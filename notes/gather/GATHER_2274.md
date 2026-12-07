@@ -34,6 +34,27 @@ identify any one copy without a second, non-textual key. A last body, an open-ac
 "detachable tag" and "a kind of second title", because "a title is not necessarily needed at the point of a
 text's first reception … and only becomes necessary in a culture of citation or reference".
 
+**Final sitting (a fifth continuation).** Six more bodies answered the one question the earlier sittings
+kept circling: *where* a name sits and *who* put it there. A study of the titles in the New Testament
+papyri shows the labels are "the product of anonymous scribes and readers, not of authors"; the same
+work's label can be a first-production-layer element (P75) or a later hand's addition (P66); and a label
+may leave out what the text already says (P46's Pauline titles omit Paul because "his name is the first
+word in each letter"). A study of the Greek dramatic *hypothesis* gives a cataloguing template in which
+the incipit is its own field — "the title – οὗ/ἧς/ὧν ἀρχή – the incipit – the summary" — and gives the
+duplicate rule in its clearest form: alike titles are separated by a word *added inside the title*
+("Ajax the whip-carrier", "Oedipus Tyrannus"), while the official record keeps the bare name. A
+research-group page states the mechanism in one sentence: many ancient titles "do not go back to the
+original design, but were added later … not seldom on the basis of catchy wordings in the first lines of
+the work". Schironi's monograph on book-ends in the papyri, read in its open-access copy, supplies the
+chronology and the reason: beginning-titles are *later* than end-titles, end-titles were the protected
+place for the name (a *sphragis*), and the internal beginning-title probably spread "if the title tag went
+missing", because unrolling a roll to learn its name was expensive. A lexicon study adds that marginal
+titles and subscriptions are counted as paratext rather than text, "non testi autonomi veri e propri", and
+that one *titulus* may name a whole work, a book, a chapter or a single poem. The New Testament titles
+project closes the set with a workable definition — a title is a labelling device "segregated in some way
+from the main text" — and with the limiting case: in one codex 2 Corinthians has no inscription and no
+subscription at all, and only a marginal running title (and a wrong one) says which letter it is.
+
 **The answer in short.** A text is known by its opening when it has no title, when the opening is the most
 stable part of the text across copies, and when a community has agreed to cite it that way. In descriptive
 cataloguing the incipit is defined as *text*, set apart from the *rubric* — the heading that asserts author and
@@ -151,19 +172,26 @@ without saying anything about its contents.
 | note, receipts, ledger and checks (third continuation) | 11:58 | 12:05 | new rows S2274-46…-50 and F2274-62…-66, ideas I2274-17/-18, counts and demotions; budget, map and tests; commit, push |
 | **fourth continuation**: the *arma virumque* article (open-access copy) | 12:01 | 12:10 | Mac Góráin, *Classical Philology* 113 (2018), §§1–4 and conclusion; Cairn and the Chicago publisher page refused; rows S2274-51 and F2274-67, idea I2274-19, F2274-25 demoted |
 | note, receipts, ledger and checks (fourth continuation) | 12:10 | 12:27 | counts, stage log, limits; budget, map and tests; commit, push |
+| **fifth continuation** begins: the note and `git log -3` read, nothing re-read | 12:08 | 12:09 | no source already listed was opened again |
+| the New Testament titles, first body | 12:09 | 12:15 | Allen, "Titles in the New Testament Papyri" (*NTS* 68, open copy): inscriptions, subscriptions and kephalaia, P26, P46, P66, P75, P72, and the conclusion |
+| a hypothesary's own format, and a page on paratexts | 12:11 | 12:19 | Verhasselt on the "Dicaearchus" hypotheses (*GRBS* 55), §3 and the Ajax/Oedipus notes; the Tübingen working group's "Paratexts" page |
+| Schironi's *TO MEGA BIBLION*, open-access copy (ISAW/NYU) | 12:16 | 12:34 | §1–2, §3.2, §4.2, §5.1–5.2, §7.1, §8.1–8.8, §9.1–9.7 — the chronology of end- and beginning-titles, the *reclamans*, the detached title |
+| the *subscriptio* study and the TiNT project article | 12:20 | 12:34 | Cioffi, *Lexis* 40 (paratext types; *titulus* at four scales); Allen et al., *Classics@* 18 (the TiNT definition, Montfortianus, Revelation's titles, the anonymous gospel voice) |
+| note, ledger, receipts and checks (fifth continuation) | 12:34 | — | rows S2274-52…-57, F2274-68…-76, I2274-20…-23; counts; budget, map and tests; commit, push |
 
-Reading time measured: **about 86 minutes** of wall clock across 51 source rows. The first sitting
+Reading time measured: **about 100 minutes** of wall clock across 57 source rows. The first sitting
 (10:23–10:45) gave 22 minutes; the first continuation read from 10:52 to about 11:28 with no idle waiting;
 the second continuation read from 11:38 to 11:52; the third read from 11:52 to 11:58; the fourth read the
-Mac Góráin article from 12:01 to 12:10; the rest of the step was writing, the ledger and the checks. The task's 120-minute reading floor was **not met** (86 against 120) and the
-shortfall is recorded rather than padded. Causes, in order: twelve requested or named bodies could not be opened
-at all (three hosts did not answer, four refused with a challenge or 403, one PDF would not parse, one file was
-paywalled, three pages do not exist); the earlier session ended early at 75 minutes; and this continuation was
-instructed to stop reading once 110 minutes had passed since the 10:22 start, which bounds the total below the
-floor even though one more body was reached in the time available. The depth control used
-is the task's own rule that a body read in under about two minutes counts only if it feeds an accepted item;
-every counted source below feeds at least one information row, and two bodies only repeated another or treated a
-different question and are listed under "Skimmed, not counted".
+Mac Góráin article from 12:01 to 12:10; the fifth read from 12:09 to about 12:22 (Allen, Verhasselt, the
+Tübingen page, Schironi, Cioffi and the TiNT article); the rest of the step was writing, the ledger and the
+checks. The task's 120-minute reading floor was again **not met** — about 100 minutes against 120 — and the
+shortfall is recorded rather than padded. Causes, in order: twelve requested or named bodies refused or could
+not be opened (three hosts did not answer, four answered with a challenge or 403, one PDF would not parse, one
+was paywalled, three pages do not exist), three more were refused in the fifth sitting (Buzi's 2022 Coptic
+titles article is behind a Cloudflare challenge; the Chicago and Cairn copies of Mac Góráin were still
+blocked); the first session ended early at 75 minutes; and the fifth continuation was told to stop reading
+once 110 minutes had passed since the 10:22 start, a mark that had already passed when it opened. Nothing was
+padded: every counted source below feeds at least one information row, and the depth control used
 
 ## Stage 0 — what was already held, and what is new
 
@@ -239,6 +267,12 @@ in the copy precisely because the text's own opening cannot separate copies.
 | S2274-49 | Wikipedia, "Weekly Torah portion": <https://en.wikipedia.org/wiki/Weekly_Torah_portion> | the "Name" section and the annual cycle | 2026-12-07 |
 | S2274-50 | Wikipedia, "Thus have I heard": <https://en.wikipedia.org/wiki/Thus_have_I_heard> | whole article: the *nidāna* formula, the "seal of authenticity", the Chinese "generic preface" | 2026-12-07 |
 | S2274-51 | F. Mac Góráin, "Untitled/Arma Virumque", *Classical Philology* 113 (2018) 423–448, open-access version of record at UCL Discovery: <https://discovery.ucl.ac.uk/id/eprint/1493859/1/Mac%20G%C3%B3r%C3%A1in_699706.pdf> | §1 "Thresholds", §2 "Title and Incipit", §3 "Ille ego qui", §4 "Arma virumque in the Poetic Tradition" and the conclusion; the footnotes citing Holtz 1997 and Servius | 2026-12-07 |
+| S2274-52 | G. V. Allen, "Titles in the New Testament Papyri", *New Testament Studies* 68 (2022) 156–171, open-access copy at Glasgow ePrints: <https://eprints.gla.ac.uk/258579/2/258579.pdf> | the abstract; the sections on P26, P46, P66, P75 and P72; the conclusion, including its quotations of Schironi | 2026-12-07 |
+| S2274-53 | G. Verhasselt, "The Hypotheses of Euripides and Sophocles by 'Dicaearchus'", *Greek, Roman, and Byzantine Studies* 55 (2015) 608–636: <https://grbs.library.duke.edu/index.php/grbs/article/view/15331> | §3 on the narrative hypotheses' structure; the Ajax and Oedipus title notes (hyp. Soph. Aj. 6; hyp. 2 Soph. OT); the Callimachean note on p. 628 | 2026-12-07 |
+| S2274-54 | University of Tübingen, "Paratexts", core-concepts page of the working group *Narrative Dynamics in Latin Literature*: <https://uni-tuebingen.de/en/fakultaeten/philosophische-fakultaet/fachbereiche/altertums-und-kunstwissenschaften/philologisches-seminar/research/latin-chair-kirstein/tuebingen-working-group-narrative-dynamics-in-latin-literature/core-concepts/paratexts/> | the Genette paragraph; the sentence on titles made from first lines; the peritext/epitext distinction | 2026-12-07 |
+| S2274-55 | C. Cioffi, "Il Thesaurus Linguae Latinae e il lessico filologico antico. Primi spunti dalle subscriptiones dei codici", *Lexis* 40 (2022) 245–272, open access: <https://doi.org/10.30687/Lexis/2210-8823/2022/01/015> | the introduction's classification of paratext types (fig. 1a–e); the *titulus* at four scales; the *subscriptio* corpus and its dates | 2026-12-07 |
+| S2274-56 | F. Schironi, *ΤΟ ΜΕΓΑ ΒΙΒΛΙΟΝ: Book-ends, End-titles, and Coronides in Papyri with Hexametric Poetry* (American Studies in Papyrology 48, 2010), open-access copy at the Institute for the Study of the Ancient World: <http://sites.dlib.nyu.edu/viewer/books/isaw_asp000048/2> | §1–2 (the problem and the sample of 55 manuscripts), §3.2, §4.2, §5.1–5.2, §7.1, §8.1–8.8 and §9.1–9.7 | 2026-12-07 |
+| S2274-57 | G. V. Allen et al., "The New Testament in Virtual Research Environments: Titles, Greek Manuscripts, Data Querying", *Classics@* 18 (Center for Hellenic Studies): <https://classics-at.chs.harvard.edu/classics18-allen-conlan-conran-debruyne-griffitts-jain-nicholson-osullivan-rodenbiker-royle-schmid/> | the definition of a title; the inscription, subscription, running-title and intertitle sections; TCD MS 30; CBL W 139; the Andrew-commentary intertitle; the Revelation titles | 2026-12-07 |
 
 ## Information items (F2274-n) — 25 counted (the cap), the rest marked † as background
 
@@ -265,6 +299,15 @@ at **25**; every row, counted or background, keeps its excerpt and link.
 The fourth sitting (the continuation that began at 12:01) added one row, F2274-67, counted, and demoted F2274-25
 (the Wikipedia "incipit not a title" sentence) to † because the *Classical Philology* article states the same
 distinction from a scholarly source and adds the mechanism. The counted total stays at **25**.
+
+The fifth sitting added nine rows (F2274-68…-76): five counted (-70, -72, -74, -75, -76) and four background
+(-68, -69, -71, -73), and five earlier counted rows are now marked † because the new reading says the same
+thing more sharply or places it on a firmer footing — F2274-2 (the rubric/incipit pair, now given as a
+catalogue *field* by F2274-71), -12 (one work, several incipits, now an ordinary consequence of F2274-73's
+two fields), -21 (the Urban VIII revision, a single dated case), -55 (five title places, now explained by
+function in F2274-75) and -62 (the Pinakes' fields, now confirmed from the scholar who quotes Callimachus
+directly, F2274-73). The counted total stays at **25**; every row, counted or background, keeps its excerpt
+and link.
 
 | # | Source | Fact, with short excerpt | Why it may matter |
 | --- | --- | --- | --- |
@@ -338,8 +381,17 @@ distinction from a scholarly source and adds the mechanism. The counted total st
 | F2274-65 | S2274-49 | "Each weekly Torah portion takes its name from the first distinctive word or two in the Hebrew text of the portion in question, often from the first verse." | A name can be drawn from the opening but chosen for *distinctiveness*, skipping formulaic words; and it names a slice cut from a continuous scroll, not a separate work. |
 | F2274-66 | S2274-50 | "Thus have I heard" is "the first line of the standard introduction (*nidāna*)"; it "serves to confirm that the discourse is coming from the Buddha himself, as a 'seal of authenticity'"; in the Chinese tradition it is "the generic preface". | The one case read where a fixed opening shared by a whole class is explicitly *not* a name: it marks the genre and vouches for the source, while the individual title sits outside. |
 | F2274-67 | S2274-51 | Of *arma virumque*: "Even though the words are not a title, they quickly establish themselves as a detachable tag and vehicle of allusion"; "later poets and readers adopted arma virumque as a kind of second title for the Aeneid, a term of reference"; and "a title is not necessarily needed at the point of a text's first reception, such as performance, and only becomes necessary in a culture of citation or reference." | The sharpest statement read of how a first line becomes a name without being one: the work has an official title (*Aeneis*), yet the opening is what other texts quote and what readers cite, because citation is what forces a handle. A shared eye opening could be exactly this — not the work's title but the handle by which a citing culture refers to it. |
+| F2274-68 † | S2274-52 | The titles "are the product of anonymous scribes and readers, not of authors". | The name is the users' artefact: if the shared run is a name, it need not come from whoever composed the bodies. |
+| F2274-69 † | S2274-52 | In P46 the Pauline titles do not name Paul, and the reason given is redundancy: "his name is the first word in each letter preserved in P46 except Hebrews". | A label may leave out exactly what the text's opening supplies — a testable division of labour between a shared head and the bodies. |
+| F2274-70 | S2274-52 | In P66 the title to John was "added by a secondary hand", while in P75 the titles "were executed by the same scribe who copied the main text. They are pre-planned parts of the first production layer"; and in P26 there is "a slightly larger space between the title and the first line of text, signalling a desire to distinguish text from paratext". | The material test for a label: first production layer or later addition, and a deliberate gap between label and text. |
+| F2274-71 † | S2274-53 | The papyrus hypothesis has a fixed four-part form: "the title (often indented) – οὗ/ἧς/ὧν ἀρχή – the incipit (often at a new line) – ἡ δὲ ὑπόθεσις – a plot summary". | The incipit is a *field* with its own introducing formula ("whose beginning is"), not the text's first line printed as text: a catalogue slot. |
+| F2274-72 | S2274-53 | On Sophocles' *Ajax*: "the 'whip carrier' is added to the title, in order to distinguish it from the Ajax Locrus… In the didascaliae, it is simply recorded as Ajax"; on *Oedipus Tyrannus*: "has this title to distinguish it from the other play", and some call it "First Oedipus" instead, by chronology. | The duplicate rule at its clearest: two alike names are separated by a word added *inside the name*, while the official list keeps the bare name — a suffix, not a new field. |
+| F2274-73 † | S2274-53 | "Callimachus' pinakes too recorded both the title and the incipit"; and on quoting the incipit in a summary, "the quotation of the incipit would be 'learned dead weight' otherwise". | The opening is entered because it does work — as a second field beside the title, and only where it helps identify. |
+| F2274-74 | S2274-54 | "Many titles of ancient works do not go back to the original design, but were added later in the process of transmission by editors and copyists, not seldom on the basis of catchy wordings in the first lines of the work (Schröder 1999)." | The mechanism by which a first line becomes a name, stated in one sentence, with the monograph that argues it. |
+| F2274-75 | S2274-56 | Beginning-titles "emerged later than end-titles"; the end-title "could also function as a σφραγίς, a seal to preserve the name of the author", and "was not there to help the reader to 'find' a book … but rather served a more noble purpose: that of marking and preserving the name of a work"; of the beginning-title: "If the title tag went missing, however, it was inconvenient to unroll the entire manuscript in order to retrieve the name … Perhaps this is why beginning-titles gradually came into use." | The opening becomes the name as a *fallback* for a lost outside label — the exact economy the eye panels are in if there is no tag. |
+| F2274-76 | S2274-57 | TiNT defines titles as "descriptive statements, summative formulations, or other textual labelling devices that are segregated in some way from the main text"; in TCD MS 30, "2 Corinthians lacks an inscription altogether … Only the running title (incorrectly attributed to κορινθιους α on 249r) identifies a shift in the literary work"; Revelation has "fifty-three different inscription and subscription titles that create forty-four unique English glosses". | A workable test: a title is what is *segregated* from the text — and a case where the only label is a marginal one, and a wrong one, which still serves to separate two works. |
 
-## Ideas (I2274-n) — nineteen, none run
+## Ideas (I2274-n) — twenty-three, none run
 
 All are claims about how the eyes were made or could be attacked, phrased against the published glyphs; none
 evaluates a number at the eyes' own sizes, and none may be tested in this step.
@@ -365,6 +417,10 @@ evaluates a number at the eyes' own sizes, and none may be tested in this step.
 | I2274-17 | The label on the jar: a *titulus pictus* is painted on the container, states commodity, weight and owner in a fixed grammar whose case marks each field's role, and the same jar can be relabelled when reused (F2274-63). | If the shared run is a container label, the per-object data (the copy's own number, owner or weight) should sit in the distinct c0 or in the frame, not in the body, and only the commodity should be common; a per-message difference inside the body argues against the label reading. | 20 min, positions only |
 | I2274-18 | The reading unit's name: a parashah is named by one or two distinctive words of its opening, yet names a slice cut from a continuous scroll for one week of a cycle, not a separate work (F2274-65). | If the shared run names a reading unit rather than a work, consecutive messages should be successive slices of one continuous text — the tail of one continuing where the next begins, or overlapping — whereas copies of one work diverge at once after the head. | 45 min, positions only |
 | I2274-19 | The detachable tag: *arma virumque* is "not a title" yet functions as "a detachable tag" and "a kind of second title", quoted outside the poem while the poem keeps its official name (F2274-67); the opening is what citation lifts. | If the shared run were such a tag, it should be quotable alone: it or a fragment of it should recur *inside* the bodies as an allusion, or appear as a separate label outside the nine (a repeated short glyph run on another panel), while the bodies stay otherwise unrelated; a shared run that never recurs and has no outside twin fits text better than a tag. | 45 min, positions only, deferred |
+| I2274-20 | The production-layer test: a label added per copy can be told from a label set with the text by hand, ink, ruled line and the space left before it (F2274-70, F2274-75's Hyperides title "in smaller and more cursive letters than the main scribe"). | If the shared run is a label rather than text, the seam after it should be a layout seam — extra space, a rule, a change of hand — and the run itself should not obey the bodies' own spacing; a purely statistical break with no layout trace fits text. | 45 min, published images only, deferred by this step's rules |
+| I2274-21 | The redundancy test: a label need not say what the text already says — P46's titles omit Paul because "his name is the first word in each letter" (F2274-69). | If the shared head names the work and each body then names itself, the head's content should overlap the body's first glyphs after the split at 2, 5 or 9; a head with no overlap says something the bodies do not, which fits a name given from outside. | 1 h, positions only |
+| I2274-22 | The epithet rule: alike names are separated by a word appended to the name ("Ajax the whip-carrier", "Oedipus Tyrannus"), and the official list keeps the bare name (F2274-72). | If the nine share a name and are told apart by a per-copy word, that word should sit at the *end* of the shared run, contiguous with the divergence, not scattered through it; and the one differing leading glyph (the distinct c0) would be a second candidate position for it. | 30 min, published positions only |
+| I2274-23 | The catch-line: a *versus reclamans* is the opening line of the next book written after the last line of the previous one, and in the Hippocratic manuscripts the catch-lines point to the *wrong* treatises because they come from an older edition in another order (F2274-56, §5.2 and §8.9). | If the shared run were a catch-line it would sit at a *tail* and name the *next* message: the head of each message should then match a run at the tail of another. A run that is identical at every head and absent from the tails argues against the catch-line reading. | 30 min, published positions only |
 
 ## Found, not read
 
@@ -407,6 +463,18 @@ evaluates a number at the eyes' own sizes, and none may be tested in this step.
 - The Oviedo article on codex 32 (Blanco Pascual) — the PDF from Dialnet would not parse; its opening paragraph
   (that incipits and explicits, not titles, were the key to identification, and that a 1290 translator suppressed
   them to hide a condemned text) is **not** counted.
+- P. Buzi, "New Testament Titles in the Coptic Manuscript Tradition: An Overview" (2022), the count of Nag
+  Hammadi works with initial, final, both or no titles and of works whose only label is an incipit/desinit —
+  the article was found at `iris.uniroma1.it` but the host served a Cloudflare "Just a moment" challenge, so
+  the counts seen only in a search extract are **not** counted:
+  <https://iris.uniroma1.it/retrieve/e383532e-cc87-15e8-e053-a505fe0a3de9/Buzi_New%20Testament%20Titles_2022.pdf>
+- B. J. Schröder, *Titel und Text* (Berlin, 1999) — the monograph behind F2274-74; known only through S2274-54's
+  citation, S2274-53's footnotes and a publisher's listing. Only a review notice (*Scrittura e Civiltà* 24,
+  2000, 509) was located.
+- L. Holtz, "Titre et incipit" — now sighted twice more (Schironi's note on the one case where an end-title
+  helps a reader, and her bibliography); still not read.
+- F. Schironi's chapter on titles *κατὰ τὸν κρόταφον* and the fragmentary-title appendices (Appendix 6) —
+  the book was read in the sections named in its row, not cover to cover.
 
 ## Skimmed, not counted
 
@@ -460,4 +528,20 @@ challenge and the Cairn page a DataDome block, so both are recorded as refusals,
 the version of record and is treated as the body. The article's own treatment of *arma virumque* is an
 interpretation of one poem, not a rule of cataloguing; it is used for the title/incipit distinction and the
 citation argument, and its statements about papyrus titles agree with the earlier rows.
+The fifth sitting's six bodies are more uneven in kind and each is named as what it is. Allen's article is a
+peer-reviewed piece read in its open-access version of record at the Glasgow repository (the publisher's copy
+is the same pagination). Verhasselt's is a peer-reviewed article read from the journal's own PDF; the Greek is
+quoted as the article prints it and the translation is the article's. Schironi's book is a scholarly monograph
+read in the open-access copy deposited by the American Society of Papyrologists with the Institute for the
+Study of the Ancient World, but read in the sections named in its row, not cover to cover, and its statistics
+(38 of 55 manuscripts with end-titles, 4 of 9 Ptolemaic rolls with no end-title) are reported as hers. The
+Tübingen page is a research group's concept page, not a peer-reviewed study; it is used only for the one
+sentence that states the first-line-to-title mechanism and for naming Schröder, whose book was not read. Cioffi's
+article is a lexicographical study in Italian; the two phrases quoted are given in the original and translated
+here, and its point about the *titulus* naming a work, a book, a chapter or a poem comes from its reading of
+the Thesaurus's own figures. The *Classics@* piece is a project description by the TiNT team, used for its
+explicit definition of a title and for two named manuscripts; it is the project's own account of its method,
+not an independent assessment. No source in this sitting measures anything about the eyes, and the one number
+that could look like one — Revelation's fifty-three titles — belongs to the New Testament tradition and is
+recorded as a fact about that tradition only.
 

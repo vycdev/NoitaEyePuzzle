@@ -22,7 +22,15 @@ cheap this step: the fixed-opening question now has a documentary test (heading 
 analogue (the copy's own second-folio opening) rather than only a genre analogy. The fourth sitting added
 **I2274-19** (the detachable-tag test: a phrase that is "not a title" can still be quoted alone as a second
 title, so a name-like shared run should recur inside the bodies or outside the nine), which stays below the
-twenty because it needs a 45-minute positional search and a declared reading order.
+twenty because it needs a 45-minute positional search and a declared reading order. This sitting also folded
+step 2273 (nine rows; I2273-10's title question is now carried here by I2274-1…-23, and I2273-15 bounds I2270-4
+with a one-sided ragged seam), and added **I2274-20** (the production-layer test: a label can be told from text
+by hand, rule and the space left before it), which enters the twenty at 18, displacing I2267-10 (single-variant
+leverage), and three rows that stay below it: **I2274-21** (redundancy: a label need not say what the text
+already says), **I2274-22** (the epithet rule: alike names are separated by a word appended to the name, so the
+per-copy word should sit at the end of the shared run) and **I2274-23** (the catch-line: a shared run at a tail
+naming the next message would fit a *reclamans*, and a run identical at every head and absent from the tails
+does not).
 
 1. **I2247-6** (unrun) — The binomial rung, all 1,600 maps of `x^n(x^{41}+a)` under one declared naming with the
    4/4 gate (1–2 h, own freeze). Still the cheapest untested *family*.
@@ -66,8 +74,11 @@ twenty because it needs a 45-minute positional search and a declared reading ord
     the panels are abjad-like; a full alphabet shows no such structure (2.5 h, declared facts only).
 17. **I2264-18** (unrun) — Allograph-tolerant matching: score candidate plaintexts under all legal spellings;
     fixed-spelling decoders should lose score on variable-spelling plants (3 h).
-18. **I2267-10** (unrun) — Single-variant leverage: one well-chosen variant place should separate the branches as
-    well as a dozen weak ones (30–45 min, positions only).
+18. **I2274-20** (unrun) — Production-layer test: a label added per copy differs from a label set with the text
+    in hand, ink, ruled line and the space left before it (P66's title is a secondary hand's; P75's are
+    "pre-planned parts of the first production layer"), so if the shared run is a label the seam after it should
+    be a layout seam and the run should not obey the bodies' spacing (45 min, published images only; deferred by
+    this step's rules). Displaces I2267-10, which sits below the twenty.
 19. **I2274-17** (unrun) — The label on the jar: a *titulus pictus* names commodity, weight and owner in a fixed
     grammar and the jar can be relabelled on reuse; if the shared run is that kind of label, the per-object data
     (the copy's own number or owner) should sit in c0 or the frame and only the commodity should be common
@@ -78,7 +89,8 @@ twenty because it needs a 45-minute positional search and a declared reading ord
 
 Below the twenty and still unrun: I2266-1, -2, -3, -4, -6, -7, -8, -9, -11, -12, -13, -15, -17, -19, -20, -23;
 I2267-1 to -9 and -11 to -14; I2269-1 to -5; I2270-3, -4, -5, -6, -8, -10; I2271-1, -2, -3, -5, -6, -8, -9, -10,
--12, -13; I2272-1 to -7 and -9 to -12; I2274-3, -4, -5, -6, -7, -8, -10, -11, -12, -13, -18; I2247-3; I2261-9; I2263-29; I2274-18; I2265-1,
+-12, -13; I2272-1 to -7 and -9 to -12; I2274-3, -4, -5, -6, -7, -8, -10, -11, -12, -13, -18, -21, -22, -23;
+I2247-3; I2261-9; I2263-29; I2267-10; I2274-18; I2265-1,
 -4, -5, -8; I2263-2, -3, -9, -10,
 -13, -15, -16, -18, -19, -20, -21, -22, -23, -24, -26, -27; I2264-1, -3, -5, -6, -7, -8, -10, -11, -12, -13, -14,
 -15, -16, -19, -20, -21, -22; I2262-1, -2, -4, -5, -9; I2260-1 to -14; I2259-1 to -4, -6, -8, -10, -11, -13,

@@ -1,31 +1,28 @@
 <!-- Step 2274 rows, lane 1, 2026-12-07. Reading only: no test, score, fit or measurement was run. -->
 
-**Daily summary, 2026-12-07 (step 2274, lane 1).** I read fifty-one public pages about how books,
-documents and chants come to be known by their opening words, and about the indexes that list texts
-that way, covering a manuscript-description standard, an incunabula glossary, an English verse index, the
-Latin incipit index, the chant databases and a hymn-revision project, the canon-law citation rule, the
-musical incipit code, the papal chancery and the register that files its letters, a medieval letter's
-outside address, the second-folio fingerprint, the Chinese anthology, the Greek and Roman bookroll, a
-Sumerian tablet of compositions cited by their first lines, the Roman comic title, the lyric poem's
-marginal title, an incipit list of canon-law works, the first library catalogue, the painted label on a
-Roman wine jar, the named weekly Torah portion and the Buddhist "thus have I heard". The sources disagree by design, because
-cataloguing standards call the opening the first words of the text itself and keep the heading separate,
-while the manuscript and early-print usage calls the opening formula a heading that carries title and
-author, and the classical roll had no title at all, being cited by its opening words while a papyrus tag
-on the outside carried the name. Every index I read uses the opening only as a way in and always adds
-something outside the text, a shelf number, an author, a number or a register folio, because an opening on
-its own stops telling two similar texts apart; the opening can equally be a label painted on the outside
-of a jar, a name for one week's reading cut from a continuous scroll, or a class formula that only vouches
-for the source and is not a name at all. The clearest case is the
-second-folio fingerprint, because two copies of one text begin with the same words and medieval librarians
-therefore recorded the opening words of the second leaf, which differ from copy to copy, so an opening can
-be a label wholly outside the message but a label shared by every copy cannot tell the copies apart.
-Nothing readable appeared and no eye file was opened; the reading leaves two expectations for later
-testing, first that if the shared run is a name then whatever separates the nine must sit outside it in a
-position, a panel order or a copy mark, and second that a label added per copy should vary somewhere among
-nine copies where this one does not. The last page read sharpened the first expectation: a first line can be
-"not a title" and still become "a kind of second title", because a title is only needed once a culture cites
-the text — so a shared opening can be a handle for the work without being its name or its message.
+**Daily summary, 2026-12-07 (step 2274, lane 1).** I read fifty-seven public pages about how books,
+documents and chants come to be known by their opening words, and about the indexes that list texts that
+way, from a manuscript-description standard and an incunabula glossary through an English verse index, the
+Latin incipit index and the chant databases, to a canon-law citation rule, a papal chancery and its
+registers, the Greek and Roman bookroll, a Sumerian tablet of compositions cited by their first lines, the
+first library catalogue, a painted Roman jar label, a named weekly Torah portion and the Buddhist "thus have
+I heard", ending with a study of book-ends in Greek papyri and a project that catalogues every title in the
+Greek New Testament manuscripts. The sources disagree by design, because cataloguing standards call the
+opening the first words of the text itself and keep the heading separate, while manuscript and early-print
+usage calls the opening formula a heading that carries title and author, and the oldest rolls carried no
+title at the front at all. The clearest findings are about place and hand rather than wording: the name
+stood first at the *end* of a roll, where it was protected, and a title at the front spread later, chiefly
+as a fallback for when the tag on the outside had been lost and nobody wanted to unroll the book to learn
+its name, while the labels in the papyri were written by scribes and readers rather than authors, sometimes
+added long after the text in another hand, and one New Testament codex has no opening or closing title at
+all, so that only a wrong marginal running title says which letter it is. Every index I read uses the
+opening as a way in and always adds something outside the text, a shelf number, an author, a number, a date
+or a register folio, and two alike names are told apart by a word added inside the name, as in "Ajax the
+whip-carrier", so a heading shared by all nine eye messages could name the work and still could not tell
+the nine copies apart. Nothing readable appeared and no eye file was opened; the reading leaves two
+expectations for later testing, first that if the shared run is a name then whatever separates the nine
+must sit outside it, and second that a label added after the text would leave a visible gap or a change of
+hand at the seam.
 
 <!-- Step 2271 rows, lane 1, 2026-12-07. Reading only: no test, score, fit or measurement was run. -->
 
@@ -88,12 +85,12 @@ keyed to producer or rank, never a sentence of the message.**
 # Step 2274 — texts known by their opening words: incipit, index, and the title that is not a message
 
 Reading only. Full note with links, quotations and read scope: [GATHER_2274](gather/GATHER_2274.md); receipts in
-`results/gather_2274_20261207/`. **51 source rows, 25 counted information items (of 67 numbered rows), 19 unrun
-ideas**; 19 idea rows and 18 question rows below. Measured wall-clock reading about 86 minutes over five sittings (10:23–10:45,
-10:52–11:28, 11:38–11:52, 11:52–11:58 and 12:01–12:10 UTC); twelve named bodies could not be fetched and are listed in the note with the
-reason (a saints'-lives incipit index whose host no longer resolves, and the register-versus-original study behind
-a Cloudflare challenge among them), so the brief's 120-minute reading floor was not met and that is recorded, not
-padded. Nothing was run and no eye input was opened, hashed, searched or measured.
+`results/gather_2274_20261207/`. **57 source rows, 25 counted information items (of 76 numbered rows), 23 unrun
+ideas**; 23 idea rows and 18 question rows below. Measured wall-clock reading about 100 minutes over six sittings (10:23–10:45,
+10:52–11:28, 11:38–11:52, 11:52–11:58, 12:01–12:10 and 12:09–12:22 UTC); fifteen named bodies could not be fetched and are listed in
+the note with the reason (a saints'-lives incipit index whose host no longer resolves, the register-versus-original
+study behind a Cloudflare challenge, and Buzi's 2022 Coptic-titles article behind another among them), so the
+brief's 120-minute reading floor was not met and that is recorded, not padded. Nothing was run and no eye input was opened, hashed, searched or measured.
 
 The answer in one line: **a text is known by its opening when it has no title, when the opening is the most stable
 part across copies, and when a community has agreed to cite it so — but every index read adds a second key outside
@@ -123,7 +120,7 @@ second folio), so a heading shared by all nine members can name the work and sti
 | T2274-17 | Does the earliest library catalogue key on the opening? | **NO**: the *Pinakes* sorted by genre and then "alphabetized by author", and held "the first line of the work" as one field of seven, beside biography, summary, origin and doubts | 1 catalogue, 7 fields |
 | T2274-18 | Can a shared opening be a seal rather than a name? | **YES**: "Thus have I heard" opens a whole class of Buddhist texts as a "seal of authenticity", called "the generic preface" in Chinese exegesis; the individual title sits outside it | 1 formula, 1 quotation |
 
-## Ideas (I2274-1…-18, all unrun)
+## Ideas (I2274-1…-23, all unrun)
 
 | ID | Hypothesis | Prediction about glyph 66, the splits or the aligned windows | Rough cost | Status |
 | --- | --- | --- | --- | --- |
@@ -146,6 +143,33 @@ second folio), so a heading shared by all nine members can name the work and sti
 | I2274-17 | The label on the jar: a *titulus pictus* is painted on the container, states commodity, weight and owner in a fixed grammar whose case marks each field's role, and the same jar can be relabelled on reuse. | If the shared run is a container label, the per-object data (the copy's own number, owner or weight) should sit in the distinct c0 or in the frame, not in the body, and only the commodity should be common; a per-message difference inside the body argues against the label reading. | 20 min, positions only | unrun |
 | I2274-18 | The reading unit's name: a parashah is named by one or two distinctive words of its opening, yet names a slice cut from a continuous scroll for one week of a cycle, not a separate work. | If the shared run names a reading unit rather than a work, consecutive messages should be successive slices of one continuous text — the tail of one continuing where the next begins, or overlapping — whereas copies of one work diverge at once after the head. | 45 min, positions only | unrun |
 | I2274-19 | The detachable tag: *arma virumque* is "not a title" yet works as "a detachable tag" and "a kind of second title", quoted outside the poem while the poem keeps its official name; the opening is what citation lifts. | If the shared run were such a tag, it or a fragment should recur inside the bodies as an allusion, or appear as a separate short label outside the nine, while the bodies stay otherwise unrelated; a run that never recurs and has no outside twin fits text better. | 45 min, positions only, deferred | unrun |
+| I2274-20 | Production-layer test: a label added per copy can be told from a label set with the text by hand, ink, ruled line and the space left before it (the P66 title added by a secondary hand against P75's pre-planned titles; the Hyperides beginning-title "in smaller and more cursive letters than the main scribe"). | If the shared run is a label rather than text, the seam after it should be a layout seam — extra space, a rule, a change of hand — and the run should not obey the bodies' own spacing; a purely statistical break with no layout trace fits text. | 45 min, published images only, deferred | unrun |
+| I2274-21 | Redundancy test: a label need not say what the text already says — P46's titles omit Paul because "his name is the first word in each letter". | If the shared head names the work and each body then names itself, the head's content should overlap the body's first glyphs after the split; a head with no overlap says something the bodies do not, which fits a name given from outside. | 1 h, positions only | unrun |
+| I2274-22 | Epithet rule: alike names are separated by a word appended to the name ("Ajax the whip-carrier", "Oedipus Tyrannus"), while the official record keeps the bare name. | If the nine share a name and are told apart by a per-copy word, that word should sit at the *end* of the shared run, contiguous with the divergence, not scattered through it; the distinct c0 is a second candidate position. | 30 min, published positions only | unrun |
+| I2274-23 | Catch-line: a *versus reclamans* is the opening line of the next book written after the last line of the previous one, and the Hippocratic catch-lines point to the *wrong* treatises because they come from an older edition in another order. | If the shared run were a catch-line it would sit at a *tail* and name the *next* message, so the head of each message should match a run in another message's tail; a run identical at every head and absent from the tails argues against it. | 30 min, published positions only | unrun |
+
+## Folded from step 2273 (lane 3) — nine accepted rows, none run
+
+Folded 2026-12-07 by lane 1 and the pending file deleted. **I2273-3, -6, -7, -8, -10 and -14** are struck: -3's
+"marks live outside the text" is already carried by I2272-1/-7 and I2270-1, -6 and -8 are method cautions rather
+than predictions, -7 is a provenance observation, -10 (a fixed opening can be a title) is the question step 2274
+was sent to read and is now carried as I2274-1…-23, and -14 (a length floor on any borrowed-material search) is
+carried by I2270-3/-4's measured scope. **I2273-15 bounds I2270-4**: a seam can be a *one-sided* raggedness — some
+members stop where others continue — so I2270-4's seam test must accept a ragged edge, not only a duplicated
+stretch, and must say which it means before it is run. Provenance: [GATHER_2273](gather/GATHER_2273.md). Nothing
+was run.
+
+| ID | Hypothesis | Prediction about the published glyphs | Rough cost | Status |
+| --- | --- | --- | --- | --- |
+| I2273-1 | **Two composition models put their joins in different places.** A cento's seam can only fall at a caesura; a chronicle's at a year; but Tatian "followed his sources for the main stages … allowing rearrangement only within the larger divisions", so a harmony's joins fall *inside* its fixed frame. The eyes' own frame is the head and the 18 windows. | Discriminating test: if the eyes are cento-like, repeated material should concentrate at window starts/stops; if harmony-like, repeats should sit inside windows while the window order stays fixed across messages. Either pattern, or neither, is informative. | 45 min, declared positions only | unrun |
+| I2273-2 | **The only trace of an unmarked join is an incongruity.** Hobson's forward reference (A 4:10 to 4:25) is the model: a joined passage can refer to something not yet said, or repeat something said elsewhere. | A window should contain a token run whose twin lies 1–3 windows away, in an order that a single narrative would not produce. | 1 h, positions only, no scoring | unrun |
+| I2273-4 | **Joins are sewn with filler, or betrayed by a retained opener.** The harmonist writes "And after that" where his source had a dated opening, and elsewhere keeps "The same day" where it no longer fits; the cento needs a metrically neutral neighbour. | A small set of labels should be over-represented exactly at window edges and rare inside windows, and at least one such label should sit where it does not agree with its neighbours — a "connective" profile plus one local mismatch. | 1 h, positions only | unrun |
+| I2273-5 | **A composition's grammar may be unrecoverable.** Ausonius' rule survives in a corrupt sentence and is breached in 0.5–2.3% of lines. | No single join-length rule will fit all 18 windows; any candidate rule should be contradicted by at least one window. | 30 min, positions only | unrun |
+| I2273-9 | **Inclusive composition repeats rather than chooses.** Hill: Tatian "did not attempt a choice between them, but inserted all that Jesus was reported to have said", producing "undue repetition, where a statement from one Gospel has been immediately followed by a nearly identical statement from another"; Hobson lists ten such repeats. If the eyes are an inclusive composite, near-duplicate material should appear *within* one message, not only across messages. | Within a single message, two stretches of 20+ glyphs should match after relabelling while having different neighbours, and the pair should sit in different halves of the message. | 1 h, positions only | unrun |
+| I2273-11 | **The frame may be a lookup key, not a mark.** In the Eusebian grid the running text carries nothing; two numbers in the margin resolve, through a table, to the parallel passages. If the eyes are built this way, the shared head is the key (a constant that says which table to use) and the windows are numbered slots whose boundaries follow a global index rather than local content. | Prediction: the head (glyphs 0–24) is identical in all nine messages while the same aligned offset is not a boundary marker inside the bodies; and window boundaries recur at the same aligned offsets across messages rather than drifting with content. | 45 min, declared positions only | unrun |
+| I2273-12 | **Edge marks are the first thing lost, so their absence proves nothing.** The canon numbers were painted in vermilion and vanish in palimpsests while the sections survive in ink; a compiler's attribution is corrected in a footnote, and a "Glossa" names nobody. | Prediction: no single label will be confined to window edges consistently across all nine messages; an edge-only label in one message should be interior in another. A consistent edge label would be the interesting exception, not the rule. | 1 h, positions only | unrun |
+| I2273-13 | **A named source does not fix the words.** Aquinas printed the sense and dropped the words ("sensum posui, verba dimisi") and by his editor's account sometimes missed the sense; the Vergilian cento instead keeps the line verbatim and rewrites only where the metre forces it. The two habits predict different match quality. | Prediction: the best source matches to eye windows will be sense-like or partial (shared label order, differing lengths) rather than exact re-encryptions; a candidate that matches one window exactly should fail at its neighbour. | 1 h, positions only | unrun |
+| I2273-15 | **A synopsis marks by raggedness, not by a token.** Merged, the same clauses are unmarked; tabled, every source is marked by the column it sits in, and a column runs ragged where its source lacks the clause (S2273-24, F2273-32). The eyes' eighteen aligned windows have the shape of such a grid. | Prediction: a seam should appear as an edge where *some* members stop and others continue — a ragged, one-sided boundary — while an edge where all nine stop together belongs to the frame (a division of use, cf. F2273-6). A boundary idiosyncratic to one message and located at that message's own repeat would count against a grid. | 45 min, declared positions only | unrun |
 
 ## Folded from step 2270 (lane 3) — seven accepted rows, one correction, none run
 
