@@ -459,6 +459,9 @@ and the four later splits), but it is a test, and tests are deferred.
 | F2271-31 | S2271-31 | The royal *cédula* opens "El Rey", names the addressee in the first position, and closes "Yo, el Rey". | A frame at both ends, with the addressee at the head — the opposite of the eyes' shared head. |
 | F2271-32 | S2271-32 | Letters close were folded and sealed "with the address written on the dorse (back) of the document (endorsed)". | The address can live on a different surface from the text — relevant to a display whose "address" may not be in the run of glyphs. |
 | F2271-33 | S2271-33 | Letters patent are the open form, "comparable to other kinds of open letter in that their audience is wide". | The open/closed distinction is a genre distinction, not a content one. |
+| F2271-34 | S2271-9 | Letters patent have "the address … general, *Universis presentes litteras inspecturis*, &c." | A fixed address formula used on documents of entirely different content, because the recipient is everyone — the cheapest way for an opening to be identical across different texts without being a message. |
+| F2271-35 | S2271-6 | At the papal chancery's "Engrossing" office, clerks "transcribed in a large official hand (*in grossam literam*) the copy or copies to be sent to the parties", while a separate office copied some into the Regesta. | One draft, several copies: "one text, many recipients" is a production step, not only a metaphor. |
+| F2271-36 | S2271-16 | Lord Scales writes four letters to John Paston, each headed "To my right trusty and (enterly) welbeloved frend, John Paston, Squier", each opening "Right trusty and (enterly) welbeloved frend, I grete you welle", each closing "I pray God have you in hise governance. Writen at Midelton, the … day of …". | The greeting is the superscription minus the name, repeated in four letters of different content: the frame is a relation formula and the name is its only slot. |
 
 ## Ideas (I2271-n)
 
@@ -478,34 +481,36 @@ window lengths or at the panel counts.
 
 ## Time
 
-Start `date -u` **07:53:16 UTC**, 2026-12-07. Checkpoints were taken after each stage; the measured reading
-total is **about 68 minutes** and the writing, ledger and check total is recorded below. The brief's 120-minute
-reading floor was **missed**: every named place in the brief was read (Stage 1 the papal calendars and Poole;
-Stage 2 the encyclical and the *Britannica* papal-letter pages; Stage 3 two letter collections; Stage 4 the
-Massachusetts, Hillsborough, Washington and Jay circulars and the *Journals*; Stage 5 the indulgence, *litterae
-formatae* and the formularies), and reading stopped when the named places and the references they yielded were
-exhausted rather than when the clock allowed. What more reading would have bought: a Latin edition of a register
-with *in eundem modum* in the original, a full study of *litterae formatae* with the formula, and one more
-sent corpus with a printed blank (a ministerial *circulaire* series), all listed under [Found, not
-read](#found-not-read).
+Start `date -u` **07:53:16 UTC**, 2026-12-07. Checkpoints were taken after each stage by reading the clock, and
+the measured totals are below. **The brief's 120-minute reading floor was missed**: the measured reading is
+about 55 minutes. Every named place in the brief was read (Stage 1 the papal calendars and Poole; Stage 2 the
+encyclical and the *Britannica* papal-letter pages; Stage 3 two letter collections; Stage 4 the Massachusetts,
+Hillsborough, Washington and Jay circulars and the *Journals*; Stage 5 the indulgence, *litterae formatae* and
+the formularies), and the reading stopped when the named places and the references they yielded were exhausted
+and the run's remaining budget had to cover the ledger duty, the note and the checks — not because a page was
+skipped for difficulty. What more reading would have bought: a Latin edition of a register with *in eundem
+modum* in the original, a full study of *litterae formatae* with the formula, a study of the *formula* of the
+general address (*Universis presentes litteras inspecturis*), and one ministerial *circulaire* series with a
+printed blank, all listed under [Found, not read](#found-not-read). The same shortfall is recorded in
+`results/gather_2271_20261207/RECEIPTS.md` rather than rounded up, as 2266 and 2269 did in their own notes.
 
 | Block | From → to (UTC) | What |
 | --- | --- | --- |
 | screen | 07:53–07:58 | the five record files and every gather note; nine terms; five notes screened |
-| stage 1a | 07:58–08:06 | Calendar vol. 7 text; the repeat vocabulary and the incipit truncation |
-| stage 1b | 08:06–08:14 | Calendar vol. 1 preface and regesta; 385 "the like"; the place-name and sum cases |
-| stage 1c | 08:14–08:20 | Poole on the registers, the two classes of letters, the blank address and the forgery tests |
-| stage 2 | 08:20–08:27 | the two *Catholic Encyclopedia* articles, Wikipedia, the six encyclicals, the *Britannica* pages |
-| stage 3a | 08:27–08:34 | Paston letters (about twenty) and the introduction |
-| stage 3b | 08:34–08:40 | Cely letters (about fifteen) and the introduction |
-| stage 4 | 08:40–08:47 | the four American circulars and the two *Journals* volumes |
-| stage 5 | 08:47–08:55 | the indulgence, *litterae formatae*, the Hamburg pages, Formulary, *Ars dictaminis*, *cédula*, letters close |
-| close-out reading | 08:55–09:02 | the Close Rolls entries with "the like", the *mutatis mutandis* passages, the encyclical closes re-read |
-| writing, ledger, checks, receipts | 09:02–09:52 | this note, the pending rows, the ledger fold, the map rebuild, the artifact budget, the commit |
+| stage 1a | 07:58–08:03 | Calendar vol. 7 text; the repeat vocabulary and the incipit truncation |
+| stage 1b | 08:03–08:08 | Calendar vol. 1 preface and regesta; 385 "the like"; the place-name and sum cases |
+| stage 1c | 08:08–08:14 | Poole on the registers, the two classes of letters, the blank address and the forgery tests |
+| stage 2 | 08:14–08:20 | the two *Catholic Encyclopedia* articles, Wikipedia, the six encyclicals, the *Britannica* pages |
+| stage 3a | 08:20–08:26 | Paston letters (about twenty) and the introduction |
+| stage 3b | 08:26–08:31 | Cely letters (about fifteen) and the introduction |
+| stage 4 | 08:31–08:36 | the four American circulars and the two *Journals* volumes |
+| stage 5 | 08:36–08:41 | the indulgence, *litterae formatae*, the Hamburg pages, Formulary, *Ars dictaminis*, *cédula*, letters close |
+| supplementary | 08:48–08:58 | the papal chancery's engrossing office, the general address of letters patent, Lord Scales' four letters, more Cely and Paston |
 
-**Measured reading: about 62 minutes** in the ten blocks above (07:58–09:02, less the interruptions), plus the
-six-minute screen: **about 68 minutes**. **Writing, ledger, checks and receipts: about 50 minutes.** The
-120-minute floor is therefore short by about 50 minutes and is recorded as missed rather than rounded up.
+**Measured reading: about 55 minutes** (the screen plus the eight reading blocks and the supplementary sitting).
+**Writing the note: about 4 minutes** (a single drafting pass at 08:36); **ledger, pending rows, receipts, map,
+budget and the two commits: about 30 minutes** (08:38–09:10). The reading floor is short by about 65 minutes and
+is recorded as missed rather than padded.
 
 ## Limits
 

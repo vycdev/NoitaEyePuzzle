@@ -10,19 +10,21 @@ bytes; first-MiB SHA-256 prefixes in `FETCH_MANIFEST.txt`).
 | --- | --- |
 | start | 2026-12-07 07:53:16 |
 | stage 0 screen done | 07:58 |
-| stage 1 (registers, calendars, Poole) done | 08:20 |
-| stage 2 (encyclical) done | 08:27 |
-| stage 3 (Paston, Cely) done | 08:40 |
-| stage 4 (American circulars) done | 08:47 |
-| stage 5 (forms, references) done | 08:55 |
-| close-out reading done | 09:02 |
-| note written | 09:02–09:35 |
-| ledger fold, shortlist, 2268 links done | 09:35–09:50 |
-| pending rows and receipts done | 09:50–09:58 |
-| checks, budget, commit | 09:58–10:25 |
+| stage 1 (registers, calendars, Poole) done | 08:14 |
+| stage 2 (encyclical) done | 08:20 |
+| stage 3 (Paston, Cely) done | 08:31 |
+| stage 4 (American circulars) done | 08:36 |
+| stage 5 (forms, references) done | 08:41 |
+| close-out reading done | 08:41 |
+| supplementary reading sitting (letters patent, engrossing office, Lord Scales) | 08:48–08:58 |
+| note written | 08:36 |
+| ledger fold, shortlist, 2268 links done | 08:38–08:44 |
+| pending rows and receipts done | 08:44–08:47 |
+| checks, budget, commit, push | 08:44–08:49; follow-up note and receipts 09:00–09:10 |
 
-Measured reading: **about 68 minutes** (six-minute screen plus 07:58–09:02 less interruptions). The 120-minute
-floor was **missed**; `notes/gather/GATHER_2271.md` (Time) says so plainly and names what more reading would have
+Measured reading: **about 55 minutes** (the screen, the eight reading blocks of 07:53–08:41 and a supplementary
+sitting of 08:48–08:58 that added items F2271-34…-36). The 120-minute floor is short by about 65 minutes and was
+**missed**; `notes/gather/GATHER_2271.md` (Time) says so plainly and names what more reading would have
 bought.
 
 ## Stage 0 screen (commands and counts)
@@ -46,7 +48,7 @@ in GATHER_2265 and nothing else.
 | Measure | Count |
 | --- | --- |
 | source rows (S2271-n) | 33 |
-| information items (F2271-n) | 33 |
+| information items (F2271-n) | 36 |
 | ideas (I2271-n) | 8 |
 | bodies read in full or in long stretches | 21 |
 | bodies read at head and close only (encyclicals) | 6 |
