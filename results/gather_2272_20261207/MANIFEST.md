@@ -22,7 +22,7 @@ All fetched 2026-12-07 between 07:54 and 08:21 UTC with a plain research User-Ag
 | `lorenz_crypt_wiki.txt` | 66220 | `3ad682ce6433077d73b1ae9e96511c05d110d05f04da568b6f3531f28f027c99` | https://en.wikipedia.org/wiki/Cryptanalysis_of_the_Lorenz_cipher (text extracted) | S2272-16 |
 | `batey_wiki.txt` | 16250 | `4186c0eecbaa9d5c5342f722c70ccc65762ab5b72d54e6689a55a194ef1c4ad0` | https://en.wikipedia.org/wiki/Mavis_Batey (text extracted) | S2272-17 |
 | `histocrypt2018.pdf` | 1390204 | `04e18f08e17a1abed0fc3c8637029c3878a136cf9dd5661adfd9fb97c88747f9` | https://uu.diva-portal.org/smash/get/diva2:1251386/FULLTEXT01.pdf | S2272-18 (partial: pp. 120-134 passages) |
-| `schluessel_m.pdf` | 3416176 | `93b2f6db52e747cc9d235da5b4589e6516144e749992f46bc368bb07d297de87` | https://www.cryptomuseum.com/crypto/enigma/files/schluessel_m.pdf | not counted: scanned, no text layer |
+| `schluessel_m.pdf` (+ `schluessel_ocr_de.txt`) | 3416176 / 43498 | `93b2f6db52e747cc9d235da5b4589e6516144e749992f46bc368bb07d297de87` / `bf56b04a4559ffaa77c1c919b89e03a0d8c7a18665aa0891bd5088c32aab7831` | https://www.cryptomuseum.com/crypto/enigma/files/schluessel_m.pdf | S2272-32 in the third sitting (OCR; scanned source, no text layer) |
 
 ## Continuation (second sitting, 08:28–09:00 UTC)
 
@@ -51,3 +51,22 @@ also flattened to text when quoted.
 Two error pages fetched by mistake were deleted after checking (a `Zimmermann_Telegram` redirect stub
 and a `Hollow_Nickel_case` 404); the NSA `venona_story.pdf` URL returned a 534-byte HTML page, deleted
 after the check. Nothing above is tracked in Git.
+
+## Third sitting (08:55–09:36 UTC)
+
+Fetched with the same plain client, one request per URL. Wikipedia pages were pulled as raw wikitext.
+All files are under ignored `generated/gather_2272/`; none is tracked.
+
+| Saved file | Bytes | SHA-256 | Source URL | Counted as |
+| --- | --- | --- | --- | --- |
+| `ticom_srh361.txt` | 1032764 | `7af9eeb573381eb9cee4933077dad4d13157b2e5a5ed043eb89db850111ba408` | https://archive.org/stream/ticom/SRH-361HistoryOfTheSignalSecurityAgencyVolumeTwoTheGeneralCryptanalyticProblems_djvu.txt | S2272-33 |
+| `japan_diplo_survey_ch3.pdf` (+ `.txt`) | 1775040 / 99599 | `2262d1d535a74358c25bb9aac19d1b72560c2a18ae11c44ec6ac46b0e7ac28fc` / `f194116d4a804a1958a2c6a89bc8693ecaa25fe22423bd34d6193a9207159fb7` | https://press-files.anu.edu.au/downloads/press/p255071/pdf/ch034.pdf | S2272-34 |
+| `newtwists_japanese.pdf` (+ `.txt`) | 817206 / 79711 | `405364ee990562c4bfd4f4ecb5733727391f526428ff4328d37462c1d12f96d2` / `a4a2abd61e014a1a5571901f9ef764521408a44becde17af22429008f85dd078` | https://userpages.umbc.edu/~burke/newtwistsonoldtales.pdf | S2272-35 |
+| `bdienst.wiki` | 144441 | `336ffe6b236080360d8b298c8d302cdfb2f23c7c06842d0df3c8a3e0eb3a8ef3` | https://en.wikipedia.org/w/index.php?title=B-Dienst&action=raw | S2272-36 |
+| `ticom_i12_tranow.txt` | 45024 | `1a830d1588ea4607e17ecb9c92713adf2ed326c6ec7eecd5c6faee257b08f16e` | https://archive.org/download/ticom/TicomI-12Tranow_djvu.txt | S2272-37 |
+| `kurzsignale_rij.htm` (+ `.txt`) | 49045 / 14932 | `2418dc3ecae1fccad2b8a419dd9322840135f8c6320c4e602c2096898c3b8f02` / `28d57b2605647c548c2e706f2f4392833ef355b7b074c713708e2299b92477ac` | https://www.ciphermachinesandcryptology.com/en/kurzsignale.htm | S2272-38 |
+| `ocr.swift` | — | — | local Swift/Vision OCR script (no download) | tool |
+
+Refused or empty: Yardley text routes (HTTP 401, two identifiers), `Naval_Cypher` and
+`Recyphering_table` and `BAMS_Code` Wikipedia raw routes (HTTP 404), `Kurzsignale` Wikipedia raw page
+(fetched, skimmed, not counted). Details in `SESSION3.md`.

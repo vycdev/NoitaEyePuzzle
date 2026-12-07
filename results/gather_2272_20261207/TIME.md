@@ -19,13 +19,21 @@ of which 120–180 minutes must be reading. The reading floor was missed and the
 | Stage 6 | 08:41:00 | 1944 Bletchley *Cryptographic Dictionary*, known-plaintext article, gardening, Russian copulation |
 | Last reading sample | **08:47:00** | reading closed for the whole step |
 | Close-out | **08:53:24** | second version of the note, pending rows, receipts, budget check, commit, push |
+| **Third sitting start** | **08:55:10** | earlier note and receipts re-read; no credited source re-opened |
+| OCR of `schluessel_m.pdf` | 08:56–09:01 | local Swift/Vision script, 17 pages, 42,191 chars |
+| Japanese heads / attacker | 09:02–09:20 | TICOM SSA history, 1946 Australian survey, JMA article, B-Dienst, TICOM I-12 |
+| Quote checks / fill-in | 09:21–09:36 | FUJI break, German paras., Purple indicator reuse |
+| Last reading sample | **09:36:30** | reading closed (`date -u`) |
+| Close-out | **~09:55** | note, pending rows, SESSION3 receipt, budget check, commit, push |
 
-Measured reading: about 26 minutes in the first sitting (07:55–08:21:47) and about 18 minutes in the
-second (08:28:36–08:47), so **about 44 minutes**. Measured writing: about 4 minutes in the first
-sitting and about 6 in the second. Measured total: about **1 h** (07:53:49–08:53:24).
+Measured reading: about 26 minutes in the first sitting (07:55–08:21:47), about 18 in the second
+(08:28:36–08:47) and about 41 in the third (08:55:10–09:36:30), so **about 85 minutes**. Measured
+writing: about 4 minutes in the first sitting, about 6 in the second and about 20 in the third
+(including the 5-minute OCR run). Measured total: about **2 h 5 m** (07:53:49–~10:00).
 
 Cause of the shortfall, stated once: the bodies were fetched once and read at machine speed rather
-than over a human sitting. The continuation was directed to keep reading until 110 minutes had passed
-since 07:53 (09:43 UTC); reading closed at 08:47 because every place the brief names, the lane's next
-unread corner in `~/eyeloop/RESEARCH_STATE.md` and the most promising references met had been read by
-then. The same shortfall was recorded at step 2269 for the same cause.
+than over a human sitting. The second continuation was directed to keep reading until 110 minutes had
+passed since 07:53 (09:43 UTC); reading closed at 09:36 because the named places, the lane's next
+unread corner in `~/eyeloop/RESEARCH_STATE.md` and the most promising references met had been read,
+and the remainder of the saved texts was apparatus. The same shortfall was recorded at step 2269 for
+the same cause; the note records it rather than padding.

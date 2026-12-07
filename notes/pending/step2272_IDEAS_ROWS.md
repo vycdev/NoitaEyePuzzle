@@ -1,29 +1,31 @@
 # Step 2272 pending rows (lane 2) — fixed openings and indicators in cipher practice
 
-Reading-only step, 2026-12-07, measured with `date -u` in two sittings: start **07:53:49 UTC**, first
-reading closed 08:21:47, second sitting 08:28:36–08:47, note closed 08:53. Nothing was run: no
-test, script, score, simulation, fit, family narrowing or key, and no eye input file was opened,
-hashed or searched. Measured reading is about **44 minutes** in all (26 + 18); the brief's 120-minute
-floor was **missed** and the note says so rather than padding the clock: the bodies were read at
-machine speed, and the continuation's 09:43 target was not reached because every named place and the
-lane's next unread corner had been read by 08:47. No shared file was edited: `notes/IDEAS.md`,
+Reading-only step, 2026-12-07, measured with `date -u` in three sittings: start **07:53:49 UTC**, first
+reading closed 08:21:47, second sitting 08:28:36–08:47, third sitting 08:55:10–09:36:30, note closed
+~09:55. Nothing was run: no test, script, score, simulation, fit, family narrowing or key, and no eye
+input file was opened, hashed or searched. Measured reading is about **85 minutes** in all (26 + 18 +
+41); the brief's 120-minute floor was **missed** and the note says so rather than padding the clock.
+The third sitting read seven new bodies, including a locally OCR'd 1940 German key instruction and a
+1945 TICOM interrogation of the German naval attacker. No shared file was edited: `notes/IDEAS.md`,
 `notes/GATHER_SHORTLIST.md`, `README.md`, `AGENTS.md`, `data/research-map.json` and `research-map.html`
 are untouched, and steps 2266, 2267 and 2269's pending rows are left in place.
 
-Counts for the journal line: **31 sources / 25 information items / 8 ideas.**
+Counts for the journal line: **38 sources / 25 information items / 10 ideas.**
 
-**Two-sentence summary for the ledger.** I read thirty-one public accounts of the fixed thing that
-cipher services put at the head of every message — German Enigma indicators, French and Japanese code
-headers, a five-digit Japanese naval state pointer sent twice, Venona's clear key groups, and the Dutch
-break of the Japanese Blue Code — plus the practitioners' own 1944 definitions of *discriminant*,
-*indicator* and *preamble* and the countermeasures that hid such heads. A fixed opening bought a
-state, an identification, a depth or a crib, the cheapest documented break needed only one routine
-sentence repeated in two messages, and the strongest reason not to read the eyes' shared opening as an
-indicator is that every real head of that kind was doubled or mirrored at the tail and carried a known
-internal relation, while the eyes' agreement is a single constant glyph and no shared closing.
+**Two-sentence summary for the ledger.** I read thirty-eight public accounts of the fixed thing that
+cipher services put at the head of every message — German Enigma and Kriegsmarine indicators, FUJI,
+HINOKI, NE, SOSOS and JBC head fields, JN-25's doubled state pointer, JAS's start and end indicators,
+Venona's clear key groups, and the Dutch break of the Japanese Blue Code — plus the practitioners' own
+1944 definitions of *discriminant*, *indicator* and *preamble*, a 1940 German instruction that puts
+enciphered key groups at both ends and bans cillies, and Tranow's account of breaking British
+indicators 40–50%. A fixed opening bought a state, an identification, a depth or a crib; every
+documented head that carried a value was a field of at least three characters with an internal check,
+a tail twin, or a literal tag followed by a varying pointer, so the eyes' one constant glyph with no
+internal relation and no shared closing is closest to a *preamble in fixed form* and unlike any
+full indicator.
 
 **New ideas for `notes/IDEAS.md`** (lane 1 folds these; the full table with sources, predictions and
-costs is in `notes/gather/GATHER_2272.md`, rows S2272-1…-31, F2272-1…-56, I2272-1…-8). All eight are
+costs is in `notes/gather/GATHER_2272.md`, rows S2272-1…-38, F2272-1…-98, I2272-1…-10). All ten are
 unrun predictions about the published glyphs or about how they were made; none needs a key and none
 was tested.
 
@@ -74,3 +76,17 @@ was tested.
   sentence from the game's public localisation or lore, encoded under a simple substitution, should
   reproduce more agreement cells across the nine bodies than length- and letter-frequency-matched
   controls. 3–4 h, frozen candidate list, synthetic encoders first.
+
+- I2272-9 — A field, not a cell. Every documented head that carries a value is a fixed-length field:
+  three letters (Kenngruppe), five letters (FUJI/HINOKI/NE), five digits (JN-25, JAS page-row-column),
+  or a pair of fields; the only one-character head is the weather signal's clear letter, which varies
+  and indexes a table. Prediction: if the eyes' first cell is an indicator, its field boundary should
+  be visible as a fork at a fixed position and the field should be several cells long with an internal
+  relation; a one-cell field is unattested. 1 h to tabulate documented field lengths and fork
+  positions, 2 h on synthetic 3- and 5-cell heads; no eye file.
+- I2272-10 — The buried pointer. Tranow describes a Soviet book cipher whose indicator was "buried in
+  the text", not at the head, while the head field only named the book. Prediction: if the eyes'
+  opening is text rather than a field, a buried state pointer at a fixed offset from a group boundary
+  should be predicted by the head value across the nine bodies, whereas the "head is the pointer"
+  reading predicts no such later dependence. 2–3 h on synthetic systems with a buried versus a head
+  pointer, nine-message corpora; published counts only thereafter, no eye file.

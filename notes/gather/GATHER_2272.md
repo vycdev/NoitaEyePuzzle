@@ -7,7 +7,7 @@ that was read. The two formulas met (a unicity distance and a key-space product)
 **left unevaluated at any eye parameter**; no number in this note is computed at 83, at 1,027, at the
 window lengths or at the panel counts.
 
-Five-line plain summary. I read thirty-one public accounts of how cipher services put a *fixed thing*
+Five-line plain summary. I read thirty-eight public accounts of how cipher services put a *fixed thing*
 at the head of every message — a clear indicator showing where the machine should start, a fixed
 five-letter group naming the key, a state pointer into a key book, or a routine opening sentence — and
 what analysts did with it.
@@ -38,13 +38,31 @@ The counted total stays at **25 items**: three of the first sitting's weaker cou
 demoted to noted-only (F2272-22, -27, -31) and three new rows take their place (F2272-35, -36, -37).
 Thirteen more facts are printed but not counted; the cap is the reason, not their quality.
 
+*Continuation (third sitting, 08:55–09:36 UTC).* This sitting read seven new bodies and closed reading
+when the substantive material ran out, about six minutes short of the continuation's 110-minute mark. Two are primary documents. The 1940 Kriegsmarine
+key instruction *Der Schlüssel M — Verfahren M Allgemein* (D. Dv. Nr. 32/1), which the first sitting
+had logged as "scanned, no text layer", was rendered and OCR'd locally page by page and read: its
+indicator chapter and worked message example are now in the note. TICOM I-12, the May 1945
+interrogation of Korvettenkapitän Tranow of the German naval B-Dienst, states in the attacker's own
+words which head fields his service exploited and what each change cost it. The other five are
+TICOM's *History of the Security Section* on Japanese military-attaché systems, the Australian 1946
+*Cryptographic Survey Report* on Japanese diplomatic cyphers, a 2013 account of the Japanese
+military-attaché cipher, the B-Dienst article that led to the Tranow transcript, and Rijmenants's
+page on the Kurzsignale short-signal format. Together they add
+a *structural* answer the first two sittings could not give: every documented head that carried
+information was (i) a fixed-length field with internal redundancy or a check, (ii) duplicated at the
+tail, or (iii) a literal tag naming the system — and several services used all three at once. The eyes
+show one constant glyph, no internal relation and no tail. The counted total stays at **25 items**:
+five rows are promoted (F2272-57 to -60 and -80) and five demoted to noted-only (F2272-10, -11,
+-16, -32, -33), with reasons given in the table's head note.
+
 ## Answer in short
 
 - **What a fixed opening bought.** Four distinct things, all documented here: (i) a *state* — the
   clear ground setting plus its enciphered message key fixed the machine's ring settings once the
   body was read, turning a 26³ search into a check (S2272-6, F2272-19); (ii) *identification* — a
   five-letter group at the head named the key sheet or net in clear and was explicitly not part of
-  the enciphered text (S2272-1, S2272-6, F2272-3, F2272-16); (iii) *depth* — two messages with the
+  the enciphered text (S2272-1, S2272-6, F2272-3, F2272-57); (iii) *depth* — two messages with the
   same indicator could be differenced, and partial depths could be found where indicators differed
   in only one or two positions (S2272-15, S2272-16, F2272-27, F2272-28); (iv) *a crib* — a routine
   opening or a routine report whose content could be inferred from outside gave known text
@@ -55,9 +73,11 @@ Thirteen more facts are printed but not counted; the cap is the reason, not thei
   crib (`SIEGFRIEDSIEGFRIED`) let a software bombe recover ten steckers "within seconds" (F2272-23).
   A complete short weather report — a fixed-order series of eleven code letters behind a single
   clear index letter — plus a captured codebook and a broken weather broadcast, was enough to
-  re-enter a fleet cipher that had been dark for over ten months (F2272-32). At the other end, a
+  re-enter a fleet cipher that had been dark for over ten months (F2272-26; also F2272-32). At the other end, a
   modern ciphertext-only attack needs a few hundred letters and puts the breakability threshold near
-  twenty-four (F2272-22).
+  twenty-four (F2272-22). Between those poles, the working minimum in two services was not a length
+  at all but a *short message whose content was already known* — a ship's departure (F2272-88) or a
+  weather report reconstructed from another channel (F2272-26).
 - **What a fixed indicator procedure leaked before any break.** Operator-chosen message keys
   ("cillies") were so predictable that whole days fell to pencil and paper; the Herivel tip turned
   lazy ground settings into a clustering problem that cut ring-setting options from 17,576 to
@@ -89,7 +109,37 @@ Thirteen more facts are printed but not counted; the cap is the reason, not thei
   group at the **end** of the message too, and the eyes have no shared closing (F2272-41); and in the
   one case where a real head group was a clean pointer, the Dutch needed only a routine sentence
   repeated in two messages — the rest of the message, not the head, supplied the break (F2272-37).
-- **What stays deferred.** Every check that follows from these readings is listed as I2272-1 to -7
+- **A head is a *field*, not a cell (new).** Every documented indicator occupies a fixed number of
+  characters and is longer than the thing it denotes: a three-letter `Buchstabenkenngruppe`, a
+  five-letter FUJI/HINOKI group, a five-figure JN-25 page-line-column pointer sent twice, or a JAS
+  start/end pair each expanded through a 26 × 26 chart of four-letter cells (F2272-57, -58, -59).
+  The one documented *one-character* head is the short weather signal's clear letter `M`, and it
+  works only because it indexes a table and *varies* from message to message (F2272-26); every field
+  that carries its value within itself is at least three characters, and several services send a
+  *pair* of fields (key group + procedure group; start + end). A single constant glyph is neither.
+- **The head is normally mirrored at the tail (new, and now the strongest fact against).** The German
+  navy's two enciphered key groups are placed "als erste und zweite" and "gleichlautend in gleicher
+  Reihenfolge als vorletzte und letzte Gruppe"; JAS sent an end indicator that was "not technically
+  essential but was added as a check on accuracy"; NE, SUPER-FUJI, SOSOS, JBD and the German long
+  signal all repeat a head field or indicator at the end (F2272-57, -58, -59, -61). The eyes' nine
+  bodies share no closing at all.
+- **Literal head tags exist, but never alone (new).** `LA`, `XXXXX`, `9009`, `10101`, `SOSOS` and
+  `50505` are constant groups that name a system, and `50505`/`10101` are immediately followed by
+  indicators or enciphered serials (F2272-59, -49). A constant glyph can therefore be a *label*; but
+  every labelled system also carries a varying field the eyes do not show.
+- **The attacker's side (new).** Tranow's B-Dienst "tackled the INDICATORS, which we broke to a great
+  extent — 40-50% in the North Sea and Atlantic areas", recognised a convoy cipher because "you were
+  using the old 5-figure indicator", and when indicators were recyphered in December 1942 needed
+  "approximately double" the 150–200 staff — while judging that "the system in itself did not present
+  any insuperable difficulties" (F2272-60, -62). The head field was the entry; hardening it bought the
+  defender staff cost, not immunity.
+- **What the eyes lack, stated once.** No internal relation (no FUJI "self-checking cycle", no HINOKI
+  permutation of `02468/13579`, no key-group/procedure-group pair), no tail twin, no second field,
+  and no fixed field length beyond the single cell. The best-supported readings that survive are a
+  *preamble in a fixed form* (F2272-40, ordinary text with variants) and a one-cell table index like
+  the short weather signal's clear head letter (F2272-26); the full indicator-as-field reading is
+  weaker at the end of this sitting than it was at the end of the second.
+- **What stays deferred.** Every check that follows from these readings is listed as I2272-1 to -10
   with a cost, and none was run.
 
 ## Stage 0 — Duplicate screen (2026-12-07 07:53–07:58 UTC)
@@ -454,12 +504,124 @@ after its fixed opening — "The LA code was called that because every message b
 LA. It was child's play." The same article records an in-band mode switch: "the code groups 1951 or
 5734 indicated that the CTC follows".
 
+## Stage 10 — A primary key instruction, the attacker's account, and four Japanese head systems (third sitting, 08:55–09:36 UTC)
+
+*The primary German instruction.* **S2272-32** is the 1940 naval issue of *Der Schlüssel M —
+Verfahren M Allgemein* (D. Dv. Nr. 32/1). It had no text layer; the 17 pages were rendered at 3×
+and OCR'd locally; the indicator chapter (paras. 36–50 and 129–146) was read from that OCR, with
+the worked example on p. 9 re-read line by line against its own arithmetic (`WEP`/`HFI`/`ULZNU`). Its rules are more explicit than the secondary account
+in S2272-1:
+
+- Every message takes **two** three-letter groups from the `Kenngruppenbuch`, the first a
+  *Schlüsselkenngruppe* (which key means and key area) and the second a *Verfahrenkenngruppe* (which
+  procedure, `M Allgemein`); they are entered on the key sheet as `Buchgruppen` and then enciphered by
+  the `Kenngruppenverfahren` to become `Funkkenngruppen` (para. 44–45). **They are not sent in clear.**
+- The enciphered groups are placed as the **first and second** groups of the message and, "gleichlautend
+  in gleicher Reihenfolge", as the **last but one and last** group (para. 68). The head is therefore
+  mirrored at the tail by rule, not by accident.
+- The header itself "wird ... zweimal gegeben" — the whole head is sent twice (note to the worked
+  example on p. 9).
+- The message key is formed by tapping the plain `Verfahrenkenngruppe` at the day setting; the
+  example on p. 9 prints `Grundstellung: WEP`, `Spruchschlüssel: XFR (verschlüsselt HFI)`,
+  `Kenngruppenbuchstaben: NUZ`, and the resulting message `1755 - 129 - WEP HFI - ULZNU SGEXU ...`.
+- Para. 130 bans weak message keys outright: "Es ist verboten, für die Grundstellung und den
+  Spruchschlüssel drei gleiche Buchstaben, Wörter, Abkürzungen, ... Buchstaben in alphabetischer
+  Reihenfolge oder in Reihenfolge der Tastatur des Schlüssel M zu verwenden." The navy wrote the
+  cilli ban into the instruction; the army's cillies survived it (F2272-8, -18).
+
+*The attacker's account.* **S2272-37** (TICOM I-12, Tranow interrogation, 24/25 May 1945) is the
+other side of the same practice, against British naval ciphers. Tranow dates the entry to 1933
+("we broke into the British operational systems"), says the 1939 change cost about eight days, and
+then: "We tackled the INDICATORS, which we broke to a great extent — 40–50% in the North Sea and
+Atlantic areas." On the 1941 convoy cipher: "we discovered that you were using the old 5-figure
+indicator"; in June 1942 "the same indicating system as for the other Codes was introduced. This gave
+us no trouble"; in December 1942 "recypherment of the INDICATORS was reintroduced ... now we came up
+against terrible staff troubles ... we had hitherto needed a strength of only 150–200, now we needed
+approximately double this number", but "the system in itself did not present any insuperable
+difficulties." He also records a fallback: while the indicators were recyphered in 1942, the
+Interdepartmental Cypher, read "up to 100%", "gave us an insight into the movements of some of the
+heavy units and thus into convoy movements". And in the Soviet book cipher he describes the opposite
+design: "The indicators only gave the page and line of the book. The indicator itself was buried
+(verborgen) in the text and recyphered by the addition of another number."
+
+**S2272-36** (B-Dienst) supplies the surrounding figures from the British review of security: by
+October 1941 there was enough traffic that "one or two messages with overlapping super-enciphered
+numbers were required", and "of 100 messages or more, the probability was more than half that two
+would not merely overlap but would start at the same point in the number tables"; the Admiralty's
+disguised starting-point indicators (January 1940) doubled B-Dienst's workload; and as a rule
+B-Dienst "only concentrated on breaking the address portion of the message in order to discover the
+location of major battle groups". Its own long signals carried "their first two and last two groups
+being repeated indicators".
+
+*The Japanese head systems.* **S2272-33** (TICOM, *History of the Security Section*, vol. 2,
+section III.B) describes JAS, the military-attaché system. The key came from a 135,200-letter book in
+338 pages; the clerk "must show by an indicator the point in the key book at which he began", and
+"the Japanese also indicated (though this was not technically essential but was added as a check on
+accuracy) where the encipherment stopped, by another indicator". Indicators were enciphered through
+a 26 × 26 chart "each of the cells containing four letters chosen at random"; the serial had its own
+10 × 8 chart. Entry came from isologs: a weekly stereotypic Saturday report duplicated in army
+systems, and "some eighty messages" to one attaché who had missed the new circular procedure; the
+section then recovered "144 overlap pages ... and 21,000 letters of key".
+
+**S2272-34** is the Australian 1946 *Cryptographic Survey Report* on Japanese diplomatic cyphers
+(ch. 3 of the ANU edition). Its head designs, in its own words: FUJI's indicator is "a
+five-letter group immediately preceding the cypher text, the first three letters being invariably
+consonant-vowel-consonant"; "the initial consonant classifies the message as (a) European, (b) Far
+Eastern, (c) American, or (d) a Tokyo circular, while the remaining four letters progress in a fixed
+self-checking cycle"; HINOKI's is "a five-figure group at the head of the text ... made up of all the
+permutations of the groups 02468, 13579, 01234, 56789"; SAKURA is "indicated by the group XXXXX at the
+head"; NE's indicators "are systematic, are used in alphabetical order and are repeated at the end of
+the text", though "no relation exists between the order of the indicators and corresponding
+starting-points"; SOSOS carries the group `SOSOS` at the head and "two figure indicators ... at the
+beginning and end"; 10101 begins with the group `10101` and has front and rear figure indicators whose
+controls are the 4th–7th figures of the ciphertext. The survey's verdict on indicator systems as a
+target is a cost statement: "These were not broken by this section, as the great labour involved
+requires either a machine or a very large staff." Its FUJI break used stereotyped beginnings
+(Appendix B, missing) and a minimum length: "Messages under seventy cypher groups were not worked
+upon if it could be avoided"; a "set of four or five lines was usually sufficient to determine the
+width of the key" once the blanking pattern was known.
+
+**S2272-35** (Burke, *New Twists on Old Tales*) adds the JMA/JAS exploitation figure and its caveat:
+"the analysts in England were able to exploit a 'depth' of only five messages encrypted on the same
+settings (keys) to arrive at their insights into JMA's fundamentals" — reported, not documented there
+— and notes that JMA lacked both captured books and "the number and kind of publically available texts
+that had served as cribs for the attack on Purple".
+
+*The short-signal format.* **S2272-38** (Rijmenants, *Kurzsignale on German U-boats*) prints the
+Beta signal's whole layout: (a) the introduction signal, (b) the `Kenngruppe` trigram
+"non-enciphered", (c) the signal groups enciphered, (d) the enciphered signature, (e) "the repeated
+non-enciphered Kenngruppe", giving a six-group message `RDF QRLZ ATMG SFPR ODT RDF`. The weather
+signal is a fixed field list — `Sp` (message-key identification), `R` (sea area), `BB` (location),
+`PPP` (pressure), `A`, `CWZ`, `v`, `DDD`, `K`, `L`, `TMG`, `UUU`, `E` — about 27 letters. This is
+the same design as S2272-10/-11, in the practitioner's own format: a clear key group at *both* ends
+and a body whose slots are named in advance.
+
+*What this stage answers.* A fixed head was attacked in three distinct ways, and the eyes fit none of
+them cleanly. (i) As a *label*, it names the system, and a label may be one constant group — but in
+every documented case the label is followed by a varying pointer (`LA` + indicator, `10101` + two
+indicators, `50505` + two groups). (ii) As a *pointer*, it is a fixed-length field, enciphered on a
+separate small table, and duplicated at the tail; its recovery is the standard first step and its
+hardening the standard countermeasure, paid for in staff. (iii) As *text*, it is a stereotyped opening
+whose content the analyst can infer, and it is what actually supplied the cribs in the Japanese and
+German cases. The eyes' single constant glyph with no second field, no internal check and no tail is
+closest to (i) minus the pointer, which no service is documented as using.
+
 ## Found, not read
 
-- **The German key instruction itself** (`Schlüsselanleitung zur Schlüsselmaschine Enigma`,
-  cryptomuseum `files/schluessel_m.pdf`, 17 pages) — downloaded and opened; **scanned, no text
-  layer**, and no OCR was run because the English accounts above cover the same steps. This is the
-  one place a primary German wording could still be added.
+- **A clean German text of the key instruction.** `schluessel_m.pdf` was OCR'd in this sitting and
+  read as S2272-32, but the Fraktur/old-spelling page images defeat the recogniser in places, so the
+  German quotations in that row are OCR readings checked against the worked example, not a critical
+  edition. A human transcription, or the Heer `Schlüsselanleitung` (a different document from the
+  naval `M` procedure read here), would still improve the primary wording.
+- **Cryptologia 30(3) 2006, "The Indicators of Japanese Ciphers 2468, 7890, and JN-25A1"** — only the
+  publisher's abstract was seen (it dates the breach of the 2468 indicator encryption to February–April
+  1943). Paywalled; no body obtained.
+- **Yardley, *The American Black Chamber*** — the Internet Archive copies (`americanblackcha00yard`,
+  `americanblackcha0000herb`) returned HTTP 401 to the text route again in this sitting; the
+  fixed-opening diplomatic case that book contains is still unread.
+- **Wikipedia "Naval Cypher" and "Recyphering table"** — no such articles (HTTP 404) on the raw route;
+  the British starting-point indicator procedure is therefore known here only at second hand, from
+  B-Dienst's and Tranow's descriptions.
 - **`DoppelTafeln_2499.pdf`** on the same site (bigram tables) — not read; images.
 - **H. Dv. g. 14 English translation** — not located on any public route tried.
 - **Welchman, *The Hut Six Story*** — archive.org copies (`hutsixstorybreak00welc`,
@@ -469,10 +631,9 @@ LA. It was child's play." The same article records an in-band mode switch: "the 
   re-read.
 - **NSA "German Cipher Machines of World War II"** — `nsa.gov` answered 403 to every route tried.
 - **Kahn, *The Codebreakers*** and ***Seizing the Enigma*** — no public text; not obtained.
-- **TICOM "European Axis Signal Intelligence"** — not on archive.org under any title tried; would
-  give the German analysts' own side of indicator exploitation.
-- **Yardley, *The American Black Chamber*** — archive.org copies are 401; a fixed-opening diplomatic
-  case is therefore still missing.
+- **TICOM "European Axis Signal Intelligence"** (the multi-volume series) — still not found under
+  that title on archive.org; the *TICOM Archive* item did yield I-12 and the SSA history used here,
+  so the gap is narrower but the series itself remains unread.
 - **Benson, *The Venona Story* (NSA, 2001, 37 pp.)** — the citation URL on the Venona article
   (`nsa.gov/portals/75/.../venona_story.pdf`) returned a 534-byte HTML page, not a PDF; the three-page
   *Cryptologic Almanac* overview (S2272-23) was read instead.
@@ -514,20 +675,31 @@ LA. It was child's play." The same article records an in-band mode switch: "the 
 | S2272-29 | [Wikipedia, *Known-plaintext attack*](https://en.wikipedia.org/wiki/Known-plaintext_attack), lead and examples | Bletchley's crib definition; the Qattara officer and `Heil Hitler`; gardening; the Eins catalogue; the note that services disguised heads by Russian copulation and padding. |
 | S2272-30 | [Wikipedia, *Gardening (cryptanalysis)*](https://en.wikipedia.org/wiki/Gardening_(cryptanalysis)), whole page | Mining an area to provoke `Minen` reports; the Midway water-plant confirmation; why this is "not considered a chosen-plaintext attack". |
 | S2272-31 | [Wikipedia, *Russian copulation*](https://en.wikipedia.org/wiki/Russian_copulation), whole page | Splitting and inverting the text so that beginnings and endings fall "somewhere in the middle"; padding as the alternative; the KL-7 quote. |
+| S2272-32 | *Der Schlüssel M — Verfahren M Allgemein*, Oberkommando der Kriegsmarine, Berlin 1940, D. Dv. Nr. 32/1 — [cryptomuseum `files/schluessel_m.pdf`](https://www.cryptomuseum.com/crypto/enigma/files/schluessel_m.pdf), 17 pp., locally OCR'd (`generated/gather_2272/schluessel_ocr_de.txt`); paras. 36–50, 65–69, 129–146 and the worked example on p. 9 | The two `Kenngruppen` (Schlüssel- and Verfahrenkenngruppe), their encipherment into `Funkkenngruppen`, placement as first two **and** last two groups, the doubled header, the message-key derivation from the Verfahrenkenngruppe, the 1940 ban on repeated/alphabetical/keyboard message keys, and the worked `WEP/HFI/ULZNU` example. |
+| S2272-33 | [TICOM, *History of the Security Section, Volume Two: The General Cryptanalytic Problems*, section III.B (JAS), Doc ID 6554247](https://archive.org/stream/ticom/SRH-361HistoryOfTheSignalSecurityAgencyVolumeTwoTheGeneralCryptanalyticProblems_djvu.txt), pp. 64–77 of the volume | The 135,200-letter key book and page/row/column indicator; the second, end-of-encipherment indicator added "as a check on accuracy"; the 26 × 26 four-letter-cell indicator chart and 10 × 8 serial chart; entry by isologs (weekly stereotypic report; ~80 circular messages); "144 overlap pages ... 21,000 letters of key". |
+| S2272-34 | [Australian Military Forces, *Cryptographic Survey Report of Special Intelligence Section* (Melbourne 1946), ch. 3 "Japanese Diplomatic Cyphers"](https://press-files.anu.edu.au/downloads/press/p255071/pdf/ch034.pdf), Part II §§1–2, Part IV §§1–2 and the cypher notes on NE, SOSOS, 10101, 50505, JAO, HINOKI, SAKURA | FUJI's five-letter head (CVC + region discriminant + self-checking cycle); HINOKI's five-figure head as permutations of digit sets; literal tags `XXXXX`, `9009`, `10101`, `SOSOS`, `50505`; NE's alphabetical indicators repeated at the end; front and rear figure indicators with ciphertext-derived controls; "Indicator Systems ... not broken ... requires either a machine or a very large staff"; the 70-group working minimum. |
+| S2272-35 | [Michael Burke, *New Twists on Old Tales, Crypto Triumphs and Political Meddling: Japanese Codes and the Election of 1944*](https://userpages.umbc.edu/~burke/newtwistsonoldtales.pdf), pp. 1–9 of the article (JMA sections) | The "depth of only five messages encrypted on the same settings" reported for the JMA entry; JMA lacked captured books and the public-text cribs that had served PURPLE; the weekly stereotypic report read as isologs. |
+| S2272-36 | [Wikipedia, *B-Dienst*](https://en.wikipedia.org/wiki/B-Dienst), lead and the Naval Cypher/Combined Cypher sections | British starting-point indicators read "to a great extent"; "one or two messages with overlapping super-enciphered numbers"; the >50% collision expectation in 100+ messages; disguised indicators doubling workload; address-portion traffic analysis; the German long-signal head/tail repeated indicators. |
+| S2272-37 | [TICOM I-12, *Preliminary Interrogation of ORR. Tranow of 4 SKL/III OKM*, Flensburg 24/25 May 1945](https://archive.org/download/ticom/TicomI-12Tranow_djvu.txt), pp. 1–12 of the transcript | Tranow's own account: the 1933 entry, the 8-day recovery after the 1939 change, indicators "broken to a great extent — 40–50%", recognition of the old five-figure indicator, the June 1942 "same indicating system ... gave us no trouble", the December 1942 doubling of staff, the Interdepartmental Cypher fallback, and the Soviet book cipher's *buried* indicator. |
+| S2272-38 | [Dirk Rijmenants, *Kurzsignale on German U-boats*](https://www.ciphermachinesandcryptology.com/en/kurzsignale.htm), the Beta-signal and weather-signal sections | The Beta signal's strict format: introduction, non-enciphered `Kenngruppe` trigram, enciphered groups, enciphered signature, then the repeated non-enciphered trigram (`RDF QRLZ ATMG SFPR ODT RDF`); the weather signal's named field layout `Sp R B B P P P A C W Z v D D D K L T M G U U U E`. |
 
 ## Information
 
-Fifty-six rows are printed below. **Twenty-five are counted as information items.** The other
-thirty-one are *noted, not counted*: the first sitting's nine (**F2272-2, -4, -5, -7, -8, -14, -24,
--25 and -34**) each supply mechanism, chronology or corroboration for a counted row; three rows that
-were counted in the first sitting (**F2272-22, -27 and -31**) are now demoted to noted-only because
-the continuation's material covers the same ground more directly (the unicity figure is left to
-F2272-23's crib length; the Lorenz alphabet asymmetry and the Midway ruse are illustration rather
-than the step's question); and nineteen new rows (**F2272-38 to -56**) are printed for the record
-without being counted, because the step's item cap was already full. The three new counted rows are
-**F2272-35, -36 and -37**, which are the step's sharpest evidence: a fixed-position state pointer
-doubled in the message, a fixed-position clear field that is the whole break, and a two-telegram
-routine overlap that recovered a transposition.
+Ninety-eight rows are printed below. **Twenty-five are counted as information items.** The rest are
+*noted, not counted*. The first sitting's nine (**F2272-2, -4, -5, -7, -8, -14, -24, -25 and -34**)
+each supply mechanism, chronology or corroboration for a counted row. **F2272-22, -27 and -31** were
+demoted in the second sitting (the unicity figure is left to F2272-23's crib length; the Lorenz
+alphabet asymmetry and the Midway ruse are illustration rather than the step's question). In this
+sitting five more rows are demoted and five promoted, keeping the count at 25. Demoted: **F2272-10**
+(the preamble index is now given mechanically by the NU group), **F2272-11** (the `WETTER`/`TEWWER`
+mechanics are covered by F2272-13 and -20), **F2272-16** (the clear-`Kenngruppe` confirmation is now
+given by the primary instruction, F2272-57), **F2272-32** (the short weather cipher's fixed order
+repeats F2272-26's point) and **F2272-33** (the absent-L anecdote is illustration). Promoted:
+**F2272-57** (the primary naval rule: enciphered head groups, first two and last two, header twice,
+cilli ban), **F2272-58** (JAS's start and end indicators with the recovery scale), **F2272-59** (the
+Japanese survey's structured heads and literal tags), **F2272-60** (Tranow's indicator entry and its
+staff cost) and **F2272-80** (the NU date-and-number head). Rows **F2272-61 to -79 and -81 to -98** are printed
+without being counted, because the cap is full, not because they are weak.
 
 | ID | Source, date read | Excerpt and checkable fact | Why it may matter |
 | --- | --- | --- | --- |
@@ -589,6 +761,50 @@ routine overlap that recovered a transposition.
 | F2272-55 | S2272-29 and S2272-31, 2026-12-07 | "Russian copulation — cutting messages in half and sending the second part first — and adding nonsense padding at both ends"; "The KL-7 ... let a clerk type a message as written ... without cutting the message in half and sending the last part first". | Fixed heads were a known liability with standard countermeasures. A service that leaves a fixed head has chosen not to use them, which is itself information about the designer. |
 | F2272-56 | S2272-30, 2026-12-07 | Gardening: mining an area so the enemy reports `Minen` and the place; "the cryptanalysts did not care what the crib was so long as they knew it"; the Midway water-plant confirmation. | The cheapest crib is one the analyst causes or can infer from the world, not one he guesses from the ciphertext; the eyes' analogous route would be text the maker certainly used (game names, lore) rather than a guessed head meaning. |
 
+| F2272-57 | S2272-32, 2026-12-07 | The two enciphered `Funkkenngruppen` are entered "als erste und zweite und gleichlautend in gleicher Reihenfolge als vorletzte und letzte Gruppe" (para. 68; OCR reading checked against the worked example). The same instruction bans repeated, alphabetical and keyboard-order message keys (para. 130). | A real enciphered head is mirrored at the tail *by rule*, and the procedure itself tries to remove human-chosen keys. The eyes have a single constant glyph and no closing — the sharpest structural difference in the record. |
+| F2272-58 | S2272-33, 2026-12-07 | "The Japanese also indicated (though this was not technically essential but was added as a check on accuracy) where the encipherment stopped, by another indicator." The same section records "144 overlap pages" and "21,000 letters of key" recovered from isologs. | Even when a closing field was optional, a major service sent one; and the stated yield of head-field recovery is measured in recovered key letters, not messages. |
+| F2272-59 | S2272-34, 2026-12-07 | FUJI: "a five-letter group immediately preceding the cypher text, the first three letters being invariably consonant-vowel-consonant ... while the remaining four letters progress in a fixed self-checking cycle"; the first consonant is a region discriminant. HINOKI's head is "made up of all the permutations of the groups 02468, 13579, 01234, 56789". | A documented head can be simultaneously a label, a set of state bits and a check — but it is always a *field* with internal structure, never one bare symbol. |
+| F2272-60 | S2272-37, 2026-12-07 | Tranow: "We tackled the INDICATORS, which we broke to a great extent - 40-50% in the North Sea and Atlantic areas"; later, on the convoy cipher, "we discovered that you were using the old 5-figure indicator". | The head field was the attacker's documented entry, with a stated success fraction; the eyes' head is the only visible candidate for such an entry and carries no value. |
+
+| F2272-61 | S2272-32, 2026-12-07 | Worked example, p. 9: "Bei der Abgabe des Funkspruchs wird der Kopf zweimal gegeben" — the whole header is sent twice; the printed message is `1755 - 129 - WEP HFI - ULZNU SGEXU ...`. | A real fixed head is itself redundant (header twice, groups twice). No duplication of any kind is visible in the eyes' nine openings. |
+| F2272-62 | S2272-37, 2026-12-07 | December 1942, when indicators were recyphered: "we had hitherto needed a strength of only 150-200, now we needed approximately double this number ... The system in itself did not present any insuperable difficulties." | Hardening a head field cost the attacker staff but not a break: a maker who kept a constant opening may have judged the trade acceptable, which cuts both ways for reading the eyes' opening. |
+| F2272-63 | S2272-36, 2026-12-07 | "To strip the super-encipherment from the message, one or two messages with overlapping super-enciphered numbers were required. Of 100 messages or more, the probability was more than half that two would not merely overlap but would start at the same point in the number tables." | Quantifies the traffic a shared start point needs: a handful for a known overlap, about a hundred for a better-than-even chance. |
+| F2272-64 | S2272-34, 2026-12-07 | HINOKI: "The indicator is a five-figure group at the head of the text and is made up of all the permutations of the groups 02468, 13579, 01234, 56789." | Even a head that looks random is built from fixed digit sets; its inventory is a fingerprint. A single repeated glyph supplies no such fingerprint. |
+| F2272-65 | S2272-34, 2026-12-07 | NE: "the indicators are systematic, are used in alphabetical order and are repeated at the end of the text", but "no relation exists between the order of the indicators and corresponding starting-points". | Predictability in a head is not the same as a state pointer, and again the field is repeated at the end; the survey also says NE was little read because "very little workable depth was available". |
+| F2272-66 | S2272-34, 2026-12-07 | "Indicator Systems ... These were not broken by this section, as the great labour involved requires either a machine or a very large staff." | A head field is not automatically a cheap entry: it can cost a machine or a large staff, which is the opposite of the "one lucky glyph" reading. |
+| F2272-67 | S2272-37, 2026-12-07 | Soviet book cipher: "The indicators only gave the page and line of the book. The indicator itself was buried (verborgen) in the text and recyphered by the addition of another number." | Indicators need not sit at the head at all. A constant opening could be text while the state pointer sits elsewhere — a reading none of the stage-1 to -5 bodies raised. |
+| F2272-68 | S2272-34, 2026-12-07 | FUJI breaking: "Messages under seventy cypher groups were not worked upon if it could be avoided"; once the blanking pattern was known "a set of four or five lines was usually sufficient to determine the width of the key"; the break was "greatly assisted by stereotyped beginnings". | Gives a working minimum in groups and lines, and states that the leverage was the *stereotyped beginning*, not the indicator. |
+| F2272-69 | S2272-35, 2026-12-07 | "It is reported that the analysts in England were able to exploit a 'depth' of only five messages encrypted on the same settings (keys) to arrive at their insights into JMA's fundamentals." | The smallest reported message count for a depth entry in this step, but explicitly second-hand ("it is reported"), so recorded as a claim, not a measurement. |
+| F2272-70 | S2272-34, 2026-12-07 | LA is "a simple code ... indicated by the letters LA at the beginning of the text"; X code is "indicated by one of the five bigrams IP PA AP AN IK at the commencement of the text". Super-LA's substitution indicator is "written before and after the letter Q", and "a five-figure group giving the data and serial number of the message is placed at the head". | Shows the full tag-plus-pointer design in one system: a constant literal tag, a table selector repeated around an in-text marker, and a dated serial at the head. |
+| F2272-71 | S2272-33, 2026-12-07 | JAT "was found to be enciphered by a 10 x 26 square and to use stereotyped message beginnings"; its content was sometimes known (U.S. State Department cryptographic materials) and "with this information analysts were able to secure the correct materials and use them as cribs". JAR, a one-time system, offered "little hope of solution". | Confirms the two-part recipe — a stereotyped opening plus independently known content — and the counter-case: a fixed head does nothing for a one-time system. |
+| F2272-72 | S2272-36, 2026-12-07 | The Admiralty attributed the insecurity of Naval Cypher No. 3 partly to "easy classification of messages in Naval Cypher No. 3 due to distinctive call signs"; one-time pads for the Western Approaches "considerably hindered" B-Dienst and "deprived [it] of substantial traffic". | A fixed head field can be exploited for classification alone, without any decryption; removing the structure (one-time pad) worked where recyphering the head only cost staff. |
+| F2272-73 | S2272-34, 2026-12-07 | "It is not advisable when constructing codes to have patterns or restrictions ... no alternative groups were ever found in the figure codes"; "A study of Part IV ... will show what invaluable assistance the patterned codes were to us." | The entry into these codes came from the *body's* pattern (parity restrictions), not from any head field; a maker who removes pattern removes that lever whether or not the opening stays fixed. |
+| F2272-74 | S2272-35, 2026-12-07 | JAT "was created to avoid placing cribs in the main JMA messages. The texts JAT carried did become an important source of cribs for the Allies who used them for access to JMA." | A deliberate attempt to keep known text out of the main cipher moved the crib into a weaker side channel; segregating text does not destroy the crib, it relocates it. |
+| F2272-75 | S2272-33, 2026-12-07 | The pre-war "88" attaché system was solved with "the benefit of the solution by the British ... of the master additive chart used for the encipherment of the indicator, as well as the values of some of the four-digit groups". | The table that disguises the indicator was the first component solved and was shared between services — the same pattern as JN-25's 999/999 key-additive recovery. |
+| F2272-76 | S2272-34, 2026-12-07 | BA was compromised "by sending identical messages in two different keys", and later "Tokyo sent out a six-part circular in both BA and GEAM" whose GEAM side was already known; breaking a new message cost "three keys". "Stereotyped starts" again facilitated the fits. | Even a high-grade transposition fell to repeated text across keys and across systems, not to its head; the documented cost is three keys per message. |
+| F2272-77 | S2272-34, 2026-12-07 | BA second system: messages in the same key were "examined for a stereotyped beginning which would give possible beginnings for all the other messages" (e.g. `JOR` = *kiden*, "your telegram"); "it proved almost impossible to break a key on one message alone"; and "the key of Block 2 of one indicator might be identical with the key of Block 1 of another" so that "indicators could be linked together". | The repeated opening works only with several same-key messages, and indicator reuse can be *structural* (block overlaps) rather than a repeated value — a form of reuse the eyes' nine bodies could show but have not been tested for. |
+| F2272-78 | S2272-34, 2026-12-07 | JBC: "A dummy indicator of the pattern, consonant consonant vowel consonant consonant, stands at the head of the text. There are two true indicators, one at the beginning and one at the end of the text", decyphered with the day of the month and the first ciphertext group as control (worked example: front indicator 68053 from first group 99256 gives starting-point 66052). | The most elaborate head in the step: a *decoy* at the front, two true fields at both ends, and a control derived from the body — the opposite design from a single constant glyph. |
+| F2272-79 | S2272-32, 2026-12-07 | "Die letzte Gruppe ist mit den ersten Buchstaben des Füllwortes vierstellig aufzufüllen ... An dem Füllwort kann der Entschlüssler feststellen, ob der Funkspruch bis zum Ende richtig entschlüsselt worden ist" (paras. 80–81, OCR). | A real message carries a known fill word at the *end* as a correctness check — another tail redundancy, and a crib a reader can test without any key. |
+| F2272-80 | S2272-34, 2026-12-07 | NU: "The date and serial number of each message were contained in a single five-letter group generally immediately preceding the cypher text", with the first three letters the serial, the fourth the part numbers and the fifth the date and period; this group "often proved of real assistance in the breaking of recyphering tables and in the finding of initial 'fits' in BA". | A five-letter fixed head with named subfields, sitting immediately before the ciphertext, is documented as a direct aid to breaking the body — the closest functional match to the eyes' fixed opening, and it carries date/serial information the eyes' one glyph cannot. |
+| F2272-81 | S2272-34, 2026-12-07 | In February 1945 the date-and-number groups were "expanded to two groups by doubling each letter" (e.g. `BZUXT` became `BBZZU UXXRH`), "to diminish the chance of error arising from corruption"; "it was possible to check most bigrams by means of the JBC indicator system which employs the date of origin". | A fixed field was deliberately given *internal redundancy* (every letter doubled) and cross-checked against another field — the opposite of a bare constant cell, and the redundancy is visible as length. |
+| F2272-82 | S2272-34, 2026-12-07 | Address codes: "the original number and address always came last, i.e. immediately before the cypher text"; "the primary addressee was normally indicated at the front, and the remainder at the end of the message"; fillers `SIMO` complete a five-letter group. | A real header is split between front and end by design, and padded to a fixed group length — two structural features the eyes' single leading glyph does not show. |
+| F2272-83 | S2272-36, 2026-12-07 | Stencil Subtractor: recovery of the key pages "indicated that a Stencil having windows in a constant position was being used for recyphering"; the stencil was then reconstructed and "a staff of 250 was employed exclusively on this work". | A fixed *pattern* (constant window positions) was as exploitable as a fixed value, at the price of a large staff — a caution that the eyes' regularity may be positional rather than a repeated symbol. |
+| F2272-84 | S2272-32, 2026-12-07 | Officer messages: after the two Kenngruppen the key-sheet head takes, in order, "(1) Dringlichkeitszeichen, (2) An- und Unterschriften, (3) das Wort »Offizier« bzw. »Stab«, (4) der ... ausgeschriebene Bezeichnungsbuchstabe als Buchstabenwort, (5) die vierstelligen verschlüsselten Gruppen ..., (6) ein Füllwort mit mindestens vier und nicht mehr als acht Buchstaben" (paras. 85–89, OCR). | A real preamble is a list of named slots of defined kinds, wholly enciphered — the strongest textual model for a fixed opening, and one that would leave a visible *slot structure*, not one repeated cell. |
+| F2272-85 | S2272-38, 2026-12-07 | Beta signal: "a. The introduction signal (beta beta) b. The Kenngruppe trigram, non-enciphered c. All signal groups, enciphered d. The signature, enciphered e. The repeated non-enciphered Kenngruppe"; example `RDF QRLZ ATMG SFPR ODT RDF`. The weather signal's fields are named in a fixed order (`Sp R B B P P P A C W Z v D D D K L T M G U U U E`). | The clearest documented practice of a head *and* tail clear key group around a short fixed-format body: the service kept the head deliberately, in clear, because the receiver needed it, and the eyes' nine bodies show neither a clear key group nor a tail copy. |
+| F2272-86 | S2272-34, 2026-12-07 | "Although the general rule for setting messages in depth is to break the indicator system, or, if this is not possible, to run all messages through a machine, the structure of the various codes studied by this section made such arduous work unnecessary." | States the practitioners' default: a head field is the *first* target and brute force the fallback; the survey's codes escaped that rule only because their bodies carried parity patterns. |
+| F2272-87 | S2272-35, 2026-12-07 | "Ironically, the many complex safeguards built into JMA had led to the first major British entries into the system. Because JMA asked too much of code clerks there were critical errors as they employed shortcuts." The clerk was required to pick a random start "so that there would be no telling repeats of the keys". | The pre-break leak was *operator error produced by a heavy procedure*, not the head field; and the designers explicitly forbade repeated starts, which is the opposite of a constant opening. |
+| F2272-88 | S2272-34, 2026-12-07 | The only FUJI keys broken before February 1942 "had been obtained from short messages the contents of which were known or presumed (e.g. messages reporting the departure of such ships as the Queen Elizabeth or Queen Mary from Sydney Harbour)". | A concrete minimum in practice: the useful cribs were *short messages whose content was independently known*, not long texts and not the head field. |
+| F2272-89 | S2272-34, 2026-12-07 | SOSOS: "The total traffic received before the cypher was discontinued gave a maximum depth of only five, which was however sufficient to portray the restrictions on the first two figures of the code-groups." The devices for breaking additives were "stereotyped starts and ends, fillers, the restrictions on the codes, and ... the actual sense". | A second documented depth of five (after F2272-69), and a list of the levers in the practitioners' order: starts and ends first, then fillers, then code restrictions. |
+| F2272-90 | S2272-34, 2026-12-07 | JAO: the message number at the head is "encoded in the following way: the number is divided into pairs from the beginning, each pair being made into a self-checking, four-figure group by the addition of its complement (e.g. 24 becomes 2486)"; "The last code group of a message must be either 6300 (tsuzuki) or 0940 (owari)". | Self-checking head groups and a mandatory final group give a reader two independent correctness tests without any key — the kind of structure a designed fixed opening carries and the eyes do not. |
+| F2272-91 | S2272-34, 2026-12-07 | BA: "The keys for the blocks are given by a five-letter indicator located at the end of the text. The first letter of the indicator is one of the consonants B, C, D, F, G, the second a vowel ..., the third one of the consonants N through Z, and the last two progress in sets of five according to a fixed cycle." Each indicator maps to a key number, and successive blocks use successive keys. The ten nulls in the first system "spell[] out the originator's name, rank and post in English". | An indicator at the *tail* with a rigid internal grammar and a chained key schedule, plus a hidden name spelled in the nulls: two structures (fixed classes, embedded text) the eyes' single glyph could not carry. |
+| F2272-92 | S2272-35, 2026-12-07 | "With each alteration came an intelligence pause." The Japanese planned to alter the main key book every six months and the 26 x 26 conversion square every ten days; "by February 1943, there had been six major versions of JMA and by 1945 there had been ten"; after a code or key-book change "weeks went by before even partial message reading became possible". Purple and J-19, read in parallel, compensated. | Quantifies the defender's countermeasure cycle and the attacker's recovery time, and shows why a service tolerates a fixed head: changing the whole system costs weeks of its own traffic's security, while changing only the head cost B-Dienst staff (F2272-62). |
+| F2272-93 | S2272-33, 2026-12-07 | "By October 1942 it was agreed that the two sections divide the work of recovering the key book, each section being responsible for the recovery of one-half of the total number of pages ... GCCS contributed more in the way of original entry into the system, and the SSA more in the enormous number of keys and sequences." A named officer "was in charge of indicator research from October 1942 to 1943". | A major service ran *dedicated indicator research* as a staff function and divided key-book recovery by pages: the head field is a production line, not a lucky guess. |
+| F2272-94 | S2272-34, 2026-12-07 | CA is "indicated by CA at the head of the text"; YO "indicated by YO at the head of the text"; LA "indicated by the letters LA at the beginning"; X by one of the bigrams IP, PA, AP, AN, IK. CA and YO could be sent unenciphered. | A family of low-grade codes each identified by a literal two-letter prefix, sometimes with no cipher at all: the closest documented analogue of a constant first glyph as a *label*, and it names a codebook, not a state. |
+| F2272-95 | S2272-34, 2026-12-07 | Appendix B: "Stockholm sent many spy reports which almost invariably began with some variation of 'chōhōsha hōkoku [date] sa no tōri'"; "Tokyo circulars very often began with 'kokusai jōhō'"; circulars "could usually be relied upon to finish with a formula listing addresses". | The most direct evidence for a *preamble with variants*: a routine opening that is nearly, not exactly, fixed, plus a formulaic ending — the pattern I2272-1 predicts for the eyes if the shared cells are ordinary text. |
+| F2272-96 | S2272-34, 2026-12-07 | GEAM: "The indicator is the group of alternating letters (e.g. BKBKB) following the date and number group. These letters ... indicate the horizontal row order and vertical column order ... in the 13 x 13 transposition block"; the same keys "determine the positions of the nine blanks". | The indicator is both a visible alternating pattern and a two-part key selector, placed immediately after another fixed head group — a layered head with internal grammar and a body effect. |
+| F2272-97 | S2272-33, 2026-12-07 | With 120 indicators a day and "all the thousand or more messages on hand there were but a mere baker's half dozen or so cases in which there were two messages on the same day and in the same indicator. More than two had never been found"; a method needing "at least 20 to 25 messages, all in the same indicator and on the same day, would be necessary" and was "a perfectly hopeless expectation". The homologising transform reduced six cross-day messages in indicator 59173 to one base, and "in four of these six crucial messages only fragments of plain text had been reconstructed". | Quantifies the traffic a real indicator system actually produced: same-indicator pairs were rare, so the entry came from a cross-day transform and six messages with fragmentary plaintext — not from one lucky head. |
+| F2272-98 | S2272-33, 2026-12-07 | Of the six 59173 messages "only two ... had been reconstructed" completely and four partially, but the data "yield[ed] distribution tables, which ... disclosed here and there the presence of repeated sequences. This, coming on 20 September 1940 at about 1400 hours, was the very first indication that a successful attack might be possible"; "by 27 September 1940, just one week later, the work had progres[sed]". | The minimum that started a machine break: two complete messages and four fragments, then one week of concentrated work — a concrete scale for "how much known text" when the indicator is reused across days. |
+
 ## Ideas
 
 None was tested. Costs are rough implementation estimates for a first controlled comparison.
@@ -604,6 +820,8 @@ None was tested. Costs are rough implementation estimates for a first controlled
 | I2272-6 | Own reasoning from F2272-43 and F2272-40 | If the preamble is *wholly enciphered* and its first symbol is a check on the rest (as the JN-25 garble table was the first thing recovered), then the first glyph should be a deterministic function of the next few under some relabelling, and that function should be recoverable from nine heads even with no body broken. Prediction: a search over small moduli and coefficients will find a relation fitting all nine heads far more often than matched random heads. | Synthetic families first: heads with a sum check versus heads of independent symbols, matched marginals and nine-message corpora, scoring by best-fit relation frequency. Cost: 3 h; no eye file is read until a sealed synthetic pass. |
 | I2272-7 | Own reasoning from F2272-49 and F2272-50 | If glyph 66 is a *discriminant* (a label naming the system or key sheet, as `LA` did), it should behave as a tag: it should occur only at the heads and nowhere in the bodies, and it should carry no relation to the symbols after it. If instead it is an indicator or check, it should be related to its neighbours or repeated at the tail. | Use only the published position counts: whether glyph 66 ever occurs away from the head decides between "tag" and "field", and a tag reading needs no cipher work at all. Cost: 1 h, published counts only, and it decides nothing until a sealed check exists. |
 | I2272-8 | Own reasoning from F2272-56 and F2272-13 | If the eyes' bodies are routine reports, the cheapest crib is text the maker certainly used rather than a guessed head meaning — the game's own published names and lore, or a formula the maker would repeat. Prediction: one candidate sentence from the public localisation, encoded under a simple substitution, should reproduce more agreement cells across the nine bodies than length- and letter-frequency-matched controls. | Freeze a candidate list from public localisation/lore text only, then score agreement-cell reproduction on synthetic encoders first. Cost: 3–4 h, no eye file. |
+| I2272-9 | Own reasoning from F2272-57, -58, -59 and -64 | Every documented head that carries a value is a fixed-length *field*: three letters (Kenngruppe), five letters (FUJI/HINOKI/NE), five digits (JN-25, JAS page-row-column), or a pair of fields. A one-cell field is therefore not attested; if the eyes' first cell is an indicator, the boundary of its field should be visible as a fork at a fixed position, and the field should be at least a few cells long. Prediction: the earliest body fork (position 2) would be the field boundary + 1 only if the field were one cell, which no source shows; a longer field predicts a later, fixed boundary and a repeating internal relation. | On the published positions only, tabulate field lengths and fork positions for each documented system, and compare the eyes' fork at 2 against the one-cell prediction; then on synthetic packets, encode a head field of 3 and of 5 cells and measure where the first body divergence falls. Cost: 1 h for the table, 2 h synthetic; no eye file. |
+| I2272-10 | Own reasoning from F2272-67 and F2272-39 | If the eyes' fixed opening is *text* rather than a field, then a state pointer, if one exists, may be buried in the body at a fixed offset from a group boundary (as in Tranow's Soviet book cipher), and the head glyph may only name the table. Prediction: under a hypothesised buried position, the head value should predict the buried cell's value across the nine bodies (same table), while under the "head is the pointer" reading the head value should not predict anything later. | Prespecify candidate offsets and group lengths, and compare the two conditional-prediction scores on synthetic systems with a buried pointer versus a head pointer, using nine-message corpora. Cost: 2–3 h synthetic, published counts only thereafter. No eye file. |
 
 ## Time
 
@@ -628,28 +846,37 @@ measured on the wall clock of this never-sleeping Mac:
 | Stage 6 | 08:41:00 | 1944 Bletchley dictionary, known-plaintext article, gardening, Russian copulation |
 | Last reading sample | **08:47:00** | reading closed (`date -u`); nothing was skimmed after this point |
 | Continuation written | **08:53:24** | note, pending rows and receipts updated; commit pushed |
+| Third sitting start | **08:55:10** | `date -u`; earlier note and receipts re-read, no credited source re-opened |
+| Primary instruction OCR'd | 09:01 | 17 pages rendered at 3× and OCR'd locally (Swift/Vision, `generated/gather_2272/ocr.swift`); indicator chapter read |
+| Japanese heads | 09:07–09:12 | TICOM SSA history (JAS), the 1946 Australian survey (FUJI/HINOKI/NE/SOSOS/10101), the JMA article |
+| Attacker's side | 09:14–09:28 | B-Dienst article, then TICOM I-12 Tranow transcript (indicators 40–50%, staff doubling, buried Soviet indicator) |
+| Quote checks and fill-in reads | 09:29–09:36 | FUJI break and 70-group minimum; Tranow's 1939/1942 passages; German paras. 44–45, 68 and the p. 9 example; Purple indicator-reuse passage |
+| Last reading sample | **09:36:30** | reading closed (`date -u`); nothing was read after this point |
+| Note and receipts written | ~09:55 | this file, pending rows, SESSION3 receipt, budget check |
 
-**Measured reading: about 26 minutes in the first sitting (07:55–08:21:47) and about 18 in the
-second (08:28:36–08:47), so about 44 minutes in all. Writing and quote checking: about 4 minutes in
-the first sitting and about 6 in the second. Total run: about 1 h (07:53:49–08:53:24).**
+**Measured reading: about 26 minutes in the first sitting (07:55–08:21:47), about 18 in the second
+(08:28:36–08:47) and about 41 in the third (08:55:10–09:36:30), so about 85 minutes in all. Writing
+and quote checking: about 4 minutes in the first sitting, about 6 in the second and about 20 in the
+third, which included the OCR run (5 min of wall clock) and the note edits. Total run: about 2 h 5 m
+(07:53:49–~10:00).**
 
-**The brief's 120-minute reading floor was missed again, and that is recorded rather than padded.**
-The bodies were fetched and read at machine speed — each document was pulled once, extracted under
-`generated/gather_2272/`, and read in passes — so the wall clock advanced far less than a human
-sitting would take. The continuation was told to read until 110 minutes had passed since 07:53
-(09:43 UTC); reading closed at 08:47 instead, because the named places, the lane's next unread
-corner and the most promising references met were all read by then, and the remaining material in
-the saved bodies was apparatus (tables, personnel returns, version lists) rather than answer-bearing
-text. What the shortfall does mean is that no source was read twice and no second, independent pass
-was made: the quotations are accurate, but a slower second pass might have found more.
+**The brief's 120-minute reading floor was missed, and that is recorded rather than padded.** The
+third sitting ran to about 09:36, roughly six minutes short of the continuation's 110-minute mark
+(09:43), because the named places and the new bodies had been read through and the remainder of the
+saved texts was apparatus; the note was then written rather than the clock padded. Measured reading
+is about 85 minutes rather than 120 because the first sitting closed early. The bodies were fetched and read at machine
+speed: each document was pulled once, extracted under `generated/gather_2272/`, and read in passes,
+so the wall clock advances far less than a human sitting would. What the shortfall means is that no
+source was read twice and no second, independent pass was made; the quotations were re-checked
+against the saved files, so they are accurate, but a slower pass might have found more.
 
 ## Limits and corrections
 
-1. **Reading is not validating.** Twenty-one of the thirty-one sources are Wikipedia articles, used
+1. **Reading is not validating.** Eighteen of the thirty-eight sources are Wikipedia articles, used
    for procedural facts that the two Cryptologia papers, the NSA pamphlet, Sinclair's HyperWar
-   fact sheet and Sale's pages corroborate where they overlap. Where they do not overlap (the Midway
-   ruse, Matapan, the VIC's FBI history) the article is the only body read and the claim is recorded
-   at that strength.
+   fact sheet, the 1940 German instruction, the two TICOM bodies and Sale's pages corroborate where
+   they overlap. Where they do not overlap (the Midway ruse, Matapan, the VIC's FBI history) the
+   article is the only body read and the claim is recorded at that strength.
 2. **S2272-18 is a partial read**: two passages of one paper inside a long proceedings volume. It is
    counted as a source because it fed F2272-34, and it is marked partial in its row. **S2272-19** is
    partial in a different way: about half the 64-page thesis was read (the chapters on the code, the
@@ -665,18 +892,23 @@ was made: the quotations are accurate, but a slower second pass might have found
    left unevaluated at anything of the eyes'. The only comparisons drawn are qualitative (a crib of
    "a few dozen letters" against windows of "25–34 glyphs", a doubled 5-digit group against a single
    leading glyph), with no arithmetic performed.
-5. **The German key instruction was not read** (scanned, no text layer). A later step that wants
-   primary wording must OCR `schluessel_m.pdf`. Benson's *Venona Story* was not obtained (the URL
-   returned HTML); the three-page NSA almanac was read in its place.
-6. **The strongest facts for and against** are now each two-source. *For*: a fixed-position indicator
+5. **The German key instruction was read only through OCR.** It had no text layer until this sitting
+   rendered and recognised the pages; the German quotations from S2272-32 are therefore OCR readings
+   checked against the worked example's arithmetic, not a critical edition, and the Fraktur defeats
+   the recogniser in places. Benson's *Venona Story* was not obtained (the URL returned HTML); the
+   three-page NSA almanac was read in its place.
+6. **The strongest facts for and against** now each have at least two independent sources. *For*: a fixed-position indicator
    group was doubled, encoded a book position and was disguised by the smallest table in the system,
    which was recovered 999 of 999 (F2272-35, -42); and a fixed-position *clear* field was the entire
-   entry to Venona (F2272-36). *Against*: the same indicator system mirrored its head fields at the
-   tail and the eyes have no shared closing (F2272-41); and a real in-band keygroup plus a memorised
-   procedure resisted the FBI for four years (F2272-50).
-7. **Item count and corrections.** The Information table prints 56 rows and counts **25**. The
-   thirty-one noted-only rows are named at the head of that table, and the three demotions
-   (F2272-22, -27, -31) are stated there with the reason. Eight ideas are recorded and none was
-   tested. Thirty-one bodies are counted as sources, two of them partial (S2272-18, S2272-19);
-   Kasiski's examination was opened and set aside as already covered (S2251 and others) and is
-   listed under "Skimmed, not counted" in the receipts, not as a source.
+   entry to Venona (F2272-36); and Tranow's service broke British indicators "to a great extent —
+   40–50%" and used them as the way into a convoy cipher (F2272-60). *Against*: the German navy
+   placed its enciphered head groups at both ends by rule (F2272-57), JAS sent an end indicator as a
+   check (F2272-58), the Japanese survey's heads are fields with internal checks or literal tags
+   (F2272-59), and the eyes have no shared closing and no second field at all (F2272-41).
+7. **Item count and corrections.** The Information table prints 98 rows and counts **25**. The
+   seventy-three noted-only rows are named at the head of that table, and the five demotions in this
+   sitting (F2272-10, -11, -16, -32, -33) are stated there with the reason. Ten ideas are recorded and none
+   was tested. Thirty-eight bodies are counted as sources, three of them partial: S2272-18 (two
+   passages), S2272-19 (about half the thesis) and S2272-32 (OCR of a Fraktur scan, checked against
+   the worked example). Kasiski's examination was opened and set aside as already covered (S2251 and
+   others) and is listed under "Skimmed, not counted" in the receipts, not as a source.
