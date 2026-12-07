@@ -1,4 +1,4 @@
-# Step 2281, sixth sitting — receipts (2026-12-07 16:42–16:50 UTC)
+# Step 2281, sixth sitting — receipts (2026-12-07 16:42–16:46 UTC)
 
 Reading only. Three bodies, all new; no source already listed in `notes/gather/GATHER_2281.md`
 was re-read. No test, script, score, simulation, fit or key; no Eye input opened.

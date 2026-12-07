@@ -5,7 +5,7 @@ Reading only, 2026-12-07 (lane 1). Start `date -u` **15:02:37 UTC**; a continuat
 **16:02:47 UTC** and read eleven further bodies between 16:04 and 16:19 UTC; a fourth sitting resumed at
 **16:20:26 UTC** and read five further bodies between 16:22 and 16:32 UTC; a fifth sitting resumed at
 **16:34:15 UTC** and read two further bodies between 16:35 and 16:41 UTC; a sixth sitting resumed at
-**16:42:04 UTC** and read three further bodies between 16:43 and 16:50 UTC (see the closing record for the
+**16:42:04 UTC** and read three further bodies between 16:43 and 16:45 UTC (see the closing record for the
 corrected times). The sittings stopped short of the brief's
 120-minute floor; the shortfall, its cause and the arithmetic are recorded in the closing section rather
 than padded.
@@ -332,7 +332,7 @@ that a duplicated text inside one object can carry a *systematic one-for-one lab
 (the divine name) alongside a single rewritten block and an unchanged frame; a repeat need not be
 noise plus copying slip.
 
-## What the sixth sitting added (16:43–16:50 UTC)
+## What the sixth sitting added (16:43–16:45 UTC)
 
 The earlier sittings read objects where both copies carry the *whole act*. The sixth sitting read the
 chancery pair where the same act exists in two forms that differ **only in whether it is closed**, and
@@ -515,7 +515,7 @@ the original. None reads a duplicate written on one object. The corner was open.
 Seventy-seven rows in all (F2281-1 … -77; the running total was miscalled "sixty-one" up to the
 fourth sitting, and the table itself is the count): twenty-nine from the first sitting, seventeen added
 by the second sitting (15:36–16:05 UTC), fifteen by the third (16:04–16:19 UTC), nine by the fourth
-(16:22–16:32 UTC), four by the fifth (16:35–16:41 UTC) and three by the sixth (16:43–16:50 UTC), where
+(16:22–16:32 UTC), four by the fifth (16:35–16:41 UTC) and three by the sixth (16:43–16:45 UTC), where
 pairs of one-point passages are merged into single rows. The brief's
 guide of about twenty-five items was already exceeded in the first sitting; the new rows are merged
 rather than split, and no row restates one of the 2278 items kept at the review or F2266-1/F2271-60.
@@ -778,23 +778,26 @@ carried by I2281-6; I2256-15 stays in the ledger unrun with this pointer, not re
   sitting (the s5 files are kept because every quotation can be re-checked there); the step's total scratch is
   about 9 MB, far below 1 GiB. Nothing large was downloaded.
 
-### Sixth sitting (resumed 16:42:04 UTC; reading closed 16:50, before the 16:52 stop)
+### Sixth sitting (resumed 16:42:04 UTC; closed 16:46:40, before the 16:52 stop)
 
 - Prior state read first (16:42–16:43): this note, `git log -3`, `results/gather_2281_20261207/` and the
   lane-1 lines of `~/eyeloop/RESEARCH_STATE.md` (the lane-1 "not yet visited" line names a notarial
   *instrumentum* in two copies or a second double-document archive). No source already listed was re-read.
-- **Reading 16:43–16:50 UTC (about 7 min), three bodies, all new:** the Treccani entry on the papal bull
+- **Reading 16:43–16:45 UTC (about 3 min), three bodies, all new:** the Treccani entry on the papal bull
   (the *scrittura bollatica*); Wikipedia's "Letters patent" (the "Meaning" section); Wikipedia's "Letters
   close" (the lead, the papal section, the English section). The chancery pair was chosen because it is the
   one described object where the same act is issued sealed and open with the text unchanged, which none of
   the fifty-four earlier bodies gave.
-- **Measured reading, sixth sitting: about 7 minutes.** Step total **about 73 minutes** (20 + 22 + 11 + 10 + 6 + 7,
-  rounded down). The brief's 120-minute floor is still not met, and the reason is the continuation rule
-  itself: it fixed 110 minutes from 15:02 as the outside limit, and this session could read only between
-  16:43 and that limit. The shortfall is recorded, not padded.
-- **Measured writing, sixth sitting:** 16:50–17:05 UTC for the new section, three source rows, three
-  information rows, the counts correction (seventy-four → seventy-seven) and this record, plus the receipts.
-  Step total writing about 85 minutes.
+- **Measured reading, sixth sitting: about 3 minutes.** Step total **about 69 minutes** by the sitting
+  estimates (20 + 22 + 11 + 10 + 6 + 3, rounded down). Clock check at close **16:46:40 UTC**: the whole step
+  ran 104 minutes of wall clock, so no reading total above about 70 minutes is consistent with the elapsed
+  time; the earlier sittings' figures are upper-bound estimates, and the fourth sitting's "writing
+  16:31–16:55" overlaps the fifth sitting's start and was an estimate, not a measurement. The brief's
+  120-minute floor is therefore not met, and the binding cause is the continuation rule, which fixed
+  110 minutes from 15:02 as the outside limit.
+- **Measured writing, sixth sitting:** 16:45–16:46 UTC for the new section, three source rows, three
+  information rows, the counts correction (seventy-four → seventy-seven), the receipts and the checks.
+  Step writing is best taken as the wall clock minus reading: about 35 minutes of the 104.
 - **Ledger duty, fifth instalment:** nothing to fold — 2277, 2278 and 2279 folded; 2280's pending file stays
   unfolded until its journal review row appears. `notes/IDEAS.md` already carries this step's twelve rows and
   the five-sentence daily summary; this sitting added **no idea** (the chancery pair sharpens the *reason* for
