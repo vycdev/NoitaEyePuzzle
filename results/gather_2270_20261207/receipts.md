@@ -137,10 +137,13 @@ record's main weakness. Splitting the elapsed span by what was actually happenin
 - note and pending-row drafting, and the record-duty edit: about **32 minutes**.
 
 **The 120-minute reading floor was not met; the shortfall is about 53 minutes and is recorded here
-rather than padded.** The whole step ran from 07:53:57, was interrupted at 09:06 and resumed at
-09:14:30, and closed about 09:55. On resumption the two new bodies were read from 09:14:30 to about
-09:31 (17 minutes), and the note was extended and re-checked from 09:31. The wall-clock total is the
-hard measure; the split is an attribution of it. The cause is not a shortage of material but the
+rather than padded.** The whole step ran from 07:53:57, was interrupted at 09:06, resumed at 09:14:30,
+interrupted again at 09:37, resumed at 09:39:53, and closed about 09:50. On the first resumption the
+two new bodies were read from 09:14:30 to about
+09:31 (17 minutes), and the note was extended and re-checked from 09:31. The third sitting read no new
+body: every named place in the brief was already covered and every open route already refused or
+exhausted, and the brief's reading marker (110 minutes after 07:53) fell at 09:43. The wall-clock total
+is the hard measure; the split is an attribution of it. The cause is not a shortage of material but the
 shape of the work: the bodies
 were read by targeted extraction from PDF/OCR text (the handbook alone is 690 pp.), and the many
 refusals consumed time that would otherwise have been reading. This note therefore claims breadth
@@ -151,6 +154,21 @@ refusals consumed time that would otherwise have been reading. This note therefo
 - Start 07:53:57 UTC; the clock samples bounding the whole step are listed in section 7.
 - No external post, no login, no download requiring a login, no game process, no power or event-log
   access, no persistent setting change, no contact with any person.
-- Close-out samples for the resumed sitting: 09:14:30 (resume), 09:26:36, 09:30:54, 09:35:51 (commit),
-  09:36:36 (push). Reading stopped at 09:36, seven minutes before the 09:43 marker, because the two new
-  bodies and their references were exhausted; the remaining minutes went to the record checks.
+- Close-out samples for the resumed sittings: 09:14:30 (first resume), 09:26:36, 09:30:54, 09:35:51
+  (commit), 09:36:36 (push), 09:39:53 (second resume), 09:43 (reading marker), 09:50 (close). Reading
+  stopped at 09:36, seven minutes before the 09:43 marker, because the two new bodies and their
+  references were exhausted; the remaining minutes went to the record checks and the close-out.
+- Third sitting, 09:39:53–09:50: no source re-read and no new body fetched; the note header and time
+  sections were corrected to record the second interruption, the artifact-budget check was run, and
+  the changes were committed and pushed.
+
+## 9. Artifact-budget check (09:42 UTC)
+
+```
+$ ~/eyeloop/venv/bin/python scripts/check_artifact_budget.py
+Staged results: 1 files; new 0 bytes; largest 11,397 bytes.
+PASS: artifact budget (metadata only; historical unchanged blobs not inspected).
+```
+
+The staged set is the note and this receipts file; nothing under `results/` grew in size (the edit is
+textual), and no generated body is staged.

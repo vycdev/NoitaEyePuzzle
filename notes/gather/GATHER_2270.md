@@ -9,9 +9,11 @@ Start `date -u` **2026-12-07 07:53:57 UTC**. Downloads under ignored `generated/
 compact receipts under [`results/gather_2270_20261207/`](../../results/gather_2270_20261207/).
 Reading and writing minutes, measured separately, are in [Time](#time).
 
-The step was interrupted at 09:06 and resumed at 09:14 on the same day; the continuation read two new
-documents (S2270-10, -11) and added five items and two ideas. Nothing from the first sitting was
-re-read.
+The step was interrupted at 09:06 and resumed at 09:14 on the same day; that continuation read two new
+documents (S2270-10, -11) and added five items and two ideas. It was interrupted a second time at 09:37
+and resumed at 09:39:53; that third sitting found every named place in the brief already read and every
+open route already refused or exhausted, so it read no new body (the brief's own reading marker, 110
+minutes after 07:53, fell at 09:43) and spent its minutes on the record checks. Nothing was re-read.
 
 **Counts:** 11 source rows (eleven distinct documents, read in full or in large part), 34 information
 items, 10 unrun ideas.
@@ -591,18 +593,20 @@ main weakness: the split below is by what was actually happening, not by clean s
 | interruption | 09:06–09:14 | session ended; resumed at 09:14:30 with the note re-read, no source re-read |
 | continuation reading | 09:14:30–09:31 | Howe–Windram review; Bamberg route found and Geissbühler read in full; Schöller review refused at Cloudflare |
 | continuation drafting | 09:31–09:37 | the new stage-3 block, five items, two ideas, the edits to answer and limits |
-| final checks | 09:31–09:36 | receipts, artifact budget, commit, push |
+| second interruption | 09:37–09:39:53 | session ended again; resumed with the note re-read |
+| third sitting | 09:39:53–09:50 | no new body available or reachable within the brief's 09:43 reading marker; the time went to closing checks (artifact budget, receipts, commit, push) |
 
-Split of the whole step (from the 07:53:57 start sample to the 09:36 close-out sample; 103 minutes elapsed): **reading about
-67 minutes** (the first sitting's 50 plus 17 on resumption: Geissbühler read in full, the Howe–Windram
-section read twice, metadata checked), fetching and refusals about 15, drafting and bookkeeping about
-32. **The 120-minute reading floor was not met; the shortfall is about 53 minutes and is recorded
-rather than rounded up.** The figures are conservative: the clock samples bound the total, and the
-split is an attribution of that total, not an independent measure. The material was not lacking — the
-handbook alone is 690 pages — but the bodies were read by targeted extraction from OCR and PDF, and
-about two dozen fetch targets refused or timed out. The exact sample list is in the receipts file. Reading stopped at 09:36, seven minutes before the
-continuation's 09:43 marker, because the two new bodies and their references were exhausted; the
-remaining time went to the record checks instead.
+Split of the whole step (from the 07:53:57 start sample to the close-out sample; about 116 minutes
+elapsed): **reading about 67 minutes** (the first sitting's 50 plus 17 on resumption: Geissbühler read
+in full, the Howe–Windram section read twice, metadata checked), fetching and refusals about 15,
+drafting and bookkeeping about 34. **The 120-minute reading floor was not met; the shortfall is about
+53 minutes and is recorded rather than rounded up.** The figures are conservative: the clock samples
+bound the total, and the split is an attribution of that total, not an independent measure. The
+material was not lacking — the handbook alone is 690 pages — but the bodies were read by targeted
+extraction from OCR and PDF, and about two dozen fetch targets refused or timed out. The exact sample
+list is in the receipts file. Reading stopped at 09:36, seven minutes before the continuation's 09:43
+marker, because the two new bodies and their references were exhausted; the remaining time went to the
+record checks and, after a second interruption, to the close-out.
 
 ## Limits
 
