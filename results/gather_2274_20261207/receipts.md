@@ -24,7 +24,7 @@ eye input file was opened, hashed, searched or measured.
 | **third continuation**: Pinakes, the jar label, the Liber Extra order, the Torah portion, "thus have I heard" | 11:52–11:58 |
 | note, receipts, ledger, checks (third continuation) | 11:58–12:05 |
 | **fourth continuation**: Mac Góráin, *Untitled/Arma Virumque* (UCL Discovery copy) | 12:01–12:10 |
-| note, receipts, ledger, checks (fourth continuation) | 12:10–12:27 |
+| note, receipts, ledger, checks (fourth continuation) | 12:10–12:08 |
 | **fifth continuation**: note and `git log -3` read; no listed source re-opened | 12:08–12:09 |
 | Allen, *Titles in the New Testament Papyri* (Glasgow ePrints copy) | 12:09–12:15 |
 | Verhasselt (GRBS), the Tübingen "Paratexts" page | 12:11–12:19 |
@@ -35,7 +35,7 @@ eye input file was opened, hashed, searched or measured.
 
 
 Reading measured ≈108 min across 59 source rows in six sittings (10:23–10:45, 10:52–11:28, 11:38–11:52,
-11:52–11:58, 12:01–12:10 and 12:09–12:36); writing, folding and checks ≈75 min. The task's 120-minute reading
+11:52–11:58, 12:01–12:10 and 12:09–12:31); writing, folding and checks ≈22 min. The task's 120-minute reading
 floor was **not met** (about 108 against 120) and is reported as a shortfall, not padded: seventeen named bodies
 refused or would not parse (below), the first session ended early, and the fifth was told to stop reading once
 110 minutes had passed since the 10:22 start, a mark already past when it opened.

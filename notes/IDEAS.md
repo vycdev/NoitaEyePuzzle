@@ -1,13 +1,14 @@
 <!-- Step 2274 rows, lane 1, 2026-12-07. Reading only: no test, score, fit or measurement was run. -->
 
-**Daily summary, 2026-12-07 (step 2274, lane 1).** I read fifty-seven public pages about how books,
+**Daily summary, 2026-12-07 (step 2274, lane 1).** I read fifty-nine public pages about how books,
 documents and chants come to be known by their opening words, and about the indexes that list texts that
 way, from a manuscript-description standard and an incunabula glossary through an English verse index, the
 Latin incipit index and the chant databases, to a canon-law citation rule, a papal chancery and its
 registers, the Greek and Roman bookroll, a Sumerian tablet of compositions cited by their first lines, the
 first library catalogue, a painted Roman jar label, a named weekly Torah portion and the Buddhist "thus have
-I heard", ending with a study of book-ends in Greek papyri and a project that catalogues every title in the
-Greek New Testament manuscripts. The sources disagree by design, because cataloguing standards call the
+I heard", ending with a study of book-ends in Greek papyri, a project that catalogues every title in the Greek New
+Testament manuscripts, the Coptic titles of the New Testament codices and a study of one late-Latin poet's
+titles. The sources disagree by design, because cataloguing standards call the
 opening the first words of the text itself and keep the heading separate, while manuscript and early-print
 usage calls the opening formula a heading that carries title and author, and the oldest rolls carried no
 title at the front at all. The clearest findings are about place and hand rather than wording: the name

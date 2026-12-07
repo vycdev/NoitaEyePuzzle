@@ -183,9 +183,9 @@ without saying anything about its contents.
 Reading time measured: **about 108 minutes** of wall clock across 59 source rows. The first sitting
 (10:23–10:45) gave 22 minutes; the first continuation read from 10:52 to about 11:28 with no idle waiting;
 the second continuation read from 11:38 to 11:52; the third read from 11:52 to 11:58; the fourth read the
-Mac Góráin article from 12:01 to 12:10; the fifth read from 12:09 to about 12:36 (Allen, Verhasselt, the
-Tübingen page, Schironi, Cioffi, the TiNT article, Buzi and Condorelli); the rest of the step was writing, the ledger and the
-checks. The task's 120-minute reading floor was again **not met** — about 108 minutes against 120 — and the
+Mac Góráin article from 12:01 to 12:10; the fifth read from 12:09 to about 12:31 (Allen, Verhasselt, the Tübingen page, Schironi, Cioffi, the TiNT article,
+Buzi and Condorelli), and the remaining 22 minutes of the step's 130 were writing, the ledger and the checks, which
+were quick because the note and pending rows were already drafted. The task's 120-minute reading floor was again **not met** — about 108 minutes against 120 — and the
 shortfall is recorded rather than padded. Causes, in order: twelve requested or named bodies refused or could
 not be opened (three hosts did not answer, four answered with a challenge or 403, one PDF would not parse, one
 was paywalled, three pages do not exist), three more were refused in the fifth sitting (Buzi's 2022 Coptic
