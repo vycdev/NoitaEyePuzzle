@@ -1,3 +1,19 @@
+<!-- Step 2274 rows, lane 1, 2026-12-07. Reading only: no test, score, fit or measurement was run. -->
+
+**Daily summary, 2026-12-07 (step 2274, lane 1).** I read fifteen public pages about how books and documents used
+to be named by their first few words — the opening words called the incipit — and about the indexes that list texts
+that way, including a manuscript-description standard, a national library's exhibition glossary, an English verse
+index, the large Latin incipit index, the chant databases, a hymn-revision project, and the old canon-law citation
+rule. They disagree on one basic point: the cataloguing standard calls the opening the first words of the text
+itself and keeps any heading separate, while the manuscript and early-print usage calls the opening formula a
+heading that carries the title and the author. Every index I read uses the opening only as a way in, and always
+adds something outside the text — a shelf number, an author, or a number — because an opening on its own stops
+telling two similar texts apart. The clearest sign of that is small: the chant index had to make a special
+exception for chants that begin with the same word "Alleluia", because otherwise they would all sort together, and
+when a pope rewrote the hymns in 1632 the old openings stopped working until the index invented a linking number.
+Nothing readable appeared and no eye file was opened; the next reading step is the two studies the bibliography
+named but did not supply, starting with Sharpe's book on identifying medieval texts.
+
 <!-- Step 2271 rows, lane 1, 2026-12-07. Reading only: no test, score, fit or measurement was run. -->
 
 **Daily summary, 2026-12-07 (step 2271, lane 1).** I went to the place where one text is actually sent to many
@@ -55,6 +71,104 @@ keyed to producer or rank, never a sentence of the message.**
 | T2271-11 | What does a register do instead of writing the shared text again? | **It points**: "ut in prima, usque in finem" with seven consecutive copy-notes; "etc. ut supra" inside a quoted letter; 38 "Mem. quod … sub dato eodem" memoranda for related acts | 3 devices, 1 seven-copy chain |
 | T2271-12 | How does a working form mark what varies? | **Inside the text**: the 1687 writ book prints "nobis vel mihi", "nostras vel meas", "fecimus vel feci" and "Dat. … tali die & tali anno, &c."; its specimen writes the royal style in full and each party as one letter | 420 *tali*, 8,903 *&c.* |
 | T2271-13 | Does the chancery's own form book change its openings at the head or after it? | **At the head**: each superscription varies only the vocative-plus-rank and carries the rest by "etc." ("Domino piissimo, etc."; "Dilectissimo fratri, etc."), and every close is tabulated as carefully — so a rank frame diverges first and has a shared tail, the reverse of the eyes | 345 "etc." and 132 *ille* in Rozière's volume |
+
+# Step 2274 — texts known by their opening words: incipit, index, and the title that is not a message
+
+Reading only. Full note with links, quotations and read scope: [GATHER_2274](gather/GATHER_2274.md); receipts in
+`results/gather_2274_20261207/`. **18 source rows, 25 counted information items and 8 unrun ideas**; 8 Tier 1 rows
+below. Measured wall-clock reading about 26 minutes across fifteen bodies (10:26–10:52 UTC); the brief's
+120-minute floor was missed and that is recorded, not padded. Nothing was run and no eye input was opened, hashed,
+searched or measured.
+
+The answer in one line: **a text is known by its opening when it has no title, when the opening is the most stable
+part across copies, and when a community has agreed to cite it so — but every index read adds a second key outside
+the opening, so a heading shared by all nine members can name the work and still cannot identify any one copy.**
+
+## Tier 1 rows (gathered — no test run)
+
+| ID | Question | Result | One numerical line |
+| --- | --- | --- | --- |
+| T2274-1 | Does the record already hold the incipit corner? | **NO**: `incipit` and `initium` are absent from the ledger and every gather note; only the ordinary word "title" and GATHER_2271's register repeat | 8 terms, 145 files screened |
+| T2274-2 | Is an incipit the text or a heading? | **Both definitions coexist**: the description standard says "opening words of the text proper, exclusive of any rubric"; the incunabula glossary says the incipit is "followed by the title … and information on the author" and is "independent from the text" | 2 definitions, 1 Bodleian example |
+| T2274-3 | How does an incipit index order and separate entries? | **Alphabetically by a normalised opening**, with near-identical openings kept as separate records and slotted in by sub-decimal number plus a "See" link | DIMEV: ~6,889 whole + ~100 sub-decimal; 3 linked pairs |
+| T2274-4 | What must an entry carry besides the opening? | author, title, subjects, versification, shelfmark, and both the first and last lines of each witness | 2 DIMEV records, 1 Latin manual |
+| T2274-5 | In liturgy, is the opening the title? | **Yes**: chants are named and alphabetised by their first words; identity is text-plus-genre, copies hang off a base number by a typed suffix | 826 introits; 4 suffix types |
+| T2274-6 | How is a decretal cited if it is known by its opening? | by **number**: "c. Odoardus, X, III, 23" — book, title, chapter — with an alphabetical index of introductory words to recover the number | 1 citation rule, 1 example |
+| T2274-7 | Can a revised opening stop identifying the text? | **Yes**: Urban VIII's 1632 hymns were rewritten and a variant-numbering framework had to reconnect revised text to old chant | 1 project, 1 revision |
+| T2274-8 | Is a shared opening ever sufficient identity? | **NO** in any body read: the second key is always outside the text, and an opening-ordered index had to except a leading "Alleluia" | 5 independent devices |
+
+## Ideas (I2274-1…-8, all unrun)
+
+| ID | Hypothesis | Prediction about glyph 66, the splits or the aligned windows | Rough cost | Status |
+| --- | --- | --- | --- | --- |
+| I2274-1 | Rubric-or-text: a heading is not bound by the text's own statistics. | A shared run that is *more* regular than the bodies — no adjacent equals where the bodies avoid them, or flatter counts — fits the heading; if it obeys both rules it fits the first line. | 30 min, positions and types only | unrun |
+| I2274-2 | Insufficient name: a name shared by all members identifies none, so indexes add an outside key. | If the shared head is a name, some discriminator outside the glyph stream must exist for the nine (a panel or place index, or the distinct c0). | 20 min, published positions only | unrun |
+| I2274-3 | The formulaic-opener exception: an opening-ordered index had to except a leading "Alleluia". | The discriminating material should begin immediately after the fixed run, not inside it; divergence inside the shared run counts against the formula reading. | 1 h, positions only | unrun |
+| I2274-4 | Several incipits per work: a prologue or quoted lemma gives a work a second opening. | There should be a second seam *before* the shared run as well as after it; one seam only fits a set that starts at the text proper. | 1 h, positions only | unrun |
+| I2274-5 | The explicit as fallback: indexes record the end because beginnings are lost or shared. | Cross-branch equality should rise toward the tail and be highest just where the heads diverge. | 45 min, positions only | unrun |
+| I2274-6 | The revision break: a rewritten opening destroys the identifier. | Two openings across the nine would mark a revision inside the set; a single opening is evidence against one. | 30 min, positions only | unrun |
+| I2274-7 | The mid-phrase test: an incipit is most obviously not a title when it stops inside a grammatical unit. | A split at 2, 5, 9 or 20 falling inside a glyph "word" favours the incipit; a clean boundary favours the title. | 1–2 h, needs a declared word prior | unrun |
+| I2274-8 | The address analogue: decretals are known by two words but cited by number. | If the nine are one work in nine copies, only a positional key should separate them, with no glyph-level difference inside the shared run. | 15 min, positions only | unrun |
+
+## Folded from step 2270 (lane 3) — seven accepted rows, one correction, none run
+
+Folded 2026-12-07 by lane 1 and the pending file deleted. The task named **I2270-2, -7 and -9** as struck; -9 is
+merged into -4 and is not carried separately. **Correction carried into the record:** I2267-3 predicted that
+exemplar switches fall at clean physical boundaries. It is refuted *as a rule* — the bodies read at step 2270
+locate switches inside continuous text with no physical mark, and one at a quire join where the join does not
+prove the switch — and it is replaced by **I2270-1**, the alignment test. Provenance:
+[GATHER_2270](gather/GATHER_2270.md). Nothing was run.
+
+| ID | Hypothesis | Prediction about the published glyphs | Rough cost | Status |
+| --- | --- | --- | --- | --- |
+| I2270-1 | The alignment test: each East–West block boundary is classified against documented structure (header, reset, reading direction, panel edge). | A boundary that cuts across a documented feature is a hand or format change; one that coincides is a candidate source change — the reverse of I2267-3, so it can refute it. | 1 h, published maps only | unrun |
+| I2270-3 | The per-segment affinity profile: record the range across segments, not the mean. | A mixed message shows a wide range of per-segment affinity where a clean one is flat; the range screens, it does not locate. | 2 h | unrun |
+| I2270-4 | Seam marks, with duplicate-passage seam merged in: a source change often left a seam (restated material, an end-formula, a correction, a siglum, a twice-copied stretch). | A boundary carrying a duplicated or partly erased restatement is a source seam; one with no seam and no accessory is more likely a hand or layout change. Nearest prior: I2267-6 (drift spikes at seams); this row tests seam *evidence*, not drift. | 1 h | unrun |
+| I2270-5 | The form-pair ratio step: two interchangeable forms, their ratio per segment, other messages as baseline. | A source change gives a step the other messages do not share; a hand change gives a step that cuts across content divisions. | 2 h | unrun |
+| I2270-6 | Detect by removal: drop one message at a time and measure cross-message contradiction against a permutation null over the nine. | A genuinely mixed message lowers contradiction more than any single removal should by chance. | 2 h | unrun |
+| I2270-8 | The apparatus-offset check: an accessory that is itself numbered or positioned may be displaced by a fixed amount in one group. | A shared one-place-early displacement is a copied accident and marks descent, where a change of wording alone marks only a redaction. | 1 h | unrun |
+| I2270-10 | The one-word retouch: a second exemplar can show as one replaced symbol rather than a block. | A message edge corrected against a second source shows one disagreement with the rest of the aligned set while its neighbours show none. | 2 h | unrun |
+
+## Folded from step 2271 (lane 1) — eleven accepted rows, none run
+
+Folded 2026-12-07 by lane 1 and the pending file deleted. **I2271-7** (frame plus substitution skeleton) is struck
+as merged into I2271-1 and **I2271-11** into I2271-6. Provenance: [GATHER_2271](gather/GATHER_2271.md). Nothing
+was run. I2271-2 (the shared 66 as an *incipit*) is the row step 2274 was sent to test on the reading side; it is
+kept unchanged and no new reading of the eyes was made for it.
+
+| ID | Hypothesis | Prediction about the published glyphs | Rough cost | Status |
+| --- | --- | --- | --- | --- |
+| I2271-1 | The nine are one letter issued to nine recipients, so divergence after the shared opening is per-recipient detail. | At each split (2, 5, 9, 20, 24, after 66) the divergent stretch should be short and slot-like with common material around it; clause-length unrelated divergence at the first split refutes it. | 2 h, positions and types | unrun |
+| I2271-2 | The shared 66 glyphs are an *incipit*, the text's name, not its message. | The first divergent glyph should begin the body and no branch should carry a second title-like run; a repeat of the shared run mid-body argues for a refrain. | 1.5 h, positions only | unrun |
+| I2271-3 | The shared 66 are a frame keyed to the *producer* (issuer formula plus greeting). | No rank or relation variation inside the shared stretch; a variable slot filled differently across branches makes it a recipient frame. | 1 h, positions only | unrun |
+| I2271-4 | The eyes follow the *littera* shape — fixed head, no fixed close. | No shared run at the tails, and closing-like short material after the last split; a shared closing run moves the reading to the letter model. | 1 h, positions only | unrun |
+| I2271-5 | The chancery blank for an addressee should leave one placeholder glyph recurring where names sit. | One glyph or a two-glyph run recurs at the first divergence in all nine with different following material; a different glyph per branch argues against a placeholder. | 1.5 h, positions only | unrun |
+| I2271-6 | "The like" copies vary in per-recipient quantities, so a copy set shows numeric-looking short variants at the divergence. | Divergent stretches one to three glyphs long and of one visual type; long mixed-type divergence fits nine different letters, not one copied. | 2 h, positions and types | unrun |
+| I2271-8 | A relation-keyed greeting gives at most a few opening variants, as papal letters give two or three by rank. | Exactly one variant exists, so either all nine are one rank class or the opening is not an address; two or three would be the rank-class signature. | 30 min, positions only | unrun |
+| I2271-9 | Copies of one act made in one sitting share one date and one dispatch. | Date-, place- or signature-like material should be the most similar across branches; a markedly different tail in each branch argues against one dispatch. | 1 h, positions only | unrun |
+| I2271-10 | The genre's phrase asserts manner, not verbal identity, so a lone substitution inside the shared run is a copyist's alternative. | The branches agree again immediately after a lone substitution, and its glyph recurs in the same word elsewhere. | 1 h, positions only | unrun |
+| I2271-12 | The shared head may be a producer's *list* of frames rather than one letter's opening. | The shared 66 should hold two to nine short recurring runs with gaps, one per rank; no internal repetition fits a single frame. | 1.5 h, positions only | unrun |
+| I2271-13 | A rank-tabulated superscription varies at its *first* words and keeps the rest by "etc."; the eyes keep the head and vary after it. | The nine should differ inside the first few glyphs and agree after; identity through 66 and divergence after fits one copied text, not a rank-keyed address — the reverse test of I2271-8. | 1.5 h, positions only | unrun |
+
+## Folded from step 2272 (lane 2) — eleven accepted rows, none run
+
+Folded 2026-12-07 by lane 1 and the pending file deleted. **I2272-8** (the crib the maker certainly used) is
+struck as merged into I2272-3. Provenance: [GATHER_2272](gather/GATHER_2272.md). Nothing was run. The struck row
+is the one this fold was told to drop; no other change was made to its wording.
+
+| ID | Hypothesis | Prediction about the published glyphs | Rough cost | Status |
+| --- | --- | --- | --- | --- |
+| I2272-1 | Routine text versus key field: if the shared opening is routine text, agreement is ordinary equal plaintext. | Later windows show routine prose with variants — scattered near-agreement, abbreviation- or substitution-like differences, no relation among agreeing cells — and, if a key field, the opposite. | 1–2 h, published counts only | unrun |
+| I2272-2 | The clear table-index head, as in the U-boat short weather signal's one unenciphered letter. | If the first glyph is such an index it is not plaintext, a shared first glyph means a shared start state, and the head's label inventory is smaller and more regular than the body's. | 2–3 h, census against matched synthetics | unrun |
+| I2272-3 | The ritual sentence from outside: a routine report's content was recoverable from an independent channel, which made the crib free. | One candidate sentence from the game's published text or lore, encoded under a simple substitution, reproduces the agreement cells far better than a length- and frequency-matched random sentence; candidate list frozen first. | 3–4 h | unrun |
+| I2272-4 | A derived symbol in every group, as in the Blue Code's check symbol. | For a prespecified group length of 3–6 and one modulus, one residue class is reproducible from the rest of its group far more often than in frames without a check, and windows start on group boundaries more often than chance. | 3–4 h, synthetic first | unrun |
+| I2272-5 | The doubled pointer, as JN-25's indicator repeated near the end. | A second field with the same value sits at a fixed tail offset, and the nine heads alone determine the pointer's disguise table. | 2 h | unrun |
+| I2272-6 | The garble-check head: a sum check on the head proved "a major weakness once it was recognised". | The first glyph is a deterministic function of the next few under some relabelling, recoverable from nine heads with no body broken, far more often than in matched random heads. | 3 h, synthetic first | unrun |
+| I2272-7 | Tag or field: `LA`-code telegrams could be named from their first two letters, and discriminants were fixed labels before the text. | If glyph 66 is a tag it occurs only at the heads and bears no relation to its neighbours; if an indicator or check it is related to them or repeated at the tail. | 1 h, position counts only | unrun |
+| I2272-9 | A field, not a cell: every documented head carrying a value is a fixed-length field, and the only one-character head varies and indexes a table. | If the first cell is an indicator, its field boundary should show as a fork at a fixed position and the field should be several cells long with an internal relation. | 1 h to tabulate; 2 h on synthetics | unrun |
+| I2272-10 | The buried pointer: a book cipher's indicator was "buried in the text" while the head named only the book. | If the opening is text, a buried state pointer at a fixed offset from a group boundary should be predicted by the head value; the head-pointer reading predicts no later dependence. | 2–3 h, synthetic first | unrun |
+| I2272-11 | Authenticator, not key: what matters is the defined variation, as SOE's deliberate errors. | Bodies sharing a fork pattern share it exactly at 2, 5, 9, 20 and 24 and differ elsewhere, which is a fixed form with substituted words and not independent key material. | 2 h, three synthetic corpora | unrun |
+| I2272-12 | Label from a small inventory: literal head tags came from a small named set, while an address is constant for a whole net. | The two readings differ in whether position 1's value ever changes within one corpus. | 2 h, synthetics | unrun |
 
 ## Folded from step 2266 (lane 2) — eighteen accepted rows, none run
 
