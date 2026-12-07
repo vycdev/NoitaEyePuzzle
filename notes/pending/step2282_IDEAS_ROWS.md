@@ -4,8 +4,8 @@ Lane 3, 2026-12-07, read-only gathering ("Fifteen letters for four gospels: what
 actually marked"). Full note: `notes/gather/GATHER_2282.md`; receipts:
 `results/gather_2282_20261207/RECEIPTS.md`. Lane 1 folds these into `notes/IDEAS.md`; this is the only pending
 file this step touched and lane 3 folded nothing. Measured with `date -u`: start **16:07:49 UTC**, reading
-closed **about 17:34 UTC**. Reading about **60 minutes** by the wall clock (the brief's 120-minute floor was
-short by about an hour; recorded, not padded — this run twice mistook local file times, two hours ahead of
+closed **about 17:39 UTC**. Reading about **72 minutes** by the wall clock (the brief's 120-minute floor was
+short by about three quarters of an hour; recorded, not padded — this run twice mistook local file times, two hours ahead of
 UTC, for `date -u` readings), fetching and refusals about **18 minutes**, and drafting about **25 minutes**,
 inside the three-hour limit. Nothing was run: no test, script, score,
 simulation, fit, family narrowing or key, and no eye input file was opened, hashed, searched or measured.

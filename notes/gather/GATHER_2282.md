@@ -175,7 +175,11 @@ limit of this stage: the code itself is documented only by its maker.
 ## Stage 4 — another membership-coded apparatus (16:50–17:05 UTC)
 
 **S2282-3** — SBL, *A User's Guide to the Nestle-Aland 28* (2024), open PDF, 80 pp. Read §2.4 "Positive and
-Negative Apparatus", §2 "Dealing with Lacunae", and the Appendix I description.
+Negative Apparatus", §2 "Dealing with Lacunae", §3.2 "Limitations", and the Appendix I description. One further
+point from §3.2 bears on the comparison: the editors "do not provide a comprehensive list of all known variants
+… They only intend to document the readings of certain manuscripts at a selection of places" (pp. 48–49), so a
+reading-siglum code is *selective* by design, where Osiander's letters are exhaustive — every stretch of his
+text carries a value.
 
 * **Where the key is printed.** In the introduction (46*–88*) and in the loose insert; the witness list is
   Appendix I, four columns (number, century, library, contents). There is no letter code: sigla are manuscript
@@ -192,6 +196,12 @@ Negative Apparatus", §2 "Dealing with Lacunae", and the Appendix I description.
 * Appendix I also records the *growth* of a vocabulary: majuscules were once named by letters "at a time when
   so few majuscules were known that the letters of the alphabet seemed sufficient"; with more than three
   hundred, each now carries a number beginning with zero.
+
+One sentence from the annotations belongs with the answer: the evangelists never differ "in rebus … verum etiam
+in ordine rerum" except where a single author repeating the same thing could invert the order without suspicion
+of error — and he then names four small acts done at once (the two thieves, the title on the cross, the division
+of the garments, the mockery of passers-by) whose true order is genuinely uncertain (p391). So even he grants a
+class of passages where order is not recoverable; the code simply does not try.
 
 **S2282-4** — HAB, `diglib.hab.de/edoc/ed000218/download/page-608.pdf`, a reference entry on the
 Evangelienharmonie (p. 608). Quotes the 1537 title in full, dates the reprints ("oft nachgedruckt und
@@ -322,10 +332,10 @@ carry order and doubt.
 
 ## Clock and counting
 
-* 16:07:49 start (`date -u`); clock checks at 16:25, 16:44, 17:04, 17:16, 17:22, 17:25, 17:28, 17:31, 17:34. Stage 0 closed 16:10. Stage 1 closed 16:26. Stage 2 closed 16:35. Stage 3 closed 16:50. Stage 4
-  closed 17:05. Stage 5 closed 17:34.
-* Reading by the wall clock, bodies only, fetching and refusals excluded: about **60 minutes**. **The
-  120-minute reading floor was not met**, short by about an hour, and that is recorded rather than padded.
+* 16:07:49 start (`date -u`); clock checks at 16:25, 16:44, 17:04, 17:16, 17:22, 17:25, 17:28, 17:31, 17:34, 17:39. Stage 0 closed 16:10. Stage 1 closed 16:26. Stage 2 closed 16:35. Stage 3 closed 16:50. Stage 4
+  closed 17:05. Stage 5 closed 17:39.
+* Reading by the wall clock, bodies only, fetching and refusals excluded: about **72 minutes**. **The
+  120-minute reading floor was not met**, short by about three quarters of an hour, and that is recorded rather than padded.
   Cause, named: this run twice mistook the Mac's local file timestamps (two hours ahead of UTC) for `date -u`
   readings, so the true elapsed time was hidden until 17:04 and again at 17:22; the reading was never paced
   against the floor. The later-edition route that would have supplied one more substantial body was also
