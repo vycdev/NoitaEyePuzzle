@@ -588,6 +588,8 @@ cap; their content is summarised here so a later pass need not re-read them.
 
 - **Eye-level and glyph-level counts from the log's opening summary.** The nine walls contain 1,761 eyes (centre 451, up 413, right 384, down 281, left 232), every message's eye count (297, 354, 411, 357, 342, 309, 306, 372, 360) is divisible by 3 and not by 2, 4, 5 or 6, and the trigram counts are E1 99, E2 118, E3 137, E4 119, E5 114, W1 103, W2 102, W3 124, W4 120. All 83 symbols occur, with frequencies from 3 to 26; IoC times 83 is 1.066 raw and 0.998 after removing shared passages (chi-square p=0.52). Its stated "core contradiction" is that no natural-language unit satisfies at once "at most 83 token types", "repetition as low as syllables or words" and "no overlap".
 
+- **Reading-order comparison from the log.** Its section 4 scores the published traversal against five alternatives on two properties: the standard order gives **0 adjacent doubles and 13 strong isomorphs**, while swapping the triangle orientations gives 6 and 3, separating down- from up-triangles gives 5 and 0, reading each row pair right-to-left gives 0 and 1, reversing row-pair order gives 0 and 1, and boustrophedon gives 0 and 0. Only the published order keeps the strong isomorphs, and they cross printed row boundaries only there. Section 11.1 separately rejects a global linear key plus one global table: its copy correspondences should all be powers of one permutation, but the observed compositions satisfy that in 8.2% of 364 checks against a model prediction of 100% (chance 1.2%), and two fixed points (30 -> 30 and 17 -> 17) are impossible under a pure wrapped addition.
+
 ## Counts and limits
 
 - **Sources:** 132 rows; 130 counted as read bodies or pages (two are duplicates/overlaps and marked
