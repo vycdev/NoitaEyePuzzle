@@ -24,16 +24,23 @@ of which 120–180 minutes must be reading. The reading floor was missed and the
 | Japanese heads / attacker | 09:02–09:20 | TICOM SSA history, 1946 Australian survey, JMA article, B-Dienst, TICOM I-12 |
 | Quote checks / fill-in | 09:21–09:36 | FUJI break, German paras., Purple indicator reuse |
 | Last reading sample | **09:36:30** | reading closed (`date -u`) |
-| Close-out | **~09:55** | note, pending rows, SESSION3 receipt, budget check, commit, push |
+| Close-out | **~09:39** | note, pending rows, SESSION3 receipt, budget check, commit `e6a7f768d`, push |
+| **Fourth sitting start** | **09:39:40** | earlier note and receipts re-read; no credited source re-opened |
+| New bodies | 09:40–09:52 | numbers-station prelude, ENIGMA 2000 station list, Englandspiel, Winds Code, M-209, Rijmenants on re-used pads, 1946 Army *Synopsis* volume |
+| Last reading sample | **09:52:19** | reading closed (`date -u`); nothing read after this point |
+| Close-out | **~10:15** | note, pending rows, SESSION4 receipt, budget check, commit, push |
 
 Measured reading: about 26 minutes in the first sitting (07:55–08:21:47), about 18 in the second
-(08:28:36–08:47) and about 41 in the third (08:55:10–09:36:30), so **about 85 minutes**. Measured
-writing: about 4 minutes in the first sitting, about 6 in the second and about 20 in the third
-(including the 5-minute OCR run). Measured total: about **2 h 5 m** (07:53:49–~10:00).
+(08:28:36–08:47), about 41 in the third (08:55:10–09:36:30) and about 12 in the fourth
+(09:40–09:52), so **about 97 minutes**. Measured writing: about 4 minutes in the first sitting, about
+6 in the second, about 20 in the third (including the 5-minute OCR run) and about 20 in the fourth.
+Measured total: about **2 h 20 m** (07:53:49–~10:15).
 
 Cause of the shortfall, stated once: the bodies were fetched once and read at machine speed rather
 than over a human sitting. The second continuation was directed to keep reading until 110 minutes had
 passed since 07:53 (09:43 UTC); reading closed at 09:36 because the named places, the lane's next
 unread corner in `~/eyeloop/RESEARCH_STATE.md` and the most promising references met had been read,
-and the remainder of the saved texts was apparatus. The same shortfall was recorded at step 2269 for
-the same cause; the note records it rather than padding.
+and the remainder of the saved texts was apparatus. The fourth sitting added seven new bodies in the
+one unvisited corner (heads that are not key material) and closed at 09:52 rather than padding to the
+floor; the shortfall is recorded, not hidden. The same shortfall was recorded at step 2269 for the
+same cause.

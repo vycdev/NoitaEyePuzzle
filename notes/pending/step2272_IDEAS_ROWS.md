@@ -1,33 +1,38 @@
 # Step 2272 pending rows (lane 2) — fixed openings and indicators in cipher practice
 
-Reading-only step, 2026-12-07, measured with `date -u` in three sittings: start **07:53:49 UTC**, first
-reading closed 08:21:47, second sitting 08:28:36–08:47, third sitting 08:55:10–09:36:30, note closed
-~09:55. Nothing was run: no test, script, score, simulation, fit, family narrowing or key, and no eye
-input file was opened, hashed or searched. Measured reading is about **85 minutes** in all (26 + 18 +
-41); the brief's 120-minute floor was **missed** and the note says so rather than padding the clock.
-The third sitting read seven new bodies, including a locally OCR'd 1940 German key instruction and a
-1945 TICOM interrogation of the German naval attacker. No shared file was edited: `notes/IDEAS.md`,
+Reading-only step, 2026-12-07, measured with `date -u` in four sittings: start **07:53:49 UTC**,
+first reading closed 08:21:47, second sitting 08:28:36–08:47, third sitting 08:55:10–09:36:30,
+fourth sitting 09:39:40–09:52:19, note closed ~10:15. Nothing was run: no test, script, score,
+simulation, fit, family narrowing or key, and no eye input file was opened, hashed or searched.
+Measured reading is about **97 minutes** in all (26 + 18 + 41 + 12); the brief's 120-minute floor was
+**missed** by about 23 minutes and the note says so rather than padding the clock. The fourth sitting
+read seven new bodies in the one corner the first three had left alone — heads that are *not* key
+material: a live station-format catalogue, the numbers-station prelude, SOE's security checks, the
+Japanese "winds" phrase, the M-209's transmitted setting, pad reuse, and the 1946 U.S. Army synopsis
+volume with per-system read status. No shared file was edited: `notes/IDEAS.md`,
 `notes/GATHER_SHORTLIST.md`, `README.md`, `AGENTS.md`, `data/research-map.json` and `research-map.html`
 are untouched, and steps 2266, 2267 and 2269's pending rows are left in place.
 
-Counts for the journal line: **38 sources / 25 information items / 10 ideas.**
+Counts for the journal line: **45 sources / 25 information items / 12 ideas.**
 
-**Two-sentence summary for the ledger.** I read thirty-eight public accounts of the fixed thing that
+**Two-sentence summary for the ledger.** I read forty-five public accounts of the fixed thing that
 cipher services put at the head of every message — German Enigma and Kriegsmarine indicators, FUJI,
 HINOKI, NE, SOSOS and JBC head fields, JN-25's doubled state pointer, JAS's start and end indicators,
-Venona's clear key groups, and the Dutch break of the Japanese Blue Code — plus the practitioners' own
-1944 definitions of *discriminant*, *indicator* and *preamble*, a 1940 German instruction that puts
-enciphered key groups at both ends and bans cillies, and Tranow's account of breaking British
-indicators 40–50%. A fixed opening bought a state, an identification, a depth or a crib; every
-documented head that carried a value was a field of at least three characters with an internal check,
-a tail twin, or a literal tag followed by a varying pointer, so the eyes' one constant glyph with no
-internal relation and no shared closing is closest to a *preamble in fixed form* and unlike any
-full indicator.
+Venona's clear key groups, the Dutch break of the Japanese Blue Code, plus the practitioners' own 1944
+definitions of *discriminant*, *indicator* and *preamble*, a 1940 German instruction that puts
+enciphered key groups at both ends and bans cillies, Tranow's account of breaking British indicators
+40–50%, and a monitor's catalogue of live head grammar. A fixed opening bought a state, an
+identification, a depth, a crib or an authenticity check; every documented head that carried a value
+was a field of at least three characters with an internal check, a tail twin, a repeat, or a literal
+tag followed by a varying pointer, and the one case where changing the head alone ended reading is
+recorded as "NOT READ AFTER 1942 BECAUSE OF INDICATOR CHANGE" — so the eyes' one constant glyph with
+no relation, no repetition and no shared closing is closest to a *preamble in fixed form* and unlike
+any full indicator.
 
 **New ideas for `notes/IDEAS.md`** (lane 1 folds these; the full table with sources, predictions and
-costs is in `notes/gather/GATHER_2272.md`, rows S2272-1…-38, F2272-1…-98, I2272-1…-10). All ten are
-unrun predictions about the published glyphs or about how they were made; none needs a key and none
-was tested.
+costs is in `notes/gather/GATHER_2272.md`, rows S2272-1…-45, F2272-1…-110, I2272-1…-12). All twelve
+are unrun predictions about the published glyphs or about how they were made; none needs a key and
+none was tested.
 
 - I2272-1 — Routine text versus key field. If the shared opening is routine text rather than a key
   field, the nine bodies' agreement is ordinary equal plaintext, so later windows should show routine
@@ -90,3 +95,18 @@ was tested.
   should be predicted by the head value across the nine bodies, whereas the "head is the pointer"
   reading predicts no such later dependence. 2–3 h on synthetic systems with a buried versus a head
   pointer, nine-message corpora; published counts only thereafter, no eye file.
+- I2272-11 — Authenticator, not key. SOE agents inserted two deliberate errors as a security check;
+  presence meant free, absence was the duress code. If the shared opening is an authenticator in that
+  sense, the informative thing is the defined variation, so the eyes' nine bodies should fall into a
+  small inventory of opening variants whose forks at 2, 5, 9, 20 and 24 repeat *per variant* rather
+  than scatter. Prediction: bodies sharing a fork pattern share it exactly at those positions and
+  differ elsewhere, which is what a fixed form with a few substituted words looks like and is not what
+  independent key material looks like. 2 h on three synthetic nine-body corpora (authenticator with
+  three variants, random repeated opening, fixed head with independent bodies), comparing fork-pattern
+  clustering under a prespecified statistic; published counts read once afterwards.
+- I2272-12 — Label from a small inventory. Literal head tags (`LA`, `IP`, `KO`, and one entry's
+  alternative set `IJ/IG/AN/PA/KA`) came from a small named inventory, so a corpus larger than nine
+  would show a few values in that cell while the bodies stay independent; an address, by contrast, is
+  constant for a whole net and changes only when the net does. Prediction: the two readings differ in
+  whether position 1's value ever changes within one corpus. 1 h to tabulate the documented literal-tag
+  systems from the catalogue, 1 h on synthetic nine- and thirty-message corpora; no eye file.
