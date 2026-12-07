@@ -50,3 +50,29 @@ Deleted after the note: `murdoch_order.pdf` (156 MB), `ga655.pdf` (9.8 MB), `mac
 `orrmulum.pdf` (0.26 MB), `neirynck_review.pdf` (0.2 MB), and the derived `.txt` extracts. Nothing here is
 needed by a later step: every claim in `notes/gather/GATHER_2279.md` carries its public link and page, and
 the pages can be re-fetched from the log above. Kept: this receipt only.
+
+## Continuation session (2026-12-07, 15:26:41–15:55 UTC)
+
+`date -u` at session start: **15:26:41**. Read one further body (S2279-11) and corrected the note; about
+**15 minutes of reading** and about **15 minutes** writing, receipts and commit. Cumulative for the step:
+about **75 minutes reading**, about **55 minutes** fetching/drafting/committing. The 120-minute reading floor
+is reported as not met rather than padded.
+
+| # | URL | status | bytes | note |
+| --- | --- | --- | --- | --- |
+| 12 | https://api.openalex.org/works?search=den%20Hollander%20cardiogram | 200 | 134,706 | wrong matches; not a body |
+| 13 | https://api.crossref.org/works?query.bibliographic=den+Hollander+synopsis+gospels+2004 | 200 | 3,803 | located *Evangelien-harmonien des Mittelalters* (2004) |
+| 14 | https://api.openalex.org/works/doi:10.1163/9789004494817 | 200 | 1,1xx | `is_oa:false`, `oa_status:closed` — dated refusal |
+| 15 | http://export.arxiv.org/api/query?search_query=all:vecalign | 301 | 0 | redirect not followed; abandoned, not a body |
+| 16 | https://api.openalex.org/works?filter=is_oa:true,title.search:gospel%20harmony | 200 | 20,911 | used to find item 17 |
+| 17 | https://archive.org/advancedsearch.php?q=title:(harmony of the gospels) AND creator:(Stevens) | 200 | 1,9xx | identifiers for S2279-11 |
+| 18 | https://archive.org/download/harmonyofgospels00stevuoft/harmonyofgospels00stevuoft_djvu.txt | 200 | 880,952 | S2279-11 read |
+
+Downloaded page `vecalign.html` (41,768 bytes) turned out to be an unrelated arXiv paper (Dona–Helfgott on
+L-functions) and was discarded unused; no source row rests on it.
+
+## Retained (continuation)
+
+Kept: this receipt. Deleted at close: `sb.txt` (0.88 MB, the archive.org text of S2279-11), `oa1.json`,
+`cr1.json`, `oa2.json`, `oa3.json`, `vecalign.html`, `arx.xml`, `ia.json` — all re-derivable from the log
+above. Nothing retained is needed by a later step; every claim carries its link and page.
