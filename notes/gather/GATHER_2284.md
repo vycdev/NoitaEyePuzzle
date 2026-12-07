@@ -1,9 +1,11 @@
 # Step 2284 — What a devise is made of: the word across the cut, its script and its place
 
-Reading only, 2026-12-07 (lane 1). Start `date -u` **17:02:19 UTC**; the step ran in five sittings — 17:02–17:31,
+Reading only, 2026-12-07 (lane 1). Start `date -u` **17:02:19 UTC**; the step ran in six sittings — 17:02–17:31,
 17:32–18:01 after the first ended early, 18:02–18:36 for the two continuations, the second of which added the first
-body that studies the devise's *content* by region and the first on which copy each party kept, and 18:39–18:46 for
-the fifth, which read the Greek documentary word behind *chirographum* and closed the remaining routes. Nothing was run: no
+body that studies the devise's *content* by region and the first on which copy each party kept, 18:39–18:46 for
+the fifth, which read the Greek documentary word behind *chirographum* and closed the remaining routes, and
+18:48–18:52 for a sixth, which read one general encyclopedia's entry on indentures and nothing else (see below).
+Nothing was run: no
 test, script, score, simulation, fit or key; no Eye input file was opened, hashed, searched or measured; no image
 work and no measurement of any cut, edge, letter or sheet.
 No arithmetic puts 83, 1,027, the window lengths or the panel counts into a formula. Reading and writing minutes,
@@ -284,6 +286,20 @@ this step's four ideas. It also explains, better than the earlier sittings could
 short formula over a whole region and period*: the formula is what the convention supplies, and a maker working in
 that convention would write it without any thought for the act's subject.
 
+### Sixth sitting, 18:48–18:52: a general encyclopedia, and a name that outlives the cut
+
+The continuation's order was the named places, then the lane's unvisited list, then references met. All the named
+places were already settled in the first five sittings and the lane's unvisited list names no new body, so the
+last reading was given to one short general reference: the 1911 *Encyclopædia Britannica* entry "Indenture". It describes the form to a lay reader in one paragraph — copies "all drawn on one piece of vellum or
+paper divided by a toothed or 'indented' line", identifiable as tallies when brought together, deeds of one party
+"polled", and "the word itself [chirograph] was often written along the indented line". Its one fact the record
+did not hold is legal rather than graphic: by the Real Property Act 1845 §5, deeds purporting to be indentures
+"have the effect of an 'indenture', even though the indented line be absent". That is the devise's fate in
+miniature — the *name* of the form outlives the mark that made it — but it restates F2284-38's point that a
+catalogue's form-word is a name and not evidence of a physical devise, so it is listed under "skimmed", feeds no
+item and changes nothing in the answer. Reading stopped there, at 18:52, as the continuation's 110-minute mark
+required.
+
 ## What was new against the duplicate screen (stage 0)
 
 Screen run at 17:03–17:06 over `notes/IDEAS.md`, `notes/EYE_FACTS.md`, `notes/GATHER_SHORTLIST.md` and every
@@ -336,6 +352,10 @@ I2284-3, which rested on the Tournai municipal series alone.
 sense, so the philological body is new. Against the kept items it sharpens F2284-25 (the origin thesis) without
 restating it; the Greek papyri are not mentioned anywhere in the record.
 
+*Sixth sitting (18:48 onward).* Re-screened for `indenture`, `tally`, `polled` and `deed poll`: both words occur
+only in the tally and cut-deed senses already held (I2256-15, F2281-55, F2281-70), and no source discusses the Real
+Property Act 1845. The entry itself restates F2284-26 and F2284-38, so it adds no row and is listed under "skimmed".
+
 ## Sources
 
 | ID | Source | Date read | What it is / what was read | Note |
@@ -370,7 +390,11 @@ restating it; the Greek papyri are not mentioned anywhere in the record.
 | S2284-28 | Luisa Zagni, "Carta partita, sigillo, sottoscrizione nelle convenzioni della Repubblica di Genova nei secoli XII–XIII", *Studi di storia medioevale e di diplomatica* 5 (1980) 5–15: <https://riviste.unimi.it/index.php/SSMD/article/view/9669> (DOI 10.54103/2611-318X/9669), read from <http://web.archive.org/web/20240911081757/https://riviste.unimi.it/index.php/SSMD/article/download/9669/9136> | 2026-12-07 | The whole article, 11 PDF pages: the Genoese treaties authenticated by cut charter, by seal, by notarial subscription and by combinations, and the rule of which copy each party kept | full; the live host serves an Anubis bot check |
 | S2284-29 | Kyu Seop Kim, "The Meaning of Χειρόγραφον in Colossians 2:14 Revisited", *Tyndale Bulletin* 68.2 (2017) 223–240: <https://www.tyndalebulletin.org/article/29436-the-meaning-of-in-colossians-2-14-revisited.pdf> | 2026-12-07 | The whole article, 18 PDF pages: the papyrological evidence for the Greek word (the declaration formula, the document types it names), the survey of earlier readings, and the conclusion | full; read only for the word's documentary sense, not the exegetical argument |
 
-Skimmed, not counted (less than about two minutes, no accepted item): fr.wikipedia "Chirographe" (thin, three
+Skimmed, not counted (less than about two minutes, no accepted item): [Anon.], "Indenture", *Encyclopædia
+Britannica*, 11th ed., vol. 14 (1911): <https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Indenture>
+(read from the transcluded page text, <https://en.wikisource.org/wiki/Page:EB1911_-_Volume_14.djvu/390>) — a lay
+summary of the cut deed that restates F2284-26 and F2284-38, adding only the 1845 statute that lets a deed be an
+"indenture" without the indented line; fr.wikipedia "Chirographe" (thin, three
 sections); es.wikipedia "Carta partida" (sighted only through the search client); the *Diccionario panhispánico del
 español jurídico* entry "carta partida por abc" and the Murcia *Vocabulario de comercio medieval* entry "carta de
 abeçe" (both read only as the search client rendered them, and the host refused a direct fetch — see below); the
@@ -675,7 +699,7 @@ qualification on that row: the series-mark reading now rests on municipal office
 ## Closing record
 
 **Counts claimed: 29 sources read (nine in the second sitting, eight in the third, two in the fourth, one in the
-fifth, four of the whole only in part), 42 counted information items (51 rows in the table, nine of them marked
+fifth and none in the sixth, four of the whole only in part), 42 counted information items (51 rows in the table, nine of them marked
 background), 4 ideas**, all unrun. The brief's cap is "about 25" items; the table is 17 over, and the rows are
 checkable one by one: F2284-26, -27, -30, -40 (the manual's definition, the Lotharingian list, the copy-count
 arithmetic, Du Cange's formula), the eight rows F2284-41 to -48 (the word naming the mark, the two-way heuristic,
@@ -722,13 +746,18 @@ article fetched at 18:40 and read 18:41–18:43 (the papyri section, the declara
 Trusen's paywalled abstract page, the Internet Archive volume search, the DRW lemma attempts and the MGH figure
 database 18:43–18:46. That sitting measured **about 5 minutes of reading**.
 
-**Reading measured for the whole step: about 89 minutes** (29 + 26 + 19 + 10 + 5). The continuations asked for
-reading until 110 minutes after 17:02 (18:52); the fifth sitting read until 18:46 and stopped there, because the
-stage tests were already met, the three named bodies still outstanding were refused again (Groß's chapter and
-thesis, the Brunner–Mineo devise study, the HAL "positions" article, plus Trusen on a fifth route), and every other
-candidate body met was either duplicative or a paywall. The shortfall against the brief's 120-minute floor is
-therefore **about 31 minutes**, stated rather than padded; nothing was re-read to reach a number, since a re-read is
-not a new body.
+**Sixth sitting** start **18:48** (the note re-read 18:48–18:49, no source re-read): the lane's unvisited list and
+the named places checked off 18:49; the 1911 *Britannica* "Indenture" entry fetched and read 18:49–18:50 (one
+paragraph); reading stopped at **18:52**. That sitting measured **about 3 minutes of reading**, and it added no
+source and no item (listed under "skimmed").
+
+**Reading measured for the whole step: about 92 minutes** (29 + 26 + 19 + 10 + 5 + 3). The continuations asked for
+reading until 110 minutes after 17:02 (18:52); the sixth sitting read to 18:52 as asked, but the step still ends
+**about 28 minutes short of the brief's 120-minute floor**. The shortfall is stated rather than padded: the named
+places had all been settled or refused (Groß's chapter and thesis on four and five routes, the Brunner–Mineo devise
+study, the HAL "positions" article, Senséby's study, Trusen), the lane's unvisited list names no new body, and
+every other candidate met was duplicative, a paywall or a teaching summary; a re-read is not a new body, so nothing
+was re-read to make a number.
 
 Writing and bookkeeping measured: first sitting 17:15–17:32; second sitting from about 17:57 into the 18:0x; third
 sitting from about 18:23 to 18:5x — this note's revision, the receipts, the ledger row and summary, the shortlist
@@ -741,7 +770,8 @@ texts, the review PDFs (including the 605-page ZGO volume), the Nivelles article
 1906 BCRH volume text, Tassin's volumes I, III, IV and VI, the ORBilu chapter, the vocabulary, the DRW pages, the
 catalogue JSON, the Morelle and Telma archived pages, Sigg's Zurich article and the Aude page. The fourth sitting
 added the CCM review PDF and its text, Zagni's Genoa PDF and text, the HAL record page, the ORBilu "Request Item"
-page and the Ehime PDF; the fifth added the Tyndale article PDF and its text (348 KB). They are worth keeping
+page and the Ehime PDF; the fifth added the Tyndale article PDF and its text (348 KB); the sixth added one 11 KB
+Wikisource page. They are worth keeping
 because a later step on the devise, the Lotharingian corpus or the Tournai/Zurich registers would otherwise search
 for them again. Nothing was deleted: the directory is about 82 MB, far under the 1 GiB threshold.
 

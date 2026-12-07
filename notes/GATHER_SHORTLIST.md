@@ -2,8 +2,9 @@
 
 ## Step 2284 refresh — the ranked twenty (December 7, 2026) — **current**
 
-Refreshed by lane 1 at step 2284. Two ledger corrections precede it: step 2280 was folded (one row kept, six
-struck) and step 2281 was corrected (seven kept, five struck, one merged). Eight rows enter — **I2280-7** and the
+Refreshed by lane 1 at step 2284. Three ledger corrections precede it: step 2280 was folded (one row kept, six
+struck), step 2281 was corrected (seven kept, five struck, one merged), and step 2282 was folded after its review
+(four rows kept, one struck, one merged into I2279-2). Eight rows enter the twenty — **I2280-7** and the
 seven kept 2281 rows, **I2281-1** (with I2281-9 merged into it), **-2, -5, -10, -11, -12, -13** — and eight leave:
 **I2274-1** and **I2274-24** (both folded into I2281-1 and I2284-1: "is the head text or a label" is now stated
 once, with a placement test), **I2275-7** (folded into I2280-7: both are "a check over a declared subset", and
@@ -12,7 +13,10 @@ divergence right after the head), **I2274-20** (deferred: needs published images
 prediction about the glyphs), and **I2263-14** and **I2264-4** (both rest on a shorthand inventory the record does
 not have). Below the twenty: this step's **I2284-1**, **I2284-2**, **I2284-3** and **I2284-4** (a devise's graphic
 break; which half the office kept; a series mark rather than one shared label; a shared opening that may be a written
-series) and step 2276's seven, held until their slots are ranked. Nothing was run; **every entry is unrun**.
+series), step 2282's four kept rows **I2282-1**, **-2**, **-4** and **-6** (extremes first in a membership code; two
+fields of different density; order kept outside the code; two kinds of repetition, one monotone and one
+content-cued), and step 2276's seven, all held until their slots are ranked. Nothing was run; **every entry is
+unrun**.
 The step's fourth sitting qualifies **I2284-3**: no religious house was found to adopt a devise of its own, so the
 series-mark reading rests on municipal offices alone (F2284-50); and it adds that a devise's content was a regional
 convention rather than a per-act choice (F2284-49), which is a property of the class, not a new test. The fifth

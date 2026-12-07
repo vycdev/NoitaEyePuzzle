@@ -42,3 +42,5 @@ Read but no item: Electronic Sawyer S 1431a (Clofesho 803), https://www.esawyer.
 27. S2284-27  V. Van Camp, review of Une memoire partagee (Morelle/Senseby, Droz 2019), CCM 255 (2021) 276-278: https://journals.openedition.org/ccm/8087 (read from the 2024 Wayback copy)
 28. S2284-28  L. Zagni, "Carta partita, sigillo, sottoscrizione... Genova secc. XII-XIII", SSMD 5 (1980): https://riviste.unimi.it/index.php/SSMD/article/view/9669 (read from the 2024 Wayback copy of the galley)
 29. S2284-29  K. S. Kim, "The Meaning of Cheirographon in Colossians 2:14 Revisited", Tyndale Bulletin 68.2 (2017) 223-240: https://www.tyndalebulletin.org/article/29436-the-meaning-of-in-colossians-2-14-revisited.pdf (read for the Greek documentary sense)
+
+Skimmed, not counted (sixth sitting, ~1 min): [Anon.], "Indenture", Encyclopaedia Britannica, 11th ed., vol. 14 (1911), https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Indenture (read from https://en.wikisource.org/wiki/Page:EB1911_-_Volume_14.djvu/390) — restates F2284-26 and F2284-38; adds only the Real Property Act 1845 §5.
