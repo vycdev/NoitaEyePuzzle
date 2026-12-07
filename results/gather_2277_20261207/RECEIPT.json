@@ -3,21 +3,21 @@
  "lane": 2,
  "task": "head-only field: procedure position/coverage and a measured traffic-analysis case",
  "start_utc": "2026-12-07T12:33:06Z",
- "close_utc": "2026-12-07T13:41:19Z",
+ "close_utc": "2026-12-07T14:22:00Z",
  "mode": "reading only",
  "counts": {
-  "sources_read": 17,
+  "sources_read": 18,
   "information_items": 25,
-  "ideas": 8,
+  "ideas": 11,
   "tests_run": 0,
   "arithmetic_at_83_1027_run": 0,
   "eye_input_files_opened": 0
  },
  "reading_minutes": {
-  "reported": 57,
+  "reported": 80,
   "brief_floor": 120,
   "met": false,
-  "reason": "all named places read in sitting 1; sitting 2 barred re-reads of listed sources and the remaining bodies are refused (401) or image-only (JM-118); closed rather than padding with re-reads or irrelevant pages"
+  "reason": "sitting 3 read the lane's own next corner (new body S2277-18) because every brief-named place was already read in sittings 1-2; reading stopped at the continuation's own 110-minute mark"
  },
  "sources": [
   {
@@ -110,6 +110,13 @@
    "id": "S2277-17",
    "url": "https://navy-radio.com/manuals/comm_off-16101.pdf",
    "bytes": 6482578
+  },
+  {
+   "id": "S2277-18",
+   "url": "https://www.weather.gov/media/marine/WMO_386_Vol_I_2009_en.pdf",
+   "bytes": 4508192,
+   "what": "WMO Manual on the Global Telecommunication System, WMO-No. 386 Vol I, 2009 edition (294 pp)",
+   "sha256": "f917abf74c90f2cd288c3a8a863901617db34b5fa633cc7d024276a13c6c6085"
   }
  ],
  "refusals": [
@@ -362,6 +369,28 @@
    "start_utc": "2026-12-07T13:06:48Z",
    "close_utc": "2026-12-07T13:41:19Z",
    "reading_minutes": 30
+  },
+  {
+   "start_utc": "2026-12-07T13:43:20Z",
+   "close_utc": "2026-12-07T14:22:00Z",
+   "reading_minutes": 23,
+   "read": [
+    "S2277-18"
+   ],
+   "rows_added": [
+    "F2277-33",
+    "F2277-34",
+    "I2277-9",
+    "I2277-10",
+    "I2277-11"
+   ],
+   "failed_fetches": [
+    {
+     "url": "https://www.arrl.org/files/file/Public%20Service/NTS%20Form%20FSD-218%20Radiogram.pdf",
+     "status": 200,
+     "note": "returned a 9771-byte GIF placeholder, not a form"
+    }
+   ]
   }
  ],
  "discarded": [
@@ -693,7 +722,9 @@
    "F2277-10": "F2277-8",
    "F2277-15": "F2277-13",
    "F2277-16": "F2277-12",
-   "F2277-22": "F2277-21"
+   "F2277-22": "F2277-21",
+   "F2277-2": "F2277-28",
+   "F2277-13": "F2277-30"
   },
   "backup": "results/gather_2277_20261207/session1_note_backup.md"
  }

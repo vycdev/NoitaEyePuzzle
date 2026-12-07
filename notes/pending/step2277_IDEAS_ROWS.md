@@ -1,7 +1,8 @@
 # Step 2277 pending rows (lane 2) — a head-only field: what a procedure checks, and what traffic analysis got
 
-Reading-only step, two sittings, 2026-12-07. Start `date -u` **12:33:06 UTC**; first sitting closed
-13:05:49 UTC; resumed 13:06:48 UTC. Close time and the reading total are in the note's reading record
+Reading-only step, three sittings, 2026-12-07. Start `date -u` **12:33:06 UTC**; first sitting closed
+13:05:49 UTC; resumed 13:06:48 UTC; third sitting 13:43:20 UTC to 14:22 UTC (reading stopped at the
+continuation's own 110-minute mark). Close time and the reading total are in the note's reading record
 and in `results/gather_2277_20261207/RECEIPT.json`, both taken from `date -u`. Nothing was run: no
 test, script, score, simulation, fit, family narrowing or key; no eye input file was opened, hashed,
 searched or measured; no arithmetic at 83, 1,027, the window lengths or the panel counts. No shared
@@ -18,9 +19,10 @@ S2275-8/9/37 (1931, 1939 and 1991 field manuals), 2191's Burke *It Wasn't All Ma
 "found, not read" note on *Radioman 3 & 2* (1950 edition, lending-restricted, HTTP 401 — this step
 reads the body for the first time from the 1964 edition, and says so).
 
-Counts for the journal line: **17 sources read / 25 information rows / 8 ideas**. The information
+Counts for the journal line: **18 sources read / 25 information rows / 11 ideas**. The information
 table is at the 25-item cap, so earlier rows were merged:
-F2277-4 into -3, -5 into -1, -7 into -6, -10 into -8, -15 into -13, -16 into -12, -22 into -21. Row IDs are not consecutive by
+F2277-4 into -3, -5 into -1, -7 into -6, -10 into -8, -15 into -13, -16 into -12, -22 into -21, and in
+the third sitting F2277-2 into -28 and F2277-13 into -30. Row IDs are not consecutive by
 design; the earlier numbering and wording are in git and in
 `results/gather_2277_20261207/session1_note_backup.md`.
 
@@ -28,9 +30,12 @@ Dated refusals: nsa.gov *Net Reconstruction* **403** (12:39, read from Wayback);
 1938 djvu.txt **401** (12:48); three guessed navy-radio paths **404** (12:40); commsmuseum
 publications directory **403** (13:14); navy-radio manuals index **403** (13:16); HyperWar JM-118
 index **404** (13:31). One body discarded as unreadable: Japanese Monograph 118 (image-only,
-1,145,415,409 B, over the scratch cap, no text layer).
+1,145,415,409 B, over the scratch cap, no text layer). Third sitting: the guessed ARRL radiogram-form
+URL returned **HTTP 200 with a 9,771-byte GIF**, so the amateur "check" field stays an unread lead;
+WMO-No. 9 Volume C1 (the published catalogue of every legal heading) and WMO-No. 386 Volume II
+(monitoring statistics) were met as references and not opened.
 
-**Two-sentence summary for the ledger.** I read seventeen public documents on where a real message
+**Two-sentence summary for the ledger.** I read eighteen public documents on where a real message
 service puts a check, what subset it covers, and what a head-only label actually bought when traffic
 analysts measured it — the ACP 12x/131 procedure family and the ships' call-sign book, the 1929 US
 Navy communication instructions, a 1943 US Navy communication-security pamphlet, a 1964 US Navy
@@ -42,7 +47,12 @@ that the words are right; every message-based service puts it at the tail, the o
 field is a group count that can itself be sent as "unknown" and is only ever proved by exposing the
 body, and the 1929 form brackets the text with a second, identically shaped reference group at the
 close — while a constant opening is exactly what 1943 padding doctrine would hide and what a codress
-heading deliberately empties.
+heading deliberately empties; and the third sitting's meteorological bulletin network, whose head is a
+fixed-width class designator that "shall be used only once" with a compulsory three-letter tail modifier
+for any repeat while the receiving centre checks only that the head is character-perfect, that the
+numbering is continuous and that absences were declared as NIL, gives the sharpest statement met anywhere
+in this step — no message network allows one head over nine bodies without a tail, a serial slot or a
+declared gap.
 
 | ID | Idea | Predicted glyph observation | Cost | Status |
 |---|---|---|---|---|
@@ -54,3 +64,6 @@ heading deliberately empties.
 | I2277-6 | Private abbreviation: the run is an abbreviated or circuit-local designation whose full form never appears. | No longer form of the run recurs anywhere in the nine; run shorter than body runs that could be names; narrow alphabet. | Length comparison between head run and longest interior runs; alphabet-size count. | unrun |
 | I2277-7 | Padding at both ends: the shared opening was padded in the 1943 manner — dummies at beginning and end, unlinked in meaning and varied in length. | Rare-label density elevated in the few positions after the shared run and in the last few positions, against the interior; the two elevated stretches share no label with each other. | Counts of the least-used labels in three windows (after the run, last m positions, interior), m a parameter; unevaluated. | unrun |
 | I2277-8 | Class constant of the `00` kind: the shared glyph is a fixed class value of the sort every code dispatch carries. | Its total occurrences over the nine are accounted for by one appearance per copy, with no second appearance inside any body; a word-like label would instead recur inside bodies. | One count of the shared glyph over the nine bodies; unevaluated. | unrun |
+| I2277-9 | Designator, not sentence: the opening is a bulletin-style designator, a table read off a published allocation. | Within the opening region the per-position variety rises in steps at slot boundaries; the first slot is identical in all nine; no slot's label set coincides with a body label set. | For each early position, the count of distinct values across the nine; find the largest jumps; one pass, unevaluated. | unrun |
+| I2277-10 | The discriminator slot is the one a copier drops: a real series varies exactly one head slot per member (`ii`, `nnn` or a tail `BBB`), so a shape copied without it should show a recurring grouping value at the first varying position. | Immediately after the all-shared run the number of distinct values is fewer than nine and at least one value is carried by two or more copies; a serial would give nine distinct values. | Multiplicity count at the first non-shared position; unevaluated. | unrun |
+| I2277-11 | No tail twin, so no declared family: because a real network forces a tail modifier before one head serves two bodies, nine bodies under one head are not additions or corrections of one another. | No pair of bodies is a near-duplicate after relabelling, and the shared opening is the only run common to all nine; an amended single text would leave several long pairwise copies. | Pairwise longest shared relabelled run over all pairs; unevaluated. | unrun |
