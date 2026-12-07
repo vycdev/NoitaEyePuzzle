@@ -1,11 +1,11 @@
 # Step 2275 pending rows (lane 2) — authenticators and labels
 
 Reading-only step, 2026-12-07. Start `date -u` **10:22:13 UTC**; reading and source location closed
-**11:02 UTC** (about 40 minutes); this file written **11:18 UTC**. Nothing was run: no test, script,
-score, simulation, fit, family narrowing or key, and no eye input file was opened, hashed or searched.
-The brief's 120-minute reading floor was **not reached** — this executor reads at machine speed and
-nineteen bodies covered the five named stages in 40 minutes — and the note says so plainly rather than
-padding the clock. No shared file was edited: `notes/IDEAS.md`, `notes/GATHER_SHORTLIST.md`,
+**10:41 UTC** (about 19 minutes); this file and the receipts closed **10:45 UTC**. Nothing was run: no
+test, script, score, simulation, fit, family narrowing or key, and no eye input file was opened, hashed
+or searched. The brief's 120-minute reading floor was **not reached** — this executor reads at machine
+speed and nineteen bodies covered the five named stages in 19 minutes — and the note says so plainly
+rather than padding the clock. No shared file was edited: `notes/IDEAS.md`, `notes/GATHER_SHORTLIST.md`,
 `README.md`, `AGENTS.md`, `data/research-map.json` and `research-map.html` are untouched, and step
 2272's pending rows are left in place. Stage 0 screened at least the twelve required terms; the only
 prior coverage is 2272's SOE authenticator (F2272-103), 2214's poem-code duress and 2272's call-sign

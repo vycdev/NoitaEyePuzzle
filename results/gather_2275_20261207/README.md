@@ -7,8 +7,8 @@ URLs, and a size/SHA-256 manifest of every fetched body.
 - Pending rows for lane 1: `notes/pending/step2275_IDEAS_ROWS.md`.
 - Nothing was run: no test, script, score, simulation, fit, family narrowing or key, and no eye input
   file was opened, hashed, searched or measured.
-- Measured `date -u`: start 2026-12-07 10:22:13; reading and source location closed 11:02; note closed
-  11:18. The 120-minute reading floor was not reached (40 minutes); the reason and the non-padding
+- Measured `date -u`: start 2026-12-07 10:22:13; reading and source location closed 10:41; note closed
+  10:45. The 120-minute reading floor was not reached (19 minutes); the reason and the non-padding
   decision are stated in the note's header.
 - Bodies were fetched politely (one request at a time, 2–6 s apart, generic client string) into the
   ignored `generated/gather_2275/` directory. That directory holds 38 files and about 2.5 MB; nothing

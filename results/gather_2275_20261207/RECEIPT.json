@@ -3,17 +3,18 @@
  "lane": 2,
  "date": "2026-12-07",
  "start_utc": "10:22:13",
- "reading_close_utc": "11:02",
- "write_close_utc": "11:18",
+ "reading_close_utc": "10:41",
+ "write_close_utc": "10:45",
  "measured_minutes": {
-  "reading_and_source_location": 40,
-  "writing": 16,
-  "total": 56
+  "reading_and_source_location": 19,
+  "writing_and_housekeeping": 4,
+  "total": 23
  },
  "floor": {
   "required_reading_minutes": 120,
   "reached": false,
-  "reason": "machine-speed reading; 19 bodies covered the five stages in 40 min; no padding added"
+  "reason": "machine-speed reading; 19 bodies covered five named stages in 19 min; no padding added",
+  "correction": "an earlier draft carried invented times (40/16 min); corrected against date -u before the final commit"
  },
  "counts": {
   "sources": 19,
@@ -167,7 +168,7 @@
   "Wikipedia Telegraph code"
  ],
  "note": "notes/gather/GATHER_2275.md",
- "note_sha256": "0b283163dd3c6004041865ec08c88bc7f909bc1a5a2802745fd81b7af88c5db6",
+ "note_sha256": "235b5ba5e1710fac834bea9faafc480e0e4e02a36e76e2c24f59d565f3ffcf02",
  "pending": "notes/pending/step2275_IDEAS_ROWS.md",
  "manifest": [
   {
