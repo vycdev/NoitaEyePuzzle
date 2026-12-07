@@ -32,8 +32,8 @@ before trusting the linkage, and what did a failed linkage look like?**
 | 19:49 | I-118 fetched and read: the KOKOK alignment and the H40 security statement |
 | 19:50–19:53 | SRH-366 read at the split-generatrix study and Friedman's 1936 memo |
 | 19:53–19:57 | Vol. 5 ch. V read: RAF code hits, CEKEB, volume thresholds, the double-transposition failure |
-| 19:57–20:07 | I-120 read: Stalin-order parallel recovery, the common-denominator sentence, depth 10 → 2; then the I-89 cover letter and a check of I-109 (no method) |
-| 20:07–20:30 | writing this continuation, receipts, checks, commit, push |
+| 19:57–20:09 | I-120 read (Stalin order, common denominator, depth 10 → 2); the I-89 cover letter; I-145 (the Am 10 counter-case); I-109, I-121, I-130 checked (no linkage method) |
+| 20:09–20:30 | writing this continuation, receipts, checks, commit, push |
 
 **Measured reading time: about 25 minutes of the 120-minute floor, by `date -u`.** This step is the 38th
 consecutive under the floor and I record it rather than pad it: the shortfall is mine, not an external
@@ -44,19 +44,19 @@ was read rather than from padding. What was read, however, was read consecutivel
 device by device. The bodies below are dated, linked and hashed, so a later sitting can extend the same
 reading without re-fetching.
 
-**Reading time across both sittings: about 45 minutes of the 120-minute floor, by `date -u`.** The first
-sitting read for about 25 minutes; the second read from 19:43 to about 20:07, roughly 20 minutes, on seven
+**Reading time across both sittings: about 50 minutes of the 120-minute floor, by `date -u`.** The first
+sitting read for about 25 minutes; the second read from 19:43 to about 20:09, roughly 25 minutes, on nine
 new bodies and several chapters of bodies already held. The floor is still not met, and the shortfall
 remains mine: every request answered on the first or second attempt and the clock went into fetching,
 reading and quote-checking, not into refusals, but I did not keep the sitting open long enough. I state
 the figure rather than round it up. The bodies are linked and hashed, so a third sitting can add reading
 without re-fetching.
 
-**Counts claimed (both sittings):** 17 sources (S2286-1…17); 28 information rows (F2286-1…28);
+**Counts claimed (both sittings):** 18 sources (S2286-1…18); 29 information rows (F2286-1…29);
 **0 new ideas**, with the reason stated in Stage 5 and restated in the continuation. Found, not read:
-the list at the end, corrected. The nominal item cap was about 25; the four rows added by the second
-sitting are each a distinct method point carried by a different body, so I record 28 rather than drop
-three findings or pad the count silently.
+the list at the end, corrected. The nominal item cap was about 25; the five rows added by the second
+sitting are each a distinct method point carried by a different body, so I record 29 rather than drop
+findings or pad the count silently.
 
 **The second sitting (19:42–20:30, same day).** It read the bodies the first sitting had named but
 wrongly recorded as absent — a filename error, not a missing document: the collection's files are
@@ -338,6 +338,16 @@ section adds the accumulation rule the earlier sitting took from Vol. II: a pass
 belonging to the base causes "the base [to be] increased to the extent of these passages, i.e. the scores
 … are improved." It restates, and does not change, F2286-6 and F2286-8.
 
+**S2286-18, I-145 — the counter-case that bounds the method's reach.** Huettenhain's two-page note on the
+U.S. strip system Am 10 says the traffic on one key could be read only after "certain cypher data" — "a
+complete set of 50 strips … and the dates and key-tables belonging to them" — had been shown to them,
+"presumably passed to the Cypher Department by some foreign Ally, perhaps Finland or Italy". Other strip
+sets were then found "as a result of compromises or partial compromises of the traffic … or with the aid of
+other readable cypher traffic"; at most "one fifth" of the material was read and "none … after the
+beginning of 1944". So the same agency that solved O-2 by method read Am 10 mainly by supplied key
+material: a worked method is not a guarantee that every success was one, and a solution reached that way
+tells us nothing about linkage (F2286-29).
+
 **Revised answer, in the four parts the task asked for.**
 
 - *Linking.* The new bodies add two routes to the four already recorded: **identical or nearly identical
@@ -375,6 +385,7 @@ belonging to the base causes "the base [to be] increased to the extent of these 
 | Identical text across *different* systems recovers several recipherments in parallel; huge homophone sets reduced by parallel passages | Partly — 2272 F2272-75/76 hold identical messages in two keys and overlapping indicators; 2244 holds the depth algebra | **new as the many-systems case and the homophone reduction** |
 | Depth for a reused additive table fell from 10 to 2, using different starting points | No — 2244's counts are machine-specific | **new** |
 | A service split its rows in half to defeat statistical matching, and judged the split a success | No — F2214-142 holds the 8–10-letter scoring floor | **new** |
+| A strip system read from a supplied complete strip set and key tables (Am 10), at most a fifth read, nothing after early 1944 | No | **new** — bounds what a "method" case proves |
 
 **Still no new idea.** The continuation adds methods, not predictions. The one candidate worth stating and
 rejecting: *"if the eye windows are one text under different states, the offsets between them should be
@@ -642,6 +653,7 @@ bodies (2272, 2275, 2277, 2280, 2283) not to be re-read. Totals at the time of r
 | S2286-15 | [Same series, Vol. 5: *The German Air Force Signal Intelligence Service*](https://archive.org/download/ticom/EuropeanAxisSignalIntelligenceVol.5TheGermanAirForceSignalIntelligenceService_djvu.txt) (340,942 B, SHA-256 `f5a60a3f…7945d1`) | 2026-12-07 | ch. V: the R.A.F. code "hits" and multiples-of-five overlaps; Voegele's two requisites; CEKEB's 80-passage depth; the double-transposition failure |
 | S2286-16 | [SRH-366, *US Army Strip Ciphers 1934–1947*](https://archive.org/download/ticom/Srh-366UsArmyStripCiphers1934-1947_djvu.txt) (951,219 B, SHA-256 `9820d67b…bfe2b1fa`) | 2026-12-07 | the "split generatrix" security study (30-letter rows matchable; 15-letter halves defeat it) and Friedman's 1936 memo on 25 versus 30 letters |
 | S2286-17 | [TICOM I-120, *Report on the solution of Soviet Air Force systems* (CSDIC, August 1945)](https://archive.org/download/ticom/TicomI-120_djvu.txt) (148,485 B, SHA-256 `6987b96e…ef3bc306`) | 2026-12-07 | the Stalin-order parallel recovery; the "common denominator" for homophone sets; a universal adder table reconstructed from different starting points; depth 10 → 2 |
+| S2286-18 | [TICOM I-145, Huettenhain, *Report on the U.S. Strip System* (CSDIC, October 1945)](https://archive.org/download/ticom/TicomI-145_djvu.txt) (2,683 B, SHA-256 `adeebc9f`) | 2026-12-07 | read in full: Am 10 was read from a supplied complete set of 50 strips and the key tables; at most one fifth read; none after early 1944 — the counter-case to I-89 |…62ae0a
 
 ## Information
 
@@ -675,6 +687,7 @@ bodies (2272, 2275, 2277, 2280, 2283) not to be re-read. Totals at the time of r
 | F2286-26 | S2286-11 §12, §14–17 | *The reproduction test, with its failure rate.* "Only rarely the bigram correlations or the maximum weights were valued by themselves. In general both factors were decisive jointly … corroborations … among themselves." The safeguard: split the complex, re-apply the methods to one half, and require the other half to be re-derived — "Had all lines been genuine, E_I should have been reproduced substantially out of it. This, however, was not the case." Measured: "Complex E95 proved to contain about 31 (30%) wrong lines, complex E89 eight (7%), and complex E82 two (2.5%)"; the family held ca. 145 lines. Acceptance was therefore a re-derivation, and a bad linkage had a known cost in percent. |
 | F2286-27 | S2286-15 ch. V; S2286-17 §§11–12 | *Same text, different keys, offsets and volume.* R.A.F. four-figure code: once "the indicators were enciphered, stereotyped traffic made possible overlapping by external cipher 'hits'"; overlapping beginnings were "some multiple of five apart", the hits were machine-indexed, and "their validity tested by the use of known high frequency differences in the code"; overlapping messages shared the underlying indicator, so assigning 0000 gave a relative indicator table. I-120: a Stalin order repeated across many networks with "few minor variations" allowed recipherments of "numerous systems" to be recovered "in parallel"; homophone sets were reduced "with the aid of parallel passages enciphered in different ways"; a universal adder table was reconstructable "even when different starting points were used", and the depth needed fell "from 10 messages" (1939) to "2 messages". Voegele's requisites: two messages with part of the plaintext assumed and superimposed, or "message with mistakes later re-enciphered in correct system and key". |
 | F2286-28 | S2286-14 | *Alignment by a systematic pattern, and the dummy defeat.* KOKOK: about 20 messages were written one beneath another, "and the columns containing the minimum number of deviations, among adjacent bigrams, from the vowel-consonant or consonant-vowel form, were aligned together. This gave a transposition length of 19" — a minimum of a systematic deviation, not a peak of coincidences. Counter-case, H 40: "A direct crib does not enable one to reconstruct the machine as, owing to the dummies, it is not possible to line up the clear text with the cipher text accurately enough"; "Neither stereotype beginnings and endings, nor parallel pieces of text are compromising." |
+| F2286-29 | S2286-18 | *Not every strip success was a linkage.* The same agency's reading of the U.S. strip system Am 10 began from "a complete set of 50 strips … and the dates and key-tables", "presumably passed … by some foreign Ally, perhaps Finland or Italy"; other sets followed from compromises or from other readable traffic. "At the most one fifth was read … None was read after the beginning of 1944." A supplied key can stand where the method cannot, and a success so obtained is no evidence about linking. |
 
 ## Found, not read (not counted)
 

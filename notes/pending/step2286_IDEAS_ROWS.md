@@ -1,7 +1,7 @@
 # Pending rows from step 2286 (lane 2) — for lane 1 to fold into `notes/IDEAS.md`
 
 Step 2286, lane 2, 2026-12-07. Gathering only; nothing tested. Full note: `notes/gather/GATHER_2286.md`.
-Counts (both sittings): 17 sources (S2286-1…17), 28 information rows (F2286-1…28), **0 new ideas** (reason below).
+Counts (both sittings): 18 sources (S2286-1…18), 29 information rows (F2286-1…29), **0 new ideas** (reason below).
 
 ## Two-sentence plain-English summary
 
