@@ -4,7 +4,7 @@ Lane 2, step 2280. **Reading only.** `date -u` **2026-12-07 14:37:37 UTC** start
 closed at 15:36, a **second sitting** ran 15:43–16:05 to finish the corner, a **third sitting**
 (16:08–16:19) read two further bodies and corrected the timing record, a **fourth sitting**
 (16:20–16:23) tested one of this note's own claims against two passages in bodies already on disk and
-recorded two dated negatives, and a **fifth sitting** (16:24–16:31) read nothing, because its
+recorded two dated negatives, and a **fifth sitting** (16:24–16:27) read nothing, because its
 continuation resumed after the reading window had already closed; it verified and closed the record
 (the continuations said not to start over, so nothing listed below was re-read). Stage checkpoints are in
 `results/gather_2280_20261207/checkpoints.txt`; the closing figures are in the timing table at the
@@ -420,7 +420,7 @@ their own numbering (15 source rows, one a draft of S2280-1; 31 claimed items pl
 was confirmed clean apart from this sitting's own edits. No file outside this step's three was touched;
 no test, script, score, simulation, fit or key was run at any point in the five sittings.
 
-Final figures, measured by `date -u`: wall clock **14:37:37 → 16:31** (about **113 minutes**), of which
+Final figures, measured by `date -u`: wall clock **14:37:37 → 16:27** (about **110 minutes**), of which
 reading was about **84 minutes** — 50 in the first sitting, 20 in the second, 11 in the third, 3 in the
 fourth — and the remainder was the duplicate screen, the two-stage note, route tests, checks and commits.
 The brief asked for 120–180 minutes of reading out of a three-hour limit; the shortfall is about
@@ -603,9 +603,9 @@ set; I2280-5 is a claim about the glyph value ranges, not about any key; I2280-6
 | third-sitting corrections, note, pending rows, checks, commit | 16:19 (committed 16:19:30) | ~1 |
 | fourth sitting: note/receipts/`git log`; `dnc5full.txt` art. 244b and arts. 4201a–4214; `ta.txt` §33, §51a, §71b | 16:20–16:23 | 3 |
 | fourth-sitting writing, stage 8 row, timing correction, checks, commit | 16:23–16:24 (committed 16:24:09) | ~1 |
-| fifth sitting: re-count of the tables, `git log -3`, tree check, stage 9 row, timing/checks/commit — **no reading** | 16:24–16:31 | — |
+| fifth sitting: re-count of the tables, `git log -3`, tree check, stage 9 row, timing/checks/commit — **no reading** | 16:24–16:27 | — |
 
-Wall clock across all five sittings: 14:37:37 → 16:31 at the close (**113 minutes**, measured at
+Wall clock across all five sittings: 14:37:37 → 16:27 at the close (**110 minutes**, measured at
 `date -u`), of which reading is about **84 minutes** (50 in the first sitting, 20 in the second, 11 in
 the third, 3 in the fourth, none in the fifth) and the rest is writing, the duplicate screen, route tests
 and setup. That is still below the brief's 120 reading minutes, by about 36, and the shortfall is

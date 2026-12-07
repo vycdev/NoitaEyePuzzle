@@ -36,7 +36,7 @@ the date-time group in the message ending under an explicit rule; the second is 
 abbreviated form, which drops the group count, then the date, then the time group when speed matters;
 the third is the 2025 monitoring log's `38250`, one terminal group carrying serial 38 and count 250
 beside a header that says 252.
-Reading time measured at `date -u`: 84 minutes of the brief's 120, across 113 minutes of wall clock (five
+Reading time measured at `date -u`: 84 minutes of the brief's 120, across 110 minutes of wall clock (five
 sittings; the last read nothing because it resumed after the reading window had closed); the shortfall
 is stated in the note's timing section rather than padded.
 
