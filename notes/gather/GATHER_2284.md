@@ -1,9 +1,10 @@
 # Step 2284 — What a devise is made of: the word across the cut, its script and its place
 
-Reading only, 2026-12-07 (lane 1). Start `date -u` **17:02:19 UTC**; the step ran in three sittings — 17:02–17:31,
-17:32–18:01 after the first ended early, and 18:02–18:5x for the continuation. Nothing was run: no test, script,
-score, simulation, fit or key; no Eye input file was opened, hashed, searched or measured; no image work and no
-measurement of any cut, edge, letter or sheet.
+Reading only, 2026-12-07 (lane 1). Start `date -u` **17:02:19 UTC**; the step ran in four sittings — 17:02–17:31,
+17:32–18:01 after the first ended early, 18:02–18:36 for the two continuations, the second of which added the first
+body that studies the devise's *content* by region and the first on which copy each party kept. Nothing was run: no
+test, script, score, simulation, fit or key; no Eye input file was opened, hashed, searched or measured; no image
+work and no measurement of any cut, edge, letter or sheet.
 No arithmetic puts 83, 1,027, the window lengths or the panel counts into a formula. Reading and writing minutes,
 the refusals and the scratch kept are in the closing record.
 
@@ -12,7 +13,9 @@ the refusals and the scratch kept are in the closing record.
    2013 article on seven alphabet-cut charters from Viterbo, a 2021 study of the thousand cut charters kept at
    Nivelles, one archive's own account of a single surviving half, a German course text, two reviews of the
    Lotharingian monograph, and in the second sitting two eighteenth- and twentieth-century studies of the mark
-   itself, a municipal finding aid, a German legal dictionary and a modern chapter on the same charters.
+   itself, a municipal finding aid, a German legal dictionary and a modern chapter on the same charters; a fourth
+   sitting added a review that summarises the one long study of devise *content* across France, and a 1980 article
+   on Genoa's cut charters.
 2. Every source puts a *written* sign on the cut, and the sign is chosen from a short closed list: most often the
    word *chirographum* or a vernacular form of it, but also the letters of the alphabet, a saint's name, a pious
    phrase, the parties' own names, the clerk's own name, a run of the letter M, a cross, or a small picture.
@@ -229,6 +232,46 @@ survive without images: a devise drawn from a series has no repeated member and 
 devise-word is never taken up again inside the body (F2284-48, which sharpens I2281-1's "recurs nowhere in the
 bodies").
 
+### Fourth sitting: the regional rule, and which copy you keep
+
+Two bodies were added. The first is a review, in the *Cahiers de civilisation médiévale*, of the 2019 collective
+volume *Une mémoire partagée* — the book that carries the one long study of the devise's content (Chantal Senséby,
+"Le devis", pp. 43–135, 92 pages). The review is the only open account of that study's conclusions.
+
+*Content is regional and period-bound, not chosen item by item.* Senséby's finding, as the review reports it, is
+that across the twelfth century the devise moved "d'une grande diversité vers l'uniformisation, avec au pays d'oïl
+le mot cyrographum et au pays d'oc les lettres de l'alphabet", and she ties that uniformisation to the spread of the
+seal in medieval society (F2284-49). Placement is reported the same way: "la grande majorité des chirographes sont
+superposés … avec seulement quelques régions ou les chirographes juxtaposés … dominent, comme le diocèse de Reims"
+(F2284-49). This is the first statement in the record that *what is written at the cut, and whether the copies are
+stacked or side by side, is a convention of a place and a generation* — not a choice made for each act. It sharpens
+Giry's older geographical remark (alphabet in the south, F2284-15) by giving the direction of travel and the cause,
+and it makes the devise's content a *class* a reader can predict from provenance alone.
+
+*A negative for the office-mark reading.* The review states the recurrent questions of the volume — "Quelle
+importance doit-on à la devise ?" among them — and reports two results that bear on I2284-3. In the Val de Loire
+"aucune maison religieuse « s'approprie une formule particulière qui affirme son identité documentaire »"
+(F2284-50); and the volume's authors agree that a chirograph is a charte-partie *with a devise*, the scribes having
+generally tried to give the two copies "une semblance identique", which they do not think is true of acts issued in
+double expédition (background, below). So among religious houses — the milieu that produced the Lotharingian corpus —
+no house made the devise its own signature, which is the opposite of the Tournai municipal office's surname (F2284-29)
+and weakens the series-mark reading for a church-made corpus without touching the mechanism.
+
+*Which copy you kept.* The second body, Zagni's 1980 article on Genoa's cartae partitae, states the Genoese rule of
+possession: "ognuna delle parti custodiva l'esemplare relativo agli obblighi della controparte su cui quest'ultima
+aveva apposto il proprio sigillo" — each party kept the copy covering the *other's* obligations, sealed by that
+other (background). It is a rule for who holds which half, of the same kind as Nivelles' "the office keeps the upper
+part" (F2284-19), and it is why the surviving half of a pair can be predicted from the kind of obligation recorded.
+The article's main subject is authentication, not the devise: in Genoa cut charter, seal and notarial subscription
+were combined in shifting proportions through the twelfth century, so the devise there was one means among several
+and never the operative one.
+
+*What this changes.* Nothing in the first answer is retracted; the fourth sitting supplies the missing generalisation
+(content is a regional convention; placement is one too) and the first documented negative against the strongest of
+this step's four ideas. It also explains, better than the earlier sittings could, why a devise may be *the same
+short formula over a whole region and period*: the formula is what the convention supplies, and a maker working in
+that convention would write it without any thought for the act's subject.
+
 ## What was new against the duplicate screen (stage 0)
 
 Screen run at 17:03–17:06 over `notes/IDEAS.md`, `notes/EYE_FACTS.md`, `notes/GATHER_SHORTLIST.md` and every
@@ -269,6 +312,13 @@ the word-naming and the two-way heuristic; the TMR and ZGO reviews restate the c
 background; the Telma notice, Sigg and the two Spanish studies supply physically described cases and reasons of a
 kind the record did not have.
 
+*Fourth sitting (18:26 onward).* Re-screened for `Senséby`, `Val de Loire`, `pays d'oïl`, `Reims`, `Zagni`,
+`Genova`, `Libri iurium`, `possession`: none occurs in `notes/` outside this step's own text. Senséby's study was
+named in this step's second-sitting review but never read, so the review read now is a distinct body. The regional
+uniformisation is new against F2284-15 (which gave only the southern alphabet rule) and against F2281-11/-55/-59/-61
+(which describe one devise on one sheet, not the convention behind it); the Val-de-Loire negative is new against
+I2284-3, which rested on the Tournai municipal series alone.
+
 ## Sources
 
 | ID | Source | Date read | What it is / what was read | Note |
@@ -299,12 +349,16 @@ kind the record did not have.
 | S2284-24 | Archives départementales de l'Aude, "A la découverte des chartes-parties" (2020): <https://archivesdepartementales.aude.fr/actualites/la-decouverte-des-chartes-parties>, read from <https://web.archive.org/web/2021/https://archivesdepartementales.aude.fr/actualites/la-decouverte-des-chartes-parties> | 2026-12-07 | The whole page: definition, the north/south rule, the Occitan name, two local examples | full; restates F2284-1 except the Occitan name, so no item counted |
 | S2284-25 | Encarnación Martín López, "La carta partida como forma de validación", *Estudis Castellonencs* 6 (1994–95) 839–856: <https://dialnet.unirioja.es/descarga/articulo/156895.pdf> | 2026-12-07 | The article's first third to half in the host's OCR rendering (pp. 839–845 and the sections on material arrangement, the legend's formulae and the alphabet): origins, the word's sense, layout, cut types, and the legend's contents | part: the local download truncates at 4.3 MB of a 12.3 MB linearized PDF, so the remaining pages were not read |
 | S2284-26 | Juan Carlos Galende Díaz, "Un sistema de validación documental: de la Quirografía a las cartas partidas", *Espacio, Tiempo y Forma* III/9 (1996) 347–381: <https://revistas.uned.es/index.php/ETFIII/article/download/3598/3455/6888> | 2026-12-07 | The whole article, 35 PDF pages: the Roman and early-medieval background, the cut and its words, the Spanish series, the seals, and the decline | full |
+| S2284-27 | Valeria Van Camp, review of *Une mémoire partagée : recherches sur les chirographes en milieu ecclésiastique (France et Lotharingie, Xe–mi XIIIe siècle)*, ed. L. Morelle and C. Senséby (Genève: Droz, 2019), *Cahiers de civilisation médiévale* 255 (2021) 276–278: <https://journals.openedition.org/ccm/8087> (DOI 10.4000/ccm.8087), read from <https://web.archive.org/web/20240603180743/https://journals.openedition.org/ccm/pdf/8087> | 2026-12-07 | The whole review, four PDF pages: Senséby's two contributions on the devis and on the Val-de-Loire production, Parisse's continuation to 1121, Stutzmann and Kumaoka on scribes, and the album diplomatique | full; the review summarises Senséby's 92-page study of the devis (pp. 43–135), which is not open |
+| S2284-28 | Luisa Zagni, "Carta partita, sigillo, sottoscrizione nelle convenzioni della Repubblica di Genova nei secoli XII–XIII", *Studi di storia medioevale e di diplomatica* 5 (1980) 5–15: <https://riviste.unimi.it/index.php/SSMD/article/view/9669> (DOI 10.54103/2611-318X/9669), read from <http://web.archive.org/web/20240911081757/https://riviste.unimi.it/index.php/SSMD/article/download/9669/9136> | 2026-12-07 | The whole article, 11 PDF pages: the Genoese treaties authenticated by cut charter, by seal, by notarial subscription and by combinations, and the rule of which copy each party kept | full; the live host serves an Anubis bot check |
 
 Skimmed, not counted (less than about two minutes, no accepted item): fr.wikipedia "Chirographe" (thin, three
 sections); es.wikipedia "Carta partida" (sighted only through the search client); the *Diccionario panhispánico del
 español jurídico* entry "carta partida por abc" and the Murcia *Vocabulario de comercio medieval* entry "carta de
 abeçe" (both read only as the search client rendered them, and the host refused a direct fetch — see below); the
-SFHA fiche "Les chirographes" and the "Manuel de méthodologie historique" fiche, both teaching summaries of Giry.
+SFHA fiche "Les chirographes" and the "Manuel de méthodologie historique" fiche, both teaching summaries of Giry;
+and the Japanese article on the English chirograph (Ehime 2010), downloaded but with a text layer that extracts as
+mojibake under every reader tried.
 
 ## Information items
 
@@ -358,6 +412,8 @@ SFHA fiche "Les chirographes" and the "Manuel de méthodologie historique" fiche
 | F2284-46 | S2284-22, table, Volken 1650 Jan 2 | 2026-12-07 | "Kerbschnitt unten und zugleich zusätzlich sich ergänzende Alphabetreihe ABCDEFGH (vorliegendes Exemplar mit den Buchstaben BDFH)" | **A lone half of a series keeps every other member.** The surviving copy shows B D F H, not a contiguous run: a devise can be unreadable as a word and still legible as a pattern, which is what a shared head cut from an alphabet would be |
 | F2284-47 | S2284-26, pp. 349–350, reporting Trusen 1979, pp. 242–243 | 2026-12-07 | "se hacía referencia en las copias al propio medio probatorio del documento original recurriendo a escribir sobre la lista de «signa» la palabra «cyrographum» o alguna similar, como si dijese: en este punto, en el original, viene la signatura … Quizá, puede explicarse con ello que precisamente esta palabra, localizada en el borde del documento, se partiera y utilizara como medio de certificación" | **A reason the work is a word at all**: the devise may be a *pointer* to where the proof (signature, signa) stood on the original — a marginal register note, not discourse. It explains why a word that names the document type sits at the edge and why nothing in the body repeats it |
 | F2284-48 | S2284-25, p. 841 | 2026-12-07 | "El término «chirographum» se localiza únicamente en la leyenda, nunca en el tenor documental" | **The label's word is not part of the text at all**: in the Iberian corpus the term occurs only in the legend, never in the body's tenor. If a shared head carries a word of this kind, it should stand outside the body's own vocabulary and never be taken up again inside it |
+| F2284-49 | S2284-27, p. 276 | 2026-12-07 | "Au cours du XIIe s., le devis évolua d'une grande diversité vers l'uniformisation, avec au pays d'oïl le mot cyrogragphum [sic] et au pays d'oc les lettres de l'alphabet. Ch. Senséby lie cette uniformisation à la diffusion et l'utilisation du sceau dans la société médiévale"; and "la grande majorité des chirographes sont superposés (l'un au-dessus de l'autre) avec seulement quelques régions ou les chirographes juxtaposés (l'un à côté de l'autre) dominent, comme le diocèse de Reims" | **The devise's content and its layout are conventions of a region and a period**, and the convention changed with the seal's spread: word in the north, alphabet in the south, stacked copies almost everywhere. So what stands at a cut can be predicted from provenance and date alone, without reference to the act — the general form of "a short word of a known class", which is what a shared head over nine bodies would be |
+| F2284-50 | S2284-27, pp. 276–278 | 2026-12-07 | "Elle y constate qu'aucune maison religieuse « s'approprie une formule particulière qui affirme son identité documentaire »"; and, on the volume's recurrent questionnaire, "Quelle importance doit-on à la devise ? … ne sont pas si simples à résoudre"; the authors hold that a chirograph is "une charte partie avec un devis, dont les scribes ont généralement tenté de donner une semblance identique, ce qui ne semble pas être le cas des actes avec double expédition" | **A negative for the office-mark reading in the milieu that made the Lotharingian corpus**: no religious house adopted a formula of its own, so a recurrent mark over church-made acts is not how houses signed themselves. The same passage supplies the *criterion* — a chirograph is a charte-partie whose two copies were meant to look identical — which is the property the eighteen aligned windows show |
 
 Background rows (not counted, listed so the note is checkable): VID nos. 43–46 as a genus ("originaux multiples",
 "duplicata", "expédition"); Giry on *chartae indentatae* and *charta undulata* (the cut profiles, already F2281-70/
@@ -400,6 +456,19 @@ iconique" and became active only at the cut, and calls the échevinal copy a "su
 1431a, <https://www.esawyer.org.uk/charter/1431a.html>) was read and gave nothing on the device: its witnesses
 subscribe "praescriptum cyrographi cartulam", so an early English chirograph is named but its cut is not described.
 
+Fourth sitting's background rows (not counted): the review's report of Stutzmann's palaeographic argument — "les deux
+exemplaires des chirographes de Fontenay furent tous écrits par le même scribe, tandis que les deux exemplaires des
+doubles expéditions pourraient être écrits par des scribes différents" — which bears on I2281-2's same-hand test
+without stating anything about a devise; Kumaoka's counter-examples that several scribes could also produce the two
+copies of one chirograph; Senséby's motive clause ("rendre ferme et stable l'action juridique, éviter toute
+revendication indue") which the reviewer immediately deflates by asking whether that is not true of every act; and
+the volume's own admission that "ce ne fut pas le devis mais plutôt les sceaux qui « semblent conférer à l'écrit un
+surcroît de force et d'authenticité »", which restates F2284-31 in another key. From S2284-28: the Genoese rule
+"ognuna delle parti custodiva l'esemplare relativo agli obblighi della controparte su cui quest'ultima aveva apposto
+il proprio sigillo" (a possession rule of the same family as F2284-19, but for seals rather than cut halves), and the
+article's demonstration that cut charter, seal and notarial subscription were combined in shifting proportions
+through the twelfth century, so the devise was one of several means and never the operative one.
+
 *Rows reclassified as background at the second sitting (not counted, so the table stays near the brief's cap):*
 F2284-2 (no separate vocabulary slot), -7 (Sicilian "in fine utriusque" — placement is now covered by F2284-35),
 -12 (notarial declarations — duplication announced in words, now in F2284-36's "indifferent formality" and in the
@@ -416,7 +485,7 @@ Four, all unrun, all about how the head would be made rather than what it says. 
 | --- | --- | --- | --- | --- |
 | I2284-1 | **A devise is a change of graphic mode, so it should be separated from the body by a break, not by vocabulary.** Every source read describes the devise by its *setting* (larger module, heavier strokes, syllabic gaps, a colour rule, an inversion) and never by a word that could not occur in a text; if the eyes' head is a devise, the difference will show as a break in the transcription's own segmentation and spacing at the head/body boundary, and the head's glyphs will be a *small reused set* rather than the body's ordinary mixture. | A segmentation boundary falls immediately after the head and the first body word opens a fresh segment; the head's label inventory is narrower than any equal-length window of the bodies; the same window drawn from the bodies in the same transcription does not sit on a boundary. If the transcription shows no boundary the head is ordinary text and I2281-1 fails too. | 20 min, published positions and transcription only; no images | unrun |
 | I2284-2 | **The surviving side is fixed by the office, so the head's place tells us which half we hold.** The offices read here keep a determinate half (Nivelles: the upper sheet, or the middle one if there were more than two copies) and a devise sits at the boundary, so a devise kept with the *lower* sheet appears at the *head* of the text and one kept with the upper sheet appears at its *foot*. A shared head at the very start, with nothing of an act's opening before it, is therefore compatible with a single surviving *lower* copy of a pair rather than with a label invented for nine bodies. | The head stands at the first position, no formula precedes it, and the bodies carry no terminal formula or closing device; a devise borne by an upper sheet would instead leave its half at the last position. This is a placement test only and does not read any glyph value. | 30 min, published positions only | unrun (refined at the second sitting: Tassin ties the upper half of the letters to the *less titled* party, so which half a keeper holds can encode rank) |
-| I2284-3 | **If the head is a devise, it is a series mark, not a shared label: nine bodies cannot come from one cut sheet, so the same short mark over nine documents is what an office's recurrent devise looks like.** The Tournai registers use one clerk's surname as the devise for four centuries, and "Mémore" for about a hundred years, on every act the office issued; a devise is written once per cut, with two to five copies attested. So a mark common to nine separate documents should be a *maker's or office's* mark, and its wording should be drawable from a non-body list (a name, a type-word, an alphabet run) rather than from the bodies' own vocabulary. | The shared head recurs in the same place on every body and is *not* a prefix of any body; its label inventory is disjoint from, or much narrower than, the bodies' at the same rank; its length is stable across bodies, as a written name is, rather than varying with the body's first clause; and no body's first word continues it. A head that varies in length and blends into body vocabulary argues for text rather than a series mark. | 25 min, published positions and counts only; no images | unrun |
+| I2284-3 | **If the head is a devise, it is a series mark, not a shared label: nine bodies cannot come from one cut sheet, so the same short mark over nine documents is what an office's recurrent devise looks like.** The Tournai registers use one clerk's surname as the devise for four centuries, and "Mémore" for about a hundred years, on every act the office issued; a devise is written once per cut, with two to five copies attested. So a mark common to nine separate documents should be a *maker's or office's* mark, and its wording should be drawable from a non-body list (a name, a type-word, an alphabet run) rather than from the bodies' own vocabulary. | The shared head recurs in the same place on every body and is *not* a prefix of any body; its label inventory is disjoint from, or much narrower than, the bodies' at the same rank; its length is stable across bodies, as a written name is, rather than varying with the body's first clause; and no body's first word continues it. A head that varies in length and blends into body vocabulary argues for text rather than a series mark. | 25 min, published positions and counts only; no images | unrun (qualified at the fourth sitting: F2284-50 finds no religious house adopting a formula of its own, so the municipal series is the only attested basis for this reading) |
 | I2284-4 | **A shared opening may be a written *series*, not a phrase.** The alphabet run is the commonest southern devise, and a half of one keeps alternate letters (Volken's surviving half reads B D F H). A series has no repeated member and a fixed order; a phrase repeats and has neither. If the stretch common to the E1/W1/E2 group is a series rather than a sentence, its labels will be distinct and ordered. | Within the 24 positions common to that group no label recurs, the labels sort strictly under one declared order (alphabet, vowels, or another named list), and the same order holds in every member of the group; a repeated label, or a break of order, argues for a phrase. A single-glyph head cannot be tested this way, so the test is on the shared opening, not on the head. | 20 min, published positions and counts only; no images, no scoring | unrun |
 
 Why not more: most candidate ideas collapsed into rows already in the ledger. A "head is a half-word and so
@@ -429,7 +498,12 @@ beginning of "endenture" cut) predict the same fragment-at-a-boundary test, and 
 make. At the third sitting, the Dürnten signs ("in no known script") gave no idea because the eyes' head is a body
 label (glyph 66), so that prediction is already known to fail; Morelle's sealed-after-cutting observation yields
 only a claim about the order of acts, with no glyph prediction; and "the devise's length is set by the band, not by
-the words" is already I2284-3's length clause.
+the words" is already I2284-3's length clause. The fourth sitting's regional rule (F2284-49) produced **no fifth
+idea** on purpose: that the content is fixed by a place and a generation predicts *which class* of words a devise
+belongs to, but it says nothing about the glyphs that the three existing rows do not already say, and a test would
+reduce to "is the head a member of the oïl word class or the oc alphabet class", which cannot be read from two
+positions without images. Its negative (F2284-50) *checks* I2284-3 rather than replacing it, so it is recorded as a
+qualification on that row: the series-mark reading now rests on municipal offices alone, not on religious houses.
 
 ## Refusals and unread routes (dated, with the reason)
 
@@ -498,6 +572,37 @@ the words" is already I2284-3's length clause.
 - **Archives du Val-d'Oise exhibition panel** and **Persée docAsPDF**: not retried; the first still resolves to a bot
   check and the second to an Altcha challenge, and neither was solved.
 
+*Fourth sitting (all dated 2026-12-07, 18:2x–18:3x UTC).*
+
+- **Brunner and Mineo, "Les devises des chirographes échevinaux de Tournai et de Douai", *Archiv für Diplomatik* 68
+  (2022) 75–152 (fourth route).** OpenAlex now records the ORBilu record as open access and its bitstream link is
+  present in the page, but the direct fetch returns a DSpace "Request Item" page, i.e. still restricted; not read.
+  With S2284-27 read, the loss is smaller: the review reports Senséby's conclusions on the same question for the
+  French space.
+- **Senséby, "Le devis" (pp. 43–135 of the 2019 volume).** The study itself is in a Droz book; no open copy sought
+  beyond the review summary. Not read; its conclusions reach the record only as F2284-49/-50.
+- **"Les devises de chirographe. Analyse de leurs libellés et de leurs positions sur le parchemin (espace français,
+  début XIe–mi XIIIe siècle)"** (HAL record <https://hal.science/hal-03478038>, 2019): the record carries no file and
+  no `fileMain`, and a HAL API search for the title returns the same record without a deposit; not read. This is the
+  single most on-point title met in the whole step — *labellings and positions on the parchment* — and it is closed.
+- **Groß's dissertation record (theses.fr 2012EPHE4014).** theses.fr lists the thesis under its French title
+  ("Prekarien und Teilurkunden in Lotharingien im 10. und 11. Jahrhundert") but the record carries no attached file;
+  not read. This is the fourth attempt at stage 1 and it fails for the same external reason as the other three.
+- **Monasterium.net** (a charter database that would give item-level descriptions of cut charters): the search URL
+  answers with a Cloudflare challenge; not read.
+- **Zagni, "Carta partita, sigillo, sottoscrizione"**: the publisher's host (`riviste.unimi.it`) serves an Anubis
+  bot check to both the article page and the galley; read from the 2024 Wayback copy of the galley instead (S2284-28).
+- **Van Camp's review**: `journals.openedition.org/ccm/8087` and its `/pdf/` route both serve the Anubis page (also
+  with a browser user agent); read from the 2024 Wayback copy of the PDF instead (S2284-27).
+- **"中世初期イングランドにおけるカイログラフの登場"** (*The emergence of the chirograph in early medieval England*,
+  Ehime University repository, 2010, <https://ehime-u.repo.nii.ac.jp/record/1098/files/AA11987685_2010_57-26.pdf>):
+  the PDF downloaded (3.6 MB, 14 pp.) but its text layer extracts as mojibake under every reader tried, and no
+  Optical Character Recognition of a Japanese text was attempted within the limit. Listed under "skimmed", not
+  counted; the only legible Latin fragment was the article's own summary of the ordinary form, "本体は CYROGRAPHVM",
+  which restates F2284-26.
+- **"Carta partita, sigillo…" companion pieces and the Cairn Ypres article** (`cairn.info/load_pdf.php…`): not
+  attempted beyond the link, since the Persée route to the same BCRH volume had already been refused twice.
+
 ## Found, not read (links collected, no credit)
 
 - Katharina Anna Groß, *Visualisierte Gegenseitigkeit* (Wiesbaden 2014), table of contents: <https://d-nb.info/1066390274/04>
@@ -525,19 +630,30 @@ the words" is already I2284-3's length clause.
   (2022) 55–109: <https://www.persee.fr/doc/bcrh_0001-415x_2022_num_188_1_4425> (first page and abstract only)
 - *Nouveau traité de diplomatique*, vols. III–VI: <https://archive.org/details/b30454578_0004> (only the index
   entries were consulted; the chapter read is in vol. I, S2284-13)
+- Chantal Senséby, "Le devis des chirographes dans l'espace français du début du XIe au milieu du XIIIe siècle", in
+  *Une mémoire partagée* (Genève 2019) 43–135 — the study behind F2284-49/-50; no open copy
+- [Anon.], "Les devises de chirographe. Analyse de leurs libellés et de leurs positions sur le parchemin (espace
+  français, début XIe–mi XIIIe siècle)", 2019: <https://hal.science/hal-03478038> — HAL record without a deposited file
+- Katharina Anna Groß, thesis record (theses.fr 2012EPHE4014): <https://theses.fr/2012EPHE4014> — no file attached
+- Luisa Zagni, "Carta partita, sigillo, sottoscrizione…", live link (Anubis bot check):
+  <https://riviste.unimi.it/index.php/SSMD/article/view/9669>
+- [Anon.], "中世初期イングランドにおけるカイログラフの登場", Ehime University repository, 2010:
+  <https://ehime-u.repo.nii.ac.jp/record/1098/files/AA11987685_2010_57-26.pdf> — mojibake text layer, not read
 
 ## Closing record
 
-**Counts claimed: 26 sources read (nine in the second sitting, eight in the third, four of those only in part), 39
-counted information items (48 rows in the table, nine of them marked background), 4 ideas**, all unrun. The
-brief's cap is "about 25" items; the table is 14 over, and the rows are checkable one by one: F2284-26, -27, -30,
--40 (the manual's definition, the Lotharingian list, the copy-count arithmetic, Du Cange's formula) and the eight
-new rows F2284-41 to -48 (the word naming the mark, the two-way heuristic, designed illegibility, the "line" of the
-1019 charter, the undefinable signs at Dürnten, the half-alphabet at Volken, the devise as pointer to the proof, and
-"never in the tenor"). The nine rows F2284-2, -7, -12, -20, -21, -22, -23, -24 and -28 are marked background in the
-paragraph above the ideas; the third sitting's two reviews, the Aude page, the Sawyer text, Morelle's Henry I
-dossier and the Mineo–Brunner abstract were likewise kept as background rather than counted, so the overage is 14
-and not larger. Background rows, skimmed bodies and refused routes are listed separately and claim nothing.
+**Counts claimed: 28 sources read (nine in the second sitting, eight in the third, two in the fourth, four of the
+whole only in part), 41 counted information items (50 rows in the table, nine of them marked background), 4 ideas**,
+all unrun. The brief's cap is "about 25" items; the table is 16 over, and the rows are checkable one by one:
+F2284-26, -27, -30, -40 (the manual's definition, the Lotharingian list, the copy-count arithmetic, Du Cange's
+formula), the eight rows F2284-41 to -48 (the word naming the mark, the two-way heuristic, designed illegibility, the
+"line" of the 1019 charter, the undefinable signs at Dürnten, the half-alphabet at Volken, the devise as pointer to
+the proof, and "never in the tenor"), and F2284-49/-50 (the regional rule; the negative for house formulas). The nine
+rows F2284-2, -7, -12, -20, -21, -22, -23, -24 and -28 are marked background in the paragraphs above the ideas; the
+third sitting's two reviews, the Aude page, the Sawyer text, Morelle's Henry I dossier and the Mineo–Brunner abstract,
+and the fourth sitting's four background rows (same scribe, several scribes, the motive clause, the seals) were
+likewise kept as background rather than counted, so the overage is 16 and not larger. Background rows, skimmed bodies
+and refused routes are listed separately and claim nothing.
 
 *Reading and writing minutes, measured on the wall clock (`date -u` at the start and at each stage change).*
 **First sitting** start **17:02:19**: stage 0 screen 17:03–17:06; stage 1 (two reviews, the failed monograph routes)
@@ -561,11 +677,19 @@ quota, thesis search) 18:08–18:10; Morelle's EPHE summary from the archived co
 the 1019 Toul charter 18:14–18:16; Sigg's Zurich survey 18:16–18:19 (with Martín López's Spanish article opening
 fetched in parallel); the Aude page from the archive and the Electronic Sawyer text of the Clofesho decree
 18:19–18:20; Galende Díaz's Spanish article 18:20–18:23. That sitting measured **about 19 minutes of reading**.
-**Reading measured for the whole step: about 74 minutes** (29 + 26 + 19). The continuation asked for reading until
-110 minutes after 17:02 (18:52); new reading stopped at about 18:23, because every stage test was met, the named
-bodies still outstanding were refused again (Groß's chapter, the Brunner–Mineo devise study, the 1218 article), and
-further bodies were duplicative. The shortfall against the brief's 120-minute floor is therefore **about 46
-minutes**, stated rather than padded; nothing was re-read to reach a number, since a re-read is not a new body.
+
+**Fourth sitting** start **18:26** (this note and the git log re-read 18:26–18:29, no source re-read): the ORBilu
+"Request Item" refusal, the HAL searches and the theses.fr records for Groß 18:29–18:31; the OpenAlex searches and
+the CCM review fetched from the Wayback copy and read 18:31–18:35 (the HAL "positions" article was refused in the
+same span); Zagni's Genoa article found, its live host refused, the 2024 archived galley read 18:35–18:36; the Ehime
+PDF's mojibake text examined and dropped at 18:36. That sitting measured **about 10 minutes of reading**.
+
+**Reading measured for the whole step: about 84 minutes** (29 + 26 + 19 + 10). The continuations asked for reading
+until 110 minutes after 17:02 (18:52); new reading stopped at about 18:36, because every stage test was met, the
+named bodies still outstanding were refused again (Groß's chapter and thesis, the Brunner–Mineo devise study, the
+HAL "positions" article), and further bodies were duplicative. The shortfall against the brief's 120-minute floor is
+therefore **about 36 minutes**, stated rather than padded; nothing was re-read to reach a number, since a re-read is
+not a new body.
 
 Writing and bookkeeping measured: first sitting 17:15–17:32; second sitting from about 17:57 into the 18:0x; third
 sitting from about 18:23 to 18:5x — this note's revision, the receipts, the ledger row and summary, the shortlist
@@ -576,15 +700,19 @@ the manifest of fetched bodies with sizes and SHA-256, and the sources list) and
 bodies stay under `generated/gather_2284/` (about 73 MB, ignored): Carbonetti's PDF and text, the Giry and Bresslau
 texts, the review PDFs (including the 605-page ZGO volume), the Nivelles article and finding aid, the Passau PDF, the
 1906 BCRH volume text, Tassin's volumes I, III, IV and VI, the ORBilu chapter, the vocabulary, the DRW pages, the
-catalogue JSON, the Morelle and Telma archived pages, Sigg's Zurich article and the Aude page. They are worth keeping
-because a later step on the devise, the Lotharingian corpus or the Tournai/Zurich registers would otherwise search for
-them again. Nothing was deleted: 73 MB is far under the 1 GiB threshold, so there is nothing to prune.
+catalogue JSON, the Morelle and Telma archived pages, Sigg's Zurich article and the Aude page. The fourth sitting
+added the CCM review PDF and its text, Zagni's Genoa PDF and text, the HAL record page, the ORBilu "Request Item"
+page and the Ehime PDF. They are worth keeping because a later step on the devise, the Lotharingian corpus or the
+Tournai/Zurich registers would otherwise search for them again. Nothing was deleted: the directory is about 81 MB,
+far under the 1 GiB threshold, so there is nothing to prune.
 
 *What a later step should read first.* Two gaps remain and both are named: Groß §5.3.2 "Die Legende" (pp. 213–225
-with the catalogue at 318–326), and Brunner–Mineo's study of 1,668 Tournai and Douai devises. If either becomes
-readable, it will settle what the municipal devises actually said, which is the one thing the record still answers
-only from a 1906 article. Otherwise the third sitting adds two better signposts than the earlier ones: S2284-22 is
-the only body read that describes, document by document, what a surviving *half* of a devise shows (alternate
-letters; undefinable signs; a zigzag drawn over the cut), and S2284-20 paras 1–7 is the shortest account in the
-record of how the word, the object and the mark share one name. S2284-13 pp. 356–381 remains the fullest account of
-placement, and S2284-12 the fullest of content for a single office.
+with the catalogue at 318–326) — now refused on four routes, including the author's own thesis record, which carries
+no file — and Brunner–Mineo's study of 1,668 Tournai and Douai devises, whose ORBilu copy still returns "Request
+Item". A third title to keep in view is the HAL record at <https://hal.science/hal-03478038> — "les devises …
+libellés et … positions sur le parchemin" — which is the exact question and has no deposited text. If any of the
+three becomes readable, it will settle what municipal devises said, which the record still answers fully only from
+Verriest 1906. Otherwise the best signposts are: S2284-22 for what a surviving *half* of a devise shows, document by
+document; S2284-20 paras 1–7 for how the word, the object and the mark share one name; S2284-13 pp. 356–381 for
+placement; S2284-12 for content in one office; and now S2284-27 for the only account of devise content treated
+region by region.

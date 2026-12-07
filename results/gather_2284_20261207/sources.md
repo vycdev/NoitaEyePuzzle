@@ -39,3 +39,5 @@ Aude live host (connection reset); Telma live host (IRHT guard page); valdoise a
 Read but no item: Electronic Sawyer S 1431a (Clofesho 803), https://www.esawyer.org.uk/charter/1431a.html
 25. S2284-25  E. Martin Lopez, "La carta partida como forma de validacion", Estudis Castellonencs 6 (1994-95) 839-856: https://dialnet.unirioja.es/descarga/articulo/156895.pdf (part read; local download truncated)
 26. S2284-26  J. C. Galende Diaz, "Un sistema de validacion documental: de la Quirografia a las cartas partidas", Espacio, Tiempo y Forma III/9 (1996) 347-381: https://revistas.uned.es/index.php/ETFIII/article/download/3598/3455/6888
+27. S2284-27  V. Van Camp, review of Une memoire partagee (Morelle/Senseby, Droz 2019), CCM 255 (2021) 276-278: https://journals.openedition.org/ccm/8087 (read from the 2024 Wayback copy)
+28. S2284-28  L. Zagni, "Carta partita, sigillo, sottoscrizione... Genova secc. XII-XIII", SSMD 5 (1980): https://riviste.unimi.it/index.php/SSMD/article/view/9669 (read from the 2024 Wayback copy of the galley)
