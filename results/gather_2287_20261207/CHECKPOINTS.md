@@ -79,3 +79,18 @@ independent indexes, and the bundled ledger duty and the three-hour hard stop ta
 Reading in this sitting: about 22 minutes (20:49–21:08, close-out interleaved). Cumulative in the step: about 97
 minutes against the 120-minute floor, 23 short. The shortfall is recorded rather than padded: every named route in
 the brief is now read or refused, and the delta is five days of silence confirmed on seven independent indexes.
+
+## Fifth continuation (2026-12-07 21:00–21:06 UTC)
+
+| time (UTC) | stage | what was checked |
+| --- | --- | --- |
+| 21:00–21:01 | maker blog feed | three feed paths on Hempuli's blog (`index.xml`, `atom.xml`, `rss.xml`), all 404; `olliharjola.com` fourth attempt, timeout after 12 s |
+| 21:01–21:02 | old studio domain | `nollagames.com` (200, 7,021 B, 2017 front page) and four path probes (`/release_notes/`, `/release_notes`, `/blog/`, `/news/` all 404; `/press/` 200, 105 B redirect) |
+| 21:05–21:06 | social tag route | Bluesky `#noita` tag search, 49 posts, 2026-11-03 → 2026-12-07; the nine in the window are streams and run reports |
+| 21:06 | close | note extended (one new source row, F2287-23 extended, mirror and three refusal rows added), manifest to 152 rows, counts to 43/25/0; artifact-budget check, research map, tests, commit |
+
+Reading in this sitting: about 3 minutes. Cumulative in the step: about 100 minutes against the 120-minute floor,
+20 short. The shortfall is recorded rather than padded: every named route in the brief is read or refused, every
+remaining candidate is a body the earlier sweeps hold (re-reading is forbidden and earns nothing), and the delta is
+five days of silence confirmed on eight independent indexes. Total wall clock, 19:27→~21:20, stays inside the
+three-hour limit.

@@ -3,7 +3,7 @@
 ## Step 2287 refresh — the ranked twenty (December 7, 2026) — **current**
 
 Refreshed by lane 1 at step 2287. Three ledger corrections precede it: the 2026-12-07 19:10 correction strikes
-**I2271-2, -3, -10 and -12** (the nine share the first glyph, label 66, not a 66-glyph run), the 2284 review
+**I2271-2, -3, -10 and -12** (the nine share only the first glyph, label 66), the 2284 review
 keeps **I2284-4** and strikes **I2284-1, -2 and -3**, and step 2283's pending row **I2283-1** is folded as an
 extension of **I2280-7**. Two rows enter the twenty — **I2284-4** (a shared opening may be a written series) and
 **I2283-1** (a count is a function of its declared list, so a head cannot be a surviving count over bodies of
