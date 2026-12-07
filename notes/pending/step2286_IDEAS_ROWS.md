@@ -1,7 +1,7 @@
 # Pending rows from step 2286 (lane 2) — for lane 1 to fold into `notes/IDEAS.md`
 
 Step 2286, lane 2, 2026-12-07. Gathering only; nothing tested. Full note: `notes/gather/GATHER_2286.md`.
-Counts (three sittings): 27 sources (S2286-1…27), 40 information rows (F2286-1…40), **0 new ideas** (reason below).
+Counts (four sittings): 31 sources (S2286-1…31), 46 information rows (F2286-1…46), **0 new ideas** (reason below).
 Nothing was tested; no eye input was opened, hashed or measured; no arithmetic was done at an eye parameter.
 
 ## Two-sentence plain-English summary
@@ -21,6 +21,12 @@ I-89) shows the drill in full: the pairing is manufactured from identical openin
 threshold is calibrated on synthetic text and printed against its chance value, two statistics must agree
 jointly, and the surviving grouping must reproduce when split — a test whose measured false-line rate fell
 from 30% to 7% to 2.5% as the group was refined.
+The fourth sitting added what the drill actually yielded in practice: a central register of pad numbers
+broadcast candidate pairs across a whole front, depths of up to eight early and no five-figure traffic
+broken after May 1943, about fifty depth cases and on the order of thirty per cent of intercepts in a day's
+work, a second numeric floor by system class (six on an unknown book, three on a known one, against two for
+a plain additive code with the book), and a failure where a depth of six to eight (peak fifteen) was ample
+but the code book and continuity were missing.
 The third sitting then found the step the record lacked, in a German lecture report on solving American
 machine traffic: before reading anything, the analyst **screened the pair for whether it was worth working
 on at all**, using a weighted sum over interval triples with printed boundaries (50,000 or more makes depth
