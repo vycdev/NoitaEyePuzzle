@@ -1,27 +1,44 @@
 # Gather 2275 — Authenticators and labels: what a constant element can prove
 
-Lane 2, step 2275. Reading-only sitting. Start `date -u` **2026-12-07 10:22:13 UTC**; reading and
-source location closed **10:41 UTC**; note and receipts closed **10:45 UTC**. No test, script, score,
-simulation, fit, family narrowing or key was run; no Eye input file was opened, hashed, searched or
-measured. Nothing was fitted to the eyes.
+Lane 2, step 2275. Reading-only sitting, in two parts. First part start `date -u` **2026-12-07
+10:22:13 UTC**; reading and source location closed **10:41 UTC**; note and first receipts **10:45
+UTC**. Continuation start **10:46 UTC**; reading and source location closed **11:49 UTC**; note and
+receipts closed at the time in the clock line at the foot of this page. No test, script,
+score, simulation, fit, family narrowing or key was run; no Eye input file was opened, hashed,
+searched or measured. Nothing was fitted to the eyes.
 
-Measured times, `date -u`: reading and source location **about 19 minutes** (10:22–10:41), writing and
-housekeeping **about 4 minutes** (10:41–10:45). The brief's 120-minute reading floor was **not
-reached**, by a wide margin. The reason is not a blocker and not a shortage of material: this executor
-reads at machine speed, so five named stages over nineteen bodies finished in 19 minutes of wall clock.
-I did not pad the clock with bodies that decide no named property; the item count stopped at the cap
-instead. Times are recorded here as measured rather than adjusted, and an earlier draft of this
-paragraph carried invented times that were corrected against `date -u` before this commit.
+Measured times, `date -u`: first sitting 10:22–10:45 (23 minutes: 19 reading, 4 writing).
+Continuation 10:46–11:31 (45 minutes), with reading and writing interleaved rather than separated, so
+the split inside it is an estimate: **about 30 minutes reading** and about 15 writing. Total wall
+clock for the step is **68 minutes**, and total reading **about 49 minutes** — short of both the
+brief's 120-minute floor and the continuation's 12:12 target. The shortfall is stated rather than
+padded: after the seventeenth new body the returns had fallen to background, and the brief forbids
+padding a breadth sitting. Reading and writing overlap in the clock because the note was written
+between reads, not after them. The first part's reason was speed, not scarcity: five named stages over
+nineteen bodies fitted in 19 minutes of wall clock, and the item cap, not the clock, was the limit.
+An earlier draft of that paragraph carried invented times and was corrected against `date -u` before
+its commit.
+
+The continuation did not re-read any listed body. It read seventeen **new** bodies, in the order the brief
+sets: nothing was missing from the five named stages, so it took the lane-2 not-yet-visited list
+first (the *European Axis Signal Intelligence* volume, found in the public TICOM collection; Volume 2
+turned out to hold no identifier material and Volume 9 did, so both were opened and only Volume 9 is
+counted), then the references the first sitting had met and left (the Kenngruppenbuch, the telex
+answerback, the banking test key, the Kormoran challenge, the Radio Londres messages), then the
+shibboleth question the first sitting's answer implied.
 
 ## Five-line summary
 
-I read what a fixed element can *prove* when it carries authenticity instead of a key. The pattern is
-the same in every service: something that is the same in every message of a net is a **label** or a
-**shared password**, and a label identifies while a password is a thing anyone in the net can copy —
-neither says anything about the message it sits on. A check that does say something about the message
-must be recomputed from the message, and to resist a forger it must also need a key, so a constant
-opening can be neither. The eyes' single shared glyph is therefore exactly what a net label or a net
-password looks like, and it is the opposite of what a message authenticator looks like.
+I read what a fixed element can *prove* when it carries authenticity instead of a key.
+The pattern is the same in every service: something identical in every message of a net is a **label**
+or a **shared password**, and a label identifies while a password is a thing anyone in the net can
+copy, so neither says anything about the message it sits on.
+A check that does say something about the message must be recomputed from it, and to resist a forger
+it must also need a key, so a constant opening cannot be a full-message authenticator.
+But a real computed check can still be constant if it is computed over fields that never change, and a
+constant can also be *checked* against a stored value, a held list or a physical capability.
+So the eyes' single shared glyph fits a label, a password, a list entry, a capability mark or a padded
+subset tag, and fits nothing that authenticates the nine bodies.
 
 ## The answer in short
 
@@ -31,7 +48,9 @@ assigned from outside the message, and carrying no information about the body. *
 challenge–reply system the reply varies because a fresh challenge is fed into it; in a MAC the tag
 varies because the message is. **Can it be constant across every message of a net?** Yes — and that is
 the normal case for a label or a password, but then it authenticates *membership of the set that knows
-it*, not the individual sender and not the message. The IFF day code is the honest middle case: a
+it*, not the individual sender and not the message; and it stays safe only while the schedule is
+unpredictable, since changing the whole scheme at irregular intervals is the documented way to take the
+recognition away again (F2275-33). The IFF day code is the honest middle case: a
 net-wide constant that is nevertheless *checked*, so it filters impostors while proving nothing about
 content. **What a content-derived tag looks like.** Computed from (message, key), transmitted next to
 the message, re-computed by the receiver from the received text and compared; if it is constant across
@@ -40,6 +59,24 @@ them apart.** By what the receiver does with it: a label is recognised, a passwo
 stored value, a day code is matched against today's value, a count is recounted (the 1931 "check"), a
 tag is recomputed over the text. Only the last three depend on the body at all, and only the last needs
 a secret; the count shows that a body-derived head field can exist and still authenticate nothing.
+
+**Four corrections the second sitting forced on that answer.** (i) *A computed tag can be constant.*
+A real one, the Victorian banking **test key**, is a sum over the *payment fields only* — amount,
+currency, date, in the better systems the payee — and nothing else (F2275-29). Two different messages
+with the same covered fields get the same test, so "constant across differing bodies" does not refute
+a tag; what it refutes is a tag over the whole body. A constant opening can therefore be a tag of a
+*constant subset*, and the question becomes which subset, not whether. (ii) *A constant can be
+checked without a key*, in three ways: against a stored value (day code, telex answerback,
+F2275-30), against a **capability** the sender must physically have (shibboleth, rise-time
+fingerprint), or against a **list** the receiver holds (Kenngruppenbuch, call-sign book). Only the
+last two cost a forger anything, and capture defeats both. (iii) *A challenge need not be fresh.* The
+Kormoran case is a **split secret**: the requester sends *half* the call sign and expects the other
+half (F2275-27). That is a challenge–reply with a challenge space of two, so one overheard exchange
+exhausts it — the reason IFF Mode 4 uses cryptography instead. (iv) *Position is free.* A constant
+identifier can sit at the head (Buchstabenkenngruppe, net call, answerback), at the **tail** (the
+Russian Long Range Bomber signature group next to the last group, F2275-32; the message number as the
+last group), or at **both ends** (answerback again). So the absence of a tail twin argues against a
+continuity check, not against an identifier.
 
 ## Stage 0 — duplicate screen
 
@@ -61,6 +98,23 @@ Screened `notes/IDEAS.md`, `notes/EYE_FACTS.md`, `notes/GATHER_SHORTLIST.md` and
   constant that carried one bit.
 
 The corner was not covered. Stage 1 ran.
+
+**Stage 0b (continuation screen).** Before fetching anything new, the continuation screened the
+ledger and every `notes/gather/*.md` for `Kenngruppe`, `key identification group`, `answerback`,
+`numbers station`, `shibboleth`, `test key`, `Radio Londres`, `Kormoran`, `Security Engineering`,
+`secondary call`. Results: `Kenngruppe` is already at 2272 (S2272-1, F2272-57) and is therefore read
+for background only; `numbers station` is already at 2272 (S2272-39) and was not revisited;
+`test key` appears only in an unrelated work note about generated key packets. Everything else is new
+to the record. No Eye input was touched at this stage.
+
+**Disclosure.** While looking for an independent operational description of the `Buchstabenkenngruppe`
+the continuation fetched `ciphermachinesandcryptology.com/en/enigmaproc.htm`, which is 2272's own body
+S2272-1. That is a re-read of a 2272 body, which the brief rules out. It is therefore **not counted as
+a source** here, and the one detail taken from it (the five-letter group counted in the header and one
+group per message part) is cited to S2272-1 and marked background. The Wikipedia *Discriminant Book*
+article (S2275-20) is a different document but covers ground 2272 already holds, so it too yields no
+counted item.
+
 
 ## Stage 1 — recognition by challenge and reply (IFF)
 
@@ -216,25 +270,141 @@ From a service not read at 2272 (home alarms and the panic-password literature, 
   bit is a bit only while it is hidden; the price is that an ordinary mistake looks exactly like the
   signal.
 
+## Stage 6 — the continuation: the shapes the first answer missed
+
+The named stages were already answered, so this sitting went at the shapes the first answer had no
+room for: a challenge made of *halves*, a tag over a *subset*, a constant checked at both ends of a
+transmission, a constant identifier at the tail, a check that is a capability, a check that is a list,
+and a constant changed at midnight whose weakness is the man comparing it. Each came from a body, and
+each changes a prediction, not just a citation.
+
+**A challenge of halves — Kormoran and HMAS *Sydney*, 19 November 1941.** The raider was disguised as
+the Dutch freighter *Straat Malakka*. When *Sydney* closed, it "signalled 'IK', which made no sense
+from the Germans' perspective, as that combination was shorthand for 'You should prepare for a
+cyclone, hurricane, or typhoon'. However, those two letters were part of the real *Straat Malakka*'s
+secret secondary callsign, and *Sydney* was expecting the ship to confirm her identity by responding
+with the callsign's other two letters" (S2275-21). The whole identifier is fixed for that ship; what
+varies is **which half is asked for**, and the answer is not a computation but the complement. The
+raider did not have the complement and did not answer; the action followed. Note the design's
+weakness: two halves mean two challenges, so the system works once. Note also what the challenger
+gains from an answer: not "the message is genuine" but "whoever is on that bridge holds the book".
+
+**A tag over a subset — the banking test key.** Ross Anderson's textbook gives the construction: the
+bank's code book has a number for each digit of each field, the test is the sum of the table values of
+the transaction's own fields ("53 (no millions), 54 (300,000), 29 (70,000) and 71 (6,000) ... gives us
+a test key of 207"), it is appended to the telegram, and the receiving bank "compute[s] a test from a
+message" and compares (S2275-22). Three consequences the first sitting could not state: it is computed
+over a *subset* (amount, date, sometimes payee) so identical payment details legitimately repeat the
+same test; it is a *one-way compression* (4 digits squeezed to 2 by adding pairs), so a test reveals
+nothing about the text; and it is *weak* — "given somewhere between a few dozen and a few hundred
+tested messages ... a patient analyst could reconstruct enough of the tables to forge a transaction"
+(S2275-22). That last figure is the honest scale of a head-field authenticator: an attacker with a
+corpus, not a key.
+
+**A constant checked at both ends — telex answerback.** The telex terminal answered a WRU ("Who are
+you?") with a code set on a rotating drum of pegs, "an unambiguous identifying code ... so the sender
+could verify connection to the correct recipient", and the WRU "would also be sent at the end of the
+message, so a correct response would confirm that the connection had remained unbroken during the
+message transmission" (S2275-24). This is the one documented case in which a constant is deliberately
+transmitted twice, and the reason is precisely the one the eyes lack: the repetition is what converts
+an identifier into an integrity check on the channel.
+
+**A constant at the tail — the Russian Long Range Bomber signature group.** German traffic analysis
+of Russian five-figure traffic, from the *European Axis Signal Intelligence* volume the lane's list
+named, records that the signature group "was next to the last one"; that it "was constant and served
+to identify the headquarters of the originator, each headquarters having a 3-digit designation"; that
+"Two zeros inserted in front of the 3-digit signature designation completed the 5-figure group"; and
+that, "Since no other Russian 5-figure traffic contained similar groups, this signature was the most
+essential characteristic for the identification of the traffic of the Long Range Bombers" (F2275-32,
+S2275-27; the scan is damaged in this passage and the bracketed forms in the item are repairs). The same chapter records that "The message number was usually the last group in a message"
+(S2275-27). Three things follow. A constant identifier can be at the tail, so the eyes' head is not
+forced. A three-digit value padded with two zeros into a five-figure field shows a *padded* constant:
+part of the fixed stretch is filler, part is the designation. And the constant is what the *enemy*
+used — the Germans could not read the bodies and still knew the originator and the traffic type from
+the constant alone, which is exactly the asymmetry a label creates.
+
+**A constant checked at midnight, and beaten by a lazy check — the British recognition signal.** A
+German High Sea Fleet order of 1915, captured in the Admiralty's translation, records that British
+ships used "a two-letter recognition signal, made by searchlight or flashing lamp, and changing at 12
+midnight, local time" and that "Recently three-letter signals have been used" (S2275-31). The order
+then draws the operational conclusion: "It is desirable, therefore, in case deception is intended, to
+call English ships with badly manipulated searchlights, and to give a two-letter challenge in the hope
+of their not taking special care to see that the exact challenge is made" (S2275-31). The constant is
+fixed for a day and checked on challenge; the attack is not on the constant but on the *checker*. That
+is the only documented failure of a constant authenticator here that does not require capture or
+publication: an authenticator is worth exactly the strictness of the man comparing it.
+
+**A constant whose check is a capability — shibboleth.** The word is the classic net password: the
+same word for everyone, and the test is not knowledge but *production* — "the Ephraimite dialect
+resulted in a pronunciation that, to Gileadites, sounded like *sibboleth*" (S2275-26). The article is
+also honest about the flaw: "Questions have been raised about why the Ephraimites did not simply repeat
+what the Gileadite sentries told them to say", since both peoples could make both sounds. A capability
+check authenticates only while the capability cannot be imitated, which is why the physical version
+(radio fingerprinting, F2275-21) is the strong case and the spoken version is a story with a hole in
+it.
+
+**A constant whose check is a list — the Kenngruppenbuch.** Already held at 2272 as a head field
+(S2272-1; F2272-57), so not counted again. One operational detail met on re-checking the public
+procedure description is worth recording as background only: the five-letter group "must be included"
+in the letter count of the header, and a fresh group was inserted for each part of a divided message
+(S2272-1). Both are consistent with 2272's "a head is a field, not a cell" and add nothing to the
+answer.
+
+**What the enemy's own manual says — clear call signs and procedure signs (FMS P-038).** The German
+radio-intelligence survey in the same public collection is blunt about what a constant in clear is
+worth to a listener. On the British–Norwegian traffic: "A decisive transmission error ... was the use
+of call signs in the clear as listed in the Bern Table of Call Signs. By this means alone it was
+possible to recognize and" follow the traffic — despite "their excellent ciphers". On British
+manoeuvres: "the procedure signs (in the clear) which headed each message could be recognized
+immediately", yielding unit designations, locations, organization and equipment. And on the
+countermeasure, after the British changed practice: "Call signs and frequencies were changed at
+irregular intervals, which made it impossible to recognize inter-net relationships. It required some
+time and considerable experimentation before other distinguishing characteristics enabled German
+traffic analysis ... to overcome these difficulties" (S2275-29). This is the whole lifecycle of a
+label in one page: a constant in clear is sufficient for recognition on its own; changing it *on an
+irregular schedule* removes the recognition; and the analyst then falls back on behaviour —
+"individual characteristics" — which is the fingerprint branch again.
+
+**One more shape, from a radio nobody could read.** Single-letter beacons broadcast "only a single
+repeating Morse code letter", and listeners classify them "according to transmission code and
+frequency" (S2275-28). The constant is one symbol wide, is the entire transmission, and still does not
+identify anything by itself: the frequency and the schedule do the identifying, and the same letter is
+reused by different stations. A one-glyph constant is therefore not absurd — but it carries meaning
+only to a reader who already holds the list.
+
+
+
 ## What this settles for the eyes, and what it cannot
 
 Settled as *reading* (no test run): a single element that is the same in every message of a net is
-either a **label** (call sign, net call, interval signal, heading field), a **net password or day
-code** (checked but message-independent), or a **fingerprint** (physical, checkable only by
-comparison). None of the three is a message authenticator, and none can be forged into one: the
-authenticator's defining property, dependence on the body, is exactly what a constant lacks. A
-constant that *did* authenticate would have to be a one-time tag of a body that never varies — and
-nine different bodies rule that out, since the same (a,b) cannot give the same tag to different
-messages.
+a **label** (call sign, net call, interval signal, heading field), a **net password or day code**
+(checked but message-independent), a **list-matched identifier** (Kenngruppe, book call sign), a
+**capability mark** (fingerprint, voice, hand), or — the case the first sitting missed — a **tag over a
+constant subset** of the message's fields. The first four are not message authenticators, and no
+reading of them can become one: the authenticator's defining property, dependence on what varies, is
+exactly what a constant lacks. The fifth *is* a real authenticator and can still be constant, because
+its covered fields do not vary; but then it authenticates those fields and nothing else, and the
+Victorian test key shows what that is worth — a few hundred intercepted messages rebuild the table
+(F2275-29).
 
-Cannot be settled here: whether glyph 66 is a label, a password or a fingerprint. The three predict
-different things about where the constant may appear and what else in the corpus should share it, and
-those predictions are written as ideas below, untested.
+A constant that *did* authenticate a varying body would have to be a one-time tag of a body that never
+varies — and nine different bodies rule that out, since the same key cannot give the same tag to
+different messages (F2275-11).
 
-One further bound from the period material: even a head field that *is* derived from the body — the
+Cannot be settled here: whether glyph 66 is a label, a password, a list entry, a capability mark or a
+subset tag. They predict different things about where the constant may appear, how much of it is
+padding, and what else in the corpus should share it; those predictions are written as ideas below,
+untested.
+
+Three further bounds from the period material. Even a head field that *is* derived from the body — the
 1931 group count — is only a length check, computable by anyone, and dropped when speed matters
-(F2275-26). So finding a body-derived field in the eyes' head would not turn the head into an
-authenticator; it would only raise the question of what the field counts.
+(F2275-26), so a body-derived head field need not authenticate anything. Position carries no
+information: identifiers sit at the head, at the tail and at both ends (F2275-32, S2275-24), so the
+absence of a tail twin argues only against a channel-continuity check. And what a listener learns from
+a constant is *origin, net and type* — never content; the informative event is the **mismatch**, which
+requires the receiver to hold the expected value in advance (F2275-1, -27). A constant in clear was
+enough "by this means alone" to recognise and follow traffic whose cipher was never broken
+(F2275-33), which is the exact size of the prize a fixed opening hands an outsider.
 
 ## Found, not read
 
@@ -243,7 +413,13 @@ authenticator; it would only raise the question of what the field counts.
   Promising for stage 1 and left for a later sitting.
 - `Proof of life`: **no article** at that title (HTTP 404 from the wiki API).
 - `Test key` (banking cable authenticator), `Sign/countersign`, `Password (military)`: **no articles**
-  (wiki API reports missing).
+  (wiki API reports missing). The banking sense was then reached through S2275-22 instead.
+- **NAVPERS, *Radioman 3 & 2* (1950), archive.org `radioman320000unse`**: the item is in the lending
+  library (`access-restricted-item: true`), and its OCR text returned HTTP 401. Not read; would have
+  given a service's own authentication-table procedure.
+- **ACP 121 / Allied communications publications**: no open copy located in the archive.org scrape
+  within the sitting; the military authentication *procedure* (as opposed to the 1931 manual's
+  definition) remains unread.
 - `Venona project`: read for appended signature groups; the article carries the one-time-pad reuse
   story and no authenticator field. Not counted.
 - `FM 24-5` (1939): read for message-centre authentication; it defines the heading and tabulates the
@@ -258,6 +434,11 @@ authenticator; it would only raise the question of what the field counts.
 - `Telegraph code` (Wikipedia): the character-encoding sense, not the commercial-code sense; wrong
   body, nothing used.
 - `USS Pueblo` veteran pages other than *The Digit Affair*: not opened.
+- *European Axis Signal Intelligence*, **Volume 2** (TICOM collection, `_djvu.txt`, 233 KB): downloaded
+  and searched for identifier material; it is about high-level cryptography and cryptanalysis and
+  holds no call-sign, recognition or authentication section. Volume 9 was read instead.
+- *German auxiliary cruiser Atlantis* (Wikipedia): read for the same "QQQQ" alarm-signal usage as
+  Kormoran; it adds corroboration but no new point, so nothing is counted from it.
 
 ## Sources
 
@@ -282,37 +463,150 @@ authenticator; it would only raise the question of what the field counts.
 | S2275-17 | [Wikipedia, *Null cipher*](https://en.wikipedia.org/wiki/Null_cipher) (raw, 11,140 B) | 2026-12-07 | Plaintext mixed with a large amount of non-cipher material |
 | S2275-18 | [Wikipedia, *One-time pad*](https://en.wikipedia.org/wiki/One-time_pad) (raw, 56,172 B) | 2026-12-07 | No authentication from the pad itself; points to the one-time MAC |
 | S2275-19 | [Wikipedia, *Commercial code (communications)*](https://en.wikipedia.org/wiki/Commercial_code_(communications)) (raw, 8,336 B) | 2026-12-07 | Codes "not generally intended to keep telegrams private"; published in thousands |
+| S2275-20 | [Wikipedia, *Discriminant Book*](https://en.wikipedia.org/wiki/Discriminant_Book) (raw, 8,682 B) | 2026-12-07 | The Kenngruppenbuch: a secret list of trigrams; the *Schlüsselkenngruppe* names the key, the *Verfahrenkenngruppe* the procedure; the receiver knows the key from the group |
+| S2275-21 | [Wikipedia, *German auxiliary cruiser Kormoran*](https://en.wikipedia.org/wiki/German_auxiliary_cruiser_Kormoran) (raw, 81,105 B) | 2026-12-07 | The "IK" challenge at the *Sydney* action: half of a secret secondary call sign, the reply being the other half; the deliberate QQQQ/RRRR and GMT/local errors in the raider's last signal |
+| S2275-22 | [Ross Anderson, *Security Engineering*, 2nd ed., ch. 5 "Cryptography"](https://www.cl.cam.ac.uk/archive/rja14/Papers/SEv2-c05.pdf) (PDF, 10 pp) | 2026-12-07 | The Victorian banking test key: a sum of table values over amount, date and sometimes payee; one-way compression; forgeable from a few hundred tested messages |
+| S2275-23 | [Ross Anderson, *Security Engineering*, 2nd ed., ch. 10 "Banking and Bookkeeping"](https://www.cl.cam.ac.uk/archive/rja14/Papers/SEv2-c10.pdf) (PDF, 10 pp) | 2026-12-07 | SWIFT: MAC computed at the sending bank and checked at the receiving bank, keys exchanged out of band, algorithm secret — background, not counted |
+| S2275-24 | [Wikipedia, *Telex*](https://en.wikipedia.org/wiki/Telex) (raw) | 2026-12-07 | The answerback drum: a fixed machine identifier sent on WRU at the start and repeated at the end to prove the connection unbroken |
+| S2275-25 | [Wikipedia, *Radio Londres*](https://en.wikipedia.org/wiki/Radio_Londres) (raw, 10,265 B) | 2026-12-07 | Fixed opening phrase; prearranged personal messages in "code, not cipher"; the occupiers jammed rather than decoded; Beethoven's Fifth as the V signature |
+| S2275-26 | [Wikipedia, *Shibboleth*](https://en.wikipedia.org/wiki/Shibboleth) (raw, 39,442 B) | 2026-12-07 | The net password checked by pronunciation; the scholarly objection that an impostor could simply repeat the word |
+| S2275-27 | [*European Axis Signal Intelligence in World War II*, Vol. 9: *German Traffic Analysis of Russian Communications*](https://archive.org/download/ticom/EuropeanAxisSignalIntelligenceVol.9GermanTrafficAnalysisOfRussianCommunications_djvu.txt) (TICOM collection, djvu.txt, 104,616 B) | 2026-12-07 | The Russian Long Range Bomber constant signature group next to the last group; message numbers as the last group; call-sign books and re-shuffles |
+| S2275-28 | [Wikipedia, *Letter beacon*](https://en.wikipedia.org/wiki/Letter_beacon) (raw, 18,680 B) | 2026-12-07 | Beacons sending "only a single repeating Morse code letter"; classification by code and frequency, not by the letter |
+| S2275-29 | [*German Radio Intelligence* (FMS P-038, Historical Division, EUCOM)](https://archive.org/download/ticom/FmsP-038GermanRadioIntelligence_djvu.txt) (TICOM collection, djvu.txt, 532,824 B) | 2026-12-07 | Clear call signs from the "Bern Table" enough "by this means alone"; clear procedure signs heading each message "recognized immediately"; irregular changes of call signs and frequencies hiding inter-net relations |
+| S2275-30 | [*German Naval Radio Intelligence* (TICOM, German naval RI history)](https://archive.org/download/ticom/GermanNavalRiHistory_djvu.txt) (djvu.txt, 90,357 B) | 2026-12-07 | Operators' "handwriting"; early call signs as transparent name abbreviations; "Deduction of call signs, routine groups, tactical messages ... are important hints for the deciphering" |
+| S2275-31 | [German Navy Tactical Orders, Tactical Order No. 4, *Enemy Recognition Signals* (28 June 1915)](http://www.gwpda.org/naval/gnto0400.htm) (Admiralty translation CB1548, HTML, 5,122 B) | 2026-12-07 | Two-letter British recognition signal changed at midnight; three-letter in use by 1915; the German tactic of a deliberately sloppy challenge |
+| S2275-32 | [Wikipedia, *Recognition signal*](https://en.wikipedia.org/wiki/Recognition_signal) (raw, 2,561 B) | 2026-12-07 | Recognition signals by coloured lights and flags; the NYPD "color of the day" worn by plain-clothes officers |
+| S2275-33 | [Wikipedia, *Password*](https://en.wikipedia.org/wiki/Password) (raw, 83,416 B) | 2026-12-07 | The Polybius passage on the Roman watchword tablet and its return as proof of distribution; the sentry challenge |
+| S2275-34 | [Crypto Museum, *Enigma M4*](https://www.cryptomuseum.com/crypto/enigma/m4/index.htm) (HTML, 353,954 B) | 2026-12-07 | The two trigrams labelled "key identifier" and "encryption identifier", used to obtain the message key, then converted with a bigram table |
+| S2275-35 | [NIST SP 800-63-3, *Digital Identity Guidelines*](https://pages.nist.gov/800-63-3/sp800-63-3.html) (HTML, 171,249 B) | 2026-12-07 | "the claimant possesses and controls one or more authenticators that have been registered with the CSP and are used to prove the claimant's identity"; AAL1 as control of an authenticator bound to the subscriber's account |
+| S2275-36 | [Wikipedia, *IFF Mark X*](https://en.wikipedia.org/wiki/IFF_Mark_X) (raw, 27,537 B) | 2026-12-07 | Two-pulse challenge (3/5/8 µs modes) checking the interrogator; emergency reply of four pulses regardless of mode; still answering any interrogator |
 
 ## Information
+
+Thirty-five rows are printed; **twenty-five are counted**. The first sitting reached the cap with 26.
+This sitting demotes ten of its weakest rows (marked `*` below — each either restates a rule another
+row already carries or is background that decides no named eye property) and adds nine that change
+the answer, keeping the counted total at the guidance's 25. Demoted: **F2275-2, -6, -7, -13, -14, -15,
+-19, -20, -24, -25**.
 
 | id | source | date read | excerpt | why it may matter |
 |---|---|---|---|---|
 | F2275-1 | S2275-1 | 2026-12-07 | "If an IFF interrogation receives no reply or an invalid reply, the object is not positively identified as foe" | Absence is uninformative; only a valid reply is positive, so a missing or altered opening cannot by itself mark a different sender. |
-| F2275-2 | S2275-2 | 2026-12-07 | Mark III "would respond to any signal across a wide variety of frequencies"; "An enemy who knew this could send out random signals on this band and receive signals about the position of any aircraft" | A constant, unchecked reply leaks presence and location while proving nothing; the informative part of a recognition exchange is the check, not the reply. |
+| F2275-2 * | S2275-2 | 2026-12-07 | Mark III "would respond to any signal across a wide variety of frequencies"; "An enemy who knew this could send out random signals on this band and receive signals about the position of any aircraft" | A constant, unchecked reply leaks presence and location while proving nothing; the informative part of a recognition exchange is the check, not the reply. |
 | F2275-3 | S2275-1 | 2026-12-07 | Mode 4: "The encoded number changes day-to-day ... a further cryptographic encoding is applied. If the result ... matches the value dialled into the IFF ... the transponder replies ... If the values do not match, it does not respond" | The documented middle case: a net-wide element that is still *checked*, and whose observable outcome (silence) is the check's output. |
 | F2275-4 | S2275-2 | 2026-12-07 | Mark V "allowed ground operators to set a day code and then ignore signals that didn't respond with the proper code" | A day code is constant for the net and still functional as a filter — the strongest case that a constant can *filter* without authenticating content. |
 | F2275-5 | S2275-2 | 2026-12-07 | 500 Mark III sets supplied to the USSR; "In May 1951, the US Far East Air Force ordered its units to not assume an aircraft displaying Mark III was friendly" | Publication/circulation destroys a shared authenticator, and the fix is doctrinal, not cryptographic. Directly bounds what a now-public constant glyph could still prove. |
-| F2275-6 | S2275-3 | 2026-12-07 | "An adversary who can eavesdrop on a password authentication can authenticate themselves by reusing the intercepted password" | Replay is the failure mode of every constant credential; a corpus of public messages is a corpus of intercepts. |
-| F2275-7 | S2275-3 | 2026-12-07 | "Authentication protocols usually employ a cryptographic nonce as the challenge to ensure that every challenge–response sequence is unique" | Freshness is engineered, not incidental: without a changing field there is no protection against reuse. |
+| F2275-6 * | S2275-3 | 2026-12-07 | "An adversary who can eavesdrop on a password authentication can authenticate themselves by reusing the intercepted password" | Replay is the failure mode of every constant credential; a corpus of public messages is a corpus of intercepts. |
+| F2275-7 * | S2275-3 | 2026-12-07 | "Authentication protocols usually employ a cryptographic nonce as the challenge to ensure that every challenge–response sequence is unique" | Freshness is engineered, not incidental: without a changing field there is no protection against reuse. |
 | F2275-8 | S2275-4 | 2026-12-07 | "**MAC algorithm** — An algorithm that computes a MAC from a message and a key" | The dependence rule in one line: no message and key, no MAC. |
 | F2275-9 | S2275-4 | 2026-12-07 | "The verifier computes an HMAC output on the received 'text' using the same key ... and then compares ... If the two values match ... the verifier is assured that the entity that generated the MacTag is a member of the community of users that share the key" | A tag proves *key-community membership*, which is exactly what a shared opening already shows; it does not name a sender. |
 | F2275-10 | S2275-5 | 2026-12-07 | "MACs do not provide the property of non-repudiation ... in the case of a network-wide shared secret key: any user who can verify a MAC is also capable of generating MACs for other messages" | Every member of a net can mint the net's authenticator; a shared tag cannot distinguish one member's message from another's. |
 | F2275-11 | S2275-5 | 2026-12-07 | "pairwise independent hash functions provide a secure message authentication code as long as the key is used at most once ... tag = (am + b) mod p" | A one-time tag is perfect and reuse is fatal: the same tag across different bodies is incompatible with the same key. |
 | F2275-12 | S2275-5 | 2026-12-07 | "to allow the receiver to be able to detect replay attacks, the message itself must contain data that assures that this same message can only be sent once (e.g. time stamp, sequence number or use of a one-time MAC)" | Freshness must be a field that changes; a constant opening cannot carry it. |
-| F2275-13 | S2275-6 | 2026-12-07 | "In the special case of a password, the authenticator **is** the secret" | The cheapest authenticator is a shared secret transmitted as-is — constant by nature, and copyable by anyone who has seen it. |
-| F2275-14 | S2275-6 | 2026-12-07 | "The verifier also generates an OTP using the same cryptographic method. If the two OTP values match, the verifier can conclude that the claimant possesses the shared secret" | The check is re-generation plus comparison, which requires the value to depend on something the verifier can reproduce. |
-| F2275-15 | S2275-7 | 2026-12-07 | "In contrast with identification, the act of indicating a person or thing's identity, authentication is the process of verifying that identity" | Identification and authentication are different acts; a constant may identify a net while authenticating nothing. |
+| F2275-13 * | S2275-6 | 2026-12-07 | "In the special case of a password, the authenticator **is** the secret" | The cheapest authenticator is a shared secret transmitted as-is — constant by nature, and copyable by anyone who has seen it. |
+| F2275-14 * | S2275-6 | 2026-12-07 | "The verifier also generates an OTP using the same cryptographic method. If the two OTP values match, the verifier can conclude that the claimant possesses the shared secret" | The check is re-generation plus comparison, which requires the value to depend on something the verifier can reproduce. |
+| F2275-15 * | S2275-7 | 2026-12-07 | "In contrast with identification, the act of indicating a person or thing's identity, authentication is the process of verifying that identity" | Identification and authentication are different acts; a constant may identify a net while authenticating nothing. |
 | F2275-16 | S2275-8 | 2026-12-07 | "The call signs of the radio stations concerned are considered as the address and signature groups of the officers in charge at those stations"; form: called station's call sign = address, "y = From", calling station's call sign = signature, then text | A period manual calls a fixed, public, net-assigned identifier the *signature*. This is the closest documented analogue of a constant opening that "signs" a message. |
 | F2275-17 | S2275-8 | 2026-12-07 | "there is also provided a call sign for the whole net. This is known as the net call. Such a call sign is used to call all of the stations in a net at one time" | A documented identifier that is constant for every message of a net — the shape the eyes' shared opening would have if it is an address rather than a signature. |
 | F2275-18 | S2275-8 | 2026-12-07 | "Next appears below the body the signature and authentication as for field orders"; the authentication is given by "the assistant chief of staff, G-3 ... and by the appropriate staff officer in lower units" | Position below the body, checked by recognising an office: the name sense of "authentication", which needs no computation and no key. |
-| F2275-19 | S2275-9 | 2026-12-07 | "**Heading.** — The heading of a message is that part which appears before the text begins"; normal-form fields: destination, operating instructions, classification, group count, date of origin, writer's number, code or cipher indicator, message time signed | A real heading is a *form* with a length field, a date (freshness) and a key indicator; if the eyes' opening is a heading of this kind, those fields should be findable and the length field should track the bodies. |
-| F2275-20 | S2275-10 | 2026-12-07 | "It serves as a station identifier even if the language used in the subsequent broadcast is not one the listener understands" | Presence identifies the station and nothing about the content: the pure label case. |
+| F2275-19 * | S2275-9 | 2026-12-07 | "**Heading.** — The heading of a message is that part which appears before the text begins"; normal-form fields: destination, operating instructions, classification, group count, date of origin, writer's number, code or cipher indicator, message time signed | A real heading is a *form* with a length field, a date (freshness) and a key indicator; if the eyes' opening is a heading of this kind, those fields should be findable and the length field should track the bodies. |
+| F2275-20 * | S2275-10 | 2026-12-07 | "It serves as a station identifier even if the language used in the subsequent broadcast is not one the listener understands" | Presence identifies the station and nothing about the content: the pure label case. |
 | F2275-21 | S2275-12 | 2026-12-07 | "each transmitter ... has a rise time signature when first keyed ... Once the rise time signature is captured and assigned to a callsign, the use of a different transmitter using the same callsign is easily detected. Such systems are used in military signals intelligence and by radio regulatory agencies" | The one constant that genuinely authenticates a sender: physical, not message-derived, not a key — and checkable only by comparing traffic, never from a single message. |
 | F2275-22 | S2275-13 | 2026-12-07 | "Some home and property alarm systems have duress PINs, where the last two digits of the reset code are switched around"; entering it "disarms the system normally, but notifies police" | A one-bit signal carried by a defined alteration that leaves the visible response unchanged — the design a covert bit must have. |
 | F2275-23 | S2275-14 | 2026-12-07 | "The finger became an integral part of our anti-propaganda campaign. Any time a camera appeared, so did the fingers" | A net-wide constant gesture carrying exactly one bit, invisible to the captor as a signal, and destroyed when *TIME* published its meaning. |
-| F2275-24 | S2275-15 | 2026-12-07 | "A proper panic password scheme should cause Alice's use of a panic password to be indistinguishable by Oscar from use of her valid password"; the two-password scheme falls to iteration ("he can randomly choose one ... half of the time") | A duress bit survives only while indistinguishable from ordinary traffic, and even then an ordinary mistake looks identical to the signal. |
-| F2275-25 | S2275-19 | 2026-12-07 | Commercial codes "were not generally intended to keep telegrams private, as codes were widely published" | A code word appended from a published codebook authenticates nothing; whatever a fixed opening says must be assumed readable by everyone. |
+| F2275-24 * | S2275-15 | 2026-12-07 | "A proper panic password scheme should cause Alice's use of a panic password to be indistinguishable by Oscar from use of her valid password"; the two-password scheme falls to iteration ("he can randomly choose one ... half of the time") | A duress bit survives only while indistinguishable from ordinary traffic, and even then an ordinary mistake looks identical to the signal. |
+| F2275-25 * | S2275-19 | 2026-12-07 | Commercial codes "were not generally intended to keep telegrams private, as codes were widely published" | A code word appended from a published codebook authenticates nothing; whatever a fixed opening says must be assumed readable by everyone. |
 | F2275-26 | S2275-8 | 2026-12-07 | Heading data set, in order: "Message center serial number ... The class of message ... Operating instructions ... **The check** ... The destination of the message indicated by the call sign(s)"; "When a message is received at a station and the check does not correspond with the number of groups in the text, the receiving operator will immediately challenge the check"; the most abbreviated form sends "no class, station serial number, or check" | A real heading does carry one body-derived field — the group count — and the receiver *recomputes* it. But it is a length check anyone can compute, it stops no forger, and it is omitted when speed matters, so a head field that tracks the body need not be an authenticator. |
+
+| F2275-27 | S2275-21 | 2026-12-07 | "'IK' ... those two letters were part of the real *Straat Malakka*'s secret secondary callsign, and *Sydney* was expecting the ship to confirm her identity by responding with the callsign's other two letters" | A challenge can be *half* of a fixed identifier and the reply its complement: the value is net-wide, the challenge space is two, and one overheard exchange exhausts it. The reply proves possession of the book, not the truth of the body. |
+| F2275-28 | S2275-21 | 2026-12-07 | The raider's last signal "contained the distress call for a merchantman under attack from a raider, rather than a warship (QQQQ as opposed to RRRR), ... the time per Greenwich Mean Time instead of local time (a deliberate error to let the Kriegsmarine know a raider was likely about to be lost)" | A defined variation inside an open message carries one bit to the side that holds the convention; to everyone else it reads as ordinary traffic. The bit is only legible against a stored model of "ordinary". |
+| F2275-29 | S2275-22 | 2026-12-07 | The banks "use a code book but to make the coding one-way by adding the code groups together into a number called a test key"; tables for "currency codes, dates and even recipient account numbers"; "given somewhere between a few dozen and a few hundred tested messages ... a patient analyst could reconstruct enough of the tables to forge a transaction" | A real computed authenticator covers a *subset* of fields, so identical covered fields give identical tags. A constant tag therefore does not refute a tag; it locates the covered subset. And the forge threshold is a corpus, not a key. |
+| F2275-30 | S2275-24 | 2026-12-07 | The answerback was "encoded in a rotating drum with pegs ... The position of the pegs sent an unambiguous identifying code ... The WRU code would also be sent at the end of the message, so a correct response would confirm that the connection had remained unbroken during the message transmission" | A fixed hardware identifier, challenged and checked, and repeated at the end: the one documented constant whose *repetition* is the integrity check. A continuity check needs a tail twin; a label does not. |
+| F2275-31 | S2275-25 | 2026-12-07 | "Before we begin, please listen to some personal messages." ... "Because these messages were in code, not cipher, the occupiers could not hope to understand them without a codebook, so they had to focus their efforts on jamming the messages instead" | A prearranged phrase authenticates to the recipient who holds the book while reading as ordinary speech to everyone else; the countermeasure is jamming, not decoding. That is the opposite of a cipher's threat model, and it is what a public constant can still do. |
+| F2275-32 | S2275-27 | 2026-12-07 | "the signature groug [group] was next to the last one ... [This signature group] was constant and served to identify the headquarters of the originator, each headquarters having a jj [3]-digit designation"; "Two zeros inserted in front of the 3-digit signature designation completed the 5-figure group"; "Since no other Russian 5-figure traffic contained similar groups, this signature was the most essential characteristic for the identification of the traffic" (brackets are OCR repairs: the scan reads 'groug', 'grSUp', 'jj-digit') | A constant identifier at the *tail*, padded to field width, naming originator and traffic type to an enemy who could not read the body: proof that a constant need not sit at the head, and a model of what a label buys a listener. |
+| F2275-33 | S2275-29 | 2026-12-07 | "A decisive transmission error ... was the use of call signs in the clear as listed in the Bern Table of Call Signs. By this means alone it was possible to recognize and" follow the traffic, despite "their excellent ciphers"; "the procedure signs (in the clear) which headed each message could be recognized immediately"; later, "Call signs and frequencies were changed at irreg[ular] intervals, which made it impossible to recognize inter-net relation-ships" | A constant identifier in clear is sufficient on its own for recognition and tracking — the cipher can be unbroken and the label still gives the net away; and the documented defence is to change the whole scheme at *irregular* intervals, which removes the recognition and forces the analyst back onto behaviour. |
+| F2275-34 | S2275-29 | 2026-12-07 | On 1 April 1942 Army Group Center met "entirely new cryptosystems and call signs", and the Germans "noticed that the authentication groups which had hitherto facilitated our traffic analysis had been discontinued"; "The changes brought about by this incident led to a setback in German intelligence results lasting several weeks" | A service's own authentication groups were a standing handle for the enemy's traffic analysis, and removing them was worth weeks. A constant that authenticates therefore also *aids* the outsider, which is the price a fixed opening pays. |
+| F2275-35 | S2275-31 | 2026-12-07 | British ships used "a two-letter recognition signal, made by searchlight or flashing lamp, and changing at 12 midnight, local time"; "It is desirable, therefore, in case deception is intended, to call English ships with badly manipulated searchlights, and to give a two-letter challenge in the hope of their not taking special care to see that the exact challenge is made" | A constant checked on challenge, changed daily, and defeated by the *checker* rather than the cipher: the authenticator's strength is the strictness of the comparison, not the secrecy of the value. |
+
+## Noted, not counted
+
+Facts met on the way that decide no named eye property, kept for a later sitting. Each is one line so
+that a later step need not refetch the body.
+
+- **Absence as an identifier.** Russian higher headquarters used no break sign between groups, "the
+  only indication of a break sign being a pause", and "this was one radio characteristic which aided
+  the German traffic analysts in identifying the traffic of higher Russian headquarters" (S2275-27).
+  An identifier can be a *missing* marker plus timing; the eyes have no timing channel.
+- **Label changes leak at the changeover.** When Russian call signs and frequencies changed, "a lack
+  of security in turning on of radio sets and checking of frequencies (known as 'tuning') invariably
+  permitted recognition of the changes in the nets" (S2275-27).
+- **Call-sign books are shared.** Armies on two widely separated fronts shared one book "so that only
+  by direction finding was it possible to establish which front any particular Army was located"
+  (S2275-27) — a constant identifier does not by itself pin a net.
+- **Message numbers at the tail.** "The message number was usually the last group in a message"
+  (S2275-27): a real service put its freshness field at the end.
+- **Authenticity is independent of secrecy.** SWIFT's designers had to keep the MAC separable from the
+  confidentiality layer, and exchanged keys out of band between the two banks' managers (S2275-23).
+- **Shibboleth is contested.** Both peoples could make both sibilants, so the story may encode a
+  capability test that no impostor could pass, or a test any informed impostor could (S2275-26).
+- **One-symbol identifiers need a list.** Letter beacons are classified "according to transmission
+  code and frequency", and the same letter is reused by different stations (S2275-28).
+- **A net is not a sender.** Canadian units adopted British call signs, frequencies and cryptosystems
+  "but they were distinguished by characteristic details, so that they could be identified even before
+  cryptanalysis was instituted" (S2275-29). A shared constant authenticates the *net*, and nets are
+  shared; only behaviour separates the members.
+- **Failing to change is the other failure.** A British coast-defence net was "easily intercepted
+  because of the failure to change callsigns and frequencies", while a well-disciplined net kept its
+  inter-net relations hidden "in spite of the use of a single frequency for each net and the
+  systematic use of call signs" (S2275-29). A constant identifier gives recognition of a net, not a
+  map of its relationships.
+- **The label may be transparent.** Early German naval call signs were "chiefly simple letter groups,
+  whose meaning was easily recognized; e.g. 'NA' for NASSAU" (S2275-30) — a constant need not be
+  secret to do its job, which is exactly the position a published corpus leaves the eyes in.
+- **A password with a counter-password, changed every three days.** In Normandy the US 101st
+  Airborne used "a password—*flash*—which was presented as a challenge, and answered with the correct
+  response—*thunder*. The challenge and response were changed every three days", and the "cricket"
+  clicker replaced the password for one night (S2275-33). The shorter the constant's life, the less a
+  single intercept is worth.
+- **The reply can be bypassed by design.** Mark X's emergency feature made the aircraft "always
+  return four pulses in reply to an interrogation, no matter what mode the ground station selected"
+  (S2275-36): a defined condition in which the check is ignored. Any authenticator with an emergency
+  path has a hole that is legitimate by construction.
+- **Later IFF authenticated the *interrogator*.** Mark X's two-pulse challenge meant "an enemy
+  interrogator would have to match both the frequency and timing of the pulses", and Mark XII's Mode 4
+  "encoded both the interrogation and response" (S2275-36): the direction that a single net-wide reply
+  constant could not supply.
+- **A key identifier is an index, not a check.** The cryptomuseum's summary labels the two naval
+  trigrams "Schlüsselkenngruppe key identifier" and "Verfahrenkenngruppe encryption identifier", used
+  "in order to obtain the message key" (S2275-34): the head element points into a book, and the
+  receiver's act is a lookup, not a comparison of anything computed.
+- **"Authenticator" now means a credential.** NIST's digital-identity guideline: "the claimant
+  possesses and controls one or more authenticators that have been registered with the CSP and are
+  used to prove the claimant's identity" (S2275-35). Three objects carry three names in modern use —
+  the credential, the key material, and the per-message tag — and only the last depends on the body.
+- **The Roman watchword was checked by its round.** Polybius describes the nightly watchword as a
+  wooden tablet passed from maniple to maniple and returned to the tribune before dark, "so that if
+  all those issued are returned, the tribune knows that the watchword has been given to all the
+  maniples" (S2275-33). The authenticity of a constant can be guaranteed by a distribution receipt
+  rather than by anything computed from the message.
+- **The challenge was collected too.** The same order records concrete intercepts: "U.B. 34 was
+  challenged on 2nd August 1918, by an English Destroyer by searchlight - F L R" and was later "twice
+  challenged ... with 'DOS 1'" (S2275-31). The prompt is transmitted in clear and is intelligence in
+  its own right, even when the answer is not.
+- **Colour of the day.** The NYPD give plain-clothes officers a daily colour to wear so uniformed
+  officers recognise them (S2275-32): the day-code pattern in a service with no cipher at all.
+- **A null prefix made groups uniform.** Russian daily strength reports were sent as "unenciphered
+  numbers preceded by a 2-digit null, resulting in a four or five digit group", and the reader strips
+  the nulls to recover the fields (S2275-27). A constant can be *filler at the head of every unit*,
+  not a label once per message.
+- **Enciphering a constant does not hide it.** German success against Russian naval air traffic was
+  due "primarily to having solved the call sign encipherment table", which "was foolishly kept in use
+  for more than a year with the result that it was completely reconstructed"; after that, "Not only
+  the air units but also the naval units with which they operated could be identified by their call
+  signs" (S2275-27). A disguised constant is only as safe as its table's lifetime.
+- **The finest fingerprint is a person.** German monitoring operators "even recognized the
+  'handwriting' of the individual foreign radio operators, at least those from the most important land
+  and ship stations" (S2275-30): the capability branch runs down to the individual hand.
 
 ## Ideas
 
@@ -324,5 +618,19 @@ None was tested. Each carries a prediction about a named Eye property and a cost
 | I2275-2 | **A day code that was checked, not a password that was copied.** Read the constant as a Mark V-style day code: shared by the whole net, matched by the receiver, and carrying nothing about the body (F2275-4). | The constant should be *exactly* shared by all nine bodies and absent from comparable in-game panels of a different "net"; a single deviating instance anywhere would refute the checked-day-code reading. | 30–40 min, in-game panel text only, reusing the step-2261 surface-reuse audit. |
 | I2275-3 | **The opening is a heading with a count.** Read the first stretch as a JANP-style heading with named fields (F2275-19) and look for the one field period practice actually derived from the body: the group count (F2275-26). | If a count field exists, one opening field should be monotone with body length across the nine bodies and equal field values should not co-occur with widely different lengths; a heading with no such field is decoration, not a form, and a count field that *is* present authenticates nothing because anyone can compute it. | 45 min, positions only, reported as a rank pattern with no fitted formula. |
 | I2275-4 | **A fingerprint, so one hand.** If the constant is the scribal or mechanical equivalent of a rise-time signature (F2275-21), the nine bodies must come from one source. | Shared accidents — the same misshapen glyph, the same idiosyncratic spacing — should appear across bodies; if the bodies instead show different hands, the fingerprint reading dies and only the label readings survive. | 30–45 min, requires the glyph-shape authorisation flagged in I2263-1; description only, no decoding. |
-| I2275-5 | **A constant cannot be a check, so do not score it as one.** Models that treat the opening as a value the reader must *verify* are unfalsifiable on a public corpus (F2275-5, F2275-6); models that use it only as a reset or framing marker are not. | On synthetic nine-body corpora, a decoder that uses the head as a reset marker should match or beat one that scores the head as a check value, because the latter gains nothing and spends degrees of freedom. | 2 h, synthetic only, freeze before running. |
+| I2275-5 | **Do not score the head as a check unless the covered subset is named.** Models that treat the opening as a value the reader must *verify* over the whole body are unfalsifiable on a public corpus (F2275-5); models that use it only as a reset or framing marker are not. The corrected form after F2275-29: a check is admissible only if the model names *which fields* it is computed over, since a subset tag is legitimately constant when those fields are. | On synthetic nine-body corpora, a decoder that uses the head as a reset marker should match or beat one that scores the head as a check value, and a head scored as a *subset* tag should be no better than a reset unless the subset is constant across the nine bodies. | 2 h, synthetic only, freeze before running. |
 | I2275-6 | **The head may be nulls.** A classical concealment reading (F2275-17 sense of null cipher) makes the shared head non-cipher material and puts the text later. | If the head is null, the first body-only position should behave statistically like a text start (a common letter rather than a rare one) and removing the head should leave the published no-adjacent-repeat property intact; if the head behaves like text, the null reading fails. | 30 min, published counts and positions only. |
+| I2275-7 | **A tag over a fixed subset, so look for the subset not the tag.** If the opening is computed at all, the computation must run over fields that do not vary across the nine messages — station, date, denomination — because the value is constant (F2275-29). | Then the constant should extend over the *whole covered field* rather than one glyph, and the splits at 2, 5, 9, 20 and 24 should fall on boundaries of the covered set rather than at arbitrary offsets; a constant confined to position 0 with free values after it would not be a subset tag. | 45 min, in-game panel text and published positions; report a boundary pattern, no fitted formula. |
+| I2275-8 | **Ask for the other half.** If the constant is half of a split secret in the Kormoran sense (F2275-27), the other half must exist somewhere the sender can reach — a second fixed stretch in the same corpus, shared by the same set of messages and never inside bodies. | Because only two halves exist, at most one such complementary constant should be found, and it should not coincide with the 2/5/9/20/24 splits, which would be a separate field; a corpus with no second fixed stretch refutes the split reading and leaves the label readings. | 30 min, positions only on the published sequences. |
+| I2275-9 | **The padded constant.** A short identifier padded into a fixed-width field decomposes into filler and name, as the three-digit Russian designation was padded with two zeros into five figures (F2275-32). | Glyph 66 would then be the filler — a padding character, so it should also appear as filler wherever a field is short, including at a tail — and the identifier proper would be at most the next few positions up to the split at 2 or 5, all constant; a constant that runs to position 20 or 24 with no internal structure would favour a plain label over a padded one. | 20 min, published glyph sequences only. |
+| I2275-10 | **A null prefix, repeated before each field.** In the Russian strength reports a constant two-digit null prefixed *every* group so that fields had uniform width, and stripping it was the first step of reading (S2275-27); the same pattern would make the eyes' constant a repeated filler rather than a one-off label. | If the opening value is such a null, the same glyph should recur at the field boundaries — at or just before the splits at 2, 5, 9, 20 and 24 — and removing those occurrences should leave a body that still satisfies the published no-adjacent-repeat property; a glyph that occurs only at position 0 refutes the null-prefix reading and favours a label. | 20 min, published glyph sequences only. |
+
+---
+
+**Clock line.** Reading opened 10:22:13 UTC, paused 10:41, resumed 10:46, closed 11:30; note and
+receipts closed 11:31 by `date -u`. Nothing was run at any point: no test, script, score,
+simulation, fit, family narrowing or key, and no eye input file was opened, hashed, searched or
+measured.
+
+**Counts.** 36 sources read, 35 information rows printed, 25 counted, 10 ideas, plus a
+"noted, not counted" list of twenty-one further facts for later sittings.

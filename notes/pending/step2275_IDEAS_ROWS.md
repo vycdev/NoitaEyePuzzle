@@ -1,59 +1,84 @@
 # Step 2275 pending rows (lane 2) — authenticators and labels
 
-Reading-only step, 2026-12-07. Start `date -u` **10:22:13 UTC**; reading and source location closed
-**10:41 UTC** (about 19 minutes); this file and the receipts closed **10:45 UTC**. Nothing was run: no
-test, script, score, simulation, fit, family narrowing or key, and no eye input file was opened, hashed
-or searched. The brief's 120-minute reading floor was **not reached** — this executor reads at machine
-speed and nineteen bodies covered the five named stages in 19 minutes — and the note says so plainly
-rather than padding the clock. No shared file was edited: `notes/IDEAS.md`, `notes/GATHER_SHORTLIST.md`,
-`README.md`, `AGENTS.md`, `data/research-map.json` and `research-map.html` are untouched, and step
-2272's pending rows are left in place. Stage 0 screened at least the twelve required terms; the only
-prior coverage is 2272's SOE authenticator (F2272-103), 2214's poem-code duress and 2272's call-sign
-traffic analysis. There is no prior body on identification friend-or-foe, challenge–reply,
-message authentication codes, signature tunes or test phrases.
+Reading-only step, 2026-12-07, two sittings. Start `date -u` **10:22:13 UTC**; part 1 reading closed
+**10:41**; part 2 ran **10:46–11:30** and closed shortly after. Measured reading is about 49 minutes and the whole step 68 minutes of
+wall clock, short of the brief's 120-minute floor and the continuation's 12:12 target; the note
+states the shortfall rather than padding the clock.
+Nothing was run: no test, script, score, simulation, fit, family narrowing or key, and no eye input
+file was opened, hashed or searched. No shared file was edited: `notes/IDEAS.md`,
+`notes/GATHER_SHORTLIST.md`, `README.md`, `AGENTS.md`, `data/research-map.json` and
+`research-map.html` are untouched, step 2272's pending rows are left in place, and no other lane's
+note was touched.
 
-Counts for the journal line: **19 sources / 26 information items / 6 ideas.**
+Stage 0 screened the twelve required terms; the only prior coverage was 2272's SOE authenticator
+(F2272-103), 2214's poem-code duress and 2272's call-sign traffic analysis, with no body anywhere on
+identification friend-or-foe, challenge–reply, message authentication codes, signature tunes or test
+phrases. The continuation screened ten further terms: `Kenngruppe` and `numbers station` are already
+2272's, `test key` appears only in an unrelated work note, and the rest were new. One disclosure: the
+continuation fetched 2272's own body S2272-1 by mistake, did not count it, and says so in the note.
 
-**Two-sentence summary for the ledger.** I read nineteen public documents on what a fixed element can
-prove when it carries authenticity rather than a key — IFF interrogation and the Mark III/Mark V day
-codes, NIST's MAC definition and its "member of the community of users that share the key" rule, the
-one-time MAC and its reuse failure, the 1931 field manual whose signature field is literally the
-sender's call sign and whose heading carries a group-count "check" verified by counting, interval
-signals, call signs and net calls, radio fingerprinting, home-alarm duress PINs, the Pueblo crew's
-constant gesture and the panic-password literature's indistinguishability requirement. The invariant is
-that a constant element is a label, a net password or a fingerprint, never a message authenticator; it
-proves membership of the set that knows it and nothing about the message, and once it circulates it
-proves nothing at all.
+Counts for the journal line: **36 sources / 35 information rows printed / 25 counted / 10 ideas**
+(plus 21 further facts noted but not counted).
+Ten of the first sitting's counted rows are demoted (marked `*`) to keep the guidance's 25 after
+nine new counted facts; the demotions and the one corrected idea title are recorded in the note and
+in `results/gather_2275_20261207/RECEIPT.json`.
 
-**New ideas for `notes/IDEAS.md`** (lane 1 folds these; full table with sources, predictions and costs
-is in `notes/gather/GATHER_2275.md`, rows S2275-1…-19, F2275-1…-26, I2275-1…-6). All six are unrun
-predictions about the published glyphs or about how they were made; none needs a key and none was
-tested.
+**Two-sentence summary for the ledger.** I read thirty-six public documents on what a fixed element
+can prove when it carries authenticity rather than a key — IFF interrogation and its day codes,
+NIST's MAC definition, the Victorian banking test key, the SWIFT MAC, the 1931 field manual whose
+signature field is the sender's call sign and whose heading carries a group count, the Kenngruppenbuch,
+telex answerback, the 1931 net call, radio fingerprinting, duress PINs, the Pueblo gesture, the
+panic-password literature, Radio Londres personal messages, the shibboleth, the Kormoran split call
+sign and covert error bits, a 1915 German order on British recognition signals, and three German
+signals-intelligence surveys of Russian traffic. The
+invariant is that a constant element is a label, a net password, a list entry, a capability mark or a
+tag over a constant subset of fields — it proves membership of the set that holds it and something
+about origin, never the truth of a body, and it stays useful only until it is published or changed on
+an unpredictable schedule.
+
+**New and corrected ideas for `notes/IDEAS.md`** (lane 1 folds these; full table with sources,
+predictions and costs is in `notes/gather/GATHER_2275.md`, rows S2275-1…-36, F2275-1…-35,
+I2275-1…-10). None was tested; each is a prediction about the published glyphs or about how they were
+made, and none needs a key.
 
 - I2275-1 — The opening is a net call, not a signature. If glyph 66 is the address of the net rather
-  than the sender's mark, it should occur at one position only — first in every body — and never inside
-  a body; a recurrence inside bodies would make it behave like an ordinary letter and favour the
-  alphabet reading. 15 min, positions only, published sequences.
+  than the sender's mark, it should occur at one position only — first in every body — and never
+  inside a body; a recurrence inside bodies would make it behave like an ordinary letter and favour
+  the alphabet reading. 15 min, positions only, published sequences.
 - I2275-2 — A day code that was checked, not a password that was copied. If the constant is a Mark
   V-style day code, it should be exactly shared by all nine bodies and absent from comparable in-game
-  panels of a different "net"; one deviating instance refutes it. 30–40 min, in-game panel text only,
-  reusing the step-2261 surface-reuse audit.
-- I2275-3 — The opening is a heading with a count. Period practice put exactly one body-derived field
-  in the heading, the group count, recomputed by counting and challenged when it disagreed. Prediction:
-  one opening field should be monotone with body length across the nine bodies, and equal field values
-  should not co-occur with widely different lengths; a count field that exists still authenticates
-  nothing, because anyone can compute it. 45 min, positions only, rank pattern with no fitted formula.
+  panels of a different "net"; one deviating instance refutes it. 30–40 min, in-game panel text only.
+- I2275-3 — The opening is a heading with a count. A JANP-style heading would carry a length field, a
+  date and a key indicator; if a count field exists, one opening field should be monotone with body
+  length across the nine bodies, and a heading with no such field is decoration. 45 min, positions
+  only, reported as a rank pattern with no fitted formula.
 - I2275-4 — A fingerprint, so one hand. If the constant is the scribal equivalent of a rise-time
-  signature, all nine bodies must come from one source, so shared accidents (a misshapen glyph, an
-  idiosyncratic spacing) should recur across bodies; different hands would kill the reading and leave
-  only the label readings. 30–45 min, needs the glyph-shape authorisation flagged in I2263-1;
-  description only, no decoding.
-- I2275-5 — A constant cannot be a check, so do not score it as one. Models that require the reader to
-  *verify* the opening are unfalsifiable on a public corpus, since publication is what destroyed every
-  documented shared authenticator; models that use it only as a reset or framing marker are not.
-  Prediction: on synthetic nine-body corpora a reset-marker decoder should match or beat a
-  head-as-check decoder. 2 h, synthetic only, freeze before running.
-- I2275-6 — The head may be nulls. Under a classical concealment reading the shared head is non-cipher
-  material and the text starts later; then the first body-only position should behave like a text start
-  (a common letter, not a rare one) and removing the head should leave the published no-adjacent-repeat
-  property intact. 30 min, published counts and positions only.
+  signature, shared accidents should appear across bodies; different hands kill the fingerprint
+  reading and leave only the label readings. 30–45 min, needs the glyph-shape authorisation flagged
+  in I2263-1; description only.
+- I2275-5 — **Corrected after F2275-29.** Do not score the head as a check unless the model names the
+  fields it is computed over, because a subset tag is legitimately constant when those fields are.
+  On synthetic nine-body corpora a reset-marker decoder should match or beat a whole-body check
+  decoder, and a subset-tag decoder should be no better than a reset unless the subset is constant.
+  2 h, synthetic only, freeze before running.
+- I2275-6 — The head may be nulls. A concealment reading makes the shared head non-cipher material
+  and puts text later; if so, the first body-only position should behave like a text start and the
+  no-adjacent-repeat property should survive removing the head. 30 min, published counts only.
+- I2275-7 — A tag over a fixed subset, so look for the subset not the tag. If the opening is computed
+  at all, the computation must run over fields that do not vary across the nine messages, so the
+  constant should extend over the whole covered field and the splits at 2, 5, 9, 20 and 24 should
+  fall on boundaries of the covered set. 45 min, in-game panel text and published positions.
+- I2275-8 — Ask for the other half. A split secret in the Kormoran sense predicts one complementary
+  constant elsewhere in the corpus, shared by the same messages and never inside bodies; because only
+  two halves exist, at most one such stretch should be found, and its absence refutes the split
+  reading. 30 min, positions only.
+- I2275-9 — The padded constant. A short identifier padded into a fixed field decomposes into filler
+  and name; glyph 66 would then be the filler (so it should also appear as filler at a tail) and the
+  identifier proper would be at most the next few positions up to the split at 2 or 5, all constant.
+  20 min, published sequences only.
+- I2275-10 — A null prefix, repeated before each field. In Russian strength reports a constant
+  two-digit null prefixed every group so fields had uniform width, and stripping it was the first
+  step of reading; if the eyes' constant is such a filler, the same glyph should recur at the field
+  boundaries near the splits at 2, 5, 9, 20 and 24, and removing those occurrences should leave a
+  body that still satisfies the published no-adjacent-repeat property. 20 min, published glyph
+  sequences only.

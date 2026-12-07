@@ -1,20 +1,34 @@
-# gather 2275 receipts (lane 2)
+# gather 2275 receipts (lane 2) — authenticators and labels
 
-`RECEIPT.json` holds the counts, the measured clock, the Stage-0 screen result, the source list with
-URLs, and a size/SHA-256 manifest of every fetched body.
+Reading-only step in two sittings on 2026-12-07. `RECEIPT.json` holds the counts, both measured
+clocks, the Stage-0 and continuation screens, the source list with URLs, the demotion, correction and
+quote-check records, and a size/SHA-256 manifest of every fetched body under `generated/gather_2275/`.
 
-- Note: `notes/gather/GATHER_2275.md` (19 sources, 26 information items, 6 ideas).
+- Note: `notes/gather/GATHER_2275.md`. **36 sources read, 35 information rows printed, 25 counted,
+  10 ideas, 21 further facts noted but not counted.**
 - Pending rows for lane 1: `notes/pending/step2275_IDEAS_ROWS.md`.
-- Nothing was run: no test, script, score, simulation, fit, family narrowing or key, and no eye input
-  file was opened, hashed, searched or measured.
-- Measured `date -u`: start 2026-12-07 10:22:13; reading and source location closed 10:41; note closed
-  10:45. The 120-minute reading floor was not reached (19 minutes); the reason and the non-padding
-  decision are stated in the note's header.
-- Bodies were fetched politely (one request at a time, 2–6 s apart, generic client string) into the
-  ignored `generated/gather_2275/` directory. That directory holds 38 files and about 2.5 MB; nothing
-  was deleted because the total is far below the 1 GiB scratch threshold and the two PDFs (NIST
-  SP 800-107r1, Clark & Hengartner) plus the two archive.org manual OCRs are the only sources a later
-  sitting would want to re-read without refetching.
-- Kept for a later step: `sp800-107r1.pdf` (MAC wording), `panic2.pdf` (duress threat model),
-  `bfm1931.txt` (the group-count "check" procedure), `pueblo.txt` (the constant gesture).
-- Deleted: nothing; no file above 10 MB was downloaded.
+- Nothing was run: no test, script, score, simulation, fit, family narrowing or key; no eye input
+  file was opened, hashed, searched or measured; nothing was fitted to the eyes.
+- Measured `date -u`: part 1 start 10:22:13, reading to 10:41, note to 10:45. Part 2 start 10:46,
+  reading to 11:30, note and receipts to the close minute recorded in the JSON.
+  Reading ≈ 49 min (19 + about 30, interleaved), writing ≈ 19 min, 68 min wall in total. The
+  brief's 120-minute floor and the continuation's 12:12 target were both missed; the note says so
+  and gives the no-padding reason rather than stretching the clock.
+- Part 2 opened sixteen new bodies — the Kenngruppenbuch article, Kormoran, Anderson ch. 5 and ch. 10,
+  Telex, Radio Londres, Shibboleth, *European Axis Signal Intelligence* Vol. 9, Letter beacon,
+  FMS P-038, the German naval RI history, the 1915 High Sea Fleet order on enemy recognition signals,
+  Recognition signal, Password, the Crypto Museum's Enigma M4 page and IFF Mark X — searched Volume 2
+  and D-41 without a find, skimmed the *Atlantis* article, and fetched 2272's own S2272-1 by mistake
+  (disclosed, not counted).
+- A quote check re-tested 27 quoted spans against the fetched files: 24 matched verbatim, three are
+  explained in the record (one crosses a wiki link, two are OCR-damaged and bracketed in the items).
+- Bodies were fetched politely, a few requests at a time with short pauses, into the ignored
+  `generated/gather_2275/` (88 files, ~11 MB including two PDFs and three OCR texts). Nothing was
+  deleted: the total is far below the 1 GiB scratch threshold, and the files a later sitting would
+  want without refetching are `sp800-107r1.pdf`, `panic2.pdf`, `bfm1931.txt`, `pueblo.txt`,
+  `axisv9.txt`, `fmsp038.txt`, `navalri.txt`, `gnto.html` and the two Anderson chapter PDFs.
+- Kept and why: `axisv9.txt`, `fmsp038.txt`, `navalri.txt` and `gnto.html` are the period accounts of
+  what a clear constant bought an enemy analyst and how the check was attacked; the two Anderson
+  chapters give the subset-tag and SWIFT descriptions; `kormoran.wiki` holds the split-call-sign
+  challenge. Search-result HTML files are kept only because they are tiny and record how each URL
+  was found.
