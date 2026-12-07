@@ -3,13 +3,16 @@
 ## Step 2274 refresh — the ranked twenty (December 7, 2026) — **current**
 
 Refreshed by lane 1 after folding steps 2270 (seven rows), 2271 (eleven) and 2272 (eleven) and after this step's
-eight. Nothing was run; **every entry below is unrun** and none is a plan. The order is a subjective ranking by how
-cheaply a row could change a conclusion, not by how likely a solution is. Three rows enter: **I2270-1** (the
+fourteen. Nothing was run; **every entry below is unrun** and none is a plan. The order is a subjective ranking by
+how cheaply a row could change a conclusion, not by how likely a solution is. Five rows enter: **I2270-1** (the
 alignment test, which replaced the refuted I2267-3), **I2274-1** (rubric-or-text: a heading is not bound by the
-text's statistics) and **I2274-2** (the insufficient-name test: a name shared by all nine cannot identify any one of
-them). The three they displace — I2263-19, I2263-27 and I2256-2 — sit below the twenty, unrun. Newly cheap this
-step: the reading gives the fixed-opening question a documentary test (heading versus first line) rather than only
-a genre analogy.
+text's statistics), **I2274-2** (the insufficient-name test: a name shared by all nine cannot identify any one of
+them), and, after the continuation, **I2274-9** (the secundo-folio test: if the nine are copies of one text, the
+separator must lie outside the glyph stream) and **I2274-14** (the minimum-length test: a name-like run should be
+short and not scale with the body). The five they displace — I2263-19, I2263-27, I2256-2, I2247-3 and I2261-9 — sit
+below the twenty, unrun. Newly
+cheap this step: the fixed-opening question now has a documentary test (heading versus first line) and a physical
+analogue (the copy's own second-folio opening) rather than only a genre analogy.
 
 1. **I2247-6** (unrun) — The binomial rung, all 1,600 maps of `x^n(x^{41}+a)` under one declared naming with the
    4/4 gate (1–2 h, own freeze). Still the cheapest untested *family*.
@@ -26,42 +29,45 @@ a genre analogy.
 6. **I2274-2** (unrun) — Insufficient name: a name shared by all nine identifies none, so every index read adds a
    key outside the opening; some discriminator outside the glyph stream (a panel or place index, or the distinct
    c0) must exist if the head is a name (20 min, published positions only).
-7. **I2261-15** (unrun) — In-game use audit: does any surface besides the message display reuse a panel mark?
+7. **I2274-9** (unrun) — Secundo-folio analogue: libraries separated copies of one text by the opening words of the
+   second leaf, "in a way that its opening words could not"; the shared run should then be identical across the
+   nine and every separator should lie outside the glyph stream (20 min, published positions only).
+8. **I2261-15** (unrun) — In-game use audit: does any surface besides the message display reuse a panel mark?
    Glyphs reused elsewhere behave like a script; glyphs made for one display do not (1 h, reading only).
-8. **I2266-14** (unrun) — Obligatory opening, dispensable closing: if the nine are letters, the doctrine makes
+9. **I2266-14** (unrun) — Obligatory opening, dispensable closing: if the nine are letters, the doctrine makes
    the opening the only obligatory part and the close dispensable, so a shared closing run would refute the
    letter model and move the reading to the charter (1 h, positions only).
-9. **I2266-16** (unrun) — One text, nine addressees: the first divergent stretch should be short and rank-keyed
-   with shared material resuming, and a second should sit near the tail where the petition is (1.5 h, positions
-   only).
-10. **I2270-1** (unrun) — The alignment test: each East–West block boundary is classified against documented
+10. **I2266-16** (unrun) — One text, nine addressees: the first divergent stretch should be short and rank-keyed
+    with shared material resuming, and a second should sit near the tail where the petition is (1.5 h, positions
+    only).
+11. **I2274-14** (unrun) — Minimum-length rule: a musical incipit is "at least 2 bars or 6 non-repeated notes";
+    a name-like shared run should be short and its length should not track the message length (15 min, positions
+    only).
+12. **I2270-1** (unrun) — The alignment test: each East–West block boundary is classified against documented
     structure; a boundary cutting across a documented feature is a hand or format change, one that coincides is a
     candidate source change (1 h, published maps only). Replaces the refuted I2267-3.
-11. **I2263-1** (unrun) — Allograph/homograph audit: a shorthand-derived inventory shows both; a substitution
+13. **I2263-1** (unrun) — Allograph/homograph audit: a shorthand-derived inventory shows both; a substitution
     alphabet shows neither. Needs published shape descriptions and a new authorisation to describe shapes (2 h).
-12. **I2263-14** (unrun) — Frequency-optimised inventory test: a working shorthand concentrates abbreviation on
+14. **I2263-14** (unrun) — Frequency-optimised inventory test: a working shorthand concentrates abbreviation on
     frequent items; near-flat counts favour a substitution alphabet (1 h, declared counts only).
-13. **I2264-4** (unrun) — Positional determiner test: a mute determiner is confined to word-final position;
+15. **I2264-4** (unrun) — Positional determiner test: a mute determiner is confined to word-final position;
     uniform positions count against it (2 h).
-14. **I2263-8** (unrun) — Omission-licence consistency: recoverable positions are the grammatically forced ones if
+16. **I2263-8** (unrun) — Omission-licence consistency: recoverable positions are the grammatically forced ones if
     the panels are abjad-like; a full alphabet shows no such structure (2.5 h, declared facts only).
-15. **I2264-18** (unrun) — Allograph-tolerant matching: score candidate plaintexts under all legal spellings;
+17. **I2264-18** (unrun) — Allograph-tolerant matching: score candidate plaintexts under all legal spellings;
     fixed-spelling decoders should lose score on variable-spelling plants (3 h).
-16. **I2267-10** (unrun) — Single-variant leverage: one well-chosen variant place should separate the branches as
+18. **I2267-10** (unrun) — Single-variant leverage: one well-chosen variant place should separate the branches as
     well as a dozen weak ones (30–45 min, positions only).
-17. **I2263-29** (unrun) — Sound-system size check: the label count should sit near the phoneme count and not
+19. **I2263-29** (unrun) — Sound-system size check: the label count should sit near the phoneme count and not
     partition the alphabet one-for-one (1 h, declared facts only; formula unevaluated).
-18. **I2271-4** (unrun) — The eyes follow the *littera* shape — fixed head, no fixed close — rather than the
+20. **I2271-4** (unrun) — The eyes follow the *littera* shape — fixed head, no fixed close — rather than the
     letter shape, which has both; there should be no shared run at the tails and the material after the last
     split should be closing-like and short (1 h, positions only).
-19. **I2247-3** (unrun) — Rédei by cycle type against a 27-letter alphabet (30 min, naming-free). Capacity, not
-    language.
-20. **I2261-9** (unrun) — Incompatible-solutions census: score every published reading against three published
-    failure modes and say which fail all three (1.5 h, reading only).
 
 Below the twenty and still unrun: I2266-1, -2, -3, -4, -6, -7, -8, -9, -11, -12, -13, -15, -17, -19, -20, -23;
 I2267-1 to -9 and -11 to -14; I2269-1 to -5; I2270-3, -4, -5, -6, -8, -10; I2271-1, -2, -3, -5, -6, -8, -9, -10,
--12, -13; I2272-1 to -7 and -9 to -12; I2274-3, -4, -5, -6, -7, -8; I2265-1, -4, -5, -8; I2263-2, -3, -9, -10,
+-12, -13; I2272-1 to -7 and -9 to -12; I2274-3, -4, -5, -6, -7, -8, -10, -11, -12, -13; I2247-3; I2261-9; I2265-1,
+-4, -5, -8; I2263-2, -3, -9, -10,
 -13, -15, -16, -18, -19, -20, -21, -22, -23, -24, -26, -27; I2264-1, -3, -5, -6, -7, -8, -10, -11, -12, -13, -14,
 -15, -16, -19, -20, -21, -22; I2262-1, -2, -4, -5, -9; I2260-1 to -14; I2259-1 to -4, -6, -8, -10, -11, -13,
 -15, -16, -18, -19; I2257-10; I2256-1, -2, -3, -5, -6, -7, -8, -15; I2255-4, -7, -9, -10, -14 to -22; I2247-1,

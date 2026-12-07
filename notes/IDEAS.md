@@ -1,18 +1,25 @@
 <!-- Step 2274 rows, lane 1, 2026-12-07. Reading only: no test, score, fit or measurement was run. -->
 
-**Daily summary, 2026-12-07 (step 2274, lane 1).** I read fifteen public pages about how books and documents used
-to be named by their first few words — the opening words called the incipit — and about the indexes that list texts
-that way, including a manuscript-description standard, a national library's exhibition glossary, an English verse
-index, the large Latin incipit index, the chant databases, a hymn-revision project, and the old canon-law citation
-rule. They disagree on one basic point: the cataloguing standard calls the opening the first words of the text
-itself and keeps any heading separate, while the manuscript and early-print usage calls the opening formula a
-heading that carries the title and the author. Every index I read uses the opening only as a way in, and always
-adds something outside the text — a shelf number, an author, or a number — because an opening on its own stops
-telling two similar texts apart. The clearest sign of that is small: the chant index had to make a special
-exception for chants that begin with the same word "Alleluia", because otherwise they would all sort together, and
-when a pope rewrote the hymns in 1632 the old openings stopped working until the index invented a linking number.
-Nothing readable appeared and no eye file was opened; the next reading step is the two studies the bibliography
-named but did not supply, starting with Sharpe's book on identifying medieval texts.
+**Daily summary, 2026-12-07 (step 2274, lane 1).** I read thirty-nine public pages about how books and documents
+used to be named by their first few words — the opening words called the incipit — and about the indexes that list
+texts that way, covering a manuscript-description standard, a national library's exhibition glossary, an English
+verse index, the large Latin incipit index, the chant databases, a hymn-revision project, the old canon-law
+citation rule, and then the musical incipit code, the papal chancery's forms, a medieval letter's outside address,
+the second-folio fingerprint, the Chinese anthology, the Greek and Roman bookroll, and an incipit list of
+canon-law works. The sources disagree by design: the cataloguing standard calls the opening the first words of
+the text itself and keeps any heading separate, while the manuscript and early-print usage calls the opening
+formula a heading that carries the title and the author, and the classical roll had no title at all — it was
+cited by its opening words while a papyrus tag on the outside carried the name. Every index I read uses the
+opening only as a way in and always adds something outside the text — a shelf number, an author, a number or a
+register folio — because an opening on its own stops telling two similar texts apart; the chant index even had to
+except chants beginning "Alleluia", and when a pope rewrote the hymns in 1632 the old openings stopped working
+until the index invented a linking number. The clearest case is the second-folio fingerprint: because two copies
+of one text begin with the same words, medieval librarians recorded instead the opening words of the second leaf,
+which differ from copy to copy, so an opening can be a label wholly outside the message, but a label shared by
+every copy cannot tell the copies apart. Nothing readable appeared and no eye file was opened; the reading
+leaves one expectation for later testing — if the shared run is a name, whatever separates the nine must sit
+outside it, in a position, a panel order or a copy mark, and the next reading step is the titulus/initium study
+the bibliography named, starting with Sharpe's book on identifying medieval texts.
 
 <!-- Step 2271 rows, lane 1, 2026-12-07. Reading only: no test, score, fit or measurement was run. -->
 
@@ -75,14 +82,16 @@ keyed to producer or rank, never a sentence of the message.**
 # Step 2274 — texts known by their opening words: incipit, index, and the title that is not a message
 
 Reading only. Full note with links, quotations and read scope: [GATHER_2274](gather/GATHER_2274.md); receipts in
-`results/gather_2274_20261207/`. **18 source rows, 25 counted information items and 8 unrun ideas**; 8 Tier 1 rows
-below. Measured wall-clock reading about 26 minutes across fifteen bodies (10:26–10:52 UTC); the brief's
-120-minute floor was missed and that is recorded, not padded. Nothing was run and no eye input was opened, hashed,
-searched or measured.
+`results/gather_2274_20261207/`. **39 source rows, 25 counted information items (of 53 numbered rows), 14 unrun
+ideas**; 16 Tier 1 rows below. Measured wall-clock reading about 50 minutes over two sittings (10:23–10:45 and
+10:52–11:20 UTC); twelve named bodies could not be fetched and are listed in the note with the reason, so the
+brief's 110-minute reading floor was not met and that is recorded, not padded. Nothing was
+run and no eye input was opened, hashed, searched or measured.
 
 The answer in one line: **a text is known by its opening when it has no title, when the opening is the most stable
 part across copies, and when a community has agreed to cite it so — but every index read adds a second key outside
-the opening, so a heading shared by all nine members can name the work and still cannot identify any one copy.**
+the opening, and the classical answer to the copy problem is an opening at a fixed place in the object (the
+second folio), so a heading shared by all nine members can name the work and still cannot identify any one copy.**
 
 ## Tier 1 rows (gathered — no test run)
 
@@ -96,8 +105,16 @@ the opening, so a heading shared by all nine members can name the work and still
 | T2274-6 | How is a decretal cited if it is known by its opening? | by **number**: "c. Odoardus, X, III, 23" — book, title, chapter — with an alphabetical index of introductory words to recover the number | 1 citation rule, 1 example |
 | T2274-7 | Can a revised opening stop identifying the text? | **Yes**: Urban VIII's 1632 hymns were rewritten and a variant-numbering framework had to reconnect revised text to old chant | 1 project, 1 revision |
 | T2274-8 | Is a shared opening ever sufficient identity? | **NO** in any body read: the second key is always outside the text, and an opening-ordered index had to except a leading "Alleluia" | 5 independent devices |
+| T2274-9 | How does a library tell two copies of one text apart when they begin alike? | **By the *secundo folio***, the opening words of the second leaf, which vary with layout: recorded "in order to distinguish individual copies of a text in a way that its opening words could not" | 1 definition, 1 cataloguing rule |
+| T2274-10 | What stands at the head of a papal document? | **A fixed protocol**: sender's name and title (*intitulatio*), recipient in the dative (*inscriptio*), greeting (*salutatio*) — the document begins with titles and addresses, not with a sentence of its message | 1 tutorial, 3 formulae |
+| T2274-11 | How is a papal document named? | **By the first two words of the *arenga*** (or of the *narratio* if the arenga is absent): "Unam sanctam", "Pastor bonus", "Antiquorum habet" — the name comes from the body after the address block | 1 rule, 3 examples |
+| T2274-12 | Can a title be wholly outside the text? | **Yes**: the *titulus* is "written in the outer margin, so the messenger knows … for whom the letter is intended", and is "the external superscription" naming the recipient | 2 quotations, 1 manual tradition |
+| T2274-13 | What named a classical book? | the **opening words**: "The roll was not given a title, but was cited by its opening words, the incipit"; the full title stood at the end, and a *sillybos* tag outside the roll gave the name at a glance | 1 encyclopedia entry, 4 tags |
+| T2274-14 | How does a musical incipit index behave? | it encodes the **opening measures** (at least 2 bars or 6 notes), ranks them above every other field, and standardises on the opening even when a distinctive passage would identify better, because the opening's first job is to collate | 1 code, 1 quotation |
+| T2274-15 | How does a canon-law incipit list resolve near-identical openings? | it **sorts on the literal first characters** and separates entries by continuation plus author, manuscripts and bibliography; two different *Collectio formularum* both open "A. B. C. …", and in the sampled range 24 entries open "Abbas…" and 8 open "A --", each a different work | 41 entries sampled; 24 + 8 shared openings |
+| T2274-16 | What happens to an opening-derived heading when it fails? | **An index number replaces it**: Waley says the *Shijing* headings are "not very useful" and the Mao numbers identify the poem; six poems survive only as titles | 1 translator, 6 wordless titles |
 
-## Ideas (I2274-1…-8, all unrun)
+## Ideas (I2274-1…-14, all unrun)
 
 | ID | Hypothesis | Prediction about glyph 66, the splits or the aligned windows | Rough cost | Status |
 | --- | --- | --- | --- | --- |
@@ -109,6 +126,12 @@ the opening, so a heading shared by all nine members can name the work and still
 | I2274-6 | The revision break: a rewritten opening destroys the identifier. | Two openings across the nine would mark a revision inside the set; a single opening is evidence against one. | 30 min, positions only | unrun |
 | I2274-7 | The mid-phrase test: an incipit is most obviously not a title when it stops inside a grammatical unit. | A split at 2, 5, 9 or 20 falling inside a glyph "word" favours the incipit; a clean boundary favours the title. | 1–2 h, needs a declared word prior | unrun |
 | I2274-8 | The address analogue: decretals are known by two words but cited by number. | If the nine are one work in nine copies, only a positional key should separate them, with no glyph-level difference inside the shared run. | 15 min, positions only | unrun |
+| I2274-9 | Secundo-folio analogue: when copies share an opening, the copy's own opening at a fixed place is the discriminator. | The shared run should be identical in all nine, and the only separator should be outside the glyph stream (a panel, place or copy mark); near-identical rather than identical runs weaken the copy reading. | 20 min, published positions only | unrun |
+| I2274-10 | Collation norm: an incipit file standardises on the opening even at the cost of uniqueness, because its first job is to group like items. | The nine should be *more* alike inside the shared run than matched random runs, with one clean divergence point after it; variation inside the run argues against a collating label. | 1 h, positions only, matched-run control | unrun |
+| I2274-11 | Display-hand rule: titles and rubrics are written in a hand, size or colour unlike the text's. | Glyph 66 would be drawn differently from body letters (size, form, placement) and not merely be frequent; this must wait for a permitted look at the published images. | 30 min, images/types only; deferred | unrun |
+| I2274-12 | Double naming: a roll carries the title at the end and the tag outside; a codex can carry two titles, head and tail. | A second label-like element should sit at each message's close (a repeated end glyph or formula), not only at the head; its absence fits a single head. | 45 min, positions only | unrun |
+| I2274-13 | The surviving name: six *Shijing* poems exist only as titles, so a name can outlive its text. | The shared run may be a surviving fragment of lost front matter and may read as an incomplete phrase with no semantic continuation into the body. | 1 h, needs a declared word prior | unrun |
+| I2274-14 | Minimum-length rule: a musical incipit is conventionally "at least 2 bars or 6 non-repeated notes" — long enough to distinguish, no longer. | A name-like shared run should have a short conventional length that does not scale with the body; a prefix whose length tracks the message fits text, not a label. | 15 min, positions only | unrun |
 
 ## Folded from step 2270 (lane 3) — seven accepted rows, one correction, none run
 

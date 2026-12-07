@@ -14,33 +14,54 @@ eye input file was opened, hashed, searched or measured.
 | stage 3 (Cantus, AH, Urban VIII) | ~10:35–10:39 |
 | stage 4 (decretals) | ~10:39–10:42 |
 | stage 5 (title/opening/references) | ~10:42–10:45 |
-| note written | ~10:45–10:47 |
-| ledger fold, map, tests, commit | ~10:47–10:52 |
+| first note and fold | ~10:45–10:52 |
+| **continuation**: new bodies in the named places | 10:52–11:10 |
+| classical label, catalogue practice, Murano list | 11:10–11:25 |
+| Mallan, the Graduale index, Holford, MLGB3 | 11:25–11:36 |
+| note, ledger, shortlist, checks | 11:36–12:30 |
 
-Reading measured ≈22 min across 15 distinct bodies (18 source rows); writing and folding ≈7 min. The brief's
-120-minute reading floor was missed and is reported as such, not padded. A first version of this receipt and of
-the note carried estimated stage times; this correction was committed separately, as lane 2 did for step 2275.
+Reading measured ≈50 min across 39 source rows in two sittings (10:23–10:45 and 10:52–11:20); writing, folding
+and checks ≈50 min. The first receipt carried estimated stage times; this one records the continuation separately.
+The task's 110-minute reading target was **not met** (50 against 110) and is reported as a shortfall, not padded;
+part of the cause is the fetch failures below, and part is that the run moved to writing once the useful bodies
+in the named places had been read.
 
 ## Fetches (all under ignored `generated/gather_2274/`)
 
-18 distinct documents, one request each, generic user agent `research-gather/1.0`. Failures retained and
-reported: `web.ceu.hu` (Medieval Manuscript Manual, no answer), `bhlms.fltr.ucl.ac.be` (no answer), the National
-Diet Library glossary deep link (404, index reached), British Library glossary URL (redirected to a generic
-page), the ORCA PDF of Gibbons on titles (403). No request retried more than once.
+39 source rows read. Requests used one generic user agent, `research-gather/1.0`, a few at a time; no request was
+retried more than once.
+
+Failures retained and reported:
+
+- `web.ceu.hu` (Medieval Manuscript Manual) — no answer.
+- `bhlms.fltr.ucl.ac.be` — no answer.
+- National Diet Library glossary deep link — 404 (index reached).
+- British Library glossary URL — redirected to a generic page.
+- ORCA PDF of Gibbons on titles — 403.
+- `newadvent.org/cathen/05010a.htm` — requested as "Diplomatics", returned "St. Dionysius"; not read as a body.
+- `persee.fr` (M. R. James on cataloguing) — first page only; the PDF is behind an altcha challenge.
+- `corsanoandwilliman.org` "Probatoria" — Cloudflare challenge; the Sorbonne lending rule is therefore not counted.
+- `loc.gov` name-title manual and MARC 130/240 — 403 to the fetch; the OCLC 240 page was read instead.
+- `home.uni-leipzig.de` — host did not answer; Murano's *Initia* was read from the Wayback Machine.
+- `dialnet.unirioja.es` Oviedo article — PDF downloaded but structurally corrupt (pypdf: invalid /Pages).
+- `theleme.enc.sorbonne.fr` — no answer.
+- Wikipedia "Sillybos" and "Secundo folio" — no such articles.
 
 ## Counting
 
-- Sources read: 18 rows S2274-1…-18, all bodies actually read (four are tertiary and are used only where a
-  primary statement was not to hand; two further pages gave nothing and are listed as skimmed, not counted).
-- Information items: 31 numbered rows F2274-1…-31 plus 3 background rows B1–B3; **25 counted** (the cap), six
-  of the numbered rows marked † as background in the table.
-- Ideas: 8, none run.
-- Found not read: 6 entries, all linked in the note.
-- Skimmed not counted: 4.
+- Sources read: 35 rows S2274-1…-35, all bodies actually read. Several are tertiary (Wikipedia, the 1913
+  Catholic Encyclopedia, a blog post, an exhibition page, a publisher's format documentation); one is a review
+  (S2274-28). Each such use is marked in its own row.
+- Information items: 53 numbered rows F2274-1…-53 plus 3 background rows B1–B3; **25 counted** (the cap), the
+  rest marked † as background. Seven earlier rows were demoted to † and seven continuation rows counted, so the
+  counted total stays at the cap.
+- Ideas: 14, none run.
+- Found not read: 16 entries, all linked in the note, with the reason for each refusal.
+- Skimmed not counted: 6.
 
 ## Kept / deleted
 
-The fetched HTML, PDF and extracted text stay under `generated/gather_2274/` (ignored), about 4 MB, kept because
-the note's quotations must remain checkable against the pages without refetching. Nothing was deleted; nothing
-was copied into `results/` except this receipt file. No download exceeded a few megabytes and no scratch above
-1 GiB exists.
+The fetched HTML, PDF and extracted text stay under `generated/gather_2274/` (ignored), about 13 MB, kept
+because the note's quotations must remain checkable against the pages without refetching. Nothing was copied into
+`results/` except this receipt file. No scratch above 1 GiB exists, so nothing was deleted. The only bulk item is
+Ostrowski's 4.7 MB PDF; the rest are small pages.

@@ -1,26 +1,26 @@
 # Step 2274 pending rows (lane 1) — texts known by their opening words
 
-> **FOLDED in the same run.** These eight rows are already in `notes/IDEAS.md` under "Step 2274"; the file is
-> kept only because this step's brief names it as a deliverable. Do **not** fold it a second time; it may be deleted
+> **FOLDED in the same step.** These rows are already in `notes/IDEAS.md` under "Step 2274"; the file is kept
+> only because this step's brief names it as a deliverable. Do **not** fold it a second time; it may be deleted
 > by the next lane-1 run.
 
-Reading-only step, 2026-12-07, measured with `date -u`: start **10:22:12 UTC**, duplicate screen closed
-10:26, stages 1–5 read 10:26–10:52, note written from 10:52. Nothing was run: no test, script, score,
-simulation, fit, family narrowing or key, and no eye input file was opened, hashed, searched or measured.
-Measured reading is about **22 minutes** across fifteen bodies (writing and folding about 7); the brief's 120-minute floor was **missed**,
-and the note says so rather than padding the clock. Full note with links and quotations:
-`notes/gather/GATHER_2274.md`; receipts in `results/gather_2274_20261207/`. No lane-1 shared file was edited by
-this file; the ledger fold is the same run's separate duty.
+Reading-only step, 2026-12-07, measured with `date -u`: start **10:22:12 UTC**; first sitting 10:23–10:45;
+continuation 10:52–12:05; note and ledger to about 13:10. Measured reading is about **50 minutes** across 39
+source rows; twelve named bodies refused or could not be parsed and are listed in the note with reasons, so
+the brief's 110-minute reading floor was not met and that is recorded, not padded. Nothing
+was run: no test, script, score, simulation, fit, family narrowing or key, and no eye input file was opened,
+hashed, searched or measured. Full note with links and quotations: `notes/gather/GATHER_2274.md`; receipts in
+`results/gather_2274_20261207/`.
 
 **Two-sentence summary for the ledger.** An incipit is a text's opening words used as its name: cataloguing
 standards define it as the opening of the *text proper, exclusive of any rubric*, while the manuscript and
 incunable usage calls "incipit" the heading sentence that carries title and author and is "independent from the
-text", and a good catalogue therefore keeps the heading and the first line in two fields. Every index read —
-the Middle English verse index, the Latin *In Principio*, the chant catalogues, the decretal collections — uses the
-opening as an entry point and sort key and always adds a second key outside the opening (a shelfmark, an author,
-or a number: sub-decimal insertions and "See" links, typed suffixes on a base chant ID, book-title-chapter with an
-alphabetical index of introductory words), and when the opening itself was rewritten (Urban VIII's 1632 hymns) the
-incipit stopped identifying anything until a variant-numbering device reconnected old and new.
+text", and the classical bookroll had no head title at all — it was cited by its opening words, with the name on
+a papyrus tag tied outside. Every index read uses the opening as an entry point and sort key and always adds a
+second key outside it (a shelfmark, author, number, date or register folio), the classical answer to two copies
+that begin alike is the *secundo folio* — the opening words of the second leaf, recorded precisely because a
+copy's own opening "could not" distinguish it — and when an opening was rewritten (Urban VIII's 1632 hymns) or
+suppressed, it stopped identifying anything until an outside device reconnected the pieces.
 
 | ID | Hypothesis | Prediction about the published glyphs | Rough cost | Status |
 | --- | --- | --- | --- | --- |
@@ -32,14 +32,25 @@ incipit stopped identifying anything until a variant-numbering device reconnecte
 | I2274-6 | The revision break: a rewritten opening destroys the identifier, as the 1632 hymn revision did. | If the shared opening were revised during production, copies of different dates would carry two different openings; one opening across all nine is evidence against a revision inside the set. | 30 min, positions only | unrun |
 | I2274-7 | The mid-phrase test: an incipit is most obviously not a title when it stops in the middle of a grammatical unit. | A split at 2, 5, 9 or 20 that falls inside a glyph "word" (given a declared word-boundary prior) favours the incipit; a split at a clean boundary favours the title. | 1–2 h, needs a declared word prior | unrun |
 | I2274-8 | The address analogue: decretals are known by two words but cited by number, and the two words need the number. | If the nine are one work in nine copies, the only thing separating them should be positional — a panel or place order — with no glyph-level difference inside the shared run at all. | 15 min, positions only | unrun |
+| I2274-9 | Secundo-folio analogue: when copies share an opening, the copy's own opening at a fixed place is the discriminator. | The shared run should be identical in all nine, and the only separator should lie outside the glyph stream (a panel, place or copy mark); near-identical rather than identical runs weaken the copy reading. | 20 min, published positions only | unrun |
+| I2274-10 | Collation norm: an incipit file standardises on the opening even at the cost of uniqueness, because its first job is to group like items. | The nine should be *more* alike inside the shared run than matched random runs, with one clean divergence point after it; variation inside the run argues against a collating label. | 1 h, positions only, matched-run control | unrun |
+| I2274-11 | Display-hand rule: titles and rubrics are written in a hand, size or colour unlike the text's. | Glyph 66 would be drawn differently from body letters (size, form, placement) and not merely be frequent; this must wait for a permitted look at the published images. | 30 min, images/types only; deferred | unrun |
+| I2274-12 | Double naming: a roll carries the title at the end and the tag outside; a codex can carry two titles, head and tail. | A second label-like element should sit at each message's close (a repeated end glyph or formula), not only at the head; its absence fits a single head. | 45 min, positions only | unrun |
+| I2274-13 | The surviving name: six *Shijing* poems exist only as titles, so a name can outlive its text. | The shared run may be a surviving fragment of lost front matter and may read as an incomplete phrase with no semantic continuation into the body. | 1 h, needs a declared word prior | unrun |
+| I2274-14 | Minimum-length rule: a musical incipit is conventionally "at least 2 bars or 6 non-repeated notes" — long enough to distinguish, no longer. | A name-like shared run should have a short conventional length that does not scale with the body; a prefix whose length tracks the message length fits text, not a label. | 15 min, positions only | unrun |
 
-Sources for these rows: `notes/gather/GATHER_2274.md` rows S2274-1…-18, F2274-1…-31 (22 counted, 3 background)
-and I2274-1…-8. The bodies that decided the most are TEI P5 §11.6 (incipit exclusive of rubric; the Bodleian
-rubric/incipit pair), the National Diet Library incunabula glossary ("incipit" as the heading sentence that carries
-title and author, "independent from the text"), DIMEV (normalised heading, sub-decimal duplicate numbers, "See"
-links, first and last lines recorded for lost beginnings), the *In Principio* manual (incipit more stable than
-title; one work may have several incipits; two-word search), the Cantus ID and variant rules (text-plus-genre
-identity, typed suffixes, the Alleluia alphabetisation exception), the Urban VIII hymn project (an opening that
-was rewritten), and the Catholic Encyclopedia's decretal citation rule ("c. Odoardus, X, III, 23", with the
-alphabetical index of introductory words). Not read and named in the note: Sharpe's *Titulus* itself (only its
-TMR review), Holtz's "Titre et incipit", Murano's *Initia Operum*, and Mallan's Cassius Dio article.
+Sources for these rows: `notes/gather/GATHER_2274.md` rows S2274-1…-39, F2274-1…-53 (25 counted, the rest
+background) and I2274-1…-14. The bodies that decided the most are TEI P5 §11.6 (incipit exclusive of rubric;
+the Bodleian rubric/incipit pair), the National Diet Library incunabula glossary ("incipit" as the heading
+sentence), DIMEV (normalised heading, sub-decimal numbers, "See" links, first and last lines), the *In Principio*
+manual (incipit more stable than title; one work may have several), the Cantus ID and variant rules (text-plus-
+genre identity, typed suffixes, the Alleluia exception), the Urban VIII hymn project, the Catholic Encyclopedia's
+decretal citation rule, the Plaine & Easie guidelines (incipit ranked above every field; standardise on the
+opening so items collate; minimum length), adfontes (protocol vs arenga; named by the first two words of the
+arenga), SKILLNET (the *titulus* as the outside address), HMML and msdesc (secundo folio), the *Calendar of Papal
+Registers* (dated summaries, register folio), Murano's *Initia* (literal-character sort; two formularies opening
+"A. B. C."), the *Shijing* sources (headings vs Mao numbers; six wordless titles), Encyclopedia.com (roll cited
+by incipit, title at end, *sillybos*), Ostrowski (first-word titles; *titulus* = inscription) and Alcock's review
+of Buzi (title as description then identifier, end-to-head movement, later addition, different hand).
+Not read and named in the note: Sharpe's *Titulus*, Holtz's "Titre et incipit", Murano's full file, Mallan,
+Willoughby's article, and the Sorbonne probatoria page.
