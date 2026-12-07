@@ -108,7 +108,9 @@ the exact reverse of the eyes' head-only constant. The Italian civil regulation 
 adds a different head field: a "parola di controllo situata all'inizio del testo" in bank telegrams,
 a control word at the *beginning* (background, in S2283-7).
 
-**5. The French close carries the time and the date, and the French course carries nothing.** The
+**5. The French close carries the time and the date, and the French course carries nothing.** (This is
+the close *as heard*; the French field manual read in session 2 drops even the time from its radio
+preamble — §10.) The
 interceptor instruction records the observed French close as `text of message ..... BT 1705/23/11` —
 "not only gives the time, but also the date and month" (F2283-27). Givierge's *Cours de
 cryptographie* (1925), the French Army's own course, has no terminal field, no count and no check
@@ -117,7 +119,7 @@ check letter is appended after every three groups and computed from the sum of t
 (F2283-32). Its analytic doctrine is the mirror image of a close: list the ends, because that is
 where the stereotyped matter is (F2283-31).
 
-**6. Whether the check covers the whole message or a declared part — five answers, all explicit.**
+**6. Whether the check covers the whole message or a declared part — seven answers, all explicit.**
 
 | Body | What the count is computed over | What it excludes |
 |---|---|---|
