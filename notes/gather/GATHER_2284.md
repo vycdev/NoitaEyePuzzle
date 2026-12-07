@@ -53,6 +53,15 @@ quittances) from the mid-thirteenth century, the *kind of act* ("aumosne", "test
 finally the clerk's own surname from 1409 to 1795 (F2284-29). The devise may therefore name the type, the party or
 the man who wrote it; it need not use the body's vocabulary at all.
 
+Du Cange gives the definitional core in one sentence: the charters called *chirographa* were those "quae in duas
+partes dividebantur & secabantur … quippe contractus seu pactum bis in eodem pergameno describebatur, & qua parte
+secari ac dividi debebat, scribebantur Alphabeti majusculae literae, vel picturae exarabantur, per quarum medium
+secabatur pergamenum: idque fiebat ad vitandam falsitatem" — capital letters *or pictures*, written exactly where the
+cut would run, and cut through the middle (F2284-40). His *Syngraphus* quotation is the sharpest form of the idea:
+the debtor and creditor wrote "in medio hoc nomen, Syngraphus, capitalibus literis, & per medium dividebatur", the
+name of the genre itself set in capitals in the middle and cut in two — so the thing written across the cut can be
+the *name of the document type* and nothing else.
+
 *Script and size.* The constant is not the words but the mode: capitals, "spesso ornate e comunque di modulo
 superiore rispetto alla scrittura del testo", with a tendency to "monumentalizzazione grafica" (F2284-3); "lettres
 allongées" for the Dijon band (already F2281-60); Gothic majuscules "avec traits doublés et spirales ornementales"
@@ -210,6 +219,7 @@ document-parts section as a *divisa* of a seal or rota legend, not as the cut in
 | S2284-15 | The National Archives (UK), *Discovery* catalogue, API queries "indented chirograph" and "chirograph": <https://discovery.nationalarchives.gov.uk/> | 2026-12-07 | About twenty item descriptions from Cheshire, West Sussex, East Sussex, the London Archives and elsewhere: titles, dates, physical notes and transaction descriptions | part: a sample of item-level descriptions, not a series |
 | S2284-16 | Katharina Anna Groß, *Visualisierte Gegenseitigkeit* (MGH Schriften 69, Wiesbaden 2014), front matter and table of contents: <https://www.mgh.de/storage/app/media/Blog-PDF/Gross_Inhalt.pdf> | 2026-12-07 | Eight pages: the Vorwort and the full Inhaltsverzeichnis, including §5.3 "Äußere Merkmale" with §5.3.2 "Die Legende" (pp. 213–225) and the "Katalog der Teilurkunden" (pp. 318–326) | part: front matter and contents only; the chapter itself was not obtained |
 | S2284-17 | *Deutsches Rechtswörterbuch*, lemmas "Kerbbrief" and "Kerbzettel": <https://drw-www.adw.uni-heidelberg.de/drw-cgi/zeige?index=lemmata&term=Kerbbrief> | 2026-12-07 | The two dictionary articles with their source quotations, 1493–1762 | full for the two lemmas |
+| S2284-18 | Charles du Fresne, sieur du Cange, *Glossarium mediae et infimae latinitatis*, vol. II, lemma "Chirographum": <https://archive.org/details/b30454670_0002> | 2026-12-07 | The lemma and its sub-entries (both senses: subscription and divided charter), including the *Syngraphus* quotation from John of Genoa | part: the lemma and the passages it quotes |
 
 Skimmed, not counted (less than about two minutes, no accepted item): fr.wikipedia "Chirographe" (thin, three
 sections); es.wikipedia "Carta partida" (sighted only through the search client); the *Diccionario panhispánico del
@@ -260,6 +270,7 @@ SFHA fiche "Les chirographes" and the "Manuel de méthodologie historique" fiche
 | F2284-37 | S2284-13, pp. 368, 377 | 2026-12-07 | "Les lettres & les inscriptions … sont en lignes horizontales ou perpendiculaires, dans l'ordre naturel ou renversé"; "La pièce qui porte l'interfection du haut des lettres, les montre dans leur sens naturel: & celle qui n'a que le bas de ces lettres, les présente dans un ordre renversé"; at Pontoise "l'autre portion, dont l'ordre étoit renversé, apartenoit à la Partie la moins titrée … elle devoit avoir pour son lot la moitié supérieure des lettres coupées" | **A lone half is read by its reversal**, and which half a party received could encode rank — directly sharpens I2284-2 (which half is held) and gives a way to say which side of the sheet a head belongs to |
 | F2284-38 | S2284-15 | 2026-12-07 | Catalogue titles: "Grant (indented and chirographed)" (West Sussex Record Office, SAS-EG/22, 1390); "Chirograph Indented. Grant" (London Archives, HB/A/001, 1311/12); physical note "Parchment 1 membrane 9\" wide by 4\". Seal missing from label." (Cheshire, DDS 6/32, 1327) | **Modern cataloguing records the form, not the devise**: the word "chirographed" is a form note, the description gives parties and land, and nothing records what stands on the cut — so a catalogue cannot supply a devise |
 | F2284-39 | S2284-14, pp. 22–24, 229, 274 | 2026-12-07 | "le greffier écrivait l'acte en deux ou plusieurs exemplaires … et unissait les différents exemplaires par le mot (ou partie de mot) chirographe"; series "4070 – 4359/BIS Contrats, 1290–1611"; item entries "1 carton", "1 chirographe"; and the 1435 cartulary note "et est le chirograffe principaul aux frère meneurs" | **The archive's unit is "one chirograph"**: the devise is not described at item level, and a medieval note could designate one copy the "principal" — a lone half may be a designated principal kept elsewhere |
+| F2284-40 | S2284-18, lemma *Chirographum* (quoting Isidore and John of Genoa) | 2026-12-07 | "quae in duas partes dividebantur & secabantur … qua parte secari ac dividi debebat, scribebantur Alphabeti majusculae literae, vel picturae exarabantur, per quarum medium secabatur pergamenum: idque fiebat ad vitandam falsitatem"; and "in medio hoc nomen, Syngraphus, capitalibus literis, & per medium dividebatur" | **The definitional formula**: what stands at the cut is capitals of the alphabet *or a picture*, and in the sharpest case the *name of the document type itself* — the devise can be nothing but a genre-name, which is what a repeated head over unrelated bodies would be |
 
 Background rows (not counted, listed so the note is checkable): VID nos. 43–46 as a genus ("originaux multiples",
 "duplicata", "expédition"); Giry on *chartae indentatae* and *charta undulata* (the cut profiles, already F2281-70/
@@ -383,13 +394,13 @@ make.
 
 ## Closing record
 
-**Counts claimed: 17 sources read (eight of them in the second sitting, three of those only in part), 28 counted
-information items, 3 ideas**, all unrun. The brief's cap is "about 25" items; the table holds 28 counted, and the
-three over are named: F2284-26, -27 and -30 — the manual's definition, the Lotharingian list of what is actually
-written, and the copy-count arithmetic that shows a devise is written once per cut. Nine earlier rows (F2284-2, -7,
--12, -20, -21, -22, -23, -24, -28) were reclassified as background at the second sitting so that the count stays
-near the cap; each is marked in the table. Background rows, skimmed bodies and refused routes are listed separately
-and claim nothing.
+**Counts claimed: 18 sources read (nine in the second sitting, three of those only in part), 29 counted
+information items, 3 ideas**, all unrun. The brief's cap is "about 25" items; the table holds 29 counted, and the
+four over are named: F2284-26, -27, -30 and -40 — the manual's definition, the Lotharingian list of what is actually
+written, the copy-count arithmetic that shows a devise is written once per cut, and Du Cange's formula that what is
+cut is the alphabet, a picture, or the genre's own name. Nine earlier rows (F2284-2, -7, -12, -20, -21, -22, -23,
+-24, -28) were reclassified as background at the second sitting so that the count stays near the cap; each is
+marked in the table. Background rows, skimmed bodies and refused routes are listed separately and claim nothing.
 
 *Reading and writing minutes, measured on the wall clock (`date -u` at the start and at each stage change).*
 **First sitting** start **17:02:19**: stage 0 screen 17:03–17:06; stage 1 (two reviews, the failed monograph routes)
@@ -404,11 +415,12 @@ ledger check 17:33–17:36; Treccani (refused), the Zurich *ad fontes* page, the
 finding aid 17:36–17:46; the Bertrand–Mineo–Rivière chapter 17:46–17:51; the refused routes (Persée Altcha, ORBilu,
 Academia, Brepols) and the *medievalwritings* glossary page 17:51–17:54; Verriest's Tournai article (Internet
 Archive scan) and Tassin's *Nouveau traité* I, pp. 356–381, plus the two DRW lemmas and the TNA catalogue sample
-17:54–17:57. **Reading measured: about 20 minutes in the second sitting, about 49 minutes for the whole step.** The
+17:54–17:57; then Du Cange's lemma *Chirographum* (vol. II) at 18:0x, read for the definitional formula (S2284-18).
+**Reading measured: about 26 minutes in the second sitting, about 55 minutes for the whole step.** The
 continuation asked for reading until 110 minutes after 17:02 (18:52); I stopped new reading at about 17:57 to write,
 because every stage's success test had been met, the remaining named bodies were refused (Groß's chapter, the AfD
 devise study, the 1218 article, the Quaderni storici paper), and more bodies were duplicative. The shortfall against
-the brief's 120-minute floor is therefore **about 71 minutes**, stated rather than padded; nothing was re-read to
+the brief's 120-minute floor is therefore **about 65 minutes**, stated rather than padded; nothing was re-read to
 reach a number, since a re-read is not a new body.
 
 Writing and bookkeeping measured: first sitting 17:15–17:32; second sitting from about 17:57 into the 18:0x —

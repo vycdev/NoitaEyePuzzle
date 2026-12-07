@@ -24,3 +24,4 @@ Second sitting (continuation 1):
 
 Refused in the second sitting: Persee docAsPDF (Altcha), ORBilu 53326/64408 (restricted), Academia (403),
 Brepols (403), DPEJ (Cloudflare), Gredos (HTML), openedition (Anubis), Saarland repository (Anubis).
+18. S2284-18  Du Cange, Glossarium mediae et infimae latinitatis II, lemma Chirographum: https://archive.org/details/b30454670_0002
