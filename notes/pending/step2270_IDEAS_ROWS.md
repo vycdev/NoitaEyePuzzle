@@ -5,14 +5,16 @@ switch point, and whether it falls at a boundary"). Full note: `notes/gather/GAT
 `results/gather_2270_20261207/receipts.md`. Lane 1 folds these into `notes/IDEAS.md`; this file is the
 only pending file this step touched.
 
-**Two-sentence summary.** I read eight bodies on how editors and computational studies locate the
+**Two-sentence summary.** I read eleven bodies on how editors and computational studies locate the
 point where a hand-copied text changes exemplar, and found that the located switches are placed by
 triangulating textual distribution, physical marks and accessories, with precision ranging from a
 single character (two statistical peaks 22 apart in a 5,235-character matrix) down to an unanalysed
 gap of seven chapters. The switches fall both at structural or physical boundaries and inside
-continuous text, and no source read publishes a false-positive rate for a *located* switch — only for
-the existence of one — so the record's I2267-3 prediction that switches fall at clean physical points
-is not supported as a rule and is replaced here by an alignment test.
+continuous text — a quire join where the abandoned copy of sixteen verses survives beside its
+replacement, and a single word replaced inside a verse — and no source read publishes a false-positive
+rate for a *located* switch, only for the existence of one, so the record's I2267-3 prediction that
+switches fall at clean physical points is not supported as a rule and is replaced here by an alignment
+test.
 
 Gathering mode: no test, script, score, simulation, fit, family narrowing or key was run; no Eye input
 file was opened, hashed, searched or measured.
@@ -27,9 +29,10 @@ file was opened, hashed, searched or measured.
 | G2270-6 | Computational segmentation validates on a known switch. | Read the evaluation thesis and the reference package paper. | **NOTHING** (record only) | algorithms could not "infer the sort of contamination" that "most philologists ... observe ... from the collation alone"; package: segmentation "outside the scope" |
 | G2270-7 | A known-clean copying experiment produces no contamination-like signal. | Read the TASCFE corpus report for false positives on known truth. | **NOTHING** (record only) | a diacritic carried across versions "could seem very much like contamination" although the true graph is clean |
 | G2270-8 | Exemplar shift is rare enough to be a special case. | Read the prevalence estimates for the *Commedia*. | **NOTHING** (record only) | "around 14%" successive, some 19% any contamination, and "possibly considerably lower than the actual number" |
+| G2270-9 | A source change is proved by the manuscripts themselves, not inferred from a stemma. | Read the four *Parzival* cases (T, V, U, O) and record where each switch sits and what fixes it. | **NOTHING** (record only) | T: verses 157.25–158.10 copied at the third/fourth-quire join, first copy erased but legible; O: one word *vant*→*sach* at 388.15 |
 
 **New ideas for `notes/IDEAS.md`** (lane 1 folds these; the full table with sources, predictions and
-costs is in `notes/gather/GATHER_2270.md`, rows S2270-1…-8, F2270-1…-28, I2270-1…-8). All seven are
+costs is in `notes/gather/GATHER_2270.md`, rows S2270-1…-11, F2270-1…-34, I2270-1…-10). All ten are
 unrun predictions about the published windows or about how they were made; none needs a key.
 
 - I2270-1 — The alignment test. For each East–West block boundary already in the record, ask whether
@@ -64,7 +67,18 @@ unrun predictions about the published windows or about how they were made; none 
   other side is the intruder. Prediction: without an external baseline most boundaries are reversible,
   and one that survives in a single direction is an artefact of the chosen base. 1 h.
 
+- I2270-9 — The duplicate-passage seam. A source change made at a physical join can leave the
+  abandoned attempt in place: the same short stretch copied twice, one copy erased or struck. Look for
+  a short restatement overlapping a proposed boundary. Prediction: a boundary carrying a duplicated or
+  partly erased restatement is a source seam; one with no duplication and no restatement is more
+  likely a hand, layout or production change. 1 h.
+- I2270-10 — The one-word retouch. A second exemplar can show as a single replaced symbol rather than
+  a block; scan each window edge for a lone substitution where the neighbouring windows predict the
+  other value. Prediction: a message edge corrected against a second source shows one disagreement
+  with the rest of the aligned set while its neighbours do not. 2 h.
+
 **Method note, for the ledger rather than an idea.** The record's I2267-3 predicted that exemplar
-switches fall at physical boundaries. The bodies read at this step document three of five located
-switches inside continuous text with no physical mark, so that prediction should be carried as a
-hypothesis to test in both directions, not as a premise.
+switches fall at physical boundaries. The bodies read at this step document several located switches
+inside continuous text with no physical mark, and one at a quire join where the boundary is not what
+proves the switch, so that prediction should be carried as a hypothesis to test in both directions,
+not as a premise.

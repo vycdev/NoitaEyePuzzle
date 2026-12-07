@@ -9,8 +9,12 @@ Start `date -u` **2026-12-07 07:53:57 UTC**. Downloads under ignored `generated/
 compact receipts under [`results/gather_2270_20261207/`](../../results/gather_2270_20261207/).
 Reading and writing minutes, measured separately, are in [Time](#time).
 
-**Counts:** 9 source rows (nine distinct documents, read in full or in large part), 28 information
-items, 8 unrun ideas.
+The step was interrupted at 09:06 and resumed at 09:14 on the same day; the continuation read two new
+documents (S2270-10, -11) and added five items and two ideas. Nothing from the first sitting was
+re-read.
+
+**Counts:** 11 source rows (eleven distinct documents, read in full or in large part), 34 information
+items, 10 unrun ideas.
 
 ## Answer in short (five lines)
 
@@ -21,13 +25,16 @@ items, 8 unrun ideas.
    agreeing; the Trier case has three.
 2. **What precision is claimed.** It ranges over four orders of magnitude: to the *character* (the
    Mahābhārata peaks at 3735 and 3757 in a 5,235-character matrix, 22 apart, bracketing a sarga end at
-   3747), to the *verse* (Mark 2:12–6:5; "around John 10:13"), to the *chapter* (Egils saga ch. 54/55),
-   to the *folio* (Trier f. 33v/34r) — and sometimes only to an *unanalysed gap* (anywhere between the
-   end of sarga 51 and the start of sarga 59).
+   3747), to the *word* (Parzival O, one rhyme word replaced at verse 388.15), to the *verse*
+   (Mark 2:12–6:5; "around John 10:13"), to the *chapter* (Egils saga ch. 54/55), to the *quire*
+   (Parzival T, verses 157.25–158.10 copied at both sides of the third/fourth-quire join) and to the
+   *folio* (Trier f. 33v/34r) — and sometimes only to an *unanalysed gap* (anywhere between the end
+   of sarga 51 and the start of sarga 59).
 3. **Boundary or continuous text.** Both. Located switches fall at a book (Split Gospels), a sarga
-   (Mahābhārata), a chapter inside one saga (Egils saga), a gathering (Trier) and an inserted unit of
-   six sheets (VL 22A) — and equally inside continuous text (Mark 2:12–6:5; John 10:13). "A boundary at
-   a clean physical point" is one documented pattern among several, not the rule.
+   (Mahābhārata), a chapter inside one saga (Egils saga), a gathering (Trier), a quire with the
+   abandoned duplicate still legible beside it (Parzival T) and an inserted unit of six sheets
+   (VL 22A) — and equally inside continuous text (Mark 2:12–6:5; John 10:13; one word in Parzival O).
+   "A boundary at a clean physical point" is one documented pattern among several, not the rule.
 4. **Error rates.** Thin. One formal threshold exists (Dunn–Šidák 8.014 × 10⁻⁴ over 64 comparisons),
    and it tests whether *a* breakpoint exists, not whether the located point is the right one. No
    source read here publishes a false-positive rate for a *located* switch. The field's own 2020
@@ -180,7 +187,7 @@ worked case supports.
 
 ## Stage 3 — documented two-exemplar copies, and where the switch falls
 
-Checkpoint: 09:04 UTC.
+Checkpoint: 09:04 UTC; stage 3 extended at 09:31 UTC on resumption.
 
 Two bodies, because the first gave four located cases and the second a fifth, in a different
 tradition and at a different kind of boundary.
@@ -272,6 +279,44 @@ contaminated parent. The paper also gives the sample sizes: 120 variant location
 text) sufficed for the general grouping but not for precision inside the family, and about 300 (20%)
 were needed once two lacunose manuscripts had to be placed.
 
+**A verse romance with four located cases, two of them new: Geissbühler on the *Parzival*
+manuscripts** (S2270-11, read on resumption). This is the body the first sitting could not reach: the
+Bamberg repository had answered 503, and the public reading copy is served only from its
+external host. It matters because it describes switches that were found *in the manuscripts
+themselves*, not inferred from a stemma, and because they fall at three different kinds of place.
+
+- *T* (last quarter of the thirteenth century). The same sixteen verses, 157.25–158.10, were copied
+  twice: "am Ende der dritten und andererseits zu Beginn der vierten Lage" — at the end of the third
+  quire and at the start of the fourth — and "sich in der Formulierung deutlich voneinander
+  unterscheiden". The first copy "wurde radiert", but the sixteen verses "sind größtenteils immer noch
+  lesbar". Two different exemplars, then, and the seam is a **quire boundary marked by an erased
+  duplicate**: the scribe noticed the join and left the abandoned attempt in place. Geissbühler adds
+  that Schöller's independent finding of "der zweifache Vorlagenwechsel" in T over verses 36.15–157.24
+  agrees with this.
+- *U* (first quarter of the fourteenth). Corrections "mit dunklerer Tinte" in the main text, paired
+  with erased notes "in Gebrauchsschrift" in the margin: the scribe left gaps where his exemplar was
+  illegible, wrote the missing words at the edge, then inserted them from a second copy. At f. 18r the
+  inserted verse 132.1 reads "er" where the *T manuscripts read "in", so the second exemplar was
+  probably *G. The evidence is **ink and writing angle**, not a break in the text: at f. 54v the note
+  beginning book VII has an upward ductus showing "dass sie erst niedergeschrieben wurde, als die
+  Handschrift bereits gebunden war" — a second source consulted after binding.
+- *V* (1331–1336). Five hands and many erasures. The base text was copied from a *T exemplar, then
+  worked over from an *m copy, then a third time from an *OQR copy; the marginal *m verses after
+  478.6 and 496.4 and at f. 85v survive only as erased instructions, because the final pass kept a
+  marginal verse "nur dann ... in den Haupttext integriert ... wenn sie auch in der *OQR-Vorlage
+  vorhanden waren". So the finished text shows **no** *m additions at all: a source change that is
+  invisible in the reading text and recoverable only from the erased underlayer.
+- *O* (last quarter of the thirteenth). A single word: at verse 388.15 the scribe "das Wort vant
+  durchgestrichen und durch ſach ersetzt", where *vant* is the reading of R and W and *sach* of the
+  rest. Geissbühler concludes the scribe "zumindest bei der Abschrift des Umfelds der Verse 388.15 f.
+  zwei Vorlagen vor sich hatte und diese verglich" — Paul's third type, parallel consultation, which
+  Bumke had doubted. Located to **one word inside a verse**, with no physical mark at all.
+
+Geissbühler's own caution is the one to keep: the mixed affiliations tabulated for m, L, M, Q, R, T, V,
+W and Z are only *candidates*, because Bumke's objection stands — a text mixture "kann auch anders als
+durch Kontamination entstanden sein"; only T, V, U and O are counted as secured, and for T and V the
+proof is the surviving duplicate passage.
+
 ## Stage 4 — change of hand, change of quire, change of exemplar
 
 Checkpoint: 09:14 UTC.
@@ -331,6 +376,15 @@ multiple libelli in the same collection". The thesis also records a *false posit
 literature: "While Cross stated his belief that the copies came from different exemplars, Gerritsen
 has since shown the differences between the two copies are only minor errors and states that Cross
 accepted his arguments."
+
+The Parzival cases (stage 3) sharpen the test rather than contradict these two. T's source change
+*coincides* with a quire boundary, and the mark of it is a **seam** — sixteen verses copied twice, the
+first copy erased but legible — not the boundary itself; the boundary told the editor where to look
+but could not by itself distinguish exemplar from production. O's change cuts across nothing: no quire,
+no hand, no layout, only one word replaced inside a verse. Geissbühler's reason for noticing it is
+worth recording, because it is the opposite of a physical-mark method: he found U and O "eher
+zufällig", and says that without the digital verse synopsis and the manuscript images "hätte ich die
+entsprechenden Stellen ... gar nicht bemerkt".
 
 **What the two bodies together say.** A change of hand is identified by script and paratext, a change
 of production by quire, ruling and line count, and a change of source by affiliation and inherited
@@ -401,11 +455,14 @@ with an 89%/100% baseline.
 ## What this changes in the record
 
 Method note, not an idea: **I2267-3 predicted that exemplar switches fall at physical boundaries.** The
-bodies read here do not support that as a rule. Counting the seven located switches: three fall at a
+bodies read here do not support that as a rule. Counting the ten located switches: three fall at a
 content division (a gospel, a sarga, a chapter), one at a physical division marked by an explicit
-(the Trier gathering), one at a physical join (VL 22A's six sheets), and two in the middle of a unit
-with no division at all (Mark 2:12–6:5, John 10:13). The two physical cases were located *because* a
-physical mark was there to see; the two mid-unit cases were located from distribution alone. The test I2267-3 proposes should therefore be run in the other
+(the Trier gathering), one at a physical join (VL 22A's six sheets), one at a quire join where the mark
+is a duplicated and erased passage (Parzival T), one at a single word inside a verse (Parzival O), and
+three in the middle of a unit with no division at all (Mark 2:12–6:5, John 10:13; and the scattered
+late corrections of Parzival U, which belong to no single point at all). The physical cases were
+located *because* a mark was there to see — a quire end, an erased duplicate, a change of ink or of
+writing angle; the mid-unit cases were located from distribution alone. The test I2267-3 proposes should therefore be run in the other
 direction as well: a boundary inside continuous text is not by itself evidence of a format change, and
 a boundary at a physical mark is not by itself evidence of a source change. What the sources do offer
 is the alignment test (stage 4): a change that cuts across content divisions is a hand or production
@@ -416,7 +473,7 @@ published windows and is written below as I2270-1.
 
 ## Sources
 
-Eight rows. Each is a document actually read; refusals are in [Found, not read](#found-not-read) and
+Eleven rows. Each is a document actually read; refusals are in [Found, not read](#found-not-read) and
 not counted.
 
 | ID | Source | What was read | Extent |
@@ -430,12 +487,14 @@ not counted.
 | S2270-7 | Armin Hoenen, *Tools, Evaluation and Preprocessing for Stemmatology* (PhD, Frankfurt, 2018): <https://publikationen.ub.uni-frankfurt.de/frontdoor/index/index/docId/47383> | ch. 1.7 (the digital landscape), ch. 3 (the four artificial corpora, TASCFE and its priming anecdote), §4.2 (ASD, the 6,732-setting grid and its results) | part (the evaluation-relevant chapters) |
 | S2270-8 | Jean-Baptiste Camps and Florian Cafiero, "Stemmatology: an R package for the computer-assisted analysis of textual traditions", *Corpus-Based Research in the Humanities* (Vienna, 2018), 65–74: <https://hal.science/hal-01695903> | the whole paper: the data model, PCC.conflicts, PCC.contam, PCC.stemma, and the "further developments" section | full (11 pp.) |
 | S2270-9 | Jean-Baptiste Camps and Florian Cafiero, "Genealogical variant locations and simplified stemma: a test case", in *Analysis of Ancient and Medieval Texts and Manuscripts: Digital Approaches* (Lectio 1, 2015), 69–93: <https://hal.science/halshs-01435633> | the whole paper: the simplification method, the fictional test, the Fournival *Bestiaires d'Amors* corpus, the conflict network, the two competing stemmata, and the manual interventions | full (19 pp.) |
+| S2270-10 | Christopher J. Howe and Heather F. Windram, "Phylomemetics—Evolutionary Analysis beyond the Gene", *PLoS Biology* 9.5 (2011), e1001069: <https://pmc.ncbi.nlm.nih.gov/articles/PMC3104972/> | the manuscript-analysis section: the two kinds of contamination, the subsection-tree approach, the maximum chi-squared method and its origin in Maynard Smith's recombination mapping, and the caveats about horizontal transfer | part (the manuscript section) |
+| S2270-11 | Mirjam Geissbühler, "Nutzungspotentiale des Parzival-Projekts: Digitale Hilfsmittel und neuentdeckte Kontaminationen", in *Digitale Methoden und Objekte in Forschung und Vermittlung der mediävistischen Disziplinen* (Bamberg, 2018; University of Bamberg Press, 2020), 85–98: <https://doi.org/10.20378/irb-56079>, PDF at <https://extern.fis.uni-bamberg.de/files/9a68a735-1459-4836-9967-28d67871a81a/fisba56079.pdf> | the whole article: the research history from Paul and Maas to Bumke, the *Parzival* tradition and its four versions, the located switches in T and V, the new finds in U and O, and the conclusion | full (14 pp.) |
 
 ## Information
 
-Twenty-eight items, each a checkable point the record did not already hold. Seven of them are located
-switches with their precision (F2270-9, -13 to -16, -20, -25 and -28); the rest are the vocabulary, the cautions,
-the error controls and the false positives.
+Thirty-four items, each a checkable point the record did not already hold. Ten of them are located
+switches with their precision (F2270-9, -13 to -16, -20, -25, -28, -31 and -32); the rest are the
+vocabulary, the cautions, the error controls and the false positives.
 
 | ID | Source | Item (one checkable point, ≤25 words) |
 | --- | --- | --- |
@@ -467,10 +526,16 @@ the error controls and the false positives.
 | F2270-26 | S2270-8 | The package's contamination test is remove-one-witness and see if conflictuality drops; "alignment or segmentation" is "outside the scope of this package", and cardiograms are future work. |
 | F2270-27 | S2270-2 | Graphic traits and dialect features "are more likely to follow vertical rather than horizontal transmission", and "lacunae are normally transferred vertically ... but very seldom horizontally" — accidentals mark descent, readings may not. |
 | F2270-28 | S2270-9 | Segre on the *Bestiaires*: J descends "for its first part from a parent of E, and for the second from a parent of D contaminated by a parent of H", switching at p. 51 of the edition. |
+| F2270-29 | S2270-10 | The breakpoint statistic is Maynard Smith's recombination-site mapping applied to texts, used "very successfully for mapping the position in a text where a scribe changed copying source". |
+| F2270-30 | S2270-11 | Paul (1874) separates three contamination types: "der einmalige Wechsel einer Vorlage bei der Abschrift", the alternating use of two, and "die parallele Berücksichtigung zweier Vorlagen". |
+| F2270-31 | S2270-11 | *Parzival* T: verses 157.25–158.10 copied "am Ende der dritten und andererseits zu Beginn der vierten Lage", "in der Formulierung deutlich voneinander unterscheiden"; the first copy was erased yet is "größtenteils immer noch lesbar". |
+| F2270-32 | S2270-11 | *Parzival* O: at verse 388.15 the scribe struck the word *vant* (the reading of R and W) and replaced it with *ſach* (the reading of the rest) — two exemplars compared at one word. |
+| F2270-33 | S2270-11 | *Parzival* U: corrections in darker ink paired with erased marginal notes in current script; at f. 54v an upward ductus shows the note was added "als die Handschrift bereits gebunden war". |
+| F2270-34 | S2270-11 | *Parzival* V: three successive exemplars (*T base, *m revision, *OQR revision); the final pass kept a marginal verse only if the *OQR copy also had it, so no *m additions remain legible. |
 
 ## Ideas
 
-Eight, none run. Each names its source, a prediction about the published windows or about how they
+Ten, none run. Each names its source, a prediction about the published windows or about how they
 were made, and a rough cost. None evaluates a formula at 83, 1,027, the window lengths or the panel
 counts.
 
@@ -484,6 +549,8 @@ counts.
 | I2270-6 | **Detect by removal** (from F2270-26). Remove one message at a time and measure cross-message contradiction; compare the drop with a permutation null over the nine. | A genuinely mixed message lowers contradiction more than any single removal should by chance; a clean one does not beat the null. | 2 h |
 | I2270-7 | **Reversibility check** (from the Egils saga "two-way" objection, F2270-24). For every proposed boundary, test the mirror hypothesis that the *other* side is the intruder. | Without an external baseline most boundaries are reversible, and a boundary that survives only one direction is an artefact of which side was called the base. | 1 h |
 | I2270-8 | **Apparatus-offset check** (from the Eusebian numeration error, F2270-12). If the repeated windows carry an accessory that is itself numbered or positioned (a header index, a rank, a panel marker), check whether one group's copy of it is systematically displaced by a fixed amount. | A shared one-place-early displacement is a copied accident and therefore marks descent, where a mere change of wording marks only a redaction. | 1 h |
+| I2270-9 | **Duplicate-passage seam** (from F2270-31 and the T case of F2270-9). A source change made at a physical join can leave the abandoned attempt in place: the same short stretch copied twice, one copy erased or struck. Look for a short restatement overlapping a proposed boundary. | A boundary carrying a duplicated or partly erased restatement is a source seam; a boundary with no duplication and no restatement is more likely a hand, layout or production change. | 1 h, published alignments |
+| I2270-10 | **One-word retouch** (from F2270-32). A second exemplar can show as a single replaced symbol rather than a block: scan each window edge for a lone substitution where the neighbouring windows predict the other value. | If a message's edge was corrected against a second source, the substituted symbol disagrees with the prediction of the rest of the aligned set while its neighbours do not; a run of such lone substitutions at one edge marks a late repair, not a new block. | 2 h, published alignments |
 
 ## Found, not read
 
@@ -491,7 +558,8 @@ counts.
 | --- | --- | --- |
 | Heather F. Windram, C. J. Howe, M. Spencer, "The Identification of Exemplar Change in the Wife of Bath's Prologue Using the Maximum Chi-Squared Method", *LLC* 20 (2005), 189–204 | <https://doi.org/10.1093/llc/fqi001> | **Refused 2026-12-07**: OUP serves a Cloudflare interstitial (403) to every client and to the article-PDF endpoint; Semantic Scholar reports `"status": "CLOSED"`; Unpaywall `is_oa: false`. The method and result are read here from S2270-1 and S2270-2 instead. |
 | Evert Wattel and Margot van Mulken, "Shock waves in text traditions" (1996), and August den Hollander, "How shock waves revealed successive contamination: A cardiogram of early sixteenth-century Dutch Bibles" (2004), in *Studies in Stemmatology II* | <https://benjamins.com/catalog/z.125> | the volume is lending-restricted at the Internet Archive (`access-restricted-item: true`, collection `inlibrary`); no open copy. Hoenen's thesis credits den Hollander 2004 as the successful computational exemplar-shift detection, so this is the largest remaining gap. |
-| *«Parzival»-Handschrift L (Hamburg, Staats- und Universitätsbibliothek, Cod. germ. 6)*, Beihefte zur Mediävistik 37 (Peter Lang) | <https://library.oapen.org/handle/20.500.12657/92435> | OAPEN bitstream 403; no archive.org mirror; the Bamberg paper that summarises its "two changes of exemplar, the first probably at the change from the first to the second quire" returned HTTP 503 twice. A dated refusal. |
+| *«Parzival»-Handschrift L (Hamburg, Staats- und Universitätsbibliothek, Cod. germ. 6)*, Beihefte zur Mediävistik 37 (Peter Lang) | <https://library.oapen.org/handle/20.500.12657/92435> | OAPEN bitstream 403 and no archive.org mirror. Its author's article on the same project (S2270-11) was read from the Bamberg repository instead, so the *Parzival* switches are no longer second-hand; the book itself remains unread. |
+| Robert Schöller, *Die Fassung *T des Parzival Wolframs von Eschenbach* (2009), which first located the "zweifacher Vorlagenwechsel" in T over verses 36.15–157.24 | CORE record only, no open full text | CORE indexes it but offers no download; its finding is used here as quoted and accepted by S2270-11. A dated refusal, not retried. |
 | "The Scribes of Flateyjarbók, GKS 1005 fol. A Study in Scribal Practice in 14th-Century Iceland" | <https://skemman.is/handle/1946/22677> | skemman.is answers its security-check page (403) to every request; the Academia.edu copy needs a login. |
 | Teemu Roos and Tuomas Heikkilä, "Evaluating methods for computer-assisted stemmatology using artificial benchmark data sets", *LLC* 24 (2009) | <https://doi.org/10.1093/llc/fqp002> | closed (Unpaywall `is_oa: false`); its design and figures are used here as reported by S2270-2 and S2270-7, both of which have an author in common with it. |
 | Matthew Spencer, Barbara Bordalejo, Peter Robinson, Christopher Howe, "How reliable is a stemma?" (2003), and Catherine Eagleton and Matthew Spencer, "Copying and conflation in Geoffrey Chaucer's Treatise on the astrolabe" (2006) | <https://doi.org/10.1093/llc/18/4/403> | both closed, as recorded at 2267; not retried. |
@@ -520,16 +588,19 @@ main weakness: the split below is by what was actually happening, not by clean s
 | stages 3–4 | 08:34–08:47 | Houghton, the saga volume, Grenz, Holmes |
 | stage 5 | 08:47–09:06 | Hoenen, Camps 2018, Camps 2015, the Handbook §4.2 hypothetical |
 | record duty | 09:06 | S2267-18 link checked and inserted |
-| drafting | throughout, four passes | the note, the pending rows, the receipts |
+| interruption | 09:06–09:14 | session ended; resumed at 09:14:30 with the note re-read, no source re-read |
+| continuation reading | 09:14:30–09:31 | Howe–Windram review; Bamberg route found and Geissbühler read in full; Schöller review refused at Cloudflare |
+| continuation drafting | 09:31–09:44 | the new stage-3 block, five items, two ideas, the edits to answer and limits |
+| final checks | 09:44– | receipts, artifact budget, commit, push |
 
-Split of the elapsed span (78 minutes from the start sample to the close-out sample): **reading about
-50 minutes** (a first pass over the documents, a verification pass over every quotation, and a later
-pass through Houghton's textual chapters and the 2025 modelling paper), fetching and refusals about
-13, drafting and bookkeeping about 15. **The 120-minute reading floor was not met; the shortfall is
-about 70 minutes and is recorded rather than rounded up.** The figures are conservative: the clock
-samples bound the total, and the split is an attribution of that total, not an independent measure. The material was not lacking — the handbook alone is 690
-pages — but the bodies were read by targeted extraction from OCR and PDF, and twenty-two of thirty
-fetch targets refused or timed out. The exact sample list is in the receipts file.
+Split of the whole step (from the 07:53:57 start sample to the close-out sample): **reading about
+67 minutes** (the first sitting's 50 plus 17 on resumption: Geissbühler read in full, the Howe–Windram
+section read twice, metadata checked), fetching and refusals about 15, drafting and bookkeeping about
+32. **The 120-minute reading floor was not met; the shortfall is about 53 minutes and is recorded
+rather than rounded up.** The figures are conservative: the clock samples bound the total, and the
+split is an attribution of that total, not an independent measure. The material was not lacking — the
+handbook alone is 690 pages — but the bodies were read by targeted extraction from OCR and PDF, and
+about two dozen fetch targets refused or timed out. The exact sample list is in the receipts file.
 
 ## Limits
 
@@ -545,11 +616,16 @@ fetch targets refused or timed out. The exact sample list is in the receipts fil
    in a quoted word cannot be excluded; every quotation is short and every one is linked.
 5. **Numbers are the sources' own.** No figure was recomputed; the only arithmetic is quotation and the
    one significance expression as printed.
-6. **The reading floor was not met.** Measured reading is about 50 minutes against a 120-minute floor,
-   a shortfall of about 70 minutes recorded in [Time](#time) and in the receipts rather than padded.
-7. **The item cap is exceeded by three.** Twenty-eight items stand against the brief's "at most about
+6. **The reading floor was not met.** Measured reading is about 67 minutes against a 120-minute floor,
+   a shortfall of about 53 minutes recorded in [Time](#time) and in the receipts rather than padded.
+7. **The item cap is exceeded by nine.** Thirty-four items stand against the brief's "at most about
    25". Four rows (F2270-2, -10, -18, -25) each carry two distinct checkable facts from one passage,
    kept together rather than split; they could be separated without changing any conclusion.
 8. **The largest gap is den Hollander 2004**, the study the field credits with computational detection
    of exemplar shift. It is lending-restricted and therefore unread; the note says so rather than
    inferring its content from citations.
+9. **S2270-11 is in German and is a working paper, not a monograph.** Its terms (*Lage* = quire,
+   *Vorlage* = exemplar, *Gebrauchsschrift* = current/handwriting script, *Rasur* = erasure) were
+   checked against the context of each passage; translations in the note are mine, not the author's.
+   The actual monograph on manuscript L remains unread (see Found, not read), so the "two changes of
+   exemplar" mentioned in its blurb are not quoted from it here.

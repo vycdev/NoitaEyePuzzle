@@ -10,7 +10,7 @@ run; no eye input file was opened, hashed, searched or measured. Start `date -u`
 | Path | What it is | Status |
 | --- | --- | --- |
 | `notes/gather/GATHER_2270.md` | the note: screen, five stages, answer, sources, information, ideas, refusals, time, limits | new |
-| `notes/pending/step2270_IDEAS_ROWS.md` | eight Tier 1 rows and the eight ideas, for lane 1 | new |
+| `notes/pending/step2270_IDEAS_ROWS.md` | ten Tier 1 rows and the ten ideas, for lane 1 | new |
 | `notes/gather/GATHER_2267.md` | **one row edited only**: the public link for S2267-18 was inserted into its source cell; nothing else in that note was touched or recounted | edit |
 | `results/gather_2270_20261207/receipts.md` | this file | new |
 
@@ -63,6 +63,12 @@ Under ignored `generated/gather_2270/`. Status is the HTTP code observed.
 | 27 | `shs.hal.science/halshs-01435633/document` (Camps and Cafiero 2015) | 200 | 1.76 MB, read in full |
 | 28 | `shs.hal.science/halshs-05651946/document` (contamination/elimination 2025) | 200 | 295 KB, skimmed |
 | 29 | `benjamins.com/catalog/z.125` (Studies in Stemmatology II) | 200 | landing page only; the archive.org copy is lending-restricted |
+| 30 | `pmc.ncbi.nlm.nih.gov/articles/PMC3104972/` (Howe and Windram 2011, on resumption) | 200 | 28 KB of text extracted, manuscript section read |
+| 31 | `core.ac.uk` search for the Windram 2005 title, and `scholar.archive.org` | 200 | no open full text; only metadata |
+| 32 | `api.openalex.org` query for den Hollander | 429 | daily budget exhausted; not retried |
+| 33 | `fis.uni-bamberg.de/files/.../fisba56079.pdf` (Geissbühler) | 200 | HTML notice: full FIS restricted to the university network |
+| 34 | `extern.fis.uni-bamberg.de/files/.../fisba56079.pdf` (same) | 200 | 332 KB PDF, read in full |
+| 35 | `core.ac.uk/download/154255955.pdf` (review of Schöller 2009) | 403 | Cloudflare "Just a moment" page |
 | 30 | `diva-portal.org` Uppsala-Edda | 503 | refused |
 
 Twenty-two of the thirty targets refused, timed out or served a bot-check. No target was retried more
@@ -102,6 +108,9 @@ a8c46badca9797139fdd0dde6656351af1ea51e786b01f70e868e431135f97d1  houghton.pdf
 5e382b9faadfc7da30d6204abfe1550fba237481f8d90dddebeb13a1fcc9a8a6  camps2018.pdf
 b496b1badad643a5d655e7175fdabaef3b596425a12c6dd8c9a00c7f355a4f4b  camps2015.pdf
 99782f8f8f991793bfc3444a37f60176225420089870a926bf97ec7279cd2a42  hoenen_thesis.pdf
+aaabbce7c4a1af9ce3588022314667031f78f705f7190d37981d116629b92e39  parzival_projekt2.pdf
+0959d1e5a7aa04536ac6715b54bc7257594ef5dad41b5a9597fb6455802b2c93  phylomemetics.html
+d4936d0271975b09fdb502098829ebd71ab5ea32e029512911967d2aff8b020b  phylomemetics.txt
 ```
 
 (The OCR texts `hs_djvu.txt` and `culprit.txt` are the archive.org derivatives of the OAPEN deposits;
@@ -121,20 +130,26 @@ their hashes are in `shasum -a 256 *.txt` output if a later step needs them.)
 
 Reading and writing were interleaved rather than separated into sittings, which is the measured
 record's main weakness. Splitting the elapsed span by what was actually happening:
-- reading (close reading of the nine documents, the verification of every quotation, and a later
-  pass through Houghton's textual chapters and the 2025 modelling paper): about **50 minutes**;
-- fetching, refusals and retries (22 of 30 targets failed): about **13 minutes**;
-- note and pending-row drafting, and the record-duty edit: about **15 minutes**.
+- reading (close reading of the eleven documents, the verification of every quotation, and a later
+  pass through Houghton's textual chapters and the 2025 modelling paper): about **67 minutes**
+  (50 in the first sitting, 17 on resumption);
+- fetching, refusals and retries (about two dozen targets failed): about **15 minutes**;
+- note and pending-row drafting, and the record-duty edit: about **32 minutes**.
 
-**The 120-minute reading floor was not met; the shortfall is about 70 minutes and is recorded here
-rather than padded.** The 78-minute wall-clock total is the hard measure; the split is an attribution
-of it. The cause is not a shortage of material but the shape of the work: the bodies
+**The 120-minute reading floor was not met; the shortfall is about 53 minutes and is recorded here
+rather than padded.** The whole step ran from 07:53:57, was interrupted at 09:06 and resumed at
+09:14:30, and closed about 09:55. On resumption the two new bodies were read from 09:14:30 to about
+09:31 (17 minutes), and the note was extended and re-checked from 09:31. The wall-clock total is the
+hard measure; the split is an attribution of it. The cause is not a shortage of material but the
+shape of the work: the bodies
 were read by targeted extraction from PDF/OCR text (the handbook alone is 690 pp.), and the many
 refusals consumed time that would otherwise have been reading. This note therefore claims breadth
-(eight bodies, nine sources, twenty-eight items) and not the reading floor.
+(eleven bodies, eleven sources, thirty-four items) and not the reading floor.
 
 ## 8. Close-out
 
 - Start 07:53:57 UTC; last clock sample at close-out is recorded in the final commit message.
 - No external post, no login, no download requiring a login, no game process, no power or event-log
   access, no persistent setting change, no contact with any person.
+- Close-out samples for the resumed sitting: 09:14:30 (resume), 09:26:36, 09:30:54, 09:36 (drafting
+  done), commit at about 09:40. No source was re-read after 09:31.
