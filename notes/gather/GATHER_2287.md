@@ -270,6 +270,10 @@ no Noita item at all; neither earns a row.
   own page and topic pages carry no transcript, so the episode stays audio-only.
 - **noitagame.com path probes** `/about/`, `/blog/`, `/noita/`, `/games/`, 2026-12-07 20:31 UTC: all 404; only
   `/press/` resolves (200, already held byte-identical). The studio publishes no blog of its own.
+- **Twitch channel `gamesnowaaltofi`** (the series' own "Watch GN! Talks" route, read from
+  `gamesnow.aalto.fi/channels/`), 2026-12-07 20:41 UTC: the `/videos` page returns a JavaScript shell with no
+  server-rendered list, so whether VODs of the 9–15 November 2026 week survive cannot be established by reading;
+  Twitch needs a client and an account. The week's talks stay UNKNOWN as recordings.
 
 ## Counts
 
@@ -281,7 +285,7 @@ routes, no item padded), F2287-7…-12 are the maker posts, F2287-13…-14 and -
 fan port, F2287-16 Reddit, F2287-17 the synthesis, F2287-20 the Aalto 2026 talk (extended, not duplicated, with
 the live-stream negative), F2287-22…-24 the register completeness and the Tiihonen accounts, and F2287-25 the
 spoken-record gap (two interview archives empty, three maker episodes audio-only). **0 ideas** (three candidates
-rejected above). The already-covered pointers are listed above, **8 found-not-read**, **22 dated refusals**.
+rejected above). The already-covered pointers are listed above, **8 found-not-read**, **23 dated refusals**.
 Nothing was measured, counted, fitted or scored on the eyes.
 
 ## Five-line summary
@@ -291,7 +295,7 @@ I checked what the makers and the game published in the five days after 2 Decemb
 ## Receipts
 
 - `CHECKPOINTS.md` — sampled `date -u` at each stage and the reading sittings.
-- `MANIFEST.tsv` — every fetched body, its byte count and SHA-256 (102 rows, 12,475,162 bytes total, duplicate
+- `MANIFEST.tsv` — every fetched body, its byte count and SHA-256 (104 rows, 12,763,482 bytes total, duplicate
   rows only where a page was deliberately re-fetched), plus the exact URL and query for each; bodies stay under
   ignored `generated/gather_2287/`.
 - `QUOTES.tsv` — each quotation above with its source, date and link.
