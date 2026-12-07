@@ -3,7 +3,7 @@
 Reading-only step, 2026-12-07, five sittings. Start `date -u` **10:22:13 UTC**; part 1 reading closed
 **10:41**; part 2 ran **10:46–11:31**; part 3 **11:33–11:45** (committed 11:45:44); part 4 **11:46–12:01**
 (reading 11:48–12:00, the rest writing); part 5 **12:02–12:12** (three new bodies read 12:04–12:10).
-Measured reading is about 88 minutes and the whole step about 110 minutes of wall clock, short of the
+Measured reading is about 88 minutes and the whole step about 112 minutes of wall clock, short of the
 brief's 120-minute floor; the note states the shortfall rather than padding the clock. The version committed at 11:45:44 carried an inflated third-sitting clock and
 claimed the 12:12 continuation target had been met; the note now corrects that against `date -u`.
 Nothing was run: no test, script, score, simulation, fit, family narrowing or key, and no eye input

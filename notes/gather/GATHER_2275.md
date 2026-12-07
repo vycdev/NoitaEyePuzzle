@@ -16,7 +16,8 @@ the split inside it is an estimate: **about 30 minutes reading** and about 15 wr
 continuation 11:33–11:45 (12 minutes): 10 reading, 2 writing. Third and fourth continuations
 11:46–12:01 (15 minutes): **about 12 minutes reading**, about 6 writing. Fifth sitting (the continuation
 this page's Stage 9 records) 12:02–12:12 UTC (10 minutes): **about 6 minutes reading** (three new
-bodies), about 4 writing. Total wall clock for the step is **about 110 minutes**, and total reading
+bodies), about 4 writing; a closing integrity pass at 12:12–12:16 adds about 4 minutes of writing and no
+reading. Total wall clock for the step is **about 112 minutes**, and total reading
 **about 88 minutes** — short of the brief's 120-minute floor, and
 the note states that rather than padding it. **Correction (three times made):** the version committed at 11:45:44
 carried a "11:35–12:07" third sitting and claimed the 12:12 target had been met; the first two passes
@@ -633,6 +634,15 @@ None of the three changes the answer's core; the first two sharpen *which* objec
 be (a pass, or the challenger's half), and the third supplies the missing reason for set-membership
 checks. Nothing was run.
 
+**Final integrity check (12:14 UTC).** A closing pass recomputed the two committed hashes and found the
+receipt's `pending_sha256` stale: it held the value of the pre-edit pending file, not the one the same
+commit produced. The receipt is corrected (and says so in `corrections`), as is its leftover `close_utc`
+of 11:46, which belonged to the fourth sitting; both hashes are refreshed to the files as committed.
+`check_artifact_budget.py` passes on the staged state (0 staged files,
+nothing new), the working tree is clean, and `HEAD` equals `origin/main` at the close commit. No body
+was read in this pass and no number in the tables changed; only the receipt hashes and this paragraph
+are new, so the reading estimate stays at about 88 minutes.
+
 ## Found, not read
 
 - `AKAC-1553` TRIAD numeral cipher (three-letter challenge codes with random three-letter responses,
@@ -960,7 +970,7 @@ and no eye input file was opened, hashed, searched or measured.
 
 **Counts.** 52 sources read, 51 information rows printed, 25 counted, 16 ideas, plus a "noted, not
 counted" list of twenty-seven further facts for later sittings. Measured reading is about 88 minutes over
-about 110 minutes of wall clock; the 120-minute floor was not reached and the note does not pad it.
+about 112 minutes of wall clock; the 120-minute floor was not reached and the note does not pad it.
 
 **Lane-2 corner addressed.** The not-yet-visited item for this run was "one measured account of a head
 field with no tail twin". Three historical bodies were opened for it and gave nothing (Volumes 8 and 5 of

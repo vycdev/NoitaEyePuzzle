@@ -9,7 +9,7 @@
   "reading_estimate": 88,
   "reading_wall": "19 + about 30 + 10 + about 16 + about 6",
   "writing": "4 + about 15 + 2 + about 3 + about 4",
-  "total_wall": 110,
+  "total_wall": 112,
   "note": "the 120-minute floor was not reached; the note states the shortfall and the no-padding reason"
  },
  "floor": {
@@ -394,7 +394,7 @@
   "archive.org TICOM directory listing (navigation page, not a body)"
  ],
  "note": "notes/gather/GATHER_2275.md",
- "note_sha256": "163acc1b312ba526d346be179c82404fee91fb295597513e80d7a1cd8054744f",
+ "note_sha256": "8788f854abc889255f26e0ec4f9e45f30d93736fe9a9953f91146c57212af2b2",
  "pending": "notes/pending/step2275_IDEAS_ROWS.md",
  "manifest": [
   {
@@ -924,7 +924,9 @@
   "quote check on the HF/DF body: 3 spans re-tested, all matched",
   "final close 12:05 by date -u; the 110-minute reading target was not reached (about 86 minutes read)",
   "final close 12:01 UTC, 99 minutes wall from 10:22:13",
-  "the fifth sitting's clock line, counts and receipt were written from date -u readings (12:04-12:12), not estimated"
+  "the fifth sitting's clock line, counts and receipt were written from date -u readings (12:04-12:12), not estimated",
+  "closing integrity pass 12:12-12:16: pending_sha256 was stale (it held the pre-edit file's value); refreshed to the committed file, and the leftover close_utc of 11:46 (the fourth sitting's) set to 12:12",
+  "the note's final paragraph and note_sha256 were refreshed in the same pass; no body was read and no table number changed"
  ],
  "quote_check": {
   "checked_spans": 27,
@@ -1461,7 +1463,7 @@
  ],
  "note_file": "notes/gather/GATHER_2275.md",
  "pending_rows": "notes/pending/step2275_IDEAS_ROWS.md",
- "close_utc": "11:46",
- "pending_sha256": "3db83a200ad563d537f72a03c72ad815f5115cd8a28da772c8eea0b60feda48f",
+ "close_utc": "12:12",
+ "pending_sha256": "ee13e9e677cfe3a219c0189d4952c826a0c283a21615f6c58356f9847ea4d3ca",
  "sittings_note": "fifth sitting 12:02-12:12 UTC read three new bodies (Countersign (military), Net operation, RFC 6238)"
 }
