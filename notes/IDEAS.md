@@ -1,20 +1,24 @@
 <!-- Step 2281 rows, lane 1, 2026-12-07. Reading only: no test, score, fit or measurement was run. -->
 
-**Daily summary, 2026-12-07 (step 2281, lane 1).** I read twenty-two public descriptions and studies of one
+**Daily summary, 2026-12-07 (step 2281, lane 1).** I read thirty-four public descriptions and studies of one
 object on which the same text is written twice, from the Greek and Roman papyri of the Judaean desert through the
-bronze military diploma to the medieval cut charter and a modern edition of a manuscript that holds one New
-Testament letter twice. In every one of them one copy is closed and sealed and one is left open, and the open copy
-is the one people read while the sealed copy is the one a court opens. The copies are meant to differ: the sealed
-one often keeps only the terms and drops the remedies, one deed puts one language inside and another outside, and a
-court's third copy of a charter carries a field the parties' copies leave out. No single rule says which copy wins,
-because on wax the sealed copy governed while on papyrus the open one became the master text, and a 1223 court
-upheld both halves of a mismatched charter on the testimony of its scribe. Nothing readable came out of this, and
-the next step I would run is the test of whether the shared opening is a cut-through label rather than the first
-words of the text, using only the published positions and costing about forty-five minutes.
+bronze military diploma to the medieval cut charter, a notary's register set against its fair copy, the split
+wooden tally and a modern edition of a manuscript that holds one New Testament letter twice. In most of them one
+copy is closed and one is left open, the open copy is the one people read and the closed copy is the one a court
+opens, and the closed copy is often the one that survives worst because a rolled-up text is what gets lost. The
+copies are meant to differ: the kept copy often holds only the operative core, without the closing formulae, while
+the issued copy holds the formulae and the reasons, and an office copy can be made later, by other clerks, in a
+shortened form, so a small difference can be evidence of the job rather than of fraud. Which copy wins is not one
+rule, because the English counterpart rule gives precedence to the grantor's part and lets a clear mistake displace
+it, the parties may agree which piece is the original, and a copy kept back in an ark exists so that a falsified
+copy in circulation can be caught. Nothing readable came out of this, and the next test I would run is whether the
+differences between the matched windows sit at the ends of the windows, where a block of formulae would fall, using
+only the published positions and costing about half an hour.
 
-## Gathered from step 2281 (lane 1) — four rows, all unrun
+## Gathered from step 2281 (lane 1) — six rows, all unrun
 
-Source: `notes/gather/GATHER_2281.md` (a text written twice on one object). Reading only; none was run.
+Source: `notes/gather/GATHER_2281.md` (a text written twice on one object). Reading only; none was run. Rows 1–4
+are the first sitting; rows 5–6 come from the continuation (15:36–16:03 UTC).
 
 | ID | Hypothesis | Prediction about the published glyphs | Rough cost | Status |
 | --- | --- | --- | --- | --- |
@@ -22,6 +26,12 @@ Source: `notes/gather/GATHER_2281.md` (a text written twice on one object). Read
 | I2281-2 | **The sealed copy is the careless one.** In every object read the sealed copy is written last, smaller and more abbreviated, and its errors are the later ones. | Variants within each aligned pair concentrate on one side far above equal sharing, and that side has lower local glyph variety. Even sharing argues for two independent copies. | 1 h, positions only | unrun |
 | I2281-3 | **A designed duplicate divides the content.** Sealed copies keep the operative minimum (parties, amount, date) and drop remedies; open copies keep the full text. | The shared head is built from the corpus's most repeated labels (a date or a name recurs; a narrative does not), and the first divergence enters narrative-like material. | 45 min, counts only | unrun |
 | I2281-4 | **A duplicate is licensed to differ in one slot per recipient.** Pairs were adapted to their recipients; one deed has one language inside and another outside; a court copy adds one field. | One short near-equal divergence per message at one position, bodies shared; any court-style copy carries one extra short field. Multiple divergence slots or a growing gradient argue against it. | 1 h, positions only | unrun |
+| I2281-5 | **Where the copies differ says which job each copy had.** The kept copy holds the operative core and the issued copy the formulae, so the divergence falls in an end-block (Altamura 1344; Chancery's systematic abbreviation). | Per aligned pair, most differing positions fall in the last part of the window and the openings agree; an even spread argues for two independently written texts. | 30 min, published positions only | unrun |
+| I2281-6 | **A duplicate can be a division, and a division's halves are complementary, not noisy.** In the split tally one mark is cut into two halves, so each side keeps a different half of every mark and one pairing relates the two sides. | The two sides' label sets are complementary subsets (union larger than either), and differing pairs follow a single bijection rather than scattered substitutions. Two full label sets with arbitrary differences argues for a relabelled copy. | 1 h, positions only, no scoring | unrun |
+
+**Pointer:** I2256-15 ("split-record/tally test") predicted *unsystematic* differences for a tally reading; the
+tally's halves are complementary by construction, so I2281-6 carries the corrected signature and I2256-15 stays
+unrun with this pointer.
 
 <!-- Step 2278 rows, lane 1, 2026-12-07. Reading only: no test, score, fit or measurement was run. -->
 
