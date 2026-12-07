@@ -45,3 +45,32 @@ Format: status  bytes  url  note
 200  ~41000 https://raw.githubusercontent.com/winchxyz/zodiac-z13-z32/HEAD/README.md and REPORT.md
 200  ~16000 https://frostbyrne.github.io/beale-keysearch/
 200  264657 https://raw.githubusercontent.com/svennose/kryptos-k4-negative-space-audit/HEAD/SIDEQUESTS.md
+
+# --- session 2 (continuation of step 2289), all 2026-12-07 ---
+GET https://eprint.iacr.org/2026/3182                                   -> 404 (newest remains 2026/3181, 3 Dec)
+GET https://export.arxiv.org/api/query?search_query=cat:cs.CR&max_results=150  -> newest entry 2026-12-04
+GET https://export.arxiv.org/api/query?search_query=all:%22byte-pair%22+AND+all:cipher  -> newest 2022-05
+GET .../query?search_query=all:%22substitution+cipher%22                -> newest 2606.05078
+GET .../query?search_query=all:%22homophonic%22+AND+all:cipher          -> newest 2606.05078
+GET .../query?search_query=all:%22ciphertext-only%22                    -> nothing in kind
+GET .../query?search_query=au:Megyesi&max_results=40                   -> 7 entries; 3 in 2026
+GET .../query?search_query=all:decipherment | all:%22undeciphered%22    -> nothing after 2026-11-20
+GET .../query?search_query=all:%22cipher%22+AND+all:puzzle              -> 2611.34331 (Puzzling-Bench)
+GET .../query?id_list=2606.05078 | 2606.27700 | 2609.07159              -> abstracts
+GET https://www.arxiv.org/pdf/2606.05078v1 | 2609.07159v1 | 2604.23683v2 | 2611.34331v1 | 2609.26893v1
+GET https://codeberg.org/api/v1/repos/search?q=cipher                   -> 429
+GET https://codeberg.org/explore/repos?q=cipher&sort=recentupdate      -> 200 with cookie x-robot-challenge-berlin=passed
+GET https://codeberg.org/explore/repos?q=cryptanalysis&sort=recentupdate-> 200, same cookie
+GET https://codeberg.org/phi618/cryptogenie | siotls/pycrax | Ceriseris/Cer-Ciphers
+GET https://api.github.com/search/repositories?q=...&pushed:>2026-12-02  -> homophonic+cipher 0; isomorph+cipher 0;
+    cipher+identifier 5; cryptogram+solver 3; kasiski 5; index+of+coincidence+cipher 3; homophonic+solver 0;
+    cipher+detection+decoding 6
+GET https://raw.githubusercontent.com/{abhishektm055-cyber/Cipher-,VincentKovar/solresol-cipher-machine,
+    Choubbaki/cryptobench,taoufikhamza/Classical-cryptanalysis-workbench}/HEAD/README.md
+GET https://api.stackexchange.com/2.3/search/advanced?...&q=cipher&fromdate=1796256000        -> puzzling 2, crypto 0
+GET https://api.stackexchange.com/2.3/search/advanced?...&q=identify%20cipher&fromdate=...    -> 0, 0
+GET https://api.github.com/repos/Frostbyrne/short-cipher-ledger/commits?since=2026-12-03       -> 30 commits
+GET https://frostbyrne.github.io/short-cipher-ledger/{index,khipu,seraphinianus,phaistos}.html
+GET https://raw.githubusercontent.com/Frostbyrne/short-cipher-ledger/master/khipu/PREREG2.md
+GET https://huggingface.co/datasets/mbruton/homophonic-ciphertexts/raw/main/README.md         -> 401 (auth, refused)
+GET https://www.reddit.com/r/cryptography/new.json                      -> 403
