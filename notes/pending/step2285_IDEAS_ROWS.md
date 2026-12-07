@@ -4,8 +4,8 @@ Lane 3, 2026-12-07, read-only gathering ("Two values at one place: what is writt
 one governs"). Full note: `notes/gather/GATHER_2285.md`; receipts:
 `results/gather_2285_20261207/RECEIPTS.md`. Lane 1 folds these into `notes/IDEAS.md`; this is the only
 pending file this step touched and lane 3 folded nothing. Measured with `date -u`: start **18:10:12 UTC**,
-reading stopped at **19:18 UTC**, so the measured reading is **68 minutes**, short of the brief's 120-minute
-floor by about 52 minutes. The shortfall is recorded, not padded: the remaining named routes were paywalled,
+reading stopped at **19:08 UTC**, so the measured reading is **58 minutes**, short of the brief's 120-minute
+floor by about 62 minutes. The shortfall is recorded, not padded: the remaining named routes were paywalled,
 returned 403/503, or were bot-walled (Ofer ch. 6, Ginsburg, McCarthy, Zipor, Lyons, Ben-Hayyim, Graves,
 Tejero), and the phonology chapters of Khan's book were not counted because they decide no property of the
 eyes. Nothing was run: no test, script, score, simulation, fit, family narrowing or key, and no eye input file

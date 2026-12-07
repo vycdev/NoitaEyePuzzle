@@ -16,10 +16,10 @@ git-ignored `generated/gather2285/`; compact receipts are here.
 | 18:44 | Stage 4 (Samaritan, Qur'an) |
 | 18:52 | Stage 5 (BHQ, HUB, OHB, JPS) |
 | 18:58 | Stage 6 (references followed) |
-| 19:18 | reading stops; note and receipts written |
-| after 19:18 | staged artifact-budget check, commit, push |
+| 19:08 | reading stops; note and receipts written |
+| after 19:08 | staged artifact-budget check, commit, push |
 
-Measured reading: 18:10–19:18 = **68 minutes**, short of the 120-minute floor. The shortfall is stated in
+Measured reading: 18:10–19:08 = **58 minutes**, short of the 120-minute floor. The shortfall is stated in
 the note and in the pending rows; the remaining routes were paywalled, 403/503, or bot-walled, and the
 phonology chapters of Khan's book were not counted as reading because they decide no property of the eyes.
 
@@ -86,8 +86,8 @@ EOF
 ## Hashes
 
 ```
-683d25ce7b172869d9dabd612cd618ad194956ed6395cb311aabc884e648fb83  notes/gather/GATHER_2285.md
-ca8b1a03536c7d879fc0defac3efd0b23b7bb4fe622cd2c7e84639c0b61db62a  notes/pending/step2285_IDEAS_ROWS.md
+c1bc3ecbed6fa8ad70398529308cfb8d58b9a297cc0efe239e6f1c3a137e3e97  notes/gather/GATHER_2285.md
+7245ce8f70bd15623d7e4c5a001bdd0dbd0feebd4dbd7e21af289e1f2046e47a  notes/pending/step2285_IDEAS_ROWS.md
 ```
 
 `generated/gather2285/` is 41 MB (largest file 13.1 MB); it is git-ignored and kept because it is well under

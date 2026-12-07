@@ -415,9 +415,9 @@ are neighbours, not duplicates, and none was found already accepted.
 | 18:44 | Stage 3 ends / Stage 4 begins | Samaritan and Qur'an |
 | 18:52 | Stage 4 ends / Stage 5 begins | BHQ, HUB, OHB, JPS |
 | 18:58 | Stage 5 ends / Stage 6 begins | references followed |
-| 19:18 | Stage 6 ends | reading stops here; the remaining time is writing and checking |
+| 19:08 | Stage 6 ends | reading stops here; the remaining time is writing and checking |
 
-Reading ran from 18:10 to 19:18 UTC, **68 minutes** of measured wall-clock reading, which is **short of the
+Reading ran from 18:10 to 19:08 UTC, **58 minutes** of measured wall-clock reading, which is **short of the
 120-minute floor**. The shortfall is recorded rather than hidden. The reason is that the relevant bodies
 were exhausted: the remaining named routes (Ofer ch. 6, Ginsburg, McCarthy, Zipor, Lyons, Ben-Hayyim,
 Graves, Tejero) were paywalled, returned 403/503, or were bot-walled, and I did not pad the count with the
