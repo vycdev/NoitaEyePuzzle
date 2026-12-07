@@ -586,6 +586,8 @@ cap; their content is summarised here so a later pass need not re-read them.
 
 - **Two more log results on units and copies.** Section 7 rejects overlapping two-character units by CP-SAT: assigning each symbol to a letter-transition with matching endpoints has no solution for the family-A long passage up to k=40 (the obstruction is the triple 6->13->64 with 6->49 and 49->64, which would force 13 and 49 to be the same transition), while the family-B passage admits a solution only at k=5. Section 13's comparison with the community page agrees on the 83-symbol reading, no doubles, shared sections, the different first symbols, the chaining rejection of cyclic alphabets and the deck model, and records the distance-four doubling as raw-data only (deflated in section 15.1).
 
+- **Eye-level and glyph-level counts from the log's opening summary.** The nine walls contain 1,761 eyes (centre 451, up 413, right 384, down 281, left 232), every message's eye count (297, 354, 411, 357, 342, 309, 306, 372, 360) is divisible by 3 and not by 2, 4, 5 or 6, and the trigram counts are E1 99, E2 118, E3 137, E4 119, E5 114, W1 103, W2 102, W3 124, W4 120. All 83 symbols occur, with frequencies from 3 to 26; IoC times 83 is 1.066 raw and 0.998 after removing shared passages (chi-square p=0.52). Its stated "core contradiction" is that no natural-language unit satisfies at once "at most 83 token types", "repetition as low as syllables or words" and "no overlap".
+
 ## Counts and limits
 
 - **Sources:** 132 rows; 130 counted as read bodies or pages (two are duplicates/overlaps and marked
