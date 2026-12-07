@@ -3,8 +3,8 @@
 Lane 2, step 2277. **Reading only.** `date -u` **2026-12-07 12:33:06 UTC** start; first sitting closed
 13:05:49 UTC after about 27 minutes of reading; resumed 13:06:48 UTC and closed again at
 **13:41:19 UTC**; third sitting 13:43:20 UTC to **14:05 UTC**; fourth sitting 14:04:37 UTC to
-**14:20 UTC**; fifth sitting **14:15 UTC** to **14:22 UTC**, when the continuation's own stop rule
-(110 minutes after 12:32 UTC, by the wall clock) fell due. About 109 minutes of wall clock and about
+**14:20 UTC**; fifth sitting **14:15 UTC** to **14:20:27 UTC**, two minutes short of the continuation's own stop rule
+(110 minutes after 12:32 UTC, by the wall clock). About 107 minutes of wall clock and about
 94 minutes of reading — 26 minutes under the 120-minute floor, reported rather than padded. Neither the
 third nor the fourth sitting could find a *measured* account of a tail-position check group; every fresh
 body that was open and readable spoke to the head field instead, so the time went into one more such body
@@ -403,13 +403,14 @@ are estimates and the totals are rounded down.
   ship's *call sign*, the Norwegian "Former MIKE (Fixed Ship Station)" kept after its referent changed —
   and the 2025 WMO notice that the manual "will no longer be updated from 31 December 2024" and Volume C1
   "will not be updated starting 1 January 2025": ~4 min reading.
-- **14:21–14:22**: the continuation's stop rule fell due (110 minutes after 12:32 UTC). Folded the
+- **14:19–14:20**: the note, receipts, budget check, commit and push. The continuation's stop rule
+  (110 minutes after 12:32 UTC) was two minutes away. Folded the
   material into F2277-33, wrote I2277-14, updated the summary, record and receipts.
 
-**Totals.** Wall clock about **109 minutes** across five sittings; reading about **94 minutes**. That is
+**Totals.** Wall clock about **107 minutes** across five sittings; reading about **94 minutes**. That is
 **26 minutes below the 120-minute floor** and is reported rather than padded; the continuation also set
 its own harder stop — "keep reading until 110 minutes have passed since 12:32 UTC" — which fell due at
-14:22 UTC and ended the fifth sitting. What no sitting could do
+14:22 UTC, two minutes after the last source was put down. What no sitting could do
 was find a *measured* account of a tail check group: the named places in the brief were all read in
 sittings 1–2, the GTS manual and the NWS white paper supplied the class-constrained first slot, the
 one-use rule and the catalogue/time split, and the amateur manual supplied the one head field a body
