@@ -391,6 +391,9 @@ founders, Tiihonen and Takalainen, From Grotto), dated "© Nolla Games 2017-2021
 - **Old studio domain paths**, `nollagames.com/release_notes/`, `/release_notes`, `/blog/` and `/news/`, 2026-12-07
   21:01 UTC: all **404** (280-byte and 271-byte error pages); `/press/` answers 200 with a 105-byte redirect only. The
   2017 front page (above) is the whole of that domain, so it holds no release record.
+- **Steam developer page** `store.steampowered.com/developer/nollagames/`, 2026-12-07 21:13 UTC: redirects to a
+  **Steam Search** shell (598,335 bytes, title "Steam Search", no "Noita"/"Nolla" text, no app-id blocks), so no
+  studio developer page exists; the publisher listing already read names both apps.
 
 ## Counts
 
@@ -434,6 +437,17 @@ struck; I2271-2/-3/-10/-12 struck and I2271-1 free of "after 66"; the shortlist'
 (ranks 1–20) with I2283-1 and I2284-4 in it and no struck row. The zero-row `notes/pending/step2286_IDEAS_ROWS.md`
 is **deleted** now that the journal carries "Iteration 2286 result" and the review says it holds no rows; step
 2288's pending file stays until 2288 is reviewed.
+
+## Continuation 7 (21:12–21:17 UTC, close confirmed)
+
+Re-read only this note, the receipt folder, the last three commits and the lane state; no external body named in the
+brief is still unread and no counted body was re-read. One last unvisited route was screened: Steam's developer path
+`store.steampowered.com/developer/nollagames/` (2026-12-07 21:13 UTC) resolves to a 598,335-byte **Steam Search**
+shell (title "Steam Search", zero occurrences of "Noita" or "Nolla" in the served text, no app-id blocks), so the
+studio has no developer page of its own; this agrees with the publisher listing read earlier (two apps: 881100 and
+1161410) and adds no date. Reading therefore closes at 21:17 UTC, about 105 minutes from 19:27, 15 short of the
+120-minute floor; the shortfall stands as recorded and was not padded with re-reads. No counts changed:
+**43 sources, 25 information items, 0 ideas**.
 
 ## Five-line summary
 

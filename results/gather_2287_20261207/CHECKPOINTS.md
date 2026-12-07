@@ -102,3 +102,8 @@ maker reply routes checked (Harjola Mastodon 2026-12-07 thread: 0 descendants; 2
 allocator exchange; Bluesky feed newest 2025-09-04). No new external body was needed. Reading closes at 21:12, about 105
 minutes from 19:27 (15 short of the floor). Ledger: zero-row step2286 pending file deleted after the 2286 review appeared; shortlist and
 2284/2271 corrections confirmed in place. Wall clock 19:27→21:12, inside the three-hour limit.
+
+## Continuation 7 (close confirmed)
+- 2026-12-07 21:12:50 UTC: re-read note, receipts, `git log -3`, `~/eyeloop/RESEARCH_STATE.md`; ledger state verified (I2283-1 folded, I2284-4 kept/-1..-3 struck, I2271-2/-3/-10/-12 struck, I2271-1 free of "after 66", shortlist current twenty). Journal has no "Iteration 2288 result", so `notes/pending/step2288_IDEAS_ROWS.md` stays.
+- 2026-12-07 21:13:35 UTC: one route screened, `store.steampowered.com/developer/nollagames/` -> Steam Search shell (598,335 B), refused, recorded.
+- 2026-12-07 21:17 UTC: reading closed at ~105 min from 19:27 (15 min short of the 120 floor); counts 43 / 25 / 0 unchanged.
