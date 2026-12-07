@@ -528,16 +528,16 @@ the words" is already I2284-3's length clause.
 
 ## Closing record
 
-**Counts claimed: 26 sources read (nine in the second sitting, eight in the third, four of those only in part), 37
-counted information items, 4 ideas**, all unrun. The brief's cap is "about 25" items; the table holds 37 counted, and
-the twelve over are named: F2284-26, -27, -30, -40 (the manual's definition, the Lotharingian list, the copy-count
-arithmetic, Du Cange's formula) and the eight new rows F2284-41 to -48 (the word naming the mark, the two-way
-heuristic, designed illegibility, the "line" of the 1019 charter, the undefinable signs at Dürnten, the half-alphabet
-at Volken, the devise as pointer to the proof, and "never in the tenor"). Nine older rows (F2284-2, -7, -12, -20,
--21, -22, -23, -24, -28) were reclassified as background at the second sitting, and the third sitting's two reviews,
-the Aude page, the Sawyer text, Morelle's Henry I dossier and the Mineo–Brunner abstract were kept as background
-rather than counted, so that the overage stays at twelve and not twenty. Background rows, skimmed bodies and refused
-routes are listed separately and claim nothing.
+**Counts claimed: 26 sources read (nine in the second sitting, eight in the third, four of those only in part), 39
+counted information items (48 rows in the table, nine of them marked background), 4 ideas**, all unrun. The
+brief's cap is "about 25" items; the table is 14 over, and the rows are checkable one by one: F2284-26, -27, -30,
+-40 (the manual's definition, the Lotharingian list, the copy-count arithmetic, Du Cange's formula) and the eight
+new rows F2284-41 to -48 (the word naming the mark, the two-way heuristic, designed illegibility, the "line" of the
+1019 charter, the undefinable signs at Dürnten, the half-alphabet at Volken, the devise as pointer to the proof, and
+"never in the tenor"). The nine rows F2284-2, -7, -12, -20, -21, -22, -23, -24 and -28 are marked background in the
+paragraph above the ideas; the third sitting's two reviews, the Aude page, the Sawyer text, Morelle's Henry I
+dossier and the Mineo–Brunner abstract were likewise kept as background rather than counted, so the overage is 14
+and not larger. Background rows, skimmed bodies and refused routes are listed separately and claim nothing.
 
 *Reading and writing minutes, measured on the wall clock (`date -u` at the start and at each stage change).*
 **First sitting** start **17:02:19**: stage 0 screen 17:03–17:06; stage 1 (two reviews, the failed monograph routes)
