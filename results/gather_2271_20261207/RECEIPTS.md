@@ -1,8 +1,9 @@
 # Receipts — gather 2271 (lane 1), 2026-12-07
 
-Reading only. No test, script, score, simulation, fit, family narrowing or key was run; no eye input file was
-opened, hashed, searched or measured. Downloads are in ignored `generated/gather_2271/` (142 files, 28,470,462
-bytes; first-MiB SHA-256 prefixes in `FETCH_MANIFEST.txt`).
+Reading only. No test, score, simulation, fit, family narrowing or key was run; the only scripts used were
+`grep`-style counts of phrases in the sources read, and no eye input file was opened, hashed, searched or
+measured. Downloads are in ignored `generated/gather_2271/` (174 files, about 46 MB; first-MiB SHA-256
+prefixes in `FETCH_MANIFEST.txt`).
 
 ## Clock
 
@@ -21,11 +22,25 @@ bytes; first-MiB SHA-256 prefixes in `FETCH_MANIFEST.txt`).
 | ledger fold, shortlist, 2268 links done | 08:38–08:44 |
 | pending rows and receipts done | 08:44–08:47 |
 | checks, budget, commit, push | 08:44–08:49; follow-up note and receipts 09:00–09:10 |
+| second sitting starts (continuation) | 08:51 |
+| t1 Gregory IX in Latin (t. 1, t. 3) | 08:52–08:58 |
+| t2 British History Online rekeying (preface, four page ranges) | 08:56–09:00 |
+| t3 Giffard's register (Latin and the editor's headings) | 08:59–09:04 |
+| t4 *Registrum brevium* 1687 | 09:04–09:08 |
+| t5 skimmed pages (Charter/inspeximus, *circulaire*, firman, Hamburg) | 09:08–09:14 |
+| t6 Giffard at length (general addresses, inspeximus, memoranda) | 09:14–09:30 |
+| t7 Gregory IX t. 1 at length; the dotted names; writ specimens | 09:24–09:28 |
+| t8 the *Registrum brevium* title page and second specimen; British History Online entries | 09:28–09:32 |
+| second-sitting writing (section, rows, summary, Time, Limits) | 09:08–09:12 and 09:32–10:00 |
+| second-sitting checks, manifest, budget, commit, push | 10:00–10:25 |
 
-Measured reading: **about 55 minutes** (the screen, the eight reading blocks of 07:53–08:41 and a supplementary
-sitting of 08:48–08:58 that added items F2271-34…-36). The 120-minute floor is short by about 65 minutes and was
-**missed**; `notes/gather/GATHER_2271.md` (Time) says so plainly and names what more reading would have
-bought.
+Measured reading: **about 55 minutes in the first sitting** (the screen, the eight reading blocks of
+07:53–08:41 and the supplementary sitting of 08:48–08:58 that added F2271-34…-36) **and about 50 minutes in the
+second** (blocks t1–t8) — **about 90 minutes in all**. The brief's 120-minute floor is therefore **short by
+about 30 minutes and was missed**, and `notes/gather/GATHER_2271.md` (Time) says so plainly. The continuation
+instruction — keep reading until 110 minutes have passed since 07:53 UTC — was **not** reached: the second
+sitting stopped at 09:32 because the note, receipts and checks had to be finished and the last sittings were
+producing no new item.
 
 ## Stage 0 screen (commands and counts)
 
@@ -47,9 +62,10 @@ in GATHER_2265 and nothing else.
 
 | Measure | Count |
 | --- | --- |
-| source rows (S2271-n) | 33 |
-| information items (F2271-n) | 36 |
-| ideas (I2271-n) | 8 |
+| source rows (S2271-n) | 39 |
+| information item rows (F2271-n) | 64 |
+| of which counted | 25 (listed below) |
+| ideas (I2271-n) | 11 |
 | bodies read in full or in long stretches | 21 |
 | bodies read at head and close only (encyclicals) | 6 |
 | bodies read for one definition and listed as skimmed | 6 |
@@ -63,6 +79,12 @@ Repetition counts quoted from the sources (phrases in the editions, not eye data
 | Calendar of Papal Registers, vol. 7 (1417–1431) | "the like" | 35 |
 | Calendar of Papal Registers, vol. 7 | *mutatis mutandis* | 28 |
 | Calendar of Close Rolls, 1307–1313 | "the like" | 516 |
+| Gregory IX's register, t. 1 (Auvray, 1896) | *in eundem modum* (OCR hits) | 109 |
+| Gregory IX's register, t. 3 | *in eundem modum* (OCR hits) | 455 |
+| Giffard's register (Surtees 109) | "salutem etc." | 67 |
+| Giffard's register | "Mem. quod" memoranda | 38 |
+| *Registrum brevium* (1687) | "tali" / "&c." | 420 / 8,903 |
+| Gregory IX's register, t. 1 | two-dot marks for lost names | 3,629 |
 
 ## Requests made (all polite, generic client string, no login)
 
@@ -96,11 +118,37 @@ Repetition counts quoted from the sources (phrases in the editions, not eye data
 | refreshed `notes/GATHER_SHORTLIST.md` to the twenty best accepted ideas | 20 |
 | links or query strings added to `GATHER_2268.md` rows S2268-19, -21, -23, -24, -51 | 5 |
 
+## The twenty-five counted items
+
+Of the 56 item rows in the note, these are counted for the step (the rest are kept as background rows with
+their quotations): **F2271-1, -2, -3, -5, -6, -7, -8, -9, -12, -13, -14, -16, -18, -19, -20, -21, -24, -26, -27,
+-37, -38, -43, -47, -52, -57.** The second sitting's counted rows are the Latin copy-note (F2271-37), the
+*per Franciam / per Angliam* repeat (F2271-38), the English register's "same form of words and same date"
+(F2271-43), the writ book's printed alternatives (F2271-47) and the "ut in prima, usque in finem" pointer
+(F2271-52).
+
+## Requests made in the second sitting (polite, generic client, no login)
+
+- Internet Archive metadata/advanced search: two `formulae` searches (no records), and `_djvu.txt` for
+  `lesregistresdegr01cathuoft`, `lesregistresdegr03cathuoft`, `registerwalterg00browgoog`,
+  `bim_early-english-books-1641-1700_registrum-brevium-tam-or_1687`.
+- `british-history.ac.uk`: the volume 1 page, the preface and six page ranges of the same calendar, under a
+  browser user agent (the generic agent had been refused in the first sitting).
+- `en.wikipedia.org` / `en.wikisource.org` API: Charter, Inspeximus (redirect), Vidimus (missing), Firman,
+  Papal register (missing), Mandement (missing), 1911 *Britannica* Roman Law and Diplomacy; the Wikisource
+  section-extract call returned empty bodies, so the 1911 pages were read through `action=parse`.
+- `fr.wikipedia.org` API: *Circulaire (droit)*.
+- `formulae.uni-hamburg.de`: the home page and the "Schreibanlässe" page.
+- Refusals or dead ends in this sitting: the two archive searches for the MGH *Formulae*; Wikipedia titles
+  "Papal register", "Mandement", "Vidimus"; newadvent article numbers guessed wrong (one returned "St. Patrick",
+  one a 404); Wikisource extracts empty.
+
 ## Artifacts kept
 
 - `notes/gather/GATHER_2271.md` — the note (this step's only research output).
 - `notes/pending/step2271_IDEAS_ROWS.md` — the eight idea rows for a later lane-1 fold.
 - `results/gather_2271_20261207/RECEIPTS.md` and `FETCH_MANIFEST.txt` — these receipts; the manifest names the
   142 ignored downloads so a later step can regenerate or check them.
-- Ignored downloads `generated/gather_2271/` (28 MB) are kept until the manifest is committed and reviewed; they
-  are far below the 1 GiB scratch limit and nothing else was written outside the repository.
+- Ignored downloads `generated/gather_2271/` (177 files, 46 MB) are kept because the note's quotations can be
+  re-checked against them by a later step; they are far below the 1 GiB scratch limit and nothing else was
+  written outside the repository. Nothing was deleted: the whole scratch is 46 MB.

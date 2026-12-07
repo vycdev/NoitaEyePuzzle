@@ -1,27 +1,30 @@
 <!-- Step 2271 rows, lane 1, 2026-12-07. Reading only: no test, score, fit or measurement was run. -->
 
 **Daily summary, 2026-12-07 (step 2271, lane 1).** I went to the place where one text is actually sent to many
-people — the calendars of the papal registers and the English Close Rolls, the encyclical and the circular
-letter, two fifteenth-century family letter collections, the 1768–1783 American circulars, and printed forms
-with blanks — and asked which parts stay the same and which change. What changes is the address on the outside,
-the greeting at the head, and now and then a short slot inside the body: a name, a place, a sum, a number of
-carts, or the pronoun "your"; the register prints the text once and then says only "The like to the bishop of
-Hereford" or "Concurrent letters as in the preceding, mutatis mutandis". What does not change, even when the
-subject changes completely, is the frame — the issuer's title, the greeting formula ("salutem et apostolicam
-benedictionem"; "Right worshipful husband, I recommend me to you"), the "Jhesu" heading with its year, and the
-blessing with place and date — and that frame is tied to a rank or a relation, never to a message. The one
-letter class with exactly the eyes' shape, a fixed head and no fixed close, is the papal "little bull", which
-begins with the pope's name and greeting and has no rota, no Bene valete and no subscriptions; and the one
-caution the record insists on is that "the same" letter is never quite the same, since a place, a sum, a
-quantity or a grammatical person can change without being reprinted. Nothing readable appeared, nothing was
-decrypted, and no eye file was opened; the next step is to read the note's written-down, unrun tests before any
-of them is tried.
+people — the calendars of the papal registers and the English Close Rolls, then the Latin registers of Gregory
+IX themselves, an English archbishop's register, a 1687 book of writ forms, the encyclical and the circular
+letter, two fifteenth-century family letter collections, and the 1768–1783 American circulars — and asked which
+parts stay the same and which change. What changes is the address, the greeting, and now and then a short slot
+inside the body (a name, a place, a sum, a number of carts, or the word "your"), and the records say so in their
+own words: the Latin note is "in eundem modum scriptum est", which means the writing was done in the same
+manner, not that the words are identical, and a register short of room points back at the shared text ("ut in
+prima, usque in finem") instead of writing it out again. What does not change, even when the subject changes
+completely, is the frame — the issuer's title, the greeting, the "Jhesu" heading with its year, the blessing
+with place and date — and that frame is tied to a rank or a relation, never to a message. The one letter class
+with the eyes' shape, a fixed head and no fixed close, is the papal "little bull", which has no rota, no Bene
+valete and no subscriptions, while a working form keeps its frame word for word and turns every party into a
+single letter. Nothing readable appeared, nothing was decrypted, and no eye file was opened; the next step is to
+read the note's written-down, unrun tests before any of them is tried, and the ledger's shortlist has been
+refreshed with this step's cheap ones.
 
 # Step 2271 — one text, many recipients
 
 Reading only. Full note with links, quotations and read scope: [GATHER_2271](gather/GATHER_2271.md); receipts in
-`results/gather_2271_20261207/`. **33 source rows, 33 information items and 8 unrun ideas** in the note; 9 Tier 1
-rows below. Nothing was run and no eye input was opened, hashed, searched or measured.
+`results/gather_2271_20261207/`. **39 source rows, 64 information item rows (25 counted) and 11 unrun ideas**
+in the note; 12 Tier 1 rows below. The step ran in two sittings on the same day: the first read the calendars,
+the encyclical, the letter collections, the American circulars and the forms; the second read the Latin
+registers of Gregory IX, Archbishop Giffard's register, the 1687 *Registrum brevium* and the inspeximus
+definition. Nothing was run and no eye input was opened, hashed, searched or measured.
 
 The answer in one line: **when one text goes to many recipients the variants sit in the address and the greeting
 (and, where the business is per-recipient, in a short slot inside the body), the body is one text, and the close
@@ -41,6 +44,9 @@ keyed to producer or rank, never a sentence of the message.**
 | T2271-7 | Where do the variants fall in a real letter collection? | **Address (dorse), greeting, and body**: the closing blessing repeats the address formula, and "I recommend me to you" recurs with spelling variation only | 2 collections, about 35 letters, about 34 occurrences |
 | T2271-8 | Do administrative circulars keep one body? | **YES**: Massachusetts 1768 ("your house"), Hillsborough 1768 ("[ ]" and "your province"), Washington 1783 ("SIR,—"), Jay 1779 ("Friends and Fellow-Citizens:") | 4 circulars, 2 *Journals* volumes |
 | T2271-9 | Does a form letter with inserted names keep a fixed part across different content? | **NO**: the insertion is a name and a date (the 1454 indulgence's blank lines 18–21); the fixed text survives only because the content is one text | 2 forms |
+| T2271-10 | Is the Latin phrase *in eundem modum* in the bodies, and what does it assert? | **In the body, 109 and 455 times** in two volumes of Gregory IX's register; it says the *writing was done in the same manner*, not that the words are identical, and the variant *in eundem **fere** modum* ("in almost the same manner") occurs 33 times | 2 volumes, 5 examples |
+| T2271-11 | What does a register do instead of writing the shared text again? | **It points**: "ut in prima, usque in finem" with seven consecutive copy-notes; "etc. ut supra" inside a quoted letter; 38 "Mem. quod … sub dato eodem" memoranda for related acts | 3 devices, 1 seven-copy chain |
+| T2271-12 | How does a working form mark what varies? | **Inside the text**: the 1687 writ book prints "nobis vel mihi", "nostras vel meas", "fecimus vel feci" and "Dat. … tali die & tali anno, &c."; its specimen writes the royal style in full and each party as one letter | 420 *tali*, 8,903 *&c.* |
 
 ## Folded from step 2266 (lane 2) — eighteen accepted rows, none run
 

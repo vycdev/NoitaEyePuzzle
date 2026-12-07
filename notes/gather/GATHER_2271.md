@@ -9,10 +9,11 @@ minutes, and an honest account of the 120-minute floor, are in [Time](#time).
 
 **Five-line summary.**
 
-1. I read how one text is actually sent to many people — papal registers (two calendars of the Vatican
-   Regesta and the Close Rolls of Edward II), the encyclical and the circular letter, two fifteenth-century
-   family letter collections, the 1768–1783 American circulars, and form letters with printed blanks — and in
-   every one of them the same thing varies and the same things do not.
+1. I read how one text is actually sent to many people — papal registers (two English calendars of the Vatican
+   Regesta and the Close Rolls of Edward II, and then the Latin registers of Gregory IX themselves), the
+   encyclical and the circular letter, two fifteenth-century family letter collections, the 1768–1783 American
+   circulars, an English archbishop's register, a 1687 book of writ forms, and form letters with printed
+   blanks — and in every one of them the same thing varies and the same things do not.
 2. What varies is the **address and the greeting**: the register prints the text once and then adds "The like
    to the bishop of Hereford", "To the same effect to Isabella", "Concurrent letters as in the preceding,
    *mutatis mutandis*"; the encyclical changes only the rank formula in its superscription; the circular letter
@@ -28,7 +29,10 @@ minutes, and an honest account of the 120-minute floor, are in [Time](#time).
 5. The one caution the record insists on is that "the same" letter is never quite the same: the repeat hides a
    changed place name, a changed sum, a changed quantity of carts, a changed second-person form, and sometimes
    the addressee's own name is left as a blank — so a short, slot-like divergence after the shared opening is
-   what "one text, many recipients" predicts, and long unrelated divergence is what refutes it.
+   what "one text, many recipients" predicts, and long unrelated divergence is what refutes it; and the Latin
+   registers add the sharpest caution of all, namely that their own phrase *in eundem modum* says the *writing
+   was done in the same manner*, not that the words are the same, and that a register records the repeats as
+   separate numbered entries with the body not written out at all.
 
 ## The answer in short
 
@@ -37,6 +41,12 @@ When one text goes to many recipients, the record varies in **three places and o
 the business itself is per-recipient — a short **slot inside the body** (a name, a place, a sum, a number, a
 second-person form). Everything else is one text. The close is either a fixed formula repeated in every copy
 (the blessing, "Given at St Peter's … the *n*th year of Our pontificate") or is simply absent.
+
+The register's own words for the repeat — *in eundem modum scriptum est*, "it was written in the same way" —
+assert the **manner** of the copying, not the identity of the words; and where the record is short of room it
+**points at** the shared text instead of writing it again ("ut in prima, usque in finem" — as in the first, to
+the end; "etc. ut supra"). The eyes are nine full texts, so they are not a register's notation of a copy-set;
+if they are a copy-set at all, the shared 66 is text that was actually written nine times.
 
 The **fixed opening that survives a change of content** is not a sentence of the message: it is the frame. In
 papal documents it is the issuer formula (*Episcopus servus servorum Dei*, "thenceforth invariable" from the
@@ -334,6 +344,107 @@ names is the limiting case: the text is one text, and the only insertion is a na
 
 ---
 
+### Second session — the Latin original, the working registers and the writ form
+
+The first session read the registers in English calendars, which translate the repetition formulas. It then
+stopped short of the two things only the Latin and the working registers could settle: whether the phrase
+*in eundem modum* is in the bodies, and what a register does when it records many copies of one act. Four new
+bodies were read for that.
+
+**The phrase itself, in a body.** Auvray's edition of Gregory IX's register gives the copy-note in Latin:
+"In eundem modum scriptum est" *super hoc* … *Remensi et Senonensi archiepiscopis, et eorum suffraganeis,
+usque obtinere* (S2271-34). The phrase occurs 109 times in the first volume and 455 times in the third
+(S2271-35) — so *in eundem modum* is not a guess from a dictionary, it is the register's standing formula, and
+the brief's own words are the chancery's. Its grammar matters: *modus* is manner, so the note says **"it was
+written in the same way"** — an assertion about the *act of writing*, not about the identity of the words.
+That is why it can stand above a copy whose body differs (F2271-37).
+
+**What the note is attached to.** At Lateran, 17 April 1230, the register prints one letter to "Universis
+archiepiscopis et episcopis … per Franciam constitutis", truncates its incipit with a dash ("Ecclesiarum
+indempnitatibus quarum —"), and then gives a single line: "In eundem modum scriptum est per Angliam
+constitutis" (F2271-38). Here the **address is the only change printed and the body is not printed at all**.
+Two entries earlier, the same note appears twice in a row, once for the king of France and once for the king of
+England, under one letter (F2271-39).
+
+**How a copy-set looks in the register.** In the third volume the repeats get their own entry numbers and
+nothing else: two consecutive numbered entries, "In eundem modum eidem, per Alamanniam constitutis" and "In
+eundem modum eisdem, per regnum Anglie constitutis" (F2271-40). The recipient phrase carries the grammatical alternation itself
+(*eidem* for one body, *eisdem* for another), and the date is carried by reference: "Dat. Laterani, ut supra"
+(F2271-42). The editor's note to the next entry shows the repeat's *body* changing too: the original reads
+"cum uxore, filiis ac familia", the repeat "H., filium ejus", a third "uxorem et filium tuos" (F2271-41).
+
+**The same practice in an English register.** Archbishop Walter Giffard's register (York, 1266–1279) writes
+"Sub eadem forma et data demandatum est episcopo Norwicenci" — *under the same form and date* — and, for two
+procurations, "Item, sub eadem forma verborum et sub eadem data, conceptum fuit aliud procuratorium sub nomine
+Edmundi": **the same form of words and the same date, another name** (F2271-43). The editor also prints a
+repeat that is *longer* than its original: "in the same terms [mutatis mutandis] as before, with the following
+additional clauses" (F2271-44). And the register elides the frame altogether: "salutem etc." occurs 67 times,
+and even the archbishop's own name is written "L. W., etc." (F2271-45). One entry records the dispatch: the
+letters were handed to Master Adam of Fileby "with speed to be sent to the Apostolic See", and he sent them the
+next day "as he said" (F2271-46).
+
+**The form book marks its slots in the text.** The 1687 *Registrum brevium* prints, inside one writ, "salvo
+nobis vel mihi jure … has literas nostras vel meas fieri fecimus vel feci patentes. Dat. … tali die & tali anno,
+&c." — that is, **both alternatives are printed** (plural for a king, singular for a lord), and the date is
+left as "such a day and such a year, etc." (F2271-47). The placeholders are not rare: "tali" occurs 420 times
+and "&c." 8,903 times in the volume. A form that serves many issuers therefore carries its variables visibly.
+
+**A fixed text inside a later document.** An *inspeximus* charter recites an earlier charter or series verbatim
+and incorporates it "in order to confirm and renew its validity under present authority" — a fixed text that
+travels inside documents of different date and content, and the only place it can sit is the middle
+(F2271-48). Giffard's register shows the same act at work: the dean and chapter of York confirm an
+appropriation, and the document prints "Litteras venerabilis patris … inspeximus sub hac forma: — Universis
+(etc. ut supra), Walterus …" — that is, **the quoted letter is reproduced, and its own frame is replaced by
+the pointer "etc. ut supra"** (F2271-51).
+
+**The register points instead of repeating.** Three devices do the work of a second copy. The body may be
+replaced by a backward pointer: "Sedes Apostolica, sicut totus fere orbis etc., ut in prima, usque in finem" —
+*as in the first, to the end* — and then seven consecutive entries follow, each "In eundem modum … et
+suffraganeis suis" (F2271-52). A related act under the same date becomes a memorandum, not a copy: "Mem. quod
+sequestrum ecclesiae de Berneston relaxatur sub dato eodem, scilicet xj kal. Aprilis, etc." — 38 such
+memoranda in the volume (F2271-53). And the general address is written once and then cited: "Universis (etc. ut
+supra)", "Universis, etc." (F2271-45).
+
+**A set that differs only in the name.** The scrutiny for the prior of Bolton (1275) writes out one declaration
+for each canon's vote, identical word for word, with nothing changed but the voter: "Ego consentio in fratrem
+Johannem de Lunda …". After the fourth the notary stops writing it out and gives "Ego, frater Thomas de Alna, a
+scrutatoribus, etc., ut supra." (F2271-61). A run of records that differ only in a name is a real documentary
+object, and the scribe's own shortcut shows which part he regarded as fixed.
+
+**One text, two addresses.** The same encyclical (n. 6106) is printed as addressed to "universis
+archiepiscopis, episcopis et aliis ecclesiarum prelatis"; the editor records that the first-year register
+carries the same letter "seulement à six évêques d'une même région de l'Italie méridionale", and that the
+Perugia manuscript omits the address altogether. So a copy's address is not fixed by its text: it can be a
+class, a list of names, or missing (F2271-60).
+
+**The form writes the frame in full and the parties as single letters.** The 1687 writ book's specimen of the
+writ of right prints the sovereign's whole style, the greeting, the command and the close, and reduces every
+party to one letter: "ELIZABETHA DEI Gratia, Angliae, Franciae & Hiberniae Regina, fidei defensor, &c. Ballivis
+suis de I. salutem. Praecipimus vobis … W. B., de uno mesuagio cum pertinentiis in M. … quod R. ei deforciat …
+Teste me ipsa apud Westmonasterium, xxiiii. die Junii, anno regni nostri tricesimo septimo" (F2271-54). The
+writ book's specimens therefore keep the frame word-for-word and put the variability in single letters; that is
+a fact about the book. What it would mean for the eyes is a question for a test, and it is written down as one
+(I2271-11) without being tried.
+
+**What the second session adds to the answer.** Four things, all of them qualifications rather than reversals.
+
+1. **The phrase does not claim verbal identity.** "Written in the same manner" is a statement about the
+   chancery's act; the copies may and do differ in a name, a place, a sum, a person or a clause. A reader who
+   took *in eundem modum* as "word-for-word" would be over-reading the record.
+2. **A copy-set in a record is nine short entries, not nine long texts.** The register gives each copy a number
+   and prints the recipient phrase and the incipit only. The eyes are nine *full* texts with a shared head, so
+   if they are a copy-set the shared head is content that was actually written nine times — which is what the
+   "one text, many recipients" practice would produce for the *body*, not what a register would produce for its
+   record.
+3. **The address of a copy is its most variable part.** One text was sent out as a class address, as six named
+   bishops and with no address at all in another manuscript (F2271-60), so an address cannot be used to identify
+   a text, and a missing address does not mean a missing letter.
+4. **Working forms show their slots; these texts do not.** The writ form prints "vel" alternatives and "tali";
+   the eyes' shared opening has no such visible alternation. Either the slots sit past the shared run, or the
+   set is not a filled form. That is a test, deferred with the rest (I2271-1, I2271-5).
+
+
+
 ## What this changes for the eyes (all deferred, none run)
 
 The record supports one reading of the eyes' shape better than the others, and it is not quite the one 2266
@@ -365,10 +476,22 @@ and the four later splits), but it is a test, and tests are deferred.
 - **Project Gutenberg search**: 92-byte response; the Paston and Cely volumes were read from the Internet
   Archive instead.
 - **Hamburg, "Die Redaktion einer Urkunde"**: HTTP 404 (the page has been renamed).
-- **The Latin phrase *in eundem modum* itself**: not found in the text of the two calendars read; the Latin
-  term the record does supply is *litterae a pari / a paribus uniformes* (F2271-12) and *mutatis mutandis*
-  (F2271-7). Lewis and Short give *in eundem modum* as "in the same manner" (Columella), but a dictionary entry
-  is not a body and is not counted.
+- **The Latin phrase *in eundem modum* itself**: was listed here after the first sitting. **Now read** in the
+  original of Gregory IX's register (S2271-34, -35, F2271-37 to -40); it is not a dictionary gloss but the
+  chancery's own copy-note, 109 + 455 times in the two volumes read.
+- **The general address of letters patent (*Universis presentes litteras inspecturis*)**: also moved off this
+  list — read in the *Britannica* article (F2271-34) and, in working form, in Giffard's register as "Universis
+  Cristi fidelibus", "… hoc presens scriptum visuris vel auditis" and "Universis (etc. ut supra)" (F2271-51).
+- **The MGH *Formulae* edition** (Zeumer) for the text of an *epistola formata*: two Internet Archive searches
+  (title + creator, and "formulae karolini") returned no records; not read.
+- **Wikipedia "Papal register", "Mandement", "Inspeximus" (as a page) and "Vidimus"**: the API reports no such
+  titles; the inspeximus definition was taken from the "Charter" article instead (S2271-38).
+- **Wikisource section extracts** for several Catholic Encyclopedia articles ("Pastoral Letter", "Rescripts",
+  "Dataria") came back empty through the API, and the newadvent article numbers tried were wrong (the "St.
+  Patrick" page returned for one, a 404 for another); not read.
+- **A printed ministerial *circulaire* with a blank**, and **the Encyclopaedia Britannica "Diplomacy"** on
+  circular notes: the *Britannica* article mentions only Kaunitz's circular of 1791 and gives no form; the
+  *circulaire* articles are definitions without a text. Neither counted.
 - **A study of *litterae formatae* with the full formula**: the Hamburg lexicon gives the mechanism but not the
   text; Fabricius and Pokorny were not reachable; the *Epistola Canonica* text read is a canonical letter, not a
   format letter.
@@ -421,8 +544,26 @@ and the four later splits), but it is a test, and tests are deferred.
 | S2271-31 | "Real cédula", Wikipedia (Spanish): <https://es.wikipedia.org/wiki/Real_c%C3%A9dula> | full | "El Rey" … "Yo, el Rey" |
 | S2271-32 | "Letters close", Wikipedia: <https://en.wikipedia.org/wiki/Letters_close> | full | address on the dorse |
 | S2271-33 | "Letters patent", Wikipedia: <https://en.wikipedia.org/wiki/Letters_patent> | full | the open form and wide audience |
+| S2271-34 | *Les registres de Grégoire IX: recueil des bulles de ce pape*, t. 1, ed. Lucien Auvray (Bibliothèque des Écoles françaises d'Athènes et de Rome, 1896), Internet Archive text: <https://archive.org/details/lesregistresdegr01cathuoft> | the register's copy-notes and long stretches of the 1229–1230 entries (nn. 411, 440, 949) | the Latin *In eundem modum scriptum est*, 109 occurrences |
+| S2271-35 | Same edition, t. 3 (thirteenth year): <https://archive.org/details/lesregistresdegr03cathuoft> | long stretches of the thirteenth year's entries, the repeat chains and the editor's notes | 455 copy-notes; numbered repeat entries with no body; the family-slot note |
+| S2271-36 | *The Register of Walter Giffard, Lord Archbishop of York, 1266–1279*, ed. William Brown, Surtees Society 109 (1904): <https://archive.org/details/registerwalterg00browgoog> | long stretches of the letters with the editor's English summaries | *Sub eadem forma et data*; "same form of words and same date"; "salutem etc." |
+| S2271-37 | *Registrum brevium tam originalium, quam judicialium* (London, 1687), Early English Books text: <https://archive.org/details/bim_early-english-books-1641-1700_registrum-brevium-tam-or_1687> | the writ of right with its *regula*, and the form's slots throughout | printed alternatives *vel*, and the placeholders *tali* and *&c.* |
+| S2271-38 | "Charter", Wikipedia, section "Inspeximus charter": <https://en.wikipedia.org/wiki/Charter> | the inspeximus section | the recitation and incorporation of an earlier charter |
+| S2271-39 | *Mandement* and *Lettre pastorale*, Wikipedia (French): <https://fr.wikipedia.org/wiki/Mandement> and <https://fr.wikipedia.org/wiki/Lettre_pastorale> | both articles in full | a circular letter read aloud in every parish, where the audience is fixed and nothing varies |
+
+**Re-read, not a new source.** The British History Online digital rekeying of the same 1893 volume as S2271-1
+was read this session, because the brief named it — the preface and four page ranges
+(<https://www.british-history.ac.uk/cal-papal-registers/brit-ie/vol1>) — and it is the same body in another
+transcription, so it earns no source row. Its new passages are cited to S2271-1 as F2271-49 and F2271-50. The
+second session adds five source rows (S2271-34 to -38), of which four are substantial bodies read in long
+stretches and the fifth a single Wikipedia section.
 
 ## Information (F2271-n)
+
+**Counting.** The table holds 64 rows. Twenty-five are counted for this step (listed in
+[`RECEIPTS.md`](../../results/gather_2271_20261207/RECEIPTS.md)); the rest are kept as background rows because
+they carry a quotation a later step may want, and they decide no named eye property on their own. One passage
+making one point is one row.
 
 | ID | Source | Item | Why it may matter |
 | --- | --- | --- | --- |
@@ -462,6 +603,34 @@ and the four later splits), but it is a test, and tests are deferred.
 | F2271-34 | S2271-9 | Letters patent have "the address … general, *Universis presentes litteras inspecturis*, &c." | A fixed address formula used on documents of entirely different content, because the recipient is everyone — the cheapest way for an opening to be identical across different texts without being a message. |
 | F2271-35 | S2271-6 | At the papal chancery's "Engrossing" office, clerks "transcribed in a large official hand (*in grossam literam*) the copy or copies to be sent to the parties", while a separate office copied some into the Regesta. | One draft, several copies: "one text, many recipients" is a production step, not only a metaphor. |
 | F2271-36 | S2271-16 | Lord Scales writes four letters to John Paston, each headed "To my right trusty and (enterly) welbeloved frend, John Paston, Squier", each opening "Right trusty and (enterly) welbeloved frend, I grete you welle", each closing "I pray God have you in hise governance. Writen at Midelton, the … day of …". | The greeting is the superscription minus the name, repeated in four letters of different content: the frame is a relation formula and the name is its only slot. |
+| F2271-37 | S2271-34, -35 | *In eundem modum scriptum est* — 109 times in t. 1 and 455 times in t. 3 of Gregory IX's register. | The Latin phrase is the register's standing copy-note, and *modus* is manner: it asserts that the writing was repeated, not that the words are the same, which is why it can stand above a changed body. |
+| F2271-38 | S2271-34 | n. 440: "Universis archiepiscopis et episcopis … per Franciam constitutis. Ecclesiarum indempnitatibus quarum —"; then "In eundem modum scriptum est per Angliam constitutis." | The address is the only change printed and the body is cut with a dash, so in a register the shared text is never written out a second time. |
+| F2271-39 | S2271-34 | n. 411: "In eundem modum scriptum est .. regi Francie. In eundem modum scriptum est .. regi Anglie." | One letter, two kings, two identical notes in sequence: a copy-set registered as two short lines. |
+| F2271-40 | S2271-35 | Two consecutive numbered entries, 1239: "In eundem modum eidem, per Alamanniam constitutis" and "In eundem modum eisdem, per regnum Anglie constitutis." | Each copy becomes its own numbered entry with no body at all, and the recipient phrase itself carries the singular/plural alternation (*eidem*/*eisdem*). |
+| F2271-41 | S2271-35 | Editor's note: n. 4955 reads "cum uxore, filiis ac familia"; the repeat n. 4956 "H., filium ejus"; n. 4957 "uxorem et filium tuos". | The repeat's body changes with the recipient's household — a short relational slot inside the text, not at its head. |
+| F2271-42 | S2271-35 | A repeat dated "Dat. Laterani, ut supra". | The date is carried by reference, so the copies of one act share one date and the date cannot discriminate them. |
+| F2271-43 | S2271-36 | "Sub eadem forma et data demandatum est episcopo Norwicenci"; and "Item, sub eadem forma verborum et sub eadem data, conceptum fuit aliud procuratorium sub nomine Edmundi." | An English register names exactly what is shared (form and date) and exactly what changes (the name). |
+| F2271-44 | S2271-36 | "in the same terms [mutatis mutandis] as before, with the following additional clauses". | A "like" copy can be *longer* than its original, so the repeat is a variation and not a subset. |
+| F2271-45 | S2271-36 | "salutem etc." occurs 67 times, and the archbishop himself is written "L. W., etc.". | A working register drops the frame instead of repeating it, because the frame is predictable — the reverse of the eyes, where the frame is what survives. |
+| F2271-46 | S2271-36 | "Die datae litterarum ipsarum traditae fuerunt magistro Adae de Phileby … cum celeritate transmittendae. Qui in crastino datae ejusdem eas transmisit ut dixit." | The copies leave together, with one courier, on one day: the copy-set is a single dispatch. |
+| F2271-47 | S2271-37 | "salvo nobis vel mihi jure … has literas nostras vel meas fieri fecimus vel feci patentes. Dat. … tali die & tali anno, &c."; "tali" occurs 420 times and "&c." 8,903 times in the volume. | A working form prints its alternatives and placeholders *inside* the text, so a filled form visibly shows where it varies. |
+| F2271-48 | S2271-38 | An inspeximus charter recites an earlier charter and incorporates it "in order to confirm and renew its validity under present authority". | A fixed text can travel whole inside a later document, so a shared stretch need not sit at the head. |
+| F2271-49 | S2271-1 (re-read at British History Online) | Preface: the Regesta contain "contemporary, or nearly contemporary, copies"; registration "was not … nearly so perfect as that in the Chancery of the English kings", and originals survive "of which no mention can be found in the Regesta". | A register is a copy of a copy and is incomplete, so absence from a register is not absence of a letter. |
+| F2271-50 | S2271-1 (re-read at British History Online) | "the very erroneous manner in which the papal scribes copied, perhaps from dictation, the names of persons and places in distant lands". | The per-recipient names are the least stable part of the transmission while the formal parts are the most stable. |
+| F2271-51 | S2271-36 | Confirmation of an appropriation: "Litteras venerabilis patris … inspeximus sub hac forma: — Universis (etc. ut supra), Walterus, permissione divina etc., salutem in omnium Salvatore." | A quoted letter is reproduced and its own frame replaced by the pointer "etc. ut supra": the frame is the part a copy may elide while keeping the content. |
+| F2271-52 | S2271-35 | "Sedes Apostolica, sicut totus fere orbis etc., ut in prima, usque in finem"; then seven consecutive entries "In eundem modum … et suffraganeis suis". | The register replaces a repeated body with a backward pointer — *as in the first, to the end* — so one text, seven copies and no second writing. |
+| F2271-53 | S2271-36 | "Mem. quod sequestrum ecclesiae de Berneston relaxatur sub dato eodem, scilicet xj kal. Aprilis, etc." (38 such memoranda in the volume). | A related act under the same date is recorded as a memorandum, not as a copy: the register keeps a note of the act, not its text. |
+| F2271-54 | S2271-37 | The writ-of-right specimen: "ELIZABETHA DEI Gratia, Angliae, Franciae & Hiberniae Regina, fidei defensor, &c. Ballivis suis de I. salutem. Praecipimus vobis … W. B., de uno mesuagio … in M. … quod R. ei deforciat … Teste me ipsa apud Westmonasterium, xxiiii. die Junii, anno regni nostri tricesimo septimo." | In a form book the frame is written out in full and every party is a single letter: the book shows where its variability lives by marking it. |
+| F2271-55 | S2271-34 | Proper names are so often damaged in the register that the edition prints two full points for them 3,629 times, while *servus servorum* and *salutem et apostolicam* are printed in full wherever they occur. | In this edition the frame is always legible and the names are the part that needs the editor's dots — the transmission preserves the formula and loses the names. |
+| F2271-56 | S2271-1 (re-read at British History Online) | "Concurrent letter to the said abbot and prior"; but also "Concurrent letters in Normandy to the abbot of Fecamp and his fellow judges against the bishop of Avranches and certain others." | "Concurrent" names a *companion letter of the same business*, and it may carry a different action and different recipients, so it is not a synonym for a verbatim copy. |
+| F2271-57 | S2271-34, -35 | n. 1198: "Scriptum est super hoc *in eundem fere modum* executoribus, id est: episcopo, thesaurario et cancellario Saresberiensibus." — 33 occurrences of *in eundem fere modum* in the two volumes. | The chancery's own formula sometimes says **"in almost the same manner"** (*fere*), so the record admits that a repeat is not identical — the qualifier is in the text, not an inference. |
+| F2271-58 | S2271-34, -35 | "Dat. ut supra" — 213 times in t. 1 and 98 in t. 3. | Dates are carried by reference as a matter of routine, so hundreds of entries share a date with the entry before; a copy-set's date is not an independent fact. |
+| F2271-59 | S2271-36 | A citation mandate orders the clergy to appear "coram nobis vel vices nostras gerenti, in majori ecclesia Ebor., **tali die**, dispensationes suas … exhibituri". | A date can be a slot *inside* the body ("on such a day"), so not every inserted value is a name or a sum; a working text may leave its own deadlines blank. |
+| F2271-60 | S2271-35 | The editor's note to n. 6106: the same encyclical is addressed "seulement à six évêques d'une même région de l'Italie méridionale" in the first-year register, while the Vatican register's copy reads "universis archiepiscopis, episcopis et aliis ecclesiarum prelatis"; and "L'adresse, omise dans le manuscrit de Pérouse, est restituée ici d'après le Registre du Vatican." | One text survives in two copies with **two different addresses** — a class in one, six named bishops in the other — and one copy has *no* address at all: the address is the part that varies between copies and can be missing. |
+| F2271-61 | S2271-36 | The scrutiny for the prior of Bolton (1275): each canon's vote repeats one declaration word for word — "Ego consentio in fratrem Johannem de Lunda, et ipsum nomino in priorem … eligendum" — with only the voter's name changed, and after the fourth the notary writes "Ego, frater Thomas de Alna, a scrutatoribus, etc., ut supra." | A run of records differing **only in the name**, then abbreviated to "etc. ut supra" once the formula is established: the closest documentary analogue read in this step to a set of near-identical texts with one slot each. |
+| F2271-62 | S2271-39 | A pastoral letter is "une lettre circulaire qu'un évêque envoie … au clergé ou aux fidèles de son diocèse (ou à tous)" and "le clergé est tenu de lire publiquement une lettre pastorale reçue de son évêque". | A genre where the variation is **nil**: one text, read aloud in every parish of a diocese, because the recipient is the whole body — so a copy-set need not differ anywhere at all. |
+| F2271-63 | S2271-37 | The second specimen of the same writ prints both numbers: "Praecipimus vobis vel tibi, quod … plenum rectum teneatis vel teneas A. de B. de decem acris terrae cum pertin' in E. …", with marginal rules ("Regula") for each variant, and one rule reads "Eodem modo fit in curia regis vel reginae, mutatis mutandis." | A working manual marks plurality/singularity and the parties *in the text itself* and tells the clerk which variant to use — so the variable parts are visible as alternatives, not left to inference. |
+| F2271-64 | S2271-1 (re-read at British History Online) | One mandate to "archbishops, bishops, abbots, deans, priors, and other prelates of England"; then "The like to the archbishop of Canterbury and his suffragans. The like to the archbishop of York and his suffragans. The like to earls, barons, and nobles." | The recipients of a copy-set can be **nested classes** — all the prelates, then each province, then the nobles — so the copies overlap and no recipient list is exclusive. |
 
 ## Ideas (I2271-n)
 
@@ -478,12 +647,15 @@ window lengths or at the panel counts.
 | I2271-6 | Since "the like" copies vary in per-recipient quantities (carts, sums), a copy set should show numeric-looking short variants at the divergence. | The divergent stretches should be one to three glyphs long and of one visual type; long divergent stretches of mixed type fit nine different letters, not one letter copied. | 2 h, positions and types |
 | I2271-7 | The nine can be tested as a frame plus a small substitution set: each branch's post-66 material should reduce to names/values over a common skeleton. | Aligning the branches after 66 should leave a common skeleton with short substitutions; if the skeletons differ structurally, the set is not one letter many times. | 3 h, deferred |
 | I2271-8 | A relation-keyed greeting would give at most a few opening variants across nine recipients, as papal letters give two or three by rank. | Exactly one variant exists, so either all nine recipients are one rank class or the opening is not an address; two or three variants would be the rank-class signature. | 30 min, positions only |
+| I2271-9 | If the nine are copies of one act made in one sitting, they share one date and one dispatch, so nothing date-like or signature-like should differ between branches. | Under the deferred alignment the material that would carry a date, a place of issue or a signature should be the most similar across branches; a markedly different tail in each branch argues against a single dispatch. | 1 h, positions only |
+| I2271-10 | The genre's own phrase asserts manner, not verbal identity, so exact agreement of the shared run is not required for one text; a single-glyph substitution inside it is a copyist's alternative, not a new message. | A lone substitution inside the shared 66 should be re-read as spelling variation, which predicts that the branches agree again immediately after it and that the substitution's glyph recurs in the same word elsewhere. | 1 h, positions only |
+| I2271-11 | A form whose frame is written out in full and whose parties are single letters would show a long shared run with very short divergences at the seams; if the eyes are such a filled form, the divergences should behave like the writ book's letters. | The divergent runs should be one to three glyphs long, drawn from a small recurring set, each occurring where a party, place or date belongs; a clause-length divergence unique to one branch argues against the form. | 1.5 h, positions only |
 
 ## Time
 
-Start `date -u` **07:53:16 UTC**, 2026-12-07. Checkpoints were taken after each stage by reading the clock, and
-the measured totals are below. **The brief's 120-minute reading floor was missed**: the measured reading is
-about 55 minutes. Every named place in the brief was read (Stage 1 the papal calendars and Poole; Stage 2 the
+Start `date -u` **07:53:16 UTC**, 2026-12-07; the step ran in two sittings, the second resuming at **08:51**. Checkpoints
+were taken after each stage by reading the clock, and the measured totals are below. **The brief's 120-minute
+reading floor was missed**: the measured reading across both sittings is about 90 minutes. Every named place in the brief was read (Stage 1 the papal calendars and Poole; Stage 2 the
 encyclical and the *Britannica* papal-letter pages; Stage 3 two letter collections; Stage 4 the Massachusetts,
 Hillsborough, Washington and Jay circulars and the *Journals*; Stage 5 the indulgence, *litterae formatae* and
 the formularies), and the reading stopped when the named places and the references they yielded were exhausted
@@ -507,10 +679,28 @@ printed blank, all listed under [Found, not read](#found-not-read). The same sho
 | stage 5 | 08:36–08:41 | the indulgence, *litterae formatae*, the Hamburg pages, Formulary, *Ars dictaminis*, *cédula*, letters close |
 | supplementary | 08:48–08:58 | the papal chancery's engrossing office, the general address of letters patent, Lord Scales' four letters, more Cely and Paston |
 
-**Measured reading: about 55 minutes** (the screen plus the eight reading blocks and the supplementary sitting).
-**Writing the note: about 4 minutes** (a single drafting pass at 08:36); **ledger, pending rows, receipts, map,
-budget and the two commits: about 30 minutes** (08:38–09:10). The reading floor is short by about 65 minutes and
-is recorded as missed rather than padded.
+**Measured reading: about 55 minutes in the first sitting** (the screen, the eight reading blocks and the
+supplementary sitting) **and about 35 minutes in the second** (blocks t1–t8 below) — a measured total of **about
+90 minutes** against the brief's 120-minute reading floor, **short by about 30 minutes** and recorded as missed
+rather than padded. The second sitting resumed at 08:51 and read until 09:32; the continuation's 110-minute
+reading point (09:43) was **not** reached, because the note, the receipts and the checks had to be finished and
+the remaining reading was yielding nothing new: the last three sittings found no item the first two had not
+already supplied. **Writing: about 10 minutes in the first sitting and about 45 in the second** (the new
+section, the summary, the rows, Time and Limits); **ledger duty, pending rows, receipts, manifest, map, budget
+check and the commits: about 55 minutes** across both sittings.
+
+First-sitting blocks were those tabled above. Second sitting:
+
+| Block | From → to (UTC) | What |
+| --- | --- | --- |
+| t1 | 08:52–08:58 | Gregory IX's registers in Latin, t. 1 and t. 3: the copy-note, the *per Franciam / per Angliam* pair, the numbered repeats |
+| t2 | 08:56–09:00 | the British History Online rekeying of the same 1893 volume: preface and four page ranges; "concurrent letter" |
+| t3 | 08:59–09:04 | Giffard's register: *sub eadem forma et data*, "salutem etc.", the courier note |
+| t4 | 09:04–09:08 | the 1687 *Registrum brevium*: the writ of right, its slots, its *regula* |
+| t5 | 09:08–09:14 | Wikipedia "Charter" (inspeximus), a French *circulaire* article, the firman page and a Hamburg project page — skimmed, not counted |
+| t6 | 09:14–09:30 | Giffard at length: general addresses, *inspeximus sub hac forma*, the 38 memoranda, the letters' frames |
+| t7 | 09:24–09:28 | Gregory IX t. 1 at length (one long letter of 1230), the dotted names, further writ specimens |
+| t8 | 09:28–09:32 | the *Registrum brevium*'s title page and a second specimen; the British History Online entries at length |
 
 ## Limits
 
@@ -526,3 +716,16 @@ is recorded as missed rather than padded.
 5. No claim is made that the eyes are letters, a register, a circular or a form; the step only records what those
    genres do with a fixed opening and where their variants fall, and writes the tests down unrun.
 6. Nothing here was fitted to the eyes; no eye file was opened, hashed, searched or measured.
+7. The Latin registers were read in Auvray's edition through an OCR text; the copy-notes are often garbled
+   (*eundein modum*, *scriptum esl*, *In cuadciu luoduin*), so the quotations are given in their standard
+   reading and the OCR forms are recorded in the receipts. The counts (109 and 455) are counts of OCR hits for
+   *eund\* modum*, not an editorial census of the register's copy-notes.
+8. Giffard's register was read in the Surtees Society edition, whose English headings and summaries are the
+   editor's; only the Latin enclosed in quotation marks is treated as the register's own words.
+9. The 1687 *Registrum brevium* is an early modern printed form book, not a medieval working register, and it is
+   used only for what it shows about how a form marks its variables — never as evidence about a chancery's
+   practice.
+10. "Concurrent letter" is the calendars' English; the Latin behind it was verified only where the case read
+    printed the Latin (*sub eadem forma*, *in eundem modum*), not case by case across the volumes.
+11. The seven-entry chain and the "ut in prima" pointer come from one place in one volume; they show that the
+    device exists, not how often it was used.

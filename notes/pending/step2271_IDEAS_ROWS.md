@@ -12,7 +12,9 @@ per-recipient, a short slot inside the body holding a name, a place, a sum, a nu
 while the body stays one text and the close is either a fixed formula or absent. The one part that stays
 identical across texts of *different* content is the frame (the issuer's title, the greeting, a devotional
 heading, the blessing and date), and the papal "little bull" shows that a letter class can have a fixed opening
-and no fixed closing at all, which is the eyes' shape.
+and no fixed closing at all, which is the eyes' shape. The Latin registers add that the chancery's own phrase
+for a repeat says the *writing was done in the same manner* rather than that the words are identical, and that a
+register short of room points at the shared text ("ut in prima, usque in finem") instead of writing it twice.
 
 | ID | Hypothesis | Prediction about the published glyphs | Rough cost | Status |
 | --- | --- | --- | --- | --- |
@@ -24,5 +26,12 @@ and no fixed closing at all, which is the eyes' shape.
 | I2271-6 | Since "the like" copies vary in per-recipient quantities (carts, sums), a copy set should show numeric-looking short variants at the divergence. | The divergent stretches should be one to three glyphs long and of one visual type; long divergent stretches of mixed type fit nine different letters, not one letter copied. | 2 h, positions and types | unrun |
 | I2271-7 | The nine can be tested as a frame plus a small substitution set: each branch's post-66 material should reduce to names or values over a common skeleton. | Aligning the branches after 66 should leave a common skeleton with short substitutions; if the skeletons differ structurally, the set is not one letter many times. | 3 h, deferred | unrun |
 | I2271-8 | A relation-keyed greeting would give at most a few opening variants across nine recipients, as papal letters give two or three by rank. | Exactly one variant exists, so either all nine recipients are one rank class or the opening is not an address; two or three variants would be the rank-class signature. | 30 min, positions only | unrun |
+| I2271-9 | If the nine are copies of one act made in one sitting, they share one date and one dispatch, so nothing date-like or signature-like should differ between branches. | Under the deferred alignment, the material that would carry a date, a place of issue or a signature should be the most similar across branches; a markedly different tail in each branch argues against a single dispatch. | 1 h, positions only | unrun |
+| I2271-10 | The genre's own phrase asserts manner, not verbal identity, so exact agreement of the shared run is not required for one text; a lone substitution inside it is a copyist's alternative, not a new message. | A lone substitution inside the shared 66 should be re-read as spelling variation, which predicts that the branches agree again immediately after it and that its glyph recurs in the same word elsewhere. | 1 h, positions only | unrun |
+| I2271-11 | A form whose frame is written out in full and whose parties are single letters would show a long shared run with very short divergences at the seams; if the eyes are such a filled form, the divergences should behave like a writ book's letters. | The divergent runs should be one to three glyphs long, drawn from a small recurring set, each occurring where a party, place or date belongs; a clause-length divergence unique to one branch argues against the form. | 1.5 h, positions only | unrun |
 
-Sources for these rows: `notes/gather/GATHER_2271.md` rows S2271-1…-33, F2271-1…-33, I2271-1…-8.
+Sources for these rows: `notes/gather/GATHER_2271.md` rows S2271-1…-38, F2271-1…-56, I2271-1…-11. The second
+sitting (07:53 + continued, 2026-12-07) added S2271-34…-38 and F2271-37…-56: the Latin copy-note *in eundem
+modum scriptum est* in Gregory IX's registers, the register's pointers ("ut in prima, usque in finem", "etc. ut
+supra"), Giffard's English register (*sub eadem forma et data*; "salutem etc."), the 1687 *Registrum brevium*
+with its printed alternatives and letter-slots, and the inspeximus definition.
