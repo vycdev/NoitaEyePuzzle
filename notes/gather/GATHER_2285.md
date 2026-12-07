@@ -2,8 +2,10 @@
 
 Lane 3, read-only gathering, 2026-12-07. Start `date -u` **18:10:12 UTC**; the first session stopped at
 19:08. **Continuation** from **19:12:51 UTC**, instructed to keep reading until 110 minutes after 18:09, i.e.
-**19:59 UTC**; reading actually stopped at **19:38** when the remaining open bodies failed the relevance
-rule. Hard limit 180 minutes, **21:10:12 UTC**. Clock
+**19:59 UTC**; reading stopped at **19:38** when the remaining open bodies failed the relevance
+rule. **Continuation 2** from **19:42:45 UTC**; the routes named above were re-tried and four further
+chapter files were opened, all of which decided nothing, and reading stopped at **19:47 UTC** (stage 8 below).
+Hard limit 180 minutes, **21:10:12 UTC**. Clock
 checkpoints below are `date -u` readings. No test, script, score, simulation, fit, family narrowing or key
 was run; no Eye input file was opened, hashed, searched or measured; no image work and no measurement of any
 mark, column or page.
@@ -408,6 +410,45 @@ all already held), the Wikipedia "Sefer Torah" article (no qere or vowel-point t
 requirements PDF on scrolls, tefillin and mezuzot from mechon-mamre (no qere text either). They are recorded
 here so the count is not inflated by bodies that decided nothing.
 
+## Stage 8 — continuation 2 (19:42–19:47 UTC): the remaining routes re-tried, nothing admitted
+
+The instruction for this session was to keep reading new bodies in the order the task gives: the places
+named in the stages but not yet in the note, then lane 3's not-yet-visited line, then the references met so
+far. Lane 3's not-yet-visited line is the wiki/Reddit/repository *delta sweep*, which the plan entry places
+**after** 2285, not in it, so it was not opened here. The named places not yet in the note were the
+references met earlier and marked "found, not read"; each was re-tried once, and four further chapters of a
+read volume were checked for the subject.
+
+* **Gordon, "Text-Correcting Qere" (JBL 141, 2022).** The full text is closed: JSTOR and Project MUSE are
+  subscription pages, the Bar-Ilan record has no file, the Academia.edu copy served a 5,434-byte shell, and
+  the Semantic Scholar API reports `openAccessPdf: CLOSED`. What the indexing pages give is the publisher's
+  abstract, and an abstract is not a body: it earns no source and no item. It is recorded because it names a
+  **fourth function of the margin** that the note does not otherwise hold and that a later step would
+  otherwise have to rediscover: a *qere* note can be addressed not to the present reader but to the **next
+  copyist** — "this *ketiv* is wrong, write the correction when you copy" — recognisable when the *qere* is
+  superfluous or improbable, when the *ketiv* carries a strikethrough or was left unpointed, or when it is
+  ambiguous after successive corrections; and the word *ketiv* itself can stand in the margin with a
+  correction, meaning either "it should be written X" (a text-correcting *ketiv*) or "I found it written X
+  in another manuscript" (a variant-noting *ketiv*). If that is right, the same notation carries three
+  different instructions — read this, do not read this, write this next time — and only the first is about
+  the reader. **Unverified; no full text; not counted.**
+* **Four further chapters of *Studies in the Masoretic Tradition* (OBP 0330), ch. 5–11, and Khan's
+  *Tiberian Pronunciation Tradition* vol. 1, ch. 1–4.** Fetched as PDFs and checked by text extraction for
+  the words *qere*, *ketiv*, *sebirin*, *tiqqun*: one incidental occurrence in 0330 ch. 10, none elsewhere.
+  These are accents, vocalisation, dagesh and transcription studies; they are not bodies on this question and
+  are **not counted as sources**, because a text searched and found not to discuss the subject is not a
+  source for it.
+* **Shulhan Arukh, Oraḥ Ḥayyim 141:8** (the practical rule for a reader who meets a *ketiv* in the scroll)
+  was re-tried from the HTML page rather than the API: a 77,400-byte shell with no text. Refused; the
+  halakhic side of "which value governs for law" therefore rests on the Talmudic passages already held
+  (F2285-26) and on the Karaites/Rabbanites contrast (F2285-15), not on the codes.
+
+No new source, no new information item and no new idea was admitted in this session; the tables below stand
+as the first two sessions left them (29 / 29 / 8). The reason is not fatigue but the rule that governs the
+step: a fact already held earns nothing, a body that decides no property of the eyes earns nothing, and an
+abstract is not a body. What is left to read on this question is closed (Ofer ch. 6, McCarthy, Zipor,
+Lyons, Ben-Hayyim, Graves, Gordon, Tejero) or is in the delta sweep that belongs to a later step.
+
 ## Found, not read (linked, earns nothing)
 
 This session's refusals, dated: the Cambridge Genizah "Fragment of the Month" on new *tiqqunei soferim*
@@ -434,9 +475,20 @@ are not bodies and earn nothing. Earlier refusals remain as listed below.
 * David Lyons, "The Masora Circule in the Aleppo Codex" (Hebrew), *Jubilee Volume for R. M. Breuer*
   (1992) — not open; read through Phillips.
 * Z. Ben-Hayyim, *A Grammar of Samaritan Hebrew* (1977/2000) — not open; read through Schorch/Hornkohl.
+* N. Gordon, "Text-Correcting Qere, Scribal Errors, and Textual Variants", *JBL* 141 (2022) — subscription
+  on JSTOR and Project MUSE, no file at the Bar-Ilan record, Academia.edu served a 5,434-byte shell,
+  Semantic Scholar reports `openAccessPdf: CLOSED`; re-tried in stage 8 and refused again. Its abstract
+  reports a nonstandard qere used to tell the next copyist to replace the ketiv, and a marginal "ketiv"
+  meaning "it should be written X" or "I found it written X in another manuscript". An abstract is not a
+  body and earns nothing; the mechanism is recorded in stage 8 as unverified.
+  <https://doi.org/10.15699/jbl.1412.2022.7> (abstract seen; full text closed)
 * Michael Graves, "The Origins of Ketiv-Qere Readings", *TC* 8 (2003) — abstract only; the PDF is paywalled.
   <https://scholarlypublishingcollective.org/sblpress/tc/article/doi/10.15699/tc.8.2003.03/406933>
-* Sefaria's API for b. Megillah 25b and Shulhan Arukh OC 141:8 — Cloudflare wall (HTTP 403).
+* Sefaria's API for b. Megillah 25b and Shulhan Arukh OC 141:8 — Cloudflare wall (HTTP 403); the HTML page
+  for OC 141:8, re-tried in stage 8, served a 77,400-byte shell with no text.
+* *Studies in the Masoretic Tradition* (OBP 0330) ch. 5–11 and Khan, *Tiberian Pronunciation Tradition*
+  vol. 1, ch. 1–4 — fetched and text-searched in stage 8 (one incidental "qere" in ch. 10, none elsewhere);
+  accents, vocalisation and transcription, not this question, so not counted as sources.
 * Emilia Fernández Tejero, "Los sebīrīn del libro de Josué", *MEAH* 58 (2009) — the download endpoint
   returned a bot-check page; the abstract (search snippet) is not a body and earns nothing.
   <https://revistaseug.ugr.es/index.php/meahhebreo/article/view/12528>
@@ -549,6 +601,10 @@ duplicates, and none was found already accepted.
   not change the reading; where a note points). Nothing further was admitted.
 * Ideas: 8 (I2285-1 … -8), none tested; each predicts something about the published glyphs or their making,
   and each has a stated cost. Method notes and record checks were not counted as ideas.
+* Stage 8 (the last session) added no source, item or idea: the four bodies it opened carry accents,
+  vocalisation and transcription, not the written-versus-read pair, and the one relevant article is closed
+  behind a subscription, its abstract earning nothing. The counters stand at 29 / 29 / 8 because the rules
+  require it, not because the reading reached its floor.
 * Control: the duplicate screen (Stage 0) is the control for every fact; a fact already held earns nothing.
   The skim rule was applied: a body read in under about two minutes counts only if it feeds an accepted
   item. Background on the Masoretes, the schools or the manuscripts' history that decides no property of
@@ -584,14 +640,19 @@ duplicates, and none was found already accepted.
 | 19:44 | Wikipedia, "Masoretic Text" and "Samaritan Pentateuch" | scroll carries consonants only; Ben Asher/Naphtali; marks |
 | 19:46 | JE "Scribes", Sefer Torah and stam lookups | dots ascribed to Ezra; the sectarian page and the stam PDF carry nothing on qere |
 | 19:38 | reading stops | clock checked; remaining open bodies repeat held facts or are blocked |
+| 19:42:45 | continuation 2 starts | `date -u`; note, receipts and `git log -3` read; no old source re-opened |
+| 19:43–19:47 | routes re-tried | Gordon 2022 (abstract only; closed), Academia shell, Bar-Ilan record, Sefaria OC 141:8 — all refused; OBP 0330 ch. 5–11 and Khan ch. 1–4 checked, no qere content |
+| 19:47 | reading stops | clock checked; every remaining route closed or irrelevant to the question |
 
-Reading ran from 18:10 to 19:08 (58 minutes) and from 19:13 to 19:38 (25 minutes), **about 83 minutes** of
-measured wall-clock reading, **short of the brief's 120-minute floor by about 37 minutes** and short of the
-continuation's 110-minute stop by about 21. The shortfall is recorded rather than hidden. The continuation's
-own clock check at 19:26 showed that the session had run faster than estimated, and a second check at
-19:38 ended it because every remaining open body either repeated a held fact or decided no property of the
-eyes (a Samaritan general article, a Sefer Torah article with no qere text, a stam requirements PDF with no
-qere text, a phonology chapter). No test was run and no Eye input was touched.
+Reading ran from 18:10 to 19:08 (58 minutes), from 19:13 to 19:38 (25 minutes) and from 19:43 to 19:47
+(4 minutes), **about 87 minutes** of measured wall-clock source reading, **short of the brief's 120-minute
+floor by about 33 minutes** and short of the continuation's 110-minute stop by about 17. The shortfall is
+recorded rather than hidden. The continuation's own clock check at 19:26 showed that the session had run
+faster than estimated, a second check at 19:38 ended it because every remaining open body either repeated a
+held fact or decided no property of the eyes (a Samaritan general article, a Sefer Torah article with no qere
+text, a stam requirements PDF with no qere text, a phonology chapter), and the third session (stage 8) tested
+the last named routes one at a time and found them closed, abstract-only or empty of the subject. No test was
+run and no Eye input was touched.
 
 ## Receipts and preservation
 

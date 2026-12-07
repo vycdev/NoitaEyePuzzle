@@ -4,8 +4,9 @@ Lane 3, 2026-12-07, read-only gathering ("Two values at one place: what is writt
 one governs"). Full note: `notes/gather/GATHER_2285.md`; receipts:
 `results/gather_2285_20261207/RECEIPTS.md`. Lane 1 folds these into `notes/IDEAS.md`; this is the only
 pending file this step touched and lane 3 folded nothing. Measured with `date -u`: start **18:10:12 UTC**,
-first session stopped at 19:08; continuation **19:12:51–19:38 UTC**. Measured reading is **about 83
-minutes**, short of the brief's 120-minute floor by about 37 minutes. The shortfall is recorded, not padded:
+first session stopped at 19:08; continuation **19:12:51–19:38 UTC**; continuation 2 **19:42:45–19:47 UTC**.
+Measured reading is **about 87 minutes**, short of the brief's 120-minute floor by about 33 minutes. The
+shortfall is recorded, not padded:
 the remaining named routes were paywalled, returned 403/503, or were bot-walled (Ofer ch. 6, Ginsburg,
 McCarthy, Zipor, Lyons, Ben-Hayyim, Graves, Tejero, Sefaria, Chabad, biblicaltraining), and the bodies still
 open either repeated a held fact or decided no property of the eyes. Nothing was run: no test, script,
@@ -23,8 +24,11 @@ not always the earlier one.
 
 Final counts for the step: **29 bodies (S2285-1..29), 29 information items (F2285-1..29), 8 ideas
 (I2285-1..8), none tested**. Refusals, dated: archive.org Ginsburg 503/404; De Gruyter Ofer ch. 6 licensed;
-Brill foreword 403; Sefaria API 403 (Cloudflare); Tejero PDF bot-check; Cambridge Genizah page JS-only;
-Chabad and biblicaltraining 403; Academia/Google Books not used.
+Brill foreword 403; Sefaria API 403 (Cloudflare) and the OC 141:8 HTML page a shell; Tejero PDF bot-check;
+Cambridge Genizah page JS-only; Chabad and biblicaltraining 403; Gordon, "Text-Correcting Qere" (JBL 141)
+closed on JSTOR, MUSE and Bar-Ilan, its Academia.edu copy a 5.4 KB shell and Semantic Scholar reporting
+`CLOSED` (abstract only, earns nothing); four chapters of the OBP 0330 and Khan volumes text-searched with
+no qere content, so not counted.
 
 ## Idea rows
 

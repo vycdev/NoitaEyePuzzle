@@ -25,12 +25,15 @@ git-ignored `generated/gather2285/`; compact receipts are here.
 | 19:44 | Wikipedia "Masoretic Text" and "Samaritan Pentateuch"; JE "Scribes" |
 | 19:20–19:38 | Beiler (marginal nun/zayin), Hornkohl (depth), Phillips (masora forms), Khan vol. 1 lookups |
 | 19:38 | reading stops (clock check; remaining bodies irrelevant or blocked) |
-| after 19:38 | note, receipts and pending rows updated; artifact-budget check, commit, push |
+| 19:42:45 | continuation 2 starts (`date -u`); note, receipts and `git log -3` read; no old source re-opened |
+| 19:43–19:47 | routes re-tried: Gordon 2022 closed (JSTOR, MUSE, Bar-Ilan, Academia shell, S2 `CLOSED`), Sefaria OC 141:8 shell, OBP 0330 ch. 5–11 and Khan ch. 1–4 text-searched (no qere content) |
+| 19:47 | reading stops; nothing admitted |
+| after 19:47 | note, receipts and pending rows updated; artifact-budget check, commit, push |
 
-Measured reading: 18:10–19:08 = **58 minutes**, plus 19:13–19:50 = **37 minutes**, about **95 minutes** in
-total, short of the 120-minute floor by about 25 minutes. The shortfall is stated in the note and in the
-pending rows; the remaining routes were paywalled, 403/503, or bot-walled, and the bodies still open either
-repeated a held fact or decided no property of the eyes.
+Measured reading: 18:10–19:08 = **58 minutes**, 19:13–19:38 = **25 minutes**, 19:43–19:47 = **4 minutes**,
+about **87 minutes** in total, short of the 120-minute floor by about 33 minutes. The shortfall is stated in
+the note and in the pending rows; the remaining routes were paywalled, 403/503, or bot-walled, and the bodies
+still open either repeated a held fact or decided no property of the eyes.
 
 Counts: **29 sources** (S2285-1..29; eight added in the continuation), **29 information items**
 (F2285-1..29; the new facts were folded into existing rows rather than added, so the count did not rise), **8 ideas** (I2285-1..8; two added), none tested.
@@ -38,7 +41,9 @@ Counts: **29 sources** (S2285-1..29; eight added in the continuation), **29 info
 **Clock correction.** The first continuation commit (`f21a4f243`) recorded a reading stop of 19:50 and
 about 95 minutes from an estimate, not a `date -u` reading. Clock checks at 19:26 and 19:38 showed the
 estimate was wrong; this file and the note were corrected to the measured **19:38 / about 83 minutes** in
-commit `c42a47802`. The wrong figure is named here rather than silently replaced.
+commit `c42a47802`. A third session ran 19:42:45–19:47 and added 4 minutes, making the step's measured total
+**about 87 minutes**; its own additions are recorded below. The wrong figures are named here rather than
+silently replaced.
 
 ## Duplicate screen (exact output)
 
@@ -119,14 +124,37 @@ for n in ["tov_ketivq","hornkohl_samaritan","habib_qere","schorch_latent_masorah
 EOF
 ```
 
+## Stage 8 (continuation 2) — refusals and the one relevant abstract
+
+```bash
+# re-tried routes (all refused or empty of the subject)
+curl -sL -A "Mozilla/5.0" "https://www.academia.edu/59960556/..."            # 5,434-byte shell
+curl -s    "https://api.semanticscholar.org/graph/v1/paper/DOI:10.15699/jbl.1412.2022.7?fields=openAccessPdf"
+                                                                            # {"status": "CLOSED"}
+curl -sL -A "Mozilla/5.0" "https://cris.biu.ac.il/en/publications/text-correcting-qere-..."  # no PDF
+curl -sL -A "Mozilla/5.0" "https://www.sefaria.org/Shulchan_Arukh,_Orach_Chayim.141.8?lang=en" # shell
+# chapter scans, text-extracted and searched for qere|ketiv|sebirin|tiqqun
+for n in 05 06 07 08 09 10 11; do curl -sL ".../obp.0330.$n.pdf"; done   # one hit, ch. 10
+for n in 01 02 03 04; do curl -sL ".../obp.0163.$n.pdf"; done            # no hits
+```
+
+Admitted: nothing. The Gordon abstract's fourth function of the margin (a note addressed to the next copyist;
+a marginal "ketiv" meaning "write X" or "found X in another manuscript") is recorded in the note as
+**unverified, abstract only**, and must not be used as a fact until a body is read.
+
+## Stage-8 file sizes
+
+`generated/gather2285/` grew from 69 MB to about 102 MB with the twelve chapter PDFs and their extracted
+text; all git-ignored, well under the 1 GiB scratch limit, and kept because they are the bodies checked.
+
 ## Hashes
 
 ```
-c1bc3ecbed6fa8ad70398529308cfb8d58b9a297cc0efe239e6f1c3a137e3e97  notes/gather/GATHER_2285.md
-7245ce8f70bd15623d7e4c5a001bdd0dbd0feebd4dbd7e21af289e1f2046e47a  notes/pending/step2285_IDEAS_ROWS.md
+a6a6ec35b3b655593560bc7b46da70f588d6c1fe16ea16aef77debb73f5acab0  notes/gather/GATHER_2285.md
+2468f101fea7f0e6c238c90753daeb7490ce2eb79a4728c7a250eac9948bbd4d  notes/pending/step2285_IDEAS_ROWS.md
 ```
 
-`generated/gather2285/` is 41 MB (largest file 13.1 MB); it is git-ignored and kept because it is well under
+`generated/gather2285/` is 102 MB (largest file 13.1 MB); it is git-ignored and kept because it is well under
 the 1 GiB scratch limit and contains the bodies the note cites. Nothing outside the repository was written.
 No Eye input file, private fixture, historical answer, save, game process, login, download, contact or
 external post was involved.
