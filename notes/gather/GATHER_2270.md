@@ -9,8 +9,8 @@ Start `date -u` **2026-12-07 07:53:57 UTC**. Downloads under ignored `generated/
 compact receipts under [`results/gather_2270_20261207/`](../../results/gather_2270_20261207/).
 Reading and writing minutes, measured separately, are in [Time](#time).
 
-**Counts:** 9 source rows (eight distinct documents read in full or in large part), 28 information
-items, 8 unrun ideas. Reading and writing minutes, measured separately, are in [Time](#time).
+**Counts:** 9 source rows (nine distinct documents, read in full or in large part), 28 information
+items, 8 unrun ideas.
 
 ## Answer in short (five lines)
 
