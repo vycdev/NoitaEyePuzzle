@@ -3,11 +3,11 @@
 Lane 3, 2026-12-07, read-only gathering ("Fifteen letters for four gospels: what Osiander's combination code
 actually marked"). Full note: `notes/gather/GATHER_2282.md`; receipts:
 `results/gather_2282_20261207/RECEIPTS.md`. Lane 1 folds these into `notes/IDEAS.md`; this is the only pending
-file this step touched and lane 3 folded nothing. Measured with `date -u`: start **16:07:49 UTC**, close
-**about 18:10 UTC** for reading. Reading about **112 minutes** by the wall clock (the brief's 120-minute floor
-was short by about eight minutes; recorded, not padded) and about **45 minutes** fetching, refusals and
-drafting. Nothing was run: no test, script, score, simulation, fit, family narrowing or key, and no eye input
-file was opened, hashed, searched or measured.
+file this step touched and lane 3 folded nothing. Measured with `date -u`: start **16:07:49 UTC**, reading
+closed **about 18:06 UTC**. Reading about **104 minutes** by the wall clock (the brief's 120-minute floor was
+short by about a quarter of an hour; recorded, not padded), fetching and refusals about **20 minutes**, and
+drafting about **30 minutes**, inside the three-hour limit. Nothing was run: no test, script, score,
+simulation, fit, family narrowing or key, and no eye input file was opened, hashed, searched or measured.
 
 **Two-sentence summary.** I read Osiander's own 1537 *Harmoniae evangelicae* in the Munich digitisation and
 found that his fifteen letters are one per non-empty subset of the four gospels (A Matthew alone through
@@ -18,9 +18,11 @@ order is carried by vertical position in his synopsis, by that margin field, or 
 separate events, with the reasons argued in a separate book of annotations — which is what his critics
 attacked and what his successors abandoned.
 
-Final counts for the step: **5 bodies (S2282-1..5), 20 information items (F2282-1..20), 4 ideas
+Final counts for the step: **5 bodies (S2282-1..5), 25 information items (F2282-1..25), 4 ideas
 (I2282-1..4), none tested**. Refusals, dated: PRDL 403 (16:53), Google Books API 429 (16:54), archive.org no
-harmony in the first 40 of 117 hits (16:55), WRS course PDF 404 (17:16), no open den Hollander (17:17).
+harmony in the first 40 of 117 hits (16:55), MDZ site search for a later copy no results (17:10), WRS course
+PDF 404 (17:16), no open den Hollander (17:17), e-rara.ch bot check (17:30), OpenAlex no open copy of the
+Spanish history-of-harmonies article (17:39).
 
 ## Idea rows
 
@@ -49,6 +51,8 @@ a second book carrying order and doubt, so a membership mark is not expected to 
 | G2282-4 | In the Elenchus membership is column presence at a height: four filled columns at one height for a four-gospel entry, one for a single-gospel entry, blank ruled space for an absent gospel, FINIS where a gospel's column ends. | S2282-1 |
 | G2282-5 | The order question is answered by multiplication of events (three or four cures of blind men at Jericho) and by prose in a separate book of annotations, never by a mark in the text. | S2282-1, S2282-2 |
 | G2282-6 | In a reading-siglum apparatus absence is ambiguous — agreement with the text, or an unrecorded minor lacuna — which a complete membership code avoids by giving every stretch a value. | S2282-3 |
+| G2282-7 | Where circumstances differ the maker rules that the events differ (John's cleansing, the synoptics' and Mark's become three), and the two cleansings then sit in two different books of the Elenchus, so no height can align them. | S2282-1 |
+| G2282-8 | At the hardest case (the Gadarene demoniacs) the maker writes that he has only "thin and uncertain conjectures", yet the text still prints a definite membership value: doubt is argued in a second book, never flagged in the code. | S2282-1 |
 
 The twenty information items (F2282-1 … F2282-20) are in the note's Information table with links, excerpts and
 one line each on why they may matter.

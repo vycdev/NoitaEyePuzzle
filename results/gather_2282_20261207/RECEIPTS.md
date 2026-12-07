@@ -74,6 +74,9 @@ deleted.
 * 17:16 WRS course chapter PDF (`Chapter_3-Harmony_Outline_Jesus_Life.pdf`) — HTTP 404.
 * 17:17 OpenAlex, `search=Osiander harmony gospels` and the citing-works endpoint — no open study of the
   letter code; den Hollander 2004 already recorded closed by 2279 and not chased again.
+* 17:10 MDZ site search for a 1545/1561 Osiander harmony — no results.
+* 17:30 e-rara.ch `search?operation=searchRetrieve&query=Osiander+Harmonia` — browser-verification page.
+* 17:39 OpenAlex, the Spanish history-of-harmonies article (2008/2009) — no open-access copy (`oa_url` null).
 
 ## What a later step would read
 

@@ -1,7 +1,8 @@
 # Step 2282 — fifteen letters for four gospels: what Osiander's combination code actually marked
 
 Lane 3, read-only gathering, 2026-12-07. Start `date -u` **16:07:49 UTC**. Reading, fetching and drafting
-are interleaved; the clock notes in the stage headings are the real checkpoints. No test, script, score,
+are interleaved; the clock notes in the stage headings are the real checkpoints (earlier drafts of this note
+mistook local file times for UTC and were re-timed from `date -u` at 17:04). No test, script, score,
 simulation, fit, family narrowing or key was run; no Eye input file was opened, hashed, searched or measured.
 Every test named below is left unrun. Receipts: `results/gather_2282_20261207/RECEIPTS.md`. Pending rows:
 `notes/pending/step2282_IDEAS_ROWS.md`.
@@ -48,6 +49,8 @@ become three or four cures. Nothing readable about the eyes appeared, and nothin
    margin under its own letter with a tie-mark; and, where that was not enough, split the material into two
    events (doublets, triplets, quadruplets) so that nothing is ever "the same passage in another order". The
    reasons for each order decision sit in a separate prose book, the *Annotationes*, keyed by book and chapter.
+   That the absence is a *choice* is shown by the modern apparatus, which keeps a separate sign class for
+   transposition (F2282-25).
 5. **Composites and disputed membership.** A sentence stitched from two texts is marked by two successive
    letters — the code can express a composite, but only at the granularity of the stretch, and only as a *set*.
    For disputed membership there is no value at all: membership is decided, and the decision is argued in the
@@ -131,9 +134,13 @@ edition.
 * **Later editions — refused, dated.** PRDL author page for Osiander (85 public-domain works, which would
   list the 1545 Paris Estienne and 1561 Basel printings): HTTP 403, 2026-12-07 16:53 UTC. Google Books API
   `inauthor:Osiander intitle:Harmoniae`: HTTP 429 quota, 16:54 UTC. Archive.org advanced search
-  (`creator:(Osiander)`, 117 hits) returned no digitised harmony among the first 40. A 1540 Antwerp (Crom)
-  copy is described by a bookseller with the same title sentence, but a dealer's description is not a body and
-  is listed under "Found, not read".
+  (`creator:(Osiander)`, 117 hits) returned no digitised harmony among the first 40. e-rara.ch search
+  answered with a browser-verification page (bot check), 17:30 UTC; an MDZ site search for a 1545/1561 copy
+  returned no results, 17:10 UTC. A 1540 Antwerp (Crom) copy is described by a bookseller with the same title
+  sentence, but a dealer's description is not a body and is listed under "Found, not read".
+* **A second statement of the key does not exist in the volume.** Parsing the OCR of the whole annotation
+  block (images 361–402) for `notul`, `character`, `litera communi`, `quindecim` returns nothing: the fifteen
+  letters are explained once, on the two Canon pages, and nowhere else in the book.
 
 So the key is printed **once**, in the Canon prefixed to the work, and is meant to be *memorised* from the
 mnemonic rather than looked up — which is exactly why Osiander wrote the mnemonic out.
@@ -205,7 +212,9 @@ height**. Both bear directly on the eighteen windows: the head in these books ch
 the page changes, and the height in a synopsis is where a set is read off.
 
 Refusals, dated, this step: PRDL 403 (16:53); Google Books API 429 (16:54); archive.org no harmony in first 40
-of 117 (16:55); WRS course chapter PDF 404 (17:16); no open den Hollander (17:17).
+of 117 (16:55); MDZ site search for a 1545/1561 copy no results (17:10); WRS course chapter PDF 404 (17:16);
+no open den Hollander (17:17); OpenAlex search for the Spanish history-of-harmonies article, no open copy
+(17:39); e-rara.ch bot check (17:30).
 
 ## Found, not read
 
@@ -264,8 +273,13 @@ Five bodies read. A mirror, reprint or translation would not count as a new body
 | F2282-18 | S2282-3, pp. 33–34 | 17:30 | "Should the particular page of the manuscript happen to have some minor damage, readers will not be made aware of this, since only major lacunae are noted in Appendix I (56*)" | In a reading-siglum apparatus absence is ambiguous (agreement or lacuna); Osiander's letters have no null value and no ambiguity |
 | F2282-19 | S2282-3, p. 18 | 17:42 | "The letter designations were established at a time when so few majuscules were known that the letters of the alphabet seemed sufficient … every manuscript has been assigned a number" | Independent evidence that a naming vocabulary is resized when the set of items grows — the same move as Q and R |
 | F2282-20 | S2282-4, p. 608 | 17:08 | "oft nachgedruckt und bearbeitet … Chemnitz … distanzierte sich von Osianders strenger Form" | The system was reprinted and then abandoned by the next generation of harmonists |
+| F2282-21 | S2282-1, annotations on Book 1 (p364) | 17:23 | "cum Ioannes Christum proximo post nuptias in Cana Galilææ paschate … ementes ac uendentes è templo eiecisse scribat … hanc eiectionem diuersam esse ab ea, quam Matthæus & Lucas, paschate ultimo … factam esse memorant" | The engine of the whole method: differing time, place or person makes a *different event*, so the code never needs a value for "same event, another order"; John's cleansing, the synoptics' and Mark's become three |
+| F2282-22 | S2282-1, annotations (p368) | 17:25 | "hic in loco totius huius operis omnium difficilimo uersari & periclitari me sentio … præter tenues, easque incertas coniecturas uix quicquam habeo" | Where membership is disputed (the Gadarene/Gergesene demoniacs) the maker has only "thin and uncertain conjectures" — and the code still prints a definite value; doubt is decided, never flagged |
+| F2282-23 | S2282-1, Elenchus p021 vs p032 | 17:29 | book 1: "Feſto paſchæ Ieſus effcit ementes & uendentes è templo"; book 3/4: "ingreſſus in templum eijciebat ementes & uendentes" | The split is structural: the two cleansings are separated by two books of the index, so no height could ever align them |
+| F2282-24 | S2282-1, annotations on the resurrection (p392, p394) | 17:50 | "Vix quicquam in tota Euangelica historia diligentius ac copiosius est descriptum, quam historia resurrectionis, & tamen haud scio an usquam alibi plures, ac molestiores scrupuli urgeant" | Even where all four narrate one event, the reconciliation of sequence is done in prose (the women's movements are stepped through); the letters in the text stay set-only |
+| F2282-25 | S2282-3, p. 14 | 17:15 | "⸉ … ⸊ transposition between symbols" (one of the critical signs printed *in the running text*) | Order differences *can* be marked by a dedicated sign class in a running text; Osiander's letters had none, so the omission is a design choice, not a limit of printing |
 
-Twenty items. F2279-20's single sentence is not one of them.
+Twenty-five items. F2279-20's single sentence is not one of them.
 
 ## Ideas (I2282-n) — none tested
 
@@ -287,12 +301,23 @@ carry order and doubt.
 ## Clock and counting
 
 * 16:07:49 start (`date -u`). Stage 0 closed 16:10. Stage 1 closed 16:26. Stage 2 closed 17:00 (with the
-  three dated edition refusals). Stage 3 closed 17:15. Stage 4 closed 17:50. Stage 5 closed 18:10.
-* Reading by the wall clock, bodies only (excluding fetching, refusals and drafting): about 16:08–16:26 (18),
-  16:26–16:35 (9), 16:35–16:50 (15), 17:00–17:10 (10), 17:10–17:20 (10), 17:20–17:35 (15), 17:35–17:50 (15),
-  17:50–18:10 (20) ≈ **112 minutes**. **The 120-minute floor was short by about eight minutes**, recorded
-  rather than padded: the primary key and its practice were established in the first nineteen minutes, and the
-  later-edition route that would have filled the gap was refused at three services.
-* Drafting, receipts and commit: from 18:10.
-* Scratch: `generated/gather_2282/` (OCR, page images, two PDFs). Kept: the Canon images, the hOCR for the
-  pages cited, and the two PDFs; the rest deleted once receipts were written.
+  edition refusals). Stage 3 closed 17:15. Stage 4 closed 17:50. Stage 5 closed 18:06.
+* Reading by the wall clock, bodies only, fetching and refusals excluded: about 18 + 5 + 15 + 10 + 10 + 15 +
+  15 + 16 ≈ **104 minutes**. **The 120-minute floor was short by about a quarter of an hour**, recorded rather
+  than padded. Two causes, both named: the primary key and its practice were established in the first nineteen
+  minutes, and every route to a later edition that would have carried the same key as a second witness was
+  refused at five different services (PRDL 403, Google Books 429, archive.org empty, MDZ no hit, e-rara bot
+  check).
+* Fetching, API refusals and page wrangling: about 20 minutes. Drafting, receipts and commit: from about 18:06,
+  inside the three-hour limit (19:07:49).
+* Scratch: `generated/gather_2282/` (OCR, page images, three PDFs, one HTML page). Kept: the Canon images, the
+  hOCR for the pages cited, the three PDFs and the primer page; the rest deleted once the receipts were
+  written (25 MB → 11 MB).
+
+## Counting
+
+* **Sources: 5** (S2282-1 … S2282-5), each a distinct document actually read, each with its link.
+* **Information: 25** (F2282-1 … F2282-25), at the ceiling the brief set; F2279-20's sentence is not repeated.
+* **Ideas: 4** (I2282-1 … I2282-4), none tested. I2279-2 stands; this step reports what it adds and what it
+  contradicts.
+* **Readable eye text: none.** Nothing in this step was a decode attempt and no eye input was touched.
