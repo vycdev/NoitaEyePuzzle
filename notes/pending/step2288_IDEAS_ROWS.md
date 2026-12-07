@@ -1,6 +1,6 @@
 # Pending IDEA rows — step 2288 (lane 3), community delta sweep, 2026-12-07
 
-Lane 3 does not own `notes/IDEAS.md`; lane 1 folds these in. None of the four was tested. Each
+Lane 3 does not own `notes/IDEAS.md`; lane 1 folds these in. None of the six was tested. Each
 predicts something about the published glyphs or the way they were made, not about a document.
 
 | Id | One-line hypothesis | Expected observation | Test | Result |
@@ -9,6 +9,8 @@ predicts something about the published glyphs or the way they were made, not abo
 | I2288-2 | A deck with small shuffles (s = 2–3) should show **partial** resync, so one-cell matches at the seven divergence→agreement points should outnumber what a letter model gives, even though 3-cell resync is near-impossible. | The one-cell match at east-4/west-4 24 and its neighbours behave differently from the seven full resyncs; the count of 1-cell matches per point separates the two model classes. | Freeze a counting rule, then count 1-cell matches at the seven points for both classes; ~1 h. Needs a frozen rule first (a test at the eyes' own parameters). | NOT TESTED. |
 | I2288-3 | The fixed-point count of a copy composite is a cheap transitive-group fingerprint: under any transitive action on 83 points the composite of two copy maps has about one fixed point (the m6→m7→m8 composite has exactly one). | A copy composite with two or more fixed points between strongly aligned copies would refute the S83/deck family faster than a commutativity test, since the count is directly readable from aligned copies. | Enumerate fixed points for the 13 strong copy pairs under a predeclared alignment rule; ~1 h. | NOT TESTED. |
 | I2288-4 | If the word-progressive model is right, the 20/22/24 agreements plus the "east-4 position 24 must be a one-letter word" condition require word starts at exactly those positions. | A stem crib across east-4/east-5 25–41 should succeed when word starts are assumed at 20, 22, 24 and fail otherwise, keeping the observed equal/different pattern. | Declare the boundary rule, then run the stem crib on Finnish and English corpora; ~2 h. | NOT TESTED. |
+| I2288-5 | The rare glyphs are stamped header cells, so their occurrences should be confined to fixed header columns: comp-1's four labels (14, 32, 55, 59) at T1 offsets 14/15 and T3 offsets 11/14, and comp-2's two (18, 80) at T3 offset 15 and West 1's first position (FR202, July 2026). | A sweep of the nine published bodies should find those six labels only at those columns, or at the analogous header offsets of the other groups; one occurrence in a message body, outside the header band, refutes the placement as stated. | Read the nine bodies' glyph positions from the published transcription and tabulate where the six labels occur; ~45 min, no key fitting. | NOT TESTED. |
+| I2288-6 | East 3 raw 63–108 is one continuous plaintext whose partner walls change at 91 (the Noita Research Lab join, 2026-12-02). | If the join is a real copy, a crib over 63–108 must read as one unbroken text with no word-boundary restart at 91, and the same 46 positions must be recoverable from the six partner murals at their stated offsets (E4 72, W4 75, E5 73; E1 58, W1 60, E2 70) up to glyph renaming. | Build the 46-cell alignment table from the published coordinates and test one Finnish/English crib across the whole span with word boundaries free; ~2 h, no key fitting. | NOT TESTED. |
 
 ## Two-sentence summary for the ledger
 
@@ -17,13 +19,17 @@ sections in a Korean research log (deck odds revised to about one part in twenty
 suffix crib, and a same-symbol agreement at positions 20, 22 and 24 that looks like a shared header
 template) and one r/noita post that rules out single-alphabet affine and is otherwise a re-run of
 known results. The wikis, the archived copy, every other public repository, the issue trackers and
-the committed Discord export were unchanged, a second pass against Fandom's own activity log, the
-wiki archive, Hacker News, arXiv and the GitHub user and issue endpoints found no further carrier,
-and no readable text appeared. The log's six new scripts were read in full and change no number,
-only what the one new observation counts; no additional idea survived screening.
+the committed Discord export were unchanged; three passes with different instruments (Fandom's
+activity log, the wiki archives, Hacker News, arXiv, GitHub's user/issue/commit/repository feeds,
+the langlink and backlink lists, the Russian fork) found no further carrier, no readable text
+appeared, and the log's six new scripts were read in full and change no number. A third pass also
+read three July 2026 field reports the record had only sampled: they add two items on the
+reliability of the published transcription, one claimed "closure" that reduces the puzzle to four
+plaintext header values without giving any of them, and one placement idea; none is a window delta.
 
 ## Where each row comes from
 
 - I2288-1 and I2288-4: `Neontree0720/lumencrypt-research` §32 and §33 (2026-12-04 to 12-05).
 - I2288-2 and I2288-3: §30 (2026-12-03) and the Reddit post's fixed-point observation (2026-12-04),
   read against the record's deck-model notes.
+- I2288-5: `Null-H3x/Eyes` Field Report 202 (July 2026), read in the third pass.

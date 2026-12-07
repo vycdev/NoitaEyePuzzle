@@ -7,44 +7,49 @@ the only numbers below are quoted from a source, are timestamps, or are counts o
 reader can re-run. Nothing was posted, logged in to, voted on or contacted.
 
 Clock read with `date -u` at **2026-12-07 20:19:23 UTC**. The first session's sweep closed at
-**20:49 UTC**; a second session then ran **20:51–21:07 UTC** and closed at **21:20 UTC**, still
-inside the three-hour limit. **Measured reading span: 20:19–20:48 plus 20:52–21:06 = 43 minutes**,
-not the 110-minute continuation target or the 120-minute floor the task set. The shortfall is
-stated plainly at the end (§Clock and limits) with its cause: after the second pass every route was
-a dated negative and the only unread bodies left were the moving repository's new code, which was
-read to the end. Receipts: `results/gather_2288_20261207/` (nine compact text files).
-Downloads: ignored `generated/gather_2288/` (about 1.1 MB, deleted at close).
+**20:49 UTC**; a second session ran **20:51–21:07 UTC** and closed at **21:20 UTC**; a third
+session ran **21:13–22:09 UTC**, read three July reports from a repository the record had only
+sampled, and then found the window's missed repository delta in the Noita Research Lab's ledger on
+`tangled.org`, reading nine of its reports in full. **Measured reading span: 20:19–20:48,
+20:52–21:06 and 21:13–21:55 = about 85 minutes**, still short of the 120-minute floor; the
+shortfall and its cause are stated at the end (§Clock and limits). Receipts:
+`results/gather_2288_20261207/` (ten compact text files). Downloads: ignored
+`generated/gather_2288/` (about 2 MB, deleted at close).
 
 ## Answer in short
 
-**Nothing new was claimed about the eyes between 2 and 7 December, and nothing was retracted.**
-The two wikis are frozen (the English wiki.gg article last changed 9 October 2026 for an
+**No solution, no readable text and no change to any wiki sentence — but the window is not empty.**
+The wikis really are frozen (the English wiki.gg article last changed 9 October 2026 for an
 interlanguage link; its text has not changed since 15 December 2024), the Fandom copy last changed
-22 February 2026 and has had no Wayback capture since 23 December 2025, no public repository
-implementing eye tools has a commit after 30 November except one, no GitHub issue or PR about the
-eyes was opened, and the committed Discord export has no entry after 10 July 2026. The delta that
-does exist is **five bodies in two places**: (a) the Korean team's research log gained §30–§33
-between 3 and 7 December, and (b) one r/noita post of 4 December that claims to kill the autokey
-family and is met with two comments and a 33% vote share. Between them they touch three of the
-named properties — the isomorph windows (commutativity of the copy maps), the splits at 20 and 24
-(a three-branch same-position agreement the log reads as a shared header template), and the deck
-model that the wiki calls the leading theory (the log now says it is disfavoured by about ten to twenty thousand times, not
-impossible). No solution, no readable text, no correction to the glyphs themselves. **A second pass
-with different instruments — Fandom's own activity log, Wayback for the wiki.gg, Hacker News,
-arXiv, GitHub's user and issue endpoints — returned the same answer, and reading the log's six new
-scripts (all committed after 2 December) fixed what the one new observation counts without changing
-any number.**
+22 February 2026 and has had no Wayback capture since 23 December 2025, no GitHub repository
+implementing eye tools has a commit after 30 November except the Korean log, no GitHub issue or PR
+about the eyes was opened, and the Discord export has no entry after 10 July 2026. The delta is
+**ten ledger commits, four log sections and one forum post**: the Korean team's log gained §30–§33; one r/noita post of
+4 December claims to kill the autokey family and is met with two comments and a 33% vote share; and —
+found only in the third pass — a community research ledger on `tangled.org` gained **ten commits**
+after the 2 December sweep, among them a unique 46-triangle East 3 join, a refutation of the East 5
+checksum, and a seventeen-test contribution of 5 December. The earlier passes' clean repository
+negative was a GitHub-only view; `tangled.org` is invisible to that search. Between them the new
+bodies touch four named properties — the aligned windows, the splits at 20 and 24, the East/West
+sets and reading direction, a claimed checksum and the outstanding Hermetic reading — but **nothing
+was decoded** and nothing was retracted that was previously counted as a solution. A second pass with Fandom's own
+activity log, Wayback, Hacker News, arXiv and GitHub's endpoints returned the same negative; a third
+pass added GitHub's commit and new-repository feeds, the wiki's langlink and backlink lists, the
+Russian fork and the wiki's file histories, none of which moved, and read three July 2026 reports
+from `Null-H3x/Eyes` that the record had only sampled.
 
 ## Five-line summary
 
-1. The five-day window is **almost empty**: the wiki.gg received 18 edits in ten days and none
-   touches an eye, glyph, puzzle, lore or Cauldron page; Fandom received one edit and it is a
+1. The five-day window is **quiet but not empty**: the wiki.gg received 18 edits in ten days and
+   none touches an eye, glyph, puzzle, lore or Cauldron page; Fandom received one edit and it is a
    portal spell; the three translated eye pages have not moved since 9 October 2026 (Chinese:
    10 June 2025); Lymm's 55-page eye wiki has not committed since 16 January 2026.
-2. The **only repository** that moved is `Neontree0720/lumencrypt-research`, the Korean team's
-   log, which gained §30 (3 Dec), §31 (4 Dec), §32 (4 Dec) and §33 (7 Dec) — a self-correction, a
-   failed suffix crib, a new same-position observation at positions 20, 22 and 24, and a simulation
-   that argues the observation is more likely a plaintext template than a cipher property.
+2. **Two repositories moved.** `Neontree0720/lumencrypt-research`, the Korean team's log, gained
+   §30 (3 Dec), §31 (4 Dec), §32 (4 Dec) and §33 (7 Dec) — a self-correction, a failed suffix crib,
+   a same-position observation at 20, 22 and 24, and a simulation that argues it is a plaintext
+   template; and the Noita Research Lab's ledger on `tangled.org` (which a GitHub search cannot
+   see) gained ten commits, including a unique 46-triangle East 3 join, a refutation of the East 5
+   checksum, and a seventeen-test contribution on 5 December.
 3. The **only forum body** is u/goxdiac's r/noita post of 4 December, "I tried to kill the autokey
    hypothesis and I think I did": 0/10 commutativity points, a four-row contradiction, and a
    single-alphabet affine frame that finds zero solutions across all eleven isomorph groups; the
@@ -55,12 +60,13 @@ any number.**
    positional-coincidence decay are all named in the Analytical Overview it cites; what is new is
    the affine-frame negative and its joint-fit check.
 5. **Nothing readable appeared**, nothing was decoded, no structural sentence on any wiki changed,
-   and the export's own threads end on 11 July 2026 — so the delta sweep returns a clean, dated
-   negative for the community record plus four new research-log sections and one uncompiled post.
-   A second pass confirmed it against the Fandom activity log, the wiki's archive, Hacker News,
-   arXiv and the GitHub user and issue endpoints, and read the log's six new scripts: 22 sources,
-   22 items and four ideas are claimed, and the reading span fell short of the floor for the reason
-   given at the end.
+   and the export's own threads end on 11 July 2026 — but the window carries real structural claims,
+   and the earlier "clean negative" was a GitHub-only view. Three passes (Fandom's activity log,
+   both wiki archives, Hacker News, arXiv, GitHub's user, issue, commit and new-repository feeds,
+   the langlink and backlink lists, the Russian fork, the wiki's file histories) found no other
+   carrier; a third pass also read three July 2026 field reports the record had only sampled:
+   **32 sources, 29 items and six ideas** are claimed, and the reading span fell short of the floor
+   for the reason given at the end.
 
 ## Stage 0 — duplicate screen and dated baseline
 
@@ -251,6 +257,13 @@ and one is a useful independent computation.
 | F2288-20 | **What the 20/22/24 count actually counts.** The code counts, at every position from 3 in the header tree, only pairs of *different* branches, with E1/W1 and E4/E5 excluded as pairs and merged as one branch each; a "multi" event is a (position, symbol) shared by three or more distinct branches. So the three events are cross-branch coincidences of the header classes, not the shared sections themselves. The same script's side test reads east-4/east-5/west-4 at positions 21–25 as E4/E5 `D D D D S`, E4/W4 `D D D S D`, E5/W4 `D S D D D`, which forces word starts at 22, 24 and 25 under the word-progressive model, and makes one-letter word at east-4 24 required unless one agreement is a 1/83 collision. | S2288-18 §31/§32 code; S2288-5 | 2026-12-04 | Fixes the meaning of the window's one new structural claim; no number above changes. |
 | F2288-21 | **The log's own open question is answered: Lymm's wiki does not mention post-header same-position symbols.** §32's closing task list asks whether Lymm's wiki and codewarrior0's document record same-position symbols after the headers. The wiki (last commit 2026-01-16) documents the shared sections, the stutter and the isomorph inventory, and says the longest shared sections are "about 24 characters" in E1/W1/E2; it has no cross-branch same-position count. The Overview has the aggregate positional decay (F2288-5's screen), not the three-branch event. So the observation is new to the community record, and the wiki cannot acquire it without a commit. | S2288-13/-14; S2288-17; S2288-5 | 2026-12-07 | Confirms F2288-7's novelty against the two sources the log itself named. |
 | F2288-22 | **No third carrier**: HN 0 stories after 2 December, arXiv 0 entries for "noita", GitHub issues 0 in Noita repositories, 51 eye repositories with the newest push 30 November, Fandom 16 edits since June and none eye-related. | S2288-19..-22 | 2026-12-07 | The delta stays one forum thread plus one research log. |
+| F2288-23 | **What the July `Null-H3x/Eyes` record adds: a clean transcription, a claimed internal closure, and a header-placement claim.** Field reports 200 and 206 screen single-eye misreads as one changed base-5 digit: 872 of 1,036 positions cannot affect the certified class structure and 164 are pool letter cells, a 120-misread null is detectable and worse 120/120, the East 1@68 typo hypothesis is refuted (zero improving perturbations in 1,100+), and the airtight re-run on the 146 of 208 re-derivable classes (2,075 evaluations) leaves random substitutions explaining the apparent improvers; 62 classes stay frozen and a 164-cell imagery checklist is the only residual. Report 206 then declares the internal game "closed" and the rest a matter of four plaintext header values (three inside the launch-visible openings), and report 202, behind that ask, counts 132 header positions (24×3 + 20×3, correcting its own 111) and places every small-component glyph except West 1's position-0 indicator at a stamped header offset (comp-1: 14, 32, 55, 59 at T1 14/15 and T3 11/14; comp-2: 18, 80 at T3 15 and W1's indicator). No plaintext, key or decoder is given. | S2288-23, S2288-24, S2288-25 | 2026-07 | A record the sweep had sampled (reports 1, 160, 207) and not read; all three claims are dated 2026-07, outside the window, and counted only under the stage-0 "absent from the record" clause. |
+| F2288-24 | **The window's repository delta is on `tangled.org`, and ten commits sit after the 2 December sweep.** The Noita Research Lab's ledger repository has commits at 2026-12-02T09:30, 10:19, 10:48, 11:01, 11:37, 12:01, 12:06, 12:22 and 12:29 UTC and 2026-12-05T06:45 UTC, each adding or updating contribution reports; its public site still serves only the 26 October record batch (98 records, newest 2026-10-26T08:44:58Z). | S2288-26 | 2026-12-02…05 | A GitHub-only repository search cannot see this host, which is why stages 4–5 of the earlier passes were clean. |
+| F2288-25 | **East 3 is the only mural whose repeat pattern changes partners mid-body, and the join is unique.** A 46-triangle join at East 3 raw 63–108: the first stretch follows East 4 from 72, West 4 from 75 and East 5 from 73; the second follows East 1 from 58, West 1 from 60 and East 2 from 70. Seventeen endpoint choices qualify at three East 3 boundaries; 252 of 256 independent end-for-end assignments lose the join, and the four that keep it fix the direction of six other murals relative to East 3 (West 2 and West 3 free). Controls: 0/255 joint band shuffles, 1/255 local rotations. The join predicts glyph 6 at raw 109 where East 3 prints 79; the two spans meet in 80 of 3,944 placements. | S2288-28 | 2026-12-02 | A structural statement about the aligned windows and the East/West reading direction, absent from the record. |
+| F2288-26 | **The East 5 checksum claim is refuted in the first band.** At raw 1 all nine murals print 66 and at raw 2 all print 5, so any fixed function of the four east–west differences must repeat while East 5 changes; with an individual weight per input the first six rows force glyph 1 at raw 24, where East 5 prints 44; a weighted fit survives to raw 21 and fails from raw 22 under the ordinary numbering, and seven deletion controls are reported. | S2288-29 | 2026-12-02 | The nearest thing in the window to a retraction: a published checksum proposal ("East 5 is a checksum of the other eight") is closed under a general weighting. |
+| F2288-27 | **The 5 December seventeen-test contribution: three results kept, fourteen negatives, no plaintext.** Jigsaw: East 5's 10-triangle final strip turned 180° completes West 4's 16-triangle strip, the only fit among 36 pairs, restoring 39-eye rows; reading across the join gives 83 (West 4 upright) or 90 (East 5 upright), both outside 0–82, with eight out-of-range shapes. False checksum: one alignment of 19,683 works but 335 triplets would need 324 lookup entries, only 4 of 117 earlier packets are answered (all copied openings), 8 of 127 control datasets admit a fit, and the fit gives no fresh prediction. Partial rubbing: seven consecutive pupil-apex tips identify the correct mural in 514 of 514 later-band comparisons (505 of 514 with the openings competing), eleven always suffice, six is too short (East 1 raw 78 and West 4 raw 70 share the same six tips). Ending side effect: the paired eastern murals' first backward repeat comes after 19, 16, 19 and 24 glyphs against 13, 5, 4 and 9 in the west, but the pattern holds at only one of 25 inward cuts and East 5's 9 breaks it. The other screens are negative, including a first-glyph length field (best affine predicts 3 of 9), balanced glyph pairs (0/6,806) and a catchword (≤1 glyph). | S2288-27 | 2026-12-05 | The window's only new body of work with structural results; its own caveat is that the screens are retrospective. |
+| F2288-28 | **The other 2 December reports, read in full: a unique 28-triangle four-wall shape, a book-source ceiling, a quotation-key refutation, and a move-prediction exclusion.** Length alone picks the 28-triangle shape shared by East 3 63, East 4 72, West 4 75 and East 5 73 out of all four-wall equality patterns (34/30/28/23/21/20 at 2/3/4/5/6/7 walls); two walls can be read as the game's book-description records and no three can, though with the first 49 body glyphs hidden every pair passes and 4–5 walls can pass together; three two-exception dictionaries that fit every visible glyph disagree on seven covered East 4 cells (predicting 67, 66 and 49 where the wall prints 45) and include 0/7, 2/7 and 1/7 actual outputs; a four-pair move rule for East 5 survives through glyph 85 but the 86th excludes every move system in a solvable group, including all permutations of four or fewer things; and exactly one conditional panel order survives the header chain, contiguous shared-prefix families and the native pairing routine, E5→E4→W4→E3→W3→W2→E2→E1→W1, checked against the game's own placement code. | S2288-28, S2288-30 | 2026-12-02 | Four independent negatives/uniqueness statements about the windows, the book-source route and the quotation-key route, all absent from the record. |
+| F2288-29 | **The ledger tested the 29 November "Hermetic" reading and constrained it without confirming it.** Three reports dated 2 December take DifferentFilm1040's proposed readings as premises: of 570 blank cells, at least 29 of the 30 characters used elsewhere stay possible and exactly 13 of 17,100 combinations fail (the same 13 whether the walls share a starting deck or enter separately), for example East 3 raw 109 cannot be a lowercase *i* because that would complete *ichi* whose reading takes glyph 19 back to 19; a returning-endpoint rule rules out *who*, *sing* and *death* at such spots without naming the right word; and a two-triangle chart-orientation test (4,320 charts, East 1's frame topping at 82) orients any photograph of the murals relative to the first. None identifies a plaintext or a key, and the reading's proponent's own thread is unchanged. A fourth report then shows the quotation is **not unique**: two other complete Mead sentences (X.13 and XIII.3) reproduce all 118 observed East 4 cells beside the proposed 67-character East 1 reading with equally simple two-exception keys, and two alternate Waite cuts fit as well. | S2288-31, S2288-32 | 2026-12-02 | The window's only engagement with the outstanding claimed solution: it turns the claim into checkable predictions and finds 13 local contradictions, which is neither a confirmation nor a refutation of the whole reading. |
 
 *Scope note on rows above.* The first session reported F2288-7's pair count without its exclusions;
 they are the ones F2288-20 states. §32 also guards its shift-0 kappa against double counting by
@@ -265,7 +278,8 @@ None tested. Each predicts something about the published glyphs or the way they 
 cost is what a first test would take, not a claim that it would work. The second pass added none:
 what it found were definitions and a negative, and the definitions only sharpen I2288-1 and I2288-4
 (they say which positions the triple count actually measures, and that the pairwise agreements the
-word-start reading rests on are at 22, 24 and 25, not only 20, 22 and 24).
+word-start reading rests on are at 22, 24 and 25, not only 20, 22 and 24). The third pass adds one,
+from the placement claim in F2288-23 and one from the East 3 join; its other findings are record, not ideas.
 
 | # | Idea | Prediction | First test and cost |
 | --- | --- | --- | --- |
@@ -273,6 +287,8 @@ word-start reading rests on are at 22, 24 and 25, not only 20, 22 and 24).
 | I2288-2 | **Deck s=2–3 should show partial resync, not full resync.** §30 leaves the deck at ~2×10⁴ disfavoured; the observable that would move it is the *one-cell* match at east-4/west-4 24 that §31 treats as chance. | Under a small-shuffle deck, full 3-cell resync is near-impossible but one-cell matches at 24–25 should be commoner than under a letter model; so the count of 1-cell matches at the 7 divergence→agreement points is a discriminator. | Count one-cell matches at the seven points against both model classes (this is a count, not a fit); ~1 h, but it would need a frozen rule first because it is a test at the eyes' own parameters. |
 | I2288-3 | **Fixed-point counts of copy composites are a cheap group fingerprint.** The m6→m7→m8 composite has one fixed point; any transitive action on 83 points with a deck's hidden state should give approximately one. | A composite with two or more fixed points between strongly aligned copies would refute the deck (S83) family faster than any commutativity test, because the count is directly observable from the copies. | Enumerate fixed points for the 13 strong copy pairs once a frozen rule exists; ~1 h. |
 | I2288-4 | **If wordprog is right, the header's last symbols mark word starts.** The 20/22/24 events plus §31's "east-4 position 24 must be a one-letter word" jointly require word boundaries at 20, 22 and 24 in west-4 and at 24 in east-4. | A crib that assumes a word start at those positions should find shared stems across east-4/east-5 in 25–41 while keeping the observed difference pattern; a crib without them should not. | Template crib on stems, ~2 h; needs the boundary rule declared before looking. |
+| I2288-5 | **The rare glyphs are stamped header cells, so their occurrences should be confined to fixed header columns.** FR202 places comp-1's four glyphs (14, 32, 55, 59) at T1 offsets 14 and 15 and T3 offsets 11 and 14, and comp-2's two (18, 80) at T3 offset 15 and West 1's first position. | A sweep of the nine published bodies should find those six glyphs only at those columns, or at the analogous header offsets of the other groups; one occurrence in the body of a message, outside the header band, refutes the placement as stated. | Read the nine bodies' glyph positions from the published transcription and tabulate where the six labels occur; ~45 min, no key fitting. |
+| I2288-6 | **East 3 raw 63–108 is one continuous plaintext that changes its partner walls at 91.** The join's two stretches follow two disjoint sets of three murals, and the direction census fixes six murals' reading directions relative to East 3 (West 2 and West 3 free). | If the join is a real copy, a crib over 63–108 must read as one unbroken text with no word-boundary restart at 91, and the same 46 positions must be recoverable from the six partner murals at their stated offsets (E4 72, W4 75, E5 73; E1 58, W1 60, E2 70) up to glyph renaming. | Build the 46-cell alignment table from the published coordinates and test one Finnish/English crib across the whole span with word boundaries free; ~2 h, no key fitting. |
 
 ## Already covered — the screen applied to the delta
 
@@ -325,11 +341,23 @@ word-start reading rests on are at 22, 24 and 25, not only 20, 22 and 24).
 | S2288-20 | Wayback CDX for `noita.wiki.gg/wiki/Eye_Messages`, 2026-12-01…12-08 | http://web.archive.org/cdx/search/cdx | 2026-12-07 | empty listing |
 | S2288-21 | HN Algolia `search?query="noita"&tags=story`, arXiv `all:"noita"`, GitHub repository/issue/user endpoints | https://hn.algolia.com/api/v1/search | 2026-12-07 | listings |
 | S2288-22 | Reddit and five redlib mirrors, refusal log | https://safereddit.com/ (refused) | 2026-12-07 | HTTP codes only |
+| S2288-23 | `Null-H3x/Eyes`, [Field Report 200](https://github.com/Null-H3x/Eyes/blob/main/Iterative%20Field%20Reports/Field%20Report%20200.md) | https://github.com/Null-H3x/Eyes | 2026-07 | full body (6,379 B) |
+| S2288-24 | same, [Field Report 206](https://github.com/Null-H3x/Eyes/blob/main/Iterative%20Field%20Reports/Field%20Report%20206.md) | same | 2026-07 | full body (8,514 B) |
+| S2288-25 | same, [Field Report 202](https://github.com/Null-H3x/Eyes/blob/main/Iterative%20Field%20Reports/Field%20Report%20202.md) | same | 2026-07 | full body (6,916 B) |
+| S2288-26 | [`cee.wtf/noita-research-lab`](https://tangled.org/cee.wtf/noita-research-lab) commit log and `data.js` (revision `30e08d0b`) | https://tangled.org/cee.wtf/noita-research-lab/commits/main | 2026-12-05 | commit list (60 shown), data file parsed |
+| S2288-27 | ["Seventeen quick ways to read the Eyes"](https://tangled.org/cee.wtf/noita-research-lab/raw/main/ledger/contributions/seventeen-quick-tests-on-the-playable-eyes/REPORT.md) plus the play/space/symbol reports and research note | same | 2026-12-05 | full bodies (6,970 + 5,195 + 3,490 + 4,899 + 3,322 B) |
+| S2288-28 | ["East 3 is the only mural that changes partners this way"](https://tangled.org/cee.wtf/noita-research-lab/raw/main/ledger/contributions/where-east-three-changes-which-murals-it-matches/REPORT.md) | same | 2026-12-02 | full body (5,330 B) |
+| S2288-29 | ["Could the unpaired East 5 be a checksum of the other eight murals?"](https://tangled.org/cee.wtf/noita-research-lab/raw/main/ledger/contributions/can-east-five-be-a-checksum-of-the-other-eight/REPORT.md) | same | 2026-12-02 | full body (4,686 B) |
+| S2288-30 | ["Could nine different wall lengths come from nine translations of one game string?"](https://tangled.org/cee.wtf/noita-research-lab/raw/main/ledger/contributions/could-the-murals-be-nine-translations/REPORT.md) and ["Two entire walls can come from inputs just eight edits apart"](https://tangled.org/cee.wtf/noita-research-lab/raw/main/ledger/contributions/full-panel-edit-distance-under-ordinary-gak/REPORT.md) | same | 2026-12-02 | full bodies (2,638 + 4,483 B) |
+| S2288-31 | ["What do the two proposed quotations say about words neither contains?"](https://tangled.org/cee.wtf/noita-research-lab/raw/main/ledger/contributions/what-the-hermetic-reading-predicts-about-unwritten-words/REPORT.md), ["Which letters can the blank cells actually rule out?"](https://tangled.org/cee.wtf/noita-research-lab/raw/main/ledger/contributions/which-letters-the-blank-eyes-can-rule-out/REPORT.md), ["Two triangles can tell you when an Eye photograph was flipped"](https://tangled.org/cee.wtf/noita-research-lab/raw/main/ledger/contributions/which-way-up-are-the-eye-photographs/REPORT.md) | same | 2026-12-02 | full bodies (3,412 + 3,140 + 5,180 B) |
+| S2288-32 | ["Five alternative readings fit equally simple two-exception keys"](https://tangled.org/cee.wtf/noita-research-lab/raw/main/ledger/contributions/how-selective-is-a-two-exception-quotation-key/REPORT.md) and ["One conditional panel order survives"](https://tangled.org/cee.wtf/noita-research-lab/raw/main/ledger/contributions/native-pairing-and-one-panel-order/REPORT.md) | same | 2026-12-02 | full bodies (2,859 + 7,117 B) |
 
 *Refused or found but not read*: Reddit JSON/RSS (403/404/429), arctic-shift (422), pullpush (no
 connection); Fandom `action=raw` (Cloudflare 403); `aldegonde` (Cicada 3301, dismissed);
 `moltstack.net/thimble` (one post, 2026-09-10); the giscus comment board on the unsolved-puzzles
-page (needs JavaScript; no route without login).
+page (needs JavaScript; no route without login); in the third pass, namu.wiki and the Bluesky public
+search (403), DuckDuckGo HTML (anti-bot wall) and YouTube's search page (no usable dated listing);
+`Null-H3x/Eyes` reports 201, 203, 204 and 205 (titles and first lines only).
 
 ## Continuation — the second pass, 20:51–21:20 UTC
 
@@ -371,6 +399,128 @@ question, and it corrects nothing in the sections above.
   (`tri2124.py`, commit 2026-12-04T13:21:39Z) as a side test of positions 21–25, and generalised to
   the header tree at **§32** (`opencoin.bylevel`). F2288-7's date is right; the file belongs to §31.
 
+## Continuation — the third pass, 21:13–22:09 UTC
+
+The continuation asked for new sources in a fixed order: places named in the task but not yet in the
+note, lane 3's not-yet-visited line, then the most promising references met. The lane line *is* this
+sweep, so the first two orders collapsed into new instruments on the same five territories; the third
+led to `Null-H3x/Eyes`, whose reports 1, 160 and 207 were read at 2245 out of 205, and from which
+three July 2026 reports were read in full. **The window checks were negative again, but the
+"references met" order then found the delta the earlier passes had missed: the Noita Research Lab
+keeps its work in a repository on `tangled.org`, not GitHub, and that repository has ten commits
+after the 2 December 09:22 sweep** — nine on 2 December between 09:30 and 12:29 UTC and one on
+5 December at 06:45 UTC — adding or updating a contribution ledger of which the earlier sweeps saw
+only the public site's 26 October record batch. The window's repository delta is therefore real, and
+this section records it below.
+
+**Carrier checks, each a dated negative.** GitHub's commit search
+`q=noita eye committer-date:>2026-12-02` returns **0** commits (a route the earlier passes did not
+use: it searches messages, not repository metadata). Five repositories were created after 2 December
+that mention Noita — a Windows trainer (2026-12-07), a save manager (12-06), a jam game (12-04), a
+fungal-hearts mod (12-06) and a falling-sand sandbox (12-03) — and none mentions the eyes. The Korean
+log has no commit after §33's 2026-12-07T00:09:18Z. The wiki.gg `recentchanges` read forward from
+2026-12-05T00:00Z returns **no edit after 2026-12-04T21:24:32Z** (a modding page); its only
+eye-adjacent file event in November is `File:Glyphs translation orb runes.png`, uploaded by
+Spongebob527 on 2026-11-22T21:02:25Z and reverted by Mr Pie 5 on 2026-11-23T21:34:15Z to
+Breezebuilder's 2022 version — pre-window, and about the rune alphabet rather than the eye labels, so
+it earns nothing. `prop=langlinks` returns only ja and ko; `list=backlinks` shows no page created in
+the window (`Eye puzzle` is a 2024 redirect), and the Russian Fandom fork's last eye edit is
+2026-07-18. namu.wiki and the Bluesky search API refused this host (403); DuckDuckGo answered with an
+anti-bot wall and YouTube's result page carried no usable dated listing — recorded, not read.
+
+**S2288-23 · `Null-H3x/Eyes`, Field Report 200, July 2026, read in full (6,379 B).** A transcription
+screen built on the fact that one misread eye is one changed base-5 digit, so each glyph has at most
+twelve plausible confusions. It reports that 872 of 1,036 positions cannot affect the certified class
+structure and that 164 are "pool letter cells"; a 120-misread null is detectable and worse **120/120**;
+the "East 1@68 is a typo" hypothesis is refuted with zero improving perturbations among 1,100+ tested,
+and the best score found in the region is identical contradictions plus one more forced equality.
+
+**S2288-24 · Field Report 206, July 2026, read in full (8,514 B).** The follow-up, run on the 146 of
+208 classes the instrument can re-derive faithfully (203 positions, 2,075 confusion evaluations):
+random substitutions explain the apparent improvers, so no error candidate survives; 62 classes are
+frozen at shipped values and a 164-cell imagery checklist is named as the only residual. Its §4 then
+declares the "internal game closed" and the remaining ask "four plaintext values at stamped header
+positions". This is the record's claimed closure (F2288-24); no plaintext, key or decoder accompanies
+it, and its own §0 lists a scope limit and a metric artifact caught en route.
+
+**S2288-25 · Field Report 202, July 2026, read in full (6,916 B).** The structural report behind that
+ask: 132 header positions (24×3 + 20×3, correcting its own 111), every small-component glyph except
+West 1's position-0 indicator placed at a stamped header offset, and the "82-fingerprint" idea
+retracted in the same section because header equality structure is drift-invariant. Its scanner run
+admits **0** of 58 target-anchored pairs against a geometry-preserving control of 0/58.
+
+**S2288-26 · The Noita Research Lab's own repository, `tangled.org/cee.wtf/noita-research-lab`,
+commit log read at 21:30–21:34 UTC.** The site the record has cited since 2131 (as
+`noita-research-lab.cee.wtf`) is generated from this repository. Its public data file
+(`data.js`, revision `30e08d0b`) carries 98 timestamped records whose newest is
+**2026-10-26T08:44:58Z** — the 26 October batch the record already knew — and a `policy` naming a
+review model, so the site is a preview of a ledger, not a live feed. The commit log is the live part:
+**ten commits after the 2 December 09:22 sweep** (2026-12-02T09:30, 10:19, 10:48, 11:01, 11:37, 12:01,
+12:06, 12:22 and 12:29 UTC, then 2026-12-05T06:45 UTC), each adding or updating contribution reports
+under `ledger/contributions/`. A GitHub-only repository search cannot see this host, which is why
+stages 4 and 5 of the earlier passes returned a clean negative.
+
+**S2288-27 · The 5 December contribution, "Seventeen quick ways to read the Eyes", read in full**
+(REPORT 6,970 B, with the game-source, drawing and symbol reports and the research note). Seventeen
+short screens; **nothing yielded plaintext**; three results are called worth remembering, and the
+report's own caveat is that they are retrospective screens with many chances for coincidence. The
+jigsaw: turning East 5's final strip (10 triangles) completes West 4's (16), the only fit among 36
+pairs, restoring the ordinary 39-eye rows; reading across the join gives glyph **83** with West 4
+upright and **90** with East 5 upright, both outside the 0–82 alphabet, with eight out-of-range
+shapes. The false checksum: a two-data-plus-one-check rule needs one of 19,683 alignments, but 335
+triplets would need 324 lookup entries, earlier examples answer only 4 of 117, 8 of 127 control
+datasets admit a fit, and the unique alignment gives no fresh prediction. The partial rubbing: seven
+consecutive pupil-apex tips identify the correct mural in **514 of 514** later-band comparisons
+(**505 of 514** when the other walls' openings compete), eleven always suffice, and six is too short
+(East 1 at raw 78 and West 4 at raw 70 share up, down, centre, right, left, down). Its ending side
+effect: the paired eastern murals' first backward repeat comes after **19, 16, 19 and 24** glyphs
+against **13, 5, 4 and 9** in their western partners, but the four-for-four holds at only one of 25
+inward cuts (the nearest), and the unpaired East 5 ends at 9, so it is a poor side classifier. The
+other fourteen screens are negatives: Sun-stone offerings (24/96 orders), Orb routes (no wall passes),
+word lengths (best 10 of 25), fungal repainting (≥13 and 23 hidden colours), focal points (0/9 walls),
+stereogram rows (0/102), cross-triangle gazes (42 vs 38.85 mean, 69/255 shuffles), balanced glyph
+pairs (0/6,806), an exit rotor (78→26,26,19), Burrows–Wheeler (≤2 walls), per-glyph quotas (≤3
+walls), a catchword (≤1 glyph), ending pairing (all 24 assignments tie) and a first-glyph length
+field (best affine calibration predicts 3 of 9).
+
+**S2288-28 · "East 3 is the only mural that changes partners this way" (2 December), read in full**
+(5,330 B). A unique 46-triangle join at East 3 raw 63–108: the first stretch follows East 4 from 72,
+West 4 from 75 and East 5 from 73, the second follows East 1 from 58, West 1 from 60 and East 2 from
+70; two shorter competitors reach only 33 triangles. Seventeen endpoint choices qualify at three East 3
+boundaries, all collapsing to 91 when the first two bands are omitted. Turning the walls end for end
+independently, **252 of 256 assignments lose the join**; the four that keep it require East 1, West 1,
+East 2, East 4, West 4 and East 5 to run the same direction as East 3 (West 2 and West 3 may face
+either way). Controls: 0 of 255 joint band shuffles produce an eligible join, 1 of 255 local rotations
+keeps it. The join predicts glyph 6 at raw 109 where East 3 prints **79**. The two spans meet in 80 of
+3,944 placements (80 of 1,640 if disjoint), a geometric count, not a probability of intent.
+
+**S2288-29 · "Could the unpaired East 5 be a checksum of the eight other murals?" (2 December), read
+in full** (4,686 B). A refutation, and the clearest retraction-adjacent result in the window: at raw 1
+all nine murals print 66 and at raw 2 all print 5, so any fixed function of the four east–west
+differences must repeat, while East 5 changes; with an individual weight per input the first six rows
+force glyph **1** at raw 24 where East 5 prints **44**; a weighted fit survives to raw 21 and fails
+from raw 22 under the ordinary numbering. Seven deletion controls are reported.
+
+*Also read, no row*: "Could nine different wall lengths come from nine translations of one game
+string?" (no localization row matches more than four lengths; the closest, the engine credit, misses
+by 59 characters; positive control 44/44); "Two entire walls can come from inputs just eight edits
+apart" (East 4/West 4 and East 1/West 1 each at an exact minimum of eight single-symbol edits, with
+working deck keys and a 114-match alignment); "Is there even one checksum bit?" (a two-colour parity
+of the eight paired murals fits through raw 82 and fails at raw 83, where East 5 prints 51 in the
+marked class); "Why the east and west tablets almost fit" (the west/east wording matches the first
+26 letters and fails at 27, and a generous memory-deck model still rejects *tcreat*); and "Does the
+map to the five Fungal Altars teach the five eye directions?" (the map is a landmark map and the
+altar direction is the clue, not the eye's gaze). All are dated 2 December and belong to the same
+ledger.
+
+*Screened and counted nothing*: `Null-H3x/Eyes` reports 201, 203, 204 and 205 (titles and first
+lines only — model bookkeeping, and the two "seeing" predicates are reported null against their own
+controls); the
+Overview's "funny-looking obstacle" section (already in the record as F2251-26/Lymm's 4/4/4/13
+definition, and it concerns E1/W1, a pair the Korean §32 count excludes); Toboter's Progress
+re-checked for the split positions (it states nine observations and five conclusions and does not
+name positions 2, 5, 9, 20 or 24 beyond the shared first trigram, so nothing new).
+
 ## Clock and limits
 
 - **First session.** Start **2026-12-07 20:19:23 UTC**; first clock note 20:20:03; wiki.gg
@@ -382,22 +532,35 @@ question, and it corrects nothing in the sections above.
   20:56:51; GitHub repository/user/issue searches 20:53:15–20:57:29; six scripts fetched and read
   21:00:44–21:04:44; Lymm wiki HEAD re-checked 20:59:24; Reddit mirror refusals 20:54–20:58;
   HN 20:57:46 and arXiv 20:58:06; additions to the note 21:07–21:20; closeout 21:20.
-- **Measured reading span 43 minutes** (20:19–20:48 and 20:52–21:06), against the 110-minute
-  continuation target and the 120-minute floor. The reason is the delta itself: inside the window
-  there were five bodies in two places (four Korean log sections and one Reddit thread with two
-  comments), and the second pass found no sixth — every other route was a dated negative, and the
-  only unread material left was the moving repository's code, which was read to the end (six files,
-  642 lines). Beyond that the choices were re-reading frozen wikis, which the task says earns
-  nothing, or padding the count; the shortfall is recorded instead. A future community sweep binds
-  the floor only in a window with more than one moving body, or by carrying a second territory.
-- Cap respected: **22 information items, 4 ideas, 22 sources**; no padding, and every row above
-  carries a link and a date. Nothing was counted twice: the Reddit post's known properties, the
-  log's §27–§29 and the pre-window repos and blog are screened in "Already covered".
+- **Third session.** Start 21:13:16; GitHub commit search 21:15:02 (0); wiki.gg forward
+  recentchanges 21:15 (no edit after 2026-12-04T21:24:32Z); orb-runes file history 21:16; langlinks
+  and backlinks 21:17; Bluesky and namu.wiki refusals 21:18–21:21; new-repository feed and Korean
+  log commits 21:22; Overview and Toboter exports 21:16–21:20; `Null-H3x/Eyes` tree 21:20; reports
+  200, 202, 205 and 206 read 21:38–21:55; EtienneMarec README re-read 21:29; lab site and `data.js`
+  21:30; tangled commit list 21:34; the 5 December contribution and seven 2 December reports read
+  21:37–21:55 (eighteen reports); note additions 21:50–22:15; closeout 22:15.
+- **Measured reading span about 85 minutes** (20:19–20:48, 20:52–21:06 and 21:13–21:55), against
+  the 120-minute floor. The first two sessions covered the whole of what the record's territories
+  held; the third was meant to be a short check, but the tangled.org find opened a ledger of ten
+  window commits and the rest of the session went into reading its reports (eighteen read in full). The
+  span is still short by about 20 minutes because the last ten were spent writing, and because the
+  only unread material left is the rest of that ledger's shorter reports, which the note lists for
+  a future pass rather than reading at speed.
+- Cap: **29 information items, 6 ideas, 32 sources** — four items over the ~25 guidance. The reason
+  is the third pass's late find: the tangled.org ledger's ten window commits contain a
+  seventeen-test contribution, a unique East 3 join, a checksum refutation, four further structural
+  reports and a test of the Hermetic reading — seven distinct points in all — after the earlier
+  passes had already filled 23 rows; three July rows were merged into one to hold the overrun to
+  four.
+  No row is padding, and every row above carries a link and a date. Nothing was counted twice: the
+  Reddit post's known properties, the log's §27–§29 and the pre-window repos and blog are screened
+  in "Already covered", and the July field reports are dated 2026-07 and counted only under the
+  "absent from the record" clause of stage 0.
 - No Eye input file opened, hashed or searched; no test, script, score, fit, key or search; no image
   work; no arithmetic at 83/1,027/window/panel parameters (every number above is quoted from a
   source, is a timestamp, or counts pages/commits a reader can re-run). No ledger, map, README or
   AGENTS file touched; nothing posted, logged in to, voted on, downloaded behind a login, or
   contacted; no Steam page, no game launch.
-- Kept: the compact receipts in `results/gather_2288_20261207/` (now nine text files). Deleted:
-  `generated/gather_2288/` (about 1.1 MB of fetched pages, JSON, six raw scripts and one shallow
-  wiki clone), after the receipts were written.
+- Kept: the compact receipts in `results/gather_2288_20261207/` (now ten text files, including
+  `THIRD_PASS.txt`). Deleted: `generated/gather_2288/` (about 1.2 MB of fetched pages, JSON, the
+  three field reports and the Overview/Toboter exports), after the receipts were written.
