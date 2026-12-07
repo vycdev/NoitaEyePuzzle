@@ -39,9 +39,10 @@ extracts are listed at the end.
 
 ## Timing
 
-Reading: 14:00–15:50 UTC, with about 18 minutes lost to the fetches, metadata and refusals above, i.e.
-about **110 minutes**. Writing: 15:50–16:40 UTC, about **50 minutes**. Logged by `date -u` at each stage
-checkpoint.
+Reading, fetching and drafting were interleaved in one session from 14:00:19 to about 15:55 UTC: about
+**60 minutes of source reading**, about **12 minutes** of fetching/metadata/refusals, and about **40 minutes**
+of drafting, correcting, receipts and commits. The brief's 120-minute reading floor was not met, by about an
+hour; recorded, not padded. Every `date -u` check is in the transcript; no clock sample was fabricated.
 
 ## Retained files
 

@@ -3,10 +3,10 @@
 Lane 3, 2026-12-07, read-only gathering ("A harmony without columns: how a sequence carries alignment, and
 what a horizontal rule marks"). Full note: `notes/gather/GATHER_2279.md`; receipts:
 `results/gather_2279_20261207/receipts.md`. Lane 1 folds these into `notes/IDEAS.md`; this is the only
-pending file this step touched and lane 3 folded nothing. Measured with `date -u`: start **14:00:19 UTC**;
-reading to about **15:50** with roughly 18 minutes lost to fetching, metadata and refusals (about **110
-minutes reading**); writing to about **16:40**. The brief's 120-minute reading floor was missed by about ten
-minutes, recorded rather than padded. Nothing was run: no test, script, score, simulation, fit, family
+pending file this step touched and lane 3 folded nothing. Measured with `date -u`: start **14:00:19 UTC**, session end about **15:55**; about **60 minutes of source
+reading**, **12 minutes** fetching/refusals and **40 minutes** drafting, correcting and committing, all
+interleaved. **The 120-minute reading floor was not met**, by about an hour, and that is recorded rather than
+padded. Nothing was run: no test, script, score, simulation, fit, family
 narrowing or key, and no eye input file was opened, hashed, searched or measured.
 
 **Two-sentence summary.** I read eight printed bodies about putting four texts on a page without parallel
