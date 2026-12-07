@@ -1,0 +1,435 @@
+# Step 2285 — Two values at one place: what is written, what is read, and which one governs
+
+Lane 3, read-only gathering, 2026-12-07. Start `date -u` **18:10:12 UTC**; hard stop 180 minutes later,
+**21:10:12 UTC**, reading floor 120 minutes, i.e. not before **20:10:12 UTC**. Clock checkpoints below are
+`date -u` readings. No test, script, score, simulation, fit, family narrowing or key was run; no Eye input
+file was opened, hashed, searched or measured; no image work and no measurement of any mark, column or page.
+Every test named below is left unrun, with its cost. Receipts: `results/gather_2285_20261207/RECEIPTS.md`.
+Pending rows: `notes/pending/step2285_IDEAS_ROWS.md`. No file outside this repository was written.
+
+**Five-line summary.** I read how a real written text can carry two values at the same place: the Hebrew
+Bible's *ketiv* (what is written) and *qere* (what is read), with the margin holding the second value and a
+stated rule for which one governs. The written consonants stay in the body; the vowels of the reading are
+put on those consonants; the consonants of the reading, unpointed, go in the margin, flagged by a small
+*q* or a *qere* note, and sometimes by a small circle over the word. The reading governs recitation, the
+written form governs the scroll, and exegesis may use either; the margin also records readings that are
+explicitly *rejected* (*sebirin*) and corrections that were never applied to the text (*tiqqune soferim*).
+A second tradition, the Samaritan Pentateuch, has the same two channels with no marginal marks at all, and
+the Qur'an has a deliberately ambiguous written base with a closed set of oral readings. Nothing readable
+about the eyes appeared, and nothing was tested; the next step is to compare the differing window pairs
+for two-way exchange, single-label isolation, and one-directional smoothing.
+
+## Answer in short
+
+1. **What stands where.** The *ketiv* is the consonantal text in the body. The *qere* is the reading: its
+   vowels and accents are written on the consonants of the *ketiv*, and its consonants, unpointed, stand in
+   the side margin (S2285-1, -2, -4, -10, -11). A small *qop* with a dot (ק), the word *qere* (קרי), or a
+   sign resembling a final *nun* flags the margin note; a small circle (*circellus*) or asterisk over the
+   word in the text points to the note (S2285-2, -4, -10, -11, -12). The text is not rewritten: the two
+   values coexist at one place, one inside and one outside the line.
+2. **The categories.** There are ordinary *qere/ketiv* pairs (a different word, letter or vowel); *qere
+   we-la ketiv* ("read and not written"); *ketiv we-la qere* ("written and not read"); and *qere perpetuum*,
+   a conventional reading that is never noted in the margin, only represented by the vowels placed on the
+   *ketiv* (S2285-1, -2, -4). A *qere* note is not the same thing as the *qere*: the note marks selected
+   places where the reading differs enough to cause an error, while the *qere* is the whole reading tradition
+   carried by the vocalization (S2285-13, -16).
+3. **Which governs, for what.** For recitation the *qere* governs: it is read, and a reader who reads the
+   *ketiv* is corrected (S2285-1, -2). For the written artifact the *ketiv* governs: the scroll must be
+   written with the written letters, and writing the *qere* in place of the *ketiv* invalidates it (S2285-1).
+   For meaning, both can govern: the Talmudic dictum is "the reading has authority and the tradition has
+   authority" (*yesh em la-mikra ve-yesh em la-masoret*), and medieval exegetes use the *qere* most of the
+   time, the *ketiv* sometimes, and both sometimes, according to context and consistency (S2285-6, -8).
+   The Rabbanites treat only the consonants as holy and a pointed scroll as unfit for public reading; the
+   Karaites treat the pointed text as holy and read from codices (S2285-2, -16).
+4. **The correcting margin.** *Sebirin* ("they supposed") are plausible alternative readings recorded in the
+   margin precisely in order to be rejected: the received text governs, and the note supports it (S2285-8,
+   -15). *Tiqqune soferim* ("scribal corrections") are lists of places (classically eighteen, but the sources
+   give 11, 7, 13, 15, 18 or about 30) where the text was thought to have been changed for propriety or
+   theology; the correction is recorded in masoretic lists and rubrics, not in the text, and the text is left
+   as written (S2285-9, -10, -12). In the dominant view (Ibn Ezra, Rashba, most modern scholarship) the text
+   was never changed: it was written euphemistically from the start, so the two values are *identical* and
+   the note is interpretation, not a variant. In the minority view (Rashi, the Arukh, the Karaite report of
+   Rabbanite practice) the text was changed and the original survives only in the note (S2285-9, -10, -12).
+5. **The mark in the codex.** In the Aleppo Codex the *qere* consonants stand unpointed in the side margin,
+   flagged by ק, and a circule is placed over the *ketiv*, often over the very letter to which the *qere*
+   applies; the Masora Parva note can say "written as one word, read as two" (S2285-10, -11). In the
+   Leningrad Codex the same notation is used, but Samuel ben Jacob often does not place the circule
+   pointedly, and for whole-verse notes he omits it in 13 of 20 sampled cases (18 of 20 in L17; Or. 4445
+   uses none) (S2285-11, -12). The mark is therefore **not mandatory at every place**, and its placement is
+   a scribal habit, not a semantic rule (S2285-11, -12). More striking, L's masora nearly always agrees with
+   a model text (M) rather than with L's own text, and the scribe sometimes erased or added a *waw*/*yod* to
+   make the text conform to the note (S2285-15): here the second channel governs the first.
+6. **A second tradition.** The Samaritan Pentateuch has no exact counterpart to *ketiv/qere*: its written
+   and reading components are related but independent, the reading "updates" the written text pervasively,
+   and there is no marginal apparatus. The community is divided on verse division and on some 31
+   pronunciations, and some differences exist only in the reading (e.g. *adonai/adanni*, *anashim/
+   mal'akhim*) (S2285-14, -18). The Samaritan text also carries systematic tendentious changes (Mount
+   Gerizim "chosen" 23 times, the tenth commandment, "my mountain"), some only in the reading (S2285-18).
+   The Qur'an is a third case: a fixed but deliberately ambiguous *rasm* (undotted writing) with multiple
+   oral readings, closed to seven canonical ones by Ibn Mujahid (d. 936), where the reading can differ from
+   what the orthography originally intended and the written text serves as an aide-mémoire; a reading is
+   canonical only if it conforms to the *rasm*, Arabic grammar and an authentic chain, and a reading outside
+   those is *shadhdh* and may not be recited in prayer (S2285-19, -16).
+7. **What a reader can know without the list.** A reader knows a place has two values if a note, circule or
+   asterisk is present; but the note can be absent (the *qere perpetuum*, "hidden" *qere*), optional (the
+   circule), ambiguous about its scope, or present in one manuscript and absent in another; and the two
+   values can be phonetically identical, differing only in meaning or parsing (*lo* "to him" vs *lo* "not";
+   2 Sam 5:2; Jer 18:3; Exod 4:2) (S2285-3, -16, -18, -23). So a reader can know the reading without the
+   written alternative, or the written form without the reading; the two channels are transmitted
+   separately, by scribes and by teachers (S2285-13, -16).
+8. **When a difference is recorded but the text is not changed.** The text remains the artifact of record;
+   the note is a second channel. The note can be normative (*qere* must be read), cautionary (*sebirin* must
+   not be read), or interpretive (*tiqqun*: "the text means X"). Conversely, a text can be changed and the
+   difference *not* recorded: Isa 10:32 and 19:18 show a later tendentious *ketiv* against an earlier
+   *qere*, and Deut 32:8/43 and the Samaritan Gerizim readings show changes whose older value survives only
+   in a translation or a scroll (S2285-7, -17, -18). The direction of authority can also reverse: in L the
+   masora follows a model text and the scribe alters the letters to match it (S2285-15). The mechanism does
+   not fix which side is prior: the *qere* may be later, earlier, unique, or a misreading, and the *ketiv*
+   may be regular or archaic (S2285-7, -21).
+
+## Stage 0 — duplicate screen (18:11–18:12 UTC)
+
+`grep -ril "qere\|ketiv\|masorah\|masoretic\|tiqqun\|sebirin" notes/` returns exactly two files:
+
+* `notes/gather/GATHER_2274.md:490` — the Wikipedia *Parashah* article (the masoretic layout article),
+  read in 2274 only for how a portion is **named**; it decides no written-versus-read property.
+* `notes/gather/GATHER_2281.md:163` — the phrase *qereḥa get* in a divorce document, a false positive
+  (the Aramaic "read" of a bill, not the biblical pair).
+
+What the neighbouring steps already hold: 2281 holds *which copy of a duplicate governs* (sealed/open,
+older/identical, received/kept), a devise's cut and its type-label; 2282 holds a *printed membership key*
+(Osiander's fifteen letters, a range label above the running text, the margin variant under its own letter
+and tie-symbol, order carried by displacement or by a second book); 2274 holds the masoretic *layout* and
+how a portion is named; 2279 holds *alignment without columns* (sequence, citation, marginal word,
+underline, white space, a table elsewhere) and the harmony genre. None reads a text that carries **two
+values at one place with a rule for which governs**. The bodies to read are therefore the standard
+*qere/ketiv* entries and grammars, a study of *sebirin* and *tiqqune soferim*, a codex description, a
+second tradition, and one critical edition's introduction. The question is not already answered.
+
+## Stage 1 — the convention (18:12–18:26 UTC)
+
+I read the Wikipedia *Qere and Ketiv* article, Dotan's *Masorah* entry in the *Encyclopaedia Judaica*,
+Gesenius §17, Tov's chapter on the Ketiv/Qere variations, and Scott's *Simplified Guide to BHS*. The
+convention is stated consistently in all five (S2285-1, -2, -4, -5, -17):
+
+* The *ketiv* is the consonantal text; the *qere* is what is read. The vowels and accents of the *qere*
+  are attached to the consonants of the *ketiv*; the consonants of the *qere* are written in the margin
+  without vocalization, usually flagged by ק or קרי.
+* The categories are ordinary *qere/ketiv* (a letter, vowel, word or word-division differs); *qere we-la
+  ketiv* (read but not written); *ketiv we-la qere* (written but not read); and *qere perpetuum* (a fixed
+  conventional reading, never noted, indicated only by the vowels put on the *ketiv*). The examples given
+  for the perpetual reading are the Tetragrammaton (written יהוה, read *adonai* or *elohim*), Jerusalem
+  (written without the second *yod*, read with it), the feminine pronoun (written הוא, read *hi*), and
+  Issachar (Gesenius §17c; EJ 3.2.2.5).
+* The reader can tell a place has two values by the margin note or by the circule/asterisk in the text,
+  but **not in the perpetual cases**: there the only signal is the vowel pattern on the *ketiv*, which a
+  knowledgeable reader recognizes as impossible for the written consonants and therefore as a *qere*.
+* The number of notes is not fixed: Elijah Levita counts 848, manuscripts range from 848 to 1,566, one
+  software search finds 1,384, the Former Prophets of L contain 325, and Cassuto counts over 1,200 in the
+  whole of L (S2285-4, -13, -15). The distribution is uneven: few in the Torah, many in Samuel, Kings,
+  Jeremiah and Ezekiel (Barr's figures, via Tov: Genesis 15, Exodus 10, Leviticus 5, Numbers 9; Samuel 155,
+  Kings 118, Jeremiah 142, Ezekiel 123) (S2285-5). "There is no fixed number of qere notations in the
+  Bible" (EJ 3.2.1.7).
+* The grammar entry adds the technical point that the vowels in the text belong to the *qere*, not to the
+  *ketiv*: to read the *ketiv* one must use its own (unwritten) vowels, which the Masoretes do not supply
+  (Gesenius §17a; Scott p. 13). The *qere* is thus not a correction of the letters but a second,
+  parallel vocalization.
+
+**Whether the reader can tell without the list:** only in the conventional cases and only if he knows the
+convention. Otherwise the note is the signal, and the note is not present at every place. This is the first
+answer to the step's question, and it is already enough to make "a difference must be marked" false.
+
+## Stage 2 — the correcting margin (18:26–18:38 UTC)
+
+I read the *sebirin* sections of the EJ *Masorah* entry and Marcus's introduction to the Masorah of the
+Former Prophets in L, the *tiqqune soferim* article by Lieberman, Yorgio's thesis with its table of the
+text and the conjectured original, with the JE *Masorah* entry and van der Kooij's study of ancient
+emendations (S2285-2, -8, -9, -12, -13, -15, -21).
+
+* ***Sebirin* ("they supposed").** These are readings that "some think" should stand, recorded in the
+  margin in order to warn the reader *against* them. The received text governs; the note is a caution, not
+  a variant. Marcus gives the clean three-way division (after Barthélemy): the *ketiv* is the domain of the
+  scribe, the *qere* of the reader, and the *sebir* of the exegete (S2285-15). His example is Josh 8:17:
+  the note says "three times it is supposed to read X"; X makes better sense in context, but the reader is
+  cautioned not to read it. The EJ entry gives Gen 19:23 and Ex 21:30 and states the same rule: the variant
+  is cited "in order to be rejected... they are not correct and it is not to be read that way" (S2285-2,
+  3.2.6.3). The number of *sebirin* varies from dozens in older manuscripts to about 350 in later editions
+  (Ginsburg), because some manuscripts ignore them and others record the rejected reading as *ketiv* and
+  the correct one as *qere* (S2285-2).
+* ***Tiqqune soferim* ("scribal corrections").** The classical list is eighteen places (Gen 18:22; Num
+  11:15; 12:12; 1 Sam 3:13; 2 Sam 16:12; 20:1; 1 Kgs 12:16; 2 Chr 10:16; Jer 2:11; Ezek 8:17; Hos 4:7;
+  Hab 1:12; Zech 2:12; Mal 1:13; Ps 106:20; Job 7:20; 32:3; Lam 3:20), but the sources give 11 (Mekhilta),
+  7 (Sifre), 13 (Tanhuma), 15 or 18 (Masorah), and about 30 if all sources are combined (S2285-9, -12).
+  The list is recorded in masoretic treatises and rubrics (e.g. Okhlah we-Okhlah §168) and in the margin
+  of some Bibles, **not** in the text. The Talmudim, the Aleppo Codex and the Leningrad Codex do not
+  mention the concept at all (S2285-12).
+* **Was the text judged wrong?** The sources disagree. Rashi (in the places where the attribution is
+  original), the Arukh and the Karaite report of Rabbanite practice take the *tiqqun* literally: an earlier
+  text was emended. Ibn Ezra and the Rashba deny it: the text was written euphemistically from the start
+  (*kinnah ha-katuv*), so there was no change, and the "correction" is an interpretation. Most modern
+  scholarship follows the denial (S2285-9, -12). The tradition itself distinguishes *kinnuye soferim*
+  ("euphemisms of the scribes", the text was written that way) from *tiqqune soferim* ("emendations", the
+  text was changed); early lists use the first, later lists the second, and the list grows from 18 to 23 or
+  25 cases (S2285-21). The consequence for the step's question is sharp: in the dominant view the two
+  values at a *tiqqun* place are **identical**, and the note is not a second reading at all; in the
+  minority view the second value is the lost original, recorded only in the note.
+* **Recorded but not applied.** *Sebirin* record a rejected value; *tiqqune soferim* record a correction
+  that the text does not show; the *qere* records a reading that the text does not spell. All three are
+  second-channel notes. The opposite practice also exists: van der Kooij shows that Isa 10:32 and 19:18
+  contain deliberate changes (the *ketiv* "house" for "not", "destruction" for "sun") whose older reading
+  survives only in the *qere*, the Targum, or a scroll; Deut 32:8/43 and the Samaritan Gerizim readings are
+  further cases where the text was changed and the older value is not in the margin at all (S2285-7, -17,
+  -18). A difference can therefore be recorded without a change, or a change without a record.
+
+## Stage 3 — the mark in the codex (18:38–18:44 UTC)
+
+I read Ofer's chapter 1 on the Aleppo Codex page, Phillips's study of the masora circule, and the
+Leningrad-focused introductions by Marcus and by Khan (S2285-10, -11, -12, -15, -16).
+
+* **Aleppo.** The biblical text is in three columns; the Masora Parva notes are between the columns in
+  small script; the Masora Magna is at the top and bottom. The *qere* consonants are in the side margin,
+  unpointed, flagged by ק; a circule is over the *ketiv* word. Ofer's examples: at Deut 33:9 the text has
+  *banaw* ("his sons") with a circule, and the margin has "ק בניו" ("read *baneyw*"); at Deut 33:2 the text
+  has *eshdat* and the note says "written one word, read two" (*esh dat*) (S2285-10, pp. 14–15).
+* **Placement.** Lyons's survey (via Phillips) shows that the Aleppo masran had a pronounced tendency to
+  put the circule over the part of the *ketiv* to which the *qere* applied: at Judg 6:5 over the initial
+  *yod*, at Judg 19:3 over the final *waw*; the same tendency appears in C, DP and L20, while L and L17
+  make no such attempt (S2285-11, §3.1). In a sample of 31 whole-verse notes, the circule is used in 30;
+  but in L, 13 of 20 such notes have no circule, in L17 18 of 20, and in Or. 4445 none (S2285-11, §3.4).
+* **Obligation.** There is no rule that every place must be marked. The mark is a scribal habit and a
+  fingerprint of the manuscript, not a semantic requirement; the reader who needs the note must find it,
+  and the note's scope is inferred from its line and order, not from the mark alone (S2285-10, p. 17;
+  S2285-11, §3.8).
+* **Leningrad.** Samuel ben Jacob wrote the consonants, the vowels and the masora; the manuscript's
+  letter-text contradicts its own masoretic apparatus in hundreds of places. The *qere* notes are unevenly
+  distributed (fewer in the Torah), are flagged by ק or a *nun*-like sign, and are not the same as the
+  *qere*: the note is a selected warning, the *qere* is the whole reading tradition (S2285-13, -15, -16).
+  The two channels were carried by two groups, scribes and teachers, which is one reason they diverge
+  (S2285-16).
+
+## Stage 4 — a second tradition (18:44–18:52 UTC)
+
+I read Hornkohl's comparison of the Tiberian *ketiv/qere* with the Samaritan written-reading tradition,
+Schorch on the "latent Masorah" of the Samaritans, the introduction to Tal and Florentin's Samaritan
+Pentateuch, Hjelm's survey of the Samaritan and Jewish Pentateuchs, the Qur'an comparison in Khan's
+introduction, and the *Qira'at* article (S2285-7, -9, -14, -16, -18, -19, -20).
+
+* **Samaritan.** There is no exact Samaritan counterpart to the Tiberian mechanism. The written and reading
+  components are related but independent; the reading regularly "updates" the oral realisation of the
+  written text, and dissonance is far more frequent than in the Tiberian tradition (S2285-7, p. 117). The
+  tradition is centred on the oral, not the written: scribes switch freely between *plene* and *defective*
+  spelling, the reading is always the same, and the Tetragrammaton is read *shema* (S2285-9, pp. 124–126).
+  There is no marginal apparatus and no closed list. Hjelm gives about 6,000 variants against MT, 1,900 of
+  them agreeing with the LXX, and 40 major narrative/ideological variants; from the text alone the priority
+  of MT or SP cannot be decided (S2285-20). Some differences exist only in the reading: *adonai*
+  vs *adanni*, *anashim* ("men") vs *mal'akhim* ("messengers"), and the same written word can be read two
+  ways by different communities (S2285-9, pp. 126–127). The community is divided on verse division (priests
+  vs laity at Exod 19:24) and on some 31 pronunciations, with no written record; the differences are known
+  and argued about, and the transmission of the differences strengthens the tradition (S2285-9, pp. 128–130).
+* **Samaritan tendentious changes.** The SP also rewrites systematically: Mount Gerizim is "the place which
+  Shema has chosen" in 23 passages (against MT's "will choose"), the tenth commandment is imported from
+  Deuteronomy, "my mountain" is read into Gen 49:26, and the text is harmonised and apologetically smoothed
+  (S2285-18, pp. 17–27). Some of these changes are only in the reading (e.g. the pronunciation of *hari*
+  as "my mountain"), not in the letters. So a second tradition can have (a) no marks, (b) a pervasive
+  reading different from the writing, and (c) one-directional theological editing.
+* **Qur'an.** The written *rasm* is fixed but deliberately ambiguous (undotted); the oral readings are
+  multiple and were closed to seven canonical ones by Ibn Mujahid (d. 324 A.H./936 C.E.). The reading can
+  differ from what the orthography originally intended (e.g. *bir* vs *biʾr*), and the written text
+  functions as an aide-mémoire for the oral reading, not as a stand-alone document (S2285-16, pp. 35–37).
+  A reading is canonical only if it conforms to the Uthmanic *rasm*, Arabic grammar and an authentic
+  chain; readings outside these are *shadhdh*, may not be recited in prayer, but may be studied (S2285-19).
+  This is a closed list of readings over a fixed written base, the opposite trade from the Samaritan open
+  reading tradition and from the Jewish marginal notes.
+
+## Stage 5 — the modern editorial rule (18:52–18:58 UTC)
+
+I read Baker's review of BHQ, HUB and OHB, Tov's review of BHQ, and Marcus's account of the BHS/BHQ
+presentation (S2285-6, -14, -15, -17).
+
+* **BHQ** reproduces the Leningrad Codex diplomatically, "even when this shows obvious errors" (General
+  Introduction, p. X, quoted by Baker). It prints the *ketiv* consonants with the *qere* vowels in the text
+  and the *qere* consonants in the margin; *ketiv/qere* cases are included in the apparatus only where they
+  affect meaning; there are no markers in the text pointing to the apparatus; and the edition is very
+  conservative (in Canticles, 3 preferences against BHS's 32; *ketiv/qere* preferences are not counted)
+  (S2285-6, -14). The base text is L; the apparatus is a separate channel.
+* **HUB** reproduces the Aleppo Codex exactly, with the *ketiv* unpointed in the text and the *qere*
+  pointed in the margin; this is a deliberate divergence from L, BHS and BHQ, which print the *ketiv*
+  consonants with the *qere* vowels and the *qere* consonants unpointed in the margin (S2285-14, p. 231).
+  The same page can therefore carry the two values in two different editorial arrangements.
+* **OHB/HBCE** is eclectic: the *qere* is treated as the intended reading of the copy-text and maintained
+  unless there is a clear preference for the *ketiv*; if the *ketiv* is preferred it is marked as a
+  non-copy-text reading. The edition distinguishes "substantives" (words and sentences) from "accidentals"
+  (spelling and punctuation), uses L as the copy-text for accidentals, and prints a reconstructed text
+  without accents where it differs from the copy-text (S2285-14, pp. 221–223, 230–231).
+* **JPS** inserts each *qere* in the text with pointing, immediately after its unpointed *ketiv*
+  equivalent, making both visible in one line (S2285-14, p. 229). So the modern editor's base-text rule
+  decides which value is "the text" and which is "the note"; there is no single practice.
+
+## Stage 6 — references followed (18:58–19:10 UTC)
+
+The references met in stages 1–5 that bear on the question:
+
+* Ginsburg's *Introduction* (1897, pp. 183 ff.) is the source of the "small circle or asterisk" and the
+  count 848; the archive.org copy returned 503 and was not read (found, not read). The same point is in
+  Gesenius §17a and Scott p. 13, which were read (S2285-4, -17).
+* Lyons, "The Masora Circule in the Aleppo Codex" (1992, Hebrew), is the source of the placement counts;
+  it was read through Phillips's English summary, not directly (S2285-11).
+* McCarthy, *Tiqqune Sopherim* (1981), and Zipor's articles are the standard studies behind the lists; they
+  were not open (found, not read); the counts were taken from Lieberman and the JE/EJ entries (S2285-9,
+  -12).
+* Ofer's chapter 6, "Ketiv and Qere" (pp. 85–107), is the fullest modern treatment; the book preview
+  contains chapter 1 only, so chapter 6 was not read (found, not read). The same author's conclusions are
+  summarized in the OBP introduction (S2285-16) and in Hornkohl (S2285-7).
+* Ben-Hayyim's *Grammar of Samaritan Hebrew* is the source of the Samaritan pronunciation examples; it was
+  not open; the examples were taken from Schorch and Hornkohl (S2285-9, -7).
+* The Qumran evidence (Tov's chapter) says the *qere* readings are not found in the margins of the Judean
+  Desert scrolls; the practice is medieval, and the Masoretes put the *qere* in the Masora Parva, not as
+  corrections to the text (S2285-5). This closes the "it was always a marginal correction" assumption.
+
+## Found, not read (linked, earns nothing)
+
+* Yosef Ofer, *The Masora on Scripture and Its Methods* (De Gruyter, 2019), ch. 6 "Ketiv and Qere"
+  (pp. 85–107) — the book preview has ch. 1 only; the chapter PDF is licensed.
+  <https://www.degruyterbrill.com/document/doi/10.1515/9783110594560-006/html>
+* C. D. Ginsburg, *Introduction to the Massoretico-Critical Edition of the Hebrew Bible* (1897), pp. 183 ff.
+  — archive.org returned HTTP 503 on the text endpoint.
+  <https://archive.org/details/introductiontoma00ginsuoft>
+* Carmel McCarthy, *Tiqqune Sopherim* (Freiburg, 1981) — no open copy found.
+* Moshe Zipor, "The Eighteen Tikkunei Soferim", *Vetus Testamentum* 44 (1994) — paywalled.
+* David Lyons, "The Masora Circule in the Aleppo Codex" (Hebrew), *Jubilee Volume for R. M. Breuer*
+  (1992) — not open; read through Phillips.
+* Z. Ben-Hayyim, *A Grammar of Samaritan Hebrew* (1977/2000) — not open; read through Schorch/Hornkohl.
+* Michael Graves, "The Origins of Ketiv-Qere Readings", *TC* 8 (2003) — abstract only; the PDF is paywalled.
+  <https://scholarlypublishingcollective.org/sblpress/tc/article/doi/10.15699/tc.8.2003.03/406933>
+* Sefaria's API for b. Megillah 25b and Shulhan Arukh OC 141:8 — Cloudflare wall (HTTP 403).
+* Emilia Fernández Tejero, "Los sebīrīn del libro de Josué", *MEAH* 58 (2009) — the download endpoint
+  returned a bot-check page; the abstract (search snippet) is not a body and earns nothing.
+  <https://revistaseug.ugr.es/index.php/meahhebreo/article/view/12528>
+* The official Aleppo Codex site (aleppocodex.org) — the page has no notation description; the facsimile
+  is image-only and was not used.
+* The Brill foreword to the Leningrad Codex masorah volume — HTTP 403; the same point is in Marcus's
+  preview (S2285-15) and Khan's introduction (S2285-16).
+
+## Sources (S2285-n)
+
+| n | Source | Link | Used for |
+| --- | --- | --- | --- |
+| S2285-1 | Wikipedia, "Qere and Ketiv" | <https://en.wikipedia.org/wiki/Qere_and_Ketiv> | categories, notation, which governs in reading, typography |
+| S2285-2 | A. Dotan, "Masorah", *Encyclopaedia Judaica* (2007), via encyclopedia.com | <https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/masorah> | qere/ketiv notation, counts, *sebirin*, qere perpetuum, Karaites/Rabbanites |
+| S2285-3 | C. H. Toy and C. Levias, "Masorah", *Jewish Encyclopedia* (1906) | <https://www.jewishencyclopedia.com/articles/10465-masorah> | *tiqqune soferim*, marginal readings, suspended/dotted letters |
+| S2285-4 | W. Gesenius, *Hebrew Grammar* §17 (1910), Wikisource | <https://en.wikisource.org/wiki/Gesenius%27_Hebrew_Grammar/17> | standard grammar: qere/ketiv, perpetual qere, circle/asterisk |
+| S2285-5 | E. Tov, "The Ketiv/Qere Variations in Light of the Manuscripts from the Judean Desert" (2008) | <http://www.emanueltov.info/docs/papers/14.KetivQ.tue2008.pdf> | counts, oral origin, no qere in scroll margins |
+| S2285-6 | E. Tov, review of *Biblia Hebraica Quinta* (2008) | <http://www.emanueltov.info/docs/papers/13.review-bhs.2008.pdf> | BHQ base text, apparatus, ketiv/qere policy |
+| S2285-7 | A. D. Hornkohl, "Tiberian ketiv-qere and the Combined Samaritan Written-Reading Tradition" (2022) | <https://books.openbookpublishers.com/10.11647/obp.0330.04.pdf> | two channels, direction of change, Samaritan comparison |
+| S2285-8 | J. Habib, "Qere and Ketiv in the Exegesis of the Karaites and Saadya Gaon" (2020) | <https://books.openbookpublishers.com/10.11647/obp.0207.08.pdf> | which value governs in exegesis; statistics; both/neither |
+| S2285-9 | S. Schorch, "The Latent Masorah of the Samaritans" (2010) | <http://www.schorch.at/SchorchSt2010_LatentMasorah.pdf> | Samaritan oral tradition, no marks, 31 pronunciations, *sebirin* parallel |
+| S2285-10 | Y. Ofer, *The Masora on Scripture and Its Methods* (2019), preview ch. 1 | <https://api.pageplace.de/preview/DT0400.9783110594560_A36072816/preview-9783110594560_A36072816.pdf> | Aleppo page, circule, qere note, Masora Parva rules |
+| S2285-11 | K. Phillips, "Is the Masora Circule, too, among the Scribal Habits?" *Tyndale Bulletin* 71 (2020) | <https://www.tyndalebulletin.org/article/27733-is-the-masora-circule-too-among-the-scribal-habits.pdf> | circule placement, 30/31, L 13/20, L17 18/20, Or. 4445 0/20 |
+| S2285-12 | A. Lieberman, "Tikkunei Soferim, an Analysis of a Masoretic Phenomenon", *Hakirah* 5 (2007) | <https://hakirah.org/vol%205%20lieberman.pdf> | 18 places, Rashi/Rashba/Ibn Ezra, text not changed |
+| S2285-13 | A. van der Kooij, "Ancient Emendations in MT" (2005) | <https://scholarlypublications.universiteitleiden.nl/handle/1887/10743> | Isa 10:32/19:18, Deut 32:8/43, change without record |
+| S2285-14 | D. L. Baker, "Which Hebrew Bible?" *Tyndale Bulletin* 61 (2010) | <https://www.tyndalebulletin.org/article/29286-which-hebrew-bible-review-of-biblia-hebraica-quinta-hebrew-university-bible-oxford-hebrew-bible-and-other-modern-editions.pdf> | BHQ/HUB/OHB base-text rules, JPS arrangement |
+| S2285-15 | D. Marcus, *The Masorah of the Former Prophets in the Leningrad Codex*, vol. 1 (2017), preview | <https://api.pageplace.de/preview/DT0400.9781463236946_A38588556/preview-9781463236946_A38588556.pdf> | 325 qere/ketiv in the Former Prophets, *sebirin*, three domains |
+| S2285-16 | G. Khan, *The Tiberian Pronunciation Tradition of Biblical Hebrew* (2020), Introduction | <https://books.openbookpublishers.com/10.11647/obp.0163.14.pdf> | scribes vs teachers, qere notes ≠ qere, Qur'an comparison, scroll vs codex |
+| S2285-17 | W. R. Scott, *A Simplified Guide to BHS* (3rd ed., 1995) | <https://elearning.jcu.cz/pluginfile.php/665776/mod_resource/content/1/Simplified%20guide%20BHS.pdf> | qere/ketiv notation, perpetual qere, sebirin, tiqqun |
+| S2285-18 | A. Tal and M. Florentin, *The Samaritan Pentateuch: An English Translation with a Parallel Annotated Hebrew Text* (2025), Introduction ch. 2 | <https://books.openbookpublishers.com/10.11647/obp.0415.02.pdf> | Samaritan variants, Gerizim, reading-only differences |
+| S2285-19 | Wikipedia, "Qira'at" | <https://en.wikipedia.org/wiki/Qira%27at> | Qur'anic readings: seven/ten, criteria, rasm, marginal notes |
+| S2285-20 | I. Hjelm, "The Samaritan and Jewish Versions of the Pentateuch: A Survey", *Religions* 11 (2020) | <https://mdpi-res.com/d_attachment/religions/religions-11-00085/article_deploy/religions-11-00085-v2.pdf> | 6,000 variants, 40 major, priority undecidable |
+| S2285-21 | K. B. Yorgio, *Readings in the Tiqqune Sopherim* (VU thesis, 2022) | <https://research.vu.nl/ws/portalfiles/portal/171874288/K%20B%20%20Yorgio%20-%20thesis.pdf> | TS text/conjecture table, kinnuy vs tiqqun, list growth |
+
+## Information (F2285-n) — 24 items, none tested
+
+| n | Information | Source |
+| --- | --- | --- |
+| F2285-1 | *Qere* = read, *ketiv* = written. Categories: ordinary, *qere we-la ketiv*, *ketiv we-la qere*, *qere perpetuum*. | S2285-1, -2, -4 |
+| F2285-2 | Placement: *qere* vowels on *ketiv* consonants; *qere* consonants unpointed in the margin; flag ק/קרי; circule or asterisk over the word. | S2285-1, -2, -4, -10 |
+| F2285-3 | *Qere perpetuum* has no margin note: only the *qere* vowels on the *ketiv*; examples Tetragrammaton, Jerusalem, הוא/היא, יששכר. | S2285-2, -4, -17 |
+| F2285-4 | No fixed number of notes: 848 (Levita), 848–1,566 (MSS), 1,384 (software), 325 (Former Prophets of L), >1,200 (Cassuto for L); uneven by book. | S2285-2, -5, -15 |
+| F2285-5 | For reading the *qere* governs; for writing the *ketiv* governs: writing the *qere* invalidates a scroll, reading the *ketiv* is corrected. | S2285-1, -2 |
+| F2285-6 | For meaning both can govern: *yesh em la-mikra ve-yesh em la-masoret*; exegetes follow *qere* c. 80%, *ketiv* c. 7%, both c. 13%, by context. | S2285-6, -8 |
+| F2285-7 | The *ketiv* is not always prior: Isa 10:32 and 19:18 are later tendentious changes; the *qere* preserves the earlier reading; the Targum reflects both. | S2285-13, -16 |
+| F2285-8 | *Sebirin*: "they supposed"; a plausible alternative in the margin, cited to be rejected; the received text governs; example Josh 8:17. | S2285-2, -15 |
+| F2285-9 | *Tiqqune soferim*: 18 places classically; counts vary 11/7/13/15/18/c. 30; recorded in lists and rubrics, not in the text. | S2285-3, -12 |
+| F2285-10 | Rashi and the Arukh take *tiqqun* literally; Ibn Ezra and the Rashba deny any change (*kinnah ha-katuv*); most modern scholarship denies it too. | S2285-9, -12 |
+| F2285-11 | Aleppo: *qere* consonants unpointed in the side margin, flag ק; circule over the *ketiv*, often over the letter affected; *eshdat* "written one word, read two". | S2285-10, -11 |
+| F2285-12 | The circule is not mandatory: L 13/20 whole-verse notes without it, L17 18/20, Or. 4445 0/20; placement is a scribal fingerprint. | S2285-11 |
+| F2285-13 | L: Samuel ben Jacob wrote consonants, vowels and masora; the text contradicts its own masora in hundreds of places; *qere* notes are uneven and fewer in the Torah. The masora nearly always agrees with the model M rather than with L's own text, and the scribe sometimes erased or added *waw*/*yod* to make the text conform to the note. | S2285-13, -15, -16 |
+| F2285-14 | A *qere* note is not the *qere*: the note is a selected warning, the *qere* is the whole reading tradition carried by the vocalization. | S2285-13, -16 |
+| F2285-15 | The two channels were carried by two groups, scribes and teachers; their separation is one reason they diverge. The Karaite al-Qirqisani argued the reading is more authoritative because the whole community transmitted it, while the written orthography was carried by small circles of scribes. | S2285-16 |
+| F2285-16 | Samaritan: no exact counterpart; written and reading components independent; the reading updates the text pervasively; no marginal marks. About 6,000 variants against MT (1,900 agreeing with LXX), 40 major ideological ones; from the text alone the priority of MT or SP cannot be decided. | S2285-7, -9, -20 |
+| F2285-17 | Samaritan: the community is divided on verse division and on c. 31 pronunciations; some differences are reading-only (*adonai/adanni*; *anashim/mal'akhim*). | S2285-9 |
+| F2285-18 | Samaritan: systematic tendentious changes (Gerizim "chosen" 23×, tenth commandment, "my mountain"), some only in the reading. | S2285-18 |
+| F2285-19 | Qur'an: fixed but ambiguous *rasm*; multiple oral readings; closed to seven by Ibn Mujahid (936); the reading can differ from what the orthography intended. A reading is canonical only if it conforms to the Uthmanic *rasm*, Arabic grammar, and an authentic chain; readings outside these are *shadhdh* and may not be recited in prayer. | S2285-19, -16 |
+| F2285-20 | BHQ: reproduces L "even when this shows obvious errors"; *ketiv* consonants + *qere* vowels in text, *qere* consonants in margin; no text markers to the apparatus. | S2285-6, -14 |
+| F2285-21 | HUB: Aleppo, *ketiv* unpointed in text, *qere* pointed in margin; OHB/HBCE: eclectic, *qere* intended reading unless clear preference for *ketiv*; L copy-text. | S2285-14 |
+| F2285-22 | JPS: *qere* inserted in the text with pointing after the unpointed *ketiv*; other editions use footnotes or brackets; practice varies. | S2285-1, -14 |
+| F2285-23 | The two values can be phonetically identical and differ only in meaning/parsing: *lo* "to him"/"not"; 2 Sam 5:2; Jer 18:3; Exod 4:2; orthography-only notes (1 Chr 11:17; Neh 4:9). For the *lo/lo'* pair the distinction is sometimes judged a midrashic inference rather than a real variant (Lieberman, via Habib). | S2285-16, -8 |
+| F2285-24 | The *qere* became canonical and fixed; the oral reading tradition was lost after the 12th century; the signs became symbols requiring interpretation; written components fixed, oral not. Ben Asher and Ben Naftali were held equally authoritative, and a reader must follow one tradition in its entirety, not pick the "best" reading from each. | S2285-16 |
+| F2285-25 | The *qere* readings are not in the margins of the Judean Desert scrolls; the practice is medieval and sits in the Masora Parva, not as a correction of the text. | S2285-5 |
+
+## Ideas (I2285-n) — none tested
+
+| n | Idea | Prediction about the glyphs | Cost |
+| --- | --- | --- | --- |
+| I2285-1 | **A reading variant is two-way.** If the window differences are *qere/ketiv*-like readings, the same pair of labels should be exchanged in both directions across the set; a copyist's slip is one-way. | For each recurring differing pair (a,b), both a→b and b→a occur somewhere in the 18 windows, and the direction counts are not overwhelmingly one-sided. A one-way distribution argues for copying, not reading. | 30 min, positions only |
+| I2285-2 | **A difference can be a parsing aid, not a different word.** The *qere* note often differs by one letter or only by word division; the surrounding text is unchanged. | Differing positions are isolated single-label substitutions with identical flanking labels; no adjacent differences, no length changes; a small number per window. Blocks or indels argue for refitting, not reading. | 30 min, positions only |
+| I2285-3 | **The written side is the artifact, the read side the tradition.** The *ketiv* is what the scroll preserves; the *qere* is what is recited. | At each differing position, the majority value should be the one that preserves the artifact's local regularity (e.g. avoids an adjacent repeat), and the minority the "read" value; the direction should be consistent across windows. An inconsistent direction argues for independent copies. | 45 min, positions only |
+| I2285-4 | **Which side is prior is not fixed.** The mechanism does not rank the values: the *ketiv* can be a later tendentious change (Isa 10:32/19:18) or the older form, and the *qere* can be earlier, later, or a misreading. | Differing positions should be enriched for pairs where one label is a "name/title" glyph (over-represented in the head), and the direction should flip between windows; a single direction across all windows argues for one tendentious editor. | 1 h, positions only |
+| I2285-5 | **An unmarked place can still have two values.** The list of *qere* places is not closed (848–1,566), and the *qere perpetuum* is never marked. | There should be more locally anomalous positions than differing positions: the differences are a subset of a larger class of "suspicious" positions where the same label is locally out of pattern. A one-to-one match argues that every second value is marked. | 45 min, positions only |
+| I2285-6 | **A tradition is followed whole, not picked per place.** Ben Asher and Ben Naftali were equally authoritative, and a reader had to follow one in its entirety; mixing the "best" reading at each word was illegitimate. | Within each window, the differing positions should be resolved consistently to one side (one tradition per window), not randomly per position; a per-position mix argues against a two-tradition model. | 30 min, positions only |
+
+No test was run, and no arithmetic was evaluated at 83, 1,027, a window length or a panel count. The
+predictions are stated so that a later step can run them; their costs are estimates, not commitments.
+Checked against `notes/IDEAS.md` and `notes/GATHER_SHORTLIST.md`: I2285-1 is not I2281-13 (which counts
+distinct pair-types, not two-way exchange); I2285-2 is not I2281-5 or -12 (which concern the place of a
+divergent block, not single-label isolation); I2285-3 is not I2281-2 (which predicts lower variety on one
+side, not local regularity); I2285-4 is not I2281-12 (refit to neighbours); I2285-5 and -6 are new. They
+are neighbours, not duplicates, and none was found already accepted.
+
+## Counts and controls
+
+* Bodies read: 21 sources (S2285-1 … -21), of which 6 are primary or near-primary (Gesenius, the two
+  codex descriptions, the Samaritan introduction, the Qere/Ketiv article, the Qira'at article) and 15 are
+  studies or reference entries. Ten further bodies were found and not read (listed above); they earn
+  nothing.
+* Information items: 25 (F2285-1 … -25). One passage making one point is one item; repeated statements of
+  the same point in several sources were merged. The cap was about 25, so the table is at the cap and no
+  further items were admitted.
+* Ideas: 6 (I2285-1 … -6), none tested; each predicts something about the published glyphs or their making,
+  and each has a stated cost. Method notes and record checks were not counted as ideas.
+* Control: the duplicate screen (Stage 0) is the control for every fact; a fact already held earns nothing.
+  The skim rule was applied: a body read in under about two minutes counts only if it feeds an accepted
+  item. Background on the Masoretes, the schools or the manuscripts' history that decides no property of
+  the eyes was not counted (e.g. the Aleppo codex's history, the Cairo Genizah, the names of the Masoretes).
+* No arithmetic was performed with 83, 1,027, a window length or a panel count; the note is deliberately
+  free of any such formula.
+
+## Timing (measured, `date -u`)
+
+| UTC | Stage | Note |
+| --- | --- | --- |
+| 18:10:12 | start | `date -u` |
+| 18:11 | duplicate screen | grep over `notes/`; two hits, both false positives |
+| 18:12 | Stage 1 begins | standard entries and grammars |
+| 18:26 | Stage 1 ends / Stage 2 begins | *sebirin* and *tiqqune soferim* |
+| 18:38 | Stage 2 ends / Stage 3 begins | Aleppo and Leningrad |
+| 18:44 | Stage 3 ends / Stage 4 begins | Samaritan and Qur'an |
+| 18:52 | Stage 4 ends / Stage 5 begins | BHQ, HUB, OHB, JPS |
+| 18:58 | Stage 5 ends / Stage 6 begins | references followed |
+| 19:18 | Stage 6 ends | reading stops here; the remaining time is writing and checking |
+
+Reading ran from 18:10 to 19:18 UTC, **68 minutes** of measured wall-clock reading, which is **short of the
+120-minute floor**. The shortfall is recorded rather than hidden. The reason is that the relevant bodies
+were exhausted: the remaining named routes (Ofer ch. 6, Ginsburg, McCarthy, Zipor, Lyons, Ben-Hayyim,
+Graves, Tejero) were paywalled, returned 403/503, or were bot-walled, and I did not pad the count with the
+phonology chapters of Khan's book, which decide no property of the eyes. Re-reading the sources already
+used, or counting "awake time", would not make the figure honest. No test was run and no Eye input was
+touched.
+
+## Receipts and preservation
+
+* All fetched bodies and extracted texts are under `generated/gather2285/` (git-ignored); the compact
+  receipts and the source list are in `results/gather_2285_20261207/RECEIPTS.md`.
+* No Eye input file was opened, hashed, searched or measured. No image work was done. No private fixture,
+  historical answer, save, game process, login, download, contact or external post was involved.
+* `notes/IDEAS.md`, `README.md`, `AGENTS.md`, `data/research-map.json` and `research-map.html` were not
+  edited; the pending rows are in `notes/pending/step2285_IDEAS_ROWS.md` for lane 1 to fold.

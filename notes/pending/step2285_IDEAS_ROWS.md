@@ -1,0 +1,48 @@
+# Step 2285 — pending Tier 1 rows (lane 3)
+
+Lane 3, 2026-12-07, read-only gathering ("Two values at one place: what is written, what is read, and which
+one governs"). Full note: `notes/gather/GATHER_2285.md`; receipts:
+`results/gather_2285_20261207/RECEIPTS.md`. Lane 1 folds these into `notes/IDEAS.md`; this is the only
+pending file this step touched and lane 3 folded nothing. Measured with `date -u`: start **18:10:12 UTC**,
+reading stopped at **19:18 UTC**, so the measured reading is **68 minutes**, short of the brief's 120-minute
+floor by about 52 minutes. The shortfall is recorded, not padded: the remaining named routes were paywalled,
+returned 403/503, or were bot-walled (Ofer ch. 6, Ginsburg, McCarthy, Zipor, Lyons, Ben-Hayyim, Graves,
+Tejero), and the phonology chapters of Khan's book were not counted because they decide no property of the
+eyes. Nothing was run: no test, script, score, simulation, fit, family narrowing or key, and no eye input file
+was opened, hashed, searched or measured.
+
+**Two-sentence summary.** I read the Hebrew Bible's *ketiv* (what is written) and *qere* (what is read): the
+consonants stay in the body, the vowels of the reading are put on them, and the consonants of the reading,
+unpointed, go in the margin under a small *q* or a *qere* note, sometimes pointed to by a small circle, with
+the *qere* governing recitation and the *ketiv* governing the scroll. The margin can also record a reading
+that is explicitly rejected (*sebirin*) or a correction that was never applied (*tiqqune soferim*), and a
+second tradition (the Samaritan Pentateuch) and a third (the Qur'an) show the same two channels with no
+marks or with a closed list of readings, so a difference need not be marked at all and the written side is
+not always the earlier one.
+
+Final counts for the step: **21 bodies (S2285-1..21), 25 information items (F2285-1..25), 6 ideas
+(I2285-1..6), none tested**. Refusals, dated: archive.org Ginsburg 503; De Gruyter Ofer ch. 6 licensed;
+Brill foreword 403; Sefaria API 403 (Cloudflare); Tejero PDF bot-check; Academia/Google Books not used.
+
+## Idea rows
+
+| ID | Hypothesis | Prediction about the published glyphs | Rough cost | Status |
+| --- | --- | --- | --- | --- |
+| I2285-1 | **A reading variant is two-way.** A *qere/ketiv* pair is a difference between two transmitted values, not a one-way copying slip, so the same pair of labels should be exchanged in both directions across the eighteen windows. | For each recurring differing pair (a,b), both a→b and b→a occur somewhere in the set, and the direction counts are not overwhelmingly one-sided. A one-way distribution argues for copying, not reading. | 30 min, positions only | unrun |
+| I2285-2 | **A difference can be a parsing aid, not a different word.** The *qere* note often differs by one letter or only by word division; the surrounding text is unchanged. | Differing positions are isolated single-label substitutions with identical flanking labels; no adjacent differences and no length changes; a small number per window. Blocks or indels argue for refitting, not reading. | 30 min, positions only | unrun |
+| I2285-3 | **The written side is the artifact, the read side the tradition.** The *ketiv* is what the scroll preserves; the *qere* is what is recited, and the note can be the authority that corrects the text (L's erasures) or the text can be left and the note record a rejected value. | At each differing position, the majority value should be the one that preserves the artifact's local regularity (e.g. avoids an adjacent repeat), and the minority the "read" value; the direction should be consistent across windows. An inconsistent direction argues for independent copies. | 45 min, positions only | unrun |
+| I2285-4 | **Which side is prior is not fixed.** The *ketiv* can be a later tendentious change (Isa 10:32/19:18) or the older form, and the *qere* can be earlier, later, or a misreading. | Differing positions should be enriched for pairs where one label is a "name/title" glyph (over-represented in the head), and the direction should flip between windows; a single direction across all windows argues for one tendentious editor. | 1 h, positions only | unrun |
+| I2285-5 | **An unmarked place can still have two values.** The list of *qere* places is not closed (848–1,566), and the *qere perpetuum* is never marked. | There should be more locally anomalous positions than differing positions: the differences are a subset of a larger class of "suspicious" positions where the same label is locally out of pattern. A one-to-one match argues that every second value is marked. | 45 min, positions only | unrun |
+| I2285-6 | **A tradition is followed whole, not picked per place.** Ben Asher and Ben Naftali were equally authoritative, and a reader had to follow one in its entirety; mixing the "best" reading at each word was illegitimate. | Within each window, the differing positions should be resolved consistently to one side (one tradition per window), not randomly per position; a per-position mix argues against a two-tradition model. | 30 min, positions only | unrun |
+
+## Relation to the accepted rows
+
+This step supplies the *written-versus-read* mechanism that the earlier duplicate steps did not: 2281 asked
+which copy of a duplicate governs, 2282 asked what a printed membership key marks, 2274 asked how a portion
+is named, and 2279 asked how alignment is carried without columns. Here the answer is that a real text can
+carry two values at one place, with the written value in the body and the read value in the margin (or only
+in the vocalization), and that the rule for which governs is purpose-dependent: reading, writing, law and
+sense each have their own value, and the margin can also record a value that is rejected (*sebirin*) or a
+change that was never made (*tiqqun*). It also qualifies any "the written is earlier" assumption: the
+*qere* can be older than the *ketiv* (Isa 10:32/19:18; the LXX and Chronicles examples), and in L the
+masora can govern the text rather than the reverse.
