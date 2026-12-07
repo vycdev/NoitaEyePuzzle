@@ -16,8 +16,9 @@ maker's method and glyph conventions, while a dated negative bounds the assumpti
 built a cipher for the nine bodies.
 
 Clock: start **2026-12-07 21:29:55 UTC**, hard stop **2026-12-08 00:29:55 UTC**, with a 120-minute reading floor and a
-180-minute stop. The step ran in **two sessions the same day** (21:29–22:04 and 22:04–23:19 UTC); the continuation read
-until 110 minutes after the start by the wall clock, then wrote, checked, committed and pushed. Clock samples, the
+180-minute stop. The step ran in **three sessions the same day** (21:29–22:04, 22:04–22:40 and 22:33–23:15 UTC: the
+third session started from the committed note and read only new bodies, ending about 92 minutes of measured reading into
+the step, short of the continuation's 110-minute wall-clock target; the receipt states this plainly). Clock samples, the
 reading/writing split and the sources read are in
 [`CHECKPOINTS.md`](../../results/gather_2290_20261207/CHECKPOINTS.md). Reading was done on public no-login pages, one or
 two requests at a time with a generic client name; refusals are dated in the receipt. No fetched body was printed whole
@@ -39,6 +40,8 @@ typed at thirteen marked spots, each confirmed by **an eye appearing**. The make
 section "obscure ARG-ish puzzles that the community has to collaborate on to fully solve", says he wanted "at least
 someone" to find it, and records that he made the entry "a bit too easy" and later "reworked some of the hints". It
 **never mentions the alien script at all** — not how it was made, not who drew it, not whether he expected it to be read.
+Nor does his own game page: it credits the music and sound effects, names the engine (Multimedia Fusion 2) and says
+nothing about the script, the postgame or the 2024 additions (S2290-83).
 
 **1b. The continued session (same step) went back for the release-week record and sharpened three points.** First, the
 substitution was **broken the day after release**: in a 2015-04-22/23 thread a player posted whole deciphered key hints
@@ -57,10 +60,21 @@ October 2024 C++ port (which added achievements and gamepad support) eight pilla
 gold-teleporter room were found to carry letters of the **same alien alphabet** — R, G, AN, W, MC, E, YO, S — with empty
 circles set into them. Players who can read the alphabet report that the string is "gibberish when I translated it"; one
 noted that MWYA, ESA and CROWN can each be spelled from the stands (using second letters), and no one has solved what the
-arrangement is for. As of January 2025 a newer thread repeats that there is "not a single lead". So the maker has, in
-2024, shipped a **set of letter-bearing stands with empty slots and no published solution** — readable letters, no
+arrangement is for. As of January 2025 a newer thread repeats that there is "not a single lead". A third pass dated the
+object: the scales statue had stood since 2015 with **six blank pillars** beside it, and the 2024 update added two more
+pillars, "the black openings and the symbols underneath them" together (S2290-82) — the letters and the empty slots are
+one later inscription on a nine-year-old monument, and in May 2026 a 200%-completion player still writes that "nothing is
+currently known about the scales". So the maker has, in 2024, shipped a **set of letter-bearing stands with empty slots and
+no published solution** — readable letters, no
 message, still open a year later. That is the closest thing in his own work to the eye panels, and it is *not* a new
 cipher: every glyph is from the old table.
+
+**1d. Two further maker facts came from outside the guides.** He joined a fan's 100% Let's Play of the postgame for
+episodes 13–18 and gave what the player calls "a bit of hand-holding"; the player says their audience of 100–150
+"collectively failed to do the puzzle section without" it, and that "the zones were eventually patched to be a bit less
+cryptic" (S2290-76). And in December 2023 he remarked in passing that he writes "some stuff in my diary in a cipher", to
+the point that "my mind was by default in cipher state" (S2290-78): the maker composes ciphers by hand, for himself,
+outside any game.
 
 **2. The Swapper (2013) has hidden writing but no verified encoded message.** Its 23 Logs, 10 Messages from Home and 54
 Watcher entries are **English prose** placed behind fake walls; the hidden side-quest is ten consoles, cued only by the
@@ -98,7 +112,10 @@ the **same readable alphabet**, so its difficulty is arrangement and empty slots
 unkeyed symbol stream meant to be read as a long message, and the eye panels therefore remain **unprecedented in their
 own makers' practice as an unkeyed stream** — but the 2024 stands make an **unsolved, unpublicised letter construction by
 this maker ordinary rather than exceptional**. The closest precedents are a crowd-solved puzzle with a crib, an eye that
-marks coded text, and a maker who enjoys being obtuse and leaves his own riddles open.
+marks coded text, and a maker who enjoys being obtuse and leaves his own riddles open. The third session sharpened the
+maker side twice more: he will go back **nine years later** and inscribe a monument that had stood blank (the 2024 pillars
+and their empty slots), and he will sit with players and **hand-hold** a puzzle he had made too obscure (the 2016 Let's
+Play) — obscurity is a dial he turns both ways. And he writes ciphers for himself, in a diary, by hand.
 
 ## Stage 1 — duplicate screen (passed)
 
@@ -155,10 +172,26 @@ and names three easter-egg rooms ("MEGA SAD", "Nowhere", "Birthday"). These are 
 jokes, not a code.
 
 **Where the documentation lives.** The dedicated Fandom wiki has 118 pages and only the one-sentence "Alien Cypher" stub;
-its "Station Map" page says the map omits "a few hidden rooms". The encyclopaedic record (Wikipedia, launch reviews) does
-not mention the script at all; the launch-day Rock Paper Shotgun review (2015-05-01) never mentions an alien language, and
-a 2015 8 Bit Horse write-up describes only terminals and logs. The cipher is documented in **player guides and a Korean
+its "Station Map" page says the map omits "a few hidden rooms". The encyclopaedic record (Wikipedia) does not mention the script;
+the launch-day Rock Paper Shotgun review (2015-05-01) never mentions an alien language, and a 2015 8 Bit Horse write-up
+describes only terminals and logs — but Destructoid's launch-window review **does** name it ("A cryptic alien language must
+be decoded and then used to subsequently translate various clues … the amount of effort required to translate the hints …
+isn't for everyone"), so the review surface was mixed (S2290-86). The cipher is documented in **player guides and a Korean
 wiki**, not in the game's own general record.
+
+**The write-ups that are not guides (third session).** A 100% Let's Play page (2015–16) records that the developer joined
+for episodes 13–18 with commentary and that the postgame "morphs the game … to being more similar to La Mulana; riddles,
+puzzles and confusion rather than combat"; the player's 100–150-person audience "collectively failed … without a bit of
+hand-holding from the developer", and "the zones were eventually patched to be a bit less cryptic" (S2290-76). A 2016
+review reduces the postgame to "super-secret boss fights, and THEN you have to decrypt an alien language", calls the
+hidden-area hunt "supremely tedious" and advises skipping it "without a guide" (S2290-81). A 2022 player's log states the
+next task as "decode the alien language and re-check the unreadable text" (S2290-85). A 2026 completionist's thread
+inventories the chain and reports the scales room still unexplained (S2290-82); the answer there dates the pillars (six
+blank in 2015; the 2024 update added two more, the black openings and the letters). A 2026 cheat compilation is the first
+non-Steam guide found that prints the whole postgame route; it calls the symbols "literal letter inputs, not commands for a
+developer console" (S2290-75). TV Tropes' character page adds what the guides omit: the script carries a **joke**
+("bzz bzz bzz im a bee" in a hidden room) and Mwyah's true form wears "the alien symbol for the letter M on their
+forehead" (S2290-74).
 
 **The maker's own words.** The 2015-05-22 post-mortem is the only maker essay on the secret section: "I really really love
 those kinds of obscure ARG-ish puzzles that the community has to collaborate on to fully solve … I wanted to make sure
@@ -228,6 +261,11 @@ consoles behind fake walls, cued only by the achievement list; a 2013-06-01 guid
 as a hive mind and notes that "once you get all 124 orbs and head to the bridge, every Watcher in the station changes its
 dialogue after the Astronaut, Chalmers and Dennett merge with the Head Watcher."
 
+**How hidden it is, in a console guide.** TrueAchievements' walkthrough (read this session) says "the 10 hidden terminals
+… are linked to all the in-game achievements" and that the terminals "are extremely well hidden and can be almost
+impossible to find through natural game progression … hidden behind fake walls and require multiple clones to access"
+(S2290-77). The hiding is spatial; the only cue is the achievement list.
+
 **The "cipher" claim and its collapse.** The 2013-06-01 "Hidden Cipher Texts // Meaning?" thread is the only place a
 cipher is claimed. Its author says the stones give "a lengthy wodge of text" after 124 orbs, "at least 50 words each", and
 "aren't found in the story.en files"; the clue offered is the ordinary Watcher #19 line that recites the alphabet. In the
@@ -284,7 +322,11 @@ Once in Space HD, Sleepwalker) and swept the rest of the index at title level. N
 invented alphabet or a hidden message. The text-bearing games use real English: *Notepad: The Game* has the player write
 text on screen to walk on; *SIGNS-READ* is a one-trick sign puzzle; *Apocalypse Adventure* advertises "2 endings, secret
 hidden crystals" — objects. *Pencil & Paper* openly borrows Crayon Physics, which ties the two makers' early work together
-without adding a script.
+without adding a script. Two 2026 retrospectives on his **2009–10 unfinished metroidvanias** (*Below the Surface* and
+*Uncharted Planet*) show where ESA's habits came from — map, abyss, Guardian — and, for text, "the computer terminals used
+for interacting with machinery" and "reading lore text scattered about" through a photo-catalogue system (S2290-79,
+S2290-80). That lore text is **English, delivered by machines**; neither project has a script, and the articles credit
+outside tile artists, not a glyph designer.
 
 ## Stage 5 — the makers' own words
 
@@ -299,30 +341,34 @@ without adding a script.
 | ESA hint chain | **Gated hints.** 2016-02-14: "If you have done the asteroid ending, the room with 100 in it should have another hint about where to apply the crown"; 2016-05-01: the alien ending "quite literally just adds 100%" to completion, and "some of the plot flags are really obscure though and easy to miss". | [S2290-53](#sources) |
 | Swapper text | **Distribution, not cipher.** Jubert's 2013 devlog: 3,000-word script target, "around 5,000 words as we hit text lock". Harjola 2014: terminals (past), "telepathic rocks", the woman calling — "all of these things start making more sense later". Nothing on the post-ending display. | [S2290-58](#sources), [S2290-59](#sources) |
 | ESA secrets, intent | **He wanted a handful to find them.** 2015 podcast write-up: he "designed some deep hidden secrets but as the game drew closer to release he became gun shy and began to surface those secrets so that people would see them … he really wanted those secrets to be a special discovery for a handful of players"; "Icebergvania", with Fez and Braid named. | [S2290-64](#sources) |
+| ESA script as emblem | **The script labels a being.** Mwyah's true form "has the alien symbol for the letter M on their forehead", and a hidden character's line is "bzz bzz bzz im a bee" in the script. No statement on either. | [S2290-74](#sources) |
+| ESA, maker in the loop | **He joined the players.** Developer commentary on a 100% Let's Play, episodes 13–18; the player records "a bit of hand-holding from the developer" and that "the zones were eventually patched to be a bit less cryptic". No separate statement. | [S2290-76](#sources) |
+| ESA 2024 inscription | **He wrote on an old monument.** A 2026 completionist's thread: in 2015 "there were only six pillars next to it with nothing on them. The 'remaster' update released in 2024 added two more pillars, the black openings and the symbols underneath them"; in the same thread "nothing is currently known about the scales". No maker statement. | [S2290-82](#sources) |
+| Maker's own cipher | **A private habit.** 2023-12-19: "I write some stuff in my diary in a cipher and it got to the point where I was having trouble writing normal cursive because my mind was by default in cipher state". | [S2290-78](#sources) |
 
 ## Stage 6 — the table
 
 | Game (year, maker) | Hidden text? | Form | How found | Maker statement |
 | --- | --- | --- | --- | --- |
 | *Environmental Station Alpha* (2015, Teikari) | **Yes, two forms** | A fixed glyph-for-letter substitution of English (journals, riddles, boss name, later UI), used with a **bilingual crib**, a **grid that must be read in a stated direction**, and an **eye marker**; plus hidden English names/jokes in scenery and secret rooms | Eagle's bilingual sentence; four letters read off scenery; type `MWYA`, then `ESA`; community table within four days and whole sentences translated **the day after release**; hidden strings by wandering and fake walls | Supplied the Z rune twice (guide and thread) and said "Way cool!"; post-mortem explains intent and hint rework, never the script; said he would make parts "a bit obscure" after players broke it in a day; left a bug in "to make the puzzle stuff intentionally more obtuse"; gated a later hint on an ending |
-| *The Swapper* (2013, Harjola with Jubert) | **Yes, but no encoded message** | English Logs, Messages from Home and 54 Watcher lines behind fake walls; an authored post-merge dialogue change; a random-character stone display | Fake-wall exploration; ten consoles cued by achievements; 124 orbs for the merge; the "cipher" claim was never decrypted | Jubert: the changes are story-driven, "when we need them to change"; no statement on the random display; a player paraphrase says "no hidden messages, just an array of strings" |
+| *The Swapper* (2013, Harjola with Jubert) | **Yes, but no encoded message** | English Logs, Messages from Home and 54 Watcher lines behind fake walls; an authored post-merge dialogue change; a random-character stone display | Fake-wall exploration; ten consoles cued only by achievements ("extremely well hidden … almost impossible to find through natural game progression"); 124 orbs for the merge; the "cipher" claim was never decrypted | Jubert: the changes are story-driven, "when we need them to change"; no statement on the random display; a player paraphrase says "no hidden messages, just an array of strings" |
 | *Crayon Physics Deluxe* (2009; prototype 2007, Purho) | **No** | Levels, physics, level editor, user levels; a teleport trick and a purchase "secret key" | Editor and Playground; cheat page | No hidden text, so none needed; the maker's meaning device is rules plus a plain-language explanation (*The Divorce*) |
 | Hempuli's pre-2019 freeware (2002–18, Teikari) | **No** | Text games use real English; secrets are objects/levels | Game index and pages | None |
 | *Noita* itself (2019–, Nolla) — where the earlier games resurface | **Yes, letters only** | Inside the game world the earlier works appear as the **initials "E.S.A."** in the Tree and a doodle in the dark cave (the wiki calls the doodle a memorial for a band and friend); no earlier game's script is documented there | Found by digging/exploring; recorded on the community wiki | No statement found on the initials |
-| *ESA*, 2024 C++ port content | **Yes, and unsolved** | **Eight pillars** beside a scales statue carrying letters of the existing alphabet in groups (R, G, AN, W, MC, E, YO, S) with empty circles; the community can spell MWYA/ESA/CROWN from the stands and reads nothing else | Found by achievement hunting after the 2024-10-11 port; reported within six days; still "not a single lead" in January 2025 | **No statement found**; the 2024 port note lists achievements and platforms only |
+| *ESA*, 2024 C++ port content | **Yes, and unsolved** | **Eight pillars** beside a scales statue carrying letters of the existing alphabet in groups (R, G, AN, W, MC, E, YO, S) with empty circles; the statue and **six blank pillars** had stood since 2015, and the 2024 update added two pillars, the letters and the black openings together; the community can spell MWYA/ESA/CROWN from the stands and reads nothing else | Found by achievement hunting after the 2024-10-11 port; reported within six days; still "not a single lead" in January 2025 and "nothing is currently known about the scales" in May 2026 | **No statement found**; the 2024 port note lists achievements and platforms only |
 
 ## Counts
 
-**New bodies read: 61** (▲ S2290-1…-34 in the first session, S2290-47…-73 in the continuation); **already-credited
-bodies re-read: 11** (○ S2290-35…-43, -45, -46); **refused routes: 15** (✕, one row, extended). **Counted information
-items: 31.** **Unrun ideas: 8.** About twenty further Hempuli game pages were read at description level and are listed
-as background without credit; six ESA-tagged blog posts are counted once through the tag archive that links them, and
-the Steam news feed is one body of 60 items. Four earlier rows (F2290-5, -7, -8, -9) were **extended** with a
-corroborating sentence instead of being duplicated as new rows. The six rows above the twenty-five-item norm
-(F2290-26…-31) are all **dated maker or community statements**, the stated exception, and one of them (F2290-31) is the
-single most relevant body found in the whole step. Reading ran about **31 minutes** in the first session and about
-**25 minutes** in the continuation, for roughly **56 minutes** in total, short of the 120-minute floor; the receipt
-states the shortfall and its cause rather than padding it.
+**New bodies read: 78** (▲ S2290-1…-34 in the first session, S2290-47…-73 in the second, S2290-74…-90 in the third);
+**already-credited bodies re-read: 11** (○ S2290-35…-43, -45, -46); **refused routes: 15, one row** (✕, extended again
+in the third session). **Counted information items: 34** — 31 from the first two sessions plus three new rows in the
+third (F2290-32 the glyph-on-a-being, F2290-33 the 2024 inscription on a 2015 monument, F2290-34 the maker's own diary
+cipher), the rest folded into existing rows as sentences (and one, F2290-2, corrected in scope). **Unrun ideas: 9.** About twenty further Hempuli game pages were
+read at description level and are listed as background without credit; six ESA-tagged blog posts are counted once through
+the tag archive that links them, and the Steam news feed is one body of 60 items. Reading ran about **31 minutes** in the
+first session, about **25 minutes** in the second and about **38 minutes** in the third (22:34–23:12 UTC, new bodies only),
+for roughly **94 minutes** in total — still short of the 120-minute reading floor though the third session met the
+continuation's 110-minute wall-clock target before writing. The shortfall and its cause are stated rather than padded.
 
 ## Sources
 
@@ -391,6 +437,23 @@ states the shortfall and its cause rather than padding it.
 | S2290-71 ▲ | [Steam discussion, "Anyone know what the Graveyard of Buzzsaws is for?", 2016-05-11](https://steamcommunity.com/app/350070/discussions/0/357286033300351353/) | Hempuli [developer]: "I added a bunch of silly secrets in the Research Outpost update; they don't add to completion percent or otherwise affect your play but I found it fun to implement them!" |
 | S2290-72 ▲ | [Steam discussion, "Possible New Content?", 2024-10-16, 13 comments](https://steamcommunity.com/app/350070/discussions/0/4700161008287792835/) | The opening report of the eight letter-bearing pillars and empty circles, all 13 comments (the MWYA/ESA/CROWN spellings, the `tileset17alt.png` claim, the gamepad theory). |
 | S2290-73 ▲ | [Steam discussion, "What's the deal with the pillars in the temple?", 2025-01-04](https://steamcommunity.com/app/350070/discussions/0/592885445492254631/) | Both posts: the letter groups by the Lady Justice statue, "not a single lead", and the unused-controller-icon theory. |
+| S2290-74 ▲ | [TV Tropes, *Environmental Station Alpha* — Characters](https://tvtropes.org/pmwiki/pmwiki.php/Characters/EnvironmentalStationAlpha), read through the 2026-06-04 Wayback capture | The whole character page: the eagle's "Aliens Speaking English" entry ("they hint at how the alien symbols can be converted"), Mwyah's true form with "the alien symbol for the letter M on their forehead", the Bee Guy's line "bzz bzz bzz im a bee" in the script, the "Hempuli?" avatar giving messages in secret rooms, and the named easter-egg characters. |
+| S2290-75 ▲ | [Cheatbook, "Environmental Station Alpha Cheats, Secrets and Tips", Cheatbook-DataBase 2026, read 2026-12-07](https://cheatbook.de/files/environmentalstationalpha.htm) | The Crown route ("Stand beside its concealed left wall and type CROWN"), "The Stand Password: MWYA", "The Thirteen Eye Signs: ESA" ("The appearance of an eye confirms that the sign is active"), "Hidden Mechanics" ("literal letter inputs, not commands for a developer console"), and the save-editing section naming the orb entries yksi/kaksi/kolme. |
+| S2290-76 ▲ | [The Let's Play Archive, *Environmental Station Alpha* by Smite, began 2015-12-29, ended 2016-04-25, archived 2016-05-24](https://lparchive.org/Environmental-Station-Alpha/) | The whole page: the 21-part 100% run, "dev. commentary from this point on to episode 18", "We collectively failed to do the puzzle section without a bit of hand-holding from the developer", "The zones were eventually patched to be a bit less cryptic", and the postgame described as La-Mulana-like riddles. |
+| S2290-77 ▲ | [TrueAchievements, "The Swapper Achievement Guide & Road Map", read 2026-12-07](https://www.trueachievements.com/game/The-Swapper/walkthrough) | The intro, terminals and missables sections: "the 10 hidden terminals which are linked to all the in-game achievements"; "Terminals are extremely well hidden and can be almost impossible to find through natural game progression … hidden behind fake walls and require multiple clones to access". |
+| S2290-78 ▲ | [Hempuli, Mastodon post, 2023-12-19](https://mastodon.gamedev.place/@Hempuli/111605931086346445) | The whole post: "@Nifflas That's so cool! I write some stuff in my diary in a cipher and it got to the point where I was having trouble writing normal cursive because my mind was by default in cipher state". |
+| S2290-79 ▲ | [Hempuli, "Below the Surface, part 1", 2026-09-11](https://www.hempuli.com/blog/index.php?rule=id&ruleid=684) | The whole post: the 2009 unfinished metroidvania, Niklas Jansson's *Exile* redesign as its source, the tileset contributions from TIGSource users, and the map art; no invented script or hidden text. |
+| S2290-80 ▲ | [Hempuli, "Below the Surface, part 2", 2026-09-14](https://www.hempuli.com/blog/index.php?rule=id&ruleid=685) | The whole post: the 2010 *Uncharted Planet* attempt, "the computer terminals used for interacting with machinery", and "reading lore text scattered about" through the photo-catalogue — English lore text delivered by machines. |
+| S2290-81 ▲ | [Prayers to Dark Gods, "7/10/16: Environmental Station Alpha Video Game Review", 2016-07-10](https://prayerstodarkgods.wordpress.com/2016/07/10/71016-environmetal-station-alpha-video-game-review/) | The whole review: "super-secret boss fights, and THEN you have to decrypt an alien language", the "supremely tedious hidden area hunt", "randomly shooting walls", and "I'd give the secret half of the game a skip without a guide". |
+| S2290-82 ▲ | [Steam discussion, "I'd like a hint (spoilers!)", 2026-05-17](https://steamcommunity.com/app/350070/discussions/0/836124807123826654/) | The opening post's full inventory of the chain (diskette note drawings, hologram stands, four keys, the stand code, the thirteen eyes, the ghost, the ESA room, "start at the blue cross") and the replies, including "there were only six pillars next to it with nothing on them. The 'remaster' update released in 2024 added two more pillars, the black openings and the symbols underneath them", and "nothing is currently known about the scales". |
+| S2290-83 ▲ | [Hempuli, official *Environmental Station Alpha* page](https://hempuli.com/esa), read 2026-12-07 | The whole page: the store blurb, the music/SFX credits, the engine (Multimedia Fusion 2), and the devlog/press-kit links; no mention of the script, the postgame or the 2024 content. |
+| S2290-84 ▲ | [Steam discussion, "Problem with secret code (possible bug?)", 2022-03-27](https://steamcommunity.com/app/350070/discussions/0/3185740658304626551/) | The opening post and the answer: a player decodes the ancient language, reads the pedestal's hint about "four locations containing letters", guesses the last letter, types MWYA and hears "a BEEP sound effect to confirm the code was correct"; the answer points to a terminal in the unlocked area, "Shoot every possible opening, hug every wall and corner." |
+| S2290-85 ▲ | [Official *The Swapper* site, facepalmgames.com/the-swapper/, read 2026-12-07](https://facepalmgames.com/the-swapper/) | The whole page: the one-line premise, the clay-art note, the four-person credit (@facepalmgames, @ottobeing, @carlojump, @tomjubert), the blog link, the soundtrack and the review pull quotes; no mention of the Watchers' text or any hidden writing. |
+| S2290-86 ▲ | [Destructoid, "Review: Environmental Station Alpha", launch window 2015, read through the 2021-11-17 Wayback capture](https://www.destructoid.com/reviews/review-environmental-station-alpha/) | The whole review: "After finishing the initial story a ton of post-game content waits … A cryptic alien language must be decoded and then used to subsequently translate various clues"; "the amount of effort required to translate the hints, which themselves are rather vague, isn't for everyone"; "202 percent completion". |
+| S2290-87 ▲ | [Steam discussion, "Endings Guide/Documentation/Wiki entry", 2015–16](https://steamcommunity.com/app/350070/discussions/0/357284767246911935/) | The thread and replies: the poster's own comprehensive wiki entry for the endings, "a lot of stuff about this game is still in the dark and undocumented", the overlapping secret rooms and a player-made mega-map plan (visible map, "locations of the pillars, keys, signs, computers (texts), aliens"), "I had figured out the alphabet", and the "all seeing eye in the space station" ending detail. |
+| S2290-88 ▲ | [Eurogamer, "The Swapper review", 2013](https://www.eurogamer.net/the-swapper-review), read 2026-12-07 | The story and puzzle paragraphs: "concerned not so much with aliens and gadgetry, but the effects these things have on the soul"; the Braid comparison; no mention of hidden text, the Watchers' display or a cipher. |
+| S2290-89 ▲ | [PC Gamer, "The Swapper review", 2013](https://www.pcgamer.com/the-swapper-review/), read 2026-12-07 | The story and verdict paragraphs: "Delivered through the many terminals littering the space station Thebeus"; "Low-key, effective storytelling and a hyperfocus on puzzles … less is more"; no mention of hidden text or a cipher. |
+| S2290-90 ▲ | [Cheatbook, "The Swapper Cheats, Tips for Puzzles and Secrets", Cheatbook-DataBase 2026, read 2026-12-07](https://cheatbook.de/files/theswapper.htm) | The route sections and "Satellite and Solar Panel Order for Watcher Readings": the same stones give distinct Memory Log entries at different story states (27 and 28 separately; 32–37 before the final panel release; 38–43 after; then 44–51 on revisits), and "Secrets: The Ten Hidden Messages from Home". |
 | S2290-35 ○ | [Steam guide, "Alien Language Cypher", 2015-04-26](https://steamcommunity.com/sharedfiles/filedetails/?id=432988231) | Re-read whole: the table page, the Z-rune thanks, the comments, Hempuli's "Way cool!". Already S2213-10. |
 | S2290-36 ○ | [Steam guide, "Comprehensive Postgame Guide", 2015-06-04](https://steamcommunity.com/sharedfiles/filedetails/?id=455408513) | Re-read whole: the eagle, the four scenery letters, `MWYA`, the maze, `ESA` and the thirteen eye-confirmed signs. Already S2213-11. |
 | S2290-37 ○ | [Teikari, "Environmental Station Alpha – post-release thoughts", 2015-05-22](https://www.hempuli.com/blog/index.php?rule=id&ruleid=283) | Re-read whole: the secret-puzzle section and the "many eyes" caption; no mention of the alphabet. Already S2238-23. |
@@ -402,11 +465,17 @@ states the shortfall and its cause rather than padding it.
 | S2290-43 ○ | [Steam discussion, "The Swapper Official FAQ", 2013](https://steamcommunity.com/app/231160/discussions/0/846954921843520167/) | Re-read the developer-badged FAQ; no Watcher-text statement. Held in DEV_STATEMENTS. |
 | S2290-45 ○ | [Steam guide, "Alien Language Translation", 2024-02-14, updated 2024-05-26](https://steamcommunity.com/sharedfiles/filedetails/?id=3160223964) | Re-read whole: the 2024 Forest keypad, the DENIED/ACCESS leak, and the full translation of the secret ending's alien dialogue. Already S2213-13. |
 | S2290-46 ○ | Tom Jubert, "The Swapper Postmortem – What Went Right", 2013-07-19, and "… What Went Wrong", 2015-06-14, read whole 2026-12-07 | The ending design, the obscurity argument ("Why did we choose not to have a text at the end of the game which explained everything in detail?", "less was more"), the plot-hole policy and the comment thread. No cipher statement. Already S2238-49/-53. |
-| S2290-44 ✕ | `supercheats.com/pc/crayonphysicsdeluxe.htm`; `tig.fandom.com/wiki/Crayon_Physics_Deluxe`; `theswapper.fandom.com/wiki/Special:AllPages` and its `api.php`; `en.namu.wiki/w/The%20Swapper`; `en.namu.wiki/w/Environmental%20Station%20Alpha`; `forum.speeddemosarchive.com/post/the_swapper_31.html`; `destructoid.com/reviews/review-environmental-station-alpha/`; `environmentalstationalpha.wiki.gg`; `facepalmgames.com/2013/05/…` (own site now 404, Wayback capture used instead); `moddb.com/news/designing-narrative…` (Cloudflare challenge); `reddit.com/…/.json`, `old.reddit.com/…/.json`, `api.reddit.com/…` (JavaScript shell, no text); `gamefaqs.gamespot.com/pc/955725-crayon-physics-deluxe/cheats` (empty); `gamenguides.com/where-to-find-all-memory-logs-in-the-swapper` (empty) | **Refused 2026-12-07**: SuperCheats 403, TIG Fandom 403, Swapper Fandom 403 (page and API), NamuWiki 403 (both pages), SSA forum served an Anubis JavaScript challenge, Destructoid 403, ESA wiki.gg 401, facepalmgames.com 404, ModDB challenge, Reddit shells, two empty game-guide pages. All are found-not-read and earn nothing. |
+| S2290-44 ✕ | `supercheats.com/pc/crayonphysicsdeluxe.htm`; `tig.fandom.com/wiki/Crayon_Physics_Deluxe`; `theswapper.fandom.com/wiki/Special:AllPages` and its `api.php`; `en.namu.wiki/w/The%20Swapper`; `en.namu.wiki/w/Environmental%20Station%20Alpha`; `forum.speeddemosarchive.com/post/the_swapper_31.html`; `destructoid.com/reviews/review-environmental-station-alpha/`; `environmentalstationalpha.wiki.gg`; `facepalmgames.com/2013/05/…` (own site now 404, Wayback capture used instead); `moddb.com/news/designing-narrative…` (Cloudflare challenge); `reddit.com/…/.json`, `old.reddit.com/…/.json`, `api.reddit.com/…` (JavaScript shell, no text); `gamefaqs.gamespot.com/pc/955725-crayon-physics-deluxe/cheats` (empty); `gamenguides.com/where-to-find-all-memory-logs-in-the-swapper` (empty) | **Refused 2026-12-07**: SuperCheats 403, TIG Fandom 403, Swapper Fandom 403 (page and API), NamuWiki 403 (both pages), SSA forum served an Anubis JavaScript challenge, Destructoid 403, ESA wiki.gg 401, facepalmgames.com 404, ModDB challenge, Reddit shells, two empty game-guide pages. All are found-not-read and earn nothing. **Third session, 2026-12-07:** Grouvee's ESA review page (403), MobyGames credits for ESA and The Swapper (403 both), TV Tropes served directly (403; the Wayback capture was used for the Characters page), `mastodon.social/@hempuli` (404; the gamedev.place account was read through its public API instead), Steam's own discussion search for "array of strings", "gibberish" and "random text" (returned pages with no result rows, so the 2013 "array of strings" paraphrase's original post remains unfound), The Swapper has **no Fandom wiki** (the host refused and Wayback holds no captures of it), the Korean NamuWiki original (403), GameFAQs' ESA FAQ index (403), the old `hempuli.com/blogblog` ESA category (404; the migrated tag archive was read instead), and the Wayback CDX API itself (temporarily offline once, later usable). |
 
 ### Read but not counted (background)
 
 These Hempuli pages were read whole at description level but decide nothing about hidden writing: *FLICKERSTRINGS*, *MysteeriLuola Trilogy*, *Where They Once Were*, *Stumblehill*, *Masjin*, *Mekaaninen Mies*, *Moustache King Adventure*, *Beyond the Black Hole*, *Doooors*, *Once in Space HD*, *Sleepwalker*, *It'll End Tonight*, *Cloud Realm*, *Once in Space*, *Grey Room*, *Timerocketxby*, *Paradise Fort*, *Jump, Copy, Paste*, *Church Adventure*, *Officer Alfred*. Their descriptions name puzzles, jam themes, controls and art; none mentions a code, alphabet, hidden message or secret text.
+
+Two Kloonigames pages were read at listing level in the third session and decide nothing: the **Postmortems**, **Lectures** and
+**Interview** category pages (the postmortems are about *Druid Soccer* and the old prototype games, not Crayon's writing)
+and the **"20 Years of Kloonigames"** post of 2026-09-08, whose maker remarks — "I don't know if any human is reading this",
+"an act of human resistance to keep this blog running" — are about blogging to an unseeable audience, not about text inside
+a game.
 
 ## Information
 
@@ -415,7 +484,7 @@ One passage making one point is one item.
 | ID | Source | Short excerpt | Fact and relevance |
 | --- | --- | --- | --- |
 | F2290-1 | S2290-1 | "the player must uncover secrets"; 0 occurrences of alien, cipher, language or glyph in the 900-character description | ESA's **store layer does not mention the script**. The puzzle is sold as generic secrets, so the player only meets the alphabet in the postgame. |
-| F2290-2 | S2290-2 | the launch review stops at 39% and never mentions an alien language | The **launch review surface** did not report the cipher; it is a postgame feature, not part of the game's first impression. |
+| F2290-2 | S2290-2, S2290-86 | the launch review stops at 39% and never mentions an alien language; Destructoid's launch-window review: "A cryptic alien language must be decoded … the amount of effort required to translate the hints … isn't for everyone"; "202 percent completion" | **One launch review did not report the cipher** because it reviewed the campaign only; another launch-window review did name it, without the table, and called the translation effort a barrier. The documentation surface was mixed, not silent. |
 | F2290-3 | S2290-3 | "Story elements are light – involving a few computer terminals with logs" | A same-year player write-up treats the **base game** as terminals and logs and says nothing about the postgame or a script. |
 | F2290-4 | S2290-4 | "requiring simple cipher translation of an alien language" | A 2020 player calls the postgame cipher **simple translation**, matching the guides' fixed-substitution description. |
 | F2290-5 | S2290-5 | "the second hidden message (besides the George Melons one)"; "Hampuli confirmed that it's just an easter egg" | ESA contains **hidden English names and jokes** in secret rooms, and a player records maker confirmation that one is "just an easter egg". |
@@ -448,6 +517,12 @@ One passage making one point is one item.
 | F2290-30 | S2290-64 | "He designed some deep hidden secrets but as the game drew closer to release he became gun shy and began to surface those secrets so that people would see them … he really wanted those secrets to be a special discovery for a handful of players"; he calls the genre "Icebergvania" and names Fez and Braid | The maker's own account of **whether he expected his secret to be found**: he wanted a handful of players to discover it, got cold feet, and **made it easier on purpose** before release. This is the intent stated in his own words (through the host's write-up, not a transcript) and it matches the post-mortem's "made it a bit too easy". |
 | F2290-31 | S2290-72, S2290-73 | eight pillars, letters "R G AN W MC E YO S", empty circles; "the cypher looked like gibberish when I translated it"; "MWYA can be formed from pillars 5, 4, 7, 3 … C_ON, or CON"; "I haven't been able to find a single lead on this" | The maker's **newest hidden construction** (2024 port) is a set of **letter-bearing stands with empty slots**, written in the alphabet everyone can already read, with **no solution a year later**. The unsolved part is the arrangement and the slots, not the glyph values — the nearest precedent to the eye panels in the maker's own work, and one he is content to leave open. |
 
+| F2290-32 | S2290-74 | "Mwyah's true form has the alien symbol for the letter M on their forehead" | A single glyph is used as a **being's emblem or name**, outside any message. The maker's script can label an owner or character as well as spell text — the nearest thing in his work to reading a lone recurring mark as a tag rather than as a letter in a stream. |
+
+| F2290-33 | S2290-82 | "The statue was there from the beginning, but there were only six pillars next to it with nothing on them. The 'remaster' update released in 2024 added two more pillars, the black openings and the symbols underneath them"; May 2026: "nothing is currently known about the scales" | The 2024 letters and **empty slots are one later inscription on a 2015 monument** (six blank pillars at release). The maker went back and wrote on an object that had stood uninscribed for nine years, and the slots and letters are a single act. That is the closest structural precedent to a panel of glyphs with blank places — and it dates from after Noita. |
+
+| F2290-34 | S2290-78 | "I write some stuff in my diary in a cipher and it got to the point where I was having trouble writing normal cursive because my mind was by default in cipher state" | The maker **writes ciphers privately, by hand, habitually**. It is not a game and not the alien script, but it is the one statement that this maker composes ciphers himself, and the cursive remark points to a hand-written substitution rather than a machine. |
+
 **Rows extended in the continuation (no new row, to stay inside the item budget).** F2290-5 gains the "E.S.A." initials
 found inside *Noita*'s Tree (S2290-62) — the cross-game hidden text is initials, not a script. F2290-7 gains the secret
 map guide's statement that the hidden rooms "serve no real purpose other than the fun of discovering them" (S2290-55).
@@ -468,6 +543,26 @@ gains the maker's own word for such content — "I added a bunch of silly secret
 add to completion percent … but I found it fun to implement them!" (S2290-71): hidden things exist to be found, not to
 carry a message.
 
+**Rows extended in the third session (no new rows, same budget rule).** F2290-1 gains the maker's own game page: music and
+sound effects credited, the engine named, and no mention of the script, the postgame or the 2024 additions (S2290-83).
+F2290-2 is **corrected in scope**: RPS's launch review still never mentions the script, but Destructoid's launch-window
+review did name the postgame cipher and the translation barrier, so the review surface was mixed (S2290-86).
+F2290-7 gains the 2016 review's advice to "give the secret half of the game a skip without a guide" (S2290-81) and a
+2015–16 thread in which players build the map and endings documentation themselves — "a lot of stuff about this game is
+still in the dark and undocumented" (S2290-87). F2290-11
+gains the official *Swapper* site, which credits the four-person team and says nothing about the hidden terminals or the
+Watchers' display (S2290-85). F2290-14 gains the two big reviews (Eurogamer, PC Gamer), which describe the story as
+delivered through terminals and never mention hidden text or a cipher (S2290-88, S2290-89). F2290-16
+gains TrueAchievements' "extremely well hidden and can be almost impossible to find through natural game progression …
+hidden behind fake walls" (S2290-77). F2290-23 gains the cheat compilation's "literal letter inputs, not commands for a
+developer console" (S2290-75) and the 2022 player's beep-confirmed `MWYA`, guessed from "four locations containing letters"
+(S2290-84). F2290-24 gains the Bee Guy's "bzz bzz bzz im a bee" written in the script (S2290-74). F2290-30 gains the
+developer's six-episode commentary on a 100% Let's Play and the "bit of hand-holding" the audience needed (S2290-76).
+F2290-31 gains the dating: six blank pillars in 2015, two more plus the black openings and the letters in 2024 (S2290-82).
+F2290-29 gains a 2026 route guide's account: the same stones yield **distinct Memory Log entries at different story states**
+(Watchers 27/28 separately, 32–37 before the final panel release, 38–43 after, then 44–51 on revisits), so the log's
+numbering and label carry the state (S2290-90).
+
 ## Ideas (unrun; each has a prediction and a cost)
 
 None was run. Each predicts something about the published eye glyphs or how they were made; no formula is evaluated at
@@ -483,6 +578,7 @@ None was run. Each predicts something about the published eye glyphs or how they
 | I2290-6 | Both makers **flag** special text from outside it (ESA's `%%%%` data prefix; the Swapper's visible "Watcher?" label), so if the panels are flagged material, the first glyph (label 66) is that flag rather than a letter. | The shared opening should behave unlike content glyphs: it recurs at heads and at state changes, and a reading that assigns it a letter should misalign what follows. A 66 that behaves like any other letter in the interior weakens it. | 45–60 min, placement bookkeeping |
 | I2290-7 | The maker **keeps an unfair-looking irregularity on purpose** (ESA's clock numbering "started off as a bug but I left it in … intentionally more obtuse"), so a single body that breaks the group's shape is likely authored and load-bearing, not damage. | Exactly one body (or one place in the frame) should break the pattern, and the rest should depend on it — the odd body carrying the key, the address or the state. A model that explains the irregularity as a copying slip should fail on that body alone. | 45 min, reading only |
 | I2290-8 | A **readable alphabet is not a message**: in the 2024 ESA stands every letter can be read with the published table, yet no text appears, and the interest lies in the *arrangement and the empty slots*. If the eyes are the same kind of object, a correct glyph-for-letter assignment would still produce non-text. | A consistent substitution should be *statable* for the panels and should yield something that is not a message; the readable output should appear only under a rearrangement or a slot-filling, not under a better alphabet. If the panels do yield text under a plain substitution, this model is refuted. | bookkeeping only, no fitting; 1 h |
+| I2290-9 | A glyph can serve as a **being's emblem** (Mwyah's true form wears the alien M on its forehead), so the shared first glyph (66) may be an **owner's emblem or name** at the head of the text rather than its first letter. | 66 should also occur as a **lone mark outside the message bodies** (altar, sigil, album ring) in the same shape, and a reading that treats 66 as a tag should align the rest better than one that spells it; a 66 that never occurs alone weakens it. | shape and placement bookkeeping only; no fitting, no counts at 83, 1,027 or the window lengths; 45 min |
 
 ## Found, not read
 
@@ -516,21 +612,23 @@ moved, rewritten or regraded. The one 2024 keypad guide and the 2015 post-mortem
 
 ## Plain summary
 
-I read what the three makers put on screen before Noita, then went back for what the first pass missed: the release-week
-Steam threads with the maker's own replies, a fan translator, a 2015 review, the writer's devlog and blog, a 2015 podcast
-write-up and a community wiki page about Noita itself. Environmental Station Alpha has a real invented alphabet, but it
-is a simple letter-for-letter substitution of English, taught by a bilingual eagle sentence, printed by players four days
-after release and translated sentence by sentence the day after release, after which the maker said he would make parts of
-it "a bit obscure" and later admitted leaving a numbering bug in "to make the puzzle stuff intentionally more obtuse". Its
-other hidden writing is English names and jokes behind fake walls, a message hidden in a grid that must be read in a
-stated direction, and an eye that both marks the coded text and appears when a code is entered, while two letters of the
-alphabet never appear in the game at all. The Swapper's "hidden cipher" is a 2013 player's mistake: the stones show random
-characters after the ending, the authored Watcher lines are English from a roughly five-thousand-word script, they change
-at the story's head-swap, and the log labels the changed entries with a question mark. Crayon Physics Deluxe and Hempuli's
-freeware have no hidden text at all, but the same maker did add, in the 2024 port of Environmental Station Alpha, eight
-letter-bearing pillars with empty slots that nobody has solved a year later — the nearest precedent to the eyes, readable
-letters with no message — so these makers have never shipped an unkeyed stream meant to be decoded, and where they hid
-writing it was a crib, a helper, an eye marker or plain English behind a wall.
+I read what these three makers put on screen before Noita, in three sittings: release-week threads and reviews, the guides and
+wikis, the makers' own blog posts and pages, a developer-joined Let's Play, a 2022 save-guide-style cheat compilation, and a
+2023 social-media post.
+Environmental Station Alpha has a real invented alphabet, but it is a simple letter-for-letter substitution of English, taught
+by a bilingual eagle sentence, printed by players four days after release and translated sentence by sentence the day after
+release, after which the maker said he would make parts "a bit obscure", left a numbering bug in "to make the puzzle stuff
+intentionally more obtuse", supplied the missing Z rune himself and later gave a fan's 100% run "a bit of hand-holding".
+Its other hidden writing is English names and jokes behind fake walls, a message in a grid that must be read in a stated
+direction, jokes in the script, a character who wears a single alien letter as an emblem, and an eye that both marks the
+coded text and appears when a code is entered, while two letters of the alphabet never appear in the game at all.
+The Swapper's "hidden cipher" is a 2013 player's mistake: the stones show random characters after the ending, the authored
+Watcher lines are English from a roughly five-thousand-word script behind fake walls, they change at the story's head-swap,
+and the log labels the changed entries with a question mark; Crayon Physics Deluxe and Hempuli's freeware have no hidden text.
+So these makers have never shipped an unkeyed stream meant to be decoded — the closest thing is the 2024 ESA port, where the
+maker went back to a statue that had stood with six blank pillars since 2015, added two pillars, the letters and the empty
+slots in one act, and left them unsolved a year and a half later, which makes an open symbol construction by this maker
+ordinary and is the nearest precedent to the eyes.
 
 ## Receipts
 

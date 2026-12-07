@@ -13,6 +13,7 @@ predicts something about the published eye glyphs or the way they were made, not
 | I2290-6 | Both makers **flag** special text from outside it (ESA's `%%%%` data prefix; the Swapper's visible "Watcher?" label), so if the panels are flagged material, the first glyph (label 66) is that flag rather than a letter. | The shared opening should behave unlike content glyphs: it recurs at heads and at state changes, and a reading that assigns it a letter should misalign what follows. A 66 that behaves like any other letter in the interior weakens it. | Placement bookkeeping only; no counts at 83, 1,027 or the window lengths. | NOT TESTED. |
 | I2290-7 | The maker **keeps an unfair-looking irregularity on purpose** (ESA's clock numbering "started off as a bug but I left it in … intentionally more obtuse"), so a single body that breaks the group's shape is likely authored and load-bearing, not damage. | Exactly one body (or one place in the frame) should break the pattern, and the rest should depend on it — the odd body carrying the key, the address or the state. A model that explains the irregularity as a copying slip should fail on that body alone. | Bookkeeping against the published panels; no fitting. | NOT TESTED. |
 | I2290-8 | A **readable alphabet is not a message**: in the 2024 ESA stands every letter can be read with the published table, yet no text appears, and the interest lies in the arrangement and the empty slots; if the eyes are the same kind of object, a correct glyph-for-letter assignment would still produce non-text. | A consistent substitution should be statable for the panels and should yield something that is not a message; readable output should appear only under a rearrangement or a slot-filling. Text under a plain substitution refutes it. | Bookkeeping only; no fitting. | NOT TESTED. |
+| I2290-9 | A glyph can serve as a **being's emblem** (Mwyah's true form wears the alien M on its forehead), so the shared first glyph (66) may be an owner's emblem or name at the head of the text rather than its first letter. | 66 should also occur as a lone mark outside the message bodies (altar, sigil, album ring) in the same shape, and a reading that treats it as a tag should align the rest better than one that spells it; a 66 that never occurs alone weakens it. | Shape and placement bookkeeping only; no fitting, no counts at 83/1,027. | NOT TESTED. |
 
 ## Two-sentence summary for the ledger
 
@@ -23,6 +24,6 @@ eye, and reused for a grid that must be read in a stated direction; their other 
 names and initials behind fake walls or off-map. The Swapper's 2013 "hidden cipher" claim never produced a
 plaintext — the stones show random characters after the head-swap while the authored Watcher lines are English
 from a roughly five-thousand-word script — and Crayon Physics Deluxe plus Hempuli's freeware have no hidden text
-at all, so the eyes remain unprecedented as an unkeyed stream, while the maker's unsolved 2024 stands (readable
-letters, empty slots, no public solution after a year) make an open symbol construction by this maker ordinary and
-are the nearest thing in his own work to the eye panels.
+at all, so the eyes remain unprecedented as an unkeyed stream, while the maker's unsolved 2024 stands (two pillars,
+the letters and the empty slots added in 2024 to a statue that had stood with six blank pillars since 2015) make an
+open symbol construction by this maker ordinary and are the nearest thing in his own work to the eye panels.

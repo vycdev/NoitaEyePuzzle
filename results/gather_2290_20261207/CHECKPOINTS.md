@@ -25,6 +25,14 @@ All times are `date -u` readings, not file times.
 | 22:30:49 | note | 2024-stands row F2290-31, idea I2290-8, the answer's point 1c and 5 rewritten; counts reconciled to 31 items and 8 ideas |
 | 22:31:00 | checks | Manifest regenerated (382 files, 18 MB), quotes extended, pending idea rows, budget check |
 | 22:32:31 | finish | Commit `350ac93df` pushed to `origin main` after one rebase |
+| 22:33:47 | continuation 3 | Clock read; committed note, checkpoints and receipts re-read; no source re-read |
+| ~22:40 | 2 ESA | LP archive (dev commentary, hand-holding); TV Tropes Characters via Wayback (Mwyah's forehead M, the bee joke); cheatbook ESA (Crown, 13 eye signs, save keys); 2026 hint thread (six blank pillars in 2015; 2024 added two, the openings and the letters); 2022 secret-code thread (beep, four letters); 2016 review; official page; endings-documentation thread |
+| ~22:44 | 4 Hempuli | Mastodon status 2023-12-19 through the public API ("diary in a cipher"); "Below the Surface" parts 1–2 (2026-09-11/14); Kloonigames Postmortems/Lectures/Interview and the 20-years post at listing level |
+| ~22:47 | 3 Swapper | TrueAchievements walkthrough; official site; Eurogamer and PC Gamer reviews; cheatbook Swapper (Memory Log state order); Steam discussion search for three queries (no result rows) |
+| ~22:52 | 2 ESA | Destructoid launch review through the 2021 Wayback capture — **corrects F2290-2's scope** (a launch-window review did name the cipher) |
+| ~22:57 | refusals | Grouvee, MobyGames credits (both games), direct TV Tropes, mastodon.social, Korean NamuWiki and its Wayback check, GameFAQs ESA, the old `blogblog` category, one Wayback CDX outage |
+| ~23:05 | note | Third-session edits: sources 74–90, F2290-32…-34, F2290-2 corrected, seven rows extended, I2290-9, counts, summary, background |
+| ~23:15 | checks | Manifest regenerated, quotes appended, budget check, research map, commit and push |
 
 ## Reading and writing
 
@@ -36,14 +44,24 @@ touched, plus the maker's blog archive, the Steam release-week threads, five fur
 blog, a 2015 review, a 2014 interview, a 2015 podcast write-up, the Noita wiki and the 2024-pillars threads — roughly
 **25 minutes of reading**, interleaved with about **15 minutes** of second-pass writing.
 
-Measured reading across the step is about **56 minutes**, below the task's 120-minute floor and below the continuation's
-110-minute target. The shortfall is stated rather than padded. By 22:30 every named place, every item on the lane's
-not-yet-visited list and every reference met had been read; the remaining routes were refusals (fandom, wiki.gg, Reddit,
-ModDB, dead pages) or bodies already read, and the two lines of enquiry that remained open — a transcript of the 2015
-podcast audio, and any 2024–25 maker statement on the pillars — do not exist on the public web (the podcast was published
-as audio, and no developer replies appear in the ten pillar and achievement threads checked). Opening a walkthrough or a
-repeated note would have added no evidence, and no page was opened to fill the clock. No long job, test or fit was run.
-All fetched bodies stay under `generated/gather_2290/` (about 18 MB); nothing exceeded the 1 GiB deletion threshold, so
+Measured reading across the step is about **56 minutes** in the first two sessions, below the task's 120-minute floor and
+below the continuation's 110-minute target. The shortfall is stated rather than padded. By 22:30 every named place, every
+item on the lane's not-yet-visited list and every reference met had been read; the remaining routes were refusals (fandom,
+wiki.gg, Reddit, ModDB, dead pages) or bodies already read, and the two lines of enquiry that remained open — a transcript
+of the 2015 podcast audio, and any 2024–25 maker statement on the pillars — do not exist on the public web (the podcast was
+published as audio, and no developer replies appear in the ten pillar and achievement threads checked). No page was opened
+to fill the clock.
+
+**Session 3** (22:33–23:15 UTC) started from the committed note and read only bodies not already listed: a developer-joined
+Let's Play, TV Tropes' character page, two cheat compilations, four further Steam threads, a 2016 review and its 2022
+counterpart, the makers' official pages, the 2023 Mastodon status, the two 2026 *Below the Surface* posts, the Eurogamer and
+PC Gamer reviews, and a launch-window Destructoid review through Wayback; it also tried and dated eight refusals. That is
+about **36 minutes of reading** (22:34–23:10), bringing the step's measured reading to roughly **92 minutes**. The
+continuation's 110-minute wall-clock target was not reached before writing began; the last routes tried (NamuWiki via
+Wayback, GameFAQs, Steam achievement names, Kloonigames search, the "array of strings" phrase) returned refusals or nothing
+new, and no page was opened merely to fill the clock.
+
+All fetched bodies stay under `generated/gather_2290/` (about 20 MB); nothing exceeded the 1 GiB deletion threshold, so
 nothing was deleted.
 
 ## Refusals
