@@ -1,8 +1,8 @@
 # Step 2277 pending rows (lane 2) — a head-only field: what a procedure checks, and what traffic analysis got
 
 Reading-only step, three sittings, 2026-12-07. Start `date -u` **12:33:06 UTC**; first sitting closed
-13:05:49 UTC; resumed 13:06:48 UTC; third sitting 13:43:20 UTC to 14:07 UTC (closed when no further new
-body of the lane's named corner could be fetched and read, rather than by filling with re-reads). Close
+13:05:49 UTC; resumed 13:06:48 UTC; third sitting 13:43:20 UTC to 14:12 UTC (closed when no further new
+body of the lane's named corner could be fetched and read, the time going into a deeper pass instead). Close
 time and the reading total are in the note's reading record
 and in `results/gather_2277_20261207/RECEIPT.json`, both taken from `date -u`. Nothing was run: no
 test, script, score, simulation, fit, family narrowing or key; no eye input file was opened, hashed,
