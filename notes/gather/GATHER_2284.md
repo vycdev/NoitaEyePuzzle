@@ -763,9 +763,15 @@ Writing and bookkeeping measured: first sitting 17:15–17:32; second sitting fr
 sitting from about 18:23 to 18:5x — this note's revision, the receipts, the ledger row and summary, the shortlist
 line, the artifact check, the research map and the commits.
 
+*Ledger duty.* The 2280 fold and the 2281 correction (seven kept, five struck, one merged) were made in this step's
+first session and are in `notes/IDEAS.md`; this session folded the *reviewed* 2282 rows — four kept (I2282-1, -2,
+-4, -6), I2282-3 struck, I2282-5 merged into I2279-2 — deleted `notes/pending/step2282_IDEAS_ROWS.md`, and added the
+four rows to `notes/GATHER_SHORTLIST.md` below its ranked twenty. Step 2283's pending rows were left in place
+because 2283 has no review entry yet and the standing rule forbids folding an unreviewed step.
+
 *What was kept, and why.* Only compact text is committed: this note, `results/gather_2284_20261207/` (checkpoints,
 the manifest of fetched bodies with sizes and SHA-256, and the sources list) and the `.gitignore` line. The fetched
-bodies stay under `generated/gather_2284/` (about 73 MB, ignored): Carbonetti's PDF and text, the Giry and Bresslau
+bodies stay under `generated/gather_2284/` (about 83 MB, ignored): Carbonetti's PDF and text, the Giry and Bresslau
 texts, the review PDFs (including the 605-page ZGO volume), the Nivelles article and finding aid, the Passau PDF, the
 1906 BCRH volume text, Tassin's volumes I, III, IV and VI, the ORBilu chapter, the vocabulary, the DRW pages, the
 catalogue JSON, the Morelle and Telma archived pages, Sigg's Zurich article and the Aude page. The fourth sitting
@@ -773,7 +779,7 @@ added the CCM review PDF and its text, Zagni's Genoa PDF and text, the HAL recor
 page and the Ehime PDF; the fifth added the Tyndale article PDF and its text (348 KB); the sixth added one 11 KB
 Wikisource page. They are worth keeping
 because a later step on the devise, the Lotharingian corpus or the Tournai/Zurich registers would otherwise search
-for them again. Nothing was deleted: the directory is about 82 MB, far under the 1 GiB threshold.
+for them again. Nothing was deleted: the directory is about 83 MB, far under the 1 GiB threshold.
 
 *What a later step should read first.* Two gaps remain and both are named: Groß §5.3.2 "Die Legende" (pp. 213–225
 with the catalogue at 318–326) — now refused on four routes, including the author's own thesis record, which carries
