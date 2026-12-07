@@ -1,0 +1,47 @@
+Gather 2289 route receipts, all fetched 2026-12-07 UTC with "eyeloop-gather/1.0"
+Format: status  bytes  url  note
+
+200  299926  https://eprint.iacr.org/complete/            newest entry 2026/3181, last updated 2026-12-03
+404       0  https://eprint.iacr.org/2026/3182             no such paper
+404       0  https://eprint.iacr.org/2026/3195             no such paper
+404       0  https://eprint.iacr.org/2026/3210             no such paper
+200   22581  https://eprint.iacr.org/search?q=homophonic  4 results, newest 2026/646
+200  162179  https://eprint.iacr.org/search?q=classical+cipher  254 results (loose)
+200   56624  https://eprint.iacr.org/search?q=cipher+identification  28, newest 2026/1294
+200   26975  https://eprint.iacr.org/search?q=cryptogram 7 results, newest 2026/1879
+200  229208  https://eprint.iacr.org/rss/rss.xml          newest 100 by revision
+200  495439  https://export.arxiv.org/api/query?search_query=cat:cs.CR&sortBy=submittedDate&sortOrder=descending&max_results=200
+             newest 2026-12-04; 110 entries dated 3-4 Dec; none on classical/identification
+      n/a    9 further arXiv queries: all:"classical cipher", all:"cipher identification", all:cryptogram,
+             all:homophonic, ti:cipher, all:"ciphertext-only", all:nomenclator, all:undeciphered,
+             all:"deck cipher"  -> no item dated after 2026-12-02
+200  ~66000 https://api.github.com/search/repositories  twelve queries; see COUNTS.txt
+200  ~40000 https://gitlab.com/api/v4/projects?search=cipher  15 projects; ciphertools/main maintenance only
+429       0  https://codeberg.org/api/v1/repos/search?q=cipher   rate-limited, not retried
+403  189908  https://www.reddit.com/r/cryptography/new.json       blocked, not retried
+200  ~50000 https://api.stackexchange.com/2.3/questions?site=cryptography&fromdate=...  5 questions
+200  ~50000 https://api.stackexchange.com/2.3/questions?site=puzzling&fromdate=...      24 questions
+200  45333  https://raw.githubusercontent.com/Dukotah/cicada3301/HEAD/README.md
+200  77311  https://raw.githubusercontent.com/Dukotah/cicada3301/HEAD/CHALLENGES.md
+200  12022  .../round48/M1-leak-census/RESULTS.md
+200   3747  .../round48/C5-finish-line-audit/RESULTS.md
+200   2610  .../round48/C5b-crossing/VERDICT.md
+200   6138  .../liber-primus/MEASURED-CEILING.md (first 6138 bytes of 61385 read)
+200  16510  .../round41/I1-null-refit/RESULTS.md
+200  14139  .../round10/RECON-B/REGISTER.md
+200  11418  .../liber-primus/ARMADA-DOCTRINE.md
+200   3433  .../docs/OPEN-LANES.md
+200   7925  .../round43/SYNTHESIS.md
+200   6034  .../round44/SYNTHESIS.md
+200   5181  .../round45/SYNTHESIS.md
+200  11031  .../round46/SYNTHESIS.md
+200  10751  .../round47/SYNTHESIS.md
+200 1465540  .../liber-primus/LEDGER.json  426 rows; status counts in COUNTS.txt
+200    425  .../challenges/c5b_t7_gate.py lines
+200  ~24000 https://frostbyrne.github.io/short-cipher-ledger/  + /checker.html /phaistos.html /rohonc.html
+             /seraphinianus.html /khipu.html
+200  ~19000 https://raw.githubusercontent.com/Frostbyrne/short-cipher-ledger/HEAD/research/dorabella_claims.md
+200  ~54000 https://raw.githubusercontent.com/Frostbyrne/short-cipher-ledger/HEAD/research/zodiac_claims.md
+200  ~41000 https://raw.githubusercontent.com/winchxyz/zodiac-z13-z32/HEAD/README.md and REPORT.md
+200  ~16000 https://frostbyrne.github.io/beale-keysearch/
+200  264657 https://raw.githubusercontent.com/svennose/kryptos-k4-negative-space-audit/HEAD/SIDEQUESTS.md
