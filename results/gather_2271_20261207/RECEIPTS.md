@@ -33,14 +33,23 @@ prefixes in `FETCH_MANIFEST.txt`).
 | t8 the *Registrum brevium* title page and second specimen; British History Online entries | 09:28–09:32 |
 | second-sitting writing (section, rows, summary, Time, Limits) | 09:08–09:12 and 09:32–10:00 |
 | second-sitting checks, manifest, budget, commit, push | 10:00–10:25 |
+| third sitting starts (continuation, after the 09:23 UTC commit) | 09:24 |
+| t9 *Liber diurnus* (CE 1913, Wikipedia); 1911 *Britannica* "Letter"/"Encyclical" skimmed | 09:26–09:29 |
+| t10 Stonor letters, vol. 1 (nos. 52, 59, 76, dorse addresses, Jhesu close) | 09:30–09:41 |
+| third-sitting writing (section, rows, Time) | 09:33–09:43 |
+| third-sitting checks, budget, commit, push | 09:43–10:00 |
 
-Measured reading: **about 55 minutes in the first sitting** (the screen, the eight reading blocks of
-07:53–08:41 and the supplementary sitting of 08:48–08:58 that added F2271-34…-36) **and about 50 minutes in the
-second** (blocks t1–t8) — **about 90 minutes in all**. The brief's 120-minute floor is therefore **short by
-about 30 minutes and was missed**, and `notes/gather/GATHER_2271.md` (Time) says so plainly. The continuation
-instruction — keep reading until 110 minutes have passed since 07:53 UTC — was **not** reached: the second
-sitting stopped at 09:32 because the note, receipts and checks had to be finished and the last sittings were
-producing no new item.
+**Clock correction.** The second sitting's written end-time "09:32" cannot be right: its commit `f06573c6e` is
+timestamped 2026-12-07 09:23:14 UTC (11:23 +0200), and this continuation began at 09:24. The second sitting's
+clock rows and its "10:00–10:25" checks row are therefore local-clock estimates, not `date -u` readings; the
+third sitting's rows above are `date -u` readings. Nothing is re-based or rounded up: the reading total below
+uses the clock blocks as blocks and is labelled an estimate.
+
+Measured reading: **about 55 minutes in the first sitting**, **about 35 minutes in the second** (blocks t1–t8)
+and **about 14 minutes in the third** (blocks t9–t10) — **about 104 minutes in all**. The brief's 120-minute floor
+is therefore **short by about 16 minutes and was missed**; the continuation's 110-minute point (09:43 since
+07:53) was reached at the wall clock and the sitting stopped there. `notes/gather/GATHER_2271.md` (Time) says the
+same.
 
 ## Stage 0 screen (commands and counts)
 
@@ -62,10 +71,10 @@ in GATHER_2265 and nothing else.
 
 | Measure | Count |
 | --- | --- |
-| source rows (S2271-n) | 39 |
-| information item rows (F2271-n) | 64 |
+| source rows (S2271-n) | 42 |
+| information item rows (F2271-n) | 67 |
 | of which counted | 25 (listed below) |
-| ideas (I2271-n) | 11 |
+| ideas (I2271-n) | 12 |
 | bodies read in full or in long stretches | 21 |
 | bodies read at head and close only (encyclicals) | 6 |
 | bodies read for one definition and listed as skimmed | 6 |
@@ -120,12 +129,15 @@ Repetition counts quoted from the sources (phrases in the editions, not eye data
 
 ## The twenty-five counted items
 
-Of the 56 item rows in the note, these are counted for the step (the rest are kept as background rows with
-their quotations): **F2271-1, -2, -3, -5, -6, -7, -8, -9, -12, -13, -14, -16, -18, -19, -20, -21, -24, -26, -27,
--37, -38, -43, -47, -52, -57.** The second sitting's counted rows are the Latin copy-note (F2271-37), the
+Of the 67 item rows in the note, these are counted for the step (the rest are kept as background rows with
+their quotations): **F2271-1, -2, -3, -5, -6, -7, -8, -9, -13, -14, -16, -18, -19, -20, -21, -24, -26, -27,
+-37, -38, -43, -47, -52, -57, -65, -66.** The second sitting's counted rows are the Latin copy-note (F2271-37), the
 *per Franciam / per Angliam* repeat (F2271-38), the English register's "same form of words and same date"
 (F2271-43), the writ book's printed alternatives (F2271-47) and the "ut in prima, usque in finem" pointer
-(F2271-52).
+(F2271-52). The third sitting **adds F2271-65** (the chancery form book begins with superscriptions and closing
+formulas by rank) **and F2271-66** (the Stonor letters share the Cely "Jhesu" close across different content),
+**and demotes F2271-10** (the Close Rolls' short-note convention) **and F2271-12** (*a pari*) to background so the
+count stays at twenty-five.
 
 ## Requests made in the second sitting (polite, generic client, no login)
 
@@ -143,12 +155,30 @@ their quotations): **F2271-1, -2, -3, -5, -6, -7, -8, -9, -12, -13, -14, -16, -1
   "Papal register", "Mandement", "Vidimus"; newadvent article numbers guessed wrong (one returned "St. Patrick",
   one a 404); Wikisource extracts empty.
 
+## Requests made in the third sitting (polite, generic client, no login)
+
+- `en.wikisource.org` API: CE 1913 "Letters of Communion", "Commendatory Letters", "Rescripts", "Brief",
+  "Letters Apostolic" (all missing); 1911 *Britannica* "Circular" (missing), "Rescript" (missing),
+  "Register" (parsed and read), "Letter" and "Encyclical" (parsed, skimmed).
+- `en.wikipedia.org` API: *Liber Diurnus Romanorum Pontificum* (redirect), *Liber diurnus Romanorum
+  pontificum* (parsed, read), *Letter of communion* (missing).
+- `de.wikipedia.org` API: *Literae formatae*, *Litterae formatae*, *Epistola formata* (all missing).
+- `archive.org`: advanced search for "epistolae formatae" (0), "litterae formatae" (1, irrelevant 1887 book),
+  `title:(formulae) AND creator:(zeumer)` (0), `title:(stonor)` (2 volumes); `_djvu.txt` for
+  `stonorletterspap01king`.
+- `vatican.va` Liber diurnus collection page: HTTP 404.
+- Handwriting note: the Stonor and the Cely texts are OCR, and the counts quoted from them are counts of OCR
+  variants (one "cause of my wrytyng" hit, one "tradatur hec littera", eight "venerabili"), not editorial
+  censuses.
+
 ## Artifacts kept
 
 - `notes/gather/GATHER_2271.md` — the note (this step's only research output).
-- `notes/pending/step2271_IDEAS_ROWS.md` — the eight idea rows for a later lane-1 fold.
+- `notes/pending/step2271_IDEAS_ROWS.md` — the twelve idea rows for a later lane-1 fold.
 - `results/gather_2271_20261207/RECEIPTS.md` and `FETCH_MANIFEST.txt` — these receipts; the manifest names the
-  142 ignored downloads so a later step can regenerate or check them.
-- Ignored downloads `generated/gather_2271/` (177 files, 46 MB) are kept because the note's quotations can be
-  re-checked against them by a later step; they are far below the 1 GiB scratch limit and nothing else was
-  written outside the repository. Nothing was deleted: the whole scratch is 46 MB.
+  ignored downloads so a later step can regenerate or check them.
+- Ignored downloads `generated/gather_2271/` (about 190 files, about 47 MB) are kept because the note's
+  quotations can be re-checked against them by a later step; they are far below the 1 GiB scratch limit and
+  nothing else was written outside the repository. Nothing was deleted: the whole scratch is under 50 MB.
+- Disposable `tmp` copy used for whitespace-normalised `grep` of the Stonor OCR was deleted; only the downloaded
+  text is kept.

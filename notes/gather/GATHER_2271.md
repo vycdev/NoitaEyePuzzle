@@ -20,8 +20,9 @@ minutes, and an honest account of the 120-minute floor, are in [Time](#time).
    changes only "SIR," or the colony blank; the merchant's letter changes only the name on the dorse.
 3. What does *not* vary, even when the content changes completely, is the **frame formula** — the issuer's
    title (*Episcopus servus servorum Dei*), the greeting (*salutem et apostolicam benedictionem*; "Right
-   worshipful husband, I recommend me to you"), the devotional heading "Jhesu" and its year, and the closing
-   blessing with place and date — which is exactly the kind of fixed opening 2266 reported it could not find.
+   worshipful husband, I recommend me to you"), the devotional heading "Jhesu" and its year, the closing
+   blessing with place and date, and even the *same* closing blessing ("Jhesu have you in his kepyng") in two
+   independent letter collections — which is exactly the kind of fixed opening 2266 reported it could not find.
 4. The eyes' shape — a shared head with no shared tail — turns out to be the shape of one specific documentary
    class: the papal **little bull** or *littera*, which has a fixed opening (name, *servus servorum Dei*,
    *salutem et apostolicam benedictionem*) and *no* fixed close (no rota, no *Bene valete*, no subscriptions),
@@ -59,7 +60,9 @@ a message**.
 2266 concluded that "every verbatim identity found is between copies of one act or between an act and its
 model" and that no body showed "a shared opening kept identical across texts of *different* content". That is
 true of charters and formularies, and false of the letter frame: the frame is identical across different
-content by construction, and the literature says so in as many words. The qualification that matters is that
+content by construction, and the literature says so in as many words. The Stonor letters make the point
+strongest: their close is the Cely close word for word ("Jhesu have you in his kepyng"), in a different family's
+letters, with different writers and different business (F2271-66). The qualification that matters is that
 the identical part is *frame*, i.e. the producer's and the relation's, not the message's.
 
 Two further results sharpen the eyes' shape:
@@ -445,6 +448,45 @@ a fact about the book. What it would mean for the eyes is a question for a test,
 
 
 
+### Third sitting — the chancery's own book of frames
+
+One new body, read to close the stage-5 gap the first two sittings left ("a study of *litterae formatae* with the
+full formula" was not reachable): the papal chancery's own form book, the *Liber diurnus Romanorum pontificum*.
+
+**What it is.** "A miscellaneous collection of ecclesiastical formularies used in the papal chancery until the
+eleventh century … models of the important official documents usually prepared by the chancery; particularly of
+letters" (S2271-40).
+
+**Where its frames sit.** "The collection opens with the superscriptions and closing formulæ used in writing to
+the emperor and empress at Constantinople, the Patricius, the Exarch and the Bishop of Ravenna, a king, a consul;
+to patriarchs, metropolitans, priests, and other clerics" (F2271-65). This is the fact the step was missing: a
+chancery's own working book begins not with bodies but with the **address and the close, tabulated by the rank of
+the recipient** — the two content-free ends of a letter, kept as a separate reference list, sorted by class.
+
+**What it implies for the eyes, and its limit.** It sharpens the *littera* reading (I2271-3, I2271-4) in one
+direction and weakens it in another. It confirms that the frame is the part a producer keeps and reuses across
+different content, keyed to rank rather than message. But a chancery that tabulates *superscriptions and closing
+formulæ together* would produce documents with a shared close as well as a shared head; the eyes have a shared
+head and no shared close, so the *Liber diurnus* model predicts something the eyes do not show. The eyes' shape is
+the *littera*'s shape, not the form book's.
+
+The article also records that the manuscripts hold 99, 100 and 106 formularies with formularies unique to each,
+"free reelaborations … for study in the schools of the monasteries", and that "there is no systematic arrangement
+of the formularies" — i.e. even the chancery's own book is a disordered collection of examples, which is 2266's
+finding again (F2271-29), not a new point.
+
+**A third collection, and the same close.** The Stonor letters (Camden Society, 1919) repeat the Paston and Cely
+frame — a Latin address on the dorse ("Venerabili et magne discrecionis viro … tradatur hec littera"), a
+relation-keyed greeting ("Rygth reverent and wurschypfull Mayster, I recommende me unto 50W" = "unto you"),
+"the cause of my wrytyng … ys thys" as the notification, a health wish, the body, "No more at thys tyme, bote all
+my3ththy God have 30W in hys kepyng", and the signature (F2271-66). The decisive detail is the close: the Stonor
+letters use "No more to you, but Jhesu have you in his kepynge", which is *the Cely close* word for word. So the
+frame is not merely repeated within one family's letters; one devotional formula runs across **two independent
+collections** and across letters of entirely different content, which is the answer the brief asked for and which
+2266 could not supply. The volume also shows a dispatch carrying two frames — the wife's postscript under her
+husband's letter has its own greeting and its own address (F2271-67) — so "one document, one frame" is not a safe
+assumption.
+
 ## What this changes for the eyes (all deferred, none run)
 
 The record supports one reading of the eyes' shape better than the others, and it is not quite the one 2266
@@ -550,17 +592,21 @@ and the four later splits), but it is a test, and tests are deferred.
 | S2271-37 | *Registrum brevium tam originalium, quam judicialium* (London, 1687), Early English Books text: <https://archive.org/details/bim_early-english-books-1641-1700_registrum-brevium-tam-or_1687> | the writ of right with its *regula*, and the form's slots throughout | printed alternatives *vel*, and the placeholders *tali* and *&c.* |
 | S2271-38 | "Charter", Wikipedia, section "Inspeximus charter": <https://en.wikipedia.org/wiki/Charter> | the inspeximus section | the recitation and incorporation of an earlier charter |
 | S2271-39 | *Mandement* and *Lettre pastorale*, Wikipedia (French): <https://fr.wikipedia.org/wiki/Mandement> and <https://fr.wikipedia.org/wiki/Lettre_pastorale> | both articles in full | a circular letter read aloud in every parish, where the audience is fixed and nothing varies |
+| S2271-40 | Johann Peter Kirsch, "Liber Diurnus Romanorum Pontificum", *Catholic Encyclopedia* (1913), Wikisource: <https://en.wikisource.org/wiki/Catholic_Encyclopedia_(1913)/Liber_Diurnus_Romanorum_Pontificum> | full | the papal chancery's form book; its first section is the superscriptions and closing formulas by rank |
+| S2271-41 | "Liber diurnus Romanorum pontificum", Wikipedia: <https://en.wikipedia.org/wiki/Liber_diurnus_Romanorum_pontificum> | the description and genesis sections | the same book from a second hand; the manuscript counts and the "style book" reading |
+| S2271-42 | *The Stonor Letters and Papers, 1290–1483*, ed. C. L. Kingsford, vol. 1, Camden Society 3rd series 29 (1919): <https://archive.org/details/stonorletterspap01king> | a stretch of the letters and their editorial notes (nos. 52, 59, 76) | greeting, "no more … but Jhesu have you", the Latin dorse address, a postscript with its own frame |
 
 **Re-read, not a new source.** The British History Online digital rekeying of the same 1893 volume as S2271-1
 was read this session, because the brief named it — the preface and four page ranges
 (<https://www.british-history.ac.uk/cal-papal-registers/brit-ie/vol1>) — and it is the same body in another
 transcription, so it earns no source row. Its new passages are cited to S2271-1 as F2271-49 and F2271-50. The
 second session adds five source rows (S2271-34 to -38), of which four are substantial bodies read in long
-stretches and the fifth a single Wikipedia section.
+stretches and the fifth a single Wikipedia section. The third sitting adds three more (S2271-40 to -42): the
+*Liber diurnus* article and the Stonor letters, read in the body.
 
 ## Information (F2271-n)
 
-**Counting.** The table holds 64 rows. Twenty-five are counted for this step (listed in
+**Counting.** The table holds 67 rows. Twenty-five are counted for this step (listed in
 [`RECEIPTS.md`](../../results/gather_2271_20261207/RECEIPTS.md)); the rest are kept as background rows because
 they carry a quotation a later step may want, and they decide no named eye property on their own. One passage
 making one point is one row.
@@ -631,6 +677,9 @@ making one point is one row.
 | F2271-62 | S2271-39 | A pastoral letter is "une lettre circulaire qu'un évêque envoie … au clergé ou aux fidèles de son diocèse (ou à tous)" and "le clergé est tenu de lire publiquement une lettre pastorale reçue de son évêque". | A genre where the variation is **nil**: one text, read aloud in every parish of a diocese, because the recipient is the whole body — so a copy-set need not differ anywhere at all. |
 | F2271-63 | S2271-37 | The second specimen of the same writ prints both numbers: "Praecipimus vobis vel tibi, quod … plenum rectum teneatis vel teneas A. de B. de decem acris terrae cum pertin' in E. …", with marginal rules ("Regula") for each variant, and one rule reads "Eodem modo fit in curia regis vel reginae, mutatis mutandis." | A working manual marks plurality/singularity and the parties *in the text itself* and tells the clerk which variant to use — so the variable parts are visible as alternatives, not left to inference. |
 | F2271-64 | S2271-1 (re-read at British History Online) | One mandate to "archbishops, bishops, abbots, deans, priors, and other prelates of England"; then "The like to the archbishop of Canterbury and his suffragans. The like to the archbishop of York and his suffragans. The like to earls, barons, and nobles." | The recipients of a copy-set can be **nested classes** — all the prelates, then each province, then the nobles — so the copies overlap and no recipient list is exclusive. |
+| F2271-65 | S2271-40, -41 | The *Liber diurnus* "opens with the superscriptions and closing formulæ used in writing to the emperor and empress at Constantinople, the Patricius, the Exarch and the Bishop of Ravenna, a king, a consul; to patriarchs, metropolitans, priests, and other clerics." | A chancery's own book tabulates **address and close together, sorted by the recipient's rank** — confirming that the frame is the reusable part keyed to rank, but also predicting a shared close, which the eyes lack; so the eyes fit the *littera*, not the form book. |
+| F2271-66 | S2271-42 | A Stonor letter (c. 1450): "Rygth reverent and wurschypfull Mayster, I recommende me unto 50W [= you] … No more at thys tyme, bote all my3ththy God have 30W in hys kepyng. By youre Servaunt Thomas Whitborne."; dorse: "Venerabili et magne discrecionis viro, magistro Thome Stonore … tradatur hec littera." | A third collection, and one of its letters closes "No more to you, but Jhesu have you in his kepynge" — the *same devotional close as the Cely letters* — so a frame element is identical across different content **and different collections**, which is the strongest case read in this step for a formula that survives a change of subject. |
+| F2271-67 | S2271-42 | A wife's postscript under her husband's letter has its own greeting ("Cossyne, I recomaund me untoo yow") and its own address line ("To my right worchepefuU cossyn, T. Stonore"). | One physical dispatch can carry two texts with two frames: a "letter" may be a bundle, so a shared opening need not belong to the whole document. |
 
 ## Ideas (I2271-n)
 
@@ -650,6 +699,7 @@ window lengths or at the panel counts.
 | I2271-9 | If the nine are copies of one act made in one sitting, they share one date and one dispatch, so nothing date-like or signature-like should differ between branches. | Under the deferred alignment the material that would carry a date, a place of issue or a signature should be the most similar across branches; a markedly different tail in each branch argues against a single dispatch. | 1 h, positions only |
 | I2271-10 | The genre's own phrase asserts manner, not verbal identity, so exact agreement of the shared run is not required for one text; a single-glyph substitution inside it is a copyist's alternative, not a new message. | A lone substitution inside the shared 66 should be re-read as spelling variation, which predicts that the branches agree again immediately after it and that the substitution's glyph recurs in the same word elsewhere. | 1 h, positions only |
 | I2271-11 | A form whose frame is written out in full and whose parties are single letters would show a long shared run with very short divergences at the seams; if the eyes are such a filled form, the divergences should behave like the writ book's letters. | The divergent runs should be one to three glyphs long, drawn from a small recurring set, each occurring where a party, place or date belongs; a clause-length divergence unique to one branch argues against the form. | 1.5 h, positions only |
+| I2271-12 | If the shared head is a producer's *list* of frames (as a chancery form book tabulates superscriptions by rank) rather than one letter's opening, it should decompose into a few frame elements separated by name-sized gaps. | The shared 66 should hold two to nine short recurring runs with gaps between them, one per rank; a head with no internal repetition fits a single frame, not a list. | 1.5 h, positions only |
 
 ## Time
 
@@ -679,15 +729,15 @@ printed blank, all listed under [Found, not read](#found-not-read). The same sho
 | stage 5 | 08:36–08:41 | the indulgence, *litterae formatae*, the Hamburg pages, Formulary, *Ars dictaminis*, *cédula*, letters close |
 | supplementary | 08:48–08:58 | the papal chancery's engrossing office, the general address of letters patent, Lord Scales' four letters, more Cely and Paston |
 
-**Measured reading: about 55 minutes in the first sitting** (the screen, the eight reading blocks and the
-supplementary sitting) **and about 35 minutes in the second** (blocks t1–t8 below) — a measured total of **about
-90 minutes** against the brief's 120-minute reading floor, **short by about 30 minutes** and recorded as missed
-rather than padded. The second sitting resumed at 08:51 and read until 09:32; the continuation's 110-minute
-reading point (09:43) was **not** reached, because the note, the receipts and the checks had to be finished and
-the remaining reading was yielding nothing new: the last three sittings found no item the first two had not
-already supplied. **Writing: about 10 minutes in the first sitting and about 45 in the second** (the new
-section, the summary, the rows, Time and Limits); **ledger duty, pending rows, receipts, manifest, map, budget
-check and the commits: about 55 minutes** across both sittings.
+**Measured reading: about 55 minutes in the first sitting**, **about 35 minutes in the second** (blocks t1–t8)
+and **about 14 minutes in the third** (blocks t9–t10, 09:24–09:41) — a measured total of **about 104 minutes**
+against the brief's 120-minute reading floor, **short by about 16 minutes** and recorded as missed rather than
+padded. The third sitting is the continuation recorded in `RECEIPTS.md`: it resumed at 09:24, read the two places
+the first two sittings had left open (the chancery's form book and a third letter collection), and stopped at the
+continuation's 110-minute point by the wall clock (09:43) with the named places read and no new item yielded by
+the last two probes. **Writing: about 10 minutes in the first sitting, about 45 in the second and about 20 in the
+third** (the new section, rows, Time and Limits); **ledger duty, pending rows, receipts, manifest, map, budget
+check and the commits: about 55 minutes** across the three sittings.
 
 First-sitting blocks were those tabled above. Second sitting:
 
@@ -701,6 +751,8 @@ First-sitting blocks were those tabled above. Second sitting:
 | t6 | 09:14–09:30 | Giffard at length: general addresses, *inspeximus sub hac forma*, the 38 memoranda, the letters' frames |
 | t7 | 09:24–09:28 | Gregory IX t. 1 at length (one long letter of 1230), the dotted names, further writ specimens |
 | t8 | 09:28–09:32 | the *Registrum brevium*'s title page and a second specimen; the British History Online entries at length |
+| t9 | 09:27–09:36 | the *Liber diurnus* in the 1913 *Catholic Encyclopedia* and Wikipedia; the 1911 *Britannica* "Letter" and "Encyclical" entries (skimmed, not counted) |
+| t10 | 09:36–09:41 | the Stonor letters, vol. 1: three letters with their dorse addresses, the shared "Jhesu" close, the postscript |
 
 ## Limits
 

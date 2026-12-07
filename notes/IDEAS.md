@@ -2,15 +2,18 @@
 
 **Daily summary, 2026-12-07 (step 2271, lane 1).** I went to the place where one text is actually sent to many
 people — the calendars of the papal registers and the English Close Rolls, then the Latin registers of Gregory
-IX themselves, an English archbishop's register, a 1687 book of writ forms, the encyclical and the circular
-letter, two fifteenth-century family letter collections, and the 1768–1783 American circulars — and asked which
+IX themselves, an English archbishop's register, a 1687 book of writ forms, the papal chancery's own form book,
+the encyclical and the circular letter, three fifteenth-century family letter collections, and the 1768–1783
+American circulars — and asked which
 parts stay the same and which change. What changes is the address, the greeting, and now and then a short slot
 inside the body (a name, a place, a sum, a number of carts, or the word "your"), and the records say so in their
 own words: the Latin note is "in eundem modum scriptum est", which means the writing was done in the same
 manner, not that the words are identical, and a register short of room points back at the shared text ("ut in
 prima, usque in finem") instead of writing it out again. What does not change, even when the subject changes
 completely, is the frame — the issuer's title, the greeting, the "Jhesu" heading with its year, the blessing
-with place and date — and that frame is tied to a rank or a relation, never to a message. The one letter class
+with place and date — and that frame is tied to a rank or a relation, never to a message; the Stonor letters
+even close with the Cely letters' own "Jhesu have you in his kepyng", in a different family and a different
+collection. The one letter class
 with the eyes' shape, a fixed head and no fixed close, is the papal "little bull", which has no rota, no Bene
 valete and no subscriptions, while a working form keeps its frame word for word and turns every party into a
 single letter. Nothing readable appeared, nothing was decrypted, and no eye file was opened; the next step is to
@@ -20,11 +23,12 @@ refreshed with this step's cheap ones.
 # Step 2271 — one text, many recipients
 
 Reading only. Full note with links, quotations and read scope: [GATHER_2271](gather/GATHER_2271.md); receipts in
-`results/gather_2271_20261207/`. **39 source rows, 64 information item rows (25 counted) and 11 unrun ideas**
-in the note; 12 Tier 1 rows below. The step ran in two sittings on the same day: the first read the calendars,
+`results/gather_2271_20261207/`. **42 source rows, 67 information item rows (25 counted) and 12 unrun ideas**
+in the note; 12 Tier 1 rows below. The step ran in three sittings on the same day: the first read the calendars,
 the encyclical, the letter collections, the American circulars and the forms; the second read the Latin
 registers of Gregory IX, Archbishop Giffard's register, the 1687 *Registrum brevium* and the inspeximus
-definition. Nothing was run and no eye input was opened, hashed, searched or measured.
+definition; the third read the papal chancery's form book (*Liber diurnus*) and the Stonor letters. Nothing was
+run and no eye input was opened, hashed, searched or measured.
 
 The answer in one line: **when one text goes to many recipients the variants sit in the address and the greeting
 (and, where the business is per-recipient, in a short slot inside the body), the body is one text, and the close

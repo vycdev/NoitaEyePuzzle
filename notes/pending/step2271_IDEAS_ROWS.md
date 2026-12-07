@@ -3,7 +3,7 @@
 Reading-only step, 2026-12-07. Nothing was run: no test, script, score, simulation, fit, family narrowing or
 key, and no eye input file was opened, hashed, searched or measured. The full note with sources, quotations and
 what was not read is in `notes/gather/GATHER_2271.md`; receipts are in `results/gather_2271_20261207/`. The
-eight ideas below are unrun and stay in the reading lane. None names a glyph value and none evaluates a number
+twelve ideas below are unrun and stay in the reading lane. None names a glyph value and none evaluates a number
 at 83, at 1,027, at the window lengths or at the panel counts.
 
 **Two-sentence summary for the ledger.** When one text is sent to many recipients, the records read here vary it
@@ -29,9 +29,12 @@ register short of room points at the shared text ("ut in prima, usque in finem")
 | I2271-9 | If the nine are copies of one act made in one sitting, they share one date and one dispatch, so nothing date-like or signature-like should differ between branches. | Under the deferred alignment, the material that would carry a date, a place of issue or a signature should be the most similar across branches; a markedly different tail in each branch argues against a single dispatch. | 1 h, positions only | unrun |
 | I2271-10 | The genre's own phrase asserts manner, not verbal identity, so exact agreement of the shared run is not required for one text; a lone substitution inside it is a copyist's alternative, not a new message. | A lone substitution inside the shared 66 should be re-read as spelling variation, which predicts that the branches agree again immediately after it and that its glyph recurs in the same word elsewhere. | 1 h, positions only | unrun |
 | I2271-11 | A form whose frame is written out in full and whose parties are single letters would show a long shared run with very short divergences at the seams; if the eyes are such a filled form, the divergences should behave like a writ book's letters. | The divergent runs should be one to three glyphs long, drawn from a small recurring set, each occurring where a party, place or date belongs; a clause-length divergence unique to one branch argues against the form. | 1.5 h, positions only | unrun |
+| I2271-12 | If the shared head is a producer's *list* of frames (as a chancery form book tabulates superscriptions by rank) rather than one letter's opening, it should decompose into a few frame elements separated by name-sized gaps. | The shared 66 should hold two to nine short recurring runs with gaps between them, one per rank; a head with no internal repetition fits a single frame, not a list. | 1.5 h, positions only | unrun |
 
-Sources for these rows: `notes/gather/GATHER_2271.md` rows S2271-1…-38, F2271-1…-56, I2271-1…-11. The second
+Sources for these rows: `notes/gather/GATHER_2271.md` rows S2271-1…-42, F2271-1…-67, I2271-1…-12. The second
 sitting (07:53 + continued, 2026-12-07) added S2271-34…-38 and F2271-37…-56: the Latin copy-note *in eundem
 modum scriptum est* in Gregory IX's registers, the register's pointers ("ut in prima, usque in finem", "etc. ut
 supra"), Giffard's English register (*sub eadem forma et data*; "salutem etc."), the 1687 *Registrum brevium*
-with its printed alternatives and letter-slots, and the inspeximus definition.
+with its printed alternatives and letter-slots, and the inspeximus definition. The third sitting added
+S2271-40…-42 and F2271-65…-67: the *Liber diurnus* form book, and the Stonor letters, whose close is the Cely
+close word for word across different content and a different collection.
