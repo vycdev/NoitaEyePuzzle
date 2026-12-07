@@ -1,9 +1,9 @@
 # Step 2275 pending rows (lane 2) — authenticators and labels
 
-Reading-only step, 2026-12-07, two sittings. Start `date -u` **10:22:13 UTC**; part 1 reading closed
-**10:41**; part 2 ran **10:46–11:30** and closed shortly after. Measured reading is about 49 minutes and the whole step 68 minutes of
-wall clock, short of the brief's 120-minute floor and the continuation's 12:12 target; the note
-states the shortfall rather than padding the clock.
+Reading-only step, 2026-12-07, three sittings. Start `date -u` **10:22:13 UTC**; part 1 reading closed
+**10:41**; part 2 ran **10:46–11:30**; part 3 (this session) ran **11:33:26–11:44**. Measured reading
+is about 60 minutes and the whole step about 88 minutes of wall clock, short of the brief's 120-minute
+floor; the note states the shortfall rather than padding the clock.
 Nothing was run: no test, script, score, simulation, fit, family narrowing or key, and no eye input
 file was opened, hashed or searched. No shared file was edited: `notes/IDEAS.md`,
 `notes/GATHER_SHORTLIST.md`, `README.md`, `AGENTS.md`, `data/research-map.json` and
@@ -13,32 +13,35 @@ note was touched.
 Stage 0 screened the twelve required terms; the only prior coverage was 2272's SOE authenticator
 (F2272-103), 2214's poem-code duress and 2272's call-sign traffic analysis, with no body anywhere on
 identification friend-or-foe, challenge–reply, message authentication codes, signature tunes or test
-phrases. The continuation screened ten further terms: `Kenngruppe` and `numbers station` are already
-2272's, `test key` appears only in an unrelated work note, and the rest were new. One disclosure: the
-continuation fetched 2272's own body S2272-1 by mistake, did not count it, and says so in the note.
+phrases. The first continuation screened ten further terms: `Kenngruppe` and `numbers station` are
+already 2272's, `test key` appears only in an unrelated work note, the rest were new. One disclosure:
+the first continuation fetched 2272's own body S2272-1 by mistake, did not count it, and says so in the
+note.
 
-Counts for the journal line: **36 sources / 35 information rows printed / 25 counted / 10 ideas**
-(plus 21 further facts noted but not counted).
-Ten of the first sitting's counted rows are demoted (marked `*`) to keep the guidance's 25 after
-nine new counted facts; the demotions and the one corrected idea title are recorded in the note and
-in `results/gather_2275_20261207/RECEIPT.json`.
+Counts for the journal line: **43 sources / 46 information rows printed / 25 counted / 14 ideas**
+(plus 21 further facts noted but not counted and two bodies skimmed without an item).
+Ten of the first sitting's counted rows and eleven more from the continuations are demoted (marked `*`
+and `†`) to hold the guidance's 25 after nineteen new counted facts; the demotions and the one
+corrected idea title are recorded in the note and in `results/gather_2275_20261207/RECEIPT.json`.
 
-**Two-sentence summary for the ledger.** I read thirty-six public documents on what a fixed element
-can prove when it carries authenticity rather than a key — IFF interrogation and its day codes,
-NIST's MAC definition, the Victorian banking test key, the SWIFT MAC, the 1931 field manual whose
-signature field is the sender's call sign and whose heading carries a group count, the Kenngruppenbuch,
-telex answerback, the 1931 net call, radio fingerprinting, duress PINs, the Pueblo gesture, the
-panic-password literature, Radio Londres personal messages, the shibboleth, the Kormoran split call
-sign and covert error bits, a 1915 German order on British recognition signals, and three German
-signals-intelligence surveys of Russian traffic. The
-invariant is that a constant element is a label, a net password, a list entry, a capability mark or a
-tag over a constant subset of fields — it proves membership of the set that holds it and something
-about origin, never the truth of a body, and it stays useful only until it is published or changed on
-an unpredictable schedule.
+**Two-sentence summary for the ledger.** I read forty-three public documents on what a fixed element
+can prove when it carries authenticity rather than a key — IFF interrogation and its day codes, NIST's
+MAC definition, the Victorian banking test key, the SWIFT MAC, the 1931 field manual whose signature
+field is the sender's call sign and whose heading carries a group count, the Kenngruppenbuch, telex
+answerback, radio fingerprinting, duress PINs, the Pueblo gesture, the panic-password literature, Radio
+Londres, the shibboleth, the Kormoran split call sign, three German and Russian signals-intelligence
+surveys, the 1991 US Army radio operator's handbook with its authentication table and prowords, three
+1915–16 German and British visual-recognition orders, and three modern selective-calling and
+broadcast-identifier cases.
+The invariant is that a constant element is a label, a net password, a list entry, a capability mark, a
+tag over a constant subset of fields, or the reply half of a lookup — it proves membership of the set
+that holds it and something about origin, never the truth of a body; and the third sitting added the
+one shape the first two missed, a value that changes on every message and still carries no content
+because it is a function of a freely chosen challenge alone.
 
 **New and corrected ideas for `notes/IDEAS.md`** (lane 1 folds these; full table with sources,
-predictions and costs is in `notes/gather/GATHER_2275.md`, rows S2275-1…-36, F2275-1…-35,
-I2275-1…-10). None was tested; each is a prediction about the published glyphs or about how they were
+predictions and costs is in `notes/gather/GATHER_2275.md`, rows S2275-1…-43, F2275-1…-46,
+I2275-1…-14). None was tested; each is a prediction about the published glyphs or about how they were
 made, and none needs a key.
 
 - I2275-1 — The opening is a net call, not a signature. If glyph 66 is the address of the net rather
@@ -82,3 +85,22 @@ made, and none needs a key.
   boundaries near the splits at 2, 5, 9, 20 and 24, and removing those occurrences should leave a
   body that still satisfies the published no-adjacent-repeat property. 20 min, published glyph
   sequences only.
+- I2275-11 — **A check needs a reply, so a one-way corpus can only hold the label.** The 1991
+  procedure authenticates by challenge and reply, named to a message or "last transmission"; if glyph
+  66 were one leg of an exchange, some other message should carry the complementary value at a paired
+  position, and if none does, the exchange reading dies and only the label readings remain. 20 min,
+  positions only.
+- I2275-12 — **The constant may have been drawn, not encoded.** Submarines were marked by black paint,
+  a flag and a metal circle, and the mark classified without naming until a list was consulted; then
+  the shared element should be expected in the panel and altar artwork common to all nine bodies
+  rather than in the glyph stream, and its presence there would make the glyph stream text and
+  nothing else. 30 min, needs the glyph-shape authorisation flagged in I2263-1; description only.
+- I2275-13 — **A reply is a function of the challenge, so nothing else in the head may track it.**
+  KTC-1400D's reply depends only on the two challenge letters; if the opening is such a reply, no
+  other head position should co-vary with glyph 66, and if exactly one other always does, that pair
+  is a challenge and its answer rather than a label. 25 min, positions only.
+- I2275-14 — **The first slot may be fixed in kind rather than in value.** The Grand Fleet rule made
+  the first group "always a coloured group" while leaving its lights free, so a first slot can be
+  constrained by class alone; the constraint on position 0 should then be a class constraint, with
+  glyph 66 drawn from a small set that also occurs elsewhere, while a glyph confined to position 0 and
+  appearing nowhere else would be a constant identity instead. 20 min, published frequencies only.
