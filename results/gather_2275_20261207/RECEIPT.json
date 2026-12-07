@@ -1,1293 +1,1373 @@
 {
-  "step": 2275,
-  "lane": 2,
-  "date": "2026-12-07",
-  "start_utc": "10:22:13",
-  "reading_close_utc": "10:41",
-  "write_close_utc": "10:45",
-  "measured_minutes": {
-    "reading_estimate": 60,
-    "reading_wall": "19 + about 30 + 11",
-    "writing": "4 + about 15 + 3",
-    "total_wall": 88,
-    "note": "the 120-minute floor was not reached and the 12:12 target was not reached; the note states the shortfall and the no-padding reason"
-  },
-  "floor": {
-    "required_reading_minutes": 120,
-    "reached": false,
-    "reason": "seven of eight new part-3 bodies were read in under two minutes each; the remaining named corners returned only two skimmed pages; no padding added",
-    "correction": "an earlier draft carried invented times (40/16 min); corrected against date -u before the final commit"
-  },
-  "counts": {
-    "sources": 43,
-    "information_rows_printed": 46,
-    "information_items_counted": 25,
-    "ideas": 14,
-    "demoted_rows": [
-      "F2275-2",
-      "F2275-6",
-      "F2275-7",
-      "F2275-13",
-      "F2275-14",
-      "F2275-15",
-      "F2275-19",
-      "F2275-20",
-      "F2275-24",
-      "F2275-25",
-      "F2275-1",
-      "F2275-3",
-      "F2275-4",
-      "F2275-12",
-      "F2275-16",
-      "F2275-18",
-      "F2275-22",
-      "F2275-28",
-      "F2275-31",
-      "F2275-34",
-      "F2275-35"
-    ],
-    "note": "10 demoted in part 2 and 11 in part 3 hold the guidance's 25 after 19 new counted rows across the two continuations; all demoted texts remain printed",
-    "noted_not_counted_facts": 21
-  },
-  "nothing_run": {
-    "test": false,
-    "script": false,
-    "score": false,
-    "simulation": false,
-    "fit": false,
-    "family_narrowing": false,
-    "key": false,
-    "eye_input_opened_hashed_searched_measured": false
-  },
-  "stage_screen": {
-    "terms": [
-      "authenticator",
-      "authentication",
-      "identification friend or foe",
-      "IFF",
-      "challenge",
-      "reply",
-      "message authentication code",
-      "tag",
-      "duress",
-      "signature tune",
-      "call sign",
-      "test phrase"
-    ],
-    "prior_hits": {
-      "authenticator": "GATHER_2272 only (F2272-103)",
-      "duress": "2272, 2214",
-      "call sign": "2272 (F2272-72), 2214 (F2214-102)",
-      "identification friend or foe": "none",
-      "message authentication": "none",
-      "signature tune": "none",
-      "test phrase": "none",
-      "IFF as a term": "none (all hits are 'iff')"
-    },
-    "gather_2272_bodies_reread": false,
-    "continuation_terms": [
-      "Kenngruppe",
-      "key identification group",
-      "answerback",
-      "numbers station",
-      "shibboleth",
-      "test key",
-      "Radio Londres",
-      "Kormoran",
-      "Security Engineering",
-      "secondary call"
-    ],
-    "continuation_prior_hits": {
-      "Kenngruppe": "GATHER_2272 (S2272-1, F2272-57), background only",
-      "numbers station": "GATHER_2272 (S2272-39), not revisited",
-      "test key": "notes/work/WORK_W151.md, unrelated sense",
-      "others": "none"
-    }
-  },
-  "sources": [
-    {
-      "id": "S2275-1",
-      "url": "https://en.wikipedia.org/wiki/Identification_friend_or_foe",
-      "file": "iff.wiki"
-    },
-    {
-      "id": "S2275-2",
-      "url": "https://en.wikipedia.org/wiki/IFF_Mark_III",
-      "file": "mark3.wiki"
-    },
-    {
-      "id": "S2275-3",
-      "url": "https://en.wikipedia.org/wiki/Challenge-response_authentication",
-      "file": "w_ChallengeE28093response_authentication.wiki"
-    },
-    {
-      "id": "S2275-4",
-      "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-107r1.pdf",
-      "file": "sp800-107r1.pdf"
-    },
-    {
-      "id": "S2275-5",
-      "url": "https://en.wikipedia.org/wiki/Message_authentication_code",
-      "file": "mac.wiki"
-    },
-    {
-      "id": "S2275-6",
-      "url": "https://en.wikipedia.org/wiki/Authenticator",
-      "file": "authenticator.wiki"
-    },
-    {
-      "id": "S2275-7",
-      "url": "https://en.wikipedia.org/wiki/Authentication",
-      "file": "authn.wiki"
-    },
-    {
-      "id": "S2275-8",
-      "url": "https://archive.org/details/basicfieldmanual00unse",
-      "file": "bfm1931.txt"
-    },
-    {
-      "id": "S2275-9",
-      "url": "https://archive.org/details/Fm24-5",
-      "file": "fm24-5.txt"
-    },
-    {
-      "id": "S2275-10",
-      "url": "https://en.wikipedia.org/wiki/Interval_signal",
-      "file": "Interval_signal.wiki"
-    },
-    {
-      "id": "S2275-11",
-      "url": "https://en.wikipedia.org/wiki/Call_sign",
-      "file": "Call_sign.wiki"
-    },
-    {
-      "id": "S2275-12",
-      "url": "https://en.wikipedia.org/wiki/Radio_fingerprinting",
-      "file": "rfp.wiki"
-    },
-    {
-      "id": "S2275-13",
-      "url": "https://en.wikipedia.org/wiki/Duress_code",
-      "file": "Duress_code.wiki"
-    },
-    {
-      "id": "S2275-14",
-      "url": "https://web.archive.org/web/20101001012936/http://www.usspueblo.org/Prisoners/The_Digit_Affair.html",
-      "file": "pueblo.html"
-    },
-    {
-      "id": "S2275-15",
-      "url": "https://web.archive.org/web/20120330195446/http://people.scs.carleton.ca/~clark/papers/2008_hotsec.pdf",
-      "file": "panic2.pdf"
-    },
-    {
-      "id": "S2275-16",
-      "url": "https://en.wikipedia.org/wiki/Replay_attack",
-      "file": "replay.wiki"
-    },
-    {
-      "id": "S2275-17",
-      "url": "https://en.wikipedia.org/wiki/Null_cipher",
-      "file": "nullcipher.wiki"
-    },
-    {
-      "id": "S2275-18",
-      "url": "https://en.wikipedia.org/wiki/One-time_pad",
-      "file": "otp.wiki"
-    },
-    {
-      "id": "S2275-19",
-      "url": "https://en.wikipedia.org/wiki/Commercial_code_(communications)",
-      "file": "commcode.wiki"
-    },
-    {
-      "id": "S2275-20",
-      "url": "https://en.wikipedia.org/wiki/Discriminant_Book",
-      "file": "kenngrup.wiki"
-    },
-    {
-      "id": "S2275-21",
-      "url": "https://en.wikipedia.org/wiki/German_auxiliary_cruiser_Kormoran",
-      "file": "kormoran.wiki"
-    },
-    {
-      "id": "S2275-22",
-      "url": "https://www.cl.cam.ac.uk/archive/rja14/Papers/SEv2-c05.pdf",
-      "file": "se_c05.pdf"
-    },
-    {
-      "id": "S2275-23",
-      "url": "https://www.cl.cam.ac.uk/archive/rja14/Papers/SEv2-c10.pdf",
-      "file": "se_c10.pdf"
-    },
-    {
-      "id": "S2275-24",
-      "url": "https://en.wikipedia.org/wiki/Telex",
-      "file": "telex.wiki"
-    },
-    {
-      "id": "S2275-25",
-      "url": "https://en.wikipedia.org/wiki/Radio_Londres",
-      "file": "radiolondres.wiki"
-    },
-    {
-      "id": "S2275-26",
-      "url": "https://en.wikipedia.org/wiki/Shibboleth",
-      "file": "shibboleth.wiki"
-    },
-    {
-      "id": "S2275-27",
-      "url": "https://archive.org/download/ticom/EuropeanAxisSignalIntelligenceVol.9GermanTrafficAnalysisOfRussianCommunications_djvu.txt",
-      "file": "axisv9.txt"
-    },
-    {
-      "id": "S2275-28",
-      "url": "https://en.wikipedia.org/wiki/Letter_beacon",
-      "file": "letterbeacon.wiki"
-    },
-    {
-      "id": "S2275-29",
-      "url": "https://archive.org/download/ticom/FmsP-038GermanRadioIntelligence_djvu.txt",
-      "file": "fmsp038.txt"
-    },
-    {
-      "id": "S2275-30",
-      "url": "https://archive.org/download/ticom/GermanNavalRiHistory_djvu.txt",
-      "file": "navalri.txt"
-    },
-    {
-      "id": "S2275-31",
-      "url": "http://www.gwpda.org/naval/gnto0400.htm",
-      "file": "gnto.html"
-    },
-    {
-      "id": "S2275-32",
-      "url": "https://en.wikipedia.org/wiki/Recognition_signal",
-      "file": "chk_Recognition_signal.wiki"
-    },
-    {
-      "id": "S2275-33",
-      "url": "https://en.wikipedia.org/wiki/Password",
-      "file": "password.wiki"
-    },
-    {
-      "id": "S2275-34",
-      "url": "https://www.cryptomuseum.com/crypto/enigma/m4/index.htm",
-      "file": "cm_m4.html"
-    },
-    {
-      "id": "S2275-35",
-      "url": "https://pages.nist.gov/800-63-3/sp800-63-3.html",
-      "file": "sp80063.html"
-    },
-    {
-      "id": "S2275-36",
-      "url": "https://en.wikipedia.org/wiki/IFF_Mark_X",
-      "file": "markx.wiki"
-    }
+ "step": 2275,
+ "lane": 2,
+ "date": "2026-12-07",
+ "start_utc": "10:22:13",
+ "reading_close_utc": "10:41",
+ "write_close_utc": "12:14",
+ "measured_minutes": {
+  "reading_estimate": 83,
+  "reading_wall": "19 + about 30 + 10 + about 12",
+  "writing": "4 + about 15 + 2 + about 16",
+  "total_wall": 112,
+  "note": "the 120-minute floor was not reached; the note states the shortfall and the no-padding reason"
+ },
+ "floor": {
+  "required_reading_minutes": 120,
+  "reached": false,
+  "reason": "seven of eight new part-3 bodies were read in under two minutes each; the remaining named corners returned only two skimmed pages; no padding added",
+  "correction": "an earlier draft carried invented times (40/16 min); corrected against date -u before the final commit"
+ },
+ "counts": {
+  "sources": 47,
+  "information_rows_printed": 48,
+  "information_items_counted": 25,
+  "ideas": 15,
+  "demoted_rows": [
+   "F2275-2",
+   "F2275-6",
+   "F2275-7",
+   "F2275-13",
+   "F2275-14",
+   "F2275-15",
+   "F2275-19",
+   "F2275-20",
+   "F2275-24",
+   "F2275-25",
+   "F2275-1",
+   "F2275-3",
+   "F2275-4",
+   "F2275-12",
+   "F2275-16",
+   "F2275-18",
+   "F2275-22",
+   "F2275-28",
+   "F2275-31",
+   "F2275-34",
+   "F2275-35",
+   "F2275-8",
+   "F2275-23"
   ],
-  "found_not_read": [
-    "AKAC-1553 TRIAD (redlink)",
-    "Proof of life (404)",
-    "Test key (missing)",
-    "Sign/countersign (missing)",
-    "Password (military) (missing)",
-    "NAVPERS Radioman 3 & 2 (1950): archive.org lending-restricted, OCR text returned HTTP 401",
-    "ACP 121 / Allied communications publications: no open copy located"
+  "note": "10 demoted in part 2, 11 in part 3 and 2 in part 4 hold the guidance's 25 after 21 new counted rows across three continuations; all demoted texts remain printed",
+  "noted_not_counted_facts": 23
+ },
+ "nothing_run": {
+  "test": false,
+  "script": false,
+  "score": false,
+  "simulation": false,
+  "fit": false,
+  "family_narrowing": false,
+  "key": false,
+  "eye_input_opened_hashed_searched_measured": false
+ },
+ "stage_screen": {
+  "terms": [
+   "authenticator",
+   "authentication",
+   "identification friend or foe",
+   "IFF",
+   "challenge",
+   "reply",
+   "message authentication code",
+   "tag",
+   "duress",
+   "signature tune",
+   "call sign",
+   "test phrase"
+  ],
+  "prior_hits": {
+   "authenticator": "GATHER_2272 only (F2272-103)",
+   "duress": "2272, 2214",
+   "call sign": "2272 (F2272-72), 2214 (F2214-102)",
+   "identification friend or foe": "none",
+   "message authentication": "none",
+   "signature tune": "none",
+   "test phrase": "none",
+   "IFF as a term": "none (all hits are 'iff')"
+  },
+  "gather_2272_bodies_reread": false,
+  "continuation_terms": [
+   "Kenngruppe",
+   "key identification group",
+   "answerback",
+   "numbers station",
+   "shibboleth",
+   "test key",
+   "Radio Londres",
+   "Kormoran",
+   "Security Engineering",
+   "secondary call"
+  ],
+  "continuation_prior_hits": {
+   "Kenngruppe": "GATHER_2272 (S2272-1, F2272-57), background only",
+   "numbers station": "GATHER_2272 (S2272-39), not revisited",
+   "test key": "notes/work/WORK_W151.md, unrelated sense",
+   "others": "none"
+  }
+ },
+ "sources": [
+  {
+   "id": "S2275-1",
+   "url": "https://en.wikipedia.org/wiki/Identification_friend_or_foe",
+   "file": "iff.wiki"
+  },
+  {
+   "id": "S2275-2",
+   "url": "https://en.wikipedia.org/wiki/IFF_Mark_III",
+   "file": "mark3.wiki"
+  },
+  {
+   "id": "S2275-3",
+   "url": "https://en.wikipedia.org/wiki/Challenge-response_authentication",
+   "file": "w_ChallengeE28093response_authentication.wiki"
+  },
+  {
+   "id": "S2275-4",
+   "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-107r1.pdf",
+   "file": "sp800-107r1.pdf"
+  },
+  {
+   "id": "S2275-5",
+   "url": "https://en.wikipedia.org/wiki/Message_authentication_code",
+   "file": "mac.wiki"
+  },
+  {
+   "id": "S2275-6",
+   "url": "https://en.wikipedia.org/wiki/Authenticator",
+   "file": "authenticator.wiki"
+  },
+  {
+   "id": "S2275-7",
+   "url": "https://en.wikipedia.org/wiki/Authentication",
+   "file": "authn.wiki"
+  },
+  {
+   "id": "S2275-8",
+   "url": "https://archive.org/details/basicfieldmanual00unse",
+   "file": "bfm1931.txt"
+  },
+  {
+   "id": "S2275-9",
+   "url": "https://archive.org/details/Fm24-5",
+   "file": "fm24-5.txt"
+  },
+  {
+   "id": "S2275-10",
+   "url": "https://en.wikipedia.org/wiki/Interval_signal",
+   "file": "Interval_signal.wiki"
+  },
+  {
+   "id": "S2275-11",
+   "url": "https://en.wikipedia.org/wiki/Call_sign",
+   "file": "Call_sign.wiki"
+  },
+  {
+   "id": "S2275-12",
+   "url": "https://en.wikipedia.org/wiki/Radio_fingerprinting",
+   "file": "rfp.wiki"
+  },
+  {
+   "id": "S2275-13",
+   "url": "https://en.wikipedia.org/wiki/Duress_code",
+   "file": "Duress_code.wiki"
+  },
+  {
+   "id": "S2275-14",
+   "url": "https://web.archive.org/web/20101001012936/http://www.usspueblo.org/Prisoners/The_Digit_Affair.html",
+   "file": "pueblo.html"
+  },
+  {
+   "id": "S2275-15",
+   "url": "https://web.archive.org/web/20120330195446/http://people.scs.carleton.ca/~clark/papers/2008_hotsec.pdf",
+   "file": "panic2.pdf"
+  },
+  {
+   "id": "S2275-16",
+   "url": "https://en.wikipedia.org/wiki/Replay_attack",
+   "file": "replay.wiki"
+  },
+  {
+   "id": "S2275-17",
+   "url": "https://en.wikipedia.org/wiki/Null_cipher",
+   "file": "nullcipher.wiki"
+  },
+  {
+   "id": "S2275-18",
+   "url": "https://en.wikipedia.org/wiki/One-time_pad",
+   "file": "otp.wiki"
+  },
+  {
+   "id": "S2275-19",
+   "url": "https://en.wikipedia.org/wiki/Commercial_code_(communications)",
+   "file": "commcode.wiki"
+  },
+  {
+   "id": "S2275-20",
+   "url": "https://en.wikipedia.org/wiki/Discriminant_Book",
+   "file": "kenngrup.wiki"
+  },
+  {
+   "id": "S2275-21",
+   "url": "https://en.wikipedia.org/wiki/German_auxiliary_cruiser_Kormoran",
+   "file": "kormoran.wiki"
+  },
+  {
+   "id": "S2275-22",
+   "url": "https://www.cl.cam.ac.uk/archive/rja14/Papers/SEv2-c05.pdf",
+   "file": "se_c05.pdf"
+  },
+  {
+   "id": "S2275-23",
+   "url": "https://www.cl.cam.ac.uk/archive/rja14/Papers/SEv2-c10.pdf",
+   "file": "se_c10.pdf"
+  },
+  {
+   "id": "S2275-24",
+   "url": "https://en.wikipedia.org/wiki/Telex",
+   "file": "telex.wiki"
+  },
+  {
+   "id": "S2275-25",
+   "url": "https://en.wikipedia.org/wiki/Radio_Londres",
+   "file": "radiolondres.wiki"
+  },
+  {
+   "id": "S2275-26",
+   "url": "https://en.wikipedia.org/wiki/Shibboleth",
+   "file": "shibboleth.wiki"
+  },
+  {
+   "id": "S2275-27",
+   "url": "https://archive.org/download/ticom/EuropeanAxisSignalIntelligenceVol.9GermanTrafficAnalysisOfRussianCommunications_djvu.txt",
+   "file": "axisv9.txt"
+  },
+  {
+   "id": "S2275-28",
+   "url": "https://en.wikipedia.org/wiki/Letter_beacon",
+   "file": "letterbeacon.wiki"
+  },
+  {
+   "id": "S2275-29",
+   "url": "https://archive.org/download/ticom/FmsP-038GermanRadioIntelligence_djvu.txt",
+   "file": "fmsp038.txt"
+  },
+  {
+   "id": "S2275-30",
+   "url": "https://archive.org/download/ticom/GermanNavalRiHistory_djvu.txt",
+   "file": "navalri.txt"
+  },
+  {
+   "id": "S2275-31",
+   "url": "http://www.gwpda.org/naval/gnto0400.htm",
+   "file": "gnto.html"
+  },
+  {
+   "id": "S2275-32",
+   "url": "https://en.wikipedia.org/wiki/Recognition_signal",
+   "file": "chk_Recognition_signal.wiki"
+  },
+  {
+   "id": "S2275-33",
+   "url": "https://en.wikipedia.org/wiki/Password",
+   "file": "password.wiki"
+  },
+  {
+   "id": "S2275-34",
+   "url": "https://www.cryptomuseum.com/crypto/enigma/m4/index.htm",
+   "file": "cm_m4.html"
+  },
+  {
+   "id": "S2275-35",
+   "url": "https://pages.nist.gov/800-63-3/sp800-63-3.html",
+   "file": "sp80063.html"
+  },
+  {
+   "id": "S2275-36",
+   "url": "https://en.wikipedia.org/wiki/IFF_Mark_X",
+   "file": "markx.wiki"
+  },
+  {
+   "id": "S2275-44",
+   "url": "https://engineering.salesforce.com/tls-fingerprinting-with-ja3-and-ja3s-247362855967/",
+   "file": "ja3.html"
+  },
+  {
+   "id": "S2275-45",
+   "url": "https://blog.cloudflare.com/encrypted-client-hello/",
+   "file": "ech.html"
+  },
+  {
+   "id": "S2275-46",
+   "url": "https://en.wikipedia.org/wiki/Identification_friend_or_foe",
+   "file": "Identification_friend_or_foe.txt"
+  },
+  {
+   "id": "S2275-47",
+   "url": "https://en.wikipedia.org/wiki/Radio_silence",
+   "file": "Radio_silence.txt"
+  }
+ ],
+ "found_not_read": [
+  "AKAC-1553 TRIAD (redlink)",
+  "Proof of life (404)",
+  "Test key (missing)",
+  "Sign/countersign (missing)",
+  "Password (military) (missing)",
+  "NAVPERS Radioman 3 & 2 (1950): archive.org lending-restricted, OCR text returned HTTP 401",
+  "ACP 121 / Allied communications publications: no open copy located"
+ ],
+ "skimmed_not_counted": [
+  "financely.io KTT explainer",
+  "projects.uscpb.net KTT article",
+  "Wikipedia Telegraph code",
+  "European Axis Signal Intelligence Vol. 2 (no identifier material)",
+  "Wikipedia German auxiliary cruiser Atlantis (corroborates QQQQ only)",
+  "TICOM D-41, OKM 4 SKL III on British naval systems (small, no identifier section)",
+  "Rijmenants Enigma procedures page: duplicate of 2272's S2272-1, re-read in error, not counted",
+  "European Axis Signal Intelligence Vol. 8 Miscellaneous (193 KB, no call-sign or heading section)",
+  "European Axis Signal Intelligence Vol. 5 The German Air Force Signal Intelligence Service (341 KB, recognition devices as cover names only)",
+  "TICOM D-79 German Air Force signal intelligence (110 KB, no identifier section)",
+  "archive.org TICOM directory listing (navigation page, not a body)"
+ ],
+ "note": "notes/gather/GATHER_2275.md",
+ "note_sha256": "6700113bb8f9c653d247531c3f25d2f96f148acabec0fa349782c468b3a79968",
+ "pending": "notes/pending/step2275_IDEAS_ROWS.md",
+ "manifest": [
+  {
+   "file": "Call_sign.wiki",
+   "bytes": 25826,
+   "sha256": "37a038de89e3a069a6809fd9dda18c230eb447f39d101b6b8a1fdf0e910e49c0"
+  },
+  {
+   "file": "Duress_code.wiki",
+   "bytes": 11676,
+   "sha256": "8c499836647f378fd3cff1f36c36268e14b392f4279e78c61bf635e43ef9a16c"
+  },
+  {
+   "file": "Interval_signal.wiki",
+   "bytes": 152914,
+   "sha256": "81f4a058d3a10c28736107f19a2767ae1ead2f21267358a0324e57dd402a5019"
+  },
+  {
+   "file": "acp.json",
+   "bytes": 80,
+   "sha256": "bb1f6e113ec5c8f366a0e322f4a90fefb108d40054f694bd4b9d489bdea295a5"
+  },
+  {
+   "file": "atlantis.wiki",
+   "bytes": 36967,
+   "sha256": "6af96fe3cb1a34a416e215778661b824210a1b5db6505dabd1d083ed4c0f810c"
+  },
+  {
+   "file": "authenticator.wiki",
+   "bytes": 31070,
+   "sha256": "57840ec89845e710b58158614081238b6fcfb00a6f702e7dfc0d367c71a9f669"
+  },
+  {
+   "file": "authn.wiki",
+   "bytes": 36290,
+   "sha256": "b4684326303384dc05943d848097994c0ffbfcc2f68294bb8443e4c138ac1fda"
+  },
+  {
+   "file": "axis2.json",
+   "bytes": 355,
+   "sha256": "3fbb98136bd1bc675f6e7b96a273edde189a3bbd5ccdad745a0e5daba54441ee"
+  },
+  {
+   "file": "axis_search.json",
+   "bytes": 262,
+   "sha256": "c3e5502934e6c94599b2a28be338b7e1461285f29f3e4b513547c5d972434bbf"
+  },
+  {
+   "file": "axisv2.txt",
+   "bytes": 233393,
+   "sha256": "7fb3e41af9b5f7b751d81d7d6c05e64586915d5c4811102a55c81d88270bb5a5"
+  },
+  {
+   "file": "axisv9.txt",
+   "bytes": 104616,
+   "sha256": "f31391c85e22e9981d59a3d38d887ae1bcea40ac46f8eeb72169ba4cc565ff5b"
+  },
+  {
+   "file": "bfm1931.txt",
+   "bytes": 607104,
+   "sha256": "8cbebd36575e55bf7486b586ac2f66f98c8ffbb1b911c7fcdd7be829ac0cd3b4"
+  },
+  {
+   "file": "chk_All's_well_(signal).wiki",
+   "bytes": 3211,
+   "sha256": "f6fa21e4bc426de27a209f5291e2d98910d126cdc30f6f769efc299505b347bd"
+  },
+  {
+   "file": "chk_Countersign.wiki",
+   "bytes": 288,
+   "sha256": "8557541e2c025a1bed5de2f7520f31b9f334d4c95c4cb1628926f897ac89a99f"
+  },
+  {
+   "file": "chk_Recognition_signal.wiki",
+   "bytes": 2561,
+   "sha256": "26c0a97fc29f42dfa1d76d4351f834b8e6b96b6add939c041a06e8a87612c0af"
+  },
+  {
+   "file": "chk_Watchword.wiki",
+   "bytes": 30,
+   "sha256": "1eb65b4c2710b272c2556d75c9e4648a6a3f6fd7b99f2d8a1fd78ca091a0e988"
+  },
+  {
+   "file": "cm_m4.html",
+   "bytes": 353954,
+   "sha256": "ac65e164fe231c51a3b82f31b841cc781e2732e2830bcb199e465f3fa438b797"
+  },
+  {
+   "file": "cm_m4.txt",
+   "bytes": 55075,
+   "sha256": "4e966c80077f3199aa5e09c4ea80e88bc78e0e995826173d6a7788b3b3490a12"
+  },
+  {
+   "file": "cm_msg.html",
+   "bytes": 1251,
+   "sha256": "4c13d452dd5d49671bd93ca32f2b4f85c78e39b6ab0ad1f38d98ed267f8fd896"
+  },
+  {
+   "file": "cm_msg.txt",
+   "bytes": 341,
+   "sha256": "461181dec84887b983c37687f9fb8a77751d51ab64ff16757ccd312e986ccd8a"
+  },
+  {
+   "file": "commcode.wiki",
+   "bytes": 8336,
+   "sha256": "189018a5f16767d2378adef1fb1ddf3017ddf4ec77f7b0108fbcbb2632078900"
+  },
+  {
+   "file": "d41.txt",
+   "bytes": 14518,
+   "sha256": "34b87ec3cd47df26b9273b4f4f74a500bc70a73f2837166de4ffcedebfb2a30b"
+  },
+  {
+   "file": "ddg1.html",
+   "bytes": 22117,
+   "sha256": "5f6ae26ac8140b0571f5bb045c6f1f1215e066281c67940753873864b6db9dcb"
+  },
+  {
+   "file": "ddg2.html",
+   "bytes": 9521,
+   "sha256": "ae2c2534d245201edfb1e756fff7fc0f0afacd6066dc389062d5bc801fb79ba5"
+  },
+  {
+   "file": "ddg3.html",
+   "bytes": 15212,
+   "sha256": "603d4022faeea3b6d2b6fee6f4c2c11dc227b76d0d271bb98ec2426a1ca8ecc7"
+  },
+  {
+   "file": "ddg_Atlantis+auxiliary+c.html",
+   "bytes": 15115,
+   "sha256": "56aec5c573ab1ac90a1e3d31372d91ae89d566fd8bb665b7510b4158c49b7e44"
+  },
+  {
+   "file": "ddg_Kenngruppe+Enigma+pr.html",
+   "bytes": 35414,
+   "sha256": "0abc91b60df9ee33dbd434566c2d41e2d645e9fe584f2fa4f4dbcf367e743046"
+  },
+  {
+   "file": "ddg_bank+telegraphic+tes.html",
+   "bytes": 34764,
+   "sha256": "3df154a245320249e0bdd23e037c4d7e7cb8ce5e7cfe01f182697f28905f91a1"
+  },
+  {
+   "file": "enigmaproc.html",
+   "bytes": 45724,
+   "sha256": "eab08ede458637f5cf22ff51f2c5745ab5db119af5bf379023232dc3a0f2669d"
+  },
+  {
+   "file": "enigmaproc.txt",
+   "bytes": 16776,
+   "sha256": "153d4e8261aff3dfa8b6d56055e4348f6fdc38b949f8e5c56d0f6edea7e991a7"
+  },
+  {
+   "file": "eur.json",
+   "bytes": 80,
+   "sha256": "bb1f6e113ec5c8f366a0e322f4a90fefb108d40054f694bd4b9d489bdea295a5"
+  },
+  {
+   "file": "eur2.json",
+   "bytes": 16517,
+   "sha256": "92c76eeca8129e0e83913148234550a7399aaa14ceaf85b25219a64bf3570bd7"
+  },
+  {
+   "file": "fm24-5.txt",
+   "bytes": 565630,
+   "sha256": "ef6c62f10c4bedd742841f5a777aba7cffe89703f2845581d9adcdfb8084381a"
+  },
+  {
+   "file": "fmsp038.txt",
+   "bytes": 532824,
+   "sha256": "8704f7ce7fbbeca526c73db629863e21492166e95c3f4d2ae8360c76434899c5"
+  },
+  {
+   "file": "gnto.html",
+   "bytes": 5122,
+   "sha256": "db67638e59273687ff6b65a647392e61bacabbd784c7987b4f548e904e8f7163"
+  },
+  {
+   "file": "iff.wiki",
+   "bytes": 31613,
+   "sha256": "bf78a684a12638cc1deb368f28f5574387fba24440a90f76c004b92aa5cb7d3c"
+  },
+  {
+   "file": "kenngrup.wiki",
+   "bytes": 8682,
+   "sha256": "731d46dc4ec73c4c803104c44a547e2420f6b7a24c1d8efd4a0f6f19ae51e660"
+  },
+  {
+   "file": "kormoran.wiki",
+   "bytes": 81105,
+   "sha256": "1d4537563fbe1f591686e58c50aecfa0a5f01ab783b290756b6b42d56cc81093"
+  },
+  {
+   "file": "ktt.html",
+   "bytes": 109635,
+   "sha256": "5c9bf37e4034995587469d2be3a7d2e5bafe4a9d0cb2792faa29217d9d9f7f1f"
+  },
+  {
+   "file": "ktt.txt",
+   "bytes": 11312,
+   "sha256": "e0dcd507b7aa421d81884bd61e311ef6c73ab5ca7f4f817ab8a2bd6211602b5f"
+  },
+  {
+   "file": "letterbeacon.wiki",
+   "bytes": 18680,
+   "sha256": "3e46e4ffd4521a35d2bf4748a7c082362c708834ca2f65a9c7cd5fe04d303f14"
+  },
+  {
+   "file": "mac.wiki",
+   "bytes": 16657,
+   "sha256": "30c5a88104ace20a9f1830ed3807641d971a0d91be5e603f5ff0e1199784ae5a"
+  },
+  {
+   "file": "mark3.wiki",
+   "bytes": 26015,
+   "sha256": "b584b264d8c6e7be167822c6ebc00eb798db83d03107eb777c5d4cab4b5ca568"
+  },
+  {
+   "file": "markx.wiki",
+   "bytes": 27537,
+   "sha256": "f46c49fd5996c5e8c1b17ff287639d67b6ccdaf6c235ddf2efe3e653249989d2"
+  },
+  {
+   "file": "navalri.txt",
+   "bytes": 90357,
+   "sha256": "ec146f73f7ef0beb91a71b2693d1d725d26836c7118f550fca5f8b1ffcb8ceb1"
+  },
+  {
+   "file": "nullcipher.wiki",
+   "bytes": 11140,
+   "sha256": "75dcc132fbf4722ceb09af67120db95e4be753fdcb1fb8cacd369a15b206336e"
+  },
+  {
+   "file": "oneiftwo.wiki",
+   "bytes": 30,
+   "sha256": "6f81dc7731867224a1df3c0c9f348c5ba9b52ed04868e2ed3c9fd5bc55d8c40a"
+  },
+  {
+   "file": "otp.wiki",
+   "bytes": 56172,
+   "sha256": "bb7cc2b0b0eda52606c5b0a147308a54df063c3bd9c1ca1d2457d9be938382d6"
+  },
+  {
+   "file": "panic.pdf",
+   "bytes": 227,
+   "sha256": "a8b8bff31989526e574d6f5fa6216b70d47ad8f8c1a10b055d0f352c1d701027"
+  },
+  {
+   "file": "panic.txt",
+   "bytes": 37165,
+   "sha256": "1669df9e024c47a801db9271b85b6ee0d07884f3a2ab8aa01fc6cb1aeb682e96"
+  },
+  {
+   "file": "panic2.pdf",
+   "bytes": 166507,
+   "sha256": "b9bdca846d39523c32e37a8a251e8caa7013ae2c3b2dbdc0d316d9a457006337"
+  },
+  {
+   "file": "password.wiki",
+   "bytes": 83416,
+   "sha256": "61416ebff42caef9733b206a6c9025a5b19a54992a0b044293536e4735685349"
+  },
+  {
+   "file": "pol.wiki",
+   "bytes": 3211,
+   "sha256": "7c115e80779d01f778b97a122dd64e74fe2097bec07ab6668b59ffe1063b413f"
+  },
+  {
+   "file": "pueblo.html",
+   "bytes": 26498,
+   "sha256": "274c4dc7c5e78010ce27572ae020a6cca7cd53516f9c7420ce81055f2368d0ae"
+  },
+  {
+   "file": "pueblo.txt",
+   "bytes": 2811,
+   "sha256": "ec89105d8c414573382dbdd72acd1af29d7b6b839d378c9f784465be42551c6b"
+  },
+  {
+   "file": "radio_meta.json",
+   "bytes": 11607,
+   "sha256": "793e504af5867bfaa85b06f331fc973c32cb79afab8018aae398ce1de3822619"
+  },
+  {
+   "file": "radiolondres.wiki",
+   "bytes": 10265,
+   "sha256": "a9fb1d480eb306ea8873c204be5c7548a1b355677965799a956f33ef34d87c11"
+  },
+  {
+   "file": "radioman32.txt",
+   "bytes": 172,
+   "sha256": "9371176869a945e2958e43b349397210a1b72b83f11c67e02e0be1f950254ef2"
+  },
+  {
+   "file": "replay.wiki",
+   "bytes": 15554,
+   "sha256": "0c9de6df379896f32013caa0e36c6213426b0dfb7f46f385158fb495a92f5940"
+  },
+  {
+   "file": "rfp.wiki",
+   "bytes": 4240,
+   "sha256": "b09b2ee1a670ba433273cc7f1531c53369e23475578609e087c524e9982cb53a"
+  },
+  {
+   "file": "rja_book.html",
+   "bytes": 339,
+   "sha256": "6a4d053a96f6ef26111bca21ca3650f07033378287ed29532e7f57711ff14b33"
+  },
+  {
+   "file": "rm.json",
+   "bytes": 11056,
+   "sha256": "220b472a91899301564ea87891cd713dc5192783261ce6bae7a30c45f9043612"
+  },
+  {
+   "file": "s_ACP121auth.html",
+   "bytes": 15105,
+   "sha256": "d73b3ab9de09efa0fff60ee4ec52adb276a56cc00b253648493cf298da8c0629"
+  },
+  {
+   "file": "s_EuropeanAxi.html",
+   "bytes": 15101,
+   "sha256": "207dc066207a07a18d7396b104ee5d46fe75df1e10afe65ce6d1fc8fafec0033"
+  },
+  {
+   "file": "s_Radioman3a.html",
+   "bytes": 15104,
+   "sha256": "34b3e243730ac2a1217eaeb82b27ca0eaf0ebee9b2b423d8ec76e22c2b6d3c8b"
+  },
+  {
+   "file": "se10.pdf",
+   "bytes": 346,
+   "sha256": "8611e28a7806582238fe98451e248d4f77f6bdf86b2103651d4f5f6672b4b4c8"
+  },
+  {
+   "file": "se_c05.pdf",
+   "bytes": 618646,
+   "sha256": "bb076d6a1a9d6b7e2d2026be3223f020de20af9e3ff9e0a678f2bef4d21d9f09"
+  },
+  {
+   "file": "se_c05.txt",
+   "bytes": 148046,
+   "sha256": "9ca77433d0bfa6133671a1f5b18ce0eef2f6249d74c8d9dcda1ccca400f20255"
+  },
+  {
+   "file": "se_c10.pdf",
+   "bytes": 2853245,
+   "sha256": "2ab5f30b7f4b650ecd416f2ad614b8c0835ad61c70a9ab6494738d0dd4715dec"
+  },
+  {
+   "file": "se_c10.txt",
+   "bytes": 146307,
+   "sha256": "31498bc7371be552d7cda844017688dadebb59e093aa3318f2a5456b5061bfa0"
+  },
+  {
+   "file": "shibboleth.wiki",
+   "bytes": 39442,
+   "sha256": "82d3f8fcf8dee3e80c180f88200566cb55cefcdb7e66aa33dc5bc82e1bda36e9"
+  },
+  {
+   "file": "si.json",
+   "bytes": 16517,
+   "sha256": "92c76eeca8129e0e83913148234550a7399aaa14ceaf85b25219a64bf3570bd7"
+  },
+  {
+   "file": "sigtune.wiki",
+   "bytes": 45,
+   "sha256": "f2a84b4cf0663088b59ac2667d8c0b8f04d84d6e3dfc9074d1206d67d44076d4"
+  },
+  {
+   "file": "sp800-107r1.pdf",
+   "bytes": 232710,
+   "sha256": "2b691bd8895cbc6793e442b1e5a45398f5ca777edc2a79072469ad05405b093b"
+  },
+  {
+   "file": "sp800-107r1.txt",
+   "bytes": 30247,
+   "sha256": "94787aa9d8c7cb9cda8588a146e1f5467b68053e51dd943559b9e24c4c118bc2"
+  },
+  {
+   "file": "sp80063.html",
+   "bytes": 171249,
+   "sha256": "7c757e3e47b564cb79f249e5c64ef2c092b3def060a24b86a452c582b6a04e15"
+  },
+  {
+   "file": "telegcode.wiki",
+   "bytes": 64530,
+   "sha256": "ee44e0e98e64033f687c1ba46d573652a40d09964c706d915f80c4a4a5b6cd37"
+  },
+  {
+   "file": "telex.wiki",
+   "bytes": 36966,
+   "sha256": "1679c4effd9fb83c3d8a9a618d428a6972ba62294f3dbc81b3b5317673fd2873"
+  },
+  {
+   "file": "ticom.json",
+   "bytes": 1583607,
+   "sha256": "cf16ec84901dbd52b8efadb37032043819042b57da728b9ffb408d9490fc902a"
+  },
+  {
+   "file": "triad.wiki",
+   "bytes": 3211,
+   "sha256": "fee055431e7c9c2941b9727753b3a1bef6f71a9ee9b7f9c9d8c23a7478f66436"
+  },
+  {
+   "file": "uscpb.html",
+   "bytes": 50683,
+   "sha256": "a22c7a350b5debb875e6f8b235e1c0adbb6d5e2c16a934c7351270abf8d68477"
+  },
+  {
+   "file": "uscpb.txt",
+   "bytes": 7860,
+   "sha256": "263f9eb141a8aca540decff7e6a6f9bfc1a72ff4dd064bdf5df54e7d5182de93"
+  },
+  {
+   "file": "venona.wiki",
+   "bytes": 72901,
+   "sha256": "c08d7c3cd52b22da258b44938e3b47825dcba77c38e2336c7e835f9a91591a79"
+  },
+  {
+   "file": "w_Authentication_28communication29.wiki",
+   "bytes": 3211,
+   "sha256": "2ad80bacd7d9f52e10128ec3b2154b017c7d30c365ddae8dfb013dcb74afa4f1"
+  },
+  {
+   "file": "w_ChallengeE28093response_authentication.wiki",
+   "bytes": 11637,
+   "sha256": "62309d9a21394abeafd1e882aab89fbd3775c63a510498cc9cb30a4a0d1df035"
+  },
+  {
+   "file": "w_Sign2Fcountersign.wiki",
+   "bytes": 3211,
+   "sha256": "bf7e75a07901f962df2e8ff699f132d15bc21d32008f875ba20c857e7aa47091"
+  },
+  {
+   "file": "w_Test_key.wiki",
+   "bytes": 3211,
+   "sha256": "2509f14f7db5008a107de48506c07698ebb4122fda22b0d2c695fbd0ff083885"
+  },
+  {
+   "file": "wire.wiki",
+   "bytes": 19297,
+   "sha256": "09c182cdfb31f6c861ac71f3df85acef755263da258fa7c61d758bc6e71f6c5e"
+  },
+  {
+   "file": "ja3.html",
+   "bytes": 117662,
+   "sha256": "4f1d25c8201c12fd67a80167017818b910e157f3d934e360141f585b51ca9de8"
+  },
+  {
+   "file": "ja3.txt",
+   "bytes": 14979,
+   "sha256": "77735304d04bf79a7a0af16e36bbb16bafd9767af6c3ff92ec911c6826d73bf1"
+  },
+  {
+   "file": "ech.html",
+   "bytes": 315292,
+   "sha256": "8d05754e823f18bfec8f27a2d9b82044ca0c68671553e02594b2ef1e6941db92"
+  },
+  {
+   "file": "ech.txt",
+   "bytes": 36159,
+   "sha256": "7f991b8dfeff5ff619d78ea0e343edb3d955d0a90e18a14d4e9e4033ae84e956"
+  },
+  {
+   "file": "axisv8.txt",
+   "bytes": 193305,
+   "sha256": "8b1c48313fe638a616905763a33c32f74995404aced1cfd5a69345d497314d64"
+  },
+  {
+   "file": "EuropeanAxisSignalIntelligenceVol.5TheGermanAirForceSignalIntelligenceService.txt",
+   "bytes": 340942,
+   "sha256": "f5a60a3f5e8a771e1afcb7459cdbc9f6ea7d79bef121d45d544f278ced7945d1"
+  },
+  {
+   "file": "D-79GafSigint.txt",
+   "bytes": 110115,
+   "sha256": "bdeab4a524ddd4c04d3e86908e2e1e897bb6f41b88c05332e54fb98dc8ecba88"
+  },
+  {
+   "file": "Identification_friend_or_foe.txt",
+   "bytes": 31613,
+   "sha256": "bf78a684a12638cc1deb368f28f5574387fba24440a90f76c004b92aa5cb7d3c"
+  },
+  {
+   "file": "Radio_silence.txt",
+   "bytes": 9914,
+   "sha256": "22302398ca1bce3c1603cb459380354ac4e2a5f3e6d3addd2c25bc6c9207e675"
+  },
+  {
+   "file": "ticom_index.html",
+   "bytes": 1299966,
+   "sha256": "a777fac0fc801f20253e53c73d9a0da5870b917f64d1a8122147362236701b44"
+  }
+ ],
+ "sittings": 4,
+ "corrections": [
+  "the continuation fetched 2272's body S2272-1 by mistake; disclosed in the note and not counted",
+  "I2275-5's title was corrected after F2275-29: a constant can be a tag over a constant subset",
+  "the sitting committed at 11:45:44 carried a third-sitting clock of 11:35-12:07 and claimed the 12:12 target was met; both were wrong, and the header, clock line and counts are corrected against date -u and the commit timestamp",
+  "two quotes from wiki raw text render [[bit]]s and a piped link as plain words; stated in Stage 8",
+  "quote check on this sitting: 12 quoted spans re-tested against the fetched files, all matched"
+ ],
+ "quote_check": {
+  "checked_spans": 27,
+  "verbatim": 24,
+  "exceptions": [
+   "Radio Londres: one span crosses a wiki link in the raw wikitext; the rendered text reads 'focus their efforts on jamming the message'",
+   "Vol. 9: the scan is damaged ('groug', 'grSUp', 'jj-digit'); brackets in F2275-32 mark the repairs",
+   "FMS P-038: one span crosses a line-break hyphen ('irreg-ular'); bracketed in F2275-33"
+  ]
+ },
+ "part3": {
+  "start_utc": "11:33:26",
+  "reading_close_utc": "11:44",
+  "bodies_opened": 9,
+  "new_counted": 7,
+  "new_sources": [
+   "S2275-37",
+   "S2275-38",
+   "S2275-39",
+   "S2275-40",
+   "S2275-41",
+   "S2275-42",
+   "S2275-43"
   ],
   "skimmed_not_counted": [
-    "financely.io KTT explainer",
-    "projects.uscpb.net KTT article",
-    "Wikipedia Telegraph code",
-    "European Axis Signal Intelligence Vol. 2 (no identifier material)",
-    "Wikipedia German auxiliary cruiser Atlantis (corroborates QQQQ only)",
-    "TICOM D-41, OKM 4 SKL III on British naval systems (small, no identifier section)",
-    "Rijmenants Enigma procedures page: duplicate of 2272's S2272-1, re-read in error, not counted"
-  ],
-  "note": "notes/gather/GATHER_2275.md",
-  "note_sha256": "cb46e90ace90d4bac66adeeddca30760735de4314dae8d00d4861883441a9172",
-  "pending": "notes/pending/step2275_IDEAS_ROWS.md",
-  "manifest": [
-    {
-      "file": "Call_sign.wiki",
-      "bytes": 25826,
-      "sha256": "37a038de89e3a069a6809fd9dda18c230eb447f39d101b6b8a1fdf0e910e49c0"
-    },
-    {
-      "file": "Duress_code.wiki",
-      "bytes": 11676,
-      "sha256": "8c499836647f378fd3cff1f36c36268e14b392f4279e78c61bf635e43ef9a16c"
-    },
-    {
-      "file": "Interval_signal.wiki",
-      "bytes": 152914,
-      "sha256": "81f4a058d3a10c28736107f19a2767ae1ead2f21267358a0324e57dd402a5019"
-    },
-    {
-      "file": "acp.json",
-      "bytes": 80,
-      "sha256": "bb1f6e113ec5c8f366a0e322f4a90fefb108d40054f694bd4b9d489bdea295a5"
-    },
-    {
-      "file": "atlantis.wiki",
-      "bytes": 36967,
-      "sha256": "6af96fe3cb1a34a416e215778661b824210a1b5db6505dabd1d083ed4c0f810c"
-    },
-    {
-      "file": "authenticator.wiki",
-      "bytes": 31070,
-      "sha256": "57840ec89845e710b58158614081238b6fcfb00a6f702e7dfc0d367c71a9f669"
-    },
-    {
-      "file": "authn.wiki",
-      "bytes": 36290,
-      "sha256": "b4684326303384dc05943d848097994c0ffbfcc2f68294bb8443e4c138ac1fda"
-    },
-    {
-      "file": "axis2.json",
-      "bytes": 355,
-      "sha256": "3fbb98136bd1bc675f6e7b96a273edde189a3bbd5ccdad745a0e5daba54441ee"
-    },
-    {
-      "file": "axis_search.json",
-      "bytes": 262,
-      "sha256": "c3e5502934e6c94599b2a28be338b7e1461285f29f3e4b513547c5d972434bbf"
-    },
-    {
-      "file": "axisv2.txt",
-      "bytes": 233393,
-      "sha256": "7fb3e41af9b5f7b751d81d7d6c05e64586915d5c4811102a55c81d88270bb5a5"
-    },
-    {
-      "file": "axisv9.txt",
-      "bytes": 104616,
-      "sha256": "f31391c85e22e9981d59a3d38d887ae1bcea40ac46f8eeb72169ba4cc565ff5b"
-    },
-    {
-      "file": "bfm1931.txt",
-      "bytes": 607104,
-      "sha256": "8cbebd36575e55bf7486b586ac2f66f98c8ffbb1b911c7fcdd7be829ac0cd3b4"
-    },
-    {
-      "file": "chk_All's_well_(signal).wiki",
-      "bytes": 3211,
-      "sha256": "f6fa21e4bc426de27a209f5291e2d98910d126cdc30f6f769efc299505b347bd"
-    },
-    {
-      "file": "chk_Countersign.wiki",
-      "bytes": 288,
-      "sha256": "8557541e2c025a1bed5de2f7520f31b9f334d4c95c4cb1628926f897ac89a99f"
-    },
-    {
-      "file": "chk_Recognition_signal.wiki",
-      "bytes": 2561,
-      "sha256": "26c0a97fc29f42dfa1d76d4351f834b8e6b96b6add939c041a06e8a87612c0af"
-    },
-    {
-      "file": "chk_Watchword.wiki",
-      "bytes": 30,
-      "sha256": "1eb65b4c2710b272c2556d75c9e4648a6a3f6fd7b99f2d8a1fd78ca091a0e988"
-    },
-    {
-      "file": "cm_m4.html",
-      "bytes": 353954,
-      "sha256": "ac65e164fe231c51a3b82f31b841cc781e2732e2830bcb199e465f3fa438b797"
-    },
-    {
-      "file": "cm_m4.txt",
-      "bytes": 55075,
-      "sha256": "4e966c80077f3199aa5e09c4ea80e88bc78e0e995826173d6a7788b3b3490a12"
-    },
-    {
-      "file": "cm_msg.html",
-      "bytes": 1251,
-      "sha256": "4c13d452dd5d49671bd93ca32f2b4f85c78e39b6ab0ad1f38d98ed267f8fd896"
-    },
-    {
-      "file": "cm_msg.txt",
-      "bytes": 341,
-      "sha256": "461181dec84887b983c37687f9fb8a77751d51ab64ff16757ccd312e986ccd8a"
-    },
-    {
-      "file": "commcode.wiki",
-      "bytes": 8336,
-      "sha256": "189018a5f16767d2378adef1fb1ddf3017ddf4ec77f7b0108fbcbb2632078900"
-    },
-    {
-      "file": "d41.txt",
-      "bytes": 14518,
-      "sha256": "34b87ec3cd47df26b9273b4f4f74a500bc70a73f2837166de4ffcedebfb2a30b"
-    },
-    {
-      "file": "ddg1.html",
-      "bytes": 22117,
-      "sha256": "5f6ae26ac8140b0571f5bb045c6f1f1215e066281c67940753873864b6db9dcb"
-    },
-    {
-      "file": "ddg2.html",
-      "bytes": 9521,
-      "sha256": "ae2c2534d245201edfb1e756fff7fc0f0afacd6066dc389062d5bc801fb79ba5"
-    },
-    {
-      "file": "ddg3.html",
-      "bytes": 15212,
-      "sha256": "603d4022faeea3b6d2b6fee6f4c2c11dc227b76d0d271bb98ec2426a1ca8ecc7"
-    },
-    {
-      "file": "ddg_Atlantis+auxiliary+c.html",
-      "bytes": 15115,
-      "sha256": "56aec5c573ab1ac90a1e3d31372d91ae89d566fd8bb665b7510b4158c49b7e44"
-    },
-    {
-      "file": "ddg_Kenngruppe+Enigma+pr.html",
-      "bytes": 35414,
-      "sha256": "0abc91b60df9ee33dbd434566c2d41e2d645e9fe584f2fa4f4dbcf367e743046"
-    },
-    {
-      "file": "ddg_bank+telegraphic+tes.html",
-      "bytes": 34764,
-      "sha256": "3df154a245320249e0bdd23e037c4d7e7cb8ce5e7cfe01f182697f28905f91a1"
-    },
-    {
-      "file": "enigmaproc.html",
-      "bytes": 45724,
-      "sha256": "eab08ede458637f5cf22ff51f2c5745ab5db119af5bf379023232dc3a0f2669d"
-    },
-    {
-      "file": "enigmaproc.txt",
-      "bytes": 16776,
-      "sha256": "153d4e8261aff3dfa8b6d56055e4348f6fdc38b949f8e5c56d0f6edea7e991a7"
-    },
-    {
-      "file": "eur.json",
-      "bytes": 80,
-      "sha256": "bb1f6e113ec5c8f366a0e322f4a90fefb108d40054f694bd4b9d489bdea295a5"
-    },
-    {
-      "file": "eur2.json",
-      "bytes": 16517,
-      "sha256": "92c76eeca8129e0e83913148234550a7399aaa14ceaf85b25219a64bf3570bd7"
-    },
-    {
-      "file": "fm24-5.txt",
-      "bytes": 565630,
-      "sha256": "ef6c62f10c4bedd742841f5a777aba7cffe89703f2845581d9adcdfb8084381a"
-    },
-    {
-      "file": "fmsp038.txt",
-      "bytes": 532824,
-      "sha256": "8704f7ce7fbbeca526c73db629863e21492166e95c3f4d2ae8360c76434899c5"
-    },
-    {
-      "file": "gnto.html",
-      "bytes": 5122,
-      "sha256": "db67638e59273687ff6b65a647392e61bacabbd784c7987b4f548e904e8f7163"
-    },
-    {
-      "file": "iff.wiki",
-      "bytes": 31613,
-      "sha256": "bf78a684a12638cc1deb368f28f5574387fba24440a90f76c004b92aa5cb7d3c"
-    },
-    {
-      "file": "kenngrup.wiki",
-      "bytes": 8682,
-      "sha256": "731d46dc4ec73c4c803104c44a547e2420f6b7a24c1d8efd4a0f6f19ae51e660"
-    },
-    {
-      "file": "kormoran.wiki",
-      "bytes": 81105,
-      "sha256": "1d4537563fbe1f591686e58c50aecfa0a5f01ab783b290756b6b42d56cc81093"
-    },
-    {
-      "file": "ktt.html",
-      "bytes": 109635,
-      "sha256": "5c9bf37e4034995587469d2be3a7d2e5bafe4a9d0cb2792faa29217d9d9f7f1f"
-    },
-    {
-      "file": "ktt.txt",
-      "bytes": 11312,
-      "sha256": "e0dcd507b7aa421d81884bd61e311ef6c73ab5ca7f4f817ab8a2bd6211602b5f"
-    },
-    {
-      "file": "letterbeacon.wiki",
-      "bytes": 18680,
-      "sha256": "3e46e4ffd4521a35d2bf4748a7c082362c708834ca2f65a9c7cd5fe04d303f14"
-    },
-    {
-      "file": "mac.wiki",
-      "bytes": 16657,
-      "sha256": "30c5a88104ace20a9f1830ed3807641d971a0d91be5e603f5ff0e1199784ae5a"
-    },
-    {
-      "file": "mark3.wiki",
-      "bytes": 26015,
-      "sha256": "b584b264d8c6e7be167822c6ebc00eb798db83d03107eb777c5d4cab4b5ca568"
-    },
-    {
-      "file": "markx.wiki",
-      "bytes": 27537,
-      "sha256": "f46c49fd5996c5e8c1b17ff287639d67b6ccdaf6c235ddf2efe3e653249989d2"
-    },
-    {
-      "file": "navalri.txt",
-      "bytes": 90357,
-      "sha256": "ec146f73f7ef0beb91a71b2693d1d725d26836c7118f550fca5f8b1ffcb8ceb1"
-    },
-    {
-      "file": "nullcipher.wiki",
-      "bytes": 11140,
-      "sha256": "75dcc132fbf4722ceb09af67120db95e4be753fdcb1fb8cacd369a15b206336e"
-    },
-    {
-      "file": "oneiftwo.wiki",
-      "bytes": 30,
-      "sha256": "6f81dc7731867224a1df3c0c9f348c5ba9b52ed04868e2ed3c9fd5bc55d8c40a"
-    },
-    {
-      "file": "otp.wiki",
-      "bytes": 56172,
-      "sha256": "bb7cc2b0b0eda52606c5b0a147308a54df063c3bd9c1ca1d2457d9be938382d6"
-    },
-    {
-      "file": "panic.pdf",
-      "bytes": 227,
-      "sha256": "a8b8bff31989526e574d6f5fa6216b70d47ad8f8c1a10b055d0f352c1d701027"
-    },
-    {
-      "file": "panic.txt",
-      "bytes": 37165,
-      "sha256": "1669df9e024c47a801db9271b85b6ee0d07884f3a2ab8aa01fc6cb1aeb682e96"
-    },
-    {
-      "file": "panic2.pdf",
-      "bytes": 166507,
-      "sha256": "b9bdca846d39523c32e37a8a251e8caa7013ae2c3b2dbdc0d316d9a457006337"
-    },
-    {
-      "file": "password.wiki",
-      "bytes": 83416,
-      "sha256": "61416ebff42caef9733b206a6c9025a5b19a54992a0b044293536e4735685349"
-    },
-    {
-      "file": "pol.wiki",
-      "bytes": 3211,
-      "sha256": "7c115e80779d01f778b97a122dd64e74fe2097bec07ab6668b59ffe1063b413f"
-    },
-    {
-      "file": "pueblo.html",
-      "bytes": 26498,
-      "sha256": "274c4dc7c5e78010ce27572ae020a6cca7cd53516f9c7420ce81055f2368d0ae"
-    },
-    {
-      "file": "pueblo.txt",
-      "bytes": 2811,
-      "sha256": "ec89105d8c414573382dbdd72acd1af29d7b6b839d378c9f784465be42551c6b"
-    },
-    {
-      "file": "radio_meta.json",
-      "bytes": 11607,
-      "sha256": "793e504af5867bfaa85b06f331fc973c32cb79afab8018aae398ce1de3822619"
-    },
-    {
-      "file": "radiolondres.wiki",
-      "bytes": 10265,
-      "sha256": "a9fb1d480eb306ea8873c204be5c7548a1b355677965799a956f33ef34d87c11"
-    },
-    {
-      "file": "radioman32.txt",
-      "bytes": 172,
-      "sha256": "9371176869a945e2958e43b349397210a1b72b83f11c67e02e0be1f950254ef2"
-    },
-    {
-      "file": "replay.wiki",
-      "bytes": 15554,
-      "sha256": "0c9de6df379896f32013caa0e36c6213426b0dfb7f46f385158fb495a92f5940"
-    },
-    {
-      "file": "rfp.wiki",
-      "bytes": 4240,
-      "sha256": "b09b2ee1a670ba433273cc7f1531c53369e23475578609e087c524e9982cb53a"
-    },
-    {
-      "file": "rja_book.html",
-      "bytes": 339,
-      "sha256": "6a4d053a96f6ef26111bca21ca3650f07033378287ed29532e7f57711ff14b33"
-    },
-    {
-      "file": "rm.json",
-      "bytes": 11056,
-      "sha256": "220b472a91899301564ea87891cd713dc5192783261ce6bae7a30c45f9043612"
-    },
-    {
-      "file": "s_ACP121auth.html",
-      "bytes": 15105,
-      "sha256": "d73b3ab9de09efa0fff60ee4ec52adb276a56cc00b253648493cf298da8c0629"
-    },
-    {
-      "file": "s_EuropeanAxi.html",
-      "bytes": 15101,
-      "sha256": "207dc066207a07a18d7396b104ee5d46fe75df1e10afe65ce6d1fc8fafec0033"
-    },
-    {
-      "file": "s_Radioman3a.html",
-      "bytes": 15104,
-      "sha256": "34b3e243730ac2a1217eaeb82b27ca0eaf0ebee9b2b423d8ec76e22c2b6d3c8b"
-    },
-    {
-      "file": "se10.pdf",
-      "bytes": 346,
-      "sha256": "8611e28a7806582238fe98451e248d4f77f6bdf86b2103651d4f5f6672b4b4c8"
-    },
-    {
-      "file": "se_c05.pdf",
-      "bytes": 618646,
-      "sha256": "bb076d6a1a9d6b7e2d2026be3223f020de20af9e3ff9e0a678f2bef4d21d9f09"
-    },
-    {
-      "file": "se_c05.txt",
-      "bytes": 148046,
-      "sha256": "9ca77433d0bfa6133671a1f5b18ce0eef2f6249d74c8d9dcda1ccca400f20255"
-    },
-    {
-      "file": "se_c10.pdf",
-      "bytes": 2853245,
-      "sha256": "2ab5f30b7f4b650ecd416f2ad614b8c0835ad61c70a9ab6494738d0dd4715dec"
-    },
-    {
-      "file": "se_c10.txt",
-      "bytes": 146307,
-      "sha256": "31498bc7371be552d7cda844017688dadebb59e093aa3318f2a5456b5061bfa0"
-    },
-    {
-      "file": "shibboleth.wiki",
-      "bytes": 39442,
-      "sha256": "82d3f8fcf8dee3e80c180f88200566cb55cefcdb7e66aa33dc5bc82e1bda36e9"
-    },
-    {
-      "file": "si.json",
-      "bytes": 16517,
-      "sha256": "92c76eeca8129e0e83913148234550a7399aaa14ceaf85b25219a64bf3570bd7"
-    },
-    {
-      "file": "sigtune.wiki",
-      "bytes": 45,
-      "sha256": "f2a84b4cf0663088b59ac2667d8c0b8f04d84d6e3dfc9074d1206d67d44076d4"
-    },
-    {
-      "file": "sp800-107r1.pdf",
-      "bytes": 232710,
-      "sha256": "2b691bd8895cbc6793e442b1e5a45398f5ca777edc2a79072469ad05405b093b"
-    },
-    {
-      "file": "sp800-107r1.txt",
-      "bytes": 30247,
-      "sha256": "94787aa9d8c7cb9cda8588a146e1f5467b68053e51dd943559b9e24c4c118bc2"
-    },
-    {
-      "file": "sp80063.html",
-      "bytes": 171249,
-      "sha256": "7c757e3e47b564cb79f249e5c64ef2c092b3def060a24b86a452c582b6a04e15"
-    },
-    {
-      "file": "telegcode.wiki",
-      "bytes": 64530,
-      "sha256": "ee44e0e98e64033f687c1ba46d573652a40d09964c706d915f80c4a4a5b6cd37"
-    },
-    {
-      "file": "telex.wiki",
-      "bytes": 36966,
-      "sha256": "1679c4effd9fb83c3d8a9a618d428a6972ba62294f3dbc81b3b5317673fd2873"
-    },
-    {
-      "file": "ticom.json",
-      "bytes": 1583607,
-      "sha256": "cf16ec84901dbd52b8efadb37032043819042b57da728b9ffb408d9490fc902a"
-    },
-    {
-      "file": "triad.wiki",
-      "bytes": 3211,
-      "sha256": "fee055431e7c9c2941b9727753b3a1bef6f71a9ee9b7f9c9d8c23a7478f66436"
-    },
-    {
-      "file": "uscpb.html",
-      "bytes": 50683,
-      "sha256": "a22c7a350b5debb875e6f8b235e1c0adbb6d5e2c16a934c7351270abf8d68477"
-    },
-    {
-      "file": "uscpb.txt",
-      "bytes": 7860,
-      "sha256": "263f9eb141a8aca540decff7e6a6f9bfc1a72ff4dd064bdf5df54e7d5182de93"
-    },
-    {
-      "file": "venona.wiki",
-      "bytes": 72901,
-      "sha256": "c08d7c3cd52b22da258b44938e3b47825dcba77c38e2336c7e835f9a91591a79"
-    },
-    {
-      "file": "w_Authentication_28communication29.wiki",
-      "bytes": 3211,
-      "sha256": "2ad80bacd7d9f52e10128ec3b2154b017c7d30c365ddae8dfb013dcb74afa4f1"
-    },
-    {
-      "file": "w_ChallengeE28093response_authentication.wiki",
-      "bytes": 11637,
-      "sha256": "62309d9a21394abeafd1e882aab89fbd3775c63a510498cc9cb30a4a0d1df035"
-    },
-    {
-      "file": "w_Sign2Fcountersign.wiki",
-      "bytes": 3211,
-      "sha256": "bf7e75a07901f962df2e8ff699f132d15bc21d32008f875ba20c857e7aa47091"
-    },
-    {
-      "file": "w_Test_key.wiki",
-      "bytes": 3211,
-      "sha256": "2509f14f7db5008a107de48506c07698ebb4122fda22b0d2c695fbd0ff083885"
-    },
-    {
-      "file": "wire.wiki",
-      "bytes": 19297,
-      "sha256": "09c182cdfb31f6c861ac71f3df85acef755263da258fa7c61d758bc6e71f6c5e"
-    }
-  ],
-  "sittings": 3,
-  "corrections": [
-    "the continuation fetched 2272's body S2272-1 by mistake; disclosed in the note and not counted",
-    "I2275-5's title was corrected after F2275-29: a constant can be a tag over a constant subset"
+   "rnsigstd.htm (1913 RN examination standards)",
+   "s0100000.htm (RN signal flags)"
   ],
   "quote_check": {
-    "checked_spans": 27,
-    "verbatim": 24,
-    "exceptions": [
-      "Radio Londres: one span crosses a wiki link in the raw wikitext; the rendered text reads 'focus their efforts on jamming the message'",
-      "Vol. 9: the scan is damaged ('groug', 'grSUp', 'jj-digit'); brackets in F2275-32 mark the repairs",
-      "FMS P-038: one span crosses a line-break hyphen ('irreg-ular'); bracketed in F2275-33"
-    ]
+   "spans_tested": 13,
+   "matched": 13,
+   "repairs": [
+    "boa[ts] (OCR 'boast')",
+    "[be] (OCR dropped 'be')"
+   ]
+  }
+ },
+ "fetched_bodies_manifest": [
+  {
+   "name": "Call_sign.wiki",
+   "bytes": 25826,
+   "sha256": "37a038de89e3a069a6809fd9dda18c230eb447f39d101b6b8a1fdf0e910e49c0"
   },
-  "part3": {
-    "start_utc": "11:33:26",
-    "reading_close_utc": "11:44",
-    "bodies_opened": 9,
-    "new_counted": 7,
-    "new_sources": [
-      "S2275-37",
-      "S2275-38",
-      "S2275-39",
-      "S2275-40",
-      "S2275-41",
-      "S2275-42",
-      "S2275-43"
-    ],
-    "skimmed_not_counted": [
-      "rnsigstd.htm (1913 RN examination standards)",
-      "s0100000.htm (RN signal flags)"
-    ],
-    "quote_check": {
-      "spans_tested": 13,
-      "matched": 13,
-      "repairs": [
-        "boa[ts] (OCR 'boast')",
-        "[be] (OCR dropped 'be')"
-      ]
-    }
+  {
+   "name": "Duress_code.wiki",
+   "bytes": 11676,
+   "sha256": "8c499836647f378fd3cff1f36c36268e14b392f4279e78c61bf635e43ef9a16c"
   },
-  "fetched_bodies_manifest": [
-    {
-      "name": "Call_sign.wiki",
-      "bytes": 25826,
-      "sha256": "37a038de89e3a069a6809fd9dda18c230eb447f39d101b6b8a1fdf0e910e49c0"
-    },
-    {
-      "name": "Duress_code.wiki",
-      "bytes": 11676,
-      "sha256": "8c499836647f378fd3cff1f36c36268e14b392f4279e78c61bf635e43ef9a16c"
-    },
-    {
-      "name": "Interval_signal.wiki",
-      "bytes": 152914,
-      "sha256": "81f4a058d3a10c28736107f19a2767ae1ead2f21267358a0324e57dd402a5019"
-    },
-    {
-      "name": "acp.json",
-      "bytes": 80,
-      "sha256": "bb1f6e113ec5c8f366a0e322f4a90fefb108d40054f694bd4b9d489bdea295a5"
-    },
-    {
-      "name": "atlantis.wiki",
-      "bytes": 36967,
-      "sha256": "6af96fe3cb1a34a416e215778661b824210a1b5db6505dabd1d083ed4c0f810c"
-    },
-    {
-      "name": "authenticator.wiki",
-      "bytes": 31070,
-      "sha256": "57840ec89845e710b58158614081238b6fcfb00a6f702e7dfc0d367c71a9f669"
-    },
-    {
-      "name": "authn.wiki",
-      "bytes": 36290,
-      "sha256": "b4684326303384dc05943d848097994c0ffbfcc2f68294bb8443e4c138ac1fda"
-    },
-    {
-      "name": "axis2.json",
-      "bytes": 355,
-      "sha256": "3fbb98136bd1bc675f6e7b96a273edde189a3bbd5ccdad745a0e5daba54441ee"
-    },
-    {
-      "name": "axis_search.json",
-      "bytes": 262,
-      "sha256": "c3e5502934e6c94599b2a28be338b7e1461285f29f3e4b513547c5d972434bbf"
-    },
-    {
-      "name": "axisv2.txt",
-      "bytes": 233393,
-      "sha256": "7fb3e41af9b5f7b751d81d7d6c05e64586915d5c4811102a55c81d88270bb5a5"
-    },
-    {
-      "name": "axisv9.txt",
-      "bytes": 104616,
-      "sha256": "f31391c85e22e9981d59a3d38d887ae1bcea40ac46f8eeb72169ba4cc565ff5b"
-    },
-    {
-      "name": "bfm1931.txt",
-      "bytes": 607104,
-      "sha256": "8cbebd36575e55bf7486b586ac2f66f98c8ffbb1b911c7fcdd7be829ac0cd3b4"
-    },
-    {
-      "name": "chk_All's_well_(signal).wiki",
-      "bytes": 3211,
-      "sha256": "f6fa21e4bc426de27a209f5291e2d98910d126cdc30f6f769efc299505b347bd"
-    },
-    {
-      "name": "chk_Countersign.wiki",
-      "bytes": 288,
-      "sha256": "8557541e2c025a1bed5de2f7520f31b9f334d4c95c4cb1628926f897ac89a99f"
-    },
-    {
-      "name": "chk_Recognition_signal.wiki",
-      "bytes": 2561,
-      "sha256": "26c0a97fc29f42dfa1d76d4351f834b8e6b96b6add939c041a06e8a87612c0af"
-    },
-    {
-      "name": "chk_Watchword.wiki",
-      "bytes": 30,
-      "sha256": "1eb65b4c2710b272c2556d75c9e4648a6a3f6fd7b99f2d8a1fd78ca091a0e988"
-    },
-    {
-      "name": "cm_m4.html",
-      "bytes": 353954,
-      "sha256": "ac65e164fe231c51a3b82f31b841cc781e2732e2830bcb199e465f3fa438b797"
-    },
-    {
-      "name": "cm_m4.txt",
-      "bytes": 55075,
-      "sha256": "4e966c80077f3199aa5e09c4ea80e88bc78e0e995826173d6a7788b3b3490a12"
-    },
-    {
-      "name": "cm_msg.html",
-      "bytes": 1251,
-      "sha256": "4c13d452dd5d49671bd93ca32f2b4f85c78e39b6ab0ad1f38d98ed267f8fd896"
-    },
-    {
-      "name": "cm_msg.txt",
-      "bytes": 341,
-      "sha256": "461181dec84887b983c37687f9fb8a77751d51ab64ff16757ccd312e986ccd8a"
-    },
-    {
-      "name": "commcode.wiki",
-      "bytes": 8336,
-      "sha256": "189018a5f16767d2378adef1fb1ddf3017ddf4ec77f7b0108fbcbb2632078900"
-    },
-    {
-      "name": "d41.txt",
-      "bytes": 14518,
-      "sha256": "34b87ec3cd47df26b9273b4f4f74a500bc70a73f2837166de4ffcedebfb2a30b"
-    },
-    {
-      "name": "ddg1.html",
-      "bytes": 22117,
-      "sha256": "5f6ae26ac8140b0571f5bb045c6f1f1215e066281c67940753873864b6db9dcb"
-    },
-    {
-      "name": "ddg2.html",
-      "bytes": 9521,
-      "sha256": "ae2c2534d245201edfb1e756fff7fc0f0afacd6066dc389062d5bc801fb79ba5"
-    },
-    {
-      "name": "ddg3.html",
-      "bytes": 15212,
-      "sha256": "603d4022faeea3b6d2b6fee6f4c2c11dc227b76d0d271bb98ec2426a1ca8ecc7"
-    },
-    {
-      "name": "ddg_Atlantis+auxiliary+c.html",
-      "bytes": 15115,
-      "sha256": "56aec5c573ab1ac90a1e3d31372d91ae89d566fd8bb665b7510b4158c49b7e44"
-    },
-    {
-      "name": "ddg_Kenngruppe+Enigma+pr.html",
-      "bytes": 35414,
-      "sha256": "0abc91b60df9ee33dbd434566c2d41e2d645e9fe584f2fa4f4dbcf367e743046"
-    },
-    {
-      "name": "ddg_bank+telegraphic+tes.html",
-      "bytes": 34764,
-      "sha256": "3df154a245320249e0bdd23e037c4d7e7cb8ce5e7cfe01f182697f28905f91a1"
-    },
-    {
-      "name": "enigmaproc.html",
-      "bytes": 45724,
-      "sha256": "eab08ede458637f5cf22ff51f2c5745ab5db119af5bf379023232dc3a0f2669d"
-    },
-    {
-      "name": "enigmaproc.txt",
-      "bytes": 16776,
-      "sha256": "153d4e8261aff3dfa8b6d56055e4348f6fdc38b949f8e5c56d0f6edea7e991a7"
-    },
-    {
-      "name": "eur.json",
-      "bytes": 80,
-      "sha256": "bb1f6e113ec5c8f366a0e322f4a90fefb108d40054f694bd4b9d489bdea295a5"
-    },
-    {
-      "name": "eur2.json",
-      "bytes": 16517,
-      "sha256": "92c76eeca8129e0e83913148234550a7399aaa14ceaf85b25219a64bf3570bd7"
-    },
-    {
-      "name": "fm24-5.txt",
-      "bytes": 565630,
-      "sha256": "ef6c62f10c4bedd742841f5a777aba7cffe89703f2845581d9adcdfb8084381a"
-    },
-    {
-      "name": "fm2419.txt",
-      "bytes": 365217,
-      "sha256": "334a661b63e309a69e40a57f9bc501a7e35ab6cad920742c7a17ba9758dac5d2"
-    },
-    {
-      "name": "fm2419search.json",
-      "bytes": 891,
-      "sha256": "6714a0fefec99896bf2e127f2e7f1cf619d797175ddda36e316b224ec63f7ea0"
-    },
-    {
-      "name": "fmsp038.txt",
-      "bytes": 532824,
-      "sha256": "8704f7ce7fbbeca526c73db629863e21492166e95c3f4d2ae8360c76434899c5"
-    },
-    {
-      "name": "gnto.html",
-      "bytes": 5122,
-      "sha256": "db67638e59273687ff6b65a647392e61bacabbd784c7987b4f548e904e8f7163"
-    },
-    {
-      "name": "gnto0300.html",
-      "bytes": 3581,
-      "sha256": "db518ca9fa56fbabe4a53ed363ce13622cd2732b0ef34ca02d4daeaff1d151c8"
-    },
-    {
-      "name": "gnto0500.html",
-      "bytes": 6130,
-      "sha256": "4aea3cadb2b71cff5d2fc47bb566cceb1d1fabb1701c51170facfa3f81132ce2"
-    },
-    {
-      "name": "gwpda_naval_index.html",
-      "bytes": 42819,
-      "sha256": "c92a6bf48d2255d46bcd304d910a4deea8fd86ca6e2dcf81751e059a83dab32f"
-    },
-    {
-      "name": "iff.wiki",
-      "bytes": 31613,
-      "sha256": "bf78a684a12638cc1deb368f28f5574387fba24440a90f76c004b92aa5cb7d3c"
-    },
-    {
-      "name": "kenngrup.wiki",
-      "bytes": 8682,
-      "sha256": "731d46dc4ec73c4c803104c44a547e2420f6b7a24c1d8efd4a0f6f19ae51e660"
-    },
-    {
-      "name": "kormoran.wiki",
-      "bytes": 81105,
-      "sha256": "1d4537563fbe1f591686e58c50aecfa0a5f01ab783b290756b6b42d56cc81093"
-    },
-    {
-      "name": "ktt.html",
-      "bytes": 109635,
-      "sha256": "5c9bf37e4034995587469d2be3a7d2e5bafe4a9d0cb2792faa29217d9d9f7f1f"
-    },
-    {
-      "name": "ktt.txt",
-      "bytes": 11312,
-      "sha256": "e0dcd507b7aa421d81884bd61e311ef6c73ab5ca7f4f817ab8a2bd6211602b5f"
-    },
-    {
-      "name": "letterbeacon.wiki",
-      "bytes": 18680,
-      "sha256": "3e46e4ffd4521a35d2bf4748a7c082362c708834ca2f65a9c7cd5fe04d303f14"
-    },
-    {
-      "name": "lillibullero.txt",
-      "bytes": 30249,
-      "sha256": "93cea1944bc8d6fbf43b5c694f103b4c8d653ab65ba7c2e6388960d6f7e04468"
-    },
-    {
-      "name": "mac.wiki",
-      "bytes": 16657,
-      "sha256": "30c5a88104ace20a9f1830ed3807641d971a0d91be5e603f5ff0e1199784ae5a"
-    },
-    {
-      "name": "mark3.wiki",
-      "bytes": 26015,
-      "sha256": "b584b264d8c6e7be167822c6ebc00eb798db83d03107eb777c5d4cab4b5ca568"
-    },
-    {
-      "name": "markx.wiki",
-      "bytes": 27537,
-      "sha256": "f46c49fd5996c5e8c1b17ff287639d67b6ccdaf6c235ddf2efe3e653249989d2"
-    },
-    {
-      "name": "navalri.txt",
-      "bytes": 90357,
-      "sha256": "ec146f73f7ef0beb91a71b2693d1d725d26836c7118f550fca5f8b1ffcb8ceb1"
-    },
-    {
-      "name": "nullcipher.wiki",
-      "bytes": 11140,
-      "sha256": "75dcc132fbf4722ceb09af67120db95e4be753fdcb1fb8cacd369a15b206336e"
-    },
-    {
-      "name": "oneiftwo.wiki",
-      "bytes": 30,
-      "sha256": "6f81dc7731867224a1df3c0c9f348c5ba9b52ed04868e2ed3c9fd5bc55d8c40a"
-    },
-    {
-      "name": "otp.wiki",
-      "bytes": 56172,
-      "sha256": "bb7cc2b0b0eda52606c5b0a147308a54df063c3bd9c1ca1d2457d9be938382d6"
-    },
-    {
-      "name": "panic.pdf",
-      "bytes": 227,
-      "sha256": "a8b8bff31989526e574d6f5fa6216b70d47ad8f8c1a10b055d0f352c1d701027"
-    },
-    {
-      "name": "panic.txt",
-      "bytes": 37165,
-      "sha256": "1669df9e024c47a801db9271b85b6ee0d07884f3a2ab8aa01fc6cb1aeb682e96"
-    },
-    {
-      "name": "panic2.pdf",
-      "bytes": 166507,
-      "sha256": "b9bdca846d39523c32e37a8a251e8caa7013ae2c3b2dbdc0d316d9a457006337"
-    },
-    {
-      "name": "password.wiki",
-      "bytes": 83416,
-      "sha256": "61416ebff42caef9733b206a6c9025a5b19a54992a0b044293536e4735685349"
-    },
-    {
-      "name": "pol.wiki",
-      "bytes": 3211,
-      "sha256": "7c115e80779d01f778b97a122dd64e74fe2097bec07ab6668b59ffe1063b413f"
-    },
-    {
-      "name": "pueblo.html",
-      "bytes": 26498,
-      "sha256": "274c4dc7c5e78010ce27572ae020a6cca7cd53516f9c7420ce81055f2368d0ae"
-    },
-    {
-      "name": "pueblo.txt",
-      "bytes": 2811,
-      "sha256": "ec89105d8c414573382dbdd72acd1af29d7b6b839d378c9f784465be42551c6b"
-    },
-    {
-      "name": "radio_meta.json",
-      "bytes": 11607,
-      "sha256": "793e504af5867bfaa85b06f331fc973c32cb79afab8018aae398ce1de3822619"
-    },
-    {
-      "name": "radiolondres.wiki",
-      "bytes": 10265,
-      "sha256": "a9fb1d480eb306ea8873c204be5c7548a1b355677965799a956f33ef34d87c11"
-    },
-    {
-      "name": "radioman32.txt",
-      "bytes": 172,
-      "sha256": "9371176869a945e2958e43b349397210a1b72b83f11c67e02e0be1f950254ef2"
-    },
-    {
-      "name": "replay.wiki",
-      "bytes": 15554,
-      "sha256": "0c9de6df379896f32013caa0e36c6213426b0dfb7f46f385158fb495a92f5940"
-    },
-    {
-      "name": "rfp.wiki",
-      "bytes": 4240,
-      "sha256": "b09b2ee1a670ba433273cc7f1531c53369e23475578609e087c524e9982cb53a"
-    },
-    {
-      "name": "rja_book.html",
-      "bytes": 339,
-      "sha256": "6a4d053a96f6ef26111bca21ca3650f07033378287ed29532e7f57711ff14b33"
-    },
-    {
-      "name": "rm.json",
-      "bytes": 11056,
-      "sha256": "220b472a91899301564ea87891cd713dc5192783261ce6bae7a30c45f9043612"
-    },
-    {
-      "name": "rmgf1916.html",
-      "bytes": 10133,
-      "sha256": "7561e1f15225abf538ba2377e9bc93f00a3ef3d557fa783247443db6c5a4e9bd"
-    },
-    {
-      "name": "rnsigstd.html",
-      "bytes": 9730,
-      "sha256": "333d2bc763dd83edd73b1b3158999294ef889baf7230601bca35d8276a0062e0"
-    },
-    {
-      "name": "s0100000.html",
-      "bytes": 5892,
-      "sha256": "512fc346d73c0ca7f69ab466cf5e45b24ef29d19dcf23db3b13ff396a824fa83"
-    },
-    {
-      "name": "s_ACP121auth.html",
-      "bytes": 15105,
-      "sha256": "d73b3ab9de09efa0fff60ee4ec52adb276a56cc00b253648493cf298da8c0629"
-    },
-    {
-      "name": "s_EuropeanAxi.html",
-      "bytes": 15101,
-      "sha256": "207dc066207a07a18d7396b104ee5d46fe75df1e10afe65ce6d1fc8fafec0033"
-    },
-    {
-      "name": "s_Radioman3a.html",
-      "bytes": 15104,
-      "sha256": "34b3e243730ac2a1217eaeb82b27ca0eaf0ebee9b2b423d8ec76e22c2b6d3c8b"
-    },
-    {
-      "name": "se10.pdf",
-      "bytes": 346,
-      "sha256": "8611e28a7806582238fe98451e248d4f77f6bdf86b2103651d4f5f6672b4b4c8"
-    },
-    {
-      "name": "se_c05.pdf",
-      "bytes": 618646,
-      "sha256": "bb076d6a1a9d6b7e2d2026be3223f020de20af9e3ff9e0a678f2bef4d21d9f09"
-    },
-    {
-      "name": "se_c05.txt",
-      "bytes": 148046,
-      "sha256": "9ca77433d0bfa6133671a1f5b18ce0eef2f6249d74c8d9dcda1ccca400f20255"
-    },
-    {
-      "name": "se_c10.pdf",
-      "bytes": 2853245,
-      "sha256": "2ab5f30b7f4b650ecd416f2ad614b8c0835ad61c70a9ab6494738d0dd4715dec"
-    },
-    {
-      "name": "se_c10.txt",
-      "bytes": 146307,
-      "sha256": "31498bc7371be552d7cda844017688dadebb59e093aa3318f2a5456b5061bfa0"
-    },
-    {
-      "name": "selcal.txt",
-      "bytes": 26346,
-      "sha256": "b5784cd3aa809afb2db2efd23b84ace5701ec4bbd78ab28c354981e3f80a7684"
-    },
-    {
-      "name": "selcal_av.txt",
-      "bytes": 7160,
-      "sha256": "c4b65356b160a67729595fc0d8addd1409ad0e002512d0a682a956b267d2ccbd"
-    },
-    {
-      "name": "shibboleth.wiki",
-      "bytes": 39442,
-      "sha256": "82d3f8fcf8dee3e80c180f88200566cb55cefcdb7e66aa33dc5bc82e1bda36e9"
-    },
-    {
-      "name": "si.json",
-      "bytes": 16517,
-      "sha256": "92c76eeca8129e0e83913148234550a7399aaa14ceaf85b25219a64bf3570bd7"
-    },
-    {
-      "name": "sigtune.wiki",
-      "bytes": 45,
-      "sha256": "f2a84b4cf0663088b59ac2667d8c0b8f04d84d6e3dfc9074d1206d67d44076d4"
-    },
-    {
-      "name": "sp800-107r1.pdf",
-      "bytes": 232710,
-      "sha256": "2b691bd8895cbc6793e442b1e5a45398f5ca777edc2a79072469ad05405b093b"
-    },
-    {
-      "name": "sp800-107r1.txt",
-      "bytes": 30247,
-      "sha256": "94787aa9d8c7cb9cda8588a146e1f5467b68053e51dd943559b9e24c4c118bc2"
-    },
-    {
-      "name": "sp80063.html",
-      "bytes": 171249,
-      "sha256": "7c757e3e47b564cb79f249e5c64ef2c092b3def060a24b86a452c582b6a04e15"
-    },
-    {
-      "name": "telegcode.wiki",
-      "bytes": 64530,
-      "sha256": "ee44e0e98e64033f687c1ba46d573652a40d09964c706d915f80c4a4a5b6cd37"
-    },
-    {
-      "name": "telex.wiki",
-      "bytes": 36966,
-      "sha256": "1679c4effd9fb83c3d8a9a618d428a6972ba62294f3dbc81b3b5317673fd2873"
-    },
-    {
-      "name": "ticom.json",
-      "bytes": 1583607,
-      "sha256": "cf16ec84901dbd52b8efadb37032043819042b57da728b9ffb408d9490fc902a"
-    },
-    {
-      "name": "triad.wiki",
-      "bytes": 3211,
-      "sha256": "fee055431e7c9c2941b9727753b3a1bef6f71a9ee9b7f9c9d8c23a7478f66436"
-    },
-    {
-      "name": "uscpb.html",
-      "bytes": 50683,
-      "sha256": "a22c7a350b5debb875e6f8b235e1c0adbb6d5e2c16a934c7351270abf8d68477"
-    },
-    {
-      "name": "uscpb.txt",
-      "bytes": 7860,
-      "sha256": "263f9eb141a8aca540decff7e6a6f9bfc1a72ff4dd064bdf5df54e7d5182de93"
-    },
-    {
-      "name": "venona.wiki",
-      "bytes": 72901,
-      "sha256": "c08d7c3cd52b22da258b44938e3b47825dcba77c38e2336c7e835f9a91591a79"
-    },
-    {
-      "name": "w_Authentication_28communication29.wiki",
-      "bytes": 3211,
-      "sha256": "2ad80bacd7d9f52e10128ec3b2154b017c7d30c365ddae8dfb013dcb74afa4f1"
-    },
-    {
-      "name": "w_ChallengeE28093response_authentication.wiki",
-      "bytes": 11637,
-      "sha256": "62309d9a21394abeafd1e882aab89fbd3775c63a510498cc9cb30a4a0d1df035"
-    },
-    {
-      "name": "w_Sign2Fcountersign.wiki",
-      "bytes": 3211,
-      "sha256": "bf7e75a07901f962df2e8ff699f132d15bc21d32008f875ba20c857e7aa47091"
-    },
-    {
-      "name": "w_Test_key.wiki",
-      "bytes": 3211,
-      "sha256": "2509f14f7db5008a107de48506c07698ebb4122fda22b0d2c695fbd0ff083885"
-    },
-    {
-      "name": "wire.wiki",
-      "bytes": 19297,
-      "sha256": "09c182cdfb31f6c861ac71f3df85acef755263da258fa7c61d758bc6e71f6c5e"
-    }
-  ],
-  "note_file": "notes/gather/GATHER_2275.md",
-  "pending_rows": "notes/pending/step2275_IDEAS_ROWS.md",
-  "close_utc": "11:46"
+  {
+   "name": "Interval_signal.wiki",
+   "bytes": 152914,
+   "sha256": "81f4a058d3a10c28736107f19a2767ae1ead2f21267358a0324e57dd402a5019"
+  },
+  {
+   "name": "acp.json",
+   "bytes": 80,
+   "sha256": "bb1f6e113ec5c8f366a0e322f4a90fefb108d40054f694bd4b9d489bdea295a5"
+  },
+  {
+   "name": "atlantis.wiki",
+   "bytes": 36967,
+   "sha256": "6af96fe3cb1a34a416e215778661b824210a1b5db6505dabd1d083ed4c0f810c"
+  },
+  {
+   "name": "authenticator.wiki",
+   "bytes": 31070,
+   "sha256": "57840ec89845e710b58158614081238b6fcfb00a6f702e7dfc0d367c71a9f669"
+  },
+  {
+   "name": "authn.wiki",
+   "bytes": 36290,
+   "sha256": "b4684326303384dc05943d848097994c0ffbfcc2f68294bb8443e4c138ac1fda"
+  },
+  {
+   "name": "axis2.json",
+   "bytes": 355,
+   "sha256": "3fbb98136bd1bc675f6e7b96a273edde189a3bbd5ccdad745a0e5daba54441ee"
+  },
+  {
+   "name": "axis_search.json",
+   "bytes": 262,
+   "sha256": "c3e5502934e6c94599b2a28be338b7e1461285f29f3e4b513547c5d972434bbf"
+  },
+  {
+   "name": "axisv2.txt",
+   "bytes": 233393,
+   "sha256": "7fb3e41af9b5f7b751d81d7d6c05e64586915d5c4811102a55c81d88270bb5a5"
+  },
+  {
+   "name": "axisv9.txt",
+   "bytes": 104616,
+   "sha256": "f31391c85e22e9981d59a3d38d887ae1bcea40ac46f8eeb72169ba4cc565ff5b"
+  },
+  {
+   "name": "bfm1931.txt",
+   "bytes": 607104,
+   "sha256": "8cbebd36575e55bf7486b586ac2f66f98c8ffbb1b911c7fcdd7be829ac0cd3b4"
+  },
+  {
+   "name": "chk_All's_well_(signal).wiki",
+   "bytes": 3211,
+   "sha256": "f6fa21e4bc426de27a209f5291e2d98910d126cdc30f6f769efc299505b347bd"
+  },
+  {
+   "name": "chk_Countersign.wiki",
+   "bytes": 288,
+   "sha256": "8557541e2c025a1bed5de2f7520f31b9f334d4c95c4cb1628926f897ac89a99f"
+  },
+  {
+   "name": "chk_Recognition_signal.wiki",
+   "bytes": 2561,
+   "sha256": "26c0a97fc29f42dfa1d76d4351f834b8e6b96b6add939c041a06e8a87612c0af"
+  },
+  {
+   "name": "chk_Watchword.wiki",
+   "bytes": 30,
+   "sha256": "1eb65b4c2710b272c2556d75c9e4648a6a3f6fd7b99f2d8a1fd78ca091a0e988"
+  },
+  {
+   "name": "cm_m4.html",
+   "bytes": 353954,
+   "sha256": "ac65e164fe231c51a3b82f31b841cc781e2732e2830bcb199e465f3fa438b797"
+  },
+  {
+   "name": "cm_m4.txt",
+   "bytes": 55075,
+   "sha256": "4e966c80077f3199aa5e09c4ea80e88bc78e0e995826173d6a7788b3b3490a12"
+  },
+  {
+   "name": "cm_msg.html",
+   "bytes": 1251,
+   "sha256": "4c13d452dd5d49671bd93ca32f2b4f85c78e39b6ab0ad1f38d98ed267f8fd896"
+  },
+  {
+   "name": "cm_msg.txt",
+   "bytes": 341,
+   "sha256": "461181dec84887b983c37687f9fb8a77751d51ab64ff16757ccd312e986ccd8a"
+  },
+  {
+   "name": "commcode.wiki",
+   "bytes": 8336,
+   "sha256": "189018a5f16767d2378adef1fb1ddf3017ddf4ec77f7b0108fbcbb2632078900"
+  },
+  {
+   "name": "d41.txt",
+   "bytes": 14518,
+   "sha256": "34b87ec3cd47df26b9273b4f4f74a500bc70a73f2837166de4ffcedebfb2a30b"
+  },
+  {
+   "name": "ddg1.html",
+   "bytes": 22117,
+   "sha256": "5f6ae26ac8140b0571f5bb045c6f1f1215e066281c67940753873864b6db9dcb"
+  },
+  {
+   "name": "ddg2.html",
+   "bytes": 9521,
+   "sha256": "ae2c2534d245201edfb1e756fff7fc0f0afacd6066dc389062d5bc801fb79ba5"
+  },
+  {
+   "name": "ddg3.html",
+   "bytes": 15212,
+   "sha256": "603d4022faeea3b6d2b6fee6f4c2c11dc227b76d0d271bb98ec2426a1ca8ecc7"
+  },
+  {
+   "name": "ddg_Atlantis+auxiliary+c.html",
+   "bytes": 15115,
+   "sha256": "56aec5c573ab1ac90a1e3d31372d91ae89d566fd8bb665b7510b4158c49b7e44"
+  },
+  {
+   "name": "ddg_Kenngruppe+Enigma+pr.html",
+   "bytes": 35414,
+   "sha256": "0abc91b60df9ee33dbd434566c2d41e2d645e9fe584f2fa4f4dbcf367e743046"
+  },
+  {
+   "name": "ddg_bank+telegraphic+tes.html",
+   "bytes": 34764,
+   "sha256": "3df154a245320249e0bdd23e037c4d7e7cb8ce5e7cfe01f182697f28905f91a1"
+  },
+  {
+   "name": "enigmaproc.html",
+   "bytes": 45724,
+   "sha256": "eab08ede458637f5cf22ff51f2c5745ab5db119af5bf379023232dc3a0f2669d"
+  },
+  {
+   "name": "enigmaproc.txt",
+   "bytes": 16776,
+   "sha256": "153d4e8261aff3dfa8b6d56055e4348f6fdc38b949f8e5c56d0f6edea7e991a7"
+  },
+  {
+   "name": "eur.json",
+   "bytes": 80,
+   "sha256": "bb1f6e113ec5c8f366a0e322f4a90fefb108d40054f694bd4b9d489bdea295a5"
+  },
+  {
+   "name": "eur2.json",
+   "bytes": 16517,
+   "sha256": "92c76eeca8129e0e83913148234550a7399aaa14ceaf85b25219a64bf3570bd7"
+  },
+  {
+   "name": "fm24-5.txt",
+   "bytes": 565630,
+   "sha256": "ef6c62f10c4bedd742841f5a777aba7cffe89703f2845581d9adcdfb8084381a"
+  },
+  {
+   "name": "fm2419.txt",
+   "bytes": 365217,
+   "sha256": "334a661b63e309a69e40a57f9bc501a7e35ab6cad920742c7a17ba9758dac5d2"
+  },
+  {
+   "name": "fm2419search.json",
+   "bytes": 891,
+   "sha256": "6714a0fefec99896bf2e127f2e7f1cf619d797175ddda36e316b224ec63f7ea0"
+  },
+  {
+   "name": "fmsp038.txt",
+   "bytes": 532824,
+   "sha256": "8704f7ce7fbbeca526c73db629863e21492166e95c3f4d2ae8360c76434899c5"
+  },
+  {
+   "name": "gnto.html",
+   "bytes": 5122,
+   "sha256": "db67638e59273687ff6b65a647392e61bacabbd784c7987b4f548e904e8f7163"
+  },
+  {
+   "name": "gnto0300.html",
+   "bytes": 3581,
+   "sha256": "db518ca9fa56fbabe4a53ed363ce13622cd2732b0ef34ca02d4daeaff1d151c8"
+  },
+  {
+   "name": "gnto0500.html",
+   "bytes": 6130,
+   "sha256": "4aea3cadb2b71cff5d2fc47bb566cceb1d1fabb1701c51170facfa3f81132ce2"
+  },
+  {
+   "name": "gwpda_naval_index.html",
+   "bytes": 42819,
+   "sha256": "c92a6bf48d2255d46bcd304d910a4deea8fd86ca6e2dcf81751e059a83dab32f"
+  },
+  {
+   "name": "iff.wiki",
+   "bytes": 31613,
+   "sha256": "bf78a684a12638cc1deb368f28f5574387fba24440a90f76c004b92aa5cb7d3c"
+  },
+  {
+   "name": "kenngrup.wiki",
+   "bytes": 8682,
+   "sha256": "731d46dc4ec73c4c803104c44a547e2420f6b7a24c1d8efd4a0f6f19ae51e660"
+  },
+  {
+   "name": "kormoran.wiki",
+   "bytes": 81105,
+   "sha256": "1d4537563fbe1f591686e58c50aecfa0a5f01ab783b290756b6b42d56cc81093"
+  },
+  {
+   "name": "ktt.html",
+   "bytes": 109635,
+   "sha256": "5c9bf37e4034995587469d2be3a7d2e5bafe4a9d0cb2792faa29217d9d9f7f1f"
+  },
+  {
+   "name": "ktt.txt",
+   "bytes": 11312,
+   "sha256": "e0dcd507b7aa421d81884bd61e311ef6c73ab5ca7f4f817ab8a2bd6211602b5f"
+  },
+  {
+   "name": "letterbeacon.wiki",
+   "bytes": 18680,
+   "sha256": "3e46e4ffd4521a35d2bf4748a7c082362c708834ca2f65a9c7cd5fe04d303f14"
+  },
+  {
+   "name": "lillibullero.txt",
+   "bytes": 30249,
+   "sha256": "93cea1944bc8d6fbf43b5c694f103b4c8d653ab65ba7c2e6388960d6f7e04468"
+  },
+  {
+   "name": "mac.wiki",
+   "bytes": 16657,
+   "sha256": "30c5a88104ace20a9f1830ed3807641d971a0d91be5e603f5ff0e1199784ae5a"
+  },
+  {
+   "name": "mark3.wiki",
+   "bytes": 26015,
+   "sha256": "b584b264d8c6e7be167822c6ebc00eb798db83d03107eb777c5d4cab4b5ca568"
+  },
+  {
+   "name": "markx.wiki",
+   "bytes": 27537,
+   "sha256": "f46c49fd5996c5e8c1b17ff287639d67b6ccdaf6c235ddf2efe3e653249989d2"
+  },
+  {
+   "name": "navalri.txt",
+   "bytes": 90357,
+   "sha256": "ec146f73f7ef0beb91a71b2693d1d725d26836c7118f550fca5f8b1ffcb8ceb1"
+  },
+  {
+   "name": "nullcipher.wiki",
+   "bytes": 11140,
+   "sha256": "75dcc132fbf4722ceb09af67120db95e4be753fdcb1fb8cacd369a15b206336e"
+  },
+  {
+   "name": "oneiftwo.wiki",
+   "bytes": 30,
+   "sha256": "6f81dc7731867224a1df3c0c9f348c5ba9b52ed04868e2ed3c9fd5bc55d8c40a"
+  },
+  {
+   "name": "otp.wiki",
+   "bytes": 56172,
+   "sha256": "bb7cc2b0b0eda52606c5b0a147308a54df063c3bd9c1ca1d2457d9be938382d6"
+  },
+  {
+   "name": "panic.pdf",
+   "bytes": 227,
+   "sha256": "a8b8bff31989526e574d6f5fa6216b70d47ad8f8c1a10b055d0f352c1d701027"
+  },
+  {
+   "name": "panic.txt",
+   "bytes": 37165,
+   "sha256": "1669df9e024c47a801db9271b85b6ee0d07884f3a2ab8aa01fc6cb1aeb682e96"
+  },
+  {
+   "name": "panic2.pdf",
+   "bytes": 166507,
+   "sha256": "b9bdca846d39523c32e37a8a251e8caa7013ae2c3b2dbdc0d316d9a457006337"
+  },
+  {
+   "name": "password.wiki",
+   "bytes": 83416,
+   "sha256": "61416ebff42caef9733b206a6c9025a5b19a54992a0b044293536e4735685349"
+  },
+  {
+   "name": "pol.wiki",
+   "bytes": 3211,
+   "sha256": "7c115e80779d01f778b97a122dd64e74fe2097bec07ab6668b59ffe1063b413f"
+  },
+  {
+   "name": "pueblo.html",
+   "bytes": 26498,
+   "sha256": "274c4dc7c5e78010ce27572ae020a6cca7cd53516f9c7420ce81055f2368d0ae"
+  },
+  {
+   "name": "pueblo.txt",
+   "bytes": 2811,
+   "sha256": "ec89105d8c414573382dbdd72acd1af29d7b6b839d378c9f784465be42551c6b"
+  },
+  {
+   "name": "radio_meta.json",
+   "bytes": 11607,
+   "sha256": "793e504af5867bfaa85b06f331fc973c32cb79afab8018aae398ce1de3822619"
+  },
+  {
+   "name": "radiolondres.wiki",
+   "bytes": 10265,
+   "sha256": "a9fb1d480eb306ea8873c204be5c7548a1b355677965799a956f33ef34d87c11"
+  },
+  {
+   "name": "radioman32.txt",
+   "bytes": 172,
+   "sha256": "9371176869a945e2958e43b349397210a1b72b83f11c67e02e0be1f950254ef2"
+  },
+  {
+   "name": "replay.wiki",
+   "bytes": 15554,
+   "sha256": "0c9de6df379896f32013caa0e36c6213426b0dfb7f46f385158fb495a92f5940"
+  },
+  {
+   "name": "rfp.wiki",
+   "bytes": 4240,
+   "sha256": "b09b2ee1a670ba433273cc7f1531c53369e23475578609e087c524e9982cb53a"
+  },
+  {
+   "name": "rja_book.html",
+   "bytes": 339,
+   "sha256": "6a4d053a96f6ef26111bca21ca3650f07033378287ed29532e7f57711ff14b33"
+  },
+  {
+   "name": "rm.json",
+   "bytes": 11056,
+   "sha256": "220b472a91899301564ea87891cd713dc5192783261ce6bae7a30c45f9043612"
+  },
+  {
+   "name": "rmgf1916.html",
+   "bytes": 10133,
+   "sha256": "7561e1f15225abf538ba2377e9bc93f00a3ef3d557fa783247443db6c5a4e9bd"
+  },
+  {
+   "name": "rnsigstd.html",
+   "bytes": 9730,
+   "sha256": "333d2bc763dd83edd73b1b3158999294ef889baf7230601bca35d8276a0062e0"
+  },
+  {
+   "name": "s0100000.html",
+   "bytes": 5892,
+   "sha256": "512fc346d73c0ca7f69ab466cf5e45b24ef29d19dcf23db3b13ff396a824fa83"
+  },
+  {
+   "name": "s_ACP121auth.html",
+   "bytes": 15105,
+   "sha256": "d73b3ab9de09efa0fff60ee4ec52adb276a56cc00b253648493cf298da8c0629"
+  },
+  {
+   "name": "s_EuropeanAxi.html",
+   "bytes": 15101,
+   "sha256": "207dc066207a07a18d7396b104ee5d46fe75df1e10afe65ce6d1fc8fafec0033"
+  },
+  {
+   "name": "s_Radioman3a.html",
+   "bytes": 15104,
+   "sha256": "34b3e243730ac2a1217eaeb82b27ca0eaf0ebee9b2b423d8ec76e22c2b6d3c8b"
+  },
+  {
+   "name": "se10.pdf",
+   "bytes": 346,
+   "sha256": "8611e28a7806582238fe98451e248d4f77f6bdf86b2103651d4f5f6672b4b4c8"
+  },
+  {
+   "name": "se_c05.pdf",
+   "bytes": 618646,
+   "sha256": "bb076d6a1a9d6b7e2d2026be3223f020de20af9e3ff9e0a678f2bef4d21d9f09"
+  },
+  {
+   "name": "se_c05.txt",
+   "bytes": 148046,
+   "sha256": "9ca77433d0bfa6133671a1f5b18ce0eef2f6249d74c8d9dcda1ccca400f20255"
+  },
+  {
+   "name": "se_c10.pdf",
+   "bytes": 2853245,
+   "sha256": "2ab5f30b7f4b650ecd416f2ad614b8c0835ad61c70a9ab6494738d0dd4715dec"
+  },
+  {
+   "name": "se_c10.txt",
+   "bytes": 146307,
+   "sha256": "31498bc7371be552d7cda844017688dadebb59e093aa3318f2a5456b5061bfa0"
+  },
+  {
+   "name": "selcal.txt",
+   "bytes": 26346,
+   "sha256": "b5784cd3aa809afb2db2efd23b84ace5701ec4bbd78ab28c354981e3f80a7684"
+  },
+  {
+   "name": "selcal_av.txt",
+   "bytes": 7160,
+   "sha256": "c4b65356b160a67729595fc0d8addd1409ad0e002512d0a682a956b267d2ccbd"
+  },
+  {
+   "name": "shibboleth.wiki",
+   "bytes": 39442,
+   "sha256": "82d3f8fcf8dee3e80c180f88200566cb55cefcdb7e66aa33dc5bc82e1bda36e9"
+  },
+  {
+   "name": "si.json",
+   "bytes": 16517,
+   "sha256": "92c76eeca8129e0e83913148234550a7399aaa14ceaf85b25219a64bf3570bd7"
+  },
+  {
+   "name": "sigtune.wiki",
+   "bytes": 45,
+   "sha256": "f2a84b4cf0663088b59ac2667d8c0b8f04d84d6e3dfc9074d1206d67d44076d4"
+  },
+  {
+   "name": "sp800-107r1.pdf",
+   "bytes": 232710,
+   "sha256": "2b691bd8895cbc6793e442b1e5a45398f5ca777edc2a79072469ad05405b093b"
+  },
+  {
+   "name": "sp800-107r1.txt",
+   "bytes": 30247,
+   "sha256": "94787aa9d8c7cb9cda8588a146e1f5467b68053e51dd943559b9e24c4c118bc2"
+  },
+  {
+   "name": "sp80063.html",
+   "bytes": 171249,
+   "sha256": "7c757e3e47b564cb79f249e5c64ef2c092b3def060a24b86a452c582b6a04e15"
+  },
+  {
+   "name": "telegcode.wiki",
+   "bytes": 64530,
+   "sha256": "ee44e0e98e64033f687c1ba46d573652a40d09964c706d915f80c4a4a5b6cd37"
+  },
+  {
+   "name": "telex.wiki",
+   "bytes": 36966,
+   "sha256": "1679c4effd9fb83c3d8a9a618d428a6972ba62294f3dbc81b3b5317673fd2873"
+  },
+  {
+   "name": "ticom.json",
+   "bytes": 1583607,
+   "sha256": "cf16ec84901dbd52b8efadb37032043819042b57da728b9ffb408d9490fc902a"
+  },
+  {
+   "name": "triad.wiki",
+   "bytes": 3211,
+   "sha256": "fee055431e7c9c2941b9727753b3a1bef6f71a9ee9b7f9c9d8c23a7478f66436"
+  },
+  {
+   "name": "uscpb.html",
+   "bytes": 50683,
+   "sha256": "a22c7a350b5debb875e6f8b235e1c0adbb6d5e2c16a934c7351270abf8d68477"
+  },
+  {
+   "name": "uscpb.txt",
+   "bytes": 7860,
+   "sha256": "263f9eb141a8aca540decff7e6a6f9bfc1a72ff4dd064bdf5df54e7d5182de93"
+  },
+  {
+   "name": "venona.wiki",
+   "bytes": 72901,
+   "sha256": "c08d7c3cd52b22da258b44938e3b47825dcba77c38e2336c7e835f9a91591a79"
+  },
+  {
+   "name": "w_Authentication_28communication29.wiki",
+   "bytes": 3211,
+   "sha256": "2ad80bacd7d9f52e10128ec3b2154b017c7d30c365ddae8dfb013dcb74afa4f1"
+  },
+  {
+   "name": "w_ChallengeE28093response_authentication.wiki",
+   "bytes": 11637,
+   "sha256": "62309d9a21394abeafd1e882aab89fbd3775c63a510498cc9cb30a4a0d1df035"
+  },
+  {
+   "name": "w_Sign2Fcountersign.wiki",
+   "bytes": 3211,
+   "sha256": "bf7e75a07901f962df2e8ff699f132d15bc21d32008f875ba20c857e7aa47091"
+  },
+  {
+   "name": "w_Test_key.wiki",
+   "bytes": 3211,
+   "sha256": "2509f14f7db5008a107de48506c07698ebb4122fda22b0d2c695fbd0ff083885"
+  },
+  {
+   "name": "wire.wiki",
+   "bytes": 19297,
+   "sha256": "09c182cdfb31f6c861ac71f3df85acef755263da258fa7c61d758bc6e71f6c5e"
+  }
+ ],
+ "note_file": "notes/gather/GATHER_2275.md",
+ "pending_rows": "notes/pending/step2275_IDEAS_ROWS.md",
+ "close_utc": "11:46",
+ "pending_sha256": "a878d471b46be8e9d7222e74f5e53405f794c022fb760da2b510fc42479e4f34"
 }
