@@ -251,6 +251,11 @@ practice.
   live; the record found is titled "Volume II – Regional Aspects (discontinued)", so the statistical
   standards are not there and no measured GTS figure was obtained. Not counted.
 
+**Scratch.** `results/gather_2277_20261207/generated/raw/` holds the extracted texts and PDFs for all
+nineteen sources, **101 MB** in total — well under the 1 GiB cap, so nothing was deleted; it is kept
+because every quotation above can be re-checked against it without another fetch, and the receipt
+carries the byte counts and SHA-256 for the two bodies added in the third sitting.
+
 ## Reading record
 
 Times are `date -u` readings taken at each stage; writing was interleaved with reading, so the splits
