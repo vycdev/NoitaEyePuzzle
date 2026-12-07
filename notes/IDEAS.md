@@ -1,25 +1,27 @@
 <!-- Step 2274 rows, lane 1, 2026-12-07. Reading only: no test, score, fit or measurement was run. -->
 
-**Daily summary, 2026-12-07 (step 2274, lane 1).** I read thirty-nine public pages about how books and documents
-used to be named by their first few words — the opening words called the incipit — and about the indexes that list
-texts that way, covering a manuscript-description standard, a national library's exhibition glossary, an English
-verse index, the large Latin incipit index, the chant databases, a hymn-revision project, the old canon-law
-citation rule, and then the musical incipit code, the papal chancery's forms, a medieval letter's outside address,
-the second-folio fingerprint, the Chinese anthology, the Greek and Roman bookroll, and an incipit list of
-canon-law works. The sources disagree by design: the cataloguing standard calls the opening the first words of
-the text itself and keeps any heading separate, while the manuscript and early-print usage calls the opening
-formula a heading that carries the title and the author, and the classical roll had no title at all — it was
-cited by its opening words while a papyrus tag on the outside carried the name. Every index I read uses the
-opening only as a way in and always adds something outside the text — a shelf number, an author, a number or a
-register folio — because an opening on its own stops telling two similar texts apart; the chant index even had to
-except chants beginning "Alleluia", and when a pope rewrote the hymns in 1632 the old openings stopped working
-until the index invented a linking number. The clearest case is the second-folio fingerprint: because two copies
-of one text begin with the same words, medieval librarians recorded instead the opening words of the second leaf,
-which differ from copy to copy, so an opening can be a label wholly outside the message, but a label shared by
-every copy cannot tell the copies apart. Nothing readable appeared and no eye file was opened; the reading
-leaves one expectation for later testing — if the shared run is a name, whatever separates the nine must sit
-outside it, in a position, a panel order or a copy mark, and the next reading step is the titulus/initium study
-the bibliography named, starting with Sharpe's book on identifying medieval texts.
+**Daily summary, 2026-12-07 (step 2274, lane 1).** I read forty-four public pages about how books,
+documents and chants come to be known by their opening words, and about the indexes that list texts
+that way, covering a manuscript-description standard, an incunabula glossary, an English verse index, the
+Latin incipit index, the chant databases and a hymn-revision project, the canon-law citation rule, the
+musical incipit code, the papal chancery and the register that files its letters, a medieval letter's
+outside address, the second-folio fingerprint, the Chinese anthology, the Greek and Roman bookroll, a
+Sumerian tablet of compositions cited by their first lines, the Roman comic title and the lyric poem's
+marginal title, and an incipit list of canon-law works. The sources disagree by design, because
+cataloguing standards call the opening the first words of the text itself and keep the heading separate,
+while the manuscript and early-print usage calls the opening formula a heading that carries title and
+author, and the classical roll had no title at all, being cited by its opening words while a papyrus tag
+on the outside carried the name. Every index I read uses the opening only as a way in and always adds
+something outside the text, a shelf number, an author, a number or a register folio, because an opening on
+its own stops telling two similar texts apart, and the papyri show the weaker device at work: a title in
+the left margin, sometimes in another hand, sometimes added long after the text. The clearest case is the
+second-folio fingerprint, because two copies of one text begin with the same words and medieval librarians
+therefore recorded the opening words of the second leaf, which differ from copy to copy, so an opening can
+be a label wholly outside the message but a label shared by every copy cannot tell the copies apart.
+Nothing readable appeared and no eye file was opened; the reading leaves two expectations for later
+testing, first that if the shared run is a name then whatever separates the nine must sit outside it in a
+position, a panel order or a copy mark, and second that a label added per copy should vary somewhere among
+nine copies where this one does not.
 
 <!-- Step 2271 rows, lane 1, 2026-12-07. Reading only: no test, score, fit or measurement was run. -->
 
@@ -132,6 +134,8 @@ second folio), so a heading shared by all nine members can name the work and sti
 | I2274-12 | Double naming: a roll carries the title at the end and the tag outside; a codex can carry two titles, head and tail. | A second label-like element should sit at each message's close (a repeated end glyph or formula), not only at the head; its absence fits a single head. | 45 min, positions only | unrun |
 | I2274-13 | The surviving name: six *Shijing* poems exist only as titles, so a name can outlive its text. | The shared run may be a surviving fragment of lost front matter and may read as an incomplete phrase with no semantic continuation into the body. | 1 h, needs a declared word prior | unrun |
 | I2274-14 | Minimum-length rule: a musical incipit is conventionally "at least 2 bars or 6 non-repeated notes" — long enough to distinguish, no longer. | A name-like shared run should have a short conventional length that does not scale with the body; a prefix whose length tracks the message fits text, not a label. | 15 min, positions only | unrun |
+| I2274-15 | Absorption seam: titles sat in the margin, sometimes in another hand, sometimes long after the text, and "crept into" the column, so an absorbed label leaves a seam in the layout. | If the shared run is an absorbed label, the break after it should be a layout discontinuity (a gap, spacing change or indent) rather than a change in glyph statistics; a purely statistical break fits text. | 45 min, published images only, deferred | unrun |
+| I2274-16 | Added-label prediction: a title is a separate artefact that can circulate alone, be added per copy, or be conjectured from the text it labels. | Nine identical runs with no variant argue that the run was set once by the maker, not added by each copy; a per-copy or inferred title should vary at least once among nine copies. | 15 min, positions only | unrun |
 
 ## Folded from step 2270 (lane 3) — seven accepted rows, one correction, none run
 

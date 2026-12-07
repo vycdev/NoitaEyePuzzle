@@ -19,22 +19,26 @@ eye input file was opened, hashed, searched or measured.
 | classical label, catalogue practice, Murano list | 11:05–11:20 |
 | Mallan, the Graduale index, Holford, MLGB3 | 11:20–11:28 |
 | note, ledger, shortlist, checks | 11:28–11:37 |
+| **second continuation**: Sumerian index, five title places, marginal hand, register | 11:38–11:52 |
+| note, receipts, ledger, checks (second continuation) | 11:52–12:20 |
 
-Reading measured ≈58 min across 39 source rows in two sittings (10:23–10:45 and 10:52–11:28); writing, folding
-and checks ≈45 min. The first receipt carried estimated stage times; this one records the continuation separately.
-The task's 110-minute reading target was **not met** (58 against 110) and is reported as a shortfall, not padded;
-part of the cause is the fetch failures below, and part is that the run moved to writing once the useful bodies
-in the named places had been read.
+Reading measured ≈72 min across 44 source rows in three sittings (10:23–10:45, 10:52–11:28 and 11:38–11:52);
+writing, folding and checks ≈50 min. The task's 120-minute reading floor was **not met** (72 against 120) and is
+reported as a shortfall, not padded: twelve named bodies refused or would not parse (below), the first session
+ended early, and this continuation was told to stop reading at 110 minutes from the 10:22 start.
 
 ## Fetches (all under ignored `generated/gather_2274/`)
 
-39 source rows read. Requests used one generic user agent, `research-gather/1.0`, a few at a time; no request was
+44 source rows read. Requests used one generic user agent, `research-gather/1.0`, a few at a time; no request was
 retried more than once.
 
 Failures retained and reported:
 
 - `web.ceu.hu` (Medieval Manuscript Manual) — no answer.
-- `bhlms.fltr.ucl.ac.be` — no answer.
+- `bhlms.fltr.ucl.ac.be` — the host no longer resolves (checked twice, 11:38 and 11:39).
+- `onlinelibrary.wiley.com` (Savill on Gregory the Great's Register) — Cloudflare challenge, 403.
+- `etcsl.orinst.ox.ac.uk/edition2/catalogue.php` and three other ETCSL deep links — 404; the working index,
+  catalogue and transliteration pages were then fetched (three requests, one user agent).
 - National Diet Library glossary deep link — 404 (index reached).
 - British Library glossary URL — redirected to a generic page.
 - ORCA PDF of Gibbons on titles — 403.

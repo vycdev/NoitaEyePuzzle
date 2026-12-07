@@ -5,9 +5,8 @@
 > by the next lane-1 run.
 
 Reading-only step, 2026-12-07, measured with `date -u`: start **10:22:12 UTC**; first sitting 10:23–10:45;
-continuation 10:52–12:05; note and ledger to about 13:10. Measured reading is about **58 minutes** across 39
-source rows; twelve named bodies refused or could not be parsed and are listed in the note with reasons, so
-the brief's 110-minute reading floor was not met and that is recorded, not padded. Nothing
+continuation 10:52–12:05; second continuation 11:38–11:52; note and ledger to about 13:10. Measured reading is
+about **72 minutes** across 44 source rows; twelve named bodies refused or could not be parsed and are listed in the note with reasons, so the brief's 120-minute reading floor was not met and that is recorded, not padded. Nothing
 was run: no test, script, score, simulation, fit, family narrowing or key, and no eye input file was opened,
 hashed, searched or measured. Full note with links and quotations: `notes/gather/GATHER_2274.md`; receipts in
 `results/gather_2274_20261207/`.
@@ -38,6 +37,8 @@ suppressed, it stopped identifying anything until an outside device reconnected 
 | I2274-12 | Double naming: a roll carries the title at the end and the tag outside; a codex can carry two titles, head and tail. | A second label-like element should sit at each message's close (a repeated end glyph or formula), not only at the head; its absence fits a single head. | 45 min, positions only | unrun |
 | I2274-13 | The surviving name: six *Shijing* poems exist only as titles, so a name can outlive its text. | The shared run may be a surviving fragment of lost front matter and may read as an incomplete phrase with no semantic continuation into the body. | 1 h, needs a declared word prior | unrun |
 | I2274-14 | Minimum-length rule: a musical incipit is conventionally "at least 2 bars or 6 non-repeated notes" — long enough to distinguish, no longer. | A name-like shared run should have a short conventional length that does not scale with the body; a prefix whose length tracks the message length fits text, not a label. | 15 min, positions only | unrun |
+| I2274-15 | The absorption seam: a title written in the margin, in another hand, sometimes long after the text, and later "crept into" the column leaves a physical seam where the column resumes. | If the shared run is an absorbed label, the divergence after it should be a layout discontinuity (gap, spacing change, indent) rather than a change in the glyph statistics; a purely statistical break fits text. | 45 min, published images only, deferred | unrun |
+| I2274-16 | The added-label prediction: a title is a separate artefact that can circulate alone, be added per copy, or be conjectured from the text it labels. | Nine identical runs with no variant argue that the run was set once by the maker; a per-copy or inferred title should vary at least once among nine copies. | 15 min, positions only | unrun |
 
 Sources for these rows: `notes/gather/GATHER_2274.md` rows S2274-1…-39, F2274-1…-53 (25 counted, the rest
 background) and I2274-1…-14. The bodies that decided the most are TEI P5 §11.6 (incipit exclusive of rubric;

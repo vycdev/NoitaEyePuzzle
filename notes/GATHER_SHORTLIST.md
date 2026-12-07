@@ -10,7 +10,10 @@ text's statistics), **I2274-2** (the insufficient-name test: a name shared by al
 them), and, after the continuation, **I2274-9** (the secundo-folio test: if the nine are copies of one text, the
 separator must lie outside the glyph stream) and **I2274-14** (the minimum-length test: a name-like run should be
 short and not scale with the body). The five they displace — I2263-19, I2263-27, I2256-2, I2247-3 and I2261-9 — sit
-below the twenty, unrun. Newly
+below the twenty, unrun. The last continuation added **I2274-15** (the absorption seam: an absorbed marginal
+label should leave a break in the layout, not in the glyph statistics) and **I2274-16** (the added-label
+prediction: a title added per copy or inferred from its text should vary at least once among nine copies);
+both stay unrun and neither displaced a ranked row, so the twenty above is unchanged. Newly
 cheap this step: the fixed-opening question now has a documentary test (heading versus first line) and a physical
 analogue (the copy's own second-folio opening) rather than only a genre analogy.
 

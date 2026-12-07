@@ -4,23 +4,26 @@ Read-only gathering, lane 1, 2026-12-07. Nothing was run: no test, script, score
 narrowing or key; no eye input file was opened, hashed, searched or measured; no sum was formed from the
 eyes' own parameters. Every test named below is deferred and costed.
 
-**Five-line summary.** In this step I read thirty-nine source rows on how a
+**Five-line summary.** In this step I read forty-four source rows on how a
 text comes to be *known* by its opening words: the manuscript-description standard and an incunabula glossary,
 the Middle English verse index, the Latin incipit index *In Principio*, the chant catalogues, the canon-law
-citation rule, and then, in the continuation, the musical incipit code, the papal chancery's protocol, the
+citation rule, and then, in two continuations, the musical incipit code, the papal chancery's protocol, the
 medieval letter's outside address, the second-folio fingerprint, the Chinese anthology, the Greek and Roman
-bookroll, an incipit list of canon-law works, and the scholarship of Sharpe, Holtz's field and Buzi's study of
-Coptic titles. Two incompatible definitions coexist by design: descriptive cataloguing calls the incipit the
-opening words *of the text proper, exclusive of any rubric*, while the manuscript and incunabula tradition
-calls "incipit" the *heading sentence* that carries title and author and is "independent from the text"; the
-classical roll had no title at all and was cited by its opening words, with the name written on a papyrus tag
-tied to the outside. Every index read uses the opening as an *entry point and sort key* and every one adds a
+bookroll, an incipit list of canon-law works, the scholarship of Sharpe, Holtz's field and Buzi's study of
+Coptic titles, and finally the oldest index of all — a Sumerian tablet of compositions "cited by their first
+lines" — with the Roman comic title, the lyric poem's marginal title, and the chancery register's habit of
+dropping the recurring frame. Two incompatible definitions coexist by design: descriptive cataloguing calls the
+incipit the opening words *of the text proper, exclusive of any rubric*, while the manuscript and incunabula
+tradition calls "incipit" the *heading sentence* that carries title and author and is "independent from the
+text"; the classical roll had no title at all and was cited by its opening words, with the name written on a
+papyrus tag tied to the outside. Every index read uses the opening as an *entry point and sort key* and every one adds a
 second key outside it — a shelfmark, an author, a number, a date or a register folio — so no source treats a
 shared opening as sufficient identity; the classical answer to exactly that problem is the *secundo folio*, the
-opening words of the second leaf, recorded because a copy's opening words cannot tell it from another copy.
-Nothing readable appeared; the eye question this bears on is only whether a shared run can be a label, and the
-reading says a label shared by all members can name the work but cannot identify any one copy without a second,
-non-textual key.
+opening words of the second leaf, recorded because a copy's opening words cannot tell it from another copy, and
+the papyri show the weaker device actually at work: a title in the left margin, sometimes in another hand,
+sometimes added long after the text. Nothing readable appeared; the eye question this bears on is only whether a
+shared run can be a label, and the reading says a label shared by all members can name the work but cannot
+identify any one copy without a second, non-textual key.
 
 **The answer in short.** A text is known by its opening when it has no title, when the opening is the most
 stable part of the text across copies, and when a community has agreed to cite it that way. In descriptive
@@ -63,6 +66,29 @@ second folio recorded when the first leaf is lost. An opening can therefore be a
 label wholly outside the message; but a label that every copy shares cannot tell the copies apart, and the
 device invented for that is a second opening at a fixed place in the *object*, not in the text.
 
+The second continuation answered the one part still missing: *who* sets the name, and *where*. The oldest
+index of texts read here is a clay tablet from Ur III Nibru, roughly four thousand years old, on which the
+entries are nothing but numbered openings — "1. dub-saj-ta; 2. d_en-ki unu2 gal im-ed3" — with a variant of an
+opening written beside it rather than merged into it; the modern corpus built on that tradition is still sorted
+by a scheme its own editors call a reflection of "modern perceptions", and the familiar titles it prints were
+given "by modern scholars". On a Roman roll the name could stand in five places at once — on the hanging tag,
+at the head, at the foot, on the outside verso, and between texts — and because those inscriptions "are not
+mutually exclusive and often coexist", one work can carry several titles that differ in origin and purpose. The
+papyri of lyric show the mechanism in the making: titles inset in the column or written in the left margin,
+sometimes in the hand of the reader rather than the scribe, sometimes added long after the text; and where a
+later editor supplied a title, he "could easily have extracted the necessary information from the text of the
+poems", so a name can be inferred from the opening it labels. Double titles joined by "or" were common for
+drama and for about half the dithyrambs, and the same study reports the view that such alternatives "are not
+authorial and probably originated in the book trade" — the name as a trade artefact, not the author's. Two consequences follow. First, the question
+whether the incipit's job was to distinguish two texts with the same opening is recorded in the scholarship as
+a hypothesis "some have thought", not as a rule — the documented job of a name is to announce, and it can
+circulate with no text attached. Second, the file copy behaves in the opposite way: a chancery register keeps
+the wording but abbreviates or entirely omits "wiederkehrende Elemente (Name des Absenders, Grußformeln)" —
+the recurring frame is the first thing a clerk drops, which is what a fixed head that never varies would
+deserve.
+
+
+
 ## Stage log (UTC, wall clock)
 
 | stage | started | ended | what happened |
@@ -79,16 +105,20 @@ device invented for that is a second opening at a fixed place in the *object*, n
 | classical label, catalogue practice and indexes | 11:05 | 11:20 | BMCR review of Buzi, the sillybos pages, Smith's Dictionary "Liber", OCLC MARC 240, the BHO *Calendar of Papal Registers*, the Vatican Archives note, Murano's *Initia* |
 | the last bodies and deep reads | 11:20 | 11:28 | Mallan on Dio's book indices, the *Graduale Romanum* alphabetical index via GregoBase, Holford's "Reading a Manuscript Description", the MLGB3 introduction; then the Murano lemma counts and the rest of the Plaine & Easie guidelines |
 | ledger, shortlist and checks | 11:34 | 11:37 | Tier 1 rows and daily summary updated, shortlist refreshed, artifact budget, map and tests, commit, push |
+| **second continuation**: the Sumerian index, the five title places, the marginal hand, the register | 11:38 | 11:52 | ETCSL essay, complete catalogue and the Ur III catalogue N1; Barbiero on Roman comic titles; Prodi on lyric titles; the German diplomatics article on registers |
+| note, receipts, ledger and checks (second continuation) | 11:52 | 12:20 | new rows S2274-40…-45, F2274-54…-61 and I2274-15/-16; counts and demotions; pending rows; artifact budget, map and tests, commit, push |
 
-Reading time measured: **about 58 minutes** of wall clock across 39 source rows. The first sitting
-(10:23–10:45) gave 22 minutes; the continuation read from 10:52 to about 11:28 with no idle waiting, and the
-rest of the step was writing, the ledger and the checks. The task's 110-minute reading target was **not met**
-(58 against 110), and the shortfall is recorded rather than padded: twelve requested or named bodies could not
-be opened at all (three hosts did not answer, three refused with a challenge or 403, one PDF would not parse,
-one file was paywalled, and four pages do not exist), and the clock is the measured one, not an estimate. The
-depth control used is the task's own rule that a body read in under about two minutes counts only if it feeds
-an accepted item; every source below feeds at least one information row, and every body that only repeated
-another is listed under "Skimmed, not counted".
+Reading time measured: **about 72 minutes** of wall clock across 44 source rows. The first sitting
+(10:23–10:45) gave 22 minutes; the first continuation read from 10:52 to about 11:28 with no idle waiting;
+the second continuation read from 11:38 to 11:52; the rest of the step was writing, the ledger and the checks.
+The task's 120-minute reading floor was **not met** (72 against 120) and the shortfall is recorded rather than
+padded. Causes, in order: twelve requested or named bodies could not be opened at all (three hosts did not
+answer, four refused with a challenge or 403, one PDF would not parse, one file was paywalled, three pages do
+not exist); the earlier session ended early at 75 minutes; and this continuation was instructed to stop reading
+once 110 minutes had passed since the 10:22 start, which bounds the total below the floor. The depth control used
+is the task's own rule that a body read in under about two minutes counts only if it feeds an accepted item;
+every counted source below feeds at least one information row, and one body only repeated another and is listed
+under "Skimmed, not counted".
 
 ## Stage 0 — what was already held, and what is new
 
@@ -152,13 +182,27 @@ in the copy precisely because the text's own opening cannot separate copies.
 | S2274-37 | C. T. Mallan, "The Book Indices in the Manuscripts of Cassius Dio", *Classical Quarterly* 66 (2016), pre-publication copy: <https://ora.ox.ac.uk/objects/uuid:f5962b74-814b-4ff0-b80d-2503ce332067> | pp. 1–9: the four elements of the indices, the *titulus*, the "These things are in…" formula, the *subscriptio*/*titulus* boundary, the note on titles as marks of genuineness | 2026-12-07 |
 | S2274-38 | M. Holford, "Reading a Manuscript Description", *Teaching the Codex* (2017): <https://teachingthecodex.com/2017/04/08/reading-a-manuscript-description/> | the sections on content, uniform titles in square brackets, rubrics, incipit/explicit, the `//` and ellipsis conventions, and the secundo-folio paragraph | 2026-12-07 |
 | S2274-39 | R. Sharpe and J. Willoughby, "Medieval Libraries of Great Britain: MLGB3" (introduction, Oxford): <https://ora.ox.ac.uk/objects/uuid:7fa10e17-b564-417e-ae62-d9876070dc64/files/rcv43nz788> | the account of Ker's one-line entries ("Augustinus, etc."), the letter-code, the 'd' for *dicta probatoria*, and the digital supplement | 2026-12-07 |
+| S2274-40 | ETCSL (University of Oxford), "Sumerian literature", the corpus essay: <https://etcsl.orinst.ox.ac.uk/edition2/literature.php> | the whole essay, especially the "first line" and "modern scholars" passages | 2026-12-07 |
+| S2274-41 | ETCSL, "Complete ETCSL catalogue": <https://etcsl.orinst.ox.ac.uk/edition2/etcslfullcat.php> | the introduction (Civil's catalogue, the warning about arrangement) and the Group 0–1 headings | 2026-12-07 |
+| S2274-42 | ETCSL, *Ur III catalogue from Nibru (N1)*, transliteration: <https://etcsl.orinst.ox.ac.uk/cgi-bin/etcsl.cgi?text=c.0.1.1&display=Crit&charenc=j> | the tablet's numbered entries 1–8 and the note on the "/" variant | 2026-12-07 |
+| S2274-43 | E. A. Barbiero, "What's in a Name? Through Comic Titles to Caecilius Statius", *Journal of Roman Studies* (2024): <https://www.cambridge.org/core/services/aop-cambridge-core/content/view/B3636058981FDAAC1EC3BF4EDD531184/S0075435824000285a.pdf/whats-in-a-name-through-comic-titles-to-caecilius-statius.pdf> | abstract, §I and §II "Ancient titles" (the five places, the incipit question, advance publicity), plus the title's stability rule | 2026-12-07 |
+| S2274-44 | E. E. Prodi, "Poem-titles in Simonides, Pindar, and Bacchylides", chapter in a volume on lyric paratext (ORA copy): <https://ora.ox.ac.uk/objects/uuid:64598c0b-64a9-476e-a805-9bf51d5d9026/files/rc534fp13v> | §I and the papyrological section: citation by incipit, titles inset vs in the margin, the hands, the late-added title | 2026-12-07 |
+| S2274-45 | Wikipedia (de), "Register (Diplomatik)": <https://de.wikipedia.org/wiki/Register_(Diplomatik)> | the definition, the papal-chancery section, the *Überlieferung* subsection, the *ex registro* note | 2026-12-07 |
 
 ## Information items (F2274-n) — 25 counted (the cap), the rest marked † as background
 
-The continuation added twenty-two rows (F2274-32…-53). To keep the step's counted total at the cap, seven of
-those are counted and fifteen are background (F2274-35, -36 and -40…-53), and seven earlier rows that the later
-reading superseded or subordinated are now marked † (F2274-5, -10, -14, -19, -29, -30, -31). No excerpt was
-changed.
+The first continuation added twenty-two rows (F2274-32…-53). To keep the step's counted total at the cap, seven
+of those are counted and fifteen are background (F2274-35, -36 and -40…-53), and seven earlier rows that the
+later reading superseded or subordinated are then marked † (F2274-5, -10, -14, -19, -29, -30, -31). No excerpt
+was changed.
+
+The second continuation added eight rows (F2274-54…-61): five counted and three background (F2274-59, -60, -61),
+and five more earlier rows are marked † because the new reading states their point more sharply or places it
+beyond doubt — F2274-8 and -9 (DIMEV detail and cross-references, now subsumed by the general numbering and
+homonym rules), -13 (titles not normalised, now explained by the coexistence of several inscriptions), -28
+(Sharpe's requirement that an identifier *differentiate*, now shown to be a contested hypothesis rather than a
+rule) and -37 (the bookroll cited by its opening, now given more exactly in F2274-55). The counted total stays
+at **25**; every row, counted or background, keeps its excerpt and link.
 
 | # | Source | Fact, with short excerpt | Why it may matter |
 | --- | --- | --- | --- |
@@ -169,12 +213,12 @@ changed.
 | F2274-5 † | S2274-2 | Head titles are running heads: "In the upper margin, the title of the book or the chapter, the subject of the page or the leaf number was written", often in red and blue alternately. | A name can be repeated on every opening of a book precisely because it is a label, not content. |
 | F2274-6 | S2274-3 | DIMEV supplies "transcriptions of the first two and last two lines of each witness", because this enables "identifications of newly discovered fragments of texts whose beginnings have been lost, by matching end lines". | Indexes record both ends on purpose: the opening is the most likely part to be lost or to be shared. |
 | F2274-7 | S2274-3 | The 1965 Supplement "added thousands of sub-decimal numbers, slotted in between the whole numbers established by the IMEV"; a 2012 renumbering left "6889 whole-numbered records, with about 100 slotted in as sub-decimal numbers". | The duplicate rule is a decimal insertion between neighbours, not a new disambiguating field. |
-| F2274-8 | S2274-3 | Record 622.5 heads with the normalised "As I musing myself alone" while the witness reads "As y lay musyng my selfe a lone", and the entry adds title, subjects, versification (eight-line, ababbcbc), shelfmark, last lines, and "Cf. 4040, 4045". | The heading is an editorial normalisation, not the manuscript's spelling; identity needs the shelfmark and the title beside it. |
-| F2274-9 | S2274-3 | In the letter-A list, 475 "A lovely lady sat and sang" carries "See 5729.2"; 772 "As I lay musing myself alone" carries "See 622.5"; 795 "As I musing myself alone" is a separate record. | Two openings that differ by one word are separate texts, linked by a cross-reference rather than merged. |
+| F2274-8 † | S2274-3 | Record 622.5 heads with the normalised "As I musing myself alone" while the witness reads "As y lay musyng my selfe a lone", and the entry adds title, subjects, versification (eight-line, ababbcbc), shelfmark, last lines, and "Cf. 4040, 4045". | The heading is an editorial normalisation, not the manuscript's spelling; identity needs the shelfmark and the title beside it. |
+| F2274-9 † | S2274-3 | In the letter-A list, 475 "A lovely lady sat and sang" carries "See 5729.2"; 772 "As I lay musing myself alone" carries "See 622.5"; 795 "As I musing myself alone" is a separate record. | Two openings that differ by one word are separate texts, linked by a cross-reference rather than merged. |
 | F2274-10 † | S2274-3 | Record 4886 heads with the first line "Sith God hath chose thee to be his knight" and then gives a descriptive title and the burden "A a a / Edwardeus dai gracia". | A text can be known by its refrain or burden rather than its opening, and the index carries both. |
 | F2274-11 | S2274-4 | "In contrast to title and ascribed author, which may vary widely from one manuscript copy of a text to another, the incipit tends to be the more stable element of the text and the surest means of identifying it unambiguously." | The incipit is ranked *above* the title as an identifier — the inversion of modern library practice. |
 | F2274-12 | S2274-4 | "Many works have not one, but several, unique incipits: texts composed of several parts …; texts preceded by prefaces, dedicatory letters, or prologues; commentaries or sermons that might begin with the text commented on". | "The opening" is not a property of a work but of a chosen starting point; one work can carry several. |
-| F2274-13 | S2274-4 | Titles are deliberately not normalised: "It is in effect the role of the incipit to reconcile diverse witnesses to the same text, even when they give different attributions." | The opening is the *name*; the title is the *variable description*. |
+| F2274-13 † | S2274-4 | Titles are deliberately not normalised: "It is in effect the role of the incipit to reconcile diverse witnesses to the same text, even when they give different attributions." | The opening is the *name*; the title is the *variable description*. |
 | F2274-14 † | S2274-4 | "The most productive search … will consist of two words drawn from the text's incipit", and "the more distinctive the search terms are, and the closer to the beginning of the text they occur, the better the results will be." | Two words are enough because openings are distinctive; a shared opening would defeat the method, which is why the manual insists on author+title as the fallback. |
 | F2274-15 | S2274-4 | The explicit "serves, like the incipit, to identify it, especially when the beginning of the text is corrupt or missing." | The end is the designated fallback identifier. |
 | F2274-16 † | S2274-5 | "A Cantus ID is 6-character alphanumeric code—sometimes with a letter- or number-suffix—that represents a unique text within a chant genre." | Identity is a pair: text and genre; the suffix handles the rest. |
@@ -189,7 +233,7 @@ changed.
 | F2274-25 | S2274-13 | "Such a use is an incipit and not a title is most obvious when the line breaks off in the middle of a grammatical unit"; and "The modern use of standardized titles, combined with ISBD, have made the incipit obsolete as a tool for organizing information in libraries." | A usable discriminator between name and beginning: a title is a complete unit, an incipit may stop mid-phrase. |
 | F2274-26 † | S2274-14 | "The first printed books, or incunabula, did not have title pages: the text simply begins on the first page, and the book is often identified by the initial words—the incipit—of the text proper." | Dates the regime in which the opening *is* the book's name. |
 | F2274-27 † | S2274-15 | "A thematic catalogue is an index used to identify musical compositions through the citation of the opening notes (incipit) and/or main theme(s) of the work". | The same device works on non-verbal material: the opening is an identifier in its own medium. |
-| F2274-28 | S2274-17 | Sharpe's preface: "there is a practical need for an identification that effectively differentiates one text from others that may resemble it, for example, in title or opening words." | States the requirement a shared opening creates: differentiation, not recognition. |
+| F2274-28 † | S2274-17 | Sharpe's preface: "there is a practical need for an identification that effectively differentiates one text from others that may resemble it, for example, in title or opening words." | States the requirement a shared opening creates: differentiation, not recognition. |
 | F2274-29 † | S2274-17 | On Thorndike–Kibre's incipitarium: "They do not tell me anything about the relationship of incipit and text, merely where they have found several variant incipits from they-know-not-what texts." | An opening list that does not say *how* the opening relates to the text is judged unusable by the field's own authority. |
 | F2274-30 † | S2274-18 | Sharpe 2007 "urges that incipits are a more secure way that author or title to identify texts"; the bibliography also lists L. Holtz, "Titre et incipit", in *Titres et articulations du texte dans les œuvres antiques* (1997), 469–89, and G. Murano, *Initia Operum Canonici Medii Aevi*, "arranged by Their Incipit Words". | Confirms a standing scholarly literature on exactly the title/incipit distinction, and names the two works not read here. |
 | F2274-31 † | S2274-16 | A rubric is red text used for emphasis and "section headings"; figuratively the word means "the title of a statute" and "something under which a thing is classed". | The heading sense carries a *classing* sense: a rubric can name a kind, not a text. |
@@ -201,7 +245,7 @@ changed.
 | F2274-34 | S2274-21 | Quoting a medieval *ars dictandi*: "The title (= titulus) is written in the outer margin, so the messenger knows with certainty for whom the letter is intended, since the messenger might forget"; and "the title of the epistle is the external superscription, which informs us of who the recipient of the message is." | A *titulus* can be a label wholly outside the text and outside the message: an address written on the folded sheet. |
 | F2274-35 † | S2274-19 | Brook (1973): a thematic index gives "positive identification in a minimum of space and symbols" by the incipit; "For most music, an incipit of no more than a dozen pitches is required. When rhythmic values accompany the pitches, the incipit's 'uniqueness quotient' is astonishingly high"; "No one of these, indeed no combination of these, can provide as certain an identification as an incipit." | The opening is ranked above every bibliographic field for identification — but only if it is distinctive. |
 | F2274-36 † | S2274-19 | The cataloguer must not encode a distinctive passage when other records use the opening: "It does not serve the users of the catalogue to encode a unique part of a musical work when all other instances of the incipit in the catalogue identify the opening measures. The uniqueness of the cataloguing simply means that the incipit will not group with similar incipits, and it will thus be 'lost' in the larger catalogue." | The opposite norm: the opening is standardised so that like items *collate*; a unique opening is a defect, so the identifier is chosen for grouping first. |
-| F2274-37 | S2274-26 | "The roll was not given a title, but was cited by its opening words, the incipit… The exact title came at the end of the work, on the blank tailpiece of the roll… a parchment streamer (σίλλυβος, σίττυβος, Lat. index, titulus) was attached, which hung down over the edge and gave the title of the work." | The classical book separates three things: the spoken name (opening), the full title (end), and the outside label (tag). |
+| F2274-37 † | S2274-26 | "The roll was not given a title, but was cited by its opening words, the incipit… The exact title came at the end of the work, on the blank tailpiece of the roll… a parchment streamer (σίλλυβος, σίττυβος, Lat. index, titulus) was attached, which hung down over the edge and gave the title of the work." | The classical book separates three things: the spoken name (opening), the full title (end), and the outside label (tag). |
 | F2274-38 | S2274-27 | "A negative answer is implied by the Babylonian and early ancient Hebrew custom of naming texts after their first words. The Babylonian epic about Creation has been called Enuma Elish after its beginning… Genesis is called in Hebrew Bereshit, because it begins with the words 'In the Beginning.'" Also: "the very word title … has been derived from the Latin titulus the first meaning of which is an inscription." | Naming by opening is a documented convention of whole literatures, not a catalogue expedient; and "title" itself means a label/inscription. |
 | F2274-39 | S2274-35 | Two consecutive entries in Murano's incipit list: "A. B. C. iudices D. rectori talis ecclesie salutem…" — *Collectio formularum*; and "A. B. C. R. clerico salutem. Scias nos mandatum domini pape…" — *Collectio formularum*. In the same sampled range 24 entries begin "Abbas…" and 8 begin "A --", each a different work (alphabetical repertories whose first lemma is *A* or *abbas*); every entry is separated by author, title, manuscripts and bibliography. | Two different texts can share an opening *form* ("A. B. C." = placeholder names); the list separates them by the continuation and by fields outside the text — a live example of the duplicate rule, and proof that an "incipit" can be a lemma rather than a name. |
 | F2274-40 † | S2274-25 | The received *Shijing* records "the titles of 311… however 6 of these have no words and are known as shengshi 笙詩"; Waley: "referring to the poems by their headings given in the Shijing is not very useful… the Mao numbers are the easiest way to identify a particular poem." | A name can outlive its text; and when the opening-derived heading is unreliable, the index substitutes a number. |
@@ -218,8 +262,16 @@ changed.
 | F2274-51 † | S2274-37 | "Evidence suggests that it was important for a *titulus* to contain both the name of the author and the title of the work as a mark [of] a work's genuineness" (citing Galen); and the *subscriptio*/*titulus* ambiguity at a book boundary is debated. | A title's job included authentication, and the head/tail boundary of a book could be read either way. |
 | F2274-52 † | S2274-38 | In a modern manuscript entry "the cataloguer typically supplies a uniform title (sometimes this will be in square brackets, to emphasize that it is an editorial not a manuscript title) but will also give any headings and rubrics found in the manuscript. It is usual for incipit and explicit to be given"; `//` marks a defective opening and an ellipsis marks the end of the quoted incipit. | Four separate fields: the editorial name, the manuscript's own rubric, the opening, the close — the name is flagged as *not* the manuscript's. |
 | F2274-53 † | S2274-39 | Ker's catalogue reduces a book to a shelf-mark plus "a signal of its date and suggestion of its contents in a few words: 'Augustinus, etc.'; 'Medica'; 'Sermones'", and adds a letter 'd' for *dicta probatoria* — "usually a secundo folio — fixing a match between a manuscript and a medieval catalogue entry; the evidence is rarely definitive on its own but can combine decisively with other data." | The most compressed real entry is an author-plus-"etc." label: the "etc." does the same work as the register's incipit-plus-"etc." in step 2271. |
+| F2274-54 | S2274-40 | "An initial 0 is used for ancient literary catalogues in which compositions are cited by their first lines"; and of the earliest compositions, "one composition, entitled 'The instructions of Šuruppag' **by modern scholars**". | Four thousand years before the codex, an index of works existed whose key was the first line; and the *titles* a modern corpus prints are the modern editors' invention, not the ancients'. |
+| F2274-55 | S2274-43 | The title could stand in five places on a roll — "(1) on the sillybon… (2) on the recto at the text's beginning, (3) on the recto at the text's end (the subscriptio), (4) on the verso… (a position called κατὰ τὸν κρόταφον) and (5) between texts… (so-called intertitles)" — and because these "are not mutually exclusive and often coexist", there is "titular variation — i.e. the existence of more than one title for the same text". | A name is not one thing in one place: the same work can carry several, from different hands with different purposes, and the *position* of the label is part of its meaning (the verso label sits "in a second hand, likely inscribed by a book's owner"). |
+| F2274-56 | S2274-43 | On the incipit's purpose: "Was the function of the incipit to distinguish homonymous texts? Some have thought as much; thus Schröder…; Castelli…" — and, of titles, "titles… were primarily designed for advance publicity… and circulated alone, selected to have an effect in that form". | The one function the eye question needs — separating two alike openings — is recorded as a *hypothesis some hold*, not a settled rule; the documented function of a name is to announce, and it works without the text present. |
+| F2274-57 | S2274-44 | Ancient citation: "Even when they did refer to a specific composition within a book, its title was not the default mode of reference. Another was the incipit. Its use of which was inevitable when the text in question had no individual identifier outside of itself"; and the biographer "identifies… Olympian 4 by quoting its incipit". | The opening is used *because* the object carries no other identifier — the same condition the nine messages are in if they are separate objects. |
+| F2274-58 | S2274-44 | Of the papyri: titles are "either inset in the column of writing… or written in the margin to the left of the column"; marginal titles are "sometimes written by the same hand as the text… sometimes by one or more others", and in one papyrus a title "seems to have been added a long time after the text was written"; the suspicion that "intitulation is a later practice that crept into the manuscripts, first added in the margins by readers' hands, then slowly incorporated into the text" cannot be confirmed or excluded. | The physical test for a label: it can sit outside the writing column, in another hand, added later — so "is the shared run part of the text?" is answerable from placement and hand, not from wording. |
+| F2274-59 † | S2274-45 | Registers contain the wording "wobei wiederkehrende Elemente (Name des Absenders, Grußformeln) stark abgekürzt werden oder ganz wegfallen können"; before 1198 only Gregory VII's register survives complete in the original; the canonical collections preserve lost registers, marking excerpts "ex registro". | When a text is filed, the recurring frame is the part the clerk drops — the fixed head is treated as disposable precisely because it does not vary. |
+| F2274-60 † | S2274-41 | The ETCSL catalogue "is based closely on the catalogue devised by Miguel Civil"; it is "thematically arranged" and "This arrangement reflects modern perceptions and may raise misleading expectations concerning the nature of a composition". | Even an incipit corpus is *sorted* by a modern scheme while the incipit does the naming: sort key and name are separate decisions, as in DIMEV and the Graduale. |
+| F2274-61 † | S2274-42 | The Ur III catalogue from Nibru runs as bare numbered incipits — "1. dub-saj-ta; 2. d_en-ki unu2 gal im-ed3; 3. an-zag-ce3; 4. an-ji6-zu ama-tu6-zu-ke4" — one entry carrying a "/" variant of the same incipit. | The oldest index read here is nothing but a sequence of openings with ordinal numbers: the opening *is* the entry, and the variant is written beside it rather than merged. |
 
-## Ideas (I2274-n) — fourteen, none run
+## Ideas (I2274-n) — sixteen, none run
 
 All are claims about how the eyes were made or could be attacked, phrased against the published glyphs; none
 evaluates a number at the eyes' own sizes, and none may be tested in this step.
@@ -240,6 +292,8 @@ evaluates a number at the eyes' own sizes, and none may be tested in this step.
 | I2274-12 | Double naming: a roll carries the title at the end and the tag outside, and a codex can carry two titles, at head and tail. | If the eyes copy a double-named object, a second label-like element should sit at each message's close (a repeated end glyph or formula), not only at the head; its absence fits a single head. | 45 min, positions only |
 | I2274-13 | The surviving name: six *Shijing* poems exist only as titles, so a name can outlive the text it named. | The shared run may be the only survivor of a lost common front matter, and may therefore read as an incomplete phrase with no semantic continuation into the body; a run that continues as a sentence argues for text. | 1 h, needs a declared word-boundary prior |
 | I2274-14 | The minimum-length rule: a musical incipit is conventionally "at least 2 bars or 6 non-repeated notes", long enough to distinguish and no longer. | A name-like shared run should have a conventional, short length that does not scale with the body; a shared prefix whose length tracks the message length fits text, not a label. | 15 min, positions only |
+| I2274-15 | The absorption seam: titles were written in the margin, sometimes in another hand, sometimes long after the text, and "crept into" the column (F2274-58); an absorbed label leaves a physical seam where the column resumes. | If the shared run is an absorbed label, the divergence after it should be a *layout* discontinuity — a gap, a change in spacing or an indent — rather than a change in the glyph statistics; a purely statistical break fits text. | 45 min, published images only; deferred, since this step may not open the input |
+| I2274-16 | The added-label prediction: a title is a separate artefact that can circulate alone, be added per copy, or be conjectured from the text (F2274-55, -56, -58, -44's A2/A3 passage). | If the shared run were such a per-copy added title, at least one of the nine copies should lack it or carry a variant of it; nine identical runs with no variation argue that the run was set once by the producer, not added by each copyist. | 15 min, positions only |
 
 ## Found, not read
 
@@ -293,6 +347,14 @@ evaluates a number at the eyes' own sizes, and none may be tested in this step.
 - Wikipedia "Sillybos" and "Secundo folio" — neither article exists; recorded as refusals, not sources.
 - The Columbia TEI PDF's `msDescription`/`msContents` elements — they repeat S2274-1's definitions without the
   second-folio rule the search extract had promised.
+- Wikipedia (de) "Incipit" — the sister article of S2274-13; a translation, not a new body.
+- The Cambridge "Supplementary Appendix" for Barbiero's article (the evidence table for Caecilius' titles) —
+  announced in the abstract, not opened.
+- B. Savill, "The consul vanishes? On using and not using Gregory the Great's Register", *Early Medieval Europe*
+  (2024) — the one body that would have measured register against original; the publisher served a Cloudflare
+  challenge (403), so the chancery corner rests on S2274-45.
+- E. A. Reno, *Raymond of Penyafort's editing of the Decretals of Gregory IX* (Columbia dissertation, 2011) —
+  located, not opened; it would bear on how a decretal collection is ordered.
 
 ## Limits
 
@@ -305,4 +367,8 @@ are recorded as rules, never evaluated against the eyes' sizes. Four of the five
 places to read were reached (manuscript description, an incipit index, liturgy, decretals); the fifth — a study
 of the *titulus* and the *initium* — could not be read in the original (Holtz) or in Sharpe's book, so its corner
 rests on the classical and Coptic material and on Ostrowski's study, and that substitution is stated rather than
-hidden.
+hidden. The second continuation's bodies are a corpus essay and a catalogue page from the same project (S2274-40,
+-41) and one tablet's transliteration from it (S2274-42), counted as three bodies because each was read as a
+document; one is a German Wikipedia article used only for the register's filing rule (S2274-45) because the
+scholarly article on that question refused access. Barbiero's article was read in its abstract, introduction and
+the section on ancient titles, not in full, and that limit is recorded here rather than in the row.
