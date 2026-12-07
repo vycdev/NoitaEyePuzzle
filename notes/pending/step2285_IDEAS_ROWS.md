@@ -4,13 +4,13 @@ Lane 3, 2026-12-07, read-only gathering ("Two values at one place: what is writt
 one governs"). Full note: `notes/gather/GATHER_2285.md`; receipts:
 `results/gather_2285_20261207/RECEIPTS.md`. Lane 1 folds these into `notes/IDEAS.md`; this is the only
 pending file this step touched and lane 3 folded nothing. Measured with `date -u`: start **18:10:12 UTC**,
-first session stopped at 19:08; continuation **19:12:51–19:59 UTC** (instructed stop at 110 minutes after
-18:09). Measured reading is **about 104 minutes**, short of the brief's 120-minute floor by about 16
-minutes. The shortfall is recorded, not padded: the remaining named routes were paywalled, returned 403/503,
-or were bot-walled (Ofer ch. 6, Ginsburg, McCarthy, Zipor, Lyons, Ben-Hayyim, Graves, Tejero, Sefaria,
-Chabad, biblicaltraining), and the bodies still open either repeated a held fact or decided no property of
-the eyes. Nothing was run: no test, script, score, simulation, fit, family narrowing or key, and no eye
-input file was opened, hashed, searched or measured.
+first session stopped at 19:08; continuation **19:12:51–19:38 UTC**. Measured reading is **about 83
+minutes**, short of the brief's 120-minute floor by about 37 minutes. The shortfall is recorded, not padded:
+the remaining named routes were paywalled, returned 403/503, or were bot-walled (Ofer ch. 6, Ginsburg,
+McCarthy, Zipor, Lyons, Ben-Hayyim, Graves, Tejero, Sefaria, Chabad, biblicaltraining), and the bodies still
+open either repeated a held fact or decided no property of the eyes. Nothing was run: no test, script,
+score, simulation, fit, family narrowing or key, and no eye input file was opened, hashed, searched or
+measured.
 
 **Two-sentence summary.** I read the Hebrew Bible's *ketiv* (what is written) and *qere* (what is read): the
 consonants stay in the body, the vowels of the reading are put on them, and the consonants of the reading,
@@ -21,7 +21,7 @@ second tradition (the Samaritan Pentateuch) and a third (the Qur'an) show the sa
 marks or with a closed list of readings, so a difference need not be marked at all and the written side is
 not always the earlier one.
 
-Final counts for the step: **25 bodies (S2285-1..25), 28 information items (F2285-1..28), 8 ideas
+Final counts for the step: **29 bodies (S2285-1..29), 29 information items (F2285-1..29), 8 ideas
 (I2285-1..8), none tested**. Refusals, dated: archive.org Ginsburg 503/404; De Gruyter Ofer ch. 6 licensed;
 Brill foreword 403; Sefaria API 403 (Cloudflare); Tejero PDF bot-check; Cambridge Genizah page JS-only;
 Chabad and biblicaltraining 403; Academia/Google Books not used.

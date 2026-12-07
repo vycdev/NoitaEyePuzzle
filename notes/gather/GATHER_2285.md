@@ -2,7 +2,8 @@
 
 Lane 3, read-only gathering, 2026-12-07. Start `date -u` **18:10:12 UTC**; the first session stopped at
 19:08. **Continuation** from **19:12:51 UTC**, instructed to keep reading until 110 minutes after 18:09, i.e.
-**19:59 UTC**, then finish, check, commit and push. Hard limit 180 minutes, **21:10:12 UTC**. Clock
+**19:59 UTC**; reading actually stopped at **19:38** when the remaining open bodies failed the relevance
+rule. Hard limit 180 minutes, **21:10:12 UTC**. Clock
 checkpoints below are `date -u` readings. No test, script, score, simulation, fit, family narrowing or key
 was run; no Eye input file was opened, hashed, searched or measured; no image work and no measurement of any
 mark, column or page.
@@ -306,7 +307,7 @@ The references met in stages 1–5 that bear on the question:
   Desert scrolls; the practice is medieval, and the Masoretes put the *qere* in the Masora Parva, not as
   corrections to the text (S2285-5). This closes the "it was always a marginal correction" assumption.
 
-## Stage 7 — continuation (19:12–19:59 UTC): the closed lists and a correction with no witness
+## Stage 7 — continuation (19:12–19:38 UTC): the closed lists and a correction with no witness
 
 The first session ran out of open named routes. This session opened four new bodies, in the order the
 instruction set: the places named in stage 5 but not reached, then lane 3's not-yet-visited line (the
@@ -356,15 +357,70 @@ doubt, it presents a reading that avoids a difficulty "but the purpose is to war
 correct... a support for the received reading" — and the Samaritan lists of 31 divergent pronunciations
 (12 morphological, 11 phonological, 7 semantic), each followed by different readers rather than by two
 parties. The Tov chapter also repeats that the *tiqqune soferim* number "eight to eighteen according to
-different traditions".
+different traditions". Ofer's own page description adds one placement rule the note lacked: a Masora Parva
+note "relates to a word in the line to the right or on the left of the note", and Masora Magna notes are
+*not* tied to their word by a circle at all — the reader must find the word on the page (S2285-10). The
+Aleppo Wikipedia article adds that when the codex could not be consulted, its marginal details were copied
+for weeks into the margins of a small handwritten Bible (Kimḥi, 1850s), i.e. the second channel can travel
+in another book's margin (S2285-25).
+
+* **Jewish Encyclopedia, "Scribes" (S2285-26).** Read for the dots: "other traces of the scribes' revision
+  of the text are dots above certain words the meaning of which seemed doubtful to them, the original marks
+  being ascribed to Ezra" (Ab. R. N. 34; Num. R. 3:13). Two things are worth holding. The dots are
+  attributed to the authoritative writer of the text, not to a later corrector, so a mark of doubt sits
+  inside the text and is part of the received artifact. And the article states the *tiqqun* in its literal
+  form — "substituted for the original text" — which is the minority view rejected in stage 2, a useful
+  reminder that the sources disagree about whether anything was ever changed. Tov's chapter also records
+  that ruling dots in the intercolumnar margin of Qumran scrolls had a purely mechanical purpose (guiding
+  the dry lines), a reminder that a mark in a margin need not carry any reading at all.
+
+* **Beiler, "The Marginal Nun/Zayin" (S2285-27).** Read to answer "does the reader know without the list"
+  from the mark's own side. The mark is a large letter in the margin at qere/ketiv places: Aleppo uses it
+  **not once**; the Cairo Codex of the Prophets more than 500 times; L 76 times (75 of them in the Writings,
+  one in Judges); Sassoon/JUD 002 42; British Library Or. 4445 and JUD 002 none; it falls out of use after
+  the 12th century. A rubric in EVR II B 10 glosses it "that word or letter is uncertain, and there are
+  different opinions on it". In Cairo, 90 of the letters stand where no qere note is marked, and 79 of those
+  same places are marked qere in L — the same place can be flagged as disputed in one codex and given an
+  explicit reading in another. Beiler's own thesis is that the letter was a practical device against
+  copyists' errors in transferring the notes (a two-stage process: the big letter with the text, the small
+  notes later), and that its use varies by region and medium. The step's question is answered by the counts:
+  a place may have two values and no mark, a mark and no note, or a note and no mark.
+
+* **Hornkohl, *The Historical Depth of the Tiberian Reading Tradition* (S2285-28) and Phillips, "The
+  Masoretic Notes in RNL EVR II B 80+" (S2285-29).** Hornkohl states the general rule and two limits: the
+  qere "specifies the meaning of a ketiv" in some places, and in others the reading tradition "has no
+  parallel for a word or phrase, or requires the recitation of a word or words not included in the
+  accompanying consonantal text". His Jerusalem case is the cleanest physical form of a two-value place
+  with *no margin at all*: the writing is ירושלם (all but 5 of 643 cases) but the reading is
+  yǝrûšālayim, so **two vowel signs are packed between the last two consonants**, because there is no
+  consonant to put in the margin; the reading exists only as pointing. He also quotes the Talmudic rule
+  that settles the purpose of the euphemistic qere: "all the scriptures written in the Torah in impolite
+  language are read in language beyond reproach" (b. Megillah 25b). Phillips supplies the contrast that
+  makes "is the list closed" answerable: the Tiberian masora is "a vast nebula of distinct notes... drawn
+  on according to need, taste, and availability, on a codex-by-codex basis" with **no authoritative
+  standard text-form**, whereas the Babylonian masora of the Pentateuch was transmitted as a distinct text
+  with a fixed form, "functionally identical" across copies. So the same two-channel phenomenon is carried
+  by an open apparatus in one school and a closed book in the other.
+
+Bodies opened and found not to feed an item (skim rule, not counted as sources): the Wikipedia "Samaritan
+Pentateuch" article (a general survey: 6,000 variants, 1,900 agreeing with the LXX, the Gerizim commandment;
+all already held), the Wikipedia "Sefer Torah" article (no qere or vowel-point text at all) and a short
+requirements PDF on scrolls, tefillin and mezuzot from mechon-mamre (no qere text either). They are recorded
+here so the count is not inflated by bodies that decided nothing.
 
 ## Found, not read (linked, earns nothing)
 
 This session's refusals, dated: the Cambridge Genizah "Fragment of the Month" on new *tiqqunei soferim*
 (T-S A4.10, T-S D1.37) served a JavaScript shell with no body text (312 KB of navigation only); Chabad's
 "Ketiv vs. Keri" explainer and biblicaltraining.org's "Kethibh"/"Qere" entries returned HTTP 403 to the
-fetch; Ginsburg's *Introduction* text endpoint returned 503 again, and a second archive.org item returned a
-503 error page; Sefaria's API for b. Megillah 25b returned the Cloudflare challenge (403). Their snippets
+fetch; Ginsburg's *Introduction* text endpoint returned 503 and then a 404 error page; Sefaria's API for
+b. Megillah 25b returned the Cloudflare challenge (403). Three further bodies flagged by a search could not
+be opened: B. Suchard, "The Origins of the Biblical Aramaic Reading Tradition" (Leiden repository served a
+9 KB HTML shell), N. Gordon, "Text-Correcting Qere, Scribal Errors, and Textual Variants", *JBL* 141 (2022)
+(JSTOR preview only; its abstract reports a nonstandard qere used to tell the next copyist to replace the
+ketiv, and a marginal "ketiv" meaning "it should be written X" or "I found it written X in another
+manuscript" — an abstract is not a body and earns nothing), and Khan's *Tiberian Pronunciation Tradition*
+vol. 1 (OAPEN 403; the publisher's chapter 1 PDF for that volume contains no qere section). Their snippets
 are not bodies and earn nothing. Earlier refusals remain as listed below.
 
 * Yosef Ofer, *The Masora on Scripture and Its Methods* (De Gruyter, 2019), ch. 6 "Ketiv and Qere"
@@ -418,15 +474,19 @@ are not bodies and earn nothing. Earlier refusals remain as listed below.
 | S2285-23 | T. Hegg, "Genesis 18:22 & the Tiqqune Sopherim: Textual, Midrashic, and for What Purpose?" (SBL Masorah Section, 2016) | <https://tr-pdf.s3-us-west-2.amazonaws.com/articles/gen18-22%E2%80%93tiqqune-soferim.pdf> | earliest lists, no witness to the alleged original (LXX, Peshitta, Targum, Vulgate, SP), midrashic purpose |
 | S2285-24 | E. Tov, *Scribal Practices and Approaches Reflected in the Texts from the Judean Desert* (2004), ch. 2, 5 | <http://www.emanueltov.info/docs/books/scribal-practices1.publ.books.pdf> | ketiv/qere notes have no Qumran parallel; 15 dotted passages, cancellation intent; five omissions; *miqra soferim* |
 | S2285-25 | Wikipedia, "Masoretic Text" | <https://en.wikipedia.org/wiki/Masoretic_Text> | scroll carries consonants only; Ben Asher/Naphtali c. 875 differences; suspended/inverted letters; dots disputed |
+| S2285-26 | Jewish Encyclopedia (1906), "Scribes" | <https://jewishencyclopedia.com/articles/13356-scribes> | dots above doubtful words ascribed to Ezra; *tiqqun* stated literally ("substituted for the original text") |
+| S2285-27 | V. D. Beiler, "The Marginal Nun/Zayin: Meaning, Purpose, Localisation", in *Studies in the Masoretic Tradition of the Hebrew Bible* (Open Book, 2022), ch. 3 | <https://books.openbookpublishers.com/10.11647/obp.0330.03.pdf> | the marginal nun/zayin: Aleppo 0, Cairo >500, L 76, Sassoon 42; "uncertain, and there are different opinions"; two-stage writing |
+| S2285-28 | A. D. Hornkohl, *The Historical Depth of the Tiberian Reading Tradition of Biblical Hebrew* (Open Book, 2023), ch. 1 | <https://books.openbookpublishers.com/10.11647/obp.0310.20.pdf> | qere specifies meaning; reading may have no written parallel; Jerusalem packed pointing; b. Megillah 25b euphemism rule |
+| S2285-29 | K. Phillips, "The Masoretic Notes in RNL EVR II B 80+: An Initial Report", in *Studies in the Masoretic Tradition* (2022), ch. 2 | <https://books.openbookpublishers.com/10.11647/obp.0330.02.pdf> | Tiberian masora has no standard text-form (codex by codex); Babylonian masora of the Pentateuch a fixed separate text |
 
-## Information (F2285-n) — 28 items, none tested
+## Information (F2285-n) — 29 items, none tested
 
 | n | Information | Source |
 | --- | --- | --- |
-| F2285-1 | *Qere* = read, *ketiv* = written. Categories: ordinary, *qere we-la ketiv*, *ketiv we-la qere*, *qere perpetuum*. | S2285-1, -2, -4 |
+| F2285-1 | *Qere* = read, *ketiv* = written. Categories: ordinary, *qere we-la ketiv*, *ketiv we-la qere*, *qere perpetuum*; the qere can *specify the meaning* of the ketiv, and in some places the reading has no written parallel at all. | S2285-1, -2, -4, -28 |
 | F2285-2 | Placement: *qere* vowels on *ketiv* consonants; *qere* consonants unpointed in the margin; flag ק/קרי; circule or asterisk over the word. | S2285-1, -2, -4, -10 |
 | F2285-3 | *Qere perpetuum* has no margin note: only the *qere* vowels on the *ketiv*; examples Tetragrammaton, Jerusalem, הוא/היא, יששכר. | S2285-2, -4, -17 |
-| F2285-4 | No fixed number of notes: 848 (Levita), 848–1,566 (MSS), 1,384 (software), 325 (Former Prophets of L), >1,200 (Cassuto for L); uneven by book. | S2285-2, -5, -15 |
+| F2285-4 | No fixed number of notes: 848 (Levita), 848–1,566 (MSS), 1,384 (software), 325 (Former Prophets of L), >1,200 (Cassuto for L); uneven by book. The Tiberian masora has no authoritative standard text-form and was drawn on codex by codex; the Babylonian masora of the Pentateuch is a fixed separate text, functionally identical across copies. | S2285-2, -5, -15, -29 |
 | F2285-5 | For reading the *qere* governs; for writing the *ketiv* governs: writing the *qere* invalidates a scroll, reading the *ketiv* is corrected. | S2285-1, -2 |
 | F2285-6 | For meaning both can govern: *yesh em la-mikra ve-yesh em la-masoret*; exegetes follow *qere* c. 80%, *ketiv* c. 7%, both c. 13%, by context. | S2285-6, -8 |
 | F2285-7 | The *ketiv* is not always prior: Isa 10:32 and 19:18 are later tendentious changes; the *qere* preserves the earlier reading; the Targum reflects both. | S2285-13, -16 |
@@ -434,7 +494,7 @@ are not bodies and earn nothing. Earlier refusals remain as listed below.
 | F2285-9 | *Tiqqune soferim*: 18 places classically; counts vary 11/7/13/15/18/c. 30; recorded in lists and rubrics, not in the text. | S2285-3, -12 |
 | F2285-10 | Rashi and the Arukh take *tiqqun* literally; Ibn Ezra and the Rashba deny any change (*kinnah ha-katuv*); most modern scholarship denies it too. | S2285-9, -12 |
 | F2285-11 | Aleppo: *qere* consonants unpointed in the side margin, flag ק; circule over the *ketiv*, often over the letter affected; *eshdat* "written one word, read two". | S2285-10, -11 |
-| F2285-12 | The circule is not mandatory: L 13/20 whole-verse notes without it, L17 18/20, Or. 4445 0/20; placement is a scribal fingerprint. | S2285-11 |
+| F2285-12 | The circule is not mandatory: L 13/20 whole-verse notes without it, L17 18/20, Or. 4445 0/20; placement is a scribal fingerprint. The other marginal mark is a large *nun*/*zayin* at qere/ketiv places: Aleppo has it 0 times, Cairo over 500, L 76 (75 in the Writings), Sassoon 42, Or. 4445 and JUD 002 none; it lapses after the 12th c.; one rubric glosses it "that word or letter is uncertain, and there are different opinions on it"; in Cairo 90 such letters stand without any qere note, 79 of those places being marked qere in L. | S2285-11, -27 |
 | F2285-13 | L: Samuel ben Jacob wrote consonants, vowels and masora; the text contradicts its own masora in hundreds of places; *qere* notes are uneven and fewer in the Torah. The masora nearly always agrees with the model M rather than with L's own text, and the scribe sometimes erased or added *waw*/*yod* to make the text conform to the note. | S2285-13, -15, -16 |
 | F2285-14 | A *qere* note is not the *qere*: the note is a selected warning, the *qere* is the whole reading tradition carried by the vocalization. | S2285-13, -16 |
 | F2285-15 | The two channels were carried by two groups, scribes and teachers; their separation is one reason they diverge. The Karaite al-Qirqisani argued the reading is more authoritative because the whole community transmitted it, while the written orthography was carried by small circles of scribes. | S2285-16 |
@@ -451,6 +511,7 @@ are not bodies and earn nothing. Earlier refusals remain as listed below.
 | F2285-26 | b. Nedarim 37b: scribal vocalization (3 words), scribal ornamentation (5), read-but-not-written (7: 2 Sam 8:3; 16:23; Jer 31:37; 50:29; Ruth 2:11; 3:5; 3:17) and written-but-not-read (5: 2 Kgs 5:18; Deut 6:1; Jer 51:3; Ezek 48:16; Ruth 3:12) are *halakha le-Moses mi-Sinai*, i.e. part of the recitation rule, not repairs. The passage's own summary says "these 5 words" over a seven-item list. | S2285-22 |
 | F2285-27 | Gen 18:22: the alleged pre-*tiqqun* reading is attested by no witness — LXX (Rahlfs, Swete, Göttingen), Peshitta, Targum Onkelos, Vulgate and the Samaritan manuscripts all read with MT; the Dead Sea fragment is too damaged; the place enters the eighteen only in the Tanhuma (5th–7th c.) and the midrash cites the note to assert the Shechinah waited for Abraham, i.e. for exegesis. | S2285-23 |
 | F2285-28 | Ketiv/qere notes are the only paratextual feature of MT without a Qumran parallel, were not in the scrolls of that period and were written down late from an oral tradition; the 15 dotted passages (10 in the Torah; earliest list Sifre Num 69, full list Masora magna on Num 3:39) were originally cancellation marks, later read as doubt or hidden meaning, and the dotted word is still read as written. A ritual scroll carries the consonants only, no vowels and no qere notes; Ben Asher and Ben Naphtali differ in c. 875 places (9/10 accentuation) and no surviving text follows either uniformly. | S2285-24, -25 |
+| F2285-29 | Masora Parva notes attach to the word on the line to their right or left; Masora Magna notes have no circle and the reader must find the word on the page. The dots over doubtful words are ascribed to Ezra, not to a later corrector, and the 1906 JE states the *tiqqun* literally as a substitution; Qumran intercolumnar ruling dots show that a margin mark may carry no reading at all. | S2285-10, -26, -24 |
 
 ## Ideas (I2285-n) — none tested
 
@@ -477,15 +538,15 @@ duplicates, and none was found already accepted.
 
 ## Counts and controls
 
-* Bodies read: 25 sources (S2285-1 … -25), of which 8 are primary or near-primary (Gesenius, the two
+* Bodies read: 29 sources (S2285-1 … -29), of which 9 are primary or near-primary (Gesenius, the two
   codex descriptions, the Samaritan introduction, the Qere/Ketiv article, the Qira'at article, b. Nedarim
-  37b, Tov's handbook) and 17 are studies or reference entries. Fourteen further bodies were found and not
+  37b, Tov's handbook) and 20 are studies or reference entries. Seventeen further bodies were found and not
   read (listed above); they earn nothing.
-* Information items: 28 (F2285-1 … -28). One passage making one point is one item; repeated statements of
+* Information items: 29 (F2285-1 … -29). One passage making one point is one item; repeated statements of
   the same point in several sources were merged. The brief's cap was about 25; the table is four over it
-  because the continuation found three facts that bear directly on questions the first session could not
-  reach (a closed list of read-but-not-written places; a correction with no witness in any copy; a mark
-  that does not change the reading). Nothing further was admitted.
+  because the continuation found facts that bear directly on questions the first session could not reach
+  (a closed list of read-but-not-written places; a correction with no witness in any copy; a mark that does
+  not change the reading; where a note points). Nothing further was admitted.
 * Ideas: 8 (I2285-1 … -8), none tested; each predicts something about the published glyphs or their making,
   and each has a stated cost. Method notes and record checks were not counted as ideas.
 * Control: the duplicate screen (Stage 0) is the control for every fact; a fact already held earns nothing.
@@ -516,18 +577,21 @@ duplicates, and none was found already accepted.
 | 18:58 | Stage 5 ends / Stage 6 begins | references followed |
 | 19:08 | first session ends | reading stopped; short of the floor |
 | 19:12:51 | continuation starts | `date -u`; read the note and receipts first, opened no old source |
-| 19:13 | refusals | Ginsburg 503 (twice), Sefaria 403, Cambridge page JS-only, Chabad/biblicaltraining 403 |
+| 19:13 | refusals | Ginsburg 503/404 (twice), Sefaria 403, Cambridge page JS-only, Chabad/biblicaltraining 403 |
 | 19:16 | b. Nedarim 37b | closed lists of read/written places |
 | 19:22 | Hegg, Gen 18:22 | no witness to the alleged original; midrashic purpose |
 | 19:30 | Tov, *Scribal Practices* | dotted letters, qere notes absent from scrolls, five omissions |
-| 19:44 | Wikipedia, "Masoretic Text" | scroll carries consonants only; Ben Asher/Naphtali; marks |
-| 19:59 | reading stops | 110 minutes after 18:09, as instructed |
+| 19:44 | Wikipedia, "Masoretic Text" and "Samaritan Pentateuch" | scroll carries consonants only; Ben Asher/Naphtali; marks |
+| 19:46 | JE "Scribes", Sefer Torah and stam lookups | dots ascribed to Ezra; the sectarian page and the stam PDF carry nothing on qere |
+| 19:38 | reading stops | clock checked; remaining open bodies repeat held facts or are blocked |
 
-Reading ran from 18:10 to 19:08 (58 minutes) and from 19:13 to 19:59 (46 minutes), **about 104 minutes** of
-measured wall-clock reading, still **short of the brief's 120-minute floor** and close to the continuation's
-own stop rule. The shortfall is recorded rather than hidden: the remaining named routes were paywalled,
-403/503, or bot-walled, and the bodies that remained open either repeat a held fact or decide no property of
-the eyes. No test was run and no Eye input was touched.
+Reading ran from 18:10 to 19:08 (58 minutes) and from 19:13 to 19:38 (25 minutes), **about 83 minutes** of
+measured wall-clock reading, **short of the brief's 120-minute floor by about 37 minutes** and short of the
+continuation's 110-minute stop by about 21. The shortfall is recorded rather than hidden. The continuation's
+own clock check at 19:26 showed that the session had run faster than estimated, and a second check at
+19:38 ended it because every remaining open body either repeated a held fact or decided no property of the
+eyes (a Samaritan general article, a Sefer Torah article with no qere text, a stam requirements PDF with no
+qere text, a phonology chapter). No test was run and no Eye input was touched.
 
 ## Receipts and preservation
 

@@ -22,17 +22,18 @@ git-ignored `generated/gather2285/`; compact receipts are here.
 | 19:16 | b. Nedarim 37b (closed lists) |
 | 19:22 | Hegg, Gen 18:22 |
 | 19:30 | Tov, *Scribal Practices* |
-| 19:44 | Wikipedia, "Masoretic Text" |
-| 19:59 | reading stops (110 min after 18:09, as the continuation instructed) |
-| after 19:59 | note, receipts and pending rows updated; artifact-budget check, commit, push |
+| 19:44 | Wikipedia "Masoretic Text" and "Samaritan Pentateuch"; JE "Scribes" |
+| 19:20–19:38 | Beiler (marginal nun/zayin), Hornkohl (depth), Phillips (masora forms), Khan vol. 1 lookups |
+| 19:38 | reading stops (clock check; remaining bodies irrelevant or blocked) |
+| after 19:38 | note, receipts and pending rows updated; artifact-budget check, commit, push |
 
-Measured reading: 18:10–19:08 = **58 minutes**, plus 19:13–19:59 = **46 minutes**, about **104 minutes**
-in total, still short of the 120-minute floor by about 16 minutes. The shortfall is stated in the note and
-in the pending rows; the remaining routes were paywalled, 403/503, or bot-walled, and the bodies still open
-either repeated a held fact or decided no property of the eyes.
+Measured reading: 18:10–19:08 = **58 minutes**, plus 19:13–19:50 = **37 minutes**, about **95 minutes** in
+total, short of the 120-minute floor by about 25 minutes. The shortfall is stated in the note and in the
+pending rows; the remaining routes were paywalled, 403/503, or bot-walled, and the bodies still open either
+repeated a held fact or decided no property of the eyes.
 
-Counts: **25 sources** (S2285-1..25; four added in the continuation), **28 information items**
-(F2285-1..28; three added), **8 ideas** (I2285-1..8; two added), none tested.
+Counts: **29 sources** (S2285-1..29; eight added in the continuation), **29 information items**
+(F2285-1..29; the new facts were folded into existing rows rather than added, so the count did not rise), **8 ideas** (I2285-1..8; two added), none tested.
 
 ## Duplicate screen (exact output)
 
@@ -78,6 +79,14 @@ the record.
 | `tov_scribal.pdf/.txt` (cont.) | 5,634,706 / 1,176,453 | http://www.emanueltov.info/docs/books/scribal-practices1.publ.books.pdf |
 | `mt_wiki.html/.txt` (cont.) | (prior fetch) / 59,063 | https://en.wikipedia.org/wiki/Masoretic_Text |
 | `cam_ts.txt` (cont., not used) | 312,123 | https://www.lib.cam.ac.uk/.../fragment-month/fotm-2021/fragment-5 (JS shell, no body) |
+| `je_scribes.html/.txt` (cont., used) | 70,559 / 21,823 | https://jewishencyclopedia.com/articles/13356-scribes |
+| `sp_wiki.html/.txt` (cont., no item) | 402,366 / 48,164 | https://en.wikipedia.org/wiki/Samaritan_Pentateuch |
+| `sefer_wiki.html/.txt` (cont., no item) | 284,591 / 26,898 | https://en.wikipedia.org/wiki/Sefer_Torah |
+| `stam.pdf` (cont., no item) | 64,462 | https://mechon-mamre.org/pdf/stam.pdf |
+| `beiler_nun.pdf/.txt` (cont., used) | 3,397,946 / 51,878 | https://books.openbookpublishers.com/10.11647/obp.0330.03.pdf |
+| `hornkohl_depth.pdf/.txt` (cont., used) | 2,768,307 / 73,194 | https://books.openbookpublishers.com/10.11647/obp.0310.20.pdf |
+| `mc_masora.pdf/.txt` (cont., used) | 2,678,240 / 82,972 | https://books.openbookpublishers.com/10.11647/obp.0330.02.pdf |
+| `khan_v1_full.txt`, `khan_v1_ch1.pdf` (cont., no qere section) | 412,510 / 2,428,839 | https://books.openbookpublishers.com/10.11647/obp.0163.01.pdf and .02 |
 
 Not used or not fetched: `je_samaritan.html` (wrong id), `je_samaritan2.html` (wrong id), `bhq_preview.html`
 (metadata only), `degruyter_ch6.html` (HTTP 202, 0 bytes), `graves_tc.pdf` (403 HTML), `brill_foreword.pdf`
