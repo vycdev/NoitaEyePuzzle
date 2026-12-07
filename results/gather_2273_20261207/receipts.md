@@ -20,17 +20,18 @@ research-map build was **not** run. `notes/pending/step2270_IDEAS_ROWS.md` was l
 
 ## 2. Counts claimed
 
-- Sources: **23** listed (S2273-1 … S2273-23), of which twenty-one fed an accepted item; one body (Okáčová
+- Sources: **24** listed (S2273-1 … S2273-24), of which twenty-two fed an accepted item; one body (Okáčová
   2010) is listed under "Skimmed, not counted" and earns nothing. Two more (S2273-5 Section I, S2273-13
   *Manipulus* Editions) supplied a definition or a correction rather than a numbered item and are marked so.
   Session 2 added S2273-20 (Scrivener), S2273-21 (the *Catena Aurea*), S2273-22 (Välimäki & Aho) and
-  S2273-23 (an encyclopedic cross-check of the grid, used once and marked as tertiary).
-- Information items: **31** (F2273-1 … F2273-31); nine of them merges of closely related facts. The soft
-  ceiling of about 25 is exceeded by five items added in session 2, and the note says so.
-- Ideas: **14** (I2273-1 … I2273-14). None tested.
+  S2273-23 (an encyclopedic cross-check of the grid, used once and marked as tertiary). Session 3 added
+  S2273-24 (an encyclopedic entry on gospel harmonies, read only for the merged-versus-tabled distinction).
+- Information items: **32** (F2273-1 … F2273-32); nine of them merges of closely related facts. The soft
+  ceiling of about 25 is exceeded by six items added in the last two sessions, and the note says so.
+- Ideas: **15** (I2273-1 … I2273-15). None tested.
 - Genres read: gospel harmony, Virgilian/Greek cento, gospel catena, florilegium (two collections), compiled
   chronicle (two cases), one numbered parallel apparatus, one measured study of unmarked reuse, plus one
-  seam-reconstruction study.
+  seam-reconstruction study and the tabular synopsis, which is marked by position and not in the text.
 
 ## 3. What was fetched, and where it lives
 
@@ -56,6 +57,7 @@ Roughly 2.1 MB in total (mostly PDFs and HTML-to-text extractions).
 | `scrivener_vol1.txt` | Scrivener, *Plain Introduction*, 1861 (archive.org full text) — session 2 | book text |
 | `maes_19116.pdf/.txt`, `maes_19116.html` | Välimäki & Aho 2024, *I quaderni del m.ae.s.* — session 2 | 20-pp. article |
 | `wiki_eusebian.html` | Wikipedia "Eusebian canons", cross-check only — session 2 | article text |
+| `harmony_wiki.html/.txt` | Wikipedia "Gospel harmony", one distinction only — session 3 | article text |
 | `facts_scratch.md`, `pdftxt.py` | working notes and the PDF-to-text helper used | scratch |
 
 Four attempted fetches failed and are recorded in the note under "Found, not read": the WKU repository
@@ -75,11 +77,15 @@ handful of requests per host, no retries against a challenge, and no search-resu
 | continued reading and first-hand reading of the composed text | 10:30 – 11:10 | 40 (≈30 after edits) |
 | writing note, pending rows and receipts (session 1) | 11:10 – 11:40 | 30 |
 | session 2: catena, Eusebian grid, measured reuse study, quotation checks | 11:14 – 11:38 | ≈22 reading |
-| session 2: extending the note, pending rows and these receipts | from 11:38 to the commit | ≈35 writing |
+| session 1: writing note, pending rows and receipts, closed by the 11:12 commit | 11:10 – 11:13 | ≈3 |
+| session 2: extending the note while reading, closed by its 11:38:41 UTC commit | 11:14 – 11:38 | ≈20 writing, interleaved |
+| session 3: reading the gospel-harmony entry; writing the layout section, S2273-24, F2273-32, I2273-15 | 11:40 – 11:45 | ≈5 reading |
+| session 3: correcting counts and extending these receipts | from 11:46 to the commit | ≈6 writing |
 
-Reading ≈ **93 minutes** (including the 7-minute screen); writing ≈ 55 minutes across both sessions.
+Reading ≈ **98 minutes** (including the 7-minute screen); writing ≈ 55 minutes across three sessions.
 **The 120-minute reading floor was not reached**; the note's Time section records this rather than padding it.
-The step ran 09:58:56 to the close-out commit, well inside the three-hour limit.
+The step ran 09:58:56 to the close-out commit in three sessions (09:58–11:12, 11:13–11:58, 11:40–11:46),
+well inside the three-hour limit.
 
 ## 5. Controls observed
 

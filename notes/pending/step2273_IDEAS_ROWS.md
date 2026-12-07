@@ -5,7 +5,7 @@ cento and a catena join their sources"). Full note: `notes/gather/GATHER_2273.md
 `results/gather_2273_20261207/receipts.md`. Lane 1 folds these into `notes/IDEAS.md`; this file is the only
 pending file this step touched.
 
-**Two-sentence summary.** I read twenty-three documents on texts made out of other texts — a gospel harmony, a
+**Two-sentence summary.** I read twenty-four documents on texts made out of other texts — a gospel harmony, a
 Virgilian cento, a gospel catena, a florilegium, a compiled chronicle, a numbered parallel grid and a measured
 study of unmarked reuse — and found that the join is nearly always unmarked inside the running text: the source
 is named in a margin of sigla, a lemma line, a one-word siglum, an annal number or a separate title, while the
@@ -28,16 +28,18 @@ the text, not a token written where a source changes.
 | G2273-9 | A catena names its sources at every join. | Read the Preface and two body pages of the *Catena Aurea*. | **NOTHING** (record only, and a **caution**) | 17 sigla on two body pages, of which GLOSS. (twice) names no author, PSEUDO-AUG./PSEUDO-CHRYS. are pseudonyms, and the compiler's own connectives read like quoted words |
 | G2273-10 | A numbered parallel apparatus marks correspondence in the text. | Read Scrivener's account of the Ammonian sections and ten canons. | **NOTHING** (record only) | 1,165 sections, two marginal numbers in coloured ink, resolution only through ten tables; the counts drift by one or two sections between manuscripts |
 | G2273-11 | Unmarked reuse can be found exhaustively by a detector. | Read the 2024 BLAST study's method and limits. | **NOTHING** (record only, and a **caution**) | floor 200 characters; "Shorter quotations were lost"; 667 → 400 clusters after excluding the Vulgate; a match may be to a florilegium, not to the author |
+| G2273-12 | A composite is marked in its text or not at all. | Read the entry distinguishing a merged harmony from a tabular synopsis. | **NOTHING** (record only, and a **caution**) | the same clauses merged carry no mark; tabled, every source is marked by column position and no word changes — a mark can be a grid position, not a character |
 
-The fourteen ideas (I2273-1 to I2273-14) are in the note's Ideas table with predictions and costs. In short:
+The fifteen ideas (I2273-1 to I2273-15) are in the note's Ideas table with predictions and costs. In short:
 joins fall at formal positions (I2273-1); their only trace is an incongruity or a displaced twin (I2273-2);
 marks live outside the text (I2273-3); joins are sewn with neutral filler (I2273-4); a composition's grammar may
 be unrecoverable (I2273-5); composition need not be detectable at this record's power (I2273-6); provenance is
-non-unique (I2273-7); a seam is only locatable with a stated prior about the maker (I2273-8); a fixed shared
-opening may be a title rather than text (I2273-9); inclusive composition repeats near-identical material inside
-one text (I2273-10); the frame may be a lookup key rather than an edge mark (I2273-11); edge marks are the first
-thing lost, so absence proves nothing (I2273-12); a named source does not fix the words (I2273-13); and any
-search for borrowed material has a length floor (I2273-14). None was run.
+non-unique (I2273-7); a seam is only locatable with a stated prior about the maker (I2273-8); inclusive
+composition repeats near-identical material inside one text (I2273-9); a fixed shared opening may be a title
+rather than text (I2273-10); the frame may be a lookup key rather than an edge mark (I2273-11); edge marks are
+the first thing lost, so absence proves nothing (I2273-12); a named source does not fix the words (I2273-13);
+any search for borrowed material has a length floor (I2273-14); and a synopsis marks its sources by raggedness
+of position, not by a token (I2273-15). None was run.
 
 Gathering mode: no test, script, score, simulation, fit, family narrowing or key was run; no Eye input file
 was opened, hashed, searched or measured.
