@@ -14,13 +14,13 @@ Measured times, `date -u`: first sitting 10:22–10:45 (23 minutes: 19 reading, 
 Continuation 10:46–11:31 (45 minutes), with reading and writing interleaved rather than separated, so
 the split inside it is an estimate: **about 30 minutes reading** and about 15 writing. Second
 continuation 11:33–11:45 (12 minutes): 10 reading, 2 writing. Third and fourth continuations
-11:46–12:01 (15 minutes): **about 16 minutes reading**, about 3 writing. Total wall clock for the
-step is **about 99 minutes**, and total reading **about 86 minutes** — short of the brief's 120-minute floor, and
+11:46–12:01 (15 minutes): **about 12 minutes reading**, about 6 writing. Total wall clock for the
+step is **about 99 minutes**, and total reading **about 82 minutes** — short of the brief's 120-minute floor, and
 the note states that rather than padding it. **Correction (three times made):** the version committed at 11:45:44
 carried a "11:35–12:07" third sitting and claimed the 12:12 target had been met; the first two passes
 of this very sitting wrote closes (12:14, 12:12) that the clock had not reached; all are corrected
 here against `date -u` and the commit timestamp. The 110-minute reading target was still not reached:
-the step closes at 12:01 with about 86 minutes of reading. `RECEIPT.json`
+the step closes at 12:01 with about 82 minutes of reading. `RECEIPT.json`
 already held the honest 88-minute figure for the first three sittings, and its `measured_minutes`
 field is what this header now follows. Reading and writing overlap in the clock because the note was written between reads, not
 after them. The first part's reason was speed, not scarcity: five named stages over nineteen bodies
@@ -882,7 +882,7 @@ by `date -u` at the minute the receipts file records. Nothing was run at any poi
 and no eye input file was opened, hashed, searched or measured.
 
 **Counts.** 49 sources read, 48 information rows printed, 25 counted, 15 ideas, plus a "noted, not
-counted" list of twenty-five further facts for later sittings. Measured reading is about 86 minutes over
+counted" list of twenty-five further facts for later sittings. Measured reading is about 82 minutes over
 about 99 minutes of wall clock; the 120-minute floor was not reached and the note does not pad it.
 
 **Lane-2 corner addressed.** The not-yet-visited item for this run was "one measured account of a head

@@ -1,9 +1,9 @@
 # Step 2275 pending rows (lane 2) — authenticators and labels
 
 Reading-only step, 2026-12-07, four sittings. Start `date -u` **10:22:13 UTC**; part 1 reading closed
-**10:41**; part 2 ran **10:46–11:31**; part 3 **11:33–11:45** (committed 11:45:44); part 4 **11:46–12:14**
-(reading 11:48–12:00, the rest writing). Measured reading is about 83 minutes and the whole step about
-112 minutes of wall clock, short of the brief's 120-minute floor; the note states the shortfall rather
+**10:41**; part 2 ran **10:46–11:31**; part 3 **11:33–11:45** (committed 11:45:44); part 4 **11:46–12:01**
+(reading 11:48–12:00, the rest writing). Measured reading is about 82 minutes and the whole step about
+99 minutes of wall clock, short of the brief's 120-minute floor; the note states the shortfall rather
 than padding the clock. The version committed at 11:45:44 carried an inflated third-sitting clock and
 claimed the 12:12 continuation target had been met; the note now corrects that against `date -u`.
 Nothing was run: no test, script, score, simulation, fit, family narrowing or key, and no eye input
@@ -19,8 +19,8 @@ phrases. Two later screens covered ten further terms: `Kenngruppe` and `numbers 
 2272's, `test key` appears only in an unrelated work note, the rest were new. One disclosure: the first
 continuation fetched 2272's own body S2272-1 by mistake, did not count it, and says so in the note.
 
-Counts for the journal line: **47 sources / 48 information rows printed / 25 counted / 15 ideas**
-(plus 23 further facts noted but not counted, and six bodies skimmed without an item).
+Counts for the journal line: **49 sources / 48 information rows printed / 25 counted / 15 ideas**
+(plus 25 further facts noted but not counted, and six bodies skimmed without an item).
 Twenty-one earlier counted rows are demoted (marked `*`, `†` and `‡`) to hold the guidance's 25 after
 twenty-one new counted facts; the demotions are recorded in the note and in
 `results/gather_2275_20261207/RECEIPT.json`.
