@@ -6,12 +6,14 @@ no arithmetic was done at the eyes' own parameters (83, 1,027, a window length o
 the only numbers below are quoted from a source, are timestamps, or are counts of pages/commits a
 reader can re-run. Nothing was posted, logged in to, voted on or contacted.
 
-Clock read with `date -u` at **2026-12-07 20:19:23 UTC**; the sweep closed at **20:49 UTC**,
-inside the three-hour limit. **Measured reading span: 20:19–20:48 UTC = 29 minutes**, not the 120-minute floor the task set. The shortfall is stated plainly at the end
-(§Clock and limits) with its cause; the delta itself was exhausted well before the floor, and the
-bodies left inside the window are the same four Korean sections read here, so extra minutes would
-have been re-reading. Receipts: `results/gather_2288_20261207/` (four compact text files).
-Downloads: ignored `generated/gather_2288/` (2.1 MB, deleted at close).
+Clock read with `date -u` at **2026-12-07 20:19:23 UTC**. The first session's sweep closed at
+**20:49 UTC**; a second session then ran **20:51–21:07 UTC** and closed at **21:20 UTC**, still
+inside the three-hour limit. **Measured reading span: 20:19–20:48 plus 20:52–21:06 = 43 minutes**,
+not the 110-minute continuation target or the 120-minute floor the task set. The shortfall is
+stated plainly at the end (§Clock and limits) with its cause: after the second pass every route was
+a dated negative and the only unread bodies left were the moving repository's new code, which was
+read to the end. Receipts: `results/gather_2288_20261207/` (nine compact text files).
+Downloads: ignored `generated/gather_2288/` (about 1.1 MB, deleted at close).
 
 ## Answer in short
 
@@ -27,7 +29,11 @@ family and is met with two comments and a 33% vote share. Between them they touc
 named properties — the isomorph windows (commutativity of the copy maps), the splits at 20 and 24
 (a three-branch same-position agreement the log reads as a shared header template), and the deck
 model that the wiki calls the leading theory (the log now says it is disfavoured by about ten to twenty thousand times, not
-impossible). No solution, no readable text, no correction to the glyphs themselves.
+impossible). No solution, no readable text, no correction to the glyphs themselves. **A second pass
+with different instruments — Fandom's own activity log, Wayback for the wiki.gg, Hacker News,
+arXiv, GitHub's user and issue endpoints — returned the same answer, and reading the log's six new
+scripts (all committed after 2 December) fixed what the one new observation counts without changing
+any number.**
 
 ## Five-line summary
 
@@ -51,6 +57,10 @@ impossible). No solution, no readable text, no correction to the glyphs themselv
 5. **Nothing readable appeared**, nothing was decoded, no structural sentence on any wiki changed,
    and the export's own threads end on 11 July 2026 — so the delta sweep returns a clean, dated
    negative for the community record plus four new research-log sections and one uncompiled post.
+   A second pass confirmed it against the Fandom activity log, the wiki's archive, Hacker News,
+   arXiv and the GitHub user and issue endpoints, and read the log's six new scripts: 22 sources,
+   22 items and four ideas are claimed, and the reading span fell short of the floor for the reason
+   given at the end.
 
 ## Stage 0 — duplicate screen and dated baseline
 
@@ -238,11 +248,24 @@ and one is a useful independent computation.
 | F2288-17 | **Fandom and archive quiet**: last revision 22 February 2026; last Wayback capture 23 December 2025 (403 in July 2026); no post-2-December capture. | S2288-9, S2288-10 | 2026-12-07 | Clean negative for stage 2. |
 | F2288-18 | **Repositories quiet**: 51 matches, newest push 30 November; 0 issues/PRs after 2 December; only the Korean log moved. | S2288-11 | 2026-12-07 | Clean negative for stage 4 apart from the log. |
 | F2288-19 | **Export unchanged**: 96 threads / 59,704 messages / 3,138 attachments, dates to 2026-07-11, repo last pushed 14 October. | S2288-12 | 2026-12-07 | Clean negative for stage 5. |
+| F2288-20 | **What the 20/22/24 count actually counts.** The code counts, at every position from 3 in the header tree, only pairs of *different* branches, with E1/W1 and E4/E5 excluded as pairs and merged as one branch each; a "multi" event is a (position, symbol) shared by three or more distinct branches. So the three events are cross-branch coincidences of the header classes, not the shared sections themselves. The same script's side test reads east-4/east-5/west-4 at positions 21–25 as E4/E5 `D D D D S`, E4/W4 `D D D S D`, E5/W4 `D S D D D`, which forces word starts at 22, 24 and 25 under the word-progressive model, and makes one-letter word at east-4 24 required unless one agreement is a 1/83 collision. | S2288-18 §31/§32 code; S2288-5 | 2026-12-04 | Fixes the meaning of the window's one new structural claim; no number above changes. |
+| F2288-21 | **The log's own open question is answered: Lymm's wiki does not mention post-header same-position symbols.** §32's closing task list asks whether Lymm's wiki and codewarrior0's document record same-position symbols after the headers. The wiki (last commit 2026-01-16) documents the shared sections, the stutter and the isomorph inventory, and says the longest shared sections are "about 24 characters" in E1/W1/E2; it has no cross-branch same-position count. The Overview has the aggregate positional decay (F2288-5's screen), not the three-branch event. So the observation is new to the community record, and the wiki cannot acquire it without a commit. | S2288-13/-14; S2288-17; S2288-5 | 2026-12-07 | Confirms F2288-7's novelty against the two sources the log itself named. |
+| F2288-22 | **No third carrier**: HN 0 stories after 2 December, arXiv 0 entries for "noita", GitHub issues 0 in Noita repositories, 51 eye repositories with the newest push 30 November, Fandom 16 edits since June and none eye-related. | S2288-19..-22 | 2026-12-07 | The delta stays one forum thread plus one research log. |
+
+*Scope note on rows above.* The first session reported F2288-7's pair count without its exclusions;
+they are the ones F2288-20 states. §32 also guards its shift-0 kappa against double counting by
+collapsing the same event seen through a copy (E1=W1, E4=E5) into one (position, symbol) before
+comparing with far shifts, and F2288-5's five east-5/west-4 agreements sit at positions 55, 58, 64,
+72 and 111 — not at 20, 22 or 24, which are a different measurement.
+
 
 ## Ideas
 
 None tested. Each predicts something about the published glyphs or the way they were made; the
-cost is what a first test would take, not a claim that it would work.
+cost is what a first test would take, not a claim that it would work. The second pass added none:
+what it found were definitions and a negative, and the definitions only sharpen I2288-1 and I2288-4
+(they say which positions the triple count actually measures, and that the pairwise agreements the
+word-start reading rests on are at 22, 24 and 25, not only 20, 22 and 24).
 
 | # | Idea | Prediction | First test and cost |
 | --- | --- | --- | --- |
@@ -267,6 +290,14 @@ cost is what a first test would take, not a claim that it would work.
   and MoltStack's single post of 10 September 2026 decide no eye property and earn nothing.
 - Nothing in the window is a mirror, reprint or translation of a counted body; the ja/ko/zh pages are
   translations but older than the window and their last revisions are pre-window.
+- **Screened and counted nothing in the second pass**: `allthemalware/noiteyes`'s "independently
+  verified facts" README and `trapperl/noita-eye-puzzle`'s `FINDINGS.md` (September 2026) are the
+  repos already read at 2131/2229 and their bodies are pre-window; the blog post
+  "Noita's Eye Messages in One Evening" (vibeagentmaking, 2026-10-12) is in the record at 2135/2138
+  and its one inference — a position-only key — is the Overview's negative restated; the Korean
+  namu.wiki Noita page (last edited 2026-11-25) is pre-window and its eye lines are the same trigram
+  reading; the 2021 DCInside column and the schellingaf "quest-noita-eye-messages" space (created
+  2026-10-02, last activity the same day) are older still.
 
 ## Sources
 
@@ -289,29 +320,84 @@ cost is what a first test would take, not a claim that it would work.
 | S2288-15 | ja/ko/zh eye pages, raw wikitext | https://noita.wiki.gg/ja/wiki/… | 2026-10-09 | headers + tails |
 | S2288-16 | Toboter, Progress (date on document) | https://docs.google.com/document/d/1XMNXktCoSabnFWZf9rJFoaKMzsA1bbv7x1Xh9tXkKYk/ | 2025-12-28 | TL;DR, observations, conclusions |
 | S2288-17 | codewarrior0, Analytical Overview | https://docs.google.com/document/d/1QeagH8TklJsd8iribMtT5LIRL91laOUU_tFcVl7OOqA/ | undated | kappa/positional and novel-cipher sections |
+| S2288-18 | Korean log's six post-2-December scripts: `gak_fp.py`, `sufcrib.py`, `tri2124.py`, `lagcoin.py`, `opencoin.py`, `deckcoin.py`, plus commit file lists | https://github.com/Neontree0720/lumencrypt-research/tree/main/noita/scripts | 2026-12-03…07 | all six read in full |
+| S2288-19 | Fandom `list=recentchanges` (2026-11-20…12-07 and 2026-06-01…12-07) and `list=search?srsearch=eye OR glyph` | https://noita.fandom.com/api.php | 2026-12-07 | listings + 30 titles |
+| S2288-20 | Wayback CDX for `noita.wiki.gg/wiki/Eye_Messages`, 2026-12-01…12-08 | http://web.archive.org/cdx/search/cdx | 2026-12-07 | empty listing |
+| S2288-21 | HN Algolia `search?query="noita"&tags=story`, arXiv `all:"noita"`, GitHub repository/issue/user endpoints | https://hn.algolia.com/api/v1/search | 2026-12-07 | listings |
+| S2288-22 | Reddit and five redlib mirrors, refusal log | https://safereddit.com/ (refused) | 2026-12-07 | HTTP codes only |
 
 *Refused or found but not read*: Reddit JSON/RSS (403/404/429), arctic-shift (422), pullpush (no
 connection); Fandom `action=raw` (Cloudflare 403); `aldegonde` (Cicada 3301, dismissed);
 `moltstack.net/thimble` (one post, 2026-09-10); the giscus comment board on the unsolved-puzzles
 page (needs JavaScript; no route without login).
 
+## Continuation — the second pass, 20:51–21:20 UTC
+
+The first session ended after 29 minutes with the delta exhausted. This pass re-checked the same
+five territories with different instruments, then read the one moving repository's new code to the
+end. Nothing new about the eyes was found; the pass returns three dated negatives and one answered
+question, and it corrects nothing in the sections above.
+
+- **Fandom has its own activity log, and it is dead.** `list=recentchanges` over
+  **2026-11-20 → 2026-12-07** returns **one** edit (Summon Portal, 2026-12-07T18:24:01Z); over
+  **2026-06-01 → 2026-12-07** it returns **16**, none on an eye, glyph, puzzle, lore or Cauldron
+  page, and the eye page's last edit stays **2026-02-22**. The site's own search lists only the Eye
+  Messages page among eye pages (All-Seeing Eye, Buried Eye, Paha Silmä and the three Kolmisilmä
+  pages are enemies, last edited 2024–2026), so there is no second page whose history could have
+  moved. The page HTML refuses this host with a Cloudflare **403**; the API answers.
+- **The wiki.gg has no Wayback capture in the window either**: CDX `from=20261201&to=20261208` for
+  `noita.wiki.gg/wiki/Eye_Messages` returns an empty array, so the archive adds nothing to the
+  wiki's own revision list already read.
+- **No second carrier moved.** Hacker News' story search for the quoted phrase "noita" with a
+  **2025-12-01** cut-off returns exactly **one** story — the 2026-11-29 "Partial result" already
+  counted at 2245, still 0 comments — so **0** after 2 December; arXiv `all:"noita"`
+  returns **0** entries; GitHub `search/issues?q="eye messages" created:>2026-12-02` returns 55
+  hits, whose first twenty titles are unrelated projects and none a Noita repository;
+  `search/repositories?q=noita+eye` is still 51 with the newest push **2026-11-30**;
+  `q=noita+glyph` 11 with the newest **2026-07-18**; and `q=lumencrypt` exactly one — the Korean log
+  at **2026-12-07T00:09:21Z**.
+- **Reddit refused every machine route this session**: `www.reddit.com/*.json` 403,
+  `old.reddit.com` 302, `safereddit.com` search 404 (Reddit 403 for the instance), and five further
+  redlib mirrors answered 403, 410, 403, a protocol error and a DNS failure between **20:54 and
+  20:58**. The only reading route was the search index, which returned the same December thread as
+  the first session plus older threads (July–October) — no December thread besides u/goxdiac's
+  under any phrasing.
+- **The Korean log's new code was read to the end**, six files all added after 2 December:
+  `gak_fp.py` (38 lines, §30), `sufcrib.py` (163) and `tri2124.py` (29) at §31, `lagcoin.py` (85)
+  and `opencoin.py` (203) at §32, `deckcoin.py` (124) at §33. It changes no number reported above;
+  it fixes what those numbers mean, and one of its own open questions is answered by a source read
+  here. These are recorded as F2288-20 and F2288-21.
+- **One attribution correction**: the three-branch count was first coded at **§31**
+  (`tri2124.py`, commit 2026-12-04T13:21:39Z) as a side test of positions 21–25, and generalised to
+  the header tree at **§32** (`opencoin.bylevel`). F2288-7's date is right; the file belongs to §31.
+
 ## Clock and limits
 
-- Start **2026-12-07 20:19:23 UTC**; first clock note 20:20:03; wiki.gg recentchanges 20:20:43;
-  Fandom/Wayback 20:20:56; last capture 2025-12-23 (20:21:08); Reddit refusals 20:22–20:29;
-  GitHub searches 20:24–20:39; Korean log fetched and read 20:25–20:39; Lymm wiki clone 20:34;
-  Progress and Overview exports 20:36–20:44; receipts written 20:43; note written 20:44–20:47;
-  closeout 20:49.
-- **Measured reading span 29 minutes** (20:19–20:48, with the last ten minutes on §24–§28 as
-  context for §30–§33), against the 120-minute floor. The delta was exhausted at 20:45: every body inside the window had been
-  read (four Korean sections and one Reddit thread and its comments), and the only candidate left
-  was re-reading the wikis' frozen texts, which the task itself says earns nothing. The shortfall is
-  recorded rather than padded. If the floor is to bind, a future community sweep needs a window with
-  more than one moving body or a second territory.
-- Cap respected: 19 information items, 4 ideas, 17 sources; no padding, and every row above carries
-  a link and a date.
+- **First session.** Start **2026-12-07 20:19:23 UTC**; first clock note 20:20:03; wiki.gg
+  recentchanges 20:20:43; Fandom/Wayback 20:20:56; last capture 2025-12-23 (20:21:08); Reddit
+  refusals 20:22–20:29; GitHub searches 20:24–20:39; Korean log fetched and read 20:25–20:39; Lymm
+  wiki clone 20:34; Progress and Overview exports 20:36–20:44; receipts written 20:43; note written
+  20:44–20:47; closeout 20:49.
+- **Second session.** Start 20:51:31; Fandom recentchanges 20:52:41 and 20:53:02; wiki.gg CDX
+  20:56:51; GitHub repository/user/issue searches 20:53:15–20:57:29; six scripts fetched and read
+  21:00:44–21:04:44; Lymm wiki HEAD re-checked 20:59:24; Reddit mirror refusals 20:54–20:58;
+  HN 20:57:46 and arXiv 20:58:06; additions to the note 21:07–21:20; closeout 21:20.
+- **Measured reading span 43 minutes** (20:19–20:48 and 20:52–21:06), against the 110-minute
+  continuation target and the 120-minute floor. The reason is the delta itself: inside the window
+  there were five bodies in two places (four Korean log sections and one Reddit thread with two
+  comments), and the second pass found no sixth — every other route was a dated negative, and the
+  only unread material left was the moving repository's code, which was read to the end (six files,
+  642 lines). Beyond that the choices were re-reading frozen wikis, which the task says earns
+  nothing, or padding the count; the shortfall is recorded instead. A future community sweep binds
+  the floor only in a window with more than one moving body, or by carrying a second territory.
+- Cap respected: **22 information items, 4 ideas, 22 sources**; no padding, and every row above
+  carries a link and a date. Nothing was counted twice: the Reddit post's known properties, the
+  log's §27–§29 and the pre-window repos and blog are screened in "Already covered".
 - No Eye input file opened, hashed or searched; no test, script, score, fit, key or search; no image
-  work; no arithmetic at 83/1,027/window/panel parameters. No ledger, map, README or AGENTS file
-  touched; nothing posted, logged in to, voted on, downloaded behind a login, or contacted.
-- Kept: the compact receipts in `results/gather_2288_20261207/`. Deleted: `generated/gather_2288/`
-  (2.1 MB of fetched pages, JSON and one shallow wiki clone), after the receipts were written.
+  work; no arithmetic at 83/1,027/window/panel parameters (every number above is quoted from a
+  source, is a timestamp, or counts pages/commits a reader can re-run). No ledger, map, README or
+  AGENTS file touched; nothing posted, logged in to, voted on, downloaded behind a login, or
+  contacted; no Steam page, no game launch.
+- Kept: the compact receipts in `results/gather_2288_20261207/` (now nine text files). Deleted:
+  `generated/gather_2288/` (about 1.1 MB of fetched pages, JSON, six raw scripts and one shallow
+  wiki clone), after the receipts were written.

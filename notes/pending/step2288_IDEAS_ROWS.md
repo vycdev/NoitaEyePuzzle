@@ -17,7 +17,10 @@ sections in a Korean research log (deck odds revised to about one part in twenty
 suffix crib, and a same-symbol agreement at positions 20, 22 and 24 that looks like a shared header
 template) and one r/noita post that rules out single-alphabet affine and is otherwise a re-run of
 known results. The wikis, the archived copy, every other public repository, the issue trackers and
-the committed Discord export were unchanged, and no readable text appeared.
+the committed Discord export were unchanged, a second pass against Fandom's own activity log, the
+wiki archive, Hacker News, arXiv and the GitHub user and issue endpoints found no further carrier,
+and no readable text appeared. The log's six new scripts were read in full and change no number,
+only what the one new observation counts; no additional idea survived screening.
 
 ## Where each row comes from
 

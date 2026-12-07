@@ -1,0 +1,16 @@
+# Korean log's post-2-December scripts, read 2026-12-07 21:00-21:04Z
+
+gak_fp.py (38)   §30 fingerprint test: real copy structure (build_real), many keys per s,
+                 quantiles + two-sided rank of flat p, SR, density; models deck s=1..10, prog, wordprog, m7.
+sufcrib.py (163) §31 suffix reading of the east-4/east-5 stutter, pattern SSSDSSSDDDSDDSSSD at 25..41,
+                 word starts at offsets 0,4,10,13,17; corpus pair search for L and W strings; lexicon slots.
+tri2124.py (29)  §31 side test, E4/E5/W4 19..27; S/D at 21..25 = DDDDS / DDDSD / DSDDD -> word starts
+                 at 22, 24, 25; east-4 needs a one-letter word at 24 unless a 1/83 collision.
+lagcoin.py (85)  §32 kappa by shift (-40..40) after each pair's shared opening, T0 = 1/26/45; east-5/west-4
+                 shift-0 5/89; look-elsewhere over 36 pairs; lag coincidences inside isomorph copies;
+                 copy maps e4->e5 +1 46-67, e4->w4 +2 46-64, e5->w4 +1 47-65; family B at +1/+3/+2 68-98.
+opencoin.py (203)§32 header tree; pairs only across different parents from position 3; SKIP {E1,W1},{E4,E5};
+                 bylevel: multi = (position, symbol) with >=3 distinct branches, ALIAS W1->E1, E5->E4;
+                 corpus variant pairs H=2,5,9,20; real_triples for three-branch counts.
+deckcoin.py (124)§33 plaintexts reproducing the real header tree without a shared template; ciphers letter,
+                 deck s=1..20, wordprog, mix q; same bylevel measure; sanity check_tree on every simulation.
