@@ -3,15 +3,17 @@
 ## Step 2278 refresh — the ranked twenty (December 7, 2026) — **current**
 
 Refreshed by lane 1 after the step 2278 fold (six I2274 rows kept, eighteen struck; three I2275 rows kept,
-thirteen struck) and after this step's three ideas. Nothing was run; **every entry is unrun** and none is a
+thirteen struck) and after this step's seven ideas. Nothing was run; **every entry is unrun** and none is a
 plan. Four rows enter: **I2278-1** (the address slot: a file varies only the addressee, so the first divergence
 should be one short substitution), **I2278-3** (the arenga: type diversity should jump at the first split),
 **I2274-5** (the explicit as fallback: cross-branch equality should rise toward the tail) and **I2275-7** (a tag
 over a fixed subset: the constant should cover the whole varying field). They displace four rows that step 2278
-struck because they restated a kept row or the recorded split at 2: I2274-2, -9, -14 and -17. Three further new
-rows stay below the twenty for cost: **I2278-2** (an abbreviation keeps the edges of what it cuts, so look for a
-prefix/suffix resume), **I2274-18** (the reading unit: consecutive messages as slices of one scroll), **I2274-19**
-(the detachable tag: recurrence outside the nine), and **I2275-8**, **I2275-14**.
+struck because they restated a kept row or the recorded split at 2: I2274-2, -9, -14 and -17. Further new rows
+stay below the twenty for cost: **I2278-2** (an abbreviation keeps the edges of what it cuts, so look for a
+prefix/suffix resume), **I2278-5** (a greeting's continuation is the relation slot), **I2278-6** (two files
+overlap without nesting), **I2278-7** (a file's name for a text is marginal and classed), **I2274-18** (the
+reading unit: consecutive messages as slices of one scroll), **I2274-19** (the detachable tag: recurrence
+outside the nine), **I2275-8** and **I2275-14**.
 
 1. **I2247-6** (unrun) — The binomial rung, all 1,600 maps of `x^n(x^{41}+a)` under one declared naming with the
    4/4 gate (1–2 h, own freeze). Still the cheapest untested *family*.

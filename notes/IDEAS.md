@@ -1,26 +1,30 @@
 <!-- Step 2278 rows, lane 1, 2026-12-07. Reading only: no test, score, fit or measurement was run. -->
 
-**Daily summary, 2026-12-07 (step 2278, lane 1).** I read seven public documents about what a filed copy keeps
+**Daily summary, 2026-12-07 (step 2278, lane 1).** I read nine public documents about what a filed copy keeps
 of the letter it records — the Vienna edition of Innocent III's register fragment (which prints, for one letter,
 the register entry against the copy the recipient kept), Savill's study of Gregory the Great's register,
 Heckel's 1908 comparison of papal, English, French, Sicilian and Aragonese register practice, a thirteenth-century
-papal penitentiary form book, the Plumpton family letter book, a 2025 article on a papal legate and a Fordham
-note on a register page — and ran nothing. The answer is the same in every chancery read: the filed copy keeps
-the *addressee*, the case and sometimes the date, and drops the sender's titles, the greeting, the close and
-every formula the office's model book already supplied, because a fixed formula carries no news; the one place
-an opening works as a key is an index summary that gives the first words *instead of* the address.
-Read in both forms, Innocent III's letter to Fano differs from the copy sent to Pesaro at fourteen points, of
-which one is the whole protocol and thirteen are body readings, and the letter to Ely and Bury survives in the
-register only from the middle of its body, the greeting coming from a Glastonbury cartulary. So the eyes'
-constant head is the one thing a file does not produce: nine filed copies would each be headed by their own,
-differing address, and nothing readable appeared. What comes next is a cheap positional test of whether the
-first divergence among the nine is one short, address-shaped substitution or the start of running text.
+papal penitentiary form book, the Plumpton family letter book, a 2025 article on a papal legate, a Fordham
+note on a register page, Ottenthal's edition of the papal chancery rules and the Worcester priors' letter
+book — and ran nothing. The answer is the same in every chancery read: the filed copy keeps the *addressee*,
+the case and sometimes the date, and drops the sender's titles, the greeting, the close and every formula the
+office's model book already supplied, because a fixed formula carries no news, while the papal rules make
+registration the last act of issue and put the date of expedition in the margin. Read in both forms, Innocent
+III's letter to Fano differs from the copy sent to Pesaro at fourteen points, of which one is the whole
+protocol and thirteen are body readings, and the letter to Ely and Bury survives in the register only from the
+middle of its body, the greeting coming from a Glastonbury cartulary. The Worcester book is the counter-case
+that sharpens the rule: it keeps the greeting — one constant word, *Salutem*, at the head of every entry,
+three of seven printed greetings cut to `Salutem etc.` — because that greeting was sent, and it writes its own
+genre names in the margin, so the eyes' constant head reads as something the nine letters carried rather than
+something a clerk added. Nothing readable appeared, and what comes next is a cheap positional test of whether
+the first divergence among the nine is one short, address-shaped substitution or the start of running text.
 
 ## Step 2278 — what a filed copy keeps (reading only)
 
 Full note: [GATHER_2278](gather/GATHER_2278.md); receipts in `results/gather_2278_20261207/`.
-**7 sources read (6 counted), 26 information items, 4 ideas.** Start 12:41 UTC. No eye input opened, hashed,
-searched or measured; no test, script or arithmetic at 83, 1,027, the window lengths or the panel counts.
+**9 sources read (8 counted), 35 information items, 7 ideas.** Start 12:41 UTC; two sittings
+(12:41–13:45, 13:46–14:48). No eye input opened, hashed, searched or measured; no test, script or arithmetic at
+83, 1,027, the window lengths or the panel counts.
 
 | ID | Question | Result | One numerical line |
 | --- | --- | --- | --- |
@@ -36,8 +40,10 @@ searched or measured; no test, script or arithmetic at 83, 1,027, the window len
 | T2278-10 | What does a family letter book keep that a register drops? | The whole frame: address line, "I recommend me unto you", devotional close, place and date — because it copies for the household, not for the office | 1 letter, 4 frame elements |
 | T2278-11 | Does a letter book measure its own losses? | **Yes**: Dodsworth's 24 transcripts, "all yet contained in the Towneley MS., save three"; 26 transcripts stood in the torn-off part of the book | 21 of 24 survive |
 | T2278-12 | Which sweep is refused? | Zutshi's thesis (controlled access), the Kent thesis (host unreachable), OAPEN (403), the Lisle Letters (lending only), a Cambridge Core chapter (login redirect) | 5 dated refusals |
+| T2278-13 | What is the chancery's own rule for registration? | **Registration is the last act of issue**: a grant lapses unless its letters are expedited "usque ad registrum inclusive" within a year, and the registrar must write the date of expedition in the register's margin | 2 rules, 1 date field |
+| T2278-14 | What does a letter book do with the greeting? | It **keeps it, then abbreviates it once routine**: 3 of the 7 greetings the Worcester edition prints are `Salutem etc.`, the bodies are copied whole, and the book's own genre name stands in the margin | 3 of 7 printed greetings |
 
-**New ideas (I2278-1…-4).** None was tested; each predicts something about the published glyphs.
+**New ideas (I2278-1…-7).** None was tested; each predicts something about the published glyphs.
 
 | ID | Hypothesis | Prediction about glyph 66, the splits or the aligned windows | Rough cost | Status |
 | --- | --- | --- | --- | --- |
@@ -45,6 +51,9 @@ searched or measured; no test, script or arithmetic at 83, 1,027, the window len
 | I2278-2 | **An abbreviation keeps the edges of what it cuts.** The register and the model book both replace a repeated block by its first and last words (`ut supra usque …`; `etc. usque …`; F2278-9, -21). | If the shared head abbreviates a repeated passage, some later run should begin with the head's first glyphs, break off, and resume with its last glyphs. A head that never resumes anywhere fits a written-out opening. | 25 min, positions only | unrun |
 | I2278-4 | **A title can belong to the dossier, not to each piece.** Frederick II's register had no headings, but related pieces could be given one common title written before them. | If the shared run is a dossier title it should stand at the head of the *group* — once, or differing between groups — not identically in all nine; a run identical in all nine argues against a dossier title and for the text's own opening. | 20 min, positions only | unrun |
 | I2278-3 | **The arenga is what filing removes.** The register loses the general preamble and keeps the case (F2278-20); a canon-law excerpt does the reverse (S2278-1). | Type diversity should *jump* across the first split — a small closed set before, a larger open set after, with names and numbers only after. A head drawn from the same distribution as the body argues that no arenga is present and the split is inside running text. | 30 min, published positions and types only | unrun |
+| I2278-5 | **A greeting's first word is constant and its continuation is the relation slot.** Worcester's entries all open on `Salutem`, and the words after it change with writer and recipient ("Salutem etc.", "Salutem et sinceram in Domino caritatem", "Salutem cum continue et sincere dilectionis optentu"); bodies run in full (F2278-33). | If the shared run is a greeting, the positions immediately *after* it should be the most variable in the message — a short, high-variability relation slot — and the bodies should resume in ordinary text. A head followed directly by equally variable text, with no slot, fits a rubric or a body opening instead. | 25 min, positions only | unrun |
+| I2278-6 | **Two files of one house overlap without nesting.** Worcester duplicates "much" of the Sede Vacante register "and some few things which are not in the Register" (F2278-31). | If the nine are copies drawn from two overlapping files, pairwise shared material should be non-nested — each message should keep stretches the others lack, including near the head — and no message's shared set should be contained in another's. A strict prefix sharing fits copies of one dispatch, not two files. | 45 min, positions only | unrun |
+| I2278-7 | **A file's own name for a text is marginal and classed, and a class recurs.** Worcester's margins give a small closed vocabulary of genres and quote the incipit beside them (F2278-33), while the papal register heads by address (F2278-17). | If the shared head is a class mark, the same short run should head messages of another content class too, so the nine should split into a few head-runs each shared by a subset (or one class covering all nine with uniform rhetoric). A run confined to the very first position of all nine, with no second class anywhere, fits a written opening rather than a class label. | 30 min, positions only | unrun |
 
 <!-- Step 2274 rows, lane 1, 2026-12-07. Reading only: no test, score, fit or measurement was run. -->
 

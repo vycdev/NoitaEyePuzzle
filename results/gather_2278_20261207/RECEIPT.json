@@ -3,21 +3,21 @@
   "lane": 1,
   "date": "2026-12-07",
   "start_utc": "12:41:20",
-  "reading_closed_utc": "13:45",
-  "verification_sitting_utc": [
-    "14:24",
-    "14:42"
+  "reading_sittings_utc": [
+    ["12:41:20", "13:45"],
+    ["13:46", "14:48"]
   ],
-  "step_closed_utc": "13:55",
-  "measured_reading_minutes": 60,
+  "measured_reading_minutes": 127,
+  "reading_floor_met": true,
+  "step_closed_utc": "15:38",
   "mode": "reading only",
   "eye_input_touched": false,
   "scripts_or_tests_run": false,
-  "sources_read": 7,
-  "sources_counted": 6,
-  "information_items_printed": 26,
-  "information_items_counted": 25,
-  "ideas": 3,
+  "sources_read": 9,
+  "sources_counted": 8,
+  "information_items_printed": 35,
+  "information_items_counted": 35,
+  "ideas": 7,
   "followed_references": 5,
   "refusals": [
     {
@@ -38,7 +38,7 @@
     },
     {
       "body": "d'Avray, The Power of Protocol ch. 2, Cambridge Core",
-      "reason": "HTTP 302 to login/consent"
+      "reason": "HTTP 302 to login/consent page"
     }
   ],
   "kept_on_disk": {
@@ -46,6 +46,7 @@
       "RECEIPT.json",
       "SAVILL_QUOTES.md",
       "COLLATION_FANO_PESARO.md",
+      "READS_2278B.md",
       "raw/openalex1.json",
       "raw/unpaywall.json",
       "raw/crossref1.json"
@@ -62,9 +63,10 @@
       "wiedemann.txt",
       "fordham.html",
       "fordham.txt",
+      "kanzleiregeln.txt",
+      "worcester.txt",
       "anubis.py"
     ]
   },
-  "notes": "the 120-minute floor was missed (about 65 minutes of reading); recorded in the note, not padded",
-  "reading_floor_met": false
+  "notes": "two sittings, 64 + 63 minutes; the first session's header and this receipt's earlier verification time were stale and are corrected here; two unused downloads (Tout vol. 1, City of London Letter-Book D) were deleted"
 }

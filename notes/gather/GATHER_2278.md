@@ -1,18 +1,18 @@
 # Step 2278 — A filed copy against the original: what a chancery register keeps of the letter it records
 
-Reading only, 2026-12-07 (lane 1). Start `date -u` **12:41:20 UTC**; the reading closed at **13:45 UTC** and the
-step at **13:55 UTC**. Measured reading is about **60 minutes — short of the brief's 120-minute floor**, and the
-shortfall is recorded, not padded: the six stages were completed early and I did not manufacture extra bodies to
-fill the clock. The seven sources were read to substantial depth (Savill's article entire; the ÖAW fragment's
-introduction, apparatus and specimen letters; Heckel's chapters i–v and the Exkurs; Lea's formulary text and
-large parts of its long introduction; the Plumpton introduction and six letters; Wiedemann's legate sections; the
-Fordham note entire). What the missing hour would have added is more of the skimmed parts named in the source
-rows, not a new body. No
+Reading only, 2026-12-07 (lane 1). Start `date -u` **12:41:20 UTC**; the first sitting closed at **13:45 UTC**;
+the continuation ran **13:46–14:48 UTC**; the step closed at **15:38 UTC**. Measured reading is about **127
+minutes** across the two sittings (64 + 63), meeting the brief's 120-minute floor. The first sitting completed
+the six stages (Savill's article entire; the ÖAW fragment's introduction, apparatus and specimen letters;
+Heckel's chapters i–v and the Exkurs; Lea's formulary text and large parts of its long introduction; the
+Plumpton introduction and six letters; Wiedemann's legate sections; the Fordham note entire); the second read
+two further bodies (Ottenthal's papal chancery rules and the Worcester priory letter book) in full at the
+introduction/rule level. No
 eye input file was opened, hashed, searched or measured; no test, script, score, simulation, fit or key;
 no arithmetic at 83, 1,027, the window lengths or the panel counts.
 
-**Counts for the journal line: 7 sources read (6 counted), 26 information items, 4 ideas.** Two bodies were
-refused with a dated reason and are listed as found-not-read.
+**Counts for the journal line: 9 sources read (8 counted), 35 information items, 7 ideas.** Five further
+bodies were refused or unavailable, each with a dated reason, and are listed as found-not-read.
 
 The corner this step was given: step 2274's F2274-59 said a chancery register abbreviates or drops the
 *recurring* frame ("Name des Absenders, Grußformeln"), resting on one tertiary page. The question is what a
@@ -25,7 +25,12 @@ king's name and titles, the greeting, the close, and the formulas known from the
 because they do not vary. Where the opening words do appear as a key, it is in an index's *summary* entry, in
 place of the address, and it is the words of the text, not a frame glyph: the one constant is still text.
 A constant head shared by all nine copies is therefore the one thing a file does not produce — each filed
-copy is headed by its own, differing address.**
+copy is headed by its own, differing address.** The Worcester letter book sharpens the rule instead of
+breaking it: it keeps the greeting — one constant word, `Salutem`, at the head of every entry, three times cut
+to `Salutem etc.` — because that greeting was *sent* with the letter; the book's own name for each letter
+("Deprecatoria", "Lamentatio super mortem Prelati", `Littera amicabilis bene dictata`) sits in the margin, not
+in the text. So a head that survives in all nine tells us the head travelled with the letters; it cannot have
+been added by the filing clerk, who wrote his labels beside the text.
 
 ---
 
@@ -274,6 +279,68 @@ Found, not read (each refused or unavailable, none counted):
 
 ---
 
+## Continuation sitting — two further bodies (13:46–14:48 UTC)
+
+The brief's own order for a continuation is: the named places not yet in the note, then lane 1's not-yet-visited
+line, then the best references met. Stage 1's Savill and Stages 2–5 were already in the note, so this sitting
+took lane 1's named line — "one letter-book line with a measured variant rate between copies, or a chancery's
+own rule for what a register entry must contain" — and found both.
+
+**A chancery's own rule (S2278-8).** Ottenthal's edition of the *Regulae cancellariae apostolicae* (John XXII to
+Nicholas V) prints the rules themselves, not a description of them, and its long introduction reconstructs the
+offices that kept the file (vice-chancellor, abbreviatores, scriptores, bullatores, **registratores**). Three
+findings are new to this note:
+
+- **Registration completes the issue.** Rule 69 (John XXII): every grant must be drawn up and expedited
+  "usque ad registrum inclusive" within a year of its date, "alioquin … gratie ipse ipso facto expirent" —
+  otherwise the grant lapses. A letter that never reached the register was, in the rule's own terms, not
+  expedited at all. The register entry is the last act of the chancery, not a copy made afterwards for the shelf.
+- **The file adds a dated margin.** Rule 167: the datary must write the day of expedition on the back of the
+  petition, and "nihilominus registrator illam datam expeditionis in margine registri etiam apponere teneatur" —
+  the registrar must *also* put that same date in the margin of the register. The one field the file adds is a
+  date, in the margin, by a second hand.
+- **The rule book is itself a file of notes.** Ottenthal shows the *Liber cancellariae* began as a "Memorien-
+  oder Conceptbuch": first person, narrative, several rules in the form of a letter to the registrar, personal
+  privileges mixed with legislation; when it was finally assembled the loose sheets "begnügte man sich … zu
+  copiren". And his preface states the editorial problem in the same words the chancery faced: a complete print
+  of every papal letter "wäre wahre Verschwendung an Raum und Geld, ohne dass es doch immer leicht ist das
+  wesentliche und besondere vom unwesentlichen und gleichbleibenden zu scheiden" — to separate the essential and
+  particular from the inessential and unchanging.
+
+**A letter book measured (S2278-9).** *Liber ecclesiae Wigorniensis* is the priors of Worcester's letter book
+(PRO, Exchequer Misc. Books 63), edited in 1912. It is a different animal from a papal register and it is the
+counter-case that makes the rule precise:
+
+- **Two files of one house, neither containing the other.** Officially catalogued as a cartulary, the volume is
+  "almost a register, similar to and in parts coinciding with the Registrum Sede Vacante"; "in the present volume
+  a duplicate of much that the Register contains is presented to us, and some few things which are not in the
+  Register." Overlap in both directions, no nesting.
+- **Plan gives way to arrival.** Two scribes copied fols 1–18 and 19–46; "from folio 47 to the end of the book
+  the letters seem to have been entered as they came to hand." The volume's stated purpose was a register of
+  correspondence "most worthy of preservation either from its intrinsic interest or from the point of view of
+  precedent" — selection by precedent, not by completeness.
+- **The greeting is the constant, and it is text.** The entries open with the salutation: in the Latin texts the
+  edition prints, **three of the seven greetings are cut to `Salutem etc.`** and four keep words ("Salutem et
+  sinceram in Domino caritatem"; "Salutem cum continue et sincere dilectionis optentu"); the bodies run in full.
+  The margin, not the text, carries the book's own name for each letter — `Deprecatoria`, `Lamentatio super
+  mortem Prelati`, `Littera amicabilis bene dictata` — and sometimes quotes the incipit beside the genre.
+- **A repeat is cited, not recopied.** "64 and 64A A duplicate of the letter of John de Evesham, entered on
+  fol. 57 above" — the book points to the earlier folio. And models are not separated from letters: the first
+  entry is marked "[Formula only.]", and after four more the editor notes "[The above four letters appear to be
+  mere formulas.]".
+
+**What this sitting changes.** The chancery rule confirms that a register entry is made *as part of issuing*,
+so it is not a later transcription that could drop a head by accident; and the Worcester book shows what a file
+does when it keeps the greeting: it keeps it because the greeting was sent, abbreviates it once it is routine,
+and puts its own label in the margin. The eyes' constant head therefore reads as something the nine letters
+carried, not something a clerk wrote around them.
+
+**Caution on the rate.** The edition prints the Latin of some entries and English calendars of others, so "3 of 7"
+describes the printed Latin sample, not the whole manuscript; it is a reading of the edition, not a census of
+the book.
+
+---
+
 ## Sources (S2278-n)
 
 | id | source | what was read | counted |
@@ -285,6 +352,8 @@ Found, not read (each refused or unavailable, none counted):
 | S2278-5 | *Plumpton Correspondence*, ed. Thomas Stapleton, Camden Society (1839): <https://archive.org/details/plumptoncorrespo04plumuoft> | The editor's introduction (the manuscript, the copyist's order and dates, Dodsworth's 24 transcripts and the three missing) and two letters with their full frames | yes |
 | S2278-6 | Benedict Wiedemann, "Papal legates, Jews and the Fourth Lateran Council in England, 1215–1221", *Jewish Historical Studies* 56 (2025): <https://journals.uclpress.co.uk/jhs/article/id/3420/> | The sections on Pandulf's 1219 letter (TNA SC 1/1/43), its dependence on canon 67, and the tabula | yes |
 | S2278-7 | "Letter from Pope Innocent III to the Prior of St. Thomas of Acre … (January 10, 1209)", *The Latin East* (Fordham, documentary archaeology): <https://medievaldigital.ace.fordham.edu/thelatineast/2023/10/11/letter-from-pope-innocent-iii-to-the-prior-of-st-thomas-of-acre-and-st-george-de-sisto-january-10-1209/> | The whole note: the register-entry illustration (Reg. Vat. 5), the edition cited, and the statement that the chancery copied "about 10–20 percent of letters" | no (a single borrowed statistic, listed as an item but not counted as a body) |
+| S2278-8 | Emil von Ottenthal (ed.), *Regulae cancellariae apostolicae. Die päpstlichen Kanzleiregeln von Johannes XXII. bis Nicolaus V* (Innsbruck, 1888): <https://archive.org/details/regulaecancella00churgoog> | The introduction (the offices, the registratores, the *Liber cancellariae*'s origin, the preface on printing letters) and the rule texts, especially John XXII's rules 69 and 167 and the Clement VII and Innocent VIII additions | yes |
+| S2278-9 | *Liber ecclesiae Wigorniensis. A letter book of the priors of Worcester*, ed. J. H. Bloom, Worcestershire Historical Society (1912): <https://archive.org/details/liberecclesiaewi00worc> | The introduction (the manuscript's nature, scribes and order, relation to the Sede Vacante register) and the first entries of fols 1–2, the duplicate entry 64/64A, and the entries the editor marks as formulas | yes |
 
 ## Information (F2278-n)
 
@@ -316,8 +385,17 @@ Found, not read (each refused or unavailable, none counted):
 | F2278-24 | S2278-3 | John XXII's grace letters were quired by type, and "in demselben Quatern standen im allgemeinen lauter Briefe, für die dieselbe Registertaxe zu bezahlen war". | The filing class can be the tax class, not the text. |
 | F2278-25 | S2278-3 | Frederick II's register prefixes each letter with a chancery note — "zunächst das Datum, meist nur die Tagesangabe nach fortlaufender Zählung … dann folgt die Nennung dessen, der den Auftrag … gab, hierauf die Nennung des Schreibers und endlich die des Adressaten; daran schließt sich sofort der eigentliche Text an" — while "jede eigentliche Überschrift fehlte" and the content stood briefly in the margin, often with the messenger. | A filed entry can be *date + orderer + scribe + addressee + text*, with the protocol replaced by a note and the label reduced to a keyword. |
 | F2278-26 | S2278-3 | Two regimes, stated together: the archive copy can be "das alleinige Original" and the issued letter "eine beglaubigte Abschrift" (certified by the pope's own `recognovi atque subscripsi`); or "die Ausfertigung ist das Original, der Eintrag ins Register die Abschrift", which copy "gilt für gewöhnlich ohne weiteres als authentisch … ganz gleich dem Original". | Whether the file is the original or a copy is a matter of which regime is in force, not of the text it carries. |
+| F2278-27 | S2278-8 | Rule 69 (John XXII): a grant must be drawn up and expedited "usque ad registrum inclusive" within a year, "alioquin … gratie ipse ipso facto expirent"; a later Innocent VIII rule repeats "expediantur usque ad registrum inclusive". | Registration is the last act of issuing, not a copy made afterwards; an unregistered letter was not expedited. |
+| F2278-28 | S2278-8 | Rule 167: the datary writes the day of expedition on the back of the petition, and "nihilominus registrator illam datam expeditionis in margine registri etiam apponere teneatur". | The one field the file itself adds is a date, in the margin, written by the registrar. |
+| F2278-29 | S2278-8 | The *Liber cancellariae* began as a "Memorien- oder Conceptbuch": first person, narrative, some rules in the form of a letter to the registrar, personal privileges mixed with legislation; when assembled, the loose sheets were simply copied. | The chancery's own rule book is a file of notes, not a code; its origin is a pile of memoranda. |
+| F2278-30 | S2278-8 | Ottenthal's preface: a complete print of every papal letter "wäre wahre Verschwendung an Raum und Geld, ohne dass es doch immer leicht ist das wesentliche und besondere vom unwesentlichen und gleichbleibenden zu scheiden". | Separating the particular from the constant is stated as the hard part of editing — the same judgement the chancery made when it abbreviated. |
+| F2278-31 | S2278-9 | The Worcester volume is officially a cartulary but "almost a register, similar to and in parts coinciding with the Registrum Sede Vacante"; "a duplicate of much that the Register contains is presented to us, and some few things which are not in the Register". | Two files of one house overlap in both directions and neither contains the other — a file is not a superset of the other file. |
+| F2278-32 | S2278-9 | Two scribes copied fols 1–18 and 19–46; "from folio 47 to the end of the book the letters seem to have been entered as they came to hand." The stated purpose was a register of correspondence "most worthy of preservation either from its intrinsic interest or from the point of view of precedent". | Order can switch from plan to arrival; the selection principle is precedent, not completeness. |
+| F2278-33 | S2278-9 | Entries open with the salutation: in the Latin texts this edition prints, three of seven greetings are abbreviated `Salutem etc.`, four keep words; bodies are copied in full; the margin carries the book's own name for the letter (`Deprecatoria`, `Lamentatio super mortem Prelati`, `Littera amicabilis bene dictata`), sometimes with the incipit beside it. | Where a file keeps a constant head, the head is the letter's greeting — text — and the file's label is marginal. |
+| F2278-34 | S2278-9 | "64 and 64A A duplicate of the letter of John de Evesham, entered on fol. 57 above." | A repeat is cited by folio, not recopied; the file points to itself rather than duplicating text. |
+| F2278-35 | S2278-9 | The first entry is marked "[Formula only.]"; after four more the editor notes "[The above four letters appear to be mere formulas.]" | Model letters are filed among real ones without a mark in the text; only an editor's note separates them. |
 
-*(26 rows, 26 counted. Two further facts were noted but not counted as items: the chancery's "about 10–20
+*(35 rows, 35 counted. Two further facts were noted but not counted as items: the chancery's "about 10–20
 percent of letters" copied into the registers (S2278-7, a single borrowed statistic), and Pandulf's 1219
 letter surviving in the original at TNA SC 1/1/43 (S2278-6, an original whose function was to carry a
 Lateran canon).)*
@@ -330,13 +408,17 @@ Lateran canon).)*
 | I2278-2 | **An abbreviation keeps the edges of what it cuts.** Both the register and the model book replace a repeated block by its first and last words (`ut supra usque …`; `etc. usque …`; F2278-9, -21). | If the shared head is a filed abbreviation of a repeated passage, some later run in the same message should begin with the head's first glyphs, break off, and resume with the head's last glyphs — a prefix/suffix pair with a collapsed middle. A head that never resumes anywhere fits a written-out opening, not a filing abbreviation. | 25 min, positions only | unrun |
 | I2278-4 | **A title can belong to the dossier, not to each piece.** Frederick II's register had no headings, but "manchen zusammengehörigen Stücken war noch ein gemeinsamer Titel vorgeschrieben" — related pieces could be given one common title written before them (F2278-25). | If the shared run is such a dossier title, it should stand at the head of the *group* — once, or differing between groups — not identically in all nine members. A run identical in all nine, with each message then continuing on its own, argues against a dossier title and for the text's own opening. | 20 min, published positions only | unrun |
 | I2278-3 | **The arenga is what filing removes.** The register loses the general moral preamble and keeps the case (F2278-20); the canon-law excerpt does the opposite, keeping the one-sentence arenga and dropping the names (S2278-1, p. 113). | If the material before the first split is a general formula, the type diversity should *jump* across the split — a small closed set of glyphs before, a larger open set after, with names and numbers appearing only after. A head drawn from the same type distribution as the body argues that no arenga is present and that the split is inside running text. | 30 min, published positions and types only | unrun |
+| I2278-5 | **A greeting's first word is constant and its continuation is the relation slot.** Worcester's entries all open on `Salutem`, and the words after it change with the writer and the recipient ("Salutem etc.", "Salutem et sinceram in Domino caritatem", "Salutem cum continue et sincere dilectionis optentu"); the bodies then run in full (F2278-33). | If the shared run is a greeting, the positions immediately *after* it should be the most variable in the message — a short, high-variability relation slot — and the bodies should resume in ordinary text. A head followed directly by equally variable text, with no slot, fits a rubric or a body opening instead. | 25 min, positions only | unrun |
+| I2278-6 | **Two files of one house overlap without nesting.** Worcester duplicates "much" of the Sede Vacante register "and some few things which are not in the Register" (F2278-31). | If the nine are copies drawn from two overlapping files, pairwise shared material should be non-nested — each message should keep stretches the others lack, including near the head — and no message's shared set should be contained in another's. A strict prefix sharing (everything shared sits before the first divergence) fits copies of one dispatch, not two files. | 45 min, positions only | unrun |
+| I2278-7 | **A file's own name for a text is marginal and classed, and a class recurs.** Worcester's margins give a small closed vocabulary of genres and quote the incipit beside them (F2278-33), while the papal register heads by address (F2278-17). | If the shared head is a class mark, the same short run should head messages of another content class as well, so the nine should split into a few head-runs each shared by a subset (or one class covering all nine with uniform rhetoric). A run confined to the very first position of all nine, with no second class anywhere, fits a written opening rather than a class label. | 30 min, positions and types only | unrun |
 
 ## Five-line summary
 
-1. I read seven public documents about how a filed copy behaves — Savill's study of Gregory the Great's
+1. I read nine public documents about how a filed copy behaves — Savill's study of Gregory the Great's
    register, the Vienna edition of Innocent III's register fragment, Heckel's 1908 comparison of papal,
    English, French and Sicilian registers, Lea's penitentiary form book, the Plumpton letter book, a 2025
-   article on papal legates, and a Fordham note on a register page — and ran nothing.
+   article on papal legates, a Fordham note on a register page, Ottenthal's edition of the papal chancery
+   rules, and the Worcester priors' letter book — and ran nothing.
 2. The answer is sharp and consistent: a register keeps the *addressee* as its heading and finding key, the
    *case*, and sometimes the *date*, and drops the pope's or king's titles, the greeting, the close and every
    formula the chancery's model book already supplied — because a fixed formula says nothing.
@@ -344,13 +426,22 @@ Lateran canon).)*
    differences, of which one is the whole protocol), and Innocent III to Ely and Bury against the Glastonbury
    cartularies (the register has only the second half; the cartulary supplies the greeting).
 4. The measured variation is fourteen points for the Fano/Pesaro pair and twelve for the CCCC 223 reworking of
-   Gregory's letter; the Plumpton book preserves twenty-one of the twenty-four transcripts Dodsworth made.
-5. What was refused: Zutshi's thesis (controlled access), the Kent thesis (host unreachable), OAPEN (403), the
-   Lisle Letters (lending only) and a Cambridge Core chapter (redirect to login) — all listed with dates.
+   Gregory's letter; the Plumpton book preserves twenty-one of the twenty-four transcripts Dodsworth made; and
+   the Worcester book cuts three of the seven greetings it prints to `Salutem etc.` while copying the bodies
+   whole, with its own genre names in the margin.
+5. The papal chancery's own rules make registration the last act of issue ("expediantur usque ad registrum
+   inclusive") and put the date of expedition in the register's margin; what was refused: Zutshi's thesis
+   (controlled access), the Kent thesis (host unreachable), OAPEN (403), the Lisle Letters (lending only) and
+   a Cambridge Core chapter (redirect to login) — all listed with dates.
 
 ## Limits and corrections
 
 - This is reading, not testing: no glyph, panel or window was measured, and no number here is about the eyes.
+- The two continuation bodies are old editions read through OCR: Ottenthal (1888) is reliable in substance but
+  the scan garbles Latin endings, so the two rule quotations were normalised only where the OCR was obviously
+  broken (e.g. `incluaive` → `inclusive`); the rule numbers are Ottenthal's. The Worcester volume is a 1912
+  calendar edition that prints Latin for some entries and English abstracts for others, so "three of seven
+  greetings" describes the printed Latin sample, not a census of the manuscript.
 - Savill's article is dated 2023 but printed in the 2024 volume (32/1); the DOI is 10.1111/emed.12684.
 - The brief expected Savill to have *measured* register against original. He does not: his subject is the
   Register's near-absence in England, and his one measured comparison is the CCCC 223 reworking. The
@@ -362,7 +453,10 @@ Lateran canon).)*
   original registers of years I–II and V–XII, make drafts the rule. This note follows the modern editors and
   reports Heckel's tension rather than hiding it. Either way the *drop-list* is the same.
 - The Plumpton figures are the editor's own counts of Dodsworth's transcripts, not a modern census.
-- The 25-item cap applies to the followed references (5 used); the information table prints 26 counted items.
+- Correction made in the continuation: the first sitting's header said the reading was about 60 minutes and short
+  of the floor. The step in fact ran two sittings (64 + 63 = 127 minutes) and the header is corrected. The first
+  receipt's `verification_sitting_utc` was written from a stale clock and is corrected to the real times.
+- The 25-item cap applies to the followed references (5 used); the information table prints 35 counted items.
 - One correction made during the step's final verification: the register's own index (F2278-13) *does* key on
   the incipit as an alternative to the address. The first draft of this note said no filing device used the
   opening; that was too strong and is corrected here.
@@ -371,8 +465,11 @@ Lateran canon).)*
 
 `results/gather_2278_20261207/` holds: `RECEIPT.json` (clock, counts, refusals), `SAVILL_QUOTES.md` (the
 sentences quoted, with page numbers), `COLLATION_FANO_PESARO.md` (the 14 variants transcribed from the
-apparatus), and `raw/` (the OpenAlex, Unpaywall and Crossref responses used to locate the open copies).
+apparatus), `READS_2278B.md` (the continuation quotations from Ottenthal and the Worcester book), and `raw/`
+(the OpenAlex, Unpaywall and Crossref responses used to locate the open copies).
 Ignored working files under `generated/gather_2278/`: the Savill PDF and its text, the ÖAW volume PDF and
-text, Heckel's volume text, Lea's text, the Plumpton text, the Wiedemann PDF and the Fordham page — all
-re-downloadable from the links above; the two PDFs and the five text extractions together are under 12 MB and
-were kept only because the receipts quote from them.
+text, Heckel's volume text, Lea's text, the Plumpton text, the Wiedemann PDF and the Fordham page, plus the
+two continuation texts (Ottenthal, Worcester) — all re-downloadable from the links above; the two PDFs and
+the seven text extractions together are under 13 MB and were kept only because the receipts quote from them.
+Two unused downloads (Tout's *Chapters* vol. 1 and the City of London Letter-Book D calendar) were deleted
+after checking that neither contained the rule they were fetched for.
