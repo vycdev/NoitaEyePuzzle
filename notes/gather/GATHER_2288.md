@@ -14,7 +14,7 @@ sampled, and then found the window's missed repository delta in the Noita Resear
 20:52–21:06 and 21:13–21:45 = about 76 minutes**, still short of the 120-minute floor; the
 shortfall and its cause are stated at the end (§Clock and limits). Receipts:
 `results/gather_2288_20261207/` (ten compact text files). Downloads: ignored
-`generated/gather_2288/` (about 2 MB, deleted at close).
+`generated/gather_2288/` (about 5 MB, deleted at close).
 
 ## Answer in short
 
