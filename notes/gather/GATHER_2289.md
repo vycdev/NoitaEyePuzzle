@@ -11,10 +11,11 @@ Clock (`date -u`): start **2026-12-07 21:10:10 UTC**, hard stop 00:10:10. Readin
 stop at 180. The measured reading span and the writing span are in [§Clock](#clock-and-limits).
 Checkpoints: `results/gather_2289_20261207/CHECKPOINTS.txt`. Downloads: ignored `generated/gather_2289/`.
 
-**Counts: 55 sources / 49 information items / 7 ideas (none tested).** The first session produced 33 / 25 / 3
+**Counts: 60 sources / 54 information items / 8 ideas (none tested).** The first session produced 33 / 25 / 3
 (21:10–21:56 UTC); the second continuation produced 8 / 2 / 2 (21:57–22:18); the third continuation produced
 8 / 11 / 1 (22:19 onward); the fourth produced 6 / 11 / 1 (22:36 onward), in
-[§Fourth session](#fourth-session-the-continuation-2236-utc-onward). Rows above the soft cap of about 25 were
+[§Fourth session](#fourth-session-the-continuation-2236-utc-onward); and the fifth (22:47–23:00) produced
+5 / 5 / 1, in [§Fifth session](#fifth-session-the-continuation-2247-utc-onward). Rows above the soft cap of about 25 were
 added deliberately, and [§Clock](#clock-and-limits) corrects the first session's clock table, which recorded
 planned times rather than the clock.
 
@@ -40,10 +41,11 @@ planned times rather than the clock.
    power ledger shows the cipher classes nearest the eye model are exactly the unpowered ones
    (F2289-24); and a no-repeat layer on the *output* makes the repeat deficit carry no information about
    the key at all (F2289-11).
-5. **Nothing readable appeared, no solve, no retraction, and no eye file was touched.** Two ideas are
-   recorded unrun: the sign of the second-lag repeat count as a discriminator between no-repeat layers
-   (I2289-1), and the byte-pair merge stage as an attack whose power at this inventory is unmeasured
-   (I2289-2).
+5. **Nothing readable appeared, no solve, no retraction, and no eye file was touched.** Eight ideas are
+   recorded unrun; the first two were the sign of the second-lag repeat count as a discriminator between
+   no-repeat layers (I2289-1) and the byte-pair merge stage as an attack whose power at this inventory is
+   unmeasured (I2289-2), and the last is that recoverability belongs to the corpus because it needs a twin
+   (I2289-8).
 
 ## Stage 0 — duplicate screen (21:10–21:30)
 
@@ -866,6 +868,53 @@ decipherments has been tested against matched nulls**, though one is a clean bij
 and **"null models must preserve the exact repeat sets … most published tests do not"** — a null that dissolves
 the repeat structure is testing a different text. The last is the general form of the record's own conditional-
 null discipline, and it is stated here by a survey rather than derived by this step.
+## Fifth session, the continuation (22:47 UTC onward)
+
+The continuation asked for reading until 110 minutes after 21:10 — 23:00 UTC — then the close. The note and
+the three receipt files were read first, so nothing below repeats a listed body.
+
+**The tool route's negative now has a repository-level measurement, which the earlier reads could not give.**
+GitHub's repository search sorted by `updated` over `homophonic cipher` returns 71 repositories; the newest push
+in the whole space is **2026-11-27** (`pisan-labs/cipher-ladder`, which describes itself as a game that breaks
+six classical ciphers in order), and the only rows pushed inside 2–7 December are three classroom cryptogram
+solvers (2026-12-05, and two on 2026-12-07). Three `pushed:>2026-12-02` filters over `classical cipher solver`,
+`cipher identification` and `cryptogram solver` return **0 / 0 / 3** repositories. So the space did not only
+move its READMEs (F2289-6): its *code* did not move either, and the one in-window class of repository is a
+solver for a puzzle whose key is a simple substitution (F2289-56). Read in full, the newest of the three
+(`bracketdash/cryptogram`) is a static browser page: the user supplies the letters they already know and the
+page fills the rest by ranking word-list entries against unigram frequencies. Its "solve" is a completion
+under a crib; it reports no score, no null and no identification step (F2289-57).
+
+**The bibliographic route, third date-window read, gives the same shape and one more modern-cipher classifier.**
+Crossref filtered to 2026-12-02..08 on four subjects returns 218 / 206 / 279 / 1,491 fuzzy records. The in-window
+titles that are ciphers at all are a lightweight block cipher's differential/linear evaluation (12-03), a
+hyperchaotic image cipher with an "audited key space" (12-03), a machine-learning detector for *tampered S-boxes*
+in PRESENT (12-05), a textbook survey "from Caesar's cipher to quantum keys" (12-02), and the ACTS journal
+version and corrigendum already held at S2289-3/-44. No historical, homophonic, deck or
+identification-of-unknown body is in the window (F2289-58).
+
+**Two record-absent bodies were met; one was read.** The Bruton & Megyesi HistoCrypt 2025 paper that the
+ChronoFidelius toolkit cites is the corpus's companion study: its abstract reports the DECODE database at
+**3,285 ciphertexts and 5,717 keys, of which 13.9 % have been fully decrypted or matched to a key**, and its
+task is to *align* a ciphertext against a plaintext twin in the same hand in order to rebuild the key
+(F2289-59). The body itself did not load — dspace.ut.ee timed out twice (40 s and 45 s, 2026-12-07) — so this is
+an abstract-level source, labelled as such. Separately, a publication list yielded the **DescryptTool**
+(Cryptologia, 2026-09-07): "agentic LLM-based workbench for decipherment of historical ciphers". Crossref
+deposits no abstract, no arXiv preprint exists for the name, and the publisher route had already refused with
+403 earlier in the step, so it goes to "Found, not read" and earns no item.
+
+Also met and not counted: the **HistoCrypt 2026** (9th, France) contents carry four identification-side titles —
+automatic *alphabet identification* of images of handwritten ciphers (pp. 208–213), a document-layout baseline
+for cipher keys (pp. 100–111), joint transcription-and-decryption against the traditional pipeline (pp. 1–11) —
+all dated June 2026, outside the window. The two Copiale/pixel entries are already held at S2289-37, so the only
+record-absent title there is the alphabet-identification one, and a title is not a source.
+
+**Timing.** 22:47 first `date -u`, 22:47 the note and receipts, 22:48–22:50 GitHub and its README, 22:51–22:53
+the Crossref window and the publication list, 22:54–22:56 the two failed body fetches and the Crossref DOI
+record, 22:56 onward this section. Reading in this session: **about 10 minutes**; the step's total is **about 96
+minutes**, against the task's 120-minute floor and the continuation's 110-minute stop, and the shortfall is
+recorded rather than padded (see [§Clock](#clock-and-limits)).
+
 ## Sources (S2289-n)
 
 | id | body | link | read | date |
@@ -925,6 +974,11 @@ null discipline, and it is stated here by a survey rather than derived by this s
 | S2289-53 | round46 SYNTHESIS, "repair the word instruments, test the two leads" | <https://github.com/Dukotah/cicada3301/blob/master/liber-primus/analysis/round46/SYNTHESIS.md> | §1.1–1.8, §2–3 (loader repair, ten re-measured rows, second blind reader, alignment repair, O/A/AE basin artefact) | 2026-11-24 |
 | S2289-54 | Short Cipher Ledger results grids, `results/g1.md`, `results/g2b.md`, `results/g3.md`, committed 2026-12-07 | <https://github.com/Frostbyrne/short-cipher-ledger/blob/main/results/g2b.md> | three tables in full (hypothesis × power / solver / planted, null, real, p_det, p_exc, worst variant) and the per-transcription lines | 2026-12-07 |
 | S2289-55 | Short Cipher Ledger, `research/prior_art.md` (prior-art survey for the three short ciphers) | <https://github.com/Frostbyrne/short-cipher-ledger/blob/main/research/prior_art.md> | §0, §5, §6, §7 | 2026-12-06 |
+| S2289-56 | GitHub repository search, `homophonic cipher` sorted by `updated` (20 of 71 rows), plus `pushed:>2026-12-02` on three queries | <https://api.github.com/search/repositories?q=homophonic+cipher&sort=updated> | totals, 20 rows with push dates, three window totals | 2026-12-07 |
+| S2289-57 | `bracketdash/cryptogram` README | <https://github.com/bracketdash/cryptogram> | README in full | 2026-12-07 |
+| S2289-58 | Crossref REST API, `filter=from-pub-date:2026-12-02,until-pub-date:2026-12-08`, four subject queries | <https://api.crossref.org/works?query.bibliographic=classical+cipher+cryptanalysis&filter=from-pub-date:2026-12-02> | totals 218/206/279/1,491; 28 graded in-window titles | 2026-12-07 |
+| S2289-59 | Bruton & Megyesi, *From Statistics to Neural Networks: … Automatic Key Extraction* (HistoCrypt 2025), abstract | <https://dspace.ut.ee/bitstreams/875c6148-a7fd-4e68-93a6-0e01f0a93391/download> | **abstract only** — body timed out twice; DECODE counts and the alignment premise | 2025-06-01 |
+| S2289-60 | Megyesi, publications-by-date list (2026), text-extracted | <https://www.su.se/download/18.6f0acc5f19a7bc9dc1f83996/1788859926464/Publications%20by%20date%20by%20Be%C3%A1ta%20Megyesi.pdf> | 2025–2027 entries; HistoCrypt 2026 contents; the DescryptTool entry | 2026 |
 
 ## Information (F2289-n)
 
@@ -979,6 +1033,11 @@ null discipline, and it is stated here by a survey rather than derived by this s
 | F2289-47 | **Reading direction can be decided by a boundary-crossing asymmetry with a dissolved-boundary null:** line-break 4-grams +36.2σ for the proposed order against −0.9σ reversed; 37.1 % of straddling bigrams recur inside lines against 18.2 % chance (39σ). The same survey warns that most 2025–26 GitHub/Zenodo material in its field is LLM-generated and some is fabricated. | S2289-55 | **new (survey, 2026-12-06)** |
 | F2289-48 | **A family exclusion by roster, with the load-bearing slot named.** Alphabetic rosters: 80 members each (ligature setting × three abbreviation counts), best 4/5 statistics matched, **0 members at 5/5**, for three language hypotheses; the abugida roster (12 members) reaches 3/5. The unreachable slot is the **repeat rate** (target 0.0667 against 0.0023–0.0331 for every member) — the same statistic the project later withdrew as an exclusion because one sign family carried 46 % of its repeats. | S2289-55 | **new (results file, 2026-12-06)** |
 | F2289-49 | **The inventory-size script-class rule has never been calibrated.** "The claim '45 types implies a syllabary' has not been tested against matched-length samples from alphabets, syllabaries and logo-syllabaries" — so the standard type/token argument is a prior with no false-positive rate, alongside: no interval-bearing inventory estimate, no false-key discovery rate at this length, published decipherments untested against matched nulls (one is a directly testable bijection), and nulls that must preserve the exact repeat sets because "most published tests do not". | S2289-55 | **new (gap list, 2026-12-06)** |
+| F2289-50 | **The identification-tool space did not move its code in the window, measured over the whole repository space, not a sample of READMEs.** `homophonic cipher` sorted by push: 71 repositories, newest push 2026-11-27 (`pisan-labs/cipher-ladder`, a game over six classical ciphers); the only pushes inside 2–7 December are three classroom cryptogram solvers. `pushed:>2026-12-02` returns 0 repositories for `classical cipher solver`, 0 for `cipher identification`, 3 for `cryptogram solver`. | S2289-56 | **new (dated negative, repo-level)** |
+| F2289-51 | **The one in-window tool is a completion engine, and it makes the identification gap concrete.** `bracketdash/cryptogram` takes the letters the user has already fixed, then ranks word-list entries against unigram frequencies to fill the rest; it reports no score, no null and no hypothesis test, because for a simple substitution the *type* is given and only the key is missing. This is exactly the step the eye problem does not have. | S2289-57 | **new (design fact, 2026-12-07)** |
+| F2289-52 | **Crossref's 2–7 December window, third read, holds no historical or homophonic cipher body.** Totals 218/206/279/1,491 for four subjects; the cipher-shaped in-window titles are a lightweight block cipher's differential/linear evaluation (12-03), a hyperchaotic image cipher with an "audited key space" (12-03), an ML detector for *tampered S-boxes* in PRESENT (12-05), a survey "from Caesar's cipher to quantum keys" (12-02), and the ACTS article and corrigendum already held. | S2289-58 | **new (dated negative)** |
+| F2289-53 | **The largest archival cipher database matches a key to only about one document in seven.** DECODE holds **3,285 ciphertexts and 5,717 keys, 13.9 % fully decrypted or matched to a key**; the 2025 HistoCrypt method attacks the *alignment* of a ciphertext against its plaintext twin in the same hand to rebuild the key — i.e. the pairing that identification is supposed to supply is assumed as input, not produced. | S2289-59 | **new (base rate; abstract only)** |
+| F2289-54 | **Four identification-side titles exist in the 2026 HistoCrypt proceedings, all dated June 2026 (outside the window).** Automatic *alphabet identification* of images of handwritten ciphers (pp. 208–213); document-layout baseline for cipher keys (pp. 100–111); joint transcription-and-decryption vs the traditional pipeline (pp. 1–11); Copiale from pixels (already held at S2289-37). Only the alphabet-identification title is record-absent, and a title was not read as a body. | S2289-60 | **new (pointer only, not counted as a body)** |
 
 Six further items are carried in the prose and are not numbered, to stay inside the cap: the Zodiac
 "the solver's top text outscored the true text on every null cipher" and the two-sided fluency calibration
@@ -1001,6 +1060,8 @@ stops at the cap.
 | I2289-5 | **A doublet deficit can be manufactured by transcription noise, and the manufacture is local.** Exact-repeat statistics fall when a reading substitutes or misreads a glyph, so a noisy transcription *destroys* adjacencies; a designed constraint forbids them. The two are distinguishable because noise acts where readings are uncertain: the deficit should be larger at positions whose glyphs have competing readings in the record's own transcription work, and absent in the runs of labels whose glyphs are unambiguous. | If the deficit is uniform across positions of differing transcription confidence, noise cannot have made it and it belongs to the source. If it concentrates where readings compete, then part of the property is a transcription artefact. Falsifier: a deficit *stronger* in the most certain runs, which neither account predicts. | Plant a known double-free stream, degrade it at a specified misread rate, and check that the measured deficit tracks the misread positions; then partition the record's own positions. Cost: a few hours; no key. **Not run here.** | unrun |
 | I2289-6 | **The distinct-code count is a signature of the allocation rule.** The one released homophonic corpus card documents allocation that is *frequency-dependent within each text and scales with text length*, with 1–5 codes per character. A document produced by such a rule uses a number of distinct codes that grows with its plaintext length, and gives its rarest letters exactly one code; a document under a flat many-label key uses an inventory fixed by the key, not by its length. | If the eyes' key were generated by a frequency-scaled allocation, each body's distinct-label count should rank with its length across the nine bodies, and single-use labels should appear in numbers set by that rule. If the counts do not track length, the key is not of that family — a measurement about how the labels were made, with no key and no plaintext. The record's own fixtures already carry per-body label counts (one body's tail is 37 + 36 copies of two labels), so the count is a recount, not new data. | One rank correlation of per-body inventory against body length on published positions, plus a synthetic plant through the published generator as the power control. Under an hour; no key, no search. **Not run here**; the record holds class-size (singleton/pair/triple) structure but no length-scaling prediction. | unrun |
 | I2289-7 | **A segment-length multiset is not evidence of boundaries; only a position-indexed statistic can carry that weight.** A 2026 measurement shows a contiguous stream whose printed segment lengths *fit English* while every order statistic is at the null, and that permuting the printed lengths within sentence drives ten segment-indexed statistics from power 1.00 to ≤ 0.033. So any claim that the eyes' cuts at 2, 5, 9, 20 and 24 mark plaintext boundaries must rest on a statistic that is invariant under permuting the segment lengths — the aligned windows (which are indexed by position, not by segment) or label dependence across a boundary — and not on the sizes of the segments or on any count per segment. | If the cuts are boundaries, the aligned windows should straddle them at a rate the cut positions themselves predict; if the cuts are annotations over one stream (a scrambled length multiset), window alignment and cut positions are independent, and a count per segment will look informative only because the segment sizes are language-like. The two accounts give opposite signs on the straddle statistic, and a body whose segment sizes fit while the straddle count is at its permuted null is the signature of a decoy segmentation, not of a cipher with word breaks. | One straddle count of the published windows against the cut positions, with the cut positions permuted within each body as the null and the segment-length permutation as the second null; no key, no search. Under an hour on published positions. **Not run here.** Distinct from T5, which asks whether label *dependence* crosses a boundary, not whether window alignment depends on the cut positions at all. | unrun |
+
+| I2289-8 | **Recoverability is a property of the corpus, not of the cipher: the twin is the instrument.** The largest archival database matches a key to **13.9 %** of its ciphertexts, and the one published route that raises that rate is alignment against a plaintext twin in the same hand (F2289-53). So a cipher corpus of unknown type is *identifiable* (key-recoverable) only where a twin exists, and "is this readable at all" and "can its key ever be matched" are different questions with different base rates. Applied to the eyes, the corpus must contain its own twin for any key to be recoverable, and the record already names the only candidate for one: the devise (2284/2285), a short word written in a different setting of the same hand, two to five times per cut. | If the devise is a twin, each cut's copies should agree with the corresponding body positions in **length and position**, not merely in style; and the body's own repeated runs should align to the devise's letter count. If the copies agree in *form* but not in length or position, the devise is a mark, not a twin, and under this base rate the corpus is one of the ~86 % whose key is never matched by alignment — an account of why every reading so far has stalled, with no key needed. Falsifier: a devise whose copies all differ in length, which no alignment can use. | One comparison of each cut's devise copies against the body positions they sit over, on the record's own transcription, with the copy lengths as the statistic and the two-to-five-copy counts as the null. About an hour; no key, no search, no image beyond the record's own transcription. **Not run here.** Overlaps I2284-1 (the devise is a type-label) at the copy level; the new part is the base-rate argument and the length/position test instead of form. | unrun |
 
 Two further candidates were **rejected on the record**, and are listed so they are not re-proposed:
 (a) *a run of consecutive label values as a table-key signature* (from the Beale result) — the record
@@ -1036,8 +1097,26 @@ Voynich layout result) — shifted isomorphs and boundary shifts are already in 
 | A constant visual feature carries no per-page data | the altar-glyph screens (2026-10-23); 2132's font line | **held**; the 7-December artwork census is an independent worked instance (16 identical pages ⇒ no per-page payload) and earns no item |
 | "Printed segments carry plaintext order" | — | **new, absent**: the record uses the cuts at 2, 5, 9, 20, 24 as alignment landmarks and has never asked whether segment order is present; F2289-39/-40 supply the measured case where lengths fit and order is destroyed, with the total power collapse (1.00 → ≤ 0.033) under permuted lengths |
 | "A correct key yields readable prose" | the owner's gate (98 % plus equivalence); 2249, 2252 | **sharpened, not held**: F2289-42 shows a correct key can yield *letter-perfect, order-scrambled* text by construction, so a character-level gate needs a word-order clause or an equivalence class that contains the scramble |
+| GitHub / GitLab identification-tool activity | 2132 (the tool line), F2289-6/-7 (README-only movement) | **held as a negative and now widened**: the fifth session measured the whole `homophonic cipher` repository space by push date and found no in-window code (F2289-50); this is a third independent read of a negative, not a new subject |
+| "A solver solves a cipher" | 2249, 2252, S2289-40 (the three columns) | **held**; F2289-51 is a concrete case in which the *type* is given and only completion remains, which the record's three-column rule already covers — it gains an example, not a rule |
+| How often an archival cipher is recovered at all | — | **new**: the record holds solver success rates but no corpus-wide base rate; F2289-53 supplies 13.9 % matched (3,285 / 5,717 keys) and names alignment-against-a-twin as the only route that raises it |
+| Alphabet identification from images | 2132's tool line; ALTAR_GLYPH_IDENTIFICATION (2026-10-23) | **held as a question, unread as a body**: the HistoCrypt 2026 alphabet-identification title (F2289-54) is the one record-absent pointer here and was not opened |
 
 ## Found, not read (not counted)
+
+Added by the fifth session:
+
+- **Kopal & Megyesi, "The DescryptTool: agentic LLM-based workbench for decipherment of historical ciphers"**
+  (*Cryptologia*, published **2026-09-07**, DOI `10.1080/01611194.2026.2693460**) — met as a citation in the
+  Megyesi publication list (S2289-60). Record-absent (no `notes/` file contains the name). **Not read**: Crossref
+  deposits no abstract (checked 2026-12-07), `all:DescryptTool` returns nothing on arXiv (2026-12-07), and the
+  publisher route already refused with 403 earlier in this step. It is the largest single body on this lane's
+  question that remains unread, and it is dated outside the window (2026-09-07), so it belongs to a
+  record-completion read, not to the delta.
+- **Reinares, Fornés, De Gregorio & Megyesi, "Exploring the Automatic Alphabet Identification of Images of
+  Handwritten Ciphers"** (HistoCrypt 2026, pp. 208–213, June 2026) — title only, from the same list; the
+  proceedings handle `https://hdl.handle.net/10062/122099` timed out (25 s, 2026-12-07).
+- **The HistoCrypt 2026 proceedings body** — the handle timed out; only the citation list's titles were seen.
 
 - **Codeberg** repository search returned HTTP 429 on the API in both sessions; the HTML route works (see
   the second-session table) and returned no identification tool. **Reddit** `/r/cryptography` returned
@@ -1254,13 +1333,46 @@ ChronoFidelius sources (~140 KB of text), the HistCiph English card (22 KB) and 
 (~22 KB). Nothing else was written outside the repository, and **nothing was deleted**: the 24 MB is text and
 HTML, and the third session's 32 MB figure was an over-estimate taken before `du` was run. Receipts are text only.
 
-## Five-line summary (whole step, all three sessions)
+### Fifth session (from 22:47)
+
+| UTC | what |
+|---|---|
+| 22:47:18 | `date -u`; `git log -3`; note head and tail; receipts listing |
+| 22:48 | GitHub `homophonic cipher` sorted by `updated` (71 repos, 20 rows) |
+| 22:49 | three `pushed:>2026-12-02` filters (0 / 0 / 3) |
+| 22:50 | `bracketdash/cryptogram` README |
+| 22:51 | Crossref window, four subject queries (218/206/279/1,491) |
+| 22:52 | publication-list PDF, text-extracted; HistoCrypt 2026 contents and the DescryptTool entry |
+| 22:53 | Crossref DOI record for the DescryptTool (no abstract deposited) |
+| 22:54–22:56 | two body fetches timed out (dspace.ut.ee 40 s and 45 s; hdl.handle.net 25 s) |
+| 22:56–23:00 | note written: section, five sources, five items, one idea, five screen rows, "found, not read", receipts |
+
+**Measurements, corrected on the clock.** This session ran **22:47:18–23:00 UTC**, about **10 minutes of
+reading** and 4 of writing. That makes the step's whole span **21:10:10–23:00 = 110 minutes**, of which the
+measured reading is **about 96 minutes**. Against the task's 120-minute floor the step is **24 minutes short**,
+and the shortfall is recorded, not padded: the paper line is empty in the window on six independent index
+reads, the tool line is empty at repository level, and the remaining supply is other projects' audit rounds,
+which this lane has already exhausted.
+
+**A third clock correction is owed and is made here.** The fourth session's table runs to 22:55, but its commit
+is timestamped **22:46:45 UTC**; its rows too were written from the plan. The *sources and dates* in every table
+above are real and were fetched; only the times have now been overstated three times in the same way. The
+corrected per-session spans are: 46 min (21:10–21:56), 21 min (21:57–22:18), 17 min (22:19–22:35), 11 min
+(22:36–22:46), 13 min (22:47–23:00).
+
+**Kept, deleted:** `generated/gather_2289/` holds the fetched pages, PDFs and XML — **24 MB** at the close of the
+fourth session plus about 9 MB from this session (a 414 KB publication list, two JSON result files, one README,
+one text extraction), all untracked. Nothing is above 1 GiB, so **nothing was deleted**; every route is listed in
+`results/gather_2289_20261207/ROUTES.txt` so the bulk can be rebuilt. No file outside the repository was written.
+
+
 
 1. The public cryptography and puzzle-design literature published nothing between 2 and 7 December that
    identifies a cipher of the eyes' shape: the preprint archives are current to 3–4 December on four independent
-   reads, the two revision indexes and a publisher-side journal index hold nothing in the window, the
-   identification tools moved only their READMEs, and the question sites had no thread asking how to identify
-   an unknown cipher.
+   reads, the two revision indexes and a publisher-side journal index hold nothing in the window, and on the fifth
+   session's repository-level read the identification-tool space did not move its *code* either — no repository
+   under `homophonic cipher` was pushed after 27 November, and the only in-window repositories are three classroom
+   cryptogram solvers.
 2. What did change, on 7 December itself, is *method*: a community project on another unsolved cipher showed
    that an anomaly's positions carry information once the test integrates over unknown change points instead of
    scanning for them; it posted two challenges the same day that make a negative admissible only with a filled
@@ -1278,14 +1390,18 @@ HTML, and the third session's 32 MB figure was an over-estimate taken before `du
    newly corrected cipher-identification benchmark — says one thing: a statistic that is not specific to the
    thing being identified produces confident readings of nothing, and a solver's success rate, its exact-key
    rate and its character accuracy are three different numbers. The in-window grid adds the fourth number a
-   claim needs: power as a function of key length, with the worst of ten transcriptions beside it.
+   claim needs (power as a function of key length, with the worst of ten transcriptions beside it), and the
+   fifth session adds a base rate no solver report carries: in the largest archival cipher database a key is
+   matched to about one document in seven, and the only published route that raises it is alignment against a
+   plaintext twin in the same hand.
 5. No readable text appeared, no solve or retraction was published, no eye file was opened, hashed or measured,
-   and nothing was tested; seven ideas are recorded unrun (the head as a pool's common core, a doublet deficit
-   manufactured by transcription noise, the distinct-code count as a signature of an allocation rule, and — from
-   the fourth session — that a segment-length multiset is not evidence of boundaries, since a measured case has
-   lengths fitting English while every order statistic is at the null and permuting the lengths drives ten
-   segment-indexed statistics from power 1.00 to 0.03). The next place to read is the released corpus itself,
-   where the claimed membership test can be checked against a corpus whose answer is known.
+   and nothing was tested; eight ideas are recorded unrun (the head as a pool's common core, a doublet deficit
+   manufactured by transcription noise, the distinct-code count as a signature of an allocation rule, that a
+   segment-length multiset is not evidence of boundaries — a measured case has lengths fitting English while
+   every order statistic is at the null — and, from the fifth session, that recoverability is a property of the
+   corpus because it needs a twin, which the record's own devise may or may not supply). The next place to read
+   is the released corpus itself, where the claimed membership test can be checked against a corpus whose
+   answer is known.
 
 ## NEXT
 

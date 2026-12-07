@@ -122,3 +122,15 @@ GET .../contents/research/prior_art.md, rohonc/research/prior_art.md,
     phaistos/research/prior_art.md, rohonc/results/family_sweep.md             -> 200
 GET .../contents/research/dorabella_claims.md                                 -> 200; sections are (a)-(c) only
 GET http://export.arxiv.org/api/query?search_query=all:%22unsolved+cipher%22&sortBy=lastUpdatedDate -> newest 2017-10-06
+
+SESSION 5 ROUTES (2026-12-07)
+GET api.github.com/search/repositories?q=homophonic+cipher&sort=updated&per_page=20   -> 71 total, newest push 2026-11-27
+GET ...?q=classical+cipher+solver+pushed:>2026-12-02 / cipher+identification+... / cryptogram+solver+...  -> 0 / 0 / 3
+GET raw.githubusercontent.com/bracketdash/cryptogram/main/README.md                 -> 200
+GET api.crossref.org/works?query.bibliographic=<4 subjects>&filter=from-pub-date:2026-12-02,until-pub-date:2026-12-08
+                                                                                   -> 218 / 206 / 279 / 1491
+GET su.se/download/.../Publications by date by Beata Megyesi.pdf                   -> 200, 413,610 bytes
+GET api.crossref.org/works/10.1080/01611194.2026.2693460                            -> 200, no abstract field
+GET dspace.ut.ee bitstream .../875c6148.../download (twice)                        -> TIMEOUT 40 s, 45 s
+GET hdl.handle.net/10062/122099                                                    -> TIMEOUT 25 s
+GET export.arxiv.org/api/query?search_query=all:DescryptTool                       -> 0 entries
