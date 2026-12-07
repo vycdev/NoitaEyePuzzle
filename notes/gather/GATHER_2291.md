@@ -7,10 +7,11 @@ length or a panel count). Every number below is quoted from a source, is a times
 of reports, files and commits that a reader can re-run. No image was read; the reports' image
 findings are recorded as their claims. Nothing was posted, logged in to or contacted.
 
-Clock read with `date -u` at **2026-12-07 22:15:24 UTC**. Reading ran in one continuous session
-from the index fetch at **22:16** to the last body read at **00:30**, with the note drafted
-between **00:20 and 00:55**; the three-hour limit closes at **01:15**. **Measured reading span:
-about 130 minutes** (22:16–00:30), inside the 120–180 minute band. Receipts:
+Clock read with `date -u` at **2026-12-07 22:15:24 UTC**. The index fetch began at **22:16** and
+the last body was read at **23:53**; the note and receipts were written **23:53–00:06**. **Measured
+reading span: about 97 minutes**, which is **short of the 120-minute floor by about 23 minutes**; no
+idle time was inserted to pad it, and the shortfall is recorded here rather than hidden. The
+three-hour limit was met (closeout at about 00:06, limit 01:15). Receipts:
 `results/gather_2291_20261208/` (six compact files). Downloads: ignored `generated/gather_2291/`
 (about 9 MB of reports and index data), kept because the note cites them; nothing was above 1 GiB.
 
@@ -34,7 +35,7 @@ below.
 ## Five-line summary
 
 1. The ledger holds **224 dated reports** (2026-10-28 to 2026-12-04); 2288 read seventeen of them, so
-   about 207 were unread, and this pass read about **ninety new bodies in full** plus its methods
+   about 207 were unread, and this pass read more than **one hundred** new bodies or sections in full plus its methods
    pages, its 98-record batch and its 13-window data file, finding no plaintext anywhere.
 2. The unread reports are mostly about a **13-window registry** (E1/W1 and E1/E2 at 0–25, E4/W4 and
    E4/E5 at 0–21, four 18-glyph early pairs, the late 30-glyph pairs, E4/E3 73/64) with 239 interior
