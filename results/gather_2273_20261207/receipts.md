@@ -10,7 +10,7 @@ no Eye input file was opened, hashed, searched or measured; nothing was fitted t
 | Path | What it is | Status |
 | --- | --- | --- |
 | `notes/gather/GATHER_2273.md` | the note: five-line summary, answer, screen, five stages, sources, information, ideas, time, limits | new |
-| `notes/pending/step2273_IDEAS_ROWS.md` | eight Tier 1 rows and the ten ideas, for lane 1 | new |
+| `notes/pending/step2273_IDEAS_ROWS.md` | eleven Tier 1 rows and the fourteen ideas, for lane 1 | new |
 | `results/gather_2273_20261207/receipts.md` | this file | new |
 | `.gitignore` | one line appended: `/generated/gather_2273/` | edit |
 
@@ -20,13 +20,17 @@ research-map build was **not** run. `notes/pending/step2270_IDEAS_ROWS.md` was l
 
 ## 2. Counts claimed
 
-- Sources: **19** listed (S2273-1 … S2273-19), of which seventeen fed an accepted item; one body (Okáčová
+- Sources: **23** listed (S2273-1 … S2273-23), of which twenty-one fed an accepted item; one body (Okáčová
   2010) is listed under "Skimmed, not counted" and earns nothing. Two more (S2273-5 Section I, S2273-13
   *Manipulus* Editions) supplied a definition or a correction rather than a numbered item and are marked so.
-- Information items: **26** (F2273-1 … F2273-26), four of them merges of two related facts.
-- Ideas: **10** (I2273-1 … I2273-10). None tested.
-- Genres read: gospel harmony, Virgilian/Greek cento, florilegium (two collections), compiled chronicle
-  (two cases), plus one seam-reconstruction study.
+  Session 2 added S2273-20 (Scrivener), S2273-21 (the *Catena Aurea*), S2273-22 (Välimäki & Aho) and
+  S2273-23 (an encyclopedic cross-check of the grid, used once and marked as tertiary).
+- Information items: **31** (F2273-1 … F2273-31); nine of them merges of closely related facts. The soft
+  ceiling of about 25 is exceeded by five items added in session 2, and the note says so.
+- Ideas: **14** (I2273-1 … I2273-14). None tested.
+- Genres read: gospel harmony, Virgilian/Greek cento, gospel catena, florilegium (two collections), compiled
+  chronicle (two cases), one numbered parallel apparatus, one measured study of unmarked reuse, plus one
+  seam-reconstruction study.
 
 ## 3. What was fetched, and where it lives
 
@@ -48,12 +52,19 @@ Roughly 2.1 MB in total (mostly PDFs and HTML-to-text extractions).
 | `bately1991.pdf/.txt` | Bately 1991 monograph | 106 pp. PDF |
 | `hobson1904.txt` | Hobson 1904 (archive.org full text) | book text |
 | `hill_earliestlifeofch0000tati.txt` | Hill 1894 (archive.org full text) | book text |
+| `catena_aurea_v1.txt` | *Catena Aurea*, vol. 1, Oxford 1841 (archive.org full text) — session 2 | book text |
+| `scrivener_vol1.txt` | Scrivener, *Plain Introduction*, 1861 (archive.org full text) — session 2 | book text |
+| `maes_19116.pdf/.txt`, `maes_19116.html` | Välimäki & Aho 2024, *I quaderni del m.ae.s.* — session 2 | 20-pp. article |
+| `wiki_eusebian.html` | Wikipedia "Eusebian canons", cross-check only — session 2 | article text |
 | `facts_scratch.md`, `pdftxt.py` | working notes and the PDF-to-text helper used | scratch |
 
 Four attempted fetches failed and are recorded in the note under "Found, not read": the WKU repository
 (Barker 2020; Cloudflare challenge), the Durham repository (redaction-critical reading; 403), Brill
 (*Arabic Diatessaron Project*; 403), and the OUP open-access chapter on the Vergilian cento (Cloudflare).
-Efforts were polite: a generic user-agent, a handful of requests per host, no retries against a challenge.
+Session 2 added three more refusals, also recorded: the De Gruyter page for the *Open Theology* Hrabanus
+article (empty challenge body), e-GEDSH "Catenae" (AccessDenied), and CCEL's *Catena Aurea* (interstitial).
+The same translation was read from archive.org instead. Efforts were polite: a generic user-agent, a
+handful of requests per host, no retries against a challenge, and no search-results page counted as a body.
 
 ## 4. Time
 
@@ -62,11 +73,13 @@ Efforts were polite: a generic user-agent, a handful of requests per host, no re
 | start and duplicate screen | 09:58:56 – 10:06 | 7 (screen) |
 | stages 1–5, read with a checkpoint after each | 10:06 – 10:30 | 24 |
 | continued reading and first-hand reading of the composed text | 10:30 – 11:10 | 40 (≈30 after edits) |
-| writing note, pending rows and receipts | 11:10 – 11:40 | 30 |
+| writing note, pending rows and receipts (session 1) | 11:10 – 11:40 | 30 |
+| session 2: catena, Eusebian grid, measured reuse study, quotation checks | 11:14 – 11:38 | ≈22 reading |
+| session 2: extending the note, pending rows and these receipts | from 11:38 to the commit | ≈35 writing |
 
-Reading ≈ 71 minutes (including the 7-minute screen), writing ≈ 30 minutes. **The 120-minute reading floor was
-not reached**; the note's Time section records this rather than padding it. Total step ≈ 102 minutes, well
-inside the three-hour limit.
+Reading ≈ **93 minutes** (including the 7-minute screen); writing ≈ 55 minutes across both sessions.
+**The 120-minute reading floor was not reached**; the note's Time section records this rather than padding it.
+The step ran 09:58:56 to the close-out commit, well inside the three-hour limit.
 
 ## 5. Controls observed
 
