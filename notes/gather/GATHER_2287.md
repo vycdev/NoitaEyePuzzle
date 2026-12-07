@@ -194,7 +194,7 @@ news index has never run a Noita item; and the Aalto week's live stream was neve
 
 ## Ideas
 
-**None accepted.** Three candidates were weighed and rejected under the brief's rule that an idea must predict
+**None accepted (no I2287-n row exists).** Four candidates were weighed and rejected under the brief's rule that an idea must predict
 something about the published glyphs or how they were made:
 
 - *The panels are ambient authored art, not a maker puzzle with a held key, because six years of dense personal
