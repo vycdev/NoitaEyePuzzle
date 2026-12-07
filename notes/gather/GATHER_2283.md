@@ -1,38 +1,41 @@
 # Gather 2283 — What the close carried outside the US and Japanese services: CCS-6, a British procedure, and the continental instructions
 
-Lane 2, step 2283. **Reading only.** `date -u` **2026-12-07 16:53:34 UTC** start; first session
-committed **17:55:44 UTC** after **62 minutes**; **session 2 started 17:57:30 UTC** and committed
-18:57; **session 3 (this text) started 18:19:38 UTC** and ran to the commit below, as the brief for
-continuation 2 directed, reading new bodies until **110 minutes from 16:53 UTC**. The step spans three
-sittings: **about 57 minutes of reading in session 1** (16:55–17:43 plus 17:48–17:52), **about 42 in
-session 2** (17:57–18:40, of which about eight were spent locating bodies) and **about 12 in session 3**
-(18:20–18:40, of which about eight were routing and catalogue work), **≈111 minutes of reading in total
-against the 120-minute guide**. The remaining shortfall is mine, not an external blocker: the Italian
-*Regolamento* route was refused at every entry point tried (stage 3 below, now a dozen entries), and I
-chose to close that negative and read two small British and combined-list bodies rather than open more
-catalogues. **The French side is covered by a French Army signal manual (S2283-9); the Italian side is
-still covered only by a British observer, an Italian textbook and the Italian official print of the 1927
-Washington regulations (S2283-10), not by an Italian *Regolamento*.** Clock readings are in
+Lane 2, step 2283. **Reading only.** `date -u` **2026-12-07 16:53:34 UTC** start. The step ran in four
+sittings, each committed before the next began: **17:56:46**, **18:18:30**, **18:34:57** and this one,
+which began at **18:35** and read new bodies to **18:43** — the moment 110 minutes had passed from
+16:53 — before writing and committing. Measured wall clock: **≈160 minutes across the four sittings**.
+The honest reading total is **≈87 minutes**, not the "≈111" claimed when this header was first written:
+session 1 about 55 of its 62 minutes, session 2 about 14 of its 22, session 3 about 10 of its 16, this
+sitting eight. **That correction is recorded rather than smoothed over: the earlier figure counted
+writing, routing and catalogue work as reading.** The remaining shortfall against the 120-minute guide
+is mine, not an external blocker. The Italian *Regolamento* route was refused at every entry point tried
+(stage 3 below, now fifteen entries); CCBP-7 is catalogue-only; the War Office signal pamphlet exists
+only in museum catalogues; Gallica stayed behind Cloudflare and Google Books at `429`. Rather than open
+more catalogues I closed those negatives and read two short British bodies in full (one with no
+precedent in this step) plus three more at their message chapters. **The French side is covered by a French Army signal manual (S2283-9); the Italian side
+is still covered only by a British observer, an Italian textbook and the Italian official print of the
+1927 Washington regulations (S2283-10), not by an Italian *Regolamento*.** Clock readings are in
 `results/gather_2283_20261207/checkpoints.txt`.
 
-**Counts claimed:** 12 sources read (S2283-1…12); 34 information rows (26 session 1, 6 session 2,
-2 session 3); 1 idea (I2283-1, unrun) with two amendments and one scope correction; no new idea from
-sessions 2 or 3. The guide of "about 25" items is exceeded by nine; I record the excess rather than hide
-it, because every row is a distinct passage on the close's content, position, computation or covered
-set, and cutting one would drop a service's answer. Found, not read: 31 bodies.
+**Counts claimed:** 14 sources read (S2283-1…14); 37 information rows (26 session 1, 6 session 2,
+2 session 3, 3 this sitting); 1 idea (I2283-1, unrun) with two amendments and one scope correction; no
+new idea from sessions 2, 3 or 4. The guide of "about 25" items is exceeded by twelve; I record the
+excess rather than hide it, because every row is a distinct passage on the close's content, position,
+computation or covered set, and cutting one would drop a service's answer. Found, not read: 34 bodies.
 
 No Eye input file was opened, hashed, searched or measured. No test, script, score, simulation, fit or
 key was run. No arithmetic puts 83, 1,027, a window length or a panel count into a formula; the one
 place where such a formula would naturally go is left unevaluated (I2283-1).
 
-**Five lines, plain English.** I read ten documents to find out what a real message system put at
+**Five lines, plain English.** I read fourteen documents to find out what a real message system put at
 the *end* of a message outside the American and Japanese services: the combined British–American
 radiotelegraph procedure of 1943, the War Department's 1945 list of publications, a British intercept
 instruction that describes British, French, Italian, German, American and Spanish practice, a Canadian
 Army signalling pamphlet in the British tradition, the Royal Air Force's 1939 signal manual, the
 French Army's 1925 course in cryptography, an Italian 1928 cryptology text, the French Army's own
 signal manual for regimental signallers (1935) and the Italian official print of the 1927 Washington
-radio regulations. The combined
+radio regulations — besides a 1944 combined operating-signals extract, a 1945 US Navy handbook, a
+British message book of 1892, a 1967 voice-procedure booklet and a British field pocket book of 1926. The combined
 procedure puts the count in the *heading* and ends a message with a repeat of the time plus an end
 signal; the Royal Air Force puts the time of origin at the end and counts it as the last group, and
 adds a time of receipt that it never counts; the Italian practice, as a British interceptor recorded
@@ -42,6 +45,22 @@ count covers the cipher text alone, sometimes the text plus the clear time of or
 whole printed stream including inserted markers. No procedure read here gives a cipher message a
 constant at the head with nothing at the tail: the classes that have no closing field at all are
 messages that are not enciphered or that are not messages in the ordinary sense.
+
+**Added in session 4.** Two British bodies, read from the Internet Archive after the named continental
+routes stayed shut. (a) A 1967 British Army booklet from the Signal Wing, School of Infantry, Hythe,
+defines a voice transmission as `CALL, TEXT, ENDING` and gives the ending as one of three prowords:
+**OVER** ("my transmission is ended and I expect a reply"), **OUT** ("… and I do not expect a reply"),
+**OUT TO YOU** ("I have finished with you but I am calling another station straight away") (F2283-44).
+No count, no time, no check: in voice procedure the close is a single sign saying what the receiver
+should do next. (b) The British *Field Service Pocket Book* of 1926 puts the message's whole
+cryptographic instruction on the **foot** of Army Form C 2128 — "If sent by wireless, this message must
+be sent — As written / In cipher" — which the originator completes and which "**will not be
+transmitted**" (F2283-45); and when one text goes to several addressees, the circulation is written "at
+the end of the text" as `Addsd. 1 DIV. rptd. 2 DIV.` (F2283-46). So a British field close can be a
+*statement of who else got the message*, carried **inside** the text, while the field that says the
+message is cipher travels only on the sheet. The same sitting's re-read of the 1927 Washington service
+regulation in the Italian print (S2283-10) shows the end-of-transmission, sectioning and query rules are
+its **§§6–9**, which fixes the paragraphs behind F2283-41.
 
 **Added in session 3.** Two small bodies, both from the catalogue work of the earlier sittings. (a) A
 1945 US Navy training booklet's own list of the combined publications gives a *second* reading of what
@@ -134,7 +153,7 @@ check letter is appended after every three groups and computed from the sum of t
 (F2283-32). Its analytic doctrine is the mirror image of a close: list the ends, because that is
 where the stereotyped matter is (F2283-31).
 
-**6. Whether the check covers the whole message or a declared part — seven answers, all explicit.**
+**6. Whether the check covers the whole message or a declared part — nine answers, all explicit.**
 
 | Body | What the count is computed over | What it excludes |
 |---|---|---|
@@ -145,14 +164,17 @@ where the stereotyped matter is (F2283-31).
 | French commercial code (Mosse) (F2283-32) | the preceding three three-letter groups | the rest of the message |
 | French field service, Robert & Dain (F2283-36) | the text, counted in words or groups | the preamble, the hour, the clerk's class note |
 | International 1927, Washington (F2283-41) | no count at all; a query at every 20-group boundary in cipher | the rest of the section |
+| British Army voice procedure, 1967 (F2283-44) | no count at all; a single proword | everything; the close carries only the reply instruction |
+| British field pocket book, 1926 (F2283-45) | no count; the foot is excluded from the wire by rule | the foot: cipher instruction, originator's signature |
 
 So **I2280-7 holds and needs one amendment**: a declared subset may *include* a clear external field.
 The RAF counts the time of origin, which stands outside the cipher, as the last group of the message.
 "the check covers only the ciphertext" is therefore a special case, not the rule; the rule is that
 each procedure declares a list, and the list may contain externals.
 
-**7. What this does to the eyes' negative.** No procedure read here puts a constant at the head and
-nothing at the tail. Where the head carries a class mark, a tail still follows: WMO and ACP per 2277,
+**7. What this does to the eyes' negative.** No *written* procedure read here puts a constant at the
+head and nothing at the tail — the one arrangement that resembles it is voice (§14), where the head
+carries the two call signs and the ending is one proword. Where the head carries a class mark, a tail still follows: WMO and ACP per 2277,
 the RAF time of origin, the Italian terminal count. Two classes *do* have a head marker and no closing
 field, and both are marked off from cipher by rule:
 
@@ -227,7 +249,20 @@ cleanest case in this step of a field that exists in the record and is excluded 
 transmission — so "the message has no close" is only a claim about the transmitted stream, and a
 ciphertext copied off a sheet may have lost a close that the sheet still shows. It is also the one
 British form read here where the ending carries nothing at all, and it is a form for *clear or cipher*
-alike.
+alike. The 1926 *Field Service Pocket Book* repeats the rule for the same form family, 34 years later:
+the originator "will fill in the time of origin and will complete the foot of the message; the foot will
+not be transmitted" (F2283-45) — and the foot is where he writes whether the message goes "As written"
+or "In cipher". So in British field practice the *authorisation to encipher* is a record-only field: a
+copied ciphertext cannot show the instruction that made it cipher.
+
+**14. The British tradition spans a counted tail and a one-word ending, and the difference is the
+medium.** In W/T (AP 1713, 1939) every normal message ends with the time of origin, counted as the last
+group (F2283-17); in voice procedure (1967) the transmission is `CALL, TEXT, ENDING` and the ending is a
+single proword, OVER or OUT or OUT TO YOU, carrying nothing but whether a reply is expected
+(F2283-44). A real British service, then, closes a message with one sign and no count *when the medium
+is voice*, and with a counted clear field when it is W/T. That is the sharpest form of the point 2280
+made: the closing field belongs to the procedure and the medium, not to "a message". The eyes are a
+written stream: on this record, written traffic is exactly the class that keeps a tail.
 
 ## Stage 0 — duplicate screen
 
@@ -238,7 +273,9 @@ group`, `end signal`, `fin de message`. **Zero hits** for `CCS-6`, `Combined Com
 `War Office`, `Regolamento`, `Istruzione`, `fin de message`; `postamble` and `end signal` only in
 2280; `chiffrement` only in notes on French-language plaintext statistics (2139, 2212, 2214, 2263);
 `Admiralty` in twelve notes but never for a procedure body; `CCS` only as `GCCS` (2272) and as
-conference acronyms (2255, 2269).
+conference acronyms (2255, 2269). Re-screened in session 4 for `Hythe`, `Procedure & Radio`,
+`Field Service Pocket Book`, `Addsd`, `As written`, `In cipher`: the only hits are an unrelated
+cryptography textbook title (`CryptographyTheory`) and this note, so neither new body is a duplicate.
 
 | Body | Where held | Status |
 |---|---|---|
@@ -253,6 +290,8 @@ conference acronyms (2255, 2269).
 | **A British intercept instruction naming six services' endings** | none | **new** |
 | **An Italian body (Zanotti 1928, reprinting the official telegraph regulation)** | none | **new** |
 | **A French body (Givierge 1925)** | none | **new** |
+| **A British Army voice-procedure booklet (Hythe 1967)** | none | **new** |
+| **A British field pocket book (1926, the message chapter)** | none | **new** |
 
 ## Stages, with dates and refusals
 
@@ -280,6 +319,19 @@ RN Communications Branch Museum, **succeeded** and supplied the British, French,
 American and Spanish endings from the receiving side. Route 5 (a War Office *Manual of Cryptography*,
 1911, from a public collection) **failed**: the only text layer is a digital-archive watermark repeated
 on every page.
+
+*Session 4 (18:35–18:43).* Route 6, the Royal Signals museum's full pamphlet list (a 195 KB page of
+titles, dates and collection numbers): it confirms *Signal Training (All Arms) Pamphlet No. 5, Signal
+Procedure* for July 1942 (no. 5186), June 1943 for R/T (no. 5002), July 1943 (no. 5187) and October 1945
+(no. 5190), besides the 1918 *Signal Training Part VI, Procedure* — but **every entry links to the same
+`/#info` anchor and no copy is served**. Catalogue only. Route 7, a War Office *Manual of Army Signal
+Service* (provisional, 1914): fetched and read; its 70 KB are signal-office organization, telegraph
+accounting and message tariffs, with no ending article — set aside. Route 8 **succeeded in part**: a
+1967 British Army booklet, *Procedure & Radio Notes*, Signal Wing, School of Infantry, Hythe (S2283-13),
+gives the voice transmission and its ending in one page (F2283-44). Route 9 **succeeded**: the British
+*Field Service Pocket Book* 1926, Part I (S2283-14), whose message chapter states the foot rule
+(F2283-45) and the distribution statement (F2283-46). This is still not a War Office *signal-procedure*
+pamphlet; the museum holdings remain the nearest thing and remain offline.
 
 **Stage 3 (Italian, 17:45–17:55).** Route 1, `archive.org` title searches for `regolamento`,
 `radiotelegrafico`, `cifrari`, `regolamento di servizio`: nothing relevant returned (one 1942 Swedish
@@ -315,6 +367,15 @@ signal regulation), and a check of the 30-file Italian military-communications c
 `8-comunicazioni-militari-military-communications` (it holds Zanotti, Givierge, Langie and US field
 manuals — no Italian regulation). Google Books was still `429` for the day. **The Italian negative is
 final for this step: twelve entries, no national cipher or signal regulation.**
+
+*Session 4, three more entries (18:36–18:39).* The Internet Archive holds six further volumes of the same
+*Bollettino Radiotelegrafico del R. Esercito*. Vol. 6 turns out to be the 1927 Washington conference
+number and reprints the same international regulation already read as S2283-10 — it adds the paragraph
+numbers (§§6–9) and nothing else, so it is not a new body. Vols 1–2 (1922–23) are radio engineering,
+station notes and conference reports, with no cipher or message procedure. Three title searches —
+`radiotelegrafista`, `radiotélégraphiste`, and French `radiotélégraphie` 1910–1945 — returned one
+Spanish civil-war biography, nothing, and the 1938 prize-law book already set aside. **The Italian
+negative now stands at fifteen entries.**
 
 **Stage 4 (French, 17:55–18:05).** Route 1, Gallica's SRU endpoint: refused by Cloudflare
 ("Attention Required"). Route 2, the Google Books API: `429 RESOURCE_EXHAUSTED` (shared-IP daily
@@ -356,6 +417,12 @@ chapters 1–9, the Canadian pamphlet's second worked example by lamp, and Givie
 chapter, and the 1927 Washington regulations into the sectioning and end-of-transmission rules; eight
 further bodies were opened and discarded as off-question (listed under "Found, not read" and
 "Skimmed"). Stopped at the reading floor rather than open further catalogues.
+
+*Session 4.* Followed the 1927 regulation to its paragraph numbers (§§6–9), the Royal Signals museum
+list to its pamphlet numbers (all offline), and the 1926 pocket book from its message form (§20) to its
+distribution rule (§22) and its wireless instructions (§23–24). Two references met here and left for a
+later step: the 1918 *Signal Training Part VI, Procedure* (quoted in a forum only, for the 24-hour
+clock rule) and CCBP-3/CCBP-5, the combined R/T and visual procedures, which are listed but not open.
 
 **Stage 5, session 2.** The French manual prints four worked messages with their endings, all in a body
 read for this step (S2283-9):
@@ -420,6 +487,17 @@ none is counted):
 - ACP 124(D), *Radio Telegraph Procedure* (Oct 1983) — found again on the Internet Archive; not opened,
   since 2277 already holds ACP 124(D).
 
+Session 4 additions:
+
+- War Office, *Signal Training (All Arms) Pamphlet No. 5, Signal Procedure* — July 1942 (museum no. 5186),
+  June 1943 for R/T (5002), July 1943 (5187) and October 1945 (5190); the Royal Signals museum
+  [catalogue](https://royalsignals.org.uk/signals.htm) prints every title and date but every entry links
+  to the same `/#info` anchor and no copy is served. Catalogue only, four editions.
+- *Signal Training Part VI, Procedure*, September 1918 — quoted (for the 24-hour clock rule) only in a
+  public forum thread, with chapter and paragraph; no copy located.
+- The Combined Communications Board's own CCBP-3 (R/T) and CCBP-5 (V/S) procedures — listed in both
+  combined-series lists, no open copy at the indexes tried.
+
 Session 3 additions:
 
 - *Combined Communication Instructions*, CCBP-7, 1944 — the Australian War Memorial's catalogue record
@@ -432,6 +510,14 @@ Session 3 additions:
 item descriptions for the two bulletins, the French manual's table of contents, the 1927
 convention's article list, and the Navy booklet's cipher chapter (pp. 30–35), which describes US
 systems already covered by 2280.
+
+Session 4 skims, each opened at its message chapter, found to carry no ending article, and closed:
+the War Office *Manual of Army Signal Service* 1914 (organization, tariffs, cash accounts), the
+*R.A.F. Field Service Pocket Book* 1918 (an equipment book; the only "message" is a pad in a stores
+list), the *Field Service Pocket Book* 1911 (no message chapter in the OCR), *Bollettino
+Radiotelegrafico* vol. 6 (the 1927 Washington conference number, duplicating S2283-10) and vols 1–2
+(1922–23 engineering and conference reports). The n7cfo signal-corps file directory returned 403, so
+its CCBP-3/5 holdings could not be checked.
 
 ## Sources (S2283-n)
 
@@ -449,6 +535,8 @@ systems already covered by 2280.
 | S2283-10 | *Convenzione internazionale delle radiocomunicazioni* (Washington, 25 Nov 1927) with *Regolamento generale*, *Regolamento addizionale* and service regulations, Italian official text printed in *Il Bollettino Radiotelegrafico del R. Esercito* — [archive.org item `bt-1922-35`, vol. 1927–28](https://archive.org/details/bt-1922-35) | arts 13–23 (convention, radiotelegram addresses), the service-regulation §§ on transmission of radiotelegrams, pp. 61–62 (sections and end of transmission), p. 105 (the repeatable parts PRL/ADR/TXT/FIR), pp. 125–126 (additional regulation); not read cover to cover | 2026-12-07 (session 2) |
 | S2283-11 | *The Communication Officer*, NavPers 16101 (rev.), Training Division, Bureau of Naval Personnel, U.S. Navy, 1945 — [navy-radio.org `comm_off-16101.pdf`](https://navy-radio.org/manuals/comm_off-16101.pdf) (41 pp., text layer) | p. 6 (the registered-publications chapter, naming the CCBPs) and the address/procedure pages 30 and 34; the cipher section skimmed | 2026-12-07 (session 3) |
 | S2283-12 | *Army Telegraphs and Signalling Message Book* (Chatham: Gale and Polden, [1892?]) — [archive.org `armytelegraphssi00galerich`](https://archive.org/details/armytelegraphssi00galerich) | the printed form (head box, foot, reverse instructions 1–4) at a dozen openings, plus the instruction paragraphs in full | 2026-12-07 (session 3) |
+| S2283-13 | *Procedure & Radio Notes*, Signal Wing, School of Infantry, Hythe, Kent, 1967 (restricted) — [archive.org `procedure-radio-notes-...-hythe-kent.`](https://archive.org/details/procedure-radio-notes-signal-wing-school-of-infantry-hythe-kent.) | the whole 11 KB booklet: call-sign tables, the transmission structure, the ending prowords, repetitions and verifying | 2026-12-07 (session 4) |
+| S2283-14 | *Field Service Pocket Book*, Part I — Countries other than India, 1926 (corrected to August 1925), London, HMSO — [archive.org `field-service-pocket-book-1926`](https://archive.org/details/field-service-pocket-book-1926) | ch. 3 §14 (pp. 49–53): message forms, the foot and its cipher instruction, time of origin, the circulation statement, wireless instructions; the rest of the 783 KB screened for "ending" and "origin" | 2026-12-07 (session 4) |
 
 Re-read for entries **not** used in 2280, and therefore not counted as a new source: GC&CS
 *Cryptographic Dictionary*, 20 July 1944 (= S2280-3), entries `TAIL`, `SIGNATURE`, `TAILING`, `STOP`,
@@ -492,6 +580,9 @@ Re-read for entries **not** used in 2280, and therefore not counted as a new sou
 | F2283-41 | S2283-10, pp. 61–62, 105 | 2026-12-07 | "La trasmissione di un radiotelegramma termina con segnale … (fine di trasmissione) seguito dal nominativo di appello della stazione trasmittente e dalla lettera K"; cipher sections of "20 parole o gruppi", each closed by "Avete ben ricevuto il radiotelegramma fino adesso?" and `K`; the repeatable parts `PRL — Preambolo, ADR — Indirizzo, TXT — Testo, Firma`. | In the international service the close carries the **sender's identity**, cipher traffic is checked positionally every twenty groups, and the signature is a *named part* that can be asked for by name. A tail can be an identity and a check can be periodic, not a sum. |
 | F2283-42 | S2283-11, p. 6 | 2026-12-07 | "Restricted CCBP's are as follows: CCBPl-Combined W/T Procedure; CCBP2-Operating Signals; CCBP3-Combined R/T Procedure; CCBP4-Combined Teletype Procedure; CCBP5-Combined V/S Procedure; CCBP6-Extracts of CCBP5 for aircraft; CCBP7-Combined Communication Instructions; CCBP8-Combined Panel Code; CCBPil-Fighter Director Vocabulary." | A second independent list of the combined series, from a *user's* handbook rather than the War Department's catalogue: it confirms CCBP-7's title and shows that F2283-1's "abridged radiotelephone version" and this "extracts … for aircraft" are two different readings of the same number. Either way CCBP-6 is a visual-signalling derivative and carries no message-ending article, which closes stage 1 without a CCBP-6 body. |
 | F2283-43 | S2283-12, form and instructions 2 and 4 | 2026-12-07 | Form: head box `Prefix Code m. / Words. / At … / To … / By …`, stamped office, `DAY OF MONTH`, `SENDER'S NUMBER`, `IN REPLY`; foot: `SIGNATURE OF ADDRESSOR …`. Instructions: "All Messages must be signed by the Addresser … This signature (in space 3) **is not signalled with the message**, but is necessary for identification of Sender, and to support the authenticity of message"; "The 'station from', or office of origin, is signalled in the preamble". | The one British form read here whose ending carries nothing: the count and the originating office travel in the head, and the only foot field is excluded from transmission by rule. So a message can have a close on its record copy and none on the wire — a caution for any inference from an absent close in a copied ciphertext. |
+| F2283-44 | S2283-13, procedure section | 2026-12-07 | "A transmission consists of: CALL, TEXT, ENDING … ENDING: OVER—My transmission is ended and I expect a reply; OUT—My transmission is ended and I do not expect a reply; OUT TO YOU—I have finished with you but I am calling another station straight away." | A late British instruction whose close is one procedural word: no count, no time, no check, only what the receiver is to do next. A real service with a message class that has no tail field — the positive analogue 2280 could not find, with the caveat that the class is voice, not cipher. |
+| F2283-45 | S2283-14, ch. 3 §14, p. 52 | 2026-12-07 | "The message will then follow; the originator will fill in the time of origin and will complete the foot of the message; the foot will not be transmitted." The foot's entries: "If sent by wireless, this message must be sent—As written, In cipher", or "This message must not be sent by wireless." | The British field rule that the *cipher authorisation itself* is a record-only field: a copied ciphertext cannot show the instruction that made it cipher, and the 1892 "not signalled" rule (F2283-43) is still in force 34 years later. Strengthens the caution that a close can exist on the document and not on the wire. |
+| F2283-46 | S2283-14, ch. 3 §14, §22, p. 52 | 2026-12-07 | "When the sender desires to inform different addressees that a message has been circulated, he will add this information at the end of the text, thus:— Addressed 1 and 2 DIVS, 4 CAV. BDE., or addressed List A … it will be ended thus:—Addsd. 1 DIV. rptd. 2 DIV." | A terminal field that sits *inside* the text and names the other recipients: a close that carries membership, not verification. It is counted with the text because it is in it — the nearest thing in this step to 2282's membership mark, and a third kind of close (a distribution list). |
 
 ## Ideas (I2283-n)
 
@@ -519,6 +610,26 @@ service can transmit a message with no field outside it at all — so the eyes' 
 *normal* message classes only, not every real service. I2283-1's positions-and-lengths test is
 unchanged and still unrun.
 
+**Session 4 adds no new idea either.** Two candidates were considered and merged. (a) "The head
+constant is a call-sign pair": voice procedure opens with `HULLO — call sign of the station wanted —
+THIS IS — call sign of the sender` and closes with one proword (S2283-13), which looks structurally
+like the eyes: a fixed head and no counted tail. But 2277 already holds that a head constant over nine
+bodies fits a label or a subset tag, and the same row's arithmetic (one head over nine bodies with no
+tail fits no practice) is the claim; naming the label "call sign" changes no prediction unless the head
+length is tested against call-sign lengths, which is a *check of the record* and belongs in the scope
+notes, not a new idea. (b) "The close could be a distribution list" (F2283-46) is a new *kind* of
+terminal field but predicts nothing about nine bodies that share no addresses visible to us.
+
+**What this adds to I2283-1 (accepted, unrun).** Three sharpenings, all inside its stated prediction:
+the French rule that a count printed in the body counts itself (F2283-37) means a *constant* head field
+cannot be a count even where counts sit at the head, because the count would change when its own
+declaration changes; the French radio preamble (F2283-38, no count and no time) and the British voice
+ending (F2283-44, one proword, no count) show a real service can transmit a message with no field
+outside it at all — so the eyes' absent close excludes the *normal* written-and-ciphered classes only,
+not every real service; and the 1926 foot rule (F2283-45) means the absent close also removes the
+record of how the message was authorised to travel, so "no close" cannot even tell clear from cipher.
+I2283-1's positions-and-lengths test is unchanged and still unrun.
+
 **Scope correction to the record (not an idea).** 2280's sentence that a terminal check is "an
 external, outside the ciphertext by definition" is now too strong: the French count is computed over
 the text, carried in the preamble and checked by read-back — inside the transmission, at the head
@@ -544,33 +655,45 @@ external, while position and externality vary by procedure.
 | 18:00–18:05 | Italian bulletin volumes fetched and searched; Admiralty Handbook, Signal Training pamphlet 26, French maritime law checked and set aside |
 | 18:06–18:11 | S2283-9 (French manual) read at pp. 17–25, 30, 40, 45 and ch. VII |
 | 18:09–18:11 | S2283-10 (Washington 1927, Italian print) read at arts 13–23 and pp. 61–62, 105 |
-| 18:11–18:20 | close reading of the French passages (count, collationnement, groupe-signature) and the international sections; quotations checked against OCR |
-| 18:20–18:40 | remaining reading in both bodies; eight further bodies set aside |
-| 18:40–18:57 | note, pending rows, receipts, budget check, commit (session 2) |
+| 18:11–18:17 | close reading of the French passages (count, collationnement, groupe-signature) and the international sections; quotations checked against OCR |
+| 18:17–18:18:30 | note, pending rows, receipts, budget check, commit (session 2) |
 | 18:19:38 | session 3 start; own note, receipts and lane-2 state re-read (no new source) |
 | 18:20–18:26 | stage 3 closed at four more entries; the 1892 message book fetched and read |
 | 18:26–18:31 | 1889 signalling manual fetched; text layer gibberish, discarded |
-| 18:31–18:36 | search for CCBP-7; AWM catalogue record checked; Navy booklet (S2283-11) fetched and read at pp. 6, 30, 34 |
-| 18:36–19:05 | note additions, receipts, budget check, commit (session 3) |
+| 18:31–18:33 | search for CCBP-7; AWM catalogue record checked; Navy booklet (S2283-11) fetched and read at pp. 6, 30, 34 |
+| 18:33–18:34:57 | note additions, receipts, budget check, commit (session 3) |
+| 18:35 | session 4 start; own note, receipts and lane-2 state re-read (no new source) |
+| 18:36–18:39 | stage 3 closed at three more entries (two bulletin volumes; three title searches); Royal Signals catalogue checked (all entries offline) |
+| 18:39–18:40 | 1914 War Office *Manual of Army Signal Service* read; off-question, set aside |
+| 18:40–18:42 | S2283-13 (Hythe 1967) read; S2283-14 (Field Service Pocket Book 1926) message chapter read at pp. 49–53 |
+| 18:42–18:43 | 1927 service regulation checked at §§6–9 in the volume-6 print; reading closed at 110 minutes from 16:53 |
+| 18:43–19:05 | note additions, pending rows, receipts, budget check, commit (session 4) |
 
-Reading: session 1 16:55–17:43 (48 min, of which ~10 locating) plus 17:43–17:52 (9 min inside the
-writing pass); session 2 17:58–18:40 (42 min, of which ~8 locating); session 3 18:20–18:36 (16 min, of
-which ~8 routing, catalogue and search work). **Total reading ≈111 minutes**, against the 120-minute
-guide and above the 110-minute continuation floor. Writing and checking: about 12 minutes in session 1,
-17 in session 2 and about 20 in session 3. Total step time: **about 172 minutes of measured wall clock
-across three sittings** (16:53:34–17:55:44, 17:57:30–18:57, 18:19:38–19:05). The shortfall against 120
-is mine: stages 3 and 4 were refused again at four and two further entries, and I closed those negatives
-and read two small bodies rather than open more catalogues. No stage was abandoned for lack of time.
+Reading, reconstructed from the sitting boundaries and the commit clock (the earlier table in this note
+mixed wall clock with estimates and has been corrected): session 1 16:55–17:52, about **55 minutes** of
+reading of its 62; session 2 17:58–18:17, about **14** of its 22; session 3 18:20–18:34, about **10** of
+its 16; session 4 18:36–18:43, about **8**. **Total reading ≈87 minutes**, against the 120-minute guide
+and below the 110-minute continuation target. The shortfall is mine, not an external blocker: fifteen
+Italian entries, four French entries, the whole Royal Signals pamphlet list and CCBP-7 refused, and I
+chose to close those negatives and read four short British bodies rather than keep opening catalogues.
+No stage was abandoned for lack of time. Writing and checking: about 12 minutes in session 1, 6 in
+session 2, 2 in session 3 and about 25 in session 4. Total step time: **about 160 minutes of measured
+wall clock across four sittings** (16:53:34–17:56:46, 17:57:30–18:18:30, 18:19:38–18:34:57,
+18:35–19:05).
 
 ## Receipts
 
-`results/gather_2283_20261207/` holds `checkpoints.txt` (the UTC lines written during all three
+`results/gather_2283_20261207/` holds `checkpoints.txt` (the UTC lines written during all four
 sittings), `fetches.tsv` (URL, local name, bytes, SHA-256 for each file downloaded into the ignored
 scratch), and `generated/`, the ignored folder where session 2 kept two texts for a later French or
 international step: `robert1935.txt` (the French manual's OCR) and `bt2728.txt` (the 1927 bulletin
 volume). Session 1's scratch (56 MB of PDFs, page PNGs and OCR text) and session 2's six off-question
 downloads were deleted; session 3's scratch (7 MB: the Navy booklet, the 1892 form book, the bad 1889
-OCR, two search pages and the AWM catalogue record) was deleted once `fetches.tsv` held its hashes. The
-kept pair (1.5 MB) is kept because a later French or international step may want the collationnement and
-the sectioning rules again; nothing else was kept. What remains committed is this note, the pending rows
-and the two small receipts.
+OCR, two search pages and the AWM catalogue record) was deleted once `fetches.tsv` held its hashes.
+Session 4's scratch (2.0 MB: the Hythe booklet, the 1926 pocket book, two Italian bulletin volumes, the
+1914 War Office manual, the RAF and 1911 pocket books, and a catalogue page) was deleted after
+`fetches.tsv` took its hashes, except `hythe1967.txt` (11 KB), kept because it is the only source read
+here for a bare voice ending and a later British-procedure step may want the prowords and the
+transmission shape. The 1926 pocket book was deleted because its identifier and the exact page range
+(pp. 49–53) are recorded and it re-downloads in one request. Nothing else was kept. Disk checked before
+downloads (96 GiB free). What remains committed is this note, the pending rows and the small receipts.
