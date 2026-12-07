@@ -378,10 +378,10 @@ measured on the wall clock of this never-sleeping Mac:
 | Stage 4 | 08:11:30 | Type B indicator practice read, with the Midway and Lorenz cross-checks |
 | Stage 5 | 08:19:00 | re-use and length references followed (Ostwald–Weierud 2017, Friederes 2023, HistoCrypt 2018), and the 1945 hardening read |
 | Last reading sample | **08:21:47** | reading closed (`date -u`) |
-| Note written | **08:41** | this file, after the quote re-checks below |
+| Note written | **08:25:47** | this file, after the quote re-checks below (commit time) |
 
-**Measured reading: about 26 minutes (07:55–08:21:47). Writing and quote checking: about 20 minutes.
-Total about 47 minutes.**
+**Measured reading: about 26 minutes (07:55–08:21:47). Writing and quote checking: about 4 minutes
+(08:21:47–08:25:47). Total run: about 33 minutes (07:53:49–08:26:29).**
 
 **The brief's 120-minute reading floor was missed, and that is recorded rather than padded.** The
 eighteen bodies were fetched and read at machine speed — each document was pulled once, extracted

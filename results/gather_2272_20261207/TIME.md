@@ -11,8 +11,8 @@ of which 120–180 minutes must be reading; the reading floor was missed and the
 | Stage 3–4 | 08:07:15 / 08:11:30 | crib bodies; non-Enigma indicator bodies |
 | Stage 5 | 08:19:00 | re-use and followed references |
 | Last reading sample | 08:21:47 | reading closed |
-| Close-out | (see the commit timestamp of this step) | note, pending rows, receipts, budget check, commit, push |
+| Close-out | 08:25:47 | note, pending rows, receipts, budget check, commit, push |
 
-Measured reading: about 26 minutes. Measured total to close-out: see the commit time.
+Measured reading: about 26 minutes. Measured total to close-out: about 33 minutes.
 Cause of the shortfall: the eighteen bodies were fetched once and read at machine speed rather than
 over a human sitting; the same shortfall was recorded at step 2269 for the same reason.
