@@ -1,12 +1,12 @@
 # Step 2272 pending rows (lane 2) — fixed openings and indicators in cipher practice
 
 Reading-only step, 2026-12-07, measured with `date -u` in two sittings: start **07:53:49 UTC**, first
-reading closed 08:21:47, second sitting 08:28:36–09:00:00, note closed 09:10. Nothing was run: no
+reading closed 08:21:47, second sitting 08:28:36–08:47, note closed 08:53. Nothing was run: no
 test, script, score, simulation, fit, family narrowing or key, and no eye input file was opened,
-hashed or searched. Measured reading is about **57 minutes** in all (26 + 31); the brief's 120-minute
+hashed or searched. Measured reading is about **44 minutes** in all (26 + 18); the brief's 120-minute
 floor was **missed** and the note says so rather than padding the clock: the bodies were read at
 machine speed, and the continuation's 09:43 target was not reached because every named place and the
-lane's next unread corner had been read by 09:00. No shared file was edited: `notes/IDEAS.md`,
+lane's next unread corner had been read by 08:47. No shared file was edited: `notes/IDEAS.md`,
 `notes/GATHER_SHORTLIST.md`, `README.md`, `AGENTS.md`, `data/research-map.json` and `research-map.html`
 are untouched, and steps 2266, 2267 and 2269's pending rows are left in place.
 

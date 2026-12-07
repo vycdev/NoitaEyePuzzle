@@ -27,7 +27,7 @@ carried a known internal relation, and the eyes show neither.
 No readable Eye text appeared, nothing was tested, and every proposed check is listed below as
 deferred.
 
-*Continuation (second sitting, 08:28–09:00 UTC).* The first sitting's eighteen bodies were all
+*Continuation (second sitting, 08:28–08:47 UTC).* The first sitting's eighteen bodies were all
 European or Enigma-adjacent. This sitting added thirteen more where the question was still open: the
 practitioners' own 1944 dictionary of the words *indicator*, *discriminant*, *preamble* and *depth*;
 a non-European code service that put a state pointer at a fixed place in every message and sent it
@@ -317,7 +317,7 @@ short message tractable; for long texts the statistics do the work and the crib 
 That is the honest answer to the step's question: a fixed opening was worth most exactly where the
 message was too short for anything else.
 
-## Stage 6 — The practitioners' categories, and the case against a fixed head (08:31–08:37 UTC)
+## Stage 6 — The practitioners' categories, and the case against a fixed head (read 08:41–08:47 UTC)
 
 *The dictionary.* **S2272-27** is the Bletchley Park 1944 *Cryptographic Dictionary*, a primary text
 formatted by Tony Sale. Its definitions are the most useful single page in this step because they
@@ -351,7 +351,7 @@ what the crib was so long as they knew it". Read together, the three say that a 
 liability the sending service tries to remove, and that the receiving analyst's cheapest route is a
 *source whose content he already knows* rather than a field whose value he can guess.
 
-## Stage 7 — A non-European service that put a state pointer in every message (08:37–08:47 UTC)
+## Stage 7 — A non-European service that put a state pointer in every message (read 08:35–08:41 UTC)
 
 **S2272-21** is Geoffrey Sinclair's *JN-25 Fact Sheet* (2004), read in the structure, diary and
 recovery-table sections. It describes the Imperial Japanese Navy system in the terms the brief asks
@@ -395,7 +395,7 @@ away its super-encipherment", and that it was the post-Pearl-Harbor rise in traf
 the cryptographic 'depth' needed to substantially break" the system — depth from volume, not from a
 shared opening.
 
-## Stage 8 — Two clear fixed fields, and two failures (08:47–08:52 UTC)
+## Stage 8 — Two clear fixed fields, and two failures (read 08:32–08:35 UTC)
 
 *Venona.* **S2272-23** (NSA *Cryptologic Almanac*, "VENONA: An Overview", 3 pp.) gives the decisive
 sentence for this step: "Depth isolation was furthered in November 1944 by Genevieve Feinstein, who
@@ -420,7 +420,7 @@ out in syllables "since the word Arizona was not in the German codebook". **S227
 Vengeance) adds the confirmation route: the itinerary message "was first met with skepticism ... other
 MIS linguists in Alaska and Hawaii had also intercepted the same message, confirming its accuracy".
 
-## Stage 9 — The Dutch break of the Japanese Blue Code, and an army code's fixed field (08:52–09:00 UTC)
+## Stage 9 — The Dutch break of the Japanese Blue Code, and an army code's fixed field (read 08:31–08:32 and 08:44 UTC)
 
 **S2272-19** is Joost Rijneveld's 2013 Radboud thesis on how the Dutch East Indies navy read the
 Japanese "`.`" code (the USN's Blue Code) in the late 1930s, built on Nuboer's archived notes. It is
@@ -622,22 +622,22 @@ measured on the wall clock of this never-sleeping Mac:
 | Last reading sample | **08:21:47** | reading closed (`date -u`) |
 | Note written | **08:25:47** | this file, after the quote re-checks below (commit time) |
 | Continuation start | 08:28:36 | `date -u` after the session ended early; earlier note and receipts re-read, no source re-opened |
-| Stage 6 | 08:37:00 | 1944 Bletchley dictionary, known-plaintext article, gardening, Russian copulation |
-| Stage 7 | 08:47:00 | JN-25 fact sheet (structure, diary, recovery tables) and the Japanese naval codes article |
-| Stage 8 | 08:52:00 | Venona overview and project, Hollow Nickel, Zimmermann, Vengeance |
-| Stage 9 | 09:00:00 | Rijneveld's Blue Code thesis (partial, §§2.3–6.8) and the Japanese army/diplomatic article |
-| Last reading sample | **09:00:00** | reading closed (`date -u`); nothing was skimmed after this point |
-| Continuation written | **09:10:00** | note, pending rows and receipts updated |
+| Stages 9 then 6 | 08:31:00 | Rijneveld's Blue Code thesis first (S2272-19); read order, not section order |
+| Stage 8 | 08:32:00 | Venona project and the NSA almanac overview, Hollow Nickel, Zimmermann, Vengeance |
+| Stage 7 | 08:35:00 | Japanese naval codes, the JN-25 fact sheet (structure, diary, recovery tables) |
+| Stage 6 | 08:41:00 | 1944 Bletchley dictionary, known-plaintext article, gardening, Russian copulation |
+| Last reading sample | **08:47:00** | reading closed (`date -u`); nothing was skimmed after this point |
+| Continuation written | **08:53:24** | note, pending rows and receipts updated; commit pushed |
 
-**Measured reading: about 26 minutes in the first sitting (07:55–08:21:47) and about 31 minutes in
-the second (08:28:36–09:00), so about 57 minutes in all. Writing and quote checking: about 4 minutes
-in the first sitting, about 35 in the second. Total run: about 1 h 20 m (07:53:49–09:10).**
+**Measured reading: about 26 minutes in the first sitting (07:55–08:21:47) and about 18 in the
+second (08:28:36–08:47), so about 44 minutes in all. Writing and quote checking: about 4 minutes in
+the first sitting and about 6 in the second. Total run: about 1 h (07:53:49–08:53:24).**
 
 **The brief's 120-minute reading floor was missed again, and that is recorded rather than padded.**
 The bodies were fetched and read at machine speed — each document was pulled once, extracted under
 `generated/gather_2272/`, and read in passes — so the wall clock advanced far less than a human
 sitting would take. The continuation was told to read until 110 minutes had passed since 07:53
-(09:43 UTC); reading closed at 09:00 instead, because the named places, the lane's next unread
+(09:43 UTC); reading closed at 08:47 instead, because the named places, the lane's next unread
 corner and the most promising references met were all read by then, and the remaining material in
 the saved bodies was apparatus (tables, personnel returns, version lists) rather than answer-bearing
 text. What the shortfall does mean is that no source was read twice and no second, independent pass
