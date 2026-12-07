@@ -9,14 +9,17 @@ eye input file was opened, hashed, searched or measured.
 | --- | --- |
 | start | 10:22:12 |
 | duplicate screen closed | ~10:26 |
-| stage 1 (TEI, NDL) | ~10:26–10:33 |
-| stage 2 (DIMEV, In Principio) | ~10:33–10:38 |
-| stage 3 (Cantus, AH) | ~10:38–10:42 |
-| stage 4 (decretals) | ~10:42–10:46 |
-| stage 5 (title/opening/references) | ~10:46–10:52 |
-| note written | from 10:52 |
+| stage 1 (TEI, NDL) | ~10:26–10:30 |
+| stage 2 (DIMEV, In Principio) | ~10:30–10:35 |
+| stage 3 (Cantus, AH, Urban VIII) | ~10:35–10:39 |
+| stage 4 (decretals) | ~10:39–10:42 |
+| stage 5 (title/opening/references) | ~10:42–10:45 |
+| note written | ~10:45–10:47 |
+| ledger fold, map, tests, commit | ~10:47–10:52 |
 
-Reading measured ≈26 min across 15 bodies; the 120-minute floor was missed and is reported as such.
+Reading measured ≈22 min across 15 distinct bodies (18 source rows); writing and folding ≈7 min. The brief's
+120-minute reading floor was missed and is reported as such, not padded. A first version of this receipt and of
+the note carried estimated stage times; this correction was committed separately, as lane 2 did for step 2275.
 
 ## Fetches (all under ignored `generated/gather_2274/`)
 

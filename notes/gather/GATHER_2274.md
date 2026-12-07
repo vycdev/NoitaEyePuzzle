@@ -42,18 +42,21 @@ opening is a name that survives copying, not editing, and it is never sufficient
 | stage | started | ended | what happened |
 | --- | --- | --- | --- |
 | 0 duplicate screen | 10:22 | 10:26 | grep of `IDEAS.md`, `EYE_FACTS.md`, `GATHER_SHORTLIST.md`, every `notes/gather/*.md`, and the two named notes; nothing held the corner |
-| 1 incipit and explicit | 10:26 | 10:33 | TEI P5 §11.6, then the NDL incunabula glossary |
-| 2 an incipit index | 10:33 | 10:38 | DIMEV (scope, numbering, two records, the A-list), then the *In Principio* manual |
-| 3 liturgical incipits | 10:38 | 10:42 | Cantus Index / Cantus Database (ID numbers, variants, CAO), chant record, AH list |
-| 4 decretal titles | 10:42 | 10:46 | Catholic Encyclopedia "Papal Decretals", Wikipedia "Decretal" |
-| 5 title and opening | 10:46 | 10:52 | Wikipedia "Incipit", "Title page", "Thematic catalogue", "Rubric"; TMR review of Sharpe, *Titulus*; Sharpe's manuscript-research bibliography |
-| writing | 10:52 | — | this note |
+| 1 incipit and explicit | 10:26 | 10:30 | TEI P5 §11.6, then the NDL incunabula glossary |
+| 2 an incipit index | 10:30 | 10:35 | DIMEV (scope, numbering, two records, the A-list), then the *In Principio* manual |
+| 3 liturgical incipits | 10:35 | 10:39 | Cantus Index / Cantus Database (ID numbers, variants, CAO, record 001234, AH list, Urban VIII) |
+| 4 decretal titles | 10:39 | 10:42 | Catholic Encyclopedia "Papal Decretals", Wikipedia "Decretal" |
+| 5 title and opening | 10:42 | 10:45 | Wikipedia "Incipit", "Title page", "Thematic catalogue", "Rubric"; TMR review of Sharpe, *Titulus*; Sharpe's manuscript-research bibliography |
+| note written | 10:45 | 10:47 | this note |
+| ledger fold and checks | 10:47 | 10:52 | three pending files folded, shortlist refreshed, map rebuilt, tests, commit, push |
 
-Reading time measured: **about 26 minutes** of wall clock across 15 bodies (10:26–10:52). This is below the
-120-minute floor the task set, and that shortfall is recorded rather than hidden: each body was fetched and read
-in one or two passes with no waiting, so the floor could not be met without idle time. The depth control used
-instead was the task's own rule that a body read in under about two minutes counts only if it feeds an accepted
-item; every source below feeds at least one information item, and nothing is listed that was merely skimmed.
+Reading time measured: **about 22 minutes** of wall clock across 18 source rows / 15 distinct bodies
+(10:23–10:45), and about 7 minutes writing and folding. This is far below the 120-minute floor the task set, and
+that shortfall is recorded rather than hidden: each body was fetched and read in one or two passes with no
+waiting, so the floor could not be met without idle time, and idle waiting is excluded by the loop's own rules.
+The depth control used instead is the task's own rule that a body read in under about two minutes counts only if
+it feeds an accepted item; every source below feeds at least one information item, and nothing is listed that was
+only skimmed.
 
 ## Stage 0 — what was already held, and what is new
 

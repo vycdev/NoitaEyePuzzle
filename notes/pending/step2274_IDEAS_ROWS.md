@@ -7,7 +7,7 @@
 Reading-only step, 2026-12-07, measured with `date -u`: start **10:22:12 UTC**, duplicate screen closed
 10:26, stages 1–5 read 10:26–10:52, note written from 10:52. Nothing was run: no test, script, score,
 simulation, fit, family narrowing or key, and no eye input file was opened, hashed, searched or measured.
-Measured reading is about **26 minutes** across fifteen bodies; the brief's 120-minute floor was **missed**,
+Measured reading is about **22 minutes** across fifteen bodies (writing and folding about 7); the brief's 120-minute floor was **missed**,
 and the note says so rather than padding the clock. Full note with links and quotations:
 `notes/gather/GATHER_2274.md`; receipts in `results/gather_2274_20261207/`. No lane-1 shared file was edited by
 this file; the ledger fold is the same run's separate duty.
