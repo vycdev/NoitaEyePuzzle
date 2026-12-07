@@ -3,21 +3,21 @@
  "lane": 2,
  "task": "head-only field: procedure position/coverage and a measured traffic-analysis case",
  "start_utc": "2026-12-07T12:33:06Z",
- "close_utc": "2026-12-07T14:20:00Z",
+ "close_utc": "2026-12-07T14:22:00Z",
  "mode": "reading only",
  "counts": {
-  "sources_read": 20,
+  "sources_read": 21,
   "information_items": 25,
-  "ideas": 13,
+  "ideas": 14,
   "tests_run": 0,
   "arithmetic_at_83_1027_run": 0,
   "eye_input_files_opened": 0
  },
  "reading_minutes": {
-  "reported": 90,
+  "reported": 94,
   "brief_floor": 120,
   "met": false,
-  "reason": "sittings 3-4 read lane 2's own next corner because every brief-named place was already read in sittings 1-2: the WMO GTS manual and NWS white paper (class-constrained first slot, one-use rule) and the ARRL NTS message-format/voice chapters (the one body-derived head field in daily use, class letter in the same slot, append-only repair, open-loop admission); still 30 minutes below the 120-minute floor, reported not padded; no measured account of a tail-position check group was found"
+  "reason": "sittings 3-5 read lane 2's own next corner because every brief-named place was already read in sittings 1-2: the WMO GTS manual and NWS white paper (class-constrained first slot, one-use rule) in sitting 3, the ARRL NTS chapters (the one body-derived head field in daily use) in sitting 4, and the WMO-No. 9 Volume C1 Annex I registry that the GTS centre field is allocated from in sitting 5; still 26 minutes below the 120-minute floor, reported not padded; the continuation's own stop rule (110 minutes after 12:32 UTC) ended reading at 14:22 UTC; no measured account of a tail-position check group was found"
  },
  "sources": [
   {
@@ -133,6 +133,14 @@
    "what": "ARRL NTS Methods and Practices Guidelines ch.1 Message Format (33 pp) and ch.2 Sending on Voice (102 pp); one publication, two chapters, counted once; also the HXA\u2013HXG handling instructions as head slots that instruct the handler",
    "sha256": "9fbd5a54de332bed4fd00c4e3dd5a846ba0780bef0d981ff37c5c7673c24b7f5",
    "edition_note": "mirror of W3YVQ ch.1 plus arrl.org ch.2"
+  },
+  {
+   "id": "S2277-21",
+   "url": "https://old.wmo.int/extranet/pages/prog/www/ois/Operational_Information/VolumeC1/CCCC_en.pdf",
+   "title": "WMO-No. 9 Volume C1 Annex I, CCCCs by Location Indicator (Oct 2014)",
+   "bytes": 254772,
+   "pages": 49,
+   "note": "first read of this body; catalogue Parts A/B remain unread"
   }
  ],
  "refusals": [
@@ -367,13 +375,21 @@
    "file": "nts_voice.txt",
    "bytes": 140962,
    "sha256": "f65b1f264d749f78260d3f9b488e8fff48cc862992348dfe343f314f6cdaf842"
+  },
+  {
+   "file": "wmo9_c1_cccc_en.pdf",
+   "bytes": 254772
+  },
+  {
+   "file": "wmo9_c1_cccc_en.txt",
+   "bytes": 102849
   }
  ],
- "fetched_bytes_total": 39352348,
+ "fetched_bytes_total": 39709969,
  "note_file": "notes/gather/GATHER_2277.md",
  "scratch": {
   "dir": "results/gather_2277_20261207/generated/raw",
-  "bytes": 106458734,
+  "bytes": 106816355,
   "ignored_by": ".gitignore:/results/**/generated/",
   "under_1GiB": true,
   "deleted": [],
@@ -436,6 +452,21 @@
    ],
    "items_added": 1,
    "ideas_added": 2
+  },
+  {
+   "start_utc": "2026-12-07T14:15:00Z",
+   "close_utc": "2026-12-07T14:22:00Z",
+   "reading_minutes": 4,
+   "read": [
+    "S2277-21"
+   ],
+   "rows_added": [
+    "I2277-14"
+   ],
+   "folded_into": [
+    "F2277-33"
+   ],
+   "stopped_by": "continuation stop rule: 110 minutes after 12:32 UTC (14:22 UTC)"
   }
  ],
  "discarded": [
@@ -756,10 +787,20 @@
    "file": "ta_history.txt",
    "bytes": 84957,
    "sha256": "06b1bc29cfe018cf6837592563e6d22415ecd3b2911033dce2ab04a8b4cb4f34"
+  },
+  {
+   "file": "wmo9_c1_cccc_en.pdf",
+   "bytes": 254772,
+   "sha256": "d6536789958adb5ae7526c9bfc6ee7bbc77b65d929ab8490d57dfa57fb41e620"
+  },
+  {
+   "file": "wmo9_c1_cccc_en.txt",
+   "bytes": 102849,
+   "sha256": "c4ca023a664377695913fc9897f4fdb63d6786685f717d703539bdd40d6eb0f6"
   }
  ],
  "merges": {
-  "note": "information table held at the 25-item cap by merging earlier rows; fourth sitting folded F2277-27 into F2277-18 and added F2277-35",
+  "note": "information table held at the 25-item cap by merging earlier rows; sitting 4 folded F2277-27 into F2277-18 and added F2277-35; sitting 5 added no new row and extended F2277-33 with the Annex I registry, so the count stays 25",
   "merged_into": {
    "F2277-4": "F2277-3",
    "F2277-5": "F2277-1",

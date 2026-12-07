@@ -1,10 +1,11 @@
 # Step 2277 pending rows (lane 2) — a head-only field: what a procedure checks, and what traffic analysis got
 
-Reading-only step, four sittings, 2026-12-07. Start `date -u` **12:33:06 UTC**; first sitting closed
+Reading-only step, five sittings, 2026-12-07. Start `date -u` **12:33:06 UTC**; first sitting closed
 13:05:49 UTC; resumed 13:06:48 UTC; third sitting 13:43:20 UTC to 14:05 UTC; fourth sitting 14:04:37 UTC
-to 14:20 UTC (closed at the continuation's wall-clock mark; no measured account of a tail-position check
-group was found, so the time went into the one remaining head-field procedure and a deeper pass). Close
-time and the reading total are in the note's reading record
+to 14:20 UTC; fifth sitting 14:15 UTC to 14:22 UTC, when the continuation's stop rule (110 minutes after
+12:32 UTC) fell due (no measured account of a tail-position check group was found, so the time went into
+the one remaining head-field procedure, a deeper pass, and the registry that such a head is allocated
+from). Close time and the reading total are in the note's reading record
 and in `results/gather_2277_20261207/RECEIPT.json`, both taken from `date -u`. Nothing was run: no
 test, script, score, simulation, fit, family narrowing or key; no eye input file was opened, hashed,
 searched or measured; no arithmetic at 83, 1,027, the window lengths or the panel counts. No shared
@@ -21,11 +22,12 @@ S2275-8/9/37 (1931, 1939 and 1991 field manuals), 2191's Burke *It Wasn't All Ma
 "found, not read" note on *Radioman 3 & 2* (1950 edition, lending-restricted, HTTP 401 — this step
 reads the body for the first time from the 1964 edition, and says so).
 
-Counts for the journal line: **20 sources read / 25 information rows / 13 ideas**. The information
+Counts for the journal line: **21 sources read / 25 information rows / 14 ideas**. The information
 table is at the 25-item cap, so earlier rows were merged:
 F2277-4 into -3, -5 into -1, -7 into -6, -10 into -8, -15 into -13, -16 into -12, -22 into -21, 
-F2277-2 into -28, F2277-13 into -30, and in the fourth sitting F2277-27 into F2277-18 (to make room for
-F2277-35, the amateur radiogram check). Row IDs are not consecutive by
+F2277-2 into -28, F2277-13 into -30, in the fourth sitting F2277-27 into F2277-18 (to make room for
+F2277-35, the amateur radiogram check), and the fifth sitting added no new row — it extended F2277-33 with
+the WMO-No. 9 Volume C1 registry (S2277-21), so the count stays at 25. Row IDs are not consecutive by
 design; the earlier numbering and wording are in git and in
 `results/gather_2277_20261207/session1_note_backup.md`.
 
@@ -36,10 +38,11 @@ index **404** (13:31). One body discarded as unreadable: Japanese Monograph 118 
 1,145,415,409 B, over the scratch cap, no text layer). Third sitting: the guessed ARRL radiogram-form
 URL returned **HTTP 200 with a 9,771-byte GIF**; the fourth sitting reached the same field through the
 NTS manual itself (S2277-20), so it is no longer an unread lead;
-WMO-No. 9 Volume C1 (the published catalogue of every legal heading) and WMO-No. 386 Volume II
-(monitoring statistics) were met as references and not opened.
+WMO-No. 386 Volume II (monitoring statistics) was met as a reference and not opened; WMO-No. 9 Volume C1
+was first met as a reference, then its Annex I (the location-indicator registry) was read in the fifth
+sitting and is counted (S2277-21), while its Parts A and B (the per-centre bulletin lists) were not opened.
 
-**Two-sentence summary for the ledger.** I read twenty public documents on where a real message
+**Two-sentence summary for the ledger.** I read twenty-one public documents on where a real message
 service puts a check, what subset it covers, and what a head-only label actually bought when traffic
 analysts measured it — the ACP 12x/131 procedure family and the ships' call-sign book, the 1929 US
 Navy communication instructions, a 1943 US Navy communication-security pamphlet, a 1964 US Navy
@@ -62,7 +65,10 @@ declared gap. The amateur radiogram is the one head field read here that a body 
 check is a count of text groups under one declared convention, prefixed by a class letter (`ARL`),
 repaired only by appending the corrected value (`13/12`), verified by a challenge and the first initials
 of each group, and admitted to run "open loop" with "seldom direct feedback" — a copy check, not a
-proof of who sent anything.
+proof of who sent anything. The registry that such a head value is drawn from turned out to hold entries
+that are ships' call signs and one that is kept as "Former MIKE" after its referent changed, and the whole
+allocation scheme was retired at the end of 2024 rather than repaired — so a constant head value is a
+filing entry that need not be true of anything present.
 
 | ID | Idea | Predicted glyph observation | Cost | Status |
 |---|---|---|---|---|
@@ -79,3 +85,4 @@ proof of who sent anything.
 | I2277-11 | No tail twin, so no declared family: because a real network forces a tail modifier before one head serves two bodies, nine bodies under one head are not additions or corrections of one another. | No pair of bodies is a near-duplicate after relabelling, and the shared opening is the only run common to all nine; an amended single text would leave several long pairwise copies. | Pairwise longest shared relabelled run over all pairs; unevaluated. | unrun |
 | I2277-12 | Count behind a class letter: if the shared run is a check by count of the documented kind (F2277-35, F2277-18), the constant is the class part and the varying part is the count, as `ARL 12` splits. | The shared run occupies the class slot and the next position takes several distinct values across the nine; those values track each copy's body length under one declared counting convention; no copy carries two values joined there. If the run and the next slot are both shared, the reading is a pure label. | Distinct-value count at the first non-shared position, then one length comparison per copy under one convention; formula unevaluated. | unrun |
 | I2277-13 | Repair leaves the old value visible: a field repaired in the amateur manner keeps its original and appends the correction, so a repaired head shows two numbers at one slot (F2277-35). | At the shared head boundary the run is extended by at most one or two glyphs in at most one copy, never in all nine; no copy replaces a glyph inside the run, and the distinct-value count inside the run stays one. | One position-by-position distinct-value count over the run and its two following positions; formula unevaluated. | unrun |
+| I2277-14 | The entry outlives its referent: a registry allocation of the CCCC kind can name a mobile unit, keep a superseded name, and be withdrawn wholesale without the traffic changing (F2277-33's annex), so the shared opening would be a filing value carrying nothing about the copy it fronts. | The shared run's value independent of every copy-level quantity — body length, the copy's label-frequency profile, how much its interior differs from the other eight — while the first differing position does track the copy; and the shared value not recoverable from any body's own material. | For each copy one distribution distance between its interior labels and the other eight, compared with the head value; formula with nine terms, unevaluated. | unrun |
