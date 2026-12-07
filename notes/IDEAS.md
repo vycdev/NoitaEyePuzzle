@@ -1,6 +1,6 @@
 <!-- Step 2274 rows, lane 1, 2026-12-07. Reading only: no test, score, fit or measurement was run. -->
 
-**Daily summary, 2026-12-07 (step 2274, lane 1).** I read forty-nine public pages about how books,
+**Daily summary, 2026-12-07 (step 2274, lane 1).** I read fifty public pages about how books,
 documents and chants come to be known by their opening words, and about the indexes that list texts
 that way, covering a manuscript-description standard, an incunabula glossary, an English verse index, the
 Latin incipit index, the chant databases and a hymn-revision project, the canon-law citation rule, the
@@ -86,7 +86,7 @@ keyed to producer or rank, never a sentence of the message.**
 # Step 2274 — texts known by their opening words: incipit, index, and the title that is not a message
 
 Reading only. Full note with links, quotations and read scope: [GATHER_2274](gather/GATHER_2274.md); receipts in
-`results/gather_2274_20261207/`. **49 source rows, 25 counted information items (of 66 numbered rows), 18 unrun
+`results/gather_2274_20261207/`. **50 source rows, 25 counted information items (of 66 numbered rows), 18 unrun
 ideas**; 18 idea rows and 18 question rows below. Measured wall-clock reading about 86 minutes over four sittings (10:23–10:45,
 10:52–11:28, 11:38–11:52 and 11:52–12:06 UTC); twelve named bodies could not be fetched and are listed in the note with the
 reason (a saints'-lives incipit index whose host no longer resolves, and the register-versus-original study behind

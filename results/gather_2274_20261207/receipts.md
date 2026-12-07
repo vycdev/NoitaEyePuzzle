@@ -24,7 +24,7 @@ eye input file was opened, hashed, searched or measured.
 | **third continuation**: Pinakes, the jar label, the Liber Extra order, the Torah portion, "thus have I heard" | 11:52–12:06 |
 | note, receipts, ledger, checks (third continuation) | 12:06–12:35 |
 
-Reading measured ≈86 min across 49 source rows in four sittings (10:23–10:45, 10:52–11:28, 11:38–11:52 and
+Reading measured ≈86 min across 50 source rows in four sittings (10:23–10:45, 10:52–11:28, 11:38–11:52 and
 11:52–12:06); writing, folding and checks ≈75 min. The task's 120-minute reading floor was **not met** (86 against 120) and is
 reported as a shortfall, not padded: twelve named bodies refused or would not parse (below), the first session
 ended early, and this continuation was told to stop reading at 110 minutes from the 10:22 start.
@@ -55,7 +55,7 @@ Failures retained and reported:
 
 ## Counting
 
-- Sources read: 49 rows S2274-1…-49, all bodies actually read. Several are tertiary (Wikipedia, the 1913
+- Sources read: 50 rows S2274-1…-50, all bodies actually read. Several are tertiary (Wikipedia, the 1913
   Catholic Encyclopedia, a blog post, an exhibition page, a publisher's format documentation); one is a review
   (S2274-28). Each such use is marked in its own row.
 - Information items: 66 numbered rows F2274-1…-66 plus 3 background rows B1–B3; **25 counted** (the cap), the

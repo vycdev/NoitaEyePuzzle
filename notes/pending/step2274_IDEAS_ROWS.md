@@ -6,7 +6,7 @@
 
 Reading-only step, 2026-12-07, measured with `date -u`: start **10:22:12 UTC**; first sitting 10:23–10:45;
 continuations 10:52–11:28, 11:38–11:52 and 11:52–12:06; note and ledger to about 12:35. Measured reading is
-about **86 minutes** across 49 source rows; twelve named bodies refused or could not be parsed and are listed in the note with reasons, so the brief's 120-minute reading floor was not met and that is recorded, not padded. Nothing
+about **86 minutes** across 50 source rows; twelve named bodies refused or could not be parsed and are listed in the note with reasons, so the brief's 120-minute reading floor was not met and that is recorded, not padded. Nothing
 was run: no test, script, score, simulation, fit, family narrowing or key, and no eye input file was opened,
 hashed, searched or measured. Full note with links and quotations: `notes/gather/GATHER_2274.md`; receipts in
 `results/gather_2274_20261207/`.

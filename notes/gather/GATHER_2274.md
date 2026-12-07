@@ -4,7 +4,7 @@ Read-only gathering, lane 1, 2026-12-07. Nothing was run: no test, script, score
 narrowing or key; no eye input file was opened, hashed, searched or measured; no sum was formed from the
 eyes' own parameters. Every test named below is deferred and costed.
 
-**Five-line summary.** In this step I read forty-nine source rows on how a
+**Five-line summary.** In this step I read fifty source rows on how a
 text comes to be *known* by its opening words: the manuscript-description standard and an incunabula glossary,
 the Middle English verse index, the Latin incipit index *In Principio*, the chant catalogues, the canon-law
 citation rule, and then, in two continuations, the musical incipit code, the papal chancery's protocol, the
@@ -137,7 +137,7 @@ seal — and only the last two fit a run identical in every member.
 | **third continuation**: the first library catalogue, the jar label, the lectionary name and the class seal | 11:52 | 12:06 | Wikipedia "Pinakes", "Titulus pictus", "Decretals of Gregory IX", "Weekly Torah portion", "Thus have I heard" |
 | note, receipts, ledger and checks (third continuation) | 12:06 | 12:30 | new rows S2274-46…-50 and F2274-62…-66, ideas I2274-17/-18, counts and demotions; budget, map and tests; commit, push |
 
-Reading time measured: **about 86 minutes** of wall clock across 49 source rows. The first sitting
+Reading time measured: **about 86 minutes** of wall clock across 50 source rows. The first sitting
 (10:23–10:45) gave 22 minutes; the first continuation read from 10:52 to about 11:28 with no idle waiting;
 the second continuation read from 11:38 to 11:52; the third read from 11:52 to 12:06; the rest of the step was
 writing, the ledger and the checks. The task's 120-minute reading floor was **not met** (86 against 120) and the
