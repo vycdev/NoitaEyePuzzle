@@ -69,3 +69,15 @@ The fetched HTML, PDF and extracted text stay under `generated/gather_2274/` (ig
 because the note's quotations must remain checkable against the pages without refetching. Nothing was copied into
 `results/` except this receipt file. No scratch above 1 GiB exists, so nothing was deleted. The only bulk item is
 Ostrowski's 4.7 MB PDF; the rest are small pages.
+
+## Scratch kept and deleted
+
+`generated/gather_2274/` holds 179 files, 28 MB: the fetched pages, three PDFs, and extracted `.txt` copies. Kept
+for a named later step: the ETCSL catalogue and the Ur III catalogue transliteration (for the Sumerian index row
+and a possible comparison of index order), the Barbiero and Prodi PDFs plus their text (for the title-versus-
+opening distinction and the marginal-title seam), and the German register article (lane 1's next corner, register
+versus recipient's original). Nothing was deleted, because the total is far below the 1 GiB threshold and every
+kept file is named above; no loose cache, model or duplicate download exists. `FETCH_MANIFEST.txt` was updated by
+the first session only; the second session's six fetches are these files: `etcsl_lit.html`, `etcsl_bycat.html`,
+`etcsl_fullcat.html`, `etcsl_c011.html`, `barb_comic.pdf`/`.txt` (saved as `camb_comic.pdf`), `ora_titles.pdf`/
+`.txt`, and `de_Register_Diplomatik.html`.
