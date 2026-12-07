@@ -29,14 +29,24 @@ git-ignored `generated/gather2285/`; compact receipts are here.
 | 19:43–19:47 | routes re-tried: Gordon 2022 closed (JSTOR, MUSE, Bar-Ilan, Academia shell, S2 `CLOSED`), Sefaria OC 141:8 shell, OBP 0330 ch. 5–11 and Khan ch. 1–4 text-searched (no qere content) |
 | 19:47 | reading stops; nothing admitted |
 | after 19:47 | note, receipts and pending rows updated; artifact-budget check, commit, push |
+| 19:53:50 | continuation 3 starts (`date -u`); note, receipts and `git log -3` read first |
+| 19:55 | Sefaria **v3** API serves Shulhan Arukh OC 141 (the v2/HTML route had 403'd) → S2285-30 |
+| 19:56 | Kitzur Shulhan Arukh 24 (defective scroll) → S2285-31 |
+| 19:58–20:03 | Hebrew Wikipedia "קרי וכתיב" → S2285-32 |
+| 20:00 | JE "Masorah", Marginal Readings section, re-read for new facts (S2285-3, held) |
+| 20:04–20:07 | Ofer, JSIJ 7 (2008) review of Breuer → S2285-33 |
+| 20:07 | reading stops (`date -u`); four named gaps filled, remaining routes closed |
+| after 20:07 | note, receipts, pending rows; artifact-budget check; commit, push |
 
 Measured reading: 18:10–19:08 = **58 minutes**, 19:13–19:38 = **25 minutes**, 19:43–19:47 = **4 minutes**,
-about **87 minutes** in total, short of the 120-minute floor by about 33 minutes. The shortfall is stated in
-the note and in the pending rows; the remaining routes were paywalled, 403/503, or bot-walled, and the bodies
-still open either repeated a held fact or decided no property of the eyes.
+19:55–20:07 = **12 minutes**, about **99 minutes** in total, short of the 120-minute floor by about 21
+minutes. The shortfall is stated in the note and in the pending rows; the remaining routes were paywalled,
+403/503, bot-walled or citation-only (Ofer's Leshonenu article is cited everywhere and open nowhere), and the
+bodies still open either repeated a held fact or decided no property of the eyes.
 
-Counts: **29 sources** (S2285-1..29; eight added in the continuation), **29 information items**
-(F2285-1..29; the new facts were folded into existing rows rather than added, so the count did not rise), **8 ideas** (I2285-1..8; two added), none tested.
+Counts: **33 sources** (S2285-1..33; eight added in the first continuation, four in the third),
+**33 information items** (F2285-1..33; four added in the third), **10 ideas** (I2285-1..10; four added after
+the first session), none tested.
 
 **Clock correction.** The first continuation commit (`f21a4f243`) recorded a reading stop of 19:50 and
 about 95 minutes from an estimate, not a `date -u` reading. Clock checks at 19:26 and 19:38 showed the
@@ -98,6 +108,24 @@ the record.
 | `mc_masora.pdf/.txt` (cont., used) | 2,678,240 / 82,972 | https://books.openbookpublishers.com/10.11647/obp.0330.02.pdf |
 | `khan_v1_full.txt`, `khan_v1_ch1.pdf` (cont., no qere section) | 412,510 / 2,428,839 | https://books.openbookpublishers.com/10.11647/obp.0163.01.pdf and .02 |
 
+Continuation-3 bodies (2026-12-07, 19:55–20:07 UTC), all under `generated/gather2285/`:
+
+| File | Bytes | URL |
+| --- | --- | --- |
+| `sa_oc141_api.json` / `sa_oc141_en.json` | 11,807 / 8,470 | https://www.sefaria.org/api/v3/texts/Shulchan_Arukh%2C_Orach_Chayim.141 (source and English versions) |
+| `t_KitzurShulchanArukh.24.json` | 23,026 | https://www.sefaria.org/api/v3/texts/Kitzur_Shulchan_Arukh.24?version=english |
+| `he_qk.json` / `he_qk.txt` | 90,350 / 18,662 | https://he.wikipedia.org/wiki/קרי_וכתיב |
+| `ofer_jsij.pdf` / `ofer_jsij.txt` | 576,809 / 38,199 | http://www.biu.ac.il/JS/JSIJ/7-2008/Ofer.pdf |
+| `mb141_en.json` (fragment, not used) | 3,619 | Sefaria Mishnah Berurah 141 (English is one segment) |
+| `meg32.json` (no qere passage) | 19,069 | Sefaria Megillah 32a |
+| `je_ketib.html` (wrong id: "Kertch") | 50,045 | guessed id 9288 |
+| `tikkun.html` (product page, not counted) | 103,398 | https://www.tropetrainer.com/features/tikkun |
+| `biu_ofer.html` (publication list, no PDF) | 77,731 | https://bible.biu.ac.il/en/node/690 |
+
+Route correction: stage 8 recorded "Sefaria API 403" as a refusal. That is true of the v2 endpoint and the
+HTML page; the **v3** text API answers normally, which is how S2285-30 and -31 were reached. The refusal is
+therefore a route failure, not a closed body, and stage 9 says so.
+
 Not used or not fetched: `je_samaritan.html` (wrong id), `je_samaritan2.html` (wrong id), `bhq_preview.html`
 (metadata only), `degruyter_ch6.html` (HTTP 202, 0 bytes), `graves_tc.pdf` (403 HTML), `brill_foreword.pdf`
 (403), `tejero_sebirin.pdf` (bot-check HTML), `sefaria_*.json` (403).
@@ -150,11 +178,11 @@ text; all git-ignored, well under the 1 GiB scratch limit, and kept because they
 ## Hashes
 
 ```
-a6a6ec35b3b655593560bc7b46da70f588d6c1fe16ea16aef77debb73f5acab0  notes/gather/GATHER_2285.md
-2468f101fea7f0e6c238c90753daeb7490ce2eb79a4728c7a250eac9948bbd4d  notes/pending/step2285_IDEAS_ROWS.md
+fac81a0849cf91cfe7b40fe2fab87c7428112ae1378be74d28d9db52ee9cb9b1  notes/gather/GATHER_2285.md
+cbe209b09d2a21d410ddd221887c8607949b549fbe56d7c1b36c57730ad84b58  notes/pending/step2285_IDEAS_ROWS.md
 ```
 
-`generated/gather2285/` is 102 MB (largest file 13.1 MB); it is git-ignored and kept because it is well under
+`generated/gather2285/` is 103 MB (largest file 13.1 MB); it is git-ignored and kept because it is well under
 the 1 GiB scratch limit and contains the bodies the note cites. Nothing outside the repository was written.
 No Eye input file, private fixture, historical answer, save, game process, login, download, contact or
 external post was involved.

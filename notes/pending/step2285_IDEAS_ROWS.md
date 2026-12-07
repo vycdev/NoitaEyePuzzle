@@ -4,8 +4,9 @@ Lane 3, 2026-12-07, read-only gathering ("Two values at one place: what is writt
 one governs"). Full note: `notes/gather/GATHER_2285.md`; receipts:
 `results/gather_2285_20261207/RECEIPTS.md`. Lane 1 folds these into `notes/IDEAS.md`; this is the only
 pending file this step touched and lane 3 folded nothing. Measured with `date -u`: start **18:10:12 UTC**,
-first session stopped at 19:08; continuation **19:12:51–19:38 UTC**; continuation 2 **19:42:45–19:47 UTC**.
-Measured reading is **about 87 minutes**, short of the brief's 120-minute floor by about 33 minutes. The
+first session stopped at 19:08; continuation **19:12:51–19:38 UTC**; continuation 2 **19:42:45–19:47 UTC**;
+continuation 3 **19:53:50–20:07 UTC**. Measured reading is **about 99 minutes**, short of the brief's
+120-minute floor by about 21 minutes. The
 shortfall is recorded, not padded:
 the remaining named routes were paywalled, returned 403/503, or were bot-walled (Ofer ch. 6, Ginsburg,
 McCarthy, Zipor, Lyons, Ben-Hayyim, Graves, Tejero, Sefaria, Chabad, biblicaltraining), and the bodies still
@@ -22,8 +23,13 @@ second tradition (the Samaritan Pentateuch) and a third (the Qur'an) show the sa
 marks or with a closed list of readings, so a difference need not be marked at all and the written side is
 not always the earlier one.
 
-Final counts for the step: **29 bodies (S2285-1..29), 29 information items (F2285-1..29), 8 ideas
-(I2285-1..8), none tested**. Refusals, dated: archive.org Ginsburg 503/404; De Gruyter Ofer ch. 6 licensed;
+Final counts for the step: **33 bodies (S2285-1..33), 33 information items (F2285-1..33), 10 ideas
+(I2285-1..10), none tested**. The third continuation added the law (Shulhan Arukh OC 141:8 — write as
+written, read as read, and a reader who read the written form was banned and removed from the ark; Kitzur 24 —
+a scroll with one exchanged letter that changes the pronunciation, or altered word division, is unfit), the
+notation's own history (a bare dot that carried no value, then letters, then the margin word forced by
+pointing), and who the note is for (private copies only; some notes address the next scribe; how many notes a
+page gets depends on vacant space and the copyist's pay; one school's *qere* was another's "misleading"). Refusals, dated: archive.org Ginsburg 503/404; De Gruyter Ofer ch. 6 licensed;
 Brill foreword 403; Sefaria API 403 (Cloudflare) and the OC 141:8 HTML page a shell; Tejero PDF bot-check;
 Cambridge Genizah page JS-only; Chabad and biblicaltraining 403; Gordon, "Text-Correcting Qere" (JBL 141)
 closed on JSTOR, MUSE and Bar-Ilan, its Academia.edu copy a 5.4 KB shell and Semantic Scholar reporting
@@ -42,6 +48,8 @@ no qere content, so not counted.
 | I2285-6 | **A tradition is followed whole, not picked per place.** Ben Asher and Ben Naftali were equally authoritative, and a reader had to follow one in its entirety; mixing the "best" reading at each word was illegitimate. | Within each window, the differing positions should be resolved consistently to one side (one tradition per window), not randomly per position; a per-position mix argues against a two-tradition model. | 30 min, positions only | unrun |
 | I2285-7 | **A recorded correction may have no antecedent.** At Gen 18:22 the note asserts a reading that no manuscript, translation or scroll ever held, because a later exegete wanted the text to say something else. | If the windows' differences are such notes, the minority label should be unsupported elsewhere: it should not recur in the same structural role anywhere in the corpus, and the differing positions should sit where the plain local reading would be awkward. A genuine variant should find its minority value used elsewhere in that role. | 45 min, positions only | unrun |
 | I2285-8 | **A mark of doubt need not change the reading.** The 15 dotted words are marked in every manuscript, the dots originally cancelled, and the word is still read as written; the flag and the change are not co-located. | Differing positions should be a subset of positions flagged everywhere (identical in all copies), with the actual label change one step away from the flag; the changed label itself being the marked one argues against this. | 45 min, positions only | unrun |
+| I2285-9 | **The amount of second channel is set by room, not by need.** The number of margin notes on a codex page is conditioned by the vacant space on it (and by the copyist's pay), so how many places are marked is a property of the layout, not of the doubt. | The number of differing positions per window should track local room (proxy: local label variety/slack), not local anomaly: differences concentrate where many labels are locally interchangeable and are uncorrelated with how odd the position is. A tight difference/anomaly correlation instead argues that every second value was marked where needed. | 45 min, positions only | unrun |
+| I2285-10 | **The same second value can be normative in one school and condemned in another.** One masoretic school called its *qere* "sebirin"; another tradition registered exactly those readings as "misleading" (*u-maṭ'in*). Which value governs is then a property of the copy's school, not of the place. | The eighteen windows should split into two groups by which value they prefer at differing positions (a two-school model), with consistency inside each group; one single preferred side across all windows argues for one tradition, a random per-position choice argues against a school structure. | 45 min, positions only | unrun |
 
 ## Relation to the accepted rows
 
@@ -53,4 +61,9 @@ in the vocalization), and that the rule for which governs is purpose-dependent: 
 sense each have their own value, and the margin can also record a value that is rejected (*sebirin*) or a
 change that was never made (*tiqqun*). It also qualifies any "the written is earlier" assumption: the
 *qere* can be older than the *ketiv* (Isa 10:32/19:18; the LXX and Chronicles examples), and in L the
-masora can govern the text rather than the reverse.
+masora can govern the text rather than the reverse. The third continuation adds the legal side in the codes
+themselves (write as written, read as read; a reader who read the written form was removed from the ark; the
+scroll's fitness is judged by its letters and spacing, not by the reading) and the notation's own history: a
+dot with no value came first, the margin word exists because a written word cannot carry the reading's
+vowels, notes were allowed only in private copies, and how many a page gets depends on its vacant space and
+the copyist's pay — so the number of marked places is partly a property of the page, not of the doubt.
