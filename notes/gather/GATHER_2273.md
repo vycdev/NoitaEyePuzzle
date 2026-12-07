@@ -405,7 +405,7 @@ together so that no item states half a point.
 | F2273-21 | Numbering and layout are read as source-change evidence, and disputed | S2273-17 | 2026-12-07 | Hart: "groups of barren annal-numbers are usually recorded only when there is some change in the nature of the B chronicler's exemplar"; Bately offers quire-end and economy instead; "the evidence … from variations in annal-numbering and peculiarities of layout is at best inconclusive" | A layout mark can produce false positives, and its interpretation is contested |
 | F2273-22 | A continuation is entered unmarked in the same table; its seam is a year; later marks are colour and asterisks, and both are doubted | S2273-16 | 2026-12-07 | "he composed a continuation down to his own times, ending with … the death of the emperor Valens … at Adrianople in 378 AD"; "The portion written by Jerome himself, from 326-378"; the first letter of an entry was "colour-coded to indicate to which column of numbers … it related"; Helm's asterisk marks entries "supposedly not present in the Armenian translation … [so] added by Jerome", but "Burgess states … that these are not very accurate" | The largest join is a coordinate (326) no entry announces; the marks that do exist are colour and editorial asterisks, and are themselves unreliable |
 | F2273-23 | A chronicle can absorb quotations with no indication at all | S2273-14 | 2026-12-07 | "many instances in which Bower incorporated quotations into his text without indicating them as such, so Watt and his colleagues didn't realize that they are actually quotations"; 125 passages now marked in red | The limit case: the join is invisible even to the text's own critical editors |
-| F2273-24 | A harmony joins inside a sentence — sometimes word by word — and sews the seam with a neutral connective | S2273-18 | 2026-12-07 | A 12:6–10 alternates Mark 5:21a | Luke 8:40d,41a | Mark 5:23 | Luke 8:42a | Matt. 9:18d,19; A 45:23–28 conflates all four gospels where "some of the passages referred to contribute but one or two words"; at Matt. 2:1 the composer substitutes "the simple 'And after that'"; elsewhere the source's own opener is kept although it no longer fits — the Herod warning is "inserted most strangely between the Transfiguration and the cure of the boy demoniac, the introductory words of S. Luke, 'The same day,' being retained notwithstanding" (S2273-19) | The smallest join unit is one or two words, far below the scale of a window; a join can be smoothed by supplied filler or betrayed by a retained opener that no longer fits |
+| F2273-24 | A harmony joins inside a sentence — sometimes word by word — and sews the seam with a neutral connective | S2273-18 | 2026-12-07 | A 12:6–10 alternates Mark 5:21a | Luke 8:40d,41a | Mark 5:23 | Luke 8:42a | Matt. 9:18d,19; A 45:23–28 conflates all four gospels where "some of the passages referred to contribute but one or two words"; at Matt. 2:1 the composer substitutes "the simple 'And after that'", and Hobson notes that even the requirement of a smooth reading "is removed sometimes by the use of connectives"; elsewhere the source's own opener is kept although it no longer fits — the Herod warning is "inserted most strangely between the Transfiguration and the cure of the boy demoniac, the introductory words of S. Luke, 'The same day,' being retained notwithstanding" (S2273-19) | The smallest join unit is one or two words, far below the scale of a window; a join can be smoothed by supplied filler or betrayed by a retained opener that no longer fits |
 | F2273-25 | Incongruity and repetition are traces but not diagnostics, and a seam may need a maker's prior | S2273-18 | 2026-12-07 | A 4:10 refers forward to a saying first given at A 4:25, "the juxtaposition of two unharmonized sections"; "we have found in D … examples of almost every sort of phenomenon which are generally alleged to be present in works supposed to be compilations"; the disputed mission charge was settled by "Tatian has never elsewhere … proceeded so clumsily" | Traces can be accidental, and locating a disputed join can turn on a stylistic prior — which is what the eyes lack |
 | F2273-26 | A displacement is relative, and the seam is placed by a judgement of style | S2273-18, S2273-19 | 2026-12-07 | six passages where Zahn's order and A's differ; "the opinion of Zahn and Hill can be regarded as no more than possibly correct"; A preferred because its order "is intrinsically superior" while also explaining the others' alterations; and Hill: "it is uncertain which is really the displaced portion", with 21 displacements counted in Matthew, 20 in Mark and 10 in John but in the middle of Luke "so many that it has been found impossible to decide which parts are displaced and which are not"; "to understand all the reasons for and against a particular order of harmonisation is the work of a lifetime, and those who have arrived at that knowledge are unable to agree" | Even with every source in hand the join is under-determined: a shift has no absolute anchor, and the choice rests on a stylistic prior — what the eyes lack |
 
@@ -429,24 +429,22 @@ None of these was tested.
 ## Time
 
 Measured by `date -u`; the clock was checked at 09:58:56 (start), 10:06, 10:12, 10:16, 10:20, 10:25, 10:30,
-10:38, 10:45, 10:53, 11:00, 11:05 and 11:15.
+10:38, 10:45, 10:53, 11:00, 11:05, 11:10 and 11:12 (end of reading).
 
 | segment | UTC | minutes |
 | --- | --- | --- |
 | start; duplicate screen of `notes/` and the four neighbour notes | 09:58:56 – 10:06 | 7 (screen) |
-| stages 1–5, reading with a checkpoint note after each | 10:06 – 10:30 | 24 |
-| continued reading of the same bodies (Hogg's introduction and Sections I–VIII, Hill's introduction and
-  Appendix notes, Hobson chs I–VIII, Bately section I, Jerome preface, Budaragina, *Manipulus* pages, Poirier,
-  BMCR) with the note edited as facts arrived | 10:30 – 11:15 | 45 (≈35 reading after edits) |
-| quote verification against the saved files, and the first-hand reading of the composed text | — | ≈15 |
-| **reading total** | | **≈ 81** |
-| writing the note, receipts and pending rows | 11:15 – 11:40 | 25 |
+| stages 1–5, reading with a one-line checkpoint after each | 10:06 – 10:30 | 24 |
+| continued reading (Hogg's introduction, Sections I–XI and LII first-hand, Hill's introduction and Appendix notes, Hobson chs I–VIII, Bately section I, Jerome preface, Budaragina, the *Manipulus* pages and lemmas, Poirier, BMCR), with the note edited as facts arrived | 10:30 – 11:10 | 40 (≈30 reading after edits) |
+| quotation checks against the saved files | inside the above | ≈10 |
+| **reading total** | | **≈ 71** |
+| writing the note, receipts and pending rows | 11:10 – 11:40 | 30 |
 
-The reading came in **below the task's 120-minute floor** (about 81 minutes, of which 7 are the screen). The
-five stages were completed in 24 minutes because each body was read once, whole, rather than sampled; the
-remaining time went on first-hand checking of the composed text, on verifying every quotation against the
-saved file, and on the note itself. This is recorded rather than padded: no body was re-read merely to fill
-the clock. The three-hour limit was not approached.
+The reading came in **below the task's 120-minute floor**: about 71 minutes of reading (including the 7-minute
+screen) inside a 102-minute step. The five stages were completed in 24 minutes because each body was read once,
+whole, rather than sampled, and the rest of the time went on first-hand reading of the composed text, on
+checking every quotation against the saved file, and on the note. This is recorded rather than padded: no body
+was re-read only to fill the clock, and the three-hour limit was not approached.
 
 ## Limits
 

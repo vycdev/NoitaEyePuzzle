@@ -60,12 +60,13 @@ Efforts were polite: a generic user-agent, a handful of requests per host, no re
 | segment | UTC | minutes |
 | --- | --- | --- |
 | start and duplicate screen | 09:58:56 – 10:06 | 7 (screen) |
-| stages 1–5 first reading pass | 10:06 – 10:30 | 24 |
-| deeper reading of the same bodies and the seam-reconstruction study | 10:30 – 11:50 | 80 |
-| quote verification against the saved files | 11:50 – 12:05 | 15 |
-| writing note, pending rows and receipts | 12:05 – 12:40 | 35 |
+| stages 1–5, read with a checkpoint after each | 10:06 – 10:30 | 24 |
+| continued reading and first-hand reading of the composed text | 10:30 – 11:10 | 40 (≈30 after edits) |
+| writing note, pending rows and receipts | 11:10 – 11:40 | 30 |
 
-Reading ≈ 119 minutes; writing ≈ 35 minutes; total inside the three-hour limit (hard stop 12:58 UTC).
+Reading ≈ 71 minutes (including the 7-minute screen), writing ≈ 30 minutes. **The 120-minute reading floor was
+not reached**; the note's Time section records this rather than padding it. Total step ≈ 102 minutes, well
+inside the three-hour limit.
 
 ## 5. Controls observed
 
