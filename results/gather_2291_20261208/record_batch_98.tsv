@@ -1,0 +1,98 @@
+T000-C001	2026-10-26	claim	For a normalized full83-cycle with one fixed exceptional off-top transposition and at most26 ordinary slots, consecutive-return endpoint reachability plus disjoint-clause slot packing excludes2592of3321exceptional pairs;729remain unresolved.
+T000-C002	2026-10-26	claim	The relaxed consecutive-return endpoint-cover question is completely classified:2592 exceptional pairs cannot be covered by26ordinary slots; every remaining729pair has an explicit26-or-fewer-slot cover.
+T000-C003	2026-10-26	claim	For729 baseline surviving exceptional pairs, exact rational weighted-coverage certificates give pair-specific exception-event lower bounds between87and127 of1036outputs; combine with independently reviewed universal88bound.
+T000-C004	2026-10-26	claim	Given the three explicit plaintext-window alignments, full-message independent-card reachability reduces the35 endpoint candidates to five action-domain fixed points: (1,80),(1,81),(1,82),(2,81),(2,82).
+T000-C005	2026-10-26	claim	Under corrected29/29/17transition-window assumptions, the full-cycle one-exception model has only one surviving pair after exact single-card action and state propagation: normalized off-top positions(1,82).
+T000-C006	2026-10-26	claim	The corrected29/29/17transition-window assumptions exclude every M002 key, allowing arbitrary independent starting decks and no26-slot alphabet bound. The35possible fixed exceptional pairs reduce to(1,82), and all4exhaustive exception/nonexception boundary branches for that pair fail exact necessary card-trajectory constraints.
+T001-C001	2026-10-26	claim	All six frozen small-deck M002 fixtures admit alternative keys with different plaintext equality patterns, despite complete enumeration including the planted key; a20-symbol planted alignment does not make any fixture unique.
+T001-C002	2026-10-26	claim	The fresh-state bit-vector encoder agrees with complete small-deck key enumeration and uniquely recovers the frozen11-card planted key; the frozen83-card planted case remains UNKNOWN within120seconds even with its exception pair supplied.
+T001-C003	2026-10-26	claim	Rotating coordinates uniquely recover the17-card planted key with unknown exception pair within105seconds, improving on the physical-coordinate timeout. The83-card known-pair fixture still returns UNKNOWN within120seconds.
+T001-C004	2026-10-26	claim	With independent initial decks and no plaintext-alphabet bound, M001 has an explicit identity-base key reproducing the full canonical corpus while satisfying the corrected primary29-action E4/W4 equality. Therefore the original all-base exclusion cannot be extended to that corrected hypothesis.
+T001-C005	2026-10-26	claim	For pair(1,82) under corrected primary E4/W4/E5 common action words, incoming actions W4[71] and E5[69] have equal exception status, opposite to E4[68].
+T001-C006	2026-10-26	claim	For a base fixing top, the corrected W1 repeated-word hypothesis forces at least one non-top cycle with length not dividing60 (hence length at least7), and at least4 distinct ordinary slots on that cycle.
+T001-C007	2026-10-26	claim	A base whose top orbit has length82 and whose remaining position is fixed cannot fit the corrected three action windows with one fixed off-top exception and arbitrary ordinary top swaps, under the stated model conventions.
+T001-C008	2026-10-26	claim	For all five base cycle shapes with top-orbit length80 or81, every fixed off-top exception pair fails the corrected three action alignments, allowing independent decks and unrestricted ordinary alphabets.
+T001-C009	2026-10-26	claim	All 12 normalized base shapes with top-orbit length 78 or 79 are excluded under the corrected 29/29/17 shared-action hypotheses, with one fixed off-top exception, independent decks and no ordinary-alphabet bound.
+T002-C001	2026-10-26	claim	For the canonical nine messages and M002 with at most26 ordinary slots, at least88 exceptional off-top events are necessary. This uses per-message capacity and parity only; it does not assume shared starting decks, fixed exceptional pair, or plaintext equality.
+T002-C002	2026-10-26	claim	The alignment-free interval-capacity relaxation, including the necessary contamination rule for intervals ending at exceptional events, has exact minimum88 exceptional events on the canonical corpus. Interval timing alone therefore cannot improve T002-C001.
+T002-C003	2026-10-26	claim	With at most26 ordinary slots, the exact count/parity relaxation requires at least27,48,66,76,86,88 exceptions for top-orbit lengths40,50,60,70,80,83 respectively; it yields no positive bound for lengths1..28. A local histogram rule forces at least one exception inside one explicit81–90-event window per message, but gives weak localization.
+T002-C004	2026-10-26	claim	Of729 full83-cycle exceptional pairs surviving unconditional endpoint-slot coverage, only322 survive the E4[68:98]=W4[71:101] plaintext hypothesis. Adding E4[68:98]=E5[69:99] and W1[34:52]=W1[64:82] leaves35 pairs: adjacent(a,a+1) for1<=a<=7, or b-a>=75 with1<=a<b<=82.
+T002-C005	2026-10-26	claim	The single plaintext-action equality W1[38]=W1[68] restricts a fixed off-top exceptional pair under the full83-cycle model to exactly35 necessary possibilities: (a,a+1) for1<=a<=7 or b-a>=75. This endpoint screen requires neither the26-ordinary-slot bound nor other plaintext alignments.
+T002-C006	2026-10-26	claim	After D003 trims the first producing action from each ciphertext isomorph, the endpoint census still leaves322 pairs under E4[69:98]=W4[72:101], and35 after also imposing E4[69:98]=E5[70:99] and W1[35:52]=W1[65:82].
+T002-C007	2026-10-26	claim	Full83-cycle base plus one fixed nonzero exceptional swap is excluded even with arbitrary ordinary slot alphabet and independent initial decks, conditional only on equal actions E4[69:98]=W4[72:101]=E5[70:99] and W1[38]=W1[68].
+T002-C008	2026-10-26	claim	Full83-cycle base plus one fixed nonzero exceptional swap is excluded with arbitrary nonzero ordinary slot alphabet and independent initial decks, conditional on equal actions E4[70:97]=W4[73:100]=E5[71:98] and W1[38]=W1[68].
+T003-C001	2026-10-26	claim	Keeping the ten repeated-pattern E4/W4 plaintext alignment links, deletion of at most three singleton alignment links still excludes M001 for every base top-orbit length. Four singleton deletions can escape the specified necessary screens atL7 orL8, without establishing a valid cipher.
+T003-C002	2026-10-26	claim	The single assumed equality p_E4[68]=p_W4[71] excludes M001 whenever the top orbit has length at least12, by a12-step first-return versus nonreturn contradiction.
+T003-C003	2026-10-26	claim	A30-observation ciphertext isomorph supports a29-transition repeated-plaintext hypothesis without requiring equality of the first action. The strict E4[68:98]=W4[71:101] action assumption has a boundary contradiction for any fixed-output permutation-per-symbol cipher; this diagnoses the stronger assumption rather than excluding generalGAK.
+T001-R001	2026-10-26	review	Independent raw-corpus checks plus the already independently proved first-return lemma; no producer algorithm imported.
+T001-R002	2026-10-26	review	Independent algebraic audit of a fixed position-permutation cipher, plus direct canonical ciphertext checks. No producer screening algorithm was imported.
+T001-R003	2026-10-26	review	Direct position-permutation proof and independently generated finite controls.
+T001-R004	2026-10-26	review	Independent source and indexing audit of exhaustive branch coverage, state-link meaning and bitset transition formulas; results inspected without rerunning the producer algorithm.
+T003-R001	2026-10-26	review	Direct source-position proof, independent materialized permutation enumeration, and source-code prior-art audit.
+T003-R002	2026-10-26	review	Enumerated explicit physical ordinary/exception instructions independently. Exhaustive tiny action strings; compared all real saved cost cells; rebuilt raw gap histogram and checked each packing certificate.
+T003-R003	2026-10-26	review	Independent raw equality-position scan, complete near-maximum subset enumeration instead of parity DP, and direct schedule verification without solver/flow imports.
+T003-R004	2026-10-26	review	Independent reconstruction of weighted level sets, exact integer multiplier arithmetic, exhaustive tiny coverage oracle, random layer checks, and analytic touch/event counting.
+T003-R005	2026-10-26	review	Independent adjacency traversal for plaintext classes, direct raw previous-occurrence scans, literal set intersections, exact weighted array reconstruction, and explicit cover verification.
+T003-R006	2026-10-26	review	Independent literal position/action transition table, boolean-state forward/backward traversal, grouped action-support edges and alternate card visitation order.
+T003-R007	2026-10-26	review	Independent mathematical audit of boundary invariant, raw index checks, direct primary-source comparison and elementary counterexample.
+T003-R008	2026-10-26	review	Independent literal transition relation, boolean forward/backward position support, explicit label-correspondence links and alternative card visitation order.
+T003-R009	2026-10-26	review	Independent explicit action transitions, reusing separately audited reviewer E002 implementation; producer automaton not imported.
+T003-R010	2026-10-26	review	Independent literal-transition boolean state engine, own corrected prior fixedpoint, exhaustive four-way branch split; producer branch/state algorithms not imported.
+T003-R011	2026-10-26	review	Literal full83-card list replay, no producer code imported.
+T003-R012	2026-10-26	review	AST equality against reviewed source functions, independent manifest/import/config inspection, isolated packaged controls, corrupted-data subprocess test, README and driver review; producer full-run output inspected.
+T003-R013	2026-10-26	review	Independent literal full-deck identities plus phase graph rebuilt from raw indices, without importing producer.
+T003-R014	2026-10-26	review	Fresh independent literal-transition boolean card/action engine across all35 initial pairs and exhaustive remaining boundary branches, with only29/29/1 contexts.
+T003-R015	2026-10-26	review	Independent literal mixed-base transition table and explicit endpoint enumeration, reviewed boolean state engine with fresh domains; producer dynamics not imported.
+T003-R016	2026-10-26	review	Independent literal base/action tables, all16605 endpoint rows, fresh boolean trajectory/branch engine; generic lemma mathematical proof and exhaustive tiny controls.
+T003-R017	2026-10-26	review	Fresh independent literal-transition boolean card/action engine across all35 initial pairs and exhaustive remaining boundary branches, with only27/27/1 contexts.
+T003-R018	2026-10-26	review	Independent literal base/action tables, all39852 endpoint rows, fresh boolean trajectory/branch engine; generic lemma mathematical proof and exhaustive tiny controls.
+T003-R019	2026-10-26	review	Final-config AST/hash/import comparison, isolated packaged controls, corrupted-data and Python-O subprocess rejection; observed complete producer run.
+T000-E001	2026-10-26	experiment	For a fixed exceptional pair (a,b), what endpoint slots and minimum exceptional touches can explain each consecutive same-card return gap? Can this restrict the pair or ordinary alphabet without plaintext alignments?
+T000-E002	2026-10-26	experiment	Which exceptional pairs admit any26-slot cover of all observed return endpoint clauses?
+T000-E003	2026-10-26	experiment	What fixed-pair lower bounds on total exceptional events follow from minimum tracked-card touches and a common26-slot alphabet?
+T000-E004	2026-10-26	experiment	Do full-message single-card trajectories with shared plaintext action domains exclude the remaining conditional exceptional pairs?
+T000-E005	2026-10-26	experiment	Does positional correspondence between cards emitted during repeated plaintext windows eliminate the five remaining action-domain fixed points?
+T000-E006	2026-10-26	experiment	Which fixed exceptional pairs survive action/state propagation under the corrected29/29/17-action interpretation of the observed isomorphs?
+T000-E007	2026-10-26	experiment	Can a bounded permutation search recover a common starting deck for the sole corrected pair(1,82), with26ordinary slots and the corrected alignments?
+T000-E008	2026-10-26	experiment	Does exhaustive exception/nonexception branching at aligned-word boundaries strengthen corrected card-state propagation for pair(1,82)?
+T000-E009	2026-10-26	experiment	Can the complete corrected exclusion be reproduced from a small self-contained standard-library package?
+T000-E010	2026-10-26	experiment	Does the remaining top-fixed M001 branch survive when the82hidden positions form one cycle?
+T001-E001	2026-10-26	experiment	Can complete small-deck enumeration recover planted M002 keys, and does a recovered fit identify the original key or only an equivalent instruction stream?
+T001-E002	2026-10-26	experiment	Can an exact card-position SMT encoding recover M002 witnesses with unknown initial deck and exception pair, agreeing with small-deck exhaustive controls and scaling to larger planted instances?
+T001-E003	2026-10-26	experiment	Does a frame rotating with the full-cycle base improve exact recovery while preserving the card-position model?
+T001-E004	2026-10-26	experiment	Does the corrected 29-action primary alignment admit a full M001 key with the top fixed by its base?
+T001-E005	2026-10-26	experiment	Can exact rotating-coordinate SMT recover a real-corpus M002 key for the surviving fixed pair(1,82) under corrected action alignments?
+T001-E006	2026-10-26	experiment	Does the preceding-output position force opposite exception status at the corrected primary alignment boundaries for the surviving pair(1,82)?
+T001-E007	2026-10-26	experiment	Do corrected three-context power constraints exclude or lower-bound the plaintext-slot count of arbitrary bases fixing top?
+T001-E008	2026-10-26	experiment	Does the nearest mixed-cycle base, R=(0..81) with82 fixed, survive corrected shared-action constraints with one arbitrary off-top exception?
+T001-E009	2026-10-26	experiment	Do the five base cycle shapes with top-orbit length81 or80 survive the corrected repeated-action hypotheses?
+T001-E010	2026-10-26	experiment	Do all12 remaining base cycle shapes with top-orbit length79 or78 survive the corrected three shared-action hypotheses?
+T002-E001	2026-10-26	experiment	Can interval timing and exception-endpoint consistency strengthen the audited87-event bound for26 ordinary slots?
+T002-E002	2026-10-26	experiment	Which contiguous regions necessarily contain exceptions, and how does the exact count/parity bound vary with arbitrary top-orbit length?
+T002-E003	2026-10-26	experiment	Under explicit same-plaintext window hypotheses, which fixed exceptional pairs retain any26-ordinary-slot cover of all return endpoint requirements?
+T002-E004	2026-10-26	experiment	What is the smallest subset of the78 published position-level plaintext links sufficient to reproduce the35-pair necessary endpoint census?
+T002-E005	2026-10-26	experiment	Recompute conditional endpoint pair census under D003 boundary-trimmed action alignments.
+T002-E006	2026-10-26	experiment	For corrected-context surviving pair(1,82), do shared action choices, exact2-step output constraints and forced previous-card touches tighten or refute timing feasibility?
+T002-E007	2026-10-26	experiment	Can fewer corrected plaintext contexts exclude the full-cycle base plus one fixed off-top exception?
+T002-E008	2026-10-26	experiment	Can the two long equal-action contexts be shortened while preserving complete conditional exclusion?
+T003-E001	2026-10-26	experiment	Audit precise reversibility and no-doubles conditions, and whether inspected prior searches already exactly excluded this one-exception family.
+T003-E002	2026-10-26	experiment	Independent audit of fixed-pair return reachability and the 2592 pair exclusions in T000-C001.
+T003-E003	2026-10-26	experiment	For each top-orbit length, what is the minimum number of the30 E4/W4 plaintext correspondence links that must be dropped before all specified necessary screens stop excluding M001?
+T003-E004	2026-10-26	experiment	Independently verify the88-exception lower bound and the matching relaxation schedules without importing the producer DP, flow or optimizer.
+T003-E005	2026-10-26	experiment	Independently verify every saved weighted-touch rational certificate and the physical exception-event interpretation.
+T003-E006	2026-10-26	experiment	Independently audit aligned endpoint intersections, weighted class arrays and conditional729->322->35 exceptional-pair census.
+T003-E007	2026-10-26	experiment	Independently verify whole-message single-card arc consistency classification of the35 conditional exceptional pairs.
+T003-E008	2026-10-26	experiment	Audit the newly noticed pre-word boundary contradiction and correct interpretation of ciphertext isomorph windows versus plaintext action windows.
+T003-E009	2026-10-26	experiment	Independently verify corrected29/29/17 action and card-position propagation:35 pairs to one(1,82) survivor.
+T003-E010	2026-10-26	experiment	Independently verify the single-link gap8/9 localization to35 fixed exceptional pairs.
+T003-E011	2026-10-26	experiment	Independently reproduce all four boundary-action branches for the corrected full-cycle fixed-exception model.
+T003-E012	2026-10-26	experiment	Independently replay the full-corpus identity-base M001 witness under corrected primary29-action equality.
+T003-E013	2026-10-26	experiment	Audit bounded prior art for the corrected fullcycle/one-exception exclusion and independently compare canonical ciphertext to both archived representations.
+T003-E014	2026-10-26	experiment	Audit the standalone proof adaptation, dependency boundary, hash failure behavior and documented scope.
+T003-E015	2026-10-26	experiment	Independently verify the corrected fixed-top necessary cycle/slot restriction from five raw returns and two shared actions.
+T003-E016	2026-10-26	experiment	Independently check the compressed conditional exclusion using two29-action blocks and only W1[38]=W1[68].
+T003-E017	2026-10-26	experiment	Independently audit the top82cycle plus one fixed position conditional exclusion.
+T003-E018	2026-10-26	experiment	Independently audit the generic previous-output boundary lemma and five explicit80/81 top-cycle shapes; check report scope.
+T003-E019	2026-10-26	experiment	Independently replay final27/27/1 compressed M002 exclusion from fresh domains.
+T003-E020	2026-10-26	experiment	Independently audit all12 completed top79/78 cycle shapes and the conjugacy coverage claim.
+T003-E021	2026-10-26	experiment	Audit final portable verifier update to reviewed27/27/1 specs and explicit optimized-Python rejection.
