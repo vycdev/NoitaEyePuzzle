@@ -31,8 +31,9 @@ All times are `date -u` readings, not file times.
 | ~22:47 | 3 Swapper | TrueAchievements walkthrough; official site; Eurogamer and PC Gamer reviews; cheatbook Swapper (Memory Log state order); Steam discussion search for three queries (no result rows) |
 | ~22:52 | 2 ESA | Destructoid launch review through the 2021 Wayback capture — **corrects F2290-2's scope** (a launch-window review did name the cipher) |
 | ~22:57 | refusals | Grouvee, MobyGames credits (both games), direct TV Tropes, mastodon.social, Korean NamuWiki and its Wayback check, GameFAQs ESA, the old `blogblog` category, one Wayback CDX outage |
-| ~23:05 | note | Third-session edits: sources 74–90, F2290-32…-34, F2290-2 corrected, seven rows extended, I2290-9, counts, summary, background |
-| ~23:15 | checks | Manifest regenerated, quotes appended, budget check, research map, commit and push |
+| ~22:57 | refusals | Grouvee, MobyGames credits (both games), direct TV Tropes, mastodon.social, Korean NamuWiki and its Wayback check, GameFAQs ESA, the old `blogblog` category, the live Facepalm blog, one Wayback CDX outage |
+| ~23:00 | note | Third-session edits: sources 74–90, F2290-32…-34, F2290-2 corrected, eight rows extended, I2290-9, counts, summary, background |
+| ~23:02 | checks | Manifest regenerated (452 files, 22.7 MB), quotes appended, budget PASS, research map PASS, commit and push `1a6a40064` |
 
 ## Reading and writing
 
@@ -52,14 +53,14 @@ of the 2015 podcast audio, and any 2024–25 maker statement on the pillars — 
 published as audio, and no developer replies appear in the ten pillar and achievement threads checked). No page was opened
 to fill the clock.
 
-**Session 3** (22:33–23:15 UTC) started from the committed note and read only bodies not already listed: a developer-joined
+**Session 3** (22:33–23:00 UTC) started from the committed note and read only bodies not already listed: a developer-joined
 Let's Play, TV Tropes' character page, two cheat compilations, four further Steam threads, a 2016 review and its 2022
 counterpart, the makers' official pages, the 2023 Mastodon status, the two 2026 *Below the Surface* posts, the Eurogamer and
-PC Gamer reviews, and a launch-window Destructoid review through Wayback; it also tried and dated eight refusals. That is
-about **36 minutes of reading** (22:34–23:10), bringing the step's measured reading to roughly **92 minutes**. The
-continuation's 110-minute wall-clock target was not reached before writing began; the last routes tried (NamuWiki via
-Wayback, GameFAQs, Steam achievement names, Kloonigames search, the "array of strings" phrase) returned refusals or nothing
-new, and no page was opened merely to fill the clock.
+PC Gamer reviews, and a launch-window Destructoid review through Wayback; it also tried and dated nine refusals. That is
+about **22 minutes of reading** (22:34–22:56), bringing the step's measured reading to roughly **78 minutes**. The
+continuation's 110-minute wall-clock target was not reached; the last routes tried (the Facepalm blog live and via Wayback,
+NamuWiki via Wayback, GameFAQs, Steam achievement names, Kloonigames search, the "array of strings" phrase) returned
+refusals or nothing new, and no page was opened merely to fill the clock.
 
 All fetched bodies stay under `generated/gather_2290/` (about 20 MB); nothing exceeded the 1 GiB deletion threshold, so
 nothing was deleted.
