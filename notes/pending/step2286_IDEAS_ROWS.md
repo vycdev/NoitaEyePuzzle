@@ -1,7 +1,7 @@
 # Pending rows from step 2286 (lane 2) — for lane 1 to fold into `notes/IDEAS.md`
 
 Step 2286, lane 2, 2026-12-07. Gathering only; nothing tested. Full note: `notes/gather/GATHER_2286.md`.
-Counts (four sittings): 31 sources (S2286-1…31), 46 information rows (F2286-1…46), **0 new ideas** (reason below).
+Counts (five sittings): 35 sources (S2286-1…35), 54 information rows (F2286-1…54), **0 new ideas** (reason below).
 Nothing was tested; no eye input was opened, hashed or measured; no arithmetic was done at an eye parameter.
 
 ## Two-sentence plain-English summary
@@ -37,6 +37,10 @@ by fitting the letters already placed in the key square. Its limits are equally 
 every criterion and still not be workable, on a continuous-key cipher a single dropped symbol destroys the
 alignment so only exact procedural copies are usable, and the services that knew all this abolished the
 fixed opening altogether.
+The fifth sitting adds a depth made inside one long message, whose overlap length was read as a prime machine
+cycle, the finding that the machine built to look for more such depths returned only three or four, and two
+procedural facts: the crib search belonged to the section registrar, and partial readings were completed from
+a pooled "ideal code book" published during the war.
 
 ## Tier 1 rows (no test run)
 
@@ -66,6 +70,17 @@ fixed opening altogether.
 | 2286 / 8 | Identical text repeated across different systems lets several recipherments be recovered in parallel, and homophone sets be reduced by parallel passages | A contemporary report states it from the solver's side | Read | **GATHERED** | I-120: Stalin order repeated across networks → "recipherments of numerous systems … recovered in parallel"; "common denominator … parallel passages enciphered in different ways" |
 | 2286 / 9 | Dummies defeat alignment even when the plaintext is known | A designer/solver says so explicitly | Read | **GATHERED** | I-118 (H 40): "owing to the dummies, it is not possible to line up the clear text with the cipher text accurately enough"; stereotypes/parallels "not compromising" |
 | 2286 / 10 | A linkage is accepted only if re-derivation reproduces the grouping; the false-line rate is measurable | A worked case prints the rates | Read | **GATHERED** | I-89: E95 30% wrong lines, E89 7%, E82 2.5% |
+
+## Fifth-sitting rows (2026-12-07, 20:39–20:52 UTC)
+
+| id | hypothesis | expected observation | test | result | one numerical line |
+|---|---|---|---|---|---|
+| 2286 / 22 | A repeated passage can be aligned inside a *single* long message, and the length of the agreeing run can be read as a cycle of the generator | A worked report gives the run length and the inference drawn from it | Read | **GATHERED** | I-64: "Part of the depth was created within the same long message … a cycle … of about 1450 letters", significant because prime; 1,400 letters of pure key recovered |
+| 2286 / 23 | A purpose-built depth locator returns very few usable cases even in service | The report gives the yield | Read | **GATHERED** | I-64: Hollerith machinery "only found three or four more cases and none … furnished as much pure key as the first one" |
+| 2286 / 24 | A content crib (place names, set phrases) substitutes for depth while practice is stable, and a change of practice ends it | A solver states both | Read | **GATHERED** | I-64: small depths "but were still able to solve almost all the traffic on … place names and set phrases", until Blocknote spread and "breaking slumped" |
+| 2286 / 25 | The crib search was a registry function, not a statistic | An interrogation answer says who searched and from what | Read | **GATHERED** | I-84: "Search for cribs was made by the registrar of each language section, who kept the log books" |
+| 2286 / 26 | Partial readings were completed by a pooled "ideal code book" built from many reconstructions and captures and published centrally | A contemporary account states the pooling and publication | Read | **GATHERED** | Werther: "compilation … from the multiplicity of reconstructed and a few captured code books … proved particularly useful in filling out partial recoveries … published a number of times during the war" |
+| 2286 / 27 | A minimum depth appears as a *design restriction* on where a machine may be used | A contemporary order says so | Read | **GATHERED** | I-20: SZ 40/42 "only on Linieverkehr … because two messages in depth could be read"; Barbaraschlüssel at up to 100 in depth was "clear text" within a day or two |
 
 ## Ideas: none
 
