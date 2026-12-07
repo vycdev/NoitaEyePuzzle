@@ -1,31 +1,28 @@
 <!-- Step 2281 rows, lane 1, 2026-12-07. Reading only: no test, score, fit or measurement was run. -->
 
-**Daily summary, 2026-12-07 (step 2281, lane 1).** I read forty-five public descriptions and studies of one
+**Daily summary, 2026-12-07 (step 2281, lane 1).** I read fifty-two public descriptions and studies of one
 object on which the same text is written twice, from the Greek and Roman papyri of the Judaean desert through the
-bronze military diploma to the medieval cut charter, the Spanish alphabet-cut deed, a notary's register set against
-its fair copy, the split wooden tally and a modern edition of a manuscript that holds one New Testament letter
-twice. In most of them one
-copy is closed and one is left open, the open copy is the one people read and the closed copy is the one a court
-opens, and the closed copy is often the one that survives worst because a rolled-up text is what gets lost. The
-copies are meant to differ: the kept copy often holds only the operative core, without the closing formulae, while
-the issued copy holds the formulae and the reasons, and an office copy can be made later, by other clerks, in a
-shortened form, so a small difference can be evidence of the job rather than of fraud. Which copy wins is not one
-rule, because the English counterpart rule gives precedence to the grantor's part and lets a clear mistake displace
-it, the parties may agree which piece is the original, and a copy kept back in an ark exists so that a falsified
-copy in circulation can be caught. Two later bodies sharpened this: the archival theorists say two copies count as
-two originals only when they are word-for-word identical, and then the older one is the original, while a copy made
-for an act that travels to someone belongs to the receiver and a copy made to last belongs to the maker; and on the
-alphabet-cut deed neither half is a copy, because both pieces are originals that prove themselves by fitting
-together, with the alphabet itself written large between them and cut through. Two later bodies went further: the
-cut can outlive the duplicate — letters later put two full texts on separate sheets and still jagged the top edges
-as a symbol — and the duplicate was often a picture for people who could not read either copy. Nothing readable came out of this,
-and the next test I would run is whether the differences between the matched windows sit at the ends of the windows,
-where a block of formulae would fall, using only the published positions and costing about half an hour.
+bronze military diploma to the medieval cut charter, the Spanish alphabet-cut deed, a notary's register set
+against its fair copy, the split wooden tally, a modern edition of a manuscript that holds one New Testament
+letter twice, and the rule the treaty lawyers wrote for two authentic texts that differ. In most of these objects
+one copy is closed and one is left open, the open one is the copy people read (one description says the lower
+copy was only folded, so it could be read easily, while the upper was rolled and sealed), and the closed copy is
+the one a court opens and also the one that often fails to survive. The copies are meant to differ: the kept copy
+often holds only the operative core without the closing formulae, the issued copy holds the formulae and the
+reasons, two copies can be written separately, years apart, from one register so that neither is a copy of the
+other, and a small difference is therefore evidence of the job rather than of fraud. Which copy governs is not
+one rule, since the English counterpart rule prefers the grantor's part but yields to a clear mistake, the
+parties may agree which piece is the original, on the alphabet-cut deed both halves are originals that prove
+themselves by fitting, and the modern treaty rule says two authenticated texts are equally authoritative, are
+presumed to mean the same, and are reconciled rather than ranked. Nothing readable appeared, and the next test I
+would run is whether the agreement among the matched windows is highest in an interior stretch with no copying
+direction, using only the published positions and costing about an hour.
 
-## Gathered from step 2281 (lane 1) — nine rows, all unrun
+## Gathered from step 2281 (lane 1) — ten rows, all unrun
 
 Source: `notes/gather/GATHER_2281.md` (a text written twice on one object). Reading only; none was run. Rows 1–4
-are the first sitting; rows 5–6 come from the second (15:36–16:03 UTC); rows 7–9 from the third (16:04–16:30 UTC).
+are the first sitting; rows 5–6 come from the second (15:36–16:03 UTC); rows 7–9 from the third (16:04–16:30 UTC);
+row 10 from the fourth (16:22–16:32 UTC).
 
 | ID | Hypothesis | Prediction about the published glyphs | Rough cost | Status |
 | --- | --- | --- | --- | --- |
@@ -40,10 +37,15 @@ are the first sitting; rows 5–6 come from the second (15:36–16:03 UTC); rows
 | I2281-8 | **Space or time decides which copy may be abridged.** A duplicate made to travel belongs to the receiver, an archive copy to the maker; the two are the same document only when nothing but order separates them. | No message should be systematically shorter or more formulaic: the nine bodies should be equal-length within a small band with no abbreviation gradient, which argues for nine simultaneous originals rather than a kept/issued pair. A derivable shorter copy fits a made-for-the-archive duplicate. | 30 min, published lengths only | unrun |
 
 | I2281-9 | **A devise need not sit inside the repeated passage.** The cut survives as a bare symbol after the duplicate leaves the sheet, so a device can declare the *type* of a document while nothing is repeated under it. | The shared head should not itself appear as one of the aligned windows, and window alignments should begin after it; head positions recurring inside the alignments argues the head is written text. | 25 min, published positions only | unrun |
+| I2281-10 | **Two originals from one register, neither copied from the other.** Notarial fair copies were drawn separately from an abbreviated register, years apart, and each counts as an original; only a copy of another notary's instrument is marked as a copy. If the nine were produced that way, their shared material is a core and their freedom is in the frame, with no copying direction. | Agreement across the nine is highest over an interior, operative stretch and lower at the opening and closing positions, and no single body is derivable line-parallel from another (no consistent donor in pairwise agreement). Uniform agreement along the body, or one body donating to the rest, argues for a copying chain. | 1 h, published positions only | unrun |
 
 **Cross-reference.** I2281-8 compares the nine to each other; I2281-5 asks where inside a window a difference
-falls; I2281-2 asks which side differs; I2281-9 asks whether the head stands outside the windows altogether.
-None restates another.
+falls; I2281-2 asks which side differs; I2281-9 asks whether the head stands outside the windows altogether;
+I2281-10 asks where agreement sits across all nine and whether any body is a donor. None restates another.
+
+**Pointer on I2281-2:** the upper copy is not always the later one — a Judaean marriage contract carries an
+interlinear correction in the upper text and the same phrase integrated in the lower, so the writer's check ran
+from upper to lower. The row stays unrun with that qualification.
 
 **Pointer:** I2256-15 ("split-record/tally test") predicted *unsystematic* differences for a tally reading; the
 tally's halves are complementary by construction, so I2281-6 carries the corrected signature and I2256-15 stays

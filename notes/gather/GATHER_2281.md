@@ -2,8 +2,9 @@
 
 Reading only, 2026-12-07 (lane 1). Start `date -u` **15:02:37 UTC**; a continuation session resumed at
 **15:35:42 UTC** and read twelve further bodies between 15:36 and 16:03 UTC; a third sitting resumed at
-**16:02:47 UTC** and read eleven further bodies between 16:04 and 16:19 UTC (see the closing record for the
-corrected times). Both continuations stopped short of the brief's
+**16:02:47 UTC** and read eleven further bodies between 16:04 and 16:19 UTC; a fourth sitting resumed at
+**16:20:26 UTC** and read five further bodies between 16:22 and 16:32 UTC (see the closing record for the
+corrected times). The continuations stopped short of the brief's
 120-minute floor; the shortfall, its cause and the arithmetic are recorded in the closing section rather
 than padded.
 Nothing was run: no test, script, score, simulation, fit, family narrowing or key; no Eye input file was opened, hashed, searched or measured;
@@ -12,7 +13,7 @@ or the panel counts into a formula. Reading and writing minutes, the refusals an
 closing record.
 
 **Five-line summary (plain English).**
-1. I read forty-five public descriptions and studies of a document on which the same text is written twice —
+1. I read fifty-two public descriptions and studies of a document on which the same text is written twice —
    the Greek and Roman double papyri of the Judaean desert, the Roman bronze diploma, the medieval chirograph
    and final concord, the Spanish *carta partida por abc*, a notary's register against its engrossment, the
    split tally, and a critical edition of manuscripts that contain one New Testament letter twice.
@@ -220,6 +221,65 @@ such charters from Viterbo adds the notary's own words in the subscription — "
 per alphabetum divisas scripsi" — and three domains of use (public, mercantile, *instrumentum publicum*)
 (F2281-54). The duplicate therefore *declares itself* in its text, in the same breath as the act.
 
+## What the fourth sitting added (16:22–16:32 UTC)
+
+The earlier sittings answered the question from the legal and diplomatic objects, but two things stayed open:
+they could not say which copy was written first, and they had no case of a duplicate made *without* one copy
+being copied from the other. Five bodies close both, and the last supplies a written rule for divergence.
+
+*The upper copy can be written first, and one correction can sit differently in each copy.* Czajkowski
+describes P. Yadin 18: in the upper text the phrase ἑλληνικῷ νόμῳ "has been added above the line", while in the
+lower it "is fully integrated into the main text", so "the addition likely represents a correction as the
+writer checked his work" (F2281-63). That is physical evidence for the order the blocked Doppelurkunden
+abstract argued (upper first) and against Lewis's order at F2281-8 — and it shows two copies differing by one
+correction that both carry, placed differently.
+
+*The open copy is folded, not rolled.* Koffmahn's description of Mur 20 (a ketubba): the same text twice, one
+under the other, with "ein leerer Raum von ca. 2-3 cm Breite" between them; the upper text "zusammengerollt,
+mit Papyrusfäden gebunden und versiegelt", the lower "nur zusammengefaltet ... damit er leicht nachgelesen
+werden konnte" (F2281-67). The difference of physical state is deliberate and functional: one copy is made
+hard to open, the other easy to re-read.
+
+*A duplicate need not be copied from its twin.* Miller shows that in Italian notarial practice the "munda ...
+are what we call 'originals'"; a client could commission "a series of originals"; and "if he was drawing on his
+own imbreviature the document appears as, and technically is, an original", the mark of a copy appearing only
+when a notary copies another notary's instrument (F2281-64). Two originals of one act are therefore normal,
+unmarked, and can be written years apart: the four earliest "originals" in the Libro Nero record acts of
+1198–1212 but were written after 1212, probably after 1223, and their position on the page is what betrays the
+order (F2281-64).
+
+*The maker keeps the originals.* Lateran IV's canon 38, quoted by Miller: what is written "shall be given to
+the parties in question, but the originals shall remain with the scribes, so that if a dispute arises ... the
+truth can be established from the originals" (F2281-65). Communal Perugia makes the same split explicit: the
+consuls had a copy made, "verificavano la conformità all'originale" and declared by arbitration (*lodo*) that
+it had the same value, while "L'autenticazione della copia spettava al notaio, la dichiarazione di
+equipollenza spettava ai magistrati" (F2281-66). Equivalence between two writings is a separate act by a third
+party: the scribe authenticates the copy, the magistrate declares it equal.
+
+*Two authentic texts, one meaning, reconciled.* The Vienna Convention's Article 33 states the rule that no
+historical body gave in one place: where a text is authenticated in two or more languages each "is equally
+authoritative", the terms "are presumed to have the same meaning in each authentic text", a version in another
+language is authentic "only if the treaty so provides", and where comparison "discloses a difference of
+meaning" that articles 31–32 do not remove, "the meaning which best reconciles the texts" is adopted
+(F2281-68). Divergence is not error, not fraud and not a choice between copies: it is a reading problem with a
+presumption (same meaning) and a fallback (reconcile).
+
+*The modern form keeps one original and certifies copies.* The UN Treaty Handbook defines a certified true
+copy as "an accurate duplication of an original treaty ... certified as such by the depositary", and for
+economy the depositary sends each participant two (F2281-69). That is F2281-19's "the archive replaces the
+sealed copy" carried to its end: one original, many certified copies, the certificate standing in for the
+comparison a reader cannot make. The Catalan survey gives the range of the older form: generally two copies,
+"també n'hi havia de tres i quatre", cut straight, indented or wavy, with the Nivelles municipal archive alone
+keeping "unes 65.000 cartes partides" (F2281-70).
+
+**What it changes in the answer.** The answer in short stands, with two qualifications. (i) "The sealed copy is
+the later, careless one" is a habit, not a rule: in P. Yadin 18 the upper copy carries the interlinear
+correction and the lower integrates it, so either order occurs (qualifies I2281-2 and F2281-8). (ii) A pair can
+be made twice from a third source rather than one from the other, so agreement concentrated in an operative core
+with freedom in the frame is evidence of a register, not of a copying chain (I2281-10). And the modern treaty
+rule supplies the missing general answer to "which copy governs": where both are authenticated, neither does —
+a presumption of equal meaning and a rule of reconciliation replace precedence.
+
 ## Stage 0 — duplicate screen (15:02–15:04 UTC)
 
 Screened `notes/IDEAS.md`, `notes/EYE_FACTS.md`, `notes/GATHER_SHORTLIST.md` and all `notes/gather/*.md` for
@@ -288,6 +348,12 @@ the original. None reads a duplicate written on one object. The corner was open.
 - **The Carbonetti study's five edited charters** — the analytical descriptions of external features
   (measured cut, alphabet forms) sit inside the blocked PDF and were not read; a later step with a
   working host would read pp. 215–258.
+- **Livius.org, "Res Gestae Divi Augusti"** — two candidate URLs both HTTP 404 (12,418 B error page), 16:30 UTC;
+  a page on one text inscribed twice on the Ankara temple would have given a non-legal duplicate, but no body
+  was reached. Not counted.
+- **dokumen.pub copies of Geiger's *Die Handschriften aus der Judäischen Wüste* and of Koffmahn's
+  *Doppelurkunden*** — seen only as search excerpts; these are unauthorised re-hosts, so they were not opened.
+  Koffmahn is reached only through S2281-49's quotation.
 
 ## Sources (S2281-n)
 
@@ -338,12 +404,19 @@ the original. None reads a duplicate written on one object. The corner was open.
 | S2281-43 | Edward Roberts, review of Katharina Anna Groß, *Visualisierte Gegenseitigkeit* (MGH Schriften 69, 2014), *The Medieval Review* 16.11.12: <https://scholarworks.iu.edu/journals/index.php/tmr/article/view/22824> — whole review | The survey of *Teilurkunden*: what is written across the partition, and four functions of the form |
 | S2281-44 | "Chirographs, Indentures and Final Concords (2)", medievalwritings (D. Tillotson): <https://medievalwritings.atillo.com.au/word/chirograph2.htm> — whole page | The reassembled 1272 trio and the two cuts at right angles through one word |
 | S2281-45 | Archives départementales de la Côte-d'Or, "Pour copie conforme : l'accord chirographique de 1185" (document of the month, 2020): <https://archinoe.fr/v2/site/AD21/Decouvrir/Documents_du_mois/Publications_en_2020/Fevrier_-_Pour_copie_conforme__laccord_chirographique_de_1185> — whole page | The best-described surviving pair: how closely two copies agree, where they slip, the typology of layouts, and the devise as a measured band |
+| S2281-46 | Kimberley Czajkowski, "Legal knowledge and its transmission in three marriage contracts from the Judaean desert", in *Legal Engagement* (Publications de l'ÉFR), pp. 251–270: <https://books.openedition.org/efr/9787?lang=en> — the marriage-contract overview and the P. Yadin 18 section | The three double marriage deeds, the upper copy rolled and secured, "the texts are not always identical", and the interlinear correction that survives in one copy only |
+| S2281-47 | Maureen C. Miller, "The Bishops' Books of Città di Castello in Context", *Traditio* 76 (2021), open access: <https://www.cambridge.org/core/journals/traditio/article/bishops-books-of-citta-di-castello-in-context/92D447EE02BA31C005E7DD065E516C08> — the *munda*/*imbreviature* section, the four earliest "originals", and the canon 38 passage | A duplicate made from a register without being a copy: "munda ... are what we call 'originals'", and the maker keeps the originals |
+| S2281-48 | Archivio di Stato di Perugia, "Diplomatica notarile e comunale" (teaching slides, 74 pp.): <https://www.archiviodistatoperugia.it/sites/default/files/diplomatica_notarile_e_comunale.pdf> — the copy-authentication and *lodo consolare* slides | How a copy is made equal to an original: the notary authenticates, the magistrates declare equipollence |
+| S2281-49 | de.wikipedia, "Murabbaʿat 20", quoting Elisabeth Koffmahn, *Die Doppelurkunden aus der Wüste Juda* (1968), 10–11: <https://de.wikipedia.org/wiki/Murabba%CA%BFat_20> — whole short entry (tertiary; the quoted description is Koffmahn's) | The physical form of a double ketubba: a 2–3 cm blank band, upper rolled and sealed, lower only folded "so that it could be easily read" |
+| S2281-50 | United Nations, *Treaty Handbook* (2012), glossary: <https://treaties.un.org/doc/source/publications/thb/english.pdf> — the "certified true copy" entries | The modern duplicate: one original with the depositary, certified accurate duplications issued to participants |
+| S2281-51 | ca.wikipedia, "Carta partida": <https://ca.wikipedia.org/wiki/Carta_partida> — whole entry (tertiary; its examples are cited to printed works not read) | The range of the cut charter: two, three or four copies; straight, indented or wavy cuts; the Nivelles holdings |
+| S2281-52 | *Vienna Convention on the Law of Treaties* (1969), ILC text: <https://legal.un.org/ilc/texts/instruments/english/conventions/1_1_1969.pdf> — Article 33 | The written rule for two authentic texts that differ: equal authority, presumed same meaning, reconcile |
 
 ## Information (F2281-n)
 
 Sixty-one rows in all: twenty-nine from the first sitting, seventeen added by the second sitting
-(15:36–16:05 UTC) and fifteen by the third (16:04–16:19 UTC), where pairs of one-point passages are merged
-into single rows. The brief's
+(15:36–16:05 UTC), fifteen by the third (16:04–16:19 UTC) and nine by the fourth (16:22–16:32 UTC), where
+pairs of one-point passages are merged into single rows. The brief's
 guide of about twenty-five items was already exceeded in the first sitting; the new rows are merged
 rather than split, and no row restates one of the 2278 items kept at the review or F2266-1/F2271-60.
 
@@ -410,6 +483,15 @@ rather than split, and no row restates one of the 2278 items kept at the review 
 | F2281-59 | S2281-45 | 2026-12-07 | The 1185 Dijon chirograph: "Les textes sont bien sûr identiques au mot près", and "la mise en page et les abréviations sont également très ressemblantes" — 19 lines each, line-end breaks "quasiment identiques (à deux exceptions près : la 2e et la 5e ligne du premier texte comptent une syllabe de plus ...)". To equalise the lines the scribe "ajoute parfois des abréviations en fin de ligne du deuxième texte (l. 1 : domini /dni) ou au contraire agrandi les espaces"; but the cedilla *ę* for *æ* is "utilisés assez irrégulièrement et sont souvent oubliés dans l'une ou l'autre charte" — "on peut donc s'amuser à jouer au jeu des 7 erreurs" | The best-observed pair is word-identical and differs by **line-filling adjustments and a forgotten diacritic, on either side** — so a deliberate duplicate's small differences can be mechanical (justification) and two-way, not the later errors of one careless copy. Directly qualifies I2281-2 |
 | F2281-60 | S2281-45 | 2026-12-07 | The devise is "écrite en littera longua (lettres allongées), imitées des premières lignes des privilèges pontificaux": "CYROGRAPHUM COMPOSITIONIS INTER ECCLESIAM BEATI STEPHANI ET CAPELLAM DUCIS AMEN", running margin to margin, "les premiers mots sont très serrés, puis les lettres deviennent plus larges", the last word's letters "légèrement décorées, ce qui est plutôt un procédé pour allonger la ligne qu'un acte de piété"; "le trait central servait de ligne de découpe naturelle" | The head is a **measured band in a different script**, naming the *type* and the *parties*, sized to its slot, with the cut along its own centre rule — a physical account of what a devise looks like and why it is graphically unlike the body |
 | F2281-61 | S2281-45 | 2026-12-07 | Typology: the copies may be "superposé" (same direction), "superposés antipodiques (écrits en miroir)", "divergents ou convergents", or "juxtaposés, avec devise verticale"; "La disposition superposée favorise l'identité des textes (le copiste a sous les yeux le premier texte quand il recopie le second), mais aboutit à deux objets d'aspects assez différents, puisque l'un présente la demie-devise en marge inférieure, et l'autre en marge supérieure" | **Four layouts** for one text twice on one sheet, one of them written in mirror; and the layout that guarantees agreement is also what makes the two halves look different — identity of text and difference of object go together |
+| F2281-62 | S2281-46 | 2026-12-07 | All three marriage contracts of the two archives "are double deeds, i.e. the text is written out twice on the same sheet of papyrus, and the upper text rolled up and secured. The idea was that the upper copy of the text could later be opened and checked against the lower version in order to prevent forgery, though ... the texts are not always identical"; the inner text of P. Yadin 10 and the outer text of P. Hever 65 are each lost | A plain statement of the design and its purpose from a second independent study, and a second confirmation that survival is complementary: in each pair one copy is gone |
+| F2281-63 | S2281-46 | 2026-12-07 | P. Yadin 18, the phrase ἑλληνικῷ νόμῳ: "In the upper text, this phrase has been added above the line though little can be deduced from this, since it is fully integrated into the main text in the lower portion of the document: the addition likely represents a correction as the writer checked his work" | **Physical evidence on the writing order:** a correction made in the upper copy while writing and absorbed into the lower one when it was copied — the order the blocked Doppelurkunden abstract argued, against Lewis's order at F2281-8; and a pair can differ by one shared correction placed differently |
+| F2281-64 | S2281-47 | 2026-12-07 | "These fully written out munda are what we call 'originals'"; clients could "commission notaries to copy out a series of originals"; "it was only when a notary was copying the instrument of another notary that there is any indication that the document is a copy; if he was drawing on his own imbreviature the document appears as, and technically is, an original"; the four earliest "originals" in the Libro Nero record acts of January 1198, 1203 and 1212 but were written after 1212, "most likely ... after 23 June 1223", with the later act placed at the top of the page and the earlier one "fit into the remaining space" | **A duplicate need not be copied from its twin:** two originals can be drawn separately from a register, years later, and neither is marked a copy; and page position, not date, is what reveals the writing order |
+| F2281-65 | S2281-47 | 2026-12-07 | Lateran IV, canon 38 (quoted): "Everything thus written down shall be given to the parties in question, but the originals shall remain with the scribes, so that if a dispute arises over how the judge conducted the case, the truth can be established from the originals" | The split is stated as a rule: the parties get the writing, the maker keeps the **originals**, and the kept set is what a later dispute is tried against |
+| F2281-66 | S2281-48 | 2026-12-07 | The *lodo consolare*: the copy is made by a notary "incaricato da parte dei consoli", who "verificavano la conformità all'originale e pronunciavano per 'lodo', cioè per 'arbitrato', che la copia aveva lo stesso valore dell'originale. L'autenticazione della copia spettava al notaio, la dichiarazione di equipollenza spettava ai magistrati" | Equivalence of two writings is a **separate act by a third party**: the notary authenticates the copy, the magistrate declares it equal — a two-step procedure a reader may need before a copy may be used as the original |
+| F2281-67 | S2281-49 (quoting Koffmahn 1968) | 2026-12-07 | Mur 20 (ketubba) is a Doppelurkunde, "daß derselbe Text zweimal untereinander auf ein und denselben Papyrus geschrieben wurde, u.z. so, daß zwischen den beiden Texten ein leerer Raum von ca. 2-3 cm Breite gelassen war; der obere Schrifttext wurde dann zusammengerollt, mit Papyrusfäden gebunden und versiegelt, während der untere Text nur zusammengefaltet wurde, damit er leicht nachgelesen werden konnte"; the verso carries the signatures of the couple, the witnesses and the scribe, "üblicherweise vertikal auf dem unteren Teil" | The physical asymmetry given exactly: a measured blank band separates the copies, the closed copy is **rolled** and the open one only **folded** — so the state of the sheet says which copy is meant to be read, and the signatures sit on the back of the readable one |
+| F2281-68 | S2281-52 | 2026-12-07 | Vienna Convention art. 33: authenticated in two or more languages, "the text is equally authoritative in each language, unless the treaty provides or the parties agree that, in case of divergence, a particular text shall prevail"; "A version of the treaty in a language other than one of those in which the text was authenticated shall be considered an authentic text only if the treaty so provides"; "The terms of the treaty are presumed to have the same meaning in each authentic text"; where comparison "discloses a difference of meaning" not removed by arts 31–32, "the meaning which best reconciles the texts ... shall be adopted" | **The general rule for a divergent duplicate:** equal authority, a presumption of identity, a narrow test for what counts as a second authentic copy, and reconciliation rather than precedence — the answer to "which copy governs" when the answer is neither |
+| F2281-69 | S2281-50 | 2026-12-07 | A certified true copy is "an accurate duplication of an original treaty, prepared in all authentic languages, and certified as such by the depositary"; "the Secretary-General, as depositary, normally provides only two certified true copies to each prospective participant", states making "any additional copies required to fulfil their domestic needs" | The modern end-point of F2281-19: one original, certified duplications, and a deliberate limit on how many copies are issued — the duplicate as a controlled issue, not a convenience |
+| F2281-70 | S2281-51 | 2026-12-07 | *Cartes partides* "constaven, generalment, de dues còpies. També n'hi havia de tres i quatre"; the cut "podia ... un tall recte, un tall dentat o un tall ondulat"; in Occitania and Catalonia the devise was usually letters of the alphabet; the Nivelles municipal archive keeps "unes 65.000 cartes partides"; a single half of a charter before 1060 carries the devise "PETRVS • PAULVS • GENOVEFA" | The **range** of the form: more than two copies, three cut profiles, a devise of saints' names as well as the alphabet, and the survival of one half alone — the case a reader with a single repeated passage actually holds |
 
 ## Ideas (I2281-n, all unrun)
 
@@ -424,6 +506,9 @@ rather than split, and no row restates one of the 2278 items kept at the review 
 | I2281-7 | **The closure is counted, and the count is the content.** The sealed copy's witness field is one mark per knot, a short count is a named defect, and one missing slot may be filled after the fact (F2281-50, -51). If the eyes' shared head is a closure rather than an opening, its length is fixed by a physical count, not by meaning. | Two predictions: the shared head's length repeats as a *count* somewhere else in the corpus (a run of equal length, or a number of distinct marks that equals the head's length), and where one message's head is shorter, the difference is a whole slot rather than a cut glyph. A head whose length varies without any matching count elsewhere argues it is text. | 45 min, published lengths and counts only | unrun |
 | I2281-8 | **Space or time decides which copy may be abridged.** A duplicate made to travel belongs to the receiver and an archive copy is the maker's; the two are identical only when nothing but order separates them (F2281-47, -48). If the nine are one act issued to nine recipients, none should be a compression of another. | No message should be systematically shorter or more formulaic than the rest: the nine bodies should be equal-length within a small band and show no abbreviation gradient, which argues for nine simultaneous originals rather than a kept/issued pair. A gradient — one shorter copy that the others' wording can be derived from — fits a made-for-the-archive duplicate. Distinct from I2281-5 (where *within* a window the difference lies): this compares the nine to each other. | 30 min, published lengths only | unrun |
 | I2281-9 | **A devise need not sit inside the repeated passage.** The cut survives as a bare symbol after the duplicate leaves the sheet (F2281-55), so a device can declare the *type* of a document while nothing is repeated under it. If the eyes' head is that kind of symbol, it should stand outside the eighteen aligned windows. | The shared head — glyph 66 and the positions before the first split — should not itself appear as one of the aligned windows, and the window alignments should begin after it; head positions recurring *inside* the window alignments argues the head is written text taking part in the repetition. | 25 min, published positions only | unrun |
+| I2281-10 | **Two originals from one register, neither copied from the other.** Notarial *munda* were drawn separately from an abbreviated register, years apart, and each is an original; the mark of a copy appears only for a foreign instrument (F2281-64). If the nine were produced that way, their shared material is a core and their freedom is in the frame, with no copying direction. | Agreement across the nine should be highest over an interior, operative stretch and lower in the opening and closing positions, and no single body should be derivable line-parallel from another (no consistent donor in pairwise agreement). Agreement uniform along the whole body, or one body that donates to the rest, argues for a copying chain instead. Distinct from I2281-5 (where the difference lies *within* a window) and I2281-8 (whether one body is shorter): this asks where agreement sits *across all nine* and whether a donor exists. | 1 h, published positions only | unrun |
+
+**Pointer on I2281-2.** The fourth sitting's F2281-63 gives the other order: in P. Yadin 18 the upper copy carries the interlinear correction and the lower integrates it, so "written last" is not fixed by the material. The row stays unrun with this qualification; F2281-59 already records that the best-observed pair slips both ways.
 
 **Pointer on an older row.** I2256-15 ("split-record (tally) test") predicted that a tally reading gives
 *unsystematic* differences between aligned pairs. F2281-42 shows the split tally is the opposite case —
@@ -518,3 +603,33 @@ carried by I2281-6; I2256-15 stays in the ledger unrun with this pointer, not re
   the four PDFs deleted; `results/gather_2281_20261207/receipts_continuation2.md` lists what is kept and
   why. Kept: the note, the receipts, the earlier manifests and about 3 MB of first-sitting files. Nothing
   near 1 GiB was downloaded.
+
+### Fourth sitting (resumed 16:20:26 UTC)
+
+- Prior state read first (16:20–16:22): this note, `git log -3`, the lane-1 line of `~/eyeloop/RESEARCH_STATE.md`
+  and `notes/pending/`. No source listed above was re-read.
+- **Reading 16:22–16:32 UTC (about 10 min), five bodies:** Czajkowski's ÉFR chapter (the P. Yadin overview and
+  the P. Yadin 18 passage), Miller's *Traditio* article (the *munda*/*imbreviature* section, the four earliest
+  "originals", canon 38), the Perugia archive's *Diplomatica notarile* slides (copy authentication and the
+  *lodo consolare*), the Murabbaʿat 20 description quoting Koffmahn, the UN *Treaty Handbook* glossary, and
+  Article 33 of the Vienna Convention. The Catalan *carta partida* entry was skimmed and counted (S2281-51)
+  because two of its facts — three- and four-copy charters, the Nivelles holdings — are not held elsewhere;
+  its examples are cited to printed works that were not read, and the row says so.
+- **Measured reading, fourth sitting: about 10 minutes.** Step total **about 60 minutes** (20 + 22 + 11 + 10,
+  rounded down). The continuation's own stop rule — "keep reading until 110 minutes have passed since 15:02
+  UTC" — allows at most 110 step-minutes and this session resumed at 78, so the 120-minute floor could not be
+  reached within the instruction; the shortfall is recorded, not padded. Reading returns were good this time:
+  six fetches, two refusals (one 404 pair, one search dead end), and two of the bodies changed the answer
+  (writing order, reconciliation rule).
+- **Measured writing, fourth sitting:** about 16:31–16:55 UTC for the new section, six source rows, nine
+  information rows, one idea, the pointers, the refusals and this record, plus the ledger pass. Step total
+  writing about 55 minutes.
+- **Ledger duty, third instalment:** `notes/pending/step2280_IDEAS_ROWS.md` is still present and was **not**
+  folded: 2280 has no review row in the journal (`~/eyeloop/journal.md`), the record only folds rows after a
+  review, and folding seven unreviewed ideas would put unaccepted rows in the ledger. It is left for lane 1's
+  next pass, after the 2280 review. `notes/IDEAS.md` gets this step's rows and a rewritten five-sentence daily
+  summary (the earlier summary had grown to many sentences, against the owner's five-sentence rule).
+- Scratch: `results/gather_2281_20261207/generated/s4/` holds the fetched pages and extracted texts (about
+  6 MB: the ÉFR page, the Cambridge article, the Perugia PDF, the UN Treaty Handbook, the Vienna Convention,
+  two wiki pages) with `scratch_manifest_s4.json`; nothing was deleted this sitting and nothing near 1 GiB was
+  downloaded.
