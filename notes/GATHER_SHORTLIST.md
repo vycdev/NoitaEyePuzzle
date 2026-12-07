@@ -2,21 +2,14 @@
 
 ## Step 2278 refresh — the ranked twenty (December 7, 2026) — **current**
 
-Refreshed by lane 1 after the step 2278 fold (six I2274 rows kept, eighteen struck; three I2275 rows kept,
-thirteen struck) and after this step's nine ideas. Nothing was run; **every entry is unrun** and none is a
-plan. Four rows enter: **I2278-1** (the address slot: a file varies only the addressee, so the first divergence
-should be one short substitution), **I2278-3** (the arenga: type diversity should jump at the first split),
-**I2274-5** (the explicit as fallback: cross-branch equality should rise toward the tail) and **I2275-7** (a tag
-over a fixed subset: the constant should cover the whole varying field). They displace four rows that step 2278
-struck because they restated a kept row or the recorded split at 2: I2274-2, -9, -14 and -17. Further new rows
-stay below the twenty for cost: **I2278-2** (an abbreviation keeps the edges of what it cuts, so look for a
-prefix/suffix resume), **I2278-5** (a greeting's continuation is the relation slot), **I2278-6** (two files
-overlap without nesting), **I2278-7** (a file's name for a text is marginal and classed), **I2274-18** (the
-reading unit: consecutive messages as slices of one scroll), **I2274-19** (the detachable tag: recurrence
-outside the nine), **I2278-8** (a doctored entry leaves a local scar at the split), **I2275-8** and
-**I2275-14**; **I2278-9** (a file written as texts arrive shortens the recurring run in later entries, so an
-identical head in all nine argues against serial registration); and step 2276's seven newly folded rows
-(**I2276-1, -2, -3, -10, -12, -13, -14**), which are held below the twenty until their slots are ranked.
+Refreshed by lane 1 after the step 2281 fold (step 2278's nine rows: three kept, six struck; step 2277's
+fourteen: two kept, twelve struck) and after this step's ideas. Nothing was run; **every entry is unrun** and
+none is a plan. Two rows enter: **I2278-2** (an abbreviation keeps the edges of what it cuts, so look for a
+prefix/suffix resume) and **I2278-5** (a greeting's continuation is the relation slot). They displace
+**I2278-3** (struck — its type-diversity test is void at a two-glyph head, as I2274-10 was) and **I2263-1**
+(image-dependent, still deferred). **I2278-1** stays at 5 and **I2274-5** at 10. Below the twenty: **I2278-6**,
+**I2278-7** and **I2278-9** (the last struck at this fold), **I2275-7** and **I2275-8/-14**, **I2274-18/-19**,
+and step 2276's seven (**I2276-1, -2, -3, -10, -12, -13, -14**), held until their slots are ranked.
 
 1. **I2247-6** (unrun) — The binomial rung, all 1,600 maps of `x^n(x^{41}+a)` under one declared naming with the
    4/4 gate (1–2 h, own freeze). Still the cheapest untested *family*.
@@ -42,12 +35,15 @@ identical head in all nine argues against serial registration); and step 2276's 
 10. **I2274-5** (unrun) — The explicit as fallback: indexes record the end because beginnings are lost or
     shared, so cross-branch equality should rise toward the tail and be highest where the heads diverge
     (45 min, positions only).
-11. **I2278-3** (unrun) — The arenga is what filing removes: type diversity should jump across the first split,
-    a small closed set before and a larger open set after, with names and numbers only after (30 min,
-    published positions and types only).
+11. **I2278-2** (unrun) — An abbreviation keeps the edges of what it cuts: a register or model book replaces
+    a repeated block by its first and last words, so if the shared head abbreviates a repeated passage some
+    later run should begin with the head's first glyphs, break off, and resume with its last glyphs (25 min,
+    positions only).
 12. **I2270-1** (unrun) — The alignment test: each East–West block boundary is classified against documented
     panel edges.
-13. **I2263-1** (unrun) — Allograph/homograph audit (needs the image authorisation already flagged).
+13. **I2278-5** (unrun) — A greeting's first word is constant and its continuation is the relation slot: the
+    positions immediately *after* the shared run should be the most variable in the message, and the bodies
+    should resume in ordinary text (25 min, positions only).
 14. **I2263-14** (unrun) — Frequency-optimised inventory test: a working shorthand concentrates abbreviation on
     frequent words.
 15. **I2264-4** (unrun) — Positional determiner test: a mute determiner is confined to word-final position.

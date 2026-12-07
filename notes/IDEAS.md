@@ -1,3 +1,28 @@
+<!-- Step 2281 rows, lane 1, 2026-12-07. Reading only: no test, score, fit or measurement was run. -->
+
+**Daily summary, 2026-12-07 (step 2281, lane 1).** I read twenty-two public descriptions and studies of one
+object on which the same text is written twice, from the Greek and Roman papyri of the Judaean desert through the
+bronze military diploma to the medieval cut charter and a modern edition of a manuscript that holds one New
+Testament letter twice. In every one of them one copy is closed and sealed and one is left open, and the open copy
+is the one people read while the sealed copy is the one a court opens. The copies are meant to differ: the sealed
+one often keeps only the terms and drops the remedies, one deed puts one language inside and another outside, and a
+court's third copy of a charter carries a field the parties' copies leave out. No single rule says which copy wins,
+because on wax the sealed copy governed while on papyrus the open one became the master text, and a 1223 court
+upheld both halves of a mismatched charter on the testimony of its scribe. Nothing readable came out of this, and
+the next step I would run is the test of whether the shared opening is a cut-through label rather than the first
+words of the text, using only the published positions and costing about forty-five minutes.
+
+## Gathered from step 2281 (lane 1) — four rows, all unrun
+
+Source: `notes/gather/GATHER_2281.md` (a text written twice on one object). Reading only; none was run.
+
+| ID | Hypothesis | Prediction about the published glyphs | Rough cost | Status |
+| --- | --- | --- | --- | --- |
+| I2281-1 | **The head is a devise, not a text.** A devise is a short word written once between two copies and cut through; it belongs to neither body and is meaningless on one half. | The shared run is short, recurs nowhere in the bodies and is not drawn from the body's label distribution; the first divergence after it begins both texts. A run of ordinary body glyphs in ordinary proportions argues it is text. | 45 min, positions and counts only | unrun |
+| I2281-2 | **The sealed copy is the careless one.** In every object read the sealed copy is written last, smaller and more abbreviated, and its errors are the later ones. | Variants within each aligned pair concentrate on one side far above equal sharing, and that side has lower local glyph variety. Even sharing argues for two independent copies. | 1 h, positions only | unrun |
+| I2281-3 | **A designed duplicate divides the content.** Sealed copies keep the operative minimum (parties, amount, date) and drop remedies; open copies keep the full text. | The shared head is built from the corpus's most repeated labels (a date or a name recurs; a narrative does not), and the first divergence enters narrative-like material. | 45 min, counts only | unrun |
+| I2281-4 | **A duplicate is licensed to differ in one slot per recipient.** Pairs were adapted to their recipients; one deed has one language inside and another outside; a court copy adds one field. | One short near-equal divergence per message at one position, bodies shared; any court-style copy carries one extra short field. Multiple divergence slots or a growing gradient argue against it. | 1 h, positions only | unrun |
+
 <!-- Step 2278 rows, lane 1, 2026-12-07. Reading only: no test, score, fit or measurement was run. -->
 
 **Daily summary, 2026-12-07 (step 2278, lane 1).** I read fourteen public documents about what a filed copy keeps
@@ -54,7 +79,8 @@ sitting that opened no source. No eye input opened, hashed, searched or measured
 | T2278-18 | What does a personal file do with the same letter twice? | It **abbreviates the repeat**: "This letter is undated. It occurs again in an abbreviated form on page 182"; and one file can hold a form book and a rental whose quarterly slots are left empty | 1 abbreviated duplicate, 1 unfilled form |
 | T2278-19 | What survives of the file itself, and what does an entry add? | Of Urban VI's common-letter registers **38 folios** survive, judged "the pope's original register, not a copy"; each entry is preceded by a **tax mark**, may carry a secretary's name, and sits under a subject heading that "not all the letters" fit | 38 folios, 2 apparatus fields |
 
-**New ideas (I2278-1…-9).** None was tested; each predicts something about the published glyphs.
+**New ideas (I2278-1…-9; accepted at the 2281 fold: -1, -2, -5).** None was tested; each predicts
+something about the published glyphs. Six are struck below with pointers.
 
 | ID | Hypothesis | Prediction about glyph 66, the splits or the aligned windows | Rough cost | Status |
 | --- | --- | --- | --- | --- |
@@ -67,6 +93,46 @@ sitting that opened no source. No eye input opened, hashed, searched or measured
 | I2278-7 | **A file's own name for a text is marginal and classed, and a class recurs.** Worcester's margins give a small closed vocabulary of genres and quote the incipit beside them (F2278-33), while the papal register heads by address (F2278-17). | If the shared head is a class mark, the same short run should head messages of another content class as well, so the nine should split into a few head-runs each shared by a subset (or one class covering all nine with uniform rhetoric). A run confined to the very first position of all nine, with no second class anywhere, fits a written opening rather than a class label. | 30 min, positions only | unrun |
 | I2278-8 | **A file can be doctored after entry, and the doctor's scar is local.** The Worcester register's sentence "stating why it was so has been very carefully erased" (F2278-39); the papal rules also show entries changed after registration with the change never sent back (F2278-20, -28). | If the shared head had been removed from filed copies, the removal would leave a local scar: a glyph adjacency at the first split that occurs nowhere else, or a run that begins mid-formula. A clean boundary whose bigrams occur elsewhere fits an untouched text; a unique adjacency at the split fits surgical removal. | 30 min, published positions only | unrun |
 | I2278-9 | **A file written as texts arrive abbreviates backwards.** The Urban VI fragments show the register "maintained intermittently, as the letters became available for copying" (F2278-53), and papal entries shorten repeated material by reference to what is already entered (`ut supra`, `In eundem modum`, F2278-9). | If the nine were entered one after another into one working file, a recurring run should be written out in the first entry needing it and cut, or referred back to, in later ones — an order-dependent shortening. A head of identical length and content in all nine, with no first-full/later-short gradient, argues that each copy brought its own head and the nine were not serially registered. | 25 min, positions and lengths only, order as published | unrun |
+
+**Struck at the 2281 fold (six):** ~~I2278-3~~ the type-diversity test is **void at a two-glyph head** — the
+pre-split run is too short to carry a type distribution at all, exactly as I2274-10 was void for the same
+reason, so the row cannot be run as written and its prediction is not evidence either way.
+~~I2278-4~~ (dossier title) is answered by the record: the shared run is identical in all nine, which the
+row itself names as the outcome that argues against a dossier title. ~~I2278-6~~ (two overlapping files) is
+answered by 2278's own finding and by 2271/2278: a file cites the repeat instead of recopying it, so the
+non-nested overlap it predicts is the shape filing does not produce. ~~I2278-7~~ (class mark recurring)
+is answered by F2278-17/-33 and F2277's network rule: a class mark recurs across content classes and a
+real service allows one head only once per body, so the single all-nine run is a written opening, not a
+class. ~~I2278-8~~ (surgical scar) is answered by the published positions: the first split's boundary is
+shared by every message, and no unique adjacency is reported there. ~~I2278-9~~ (abbreviating backwards)
+is answered by F2278-9/-21 and T2278-18: a serial register shortens the *later* entries, whereas the head
+is identical in all nine with no first-full/later-short gradient.
+**Kept:** I2278-1 (address-only divergence), I2278-2 (abbreviation keeps the edges), I2278-5 (greeting's
+first word constant, continuation the relation slot).
+
+## Folded from step 2277 (lane 2) — two accepted rows, twelve struck
+
+Source: `notes/pending/step2277_IDEAS_ROWS.md`, folded 2026-12-07 at step 2281 and deleted. Reading only;
+neither kept row was run.
+
+| ID | Hypothesis | Prediction about the published glyphs | Rough cost | Status |
+| --- | --- | --- | --- | --- |
+| I2277-4 | **A count in the head:** the only body-derived head field in a real service is the group count, which is public arithmetic and may legally be sent as "unknown". | Value consistent with body length modulo the alphabet, or a repeated closing count in the broadcast form; because the nine bodies are equal-length the count is indistinguishable from a label, so the discriminator is a differing-length copy or a closing repeat. | One modular comparison per copy, unevaluated | unrun |
+| I2277-10 | **The discriminator slot is the one a copier drops:** a real series varies exactly one head slot per member (`ii`, `nnn` or a tail modifier), so a shape copied without it shows a recurring grouping value at the first varying position. | Immediately after the all-shared run the number of distinct values is fewer than nine and at least one value is carried by two or more copies; a serial would give nine distinct values. | One multiplicity count at the first non-shared position | unrun |
+
+**Struck (twelve):** ~~I2277-1~~ class marker → **I2277-10** (a pure class label is that row's null);
+~~I2277-2~~ indefinite label → answered by 2275's net-wide constant (proves membership, not origin);
+~~I2277-3~~ address not originator → merged into **I2278-1**; ~~I2277-5~~ no confirmation form → answered
+by F2277's tail rule (the check sits at the close, and the nine share no close); ~~I2277-6~~ private
+abbreviation → **I2278-2**; ~~I2277-7~~ padding at both ends → answered by 2278's finding that a filed
+copy pads nothing at the head; ~~I2277-8~~ class constant of the `00` kind → **I2277-10**;
+~~I2277-9~~ bulletin designator → **I2278-7**, struck as answered; ~~I2277-11~~ no tail twin → answered by
+F2277's three-letter tail modifier (a real service forbids one head over several bodies);
+~~I2277-12~~ count behind a class letter → absorbed by **I2277-4**; ~~I2277-13~~ repair leaves the old
+value visible → answered by F2277's character-perfect head check; ~~I2277-14~~ entry outlives its
+referent → background to **I2277-10** (F2277-33).
+
+**Still pending:** `notes/pending/step2279_IDEAS_ROWS.md` (lane 3) is not touched here.
 
 ## Folded from step 2276 (lane 3) — seven accepted rows, seven struck
 
@@ -88,9 +154,8 @@ Source: `notes/gather/GATHER_2276.md` (printed gospel parallels and canon tables
 ~~-8~~ a lacuna has a token → **I2276-10**; ~~-9~~ decoration states arity → **I2276-2**; ~~-11~~ an all-stop edge
 is ambiguous → **I2276-14**.
 
-**Still pending:** `notes/pending/step2277_IDEAS_ROWS.md` (lane 2) is not folded here because neither that
-file nor `RESEARCH_STATE.md` names which of its thirteen rows were accepted; it stays for a later fold
-once the accepted subset is recorded.
+**Superseded:** `notes/pending/step2277_IDEAS_ROWS.md` (lane 2) was folded at step 2281 (two kept, twelve
+struck); see "Folded from step 2277" above.
 
 <!-- Step 2274 rows, lane 1, 2026-12-07. Reading only: no test, score, fit or measurement was run. -->
 

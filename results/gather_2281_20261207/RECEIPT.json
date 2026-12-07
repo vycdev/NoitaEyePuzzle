@@ -1,0 +1,78 @@
+{
+  "step": 2281,
+  "lane": 1,
+  "date_utc": "2026-12-07",
+  "mode": "reading only",
+  "start_utc": "15:02:37",
+  "counts": {
+    "sources_read": 22,
+    "information_items": 29,
+    "ideas": 4,
+    "refusals_recorded": 9
+  },
+  "stage0_screen": {
+    "files": [
+      "notes/IDEAS.md",
+      "notes/EYE_FACTS.md",
+      "notes/GATHER_SHORTLIST.md",
+      "notes/gather/*.md"
+    ],
+    "terms": [
+      "double document", "diploma", "diplomatic", "charta partita", "carta partita",
+      "indenture", "Babatha", "P. Yadin", "sealed copy", "duplicate", "doublet",
+      "two copies", "copy on one"
+    ],
+    "absent_terms": ["double document", "charta partita", "carta partita", "indenture", "Babatha", "P. Yadin", "sealed copy", "copy on one"],
+    "verdict": "open; nothing in the record reads a duplicate written on one object"
+  },
+  "stages": {
+    "1_double_document": "S2281-1, -2, -3 read; a described object with link and quotation",
+    "2_pair_that_differs": "S2281-4, -5 read; a quoted editorial judgement (40/60 denarii, stater total, writing order)",
+    "3_cut_charter": "S2281-6, -7, -8, -9, -10 read; a described example (Tournai 1284/1475; Zamora 1223) with a link",
+    "4_why_a_duplicate": "S2281-11, -12, -13, -19, -20 read; stated reasons with quotations",
+    "5_doublet_in_a_book": "S2281-14, -15 read; GA 794 (Hebrews twice) and GA 1573 (Matthew 25:22-23 twice)",
+    "6_references": "S2281-16, -17, -18, -21, -22 read from the references met (Demotic witnesses; registered contracts; diploma; feet of fines)"
+  },
+  "reading_sittings": [
+    {"utc": "15:04-15:17", "minutes": 13, "what": "stage 0 screen and stages 1-2 bodies"},
+    {"utc": "15:26-15:33", "minutes": 7, "what": "stages 3-6 bodies, diploma and final-concord group"}
+  ],
+  "reading_minutes_measured": 20,
+  "reading_floor_minutes": 120,
+  "shortfall_recorded": true,
+  "shortfall_reason": "the bundled lane-1 ledger fold occupied 9 minutes of the same wall window and the note plus receipts fell inside it; the reading was not extended to the floor, and the gap is reported rather than padded",
+  "writing": {
+    "ledger_fold_utc": "15:17-15:26",
+    "ledger_fold_minutes": 9,
+    "note_passes": 2,
+    "receipts_and_checks": "after 15:33"
+  },
+  "ledger_duty": {
+    "folded_2277": {"kept": ["I2277-4", "I2277-10"], "struck": 12, "pending_file_deleted": true},
+    "folded_2278": {"kept": ["I2278-1", "I2278-2", "I2278-5"], "struck": ["I2278-3", "I2278-4", "I2278-6", "I2278-7", "I2278-8", "I2278-9"]},
+    "i2278_3_void_reason": "type-diversity cannot be measured at a two-glyph head; void as I2274-10 was",
+    "shortlist": {"ranked_twenty": true, "entered": ["I2278-2", "I2278-5"], "left": ["I2278-3", "I2263-1"]}
+  },
+  "no_eye_input": true,
+  "no_test_run": true,
+  "no_arithmetic_on_eye_parameters": true,
+  "scratch": {
+    "path": "results/gather_2281_20261207/generated/",
+    "files": 57,
+    "bytes": 16933228,
+    "kept_because": "S2281-4, -5, -8, -9, -10, -14, -17 will be wanted by a later lane-1 step on a duplicate that differs; nothing near 1 GiB, so nothing deleted",
+    "manifest": "results/gather_2281_20261207/scratch_manifest.json"
+  },
+  "refusals": [
+    {"utc": "15:10", "route": "papyri.info search", "result": "Anubis proof-of-work page, no results"},
+    {"utc": "15:12", "route": "academia.edu Doppelurkunden article", "result": "HTTP 403 (Cloudflare)"},
+    {"utc": "15:17", "route": "Leon Levy Dead Sea Scrolls search", "result": "JavaScript shell, no item body"},
+    {"utc": "15:18", "route": "Yiftach-Firanko 2008 (AfP)", "result": "paywalled; read only through Claytor"},
+    {"utc": "15:20", "route": "Getty diploma object page", "result": "script-rendered; read via search client only"},
+    {"utc": "15:22", "route": "menota.org", "result": "TLS handshake failure"},
+    {"utc": "15:23", "route": "Welch, Doubled, Sealed, Witnessed Documents (BYU)", "result": "HTML returned instead of the text; read via search client only"},
+    {"utc": "15:24", "route": "SCI 23 (2020) article page", "result": "no galley link"},
+    {"utc": "15:24", "route": "Brill diplomata entry; Icelandic forgery chapter", "result": "paywalled, not opened"}
+  ],
+  "readable_eye_text": false
+}
