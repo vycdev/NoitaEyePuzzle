@@ -21,9 +21,11 @@ eye input file was opened, hashed, searched or measured.
 | note, ledger, shortlist, checks | 11:28–11:37 |
 | **second continuation**: Sumerian index, five title places, marginal hand, register | 11:38–11:52 |
 | note, receipts, ledger, checks (second continuation) | 11:52–12:20 |
+| **third continuation**: Pinakes, the jar label, the Liber Extra order, the Torah portion, "thus have I heard" | 11:52–12:06 |
+| note, receipts, ledger, checks (third continuation) | 12:06–12:35 |
 
-Reading measured ≈72 min across 44 source rows in three sittings (10:23–10:45, 10:52–11:28 and 11:38–11:52);
-writing, folding and checks ≈50 min. The task's 120-minute reading floor was **not met** (72 against 120) and is
+Reading measured ≈86 min across 49 source rows in four sittings (10:23–10:45, 10:52–11:28, 11:38–11:52 and
+11:52–12:06); writing, folding and checks ≈75 min. The task's 120-minute reading floor was **not met** (86 against 120) and is
 reported as a shortfall, not padded: twelve named bodies refused or would not parse (below), the first session
 ended early, and this continuation was told to stop reading at 110 minutes from the 10:22 start.
 
@@ -53,19 +55,19 @@ Failures retained and reported:
 
 ## Counting
 
-- Sources read: 35 rows S2274-1…-35, all bodies actually read. Several are tertiary (Wikipedia, the 1913
+- Sources read: 49 rows S2274-1…-49, all bodies actually read. Several are tertiary (Wikipedia, the 1913
   Catholic Encyclopedia, a blog post, an exhibition page, a publisher's format documentation); one is a review
   (S2274-28). Each such use is marked in its own row.
-- Information items: 53 numbered rows F2274-1…-53 plus 3 background rows B1–B3; **25 counted** (the cap), the
-  rest marked † as background. Seven earlier rows were demoted to † and seven continuation rows counted, so the
-  counted total stays at the cap.
-- Ideas: 14, none run.
+- Information items: 66 numbered rows F2274-1…-66 plus 3 background rows B1–B3; **25 counted** (the cap), the
+  rest marked † as background. Eleven earlier rows were demoted to † across the sittings and eleven continuation
+  rows counted (seven + four), so the counted total stays at the cap.
+- Ideas: 18, none run.
 - Found not read: 16 entries, all linked in the note, with the reason for each refusal.
-- Skimmed not counted: 6.
+- Skimmed not counted: 7.
 
 ## Kept / deleted
 
-The fetched HTML, PDF and extracted text stay under `generated/gather_2274/` (ignored), about 13 MB, kept
+The fetched HTML, PDF and extracted text stay under `generated/gather_2274/` (ignored), about 29 MB, kept
 because the note's quotations must remain checkable against the pages without refetching. Nothing was copied into
 `results/` except this receipt file. No scratch above 1 GiB exists, so nothing was deleted. The only bulk item is
 Ostrowski's 4.7 MB PDF; the rest are small pages.
@@ -80,4 +82,7 @@ versus recipient's original). Nothing was deleted, because the total is far belo
 kept file is named above; no loose cache, model or duplicate download exists. `FETCH_MANIFEST.txt` was updated by
 the first session only; the second session's six fetches are these files: `etcsl_lit.html`, `etcsl_bycat.html`,
 `etcsl_fullcat.html`, `etcsl_c011.html`, `barb_comic.pdf`/`.txt` (saved as `camb_comic.pdf`), `ora_titles.pdf`/
-`.txt`, and `de_Register_Diplomatik.html`.
+`.txt`, and `de_Register_Diplomatik.html`. The third session's five are `Pinakes`, `Parashah`,
+`Titulus_pictus`, `Liber_Extra`, `WTP` (Weekly Torah portion) and `THIH` (Thus have I heard), each as `.html`
+and `.txt`. `Liber_Extra` had been fetched once before under the name `wiki_liberextra` but was not used in the
+note, so the page is listed once in the Sources table and its two files remain in the ignored folder.

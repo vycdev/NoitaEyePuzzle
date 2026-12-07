@@ -3,7 +3,7 @@
 ## Step 2274 refresh — the ranked twenty (December 7, 2026) — **current**
 
 Refreshed by lane 1 after folding steps 2270 (seven rows), 2271 (eleven) and 2272 (eleven) and after this step's
-fourteen. Nothing was run; **every entry below is unrun** and none is a plan. The order is a subjective ranking by
+eighteen. Nothing was run; **every entry below is unrun** and none is a plan. The order is a subjective ranking by
 how cheaply a row could change a conclusion, not by how likely a solution is. Five rows enter: **I2270-1** (the
 alignment test, which replaced the refuted I2267-3), **I2274-1** (rubric-or-text: a heading is not bound by the
 text's statistics), **I2274-2** (the insufficient-name test: a name shared by all nine cannot identify any one of
@@ -13,7 +13,11 @@ short and not scale with the body). The five they displace — I2263-19, I2263-2
 below the twenty, unrun. The last continuation added **I2274-15** (the absorption seam: an absorbed marginal
 label should leave a break in the layout, not in the glyph statistics) and **I2274-16** (the added-label
 prediction: a title added per copy or inferred from its text should vary at least once among nine copies);
-both stay unrun and neither displaced a ranked row, so the twenty above is unchanged. Newly
+both stay unrun and neither displaced a ranked row. The third sitting added **I2274-17** (the jar-label test:
+if the shared run is a container label, the per-object data should sit in c0 or the frame), which enters the
+twenty at 19 and displaces I2263-29, and **I2274-18** (the reading-unit test: a named slice of a continuous scroll
+should continue from one message into the next), which stays below the twenty because it needs a 45-minute
+positional alignment and a declared reading order. Newly
 cheap this step: the fixed-opening question now has a documentary test (heading versus first line) and a physical
 analogue (the copy's own second-folio opening) rather than only a genre analogy.
 
@@ -61,15 +65,17 @@ analogue (the copy's own second-folio opening) rather than only a genre analogy.
     fixed-spelling decoders should lose score on variable-spelling plants (3 h).
 18. **I2267-10** (unrun) — Single-variant leverage: one well-chosen variant place should separate the branches as
     well as a dozen weak ones (30–45 min, positions only).
-19. **I2263-29** (unrun) — Sound-system size check: the label count should sit near the phoneme count and not
-    partition the alphabet one-for-one (1 h, declared facts only; formula unevaluated).
+19. **I2274-17** (unrun) — The label on the jar: a *titulus pictus* names commodity, weight and owner in a fixed
+    grammar and the jar can be relabelled on reuse; if the shared run is that kind of label, the per-object data
+    (the copy's own number or owner) should sit in c0 or the frame and only the commodity should be common
+    (20 min, positions only).
 20. **I2271-4** (unrun) — The eyes follow the *littera* shape — fixed head, no fixed close — rather than the
     letter shape, which has both; there should be no shared run at the tails and the material after the last
     split should be closing-like and short (1 h, positions only).
 
 Below the twenty and still unrun: I2266-1, -2, -3, -4, -6, -7, -8, -9, -11, -12, -13, -15, -17, -19, -20, -23;
 I2267-1 to -9 and -11 to -14; I2269-1 to -5; I2270-3, -4, -5, -6, -8, -10; I2271-1, -2, -3, -5, -6, -8, -9, -10,
--12, -13; I2272-1 to -7 and -9 to -12; I2274-3, -4, -5, -6, -7, -8, -10, -11, -12, -13; I2247-3; I2261-9; I2265-1,
+-12, -13; I2272-1 to -7 and -9 to -12; I2274-3, -4, -5, -6, -7, -8, -10, -11, -12, -13, -18; I2247-3; I2261-9; I2263-29; I2274-18; I2265-1,
 -4, -5, -8; I2263-2, -3, -9, -10,
 -13, -15, -16, -18, -19, -20, -21, -22, -23, -24, -26, -27; I2264-1, -3, -5, -6, -7, -8, -10, -11, -12, -13, -14,
 -15, -16, -19, -20, -21, -22; I2262-1, -2, -4, -5, -9; I2260-1 to -14; I2259-1 to -4, -6, -8, -10, -11, -13,

@@ -1,20 +1,22 @@
 <!-- Step 2274 rows, lane 1, 2026-12-07. Reading only: no test, score, fit or measurement was run. -->
 
-**Daily summary, 2026-12-07 (step 2274, lane 1).** I read forty-four public pages about how books,
+**Daily summary, 2026-12-07 (step 2274, lane 1).** I read forty-nine public pages about how books,
 documents and chants come to be known by their opening words, and about the indexes that list texts
 that way, covering a manuscript-description standard, an incunabula glossary, an English verse index, the
 Latin incipit index, the chant databases and a hymn-revision project, the canon-law citation rule, the
 musical incipit code, the papal chancery and the register that files its letters, a medieval letter's
 outside address, the second-folio fingerprint, the Chinese anthology, the Greek and Roman bookroll, a
-Sumerian tablet of compositions cited by their first lines, the Roman comic title and the lyric poem's
-marginal title, and an incipit list of canon-law works. The sources disagree by design, because
+Sumerian tablet of compositions cited by their first lines, the Roman comic title, the lyric poem's
+marginal title, an incipit list of canon-law works, the first library catalogue, the painted label on a
+Roman wine jar, the named weekly Torah portion and the Buddhist "thus have I heard". The sources disagree by design, because
 cataloguing standards call the opening the first words of the text itself and keep the heading separate,
 while the manuscript and early-print usage calls the opening formula a heading that carries title and
 author, and the classical roll had no title at all, being cited by its opening words while a papyrus tag
 on the outside carried the name. Every index I read uses the opening only as a way in and always adds
 something outside the text, a shelf number, an author, a number or a register folio, because an opening on
-its own stops telling two similar texts apart, and the papyri show the weaker device at work: a title in
-the left margin, sometimes in another hand, sometimes added long after the text. The clearest case is the
+its own stops telling two similar texts apart; the opening can equally be a label painted on the outside
+of a jar, a name for one week's reading cut from a continuous scroll, or a class formula that only vouches
+for the source and is not a name at all. The clearest case is the
 second-folio fingerprint, because two copies of one text begin with the same words and medieval librarians
 therefore recorded the opening words of the second leaf, which differ from copy to copy, so an opening can
 be a label wholly outside the message but a label shared by every copy cannot tell the copies apart.
@@ -84,9 +86,9 @@ keyed to producer or rank, never a sentence of the message.**
 # Step 2274 — texts known by their opening words: incipit, index, and the title that is not a message
 
 Reading only. Full note with links, quotations and read scope: [GATHER_2274](gather/GATHER_2274.md); receipts in
-`results/gather_2274_20261207/`. **44 source rows, 25 counted information items (of 61 numbered rows), 16 unrun
-ideas**; 16 idea rows and 16 question rows below. Measured wall-clock reading about 72 minutes over three sittings (10:23–10:45,
-10:52–11:28 and 11:38–11:52 UTC); twelve named bodies could not be fetched and are listed in the note with the
+`results/gather_2274_20261207/`. **49 source rows, 25 counted information items (of 66 numbered rows), 18 unrun
+ideas**; 18 idea rows and 18 question rows below. Measured wall-clock reading about 86 minutes over four sittings (10:23–10:45,
+10:52–11:28, 11:38–11:52 and 11:52–12:06 UTC); twelve named bodies could not be fetched and are listed in the note with the
 reason (a saints'-lives incipit index whose host no longer resolves, and the register-versus-original study behind
 a Cloudflare challenge among them), so the brief's 120-minute reading floor was not met and that is recorded, not
 padded. Nothing was run and no eye input was opened, hashed, searched or measured.
@@ -116,8 +118,10 @@ second folio), so a heading shared by all nine members can name the work and sti
 | T2274-14 | How does a musical incipit index behave? | it encodes the **opening measures** (at least 2 bars or 6 notes), ranks them above every other field, and standardises on the opening even when a distinctive passage would identify better, because the opening's first job is to collate | 1 code, 1 quotation |
 | T2274-15 | How does a canon-law incipit list resolve near-identical openings? | it **sorts on the literal first characters** and separates entries by continuation plus author, manuscripts and bibliography; two different *Collectio formularum* both open "A. B. C. …", and in the sampled range 24 entries open "Abbas…" and 8 open "A --", each a different work | 41 entries sampled; 24 + 8 shared openings |
 | T2274-16 | What happens to an opening-derived heading when it fails? | **An index number replaces it**: Waley says the *Shijing* headings are "not very useful" and the Mao numbers identify the poem; six poems survive only as titles | 1 translator, 6 wordless titles |
+| T2274-17 | Does the earliest library catalogue key on the opening? | **NO**: the *Pinakes* sorted by genre and then "alphabetized by author", and held "the first line of the work" as one field of seven, beside biography, summary, origin and doubts | 1 catalogue, 7 fields |
+| T2274-18 | Can a shared opening be a seal rather than a name? | **YES**: "Thus have I heard" opens a whole class of Buddhist texts as a "seal of authenticity", called "the generic preface" in Chinese exegesis; the individual title sits outside it | 1 formula, 1 quotation |
 
-## Ideas (I2274-1…-14, all unrun)
+## Ideas (I2274-1…-18, all unrun)
 
 | ID | Hypothesis | Prediction about glyph 66, the splits or the aligned windows | Rough cost | Status |
 | --- | --- | --- | --- | --- |
@@ -137,6 +141,8 @@ second folio), so a heading shared by all nine members can name the work and sti
 | I2274-14 | Minimum-length rule: a musical incipit is conventionally "at least 2 bars or 6 non-repeated notes" — long enough to distinguish, no longer. | A name-like shared run should have a short conventional length that does not scale with the body; a prefix whose length tracks the message fits text, not a label. | 15 min, positions only | unrun |
 | I2274-15 | Absorption seam: titles sat in the margin, sometimes in another hand, sometimes long after the text, and "crept into" the column, so an absorbed label leaves a seam in the layout. | If the shared run is an absorbed label, the break after it should be a layout discontinuity (a gap, spacing change or indent) rather than a change in glyph statistics; a purely statistical break fits text. | 45 min, published images only, deferred | unrun |
 | I2274-16 | Added-label prediction: a title is a separate artefact that can circulate alone, be added per copy, or be conjectured from the text it labels. | Nine identical runs with no variant argue that the run was set once by the maker, not added by each copy; a per-copy or inferred title should vary at least once among nine copies. | 15 min, positions only | unrun |
+| I2274-17 | The label on the jar: a *titulus pictus* is painted on the container, states commodity, weight and owner in a fixed grammar whose case marks each field's role, and the same jar can be relabelled on reuse. | If the shared run is a container label, the per-object data (the copy's own number, owner or weight) should sit in the distinct c0 or in the frame, not in the body, and only the commodity should be common; a per-message difference inside the body argues against the label reading. | 20 min, positions only | unrun |
+| I2274-18 | The reading unit's name: a parashah is named by one or two distinctive words of its opening, yet names a slice cut from a continuous scroll for one week of a cycle, not a separate work. | If the shared run names a reading unit rather than a work, consecutive messages should be successive slices of one continuous text — the tail of one continuing where the next begins, or overlapping — whereas copies of one work diverge at once after the head. | 45 min, positions only | unrun |
 
 ## Folded from step 2270 (lane 3) — seven accepted rows, one correction, none run
 
