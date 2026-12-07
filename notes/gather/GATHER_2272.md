@@ -316,6 +316,12 @@ message was too short for anything else.
 
 ## Information
 
+Thirty-four rows are printed below. **Twenty-five are counted as information items.** The other
+nine — **F2272-2, -4, -5, -7, -8, -14, -24, -25 and -34** — are *noted, not counted*: each supplies
+mechanism, chronology or corroboration for a counted row (the pre-1940 relation in F2272-1; the
+clear key group in F2272-3/-16; the cilli content in F2272-9/-18; the crib lengths in F2272-20/-23;
+the Herivel figures in F2272-6) and decides no named eye property on its own.
+
 | ID | Source, date read | Excerpt and checkable fact | Why it may matter |
 | --- | --- | --- | --- |
 | F2272-1 | S2272-1, 2026-12-07 | "The message key is encoded twice, resulting in a relation between first and fourth, second and fifth, and third and sixth character." Pre-1940 Heer/Luftwaffe practice, with the worked pair `GHK` → `XMC FZQ`. | A six-letter head with a *guaranteed internal relation* is a much stronger object than six letters that merely agree; the eyes' agreement has no such relation, which is evidence against a doubled-key head. |
@@ -416,3 +422,6 @@ are accurate, but a slower pass through the 2005 and 2017 appendices might have 
    seventeen-letter known text broke a message in seconds (S2272-7); *against*, every real head field
    of comparable length either sat outside the encipherment (S2272-1, S2272-6) or carried a
    guaranteed internal relation (F2272-1) that the eyes' agreement lacks.
+7. **Item count.** The Information table prints 34 rows and counts **25**; the nine noted-only rows
+   are named at the head of that table. Three ideas are recorded and none was tested. Eighteen
+   bodies are counted as sources, one of them partial (S2272-18).
