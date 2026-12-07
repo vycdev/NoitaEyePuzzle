@@ -1,0 +1,48 @@
+# Step 2279 — pending Tier 1 rows (lane 3)
+
+Lane 3, 2026-12-07, read-only gathering ("A harmony without columns: how a sequence carries alignment, and
+what a horizontal rule marks"). Full note: `notes/gather/GATHER_2279.md`; receipts:
+`results/gather_2279_20261207/receipts.md`. Lane 1 folds these into `notes/IDEAS.md`; this is the only
+pending file this step touched and lane 3 folded nothing. Measured with `date -u`: start **14:00:19 UTC**;
+reading to about **15:50** with roughly 18 minutes lost to fetching, metadata and refusals (about **110
+minutes reading**); writing to about **16:40**. The brief's 120-minute reading floor was missed by about ten
+minutes, recorded rather than padded. Nothing was run: no test, script, score, simulation, fit, family
+narrowing or key, and no eye input file was opened, hashed, searched or measured.
+
+**Two-sentence summary.** I read eight printed bodies about putting four texts on a page without parallel
+columns — a 1977 review of Swanson's *Horizontal Line Synopsis*, Hill's 1894 translation of Tatian's
+*Diatessaron*, a 1997 thesis that measures order-disagreement in three synopses, a 2025 thesis on a Greek
+lectionary, a 2023 article on the early modern harmony genre, a 1993 review of Neirynck's *Minor Agreements
+in a Horizontal-line Synopsis*, and a 2013 paper on the Orrmulum, and James Strong's 1852 hybrid "parallel and combined" harmony — and found that alignment is always carried
+by something other than the text being aligned: the sequence plus a citation or number, a marginal source
+sign, a continuous underline along the shared text, or a table elsewhere. The one book that names a
+"horizontal line" uses it to underline the exact parallel (with unmatched matter in italics), not to mark a
+gap, and the measured literature shows the recoverable order changes threefold with the editor's
+segmentation (Aland 11, Huck-Greeven 5, Orchard 18 disagreements between Matthew and Mark).
+
+## Idea rows
+
+| ID | Hypothesis | Prediction about the published glyphs | Rough cost | Status |
+| --- | --- | --- | --- | --- |
+| I2279-1 | The mark sits on the parallel, not on the gap: Swanson underlines the base text and its exact parallels end-to-end and italicises the rest, so a maker following this convention marks agreement rather than boundaries. | A glyph class recurs only at positions where the messages agree, and divergence is carried by a change of class rather than by a separator; if equal and unequal positions share one class and no class is confined to agreement, this fails. | 40 min, published positions and types only | unrun |
+| I2279-2 | A combination label, not a slot label: Osiander's harmony used fifteen letters to denote which pericopes are in which evangelists, so a mark can name the set present rather than a position. | Window marks take a small fixed set of values, one per membership pattern actually used, repeat across windows with the same membership, and never split by position within a window. | 45 min, published positions only | unrun |
+| I2279-3 | Start marked, end unmarked: in a continuous-text lectionary the incipit (ἀρχή) is always given while the τέλος is often not transferred, so an unmarked end is normal. | Every window begins with a short recurring formula-like run, while window ends share no common closing pattern and vary more than starts; a shared closing run would refute it. | 30 min, positions only | unrun |
+| I2279-4 | Three grades of correspondence: Hill's Table II separates exact, parallel-only (italic verse numbers) and omitted, so an alignment can be graded rather than binary. | Pairs of windows fall into exact, systematically near-exact (one consistent difference) and unrelated groups; if every pair is either identical or unrelated, the graded model fails. | 1 h, published positions only | unrun |
+| I2279-5 | The lost contrast: the Orrmulum marks units by bold/non-bold initials and a paragraphus that the printed edition flattens, so a marked model reduced to one glyph list leaves the contrast only in position. | Some windows show a strict positional alternation of two otherwise identical glyph classes at unit starts, recoverable from position but not from glyph identity; random placement refutes it. | 45 min, positions and types only | unrun |
+
+Nearest existing rows: I2276-1, I2276-2, I2276-3, I2276-13, I2276-14 and I2271-2. None of the five above
+restates them.
+
+## Observation rows (record only, no SIGNAL)
+
+| ID | Observation | Source |
+| --- | --- | --- |
+| G2279-1 | In the one book titled a "horizontal line" synopsis, the line is an underline of the base text and its exact parallels, and the unmatched matter is italic; the line therefore asserts correspondence, not a boundary or a gap. | S2279-1 |
+| G2279-2 | A one-sequence harmony can carry a parallel as two near-identical passages set back to back ("inclusive, not exclusive"), so adjacency and repetition do the work of a column. | S2279-2 |
+| G2279-3 | The same two gospels yield 5, 11 or 18 order-disagreements in three standard synopses, and the same block (the Sermon on the Mount) is placed in three contexts; the count is a property of the segmentation, not of the text alone. | S2279-3 |
+| G2279-4 | A continuous-text lectionary marks reading bounds only by marginal abbreviations (ἀρχή/τέλος/ὑπέρβα) and a table elsewhere, and the end marker is optional. | S2279-4 |
+| G2279-5 | The harmony/synopsis distinction is modern; early moderns treated one sequence versus columns as one choice within a genre, and used combinatorial letters (Osiander's fifteen) to name which gospels are present. | S2279-5 |
+| G2279-6 | A period editor states the two failure modes outright: parallel columns leave the reader without any mark telling where to look, while a single continuous text loses the source; his hybrid marks the leading text by type size and side, a dash for a break in verse order, and grades scholarly consensus in a table with four symbols. | S2279-8 |
+
+The twenty-five information items (F2279-1 … F2279-25) are in the note's Information table with links,
+excerpts and one line each on why they may matter.
