@@ -1,0 +1,41 @@
+Gather 2292 route and source receipts
+Lane 2, step 2292. All fetches 2026-12-07T23:18Z .. 2026-12-08T00:30Z UTC, client "eyeloop-gather/1.0".
+Format: status  bytes  url  note
+
+SOURCES READ
+200  178994  https://arxiv.org/pdf/2606.05078                                    S2292-1 (held S2289-34); PDF ok, 6 pp
+200  266559  https://hal.science/hal-04712231v1/document                         Desenclos 2018 (skim, not counted)
+200  16242019 https://ecp.ep.liu.se/index.php/histocrypt/article/download/387/345  S2292-2 (held S2137-14)
+200  7174485 https://ecp.ep.liu.se/index.php/histocrypt/article/download/389/347  Venetian cryptanalysis treatises (not used)
+200  5443334 https://ecp.ep.liu.se/index.php/histocrypt/article/download/691/597  S2292-3 Venice/Medici
+200  687761  https://members.loria.fr/PZimmermann/papers/Histocrypt_Final.pdf    S2292-4 Charles Quint
+200  325699  https://www.lrec-conf.org/proceedings/lrec2026/workshops/resourceful/pdf/2026.resourceful-1.2.pdf
+                                                                                S2292-7 (held S2250-9); note http->https redirect
+200  1718106 https://journals.uio.no/dhnbpub/article/download/11045/9418         S2292-8 HistCorp
+200  650493  https://revistas.um.es/estudiosromanicos/article/download/615151/376631  S2292-9 Juana de Austria
+200  654274  https://revistas.um.es/estudiosromanicos/article/download/613411/376891  S2292-10 Margarita de Parma 1566
+200  49178   https://zenodo.org/api/records/24430752/files/toledo1565.zip/content S2292-5 Toledo 1565 deposit (zip, read in place)
+200  8588674 https://zenodo.org/api/records/24726855/files/borromeo_1573_cipher_en.pdf/content  S2292-6 Borromeo (English PDF)
+
+ROUTES THAT REFUSED OR FAILED
+timeout x3  https://dspace.ut.ee/bitstreams/{875c6148...,c77dcf08...}/download     2025 key-extraction body; 2026 alphabet-id body
+timeout     http://dspace.ut.ee/bitstreams/c77dcf08.../download (port 80)         same body, plain HTTP
+no capture  http://archive.org/wayback/available?url=dspace.ut.ee/...             three URLs, zero snapshots
+no index    https://api.openalex.org/works?search=...                            2026 paper: metadata + handle only; 2025 paper not indexed
+no match    https://api.crossref.org/works?query.bibliographic=...               2025 paper
+0 hits      https://export.arxiv.org/api/query?search_query=au:Bruton_M          author not indexed under that form
+0 hits      https://export.arxiv.org/api/query?search_query=all:"homophonic cipher"   2 entries, neither target
+no hit      https://zenodo.org/api/records?q=HistoCrypt / q="alphabet identification"  neither target
+203 -> 200  https://ecp.ep.liu.se/index.php/histocrypt/issue/archive              six issues, 2018-2023 only
+200         https://www.histocrypt.org/proceedings/                                only the 2027 volume advertised
+404         https://www.histocrypt.org/past-events/                               no page
+403         https://library.oapen.org/bitstream/id/2627ed79.../1001507.pdf        Lang, Real Life Cryptology
+403         https://library.oapen.org/rest/search?query=Real+Life+Cryptology       OAPEN API refuses this client
+202     0   https://www.degruyter.com/document/doi/10.1515/9789048536696/html     empty/JS gate, not pursued
+403         https://su.diva-portal.org/smash/resultList.jsf?...                    bot wall
+429         https://api.semanticscholar.org/graph/v1/paper/search?...              rate limit, not retried
+
+NOTES
+- No paywall or login was bypassed; no login-dependent download attempted.
+- Two of the six new bodies are self-published Zenodo deposits, flagged in the note.
+- Nothing at 83, 1,027, a window length or a panel count was counted, computed or fitted.

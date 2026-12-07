@@ -1,0 +1,361 @@
+# Gather 2292 — one pool of signs, many documents: how a codebook was built and allocated, and what that predicts about the first glyph (label 66)
+
+Lane 2, step 2292, 2026-12-07 23:18 → 2026-12-08 (UTC). Mode: **gathering only**. No test, count, formula,
+fit or arithmetic at the cipher's own scale was run; nothing was fitted to the eyes; no synthetic packet was
+generated. Every number below is quoted from its source and used only as the source uses it.
+
+Question. Step 2289 found one public setting in which every document's key is a *different subset of one
+shared homophonic pool* (F2289-26) and read it as the mechanism behind the shared opening (I2289-4), against
+the devise reading held from 2284 (I2284-1, I2284-3). The two make opposite predictions about whether the
+head's labels recur in the bodies. No step had read **how such a pool was built, written down and allocated**.
+This step reads that and nothing else, and states what the practice says about the first glyph (label 66).
+
+---
+
+## Stage 0 — screen of the record
+
+`grep -il` over `notes/` for `nomenclator`, `codebook`, "shared pool", "one pool", "per-document", "subset",
+"homophonic corpus", then the ten named bodies plus every other hit (2132, 2134, 2136, 2137, 2138, 2139,
+2143, 2158, 2214, 2221, 2249, 2250, 2260, 2264, 2266, 2286, 2289). Titles were screened, not only links.
+
+| body | what it holds on this question | verdict |
+|---|---|---|
+| 2132 | Copiale "83 different cipher letters" (S2132-37); a fixed pool of control glyphs as escape codes (I2132-1). A sign *inventory*, not a pool shared between documents. | no decision |
+| 2134 | Alberti's disc and numeral slots; Hebern's purpose-built codebook and wheels; Bazeries on the Rossignol tables, explicitly "a nomenclator" (line 134). Composition only. | no decision |
+| 2136 | Marks the 2022 Marburg key-design paper as *unvisited* (line 120); it is read at 2137. | no decision |
+| 2137 | S2137-14 = the Marburg paper, read for key-layout periodicity (nulls interspersed every four entries). Allocation by letter-column, and multi-user keys, were not recorded. | partial — the body is held, this step's angle is new (S2292-2, ○) |
+| 2138 | Marathon 92 on "one unknown step codebook"; Marathon 97 lists homophones and nomenclators as failing construction stages. Failures, not allocation. | no decision |
+| 2143 | Viète and Porta nomenclator practice; Porta rejects "general infallible rules". No pool. | no decision |
+| 2158 | Says the Marburg paper "was on 2136's unvisited list but subsequently read". | no decision |
+| 2214 | Popham's flag codebook and its "Preparatory"/"finished" markers; Bazeries on digit grouping. A signal book, closed material. | no decision |
+| 2221 | Murray's shutter telegraph: "the codebook and the station order". | no decision |
+| 2249 | Language identification for short segments; **no hit** for any pool or codebook term. | no decision |
+| 2250 | S2250-9 = the HistCiph RESOURCEFUL 2026 paper, read for plaintext entropy and unicity distance only. | no decision |
+| 2260 | Ottoman codebook tradition: after 1855 "the alphabet was one but the numeric equivalents (voices) were more than one", with random blank numbers inserted; an 1881 register that gives a word no fixed number; the Chinese telegraph code. Nearest thing in the record to a pool, but stated per office and per register, with nothing on how a document's subset was drawn. | no decision |
+| 2264 | Akkadian determinatives, Egyptian and other sign lists: inventories and mute subsets, not a code shared across documents. | no decision |
+| 2266 | "per-document" appears in a calibration context, not a corpus rule. | no decision |
+| 2286 | Marburg only as a place-name in TICOM headings. | no decision |
+| 2289 | The shared-pool setting itself (F2289-26), its unreleased corpus and independent-key sibling (F2289-31, -33, -34), and I2289-4. States *that* the setting exists and predicts recurrence; says nothing about how the pool is built, sized or allocated. | partial |
+
+**Gate not triggered.** No held body states how one pool was built and allocated across many documents, nor
+records whether an opening's signs recur in the bodies. The closest (2260) is a per-office homophonic
+alphabet with blanks, with no drawing rule and no opening question. The step proceeds.
+
+---
+
+## Stage 1 — the shared-pool setting's own allocation rule
+
+Re-read of S2289-34, §2 and the §3.1–3.2 corpus description (○ held body; the *example* below was not in the
+record). The paper states the rule in its own words:
+
+> "Individual keys differ only in which subset of the shared pool is assigned to each plaintext character, but
+> no code is ever assigned to more than one plaintext character."
+
+and gives the worked example:
+
+> "if the shared key pool for 'A' = {1, 2, 3, 4}, then ciphertext a might use 'A' = {1, 2, 3}, while ciphertext
+> b uses 'A' = {2, 3, 4}."
+
+The generation sentence is: codes "were randomly assigned within a fixed, shared homophonic space. Each
+individual key is unique, while representing a subset of a larger homophonic key space."
+
+What the setting does **not** state, after reading §2–§4 in full:
+
+- **no subset-size rule** — nothing says whether every document's subset is a fixed fraction of the pool, a
+  random proper subset, or a minimal core plus extras;
+- **no draw distribution** — nothing says subsets are drawn uniformly, and nothing says a document's subset is
+  nested in another's;
+- **no frequency-rank rule across documents** — frequency enters only through the plaintext (the paper says
+  difficulty tracks "the consistency of the shared space", not per-document key complexity);
+- **nothing about openings, salutations or markers** — the paper's corpora have "all spacing and punctuation
+  removed", so there are no markers to allocate;
+- **no per-letter pool sizes** — no key-statistics table appears anywhere in the paper, unlike its own sibling
+  dataset card.
+
+The citations the paper offers are `ChronoFidelius` (held as S2289-42, code read at 2289), the HistCorp
+plaintext corpus (S2292-8, new, one row) and the HuggingFace collection (held at S2289-43/47). The generation
+*procedure* citation is the authors' 2025 HistoCrypt paper — which is one of the two bodies 2289 could not
+reach and which Stage 4 re-tries.
+
+**Gate passed**: the allocation rule is stated in the source's own words, with quotation and link. The gap is
+recorded as an information item rather than papered over: the setting that predicts head recurrence publishes
+no drawing rule, so no *quantitative* prediction (how many head labels recur) can be sourced from it.
+
+---
+
+## Stage 2 — many-document codebooks in practice
+
+Seven bodies were read for composition and allocation only. Chancery/register/chirograph/devise material (closed
+after 2284), message-head and close studies (closed after 2283) and signal-procedure or check-group material
+(closed after 2283) were avoided; nothing here is from those families.
+
+**Thirty Years' War key collection (S2292-2, ○ re-read of S2137-14, §2 and §3, footnote 9).** 126 keys in one
+archive, 93 analysed, 78 of them nomenclators, 82 with a homophonic part. Two statements matter and neither was
+in the 2137 row:
+
+> "In some cases there are different key users written on similar/equal keys."
+
+and, as one of the four design flaws of a homophonic table:
+
+> "each column consists of a fixed/same number of elements."
+
+The table is a grid with a **column per plaintext letter** and rows of homophones, often with *equal* column
+lengths, i.e. a rare letter gets as many signs as a common one. Nulls ("Literae mutae") are rows **inside the
+same table**, and a row of symbols can be confined to one sub-cipher part. So the pool is written on one sheet
+as letter-columns, and it is a pool several *users* can hold.
+
+**Venice, 1596–1647 (S2292-3, new).** A 1645 reform key is described as "a dual alphabet ... two homophones per
+letter beginning with the A encrypted with 105 and 115", with a vowel-sorted syllabary running 100–104 and "a
+large number of nulls", and:
+
+> "The cipher A 105–115 was used for many years even after the adoption of a new one in 1645."
+
+The same body quotes Agostino Amadi on why princes wanted tables rather than polyalphabetic ciphers: a prince
+wants "to know that one cipher has that meaning (word or letter) and not another one". Fixity of sign-to-meaning
+across a correspondence is the stated *design goal*, not a side effect.
+
+**Charles Quint, 1547 (S2292-4, new).** One letter, 125 distinct symbols: 50 "simple" and 75 "complex", where a
+complex symbol is a root carrying a dot or hyphen — "there is at least one occurrence in the ciphertext of this
+symbol with a dot or a hyphen around it"; 17 roots; 8 symbols appear once. The pool is therefore **generated by
+composition** (root × mark), not by listing 125 unrelated shapes. A letter can therefore have signs that are
+single-mark variants of one another, and a reader who tests exact equality undercounts the pool's structure.
+
+**García de Toledo to Philip II, 1565 (S2292-5, new).** Two letters (a *duplicado* pair) in one key: figures
+12–43 "laid out in plain alphabetical order, used inline inside otherwise-clear Spanish", "three figures for
+each vowel and one for each consonant; no word or name codes occur", and "12–43 is exactly 32 values with
+nothing to spare, which is why no nulls or code groups exist". The allocation is **class-based, not
+frequency-based**: vowels (the frequent letters) get three signs each, every consonant one; the same code means
+the same letter in both letters; the homophones are used unevenly because "the clerk had favourites". The
+deposit is self-published supporting material for a submission, not peer-reviewed, and says so.
+
+**Borromeo–Speciano, 1573–1575 (S2292-6, new).** One graphic-symbol key shared by two correspondents across at
+least three documents: a 103-sign calibration slip, then 178- and 35-sign passages, 316 tokens in all, with
+"multi-homophone vowels, three double-letter ligatures, five static nulls, and an active cancellation sign ())
+that erases the preceding symbol". Two facts bear directly on a head: the nulls are positional — "the
+secretaries inserted static null symbols in pairs at cipher boundaries" — and the opening is not enciphered at
+all: "immediately following the opening sentence in clear text, Speciano encloses 35 cipher symbols". The 1573
+letter likewise has "five cipher passages ... interwoven with clear Italian prose". Finally the cipher and the
+hand share a graphic vocabulary: "the cipher glyph for t is itself visually identical to Renaissance cursive
+u", and a secretary slipped into plaintext cursive mid-encipherment. Self-published Zenodo deposit, one author,
+not peer-reviewed; it is explicit that the decipherment is his reading.
+
+**Margarita de Parma's general cipher, 1566 (S2292-10, new).** The closest thing in the record to an
+*allocation rule for classes inside one pool*. Cifrario E has six sections — a simple alphabet, two-letter
+combinations, three-letter combinations, double consonants, null signs, and a vocabulary of whole words — and
+its alphabet is **the same house layout as the 1565 Toledo key**: a–z without j, k, v, w, numbered ascending
+from 12 to 43, "cada vocal está codificada con tres números diferentes, mientras que las consonantes están
+representadas únicamente por un número". The decisive sentence is the class rule:
+
+> "los números hasta el 100 (incluido) se utilizan para representar letras, sílabas o palabras completas. Si
+> presentan un punto encima, hacen referencia a una letra; si no tienen ningún símbolo, representan sílabas; y
+> cuando codifican una palabra completa, se escriben con una línea o vírgula encima."
+
+One numeric pool, and a **mark above the number decides its class**. Markers are just as positional: "Cualquier
+línea que empiece con una ·H· o cualquier otra parte de un renglón después de este símbolo se considera también
+nula" — a line-initial sign makes everything after it null. And the cipher coexisted with a particular one:
+"Cifrario E se utilizó desde mediados de 1565 hasta, al menos, mediados de 1567", while "Cifrario F" was used
+concurrently and then exclusively, in both Italian and Spanish.
+
+**The Spanish state ciphers, 1554–1559 (S2292-9, new).** An archival study of Joanna of Austria's regency
+catalogues the ciphers and the letters that use them, and supplies the vocabulary the record has been missing:
+keys are "cifras generales o particulares", and the study's aim is to "identificar las claves y asociarlas a las
+cartas cifradas", i.e. to decide *which* key a ciphertext belongs to before reading it. One key, **Cifrario B**,
+is indexed against dozens of documents across 1554–1559 sent by different people (Charles V to Joanna, Philip II
+to Joanna, Joanna to the Council of Finance, with duplicates), and the reconstructed keys are described by their
+user set and duration — "Cifrario mixto, usado entre 1554-1559 por Felipe II y Juana de Austria", "usado en 1556
+por Felipe II, Juana de Austria y Duque D'Alba". A key document is "habitualmente del tamaño de un folio" with a
+very small sign hand, and a reconstruction "nunca ofrece un cifrario completo" — the working key is often a
+partial table, and identification proceeds from fragments.
+
+**Gate passed**: two sourced statements about sharing (S2292-2's multi-user keys; S2292-6's one key over three
+documents and two correspondents; S2292-9's named general/mixed ciphers with user sets and durations), plus a
+sourced statement of fixed sign-to-meaning across documents (S2292-3, S2292-5).
+
+**What the practice says, in one paragraph.** In every many-document system read, the table is one object with a
+column per letter; the same sign means the same letter in every document that holds that table; homophone counts
+are set by **class** (vowels more, consonants one) or by a **fixed column length**, rarely by measured
+frequency; spare capacity is spent on ligatures and nulls; a court distinguishes a **general** or **mixed**
+cipher shared by a named group of users over years from **particular** ciphers tied to one correspondent; and
+the openings are the one part of the document that is **not** drawn from the table — they are written in clear,
+or (in the key-design literature) handled by a separate fixed entry. Nothing read shows an opening whose signs
+are ordinary body signs used as letters.
+
+---
+
+## Stage 3 — released-corpus documentation
+
+Screened first, as required: S2289-42 (ChronoFidelius README and `encryption_dict` code — held, no new read),
+S2289-43 (English HistCiph card, mean 2.98 homophones, min 1 max 5 — held), S2289-47 (datasets-server record and
+PyPI JSON — held). None is re-counted.
+
+New documentation: the corpus paper behind the released collection (S2292-7, ○ held as S2250-9 but read there
+only for plaintext entropy and unicity distance; §3.2 and §4.2 were not in the record). It gives the formal
+allocation rule and the mechanism:
+
+> "for each plaintext character c ∈ Σ, a homophone set Hc ⊂ Γ3 ∪ Γ4 is sampled, where 1 ≤ |Hc| ≤ 5"
+
+with "each occurrence of c ... replaced by a randomly selected code from Hc with equal probability", keys
+"generated independently for each text", drawn from "a global pool of 11,000 possible sequences", and the
+mechanism behind the unequal sizes:
+
+> "characters must exceed frequency thresholds within a text to receive additional homophones."
+
+The reported ladder is the source's own: mean allocation 2.12 codes per character at 50 characters, rising
+through 2.79 (100), 3.50 (200), 4.07 (400), 4.31 (600), 4.43 (800) to 4.50 at 1000; "frequently occurring
+characters receive the maximum of 5 codes, while least frequent characters receive a single code"; ciphertext
+entropy 99.46–99.80 % of log₂(11 000) ≈ 13.43 bits; and the sentence that separates this corpus from the paper
+of Stage 1: "Because keys are generated independently, ciphertext entropy is not artificially constrained by
+global code reuse."
+
+So the released generator **is** a pool-construction rule (per-letter sets with 1–5 members, threshold-driven,
+uniform draw inside a set) but it is applied per document, and no released path draws a *document subset* from a
+pre-built pool. The one thing a pool builder would need — how a subset is chosen — is exactly what is missing.
+
+---
+
+## Stage 4 — the two unread HistoCrypt bodies
+
+Routes 2289 did not try, dated 2026-12-08 UTC, all polite, none a paywall or login bypass:
+
+| route | body | result |
+|---|---|---|
+| `dspace.ut.ee` bitstream (HTTPS and HTTP, 25–75 s caps) | 2025 automatic key extraction (S2289-59) and 2026 alphabet identification (F2289-54) | **timeout, third refusal** — not retried again |
+| Wayback `available?url=` for both bitstreams and a handle | both | **no capture** |
+| OpenAlex title/author search | both | metadata only for the 2026 paper (dspace + handle `10062/122083`); the 2025 paper is **not indexed** |
+| Crossref bibliographic query | 2025 paper | no match |
+| arXiv API, `au:Bruton_M` and `all:"homophonic cipher"` | 2025 paper | 0 and 2 hits, neither it |
+| Zenodo record and title search | both | the 2026 layout-baseline sibling is on Zenodo; neither target is |
+| `ecp.ep.liu.se` HistoCrypt archive | proceedings 2024–2026 | **the archive stops at 2023** (six issues, 2018–2023) |
+| `histocrypt.org/proceedings` and past-events | 2025/2026 | the live page advertises only the 2027 volume; past-events is a 404 |
+
+**Dated negative.** Neither body was read. The 2025 key-extraction paper remains abstract-only (as at 2289);
+the 2026 alphabet-identification paper remains title-and-metadata-only. Neither would have decided the pool
+question — the 2025 paper attacks alignment against a same-hand twin, and the 2026 paper identifies alphabets
+in images — but they are the two nearest unread bodies and the routes are now closed by date.
+
+---
+
+## Sources
+
+▲ = read this step and counted; ○ = held body re-read for a new angle (the angle, not the source, is new).
+
+| id | source | read | date | ▲/○ |
+|---|---|---|---|---|
+| S2292-1 | Bruton, Beloucif & Megyesi, *Attention-Augmented LSTMs for Automatic Homophonic Ciphertext Decipherment*, arXiv 2606.05078, <https://arxiv.org/abs/2606.05078> | §1–2, §3.1–3.2, §4.2 | 2026-06-03 (paper); read 2026-12-07 | ○ held S2289-34 |
+| S2292-2 | Antal & Mírka, *Wrong Design of Cipher Keys* (HistoCrypt 2022), <https://ecp.ep.liu.se/index.php/histocrypt/article/download/387/345> | §2, §3.1–3.2, fn. 9 | 2022; read 2026-12-07 | ○ held S2137-14 |
+| S2292-3 | Bonavoglia, *Ottavian Medici and the decline of Venetian cryptography* (HistoCrypt 2023), <https://ecp.ep.liu.se/index.php/histocrypt/article/download/691/597> | §§2, 6–8 | 2023; read 2026-12-07 | ▲ |
+| S2292-4 | Pierrot & Desenclos, *Deciphering Charles Quint (a diplomatic letter from 1547)* (HistoCrypt 2021), <https://members.loria.fr/PZimmermann/papers/Histocrypt_Final.pdf> | §3.1–3.2 | 2021; read 2026-12-07 | ▲ |
+| S2292-5 | Bourdeau, *García de Toledo to Philip II, 1565: transcription, key and reading*, Zenodo 24430752, <https://zenodo.org/records/24430752> | record description, `NOTES.md`, `reading.md`, `transcription.txt` head | 2026-11-22 (v2); read 2026-12-07 | ▲ |
+| S2292-6 | Corso, *The Homophonic Cipher of San Carlo Borromeo and Cesare Speciano (1573–1575)*, Zenodo 24726855, <https://zenodo.org/records/24726855> | English PDF §§1–4.2 | 2026-12-01; read 2026-12-07 | ▲ |
+| S2292-7 | Bruton, Beloucif & Megyesi, *Bridging the Low Resource Gap in Historical Cryptology*, RESOURCEFUL 2026, <https://aclanthology.org/2026.resourceful-4.2.pdf> | §3.2, §4.2–4.3 | 2026-05-11; read 2026-12-08 | ○ held S2250-9 |
+| S2292-8 | Pettersson & Megyesi, *The HistCorp Collection of Historical Corpora and Resources*, <https://journals.uio.no/dhnbpub/article/download/11045/9418> | §1, §3 | 2018; read 2026-12-08 | ▲ |
+| S2292-9 | Luo, *Las cifras de Juana de Austria durante la regencia (1554–1559)*, Estudios Románicos 34 (2025): 105–114, <https://doi.org/10.6018/ER.615151> | §2 method, §3 index, §6 cipher index | 2025; read 2026-12-08 | ▲ |
+| S2292-10 | Florio, *Las últimas cifras de Margarita de Parma en su primer gobierno de los Países Bajos (1566)*, Estudios Románicos 34 (2025): 75–91, <https://doi.org/10.6018/ER.613411> | §2–3.6 (Cifrario E sections) | 2025; read 2026-12-08 | ▲ |
+| R2292-1 | `dspace.ut.ee` bitstreams, HTTPS + HTTP, 2025 and 2026 papers | — | 2026-12-08 | route, timeout |
+| R2292-2 | Wayback `available?url=` for both bitstreams and a handle | — | 2026-12-08 | route, no capture |
+| R2292-3 | `ecp.ep.liu.se` HistoCrypt archive; `histocrypt.org/proceedings`; `/past-events` | — | 2026-12-08 | route, archive ends 2023; past-events 404 |
+
+Every row has a link and a date; the three R rows are routes, not sources, and earn nothing.
+
+---
+
+## Information
+
+| id | source | information |
+|---|---|---|
+| F2292-1 | S2292-1 | The shared-pool setting's rule in its own words: subset per document, no code carrying two letters, with the {1,2,3,4}→{1,2,3}/{2,3,4} example. New material relative to F2289-26: the *example*, i.e. the pool is per-letter and the subset is a proper subset of a *letter's* set. |
+| F2292-2 | S2292-1 | The setting publishes **no** subset-size rule, no draw distribution, no cross-document frequency-rank rule, no per-letter pool sizes and nothing about openings or markers (§2–§4 read in full). The predictive direction is therefore qualitative only. |
+| F2292-3 | S2292-2 | One archive holds 126 Thirty Years' War keys, 93 analysed: 78 nomenclators, 82 with a homophonic part. The table is a letter-column grid, and "each column consists of a fixed/same number of elements" is listed as a flaw — equal homophone counts across letters are common, so rare letters do get as many signs as common ones. |
+| F2292-4 | S2292-2 | "In some cases there are different key users written on similar/equal keys" — a *pool* of signs is held by several users, not one. |
+| F2292-5 | S2292-3 | Venice's 1645 key: "two homophones per letter beginning with the A encrypted with 105 and 115", a vowel-sorted syllabary at 100–104, "a large number of nulls"; and the same cipher "was used for many years even after the adoption of a new one in 1645" — a table outliving its replacement. |
+| F2292-6 | S2292-3 | Amadi's design criterion, quoted there: a prince wants "to know that one cipher has that meaning (word or letter) and not another one". Fixity of the sign-to-meaning map across a correspondence is the goal being stated. |
+| F2292-7 | S2292-4 | The 1547 nomenclator has 125 symbols, 50 simple and 75 complex, where a complex symbol is a root with a dot or hyphen; 17 roots; 8 symbols used once. The pool is compositional (root × mark), so signs can be one-mark variants of each other. |
+| F2292-8 | S2292-5 | The 1565 Spanish cipher: figures 12–43 in alphabetical order, "three figures for each vowel and one for each consonant; no word or name codes occur", cipher "used inline inside otherwise-clear Spanish", the same key in two letters. |
+| F2292-9 | S2292-5 | Its capacity statement: "12–43 is exactly 32 values with nothing to spare, which is why no nulls or code groups exist." A table sized exactly to the alphabet has no room for a marker class. |
+| F2292-10 | S2292-6 | One graphic-symbol key across three documents and two correspondents, 1573–1575: a 103-sign calibration slip, then 178- and 35-sign passages, 316 tokens total, with vowel homophones, three double-letter ligatures, five static nulls and a cancellation sign that erases the preceding symbol (4/4). |
+| F2292-11 | S2292-6 | Nulls are positional: they are "inserted ... in pairs at cipher boundaries", and also inside a word — a boundary is where mutes collect. |
+| F2292-12 | S2292-6 | Openings are clear text: "immediately following the opening sentence in clear text, Speciano encloses 35 cipher symbols"; the 1573 letter has "five cipher passages ... interwoven with clear Italian prose". |
+| F2292-13 | S2292-6 | Cipher and hand share a graphic vocabulary: "the cipher glyph for t is itself visually identical to Renaissance cursive u", and a secretary slipped into plaintext cursive mid-encipherment. |
+| F2292-14 | S2292-7 | The released generator's rule: Hc ⊂ Γ3 ∪ Γ4, 1 ≤ |Hc| ≤ 5, uniform draw inside Hc, keys independent per text, all drawn from a pool of 11,000 sequences. |
+| F2292-15 | S2292-7 | The size is threshold-driven: "characters must exceed frequency thresholds within a text to receive additional homophones", giving the source's ladder 2.12 (50 chars) → 4.50 (1000), rarest letter one code, commonest five. |
+| F2292-16 | S2292-7 | "Because keys are generated independently, ciphertext entropy is not artificially constrained by global code reuse" — the released corpus is explicitly *not* the shared-pool setting of Stage 1. |
+| F2292-17 | S2292-8 | The plaintext behind such a corpus is HistCorp: 14 European languages, several genres and periods, with spelling-normalisation tools — so a frequency-dependent allocation is computed over a normalised, genre-mixed corpus, not over any one document. |
+| F2292-18 | S2292-6 | The table's own per-letter counts: vowels carry three or four signs (a = 3, e = 4, i = 3, o = 3), every consonant one, with a single tall-stem graphic variant for m. The allocation is by letter *class*, not by measured frequency, in a key held by two correspondents over two years. |
+| F2292-19 | S2292-9 | Spanish state practice distinguishes "cifras generales o particulares"; one key (**Cifrario B**) is indexed against dozens of 1554–1559 documents from different senders, and reconstructed keys are catalogued by user set and duration ("Cifrario mixto, usado entre 1554-1559 por Felipe II y Juana de Austria"). The research task is stated as identifying which key a ciphertext belongs to. |
+| F2292-20 | S2292-9 | A key document is "habitualmente del tamaño de un folio" with a very small sign hand, and reconstruction "nunca ofrece un cifrario completo": the working table is usually partial, and identification proceeds from fragments rather than from a complete key. |
+| F2292-21 | S2292-10 | The 1566 general cipher has six sections (simple alphabet, two-letter combinations, three-letter combinations, double consonants, null signs, whole-word vocabulary). Its alphabet is the same house layout as the 1565 Spanish key: numbers ascending 12–43, each with a dot above, every vowel three numbers and every consonant one — so a "pool design", not a one-off, is what a court reuses across ciphers. |
+| F2292-22 | S2292-10 | The class rule: "los números hasta el 100 (incluido) se utilizan para representar letras, sílabas o palabras completas. Si presentan un punto encima, hacen referencia a una letra; si no tienen ningún símbolo, representan sílabas; y cuando codifican una palabra completa, se escriben con una línea o vírgula encima." One numeric pool; a superposed mark assigns the class. |
+| F2292-23 | S2292-10 | Markers are positional and shared: nulls are any sign followed by a set symbol, and "cualquier línea que empiece con una ·H· o cualquier otra parte de un renglón después de este símbolo se considera también nula" — a line-initial sign nulls what follows. A general cipher and a particular cipher coexisted in the same correspondence (Cifrario E from mid-1565 to at least mid-1567; Cifrario F used concurrently and then exclusively). |
+
+Twenty-three items, each one passage making one point.
+
+---
+
+## Ideas
+
+Nothing below was tested. Costs are rough agent hours.
+
+| id | idea | source | prediction about the published glyphs | cost |
+|---|---|---|---|---|
+| I2292-1 | **The head is a fixed table entry, not a per-document subset draw.** In every many-document system read, the openings are the part that is not enciphered from the table (clear prose in both 1565 and 1574, or a dedicated fixed entry in the key-design literature, or a general/mixed cipher shared by a named user set), while the table itself is one sheet several users hold. If the eyes' head is such an entry, its signs are ordinary table signs, copied into every document, and never used as body letters. | own reasoning from F2292-2, -4, -8, -10, -12, -18, -19, -21, -23 | The first glyph (label 66) should match body labels in **graphic module** (same stroke vocabulary and size, as in F2292-7/F2292-13) but have **no body occurrences as a letter**; whereas the devise reading predicts a different graphic mode and a segmentation break, and a pooled-letter reading predicts body-frequency recurrence. The discriminator moves from *recurrence* to *module + distribution*. | 2–4 |
+| I2292-2 | **Boundary mutes.** Because nulls collect at cipher boundaries (F2292-11) and a head sits at a boundary, the labels immediately flanking the head should behave like mutes: a small set, low body frequency, regular position. | F2292-11, F2292-23, F2292-4 | Labels adjacent to the head are disproportionately ones that occur nowhere else, and the *first body label* after the head repeats across the bodies — a pattern that a devise does not produce, since a devise has no reason to attract mutes. | 1 |
+| I2292-3 | **Class marks on a shared base.** A documented general cipher puts letters, syllables and whole words on the *same* numbers up to 100, with a dot above for a letter, no mark for a syllable and a line above for a whole word; a 1547 key builds 75 of its 125 signs as a root plus a dot or hyphen, and its cipher glyph for t is visually identical to cursive u. So a shared pool can carry several classes on the same base shape, and an exact-equality recurrence test reads a class mark as a different sign. | F2292-7, F2292-13, F2292-22 | If the head is a class-marked entry, the first glyph (label 66) should share its **base** with a body label while differing in the superposed mark - one added dot, stroke or line - and that body label should behave like a letter. If no head label has a same-base body relative at all, the class-mark reading fails and a separate graphic mode (devise) gains. | Image work: a base-plus-mark decomposition for head and body labels, looking for same-base pairs. Two to four hours; needs a transcription-to-shape mapping. | unrun |
+| I2292-4 | **Two-axis head test.** Replace 2289's deferred presence test (T6) with a joint test: for each head label, record (a) whether it repeats in *every* body's head, and (b) its frequency in body positions. Three mechanisms then separate: fixed entry = repeats in every head, rare in bodies; pooled letter = repeats in every head only if it is in the pool's shared core, and frequent in bodies; clear-text opening = language-like frequencies in both. | own reasoning from F2292-1, -8, -12; extends T6 | The eyes' head labels should fall in one cell of that 2×2 pattern table, and the cell identifies the mechanism without any key recovery. | 1 |
+| I2292-5 | **Spare capacity decides whether a marker class can exist at all.** A table sized exactly to the alphabet has "nothing to spare" and no nulls (F2292-9); a table with vowel homophones, ligatures and nulls has spare slots (F2292-10). If the eyes' inventory contains signs that never behave like letters, the table had spare capacity and a head-entry or mute class is available; if every label behaves like a letter, the head must be letters. | F2292-9, F2292-10, F2292-21 | The count of labels whose distribution is non-letter-like is decisive in one direction: zero such labels rules out a marker class for the head, whatever the shape evidence says. | 1–2 |
+
+Five ideas; the first is the one this step would defend.
+
+---
+
+## Skimmed, not counted
+
+- Desenclos, *Unsealing the Secret: Rebuilding the Renaissance French Cryptographic Sources (1530–1630)*,
+  HistoCrypt 2018, HAL hal-04712231 — read the abstract and introduction only: an archival-typology programme
+  for French ciphers, no statement about a pool or a document subset, and no allocation rule. Gave nothing.
+- `ecp.ep.liu.se` HistoCrypt issue archive and `histocrypt.org` proceedings/past-events pages — used only as
+  routes (R2292-3).
+- The Marburg paper's figures 1–16 are images and were not read; only the text claims about them are used.
+
+## Found, not read
+
+- Láng, *Real Life Cryptology: Ciphers and Secrets in Early Modern Hungary* (AUP 2018, open access). The OAPEN
+  bitstream returned **403** on 2026-12-07 and the OAPEN REST API returned 403; the De Gruyter DOI
+  <https://doi.org/10.1515/9789048536696> was not pursued. Likely the best remaining body on how one court's
+  nomenclator served many correspondents over years.
+- *A Material History of Medieval and Early Modern Ciphers* (Routledge 2017) — only the publisher preview was
+  reachable; paywalled body, no bypass attempted.
+- Corso's Italian PDF of the Borromeo paper (same content as the English one read).
+- Zenodo 19911173, *Establishing a Document Layout Analysis Baseline for Historical Cipher Keys* (2026) — found
+  while routing; the key-image layout question is adjacent but not this question.
+
+---
+
+## Five-line summary
+
+1. Everything the record holds on shared sign pools was screened first, and no held body says how one pool was
+   built, sized or allocated across documents, so the step went on.
+2. The 2026 shared-pool setting states its rule plainly — each document uses a different proper subset of one
+   per-letter pool and no code carries two letters — but publishes no drawing rule, no subset size and nothing
+   about openings, so it cannot predict how many head signs recur.
+3. Six documented many-document systems were read: a Thirty Years' War key collection where one table has
+   several users and often equal homophone counts per letter; a Venetian key reused for years; a 1547
+   nomenclator whose signs are built as root-plus-mark; the 1565 Spanish and 1573–1575 Italian ciphers, both of
+   which keep the opening in clear prose and put the cipher inline; and the Spanish state ciphers, which name
+   general or mixed keys by their user set and duration and index one key against dozens of letters, and one
+   1566 general cipher that puts letters, syllables and whole words on the same numbers and lets a mark above
+   the number decide which class the sign belongs to.
+4. The practice therefore says the head's signs *can* be ordinary table signs without ever recurring as body
+   letters — they would be a fixed entry copied into every document — which makes plain recurrence a weaker
+   discriminator than 2289 assumed and moves the test to graphic module plus distribution.
+5. Next: measure, on the published positions only, whether the first glyph (label 66) and its companions repeat
+   in every head and how often they occur in body positions, and read that against the three-mechanism pattern.
+
+---
+
+## Limits of this step
+
+Read-only. No test, count, formula or fit at the cipher's own scale; no synthetic data; nothing fitted to the
+eyes; no arithmetic at 83, 1,027, a window length or a panel count. Every number quoted is its source's own.
+Two of the seven new bodies (S2292-5, S2292-6) are self-published Zenodo deposits, not peer-reviewed, and are
+marked as such wherever used. Two intended bodies (the 2025 key-extraction and 2026 alphabet-identification
+papers) could not be reached; the routes are dated above and are not retried.
