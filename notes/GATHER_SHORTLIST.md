@@ -1,36 +1,63 @@
 # Gathering shortlist · December 7, 2026
 
-## Step 2274 refresh — the ranked twenty (December 7, 2026) — **current**
+## Step 2278 refresh — the ranked twenty (December 7, 2026) — **current**
 
-Refreshed by lane 1 after folding steps 2270 (seven rows), 2271 (eleven) and 2272 (eleven) and after this step's
-eighteen. Nothing was run; **every entry below is unrun** and none is a plan. The order is a subjective ranking by
-how cheaply a row could change a conclusion, not by how likely a solution is. Five rows enter: **I2270-1** (the
-alignment test, which replaced the refuted I2267-3), **I2274-1** (rubric-or-text: a heading is not bound by the
-text's statistics), **I2274-2** (the insufficient-name test: a name shared by all nine cannot identify any one of
-them), and, after the continuation, **I2274-9** (the secundo-folio test: if the nine are copies of one text, the
-separator must lie outside the glyph stream) and **I2274-14** (the minimum-length test: a name-like run should be
-short and not scale with the body). The five they displace — I2263-19, I2263-27, I2256-2, I2247-3 and I2261-9 — sit
-below the twenty, unrun. The last continuation added **I2274-15** (the absorption seam: an absorbed marginal
-label should leave a break in the layout, not in the glyph statistics) and **I2274-16** (the added-label
-prediction: a title added per copy or inferred from its text should vary at least once among nine copies);
-both stay unrun and neither displaced a ranked row. The third sitting added **I2274-17** (the jar-label test:
-if the shared run is a container label, the per-object data should sit in c0 or the frame), which enters the
-twenty at 19 and displaces I2263-29, and **I2274-18** (the reading-unit test: a named slice of a continuous scroll
-should continue from one message into the next), which stays below the twenty because it needs a 45-minute
-positional alignment and a declared reading order. Newly
-cheap this step: the fixed-opening question now has a documentary test (heading versus first line) and a physical
-analogue (the copy's own second-folio opening) rather than only a genre analogy. The fourth sitting added
-**I2274-19** (the detachable-tag test: a phrase that is "not a title" can still be quoted alone as a second
-title, so a name-like shared run should recur inside the bodies or outside the nine), which stays below the
-twenty because it needs a 45-minute positional search and a declared reading order. This sitting also folded
-step 2273 (nine rows; I2273-10's title question is now carried here by I2274-1…-23, and I2273-15 bounds I2270-4
-with a one-sided ragged seam), and added **I2274-20** (the production-layer test: a label can be told from text
-by hand, rule and the space left before it), which enters the twenty at 18, displacing I2267-10 (single-variant
-leverage), and three rows that stay below it: **I2274-21** (redundancy: a label need not say what the text
-already says), **I2274-22** (the epithet rule: alike names are separated by a word appended to the name, so the
-per-copy word should sit at the end of the shared run) and **I2274-23** (the catch-line: a shared run at a tail
-naming the next message would fit a *reclamans*, and a run identical at every head and absent from the tails
-does not).
+Refreshed by lane 1 after the step 2278 fold (six I2274 rows kept, eighteen struck; three I2275 rows kept,
+thirteen struck) and after this step's three ideas. Nothing was run; **every entry is unrun** and none is a
+plan. Four rows enter: **I2278-1** (the address slot: a file varies only the addressee, so the first divergence
+should be one short substitution), **I2278-3** (the arenga: type diversity should jump at the first split),
+**I2274-5** (the explicit as fallback: cross-branch equality should rise toward the tail) and **I2275-7** (a tag
+over a fixed subset: the constant should cover the whole varying field). They displace four rows that step 2278
+struck because they restated a kept row or the recorded split at 2: I2274-2, -9, -14 and -17. Three further new
+rows stay below the twenty for cost: **I2278-2** (an abbreviation keeps the edges of what it cuts, so look for a
+prefix/suffix resume), **I2274-18** (the reading unit: consecutive messages as slices of one scroll), **I2274-19**
+(the detachable tag: recurrence outside the nine), and **I2275-8**, **I2275-14**.
+
+1. **I2247-6** (unrun) — The binomial rung, all 1,600 maps of `x^n(x^{41}+a)` under one declared naming with the
+   4/4 gate (1–2 h, own freeze). Still the cheapest untested *family*.
+2. **I2246-1** (unrun) — One shared value between two letter-moves kills every Latin-square description at once
+   (25 min).
+3. **I2246-15** (unrun) — Parker fixed-label and cycle-type census: exactly one fixed label and one shared cycle
+   type, or the whole diagonally-cyclic family dies (25–30 min).
+4. **I2274-1** (unrun) — Rubric-or-text: a heading is not bound by the text's own statistics, so a shared run
+   that is *more* regular than the bodies fits a heading and one that obeys both rules fits the first line
+   (30 min, positions and types only).
+5. **I2278-1** (unrun) — The address slot: every filing practice read keeps the addressee as its heading and
+   drops the rest of the frame, so if the nine are filed copies of one dispatch the only divergence should be
+   one short, address-shaped substitution per copy, of near-equal length, never recurring; unequal-length
+   divergence at 2, 5, 9, 20 and 24 means the shared head is written text (30 min, positions and lengths only).
+6. **I2258-1** (unrun) — Positional exclusion: no trigram's first two eyes are both left or both down; ten
+   specific absent trigrams are predicted if the 2023 remark holds (15 min, naming-free).
+7. **I2261-15** (unrun) — In-game use audit: does any surface besides the message display reuse a panel mark?
+   (1 h, reading only).
+8. **I2266-14** (unrun) — Obligatory opening, dispensable closing: a shared closing run would refute the letter
+   model and move the reading to the charter (1 h, positions only).
+9. **I2266-16** (unrun) — One text, nine addressees: the first divergent stretch should be short and rank-keyed
+   with shared material resuming (1.5 h, positions only).
+10. **I2274-5** (unrun) — The explicit as fallback: indexes record the end because beginnings are lost or
+    shared, so cross-branch equality should rise toward the tail and be highest where the heads diverge
+    (45 min, positions only).
+11. **I2278-3** (unrun) — The arenga is what filing removes: type diversity should jump across the first split,
+    a small closed set before and a larger open set after, with names and numbers only after (30 min,
+    published positions and types only).
+12. **I2270-1** (unrun) — The alignment test: each East–West block boundary is classified against documented
+    panel edges.
+13. **I2263-1** (unrun) — Allograph/homograph audit (needs the image authorisation already flagged).
+14. **I2263-14** (unrun) — Frequency-optimised inventory test: a working shorthand concentrates abbreviation on
+    frequent words.
+15. **I2264-4** (unrun) — Positional determiner test: a mute determiner is confined to word-final position.
+16. **I2263-8** (unrun) — Omission-licence consistency: recoverable positions are the grammatically forced ones.
+17. **I2274-20** (unrun) — Production-layer test: a label added per copy differs from a label set with the text
+    by hand, ink, ruled line and the space left before it (45 min, published images, deferred).
+18. **I2275-7** (unrun) — A tag over a fixed subset: if the opening is computed at all, the computation must run
+    over fields that do not vary, so the constant should cover the whole covered field and the splits should
+    fall on its boundaries (45 min, panel text and published positions).
+19. **I2274-24** (unrun) — Supplementation test: a head that only repeats the bodies is derivative, one that
+    supplies what no body supplies is authored (1 h, positions only).
+20. **I2271-4** (unrun) — The eyes follow the *littera* shape — fixed head, no fixed close — rather than a
+    form-book's head-and-tail frame.
+
+## Step 2274 refresh — the ranked twenty (December 7, 2026) — **superseded by the step-2278 refresh above**
 
 1. **I2247-6** (unrun) — The binomial rung, all 1,600 maps of `x^n(x^{41}+a)` under one declared naming with the
    4/4 gate (1–2 h, own freeze). Still the cheapest untested *family*.
@@ -98,7 +125,7 @@ I2247-3; I2261-9; I2263-29; I2267-10; I2274-18; I2265-1,
 -2, -4, -5, -8; I2246-2, -3, -5, -14, -16, -20; I2244-1, -2, -5, -6, -10, -11, -12, -15, -16; and the 2254 corpus
 rows T2254-1 to T2254-20, which are coverage and provenance checks rather than experiments against the panels.
 
-## Step 2271 refresh — the ranked twenty (December 7, 2026) — **superseded by the step-2274 refresh above**
+## Step 2271 refresh — the ranked twenty (December 7, 2026) — **superseded by the step-2278 refresh above**
 
 Refreshed by lane 1 after folding steps 2266 (eighteen rows), 2267 (fourteen) and 2269 (five), and after the
 2026-12-03 review struck I2263-15, -16, -18, -21 and I2264-2, -5, -7, -8 and after the step-2268 review removed

@@ -1,3 +1,51 @@
+<!-- Step 2278 rows, lane 1, 2026-12-07. Reading only: no test, score, fit or measurement was run. -->
+
+**Daily summary, 2026-12-07 (step 2278, lane 1).** I read seven public documents about what a filed copy keeps
+of the letter it records — the Vienna edition of Innocent III's register fragment (which prints, for one letter,
+the register entry against the copy the recipient kept), Savill's study of Gregory the Great's register,
+Heckel's 1908 comparison of papal, English, French, Sicilian and Aragonese register practice, a thirteenth-century
+papal penitentiary form book, the Plumpton family letter book, a 2025 article on a papal legate and a Fordham
+note on a register page — and ran nothing. The answer is the same in every chancery read: the filed copy keeps
+the *addressee*, the case and sometimes the date, and drops the sender's titles, the greeting, the close and
+every formula the office's model book already supplied, because a fixed formula carries no news; the one place
+an opening works as a key is an index summary that gives the first words *instead of* the address.
+Read in both forms, Innocent III's letter to Fano differs from the copy sent to Pesaro at fourteen points, of
+which one is the whole protocol and thirteen are body readings, and the letter to Ely and Bury survives in the
+register only from the middle of its body, the greeting coming from a Glastonbury cartulary. So the eyes'
+constant head is the one thing a file does not produce: nine filed copies would each be headed by their own,
+differing address, and nothing readable appeared. What comes next is a cheap positional test of whether the
+first divergence among the nine is one short, address-shaped substitution or the start of running text.
+
+## Step 2278 — what a filed copy keeps (reading only)
+
+Full note: [GATHER_2278](gather/GATHER_2278.md); receipts in `results/gather_2278_20261207/`.
+**7 sources read (6 counted), 26 information items, 4 ideas.** Start 12:41 UTC. No eye input opened, hashed,
+searched or measured; no test, script or arithmetic at 83, 1,027, the window lengths or the panel counts.
+
+| ID | Question | Result | One numerical line |
+| --- | --- | --- | --- |
+| T2278-1 | Did the record already hold this corner? | **Partly**: 2274 held the register's abbreviation rule from one tertiary page; no body had been read on what a *filed* copy keeps against the letter it records | 9 terms, 145 gather notes screened |
+| T2278-2 | Does a register keep the letter's frame? | **No**: it keeps the address and drops titles, greeting, close and the formulas known from the model books ("ständig wiederkehrende Formeln … kürzte man ab") | 4 chanceries agree |
+| T2278-3 | What does one letter look like in both forms? | Innocent III to Fano (register, Reg. Vat. 5 fol. 14r–v) against the Pesaro copy: **14 differences**, of which **1 is the whole protocol** (titles + greeting) and 13 are body readings | 14 differences stated field by field |
+| T2278-4 | Can a papal register pair be had for that year? | **No**: of 57 registered letters "Original ist keines erhalten, kopial sind zwei Briefe vorhanden" — 0 originals, 2 copies | 57 entries, 0 originals |
+| T2278-5 | Do the entries carry dates? | **Often not**: 27 of the 57 dispatched letters have no date, and two can be dated only from a recipient's copy | 27 of 57 undated |
+| T2278-6 | What is the file's finding key? | The **address**: "bildeten die Adressen … das einzige Hilfsmittel zu deren Auffindung"; headings are "die Adresse in knappster Form", sometimes a keyword instead | 3 key types |
+| T2278-7 | Does anything inside the file key on the opening? | **Once**: the register's own medieval index gives "das Incipit oder die Adresse und eine Nummer", undated, as a summary | 7 of 57 letters in the index |
+| T2278-8 | What does the model book fix, and what does it leave open? | Fixed segments named by their edges (`etc.`, `etc. usque [word]`); slots are names, places, sums; the models carry **no greeting and no date** | 2 edge markers, 3 slot types |
+| T2278-9 | How much do two copies of one letter differ? | Fano/Pesaro **14** points; Gregory Reg. xi.4 against its CCCC 223 reworking **12** points plus 2 marginal headings | 14 and 12 |
+| T2278-10 | What does a family letter book keep that a register drops? | The whole frame: address line, "I recommend me unto you", devotional close, place and date — because it copies for the household, not for the office | 1 letter, 4 frame elements |
+| T2278-11 | Does a letter book measure its own losses? | **Yes**: Dodsworth's 24 transcripts, "all yet contained in the Towneley MS., save three"; 26 transcripts stood in the torn-off part of the book | 21 of 24 survive |
+| T2278-12 | Which sweep is refused? | Zutshi's thesis (controlled access), the Kent thesis (host unreachable), OAPEN (403), the Lisle Letters (lending only), a Cambridge Core chapter (login redirect) | 5 dated refusals |
+
+**New ideas (I2278-1…-4).** None was tested; each predicts something about the published glyphs.
+
+| ID | Hypothesis | Prediction about glyph 66, the splits or the aligned windows | Rough cost | Status |
+| --- | --- | --- | --- | --- |
+| I2278-1 | **The address slot is the only thing a file varies.** Every filing practice read keeps the addressee as its heading and drops the rest of the frame (F2278-17, -18, -7). | If the nine are filed copies of one dispatch, the only divergence should be one short, address-shaped run per copy: segments of near-equal length, none recurring, bodies shared. Unequal-length divergence at 2, 5, 9, 20, 24, or no substitution group at all, means the shared head is written text. | 30 min, positions and lengths only | unrun |
+| I2278-2 | **An abbreviation keeps the edges of what it cuts.** The register and the model book both replace a repeated block by its first and last words (`ut supra usque …`; `etc. usque …`; F2278-9, -21). | If the shared head abbreviates a repeated passage, some later run should begin with the head's first glyphs, break off, and resume with its last glyphs. A head that never resumes anywhere fits a written-out opening. | 25 min, positions only | unrun |
+| I2278-4 | **A title can belong to the dossier, not to each piece.** Frederick II's register had no headings, but related pieces could be given one common title written before them. | If the shared run is a dossier title it should stand at the head of the *group* — once, or differing between groups — not identically in all nine; a run identical in all nine argues against a dossier title and for the text's own opening. | 20 min, positions only | unrun |
+| I2278-3 | **The arenga is what filing removes.** The register loses the general preamble and keeps the case (F2278-20); a canon-law excerpt does the reverse (S2278-1). | Type diversity should *jump* across the first split — a small closed set before, a larger open set after, with names and numbers only after. A head drawn from the same distribution as the body argues that no arenga is present and the split is inside running text. | 30 min, published positions and types only | unrun |
+
 <!-- Step 2274 rows, lane 1, 2026-12-07. Reading only: no test, score, fit or measurement was run. -->
 
 **Daily summary, 2026-12-07 (step 2274, lane 1).** I read fifty-nine public pages about how books,
@@ -121,34 +169,58 @@ second folio), so a heading shared by all nine members can name the work and sti
 | T2274-17 | Does the earliest library catalogue key on the opening? | **NO**: the *Pinakes* sorted by genre and then "alphabetized by author", and held "the first line of the work" as one field of seven, beside biography, summary, origin and doubts | 1 catalogue, 7 fields |
 | T2274-18 | Can a shared opening be a seal rather than a name? | **YES**: "Thus have I heard" opens a whole class of Buddhist texts as a "seal of authenticity", called "the generic preface" in Chinese exegesis; the individual title sits outside it | 1 formula, 1 quotation |
 
-## Ideas (I2274-1…-24, all unrun)
+## Ideas (I2274-1…-24: six kept, eighteen struck)
 
-| ID | Hypothesis | Prediction about glyph 66, the splits or the aligned windows | Rough cost | Status |
+| ID | Hypothesis (kept) | Prediction about glyph 66, the splits or the aligned windows | Rough cost | Status |
 | --- | --- | --- | --- | --- |
 | I2274-1 | Rubric-or-text: a heading is not bound by the text's own statistics. | A shared run that is *more* regular than the bodies — no adjacent equals where the bodies avoid them, or flatter counts — fits the heading; if it obeys both rules it fits the first line. | 30 min, positions and types only | unrun |
-| I2274-2 | Insufficient name: a name shared by all members identifies none, so indexes add an outside key. | If the shared head is a name, some discriminator outside the glyph stream must exist for the nine (a panel or place index, or the distinct c0). | 20 min, published positions only | unrun |
-| I2274-3 | The formulaic-opener exception: an opening-ordered index had to except a leading "Alleluia". | The discriminating material should begin immediately after the fixed run, not inside it; divergence inside the shared run counts against the formula reading. | 1 h, positions only | unrun |
-| I2274-4 | Several incipits per work: a prologue or quoted lemma gives a work a second opening. | There should be a second seam *before* the shared run as well as after it; one seam only fits a set that starts at the text proper. | 1 h, positions only | unrun |
 | I2274-5 | The explicit as fallback: indexes record the end because beginnings are lost or shared. | Cross-branch equality should rise toward the tail and be highest just where the heads diverge. | 45 min, positions only | unrun |
-| I2274-6 | The revision break: a rewritten opening destroys the identifier. | Two openings across the nine would mark a revision inside the set; a single opening is evidence against one. | 30 min, positions only | unrun |
-| I2274-7 | The mid-phrase test: an incipit is most obviously not a title when it stops inside a grammatical unit. | A split at 2, 5, 9 or 20 falling inside a glyph "word" favours the incipit; a clean boundary favours the title. | 1–2 h, needs a declared word prior | unrun |
-| I2274-8 | The address analogue: decretals are known by two words but cited by number. | If the nine are one work in nine copies, only a positional key should separate them, with no glyph-level difference inside the shared run. | 15 min, positions only | unrun |
-| I2274-9 | Secundo-folio analogue: when copies share an opening, the copy's own opening at a fixed place is the discriminator. | The shared run should be identical in all nine, and the only separator should be outside the glyph stream (a panel, place or copy mark); near-identical rather than identical runs weaken the copy reading. | 20 min, published positions only | unrun |
-| I2274-10 | Collation norm: an incipit file standardises on the opening even at the cost of uniqueness, because its first job is to group like items. | The nine should be *more* alike inside the shared run than matched random runs, with one clean divergence point after it; variation inside the run argues against a collating label. | 1 h, positions only, matched-run control | unrun |
-| I2274-11 | Display-hand rule: titles and rubrics are written in a hand, size or colour unlike the text's. | Glyph 66 would be drawn differently from body letters (size, form, placement) and not merely be frequent; this must wait for a permitted look at the published images. | 30 min, images/types only; deferred | unrun |
-| I2274-12 | Double naming: a roll carries the title at the end and the tag outside; a codex can carry two titles, head and tail. | A second label-like element should sit at each message's close (a repeated end glyph or formula), not only at the head; its absence fits a single head. | 45 min, positions only | unrun |
-| I2274-13 | The surviving name: six *Shijing* poems exist only as titles, so a name can outlive its text. | The shared run may be a surviving fragment of lost front matter and may read as an incomplete phrase with no semantic continuation into the body. | 1 h, needs a declared word prior | unrun |
-| I2274-14 | Minimum-length rule: a musical incipit is conventionally "at least 2 bars or 6 non-repeated notes" — long enough to distinguish, no longer. | A name-like shared run should have a short conventional length that does not scale with the body; a prefix whose length tracks the message fits text, not a label. | 15 min, positions only | unrun |
-| I2274-15 | Absorption seam: titles sat in the margin, sometimes in another hand, sometimes long after the text, and "crept into" the column, so an absorbed label leaves a seam in the layout. | If the shared run is an absorbed label, the break after it should be a layout discontinuity (a gap, spacing change or indent) rather than a change in glyph statistics; a purely statistical break fits text. | 45 min, published images only, deferred | unrun |
-| I2274-16 | Added-label prediction: a title is a separate artefact that can circulate alone, be added per copy, or be conjectured from the text it labels. | Nine identical runs with no variant argue that the run was set once by the maker, not added by each copy; a per-copy or inferred title should vary at least once among nine copies. | 15 min, positions only | unrun |
-| I2274-17 | The label on the jar: a *titulus pictus* is painted on the container, states commodity, weight and owner in a fixed grammar whose case marks each field's role, and the same jar can be relabelled on reuse. | If the shared run is a container label, the per-object data (the copy's own number, owner or weight) should sit in the distinct c0 or in the frame, not in the body, and only the commodity should be common; a per-message difference inside the body argues against the label reading. | 20 min, positions only | unrun |
 | I2274-18 | The reading unit's name: a parashah is named by one or two distinctive words of its opening, yet names a slice cut from a continuous scroll for one week of a cycle, not a separate work. | If the shared run names a reading unit rather than a work, consecutive messages should be successive slices of one continuous text — the tail of one continuing where the next begins, or overlapping — whereas copies of one work diverge at once after the head. | 45 min, positions only | unrun |
 | I2274-19 | The detachable tag: *arma virumque* is "not a title" yet works as "a detachable tag" and "a kind of second title", quoted outside the poem while the poem keeps its official name; the opening is what citation lifts. | If the shared run were such a tag, it or a fragment should recur inside the bodies as an allusion, or appear as a separate short label outside the nine, while the bodies stay otherwise unrelated; a run that never recurs and has no outside twin fits text better. | 45 min, positions only, deferred | unrun |
 | I2274-20 | Production-layer test: a label added per copy can be told from a label set with the text by hand, ink, ruled line and the space left before it (the P66 title added by a secondary hand against P75's pre-planned titles; the Hyperides beginning-title "in smaller and more cursive letters than the main scribe"). | If the shared run is a label rather than text, the seam after it should be a layout seam — extra space, a rule, a change of hand — and the run should not obey the bodies' own spacing; a purely statistical break with no layout trace fits text. | 45 min, published images only, deferred | unrun |
-| I2274-21 | Redundancy test: a label need not say what the text already says — P46's titles omit Paul because "his name is the first word in each letter". | If the shared head names the work and each body then names itself, the head's content should overlap the body's first glyphs after the split; a head with no overlap says something the bodies do not, which fits a name given from outside. | 1 h, positions only | unrun |
-| I2274-22 | Epithet rule: alike names are separated by a word appended to the name ("Ajax the whip-carrier", "Oedipus Tyrannus"), while the official record keeps the bare name. | If the nine share a name and are told apart by a per-copy word, that word should sit at the *end* of the shared run, contiguous with the divergence, not scattered through it; the distinct c0 is a second candidate position. | 30 min, published positions only | unrun |
-| I2274-23 | Catch-line: a *versus reclamans* is the opening line of the next book written after the last line of the previous one, and the Hippocratic catch-lines point to the *wrong* treatises because they come from an older edition in another order. | If the shared run were a catch-line it would sit at a *tail* and name the *next* message, so the head of each message should match a run in another message's tail; a run identical at every head and absent from the tails argues against it. | 30 min, published positions only | unrun |
 | I2274-24 | Supplementation test: a label that only repeats the text is derivative (an editor's or compiler's), while one that supplies what the text lacks is not, and a competent label avoids saying what the text already says. | The two rules point opposite ways, so the *kind* of overlap matters: if every element of the shared run recurs in the bodies it fits a derived or editorial head; if the run carries what no body supplies — a name, an owner, a number — it fits an authored label. | 1 h, positions only | unrun |
+
+**Struck at step 2278** (lane-1 fold; each row was a variant of a kept row or of the published split at 2, and none is carried):
+- ~~I2274-2~~ an outsider key separates the copies — see **the recorded split at 2**.
+- ~~I2274-3~~ the formulaic-opener exception — see **I2274-1**.
+- ~~I2274-4~~ a second seam before the head — see **I2274-1**.
+- ~~I2274-6~~ a revision break inside the set — see **I2274-5**.
+- ~~I2274-7~~ a split inside a grammatical unit — see **I2274-1**.
+- ~~I2274-8~~ two words vs a citation number — see **the recorded split at 2**.
+- ~~I2274-9~~ the copy's own second-leaf opening — see **the recorded split at 2**.
+- ~~I2274-10~~ the collating norm — see **I2274-1**.
+- ~~I2274-11~~ a different hand for the label — see **I2274-20**.
+- ~~I2274-12~~ a second label at the tail — see **I2274-19**.
+- ~~I2274-13~~ a name that outlives its text — see **I2274-19**.
+- ~~I2274-14~~ a conventional minimum length — see **I2274-1**.
+- ~~I2274-15~~ an absorbed label leaves a layout seam — see **I2274-20**.
+- ~~I2274-16~~ a label added per copy varies once — see **I2274-20**.
+- ~~I2274-17~~ the container label's case grammar — see **the recorded split at 2**.
+- ~~I2274-21~~ redundancy between label and text — see **I2274-24**.
+- ~~I2274-22~~ an epithet appended to the name — see **the recorded split at 2**.
+- ~~I2274-23~~ the catch-line at the tail — see **I2274-19**.
+
+The six kept rows are the ones that decide something the others restate: **-1** rubric-or-text, **-5** the explicit as fallback, **-18** the reading unit, **-19** the detachable tag, **-20** the production layer, **-24** supplementation.
+
+## Folded from step 2275 (lane 2) — three accepted rows, thirteen struck
+
+Folded 2026-12-07 by lane 1; `notes/pending/step2275_IDEAS_ROWS.md` deleted. The step read 52 documents on what a
+constant element proves when it carries authenticity rather than a key (IFF, MACs, test keys, call signs, duress
+codes, radio Londres, the shibboleth, protocol heads). Three rows are kept; the other thirteen are one-line
+pointers below and none is carried.
+
+| ID | Hypothesis (kept) | Prediction about glyph 66, the splits or the aligned windows | Rough cost | Status |
+| --- | --- | --- | --- | --- |
+| I2275-7 | **A tag over a fixed subset, so look for the subset, not the tag.** If the opening is computed at all, the computation must run over fields that do not vary across the nine. | The constant should extend over the whole covered field, and the splits at 2, 5, 9, 20 and 24 should fall on boundaries of the covered set. | 45 min, in-game panel text and published positions | unrun |
+| I2275-8 | **Ask for the other half.** A split secret predicts one complementary constant elsewhere, shared by the same messages and never inside bodies. | At most one such stretch should be found; its absence refutes the split reading. | 30 min, positions only | unrun |
+| I2275-14 | **The first slot may be fixed in kind rather than in value.** The Grand Fleet rule made the first group "always a coloured group" while leaving its lights free. | The constraint on position 0 should be a *class* constraint, glyph 66 drawn from a small set that also occurs elsewhere; a glyph confined to position 0 and appearing nowhere else is a constant identity instead. | 20 min, published frequencies only | unrun |
+
+**Struck (thirteen):** ~~I2275-1~~ net call → **I2275-7**; ~~-2~~ day code → **I2275-7**; ~~-3~~ heading with a count
+→ **I2275-7**; ~~-4~~ fingerprint of one hand → **I2275-14**; ~~-5~~ scoring a check without naming its fields →
+**I2275-7**; ~~-6~~ the head as nulls → **I2275-7**; ~~-9~~ padded constant → **I2275-7**; ~~-10~~ null prefix
+before each field → **I2275-14**; ~~-11~~ challenge and reply → **I2275-8**; ~~-12~~ a painted mark rather than an
+encoded one → **I2275-14**; ~~-13~~ reply as a function of the challenge → **I2275-14**; ~~-15~~ selector prior to
+the key → **I2275-8**; ~~-16~~ net opening with two slots → **I2275-7**.
 
 ## Folded from step 2273 (lane 3) — nine accepted rows, none run
 

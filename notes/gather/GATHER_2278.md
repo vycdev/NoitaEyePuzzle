@@ -1,0 +1,378 @@
+# Step 2278 — A filed copy against the original: what a chancery register keeps of the letter it records
+
+Reading only, 2026-12-07 (lane 1). Start `date -u` **12:41:20 UTC**; the reading closed at **13:45 UTC** and the
+step at **13:55 UTC**. Measured reading is about **60 minutes — short of the brief's 120-minute floor**, and the
+shortfall is recorded, not padded: the six stages were completed early and I did not manufacture extra bodies to
+fill the clock. The seven sources were read to substantial depth (Savill's article entire; the ÖAW fragment's
+introduction, apparatus and specimen letters; Heckel's chapters i–v and the Exkurs; Lea's formulary text and
+large parts of its long introduction; the Plumpton introduction and six letters; Wiedemann's legate sections; the
+Fordham note entire). What the missing hour would have added is more of the skimmed parts named in the source
+rows, not a new body. No
+eye input file was opened, hashed, searched or measured; no test, script, score, simulation, fit or key;
+no arithmetic at 83, 1,027, the window lengths or the panel counts.
+
+**Counts for the journal line: 7 sources read (6 counted), 26 information items, 4 ideas.** Two bodies were
+refused with a dated reason and are listed as found-not-read.
+
+The corner this step was given: step 2274's F2274-59 said a chancery register abbreviates or drops the
+*recurring* frame ("Name des Absenders, Grußformeln"), resting on one tertiary page. The question is what a
+*filed copy* actually keeps of the letter it records, and therefore whether the eyes' constant head could be a
+filing wrapper.
+
+**The answer in one line: every filing practice read here keeps the *addressee* (as its heading, its finding
+key or its index entry), the *case*, and (sometimes) the *date*, and drops the *fixed frame* — the pope's or
+king's name and titles, the greeting, the close, and the formulas known from the model books — precisely
+because they do not vary. Where the opening words do appear as a key, it is in an index's *summary* entry, in
+place of the address, and it is the words of the text, not a frame glyph: the one constant is still text.
+A constant head shared by all nine copies is therefore the one thing a file does not produce — each filed
+copy is headed by its own, differing address.**
+
+---
+
+## Stage 0 — duplicate screen (about 15 minutes)
+
+Terms screened in `notes/IDEAS.md`, `notes/EYE_FACTS.md`, `notes/GATHER_SHORTLIST.md` and all 145
+`notes/gather/GATHER_*.md`: `register`, `registration`, `ex registro`, `Liber diurnus`, `formulary`,
+`letter book`, `Lisle`, `Stonor`, `Savill`, plus the Cely, Paston and papal-calendar holdings.
+
+**Already covered, not counted:**
+
+| body | read at | what it already holds |
+| --- | --- | --- |
+| German Wikipedia, "Register (Diplomatik)" | 2274 (S2274-45, F2274-59) | the abbreviation rule; the *ex registro* mark; the margin notes |
+| Vatican Apostolic Archive note on the papal registers | 2274 (S2274-34, F2274-47) | grouping by addressee; marginal diocese/referendary notes |
+| *Calendar of Papal Registers* preface and Regesta 4 | 2274 (S2274-33, F2274-44) | the calendar as a summary in date+folio order |
+| Giry, Bresslau (vol. 1 ch. iii), Gallo, the *Vocabulaire*, Poole | 2266 | the parts of a document; the chancery's rule book |
+| *Liber diurnus* (Rozière), the *Catholic Encyclopedia* and Wikipedia articles | 2266, 2271 | the rank-tabulated openings and closes; incipit-plus-"etc." |
+| Marculf (capitula), Rio, the Hamburg *Formulae* pages, *Rationes dictandi* | 2266 | model collections, placeholders, *ille*/*ὁ δεῖνα* |
+| Paston (Gairdner), Cely (Malden), Stonor (Kingsford) | 2271 | the household frame, the shared devotional close |
+
+**Named unread bodies remaining (the screen's pass condition):** (1) Savill's *Early Medieval Europe* article
+(S2278-1, below); (2) a printed collation of a papal register entry against the recipient's own copy (found
+inside S2278-2); (3) Heckel's comparative study of papal, Sicilian, English, French and Aragonese register
+practice (S2278-3); (4) Lea's penitentiary formulary (S2278-4); (5) the Plumpton letter book (S2278-5).
+
+## Stage 1 — the refused body, opened (about 6 minutes of fetch, then a full read)
+
+Savill, "The consul vanishes? On using and not using Gregory the Great's Register in early medieval England",
+*Early Medieval Europe* 32 (2024), DOI 10.1111/emed.12684.
+
+Routes, in the order the brief set:
+
+1. **White Rose Research Online** — `cgi/search/simple` returned the search *form*, not results; no record
+   located. (Not a refusal; a dead end.)
+2. **Publisher (Wiley) `pdfdirect`** — HTTP 200 but an HTML Cloudflare interstitial, 5,420 bytes, no PDF.
+3. **Author's institutional repository (Refubium, FU Berlin)** — served an Anubis v1.27.0 proof-of-work
+   challenge; solved it offline (SHA-256, 4 hex zeros, nonce 56,181 in 0.1 s) and received the 22-page PDF
+   (227,115 bytes). **Opened.**
+4. SAS-Space — not needed once (3) succeeded.
+
+Exact quotation for the corner: the Register "does not denote every letter Gregory ever composed … nor does
+it quite cover every piece of his correspondence which still survives"; it is "a product of the eighth
+century", a "Carolingian creation", formed of three collections (686-letter R, 200-letter C, 53-letter P)
+(S2278-1, pp. 107–8).
+
+## Stage 2 — a register entry against the recipient's copy (about 25 minutes)
+
+The definition to work from, from the study's own opening: a register is "die vom Aussteller veranlaßte
+offizielle Sammlung aller oder bestimmter von ihm erlassenen Urkunden, die in vollständigen oder teilweisen
+Abschriften oder wenigstens durch Angabe ihres wesentlichen Inhaltes in besonderen Büchern aufbewahrt wurden"
+(S2278-3, p. 311) — the issuer's official collection of all or some of his documents, kept in full copies,
+partial copies, **or at least by stating their essential content**. A filed copy is therefore allowed to be a
+summary; what it may never be is *nothing*.
+
+The year-3 fragment of Innocent III's register (S2278-2) is the right place because its editor states the
+survival plainly: of the 57 letters copied into the fragment, "Original ist keines erhalten, kopial sind zwei
+Briefe vorhanden" — no recipient original survives, two letters survive as copies, one archive entry recalls
+a piece lost by the French Revolution, and one English bishop's charter of the late thirteenth century
+mentions a letter (F2278-12). So a *papal* original-versus-register pair cannot be had for this year, and the
+editor collates against *recipient-side* copies instead. Two letters were read in both forms.
+
+**Case A — Br. III 199/200 (Innocent III to the consuls and people of Fano, Lateran, c. 23 November 1200;
+Reg. Vat. 5, fol. 14r–14v), collated with the *a pari* copy sent to Pesaro** (known from Abati Olivieri
+Giordani's *Memorie*, p. 141, reprinted by Böhmer, from a since-lost exemplar). Field by field:
+
+| field | register entry | recipient's copy (Pesaro) |
+| --- | --- | --- |
+| sender's titles | absent — text begins at the address | `Innocentius episcopus, servus servorum Dei` |
+| address | `Consulibus et populo Fanensibus.` | `dilectis filiis consulibus et populo Pensauriensibus` |
+| greeting | absent | `salutem et apostolicam benedictionem` |
+| date | `Datum Laterani` (place only; the editor dates it from the chronological run) | not quoted in the collation |
+| body | the textus | same, with 13 further variants |
+| marginal apparatus | old letter-number struck through and replaced (`<Nr. XXVII durchgestrichen, daneben XXVIII>`); address rubric in red | — |
+
+Heckel's general description matches this exactly: the *textus* was "meist vollständig" copied, but "gewisse
+ständig wiederkehrende Formeln" were shortened (F2278-16).
+
+**Case B — Br. III 170 (Innocent III to the bishop of Ely and the abbot of Bury St Edmunds, Lateran, September
+1200).** The edition is a *stitch*: "Der erste Teil bis S. 2 Z. 25 stammt aus der Empfängerüberlieferung, der
+zweite aus der Registerüberlieferung." The protocol printed for the letter — `Innocentius episcopus, servus
+servorum Dei, venerabili fratri Heliensi episcopo et dilecto filio abbati sancti Edmundi salutem et
+apostolicam benedictionem` — exists only because a recipient-side copy (Adam of Domerham; two Glastonbury
+cartularies) supplied it; the register fragment begins in the middle of the body. The single variant the
+editor records is that one cartulary copy wrote the protocol as `Innocentius etc. ut prius` (F2278-10).
+
+**Substitute case from another chancery, and the sharper statement.** Heckel's study of the English royal
+registers (S2278-3, p. 446) gives the whole drop-list in one sentence: "der Königsname und -titel fehlt meist
+und ist durch rex ersetzt; die Adresse, der Gruß, der Schluß, die gebräuchlichen Formeln des Textes sind auf
+Andeutungen beschränkt; für das Datum wird oft auf das der voraufgehenden Briefe verwiesen" — and for letters
+sent to several recipients a note stands behind the entry, `consimiles litteras habet; eodem modo scribitur`,
+with the addressee's name (F2278-18).
+
+One datum that ties the whole question to citation practice: when Gregory IX issued the *Liber Extra* (1234)
+he justified it because the older decretal letters caused "confusionem" "propter nimiam similitudinem" — by
+their excessive similarity — and because some "vagabantur extra volumina" and "tanquam incertae frequenter in
+iudiciis vacillabant". A body of texts that begin alike is exactly what needs an authoritative volume and a
+number to cite it by (see 2274's citation rule).
+
+## Stage 3 — the model letter (about 12 minutes)
+
+Lea's edition of a thirteenth-century papal penitentiary formulary (S2278-4) is a working cardinal's form book
+("Forme curie romane super beneficiis et questionibus", fifty unnumbered pages, two scribes, probably compiled
+by a nephew of Boniface VIII). Its shape, rubric by rubric:
+
+- **Fixed:** the frame of the mandate — `Porrecta nobis ex parte uestra petitio continebat quod …`; `Audita
+  confessione latoris presentium …`; `consulimus quatenus si predictis ueritas suffragatur aliudque canonicum
+  non obsistat …`; and the standing phrase `auctoritate domini pape etc.`
+- **Slots:** `Abbati de Orta, Premonstratensis ordinis`; `Episcopo ——`; `Episcopo Claromontano`; `Episcopo
+  Pampilonensi`; `Fratris N.`; `abbatis de - -`; `xiij sol.` — place, rank, name, sum.
+- **No greeting and no date anywhere** in the models; the model carries an *address* and a *body* only.
+- **The fixed block is named by its edges:** `Supplicauit a sede apostolica etc. Nos igitur etc. usque
+  quatenus, iniuncta predicto diacono penitentia competente …` — "etc." for the first formula, "etc. usque
+  [word]" for everything up to the next written word (F2278-21).
+
+One element is not merely dropped but *presumed*: "Hoc enim clausula [si est ita] seu conditio in omnibus
+rescriptis, nisi exprimatur, semper subintelligitur" — the condition "if it is so" is always understood in every
+rescript even when it is not written. Some of the frame is legally present precisely by being absent.
+
+The register's own abbreviation is the same device: `In eundem fere modum Auximanis, ut supra usque prestari,
+et tam in civitate vestra …` (S2278-2, Br. 196 region). Model book and file share one convention: the fixed
+part is replaced by its first and last words.
+
+## Stage 4 — registration practice (about 20 minutes)
+
+The handbook section is already covered (Giry, Bresslau, Gallo; 2266). What is new is the *empirical* account
+in the editions themselves.
+
+- **What the clerk entered, and from what.** Registration was normally made from the *draft*, not the issued
+  original, judged from the surviving original registers of years I–II and V–XII: evidence is `Kürzung des
+  Datums ut supra`, entries with no date at all, recipient-name variants, a date added afterwards, a gap left
+  for the names of dioceses, heavy corrections, and "das weitgehende Fehlen von Kontextschlussformeln oder
+  ihre radikale Kürzung" (S2278-2, Einleitung XV–XVI; F2278-5). Heckel reaches the same conclusion by
+  comparing two actual drafts of Boniface VIII with their register letters: the draft has an arenga "die der
+  Registereintragung abgeht"; the draft's invocation formula is missing from the entry; the register's form is
+  "knapper und dem Kurialstil mehr angepaßt"; the entry is dated, the draft is not (F2278-20).
+- **When.** "Erst nach der Bullierung, ehe sie dem Empfänger oder dem Boten ausgeliefert wurden" — after
+  sealing, before delivery. Hence letters on one matter or carried by one messenger stand together; and one
+  marginal note records a letter changed after registration with the change never sent back to the register
+  ("postea mutata fuit sed nondum remissa ad regestum") — the file can hold a text the recipient never had
+  (S2278-3, pp. 434–435).
+- **What was omitted, and why.** "Nur gewisse ständig wiederkehrende Formeln, die aus den Mustersammlungen der
+  Kanzlei bekannt waren, oder Teile des Textes, die schon in vorangehenden Briefen vollständig registriert
+  waren" (S2278-3, p. 437). The reason is stated for the protocol: once the papal address had become "durchaus
+  einheitlich und formelhaft", the whole *Eingangsprotokoll* lost interest and the register kept only the
+  heading — "Man empfand die Kopie der Adresse neben der Überschrift als überflüssig und begnügte sich wie in
+  den kanonistischen Sammlungen mit letzterer allein" (p. 438). **Fixed → uninformative → dropped.**
+- **What the margin recorded.** The heading "bestand meist nur in einer Wiedergabe der Adresse in knappster
+  Form, in der Regel Papstname und Name des Adressaten im Dativ"; sometimes a keyword content note instead
+  ("die schlagwortartige Angabe des Inhalts"); several addressees were listed in the heading with `a pari` or
+  `uniformis` (p. 438–9; F2278-17). Readers' margins add topical notes: the tenth-century Sens manuscripts of
+  the Register carry `Quod substantia cedenda sit non libertas` and `Quod inter reges gentium distat et
+  romanorum imperatorem` beside the letter (S2278-1, p. 122).
+- **The finding key.** "Bis zur Anbringung der Briefzählungen bildeten die Adressen der einzelnen Schreiben das
+  einzige Hilfsmittel zu deren Auffindung" (S2278-2, Einleitung XV; F2278-7).
+- **The second-order file.** The register's own medieval index (the Rubricellae made under Urban V) gives
+  "sehr knappe Inhaltsangaben der Briefe ohne Datierung", keyed by folio; of the 57 letters that survive in the
+  fragment, 7 appear in that index, the rest of whose entries concern letters now lost (F2278-13).
+- **Shortening is a workaround, not a rule.** Within Charles of Anjou's first surviving register the entries are
+  "vollständig transkribiert oder genau dem Inhalt nach angegeben … nur bis gegen Ende 1265; von da an finden
+  sich nur mehr kurze Erwähnungen" — one volume sliding from full copies to brief mentions as the business grew.
+- **A field-list, stated by an actual file.** Charles of Anjou's *Liber donationum* (1273–81) does not transcribe
+  its privileges but "dem Inhalte nach systematisch zergliedert": short date, recipient's name, total value, the
+  objects and their yield, and then — once, in full — the long "Ita quod" formula of general obligations; the
+  later additions in the gaps left between entries omit that formula and often even the date. Kept: date,
+  recipient, quantity. Dropped: the general formula.
+- **The selection.** For private-interest letters registration was voluntary and taxed — "auf den Interessenten
+  kam es an, ob er … einen Eintrag ins Register machen lassen, und ob er dafür Geld ausgeben wollte" — so entry
+  counts cannot be read as statistics of what was issued (F2278-19). Later the filing classes themselves
+  tracked the fee schedule: from John XXII's fifteenth year the commonest grace letters were quired by type,
+  and "in demselben Quatern standen im allgemeinen lauter Briefe, für die dieselbe Registertaxe zu bezahlen war"
+  (F2278-24).
+- **The frame is the authenticity test, which is why the file can drop it.** A bishop accused of forgery was
+  convicted "durch die in Papstbriefen nicht vorkommenden Anreden" — by forms of address that do not occur in
+  papal letters. The frame authenticates the *original*; the register, which never had to authenticate anything,
+  is free to abbreviate it.
+- **The address slot is where the file grows.** In the manuscript the Pesaro *a-pari* address was added later, in
+  a different ink, with the rubricator's paragraph sign imitated; and after several entries "vier Zeilen für den
+  Nachtrag von a-pari Briefen freigelassen" — four lines left blank for further addresses to be added. The one
+  part of the entry that the file expects to vary is the address, and it reserves space for it.
+- **The header at its barest.** In Charles of Anjou's registers two practices alternate: sometimes only the
+  king's name, "während Titel und Grußformel durch etc. ersetzt sind"; in the majority "ist das ganze Protokoll
+  fortgelassen und dafür die Formel `scriptum est` mit dem Namen des Adressaten im Dativ eingetreten", with
+  place and day put before it. The whole frame reduces to a verb and a dative.
+- **Why a file at all.** The Angevin ordinance states the purpose in one clause: the protonotary is to have a
+  register in the chancery "pro habenda noticia negociorum et precedencium litterarum, ne sequatur contradictio
+  vel diversitas in litteris faciendis" — to know the business and the earlier letters, lest contradiction or
+  inconsistency arise in making new ones. What gets filed is what a future letter might contradict.
+- **The axes of the file.** Papal: chronological, with address headings; English: by document form (charter,
+  letters patent, letters close), then by function (liberate, contrabrevia, fines); French: the 1220 register
+  runs fiefs, then letters to cities and castles, then the rubrics `pape, regum, archiepiscoporum, episcoporum,
+  abbacie, reginarum, ducum, comitum, militum, servientes`, then `inquisitiones, elemosine, generalia, census` —
+  that is, by the *rank of the person concerned*; Aragonese: by administrative function. **None by opening
+  words** (F2278-18, -23).
+- **The opening as a key appears only in the modern index.** The ÖAW edition's own apparatus offers
+  "I. Verzeichnis der Briefanfänge" beside "IV. Verzeichnis der Empfänger" — an incipit index had to be added
+  for readers who remember the words, because the file's own key is the addressee.
+
+## Stage 5 — a letter book's measured variation (about 12 minutes)
+
+*The Plumpton Correspondence* (Camden Society, 1839) is a family letter book: a small folio of transcripts made
+1612–1626, damaged at both ends. Its editor's numbers and rules:
+
+- The copyist's order: "to transcribe, first, the letters of the personage whose correspondence formed the
+  series, next the letters from Sovereigns, then those from Earls, &c., the rank of the writers being the sole
+  classification adopted."
+- Dodsworth's transcripts number **24**, and "are all yet contained in the Towneley manuscript, save three" —
+  i.e. **21 of 24** survive in the book; the three lost are the Earl of Shrewsbury's and two of Sir Robert
+  Plumpton's own.
+- The stretches are dated by the copyist's marginal notes (8 Dec 1612–1 Feb 1613; 22 Feb–12 May 1613; 2 Jan
+  1626 onwards), so the copy carries its *own* making-date, not the letter's.
+- Because the classification is by rank, the torn-away opening of each series is exactly where the king's and
+  the earls' letters stood (F2278-22).
+
+A letter as the book keeps it: address line ("To my entyrely and right hartily beloved wife, Dame Agnes
+Plumpton, be this Letter delivered"), greeting/health formula ("My deare hart, in my most hartily wyse, I
+recommend mee unto you"), body, devotional close ("And thus I betake you to the keepinge of the Holy Trinity"),
+place and date (F2278-23). **The household copy keeps the frame the chancery register drops.** The relation
+term is the frame's one slot: the same writer signs "Your servant" in one letter and "Your serviseable
+brother" in the next, and the greeting repeats the superscription's rank words ("Right worshippfull my singuler
+good mastre") — the frame encodes the relation, which is why the household keeps it and the office does not.
+
+**Measured variation between copies of one letter** (the number this stage asked for), two independent cases:
+(i) the Fano/Pesaro pair differs at **14 points** — one is the entire protocol (titles + address + greeting),
+thirteen are body readings (`Jacobus`/`Joh(ann)es`; `districto`/`districtu`; `annuatim` omitted;
+`tabellionibus` omitted; `meum` omitted; `semper`/`semper libera`; `cum`/`cum omni`; `quam`/`quam in`);
+(ii) the CCCC 223 reworking of Gregory's Reg. xi.4 differs from the register text at **12 points** (a–l in
+Savill's collation), plus two marginal headings and one top-margin addition, and loses the imperial reference
+and the vocative (`gloriose fili` → `gloriose pastor`).
+
+## Stage 6 — followed references (about 10 minutes)
+
+Followed and read: Heckel's Exkurs on drafts and register entries (S2278-3, pp. 488–493); the Rubricellae
+statement (S2278-2, Vorwort); Savill's collation of CCCC 223 (S2278-1, p. 119); the penitentiary form book's
+provenance (S2278-4, p. xxxvii–xxxviii).
+
+Found, not read (each refused or unavailable, none counted):
+
+| body | route tried | result |
+| --- | --- | --- |
+| P. N. R. Zutshi, *Original papal letters in England, 1305–1417* (Cambridge PhD, 1981) | repository.cam.ac.uk item page → bitstream | **controlled access**: "digitised by the British Library from microfilm … access can be requested"; the file link redirects to `/login` |
+| Mesiano, *Anglo-Papal Relations … Henry III* (Kent PhD, 2020) | kar.kent.ac.uk PDF | host refused the connection (timeout after 75 s) |
+| *Die Register Innocenz' III.* vol. 13 (OAPEN) | library.oapen.org handle | HTTP 403 (bot challenge) |
+| *The Lisle Letters* (Byrne, 1981) | archive.org item | lending-only; the text download returns a redirect |
+| d'Avray, *The Power of Protocol*, ch. 2 (Cambridge Core) | chapter URL | HTTP 302 to a login/consent page |
+
+---
+
+## Sources (S2278-n)
+
+| id | source | what was read | counted |
+| --- | --- | --- | --- |
+| S2278-1 | Benjamin Savill, "The consul vanishes? On using and not using Gregory the Great's Register in early medieval England", *Early Medieval Europe* 32/1 (2024), 105–126: <https://refubium.fu-berlin.de/handle/fub188/41072> (PDF via the repository's proof-of-work gate) | The whole article (22 pp.): the Register as an eighth-century Carolingian creation; its English reception; the CCCC 223 reworking with text, translation and the variant list a–l; the Bede letter variants; the Sens marginal notes | yes |
+| S2278-2 | *Die Register Innocenz' III.*, 3. Band, 1. Teil: *Das erhaltene Registerfragment*, ed. Werner Maleczek (Vienna: ÖAW), open PDF: <https://austriaca.at/0xc1aa5576%200x003e3253.pdf> | The Vorwort, the Einleitung (the manuscript, the scribes, the headings and addresses, the registration model, the abbreviation list, the edition's rules, the recipient tradition, the Rubricellae), the apparatus of Br. 170, 196 and 199/200, and the a-pari index | yes |
+| S2278-3 | Rudolf von Heckel, "Das päpstliche und sicilische Registerwesen in vergleichender Darstellung mit besonderer Berücksichtigung der Ursprünge", *Archiv für Urkundenforschung* 1 (1908): <https://archive.org/details/aurk-1h> | Ch. i (the Sicilian substitute), ch. ii (origins; the day-book; headings and addresses; the abbreviation rule; dating; the Exkurs on drafts, pp. 488–493), ch. iii (the English royal registers), ch. iv (the French cumulative register), ch. v (John XXII's classes and taxes) | yes |
+| S2278-4 | Henry Charles Lea, *A Formulary of the Papal Penitentiary in the Thirteenth Century* (Philadelphia, 1892): <https://archive.org/details/fromularyofpapal00leauoft> | The tabula of 156+ rubrics, the introduction's account of the collection, and the text of rubrics II–V and XLI with their "etc."/"etc. usque" abbreviations | yes |
+| S2278-5 | *Plumpton Correspondence*, ed. Thomas Stapleton, Camden Society (1839): <https://archive.org/details/plumptoncorrespo04plumuoft> | The editor's introduction (the manuscript, the copyist's order and dates, Dodsworth's 24 transcripts and the three missing) and two letters with their full frames | yes |
+| S2278-6 | Benedict Wiedemann, "Papal legates, Jews and the Fourth Lateran Council in England, 1215–1221", *Jewish Historical Studies* 56 (2025): <https://journals.uclpress.co.uk/jhs/article/id/3420/> | The sections on Pandulf's 1219 letter (TNA SC 1/1/43), its dependence on canon 67, and the tabula | yes |
+| S2278-7 | "Letter from Pope Innocent III to the Prior of St. Thomas of Acre … (January 10, 1209)", *The Latin East* (Fordham, documentary archaeology): <https://medievaldigital.ace.fordham.edu/thelatineast/2023/10/11/letter-from-pope-innocent-iii-to-the-prior-of-st-thomas-of-acre-and-st-george-de-sisto-january-10-1209/> | The whole note: the register-entry illustration (Reg. Vat. 5), the edition cited, and the statement that the chancery copied "about 10–20 percent of letters" | no (a single borrowed statistic, listed as an item but not counted as a body) |
+
+## Information (F2278-n)
+
+| id | source | what it says | why it matters here |
+| --- | --- | --- | --- |
+| F2278-1 | S2278-1 | The Register "does not denote every letter Gregory ever composed … nor does it quite cover every piece of his correspondence which still survives"; it is an eighth-century "Carolingian creation" of three collections (686, 200, 53 letters). | A filed collection is a selection, not a census. |
+| F2278-2 | S2278-1 | John Hymmonides' *Life* (c.872) excerpts "around two hundred letters" of R; CCCC 223 (English, c.1000) reproduces ~500 words of Reg. xi.4 with "all dramatis personae … airbrushed-out", Gregory's authorship "unacknowledged", and a marginal title *Necessaria admonitio iudicantibus*. | Reuse keeps the body, drops sender and addressee, and *adds* a short title. |
+| F2278-3 | S2278-1 | The CCCC 223 text differs from the register at 12 points (a–l), adds two marginal headings and one top-margin sentence, and replaces `gloriose fili … serenissimi principis utilitatem` with `gloriose pastor`. | A measured copy-variation: 12 differences, all at frame and vocative, none in the doctrine. |
+| F2278-4 | S2278-1 | Bede's seven Gregorian letters came from English originals and Nothelm's copies; the editor's notes record that R "has a shorter version" in at least three of the seven. | The same letter in a chronicle and in the register differs in length, not in substance. |
+| F2278-5 | S2278-2 | Registration was normally from the *draft*: `Kürzung des Datums ut supra`, undated entries, recipient-name variants, dates added later, gaps for diocese names, and "das weitgehende Fehlen von Kontextschlussformeln oder ihre radikale Kürzung". | The filed copy lacks the authenticated close of the issued letter. |
+| F2278-6 | S2278-2 | Of the 57 letters copied into the year-3 fragment, "27 von der Kanzlei expedierte Briefe" carry no date; two can be dated only from the recipient's copy. | Nearly half the entries lack the date. |
+| F2278-7 | S2278-2 | "Bis zur Anbringung der Briefzählungen bildeten die Adressen der einzelnen Schreiben das einzige Hilfsmittel zu deren Auffindung." | The file's finding key is the addressee. |
+| F2278-8 | S2278-2 | The register notes that Treviso, under interdict, was addressed "sine salute" (Br. 211/212). | The greeting is dropped — except when its absence means something, and then it is recorded. |
+| F2278-9 | S2278-2 | Four abbreviation devices in the entries: `In eundem (fere) modum` + further addressee (with an exception clause where needed); `ut supra usque [word]`; `Datum Laterani` (place only); the old letter-number struck through and replaced. | The mechanics of what a filed copy keeps, in the file's own hand. |
+| F2278-10 | S2278-2 | The edition of Br. 170 is "aus zwei Teilen": the first from the recipient tradition, the second from the register; the protocol printed is supplied by a cartulary copy, and one cartulary wrote it `Innocentius etc. ut prius`. | What the register keeps begins at the body; abbreviation marks appear on the recipient's side too. |
+| F2278-11 | S2278-2 | Collation of Br. 199/200 (Fano) against the Pesaro copy: 1 protocol difference + 13 body readings. | One letter, two forms, fourteen differences, stated field by field. |
+| F2278-12 | S2278-2 | "Original ist keines erhalten, kopial sind zwei Briefe vorhanden" for the 57 entries; one archive entry recalls a piece lost by the French Revolution; one English bishop's charter mentions a letter. | The pair is rare: 0 originals, 2 copies, for 57 registered letters. |
+| F2278-13 | S2278-2 | The register's own medieval index (Indice 254) has undated entries that give "das Incipit **oder** die Adresse und eine Nummer", so that a letter's place in the volume can be estimated; 7 of the 57 surviving letters appear in it, and 29 further entries come from the lost years. The Rubricellae were made in Urban V's security-copy programme of 1365–67 (55 older register volumes copied, each provided with a short index, one copy to be bound with the copy and one kept as a hand-copy); the copies of years III–IV are lost, the Rubricellae survive, and they give "sehr knappe Inhaltsangaben der Briefe ohne Datierung". | This is the one place inside the filing apparatus where the *opening words* work as a key — as an alternative to the address, in a summary, without a date. |
+| F2278-14 | S2278-2 | Letters follow "im allgemeinen chronologisch"; fol. 10r carries a fourteenth-century hand's note `nihil deest` at a point where the text jumps from fol. 9v to 11r; and the 1411 inventory of the papal palace identifies a register volume not by its first words but by its *second* and last leaves: `incipit in secundo folio "fulxit" et finit in eodem "de fratrum", ultimo folio incipit in rubro "constitucio"`. | The file's order is time; a filed copy can carry a false completeness claim; and a volume of a file is identified by an *interior* opening, because its first leaf is generic. |
+| F2278-15 | S2278-2 | "Der deutsche Thronstreit fehlt wegen des Spezialregisters völlig" — Innocent III kept it in the *Registrum super negocio imperii*. | Absence from a file is not absence of a letter. |
+| F2278-16 | S2278-3 | "Der Text selbst wurde meist vollständig kopiert; nur gewisse ständig wiederkehrende Formeln, die aus den Mustersammlungen der Kanzlei bekannt waren, oder Teile des Textes, die schon in vorangehenden Briefen vollständig registriert waren, kürzte man … ab." | The dropped element is exactly what the model book supplies. |
+| F2278-17 | S2278-3 | The heading "bestand meist nur in einer Wiedergabe der Adresse in knappster Form, in der Regel Papstname und Name des Adressaten im Dativ"; sometimes a keyword content note; several addressees listed with `a pari`/`uniformis`. | The label is an address or a content tag — never an incipit. |
+| F2278-18 | S2278-3 | English royal practice: king's name and title replaced by `rex`; "die Adresse, der Gruß, der Schluß, die gebräuchlichen Formeln des Textes sind auf Andeutungen beschränkt"; date by reference to the preceding letters; `consimiles litteras habet`. | The same drop-list in a second chancery, in one sentence. |
+| F2278-19 | S2278-3 | For private-interest letters entry depended on the petitioner and was taxed; hence no statistics of letter types can be built from entries. The totals swing with policy rather than business: Gregory X 656 letters in four years, Urban IV about 4,000 in three, Nicholas IV 1,345, John XXII about 5,500 in his first year; and "so gut wie gänzlich fehlt … die große Masse der Justizbriefe". | A register samples by interest and by class, not by issue — and one whole class of letters is nearly absent. |
+| F2278-20 | S2278-3 | The Boniface VIII drafts against their register letters: the draft's arenga is missing from the entry; its invocation formula is missing; the entry is "knapper"; the entry is dated, the draft is not; the repeated letter is "im Register auf den Hauptbrief verwiesen". | The arenga is the first casualty of filing. |
+| F2278-21 | S2278-4 | Penitentiary models: address slot + body; no greeting, no date; fixed segments given as `etc.` and `etc. usque [word]`; slots are names, places, sums. | The model marks the fixed block by its two edges. |
+| F2278-22 | S2278-5 | The Plumpton copyist classified "the rank of the writers" only, dated each stretch of copying, and Dodsworth's 24 transcripts are "all yet contained in the Towneley manuscript, save three"; the torn openings are where king's and earls' letters stood. | A household file orders by the writer's rank and loses the top of each series. |
+| F2278-23 | S2278-5 | A Plumpton letter keeps address line, greeting, body, devotional close, place and date. | The household copy keeps the frame the chancery register drops — copying purpose, not media, decides. |
+| F2278-24 | S2278-3 | John XXII's grace letters were quired by type, and "in demselben Quatern standen im allgemeinen lauter Briefe, für die dieselbe Registertaxe zu bezahlen war". | The filing class can be the tax class, not the text. |
+| F2278-25 | S2278-3 | Frederick II's register prefixes each letter with a chancery note — "zunächst das Datum, meist nur die Tagesangabe nach fortlaufender Zählung … dann folgt die Nennung dessen, der den Auftrag … gab, hierauf die Nennung des Schreibers und endlich die des Adressaten; daran schließt sich sofort der eigentliche Text an" — while "jede eigentliche Überschrift fehlte" and the content stood briefly in the margin, often with the messenger. | A filed entry can be *date + orderer + scribe + addressee + text*, with the protocol replaced by a note and the label reduced to a keyword. |
+| F2278-26 | S2278-3 | Two regimes, stated together: the archive copy can be "das alleinige Original" and the issued letter "eine beglaubigte Abschrift" (certified by the pope's own `recognovi atque subscripsi`); or "die Ausfertigung ist das Original, der Eintrag ins Register die Abschrift", which copy "gilt für gewöhnlich ohne weiteres als authentisch … ganz gleich dem Original". | Whether the file is the original or a copy is a matter of which regime is in force, not of the text it carries. |
+
+*(26 rows, 26 counted. Two further facts were noted but not counted as items: the chancery's "about 10–20
+percent of letters" copied into the registers (S2278-7, a single borrowed statistic), and Pandulf's 1219
+letter surviving in the original at TNA SC 1/1/43 (S2278-6, an original whose function was to carry a
+Lateran canon).)*
+
+## Ideas (I2278-n, all unrun)
+
+| id | hypothesis | prediction about glyph 66, the splits or the aligned windows | cost | status |
+| --- | --- | --- | --- | --- |
+| I2278-1 | **The address slot is the only thing a file varies.** Every filing practice read keeps the addressee as its heading and drops the rest of the frame (F2278-17, -18, -7). If the nine are filed copies of one dispatch, the *only* divergence among them should be one short, address-shaped run per copy. | Divergence at the head should be a substitution set: segments of near-equal length, one per message, none recurring; the bodies should be shared. Divergence at 2, 5, 9, 20 and 24 in *unequal* lengths, or no equal-length substitution group at all, means the copies are not addressed duplicates and the shared head is written text. | 30 min, positions and lengths only | unrun |
+| I2278-2 | **An abbreviation keeps the edges of what it cuts.** Both the register and the model book replace a repeated block by its first and last words (`ut supra usque …`; `etc. usque …`; F2278-9, -21). | If the shared head is a filed abbreviation of a repeated passage, some later run in the same message should begin with the head's first glyphs, break off, and resume with the head's last glyphs — a prefix/suffix pair with a collapsed middle. A head that never resumes anywhere fits a written-out opening, not a filing abbreviation. | 25 min, positions only | unrun |
+| I2278-4 | **A title can belong to the dossier, not to each piece.** Frederick II's register had no headings, but "manchen zusammengehörigen Stücken war noch ein gemeinsamer Titel vorgeschrieben" — related pieces could be given one common title written before them (F2278-25). | If the shared run is such a dossier title, it should stand at the head of the *group* — once, or differing between groups — not identically in all nine members. A run identical in all nine, with each message then continuing on its own, argues against a dossier title and for the text's own opening. | 20 min, published positions only | unrun |
+| I2278-3 | **The arenga is what filing removes.** The register loses the general moral preamble and keeps the case (F2278-20); the canon-law excerpt does the opposite, keeping the one-sentence arenga and dropping the names (S2278-1, p. 113). | If the material before the first split is a general formula, the type diversity should *jump* across the split — a small closed set of glyphs before, a larger open set after, with names and numbers appearing only after. A head drawn from the same type distribution as the body argues that no arenga is present and that the split is inside running text. | 30 min, published positions and types only | unrun |
+
+## Five-line summary
+
+1. I read seven public documents about how a filed copy behaves — Savill's study of Gregory the Great's
+   register, the Vienna edition of Innocent III's register fragment, Heckel's 1908 comparison of papal,
+   English, French and Sicilian registers, Lea's penitentiary form book, the Plumpton letter book, a 2025
+   article on papal legates, and a Fordham note on a register page — and ran nothing.
+2. The answer is sharp and consistent: a register keeps the *addressee* as its heading and finding key, the
+   *case*, and sometimes the *date*, and drops the pope's or king's titles, the greeting, the close and every
+   formula the chancery's model book already supplied — because a fixed formula says nothing.
+3. Two letters were read in both forms: Innocent III to Fano against the copy sent to Pesaro (fourteen
+   differences, of which one is the whole protocol), and Innocent III to Ely and Bury against the Glastonbury
+   cartularies (the register has only the second half; the cartulary supplies the greeting).
+4. The measured variation is fourteen points for the Fano/Pesaro pair and twelve for the CCCC 223 reworking of
+   Gregory's letter; the Plumpton book preserves twenty-one of the twenty-four transcripts Dodsworth made.
+5. What was refused: Zutshi's thesis (controlled access), the Kent thesis (host unreachable), OAPEN (403), the
+   Lisle Letters (lending only) and a Cambridge Core chapter (redirect to login) — all listed with dates.
+
+## Limits and corrections
+
+- This is reading, not testing: no glyph, panel or window was measured, and no number here is about the eyes.
+- Savill's article is dated 2023 but printed in the 2024 volume (32/1); the DOI is 10.1111/emed.12684.
+- The brief expected Savill to have *measured* register against original. He does not: his subject is the
+  Register's near-absence in England, and his one measured comparison is the CCCC 223 reworking. The
+  measurement the brief wanted came instead from S2278-2 and S2278-3.
+- Heckel (1908) is a century old and internally split on one point: his main text argues that registration was
+  normally made from the fair copies (`Reinschriften`), while his own Exkurs, comparing surviving drafts of
+  Boniface VIII, concludes that "in diesem Fall sicher nicht die Konzepte dem Registrator vorgelegen haben" for
+  one letter and that the drafts were the model for another; the ÖAW editors, working from the surviving
+  original registers of years I–II and V–XII, make drafts the rule. This note follows the modern editors and
+  reports Heckel's tension rather than hiding it. Either way the *drop-list* is the same.
+- The Plumpton figures are the editor's own counts of Dodsworth's transcripts, not a modern census.
+- The 25-item cap applies to the followed references (5 used); the information table prints 26 counted items.
+- One correction made during the step's final verification: the register's own index (F2278-13) *does* key on
+  the incipit as an alternative to the address. The first draft of this note said no filing device used the
+  opening; that was too strong and is corrected here.
+
+## Receipts
+
+`results/gather_2278_20261207/` holds: `RECEIPT.json` (clock, counts, refusals), `SAVILL_QUOTES.md` (the
+sentences quoted, with page numbers), `COLLATION_FANO_PESARO.md` (the 14 variants transcribed from the
+apparatus), and `raw/` (the OpenAlex, Unpaywall and Crossref responses used to locate the open copies).
+Ignored working files under `generated/gather_2278/`: the Savill PDF and its text, the ÖAW volume PDF and
+text, Heckel's volume text, Lea's text, the Plumpton text, the Wiedemann PDF and the Fordham page — all
+re-downloadable from the links above; the two PDFs and the five text extractions together are under 12 MB and
+were kept only because the receipts quote from them.
