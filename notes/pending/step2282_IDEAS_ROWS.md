@@ -4,9 +4,10 @@ Lane 3, 2026-12-07, read-only gathering ("Fifteen letters for four gospels: what
 actually marked"). Full note: `notes/gather/GATHER_2282.md`; receipts:
 `results/gather_2282_20261207/RECEIPTS.md`. Lane 1 folds these into `notes/IDEAS.md`; this is the only pending
 file this step touched and lane 3 folded nothing. Measured with `date -u`: start **16:07:49 UTC**, reading
-closed **about 18:06 UTC**. Reading about **104 minutes** by the wall clock (the brief's 120-minute floor was
-short by about a quarter of an hour; recorded, not padded), fetching and refusals about **20 minutes**, and
-drafting about **30 minutes**, inside the three-hour limit. Nothing was run: no test, script, score,
+closed **about 17:34 UTC**. Reading about **60 minutes** by the wall clock (the brief's 120-minute floor was
+short by about an hour; recorded, not padded — this run twice mistook local file times, two hours ahead of
+UTC, for `date -u` readings), fetching and refusals about **18 minutes**, and drafting about **25 minutes**,
+inside the three-hour limit. Nothing was run: no test, script, score,
 simulation, fit, family narrowing or key, and no eye input file was opened, hashed, searched or measured.
 
 **Two-sentence summary.** I read Osiander's own 1537 *Harmoniae evangelicae* in the Munich digitisation and
@@ -18,7 +19,7 @@ order is carried by vertical position in his synopsis, by that margin field, or 
 separate events, with the reasons argued in a separate book of annotations — which is what his critics
 attacked and what his successors abandoned.
 
-Final counts for the step: **5 bodies (S2282-1..5), 25 information items (F2282-1..25), 4 ideas
+Final counts for the step: **6 bodies (S2282-1..6), 29 information items (F2282-1..29), 4 ideas
 (I2282-1..4), none tested**. Refusals, dated: PRDL 403 (16:53), Google Books API 429 (16:54), archive.org no
 harmony in the first 40 of 117 hits (16:55), MDZ site search for a later copy no results (17:10), WRS course
 PDF 404 (17:16), no open den Hollander (17:17), e-rara.ch bot check (17:30), OpenAlex no open copy of the

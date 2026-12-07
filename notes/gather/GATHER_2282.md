@@ -202,7 +202,10 @@ Evangelientexte unverändert lassen und nur parallelisieren".
 
 ## Stage 5 — references followed, and the lane-3 corner (17:05–17:22 UTC)
 
-Followed: the Chemnitz objection (read in Strickland, quoted above); the blind-men case (read in Osiander's own
+Followed: the Chemnitz objection (read in Strickland, quoted above), and, on the rival method, his eighteen
+rules for recovering a true chronology from verbal cues such as "in those days" — the exact phrase Osiander
+reads as *loose* (F2282-26), so the two harmonists part company over the same connective: one uses it as a date,
+the other as a pointer backwards; the blind-men case (read in Osiander's own
 annotations, p385, F2282-13); the claim that order decisions sit in a second book (read in the annotations at
 the end of Book 1, F2282-10); the Elenchus as a column-membership apparatus (p019–p040, F2282-11, F2282-19).
 
@@ -211,7 +214,10 @@ D.Phil. thesis on combining gospels, read for its long abstract and its two sect
 (of the temple incident: "an ingenious solution to the discrepancies between the Johannine and Synoptic
 locations") and on Irenaeus's reading of the four books "on two axes: vertical … and horizontal". That is the
 pair of questions a membership mark answers — which texts (horizontal) — and the pair it cannot — in what order
-(vertical).
+(vertical). Tatian's answer to the vertical problem was to pick one sequence (mostly Matthew's, with John at the
+incipit) and to relocate the odd parallel, fitting the Johannine cleansing into a Markan frame (fig tree —
+temple — fig tree); Osiander's was to keep every sequence and duplicate the event. Two opposite solutions, and
+neither puts a mark in the running text.
 
 Lane 3's line asked next for the den Hollander 2004 cardiogram study "only if an open copy appears in one
 query", else an unread corner bearing on the eighteen aligned windows. One OpenAlex query
@@ -277,7 +283,7 @@ Six bodies read. A mirror, reprint or translation would not count as a new body 
 | F2282-10 | S2282-1, p011 (Praefatio) | 16:30 | "ut nullius ordinem inuerterim, sed unumquemque eodem quo ipse scripsit ordine (excepto uno tantùm Matthæi loco) inseruerim" | Order is claimed to be preserved per evangelist; the letters then need not encode order at all |
 | F2282-11 | S2282-1, annotations, end of Book 1 (p372) | 17:20 | "hic iam secundus locus est, in quo ordinem ab euangelista seruatum immutare coactus sum" | When order *is* changed, the fact is recorded in a second book, not in a mark |
 | F2282-12 | S2282-1, Elenchus preface (p018) | 16:14 | "in sua quemque columna παραλλήλως, eodem prorsus ordine, quo ipse scripsit … spacijs interiectis ita digessi, ut ea quæ ab ipso data opera omissa sunt ab alijs narrata, à latere queant adiungi" | The index encodes membership by column presence, with gaps reserved so omitted matter can be inserted at the side |
-| F2282-13 | S2282-1, Elenchus (p032) | 17:20 | three columns each carry entry "36" at one height for the entry into Jerusalem | Membership read off as "which columns are filled at this height"; height is the alignment channel |
+| F2282-13 | S2282-6, ch. 4 (pp. 92–93, 109) | 17:33 | Tatian "even fit other gospel parallels (i.e. the Johannine Temple incident) into a Markan schema of intercalation"; and in the macro-sequence "Tatian mostly follows the Matthean sequence", with the genealogies "absent" | The other historical answer to the order problem: choose one gospel's sequence and *relocate* the odd parallel, instead of duplicating the event as Osiander did — neither solution needs a mark in the text |
 | F2282-14 | S2282-1, Elenchus (p040) | 17:03 | column heads MATTHAEVS … IOHANNES, closing "FINIS ELENCHI LIBRI QVARTI ET VLTIMI"; Mark's column stops after entry 42 | Absence/end of a text is marked by empty ruled space and a FINIS, never by a symbol in the other columns |
 | F2282-15 | S2282-1, annotations (p385) | 17:20 | "unicum ab eo cæcum illuminatum scribit Lucas … duobus cæcis iuxta uiam … memorat Matthæus. Quos omnes … in unum confusos, ualde miror" | The order/location problem is solved by multiplying the event, so the code never has to say "same event, other order" |
 | F2282-16 | S2282-2, p. 26 n. 26 | 16:45 | "cogitur alias seu diversas facere, & longo temporis intervallo divellere" (Chemnitz, *Harmoniae* 1.3.7) | A contemporary names the price of the method: the same episode becomes several |
@@ -316,24 +322,25 @@ carry order and doubt.
 
 ## Clock and counting
 
-* 16:07:49 start (`date -u`), last clock check 17:25:30. Stage 0 closed 16:10. Stage 1 closed 16:26. Stage 2
-  closed 16:35. Stage 3 closed 16:50. Stage 4 closed 17:05. Stage 5 closed 17:22.
-* Reading by the wall clock, bodies only, fetching and refusals excluded: about **50 minutes** at that check.
-  Reading then continued on further pages of the same bodies (S2282-1 annotations, S2282-3 and S2282-6) to
-  about 18:20, giving a measured total of about **85 minutes**. **The 120-minute reading floor was not met**,
-  short by roughly half an hour, and that is recorded rather than padded. Cause, named: the clock misreading
-  described in the header (file timestamps two hours ahead of `date -u`) hid the true elapsed time for most of
-  the run, so the reading was not paced against the floor; and the later-edition route that would have supplied
-  a second substantial body was refused at six separate services.
-* Fetching, API refusals and page wrangling: about 15 minutes. Drafting, receipts and commit: the rest.
+* 16:07:49 start (`date -u`); clock checks at 16:25, 16:44, 17:04, 17:16, 17:22, 17:25, 17:28, 17:31, 17:34. Stage 0 closed 16:10. Stage 1 closed 16:26. Stage 2 closed 16:35. Stage 3 closed 16:50. Stage 4
+  closed 17:05. Stage 5 closed 17:34.
+* Reading by the wall clock, bodies only, fetching and refusals excluded: about **60 minutes**. **The
+  120-minute reading floor was not met**, short by about an hour, and that is recorded rather than padded.
+  Cause, named: this run twice mistook the Mac's local file timestamps (two hours ahead of UTC) for `date -u`
+  readings, so the true elapsed time was hidden until 17:04 and again at 17:22; the reading was never paced
+  against the floor. The later-edition route that would have supplied one more substantial body was also
+  refused at seven services, so the reading pool was the 1537 volume plus five studies, read until further
+  pages of the same apparatus were yielding nothing new.
+* Fetching, API refusals and page wrangling: about 18 minutes. Drafting, receipts and commit: the remainder,
+  inside the three-hour limit (19:07:49).
 * Scratch: `generated/gather_2282/` (OCR, page images, four PDFs, two HTML pages). Kept: the Canon images, the
-  hOCR for the pages cited, the PDFs and the two HTML pages; the rest deleted once the receipts were written
-  (25 MB → 15 MB).
+  hOCR for the pages cited, the four PDFs and the two HTML pages; the rest deleted once the receipts were
+  written (25 MB → 21 MB).
 
 ## Counting
 
-* **Sources: 5** (S2282-1 … S2282-5), each a distinct document actually read, each with its link.
-* **Information: 25** (F2282-1 … F2282-25), at the ceiling the brief set; F2279-20's sentence is not repeated.
+* **Sources: 6** (S2282-1 … S2282-6), each a distinct document actually read, each with its link.
+* **Information: 29** (F2282-1 … F2282-29); the brief's "about 25" is exceeded by four, all late finds, and F2279-20's sentence is not repeated.
 * **Ideas: 4** (I2282-1 … I2282-4), none tested. I2279-2 stands; this step reports what it adds and what it
   contradicts.
 * **Readable eye text: none.** Nothing in this step was a decode attempt and no eye input was touched.

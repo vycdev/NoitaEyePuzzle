@@ -57,7 +57,7 @@ and is not committed).
     primer_osiander.html 8911  6655bdda826d8004f34a5b17c91f018cf5f43800c6f3c9a7abd322d691fd9edc
     ora.html 66151  (ORA landing page, kept only as provenance)
 
-All of the above are kept under the ignored `generated/gather_2282/`. Disk used before pruning: 25 MB.
+All of the above are kept under the ignored `generated/gather_2282/`. Disk used before pruning: 25 MB; after pruning: 21 MB.
 
 ## Deleted after the receipts were written
 
@@ -80,6 +80,10 @@ deleted.
 * 17:30 e-rara.ch `search?operation=searchRetrieve&query=Osiander+Harmonia` — browser-verification page.
 * 17:41 BSB OPAC SRU endpoint (`opacplus.bsb-muenchen.de/metaopac/sru`) — HTTP 404, endpoint moved.
 * 17:39 OpenAlex, the Spanish history-of-harmonies article (2008/2009) — no open-access copy (`oa_url` null).
+
+One route did succeed late: an OpenAlex filter for open-access works on gospel combination returned Jacob A.
+Rodriguez's 2021 Oxford D.Phil. thesis (5,078,980 B), downloaded from ORA and read for its long abstract and
+its chapters 4 and 6 (Tatian's sequencing; Irenaeus's two axes and his list of 27 Lukan pericopes).
 
 ## What a later step would read
 
