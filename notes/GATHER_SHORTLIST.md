@@ -1,6 +1,71 @@
-# Gathering shortlist · December 2, 2026
+# Gathering shortlist · December 7, 2026
 
-## Step 2268 refresh — the ranked twenty (December 2, 2026)
+## Step 2271 refresh — the ranked twenty (December 7, 2026)
+
+Refreshed by lane 1 after folding steps 2266 (eighteen rows), 2267 (fourteen) and 2269 (five), and after the
+2026-12-03 review struck I2263-15, -16, -18, -21 and I2264-2, -5, -7, -8 and after the step-2268 review removed
+all twelve I2268 rows. Nothing was run; **every entry below is unrun** and none is a plan. The order is a
+subjective ranking by how cheaply a row could change a conclusion, not by how likely a solution is. The four
+withdrawals and additions: I2268-1, -6, -7 and I2264-2 leave the twenty (all struck or removed); I2266-14,
+I2266-16, I2267-10 and I2271-4 enter it, because this step's reading made the fixed-opening question cheaper to
+test and gave it a documentary shape to test against.
+
+1. **I2247-6** (unrun) — The binomial rung, all 1,600 maps of `x^n(x^{41}+a)` under one declared naming with the
+   4/4 gate (1–2 h, own freeze). Still the cheapest untested *family*.
+2. **I2246-1** (unrun) — One shared value between two letter-moves kills every Latin-square description at once
+   (25 min).
+3. **I2246-15** (unrun) — Parker fixed-label and cycle-type census: exactly one fixed label and one shared cycle
+   type, or the whole diagonally-cyclic family dies (25–30 min).
+4. **I2258-1** (unrun) — Positional exclusion: no trigram's first two eyes are both left or both down; ten
+   specific absent trigrams are predicted if the 2023 remark holds (15 min, naming-free).
+5. **I2261-15** (unrun) — In-game use audit: does any surface besides the message display reuse a panel mark?
+   Glyphs reused elsewhere behave like a script; glyphs made for one display do not (1 h, reading only).
+6. **I2266-14** (unrun) — Obligatory opening, dispensable closing: if the nine are letters, the doctrine makes
+   the opening the only obligatory part and the close dispensable, so a shared closing run would refute the
+   letter model and move the reading to the charter (1 h, positions only). Newly cheap: this step found a genre
+   — the papal *littera* — that is exactly head-without-tail.
+7. **I2266-16** (unrun) — One text, nine addressees: the first divergent stretch should be short and rank-keyed
+   with shared material resuming, and a second should sit near the tail where the petition is (1.5 h, positions
+   only). Newly supported: the registers' "the like" copies vary in exactly such short slots.
+8. **I2263-1** (unrun) — Allograph/homograph audit: a shorthand-derived inventory shows both; a substitution
+   alphabet shows neither. Needs published shape descriptions and a new authorisation to describe shapes (2 h).
+9. **I2263-14** (unrun) — Frequency-optimised inventory test: a working shorthand concentrates abbreviation on
+   frequent items; near-flat counts favour a substitution alphabet (1 h, declared counts only).
+10. **I2264-4** (unrun) — Positional determiner test: a mute determiner is confined to word-final position;
+    uniform positions count against it (2 h).
+11. **I2263-8** (unrun) — Omission-licence consistency: recoverable positions are the grammatically forced ones if
+    the panels are abjad-like; a full alphabet shows no such structure (2.5 h, declared facts only).
+12. **I2264-18** (unrun) — Allograph-tolerant matching: score candidate plaintexts under all legal spellings;
+    fixed-spelling decoders should lose score on variable-spelling plants (3 h).
+13. **I2267-10** (unrun) — Single-variant leverage: one well-chosen variant place should separate the branches as
+    well as a dozen weak ones, so the ledger's block counts should be rerun with the strongest place alone
+    (30–45 min, positions only). Newly cheap: 2267 supplies the thresholds to judge it.
+14. **I2263-19** (unrun) — Two-tier mark test: one small family recurs where any word may be truncated, a larger
+    family is tied to one word each (2 h, record and positions only).
+15. **I2263-27** (unrun) — Site-within-unit test: compressions cluster at unit edges, not uniformly inside the
+    group (1 h, declared positions only).
+16. **I2263-29** (unrun) — Sound-system size check: the label count should sit near the phoneme count and not
+    partition the alphabet one-for-one (1 h, declared facts only; formula unevaluated).
+17. **I2271-4** (unrun) — The eyes follow the *littera* shape — fixed head, no fixed close — rather than the
+    letter shape, which has both; there should be no shared run at the tails and the material after the last
+    split should be closing-like and short (1 h, positions only). Newly derived from this step's reading.
+18. **I2256-2** (unrun) — Orientation and mirror test: marks are the same upside down and mirrored, scripts are
+    not (30–45 min, shape-only).
+19. **I2247-3** (unrun) — Rédei by cycle type against a 27-letter alphabet (30 min, naming-free). Capacity, not
+    language.
+20. **I2261-9** (unrun) — Incompatible-solutions census: score every published reading against three published
+    failure modes and say which fail all three (1.5 h, reading only).
+
+Below the twenty and still unrun: I2266-1, -2, -3, -4, -6, -7, -8, -9, -11, -12, -13, -15, -17, -19, -20, -23;
+I2267-1 to -9 and -11 to -14; I2269-1 to -5; I2271-1, -2, -3, -5, -6, -7, -8; I2265-1, -4, -5, -8; I2263-2, -3,
+-9, -10, -13, -15, -16, -18, -20, -21, -22, -23, -24, -26; I2264-1, -3, -5, -6, -7, -8, -10, -11, -12, -13, -14,
+-15, -16, -19, -20, -21, -22; I2262-1, -2, -4, -5, -9; I2260-1 to -14; I2259-1 to -4, -6, -8, -10, -11, -13,
+-15, -16, -18, -19; I2257-10; I2256-1, -3, -5, -6, -7, -8, -15; I2255-4, -7, -9, -10, -14 to -22; I2247-1, -2,
+-4, -5, -8; I2246-2, -3, -5, -14, -16, -20; I2244-1, -2, -5, -6, -10, -11, -12, -15, -16; and the 2254 corpus rows
+T2254-1 to T2254-20, which are coverage and provenance checks rather than experiments against the panels.
+
+
+## Step 2268 refresh — the ranked twenty (December 2, 2026) — **superseded by the step-2271 refresh above**
 
 Refreshed by lane 1 after folding step 2263 (twenty accepted rows), step 2264 (twenty after the three named strikes)
 and this step's eleven, and after the 2268 review struck I2265-2, -3, -6 and -7. Nothing was run; **every entry below is

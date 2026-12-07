@@ -1,3 +1,108 @@
+<!-- Step 2271 rows, lane 1, 2026-12-07. Reading only: no test, score, fit or measurement was run. -->
+
+**Daily summary, 2026-12-07 (step 2271, lane 1).** I went to the place where one text is actually sent to many
+people — the calendars of the papal registers and the English Close Rolls, the encyclical and the circular
+letter, two fifteenth-century family letter collections, the 1768–1783 American circulars, and printed forms
+with blanks — and asked which parts stay the same and which change. What changes is the address on the outside,
+the greeting at the head, and now and then a short slot inside the body: a name, a place, a sum, a number of
+carts, or the pronoun "your"; the register prints the text once and then says only "The like to the bishop of
+Hereford" or "Concurrent letters as in the preceding, mutatis mutandis". What does not change, even when the
+subject changes completely, is the frame — the issuer's title, the greeting formula ("salutem et apostolicam
+benedictionem"; "Right worshipful husband, I recommend me to you"), the "Jhesu" heading with its year, and the
+blessing with place and date — and that frame is tied to a rank or a relation, never to a message. The one
+letter class with exactly the eyes' shape, a fixed head and no fixed close, is the papal "little bull", which
+begins with the pope's name and greeting and has no rota, no Bene valete and no subscriptions; and the one
+caution the record insists on is that "the same" letter is never quite the same, since a place, a sum, a
+quantity or a grammatical person can change without being reprinted. Nothing readable appeared, nothing was
+decrypted, and no eye file was opened; the next step is to read the note's written-down, unrun tests before any
+of them is tried.
+
+# Step 2271 — one text, many recipients
+
+Reading only. Full note with links, quotations and read scope: [GATHER_2271](gather/GATHER_2271.md); receipts in
+`results/gather_2271_20261207/`. **33 source rows, 33 information items and 8 unrun ideas** in the note; 9 Tier 1
+rows below. Nothing was run and no eye input was opened, hashed, searched or measured.
+
+The answer in one line: **when one text goes to many recipients the variants sit in the address and the greeting
+(and, where the business is per-recipient, in a short slot inside the body), the body is one text, and the close
+is either a fixed formula or absent — so a shared opening that survives a change of content is always a frame
+keyed to producer or rank, never a sentence of the message.**
+
+## Tier 1 rows (gathered — no test run)
+
+| ID | Question | Result | One numerical line |
+| --- | --- | --- | --- |
+| T2271-1 | Does the record already hold the "one text, many recipients" practice? | **NO**: `eundem`, `in eundem modum`, `circular letter` and `multiple recipients` are absent from the ledger and every gather note; 2266 holds the formularies and one Salutati register copy | 9 terms, 5 notes screened |
+| T2271-2 | How does a papal calendar record a letter sent to several recipients? | **One full text, then one line per recipient**: "The like to X", "To the same effect to Y", "Concurrent letters as in the preceding, *mutatis mutandis*" | 385 "the like" (vol. 1), 35 (vol. 7), 28 *mutatis mutandis*, 516 in the Close Rolls |
+| T2271-3 | Is the repeated text literally identical? | **NO**: a place name, a sum, a quantity of carts and a second-person form change and are not reprinted | 4 exact cases |
+| T2271-4 | What does a register do with the addressee's name? | **It may leave it out**: mandates often give two full points instead of the name "in order to secure that the order should be carried out in the case of another dignitary having been appointed" | 1 rule, 1 quotation |
+| T2271-5 | Does the encyclical keep a fixed frame across different subjects? | **YES**: six encyclicals of 1885–1963 carry an address of one type and "Health and Apostolic Benediction", and all close "Given at St. Peter's … the … year of Our pontificate" | 6 heads, 6 closes |
+| T2271-6 | Is there a letter class with a fixed opening and no fixed close? | **YES**: the little bull (*littera*) begins with the pope's name, *servus servorum Dei* and *salutem et apostolicam benedictionem*, and has no rota, no *Bene valete* and no subscriptions | 2 independent accounts |
+| T2271-7 | Where do the variants fall in a real letter collection? | **Address (dorse), greeting, and body**: the closing blessing repeats the address formula, and "I recommend me to you" recurs with spelling variation only | 2 collections, about 35 letters, about 34 occurrences |
+| T2271-8 | Do administrative circulars keep one body? | **YES**: Massachusetts 1768 ("your house"), Hillsborough 1768 ("[ ]" and "your province"), Washington 1783 ("SIR,—"), Jay 1779 ("Friends and Fellow-Citizens:") | 4 circulars, 2 *Journals* volumes |
+| T2271-9 | Does a form letter with inserted names keep a fixed part across different content? | **NO**: the insertion is a name and a date (the 1454 indulgence's blank lines 18–21); the fixed text survives only because the content is one text | 2 forms |
+
+## Folded from step 2266 (lane 2) — eighteen accepted rows, none run
+
+Folded 2026-12-07 by lane 1 and the pending file deleted. The task named **I2266-5, -10, -18, -21 and -22** as
+struck; they are not folded. Provenance: [GATHER_2266](gather/GATHER_2266.md). Nothing was run.
+
+| ID | Hypothesis | Prediction about the published glyphs | Rough cost | Status |
+| --- | --- | --- | --- | --- |
+| I2266-1 | Name-slot first divergence: if the nine are a chancery series, the shared opening is the issuer formula and the first divergence is the first position of a name-like run. | That run should be drawn from a small glyph subset that recurs wherever a participant is named later in the branch. | 2 h, glyph types only | unrun |
+| I2266-2 | Placeholder reuse at divergence: if the set is formulary-derived, the divergent positions repeat the same few sequences across branches. | One placeholder word should fill different slots rather than each branch differing freely. | 2 h, positions and types | unrun |
+| I2266-3 | Family grouping after the opening: under "one chancery, one protocol", the first clause after the shared run groups the nine into files. | Files, not nine independent documents, should appear in that first clause. | 2.5 h, positions only | unrun |
+| I2266-4 | Marker versus word: if a form's label is separate from its text, the one glyph shared by all branches may be a marker. | It should never recur in the same role inside the bodies. | 1.5 h, positions only | unrun |
+| I2266-6 | Two-party symmetry: if the opening is rank-indexed it carries two interchangeable blocks (writer and addressee). | Order should be the only difference; a one-slot opening would instead fit a chancery issuer formula. | 2 h, published sequences | unrun |
+| I2266-7 | Interior copying: if the set came from a petition–draft–copy pipeline, repeated multi-glyph runs occur at interior positions. | They should be uneven across branches, not only at head and tail. | 2.5 h, positions only | unrun |
+| I2266-8 | Ends more uniform than middles: the closing clauses are the most stereotyped part. | Cross-branch equality should rise toward the end of each body relative to its middle. | 3 h, positions only | unrun |
+| I2266-9 | Part-boundary splits: if the shared opening is a protocol, the fixed split points are part boundaries. | Each divergent segment should be a slot of a different kind, short, from a closed vocabulary, with shared material resuming. | 2 h, positions and types | unrun |
+| I2266-11 | Generic filler in a slot: a slot may be filled with an office or a bare blank rather than a name. | One divergence site should carry a high-frequency glyph word recurring in the same role elsewhere, not a unique name-like run. | 1.5 h, positions and frequencies | unrun |
+| I2266-12 | Messenger-form enclosure: if the shared opening is a messenger formula ("say to X, thus says Y"), the fixed material is two formulas with two name slots between them. | The first divergence should be enclosed by shared runs, and the run after it the same in all nine. | 2 h, positions only | unrun |
+| I2266-13 | Optional parts: if a part's presence encodes rank or relation (the health-wish rule), the nine differ in which parts they have. | At at least one fixed position some branches continue with shared material where others diverge — a partial split. | 1.5 h, positions only | unrun |
+| I2266-14 | Obligatory opening, dispensable closing: the doctrine makes the opening the only obligatory part. | The nine should share nothing at the ends; a shared closing run would move the reading back to the charter model. | 1 h, positions only | unrun |
+| I2266-15 | No verbatim copying: if a model must be varied at least minimally, nine word-for-word identical openings are not nine independent drafts. | No branch should show a lone single-glyph substitution inside the shared run. | 1.5 h, positions only | unrun |
+| I2266-16 | One text, nine addressees: if the nine are one text issued from a register, the variable stretches are the salutation and the petition. | The first divergent stretch should be short and rank-keyed with shared material resuming, and a second should sit near the tail. | 1.5 h, positions only | unrun |
+| I2266-17 | The pointer: a working copy may replace a whole clause by a mark (*et cetera*, dots). | At a divergence site the branches should be shorter than a full text, with a short recurring run where a clause belongs. | 1.5 h, positions only | unrun |
+| I2266-19 | Order from a manual: if the nine are ordered by a rank or type table, the order encodes something. | Sorting by the kind of the first divergent segment should reproduce the published order or reverse it. | 1.5 h, positions only | unrun |
+| I2266-20 | Act-first head: if the frame is a *notitia*-type record, the head names the kind of act before the parties. | The first divergent segment should be a short run from a small closed set recombining with later name-like runs. | 1.5 h, positions and types | unrun |
+| I2266-23 | One-token classification: a classification can hang on one token's presence (a courtesy word converting a neutral opening into one to a superior). | One position where branches differ by exactly one short run inserted or omitted, identical material either side. | 1.5 h, positions and types | unrun |
+
+## Folded from step 2267 (lane 3) — fourteen accepted rows, none run
+
+Folded 2026-12-07 by lane 1 and the pending file deleted. The pending file lists the fourteen as one-line names;
+the full text, sources and costs are in [GATHER_2267](gather/GATHER_2267.md). Nothing was run.
+
+| ID | Hypothesis | Prediction about the published glyphs | Rough cost | Status |
+| --- | --- | --- | --- | --- |
+| I2267-1 | One-class concentration: a single variant class carries the signal if the copies descend from one exemplar. | Equality between the nine should concentrate in one class of differences rather than spread evenly. | see note | unrun |
+| I2267-2 | Independence weighting of the East–West split: shared readings should be weighted by how independent the witnesses are. | A split that survives weighting is descent; one that dissolves is coincidence. | see note | unrun |
+| I2267-3 | Boundary at a clean point: an exemplar switch falls at a clean textual point, not inside a word. | The divergence boundary should coincide with a structural boundary, not an arbitrary glyph. | see note | unrun |
+| I2267-4 | Chance floor for block length: a shared run must be longer than chance agreement supplies. | Short shared runs should be common by chance and long ones rare under a shuffled null. | see note | unrun |
+| I2267-5 | Counter-affiliation scan: a witness's own affiliation, not one shared reading, is the baseline. | A branch's agreements should be judged against its closest relative's, not against zero. | see note | unrun |
+| I2267-6 | Drift prediction: a faithful copy still diverges in blocks, at hand-changes in the exemplar. | Divergence should cluster in blocks and spike at seams, not be uniform. | see note | unrun |
+| I2267-7 | Hand-versus-exemplar partition: block structure distinguishes a change of exemplar from a change of hand. | Seams should align across branches if the exemplar changed, and not if only a hand did. | see note | unrun |
+| I2267-8 | Filter-first block count: discard coincidental and formulaic agreements before counting blocks. | The block count should fall sharply once repeated formulas are removed. | see note | unrun |
+| I2267-9 | Easy-versus-hard divergence: some divergences are forced by grammar, others are free. | Forced positions should vary less than free ones across branches. | see note | unrun |
+| I2267-10 | Single-variant leverage: one variant place can carry a whole attribution. | A single well-chosen split should separate the branches as well as a dozen weak ones. | see note | unrun |
+| I2267-11 | Detection by removal: a mixed copy is found by deleting it and watching contradictions fall. | Removing one branch should lower the conflict count more than removing any other. | see note | unrun |
+| I2267-12 | Network before tree: copies that share almost nothing are invisible to tree methods. | A network view should place branches that a tree leaves unassigned. | see note | unrun |
+| I2267-13 | Repeated-formula artifact check: a repeated formula can make unrelated copies look like a family. | Removing the formula should dissolve the apparent family. | see note | unrun |
+| I2267-14 | Script as a phylogenetic object: the writing system itself can be treated as a copy tradition. | Sign shapes should cluster by descent in the same way readings do. | see note | unrun |
+
+## Folded from step 2269 (lane 2) — five accepted rows, none run
+
+Folded 2026-12-07 by lane 1 and the pending file deleted. Provenance: [GATHER_2269](gather/GATHER_2269.md).
+Nothing was run.
+
+| ID | Hypothesis | Prediction about the published glyphs | Rough cost | Status |
+| --- | --- | --- | --- | --- |
+| I2269-1 | The determinism fork: a fixed-tweak format-preserving cipher is one permutation of the alphabet, a per-position tweak is a different permutation everywhere. | The eighteen repeated windows are either repeated plaintext (fixed tweak) or agree by chance (per-position), and one substitution holds wherever a window recurs. | 2 h, existing alignments | unrun |
+| I2269-2 | The names are the table: on a tiny domain the cheapest exact cipher materialises one entry per point. | A few aligned label pairs determine the whole mapping, further pairs agree, and a wrong alignment contradicts itself quickly. | 2 h, no fit | unrun |
+| I2269-3 | The parity signature: a balanced Feistel is always even, and swap-or-not on an odd domain is an involution with one fixed point. | Per-letter moves from different windows share one parity and fixed-point count; a mixed set points away from those constructions. | 2.5 h, infer maps | unrun |
+| I2269-4 | The tweak-schedule fingerprint: a position used as a tweak leaves a trail at short periods. | Frequencies show a period equal to the tweak period under the per-position reading and none under the fixed-tweak reading. | 2 h, period scan | unrun |
+| I2269-5 | Table versus mixing: a tiny domain is ciphered either by a table or by hundreds of oblivious rounds. | A high-round shuffle's map looks random with no short cycles beyond chance; a table repeats one permutation wherever a position recurs. | 2 h, cycle census | unrun |
+
 <!-- Step 2268 rows, lane 1, 2026-12-02. Reading only: no test, score, fit or measurement was run. -->
 
 **Daily summary, 2026-12-02 (step 2268, lane 1).** I went to the band's own side of the Noita soundtrack covers and read its announcements, its discography, its making-of videos, the music press, the cover artist's record and the makers' own question-and-answer document. The find is one sentence that the band and the game's own channel both printed, saying the volume-three cover is "by Riku Hyötyläinen based on artwork by Arvi Teikari", posted six days before the first player reading, although the filed credits on the band's own release pages name Teikari and Olli Harjola only for volume one and Hyötyläinen alone for volumes two and three. The band's other releases credit the same member for covers and also for camera and editing, but no release, lyric or note describes or reuses the rune ring, the trilogy has no vinyl, CD or liner notes at all, and the makers' 2021 question-and-answer document explains only that the band was chosen from two or three candidates they already knew, whose song had been in the 2017 trailer. The press gave the cover one bare third place in a year-end list and its review template has no artwork field at all, while the artist himself answered five questions in the band's 2023 interview and said nothing about the covers, and twenty viewers' 2026 questions about the music, the direction Nolla gave and the eyes puzzle remain unanswered. Nothing readable appeared and no eye file was opened; the next task should check, shape only, whether the later covers are the volume-one file adapted field by field or a fresh redrawing.
@@ -40,26 +145,8 @@ carry liner notes; and no Finnish review or interview glosses the art.
 | T2268-14 | Was the cover ever noticed as art by the music press, and by whom? | **Bare ranking, no maker**: vol. 3 is "#3" in a 2022 Top 5 Album Covers list with no artist and no comment; the outlet's review template has no artwork field and even drops the "Cover Art Graphics" credit the album's press release carries | 1 ranking; 0 artist names |
 | T2268-15 | Did the release-week live surface carry the art, and when did the band's eye vocabulary start? | **No on both counts for the art**: the band played Bar Loose on 2022-03-23 (the first reading's day), the review notes no Noita material and no art word; the band's debut-era track "THE ONE THAT WATCHES" was published 2017-06-07, so the eye title predates Noita | 1 gig review; 1 dated track page |
 
-## Ideas from step 2268 (twelve; one settled by the record)
 
-All twelve are in [GATHER_2268](gather/GATHER_2268.md) with predictions and costs. None was run; none names a glyph
-value; none evaluates a number at 83, at 1,027, at the window lengths or at the panel counts. I2268-8 is settled by the
-record (the Cover Art Archive holds no dates), not run.
-
-| ID | Hypothesis | Prediction about the published glyphs or the record | Rough cost | Status |
-| --- | --- | --- | --- | --- |
-| I2268-1 | The ring is a house device, not a per-artist drawing: Teikari's vol. 1 design was adapted for vols. 2–3. | A shape-only comparison should find the same ring construction in all three, with differences confined to the centre and to the mirroring a 2024 reader reported; independent redrawing would show different letter forms. | 60 min, public covers, shape-only, no counts | unrun |
-| I2268-2 | The credit wording tracks the work: "art" where the artist drew, "layout" where he placed others' images, "photo" where he photographed. | A cover credited plain "Cover art by" should be an original drawing, and an adaptation should say "based on artwork by…"; a plain credit on an adaptation refutes the rule. | 30 min, words only | unrun |
-| I2268-3 | The makers deliberately kept the ring digital-only and unpublicised: no vinyl, no liner, no press mention. | A physical edition or a liner note about the ring would refute it; the absence predicts that no future reissue carries cover text either. | 45 min, words only | unrun |
-| I2268-4 | The band's eye imagery is lyrical, not cryptographic: the eye appears in song titles and lyrics but never as a glyph system. | Any band lyric or note that describes a glyph, a key or a ring would refute it; so far the eye is a symbol in words ("Allseeing colossal divinity"). | 45 min, reading only | unrun |
-| I2268-5 | The 2022-03-17 announcement is the surface the first reader used: the cover was public six days before the reading. | If a capture of the 2022-03-17 tweet or reel shows the ring, the "pre-order page" guess is unnecessary; a first capture after 2022-03-23 would leave the gap open. | 30 min, archive-only | unrun |
-| I2268-6 | The band's owed "final part" is a scheduled maker statement whose question list contains no cover question. | Monitor the channel (no contact, no posting): if it appears it will answer direction/biome/instrument questions and repeat at most the 2022 credit sentence; a sentence about the ring's content would be a new maker gloss. | 20 min a month, words only | unrun |
-| I2268-7 | The vols. 2–3 ring, credited to Hyötyläinen alone, is his own drawing over Teikari's design, so his other covers should show his constructive habits. | A shape-only look at two non-Noita sleeves he is credited for should either show a house device (a ringed frame) he reuses or show none; none would make "adaptation" closer to a re-drawing of one file. | 60 min, public images, shape-only, no counts | unrun |
-| I2268-8 | The database gap (duplicate vol.-1 records, no vol.-2 front image) leaves the Cover Art Archive timestamps as the only evidence of when each art file became public. | Item timestamps should put vols. 1 and 3 at or after release; a vol.-2 image later than 2020 would make the "volume I" inner-ring error a later edit, not a maker field. | 30 min, archive metadata only | settled by record (F2268-34) |
-| I2268-9 | The making-of credits are a recording sheet copied forward, with the cover line added only on the release. | If the 2019 video's credit list matches the release credit block line for line except the cover line, the block came from session credits and the art line is editorial. | 20 min, words only | supported by F2268-33, still unrun as a draft check |
-| I2268-10 | The ring text is a form with a volume field, not a copied sentence; the 2024 report says both inner and outer rings carry the marker and vol. 2's inner one is stale. | Shape-only reading (image authorisation needed) should find the non-numeral ring text identical on all three covers and the numeral differing in exactly two places per cover; any non-numeral difference refutes the form model. | 45 min, public covers, shape-only, no counts | unrun |
-| I2268-11 | Vol. 1 was drawn in-house by the game's two artists and vols. 2–3 were re-drawn from that file by the band's artist, so the later covers should show substitution artefacts rather than a fresh hand. | A shape-only comparison should find vol. 1's ring matching the in-game inscriptions and vols. 2–3 differing locally at the edited numeral and mirror with the rest traced; a wholly re-lettered ring refutes "adaptation". | 60 min, public covers, shape-only, no counts | unrun |
-| I2268-12 | The release-week gig is a second display surface: the band played Bar Loose on the reading's own day (F2268-39), so the cover may have been on a backdrop, poster or merch table before release. | Public gig photos or the venue's 2022-03-23 listing should either show the ring motif or show no album surface; if none shows it, the online announcement is the only pre-release art surface and the first reader's "where did they see it" question keeps one answer. | 45 min, public images, shape-only, no counts | unrun |
+**The step-2268 review of 2026-12-03 accepts none of the twelve ideas above; all twelve I2268 rows were removed from this ledger on 2026-12-07 and the step-2268 block is left with its T-rows only.**
 
 ## Review of step 2265's ideas (this step)
 
@@ -72,7 +159,8 @@ the mirror on vol. 2, so the premise is uncertain). **I2265-1, -4, -5 and -8 sta
 
 ## Folded from step 2263 (lane 2) — twenty accepted rows, none run
 
-Folded 2026-12-02 by lane 1 and the pending file deleted. The review kept **I2263-1, -2, -3, -8, -9, -10, -13, -14,
+Folded 2026-12-02 by lane 1 and the pending file deleted. **The 2026-12-03 review struck I2263-15, -16, -18 and -21
+from this table on 2026-12-07; those rows are removed and this fold note is left as written.** The review kept **I2263-1, -2, -3, -8, -9, -10, -13, -14,
 -15, -16, -18, -19, -20, -21, -22, -23, -24, -26, -27, -29** (twenty; -7 merged into -3, -11 merged into -14, and
 -4, -5, -6, -12, -17, -25, -28, -30 struck). Provenance: [GATHER_2263](gather/GATHER_2263.md). Nothing was run.
 
@@ -86,12 +174,8 @@ Folded 2026-12-02 by lane 1 and the pending file deleted. The review kept **I226
 | I2263-10 | Placeholder signs occupy a slot whose value is not written. | One small class tracks structural slots rather than letter frequency; a pure substitution cannot produce it. | 2 h, facts and positions | unrun |
 | I2263-13 | Shorthand deletes letters not needed to sound the word. | Glyphs per unit should track syllable counts (a peaked distribution), not letter counts. | 1.5 h, declared facts | unrun |
 | I2263-14 | Working shorthands concentrate abbreviation on frequent items. | A shorthand-derived set shows a strongly skewed use distribution; near-flat counts favour substitution. | 1 h, declared counts | unrun |
-| I2263-15 | Shapes may be generated on an implied ruled line. | Vertical extents cluster into a few bands with a common baseline; arbitrary shapes show no common metric. | 2 h, shape measurements | unrun |
-| I2263-16 | A tabulated set is closed under a two-sign join. | Each member composes two or three primitives from a much smaller stroke list, with the join in an intermediate size class. | 1.5 h, shape descriptions | unrun |
-| I2263-18 | Some sets distinguish letters by stroke direction alone. | Mirror-image or rotated pairs should be used for different values; independently drawn shapes have none. | 1.5 h, shape descriptions | unrun |
 | I2263-19 | General and special abbreviation marks coexist in one manuscript. | One small family recurs where any word may be truncated, and a larger family is tied to one word each. | 2 h, record and positions | unrun |
 | I2263-20 | Consonant-only writing is read by inserting a predictable vowel. | The silent glyph-to-sound rate is recoverable from cluster statistics; arbitrary vowel guesses give a higher glyph count. | 1.5 h, declared facts | unrun |
-| I2263-21 | Some alphabets are subsets of a fixed frame of five slots. | Each shape is describable as filled/empty slots along one axis, with complementary pairs. | 1.5 h, shape descriptions | unrun |
 | I2263-22 | Abbreviation density follows local predictability. | The most formulaic stretch is the most compressed; a substitution alphabet is uniform. | 1.5 h, declared facts | unrun |
 | I2263-23 | A writer's abbreviation rate is stable across documents. | One hand gives a narrow rate range across parts; an assembled set gives a wide one. | 1 h, declared counts | unrun |
 | I2263-24 | Abbreviation attaches to words, not letters. | The same sign recurs inside word-shaped contexts and its counts are Zipf-skewed by word frequency. | 1 h, declared counts | unrun |
@@ -101,7 +185,8 @@ Folded 2026-12-02 by lane 1 and the pending file deleted. The review kept **I226
 
 ## Folded from step 2264 (lane 3) — twenty accepted rows, none run
 
-Folded 2026-12-02 by lane 1 and the pending file deleted. The task named **I2264-9, -17 and -23** as struck; the
+Folded 2026-12-02 by lane 1 and the pending file deleted. **The 2026-12-03 review struck I2264-2, -5, -7 and -8 on
+2026-12-07; those rows are removed and this fold note is left as written.** The task named **I2264-9, -17 and -23** as struck; the
 remaining table has **twenty** rows (the task text says nineteen, but striking exactly those three from the 23-row table
 leaves 20; the arithmetic is stated rather than hidden). Provenance: [GATHER_2264](gather/GATHER_2264.md). Nothing was
 run.
@@ -109,13 +194,9 @@ run.
 | ID | Hypothesis | Test / prediction | Cost | Status |
 | --- | --- | --- | --- | --- |
 | I2264-1 | A subset of labels may be mute (classifiers), the rest read. | A fitted mixture recovers a classifier subset with near-constant per-window density. | 2–3 h, synthetic only | unrun |
-| I2264-2 | The inventory may be ~19 closed functional labels plus a larger phonetic set. | The closed subset shows much higher per-label frequency; a flat profile refutes the Akkadian analogy. | 1 h, counts only | unrun |
 | I2264-3 | Logograms may carry full phonetic complementation. | Written length would be 2–3× the spoken length. | 3 h | unrun |
 | I2264-4 | Adjacent pairs may be sign + determiner. | One label is confined to word-final position; uniform positions count against it. | 2 h | unrun |
-| I2264-5 | A small set may be pure signs distinguishing words without sound. | Pure signs sit in fixed collocations and never vary. | 2 h | unrun |
 | I2264-6 | One sign may have 30+ values spanning three orders of magnitude. | Such a sign creates one very frequent label and a long tail. | 2 h | unrun |
-| I2264-7 | A small subset may be reading instructions (kaeriten). | Reading marks are positional, repeat in fixed patterns and sit outside isomorph relations. | 2 h | unrun |
-| I2264-8 | Deletion may identify mute signs formally. | Deletable labels are candidate mute signs; deletion that breaks structure marks read labels. | 3 h, needs a model | unrun |
 | I2264-10 | 83 may be a total or a working inventory. | A working count implies rare variants and no clean 83. | 1 h | unrun |
 | I2264-11 | The 83 may be merged signs. | Merged signs show two unrelated collocational profiles. | 2 h | unrun |
 | I2264-12 | Panel differences may be script-form, not content. | Script forms agree in sign count and order while differing in shape. | 1 h, argument only | unrun |
