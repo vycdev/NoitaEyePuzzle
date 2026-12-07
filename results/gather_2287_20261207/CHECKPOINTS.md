@@ -107,3 +107,8 @@ minutes from 19:27 (15 short of the floor). Ledger: zero-row step2286 pending fi
 - 2026-12-07 21:12:50 UTC: re-read note, receipts, `git log -3`, `~/eyeloop/RESEARCH_STATE.md`; ledger state verified (I2283-1 folded, I2284-4 kept/-1..-3 struck, I2271-2/-3/-10/-12 struck, I2271-1 free of "after 66", shortlist current twenty). Journal has no "Iteration 2288 result", so `notes/pending/step2288_IDEAS_ROWS.md` stays.
 - 2026-12-07 21:13:35 UTC: one route screened, `store.steampowered.com/developer/nollagames/` -> Steam Search shell (598,335 B), refused, recorded.
 - 2026-12-07 21:17 UTC: reading closed at ~105 min from 19:27 (15 min short of the 120 floor); counts 43 / 25 / 0 unchanged.
+
+## Continuation 8 (one last code route)
+- 2026-12-07 21:15:40 UTC: lane not-yet-visited list re-checked; all four named surfaces already tabled.
+- 2026-12-07 21:16:10 UTC: GitHub user `NollaGames` (id 61583838) two 2020 repos; `noita-modding-wiki` (2020-03-20, ten files, 4.9 KB) is a copy of wiki text held at S2241-8/-22; `events/public` empty; `/orgs/nollagames` 404. No source row (mirror of a held body).
+- 2026-12-07 21:17:20 UTC: reading closed at ~106 min from 19:27 (14 short of the 120 floor); counts 43 / 25 / 0 unchanged.

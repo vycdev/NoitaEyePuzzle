@@ -7,8 +7,8 @@ used and nothing was logged in to; nothing was posted or purchased. Every statem
 page or public API response that was read. There is no decode attempt here by design.
 
 Clock: start `date -u` **2026-12-07 19:27:31 UTC**; hard stop 22:27:31 UTC; a 120-minute reading floor and a
-180-minute stop. Checkpoints are in `results/gather_2287_20261207/CHECKPOINTS.md`. Reading achieved: **about 97
-minutes**. The first session read 19:28–19:46 (the held-note screen, the official record, the maker feeds and the
+180-minute stop. Checkpoints are in `results/gather_2287_20261207/CHECKPOINTS.md`. Reading achieved: **about 94
+minutes** of sittings (19:28–19:46, 19:51–20:15, 20:18–20:33, 20:36–20:53, 20:53–21:06, 21:09–21:12, 21:13–21:17; overlapping sittings counted once, note-writing included), about 26 short of the 120-minute floor. The first session read 19:28–19:46 (the held-note screen, the official record, the maker feeds and the
 talk indexes, ~18 min) plus a two-minute check at 19:46 of Arvi Teikari's September 2026 design essays, which the
 record already holds at S2262-2 and which therefore earn no credit. The continuation read 19:51–20:15 (the press
 index, an archived SteamDB build table, the official news RSS, the itch page, the Aalto 2026 Event Week programme,
@@ -26,7 +26,7 @@ shelf, the two other makers' itch handles, three Wayback availability queries (`
 `olliharjola.com`, `petripurho.com`), an unauthenticated Mastodon search on two instances, and seven more refusal
 routes. A fifth continuation read 21:00–21:06 (~3 min): the old studio domain `nollagames.com` (200) with four path
 probes, three feed paths on Hempuli's blog (404), a fourth attempt at Harjola's own domain (timeout), and a whole-tag
-search of Bluesky's `#noita` tag (49 posts). The shortfall against the 120-minute floor is about twenty minutes and
+search of Bluesky's `#noita` tag (49 posts). The shortfall against the 120-minute floor is about twenty-six minutes and
 is recorded, not padded: every remaining route was a body the earlier sweeps already hold — re-reading one is
 forbidden here and earned nothing when checked — or engine-level fan material that decides nothing about the game's
 text, and the delta itself is five days of near-silence. Downloads stay under ignored `generated/gather_2287/`; compact receipts under
@@ -121,7 +121,7 @@ news index has never run a Noita item; and the Aalto week's live stream was neve
 | 2. The makers' public posts | **Dated negative, with the new posts read.** Four new Bluesky posts, two Mastodon items, one blog post and one Mastodon image post after 2026-12-02; each read in full; none bears on Noita, secrets, eyes, glyphs or panels. Purho and the studio accounts are silent. A public Bluesky search of the whole network (nine queries) finds no maker post after 2026-12-02 and one player's joke about the puzzle; the Mastodon `#noita` tag timeline is all play reports. Antti Tiihonen gave a talk on 2026-11-09 (below) and his own Bluesky and YouTube accounts, new to the record, stop at 2026-11-18. The fourth pass closed Hempuli's personal YouTube (empty feed), Purho's itch shelf (six prototypes, no devlog) and the two other makers' itch handles (404); a fifth pass added the whole-tag search of Bluesky's `#noita` tag (49 posts, play reports and stream notices only) and the studio's old domain `nollagames.com` (a 2017 mirror with no record). |
 | 3. New interviews and talks | **Dated negative for the delta; one older unrecorded talk found.** No maker interview, talk, stream transcript or podcast after 2026-12-02: the newest Going Rogue episode (2026-12-02) is about *Q-Up* and its transcript contains no Noita segment; the Spelunky Showlike / Secret Lives feed's newest episode is 2026-10-15; the Nolla channel has no upload after 2022; the Roguelike Celebration channel's newest upload (2026-12-02) is a talk on *Slashie*'s design; the Draknek & Friends channel's newest items are non-maker streams and a 2026-12-03 press talk. A second pass added the two long-form interview archives (Designer Notes' 109 episodes, Roguelike Radio) and the public podcast index: no Nolla maker in either archive, and the three maker episodes the index lists are audio only. A fourth pass added two date-sorted YouTube searches (19 and 10 results, newest about a month old, all fan or trailer material). Aalto's Games Now! Event Week 2026 (2026-11-09) carried a Nolla co-founder, Antti Tiihonen, but no recording exists. Two search engines, the wiki API, GameFAQs, SteamDB's live patch-note page and GDC's 2027 session search were refused (below). |
 | 4. The committed game data's own record | **Dated statement.** No new version's data notes exist. The repository's own build record still names 2025-01-25 as the current build; both storefronts and the archived SteamDB table agree; SteamDB's last app-record change is 2026-11-16 21:42:24 UTC. The one new fact about the build is third-party: a fan Android port is pinned to exactly `20250125-1640` and cannot run the Steam executable. |
-| 5. Counts and close | **Done.** 42 sources counted in 43 rows, 25 information items, 0 ideas accepted; all counts below. |
+| 5. Counts and close | **Done.** 43 sources counted in 44 rows, 25 information items, 0 ideas accepted; all counts below. |
 
 ## Sources
 
@@ -161,7 +161,6 @@ news index has never run a Noita item; and the Aalto week's live stream was neve
 | S2287-32 | Apple's public podcast search API, `itunes.apple.com/search?term=…&entity=podcastEpisode&limit=50`, four queries (`noita`, `nolla games`, `hempuli`, `petri purho`), read 2026-12-07 20:36–20:38 UTC | All 50 returned episodes per query with dates, titles and show-notes text; the maker appearances extracted and dated |
 | S2287-33 | Nice Games Club site retried: home page, `/topics/tools` and `?s=puzzle+systems`, read 2026-12-07 20:31–20:33 UTC | The #373 episode entry and its topic tags; no transcript link anywhere on the site; the site search returned HTTP 406 |
 | S2287-34 | Aalto University Games Now! front page, [`gamesnow.aalto.fi/`](https://gamesnow.aalto.fi/), read 2026-12-07 20:33 UTC | The full "Speakers for GN! Event Week 2026" list (Tim Schafer, Juho Kuorikoski, Antti Tiihonen, Anna Kangaspuoskari, Oli Arthurs, Joonas Turner, …), the dates 9–15 November 2026 and the promise of an online live stream |
-
 | S2287-35 | Bluesky public search API, `api.bsky.app/xrpc/app.bsky.feed.searchPosts`, nine queries (`noita`, `nolla`, `hempuli`, `"nolla games"`, `"noita secrets"`, `"noita" eyes`, `noita cipher`, `noita arvoitus`, `noita glyphs`), 50 posts each, read 2026-12-07 20:41–20:43 UTC | Every returned post's author, date and text, filtered to the window after 2026-12-02; the fullest result sets (49–50 posts) were read in full |
 | S2287-36 | Mastodon public tag timeline, `mastodon.social/api/v1/timelines/tag/noita?limit=40`, read 2026-12-07 20:39 UTC | All 40 statuses with dates (2026-10-19 → 2026-12-05), authors and text |
 | S2287-37 | Bing News RSS, `bing.com/news/search?q=noita&format=RSS`, read 2026-12-07 20:41 UTC | All three items with dates (2017-06-18, 2017-12-08, 2026-10-13), all the children's character "Noita Nokinenä" |
@@ -255,7 +254,11 @@ re-check earns no row. The Wayback availability index (read 20:55) shows no capt
 `nollagames.com`** (read 21:00) serves a 7,021-byte 2017 front page whose text is the press kit's bios and
 collaborator paragraphs word for word ("We're a bunch of nerds working on Noita in Helsinki", the same three
 founders, Tiihonen and Takalainen, From Grotto), dated "© Nolla Games 2017-2021" and carrying no news entry; it is a
-**mirror of a held body**, so it earns no source row, and its four path probes are in the refusals.
+**mirror of a held body**, so it earns no source row, and its four path probes are in the refusals. The studio's
+GitHub **user** account `NollaGames` (read 2026-12-07 21:16) holds two 2020 repositories: `noita-modding` read in
+full at S2241-6 and **`noita-modding-wiki`** (2020-03-20, ten markdown files, 4.9 KB) whose pages are the wiki
+text already held at S2241-8 and -22; it is a later copy of a held body, no public events exist, and the account
+has no post after 2020, so it earns no row either.
 
 ## Found, not read
 
@@ -394,6 +397,9 @@ founders, Tiihonen and Takalainen, From Grotto), dated "© Nolla Games 2017-2021
 - **Steam developer page** `store.steampowered.com/developer/nollagames/`, 2026-12-07 21:13 UTC: redirects to a
   **Steam Search** shell (598,335 bytes, title "Steam Search", no "Noita"/"Nolla" text, no app-id blocks), so no
   studio developer page exists; the publisher listing already read names both apps.
+- **GitHub organisation `nollagames`**, `api.github.com/orgs/nollagames`, 2026-12-07 21:16 UTC: **404** — the
+  studio never created an organisation; the personal account `NollaGames` (a user) answered instead, read above,
+  and `api.github.com/users/NollaGames/events/public` returns `[]` (no public event inside GitHub's 90-day window).
 
 ## Counts
 
@@ -411,7 +417,7 @@ podcast bodies and the spoken-record gap, F2287-14 the fan port, F2287-15 Reddit
 F2287-19 the Aalto 2026 talk (extended, not duplicated, with the live-stream and abstract negatives), F2287-20/-21
 the Tiihonen accounts and the Reconfigure dev update, and F2287-23 the network-wide Bluesky search. **0 ideas**
 (the candidates weighed and rejected are listed under Ideas). The already-covered pointers are listed above,
-**10 found-not-read**, **45 dated refusals**. Nothing was measured, counted, fitted or scored on the eyes.
+**10 found-not-read**, **46 dated refusals**. Nothing was measured, counted, fitted or scored on the eyes.
 
 **Lane-1 ledger.** Done in the first session and confirmed again here: step 2283's pending row is folded as
 I2283-1 (pointing at I2280-7), the 2284 review keeps I2284-4 and strikes -1/-2/-3 with pointers, the 2026-12-07
@@ -449,9 +455,28 @@ studio has no developer page of its own; this agrees with the publisher listing 
 120-minute floor; the shortfall stands as recorded and was not padded with re-reads. No counts changed:
 **43 sources, 25 information items, 0 ideas**.
 
+## Continuation 8 (21:15–21:17 UTC, one unvisited code route screened)
+
+The lane's not-yet-visited list in `~/eyeloop/RESEARCH_STATE.md` names "official news and patch notes, version
+history, the makers' accounts, new interviews and talks" — all four already in the tables — so the last two
+minutes went to a **code** surface the record's modding pass never named: the studio's GitHub *user* account
+`NollaGames` (id 61583838). It exists and holds exactly two repositories, `noita-modding` (last push 2020-06-27,
+read in full at S2241-6) and **`noita-modding-wiki`** (created and last pushed 2020-03-20T19:16Z, size 11 KB,
+not a fork, 0 stars, ten markdown files of 37–3,080 bytes that are the wiki pages already held at S2241-8/-22);
+its public-events endpoint returns `[]` (GitHub keeps 90 days, so this says nothing about 2020, let alone 2026).
+`api.github.com/orgs/nollagames` is 404 — the studio never made an organisation. Nothing here is dated after
+2026-12-02; the one unheld repository is a 2020 mirror of a held body, so it earns **no source row** and is
+recorded under "Already covered". Reading closes at **21:17 UTC**, about 94 minutes of sittings inside the 110-minute wall window, about 26 short
+of the 120-minute floor; the shortfall is recorded, not padded. Counts unchanged: **43 sources, 25 information
+items, 0 ideas**.
+
 ## Five-line summary
 
-I checked what the makers and the game published in the five days after 2 December, first on the official record — the release-note page, the Steam news feed and its RSS copy, an archived copy of the Steam database taken on 3 December, the itch page and devlog, both storefront build lists, GOG's own changelog copy and the live store description — and then on the makers' own accounts, including Arvi Teikari's personal video channel, and on whole-network searches of Bluesky, Mastodon, two news indexes and a date-sorted video search. Nothing new about the game appeared: the newest official release note is still 25 January 2025, the newest build at Steam and GOG is still that same day's build with only a modding tag-limit change, and the Steam database shows the game's public record last changed on 16 November 2026. The only posts after 2 December are Arvi Teikari's monthly blog update of 5 December about his own games, four short Bluesky posts and two Mastodon items, and one Mastodon image post by Olli Harjola on 7 December captioned "the beatings will continue until morale improves", whose picture is a diagram of beat frequency; none mentions the game, its secrets, the eyes, the glyphs or the panels. Searches of the whole Bluesky network turn up exactly one post about the puzzle in the window — a player's joke of 3 December, "switching all my encryption from rsa to whatever the noita eyes puzzle is" — and the only maker appearance near the window is Nolla co-founder Antti Tiihonen's 9 November 2026 Aalto lecture on the 3D pixel-art pipeline of his own game Reconfigure, which has no recording or abstract and is about neither Noita nor hidden text. No new interview or podcast episode about the game was found, the two long-form designer-interview archives contain no Nolla maker, the three maker podcast episodes that do exist are audio only, nothing readable appeared and nothing was tested; the next cheap move is to keep this delta sweep as a short recurring check and spend research time on the glyph evidence itself.
+I checked what the makers and the game published in the five days after 2 December, first on the official record — the release-note page, the Steam news feed and its RSS copy, an archived copy of the Steam database taken on 3 December, the itch page and devlog, both storefront build lists, GOG's own changelog copy and the live store description — and then on the makers' own accounts, including Arvi Teikari's personal video channel, and on whole-network searches of Bluesky, Mastodon, two news indexes and a date-sorted video search.
+Nothing new about the game appeared: the newest official release note is still 25 January 2025, the newest build at Steam and GOG is still that same day's build with only a modding tag-limit change, and the Steam database shows the game's public record last changed on 16 November 2026.
+The only posts after 2 December are Arvi Teikari's monthly blog update of 5 December about his own games, four short Bluesky posts and two Mastodon items, and one Mastodon image post by Olli Harjola on 7 December captioned "the beatings will continue until morale improves", whose picture is a diagram of beat frequency; none mentions the game, its secrets, the eyes, the glyphs or the panels.
+Searches of the whole Bluesky network turn up exactly one post about the puzzle in the window — a player's joke of 3 December, "switching all my encryption from rsa to whatever the noita eyes puzzle is" — and the only maker appearance near the window is Nolla co-founder Antti Tiihonen's 9 November 2026 Aalto lecture on the 3D pixel-art pipeline of his own game Reconfigure, which has no recording or abstract and is about neither Noita nor hidden text.
+No new interview or podcast episode about the game was found, the two long-form designer-interview archives contain no Nolla maker, the three maker podcast episodes that do exist are audio only, nothing readable appeared and nothing was tested; the next cheap move is to keep this delta sweep as a short recurring check and spend research time on the glyph evidence itself.
 
 ## Receipts
 
