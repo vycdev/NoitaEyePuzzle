@@ -3,13 +3,13 @@
  "lane": 2,
  "date": "2026-12-07",
  "start_utc": "10:22:13",
- "reading_close_utc": "10:41",
- "write_close_utc": "12:01",
+ "reading_close_utc": "12:10",
+ "write_close_utc": "12:12",
  "measured_minutes": {
-  "reading_estimate": 82,
-  "reading_wall": "19 + about 30 + 10 + about 16",
-  "writing": "4 + about 15 + 2 + about 3",
-  "total_wall": 99,
+  "reading_estimate": 88,
+  "reading_wall": "19 + about 30 + 10 + about 16 + about 6",
+  "writing": "4 + about 15 + 2 + about 3 + about 4",
+  "total_wall": 110,
   "note": "the 120-minute floor was not reached; the note states the shortfall and the no-padding reason"
  },
  "floor": {
@@ -19,10 +19,10 @@
   "correction": "an earlier draft carried invented times (40/16 min); corrected against date -u before the final commit"
  },
  "counts": {
-  "sources": 49,
-  "information_rows_printed": 48,
+  "sources": 52,
+  "information_rows_printed": 51,
   "information_items_counted": 25,
-  "ideas": 15,
+  "ideas": 16,
   "demoted_rows": [
    "F2275-2",
    "F2275-6",
@@ -46,10 +46,13 @@
    "F2275-34",
    "F2275-35",
    "F2275-8",
-   "F2275-23"
+   "F2275-23",
+   "F2275-42",
+   "F2275-43",
+   "F2275-45"
   ],
-  "note": "10 demoted in part 2, 11 in part 3 and 2 in part 4 hold the guidance's 25 after 21 new counted rows across three continuations; all demoted texts remain printed",
-  "noted_not_counted_facts": 25
+  "note": "10 demoted in part 2, 11 in part 3, 2 in part 4 and 3 in part 5 (26 in all, one more than the 25 new counted rows because part 2 dropped one net) hold the guidance's 25; all demoted texts remain printed",
+  "noted_not_counted_facts": 27
  },
  "nothing_run": {
   "test": false,
@@ -351,6 +354,21 @@
    "id": "S2275-49",
    "url": "https://en.wikipedia.org/wiki/Pip-squeak",
    "file": "pipsqueak.txt"
+  },
+  {
+   "id": "S2275-50",
+   "url": "https://en.wikipedia.org/wiki/Countersign_(military)",
+   "file": "Countersign_(military).wiki"
+  },
+  {
+   "id": "S2275-51",
+   "url": "https://en.wikipedia.org/wiki/Net_operation",
+   "file": "net_operation.wiki"
+  },
+  {
+   "id": "S2275-52",
+   "url": "https://www.rfc-editor.org/rfc/rfc6238.txt",
+   "file": "rfc6238.txt"
   }
  ],
  "found_not_read": [
@@ -376,7 +394,7 @@
   "archive.org TICOM directory listing (navigation page, not a body)"
  ],
  "note": "notes/gather/GATHER_2275.md",
- "note_sha256": "8859117d71a96cf42d1c58d736de7cb4f38d50d85506dd3e5eda2ac30b3827a6",
+ "note_sha256": "163acc1b312ba526d346be179c82404fee91fb295597513e80d7a1cd8054744f",
  "pending": "notes/pending/step2275_IDEAS_ROWS.md",
  "manifest": [
   {
@@ -878,9 +896,24 @@
    "file": "pipsqueak.txt",
    "bytes": 17409,
    "sha256": "bfaf1b4d56d8fd553e8db4879581d165e57297924f389734995c8399102a47c4"
+  },
+  {
+   "file": "Countersign_(military).wiki",
+   "bytes": 2378,
+   "sha256": "ea1fde652b64c8f953ed9be20b05be1ccad55bb9c23977b08ae694ace66f899a"
+  },
+  {
+   "file": "net_operation.wiki",
+   "bytes": 15528,
+   "sha256": "210724e51b315316aac49c7305a768776e7c1ecad3008d8b1daf1f0d81180667"
+  },
+  {
+   "file": "rfc6238.txt",
+   "bytes": 32174,
+   "sha256": "82947ed9064450850547f55959dc79d2de775f0fa33f7b3f9622fb6c93e69a7a"
   }
  ],
- "sittings": 4,
+ "sittings": 5,
  "corrections": [
   "the continuation fetched 2272's body S2272-1 by mistake; disclosed in the note and not counted",
   "I2275-5's title was corrected after F2275-29: a constant can be a tag over a constant subset",
@@ -890,7 +923,8 @@
   "the first pass of the fourth sitting wrote a 12:00-12:14 close before the clock had reached it; corrected to the receipt's close minute",
   "quote check on the HF/DF body: 3 spans re-tested, all matched",
   "final close 12:05 by date -u; the 110-minute reading target was not reached (about 86 minutes read)",
-  "final close 12:01 UTC, 99 minutes wall from 10:22:13"
+  "final close 12:01 UTC, 99 minutes wall from 10:22:13",
+  "the fifth sitting's clock line, counts and receipt were written from date -u readings (12:04-12:12), not estimated"
  ],
  "quote_check": {
   "checked_spans": 27,
@@ -1428,5 +1462,6 @@
  "note_file": "notes/gather/GATHER_2275.md",
  "pending_rows": "notes/pending/step2275_IDEAS_ROWS.md",
  "close_utc": "11:46",
- "pending_sha256": "3db83a200ad563d537f72a03c72ad815f5115cd8a28da772c8eea0b60feda48f"
+ "pending_sha256": "3db83a200ad563d537f72a03c72ad815f5115cd8a28da772c8eea0b60feda48f",
+ "sittings_note": "fifth sitting 12:02-12:12 UTC read three new bodies (Countersign (military), Net operation, RFC 6238)"
 }

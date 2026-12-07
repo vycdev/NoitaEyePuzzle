@@ -14,13 +14,15 @@ Measured times, `date -u`: first sitting 10:22–10:45 (23 minutes: 19 reading, 
 Continuation 10:46–11:31 (45 minutes), with reading and writing interleaved rather than separated, so
 the split inside it is an estimate: **about 30 minutes reading** and about 15 writing. Second
 continuation 11:33–11:45 (12 minutes): 10 reading, 2 writing. Third and fourth continuations
-11:46–12:01 (15 minutes): **about 12 minutes reading**, about 6 writing. Total wall clock for the
-step is **about 99 minutes**, and total reading **about 82 minutes** — short of the brief's 120-minute floor, and
+11:46–12:01 (15 minutes): **about 12 minutes reading**, about 6 writing. Fifth sitting (the continuation
+this page's Stage 9 records) 12:02–12:12 UTC (10 minutes): **about 6 minutes reading** (three new
+bodies), about 4 writing. Total wall clock for the step is **about 110 minutes**, and total reading
+**about 88 minutes** — short of the brief's 120-minute floor, and
 the note states that rather than padding it. **Correction (three times made):** the version committed at 11:45:44
 carried a "11:35–12:07" third sitting and claimed the 12:12 target had been met; the first two passes
 of this very sitting wrote closes (12:14, 12:12) that the clock had not reached; all are corrected
 here against `date -u` and the commit timestamp. The 110-minute reading target was still not reached:
-the step closes at 12:01 with about 82 minutes of reading. `RECEIPT.json`
+the step closes at 12:12 with about 88 minutes of reading. `RECEIPT.json`
 already held the honest 88-minute figure for the first three sittings, and its `measured_minutes`
 field is what this header now follows. Reading and writing overlap in the clock because the note was written between reads, not
 after them. The first part's reason was speed, not scarcity: five named stages over nineteen bodies
@@ -104,6 +106,19 @@ clear and identical across the net; its constancy is a consequence of its job, n
 same sitting's other case shows the limit of a head-only identifier: a client's first-flight fingerprint
 identifies a *class* (which library and configuration sent it) and only in one operator's environment was
 it "unique ... no matter the destination" (F2275-47).
+
+**A seventh correction, from the fifth sitting.** Recognition is not two-legged. The Allied sign,
+password and countersign were three: "flash" was the challenge, "thunder" the password, and "Welcome"
+was the countersign, defined as the reply "to challenge the person giving the first codeword"
+(F2275-49) — so the second party proves itself *and* turns the question round. A one-way corpus cannot
+hold even one complete exchange, only the fixed daily half that both parties already know. Second,
+authentication can be a condition on *speaking*, not on content: a net under radio silence may transmit
+only what "must be authenticated by use of a self authenticated system, codeword, etc." (F2275-50), and
+that codeword is shared by the whole net and checked by presence. Third, a checked value need not be
+matched exactly: a TOTP verifier compares the presented value against "the past timestamps that are
+within the transmission delay", one step by recommendation (F2275-51), because it cannot know when the
+value was minted. A check therefore identifies membership in a small set of acceptable values, which is
+the same class semantics as the 1915 signal but for a different reason — uncertainty, not equivalence.
 
 ## Stage 0 — duplicate screen
 
@@ -578,6 +593,46 @@ it is the answer to a question the sender chose (F2275-36); and because that che
 the net that once ran such a check. So the eyes' fixed head is either a label or a key-index, and a
 varying head would not have proved otherwise.
 
+## Stage 9 — the fifth sitting: three legs, an admission gate, and a window
+
+Reading 12:04–12:10 UTC. Three bodies, none previously listed, chosen from the lane-2 not-yet-visited
+note and from the gap the answer opened. No source in the table was re-read.
+
+- **Recognition has three legs** (S2275-50). The 2275 answer had taken the Normandy password pair from
+  S2275-33 (flash/thunder). This body adds the third word: the *countersign* is not another name for the
+  password but the sentry's own reply to the person who gave the password, "to challenge the person
+  giving the first codeword" — the word Welcome. Two consequences. (i) An exchange has at least three
+  transmissions and *both* parties are checked, so no single head value can be the whole procedure.
+  (ii) The countersign is what proves the *checker's* authority to demand a password, which is the
+  direction the IFF material never supplies: a fixed element can authenticate the question rather than
+  the answer. The article's own definition (from the 1911 *Britannica*) keeps the ambiguity in view:
+  "in some militaries, the countersign is strictly the reply of the sentry to the password given by the
+  person approaching" — the same word names either half depending on the service.
+- **Authentication as an admission gate** (S2275-51). The radio-net proword table defines SILENCE as
+  "Cease transmissions on this net immediately", with the condition attached in the same cell:
+  "(Transmissions must be authenticated by use of a self authenticated system, codeword, etc.)", and
+  SILENCE LIFTED repeats "(Transmissions must be authenticated by means of self authentication system,
+  codeword, etc.)". This is a different object from every tag read so far: the constant is not attached
+  to a message to prove its content; it is a *pass* that must be presented before a station may transmit
+  on the net at all. It is checked by the net control station, it is the same for every member of the
+  net, and it is required only under a declared condition. The same page's net-opening structure puts
+  "Identification of the NCS" first, before date, frequency and purpose — the net's first act is naming
+  its controller, which is the net-call shape again but as a procedural slot rather than a call sign.
+- **A check that admits a set, not a value** (S2275-52). The TOTP specification says the validation
+  system "should compare OTPs not only with the receiving timestamp but also the past timestamps that
+  are within the transmission delay", recommending "at most one time step" of tolerance, because the
+  verifier "doesn't know a client's exact timestamp when an OTP was generated". A correct check is
+  therefore membership in a short list of acceptable values, and widening the window "would expose a
+  larger window for attacks". This is a *design reason* for the class behaviour the DCS falsing case
+  showed by accident (F2275-43): tolerance is forced by an uncertainty the protocol cannot remove, and
+  every unit of tolerance is attack surface. The same document's R5 — "There MUST be a unique secret
+  (key) for each prover" — is the modern rule that forbids exactly the net-wide constant the historical
+  services used, and says why in one line: a shared secret cannot separate one prover from another.
+
+None of the three changes the answer's core; the first two sharpen *which* object a constant head can
+be (a pass, or the challenger's half), and the third supplies the missing reason for set-membership
+checks. Nothing was run.
+
 ## Found, not read
 
 - `AKAC-1553` TRIAD numeral cipher (three-letter challenge codes with random three-letter responses,
@@ -672,6 +727,9 @@ varying head would not have proved otherwise.
 | S2275-47 | [Wikipedia, *Radio silence*](https://en.wikipedia.org/wiki/Radio_silence) (raw, 9,914 B) | 2026-12-07 | EMCON; the U-boat command's "minimum once daily communications check-in" and its cost |
 | S2275-48 | [Wikipedia, *High-frequency direction finding*](https://en.wikipedia.org/wiki/High-frequency_direction_finding) (raw, 26,450 B) | 2026-12-07 | "It is estimated HF/DF contributed to 24% of all U-boats sunk"; the *Kurzsignal* countermeasure and the 20-second transmission |
 | S2275-49 | [Wikipedia, *Pip-squeak*](https://en.wikipedia.org/wiki/Pip-squeak) (raw, 17,409 B) | 2026-12-07 | One aircraft per squadron keyed a 1 kHz tone on a clock; the ground read the section from the plot, and it cost a radio channel |
+| S2275-50 | [Wikipedia, *Countersign (military)*](https://en.wikipedia.org/wiki/Countersign_(military)) (raw, 2,378 B) | 2026-12-07 | The sign/password/countersign triple; the D-Day "flash"/"thunder"/"Welcome"; the countersign as the sentry's reply; the 1911 definition's ambiguity |
+| S2275-51 | [Wikipedia, *Net operation*](https://en.wikipedia.org/wiki/Net_operation) (raw, 15,528 B) | 2026-12-07 | Net-control duties; the proword table's SILENCE/SILENCE LIFTED authentication condition; the net-opening sequence, NCS identification first |
+| S2275-52 | [RFC 6238, *TOTP: Time-Based One-Time Password Algorithm*](https://www.rfc-editor.org/rfc/rfc6238.txt) (IETF, May 2011, text, 32,174 B) | 2026-12-07 | R5 unique secret per prover; the validation window over past time steps and its attack-surface trade-off |
 
 ## Information
 
@@ -693,8 +751,16 @@ The fourth sitting adds two rows (F2275-47, -48) and demotes **F2275-8, -23** (m
 count at 25: the MAC one-line definition is carried in full by F2275-9 and -10, and the Pueblo gesture
 restates the duress bit already carried by F2275-22. What the two new rows carry that the old set did
 not: a head-only identifier whose uniqueness was *observed by an operator* rather than assumed, and a
-head field that must be in clear *because the key does not yet exist*. Forty-eight rows are printed in
+head field that must be in clear *because the key does not yet exist*. At that point forty-eight rows were printed in
 all.
+
+The fifth sitting adds three rows (F2275-49…-51) and demotes three (**F2275-42, -43, -45**, marked `*`)
+to keep the count at 25: SELCAL's "human then confirms" doubles F2275-47's class point, the
+occasion-binding passage doubles F2275-37/-38's one-way-corpus residue, and the DCS class behaviour is
+carried more precisely by the TOTP window. What the three new rows carry that the old set could not:
+recognition with three legs, where the reply challenges the challenger; authentication used as a
+*permission to transmit* rather than a claim about content; and a check that admits a set of values by
+design rather than by accident. Fifty-one rows are printed in all.
 
 | id | source | date read | excerpt | why it may matter |
 |---|---|---|---|---|
@@ -740,13 +806,16 @@ all.
 | F2275-39 | S2275-38 | 2026-12-07 | "every ship or destroyer will, without waiting to be challenged, show the new challenge continually as long as he is burning his searchlights or firing"; and the admitted reason, "challenges made by a force/ship approaching a force/ship already in action, may remain unanswered" | A constant that must be shown continuously to be usable is shown to everyone, and the check becomes a broadcast. Publication puts the eyes in exactly this condition. |
 | F2275-40 | S2275-39 | 2026-12-07 | Submarines are recognised by "the painting of horizontal surfaces black, the recognition flag on the conning tower, and a white painted folding metal circle on the Forecastle. (The Flanders boa[ts] do NOT carry these signs)"; and since "our Submarines do not carry their numbers painted on the conning tower", a number "can only [be] obtained by reference to the List of Navy" (OCR reads 'boast' for 'boats' and drops the 'be') | A constant carried as paint, read by presence *and absence*, classifying two subclasses and yielding no name without an external list: what a constant can do with no cipher at all. |
 | F2275-41 | S2275-40 | 2026-12-07 | A special flag "of the same design as No. 1 flag, but red and yellow instead of red and white", flown "by day and night" only "when operating in the presence of the enemy"; "As an alternative to the Private Signal, which is too long for use at night, the Challenge and Reply will be a succession of flashes by a powerful lamp" | A new authenticator made by recolouring an existing signal (one changed property), and a long strong authenticator deliberately replaced by a short weak one because the channel would not carry it: strength is bounded by the medium. |
-| F2275-42 | S2275-42 | 2026-12-07 | The four-letter SELCAL code becomes four tones broadcast on "the aircraft's company radio frequency channel"; "The code is received by any aircraft receiver monitoring the radio frequency", but only the addressed decoder alerts the crew; then "Using ICAO radio protocol, they must verify with the transmitting operator that they are the intended message recipients" | A fixed, net-assigned, machine-checked identifier that every listener hears and only one obeys — and that the system itself does not treat as proof, since a human confirmation follows. |
-| F2275-43 | S2275-41 | 2026-12-07 | "Some selective calling systems experience falsing ... the decoder activates when a valid signal is not present"; and "one code with the marks and spaces inverted may form a different valid DCS code (413 is equivalent to 054 inverted)" | A checked constant is a *class* test: two distinct values can be one class, and the detector can fire on nothing. The same shape as an equivalence class — the check identifies a set, not a value. |
+| F2275-42 * | S2275-42 | 2026-12-07 | The four-letter SELCAL code becomes four tones broadcast on "the aircraft's company radio frequency channel"; "The code is received by any aircraft receiver monitoring the radio frequency", but only the addressed decoder alerts the crew; then "Using ICAO radio protocol, they must verify with the transmitting operator that they are the intended message recipients" | A fixed, net-assigned, machine-checked identifier that every listener hears and only one obeys — and that the system itself does not treat as proof, since a human confirmation follows. |
+| F2275-43 * | S2275-41 | 2026-12-07 | "Some selective calling systems experience falsing ... the decoder activates when a valid signal is not present"; and "one code with the marks and spaces inverted may form a different valid DCS code (413 is equivalent to 054 inverted)" | A checked constant is a *class* test: two distinct values can be one class, and the detector can fire on nothing. The same shape as an equivalence class — the check identifies a set, not a value. |
 | F2275-44 | S2275-40 | 2026-12-07 | "The recognition signal consists of THREE groups of lights, any combination of the white, red and blue, the first group being always a coloured group"; "Three to eight flashes should generally be used for a group and the number of flashes in a group varied to suit the situation at the moment"; "It is not necessary that the pause between groups should be of any defined length" | A real head slot can be fixed in *kind* and wholly free in *value*: the constraint at position 0 is a rule about class, not a constant. A constant first glyph is therefore a stronger fact than a fixed slot, and a slot rule cannot be read as a constant. |
-| F2275-45 | S2275-40 | 2026-12-07 | "THIS RECOGNITION SIGNAL IS ONLY IN FORCE DURING THE HOURS OF DARKNESS, AND THAT THE PRIVATE SIGNAL CHALLENGE AND REPLY OBTAINED FROM THE DISC IS TO BE USED DURING THE HOURS OF DAYLIGHT"; in force only inside "latitude 53ºN and 60ºN and east of longitude 2ºWest", on an envelope opened by order; "Should two vessels challenge each other simultaneously, the one to the Northward (magnetic) or due East (mag) should continue to make the Challenge"; challenges and replies for the 1st–3rd days repeated on the 4th–6th | Recognition is bound to medium, place and occasion, and where both parties hold both roles the protocol needs a tie-break rule. A one-way corpus has neither simultaneous challengers nor a second medium, so it can hold only the residue. The six-day period shows a constant whose life is neither one day nor indefinite. |
+| F2275-45 * | S2275-40 | 2026-12-07 | "THIS RECOGNITION SIGNAL IS ONLY IN FORCE DURING THE HOURS OF DARKNESS, AND THAT THE PRIVATE SIGNAL CHALLENGE AND REPLY OBTAINED FROM THE DISC IS TO BE USED DURING THE HOURS OF DAYLIGHT"; in force only inside "latitude 53ºN and 60ºN and east of longitude 2ºWest", on an envelope opened by order; "Should two vessels challenge each other simultaneously, the one to the Northward (magnetic) or due East (mag) should continue to make the Challenge"; challenges and replies for the 1st–3rd days repeated on the 4th–6th | Recognition is bound to medium, place and occasion, and where both parties hold both roles the protocol needs a tie-break rule. A one-way corpus has neither simultaneous challengers nor a second medium, so it can hold only the residue. The six-day period shows a constant whose life is neither one day nor indefinite. |
 | F2275-46 | S2275-43 | 2026-12-07 | A signature tune persisted because "its powerful and simple structure was an effective means of identifying the broadcaster", and it was chosen by "the transmission engineers who found it particularly audible through short wave mush", preceded by "This is London" and followed by the pips | A gratuitously public constant, selected for *detectability through noise* rather than for secrecy, and stacked with two neighbours that do the same job. Identifier design optimises the channel, not the forger — which is why a published constant is normal rather than careless. |
 | F2275-47 | S2275-44 | 2026-12-07 | "Because TLS negotiations are transmitted in the clear, it’s possible to fingerprint and identify client applications using the details in the TLS Client Hello packet"; and the bound, "Just because one piece of software or malware has a particular string doesn’t mean it will always be unique to that software" | A head-only field computed from the sender's own configuration identifies a *class* to any passive listener with no tail to compare, and its uniqueness is measured in one operator's environment ("the resulting JA3 was unique in our environment"), which is what a net label is: a constant that separates nets, never members. |
 | F2275-48 | S2275-45 | 2026-12-07 | "Encrypting the SNI is important because it is the clearest signal of which server a given client is communicating with"; the head also selects the check: "the operator uses the SNI to determine who will authenticate the connection: without it, there would be no way of knowing which TLS certificate to present to the client"; extensions like SNI "create a kind of 'chicken-and-egg' problem" | A field that must be read *before* the key exists cannot be protected by that key, so a constant selector at position 0 is public by construction and its constancy is a consequence of its job; the documented repair is to hide it, not to authenticate it. |
+| F2275-49 | S2275-50 | 2026-12-07 | The Allied force used "the challenge/sign ... 'flash', the password 'thunder' and the countersign (to challenge the person giving the first codeword) 'Welcome'"; and, from the 1911 definition, "in some militaries, the countersign is strictly the reply of the sentry to the password given by the person approaching" | Recognition has a third leg: the party that was challenged replies and thereby challenges back, so a fixed element can authenticate the *questioner* rather than the message, and a one-way corpus can hold at most the shared daily half of the exchange. |
+| F2275-50 | S2275-51 | 2026-12-07 | SILENCE — "Cease transmissions on this net immediately. Silence will be maintained until lifted. (Transmissions must be authenticated by use of a self authenticated system, codeword, etc.)"; SILENCE LIFTED — "(Transmissions must be authenticated by means of self authentication system, codeword, etc.)"; the net opening begins with "Identification of the NCS" | Authentication can gate *permission to transmit* rather than certify content: one net-wide constant, checked by the net control station, required only under a declared condition, and carried by presence. That is an object the tag literature does not describe, and it is invisible in a corpus that has no net discipline. |
+| F2275-51 | S2275-52 | 2026-12-07 | "The validation system should compare OTPs not only with the receiving timestamp but also the past timestamps that are within the transmission delay. A larger acceptable delay window would expose a larger window for attacks. We RECOMMEND that at most one time step is allowed as the network delay." | A correct check may be membership in a small *set* of acceptable values rather than equality with one, because the verifier cannot know when the value was made; tolerance is forced, and every step of it is attack surface. The design reason behind the class behaviour seen by accident in DCS falsing. |
 
 ## Noted, not counted
 
@@ -850,6 +919,12 @@ that a later step need not refetch the body.
   from one aircraft of a squadron, and the operators "could identify which section they were tracking" from the
   plot rather than from any value in the tone (S2275-49). A fixed element repeated on a clock is a label with a
   *duty cycle*; the eyes have no schedule and no clock, so only the value survives, which is the label case again.
+- **One secret per sender is the modern rule.** RFC 6238 requires that "There MUST be a unique secret (key) for each
+  prover" (S2275-52): the net-wide shared constant is exactly what a per-sender key replaces, and the reason is the
+  one F2275-10 gives from the other end, that a shared secret cannot separate one member's traffic from another's.
+- **The net's first act names its controller.** The documented net-opening sequence runs "Identification of the
+  NCS", then date, time and frequency, then purpose, then roll call (S2275-51): a procedural prelude whose first
+  slot identifies the station in charge rather than the sender, which is the net-call shape in the order of events.
 
 ## Ideas
 
@@ -872,18 +947,20 @@ None was tested. Each carries a prediction about a named Eye property and a cost
 | I2275-13 | **A reply is a function of the challenge, so nothing else in the head may track it.** KTC-1400D's reply depends only on the two challenge letters (F2275-36), which means a genuine reply head field is *independent* of every other head field. | If the opening is such a reply, no other head position should co-vary with glyph 66 across the nine bodies; if exactly one other head position always co-varies with it, that pair is a challenge and its answer rather than a label, and the constant would then be the answer to a fixed challenge — a very different object. | 25 min, positions only, published sequences, report a co-variation pattern and no fitted formula. |
 | I2275-14 | **The first slot may be fixed in kind rather than in value.** The Grand Fleet rule made the first group "always a coloured group" while leaving its lights free (F2275-44), so a first slot can be constrained by class alone. | Then the constraint on position 0 should be a *class* constraint: glyph 66 should be one of a small set that also appears elsewhere, and the head should show no further identity constraint; a glyph confined to position 0 and appearing nowhere else would be a constant identity rather than a class rule, and would put the label reading ahead of the slot reading. | 20 min, published glyph frequencies and positions only. |
 | I2275-15 | **A selector is prior to the key, so it can be constant and public.** A head field that chooses the reading (alphabet, book, framing) must be legible before anything is decrypted, and the TLS case shows the same constraint — the name is read first and selects the check (F2275-48). | Then glyph 66 should be invariant across the bodies while the *rule that uses it* varies with whatever it indexes; a correct key candidate should reproduce glyph 66 from a fixed rule rather than leave it free, so a model in which the head is an output of the body and a model in which it is an input should be distinguishable by whether the head's value is over-determined. A constant that also appears inside bodies would refute the selector reading in favour of an ordinary letter in the alphabet. | 45 min, published glyph positions only; report which reading is over-determined, fit nothing. |
+| I2275-16 | **The head is the net's opening, and an opening has two slots.** The documented net opening begins by identifying the controller and then the net (S2275-51), so a head that precedes text is a ceremony with a named first element and not a single token; the countersign case shows a second party's fixed half alongside (F2275-49). | If the head is a net opening, positions 0 and 1 should be two *different* constants — controller and net — and the first split at 2 should be the boundary where text begins, so position 1 should be fixed across bodies while position 2 varies freely. If position 1 varies across the nine bodies, only one label exists and the two-slot reading fails in favour of the single net call. | 15 min, published glyph positions only; report constancy per position, fit nothing. |
 
 ---
 
 **Clock line.** Reading opened 10:22:13 UTC, paused 10:41, resumed 10:46, closed 11:30; second
 continuation 11:33–11:45; third continuation 11:46–11:57 (reading 11:48–11:55, the rest writing); fourth
-continuation 11:58–12:00 reading (two further bodies) and 12:00–12:01 writing. Note and receipts closed
+continuation 11:58–12:00 reading (two further bodies) and 12:00–12:01 writing; fifth continuation
+12:02–12:12, reading three new bodies 12:04–12:10 and writing 12:10–12:12. Note and receipts closed
 by `date -u` at the minute the receipts file records. Nothing was run at any point: no test, script, score, simulation, fit, family narrowing or key,
 and no eye input file was opened, hashed, searched or measured.
 
-**Counts.** 49 sources read, 48 information rows printed, 25 counted, 15 ideas, plus a "noted, not
-counted" list of twenty-five further facts for later sittings. Measured reading is about 82 minutes over
-about 99 minutes of wall clock; the 120-minute floor was not reached and the note does not pad it.
+**Counts.** 52 sources read, 51 information rows printed, 25 counted, 16 ideas, plus a "noted, not
+counted" list of twenty-seven further facts for later sittings. Measured reading is about 88 minutes over
+about 110 minutes of wall clock; the 120-minute floor was not reached and the note does not pad it.
 
 **Lane-2 corner addressed.** The not-yet-visited item for this run was "one measured account of a head
 field with no tail twin". Three historical bodies were opened for it and gave nothing (Volumes 8 and 5 of
