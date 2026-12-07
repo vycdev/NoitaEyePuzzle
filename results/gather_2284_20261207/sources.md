@@ -25,3 +25,17 @@ Second sitting (continuation 1):
 Refused in the second sitting: Persee docAsPDF (Altcha), ORBilu 53326/64408 (restricted), Academia (403),
 Brepols (403), DPEJ (Cloudflare), Gredos (HTML), openedition (Anubis), Saarland repository (Anubis).
 18. S2284-18  Du Cange, Glossarium mediae et infimae latinitatis II, lemma Chirographum: https://archive.org/details/b30454670_0002
+
+Third sitting (continuation 2):
+19. S2284-19  E. Roberts, review of Gross, The Medieval Review 16.11.12: https://scholarworks.iu.edu/journals/index.php/tmr/article/view/22824
+20. S2284-20  L. Morelle, "Pratiques medievales de l'ecrit documentaire", Annuaire EPHE 139 (2008) 368-371: https://doi.org/10.4000/ashp.568 (read via https://web.archive.org/web/2023/https://journals.openedition.org/ashp/568)
+21. S2284-21  Telma (IRHT), charte 219, Nancy AD 54 2 F 2 n. 4 (1019): https://telma.irht.cnrs.fr/outils/originaux/charte219/ (read via https://web.archive.org/web/2024/https://telma.irht.cnrs.fr/outils/originaux/charte219/)
+22. S2284-22  O. Sigg, "Ueberlieferte Chirographien in Zuericher Gemeindearchiven 15.-18. Jh.", Archivalische Zeitschrift 88 (2006) 949-958: https://www.zuerich-geschichte.info/pdfs/Chirographen.pdf
+23. S2284-23  K. F. Johannes, review of Gross, ZGO 165 (2017) 469-470: https://regionalia.blb-karlsruhe.de/frontdoor/deliver/index/docId/17157/file/BLB_ZGO_165_2017.pdf
+24. S2284-24  AD de l'Aude, "A la decouverte des chartes-parties" (2020): https://archivesdepartementales.aude.fr/actualites/la-decouverte-des-chartes-parties (read via https://web.archive.org/web/2021/https://archivesdepartementales.aude.fr/actualites/la-decouverte-des-chartes-parties)
+
+Refused in the third sitting: Gross ch. 5.3.2 (Google Books API 429; no thesis PDF found; Saarland still guarded);
+Aude live host (connection reset); Telma live host (IRHT guard page); valdoise and Persee docAsPDF not retried.
+Read but no item: Electronic Sawyer S 1431a (Clofesho 803), https://www.esawyer.org.uk/charter/1431a.html
+25. S2284-25  E. Martin Lopez, "La carta partida como forma de validacion", Estudis Castellonencs 6 (1994-95) 839-856: https://dialnet.unirioja.es/descarga/articulo/156895.pdf (part read; local download truncated)
+26. S2284-26  J. C. Galende Diaz, "Un sistema de validacion documental: de la Quirografia a las cartas partidas", Espacio, Tiempo y Forma III/9 (1996) 347-381: https://revistas.uned.es/index.php/ETFIII/article/download/3598/3455/6888
