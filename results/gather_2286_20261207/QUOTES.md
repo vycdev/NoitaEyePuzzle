@@ -197,3 +197,161 @@ All line numbers refer to the files fetched into the ignored `generated/gather_2
     description: "…machine treatment of AM 1 compromised texts in depth of 5 [for key recovery]… If current
     is passing through all six test circuits, the relay is thrown over and the lamp burns steady. It can
     only be extinguished again by a switch." Six independent conditions in series; one failure, no light.
+
+
+# Continuation sitting (2026-12-07, 19:43–19:59). Line ranges are `sed -n` ranges in the local
+# `generated/gather_2286/` copies (all git-ignored, hashes in FETCHES.json). OCR is damaged in
+# places; square brackets mark a supplied reading.
+
+## TicomI-89.txt (S2286-11), 1,052 lines
+
+25. **the material chosen for its shared openings** — lines 196–199.
+    "it was selected because here the number of identical beginnings of the cipher text and the size of
+    the material were especially large."
+
+26. **the edge of the run does analytic work** — lines 204–246.
+    "No parallel extended beyond the 30th letter … An unusually high percentage of parallels broke off with
+    the 15th letter … There were some parallels beginning with the 16th letter only, while the preceding
+    15 letters were free from doublets … From these observations could be deduced that always 15 letters
+    of the text were enciphered in the same way … the encipherment had to be dependent on the date …
+    Finally on August 1, 1942 approximately there must have been a change of the means of encipherment."
+
+27. **calibration on synthetic text** — lines 379–393.
+    "As the next step thorough experiments were made with synthetic cipher texts. Experience was gathered
+    along the following lines: to what extent have any two lines of 15 letters each to coincide in
+    parallels, triplets of letters (trigrams), pairs of letters (bigrams) and single letters, so that,
+    with reasonable safety, they may be regarded as belonging to the same family."
+
+28. **the operational thresholds and their chance values** — lines 516–524.
+    "Pairs of 3-line-nuclei were sorted out if they contained at least 8 correlations, pairs consisting of
+    a 3-line-nucleus and a 2-line-nucleus, if they contained at least 6 correlations. (Expected values in
+    the case of an average of 36 and 25 resp. different letters in the columns of 3-line-nuclei and
+    2-line-nuclei resp., 4 and 3 correlations resp.)"
+
+29. **joint statistics and mutual corroboration** — lines 682–691.
+    "Only rarely the bigram correlations or the maximum weights were valued by themselves. In general both
+    factors were decisive jointly. Moreover, the quantity of lines that had been found in this way was
+    investigated as to whether corroborations occurred through bigram correlations of these lines among
+    themselves."
+
+30. **the reproduction test** — lines 700–737.
+    "The complex E95 was split into two parts … Had all lines of E_II been genuine, E_I should have been
+    reproduced substantially out of it. This, however, was not the case. Besides many other lines of class
+    III only 26 lines of E_I were reproduced … the philologist had already succeeded in solving complex
+    E89."
+
+31. **the measured false-line rate** — lines 757–766.
+    "Complex E95 proved to contain about 31 (30%) wrong lines, complex E89 eight (7%), and complex E82 two
+    (2.5%). The corresponding family included ca. 145 lines altogether."
+
+## TicomI-37.txt (S2286-12), 1,167 lines
+
+32. **the phase-search device** — lines 540–561.
+    "The 'Sawyer's Jack' phase-search apparatus. With its assistance it can be determined whether and where
+    2 different cypher texts are in phase. It can further be determined whether a period occurs in a
+    single cypher text and how long the period is. … If 2 cypher texts are in phase … then the number of
+    identical single elements, identical bigrams, trigrams etc. is a maximum." Its registering paper:
+    "All writing devices work on a paper strip about 20 ins. wide … the little dashes of each writing
+    device are combined to form a long dash."
+
+33. **the Turmuhr's accumulation** — lines 596–630.
+    "The cypher text passages already recognised as on the same key are stored in the calculating apparatus
+    of the 'tower clock' as a basis on which to start … If in this way out of a large number of cypher text
+    passages some are recognised as certainly belonging to the base, the base is increased to the extent of
+    these passages."
+
+## AchievementsSSA.txt (S2286-13), the SSA 1946 report
+
+34. **the disguised indicators and the three-part remedy** — lines 1768–1787.
+    "The uncovering of the disguise in the case of each system indicator was, of course, a prerequisite to
+    the subdivision of intercepted messages into their respective systems preparatory to any other steps
+    toward solving or reading the messages … it was eventually solved by a combination of methods, namely,
+    very careful correlation of every piece of intercepted traffic, the use of tabulating machinery … and
+    the use of photoelectric equipment to exploit [coincidences] resulting from messages with identical or
+    nearly identical text but cryptographed with different keys."
+
+35. **the volume condition** — lines 1500–1510.
+    "[I]t frequently happens that a cryptographic system is of such a complex nature that a considerable
+    volume of traffic must be available before successful cryptanalysis can be initiated. Hence when only a
+    single or even a few messages have been intercepted it may still require several days or even weeks to
+    elapse before there is sufficient traffic available in the same key to permit solution."
+
+## TicomI-118.txt (S2286-14), 21,202 B
+
+36. **the KOKOK alignment** — lines 363–377.
+    "About 20 KOKOK messages were then written down one beneath the other, and the columns containing the
+    minimum number of deviations, among adjacent bigrams, from the vowel-consonant or consonant-vowel form,
+    were aligned together. This gave a transposition length of 19. This transposition was the same for all
+    indicator-groups and remained so for months at a time."
+
+37. **the H 40 security statement (the dummy defeat)** — lines 296–312.
+    "A direct crib does not enable one to reconstruct the machine as, owing to the dummies, it is not
+    possible to line up the clear text with the cipher text accurately enough … An isolated cypher message
+    cannot be broken. Neither stereotype beginnings and endings, nor parallel pieces of text are
+    compromising."
+
+## vol5.txt (S2286-15), Vol. 5 ch. V
+
+38. **the code "hits" after the indicators were enciphered** — lines 6630–6648.
+    "After the indicators were enciphered, stereotyped traffic made possible overlapping by external cipher
+    'hits'. The beginning groups of the overlapping messages were always some multiple of five apart, and
+    setting up of the overlaps were facilitated by the fact that encipherment always began at the beginning
+    of the line. The 'hits' were indexed by machine, and their validity tested by the use of known high
+    frequency differences in the code. Once the messages were overlapped, the highly stereotyped context
+    made stripping the [text] easy."
+
+39. **the relative indicator table** — lines 6650–6665.
+    "Every message that directly overlapped had the same underlying indicator. Therefore, by arbitrarily
+    assigning 0000 as the value for the first plain indicator, all others that followed could be stripped
+    on a relative basis … The German relative table of indicator key was just as good for practical
+    purposes as the British prime table."
+
+40. **Voegele's requisites** — lines 6260–6272.
+    "a. Two messages where part of the plain text could be assumed and superimposed. b. Message with
+    mistakes later re-enciphered in correct system and key. 50 or 60 letters of decipherment were necessary
+    to obtain a 12-hour setting."
+
+41. **CEKEB, and the depth needed** — lines 6312–6325.
+    "They first found the 15 letter period and machined the traffic on this basis. A depth of 80 passages
+    of parallel construction was needed to reconstruct the 100 strips, of which 30 were used each day."
+
+42. **the same-length failure** — lines 7052–7058.
+    "The Germans had no success with double transposition despite notebooks captured at [Lerins] and during
+    the early days of the Normandy invasion. They did not find any messages of the same length in the same
+    key."
+
+## Srh-366UsArmyStripCiphers1934-1947_djvu.txt (S2286-16), 101,294 lines
+
+43. **the split generatrix as a countermeasure** — lines 35776–35810 (page layout broken).
+    "the belief that the 'split generatrix' procedure added security … was based on early experiments,
+    which showed that with generatrices of 30 letters statistical tests could be applied to identify
+    generatrices that were identical. With reduction of number of letters per generatrix, which was
+    accomplished [by the split], … [the statistical machine] was no longer as successful … The split into
+    two halves of 15 letters each was practical because of the strip board constructed in two equal
+    halves." Footnote: "Information concerning the 'early experiments' here mentioned was given by Dr.
+    [Friedman] in answer to the question 'What was the purpose of introducing split generatrices?' …
+    1 October 1937."
+
+44. **Friedman's 1936 memo on line length** — lines 41927–41940.
+    "while we had found it extremely difficult to match lines containing 25 letters by means of statistics
+    based upon coincidences, it might be that with 30 letters, which gives [more] text, matching of lines
+    to determine which were in the same general [family] might be much easier."
+
+## TicomI-120.txt (S2286-17), 148,485 B
+
+45. **the Stalin order recovered in parallel across systems** — lines 5416–5426.
+    "The repetition of an order by STALIN, for example, repeated on many different wireless networks with
+    but few minor variations, may be re[a]ched: this enabled recipherments of numerous systems to be
+    recovered in parallel."
+
+46. **the homophone "common denominator"** — lines 1037–1045.
+    "In the case of a multiple substitution table, individual letters — and particularly such as recur
+    frequently — are each expressed by several code figures. This blurs the statistical picture … but the
+    various equivalents can be reduced to a common denominator with the aid of parallel passages enciphered
+    in different ways (addresses, commonly occurring word stems etc.) or by bigram statistics."
+
+47. **the reused additive table and the falling depth** — lines 3216–3228.
+    "If a number of messages were enciphered with the same adder table — even when different starting points
+    were used — it was possible to reconstruct the table … While at first (1939) a depth of 10 messages was
+    considered necessary to cryptographic success, one had latterly to be content with 2 messages — and
+    successes were still achieved."

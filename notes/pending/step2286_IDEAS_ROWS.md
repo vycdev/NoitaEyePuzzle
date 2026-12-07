@@ -1,7 +1,7 @@
 # Pending rows from step 2286 (lane 2) — for lane 1 to fold into `notes/IDEAS.md`
 
 Step 2286, lane 2, 2026-12-07. Gathering only; nothing tested. Full note: `notes/gather/GATHER_2286.md`.
-Counts: 10 sources (S2286-1…10), 24 information rows (F2286-1…24), **0 new ideas** (reason below).
+Counts (both sittings): 17 sources (S2286-1…17), 28 information rows (F2286-1…28), **0 new ideas** (reason below).
 
 ## Two-sentence plain-English summary
 
@@ -15,7 +15,11 @@ repeats of five characters or more between messages, or by a known opening), sco
 against the other with a coincidence machine, and accept a linkage only on a **second, independent**
 agreement at the same separation — and the sharpest figure in the whole reading is the German Army's own
 minimum: at least three messages with the same additive, unless the code book was captured, while the
-British assessed that with the book a depth of two would do.
+British assessed that with the book a depth of two would do. The second sitting's worked case (Rohrbach,
+I-89) shows the drill in full: the pairing is manufactured from identical openings, the acceptance
+threshold is calibrated on synthetic text and printed against its chance value, two statistics must agree
+jointly, and the surviving grouping must reproduce when split — a test whose measured false-line rate fell
+from 30% to 7% to 2.5% as the group was refined.
 
 ## Tier 1 rows (no test run)
 
@@ -26,6 +30,12 @@ British assessed that with the book a depth of two would do.
 | 2286 / 3 | A depth yields text and the key *at those positions* and not the generator | A contemporary statement about a specific machine | Read | **GATHERED** | Vol. II ch. III: "'pure key' did not provide data whereby the wheel settings and pin patterns could [be recovered]"; Russian teleprinter "read… but the machine itself was not solved" |
 | 2286 / 4 | The historical signature of a state change inside one message is a *split*: a conjunction of checks valid on a prefix and broken after a point | A worked source names the split rather than treating it as noise | Read | **GATHERED** | I-45: "conditions are fulfilled separately for a left and a right part of the rows of figures" |
 | 2286 / 5 | Pure statistics without a crib was demonstrable but unused in practice | A contemporary agency says so | Read | **GATHERED** | Vol. III: Pearson X2 route demonstrated on an artificial 5,000-letter message; "No actual traffic was ever solved by this method" |
+
+| 2286 / 6 | Row length is a security parameter: rows long enough for statistical matching are split in half to defeat it | A service's own security study states the experiment and the adopted split | Read (records only) | **GATHERED**, not tested | SRH-366: 30-letter generatrices matchable; 15-letter halves "no longer as successful" (Friedman, 1 Oct 1937); Friedman memo: 25-letter lines "extremely difficult", 30 easier |
+| 2286 / 7 | When indicators are disguised, stereotyped traffic yields candidate overlaps at offsets fixed by the line length, checked by a second plaintext property | A worked case names the offset rule and the check | Read | **GATHERED** | Vol. 5: overlap "some multiple of five apart"; "validity tested by the use of known high frequency differences"; relative indicator table from 0000 |
+| 2286 / 8 | Identical text repeated across different systems lets several recipherments be recovered in parallel, and homophone sets be reduced by parallel passages | A contemporary report states it from the solver's side | Read | **GATHERED** | I-120: Stalin order repeated across networks → "recipherments of numerous systems … recovered in parallel"; "common denominator … parallel passages enciphered in different ways" |
+| 2286 / 9 | Dummies defeat alignment even when the plaintext is known | A designer/solver says so explicitly | Read | **GATHERED** | I-118 (H 40): "owing to the dummies, it is not possible to line up the clear text with the cipher text accurately enough"; stereotypes/parallels "not compromising" |
+| 2286 / 10 | A linkage is accepted only if re-derivation reproduces the grouping; the false-line rate is measurable | A worked case prints the rates | Read | **GATHERED** | I-89: E95 30% wrong lines, E89 7%, E82 2.5% |
 
 ## Ideas: none
 
@@ -45,5 +55,6 @@ already holds is not an idea):
 The material supplies four **rules for judging a reading**, which the standing rule keeps out of the idea
 table but which a later step may want: (a) two independent statistics must peak at one offset; (b) the
 offset relation recovered from one pair must predict a third window; (c) a candidate must beat a bank of
-per-position distributions, not just its partner; (d) a conjunction of relations must hold across the span.
+per-position distributions, not just its partner; (d) a conjunction of relations must hold across the span;
+(e) a proposed grouping must reproduce when split (the continuation's addition).
 Each is written up with its cost in `notes/gather/GATHER_2286.md` Stage 6 and none was run.
