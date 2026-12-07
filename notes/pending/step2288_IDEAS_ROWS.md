@@ -1,6 +1,6 @@
 # Pending IDEA rows — step 2288 (lane 3), community delta sweep, 2026-12-07
 
-Lane 3 does not own `notes/IDEAS.md`; lane 1 folds these in. None of the six was tested. Each
+Lane 3 does not own `notes/IDEAS.md`; lane 1 folds these in. None of the nine was tested. Each
 predicts something about the published glyphs or the way they were made, not about a document.
 
 | Id | One-line hypothesis | Expected observation | Test | Result |
@@ -13,6 +13,7 @@ predicts something about the published glyphs or the way they were made, not abo
 | I2288-6 | East 3 raw 63–108 is one continuous plaintext whose partner walls change at 91 (the Noita Research Lab join, 2026-12-02). | If the join is a real copy, a crib over 63–108 must read as one unbroken text with no word-boundary restart at 91, and the same 46 positions must be recoverable from the six partner murals at their stated offsets (E4 72, W4 75, E5 73; E1 58, W1 60, E2 70) up to glyph renaming. | Build the 46-cell alignment table from the published coordinates and test one Finnish/English crib across the whole span with word boundaries free; ~2 h, no key fitting. | NOT TESTED. |
 | I2288-7 | One glyph decides which way East 3's printed bands run: the January eight-glyph pattern survives only in the ordinary traversal, and the three candidate orders predict different values at the cell after raw 129. | An independent read of that cell must match exactly one of the three published candidates (20 at raw 130 under the ordinary order, 45 at raw 52, 80 at raw 26), and that match fixes the order any distress crib on East 3 should assume. | Identify the printed glyph after raw 129 from an independent image or transcript; ~30 min, no cipher work. Needs an image read, which the gathering step forbids. | NOT TESTED. |
 | I2288-8 | The 23- and 19-move copies were produced by a deterministic direction rule rather than independent signs, so the sign of a raw edge cannot depend on where in the copy you start. | Within the two three-panel families, every reciprocal raw pair the corpus contains must be traversed in opposite directions; one reciprocal pair traversed the same way inside a copy refutes the rule for that family. | Tabulate the reciprocal pairs inside the two copy families and their sign under a declared rule; ~45 min, a count, no key fitting. | NOT TESTED. |
+| I2288-9 | The Waite sentence the outstanding Hermetic reading proposes recurs on a third wall under a third whitespace convention: it already fills East 2 with spaces kept (81 characters from raw 37) and East 1 with spaces removed (67 from raw 32). | Exactly one further suffix among the seven unused walls should align to that sentence under one declared convention; a screen of all seven finds zero or one, and a zero undercuts the recycling reading. | Screen each unused wall's suffix against the sentence's formatting variants with no key and no letter mapping; ~45 min. | NOT TESTED. |
 
 ## Two-sentence summary for the ledger
 
@@ -32,9 +33,13 @@ A fourth pass re-read the one live carrier's commit log (nothing after 5 Decembe
 reports from that ledger — an exclusion of offsets that depend only on East/West or on three
 triplet groupings, an edit-distance floor on all thirty-six panel pairs, the eight-glyph pattern
 that favours the ordinary East 3 band order, and a bound on how the copied paths' directions could
-have been chosen. The note now claims 36 sources, 33 items and eight ideas, over the ~25-item
+have been chosen. A fifth pass read three more reports from the same ledger: one dated inside the
+window that finds the outstanding Waite sentence uniquely selective yet fails the "whole body is one
+extract" version on the preceding text, one that excludes order-blind key families for that reading
+from four short inputs, and one that shows no glyph set read as spaces fits two walls of one Kalevala
+edition. The note now claims 39 sources, 36 items and nine ideas, over the ~25-item
 guidance because the ledger's unread reports are genuine structural statements on named
-properties; the reading span reached about 87 minutes, still short of the 120-minute floor.
+properties; the reading span reached about 95 minutes, still short of the 120-minute floor.
 
 ## Where each row comes from
 
@@ -46,3 +51,5 @@ properties; the reading span reached about 87 minutes, still short of the 120-mi
   band orders" (undated, pre-window), read in the fourth pass.
 - I2288-8: the same ledger's "Copied raw paths constrain independent direction choices" (undated,
   pre-window), read in the fourth pass.
+- I2288-9: the same ledger's "The Waite line is unusually selective" (2026-12-02, inside the window),
+  read in the fifth pass; its June–July premises are quoted from that report.

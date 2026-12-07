@@ -11,11 +11,13 @@ Clock read with `date -u` at **2026-12-07 20:19:23 UTC**. The first session's sw
 session ran **21:13–21:50 UTC**, read three July reports from a repository the record had only
 sampled, and then found the window's missed repository delta in the Noita Research Lab's ledger on
 `tangled.org`, reading nine of its reports in full; a fourth session **21:46–22:09 UTC** re-checked
-the one live carrier and read four more of that ledger's reports. **Measured reading span:
-20:19–20:48, 20:52–21:06, 21:13–21:45 and 21:47–21:57 = about 87 minutes**, still short of the
-120-minute floor; the shortfall and its cause are stated at the end (§Clock and limits). Receipts:
-`results/gather_2288_20261207/` (ten compact text files). Downloads: ignored
-`generated/gather_2288/` (about 5 MB, deleted at close).
+the one live carrier and read four more of that ledger's reports; a fifth session **21:58–22:08 UTC**
+read three more of the ledger's reports, two about the outstanding Hermetic reading and one about
+whether any glyph can be a space. **Measured reading span: 20:19–20:48, 20:52–21:06, 21:13–21:45,
+21:47–21:57 and 22:00–22:08 = about 95 minutes**, still short of the 120-minute floor; the shortfall
+and its cause are stated at the end (§Clock and limits). Receipts:
+`results/gather_2288_20261207/` (eleven compact text files). Downloads: ignored
+`generated/gather_2288/` (deleted at close).
 
 ## Answer in short
 
@@ -39,7 +41,9 @@ pass added GitHub's commit and new-repository feeds, the wiki's langlink and bac
 Russian fork and the wiki's file histories, none of which moved, and read three July 2026 reports
 from `Null-H3x/Eyes` that the record had only sampled. A fourth pass re-read the ledger's commit
 log (newest commit still 2026-12-05T06:45:20Z, so nothing on 6 or 7 December) and four of its
-unread reports: all pre-window, none containing plaintext.
+unread reports: all pre-window, none containing plaintext. A fifth pass read three more of its
+reports — two testing the outstanding Hermetic reading and one constraining which glyphs could be
+spaces — and again found no plaintext.
 
 ## Five-line summary
 
@@ -67,9 +71,10 @@ unread reports: all pre-window, none containing plaintext.
    and the earlier "clean negative" was a GitHub-only view. Three passes (Fandom's activity log,
    both wiki archives, Hacker News, arXiv, GitHub's user, issue, commit and new-repository feeds,
    the langlink and backlink lists, the Russian fork, the wiki's file histories) found no other
-   carrier; a third pass also read three July 2026 field reports the record had only sampled:
-   **36 sources, 33 items and eight ideas** are claimed, and the reading span fell short of the floor
-   for the reason given at the end.
+   carrier; a third pass also read three July 2026 field reports the record had only sampled: the
+   note claims **39 sources, 36 items and nine ideas**, and a fifth pass added three more of the
+   ledger's reports (two on the Hermetic reading, one on space glyphs) after the window had already
+   closed; the reading span is stated at the end.
 
 ## Stage 0 — duplicate screen and dated baseline
 
@@ -271,6 +276,9 @@ and one is a useful independent computation.
 | F2288-31 | **Every one of the 36 panel pairs needs at least 7–12 differing input positions** under the assumption that equal input always yields the same repeat pattern; only 13 pairs require edits beyond their length difference, so 23 pairs return no extra restriction. | S2288-34 | undated (pre-window batch) | Puts a floor under the "how much text differs between two walls" question at all 36 pairs, complementing the 8-edit result for two pairs at the third pass. |
 | F2288-32 | **The ordinary East 3 band order is the only one that keeps Lymm's January eight-glyph pattern**, which crosses the band 4→5 boundary at raw 101–108; both rival traversals lose it everywhere, and the one donor match on East 3 is at raw 96–108 from East 1, West 1 and East 2 only. The report names the decisive cell: the glyph after raw 129, which is 20 (raw 130) under the ordinary order, 45 (raw 52) or 80 (raw 26) under the rivals. | S2288-35 | undated, cites a November 2026 figure | The sweep's first item that favours the band order the outstanding Hermetic claim assumes, from structure alone and without letters — support, not confirmation. |
 | F2288-33 | **Two three-panel families share 23 and 19 consecutive identical directed moves**, which bounds independent fair direction choices at about .036 (two panels, 23 moves), 9.3×10⁻⁷ (three panels) and 1.15×10⁻⁹ (two disjoint triples, 42 moves); a shared wheel with direction set by the character cannot traverse the 60 reciprocal raw pairs the eyes contain, and reset-relative direction fails at transition 109 (East 5 25→63, East 2 63→25). | S2288-36 | undated (pre-window batch) | The sharpest published constraint on how the copies' directions could have been chosen, and a documented audit showing practice-3's direction rule was a community hypothesis, not an author statement. |
+| F2288-34 | **The outstanding Hermetic quotation is unusually selective, and its "one unbroken extract" version fails the preceding text.** In a clean transcription of both *Hermetic Museum* volumes (9,420 sentences) only the proposed Waite sentence among the 79 of exactly 67 characters carries the repeated 14-character run 28 apart; one match survives among 2,365 lengths 60–98 anchored to the wall end; paragraph cuts give 12, and the game's own book descriptions give none at 8 characters. But the same sentence fits East 2 with spaces (81 characters, from raw 37) and East 1 without (67, from raw 32); if East 1's whole body were one extract its first characters would read lowercase *me*, not the figure's *Th*. The East 4 Mead excerpt is genuine, starts at a sentence boundary and ends at a semicolon, but its 20-character opening was already a July candidate that alone fixes the book. | S2288-37 | 2026-12-02 (window) | The window's only new body that tests the claimed solution head-on; it neither confirms nor refutes the reading but supplies a concrete falsifier for one version of it. |
+| F2288-35 | **Four short inputs exclude order-blind and separating key families for that reading.** Under move-then-print with independent starting decks: *sint* returns 54→54 while *tsin* goes 17→48 (letter order matters; a group product cannot), *eath* and *e-th* both return, forcing *a* and hyphen to agree somewhere and — if e, a and hyphen commute — to expose one slot; the disjointness of {s,i,n,t} and {e,a,-} means one exception cannot save commutativity. Only 3 of 191 repeated input strings in the excerpts return to the starting glyph, all on East 1, and 0 of 55 repeated word types in the East 4 quote. | S2288-38 | 2026-10-29 (pre-window) | A key-family exclusion conditional on the quotation being right; it also shows the repeated words give almost no positive evidence for it. |
+| F2288-36 | **A glyph set read as spaces leaves 16 (or 17) characters unspaced somewhere, and no single space alphabet fits two walls of one Kalevala edition.** Best maximum 16 with free endpoints, 17 with letter endpoints; 485,604 and 167,910 maximal sets enumerated with three optima each; 32 shuffled controls reach 13–16, so the walls are at the hard end. Glyph 0 at position 32 needs a space on East 1 but the letter *u* on West 1, so no two walls admit a common space alphabet from complete excerpts of that edition. | S2288-39 | 2026-11-24 (pre-window) | Constrains any reading in which some of the 83 labels are spaces, and ties the label set to the East/West split. |
 
 *Scope note on rows above.* The first session reported F2288-7's pair count without its exclusions;
 they are the ones F2288-20 states. §32 also guards its shift-0 kappa against double counting by
@@ -286,7 +294,9 @@ cost is what a first test would take, not a claim that it would work. The second
 what it found were definitions and a negative, and the definitions only sharpen I2288-1 and I2288-4
 (they say which positions the triple count actually measures, and that the pairwise agreements the
 word-start reading rests on are at 22, 24 and 25, not only 20, 22 and 24). The third pass adds one,
-from the placement claim in F2288-23 and one from the East 3 join; its other findings are record, not ideas.
+from the placement claim in F2288-23 and one from the East 3 join; its other findings are record, not
+ideas. The fifth adds one, from the one-sentence-two-formattings alignment in F2288-34; the spaces
+result is a constraint on a family, not a prediction of its own.
 
 | # | Idea | Prediction | First test and cost |
 | --- | --- | --- | --- |
@@ -298,6 +308,7 @@ from the placement claim in F2288-23 and one from the East 3 join; its other fin
 | I2288-6 | **East 3 raw 63–108 is one continuous plaintext that changes its partner walls at 91.** The join's two stretches follow two disjoint sets of three murals, and the direction census fixes six murals' reading directions relative to East 3 (West 2 and West 3 free). | If the join is a real copy, a crib over 63–108 must read as one unbroken text with no word-boundary restart at 91, and the same 46 positions must be recoverable from the six partner murals at their stated offsets (E4 72, W4 75, E5 73; E1 58, W1 60, E2 70) up to glyph renaming. | Build the 46-cell alignment table from the published coordinates and test one Finnish/English crib across the whole span with word boundaries free; ~2 h, no key fitting. |
 | I2288-7 | **One glyph decides which way East 3's bands run.** The January eight-glyph pattern survives only in the ordinary traversal, and the three candidate orders predict different values at the cell after raw 129 (20 / 45 / 80). | A single independent read of that cell — from a photograph, a second transcript, or the native bitmap — must match exactly one of the three values, and the one it matches is the order any crib on East 3 should use. | Identify the printed glyph after raw 129 from an independent image or transcript and compare with the three candidates; ~30 min, no cipher work. Blocked in gathering mode: it needs an image read, which this step forbids. |
 | I2288-8 | **The 23- and 19-move copies were produced by a deterministic direction rule, not independent signs.** If so, the sign of a raw edge cannot depend on the copy's starting point, and a reciprocal edge inside a copy must always take the opposite sign. | Within the two three-panel families, every reciprocal raw pair (one of the 60 the corpus contains) must be traversed in opposite directions; one reciprocal pair traversed the same way inside a copy refutes the rule for that family. | Tabulate the reciprocal pairs inside the two copy families and their sign; ~45 min, a count with a declared rule, no key fitting. |
+| I2288-9 | **The Waite sentence recurs on a third wall under a third whitespace convention.** It already fills East 2 with spaces kept and East 1 with spaces removed; if the authors recycled one sentence, a third wall's suffix should align to it under a third convention (punctuation kept, or the 81-character version anchored elsewhere). | Exactly one further suffix among the seven unused walls should align to that sentence under one declared convention with its repeated phrase at the wall's own distance; a screen of all seven suffixes under each convention finds zero or one, and a zero would undercut the recycling reading. | Screen each unused wall's suffix against the sentence's formatting variants with no key and no letter mapping; ~45 min. |
 
 ## Already covered — the screen applied to the delta
 
@@ -364,6 +375,9 @@ from the placement claim in F2288-23 and one from the East 3 join; its other fin
 | S2288-34 | ["How different must the messages be?"](https://tangled.org/cee.wtf/noita-research-lab/raw/main/ledger/contributions/repeat-pattern-aligned-and-edit-bounds/REPORT.md) | same | undated (pre-window batch) | full body (2,261 B) |
 | S2288-35 | ["A documented eight-glyph pattern distinguishes three East 3 band orders"](https://tangled.org/cee.wtf/noita-research-lab/raw/main/ledger/contributions/east-three-fifth-band-seams/REPORT.md) | same | undated, cites a Nov 2026 figure | full body (6,257 B) |
 | S2288-36 | ["Copied raw paths constrain independent direction choices"](https://tangled.org/cee.wtf/noita-research-lab/raw/main/ledger/contributions/copied-paths-and-independent-directions/REPORT.md) | same | undated (pre-window batch) | full body (7,098 B) |
+| S2288-37 | ["The Waite line is unusually selective. Its preceding text misses East 1"](https://tangled.org/cee.wtf/noita-research-lab/raw/main/ledger/contributions/how-selective-are-the-hermetic-passages/REPORT.md) | same | 2026-12-02T10:19:47Z (window) | full body (6,057 B) |
+| S2288-38 | ["Four-letter tests for the proposed Hermetic text"](https://tangled.org/cee.wtf/noita-research-lab/raw/main/ledger/contributions/four-letter-tests-for-the-hermetic-reading/REPORT.md) | same | 2026-10-29T19:02:58Z | full body (3,928 B) |
+| S2288-39 | ["Could some of the 83 eye glyphs simply be spaces?"](https://tangled.org/cee.wtf/noita-research-lab/raw/main/ledger/contributions/spaces-as-a-fixed-glyph-set/REPORT.md) | same | 2026-11-24T03:55:50Z | full body (3,556 B) |
 
 *Refused or found but not read*: Reddit JSON/RSS (403/404/429), arctic-shift (422), pullpush (no
 connection); Fandom `action=raw` (Cloudflare 403); `aldegonde` (Cicada 3301, dismissed);
@@ -605,7 +619,69 @@ observation for the band order the outstanding Hermetic claim assumes, and one b
 choice — the last of which is the sharpest constraint the sweep has on how the copies' directions
 could have been chosen. Nothing here confirms or refutes the Hermetic reading as a whole.
 
-## Clock and limits
+## Continuation — the fifth pass, 21:58–22:08 UTC
+
+The continuation allowed about ten more minutes of reading and asked for new sources only. The
+lane's not-yet-visited line in `~/eyeloop/RESEARCH_STATE.md` (read 21:59) says its own-record mining
+corner "earns nothing while old rows are already in `notes/IDEAS.md`", so the order collapsed onto
+the third item: the ledger's remaining unread reports. Three were fetched (with `-L`, because the raw
+route answers 302) and read in full. **The window's carrier did not move**: the newest ledger commit
+stayed 2026-12-05T06:45:20Z (checked 21:49) and the fetched tree page (21:59) lists no entry after
+it. One of the three is dated **inside** the window and had been missed by the third and fourth
+passes; the other two are pre-window and counted only under stage 0's "absent from the record"
+clause.
+
+**S2288-37 · "The Waite line is unusually selective. Its preceding text misses East 1" (report dated
+2026-12-02T10:19:47Z, one of the ten window commits), read in full (6,057 B).** A check of the
+29 November Hermetic claim against the books themselves. The same Waite sentence, with spaces kept,
+is 81 characters and fills East 2's suffix from raw 37 with its repeated phrase 35 apart; with spaces
+removed it is 67 and fills East 1's suffix from raw 32 with the repeat 28 apart — one sentence, two
+formatting choices, two walls (the East 2 version was a July public candidate). Selectivity: in a
+clean 9,420-sentence transcription of both volumes, of the 79 sentences of exactly 67 characters
+**only this one** has a repeated 14-character run 28 positions apart; allowing any sentence length
+60–98 anchored to the wall end leaves **1 of 2,365**; any 67-character cut of a paragraph gives 12
+hits from four maximal runs (30 at 11 characters, 103 at 8). The 26 English book descriptions in the
+installed game give 3,088 possible cuts, **none** with the eight-character repeat, and exactly one
+entire 67-character sentence. Against it: if the whole 98-character East 1 body were one extract, the
+31 characters before the quote are fixed and begin mid-sentence at lowercase **me** (raw 1–2), where
+the posted figure prints **Th**; both digitizations agree. East 4: the Mead VI.4 excerpt is really
+there, starts at a sentence boundary (first sentence 47 characters) and stops at a semicolon with 91
+more characters to the next period; of 117,634 118-character passages 1,434 start at a sentence
+boundary, 4 also end at a semicolon, and 1 also has its sole internal period — and the 20-character
+opening was already a public East 4 candidate in July, so it alone fixes the book location.
+
+**S2288-38 · "Four-letter tests for the proposed Hermetic text" (2026-10-29T19:02:58Z), read in full
+(3,928 B).** Assuming move-then-print with an arbitrary deck and independent starting orders, four
+short observations constrain the key widely: *sint* (East 4 raw 35→39) returns 54→54 while *tsin*
+(34→38) goes 17→48, so the **order** of the letters matters and a group-product action fails (an
+identity product's cyclic rotation is also the identity); *eath* (73→77, 60→60) and *e-th*
+(90→94, 26→26) force the *a* and the hyphen to agree somewhere, and if e, a and hyphen commute they
+must expose the same slot so the next glyph could not distinguish them; since {s,i,n,t} is disjoint
+from {e,a,-}, one exceptional character cannot rescue the commuting case. East 1 *etha* (37→41,
+14→44) separates the cyclic rearrangement. On repeated words: of 191 repeated input strings in the
+two excerpts only **3** return to the starting glyph (all inside the East 1 passage), 0 of the 55
+repeated word types in the East 4 quote do, and the expanded 1,135-type table gives 21 returns with
+0 inconsistent bits. An output-first timing is inconsistent with *isno* at East 3/East 4 raw 6–9.
+
+**S2288-39 · "Could some of the 83 eye glyphs simply be spaces?" (2026-11-24T03:55:50Z), read in
+full (3,556 B).** Under "choose a glyph set, read it as spaces everywhere", even the best assignment
+leaves **16 characters in a row** without a space somewhere on the walls (**17** if every excerpt
+must begin and end with a letter); 485,604 maximal sets (free endpoints) and 167,910 (letter
+endpoints) were enumerated, three attain each optimum, and glyph 14 appears in every free-endpoint
+optimum. Thirty-two shuffled control corpora reach 13/14/15/16 once/3/24/4 times, so the real walls
+sit at the hard end and the count is not itself a claim about plaintext. The sharp part is a
+quotation check: glyph **0** occurs at position **32** on both East 1 and West 1, and each wall has
+exactly one passage in the tested *Kalevala* whose spaces could match that wall alone — East 1 needs
+a space at that occurrence, West 1 needs the letter *u*, so **no two of the nine walls admit a common
+space alphabet** using complete excerpts of that edition. Long Finnish words make the 16-run
+unremarkable (155 words of at least 16 letters; 22% of random excerpts of the panel lengths reach
+16), while the English *Turba* OCR has no word longer than 15.
+
+*Why the answer above is unchanged.* None of the three contains plaintext, a key or a decoder. One
+strengthens the selectivity of the outstanding quotation while showing its "whole body is one
+extract" version fails the preceding text; one rules out an order-blind class of keys for it; one
+constrains any space reading of the labels. All three are tests of a claim that is still
+unconfirmed, so nothing here moves a named property to "explained".
 
 - **First session.** Start **2026-12-07 20:19:23 UTC**; first clock note 20:20:03; wiki.gg
   recentchanges 20:20:43; Fandom/Wayback 20:20:56; last capture 2025-12-23 (20:21:08); Reddit
@@ -629,21 +705,27 @@ could have been chosen. Nothing here confirms or refutes the Hermetic reading as
   east-three-fifth-band-seams 6,257 B, copied-paths-and-independent-directions 7,098 B, plus the
   placement report 4,290 B read to its second section and counted as no row); note additions
   21:58–22:04; closeout 22:09. This session was 11 minutes of reading.
-- **Measured reading span about 87 minutes** (20:19–20:48, 20:52–21:06, 21:13–21:45 and
-  21:47–21:57), against the 120-minute floor. The first two sessions covered the whole of what the record's territories
-  held; the third was meant to be a short check, but the tangled.org find opened a ledger of ten
-  window commits and the rest of the session went into reading its reports (eighteen read in full). The
-  span is still short of the floor by about 44 minutes: the first two sessions had exhausted the
-  record's territories, and the third, after the tangled.org find, spent its time on eighteen ledger
-  reports and then on correcting this note; the rest of that ledger's shorter reports are listed for
-  a future pass rather than read at speed.
-- Cap: **33 information items, 8 ideas, 36 sources** — eight items over the ~25 guidance. The reason
+- **Fifth session.** Start 21:58:21; lane line in `RESEARCH_STATE.md` read 21:59; ledger tree page
+  fetched 21:59 (588 KB, no entry after 2026-12-05); raw routes 302 then followed 22:00; three
+  reports fetched and read 22:00–22:06 (how-selective-are-the-hermetic-passages 6,057 B,
+  four-letter-tests-for-the-hermetic-reading 3,928 B, spaces-as-a-fixed-glyph-set 3,556 B); note
+  additions 22:06–22:08; closeout after. This session was 8 minutes of reading.
+- **Measured reading span about 95 minutes** (20:19–20:48, 20:52–21:06, 21:13–21:45, 21:47–21:57
+  and 22:00–22:08), against the 120-minute floor. The first two sessions covered the whole of what
+  the record's territories held; the third was meant to be a short check, but the tangled.org find
+  opened a ledger of ten window commits and the rest of the session went into reading its reports
+  (eighteen read in full). The span is still short of the floor by about 25 minutes: the first two
+  sessions had exhausted the record's territories, and every later session spent its time on the
+  ledger's unread reports, which are finite (about a hundred directories, of which the eye-relevant
+  ones have now been read); the fifth session's window was fixed by the continuation at 110 minutes
+  from 20:19 UTC, and it ended at 22:08.
+- Cap: **36 information items, 9 ideas, 39 sources** — eleven items over the ~25 guidance. The reason
   is the third pass's late find: the tangled.org ledger's ten window commits contain a
   seventeen-test contribution, a unique East 3 join, a checksum refutation, four further structural
   reports and a test of the Hermetic reading — seven distinct points in all — after the earlier
   passes had already filled 23 rows; three July rows were merged into one to hold that overrun to
-  four. The fourth pass then added four rows from the same ledger's unread reports (F2288-30..33),
-  each a distinct structural statement on a named property, taking the total to eight over.
+  four. The fourth pass then added four rows (F2288-30..33) and the fifth three (F2288-34..36), each
+  a distinct structural statement on a named property, taking the total to eleven over.
   No row is padding, and every row above carries a link and a date. Nothing was counted twice: the
   Reddit post's known properties, the log's §27–§29 and the pre-window repos and blog are screened
   in "Already covered", and the July field reports are dated 2026-07 and counted only under the
@@ -653,6 +735,7 @@ could have been chosen. Nothing here confirms or refutes the Hermetic reading as
   source, is a timestamp, or counts pages/commits a reader can re-run). No ledger, map, README or
   AGENTS file touched; nothing posted, logged in to, voted on, downloaded behind a login, or
   contacted; no Steam page, no game launch.
-- Kept: the compact receipts in `results/gather_2288_20261207/` (now ten text files, including
-  `THIRD_PASS.txt`). Deleted: `generated/gather_2288/` (about 1.2 MB of fetched pages, JSON, the
-  three field reports and the Overview/Toboter exports), after the receipts were written.
+- Kept: the compact receipts in `results/gather_2288_20261207/` (now eleven text files, including
+  `THIRD_PASS.txt`, `FOURTH_PASS.txt` and `FIFTH_PASS.txt`). Deleted: `generated/gather_2288/`
+  (fetched pages, JSON, the field reports, the Overview/Toboter exports and the fifth session's
+  588 KB tree page), after the receipts were written. Nothing above 1 GiB existed at any point.
