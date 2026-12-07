@@ -1,20 +1,41 @@
-gather_2280 receipts, 2026-12-07
-start 14:37:37Z; reading closed ~15:36Z; writing to ~16:05Z (see checkpoints)
+gather_2280 receipts, 2026-12-07 (two sittings)
+start 14:37:37Z; first sitting reading closed 15:36Z; second sitting 15:43–16:21Z; writing to ~17:05Z.
+See checkpoints.txt for the one-line UTC marker after each stage.
 
-## kept ignored copies (generated/gather_2280/), total 3.4 MB
+## kept ignored copies (generated/gather_2280/), 15 files, 5.9 MB
   1f5146073a772e15f5f5786ed6eebb527128b822d965653f5e60d95371e2a295  bp.txt
   5b1e081a8564cfa6c0c39517bb012af8e3acc7260f89b90da5758aa122568ddc  cg.txt
+  7cbd7765ba6d47628ca4736e6d070cfabf1a7fc3dba67403e3ceb9c6efc066b3  cyn3.txt
+  eba9f486b341a2ef40dddf79f7e3d4f87b179f0de6ff83a3b78fb85327ede8b4  dnc5ch6.txt
+  ae369a8e6d58142bfe47b7eec20a57f36d46c11149b8a52021b0f05087cdd3df  dnc5full.txt
   fd9c756aea85eb646cfd7424eb79ab66d2723e23ac4cfad2efde4e436a56eddc  friedman_234.txt
   636511e1f46ea6f2d9c128020349013ac478543d85b8128e91a0da5545045461  gd.txt
+  cc14df72f0fd041490d9b9bc23ffe6f5016c6c85c1bd6be81aa8f577a8c0fa90  m325.html
   6c01e3c6843e92c1adb8900cbcb084aab787c42e2f6d28461528035bded18aaf  m325.txt
   73256ab7fb6fbf5da01a852870386c648bb3f172c9fec2ae78c0512035bb38e3  mc3.txt
   3313d0ef7190ecdbd984a504f39eb337e6d63d7d77df2f3f70e1f69e8d795966  po.txt
   b40b8f6bc3d8e2bdd329c1c4cf4cfe71e33f5ea95615ca4069ca5b80c97d54ea  sissons.txt
+  e942878aecf76dd447662acbfa5a2748f702f3e2c14555b3fa8bbaec4a758c1c  ta.txt
   614bcde85e6273fe8f023209a8b9f24147f10624b6393103ba850855a3dd97bf  to.txt
   48fee27043d712d8666a6eb7c4193ddaabe43391c1eec0426cdf6e219f98b2ed  yard2.txt
-  cc14df72f0fd041490d9b9bc23ffe6f5016c6c85c1bd6be81aa8f577a8c0fa90  m325.html
 
-## deleted after reading (extracts or notes taken first)
-  friedman_234 PDF 3,142,072 B (text extract kept)
-  metadata/search JSON responses, M-134-C and MC Part II extracts (skimmed only)
-  word-search HTML pages (DuckDuckGo, archive.org beta)
+## sizes of the second-sitting additions
+  cyn3.txt     861,163 B   NAVPERS 10245, Communications Yeoman 3 (nrf_cyn3)
+  dnc5ch6.txt  152,392 B   DNC 5 ch. 6 radio (nrf_dnc5-1944-ch6-radio)
+  dnc5full.txt 1,179,009 B DNC 5 1944 full text (nrf_dnc5-1944)
+  ta.txt       195,078 B   TM 32-250 / AFM 100-80, Fundamentals of Traffic Analysis (41760729079987)
+
+## deleted after reading (notes/extracts taken first)
+  friedman_234 PDF 3,142,072 B
+  eoc.txt (Elements of Cryptanalysis 1924) — searched, nothing used
+  tm11454.txt (TM 11-454, 1942) — no group-count text; dated negative
+  dnc5b09.txt (DNC 5(B) §9042) — counting table quoted in F2280-40
+  dnc6_39.txt (DNC 6) — reprint of S2280-11
+  m134c3.txt (M-134-C vol. 3) — table heading only
+  metadata and full-text search JSON responses, word-search HTML pages
+
+## routes
+  archive.org full-text search: https://archive.org/services/search/beta/page_production/
+    ?user_query=…&hits_per_page=…&service_backend=fts   (the `sin=TXT` parameter is rejected;
+    `service_backend=fts` is the working form; `ia-fts.archive.org` refused at the network level)
+  texts via https://archive.org/download/<id>/<id>_djvu.txt (302 to a dn… node; follow the redirect)

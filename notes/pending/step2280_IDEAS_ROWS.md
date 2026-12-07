@@ -1,6 +1,7 @@
 # Step 2280 pending rows (lane 2) — the check at the end: what a date-group check carries, and what a message without one loses
 
-Reading-only step, 2026-12-07, lane 2. Start `date -u` **14:37:37 UTC**; stages checkpointed to
+Reading-only step, 2026-12-07, lane 2. Start `date -u` **14:37:37 UTC**; first sitting closed 15:36, second
+sitting 15:43–16:21 finished the corner (nothing already read was re-read); stages checkpointed to
 `results/gather_2280_20261207/checkpoints.txt`. Nothing was run: no test, script, score, simulation,
 fit or key; no eye input file was opened, hashed, searched or measured; no arithmetic at 83, 1,027,
 the window lengths or the panel counts — the two places where such a formula belongs are left
@@ -15,10 +16,13 @@ screened explicitly. Result: the corner is genuinely unread — there is no hit 
 `date-group check`, `date-check group` or `M-325`; `check group` appears only in 2160's Barker worksheet
 and 2272's garble-table row; `Yardley` only in 2272's refusal note.
 
-Counts for the journal line: **9 sources read / 25 claimed information rows (plus eight background
-rows) / 6 ideas**. The brief caps items at about 25 and exactly 25 are claimed; eight further rows are marked † and
-explicitly not claimed. The decisive reading of the run is the head/tail indicator pair in 10101,
-where the rear indicator gives the end-point and so checks the body's length without a count.
+Counts for the journal line: **12 sources read / 28 claimed information rows (plus twenty background
+rows) / 7 ideas**. The brief caps items at about 25 and 28 are claimed: three over, with the overage named
+in the note (the second sitting's tail procedure, codified drop list and check-versus-count row). Twenty
+further rows are marked † and explicitly not claimed. The decisive reading of the run is the worked US Navy
+message ending `… BT 221915 GR 11 K`, a count repeated immediately after the date-time group in the message
+ending under an explicit rule; the second decisive reading is the same office's abbreviated form, which
+drops the group count, then the date, then the time group when speed matters.
 
 ## Idea rows
 
@@ -31,6 +35,7 @@ where the rear indicator gives the end-point and so checks the body's length wit
 | I2280-5 | A code text leaves range limitations in every group: if the eyes are code rather than cipher, each group's positions show restricted value ranges (as one Japanese code limited its first place to 4–9 and its second to 0–5), uniform across bodies. | Position-wise value ranges inside each group narrower than the full alphabet and identical across the nine; relabelled windows lose the restriction; effect survives a body-shuffle control. | 45 min | unrun |
 
 | I2280-6 | The constant head is a *tandem group*: if the head run is an immediate repetition of one code group — the glossary's definition, "an immediate repetition of a plain-code group which serves as a garble check" — its length is exactly twice a declared group width and its two halves are identical glyph for glyph. | The head run splits into two identical halves at exactly one interior offset; matched runs of the same length drawn from the bodies do not split identically, and relabelled controls destroy the split. Overlaps I2277-8 only where that row asserts the glyph appears once per copy. | 20 min | unrun |
+| I2280-7 | A check covers a *declared subset*, so the relation need not hold everywhere: a real heading carried `CK24` (a check on chargeable words only) beside `GR 38` (a count from BT to BT), and the same office sent line-and-page signals "as a check for the receiving operator". A maker imitating that practice wrote a relation over a named subset — every k-th group, or the first group of each line — and left the rest free. | An exact relation holds across all nine bodies on a declared position subset and fails for the same subset after relabelling; controls drawing random subsets of the same size find no relation at the same rate. Boundary: I2280-3 is the all-aligned-window version; each can hold without the other. | 45 min | unrun |
 
 ## What the readings settled (for the fold)
 
@@ -52,3 +57,22 @@ survives the maximum-concealment codress form, so a corpus with no close is a te
 standing outside it, and where a pair was the practice it has also lost the only check on where the
 message ends. The measured use is a "good groups" score: the per-group check was the scoring function
 that told the analysts when an alignment was right.
+
+The second sitting closed the corner the first could not. The US Navy's 1944 *Communication
+Instructions* (DNC 5) make the tail position a rule with worked messages — "it may be repeated
+immediately after the date-time group in message ending" — and print `… BT 221915 GR 11 K`: a
+date-time group, the count, the end signal, with the count covering the cipher groups. The same
+manual gives the late-count fallback (ending first, then a separate service message), the disputed form
+`GR 63/64` where a relay sends both counts and must keep trying, and the rule that operator-inserted
+page and group numbers are *not* counted because they were not drafted by the originator. It also
+codifies why a real message loses the field: in abbreviated form, for speed, "one or all of the
+following are normally omitted: a. The group count b. The date c. The time group" — leaving an end
+signal and nothing else, which is the eyes' shape under an ordinary explanation rather than a sinister
+one. And two documents separate a *check* from a *count*: a Navy yeoman's heading carried `CK24` (a
+check on chargeable words) beside `GR 38` (a count from BT to BT), and the 1950s *Fundamentals of
+Traffic Analysis* lists "group check" among externals, gives three admissible counting units (cipher
+groups, words, or letters and digits), and says a distinctive discriminant belongs "most often as the
+first group … as five like letters" — so a head-only constant is the standard place for one, and a
+tail that repeats the count is a system designator, not a completeness check. The counterweight is
+that the count is also an intelligence surface (traffic volume) and the field an impostor must
+correct, so its absence is neither proof of concealment nor proof of carelessness.
