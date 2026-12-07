@@ -1,11 +1,11 @@
 # Gather 2277 — A head-only field: what a real procedure checks, and what traffic analysis got from it
 
-Lane 2, step 2277. **Reading only.** `date -u` **2026-12-07 12:33:06 UTC** start; first note closed
-13:05 UTC after about 27 minutes of reading; resumed 13:06 UTC. Close time and the reading total are
-in the reading record at the end, taken from `date -u` readings. No Eye input file was opened, hashed,
-searched or measured; no test,
-script, score, simulation, fit, key or arithmetic at 83, 1,027, the window lengths or the panel counts
-was run. None of the ideas below is a method, a control design, a record check or a rule for judging a
+Lane 2, step 2277. **Reading only.** `date -u` **2026-12-07 12:33:06 UTC** start; first sitting closed
+13:05:49 UTC after about 27 minutes of reading; resumed 13:06:48 UTC and closed again at
+**13:41:19 UTC**. About 70 minutes of wall clock and about 57 minutes of reading — under the floor,
+for the reason given in the reading record. No Eye input file was opened, hashed, searched or measured;
+no test, script, score, simulation, fit, key or arithmetic at 83, 1,027, the window lengths or the panel
+counts was run. None of the ideas below is a method, a control design, a record check or a rule for judging a
 future reading: each predicts something about the published glyphs or about how they were made.
 
 What this adds to 2275. Step 2275 established that a fixed element is a label or a password unless it
