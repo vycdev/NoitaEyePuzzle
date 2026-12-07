@@ -92,3 +92,41 @@ its chapters 4 and 6 (Tatian's sequencing; Irenaeus's two axes and his list of 2
    small-type rule.
 3. `img/p285.jpg`, `img/p290.jpg` — the three placements in use on one page, and the margin field.
 4. `img/p040.jpg` — membership by column presence and by empty ruled space.
+
+## Continuation session (17:39–18:05 UTC, 2026-12-07)
+
+Read-only. Four new bodies fetched, none of the first session's sources re-read. Commands (all with the
+generic agent string `eye-research-gatherer/1.0 (hobby puzzle research)`):
+
+    curl -L https://ora.ox.ac.uk/objects/uuid:26d745be-6991-458a-9214-9198d2d7ed32/files/sk3569463d \
+      -o crawford2017.pdf                       # Coogan, JECS 2017 (ORA filename is the depositor's)
+    curl -L https://papiro.unizar.es/ojs/index.php/titivillus/article/download/3102/2769 -o titivilus.pdf
+    curl -L https://www.theworkofgod.org/Bible/Asp/SJerome2.htm -o jerome2.html
+    curl -L https://epub.ub.uni-muenchen.de/29080/1/Wallraff2013_DOP_CanPsalm.pdf -o wallraff2013.pdf
+    curl -L https://archive.org/advancedsearch.php?q=title:(harmoniae evangelicae) ...   # JSON query
+    curl -L https://archive.org/download/gerardiioannisvo00voss/gerardiioannisvo00voss_djvu.txt
+    curl -L https://archive.org/download/synopsisevangel00griegoog/synopsisevangel00griegoog_djvu.txt
+
+Text extraction: `pypdf` page text for the three PDFs; tags stripped with `html.parser`-free regex for the
+Jerome page. Suppressed fontTools warnings on the Wallraff PDF (missing font encodings; text still extracted).
+
+Files kept under ignored `generated/gather_2282/new/` (SHA-256, bytes):
+
+    crawford2017.pdf   292555  97bddc22b0c3d42d0f79aa3bba334fa61970fb300e6fc2fb7b03301e3b3febd4
+    coogan2017.txt      69022  f8ac6b941c9c8bab49d0dd20969dcbaa814b54b36b84d71656521ddf4886de28
+    titivilus.pdf     1053322  2eef3ec9575a0c25a6c7c10a8649edb9af1a0a5c43a82425e0d50357b74c721d
+    titivilus.txt       79648  2da73abed173768c7e37eea94d3e0ac9cb7ce7ae3d1db500816561f9bfb07cd1
+    jerome2.html        40405  5ea71ee6d04b42c0640fd4dc54a515b6ea6b09f393ba7d563bc5ad1c48d7b293
+    jerome2.txt         31978  7fc2bbea8075c1b2acd2fc6d3fb8713cad0a3339d0987f738120e58f0f891976
+    wallraff2013.pdf   970861  0986692dfe59044b2c4d83e35332d91c06b79fba396b54968b38995b129b3f23
+    wallraff2013.txt   102130  efec40873b312cc94f65e8344e7ee174a0aaff6e060fde8137a6895fce15d068
+    vossius.txt       1086906  296eb43360619b4760464a7ebc73426f38982b27313c5a7e978a7abb92ff8c21
+    griesbach.txt     1304560  7d69702124823ee4d9cdacf29c5a26938bf97d0523c0269da8389ff183f71e09
+
+The last two are kept as negatives only: `vossius.txt` (1656 harmony, no letter/column apparatus anywhere in
+the text) and `griesbach.txt` (1822 synopsis, OCR unusable — recorded as a refusal). Disk before/after: 96 GiB
+free; `generated/gather_2282/` 47 MB → 27 MB. Nothing above 1 GiB existed, so nothing large was deleted.
+
+Queries that returned nothing, recorded in the note: MDZ JSON search 404 (17:41); OpenAlex den Hollander
+0 results (17:44); archive.org advanced search for `Synopsis evangeliorum` gave 15 hits, only one pre-1900 and
+its OCR is salad (17:52).
