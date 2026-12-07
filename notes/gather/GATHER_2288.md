@@ -8,10 +8,10 @@ reader can re-run. Nothing was posted, logged in to, voted on or contacted.
 
 Clock read with `date -u` at **2026-12-07 20:19:23 UTC**. The first session's sweep closed at
 **20:49 UTC**; a second session ran **20:51–21:07 UTC** and closed at **21:20 UTC**; a third
-session ran **21:13–22:09 UTC**, read three July reports from a repository the record had only
+session ran **21:13–21:50 UTC**, read three July reports from a repository the record had only
 sampled, and then found the window's missed repository delta in the Noita Research Lab's ledger on
 `tangled.org`, reading nine of its reports in full. **Measured reading span: 20:19–20:48,
-20:52–21:06 and 21:13–21:55 = about 85 minutes**, still short of the 120-minute floor; the
+20:52–21:06 and 21:13–21:45 = about 76 minutes**, still short of the 120-minute floor; the
 shortfall and its cause are stated at the end (§Clock and limits). Receipts:
 `results/gather_2288_20261207/` (ten compact text files). Downloads: ignored
 `generated/gather_2288/` (about 2 MB, deleted at close).
@@ -536,16 +536,17 @@ name positions 2, 5, 9, 20 or 24 beyond the shared first trigram, so nothing new
   recentchanges 21:15 (no edit after 2026-12-04T21:24:32Z); orb-runes file history 21:16; langlinks
   and backlinks 21:17; Bluesky and namu.wiki refusals 21:18–21:21; new-repository feed and Korean
   log commits 21:22; Overview and Toboter exports 21:16–21:20; `Null-H3x/Eyes` tree 21:20; reports
-  200, 202, 205 and 206 read 21:38–21:55; EtienneMarec README re-read 21:29; lab site and `data.js`
+  200, 201, 202, 204, 205 and 206 read 21:27–21:35; EtienneMarec README re-read 21:29; lab site and `data.js`
   21:30; tangled commit list 21:34; the 5 December contribution and seven 2 December reports read
-  21:37–21:55 (eighteen reports); note additions 21:50–22:15; closeout 22:15.
-- **Measured reading span about 85 minutes** (20:19–20:48, 20:52–21:06 and 21:13–21:55), against
+  21:37–21:45 (eighteen reports); note additions 21:45–21:50; closeout 21:50.
+- **Measured reading span about 76 minutes** (20:19–20:48, 20:52–21:06 and 21:13–21:45), against
   the 120-minute floor. The first two sessions covered the whole of what the record's territories
   held; the third was meant to be a short check, but the tangled.org find opened a ledger of ten
   window commits and the rest of the session went into reading its reports (eighteen read in full). The
-  span is still short by about 20 minutes because the last ten were spent writing, and because the
-  only unread material left is the rest of that ledger's shorter reports, which the note lists for
-  a future pass rather than reading at speed.
+  span is still short of the floor by about 44 minutes: the first two sessions had exhausted the
+  record's territories, and the third, after the tangled.org find, spent its time on eighteen ledger
+  reports and then on correcting this note; the rest of that ledger's shorter reports are listed for
+  a future pass rather than read at speed.
 - Cap: **29 information items, 6 ideas, 32 sources** — four items over the ~25 guidance. The reason
   is the third pass's late find: the tangled.org ledger's ten window commits contain a
   seventeen-test contribution, a unique East 3 join, a checksum refutation, four further structural
