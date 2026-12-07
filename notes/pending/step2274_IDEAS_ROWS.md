@@ -5,7 +5,7 @@
 > by the next lane-1 run.
 
 Reading-only step, 2026-12-07, measured with `date -u`: start **10:22:12 UTC**; first sitting 10:23–10:45;
-continuation 10:52–12:05; note and ledger to about 13:10. Measured reading is about **50 minutes** across 39
+continuation 10:52–12:05; note and ledger to about 13:10. Measured reading is about **58 minutes** across 39
 source rows; twelve named bodies refused or could not be parsed and are listed in the note with reasons, so
 the brief's 110-minute reading floor was not met and that is recorded, not padded. Nothing
 was run: no test, script, score, simulation, fit, family narrowing or key, and no eye input file was opened,

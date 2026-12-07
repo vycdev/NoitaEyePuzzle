@@ -75,15 +75,15 @@ device invented for that is a second opening at a fixed place in the *object*, n
 | 5 title and opening | 10:42 | 10:45 | Wikipedia "Incipit", "Title page", "Thematic catalogue", "Rubric"; TMR review of Sharpe, *Titulus*; Sharpe's manuscript-research bibliography |
 | note written | 10:45 | 10:47 | this note |
 | ledger fold and checks | 10:47 | 10:52 | three pending files folded, shortlist refreshed, map rebuilt, tests, commit, push |
-| **continuation** after an early end: new bodies in the named places | 10:52 | 11:10 | Plaine & Easie guidelines (music incipits), adfontes "Papal documents", SKILLNET on the *salutatio*, HMML "secundo folio", the msdesc secundo-folio rule, the Chinese *Shijing* (chinaknowledge and Broughton's thesis), Encyclopedia.com "Roll and Codex", Ostrowski "Titles and Subtitles" |
-| classical label, catalogue practice and indexes | 11:10 | 11:25 | BMCR review of Buzi, the sillybos pages, Smith's Dictionary "Liber", OCLC MARC 240, the BHO *Calendar of Papal Registers*, the Vatican Archives note, Murano's *Initia* |
-| the last bodies and deep reads | 11:25 | 11:32 | Mallan on Dio's book indices, the *Graduale Romanum* alphabetical index via GregoBase, Holford's "Reading a Manuscript Description", the MLGB3 introduction; then the Murano lemma counts and the rest of the Plaine & Easie guidelines |
-| ledger, shortlist and checks | 11:55 | 12:15 | Tier 1 rows and daily summary updated, shortlist refreshed, artifact budget, map and tests, commit, push |
+| **continuation** after an early end: new bodies in the named places | 10:52 | 11:05 | Plaine & Easie guidelines (music incipits), adfontes "Papal documents", SKILLNET on the *salutatio*, HMML "secundo folio", the msdesc secundo-folio rule, the Chinese *Shijing* (chinaknowledge and Broughton's thesis), Encyclopedia.com "Roll and Codex", Ostrowski "Titles and Subtitles" |
+| classical label, catalogue practice and indexes | 11:05 | 11:20 | BMCR review of Buzi, the sillybos pages, Smith's Dictionary "Liber", OCLC MARC 240, the BHO *Calendar of Papal Registers*, the Vatican Archives note, Murano's *Initia* |
+| the last bodies and deep reads | 11:20 | 11:28 | Mallan on Dio's book indices, the *Graduale Romanum* alphabetical index via GregoBase, Holford's "Reading a Manuscript Description", the MLGB3 introduction; then the Murano lemma counts and the rest of the Plaine & Easie guidelines |
+| ledger, shortlist and checks | 11:34 | 11:37 | Tier 1 rows and daily summary updated, shortlist refreshed, artifact budget, map and tests, commit, push |
 
-Reading time measured: **about 50 minutes** of wall clock across 39 source rows. The first sitting
-(10:23–10:45) gave 22 minutes; the continuation read from 10:52 to about 11:20 with no idle waiting, and the
+Reading time measured: **about 58 minutes** of wall clock across 39 source rows. The first sitting
+(10:23–10:45) gave 22 minutes; the continuation read from 10:52 to about 11:28 with no idle waiting, and the
 rest of the step was writing, the ledger and the checks. The task's 110-minute reading target was **not met**
-(50 against 110), and the shortfall is recorded rather than padded: twelve requested or named bodies could not
+(58 against 110), and the shortfall is recorded rather than padded: twelve requested or named bodies could not
 be opened at all (three hosts did not answer, three refused with a challenge or 403, one PDF would not parse,
 one file was paywalled, and four pages do not exist), and the clock is the measured one, not an estimate. The
 depth control used is the task's own rule that a body read in under about two minutes counts only if it feeds

@@ -83,8 +83,8 @@ keyed to producer or rank, never a sentence of the message.**
 
 Reading only. Full note with links, quotations and read scope: [GATHER_2274](gather/GATHER_2274.md); receipts in
 `results/gather_2274_20261207/`. **39 source rows, 25 counted information items (of 53 numbered rows), 14 unrun
-ideas**; 16 Tier 1 rows below. Measured wall-clock reading about 50 minutes over two sittings (10:23–10:45 and
-10:52–11:20 UTC); twelve named bodies could not be fetched and are listed in the note with the reason, so the
+ideas**; 16 Tier 1 rows below. Measured wall-clock reading about 58 minutes over two sittings (10:23–10:45 and
+10:52–11:28 UTC); twelve named bodies could not be fetched and are listed in the note with the reason, so the
 brief's 110-minute reading floor was not met and that is recorded, not padded. Nothing was
 run and no eye input was opened, hashed, searched or measured.
 

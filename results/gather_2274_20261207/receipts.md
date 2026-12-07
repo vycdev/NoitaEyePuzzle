@@ -15,14 +15,14 @@ eye input file was opened, hashed, searched or measured.
 | stage 4 (decretals) | ~10:39–10:42 |
 | stage 5 (title/opening/references) | ~10:42–10:45 |
 | first note and fold | ~10:45–10:52 |
-| **continuation**: new bodies in the named places | 10:52–11:10 |
-| classical label, catalogue practice, Murano list | 11:10–11:25 |
-| Mallan, the Graduale index, Holford, MLGB3 | 11:25–11:36 |
-| note, ledger, shortlist, checks | 11:36–12:30 |
+| **continuation**: new bodies in the named places | 10:52–11:05 |
+| classical label, catalogue practice, Murano list | 11:05–11:20 |
+| Mallan, the Graduale index, Holford, MLGB3 | 11:20–11:28 |
+| note, ledger, shortlist, checks | 11:28–11:37 |
 
-Reading measured ≈50 min across 39 source rows in two sittings (10:23–10:45 and 10:52–11:20); writing, folding
-and checks ≈50 min. The first receipt carried estimated stage times; this one records the continuation separately.
-The task's 110-minute reading target was **not met** (50 against 110) and is reported as a shortfall, not padded;
+Reading measured ≈58 min across 39 source rows in two sittings (10:23–10:45 and 10:52–11:28); writing, folding
+and checks ≈45 min. The first receipt carried estimated stage times; this one records the continuation separately.
+The task's 110-minute reading target was **not met** (58 against 110) and is reported as a shortfall, not padded;
 part of the cause is the fetch failures below, and part is that the run moved to writing once the useful bodies
 in the named places had been read.
 
