@@ -40,8 +40,8 @@ foreign procedure-sign list) were found in the same searches. Eleven bodies are 
 
 ## Sources
 
-Read in this step; I can say what each contains. Extracted text lives in `generated/gather_2277/raw/`
-(ignored).
+Read in this step; I can say what each contains. Extracted text lives in `results/gather_2277_20261207/generated/raw/`
+(ignored via `/results/**/generated/`).
 
 | # | Source | Read | What it is |
 |---|---|---|---|
