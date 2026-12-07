@@ -4,7 +4,8 @@ Reading only, 2026-12-07 (lane 1). Start `date -u` **15:02:37 UTC**; a continuat
 **15:35:42 UTC** and read twelve further bodies between 15:36 and 16:03 UTC; a third sitting resumed at
 **16:02:47 UTC** and read eleven further bodies between 16:04 and 16:19 UTC; a fourth sitting resumed at
 **16:20:26 UTC** and read five further bodies between 16:22 and 16:32 UTC; a fifth sitting resumed at
-**16:34:15 UTC** and read two further bodies between 16:35 and 16:41 UTC (see the closing record for the
+**16:34:15 UTC** and read two further bodies between 16:35 and 16:41 UTC; a sixth sitting resumed at
+**16:42:04 UTC** and read three further bodies between 16:43 and 16:50 UTC (see the closing record for the
 corrected times). The sittings stopped short of the brief's
 120-minute floor; the shortfall, its cause and the arithmetic are recorded in the closing section rather
 than padded.
@@ -14,7 +15,7 @@ or the panel counts into a formula. Reading and writing minutes, the refusals an
 closing record.
 
 **Five-line summary (plain English).**
-1. I read fifty-four public descriptions and studies of a document on which the same text is written twice —
+1. I read fifty-seven public descriptions and studies of a document on which the same text is written twice —
    the Greek and Roman double papyri of the Judaean desert, the Roman bronze diploma, the medieval chirograph
    and final concord, the Spanish *carta partida por abc*, a notary's register against its engrossment, the
    split tally, a critical edition of manuscripts that contain one New Testament letter twice, and the case of
@@ -331,7 +332,48 @@ that a duplicated text inside one object can carry a *systematic one-for-one lab
 (the divine name) alongside a single rewritten block and an unchanged frame; a repeat need not be
 noise plus copying slip.
 
-## Stage 0 — duplicate screen (15:02–15:04 UTC)
+## What the sixth sitting added (16:43–16:50 UTC)
+
+The earlier sittings read objects where both copies carry the *whole act*. The sixth sitting read the
+chancery pair where the same act exists in two forms that differ **only in whether it is closed**, and
+one papal entry on a script that stopped being readable.
+
+*A sealed letter and an open letter are two forms of one act, and the difference is closure alone.*
+Letters patent are "a sealed letter granting a right, monopoly, title, or status to an individual",
+and their opposite is letters close: "personal in nature and sealed so that only the recipient can
+read their contents. Letters patent are thus comparable to other kinds of open letter in that their
+audience is wide" (F2281-75). The article adds, honestly, that it "is not clear how the contents of
+letters patent became widely published before collection by the addressee, for example whether they
+were left after sealing by the king for inspection during a certain period by courtiers"; so the open
+form's dissemination may be a *display window*, not a distribution of copies.
+
+*The proof is spent by the act of reading.* Letters close were "delivered folded and sealed, so that
+only the recipient could read their contents"; the cords "were often threaded through the letter to
+keep it folded, with the address written on the dorse (back)"; and "It was necessary to break the seal
+to open and read the letter, and so its arrival with the seal intact showed that it had not been
+intercepted or tampered with. However, once the seal was broken, it could no longer confirm the
+authenticity of the document" (F2281-76). That is the sharpest statement met at this step of *why* an
+open twin has to exist: a closed copy authenticates only while unread, so the copy that is meant to be
+read must be a different piece of writing. The same entry records the survival consequence — from 1204
+copies of English letters close were transcribed onto the Close Rolls, yet "examples of actual letters
+close, as opposed to the recorded copies in the Close Rolls, are extremely rare" — so here the *register*
+outlives the sealed object, the mirror of F2281-35 where the rolled copy was lost inside the pair.
+
+*A formal script can stop being text and become a mark of type.* The Treccani entry on the papal bull
+records that by the end of the sixteenth century the chancery hand "prende una forma così bizzarra ed
+artificiosa, che riesce illeggibile, sì da rendere necessaria l'aggiunta della trascrizione per rendere
+comprensibile il testo" — a script so stylised that it became illegible and a transcription had to be
+added alongside to make the text comprehensible (F2281-77). A writing whose job is to declare the
+document's kind can therefore survive as pure form, exactly the role F2281-11, -57 and -60 give the
+devise; and the transcription beside it is the "readable copy" in its smallest possible form.
+
+**What it changes in the answer.** The answer in short stands, with one addition to *why write it twice*:
+the closed copy's evidence does not merely need a court to open it (F2281-26), it *dies* at the first
+reading (F2281-76). Publicity and authenticity are therefore not two motives among six but two states of
+one object that cannot both be had at once — which is why the open twin is not a convenience copy but the
+only copy that can be read without destroying what it proves.
+
+
 
 Screened `notes/IDEAS.md`, `notes/EYE_FACTS.md`, `notes/GATHER_SHORTLIST.md` and all `notes/gather/*.md` for
 `double document`, `diploma`, `diplomatic`, `charta partita`, `carta partita`, `indenture`, `Babatha`,
@@ -464,13 +506,16 @@ the original. None reads a duplicate written on one object. The corner was open.
 | S2281-52 | *Vienna Convention on the Law of Treaties* (1969), ILC text: <https://legal.un.org/ilc/texts/instruments/english/conventions/1_1_1969.pdf> — Article 33 | The written rule for two authentic texts that differ: equal authority, presumed same meaning, reconcile |
 | S2281-53 | Phil J. Botha, "Psalm 53 in Canonical Perspective", *Old Testament Essays* 26:3 (2013) 583–606: <https://repository.up.ac.za/server/api/core/bitstreams/fd514fea-a02e-4041-9109-67420348bada/content> — the abstract, the survey of positions (pp. 583–584) and the comparison section | A whole psalm written twice inside one roll, and the three editorial verdicts on the pair: corrupt twin, intentional redaction, or separate composition |
 | S2281-54 | Bryan Elliff, "The Role of Orality in the Development of the Doublet Psalms 14 and 53", *Perichoresis* 24.1 (2026): <https://reference-global.com/download/article/10.2478/perc-2026-0002.pdf> — the abstract, the variant table, the Psalm 20 / Papyrus Amherst 63 comparison and the conclusions | A fourth explanation of a divergent duplicate: sound-preserving variants from separate oral performance, with a control pair outside the Psalter |
+| S2281-55 | B. K., A. C. J., "Bolla", *Enciclopedia Italiana* (Treccani, 1930): <https://www.treccani.it/enciclopedia/bolla_(Enciclopedia-Italiana)> — the whole entry | The papal bull: the seal as its name, and the *scrittura bollatica* that became illegible and needed a transcription beside it |
+| S2281-56 | Wikipedia, "Letters patent": <https://en.wikipedia.org/wiki/Letters_patent> — the "Meaning" section | The open letter (patent) and its defined opposite, the sealed letter (close), as two forms of one act |
+| S2281-57 | Wikipedia, "Letters close": <https://en.wikipedia.org/wiki/Letters_close> — the lead, the papal section and the English section | The sealed letter: folded, cords threaded through, address on the dorse, and the seal's proof destroyed by opening |
 
 ## Information (F2281-n)
 
-Seventy-four rows in all (F2281-1 … -74; the running total was miscalled "sixty-one" up to the
+Seventy-seven rows in all (F2281-1 … -77; the running total was miscalled "sixty-one" up to the
 fourth sitting, and the table itself is the count): twenty-nine from the first sitting, seventeen added
 by the second sitting (15:36–16:05 UTC), fifteen by the third (16:04–16:19 UTC), nine by the fourth
-(16:22–16:32 UTC) and four by the fifth (16:35–16:41 UTC), where
+(16:22–16:32 UTC), four by the fifth (16:35–16:41 UTC) and three by the sixth (16:43–16:50 UTC), where
 pairs of one-point passages are merged into single rows. The brief's
 guide of about twenty-five items was already exceeded in the first sitting; the new rows are merged
 rather than split, and no row restates one of the 2278 items kept at the review or F2266-1/F2271-60.
@@ -551,6 +596,9 @@ rather than split, and no row restates one of the 2278 items kept at the review 
 | F2281-72 | S2281-53 | 2026-12-07 | "Psalm 53 is often treated simply as a duplicate of Ps 14 and sometimes also as its more corrupt version"; Kraus "discusses the psalm only once (as Ps 14) and attempts to abstract from the two versions the most probable original text", glossing 53:6 in favour of "the 'simpler and clearer' Ps 14:5"; Hossfeld and Zenger instead "consider Ps 53 to be a separate psalm and the differences ... as intentional redactional changes made to the text of Ps 14" | **Which copy governs is an editorial choice with two live answers** — one text with a corrupt twin, or two compositions — and the choice is not settled by the object, only by the editor's model; contrast F2281-6, where the readable copy restored the lost one and the pair stayed two |
 | F2281-73 | S2281-54 | 2026-12-07 | The "most significant differences between Psalms 14 and 53 are likely due to these psalms' diverging development in distinct contexts of oral performance and liturgical use"; in the divergent block "each of the other consonantal phonetic units with only one exception ... displays a close phonetic rather than graphic correspondence to its counterpart"; control: Psalm 20:8's "some by chariots and some by horses" becomes, in Papyrus Amherst 63, "some by bow and some by spear", a "classic exchange of memory variants" | **A third verdict on a divergent duplicate: performance, not error and not redaction.** The rewritten block keeps its sound and structure and changes its words — divergence can sit in a phonetically equivalent substitute while identity is carried by sound, a possibility no other body read at this step supplied |
 | F2281-74 | S2281-53 | 2026-12-07 | The rewritten block, 14:5–6 // 53:6, is explained not as a slip but as fitted to the psalm's **new place**: Ps 53 is read "in view of its context within the cluster" of Pss 52–55 and "the history of David's persecution by Saul", so the enemy's defeat is recast as a military rout — God casts "crippling, even destroying 'divine terror'" over a hostile camp and scatters their bones | A duplicate's divergent block can be **edited to suit its new neighbours**: the second copy differs precisely where the surrounding material changed, which locates the difference by *position in the new setting*, not by distance from the start or by a careless hand |
+| F2281-75 | S2281-56 | 2026-12-07 | "The opposite of letters patent are letters close (Latin: *litterae clausae*), which are personal in nature and sealed so that only the recipient can read their contents. Letters patent are thus comparable to other kinds of open letter in that their audience is wide." It "is not clear how the contents of letters patent became widely published before collection by the addressee, for example whether they were left after sealing by the king for inspection during a certain period by courtiers in a royal palace" | **One act, two forms, differing only in closure:** the text need not change at all between the open and the closed copy, and the open one's publication may be a *display window* before issue rather than a second writing — an alternative to every model in which the second copy exists as a separate document |
+| F2281-76 | S2281-57 | 2026-12-07 | Letters close were "delivered folded and sealed, so that only the recipient could read their contents"; the cords "were often threaded through the letter to keep it folded, with the address written on the dorse (back) of the document (endorsed) for the entrusted deliverers to read"; "It was necessary to break the seal to open and read the letter, and so its arrival with the seal intact showed that it had not been intercepted or tampered with. However, once the seal was broken, it could no longer confirm the authenticity of the document." From 1204 copies were transcribed onto the Close Rolls, yet "examples of actual letters close, as opposed to the recorded copies in the Close Rolls, are extremely rare" | **The proof is spent by the act of reading:** the sealed copy authenticates only while unread, so the readable copy *must* be a different piece of writing — the strongest documented reason for an open twin; and the address on the dorse is a field the closed copy carries on the outside while the text is inside, the physical counterpart of a head that is not part of the body |
+| F2281-77 | S2281-55 | 2026-12-07 | By the end of the sixteenth century the papal chancery hand "prende una forma così bizzarra ed artificiosa, che riesce illeggibile, sì da rendere necessaria l'aggiunta della trascrizione per rendere comprensibile il testo" (it became illegible, so a transcription had to be added beside it); abolished by Leo XIII in 1878 | **A formal script can stop being text and become a mark of type**, with a plain transcription supplied beside it: the limiting case of a devise, and a real object where one writing declares the kind and another carries the reading |
 
 ## Ideas (I2281-n, all unrun)
 
@@ -729,3 +777,31 @@ carried by I2281-6; I2256-15 stays in the ledger unrun with this pointer, not re
   `results/gather_2281_20261207/generated/s5/`, with `scratch_manifest_s5.json`. Nothing was deleted this
   sitting (the s5 files are kept because every quotation can be re-checked there); the step's total scratch is
   about 9 MB, far below 1 GiB. Nothing large was downloaded.
+
+### Sixth sitting (resumed 16:42:04 UTC; reading closed 16:50, before the 16:52 stop)
+
+- Prior state read first (16:42–16:43): this note, `git log -3`, `results/gather_2281_20261207/` and the
+  lane-1 lines of `~/eyeloop/RESEARCH_STATE.md` (the lane-1 "not yet visited" line names a notarial
+  *instrumentum* in two copies or a second double-document archive). No source already listed was re-read.
+- **Reading 16:43–16:50 UTC (about 7 min), three bodies, all new:** the Treccani entry on the papal bull
+  (the *scrittura bollatica*); Wikipedia's "Letters patent" (the "Meaning" section); Wikipedia's "Letters
+  close" (the lead, the papal section, the English section). The chancery pair was chosen because it is the
+  one described object where the same act is issued sealed and open with the text unchanged, which none of
+  the fifty-four earlier bodies gave.
+- **Measured reading, sixth sitting: about 7 minutes.** Step total **about 73 minutes** (20 + 22 + 11 + 10 + 6 + 7,
+  rounded down). The brief's 120-minute floor is still not met, and the reason is the continuation rule
+  itself: it fixed 110 minutes from 15:02 as the outside limit, and this session could read only between
+  16:43 and that limit. The shortfall is recorded, not padded.
+- **Measured writing, sixth sitting:** 16:50–17:05 UTC for the new section, three source rows, three
+  information rows, the counts correction (seventy-four → seventy-seven) and this record, plus the receipts.
+  Step total writing about 85 minutes.
+- **Ledger duty, fifth instalment:** nothing to fold — 2277, 2278 and 2279 folded; 2280's pending file stays
+  unfolded until its journal review row appears. `notes/IDEAS.md` already carries this step's twelve rows and
+  the five-sentence daily summary; this sitting added **no idea** (the chancery pair sharpens the *reason* for
+  a duplicate, which F2281-68 and I2281-8 already cover, and the "proof spent by reading" prediction would
+  restate I2281-2's side-asymmetry and I2281-5's position test). The shortlist was not re-ranked: none of this
+  step's rows is accepted yet.
+- Scratch: `results/gather_2281_20261207/generated/s6/` holds three fetched pages (175 KB, 240 KB, 168 KB)
+  and their extracted texts, with `scratch_manifest_s6.json`; the step's total scratch is about 9.6 MB. Nothing
+  was deleted this sitting; nothing near 1 GiB was downloaded.
+
