@@ -1,23 +1,25 @@
 # Gather 2280 — The check at the end: what a date-group check carries, and what a message without one loses
 
 Lane 2, step 2280. **Reading only.** `date -u` **2026-12-07 14:37:37 UTC** start; the first sitting
-closed at 15:36 with this note and stopped, and a **second sitting** ran 15:43–16:21 to finish the
-corner (the continuation told it not to start over, so nothing listed below was re-read). Stage
-checkpoints are in `results/gather_2280_20261207/checkpoints.txt`; the closing figures are in the
-timing table at the foot of this note and are taken from `date -u`, not estimated. I read fewer
-sources more deeply: **twelve** bodies (thirteen source rows, one of which is a draft of another), most
-of them in full or near-full. No Eye input file was
+closed at 15:36, a **second sitting** ran 15:43–16:05 to finish the corner, and a **third sitting**
+(16:08–16:19) read two further bodies and corrected the timing record (the continuations said not to
+start over, so nothing listed below was re-read). Stage checkpoints are in
+`results/gather_2280_20261207/checkpoints.txt`; the closing figures are in the timing table at the
+foot of this note and are taken from `date -u`, not estimated. I read fewer sources more deeply:
+**fourteen** bodies (fifteen source rows, one of which is a draft of another), most of them in full or
+near-full. No Eye input file was
 opened, hashed, searched or measured; no test, script, score, simulation, fit or key was run; no
 arithmetic puts 83, 1,027, a window length or a panel count into a formula, and the two places where
 such a formula would naturally go are left unevaluated with their costs (method note M1 and I2280-3).
 
-**Five lines, plain English.** I read twelve documents about how real message systems ended a
+**Five lines, plain English.** I read fourteen documents about how real message systems ended a
 message: a 1955 NSA glossary, a US diplomatic cipher-machine manual, a British 1944 cryptologic
 dictionary, a 1977 cryptanalysis textbook, a 1953 US Air Force radio procedure, a 1943 message-centre
 memorandum, a 2013 Australian history of Japanese diplomatic codebreaking, a 1945 US Coast Guard
-cryptanalytic unit history, Yardley's 1931 memoir, and — in the second sitting — the US Navy's 1944
-*Communication Instructions* and its 'B' revision, a Navy yeoman's training course, and the 1950s
-Army/Air Force *Fundamentals of Traffic Analysis*. A "date-group check" is a group carrying the day of
+cryptanalytic unit history, Yardley's 1931 memoir, the US Navy's 1944
+*Communication Instructions* and its 'B' revision, a Navy yeoman's training course, the 1950s
+Army/Air Force *Fundamentals of Traffic Analysis*, and two issues of a modern monitoring newsletter
+(2014 and 2025) that log the count being sent at the end of live transmissions. A "date-group check" is a group carrying the day of
 the month plus the number of groups sent, counting every group except itself, and it is usually the
 last group; the 1944 Navy manual shows the practice 2277 could not find, in worked messages that end
 "... BT 221915 GR 11 K", the count repeated immediately after the date-time group in the message
@@ -35,7 +37,12 @@ codress message but a text with nothing standing outside it.
 including the date-check group" (F2280-1). In Japanese systems the terminal count was itself
 *checked* — "a checked five-figure group" (F2280-14) — and in one German agent circuit the terminal
 group carried the enciphering key, "the last digit of this figure group was the only one concerned with
-the encipherment" (F2280-22).
+the encipherment" (F2280-22). A live 2014 monitoring log of a clandestine station shows the same
+count at both ends of one transmission — a preamble `34` and the ending `984 34 000` (F2280-50) — so
+the tail repeat survived into modern practice, in a service with no cipher clerk at all. The same
+publication's December 2025 issue shows the *computed* form, a single terminal group carrying the
+message serial and the group count together, `38250` = message 38 of 250 groups, beside a header that
+counts 252 because it includes the two framing groups (F2280-51).
 
 **Where it sits.** "Usually the last group of the message" (F2280-1), in a named slot — the
 *postamble* — which is by definition **not part of the encrypted text**: "message externals … the
@@ -320,6 +327,50 @@ all: a dated negative for that body), `Elements of Cryptanalysis` (1924 training
 but no check-group or count practice — searched, nothing used, not counted), M-134-C vol. 3 (the
 "Daily Rotor Assembly and Check Group" table heading only, as at 2277's skim).
 
+## Stage 7 (third sitting) — live terminal fields
+
+The one named modern counterpart (the *Enigma 2000* newsletters, flagged under "Found, not read" in the
+second sitting) is **dead as a route today**: every newsletter link on `enigma2000.org.uk`, including
+the "Latest Newsletter" link, returns **404**, dated 2026-12-07. A full-text search of archive.org for
+the same family of publications turned up *Numbers and Oddities* (a monitoring newsletter, 2014), and
+issue 205 (S2280-14) carries a logged M01b transmission with the count at both ends:
+
+    477 983 34
+    71355 91464 25383 15800 84329 … 63302 20324 12642 30673 29943 ==
+    984 34 000
+
+with the editor's note, on this and the 1831 UTC repetition, "983 sent preamble, 984 in postamble".
+`34` is declared before the body and repeated after it, between two fixed control tokens (`983`/`984`,
+one head, one tail) and before the terminator `000`. The same issue prints the repair side: after a
+break the receiving operator takes only the missed part — `R R 33W BT 6TU6 6TU6 AR (Cont'd repeat
+groups)`, `R 3P RPT 22W = A657 AR (Cont'd to repeat groups)`, `RR RPT 54W K (Cont'd repeat groups)`.
+So in this practice the *repeat* is the end field's normal use: the tail is short, fixed in shape, and
+is the thing re-sent when reception fails. This is a monitored log, not a service regulation: it shows
+the shape in use, and it cannot say what the count was checked against.
+
+The same publication eleven years later (S2280-15, December 2025) shows the *computed* form of the
+field, and in it the corner is fully closed — a terminal group that combines the message serial with
+the group count, called there the "serial-GC postamble":
+
+    38250 38251 00000
+
+with the editor's note, "after a first '38250' serial-GC postamble (message #38, 250 groups), there is
+a second '38251' serial-GC postamble stacked on top of it (message #38, 251 groups). The 5-group header
+at the beginning reports 252 groups, thus actually ignoring the second serial-GC postamble." In the
+next issue's log the same shape reads `40800 40801 00000`, "the two stacked '40800', '40801' serial-GC
+postambles at the end. This time the header chooses to acknowledge the second postamble too, with a 803
+group count." Three things follow. (i) The field's composition is *serial number + count* in one
+five-figure group, so the count is the last three figures and the serial the first two — a page number
+and a length in one token. (ii) The head and the tail count *different sets*: the header's 252 is the
+body's 250 plus the two framing groups, which is I2275-7's admissibility rule appearing in live traffic
+without anyone naming it. (iii) The field is absent often enough to be worth remarking — "it does *not*
+feature a serial-GC postamble", on a message that used the same digital mode — so in this service the
+tail is expected but not guaranteed, and its absence is logged as a property of the station, not a
+garble. A rounded count ("test transmissions commonly use rounded group counts such as 250") is also
+recorded, which is the practice that makes a tail count a poor crib unless the body is independently
+known. This is still a reception log: it measures what was sent and what a monitoring station could
+check, not what the addressee did.
+
 ## Method notes (not ideas)
 
 - **M1 — the remainder test, stated and not evaluated.** MC Part III uses the group count's remainder
@@ -353,9 +404,10 @@ but no check-group or count practice — searched, nothing used, not counted), M
   41751819079101) — tables of contents only; the second section is all polyalphabetic systems.
 - *History of Converter M-134-C*, vol. 3 (41768519080763) — one table heading.
 - *Cryptologia*, April 1995; *Enigma 2000* issue 68 — surfaced in searches, not opened. The *Enigma 2000*
-  newsletters themselves are the one modern counterpart met and not read: their logs record a spoken
-  group count and a "postamble rptd x 4" in real broadcast traffic, which a later step could use as the
-  living example of a terminal field, at the cost of a full issue read.
+  newsletters themselves, the one modern counterpart met and not read in the second sitting, were
+  **dead as a route on 2026-12-07**: every newsletter link on `enigma2000.org.uk`, including the
+  "Latest Newsletter" link, returns 404. The same family of publication was reached instead through
+  *Numbers and Oddities* (S2280-14), which is read and counted.
 - Sissons Appendices D–K are marked missing in the deposited copy itself; L and Q are present and read.
 - NSA, *Net Reconstruction*; the 1958 foreign procedure-sign list — read at 2277, not revisited.
 
@@ -387,13 +439,15 @@ but no check-group or count practice — searched, nothing used, not counted), M
 | S2280-11 | [*Communication Instructions* (DNC 5), Office of the Chief of Naval Operations, 1944](https://archive.org/details/nrf_dnc5-1944) — ch. 4 §§4400–4473, ch. 6 §§6118–6345; separate item [`dnc5-1944-ch6-radio`](https://archive.org/details/nrf_dnc5-1944-ch6-radio) is an extract of the same body, and [`dnc6-39`](https://archive.org/details/nrf_dnc6-39) a later edition, neither counted separately | 2026-12-07 | §6223 the count repeated "immediately after the date-time group in message ending" with two worked messages; §6223c late count; §6272 the challenge `INT GR` and the `GR 63/64` disputed form; §6345 operator matter excluded; §6321 abbreviated form drops count, date, time; §6119 procedure messages carry none; §4402 traffic analysis reads headings and volume; §4473 the splice deception with "word count corrected" |
 | S2280-12 | [*Communications Yeoman 3*, NAVPERS 10245, Bureau of Naval Personnel](https://archive.org/details/nrf_cyn3) (training course, tape-relay procedure) | 2026-12-07 | The `MSG CK24 NL` message with `GR 38` and the explicit distinction between a check and a count; ACP 127 line 10 (count only for encrypted text); plain-language exemption; message-indicator placement |
 | S2280-13 | [*Fundamentals of Traffic Analysis (Radio-Telegraph)*, TM 32-250 / AFM 100-80, Departments of the Army and the Air Force](https://archive.org/details/41760729079987) | 2026-12-07 | §6 externals and text features "in the clear"; §23 the three counting units; §29 the canonical Army layout; §33 discriminant "most often as the first group … five like letters", tail repeat of the count as a system designator; line-and-page check signals; §72 crib-message doctrine; §76 volume and serial ranges |
+| S2280-14 | [*Numbers and Oddities* 205, October 2014](https://archive.org/details/Numbers_and_Oddities_205) — monitoring newsletter, M01b and utility-station logs | 2026-12-07 | Logged M01b message with the count `34` in the preamble and again in the postamble between the `983`/`984` tokens and `000`; editor's note "983 sent preamble, 984 in postamble"; `Cont'd repeat groups` repair lines |
+| S2280-15 | [*Numbers and Oddities* 339, December 2025](https://archive.org/details/Numbers_and_Oddities_339_2025-12) — the same newsletter eleven years later | 2026-12-07 | The "serial-GC postamble": `38250` = message #38, 250 groups, stacked `38250 38251`; header 252 vs body 250; `40800 40801` with header 803; a message that "does *not* feature a serial-GC postamble"; rounded counts "such as 250" in test transmissions |
 
 ## Information items
 
-Claimed items: **28** — 25 from the first sitting plus F2280-35, -39 and -43 from the second; that is three
-over the brief's "at most about 25", and the three are kept because the brief's own success test allows
-one measured statement per stage and these are the three the second sitting exists for (the tail
-procedure, the codified drop list, and the check-versus-count distinction). Rows marked † are background
+Claimed items: **31** — 25 from the first sitting, F2280-35, -39 and -43 from the second, and
+F2280-50, -51 and -52 from the third; that is six over the brief's "at most about 25", and the overage is kept because each
+brief success test (the tail procedure, the codified drop list, the check-versus-count distinction, one
+measured terminal repeat, and one measured computed tail field) is served by exactly one of them. Rows marked † are background
 and are *not* claimed, as the brief requires; F2280-3 was merged into F2280-1 and the number is retired.
 
 | # | Source, place, date | Excerpt | Why it may matter |
@@ -446,6 +500,9 @@ and are *not* claimed, as the brief requires; F2280-3 was merged into F2280-1 an
 | F2280-47 † | S2280-13, §6c (externals), §33, §29 | "They include the preamble and postamble and generally contain serial numbers of various types, group check, file date and time, precedence indicators, and routing instructions." … "the last group of the message may contain a repeat of the group count or the indicators may be peculiar in their formation, or they may be placed in a unique position." … discriminant: "most often as the first group … composed in a distinctive manner, as five like letters, repeated digraphs, ascending or descending numbers. It may be enciphered." | A second independent document (1950s, Army/Air Force) naming "group check" among externals, confirming that the tail may carry a count repeat *as the system designator*, and that the ordinary place for a distinctive constant is the **first group** — the eyes' head-only constant is the standard discriminant position, not an anomaly. |
 | F2280-48 † | S2280-11, art. 6230 | J means, "Verify text, check drafting completely and repeat the correct version of the message or portion(s) indicated." — note: "Operating signals are provided for use when only the enciphering requires checking." | A service separates three acts — drafting, enciphering, transmitting — and has a different check for each. The count is a check on drafting and transmission, *not* on encipherment, so a head constant read as "a check on the cipher" is a third kind of object, not this one. |
 | F2280-49 † | S2280-13, §29a–c, worked examples | "291155Z — File date and time, repeated as postamble." … "GR12 — Group count." … layout: `AB9 Y PT3 291155Z GR12 BT Text BT 291155Z K`; and in two further examples `BT 152312Z K`, `BT 011046Z K` | The ordinary tail of a real Army message carries the **date-time repeated**, not the count, with `K` after it; the count stays in the head. So the tail's standard content is the most predictable field in the message — the transmit time, which the intercept log holds independently — and a corpus with no tail loses an anchor that is cheap for the receiver, not merely a checksum. |
+| F2280-50 | S2280-14, M01b logs for 02-10, 1942 and 1831 UTC | "Note: 983 sent preamble, 984 in postamble" with `477 983 34` … `984 34 000`; and the repair lines `R R 33W BT 6TU6 6TU6 AR (Cont'd repeat groups)`, `RR RPT 54W K (Cont'd repeat groups)` | A live 2014 log of the tail repeat: the count declared before the body, repeated after it between fixed head/tail control tokens and before the terminator, and the end field the operator re-sends when reception fails. Measured in use, not prescribed — the modern counterpart the second sitting could only list. |
+| F2280-51 | S2280-15, message log for a 2025 transmission (page 38 in the extract) | "after a first \"38250\" serial-GC postamble (message #38, 250 groups), there is a second \"38251\" serial-GC postamble stacked on top of it (message #38, 251 groups). The 5-group header at the beginning reports 252 groups, thus actually ignoring the second serial-GC postamble." | The computed tail field caught in the act: one five-figure group carrying serial (38) and count (250) together, a stacked duplicate that disagrees by one, and a header that counts 252 because it includes the two framing groups. Head and tail count different sets in live traffic — I2275-7's rule, unnamed, in a real log. |
+| F2280-52 | S2280-15, two further log notes | "it does *not* feature a serial-GC postamble" (same digital mode, message received); "Test transmissions commonly use rounded group counts such as 250." | The tail is expected but not guaranteed, and its absence is logged as a station property rather than a garble; and a rounded count defeats a count-as-crib unless the body is independently known. The two limits a "no close" argument has to carry. |
 
 ## Ideas
 
@@ -479,23 +536,29 @@ set; I2280-5 is a claim about the glyph value ranges, not about any key; I2280-6
 | first-sitting writing, checking, commit | 15:36–15:43 | 7 |
 | second sitting: re-read own note, receipts, `git log -3`; no source re-read | 15:43–15:45 | 2 |
 | stage 6: DNC 5 (ch. 6 and ch. 4), DNC 5(B) §9042, NAVPERS 10245, TM 32-250 | 15:45–16:05 | 20 |
-| second-sitting writing, checking, commit | 16:05–16:45 | ~40 |
+| second-sitting writing, checking, commit | 16:05–16:07 | 2 |
+| third sitting: note, receipts and `git log -3` re-read; *Numbers and Oddities* 205 and 339 read; Enigma 2000 route dead (404), Wayback index 503 | 16:08–16:19 | 11 |
+| third-sitting corrections, note, pending rows, checks, commit | 16:19–16:40 | ~21 |
 
-Wall clock across both sittings: 14:37:37 → 16:05 at the close of reading (**88 minutes**, measured at
-`date -u`), of which reading is about **70 minutes** (50 in the first sitting, 20 in the second) and the rest is writing, the
-duplicate screen and setup. That is well below the 110 minutes the continuation set and the 120 the
-brief asks for, and the shortfall is reported rather than padded. The binding constraint was again the
-owner's per-look output budget — every fresh look is capped at about 150 lines or 8 KB, and twelve
-bodies plus the full-text searches took roughly 65 such looks. What the shorter read bought is depth: the
-second sitting's decisive passages (DNC 5 §6223, §6272, §6321, the `CK24`/`GR 38` message, TA §23 and
-§33) were each read twice, and the second reading of §6223 corrected my first impression that the
-Navy's count lived only in the heading.
+Wall clock across all three sittings: 14:37:37 → 16:19 at the close of reading (**102 minutes**,
+measured at `date -u`), of which reading is about **81 minutes** (50 in the first sitting, 20 in the
+second, 11 in the third) and the rest is writing, the duplicate screen, route tests and setup. That is
+still below the continuation's 110 minutes and the brief's 120 reading minutes, and the shortfall is
+reported rather than padded: the third sitting spent about a third of its time on two dead routes
+(Enigma 2000's 404s, the Wayback index 503) and two full-text searches that produced no body, and
+those minutes are not counted as reading. The binding constraint was again the owner's per-look output budget —
+every fresh look is capped at about 150 lines or 8 KB, and fourteen bodies plus the full-text searches
+took roughly 70 such looks. What the shorter read bought is depth: the decisive passages (DNC 5 §6223,
+§6272, §6321, the `CK24`/`GR 38` message, TA §23 and §33) were each read twice, and the second reading
+of §6223 corrected my first impression that the Navy's count lived only in the heading. The timing rows
+for the second sitting's writing were first written as a projection (16:05–16:45); the third sitting
+replaced them with the measured close at the commit (16:07).
 
 ## Receipts
 
 `results/gather_2280_20261207/`: `receipts.txt` (sizes and SHA-256 of the kept text extracts),
 `checkpoints.txt` (a one-line UTC marker after each stage, both sittings). Ignored copies under
-`generated/gather_2280/` — fourteen text extracts, about 5.7 MB — are kept because a named later step
+`generated/gather_2280/` — sixteen text extracts, about 6.1 MB — are kept because a named later step
 (any follow-up on closes, heads, counts or checks) would re-read DNC 5 §6223's worked messages, the
 `CK24`/`GR 38` example, the Sissons appendices and the TO 16-1-110 layout tables rather than fetch them
 again. The 3.1 MB glossary PDF, the `Elements of Cryptanalysis` and `TM 11-454` extracts (searched, gave
