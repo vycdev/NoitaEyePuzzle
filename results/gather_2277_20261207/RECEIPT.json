@@ -3,21 +3,21 @@
  "lane": 2,
  "task": "head-only field: procedure position/coverage and a measured traffic-analysis case",
  "start_utc": "2026-12-07T12:33:06Z",
- "close_utc": "2026-12-07T14:05:00Z",
+ "close_utc": "2026-12-07T14:20:00Z",
  "mode": "reading only",
  "counts": {
-  "sources_read": 19,
+  "sources_read": 20,
   "information_items": 25,
-  "ideas": 11,
+  "ideas": 13,
   "tests_run": 0,
   "arithmetic_at_83_1027_run": 0,
   "eye_input_files_opened": 0
  },
  "reading_minutes": {
-  "reported": 80,
+  "reported": 90,
   "brief_floor": 120,
   "met": false,
-  "reason": "sitting 3 read lane 2's own next corner (new bodies S2277-18 WMO GTS manual and S2277-19 NWS message-management white paper, plus a deeper second pass) because every brief-named place was already read in sittings 1-2; 40 minutes below the first floor, reported not padded"
+  "reason": "sittings 3-4 read lane 2's own next corner because every brief-named place was already read in sittings 1-2: the WMO GTS manual and NWS white paper (class-constrained first slot, one-use rule) and the ARRL NTS message-format/voice chapters (the one body-derived head field in daily use, class letter in the same slot, append-only repair, open-loop admission); still 30 minutes below the 120-minute floor, reported not padded; no measured account of a tail-position check group was found"
  },
  "sources": [
   {
@@ -124,6 +124,15 @@
    "bytes": 478569,
    "what": "WMO Message Management for Dissemination Services, NWS white paper, June 2015 (31 pp)",
    "sha256": "22594bcffd49d77e981beffcf1afcfa167566a7b1bd2793d2d9ed6e2e3376ad2"
+  },
+  {
+   "id": "S2277-20",
+   "url": "https://www.k8lgn.com/uploads/1/4/4/2/144230043/message_insructions.pdf",
+   "also": "https://www.arrl.org/files/file/Public%20Service/MPG204A.pdf",
+   "bytes": 292969,
+   "what": "ARRL NTS Methods and Practices Guidelines ch.1 Message Format (33 pp) and ch.2 Sending on Voice (102 pp); one publication, two chapters, counted once",
+   "sha256": "9fbd5a54de332bed4fd00c4e3dd5a846ba0780bef0d981ff37c5c7673c24b7f5",
+   "edition_note": "mirror of W3YVQ ch.1 plus arrl.org ch.2"
   }
  ],
  "refusals": [
@@ -338,17 +347,33 @@
    "file": "ta_history.txt",
    "bytes": 84957,
    "sha256": "06b1bc29cfe018cf6837592563e6d22415ecd3b2911033dce2ab04a8b4cb4f34"
+  },
+  {
+   "file": "nts_msgfmt.pdf",
+   "bytes": 101027,
+   "sha256": "9fbd5a54de332bed4fd00c4e3dd5a846ba0780bef0d981ff37c5c7673c24b7f5"
+  },
+  {
+   "file": "nts_msgfmt.txt",
+   "bytes": 57426,
+   "sha256": "cb16391fd9359c6dfc843234ecff1b1b961d53c574062cf017c9c2bc92b2e983"
+  },
+  {
+   "file": "nts_voice.pdf",
+   "bytes": 191942,
+   "sha256": "30a7813f85c53236d436cc6965a35b4022f000f84122130254f3dd4f3959d52c"
+  },
+  {
+   "file": "nts_voice.txt",
+   "bytes": 140962,
+   "sha256": "f65b1f264d749f78260d3f9b488e8fff48cc862992348dfe343f314f6cdaf842"
   }
  ],
  "fetched_bytes_total": 39352348,
- "note_file": {
-  "path": "notes/gather/GATHER_2277.md",
-  "bytes": 36548,
-  "sha256": "d9711872654ed5083b00a4da15bf2f3b93b5980a135d5d9ce19dd81640866bc3"
- },
+ "note_file": "notes/gather/GATHER_2277.md",
  "scratch": {
   "dir": "results/gather_2277_20261207/generated/raw",
-  "bytes": 39352348,
+  "bytes": 106458734,
   "ignored_by": ".gitignore:/results/**/generated/",
   "under_1GiB": true,
   "deleted": [],
@@ -400,6 +425,16 @@
      "note": "returned a 9771-byte GIF placeholder, not a form"
     }
    ]
+  },
+  {
+   "start_utc": "2026-12-07T14:04:37Z",
+   "close_utc": "2026-12-07T14:20:00Z",
+   "reading_minutes": 11,
+   "read": [
+    "S2277-20"
+   ],
+   "items_added": 1,
+   "ideas_added": 2
   }
  ],
  "discarded": [
@@ -723,7 +758,7 @@
   }
  ],
  "merges": {
-  "note": "information table held at the 25-item cap by merging earlier rows",
+  "note": "information table held at the 25-item cap by merging earlier rows; fourth sitting folded F2277-27 into F2277-18 and added F2277-35",
   "merged_into": {
    "F2277-4": "F2277-3",
    "F2277-5": "F2277-1",
@@ -733,7 +768,8 @@
    "F2277-16": "F2277-12",
    "F2277-22": "F2277-21",
    "F2277-2": "F2277-28",
-   "F2277-13": "F2277-30"
+   "F2277-13": "F2277-30",
+   "F2277-27": "F2277-18"
   },
   "backup": "results/gather_2277_20261207/session1_note_backup.md"
  }
