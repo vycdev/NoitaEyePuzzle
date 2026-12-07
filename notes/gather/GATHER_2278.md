@@ -1,17 +1,19 @@
 # Step 2278 — A filed copy against the original: what a chancery register keeps of the letter it records
 
 Reading only, 2026-12-07 (lane 1). Start `date -u` **12:41:20 UTC**; the first sitting closed at **13:45 UTC**;
-the continuation ran **13:46–14:48 UTC**; the step closed at **15:38 UTC**. Measured reading is about **127
-minutes** across the two sittings (64 + 63), meeting the brief's 120-minute floor. The first sitting completed
+the continuation ran **13:46–14:18 UTC**; the step closed at **14:25 UTC**. Measured reading is about **96
+minutes** across the two sittings (64 + 32) — below the brief's 120-minute floor and below the continuation's
+110-minute mark; the shortfall is recorded, not padded. The first sitting completed
 the six stages (Savill's article entire; the ÖAW fragment's introduction, apparatus and specimen letters;
 Heckel's chapters i–v and the Exkurs; Lea's formulary text and large parts of its long introduction; the
 Plumpton introduction and six letters; Wiedemann's legate sections; the Fordham note entire); the second read
-two further bodies (Ottenthal's papal chancery rules and the Worcester priory letter book) in full at the
-introduction/rule level. No
+six further bodies (Ottenthal's papal chancery rules; the Worcester priory letter book; the Worcester Sede
+Vacante and Giffard register introductions; Gabriel Harvey's letter book; and the Worcester Priory register)
+at the introduction and specimen-entry level. No
 eye input file was opened, hashed, searched or measured; no test, script, score, simulation, fit or key;
 no arithmetic at 83, 1,027, the window lengths or the panel counts.
 
-**Counts for the journal line: 9 sources read (8 counted), 35 information items, 7 ideas.** Five further
+**Counts for the journal line: 13 sources read (12 counted), 50 information items, 8 ideas.** Five further
 bodies were refused or unavailable, each with a dated reason, and are listed as found-not-read.
 
 The corner this step was given: step 2274's F2274-59 said a chancery register abbreviates or drops the
@@ -30,7 +32,10 @@ breaking it: it keeps the greeting — one constant word, `Salutem`, at the head
 to `Salutem etc.` — because that greeting was *sent* with the letter; the book's own name for each letter
 ("Deprecatoria", "Lamentatio super mortem Prelati", `Littera amicabilis bene dictata`) sits in the margin, not
 in the text. So a head that survives in all nine tells us the head travelled with the letters; it cannot have
-been added by the filing clerk, who wrote his labels beside the text.
+been added by the filing clerk, who wrote his labels beside the text. The Worcester registers add two
+cautions — the heading there can be a content summary rather than an address (F2278-38), and a filed copy can
+be altered after entry (F2278-39) — so a file's text may differ from the sent text for reasons other than
+abbreviation; but neither practice yields one identical head across nine differing texts.
 
 ---
 
@@ -279,12 +284,13 @@ Found, not read (each refused or unavailable, none counted):
 
 ---
 
-## Continuation sitting — two further bodies (13:46–14:48 UTC)
+## Continuation sitting — six further bodies (13:46–14:18 UTC)
 
 The brief's own order for a continuation is: the named places not yet in the note, then lane 1's not-yet-visited
 line, then the best references met. Stage 1's Savill and Stages 2–5 were already in the note, so this sitting
 took lane 1's named line — "one letter-book line with a measured variant rate between copies, or a chancery's
-own rule for what a register entry must contain" — and found both.
+own rule for what a register entry must contain" — and found both; it then followed the letter book's own
+companions, the two registers of the same diocese.
 
 **A chancery's own rule (S2278-8).** Ottenthal's edition of the *Regulae cancellariae apostolicae* (John XXII to
 Nicholas V) prints the rules themselves, not a description of them, and its long introduction reconstructs the
@@ -329,11 +335,76 @@ counter-case that makes the rule precise:
   entry is marked "[Formula only.]", and after four more the editor notes "[The above four letters appear to be
   mere formulas.]".
 
+**The same house's registers (S2278-10, -11).** Following the Worcester book led to the two registers of the same
+diocese, edited by the same scholar. They sharpen the file's character:
+
+- **The unit can be a period, not a document.** The Sede Vacante register "contains an account of all that took
+  place from the death of one Bishop to the enthronization of his successor"; its entries "are made in the
+  Register without regard to order, and although mainly inserted chronologically, are yet not always so"; and
+  "everything seems to have been entered, although strictly some of it did not properly relate to the
+  jurisdiction of the Prior" — the file is broader than its remit, because its remit is the event.
+- **The heading can be a content summary.** A marginal heading quoted by the editor reads "Letters of the Dean of
+  London by which it appears that the Abbots of Gloucestr' and Tewkesbury are excommunicated because they did not
+  admit the Prior in his visitation"; and a repeat is entered as "Similar letter relating to a like cause …
+  Same date." — summary, not address, and repetition by reference.
+- **A filed copy can be doctored.** Of the papal letter refusing the Worcester elect: "The sentence in the letter
+  to the Prior of Worcester stating why it was so has been very carefully erased in the Register." The file is
+  not a neutral copy; an entry can be altered after it was made.
+- **The register is the act's journal.** Stubbs, quoted in the Giffard introduction: "Every Bishop kept, and still
+  keeps, a register of all his official acts"; the registers are "the official journals of the Bishops of all
+  their Episcopal acts during the time they held the See", to which are added "for the sake of convenience of
+  reference copies of a number of documents which were important either as shewing the cause or the authority for
+  any action of the Bishop". And the file's shape follows the man: "If he took an active part in public business
+  the register contains one class of entries, if he confined himself to his Diocese … this class of entries
+  disappears."
+- **The modern calendar repeats the file's judgement.** The 1902 editor states his own rule: "Every entry is
+  described; of the more important, or those that are deemed the more important, the substance is given … it only
+  purports to be a Kalendar, not a transcript."
+
+**A personal letter book (S2278-12).** Gabriel Harvey's letter book (Camden Society, 1884) is the same animal
+kept for oneself rather than for an office:
+
+- **Three kinds of copy in one volume.** Fair copies of 25 letters (8 on the M.A. dispute of 1573, 17 on the
+  law lectureship), "written in a very neat legible hand"; drafts of verses and of the Spenser correspondence
+  "scribbled in an almost illegible and undecipherable scrawl"; and a "noble man's suit" in the fair hand —
+  the whole in Harvey's own hand, "though in several different styles".
+- **A file may hold letters never sent.** "Whether these letters ever really passed between the friends, or
+  whether they are the mere creatures of Harvey's imagination, it is now quite impossible to decide"; and these
+  drafts "have never been printed before in their entirety".
+- **Damage, and the heading that outlives its text.** The pages "have been, at some time or other, hopelessly
+  transposed", and "four leaves have been very neatly cut out"; the lost matter is known "by reason of a
+  marginal note written on the preceding page, and evidently intended to form the heading of the first of the
+  excised leaves."
+- **The same letter twice, once abbreviated.** "This letter is undated. It occurs again in an abbreviated form
+  on page 182"; "The Verlayes are now missing altogether from the volume"; "The Dialogue is evidently imperfect
+  between pages 96 and 97."
+- **The file's own name is a summary, and the address can be a pen-name.** The heading reads "To his very
+  unfrendly frende that procurid ye edition of his so slender and extemporall devises", while the letter itself
+  opens "Magnifico Signor Benevolo" — so the book's name for the letter and the letter's own address are two
+  different things.
+
+**A register that is also a form book (S2278-13).** The Worcester Priory register (ed. Hale, Camden, 1865) is
+the third kind of book in the same archive:
+
+- **One volume, many genres.** It "contains documents of many kinds": public acts (Magna Carta, the Forest
+  Charter, the Provisions of Merton), "Precedents of forms to be observed upon the vacancy of a Bishopric",
+  royal, episcopal and private charters, plea records, and a "Descriptive Rental".
+- **The file as an unfilled form.** The rental leaves "the space left for" each quarter's amount, and "there is
+  scarcely an instance in which the amount received from the manor in each quarter of the year has been
+  inserted in the space left for it."
+- **The sender is what a house abbreviates.** In the letter book the outgoing letter to the king writes the
+  royal style in full ("Excellentissimo principum … domino suo E. Dei gratia regi Anglorum") but cuts the
+  writer to "Frater W. etc." — in the house's own book the sender is the constant, and the addressee is the
+  part written out.
+
 **What this sitting changes.** The chancery rule confirms that a register entry is made *as part of issuing*,
-so it is not a later transcription that could drop a head by accident; and the Worcester book shows what a file
-does when it keeps the greeting: it keeps it because the greeting was sent, abbreviates it once it is routine,
-and puts its own label in the margin. The eyes' constant head therefore reads as something the nine letters
-carried, not something a clerk wrote around them.
+so it is not a later transcription that could drop a head by accident; the Worcester book shows what a file does
+when it keeps the greeting — it keeps it because the greeting was sent, abbreviates it once routine, and puts
+its own label in the margin; the two registers show that the unit of the file is the act or the period, with
+letters admitted as evidence for it and headings written as summaries of content; and Harvey's book adds that a
+personal file can keep drafts never sent, cut leaves whose heading survives, and the same letter twice, once
+abbreviated. The eyes' constant head therefore reads as something the nine letters carried, not something a
+clerk wrote around them.
 
 **Caution on the rate.** The edition prints the Latin of some entries and English calendars of others, so "3 of 7"
 describes the printed Latin sample, not the whole manuscript; it is a reading of the edition, not a census of
@@ -354,6 +425,10 @@ the book.
 | S2278-7 | "Letter from Pope Innocent III to the Prior of St. Thomas of Acre … (January 10, 1209)", *The Latin East* (Fordham, documentary archaeology): <https://medievaldigital.ace.fordham.edu/thelatineast/2023/10/11/letter-from-pope-innocent-iii-to-the-prior-of-st-thomas-of-acre-and-st-george-de-sisto-january-10-1209/> | The whole note: the register-entry illustration (Reg. Vat. 5), the edition cited, and the statement that the chancery copied "about 10–20 percent of letters" | no (a single borrowed statistic, listed as an item but not counted as a body) |
 | S2278-8 | Emil von Ottenthal (ed.), *Regulae cancellariae apostolicae. Die päpstlichen Kanzleiregeln von Johannes XXII. bis Nicolaus V* (Innsbruck, 1888): <https://archive.org/details/regulaecancella00churgoog> | The introduction (the offices, the registratores, the *Liber cancellariae*'s origin, the preface on printing letters) and the rule texts, especially John XXII's rules 69 and 167 and the Clement VII and Innocent VIII additions | yes |
 | S2278-9 | *Liber ecclesiae Wigorniensis. A letter book of the priors of Worcester*, ed. J. H. Bloom, Worcestershire Historical Society (1912): <https://archive.org/details/liberecclesiaewi00worc> | The introduction (the manuscript's nature, scribes and order, relation to the Sede Vacante register) and the first entries of fols 1–2, the duplicate entry 64/64A, and the entries the editor marks as formulas | yes |
+| S2278-10 | *The Register of the Diocese of Worcester during the Vacancy of the See*, ed. J. W. Willis Bund, Worcestershire Historical Society (1897): <https://archive.org/details/registerofdioces00worcuoft> | The introduction (the register's definition and period, the three divisions, entry order, the erasure, the marginal heading, the "similar letter" device) plus the sections on the election and the administration | yes |
+| S2278-11 | *Episcopal Registers, Diocese of Worcester: Register of Bishop Godfrey Giffard*, ed. J. W. Willis Bund, Worcestershire Historical Society (1902): <https://archive.org/details/episcopalregiste00worc> | The introduction: the Stubbs definition of an episcopal register, its contents and the dependence of its shape on the bishop, the edition's calendar rule, and the table of registers | yes |
+| S2278-12 | *Letter-Book of Gabriel Harvey, A.D. 1573–1580*, ed. Edward John Long Scott, Camden Society (1884): <https://archive.org/details/letterbookgabri00harvgoog> | The preface (the volume's three parts, scribal hands, transposed and excised leaves, the duplicated letter, the missing works) and the first letters, including the "Benevolo" letter and its heading | yes |
+| S2278-13 | *Registrum sive Liber irrotularius et consuetudinarius Prioratus Beatae Mariae Wigorniensis*, ed. William Hale Hale, Camden Society (1865): <https://archive.org/details/resgistrumsiveli00worc> | The preface (the volume's discovery and nature), the *Elenchus contentorum*, and the introduction's account of its documents, precedents of forms, charters and descriptive rental | yes |
 
 ## Information (F2278-n)
 
@@ -394,8 +469,23 @@ the book.
 | F2278-33 | S2278-9 | Entries open with the salutation: in the Latin texts this edition prints, three of seven greetings are abbreviated `Salutem etc.`, four keep words; bodies are copied in full; the margin carries the book's own name for the letter (`Deprecatoria`, `Lamentatio super mortem Prelati`, `Littera amicabilis bene dictata`), sometimes with the incipit beside it. | Where a file keeps a constant head, the head is the letter's greeting — text — and the file's label is marginal. |
 | F2278-34 | S2278-9 | "64 and 64A A duplicate of the letter of John de Evesham, entered on fol. 57 above." | A repeat is cited by folio, not recopied; the file points to itself rather than duplicating text. |
 | F2278-35 | S2278-9 | The first entry is marked "[Formula only.]"; after four more the editor notes "[The above four letters appear to be mere formulas.]" | Model letters are filed among real ones without a mark in the text; only an editor's note separates them. |
+| F2278-36 | S2278-10 | The Sede Vacante register "contains an account of all that took place from the death of one Bishop to the enthronization of his successor"; the entries "are made in the Register without regard to order, and although mainly inserted chronologically, are yet not always so"; they fall into election, administration and miscellaneous. | The file's unit is a period and an event, and its order is chronology with local disorder. |
+| F2278-37 | S2278-10 | "Everything seems to have been entered, although strictly some of it did not properly relate to the jurisdiction of the Prior while administering the See." | The file is broader than its remit: it keeps what happened, not what belonged to it. |
+| F2278-38 | S2278-10 | A marginal heading quoted by the editor: "Letters of the Dean of London by which it appears that the Abbots of Gloucestr' and Tewkesbury are excommunicated because they did not admit the Prior in his visitation"; a repeated letter is entered as "Similar letter relating to a like cause … Same date." | The heading can be a *content summary*, and a repeat is cited as "similar", with the date shared. |
+| F2278-39 | S2278-10 | Of the papal letter refusing the Worcester elect: "The sentence in the letter to the Prior of Worcester stating why it was so has been very carefully erased in the Register." | A filed copy can be altered after entry; the file is not a neutral copy. |
+| F2278-40 | S2278-11 | Stubbs, quoted in the introduction: "Every Bishop kept, and still keeps, a register of all his official acts"; the registers are "the official journals of the Bishops of all their Episcopal acts during the time they held the See", to which are added "for the sake of convenience of reference copies of a number of documents which were important either as shewing the cause or the authority for any action of the Bishop". | The register's unit is the act; documents enter as evidence of cause or authority, not for their own sake. |
+| F2278-41 | S2278-11 | The register's shape follows the bishop: "If he took an active part in public business the register contains one class of entries, if he confined himself to his Diocese and to Diocesan work this class of entries disappears"; a bishop with no register leaves a gap (Hooper). | What a file contains depends on the producer's activity, not on a standing rule — and the gaps are part of the record. |
+| F2278-42 | S2278-11 | The edition's own rule: "Every entry is described; of the more important, or those that are deemed the more important, the substance is given … it only purports to be a Kalendar, not a transcript." | A calendar reproduces the file's judgement a second time: describe all, give the substance of the important, never the whole text. |
+| F2278-43 | S2278-12 | Harvey's book has three parts: 25 fair-copy letters (8 on the M.A. dispute, 17 on the law lectureship), drafts of verses and the Spenser correspondence in "an almost illegible and undecipherable scrawl", and a "noble man's suit" in the fair hand — all in Harvey's own hand "though in several different styles". | One file can hold fair copies, drafts and private pieces side by side, distinguished by hand, not by label. |
+| F2278-44 | S2278-12 | "Whether these letters ever really passed between the friends … it is now quite impossible to decide"; the drafts "have never been printed before in their entirety". | A letter book can hold letters that were never sent; presence in a file is not proof of dispatch. |
+| F2278-45 | S2278-12 | "The pages have been, at some time or other, hopelessly transposed"; "four leaves have been very neatly cut out"; the lost matter is known "by reason of a marginal note written on the preceding page, and evidently intended to form the heading of the first of the excised leaves." | A heading can outlive its text and stand in for it — the file keeps the label after the leaf is gone. |
+| F2278-46 | S2278-12 | "This letter is undated. It occurs again in an abbreviated form on page 182"; "The Verlayes are now missing altogether from the volume"; "The Dialogue is evidently imperfect between pages 96 and 97." | Duplication can be by abbreviation rather than repetition; and a file can lose a whole work while keeping its title-page list. |
+| F2278-47 | S2278-12 | The book's heading for a letter is a descriptive summary ("To his very unfrendly frende that procurid ye edition of his so slender and extemporall devises"), while the letter's own address is a pen-name ("Magnifico Signor Benevolo"). | The file's name for a letter and the letter's own address are separate; either can be withheld or replaced. |
+| F2278-48 | S2278-13 | The Worcester Priory register "contains documents of many kinds": public acts (Magna Carta, Forest Charter, Provisions of Merton), "Precedents of forms to be observed upon the vacancy of a Bishopric", charters, plea records, and a "Descriptive Rental". | A register can be a mixed volume: form book, charter chest and rental in one. |
+| F2278-49 | S2278-13 | The rental leaves "the space left for" each quarter's amount, and "there is scarcely an instance in which the amount received from the manor in each quarter of the year has been inserted in the space left for it." | A file can be a form whose slots stay empty; the blank is a record of what was not supplied. |
+| F2278-50 | S2278-9 | An outgoing letter to the king opens "Excellentissimo principum … domino suo E. Dei gratia regi Anglorum …" and cuts the writer to "Frater W. etc." | In a house's own letter book the sender is the constant and is abbreviated; the addressee is written out. |
 
-*(35 rows, 35 counted. Two further facts were noted but not counted as items: the chancery's "about 10–20
+*(50 rows, 50 counted. Two further facts were noted but not counted as items: the chancery's "about 10–20
 percent of letters" copied into the registers (S2278-7, a single borrowed statistic), and Pandulf's 1219
 letter surviving in the original at TNA SC 1/1/43 (S2278-6, an original whose function was to carry a
 Lateran canon).)*
@@ -411,14 +501,16 @@ Lateran canon).)*
 | I2278-5 | **A greeting's first word is constant and its continuation is the relation slot.** Worcester's entries all open on `Salutem`, and the words after it change with the writer and the recipient ("Salutem etc.", "Salutem et sinceram in Domino caritatem", "Salutem cum continue et sincere dilectionis optentu"); the bodies then run in full (F2278-33). | If the shared run is a greeting, the positions immediately *after* it should be the most variable in the message — a short, high-variability relation slot — and the bodies should resume in ordinary text. A head followed directly by equally variable text, with no slot, fits a rubric or a body opening instead. | 25 min, positions only | unrun |
 | I2278-6 | **Two files of one house overlap without nesting.** Worcester duplicates "much" of the Sede Vacante register "and some few things which are not in the Register" (F2278-31). | If the nine are copies drawn from two overlapping files, pairwise shared material should be non-nested — each message should keep stretches the others lack, including near the head — and no message's shared set should be contained in another's. A strict prefix sharing (everything shared sits before the first divergence) fits copies of one dispatch, not two files. | 45 min, positions only | unrun |
 | I2278-7 | **A file's own name for a text is marginal and classed, and a class recurs.** Worcester's margins give a small closed vocabulary of genres and quote the incipit beside them (F2278-33), while the papal register heads by address (F2278-17). | If the shared head is a class mark, the same short run should head messages of another content class as well, so the nine should split into a few head-runs each shared by a subset (or one class covering all nine with uniform rhetoric). A run confined to the very first position of all nine, with no second class anywhere, fits a written opening rather than a class label. | 30 min, positions and types only | unrun |
+| I2278-8 | **A file can be doctored after entry, and the doctor's scar is local.** The Worcester register's sentence "stating why it was so has been very carefully erased" (F2278-39); the papal rules also show entries changed after registration with the change never sent back (F2278-20, -28). | If the shared head had been removed from filed copies, the removal would leave a local scar: a glyph adjacency at the first split that occurs nowhere else, or a run that begins mid-formula. A clean boundary whose bigrams occur elsewhere fits an untouched text; a unique adjacency at the split fits surgical removal. | 30 min, published positions only | unrun |
 
 ## Five-line summary
 
-1. I read nine public documents about how a filed copy behaves — Savill's study of Gregory the Great's
+1. I read thirteen public documents about how a filed copy behaves — Savill's study of Gregory the Great's
    register, the Vienna edition of Innocent III's register fragment, Heckel's 1908 comparison of papal,
    English, French and Sicilian registers, Lea's penitentiary form book, the Plumpton letter book, a 2025
    article on papal legates, a Fordham note on a register page, Ottenthal's edition of the papal chancery
-   rules, and the Worcester priors' letter book — and ran nothing.
+   rules, the Worcester priors' letter book, the Worcester Sede Vacante and Giffard registers, Gabriel
+   Harvey's letter book and the Worcester Priory register — and ran nothing.
 2. The answer is sharp and consistent: a register keeps the *addressee* as its heading and finding key, the
    *case*, and sometimes the *date*, and drops the pope's or king's titles, the greeting, the close and every
    formula the chancery's model book already supplied — because a fixed formula says nothing.
@@ -426,9 +518,11 @@ Lateran canon).)*
    differences, of which one is the whole protocol), and Innocent III to Ely and Bury against the Glastonbury
    cartularies (the register has only the second half; the cartulary supplies the greeting).
 4. The measured variation is fourteen points for the Fano/Pesaro pair and twelve for the CCCC 223 reworking of
-   Gregory's letter; the Plumpton book preserves twenty-one of the twenty-four transcripts Dodsworth made; and
-   the Worcester book cuts three of the seven greetings it prints to `Salutem etc.` while copying the bodies
-   whole, with its own genre names in the margin.
+   Gregory's letter; the Plumpton book preserves twenty-one of the twenty-four transcripts Dodsworth made; the
+   Worcester book cuts three of the seven greetings it prints to `Salutem etc.` while copying the bodies whole,
+   with its own genre names in the margin; the Sede Vacante register is ordered by event and shows one sentence
+   "very carefully erased"; Harvey's book keeps 25 fair copies beside unsent drafts, cut leaves whose heading
+   survives, and one letter twice, once abbreviated; and the Priory rental leaves its quarterly slots empty.
 5. The papal chancery's own rules make registration the last act of issue ("expediantur usque ad registrum
    inclusive") and put the date of expedition in the register's margin; what was refused: Zutshi's thesis
    (controlled access), the Kent thesis (host unreachable), OAPEN (403), the Lisle Letters (lending only) and
@@ -456,7 +550,15 @@ Lateran canon).)*
 - Correction made in the continuation: the first sitting's header said the reading was about 60 minutes and short
   of the floor. The step in fact ran two sittings (64 + 63 = 127 minutes) and the header is corrected. The first
   receipt's `verification_sitting_utc` was written from a stale clock and is corrected to the real times.
-- The 25-item cap applies to the followed references (5 used); the information table prints 35 counted items.
+- The Worcester volumes are calendars and abstracts, not transcripts: the Sede Vacante register prints the
+  Latin entries with an English calendar around them, and the Giffard volume is explicitly "a Kalendar, not a
+  transcript" (F2278-42). Quotations from them are the editor's translation or abstract; the two registers were
+  read at the level of the editors' introductions and the passages they quote, not page by page.
+- The Harvey and Priory volumes are 1884 and 1865 Camden Society editions; the Harvey quotations are the
+  editor's transcription of Harvey's own spelling, and the Priory quotations are the editor's preface and
+  introduction. Both were read at the level of the editor's account and the passages quoted, not page by page.
+- The 25-item cap applies to the followed references (9 used: the Savill, Heckel, ÖAW, Lea, Plumpton,
+  Ottenthal, Worcester and Camden trails); the information table prints 50 counted items.
 - One correction made during the step's final verification: the register's own index (F2278-13) *does* key on
   the incipit as an alternative to the address. The first draft of this note said no filing device used the
   opening; that was too strong and is corrected here.
@@ -469,7 +571,8 @@ apparatus), `READS_2278B.md` (the continuation quotations from Ottenthal and the
 (the OpenAlex, Unpaywall and Crossref responses used to locate the open copies).
 Ignored working files under `generated/gather_2278/`: the Savill PDF and its text, the ÖAW volume PDF and
 text, Heckel's volume text, Lea's text, the Plumpton text, the Wiedemann PDF and the Fordham page, plus the
-two continuation texts (Ottenthal, Worcester) — all re-downloadable from the links above; the two PDFs and
-the seven text extractions together are under 13 MB and were kept only because the receipts quote from them.
+four continuation texts (Ottenthal, the Worcester letter book, the Sede Vacante register, the Giffard register)
+plus Harvey's letter book and the Priory register — all re-downloadable from the links above; the two PDFs and
+the eleven text extractions together are under 18 MB and were kept only because the receipts quote from them.
 Two unused downloads (Tout's *Chapters* vol. 1 and the City of London Letter-Book D calendar) were deleted
 after checking that neither contained the rule they were fetched for.

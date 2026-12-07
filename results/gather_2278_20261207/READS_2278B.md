@@ -83,3 +83,92 @@ the first entry's `Salutem etc quia angustie mihi sunt undique`), 4 keep words. 
 texts this edition prints, not over the whole manuscript.
 
 Marginal genre names seen: `Littera Amicabilis bene dictata`, `Deprecatoria`, `Lamentatio super mortem Prelati`.
+
+## S2278-10 — Worcester Sede Vacante register (Willis Bund, 1897)
+
+<https://archive.org/details/registerofdioces00worcuoft> (text: `registerofdioces00worcuoft_djvu.txt`)
+
+Definition and order:
+
+> This volume … contains an account of all that took place from the death of one Bishop to the enthronization
+> of his successor …
+
+> The entries are made in the Register without regard to order, and although mainly inserted chronologically,
+> are yet not always so. They fall, roughly speaking, into three great divisions.
+
+Scope beyond the remit:
+
+> Everything seems to have been entered, although strictly some of it did not properly relate to the
+> jurisdiction of the Prior while administering the See.
+
+Marginal heading and repeat:
+
+> The marginal heading against these two letters is as follows. "Letters of the Dean of London by which it
+> appears that the Abbots of Gloucestr' and Tewkesbury are excommunicated because they did not admit the Prior
+> in his visitation."
+
+> … to the Prior of Worcester. Similar letter relating to a like cause … Same date.
+
+Erasure:
+
+> The sentence in the letter to the Prior of Worcester stating why it was so has been very carefully erased in
+> the Register.
+
+## S2278-11 — Giffard register, Worcester (Willis Bund, 1902)
+
+<https://archive.org/details/episcopalregiste00worc> (text: `episcopalregiste00worc_djvu.txt`)
+
+Stubbs, quoted:
+
+> Every Bishop kept, and still keeps, a register of all his official acts. … The bulk of each volume is occupied
+> with the records of institutions to benefices, Acts of Consistory Courts, lists of persons ordained …
+
+The editor's gloss:
+
+> … what are called Registers are really the official journals of the Bishops of all their Episcopal acts during
+> the time they held the See. To these are added for the sake of convenience of reference copies of a number of
+> documents which were important either as shewing the cause or the authority for any action of the Bishop …
+
+> If he took an active part in public business the register contains one class of entries, if he confined himself
+> to his Diocese and to Diocesan work this class of entries disappears …
+
+The edition's own rule:
+
+> Every entry is described; of the more important, or those that are deemed the more important, the substance is
+> given … it only purports to be a Kalendar, not a transcript.
+
+## S2278-12 — Harvey letter book (Camden Society, 1884)
+
+<https://archive.org/details/letterbookgabri00harvgoog> (text: `letterbookgabri00harvgoog_djvu.txt`)
+
+> In describing the volume, we may roughly divide it into three parts … These are fair copies, written in a
+> very neat legible hand. … Drafts of Gabriel's verses, and of his correspondence with Edmund Spenser … are
+> scribbled in an almost illegible and undecipherable scrawl …
+
+> Whether these letters ever really passed between the friends, or whether they are the mere creatures of
+> Harvey's imagination, it is now quite impossible to decide.
+
+> The pages have been, at some time or other, hopelessly transposed, and in one instance it is quite plain that
+> four leaves have been very neatly cut out … we are not left in the dark as to the matter formerly contained in
+> them, by reason of a marginal note written on the preceding page, and evidently intended to form the heading
+> of the first of the excised leaves.
+
+> This letter is undated. It occurs again in an abbreviated form on page 182.
+
+> To his very unfrendly frende that procurid ye edition of his so slender and extemporall devises.
+> Magnifico Signor Benevolo …
+
+## S2278-13 — Worcester Priory register (Camden Society, 1865)
+
+<https://archive.org/details/resgistrumsiveli00worc> (text: `resgistrumsiveli00worc_djvu.txt`)
+
+> The volume now presented to the reader … contains documents of many kinds. … Others are Precedents of forms
+> to be observed upon the vacancy of a Bishopric … The larger portion, however, of the volume consists of a
+> Descriptive Rental …
+
+> … the compiler of this volume intended to record, but which he has failed to effect in detail, there being
+> scarcely an instance in which the amount received from the manor in each quarter of the year has been
+> inserted in the space left for it.
+
+(Elenchus contentorum lists the items by subject and page, e.g. "Indempnitates debite Capitulo Wigorn' sede
+vacante", "Redditus Priorat' Wigorn' Anno 1240", charters by manor.)
