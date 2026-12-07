@@ -710,6 +710,11 @@ unconfirmed, so nothing here moves a named property to "explained".
   reports fetched and read 22:00–22:06 (how-selective-are-the-hermetic-passages 6,057 B,
   four-letter-tests-for-the-hermetic-reading 3,928 B, spaces-as-a-fixed-glyph-set 3,556 B); note
   additions 22:06–22:08; closeout after. This session was 8 minutes of reading.
+- **Sixth session (the continuation's closeout).** Start 22:07:41; the note, the pending rows and the
+  twelve receipts were re-read, the tree was confirmed clean against `origin/main` at the fifth
+  pass's commit, and no source was re-fetched (a re-read earns nothing). The continuation's cap of
+  110 minutes from 20:19 UTC fell at 22:09, so this session added no reading and the measured span
+  below is unchanged.
 - **Measured reading span about 95 minutes** (20:19–20:48, 20:52–21:06, 21:13–21:45, 21:47–21:57
   and 22:00–22:08), against the 120-minute floor. The first two sessions covered the whole of what
   the record's territories held; the third was meant to be a short check, but the tangled.org find
