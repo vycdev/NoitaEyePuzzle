@@ -74,3 +74,35 @@ GET https://frostbyrne.github.io/short-cipher-ledger/{index,khipu,seraphinianus,
 GET https://raw.githubusercontent.com/Frostbyrne/short-cipher-ledger/master/khipu/PREREG2.md
 GET https://huggingface.co/datasets/mbruton/homophonic-ciphertexts/raw/main/README.md         -> 401 (auth, refused)
 GET https://www.reddit.com/r/cryptography/new.json                      -> 403
+
+--- session 3 (continuation from 22:19 UTC, 2026-12-07) ---
+GET https://api.github.com/search/repositories?q=ChronoFidelius                     -> 1 (mbruton0426/ChronoFidelius)
+GET https://api.github.com/repos/mbruton0426/ChronoFidelius{,/git/trees/master?recursive=1}  -> 32 paths
+GET https://raw.githubusercontent.com/mbruton0426/ChronoFidelius/master/{README.md,chronofidelius/main.py,TestChronoFidelius.py}
+GET https://export.arxiv.org/api/query?search_query=all:cipher&sortBy=lastUpdatedDate    -> 60 entries, 2 in-window
+GET https://export.arxiv.org/api/query?search_query=all:{decipherment,homophonic,"substitution cipher"}&sortBy=lastUpdatedDate
+                                                                                     -> 0 in-window each
+GET https://export.arxiv.org/api/query?search_query=au:Megyesi                        -> 7 entries; au:Bruton empty
+GET https://eprint.iacr.org/search?q={classical+cipher,ciphertext-only,homophonic,cipher+identification}
+                                                                                     -> Last updated max 2026-12-02 (2026/930)
+GET https://huggingface.co/api/collections/mbruton/homophonic-ciphertexts             -> 401 invalid auth (refused)
+GET https://huggingface.co/api/datasets?author=mbruton                                -> 13 datasets, newest 2026-11-06
+GET https://huggingface.co/datasets/mbruton/english_encrypted_HistCiph/raw/main/README.md -> 200, 22 KB
+GET https://huggingface.co/datasets/mbruton/homophonic-ciphertexts                    -> 401
+GET https://huggingface.co/datasets/mbruton/english_encrypted_HistCiph                -> 200 (control)
+GET https://huggingface.co/datasets/tatsu-lab/alpaca                                  -> 200 (control)
+GET https://datasets-server.huggingface.co/first-rows?dataset=mbruton%2Fenglish_encrypted_HistCiph
+                                                                                     -> one 16-field record (text_50_36f2b7f148e4)
+GET https://pypi.org/pypi/ChronoFidelius/json | /1.2.0/json                            -> 9 releases; 1.2.0 desc documents encryption_dict
+GET https://api.github.com/repos/mbruton0426/ChronoFidelius/forks                      -> 0
+GET https://api.crossref.org/works?query.bibliographic={cipher,cryptanalysis,decipherment}&filter=from-pub-date:2026-12-02
+                                                                                     -> 10 / 10 / 0 items
+GET https://api.crossref.org/works/{10.1016/j.eswa.2026.133329,10.1016/j.eswa.2026.135184} -> ACTS + corrigendum, no abstract
+GET https://api.crossref.org/journals/0161-1194/works?filter=from-pub-date:2026-12-02 -> 0 items (Cryptologia)
+GET https://arxiv.org/abs/2609.26893                                                    -> still v1
+GET https://api.stackexchange.com/2.3/questions?site=puzzling&fromdate=1764979200     -> 30; 4 cipher-tagged
+GET https://api.stackexchange.com/2.3/questions/142599;142586/answers?site=puzzling    -> 3 answers, 2 accepted
+GET https://api.stackexchange.com/2.3/questions?site=crypto&fromdate=1764979200        -> 20; 5 in-window
+GET https://api.github.com/repos/Dukotah/cicada3301/issues?state=all&sort=updated       -> #33 (21:18), #31/#32 (00:04), #29/#28 (12-05), #26/#27 (12-04)
+GET https://api.github.com/repos/Dukotah/cicada3301/issues/{26,29,31,32,33}             -> bodies read
+Mon Dec  7 22:34:34 UTC 2026
