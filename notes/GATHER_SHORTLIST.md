@@ -19,7 +19,10 @@ twenty at 19 and displaces I2263-29, and **I2274-18** (the reading-unit test: a 
 should continue from one message into the next), which stays below the twenty because it needs a 45-minute
 positional alignment and a declared reading order. Newly
 cheap this step: the fixed-opening question now has a documentary test (heading versus first line) and a physical
-analogue (the copy's own second-folio opening) rather than only a genre analogy.
+analogue (the copy's own second-folio opening) rather than only a genre analogy. The fourth sitting added
+**I2274-19** (the detachable-tag test: a phrase that is "not a title" can still be quoted alone as a second
+title, so a name-like shared run should recur inside the bodies or outside the nine), which stays below the
+twenty because it needs a 45-minute positional search and a declared reading order.
 
 1. **I2247-6** (unrun) — The binomial rung, all 1,600 maps of `x^n(x^{41}+a)` under one declared naming with the
    4/4 gate (1–2 h, own freeze). Still the cheapest untested *family*.

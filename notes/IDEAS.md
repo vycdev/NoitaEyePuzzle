@@ -1,6 +1,6 @@
 <!-- Step 2274 rows, lane 1, 2026-12-07. Reading only: no test, score, fit or measurement was run. -->
 
-**Daily summary, 2026-12-07 (step 2274, lane 1).** I read fifty public pages about how books,
+**Daily summary, 2026-12-07 (step 2274, lane 1).** I read fifty-one public pages about how books,
 documents and chants come to be known by their opening words, and about the indexes that list texts
 that way, covering a manuscript-description standard, an incunabula glossary, an English verse index, the
 Latin incipit index, the chant databases and a hymn-revision project, the canon-law citation rule, the
@@ -23,7 +23,9 @@ be a label wholly outside the message but a label shared by every copy cannot te
 Nothing readable appeared and no eye file was opened; the reading leaves two expectations for later
 testing, first that if the shared run is a name then whatever separates the nine must sit outside it in a
 position, a panel order or a copy mark, and second that a label added per copy should vary somewhere among
-nine copies where this one does not.
+nine copies where this one does not. The last page read sharpened the first expectation: a first line can be
+"not a title" and still become "a kind of second title", because a title is only needed once a culture cites
+the text — so a shared opening can be a handle for the work without being its name or its message.
 
 <!-- Step 2271 rows, lane 1, 2026-12-07. Reading only: no test, score, fit or measurement was run. -->
 
@@ -86,9 +88,9 @@ keyed to producer or rank, never a sentence of the message.**
 # Step 2274 — texts known by their opening words: incipit, index, and the title that is not a message
 
 Reading only. Full note with links, quotations and read scope: [GATHER_2274](gather/GATHER_2274.md); receipts in
-`results/gather_2274_20261207/`. **50 source rows, 25 counted information items (of 66 numbered rows), 18 unrun
-ideas**; 18 idea rows and 18 question rows below. Measured wall-clock reading about 78 minutes over four sittings (10:23–10:45,
-10:52–11:28, 11:38–11:52 and 11:52–11:58 UTC); twelve named bodies could not be fetched and are listed in the note with the
+`results/gather_2274_20261207/`. **51 source rows, 25 counted information items (of 67 numbered rows), 19 unrun
+ideas**; 19 idea rows and 18 question rows below. Measured wall-clock reading about 86 minutes over five sittings (10:23–10:45,
+10:52–11:28, 11:38–11:52, 11:52–11:58 and 12:01–12:10 UTC); twelve named bodies could not be fetched and are listed in the note with the
 reason (a saints'-lives incipit index whose host no longer resolves, and the register-versus-original study behind
 a Cloudflare challenge among them), so the brief's 120-minute reading floor was not met and that is recorded, not
 padded. Nothing was run and no eye input was opened, hashed, searched or measured.
@@ -143,6 +145,7 @@ second folio), so a heading shared by all nine members can name the work and sti
 | I2274-16 | Added-label prediction: a title is a separate artefact that can circulate alone, be added per copy, or be conjectured from the text it labels. | Nine identical runs with no variant argue that the run was set once by the maker, not added by each copy; a per-copy or inferred title should vary at least once among nine copies. | 15 min, positions only | unrun |
 | I2274-17 | The label on the jar: a *titulus pictus* is painted on the container, states commodity, weight and owner in a fixed grammar whose case marks each field's role, and the same jar can be relabelled on reuse. | If the shared run is a container label, the per-object data (the copy's own number, owner or weight) should sit in the distinct c0 or in the frame, not in the body, and only the commodity should be common; a per-message difference inside the body argues against the label reading. | 20 min, positions only | unrun |
 | I2274-18 | The reading unit's name: a parashah is named by one or two distinctive words of its opening, yet names a slice cut from a continuous scroll for one week of a cycle, not a separate work. | If the shared run names a reading unit rather than a work, consecutive messages should be successive slices of one continuous text — the tail of one continuing where the next begins, or overlapping — whereas copies of one work diverge at once after the head. | 45 min, positions only | unrun |
+| I2274-19 | The detachable tag: *arma virumque* is "not a title" yet works as "a detachable tag" and "a kind of second title", quoted outside the poem while the poem keeps its official name; the opening is what citation lifts. | If the shared run were such a tag, it or a fragment should recur inside the bodies as an allusion, or appear as a separate short label outside the nine, while the bodies stay otherwise unrelated; a run that never recurs and has no outside twin fits text better. | 45 min, positions only, deferred | unrun |
 
 ## Folded from step 2270 (lane 3) — seven accepted rows, one correction, none run
 

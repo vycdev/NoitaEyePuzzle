@@ -23,15 +23,17 @@ eye input file was opened, hashed, searched or measured.
 | note, receipts, ledger, checks (second continuation) | 11:52–12:20 |
 | **third continuation**: Pinakes, the jar label, the Liber Extra order, the Torah portion, "thus have I heard" | 11:52–11:58 |
 | note, receipts, ledger, checks (third continuation) | 11:58–12:05 |
+| **fourth continuation**: Mac Góráin, *Untitled/Arma Virumque* (UCL Discovery copy) | 12:01–12:10 |
+| note, receipts, ledger, checks (fourth continuation) | 12:10–12:27 |
 
-Reading measured ≈78 min across 50 source rows in four sittings (10:23–10:45, 10:52–11:28, 11:38–11:52 and
-11:52–11:58); writing, folding and checks ≈68 min. The task's 120-minute reading floor was **not met** (78 against 120) and is
+Reading measured ≈86 min across 51 source rows in five sittings (10:23–10:45, 10:52–11:28, 11:38–11:52,
+11:52–11:58 and 12:01–12:10); writing, folding and checks ≈73 min. The task's 120-minute reading floor was **not met** (86 against 120) and is
 reported as a shortfall, not padded: twelve named bodies refused or would not parse (below), the first session
 ended early, and this continuation was told to stop reading at 110 minutes from the 10:22 start.
 
 ## Fetches (all under ignored `generated/gather_2274/`)
 
-44 source rows read. Requests used one generic user agent, `research-gather/1.0`, a few at a time; no request was
+51 source rows read. Requests used one generic user agent, `research-gather/1.0`, a few at a time; no request was
 retried more than once.
 
 Failures retained and reported:
@@ -51,17 +53,23 @@ Failures retained and reported:
 - `home.uni-leipzig.de` — host did not answer; Murano's *Initia* was read from the Wayback Machine.
 - `dialnet.unirioja.es` Oviedo article — PDF downloaded but structurally corrupt (pypdf: invalid /Pages).
 - `theleme.enc.sorbonne.fr` — no answer.
-- Wikipedia "Sillybos" and "Secundo folio" — no such articles.
+- Wikipedia "Sillybos" and "Secundo folio" — no such articles; "Arma virumque" also does not exist as an article
+  (the encyclopaedia returns its "no article with this exact name" page).
+- `shs.cairn.info` (Bogaert, "Entre canon(s) et textes bibliques", 2018) — DataDome block ("Please enable JS and
+  disable any ad blocker"); the sentence on the Greco-Latin incipit as a complement to the title is therefore
+  recorded as a search extract, not counted.
+- `journals.uchicago.edu` (Mac Góráin's article page) — Cloudflare "Just a moment" challenge; the same article was
+  then read in its open-access UCL Discovery version of record and counted as S2274-51.
 
 ## Counting
 
-- Sources read: 50 rows S2274-1…-50, all bodies actually read. Several are tertiary (Wikipedia, the 1913
+- Sources read: 51 rows S2274-1…-51, all bodies actually read. Several are tertiary (Wikipedia, the 1913
   Catholic Encyclopedia, a blog post, an exhibition page, a publisher's format documentation); one is a review
   (S2274-28). Each such use is marked in its own row.
-- Information items: 66 numbered rows F2274-1…-66 plus 3 background rows B1–B3; **25 counted** (the cap), the
-  rest marked † as background. Eleven earlier rows were demoted to † across the sittings and eleven continuation
-  rows counted (seven + four), so the counted total stays at the cap.
-- Ideas: 18, none run.
+- Information items: 67 numbered rows F2274-1…-67 plus 3 background rows B1–B3; **25 counted** (the cap), the
+  rest marked † as background. Twelve earlier rows are demoted to † across the sittings and twelve continuation
+  rows counted (seven + four + one), so the counted total stays at the cap.
+- Ideas: 19, none run.
 - Found not read: 16 entries, all linked in the note, with the reason for each refusal.
 - Skimmed not counted: 7.
 
@@ -84,5 +92,6 @@ the first session only; the second session's six fetches are these files: `etcsl
 `etcsl_fullcat.html`, `etcsl_c011.html`, `barb_comic.pdf`/`.txt` (saved as `camb_comic.pdf`), `ora_titles.pdf`/
 `.txt`, and `de_Register_Diplomatik.html`. The third session's five are `Pinakes`, `Parashah`,
 `Titulus_pictus`, `Liber_Extra`, `WTP` (Weekly Torah portion) and `THIH` (Thus have I heard), each as `.html`
-and `.txt`. `Liber_Extra` had been fetched once before under the name `wiki_liberextra` but was not used in the
+and `.txt`. The fourth session's files are `macgorain_arma.pdf` and `.txt` (1 MB), plus the refused
+`cairn_bogaert.html`, `chicago_arma.html` and `arma.html` (the last is Wikipedia's no-article page). `Liber_Extra` had been fetched once before under the name `wiki_liberextra` but was not used in the
 note, so the page is listed once in the Sources table and its two files remain in the ignored folder.

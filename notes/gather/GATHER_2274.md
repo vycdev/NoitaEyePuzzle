@@ -4,7 +4,7 @@ Read-only gathering, lane 1, 2026-12-07. Nothing was run: no test, script, score
 narrowing or key; no eye input file was opened, hashed, searched or measured; no sum was formed from the
 eyes' own parameters. Every test named below is deferred and costed.
 
-**Five-line summary.** In this step I read fifty source rows on how a
+**Five-line summary.** In this step I read fifty-one source rows on how a
 text comes to be *known* by its opening words: the manuscript-description standard and an incunabula glossary,
 the Middle English verse index, the Latin incipit index *In Principio*, the chant catalogues, the canon-law
 citation rule, and then, in two continuations, the musical incipit code, the papal chancery's protocol, the
@@ -29,7 +29,10 @@ of its opening although it is a slice of a continuous scroll, not a separate wor
 heard", a fixed first line shared by a whole class of texts whose job is authentication, not naming. Nothing
 readable appeared; the eye question this bears on is only whether a
 shared run can be a label, and the reading says a label shared by all members can name the work but cannot
-identify any one copy without a second, non-textual key.
+identify any one copy without a second, non-textual key. A last body, an open-access article on Virgil's
+*arma virumque*, drove the distinction home from the classical side: the phrase is "not a title" yet became a
+"detachable tag" and "a kind of second title", because "a title is not necessarily needed at the point of a
+text's first reception … and only becomes necessary in a culture of citation or reference".
 
 **The answer in short.** A text is known by its opening when it has no title, when the opening is the most
 stable part of the text across copies, and when a community has agreed to cite it that way. In descriptive
@@ -115,6 +118,16 @@ guarantees the source, while the individual identity is carried by a title outsi
 fix the three roles a shared run can have — author-keyed field, container label, lectionary unit name, class
 seal — and only the last two fit a run identical in every member.
 
+The final body, on Virgil's *arma virumque*, supplies the distinction the whole step was circling: a phrase can
+be the first line and *not* a title, yet be detached from the text and used as one. "Even though the words are
+not a title, they quickly establish themselves as a detachable tag and vehicle of allusion"; later readers
+adopted the phrase "as a kind of second title … a term of reference"; and the cause is stated directly — "a
+title is not necessarily needed at the point of a text's first reception, such as performance, and only becomes
+necessary in a culture of citation or reference." That is the cleanest answer read here to "when is an opening
+a name": when the culture needs to cite the text, and the opening is the most stable handle it has. It also
+supplies the limit: a title *or* an incipit "can stand in for the physical book", so either can name a work
+without saying anything about its contents.
+
 
 
 ## Stage log (UTC, wall clock)
@@ -136,16 +149,18 @@ seal — and only the last two fit a run identical in every member.
 | **second continuation**: the Sumerian index, the five title places, the marginal hand, the register | 11:38 | 11:52 | ETCSL essay, complete catalogue and the Ur III catalogue N1; Barbiero on Roman comic titles; Prodi on lyric titles; the German diplomatics article on registers |
 | **third continuation**: the first library catalogue, the jar label, the lectionary name and the class seal | 11:52 | 11:58 | Wikipedia "Pinakes", "Titulus pictus", "Decretals of Gregory IX", "Weekly Torah portion", "Thus have I heard" |
 | note, receipts, ledger and checks (third continuation) | 11:58 | 12:05 | new rows S2274-46…-50 and F2274-62…-66, ideas I2274-17/-18, counts and demotions; budget, map and tests; commit, push |
+| **fourth continuation**: the *arma virumque* article (open-access copy) | 12:01 | 12:10 | Mac Góráin, *Classical Philology* 113 (2018), §§1–4 and conclusion; Cairn and the Chicago publisher page refused; rows S2274-51 and F2274-67, idea I2274-19, F2274-25 demoted |
+| note, receipts, ledger and checks (fourth continuation) | 12:10 | 12:27 | counts, stage log, limits; budget, map and tests; commit, push |
 
-Reading time measured: **about 78 minutes** of wall clock across 50 source rows. The first sitting
+Reading time measured: **about 86 minutes** of wall clock across 51 source rows. The first sitting
 (10:23–10:45) gave 22 minutes; the first continuation read from 10:52 to about 11:28 with no idle waiting;
-the second continuation read from 11:38 to 11:52; the third read from 11:52 to 11:58; the rest of the step was
-writing, the ledger and the checks. The task's 120-minute reading floor was **not met** (78 against 120) and the
+the second continuation read from 11:38 to 11:52; the third read from 11:52 to 11:58; the fourth read the
+Mac Góráin article from 12:01 to 12:10; the rest of the step was writing, the ledger and the checks. The task's 120-minute reading floor was **not met** (86 against 120) and the
 shortfall is recorded rather than padded. Causes, in order: twelve requested or named bodies could not be opened
 at all (three hosts did not answer, four refused with a challenge or 403, one PDF would not parse, one file was
 paywalled, three pages do not exist); the earlier session ended early at 75 minutes; and this continuation was
 instructed to stop reading once 110 minutes had passed since the 10:22 start, which bounds the total below the
-floor. The depth control used
+floor even though one more body was reached in the time available. The depth control used
 is the task's own rule that a body read in under about two minutes counts only if it feeds an accepted item;
 every counted source below feeds at least one information row, and two bodies only repeated another or treated a
 different question and are listed under "Skimmed, not counted".
@@ -223,6 +238,7 @@ in the copy precisely because the text's own opening cannot separate copies.
 | S2274-48 | Wikipedia, "Decretals of Gregory IX" (the *Liber Extra*): <https://en.wikipedia.org/wiki/Liber_Extra> | the composition section: Raymond's borrowing of the subject order, the five books/titles/chapters, the order of chapters within a title | 2026-12-07 |
 | S2274-49 | Wikipedia, "Weekly Torah portion": <https://en.wikipedia.org/wiki/Weekly_Torah_portion> | the "Name" section and the annual cycle | 2026-12-07 |
 | S2274-50 | Wikipedia, "Thus have I heard": <https://en.wikipedia.org/wiki/Thus_have_I_heard> | whole article: the *nidāna* formula, the "seal of authenticity", the Chinese "generic preface" | 2026-12-07 |
+| S2274-51 | F. Mac Góráin, "Untitled/Arma Virumque", *Classical Philology* 113 (2018) 423–448, open-access version of record at UCL Discovery: <https://discovery.ucl.ac.uk/id/eprint/1493859/1/Mac%20G%C3%B3r%C3%A1in_699706.pdf> | §1 "Thresholds", §2 "Title and Incipit", §3 "Ille ego qui", §4 "Arma virumque in the Poetic Tradition" and the conclusion; the footnotes citing Holtz 1997 and Servius | 2026-12-07 |
 
 ## Information items (F2274-n) — 25 counted (the cap), the rest marked † as background
 
@@ -245,6 +261,10 @@ homonym rules), -13 (titles not normalised, now explained by the coexistence of 
 (Sharpe's requirement that an identifier *differentiate*, now shown to be a contested hypothesis rather than a
 rule) and -37 (the bookroll cited by its opening, now given more exactly in F2274-55). The counted total stays
 at **25**; every row, counted or background, keeps its excerpt and link.
+
+The fourth sitting (the continuation that began at 12:01) added one row, F2274-67, counted, and demoted F2274-25
+(the Wikipedia "incipit not a title" sentence) to † because the *Classical Philology* article states the same
+distinction from a scholarly source and adds the mechanism. The counted total stays at **25**.
 
 | # | Source | Fact, with short excerpt | Why it may matter |
 | --- | --- | --- | --- |
@@ -272,7 +292,7 @@ at **25**; every row, counted or background, keeps its excerpt and link.
 | F2274-22 † | S2274-10 | The AH table can be sorted by "Cantus ID" or by "Incipit"; and "Multiple instances in the AH volumes of the same or similar texts are not systematically indicated in the Cantus Index records." | The incipit is an explicit sort key; and a large incipit repertory openly admits it does not mark its duplicates. |
 | F2274-23 | S2274-11 | Citations give "the number of the chapter, the name the work goes by (X), the number of the book, and that of the title"; "Usually the heading of the title and sometimes the first words of the chapter are quoted; for instance, 'c. 3, X, III, 23', or 'c. Odoardus, X, De solutionibus, III, 23'"; and "if the number … is not indicated it will easily be learned on consulting the alphabetical indexes of the rubrics and of the introductory words of the chapters". | The opening is a nickname; the address is the identity; and the collection ships an alphabetical index of introductory words to convert one into the other. |
 | F2274-24 † | S2274-12 | "Decretals are known by the first two Latin words that begin the letter, called the incipit." | The naming convention uses a *fixed small number of words*, not the whole first clause. |
-| F2274-25 | S2274-13 | "Such a use is an incipit and not a title is most obvious when the line breaks off in the middle of a grammatical unit"; and "The modern use of standardized titles, combined with ISBD, have made the incipit obsolete as a tool for organizing information in libraries." | A usable discriminator between name and beginning: a title is a complete unit, an incipit may stop mid-phrase. |
+| F2274-25 † | S2274-13 | "Such a use is an incipit and not a title is most obvious when the line breaks off in the middle of a grammatical unit"; and "The modern use of standardized titles, combined with ISBD, have made the incipit obsolete as a tool for organizing information in libraries." | A usable discriminator between name and beginning: a title is a complete unit, an incipit may stop mid-phrase. |
 | F2274-26 † | S2274-14 | "The first printed books, or incunabula, did not have title pages: the text simply begins on the first page, and the book is often identified by the initial words—the incipit—of the text proper." | Dates the regime in which the opening *is* the book's name. |
 | F2274-27 † | S2274-15 | "A thematic catalogue is an index used to identify musical compositions through the citation of the opening notes (incipit) and/or main theme(s) of the work". | The same device works on non-verbal material: the opening is an identifier in its own medium. |
 | F2274-28 † | S2274-17 | Sharpe's preface: "there is a practical need for an identification that effectively differentiates one text from others that may resemble it, for example, in title or opening words." | States the requirement a shared opening creates: differentiation, not recognition. |
@@ -317,8 +337,9 @@ at **25**; every row, counted or background, keeps its excerpt and link.
 | F2274-64 † | S2274-48 | Raymond "borrowed from the Quinque compilationes the order of the subject-matter, the division of the work into five books, of the books into titles, and of the titles into chapters"; within a title "each title opens with the chapters of the first collection, followed by those of the second, and so on". | A collection of roughly two thousand letters known individually by their openings orders them by topic and source, never by opening: the name and the address are wholly separate devices. |
 | F2274-65 | S2274-49 | "Each weekly Torah portion takes its name from the first distinctive word or two in the Hebrew text of the portion in question, often from the first verse." | A name can be drawn from the opening but chosen for *distinctiveness*, skipping formulaic words; and it names a slice cut from a continuous scroll, not a separate work. |
 | F2274-66 | S2274-50 | "Thus have I heard" is "the first line of the standard introduction (*nidāna*)"; it "serves to confirm that the discourse is coming from the Buddha himself, as a 'seal of authenticity'"; in the Chinese tradition it is "the generic preface". | The one case read where a fixed opening shared by a whole class is explicitly *not* a name: it marks the genre and vouches for the source, while the individual title sits outside. |
+| F2274-67 | S2274-51 | Of *arma virumque*: "Even though the words are not a title, they quickly establish themselves as a detachable tag and vehicle of allusion"; "later poets and readers adopted arma virumque as a kind of second title for the Aeneid, a term of reference"; and "a title is not necessarily needed at the point of a text's first reception, such as performance, and only becomes necessary in a culture of citation or reference." | The sharpest statement read of how a first line becomes a name without being one: the work has an official title (*Aeneis*), yet the opening is what other texts quote and what readers cite, because citation is what forces a handle. A shared eye opening could be exactly this — not the work's title but the handle by which a citing culture refers to it. |
 
-## Ideas (I2274-n) — eighteen, none run
+## Ideas (I2274-n) — nineteen, none run
 
 All are claims about how the eyes were made or could be attacked, phrased against the published glyphs; none
 evaluates a number at the eyes' own sizes, and none may be tested in this step.
@@ -343,6 +364,7 @@ evaluates a number at the eyes' own sizes, and none may be tested in this step.
 | I2274-16 | The added-label prediction: a title is a separate artefact that can circulate alone, be added per copy, or be conjectured from the text (F2274-55, -56, -58, -44's A2/A3 passage). | If the shared run were such a per-copy added title, at least one of the nine copies should lack it or carry a variant of it; nine identical runs with no variation argue that the run was set once by the producer, not added by each copyist. | 15 min, positions only |
 | I2274-17 | The label on the jar: a *titulus pictus* is painted on the container, states commodity, weight and owner in a fixed grammar whose case marks each field's role, and the same jar can be relabelled when reused (F2274-63). | If the shared run is a container label, the per-object data (the copy's own number, owner or weight) should sit in the distinct c0 or in the frame, not in the body, and only the commodity should be common; a per-message difference inside the body argues against the label reading. | 20 min, positions only |
 | I2274-18 | The reading unit's name: a parashah is named by one or two distinctive words of its opening, yet names a slice cut from a continuous scroll for one week of a cycle, not a separate work (F2274-65). | If the shared run names a reading unit rather than a work, consecutive messages should be successive slices of one continuous text — the tail of one continuing where the next begins, or overlapping — whereas copies of one work diverge at once after the head. | 45 min, positions only |
+| I2274-19 | The detachable tag: *arma virumque* is "not a title" yet functions as "a detachable tag" and "a kind of second title", quoted outside the poem while the poem keeps its official name (F2274-67); the opening is what citation lifts. | If the shared run were such a tag, it should be quotable alone: it or a fragment of it should recur *inside* the bodies as an allusion, or appear as a separate label outside the nine (a repeated short glyph run on another panel), while the bodies stay otherwise unrelated; a shared run that never recurs and has no outside twin fits text better than a tag. | 45 min, positions only, deferred |
 
 ## Found, not read
 
@@ -432,4 +454,10 @@ entry's fields but says nothing about the stichometric line count that the catal
 carry, so no line-count rule is claimed. The *titulus pictus* article is a short survey and its quotation of the
 Tunisian jar is a modern translation of a Latin label; it is used for the *structure* of the label, not for the
 reading of that one jar. None of these pages is a primary edition, and the rows say so by naming the page.
+The fourth sitting's one body is a peer-reviewed article read in its open-access version of record (the same
+pagination as the journal), not in the publisher's copy: the Chicago page returned a Cloudflare "Just a moment"
+challenge and the Cairn page a DataDome block, so both are recorded as refusals, while the UCL Discovery PDF is
+the version of record and is treated as the body. The article's own treatment of *arma virumque* is an
+interpretation of one poem, not a rule of cataloguing; it is used for the title/incipit distinction and the
+citation argument, and its statements about papyrus titles agree with the earlier rows.
 

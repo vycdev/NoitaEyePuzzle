@@ -5,8 +5,8 @@
 > by the next lane-1 run.
 
 Reading-only step, 2026-12-07, measured with `date -u`: start **10:22:12 UTC**; first sitting 10:23–10:45;
-continuations 10:52–11:28, 11:38–11:52 and 11:52–11:58; note and ledger to about 12:05. Measured reading is
-about **78 minutes** across 50 source rows; twelve named bodies refused or could not be parsed and are listed in the note with reasons, so the brief's 120-minute reading floor was not met and that is recorded, not padded. Nothing
+continuations 10:52–11:28, 11:38–11:52 and 11:52–11:58, and 12:01–12:10; note and ledger to about 12:27. Measured reading is
+about **86 minutes** across 51 source rows; twelve named bodies refused or could not be parsed and are listed in the note with reasons, so the brief's 120-minute reading floor was not met and that is recorded, not padded. Nothing
 was run: no test, script, score, simulation, fit, family narrowing or key, and no eye input file was opened,
 hashed, searched or measured. Full note with links and quotations: `notes/gather/GATHER_2274.md`; receipts in
 `results/gather_2274_20261207/`.
@@ -41,9 +41,10 @@ suppressed, it stopped identifying anything until an outside device reconnected 
 | I2274-16 | The added-label prediction: a title is a separate artefact that can circulate alone, be added per copy, or be conjectured from the text it labels. | Nine identical runs with no variant argue that the run was set once by the maker; a per-copy or inferred title should vary at least once among nine copies. | 15 min, positions only | unrun |
 | I2274-17 | The label on the jar: a *titulus pictus* is painted on the container, states commodity, weight and owner in a fixed grammar whose case marks each field's role, and the jar can be relabelled on reuse. | If the shared run is a container label, the per-object data (the copy's own number, owner or weight) should sit in the distinct c0 or the frame, not the body, with only the commodity common. | 20 min, positions only | unrun |
 | I2274-18 | The reading unit's name: a parashah is named by one or two distinctive words of its opening, yet names a slice cut from a continuous scroll for one week of a cycle, not a separate work. | If the shared run names a reading unit, consecutive messages should be successive slices of one continuous text (tail continuing into the next head, or overlapping); copies diverge at once after the head. | 45 min, positions only | unrun |
+| I2274-19 | The detachable tag: *arma virumque* is "not a title" yet works as "a detachable tag" and "a kind of second title", quoted outside the poem while the poem keeps its official name. | If the shared run were such a tag, it or a fragment should recur inside the bodies as an allusion, or appear as a separate short label outside the nine, while the bodies stay otherwise unrelated; a run that never recurs and has no outside twin fits text better. | 45 min, positions only, deferred | unrun |
 
-Sources for these rows: `notes/gather/GATHER_2274.md` rows S2274-1…-39, F2274-1…-53 (25 counted, the rest
-background) and I2274-1…-18. The bodies that decided the most are TEI P5 §11.6 (incipit exclusive of rubric;
+Sources for these rows: `notes/gather/GATHER_2274.md` rows S2274-1…-51, F2274-1…-67 (25 counted, the rest
+background) and I2274-1…-19. The bodies that decided the most are TEI P5 §11.6 (incipit exclusive of rubric;
 the Bodleian rubric/incipit pair), the National Diet Library incunabula glossary ("incipit" as the heading
 sentence), DIMEV (normalised heading, sub-decimal numbers, "See" links, first and last lines), the *In Principio*
 manual (incipit more stable than title; one work may have several), the Cantus ID and variant rules (text-plus-
@@ -54,6 +55,8 @@ arenga), SKILLNET (the *titulus* as the outside address), HMML and msdesc (secun
 Registers* (dated summaries, register folio), Murano's *Initia* (literal-character sort; two formularies opening
 "A. B. C."), the *Shijing* sources (headings vs Mao numbers; six wordless titles), Encyclopedia.com (roll cited
 by incipit, title at end, *sillybos*), Ostrowski (first-word titles; *titulus* = inscription) and Alcock's review
-of Buzi (title as description then identifier, end-to-head movement, later addition, different hand).
+of Buzi (title as description then identifier, end-to-head movement, later addition, different hand), and
+Mac Góráin's *Classical Philology* article on *arma virumque* (a first line that is "not a title" yet becomes
+"a kind of second title" once a culture cites it).
 Not read and named in the note: Sharpe's *Titulus*, Holtz's "Titre et incipit", Murano's full file, Mallan,
 Willoughby's article, and the Sorbonne probatoria page.
