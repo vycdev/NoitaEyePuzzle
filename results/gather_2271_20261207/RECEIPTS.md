@@ -35,9 +35,9 @@ prefixes in `FETCH_MANIFEST.txt`).
 | second-sitting checks, manifest, budget, commit, push | 10:00–10:25 |
 | third sitting starts (continuation, after the 09:23 UTC commit) | 09:24 |
 | t9 *Liber diurnus* (CE 1913, Wikipedia); 1911 *Britannica* "Letter"/"Encyclical" skimmed | 09:26–09:29 |
-| t10 Stonor letters, vol. 1 (nos. 52, 59, 76, dorse addresses, Jhesu close) | 09:30–09:41 |
-| third-sitting writing (section, rows, Time) | 09:33–09:43 |
-| third-sitting checks, budget, commit, push | 09:43–10:00 |
+| t10 Stonor letters, vol. 1 (nos. 52, 59, 76, dorse addresses, Jhesu close) | 09:30–09:33 |
+| third-sitting writing (section, rows, Time) | 09:33–09:35 |
+| third-sitting checks, budget, commit`d0db7f05f`, push | 09:35–09:37 |
 
 **Clock correction.** The second sitting's written end-time "09:32" cannot be right: its commit `f06573c6e` is
 timestamped 2026-12-07 09:23:14 UTC (11:23 +0200), and this continuation began at 09:24. The second sitting's
@@ -46,10 +46,10 @@ third sitting's rows above are `date -u` readings. Nothing is re-based or rounde
 uses the clock blocks as blocks and is labelled an estimate.
 
 Measured reading: **about 55 minutes in the first sitting**, **about 35 minutes in the second** (blocks t1–t8)
-and **about 14 minutes in the third** (blocks t9–t10) — **about 104 minutes in all**. The brief's 120-minute floor
-is therefore **short by about 16 minutes and was missed**; the continuation's 110-minute point (09:43 since
-07:53) was reached at the wall clock and the sitting stopped there. `notes/gather/GATHER_2271.md` (Time) says the
-same.
+and **about 9 minutes in the third** (blocks t9–t10) — **about 99 minutes in all**. The brief's 120-minute floor
+is therefore **short by about 21 minutes and was missed**, and the continuation's 110-minute point (09:43) was
+not reached: the third sitting stopped at 09:33 with the named places read and the last probes dead. This is
+recorded as missed, not rounded up. `notes/gather/GATHER_2271.md` (Time) says the same.
 
 ## Stage 0 screen (commands and counts)
 

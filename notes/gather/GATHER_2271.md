@@ -730,14 +730,15 @@ printed blank, all listed under [Found, not read](#found-not-read). The same sho
 | supplementary | 08:48–08:58 | the papal chancery's engrossing office, the general address of letters patent, Lord Scales' four letters, more Cely and Paston |
 
 **Measured reading: about 55 minutes in the first sitting**, **about 35 minutes in the second** (blocks t1–t8)
-and **about 14 minutes in the third** (blocks t9–t10, 09:24–09:41) — a measured total of **about 104 minutes**
-against the brief's 120-minute reading floor, **short by about 16 minutes** and recorded as missed rather than
-padded. The third sitting is the continuation recorded in `RECEIPTS.md`: it resumed at 09:24, read the two places
-the first two sittings had left open (the chancery's form book and a third letter collection), and stopped at the
-continuation's 110-minute point by the wall clock (09:43) with the named places read and no new item yielded by
-the last two probes. **Writing: about 10 minutes in the first sitting, about 45 in the second and about 20 in the
-third** (the new section, rows, Time and Limits); **ledger duty, pending rows, receipts, manifest, map, budget
-check and the commits: about 55 minutes** across the three sittings.
+and **about 9 minutes in the third** (blocks t9–t10, 09:24–09:33) — a measured total of **about 99 minutes**
+against the brief's 120-minute reading floor, **short by about 21 minutes** and recorded as missed rather than
+padded. The third sitting resumed at 09:24 with the note already written by the first two sittings, read the two
+places those sittings had left open (the chancery's form book and a third letter collection), and stopped at
+09:33 when the last probes (three German Wikipedia titles, the Vatican Archives page, two archive searches)
+returned nothing; the continuation's 110-minute reading point (09:43) was therefore **not** reached, and the
+remaining time went to writing, receipts and checks. **Writing: about 10 minutes in the first sitting, about 45 in
+the second and about 10 in the third**; **ledger duty, pending rows, receipts, manifest, map, budget check and
+the commits: about 55 minutes** across the three sittings.
 
 First-sitting blocks were those tabled above. Second sitting:
 
@@ -751,8 +752,8 @@ First-sitting blocks were those tabled above. Second sitting:
 | t6 | 09:14–09:30 | Giffard at length: general addresses, *inspeximus sub hac forma*, the 38 memoranda, the letters' frames |
 | t7 | 09:24–09:28 | Gregory IX t. 1 at length (one long letter of 1230), the dotted names, further writ specimens |
 | t8 | 09:28–09:32 | the *Registrum brevium*'s title page and a second specimen; the British History Online entries at length |
-| t9 | 09:27–09:36 | the *Liber diurnus* in the 1913 *Catholic Encyclopedia* and Wikipedia; the 1911 *Britannica* "Letter" and "Encyclical" entries (skimmed, not counted) |
-| t10 | 09:36–09:41 | the Stonor letters, vol. 1: three letters with their dorse addresses, the shared "Jhesu" close, the postscript |
+| t9 | 09:26–09:29 | the *Liber diurnus* in the 1913 *Catholic Encyclopedia* and Wikipedia; the 1911 *Britannica* "Letter" and "Encyclical" entries (skimmed, not counted) |
+| t10 | 09:30–09:33 | the Stonor letters, vol. 1: three letters with their dorse addresses, the shared "Jhesu" close, the postscript |
 
 ## Limits
 
