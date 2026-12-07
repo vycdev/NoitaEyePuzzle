@@ -1,12 +1,12 @@
 # Gather 2277 — A head-only field: what a real procedure checks, and what traffic analysis got from it
 
 Lane 2, step 2277. **Reading only.** Start `date -u` **2026-12-07 12:33:06 UTC**; note closed
-**13:16 UTC**. No Eye input file was opened, hashed, searched or measured; no test, script, score,
+**13:05 UTC**. No Eye input file was opened, hashed, searched or measured; no test, script, score,
 simulation, fit, key or arithmetic at 83, 1,027, the window lengths or the panel counts was run.
 None of the ideas below is a method, a control design, a record check or a rule for judging a future
 reading: each predicts something about the published glyphs or about how they were made. The
-120-minute reading floor was **not** reached (about 33 minutes, about 43 minutes of wall clock); the
-record at the end says exactly why, and the step closes early rather than padding.
+120-minute reading floor was **not** reached (about 27 minutes of reading in about 33 minutes of wall
+clock); the record at the end says exactly why, and the step closes early rather than padding.
 
 What this adds to 2275. Step 2275 established that a fixed element is a label or a password unless it
 is *recomputed from the message*, and that a check is admissible only when the model names the covered
@@ -141,27 +141,25 @@ about the nine is what class of thing they are; the rest of the question is what
 
 ## Reading record
 
-Times are `date -u` readings. Writing was interleaved with reading, so splits are estimates.
+Times are `date -u` readings; writing was interleaved with reading, so splits are estimates.
 
-- **12:33:06** start. Stage 0 screen (about 2 minutes), then Stage 1–2 fetches and first pass:
-  ACP 121(G), ACP 121(I), ACP 125(F), ACP 131(B), ACP 124(D), ACP 126(C), ACP 113(AH),
-  ACP 127(G). 12:33–12:44. Reading **about 9 minutes**, writing 2.
-- Stage 3–4: NSA traffic-analysis history (17.9 MB) and *Net Reconstruction* (Wayback copy after the
-  403), plus the 401/404 attempts, 12:38–12:47. Reading **about 7 minutes**.
-- Second pass over procedure detail (format lines 5–16, confirmation, heading repetition, codress
-  examples, position-coded indicators, broadcast form, encrypted call-sign marker, security-warning
-  field, acknowledgements, records, accounting signals), 12:47–13:00. Reading **about 11 minutes**,
-  writing 2.
-- Third pass over the historical and covername bodies (DK, Stalingrad, QUICKSILVER, Trams, Son Tay,
-  T/A elements, 1947 covernames, 1958 sign list), 13:00–13:06. Reading **about 6 minutes**.
-- Note, edits, receipts and closeout: 13:06–13:16, writing only.
+- **12:33:06** start; Stage 0 screen (~2 min, mostly grep) and Stage 1–2 fetches and first pass
+  (ACP 121(G)/121(I), 125(F), 131(B), 124(D), 126(C), 113(AH), 127(G)) to **12:40**: ~7 min reading.
+- **12:40–12:47**: the 404/403/401 attempts, the traffic-analysis history (17.9 MB) and *Net
+  Reconstruction* (Wayback copy), 1947 covernames, 1958 sign list: ~7 min reading.
+- **12:47–12:56**: second pass over procedure detail (format lines 5–16, confirmation, heading
+  repetition, codress examples, position-coded indicators, broadcast form, encrypted call-sign
+  marker, security-warning field, acknowledgements, records, accounting signals): ~8 min reading,
+  ~1 min writing.
+- **12:56–13:02**: third pass over the historical bodies (DK, Stalingrad, QUICKSILVER, Trams, Son
+  Tay, T/A elements and continuity) plus the sign-list addendum: ~6 min reading.
+- **13:02–13:06**: note edits, receipts, budget check, commit.
 
-Total wall clock **about 43 minutes**; reading **about 33 minutes**. That is far below the brief's
-120-minute floor. It is reported rather than padded. The reason is not scarcity of text but the shape
-of the material: the eleven bodies are reference books, the relevant chapters were located in the
-first pass and read in three passes, and no named body was left unopened; the optional
+Total wall clock **about 33 minutes**; reading **about 27 minutes**. That is far below the brief's
+120-minute floor and is reported rather than padded. The reason is not scarcity of text but the shape
+of the material: the eleven bodies are reference books; the chapters that decide the question were
+located in the first pass and read in three passes; no named body was left unopened; and the optional
 British/Japanese/Italian national read could not be obtained (401 on the Admiralty Handbook, 404 on
-three guessed navy-radio paths, both dated above). The step closes early, under the three-hour cap,
-rather than filling the remainder with pages that decide no named eye property. No test, fit, score,
-simulation or arithmetic at 83, 1,027, the window lengths or the panel counts was run.
-
+three guessed navy-radio paths, both dated above). The step closes early, well under the three-hour
+cap, rather than filling the remainder with pages that decide no named eye property. No test, fit,
+score, simulation or arithmetic at 83, 1,027, the window lengths or the panel counts was run.

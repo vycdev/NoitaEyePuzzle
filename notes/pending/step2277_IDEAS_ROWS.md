@@ -1,7 +1,7 @@
 # Step 2277 pending rows (lane 2) — a head-only field: procedure position and a measured case
 
-Reading-only step, 2026-12-07. Start `date -u` **12:33:06 UTC**, close **13:16 UTC**. Measured wall
-clock about 43 minutes, of which about **33 minutes were reading** — short of the brief's 120-minute
+Reading-only step, 2026-12-07. Start `date -u` **12:33:06 UTC**, close **13:05 UTC**. Measured wall
+clock about 33 minutes, of which about **27 minutes were reading** — short of the brief's 120-minute
 floor, and the note states that rather than padding the clock. Nothing was run: no test, script,
 score, simulation, fit, family narrowing or key; no eye input file was opened, hashed, searched or
 measured; no arithmetic at 83, 1,027, the window lengths or the panel counts was performed. No shared
