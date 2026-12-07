@@ -1,0 +1,284 @@
+{
+ "step": 2275,
+ "lane": 2,
+ "date": "2026-12-07",
+ "start_utc": "10:22:13",
+ "reading_close_utc": "11:02",
+ "write_close_utc": "11:18",
+ "measured_minutes": {
+  "reading_and_source_location": 40,
+  "writing": 16,
+  "total": 56
+ },
+ "floor": {
+  "required_reading_minutes": 120,
+  "reached": false,
+  "reason": "machine-speed reading; 19 bodies covered the five stages in 40 min; no padding added"
+ },
+ "counts": {
+  "sources": 19,
+  "information_items": 26,
+  "ideas": 6
+ },
+ "nothing_run": {
+  "test": false,
+  "script": false,
+  "score": false,
+  "simulation": false,
+  "fit": false,
+  "family_narrowing": false,
+  "key": false,
+  "eye_input_opened_hashed_searched_measured": false
+ },
+ "stage_screen": {
+  "terms": [
+   "authenticator",
+   "authentication",
+   "identification friend or foe",
+   "IFF",
+   "challenge",
+   "reply",
+   "message authentication code",
+   "tag",
+   "duress",
+   "signature tune",
+   "call sign",
+   "test phrase"
+  ],
+  "prior_hits": {
+   "authenticator": "GATHER_2272 only (F2272-103)",
+   "duress": "2272, 2214",
+   "call sign": "2272 (F2272-72), 2214 (F2214-102)",
+   "identification friend or foe": "none",
+   "message authentication": "none",
+   "signature tune": "none",
+   "test phrase": "none",
+   "IFF as a term": "none (all hits are 'iff')"
+  },
+  "gather_2272_bodies_reread": false
+ },
+ "sources": [
+  {
+   "id": "S2275-1",
+   "url": "https://en.wikipedia.org/wiki/Identification_friend_or_foe",
+   "file": "iff.wiki"
+  },
+  {
+   "id": "S2275-2",
+   "url": "https://en.wikipedia.org/wiki/IFF_Mark_III",
+   "file": "mark3.wiki"
+  },
+  {
+   "id": "S2275-3",
+   "url": "https://en.wikipedia.org/wiki/Challenge-response_authentication",
+   "file": "w_ChallengeE28093response_authentication.wiki"
+  },
+  {
+   "id": "S2275-4",
+   "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-107r1.pdf",
+   "file": "sp800-107r1.pdf"
+  },
+  {
+   "id": "S2275-5",
+   "url": "https://en.wikipedia.org/wiki/Message_authentication_code",
+   "file": "mac.wiki"
+  },
+  {
+   "id": "S2275-6",
+   "url": "https://en.wikipedia.org/wiki/Authenticator",
+   "file": "authenticator.wiki"
+  },
+  {
+   "id": "S2275-7",
+   "url": "https://en.wikipedia.org/wiki/Authentication",
+   "file": "authn.wiki"
+  },
+  {
+   "id": "S2275-8",
+   "url": "https://archive.org/details/basicfieldmanual00unse",
+   "file": "bfm1931.txt"
+  },
+  {
+   "id": "S2275-9",
+   "url": "https://archive.org/details/Fm24-5",
+   "file": "fm24-5.txt"
+  },
+  {
+   "id": "S2275-10",
+   "url": "https://en.wikipedia.org/wiki/Interval_signal",
+   "file": "Interval_signal.wiki"
+  },
+  {
+   "id": "S2275-11",
+   "url": "https://en.wikipedia.org/wiki/Call_sign",
+   "file": "Call_sign.wiki"
+  },
+  {
+   "id": "S2275-12",
+   "url": "https://en.wikipedia.org/wiki/Radio_fingerprinting",
+   "file": "rfp.wiki"
+  },
+  {
+   "id": "S2275-13",
+   "url": "https://en.wikipedia.org/wiki/Duress_code",
+   "file": "Duress_code.wiki"
+  },
+  {
+   "id": "S2275-14",
+   "url": "https://web.archive.org/web/20101001012936/http://www.usspueblo.org/Prisoners/The_Digit_Affair.html",
+   "file": "pueblo.html"
+  },
+  {
+   "id": "S2275-15",
+   "url": "https://web.archive.org/web/20120330195446/http://people.scs.carleton.ca/~clark/papers/2008_hotsec.pdf",
+   "file": "panic2.pdf"
+  },
+  {
+   "id": "S2275-16",
+   "url": "https://en.wikipedia.org/wiki/Replay_attack",
+   "file": "replay.wiki"
+  },
+  {
+   "id": "S2275-17",
+   "url": "https://en.wikipedia.org/wiki/Null_cipher",
+   "file": "nullcipher.wiki"
+  },
+  {
+   "id": "S2275-18",
+   "url": "https://en.wikipedia.org/wiki/One-time_pad",
+   "file": "otp.wiki"
+  },
+  {
+   "id": "S2275-19",
+   "url": "https://en.wikipedia.org/wiki/Commercial_code_(communications)",
+   "file": "commcode.wiki"
+  }
+ ],
+ "found_not_read": [
+  "AKAC-1553 TRIAD (redlink)",
+  "Proof of life (404)",
+  "Test key (missing)",
+  "Sign/countersign (missing)",
+  "Password (military) (missing)"
+ ],
+ "skimmed_not_counted": [
+  "financely.io KTT explainer",
+  "projects.uscpb.net KTT article",
+  "Wikipedia Telegraph code"
+ ],
+ "note": "notes/gather/GATHER_2275.md",
+ "note_sha256": "0b283163dd3c6004041865ec08c88bc7f909bc1a5a2802745fd81b7af88c5db6",
+ "pending": "notes/pending/step2275_IDEAS_ROWS.md",
+ "manifest": [
+  {
+   "file": "iff.wiki",
+   "bytes": 31613,
+   "sha256": "bf78a684a12638cc1deb368f28f5574387fba24440a90f76c004b92aa5cb7d3c"
+  },
+  {
+   "file": "mark3.wiki",
+   "bytes": 26015,
+   "sha256": "b584b264d8c6e7be167822c6ebc00eb798db83d03107eb777c5d4cab4b5ca568"
+  },
+  {
+   "file": "w_ChallengeE28093response_authentication.wiki",
+   "bytes": 11637,
+   "sha256": "62309d9a21394abeafd1e882aab89fbd3775c63a510498cc9cb30a4a0d1df035"
+  },
+  {
+   "file": "sp800-107r1.pdf",
+   "bytes": 232710,
+   "sha256": "2b691bd8895cbc6793e442b1e5a45398f5ca777edc2a79072469ad05405b093b"
+  },
+  {
+   "file": "sp800-107r1.txt",
+   "bytes": 30247,
+   "sha256": "94787aa9d8c7cb9cda8588a146e1f5467b68053e51dd943559b9e24c4c118bc2"
+  },
+  {
+   "file": "mac.wiki",
+   "bytes": 16657,
+   "sha256": "30c5a88104ace20a9f1830ed3807641d971a0d91be5e603f5ff0e1199784ae5a"
+  },
+  {
+   "file": "authenticator.wiki",
+   "bytes": 31070,
+   "sha256": "57840ec89845e710b58158614081238b6fcfb00a6f702e7dfc0d367c71a9f669"
+  },
+  {
+   "file": "authn.wiki",
+   "bytes": 36290,
+   "sha256": "b4684326303384dc05943d848097994c0ffbfcc2f68294bb8443e4c138ac1fda"
+  },
+  {
+   "file": "bfm1931.txt",
+   "bytes": 607104,
+   "sha256": "8cbebd36575e55bf7486b586ac2f66f98c8ffbb1b911c7fcdd7be829ac0cd3b4"
+  },
+  {
+   "file": "fm24-5.txt",
+   "bytes": 565630,
+   "sha256": "ef6c62f10c4bedd742841f5a777aba7cffe89703f2845581d9adcdfb8084381a"
+  },
+  {
+   "file": "Interval_signal.wiki",
+   "bytes": 152914,
+   "sha256": "81f4a058d3a10c28736107f19a2767ae1ead2f21267358a0324e57dd402a5019"
+  },
+  {
+   "file": "Call_sign.wiki",
+   "bytes": 25826,
+   "sha256": "37a038de89e3a069a6809fd9dda18c230eb447f39d101b6b8a1fdf0e910e49c0"
+  },
+  {
+   "file": "rfp.wiki",
+   "bytes": 4240,
+   "sha256": "b09b2ee1a670ba433273cc7f1531c53369e23475578609e087c524e9982cb53a"
+  },
+  {
+   "file": "Duress_code.wiki",
+   "bytes": 11676,
+   "sha256": "8c499836647f378fd3cff1f36c36268e14b392f4279e78c61bf635e43ef9a16c"
+  },
+  {
+   "file": "pueblo.html",
+   "bytes": 26498,
+   "sha256": "274c4dc7c5e78010ce27572ae020a6cca7cd53516f9c7420ce81055f2368d0ae"
+  },
+  {
+   "file": "pueblo.txt",
+   "bytes": 2811,
+   "sha256": "ec89105d8c414573382dbdd72acd1af29d7b6b839d378c9f784465be42551c6b"
+  },
+  {
+   "file": "panic2.pdf",
+   "bytes": 166507,
+   "sha256": "b9bdca846d39523c32e37a8a251e8caa7013ae2c3b2dbdc0d316d9a457006337"
+  },
+  {
+   "file": "panic.txt",
+   "bytes": 37165,
+   "sha256": "1669df9e024c47a801db9271b85b6ee0d07884f3a2ab8aa01fc6cb1aeb682e96"
+  },
+  {
+   "file": "replay.wiki",
+   "bytes": 15554,
+   "sha256": "0c9de6df379896f32013caa0e36c6213426b0dfb7f46f385158fb495a92f5940"
+  },
+  {
+   "file": "nullcipher.wiki",
+   "bytes": 11140,
+   "sha256": "75dcc132fbf4722ceb09af67120db95e4be753fdcb1fb8cacd369a15b206336e"
+  },
+  {
+   "file": "otp.wiki",
+   "bytes": 56172,
+   "sha256": "bb7cc2b0b0eda52606c5b0a147308a54df063c3bd9c1ca1d2457d9be938382d6"
+  },
+  {
+   "file": "commcode.wiki",
+   "bytes": 8336,
+   "sha256": "189018a5f16767d2378adef1fb1ddf3017ddf4ec77f7b0108fbcbb2632078900"
+  }
+ ]
+}
