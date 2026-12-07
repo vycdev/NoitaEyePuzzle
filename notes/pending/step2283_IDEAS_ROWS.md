@@ -1,13 +1,14 @@
 # Step 2283 — rows for lane 1 to fold
 
 **Two-sentence summary for the top of `notes/IDEAS.md` (plain English).**
-I read ten documents to see what real message systems put at the end of a message outside the American
+I read twelve documents to see what real message systems put at the end of a message outside the American
 and Japanese services: the 1943 combined British–American radiotelegraph procedure, a 1945 War
 Department publication list, a British wartime intercept instruction, a Canadian Army signalling
 pamphlet, the Royal Air Force's 1939 signal manual, the French Army's 1925 cryptography course, an
 Italian 1928 cryptology text, the French Army's 1935 signal manual for regimental signallers, the
-Italian official print of the 1927 Washington radio regulations and a 1944 combined operating-signals
-extract. The combined procedure ends with a repeat of the time and an end signal and keeps the group
+Italian official print of the 1927 Washington radio regulations, a 1944 combined operating-signals
+extract, a 1945 US Navy handbook listing the combined series, and a British Army telegraph message book
+of 1892. The combined procedure ends with a repeat of the time and an end signal and keeps the group
 count in the heading, the RAF puts the time of origin at the end and counts it as the last group while
 adding an uncounted time of receipt, the French field service puts its word count in the preamble,
 counts the text only, and checks it by having the receiver count again and read it back, the French
@@ -53,3 +54,17 @@ into vocabulary. The reasons are in `notes/gather/GATHER_2283.md` under Ideas.
 - "Only the US and Japanese services put a check at the tail" is not a usable claim: the Italian tail
   carries the group count (F2283-30 series) and the international tail carries the sender's call sign
   (F2283-41). Position is procedure-specific.
+
+## Added by session 3 (continuation 2)
+
+No new idea and no new Tier 1 row. Two things lane 1 should carry:
+
+- **A caution for the absent-close claim.** A British Army telegraph message book of 1892 puts the
+  word count and the office of origin in the *sheet's* head and its only foot field — the sender's
+  signature — is "not signalled with the message" (F2283-43). So "the message has no close" is a claim
+  about the **transmitted stream**; a copy off a sheet can lose a close the sheet still shows. This
+  narrows what an absent close can prove; it does not change I2283-1.
+- **Stage 1 closes.** A 1945 US Navy handbook lists the CCBP series independently and gives CCBP-6 as
+  "Extracts of CCBP5 for aircraft" (F2283-42) — a different gloss from FM 21-6's, and still a
+  visual-signalling derivative, not a message-endings publication. No CCBP-7 body is open (AWM
+  catalogue record only). The Italian negative is now twelve entries.
