@@ -38,3 +38,14 @@ Note for the folder: the third session also **corrected** F2289-26/I2289-4's sta
 corpus returns 401 while the released sibling corpus documents independent per-document keys, and no release of
 the public toolkit implements a pool-to-subset drawing rule. I2289-4 therefore stands as a hypothesis borrowed
 from an unavailable setting, not as a measured precedent. Nothing in this file was deleted.
+
+## One row added by the fourth continuation of the same step (2026-12-07, from 22:36 UTC)
+
+| id | idea | predicts | what a test would do and cost | status |
+|---|---|---|---|---|
+| I2289-7 | **A segment-length multiset is not evidence of boundaries; only a position-indexed statistic can carry that weight.** A 2026 measurement on another unsolved stream shows the printed segment lengths *fitting English* while every order statistic is at the null (z = −1.2 against ≈ +7.5 for solved pages, twelve tests all p ≥ 0.38), and shows that permuting the printed lengths within sentence drives ten segment-indexed statistics from power 1.00 to ≤ 0.033. So any claim that the eyes' cuts at 2, 5, 9, 20 and 24 mark plaintext boundaries must rest on a statistic invariant under permuting the segment lengths — the aligned windows (indexed by position, not by segment) or label dependence across a boundary — and not on the sizes of the segments or on any count per segment. | If the cuts are boundaries, the aligned windows should straddle them at a rate the cut positions themselves predict; if the cuts are annotations over one contiguous stream (a scrambled length multiset), window alignment and cut positions are independent, and per-segment counts look informative only because the segment sizes are language-like. The two accounts give opposite signs on the straddle statistic, so a body whose segment sizes fit while the straddle count sits at its permuted null is the signature of a decoy segmentation, not of a cipher with word breaks. | One straddle count of the published windows against the cut positions, with the cut positions permuted within each body as the null and the segment-length permutation as the second null; no key, no search. Under an hour on published positions. Not run. Distinct from T5, which asks whether label *dependence* crosses a boundary rather than whether window alignment depends on the cut positions at all. | unrun |
+
+Note for the folder: the fourth session also added **F2289-41**, which **partly closes** the single-reader caveat
+behind I2289-5: the same project's second blind reader scores canon on 279/279 glyphs at κ = 0.969, for a pooled
+two-reader error bound ≤ 2.1 % (O/A/AE ≤ 5.2 %, M/D ≤ 14.8 %). That sharpens I2289-5's control price rather than
+changing it. Nothing in this file was deleted.

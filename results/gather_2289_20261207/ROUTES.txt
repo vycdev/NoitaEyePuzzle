@@ -106,3 +106,19 @@ GET https://api.stackexchange.com/2.3/questions?site=crypto&fromdate=1764979200 
 GET https://api.github.com/repos/Dukotah/cicada3301/issues?state=all&sort=updated       -> #33 (21:18), #31/#32 (00:04), #29/#28 (12-05), #26/#27 (12-04)
 GET https://api.github.com/repos/Dukotah/cicada3301/issues/{26,29,31,32,33}             -> bodies read
 Mon Dec  7 22:34:34 UTC 2026
+
+--- session 4 (2026-12-07 22:36 UTC onward) ---
+GET https://export.arxiv.org/api/query?search_query=cat:cs.CR&max_results=40   -> newest 2026-12-04T18:58:17Z
+GET https://eprint.iacr.org/complete/                                          -> newest 2026/3181
+GET https://api.crossref.org/works?query.bibliographic=Deciphering+Mary+Stuart -> DOI + 2023-02-08, no abstract
+GET https://www.tandfonline.com/doi/full/10.1080/01611194.2022.2160677         -> 403 (refusal, no retry)
+GET https://raw.githubusercontent.com/Dukotah/cicada3301/master/liber-primus/HUMAN-ORACLE.md -> 200
+GET .../analysis/round45/SYNTHESIS.md                                          -> 200
+GET .../analysis/round46/SYNTHESIS.md                                          -> 200
+GET https://api.github.com/repos/Frostbyrne/short-cipher-ledger/commits?since=2026-12-02 -> 30 commits, all 7 Dec
+GET .../git/trees/HEAD?recursive=1                                             -> 198 entries
+GET .../contents/results/{g1.md,g2b.md,g3.md,structure.md}                     -> 200 (tables)
+GET .../contents/research/prior_art.md, rohonc/research/prior_art.md,
+    phaistos/research/prior_art.md, rohonc/results/family_sweep.md             -> 200
+GET .../contents/research/dorabella_claims.md                                 -> 200; sections are (a)-(c) only
+GET http://export.arxiv.org/api/query?search_query=all:%22unsolved+cipher%22&sortBy=lastUpdatedDate -> newest 2017-10-06

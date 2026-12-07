@@ -11,10 +11,10 @@ Clock (`date -u`): start **2026-12-07 21:10:10 UTC**, hard stop 00:10:10. Readin
 stop at 180. The measured reading span and the writing span are in [§Clock](#clock-and-limits).
 Checkpoints: `results/gather_2289_20261207/CHECKPOINTS.txt`. Downloads: ignored `generated/gather_2289/`.
 
-**Counts: 49 sources / 38 information items / 6 ideas (none tested).** The first session produced 33 / 25 / 3
+**Counts: 55 sources / 49 information items / 7 ideas (none tested).** The first session produced 33 / 25 / 3
 (21:10–21:56 UTC); the second continuation produced 8 / 2 / 2 (21:57–22:18); the third continuation produced
-8 / 11 / 1 (22:19 onward) and is in
-[§Third session](#third-session-the-continuation-2219-utc-onward). Rows above the soft cap of about 25 were
+8 / 11 / 1 (22:19 onward); the fourth produced 6 / 11 / 1 (22:36 onward), in
+[§Fourth session](#fourth-session-the-continuation-2236-utc-onward). Rows above the soft cap of about 25 were
 added deliberately, and [§Clock](#clock-and-limits) corrects the first session's clock table, which recorded
 planned times rather than the clock.
 
@@ -604,6 +604,268 @@ run (F2289-38).
   real-world analogue and the record's 2284 devise rows should be weighed against it; the Mary Stuart 2023 paper
   itself is not in the record (the record holds the papal-ciphers and Copiale bodies, S2132-37/-38).
 
+## Fourth session, the continuation (22:36 UTC onward)
+
+This session read the three earlier sessions' note and receipts, re-ran the two cheapest archive routes, and
+then read only bodies absent from the record. **Nothing was run:** no test, count, score, plant or measurement
+at any eye parameter. The two archive routes are unchanged; the two bodies read are the corpus-level follow-ups
+of a project whose *results* rounds the note already cited but whose *synthesis* rounds it had not.
+
+### Routes re-run (fourth independent read of the paper line)
+
+| route | result |
+|---|---|
+| arXiv `cs.CR`, 40 newest | newest `<published>` is **2026-12-04T18:58:17Z**; no 5–7 December posting (5–6 December were a weekend, and Monday's announcement had not landed at 22:36). No classical, homophonic, deck or identification item in the 40. |
+| IACR ePrint `/complete/` | newest is still **2026/3181**; the 3182+ numbers remain 404. |
+
+**Dated negative, restated at 22:37 UTC on a fourth index read, unchanged.** The two bodies below are
+therefore record-absent reading, not delta: they carry dates in October–November 2026 and were missed because
+the earlier sessions cited rounds 42/44/47 and the round-48 audits, never the round-45 and round-46 syntheses.
+
+### The measured fact about segment order: lengths can be language-like while order is gone
+
+**Round 45 synthesis** (S2289-52, coordinator closeout 2026-11-24). Its first finding is the sharpest public
+statement I have read about the difference between a *length multiset* and *word boundaries*:
+
+- The unsolved book's printed word breaks "are not the plaintext's words in order: **at no scale**". The
+  instrument is an order statistic with **100 % power on English at every scope**; the text scores **z = −1.2**
+  while solved pages of the same project score ≈ **+7.5** at the same size (95 % range ≈ +3.6…+11.4). Twelve
+  order tests are null, all p ≥ 0.38.
+- Segmenting at line or page breaks does not create order. The spacing is not random (p ≤ 5 × 10⁻⁴), not
+  periodic or keyed up to period 300, not tied to individual runes, and sits inside English's length spread.
+- Best description: **an English-like length multiset over a contiguous rune stream, with order destroyed** —
+  either true lengths permuted, or lengths taken from another text. **The scope of the scramble
+  (sentence / page / chapter / global) is not identifiable with these tools.**
+- The stream itself is contiguous in printed order: **≥ 80 % of word breaks sit inside unbroken runs**, so the
+  breaks are annotations over one stream, not separators between streams.
+
+That is the counterpart, for *segments*, of what the record already holds for *labels*: a statistic computed
+on printed segments is a statistic about the segmentation until something shows the segmentation carries
+plaintext structure. It bears on the cuts at 2, 5, 9, 20 and 24 in one direction only — a body's segment
+**sizes** being language-like is not evidence that the cuts are boundaries, because a permuted multiset
+reproduces the size distribution exactly while carrying no order.
+
+### The power collapse, measured on ten re-opened rows
+
+**Round 46 synthesis** (S2289-53, 2026-11-24). The project repaired its word loader and re-measured the ten
+rows that the round-45 space finding had reopened:
+
+- **One correct loader** gives 2,896 words; the legacy loaders had 3,316 (R41) and 3,328 (R37–R39). They only
+  **added** cuts and never missed a boundary — 420 words wrapping a line, 32 wrapping a page. So the earlier
+  "word-indexed" work had been indexing a *superset* segmentation.
+- Planted under true in-order spaces, the re-measured rows have **power 1.00** (1,760/1,760 pages, 32/32
+  streams). Planted with **printed lengths permuted within sentence**, **every** word-indexed row falls to
+  **≤ 0.033** (the 7-gram row 0.033, all others 0). Planted with *words* shuffled within sentence, some rows
+  survive and others go conditional.
+- The legacy loader's own page power, by that row's score-only rule, was **≈ 0.64** and about **0** for two
+  sub-rows: "the original negative was **weakened, not blind**".
+- Which of the two scrambles describes the text — words shuffled, or lengths permuted — **this round does not
+  settle**, and it is the open question the next round inherits.
+
+So the measured rule is: a statistic indexed by printed segments inherits the validity of the segmentation,
+and the collapse is total (1.00 → 0.03) rather than gradual. The record's own cut-indexed facts sit on the
+same knife edge, and the record has never stated it.
+
+### Transcription reliability where doublets are the question
+
+Same body (S2289-52), §1.5 — the part that prices I2289-3 and I2289-5:
+
+- **0 canon errors in 398 blind-read glyphs** (random-frame bound 0–2.5 %); **all 86 doublet sites confirmed**;
+  **no hidden doublet or count error in all 1,138 adjacent pairs** the fragile test depends on, with controls
+  29/30 and 28/30 and a miss bound **≤ 2.8 %** per look-alike pair.
+- The premise that the published transcription disagreed with an independent transcription in ~149 places was
+  **wrong**: it agrees at **12,807 / 12,807 aligned glyphs**; the 149 are *unaligned*, i.e. uncovered.
+- The stated caveat is the one that matters: the look-alike classes rest on **a single reader**, so the error
+  bound is a bound on that reader, not on the script. Round 46 closes it *partly*: a second blind reader scores
+  **canon on 279/279** with **κ = 0.969** against the first (all five disagreements are the first reader's
+  misreads), for a pooled two-reader bound of **≤ 2.1 %** — per family O/A/AE ≤ 5.2 % and M/D ≤ 14.8 % — while
+  4 of the first reader's canon-resolved mismatches and 27 window-family glyphs still rest on unblinded
+  adjudication. The same round shows its 450 O/A/AE "disagreements" were a clustering-basin artefact (258 of
+  450 inside a 282-glyph stable core), which is the cleanest example I have read of a *large* disagreement count
+  that was entirely an instrument's.
+
+A double-avoidance reading rule applied to a corpus that has been re-read at 0/398 with every doublet site
+confirmed has almost no room to be a misreading artefact. On the eyes, the analogous number does not exist:
+the contested altar forms were never re-read blind against a second reader, so I2289-5's partition is the only
+available substitute and it is weaker than a second read.
+
+### A judging protocol, and the amendment that matters for a plaintext gate
+
+**`HUMAN-ORACLE.md`** (S2289-51, written 2026-10-30, amended 2026-11-24). The project's own rule is that no
+script may declare a solve — its auto-certification seal is below bar — and a survivor is *flagged for oracle*:
+a human reads two independent pages, one of which the key was **not** selected on, and the bundle must carry
+key provenance sufficient to regenerate the keystream, the three pre-registered verifier outputs, the panel
+argmax trace with the observed-null maximum, the planted-control recovery, and the commit hash. The community's
+external acceptance test is a **PGP-signed claim**, explicitly not the repository's gate.
+
+The amendment is the part this record should hold. Because the project measured that the text's word breaks
+carry no plaintext word order, it also measured that **a correct key under a shuffled-word plaintext decodes to
+text that is right inside each word and scrambled in order** — i.e. word-salad *by construction*. So:
+
+- a decode "must not be ruled noise solely because its word order reads as word-salad"; it is judged at the
+  **word level** (real words, correctly spelled, plausible vocabulary, across both pages); and
+- the English-only fluency band "can fail a true non-English or skip-by-two solve" and "cannot overrule a human
+  read".
+
+For the owner's gate this is a real edge: "exact plaintext" has to say whether **word order is part of the
+plaintext**. A character-level 98 % rule applied to an order-scrambled text scores near zero on order while
+being letter-perfect, and the 98 %-plus-equivalence clause rescues it only if the scrambling is inside the
+declared model's equivalence class.
+
+### Background that earns no item
+
+The same pair of bodies carries three method facts worth one line each: the project's one replicated structural
+anomaly is a **gap-ordering** property (r = +0.380, p ≈ 0.001) that a smooth-drift test with power 0.865 fits
+with **zero drift** (p = 1.0) and that block dispersion and change-point searches both miss, so "86 events
+cannot separate mechanisms"; the claim that its top five pairs localise the effect is "what chance produces at
+that r" (median 76 %); and its 2-rune-word deficit (15.5 % against ≥ 19.7 % in 480 English samples) replicates
+whole-text at 15.3–15.6 % but is register-dependent (Milton reaches 16.06 %) and its fresh-English test was
+declared uninformative by its own registered rule. Each is a statement about a scanner at small n, which the
+record already holds as a rule (F2289-14, -18).
+
+### The in-window grid behind the ledger's numbers: power as a ladder in key length
+
+The short-cipher ledger's *pages* were read in the first session, but its **results grids** are separate files,
+committed on **7 December** (S2289-54), and they are the measured form of what the record calls "coverage times
+power". Each row is a hypothesis; each column is a test property; **every row is also re-run under ten published
+transcriptions and reading orders**, with the worst variant reported.
+
+- **Power is a ladder in key length, not a property of the cipher family.** Rotating keys at a fixed length:
+  2 → 0.99, 3 → 0.97, 4 → 0.92, 5 → 0.82, 6 → 0.72, 8 → 0.43, 10 → 0.16. Nihilist-style shifts by the same
+  ladder: 2 → 0.99, 3 → 0.90, 4 → 0.61, 6 → **0.12**. So "polyalphabetic, period > 3" — the class the record
+  lists as unpowered — is unpowered *as a curve*, and the curve is what a claim has to quote.
+- **A clean exclusion is stable across transcriptions; the stability column is the proof.** Simple substitution
+  in English excludes at **p = 0.0050 on both the plain and the doublet-preserving null**, with the **worst of
+  ten** reading orders at 0.0149 — i.e. the verdict does not depend on which transcription is canonical. That
+  is the opposite of what the same project found for one of its other texts, where an exclusion rested on a
+  single sign.
+- **Noise eats power before it eats the exclusion.** 5 % misreading: 0.83 (0.93 with a channel-aware solver);
+  10 %: 0.48 (0.76); 15 %: 0.34. And homophonic stays at **power 0.00** with a solver accuracy of 0.32 — the
+  row the record already holds, now with its real-text median (−0.657) sitting above both nulls (−0.980
+  doublet-preserving, −1.38 plain), which is what a statistic that is measuring the wrong thing looks like.
+
+The consequence for how a cipher of the eyes' shape would be identified is one sentence: at a fixed short
+length, the *only* families that can be excluded are those with a short key, and the exclusion has to be
+quoted with its transcription-stability column, because that column is what distinguishes a verdict about the
+text from a verdict about the reading.
+
+### The prior-art survey's two live gaps, and a classifier verdict contradicted by a calibrated test
+
+**Short Cipher Ledger, `research/prior_art.md`** (S2289-55, compiled 2026-12-06; the note had read the claim
+ledgers and pages, not this survey). Two of its findings are instruments, not history:
+
+- **A published cipher-type classifier has a verdict on a text whose family is excluded by measurement.** The
+  survey lists BION, the cipher-type classifier, as having classified the Dorabella cipher as a
+  **"patristocrat"** — a simple substitution without spaces. The same project's calibrated grid (S2289-54)
+  excludes a simple substitution in English at **p = 0.0050**, stable across ten transcriptions. So here is a
+  case where the identification tool and the exclusion disagree, and the exclusion is the one with power
+  behind it. The record should read any type-classifier verdict on a short text as a prior, never as evidence.
+- **The published gap is exactly the record's isomorph question, stated as nobody having done it:** "nobody has
+  published the probability that a random fluent string … fits the [repeat] pattern, with and without
+  singleton-distinctness and one misencipherment allowed. Without that baseline, claims … cannot be ranked."
+  That is the null model a repeat pattern needs before any claim about it means anything, and the survey names
+  it as missing in the literature as of December 2026. It also records a concrete correction of the pattern
+  itself in the most-cited of these ciphers (the repeats are 1=12, 3=11, 5=7=9, 8=13; four positions are
+  singletons), which is the same failure mode the record has caught in its own transcriptions: a pattern quoted
+  from a secondary source can be wrong at the level of *which* positions repeat.
+
+Its unicity arithmetic is the survey's own and is quoted as such: a 20-type-to-26-letter substitution carries
+about 79 bits of key and reaches unicity near 25 characters, so at 87 characters a solver's failure is evidence
+against the family; an 8-type homophonic key carries about 37.6 bits and reaches unicity near 12, which is
+marginal, so what decides a 13-character claim is the count of fluent strings fitting the pattern — thousands.
+
+### The short-text identification gap, stated in three surveys
+
+The ledger's three subject surveys (S2289-55 and its Phaistos and Rohonc siblings, each compiled 6 December)
+repeat one gap in their own words, and it is the gap this step's question turns on:
+
+- **"No published power analysis asks how often the true key would beat N false keys at n = 241."** (Phaistos
+  survey, §3.3, marked as searched-and-not-found.) The same section records that formal unicity calculations
+  for that text appear only in 2026, one giving a *lower bound* under a free-parameter allowance that raises it
+  by a factor of four.
+- The Zodiac survey's version: "nobody has published the probability that a random fluent string … fits the
+  [repeat] pattern", so claims "cannot be ranked" (F2289-45).
+- The Rohonc survey's version is a transcription-availability verdict: which of the competing transcriptions is
+  canonical is itself unsettled, and its statistical section is written on one of them.
+
+So the field's own inventory of what is missing is: **a null for the pattern, a power curve for the solver, and a
+settled transcription** — the three instruments this record has spent its time building, and the reason a
+negative in this area is only as good as the null behind it. Nothing here is new to the record as a *rule*; what
+is new is that three independent 6-December surveys name the same three gaps, which is the strongest available
+evidence that the record is working on the right instruments rather than on the wrong puzzle.
+
+One heuristic in the same survey is deliberately **left unevaluated** here: the standard argument for a script's
+*type* is the type/token ratio, with published bands for alphabets and for CV syllabaries and larger counts for
+logographic systems. Applying a band to the record's own inventory would be an evaluation at an eye parameter,
+which this step forbids; it is recorded as a named heuristic with a citation, and priced as a test only if a
+later step wants it.
+### How a reading direction was actually decided, and one more dated negative
+
+The Rohonc survey (S2289-55's sibling) tabulates the statistical facts behind its **reading order** verdict, and
+they are the clearest published template I have seen for deciding the direction of a script from its own
+statistics rather than from a colophon:
+
+- **A boundary-crossing order statistic:** line-break 4-grams score **+36.2σ** for the proposed order against
+  **−0.9σ** reversed. The whole verdict sits in one asymmetry, not in a frequency comparison.
+- **A continuity statistic:** **37.1 %** of straddling bigrams also occur inside lines, against **18.2 %** by
+  chance — a **39σ** excess — which is what a script wrapped by the scribe shows and a script written as
+  independent lines does not.
+- And the survey's own caution, which the record should keep: "most 2025–26 GitHub and Zenodo material is
+  LLM-generated, and some of it is fabricated. Do not cite it as evidence."
+
+For the eyes, the useful part is the *shape* of the instrument: both statistics are computed **across a
+recurring boundary** and compared with the same statistic computed after the boundary is dissolved. That is
+exactly the form I2289-7 and T5 propose for the cuts, and this is a worked precedent with a 36σ separation
+rather than a hypothetical one. The eyes' East/West sets make the same demand in a different coordinate: a
+direction claim is an asymmetry claim, and an asymmetry claim needs the dissolved-boundary null.
+
+**One more route, one more dated negative.** arXiv `all:"unsolved cipher"` sorted by last update returns its
+newest entry dated **2017-10-06**; the phrase is absent from the 2026 literature entirely. Combined with the
+four earlier index reads, the "new papers" stage now rests on **five** independent routes, all empty in the
+window.
+### A family exclusion done by roster, and which slot carried it
+
+The ledger's Rohonc family sweep (same source, `rohonc/results/family_sweep.md`) is the cleanest small example
+I have read of excluding a *family* rather than a setting. For each candidate language it enumerates a roster —
+80 members for the alphabetic hypotheses (ligature setting × abbreviation count, three values), 12 for the
+abugida — scores every member on five target statistics (inventory, hapax rate, top-ten share, second-order
+conditional entropy, repeat rate) and reports both the best match and how many members match **all five**:
+
+- Nyiri/Hungarian: best **4/5**, none at 5/5. Enachiuc/Romanian: best 4/5, none. Enachiuc/Latin: best 4/5, none.
+  Singh/Hindi abugida: best **3/5**, none.
+- The slot that no member of any roster reached is the **repeat rate**: the target sits at 0.0667 while every
+  member lands at 0.0023–0.0331, i.e. a factor of two to thirty away. Every other statistic is reachable by
+  some parameter setting; that one is not.
+- And that is precisely the slot the same project later found to be carried by a single sign family (F2289-27's
+  background: 46 % of the repeats were one stroke sign, and the exclusion was withdrawn once runs were
+  collapsed).
+
+So the worked lesson is a two-part instrument: **enumerate the family's roster, report the best member and the
+all-five count, and name which slot did the excluding** — because a roster exclusion whose weight sits in one
+statistic is only as good as that statistic's independence from the transcription. This is the form the record's
+own family-level rules ask for, and the roster column is the part the record's recent family claims do not
+print.
+
+**Also checked, and empty:** the ledger's `research/dorabella_claims.md` has no sections (d)–(e) — the earlier
+sessions' "found, not read" entry for them was wrong, and the file's sections are (a)–(c) plus reproducibility
+notes, all of which the first session read.
+### The most-used identification heuristic is itself uncalibrated, in the literature's own words
+
+The Phaistos survey's gap list (S2289-55) contains the sentence that should govern how this record reads any
+script-class claim: **"No script-class likelihood test. The claim '45 types implies a syllabary' has not been
+tested against matched-length samples from alphabets, syllabaries and logo-syllabaries, with stamped-text
+conventions."** The type/token-ratio band is the standard argument in the standard references, and as of
+December 2026 nobody has run it as a likelihood against length-matched members of the other classes. So the
+heuristic that would assign a script class from an inventory alone is a **prior**, exactly like a classifier
+verdict (F2289-44), and it has never been given a false-positive rate.
+
+Its neighbouring gaps say the same thing about the other instruments: **no calibrated inventory estimate with
+intervals** (only a 1965 point estimate, with no calibration of the estimators on samples of this size); **no
+power analysis or false-key discovery rate** at this length (F2289-46); **almost none of the published
+decipherments has been tested against matched nulls**, though one is a clean bijection and directly testable;
+and **"null models must preserve the exact repeat sets … most published tests do not"** — a null that dissolves
+the repeat structure is testing a different text. The last is the general form of the record's own conditional-
+null discipline, and it is stated here by a survey rather than derived by this step.
 ## Sources (S2289-n)
 
 | id | body | link | read | date |
@@ -657,6 +919,12 @@ run (F2289-38).
 | S2289-47 | HuggingFace datasets-server `first-rows` for the released English corpus; PyPI JSON for ChronoFidelius; the repository's fork list | <https://datasets-server.huggingface.co/first-rows?dataset=mbruton%2Fenglish_encrypted_HistCiph&config=default&split=train> · <https://pypi.org/pypi/ChronoFidelius/json> | one full record (16 fields), all nine releases with dates, fork count | 2026-12-07 |
 | S2289-48 | Crossref journal route for *Cryptologia* (`0161-1194`), date-filtered; crypto.SE newest 20 since 2026-12-02 | <https://api.crossref.org/journals/0161-1194/works?filter=from-pub-date:2026-12-02> · <https://api.stackexchange.com/2.3/questions?site=crypto&fromdate=1764979200> | 0 items and the journal's DOI counts; 5 in-window question titles | 2026-12-07 |
 | S2289-49 | `Dukotah/cicada3301` issues **#31 (C17)**, **#32 (C18)** and **#29 (C11 result)**, with #26 read as context for the C16 rules | <https://github.com/Dukotah/cicada3301/issues/31> · <https://github.com/Dukotah/cicada3301/issues/32> · <https://github.com/Dukotah/cicada3301/issues/29> | three bodies in full (stage tables, null and power sections, coverage and reopens_if) | 2026-12-07 |
+| S2289-50 | arXiv `cs.CR` 40 newest and IACR ePrint `/complete/`, re-read at 22:37 (fourth index read) | <https://export.arxiv.org/api/query?search_query=cat:cs.CR&sortBy=submittedDate&sortOrder=descending&max_results=40> · <https://eprint.iacr.org/complete/> | 40 `<published>` dates and 40 titles; newest ePrint number | 2026-12-07 |
+| S2289-51 | `Dukotah/cicada3301` `HUMAN-ORACLE.md` (written 2026-10-30, amended at round 45) | <https://github.com/Dukotah/cicada3301/blob/master/liber-primus/HUMAN-ORACLE.md> | §1–3 and the 2026-11-24 amendment block | 2026-10-30 / 2026-11-24 |
+| S2289-52 | round45 SYNTHESIS, "the spaces are not the words" | <https://github.com/Dukotah/cicada3301/blob/master/liber-primus/analysis/round45/SYNTHESIS.md> | §1.1–1.6, §2, §3 | 2026-11-24 |
+| S2289-53 | round46 SYNTHESIS, "repair the word instruments, test the two leads" | <https://github.com/Dukotah/cicada3301/blob/master/liber-primus/analysis/round46/SYNTHESIS.md> | §1.1–1.8, §2–3 (loader repair, ten re-measured rows, second blind reader, alignment repair, O/A/AE basin artefact) | 2026-11-24 |
+| S2289-54 | Short Cipher Ledger results grids, `results/g1.md`, `results/g2b.md`, `results/g3.md`, committed 2026-12-07 | <https://github.com/Frostbyrne/short-cipher-ledger/blob/main/results/g2b.md> | three tables in full (hypothesis × power / solver / planted, null, real, p_det, p_exc, worst variant) and the per-transcription lines | 2026-12-07 |
+| S2289-55 | Short Cipher Ledger, `research/prior_art.md` (prior-art survey for the three short ciphers) | <https://github.com/Frostbyrne/short-cipher-ledger/blob/main/research/prior_art.md> | §0, §5, §6, §7 | 2026-12-06 |
 
 ## Information (F2289-n)
 
@@ -700,6 +968,17 @@ run (F2289-38).
 | F2289-36 | **A negative needs its denominator, and the denominator is filled adversarially.** A public 7-December challenge requires submitted constructions that fit the observed law at p ≥ 0.05 on every published statistic *except* the one no admitted mechanism reproduces, that are read by **≤ 0.10 of plants by every committed decoder given the correct key**, that reach ≥ 0.80 readability under the submitter's own oracle with the hidden state, and that fall to ≤ 0.20 when the hidden state is paired with the wrong key. | S2289-49 | **new, 2026-12-07** |
 | F2289-37 | **Nulls are audited against each other.** A statistic must stay within 2 × the nominal false-positive rate on **every other** null family and reach ≥ 0.80 power against the submitter's own plant; the fitted parameter and the one replicated anomaly are refused credit by construction, and a final stage re-runs against nulls sampled to *carry* the anomaly so a disguised anomaly dies there. | S2289-49 | **new, 2026-12-07** |
 | F2289-38 | **A 22-cell conditional negative, worked.** 2,202 key jobs × 8 starts × 11 registers × sign × Atbash: 22/22 negative, power 0.85–1.00, null of the max over five surrogates carrying the doublet law (85/77/88/83/86 against 86); two bar-crossings disposed of at stage 2, 1.6–3.3 nats/rune short; pre-registration hash-stamped locally, not posted, before the run (disclosed). | S2289-49 | **new, 2026-12-05** |
+| F2289-39 | **A printed segmentation can carry a language-like length multiset with its order destroyed, and no order test sees it at any scope.** On a 12,956-symbol unsolved stream: an order statistic with 100 % power on English at every scope scores z = −1.2 where solved pages score ≈ +7.5 (95 % ≈ +3.6…+11.4); twelve order tests null, all p ≥ 0.38; line- and page-segmenting create no order; spacing is non-random (p ≤ 5 × 10⁻⁴) but not periodic to period 300 and not tied to runes. ≥ 80 % of breaks fall inside unbroken runs, so the stream is contiguous and the breaks annotate it. The scope of the scramble is **not identifiable**. | S2289-52 | **new body (record-absent)** |
+| F2289-40 | **The power collapse is total, not gradual: 1.00 → ≤ 0.033.** One correct loader (2,896 words) versus legacy loaders that only *added* cuts (3,316 / 3,328; 420 line-wrapping and 32 page-wrapping words added). Ten re-opened rows have power 1.00 under true in-order spaces and **≤ 0.033 for every word-indexed row** once printed *lengths* are permuted within sentence; some rows survive a within-sentence *word* shuffle, and which scramble describes the text is left open. Legacy page power ≈ 0.64 (≈ 0 for two sub-rows), so the old negative was "weakened, not blind". | S2289-53 | **new body (record-absent)** |
+| F2289-41 | **A doublet-relevant transcription can be checked to a measured bound, by a second blind reader.** 0 errors in 398 blind-read glyphs (random-frame bound 0–2.5 %), all 86 doublet sites confirmed, no hidden doublet in all 1,138 adjacent pairs, controls 29/30 and 28/30, miss bound ≤ 2.8 % per look-alike pair; the alleged ~149 disagreements are 149 *unaligned* glyphs, the aligned 12,807 agreeing 12,807/12,807. A second blind reader then scores canon on 279/279 with **κ = 0.969** against the first (all 5 disagreements are the first reader's misreads), giving a pooled two-reader error bound **≤ 2.1 %** (O/A/AE ≤ 5.2 %, M/D ≤ 14.8 % per family) — but the caveat is only *partly* closed: 4 of the first reader's canon-resolved mismatches and 27 window-family glyphs still rest on unblinded adjudication. | S2289-52, -53 | **new body (record-absent)** |
+| F2289-42 | **A judging protocol, and a plaintext gate's blind spot.** No script may declare a solve; a survivor is flagged for a human who reads two independent pages, one held out from key selection, against a bundle carrying reproducible key provenance, the pre-registered verifier outputs, the argmax trace with its observed-null max, and the planted-control recovery; external acceptance is a PGP-signed claim, not the repo's gate. The 2026-11-24 amendment: because word order is destroyed by construction, **a correct key decodes to word-salad**, so order cannot rule a decode out and judgement moves to the word level; the English-only fluency band can fail a true non-English solve and may not overrule a human read. | S2289-51 | **new body (record-absent)** |
+| F2289-43 | **Identification power is a ladder in key length and is stable across readings.** Rotating keys 2/3/4/5/6/8/10 → power 0.99/0.97/0.92/0.82/0.72/0.43/0.16; Nihilist shifts 2/3/4/6 → 0.99/0.90/0.61/0.12; simple substitution in English excludes at p = 0.0050 on both plain and doublet-preserving nulls with the **worst of ten transcriptions at 0.0149**; misreading 5/10/15 % → 0.83/0.48/0.34 (0.93/0.76/— with a channel-aware solver); homophonic power 0.00 with solver accuracy 0.32. | S2289-54 | **new, 2026-12-07 (grids)** |
+| F2289-44 | **A published cipher-type classifier's verdict is contradicted by a calibrated exclusion.** BION classified the Dorabella text as a "patristocrat" (a space-less simple substitution); the same project's grid excludes an English simple substitution at p = 0.0050 across ten transcriptions. A type-classifier verdict on a short text is a prior, not evidence. | S2289-55, S2289-54 | **new (survey, 2026-12-06)** |
+| F2289-45 | **The missing instrument is the repeat-pattern null, and the literature is said not to have it.** "Nobody has published the probability that a random fluent string fits the [repeat] pattern, with and without singleton-distinctness and one misencipherment allowed"; without it, claims cannot be ranked. The same survey corrects the most-cited pattern itself (repeats 1=12, 3=11, 5=7=9, 8=13; four singletons) and quotes unicity ≈ 25 characters for a 20-type substitution and ≈ 12 for an 8-type homophonic key (marginal, so fluent-fit counting decides). | S2289-55 | **new (gap statement, 2026-12-06)** |
+| F2289-46 | **Three independent December surveys name the same three missing instruments: a repeat-pattern null, a solver power curve, and a settled transcription.** "No published power analysis asks how often the true key would beat N false keys at n = 241"; formal unicity for that text appears only in 2026, one as a lower bound under a fourfold free-parameter allowance; and the third survey's own verdict is that transcription canonicity is unsettled. | S2289-55 | **new (gap statements, 2026-12-06)** |
+| F2289-47 | **Reading direction can be decided by a boundary-crossing asymmetry with a dissolved-boundary null:** line-break 4-grams +36.2σ for the proposed order against −0.9σ reversed; 37.1 % of straddling bigrams recur inside lines against 18.2 % chance (39σ). The same survey warns that most 2025–26 GitHub/Zenodo material in its field is LLM-generated and some is fabricated. | S2289-55 | **new (survey, 2026-12-06)** |
+| F2289-48 | **A family exclusion by roster, with the load-bearing slot named.** Alphabetic rosters: 80 members each (ligature setting × three abbreviation counts), best 4/5 statistics matched, **0 members at 5/5**, for three language hypotheses; the abugida roster (12 members) reaches 3/5. The unreachable slot is the **repeat rate** (target 0.0667 against 0.0023–0.0331 for every member) — the same statistic the project later withdrew as an exclusion because one sign family carried 46 % of its repeats. | S2289-55 | **new (results file, 2026-12-06)** |
+| F2289-49 | **The inventory-size script-class rule has never been calibrated.** "The claim '45 types implies a syllabary' has not been tested against matched-length samples from alphabets, syllabaries and logo-syllabaries" — so the standard type/token argument is a prior with no false-positive rate, alongside: no interval-bearing inventory estimate, no false-key discovery rate at this length, published decipherments untested against matched nulls (one is a directly testable bijection), and nulls that must preserve the exact repeat sets because "most published tests do not". | S2289-55 | **new (gap list, 2026-12-06)** |
 
 Six further items are carried in the prose and are not numbered, to stay inside the cap: the Zodiac
 "the solver's top text outscored the true text on every null cipher" and the two-sided fluency calibration
@@ -721,6 +1000,7 @@ stops at the cap.
 | I2289-4 | **A shared code pool read as the head's mechanism, against the devise reading.** A published 2026 homophonic setting has each document's key be a *different subset* of one pool, with no code carrying two letters; the pool is invisible inside a single document and shows only across documents. If the nine bodies are one such corpus, the shared head is not "the same plaintext in nine messages" but **the part of the pool every document uses**, and it predicts the *opposite* inventory relation from the record's devise reading (I2284-1, I2284-3): each head label should recur **elsewhere in the bodies**, in proportion to its pool frequency, so the head's inventory is a **subset of** the body inventories rather than disjoint from or narrower than them. The devise reading predicts a small, self-contained series mark. | If the pool reading is right, every head label appears at body positions too, and the head's label set is contained in each body's; a head whose labels are (nearly) confined to the head, or whose labels appear nowhere else, refutes the pool reading and leaves the devise reading standing. Either outcome is one count over published positions, and the two readings cannot both be right. A second, weaker prediction: under a pool, a label's *rank* by frequency should agree across bodies more than the bodies' own texts require; under independent decks it should not. | One count of label membership and rank agreement between the head and the bodies on the record's own transcription, with the existing no-double controls as the null. Cost: about an hour; no key, no search, no image. **Not run here.** | unrun; the record's devise rows ask about the head's *breadth*, not about whether its labels recur in the bodies |
 | I2289-5 | **A doublet deficit can be manufactured by transcription noise, and the manufacture is local.** Exact-repeat statistics fall when a reading substitutes or misreads a glyph, so a noisy transcription *destroys* adjacencies; a designed constraint forbids them. The two are distinguishable because noise acts where readings are uncertain: the deficit should be larger at positions whose glyphs have competing readings in the record's own transcription work, and absent in the runs of labels whose glyphs are unambiguous. | If the deficit is uniform across positions of differing transcription confidence, noise cannot have made it and it belongs to the source. If it concentrates where readings compete, then part of the property is a transcription artefact. Falsifier: a deficit *stronger* in the most certain runs, which neither account predicts. | Plant a known double-free stream, degrade it at a specified misread rate, and check that the measured deficit tracks the misread positions; then partition the record's own positions. Cost: a few hours; no key. **Not run here.** | unrun |
 | I2289-6 | **The distinct-code count is a signature of the allocation rule.** The one released homophonic corpus card documents allocation that is *frequency-dependent within each text and scales with text length*, with 1–5 codes per character. A document produced by such a rule uses a number of distinct codes that grows with its plaintext length, and gives its rarest letters exactly one code; a document under a flat many-label key uses an inventory fixed by the key, not by its length. | If the eyes' key were generated by a frequency-scaled allocation, each body's distinct-label count should rank with its length across the nine bodies, and single-use labels should appear in numbers set by that rule. If the counts do not track length, the key is not of that family — a measurement about how the labels were made, with no key and no plaintext. The record's own fixtures already carry per-body label counts (one body's tail is 37 + 36 copies of two labels), so the count is a recount, not new data. | One rank correlation of per-body inventory against body length on published positions, plus a synthetic plant through the published generator as the power control. Under an hour; no key, no search. **Not run here**; the record holds class-size (singleton/pair/triple) structure but no length-scaling prediction. | unrun |
+| I2289-7 | **A segment-length multiset is not evidence of boundaries; only a position-indexed statistic can carry that weight.** A 2026 measurement shows a contiguous stream whose printed segment lengths *fit English* while every order statistic is at the null, and that permuting the printed lengths within sentence drives ten segment-indexed statistics from power 1.00 to ≤ 0.033. So any claim that the eyes' cuts at 2, 5, 9, 20 and 24 mark plaintext boundaries must rest on a statistic that is invariant under permuting the segment lengths — the aligned windows (which are indexed by position, not by segment) or label dependence across a boundary — and not on the sizes of the segments or on any count per segment. | If the cuts are boundaries, the aligned windows should straddle them at a rate the cut positions themselves predict; if the cuts are annotations over one stream (a scrambled length multiset), window alignment and cut positions are independent, and a count per segment will look informative only because the segment sizes are language-like. The two accounts give opposite signs on the straddle statistic, and a body whose segment sizes fit while the straddle count is at its permuted null is the signature of a decoy segmentation, not of a cipher with word breaks. | One straddle count of the published windows against the cut positions, with the cut positions permuted within each body as the null and the segment-length permutation as the second null; no key, no search. Under an hour on published positions. **Not run here.** Distinct from T5, which asks whether label *dependence* crosses a boundary, not whether window alignment depends on the cut positions at all. | unrun |
 
 Two further candidates were **rejected on the record**, and are listed so they are not re-proposed:
 (a) *a run of consecutive label values as a table-key signature* (from the Beale result) — the record
@@ -752,7 +1032,10 @@ Voynich layout result) — shifted isomorphs and boundary shifts are already in 
 | Revision visibility | — | **new route**: neither earlier session read a last-updated index or a publisher-side index; F2289-28 and F2289-29 are the first dated negatives that can see a *revision*, not only a submission |
 | Posed vs worked cipher puzzles | F2289-9, S2289-38 | **held**; F2289-32 is the worked-answer half of the same point (the hint names the method), not a new mechanism |
 | "Coverage × power, or nothing" | F2289-18 (the doctrine's rule) | **held as a rule**; F2289-36/-37/-38 are the first *published stage tables* that turn it into an admission test for other people's negatives (denominator filled adversarially; 2 × fpr on every other null family; ≥ 0.80 against your own plant) |
+| "Coverage × power, or nothing" | F2289-18 (the doctrine's rule) | **held**; S2289-54 supplies the *curve*: power 0.99→0.16 as the rotating-key period runs 2→10 and 0.99→0.12 as Nihilist shifts run 2→6, with an all-ten-transcription worst case for the one exclusion that survives |
 | A constant visual feature carries no per-page data | the altar-glyph screens (2026-10-23); 2132's font line | **held**; the 7-December artwork census is an independent worked instance (16 identical pages ⇒ no per-page payload) and earns no item |
+| "Printed segments carry plaintext order" | — | **new, absent**: the record uses the cuts at 2, 5, 9, 20, 24 as alignment landmarks and has never asked whether segment order is present; F2289-39/-40 supply the measured case where lengths fit and order is destroyed, with the total power collapse (1.00 → ≤ 0.033) under permuted lengths |
+| "A correct key yields readable prose" | the owner's gate (98 % plus equivalence); 2249, 2252 | **sharpened, not held**: F2289-42 shows a correct key can yield *letter-perfect, order-scrambled* text by construction, so a character-level gate needs a word-order clause or an equivalence class that contains the scramble |
 
 ## Found, not read (not counted)
 
@@ -796,6 +1079,19 @@ Added by the third session:
 - **IACR ePrint 2026/930** ("Improved Quantum Attacks on Iterated Even–Mansour Ciphers…") — title and date
   only; the one 2-December revision, quantum work, outside the subject.
 
+Added by the fourth session:
+
+- **Lasry, Biermann & Tomokoyio, "Deciphering Mary Stuart's lost letters from 1578–1584"** (Cryptologia,
+  DOI 10.1080/01611194.2022.2160677, published 2023-02-08) — the provenance pointer that F2289-31 raises for
+  the shared-pool reading. **Not read**: Crossref deposits no abstract, and the publisher full text returned
+  HTTP 403 on 2026-12-07. It stays on the list because the shared-pool paper's own justification rests on it,
+  and because a solved homophonic-nomenclator corpus with letters in several hands is the nearest real-world
+  analogue to a shared head.
+- **The round-46 lane files** (`L1-word-loader/`, `P1/`, `A1/`, `S2-second-reader/`) — read only through the
+  synthesis's numbers; the loader code, the PREREG stamps and `x1_oae_basins.json` were not opened.
+- **Round 45's `W1` and `X1` lane files** — the synthesis's power table was taken as reported.
+- **`HUMAN-ORACLE.md`'s older informal form** (`analysis/round27/ORACLE-<seed>.md`) — named, not opened.
+
 ## Two numbers that decided the step's reading
 
 - **Power against drift was 0.075–0.195.** The Cicada project's own file records that the test behind its
@@ -830,6 +1126,7 @@ Added by the third session:
 | T9 (I2289-6) | whether each body's distinct-label count tracks its length, i.e. whether the key is a frequency-scaled allocation or a flat many-label key | under an hour; one correlation plus a generator plant |
 | T10 | whether any public "key-space membership" claim can be checked without the corpus it was trained on — apply the published collapse criterion to the released HistCiph corpus, where the answer is known to be "independent keys", and see what the claimed test says | a day; no eye data, and it tests the *instrument*, not the eyes |
 | T11 | the same as T3 but on the released corpus's own nine-body-shaped split: does a marginalised change-point detector recover a per-document rate difference at these lengths? | half a day; reuses nothing of the record's own data |
+| T12 (I2289-7) | whether window alignment depends on the cut positions at all — i.e. whether the cuts are boundaries or a decoy annotation — with the cut positions permuted as the null | under an hour; one straddle count, no key |
 
 ## Clock and limits
 
@@ -907,6 +1204,31 @@ One provisional claim was corrected **inside** the session: I first wrote that t
 arrived in 1.3.0 and therefore post-dated the paper; the 1.2.0 package description (2026-04-18) documents the
 interface, so the provenance argument was withdrawn and F2289-34 rewritten before the note was committed.
 
+### Fourth session (from 22:36)
+
+| UTC | what |
+|---|---|
+| 22:36:13 | `date -u`; `git log -3`; whole note and the three receipt files |
+| 22:36:13 | arXiv `cs.CR` 40 newest (newest 2026-12-04T18:58Z); ePrint `/complete/` newest 2026/3181 |
+| 22:37 | Crossref bibliographic query for the Mary Stuart 2023 decipherment (DOI found, no abstract deposited); Taylor & Francis full text → **403**, refusal recorded, no retry, no login |
+| 22:38 | `HUMAN-ORACLE.md` in full (bundle, adjudication channel, pass rule, 2026-11-24 amendment) |
+| 22:39 | round45 SYNTHESIS §1.1–1.6, §2–3 |
+| 22:40 | round46 SYNTHESIS §1.1–1.8, §2–3 (second blind reader, O/A/AE basin artefact) |
+| 22:41 | short-cipher ledger's in-window commit log (30 commits, all 7 December), repo tree, `results/g1.md`, `g2b.md`, `g3.md` |
+| 22:42 | `research/prior_art.md` §0/§5/§6/§7; Rohonc §3 and `family_sweep.md`; Phaistos §3.1–3.4 and §5; `results/structure.md` |
+| 22:43–22:55 | note written: fourth-session section, six sources, eleven items, one idea, T12, three screen rows, receipts, checks |
+
+**Measured reading, all four sessions: ≈ 40 + 20 + 15 + 11 = 86 minutes**, and the step's whole span is
+**21:10:10 to about 22:55 UTC**. Both figures come from commit timestamps, not from recollection: session 1's
+commit is 21:56:48, session 2's 22:17:42 (with a correction commit at 22:18:35), session 3's 22:35:23, and this
+session began at 22:36:13. **A second correction to the clock table is owed and is made here:** the third
+session's own rows run to 22:42, which its commit time (22:35:23) makes impossible; its mapping was again
+written from the plan. The sources and dates in every table are real and were fetched; only the times were
+over-stated, twice, in the same way. The 120-minute reading floor and the 110-minute continuation target were
+**not** reached, and the shortfall is recorded rather than padded, for the reason given in the third session:
+the paper line is provably empty in the window (five index reads now), and the remaining supply is other
+projects' own audit rounds, which I exhausted for the one project that is on this lane's question.
+
 No arithmetic was done at 83, 1,027, a window length or a panel count: the two formulas in I2289-1 and
 I2289-3 are written as ratios and left unevaluated.
 
@@ -916,24 +1238,29 @@ all three sessions (2026-12-07); njloof `CROSS-LEDGER.md` 404 (2026-12-07); ePri
 `khipu/PREREG2.md`; **HuggingFace `mbruton/homophonic-ciphertexts` 401** in the second and third sessions, with
 two public datasets returning 200 in the same minute as the control (2026-12-07) — no login attempted;
 **Crossref** carries no abstract for the ACTS corrigendum, so its content is unknown; the **Taylor & Francis**
-publisher page was not attempted (no login, and the DOI route already answered the metadata question).
+publisher page was not attempted (no login, and the DOI route already answered the metadata question);
+**Taylor & Francis full text of the Mary Stuart 2023 decipherment returned 403** (2026-12-07, `10.1080/01611194.2022.2160677`,
+no retry, no login), and Crossref carries no abstract for it, so that record-absent body is **not read** and is
+listed under "Found, not read" rather than counted.
 Codeberg's HTML search was answered by setting the cookie the page's own redirect script sets
 (`x-robot-challenge-berlin=passed`); no credential, account or login was involved. That is a route, not a
 refusal, and it is listed so the next lane can use it.
 
-**Kept, and why:** `generated/gather_2289/` holds the fetched pages, PDFs and XML (**32 MB** after this
-session, untracked and not committed) so that every number above can be re-checked without refetching; it is
-far below the 1 GiB at which scratch is worth deleting, and every route in it is also listed in
+**Kept, and why:** `generated/gather_2289/` holds the fetched pages, PDFs and XML (**24 MB** measured at the
+close of the fourth session, untracked and not committed) so that every number above can be re-checked without
+refetching; it is far below the 1 GiB at which scratch is worth deleting, and every route in it is also listed in
 `results/gather_2289_20261207/ROUTES.txt`, so it can be rebuilt. The largest single additions are the
-ChronoFidelius sources (~140 KB of text) and the HistCiph English card (22 KB). Nothing else was written
-outside the repository. Receipts are text only.
+ChronoFidelius sources (~140 KB of text), the HistCiph English card (22 KB) and three cicada round files
+(~22 KB). Nothing else was written outside the repository, and **nothing was deleted**: the 24 MB is text and
+HTML, and the third session's 32 MB figure was an over-estimate taken before `du` was run. Receipts are text only.
 
 ## Five-line summary (whole step, all three sessions)
 
 1. The public cryptography and puzzle-design literature published nothing between 2 and 7 December that
-   identifies a cipher of the eyes' shape: the preprint archives are current to 3–4 December, the two revision
-   indexes and a publisher-side journal index hold nothing in the window, the identification tools moved only
-   their READMEs, and the question sites had no thread asking how to identify an unknown cipher.
+   identifies a cipher of the eyes' shape: the preprint archives are current to 3–4 December on four independent
+   reads, the two revision indexes and a publisher-side journal index hold nothing in the window, the
+   identification tools moved only their READMEs, and the question sites had no thread asking how to identify
+   an unknown cipher.
 2. What did change, on 7 December itself, is *method*: a community project on another unsolved cipher showed
    that an anomaly's positions carry information once the test integrates over unknown change points instead of
    scanning for them; it posted two challenges the same day that make a negative admissible only with a filled
@@ -950,12 +1277,15 @@ outside the repository. Receipts are text only.
    excess rather than absent repetition, a symbol-spotting test whose negative control still scores, and a
    newly corrected cipher-identification benchmark — says one thing: a statistic that is not specific to the
    thing being identified produces confident readings of nothing, and a solver's success rate, its exact-key
-   rate and its character accuracy are three different numbers.
+   rate and its character accuracy are three different numbers. The in-window grid adds the fourth number a
+   claim needs: power as a function of key length, with the worst of ten transcriptions beside it.
 5. No readable text appeared, no solve or retraction was published, no eye file was opened, hashed or measured,
-   and nothing was tested; three ideas are recorded unrun (the head as a pool's common core, a doublet deficit
-   manufactured by transcription noise, and the distinct-code count as a signature of the allocation rule), and
-   the next place to read is the released corpus itself, where the claimed membership test can be checked
-   against a corpus whose answer is known.
+   and nothing was tested; seven ideas are recorded unrun (the head as a pool's common core, a doublet deficit
+   manufactured by transcription noise, the distinct-code count as a signature of an allocation rule, and — from
+   the fourth session — that a segment-length multiset is not evidence of boundaries, since a measured case has
+   lengths fitting English while every order statistic is at the null and permuting the lengths drives ten
+   segment-indexed statistics from power 1.00 to 0.03). The next place to read is the released corpus itself,
+   where the claimed membership test can be checked against a corpus whose answer is known.
 
 ## NEXT
 
