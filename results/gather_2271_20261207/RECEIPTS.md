@@ -38,6 +38,9 @@ prefixes in `FETCH_MANIFEST.txt`).
 | t10 Stonor letters, vol. 1 (nos. 52, 59, 76, dorse addresses, Jhesu close) | 09:30–09:33 |
 | third-sitting writing (section, rows, Time) | 09:33–09:35 |
 | third-sitting checks, budget, commit`d0db7f05f`, push | 09:35–09:37 |
+| fourth sitting starts (continuation 3) | 09:38 |
+| t11 Rozière's *Liber diurnus*, vol. 1 (capitulation, incipit+"etc.", petition formula) | 09:38–09:42 |
+| fourth-sitting writing (section, rows, Time, Limits), manifest, checks, commit, push | 09:42–09:58 |
 
 **Clock correction.** The second sitting's written end-time "09:32" cannot be right: its commit `f06573c6e` is
 timestamped 2026-12-07 09:23:14 UTC (11:23 +0200), and this continuation began at 09:24. The second sitting's
@@ -45,11 +48,13 @@ clock rows and its "10:00–10:25" checks row are therefore local-clock estimate
 third sitting's rows above are `date -u` readings. Nothing is re-based or rounded up: the reading total below
 uses the clock blocks as blocks and is labelled an estimate.
 
-Measured reading: **about 55 minutes in the first sitting**, **about 35 minutes in the second** (blocks t1–t8)
-and **about 9 minutes in the third** (blocks t9–t10) — **about 99 minutes in all**. The brief's 120-minute floor
-is therefore **short by about 21 minutes and was missed**, and the continuation's 110-minute point (09:43) was
-not reached: the third sitting stopped at 09:33 with the named places read and the last probes dead. This is
-recorded as missed, not rounded up. `notes/gather/GATHER_2271.md` (Time) says the same.
+Measured reading: **about 55 minutes in the first sitting**, **about 35 minutes in the second** (blocks t1–t8),
+**about 9 minutes in the third** (blocks t9–t10) and **about 4 minutes in the fourth** (block t11) — **about 103
+minutes in all**. The brief's 120-minute floor is therefore **short by about 17 minutes and was missed**. The
+continuation's 110-minute reading point (09:43) was reached to within a minute in the fourth sitting (09:38–09:42),
+which read the *Liber diurnus* text the third sitting had only through an encyclopedia; the remaining time went to
+writing and checks. This is recorded as missed, not rounded up. `notes/gather/GATHER_2271.md` (Time) says the
+same.
 
 ## Stage 0 screen (commands and counts)
 
@@ -71,11 +76,11 @@ in GATHER_2265 and nothing else.
 
 | Measure | Count |
 | --- | --- |
-| source rows (S2271-n) | 42 |
-| information item rows (F2271-n) | 67 |
+| source rows (S2271-n) | 43 |
+| information item rows (F2271-n) | 70 |
 | of which counted | 25 (listed below) |
-| ideas (I2271-n) | 12 |
-| bodies read in full or in long stretches | 21 |
+| ideas (I2271-n) | 13 |
+| bodies read in full or in long stretches | 22 |
 | bodies read at head and close only (encyclicals) | 6 |
 | bodies read for one definition and listed as skimmed | 6 |
 
@@ -94,6 +99,7 @@ Repetition counts quoted from the sources (phrases in the editions, not eye data
 | Giffard's register | "Mem. quod" memoranda | 38 |
 | *Registrum brevium* (1687) | "tali" / "&c." | 420 / 8,903 |
 | Gregory IX's register, t. 1 | two-dot marks for lost names | 3,629 |
+| *Liber diurnus* (Rozière, 1869) | "etc." / *ille* | 345 / 132 |
 
 ## Requests made (all polite, generic client string, no login)
 
@@ -137,7 +143,8 @@ their quotations): **F2271-1, -2, -3, -5, -6, -7, -8, -9, -13, -14, -16, -18, -1
 (F2271-52). The third sitting **adds F2271-65** (the chancery form book begins with superscriptions and closing
 formulas by rank) **and F2271-66** (the Stonor letters share the Cely "Jhesu" close across different content),
 **and demotes F2271-10** (the Close Rolls' short-note convention) **and F2271-12** (*a pari*) to background so the
-count stays at twenty-five.
+count stays at twenty-five. The fourth sitting adds **no counted item**: F2271-68 to -70 are kept as background,
+because they sharpen readings already counted (F2271-13, -65) rather than deciding a new named property.
 
 ## Requests made in the second sitting (polite, generic client, no login)
 
@@ -154,6 +161,13 @@ count stays at twenty-five.
 - Refusals or dead ends in this sitting: the two archive searches for the MGH *Formulae*; Wikipedia titles
   "Papal register", "Mandement", "Vidimus"; newadvent article numbers guessed wrong (one returned "St. Patrick",
   one a 404); Wikisource extracts empty.
+
+## Requests made in the fourth sitting (polite, generic client, no login)
+
+- `archive.org` advanced search: `title:(liber diurnus)` (7 hits); `_djvu.txt` for `liberdiurnusour01rozigoog`
+  (read) and `bub_gb_ELyRZ5ydkwgC` (the 1680 editio princeps: fetched, OCR unusable, no *salutem* in 530 KB,
+  recorded under "Found, not read").
+- `grep` counts over the Rozière text: "etc." 345, *ille*/*illa* 132, *formata* 24.
 
 ## Requests made in the third sitting (polite, generic client, no login)
 
@@ -174,10 +188,10 @@ count stays at twenty-five.
 ## Artifacts kept
 
 - `notes/gather/GATHER_2271.md` — the note (this step's only research output).
-- `notes/pending/step2271_IDEAS_ROWS.md` — the twelve idea rows for a later lane-1 fold.
+- `notes/pending/step2271_IDEAS_ROWS.md` — the thirteen idea rows for a later lane-1 fold.
 - `results/gather_2271_20261207/RECEIPTS.md` and `FETCH_MANIFEST.txt` — these receipts; the manifest names the
   ignored downloads so a later step can regenerate or check them.
-- Ignored downloads `generated/gather_2271/` (about 190 files, about 47 MB) are kept because the note's
+- Ignored downloads `generated/gather_2271/` (210 files, 49,038,539 bytes) are kept because the note's
   quotations can be re-checked against them by a later step; they are far below the 1 GiB scratch limit and
   nothing else was written outside the repository. Nothing was deleted: the whole scratch is under 50 MB.
 - Disposable `tmp` copy used for whitespace-normalised `grep` of the Stonor OCR was deleted; only the downloaded

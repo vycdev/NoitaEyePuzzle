@@ -23,11 +23,14 @@ refreshed with this step's cheap ones.
 # Step 2271 — one text, many recipients
 
 Reading only. Full note with links, quotations and read scope: [GATHER_2271](gather/GATHER_2271.md); receipts in
-`results/gather_2271_20261207/`. **42 source rows, 67 information item rows (25 counted) and 12 unrun ideas**
-in the note; 12 Tier 1 rows below. The step ran in three sittings on the same day: the first read the calendars,
+`results/gather_2271_20261207/`. **43 source rows, 70 information item rows (25 counted) and 13 unrun ideas**
+in the note; 12 Tier 1 rows below. The step ran in four sittings on the same day: the first read the calendars,
 the encyclical, the letter collections, the American circulars and the forms; the second read the Latin
 registers of Gregory IX, Archbishop Giffard's register, the 1687 *Registrum brevium* and the inspeximus
-definition; the third read the papal chancery's form book (*Liber diurnus*) and the Stonor letters. Nothing was
+definition; the third read the papal chancery's form book (*Liber diurnus*) in an encyclopedia article and the
+Stonor letters; the fourth read the *Liber diurnus* text itself in Rozière's edition, whose rank-tabulated
+superscriptions differ only in their first words ("Domino piissimo, etc.") and whose closes are tabulated as
+fully as its openings. Nothing was
 run and no eye input was opened, hashed, searched or measured.
 
 The answer in one line: **when one text goes to many recipients the variants sit in the address and the greeting
@@ -51,6 +54,7 @@ keyed to producer or rank, never a sentence of the message.**
 | T2271-10 | Is the Latin phrase *in eundem modum* in the bodies, and what does it assert? | **In the body, 109 and 455 times** in two volumes of Gregory IX's register; it says the *writing was done in the same manner*, not that the words are identical, and the variant *in eundem **fere** modum* ("in almost the same manner") occurs 33 times | 2 volumes, 5 examples |
 | T2271-11 | What does a register do instead of writing the shared text again? | **It points**: "ut in prima, usque in finem" with seven consecutive copy-notes; "etc. ut supra" inside a quoted letter; 38 "Mem. quod … sub dato eodem" memoranda for related acts | 3 devices, 1 seven-copy chain |
 | T2271-12 | How does a working form mark what varies? | **Inside the text**: the 1687 writ book prints "nobis vel mihi", "nostras vel meas", "fecimus vel feci" and "Dat. … tali die & tali anno, &c."; its specimen writes the royal style in full and each party as one letter | 420 *tali*, 8,903 *&c.* |
+| T2271-13 | Does the chancery's own form book change its openings at the head or after it? | **At the head**: each superscription varies only the vocative-plus-rank and carries the rest by "etc." ("Domino piissimo, etc."; "Dilectissimo fratri, etc."), and every close is tabulated as carefully — so a rank frame diverges first and has a shared tail, the reverse of the eyes | 345 "etc." and 132 *ille* in Rozière's volume |
 
 ## Folded from step 2266 (lane 2) — eighteen accepted rows, none run
 

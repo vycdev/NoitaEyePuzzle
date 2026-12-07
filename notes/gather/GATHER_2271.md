@@ -487,6 +487,44 @@ collections** and across letters of entirely different content, which is the ans
 husband's letter has its own greeting and its own address (F2271-67) — so "one document, one frame" is not a safe
 assumption.
 
+### Fourth sitting — the form book's own text, and the incipit *plus* "etc."
+
+One new body, read to put a text under the *Liber diurnus* description the third sitting had only from an
+encyclopedia: Rozière's edition of the book itself (S2271-43).
+
+**The list of superscriptions, with the variable word left standing.** The book's first chapter-list tabulates the
+openings by rank: "Incipit superscriptio ad principem. *Domino piissimo*, etc. Superscriptio ad augustam. *Dominae
+piissimae*, etc. Superscriptio ad patritium. *Domino excellentissimo*, etc. … Superscriptio ad patriarcham.
+*Dilectissimo fratri*, etc. Superscriptio ad episcopum forensem. *Dilectissimo nobis*, etc. Superscriptio ad
+archiepiscopum Ravennæ. *Reverentissimo et sanctissimo fratri*, etc." — and, beside each, a *Subscriptio*, the
+close, tabulated the same way ("Subscriptio constituti. *Ille episcopus sanctae ecclesiae*, etc.") (F2271-68).
+
+**What that shows.** The chancery's variable part is a **vocative phrase plus a rank**, and everything after it is
+carried by "etc." — the same three letters the working registers use (F2271-45). Two consequences follow. First,
+an opening can be *identical in its later words and different in its first two or three*, which is the opposite
+arrangement from the eyes' shared *head*; a rank-keyed frame diverges at the vocative, i.e. immediately. Second,
+the book tabulates the close as carefully as the opening, so the *Liber diurnus* predicts a shared tail, which the
+eyes lack — the third sitting's inference, now on the text rather than on the description of it.
+
+**The incipit as the name of a text.** The same chapter-list cites each formula by its first words and then "etc.":
+"Formata, quam accipit episcopus. *His presbyteris, diaconis*, etc."; "Synodale, quod accipit episcopus. *Clero,
+ordini et plebi consistenti*, etc."; "Responsum oratorii dedicandi. *Petitoria ille nobis insinuatione suggessit*,
+etc." (F2271-69). "etc." occurs 345 times in the volume. This is the register convention of F2271-2 and F2271-38
+seen in the chancery's own handbook: **a text is identified, and a copy noted, by its opening words plus a mark for
+"the rest as above"**. It also shows the ordinary place of a name in a formula — *ille* ("the said N."), 132 times
+in the volume — so a formula's person is a slot the book itself leaves open.
+
+**A formula with both ends, to see what the eyes would have kept.** A petition formula in the same book runs
+"… cum adiacentibus parochiis, *in Domino salutem*. *Pontificii vestri est destitutis ecclesiis subvenire* …" — a
+rank address, a greeting, then the body (F2271-70, background). The greeting is in the superscriptio, not a
+separate line, which is one more arrangement the eyes' single shared head could be.
+
+**What the fourth sitting adds.** Nothing that reverses the answer; one thing that sharpens it. If the eyes' shared
+run were a chancery-style frame keyed to rank, the divergence would fall at the *vocative*, i.e. in the first
+glyphs, and the rest of the run would be the constant part. The eyes share 66 glyphs and then diverge, so under
+this model the shared run is *after* the variable vocative — which is the shape of one letter copied, not of a
+rank-tabulated frame. The test is written down with the others (I2271-13).
+
 ## What this changes for the eyes (all deferred, none run)
 
 The record supports one reading of the eyes' shape better than the others, and it is not quite the one 2266
@@ -536,7 +574,12 @@ and the four later splits), but it is a test, and tests are deferred.
   *circulaire* articles are definitions without a text. Neither counted.
 - **A study of *litterae formatae* with the full formula**: the Hamburg lexicon gives the mechanism but not the
   text; Fabricius and Pokorny were not reachable; the *Epistola Canonica* text read is a canonical letter, not a
-  format letter.
+  format letter. **Partly closed**: the *Liber diurnus* contains a *formata* among its formulas ("Formata, quam
+  accipit episcopus", F2271-69), but only its incipit is given in the chapter-list; the full formula text was not
+  read.
+- **The 1680 editio princeps of the *Liber diurnus*** (Google scan, Internet Archive `bub_gb_ELyRZ5ydkwgC`):
+  fetched, but its OCR is unusable for quotation (no occurrence of *salutem* in 530 KB); the 1869 Rozière text was
+  read instead (S2271-43).
 - **The *Archiv für Urkundenforschung* PDF** found in a search: a one-page scan, not the article.
 
 ## Skimmed, not counted
@@ -595,6 +638,7 @@ and the four later splits), but it is a test, and tests are deferred.
 | S2271-40 | Johann Peter Kirsch, "Liber Diurnus Romanorum Pontificum", *Catholic Encyclopedia* (1913), Wikisource: <https://en.wikisource.org/wiki/Catholic_Encyclopedia_(1913)/Liber_Diurnus_Romanorum_Pontificum> | full | the papal chancery's form book; its first section is the superscriptions and closing formulas by rank |
 | S2271-41 | "Liber diurnus Romanorum pontificum", Wikipedia: <https://en.wikipedia.org/wiki/Liber_diurnus_Romanorum_pontificum> | the description and genesis sections | the same book from a second hand; the manuscript counts and the "style book" reading |
 | S2271-42 | *The Stonor Letters and Papers, 1290–1483*, ed. C. L. Kingsford, vol. 1, Camden Society 3rd series 29 (1919): <https://archive.org/details/stonorletterspap01king> | a stretch of the letters and their editorial notes (nos. 52, 59, 76) | greeting, "no more … but Jhesu have you", the Latin dorse address, a postscript with its own frame |
+| S2271-43 | *Liber diurnus, ou recueil des formules usitées par la chancellerie pontificale*, ed. Eugène de Rozière, vol. 1 (Paris, 1869), Internet Archive text: <https://archive.org/details/liberdiurnusour01rozigoog> | the capitulation of Book I (the superscriptions and subscriptions by rank, "De superscriptionibus et subscriptionibus"), the formulas' incipits, and the petition formulas | the rank-tabulated openings with "etc.", the close tabulated as carefully, the incipit-plus-"etc." name of a text, *ille* as the person's slot |
 
 **Re-read, not a new source.** The British History Online digital rekeying of the same 1893 volume as S2271-1
 was read this session, because the brief named it — the preface and four page ranges
@@ -602,14 +646,17 @@ was read this session, because the brief named it — the preface and four page 
 transcription, so it earns no source row. Its new passages are cited to S2271-1 as F2271-49 and F2271-50. The
 second session adds five source rows (S2271-34 to -38), of which four are substantial bodies read in long
 stretches and the fifth a single Wikipedia section. The third sitting adds three more (S2271-40 to -42): the
-*Liber diurnus* article and the Stonor letters, read in the body.
+*Liber diurnus* article and the Stonor letters, read in the body; the fourth sitting adds one (S2271-43), the
+*Liber diurnus* text itself in Rozière's edition.
 
 ## Information (F2271-n)
 
-**Counting.** The table holds 67 rows. Twenty-five are counted for this step (listed in
+**Counting.** The table holds 70 rows. Twenty-five are counted for this step (listed in
 [`RECEIPTS.md`](../../results/gather_2271_20261207/RECEIPTS.md)); the rest are kept as background rows because
 they carry a quotation a later step may want, and they decide no named eye property on their own. One passage
-making one point is one row.
+making one point is one row. The fourth sitting's three rows (F2271-68 to -70) are background: they sharpen a
+reading already counted (F2271-13/-65) and add no new counted point, so the counted total stays at twenty-five,
+inside the brief's cap.
 
 | ID | Source | Item | Why it may matter |
 | --- | --- | --- | --- |
@@ -680,6 +727,9 @@ making one point is one row.
 | F2271-65 | S2271-40, -41 | The *Liber diurnus* "opens with the superscriptions and closing formulæ used in writing to the emperor and empress at Constantinople, the Patricius, the Exarch and the Bishop of Ravenna, a king, a consul; to patriarchs, metropolitans, priests, and other clerics." | A chancery's own book tabulates **address and close together, sorted by the recipient's rank** — confirming that the frame is the reusable part keyed to rank, but also predicting a shared close, which the eyes lack; so the eyes fit the *littera*, not the form book. |
 | F2271-66 | S2271-42 | A Stonor letter (c. 1450): "Rygth reverent and wurschypfull Mayster, I recommende me unto 50W [= you] … No more at thys tyme, bote all my3ththy God have 30W in hys kepyng. By youre Servaunt Thomas Whitborne."; dorse: "Venerabili et magne discrecionis viro, magistro Thome Stonore … tradatur hec littera." | A third collection, and one of its letters closes "No more to you, but Jhesu have you in his kepynge" — the *same devotional close as the Cely letters* — so a frame element is identical across different content **and different collections**, which is the strongest case read in this step for a formula that survives a change of subject. |
 | F2271-67 | S2271-42 | A wife's postscript under her husband's letter has its own greeting ("Cossyne, I recomaund me untoo yow") and its own address line ("To my right worchepefuU cossyn, T. Stonore"). | One physical dispatch can carry two texts with two frames: a "letter" may be a bundle, so a shared opening need not belong to the whole document. |
+| F2271-68 | S2271-43 | The *Liber diurnus*'s chapter-list of superscriptiones: "Incipit superscriptio ad principem. *Domino piissimo*, etc. … Superscriptio ad patriarcham. *Dilectissimo fratri*, etc. … Superscriptio ad archiepiscopum Ravennæ. *Reverentissimo et sanctissimo fratri*, etc.", with a *Subscriptio* beside each ("Subscriptio constituti. *Ille episcopus sanctae ecclesiae*, etc."). | The chancery's own book varies only the vocative-plus-rank and carries the rest by "etc.": a rank frame diverges *first*, not last, and the book tabulates the close as fully as the opening — the eyes' head-without-tail is not this book's shape. |
+| F2271-69 | S2271-43 | Each formula is cited by its opening words plus "etc.": "Formata, quam accipit episcopus. *His presbyteris, diaconis*, etc."; "Responsum oratorii dedicandi. *Petitoria ille nobis insinuatione suggessit*, etc."; "etc." 345 times in the volume, *ille* 132 times. | A text's *incipit* is its name, and a copy is noted by the incipit plus a mark for "the rest as above" — the register convention of F2271-2/-38 in the handbook itself; the person inside a formula is left as *ille*. |
+| F2271-70 | S2271-43 | A petition formula: "… cum adiacentibus parochiis, *in Domino salutem*. *Pontificii vestri est destitutis ecclesiis subvenire* …". | In this book the greeting sits inside the superscription rather than on a line of its own, so a single shared opening can contain the address and the greeting together. |
 
 ## Ideas (I2271-n)
 
@@ -700,12 +750,14 @@ window lengths or at the panel counts.
 | I2271-10 | The genre's own phrase asserts manner, not verbal identity, so exact agreement of the shared run is not required for one text; a single-glyph substitution inside it is a copyist's alternative, not a new message. | A lone substitution inside the shared 66 should be re-read as spelling variation, which predicts that the branches agree again immediately after it and that the substitution's glyph recurs in the same word elsewhere. | 1 h, positions only |
 | I2271-11 | A form whose frame is written out in full and whose parties are single letters would show a long shared run with very short divergences at the seams; if the eyes are such a filled form, the divergences should behave like the writ book's letters. | The divergent runs should be one to three glyphs long, drawn from a small recurring set, each occurring where a party, place or date belongs; a clause-length divergence unique to one branch argues against the form. | 1.5 h, positions only |
 | I2271-12 | If the shared head is a producer's *list* of frames (as a chancery form book tabulates superscriptions by rank) rather than one letter's opening, it should decompose into a few frame elements separated by name-sized gaps. | The shared 66 should hold two to nine short recurring runs with gaps between them, one per rank; a head with no internal repetition fits a single frame, not a list. | 1.5 h, positions only |
+| I2271-13 | A rank-tabulated superscription varies at its *first* words (the vocative plus rank, "Domino piissimo") and keeps the rest by "etc."; the eyes keep the head and vary after it, so if the shared run is a rank frame the divergence should be at its start, not at 66. | The nine should differ from one another inside the first few glyphs, and agree everywhere after; nine texts identical through 66 and divergent after it therefore fit one copied text, not a rank-keyed address — the reverse test of I2271-8. | 1.5 h, positions only |
 
 ## Time
 
-Start `date -u` **07:53:16 UTC**, 2026-12-07; the step ran in two sittings, the second resuming at **08:51**. Checkpoints
-were taken after each stage by reading the clock, and the measured totals are below. **The brief's 120-minute
-reading floor was missed**: the measured reading across both sittings is about 90 minutes. Every named place in the brief was read (Stage 1 the papal calendars and Poole; Stage 2 the
+Start `date -u` **07:53:16 UTC**, 2026-12-07; the step ran in four sittings, the second resuming at **08:51**, the
+third at **09:24** and the fourth at **09:38**. Checkpoints were taken after each stage by reading the clock, and
+the measured totals are below. **The brief's 120-minute reading floor was missed**: the measured reading across
+the four sittings is about 103 minutes, short by about 17. Every named place in the brief was read (Stage 1 the papal calendars and Poole; Stage 2 the
 encyclical and the *Britannica* papal-letter pages; Stage 3 two letter collections; Stage 4 the Massachusetts,
 Hillsborough, Washington and Jay circulars and the *Journals*; Stage 5 the indulgence, *litterae formatae* and
 the formularies), and the reading stopped when the named places and the references they yielded were exhausted
@@ -729,16 +781,18 @@ printed blank, all listed under [Found, not read](#found-not-read). The same sho
 | stage 5 | 08:36–08:41 | the indulgence, *litterae formatae*, the Hamburg pages, Formulary, *Ars dictaminis*, *cédula*, letters close |
 | supplementary | 08:48–08:58 | the papal chancery's engrossing office, the general address of letters patent, Lord Scales' four letters, more Cely and Paston |
 
-**Measured reading: about 55 minutes in the first sitting**, **about 35 minutes in the second** (blocks t1–t8)
-and **about 9 minutes in the third** (blocks t9–t10, 09:24–09:33) — a measured total of **about 99 minutes**
-against the brief's 120-minute reading floor, **short by about 21 minutes** and recorded as missed rather than
-padded. The third sitting resumed at 09:24 with the note already written by the first two sittings, read the two
-places those sittings had left open (the chancery's form book and a third letter collection), and stopped at
-09:33 when the last probes (three German Wikipedia titles, the Vatican Archives page, two archive searches)
-returned nothing; the continuation's 110-minute reading point (09:43) was therefore **not** reached, and the
+**Measured reading: about 55 minutes in the first sitting**, **about 35 minutes in the second** (blocks t1–t8),
+**about 9 minutes in the third** (blocks t9–t10, 09:24–09:33) and **about 4 minutes in the fourth** (block t11,
+09:38–09:42) — a measured total of **about 103 minutes** against the brief's 120-minute reading floor, **short by
+about 17 minutes** and recorded as missed rather than padded. The third sitting resumed at 09:24 with the note
+already written by the first two sittings, read the two places those sittings had left open (the chancery's form
+book and a third letter collection), and stopped at 09:33 when the last probes (three German Wikipedia titles, the
+Vatican Archives page, two archive searches) returned nothing. The fourth sitting resumed at 09:38 to read the
+form book's own text (S2271-43), which the third sitting had only through an encyclopedia, and stopped at 09:42;
+**the continuation's 110-minute reading point (09:43) was therefore reached only to within a minute**, and the
 remaining time went to writing, receipts and checks. **Writing: about 10 minutes in the first sitting, about 45 in
-the second and about 10 in the third**; **ledger duty, pending rows, receipts, manifest, map, budget check and
-the commits: about 55 minutes** across the three sittings.
+the second, about 10 in the third and about 8 in the fourth**; **ledger duty, pending rows, receipts, manifest,
+map, budget check and the commits: about 55 minutes** across the sittings.
 
 First-sitting blocks were those tabled above. Second sitting:
 
@@ -754,6 +808,7 @@ First-sitting blocks were those tabled above. Second sitting:
 | t8 | 09:28–09:32 | the *Registrum brevium*'s title page and a second specimen; the British History Online entries at length |
 | t9 | 09:26–09:29 | the *Liber diurnus* in the 1913 *Catholic Encyclopedia* and Wikipedia; the 1911 *Britannica* "Letter" and "Encyclical" entries (skimmed, not counted) |
 | t10 | 09:30–09:33 | the Stonor letters, vol. 1: three letters with their dorse addresses, the shared "Jhesu" close, the postscript |
+| t11 | 09:38–09:42 | Rozière's *Liber diurnus*, vol. 1: the capitulation of superscriptions and subscriptions, the incipit-plus-"etc." naming, *ille*, one petition formula |
 
 ## Limits
 
@@ -782,3 +837,7 @@ First-sitting blocks were those tabled above. Second sitting:
     printed the Latin (*sub eadem forma*, *in eundem modum*), not case by case across the volumes.
 11. The seven-entry chain and the "ut in prima" pointer come from one place in one volume; they show that the
     device exists, not how often it was used.
+12. The *Liber diurnus* was read in Rozière's 1869 edition through an OCR text of the Internet Archive copy; the
+    quotations here are normalised to standard Latin spelling (*Domino piissimo*, *Dilectissimo fratri*) where the
+    OCR prints broken forms, and the chapter-list headings are the editor's Latin, not a scribe's. The 345 "etc."
+    and 132 *ille* counts are OCR counts over the one volume, not an editorial census.
