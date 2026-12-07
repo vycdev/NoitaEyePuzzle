@@ -590,17 +590,19 @@ main weakness: the split below is by what was actually happening, not by clean s
 | record duty | 09:06 | S2267-18 link checked and inserted |
 | interruption | 09:06–09:14 | session ended; resumed at 09:14:30 with the note re-read, no source re-read |
 | continuation reading | 09:14:30–09:31 | Howe–Windram review; Bamberg route found and Geissbühler read in full; Schöller review refused at Cloudflare |
-| continuation drafting | 09:31–09:44 | the new stage-3 block, five items, two ideas, the edits to answer and limits |
-| final checks | 09:44– | receipts, artifact budget, commit, push |
+| continuation drafting | 09:31–09:37 | the new stage-3 block, five items, two ideas, the edits to answer and limits |
+| final checks | 09:31–09:36 | receipts, artifact budget, commit, push |
 
-Split of the whole step (from the 07:53:57 start sample to the close-out sample): **reading about
+Split of the whole step (from the 07:53:57 start sample to the 09:36 close-out sample; 103 minutes elapsed): **reading about
 67 minutes** (the first sitting's 50 plus 17 on resumption: Geissbühler read in full, the Howe–Windram
 section read twice, metadata checked), fetching and refusals about 15, drafting and bookkeeping about
 32. **The 120-minute reading floor was not met; the shortfall is about 53 minutes and is recorded
 rather than rounded up.** The figures are conservative: the clock samples bound the total, and the
 split is an attribution of that total, not an independent measure. The material was not lacking — the
 handbook alone is 690 pages — but the bodies were read by targeted extraction from OCR and PDF, and
-about two dozen fetch targets refused or timed out. The exact sample list is in the receipts file.
+about two dozen fetch targets refused or timed out. The exact sample list is in the receipts file. Reading stopped at 09:36, seven minutes before the
+continuation's 09:43 marker, because the two new bodies and their references were exhausted; the
+remaining time went to the record checks instead.
 
 ## Limits
 

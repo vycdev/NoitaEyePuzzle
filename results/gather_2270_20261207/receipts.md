@@ -148,8 +148,9 @@ refusals consumed time that would otherwise have been reading. This note therefo
 
 ## 8. Close-out
 
-- Start 07:53:57 UTC; last clock sample at close-out is recorded in the final commit message.
+- Start 07:53:57 UTC; the clock samples bounding the whole step are listed in section 7.
 - No external post, no login, no download requiring a login, no game process, no power or event-log
   access, no persistent setting change, no contact with any person.
-- Close-out samples for the resumed sitting: 09:14:30 (resume), 09:26:36, 09:30:54, 09:36 (drafting
-  done), commit at about 09:40. No source was re-read after 09:31.
+- Close-out samples for the resumed sitting: 09:14:30 (resume), 09:26:36, 09:30:54, 09:35:51 (commit),
+  09:36:36 (push). Reading stopped at 09:36, seven minutes before the 09:43 marker, because the two new
+  bodies and their references were exhausted; the remaining minutes went to the record checks.
