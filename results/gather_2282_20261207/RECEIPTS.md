@@ -130,3 +130,15 @@ free; `generated/gather_2282/` 47 MB → 27 MB. Nothing above 1 GiB existed, so 
 Queries that returned nothing, recorded in the note: MDZ JSON search 404 (17:41); OpenAlex den Hollander
 0 results (17:44); archive.org advanced search for `Synopsis evangeliorum` gave 15 hits, only one pre-1900 and
 its OCR is salad (17:52).
+
+## Third entry (17:55–18:02 UTC) — verification only, no new body
+
+    date -u                                    # 17:55:24, 17:55:43, 17:56:19, 17:56:33, 17:57
+    curl -sS -m 30 -A "Mozilla/5.0 (research reading; contact none)" \
+      -o generated/gather_2282/c3/cyclo.html https://biblicalcyclopedia.com/O/osiander.html
+    # 298 B: "301 Moved Permanently" — not followed, recorded as a refusal, file deleted again
+
+The continuation's stop rule (110 minutes after the 16:07:49 start, i.e. 17:57) was reached two minutes after
+this entry began, so nothing was read. Checked that the note, these receipts and
+`notes/pending/step2282_IDEAS_ROWS.md` agree; the pending rows' "reading stopped at 17:57" is corrected there to
+17:52 (the note's figure). Counts unchanged: 10 sources, 36 items, 6 ideas, ~71 minutes of reading.

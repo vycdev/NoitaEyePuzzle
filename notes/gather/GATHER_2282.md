@@ -14,6 +14,16 @@ four *new* bodies only: no source already in the note was re-read. It added S228
 F2282-36 and I2282-5 … I2282-6, and stopped reading at 17:52, which is 105 minutes after the step's 16:07:49 start and five minutes before the
 continuation's 110-minute mark. Nothing was measured, tested or fitted; no Eye input was touched.
 
+**Continuation, third entry (17:55–18:02 UTC).** This entry began at 17:55, when the continuation's wall-clock
+stop — 110 minutes after the step's 16:07:49 start, i.e. 17:57 — was two minutes away, and the reading had
+already been stopped at 17:52. So the stop rule was met on arrival and **no new body was read**; nothing already
+in the note was re-read either. This entry checked the note, the receipts and the pending rows against each
+other (one inconsistency in the pending rows, "reading stopped at 17:57", is corrected to 17:52), attempted one
+route that had been left under "Found, not read" — the *Biblical Cyclopedia* entry for Osiander — and got a 301
+redirect at 17:56 rather than a page, recorded as a dated refusal and not pursued. Reading for the step therefore
+stays at about **71 minutes**, short of the 120-minute floor; the shortfall and its causes are stated in the
+clock section and are not padded. Nothing was measured, tested or fitted; no Eye input was touched.
+
 **Five-line summary.** I read the key page of Andreas Osiander's own *Harmoniae evangelicae libri IV*
 (Basel: Froben, 1537), digitised by the Munich centre (MDZ, BSB00029465), and it is exactly fifteen
 letters — A B C D E F G H I K L M N O P, with no J because I and J are one letter — one for each non-empty
@@ -269,7 +279,8 @@ the page changes, and the height in a synopsis is where a set is read off.
 Refusals, dated, this step: PRDL 403 (16:53); Google Books API 429 (16:54); archive.org no harmony in first 40
 of 117 (16:55); MDZ site search for a 1545/1561 copy no results (17:10); WRS course chapter PDF 404 (17:16);
 no open den Hollander (17:17); OpenAlex search for the Spanish history-of-harmonies article, no open copy
-(17:39); e-rara.ch bot check (17:30); BSB OPAC SRU endpoint 404 (17:41).
+(17:39); e-rara.ch bot check (17:30); BSB OPAC SRU endpoint 404 (17:41); *Biblical Cyclopedia* entry for
+Osiander, 301 redirect and not followed (17:56, third entry).
 
 ## Stage 5 (continued) — the older apparatuses, 17:41–17:52 UTC
 
@@ -330,7 +341,8 @@ edition, so it is not a new body and was not counted (17:44).
   description reproduces the same title sentence ("nullius ordo turbatus… litteris et notis ita distincta") and
   calls it the third edition. <https://www.forumrarebooks.com/item/17027.html>
 * Paris, Robert Estienne, 1545 (Latin only) and Basel 1561 (Greek and Latin), per the *Biblical Cyclopedia*
-  entry for Osiander, which also dates a German translation by J. Schweinzer (Frankfurt, 1540).
+  entry for Osiander, which also dates a German translation by J. Schweinzer (Frankfurt, 1540). The entry
+  itself was attempted on 17:56 and answered with a 301 redirect, so it stays unread.
 * PRDL's list of 85 public-domain Osiander items (blocked, 403).
 * 4 Enoch wiki entry "Harmonia evangelica (Gospel Harmony / 1537 Osiander)" — stub; dates and a one-line
   abstract only.
@@ -446,6 +458,8 @@ table itself) carry the rest.
   17:05, Stage 5 17:39.
 * Continuation: 17:39 start (note re-read, not counted as reading); clock checks at 17:41, 17:44, 17:48,
   17:52; Stage 5 continued 17:41–17:52; note finished 17:58.
+* Third entry: 17:55–18:02; clock checks at 17:55, 17:56, 17:57, 18:00; no reading (the 110-minute mark, 17:57,
+  was reached two minutes after the entry began); two note corrections, one dated refusal, commit and push.
 * Reading by the wall clock, bodies only, fetching and refusals excluded: about **60 minutes** in the first
   session and about **11 minutes** in the continuation (17:41–17:52, four bodies), so about **71 minutes** for
   the step. **The 120-minute reading floor was not met**, short by about 49 minutes, recorded rather than

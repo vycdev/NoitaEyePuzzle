@@ -4,7 +4,8 @@ Lane 3, 2026-12-07, read-only gathering ("Fifteen letters for four gospels: what
 actually marked"). Full note: `notes/gather/GATHER_2282.md`; receipts:
 `results/gather_2282_20261207/RECEIPTS.md`. Lane 1 folds these into `notes/IDEAS.md`; this is the only pending
 file this step touched and lane 3 folded nothing. Measured with `date -u`: start **16:07:49 UTC**; first session
-read to 17:39, continuation 17:39–18:05, reading stopped at the continuation's mark (17:57). Reading by the wall
+read to 17:39, continuation 17:39–18:05, reading stopped at 17:52, five minutes before the continuation's
+110-minute mark (17:57); a third entry at 17:55 read nothing new because the mark had already been reached. Reading by the wall
 clock about **71 minutes** (60 + 11), so the brief's 120-minute floor is still short, by about 49 minutes:
 recorded, not padded. Nothing was run: no test, script, score, simulation, fit, family narrowing or key, and no
 eye input file was opened, hashed, searched or measured.
@@ -25,7 +26,7 @@ Final counts for the step: **10 bodies (S2282-1..10), 36 information items (F228
 harmony in the first 40 of 117 hits (16:55), MDZ site search for a later copy no results (17:10), WRS course
 PDF 404 (17:16), no open den Hollander (17:17 and again 0 hits at 17:44), e-rara.ch bot check (17:30), OpenAlex
 no open copy of the Spanish history-of-harmonies article (17:39), MDZ JSON search endpoint 404 (17:41),
-Griesbach 1822 synopsis OCR unusable (17:52).
+Griesbach 1822 synopsis OCR unusable (17:52), *Biblical Cyclopedia* Osiander entry 301 redirect (17:56).
 
 ## Idea rows
 
