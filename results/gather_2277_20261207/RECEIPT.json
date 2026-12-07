@@ -3,21 +3,21 @@
  "lane": 2,
  "task": "head-only field: procedure position/coverage and a measured traffic-analysis case",
  "start_utc": "2026-12-07T12:33:06Z",
- "close_utc": "2026-12-07T13:05:49Z",
+ "close_utc": "2026-12-07T13:41:19Z",
  "mode": "reading only",
  "counts": {
-  "sources_read": 11,
+  "sources_read": 17,
   "information_items": 25,
-  "ideas": 6,
+  "ideas": 8,
   "tests_run": 0,
   "arithmetic_at_83_1027_run": 0,
   "eye_input_files_opened": 0
  },
  "reading_minutes": {
-  "reported": 27,
+  "reported": 57,
   "brief_floor": 120,
   "met": false,
-  "reason": "reference books located and read in three passes; all eleven bodies opened; optional national-service read unobtainable (401/404, dated); closed early rather than padding"
+  "reason": "all named places read in sitting 1; sitting 2 barred re-reads of listed sources and the remaining bodies are refused (401) or image-only (JM-118); closed rather than padding with re-reads or irrelevant pages"
  },
  "sources": [
   {
@@ -76,6 +76,40 @@
    "id": "S2277-11",
    "url": "https://archive.org/download/cia-readingroom-document-cia-rdp78-03330a000800010001-7/cia-rdp78-03330a000800010001-7_djvu.txt",
    "bytes": 25698
+  },
+  {
+   "id": "S2277-12",
+   "url": "https://navy-radio.com/manuals/commsec-1943.pdf",
+   "bytes": 1691878
+  },
+  {
+   "id": "S2277-13",
+   "url": "https://navy-radio.com/manuals/1929_comm_inst-ii.pdf",
+   "bytes": 4194304,
+   "also": "https://navy-radio.com/manuals/1929_comm_inst-iv.pdf (7,520,442 B)",
+   "edition_note": "Parts II and IV of one publication, counted once"
+  },
+  {
+   "id": "S2277-14",
+   "url": "https://blunham.com/Radar/SignalsMuseum/PDFs/MiscAPs/AP1529-%28TheQcode%29.pdf",
+   "bytes": 2171721
+  },
+  {
+   "id": "S2277-15",
+   "url": "https://navy-radio.com/manuals/10228d/readme.htm",
+   "bytes": 0,
+   "also": "rm32_manual_64-03.pdf (819,072 B), -05 (1,966,080 B), -06 (1,228,800 B)",
+   "edition_note": "NAVPERS 10228-D 1964; 2275 attempted the 1950 edition and could not read it (401), so this is the first read of the body"
+  },
+  {
+   "id": "S2277-16",
+   "url": "https://navy-radio.com/manuals/cryptan-tm-32-220-7008.pdf",
+   "bytes": 29303255
+  },
+  {
+   "id": "S2277-17",
+   "url": "https://navy-radio.com/manuals/comm_off-16101.pdf",
+   "bytes": 6482578
   }
  ],
  "refusals": [
@@ -95,6 +129,24 @@
    "url": "https://navy-radio.com/manuals/acp/{acp126,acp126a,acp124,acp124b}.pdf",
    "status": 404,
    "utc": "2026-12-07T12:40Z"
+  },
+  {
+   "url": "http://commsmuseum.co.uk/publications/",
+   "status": 403,
+   "utc": "2026-12-07T13:14Z",
+   "note": "directory listing forbidden; named file acp131e.pdf still referenced by the brief"
+  },
+  {
+   "url": "https://navy-radio.com/manuals/",
+   "status": 403,
+   "utc": "2026-12-07T13:16Z",
+   "note": "index forbidden for the MiscAPs-style listing; named files return 200"
+  },
+  {
+   "url": "http://www.ibiblio.org/hyperwar/Japan/Monos/JM-118/index.html",
+   "status": 404,
+   "utc": "2026-12-07T13:31Z",
+   "note": "JM-118 has PDFs but no index page; the PDFs are image-only (see discarded)"
   }
  ],
  "fetched_files": [
@@ -299,5 +351,350 @@
   "system_changes": false,
   "installs": false,
   "writes_outside_repo_and_venv": false
+ },
+ "sessions": [
+  {
+   "start_utc": "2026-12-07T12:33:06Z",
+   "close_utc": "2026-12-07T13:05:49Z",
+   "reading_minutes": 27
+  },
+  {
+   "start_utc": "2026-12-07T13:06:48Z",
+   "close_utc": "2026-12-07T13:41:19Z",
+   "reading_minutes": 30
+  }
+ ],
+ "discarded": [
+  {
+   "what": "JM-118-1.pdf + JM-118-2.pdf (Japanese Monograph 118, HyperWar)",
+   "bytes": 1145415409,
+   "utc": "2026-12-07T13:33Z",
+   "reason": "page images, no text layer (pypdf extract_text empty); over the 1 GiB scratch cap; OCR of 238+ pages out of scope"
+  }
+ ],
+ "fetched_files_manifest": [
+  {
+   "file": "1929_comm_inst-ii.pdf",
+   "bytes": 4219027,
+   "sha256": "3d8813056354ad7b7fda3d8ad8defb001d4411e16787e68e0ce374450cae5ec7"
+  },
+  {
+   "file": "1929_comm_inst-ii.txt",
+   "bytes": 175268,
+   "sha256": "6106a108f897102a05ba86d1b1839006d17e2f2c87918744f735d0edc70face0"
+  },
+  {
+   "file": "1929_comm_inst-iv.pdf",
+   "bytes": 7520442,
+   "sha256": "2b60c2ba7f6646037c7b8d79031756e91d5332276f24fd5d44807991daa4f5c5"
+  },
+  {
+   "file": "1929_comm_inst-iv.txt",
+   "bytes": 196343,
+   "sha256": "2264f091f692cd094cf67e177ec4d130aaf73d71ebc51cb4130bb8c5434801f3"
+  },
+  {
+   "file": "acp113ah.pdf",
+   "bytes": 1001032,
+   "sha256": "2ece1fa8c9a4374846a4aac57b143b9cef89a055291760bbc99dd2d250b3658e"
+  },
+  {
+   "file": "acp113ah.txt",
+   "bytes": 477206,
+   "sha256": "82454c380cb29dba48d18e63c1049816632e9ae2d110b584e50f007208deddb2"
+  },
+  {
+   "file": "acp121g.pdf",
+   "bytes": 458986,
+   "sha256": "aa96e75710d1b2cc61b3d73015eb3110c048ef2f852109d111edf03991cb06de"
+  },
+  {
+   "file": "acp121g.txt",
+   "bytes": 185331,
+   "sha256": "21a493116e0db9769ae034042370d30a09ef09e17c619e1f2dd5b2e7c733daeb"
+  },
+  {
+   "file": "acp121i.pdf",
+   "bytes": 874627,
+   "sha256": "b4d4f4546e3f231053468ae87196e1a9c07c85a90b106f478a9e0b72adfc84f0"
+  },
+  {
+   "file": "acp121i.txt",
+   "bytes": 202287,
+   "sha256": "6a87c9c24a7666f0f373e0ea988e0647d83aa80cf200b5b1a1095c90db3d3156"
+  },
+  {
+   "file": "acp124d.pdf",
+   "bytes": 370810,
+   "sha256": "bdec63d7364cadd1b692b4efb1367bdd26733133272b68e92f7b84059109abc7"
+  },
+  {
+   "file": "acp124d.txt",
+   "bytes": 169710,
+   "sha256": "d43481dc2e5e9261b69089b3b5035a8f5f11ffa0a6597c45cc3d5fd69514e5d9"
+  },
+  {
+   "file": "acp125f.pdf",
+   "bytes": 226304,
+   "sha256": "0ea61f361c21291315e91366f8d43fdad1ff2e9b2d03db6f3f0518b863d08a0c"
+  },
+  {
+   "file": "acp125f.txt",
+   "bytes": 177528,
+   "sha256": "d333cabcf8b16625006e5f76e37d9aaf9473114a72c88b46fb02b9c43d91cc5f"
+  },
+  {
+   "file": "acp126c.pdf",
+   "bytes": 348160,
+   "sha256": "bd327c98af5080edbb955fcc5837b8bdbd339b40bc9eab92110ce74aea855e9d"
+  },
+  {
+   "file": "acp126c.txt",
+   "bytes": 160340,
+   "sha256": "41191f428af9a3718e8bb8606bf21e973c11a1a77c84f6fa74fefb5896b004de"
+  },
+  {
+   "file": "acp127g.pdf",
+   "bytes": 472117,
+   "sha256": "6cb29f04b3fd7a231b5d3ac75d084c531077f667aa702b57118227d8b76e51a4"
+  },
+  {
+   "file": "acp127g.txt",
+   "bytes": 189538,
+   "sha256": "719e6161f8baf17f14760ad90b8478925ef00eab63f4fee0912670f8296e2a4b"
+  },
+  {
+   "file": "acp131b.pdf",
+   "bytes": 7459658,
+   "sha256": "0ef55f4307138d07cf00b288b9111df3a7a1284fa1479eb92071fc856eb500b6"
+  },
+  {
+   "file": "acp131b.txt",
+   "bytes": 331525,
+   "sha256": "1bf858bb9099069ae0f93b91951be36e2e8961bb67a3b4c549c05ba4f93c9f30"
+  },
+  {
+   "file": "acpdir.html",
+   "bytes": 4360,
+   "sha256": "0fb456f3f869e9cb0934b1f015f4ea7706467e698b01d9c176d6cf8b70e218c5"
+  },
+  {
+   "file": "adm.json",
+   "bytes": 789,
+   "sha256": "f77726560b5b823d3f3364fc104e832caa108398569b944dbea4142b8ce77b74"
+  },
+  {
+   "file": "adm_meta.json",
+   "bytes": 11580,
+   "sha256": "24a34d4b0cc9133fe542bd40ea51a7b34959e2204ac27212a71cf73a855bb426"
+  },
+  {
+   "file": "admhnbkwirelesstelegraphy1925.txt",
+   "bytes": 146,
+   "sha256": "55f7d9e99b8e2d4e0e193b2f0275501e6d9c1ebd29cadbea6a0da48a8587e3e0"
+  },
+  {
+   "file": "admiralty1938.txt",
+   "bytes": 172,
+   "sha256": "9371176869a945e2958e43b349397210a1b72b83f11c67e02e0be1f950254ef2"
+  },
+  {
+   "file": "ap1529.pdf",
+   "bytes": 2171721,
+   "sha256": "db186e4a4443cdccda08acd45a1de8a7cbfabf8cca94e06d08b8f9663a4dfd2f"
+  },
+  {
+   "file": "ap1529.txt",
+   "bytes": 81584,
+   "sha256": "beb7511e2f8498188aa47e1c2acf951115b5e0a5aeb2448f87939d2247584df5"
+  },
+  {
+   "file": "blunham_miscaps.html",
+   "bytes": 274,
+   "sha256": "bbee01cc3e11f6886aaf876356127c1d154b56cbcb526c2985ec4a27a6a8d34e"
+  },
+  {
+   "file": "blunham_pdfs.html",
+   "bytes": 431,
+   "sha256": "ddb1cce51d4bfaa44048bcd707c9c9db64d2a1415390ba049070233f35dac3e1"
+  },
+  {
+   "file": "cia_procsigns.txt",
+   "bytes": 25698,
+   "sha256": "f37672aa1446efd863e12db293e8d15dad1c703b1575527ddf4f5819b50682a6"
+  },
+  {
+   "file": "cm_pubs.html",
+   "bytes": 618,
+   "sha256": "bcdef5b2be991f169bf155ed228714895d2d4068dcf09486e210dbe72e8e5e94"
+  },
+  {
+   "file": "comm_proc_sig.txt",
+   "bytes": 21,
+   "sha256": "ab9f3e5c71b96d0ca434851ecacc97b0fc3a0e8d96ab171916e9d5fdd10ef15b"
+  },
+  {
+   "file": "commsec-1943.pdf",
+   "bytes": 1691878,
+   "sha256": "0e10ec33d596cd0167b6076d2fcf1cf44a4aef04fe40a907ea06f8719065b024"
+  },
+  {
+   "file": "commsec-1943.txt",
+   "bytes": 139173,
+   "sha256": "8de106c494304d46cbbee50b368657755a1603f8e8c6c0ba4dd6240ba319f447"
+  },
+  {
+   "file": "covernames.txt",
+   "bytes": 20360,
+   "sha256": "138d2972b19b614f6dd5a119ccfb43b5735b448a5c455d85cb21625d3f81b16e"
+  },
+  {
+   "file": "cs.json",
+   "bytes": 3054,
+   "sha256": "de0f90615e9a0dad2d772715bf615e2a0483a9d1cddedf4d0f72d783396895ab"
+  },
+  {
+   "file": "dli.ernet.12323.txt",
+   "bytes": 146,
+   "sha256": "55f7d9e99b8e2d4e0e193b2f0275501e6d9c1ebd29cadbea6a0da48a8587e3e0"
+  },
+  {
+   "file": "in.ernet.dli.2015.50063.txt",
+   "bytes": 146,
+   "sha256": "55f7d9e99b8e2d4e0e193b2f0275501e6d9c1ebd29cadbea6a0da48a8587e3e0"
+  },
+  {
+   "file": "manuals_dir.html",
+   "bytes": 134977,
+   "sha256": "af70d2c6e4d5032f4075279916c7b3abda8d5ede5f9d3f01e5c19ef4fe36230f"
+  },
+  {
+   "file": "monos.html",
+   "bytes": 123742,
+   "sha256": "863b8883cc9736c2072d2389e2448258507f1f4438f957638114fd7735495b47"
+  },
+  {
+   "file": "net_recon.pdf",
+   "bytes": 4281137,
+   "sha256": "94717111e7ce3c0ff8cbcdece3076e35aafe1366a44a4a8aadf49b99b3ad2c57"
+  },
+  {
+   "file": "net_recon.txt",
+   "bytes": 27748,
+   "sha256": "6d9c706440296f221f7e2a6382cca5827c6b3e1334099c2fec5a4faf32ee56b9"
+  },
+  {
+   "file": "proc.json",
+   "bytes": 576,
+   "sha256": "993868ce1e99c69fdbd0d7f8c224b595e8da8f8bd24780060c82e1a788187839"
+  },
+  {
+   "file": "rm02.pdf",
+   "bytes": 1972875,
+   "sha256": "44cf3562bc2dae6d785fc1c42921a6fb9680692823f1df745b20a1b5ad31a3a2"
+  },
+  {
+   "file": "rm02.txt",
+   "bytes": 67001,
+   "sha256": "76a2c3dd688803523e10b08101c93b48691b206eb9376deeefa391f57a32b5ff"
+  },
+  {
+   "file": "rm03.pdf",
+   "bytes": 838989,
+   "sha256": "cb7e7aec192c62adc4cbf0ed99d6d6399c93f1a1746a46d7597fc598711d3ee3"
+  },
+  {
+   "file": "rm03.txt",
+   "bytes": 53325,
+   "sha256": "9f1f4ccd2bfeaa14db334069a8bbbc8fc4edce5c3ac8f12b10e76bf388855c2b"
+  },
+  {
+   "file": "rm04.pdf",
+   "bytes": 786999,
+   "sha256": "f85b4d7432b7a4994fd7aa9972c192328b2a7096d58b39f1afb1a6b6a7c99c9b"
+  },
+  {
+   "file": "rm04.txt",
+   "bytes": 28015,
+   "sha256": "5a55299f9b4798a30e1e2c5837a08ed72192e7f059ff4ae1578bffbb0eff36bb"
+  },
+  {
+   "file": "rm05.pdf",
+   "bytes": 1991215,
+   "sha256": "91a8f73c7ff275d4616544dd92e7866b2e3cc8aeedd3a7d52c2618a8a1910768"
+  },
+  {
+   "file": "rm05.txt",
+   "bytes": 78567,
+   "sha256": "c8250f35691c967bb0922f8d6f2edc69692a3e218cbf3c9f716c480cfafce3bb"
+  },
+  {
+   "file": "rm06.pdf",
+   "bytes": 1309368,
+   "sha256": "1809b94367597362b5b7ea2af1fd0942f7c351dc16ceb8e8ed584acce41f81f9"
+  },
+  {
+   "file": "rm06.txt",
+   "bytes": 86207,
+   "sha256": "81009eaeacc25755cee98e7d9e45192e963a9741a8d77b0655b3cdec9518a7d5"
+  },
+  {
+   "file": "rm10228d.html",
+   "bytes": 4058,
+   "sha256": "ceeca21989fc656afd776eb60e4a5e4ab89057d424b9e7c9fb924d76e9e51575"
+  },
+  {
+   "file": "rm_index.pdf",
+   "bytes": 294667,
+   "sha256": "2dcd6ce2b9b8358cd6ea4930c080a499742ab0073d5318f525b7b05ec5d37b03"
+  },
+  {
+   "file": "rm_readme.htm",
+   "bytes": 425,
+   "sha256": "8791b72885cfbb0bacc9a8e06a5b181ea56bf9d2eab085e3c4b2a1a01aaf7adf"
+  },
+  {
+   "file": "ruth.pdf",
+   "bytes": 3829157,
+   "sha256": "1499beb5ef7e5af4c1cefb6ac594d01e1402b90539b214d28e9c3e137eb92975"
+  },
+  {
+   "file": "sig.json",
+   "bytes": 1887,
+   "sha256": "77600b243897fb2c1d09645e7a821bc7dd256d113357c0d081b42dd4187dd40b"
+  },
+  {
+   "file": "sigtrain.txt",
+   "bytes": 101031,
+   "sha256": "afa3c143c4963c496a648cfdcacb3cf1ead817d1c367c0f2354cb9de0ebfe171"
+  },
+  {
+   "file": "ta.json",
+   "bytes": 3251,
+   "sha256": "5dcfd11e4dc55c1cec6a41104021d9b16bf0169a19a23e4452c8362e119bd935"
+  },
+  {
+   "file": "ta_history.pdf",
+   "bytes": 17850994,
+   "sha256": "624c980104d752fc05e39ef33172ad41a4f01a573178dcbb273f682c1ba47dbd"
+  },
+  {
+   "file": "ta_history.txt",
+   "bytes": 84957,
+   "sha256": "06b1bc29cfe018cf6837592563e6d22415ecd3b2911033dce2ab04a8b4cb4f34"
+  }
+ ],
+ "merges": {
+  "note": "information table held at the 25-item cap by merging earlier rows",
+  "merged_into": {
+   "F2277-4": "F2277-3",
+   "F2277-5": "F2277-1",
+   "F2277-7": "F2277-6",
+   "F2277-10": "F2277-8",
+   "F2277-15": "F2277-13",
+   "F2277-16": "F2277-12",
+   "F2277-22": "F2277-21"
+  },
+  "backup": "results/gather_2277_20261207/session1_note_backup.md"
  }
 }

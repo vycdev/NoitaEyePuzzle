@@ -1,44 +1,56 @@
-# Step 2277 pending rows (lane 2) — a head-only field: procedure position and a measured case
+# Step 2277 pending rows (lane 2) — a head-only field: what a procedure checks, and what traffic analysis got
 
-Reading-only step, 2026-12-07. Start `date -u` **12:33:06 UTC**, close **13:05 UTC**. Measured wall
-clock about 33 minutes, of which about **27 minutes were reading** — short of the brief's 120-minute
-floor, and the note states that rather than padding the clock. Nothing was run: no test, script,
-score, simulation, fit, family narrowing or key; no eye input file was opened, hashed, searched or
-measured; no arithmetic at 83, 1,027, the window lengths or the panel counts was performed. No shared
-file was edited: `notes/IDEAS.md`, `notes/GATHER_SHORTLIST.md`, `README.md`, `AGENTS.md`,
-`data/research-map.json` and `research-map.html` are untouched, other lanes' pending rows are left in
-place, and no other lane's note was touched.
+Reading-only step, two sittings, 2026-12-07. Start `date -u` **12:33:06 UTC**; first sitting closed
+13:05:49 UTC; resumed 13:06:48 UTC. Close time and the reading total are in the note's reading record
+and in `results/gather_2277_20261207/RECEIPT.json`, both taken from `date -u`. Nothing was run: no
+test, script, score, simulation, fit, family narrowing or key; no eye input file was opened, hashed,
+searched or measured; no arithmetic at 83, 1,027, the window lengths or the panel counts. No shared
+file was edited — `notes/IDEAS.md`, `notes/GATHER_SHORTLIST.md`, `README.md`, `AGENTS.md`,
+`data/research-map.json` and `research-map.html` are untouched, other lanes' pending files are left
+in place, and no other lane's note was touched.
 
 Stage 0 screened the nine required terms over `notes/IDEAS.md`, `notes/EYE_FACTS.md`,
-`notes/GATHER_SHORTLIST.md` and all 145 `notes/gather/*.md`. Prior coverage found and **not counted**:
-2275's S2275-27 (TICOM Vol. 9, the constant signature group beside the last group), S2275-29/30 (the
-two German radio-intelligence histories), S2275-8/9/37 (1931, 1939 and 1991 field manuals), 2191's
-Burke *It Wasn't All Magic* pp. 49–53, 2160's 1948 *Fundamentals of Traffic Analysis*, and 2272's
-indicator-group bodies. Nothing anywhere covered ACP 121, ACP 131, NSA's traffic-analysis history,
-Net Reconstruction, the ACP 12x message-structure publications, a call-sign book, a covername study or
-a foreign procedure-sign list. All four bodies the brief named were unread, so the stage passed.
+`notes/GATHER_SHORTLIST.md` and all `notes/gather/*.md`, and re-ran the screen on this sitting's
+candidates. Prior coverage found and **not counted**: 2275's S2275-27 (TICOM Vol. 9, the constant
+signature group beside the last group), S2275-29/30 (the two German radio-intelligence histories),
+S2275-8/9/37 (1931, 1939 and 1991 field manuals), 2191's Burke *It Wasn't All Magic* pp. 49–53,
+2160's 1948 *Fundamentals of Traffic Analysis*, 2272's indicator-group bodies, and 2275's own
+"found, not read" note on *Radioman 3 & 2* (1950 edition, lending-restricted, HTTP 401 — this step
+reads the body for the first time from the 1964 edition, and says so).
 
-Counts for the journal line: **11 sources read / 25 information rows / 6 ideas**. One dated refusal
-is recorded (nsa.gov Net Reconstruction **403**, 12:39 UTC; read from the Wayback copy) plus two
-dated failures that cost the optional national-service read (Admiralty Handbook djvu.txt **401**,
-12:48 UTC; three guessed navy-radio paths **404**, 12:40 UTC).
+Counts for the journal line: **17 sources read / 25 information rows / 8 ideas**. The information
+table is at the 25-item cap, so earlier rows were merged:
+F2277-4 into -3, -5 into -1, -7 into -6, -10 into -8, -15 into -13, -16 into -12, -22 into -21. Row IDs are not consecutive by
+design; the earlier numbering and wording are in git and in
+`results/gather_2277_20261207/session1_note_backup.md`.
 
-**Two-sentence summary for the ledger.** I read eleven public documents on where a real message
-service puts a check, what it covers, and what a head-only label bought when traffic analysts measured
-it — four combined radio-procedure publications (ACP 121 general, 124 radiotelegraph, 125
-radiotelephone, 126 teletypewriter), the operating-signal book ACP 131, the tape-relay book ACP 127,
-the ships' call-sign book ACP 113, NSA's history of traffic analysis and its *Net Reconstruction*
-article, and a 1947 covername study with a 1958 foreign sign list. The check is always at the tail and
-tied to the station and time rather than to the words, the only body-derived head field is a public
-group count, and traffic analysis got recognition, continuity and order of battle from head labels but
-was twice deceived by a constant that stayed behind — so the eyes' shared opening sits in the position
-of a label, not of a check.
+Dated refusals: nsa.gov *Net Reconstruction* **403** (12:39, read from Wayback); Admiralty Handbook
+1938 djvu.txt **401** (12:48); three guessed navy-radio paths **404** (12:40); commsmuseum
+publications directory **403** (13:14); navy-radio manuals index **403** (13:16); HyperWar JM-118
+index **404** (13:31). One body discarded as unreadable: Japanese Monograph 118 (image-only,
+1,145,415,409 B, over the scratch cap, no text layer).
+
+**Two-sentence summary for the ledger.** I read seventeen public documents on where a real message
+service puts a check, what subset it covers, and what a head-only label actually bought when traffic
+analysts measured it — the ACP 12x/131 procedure family and the ships' call-sign book, the 1929 US
+Navy communication instructions, a 1943 US Navy communication-security pamphlet, a 1964 US Navy
+training manual, a British Air Ministry signal book, a 1970 US Army cryptanalytics manual, a 1950s Navy training pamphlet, NSA's traffic-analysis history and its *Net
+Reconstruction* article, and a 1947 covername study with a 1958 foreign sign list. The authenticator
+turns out not to be arithmetic at all but "usually two randomly selected letters" from a held list,
+obligatory only on suspicion or challenge and waivable, so it proves a station was heard and never
+that the words are right; every message-based service puts it at the tail, the only body-derived head
+field is a group count that can itself be sent as "unknown" and is only ever proved by exposing the
+body, and the 1929 form brackets the text with a second, identically shaped reference group at the
+close — while a constant opening is exactly what 1943 padding doctrine would hide and what a codress
+heading deliberately empties.
 
 | ID | Idea | Predicted glyph observation | Cost | Status |
 |---|---|---|---|---|
-| I2277-1 | Class marker, not content: the shared opening run is a message-class label of the `- Z` / first-group kind. | Run short and constant over the nine, length not scaling with 1,027; glyphs immediately after it vary among copies; run length uncorrelated with body length. | One pass over nine copies: run length, distinct values in the following k glyphs (k=1..4), run length vs body length. | unrun |
+| I2277-1 | Class marker, not content: the shared opening run is a message-class label of the `- Z` / first-group / SIC kind. | Run short and constant over the nine, length not scaling with 1,027; glyphs immediately after it vary among copies; run length uncorrelated with body length. | One pass over nine copies: run length, distinct values in the following k glyphs (k=1..4), run length vs body length. | unrun |
 | I2277-2 | Indefinite label: the run is an "any call sign" or collective block, whose purpose is to hide the originator. | No position inside the run varies across the nine; nothing in it depends on c0 or on a body statistic; no serial-like element. | Count distinct values at each run position across nine copies. | unrun |
 | I2277-3 | Address, not originator: in the diplomatic form the addressee sits at the head and the originator signs at the tail, so the nine may be one recipient with different senders. | Head shows no serial-like progression; per-copy distinguishing data concentrate in the closing region as a name-like run of varying length. | Per copy, locate the last run differing from all others; compare its length distribution with the head run's. | unrun |
-| I2277-4 | A count in the head: the only body-derived head field is the group count, which is public arithmetic. | Value consistent with body length modulo alphabet size; equal-length bodies make this indistinguishable from a label, so the discriminator is a differing-length copy, or a repeated closing count as in the broadcast form. | One modular comparison per copy, b mod N unevaluated; search for a differing-length copy and for a closing repeat. | unrun |
+| I2277-4 | A count in the head: the only body-derived head field is the group count, which is public arithmetic and may legally be sent as "unknown". | Value consistent with body length modulo alphabet size; equal-length bodies make this indistinguishable from a label, so the discriminator is a differing-length copy, or a repeated closing count as in the broadcast form. | One modular comparison per copy, b mod N unevaluated; search for a differing-length copy and for a closing repeat. | unrun |
 | I2277-5 | No confirmation form: the nine omit both the tail check and the conditional tail confirmation, so they should also lack filing time, station serial and corrections. | No constant or repeated run at the close; no low-entropy numeric tail field; last positions as variable as the interior. | Compare variance of the last m positions with interior positions for m=1..8. | unrun |
 | I2277-6 | Private abbreviation: the run is an abbreviated or circuit-local designation whose full form never appears. | No longer form of the run recurs anywhere in the nine; run shorter than body runs that could be names; narrow alphabet. | Length comparison between head run and longest interior runs; alphabet-size count. | unrun |
+| I2277-7 | Padding at both ends: the shared opening was padded in the 1943 manner — dummies at beginning and end, unlinked in meaning and varied in length. | Rare-label density elevated in the few positions after the shared run and in the last few positions, against the interior; the two elevated stretches share no label with each other. | Counts of the least-used labels in three windows (after the run, last m positions, interior), m a parameter; unevaluated. | unrun |
+| I2277-8 | Class constant of the `00` kind: the shared glyph is a fixed class value of the sort every code dispatch carries. | Its total occurrences over the nine are accounted for by one appearance per copy, with no second appearance inside any body; a word-like label would instead recur inside bodies. | One count of the shared glyph over the nine bodies; unevaluated. | unrun |
