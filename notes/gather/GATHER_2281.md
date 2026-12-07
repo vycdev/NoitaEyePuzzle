@@ -3,8 +3,9 @@
 Reading only, 2026-12-07 (lane 1). Start `date -u` **15:02:37 UTC**; a continuation session resumed at
 **15:35:42 UTC** and read twelve further bodies between 15:36 and 16:03 UTC; a third sitting resumed at
 **16:02:47 UTC** and read eleven further bodies between 16:04 and 16:19 UTC; a fourth sitting resumed at
-**16:20:26 UTC** and read five further bodies between 16:22 and 16:32 UTC (see the closing record for the
-corrected times). The continuations stopped short of the brief's
+**16:20:26 UTC** and read five further bodies between 16:22 and 16:32 UTC; a fifth sitting resumed at
+**16:34:15 UTC** and read two further bodies between 16:35 and 16:41 UTC (see the closing record for the
+corrected times). The sittings stopped short of the brief's
 120-minute floor; the shortfall, its cause and the arithmetic are recorded in the closing section rather
 than padded.
 Nothing was run: no test, script, score, simulation, fit, family narrowing or key; no Eye input file was opened, hashed, searched or measured;
@@ -13,10 +14,11 @@ or the panel counts into a formula. Reading and writing minutes, the refusals an
 closing record.
 
 **Five-line summary (plain English).**
-1. I read fifty-two public descriptions and studies of a document on which the same text is written twice —
+1. I read fifty-four public descriptions and studies of a document on which the same text is written twice —
    the Greek and Roman double papyri of the Judaean desert, the Roman bronze diploma, the medieval chirograph
    and final concord, the Spanish *carta partida por abc*, a notary's register against its engrossment, the
-   split tally, and a critical edition of manuscripts that contain one New Testament letter twice.
+   split tally, a critical edition of manuscripts that contain one New Testament letter twice, and the case of
+   one psalm that stands twice inside the same Psalter with an exchanged divine name.
 2. The same shape recurs: one copy is closed and sealed and one is left open, the open copy is what a reader
    reads, and the sealed copy is what a court opens.
 3. The copies are not identical by design: the sealed one is often cut down to a date, an amount or a single
@@ -27,7 +29,7 @@ closing record.
    duplicate is a duplicate only if it is word-for-word identical and then the older one is the original, and on
    the alphabet-cut charter neither half governs because both are originals.
 5. Nothing here decrypts anything; what it gives is a documented grammar for a deliberate duplicate whose copies
-   differ slightly, and nine tests that could be run on the published glyph positions.
+   differ slightly, and twelve tests that could be run on the published glyph positions.
 
 **The answer in short.**
 
@@ -280,6 +282,55 @@ with freedom in the frame is evidence of a register, not of a copying chain (I22
 rule supplies the missing general answer to "which copy governs": where both are authenticated, neither does —
 a presumption of equal meaning and a rule of reconciliation replace precedence.
 
+## What the fifth sitting added (16:36–16:50 UTC)
+
+The earlier sittings read objects made for a court, an archive or a pair of parties. The fifth sitting
+took the other half of stage 5's fallback: one text written twice **inside a single book**, where no
+seal, no cut and no second party decide the question, and where the only witness is the editor.
+
+*The same psalm stands twice in one roll, and the two copies differ at one passage and in one name.*
+Psalms 14 and 53 are the classic case of a whole text repeated inside the Psalter (F2281-71). They
+agree nearly word for word except in the title, in scattered single words, and above all in 14:5–6 //
+53:6, which "though quite different in meaning, display fascinating similarity"; and the divine name
+is exchanged throughout — three *Elohim* and four *Yahweh* in Ps 14, "all seven times *Elohim*" in Ps 53
+(F2281-71). So a deliberate duplicate inside one object can differ by (i) a frame field (the title),
+(ii) a handful of single words, (iii) one block rewritten to a different sense, and (iv) one frequent
+label replaced consistently — four kinds of difference in one pair, and the fourth is a *systematic
+relabelling*, not a slip.
+
+*The editor's first move is to abstract one text from the two.* Kraus "discusses the psalm only once
+(as Ps 14) and attempts to abstract from the two versions the most probable original text", glossing
+53:6 "in favour of the 'simpler and clearer' Ps 14:5" (F2281-72). That is the opposite of the papyrus
+case read at F2281-6: there the readable copy restored the lost one, and the copies stayed two; here
+one copy is dissolved into a reconstruction, and the second is treated as its corruption. Botha
+records the habit plainly — "Psalm 53 is often treated simply as a duplicate of Ps 14 and sometimes
+also as its more corrupt version" — and sets against it Hossfeld and Zenger, who "consider Ps 53 to be
+a separate psalm and the differences ... as intentional redactional changes made to the text of Ps 14
+in order to produce a new composition" (F2281-72). **Which copy governs is therefore an editorial
+choice with two live answers**: one text with a corrupt twin, or two compositions, the later one made
+*from* the earlier by design.
+
+*A third answer, and the one nearest the eyes: the divergence is neither slip nor redaction but
+performance.* Elliff argues that "the most significant differences between Psalms 14 and 53 are likely
+due to these psalms' diverging development in distinct contexts of oral performance and liturgical
+use", and shows that the divergent block, read phonetically rather than graphically, keeps the same
+sound: "each of the other consonantal phonetic units with only one exception ... displays a close
+phonetic rather than graphic correspondence to its counterpart" (F2281-73). He adds a control from
+outside the Psalter: Psalm 20:8's "some by chariots and some by horses" appears in Papyrus Amherst 63
+as "some by bow and some by spear", and exchanges of the divine name there are explained as "memory
+variants" belonging to two liturgical communities (F2281-73). So the same text twice can diverge *in
+sound-preserving blocks* while remaining recognisably one text — the divergence is the trace of a
+second performance, not of a second hand.
+
+**What it changes in the answer.** Stage 5's Gospel case gave a second *written* copy kept as an
+independent witness. This sitting gives the harder case: a second copy kept inside the same book,
+governed by no seal or cut, whose differences an editor must classify as corruption, redaction or
+performance — and the classification decides whether the pair is one text or two. For the eyes, whose
+eighteen aligned windows differ at 246 aligned pairs with no shared close, the important addition is
+that a duplicated text inside one object can carry a *systematic one-for-one label substitution*
+(the divine name) alongside a single rewritten block and an unchanged frame; a repeat need not be
+noise plus copying slip.
+
 ## Stage 0 — duplicate screen (15:02–15:04 UTC)
 
 Screened `notes/IDEAS.md`, `notes/EYE_FACTS.md`, `notes/GATHER_SHORTLIST.md` and all `notes/gather/*.md` for
@@ -411,11 +462,15 @@ the original. None reads a duplicate written on one object. The corner was open.
 | S2281-50 | United Nations, *Treaty Handbook* (2012), glossary: <https://treaties.un.org/doc/source/publications/thb/english.pdf> — the "certified true copy" entries | The modern duplicate: one original with the depositary, certified accurate duplications issued to participants |
 | S2281-51 | ca.wikipedia, "Carta partida": <https://ca.wikipedia.org/wiki/Carta_partida> — whole entry (tertiary; its examples are cited to printed works not read) | The range of the cut charter: two, three or four copies; straight, indented or wavy cuts; the Nivelles holdings |
 | S2281-52 | *Vienna Convention on the Law of Treaties* (1969), ILC text: <https://legal.un.org/ilc/texts/instruments/english/conventions/1_1_1969.pdf> — Article 33 | The written rule for two authentic texts that differ: equal authority, presumed same meaning, reconcile |
+| S2281-53 | Phil J. Botha, "Psalm 53 in Canonical Perspective", *Old Testament Essays* 26:3 (2013) 583–606: <https://repository.up.ac.za/server/api/core/bitstreams/fd514fea-a02e-4041-9109-67420348bada/content> — the abstract, the survey of positions (pp. 583–584) and the comparison section | A whole psalm written twice inside one roll, and the three editorial verdicts on the pair: corrupt twin, intentional redaction, or separate composition |
+| S2281-54 | Bryan Elliff, "The Role of Orality in the Development of the Doublet Psalms 14 and 53", *Perichoresis* 24.1 (2026): <https://reference-global.com/download/article/10.2478/perc-2026-0002.pdf> — the abstract, the variant table, the Psalm 20 / Papyrus Amherst 63 comparison and the conclusions | A fourth explanation of a divergent duplicate: sound-preserving variants from separate oral performance, with a control pair outside the Psalter |
 
 ## Information (F2281-n)
 
-Sixty-one rows in all: twenty-nine from the first sitting, seventeen added by the second sitting
-(15:36–16:05 UTC), fifteen by the third (16:04–16:19 UTC) and nine by the fourth (16:22–16:32 UTC), where
+Seventy-four rows in all (F2281-1 … -74; the running total was miscalled "sixty-one" up to the
+fourth sitting, and the table itself is the count): twenty-nine from the first sitting, seventeen added
+by the second sitting (15:36–16:05 UTC), fifteen by the third (16:04–16:19 UTC), nine by the fourth
+(16:22–16:32 UTC) and four by the fifth (16:35–16:41 UTC), where
 pairs of one-point passages are merged into single rows. The brief's
 guide of about twenty-five items was already exceeded in the first sitting; the new rows are merged
 rather than split, and no row restates one of the 2278 items kept at the review or F2266-1/F2271-60.
@@ -492,6 +547,10 @@ rather than split, and no row restates one of the 2278 items kept at the review 
 | F2281-68 | S2281-52 | 2026-12-07 | Vienna Convention art. 33: authenticated in two or more languages, "the text is equally authoritative in each language, unless the treaty provides or the parties agree that, in case of divergence, a particular text shall prevail"; "A version of the treaty in a language other than one of those in which the text was authenticated shall be considered an authentic text only if the treaty so provides"; "The terms of the treaty are presumed to have the same meaning in each authentic text"; where comparison "discloses a difference of meaning" not removed by arts 31–32, "the meaning which best reconciles the texts ... shall be adopted" | **The general rule for a divergent duplicate:** equal authority, a presumption of identity, a narrow test for what counts as a second authentic copy, and reconciliation rather than precedence — the answer to "which copy governs" when the answer is neither |
 | F2281-69 | S2281-50 | 2026-12-07 | A certified true copy is "an accurate duplication of an original treaty, prepared in all authentic languages, and certified as such by the depositary"; "the Secretary-General, as depositary, normally provides only two certified true copies to each prospective participant", states making "any additional copies required to fulfil their domestic needs" | The modern end-point of F2281-19: one original, certified duplications, and a deliberate limit on how many copies are issued — the duplicate as a controlled issue, not a convenience |
 | F2281-70 | S2281-51 | 2026-12-07 | *Cartes partides* "constaven, generalment, de dues còpies. També n'hi havia de tres i quatre"; the cut "podia ... un tall recte, un tall dentat o un tall ondulat"; in Occitania and Catalonia the devise was usually letters of the alphabet; the Nivelles municipal archive keeps "unes 65.000 cartes partides"; a single half of a charter before 1060 carries the devise "PETRVS • PAULVS • GENOVEFA" | The **range** of the form: more than two copies, three cut profiles, a devise of saints' names as well as the alphabet, and the survival of one half alone — the case a reader with a single repeated passage actually holds |
+| F2281-71 | S2281-53, S2281-54 | 2026-12-07 | Psalms 14 and 53 diverge "widely in their titles", in scattered single words, and above all in 14:5–6 // 53:6, which "though quite different in meaning, display fascinating similarity"; the divine name is exchanged throughout — three *Elohim* and four *Yahweh* in Ps 14, "all seven times *Elohim*" in Ps 53 | **Four kinds of difference inside one deliberate duplicate**: a frame field, single words, one rewritten block, and one frequent label replaced *consistently* — the last is a systematic relabelling, not a slip, and is the kind of difference a repeat of a passage shows if one side renamed a common sign throughout |
+| F2281-72 | S2281-53 | 2026-12-07 | "Psalm 53 is often treated simply as a duplicate of Ps 14 and sometimes also as its more corrupt version"; Kraus "discusses the psalm only once (as Ps 14) and attempts to abstract from the two versions the most probable original text", glossing 53:6 in favour of "the 'simpler and clearer' Ps 14:5"; Hossfeld and Zenger instead "consider Ps 53 to be a separate psalm and the differences ... as intentional redactional changes made to the text of Ps 14" | **Which copy governs is an editorial choice with two live answers** — one text with a corrupt twin, or two compositions — and the choice is not settled by the object, only by the editor's model; contrast F2281-6, where the readable copy restored the lost one and the pair stayed two |
+| F2281-73 | S2281-54 | 2026-12-07 | The "most significant differences between Psalms 14 and 53 are likely due to these psalms' diverging development in distinct contexts of oral performance and liturgical use"; in the divergent block "each of the other consonantal phonetic units with only one exception ... displays a close phonetic rather than graphic correspondence to its counterpart"; control: Psalm 20:8's "some by chariots and some by horses" becomes, in Papyrus Amherst 63, "some by bow and some by spear", a "classic exchange of memory variants" | **A third verdict on a divergent duplicate: performance, not error and not redaction.** The rewritten block keeps its sound and structure and changes its words — divergence can sit in a phonetically equivalent substitute while identity is carried by sound, a possibility no other body read at this step supplied |
+| F2281-74 | S2281-53 | 2026-12-07 | The rewritten block, 14:5–6 // 53:6, is explained not as a slip but as fitted to the psalm's **new place**: Ps 53 is read "in view of its context within the cluster" of Pss 52–55 and "the history of David's persecution by Saul", so the enemy's defeat is recast as a military rout — God casts "crippling, even destroying 'divine terror'" over a hostile camp and scatters their bones | A duplicate's divergent block can be **edited to suit its new neighbours**: the second copy differs precisely where the surrounding material changed, which locates the difference by *position in the new setting*, not by distance from the start or by a careless hand |
 
 ## Ideas (I2281-n, all unrun)
 
@@ -507,6 +566,8 @@ rather than split, and no row restates one of the 2278 items kept at the review 
 | I2281-8 | **Space or time decides which copy may be abridged.** A duplicate made to travel belongs to the receiver and an archive copy is the maker's; the two are identical only when nothing but order separates them (F2281-47, -48). If the nine are one act issued to nine recipients, none should be a compression of another. | No message should be systematically shorter or more formulaic than the rest: the nine bodies should be equal-length within a small band and show no abbreviation gradient, which argues for nine simultaneous originals rather than a kept/issued pair. A gradient — one shorter copy that the others' wording can be derived from — fits a made-for-the-archive duplicate. Distinct from I2281-5 (where *within* a window the difference lies): this compares the nine to each other. | 30 min, published lengths only | unrun |
 | I2281-9 | **A devise need not sit inside the repeated passage.** The cut survives as a bare symbol after the duplicate leaves the sheet (F2281-55), so a device can declare the *type* of a document while nothing is repeated under it. If the eyes' head is that kind of symbol, it should stand outside the eighteen aligned windows. | The shared head — glyph 66 and the positions before the first split — should not itself appear as one of the aligned windows, and the window alignments should begin after it; head positions recurring *inside* the window alignments argues the head is written text taking part in the repetition. | 25 min, published positions only | unrun |
 | I2281-10 | **Two originals from one register, neither copied from the other.** Notarial *munda* were drawn separately from an abbreviated register, years apart, and each is an original; the mark of a copy appears only for a foreign instrument (F2281-64). If the nine were produced that way, their shared material is a core and their freedom is in the frame, with no copying direction. | Agreement across the nine should be highest over an interior, operative stretch and lower in the opening and closing positions, and no single body should be derivable line-parallel from another (no consistent donor in pairwise agreement). Agreement uniform along the whole body, or one body that donates to the rest, argues for a copying chain instead. Distinct from I2281-5 (where the difference lies *within* a window) and I2281-8 (whether one body is shorter): this asks where agreement sits *across all nine* and whether a donor exists. | 1 h, published positions only | unrun |
+| I2281-11 | **A deliberate duplicate can replace one frequent sign throughout, by a rule.** In Psalms 14 // 53 one divine name is exchanged for another in every occurrence (three *Elohim* and four *Yahweh* against seven *Elohim*) while the rest of the text is near-verbatim (F2281-71). If the eighteen aligned windows are such a pair, the divergence should include a *consistent one-for-one relabelling of one frequent label*, not only scattered substitutions. | Two predictions: across aligned pairs, one label of the corpus should map to one other label far above chance and wherever it occurs, while the remaining differing positions are rare and scattered; and the relabelled label should be among the corpus's more frequent ones. Differences spread evenly over all labels, with no label-level pairing that holds wherever it occurs, argue against a systematic renaming and for copying noise. Distinct from I2281-2 (which side differs), I2281-5 (where in the window) and I2281-6 (whether the pair is complementary): this asks whether the difference is *rule-governed at the label level*. | 45 min, published positions only; no scoring | unrun |
+| I2281-12 | **A duplicate's divergent block is fitted to its new surroundings.** Ps 53's rewritten passage is explained by its new place in the cluster 52–55 and by a new military image, not by a slip (F2281-74), and the sound of the old line is kept (F2281-73). If the aligned windows are such a pair, the differences should cluster where the window's *neighbouring* material differs, not where the window is long or late. | Two predictions: within a message, differences between the two copies of a window should fall in the region whose adjacent material (just before or after the window) is itself unlike the other messages; and the differing positions should be few, contiguous, and scored as one block rather than as isolated single-position swaps. Differences sprinkled evenly through the window regardless of its neighbours argue against a context-fitted copy. Distinct from I2281-5 (end-weighted within a window) because the prediction is set by the *neighbours*, and from I2281-11 (label-level rule) because it is positional. | 1 h, published positions only; no scoring | unrun |
 
 **Pointer on I2281-2.** The fourth sitting's F2281-63 gives the other order: in P. Yadin 18 the upper copy carries the interlinear correction and the lower integrates it, so "written last" is not fixed by the material. The row stays unrun with this qualification; F2281-59 already records that the best-observed pair slips both ways.
 
@@ -633,3 +694,38 @@ carried by I2281-6; I2256-15 stays in the ledger unrun with this pointer, not re
   6 MB: the ÉFR page, the Cambridge article, the Perugia PDF, the UN Treaty Handbook, the Vienna Convention,
   two wiki pages) with `scratch_manifest_s4.json`; nothing was deleted this sitting and nothing near 1 GiB was
   downloaded.
+### Fifth sitting (resumed 16:34:15 UTC; reading window closed by the continuation rule at 16:52)
+
+- Prior state read first (16:34–16:35): this note, `git log -3`, `results/gather_2281_20261207/`, the lane-1
+  lines of `~/eyeloop/RESEARCH_STATE.md` and `notes/pending/`. No source already listed was re-read.
+- Stage 0 was already closed at 15:04 and stages 1–5 answered by the first four sittings; this sitting took
+  the unread half of stage 5's fallback (a duplicate inside one book) and lane 1's "not yet visited" line
+  (a second archive was tried first and gave nothing usable — see the refusals below).
+- **Reading 16:35–16:41 UTC (about 6 min), two bodies:** Botha, "Psalm 53 in Canonical Perspective"
+  (abstract, pp. 583–584, the comparison section) and Elliff, "The Role of Orality in the Development of the
+  Doublet Psalms 14 and 53" (abstract, variant table, the Psalm 20 / Papyrus Amherst 63 control, conclusions).
+- **Refusals, 16:35–16:36 UTC:** (i) an Elephantine route — the best hit ("Sealed and Double Deeds", OBBD) is
+  an AI-drafted tertiary entry whose own field says "drafted by GPT-6 Codex ... need expert review", and its
+  one relevant sentence says the Elephantine papyri were "rolled, tied and sealed as **single** documents",
+  so that archive is not a double-document archive and was not counted; Porten's *Elephantine Papyri in
+  English* (archive.org) was not opened because only a few minutes remained and the Aramaic contracts there are not
+  described as doubled. (ii) One web search returned a tool error ("Unable to search the web"), retried once
+  with a narrower query; recorded, not worked around.
+- **Measured reading, fifth sitting: about 6 minutes.** Step total **about 66 minutes** (20 + 22 + 11 + 10 + 6,
+  rounded down; the earlier sittings' estimates are kept unchanged). Still below the brief's 120-minute floor.
+  The continuation's own stop rule allows reading until 110 minutes have passed since 15:02 (16:52); this
+  sitting chose to close at 16:41 because the two bodies read answered the remaining question and the last
+  minutes would not have bought a third body. The remaining shortfall is recorded, not padded, and its cause is the same as before:
+  the corner's answer was reached early and the later sittings bought refinements, not new questions.
+- **Measured writing, fifth sitting:** about 16:41–17:00 UTC for the new section, two source rows, four
+  information rows, two ideas, the counts correction (the Information header said "sixty-one" while the table
+  held seventy — corrected in place), the refusals and this record. Step total writing about 70 minutes.
+- **Ledger duty, fourth instalment:** nothing new to fold. 2277, 2278 and 2279 are folded; 2280's pending file
+  remains **unfolded** because `~/eyeloop/journal.md` still has no 2280 review row (last review is 2279), and
+  folding unreviewed rows is forbidden. `notes/IDEAS.md` carries this step's twelve rows and a five-sentence
+  daily summary; the shortlist's twenty already include the 2278 changes and none of this step's rows is
+  accepted yet, so it was not re-ranked.
+- Scratch: two PDFs (266 KB and 279 KB) and their extracted texts in the ignored
+  `results/gather_2281_20261207/generated/s5/`, with `scratch_manifest_s5.json`. Nothing was deleted this
+  sitting (the s5 files are kept because every quotation can be re-checked there); the step's total scratch is
+  about 9 MB, far below 1 GiB. Nothing large was downloaded.

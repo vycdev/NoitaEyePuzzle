@@ -1,28 +1,12 @@
 <!-- Step 2281 rows, lane 1, 2026-12-07. Reading only: no test, score, fit or measurement was run. -->
 
-**Daily summary, 2026-12-07 (step 2281, lane 1).** I read fifty-two public descriptions and studies of one
-object on which the same text is written twice, from the Greek and Roman papyri of the Judaean desert through the
-bronze military diploma to the medieval cut charter, the Spanish alphabet-cut deed, a notary's register set
-against its fair copy, the split wooden tally, a modern edition of a manuscript that holds one New Testament
-letter twice, and the rule the treaty lawyers wrote for two authentic texts that differ. In most of these objects
-one copy is closed and one is left open, the open one is the copy people read (one description says the lower
-copy was only folded, so it could be read easily, while the upper was rolled and sealed), and the closed copy is
-the one a court opens and also the one that often fails to survive. The copies are meant to differ: the kept copy
-often holds only the operative core without the closing formulae, the issued copy holds the formulae and the
-reasons, two copies can be written separately, years apart, from one register so that neither is a copy of the
-other, and a small difference is therefore evidence of the job rather than of fraud. Which copy governs is not
-one rule, since the English counterpart rule prefers the grantor's part but yields to a clear mistake, the
-parties may agree which piece is the original, on the alphabet-cut deed both halves are originals that prove
-themselves by fitting, and the modern treaty rule says two authenticated texts are equally authoritative, are
-presumed to mean the same, and are reconciled rather than ranked. Nothing readable appeared, and the next test I
-would run is whether the agreement among the matched windows is highest in an interior stretch with no copying
-direction, using only the published positions and costing about an hour.
+**Daily summary, 2026-12-07 (step 2281, lane 1).** I read fifty-four public descriptions of one object on which the same text is written twice, from the Judaean double papyri and the bronze military diploma through the medieval cut charter, the Spanish alphabet-cut deed, a notary's register against its fair copy, the split tally, a Gospel manuscript that holds one letter twice, and one psalm that stands twice inside the same Psalter. Everywhere the same shape appears: one copy is closed and sealed and one is left open, the open copy is what people read, the closed copy is what a court opens, the closed copy keeps only the operative core (a date, an amount, a one-line pointer) while the open one keeps the formulae, and a second copy need not be copied from the first at all, since two originals can be drawn separately from one register years apart. The copies are meant to differ, and which copy governs is set by the kind of act rather than by length: on wax tablets the sealed copy wins, on papyrus the open copy became primary, an indenture's grantor's part is the original but yields to a clear mistake, both halves of an alphabet-cut deed are originals proved by fitting together, and the treaty rule says two authenticated texts are equal, presumed to mean the same, and reconciled instead of ranked. A repeat with small differences therefore does not by itself mean a slip: the best-surviving pair slips both ways by line-filling and a forgotten mark, one psalm's second copy swaps the divine name in every occurrence and rewrites one block to suit its new neighbours, and a third study reads the same differences as two performances of one text. Nothing readable appeared, and the next test I would run is whether the agreement among the matched windows is highest in an interior stretch with no copying direction, using only the published positions and costing about an hour.
 
-## Gathered from step 2281 (lane 1) — ten rows, all unrun
+## Gathered from step 2281 (lane 1) — twelve rows, all unrun
 
 Source: `notes/gather/GATHER_2281.md` (a text written twice on one object). Reading only; none was run. Rows 1–4
 are the first sitting; rows 5–6 come from the second (15:36–16:03 UTC); rows 7–9 from the third (16:04–16:30 UTC);
-row 10 from the fourth (16:22–16:32 UTC).
+row 10 from the fourth (16:22–16:32 UTC); rows 11–12 from the fifth (16:35–16:41 UTC), a psalm written twice inside one Psalter.
 
 | ID | Hypothesis | Prediction about the published glyphs | Rough cost | Status |
 | --- | --- | --- | --- | --- |
@@ -38,6 +22,8 @@ row 10 from the fourth (16:22–16:32 UTC).
 
 | I2281-9 | **A devise need not sit inside the repeated passage.** The cut survives as a bare symbol after the duplicate leaves the sheet, so a device can declare the *type* of a document while nothing is repeated under it. | The shared head should not itself appear as one of the aligned windows, and window alignments should begin after it; head positions recurring inside the alignments argues the head is written text. | 25 min, published positions only | unrun |
 | I2281-10 | **Two originals from one register, neither copied from the other.** Notarial fair copies were drawn separately from an abbreviated register, years apart, and each counts as an original; only a copy of another notary's instrument is marked as a copy. If the nine were produced that way, their shared material is a core and their freedom is in the frame, with no copying direction. | Agreement across the nine is highest over an interior, operative stretch and lower at the opening and closing positions, and no single body is derivable line-parallel from another (no consistent donor in pairwise agreement). Uniform agreement along the body, or one body donating to the rest, argues for a copying chain. | 1 h, published positions only | unrun |
+| I2281-11 | **A deliberate duplicate can replace one frequent sign throughout, by a rule.** In Psalms 14 // 53 one divine name is exchanged for another in every occurrence (three*Elohim* and four *Yahweh* against seven *Elohim*) while the rest is near-verbatim. | Across aligned pairs one label maps to one other label far above chance and wherever it occurs, while the remaining differing positions are rare and scattered; the relabelled label is among the more frequent ones. No label-level pairing argues for copying noise. | 45 min, published positions only; no scoring | unrun |
+| I2281-12 | **A duplicate's divergent block is fitted to its new surroundings.** Ps 53's rewritten passage is explained by its new place in the cluster 52–55 and by a new military image, and it keeps the sound of the old line. | Within a message the differences fall in the region whose adjacent material is itself unlike the other messages, and they are few, contiguous and scored as one block rather than as isolated swaps. An even sprinkle regardless of neighbours argues against a context-fitted copy. | 1 h, published positions only; no scoring | unrun |
 
 **Cross-reference.** I2281-8 compares the nine to each other; I2281-5 asks where inside a window a difference
 falls; I2281-2 asks which side differs; I2281-9 asks whether the head stands outside the windows altogether;
