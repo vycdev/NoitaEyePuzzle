@@ -6,8 +6,8 @@ no arithmetic was done at the eyes' own parameters (83, 1,027, a window length o
 the only numbers below are quoted from a source, are timestamps, or are counts of pages/commits a
 reader can re-run. Nothing was posted, logged in to, voted on or contacted.
 
-Clock read with `date -u` at **2026-12-07 20:19:23 UTC**; the sweep closed at **20:56 UTC**,
-inside the three-hour limit. **Measured reading span: 20:19–20:50 UTC = 31 minutes**, not the 120-minute floor the task set. The shortfall is stated plainly at the end
+Clock read with `date -u` at **2026-12-07 20:19:23 UTC**; the sweep closed at **20:49 UTC**,
+inside the three-hour limit. **Measured reading span: 20:19–20:48 UTC = 29 minutes**, not the 120-minute floor the task set. The shortfall is stated plainly at the end
 (§Clock and limits) with its cause; the delta itself was exhausted well before the floor, and the
 bodies left inside the window are the same four Korean sections read here, so extra minutes would
 have been re-reading. Receipts: `results/gather_2288_20261207/` (four compact text files).
@@ -300,9 +300,9 @@ page (needs JavaScript; no route without login).
 - Start **2026-12-07 20:19:23 UTC**; first clock note 20:20:03; wiki.gg recentchanges 20:20:43;
   Fandom/Wayback 20:20:56; last capture 2025-12-23 (20:21:08); Reddit refusals 20:22–20:29;
   GitHub searches 20:24–20:39; Korean log fetched and read 20:25–20:39; Lymm wiki clone 20:34;
-  Progress and Overview exports 20:36–20:44; receipts written 20:43; note written 20:44–20:54;
-  closeout 20:56.
-- **Measured reading span 31 minutes** (20:19–20:50, with the last ten minutes on §24–§28 as
+  Progress and Overview exports 20:36–20:44; receipts written 20:43; note written 20:44–20:47;
+  closeout 20:49.
+- **Measured reading span 29 minutes** (20:19–20:48, with the last ten minutes on §24–§28 as
   context for §30–§33), against the 120-minute floor. The delta was exhausted at 20:45: every body inside the window had been
   read (four Korean sections and one Reddit thread and its comments), and the only candidate left
   was re-reading the wikis' frozen texts, which the task itself says earns nothing. The shortfall is
