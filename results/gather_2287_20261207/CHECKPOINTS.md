@@ -63,3 +63,19 @@ Reading in this sitting: about 17 minutes (20:36–20:53, with the close-out int
 about 76 minutes against the 120-minute floor, 44 short. The shortfall is recorded rather than padded: every
 remaining named route is a body the earlier sweeps hold, the delta is five days of silence confirmed on four
 independent indexes, and the bundled ledger duty and the three-hour hard stop take the rest of the wall clock.
+
+## Fourth continuation (2026-12-07 20:49–21:2x UTC)
+
+| time (UTC) | stage | what was checked |
+| --- | --- | --- |
+| 20:48–20:49 | state | `date -u`, `git log -3`, `notes/gather/GATHER_2287.md` read whole (all 42 source rows and 25 information rows); no listed source re-read |
+| 20:49–20:52 | official record | GOG product-API changelog copy (84,053 characters; stops 2021-04-02, defers to the site); GOG game page HTML (no changelog text in the page) |
+| 20:52–20:54 | maker video | Hempuli's personal YouTube channel page and feed (662-byte feed, zero entries, channel date 2023-04-19) |
+| 20:55–20:56 | archive and reference | Wayback availability for noitagame.com (2026-11-25), olliharjola.com (none), petripurho.com (2025-09-15); Finnish Wikipedia "Nolla Games" (404); live Steam store description (unchanged) |
+| 21:00–21:04 | shelves and indexes | SteamDB patch notes (403); GDC 2027 session search (404); kloonigames.itch.io shelf (six prototypes, no devlog); olliharjola/petripurho itch (404); Mastodon search API on two instances (empty); other-game Steam news (Baba 2026-09-15, ESA 2026-01-27) |
+| 21:05–21:08 | video search | two date-sorted YouTube searches (19 and 10 entries; fan/trailer only, newest about a month old) |
+| 21:09–21:2x | close | note extended (three new source rows, four information rows extended, no new item rows), manifest to 146 rows, checkpoints; artifact-budget check, research map, tests, commit |
+
+Reading in this sitting: about 22 minutes (20:49–21:08, close-out interleaved). Cumulative in the step: about 97
+minutes against the 120-minute floor, 23 short. The shortfall is recorded rather than padded: every named route in
+the brief is now read or refused, and the delta is five days of silence confirmed on seven independent indexes.
