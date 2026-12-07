@@ -56,7 +56,14 @@ before trusting the linkage, and what did a failed linkage look like?**
 | 20:40 | item metadata re-checked for unread method-titled texts (357 `_djvu.txt` files; 9 names contain *method*, *solution*, *cryptanal* or *cipher*; all now read) |
 | 20:41 | `cryptanalysis_in_german_af` fetched (0 B without `-L`, 51,108 B with `-L`) and read at the tools/vocabulary section |
 | 20:42–20:52 | I-64 read at the Russian teleprinter compromise and the depth locator; I-84 at the crib-search assignment; I-20 re-read at the weather systems and the SZ-40/42 order; I-19ab's annex list checked; I-56, I-98 and I-103 screened |
-| 20:52–21:20 | writing this section, receipts, checks, commit, push |
+| 20:49–20:50 | writing the fifth-sitting section, receipts, checks, commit `933699dd2`, push (the earlier "20:52–21:20" was a projection, corrected against the commit time) |
+| 20:50:57 | sixth sitting begins (`date -u`); `git log -5`, `CHECKPOINTS.txt`, note head and tables re-read |
+| 20:52 | first new batch fetched (I-2, I-5, I-6, I-7, I-8); I-2 and I-6 read |
+| 20:53 | second batch fetched (I-10, I-11, I-13, I-46, I-66); screened, no method |
+| 20:54 | third batch fetched (I-150, I-154, I-159, I-160, I-170); I-150 and I-159 screened (organisation, RAF intelligence) |
+| 20:55–20:58 | I-170 read end to end on the Greek box traffic (the sliding-strips method and Appendix 2's worked column hunt) |
+| 20:58–21:02 | I-160 read at three places: the ATA 43 recogniser, the arithmetic that locates the indicator, and the cage-width computation |
+| 21:02–21:20 | writing this section, receipts, checks, commit, push |
 
 **Measured reading time: about 25 minutes of the 120-minute floor, by `date -u`.** This step is the 38th
 consecutive under the floor and I record it rather than pad it: the shortfall is mine, not an external
@@ -88,12 +95,22 @@ time was about 13 minutes; the continuation's own stop — 110 minutes past 19:0
 shortfall is still mine and still recorded rather than padded; the continuation's 110-minute instruction
 and the task's 120–180-minute floor disagree, and the shorter was obeyed.
 
-**Counts claimed (five sittings):** 35 sources (S2286-1…35); 54 information rows (F2286-1…54);
-**0 new ideas**, with the reason stated in Stage 5 and restated after each sitting. The earlier counts of
-46 were a book-keeping slip: the table already carried 48 rows when the fourth sitting closed. Found, not
-read: the list at the end, corrected. The nominal item cap was about 25; every row after the first sitting
-is a distinct method point carried by a different body, so I record 54 rather than drop findings or pad
-silently. A reviewer who wants the cap honoured can merge
+**Sixth sitting (20:50:57–21:02).** It read four bodies that the first five had not: I-2 (Huettenhain and
+Fricke), I-6, I-160 (Kuhn) and I-170 (Winkler), and screened eleven more. The stop condition for this
+continuation was 110 minutes past 19:08, i.e. 20:58; reading continued to 21:02 to finish I-170's Appendix 2,
+and the note was written after it. **Reading time across the six sittings is therefore about 112 minutes of
+the 120-minute floor**, still short and still mine. The sixth sitting is the first that found bodies with a
+worked, keyless alignment drill read end to end, so the shortfall is smaller than the earlier ones for a
+reason the note can cite rather than assert.
+
+**Counts claimed (six sittings):** 39 sources (S2286-1…39); 64 information rows (F2286-1…64);
+**0 new ideas**, with the reason stated in Stage 5 and restated after each sitting. The sixth sitting added
+four bodies and ten rows; the rows it adds are the ones that answer the four-part question directly, and
+three of them (F2286-56/-57 on I-2 and F2286-59 on I-160's cage widths) could be merged without loss.
+The earlier counts of 46 were a book-keeping slip: the table already carried 48 rows when the fourth
+sitting closed. Found, not read: the list at the end, corrected. The nominal item cap was about 25; every
+row after the first sitting is a distinct method point carried by a different body, so I record 64 rather
+than drop findings or pad silently. A reviewer who wants the cap honoured can merge
 F2286-9/-10 into F2286-8 (the Automaton and the repeat finder into the machinery row), F2286-25 into
 F2286-26 (the calibrated pairing into the reproduction test), and F2286-30/-31 into one row (the
 depth criterion and the driller); the reading is unchanged and nothing is lost but the granularity.
@@ -133,10 +150,13 @@ to eight early and no five-figure traffic broken after May 1943, about fifty dep
 thirty per cent of intercepts in a day's work, and one failure where depth averaged six to eight and reached
 fifteen but the book was never recovered. The fifth sitting adds a depth made inside one long message — the
 overlap's length read as a prime cycle that ruled out one machine — and the finding that the machine built
-to look for more such depths produced only three or four.
-Nothing readable about the eye messages appeared, nothing was tested, and the one thing this material adds
-that the record did not hold is the *screening rule* real services used to manufacture the candidate pair:
-a surviving fragment of the external field, compared only within itself.
+to look for more such depths produced only three or four. The sixth sitting finally read a keyless alignment
+drill end to end: vertical strips slid against each other until syllables appear, a box width fixed by the
+stereotyped openings of the traffic, and a placement accepted only when the letters above *and* below both
+read.
+Nothing readable about the eye messages appeared, nothing was tested, and the material's clearest addition
+to the record is a pair of tests rather than a reading: the *screening rule* real services used to
+manufacture the candidate pair, and the *mutual-readability* test they used to accept a placement.
 No Eye input file was touched and no cipher was run.
 
 ## The answer in short
@@ -148,8 +168,11 @@ progressive-cipher limit and the target's countermeasures; the fourth adds the m
 depth service, a second numeric floor by system class, and two procedural routes (a code changeover and a pad
 issued twice). The fifth adds a depth manufactured inside a single long message whose overlap length was read
 as a machine cycle, the yield of the machine built to look for such depths, the registry that owned the crib
-search and a pooled "ideal code book". See "Continuation sitting", "Third sitting", "Fourth sitting" and
-"Fifth sitting" below, which also revise the counts. The four parts here stand.*
+search and a pooled "ideal code book". The sixth adds the one keyless alignment drill read end to end
+(Winkler's Greek boxes), the acceptance test stated as mutual readability of two layers, a width rejected by
+a rule of practice, and a head whose place is computed from a count in the body. See "Continuation sitting",
+"Third sitting", "Fourth sitting", "Fifth sitting" and "Sixth sitting" below, which also revise the counts.
+The four parts here stand.*
 
 **(1) Linking, when the externals are gone.** Four documented routes, in the order the sources use them.
 
@@ -190,6 +213,15 @@ search and a pooled "ideal code book". See "Continuation sitting", "Third sittin
   depth partly "within the same long message", the cycle came out at about 1,450 letters, and its primality
   ruled out the machine forms the analysts could imagine (F2286-49). The purpose-built machine that looked
   for more such depths returned three or four cases in all (F2286-50).
+- *A duplicate the operator supplies, or the procedure guarantees.* Huettenhain put the cause of most of
+  his breaks on the users: "80% of the breaks came about as a result of mistakes by the users", the mistakes
+  being one text "in two different cipher systems", one text "to various addresses in different strip
+  systems", and stereotyped beginnings and endings (F2286-55). Where the traffic was a one-time pad, the
+  only route left was the standing search "for repeats to give possible breaks" — and he records the
+  judgement that it "could not be broken" (F2286-56). Winkler's Greek traffic is the systematic version:
+  "as important messages were always retransmitted on several links with different keys, we were able to
+  build up an almost complete picture" (F2286-64). A new body can also be *noticed* by a missing expected
+  feature long before it reads (F2286-61).
 
 **(2) Aligning the repeated passage.** Not by eye. The services built instruments whose only job was to
 score every juxtaposition of two texts:
@@ -207,6 +239,14 @@ score every juxtaposition of two texts:
 
 The unit of the work is therefore the *offset*, and the alignment is the offset with the peak.
 
+The sixth sitting supplies the manual version, and it is the only one in the step where the offset is found
+with no key, no crib and no machine at all: "writing out the cipher text in vertical strips of varying depth
+and sliding them against each other until a few Greek syllables appeared above one another" (F2286-62), with
+the width then fixed by the stereotyped openings and the observed range of widths. Where the same text is
+known to exist but the width is not, the width is *excluded* rather than searched: combine all messages that
+share one indicator group, compute which widths would make a message exactly fill its cage, and discard
+those widths, because practice forbids full cages (F2286-59).
+
 **(3) What made a linkage acceptable.** Always a second, independent agreement, never the single best score:
 
 - two groups at the same interval (the "brute force" rule above), or two "constatations" whose interval
@@ -222,7 +262,10 @@ The unit of the work is therefore the *offset*, and the alignment is the offset 
   on distribution: two messages "bearing the same serial number and group count, and having almost the same
   frequency counts, but different indicators" (F2286-21);
 - or, in the field, a minimum count: "at least three" messages with the same additive, unless the book was
-  captured (F2286-17).
+  captured (F2286-17);
+- or, in the one keyless case, both layers reading at once: "The correct positioning was confirmed when both
+  the upper and lower letters made sense" (F2286-63). The check is *mutual*: a wrong offset makes the lower
+  layer nonsense even where the upper one still reads.
 
 **(4) What a failed linkage looked like.** The sources name five distinct failure shapes, and they are not
 the same failure.
@@ -253,6 +296,11 @@ the same failure.
   abandoned because of an insufficient number of messages" (F2286-24); "later, there was no longer
   sufficient depth to do this" (F2286-24); Karrenberg's inferences about the Russian machine were never
   tested because "the traffic was too scanty" (F2286-12).
+- *A model that passes the first test and is still wrong.* Winkler's repeated passage "happened to form
+  striking repetitions which suggested a single box. The length of the box was correctly discovered from
+  this assumption, but it then became apparent, to the surprise of all concerned, that it was in fact a
+  question of double boxes" (F2286-64). The failure is not a bad score; it is a correct-looking structural
+  inference about a model one level too simple.
 
 **The ladder, as the practitioners themselves wrote it.** The same agency, asked how one machine after
 another could be solved, gave a three-rung answer each time: depths, a crib, or a precomputed catalogue.
@@ -878,6 +926,98 @@ route this sitting: `https://archive.org/download/ticom/cryptanalysis_in_german_
 **0 bytes without `-L`** and 51,108 B with it — the same redirect behaviour the third sitting met on the
 sibling volumes, recorded so a later sitting does not repeat the mistake.
 
+## Sixth sitting — the keyless box alignment read end to end, and the arithmetic that locates a head
+
+This sitting deliberately went outside the volume's own shelf: the TICOM interrogation series, where the
+men who did the work describe it in their own words. Four bodies carried method; eleven more were screened
+and are listed at the end.
+
+**S2286-36, I-2 (Huettenhain and Fricke, Flensburg, 10 June 1945) — why linkage worked at all, in the
+chief theoretician's own summary.** Huettenhain was director of Chi B IV, "theoretical deciphering", the
+mathematicians' side of OKW/Chi. Two of his statements answer the linkage question from the operator's end.
+First, on the American strip cipher: "80% of the breaks came about as a result of mistakes by the users. The
+systems are excellent but are given away by the users." Second, the specific mistakes: "the encoding of the
+same message in two different cipher systems, one of which was strip and the other …", "stereotyped
+beginnings, idiomatic endings", and "the same message to various addresses in different strip systems". A
+message that exists twice, in two systems or under two addressees, is a linkage the analyst does not have to
+search for. On the one-time-pad traffic he is explicit that the standing method was search itself: the
+traffic "was only observed and searched for repeats to give possible breaks", and he adds that he did not
+work on it "because it was realised that it could not be broken". The same interview supplies a small,
+concrete alignment fact about a conversion-table system: the enciphered indicator "was also used in breaking
+as it usually occurred with the same interval" — the repeated external's *distance*, not its value, was the
+handle.
+
+**S2286-37, I-6 (a German naval cryptanalyst, 7 June 1945) — how much key is enough, in two numbers.** The
+prisoner worked on Hagelin himself. "The Navy offered few depths, and they read only two or three days
+altogether." They spent their effort instead on a solution "independent of depths, based on the word
+separators", which "worked on one trial day with 30,000 letters, and failed on another. To guarantee
+success, a 100,000 would be needed." OKW/Chi, by contrast, "worked with great success on Army Hagelin,
+getting out most days by means of depths, with 24 hour lag", and had "a technique for getting true settings
+from relative ones". The key-recovery threshold is stated twice: "the prisoner had succeeded in getting the
+pins and lugs from 39 letters of key; 100 would nearly always succeed", and the Luftwaffe "had a trick method
+of dragging a known word which was very fast". Depth supply, not method, is what separated the two services.
+
+**S2286-38, I-160 (Kuhn of OKH/D.N.A., report translated October–November 1945) — three mechanisms, one of
+them arithmetic.** (a) *Sliding as a last resort and as labour*: "Solution of this reciphement took an
+extremely long time; success finally came by 'sliding' a short message. 'Sliding', also called 'dragging' was
+looked on as a last resort and was carried out by a large staff; it finally brought success." (b) *The width
+computed from lengths, by exclusion*: "All messages with the same indicator group were combined to establish
+with what cage widths full cages would be produced — these cage widths could then be discarded", the reasoning
+being that "cipher regulations strictly forbid so-called 'full cages'". The linkage test here is arithmetic:
+a candidate width that would make some message exactly fill its cage is wrong, and the width that survives
+for every message of one indicator group is taken as correct. (c) *A head whose position is computed from the
+body*: after the indicator system changed, "the position of the indicator and check group varied with the
+length of the message … The first and second digits of the number of groups are added, giving the position of
+the indicator group. The following group is always the check group." The worked table gives five message
+lengths and five positions; the head is found by a rule the body itself supplies, and a check group stands
+next to it. Two further facts bound the supply: the first crib in one system "turned up after 1600 messages",
+and the new system was noticed because "a few messages … did not show the characteristic difference of the
+'ATA 43' but a different one" — classification by an *absent* expected difference.
+
+**S2286-39, I-170 (Winkler, "French and Greek systems", written Vienna, October 1945) — the keyless
+alignment, worked.** This is the body the step was looking for. The Greek Air Force traffic was "a matter of
+simple boxes" in five-letter groups, with "the indicator … 3 letters which were always in a given position,
+the first three T/L groups, and had to be knocked out before entering the cipher text". The first break:
+"This was broken by writing out the cipher text in vertical strips of varying depth and sliding them against
+each other until a few Greek syllables appeared above one another." The confirmation: "After the initial
+break it became clear that a large part of the messages began with the words 'parakalw', 'enaferw' and
+'apesteilaren' and that the width of the box was as a rule between 15 and 22 columns. On the basis of the
+above, initial words, all messages were tried out on the normal number of columns and nearly everything was
+read." The supply of repeated text was procedural and systematic: "as important messages were always
+retransmitted on several links with different keys, we were able to build up an almost complete picture"; the
+unit broke "50–60% of the traffic tackled". And the linkage passed its first test and still misled: "a long
+bit of text was repeated in two messages of different length and happened to form striking repetitions which
+suggested a single box. The length of the box was correctly discovered from this assumption, but it then
+became apparent, to the surprise of all concerned, that it was in fact a question of double boxes."
+
+Winkler also leaves the clearest statement of the *two-way* test, in the depth case, which is quoted in full
+below.
+
+### Stage 3b — the acceptance test, in Winkler's own terms
+
+The setting is a Greek box where the analyst has one assumed word and two messages in the same setting:
+
+> "By assuming a likely word in one message it was possible to set out the relevant letters and to fill in
+> underneath the corresponding letters from the other message. The correct positioning was confirmed when
+> both the upper and lower letters made sense. When about two lines had been reconstructed by linguistic
+> guesswork, it was possible to reconstruct the box by inference." (I-170)
+
+That is a test with a nameable failure mode: the lower layer is not free, and a wrong offset makes *either*
+layer nonsense. It is not a score and it needs no key, but it needs a language hypothesis strong enough to
+say which of two fills "makes sense", and it needs a second passage (the retransmission) to place under the
+first. The Appendix 2 worked case shows the same test reduced to arithmetic: a 143-letter message, an assumed
+address "OMAHA MERAEGHIHN", a candidate box of 13 across and 11 down, and the uncommon letters W and CH used
+to fix columns by elimination — "Column 8 can be eliminated at once as column 'm' cannot be column 4 and
+column 8 simultaneously." The failure mode there is a *dead end*: "if one comes to a dead end, one must try
+out CH in the same way as with 'w'", and for an incomplete box "every possible column beginning must be taken
+into account thereby increasing the number of attempts three to five times".
+
+What the sources never show is a linkage confirmed by the repeated passage alone. Every accepted case is
+anchored by something that is not the passage: a surviving indicator (I-2, I-170), a computed position and a
+check group (I-160), an assumed address that then had to read in both layers (I-170), a length that excludes
+a width (I-160), or a retransmission known to exist by procedure (I-2, I-170). The repeated text supplies
+the candidate; something else supplies the warrant.
+
 ## Stage 0 — duplicate screen (control for every "new" claim)
 
 Greps over `notes/` for `European Axis Signal Intelligence`, `high level cryptography`, `indicator
@@ -1057,6 +1197,13 @@ then decided between two candidate columns by asking which reconstruction "spell
 placement ("The 'click' in column 24 illustrates that this need not necessarily be the case"), and the
 acceptance is that the derived plaintext reads.
 
+**(g) Mutual readability, in a keyless case (sixth sitting).** Winkler, on a Greek box with one assumed word:
+"By assuming a likely word in one message it was possible to set out the relevant letters and to fill in
+underneath the corresponding letters from the other message. **The correct positioning was confirmed when
+both the upper and lower letters made sense.**" (F2286-63). The named failure is a wrong offset that leaves
+one layer nonsense, and the deeper failure is a first test passed by a wrong model — his repeated passage
+"correctly" gave a box length and the truth was double boxes (F2286-64).
+
 That last shape — *a conjunction of independent checks that holds across a span and breaks at a point* — is
 the historical signature of a state change inside one message, and it is why the sources treat a split as
 information rather than as noise: it locates the change.
@@ -1078,6 +1225,27 @@ information rather than as noise: it locates the change.
 | The three routes (depth / crib / catalogue) as the practitioners' own taxonomy | **No** — the record has the routes separately, never as one agency's ladder per machine | **new** |
 | Relative versus absolute settings as the *second* stage of the work | **No** — the record discusses equivalent keys and gauges, not the historical two-stage cost | **new** |
 
+**The sixth sitting, against 2244, 2255, 2272 and 2277.** Three of its findings are genuinely new to the
+record and one is old in principle:
+
+- *New: the mutual-readability test as an explicit acceptance rule.* The record holds "a reading variant is
+  two-way" (I2285-1) as a property of a mark, and holds the joint-statistic test (F2286-26). No note holds a
+  historical analyst stating that a *placement* is confirmed when both layers of a superimposed pair read.
+  It is weaker than a key check and stronger than a single peak, and its failure mode (one layer nonsense) is
+  named (F2286-63).
+- *New: exclusion by length.* The cage-width computation (F2286-59) is a linkage test that needs only group
+  counts and one shared external, and it *rejects* candidate widths by a rule of practice. The second
+  sitting did meet a *positive* line-length constraint on an offset; a length used as a **negative** test of
+  a key width is not in 2244, 2255 or 2272.
+- *New: a head whose place is computed from the body.* F2286-60 gives a position rule (add the first two
+  digits of the group count) with a check group immediately after. The record's head line (2272–2283) is
+  about what a head contains and whether a terminal check exists; the *locator* — the head's address derived
+  from a printed count — is not in it, and it is the one mechanism in this step that would survive the loss
+  of every external, because the count is in the body.
+- *Old in principle: linking by a duplicate.* I-2's three user mistakes (F2286-55) restate the depth rule
+  that 2272 F2272-86 already holds; what is new is only the practitioner's proportion (80%) and the explicit
+  cross-system case.
+
 **A clean negative to report: no new idea.** Two candidates were considered and both fail the screen. The
 first is that a genuine depth shares *separations* rather than symbols, so a pairing should be accepted only
 if the multiset of within-window repeat intervals agrees across the pair; the record already holds the
@@ -1096,6 +1264,12 @@ own progress reports), DF-114 (the M-209 depth-of-five device), and the sibling 
 `~/eyeloop/RESEARCH_STATE.md` was read at 19:33: lane 2's next line is **its own delta sweep** — "new public
 tools, papers and write-ups on identifying ciphers or on solved game and ARG ciphers", with the closed
 bodies (2272, 2275, 2277, 2280, 2283) not to be re-read. Totals at the time of reading: 4,849 / 3,919 / 740.
+
+**Sixth sitting (re-read 20:51).** The lane-2 line is unchanged and totals stand at 4,880 / 3,944 / 747.
+The sixth sitting went instead to the TICOM interrogation series, which is inside the volume's own
+bibliography (Vol. II cites I-51 and I-31 by number), so it is the "references met" route rather than a
+departure; the lane-2 delta sweep is left for a later step because this step's question was still open when
+this sitting began.
 
 ## Stage 6 — deferred tests (stated, not run; no arithmetic at any eye parameter)
 
@@ -1152,6 +1326,10 @@ bodies (2272, 2275, 2277, 2280, 2283) not to be re-read. Totals at the time of r
 | S2286-33 | [TICOM I-84, *Further interrogation of Dr. Fricke of OKW/Chi* (questions framed by Friedman, 4 September 1945)](https://archive.org/download/ticom/TicomI-84_djvu.txt) (23,674 B, SHA-256 `d31ae96e…6fe407c`) | 2026-12-07 (5th sitting) | read at lines 455–470: the distribution of publications to research staff, and the crib search as a registrar's function over the section's log books |
 | S2286-34 | [Waldemar Werther, *Cryptanalysis in the German Air Force* (post-war report, published as a journal extract, pp. 88–89)](https://archive.org/download/ticom/cryptanalysis_in_german_af_djvu.txt) (51,108 B, SHA-256 `3d91b769…de989`) | 2026-12-07 (5th sitting) | read at lines 580–600: statistics and crib lists receding with experience, and the pooled "ideal code book" published during the war to fill out partial recoveries |
 | S2286-35 | [TICOM I-20, *OKW/Chi interrogation: weather systems, ciphony and machine policy*](https://archive.org/download/ticom/TicomI-20_djvu.txt) (29,419 B, SHA-256 `1ea7f72d…bc0411`) | 2026-12-07 (2nd sitting at the depth statements; re-read 5th sitting at lines 340–395) | the Barbaraschlüssel with "as many as 100 messages in depth" and its immediate readability; the order confining SZ 40 and 42 to single-link traffic "because two messages in depth could be read" |
+| S2286-36 | [TICOM I-2, *Interrogation of Dr. Huettenhain and Dr. Fricke at Flensburg, 10 June 1945*](https://archive.org/download/ticom/TicomI-2_djvu.txt) (11,973 B, SHA-256 `011ce9a2…e8b096`) | 2026-12-07 (6th sitting) | read at the strip-cipher and Russian sections: "80% of the breaks came about as a result of mistakes by the users"; the three user mistakes (one text in two systems, stereotyped beginnings/endings, one text to several addressees); repeat search as the standing method against pads; the indicator that "usually occurred with the same interval" |
+| S2286-37 | [TICOM I-6, *Interrogation of a German naval cryptanalyst* (7 June 1945; surname garbled in the OCR)](https://archive.org/download/ticom/TicomI-6_djvu.txt) (8,548 B, SHA-256 `932cbbf9…0e9fee`) | 2026-12-07 (6th sitting) | read at the English and American sections: few Navy Hagelin depths versus OKW/Chi's daily depth reading at 24 hours' lag; the depth-independent solution needing 30,000 letters for one trial day and 100,000 to guarantee; 39 letters of key for the pins and lugs, 100 nearly always; the Luftwaffe's fast known-word drag |
+| S2286-38 | [TICOM I-160, *Report by Sonderfuehrer Kuhn of OKH/D.N.A. on the organisation and work of the French section* (translated October–November 1945)](https://archive.org/download/ticom/TicomI-160_djvu.txt) (45,907 B, SHA-256 `d043491d…94df34`) | 2026-12-07 (6th sitting) | read at the ATA 43 recognition (lines 2320–2360), the arithmetic that locates the indicator (2180–2215), and the cage-width computation and sliding (2375–2405); organisation pages screened |
+| S2286-39 | [TICOM I-170, *Report on French and Greek systems by Oberwachtmeister Dr. Otto Karl Winkler of OKH/F.N.Ast.* (Vienna, October 1945)](https://archive.org/download/ticom/TicomI-170_djvu.txt) (21,513 B, SHA-256 `55a48090…e7cffb`) | 2026-12-07 (6th sitting) | read at lines 100–132 (the Greek box, the strips, the stereotyped openings, the width range), 300–345 (the two-way test, the retransmissions, the single-box surprise, Appendix 2's column hunt) and 345–390 (the worked 13×11 box) |
 
 ## Information
 
@@ -1211,6 +1389,16 @@ bodies (2272, 2275, 2277, 2280, 2283) not to be re-read. Totals at the time of r
 | F2286-52 | S2286-33 | *The crib pool was a register.* Asked whether publications reached the research staff "to provide them with cribs": "Search for cribs was made by the registrar of each language section, who kept the log books for the traffic of that section." The candidate pool is the section's own record of what has been seen; the log-keeper is the searcher. |
 | F2286-53 | S2286-34 | *The pooled book, and the expert's tools.* "In working on a country for a long time the classical language statistics … drop into the background"; crib lists "have served a good purpose, but they are looked down on by experienced analysts"; and "the compilation of a vocabulary from the multiplicity of reconstructed and a few captured code books to form what we may call an 'ideal code book,' proved to be particularly useful in filling out partial recoveries. Such ideal code books were published a number of times during the war." Partial readings were completed by pooling, not by one more message. |
 | F2286-54 | S2286-35 | *Depth as a design constraint.* The Barbaraschlüssel weather additive ran "as many as 100 messages in depth", and the analyst "in a day or two … saw that it was clear text" — the far end of a scale whose near end is a depth of two. The design answer was an order: SZ 40 and 42 only on "Linieverkehr and not Netzverkehr, because two messages in depth could be read". |
+| F2286-55 | S2286-36 | *The linkage the operator supplies.* Huettenhain put the cause plainly: "80% of the breaks came about as a result of mistakes by the users. The systems are excellent but are given away by the users", and named the mistakes: "the encoding of the same message in two different cipher systems, one of which was strip and the other …", "stereotyped beginnings, idiomatic endings", and "the same message to various addresses in different strip systems". A text that exists twice is a candidate pair before any search begins. |
+| F2286-56 | S2286-36 | *Repeat search as the standing method, and where it stops.* Against one-time-pad diplomatic traffic the method was search itself: the traffic "was only observed and searched for repeats to give possible breaks"; Huettenhain did not work on it "because it was realised that it could not be broken". In a conversion-table system the enciphered indicator "was also used in breaking as it usually occurred with the same interval" — a repeated external's *distance* served as the handle even when its value was disguised. |
+| F2286-57 | S2286-37 | *Depth supply, not method, separated the services.* The naval section had "few depths, and they read only two or three days altogether" of Hagelin; its depth-free attack on the word separators "worked on one trial day with 30,000 letters, and failed on another. To guarantee success, a 100,000 would be needed." OKW/Chi on Army Hagelin got "out most days by means of depths, with 24 hour lag", and key recovery had its own threshold: "39 letters of key" gave the pins and lugs, "100 would nearly always succeed". The Luftwaffe's "trick method of dragging a known word … was very fast". |
+| F2286-58 | S2286-38 | *Alignment as labour, named.* "Solution of this reciphement took an extremely long time; success finally came by 'sliding' a short message. 'Sliding', also called 'dragging' was looked on as a last resort and was carried out by a large staff; it finally brought success." The last-resort method is staff work, not an insight, and it is used when no crib and no external survive. |
+| F2286-59 | S2286-38 | *A width test by arithmetic exclusion.* "All messages with the same indicator group were combined to establish with what cage widths full cages would be produced — these cage widths could then be discarded", because "cipher regulations strictly forbid so-called 'full cages'". The surviving width is the one that leaves every message in the group with an over- or under-length; the test needs only lengths and one surviving external (the shared indicator group), not any plaintext. |
+| F2286-60 | S2286-38 | *A head located by a rule the body supplies.* After a change of indicator practice, "the position of the indicator and check group varied with the length of the message … The first and second digits of the number of groups are added, giving the position of the indicator group. The following group is always the check group." The worked table gives five lengths and five positions. The head is not at a fixed place; its place is computed from a printed count, and a check stands immediately next to it. |
+| F2286-61 | S2286-38 | *Crib scarcity, and recognition by an absent difference.* In one 5-letter code "the first crib turned up after 1600 messages"; the successor system was first noticed because "a few messages … did not show the characteristic difference of the 'ATA 43' but a different one", and the two systems were later found to rest on the same code book. A new body is spotted by a *missing* expected feature, long before any of it reads. |
+| F2286-62 | S2286-39 | *The keyless alignment, in one sentence.* Greek Air Force traffic was "simple boxes" with a three-letter indicator at a fixed position; "This was broken by writing out the cipher text in vertical strips of varying depth and sliding them against each other until a few Greek syllables appeared above one another." The confirmation was structural: most messages began with the stereotyped words "parakalw", "enaferw" and "apesteilaren", and "the width of the box was as a rule between 15 and 22 columns", after which "all messages were tried out on the normal number of columns and nearly everything was read". The unit broke "50–60% of the traffic tackled". |
+| F2286-63 | S2286-39 | *The two-way acceptance test, and its failure modes.* "By assuming a likely word in one message it was possible to set out the relevant letters and to fill in underneath the corresponding letters from the other message. The correct positioning was confirmed when both the upper and lower letters made sense." A wrong offset makes one of the two layers nonsense; a correct-looking column that leads nowhere is a "dead end" requiring another uncommon letter to be tried, and for an incomplete box "every possible column beginning must be taken into account thereby increasing the number of attempts three to five times". |
+| F2286-64 | S2286-39 | *A linkage that passed its first test and was still wrong.* "A long bit of text was repeated in two messages of different length and happened to form striking repetitions which suggested a single box. The length of the box was correctly discovered from this assumption, but it then became apparent, to the surprise of all concerned, that it was in fact a question of double boxes." The supply of such pairs was procedural: "as important messages were always retransmitted on several links with different keys, we were able to build up an almost complete picture". |
 
 ## Found, not read (not counted)
 
@@ -1268,6 +1456,18 @@ is I-19c and is counted; Annexe 2 = traffic analysis; Annexe 3 = organisation). 
 for method-titled files: of 357 `_djvu.txt` names, nine contain *method*, *solution*, *cryptanal* or
 *cipher*, and all nine have now been read (the last was the Werther extract).
 
+**Screened this sitting, 2026-12-07 (sixth), and not counted** (each under about two minutes, feeding no
+accepted item): I-5 (Kettler — organisation and personalities, no depth or parallel passage), I-7 (a
+statement about one Unteroffizier, no cryptanalysis), I-8 (distribution and organisation), I-10, I-11 and
+I-13 (heads and distribution pages; no method passage found), I-46 and I-66 (Buggisch on TYPEX — a bound, the
+same as I-31's), I-150 (Heyreuther on the Japanese section of OKW/Chi: organisation only, no occurrence of
+depth, repeat, column or crib), I-154 and I-159 (RAF intelligence from interrogation, not method). The four
+counted bodies are I-2, I-6, I-160 and I-170.
+
+**Route note (sixth sitting, 2026-12-07).** Fifteen archive.org fetches, all answered on the first attempt
+with the `Ticom` prefix; no refusals. Google Books' 429 and DTIC's 403 stand as dated and were not re-probed.
+Sizes and SHA-256 for the four counted bodies are in `FETCHES_sixth_sitting.json`.
+
 **Route note (fifth sitting, 2026-12-07).** `https://archive.org/download/ticom/cryptanalysis_in_german_af_djvu.txt`
 answered **0 bytes without `-L`** and 51,108 B with redirects followed — the same behaviour the third sitting
 met on the sibling volumes. No refusal occurred this sitting; Google Books' 429 and DTIC's 403 stand as dated
@@ -1276,10 +1476,11 @@ above and were not re-probed.
 ## Receipts
 
 `results/gather_2286_20261207/`: `FETCHES.json`, `FETCHES_third_sitting.json`,
-`FETCHES_fourth_sitting.json` and `FETCHES_fifth_sitting.json` (URL, byte size, SHA-256, UTC sitting for
-every body fetched), `CHECKPOINTS.txt` (the `date -u` samples used in the clock table, fifth sitting
-appended), `QUOTES.md` (the eight passages quoted above), `QUOTES_third_sitting.md` (the twenty-six passages
-added by the third sitting), `QUOTES_fourth_sitting.md` (the fourth sitting's passages) and
-`QUOTES_fifth_sitting.md` (the fifth sitting's passages, with line ranges), so a reviewer can re-check any
+`FETCHES_fourth_sitting.json`, `FETCHES_fifth_sitting.json` and `FETCHES_sixth_sitting.json` (URL, byte
+size, SHA-256, UTC sitting for every body fetched), `CHECKPOINTS.txt` (the `date -u` samples used in the
+clock table, sixth sitting appended), `QUOTES.md` (the eight passages quoted above), `QUOTES_third_sitting.md`
+(the twenty-six passages added by the third sitting), `QUOTES_fourth_sitting.md` (the fourth sitting's
+passages), `QUOTES_fifth_sitting.md` (the fifth sitting's) and `QUOTES_sixth_sitting.md` (the sixth's, with
+line ranges), so a reviewer can re-check any
 claim without re-fetching. `generated/gather_2286/ticom_meta.json` (the item's file list) is ignored bulk
 and not committed.

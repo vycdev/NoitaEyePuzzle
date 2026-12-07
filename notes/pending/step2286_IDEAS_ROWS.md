@@ -1,7 +1,7 @@
 # Pending rows from step 2286 (lane 2) — for lane 1 to fold into `notes/IDEAS.md`
 
 Step 2286, lane 2, 2026-12-07. Gathering only; nothing tested. Full note: `notes/gather/GATHER_2286.md`.
-Counts (five sittings): 35 sources (S2286-1…35), 54 information rows (F2286-1…54), **0 new ideas** (reason below).
+Counts (six sittings): 39 sources (S2286-1…39), 64 information rows (F2286-1…64), **0 new ideas** (reason below).
 Nothing was tested; no eye input was opened, hashed or measured; no arithmetic was done at an eye parameter.
 
 ## Two-sentence plain-English summary
@@ -41,6 +41,11 @@ The fifth sitting adds a depth made inside one long message, whose overlap lengt
 cycle, the finding that the machine built to look for more such depths returned only three or four, and two
 procedural facts: the crib search belonged to the section registrar, and partial readings were completed from
 a pooled "ideal code book" published during the war.
+The sixth sitting finally read a keyless alignment drill end to end — a Greek box traffic written out in
+vertical strips of varying depth and slid against each other until syllables appeared, its width then fixed
+by the stereotyped openings, and a placement accepted only when the letters above *and* below both read —
+together with the practitioner's own accounting of where candidate pairs come from (user mistakes, chiefly
+one text sent twice or to several addressees) and a head whose position is computed from a count in the body.
 
 ## Tier 1 rows (no test run)
 
@@ -82,6 +87,21 @@ a pooled "ideal code book" published during the war.
 | 2286 / 26 | Partial readings were completed by a pooled "ideal code book" built from many reconstructions and captures and published centrally | A contemporary account states the pooling and publication | Read | **GATHERED** | Werther: "compilation … from the multiplicity of reconstructed and a few captured code books … proved particularly useful in filling out partial recoveries … published a number of times during the war" |
 | 2286 / 27 | A minimum depth appears as a *design restriction* on where a machine may be used | A contemporary order says so | Read | **GATHERED** | I-20: SZ 40/42 "only on Linieverkehr … because two messages in depth could be read"; Barbaraschlüssel at up to 100 in depth was "clear text" within a day or two |
 
+## Sixth-sitting rows (2026-12-07, 20:51–21:02 UTC)
+
+| id | hypothesis | expected observation | test | result | one numerical line |
+|---|---|---|---|---|---|
+| 2286 / 28 | Most candidate pairs in real traffic were supplied by an operator error, not found by search | A chief of the theoretical section gives a proportion and names the errors | Read | **GATHERED** | I-2: "80% of the breaks came about as a result of mistakes by the users"; the errors are one text in two systems, one text to several addressees, stereotyped beginnings/endings |
+| 2286 / 29 | Against a one-time pad the only standing route is a repeat search, and it was judged hopeless | A practitioner states both | Read | **GATHERED** | I-2: "only observed and searched for repeats"; "it was realised that it could not be broken" |
+| 2286 / 30 | A disguised indicator can still serve if its *distance* is constant | A worked system uses the interval rather than the value | Read | **GATHERED** | I-2: the enciphered indicator "usually occurred with the same interval" and "was also used in breaking" |
+| 2286 / 31 | Depth supply, not method, separated the services that could read a machine | Two services on the same machine compared by one prisoner | Read | **GATHERED** | I-6: Navy "few depths … two or three days altogether"; OKW/Chi Army Hagelin "most days by means of depths, with 24 hour lag" |
+| 2286 / 32 | A depth-free attack has a printed material threshold | A solver gives the trial size and the guarantee size | Read | **GATHERED** | I-6: "worked on one trial day with 30,000 letters, and failed on another. To guarantee success, a 100,000 would be needed"; key recovery: 39 letters, then "100 would nearly always succeed" |
+| 2286 / 33 | Alignment without a key or a crib is staff work and was a named last resort | A report says who did it and how it was regarded | Read | **GATHERED** | I-160: "'Sliding', also called 'dragging' was looked on as a last resort and was carried out by a large staff" |
+| 2286 / 34 | A key width can be *excluded* by message lengths under a rule of practice | A report gives the rule and the procedure | Read | **GATHERED** | I-160: "cipher regulations strictly forbid so-called 'full cages'"; widths that would make a full cage "could then be discarded", combining all messages of one indicator group |
+| 2286 / 35 | A head's position can be computed from a count in the body, with a check immediately after it | A worked table gives lengths and positions | Read | **GATHERED** | I-160: "The first and second digits of the number of groups are added, giving the position of the indicator group. The following group is always the check group" |
+| 2286 / 36 | The keyless alignment drill is stated as sliding strips of varying depth until language appears, with the width then fixed by stereotyped openings | One report describes the first break, the confirmation and the width range | Read | **GATHERED** | I-170: strips "slid … until a few Greek syllables appeared above one another"; openings "parakalw", "enaferw", "apesteilaren"; width "between 15 and 22 columns"; 50–60% read |
+| 2286 / 37 | A placement is accepted when *both* layers read, and a linkage can pass that test and still be the wrong model | A report states the test and then records the surprise | Read | **GATHERED** | I-170: "confirmed when both the upper and lower letters made sense"; a repeated passage gave a box length correctly and "it was in fact a question of double boxes" |
+
 ## Ideas: none
 
 Two candidate ideas were considered and both fail the standing rule (an idea whose answer the record
@@ -97,6 +117,10 @@ already holds is not an idea):
 3. *"Where two copies of one text are offset, the alignment is restored by deleting one symbol at the
    divergence"* (the third sitting's offset rule). The record already holds windows of differing lengths
    and the 246-pair alignment after relabelling, so the prediction is implied by accepted facts.
+4. *"If the opening's place were computed from a count in the body, the nine lengths would determine where
+   it sits."* The head is at one fixed place in all nine messages and does not move with length, so the
+   prediction is contradicted by the published glyphs. The *mechanism* is kept as a rule for judging
+   (below), not as an idea.
 
 ## Not an idea, recorded for the reviewer
 
@@ -106,5 +130,7 @@ offset relation recovered from one pair must predict a third window; (c) a candi
 per-position distributions, not just its partner; (d) a conjunction of relations must hold across the span;
 (e) a proposed grouping must reproduce when split (the continuation's addition); (f) a candidate pair must
 pass the calibrated depth criterion with its boundary and its stated uncertainty band (the third sitting's
-addition).
+addition); (g) a proposed placement must read in **both** layers, not only the one assumed (the sixth
+sitting's addition); (h) a candidate width that a rule of practice would make impossible is excluded rather
+than scored (the sixth sitting's addition).
 Each is written up with its cost in `notes/gather/GATHER_2286.md` Stage 6 and none was run.
