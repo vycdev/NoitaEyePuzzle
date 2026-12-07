@@ -417,7 +417,7 @@ first glyph (label 66)"), step 2285's seven rows are folded, and the shortlist s
 file `notes/pending/step2286_IDEAS_ROWS.md` is **left unfolded**: the journal has no "Iteration 2286 result" yet,
 and the rule is to fold nothing from a step without a review entry.
 
-## Continuation 6 (21:09–21:17 UTC, reading closed)
+## Continuation 6 (21:09–21:12 UTC, reading closed)
 
 Re-read only this note, the lane state (`~/eyeloop/RESEARCH_STATE.md`) and the journal's 2286/2289 entries; no
 external body named in the brief is still unread, so the remaining minutes went to the two reply routes the note
@@ -425,8 +425,8 @@ left open on the maker accounts. Olli Harjola's Mastodon thread of 2026-12-07 ha
 (`api/v1/statuses/117745653630059727/context`); the 2026-12-02 thread's single exchange is the one already quoted
 in F2287-9 (`@springogeek` on memory allocation, Harjola "me neither…"); his Bluesky feed's newest post remains
 2025-09-04 ("Local fungal lifeforms"), so neither network carries a later maker reply. Reading therefore closes at
-110 minutes from 19:27 (about 105 minutes of body reading plus the 2287 note itself), 15 short of the 120-minute
-floor; the shortfall is stated, not padded, and every named route is either in the Sources/Refusals tables or in
+21:12 UTC, about 105 minutes from 19:27 (about 100 minutes of body reading plus this note and the lane state), 15
+short of the 120-minute floor; the shortfall is stated, not padded, and every named route is either in the Sources/Refusals tables or in
 the "Found, not read" list. No counts changed: **43 sources, 25 information items, 0 ideas**.
 
 **Lane-1 ledger.** Confirmed in this sitting: I2283-1 folded and its pending file gone; I2284-4 kept with -1/-2/-3

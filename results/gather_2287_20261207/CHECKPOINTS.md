@@ -95,10 +95,10 @@ remaining candidate is a body the earlier sweeps hold (re-reading is forbidden a
 five days of silence confirmed on eight independent indexes. Total wall clock, 19:27→~21:20, stays inside the
 three-hour limit.
 
-## Continuation 6 (21:09–21:17 UTC)
+## Continuation 6 (21:09–21:12 UTC)
 
-`date -u` sampled at 21:09, 21:11 and 21:17. Re-read the step note, RESEARCH_STATE and the journal only; the two
+`date -u` sampled at 21:09, 21:11 and 21:12. Re-read the step note, RESEARCH_STATE and the journal only; the two
 maker reply routes checked (Harjola Mastodon 2026-12-07 thread: 0 descendants; 2026-12-02 thread: the held
-allocator exchange; Bluesky feed newest 2025-09-04). No new external body was needed. Reading closes at 110
-minutes from 19:27. Ledger: zero-row step2286 pending file deleted after the 2286 review appeared; shortlist and
-2284/2271 corrections confirmed in place. Wall clock 19:27→21:17, inside the three-hour limit.
+allocator exchange; Bluesky feed newest 2025-09-04). No new external body was needed. Reading closes at 21:12, about 105
+minutes from 19:27 (15 short of the floor). Ledger: zero-row step2286 pending file deleted after the 2286 review appeared; shortlist and
+2284/2271 corrections confirmed in place. Wall clock 19:27→21:12, inside the three-hour limit.
