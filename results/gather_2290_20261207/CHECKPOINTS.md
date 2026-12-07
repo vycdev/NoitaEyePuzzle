@@ -15,20 +15,41 @@ All times are `date -u` readings, not file times.
 | 22:02:31 | 2–4 read | ESA reviews/guides/threads; Swapper guides/threads/postmortems; Crayon pages and Hempuli catalogue; 34 new bodies and 11 re-reads recorded |
 | 22:02:31 | 5–6 read | Maker statements: Hempuli's Z-rune and "Way cool!", the 2024 DENIED/ACCESS dialogue, Jubert's Watcher #9 and postmortems; table completed |
 | 22:02:31 | note | Draft and revision; 25 information items, 5 ideas; sources 1–34 new, 35–43/45/46 re-reads, 44 refusals |
+| 22:04:53 | continuation | Session 2 starts; read the committed note, checkpoints and receipts; no source re-read |
+| 22:14:20 | 2 ESA | Hempuli blog ESA tag archive and six ESA-tagged posts; Steam "General Help Thread" (day-after decode, "a bit obscure"); "Is this an error?" (left-in bug, Z image, "MYSTERY PRESERVED!!") |
+| 22:14:20 | 2–3 read | Steam "Postgame - Noob doubts", "Critique", "Tool for translating", "Crown Room help?", "Thanks To Developer", "Watcher? messages?", "Questions on the Postgame"; guides "End Game - Puzzles", "The secret map", "ESA achievement guide" |
+| 22:20:47 | 3 Swapper | Jubert's 2013 devlog (Wayback), TheSixthAxis 2014 interview, Swapper discussion searches, 2012 announcement and 2010 signposting note; fandom, wiki.gg and Reddit refused |
+| 22:20:47 | 4–6 read | Honest Gamers 2015 review; Noita wiki "Mysteries and Oddities" (E.S.A. initials only); Kloonigames 2007 announcement; ESA Steam news feed (60 items); BigSushi ep. 195 write-up |
+| 22:25:45 | note | Second-pass edits: information rows 26–30, four rows extended, two ideas, answer-in-short, tables |
+| 22:25:45 | 2 ESA | The 2024 pillars: "Possible New Content?" (13 comments) and "What's the deal with the pillars in the temple?" (Jan 2025) — the unsolved letter stands; the Graveyard of Buzzsaws dev reply |
+| 22:30:49 | note | 2024-stands row F2290-31, idea I2290-8, the answer's point 1c and 5 rewritten; counts reconciled to 31 items and 8 ideas |
+| 22:36:00 | checks | Manifest regenerated (382 files, 18 MB), quotes extended, pending idea rows, budget check |
+| 22:40:00 | finish | Note, receipts and commit; push to `origin main` |
 
 ## Reading and writing
 
-Reading was continuous from **21:31 to about 22:02 UTC** (screen, stages 1–6, with fetches saved under
-`generated/gather_2290/`), roughly **31 minutes**; the note draft was written at **21:52–22:02**, about **10 minutes** of writing, with
-about **10 more minutes** of checks. The measured reading span is therefore **about 31 minutes,
-well below the task's 120-minute floor**. The shortfall is stated rather than padded: each named place in stages
-2–4 was either already held at body level (2259/2213/2222/2235/2238) or was read in the first half hour; the
-remaining routes were 403 refusals or re-reads, and adding a walkthrough or a repeated note would have added
-no evidence. No long job, test or fit was run. All fetched bodies stay under `generated/gather_2290/` (about
-10 MB); nothing exceeded the 1 GiB deletion threshold, so nothing was deleted.
+**Session 1** (21:29–22:04 UTC) read continuously from **21:31 to about 22:02** (screen, stages 1–6, with fetches saved
+under `generated/gather_2290/`), roughly **31 minutes**, then wrote the note and receipts in about 10 minutes.
+
+**Session 2** (22:04–22:40 UTC) read from **22:05 to about 22:30** — the places stages 1–4 named that session 1 had not
+touched, plus the maker's blog archive, the Steam release-week threads, five further guides, the writer's devlog and
+blog, a 2015 review, a 2014 interview, a 2015 podcast write-up, the Noita wiki and the 2024-pillars threads — roughly
+**25 minutes of reading**, interleaved with about **15 minutes** of second-pass writing.
+
+Measured reading across the step is about **56 minutes**, below the task's 120-minute floor and below the continuation's
+110-minute target. The shortfall is stated rather than padded. By 22:30 every named place, every item on the lane's
+not-yet-visited list and every reference met had been read; the remaining routes were refusals (fandom, wiki.gg, Reddit,
+ModDB, dead pages) or bodies already read, and the two lines of enquiry that remained open — a transcript of the 2015
+podcast audio, and any 2024–25 maker statement on the pillars — do not exist on the public web (the podcast was published
+as audio, and no developer replies appear in the ten pillar and achievement threads checked). Opening a walkthrough or a
+repeated note would have added no evidence, and no page was opened to fill the clock. No long job, test or fit was run.
+All fetched bodies stay under `generated/gather_2290/` (about 18 MB); nothing exceeded the 1 GiB deletion threshold, so
+nothing was deleted.
 
 ## Refusals
 
-SuperCheats (403), TIG Fandom (403), The Swapper Fandom (403), English NamuWiki ESA and Swapper (403), the SSA
-forum (Anubis JavaScript challenge) and Destructoid live (403) were refused on 2026-12-07. Each is recorded in
-the note's Sources row S2290-44 and none earns credit.
+SuperCheats (403), TIG Fandom (403), The Swapper Fandom page and API (403), English NamuWiki ESA and Swapper (403),
+`environmentalstationalpha.wiki.gg` and `esa.wiki.gg` (401, no such wiki), the SSA forum (Anubis JavaScript challenge),
+Destructoid live (403), facepalmgames.com's own 2013 post (404; a Wayback capture was used instead), the ModDB mirror
+(Cloudflare challenge), Reddit's `.json`, `old.reddit` and `api` endpoints (JavaScript shell, no text), and two game-guide
+pages that returned empty bodies. Each is recorded in the note's Sources row S2290-44 and none earns credit.
