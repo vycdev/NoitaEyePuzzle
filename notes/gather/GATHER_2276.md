@@ -444,7 +444,7 @@ the Tischendorf 1884 OCR and the 1864 Latin preface (broken font mapping).
   gap", so it was kept rather than merged).
 - Ideas: **12**, all unrun, none tested.
 - Reading and writing, measured by wall clock with `date -u`: start 12:00:40; screen 12:00–12:04; reading
-  12:04–13:45 (≈**101 min**), during which the texts of fourteen documents were read in the passages named and
+  12:04–13:45 (≈**101 min**), during which the texts of thirteen documents were read in the passages named and
   seventeen printed pages were examined image by image; writing 13:45–14:10 (≈**25 min**). Total ≈ 125 min,
   inside the 3-hour limit. **The brief's 120-minute reading floor was not met**: reading ran about 101 minutes
   by the clock, roughly 19 minutes short, and the shortfall is recorded here rather than padded.

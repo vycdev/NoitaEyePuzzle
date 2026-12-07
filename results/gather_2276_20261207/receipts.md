@@ -15,10 +15,10 @@ file was opened, hashed, searched or measured. Note: `notes/gather/GATHER_2276.m
 | stage 3 (canon tables) | 12:36–12:50 |
 | stage 4 (what a gap means) | 12:50–13:10 |
 | stage 5 (marginal apparatus) | 13:10–13:30 |
-| stage 6 (references) | 13:30–14:00 |
-| writing | 14:00–14:30 |
+| stage 6 (references) | 13:30–13:45 |
+| writing | 13:45–14:10 |
 
-Reading ≈ 118 min of text plus fifteen page images examined at length (about 120 min); writing ≈ 30 min.
+Reading ≈ 101 min by the clock, of which seventeen printed pages were examined image by image; the brief's 120-minute reading floor was not met (about 19 minutes short) and that is recorded, not padded. Writing ≈ 25 min.
 
 ## Requests made (polite, generic client `research-reader/1.0`, a few at a time)
 
@@ -55,6 +55,8 @@ Reading ≈ 118 min of text plus fifteen page images examined at length (about 1
 | h40.jpg, h43.jpg (Huck pp. 34, 37) | 476472, 589240 | a1a38fc4d8b30f94, (see `shasum` log) |
 | s221.jpg, s228.jpg (Stevens pp. 206, 213) | 112253, 95559 | 7864452d97506a9e, 8cc9043de143a445 |
 | gp40.jpg, gp41.jpg (Throckmorton pp. 9, 10) | 211828, 182653 | (see `shasum` log) |
+| h43.jpg (Huck p. 37) | 589240 | (see `shasum` log) |
+| rb_127.jpg (Rushbrooke p. 114A) | 257007 | (see `shasum` log) |
 | rb_t3.jpg (Rushbrooke p. 100) | 268177 | 8c04081009a982a4 |
 | rb_127.jpg (Rushbrooke p. 114A) | 257007 | (see `shasum` log) |
 | W529.html, W532.html | 16504, 16346 | 2ce4f43cd44755e5, 5b3aa042051219cc |
