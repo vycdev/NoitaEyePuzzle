@@ -15,7 +15,10 @@ break; which half the office kept; a series mark rather than one shared label; a
 series) and step 2276's seven, held until their slots are ranked. Nothing was run; **every entry is unrun**.
 The step's fourth sitting qualifies **I2284-3**: no religious house was found to adopt a devise of its own, so the
 series-mark reading rests on municipal offices alone (F2284-50); and it adds that a devise's content was a regional
-convention rather than a per-act choice (F2284-49), which is a property of the class, not a new test.
+convention rather than a per-act choice (F2284-49), which is a property of the class, not a new test. The fifth
+sitting adds only the word's Greek prehistory — in the papyri *χειρόγραφον* names a handwritten declaration handed
+to the other party, and the cut sense is medieval (F2284-51) — which supports I2281-1's premise that a label can be
+a genre-word carried onto an object that no longer resembles its first meaning; it adds no new row.
 
 1. **I2281-1** (unrun, with I2281-9 merged) — The head is a devise, not a text: a short word written once between
    two copies and cut through, belonging to neither body and meaningless on one half. The shared run is short,
