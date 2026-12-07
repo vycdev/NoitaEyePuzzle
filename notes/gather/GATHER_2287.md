@@ -7,16 +7,16 @@ used and nothing was logged in to; nothing was posted or purchased. Every statem
 page or public API response that was read. There is no decode attempt here by design.
 
 Clock: start `date -u` **2026-12-07 19:27:31 UTC**; hard stop 22:27:31 UTC; a 120-minute reading floor and a
-180-minute stop. Checkpoints are in `results/gather_2287_20261207/CHECKPOINTS.md`. Reading achieved: **about 78
+180-minute stop. Checkpoints are in `results/gather_2287_20261207/CHECKPOINTS.md`. Reading achieved: **about 59
 minutes**. The first session read 19:28–19:46 (the held-note screen, the official record, the maker feeds and the
 talk indexes, ~18 min) plus a two-minute check at 19:46 of Arvi Teikari's September 2026 design essays, which the
 record already holds at S2262-2 and which therefore earn no credit. The continuation read 19:51–20:15 (the press
 index, an archived SteamDB build table, the official news RSS, the itch page, the Aalto 2026 Event Week programme,
 the podcast transcript that had been left unread, the newly found account of Nolla co-founder Antti Tiihonen, and
-the refusal routes, ~24 min). The second continuation read 20:18–20:46 (~28 min): the long-form interview archives
+the refusal routes, ~24 min). The second continuation read 20:18–20:33 (~15 min): the long-form interview archives
 (Designer Notes, Roguelike Radio), the public podcast index, the studio's itch front page, the English and Finnish
 Wikipedia articles, a retried Aalto front page, a GOG news search, a retried Nice Games Club site, and six refusal
-routes. The shortfall against the 120-minute floor is about forty-two minutes and is recorded, not padded: every
+routes. The shortfall against the 120-minute floor is about sixty-one minutes and is recorded, not padded: every
 remaining route was a body the earlier sweeps already hold — re-reading one is forbidden here and earned nothing
 when checked — or engine-level fan material that decides nothing about the game's text, and the delta itself is
 five days of near-silence. Downloads stay under ignored `generated/gather_2287/`; compact receipts under
