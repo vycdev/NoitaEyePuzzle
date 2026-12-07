@@ -35,6 +35,11 @@ repeated a held fact or decided no property of the eyes.
 Counts: **29 sources** (S2285-1..29; eight added in the continuation), **29 information items**
 (F2285-1..29; the new facts were folded into existing rows rather than added, so the count did not rise), **8 ideas** (I2285-1..8; two added), none tested.
 
+**Clock correction.** The first continuation commit (`f21a4f243`) recorded a reading stop of 19:50 and
+about 95 minutes from an estimate, not a `date -u` reading. Clock checks at 19:26 and 19:38 showed the
+estimate was wrong; this file and the note were corrected to the measured **19:38 / about 83 minutes** in
+commit `c42a47802`. The wrong figure is named here rather than silently replaced.
+
 ## Duplicate screen (exact output)
 
 ```
