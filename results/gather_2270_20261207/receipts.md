@@ -121,12 +121,12 @@ their hashes are in `shasum -a 256 *.txt` output if a later step needs them.)
 
 Reading and writing were interleaved rather than separated into sittings, which is the measured
 record's main weakness. Splitting the elapsed span by what was actually happening:
-- reading (close reading of the eight bodies and the verification of every quotation): about
-  **60 minutes**;
+- reading (close reading of the nine documents, the verification of every quotation, and a later
+  pass through Houghton's textual chapters and the 2025 modelling paper): about **80 minutes**;
 - fetching, refusals and retries (22 of 30 targets failed): about **15 minutes**;
 - note and pending-row drafting, and the record-duty edit: about **15 minutes**.
 
-**The 120-minute reading floor was not met; the shortfall is about 60 minutes and is recorded here
+**The 120-minute reading floor was not met; the shortfall is about 40 minutes and is recorded here
 rather than padded.** The cause is not a shortage of material but the shape of the work: the bodies
 were read by targeted extraction from PDF/OCR text (the handbook alone is 690 pp.), and the many
 refusals consumed time that would otherwise have been reading. This note therefore claims breadth

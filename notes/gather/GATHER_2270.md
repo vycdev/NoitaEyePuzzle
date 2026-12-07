@@ -522,9 +522,11 @@ main weakness: the split below is by what was actually happening, not by clean s
 | record duty | 09:06 | S2267-18 link checked and inserted |
 | drafting | throughout, four passes | the note, the pending rows, the receipts |
 
-Split of the elapsed span: **reading about 60 minutes**, fetching and refusals about 15, drafting and
-bookkeeping about 15. **The 120-minute reading floor was not met; the shortfall is about 60 minutes
-and is recorded rather than rounded up.** The material was not lacking — the handbook alone is 690
+Split of the elapsed span: **reading about 80 minutes** (a first pass over the eight bodies, a
+verification pass over every quotation, and a later pass through Houghton's textual chapters and the
+2025 modelling paper), fetching and refusals about 15, drafting and bookkeeping about 20. **The
+120-minute reading floor was not met; the shortfall is about 40 minutes and is recorded rather than
+rounded up.** The material was not lacking — the handbook alone is 690
 pages — but the bodies were read by targeted extraction from OCR and PDF, and twenty-two of thirty
 fetch targets refused or timed out. The exact sample list is in the receipts file.
 
@@ -542,8 +544,8 @@ fetch targets refused or timed out. The exact sample list is in the receipts fil
    in a quoted word cannot be excluded; every quotation is short and every one is linked.
 5. **Numbers are the sources' own.** No figure was recomputed; the only arithmetic is quotation and the
    one significance expression as printed.
-6. **The reading floor was not met.** Measured reading is about 60 minutes against a 120-minute floor,
-   a shortfall of about 60 minutes recorded in [Time](#time) and in the receipts rather than padded.
+6. **The reading floor was not met.** Measured reading is about 80 minutes against a 120-minute floor,
+   a shortfall of about 40 minutes recorded in [Time](#time) and in the receipts rather than padded.
 7. **The item cap is exceeded by three.** Twenty-eight items stand against the brief's "at most about
    25". Four rows (F2270-2, -10, -18, -25) each carry two distinct checkable facts from one passage,
    kept together rather than split; they could be separated without changing any conclusion.
