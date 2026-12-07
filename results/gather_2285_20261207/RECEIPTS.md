@@ -17,11 +17,22 @@ git-ignored `generated/gather2285/`; compact receipts are here.
 | 18:52 | Stage 5 (BHQ, HUB, OHB, JPS) |
 | 18:58 | Stage 6 (references followed) |
 | 19:08 | reading stops; note and receipts written |
-| after 19:08 | staged artifact-budget check, commit, push |
+| 19:12:51 | continuation starts (`date -u`); note, receipts and `git log -3` read first |
+| 19:13 | refusals: archive.org 503/404, Sefaria 403, Cambridge JS shell, Chabad and biblicaltraining 403 |
+| 19:16 | b. Nedarim 37b (closed lists) |
+| 19:22 | Hegg, Gen 18:22 |
+| 19:30 | Tov, *Scribal Practices* |
+| 19:44 | Wikipedia, "Masoretic Text" |
+| 19:59 | reading stops (110 min after 18:09, as the continuation instructed) |
+| after 19:59 | note, receipts and pending rows updated; artifact-budget check, commit, push |
 
-Measured reading: 18:10–19:08 = **58 minutes**, short of the 120-minute floor. The shortfall is stated in
-the note and in the pending rows; the remaining routes were paywalled, 403/503, or bot-walled, and the
-phonology chapters of Khan's book were not counted as reading because they decide no property of the eyes.
+Measured reading: 18:10–19:08 = **58 minutes**, plus 19:13–19:59 = **46 minutes**, about **104 minutes**
+in total, still short of the 120-minute floor by about 16 minutes. The shortfall is stated in the note and
+in the pending rows; the remaining routes were paywalled, 403/503, or bot-walled, and the bodies still open
+either repeated a held fact or decided no property of the eyes.
+
+Counts: **25 sources** (S2285-1..25; four added in the continuation), **28 information items**
+(F2285-1..28; three added), **8 ideas** (I2285-1..8; two added), none tested.
 
 ## Duplicate screen (exact output)
 
@@ -62,10 +73,21 @@ the record.
 | `qiraat_wiki.html/.txt` | 568,700 / 84,288 | https://en.wikipedia.org/wiki/Qira%27at |
 | `hjelm_sp.pdf/.txt` | 1,106,068 / 74,762 | https://mdpi-res.com/d_attachment/religions/religions-11-00085/article_deploy/religions-11-00085-v2.pdf |
 | `yorgio_tiqqun.pdf/.txt` | 2,799,495 / 624,180 | https://research.vu.nl/ws/portalfiles/portal/171874288/K%20B%20%20Yorgio%20-%20thesis.pdf |
+| `brand_nedarim.html/.txt` (cont.) | 227,755 / 13,171 | https://www.ezrabrand.com/p/pt1-torah-as-text-the-status-of-moses |
+| `hegg.pdf/.txt` (cont.) | 427,388 / 68,274 | https://tr-pdf.s3-us-west-2.amazonaws.com/articles/gen18-22%E2%80%93tiqqune-soferim.pdf |
+| `tov_scribal.pdf/.txt` (cont.) | 5,634,706 / 1,176,453 | http://www.emanueltov.info/docs/books/scribal-practices1.publ.books.pdf |
+| `mt_wiki.html/.txt` (cont.) | (prior fetch) / 59,063 | https://en.wikipedia.org/wiki/Masoretic_Text |
+| `cam_ts.txt` (cont., not used) | 312,123 | https://www.lib.cam.ac.uk/.../fragment-month/fotm-2021/fragment-5 (JS shell, no body) |
 
 Not used or not fetched: `je_samaritan.html` (wrong id), `je_samaritan2.html` (wrong id), `bhq_preview.html`
 (metadata only), `degruyter_ch6.html` (HTTP 202, 0 bytes), `graves_tc.pdf` (403 HTML), `brill_foreword.pdf`
 (403), `tejero_sebirin.pdf` (bot-check HTML), `sefaria_*.json` (403).
+
+Continuation refusals (2026-12-07, 19:13–19:20 UTC): `gins_try.txt` / `g2.txt` are archive.org 503 and 404
+error pages (the Ginsburg text endpoint and a second item); the Cambridge Genizah "Fragment of the Month"
+page is a JavaScript shell with navigation only; Chabad's "Ketiv vs. Keri" page and the biblicaltraining.org
+"Kethibh" entry returned HTTP 403; Sefaria's `Megillah.25b` API returned the Cloudflare 403 challenge.
+None of these is a body and none earns an item.
 
 ## Commands (reproducible)
 

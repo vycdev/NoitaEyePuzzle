@@ -4,12 +4,13 @@ Lane 3, 2026-12-07, read-only gathering ("Two values at one place: what is writt
 one governs"). Full note: `notes/gather/GATHER_2285.md`; receipts:
 `results/gather_2285_20261207/RECEIPTS.md`. Lane 1 folds these into `notes/IDEAS.md`; this is the only
 pending file this step touched and lane 3 folded nothing. Measured with `date -u`: start **18:10:12 UTC**,
-reading stopped at **19:08 UTC**, so the measured reading is **58 minutes**, short of the brief's 120-minute
-floor by about 62 minutes. The shortfall is recorded, not padded: the remaining named routes were paywalled,
-returned 403/503, or were bot-walled (Ofer ch. 6, Ginsburg, McCarthy, Zipor, Lyons, Ben-Hayyim, Graves,
-Tejero), and the phonology chapters of Khan's book were not counted because they decide no property of the
-eyes. Nothing was run: no test, script, score, simulation, fit, family narrowing or key, and no eye input file
-was opened, hashed, searched or measured.
+first session stopped at 19:08; continuation **19:12:51–19:59 UTC** (instructed stop at 110 minutes after
+18:09). Measured reading is **about 104 minutes**, short of the brief's 120-minute floor by about 16
+minutes. The shortfall is recorded, not padded: the remaining named routes were paywalled, returned 403/503,
+or were bot-walled (Ofer ch. 6, Ginsburg, McCarthy, Zipor, Lyons, Ben-Hayyim, Graves, Tejero, Sefaria,
+Chabad, biblicaltraining), and the bodies still open either repeated a held fact or decided no property of
+the eyes. Nothing was run: no test, script, score, simulation, fit, family narrowing or key, and no eye
+input file was opened, hashed, searched or measured.
 
 **Two-sentence summary.** I read the Hebrew Bible's *ketiv* (what is written) and *qere* (what is read): the
 consonants stay in the body, the vowels of the reading are put on them, and the consonants of the reading,
@@ -20,9 +21,10 @@ second tradition (the Samaritan Pentateuch) and a third (the Qur'an) show the sa
 marks or with a closed list of readings, so a difference need not be marked at all and the written side is
 not always the earlier one.
 
-Final counts for the step: **21 bodies (S2285-1..21), 25 information items (F2285-1..25), 6 ideas
-(I2285-1..6), none tested**. Refusals, dated: archive.org Ginsburg 503; De Gruyter Ofer ch. 6 licensed;
-Brill foreword 403; Sefaria API 403 (Cloudflare); Tejero PDF bot-check; Academia/Google Books not used.
+Final counts for the step: **25 bodies (S2285-1..25), 28 information items (F2285-1..28), 8 ideas
+(I2285-1..8), none tested**. Refusals, dated: archive.org Ginsburg 503/404; De Gruyter Ofer ch. 6 licensed;
+Brill foreword 403; Sefaria API 403 (Cloudflare); Tejero PDF bot-check; Cambridge Genizah page JS-only;
+Chabad and biblicaltraining 403; Academia/Google Books not used.
 
 ## Idea rows
 
@@ -34,6 +36,8 @@ Brill foreword 403; Sefaria API 403 (Cloudflare); Tejero PDF bot-check; Academia
 | I2285-4 | **Which side is prior is not fixed.** The *ketiv* can be a later tendentious change (Isa 10:32/19:18) or the older form, and the *qere* can be earlier, later, or a misreading. | Differing positions should be enriched for pairs where one label is a "name/title" glyph (over-represented in the head), and the direction should flip between windows; a single direction across all windows argues for one tendentious editor. | 1 h, positions only | unrun |
 | I2285-5 | **An unmarked place can still have two values.** The list of *qere* places is not closed (848–1,566), and the *qere perpetuum* is never marked. | There should be more locally anomalous positions than differing positions: the differences are a subset of a larger class of "suspicious" positions where the same label is locally out of pattern. A one-to-one match argues that every second value is marked. | 45 min, positions only | unrun |
 | I2285-6 | **A tradition is followed whole, not picked per place.** Ben Asher and Ben Naftali were equally authoritative, and a reader had to follow one in its entirety; mixing the "best" reading at each word was illegitimate. | Within each window, the differing positions should be resolved consistently to one side (one tradition per window), not randomly per position; a per-position mix argues against a two-tradition model. | 30 min, positions only | unrun |
+| I2285-7 | **A recorded correction may have no antecedent.** At Gen 18:22 the note asserts a reading that no manuscript, translation or scroll ever held, because a later exegete wanted the text to say something else. | If the windows' differences are such notes, the minority label should be unsupported elsewhere: it should not recur in the same structural role anywhere in the corpus, and the differing positions should sit where the plain local reading would be awkward. A genuine variant should find its minority value used elsewhere in that role. | 45 min, positions only | unrun |
+| I2285-8 | **A mark of doubt need not change the reading.** The 15 dotted words are marked in every manuscript, the dots originally cancelled, and the word is still read as written; the flag and the change are not co-located. | Differing positions should be a subset of positions flagged everywhere (identical in all copies), with the actual label change one step away from the flag; the changed label itself being the marked one argues against this. | 45 min, positions only | unrun |
 
 ## Relation to the accepted rows
 
