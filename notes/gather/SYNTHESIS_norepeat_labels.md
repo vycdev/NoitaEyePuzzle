@@ -11,7 +11,7 @@ test), and added eight merged claims, three contradictions, three limits and two
 record does not merely leave the rule's price unsaid, it prices it three times in three currencies. No network fetch, no test, no formula, no arithmetic at 83, 1,027,
 the window lengths or the panel counts, no code run, no Eye input read or hashed. `ORCHESTRATOR.md`
 is not in this clone, so the sixth-pass review is used only as the task quotes it; the lab's reports
-only as already quoted in `GATHER_2291`, `GATHER_2295`, `GATHER_2297` and `GATHER_2298`. Receipts: `results/gather_2304_20261208/` (eight files). No
+only as already quoted in `GATHER_2291`, `GATHER_2295`, `GATHER_2297` and `GATHER_2298`. Receipts: `results/gather_2304_20261208/` (nine files). No
 scratch was created.
 
 ## Answer
@@ -162,7 +162,15 @@ are the same claim; the last is a different object that shares the words, and an
 half-length one is exactly the no-double fact (`I2237-18`). Anything that searches the ledger by name
 will collect all of them.
 
-**Completeness check.** Every one of the 146 rows is now cited by at least one merged claim, ranked
+**Two numbers wear two hats, and the register says which.** `42` is both the reflection orbits of the
+nonzero values (`F2297-7`) and the trigram shapes the 2023 census excludes (`F2291-21`); `83` is both
+the label count and the card count of the deck family, which is why several rows can be read as
+statements about the other; and `82` is the nonzero count, the folklore count of missing last-line
+signs (`F2226-37`) and one half of the "82 or 86" chart question (`F2291-21`). `label_counts.tsv`
+lists every asserted number with the row that asserts it, so the counts can be checked without
+re-reading the claims.
+
+**Completeness check.** Every one of the 149 rows is now cited by at least one merged claim, ranked
 test, contradiction, limit or spot check. The check found 17 rows cited nowhere; they fall into two
 groups — the precedents for a designed no-repeat rule and the philological questions about the label
 inventory — and both are recorded as claims M29 and M30 rather than dropped, because a reader looking
