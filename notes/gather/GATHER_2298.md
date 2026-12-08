@@ -189,10 +189,11 @@ property.
 ## Stage 6 — close-out
 
 Nothing above changed a named-property *fact*. What changed is what a test of those properties would have to
-satisfy, and that is carried in the Ideas table. Own ignored scratch: `generated/gather_2298/` holds 77 files totalling
-5.1 MB (HTML, XML and JSON fetches plus the derived tables), kept because every quotation in the Sources table
-re-derives from them; the largest single file is a 1.0 MB OpenAlex page from the volume-enumeration attempt, and
-the arXiv HTML of 2610.08861 is 796 KB. Nothing above 1 GiB existed; nothing was deleted.
+satisfy, and that is carried in the Ideas table. Own ignored scratch, measured at close-out: `generated/gather_2298/`
+holds 140 files totalling 17 MB and `generated/gather_2298_third/` holds 56 files totalling 3.3 MB (HTML, XML, JSON
+and PDF fetches plus the derived tables), kept because every quotation in the Sources table re-derives from them.
+Both directories carry a local `.gitignore` of `*`, so nothing bulk is tracked. Nothing above 1 GiB existed;
+nothing was deleted.
 
 ## Second pass, after the note was first written (04:11–04:15)
 
