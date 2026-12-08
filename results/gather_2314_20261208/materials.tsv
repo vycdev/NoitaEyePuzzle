@@ -1,0 +1,21 @@
+path	what_to_open	used_by	state
+data/raw/ngraham_trigrams.csv	Pos rows East 1-East 5, West 1-West 4; numbered columns 1-137 (header carries every column). Head = columns 1-24; the post-head cell = column 25; first cells = columns 1-2; raw 0-3 = csv columns 1-4	I2237-9, I2294-2, I2278-5, I2277-10, I2278-1, I2290-10	committed
+data/derived/trigrams.csv	value column; 1,036 data rows over 9 messages; group by message for per-body work	I2237-9, I2237-11, I2298-6, I2234-1, I2258-1	committed
+data/derived/messages.json	per-glyph "orientation" integer, the 5-entry orientation_labels list, and row/col/x2 for cell grouping	I2251-4, I2258-1	committed
+results/retspec_1248_20261110/GAPS.csv	header body,gap,count,exposure,first_return_count,first_return_risk,raw_count; every body,gap row	I2237-9, I2295-4	committed
+results/fixsize_2041_20261128/STAGE0.json	keys windows[0..17] and unique_pairs=246	I2240-12	committed
+results/windowimply_2013_20261128/STAGE0.json	keys unique_aligned_pairs=246, extra_removals (30 occurrences), layout.windows (18 entries)	I2242-7, I2237-4	committed
+notes/EYE_FACTS.md	fact 2 (no adjacent equal glyphs), fact 3 (shared opening branches), fact 7 (18 windows, 378 independent equalities), fact 28 (bands 14/70/119/191, first returns 14/82/182/320), fact 38 (G2/G3/G4=5/9/24)	I2237-9, I2295-4, I2237-10, I2281-1	committed
+notes/gather/GATHER_2294.md	row F2294-8 (the six shared openings carry 5, 49 at positions 2-3)	I2294-2	committed
+notes/gather/GATHER_2240.md	row F2240-29 (0.0034 and 0.28 pairs per symbol, t=150 and t=30)	I2240-12	committed
+notes/gather/GATHER_2242.md	row F2242-14 (detector precision 90.97 %)	I2242-7	committed
+notes/gather/GATHER_2251.md	rows F2251-19 (two full-coverage cells) and F2251-20 (the binned ladder)	I2251-4, I2251-2	committed
+notes/gather/GATHER_2258.md	background (b): the rule and the ten predicted L-L/D-D absences	I2258-1	committed
+notes/gather/GATHER_2298.md	rows F2298-34 and I2298-6 (re-casts at widths 6 and 7)	I2298-6	committed
+notes/gather/GATHER_2288.md	row F2288-25 (candidate values 20/45/80)	I2288-7	committed
+notes/gather/GATHER_2229.md	row F2229-17 (12-26% English, 13-18% Finnish)	F2229-17	committed
+notes/gather/SYNTHESIS_opening.md	row M1 (head label 66, the 1,027-character framing after it) and row M6 (forks at 2, 5, 9, 20, 24; arities 2,3,2,3,3)	I2281-1, I2278-5, I2278-1	committed
+data/reference_texts/kalevala_english_pg5186.txt	the whole English corpus file (870,311 B)	F2229-17	committed
+data/reference_texts/kalevala_finnish_pg7000.txt	the whole Finnish corpus file (658,382 B)	F2229-17	committed
+scripts/lag83_and_progressive_form_20261027.py	functions plant_clean and the frozen 64 generic + 64 cycle83 cohorts	F2229-17	committed
+published panel images	no committed file: the panels are photographs; the sitter opens them outside this clone	I2274-20, I2290-10 (strong form), I2288-7 (the East 3 cell)	not in clone
