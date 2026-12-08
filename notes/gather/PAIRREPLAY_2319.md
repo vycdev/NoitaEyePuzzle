@@ -1,13 +1,14 @@
 # The 246-pair replay, proved on invented bodies
 
 Step 2319, 2026-12-08. Tool only: **0 sources, 0 information items, 0 ideas**.
-Start 16:05:38 UTC; a second pass ran 16:24–16:40 UTC in the same step, reading
+Start 16:05:38 UTC; a second pass ran 16:24–16:41 UTC in the same step, reading
 the three named files only for their field schemas and adding the checks in
 "Second pass" below. This is a build-and-record step: no reading floor, no fit, no
 Eye file opened, no count taken on any Eye-derived file. The only real inputs
-read are the two frozen receipts named by `results/gather_2316_20261208/pairs_build_spec.md`
-and their printed targets (`unique_pairs` 246, `unique_aligned_pairs` 246), which
-are quoted here exactly as they stand.
+read are the two frozen receipts and the build specification that names them
+(`results/gather_2316_20261208/pairs_build_spec.md`); the printed targets
+(`unique_pairs` 246, `unique_aligned_pairs` 246) are quoted here exactly as they
+stand.
 
 ## Sources read
 
@@ -289,6 +290,12 @@ passes over the two receipts. 0 Eye files opened, 0 network requests, 0
 statistics about the puzzle. The program and the checker remain **unproven on
 real data**. All writes are repository-local; run outputs went under the ignored
 `results/gather_2319_20261208/generated/` area, which was deleted after the runs.
+
+The continuation asked for further reading in the same session. This step's own
+rule is 0 sources and the deliverable is a program with controls, so the pass
+closed on the checks above instead of extending the reading: the receipts' field
+schemas were the only named places still absent from the note, and they are
+quoted at the top.
 
 Files added in this continuation pass, all under
 `results/gather_2319_20261208/`: `run_shapes_2319.py`, `run_targets_2319.py`,
