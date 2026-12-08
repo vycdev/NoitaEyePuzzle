@@ -14,8 +14,9 @@ citations, a reading-floor claim and a sitting count in `SYNTHESIS_norepeat_labe
 1. **What was done:** merged the named tests of the no-repeat/label merge (32), the window/set merge
    (72) and the opening merge (138) into one deduplicated, strike-audited, costed docket, and repaired
    the three cross-note citations the 2304 review flagged.
-2. **The result:** 242 entries reduce to 218 distinct ids and 40 docketed live tests; six sittings cover
-   the top twenty; nothing was run.
+2. **The result:** 242 named entries reduce to 180 ids recoverable by name (135 in the ranking receipts,
+   45 named only in the notes) and 40 docketed live tests; six sittings cover the top twenty; nothing
+   was run.
 3. **The strikes:** 13 ids are struck and 3 merged in the window merge, 39 rows are non-live in the
    opening's own status corrections, and 4 are struck or restated in the no-repeat merge; the docket
    contains none of them.
@@ -27,8 +28,12 @@ citations, a reading-floor claim and a sitting count in `SYNTHESIS_norepeat_labe
 
 ## Answer
 
-The three merges name **242 test entries but only 218 distinct ids**, and after the strikes **40 tests
-are live and worth docketing**. The duplicates are of two kinds: five ids are literally shared by two
+The three merges name **242 test entries by their own tallies (32 + 72 + 138) but only 180 distinct
+ids are recoverable by name** — 135 from the three ranking receipts and 45 printed only in the notes
+(the opening merge's remaining 55 of its 138 are in an unprinted tail and cannot be docketed by
+name). After the strikes **40 tests are live and worth docketing**; the full map is 124 kept (40
+docketed, 84 live but below the cut), 9 merged and 47 dropped, one row per id in `dedupe_map.tsv`.
+The duplicates are of two kinds: five ids are literally shared by two
 notes (`I2256-15`, `I2267-12`, `I2281-10`, `I2291-6`, `I2301-20`), and one family is split across four
 ids — the lag profile appears as `I2237-9`, `I2237-17`, `I2237-1` and `I2304-8`, where `I2237-1` is
 struck and the other three are one pass. The most consequential single status is `I2301-20`: the split
