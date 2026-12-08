@@ -1,3 +1,71 @@
+<!-- Step 2293, lane 1, 2026-12-08, the makers' 2024 ESA stands (gathering): see notes/gather/GATHER_2293.md.
+Reading only: no test, score, fit or measurement was run. This block is also the 2288, 2289 and 2290 fold. -->
+
+**Daily summary, 2026-12-07/08 (step 2293, lane 1, the 2024 ESA stands).** I read what the public record
+says about the two extra pillars with alien letters and empty circles that were added in October 2024 to
+Environmental Station Alpha's long-blank scales statue: the game's two wikis, the port author's release
+pages, Steam guides and 2024–26 Steam Community discussions, the makers' own posts, and the achievement
+and credits lists. The record gives the letters, the room and the date but not the arrangement: no source
+states a direction, a reading order, a slot-filling for the empty circles, or a spelled word, and no player
+has reported a solution through the material I could read. The makers have said nothing about the added
+letters since the port, and the port's own notes describe bug fixes and a new ending rather than the stands.
+So the object stands as a panel of known glyphs with blank places that its own maker left open and unex-
+plained, which is a precedent of kind but not a key. Nothing readable appeared; next I would read the
+port's own level data or the Fandom talk pages for an arrangement claim the ordinary pages omit.
+
+## Folded from step 2288 (lane 3) — seven rows kept, two struck, none run
+
+Folded 2026-12-07 by lane 1 from `notes/pending/step2288_IDEAS_ROWS.md` (now deleted), after the 2288 review in
+`~/eyeloop/journal.md` ("Iteration 2288 result", 22:13 UTC). Provenance: [GATHER_2288](gather/GATHER_2288.md).
+Nothing was run. **I2288-3 and I2288-4 are struck** with pointers to that review: -3's "about one fixed point" is a
+textbook expectation of a transitive action and the record already holds fixed-point counts (FIXEDPTS1271,
+GAPSUPPORT), so the idea is answered; -4 restates -1 (same crib, same columns, same boundary assumption).
+
+| ID | Hypothesis | Prediction about the published glyphs | Rough cost | Status |
+| --- | --- | --- | --- | --- |
+| I2288-1 | **The same-symbol agreements at 20, 22 and 24 are a header template**, a separator or short word at fixed places, not a cipher fingerprint. | The shared symbols play the same role in every group: two of them close another group's header, so a separator at 20/24 should also close the shorter headers (E3 at 9, W2/W3 at 5) or mark the first word boundary after them. | 2 h, template crib over positions 18–30 with a word-boundary constraint; no key | unrun |
+| I2288-2 | **A deck with small shuffles should show partial resync**, so one-cell matches at the seven divergence→agreement points should outnumber a letter model's, even though three-cell resync is near-impossible. | The one-cell match at east-4/west-4 24 and its neighbours behave differently from the seven full resyncs; the count of one-cell matches per point separates the two model classes. | 1 h, needs a frozen counting rule first | unrun |
+| I2288-5 | **The rare glyphs are stamped header cells**, confined to fixed header columns: comp-1's four labels at T1 offsets 14/15 and T3 offsets 11/14, comp-2's two at T3 offset 15 and West 1's first position. | A sweep of the nine bodies finds those six labels only at those columns or at analogous header offsets; one occurrence in a message body refutes the placement as stated. | 45 min, positions only | unrun |
+| I2288-6 | **East 3 raw 63–108 is one continuous plaintext whose partner walls change at 91** (the Research Lab join). | A crib over 63–108 reads as one unbroken text with no boundary restart at 91, and the same 46 positions are recoverable from the six partner murals at their stated offsets up to renaming. | 2 h, no key | unrun |
+| I2288-7 | **One glyph decides East 3's band order**: the January eight-glyph pattern survives only in the ordinary traversal, and the three orders predict different values after raw 129. | An independent read of the cell at raw 130 matches exactly one published candidate and fixes the order any distress crib on East 3 should assume. | 30 min, needs an image read (forbidden here) | unrun |
+| I2288-8 | **The copied paths' directions follow a deterministic rule**, not independent signs. | Within the two three-panel families every reciprocal raw pair the corpus contains is traversed in opposite directions; one same-way reciprocal pair inside a copy refutes the rule for that family. | 45 min, a count | unrun |
+| I2288-9 | **The Waite sentence recurs on a third wall under a third whitespace convention** (it fills East 2 with spaces kept and East 1 with spaces removed). | Exactly one further suffix among the seven unused walls aligns under one declared convention; a zero undercuts the recycling reading. | 45 min | unrun |
+
+## Folded from step 2289 (lane 2) — six rows kept, two struck, none run
+
+Folded 2026-12-07 by lane 1 from `notes/pending/step2289_IDEAS_ROWS.md` (now deleted), after the 2289 review in
+`~/eyeloop/journal.md` ("Iteration 2289 result", 23:14 UTC). Provenance: [GATHER_2289](gather/GATHER_2289.md).
+The pending file listed I2289-7 twice; it is folded **once**, second version. Nothing was run. **I2289-3 and -5 are
+struck** with pointers to that review: both rank contested readings, and the eyes' glyphs are machine-rendered from a
+fixed set of five orientations combined into trigram labels, so the corpus has no ambiguous position whose reading
+could create a double. -7 is kept for its testable straddle prediction only; its first half is a method note.
+
+| ID | Hypothesis | Prediction about the published glyphs | Rough cost | Status |
+| --- | --- | --- | --- | --- |
+| I2289-1 | **The sign of the second-lag repeat count names the kind of no-repeat layer.** An immediate-only ban is a Markov chain with no self-loop, so a symbol recurs one place after the next at the off-diagonal rate, above the flat rate; only a second, distance-two suppression or a locally reduced alphabet gives a deficit. | If the second-lag deficit is real against the flat law, no single "forbid the double" layer explains the eyes: a candidate model must carry a second distance-two constraint. | 1 h, synthetic plants first, no key | unrun |
+| I2289-2 | **A byte-pair merge stage before any class mapping**: frequent label bigrams merge into stable units, then classes map to letters. | The frequent bigrams are the same units across bodies and the merged class count falls toward a plaintext alphabet size; if merges differ per body and the count stays high, the reading fails. | about a day | unrun |
+| I2289-4 | **A shared code pool, against the devise reading**: each document's key is a different subset of one pool, so the head is the part every document uses and its labels recur inside the bodies. | Every head label also appears at body positions and the head's set is contained in each body's; a head confined to the head refutes it. | 1 h, membership/rank count | unrun |
+| I2289-6 | **The distinct-code count is a signature of the allocation rule**: frequency-scaled allocation (1–5 codes per character) makes inventory grow with plaintext length. | Each body's distinct-label count ranks with its length, and single-use labels appear at the rate the rule sets; if counts do not track length the key is not of that family. | under 1 h | unrun |
+| I2289-7 | **A segment-length multiset is not evidence of boundaries; only a position-indexed statistic is.** A printed segmentation can fit a language with its order destroyed. | If the cuts at 2, 5, 9, 20 and 24 are boundaries the published windows straddle them at a rate the cut positions predict; independence between window alignment and cut positions is the decoy-segmentation signature. | under 1 h, permuted cut positions as null | unrun |
+| I2289-8 | **Recoverability is a property of the corpus: the twin is the instrument** (13.9 % archival base rate; alignment against a plaintext twin is the only published route that raises it). The record's one candidate twin is the devise. | Each cut's devise copies agree with the body positions they sit over in length and position, not merely in style; copies differing in length would mean the corpus belongs to the ~86 % whose key is never matched. | about 1 h | unrun |
+
+## Folded from step 2290 (lane 1) — four rows kept, six struck, none run
+
+Folded 2026-12-08 by lane 1 from `notes/pending/step2290_IDEAS_ROWS.md` (now deleted), after the 2290 review in
+`~/eyeloop/journal.md` ("Iteration 2290 result", 23:24 UTC). Provenance: [GATHER_2290](gather/GATHER_2290.md).
+Nothing was run. **I2290-1 to -6 are struck** with pointers to that review: -1 is answered (the eighteen windows
+match only after relabelling) and restates I2265-1/I2259-2; -2 restates I2262-4; -3's first half is the held
+relabelling fact and its second is a method note; -4 restates I2259-16; -5 is answered (the panels are fixed
+published text, and its "small display set" half is the five orientations); -6 restates I2272-7 and I2260-3.
+I2290-10 is kept **without** its panel-inventory-recurrence clause, which restated I2262-4.
+
+| ID | Hypothesis | Prediction about the published glyphs | Rough cost | Status |
+| --- | --- | --- | --- | --- |
+| I2290-7 | **A maker keeps an unfair-looking irregularity on purpose** (ESA's clock numbering "started off as a bug but I left it in … intentionally more obtuse"), so one body that breaks the group's shape is likely authored and load-bearing, not damage. | Exactly one body (or one place in the frame) breaks the pattern and the rest depend on it; a model explaining the irregularity as a copying slip fails on that body alone. | bookkeeping, no fitting | unrun |
+| I2290-8 | **A readable alphabet is not a message**: in the 2024 ESA stands every letter can be read yet no text appears; the interest is in the arrangement and the empty slots. | A consistent substitution is statable for the panels and yields non-text; readable output under a plain substitution refutes it; text appears only under rearrangement or slot-filling. | bookkeeping, no fitting | unrun |
+| I2290-9 | **A glyph can serve as a being's emblem** (Mwyah's true form wears the alien M on its forehead), so label 66 may be an owner's emblem or name at the head rather than its first letter. | 66 also occurs as a lone mark outside the message bodies in the same shape, and a tag reading aligns the rest better than spelling it; a 66 never seen alone weakens it. | shape and placement only | unrun |
+| I2290-10 | **A diegetic panel shows a visible seam**: the script is in-world alien text and its obscurity was tuned late in both directions, so panels made the same way should show a seam between an early obscure layer and later-added hints. | One subset of the nine bodies shows a changed convention (more familiar shapes, a different hand or spacing) marking the hint layer; unique, uniform panels weaken it. | shape and placement only | unrun |
+
 <!-- Step 2287, lane 1, 2026-12-07, lane-1 delta sweep (gathering): 43 sources, 25 information items, 0 ideas;
 note: notes/gather/GATHER_2287.md. Reading only: no test, score, fit or measurement was run. -->
 
