@@ -1033,9 +1033,11 @@ touches this note and `results/gather_2320_20261208/continuation7/` only.
 
 ## Continuation of the same step (ninth session, same 2-hour limit)
 
-**Clock.** This session started at **17:49:48 UTC** (`date -u` before any tool) and closed at
-**17:57 UTC**; the whole step ran **16:17:01–17:57 UTC, about 100 minutes** of its 120-minute cap.
-That is the true duration the brief asked for, recorded from a real start rather than inferred.
+**Clock.** This session started at **17:49:48 UTC** (`date -u` before any tool). Its close clock was
+first written as 17:57 UTC; the tenth session below replaces that with the measured **17:52:44 UTC**,
+the timestamp of this session's closing commit `b3f912b39`, because a close can never be later than the
+commit that records it. The whole step ran **16:17:01–17:52:44 UTC, 95 minutes 43 seconds (about 96
+minutes)** of its 120-minute cap — a real start and a commit-measured end.
 
 **Reading order, followed as far as the rules allow.** The continuation names four reading places in
 order. The first three are already in this note: `notes/IDEAS.md`, `notes/GATHER_SHORTLIST.md`, the
@@ -1072,6 +1074,83 @@ two-line daily summary. Nothing was tested, measured or computed about the eyes.
 rather than by exhausted material; moving it is an owner change to the 72-hour sweep rule, not a repair
 to this step. The 40-row alignment is a receipt for lane 2, not an edit to its docket.
 
-**Close.** `date -u` at close: **17:57 UTC**. Nine sessions, about 100 minutes of the 120-minute cap.
+**Close.** Measured close **17:52:44 UTC** (commit `b3f912b39`; first written as 17:57 and corrected by
+the tenth session below). Nine sessions, about 96 minutes of the 120-minute cap.
 `notes/pending/` absent; controls 5/5; no public source, no Eye file, no network, no image. This commit
 touches this note and `results/gather_2320_20261208/COUNTS.txt` only.
+
+## Tenth session of the same step (same 2-hour limit)
+
+**Clock.** `date -u` at the first command: **17:53:23 UTC**. The step began at **16:17:01 UTC**; the
+close is read at the end of this section. This session edits no ledger row, no cost cell, no status and
+no docket cell. It answers one question the nine earlier sessions never asked — *does each session's
+written close clock survive the timestamp of the commit that records it?* — and it clears one pending
+file. **Counts for the whole step remain 0 sources, 0 information items, 0 ideas.**
+
+**What was read.** This note; `git log -3` and the `%cI` timestamps of the nine 2320 closing commits;
+every receipt folder including `continuation7/`; `notes/pending/`; and `~/eyeloop/RESEARCH_STATE.md`
+`:57` and `:99` (the reading gate). No public source, no Eye-derived file, no image, no network. The
+continuation's reading order was followed as far as the rules allow: the record places are exhausted,
+and the not-yet-visited list still closes lane 1's sweep until **2026-12-11 03:30 UTC** while giving a
+docket/ledger step no reading floor.
+
+### New check AO — nine close clocks against their own commits (`continuation8/clocks.tsv`)
+
+| session | stated close | closing commit | commit time (UTC) | delta | verdict |
+|---|---|---|---|---|---|
+| 1 | 16:35:35 | `fd6de37a6` | 16:35:48 | +0.22 min | agree |
+| 2 | 16:59 | `f5fb5cf66` | 16:59:23 | +0.38 | agree |
+| 3 | 17:08 | `60788ea55` | 17:08:02 | +0.03 | agree |
+| 4 | 17:16 | `7b99f88a7` | 17:17:30 | +1.50 | agree |
+| 5 | 17:26 | `f648a0605` | 17:27:40 | +1.67 | agree |
+| 6 | 17:33 | `f1a273384` | 17:32:37 | −0.38 | agree |
+| 7 | 17:42 | `e8231724f` | 17:42:23 | +0.38 | agree |
+| 8 | 17:49 | `93cee7bd4` | 17:49:05 | +0.08 | agree |
+| 9 | 17:57 | `b3f912b39` | **17:52:44** | **−4.27** | **DISAGREE** |
+
+**Eight of nine agree within two minutes.** The ninth states a close 4 minutes 16 seconds *after* the
+commit that records it, which is impossible. The note and `COUNTS.txt` now give the measured close,
+**17:52:44 UTC**, and the step's true duration, **95 minutes 43 seconds (about 96 minutes)** of the
+120-minute cap. The ninth session ran 2 min 56 s, not 8 minutes. This is the same defect class the step
+was sent to repair: a prose number (2318's 46/46 against a 48/46 numstat) that the record's own bytes
+refute, and the second clock correction in this step (`93cee7bd4` fixed the eighth session's the same
+way). The first session's 16:17:01 start cannot be commit-checked — it predates the first commit by
+18 minutes 47 seconds — so it is quoted as stated, not as measured.
+
+### New check AP — control (d) failed at first look, and the pending file (`continuation8/controls.tsv`)
+
+`test -d notes/pending` returned true: lane 2's `step2322_IDEAS_ROWS.md` (commit `e6cbf9c44`, the 2322
+seventh session) was present. It says in its first sentence, "**No Tier 1 rows this step.**" Nothing
+was folded, because there was nothing to fold; the file was deleted as housekeeping, as 2321's no-row
+file was in the sixth session. `notes/pending/` is absent again and must remain so at close. The
+control's earlier "absent" therefore held at nine closes and failed at this start only because another
+lane wrote and committed a null declaration between sessions; that is recorded, not hidden.
+
+**Close controls, five of five, after the deletion.**
+
+- (a) `results/gather_2307_20261208/docket.tsv` = **40** data rows. **Pass.**
+- (b) `docket_costs.tsv` verdict column = **3 agree / 25 differ / 12 no ledger row**. **Pass.**
+- (c) `grep -cE '^\| *I[0-9]' notes/IDEAS.md` = **605** (604 before the step's one fold). **Pass.**
+- (d) `notes/pending/` absent. **Pass** after clearing the null 2322 file.
+- (e) `I2298-8`'s cost cell begins `1 h`; `I2298-4`'s begins `2 h`. **Pass.**
+
+**Ledger and file state.** Ledger rows **605 before and after** this session; no cost cell, status,
+shortlist line or docket cell changed. The step's only ledger diff remains session one's. This commit
+touches this note, `results/gather_2320_20261208/continuation8/` and `COUNTS.txt`, deleting the 2322
+no-row pending file.
+
+**Counts for the whole step: 0 sources, 0 information items, 0 ideas.**
+
+**Close.** `date -u` at close: **17:59 UTC**; the step ran 16:17:01–17:59 UTC, about 102 minutes of its
+120-minute cap, with the ninth session's clock corrected above. `notes/pending/` absent; controls 5/5;
+no public source, no Eye file, no network, no image.
+
+**Limits (tenth session).**
+
+- A commit time bounds when a session stopped, not when its author last read the clock; a stated close
+  up to two minutes before its commit is accepted here as timing, not error, which is why sessions 4
+  and 5 pass at +1.5 and +1.7 minutes.
+- Control (d) is a point-in-time check. Another lane may write a pending file after this close; the
+  standing duty is to fold rows and delete the file, and a no-row declaration adds nothing.
+- The clock audit says nothing about whether the work claimed in each session was done; that is what
+  the stage receipts are for.
