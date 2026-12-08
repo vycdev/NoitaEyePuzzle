@@ -129,8 +129,11 @@ and `results/gather_2307_20261208/docket.tsv` keeps its 40 rows untouched.
   from `docket.tsv`, 41–43 new), 12 columns, the twelfth naming each new row's source row;
   seven sittings are recorded in the note's table and in this receipt's stated counts.
 - `results/gather_2322_20261208/sitting7_rows.tsv` — the six tests, class and pointer.
-- `results/gather_2322_20261208/audit.tsv` — 54 checks (51 at the seventh sitting, plus three
-  file-scope rows added by the third continuation below), 0 fail, one `PARTIAL` (control (b) above).
+- `results/gather_2322_20261208/audit.tsv` — 58 checks (51 at the seventh sitting, plus three
+  file-scope rows added by the third continuation and four wording/scope rows added by the sixth,
+  both below); this is the live count and supersedes the 51, 52 and 54 quoted in the dated
+  continuation logs, which record the receipt as it stood when each was written. 0 fail, one
+  `PARTIAL` (control (b) above).
 - `results/gather_2322_20261208/hashes.tsv` — SHA-256 of the docket receipt, 2317's two receipt
   files and the output table.
 - `scripts/gather_2322_docket_fold.py` — the builder; it only copies cells and compares strings.
@@ -253,3 +256,29 @@ Opening sources would break the required count without adding a row, a price or 
 was run, computed or fetched: the re-checks above are string comparisons and hash comparisons, the
 only numbers quoted are 245 and 95, and no Eye-derived file was opened or counted. Nothing readable
 appeared.
+
+**Fourth continuation (18:08–18:12 UTC, `date -u`).** Pulled `origin/main` first (a sibling lane's
+2320 commit was ahead), so this session verified at HEAD `9d8838e23`, not at the earlier tip. It
+opened no source and changed no docket row, price or claim. Independently, by `grep`, `awk`,
+`shasum`, `diff` and one small `python3` script that only parses the note's markdown:
+
+- all four hashes in `hashes.tsv` verify at HEAD — `docket.tsv` (40 rows, last 40) still hashes to
+  `256e25b3…`, so the original 2317 receipts and the 40-row docket are byte-unchanged;
+- the docket table in the note (lines 75–119) holds exactly 43 rows numbered 1 through 43 with no
+  duplicate — the sitting table's own 1–7 is a separate table and is not counted as a docket row;
+- row 43's cost phrase "40 min, shared with T3" greps once in 2317's `protocols.tsv`, so that cell
+  is supportable from 2317 rather than coined here; the sitting-7 row carries "245 min printed (4 h 5
+  min); a 95-minute first slice" verbatim, and the changelog line names step 2322 and rows 41–43;
+- rows 1–40 of `docket_after.tsv` still `diff` clean against `docket.tsv` on its eleven columns.
+
+Four audit rows were appended for checks the Stage 6 paragraph asks for but the receipt did not yet
+state as rows: the note table's 43-row numbering, row 43's cost phrase, the sitting-7 figures and the
+changelog line. `audit.tsv` now holds 58 data rows (57 `PASS`, one `PARTIAL`), and the Stage 6 bullet
+above was corrected from 54 to 58 with the dated logs' 51/52/54 left as the historical counts they are.
+Files touched by this session: this note and `audit.tsv` only. The continuation text again asked for
+new sources until 110 minutes had passed since 17:40 UTC; that is declined for the reason the first
+continuation gave and the task states in its own first paragraph — this is a record step with no
+reading floor, required counts of **0 sources, 0 information items, 0 ideas**, and an early close that
+is correct once the edit, receipt and audit are committed. Nothing was run, computed or fetched; the
+only arithmetic is the budget check's byte sum, and no Eye-derived file was opened or counted. Nothing
+readable appeared, because nothing was read for reading.

@@ -53,3 +53,7 @@ dedupe_map.tsv lists I2304-7 (expected 0)	0	0	PASS	the map's 169/11/76 counts th
 step 2322 file scope (e6cbf9c44)	8 files: this note, docket note, pending rows file, 4 receipts, builder	8 files exactly; 2322 continuation commits touch only DOCKET_2322.md	PASS	no ledger, shortlist, synthesis, other pending file or other lane note
 files this lane must not edit	0 changes	0 changes to notes/IDEAS.md, README.md, AGENTS.md, data/research-map.json, research-map.html	PASS	checked with git show --name-only on every 2322 commit
 pending rows file state at HEAD	written no-row by this step, then cleared by lane 1	notes/pending/ absent at HEAD; cleared at 7b9b571a7 after folding nothing	PASS	not recreated: lane 1 requires notes/pending/ absent at close
+note docket table numbers 1..43, each once	43 rows, 1..43	43 rows, 1..43, no duplicate	PASS	docket table at note lines 75-119; the sitting table's own 1..7 is a different table
+row 43 cost phrase in 2317 protocols.tsv	1	1	PASS	'40 min, shared with T3' greps once
+sitting 7 row carries 245 min and a 95-minute first slice	1	1	PASS	quoted from 2317, not re-summed
+changelog line names step 2322 and rows 41-43	1	1	PASS	dated 2026-12-08
