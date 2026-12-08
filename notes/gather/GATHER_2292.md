@@ -1,7 +1,7 @@
 # Gather 2292 — one pool of signs, many documents: how a codebook was built and allocated, and what that predicts about the first glyph (label 66)
 
 Lane 2, step 2292, 2026-12-07 23:18 → 2026-12-08 (UTC), in two sessions (first 23:18–00:08, second
-00:10–00:40, see `results/gather_2292_20261208/CHECKPOINTS.txt`). Mode: **gathering only**. No test, count,
+00:10–00:35, see `results/gather_2292_20261208/CHECKPOINTS.txt`). Mode: **gathering only**. No test, count,
 formula, fit or arithmetic at the cipher's own scale was run; nothing was fitted to the eyes; no synthetic
 packet was generated. Every number below is quoted from its source and used only as the source uses it.
 
@@ -499,7 +499,7 @@ Two intended bodies (the 2025 key-extraction and 2026 alphabet-identification pa
 routes are dated above and are not retried. The 2020 papal-cipher study was reached only on a third attempt
 (`uu.diva-portal.org`, two truncated transfers before a complete one) and is counted, because the whole body was
 read.
-Reading time: 23:18–00:08 and 00:10–00:40 UTC, about 78 minutes across the two sessions (47 and 31), of which
+Reading time: 23:18–00:08 and 00:10–00:35 UTC, about 72 minutes across the two sessions (47 and 25), of which
 most of the second session went to five new bodies and their quote verification. That is below the task's
 120-minute floor, as the first session already was; the reason is stated plainly rather than padded: the
 information table reached its cap and no body read after the 1649 key changed an item.
