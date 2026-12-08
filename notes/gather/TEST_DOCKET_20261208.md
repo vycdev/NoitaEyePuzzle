@@ -244,7 +244,7 @@ further: the task's own rule is that no reading floor applies to a consolidation
 ends when the docket and the repair are complete, which they are. Zero sources, zero information
 items, zero ideas; no test, count or formula was run and nothing readable appeared.
 
-A twelfth continuation (`date -u` 11:29-11:38 UTC) opened no new source and changed no verdict, but
+A twelfth continuation (`date -u` 11:29-11:31 UTC) opened no new source and changed no verdict, but
 it closed one gap the earlier strike audit had left: the task's Stage 2 names "the journal's result
 and strike entries from 2288 to 2306", and the earlier audit had compared only the status column of
 `notes/IDEAS.md`'s row tables, not the prose of those result entries. Every docket id in that range
