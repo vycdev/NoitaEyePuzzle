@@ -12,8 +12,9 @@ closed at **18:02** without fetching any body; a fourth session verified at
 Progress document and the two repositories already held by id); a sixth session
 opened **18:31:39** and closed at **18:40**, fetching nothing (the reason is in
 its section below); a seventh session opened **18:42:37** and closed at
-**18:50** (UTC), fetching nothing. Step wall clock **106 minutes**, inside
-the two-hour limit.
+**18:50** (UTC), fetching nothing; an eighth session opened **18:47:34**, also
+fetched nothing, and closed at **18:54**, the 110-minute mark. Step wall clock
+**110 minutes**, inside the two-hour limit.
 Reading stopped when those three were read whole and none prints either menu;
 the lane's next delta sweep is not due until 2026-12-11 06:58 UTC.
 
@@ -433,7 +434,9 @@ the seven sessions:
 2. Two early audit details quoted **stale counts** — "25/25" held phrases (the
    file has held 29 since session 5) and "24 held rows + 9 transcript rows" (now
    29 + 19). Both rows now give the HEAD counts and say the old numbers were
-   earlier-pass figures. `audit.tsv` is now 37 lines: one header, 36 checks.
+   earlier-pass figures. `audit.tsv` closed session 7 at 42 lines: one header,
+   41 checks (36 at the point the column repair finished, plus the four
+   session-7 checks and the control-(d) re-verify that followed).
 
 The verifier was re-run after the edits: **48 rows, 0 failures**, so every held
 phrase still greps on the line carrying its own id and every transcript row is
@@ -441,11 +444,29 @@ still verbatim. No source, fact, idea or menu row was added by this session; the
 step's count stands at **0 new sources, 7 information items, 0 ideas**, and the
 five-line answer above is unchanged.
 
+## The eighth session: the 110-minute mark reached, one stale line repaired
+
+Instruction: keep reading to 110 minutes since 17:04 UTC, i.e. 18:54. The
+reading lists are still empty for the reasons sessions 3, 6 and 7 give (four
+named bodies read whole; `~/eyeloop/RESEARCH_STATE.md` lists no unvisited corner
+and keeps lane 3's sweep at 2026-12-11 06:58; the one remaining reference is an
+image). No URL was fetched; the step's network log stays at nine URLs.
+
+The session spent its minutes on the receipt consistency check the seventh
+session had begun: `audit.tsv` stood at **42 lines, 41 checks**, but the
+session-7 paragraph still said 37 lines / 36 checks (written before its last
+four checks landed). The sentence is corrected and one audit row records the
+repair, so the file closes at 43 lines, 42 checks. The verifier was re-run after
+the edit: **48 rows, 0 failures**.
+
+No source, fact, idea or menu row was added. Step count: **0 new sources,
+7 information items, 0 ideas**. Both statuses stand as in Stage 5.
+
 ## Receipts
 
 Paths under `results/gather_2321_20261208/`: `held_rows.tsv` (29 rows),
-`verdicts.tsv` (2), `transcripts.tsv` (19), `status.tsv` (6), `audit.tsv` (41 data rows, 42 lines),
-`verify_2321.tsv` (48 check rows, 0 failures at HEAD), `charts4320_spec.md`; SHA-256 in
+`verdicts.tsv` (2), `transcripts.tsv` (19), `status.tsv` (6), `audit.tsv` (42 data rows, 43 lines),
+`verify_2321.tsv` (48 check rows, 0 failures at HEAD, re-run in session 8), `charts4320_spec.md`; SHA-256 in
 `RECEIPTS.sha256` at close. Checker: `scripts/gather_2321_verify.py`.
 
 The fetched bodies are **kept** under `generated/gather2321/`, 16 files about
