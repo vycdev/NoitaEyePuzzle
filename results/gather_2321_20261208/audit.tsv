@@ -1,6 +1,6 @@
 check	method	result	detail
-held phrases grep at their own row	script re-reads each source note and matches the phrase on the line carrying the id	PASS	25/25 (17 from the first session + 8 added in the continuation); see verify_2321.tsv
-every link present	held_rows.tsv and transcripts.tsv non-empty link/url fields	PASS	24 held rows + 9 transcript rows (the seven rows quoted from S-ids with no URL carry the S-id and the note names it)
+held phrases grep at their own row	script re-reads each source note and matches the phrase on the line carrying the id	PASS	29/29 at HEAD (17 first pass, +8 continuation 1, +4 session 5); the earlier 25/25 line is the pre-session-5 count, superseded by verify_2321.tsv
+every link present	held_rows.tsv and transcripts.tsv non-empty link/url fields	PASS	29 held rows + 19 transcript rows at HEAD; the 24+9 line is the continuation-1 count, superseded
 control (a): F2291-21 is a sentence	git-grep style literal read of GATHER_2291.md	PASS	"""Of 4,320 charts ... triangle 27 reads 82 or 86"" appears in the row, no list"
 control (b): F2245-8 prints three counts and no definitions	read of GATHER_2245.md F2245-8	PASS	36, ~86,000, 4,320 = 36 × 5!; no order rows
 control (c): sitting 7 T4 row says rebuilt or read later	read of results/gather_2317_20261208/sitting7_checklist.tsv T4	PASS	"""the 36 definitions must be rebuilt from the digits or read later"""
@@ -29,9 +29,14 @@ session 5: no menu, no digit, no count	grep for tables, permutation rows and num
 session 5: Korean repo script tree	GitHub trees API for Neontree0720/lumencrypt-research (held source S2248-2) plus alt1.py, perm.py, tri.py, all small text files	PASS	alt1.py (774 B) is the script RESEARCH.md cites; it enumerates 120 labellings x 36 orders and prints only its top hits; perm.py prints the top eight of the 36; tri.py prints triangle membership; none prints a menu
 session 5: no menu printed by the new scripts	grep for print statements and file writes in the three scripts	PASS	alt1.py prints a hit count and ten hit tuples; perm.py prints eight tuples; tri.py writes the triangle table only; no order or chart list
 session 5: control (d) after receipt edits	git grep -E '4,?320' on *.tsv now also hits this step's audit prose	PASS	the new hits are prose in results/gather_2321_20261208/audit.tsv and status.tsv; no data file enumerates 36 orders or 4,320 charts
-session 6: tree metadata finished	grep of generated/gather2321/ktree.json for committed paths; no URL fetched
-session 6: published T3 input located	noita/data/tri.json is a committed path in the held Korean repository (S2248-2); content not opened
-session 6: two transcript rows added	alt1.py lines 2 and 14 quoted against the cached body; no value computed
-session 6: no menu, digit, count, range or gap	note, receipts and verifier only; nothing derived from digits_base5
-session 6: held-row count reconciled	held_rows.tsv is 29 data rows at HEAD (17, then +8, then +4); note prose corrected from 25
-session 6: pending file restored	notes/pending/step2321_IDEAS_ROWS.md written with 0 Tier 1 rows and the two-sentence summary
+session 6: tree metadata finished	grep of generated/gather2321/ktree.json for committed paths; no URL fetched	PASS	grep of generated/gather2321/ktree.json for committed paths; no URL fetched; only noita/data/* paths inspected
+session 6: published T3 input located	noita/data/tri.json is a committed path in the held Korean repository (S2248-2); content not opened	PASS	noita/data/tri.json is a committed path in the held Korean repository (S2248-2); content not opened
+session 6: two transcript rows added	alt1.py lines 2 and 14 quoted against the cached body; no value computed	PASS	alt1.py lines 2 and 14 quoted against the cached body; no value computed
+session 6: no menu, digit, count, range or gap	note, receipts and verifier only; nothing derived from digits_base5	PASS	no chart or order built, counted, ranged or scored; no digits_base5 file opened
+session 6: held-row count reconciled	held_rows.tsv is 29 data rows at HEAD (17, then +8, then +4); note prose corrected from 25	PASS	held_rows.tsv is 29 data rows at HEAD (17, then +8, then +4); note prose corrected from 25
+session 6: pending file restored	notes/pending/step2321_IDEAS_ROWS.md written with 0 Tier 1 rows and the two-sentence summary	PASS	notes/pending/step2321_IDEAS_ROWS.md written with 0 Tier 1 rows and the two-sentence summary
+session 7: audit table columns repaired	parsed audit.tsv with awk -F\t	PASS	six session-6 rows had two fields and now carry PASS + detail; 36 data rows, four columns throughout
+session 7: stale counts corrected	two early audit details re-read against HEAD files	PASS	held phrases now 29/29 (was 25/25) and links now 29 held + 19 transcript rows (was 24 + 9); both rows say the old numbers were earlier-pass figures
+session 7: verifier re-run after edits	python3 scripts/gather_2321_verify.py	PASS	48 rows, 0 failures
+session 7: control (d) re-verified at HEAD	git grep -l -E '4320' on *.tsv *.csv *.json and a 36-order grep on *.tsv	PASS	every hit is prose in a note-shaped TSV (this step and 2304/2307/2312/2313/2317 receipts) or a manifest size field; no committed enumeration of the two menus
+session 7: no body fetched, no digit read	RESEARCH_STATE.md 18:37 UTC plus no network call	PASS	all territories read out and lane 3 sweep not before 2026-12-11 06:58 UTC; step network log stays at nine URLs; no digits_base5 file opened

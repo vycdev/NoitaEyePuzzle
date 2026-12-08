@@ -11,7 +11,9 @@ closed at **18:02** without fetching any body; a fourth session verified at
 18:32** and did fetch the three references the record itself left unread (the
 Progress document and the two repositories already held by id); a sixth session
 opened **18:31:39** and closed at **18:40**, fetching nothing (the reason is in
-its section below). Step wall clock **96 minutes**, inside the two-hour limit.
+its section below); a seventh session opened **18:42:37** and closed at
+**18:50** (UTC), fetching nothing. Step wall clock **106 minutes**, inside
+the two-hour limit.
 Reading stopped when those three were read whole and none prints either menu;
 the lane's next delta sweep is not due until 2026-12-11 06:58 UTC.
 
@@ -402,11 +404,48 @@ raw-value comment; line 14, the per-triangle formula `25*a+5*b+c`); both are
 quotations and no value was computed. The session also corrected the note's own
 stale row count (Stage 1 said 25; the file has held 29 since session 5).
 
+## The seventh session: the 110-minute mark, and two receipt repairs
+
+The instruction was again to keep reading new sources until 110 minutes had
+passed since 17:04 UTC, i.e. to **18:54 UTC**, in the order: task-named places
+not yet in the note, then lane 3's not-yet-visited list in
+`~/eyeloop/RESEARCH_STATE.md`, then the most promising references met so far.
+The first two lists are empty, and the third has one entry, forbidden:
+
+- **Task-named places.** All four (the wiki reading-order page, Toboter's script,
+  the Korean log, codewarrior0's overview) are read whole; the two extra wiki
+  pages the record holds are re-read. Nothing named remains.
+- **`~/eyeloop/RESEARCH_STATE.md` (18:37 UTC).** "All three territories are read
+  out and no outside corner remains on a named eye property"; lane 3's delta
+  sweep is "not before 2026-12-11 06:58 UTC". A sweep today would break the
+  72-hour cadence, so no body was fetched.
+- **Most promising reference met.** The wiki's accepted order is an **image**
+  (`Orthodoxtrigramreading.png`), and images are outside every reading rule here.
+
+No URL was requested; the step's network log stays at nine URLs. The remaining
+minutes went into making the receipts self-consistent, which had drifted across
+the seven sessions:
+
+1. `audit.tsv` had **six session-6 rows with only two columns**, so a reader
+   parsing it as a four-column table lost their result and detail. All six now
+   carry `PASS` and their detail text; the file is 36 data rows, four columns
+   throughout.
+2. Two early audit details quoted **stale counts** — "25/25" held phrases (the
+   file has held 29 since session 5) and "24 held rows + 9 transcript rows" (now
+   29 + 19). Both rows now give the HEAD counts and say the old numbers were
+   earlier-pass figures. `audit.tsv` is now 37 lines: one header, 36 checks.
+
+The verifier was re-run after the edits: **48 rows, 0 failures**, so every held
+phrase still greps on the line carrying its own id and every transcript row is
+still verbatim. No source, fact, idea or menu row was added by this session; the
+step's count stands at **0 new sources, 7 information items, 0 ideas**, and the
+five-line answer above is unchanged.
+
 ## Receipts
 
 Paths under `results/gather_2321_20261208/`: `held_rows.tsv` (29 rows),
-`verdicts.tsv` (2), `transcripts.tsv` (19), `status.tsv` (6), `audit.tsv` (36),
-`verify_2321.tsv` (48 check rows), `charts4320_spec.md`; SHA-256 in
+`verdicts.tsv` (2), `transcripts.tsv` (19), `status.tsv` (6), `audit.tsv` (41 data rows, 42 lines),
+`verify_2321.tsv` (48 check rows, 0 failures at HEAD), `charts4320_spec.md`; SHA-256 in
 `RECEIPTS.sha256` at close. Checker: `scripts/gather_2321_verify.py`.
 
 The fetched bodies are **kept** under `generated/gather2321/`, 16 files about
