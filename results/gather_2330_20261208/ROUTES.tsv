@@ -1,0 +1,43 @@
+route	date_utc	method	outcome	note_row
+https://eksisozluk.com/noita--4727419	2026-12-08	curl (Chrome UA), 40 s	HTTP 403, "ekşi sözlük - lütfen bekleyiniz" challenge page	S2330-9
+https://eksisozluk1923.com/noita	2026-12-08	curl	HTTP 403, same challenge	S2330-9
+https://eksisozluk111.com/noita	2026-12-08	curl	HTTP 403, same challenge	S2330-9
+https://eksisozluk.com.tr/noita--4727419	2026-12-08	curl	HTTP 403, same challenge	S2330-9
+https://r.jina.ai/https://eksisozluk.com/noita--4727419	2026-12-08	reader proxy, 90 s	200 but body is the challenge: "Verification successful. Waiting for eksisozluk.com to respond"; no post text	S2330-9
+http://archive.org/wayback/available?url=eksisozluk.com/noita	2026-12-08	Wayback availability API	archived_snapshots {} (no capture)	S2330-9
+http://web.archive.org/cdx/search/cdx?url=eksisozluk.com/noita*	2026-12-08	Wayback CDX	"Internet Archive: Temporarily Offline" (service down)	S2330-9
+https://forum.donanimarsivi.com/konu/esi-benzeri-gorulmemis-oyun-noita.271141/	2026-12-08	curl	HTTP 403 Cloudflare "Just a moment..."	S2330-10
+https://r.jina.ai/https://forum.donanimarsivi.com/konu/esi-benzeri-gorulmemis-oyun-noita.271141/	2026-12-08	reader proxy	200 but body is "Performing security verification"	S2330-10
+https://forum.strategyturk.com/threads/noita.17697/	2026-12-08	curl	HTTP 403 Cloudflare	S2330-11
+https://r.jina.ai/https://forum.strategyturk.com/threads/noita.17697/	2026-12-08	reader proxy	200 but body is "Performing security verification"	S2330-11
+https://www.technopat.net/sosyal/ara/search (POST)	2026-12-08	POST with guest _xfToken	HTTP 403 Cloudflare (token page itself 403)	S2330-6
+https://www.technopat.net/sosyal/search/?q=noita	2026-12-08	curl	200, XenForo search form only, no rows	S2330-6
+https://forum.donanimhaber.com/arama?q=noita	2026-12-08	curl	404	S2330-7
+https://forum.donanimhaber.com/search?q=noita	2026-12-08	curl	404	S2330-7
+https://forum.donanimhaber.com/a/ara?q=noita	2026-12-08	curl	404	S2330-7
+https://forum.outerspace.com.br/search.php?do=process&query=noita	2026-12-08	curl	HTTP 403 Cloudflare	S2330-19
+https://forum.adrenaline.com.br/search/?q=noita	2026-12-08	curl	HTTP 403 Cloudflare "Attention Required!"	S2330-18
+https://www.clubedohardware.com.br/search/?q=noita	2026-12-08	curl	HTTP 403 Cloudflare	S2330-27
+https://www.gamevicio.com/forum/	2026-12-08	curl	404	S2330-17
+https://www.gamevicio.com/forums/	2026-12-08	curl	404	S2330-17
+https://www.gamevicio.com/comunidade/	2026-12-08	curl	404	S2330-17
+https://forum.jogos.uol.com.br/noita	2026-12-08	curl	TLS error: certificate does not match host (host no longer exists)	S2330-20
+https://www.reddit.com/r/noita/search.json?q=olhos&restrict_sr=1	2026-12-08	curl	HTTP 403 "blocked"	S2330-25
+https://tr.wikipedia.org/wiki/Noita	2026-12-08	curl	404 (redlink); API allpages prefix Noita -> NoitaminA only	S2330-15
+https://pt.wikipedia.org/wiki/Noita	2026-12-08	curl	404; API allpages prefix Noita -> Noitada and album pages only	S2330-16
+https://noita.fandom.com/pt-br/api.php	2026-12-08	MediaWiki API	404 (no pt-br wiki exists)	S2330-16
+https://noita.fandom.com/pt/api.php	2026-12-08	MediaWiki API	404	S2330-16
+https://noita.wiki.gg/tr/wiki/Eye_Messages	2026-12-08	curl	HTTP 403 (Cloudflare) — not needed, control 2 excludes the TR edition anyway	S2330-16
+https://noita.wiki.gg/pt/wiki/Eye_Messages	2026-12-08	curl	HTTP 403 (Cloudflare)	S2330-16
+https://www.hardware.com.br/search/?q=noita	2026-12-08	curl	404	S2330-27
+https://www.turkmmo.com/?s=noita	2026-12-08	curl	HTTP 403 Cloudflare	S2330-12
+https://r10.net/arama?q=noita	2026-12-08	curl	404	S2330-12
+https://www.oyunfor.com/forum/search?q=noita	2026-12-08	curl	404	S2330-12
+https://www.oyungezer.com.tr/arama/noita	2026-12-08	curl	404	S2330-12
+https://www.bolumsonucanavari.com/arama?q=noita	2026-12-08	curl	404	S2330-12
+https://uludagsozluk.com/k/noita-oyunu/	2026-12-08	curl	404 (no game heading)	S2330-8
+https://uludagsozluk.com/k/nolla-games/	2026-12-08	curl	404	S2330-8
+https://www.tamindir.com/oyun/noita/	2026-12-08	curl	redirects to the Mac-games category; no Noita page	S2330-12
+https://html.duckduckgo.com/html/?q=noita+göz+duvar	2026-12-08	curl	HTTP 202 bot wall	S2330-1
+https://lite.duckduckgo.com/lite/?q=noita+göz+duvar	2026-12-08	curl	HTTP 202 "bots use DuckDuckGo too"	S2330-1
+https://store.steampowered.com/appreviews/881100?json=1&language=turkish	2026-12-08	curl JSON API	302 to the store page; HTML instead of JSON; filterLanguage on the community review page is ignored	S2330-1

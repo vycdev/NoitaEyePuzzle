@@ -1,0 +1,48 @@
+# Receipts — step 2330, lane 1, 2026-12-08/09
+
+Reading step. **No test, solver, fit, statistic, glyph count, render, measurement or program of any kind**
+was run; no arithmetic at 83, 1,027, a window length or a panel count. No Eye input file was read, hashed
+or searched. Nothing was posted, logged in to, contacted, or downloaded that needs a login; no image was
+read and no video watched.
+
+Three files:
+
+- `CLOCK.md` — UTC samples, stage brackets and the reading total.
+- `FETCHED.tsv` — every page whose text fed the note: source row, URL, capture date, bytes, SHA-256
+  (first 16 hex) and read depth.
+- `ROUTES.tsv` — one row per blocked route, with the method and the exact outcome.
+
+The captured pages themselves are **not** committed: they sit under `generated/` (ignored) and are
+deleted after the note is committed, as the step requires. `FETCHED.tsv` is what a later step needs to
+re-open any of them.
+
+## Method notes that belong to a later lane
+
+1. **Steam's `?l=` parameter is a UI language, not a content language.** `?l=turkish` or `?l=brazilian` on
+   a thread URL localises the interface only. Two index hits that look like Turkish and Brazilian threads
+   ("Go in blind or read wiki? :: Noita Genel Tartışmalar", "[BIG SPOILERS] General secrets thread ::
+   Noita Discussões gerais") are English threads under localised chrome. Any future count of "Turkish
+   Steam threads" must read the body, not the URL.
+2. **Steam's discussion search is a real text search and can be used as a negative control.** The same
+   endpoint returns 7 threads for `cipher` while returning zero for twelve Turkish words and eleven
+   Portuguese words; the query is echoed in the HTML (`value="göz"`), so an encoding failure is
+   distinguishable from an empty result set.
+3. **The Steam guide search and the Workshop `Translations` tag are the cheapest census of a language's
+   localisation activity.** `guides/?searchText=guia` returns the Portuguese guides; the `Translations`
+   tag page lists every translation item with its target language in the title. Turkish has one
+   translation and zero guides; Portuguese has two guides and zero translations.
+4. **The Turkish and Brazilian long-form forums are Cloudflare-walled to a plain reader and to
+   `r.jina.ai`.** `forum.donanimarsivi.com`, `forum.strategyturk.com`, `forum.adrenaline.com.br`,
+   `forum.outerspace.com.br` and `www.clubedohardware.com.br` all answer the interstitial; `r.jina.ai`
+   returns the same challenge in markdown. Ekşi Sözlük is walled on four host names and has no Wayback
+   capture (`/available` → `archived_snapshots: {}`).
+5. **Technopat is half-open.** Its thread pages are server-rendered and readable, but its XenForo search
+   is not: `/sosyal/search/?q=` returns the empty form and a POST to `/sosyal/ara/search` with the guest
+   token is met with Cloudflare. Enumerate its threads through a web index, not through the site.
+6. **Donanımhaber's forum search has no public query URL.** Thread pages fetch fine; `/arama`, `/search`
+   and `/a/ara` all 404, and the search UI is scripted. Its Noita mentions are only findable through an
+   external index.
+7. **DuckDuckGo's HTML and Lite endpoints answer a bot wall (`202`) from this host**, and the Steam review
+   JSON API (`appreviews?json=1&language=turkish`) redirects to the store page and returns HTML; the
+   community review page's `filterLanguage=` parameter is ignored, so Steam user reviews are **not** a
+   language-filterable body class here.
