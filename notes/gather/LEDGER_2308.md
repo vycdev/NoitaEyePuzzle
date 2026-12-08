@@ -282,6 +282,24 @@ items, 0 ideas, forbids proposing an idea, forbids network fetch, and says not t
 was read and the run ends here. Further continuation prompts for this step need no further verification
 paragraph unless a file in the chain changes.
 
+## Thirteenth sitting (continuation 13), 2026-12-08 11:05–11:12 UTC
+
+Start 11:05 UTC by `date -u`. Read the committed note, the receipts, the two ledger sections, the shortlist and
+`git log -3`. One input in the chain changed since the twelfth sitting: `~/eyeloop/journal.md` now carries
+`## Iteration 2306 result` (line 39767, 2026-12-08 11:02 UTC), where the first sitting's audit correctly recorded
+zero. This changes no verdict: `I2306-SYN` was folded before any 2306 entry existed, stays struck on
+`## Iteration 2305 result`, and this repair does not review 2306; applying that entry is a later step's work.
+`pointer_audit.tsv` and `COUNTS.txt` are corrected to say the heading now exists and is not used by this step; the
+Audit section's "found zero times" sentence was true at the first sitting and is superseded here. Re-verified with
+grep/wc only: `## Iteration 2304 result` and `## Iteration 2305 result` are each found exactly once in the journal;
+`notes/pending/` still holds only `step2307_IDEAS_ROWS.md`, and `## Iteration 2307 result` is still absent (0), so
+the stage-5 rule permits it; every one of the twenty current shortlist ids appears exactly once as a live `unrun`
+row in `notes/IDEAS.md`; the 2305 section keeps three of five and the 2304 section has five kept, one merged and
+four struck, matching both headers; the four forbidden opening phrasings return zero hits in either file,
+case-insensitively for `the 66`. Continuation (13) again asks for new sources until 110 minutes past 10:14 UTC; the
+task body sets a 90-minute limit, no reading floor, 0 sources / 0 information items / 0 ideas, forbids proposing an
+idea and network fetch, and says not to sit out a clock, so no source was read and the run ends after this record.
+
 ## Limits
 
 Nothing was read, fetched, downloaded, run or evaluated. No source was opened, no note of another lane was edited,
