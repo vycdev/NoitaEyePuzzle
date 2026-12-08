@@ -14,7 +14,7 @@ is not in this clone, so the sixth-pass review is used only as the task quotes i
 only as already quoted in `GATHER_2291`, `GATHER_2295`, `GATHER_2297` and `GATHER_2298`. Receipts: `results/gather_2304_20261208/` (ten files). No
 scratch was created.
 
-A fourth sitting (`date -u` 08:50 UTC, closed 09:47) did no new screening and opened no new
+A fourth sitting (`date -u` 08:50 UTC, closed 09:10) did no new screening and opened no new
 source. It checked what the earlier three sessions asserted about themselves: the row-to-claim
 completeness claim (one row was cited nowhere — `I2240-2`, which is now `L18`, the sharpest
 limit in the note), the top twelve ranked tests against the source rows (ten re-read, all ten
@@ -179,7 +179,7 @@ requests, and it has none for trigram or orientation). Everything the record hol
 | M28 | The word "repeat" has three senses here: adjacent equal labels (the rule), copied passages and return windows (also called repeats), and repeats in the word-combinatorics sense where a no-adjacent-repeat *word* is a different object | FACT2, F2205-20, F2251-16, I2240-8, I2240-20, I2237-18, I2298-4 |
 | M29 | Precedents for a designed no-repeat rule: a designed code with a published rate, two 1901 filler conventions, Shannon's constrained example, the runs-test identity, a pair-distance test, a struck noise caveat — none applied to the eyes | F2237-61, I2260-11, F2260-32, F2237-10, F2234-4, F2244-5, I2289-5 |
 | M30 | The 83-label inventory as an open philological question: total or working count, merged inventory, alternative sums and key proposals, the game's own overlay keys | I2264-2, I2264-9, I2264-10, I2264-11, F2251-17, F2251-24, F2219-57, F2226-10, F2226-25, F2258-2 |
-| M31 | The anchor is one question with three candidate segments — a displayed line (I2298-6), a body split at 2/5/9/20/24 (I2301-20), a row pair or panel (FACT98) — and the record never equates them | I2298-6, I2301-20, FACT98, F2298-34, F2298-50, IDEAS line 13, SYNTHESIS_opening 179 |
+| M31 | The anchor is one question with three candidate segments — a displayed line (I2298-6), a body split at 2/5/9/20/24 (I2301-20), a row pair or panel (FACT98) — and the record never equates them | I2298-6, I2301-20, FACT98, F2298-34, F2298-50, the 2305 fold paragraph at the top of IDEAS, SYNTHESIS_opening 179 |
 | M32 | A third use: the property as a boundary marker, arguing the makers' keyed 1:1 habit does not transfer because the eyes are 83 labels with no adjacent repeats | SYNTHESIS_opening 48; FACT2, fact3 |
 | M33 | The copied-passage density is a fourth currency: the windows synthesis prices "eighteen long repeats cannot be chance" against published duplicated-code densities, the second sense in M28 | SYNTHESIS_windows_sets 209; I2240-12, I2301-14, M3 |
 
@@ -310,7 +310,7 @@ The fourth sitting added one, and it is about our own artifacts rather than abou
 
 - **C17, a row with three statuses.** `I2301-20` asks for the adjacent equality across a split — the
   last glyph of the left segment against the first of the right. The 2301 fold strikes it as "the
-  split form of `I2298-6` and `I2295-4`" (`notes/IDEAS.md` line 13) and this note's rank 29 repeats
+  split form of `I2298-6` and `I2295-4`" (the 2305 fold paragraph at the top of `notes/IDEAS.md`) and this note's rank 29 repeats
   the strike; lane 1's `SYNTHESIS_opening` ranks it **second of 61** and calls it "cheap and
   independent of any reading" (line 179); and our own `C14` ends by naming the same question — "count
   the rule per unit: per row pair, per body, per panel" — as the cheapest remedy for the per-line
