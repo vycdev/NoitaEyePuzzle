@@ -167,7 +167,9 @@ instead of opening anything new. No network request was made.
    East/West ladder, the Waite sentence, the Korean ASCII string, the Finnish doubles rate) and one
    test needs a fresh cell read from an image or a second transcript.
 4. **What can start:** sitting 1 is fully ready today (six tests, about 4.5 h) and sitting 6 is fully
-   ready (one corpus recount, 2–3 h); the other sittings each wait on at least one quoted figure.
+   ready (one corpus recount, 2–3 h); of the rest, sitting 4 (15 min) and sitting 2 (about 2.8 h)
+   can also run today, because their only shortfall is a figure the quoting row prints in full, while
+   sitting 3 waits on one cell read and sitting 5 on the image rule.
 5. **What comes next:** the owner's choice of sitting; sitting 1 is the only multi-test sitting that
    needs no fetch, image or owner decision, and the cheapest single entry remains `I2294-2` at 10 min.
 
