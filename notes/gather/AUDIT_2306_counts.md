@@ -2,7 +2,8 @@
 
 Lane 3, step 2306, five sittings. Clock: `date -u` start **2026-12-08 09:05:12 UTC**, first close **09:44 UTC**;
 continuation sitting **09:47–10:02 UTC**; third sitting **10:02–10:16 UTC**; fourth sitting **10:20–10:31 UTC**;
-fifth sitting **10:32–10:47 UTC**, final close **10:47 UTC** (102 minutes of the two-hour limit). Audit
+fifth sitting **10:32–10:47 UTC**; sixth (continuation 6) **10:48–10:55 UTC**, verification only — registers re-counted
+(184 ids, 72 ranks), pushed state and receipts confirmed, nothing else changed — final close **10:55 UTC** (110 minutes of the two-hour limit). Audit
 and record repair only: no network fetch, no test, no formula evaluated, no arithmetic
 at 83, 1,027, the window lengths or the panel counts, no research code written or run, no Eye input read
 or hashed. Receipts: `results/gather_2306_20261208/`.
@@ -17,6 +18,14 @@ journal (below). The fourth sitting, after re-reading the task and `~/eyeloop/RE
 that the lane has no unvisited source and spent its time on a register-versus-prose check, which found one
 further record defect (corrections item 11). No scratch exists above 1 GiB; the two untracked `generated/`
 folders are earlier steps' work and were left untouched.
+
+The sixth sitting did no reading either: `notes/pending/step2306_IDEAS_ROWS.md` no longer exists because
+lane 1 folded it and struck its one record row (`I2306-SYN`, `notes/IDEAS.md`), so stage 6 has nothing left
+to write; the synthesis already carries its `## Corrections (step 2306, 2026-12-08)` section with items 1–12;
+and the receipt row counts reproduce from the files themselves (184 unique ids in `acceptance.tsv` with a
+verdict on every one, 72 unique ranks in `ranking_delta.tsv`, the four registry blocks and thirteen
+contradiction verdicts in `registries.tsv`, nineteen count rows plus the pair checks in `counts_units.tsv`).
+It changed nothing but this clock line.
 
 ## Answer
 
