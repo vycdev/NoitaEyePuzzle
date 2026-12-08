@@ -42,8 +42,9 @@ surviving tuple and its distinct-value count. No list of members is printed.
 > 조합은 하나뿐 (`alt1.py`)."
 
 ("Of 120 direction numberings × 36 reading orders = 4,320 combinations, exactly
-one yields a gapless 0–82.") The member list lives in `alt1.py`, which is not in
-the repository tree read here; the log prints no list.
+one yields a gapless 0–82.") The log prints no list. Session 5 found the cited
+script at `noita/scripts/alt1.py` (774 bytes) in the same repository; it runs the
+120 × 6 × 6 nest and prints only its ten best tuples, so it too prints no list.
 
 **codewarrior0, `Analytical Overview`** (S2205-32 / S2245-52; read 2026-12-08):
 > "There are other ways to order the eyes in each triangle. Out of 36 possible
@@ -76,5 +77,15 @@ generator, not a transcription; it is left unevaluated here (see `status.tsv`).
 A map from chart to distinct-value count could be produced from any of three
 starting points, none of them evaluated here: (i) the repository's committed
 grouping; (ii) Toboter's script, which embeds the nine messages inline and can
-be run without any external data file; (iii) the Korean log's `alt1.py`, which is
-not in the tree read here.
+be run without any external data file; (iii) the Korean log's `alt1.py`, read
+whole on 2026-12-08, which is the same 120 × 6 × 6 nest in three nested loops but takes
+its triangle table from `data/tri.json` (built by `tri.py` from the nine
+messages, i.e. a digit-derived input not made here).
+
+**Toboter's Progress document** (S2205-3 / S2208-29; whole txt export read
+2026-12-08, 21,059 bytes, 322 lines, dated 28.12.2025) states the same result in
+words and prints no census: "Bruteforcing every possible reading order with any
+possible numbering; (User: Toboter, Result: only the reading order and numbering
+in the Noita Eye Glyph Messages doc produces contiguous trigram values)". A whole
+tree scan of that repository (S2219-19) finds no committed output file of charts
+either; its order code writes nothing to disk.

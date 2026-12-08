@@ -71,6 +71,14 @@ def main() -> int:
         "S2219-19": [("toboter.py", "S2219-19")],
         "S2205-17": [("lymm_orders.md", "S2205-17")],
         "S2205-18": [("lymm_trigrams.md", "S2205-18")],
+        # session 5: the Progress document itself, a body the record holds by id
+        # (S2205-3 / S2208-29) but had only quoted second-hand.
+        "S2205-3": [("toboter_progress.txt", "S2205-3")],
+        # session 5: the Korean log's cited script tree (held source S2248-2).
+        "S2248-2alt": [("k_alt1.py", "S2248-2")],
+        "S2248-2tri": [("k_tri.py", "S2248-2")],
+        # session 5: the directory sheet the record holds as S2211-50.
+        "S2211-50": [("emerald.csv", "S2211-50")],
     }
     cached = {}
     for k, v in bodies.items():

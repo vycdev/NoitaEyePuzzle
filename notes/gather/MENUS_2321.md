@@ -7,10 +7,12 @@ clock); first session 17:05:09 → 17:20; this continuation session started
 **17:23:11**, re-fetched the bodies at 17:24:50, re-read the two Lymm wiki pages
 at **17:39**, and closed at **17:48**; a third session opened **17:50:31** and
 closed at **18:02** without fetching any body; a fourth session verified at
-**18:03–18:12**, also without fetching. Step wall clock **68 minutes**, inside
-the two-hour limit. Reading stopped because no body left in the task's
-allowlist carries either menu (see the continuation sections), and the lane's
-next delta sweep is not due until 2026-12-11 06:58 UTC.
+**18:03–18:12**, also without fetching; a fifth session ran **18:12:53 →
+18:32** and did fetch the three references the record itself left unread (the
+Progress document and the two repositories already held by id). Step wall
+clock **88 minutes**, inside the two-hour limit. Reading stopped when those
+three were read whole and none prints either menu; the lane's next delta sweep
+is not due until 2026-12-11 06:58 UTC.
 
 ## Answer (five lines)
 
@@ -26,10 +28,10 @@ next delta sweep is not due until 2026-12-11 06:58 UTC.
    Lymm and the Korean log print "36", "six of 36 schemes fit" and
    "120 × 36 = 4,320"; the Korean §4 table prints six named alternatives,
    which are not the 36-order menu.
-4. **Twenty-five accepted rows were collected verbatim and all 25 grep on their
-   own source line; nine transcript rows verify verbatim** after one correction
-   (the Korean △ bullet had lost a "+2"). The step added **zero** new sources,
-   **one** information item and **zero** ideas.
+4. **Twenty-nine accepted rows were collected verbatim and all 29 grep on their
+   own source line; seventeen transcript rows verify verbatim** after one
+   correction (the Korean △ bullet had lost a "+2"). The step added **zero** new
+   sources, **four** information items and **zero** ideas.
 5. **Both statuses remain quote-only but are buildable at a stated, still
    unevaluated cost**; the "read later" branch of sitting 7 is closed for every
    body named in the task and for the two wiki pages the record holds.
@@ -123,7 +125,7 @@ re-check caught the dropped "+2" and `transcripts.tsv` now carries the body's
 text with the correction dated. It matters because that sentence fixes which
 three eyes each triangle uses, i.e. the input the 36 orders permute.
 
-**One information item** (the step's only new fact, from a section not
+**One information item at that point** (from a section not
 summarised in the record): the Korean log's triangle index arithmetic —
 down-pointing triangles take upper-row *g* and *g+1* plus lower-row *g*;
 up-pointing triangles take lower-row *g+1* and *g+2* plus upper-row *g+2*. No
@@ -254,7 +256,7 @@ The session spent its time on the record instead and produced two changes:
    now recorded as `kept`, with the reason.
 
 Neither change is a new source, a new fact about the eyes, or an idea: the
-step's count stands at **0 new sources, 1 information item** (the triangle index
+step's count then stood at **0 new sources, 1 information item** (the triangle index
 arithmetic from continuation 1) and **0 ideas**. No menu row was added; both
 statuses are unchanged from Stage 5, and the lane-2 docket line gains only the
 six-row coincidence.
@@ -289,24 +291,105 @@ words "reading order" never appear.
 
 So the scan produced a negative and no rows: it strengthens Stages 2–4 without
 adding a source, a fact about the eyes, or an idea. The step's count is
-unchanged at **0 new sources, 1 information item, 0 ideas**, and both statuses
+then unchanged at **0 new sources, 1 information item, 0 ideas**, and both statuses
 stand as printed in Stage 5.
+
+## The fifth session: the four references the record itself left unread
+
+The earlier sessions stopped because stage 3's allowlist named four bodies. But
+the record's own notes name four places it had never opened whole, and those
+are what the continuation was for: `GATHER_2245.md:918` says "the bytes behind
+two claims were not read: the 'Progress Document' and the 'Emerald Tablet'",
+`GATHER_2248.md` says the Korean log's cited `alt1.py` "is not in the tree read
+here", and Toboter's repository was read only as a script plus commit list. All
+four are **held sources by id** (`S2205-3`/`S2208-29`, `S2248-2`, `S2219-19`),
+so reading them is not a new source under the task's counting rule.
+
+- **Toboter's Progress document** — public `export?format=txt`, 21,059 bytes,
+  322 lines, "Date: 28.12.2025". It is a bulleted collection of findings, not a
+  table: **zero tab characters, no permutation row, no chart name**. Its two
+  ordering statements are now transcribed (txt lines 29 and 116): "There is no
+  possible reading order of the trigrams that leads to either fewer trigrams or
+  in general contiguous values of used trigrams", and, in the failed-attempts
+  list, "Bruteforcing every possible reading order with any possible numbering;
+  (User: Toboter, Result: only the reading order and numbering in the Noita Eye
+  Glyph Messages doc produces contiguous trigram values)". Neither prints a
+  definition list; the second is the 4,320-wide claim stated in words.
+- **Toboter's repository** (`S2219-19`) — the whole tree (GitHub trees API,
+  300-odd entries) holds no output file of orders or charts. `eyeOrder.py`
+  prints per-direction frequencies and computes triangle membership, and
+  `eyeGlyphsTri.py` imports `permutations` but never calls it. `transcript.txt`
+  is a base85 blob; it was not decoded (decoding could be a digit read and this
+  step has no use for it).
+- **The Emerald Tablet directory** (`S2211-50`, the sheet `GATHER_2245.md:918`
+  also flagged unread) — whole CSV export, 85 rows. It lists no document that
+  prints either menu: the nearest entries are row 28, "Raw Eye Messages Data /
+  Interleaved Trigrams tab represents the accepted reading order" (a data sheet
+  of the accepted order), row 34, the bruteforce script already held, and row
+  37, "Noita Eye Data Experimenter / A tool to test different permutations of
+  trigrams featuring various data displays" (a tool, not a list).
+- **The Korean repository** (`S2248-2`) — `noita/scripts/alt1.py` **does exist**
+  (774 bytes), though the record said the cited script was not in the tree read
+  there. It is the 4,320 enumerator in a three-loop nest:
+  `for lab in itertools.permutations(range(5)): for pd in P3: for pu in P3:`
+  with `P3=list(itertools.permutations(range(3)))`, and it prints only
+  `labelings/orders with max<=90:` plus the ten best tuples. `perm.py` prints the
+  eight best of the 36 `pd × pu` pairs; `tri.py` prints triangle membership and
+  writes `data/tri.json`. None prints the 36-order menu or a 4,320-row census.
+
+**Four accepted rows were missing** from `held_rows.tsv` although
+`verdicts.tsv` already cited one of them: `F2205-13` (the six intra-trigram
+modes as an enum `abc, acb, bac, bca, cab, cba`), `F2205-17` (the five
+direction positions and the order they are stored in), `F2205-19` (the
+canonical message ordering found by reverse engineering) and `F2248-31` (the
+Chinese 0–4 numbering, published 2021-03-12). These are the definitions behind
+the 120 numberings and the six modes. `held_rows.tsv` is now **29 rows**, all
+29 grepping on their own line; the "cited but uncollected" inconsistency in
+stage 1 is closed.
+
+**Information items (four).** (i) The Progress document's failed-attempt
+bullet 116, which states the 4,320-wide brute force in the community's own
+words and is not paraphrased anywhere in the record. (ii) `alt1.py`'s presence
+and exact enumeration in the Korean repository. (iii) The directory's three
+nearest entries, which show the community's own index contains no order menu
+and points instead at a data sheet, the script and a tool. (iv) `tri.py`'s comment
+`# down-pointing: t[g],t[g+1],b[g] ; up-pointing: b[g+1],b[g+2],t[g+2]`, an
+independent statement of the index arithmetic already counted in session 1.
+No idea: none of this forces a prediction about the published glyphs.
+
+**What it changes.** T3's build recipe can now name a **published enumerator**:
+`alt1.py` is exactly the 120 × 6 × 6 loop the recipe described, so the "write
+the ~20-line enumerator" line is now "reuse `alt1.py`". What remains unevaluated
+is the triangle table it reads (`data/tri.json`, which `tri.py` builds from the
+nine messages): that is a digit-derived build and is not made here. T4 is
+unchanged: its 36 orders are the `pd × pu` half of the same loop, and `perm.py`
+already ranks them — still no printed definitions.
+
+**Network.** Beyond the six URLs of the earlier sessions (the four named bodies
+and two held wiki pages), session 5 opened three further references, all held by
+id: `docs.google.com` (the Progress document export `S2205-3` and the directory
+sheet `S2211-50`), `api.github.com` and `raw.githubusercontent.com` (the two
+held repositories `S2219-19` and `S2248-2`). No archive paging, no account, no
+login, no post, no image.
 
 ## Receipts
 
-Paths under `results/gather_2321_20261208/`: `held_rows.tsv` (25 rows),
-`verdicts.tsv` (2), `transcripts.tsv` (9), `status.tsv` (4), `audit.tsv` (23),
-`verify_2321.tsv` (34 check rows), `charts4320_spec.md`; SHA-256 in
+Paths under `results/gather_2321_20261208/`: `held_rows.tsv` (29 rows),
+`verdicts.tsv` (2), `transcripts.tsv` (17), `status.tsv` (5), `audit.tsv` (31),
+`verify_2321.tsv` (46 check rows), `charts4320_spec.md`; SHA-256 in
 `RECEIPTS.sha256` at close. Checker: `scripts/gather_2321_verify.py`.
 
-The six fetched bodies are **kept** under ignored `generated/gather2321/`
-(seven files including the raw wiki JSON, about 222 KB, well under the 1 GiB
-scratch limit) so that the verbatim check can be re-run exactly:
+The fetched bodies are **kept** under `generated/gather2321/`, 16 files about
+324 KB (session 5 added the Progress export, the directory CSV, two repository
+trees and five script/text files), well under the 1 GiB scratch limit, so that
+the verbatim check can be re-run exactly. The directory was untracked but not
+ignored when session 5 checked; a `.gitignore` line for it is added in this
+commit.
 `wiki.wikitext` 70d19286…, `toboter.py` 6bb634ca…, `korean.md` c9c29a34…,
 `cw0.txt` 8ba36129…, `lymm_orders.md` d202f3a7…, `lymm_trigrams.md` 5a1835e4….
-Re-running `python3 scripts/gather_2321_verify.py` reproduces 33 rows, 0
-failures; with the cache deleted it would still verify 25/25 held rows and would
-report the transcript stage as `NO-BODY-CACHE`.
+Re-running `python3 scripts/gather_2321_verify.py` reproduces **46 rows, 0
+failures**; with the cache deleted it would still verify 29/29 held rows and
+would report every transcript row as `NO-BODY-CACHE`.
 
 The mandated `notes/pending/step2321_IDEAS_ROWS.md` was written by the first
 session (no Tier 1 rows; two-sentence summary) and cleared upstream by step
