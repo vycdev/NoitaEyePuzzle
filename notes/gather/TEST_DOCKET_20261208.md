@@ -222,3 +222,13 @@ every `I`/`F` table row, 23 ids) and compared with the docket's 41 canonical and
 intersection is empty, so no docket row rides on a ledger-struck id, and 2308's eight status changes
 (`I2304-2/-3/-6/-9` struck, `I2304-10` merged, `I2305-3/-4` struck, `I2306-SYN` void) name no docket
 row. No test, count or formula was run, and nothing readable appeared because nothing was run.
+
+A ninth continuation (`date -u` 11:21–11:24 UTC) opened no source and changed no row. It re-ran the
+four Stage-5 checks from the committed receipts as an independent closing pass, and they pass: all
+40 docket ids appear in at least one of the three sibling notes; the four current cross-note phrases
+grow exactly one hit each and the one vanished phrase zero (as `C17` records); all 40 cost cells name
+an owner; and the 2306 struck list (fourteen ids) and the opening's corrections union (37 rows, 36
+distinct ids across `status_corrections.tsv`, `_pass3.tsv` and `_pass4.tsv`) intersect the docket's
+40 ids in zero places. The docket and the 2304 repair are therefore closed as they stand: 242 ranked
+entries, 255 named ids, 40 docketed, six sittings for the top twenty, seventeen unsettled
+contradictions or limits, zero sources, zero information items and no live idea.
