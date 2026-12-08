@@ -21,7 +21,7 @@ Tier 1 rows (SIGNAL / NOTHING / UNCLEAR plus one numerical line):
 | Discord export completeness | The committed export may hold unlogged bodies | tree listing, 96 stubs parsed, each channel id screened over `notes/` | NOTHING (record coverage) | 49 text bodies all held, 47 stubs with `messages: 0`, 2 attachments read as label lists |
 | Release timing (Steam feed) | The eyes' arrival can be dated against the 1.0 announcement | read the public announcement feed for app 881100 and compare stamps | NOTHING readable; a making-side fact | manifest 16:59:04Z, `Noita 1.0 - Out Now` 17:20:53Z under `petri.purho`; wording generic |
 | WAK diff at the eye manifest (community thread) | The eye patch can be isolated in the manifest diff | read the lab's chronology audit quoting the thread | NOTHING readable; a making-side fact | 1,402 added / 145 removed / 980 changed, so the diff does not isolate the eyes |
-| Copied-opening bound (new idea, I2300-4) | The shared openings need a plaintext pair with a long common run | compare the quoted 24- and 20-glyph openings with the game's best related pair (17, and 18 across 36 pairs) | NOTHING tested; a gate for readings | 24 > 18, so no in-game related pair can fill the openings |
+| Copied-opening bound (new idea, I2300-4) | The shared openings need a plaintext pair with a long common run | compare the quoted 24- and 20-glyph openings with the game's best related pair (17, and 18 across 36 pairs) | NOTHING tested; a gate for readings | quoted openings 24/20 glyphs against a quoted best in-game match of 18; no in-game pair can fill them |
 
 No idea was tested; no arithmetic was run at the eyes' parameters. Full report:
 `notes/gather/GATHER_2300.md`. Receipts: `results/gather_2300_20261208/`.
