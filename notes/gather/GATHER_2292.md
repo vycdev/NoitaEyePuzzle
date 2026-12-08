@@ -681,8 +681,9 @@ I2292-8 as the reading that would defeat a purely shape-based test, and I2292-9 
    defeat a purely shape-based test: one sign can stand for two letters at once (polyphony), and a sign's second
    meaning can be signalled by a dot on the *previous* sign, inserted inconsistently or not visible. So the head's
    labels are expected to be absent from the bodies by good practice, and their recurrence, if it comes, is a mark
-   either of carelessness or of a header that is running text; one count of their body frequencies separates the
-   cases.
+   either of carelessness or of a header that is running text — or of a clerk importing signs from a second table,
+   which a 2024 study of Mary Stuart's letters documents at the scale of "thousands of cross-cipher errors"; one
+   count of their body frequencies separates the cases.
 5. Next: on the published positions only, count whether the first glyph (label 66) and the labels of the shared
    2-, 5-, 9-, 20- and 24-length runs occur outside the heads at all, and if they do, whether their counts look
    like an ordinary letter's share or like a rotated partner pair; separately note whether the head's signs are
