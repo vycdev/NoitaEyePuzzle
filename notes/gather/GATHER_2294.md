@@ -33,6 +33,15 @@ refinements of F2288-25/-27, and add no statement the record lacks. One **new re
 the ledger, cited by the `symbol` body, does yield a label-numbering fact (F2294-12). The close-out
 recommendation is unchanged and firmer.
 
+**Continuation 2 (01:32–02:05 UTC).** The ledger is still at revision `30e08d0b` with no new commit, so
+the screen is final. The unread remainder is therefore not in the ledger but in the **reference corpus
+the ledger cites**: mvelzel's public `docs/` directory holds 83 dated reports and the record holds
+almost none of them. Six new bodies were read in full and counted: four close static header-collation
+interfaces (orbit/no-repeat channel, trie syndrome, codebook rank, group-element relabeling), one
+closes the header-ordered necklace cut and shows all nine tapes primitive and borderless, and one
+gives the odd-East headers' equality with three Wall Message punctuation counts. Three statements
+(F2294-13…-15) and one idea were accepted. The ledger line still closes; the outside corpus does not.
+
 ## Stage 0 — the exact unread screen: 58 by receipts, 42 never read
 
 Inputs (all in `results/gather_2291_20261208/`): `ledger_index.tsv` (224 dated slugs, 224 rows),
@@ -244,11 +253,12 @@ nonspace glyphs of another, the expanded dictionary matches 16/18, F2142-8);
 punctuation marks, never E with either). The true new-body count is therefore **38**, not 42, and
 none of these four contributes an item.
 
-**Most promising reference met, not fetched:** none. Every linked sub-body that carries the detail
+**Most promising reference met, not fetched:** none *within the ledger*. Every linked sub-body that carries the detail
 (`repeat-logic/REPORT.md`, `edit-bound/REPORT.md`) belongs to a report already held, and the one
 reference the record does not hold — the lab's `research-notes.md` — repeats the report's method, not
 a new claim. I read the two `repeat-*` sub-bodies because the parent's six-row table mixed two
-quantities.
+quantities. **Outside the ledger** the second-batch receipt and its neighbours in the same public
+repository were still unread; that corpus is opened in continuation 2 below.
 
 ### Continuation: the last commit's sub-files, the live revision, and one outside reference
 
@@ -293,6 +303,60 @@ band order, and the 79/38 homophone bounds. It adds nothing, which is the expect
 body.
 
 
+### Continuation 2 (01:32–02:05): the reference corpus the ledger cites is not exhausted
+
+Two record checks first. The live ledger is unchanged: `data.js` still reports revision
+`30e08d0baf842d5b380d37438573293ae7faf917`, and the repository's commits page shows the same newest
+commit, so no ledger body has appeared since 4 December and the 58-slug screen stands as written. But
+the earlier sessions left one fetched-but-unread receipt (`sixteenth-second-batch-results`) and had
+not looked at the corpus it belongs to: mvelzel's `docs/` directory in the same public GitHub
+repository holds **83 dated reports**, and a title grep of the record shows that nearly none of the
+"wide"/"nth wide" series is held (no note contains `fifty-eighth-header-orbit`,
+`fifty-ninth-header-trie`, `fifty-seventh-header-order`, `fifty-first-alphabet-warmup`,
+`seventy-fifth-header-context-order` or `eighteenth-wide-anchor`). The *ledger* is read out; the
+community reference corpus it points at is not.
+
+Eight bodies were read in full here plus five checked for coverage. The control rule was applied
+first: **none uses our 18 windows.** Their registries are the lab's trie contexts (`first-gap28`,
+`first-gap30`, `first-cross`, `first-cross-late`, `last-west4`, `last-east3/5`), the lab's trie
+depths 2/24/5/9/20 (which our record already holds from `COUNTFIELD_20261126` and
+`FRAMEIND_20261126`), and the nine first-glyph values. The common shape of the counted bodies is that
+the factoradic marker/header is a real order but **not a static global key**:
+
+- `fifty-eighth`: the header-orbit design cannot pick an `S6` coordinate — coordinates 0 (centre) and 5
+  (newline) are identical on training and differ only on the holdout — and the marker-ordered
+  conditional no-repeat channel gives 1/82 on holdout (inverse-header selected) with matched tails
+  .840875698 and .581545695.
+- `fifty-ninth`: no shared trie node has a unique header or inverse-header collation (depth 2: 9/7
+  distinct, 24: 3/3, 5: 6/5, 9: 4/4, 20: 3/3), so the traversal is non-identifying before any body score.
+- `fifty-seventh`: marker→visible-codebook omission count gives 62/85 holdout with tail .010285 (misses
+  its .01 gate), and its perfect East 5 cell is a bucket artefact (East 5 constant zero, East 4 only
+  `{0,5}`); the bijective rerank gives 1/85, tail .538495.
+- `seventy-fifth`: no source, target or relative header element can be the complete relabeling for the
+  five registered cross-panel contexts, invariant under every renaming of the 83 labels; the
+  contradictions are forced paths of seven and four vertices against header orders of five and two.
+- `sixteenth-second-batch`: no outer-`S6` renderer action is syntactically exact on P; no header
+  ordering or direction puts any tape at its canonical necklace cut; no `GF(125)` representation makes
+  the seven repeated contexts Möbius; and **all nine tapes are primitive and borderless**.
+
+The one statement about an opening is the Wall Messages correspondence in
+`wall-message-ground-truth-and-header-results` (2026-07-27): the odd-East first glyphs **50, 63, 33**
+equal the Wall corpus's 50 periods, 63 `you`-tokens (61 literal plus two grammatical omissions) and 33
+question marks, the three panels whose full sums are 40×101, 56×101 and 45×101. The source itself
+calls the match unpromoted (the 63 needs editorial repair, no held-out consequence), and the full
+Wall-keyed substitution fails (42 distinct outputs; 2/6 `THAT WHICH` signatures kept), so the usable
+content is the count coincidence, not the `AND CREATED GOD` phrase.
+
+Five further bodies were read and **not counted**: `eighteenth-wide-anchor-record-horizon` and
+`eighteenth-gap-anchor-label-results` restate the 75/81/48 → 27/77/33 anchor relation already recorded
+in `INVESTIGATION_LOG.md` (2026-10-01) and add only null tails; `thirty-seventh-terminal-repeat-record`
+is a post-hoc row-2 pointer (W3 34 + 29 = E3 63, E3 63 + 13 = W2 76) at conditional 1/96;
+`sixty-third-header-packet-cardinality` is a formula recognised after seeing three counts (1/6
+assignment); `fifty-second-swap-or-not` and `compiled-eye-atlas` are a cipher-family and an engine
+negative; `twenty-sixth-358-weighted-alignment` (4/263, tail .3918) and `rune-font-window-screen`
+(240 glyphs, 318 decks, best 5/1/0) are window-family negatives whose best rows are the known
+swap-front artefact. None changes a fact the record counts.
+
 ### Held-body cross-check for stages 2–4
 
 To answer "does any of it change a fact we already count?", eight of the held reports were re-read in
@@ -336,6 +400,15 @@ dates are the first-add dates in `ledger_index.tsv` (2288's dates differ by a da
 | S2294-61 | [mvelzel, *Sixteenth wide horizon — exceptional structures before depth*](https://raw.githubusercontent.com/mvelzel/eye-vibe/0ba8ca9ed4660d74f68abafa3e4743935222e885/docs/sixteenth-wide-exceptional-structures-horizon-2026-07-24.md) | 2026-07-24 | 31-ray projective inventory of the 82 nonzero labels (17×2, 8×3, 6×4; 42 missing); `P1(F25)` 26; S6 outer action; all four first-batch consumers and three second-batch consumers close | **new, counted** |
 | S2294-62…-70 | the nine sub-files of held reports read in the continuation (`symbol`, `space`, `play`, `ENDING-FOLLOWUP`, `ZIPPER-READ`, `SEAM`, `CUTOFFS`, `BLIND-NULL`, 28-window `research-notes`) | 2026-12-02…-12-04 | four were full bodies at 2288 (S2288-27); five are plans, method or robustness detail of F2288-25/-27 | **held / detail, not counted** |
 
+| S2294-71 | [mvelzel, *Sixteenth wide horizon — second batch results*](https://raw.githubusercontent.com/mvelzel/eye-vibe/0ba8ca9ed4660d74f68abafa3e4743935222e885/docs/sixteenth-second-batch-results-2026-07-24.md) | 2026-07-24 | three consumers close (outer-`S6` renderer, header necklace cuts, `GF(125)` Möbius); all nine tapes primitive and borderless; per-panel least rotations and Duval counts | **new, counted** |
+| S2294-72 | [mvelzel, *Fifty-eighth pass — header orbit and conditional no-repeat ranks*](https://raw.githubusercontent.com/mvelzel/eye-vibe/0ba8ca9ed4660d74f68abafa3e4743935222e885/docs/fifty-eighth-header-orbit-no-repeat-results-2026-07-26.md) | 2026-07-26 | header orbit cannot select an `S6` coordinate (0 and 5 identical on training); marker-ordered no-repeat channel 1/82 holdout, tails .8409/.5815 | **new, counted** |
+| S2294-73 | [mvelzel, *Fifty-ninth pass — header-ordered trie syndrome*](https://raw.githubusercontent.com/mvelzel/eye-vibe/0ba8ca9ed4660d74f68abafa3e4743935222e885/docs/fifty-ninth-header-trie-syndrome-results-2026-07-26.md) | 2026-07-26 | no shared trie node has a unique header collation (9/7, 3/3, 6/5, 4/4, 3/3); traversal non-identifying | **new, counted** |
+| S2294-74 | [mvelzel, *Fifty-seventh pass — header-ordered codebook boundary*](https://raw.githubusercontent.com/mvelzel/eye-vibe/0ba8ca9ed4660d74f68abafa3e4743935222e885/docs/fifty-seventh-header-order-ideal-results-2026-07-26.md) | 2026-07-26 | omission count 62/85, tail .010285 (bucket artefact at East 5); rerank 1/85, tail .538495 | **new, counted** |
+| S2294-75 | [mvelzel, *Seventy-fifth pass — header/context finite order*](https://raw.githubusercontent.com/mvelzel/eye-vibe/0ba8ca9ed4660d74f68abafa3e4743935222e885/docs/seventy-fifth-header-context-order-results-2026-07-27.md) | 2026-07-27 | no source/target/relative header element is the complete relabeling for five contexts; seven- and four-vertex forced paths against orders five and two | **new, counted** |
+| S2294-76 | [mvelzel, *Wall Messages — asset ground truth and Eye-header audit*](https://raw.githubusercontent.com/mvelzel/eye-vibe/0ba8ca9ed4660d74f68abafa3e4743935222e885/docs/wall-message-ground-truth-and-header-results-2026-07-27.md) | 2026-07-27 | 50 periods / 63 `you` / 33 question marks equal E1/E3/E5 first glyphs; full Wall-keyed substitution fails (42 outputs, 2/6 signatures); 29-symbol 4×4 rune bijection | **new, counted** |
+| S2294-77 | [mvelzel, *Eighteenth wide horizon — final-row anchor record*](https://raw.githubusercontent.com/mvelzel/eye-vibe/0ba8ca9ed4660d74f68abafa3e4743935222e885/docs/eighteenth-wide-anchor-record-horizon-2026-07-24.md) and [label controls](https://raw.githubusercontent.com/mvelzel/eye-vibe/0ba8ca9ed4660d74f68abafa3e4743935222e885/docs/eighteenth-gap-anchor-label-results-2026-07-24.md) | 2026-07-24 | 75/81/48 → 27/77/33 anchor gradient, null tails .001999960/.000079998 | **read, already covered** — `INVESTIGATION_LOG.md` (2026-10-01) |
+| S2294-78…-80 | [thirty-seventh terminal-repeat record](https://raw.githubusercontent.com/mvelzel/eye-vibe/0ba8ca9ed4660d74f68abafa3e4743935222e885/docs/thirty-seventh-terminal-repeat-record-results-2026-07-26.md), [sixty-third packet cardinality](https://raw.githubusercontent.com/mvelzel/eye-vibe/0ba8ca9ed4660d74f68abafa3e4743935222e885/docs/sixty-third-header-packet-cardinality-results-2026-07-26.md), [fifty-second swap-or-not](https://raw.githubusercontent.com/mvelzel/eye-vibe/0ba8ca9ed4660d74f68abafa3e4743935222e885/docs/fifty-second-swap-or-not-results-2026-07-26.md), [fifty-first alphabet warm-up](https://raw.githubusercontent.com/mvelzel/eye-vibe/0ba8ca9ed4660d74f68abafa3e4743935222e885/docs/fifty-first-alphabet-warmup-results-2026-07-26.md), [compiled Eye atlas](https://raw.githubusercontent.com/mvelzel/eye-vibe/0ba8ca9ed4660d74f68abafa3e4743935222e885/docs/compiled-eye-atlas-results-2026-07-30.md) | 2026-07-26…-30 | post-hoc pointer (1/96), post-hoc formula (1/6), cipher-family negative, A–Z initializer 119/230 and 86/230, five-frame renderer atlas | **read, not counted** |
+
 Two date discrepancies worth keeping: `east-three-fifth-band-seams` is dated **2026-12-02** in the
 index but 2288 calls it undated (it cites a November figure); `seventeen-quick-tests-on-the-playable-eyes`
 is **2026-12-04** in the index and 2026-12-05 in 2288's fill date.
@@ -359,6 +432,9 @@ Only statements the record does not hold. Each was grepped by subject against `n
 | F2294-10 | **Only 13 of the 36 body pairs require more relaxed edits than their length gap, and the six-row summary commonly quoted mixes aligned and indel columns.** E1/W1 is 7 aligned but 6 indel; the matrix (K, d) is the authoritative form. | S2294-11 | undated (index 2026-11-06) | **Partly** — F2288-31/F2291-10 hold the 13-pair count; the column-mixing caution is new |
 | F2294-11 | **Three walls each carry a run of six centre gazes in physical row order** (E4, W4, E5), so any "centre emits the current key" reading forces six identical outputs there; the panels contain 171 reciprocal gaze pairs covering 342 eyes. | S2294-12 | 2026-11-06 | **No** — the record holds the gaze totals (451 centre etc.) but not the three six-runs or the reciprocal-pair count |
 | F2294-12 | **The 82 nonzero glyph values cover all 31 projective rays of `F5^3`.** With each value read as a base-five trigram and normalised by its first nonzero coordinate, 17 rays carry two visible representatives, 8 carry three and 6 carry all four (`17·2+8·3+6·4 = 82`); the 42 unused values are exactly the missing scalar representatives. The decomposition is exact, but every consumer tested on it closes: the seven projected context maps lose functionality or injectivity, and the 31-ray language tape's corrected tails are .065967 and .148926. | S2294-61 | 2026-07-24 | **No** — DIGITMAP1740 (EYE_FACTS 67) excludes affine maps on the raw base-five vectors, not the scalar-ray coverage; no gather note names PG(2,5) or the ray inventory |
+| F2294-13 | **The factoradic first-glyph order is not a static global key: five independently frozen interfaces close.** (i) The header orbit cannot select an `S6` coordinate, because centre and newline coordinates are identical on training and separate only on the holdout. (ii) The marker-ordered conditional no-repeat rank gives 1/82 on holdout (tails .840875698 and .581545695). (iii) No shared trie node has a unique header collation (depth 2: 9/7 distinct, 24: 3/3, 5: 6/5, 9: 4/4, 20: 3/3). (iv) Marker→visible-codebook rank/omission gives 62/85 (tail .010285, below its gate) and 1/85 (tail .538495). (v) No source, target or relative header element is the complete relabeling for the five registered cross-panel contexts, invariant under every renaming; forced paths of seven and four vertices contradict header orders five and two. Each closure is a family exclusion, not a claim about plaintext. | S2294-72…-75 | 2026-07-26…-27 | **No** — the record holds the nine first glyphs and the factoradic header identity (`HEADERIN_20261126`, `COUNTFIELD_20261126`) but no negative about their use as a key |
+| F2294-14 | **All nine panels are primitive and borderless as strings.** None is a power of a shorter word and none has a proper prefix equal to a suffix, so no panel's start is fixed by a period or a border; the failure of the necklace-cut reading is therefore not caused by ambiguous rotations. | S2294-71 | 2026-07-24 | **No** — the record's adjacent-repeat and window work (e.g. F2245-43) does not state aperiodicity or borderlessness of the nine bodies |
+| F2294-15 | **The odd-East first glyphs 50, 63 and 33 equal three Wall Message counts: 50 periods, 63 `you`-tokens (61 literal plus two grammatical omissions) and 33 question marks** — the three panels whose full sums are 40×101, 56×101 and 45×101. The match is unpromoted (the 63 needs editorial repair and no held-out consequence follows), and a full Wall-keyed substitution fails: 42 distinct outputs and only 2 of 6 `THAT WHICH` signatures kept. | S2294-76 | 2026-07-27 | **Partly** — F2135-2 holds 61 standalone `you` / 83 embedded and S2135-3 the word and punctuation counts, not the 50/63/33 alignment |
 
 ## Ideas
 
@@ -371,6 +447,7 @@ record. Untested by design (gathering mode).
 | I2294-2 | **Positions 2–3 carry a family signature, not text.** Hypothesis: `5, 49` at 2–3 on the six shared-opening panels is the same marker that the `66 5` header carries, so the three panels with shorter openings (E3, W2, W3) should show a *different* fixed pair there. Expected observation: E3, W2 and W3 share a pair at 2–3 that is absent from the other six. Test: read the four cells and compare; a clean 6/3 split would make positions 2–3 a header field and shift where the text can start. | F2294-8 |
 | I2294-3 | **The 28-window's left flank is a designed edge.** Hypothesis: the passage was placed so that the cell immediately before it cannot be mistaken for part of the pattern, which is why E3 62 is fragile and E3 91 is not. Expected observation: at E4, W4 and E5 the cell before the window (67, 70, 68) is not one of the window's repeated labels, while the cell after it may be. Test: four cells against the four windows' repeat sets; a counterexample weakens the "designed edge" reading without touching the window itself. | F2294-1 |
 | I2294-4 | **A correct reading must survive the five two-letter returns.** Hypothesis: the five adjacent-blank pairs that cannot be *wt* (W2 22, E3 28, W3 27, 77, 95) are positions where any correct plaintext differs from the quoted text. Expected observation: a candidate reading that puts *wt* at any of them is wrong at that cell; a reading that avoids all five gains no credit but loses nothing. Test: apply to a future reading; it is a veto, not a confirmation. | S2294-5, F2288-29 |
+| I2294-5 | **All nine first glyphs are counts of something in the Wall corpus, not just the odd-East three.** Hypothesis: the maker numbered the panels by counts taken from the earlier in-game wall texts, and the odd-East 50/63/33 are the visible end of that rule. Expected observation: the remaining six values (50 is shared, so 80, 36, 76, 34, 27, 77) each match a count of a different Wall feature (lines, rune bitmaps, word forms, sentence labels), and the three that already match are not isolated. Test: tabulate the Wall corpus's countable features by panel and look for a nine-way assignment; a clean bijection would make the header a citation index, while a null result leaves the 50/63/33 coincidence unexplained. | F2294-15 |
 
 ## Skimmed, not counted
 
@@ -403,22 +480,26 @@ rows only** (title, date, no body), so no catalogue row was treated as a read bo
 The unread remainder claimed by 2291 is 58 slugs, but sixteen of them were already read in full at
 2288 and two more are in 2291's own lists, so only 42 had never been read. Those 42 are the lab's
 solver-development history plus viewer, practice-cipher and source audits, and twenty-eight of them
-say nothing about the opening, the windows, the labels or the band order. Eleven new bodies were read
-in full and twelve statements were accepted: the strongest are a two-wall re-finding of the 28-passage
-with a single deciding flank cell, exact fixed-reading edit minima with two word fragments, a
-per-panel *Turba* witness that weakens source matching, and the 82 labels' coverage of all 31
-projective rays of `F5^3`. Nothing contradicts a counted fact, two numbers are refined (E1/W1's exact
-8 edits; the 7-aligned-versus-6-indel column mix), no new band-order, orientation or label count
-appears, and the continuation found the ledger unchanged at revision `30e08d0b` with its last four
-sub-reports already read at 2288. The plain-language result is that the ledger's remaining pages
-describe how its own solvers were built and tested, not new properties of the nine murals, so the
-live community carrier can be closed out.
+say nothing about the opening, the windows, the labels or the band order. Nineteen new sources were
+read in full and fifteen statements were accepted: the strongest are a two-wall re-finding of the
+28-passage with a single deciding flank cell, exact fixed-reading edit minima with two word fragments,
+a per-panel *Turba* witness that weakens source matching, the 82 labels' coverage of all 31 projective
+rays of `F5^3`, five closures of the factoradic header as a static key, the nine panels' aperiodicity,
+and the odd-East headers' equality with three Wall Message counts. Nothing contradicts a counted fact,
+two numbers are refined (E1/W1's exact 8 edits; the 7-aligned-versus-6-indel column mix), no new
+band-order, orientation or label count appears, and the ledger was unchanged at revision `30e08d0b`
+with its last four sub-reports already read at 2288. The plain-language result is that the ledger's
+remaining pages describe how its own solvers were built and tested, not new properties of the nine
+murals, so the ledger line can be closed — but the reference corpus it cites still holds dozens of
+unread reports on the same properties.
 
 ## Counts and limits
 
 - **Screened:** 58 slugs from a 224-row index; screen reproducible from four receipts and the note's
-  stage 0. **Genuinely unread:** 42 by slug, 38 after four evidence-file reads. **Read in full:** 11 new bodies + 2 sub-bodies + 14 of the 16
-  held bodies re-read, plus 9 sub-files and 1 outside reference in the continuation. **Accepted sources:** 13. **Accepted information:** 12. **Ideas:** 4.
+  stage 0. **Genuinely unread:** 42 by slug, 38 after four evidence-file reads. **Read in full:** 11 new ledger bodies + 2 sub-bodies + 14 of the 16
+  held bodies re-read, plus 9 sub-files, 1 outside reference and 15 bodies from mvelzel's `docs/` corpus
+  (6 of those counted, 2 already covered, 7 background). **Accepted sources:** 19. **Accepted
+  information:** 15. **Ideas:** 5.
 - **Not counted:** the 16 held-at-2288 bodies (no new source), 32 first-paragraph-only bodies, the
   ○ pause notice, catalogue rows, the four `seventeen-quick-tests` sub-bodies and the five later
   sub-files (held or detail), the follow-up plan, and every statement whose answer the record already
@@ -432,5 +513,11 @@ live community carrier can be closed out.
 - **Access:** 58 REPORT.md bodies and 2 sub-bodies fetched from `tangled.org` with 1–2 s spacing,
   one rate-limit refusal retried after 3 s; the continuation fetched 9 sub-files from the same raw
   route, the lab's live `data.js` (revision check only) and two public GitHub raw documents (mvelzel
-  *Sixteenth wide horizon* and Lymm's wiki *Isomorphs* page), all with 2 s spacing; no account, post,
-  comment, vote, login, Steam page or audio download. Refusal logged once, recovered the same session.
+  *Sixteenth wide horizon* and Lymm's wiki *Isomorphs* page), all with 2 s spacing; continuation 2
+  fetched the site's `data.js` and commits page, the GitHub contents index for `docs/`, and 13 raw
+  `docs/` bodies with 2 s spacing; no account, post, comment, vote, login, Steam page or audio
+  download. Refusal logged once, recovered the same session.
+- **Clock (wall, UTC):** start 00:18:06; stage 0–5 and the held-body cross-check to 01:08; session 2
+  01:10–01:35; session 3 01:32–02:05, of which 01:32–01:57 is the outside-corpus read. Dense reading
+  time is about 50 + 25 + 25 = 100 minutes; the 110-minute mark was not reached because the ledger set
+  was exhausted at 01:08 and the outside corpus was met only in the last session.

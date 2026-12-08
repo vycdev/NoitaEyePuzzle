@@ -8,7 +8,11 @@ accepted, the strongest being that two walls alone re-find the 28-triangle passa
 deciding flank cell, that fixing East 4's proposed reading costs eight to twelve edits and would print
 two short word fragments, that every panel admits a per-panel *Turba* reading, and that the 82 nonzero
 labels cover all 31 projective rays of `F5^3`; the ledger line can be closed for the properties this
-loop tracks.
+loop tracks. A third session added that the factoradic first-glyph order is not a static global key
+(five header interfaces close), that the nine panels are primitive and borderless, and that the
+odd-East first glyphs 50, 63 and 33 equal the wall texts' 50 periods, 63 *you*-tokens and 33 question
+marks — so nineteen sources and fifteen statements in all; the ledger's own pages are read out, but
+the public reference corpus it cites still holds dozens of unread reports on the same properties.
 
 | # | Idea | Test | Expected | Result |
 |---|---|---|---|---|
@@ -16,6 +20,7 @@ loop tracks.
 | 2294-2 | Positions 2–3 carry a family signature, not text | Read the four cells on every panel and compare the six shared-opening walls with E3, W2, W3 | The six share `5, 49`; the three others share a different fixed pair | not run |
 | 2294-3 | The 28-window's left flank is a designed edge | Read the cell before each window (E4 67, W4 70, E5 68, E3 62) against the window's repeated labels | The pre-window cell is never a repeat member; the post-window cell may be | not run |
 | 2294-4 | A correct reading must avoid *wt* at the five two-letter returns | Apply to any candidate reading at W2 22, E3 28, W3 27/77/95 | A reading that puts *wt* there is wrong at that cell | not run |
+| 2294-5 | All nine first glyphs are counts of Wall-corpus features, not just the odd-East three | Tabulate the wall texts' countable features by panel and look for a nine-way assignment (80, 36, 76, 34, 27, 77 remain) | A clean assignment makes the header a citation index; otherwise the 50/63/33 match stays a coincidence | not run |
 
 Record corrections that belong in IDEAS (not ideas). (a) **"58 unread" is a receipts artefact:** 16 of
 the 58 were full bodies at 2288 (S2288-27…-39) and 4 more were read through the lab's evidence files at
@@ -30,3 +35,10 @@ is an information item, not an idea**: the 82 nonzero labels cover all 31 rays o
 consumer tested on the decomposition closes, so it predicts nothing beyond itself. (f) The 4 December
 sub-reports `symbol`, `space`, `play` and the research note were already read in full at 2288 (S2288-27
 lists their byte counts); steps that meet them again should not count them as new bodies.
+
+(g) **Three statements accepted in continuation 2** (`GATHER_2294.md` F2294-13…-15): the factoradic
+first-glyph order is not a static global key (header orbit, marker-ordered no-repeat rank, trie
+syndrome, codebook rank/omission and group-element relabeling all close, the last invariant under any
+renaming); the nine panels are primitive and borderless; and the odd-East first glyphs 50/63/33 equal
+the wall texts' 50 periods, 63 *you*-tokens and 33 question marks (unpromoted, full wall substitution
+fails). None contradicts a counted fact.
