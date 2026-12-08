@@ -1,8 +1,8 @@
 <!-- Step 2302, lane 1, 2026-12-08, the non-English press and the 2297/2298 fold (gathering):
 see notes/gather/GATHER_2302.md. Reading only: no test, score, fit or measurement was run and nothing was opened at
 83, 1,027, the window lengths or the panel counts; no image or audio read. This block folds all five 2297 rows and
-all eight 2298 rows, deletes the 2299 fold receipt, and leaves 2300's pending file untouched because 2300 has no
-journal entry yet. -->
+all eight 2298 rows, and the three kept 2300 rows with two struck, deletes the 2299 fold receipt and the 2300
+pending file, and leaves 2301 and 2303 alone (no journal entry yet). -->
 
 **Daily summary, 2026-12-08 (step 2302, lane 1, the non-English press).** I read the Japanese, Chinese, Russian,
 German, Polish, Spanish and Portuguese press for Noita, Nolla Games and the three makers, and no body in any of
@@ -16,8 +16,9 @@ quest, and that the plan was to scatter books and diaries around the map, a stat
 was to be delivered; a later sitting found that the English Gamereactor interview at the same GDC already records
 the deferred lore, so only the delivery plan is new, and a Chinese 2018 preview reports the makers removing
 polymorph from random wands because players kept accidentally turning themselves into sheep, a gameplay rationale. I
-also folded the 2297 and 2298 rows into this ledger (thirteen rows, none run) and refreshed the shortlist with one
-line on each; the 2299 fold receipt was deleted and 2300 was left alone. What comes next is the one new idea, a
+also folded the 2297 and 2298 rows into this ledger (thirteen rows, none run), folded 2300's three kept rows after
+its review (striking two reading-gates), deleted the 2299 receipt, and refreshed the shortlist with one line on
+each. What comes next is the one new idea, a
 position test for whether the wall ends like a monument rather than a diary, not another pass over a press corner
 that is now read out.
 
@@ -49,9 +50,24 @@ These are record notes, not ideas.
 | I2298-7 | **The 83 labels may be mixed at the level of value** (letter-valued and element-valued labels together), visible as two populations of successor diversity and of positional freedom. | A bimodal per-label distinct-successor count, with the low-diversity class confined to one position class (at the splits or a panel boundary); a unimodal count with no confined label; or counts too small to separate the shapes, leaving I2295-2 open. | unpriced (positions only) | unrun |
 | I2298-8 | **The split points are an *edge-pairing* claim, not a positional or a count claim**: the last label before a split and the first label after it (66) share mutual information above what their two marginals allow. | Edge-pair MI at the published splits exceeds an edge-composition null that keeps both edge marginals and breaks only their pairing, and the excess is confined to split-adjacent pairs (baseline at splits shifted by one; nothing under permuted pairing); uniform coupling or one-body coupling are the other two outcomes. | unpriced (positions only) | unrun |
 
-**Not folded:** `notes/pending/step2299_IDEAS_ROWS.md` was a fold receipt with no rows and was deleted;
-`notes/pending/step2300_IDEAS_ROWS.md` stays because 2300 has no journal entry yet. This step's own row is I2302-1
-below.
+**Not folded:** `notes/pending/step2299_IDEAS_ROWS.md` was a fold receipt with no rows and was deleted. This step's
+own row is I2302-1 below.
+
+## Step 2300 fold — three rows kept, two struck
+
+Lane 3's 2300 (community delta) was credited by the sixth pass at 06:58 UTC and reviewed at 07:08 UTC, so its
+pending file was folded by lane 1 here at step 2302 rather than left standing; the earlier instruction to leave 2300
+alone was written before the journal entry existed. The reviewer struck **I2300-1** (a 22-letter plaintext floor)
+and **I2300-4** (the 24-glyph common run) as gates for judging a reading rather than ideas; both stay recorded in
+`notes/gather/GATHER_2300.md` and in the planner's state, not as ideas. Three rows are kept, all unrun:
+
+| ID | Hypothesis | Prediction about the published glyphs | Rough cost | Status |
+| --- | --- | --- | --- | --- |
+| I2300-2 | **The authored panel order must satisfy two independent chains at once**: the mod-101 checksum survivor and the header digit chain. | If one causal order satisfies both, that order is the authored one and every window rule is read in it; if the two chains select disjoint orders, the checksum survivor and the header chain cannot both be design and one is a garden artefact. | unpriced (positions only) | unrun |
+| I2300-3 | **Five labels (48, 81, 40, 47, 55) stay family-exclusive in the follower tails**: they mark one panel family's rule rather than a shared alphabet. | Those five labels occur as followers only inside one panel family and never across the East/West divide; a cross-family follower occurrence returns them to the shared pool. | unpriced (positions only) | unrun |
+| I2300-5 | **The eye atlas entered the 1.0 manifest among the 1,402 added files, not the 980 changed**, so the wall was placed before 1.0 rather than patched at release. | The manifest entry for the eye assets shows an add with the 16:59:04Z stamp and no later change; a change entry would make the release a patch of an earlier wall. | unpriced (making side) | unrun |
+
+`notes/pending/step2300_IDEAS_ROWS.md` was deleted after the fold.
 
 ## Step 2302 — the step's one idea
 

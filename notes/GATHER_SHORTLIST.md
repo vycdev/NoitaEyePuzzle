@@ -45,7 +45,18 @@ control (30 min, position-only). It waits because it is an inference from Teikar
 prediction from the panels.
 
 **Tail at 2302:** the 2299 tail (I2258-1, I2292-3, I2292-8, I2281-10, I2278-1) plus the four displaced rows
-(I2285-1, I2292-9, I2285-2, I2281-5) and the nine kept rows listed above.
+(I2285-1, I2292-9, I2285-2, I2281-5), the nine kept rows listed above, and the three kept 2300 rows, which wait
+because each needs a different unavailable handle:
+
+- **I2300-2** — the two chains (mod-101 survivor and header digits) must be compared on one order; it waits because
+  it re-derives the checksum survivor the lab already holds.
+- **I2300-3** — five labels as family-exclusive followers: cheap, but it tests a community statement, not the panels
+  directly, until the family split is fixed.
+- **I2300-5** — the manifest add-versus-change question is making-side and needs the 1.0 patch listing, not the
+  eyes.
+
+2300's I2300-1 (22-letter floor) and I2300-4 (24-glyph common run) are struck as reading gates, not ideas, and are
+not on this list.
 
 ## Step 2299 refresh — the ranked twenty (December 8, 2026) — **superseded at 2302**
 

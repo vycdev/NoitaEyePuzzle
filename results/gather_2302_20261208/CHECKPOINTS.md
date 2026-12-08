@@ -44,3 +44,16 @@ Reading figure after three sittings: **about 105 minutes**. The brief's reading 
 07:53 UTC) was reached; the brief's 120-minute floor was not, and the shortfall is the finite size of the slice plus
 the external blocks in `REFUSALS.md`, not an early stop. No held body was re-read for credit; every new read this
 sitting returned a dated negative. Hard stop 09:03:53 UTC.
+
+## Fourth sitting (same step, same lane, 2026-12-08)
+
+| Clock (`date -u`) | Stage |
+| --- | --- |
+| 07:44:32 | sitting start; prior note, receipts, `git log -3`, pending files and `~/eyeloop/RESEARCH_STATE.md` read |
+| 07:44–07:46 | Wayback availability for 33bits, VK Play and GameStar's 2024 note; `Nolla Games` interview control |
+| 07:46–07:48 | 33bits review read through its capture; GameStar 2024 sale note read through its capture |
+| 07:48–07:50 | VK Play archive negative; three interview-term screens (es, pt, ru); note update |
+| 07:50–07:56 | fold of the three kept 2300 rows with two struck; shortlist and receipt amendments; checks |
+
+Reading figure after four sittings: **about 108 minutes** (clock span 06:03:53–07:52). The 110-minute mark was met
+as a clock span; the 120-minute floor was not, for the reasons above. No held body was re-read for credit.

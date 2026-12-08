@@ -12,5 +12,8 @@ position test on the published panels; it is not a reading and predicts no plain
 |---|---|---|---|---|---|
 | I2302-1 | The eye wall is a monument, not a diary: the 2019 plan put lore in scattered books and diaries, so a fixed wall in a hidden room is a deliberate exception and should carry an inscription's framing at both ends. | A label, or a short formula, recurs at the terminal position of all nine panels, and terminal labels are otherwise rare; a panel's last cell is not ordinary body vocabulary. If the nine ends share no terminal formula, the monument reading fails and the wall is better treated as a page. | Position-only terminal-label census across the nine panels, with a shuffled-panel null and the start-of-panel labels as the control. | not run | — |
 
-Sources, the held/dropped screen, the one information row and the single GDC quotation are in
-`notes/gather/GATHER_2302.md`; receipts under `results/gather_2302_20261208/`.
+Sources, the held/dropped screen, the two information rows and the single GDC quotation are in
+`notes/gather/GATHER_2302.md`; receipts under `results/gather_2302_20261208/`. The step also folded the 2297 and
+2298 rows and, after 2300's review, 2300's three kept rows (I2300-2, -3, -5; -1 and -4 struck as reading gates),
+deleted the 2299 receipt and the 2300 pending file, and refreshed `notes/GATHER_SHORTLIST.md`; 2301 and 2303 were
+left pending. Reading was four sittings, about 108 minutes (06:03:53–07:52 UTC).

@@ -9,8 +9,12 @@
   `33bits.es`, `ppe.pl`, `vkplay.ru`; these are route refusals, not bodies.
 - **IGN Russia / GamePro / Gry-Online / IGN Brasil / Vandal search / 3DJuegos search**: shells with no Noita item.
 - **indienova**: 404/405; **游研社** and **GCORES API**: zero Noita items.
-- **VK Play**: 901-byte bot block; review not read.
-- **33bits**: Cloudflare block; review not read.
+- **VK Play**: 901-byte bot block; review not read, and on 2026-12-08 the Wayback availability API has no snapshot
+  for the review URL, so no archived substitute exists.
+- **33bits**: live page Cloudflare-blocked; the 2026-08-08 Wayback capture was read in full in the fourth sitting
+  (this now stands as a read body, not a refusal).
+- **GameStar 2024 sale note**: live page Cloudflare-blocked; the same-day 2024-04-09 Wayback capture was read in the
+  fourth sitting (a read body now).
 - **DuckDuckGo / Bing / Mojeek / Google / Yahoo Japan**: bot challenges, consent shells or unrelated regional
   results; not used for discovery after the first attempts.
 - **Google News article links**: resolved through the public `batchexecute` endpoint for the items whose bodies were

@@ -35,7 +35,8 @@ grep -il -E "Automaton|4Gamer|Game Spark|Famitsu|IGN Japan|GCORES|indienova|æ¸¸ç
 | 3DJuegos | game hub (release/trailer) and one 2024 listicle |
 | IGN Brasil | search shell, no Noita item |
 | DTF | held |
-| GameStar | held; 2017 announcement read via Wayback |
+| GameStar | held; 2017 announcement and 2024 sale note read via Wayback; 2022 list page 2 still 403 |
+| 33bits | one review, read via its 2026-08-08 Wayback capture (fourth sitting) |
 | Vandal | one review read |
 | Famitsu | five items; three bodies read (2018-11-14, 2019-09-30, 2019-12-02), two title-only |
 | Automaton | eleven Noita-tagged items; all screened, seven read |

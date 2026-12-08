@@ -12,10 +12,12 @@ UTC** (110 minutes since 06:03). Reading sessions by `date -u`: the Stage 1 scre
 Spark/Famitsu screen, the additional bodies and the source tables 07:12–07:30; the fold and the first receipt
 write-up 07:20–07:31; the **continuation session from 07:19** (Stage 8: the CEDEC item, targeted interview-term
 queries in four languages, the second-source check on the GDC demo, the GCORES/indienova `Nolla` queries, the route
-refreshes, the Automaton round-ups and the doope set); the **third sitting 07:31–07:53** (Stage 9: the Chinese
+refreshes, the Automaton round-ups and the doope set); the **third sitting 07:31–07:43** (Stage 9: the Chinese
 Gamereactor edition of the held GDC interview, the GamePro archive probe, the four Japanese site-search endpoints,
-the Spanish/Portuguese/German/Polish interview-term screens, and the cross-check that narrowed F2302-1). Reading
-figure: **about 105 minutes of source reading** across the three sittings. The named outlets published a small, finite set of Noita bodies and every reachable one is now
+the Spanish/Portuguese/German/Polish interview-term screens, and the cross-check that narrowed F2302-1); and the
+**fourth sitting 07:44–07:52** (Stage 10: the two Wayback recoveries that turn title-only bodies into read bodies,
+the VK Play archive check and three more interview-term screens). Reading
+figure: **about 108 minutes of source reading** across the four sittings. The named outlets published a small, finite set of Noita bodies and every reachable one is now
 read; what is left behind the maker-interview question is reviews, sale notes, store copy and news relays that carry
 no maker speech, and the last unreached bodies are behind external blocks (below). Re-reading held works or counting
 title-only items would earn nothing, and the brief forbids padding. Checkpoints
@@ -331,6 +333,38 @@ scattered around the map. F2302-1's coverage cell below is amended to say so, an
 Idea, the reading figure rises to about 105 minutes, and no named property, no script, no first glyph and no split
 appears in any non-English body read.
 
+## Stage 10 — fourth sitting (07:44–07:52 UTC)
+
+This sitting converted two title-only bodies into read bodies by archive and closed the last refusal with a dated
+negative. It adds no held body, no maker speech and no named property; the count stays two Information rows and
+one Idea.
+
+**33bits, the Spanish review.** The live page returns a Cloudflare block, but the Wayback availability API holds a
+2026-08-08 capture, and its body was read in full (8,240 characters of text, by Jon Ortiz, 2020-10-30). It opens
+"El juego no tiene historia, no dispone de ninguna narrativa más allá de unas pocas imágenes en el escueto tutorial"
+— "the game has no story, no narrative beyond a few images in the sparse tutorial" — and then treats physics,
+wands, liquids and difficulty. It contains no *ojo*, *secreto*, *símbolo*, *escritura*, *jeroglífico*, *muro* or
+*lenguaje*, names none of the makers and quotes no one. It is a reviewer's verdict, not maker speech, so it counts
+nothing; the earlier "title/URL only" refusal for this outlet is now a read body (S2302-68).
+
+**GameStar's 2024 sale note.** Also behind the live Cloudflare block, read through its same-day 2024-04-09 Wayback
+capture: 9,692 characters, a price-and-availability note (60 % off, eight euros, sale to 15 April 2024, GOG and
+Humble as alternatives) with a two-paragraph game description of physics and difficulty. No *Auge*, *Geheimnis*,
+*Schrift*, *Rätsel*, *Symbol*, *Alphabet* or maker name appears beyond the store text, and it quotes no one. It
+counts nothing, but the second GameStar refusal is now a read body (S2302-68).
+
+**VK Play stays unread.** The Wayback availability API returns no snapshot at all for the review URL, so the
+901-byte bot block has no archived substitute and the review remains title/URL only (S2302-68, Refusals).
+
+**Three more interview-term screens, all zero.** Google News editions queried `Noita AnaitGames` (es), `Noita
+Arkade` (pt) and `Noita интервью Nolla` (ru) return only the edition header and no article row: the Spanish and
+Portuguese independent outlets that do run maker interviews published none for Noita, and the Russian query finds no
+Nolla interview. With the earlier sets this closes the interview-term screen for every named outlet and for the
+three largest remaining independent outlets (S2302-68).
+
+**Result of the fourth sitting:** the slice remains read out at two Information rows and one Idea. Two formerly
+title-only bodies are now read and neither carries maker speech; the reading figure is about 108 minutes.
+
 ## Sources
 
 | ID | Body | Date | What was read |
@@ -402,6 +436,7 @@ appears in any non-English body read.
 | S2302-65 | Steam `appdetails` app 881100, locales `tchinese` and `koreana`; [Kanobu, Noita catalogue page](https://kanobu.ru/games/noita/) | 2026-12-08 / undated | Store copy (1,824 and 1,022 characters) and catalogue text (4,919); no eye or writing statement |
 | S2302-66 | [Gamereactor 中国, 《Noita》- Arvi Teikari 訪談](https://www.gamereactor.cn/video/439393/Noita-+Arvi+Teikari/) | 2019-04-25 | Full page text (170 lines): the held English interview's two-sentence Chinese blurb and clip catalogue; no transcript, no reported sentence, no 眼/秘密/謎/密碼. A localised duplicate of S2164-15, so one source, not two |
 | S2302-67 | Route screens: Wayback availability and domain CDX for `gamepro.de` (`*noita*`, `spiele/noita*`, URL filter `noita`); Japanese site searches at GAME Watch, Inside, gamebiz and Dengeki Online; Google News editions with `Noita entrevista` (es, pt), `Noita Intervall`/`Noita Interview` (de) and `Noita wywiad` (pl) | 2026-12-08 | Zero archived GamePro body, four 404 skill shells, and 53/76/0/1 results of which none is a Noita item (the Spanish and Portuguese sets are the homograph *noite*) |
+| S2302-68 | [33bits, Noita review, Wayback capture](https://web.archive.org/web/20260808035512/https://portal.33bits.net/analisis-noita/) (2020-10-30); [GameStar, Noita im Steam Sale, same-day Wayback capture](https://web.archive.org/web/20240409134212/https://www.gamestar.de/artikel/noita-im-steam-sale,3411480.html) (2024-04-09); Wayback availability for `vkplay.ru/media/review/noita-nabornaya-finka/`; Google News editions `Noita AnaitGames` (es), `Noita Arkade` (pt), `Noita интервью Nolla` (ru) | 2026-12-08 (bodies 2020-10-30 and 2024-04-09) | Full bodies (8,240 and 9,692 characters of text); no eye/writing vocabulary, no maker quotation ("El juego no tiene historia"). VK Play has no archived snapshot; the three interview-term queries return zero article rows |
 
 ## Information
 
@@ -434,11 +469,12 @@ appears in any non-English body read.
   seven localized Steam store pages** were read or screened. They are product, review or patch coverage: none
   preserves a maker sentence about writing or the eye wall and none names a named property. Background that
   decides no eye property earns nothing, so they are not Information rows.
-- **The Vandal, Igromania, iXBT, Cubiq, VidaExtra, die-exekutive and Gamerview reviews** were read in full. Each
+- **The Vandal, Igromania, iXBT, Cubiq, VidaExtra, die-exekutive, 33bits and Gamerview reviews** were read in full. Each
   describes physics, wands, biomes and difficulty; none contains the eye wall, a glyph, a script, an alphabet or a
   maker quotation about writing. Their only "secret" language is generic (Igromania: "packed to the brim with
   secrets"; die-exekutive: "Secrets und Eastereggs"; StopGame: the lore tablets and glyphs are deciphered, meaning
-  the ordinary in-game runes, not the Eye wall).
+  the ordinary in-game runes, not the Eye wall). 33bits denies a story outright; that is a reviewer's verdict, not a
+  maker statement.
 - **The four AUTOMATON round-up bodies** (2017-07-29 Weekly Indie Pick, 2019-01-04 IGF nominees, 2020-12-28 Steam
   best-of, 2020-12-31 writers' GOTY) were read in full in the continuation. They carry a team/engine description, an
   award nomination, a sales tier and one writer's personal essay whose only maker reference is a paraphrase of the
@@ -466,8 +502,9 @@ appears in any non-English body read.
   `cubiq.ru`, `33bits.es`, `ppe.pl`, `vkplay.ru`); these are dated route refusals, not bodies.
 - **IGN Russia, GamePro, Gry-Online, IGN Brasil, Vandal's search and 3DJuegos' search** return shells with no Noita
   item; indienova returns 404/405; 游研社 and GCORES' API return zero. These are dated negative routes.
-- **VK Play** serves a 3.6 KB bot block; its review was not read. **DDG/Bing/Mojeek** returned bot challenges or
-  unrelated regional results and were not used for discovery after the first attempts.
+- **VK Play** serves a 3.6 KB bot block; its review was not read, and on 2026-12-08 the Wayback availability API
+  returns no snapshot for the review URL, so no archived substitute exists. **DDG/Bing/Mojeek** returned bot
+  challenges or unrelated regional results and were not used for discovery after the first attempts.
 
 ## Five-line plain summary
 
@@ -485,12 +522,15 @@ appears in any non-English body read.
    interview at the same GDC already records the deferred lore, so only the books-and-diaries plan is new.
 4. The first is about how the game's writing was to be delivered, the second about gameplay, and neither is about
    the eye wall; the Japanese press's lack of a maker interview is the dated shape fact that surrounds the first.
-5. The slice is read out after about 105 minutes across three sittings; nothing readable appeared, nothing was
-   tested, and the only new idea is a position test for whether the wall ends like a monument rather than a diary.
+5. The slice is read out after about 108 minutes across four sittings; a fourth sitting recovered two formerly
+   blocked bodies (the 33bits review and GameStar's 2024 sale note) from archive and found no maker speech in
+   either, nothing readable appeared, nothing was tested, and the only new idea is a position test for whether the
+   wall ends like a monument rather than a diary.
 
 ## Limits
 
-- **Reading time** is about 105 minutes across three sittings, under the brief's 120-minute floor, and the remaining
+- **Reading time** is about 108 minutes across four sittings (clock span 06:03:53–07:52 UTC), under the brief's
+  120-minute floor, and the remaining
   shortfall is an external-block limitation rather than an early stop. Every reachable Noita body in the named
   outlets is read; the bodies not read are title-only behind Cloudflare 403 (GameStar's 2024 and 2022 pages, 33bits),
   a bot block (VK Play), a 404 or 301 (Gry-Online's game page, 3DJuegos' news tab), an empty hub (Vandal's game
@@ -502,9 +542,9 @@ appears in any non-English body read.
   books-and-diaries delivery plan and the mechanical reason only. The two reports are independent renderings of the
   same maker at the same event, which supports the deferral; neither is a transcript of the plan, so the plan stays
   single-source.
-- **Title-only bodies:** Famitsu's 2024-12-20 sale round-up (a sale list), GameStar's 2024 sale note and 2022 physics-list page 2 (Cloudflare 403), VK Play's
-  review (bot block) and 33bits' review (Cloudflare). None is a candidate design source by title, and none is
-  counted.
+- **Title-only bodies remaining:** Famitsu's 2024-12-20 sale round-up (a sale list), GameStar's 2022
+  physics-list page 2 (Cloudflare 403; the 2024 sale note is now read through its capture) and VK Play's review
+  (bot block, no archive). None is a candidate design source by title, and none is counted.
 - **The GDC quote is a report of speech, not a transcript, and it is single-sourced.** It is a Japanese reporter's
   rendering of Teikari's remarks at a demo booth; the English wording above is a translation, and no audio or English
   transcript was checked. The continuation's `Noita GDC` and `Noita デモ 2019` queries found no second report of the
