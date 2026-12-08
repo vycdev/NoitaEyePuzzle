@@ -243,3 +243,22 @@ add a source without inventing one. The continuation therefore ends the step her
 further: the task's own rule is that no reading floor applies to a consolidation step and that it
 ends when the docket and the repair are complete, which they are. Zero sources, zero information
 items, zero ideas; no test, count or formula was run and nothing readable appeared.
+
+A twelfth continuation (`date -u` 11:29-11:38 UTC) opened no new source and changed no verdict, but
+it closed one gap the earlier strike audit had left: the task's Stage 2 names "the journal's result
+and strike entries from 2288 to 2306", and the earlier audit had compared only the status column of
+`notes/IDEAS.md`'s row tables, not the prose of those result entries. Every docket id in that range
+was grepped by `grep -F` and its hits filtered for `~~`, "struck", "merged into" or "removed" (the
+receipt row is `citation_audit.tsv`, `strike-audit` / "journal prose 2288-2306 range"). Fourteen ids
+were checked. Two are struck exactly as the docket already records — `I2301-20` at the 2301 fold and
+`I2302-1` at the 2302 entry — and neither is docketed live (`I2301-20` is replaced by `I2298-6`,
+`I2302-1` is the struck terminal census behind `L19`). Four more hit the filter on wording, not on a
+strike: `I2288-9`'s "spaces removed", `I2294-2`'s "all five kept", `I2295-2`'s "kept", and the
+2308 daily summary's list of other rows. No live docket row is struck in that prose, so the docket's
+statuses stand as committed. Two further notes for the record: `notes/gather/GATHER_2307.md` does
+not exist in this clone — this note is the step's state file, and the continuation that looked for
+`GATHER_2307.md` found `TEST_DOCKET_20261208.md` instead; and 2304's `cross_synthesis.tsv` and
+`spotcheck_top_tests.tsv` still quote the pre-repair phrasing ("line 179", "second of 61") because
+they are the review's own record of the defect; the corrected tables are `merged_claims.tsv`,
+`contradictions.tsv` and the note, so those two were deliberately not rewritten. No test, count or
+formula was run; zero sources, zero information items, zero ideas.
