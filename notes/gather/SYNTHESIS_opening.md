@@ -20,6 +20,8 @@ text substitution were issued, none of which computed or read anything. `ORCHEST
 review is used only as the brief quotes it; the album-ring rows and the maker records are used as already quoted
 in `GATHER_2262`, `GATHER_2265`, `GATHER_2268`, `GATHER_2287`, `GATHER_2296`, `GATHER_2299` and `GATHER_2302`,
 not re-read at source. Receipts: `results/gather_2305_20261208/` (thirteen files). No scratch was created.
+Runner counts: **0 sources, 0 information items, 0 tests**; four ideas, each new reasoning from named rows
+(I2305-1…-4 in `notes/pending/step2305_IDEAS_ROWS.md`).
 
 ## Answer
 
@@ -122,7 +124,10 @@ I2271-5 and I2292-2 are both about neighbours of the head but one predicts a pla
 and the other predicts mutes at the boundary. M2 is large because the record has many names for one idea, not
 because it has many ideas. Pointer-only ids in a claim (I2271-2/-3/-10/-12 in M1, I2273-3 in M26, I2274-11 and
 I2274-15 in M19, I2290-1 in M23, I2270-1 in M26) are cited because they carry the struck or related claim, not
-counted as live rows.
+counted as live rows. Two of the new claims look alike and are kept apart on prediction: M22 (a seam leaves a
+physical trace: restated material, an end-formula, a siglum, raggedness) and M28 (a seam is a statistical or
+referential edge: a form-pair ratio step, a pointer to a place, a qere-like one-label difference). The first is
+decided by looking, the second by counting, and neither entails the other.
 
 ## Stage 3 — the contradictions (full table in `contradictions.tsv`)
 
@@ -187,7 +192,7 @@ if one exists; it does not raise the probability that one does.
 
 ## Stage 5 — every named test on this property, ranked (`ranking.tsv`)
 
-Twenty-nine tests were named in pass 1; pass 2 adds thirty-two more and pass 3 nine, minus four struck rows
+Twenty-nine tests were named in pass 1; pass 2 adds thirty-two more and pass 3 twenty, minus four struck rows
 removed, for seventy-seven, ours and the lab's as quoted,
 each traced to its id (`ranking.tsv`, `ranking_pass2.tsv` and `ranking_pass3.tsv`). Ordered by plausibility per
 hour (the row's own
@@ -321,12 +326,12 @@ I2268-1/-10/-11) loses four rows and no claim. The maker evidence is artefactual
 Pass 2's own limits: the 36 added rows are analogy rows, so they raise the number of *named kinds* of head, not
 the amount of *evidence* about this one; a reviewer who strikes every analogy family (2266, 2273–2278, 2281–2285)
 loses M13–M16 and M18 but keeps M1–M12 and M17. The count changed between sittings (72 → 108 live rows, 12 → 18
-claims, 11 → 15 contradictions) because the first pass's term list was too narrow, not because the record grew;
+claims, 11 → 15 contradictions; pass 3 makes them 137, 29 and 20) because the first pass's term list was too narrow, not because the record grew;
 `status_corrections.tsv` records the 23 rows the same terms met that are already struck or answered.
 
 Pass 3's own limits: its eleven claims are even more analogy-heavy — M19–M29 rest on rhetoric, codicology,
 telecommunications form practice and maker provenance, and a reviewer who strikes those families loses M19–M29
-and keeps M1–M18. Its real yield is the two corrections: three ranked tests are struck rows, and the display-label
+and keeps M1–M18. Its real yield is the two corrections: four ranked tests are struck rows, and the display-label
 test (I2274-20) was missing from the ranking entirely. The added rows also make the *head* the largest category
 (64 of 126), which is an artefact of how many genres the record has compared, not of what is known. No row added
 here measures anything on the panels.
