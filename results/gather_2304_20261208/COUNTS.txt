@@ -1,33 +1,38 @@
 step 2304, lane 2, synthesis of the no-adjacent-repeat rule and the 83 trigram labels
 clock: start 2026-12-08 07:57:55 UTC (first session); continuation 08:12 UTC (second session);
-continuation 08:31 UTC (third session); fourth sitting 08:50 UTC, note closed 09:10 UTC
-sessions: four (the first two ended early after committing the note and seven receipts; the fourth
-  re-derived the earlier sessions' own bookkeeping claims instead of screening again)
+continuation 08:31 UTC (third session); fourth sitting 08:50 UTC, note closed 09:10 UTC; fifth sitting
+08:08 UTC (continuation 4), closed 09:25 UTC
+sessions: five (the first two ended early after committing the note and seven receipts; the fourth
+  re-derived the earlier sessions' own bookkeeping claims instead of screening again; the fifth screened
+  the gather stage prose, which no earlier session had read)
 gather notes screened: 142 (GATHER_2161 .. GATHER_2302), Information and Ideas tables only, twice
 EYE_FACTS: all 189 numbered facts grepped directly in the third session (the earlier passes had taken
   the file at second hand through gather quotations); 10 facts matching the property were not yet rows
-source rows: 149 (70 no-repeat, 61 labels, 13 both, 5 neither)
+source rows: 164 (80 no-repeat, 64 labels, 15 both, 5 neither); the fifth sitting's fifteen prose rows
+  are PR2223-A, PR2230-A, PR2231-A, PR2233-A, PR2234-A, PR2246-A, PR2249-A, PR2288-A, PR2291-A, PR2291-B, PR2291-C, PR2291-D, PR2292-A, PR2296-A, PR2302-A
   the third session added FACT45, FACT46, FACT66, FACT79, FACT80, FACT98, FACT132, FACT164, FACT168,
   FACT169 - 4 no-repeat, 3 labels, 3 both - marked "Third session"
-merged claims: 33 (M1-M33; M31-M33 from the fourth sitting); contradictions: 17 (C1-C17);
-  limits: 18 (L1-L18); tests ranked: 32
-new ideas: 8 (I2304-1 .. I2304-8); I2304-2 corrected in the fourth sitting (a repeated trigram is
+merged claims: 36 (M1-M36; M31-M33 from the fourth sitting, M34-M36 from the fifth);
+  contradictions: 18 (C1-C18); limits: 21 (L1-L21); tests ranked: 32
+new ideas: 10 (I2304-1 .. I2304-10); I2304-2 corrected in the fourth sitting (a repeated trigram is
   three simultaneous equalities, not a lag-three marginal)
 the fourth sitting's rows name no new property test, only practice-panel conventions (FACT80,
   FACT164), so the ranking stays at 32; it lowered rank 6's plausibility on FACT98 (C14) and fixed the
   note's rank 11, which printed I2237-15 where the receipt has I2237-18
 contradictions_to_tests.tsv maps each contradiction to a ranked test or to "none" (C5, C6, C9, C11,
   C12, C16 have no named test; C17 maps to the anchor test, ranks 6 and 29)
-spot check: 58/58 rows matched id, note, line and claim (10 + 10 + 10 in the first two sessions,
+spot check: 75/75 rows matched id, note, line and claim (10 + 10 + 10 in the first two sessions,
   10 on the new EYE_FACTS rows, 5 on M28 rows, 3 on M3's new rows, and 10 on the top-ranked tests in
-  the fourth sitting - the last batch being the rows the ranking itself depends on)
-bookkeeping: 149 rows audited against 33 claims/17 contradictions/18 limits/32 tests; found 1 row cited
+  the fourth sitting, and 17 in the fifth - the fifteen prose rows plus the two anchors of C18)
+bookkeeping: 164 rows audited against 36 claims/18 contradictions/21 limits/32 tests; found 1 row cited
   nowhere (I2240-2) and fixed it as L18 (bookkeeping_check.tsv, completeness check)
 cross-synthesis: the record's two sibling syntheses re-read for this property (cross_synthesis.tsv);
   M31-M33, C17
-no network fetch, no test, no formula, no arithmetic at 83/1,027/window lengths/panel counts,
+the fifth sitting read only the stage prose of GATHER_2288-GATHER_2302 and EYE_FACTS; no network
+  fetch, no test, no formula, no arithmetic at 83/1,027/window lengths/panel counts,
 no test code written or run (the only computation is grep/sort/comm over our own receipt tables),
-no Eye input read or hashed
+no Eye input read or hashed; the fifth sitting's source_rows_pass5.tsv and merged_claims_pass5.tsv
+were folded into source_rows.tsv and merged_claims.tsv and deleted; spotcheck_pass5.tsv kept
 sources credited: 0; information items credited: 0
 scratch: two short id lists (the citation audit's inputs) were written to the system temp in the
 fourth sitting before the repository-local convention was applied; both were deleted; nothing kept
