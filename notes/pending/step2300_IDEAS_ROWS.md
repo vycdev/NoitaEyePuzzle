@@ -28,3 +28,9 @@ Tier 1 rows (SIGNAL / NOTHING / UNCLEAR plus one numerical line):
 
 No idea was tested; no arithmetic was run at the eyes' parameters. Full report:
 `notes/gather/GATHER_2300.md`. Receipts: `results/gather_2300_20261208/`.
+
+Fourth session close (06:41–06:45 UTC): a final live re-check of both wikis (06:00–06:50 window, zero
+edits each) and r/noita after 05:55 (zero new posts; newest `1yfptk1` at 06:00:14Z, already listed)
+found no change, so the counts stand at 25 source rows, 9 information rows and 5 ideas, and the
+territory is current as of 2026-12-08. Measured reading span about 107 minutes against the
+120-minute floor; the shortfall is stated in the note's Clock section.

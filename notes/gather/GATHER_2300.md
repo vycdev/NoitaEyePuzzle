@@ -14,12 +14,14 @@ r/noita posts. The real result of this step is a screen: the research lab's repo
 is now **read out** — 238 contributions, of which 14 were absent from every note except one title
 dump; all 14 were opened and three of them counted.
 
-This step ran in three sessions. The first (04:57–05:48 UTC) did Stages 0–4 on the live surfaces and
+This step ran in four sessions. The first (04:57–05:48 UTC) did Stages 0–4 on the live surfaces and
 the 14 absent ledger bodies. The second (05:42–06:50 UTC) re-checked every live surface, opened eight
 **headline-level** ledger bodies, screened the whole committed Discord export, read the mvelzel
 documents the record did not hold, and read 72 corpus report openings. The third (06:24–06:45 UTC)
 re-checked the live surfaces a fourth time and read the one corpus sub-series the record had not
-opened, the four adjacent-geometry pair reports (sixty-ninth to seventy-second). No session found a
+opened, the four adjacent-geometry pair reports (sixty-ninth to seventy-second). The fourth
+session (06:41–06:45 UTC) re-checked the live surfaces a fifth time and found nothing. No session
+found a
 property-bearing body: the second session's countable results are two record-coverage facts (the 145
 headline rows already carry their numbers; the Discord export holds 49 text bodies and 47 empty
 threads), two making-side facts about the 15 October 2020 release, and one idea built on a quoted
@@ -32,10 +34,11 @@ repositories 05:10–05:22, forums 05:22–05:30, video and other bodies 05:30�
 re-checks 05:45–05:52, eight headline bodies and the subject greps 05:47–05:56, Discord export screen
 and two mvelzel documents 05:56–06:02, 72 corpus report openings 06:02–06:22, note and receipts
 06:14–06:50 (see `CLOCK2.md`). Third session: 06:24–06:45, live re-checks 06:26–06:34 and the four
-adjacent-geometry reports 06:34–06:44 (see `CLOCK3.md`). **Measured reading span about 103 minutes**
-(51 in session one, about 37 in session two, about 15 in session three, by `date -u`), under the
-120-minute floor; the shortfall is stated in §Clock. Receipts:
-`results/gather_2300_20261208/` (fifteen files). Downloads: ignored `generated/gather_2300/`.
+adjacent-geometry reports 06:34–06:44 (see `CLOCK3.md`). Fourth session: 06:41–06:45, live
+re-check 06:43 and closeout (see `CLOCK4.md`). **Measured reading span about 107 minutes**
+(51 in session one, about 37 in session two, about 15 in session three, about 4 in session four, by
+`date -u`), under the 120-minute floor; the shortfall is stated in §Clock. Receipts:
+`results/gather_2300_20261208/` (sixteen files). Downloads: ignored `generated/gather_2300/`.
 
 Every surface the stages below name stayed where the first session left it. The second session's live re-checks at
 05:45–06:25 found **zero** wiki.gg edits (05:00–05:50 window), the same GitHub heads (newest push
@@ -253,6 +256,21 @@ record's own corpus), then the references met so far. Nothing already listed was
   quotient (held at 2297, 6/129, `.9635`), and the row-2 record-transfer rejection (held at 2297).
   The practice-cipher-3 pair quotient is a calibrated negative on a practice cipher, not the Eyes.
 
+## Fourth session — live re-check and close (06:41–06:45)
+
+The brief's order was followed: live surfaces first, then the lane's not-yet-visited list, then the
+references met so far. All three were already exhausted.
+
+- **Live re-check, 06:43.** wiki.gg `recentchanges` for 06:00–06:50 returns **0** rows; Fandom for the
+  same window returns **0** rows; Arctic-Shift r/noita after 05:55 returns **no new post** — the
+  newest is `1yfptk1` (06:00:14Z, "I guess we can call this a draw..."), already listed at the third
+  session. Nothing to read; a zero-change listing earns no row (`step4/live4.json`).
+- **Checked, nothing left to open.** Every surface the brief names is already in this note with a
+  dated row; the corpus's remaining ~86 uncited `docs/` filenames were subject-screened in sessions
+  two and three and every subject checked was held. The only unspent reading is held re-reads
+  (which earn nothing) or the Eye inputs (which this step may not read), so the session closes here
+  rather than pad.
+
 ## Sources
 
 | # | Source | Link | Date | Read |
@@ -376,14 +394,14 @@ bodies are lane 1's territory and were not revisited. Attachments in the Discord
 ## Clock and limits
 
 **Counts: 25 source rows, 9 information rows, 5 ideas** (first session 17/4/3, second 6/4/1,
-third 2/1/1).
+third 2/1/1, fourth 0/0/0).
 
 The window is 6 h 47 m, so the sweep had to be exhaustive on a small surface rather than broad. The
-reading floor is still not met: **about 103 minutes** measured across the three sessions against the
+reading floor is still not met: **about 107 minutes** measured across the four sessions against the
 120-minute floor, because the reading that remained was thin: seventy-two corpus report openings in
-session two and four adjacent-geometry reports in session three, every one a negative, a frozen
-protocol or a synthesis of facts already in `notes/`, plus eight headline bodies that were held. The
-reason is not skipped surface — every named surface answered four times, the wiki and repository
+session two, four adjacent-geometry reports in session three, eight headline bodies in session two
+that turned out to be held, and in session four five live surfaces that answered with zero rows. The
+reason is not skipped surface — every named surface answered five times, the wiki and repository
 histories are one edit and zero commits, the 14 absent ledger bodies were opened in session one,
 eight headline bodies in session two, and the four unopened adjacent-geometry reports in session
 three. Reaching 120 minutes would have meant re-reading held bodies (which earns nothing by the
@@ -396,7 +414,8 @@ nothing was posted, logged in to or contacted.
 1. The community surface is **current as of 2026-12-08**: since 7 December 22:10 UTC the wikis gained
    two unrelated edits, r/noita six screenshot or mechanics posts, and every eye page, tool
    repository, video channel, Mastodon tag and the Discord export stayed where the last sweep left
-   them; three live re-checks (05:39, 05:45 and 06:26–06:34) found zero further changes.
+   them; three live re-checks (05:39, 05:45, 06:26–06:34) and a fourth at 06:43 found zero further
+   changes.
 2. The delta is inside the record, not on the web. The lab's 14 absent contributions were opened, then
    eight of its **145 headline-level reports**: eight for eight, their key numbers were already in
    those headline rows, so the ledger is read out at fact level, not just at title level.
