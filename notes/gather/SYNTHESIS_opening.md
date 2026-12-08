@@ -2,7 +2,8 @@
 
 Lane 1, step 2305. **Synthesis of our own accepted record.** Two sittings. The first began `date -u`
 **2026-12-08 08:15:45 UTC** and committed pass 1 at 08:25 (72 rows, 12 claims, 11 contradictions, 29 tests); the
-second began 08:26 and extended the same note to the end of the reading floor: pass 2 re-screened with a wider
+second began 08:26 and ran a second pass, stopping once the widened terms stopped yielding new live rows (the
+runner's 110-minute reading floor was not padded, per the task's no-padding rule): pass 2 re-screened with a wider
 term list, added 36 live rows, six claims, four contradictions and three limits, listed the 23 struck or answered
 rows the wider terms met, and added 32 ranked tests and twelve more spot-checks. No network fetch, no test, no
 formula evaluated, no arithmetic at 83, 1,027, the window lengths or the panel counts, no Eye input read or
