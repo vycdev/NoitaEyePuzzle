@@ -595,9 +595,9 @@ remains unvisited, re-checked the note against its receipts and changed nothing.
 (`date -u` 09:42 UTC, continuation 6, closed 09:48) likewise opened no new source — the state file's
 "Not yet visited" section still records no unread lane-2 territory and the next lane-2 delta sweep is
 not due before 2026-12-11 05:30 UTC — and closed the one stale sentence above that still described
-the screen as table-only. No reading floor applies to a synthesis: the screen stood exhausted (no unvisited
-lane-2 territory, the next delta sweep not due before 2026-12-11 05:30 UTC) and the step ended there, which is
-the honest outcome for a synthesis step.
+the screen as table-only. No minimum reading time applies to a synthesis: the screen stood exhausted (no
+unvisited lane-2 territory, the next delta sweep not due before 2026-12-11 05:30 UTC) and the step ended
+there, which is the honest outcome for a synthesis step.
 The second pass was widened once, as the task allows, and the 26 rows it added are marked "Second
 pass" in `source_rows.tsv`; the ten rows the third session added come straight from `EYE_FACTS` and
 are marked "Third session". The fifth sitting's fifteen rows come from stage prose, not from the tables, and four of them
