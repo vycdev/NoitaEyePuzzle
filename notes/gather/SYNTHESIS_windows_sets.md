@@ -15,7 +15,7 @@ No scratch was created; the temporary additions files under `generated/gather230
 
 ## Answer
 
-The record holds this property more densely than any other single one: 172 accepted rows name it and they
+The record holds this property more densely than any other single one: 173 accepted rows name it and they
 merge into twenty claims. But it has named the property four different ways — a community 28-window
 diagonal scan, a seven-context chord system, the research lab's thirteen fixed windows plus its separate
 four-wall 28-triangle passage, and our eighteen windows with 246 repaired pairs — and has carried
@@ -37,7 +37,7 @@ density calibration is) but it is first by how many published results depend on 
 
 1. **What was done:** screened the Information and Ideas tables of `GATHER_2161`–`GATHER_2302`, plus
    `EYE_FACTS.md`, `IDEAS.md` and `DEV_STATEMENTS.md`, for every row that quantifies over the
-   eighteen-window panel or the East/West partition; 172 rows survive a rule that excludes rows merely
+   eighteen-window panel or the East/West partition; 173 rows survive a rule that excludes rows merely
    *using* isomorphs, and they merge into twenty claims.
 2. **What the record says:** our panel is 18 windows of 25–34 glyphs carrying 246 unique aligned pairs
    after the 2013 repair, is *not* a set of literal copies (three pairwise incompatibilities on record),
@@ -96,7 +96,8 @@ classes and the repair intersection (facts 31, 38, 43, 46, 57), bringing the tot
 East-West, 5 both, 1 neither = 165**. A tenth pass added two more hard rows on the same
 incompatibility (facts 14 and 21), for 167 rows. An eleventh pass over the lab rows quoted in
 `GATHER_2291`/`GATHER_2294` added five that speak of the 28-windows and the body pairings (`F2291-9`,
-`F2294-3`, `-7`, `-9`, `-10`), giving **129 window, 37 East-West, 5 both, 1 neither = 172**.
+`F2294-3`, `-7`, `-9`, `-10`), giving 172. A twelfth pass added the no-ordering row (`F2297-15`), for **129 window, 38 East-West,
+5 both, 1 neither = 173**.
 
 Two negative results worth recording. `DEV_STATEMENTS.md` contains **nothing** on this property — no
 developer statement mentions a window, isomorphism, alignment or repeat; every row is our own measurement
@@ -117,7 +118,7 @@ or a community/lab claim quoted in a gather note. And the non-English press row 
 | M8 | The adjacent-geometry status moved from 18/0/3 to "injection artifact" | F2297-2, F2300-9 |
 | M9 | The lab's thirteen windows are a different object with their own coordinates and findings | F2291-1/-2/-4…-13/-25, F2294-1, F2300-3, F2300-9 |
 | M10 | Four registries are in play (28, seven contexts, 13 plus the 28-triangle passage, 18); the community's four 28-windows cannot share the same 28 inputs under ordinary fixed-output GAK | F2229-12, F2297-2, F2291-1, F2294-1, F2251-32, fact6/7 |
-| M11 | East and West pair, with one unresolved swap, and the pairing is corroborated by the first-symbol digit chain, the body-distance table (E1/W1 8, E4/W4 8, E4/E5 9) and the at-most-four-panel shared-key limit | F2205-19, F2291-18, F2291-19, F2291-23, F2294-3, F2294-9, F2294-10 |
+| M11 | East and West pair, with one unresolved swap, and the pairing is corroborated by the first-symbol digit chain, the body-distance table (E1/W1 8, E4/W4 8, E4/E5 9) and the at-most-four-panel shared-key limit; no ordering evidence separates reset from continuation | F2205-19, F2291-18, F2291-19, F2291-23, F2294-3, F2294-9, F2294-10, F2297-15 |
 | M12 | At cell level the sides barely differ: two disjoint cells, and a ladder from 0.069 to 0.478 to 0.544/0.567 | F2251-19, F2251-20, I2251-2, I2251-4 |
 | M13 | The community closed East/West parity by argument, not by count; our reflection, overlay and half-text screens all returned NOTHING | F2251-38, F2208-116, A82, A28, A49, G08 |
 | M14 | Side-specific structure exists: East 3's partner change, the East/West-only offset excluded, the 19/18-glyph stretches, openings longer than any in-game pair, plus six named side-specific rows (band order, Waite third wall, Korean East 1, odd-East first-glyph counts, the East 4/5 stereo pair, space-side parity) | F2288-25, F2288-30, fact108, I2300-4, F2291-6, I2288-6, I2288-7, I2288-9, I2248-1, I2294-5, I2140-1, I2135-1 |
@@ -131,7 +132,7 @@ or a community/lab claim quoted in a gather note. And the non-English press row 
 M14 is the claim the widened screen changed most: its seven additions are all *tests* or *unverified
 external strings*, not measurements, so they extend the finding without strengthening it.
 
-Of the 172 rows, 114 feed a merged claim; the other 58 are named tests or limits, mapped in
+Of the 173 rows, 114 feed a merged claim; the other 58 are named tests or limits, mapped in
 `ranking.tsv` and `limits.tsv` rather than restated as claims. M19 and M20 are the sixth pass's addition. Both are families of *tests*, not measurements: they were
 missed because every one of them speaks about copies or placement rather than about windows, and the
 first five passes had screened on window vocabulary. They do not change any measured claim; they enlarge
@@ -183,7 +184,7 @@ Each limit names the row that stops it. It does not decide any letter value, wor
 hidden text (L2, `fact4`, `fact33`: sixteen matched parents reject identically); not a glyph role or
 the space convention (L3, `fact170`, `fact171`: the exclusion needs all 246 copied positions and
 collapses under 31 pair drops); not a move size, family or deck law (L4, `fact176`, `fact172`,
-`fact186`); not which East pairs with which West (L5, `F2291-18`, `F2291-19`); not whether a two-class
+`fact186`); not which East pairs with which West (L5, `F2291-18`, `F2291-19`, `F2297-15`); not whether a two-class
 split exists at all (L6, `I2228-3`, unrun); not the number of independent trials (L7, `I2301-10`,
 `I2234-3`, `fact12`); not whether the panel is significant or ordinary (L8); not whether our panel is
 the maker's panel (L9, `F2291-13`: an equality pattern is not identical letters); not a reading
@@ -194,7 +195,8 @@ set holds (L12, `I2301-14`, `I2301-10`); not where East 3's partner change sits 
 and not whether any side-specific external string is a transcription at all (L15, `I2248-1`,
 `I2288-9`, `I2294-5`), nor whether copying has a direction or a donor side (L16, `I2281-2` against
 `I2281-10`), nor whether the positions where a pair differs are copying noise or meaningful text
-(L17, `I2256-15`, `I2281-13`).
+(L17, `I2256-15`, `I2281-13`), nor whether the copy premise should use all eighteen windows or the 12/16
+maximal subsets (L18, `fact9`, `fact34`).
 
 ## Stage 5 — every named test on this property, ranked (`ranking.tsv`)
 
@@ -249,7 +251,7 @@ own 46-triangle join already supplies a candidate container for every pair insid
 
 ## Stage 7 — the check
 
-Seventy-four cited rows re-read against their sources (eighteen in the first session, twenty in the second
+Seventy-five cited rows re-read against their sources (eighteen in the first session, twenty in the second
 and third, eleven in the sixth and seventh passes, four in the eighth, five in the ninth, two in the tenth,
 five in the eleventh, nine lab rows in the twelfth): `F2242-14`, `F2291-1`, `F2291-7`, `F2291-13`, `F2291-18`, `F2291-19`,
 `F2251-19`, `F2251-20`, `F2300-3`, `F2300-9`, `F2288-25`, `F2239-2`, `I2300-4`, `F2175-4`, `fact165`,
@@ -258,8 +260,8 @@ five in the eleventh, nine lab rows in the twelfth): `F2242-14`, `F2291-1`, `F22
 `F2228-10`, `F2240-29`, `F2240-28`, `F2294-1`, `F2251-32`, and in the sixth pass the ten new rows
 `I2280-7`, `I2281-1`, `I2281-2`, `I2281-5`, `I2281-10`, `I2281-11`, `I2281-12`, `I2281-13`, `I2256-15`,
 `I2288-8`, in the seventh pass `I2288-2`, in the eighth `fact23`, `fact34`, `fact60`, `fact69`, and in the ninth `fact31`, `fact38`, `fact43`,
-`fact46`, `fact57`, in the tenth `fact14`, `fact21`, in the eleventh `F2291-9`, `F2294-3`, `-7`, `-9`, `-10`, and in the twelfth `F2291-2`, `-4`, `-5`, `-6`,
-`-10`, `-11`, `-12`, `-15`, `-25`.
+`fact46`, `fact57`, in the tenth `fact14`, `fact21`, in the eleventh `F2291-9`, `F2294-3`, `-7`, `-9`, `-10`, the twelve lab rows `F2291-2`, `-4`, `-5`, `-6`, `-10`, `-11`, `-12`,
+`-15`, `-25`, and in the thirteenth pass `F2297-15`.
 All match on id, step and claim
 (`spotcheck.tsv`). Defects found and corrected: `F2300-3` sits at line 363 of its note, not 367 (that
 line is `F2300-7`); `F2251-20` also prints bin-width values 0.533/0.456/0.511, which the merge row had
