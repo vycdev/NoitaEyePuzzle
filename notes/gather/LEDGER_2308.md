@@ -234,6 +234,27 @@ ledger step with no reading floor, 0 sources, 0 information items and 0 ideas, f
 not to sit out a clock, so no source was read and the counts stay 0 / 0 / 0. No row, verdict, receipt or shortlist
 row changed at this sitting; only this record paragraph was added.
 
+## Eleventh sitting (continuation 10), 2026-12-08 10:57–11:00 UTC
+
+This sitting read the committed note, `results/gather_2308_20261208/`, `notes/GATHER_SHORTLIST.md` and `git log -3`,
+then re-ran the stage-5 checks mechanically; the working tree was clean before the sitting and no verdict changed.
+Re-checked: the 2305 section keeps three of five with `I2305-3` and `I2305-4` struck on `## Iteration 2305 result`
+and `I2305-1`, `-2`, `-5` unchanged; `I2306-SYN` is struck on the same pointer and appears nowhere as live; the 2304
+section has ten rows — five kept (`I2304-1` merged with `-10`, `-4`, `-5`, `-7`, `-8`), four struck (`-2`, `-3`,
+`-6`, `-9`) and `-10` merged — matching its header. The current shortlist section numbers exactly twenty rows, each
+resolving to one `unrun` row in `notes/IDEAS.md`; the only struck or merged ids inside that section sit in its
+removal paragraph or the tail's live ids. `notes/pending/` holds only `step2307_IDEAS_ROWS.md`, which is 899 bytes
+as committed in `9d82eaab3` (the tenth sitting's "1001 bytes" was a miscount) and states "Tier 1 rows: **none**";
+step 2307 has no result entry (`grep -cF "## Iteration 2307 result"` returns 0), so the stage-5 rule permits the file
+and folding it would repeat the `I2306-SYN` defect. `grep -cF` finds `## Iteration 2303 result`, `## Iteration 2304
+result` and `## Iteration 2305 result` once each in `~/eyeloop/journal.md` and `## Iteration 2306 result` zero times.
+All four forbidden opening phrasings, including a case-insensitive `the 66`, return zero hits in both files.
+`check_artifact_budget.py`, `build_research_map.py` (332 nodes, PASS) and `test_research_map.cjs` (11 pass, 0 fail)
+pass. Continuation (10) again asked for new sources until 110 minutes past 10:14 UTC; the task body sets this as a
+ledger step with no reading floor, 0 sources, 0 information items and 0 ideas, forbids proposing an idea, and says
+not to sit out a clock, so no source was read and the counts stay 0 / 0 / 0. No row, verdict, receipt or shortlist
+row changed at this sitting; only this record paragraph was added.
+
 ## Limits
 
 Nothing was read, fetched, downloaded, run or evaluated. No source was opened, no note of another lane was edited,
