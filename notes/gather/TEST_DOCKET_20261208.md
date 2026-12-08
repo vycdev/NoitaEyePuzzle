@@ -9,8 +9,8 @@ Read: `SYNTHESIS_opening` (lane 1, provisional, commit `85c9219b0`), `SYNTHESIS_
 receipts, and (in the continuation) the `notes/IDEAS.md` fold tables for steps 2256, 2262, 2274,
 2275, 2276, 2277, 2278 and 2279. Receipts: `results/gather_2307_20261208/`. Stage 1 also repaired
 three stale cross-note citations, a reading-floor claim and a sitting count in
-`SYNTHESIS_norepeat_labels` and its `COUNTS.txt`; no substantive claim, count or verdict in that note
-changed.
+`SYNTHESIS_norepeat_labels` and its `COUNTS.txt` (and the two receipt cells that repeated the same
+citations); no substantive claim, count or verdict in that note changed.
 
 ## Five-line summary
 
@@ -187,6 +187,13 @@ struck rows, the opening's thirty-seven correction rows (thirty-six distinct ids
 has no header row) or the four the 2304 review lists. The one qualified status is `I2234-1`, marked
 live with its calibration half struck by 2304; the id itself is on no strike list. Nothing was changed
 by this pass and no test was run.
+
+A seventh continuation (11:10–11:18 UTC) opened no new source and found one residual defect: the two
+receipts 2304 calls its "full table" still carried the pre-repair line citations and the stale
+"second of 61". `merged_claims.tsv` (`M31`, `M32`) and `contradictions.tsv` (`C17`) now carry the row
+id, the verbatim phrase and commit `85c9219b0`, and "fourth at 6.0/h"; a grep for `line 179`,
+`second of 61` or `SYNTHESIS_opening.md 48` returns 0 in both receipts and in the note, and both
+receipts keep their field counts. Recorded in `citation_audit.tsv` and in 2304's `COUNTS.txt`.
 
 The continuation read only the strike and status entries already in the clone: the `notes/IDEAS.md`
 fold tables for steps 2262, 2274, 2277, 2278 and 2279, and `~/eyeloop/RESEARCH_STATE.md`'s "Not yet
