@@ -178,9 +178,10 @@ file. `notes/gather/GATHER_2324.md` does not exist, as in earlier steps.
 The step had already closed in the earlier session: commit `c146d0b7e` at 18:51:22 UTC held the
 docket edit, this note, the four receipts and the pending rows, and `main` was level with
 `origin/main`. The continuation therefore restarted nothing. It re-verified the committed result
-against the parent commit with a new independent script,
-`results/gather_2324_20261208/scripts/verify_after_commit.py`, which parses the markdown table it
-finds rather than reading the receipt back.
+against the edit's pinned parent with a new independent script,
+`results/gather_2324_20261208/scripts/verify_after_commit.py` (its `BASE_REF`/`COMMIT_REF` default
+to `c146d0b7e^` and `c146d0b7e`, so a re-run reproduces the receipt after later commits land), which
+parses the markdown table it finds rather than reading the receipt back.
 
 `results/gather_2324_20261208/audit_after_commit.tsv` has 29 checks, **29/29 PASS**: 43 rows numbered
 1–43 with ids, questions and settle cells unchanged; cost changed at exactly

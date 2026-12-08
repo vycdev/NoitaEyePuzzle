@@ -5,10 +5,15 @@ receipts. No Eye-derived file, no test, no formula, no network.
 Writes nothing; prints one TSV row per check.
 """
 
-import hashlib
+import os
 import re
 import subprocess
 import sys
+
+# The docket edit and its parent, pinned so a re-run reproduces the same receipt
+# after later commits (including this one) land on top.
+BASE = os.environ.get("BASE_REF", "c146d0b7e^")
+COMMIT = os.environ.get("COMMIT_REF", "c146d0b7e")
 
 DOCKET = "notes/gather/TEST_DOCKET_20261208.md"
 RECEIPT = "results/gather_2320_20261208/docket_align.tsv"
@@ -53,7 +58,7 @@ def tsv(path):
 
 cur = table(open(DOCKET, encoding="utf-8").read())
 old = table(subprocess.check_output(
-    ["git", "show", "HEAD^:" + DOCKET]).decode("utf-8"))
+    ["git", "show", BASE + ":" + DOCKET]).decode("utf-8"))
 
 add("docket row numbers", "1..43", ",".join(map(str, sorted(cur))),
     sorted(cur) == list(range(1, 44)))
@@ -152,7 +157,7 @@ for phrase, want in [
 
 # commit scope
 files = subprocess.check_output(
-    ["git", "show", "--name-only", "--format=", "HEAD"]).decode().split()
+    ["git", "show", "--name-only", "--format=", COMMIT]).decode().split()
 forbidden = [f for f in files if f in ("notes/IDEAS.md", "README.md", "AGENTS.md",
                                        "data/research-map.json", "research-map.html")]
 add("commit touches no shared owner file", "0", forbidden, not forbidden)
