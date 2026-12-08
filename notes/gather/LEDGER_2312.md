@@ -167,6 +167,38 @@ trusting them, with `grep`, `awk`, `sort` and `wc` over files already in the clo
 This pass changed no cell, verdict, count or heading; it is a re-measurement of the same receipts, and its numbers are
 appended to `COUNTS.txt`.
 
+## Closing sitting (same step): the gate re-derived and the ambiguous grounds read
+
+The last re-check of this step touched nothing it had not already written, and it read only local record files
+(`notes/IDEAS.md`, the journal entries named below, the receipts), never an outside source. Four things were
+re-measured and one receipt sentence was corrected.
+
+- **The three counts, third derivation.** `scripts/ledger_2312_inventory.awk` over `notes/IDEAS.md` returns 601 rows
+  whose cell counts are 51 three-cell, 33 four-cell, 479 five-cell, 37 six-cell and 1 seven-cell — the seven being
+  `I2252-2`, whose math cell carries an escaped pipe. Five-or-more is 517, under five is 84, six-column is 37, and
+  fourteen cells still print "gathering; unrun". Same numbers as Stages 1 and 2, so the 516/85 naive split is still
+  the only disagreement and still `I2306-SYN`'s missing trailing pipe.
+- **Why the eighteen are ambiguous, in the journal's words.** `## Iteration 2210 result` reads "Accepted 9 sources, 34
+  facts and 6 ideas" and names no idea; `## Iteration 2213 result` reads "the shortlist's I2213-4 have no row in the
+  note"; `## Iteration 2214 result` reads "kept 2, 4, 5, 6 and 7", which leaves `I2214-8` and `-9` unmentioned. Each
+  ground above therefore rests on a sentence that `grep -F` finds, not on the absence of one.
+- **The 2247 case, sharpened.** Its heading is verbatim `# Step 2247 — Carlitz rank 2 and the one-variable primaries
+  (gathering)`, and the paragraph directly under it says "the five 2243 rows missing from its pending file
+  (I2243-1…-5) and 2244's accepted rows (I2244-1…-12, -15, -16, -18)". So Stage 3's phrase "except the prose" is the
+  precise one: the ids are named in the fold paragraph, never in the heading, and the twenty rows still sit under it
+  with no `##` of their own. A repairable heading would need the *heading* to state the folded step; this one states
+  its own, which is why it stays listed.
+- **Stage 5's two repairs, re-grepped.** `notes/gather/LEDGER_2310.md` now holds zero occurrences of
+  `step2307_IDEAS_ROWS` and zero of `39767`, and two of `Iteration 2306 result`.
+- **One receipt sentence corrected.** `fold_gate.tsv`'s header said the two pending files' steps "have no journal
+  result entry yet". That was true when the gate was written and is false now — `## Iteration 2309 result` and
+  `## Iteration 2311 result` each grep exactly once, and a 2313 file has arrived whose entry greps zero times. A gate
+  header must not freeze a journal fact that changes between steps, so it now says that whether a step may be folded
+  is tested fresh at fold time by G0 and fixed nowhere in the header. No check, count, cell or verdict changed.
+
+Receipts re-counted this sitting: `repairs_2312.tsv` 46 rows, `result_cells.tsv` 121 rows, `misheaded.tsv` 10 rows
+plus its header, `fold_gate.tsv` G0–G10, `shortlist_recert_2312.tsv` 20 rows all `PASS`.
+
 ## Limits
 
 Nothing was read, fetched, run or evaluated. No Eye input was opened, hashed, searched or measured; no test, score,

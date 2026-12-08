@@ -1,6 +1,7 @@
 # Step 2312 fold gate.  A per-id checklist for the next fold.  It names the checks, not the
-# rows: the two pending files are NOT read here (steps 2309 and 2311 have no journal result
-# entry yet), so nothing below has been run against them.  grep/awk only.
+# rows: no pending file is read here and nothing below has been run against one.  Whether a
+# step may be folded is not fixed in this header but tested fresh at fold time by G0, because
+# entries appear in the journal between steps.  grep/awk only.
 check	column	rule	how_to_run
 G0	pending_steps	Refuse to fold a pending file whose step has no `## Iteration <step> result` in ~/eyeloop/journal.md; count the headings with grep -cF and stop on 0.	grep -cF '## Iteration 2309 result' ~/eyeloop/journal.md
 G1	id	Take the row's id cell verbatim, strip a leading "| " and a trailing " · …" suffix; the id's own step is the four digits after I. Never take the step from a heading.	awk -F'|' '/^\| *I[0-9]/{gsub(/^ +| +$/,"",$2); print $2}'
