@@ -8,7 +8,7 @@ Wayback Machine) or a held re-read, so the shortfall is stated rather than fille
 Read only: no posting, comment,
 vote, account, login, contact, purchase, game launch, download or image read; no Steam client.
 
-Counts: **15 sources**, **14 information items**, **2 ideas**. Nothing was tested, counted, fitted or
+Counts: **14 sources**, **14 information items**, **2 ideas**. Nothing was tested, counted, fitted or
 measured; no arithmetic at 83, 1,027, the window lengths or the panel counts; the eye panels were not
 re-examined and no image was opened. The one question: what does the 2024–26 record establish about
 the eight letter-bearing pillars and their empty circles beside ESA's scales statue, and does any body
@@ -136,11 +136,10 @@ silence is a fact about the maker's practice, not a gap to fill: he added the in
 announcing it and has not spoken about it in two years. The contrast with his earlier habit is sharp:
 in July 2015 two ESA Steam announcements said "a new, secret room – we'll see who'll find it first" and
 "a secret easter egg… a cool reward for those who manage to locate and access it" (held register,
-DEV_STATEMENTS); the 2024 letters got no such line. A November 2024 interview transcript
-(Dracneck and Friends, S2293-17) is the one post-port long-form maker text I could read: it covers his
-history, Baba's rules code, ESA's release and its post-release maintenance, and Noita's origin, and it
-never mentions the port, the stands or their letters; the 2025 Nice Games Club episode page publishes
-no transcript, so it yields nothing. One 2017 thread (uncounted, outside the window) has the maker
+DEV_STATEMENTS); the 2024 letters got no such line. A November 2024 interview transcript is already held at S2213-17 and S2238-29 and is therefore ○:
+re-read, it covers his history, Baba's rules code, ESA's release and its post-release maintenance, and
+Noita's origin, and it never mentions the port, the stands or their letters; the 2025 Nice Games Club
+episode page publishes no transcript, so it yields nothing. One 2017 thread (uncounted, outside the window) has the maker
 diagnosing ESA's own signposting: "I feel that ESA had a situation where players couldn't really
 determine which puzzles were related to which secrets, which kinda hurt some of the secret-hunting
 gameplay" — context for why an added panel can sit unread, not a statement about the stands. The same
@@ -186,16 +185,16 @@ the wiki.gg pages and of TV Tropes could not be read.
 | S2293-14 | [Steam discussion, "Fuller Course Achievement (edit: solved)"](https://steamcommunity.com/app/350070/discussions/0/595155000271864304/) | 2025-07-19 | A 199%→201% completion chase; the missing 2% came from a pre-teleporter cutscene, not the stands; one comment. |
 | S2293-15 | [Steam discussion, "Any way to play older versions?"](https://steamcommunity.com/app/350070/discussions/0/595154189866279928/) | 2025-07-10 | How to fetch the last pre-port build through a depot manifest (`download_depot 350070 350071 6718298598737953408`) and run it beside the current build. |
 | S2293-16 | [MP2 Games, Mastodon account archive](https://mastodon.gamedev.place/@mp2games) | 99 posts, 2023-08-02 → 2026-12-03 | The studio's own timeline: project announcements and screenshots; no post, alt text or content warning mentions ESA, the port or Hempuli. |
-| S2293-17 | [Dracneck and Friends, Episode 01: Arvi Teikari, transcript on Zencastr](https://zencastr.com/z/1skOmSFP) | 2024-11-07 | The whole 102k-character transcript: Finnish candy, game-dev history, Baba Is You's rules code, ESA's release and post-release maintenance, Noita's origin, puzzle design; no mention of the 2024 port, the stands or their letters. |
 
 ○ Re-reads that earn nothing: **S2290-6** (the held 2016 thread; its 28-02 passage and the two answers
 are read here for the first time and feed F2293-6, but the source row earns nothing), **S2290-48**
 (the held 2015 General Help Thread; its page-27 statue question feeds F2293-13, no row), **S2290-49**
-(the held June 2015 questions thread; its "just decoration" answer feeds F2293-14, no row) and **S2290-56**
+(the held June 2015 questions thread; its "just decoration" answer feeds F2293-14, no row), **S2213-17 /
+S2238-29** (the held 2024-11-07 interview transcript, re-read for F2293-12) and **S2290-56**
 (the held achievement guide, re-read for the achievement list; it feeds prose only). S2293-5 and
 S2293-7 are withdrawn for that reason and the IDs are left unused rather than renumbered. A factual
 correction: S2290-6 dates the thread 2018; its opening post is 2016-12-30 and the two answers are
-2016-12-30 and 2016-12-31. Every other row was read for the first time. **Read but feeding no item**
+2016-12-30 and 2016-12-31. Every other row except S2293-17 was read for the first time. **Read but feeding no item**
 (so not counted): the Nice Games Club 2025 episode page (no transcript, 1.5 kB of text), the
 doope.jp 2024-10-14 port article (Japanese; repeats the changelog, no content claim), and the Steam
 news index for the app.
@@ -222,7 +221,7 @@ the Wayback Machine (503 all run).
 | F2293-9 | S2293-8 | A post-port spoiler map marks the extra-content pillars/keys/eyes and states that unlisted secrets are "just Easter eggs"; its author declined in 2026 to update it. | The record has no post-port player statement that classifies unmarked secrets as cosmetic. |
 | F2293-10 | S2293-9 | A 2026 full-map rip with out-of-bounds and unused tiles reports the unused tiles as "nothing really interesting". | The `tileset17alt.png` claim is in the record; this is a second, independent out-of-bounds read that finds no payload. |
 | F2293-11 | S2293-10 | Yellow marks on the secret map can be the Crown's glitch replacing wall tiles with marked tiles. | The record treats the yellow crosses as map markings; this explains a class of apparent marks as a rendering effect. |
-| F2293-12 | S2293-13, S2293-17 | Across 160 maker posts from 2024-07 to 2026-12 and a November 2024 interview transcript, the only ESA items are the port announcement (2024-10-11), ESA 2 development and the game's release/maintenance history; **no post, reply or interview mentions the letters, the room or a hint**. | The record holds the maker's 2024-10-23 blog post and his 2016 statements; it did not hold a dated sweep of his post-port social record and a 2024 interview transcript on this object. |
+| F2293-12 | S2293-13, S2213-17/S2238-29 ○ | Across 160 maker posts from 2024-07 to 2026-12 and a November 2024 interview transcript, the only ESA items are the port announcement (2024-10-11), ESA 2 development and the game's release/maintenance history; **no post, reply or interview mentions the letters, the room or a hint**. | The record holds the maker's 2024-10-23 blog post and his 2016 statements; it did not hold a dated sweep of his post-port social record; the interview transcript is held and is re-read here, not counted. |
 | F2293-13 | S2290-48 ○ (held; new passage) | A May 2015 player's numbered questions include "What about the statue in 28-02? (below the warp to the b/w maze area)"; the replies answer questions 4 and 6 and leave the statue unanswered. | The record read only posts #8–#13 of that thread; this post is on a later page and shows the statue was an open question from 2015, not only from 2016. |
 | F2293-14 | S2290-49 ○ (held; new passage) | A June 2015 player asks whether "the 6 pillars in the top right room" are "just red herrings"; Hempuli [developer] answers "1. The pillars are just decoration." | The record quotes this same reply for the Z rune and "MYSTERY PRESERVED!!" but not for the pillars; it is the maker's only statement about the room and it dates the blank six-pillar state to a first-party answer, not only to players' recollection. |
 
@@ -267,7 +266,7 @@ years since, and his only words about the room are a 2015 answer that its six pi
 
 ## Receipts
 
-`results/gather_2293_20261208/`: `sources.tsv` (17 rows: the 15 counted sources plus the two held
+`results/gather_2293_20261208/`: `sources.tsv` (17 rows: the 14 counted sources plus the three held
 re-reads, with id, url, date, bytes, sha256 and standing), `refusals.tsv`, `screen.txt` (the `grep -il`
 output), `quotes.txt` (the passages used, verbatim). Raw pages stay under the ignored
 `generated/gather_2293/` (6.7 MB).
