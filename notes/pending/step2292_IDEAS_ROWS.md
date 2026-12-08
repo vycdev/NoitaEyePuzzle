@@ -4,6 +4,15 @@ Written by lane 2, step 2292, 2026-12-08 UTC, for lane 1 to fold into `notes/IDE
 from another lane. Nine idea rows, none tested. The full argument, the Stage 0 screen and the thirty-eight
 information items are in `notes/gather/GATHER_2292.md`.
 
+**Two-sentence summary for the folder.** Fifteen early-modern many-document ciphers and one modern shared-pool
+setting were read, and no source states a rule for how one common sign pool was split between documents; the
+practice was mostly to leave the opening in clear or give the head its own table entries, and where a written
+homophone rule survives it says to rotate a letter's signs, not to pick freely. Nothing readable came out of this
+work (nothing was tested): the strongest quote is that giving salutations and addressee names "separate characters
+in the code table is a sign of cautious and wise behavior", which — read against the record's nested shared
+openings — predicts that the first glyph (label 66) is a copied table entry absent from the bodies rather than a
+body letter, and that prediction is the one a later step should count.
+
 **One correction to I2289-4 that the folder should carry.** I2289-4 made *recurrence* the discriminating
 prediction: if the head is part of the pool every document uses, its labels must also appear at body positions.
 The practice record read here weakens that: in every many-document system read, the openings are the part of the

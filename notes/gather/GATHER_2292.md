@@ -1,7 +1,7 @@
 # Gather 2292 — one pool of signs, many documents: how a codebook was built and allocated, and what that predicts about the first glyph (label 66)
 
-Lane 2, step 2292, 2026-12-07 23:18 → 2026-12-08 (UTC), in five sessions (first 23:18–00:08, second
-00:10–00:35, third 00:34–00:56, fourth 00:44–01:02 (the third and fourth overlap while the third closed out its commit), fifth 01:03–01:08; see `results/gather_2292_20261208/CHECKPOINTS.txt`).
+Lane 2, step 2292, 2026-12-07 23:18 → 2026-12-08 (UTC), in six sessions (first 23:18–00:08, second
+00:10–00:35, third 00:34–00:56, fourth 00:44–01:02 (the third and fourth overlap while the third closed out its commit), fifth 01:03–01:08, sixth (close-out) 01:07–01:16; see `results/gather_2292_20261208/CHECKPOINTS.txt`).
 Mode: **gathering only**. No test, count,
 formula, fit or arithmetic at the cipher's own scale was run; nothing was fitted to the eyes; no synthetic
 packet was generated. Every number below is quoted from its source and used only as the source uses it.
@@ -539,7 +539,7 @@ Every row has a link and a date; the five R rows are routes, not sources, and ea
 | F2292-9 | S2292-6 | Nulls are positional: they are "inserted ... in pairs at cipher boundaries", and also inside a word — a boundary is where mutes collect. |
 | F2292-10 | S2292-6 | Openings are clear text: "immediately following the opening sentence in clear text, Speciano encloses 35 cipher symbols"; the 1573 letter has "five cipher passages ... interwoven with clear Italian prose". |
 | F2292-11 | S2292-7 | The released generator's rule: Hc ⊂ Γ3 ∪ Γ4, 1 ≤ |Hc| ≤ 5, uniform draw inside Hc, keys independent per text, all drawn from a pool of 11,000 sequences. It also states the consequence plainly: "Because keys are generated independently, ciphertext entropy is not artificially constrained by global code reuse" - the released corpus is explicitly not the shared-pool setting. |
-| F2292-12 | S2292-7 | The size is threshold-driven: "characters must exceed frequency thresholds within a text to receive additional homophones", giving the source's ladder 2.12 (50 chars) → 4.50 (1000), rarest letter one code, commonest five. Its plaintext comes from HistCorp: 14 European languages, several genres and periods, with spelling-normalisation tools, so a frequency-dependent allocation is computed over a normalised, genre-mixed corpus and not over any one document. |
+| F2292-12 | S2292-7 | The size is threshold-driven: "characters must exceed frequency thresholds within a text to receive additional homophones", giving the source's ladder 2.12 (50 chars) → 4.50 (1000), rarest letter one code, commonest five; the threshold is computed inside each text, which is the one place the released generator and a shared pool pull in opposite directions. |
 | F2292-13 | S2292-8 | The plaintext behind such a corpus is HistCorp: 14 European languages, several genres and periods, with spelling-normalisation tools — so a frequency-dependent allocation is computed over a normalised, genre-mixed corpus, not over any one document. |
 | F2292-14 | S2292-9 | Spanish state practice distinguishes "cifras generales o particulares"; one key (**Cifrario B**) is indexed against dozens of 1554–1559 documents from different senders, and reconstructed keys are catalogued by user set and duration ("Cifrario mixto, usado entre 1554-1559 por Felipe II y Juana de Austria"). The research task is stated as identifying which key a ciphertext belongs to. A key document is "habitualmente del tamaño de un folio" with a very small sign hand, and reconstruction "nunca ofrece un cifrario completo": the working table is usually partial and identification proceeds from fragments. The study's own chronology section dates Cifrario B from 29 June 1554 to 24 April 1559 and names its users: "Felipe II; Juana de Austria; Consejo de Hazienda; Secretario Eraso, Juan Vázquez; don Juan de Villarroel; el arcobispo de Toledo" - seven holders of one table over five years - while Cifrario G ran from 30 July to 4 December 1556 for three named users. |
 | F2292-15 | S2292-10 | The 1566 general cipher has six sections (simple alphabet, two-letter combinations, three-letter combinations, double consonants, null signs, whole-word vocabulary). Its alphabet is the same house layout as the 1565 Spanish key: numbers ascending 12–43, each with a dot above, every vowel three numbers and every consonant one — so a "pool design", not a one-off, is what a court reuses across ciphers. Class is carried by the *script* as well as the mark: the trigram section is written in letter pairs ("an, en, in, on, un"), the alphabet and word codes in numbers, and in the particular cipher of the same year the vowels are "signos esteganográficos" while the consonants are numbers. |
@@ -622,13 +622,15 @@ I2292-8 as the reading that would defeat a purely shape-based test, and I2292-9 
   segments and clusters handwritten cipher glyphs and matches them to a reference alphabet database; style
   dominates over printed reference alphabets. Not a pool or a head, so no item.
 - `ecp.ep.liu.se` HistoCrypt issue archive and `histocrypt.org` proceedings/past-events pages — used only as
-  routes (R2292-3).
-- The Marburg paper's figures 1–16 are images and were not read; only the text claims about them are used.
-- OpenAIRE metadata for the 2025 key-extraction paper (title, handle `10062/109741`, abstract). The abstract is the
-  same one 2289 already held as S2289-59, so it is a re-read and earns nothing; the handle is recorded in Stage 4.
-- A search for commercial telegraph codebooks (printed volumes sold in ~100,000 copies, private supplements added
-  by their holders) surfaced the Cipher Museum page, the `cryptiana.web.fc2.com` articles and a 2025 Cryptologia
-  survey. It was **deliberately not read**: printed commercial codebooks are word/phrase codes and belong to the
+  routes (R2292-3); checked 2026-12-08.
+- The Marburg paper's figures 1–16 are images and were not read; only the text claims about them are used
+  (text read 2026-12-07).
+- OpenAIRE metadata for the 2025 key-extraction paper (title, handle `10062/109741`, abstract), read 2026-12-08.
+  The abstract is the same one 2289 already held as S2289-59, so it is a re-read and earns nothing; the handle is
+  recorded in Stage 4.
+- A search (2026-12-08) for commercial telegraph codebooks (printed volumes sold in ~100,000 copies, private
+  supplements added by their holders) surfaced the Cipher Museum page, the `cryptiana.web.fc2.com` articles and a
+  2025 Cryptologia survey. It was **deliberately not read**: printed commercial codebooks are word/phrase codes and belong to the
   signal-procedure family closed after 2283, and nothing in them would bear on a letter-homophone pool or on a
   header's signs. Recorded so the omission is a decision, not an oversight.
 - The 2025 proceedings' contents page lists *Dutch Cryptanalysis of Four American Diplomatic Codes in World War I*
@@ -647,15 +649,16 @@ I2292-8 as the reading that would defeat a purely shape-based test, and I2292-9 
 ## Found, not read
 
 - *A Material History of Medieval and Early Modern Ciphers* (Routledge 2017) — only the publisher preview was
-  reachable; paywalled body, no bypass attempted.
-- Corso's Italian PDF of the Borromeo paper (same content as the English one read).
+  reachable; paywalled body, no bypass attempted (checked 2026-12-08).
+- Corso's Italian PDF of the Borromeo paper (same content as the English one read; Zenodo 24726855, checked
+  2026-12-08).
 - Zenodo 19911173, *Establishing a Document Layout Analysis Baseline for Historical Cipher Keys* (2026) — found
   while routing; the record is a **model** deposit (checkpoints, evaluation summaries, scripts) whose paper is
   "to appear at HistoCrypt 2026", so there is no body to read; the key-image layout question is adjacent but not
   this question. The mirror that supplied the 2023 and 2025 volumes has no 2026 volume (directory listing checked
   2026-12-08), which is a second dated route for the 2026 body.
-- Retortillo Atienza's study cited by S2292-10 — not open access; the *Estudios Románicos* version of the same
-  author's work was read instead.
+- Retortillo Atienza's study cited by S2292-10 — not open access (checked 2026-12-08); the *Estudios Románicos*
+  version of the same author's work was read instead.
 
 ---
 
@@ -723,11 +726,12 @@ though CORE's API now gives its abstract (fifth session, "Skimmed"). The 2025 ke
 recorded as R2292-4, because the route is part of the result. The 2020 papal-cipher study was reached only on a
 third attempt (`uu.diva-portal.org`, two truncated transfers before a complete one) and is counted, because the
 whole body was read.
-Reading time: 23:18–00:08, 00:10–00:35, 00:34–00:44, 00:44–01:02 and 01:03–01:08 UTC, about 110 minutes across five
-sessions (47, 25, 10, 18 and 5; the third and fourth overlap because the third was closing out its commit while the
-fourth began). The fifth session met the continuation's 110-minute mark with the one new route left unvisited; its
-product was the abstract of the 2026 body, which decides nothing and is recorded under "Skimmed". The 120-minute
-floor in the original task is missed by about ten minutes, and the reason is stated rather than padded: the
+Reading time: 23:18–00:08, 00:10–00:35, 00:34–00:44, 00:44–01:02, 01:03–01:08 and 01:07–01:16 UTC, about
+110 minutes of reading of new sources across five sessions (47, 25, 10, 18 and 5) plus a sixth close-out
+session that read no new source and only verified the note against its receipts (header, item deduplication,
+counts, budget check, commit). The third and fourth overlap because the third was closing out its commit while the
+fourth began; the fifth and sixth overlap for the same reason. The 120-minute floor in the original task is missed
+by about ten minutes, and the reason is stated rather than padded: the
 information table was already over its soft cap when the fourth session began, and after the last body nothing on
 the remaining contents pages could bear on a pool or a head; the alternative would have been to re-read bodies
 already counted. A fourth body family that might have
