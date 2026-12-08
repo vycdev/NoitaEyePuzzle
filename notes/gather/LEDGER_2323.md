@@ -116,6 +116,8 @@ fetched or run.
 - `results/gather_2323_20261208/verify_continuation_8.tsv` — `0cbbc000db403e6fad14f242c490e9c2e87559d3`
 - `results/gather_2323_20261208/scripts/verify_head_c12.py` — `7087bae1c216f7dd311de8cc3c3292c2826e86a9`;
   `verify_continuation_9.tsv` — `0cbbc000db403e6fad14f242c490e9c2e87559d3` (identical to `_8` — same 70 checks)
+- `results/gather_2323_20261208/scripts/verify_head_c14.py` — `343a8b189b5315230cda7efb82b56de9bf8f16e0`;
+  `verify_continuation_10.tsv` — `0cbbc000db403e6fad14f242c490e9c2e87559d3` (same 70 checks, 0 non-PASS)
 
 ## Resumed sittings (continuations 1–12), 18:22–19:00 UTC
 
@@ -158,3 +160,17 @@ read out and lane 1's next delta sweep not due before 2026-12-11 03:30 UTC, with
 do-not-page list, so the floor had no admissible target. Nothing was fetched, run, fitted or computed; no
 arithmetic at 83, 1,027, the window lengths or the panel counts was performed. The resumption prompts name
 `notes/gather/GATHER_2323.md`; no such file exists — this `LEDGER_2323.md` is the step's note, as Outputs specify.
+
+## Continuation 14, 19:01–19:05 UTC
+
+Resumed at `8d6c803ef` (working tree clean) and replayed the fixed controls and Stage-5 gates at that tip:
+`scripts/verify_head_c14.py` → `verify_continuation_10.tsv`, **70 checks, 0 non-PASS**. The replay again shows
+parent `6ad7007fc^` at 605 with 0 anchored rows and 1 paste per id, and HEAD at 613 with all eight ids exactly
+one five-cell row, the seven live statuses, the strike row, `I2237-18`'s four escaped pipes, `I2258-1` = old
+line + ` unrun |`, the three undocketed pastes byte-identical, and the conversion still 11 added / 9 removed
+with no docket file touched. `notes/pending/` still holds the same two files (`step2321_IDEAS_ROWS.md`,
+`step2324_IDEAS_ROWS.md`), untouched and unfolded as the task requires. No ledger edit, no new row, no strike
+change: `notes/IDEAS.md` is unchanged by this sitting and still counts **613**. The reading-floor appendage is
+again inapplicable for the reasons above (record step; 0/0/0 fixed; `RESEARCH_STATE.md` reports every territory
+read out and no lane due before 2026-12-11), so this sitting adds one receipt and closes. Nothing was fetched,
+run, fitted or computed; no Eye-derived file was opened.
