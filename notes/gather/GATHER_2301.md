@@ -8,11 +8,11 @@ raw-file, one at a time, about 2 s apart, with a generic client name.
 
 **Counts: 88 counted sources (91 rows; one ○ re-read, three △ section-extensions of reports already counted, and
 policy/leads pages noted-not-counted) / 102 information items / 20 ideas (none tested).**
-A fifth sitting (07:23–07:52 UTC on 2026-12-08) read only bodies the note still listed unread and found the largest
+A fifth and sixth sitting (07:23–07:48 UTC on 2026-12-08) read only bodies the note still listed unread and found the largest
 single gap: the **ZFD programme had no source row at all**. It added fourteen grouped rows (S2301-73…86), fourteen
 information items (F2301-79…92) and three ideas (I2301-18…20), and it is the sitting that turns this step's answer
 from "the layer restates gates the record holds" to "the layer contains one programme that fails its own published
-falsification criteria and says so in print". A short sixth sitting (07:44–07:52) added five rows (S2301-87…91)
+falsification criteria and says so in print". A short sixth sitting (07:44–07:47) added five rows (S2301-87…91)
 and six items (F2301-97…102) on null construction — a three-family decoy null with a saturation escape, a p-value
 uniformity criterion, a semantic gate that fails closed, a route closed by sample size with its power at the
 realised n, and a paper that audited its own numbers — and no new idea, because those are rules for judging a
@@ -1426,12 +1426,12 @@ but "one programme in it fails its own published criteria, and six of the gates 
 | `kaphtor` census, unread corpus, CH statistics, word-in-context; 2610 §5.6–5.7 and §5.13; DCLP bank page | 07:36–07:40 |
 | note extended in place (Stage 8, 14 rows, 18 items, 3 ideas); budget check; commit; push | 07:40–07:44 |
 | **sixth sitting start** | **07:44** |
-| `kaphtor` Shoresh pre-registration §0–§4; open-indus paper number check; spec 123 registration cascade; sealing-function results; `docs/GRAMMAR.md` | 07:44–07:52 |
-| Stage 9 written, counts and clock updated; check; commit; push | 07:52–07:58 |
+| `kaphtor` Shoresh pre-registration §0–§4; open-indus paper number check; spec 123 registration cascade; sealing-function results; `docs/GRAMMAR.md` | 07:44–07:47 |
+| Stage 9 written, counts and clock updated; check; commit; push | 07:47–07:49 |
 
 **The 120-minute reading floor was not reached, and the receipts show it.** Measured reading time is
-**≈ 101 minutes**: 05:34:25–05:53:30 (the first session's own "reading done" checkpoint), 06:14:54–06:49 (the
-second sitting), 06:53:09–07:09 (the third), 07:11–07:18 (the fourth), 07:24–07:40 (the fifth) and 07:44–07:52
+**≈ 95 minutes**: 05:34:25–05:53:30 (the first session's own "reading done" checkpoint), 06:14:54–06:49 (the
+second sitting), 06:53:09–07:09 (the third), 07:11–07:18 (the fourth), 07:24–07:40 (the fifth) and 07:44–07:47
 (the sixth; each clocked at the start and at each block boundary; the `date -u` rows above are observed, not
 reconstructed). The rest of each
 session was writing, quote verification against the fetched files, and checks. That is short of the 120 the step
