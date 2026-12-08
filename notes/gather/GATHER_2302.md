@@ -161,8 +161,8 @@ StopGame's 2019-10-30 early-version preview and Igromania's 2024-04-09 Epilogue 
 game is "под завязку набита секретами" ("packed to the brim with secrets"), that there is "no place for narrative
 except vague detached texts" (iXBT), and that the lore tablets' glyphs have been deciphered (StopGame, meaning the
 ordinary in-game runes, not the Eye wall); none mentions the Eye wall, a maker interview or a writing-design
-statement. Kanobu's three news notes and catalog blurb, Shazoo/PlayGround news and the VK Play review (a 901-byte
-bot block) are product coverage. No Russian maker interview was found.
+statement. Kanobu's three news notes and catalog blurb, and the Shazoo/PlayGround titles, are product coverage; the VK
+Play review is a 901-byte bot block. No Russian maker interview was found.
 
 **German.** GameStar's 2017-07-25 announcement was read through the Wayback capture (the live site returns a
 Cloudflare 403): it is a product preview built from the press release, names the three makers and the Falling
