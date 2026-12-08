@@ -1,17 +1,19 @@
 # Step 2301 — Tier 1 rows for lane 1 to fold into notes/IDEAS.md
 
 Gathering only; nothing was run. Full note: `notes/gather/GATHER_2301.md`; receipts:
-`results/gather_2301_20261208/`. Counts after the third sitting: 63 counted sources (64 rows, two noted-not-counted) / 68 information items /
-14 ideas (none tested). No readable text appeared and nothing in the step is a finding
-about the eyes.
+`results/gather_2301_20261208/`. Counts after the fourth sitting: 69 counted sources (72 rows, two section-extensions
+and one policy page not counted) / 78 information items / 17 ideas (none tested). No readable text appeared and
+nothing in the step is a finding about the eyes.
 
-**Summary (two sentences, plain English).** Three sittings read the material the previous step found but did not
-open: an outside party's acceptance pages for unsolved ciphers and scripts, a reproduction harness's papers and
-cases, four 2026 decipherment programmes' grading, audit and execution records, the unread sections of three
-2026 papers, and then three further target pages and eleven experiment folders of one of those programmes. No readable text appeared; the useful result is a precise picture of what a "two passages share a
-key or a text" claim must show, and of the gates that have to be passed *before* such a claim is scored —
-expressibility of the answer in the supply, demonstration on known answers, a measured minimum detectable
-effect, and honest handling of near-copies and duplicate units.
+**Summary (two sentences, plain English).** Four sittings read the material the previous step found but did not
+open: an outside party's acceptance pages for unsolved ciphers and scripts, a reproduction harness's papers, cases
+and limitations, four 2026 decipherment programmes' grading, audit and execution records, the unread sections of
+three 2026 papers, and then further target pages and experiment folders of one of those programmes. No readable
+text appeared; the useful result is a precise picture of what a "two passages share a key or a text" claim must
+show, of the gates that have to be passed *before* such a claim is scored — expressibility of the answer in the
+supply, demonstration on known answers, a measured minimum detectable effect, honest handling of near-copies and
+duplicate units, and a count stated as strata rather than as "N witnesses" — and of the one published physical
+measurement of a word boundary, which proved weaker than the transcription it was checking.
 
 | id | idea | hypothesis, expected observation, test | result | one numerical line |
 |---|---|---|---|---|
@@ -30,7 +32,11 @@ effect, and honest handling of near-copies and duplicate units.
 | I2301-13 | Class claims replicate per item, not pooled | A class defined on one body and pooled over the rest hides non-replicating members (detached signs: 3 of 5 replicate, all on the last line). | NOTHING (Tier 1 test, unrun) | Published shape: held-out 5 of 17 tokens against 0.09 expected (p=8e-9) at class level, M93 0/2 and M326 0/6 per sign |
 | I2301-14 | The windows may be excerpts, not parallel passages | Containment of one occurrence in order inside the other's run separates abridgement from alignment; the null swaps the short text's core signs for others of the same frequency. | NOTHING (Tier 1 test, unrun) | Published shape: 51 % contained against 35.5 % null (95th pct 37.8 %), p=0.001; long repeats elsewhere "exist only as re-attestations" |
 
-Notes for the fold: all fourteen are unrun and earn no SIGNAL. Several further results from this step are method
+| I2301-15 | The bodies are counted as strata, not as nine messages | A registration in this house style forbids the blanket "we hold N witnesses" form: a unit that is image-only must be reported with its zero transcribed signs, and a count that does not re-derive from the filed rows is a falsifier. Test: per body, glyph positions transcribed against positions carrying an uncertain mark. | NOTHING (Tier 1 test, unrun) | Prediction: the transcribed count is strictly below the position count in at least one body, and a statistic over "nine messages" moves when uncertain positions are dropped |
+| I2301-16 | A lattice leaves no physical gap at a split | The published blind audit found the ink gap at boundaries far weaker than the transcription's own boxes (4.98 vs 3.14 px, +1.84; r ≈ 0.23 with the box gap). Test: measure drawn gaps at splits and interior positions, blind, fixed seed, manifest and key kept apart. | NOTHING (Tier 1 test, unrun) | Prediction: split gaps sit inside the interior distribution, so a boundary claim rests wholly on the transcription and a terminal glyph may be damage (the published reversal: a mark ruled a fracture edge) |
+| I2301-17 | The duplicate-family split has no power at this corpus size | The published split keeps first-order gain (0.91→0.49 bits/transition) but drives second-order to −0.0013; the same construction on another corpus removed more than 99.9 % of training candidates and was filed uninterpretable. Test: count pairs surviving whole-family withholding, per body. | NOTHING (Tier 1 test, unrun) | Prediction: the surviving count is too small to place an interval around the null, so the honest outcome is "undecidable at this power" and only the occurrence count is computable |
+
+Notes for the fold: all seventeen are unrun and earn no SIGNAL. Several further results from this step are method
 notes, not ideas, and should not be promoted as rows: the expressibility audit before thresholds are set; the
 admissibility rule that a channel must recover known answers before it may be scored; the requirement to print a
 minimum detectable effect before calling a failure an exclusion; the "no power" versus "null" distinction; and

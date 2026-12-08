@@ -1,0 +1,50 @@
+Gather 2301 — fourth sitting receipt (lane 2, continuation 3)
+================================================================
+
+Clock (observed with `date -u`, not reconstructed)
+  session start                     2026-12-08 07:10:29 UTC
+  first read begins                 07:12
+  reads end                         07:24
+  note edit + checks + commit       07:24-07:40
+  Retrieved by: one `date -u` before the sitting and one after each block.
+
+What this sitting added (nothing re-read from the earlier three sittings)
+  Stage 7, T-1 .. T-5 in notes/gather/GATHER_2301.md
+  S2301-67 .. S2301-70  (four new counted bodies)
+  S2301-71, -72         (method/appendix sections of two reports already counted; no new count)
+  F2301-71 .. F2301-78  (eight information items)
+  I2301-15 .. -17       (three ideas, none tested)
+
+Bodies opened, in order
+  1. arXiv 2610.08861 §5.1-5.4   from the local HTML conversion already fetched by the first session
+                                 (generated/gather_2301/papers/t_2610.txt); no refetch.
+  2. arXiv 2608.17096 App. A.2-A.4  same local conversion (t_2608.txt); no refetch.
+  3. lessthanzero/cipher-lab SCIENTIFIC_LIMITATIONS.md (10,266 bytes)   raw file, generic client name.
+  4. AXIOVEX/glossa-lab specs/122-.../records/registration-cascade-2026-12-04.md (9,143 bytes)
+     and specs/122-.../claims.md (7,666 bytes).
+  5. glossa-lab specs/100-motif-claims-rerun/records/rt7-correction-execution-2026-11-23.md (1,726 bytes).
+  6. plasma-ai/kaphtor docs/confidence.md (2,967 bytes) and docs/human-review/break-check.md (5,051 bytes).
+  All under generated/gather_2301/four/, fetched one at a time with `sleep 2` between requests.
+
+Refused / not retried
+  R2298-7, R2298-8, R2298-9 carried unchanged; nothing was retried.
+  New: raw.githubusercontent.com/AXIOVEX/glossa-lab/main/specs returned "404: Not Found" (a directory path,
+  not a file). Recorded as a route note, not a refusal; the file listing was taken from the tree JSON that the
+  first session had already saved, and files were then fetched individually.
+
+Correction recorded in the note
+  glossa-lab has no specs 124-127; the numbering runs 123 then 128. The earlier close-out list named them;
+  that entry is struck and the note says so.
+
+Arithmetic check on the note's counts (counts of things read, not measurements of any corpus)
+  counted sources:      65 (as the note stood) + 4 (S67..S70)        = 69
+  source rows:          66 + 6 (S67..S72)                            = 72
+  information items:    70 + 8 (F71..F78)                            = 78
+  ideas:                14 + 3 (I15..I17)                            = 17
+
+Nothing was computed, tested, fitted, simulated or counted at any eye parameter; no repository or tool code was
+run; no Eye input file was opened, hashed or searched; no image or audio was read.
+
+Own ignored scratch at close: generated/gather_2301/ (bank JSON, 35+ target pages, three arXiv fetches with
+their text conversions, programme files, this sitting's `four/` folder). Total about 23 MB; nothing above
+1 GiB; nothing deleted, because every quote in the note can be re-checked against these files without a refetch.
