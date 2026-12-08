@@ -15,20 +15,20 @@ is now **read out** — 238 contributions, of which 14 were absent from every no
 dump; all 14 were opened and three of them counted.
 
 This step ran in two sessions. The first (04:57–05:48 UTC) did Stages 0–4 on the live surfaces and
-the 14 absent ledger bodies. The second (05:42–06:46 UTC) re-checked every live surface, opened eight
-**headline-level** ledger bodies, screened the whole committed Discord export and read the two mvelzel
-documents the record did not hold. Neither session found a property-bearing body: the second session's
-only countable results are two record-coverage facts (the 145 headline rows already carry their
-numbers; the Discord export holds 49 text bodies and 47 empty threads) and one idea built on a
-quoted 17-glyph maximum.
+the 14 absent ledger bodies. The second (05:42–06:50 UTC) re-checked every live surface, opened eight
+**headline-level** ledger bodies, screened the whole committed Discord export, read the mvelzel
+documents the record did not hold, and read 61 corpus report openings. Neither session found a property-bearing body: the second session's
+countable results are two record-coverage facts (the 145 headline rows already carry their
+numbers; the Discord export holds 49 text bodies and 47 empty threads), two making-side facts about
+the 15 October 2020 release, and one idea built on a quoted 17-glyph maximum.
 
 Clock: start `date -u` **2026-12-08 04:57:04 UTC**; hard stop 07:57:04. Wikis 05:00–05:10,
 repositories 05:10–05:22, forums 05:22–05:30, video and other bodies 05:30–05:40, bodies in full
 05:10–05:48, close re-check 05:39–05:41, note and receipts from 05:42 to 06:05. Second session:
-re-check 05:45–05:52, headline bodies 05:52–06:06, Discord export screen 06:06–06:24, mvelzel
-documents 06:20–06:26, note and receipts 06:26–: see the receipt. **Measured reading span 104 minutes**
-(51 in the first session, 53 new minutes in the second, measured by `date -u`), still under the
-120-minute floor; the shortfall is stated in §Clock at the foot. Receipts:
+re-checks 05:45–05:52, eight headline bodies and the subject greps 05:47–05:56, Discord export screen
+and two mvelzel documents 05:56–06:02, sixty-one corpus report openings 06:02–06:14, note and receipts
+06:14–06:50 (see `CLOCK2.md`). **Measured reading span about 83 minutes** (51 in session one, about 32
+in session two, by `date -u`), under the 120-minute floor; the shortfall is stated in §Clock. Receipts:
 `results/gather_2300_20261208/` (eleven files). Downloads: ignored `generated/gather_2300/`.
 
 Every surface the stages below name stayed where the first session left it. The second session's live re-checks at
@@ -191,6 +191,25 @@ list, then the references met so far. No source already listed in this note was 
   `working-set/evidence-map.md` is an index of report links — a listing, not a body.
 - **Checked, nothing to read:** the wiki has no page about a research lab (unchanged); the r/noita
   eye thread still has two comments; the Fandom `Eye Messages` body is unchanged since 2026-02-22.
+- **The release side of the same day, 06:10–06:15** (S2300-22). Steam's public announcement feed for
+  app 881100 returns the 1.0 post `Noita 1.0 - Out Now` at **2020-10-15T17:20:53Z** under the account
+  name **`petri.purho`**, and the 16 October hotfix at 22:16:28Z under the same name. Its release-note
+  body repeats the held wording ("A ton of new content, secrets …"; "FEATURE: New secrets..") and
+  never names the eyes or a glyph. The eye-positive WAK manifest is stamped **16:59:04Z** the same
+  afternoon, so the *ciphertext* precedes the *announcement* by twenty-two minutes. The account name
+  is absent from every note; the wording is held at 2213.
+- **The Steam guide screen, 06:19** (not counted). The guides listing's `searchText=eye` filter does
+  not appear to apply — the first page is 18 general guides — so I screened the titles and read the
+  one on-topic guide: `Symbols, Glyphs, Cryptography` (id **3281214266**, posted
+  3 July 2024, last edited **13 March 2026**), whose Eye Messages section says only "a set of 9
+  messages … There is no known way to translate them … the biggest unsolved mystery", and points
+  readers at the Discord's `Palapeli Huoneet`. The guide is already cited in the record and its last
+  edit predates the cut, so it adds a date, not a claim.
+- **The community chronology thread, 06:13** (S2300-23). The lab's seventy-fourth pass quotes the
+  Discord thread `What changed when the eyes were added`: previous manifest `5246750520913292821`,
+  eye-positive manifest `2326595580679356504` at 2020-10-15 16:59:04 UTC, and a WAK delta of
+  **1,402 added / 145 removed / 980 changed**. The manifest id and stamp are held
+  (`MECHANISM_SOURCES`), the diff counts are not.
 
 ## Sources
 
@@ -217,6 +236,8 @@ list, then the references met so far. No source already listed in this note was 
 | S2300-19 | `lamia-zamia/Noita_eyes` git tree (321 paths), 96 thread stubs and the `corpus/files` index | https://github.com/lamia-zamia/Noita_eyes | 2026-10-14 (head) | listing, 96 stubs, 2 attachments |
 | S2300-20 | mvelzel `eye-vibe` @`0ba8ca9e`, `docs/public-noita-eyes-proposal-census-2026-07-30.md` and `docs/working-set/evidence-map.md` | https://github.com/mvelzel/eye-vibe/blob/0ba8ca9ed4660d74f68abafa3e4743935222e885/docs/public-noita-eyes-proposal-census-2026-07-30.md | 2026-07-30 | full (1.4 KB); index |
 | S2300-21 | Second-session live re-checks: wiki.gg `recentchanges` 05:00–05:50 and `langlinks`; Fandom talk and `langlinks`; GitHub five eye queries; tangled commit log | https://noita.wiki.gg/api.php | 2026-12-08 | listings, 0 changes |
+| S2300-22 | Steam announcement feed, app 881100: `Noita 1.0 - Out Now` (2020-10-15T17:20:53Z, `petri.purho`) and the 16 October hotfix | https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/5422856308612440393 | 2020-10-15 | full body (12.2 KB) |
+| S2300-23 | Noita Research Lab, *Seventy-fourth pass — recent Silmä and chronology delta*, quoting the Discord thread `What changed when the eyes were added` | https://github.com/mvelzel/eye-vibe/blob/0ba8ca9ed4660d74f68abafa3e4743935222e885/docs/seventy-fourth-recent-silma-chronology-delta-2026-07-27.md | 2026-07-27 | full (2.8 KB) |
 
 ## Information
 
@@ -233,6 +254,8 @@ not count twice.
 | F2300-4 | **The ledger's unread layer is now zero.** Of 238 contributions, 14 appeared in no note except `GATHER_2135`'s title dump; all 14 were opened this step, three read in full and counted. Ten of the 238 use a filename other than `REPORT.md` (`RESULT.md`, `README.md`, `research-notes.md`), which is why earlier REPORT-only screens missed them | S2300-8, -12 | 2026-12-08 | record coverage, not a property |
 | F2300-5 | **The 145 headline-level rows are not an unread layer.** 2291 already records each headline with its key figure, and the eight bodies opened in the second session produced eight facts already present in those rows — the 17-glyph maximum, the 1,028-input twin keys, `tcreat`, the branch order, the 2020 fork counts and the 66/5 common-reset inequality | S2300-18, S2291-23/29/63/64/96/97/98/99 | 2026-12-08 | record coverage; sharpens F2300-4 |
 | F2300-6 | **The committed Discord export is 49 text bodies and 47 empty threads.** Its 96 thread stubs split 47 files saying `messages: 0` (45 with no attachment, 2 with one attachment each) against 49 with bodies, all held. The two attachment-only files are practice and challenge ciphertext label lists, not claims | S2300-19 | 2026-12-08 | record coverage; closes the export |
+| F2300-7 | **The ciphertext predates its own announcement by twenty-two minutes.** Steam's 1.0 post `Noita 1.0 - Out Now` is stamped 2020-10-15T17:20:53Z under the account `petri.purho`; the eye-positive WAK manifest is stamped 16:59:04Z. The post's only reference to secrets is generic ("FEATURE: New secrets..") and it names no eye, glyph or message | S2300-22 | 2020-10-15 | the making: the eyes shipped inside the 1.0 patch and were announced as one of many "secrets" |
+| F2300-8 | **The eye-positive manifest arrives inside a large patch.** The community chronology thread reports the WAK diff at that manifest as **1,402 added / 145 removed / 980 changed** files, so a manifest-level diff cannot isolate the eye assets | S2300-23 | 2020-10-15 | the making; weakens any "the eyes were the only new content" argument |
 
 ## Ideas
 
@@ -271,20 +294,35 @@ no statement). The mvelzel proposal census and the evidence map (the census clas
 both of its claims held at 2297/2140; the map is an index). The Fandom `Talk:Eye Messages` page, which
 does not exist. Two Arctic-Shift timeouts, 2026-12-08 05:48.
 
+**Corpus reports read for subject, 06:06–06:14 (background, not counted):** **61** `docs/` reports of
+`mvelzel/eye-vibe` at `0ba8ca9e`, each read from its scope/outcome sections (several past their
+conclusions): `fifth-wide-fanout`, `seventh-wide-funnel`, `ninth-causal-batch`, `tenth-wide-horizon`,
+`eleventh`/`twelfth`/`thirteenth` wide tranches, `fifteenth`/`sixteenth`/`seventeenth` batches,
+`nineteenth` earthquake circle, the `twenty-*` row, marker, locale and RNG-salt transfers, the
+`thirty-*` phase, repeat and Veska records, the `forty-*` table/diffusion/Petri screens, the
+`fiftieth`-series header work, `sixtieth`-series practice-3, `sixty-eighth`/`seventy-second` adjacent
+geometry, `sixty-seventh` overlap dedup, `wide-approach-map` and `working-set/current-state`. Every one
+is a negative mechanism result, a frozen protocol or a synthesis of facts already in `notes/EYE_FACTS.md`
+and 2291/2294/2297; three carry status corrections that retract a Gate `+3` reading. `docs/` is still
+the only part of this corpus not read whole — 171 filenames remain uncited — but every subject checked
+was already held.
+
 ## Found, not read
 
-`docs/` of `mvelzel/eye-vibe`: 127 documents still title-screened after 2297's 151 fetches; eight were
-opened across the two sessions. The r/noita FAQ wiki revision history (refused, 2026-12-08). The
+`docs/` of `mvelzel/eye-vibe`: 171 filenames still uncited in `notes/`; 61 of them were opened for
+their scope/outcome sections this session, so about 110 remain unopened. The corpus's `working-set`
+was read (`current-state`, `evidence-map`). The r/noita FAQ wiki revision history (refused, 2026-12-08). The
 giscus board on the unsolved-puzzles page (JavaScript only). The remaining 51 Finnish-press and maker
 bodies are lane 1's territory and were not revisited. Attachments in the Discord export's
 `corpus/files` (174 files) are binary or script bodies, not text sources, and were not opened.
 
 ## Clock and limits
 
-**Counts: 21 source rows, 6 information rows, 4 ideas** (first session 17/4/3, second 4/2/1).
+**Counts: 23 source rows, 8 information rows, 4 ideas** (first session 17/4/3, second 6/4/1).
 
 The window is 6 h 47 m, so the sweep had to be exhaustive on a small surface rather than broad. The
-reading floor is still not met: **104 minutes** measured across the two sessions against 120. The
+reading floor is still not met: **about 83 minutes** measured across the two sessions against the 120-minute floor, because the
+reading that remained was thin: twenty corpus reports, all negative or already held. The
 reason is not skipped surface — every named surface answered, the wiki and repository histories are
 one edit and zero commits, the 14 absent ledger bodies were opened in session one and eight headline
 bodies in session two, and the Discord export turned out to be 49 bodies (all held) plus 47 empty
@@ -298,13 +336,15 @@ nothing was posted, logged in to or contacted.
 1. The community surface is **current as of 2026-12-08**: since 7 December 22:10 UTC the wikis gained
    two unrelated edits, r/noita three screenshot posts, and every eye page, tool repository, video
    channel, Mastodon tag and the Discord export stayed where the last sweep left them; a second live
-   re-check at 05:45–06:25 found zero further changes.
+   re-check at 05:45–05:52 found zero further changes.
 2. The delta is inside the record, not on the web. The lab's 14 absent contributions were opened, and
    then eight of its **145 headline-level reports**: eight for eight, their key numbers were already
    in those headline rows, so the ledger is read out at fact level, not just at title level.
-3. Two bodies add countable facts: the look-elsewhere audit demotes the locale and gap-11 leads to
-   about 1-in-30 while the mod-101 checksum survives, and the shared 30-symbol plaintext needs at
-   least 22 distinct letters. The Discord export closes at **49 text bodies and 47 empty threads**.
+3. Four facts are countable: the look-elsewhere audit demotes the locale and gap-11 leads to about
+   1-in-30 while the mod-101 checksum survives; the shared 30-symbol plaintext needs at least 22
+   distinct letters; the eyes' manifest is stamped **twenty-two minutes before** the 1.0 announcement
+   that mentions "new secrets" generically; and the Discord export closes at **49 text bodies and 47
+   empty threads**.
 4. **Nothing readable appeared** and no counted fact was contradicted. The four ideas are gates for
    future readings: five exclusive labels, the forced panel order from the checksum, the letter-rich
    30-glyph windows, and a 24-glyph common run that no in-game related pair can supply.
