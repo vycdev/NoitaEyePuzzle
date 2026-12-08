@@ -282,7 +282,7 @@ items, 0 ideas, forbids proposing an idea, forbids network fetch, and says not t
 was read and the run ends here. Further continuation prompts for this step need no further verification
 paragraph unless a file in the chain changes.
 
-## Thirteenth sitting (continuation 13), 2026-12-08 11:05–11:12 UTC
+## Thirteenth sitting (continuation 13), 2026-12-08 11:05–11:06 UTC
 
 Start 11:05 UTC by `date -u`. Read the committed note, the receipts, the two ledger sections, the shortlist and
 `git log -3`. One input in the chain changed since the twelfth sitting: `~/eyeloop/journal.md` now carries
@@ -299,6 +299,23 @@ four struck, matching both headers; the four forbidden opening phrasings return 
 case-insensitively for `the 66`. Continuation (13) again asks for new sources until 110 minutes past 10:14 UTC; the
 task body sets a 90-minute limit, no reading floor, 0 sources / 0 information items / 0 ideas, forbids proposing an
 idea and network fetch, and says not to sit out a clock, so no source was read and the run ends after this record.
+
+## Fourteenth sitting (continuation 14), 2026-12-08 11:07–11:10 UTC
+
+Start 11:07 UTC by `date -u`, about 53 minutes into the step's 90-minute limit. Read the committed note, the six
+receipts, both repaired ledger sections and the shortlist, then re-ran every stage-5 check in this sitting rather
+than trusting the earlier paragraphs. No verdict changed: the 2305 section keeps three of five with `I2305-3` and
+`I2305-4` struck on `## Iteration 2305 result`; `I2306-SYN` stays struck on the same pointer; the 2304 section has
+five kept, one merged and four struck, matching its header; each of the twenty current shortlist ids appears once
+as an `unrun` row and none is struck or merged; all four forbidden opening phrasings return zero hits in both
+files; `notes/pending/` holds only `step2307_IDEAS_ROWS.md`, whose step still has no result entry, so the stage-5
+rule permits it and folding it would repeat the `I2306-SYN` defect. Two record repairs: the thirteenth sitting's
+heading claimed an end at 11:12 UTC, but its commit `217eb22f8` is dated 2026-12-08T13:05:58+02:00 (11:05:58 UTC),
+so the heading now reads 11:05–11:06 UTC; and the 2306 section's sentence "2306 has no result entry in the journal"
+is now written in the past tense, since the entry was added at 11:02 UTC, with a note that this step neither
+reviewed nor applied it. Continuation (14) again asked for new sources until 110 minutes past 10:14 UTC; the task
+body sets a 90-minute limit, no reading floor, 0 sources / 0 information items / 0 ideas, forbids proposing an idea
+and forbids network fetch, so no source was read. The five stages are done and the step closes here.
 
 ## Limits
 

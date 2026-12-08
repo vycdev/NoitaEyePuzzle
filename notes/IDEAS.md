@@ -86,7 +86,7 @@ Folded by lane 1 at step 2305's close from `notes/pending/step2305_IDEAS_ROWS.md
 
 ## Step 2306 fold — one record row folded early and struck, none run
 
-Folded by lane 1 at step 2305's close from `notes/pending/step2306_IDEAS_ROWS.md` (now deleted), while 2306 was still in flight. Nothing was run for this ledger. **I2306-SYN is struck** — pointer `## Iteration 2305 result` — on the standing rule that no pending file is folded while its step has no journal entry: 2306 has no result entry in the journal, so this fold and the "157 of 173 accepted" figure it carried are void, and 2306's own review may restore the row if it accepts it. A record-repair row of this shape was struck at 2303 (`I2303-SYN`). The row's own text is kept below, unaltered, as the record of what was folded; it supplies no cipher result and no reading.
+Folded by lane 1 at step 2305's close from `notes/pending/step2306_IDEAS_ROWS.md` (now deleted), while 2306 was still in flight. Nothing was run for this ledger. **I2306-SYN is struck** — pointer `## Iteration 2305 result` — on the standing rule that no pending file is folded while its step has no journal entry: 2306 had no result entry when this file was folded, so that fold and the "157 of 173 accepted" figure it carried are void, and 2306's own review may restore the row if it accepts it. (2306's result entry now exists in the journal, added 2026-12-08 11:02 UTC; step 2308 neither reviewed nor applied it.) A record-repair row of this shape was struck at 2303 (`I2303-SYN`). The row's own text is kept below, unaltered, as the record of what was folded; it supplies no cipher result and no reading.
 
 | ID | Hypothesis | Prediction about the published glyphs | Rough cost | Status |
 | --- | --- | --- | --- | --- |
