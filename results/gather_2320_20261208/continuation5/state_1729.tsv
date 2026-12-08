@@ -1,0 +1,6 @@
+control	expected	observed_17:29Z	verdict
+(a) docket rows	40	40 (41 lines)	pass
+(b) docket_costs verdicts	3 / 25 / 12	3 agree (identical) / 25 differ / 12 no ledger row	pass
+(c) id-anchored ledger rows	604 before, 605 after	605	pass
+(d) notes/pending absent	absent at step start	absent 16:17; one file appeared at 17:29 from 2321	changed by another lane; handled below
+(e) I2298-8 / I2298-4 cost cell	begins 1 h / 2 h	1 h / 2 h (fourth cell)	pass
