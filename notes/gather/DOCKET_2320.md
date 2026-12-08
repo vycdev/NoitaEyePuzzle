@@ -647,3 +647,97 @@ together and `scripts/check_artifact_budget.py` passes on the staged set. The br
 110 minutes was not pursued for the reason given above: `RESEARCH_STATE.md:98` gives a docket/ledger step
 no reading floor and the 72-hour sweep rule bars a public sweep before 2026-12-11 03:30 UTC, so further
 "reading" would either repeat pages already summarised or break the sweep clock.
+
+## Fifth session of the same step (same 2-hour limit)
+
+**Clock.** `date -u` at the first command: **17:18:57 UTC**; close read below. The step's five sessions
+run 16:17:01–16:35:35, 16:36:32–16:59, 17:00:46–17:08, 17:09:44–17:16 and 17:18:57–close, so the whole
+step stays inside its 120-minute cap and its true duration is the sum, not the 61-minute claim that
+brought this session in. This session changed no ledger cell, added no row and fixed no price: it
+re-derived the record from the files with fresh scripts to see whether the four earlier sessions'
+numbers survive an independent pass. Most do; two do not, and both are corrected below. **Counts for the
+whole step remain 0 sources, 0 information items, 0 ideas.**
+
+**What was read.** `git log -8`; this note; every receipt under `results/gather_2320_20261208/`
+(eight top-level plus `continuation/`, `continuation2/`, `continuation3/`); the step's own daily summary
+in `notes/IDEAS.md`; and, by script, the whole of `notes/IDEAS.md` — only to count rows, cells and id
+occurrences. No public source, no Eye-derived file, no image, no network. The continuation asked for
+reading to 18:06 UTC; the reason it was not attempted is unchanged and is a rule, not a shortage:
+`RESEARCH_STATE.md:98` gives a docket/ledger step no reading floor, and lane 1's sweep is closed until
+2026-12-11 03:30 UTC, so opening sources now would repeat summarised pages or break the sweep clock.
+
+### Verified unchanged (fresh scripts, `continuation4/findability_fifth.tsv`)
+
+- The five positive controls hold at HEAD: 40 docket rows; `docket_costs.tsv` 3 / 25 / 12 counted from
+  its verdict column; **605** id-anchored ledger rows; no `notes/pending/`; `I2298-8`'s cost cell begins
+  `1 h` (`:165`) and `I2298-4`'s begins `2 h` (`:161`). Control (e) needs the **fourth** cell, not the
+  fifth — the fifth is the status — so the brief's "fifth pipe field" counts the empty cell before the
+  leading pipe.
+- Findability re-derived per id, delimiter-aware: **29 canonical rows + 8 pasted rows + 3 absent,
+  0 ids with two rows** (37 one row, 3 by design). This reproduces the third session's 29 / 8 / 3 exactly.
+- `git diff --numstat fd6de37a6^ HEAD` for the step: `notes/IDEAS.md` **22 added / 4 removed**,
+  `notes/GATHER_SHORTLIST.md` 1 / 1; row count 604 → 605. The four `(cost from its own gather row,
+  step 2320)` tails sit on `I2295-4`, `I2248-1`, `I2251-2`, `I2251-4` and on no other line.
+- `docket_align.tsv`: 40 rows, every one with a non-empty authoritative figure and source cell; actions
+  total **11 update + 23 keep + 2 unresolved + 2 not-a-ledger-idea + 2 strike**. `I2242-7` has exactly
+  one canonical row.
+- Per-commit scope: only `fd6de37a6` (shortlist + ledger) and `7b99f88a7` (ledger) touch files outside
+  this step's note and receipts; no lane-2 or lane-3 note is in any of the six 2320 commits. The
+  2317/2319 files in the range belong to another lane's commits in the same span.
+
+### New check X — a bare `grep -F` is ambiguous for three docketed ids
+
+The sitter's screen is `grep -F <id>`. Three of the forty ids are prefixes of longer ids that also
+appear in the file, so the bare search returns other tests' rows too: `I2281-1` **12 substring hits /
+6 delimited** (it also matches `I2281-11`, `-13`, `-15`…), `I2248-1` **4 / 1**, `I2234-1` **6 / 1**.
+For these three only the delimited pattern `(?<![0-9A-Za-z-])<id>(?![0-9])` resolves to one row. Two of
+the three (`I2281-1`, `I2248-1`) are ids this step re-priced, so the hazard sits on edited rows as well
+as untouched ones. Recorded, not repaired: shortening an id is not a cost edit.
+
+### New check Y — the alignment receipt agrees with the file (34/37 comparable rows)
+
+Reading each `ledger_cell_after` and comparing it with the actual cost cell (index 3 of the row) after
+stripping the receipt's own pointer suffix: **34 of 37 match**. The three exceptions are explained, not
+errors: `I2237-10` deliberately records `no ledger row; pasted block at IDEAS.md:2401`; `I2290-10`'s
+cell is abbreviated to `…; 1 h`, which is its true tail; `I2237-18` is the malformed paste below. The
+three absent ids have no row to compare, which is the point. So no price lane 2 will act on is a
+transcription slip.
+
+### New check Z — four pasted pending rows are malformed, one of them docketed (`continuation4/paste_shapes.tsv`)
+
+All 52 rows in the file shaped `| DATE / Tier1 / <id> | …` were counted: **48 have four cells, 4 do
+not** — `I2240-9` (10 cells), `I2240-14` (6), `I2240-26` (6) and **`I2237-18` (8)**, all broken by
+unescaped `|` inside a mathematics clause (`|u| = |v| = h`). `I2237-18` is docketed: a sitter greps it,
+lands on a row whose hypothesis is split across four cells, and finds its price in cell 7 behind a
+`Rough cost:` label. The figure is right and the row is findable; the columns are not. A future fold
+script must read the paste's last cell, not index 3.
+
+### Correction to Stage 0 — the two paste-shape counts do not reproduce
+
+Stage 0 says "**758** rows of that shape" and "**2,099** lines carry the broader paste shape", calling
+both greps. Re-derived from `notes/IDEAS.md` at HEAD, neither figure is reachable under the shapes the
+sentence describes: the `| DATE / Tier1 / <id> |` shape gives **52** rows, the same shape with a free
+unit field gives **53** rows / **693** lines / **690** distinct ids, and lines beginning `| DATE / `
+number **2,969**, not 2,099. The 758 / 2,099 pair is therefore **withdrawn** as uncited, and the finding it supported is
+restated with counts that do reproduce: 52 paste rows in this shape, seven of the twelve orphans among
+them, seven of those found only there. The classification of the orphans does not change; only the two
+numbers that were quoted as greps do.
+
+### Close of the fifth session
+
+`date -u` at close: **17:26 UTC**. Session length 7 minutes; the step's five sessions total about
+69 minutes of the 120-minute cap, and this is the step's true duration as far as the clock records it.
+Controls re-run at close and all pass; `node tests/test_research_map.cjs` reports `fail 0`;
+`scripts/check_artifact_budget.py` passes on the staged set. Nothing outside `notes/gather/DOCKET_2320.md`
+and `results/gather_2320_20261208/` is touched by this commit; no ledger row, cost cell, status, docket
+cell or lane-2/lane-3 note was modified. `notes/pending/` remains absent at close.
+
+### Limits (fifth session)
+
+- The 758 / 2,099 withdrawal says the figures are not reproducible from the described shapes; it does not
+  say the first session measured something else — its script is not in the receipts, so the origin is
+  unknown and the numbers are dropped rather than re-explained.
+- Check Y compares the receipt with the file, not the file with the owning note; the note comparison is
+  the third session's (17 verbatim, 9 same-figure-in-other-words, 2 unpriced).
+- Check X reports a search hazard, not a record defect: every one of the 37 findable ids does resolve to
+  exactly one row under the delimited pattern.
