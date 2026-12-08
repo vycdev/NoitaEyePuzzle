@@ -462,8 +462,10 @@ was the one the note's own last line proposed — the field's homophonic-cryptan
 and the DECODE key entries. The DECODE route first: `decode.mozgan.me` now serves an expired certificate and
 redirects to a parked domain (02:49); the public search at `de-crypt.org/decrypt-web/RecordsSearch` returns 200
 but is a form that posts to `/decrypt-web/RecordsList`, and no record-detail URL pattern is discoverable from
-it (`/decrypt-web/Record?id=1120` → 404, 02:53; `decode.ut.ee`, `decode.histocrypt.eu` and
-`decode.histocrypt.org` do not resolve). So the key entries stay unread and are a dated refusal, not a
+it (`/decrypt-web/Record?id=1120` → 404, 02:53; the list endpoint itself answers at 506 pages but carries no
+record-id link, its `/api/records` answers 401, and the guessed `/RecordDetails`, `/RecordView` paths 404 at
+03:04; `decode.ut.ee`, `decode.histocrypt.eu` and `decode.histocrypt.org` do not resolve). So the key entries
+stay unread and are a dated refusal, not a
 body: the 1547/1591/1592 doubling-code question is still open on the originals.
 
 **S2295-32 — Dhavare, Low & Stamp, *Efficient Cryptanalysis of Homophonic Substitution Ciphers*, Cryptologia
@@ -759,7 +761,7 @@ counter-case that shows a maker may simply write the double twice.
 | S2295-32 | Dhavare, Low & Stamp, *Efficient Cryptanalysis of Homophonic Substitution Ciphers*, Cryptologia 37(3):250–281, author copy <https://www.cs.sjsu.edu/faculty/stamp/RUA/homophonic.pdf> (DOI of record <https://doi.org/10.1080/01611194.2013.797041>) | §2.2–2.4, §4.2–4.3, §5.1–5.4, §6.1–6.3, §7 | 2013-07-08 (preprint 2012-01-24); read 2026-12-08 | ▲ (feeds F2295-30, -31) |
 | S2295-33 | Sanguino, *Spanish Strip Cipher – Part 2* (MysteryTwister C3 challenge statement, MTC3-SSC-02), <https://mysterytwister.org/media/challenges/pdf/mtc3-sanguino-02-SSC-02-en.pdf> (Part 1: `mtc3-sanguino-01-SSC-01-en.pdf`, same text) | all 10 pp. (encryption, the six hints) | 2014-03-10; read 2026-12-08 | ▲ (feeds F2295-32) |
 | R2295-7 | `decode.mozgan.me` (and `www.mozgan.me/decode/`), the DECODE database's former address | — | 2026-12-08 02:49 | route; **expired certificate**, 302 to a parked domain |
-| R2295-8 | `de-crypt.org/decrypt-web/RecordsSearch`; `de-crypt.org/decrypt-web/Record?id=1120`; `decode.ut.ee`, `decode.histocrypt.eu`, `decode.histocrypt.org` | — | 2026-12-08 02:49–02:53 | route; 200 search form that posts to `/decrypt-web/RecordsList`, no discoverable record-detail path (404 on the id form); the other hosts do not resolve |
+| R2295-8 | `de-crypt.org/decrypt-web/RecordsSearch`, `/RecordsList` (200, 506 pages, sort params only), `/api/records` (**401**), `/Record?id=1120`, `/RecordDetails?id=1120`, `/RecordView?id=1120` (all **404**); `decode.ut.ee`, `decode.histocrypt.eu`, `decode.histocrypt.org` (no DNS) | — | 2026-12-08 02:49–03:04 | route; a PHPMaker-style list with no record-id link in the markup and no anonymous API; every guessed detail path refused |
 | R2295-1 | CORE v3 outputs API, `/v3/outputs/758311610` | — | 2026-12-08 | route; metadata + two OA locations |
 | R2295-2 | `urn.kb.se` → `su.diva-portal.org` record; `FULLTEXT01.pdf`; DiVA OAI-PMH | — | 2026-12-08 | route; Anubis challenge / 404 / noRecordsMatch |
 | R2295-3 | `dspace.ut.ee/server/api/core/bitstreams/…/content`; OpenAlex `locations`; Unpaywall; BASE search API; CORE `/download` | — | 2026-12-08 | route; timeout / same URL / 404 / IP-denied / Cloudflare |

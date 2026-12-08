@@ -123,3 +123,11 @@ Kept: the five PDFs of this session (Kopal 2019, 1649 pair, DNN study, Z340, plu
 | other DECODE hosts | decode.ut.ee, decode.histocrypt.eu, decode.histocrypt.org | do not resolve |
 
 No paywall or login was approached; the two 404/expired results are recorded as routes, not sources.
+
+## Late probes on the DECODE portal (03:00–03:04 UTC), all refused
+
+| path | result |
+|---|---|
+| `/decrypt-web/RecordsList` | 200, 154,934 B; PHPMaker-style list, 506 pages, sort parameters only, no record-id link in the markup |
+| `/decrypt-web/api/records?year=1547` | 401 (no anonymous API) |
+| `/decrypt-web/RecordDetails?id=1120`, `/RecordView?id=1120` | 404 |
