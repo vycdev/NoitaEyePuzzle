@@ -131,3 +131,12 @@ No paywall or login was approached; the two 404/expired results are recorded as 
 | `/decrypt-web/RecordsList` | 200, 154,934 B; PHPMaker-style list, 506 pages, sort parameters only, no record-id link in the markup |
 | `/decrypt-web/api/records?year=1547` | 401 (no anonymous API) |
 | `/decrypt-web/RecordDetails?id=1120`, `/RecordView?id=1120` | 404 |
+
+## Fourth session (03:00–03:13 UTC)
+
+| target | URL | result |
+|---|---|---|
+| Timm, *How the Voynich Manuscript was created* (arXiv:1407.6639v3) | https://arxiv.org/pdf/1407.6639v3 | 200, 1,536,594 B, 96 pp. (with addendum); text via pypdf, 206,912 chars |
+
+One request, generic user agent, no paywall or login approached; the paper is an arXiv preprint, recorded as such in
+S2295-34. Kept under `generated/gather_2295_s4/`.

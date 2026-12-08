@@ -1,6 +1,7 @@
 # Gather 2295 — the unread volumes: repeated passages, 80–100-label statistics, and how adjacent repeats are suppressed
 
-Lane 2, step 2295, 2026-12-08 01:23 → 02:27 UTC, resumed 02:28 → 02:46 UTC, resumed again 02:47 → 03:00 UTC
+Lane 2, step 2295, 2026-12-08 01:23 → 02:27 UTC, resumed 02:28 → 02:46 UTC, resumed again 02:47 → 03:00 UTC,
+resumed a fourth time 03:00 → 03:07 UTC for one reference
 (clock checkpoints in `results/gather_2295_20261208/CHECKPOINTS.txt`). Mode: **gathering only**. No test, count, formula, fit or
 arithmetic was run at the cipher's own scale; no synthetic packet was generated; nothing was fitted to the
 eyes. Every number below is quoted from its source and used only as the source uses it. Nothing readable
@@ -12,7 +13,11 @@ in this literature means text-to-image alignment and needs a ground-truth transc
 ciphertext-only tools the volumes do contain are near-repetition homophone identification — which sits in a
 body the record already held — and the frequency-multiset test of Wase, read here without an item; every
 successful reading among the new sources leaned on a plaintext witness, a related key or a guessed crib, not
-on passage alignment. (b) The volumes carry real 80–100-label numbers — 85 letter homophones in one 1637 letter,
+on passage alignment. The fourth session adds the one positive on this handle: an unread corpus (the Voynich)
+documents near-repeated passages that were *generated* by copying, with the difference between two such passages
+one-sided, and holds that matched sequences longer than five words are missing for exactly that reason — so the
+length and direction of a matched passage discriminate origin without any plaintext (F2295-34, -35, I2295-5).
+(b) The volumes carry real 80–100-label numbers — 85 letter homophones in one 1637 letter,
 101–219 symbol types in ten syllabic ciphers, 1–5 homophones per letter in three Dutch keys — but **no
 treatment of a pool whose label counts are near-uniform**, which is the eyes' one statistical handle; the
 reference those volumes cite for it, read in the second session, shows why — a flat pool is the *definition* of
@@ -523,6 +528,44 @@ the only mechanism in this whole reading that produces the eyes' property from *
 
 ---
 
+### Stage 6, continued a fourth time (03:00 → 03:13 UTC)
+
+The named places were read out by the third session, and this lane's `RESEARCH_STATE.md` entry says 2295 takes its
+last unread bodies, so the only thing left in the continuation order was a reference bearing on a named handle. The
+one picked is the study the record's own Voynich line does **not** hold: `I2137-3` covers authored line edges, and
+nothing in `notes/` holds the Voynich repetition or adjacency measurements. Read: Timm, *How the Voynich Manuscript
+was created*, arXiv:1407.6639v3 (96 pp. with addendum), §2–§6 and the Discussion. Kept under
+`generated/gather_2295_s4/` (`timm.pdf`, `timm.txt`). This is a preprint, not a HistoCrypt paper, and it is read
+because it is a maker-side account of exactly the two properties the eyes share with an unread corpus: many
+near-repeated passages, and a law about which signs may stand next to each other.
+
+**The repetition profile is measured against real languages, and it is anomalous in one specific way.** Over a
+twenty-line window the rate of repeated words falls monotonically with distance *except* for a peak over the three
+consecutive lines: "if a word appears in one line there is an increased chance that this word will also appear
+within one of the next three lines", and "the increase in repeated words for consecutive lines is a feature which
+cannot be found in a Latin or an English text" — the English comparison rises slightly and then stays flat, while
+the manuscript's "permanently decreases". The same holds for one-edit variants. The paper's reading is a
+self-copying generator, and the *order asymmetry* is its evidence: the second word of a line is a substring of the
+first about twice as often (**2.6 %**) as at any other position (**1.3 %**), the reverse is half as frequent, and
+"there are 17 cases in which a group with a prefix qok/qot is followed by a similar group with the prefix removed.
+But a group without a prefix is never followed by a similar group to which a prefix qok/qot was added" — so the
+second group is derived from the first, not the other way round. A *sequence*-level case is recorded too: two
+similar five-word sequences on one page, `sal shedy qokal chedy qokedy` and `sal chedy qokedy qokal shed`, both
+read as the same source with a modification rule applied and then *inverted*.
+
+**The generation mechanism is a small closed rule set, and it has a length law.** Rules I–IX are: copy a group and
+replace glyphs with similarly shaped ones; copy and add glyphs; copy and delete glyphs; combine two groups; split a
+combined group; duplicate a group or subgroup; occasionally copy unchanged; add a gallow glyph to a paragraph's
+first word. The law that matters for a repeated passage is stated as a prediction of the mechanism and then used as
+a refutation of a rival: the method "explains … why repeated sequences with more than five words are missing in the
+VMS", and, arguing against a stroke-count encoding, "even for such a method, numerous repetitive phrases, standing
+for repeated plain text words, could be expected. Thus, the fact that longer repetitive phrases are missing speaks
+against such a method". The adjacency observation is separate and weaker: glyphs fall into two behavioural groups
+(vowel-like `o a e i y`; consonant-like the rest), and "glyphs from group II are rarely consecutive", with `e` as
+the stated exception — an adjacency law over *classes*, not a rule about repeats.
+
+---
+
 ## What the unread volumes establish, handle by handle
 
 ### (a) Aligning repeated passages when the alphabet or key is unknown
@@ -563,6 +606,17 @@ the only mechanism in this whole reading that produces the eyes' property from *
    same ciphertext letter forces an equality of key digits, and 21 inequalities plus one equality take 99,999
    primers to 1,040, then to 39 (F2295-22). This is the *inverse* of the eyes' handle — there the repeat is in
    the ciphertext and the unknown is the plaintext — and it works only because the plaintext is partly known.
+
+9. **And a repeated passage can be the maker's own copy rather than repeated text (fourth session).** In the
+   Voynich the rate of repeated and one-edit words spikes over the next three lines and then decays, "a feature
+   which cannot be found in a Latin or an English text", and the difference between two similar groups is
+   *directional* — the second is a substring of the first twice as often at line position two, and a prefixed group
+   is followed by its prefixless twin 17 times while the reverse never happens (F2295-34). So a near-repeated
+   passage in an unread corpus has a second documented cause beside repeated plaintext, and that cause is
+   detectable from the text alone by the *ordering* of the difference. The mechanism comes with a length law that
+   cuts the other way: the same account holds that "repeated sequences with more than five words are missing"
+   precisely because the text was generated by copying, and uses that absence as a refutation of a rival encoding
+   (F2295-35). A long matched passage therefore argues *against* a copy-generator and for a text with content.
 
 **What these methods require of a nine-message corpus**, stated as the sources state it:
 
@@ -713,6 +767,16 @@ the only mechanism in this whole reading that produces the eyes' property from *
    between equal signs across a window, which is a stronger and more visible design choice than suppressing only
    the doubled pair, and it is a choice a reader can detect from the gap profile (I2295-4).
 
+9. **An adjacency law can sit at the class level, and one maker both suppresses and creates repeats (fourth
+   session).** In the Voynich the observed law is over classes, not labels: glyphs behave as vowel-like (`o a e i y`)
+   and consonant-like (the rest), and "glyphs from group II are rarely consecutive", with `e` as the stated
+   exception (F2295-35). So an unread script can show a strict adjacency structure whose units are *behavioural
+   classes* rather than signs, and that structure is detectable and is read by its students as encoding or
+   orthographic design. The same maker's rules also "duplicate a group or subgroup" (`oeoe`, `chechey`), i.e.
+   adjacent identical *subgroups* are produced on purpose — so suppression at one level and creation of adjacency at
+   another coexist in one system, and a no-adjacent-repeat property in the eyes cannot be read upward into any claim
+   about the maker's treatment of repeated words.
+
 **What this means for I2289-1.** The absence of adjacent repeats in the eyes selects *a convention*, not a
 cipher family: it is what a doubling code or a mute class produces, and it is not what a doubled-code cipher
 produces. The record's own no-double null calibration (0.087 % Finnish, 11.58 % English, quoted in `IDEAS`)
@@ -760,6 +824,7 @@ counter-case that shows a maker may simply write the double twice.
 | S2295-31 | Lasry, *Deciphering a Letter from the French Wars of Religion*, HistoCrypt 2022, <https://ecp.ep.liu.se/index.php/histocrypt/article/view/402> (6 pp.) | §1–2 in full | 2022-06; read 2026-12-08 | ▲ (feeds F2295-29) |
 | S2295-32 | Dhavare, Low & Stamp, *Efficient Cryptanalysis of Homophonic Substitution Ciphers*, Cryptologia 37(3):250–281, author copy <https://www.cs.sjsu.edu/faculty/stamp/RUA/homophonic.pdf> (DOI of record <https://doi.org/10.1080/01611194.2013.797041>) | §2.2–2.4, §4.2–4.3, §5.1–5.4, §6.1–6.3, §7 | 2013-07-08 (preprint 2012-01-24); read 2026-12-08 | ▲ (feeds F2295-30, -31) |
 | S2295-33 | Sanguino, *Spanish Strip Cipher – Part 2* (MysteryTwister C3 challenge statement, MTC3-SSC-02), <https://mysterytwister.org/media/challenges/pdf/mtc3-sanguino-02-SSC-02-en.pdf> (Part 1: `mtc3-sanguino-01-SSC-01-en.pdf`, same text) | all 10 pp. (encryption, the six hints) | 2014-03-10; read 2026-12-08 | ▲ (feeds F2295-32) |
+| S2295-34 | Timm, *How the Voynich Manuscript was created*, arXiv:1407.6639v3, <https://arxiv.org/abs/1407.6639> (96 pp. incl. addendum) | §2 (glyph groups I/II, the adjacency observation), §3 (repetition over 20 lines, Latin and English controls), §4 (rules I–IX), §5 (order asymmetry, 2.6 % vs 1.3 %, the 17-vs-0 prefix cases), §6 (the two five-word sequences), Discussion | 2014-07-24 (v3 2015-12-09); read 2026-12-08 | ▲ Stage 6 reference, fourth session (feeds F2295-34, -35) |
 | R2295-7 | `decode.mozgan.me` (and `www.mozgan.me/decode/`), the DECODE database's former address | — | 2026-12-08 02:49 | route; **expired certificate**, 302 to a parked domain |
 | R2295-8 | `de-crypt.org/decrypt-web/RecordsSearch`, `/RecordsList` (200, 506 pages, sort params only), `/api/records` (**401**), `/Record?id=1120`, `/RecordDetails?id=1120`, `/RecordView?id=1120` (all **404**); `decode.ut.ee`, `decode.histocrypt.eu`, `decode.histocrypt.org` (no DNS) | — | 2026-12-08 02:49–03:04 | route; a PHPMaker-style list with no record-id link in the markup and no anonymous API; every guessed detail path refused |
 | R2295-1 | CORE v3 outputs API, `/v3/outputs/758311610` | — | 2026-12-08 | route; metadata + two OA locations |
@@ -819,10 +884,12 @@ the ambiguity numbers, which are the paper's own reported results.
 | F2295-31 | S2295-32 | **At 65 symbols over 340 characters the attack printed salad under a language model and the right text under the maker's own digrams — same search, same ciphertext, one input changed.** The MysteryTwister challenge ("340 character, with 65 distinct symbols … designed to mimic the Zodiac 340 cipher") yields "orevcochinnoasabe xdeteoghetrytieje …" with English digrams, and with "the digram statistics of the Zodiac 408 plaintext … since the Zodiac 408 is known to be the Zodiac's writing, this might better model the underlying plaintext" yields text close enough that "we can complete the solution manually". The Z340 attempt in the same paper fails outright at 63 symbols and is printed as salad. So the published envelope at the eyes' label count is: not solvable by the general algorithm on a general corpus, solvable when the model is the writer's own prose — which is a *corpus* requirement, not a length or label requirement, and it is the one requirement a nine-message corpus cannot supply for itself. |
 | F2295-32 | S2295-33 | **A real 81–100-label cipher whose allocation is uniform 3–4 per letter *regardless of frequency*, with a scrambled code pool and free choice inside a column.** The Spanish Strip challenge sheet states the textbook rule and then the exception: "Normally, the number of homophones in a column is related with the frequency of a plaintext letter", but "Contradictorily, in the original variant of SSC a column contains 3 or 4 homophones, regardless of the letters frequency"; the table "contains 99 numbers in the range of 01-99 that have been randomly entered", the within-column choice "can be performed either sequentially or randomly", and the challenge's own hint is that "the homophones were selected randomly during the encryption". The family also has a random alphabet, a keyword and an "initial position that is used to shift the random alphabet". So this is a *third* allocation style beside class allocation (1592: ten per vowel, three per consonant), proportional allocation (1637's 1–8 per letter; Dhavare's assumed worst case) and even allocation with a usage tally (1649) — and it is the only one whose stated design ignores letter frequency deliberately. Its label counts are therefore tiered by letter frequency but compressed (a letter's codes share its frequency), not flat; and its code order carries no letter order, unlike the d'Avaux alphabetical codes or the 1637 house band. |
 | F2295-33 | S2295-33 | **Sequential (cyclic) choice within a letter's code column suppresses adjacent repeats with no mute, sign or orthography.** The Spanish Strip sheet offers "the selection of one of these homophones … either sequentially or randomly", and a column holds 3 or 4 codes; under the sequential option two consecutive uses of the same plaintext letter take different codes, so a doubled letter is written as two distinct labels and — where every column holds at least two codes — no adjacent equal labels can occur anywhere in the ciphertext. This is a third mechanism for handle (c), beside a repetition sign (1592/1547), a mute between the doubles (1629) and an orthographic drop (epigraphic practice), and it needs no doubling class at all. It also means the presence of the property says nothing about the pool's size or its allocation; it can be a property of *how* the encrypter chose among codes he already had. |
+| F2295-34 | S2295-34 | **In an unread corpus the rate of repeated and one-edit passages peaks over the next three lines and decays, unlike Latin or English, and the difference between similar passages is *directional*.** Repeated words "shows that there is a peak of repeated words for three consecutive lines. In other words, if a word appears in one line there is an increased chance that this word will also appear within one of the next three lines"; "the increase in repeated words for consecutive lines is a feature which cannot be found in a Latin or an English text", where the comparison "shows only a small increase" and then "remains the same", while here it "permanently decreases". Evidential detail: the second word of a line is a subgroup of the first **2.6 %** of the time against **1.3 %** at other positions, the reverse is half as frequent, and among prefixed groups "there are 17 cases in which a group with a prefix qok/qot is followed by a similar group with the prefix removed. But a group without a prefix is never followed by a similar group to which a prefix qok/qot was added" — so the later of two similar groups is the derived one. A sequence-level case is given twice: `sal shedy qokal chedy qokedy` and, ten lines later, `sal chedy qokedy qokal shed`, explained by applying a modification rule and then *inverting* it. The paper's account is that "the text is a copy of itself". |
+| F2295-35 | S2295-34 | **A copy-generator's rule set, its length law, and the separate class-adjacency observation.** The rules are nine: copy and replace a glyph with a similarly shaped one; copy and add; copy and delete; combine two groups; split a combination; "duplicate a group or subgroup" (`oeoe`, `chechey`); occasionally copy unchanged; add a gallow glyph to a paragraph's first word; and combinations. The length law is used as a refutation: the method "explains … why repeated sequences with more than five words are missing in the VMS", and, against a rival stroke-count encoding, "even for such a method, numerous repetitive phrases, standing for repeated plain text words, could be expected. Thus, the fact that longer repetitive phrases are missing speaks against such a method". The adjacency observation is stated as a class rule, not a repeat rule: "glyphs from group II are rarely consecutive", with `e` as the exception, the two groups being vowel-like (`o a e i y`) and consonant-like. So a corpus can be governed by an adjacency law over classes while its generator deliberately creates adjacent identical subgroups. |
 
-Thirty-two information items and one more from a held body (F2295-19, marked ○ and earning nothing). They
+Thirty-four information items and one more from a held body (F2295-19, marked ○ and earning nothing). They
 are kept because each answers a named handle; nothing is included to reach a count. The soft cap of about 25 is
-exceeded by seven, and the reason is stated rather than hidden: F2295-26 comes from the Stage 6 reference the
+exceeded by nine, and the reason is stated rather than hidden: F2295-26 comes from the Stage 6 reference the
 volumes cite twice and supplies the one thing the four volumes never state — that a flat histogram is the
 *definition* of a perfect homophonic cipher, plus the field's nearest 81–100-label numbers; F2295-27 is a
 documented *even-allocation* cipher which corrects the mechanism assumed in I2295-1; F2295-28 is the only documented case of a maker
@@ -832,7 +899,11 @@ label-count ceiling and of the corpus-bound solve that the volumes only quote, a
 description of the one real 81–100-label family, whose allocation is uniform 3–4 per letter by design, and
 F2295-33 adds its selection-order mechanism, which explains an absent adjacent repeat without any doubling device. Everything
 else read in the second and third sessions (Poor Clares, three feeder bodies, the Dhavare test suites, the
-Spanish Strip challenge's Part 1 duplicate, the 2026 routes, the DECODE routes) earned nothing.
+Spanish Strip challenge's Part 1 duplicate, the 2026 routes, the DECODE routes) earned nothing. The fourth
+session's two rows (F2295-34, -35) are kept because handle (a) had no account of how a near-repeated passage can
+arise *without* repeated plaintext, and because the length law attached to that account is the only published
+criterion found in this whole reading that turns the *length* of a matched passage into a statement about its
+origin.
 
 ---
 
@@ -847,11 +918,13 @@ or about how they were made.
 | I2295-2 | **I2291-2's six-pair constraint is a *letter* constraint, so it holds only for a letter-valued pool — and that is now the test.** The East 1 repeat at distance 28 forces agreement at six pairs; a syllabic pool (documented at 101–219 element types, with CV/VC/CCV/CVC elements and element-level n-grams) makes a 28-label alignment an alignment of *elements*, not of letters, and a doubling code makes a repeated letter a single label. Under either, the six pairs are not necessarily six letters, so a reading can satisfy them as elements while failing as letters. Prediction: if a letter-for-letter reading that satisfies all six pairs exists and uses no double, the syllabic and doubling-code families are excluded for that passage; if every letter-for-letter reading fails at one of the six, the passage is element-valued, and the six pairs should sit at element starts in a consistent offset pattern. | F2295-1, -2, -3; ○ F2295-19 (near-repeat method); I2291-2; I2289-1 | The six pairs become a family discriminator rather than a filter: agreement at all six under a letter reading kills the syllabic family, while a repeat that agrees at five and breaks at the one position where a double would fall is the signature of a doubling code. A pool with element types must also show at least one of the six pairs inside an element, which no letter reading can satisfy. Overlap to declare: I2260-6 makes the syllabary reading for *cross-body* equality (values permuted per message), which this does not repeat — the six pairs are inside one body, so the new content is the unit, not the naming. | 1–2 against the existing candidate texts, positions only |
 | I2295-3 | **The no-adjacent-repeat property selects the doubling convention, not the cipher family — and it predicts a small non-letter label class.** Three keys give doubled letters a dedicated *repetition sign*, one hides them behind mutes, an epigraphic convention simply omits one of the pair, and one authenticated 1689 ciphertext writes the double as a doubled code; a length-matched null gives a 12-run of a no-adjacent property in 27.4 % of random-key encipherments. So the eyes' property is expected under a doubling-code, mute or orthographic design and is *evidence against* a design that writes doubles twice. Prediction: under a doubling code, the labels standing for doubled consonants occur at the language's doubled-letter rate (a low rate distinct from a letter's share), they never resolve to a letter, and they should be a small set — so a reading that maps all 83 labels to letters excludes the doubling-code family, while a reading that leaves a small residual class of unmapped labels supports it and must name those labels. | F2295-3, -6, -11; ○ F2295-19; F2292-22 (nulls between doubles); I2292-5; I2289-1 | The residual class is the observable: unmapped-label count near zero kills the doubling family; a handful of labels at a low, even rate with no plausible letter value supports it. The mute reading predicts the same class but placed at boundaries rather than at doubled letters, so the two are separable by whether the residual labels sit next to each other's twins or at passage edges. Overlap to declare: ligature *key families* have already been decoded against the eyes (M63-DG and step 955, "eight common ligatures"), and both pilots failed their gate; this idea is not another key family but the rate-and-position profile that would say whether such a class can exist at all. It also changes the arithmetic of I2291-8, which budgets two aliases for each of a Finnish reading's doubled letters: under a repetition sign a double costs one code and the alias budget shrinks by the number of doubles, so the two mechanisms must be separated before that budget is read as a constraint. | 1 (label-rate and position profile; no key) |
 | I2295-4 | **The eyes' no-repeat rule may be a *window* rule, and the gap profile says which.** The Zodiac Z340 case documents a maker whose ciphertext shows "an unusual absence of repetitions of symbols appearing within the same horizontal window of length 17", which the solvers read as a purposeful enciphering process (F2295-28); the record, by contrast, has only ever treated the eyes' property as *adjacent* (I2289-1) or as a doubling convention (I2295-3). An adjacency-only rule predicts that equal labels reappear at the shortest legal gaps as often as a shuffled pool allows, so the observed gap counts above 2 follow the chance curve; a window rule predicts a hard floor — no equal labels at any separation below the window, then a jump to chance — and the floor itself is the maker's parameter. Prediction: the eyes' distance-between-equal-labels profile is either chance-like immediately above adjacency or has a cutoff, and if it has one, that cutoff is a design constant that any correct reading must also satisfy (since a reading's letter repeats would fall inside the window otherwise). The two failures to avoid are already recorded: a single short gap breaks a window rule, and a chance-like profile with no cutoff rules it out. | F2295-28, F2295-11; I2289-1, I2295-3; `EYE_FACTS` gap tables | Either a sharp lower cutoff in the equal-label distance distribution with chance-level counts just above it, or no cutoff at all — the first supports a window rule, the second an adjacency-only or orthographic one. Where a reading exists, the rule must hold for its letters too, which is a free consistency check on any candidate text. | 1 (read off existing gap tables; no key, no search) |
+| I2295-5 | **The *length* of a matched passage separates a self-copying maker from repeated text, and the eyes' eighteen windows are long enough to say which.** A documented maker-side account of an unread corpus has near-repeated groups peak over three consecutive lines and decay, with the difference between the two groups *one-sided* (the later one derived by adding or deleting a prefix), and it holds that "repeated sequences with more than five words are missing" **because** the text is a copy of itself — which is used there as a refutation of a rival encoding (F2295-34, -35). So a copy-generator predicts: matches concentrated at short separation, differences expressible as a small closed rule set applied on one side, and no long matched passage; a text with content predicts long matched passages at distances set by the plaintext's own word reuse. The eyes' handle is that eighteen windows of a body match only after relabelling (I2291-2's East 1 repeat sits at distance 28 and would need agreement at six pairs), and a match that spans a whole window is far longer than five words of any ordinary prose. | Two checkable consequences about the published glyphs. (a) If the windows are copy artifacts, the relabelling between a matched pair should be the *same* small operation on each pair, applied at one end (prefix or suffix), and the pairs' separations should cluster tightly at short range rather than spread over the body. (b) If they are repeated text, the relabelling should be position-scattered (a label-for-label substitution consistent with two spellings of one word) and the separations should follow the plaintext's reuse distances, not a cutoff. A *third* outcome — windows that match under a relabelling which is neither one-ended nor consistent across pairs — leaves the origin open and is the honest default. Note the overlap to declare: I2291-2 already holds the six-pair constraint and a syllabary/doubling discriminator; what is new here is the length-and-direction criterion, which does not depend on the plaintext at all. | 1–2 (read the existing window pairs' separations and the shape of each relabelling; no key, no search) |
 
-Four ideas. Three of them are sharpened continuations of lines the ledger already holds — I2295-2 of I2291-2,
-I2295-3 of I2292-5 and I2289-1, I2295-4 of the gap tables — and are counted because each adds a source-derived
-discrimination the earlier row did not have (element-valued pools; the doubled-code counter-case and the 27.4 %
-null; the windowed-repeat precedent). One line the step
+Five ideas. Three of the first four are sharpened continuations of lines the ledger already holds — I2295-2 of
+I2291-2, I2295-3 of I2292-5 and I2289-1, I2295-4 of the gap tables — and are counted because each adds a
+source-derived discrimination the earlier row did not have (element-valued pools; the doubled-code counter-case and
+the 27.4 % null; the windowed-repeat precedent). The fifth (I2295-5) is counted for the same reason: it adds a
+criterion that works without a plaintext — the length and one-sidedness of a matched passage. One line the step
 would otherwise have proposed is **not** counted, because the record already holds it: the rolling alphabet's
 constant-shift relabelling (F2295-15) is a variant of the additive Z/83 chart of `EYE_FACTS` fact 13 and of the
 "each passage has its own entrance scramble" line, and adding the distance law does not make it a new idea.
@@ -915,7 +988,11 @@ constant-shift relabelling (F2295-15) is a variant of the additive Z/83 chart of
    DECODE key transcriptions (expired certificate on the old host, a form-only search on the new one); the best
    reading source for a later step is the set of primary key transcriptions behind the DECODE records for the 1547
    Imperial, 1591 Nevers and 1592 Nevers keys, which would settle from the originals whether the doubled-letter
-   class is one sign per pair or one per letter — the one question handle (c) still leaves open.
+   class is one sign per pair or one per letter — the one question handle (c) still leaves open. A fourth session
+   added the one thing the volumes never supply on repeated passages: a documented maker-side account in which
+   near-repeated groups are *generated* by copying (peak over three lines, one-sided differences, and "repeated
+   sequences with more than five words … missing" *because* the text copies itself), which makes the **length** of a
+   matched passage a discriminator for any reading of the eyes' eighteen windows (F2295-34, -35, I2295-5).
 
 ---
 
@@ -923,7 +1000,14 @@ constant-shift relabelling (F2295-15) is a variant of the additive Z/83 chart of
 
 Read-only. No test, count, formula, fit or arithmetic at the cipher's own scale; no synthetic data; nothing
 fitted to the eyes; no arithmetic at 83, 1,027, a window length or a panel count. Every number quoted is its
-source's own. Thirty-three source rows were opened — thirty-two carrying an item, one of them from a held body re-read (F2295-19, ○); four read as feeders (S2295-21 to -24), two read with no item (S2295-7, -19), two read with no item of their own (S2295-27, -29), and one skimmed (S2295-14); the counted sources are peer-reviewed HistoCrypt papers, one TACL article, one Cryptologia article read from the authors' own copy and one dated challenge statement by the author of the Spanish Strip solver line, with the HistoCrypt 2019 and 2022 papers fetched from the publisher's own archive (`ep.liu.se`, `ecp.ep.liu.se`) and the Poor Clares paper read from the mirror's 2024 volume. The mirror's DOIs are recorded for re-checking; the second and third sessions' bodies came from the publisher's own
+source's own. Thirty-four source rows were opened. Twenty-eight appear as the cited source of at least one
+information row (S2295-27 and -18 among them, the latter the held body re-read, ○); the rest are S2295-7 and -19
+(read, no item), S2295-14 (skimmed), and S2295-22, -24, -29 whose sentences were folded into rows sourced elsewhere.
+The counted sources are peer-reviewed HistoCrypt papers, one TACL article, one Cryptologia article read from the
+authors' own copy, one dated challenge statement by the author of the Spanish Strip solver line, and one arXiv preprint on an unread corpus read
+for the repetition and adjacency measurements it supplies (S2295-34), with the HistoCrypt 2019 and 2022 papers
+fetched from the publisher's own archive (`ep.liu.se`, `ecp.ep.liu.se`) and the Poor Clares paper read from the
+mirror's 2024 volume. The mirror's DOIs are recorded for re-checking; the second and third sessions' bodies came from the publisher's own
 archive (`ep.liu.se`, `ecp.ep.liu.se`), from the mirror copy of the 2024 volume, and from author copies on a
 university server. The 2026 routes are dated —
 ten in the first session, three more in the second — and none was a paywall or login bypass; the DiVA page
@@ -937,7 +1021,9 @@ so the key transcriptions behind handle (c) were not opened. Reading time: 01:23
 about two and a half hours at a normal reading rate, because the text was extracted per volume and read in page-marked
 slices rather than re-read. The 120-minute floor was **not** fully reached and is not claimed: the second and third
 sessions were told to stop at 110 minutes from the original start, and the third ended at 03:00, thirteen minutes
-short of that stop, so the whole step ran 01:23→03:00, i.e. 97 wall-clock minutes. The reason is stated rather than
+short of that stop, so the whole step ran 01:23→03:00, i.e. 97 wall-clock minutes. A fourth session then read one
+reference from 03:01 to 03:06, bringing the step to 01:23 → 03:07, i.e. 104 wall-clock minutes and roughly 95
+minutes of reading, still short of the floor. The reason is stated rather than
 padded — the named places (Stages 2–5) were read out, the references worth a Stage 6 read were read
 (S2295-25, -26, -27, -28, -32, -33), and everything left unread in the four volumes is off the three handles: machine
 history, philology, modern codebooks and steganography, so filling the remaining time would have meant reading
