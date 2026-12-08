@@ -1,6 +1,53 @@
 # Gathering shortlist · December 8, 2026
 
-## Step 2299 refresh — the ranked twenty (December 8, 2026) — **current**
+## Step 2302 refresh — the 2297 and 2298 folds (December 8, 2026) — **current**
+
+Refreshed by lane 1 at step 2302 on the 2297 and 2298 folds: thirteen rows are kept and eligible, four enter the
+twenty, nine wait in the tail, and four rows leave the twenty for the tail. Nothing here is run and none is a plan.
+Step 2302's own row, I2302-1, is unrun and does not enter the twenty because it is a genre inference from one 2019
+sentence, not a direct test of the published panels; it stays available below the line.
+
+Entering the twenty: **I2298-4** (the 246 aligned pairs as a phase system: one falsifying pair kills a rule family
+with no plaintext, and the phase count is a free upper bound on its states), **I2298-8** (edge-pair mutual
+information at the splits against a null that keeps both edge marginals, the sharpest test of the split claim),
+**I2298-6** (the no-repeat anchor as a line-versus-stream question, with the Moustier altar's 7/11/9 re-casting as
+the precedent) and **I2297-4** (the three copied-prefix boundaries should restore the same marker triple from their
+own body cells; four cells). They displace **I2285-1**, **I2292-9**, **I2285-2** and **I2281-5** to the tail.
+
+The rest of the twenty keeps its 2299 order: **I2294-2**, **I2281-1**, **I2295-4**, **I2294-3**, **I2284-4**,
+**I2292-1**, **I2294-6**, **I2280-7**, **I2247-6**, **I2292-6**, **I2295-3**, **I2281-2**, **I2292-2**, **I2246-1**,
+**I2246-15**, **I2283-1**.
+
+The other nine kept rows wait in the tail, one line each on why:
+
+- **I2298-1** — per-offset entropy profiles at the five splits: a good shape test, but it needs nine bodies and
+  overlaps I2298-8's split question; defer until the split pair is settled.
+- **I2298-2** — the windows as a boundary claim: strong, but it needs a transferred score under an interior-shift
+  null and several statistics; wait until the cheaper phase test (I2298-4) reports.
+- **I2298-3** — nomenclator versus repetition sign by spacing: it depends on I2295-3's residual class existing,
+  so it cannot be ranked above the class census that defines it.
+- **I2298-5** — reading direction by margin alignment and entropy gradient: a four-way test, but it reads as
+  background until a reading or a direction claim exists.
+- **I2298-7** — mixed letter/element label populations: the per-label successor counts may be too small to
+  separate the two shapes, and the outcome could be "open" rather than a verdict.
+- **I2297-1** — marker addition across the nine fields: cheap arithmetic, but a low prior and it overlaps the
+  three-way loop already entered as I2297-4.
+- **I2297-2** — the 3/2/4 cooldown widths as middle-header branch classes: a three-value fit is easy to overfit;
+  wait for a held-out row.
+- **I2297-3** — the `c→c+17` cache edge at the row-2 phase boundary: local and possibly noise; wait until the
+  boundary maps are read for I2298-4.
+- **I2297-5** — the 42 orbits under merged-trie exit classes: needs a reading and 200 relabellings, and the 42-orbit
+  cost is the largest of the fold.
+
+**Step 2302's own row:** **I2302-1** (unrun) — a label or short formula recurs at the terminal cell of all nine
+panels if the wall is a monument rather than a diary, with a shuffled-panel null and the start-of-panel labels as
+control (30 min, position-only). It waits because it is an inference from Teikari's GDC plan, not a direct
+prediction from the panels.
+
+**Tail at 2302:** the 2299 tail (I2258-1, I2292-3, I2292-8, I2281-10, I2278-1) plus the four displaced rows
+(I2285-1, I2292-9, I2285-2, I2281-5) and the nine kept rows listed above.
+
+## Step 2299 refresh — the ranked twenty (December 8, 2026) — **superseded at 2302**
 
 Refreshed by lane 1 at step 2299 on the 2294 and 2295 folds. Nine rows enter the ledger and are eligible: five come
 in, four wait in the tail, and five rows leave the twenty. Nothing here is run and none is a plan. Step 2299's later

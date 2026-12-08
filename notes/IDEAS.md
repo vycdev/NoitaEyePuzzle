@@ -1,8 +1,68 @@
+<!-- Step 2302, lane 1, 2026-12-08, the non-English press and the 2297/2298 fold (gathering):
+see notes/gather/GATHER_2302.md. Reading only: no test, score, fit or measurement was run and nothing was opened at
+83, 1,027, the window lengths or the panel counts; no image or audio read. This block folds all five 2297 rows and
+all eight 2298 rows, deletes the 2299 fold receipt, and leaves 2300's pending file untouched because 2300 has no
+journal entry yet. -->
+
+**Daily summary, 2026-12-08 (step 2302, lane 1, the non-English press).** I read the Japanese, Chinese, Russian,
+German, Polish, Spanish and Portuguese press for Noita, Nolla Games and the three makers, and no body in any of
+those languages names the eye wall, the first glyph, the splits, the 83 labels, the no-repeat rule or the East/West
+sets, because the non-English outlets never interviewed the makers about the eye wall at all. The Japanese slice is
+the largest — eleven AUTOMATON Noita-tagged items, eight 4Gamer game-page items, four Game Spark items and five Famitsu items — and it is
+all news, trailers, previews and sale notes, with no maker interview; the German, Russian, Polish, Spanish and
+Portuguese slices are reviews and product news only. The additions are two first-party design statements that survive only outside the English and Finnish record: at GDC
+2019, 4Gamer reports Arvi Teikari saying the story was still undecided because a magic-killed NPC could break a
+quest, and that the plan was to scatter books and diaries around the map, a statement about how the game's writing
+was to be delivered; and a Chinese 2018 preview reports the makers removing polymorph from random wands because
+players kept accidentally turning themselves into sheep, a gameplay rationale. I
+also folded the 2297 and 2298 rows into this ledger (thirteen rows, none run) and refreshed the shortlist with one
+line on each; the 2299 fold receipt was deleted and 2300 was left alone. What comes next is the one new idea, a
+position test for whether the wall ends like a monument rather than a diary, not another pass over a press corner
+that is now read out.
+
+## Step 2302 fold — the 2297 and 2298 rows, all kept
+
+Folded by lane 1 at step 2302 from `notes/pending/step2297_IDEAS_ROWS.md` (five rows) and
+`notes/pending/step2298_IDEAS_ROWS.md` (eight rows), and both files deleted. Nothing here has been run. The 2297
+step read a reference-corpus delta and contributed one exact marker-payload echo and six hard negatives; the 2298
+step read a decryption/repository delta and contributed the record corrections listed in its own note. The four
+corrections that bear on how these rows should be tested are: the repository delta needs the decipherment vocabulary
+(`decipher`, `cryptogram`, `homophonic`) as well as the identification vocabulary; DataCite is the reachable index
+for 2027-dated cipher-key deposits; OpenAlex's `abstract_inverted_index` is the working route to *Cryptologia*
+abstracts; and a matcher named on a target page may already be held under its paper title (V3R1T4S is S2158-24).
+These are record notes, not ideas.
+
+| ID | Hypothesis | Prediction about the published glyphs | Rough cost | Status |
+| --- | --- | --- | --- | --- |
+| I2297-1 | **The marker grid is closed under pairwise addition**, each row's pair naming a different panel's field (`50+80≡47`, `76+63≡56`, `77+33≡27`). | Enumerating every row/self assignment over the nine markers gives exactly one assignment per row that yields an already-named value; an unnamed value leaves the relation as arithmetic. | unpriced (positions only) | unrun (gathering step) |
+| I2297-2 | **The per-row cooldown widths 3, 2, 4 are the third-axis branch classes of each row's middle header** (up/right/down/left). | Deriving each row's middle-header class from the header digits alone reproduces 3, 2, 4 in row order; a middle-row mismatch closes it. | unpriced (positions only) | unrun |
+| I2297-3 | **The preserved class edge 7→24 is one instance of a `c→c+17` cache rule**, so the row-2 map switch should carry its own `c→c+17` edge. | Reading the W2/E3/W3 overlap maps at the boundary the row-2 phase transfer predicted (starts 15, 14, 15) shows exactly one such edge at or just after position 14 and not on W4; absence makes the shift final-row specific. | unpriced (positions only) | unrun |
+| I2297-4 | **The marker-BWT echo closes a three-way loop**, so all three copied-prefix boundaries restore the same triple from their own body cells. | Reading E2/W2 (known `001123243`), then E4/E5 and E1/W1 boundary cells under their own header orders gives `001123243` all three times; one different triple weakens the designed-loop reading. | unpriced (positions only) | unrun |
+| I2297-5 | **The 42 orbits of the 83-cycle need an ordering the corpus never tried**: the merged-trie exit classes (34 records, 13 compressed exits) rather than circular distance, with one header naming the centre. | Freezing the orbit ordering from the trie alone, then measuring one header-selected natural-42 reading against 200 global-label relabelings, gives IoC or held-out equality above the `.855721` distance-order tail; otherwise the trie ordering adds nothing. | unpriced (positions only) | unrun |
+| I2298-1 | **The first glyph's splits at 2, 5, 9, 20 and 24 are a maker's *positional* constraint**, so label entropy is depressed at fixed offsets from label 66 in all nine bodies. | Nine per-offset entropy profiles agree in shape, differ from a null permuting labels within each offset class, and do not track label frequency. | unpriced (positions only) | unrun |
+| I2298-2 | **The eighteen windows are a *boundary* claim, not an equality claim**: cross-row equality is null under an interior-shift null, while a boundary score transfers between bodies. | The 246 pairs show no equality excess against a null keeping endpoints, inventories and cyclic interior order; window-start offsets relative to the splits cluster under a score learned on one body and applied to another (AUC ≤ ~0.86); any lag/phase statistic collapses when the windows are masked. | unpriced (positions only) | unrun |
+| I2298-3 | **The residual non-letter class of I2295-3 is a nomenclator class**, separable from a repetition-sign class by *spacing* alone. | Unmapped labels show an inter-occurrence gap mode in the word-length band with zero self-adjacency (nomenclator), or the tightest adjacency at the doubled-letter rate (repetition sign); neither means no residual class. | unpriced (positions only) | unrun |
+| I2298-4 | **The eighteen windows can be closed by *contradiction* rather than scored**: the 246 aligned pairs generate a phase system, and one falsifying pair kills a rule family with no plaintext. | Either the phase system is satisfiable for a declared window rule (and its phase classes are the rule's states), or a single pair contradicts it; the number of distinct phases covered is an upper bound on the states any admissible rule can have. | unpriced (positions only) | unrun |
+| I2298-6 | **The no-repeat rule's anchor (a displayed line or the absolute stream) is separable by re-casting the line width**, using the 19th-century Moustier altar pair where a maker's per-line suppression was argued from exactly that count (7 lines with a repeat, 11 when re-cast at 7 characters, 9 at 6). | Repeat counts and their offsets relative to row starts are invariant under re-casting if the rule is stream-anchored, and move if it is line-anchored; a third outcome (anchored on a page or panel) looks invariant and must then be argued from the panels. | unpriced (positions only) | unrun |
+| I2298-5 | **Reading direction is testable without plaintext** from line-margin alignment plus an initial-to-terminal entropy gradient, and the two panels per body make it a four-way test. | Exactly one of the four panel arrangements shows consistent margin alignment and a monotone entropy gradient across all nine bodies; the split offsets carry an initial-entropy excess if I2298-1's positional story holds. | unpriced (positions only) | unrun |
+| I2298-7 | **The 83 labels may be mixed at the level of value** (letter-valued and element-valued labels together), visible as two populations of successor diversity and of positional freedom. | A bimodal per-label distinct-successor count, with the low-diversity class confined to one position class (at the splits or a panel boundary); a unimodal count with no confined label; or counts too small to separate the shapes, leaving I2295-2 open. | unpriced (positions only) | unrun |
+| I2298-8 | **The split points are an *edge-pairing* claim, not a positional or a count claim**: the last label before a split and the first label after it (66) share mutual information above what their two marginals allow. | Edge-pair MI at the published splits exceeds an edge-composition null that keeps both edge marginals and breaks only their pairing, and the excess is confined to split-adjacent pairs (baseline at splits shifted by one; nothing under permuted pairing); uniform coupling or one-body coupling are the other two outcomes. | unpriced (positions only) | unrun |
+
+**Not folded:** `notes/pending/step2299_IDEAS_ROWS.md` was a fold receipt with no rows and was deleted;
+`notes/pending/step2300_IDEAS_ROWS.md` stays because 2300 has no journal entry yet. This step's own row is I2302-1
+below.
+
+## Step 2302 — the step's one idea
+
+| ID | Hypothesis | Prediction about the published glyphs | Rough cost | Status |
+| --- | --- | --- | --- | --- |
+| I2302-1 | **The eye wall is a monument, not a diary.** Teikari's 2019 plan put lore in books and diaries scattered through the world; a fixed wall in a hidden room is a deliberate exception, so its text should carry an inscription's framing at both ends rather than a diary's running text. | A label, or a short formula, recurs at the **terminal** position of all nine panels and terminal labels are otherwise rare; a panel's last cell is not ordinary body vocabulary. If the nine ends share no terminal formula, the monument reading fails and the wall is better treated as a page. | 30 min (position-only census; shuffled-panel null; start-of-panel labels as control) | unrun |
+
 <!-- Step 2299, lane 1, 2026-12-08, the Finnish-language makers and press, and the one unread maker thread (gathering):
 see notes/gather/GATHER_2299.md. Reading only: no test, score, fit or measurement was run and nothing was opened at
 83, 1,027, the window lengths or the panel counts; no image or audio read. This block is also the 2294 fold, the
-2295 fold and their strikes, and it records that 2296's pending file held no rows. 2297 and 2298 are NOT folded:
-they have no journal entry yet. -->
+2295 fold and their strikes, and it records that 2296's pending file held no rows. 2297 and 2298 are NOT folded
+here: they had no journal entry at 2299 and were folded at 2302, above. -->
 
 **Daily summary, 2026-12-08 (step 2299, lane 1, the Finnish corner and the diary-cipher thread).** I read the whole
 Finnish-language corner of this puzzle's record — twenty-two texts the record did not hold, a review and six news
