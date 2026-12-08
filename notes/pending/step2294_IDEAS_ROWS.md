@@ -11,8 +11,10 @@ labels cover all 31 projective rays of `F5^3`; the ledger line can be closed for
 loop tracks. A third session added that the factoradic first-glyph order is not a static global key
 (five header interfaces close), that the nine panels are primitive and borderless, and that the
 odd-East first glyphs 50, 63 and 33 equal the wall texts' 50 periods, 63 *you*-tokens and 33 question
-marks, and that the 83 visible values are not a literal synchronizing code — so twenty sources and sixteen statements in all; the ledger's own pages are read out, but
-the public reference corpus it cites still holds dozens of unread reports on the same properties.
+marks, and that the 83 visible values are not a literal synchronizing code — and a fourth session found a middle-eye four-class control cycle and excluded every static geometric
+transfer between the late class-to-label tables - twenty-two sources and eighteen statements in all;
+the ledger's own pages are read out, but the public reference corpus it cites still holds dozens of
+unread reports on the same properties.
 
 | # | Idea | Test | Expected | Result |
 |---|---|---|---|---|
@@ -21,6 +23,7 @@ the public reference corpus it cites still holds dozens of unread reports on the
 | 2294-3 | The 28-window's left flank is a designed edge | Read the cell before each window (E4 67, W4 70, E5 68, E3 62) against the window's repeated labels | The pre-window cell is never a repeat member; the post-window cell may be | not run |
 | 2294-4 | A correct reading must avoid *wt* at the five two-letter returns | Apply to any candidate reading at W2 22, E3 28, W3 27/77/95 | A reading that puts *wt* there is wrong at that cell | not run |
 | 2294-5 | All nine first glyphs are counts of Wall-corpus features, not just the odd-East three | Tabulate the wall texts' countable features by panel and look for a nine-way assignment (80, 36, 76, 34, 27, 77 remain) | A clean assignment makes the header a citation index; otherwise the 50/63/33 match stays a coincidence | not run |
+| 2294-6 | The middle-eye four-class set (ranks 010-040) is an operation alphabet whose cycle order is designed | Read the first and repeat positions of classes 5, 10, 15, 20 panel by panel | Every panel carrying all four visits them up, left, down, right; a panel in another order weakens the control-channel reading | not run |
 
 Record corrections that belong in IDEAS (not ideas). (a) **"58 unread" is a receipts artefact:** 16 of
 the 58 were full bodies at 2288 (S2288-27…-39) and 4 more were read through the lab's evidence files at
@@ -42,3 +45,15 @@ syndrome, codebook rank/omission and group-element relabeling all close, the las
 renaming); the nine panels are primitive and borderless; and the odd-East first glyphs 50/63/33 equal
 the wall texts' 50 periods, 63 *you*-tokens and 33 question marks (unpromoted, full wall substitution
 fails). None contradicts a counted fact.
+
+(h) **Two statements accepted in continuation 4** (`GATHER_2294.md` F2294-17…-18), both from the
+public reference corpus the ledger cites, not from the ledger itself: the four visible ranks whose
+base-five form has one middle-eye unit (010, 020, 030, 040) all recur before the E4/W4 boundary in a
+counterclockwise up/left/down/right cycle, the fourth completed at the phase exit (E4 class 10 → 67,
+W4 → 73, difference the West 4 marker 77); and no static transform (square D4, D4 plus toroidal shifts,
+eye-permutation plus physical rotation) relates the three late 5×5 class-to-label tables, so the 5×5
+plane is an operation/state coordinate system, not a substitution square. Record pointers: our
+equality classes come from `EYEGEOM_20261110` (EYE_FACTS 46), not from this rank set; the DIGITMAP/
+affine exclusions (EYE_FACTS 67) are about the base-five vectors, not about class-to-label tables.
+(i) The 2021-04-02 Discord attribution ("Petri did the eye symbol stuff") is **already held** at
+`GATHER_2232.md:605`; the new source adds the primary quotation and its scope but no item.

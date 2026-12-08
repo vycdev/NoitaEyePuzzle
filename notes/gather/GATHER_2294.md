@@ -18,9 +18,10 @@ with no statement about the opening, the windows, the labels or the band order, 
 touch a named property do so in a side remark. I counted **eleven new bodies** (read in full, plus the
 two `repeat-*` sub-bodies that carry their tables) and **twelve information items** with thirteen
 accepted sources; none contradicts a counted fact, two **correct** standing numbers in the record
-and one repairs a number in 2291's own source row. **Recommend closing the ledger line**: the live
-carrier has been read out on the properties this loop tracks, and what remains is a solver ledger's
-own development history.
+and one repairs a number in 2291's own source row. That count grew as the outside corpus was opened
+(final totals at the end of continuation 4: **22 sources, 18 items, 6 ideas**). **Recommend closing
+the ledger line**: the live carrier has been read out on the properties this loop tracks, and what
+remains is a solver ledger's own development history.
 
 **Continuation session (01:10–01:35 UTC).** The lab's live site still serves revision `30e08d0b`
 with the same 224-slug index, so no body was added after 4 December and there is nothing new to
@@ -42,6 +43,14 @@ closes the header-ordered necklace cut and shows all nine tapes primitive and bo
 the odd-East headers' equality with three Wall Message punctuation counts, and one shows the 83
 visible values are not a literal synchronizing or error-correcting code. Four statements
 (F2294-13…-16) and one idea were accepted. The ledger line still closes; the outside corpus does not.
+
+**Continuation 4 (01:53–02:07 UTC).** The last corpus titles that name the label structure were read:
+one promotes a **middle-eye four-class control cycle** (ranks 010–040 recurring counterclockwise by the
+E4/W4 boundary, the fourth completed at the phase exit), one **excludes every static D4/toroidal
+transfer** between the three late 5×5 class-to-label tables, and one is the primary Petri attribution
+already held at 2232. Final totals: **22 accepted sources, 18 information items, 6 ideas**; the
+close-out recommendation is unchanged — the ledger line closes, and its cited reference corpus is
+where the remaining unread material sits.
 
 ## Stage 0 — the exact unread screen: 58 by receipts, 42 never read
 
@@ -363,7 +372,40 @@ swap-front artefact; three further anchor sub-reports (pointer 1/50001, slot rul
 target at slot 1, position order 021) and the Kantele header test (85/120 controls do as well) extend
 or close held families. None changes a fact the record counts.
 
-### Held-body cross-check for stages 2–4
+### Continuation 4 (01:53–02:07 UTC): the class layout behind the labels
+
+The last quarter-hour went to the corpus titles that name the label structure. Four bodies fetched,
+three read in full and counted; the fourth is a pre-registration with no results file.
+
+- **S2294-86 (fortieth).** The four visible ranks whose base-five trigram has a single middle-eye unit
+  (010, 020, 030, 040 and nothing else) all recur before the E4/W4 boundary, at positions 9, 26, 29 and
+  34, in the order up → left → down → right — one counterclockwise circuit from up. The fourth,
+  "right", is completed exactly at the phase exit (E4 repeats its class, W4 introduces a new one); its
+  two printed values are 67 and 73, whose difference is the West 4 marker 77. No other single-coordinate
+  axis has four recurring classes (first coordinate 1 present, third 4 present but 2 recurring), and
+  only 1 of 24 direction orders matches. Interpretation: the middle eye carries a physical
+  four-operation alphabet, not an anonymous repeat label. Record check: our equality classes come from
+  our own geometry (EYEGEOM1279), not from this rank set, and no note holds the cycle.
+- **S2294-87 (forty-first).** No static transform relates the three late 5×5 class-to-label tables: over
+  every ordered panel pair, 48 D4 transforms reach at best 1/25 exact cells, D4 plus 25 toroidal shifts
+  (1,200 models) 3/25, eye-permutation plus one shared physical D4 (288) 1/25, independent per-eye D4
+  (18,432) 3/25, all at unrelated cells; training on control classes 5/15/20 learns at most 1/3 and
+  predicts no class-10 event. The 5×5 plane is therefore an operation/state coordinate system, not a
+  substitution square, and the visible mapping must be updated statefully. This is a family exclusion
+  about the label layout, not about any plaintext.
+- **S2294-88 (forty-eighth)** reprints the primary 2 April 2021 Discord message from a
+  developer-role account: "while Olli made the fungal shift and Petri did the eye symbol stuff". The
+  scope is ownership of the secret, not its internals. The record already holds this attribution
+  (`GATHER_2232.md:605`), so it earns a source row and no item.
+- **forty-second** is an allocator negative worth one line: the late equality trace (25 classes in 30
+  positions) cannot select its visible ranks, so a cache/allocator needs a non-equivariant numeric
+  input. Background for the Gate theory; no named-property statement, not counted.
+- **forty-ninth** is a **freeze only** — a pre-registration asking whether one symmetry of Petri's 2015
+  `CardBackGenerator` triangle order carries into the accepted trigram order. Its results file returns
+  404 at the pinned commit, so there is no body to read and nothing to count (recorded under Found,
+  not read).
+
+
 
 To answer "does any of it change a fact we already count?", eight of the held reports were re-read in
 full from the local 2291 copies and compared with the numbers the residue asserts:
@@ -415,6 +457,9 @@ dates are the first-add dates in `ledger_index.tsv` (2288's dates differ by a da
 | S2294-77 | [mvelzel, *Eighteenth wide horizon — final-row anchor record*](https://raw.githubusercontent.com/mvelzel/eye-vibe/0ba8ca9ed4660d74f68abafa3e4743935222e885/docs/eighteenth-wide-anchor-record-horizon-2026-07-24.md) and [label controls](https://raw.githubusercontent.com/mvelzel/eye-vibe/0ba8ca9ed4660d74f68abafa3e4743935222e885/docs/eighteenth-gap-anchor-label-results-2026-07-24.md) | 2026-07-24 | 75/81/48 → 27/77/33 anchor gradient, null tails .001999960/.000079998 | **read, already covered** — `INVESTIGATION_LOG.md` (2026-10-01) |
 | S2294-78 | [mvelzel, *Eighth wide batch — deferred structural and provenance lanes*](https://raw.githubusercontent.com/mvelzel/eye-vibe/0ba8ca9ed4660d74f68abafa3e4743935222e885/docs/eighth-wide-deferred-2026-07-22.md) | 2026-07-22 | six lanes close: no synchronizing code (415 distance-one pairs, 9,746/13,778 splices), no without-replacement depletion (tail .607), 57 cocycle contradictions, RePair tail .328, no PRNG definition, no range table | **new, counted** |
 | S2294-79…-85 | [thirty-seventh terminal-repeat record](https://raw.githubusercontent.com/mvelzel/eye-vibe/0ba8ca9ed4660d74f68abafa3e4743935222e885/docs/thirty-seventh-terminal-repeat-record-results-2026-07-26.md), [sixty-third packet cardinality](https://raw.githubusercontent.com/mvelzel/eye-vibe/0ba8ca9ed4660d74f68abafa3e4743935222e885/docs/sixty-third-header-packet-cardinality-results-2026-07-26.md), [fifty-second swap-or-not](https://raw.githubusercontent.com/mvelzel/eye-vibe/0ba8ca9ed4660d74f68abafa3e4743935222e885/docs/fifty-second-swap-or-not-results-2026-07-26.md), [fifty-first alphabet warm-up](https://raw.githubusercontent.com/mvelzel/eye-vibe/0ba8ca9ed4660d74f68abafa3e4743935222e885/docs/fifty-first-alphabet-warmup-results-2026-07-26.md), [compiled Eye atlas](https://raw.githubusercontent.com/mvelzel/eye-vibe/0ba8ca9ed4660d74f68abafa3e4743935222e885/docs/compiled-eye-atlas-results-2026-07-30.md) | 2026-07-22…-30 | post-hoc pointer (1/96), post-hoc formula (1/6), cipher-family negative, A–Z initializer 119/230 and 86/230, five-frame renderer atlas, anchor pointer/slot/position sub-reports, Kantele header 85/120 | **read, not counted** |
+| S2294-86 | [mvelzel, *Fortieth pass — middle-eye control-cycle results*](https://raw.githubusercontent.com/mvelzel/eye-vibe/0ba8ca9ed4660d74f68abafa3e4743935222e885/docs/fortieth-middle-eye-control-cycle-results-2026-07-26.md) | 2026-07-26 | four middle-coordinate classes recur in a counterclockwise up/left/down/right cycle at 9/26/29/34; class-10 boundary 67 vs 73 with marker 77; other axes incomplete | **new, counted** |
+| S2294-87 | [mvelzel, *Forty-first pass — state-table transform results*](https://raw.githubusercontent.com/mvelzel/eye-vibe/0ba8ca9ed4660d74f68abafa3e4743935222e885/docs/forty-first-state-table-transform-results-2026-07-26.md) | 2026-07-26 | no D4/toroidal/eye-rotation transfer among the three 5×5 class–label tables (best 3/25 of 18,432); control classes fail to predict class 10 | **new, counted** |
+| S2294-88 | [mvelzel, *Forty-eighth pass — direct Petri Eye attribution*](https://raw.githubusercontent.com/mvelzel/eye-vibe/0ba8ca9ed4660d74f68abafa3e4743935222e885/docs/forty-eighth-petri-eye-attribution-2026-07-26.md) | 2026-07-26 | primary 2021-04-02 Discord quote from a developer-role account: "Petri did the eye symbol stuff"; scope is secret ownership, not the cipher's internals | **read, already covered** — `GATHER_2232.md:605` holds the same attribution |
 
 Two date discrepancies worth keeping: `east-three-fifth-band-seams` is dated **2026-12-02** in the
 index but 2288 calls it undated (it cites a November figure); `seventeen-quick-tests-on-the-playable-eyes`
@@ -443,6 +488,8 @@ Only statements the record does not hold. Each was grepped by subject against `n
 | F2294-14 | **All nine panels are primitive and borderless as strings.** None is a power of a shorter word and none has a proper prefix equal to a suffix, so no panel's start is fixed by a period or a border; the failure of the necklace-cut reading is therefore not caused by ambiguous rotations. | S2294-71 | 2026-07-24 | **No** — the record's adjacent-repeat and window work (e.g. F2245-43) does not state aperiodicity or borderlessness of the nine bodies |
 | F2294-15 | **The odd-East first glyphs 50, 63 and 33 equal three Wall Message counts: 50 periods, 63 `you`-tokens (61 literal plus two grammatical omissions) and 33 question marks** — the three panels whose full sums are 40×101, 56×101 and 45×101. The match is unpromoted (the 63 needs editorial repair and no held-out consequence follows), and a full Wall-keyed substitution fails: 42 distinct outputs and only 2 of 6 `THAT WHICH` signatures kept. | S2294-76 | 2026-07-27 | **Partly** — F2135-2 holds 61 standalone `you` / 83 embedded and S2135-3 the word and punctuation counts, not the 50/63/33 alignment |
 | F2294-16 | **The 83 visible values are not a literal synchronizing or error-correcting code.** Minimum Hamming distance is 1; 415 unordered pairs differ in exactly one of the three base-five eyes; 9,746 of 13,778 cross-boundary splices (70.74%) are themselves visible values, reaching 115 of the 125 possible words. A smaller optimised subset chosen after the fact is a different premise. | S2294-78 | 2026-07-22 | **No** — DIGITMAP1740 (EYE_FACTS 67) excludes affine maps on the raw base-five vectors, not the code's distance or splice closure |
+| F2294-17 | **The four single-eye middle-coordinate classes form a control cycle.** The visible ranks whose base-five trigram has one middle-eye unit (5, 10, 15, 20 = 010, 020, 030, 040) all recur by the E4/W4 source boundary, at positions 9, 26, 29 and 34, in the order up → left → down → right — exactly one counterclockwise circuit from up. The missing right-direction state is the phase-exit event at position 34 (E4 repeats class 10, W4 introduces class 27); the class-10 labels are 67 on E4 and 73 on W4, whose difference 77 is a West 4 marker. No other single-coordinate axis supplies four recurring classes, and 1 of 24 direction orders matches. | S2294-86 | 2026-07-26 | **No** — the record holds gaze and homophone classes but no single-eye control cycle or its rank set |
+| F2294-18 | **No static geometric transform relates the three late 5×5 class-to-label tables.** Over every ordered panel pair, 48 square D4 transforms reach at best 1/25 exact cells, D4 plus 25 toroidal shifts (1,200 models) 3/25, eye-position permutation plus one shared physical D4 (288) 1/25 and independent per-eye D4 (18,432) 3/25, all at unrelated cells; the control classes 5/15/20 learn at most 1/3 and predict no class-10 boundary. The 5×5 plane is an operation/state coordinate system, not a substitution square, so the visible mapping must be updated statefully. | S2294-87 | 2026-07-26 | **No** — the record's DIGITMAP/affine exclusions (EYE_FACTS 67) are about the base-five vectors themselves, not the class-to-label tables |
 
 ## Ideas
 
@@ -455,7 +502,8 @@ record. Untested by design (gathering mode).
 | I2294-2 | **Positions 2–3 carry a family signature, not text.** Hypothesis: `5, 49` at 2–3 on the six shared-opening panels is the same marker that the `66 5` header carries, so the three panels with shorter openings (E3, W2, W3) should show a *different* fixed pair there. Expected observation: E3, W2 and W3 share a pair at 2–3 that is absent from the other six. Test: read the four cells and compare; a clean 6/3 split would make positions 2–3 a header field and shift where the text can start. | F2294-8 |
 | I2294-3 | **The 28-window's left flank is a designed edge.** Hypothesis: the passage was placed so that the cell immediately before it cannot be mistaken for part of the pattern, which is why E3 62 is fragile and E3 91 is not. Expected observation: at E4, W4 and E5 the cell before the window (67, 70, 68) is not one of the window's repeated labels, while the cell after it may be. Test: four cells against the four windows' repeat sets; a counterexample weakens the "designed edge" reading without touching the window itself. | F2294-1 |
 | I2294-4 | **A correct reading must survive the five two-letter returns.** Hypothesis: the five adjacent-blank pairs that cannot be *wt* (W2 22, E3 28, W3 27, 77, 95) are positions where any correct plaintext differs from the quoted text. Expected observation: a candidate reading that puts *wt* at any of them is wrong at that cell; a reading that avoids all five gains no credit but loses nothing. Test: apply to a future reading; it is a veto, not a confirmation. | S2294-5, F2288-29 |
-| I2294-5 | **All nine first glyphs are counts of something in the Wall corpus, not just the odd-East three.** Hypothesis: the maker numbered the panels by counts taken from the earlier in-game wall texts, and the odd-East 50/63/33 are the visible end of that rule. Expected observation: the remaining six values (50 is shared, so 80, 36, 76, 34, 27, 77) each match a count of a different Wall feature (lines, rune bitmaps, word forms, sentence labels), and the three that already match are not isolated. Test: tabulate the Wall corpus's countable features by panel and look for a nine-way assignment; a clean bijection would make the header a citation index, while a null result leaves the 50/63/33 coincidence unexplained. | F2294-16 | **The 83 visible values are not a literal synchronizing or error-correcting code.** Minimum Hamming distance is 1; 415 unordered pairs differ in exactly one of the three base-five eyes; 9,746 of 13,778 cross-boundary splices (70.74%) are themselves visible values, reaching 115 of the 125 possible words. A smaller optimised subset chosen after the fact is a different premise. | S2294-78 | 2026-07-22 | **No** — DIGITMAP1740 (EYE_FACTS 67) excludes affine maps on the raw base-five vectors, not the code's distance or splice closure |
+| I2294-5 | **All nine first glyphs are counts of something in the Wall corpus, not just the odd-East three.** Hypothesis: the maker numbered the panels by counts taken from the earlier in-game wall texts, and the odd-East 50/63/33 are the visible end of that rule. Expected observation: the remaining six values (50 is shared, so 80, 36, 76, 34, 27, 77) each match a count of a different Wall feature (lines, rune bitmaps, word forms, sentence labels), and the three that already match are not isolated. Test: tabulate the Wall corpus's countable features by panel and look for a nine-way assignment; a clean bijection would make the header a citation index, while a null result leaves the 50/63/33 coincidence unexplained. | F2294-15 |
+| I2294-6 | **If the middle eye is a control channel, a correct reading must consume its four single-eye classes in cycle order.** Hypothesis: the up/right/down/left cycle of the ranks whose base-five form has one middle-eye unit (5, 10, 15, 20) is an operation alphabet, not an accident of repeats; the counterclockwise order and its completion at the E4/W4 boundary are designed. Expected observation: the first occurrences of those four classes in every panel that carries the full cycle appear in that same temporal order, and any panel that stops early stops immediately before "right". Test: read the four classes' first and repeat positions panel by panel; a single panel that carries all four in another order weakens the control-channel reading. | F2294-17 |
 
 ## Skimmed, not counted
 
@@ -482,50 +530,57 @@ rows only** (title, date, no body), so no catalogue row was treated as a read bo
   summarised in 2291's after-draft list.
 - Lymm's wiki `Isomorphs-(Gap-Patterns)` page and the 29 November Reddit reading — cited by the
   reports; both already in the record (F2288-32; F2291-25).
+- mvelzel's `open-leads.md` (100,685 B, downloaded 01:54) — a corpus index/lead list, not a report;
+  not opened beyond its size. The `forty-sixth-axis-branch-marker` and
+  `forty-ninth-petri-triangle-order` **results** files both return 404 at the pinned commit; only the
+  forty-ninth freeze exists, and it is a plan. Recorded, not read.
 
 ## Five-line summary
 
 The unread remainder claimed by 2291 is 58 slugs, but sixteen of them were already read in full at
 2288 and two more are in 2291's own lists, so only 42 had never been read. Those 42 are the lab's
 solver-development history plus viewer, practice-cipher and source audits, and twenty-eight of them
-say nothing about the opening, the windows, the labels or the band order. Twenty new sources were
-read in full and sixteen statements were accepted: the strongest are a two-wall re-finding of the
-28-passage with a single deciding flank cell, exact fixed-reading edit minima with two word fragments,
-a per-panel *Turba* witness that weakens source matching, the 82 labels' coverage of all 31 projective
-rays of `F5^3`, five closures of the factoradic header as a static key, the nine panels' aperiodicity,
-and the odd-East headers' equality with three Wall Message counts. Nothing contradicts a counted fact,
-two numbers are refined (E1/W1's exact 8 edits; the 7-aligned-versus-6-indel column mix), no new
-band-order, orientation or label count appears, and the ledger was unchanged at revision `30e08d0b`
-with its last four sub-reports already read at 2288. The plain-language result is that the ledger's
-remaining pages describe how its own solvers were built and tested, not new properties of the nine
-murals, so the ledger line can be closed — but the reference corpus it cites still holds dozens of
-unread reports on the same properties.
+say nothing about the opening, the windows, the labels or the band order. Twenty-two new sources were
+read in full and eighteen statements were accepted, the last two being a middle-eye four-class control
+cycle and an exclusion of every static geometric transfer between the late class-to-label tables; the
+strongest earlier ones are a two-wall re-finding of the 28-passage with a single deciding flank cell,
+exact fixed-reading edit minima with two word fragments, a per-panel *Turba* witness that weakens
+source matching, and the 82 labels' coverage of all 31 projective rays of `F5^3`. Nothing contradicts a
+counted fact, two numbers are refined (E1/W1's exact 8 edits; the 7-aligned-versus-6-indel column
+mix), no new band-order, orientation or label count appears, and the ledger was unchanged at revision
+`30e08d0b` with its last four sub-reports already read at 2288. The plain-language result is that the
+ledger's remaining pages describe how its own solvers were built and tested, not new properties of the
+nine murals, so the ledger line can be closed — but the reference corpus it cites still holds dozens
+of unread reports on the same properties.
 
 ## Counts and limits
 
 - **Screened:** 58 slugs from a 224-row index; screen reproducible from four receipts and the note's
   stage 0. **Genuinely unread:** 42 by slug, 38 after four evidence-file reads. **Read in full:** 11 new ledger bodies + 2 sub-bodies + 14 of the 16
-  held bodies re-read, plus 9 sub-files, 1 outside reference and 19 bodies from mvelzel's `docs/` corpus
-  (7 of those counted, 2 already covered, 10 background). **Accepted sources:** 20. **Accepted
-  information:** 16. **Ideas:** 5.
+  held bodies re-read, plus 9 sub-files, 2 outside references and 22 bodies from mvelzel's `docs/` corpus
+  (8 of those counted, 2 already covered, 12 background, one freeze only). **Accepted sources:** 22.
+  **Accepted information:** 18. **Ideas:** 6.
 - **Not counted:** the 16 held-at-2288 bodies (no new source), 32 first-paragraph-only bodies, the
   ○ pause notice, catalogue rows, the four `seventeen-quick-tests` sub-bodies and the five later
-  sub-files (held or detail), the follow-up plan, and every statement whose answer the record already
-  holds. **Live check:** the ledger's site still serves revision `30e08d0b` and the same index, so no
-  body was added after 4 December.
+  sub-files (held or detail), the follow-up plan and the triangle-order freeze, and every statement
+  whose answer the record already holds. **Live check:** the ledger's site still serves revision
+  `30e08d0b` and the same index, so no body was added after 4 December.
 - **Limits:** title classification is mine and coarse; the two sub-body matrices were read but not
   independently recomputed; the 42-body split after first paragraphs could hide a named-property
   remark deeper in a partly-read body — the keyword screen (opening/header/66/band/window/label)
-  over every unread body found only the reports treated above; no image, no code, no eye-parameter
-  count, no arithmetic at 83/1,027/window lengths/panel counts.
+  over every unread body found only the reports treated above; the outside corpus index has 235 files
+  and 22 were read, so it is not exhausted; no image, no code, no eye-parameter count, no arithmetic
+  at 83/1,027/window lengths/panel counts.
 - **Access:** 58 REPORT.md bodies and 2 sub-bodies fetched from `tangled.org` with 1–2 s spacing,
   one rate-limit refusal retried after 3 s; the continuation fetched 9 sub-files from the same raw
   route, the lab's live `data.js` (revision check only) and two public GitHub raw documents (mvelzel
   *Sixteenth wide horizon* and Lymm's wiki *Isomorphs* page), all with 2 s spacing; continuation 2
   fetched the site's `data.js` and commits page, the GitHub contents index for `docs/`, and 13 raw
-  `docs/` bodies with 2 s spacing; no account, post, comment, vote, login, Steam page or audio
-  download. Refusal logged once, recovered the same session.
+  `docs/` bodies with 2 s spacing; continuation 4 fetched four more `docs/` bodies at 2 s spacing (the
+  triangle-order results path returned 404 and is logged as such); no account, post, comment, vote,
+  login, Steam page or audio download. Refusal logged once, recovered the same session.
 - **Clock (wall, UTC):** start 00:18:06; stage 0–5 and the held-body cross-check to 01:08; session 2
-  01:10–01:35; session 3 01:32–02:05, of which 01:32–01:57 is the outside-corpus read. Dense reading
-  time is about 50 + 25 + 25 = 100 minutes; the 110-minute mark was not reached because the ledger set
-  was exhausted at 01:08 and the outside corpus was met only in the last session.
+  01:10–01:35; session 3 01:32–01:52; session 4 01:53–02:07. Dense reading time is about
+  50 + 25 + 15 + 12 = 102 minutes of the 110-minute target; the ledger set itself was exhausted at
+  01:08, and the outside-corpus reading only began at 01:35, so the clock, not a missing source,
+  ended the read.
