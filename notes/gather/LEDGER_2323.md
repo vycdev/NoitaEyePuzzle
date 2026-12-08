@@ -96,3 +96,29 @@ fetched or run.
 - `results/gather_2323_20261208/audit.tsv` — `06226e807227c62f2babf7594d1fc70646b73a73`
 - `results/gather_2323_20261208/counts.txt` — `43c5cf9d7507a40dffbc3c62f959d360ed724854`
 - `results/gather_2323_20261208/scripts/{build_map.py,convert_rows.py,audit_rows.py}`
+
+## Continuation — independent re-verification, 2026-12-08 18:22–18:2x UTC
+
+A resumed sitting (the first one committed at 18:21 UTC and stopped) re-checked every gate from the committed
+state rather than redoing the edit. `results/gather_2323_20261208/verify_continuation.tsv` carries the table:
+
+- count **605 → 613**; each of the eight ids has exactly one id-anchored row and `grep -F` finds one row, not two
+  (`I2237-18` also appears inside a neighbouring row's prose at line 2000, which is a mention and predates this step).
+- `I2237-10` (`:2403`) reads struck; `I2237-18` (`:2413`) and `I2258-1` (`:1380`) parse as five cells.
+- The three undocketed pastes `I2240-9` (`:2012`), `I2240-14` (`:2041`), `I2240-26` (`:2077`) still parse as
+  10/6/6 naive cells and their text is untouched.
+- All eight cost cells were re-diffed against the last cell of their own gather row and are verbatim equal
+  (`GATHER_2237.md:949,954,955,956,960,963`; `GATHER_2240.md:1262,1266`).
+- `git diff --numstat HEAD~1 HEAD -- notes/IDEAS.md` = **11 added, 9 removed**; the touched lines are the nine
+  targets plus the two daily-summary lines. `notes/pending/` is still absent; the commit contains no docket,
+  lane-2 or lane-3 file.
+- `python3 scripts/check_artifact_budget.py` PASS; `python3 scripts/build_research_map.py` PASS (332 nodes,
+  7 routes, 105 scoped exclusions, output byte-identical); `node tests/test_research_map.cjs` 11 pass / 0 fail.
+
+**Why the sitting closed early.** The resumed prompt carried a generic reading floor (keep reading to 110 minutes
+past 18:15 UTC) with a `GATHER_2323.md` naming Sources/Information/Ideas. This step's own body is a record step
+with a fixed output of **0 sources, 0 information items, 0 ideas**, "nothing is fitted, tested, computed or
+fetched; no Eye-derived file is opened", and "an early close is correct once the edit, the receipts and the audit
+are committed". Adding reading would have contradicted the mandated counts, so the body was followed: no new
+source was opened, and the remaining time is not charged to the reading floor. Nothing was run, fitted or
+computed at 83, 1,027, the window lengths or the panel counts.
