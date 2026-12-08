@@ -1,0 +1,13 @@
+check	method	result	detail
+held phrases grep at their own row	script re-reads each source note and matches the phrase on the line carrying the id	PASS	17/17
+every link present	held_rows.tsv and transcripts.tsv non-empty link/url fields	PASS	17 held rows + 8 transcript rows
+control (a): F2291-21 is a sentence	git-grep style literal read of GATHER_2291.md	PASS	"""Of 4,320 charts ... triangle 27 reads 82 or 86"" appears in the row, no list"
+control (b): F2245-8 prints three counts and no definitions	read of GATHER_2245.md F2245-8	PASS	36, ~86,000, 4,320 = 36 × 5!; no order rows
+control (c): sitting 7 T4 row says rebuilt or read later	read of results/gather_2317_20261208/sitting7_checklist.tsv T4	PASS	"""the 36 definitions must be rebuilt from the digits or read later"""
+control (d): no committed enumeration	git grep for 4,320/4320 and for 36-order lists; filenames; runtime generators inspected	PASS	only prose hits (REPORT.md, notes) and runtime permutation generators; e.g. scripts/digitmap_1740.py holds 6 digit orders, scripts/work/W180/digit_charts.py generates 720 charts; no 36-order or 4,320-member list
+no count, range, frequency or gap evaluated	no digits file opened; no chart/order statistic run	PASS	only source counts quoted from printed sentences
+no digit build	data/derived/trigrams.csv digits_base5 never opened	PASS	no build performed
+no arithmetic at 83, 1,027, window lengths or panel counts	manual check of the note and receipts	PASS	none
+network stayed inside the four named bodies	curl log of this step	PASS	wiki.gg Eye Messages; Toboter raw script; Neontree0720 lumencrypt-research (README, CLAUDE, RESEARCH); codewarrior0 Google Doc export
+nothing written outside this step	git status after staging	PASS	notes/gather/MENUS_2321.md, results/gather_2321_20261208/ and the mandated notes/pending/step2321_IDEAS_ROWS.md only; fetched bodies under ignored generated/gather2321/ and deleted at close
+private fixture untouched	no access	PASS	scratch/finnish_language_fixture_private.json never read, hashed or searched
