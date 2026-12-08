@@ -173,11 +173,43 @@ the seventh sitting's barred T3/T4 build is still barred.
 **Changelog pointer.** The docket's own changelog carries one 2324 line; this note is the step's state
 file. `notes/gather/GATHER_2324.md` does not exist, as in earlier steps.
 
+## Continuation check, 18:55–19:10 UTC
+
+The step had already closed in the earlier session: commit `c146d0b7e` at 18:51:22 UTC held the
+docket edit, this note, the four receipts and the pending rows, and `main` was level with
+`origin/main`. The continuation therefore restarted nothing. It re-verified the committed result
+against the parent commit with a new independent script,
+`results/gather_2324_20261208/scripts/verify_after_commit.py`, which parses the markdown table it
+finds rather than reading the receipt back.
+
+`results/gather_2324_20261208/audit_after_commit.tsv` has 29 checks, **29/29 PASS**: 43 rows numbered
+1–43 with ids, questions and settle cells unchanged; cost changed at exactly
+`[1, 3, 8, 12, 14, 17, 18, 20, 26, 33, 34, 36, 39]` and status at exactly `[13, 19, 25, 27]`; all 11
+update figures matched to their receipt id and carrying the applied tag; both strike texts and both
+fact pointers present; `docket_final.tsv` 43 rows in 12 columns with `status_after`; zero stale
+`41 runnable` and zero live `contains no struck id`; the commit touching no shared owner file and 11
+files in all. (The first pass printed 28/29 because the check itself expected the phrase
+`43 rows are docketed:` three times; it occurs twice, correctly, and the check was fixed before the
+recorded run.) One observational correction: the control preamble above says the files were read at
+HEAD `7a207ef16`, while the commit's parent is `2b2123abe`; the docket file is byte-identical between
+those two commits (`git diff --stat` empty), so no check is affected.
+
+No new sources were read. The continuation's instruction to keep reading until 110 minutes had
+passed presupposes a reading step; this is a record step whose fixed output is 0 sources, 0
+information items and 0 ideas, and the task says an early close is correct once the edit, the
+receipts and the audit are committed. `~/eyeloop/RESEARCH_STATE.md` was consulted only to confirm
+that 2324 is lane 2's task and that no lane-2 reading item is outstanding; its own line 58 says the
+lane's "Found, not read" backlog is not a substitute for a sweep. Nothing was added to Sources,
+Information or Ideas because nothing was read for them. The empty scratch directory
+`generated/2324/` was removed, and `python scripts/check_artifact_budget.py` passes on the staged
+continuation changes.
+
 ## Files
 
 - `notes/gather/TEST_DOCKET_20261208.md` — 17 table cells, 4 count sentences, 2 clauses, 1 sitting
   cell and 1 changelog line
-- `results/gather_2324_20261208/apply.tsv`, `docket_final.tsv`, `audit.tsv`, `counts.txt`
+- `results/gather_2324_20261208/apply.tsv`, `docket_final.tsv`, `audit.tsv`,
+  `audit_after_commit.tsv`, `counts.txt`
 - `results/gather_2324_20261208/scripts/build_apply.py`, `apply_edits.py`, `build_final.py`,
-  `build_audit.py`
+  `build_audit.py`, `verify_after_commit.py`
 - `notes/pending/step2324_IDEAS_ROWS.md` — this step's ledger rows for lane 1
