@@ -1,10 +1,21 @@
 step 2304, lane 2, synthesis of the no-adjacent-repeat rule and the 83 trigram labels
-clock: start 2026-12-08 07:57:55 UTC; continuation from 08:12 UTC; note closed before 09:10 UTC
-sessions: two (the first ended early after committing the note and seven receipts)
+clock: start 2026-12-08 07:57:55 UTC (first session); continuation 08:12 UTC (second session);
+continuation 08:31 UTC (third session), note closed 09:05 UTC
+sessions: three (the first two ended early after committing the note and seven receipts)
 gather notes screened: 142 (GATHER_2161 .. GATHER_2302), Information and Ideas tables only, twice
-source rows: 136 (63 no-repeat, 58 labels, 10 both, 5 neither); 26 added by the second-pass screen
-merged claims: 22; contradictions: 13 (C1-C13); limits: 14 (L1-L14); tests ranked: 32; new ideas: 5
-spot check: 30/30 rows matched id, note, line and claim (10 + 10 in the two sessions, 10 more on the amended claims)
+EYE_FACTS: all 189 numbered facts grepped directly in the third session (the earlier passes had taken
+  the file at second hand through gather quotations); 10 facts matching the property were not yet rows
+source rows: 146 (67 no-repeat, 61 labels, 13 both, 5 neither)
+  the third session added FACT45, FACT46, FACT66, FACT79, FACT80, FACT98, FACT132, FACT164, FACT168,
+  FACT169 - 4 no-repeat, 3 labels, 3 both - marked "Third session"
+merged claims: 30 (M1-M30); contradictions: 16 (C1-C16); limits: 17 (L1-L17); tests ranked: 32
+new ideas: 7 (I2304-1 .. I2304-7, the last two from the third session)
+the third session's rows name no new property test, only practice-panel conventions (FACT80,
+  FACT164), so the ranking stays at 32; it lowered rank 6's plausibility on FACT98 (C14)
+contradictions_to_tests.tsv maps each contradiction to a ranked test or to "none" (C5, C6, C9, C11,
+  C12, C16 have no named test)
+spot check: 45/45 rows matched id, note, line and claim (10 + 10 + 10 in the first two sessions,
+  10 on the new EYE_FACTS rows and 5 on M28's rows)
 no network fetch, no test, no formula, no arithmetic at 83/1,027/window lengths/panel counts,
 no code run, no Eye input read or hashed
 sources credited: 0; information items credited: 0
