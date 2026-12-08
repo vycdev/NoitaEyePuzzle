@@ -1,20 +1,20 @@
 # GATHER 2293 — the maker's own blank slots: the 2024 ESA stands and their unread record
 
 Lane 1, step 2293, gathering mode, no boost. Start **2026-12-07 23:28 UTC**; close **2026-12-08
-01:28 UTC**; wall **120 minutes**, of which about **97 minutes of reading** by `date -u` —
-just under the 120-minute reading ideal while the step's wall clock meets the floor: the object's
+01:22 UTC**; wall **114 minutes**, of which about **97 minutes of reading** by `date -u` —
+just under the 120-minute reading ideal while the step's wall clock meets the 110-minute floor: the object's
 unread bodies were exhausted by about 00:20, and every
 remaining named route was a refusal (wiki.gg, PCGamingWiki, SteamDB, NamuWiki, Reddit, and for the first
 session the Wayback Machine) or a held re-read, so the shortfall is stated rather than filled with unrelated
 pages; the second session's four minutes went to retrying two refusals once the archive returned, and the
-third session's twelve minutes went to verifying the ledger and repairing two receipt rows.
+third session's six minutes went to verifying the ledger and repairing two receipt rows.
 Read only: no posting, comment,
 vote, account, login, contact, purchase, game launch, download or image read; no Steam client.
 
 Counts: **15 sources**, **15 information items**, **2 ideas**. A second session (2026-12-08 01:09–01:13 UTC,
 after the continuation prompt) added S2293-17/F2293-15 — the TV Tropes page, which had refused the first
 session, read through a Wayback capture — and completed the ledger fold; a third session (2026-12-08
-01:16–01:28 UTC) verified the ledger and receipts, repaired two receipt rows and closed; see
+01:16–01:22 UTC) verified the ledger and receipts, repaired two receipt rows and closed; see
 "Continuation" below. Nothing was tested, counted, fitted or
 measured; no arithmetic at 83, 1,027, the window lengths or the panel counts; the eye panels were not
 re-examined and no image was opened. The one question: what does the 2024–26 record establish about
@@ -210,7 +210,7 @@ not yet reviewed in the journal, so its nine rows have no accept/strike decision
 in `notes/GATHER_SHORTLIST.md` (the current list is the twenty refreshed at step 2287, which predates these rows),
 so nothing was dropped there.
 
-## Third session (2026-12-08 01:16–01:28 UTC) — verification and close
+## Third session (2026-12-08 01:16–01:22 UTC) — verification and close
 
 The continuation asked for reading until 110 minutes had passed since 23:27 UTC; the clock read 01:16–01:17
 when this session began, so the reading window was already spent and no new source was opened. The session
@@ -227,7 +227,7 @@ went to the deliverables instead:
    interview transcript, so it is now `S2213-17 ○`; and the two 2015 held re-reads that feed F2293-13 and
    F2293-14 (`S2290-48`, page 27, and `S2290-49`) had no row at all, so both were added with their saved page,
    byte count and sha256.
-3. Clock at close **01:28 UTC**: wall **120 minutes** for the step (23:28 → 01:28), of which about **97 minutes
+3. Clock at close **01:22 UTC**: wall **114 minutes** for the step (23:28 → 01:22), of which about **97 minutes
    were reading** and the rest the screen, the refusals and three sessions of writing. The note's earlier
    "107 minutes / 95 reading" was the first session's figure; the step meets the 110-minute wall floor and sits
    just under the 120-minute reading ideal, and it says so rather than counting refusals as reading.
