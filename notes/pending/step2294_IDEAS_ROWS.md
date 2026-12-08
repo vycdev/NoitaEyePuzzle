@@ -12,9 +12,11 @@ loop tracks. A third session added that the factoradic first-glyph order is not 
 (five header interfaces close), that the nine panels are primitive and borderless, and that the
 odd-East first glyphs 50, 63 and 33 equal the wall texts' 50 periods, 63 *you*-tokens and 33 question
 marks, and that the 83 visible values are not a literal synchronizing code — and a fourth session found a middle-eye four-class control cycle and excluded every static geometric
-transfer between the late class-to-label tables - twenty-two sources and eighteen statements in all;
+transfer between the late class-to-label tables - twenty-three sources and nineteen statements in all;
 the ledger's own pages are read out, but the public reference corpus it cites still holds dozens of
-unread reports on the same properties.
+unread reports on the same properties. A final two-minute read closed Cipher 4's edit-diamond transfer:
+across all 36 Eye pairs there are zero literal and zero midpoint-41 diamonds, a family negative that
+changes no counted fact.
 
 | # | Idea | Test | Expected | Result |
 |---|---|---|---|---|
@@ -57,3 +59,9 @@ equality classes come from `EYEGEOM_20261110` (EYE_FACTS 46), not from this rank
 affine exclusions (EYE_FACTS 67) are about the base-five vectors, not about class-to-label tables.
 (i) The 2021-04-02 Discord attribution ("Petri did the eye symbol stuff") is **already held** at
 `GATHER_2232.md:605`; the new source adds the primary quotation and its scope but no item.
+
+(g) A practice-cipher transfer can be closed without an Eye item: the Cipher 4 edit-diamond law
+(insertion and direct paths identical after subtracting the 0..56 band midpoint) yields 0 literal
+short diamonds and 0 midpoint-41 diamonds over all 36 Eye pairs, and the report itself calls the
+wider label-numbered transfer inadmissible. This is a family negative only (F2294-19); it changes no
+counted fact and suggests no test.

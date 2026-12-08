@@ -19,7 +19,7 @@ touch a named property do so in a side remark. I counted **eleven new bodies** (
 two `repeat-*` sub-bodies that carry their tables) and **twelve information items** with thirteen
 accepted sources; none contradicts a counted fact, two **correct** standing numbers in the record
 and one repairs a number in 2291's own source row. That count grew as the outside corpus was opened
-(final totals at the end of continuation 4: **22 sources, 18 items, 6 ideas**). **Recommend closing
+(final totals at the end of continuation 5: **23 sources, 19 items, 6 ideas**). **Recommend closing
 the ledger line**: the live carrier has been read out on the properties this loop tracks, and what
 remains is a solver ledger's own development history.
 
@@ -48,7 +48,7 @@ visible values are not a literal synchronizing or error-correcting code. Four st
 one promotes a **middle-eye four-class control cycle** (ranks 010–040 recurring counterclockwise by the
 E4/W4 boundary, the fourth completed at the phase exit), one **excludes every static D4/toroidal
 transfer** between the three late 5×5 class-to-label tables, and one is the primary Petri attribution
-already held at 2232. Final totals: **22 accepted sources, 18 information items, 6 ideas**; the
+already held at 2232. Final totals: **23 accepted sources, 19 information items, 6 ideas**; the
 close-out recommendation is unchanged — the ledger line closes, and its cited reference corpus is
 where the remaining unread material sits.
 
@@ -405,6 +405,21 @@ three read in full and counted; the fourth is a pre-registration with no results
   404 at the pinned commit, so there is no body to read and nothing to count (recorded under Found,
   not read).
 
+### Continuation 5 (02:05–02:07 UTC): the edit-diamond transfer closes
+
+One last corpus body that names an edit property was fetched and read in full (2,759 B):
+`seventy-sixth-edit-diamond-results` (2026-07-27). It is a **practice Cipher 4** result — an insertion
+and a direct path through the same rejoin become identical after subtracting the midpoint of the
+0..56 rank band, and no single global neutral exists at the later rejoins. Its Eye section is the
+part that counts here: the frozen literal search over **all 36 Eye pairs**, two copied four-symbol
+boundary contexts, gaps 1..8 and both one-symbol length differences finds **0 literal short edit
+diamonds and 0 midpoint-41 diamonds**, so the Cipher 4 arithmetic does not transfer. The report itself
+notes that the Eyes' cross-panel contexts are equality-isomorphic under unknown label maps, so
+assigning first-occurrence numbers and adding them would be analyst-created arithmetic and is not
+admissible. This is a family negative about edit diamonds, the same edit-window subject as Stage 2,
+and the record holds no edit-diamond test; it is counted (F2294-19) but decides no named property
+beyond closing that transfer. It changes no fact and adds no idea.
+
 
 
 To answer "does any of it change a fact we already count?", eight of the held reports were re-read in
@@ -460,6 +475,7 @@ dates are the first-add dates in `ledger_index.tsv` (2288's dates differ by a da
 | S2294-86 | [mvelzel, *Fortieth pass — middle-eye control-cycle results*](https://raw.githubusercontent.com/mvelzel/eye-vibe/0ba8ca9ed4660d74f68abafa3e4743935222e885/docs/fortieth-middle-eye-control-cycle-results-2026-07-26.md) | 2026-07-26 | four middle-coordinate classes recur in a counterclockwise up/left/down/right cycle at 9/26/29/34; class-10 boundary 67 vs 73 with marker 77; other axes incomplete | **new, counted** |
 | S2294-87 | [mvelzel, *Forty-first pass — state-table transform results*](https://raw.githubusercontent.com/mvelzel/eye-vibe/0ba8ca9ed4660d74f68abafa3e4743935222e885/docs/forty-first-state-table-transform-results-2026-07-26.md) | 2026-07-26 | no D4/toroidal/eye-rotation transfer among the three 5×5 class–label tables (best 3/25 of 18,432); control classes fail to predict class 10 | **new, counted** |
 | S2294-88 | [mvelzel, *Forty-eighth pass — direct Petri Eye attribution*](https://raw.githubusercontent.com/mvelzel/eye-vibe/0ba8ca9ed4660d74f68abafa3e4743935222e885/docs/forty-eighth-petri-eye-attribution-2026-07-26.md) | 2026-07-26 | primary 2021-04-02 Discord quote from a developer-role account: "Petri did the eye symbol stuff"; scope is secret ownership, not the cipher's internals | **read, already covered** — `GATHER_2232.md:605` holds the same attribution |
+| S2294-89 | [mvelzel, *Seventy-sixth pass — additive edit-diamond results*](https://raw.githubusercontent.com/mvelzel/eye-vibe/0ba8ca9ed4660d74f68abafa3e4743935222e885/docs/seventy-sixth-edit-diamond-results-2026-07-27.md) | 2026-07-27 | Cipher 4's additive edit-diamond law synchronises one branch but has no global neutral; frozen Eye transfer over all 36 pairs finds 0 literal and 0 midpoint-41 diamonds | **new, counted** |
 
 Two date discrepancies worth keeping: `east-three-fifth-band-seams` is dated **2026-12-02** in the
 index but 2288 calls it undated (it cites a November figure); `seventeen-quick-tests-on-the-playable-eyes`
@@ -490,6 +506,7 @@ Only statements the record does not hold. Each was grepped by subject against `n
 | F2294-16 | **The 83 visible values are not a literal synchronizing or error-correcting code.** Minimum Hamming distance is 1; 415 unordered pairs differ in exactly one of the three base-five eyes; 9,746 of 13,778 cross-boundary splices (70.74%) are themselves visible values, reaching 115 of the 125 possible words. A smaller optimised subset chosen after the fact is a different premise. | S2294-78 | 2026-07-22 | **No** — DIGITMAP1740 (EYE_FACTS 67) excludes affine maps on the raw base-five vectors, not the code's distance or splice closure |
 | F2294-17 | **The four single-eye middle-coordinate classes form a control cycle.** The visible ranks whose base-five trigram has one middle-eye unit (5, 10, 15, 20 = 010, 020, 030, 040) all recur by the E4/W4 source boundary, at positions 9, 26, 29 and 34, in the order up → left → down → right — exactly one counterclockwise circuit from up. The missing right-direction state is the phase-exit event at position 34 (E4 repeats class 10, W4 introduces class 27); the class-10 labels are 67 on E4 and 73 on W4, whose difference 77 is a West 4 marker. No other single-coordinate axis supplies four recurring classes, and 1 of 24 direction orders matches. | S2294-86 | 2026-07-26 | **No** — the record holds gaze and homophone classes but no single-eye control cycle or its rank set |
 | F2294-18 | **No static geometric transform relates the three late 5×5 class-to-label tables.** Over every ordered panel pair, 48 square D4 transforms reach at best 1/25 exact cells, D4 plus 25 toroidal shifts (1,200 models) 3/25, eye-position permutation plus one shared physical D4 (288) 1/25 and independent per-eye D4 (18,432) 3/25, all at unrelated cells; the control classes 5/15/20 learn at most 1/3 and predict no class-10 boundary. The 5×5 plane is an operation/state coordinate system, not a substitution square, so the visible mapping must be updated statefully. | S2294-87 | 2026-07-26 | **No** — the record's DIGITMAP/affine exclusions (EYE_FACTS 67) are about the base-five vectors themselves, not the class-to-label tables |
+| F2294-19 | **Cipher 4's additive edit-diamond law does not transfer to the Eyes.** A frozen literal search over all 36 Eye pairs, two copied four-symbol boundary contexts, gaps 1..8 and both one-symbol length differences finds 0 literal short edit diamonds and 0 midpoint-41 diamonds; the report also rules the broader transfer inadmissible because the cross-panel contexts are equality-isomorphic only under unknown label maps, so numbering the labels and adding them would be analyst-created arithmetic. | S2294-89 | 2026-07-27 | **No** — the record holds the Cipher 4 practice (S2133-46, F2134-28) and no edit-diamond test of the Eyes |
 
 ## Ideas
 
@@ -540,9 +557,10 @@ rows only** (title, date, no body), so no catalogue row was treated as a read bo
 The unread remainder claimed by 2291 is 58 slugs, but sixteen of them were already read in full at
 2288 and two more are in 2291's own lists, so only 42 had never been read. Those 42 are the lab's
 solver-development history plus viewer, practice-cipher and source audits, and twenty-eight of them
-say nothing about the opening, the windows, the labels or the band order. Twenty-two new sources were
-read in full and eighteen statements were accepted, the last two being a middle-eye four-class control
-cycle and an exclusion of every static geometric transfer between the late class-to-label tables; the
+say nothing about the opening, the windows, the labels or the band order. Twenty-three new sources were
+read in full and nineteen statements were accepted, the last three being a middle-eye four-class control
+cycle, an exclusion of every static geometric transfer between the late class-to-label tables, and the
+failure of Cipher 4's edit-diamond law to transfer to the 36 Eye pairs; the
 strongest earlier ones are a two-wall re-finding of the 28-passage with a single deciding flank cell,
 exact fixed-reading edit minima with two word fragments, a per-panel *Turba* witness that weakens
 source matching, and the 82 labels' coverage of all 31 projective rays of `F5^3`. Nothing contradicts a
@@ -557,9 +575,9 @@ of unread reports on the same properties.
 
 - **Screened:** 58 slugs from a 224-row index; screen reproducible from four receipts and the note's
   stage 0. **Genuinely unread:** 42 by slug, 38 after four evidence-file reads. **Read in full:** 11 new ledger bodies + 2 sub-bodies + 14 of the 16
-  held bodies re-read, plus 9 sub-files, 2 outside references and 22 bodies from mvelzel's `docs/` corpus
-  (8 of those counted, 2 already covered, 12 background, one freeze only). **Accepted sources:** 22.
-  **Accepted information:** 18. **Ideas:** 6.
+  held bodies re-read, plus 9 sub-files, 2 outside references and 23 bodies from mvelzel's `docs/` corpus
+  (9 of those counted, 2 already covered, 12 background, one freeze only). **Accepted sources:** 23.
+  **Accepted information:** 19. **Ideas:** 6.
 - **Not counted:** the 16 held-at-2288 bodies (no new source), 32 first-paragraph-only bodies, the
   ○ pause notice, catalogue rows, the four `seventeen-quick-tests` sub-bodies and the five later
   sub-files (held or detail), the follow-up plan and the triangle-order freeze, and every statement
@@ -569,7 +587,7 @@ of unread reports on the same properties.
   independently recomputed; the 42-body split after first paragraphs could hide a named-property
   remark deeper in a partly-read body — the keyword screen (opening/header/66/band/window/label)
   over every unread body found only the reports treated above; the outside corpus index has 235 files
-  and 22 were read, so it is not exhausted; no image, no code, no eye-parameter count, no arithmetic
+  and 23 were read, so it is not exhausted; no image, no code, no eye-parameter count, no arithmetic
   at 83/1,027/window lengths/panel counts.
 - **Access:** 58 REPORT.md bodies and 2 sub-bodies fetched from `tangled.org` with 1–2 s spacing,
   one rate-limit refusal retried after 3 s; the continuation fetched 9 sub-files from the same raw
@@ -577,10 +595,11 @@ of unread reports on the same properties.
   *Sixteenth wide horizon* and Lymm's wiki *Isomorphs* page), all with 2 s spacing; continuation 2
   fetched the site's `data.js` and commits page, the GitHub contents index for `docs/`, and 13 raw
   `docs/` bodies with 2 s spacing; continuation 4 fetched four more `docs/` bodies at 2 s spacing (the
-  triangle-order results path returned 404 and is logged as such); no account, post, comment, vote,
+  triangle-order results path returned 404 and is logged as such); continuation 5 fetched one further
+  `docs/` body at 2 s spacing; no account, post, comment, vote,
   login, Steam page or audio download. Refusal logged once, recovered the same session.
 - **Clock (wall, UTC):** start 00:18:06; stage 0–5 and the held-body cross-check to 01:08; session 2
-  01:10–01:35; session 3 01:32–01:52; session 4 01:53–02:07. Dense reading time is about
-  50 + 25 + 15 + 12 = 102 minutes of the 110-minute target; the ledger set itself was exhausted at
+  01:10–01:35; session 3 01:32–01:52; session 4 01:53–02:04; session 5 02:05–02:07. Dense reading time is about
+  50 + 25 + 15 + 12 + 2 = 104 minutes of the 110-minute target; the ledger set itself was exhausted at
   01:08, and the outside-corpus reading only began at 01:35, so the clock, not a missing source,
   ended the read.
