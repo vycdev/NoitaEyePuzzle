@@ -1,0 +1,71 @@
+check	expected	actual	verdict
+CTRL count_before (parent)	605	605	PASS
+CTRL line 2401 is I2237-10 paste	True	True	PASS
+CTRL I2237-18 parent naive cells	8	8	PASS
+CTRL I2258-1 parent naive cells	4	4	PASS
+CTRL I2237-4 parent anchored rows	0	0	PASS
+CTRL I2237-4 parent pasted lines	1	1	PASS
+CTRL I2237-9 parent anchored rows	0	0	PASS
+CTRL I2237-9 parent pasted lines	1	1	PASS
+CTRL I2237-10 parent anchored rows	0	0	PASS
+CTRL I2237-10 parent pasted lines	1	1	PASS
+CTRL I2237-11 parent anchored rows	0	0	PASS
+CTRL I2237-11 parent pasted lines	1	1	PASS
+CTRL I2237-15 parent anchored rows	0	0	PASS
+CTRL I2237-15 parent pasted lines	1	1	PASS
+CTRL I2237-18 parent anchored rows	0	0	PASS
+CTRL I2237-18 parent pasted lines	1	1	PASS
+CTRL I2240-12 parent anchored rows	0	0	PASS
+CTRL I2240-12 parent pasted lines	1	1	PASS
+CTRL I2240-16 parent anchored rows	0	0	PASS
+CTRL I2240-16 parent pasted lines	1	1	PASS
+GATE id-anchored count	613	613	PASS
+GATE conversion commit numstat added	11	11	PASS
+GATE conversion commit numstat removed	9	9	PASS
+GATE conversion commit touches no docket/pending	0	0	PASS
+GATE I2237-4 anchored rows	1	1	PASS
+GATE I2237-4 grep -F rows	1	1	PASS
+GATE I2237-4 five cells	5	5	PASS
+GATE I2237-4 id cell	I2237-4	I2237-4	PASS
+GATE I2237-4 live status	unrun; transcribed from the pasted Tier1 block of 2026-12-02 at step 2323	unrun; transcribed from the pasted Tier1 block of 2026-12-02 at step 2323	PASS
+GATE I2237-9 anchored rows	1	1	PASS
+GATE I2237-9 grep -F rows	1	1	PASS
+GATE I2237-9 five cells	5	5	PASS
+GATE I2237-9 id cell	I2237-9	I2237-9	PASS
+GATE I2237-9 live status	unrun; transcribed from the pasted Tier1 block of 2026-12-02 at step 2323	unrun; transcribed from the pasted Tier1 block of 2026-12-02 at step 2323	PASS
+GATE I2237-10 anchored rows	1	1	PASS
+GATE I2237-10 grep -F rows	1	1	PASS
+GATE I2237-10 five cells	5	5	PASS
+GATE I2237-10 id cell	I2237-10	I2237-10	PASS
+GATE I2237-10 struck status	struck at 2237: a pooling audit of our own record, not a test of the eyes	struck at 2237: a pooling audit of our own record, not a test of the eyes	PASS
+GATE I2237-11 anchored rows	1	1	PASS
+GATE I2237-11 grep -F rows	1	1	PASS
+GATE I2237-11 five cells	5	5	PASS
+GATE I2237-11 id cell	I2237-11	I2237-11	PASS
+GATE I2237-11 live status	unrun; transcribed from the pasted Tier1 block of 2026-12-02 at step 2323	unrun; transcribed from the pasted Tier1 block of 2026-12-02 at step 2323	PASS
+GATE I2237-15 anchored rows	1	1	PASS
+GATE I2237-15 grep -F rows	1	1	PASS
+GATE I2237-15 five cells	5	5	PASS
+GATE I2237-15 id cell	I2237-15	I2237-15	PASS
+GATE I2237-15 live status	unrun; transcribed from the pasted Tier1 block of 2026-12-02 at step 2323	unrun; transcribed from the pasted Tier1 block of 2026-12-02 at step 2323	PASS
+GATE I2237-18 anchored rows	1	1	PASS
+GATE I2237-18 grep -F rows	1	1	PASS
+GATE I2237-18 five cells	5	5	PASS
+GATE I2237-18 id cell	I2237-18	I2237-18	PASS
+GATE I2237-18 live status	unrun; transcribed from the pasted Tier1 block of 2026-12-02 at step 2323	unrun; transcribed from the pasted Tier1 block of 2026-12-02 at step 2323	PASS
+GATE I2240-12 anchored rows	1	1	PASS
+GATE I2240-12 grep -F rows	1	1	PASS
+GATE I2240-12 five cells	5	5	PASS
+GATE I2240-12 id cell	I2240-12	I2240-12	PASS
+GATE I2240-12 live status	unrun; transcribed from the pasted Tier1 block of 2026-12-02 at step 2323	unrun; transcribed from the pasted Tier1 block of 2026-12-02 at step 2323	PASS
+GATE I2240-16 anchored rows	1	1	PASS
+GATE I2240-16 grep -F rows	1	1	PASS
+GATE I2240-16 five cells	5	5	PASS
+GATE I2240-16 id cell	I2240-16	I2240-16	PASS
+GATE I2240-16 live status	unrun; transcribed from the pasted Tier1 block of 2026-12-02 at step 2323	unrun; transcribed from the pasted Tier1 block of 2026-12-02 at step 2323	PASS
+GATE I2237-18 escaped pipes present	1	1	PASS
+GATE I2258-1 is old line plus whole cell	True	True	PASS
+GATE I2240-9 undocketed paste unchanged	["| 2026-12-02 / Tier1 / I2240-9 | The ten signed offsets are relabelled-period claims: a pair with offset `d`, `|d| < L`, is the statement that the span it generates has parameterized period `|d|`. Compute each period's reach (the published object `reach_w(p) = max{r : p ∥ w[0..r]}`) and compare it with the span and with the window length. | If the recorded pairs are exactly maximal, each reach equals the span up to one cell; a shorter reach says a pair was carried past what the period supports, a longer reach says its endpoint was trimmed too early. Offsets of 1, 2, 3 and 5 are testable in minutes; |d| ≥ 25 are gapped repeats and are not period claims. | 45–60 min, linear, no solver |"]	["| 2026-12-02 / Tier1 / I2240-9 | The ten signed offsets are relabelled-period claims: a pair with offset `d`, `|d| < L`, is the statement that the span it generates has parameterized period `|d|`. Compute each period's reach (the published object `reach_w(p) = max{r : p ∥ w[0..r]}`) and compare it with the span and with the window length. | If the recorded pairs are exactly maximal, each reach equals the span up to one cell; a shorter reach says a pair was carried past what the period supports, a longer reach says its endpoint was trimmed too early. Offsets of 1, 2, 3 and 5 are testable in minutes; |d| ≥ 25 are gapped repeats and are not period claims. | 45–60 min, linear, no solver |"]	PASS
+GATE I2240-14 undocketed paste unchanged	["| 2026-12-02 / Tier1 / I2240-14 | **Minimum-length relabelled-cover test of each body.** Run Breslauer's shortest-cover algorithm unchanged on each body's parameterized border array (published: cover arrays cost the border array plus `O(n)`), with a declared minimum cover length, and read the unique primitive cover length of every prefix. | If a body is quasiperiodic under relabelling, its shortest cover is unique and its length should land on a recorded window length or a small multiple; an independent selection puts covers elsewhere. The minimum-length declaration is required because single glyphs p-match freely. | 1–2 h, `O(n log|Π|)` |"]	["| 2026-12-02 / Tier1 / I2240-14 | **Minimum-length relabelled-cover test of each body.** Run Breslauer's shortest-cover algorithm unchanged on each body's parameterized border array (published: cover arrays cost the border array plus `O(n)`), with a declared minimum cover length, and read the unique primitive cover length of every prefix. | If a body is quasiperiodic under relabelling, its shortest cover is unique and its length should land on a recorded window length or a small multiple; an independent selection puts covers elsewhere. The minimum-length declaration is required because single glyphs p-match freely. | 1–2 h, `O(n log|Π|)` |"]	PASS
+GATE I2240-26 undocketed paste unchanged	['| 2026-12-02 / Tier1 / I2240-26 | **One-gap relabelled matching for the large offsets.** Treat each pair with offset `|d| ≥ 25` as a published one-gap pattern whose two parts must p-match, and record the narrowest admissible gap window; the cost is linear in its width. | A designed colinear copy needs a narrow window; coincidental pairs need wide ones. The source is ambiguous about whether one bijection spans the gap or two, and that choice is itself a testable prediction. | 2 h |']	['| 2026-12-02 / Tier1 / I2240-26 | **One-gap relabelled matching for the large offsets.** Treat each pair with offset `|d| ≥ 25` as a published one-gap pattern whose two parts must p-match, and record the narrowest admissible gap window; the cost is linear in its width. | A designed colinear copy needs a narrow window; coincidental pairs need wide ones. The source is ambiguous about whether one bijection spans the gap or two, and that choice is itself a testable prediction. | 2 h |']	PASS
+GATE conversion diff lines	20	20	PASS

@@ -1,6 +1,6 @@
 # Ledger 2323 — seven docketed pastes become real rows, two shapes repaired, one strike marked
 
-Lane 1, 2026-12-08, 18:15:50–19:00 UTC under a two-hour wall-clock limit (`date -u`); closed early, as
+Lane 1, 2026-12-08, 18:15:50–19:10 UTC under a two-hour wall-clock limit (`date -u`); closed early, as
 the task allows for a record step whose edit, receipts and audit are committed.
 Record step only: nothing was read, fetched, fitted, tested or computed. No Eye-derived file was opened;
 no arithmetic at 83, 1,027, the window lengths or the panel counts was performed.
@@ -118,6 +118,9 @@ fetched or run.
   `verify_continuation_9.tsv` — `0cbbc000db403e6fad14f242c490e9c2e87559d3` (identical to `_8` — same 70 checks)
 - `results/gather_2323_20261208/scripts/verify_head_c14.py` — `343a8b189b5315230cda7efb82b56de9bf8f16e0`;
   `verify_continuation_10.tsv` — `0cbbc000db403e6fad14f242c490e9c2e87559d3` (same 70 checks, 0 non-PASS)
+- `results/gather_2323_20261208/scripts/verify_head_c15.py` — `a17ae1bc90792ca858dbba2d7239289468d3d4c8b8209fd3f9eb0feeee68d2e6`;
+  `verify_continuation_11.tsv` — `26954159d77851eb8cd0c6fb2a4a2423264d49c64d987c3c47ba34658d262c4b`
+  (fresh script, reads HEAD and the parent through `git show`; 70 checks, 0 non-PASS)
 
 ## Resumed sittings (continuations 1–12), 18:22–19:00 UTC
 
@@ -173,4 +176,22 @@ with no docket file touched. `notes/pending/` still holds the same two files (`s
 change: `notes/IDEAS.md` is unchanged by this sitting and still counts **613**. The reading-floor appendage is
 again inapplicable for the reasons above (record step; 0/0/0 fixed; `RESEARCH_STATE.md` reports every territory
 read out and no lane due before 2026-12-11), so this sitting adds one receipt and closes. Nothing was fetched,
+run, fitted or computed; no Eye-derived file was opened.
+
+## Continuation 15, 19:03–19:10 UTC
+
+Resumed at `1b5c86d94` (working tree clean, `notes/pending/` holding the same two other-lane files,
+untouched). This sitting wrote a fresh, independent replay script rather than reusing an earlier one:
+`scripts/verify_head_c15.py` → `verify_continuation_11.tsv`, **70 checks, 0 non-PASS**. It reads the
+ledger through `git show` at HEAD and at the conversion commit's parent, so it does not depend on the
+working tree. It re-confirms the fixed controls (parent `6ad7007fc^` at 605; line 2401 the `I2237-10`
+paste; `I2237-18` 8 naive cells; `I2258-1` 4) and every Stage-5 gate at HEAD (613; each of the eight
+ids one anchored five-cell row; the seven live statuses and the one strike verbatim; every cost cell
+equal to its entry in `converted_rows.tsv`; `I2237-18`'s four escaped pipes; `I2258-1` byte-equal to
+the old line plus ` unrun |`; the three undocketed pastes unchanged; the conversion still 11 added /
+9 removed and touching no docket or pending file). No ledger edit, no new row: `notes/IDEAS.md` still
+counts **613** and the daily summary's corrected "four pipe characters" wording stands. The
+reading-floor appendage is again inapplicable (record step; Outputs fix 0/0/0; `~/eyeloop/RESEARCH_STATE.md`
+at 19:01 UTC reports all three territories read out, no sweep due before 11 December, and lists 2323
+itself as in flight and uncredited), so this sitting adds one receipt and closes. Nothing was fetched,
 run, fitted or computed; no Eye-derived file was opened.
