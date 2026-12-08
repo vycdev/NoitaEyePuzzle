@@ -193,4 +193,5 @@ Two receipt additions, neither changing a status or count:
    30 held + 7 short + 1 blocked = 38 runnable, plus 2 image-blocked = 40.
 
 No readable text appeared: no docketed test was run, nothing was read off the eyes, and nothing was
-fetched. **0 sources, 0 information items, 0 ideas.**
+fetched. **0 sources, 0 information items, 0 ideas.** No scratch over 1 GiB existed; the 16 KB
+HEAD copy used to restore this note was deleted after the audit, so nothing was kept.
