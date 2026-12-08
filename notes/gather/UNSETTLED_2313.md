@@ -151,15 +151,20 @@ row's own number where it states one, "estimate by this step" where it does not.
   on all nine bodies. Inputs: `messages.json` cells, margins and line ends. Control: the text as its
   own control — the three non-published arrangements must fail. Pass: exactly one arrangement fits.
   Fail: two or more fit, so direction is not recoverable from the text. Cost owner: I2298-5 gives
-  priority 1–2 and no time; the estimate is this step's.
+  priority 1–2 and no time; the estimate is this step's. Fact 187 (READORDER3, step 2116) already
+  ranks whole traversals over a seven-order menu from opening and copy evidence and is silent on the
+  four-way East/West arrangement, which is the 2303 limits row's own wording; T6 is the four-way
+  readout, not a redesign of that test, and the overlap is recorded in `docket_overlap.tsv`.
 
 **Docket overlap.** All 40 docketed rows and all 169 kept map rows were screened by id and by key
 nouns (order, chart, flat, histogram, split, boundary, seam, head, population, direction, traversal).
-No proposed test duplicates a docket row, so none was dropped. Four overlaps matter and are recorded
+No proposed test duplicates a docket row, so none was dropped. Five overlaps matter and are recorded
 in `docket_overlap.tsv`: T2 is I2292-1a/I2292-6 and T6 is I2298-5, both kept below the cut and
 "absorbed" rather than re-listed as new designs; T5 is the endpoint restriction of I2289-7's straddle
 count and should run in that pass; T1 shares the histogram-as-null with docket 4 (I2237-11) but not
-its statistic. Three adjacent docket rows were checked and are not duplicates: 30 (label 66's
+its statistic; and T6's question was already answered inside a seven-order menu by accepted fact 187
+(READORDER3), which ranks traversals by opening and copy evidence but says nothing about the
+four-way arrangement. Three adjacent docket rows were checked and are not duplicates: 30 (label 66's
 successors), 24 (head genre) and 38 (reciprocal pairs).
 
 ## Stage 4 — rank and bound
@@ -230,7 +235,7 @@ direction — none of them a reading, a key or a plaintext.
 
 The sheet was already committed when the earlier session ended; this session re-checked it and
 changed no category, test or count. Re-run: the seventeen entry/source-row/why cells `diff` clean
-against `results/gather_2307_20261208/unsettled.tsv`; all sixteen distinctive phrases still grep
+against `results/gather_2307_20261208/unsettled.tsv`; all seventeen distinctive phrases still grep
 exactly once in that file at their own rows; `data/derived/messages.json` still carries five
 `orientation_labels` and a `row_delimiter`, supporting C6's (c); docket 8 still prints "East/West
 pairing (2303 L5) and the side split" in its settles cell, supporting L5's (d); `data/derived/` still
@@ -239,6 +244,25 @@ closing-field measurements, supporting L19's (d). `notes/gather/SPEC_2309_twocla
 still the M15/L6 pointer. No source outside the earlier session's list was read, because the list
 already covered every named place and this step carries no reading floor. Counts stay **0 sources,
 0 information items, 0 idea rows**.
+
+### Continuation re-audit (same step, later session)
+
+Third session on the committed sheet. Re-ran the cell-for-cell comparison against
+`results/gather_2307_20261208/unsettled.tsv` (17 rows, 0 differences), the seventeen-row and
+two-`L6` checks, the category tally (6 a, 2 b, 5 c, 4 d) and the seventeen one-hit phrases (the
+earlier paragraph said sixteen, a miscount: one phrase per entry, seventeen entries, re-verified one
+hit each). Verified
+every file the sheet names as an input or pointer exists (`data/derived/trigrams.csv`,
+`data/derived/messages.json`, `results/easyplant360_1561_20261121/PERCENTILES.csv`,
+`results/gather_2305_20261208/ranking.tsv`, `results/gather_2304_20261208/contradictions_to_tests.tsv`,
+`results/gather_2306_20261208/registries.tsv`, `notes/gather/SPEC_2309_twoclass.md`,
+`notes/EYE_FACTS.md`), that the map holds 169 kept of 256 entries, that docket 8 is the East 5
+two-cell row at 30 min, and that ranking rows 7–8 are I2292-1a and I2292-6 at 60 min and 4.0/h.
+Read the cited facts at their own numbers (4, 9, 33, 34, 107, 108, 170, 171, 187): each says what the
+sheet's line says it says. One addition and no change of substance: accepted fact 187 (READORDER3,
+step 2116) answers T6's question only inside a seven-order menu, so it is now recorded as a fifth
+overlap in `docket_overlap.tsv` and named in the T6 bullet and the overlap paragraph; no category,
+test, cost or count changed. Counts stay **0 sources, 0 information items, 0 idea rows**.
 
 ## Limits
 
