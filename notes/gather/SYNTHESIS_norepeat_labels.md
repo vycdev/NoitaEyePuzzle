@@ -382,9 +382,10 @@ The fourth sitting added one, and it is about our own artifacts rather than abou
   the strike; lane 1's `SYNTHESIS_opening` (read at commit `85c9219b0`) now ranks it **fourth at
   6.0/h** among 138 named tests and lists it as the "sharpest split-edge form"; the quotation this
   paragraph first carried, "cheap and independent of any reading", no longer appears anywhere in that
-  note, so the citation here rests on the ranking table row; and our own `C14` ends by naming the same question — "count
-  the rule per unit: per row pair, per body, per panel" — as the cheapest remedy for the per-line
-  anchor. Three artifacts, three statuses for one question. The strike's reason is a claimed
+  note, so the citation here rests on the ranking table row; and our own `C14` ends by naming the same
+  question — "count the rule per unit" (verbatim; the clause continues "per row pair, per body, per
+  panel") — as the cheapest remedy for the per-line anchor. Three artifacts,
+  three statuses for one question. The strike's reason is a claimed
   equivalence between a body split (a divergence point at 2, 5, 9, 20 or 24) and a displayed line (a
   row wrap), and that is exactly the equivalence `C14` denies: under the trigram unit a row wrap
   cuts through labels. What would settle it: define the segment once, then decide whether a

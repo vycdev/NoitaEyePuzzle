@@ -2,7 +2,8 @@
 
 Lane 2, step 2307. Clock read with `date -u` at 2026-12-08 09:57:14 UTC; the docket first closed at
 10:45, the fourth continuation closed it at 11:05 and later continuations re-audited it, the last
-ending 11:31 UTC, inside the two-hour limit. Consolidation only: no
+recorded re-audit ending 11:31 UTC; a final pass read lane 3's step 2309 at 11:39–11:44 UTC. All
+inside the two-hour limit. Consolidation only: no
 test run, no formula evaluated, no count taken on the eyes,
 no arithmetic at 83, 1,027, the window lengths or the panel counts, no network request, no code.
 Read: `SYNTHESIS_opening` (lane 1, provisional, commit `85c9219b0`), `SYNTHESIS_windows_sets` plus
@@ -149,6 +150,11 @@ The full table is `unsettled.tsv`. Seventeen entries:
 - **The window merge's lost test:** the East/West two-class split (`L6`, claim `M15`) had two supporting
   rows, `I2228-3` and `I2230-2`; the 2306 audit struck both, so the split now has no live test. The
   docket keeps `I2251-4` and `I2251-2`, which price the pairing and the binned split, not the colouring.
+  Post-close refinement (lane 3's step 2309, commit `3ae7c04ee`): the strike *reason* for `I2228-3` is
+  void, because the row 2306 called the same test ran on the within-record adjacency graph while this
+  row asks about the cross-window aligned-pair graph. The two supporting ids are still non-live as ranked
+  rows, and no live ranked test inside the three merges performs the two-colouring, so the entry stands;
+  the question itself is open and unrun, and 2309's specification carries new ids outside this docket.
 - **2303's other limits:** `L2` (whether the passages are equal hidden text), `L3` (the space convention
   under the 246 premise), `L5` (which East body pairs with which West), `L9` (whether our panel is the
   maker's), `L10` (reading direction) and `L18` (18 windows or the 12/16 subsets).
@@ -218,7 +224,7 @@ Both are bookkeeping only, so they add no source and no information item. Two ch
 them. First, the docket's only stale status sentence said 2306 had no result entry yet; it now names
 the entry, the review and the fact that the review regrades none of the strikes. Second, every id the
 ledger marks struck or merged was collected mechanically (awk over the five-column status field of
-every `I`/`F` table row, 23 ids) and compared with the docket's 41 canonical and alternate ids: the
+every `I`/`F` table row, 23 ids) and compared with the docket's 42 canonical and alternate ids: the
 intersection is empty, so no docket row rides on a ledger-struck id, and 2308's eight status changes
 (`I2304-2/-3/-6/-9` struck, `I2304-10` merged, `I2305-3/-4` struck, `I2306-SYN` void) name no docket
 row. No test, count or formula was run, and nothing readable appeared because nothing was run.
@@ -276,3 +282,19 @@ otherwise and the docket stays closed: 40 tests, six sittings for the top twenty
 unsettled entries, zero sources and zero information items. No test, count or formula was run and
 nothing readable appeared because nothing was run. The short id lists this pass compared lived in
 `/tmp` and were deleted; the receipts are the only output.
+
+A sixteenth continuation (`date -u` 11:38–11:44 UTC) read one genuinely new file: lane 3's step 2309
+(`notes/gather/SPEC_2309_twoclass.md`, commits `3ae7c04ee` and `597e82d61`), which landed after this
+docket closed and edits `SYNTHESIS_windows_sets.md`. It changes no docket id, cost or verdict, and it
+corroborates the dedupe map: 2309's ranked-table repair drops ten ranks (`I2234-8`, `I2291-5`,
+`I2291-1`, `I2228-3`, `I2237-1`, `I2228-5`, `I2291-3`, `I2291-6`, `I2255-6`, `I2291-7`) and redirects
+three (`I2240-3`→`I2240-21`, `I2301-10`→`I2301-3`, `I2234-3`→`I2234-7`); a `sort`/`comm` of those
+thirteen ids against the docket's 42 canonical and alternate ids (40 canonical plus `I2237-17` and `I2304-8`) is empty, and every one of the
+thirteen already carries the same status and, where merged, the same carrier in `dedupe_map.tsv`. The
+one substantive addition is a qualifier on the `L6`/`M15` unsettled entry, written above: 2309 shows the
+2228 strike's *reason* is void (adjacency graph against aligned-pair graph), so the panel two-colouring
+is open and unrun, while its two supporting rows remain non-live as ranked ids and no live ranked test
+inside the three merges performs the check. The unsettled count stays seventeen and no docket row moved.
+Two of the five Stage-1 checks were re-run after the edit: the repaired cross-note phrases still grow one
+hit each, and `grep` for "reading floor" still returns only the honest sentence in the 2304 note. Zero
+sources, zero information items, zero ideas; no test, count or formula was run.
