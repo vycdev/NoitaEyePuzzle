@@ -20,29 +20,35 @@ citations); no substantive claim, count or verdict in that note changed.
    (72) and the opening merge (138) into one deduplicated, strike-audited, costed docket, and repaired
    the three cross-note citations the 2304 review flagged.
 2. **The result:** the three merges' ranked tallies total 242 entries (32 + 72 + 138); adding the 26
-   tests printed only in their notes gives 255 distinct test ids, of which 43 are docketed (41
-   runnable live tests, two of them with a cost unknown, and 2 live but blocked by the image rule);
-   seven sittings cover the top twenty and the seventh sitting's six tests; nothing was run.
+   tests printed only in their notes gives 255 distinct test ids, of which 43 rows are docketed:
+   39 live tests (35 priced, two with a cost unknown, 2 blocked by the image rule), 2 ledger facts
+   and 2 struck rows kept for numbering;
+   seven sitting rows cover the top twenty and the seventh sitting's six tests, though sitting 6
+   carries no test once `F2229-17` is read as a fact; nothing was run.
 3. **The strikes:** 14 ids are struck and 3 merged in the window merge's `acceptance.tsv` (the audit's
    screened-row tally is 13 struck plus the stage-7 `I2280-6`), 37 correction rows covering 36 ids are
    non-live in the opening's own status files, and 4 are struck or restated in the no-repeat merge. A
    continuation strike audit of the journal's own lists (the `notes/IDEAS.md` fold tables) found two
    docketed ids struck at the 2278 fold, `I2274-8` and `I2274-12`; both are replaced by live rows
    (`F2288-26`, `I2274-19`), and twenty-eight further non-live below-cut ids are now marked dropped or
-   merged, so the docket contains no struck id.
+   merged. Two docketed ids are struck in the journal itself, `I2237-10` at 2237 and `I2244-17` at
+   2244; both stay in place for numbering, marked do not run, so the docket holds two struck ids.
 4. **What cannot be settled:** seventeen accepted contradictions or limits have no live test, including
    the label count (C5), the orientation enum (C6), provenance (C9), the 0–84 order (C11), ban versus
    filter (C12), flatness (C16) and the window merge's lost two-class test (M15/L6).
 5. **What comes next:** nothing in this docket may be run in gathering mode; the owner's choice of
-   sitting is the next decision, and the cheapest entry point is I2294-2 at 10 minutes.
+   sitting is the next decision. The entry point the earlier draft named, I2294-2 at 10 minutes, no
+   longer carries a sourced price (2324 marks it cost unresolved), so the cheapest priced rows are
+   `I2258-1` (~15 min) and `I2237-11` (15–20 min).
 
 ## Answer
 
 The three merges' ranked tallies total **242 entries (32 + 72 + 138), which resolve to 229 distinct
 ids in the ranking receipts; 26 further tests are printed only in the notes, so 255 distinct test ids
 are recoverable by name** (all 138 of the opening's tests are named in its receipts; only twelve are
-printed in its top table). After the strikes **43 tests are docketed (41 runnable live, two of them
-with a cost unknown, and 2 image-blocked)**; the full map has 256 rows — 169 kept (40 docketed as the
+printed in its top table). After the strikes **43 rows are docketed: 39 live tests (35 priced, two
+with a cost unknown, 2 image-blocked), 2 ledger facts that are not tests, and 2 struck rows kept for
+numbering**; the full map has 256 rows — 169 kept (40 docketed as the
 2307 table stood, 129 live but below the cut), 11 merged and 76 dropped — covering the 255 named test
 ids plus the one struck `I2280-6`, which is named only in the stage-7 log. Rows 41–43 come from two
 2304 idea rows, `I2304-4` and `I2304-7`, which that map does not list and whose counts it therefore
@@ -70,49 +76,61 @@ is a round-robin by each note's printed order (one row from 2304, one from 2303,
 skipping struck and merged ids, with merged ids listed in the `other_ids` column. No new rate is
 computed: each cost is the row's own figure or is labelled an estimate by the note that ranked it.
 
+## Live status after 2324 (supersedes every dated count below)
+
+Step 2324 applied lane 2's alignment receipt (`results/gather_2320_20261208/docket_align.tsv`) to this
+table and changed no row number, question, statistic or settle code. The docket is closed on
+completion at **43 rows = 39 live tests (35 priced, 2 cost-unknown, 2 image-blocked) + 2 ledger facts
+(`F2229-17`, `F2288-26`, not tests and in no sitting) + 2 struck rows (`I2237-10` struck at 2237,
+`I2244-17` struck at 2244, both kept for numbering, do not run)**. Row numbers are not reused and no
+later step may renumber the table. Eleven cost cells now quote the figure their own gather row prints,
+with `(2320's receipt, applied at 2324)`; two carry `cost unresolved` because no note prints a figure.
+The dated 2307 continuation logs below that still say "40 docketed (38 runnable, 2 image-blocked)"
+are history and are kept as printed.
+
 ## The docket (top 40, ordered by the round-robin rule)
 
 | # | id(s) | question | cost | settles | status |
 |---|---|---|---|---|---|
-| 1 | I2237-9 (+I2237-17, I2304-8) | equal labels at lag two against the memory-1 chain; the signed profile is the same pass | about 1 h | C4, C13, L18 | live |
+| 1 | I2237-9 (+I2237-17, I2304-8) | equal labels at lag two against the memory-1 chain; the signed profile is the same pass | 20–30 min plus a shuffled-label null (2320's receipt, applied at 2324) | C4, C13, L18 | live |
 | 2 | I2240-12 | panel density against published duplicated-code density | 20 min | 2303 C2 | live |
-| 3 | I2294-2 | are positions 2–3 a header field | 10 min | opening C6, C11 | live |
+| 3 | I2294-2 | are positions 2–3 a header field | 10 min (ledger only); cost unresolved: its own note prints no figure | opening C6, C11 | live |
 | 4 | I2237-11 | plug-in histogram null for the adjacent-equal count | 15–20 min | 2304 C1, C8, C15 | live |
 | 5 | I2242-7 | 23 injectivity drops against expected false ties | 0.5 h | 246-pair premise (L3, L7) | live |
 | 6 | I2278-5 | is the post-head cell the most variable | 25 min | relation-slot reading | live |
 | 7 | I2258-1 | L-L and D-D trigrams in the 83-value support | ~15 min | 2304 C6 | live |
-| 8 | I2251-4 | East 5 at the two disjoint full-coverage cells | 30 min | East/West pairing (L5) | live |
+| 8 | I2251-4 | East 5 at the two disjoint full-coverage cells | ~20 min (2320's receipt, applied at 2324) | East/West pairing (L5) | live |
 | 9 | I2278-1 | eight different divergence lengths | 30 min | split geometry (M6, L4) | live |
 | 10 | I2295-4 | equal-label distance profile above adjacency | about 1 h | C4 | live |
 | 11 | I2288-7 | raw 130 and East 3's band order | 30 min | L13 | live |
-| 12 | I2277-10 | recurring value in the discriminator slot | 30 min | head/slot reading | live |
-| 13 | I2237-10 | pooled or per-body published counts | 30–45 min | C3, C14 | live |
-| 14 | I2237-4 | union of forced pairs against an unconstrained sheet | 30 min | 2303 C3 | live |
+| 12 | I2277-10 | recurring value in the discriminator slot | 30 min (docket only); cost unresolved: its own note prints no figure | head/slot reading | live |
+| 13 | I2237-10 | pooled or per-body published counts | 30–45 min | C3, C14 | struck at 2237: a pooling audit of our own record, not a test of the eyes; kept for numbering, do not run |
+| 14 | I2237-4 | union of forced pairs against an unconstrained sheet | 20–30 min, bookkeeping (2320's receipt, applied at 2324) | 2303 C3 | live |
 | 15 | I2274-20 | is the seam after the head a layout seam | 45 min | M7 | blocked (image rule) |
 | 16 | I2298-6 | repeats on row starts, two line re-casts | about 1 h | C3, C14 | live |
-| 17 | I2281-1 | shared 24-glyph opening as devise | 25 min | C2, C13 | live |
-| 18 | I2290-10 | one subset with a changed convention | 40 min | head convention | live |
-| 19 | F2229-17 | lag-2/3 shortfall under a deck-cipher null | 2–3 h | C10 | live |
-| 20 | I2251-2 | random 5/4 re-split of the Jaccard | 1 h | L9 | live |
+| 17 | I2281-1 | shared 24-glyph opening as devise | 45 min, published positions and counts only (2320's receipt, applied at 2324) | C2, C13 | live |
+| 18 | I2290-10 | one subset with a changed convention | 1 h (2320's receipt, applied at 2324) | head convention | live |
+| 19 | F2229-17 | lag-2/3 shortfall under a deck-cipher null | 2–3 h | C10 | ledger fact, not an idea; pointer GATHER_2229.md:289 |
+| 20 | I2251-2 | random 5/4 re-split of the Jaccard | ~30 min (2320's receipt, applied at 2324) | L9 | live |
 | 21 | I2270-4 | trace at a block boundary | 60 min | M7; absorbed I2267-3 | blocked (image rule) |
 | 22 | I2295-3 | small label class at the doubled-letter rate | about 1 h | C1, C8 | live |
 | 23 | I2288-9 | Waite sentence on one further unused wall | 45 min | L15 | live |
 | 24 | I2256-6 | head as initial or monogram channel | 60 min | L14 | live |
-| 25 | I2244-17 | no-double rule as a scoring filter | about 1 h | M8, M9, L18 | live |
-| 26 | I2248-1 | Korean ASCII string against East 1 | 45 min | L15 | live |
-| 27 | F2288-26 | is raw 2 the second body cell, so the shared 5 is a body cell | 15 min | 2305 C6, C11; I2294-2's base | live |
+| 25 | I2244-17 | no-double rule as a scoring filter | about 1 h | M8, M9, L18 | struck at 2244: an audit of how the record states fact 11, predicting a wording correction rather than anything about the glyphs; kept for numbering, do not run |
+| 26 | I2248-1 | Korean ASCII string against East 1 | ~20–30 min, no key fitting, published text only (2320's receipt, applied at 2324) | L15 | live |
+| 27 | F2288-26 | is raw 2 the second body cell, so the shared 5 is a body cell | 15 min | 2305 C6, C11; I2294-2's base | ledger fact, not an idea; pointer GATHER_2288.md:271 (fact table) |
 | 28 | I2237-18 | Abelian squares at half-length 2–8 | 20–30 min | M28, C2 | live |
 | 29 | I2281-5 | differences in the window's end-block | 30 min | L16, L17 | live |
 | 30 | I2301-9 | successor dependence of label 66 | 60 min | 2305 C1 | live |
 | 31 | I2234-1 | adjacent-equal count in a binomial band | 30 min | 2304 C1 | live (calibration half struck) |
 | 32 | I2281-11 | one label-pair correspondence across pairs | 45 min | L17 | live |
-| 33 | I2240-16 | period match above 2 | not stated | periodic structure | live |
-| 34 | I2247-8 | Finnish doubled-letter rate as an alias budget | bookkeeping | C8 | live |
+| 33 | I2240-16 | period match above 2 | 30 min, linear (2320's receipt, applied at 2324) | periodic structure | live |
+| 34 | I2247-8 | Finnish doubled-letter rate as an alias budget | 30 min, no naming (2320's receipt, applied at 2324) | C8 | live |
 | 35 | I2281-13 | few distinct correspondences among differences | 45 min | L17 | live |
-| 36 | I2274-19 | can the shared run be quoted alone, as a tag | 30 min (45 in IDEAS) | M14, L8 | live |
+| 36 | I2274-19 | can the shared run be quoted alone, as a tag | 45 min, positions only, deferred (2320's receipt, applied at 2324) | M14, L8 | live |
 | 37 | I2237-15 | body starts with 83 distinct glyphs | 30 min | M8 | live |
 | 38 | I2288-8 | reciprocal raw pairs traversed oppositely | 45 min | L10 | live |
-| 39 | I2274-18 | tail-to-head continuation of messages | not stated | L8 | live |
+| 39 | I2274-18 | tail-to-head continuation of messages | 45 min, positions only (2320's receipt, applied at 2324) | L8 | live |
 | 40 | I2244-5 | pair-distance distribution against a state-machine null | about 1 h | M29 | live |
 | 41 | I2304-7 (sitting 7, T1) | Simpson flatness of the nine bodies' label counts against independent label draws at the same length | 15 min (2317's estimate; the idea row gives no time) | C16 | live |
 | 42 | I2304-4 (sitting 7, T3) | distinct-value count and gap-freeness of the 1,036-group cover under the two tied charts | 20 min printed; the pass rebuilds the chart menu, which gathering mode bars, so the real cost is unknown | C5 | live, cost unknown |
@@ -147,7 +165,7 @@ found.
 | 3 | the published first, post-head and full-coverage cells, the raw 130 table and its candidate traversals | 3, 6, 8, 9, 11, 12 | about 2.6 h | stop when each cell question has a yes/no and no image is needed |
 | 4 | the 83-value trigram support and the 42 excluded shapes | 7 | 15 min | one membership pass |
 | 5 | published cells and images of the panels (test 18's base form needs only the cells) | 15, 18 | about 1.4 h | blocked in this clone by the image rule |
-| 6 | English and Finnish corpora plus simulated deck-cipher plants | 19 | 2–3 h | stop when the shortfall is inside or outside the retraction's bands |
+| 6 | English and Finnish corpora plus simulated deck-cipher plants | none: 19 is a ledger fact, not a test (2324) | — (no test) | not runnable: its only row is a fact, not a test |
 | 7 | the nine bodies' label stream and the recorded percentiles, the published cells, the rowlayout receipts and, for two tests, a quoted census and quoted order definitions; one margin is not held | 41, 42, 43 (T1, T3, T4), plus T2, T5, T6 run as kept rows at `I2292-1`/`I2292-6`, `I2289-7` and `I2298-5` | 245 min printed (4 h 5 min); a 95-minute first slice | run in 2313's rank order; stop when T1's flat-draw placement and the T3/T4 count verdict are recorded, and do not start T6's margin half |
 
 **Flag on sitting 7's two prices.** Both figures include T3/T4's chart-menu rebuild, which gathering
@@ -155,8 +173,10 @@ mode bars, so the sitting is not 4 h 5 min of lawful work here and its 95-minute
 either: the lawful part is T1, T5 and T2 at their printed 15, 20 and 60 minutes, with T3 and T4
 costed as unknown until the menu can be rebuilt or the 4,320 charts are read elsewhere.
 
-Every test 1–20 sits in exactly one sitting; sitting 1 is not a new test but the shared stream the
-six counting tests all read. The seventh sitting's six tests sit in no earlier sitting: three were
+Every test 1–20 sits in exactly one sitting, except 19: `F2229-17` is rowed as a ledger fact at 2324,
+so sitting 6 now carries no test; sitting 1 is not a new test but the shared stream the six counting
+tests all read. Row 13 (`I2237-10`) is struck at 2237 and is not to be run, so sitting 1's "about
+4.5 h" over-counts by that row's 30–45 min as printed. The seventh sitting's six tests sit in no earlier sitting: three were
 written by 2313 after this docket closed (rows 41–43) and three are kept rows below the cut, pointed
 at above rather than numbered again. Nothing was evaluated to join them: the joins are the rows' own
 stated inputs. (Step 2316: the sitting section lists 21 tests, including `I2234-1` — docket test 31 —
@@ -352,3 +372,10 @@ does not exist in this clone; this note is the step's state file, as the twelfth
 sittings, the sitting section no longer says it holds the top twenty only, and T3/T4's barred build
 is priced as unknown); nothing else changed, and `results/gather_2307_20261208/docket.tsv` and the
 40 rows it holds are untouched.
+
+**2026-12-08, step 2324:** `docket_align.tsv` applied in place — 11 cost cells re-quoted from their own
+gather rows, 2 struck statuses (`I2237-10`, `I2244-17`) and 2 ledger-fact statuses (`F2229-17`,
+`F2288-26`) written, 2 costs marked unresolved, four live count sentences (the summary's two, the
+Answer's parenthetical and a new closed-on-completion status block) plus the sitting-6 cell and the
+sittings paragraph re-derived to 43 = 39 live tests (35 priced, 2 cost-unknown, 2 image-blocked) +
+2 facts + 2 struck; no docket number, question, statistic or settle code changed.

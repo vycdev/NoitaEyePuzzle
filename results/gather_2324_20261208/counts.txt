@@ -1,0 +1,36 @@
+step 2324 — counts and hashes
+read with `date -u`; every figure below is a row count, a string comparison or a sha256
+
+docket rows                      43  (numbers 1–43, none reused, none renumbered)
+receipt rows applied             40  (results/gather_2320_20261208/docket_align.tsv)
+receipt action split             11 update / 23 keep / 2 unresolved / 2 not a ledger idea / 2 strike
+docket table cells changed       17  (11 cost update, 2 cost unresolved, 2 status strike, 2 status fact)
+docket cost cells untouched       30  (23 keep + 2 struck + 2 facts + 3 rows added at 2322)
+count sentences re-derived        4  (summary item 2, summary item 3's no-struck clause, the Answer
+                                    parenthetical, the new closed-on-completion status block)
+further clauses re-derived        3  (summary item 2's sitting clause, summary item 5's entry point,
+                                    the sittings paragraph above the seventh sitting)
+sitting cells changed             1  (sitting 6: its only row is a fact, not a test)
+audit checks                     23  (23 PASS, 0 FAIL, 0 PARTIAL)
+decomposition            43 = 39 live tests (35 priced, 2 cost-unknown, 2 image-blocked)
+                              + 2 ledger facts (F2229-17, F2288-26)
+                              + 2 struck (I2237-10 at 2237, I2244-17 at 2244)
+
+sources                           0
+information items                 0
+ideas                             0
+tests run                         0
+formulas evaluated                0
+Eye-derived files opened/counted  0
+network requests                  0
+arithmetic at 83, 1,027,
+  the window lengths, panel counts 0  (43/39/35 is row counting only)
+
+sha256
+7ccfd278d39eeb7961109ed118fee923b3f2f1776d373bdc3a065d98b8c768f1  results/gather_2320_20261208/docket_align.tsv
+e1e5a915e58533edb5643f8d99bf5cd41f40ca0e69379010c189defbcd9681a7  results/gather_2322_20261208/docket_after.tsv
+256e25b3da889e8504d9099bcc1be365685887bdf9d3100594cd31f746195d1d  results/gather_2307_20261208/docket.tsv
+dd387a3bfce7e3885604d5624a996a7a36828f369a57eeb68385a4ed7c2fa177  notes/gather/TEST_DOCKET_20261208.md (after the edit)
+0b401f454ad064e9b3f8c03728dba1141509686c3a5333f37c3f7544e6de3575  results/gather_2324_20261208/apply.tsv
+adbdf2059cb4cf0853b712b860191693d4dcd62b0cc933675b3f89504cf73c6e  results/gather_2324_20261208/docket_final.tsv
+2616b31142bf60131216f3b533261401be2cb693b71c06f3a83c4585d01e566b  results/gather_2324_20261208/audit.tsv

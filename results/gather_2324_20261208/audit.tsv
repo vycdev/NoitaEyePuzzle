@@ -1,0 +1,24 @@
+check	expected	observed	verdict
+control a: receipt action split	11 update / 23 keep / 2 unresolved / 2 not a ledger idea / 2 strike	11 / 23 / 2 / 2 / 2	PASS
+control b: docket.tsv / docket_after.tsv	40 rows sha256 256e25b3… / 43 rows 12 cols sha256 e1e5a915…	40 rows 256e25b3… / 43 rows e1e5a915…	PASS
+control c: rows 13 and 25 read live before the edit	live / live; strikes name 2237 and 2244	live / live; ['2237', '2244'] / struck phrase in receipt	PASS
+control d: unresolved ids carry no printed figure	"I2294-2 and I2277-10, figure ""no figure printed"""	['I2294-2', 'I2277-10']; ['no figure printed', 'no figure printed']	PASS
+control e: notes/pending absent at start	absent	absent (nothing under notes/pending before the first edit)	PASS
+stage 1: apply.tsv	40 rows, one per receipt id	40 rows; {'update': 11, 'keep': 23, 'unresolved': 2, 'strike': 2, 'fact': 2}	PASS
+stage 1: every row carries a verbatim fragment	0 empty	0 empty	PASS
+numbers and questions unchanged	43 rows, numbers 1-43 in place, question cell byte-identical	43 rows; numbers identical; questions differing: 0	PASS
+settle cells unchanged	0 differing	0 differing	PASS
+id cells unchanged	0 differing ids	0 differing	PASS
+cells changed in the table	17 (11 cost update, 2 cost unresolved, 2 status strike, 2 status fact)	13 cost ([1, 3, 8, 12, 14, 17, 18, 20, 26, 33, 34, 36, 39]) + 4 status ([13, 19, 25, 27])	PASS
+untouched cost cells	"30 of 43 (23 keep + 2 struck + 2 facts + 3 rows added at 2322); 20 ""keep, agree"" plus 3 pointer keeps"	30 cost cells byte-identical; receipt keep rows = 23 (agree 11, pointer 12)	PASS
+docket_final.tsv shape	43 rows, 12 columns, status_after present	43 rows, 12 columns, header ok=True	PASS
+final vs 2322 receipt: identity columns	8 columns byte-identical on all 43 rows	identical	PASS
+final vs 2322 receipt: changed cells	cost 30 identical / 13 changed; status 39 identical / 4 changed	cost 30 identical; status 39 identical	PASS
+every new figure greps verbatim in the receipt	11/11 in docket_align.tsv authoritative_figure	11/11 found; missing []	PASS
+strike phrases grep verbatim in the receipt	at least 1 each in DOCKET_2320.md (quotes of ## Iteration 2237/2244 result; it re-quotes both)	2 / 2 hits	PASS
+decomposition by row counting	43 = 39 live (35 priced, 2 cost-unknown, 2 image-blocked) + 2 facts + 2 struck	43 = 39 live (35 priced, 2 cost-unknown, 2 image-blocked) + 2 facts + 2 struck	PASS
+live count sentences	"0 stale ""41 runnable""/""no struck id""; 1 each of the four re-derived sentences"	41 runnable=0; no struck id=0; 43 rows are docketed=2; closed on completion=1; 39 live tests priced=4	PASS
+sitting 6 no longer holds a test	"tests cell ""none: 19 is a ledger fact"""	"present=True; ""| 19 | 2–3 h |"" gone=True"	PASS
+no ledger, shortlist, synthesis or other-lane note written	0 forbidden paths	changed: ['generated/2324/', 'notes/gather/TEST_DOCKET_20261208.md', 'results/gather_2324_20261208/']; forbidden: []	PASS
+nothing run, computed, fetched or fitted	no test, formula, key fit, network request	string, hash and row comparisons only; no network call; no Eye-derived file opened	PASS
+no arithmetic at 83, 1,027, the window lengths or the panel counts	none	the 43/39/35 split is row counting; no other arithmetic performed	PASS
