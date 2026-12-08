@@ -88,3 +88,7 @@ clone and the local journal. Counts for this step are 0 sources, 0 information i
 proposes no idea. `notes/pending/` was not touched: `step2307_IDEAS_ROWS.md` and `step2309_IDEAS_ROWS.md` both belong
 to steps with no journal result entry (2309 has a plan only), so the blanket fold instruction does not apply. The
 three ambiguous reverse cases are named above and in `reverse.tsv`, not silently changed.
+
+## Continuation
+
+A continuation arrived after Stage 6 and the push; it was a generic reading-loop template (cite `notes/gather/GATHER_2310.md`, keep reading sources) that contradicts this step's own 0-source, no-reading rule, and that file does not exist. Per the task rule, one line is appended and the step stops: no repair was re-opened, nothing was read, fetched, run or evaluated, and the committed repairs at 0f9a72251 stand.
