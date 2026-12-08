@@ -1,0 +1,235 @@
+# What would test the seventeen unsettled items
+
+Lane 3, step 2313. Clock read with `date -u` at 2026-12-08 13:10:52 UTC; stages checkpointed at
+13:24, 13:27 and 13:41 UTC. **Record-only.** Transcribed, classified and costed; ran no research
+code, evaluated no statistic and no formula, recomputed no count, and did no arithmetic at 83, 1,027,
+the window lengths or the panel counts. Read: `results/gather_2307_20261208/unsettled.tsv` and
+`docket.tsv` and `dedupe_map.tsv`, the three syntheses and their receipts, `AUDIT_2306_counts.md`,
+`SPEC_2309_twoclass.md` (pointer only), `notes/EYE_FACTS.md`, the named rows at their own gather
+notes and ranking receipts, and the journal's 2302, 2306 and 2309 result entries. Did not read or
+cite `READINESS_2311.md`, lane 1's 2312 note or receipts, or `LEDGER_2312.md`; those steps have no
+result entry. No network, no new body, no image, no Eye input. Receipts:
+`results/gather_2313_20261208/` (`unsettled_audit.tsv`, `proposed_tests.tsv`, `docket_overlap.tsv`).
+Counts: **0 sources, 0 information items, 0 idea rows** (two candidate pairs examined and not
+admitted, greps recorded in `notes/pending/step2313_IDEAS_ROWS.md`). Proposed tests are designs and
+are not counted as ideas or information.
+
+## Five-line summary
+
+1. **What was done:** transcribed the seventeen accepted contradictions and limits from the 2307
+   docket verbatim (`unsettled_audit.tsv`, 17 rows, both `L6` spellings kept apart), classified each
+   against the rows that decided it, wrote the smallest test for every entry that can be tested now,
+   ranked them by plausibility per hour, and audited the sheet against its own quotes. Counts: 0
+   sources, 0 information items, 0 idea rows; 40 docket rows and 169 kept map rows screened for
+   overlap.
+2. **The split:** six of the seventeen are testable from data committed here, two wait on data or a
+   decision we do not hold, five are not tests at all, and four are already covered. The retired
+   entry is `L6 / M15` (2303's two-class limit and the 2306 lost claim), now category (d) with a
+   pointer to `notes/gather/SPEC_2309_twoclass.md`, whose own cost is 2–4 h on one worker if the
+   owner ever runs it.
+3. **The cheapest three:** the flat-draw null for C16 at 15 minutes, the split-to-endpoint count for
+   L4 at 20 minutes, and the chart/order tabulation that settles C5 and C11 together at 40 minutes.
+   None of the six proposed tests duplicates a docket row; four overlap a docket or kept row and are
+   recorded with pointers, and two turn out to be rows the record already keeps below the cut.
+4. **What cannot be settled with this data:** L2 and L21 need a hidden text and a declared text start;
+   C12 is a resolution limit at this length; C6 and C9 are documentary; L9 is provenance and L18 is
+   a unit choice. That is seven of the seventeen, and no pass over the same 1,027 cells can move any
+   of them.
+5. **What it means:** the unsettled list was thinner than it looked — four entries were already
+   answered somewhere in the record and two more had written tests below the docket cut — and the
+   real residue is five questions that need either a plaintext or an owner decision. Nothing was
+   tested, nothing was decoded, and no readable text appeared.
+
+## Stage 1 — the seventeen, transcribed
+
+One row per entry, verbatim from `unsettled.tsv`, in its own order. Entry, kind and source rows are
+copied unchanged; the two `L6` entries are labelled by their source note and never merged.
+`unsettled_audit.tsv` carries the same rows with the full `why_no_live_test` cell; `diff` against
+`cut -f3,4,6` of the 2307 receipt is clean for all seventeen entry, source-row and why cells.
+
+| # | entry | kind | source row(s) | why there is no live test (abridged; full text in the receipt) |
+|---|---|---|---|---|
+| 1 | C5 | contradiction (2304) | F2291-21, F2291-22 | the fixed 83 against 82-or-86 and 432 numberings is a count question; the only proposal (I2304-4) is an idea row |
+| 2 | C6 | contradiction (2304) | F2258-1, F2219-30 | five orientations against a six-member enum and the neutral naming is descriptive |
+| 3 | C9 | contradiction (2304) | F2245-19, fact2 | provenance is documentary, not a test |
+| 4 | C11 | contradiction (2304) | F2205-37, F2245-38, F2226-6 | the unique 0-82 order against a second 0-84 order needs the 36-order tabulation |
+| 5 | C12 | contradiction (2304) | F2289-10 | a residual below one repeat in 1,027 is unobservable |
+| 6 | C16 | contradiction (2304) | FACT3, FACT66 | flatness against an independent label draw has only a practice-deck control (I2304-7 is an idea) |
+| 7 | L6 / M15 | limit (2303) and lost claim (2306) | I2228-3, I2230-2 | both supporting rows were struck by the 2306 audit and no other ranked test performs the 2-colouring check |
+| 8 | L5 | limit (2303) | F2291-5 | which East body pairs with which West body has two surviving assignments |
+| 9 | L9 | limit (2303) | F2291-13 | whether our panel is the maker's panel is a registry question |
+| 10 | L18 | limit (2303) | fact9, fact34 | all eighteen windows or the 12/16 maximal subsets is a unit choice |
+| 11 | L2 | limit (2303) | fact4, fact33 | equal hidden text is conditional on a relabelling premise |
+| 12 | L3 | limit (2303) | fact170, fact171 | the glyph's role and the space convention depend on all 246 copied positions being true |
+| 13 | L10 | limit (2303) | fact187, I2298-5 | I2288-8 reads reciprocal pair direction but not the four-way traversal |
+| 14 | L4 | limit (2305) | I2301-20, I2278-3 | both of its cheap tests were struck; I2294-2 reads one cell pair, not the boundary's meaning |
+| 15 | L6 | limit (2305) | I2292-1, I2289-4 | whether the head is one population or two is open |
+| 16 | L19 | limit (2305) | I2302-1 | the terminal census is struck; I2274-18 reads tail-to-head continuation, not the last cell |
+| 17 | L21 | limit (2305) | I2275-6, I2275-13 | two of three rows struck; the quotability half is docket 36 but the null reading needs a text start |
+
+Seventeen rows, and the two `L6` spellings are separate rows 7 and 15 (`2303-L6-M15` and `2305-L6`
+in the audit's `key` column). The 2304 entries come from the no-repeat/label merge, L2–L18 from the
+window/set merge, L4–L21 from the opening merge, and row 7 is the window merge's lost two-class test.
+
+## Stage 2 — classification
+
+Against the rows that decided each entry, read at their own notes. Categories: (a) testable from data
+already committed here; (b) testable only with data we do not hold, or after an owner decision;
+(c) not a test at all; (d) already covered, with a pointer. The two fixed controls both hold: **M15/L6
+is (d)** at `notes/gather/SPEC_2309_twoclass.md`, and **C9 is (c)** because 2307's own crosswalk reads
+"documentary, not a test". Category (c) was not converted into a test anywhere in this sheet.
+
+| entry | cat | one line of reason |
+|---|---|---|
+| C5 | a | the count is decidable from the committed per-triangle base-5 digits by recomputing the value multiset under the two tied charts; the chart menu is quoted, not held, so the test rebuilds it |
+| C6 | c | both rows are documents, a code enum and a wiki numbering, and the committed transcription already carries five orientation labels beside a row delimiter, so the sixth member is the line delimiter |
+| C9 | c | fixed control: whether any carrier states the glyph version is a documentary question about published statements; no observation on the glyphs answers it |
+| C11 | a | whether an unbroken range is evidence about the glyphs or an artefact of choosing for significance is a tabulation over the 36 published orders, and the digits are committed |
+| C12 | c | a filter at any retention above one repeat per 1,027 leaves a residual this corpus cannot resolve; the limit is the sample's resolution, not a missing test |
+| C16 | a | the null is a draw, not new data: an independent label draw at the same length from the recorded counts, with the statistic fixed by FACT66 |
+| L6 / M15 | d | fixed control: 2309 wrote the full test on the 246-pair graph after the 2306 audit voided the strike; **pointer `notes/gather/SPEC_2309_twoclass.md`**, cost 2–4 h if run |
+| L5 | d | docket 8 (I2251-4) reads East 5 at the two disjoint full-coverage cells and is recorded as settling the pairing |
+| L9 | c | whether a registry is the maker's registry is provenance; F2291-13 shows an equality pattern is not identical letters, and no count over our own three registries changes that |
+| L18 | c | eighteen windows and the twelve- and sixteen-window maxima are the same panel under three units; which unit a bound assumes is a declaration, not an observation |
+| L2 | b | the converse of the equal-word relabelling theorem needs the hidden words themselves; it waits on data the record does not hold |
+| L3 | d | the drop-rule sensitivity the cell says is missing was run and accepted as fact 171 (31 pair drops, 143 offsets, 11 whole-window drops); naming the space glyph stays conditional |
+| L10 | a | I2298-5 already writes the four-way test (margin agreement plus the initial-to-terminal entropy gradient) and the cells are committed |
+| L4 | a | a positional coincidence is measurable without deciding meaning: whether the five cuts fall on the record's window endpoints or row seams more often than permuted cuts |
+| L6 | a | the comparison is already written twice as kept rows I2292-1a and I2292-6 (60 min, ranks 7–8); "no live test" is a statement about the docket cut |
+| L19 | d | the 2302 result entry records the ENDFIELD closing-field measurement (facts 107–108) finding no shared closing, which is why I2302-1 was struck as already answered |
+| L21 | b | the quotability half is docket 36; the null half needs a declared text start, a convention the record does not supply and only the owner can fix |
+
+Tally: **6 (a), 2 (b), 5 (c), 4 (d)**. The four (d) entries are not a single kind of finding:
+M15/L6 was repaired after 2307, L3 and L19 were always answered in the record (a fact and a result
+entry), and L5's test is a docket row the 2307 cell did not connect to its limit.
+
+## Stage 3 — the smallest test for each testable entry
+
+Six entries, five passes (C5 and C11 read the same table). Statistic, inputs, matched control, the
+two readouts and the cost are in `proposed_tests.tsv`; the cost's owner is named in every row — the
+row's own number where it states one, "estimate by this step" where it does not.
+
+- **T1, C16 — the flat-draw null (15 min, estimate).** Statistic: Simpson flatness against
+  independent label draws at the same length. Inputs: `data/derived/trigrams.csv` value column and
+  FACT66's recorded counts and percentiles. Control: a draw from the observed counts and a flat
+  eighty-three-way draw; the 40 L1249 practice sheets stay as the existing control. Pass: the eyes sit
+  inside the draw interval, so "near-flat" is safe and "flatter than every practice sheet" is a
+  practice-deck property. Fail: the eyes sit outside it, so the flatness is a property of the panel.
+  Cost owner: I2304-7 says bookkeeping only; the time is this step's.
+- **T2, L6 — head population versus fixed entry (about 1 h, row's own).** Statistic: each head
+  label's body frequency, at the letter's ordinary share or near half with a partner. Inputs:
+  `data/derived/messages.json` and `trigrams.csv`. Control: the body label table, with a label-
+  preserving shuffle for membership. Pass: head labels confined to the head. Fail: head labels at
+  body frequency; a mixture leaves both readings live and is reported as a mixture. Cost owner:
+  I2292-6 ("about an hour"). This is **not a new design**: it is kept rows I2292-1a and I2292-6, and
+  the receipt records them as the same run.
+- **T3, C5 — the tied charts at one join (20 min, estimate).** Statistic: distinct-value count and
+  gap-freeness of the cover with East 1's 27th triangle read 82 and at 86. Inputs: `trigrams.csv`
+  digits and the 4,320-chart census quoted at F2291-21. Control: the other charts in the same menu.
+  Pass: only the accepted chart keeps an unbroken range. Fail: the 86 reading changes the count or
+  opens a gap. Cost owner: I2304-4 names the tabulation and gives no time; the estimate is this
+  step's. The underlying datum is one number in an existing receipt — F2291-21 already prints the
+  82-or-86 tie — and what T3 adds is its effect on the count.
+- **T4, C11 — the 36-order table (40 min, estimate; shared with T3).** Statistic: value counts and
+  gap-freeness over the 36 published orders, including the 0-84 order. Inputs: `trigrams.csv`
+  digits and the 36 scheme definitions as quoted in F2205-37, F2245-38 and F2226-6. Control: the
+  full menu (six fit) is its own null. Pass: the accepted order is the only one with an unbroken
+  range together with the isomorphs. Fail: several orders give unbroken ranges, so "fewest symbols"
+  follows from choosing for significance. Cost owner: I2304-4, no time stated; estimate by this step.
+- **T5, L4 — cuts against endpoints and seams (20 min, estimate).** Statistic: how many of the five
+  cut positions fall exactly on a recorded copy-window endpoint or a row seam, against permuted cut
+  positions. Inputs: `messages.json` for the cuts and seams, FACT98's recorded endpoints. Control:
+  permuted cuts, the method I2289-7 uses. Pass: an excess, so the splits are material edges. Fail: no
+  excess, so they are not material edges in the published cells. Cost owner: the straddle form
+  (I2289-7, 2303 rank 23) states 60 min as its own estimate; the endpoint form's 20 min is this
+  step's.
+- **T6, L10 — the four-way direction test (1.5 h, estimate).** Statistic: margin agreement and the
+  initial-to-terminal entropy difference for each of four East/West order-and-direction arrangements,
+  on all nine bodies. Inputs: `messages.json` cells, margins and line ends. Control: the text as its
+  own control — the three non-published arrangements must fail. Pass: exactly one arrangement fits.
+  Fail: two or more fit, so direction is not recoverable from the text. Cost owner: I2298-5 gives
+  priority 1–2 and no time; the estimate is this step's.
+
+**Docket overlap.** All 40 docketed rows and all 169 kept map rows were screened by id and by key
+nouns (order, chart, flat, histogram, split, boundary, seam, head, population, direction, traversal).
+No proposed test duplicates a docket row, so none was dropped. Four overlaps matter and are recorded
+in `docket_overlap.tsv`: T2 is I2292-1a/I2292-6 and T6 is I2298-5, both kept below the cut and
+"absorbed" rather than re-listed as new designs; T5 is the endpoint restriction of I2289-7's straddle
+count and should run in that pass; T1 shares the histogram-as-null with docket 4 (I2237-11) but not
+its statistic. Three adjacent docket rows were checked and are not duplicates: 30 (label 66's
+successors), 24 (head genre) and 38 (reciprocal pairs).
+
+## Stage 4 — rank and bound
+
+Ordered by plausibility per hour, with the plausibility on the record's 1–5 scale. Rates are this
+step's own scores divided by its own costs, not measurements of anything.
+
+| # | test | entry | plausibility | cost | rate | what it would settle about the glyphs |
+|---|---|---|---|---|---|---|
+| 1 | T1 | C16 | 4 | 15 min | about 16/h | whether the flat histogram is a property of the glyph counts or of the label inventory |
+| 2 | T3 | C5 | 3 | 20 min | about 9/h | whether one label value at one join is fixed or chart-dependent |
+| 3 | T5 | L4 | 2 | 20 min | about 6/h | whether the cut positions are material edges in the published cells |
+| 4 | T4 | C11 | 3 | 40 min (shared) | about 4.5/h | whether the label count is a property of the glyphs or of the selection criterion |
+| 5 | T2 | L6 | 4 (record) | about 1 h | about 4/h | whether the nine head cells belong to the body population |
+| 6 | T6 | L10 | 2 | 1.5 h | about 1.3/h | which end of a body is first |
+
+T3 and T4 are one pass and are ranked together in practice; T2 keeps the record's own 4.0/h and is
+placed below T3/T4 only because nine head cells cap what any result can say, which the 2305 limit
+itself states.
+
+**Cheapest three:** C16's flat-draw null at 15 minutes, L4's split-to-endpoint count at 20 minutes,
+and the shared C5/C11 chart-and-order tabulation at 40 minutes. Together they are under an hour and a
+half of bookkeeping on committed files, and none needs a key, a search or an image.
+
+**What this data cannot settle at all, and why.** Seven entries: **L2**, because the converse of the
+relabelling theorem needs the hidden words, which no ciphertext observation supplies; **L21**,
+because the null reading needs a declared text start and the record supplies no convention for one;
+**C12**, because a filter's residual at this length is below the sample's resolution, so no count over
+the same cells can distinguish a ban from a filter; **C6** and **C9**, because both are documentary
+statements about carriers rather than observations of the glyphs; **L9**, because whether our panel
+is the maker's panel is provenance and cannot be turned into a measurement by crosswalking our own
+registries; and **L18**, because which of three panel units a bound assumes is a declaration, not an
+observation. None of these is a gap in the docket that more work on the eyes can close; each needs a
+document, a plaintext, or an owner's convention.
+
+The other four (M15/L6, L3, L5, L19) need no test at all, for the reasons in Stage 2. That leaves six
+entries that a sitting could settle, and all six would settle a statement about the glyphs' own
+description — their frequency profile, their label inventory, their edges and their reading
+direction — none of them a reading, a key or a plaintext.
+
+## Stage 5 — audit
+
+- **Every entry once.** 17 rows, 17 distinct `key` values, and rows 7 and 15 are the two `L6`
+  spellings kept apart by source note. Entry, kind, source-row and why cells `diff` clean against the
+  2307 receipt.
+- **Quotes grep once.** One distinctive phrase per entry (for example "432 numberings", "six-member
+  enum", "is documentary, not a test", "two-class split", "one population or two", "content-free
+  test") greps exactly once in `unsettled.tsv`, at its own row: 17 of 17.
+- **Cost owners.** All six proposed tests name where their cost comes from: three are the row's own
+  number (I2292-6, I2289-7's straddle form, I2298-5's priority) and three are this step's estimates,
+  marked as such.
+- **No statistic evaluated.** No formula, no count recomputed, no arithmetic at 83, 1,027, the window
+  lengths or the panel counts; the only rates printed are this step's own scores per hour.
+- **Five transcription defects found in the seventeen, left verbatim and recorded here.** (1) L5's
+  source-row cell prints `F2291-5`, which is the five-glyph-return fact; the 2303 receipt names
+  `F2291-18`, `F2291-19` and `F2297-15`, and the classification follows the receipt. (2) L9 prints
+  one row where the receipt names four (`F2291-13`, `F2229-12`, `F2291-1`, `F2297-2`), a shortened
+  list rather than a wrong one. (3) L10 omits `F2297-stage4` from the receipt's three rows. (4) L6's
+  cell says "no live test compares the fixed-entry and pooled populations", but the 2307 map itself
+  keeps I2292-1a and I2292-6 as live, which is why it is (a) and not (b). (5) L19's cell says there is
+  no live cheap test, while its own strike reason — already answered by the 2302 result — is what
+  makes it (d).
+- **One status change since 2307** is confirmed and recorded as a pointer, not a claim: 2309 wrote
+  the two-class specification, so M15/L6 leaves the unsettled list. The 2309 result's own cost for
+  running it, if the owner chooses, is 2–4 h on one worker; nothing in this step runs it.
+
+## Limits
+
+This is a docket of designs. No test was run, no null was drawn, no count was taken and no cell was
+read; every pass/fail line states what a result would mean, not what any result is. The classification
+is a reading of the record at the rows' own notes, and where a cell's source-row column disagrees with
+its own receipt the receipt is followed and the disagreement recorded rather than repaired. Costs are
+the record's where it gives one and this step's judgement where it does not, and the judgement could
+be wrong by a factor of two in either direction. Nothing here bears on the recovery gate, on any key,
+or on readable plaintext; the seventeen are statements about the panel's description, and settling
+all of them would still leave the messages undecoded.
