@@ -5,7 +5,9 @@ Start 16:05:38 UTC; a second pass ran 16:24–16:41 UTC in the same step, readin
 the three named files only for their field schemas and adding the checks in
 "Second pass" below; a third pass ran 16:39–16:52 UTC, re-ran every committed
 runner and added the randomised and mutation controls; a fifth pass
-(17:10–17:30 UTC) added the frozen-receipt pins and the real-target stop rule.
+(17:10–17:30 UTC) added the frozen-receipt pins and the real-target stop rule, and
+a sixth pass (17:16–17:24 UTC) re-ran every committed runner from a fresh session
+and recorded what a re-check can and cannot prove.
 This is a build-and-record
 step: no reading floor, no fit, no
 Eye file opened, no count taken on any Eye-derived file. The only real inputs
@@ -442,3 +444,43 @@ hits for 83, 1027/1,027, 246, `ngraham`, `data/raw`, `data/derived`, `messages.j
 referenced by a committed table.
 
 Files added in this pass: `pin_and_stop_2319.py`, `pins_2319.tsv`.
+
+## Sixth pass (17:16–17:24 UTC): the whole step re-run from a fresh session
+
+The continuation for this step arrived after the fifth pass had already closed
+the work, so this pass did the one thing left that could change the record:
+re-ran every committed runner from a clean checkout and checked the note's own
+numbers against the files. Nothing was re-read, no source opened, no Eye file
+touched. `reverify_2319.tsv` holds the rows; all PASS.
+
+| runner | expected | observed |
+|---|---|---|
+| `run_planted_2319.py` | 15 rows PASS | 15 PASS; `controls.tsv`/`audit.tsv` rewritten byte for byte |
+| `run_shapes_2319.py` | 17 cases | 17 PASS |
+| `run_targets_2319.py` | 6 cases | 6 PASS |
+| `run_csv_rehearsal_2319.py` | PASS | PASS |
+| `run_property_2319.py` | 160 cases | 160 PASS, 0 fail, table hash `2d53396e2305a985…` |
+| `run_mutants_2319.py` | 3 mutants caught | 3 caught; clean table restored |
+| `receipt_arith_2319.py` | reading A 246, reading B not | 246 / 213 |
+| `pin_and_stop_2319.py` | 8 checks | 8 PASS; receipt blobs `1597835cf11a`, `a522dcd9e9dc` |
+
+The two receipt targets were re-read directly and still print 246 and 246, with
+18 windows and 30 removal entries, so the command's two check targets are the
+frozen numbers the note quotes. `check_targets_2319.py` contains no 246, 83 or
+1027 literal, so it reads both targets rather than asserting them. Fresh greps
+over the program and every planted file returned 0 hits for the forbidden
+literals and for any Eye path or body name.
+
+One limit is recorded rather than smoothed over: the planted expectations and
+the observed-result tables landed in the same commit (`029af2e94`), so git
+history cannot by itself show that the answers came first. The `__pycache__`
+directories under `results/gather_2319_20261208/` and the ignored `generated/`
+scratch were deleted again before this commit; no committed table references
+them. Lane state was checked in `~/eyeloop/RESEARCH_STATE.md`: 2319 is
+unreviewed and uncredited, lane 2 has no duty until its delta sweep opens on
+2026-12-11 05:30 UTC, and this step writes no pending file.
+
+The step closes here. Its own rule is 0 sources and no reading floor, and the
+deliverable — the program, the four planted cases with their stated answers,
+the one command, and an audit that says plainly what is unproven — is committed,
+reproduces on a second machine session, and is **unproven on real data**.

@@ -1,0 +1,23 @@
+check	expected	observed	detail
+run_planted_2319	15 rows PASS	15 rows PASS	exit 0; controls.tsv and audit.tsv rewritten byte for byte
+run_shapes_2319	17 cases PASS	17 cases PASS	exit 0, table unchanged
+run_targets_2319	6 cases PASS	6 cases PASS	exit 0, table unchanged
+run_csv_rehearsal_2319	PASS	PASS	exit 0, table unchanged
+run_property_2319	160 cases PASS	160 PASS / 0 fail	table SHA-256 2d53396e2305a985... matches the note
+run_mutants_2319	3 mutants caught	3 caught	exit 0; property table restored to the clean hash
+receipt_arith_2319	reading A 246, reading B not 246	246 / 213	second implementation, no import of the program
+pin_and_stop_2319	8 checks PASS	8 PASS / 0 fail	receipt blobs still 1597835cf11a and a522dcd9e9dc
+controls_tsv_sha256	4eeb3463a795cc81	4eeb3463a795cc81	unchanged across the re-run
+audit_tsv_sha256	4bc5bbeba975f086	4bc5bbeba975f086	unchanged across the re-run
+receipt_target_a	fixsize unique_pairs	fixsize unique_pairs	246, read from the receipt
+receipt_target_b	windowimply unique_aligned_pairs	windowimply unique_aligned_pairs	246, read from the receipt
+receipt_shape_a	18 windows	18 windows	geometry used by the command
+receipt_shape_b	30 extra_removals	30 extra_removals	ledger used by the command
+checker_embedded_target_literals	0	0	no 246, 83 or 1027 literal in check_targets_2319.py
+grep_forbidden_literals	0 hits	0 hits	pairreplay.py and planted/; 83, 1027, 1,027, 246, ngraham, data/raw, data/derived, messages.json, trigrams, canonical_stream, East, West
+prestatement_evidence	note declares answers first	git cannot show ordering	planted expectations and observed tables landed in one commit (029af2e94); the pre-statement rests on the note, recorded as a limit
+eye_files_opened	0	0	no data/raw, data/derived, stream or trigram file opened, hashed or passed to the program
+network_requests	0	0	none
+puzzle_statistics	0	0	none; all runs synthetic
+lane_duty	none	none	no pending file; the shared ledger, map and brief are lane 1's
+lane2_next_due	delta sweep after 2319	2026-12-11 05:30 UTC	from ~/eyeloop/RESEARCH_STATE.md; nothing else due
