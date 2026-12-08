@@ -1,7 +1,8 @@
 # Gather 2295 — the unread volumes: repeated passages, 80–100-label statistics, and how adjacent repeats are suppressed
 
 Lane 2, step 2295, 2026-12-08 01:23 → 02:27 UTC, resumed 02:28 → 02:46 UTC, resumed again 02:47 → 03:00 UTC,
-resumed a fourth time 03:00 → 03:07 UTC for one reference
+resumed a fourth time 03:00 → 03:07 UTC for one reference, and a fifth time 03:08 → 03:26 UTC for the three volume
+years 2292 never counted (2018, 2020, 2022) and a stage-6 reference
 (clock checkpoints in `results/gather_2295_20261208/CHECKPOINTS.txt`). Mode: **gathering only**. No test, count, formula, fit or
 arithmetic was run at the cipher's own scale; no synthetic packet was generated; nothing was fitted to the
 eyes. Every number below is quoted from its source and used only as the source uses it. Nothing readable
@@ -33,6 +34,18 @@ the eyes' no-adjacent-repeat property is a convention marker, not a property of 
 a 1969 ciphertext shows the same kind of maker suppressing repeats across a whole window rather than at the pair,
 and a 2014 challenge sheet for the one real 81–100-label family records the simplest cause of all: codes can be
 chosen *sequentially* within a letter's column, which suppresses every adjacent repeat without any device.
+
+**What the fifth session changes.** It closes the three volume years (2018, 2020, 2022) that 2292's count of
+"about sixty unopened papers" included but this note had not yet visited, and the answer is a clean negative:
+every paper in those three years that bears on the three handles was **already in the record** from earlier
+steps (2018's hierarchical-clustering study of homophonic ciphers at S2151-13/S2132-36, 2020's automatic key
+structure extraction at S2136-26, 2022's unicity paper at S2151-12), so the remaining unopened papers of those
+years are, like the rest, off the three handles — machine history, philology, modern codebooks. Two bodies read
+fresh (2020's Gutenberg/hexagram paper, 2022's Colonel Frank paper) supply two items between them: the shortest
+*statistically scored* solve in this literature and what it needed (F2295-36), and a published proof that a
+corpus cannot measure the quantity the unicity arithmetic above it assumes (F2295-37). Nothing in the fifth
+session contradicts the three handle answers; the two new items sharpen (a) and (b) at the short-text end
+without changing them.
 
 ---
 
@@ -350,6 +363,51 @@ non-lexical stones as outliers. The test is the record's own starting point, so 
 
 ---
 
+## Stage 4b — the three volume years 2292 never counted: 2018, 2020, 2022 (fifth session, 03:08 → 03:30 UTC)
+
+The task counts "about sixty papers 2292 did not open" across 2021–2025. 2292's own tables cover 2021, 2023,
+2024 and 2025, and this note's Stages 2–4 cleared them. Two volume years sit inside that count and had no stage:
+**2018** (1st conference, ECP 149, 27 items) and **2020** (3rd conference, ECP 171, DOI
+`10.3384/ecp2020171`, 19 items, Budapest cancelled), plus **2022** (5th conference, ECP 188 / NEALT 49, DOI
+`10.3384/ecp188`, 23 items, Amsterdam 20–22 June 2022, published 2022-06-09), which 2292 screened by title only.
+Contents pages were read first: 2018 at <https://ep.liu.se/en/conference-issue.aspx?series=ecp&issue=149>,
+2020 at the same address `issue=171`, 2022 at <https://ecp.ep.liu.se/index.php/histocrypt/issue/view/49>. All
+three lists were screened by subject, and every candidate was then checked **by title** against the record
+before a body was opened.
+
+**Result: the three years hold nothing unread on the three handles.** Each candidate came back already held:
+
+| paper | volume | where the record already has it |
+|---|---|---|
+| Lehofer, *The Application of Hierarchical Clustering to Homophonic Ciphers* | 2018, ECP 149:24 | S2151-13 (35-letter alphabet, 2 homophones per letter, 65 types in 3,504 characters, vowel/consonant split at 3,504 but not at 700) and S2132-36 (neighbour-vector cosine similarity; length limits) |
+| Tudor, Megyesi & Láng, *Automatic Key Structure Extraction* | 2020, ECP 171:18 | S2136-26 (mapping multiplicity, code length, nulls versus blanks; needs the key) |
+| von zur Gathen, *Unicity Distance of the Zodiac-340 Cipher* | 2022, ECP 188:9 | S2151-12 (the 80–152 interval, the 132.2/183.4 alternatives, "no recovery trial or lower limit for an unknown cipher") |
+| Schmeh, *Examining the Dorabella Cipher with Three Lesser-Known Cryptanalysis Methods* | 2018, ECP 149:26 | the Dorabella line at S2136-13, S2136-14 and step 2221's two Schmeh bodies |
+| Megyesi & Tudor et al., *What Was Encoded in Historical Cipher Keys in the Early Modern Era?* | 2022, ECP 188:18 | read here and dropped: a nomenclature-content census (persons, places, syllables; 96 % of keys carry a nomenclature), no pool, no adjacency rule, no label-count statistic (skimmed, no item) |
+| Láng, *Colonnele Frank's Indecipherable Chiffre* | 2022, ECP 188:14 | read here, off-handle: a late-18th-century polyalphabetic method with a circular instrument, whole words as units; its value was the DECODE record number, which opened a new route (R2295-9) |
+
+The 2022 volume's other items are modern-machine, WWI-administrative, crypTool, terminology, anagram and
+sign-language papers, all off the handles by the same screen Stage 0/1 applied; the 2018 volume's are invited
+talks, Enigma history, Playfair/Vigenère solvers and a Fleissner grille; the 2020 volume's are harem and
+steganographic ciphers, a WW2 attaché set, OKW/Chi devices, Beale, plus the two papers above.
+
+**Two bodies read fresh, each feeding one item.** Bean's 2020 Gutenberg/hexagram paper (ECP 171:5) is the only
+place found in this whole reading where a *statistically scored* solve is reported on a text of a few dozen
+characters, and its account of what that took is item F2295-36. The entropy paper the 2022 unicity argument
+leans on (von zur Gathen & Loebenberger 2017, read from the authors' own copy at
+<http://vonzurgathen.online/wp-content/uploads/2018/11/2017GathenLoebenbergerEnglishEntropy.pdf>) is the
+published statement that the quantity the unicity arithmetic divides by cannot be measured from a corpus at
+all — item F2295-37.
+
+**One new route, dated.** The 2022 Frank paper cites a DECODE record as `decrypt.ponens.org/decrypt-web/...`.
+That host serves (HTTP 200, 2026-12-08 03:13 UTC) and exposes record metadata — record 1910 is
+"Homophonic substitution, Nomenclatures", 26 images — but the key images carry "Access mode: Authentication
+required", and the list page's search ignores a GET query (`?c_author=…` returns the unfiltered list, 154,365
+bytes, same as `/RecordsList`), so no key transcription was reachable. Recorded as route R2295-9, refused; the
+doubled-letter question the note's NEXT names therefore stays open, and no attempt was made at the images.
+
+---
+
 ## Stage 5 — the 2026 bodies
 
 The 2026 volume is not on the mirror that supplied 2021, 2023, 2024 and 2025 (directory listing checked
@@ -651,6 +709,13 @@ the stated exception — an adjacency law over *classes*, not a rule about repea
    advertisements were solved where the system was one of about 90 already known (F2295-25). Nine messages
    help only if their system is identified, and identifying it is what the volumes do not provide a
    ciphertext-only method for.
+8. **At the short end, the score is not the verdict, and the corpus is the instrument** (fifth session). The
+   smallest statistically scored solve in this whole reading is 52 characters, and there a 6-gram table built
+   from 10 billion letters *preferred a wrong period*; the solve needed a guessed word, and the companion
+   74-character book cipher found its alignment by scanning 31,000 key texts with a readable fragment as the
+   verdict (F2295-36). So any method offered for an unknown-alphabet passage alignment either brings a corpus
+   larger than the cipher it is aligning or brings a guessed word — the eyes' windows bring neither, which is
+   why the only criterion left for them is the structural one in I2295-5.
 
 ### (b) Statistics of homophonic ciphertexts with 80–100 labels
 
@@ -730,6 +795,15 @@ the stated exception — an adjacency law over *classes*, not a rule about repea
     tiers, not flat, so this family does not produce a pool like the eyes'; and because its codes are a scrambled
     pool, nothing about the label's numeric order carries letter information — which is the exact opposite of the
     ordered-code footholds that read the Nevers, d'Avaux and 1637 documents.
+12. **The entropy figure behind every unicity argument is not measurable, and the published proof is generic**
+    (fifth session). N-gram counting is reliable only "up to n = 4", acquires "increasing statistical noise" to
+    "up to 14", and beyond that is "statistical noise only", with the thresholds set by corpus size; even a
+    450-million-word corpus leaves about 2^31 letter n-grams, so past order 30 every n-gram occurs once
+    (F2295-37). So the plaintext-entropy term that decides whether a 1,000-character reading is unique cannot be
+    estimated from text — it must be assumed — and the assumed value moves the published unicity interval by
+    tens of characters. This is the honest limit on "the messages are long enough": length is necessary
+    (F2295-30) and, in a well-specified system, sufficient (S2151-12); what is not available is an independent
+    measurement of the redundancy term that both rest on.
 
 ### (c) How adjacent repeats are suppressed
 
@@ -825,6 +899,10 @@ counter-case that shows a maker may simply write the double twice.
 | S2295-32 | Dhavare, Low & Stamp, *Efficient Cryptanalysis of Homophonic Substitution Ciphers*, Cryptologia 37(3):250–281, author copy <https://www.cs.sjsu.edu/faculty/stamp/RUA/homophonic.pdf> (DOI of record <https://doi.org/10.1080/01611194.2013.797041>) | §2.2–2.4, §4.2–4.3, §5.1–5.4, §6.1–6.3, §7 | 2013-07-08 (preprint 2012-01-24); read 2026-12-08 | ▲ (feeds F2295-30, -31) |
 | S2295-33 | Sanguino, *Spanish Strip Cipher – Part 2* (MysteryTwister C3 challenge statement, MTC3-SSC-02), <https://mysterytwister.org/media/challenges/pdf/mtc3-sanguino-02-SSC-02-en.pdf> (Part 1: `mtc3-sanguino-01-SSC-01-en.pdf`, same text) | all 10 pp. (encryption, the six hints) | 2014-03-10; read 2026-12-08 | ▲ (feeds F2295-32) |
 | S2295-34 | Timm, *How the Voynich Manuscript was created*, arXiv:1407.6639v3, <https://arxiv.org/abs/1407.6639> (96 pp. incl. addendum) | §2 (glyph groups I/II, the adjacency observation), §3 (repetition over 20 lines, Latin and English controls), §4 (rules I–IX), §5 (order asymmetry, 2.6 % vs 1.3 %, the 17-vs-0 prefix cases), §6 (the two five-word sequences), Discussion | 2014-07-24 (v3 2015-12-09); read 2026-12-08 | ▲ Stage 6 reference, fourth session (feeds F2295-34, -35) |
+| S2295-35 | Bean, *The Use of Project Gutenberg and Hexagram Statistics to Help Solve Famous Unsolved Ciphers*, HistoCrypt 2020 (ECP 171:5), pp. 31–35, <https://ep.liu.se/ecp/171/005/ecp2020_171_005.pdf> | §1 (n-gram tables and scoring), §2 (the table sizes of the field), §3 (the 52-letter IRA cipher: period local minimum, the forced word, the key phrase), §4 (the 74-letter Thouless book cipher: 31,000 books, five days, the readable phrase as verdict), §5 | 2020-05-19 (conference cancelled); read 2026-12-08 | ▲ fifth session (feeds F2295-36) |
+| S2295-36 | von zur Gathen & Loebenberger, *Why One Cannot Estimate the Entropy of English by Sampling*, J. Quantitative Linguistics 25 (2017) 77–106, author copy <http://vonzurgathen.online/wp-content/uploads/2018/11/2017GathenLoebenbergerEnglishEntropy.pdf> (DOI of record <https://doi.org/10.1080/09296174.2017.1341724>) | abstract, §1, the COCA letter/polygram computation, the trichotomy statement and proof sketch, §8 and Notes 1–2 | 2017 (print 2018); read 2026-12-08 | ▲ fifth session (feeds F2295-37) |
+| S2295-37 | Láng, *Colonnele Frank's Indecipherable Chiffre*, HistoCrypt 2022 (ECP 188:14), <https://ecp.ep.liu.se/index.php/histocrypt/article/download/400/358> | abstract, §1 (the collection, the DECODE record) | 2022-06-09; read 2026-12-08 | read; no item (off-handle; its citation opened R2295-9) |
+| S2295-38 | Megyesi, Tudor, Láng, Lehofer, Kopal & Waldispühl, *What Was Encoded in Historical Cipher Keys in the Early Modern Era?*, HistoCrypt 2022 (ECP 188:18), <https://ecp.ep.liu.se/index.php/histocrypt/article/download/404/362> | abstract, §1, the nomenclature-type census | 2022-06-09; read 2026-12-08 | skim; no item (nomenclature contents, no pool or adjacency) |
 | R2295-7 | `decode.mozgan.me` (and `www.mozgan.me/decode/`), the DECODE database's former address | — | 2026-12-08 02:49 | route; **expired certificate**, 302 to a parked domain |
 | R2295-8 | `de-crypt.org/decrypt-web/RecordsSearch`, `/RecordsList` (200, 506 pages, sort params only), `/api/records` (**401**), `/Record?id=1120`, `/RecordDetails?id=1120`, `/RecordView?id=1120` (all **404**); `decode.ut.ee`, `decode.histocrypt.eu`, `decode.histocrypt.org` (no DNS) | — | 2026-12-08 02:49–03:04 | route; a PHPMaker-style list with no record-id link in the markup and no anonymous API; every guessed detail path refused |
 | R2295-1 | CORE v3 outputs API, `/v3/outputs/758311610` | — | 2026-12-08 | route; metadata + two OA locations |
@@ -833,6 +911,8 @@ counter-case that shows a maker may simply write the double twice.
 | R2295-4 | `apprendre-en-ligne.net` PDF directory listing | — | 2026-12-08 | route; four HistoCrypt files, **no 2026 volume** |
 | R2295-5 | `dspace.ut.ee/.../bitstreams/31718ebb-…/content` (retry), `export.arxiv.org/api/query?search_query=all:"alphabet identification" AND all:cipher`, `api.semanticscholar.org/graph/v1/paper/search` | — | 2026-12-08 02:30–02:36 | route; timeout again / `totalResults 0` / 429 rate-limited |
 | R2295-6 | `ecp.ep.liu.se` issue archive (re-checked); mirror listing (re-checked) | — | 2026-12-08 02:29 | route; six issues, stops at 2023; still four HistoCrypt files, no 2026 |
+| R2295-9 | `decrypt.ponens.org/decrypt-web/RecordsView/1910`, `/RecordsList`, `/RecordsSearch` (cited by S2295-37) | — | 2026-12-08 03:13–03:16 | route; host answers (200), metadata visible for record 1910 (Type: Key; Homophonic substitution, Nomenclatures; 26 images), but **images are "Authentication required"** and the list's GET search param is ignored, so no key transcription; not attempted beyond that |
+| R2295-10 | `core.ac.uk/works/420076848` (2026 alphabet-identification body, new address) | — | 2026-12-08 03:14 | route; **403**, Cloudflare challenge page |
 
 Every row carries a link and a date; the four R rows are routes and earn nothing. Provenance: all HistoCrypt
 bodies were read from one public teaching mirror, not from the publisher; each volume's DOI is recorded so the
@@ -886,10 +966,11 @@ the ambiguity numbers, which are the paper's own reported results.
 | F2295-33 | S2295-33 | **Sequential (cyclic) choice within a letter's code column suppresses adjacent repeats with no mute, sign or orthography.** The Spanish Strip sheet offers "the selection of one of these homophones … either sequentially or randomly", and a column holds 3 or 4 codes; under the sequential option two consecutive uses of the same plaintext letter take different codes, so a doubled letter is written as two distinct labels and — where every column holds at least two codes — no adjacent equal labels can occur anywhere in the ciphertext. This is a third mechanism for handle (c), beside a repetition sign (1592/1547), a mute between the doubles (1629) and an orthographic drop (epigraphic practice), and it needs no doubling class at all. It also means the presence of the property says nothing about the pool's size or its allocation; it can be a property of *how* the encrypter chose among codes he already had. |
 | F2295-34 | S2295-34 | **In an unread corpus the rate of repeated and one-edit passages peaks over the next three lines and decays, unlike Latin or English, and the difference between similar passages is *directional*.** Repeated words "shows that there is a peak of repeated words for three consecutive lines. In other words, if a word appears in one line there is an increased chance that this word will also appear within one of the next three lines"; "the increase in repeated words for consecutive lines is a feature which cannot be found in a Latin or an English text", where the comparison "shows only a small increase" and then "remains the same", while here it "permanently decreases". Evidential detail: the second word of a line is a subgroup of the first **2.6 %** of the time against **1.3 %** at other positions, the reverse is half as frequent, and among prefixed groups "there are 17 cases in which a group with a prefix qok/qot is followed by a similar group with the prefix removed. But a group without a prefix is never followed by a similar group to which a prefix qok/qot was added" — so the later of two similar groups is the derived one. A sequence-level case is given twice: `sal shedy qokal chedy qokedy` and, ten lines later, `sal chedy qokedy qokal shed`, explained by applying a modification rule and then *inverting* it. The paper's account is that "the text is a copy of itself". |
 | F2295-35 | S2295-34 | **A copy-generator's rule set, its length law, and the separate class-adjacency observation.** The rules are nine: copy and replace a glyph with a similarly shaped one; copy and add; copy and delete; combine two groups; split a combination; "duplicate a group or subgroup" (`oeoe`, `chechey`); occasionally copy unchanged; add a gallow glyph to a paragraph's first word; and combinations. The length law is used as a refutation: the method "explains … why repeated sequences with more than five words are missing in the VMS", and, against a rival stroke-count encoding, "even for such a method, numerous repetitive phrases, standing for repeated plain text words, could be expected. Thus, the fact that longer repetitive phrases are missing speaks against such a method". The adjacency observation is stated as a class rule, not a repeat rule: "glyphs from group II are rarely consecutive", with `e` as the exception, the two groups being vowel-like (`o a e i y`) and consonant-like. So a corpus can be governed by an adjacency law over classes while its generator deliberately creates adjacent identical subgroups. |
-
-Thirty-four information items and one more from a held body (F2295-19, marked ○ and earning nothing). They
+| F2295-36 | S2295-35 | **At a few dozen characters the field's richest score ranked the wrong structure first, and a single guessed word did what ten billion letters of statistics could not.** The IRA cipher is 52 letters with one letter miscounted, one mis-recorded and an overstruck glyph; with quadgram and 5-gram tables "the best scoring results at all periods (6 to 15) were not at all close to English", and with a 6-gram table built from "about 37,000 books … about 10 billion letters" the score returned a solution "with a 'local minimum' at period 11; that is, the score of the best solution at period 12 was worse" — so the score *preferred* a wrong period — and the solve came from inserting one letter and forcing the word GELIGNITE, after which the intended period 12 and the key phrase "CHAMPIONTHUS" from Malory followed. The companion 74-letter Thouless book cipher was aligned not by any search over plaintexts but by scoring 37,000 key *texts* one offset at a time ("about five days and 31,000 books later") with two readable fragments — "UCCESSFULEXPERIMENTSOF" and "EVIDENCEFOR" — as the verdict. The paper's own conclusion separates the two contributions: the short cipher "was difficult to solve, as it was of a very short length", and "with some knowledge of the context (likely to refer to 'gelignite') assisted by the hexagram table frequencies, the solving program could be manually guided". | For handle (a) this is the closest published thing to aligning a passage against a corpus under an unknown key, and it states the order of operations: the alignment is *certified* by readable output, never by the score, and at this length the score alone picked a wrong period. For a nine-message corpus the scale is the point — the corpora here are 10 billion letters and 37,000 books, and the win on the 52-letter text still needed a guessed word. |
+| F2295-37 | S2295-36 | **The quantity every unicity arithmetic divides by cannot be measured from a corpus, at any practical corpus size.** Over COCA (450 million words) the computed n-gram entropies are "incompatible with known ones", and the authors prove a trichotomy for n-gram counting in any corpus of practical size: reliable "up to n = 4 in our case", then "increasing statistical noise" added "up to 14", and "beyond that we see statistical noise only"; the threshold scales with corpus size, and even the purged COCA has about 2^31 letter n-grams, so "even if only for n > 30 each letter n-gram occurs only once". Consequently "frequency counting in (large) corpora is a dead end for approximating the entropy of English", and the paper notes the monogram value "is 4.1, and one often sees such incorrect values in some parts of the literature" (the same warning the 2022 unicity paper, held at S2151-12, records from the other side). | Handle (b), stated as a bound rather than an opinion: an argument that rests on an *estimate* of plaintext entropy at a 1,000-character scale is resting on a number that cannot be estimated — it must be assumed, and the assumed value moves the unicity interval by tens of characters (S2151-12: 132.2 at H = 1.36 versus 183.4 at 2.30). It also explains from first principles why the volumes' solvers stop at 4-grams and why 5- or 6-gram tables have to come from a matched 10-billion-letter corpus rather than from a general one. |
+Thirty-six information items and one more from a held body (F2295-19, marked ○ and earning nothing). They
 are kept because each answers a named handle; nothing is included to reach a count. The soft cap of about 25 is
-exceeded by nine, and the reason is stated rather than hidden: F2295-26 comes from the Stage 6 reference the
+exceeded by eleven, and the reason is stated rather than hidden: F2295-26 comes from the Stage 6 reference the
 volumes cite twice and supplies the one thing the four volumes never state — that a flat histogram is the
 *definition* of a perfect homophonic cipher, plus the field's nearest 81–100-label numbers; F2295-27 is a
 documented *even-allocation* cipher which corrects the mechanism assumed in I2295-1; F2295-28 is the only documented case of a maker
@@ -903,7 +984,11 @@ Spanish Strip challenge's Part 1 duplicate, the 2026 routes, the DECODE routes) 
 session's two rows (F2295-34, -35) are kept because handle (a) had no account of how a near-repeated passage can
 arise *without* repeated plaintext, and because the length law attached to that account is the only published
 criterion found in this whole reading that turns the *length* of a matched passage into a statement about its
-origin.
+origin. The fifth session's two rows are kept for a narrower reason: they are the only numbers found in this
+reading at the *short* end of the scale — a 52- and a 74-character text as the smallest *statistically scored*
+solves in the literature (F2295-36), and a published bound saying the entropy figure every unicity argument
+assumes cannot be sampled at all (F2295-37). Everything else opened in the fifth session (a nomenclature census,
+a polyalphabetic-instrument paper, three volume contents pages, two new routes) earned nothing.
 
 ---
 
@@ -929,6 +1014,14 @@ would otherwise have proposed is **not** counted, because the record already hol
 constant-shift relabelling (F2295-15) is a variant of the additive Z/83 chart of `EYE_FACTS` fact 13 and of the
 "each passage has its own entrance scramble" line, and adding the distance law does not make it a new idea.
 
+**Fifth session: no new idea, and the reason is the rule.** The two new items say what the *methods* require of a
+short text — a corpus bigger than the cipher (F2295-36) and an entropy term that cannot be measured (F2295-37) —
+and each of those is a condition on a future reading or a bound on an argument, not a prediction about the
+published glyphs. The one candidate that would have predicted something ("a 52-character solve's period error
+predicts that short shared openings must be ranked by agreement rather than by score") is the rule for judging a
+reading that the task excludes from the idea count, and it is already carried as the six-pair constraint of
+I2291-2. So the step stays at five ideas.
+
 ---
 
 ## Read, skimmed, or found and not read
@@ -937,7 +1030,11 @@ constant-shift relabelling (F2295-15) is a variant of the additive Z/83 chart of
   Trithemius hybrid, no pool); S2295-14 DESCRYPT (project announcement); S2295-19 Wase (frequency-multiset test,
   already the record's starting point); S2295-29 the columnar known-plaintext study (one sentence on crib size
   added to the (a) list); the 2021 Polish-Soviet paper's key section (fixed-position dummy digits
-  inside five-digit groups — a positional mute, not an adjacency rule).
+  inside five-digit groups — a positional mute, not an adjacency rule); **S2295-37 Frank (a circular-instrument
+  polyalphabetic method, no pool or adjacency rule — its only use was the DECODE address)**; **S2295-38 the 2022
+  nomenclature census (persons, places, syllables; no label-count or repeat statistic)**.
+- **Re-read, earning nothing:** the 2022 unicity paper, already held at S2151-12 (2026-12-08 03:12, read for its
+  four-part key-entropy decomposition and its reference list, which led to S2295-36).
 - **Skimmed:** the 2026 alphabet-identification abstract (unchanged since 2292; no body).
 - **Found, not read, with reasons:** the 2025 *A Caribbean Directory-based Encryption during the American War of
   Independence* (a directory/codebook, the closed signal-procedure family); *DECODE2LOD* (a data-model paper);
@@ -951,8 +1048,10 @@ constant-shift relabelling (F2295-15) is a variant of the additive Z/83 chart of
 
 1. The four unread HistoCrypt volumes (2021, 2023, 2024, 2025) were screened by title against the record and
    sixteen unread papers on the three handles were read in full (five more bodies came in the second session),
-   the 2026 body was pursued on eight new routes
-   and refused on every one, and nothing readable appeared anywhere in the material.
+   the 2026 body was pursued on fourteen dated routes
+   and refused on every one, and nothing readable appeared anywhere in the material; the fifth session then
+   closed the three volume years the count also covered (2018, 2020, 2022) and found every paper on the three
+   handles already held, so all seven volumes are now read out for this lane.
 2. On repeated passages, the volumes establish a negative and a method list: "alignment" in this field means
    mapping a transcription onto an image, so no published method aligns two ciphertext passages under an unknown
    alphabet; what actually worked on real documents was a plaintext twin (the 1689 Suriname letter, matched by
@@ -975,7 +1074,10 @@ constant-shift relabelling (F2295-15) is a variant of the additive Z/83 chart of
    setting; read first-hand, the field's own attack states its ceiling as a count rather than a length — at 100 or
    more symbols results are "likely to be poor, regardless of … length" — and at 65 symbols over 340 characters it
    printed salad under English and near-text under the maker's own digrams, so at the eyes' label count the
-   published route is inside its operable band but corpus-bound.
+   published route is inside its operable band but corpus-bound. The fifth session adds the short end of the same
+   ladder: the smallest statistically scored solve found anywhere in this reading is 52 characters, where a
+   6-gram table from 10 billion letters preferred a wrong period and a guessed word did the work, and the entropy
+   term every unicity argument divides by is provably not estimable from a corpus at all.
 4. On adjacent repeats, three 16th-century keys give doubled letters a single dedicated code (dotted codes in
    1592, numeric codes for cc/ll/mm/nn/rr/ss in 1547, a double-letter option in the 1591 sibling), a 1629 key
    hides doubles behind mutes, and one authenticated 1689 ciphertext writes the double as a doubled code — so
@@ -1000,9 +1102,10 @@ constant-shift relabelling (F2295-15) is a variant of the additive Z/83 chart of
 
 Read-only. No test, count, formula, fit or arithmetic at the cipher's own scale; no synthetic data; nothing
 fitted to the eyes; no arithmetic at 83, 1,027, a window length or a panel count. Every number quoted is its
-source's own. Thirty-four source rows were opened. Twenty-eight appear as the cited source of at least one
+source's own. Thirty-eight source rows were opened. Thirty appear as the cited source of at least one
 information row (S2295-27 and -18 among them, the latter the held body re-read, ○); the rest are S2295-7 and -19
-(read, no item), S2295-14 (skimmed), and S2295-22, -24, -29 whose sentences were folded into rows sourced elsewhere.
+(read, no item), S2295-14 (skimmed), S2295-37 and -38 (read, off-handle), and S2295-22, -24, -29 whose sentences
+were folded into rows sourced elsewhere.
 The counted sources are peer-reviewed HistoCrypt papers, one TACL article, one Cryptologia article read from the
 authors' own copy, one dated challenge statement by the author of the Spanish Strip solver line, and one arXiv preprint on an unread corpus read
 for the repetition and adjacency measurements it supplies (S2295-34), with the HistoCrypt 2019 and 2022 papers
@@ -1014,8 +1117,11 @@ ten in the first session, three more in the second — and none was a paywall or
 presents an Anubis proof-of-work challenge, which was not solved. The DECODE routes are dated too (`R2295-7`,
 `-8`, 2026-12-08 02:49–02:53): the old address serves an expired certificate and redirects to a parked domain,
 and the new portal's search is a form posting to an endpoint whose record-detail path could not be discovered,
-so the key transcriptions behind handle (c) were not opened. Reading time: 01:23→02:27, 02:28→02:46 and
-02:47→03:00 UTC by the wall clock, of which about 90 minutes were spent reading sources
+so the key transcriptions behind handle (c) were not opened. A fifth route (`R2295-9`, 03:13–03:16) reached a
+working DECODE host that the 2022 paper cites, saw one record's metadata and found its key images marked
+"Authentication required", which was not attempted; `R2295-10` (03:14) returned Cloudflare's 403 on the CORE work
+page for the 2026 body. Reading time: 01:23→02:27, 02:28→02:46, 02:47→03:00, 03:00→03:07 and 03:08→03:31 UTC by
+the wall clock, of which about 90 minutes in the first three sessions were spent reading sources
 (the balance went to the screen, the routing, the quotation audit and the writing); by volume that is roughly
 185,000 characters — some 30,000 words — of extracted proceedings, article and challenge text, the equivalent of
 about two and a half hours at a normal reading rate, because the text was extracted per volume and read in page-marked
@@ -1023,9 +1129,14 @@ slices rather than re-read. The 120-minute floor was **not** fully reached and i
 sessions were told to stop at 110 minutes from the original start, and the third ended at 03:00, thirteen minutes
 short of that stop, so the whole step ran 01:23→03:00, i.e. 97 wall-clock minutes. A fourth session then read one
 reference from 03:01 to 03:06, bringing the step to 01:23 → 03:07, i.e. 104 wall-clock minutes and roughly 95
-minutes of reading, still short of the floor. The reason is stated rather than
-padded — the named places (Stages 2–5) were read out, the references worth a Stage 6 read were read
-(S2295-25, -26, -27, -28, -32, -33), and everything left unread in the four volumes is off the three handles: machine
+minutes of reading, still short of the floor. The fifth session ran 03:08 → 03:26 UTC, reading the three volume-year
+contents pages, two fresh bodies and one stage-6 article, and its reading share is about 13 minutes, so the step
+stands at 01:23 → 03:26 UTC — **123 wall-clock minutes, of about 108 minutes spent reading sources**. The 120-minute
+*reading* floor is therefore twelve minutes short and is **not** claimed as met: the earlier sessions were each
+stopped by their own instruction before the floor, and this one stopped when the named places were read out. The
+shortfall is stated rather than padded with material the task forbids counting. The reason the reading is stated rather than
+padded — the named places (Stages 2–4, 4b and 5) were read out, the references worth a Stage 6 read were read
+(S2295-25, -26, -27, -28, -32, -33, -35, -36), and everything left unread in the seven volumes is off the three handles: machine
 history, philology, modern codebooks and steganography, so filling the remaining time would have meant reading
 material the task forbids counting. Every stage's success criterion is met. The volumes' coverage gap is stated
 rather than papered over: these are conference proceedings, and the passage-alignment literature they do not

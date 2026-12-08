@@ -140,3 +140,30 @@ No paywall or login was approached; the two 404/expired results are recorded as 
 
 One request, generic user agent, no paywall or login approached; the paper is an arXiv preprint, recorded as such in
 S2295-34. Kept under `generated/gather_2295_s4/`.
+
+## Fifth session (2018, 2020, 2022 volume years)
+
+Client string `research-reader/1.0` throughout; polite, a few requests at a time. All files under the ignored
+`generated/gather_2295_s5/`; nothing committed but this list.
+
+| file | URL | bytes | date | note |
+|---|---|---|---|---|
+| `ecp149.html` | `https://ep.liu.se/en/conference-issue.aspx?series=ecp&issue=149` | 41,000 | 2018 | 2018 contents, 27 items |
+| `ecp171.html` | `.../conference-issue.aspx?series=ecp&issue=171` | 41,000 | 2020-05-19 | 2020 contents, 19 items, DOI `10.3384/ecp2020171` |
+| `issue49.html` | `https://ecp.ep.liu.se/index.php/histocrypt/issue/view/49` | 26,649 | 2022-06-09 | 2022 contents, 23 items, ECP 188 / NEALT 49, DOI `10.3384/ecp188` |
+| `bean2020.pdf/.txt` | `https://ep.liu.se/ecp/171/005/ecp2020_171_005.pdf` | 5 pp., 18 KB text | 2020 | S2295-35 |
+| `art395_353.pdf/.txt` | `https://ecp.ep.liu.se/index.php/histocrypt/article/download/395/353` | 10 pp. | 2022 | unicity paper, held at S2151-12 (○) |
+| `art400` → `frank.pdf/.txt` | `.../article/download/400/358` | 5 pp. | 2022 | S2295-37 |
+| `art404_362.pdf/.txt` | `.../article/download/404/362` | 9 pp. | 2022 | S2295-38, skimmed |
+| `entropy.pdf/.txt` | `http://vonzurgathen.online/wp-content/uploads/2018/11/2017GathenLoebenbergerEnglishEntropy.pdf` | 30 pp., 66 KB text | 2017/2018 | S2295-36, author copy |
+
+Routes tried and refused (dated 2026-12-08):
+
+| route | target | result |
+|---|---|---|
+| `R2295-9` | `https://decrypt.ponens.org/decrypt-web/RecordsView/1910` (HTTP 200), `/RecordsList` (200), `/RecordsSearch` (200), `/RecordsList?c_author=Nevers` (200, byte-identical to the unfiltered list) | metadata for a Type: Key record (Homophonic substitution, Nomenclatures; 26 images); image gallery says "Access mode: Authentication required"; GET search params ignored; **no transcription**, images not attempted |
+| `R2295-10` | `https://core.ac.uk/works/420076848` | **403**, Cloudflare "Just a moment…" challenge |
+
+The 2022 unicity paper's author copy is also on the author's own site
+(`http://vonzurgathen.online/wp-content/uploads/2023/03/2022GathenZodiacUnicityHistoCrypt.pdf`, listed on
+`https://vonzurgathen.online/list-of-publications/`), checked 03:12 and not needed, since the ECP copy served.

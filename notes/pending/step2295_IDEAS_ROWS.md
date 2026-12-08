@@ -116,3 +116,35 @@ the eyes' property, so it is noted and not made into an idea.
 **Counts after the fourth session.** Thirty-four source rows, thirty-four counted information items plus one held
 body (F2295-19, ○), five ideas. Reading time about 95 minutes (01:23–03:07 wall, four sessions); the 120-minute floor is not
 claimed.
+
+**Fifth session (03:08–03:31 UTC): the 2018, 2020 and 2022 volume years, no new idea.** The task's "about sixty
+papers 2292 did not open" includes three volume years that earlier sessions had not opened: 2018 (ECP 149, 27
+items), 2020 (ECP 171, 19 items) and 2022 (ECP 188 / NEALT 49, 23 items). Their contents pages were read and every
+candidate was checked by title against the record. Every paper on the three handles was already held — 2018's
+hierarchical clustering of homophonic ciphers (S2151-13, S2132-36), 2020's automatic key structure extraction
+(S2136-26), 2022's unicity paper (S2151-12), and the Dorabella methods paper (covered at S2136-13/-14 and step
+2221) — so the three years add **no unread body on the handles** and the seven volumes are now read out for this
+lane. Two fresh bodies were read for what they add at the *short* end of the scale:
+
+- **F2295-36** (Bean, HistoCrypt 2020, ECP 171:5). The smallest *statistically scored* solve in this whole reading
+  is 52 characters: with 4- and 5-gram tables "the best scoring results at all periods (6 to 15) were not at all
+  close to English", and with a 6-gram table from "about 37,000 books … about 10 billion letters" the score put a
+  "local minimum" at the wrong period (11 when the intended period was 12); the solve came from forcing the guessed
+  word GELIGNITE. The companion 74-character book cipher was aligned by scoring 31,000 key texts ("about five days
+  and 31,000 books later") with readable fragments as the verdict.
+- **F2295-37** (von zur Gathen & Loebenberger, J. Quantitative Linguistics 2017, author copy). N-gram counting is
+  reliable only "up to n = 4", adds "increasing statistical noise" to "up to 14", and beyond that is "statistical
+  noise only", the thresholds set by corpus size; "frequency counting in (large) corpora is a dead end for
+  approximating the entropy of English". So the plaintext-entropy term every unicity argument divides by cannot be
+  measured, only assumed.
+
+**No idea is added, and the reason is the counting rule.** Both items are conditions on a future reading or bounds
+on an argument, not predictions about the published glyphs; the one candidate ("short openings must be ranked by
+agreement, not by score") is a judging rule and is already carried as I2291-2's six-pair constraint. The step
+therefore stays at five ideas (I2295-1 to -5, unchanged) and thirty-six information items.
+
+**One refusal worth carrying forward.** A working DECODE host exists again (`decrypt.ponens.org`, cited by the 2022
+Colonel Frank paper): record metadata is public, but key images are marked "Authentication required" and the list
+search ignores query parameters, so the primary key transcriptions behind handle (c) — the doubled-letter class of
+the 1547 and 1592 keys — are still unopened (R2295-9, 2026-12-08 03:13–03:16). The 2026 alphabet-identification body
+returns 403 at CORE (R2295-10).
