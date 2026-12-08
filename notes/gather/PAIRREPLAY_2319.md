@@ -528,3 +528,20 @@ was opened; no network request; no statistic about the puzzle. The scratch
 `generated/` and `__pycache__` directories were deleted before this commit. The
 program and checker remain **unproven on real data**; the command above is still
 the one unrun command.
+
+## Eighth pass (17:27–17:40 UTC): re-verified and closed again, no new reading
+
+A further continuation arrived at 17:27 UTC, again with a reading instruction
+carried over from a reading step. This step's own rule is 0 sources and no
+reading floor; the deliverable and its controls are committed, and the note above
+already quotes every permitted place (the spec and the two receipts). So the pass
+re-verified rather than read: `run_planted_2319.py` exit 0 with all 15 rows PASS
+(P1 12/12, P2 11/11 with `(10,13)` absent, P3a and P3b exit 2, P4 0, C1–C8,
+R0 exit 2, R1 `surviving_pairs 246`), `pin_and_stop_2319.py` 8 checks PASS with
+the receipt blobs still `1597835cf11a` and `a522dcd9e9dc`, and greps over
+`pairreplay.py` and `planted/` 0 hits for the forbidden literals, the Eye paths,
+the body names and the window-width literals. `controls.tsv` and `audit.tsv`
+were rewritten byte for byte, so the delivered blobs in the table above are
+unchanged; `generated/` and `__pycache__` were deleted again. No Eye input was
+opened, no command was run against real data, and the program remains
+**unproven on real data**.
