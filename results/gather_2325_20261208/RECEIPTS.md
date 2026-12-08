@@ -6,7 +6,7 @@ no Eye input read, hashed or measured; no game file, image or audio read; no log
 - Clock start: `date -u` **2026-12-08 19:10:00 UTC**; last printed check **19:54:12 UTC**; the note was written
   straight after, and the reading span is given as 19:10–20:15 (about 65 minutes of wall clock, ≈25 bodies and
   30 result pages). Hard stop 22:10 UTC not reached.
-- Note: `notes/gather/GATHER_2325.md`.
+- Note: `notes/gather/GATHER_2325.md` (blob `68149616f25e94689e97b75efe49557559c20c09`).
 - Pending rows: `notes/pending/step2325_IDEAS_ROWS.md` (zero rows).
 - All fetched pages were written under ignored `generated/gather_2325/` and deleted after the commit; no bulk
   output is kept. Nothing in this step is regenerable data, so no manifest is needed.
