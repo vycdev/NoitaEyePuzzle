@@ -1,0 +1,46 @@
+Step 2312 ledger blind spots — counts
+=====================================
+Clock: start 2026-12-08 12:26 UTC. Five stages inside the two-hour limit.
+
+Rows inventoried (every idea row in notes/IDEAS.md): 601
+  rows with a status column (>=5 cells): 517
+  rows without one (<5 cells):            84   (51 three-cell, 33 four-cell)
+  six-column Result cells:                37   (14 of them "gathering; unrun": I2239-1..14)
+
+Naive column split: a plain pipe count gives 516/85, not 517/84, because I2306-SYN's row has no
+trailing pipe (its last cell ends "No new measurement, nothing readable."), so a naive count takes
+it for a four-cell row.  I2252-2 carries an escaped pipe `\|` inside a math cell and counts as 7
+fields for the same reason.  Parsed by header kind, the split is 517/84.
+
+Blind-spot rows classified in Stage 2: 121   (84 no-status + 37 Result cells)
+  live      82
+  struck    16
+  answered   5   (the I2247 correction rows; the Change cell already states the review)
+  merged     0
+  ambiguous 18
+
+Cells repaired: 46   (30 live Result cells made to begin "unrun" with their journal heading;
+                      16 struck verdicts written into the status/cost/Result cell)
+  repairs by prefix: I2214 2, I2216 1, I2217 1, I2230 6, I2232 11, I2233 11, I2239 14
+Ambiguous rows left unrepaired (18):
+  I2210-1..7 (seven rows against "Accepted ... 6 ideas", none named)
+  I2213-4 ("I2213-4 have no row in the note")
+  I2214-8, I2214-9 (unmentioned by "kept 2, 4, 5, 6 and 7")
+  I2233-13..18 (six ledger rows beyond the note's eleven standing ideas)
+  I1: and I2: (rows of an unnumbered "Integrated side marathon" table, no journal result entry)
+
+Mis-headed places: 10 found, 0 repaired (each is a fold heading of the step that folded; the
+  paragraph or the ## beneath names the rows' own step, so renaming would erase provenance).
+  Eight at `#` level (2274, 2268, 2265, 2262, 2256, 2250, "Folds from steps 2248...", 2247)
+  and two at `##` level (the 2302 fold and the 2299 fold).
+
+Shortlist: 20 before, 20 after; all twenty pass the widened check (cell, own-section verdict,
+  and not a no-status or Result-cell row).  0 removed, 0 entered.
+
+notes/pending/: untouched.  Holds step2309_IDEAS_ROWS.md and step2311_IDEAS_ROWS.md; neither
+  step has a journal result entry and neither file was opened.
+
+Counts for this step: 0 sources, 0 information items, 0 ideas.
+Nothing was read, fetched, run or evaluated on the eyes; no test, score, fit, formula, statistic
+or arithmetic at 83, 1,027, the window lengths or the panel counts.  Scripts used: awk, grep,
+sort, wc only.

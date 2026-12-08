@@ -1,0 +1,15 @@
+# Step 2312 fold gate.  A per-id checklist for the next fold.  It names the checks, not the
+# rows: the two pending files are NOT read here (steps 2309 and 2311 have no journal result
+# entry yet), so nothing below has been run against them.  grep/awk only.
+check	column	rule	how_to_run
+G0	pending_steps	Refuse to fold a pending file whose step has no `## Iteration <step> result` in ~/eyeloop/journal.md; count the headings with grep -cF and stop on 0.	grep -cF '## Iteration 2309 result' ~/eyeloop/journal.md
+G1	id	Take the row's id cell verbatim, strip a leading "| " and a trailing " · …" suffix; the id's own step is the four digits after I. Never take the step from a heading.	awk -F'|' '/^\| *I[0-9]/{gsub(/^ +| +$/,"",$2); print $2}'
+G2	owning_step	The owning step is the id's digits, not the fold heading. Compare it with the step named in every `#`/`##` above the row and record any difference in misheaded.tsv style.	see scripts/ledger_2312_inventory.awk columns 6-9
+G3	pending_file	Record exactly one pending file per row and its line number; a row with no pending file is a fold error. Never merge two steps' files into one check.	the pending path is passed in, not searched
+G4	source_note	Record the gather note the pending file names (`notes/gather/GATHER_<step>.md`) and confirm the file exists with one test; no row cites a note that is absent.	test -f notes/gather/GATHER_<step>.md
+G5	ideas_heading	Record the `##` heading in notes/IDEAS.md under which the row will sit; it must name the row's owning step or be a fold heading that states the owning step in its own paragraph.	awk -F'\t' '$1=="<id>"{print $7"\t"$9}' inventory
+G6	verdict	Copy the verdict from `## Iteration <owning step> result`: live, struck, merged, answered, parked or ambiguous, with a clause that `grep -F` finds exactly once. A silent or self-contradictory entry makes the row ambiguous and it is listed, not folded as live.	grep -F '<clause>' ~/eyeloop/journal.md
+G7	duplicate_check	Before writing, grep the ledger for the exact id: `grep -cE '^\| *<id> *\|' notes/IDEAS.md` must be 0 for a new row; a 1 is a duplicate and the row is merged into the existing line, not appended. Two ids in this ledger already appear twice (the I2247 correction rows and the I2247 idea rows), so an id-count above 1 is a real hazard, not a formality.	grep -cE '^\| *I2297-1 *\|' notes/IDEAS.md
+G8	cell_shape	Record the destination table's column count (3, 4, 5 or 6) before writing; a status cell exists only in 5- and 6-column tables. A 4-cell table cannot carry a status column, so its verdict must be stated in the fold paragraph as well as the row.	awk -F'\t' '$1=="<id>"{print $3}' inventory
+G9	heading_step	Never file by the nearest `#` heading: eight `#` pastes in this ledger wrap other steps' `##` tables (misheaded.tsv). FILE BY ID.	misheaded.tsv column 2
+G10	seal	Write the folded rows, then re-run G1-G9 over the result and commit; any row that fails is reverted, not amended in place.	re-run this gate

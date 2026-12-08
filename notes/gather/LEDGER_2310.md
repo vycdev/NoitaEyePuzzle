@@ -48,7 +48,7 @@ all unrun" while the cells carry the 2284 journal pointer; the section is ambigu
 alone, not silently changed. Both merged rows (`I2304-10`, `I2281-9`) point at live targets (`I2304-1`, `I2281-1`).
 0 reverse repairs.
 
-**Stage 4 — 2306's verdict (gate).** `## Iteration 2306 result` was read (lines 39767–39781 of the journal). The
+**Stage 4 — 2306's verdict (gate).** `## Iteration 2306 result` was read in the journal. The
 premise holds: the entry finds the row is not new — verbatim, "Its one candidate (the reopened two-class test) is the
 prediction I2228-3 already carries, so it is not a new row" — and confirms its figures (184 ids audited, 17 struck or
 merged, 157 of 173 accepted, 19 count rows with 3 stated conversions, 4 registries and no crosswalk; its corrected
@@ -85,7 +85,7 @@ Nothing was read, fetched, run or evaluated. No Eye input was opened, hashed, se
 fit, formula, statistic or arithmetic at 83, 1,027, the window lengths or the panel counts; no image read, no network
 fetch, no game, login or download. Only `grep`, `sort`, `comm`, `wc` and `awk` were used over files already in the
 clone and the local journal. Counts for this step are 0 sources, 0 information items and 0 ideas: a ledger audit
-proposes no idea. `notes/pending/` was not touched: `step2307_IDEAS_ROWS.md` and `step2309_IDEAS_ROWS.md` both belong
+proposes no idea. `notes/pending/` was not touched: `step2309_IDEAS_ROWS.md` and `step2311_IDEAS_ROWS.md` both belong
 to steps with no journal result entry (2309 has a plan only), so the blanket fold instruction does not apply. The
 three ambiguous reverse cases are named above and in `reverse.tsv`, not silently changed.
 
