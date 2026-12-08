@@ -20,7 +20,9 @@ tests are `I2274-20` and `I2270-4`.
 *Refined in continuation 10:* four of those seven quotes turn out to print the whole figure the test
 names, so **four sittings can run today — S1, S2, S4 and S6** — and the only true blockers are
 `I2288-7`'s single cell read (S3) and the image rule (S5). See that section; no status or count
-changed.
+changed. The "seven are one input short" figure is a statement about what the record *holds at
+source*; four of those quotations are complete enough to run on, which is why the sitting sheet
+marks S2 and S4 "yes (on the recorded quote)".
 
 ## Method
 
@@ -498,10 +500,13 @@ hold: `S2288-37` is read "in full (6,057 B)" at `GATHER_2288.md` line 635, `F228
 (7,448,536/88,871,176 = 8.381%), and `S2251-8`/`S2240-19` are the CptButtocks repository row and Baker's
 STOC 1993 paper (pp. 71–80).
 
-**Unchanged: the answer.** 30 of the 38 runnable tests are ready, seven are one input short, one is
-blocked, and the two image-blocked tests (`I2274-20`, `I2270-4`) are separate. Sitting 1 (6/6, about
-4.5 h) and sitting 6 (1/1, 2–3 h) could start today; nothing else can. No status moved, so the short
-and blocked inputs and their rows stand exactly as tabled above.
+**Unchanged: the answer.** 30 of the 38 runnable tests are ready, seven are one input short at
+source, one is blocked, and the two image-blocked tests (`I2274-20`, `I2270-4`) are separate. This
+paragraph was drafted before continuation 10's quote-sufficiency check, so its sitting sentence is
+superseded there: four sittings can in fact start today (S1 6/6 about 4.5 h, S2 3 held + 2 complete
+quotes about 2.8 h, S4 1 complete quote 15 min, S6 1/1 2–3 h), while S3 waits on one cell read and S5
+on the image rule. No status, count or receipt cell moved; see continuation 10 for the reasoning and
+`quote_sufficiency.tsv` for the per-quote evidence.
 
 `notes/pending/step2307_IDEAS_ROWS.md` is still absent (lane duty satisfied);
 `notes/pending/step2311_IDEAS_ROWS.md` still declares zero rows and was left in place.
@@ -511,3 +516,39 @@ no formula evaluated, no count taken on the eyes. Nothing readable appeared, bec
 Scratch: the six check scripts of this step lived in a *not* ignored `generated/gather_2311_20261208/`
 (the earlier session's "ignored" label was wrong); that directory holds well under 1 MB, is deleted
 before this commit, and nothing is kept.
+
+## Continuation 11 (13:17–13:35 UTC, final closeout and one prose reconciliation)
+
+Eleventh session, clock read at 13:17 UTC (hard limit 13:54:47 UTC), tree clean at `a3ab1ecad`
+(= `origin/main`). It opened no source, for the reason given in continuations 3–10: the task body
+fixes this as a record audit with an explicit 0-source count, no reading floor, and "nothing is
+fitted, fetched or run". It re-ran the check set against the bytes and made one prose correction.
+
+**Checks, all unchanged.** 40/40 docket ids once each and in docket order in `inputs.tsv` and
+`readiness.tsv`; 40/40 `inputs` strings byte-identical to the docket's `inputs` column; 40/40 docket
+statuses carried. Statuses re-count to **30 `held`, 7 `held as a quote only`, 3 `needs the eyes or an
+image`**, so 30 + 7 + 1 = 38 runnable plus the two image-blocked (`I2274-20`, `I2270-4` — the docket
+itself prints "blocked by the image rule" for both) and `I2288-7` as the one live-but-cell-short row
+in S3. Every path token in `held_at` resolves on disk (0 missing); all 17 distinct `F…/S…/I…` row ids
+grep under `notes/`; `data/derived/trigrams.csv` carries 1,036 rows over nine messages and
+`data/derived/messages.json` carries the five-entry `orientation_labels` list including `left` and
+`right`, which is what continuation 10's L-L/D-D and cell-grouping claims rest on. Both controls
+re-read: `GATHER_2294.md` prints "`5, 49` at positions 2–3 of the six shared openings" (three
+occurrences), and `GAPS.csv` is the 401-line `body,gap,count,…` table with `EYE_FACTS.md` line 202
+printing the first returns.
+
+**One prose contradiction fixed, no status or count touched.** The Answer's "refined" note and the
+closing paragraph of continuation 9 still said only S1 and S6 could start, which is the pre-quote-
+sufficiency reading. Both now point forward to continuation 10: four sittings can run today (S1, S2,
+S4, S6), and the seven "one input short" statuses remain a statement about source holdings, not about
+whether a complete quotation lets a sitting proceed. The receipts, the 30/7/3 counts and every
+sitting cell are unchanged, so the readiness table still reconciles.
+
+`notes/pending/step2307_IDEAS_ROWS.md` is absent (lane duty satisfied);
+`notes/pending/step2311_IDEAS_ROWS.md` still declares zero rows and was left in place.
+
+**0 sources, 0 information items, 0 ideas**, no network request, no image read, no docketed test run,
+no formula evaluated, no count taken on the eyes. Nothing readable appeared, because nothing was run.
+Scratch kept: none. The top-level `generated/` directory is *not* globally ignored (only named
+subdirectories are), so this session wrote no scratch there; the check was run inline and leaves no
+file behind.
