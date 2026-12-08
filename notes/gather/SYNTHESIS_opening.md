@@ -23,7 +23,7 @@ every I-row in `GATHER_2260`–`GATHER_2302` was compared with `source_rows.tsv`
 name the head, the splits or a maker habit were read. It found **31 live rows** the earlier screens had missed (the whole second half of the 2274 index family,
 plus 2266, 2267, 2275, 2276, 2277, 2284, 2288 rows), of which two came from a sweep of `GATHER_2140`–`GATHER_2255`
 (`I2140-2`, `I2256-15`). Three claims (M35, M36, M37), three contradictions (C23–C25) and 29 ranked tests follow.
-The table is now **222 rows** and the ranked list **138 tests** after eight sittings; a sixth sitting screened the one place the task names that the earlier screens had not used as a list, `notes/GATHER_SHORTLIST.md`, and added twenty rows (six idea rows and fourteen fact rows), five claims, four contradictions, two limits and seven tests. `~/eyeloop/RESEARCH_STATE.md` records that every territory is read out and no outside corner remains,
+The table is now **223 rows** and the ranked list **138 tests** after eight sittings; a sixth sitting screened the one place the task names that the earlier screens had not used as a list, `notes/GATHER_SHORTLIST.md`, and added twenty rows (six idea rows and fourteen fact rows), five claims, four contradictions, two limits and seven tests. `~/eyeloop/RESEARCH_STATE.md` records that every territory is read out and no outside corner remains,
 so the continuation's "sources not yet in the note" cannot exist; no new source was opened. No network fetch, no test, no
 formula evaluated, no arithmetic at 83, 1,027, the window lengths or the panel counts, no Eye input read or
 hashed, no image read. No research code was written or run: two no-op `print` statements earlier in the step and a
@@ -44,7 +44,7 @@ pending rows (fourteen kept; 2303's SYN row withheld until 2306 marks it), delet
 refreshed the shortlist, which the earlier session had left because the task's stated premise was false.
 `~/eyeloop/RESEARCH_STATE.md` still says every territory is read out, so no network source was opened and none
 exists to open; the remainder of the continuation's reading time went to the id diff, not to held re-reads.
-Counts after this sitting: **222 live rows, 44 claims, 31 contradictions, 24 limits, 138 ranked tests.**
+Counts after this sitting: **223 live rows, 45 claims, 31 contradictions, 24 limits, 138 ranked tests.**
 Runner counts: **0 sources, 0 information items, 0 tests**; five ideas, each new reasoning from named rows
 (I2305-1…-5 in `notes/pending/step2305_IDEAS_ROWS.md`).
 
@@ -91,7 +91,7 @@ its existence.
 1. **What was done:** screened the Information and Ideas tables of `GATHER_2161`–`GATHER_2302`, plus `EYE_FACTS`,
    `IDEAS`, `DEV_STATEMENTS`, the ranked shortlist, the orchestrator's journal and the research-state file, for
    every row that names the head, label 66, the splits at 2, 5, 9, 20 and 24, or
-   a maker's hiding habit; 222 live rows survive, merge into 44 claims and yield 31 contradictions, and 36 struck
+   a maker's hiding habit; 223 live rows survive, merge into 45 claims and yield 31 contradictions, and 36 struck
    or answered rows met by the same terms are listed separately.
 2. **What the record says:** one shared glyph, label 66, then forks at 2, 5, 9, 20, 24; the head is either a fixed
    entry or pooled text; the splits are either maker edges or furniture; and no row measures either.
@@ -611,7 +611,7 @@ therefore enters it at 16/h, fourth overall and first among pass-6 rows.
 **What this pass changes.** The table is a ledger-derived sample too, not a census, and this sitting's yield
 (six rows in one id diff) again shows it: the honest count is 200 live rows, 42 claims, 28 contradictions,
 23 limits and 124 tests at the close of this pass; the journal and state-file screen (Pass 7) brings the final
-tally to 210 rows, 42 claims, 29 contradictions, 24 distinct limits and 128 tests, and Pass 8 to 222 rows, 44 claims, 31 contradictions, 24 limits and 138 tests. The top three are unchanged, because nothing here asks a cheaper question than four
+tally to 210 rows, 42 claims, 29 contradictions, 24 distinct limits and 128 tests, and Pass 8 to 223 rows, 45 claims, 31 contradictions, 24 limits and 138 tests. The top three are unchanged, because nothing here asks a cheaper question than four
 cells at positions 2–3.
 
 ## Pass 7 — the journal and the state file, the two named ledgers not yet screened (seventh sitting, 09:40–10:05 UTC)
@@ -722,6 +722,16 @@ append to it, so the next lane-1 fold takes it.
 **Spot check.** Ten more rows re-read against their sources (`correctness_check_pass8.tsv`): `I2256-1`, `I2256-10`,
 `I2259-1`, `I2259-2`, `I2259-15` (maker), `I2304-4`, `I2303-2`, and the struck `I2301-1`, `I2302-1` and `I2271-2`.
 All ten match id, step and claim; the step's total is 76. No code was written or run.
+
+**One last unscreened range.** The F-rows of `GATHER_2140`–`GATHER_2160` had never been screened for this
+property (the pass-6 F-screen began at 2161, the pass-5 id diff began at 2140 for I-rows only). Running the
+property terms over them met twenty-five lines, of which all but one are cipher-family, atlas or window rows
+belonging to 2303. The one that bears is `F2140-14`: the lab's unique surviving panel order is selected by the
+header chain together with physical pairing and prefix contiguity (only 4,800 of 362,880 header assignments allow
+an order, W2 before E2), so the head's content demonstrably constrains the arrangement of the nine bodies. It makes
+**M45**, strengthens M40 by giving the chain a job rather than a value, and is ranked nowhere: it is a fact about a
+candidate order, not a test we can run. The range is now closed, and with it the note's oldest caveat — "the early
+F-rows were compared only by keyword" — is narrowed to the 2161–2302 span the pass-6 screen covered.
 
 ## Stage 9 — limits of this synthesis
 
