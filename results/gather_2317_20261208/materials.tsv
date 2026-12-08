@@ -1,0 +1,18 @@
+kind	path	key	what_to_open	used_by	state
+file	data/derived/trigrams.csv	-	column value (label counts, all nine bodies) and column digits_base5 (base-5 digits per group)	T1, T2, T3, T4	committed
+file	data/derived/messages.json	-	glyphs[].row,col,x2,orientation; trigrams[].value; the rows field; coordinate_convention reads "relative geometry only"	T2, T5, T6	committed
+file	results/easyplant360_1561_20261121/PERCENTILES.csv	rows 14-15	feature=glyph_flatness; eye_value, control_cards, n, central95_low, central95_high, outside, admitted_eye_fact	T1	committed
+file	results/rowlayout_1824_20261126/STAGE1.json	message_cutoffs	the per-body cut values; five distinct cut positions among them	T5	committed
+file	results/rowlayout_1824_20261126/LAYOUT.json	body_seams	body_seams and row_widths per message	T5	committed
+file	results/rowlayout_1824_20261126/BOUNDARIES.json	copy[].bounds[]	the 72 [body, position, distance_to_pair_seam] endpoints over the 18 windows	T5	committed
+row	notes/gather/GATHER_2291.md	F2291-21	the tie: "Of 4,320 charts the first 26 East 1 triangles leave two tied and triangle 27 reads 82 or 86"	T3	committed
+row	notes/gather/GATHER_2205.md	F2205-37	"Six of 36 schemes fit the up/down statistics; only this one gives the full range"	T4	committed
+row	notes/gather/GATHER_2245.md	F2245-38	"36 schemes of which six fit best and one chosen"	T4	committed
+row	notes/gather/GATHER_2226.md	F2226-6	"found one that recovers the numbers 0-84 exactly"	T4	committed
+row	notes/gather/SYNTHESIS_opening.md	M6	"forks at 2, 5, 9, 20, 24" with arities 2, 3, 2, 3, 3	T5	committed
+fact	notes/EYE_FACTS.md	66	normalized Simpson flatness 0.99815414 and the 40-sheet interval [0.99826019, 0.99903781]	T1	committed
+fact	notes/EYE_FACTS.md	98	"Of 72 untrimmed S3 window starts and ends, 1 lands on a seam and 5 lie within one glyph"	T5	committed
+row	notes/gather/GATHER_2292.md	I2292-1, I2292-6	the two kept rows the 2305 ranking spells I2292-1a and I2292-6 (60 min each)	T2	committed
+row	notes/gather/GATHER_2298.md	I2298-5	the four-way direction test (line 637); the row's own amendment at line 666 asks two runs, which 2313 did not write and this sheet does not add	T6	committed
+row	notes/gather/GATHER_2289.md	I2289-7	T12: "whether window alignment depends on the cut positions at all ... with the cut positions permuted as the null", under an hour	T5	committed (run inside this pass)
+image	published panel photographs	-	the physical margins of the nine panels; no committed file in this clone	T6 (margin half)	not in clone
