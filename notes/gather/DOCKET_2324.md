@@ -241,6 +241,33 @@ the only table changes. No source was read and nothing was run, computed or fetc
 fixed output stays **0 sources / 0 information items / 0 ideas**, and lane 2's next sweep is not before
 2026-12-11 05:30 UTC. This entry and the artifact-budget pass are the continuation's only changes.
 
+## Continuation check 5, 19:07–19:10 UTC
+
+`date -u` 19:07:12; `HEAD` = `origin/main` = `f9ded2784`, working tree clean, so this continuation
+restarted nothing. The committed result was re-checked by hand as well as by script, using greps
+rather than reading either receipt back into itself: the docket still prints exactly **43 numbered
+test rows** (1–43, plus the separate 1–7 sitting table), the file hash is unchanged since the edit
+(`dd387a3b…`), the three primary receipts carry the hashes this note records (`0b401f45…`,
+`adbdf205…`, `2616b311…`), and 2320's receipt still splits its 40 data rows **11 update / 23 keep /
+2 unresolved / 2 not a ledger idea / 2 strike**. Control (d) re-reads verbatim at the tip: both
+`I2294-2` (`GATHER_2294.md:519`) and `I2277-10` (`GATHER_2277.md:220`) carry `no figure printed` and
+the ledger cell left byte-identical. The string `41 runnable` occurs zero times in the docket;
+`applied at 2324` occurs twelve times (the eleven cost cells plus the one live-status sentence); rows
+13 and 25 still carry their strike phrases and rows 19 and 27 their fact pointers. `verify_after_commit.py`
+re-run at this tip: **30 checks, 30/30 PASS**.
+
+No source was read, so **0 sources / 0 information items / 0 ideas** stand unchanged. The
+continuation's instruction to keep reading does not transfer to this step: the task fixes the output
+at zero sources and says an early close is correct once the edit, the receipts and the audit are
+committed, and the seventh-pass review in `~/eyeloop/RESEARCH_STATE.md` (19:05 UTC) records that
+record steps are over, that the docket is frozen as 2324 leaves it, and that lane 2's next sweep is
+not before 2026-12-11 05:30 UTC. The only two sources the task names that are not already summarised
+here, `notes/gather/MENUS_2321.md` and `notes/IDEAS.md`, are the two it forbids reading. Nothing was
+fetched, fitted, run or computed, and no arithmetic was done at 83, 1,027, the window lengths or the
+panel counts; the 43/39/35 decomposition remains row counting. The two-row idea test still fails: a
+struck pooling audit and a struck no-double filter, read together, predict nothing new about the
+published glyphs.
+
 ## Files
 
 - `notes/gather/TEST_DOCKET_20261208.md` — 17 table cells, 4 count sentences, 2 clauses, 1 sitting
