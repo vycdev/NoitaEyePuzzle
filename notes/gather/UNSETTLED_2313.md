@@ -570,6 +570,34 @@ Closed under the step's own rule ("stop when the sheet and its receipts are comm
 order being exhausted and the window nearly out. No category, test, cost or count changed in this
 session or any other.
 
+### Continuation log (same step, thirteenth session — final)
+
+Clock at resumption: 2026-12-08 15:00:09 UTC. The continuation sets the reading window at 110 minutes
+from 13:10 UTC, which is 15:00 UTC, so the window had already closed when this session began and no
+source was read. The four outputs were present and committed: `notes/gather/UNSETTLED_2313.md`,
+`results/gather_2313_20261208/unsettled_audit.tsv`, `proposed_tests.tsv`, `docket_overlap.tsv`, plus
+`notes/pending/step2313_IDEAS_ROWS.md`. All receipt checks were re-run independently of the earlier
+sessions, by parser:
+
+- `unsettled_audit.tsv` 17 data rows, 17 distinct `key` values, both `L6` spellings present and
+  distinct (`2303-L6-M15`, `2305-L6`); entry, kind, source-row and why cells compared row by row
+  against `results/gather_2307_20261208/unsettled.tsv` — zero differences in 17 of 17.
+- Category tally 6 (a), 2 (b), 5 (c), 4 (d); the two fixed controls hold: `2304-C9` is (c) with the
+  reason "documentary, not a test", and `2303-L6-M15` is (d) with the pointer to
+  `notes/gather/SPEC_2309_twoclass.md`.
+- Seventeen one-hit phrases, one per entry, re-grepped case-insensitively in the 2307 sheet: exactly
+  one hit each, 17 of 17.
+- `proposed_tests.tsv` 6 data rows (T1–T6); `docket_overlap.tsv` 27 data rows;
+  `notes/pending/step2313_IDEAS_ROWS.md` still declares zero rows with its two refused pairs.
+- `python scripts/check_artifact_budget.py` on the staged note: PASS, metadata only, 0 new bytes.
+
+- **Information.** None about the glyphs; no document was read in this session. **Ideas.** None
+  admitted; counts stay **0 sources, 0 information items, 0 idea rows**.
+
+Closed under the step's own rule ("stop when the sheet and its receipts are committed"); the
+continuation's reading window was already out. No category, test, cost or count changed in this
+session or any other.
+
 ## Limits
 
 This is a docket of designs. No test was run, no null was drawn, no count was taken and no cell was
