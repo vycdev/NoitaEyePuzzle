@@ -1,8 +1,8 @@
 # Step 2301 — Tier 1 rows for lane 1 to fold into notes/IDEAS.md
 
 Gathering only; nothing was run. Full note: `notes/gather/GATHER_2301.md`; receipts:
-`results/gather_2301_20261208/`. Counts after the fifth sitting: 83 counted sources (87 rows, three section-extensions and the policy/leads pages
-not counted) / 92 information items / 20 ideas (none tested). No readable text appeared and nothing in the step is
+`results/gather_2301_20261208/`. Counts after the sixth sitting: 88 counted sources (91 rows, three section-extensions and the policy/leads pages
+not counted) / 102 information items / 20 ideas (none tested). No readable text appeared and nothing in the step is
 a finding about the eyes.
 
 **Summary (two sentences, plain English).** Five sittings read the material the previous step found but did not
@@ -20,7 +20,11 @@ zero against a rival language) and states that its own coherence score is unchan
 order in all ten cases. Around it sit a sealed validation reserve that shrinks from 54 to 48 entries before use and
 is graded by three closures of which no subset suffices, a maker-unit claim that passes its sealed test and is then
 withdrawn under replication without a re-look, and a text-identification gate whose own trap list withdraws its
-match-length criterion because twelve letters with one mismatch is reached by 254 of 662 records.
+match-length criterion because twelve letters with one mismatch is reached by 254 of 662 records. A short sixth
+sitting added five null-construction bodies: a three-family decoy design whose success criterion includes a
+uniformity test on the null's own p-values, a semantic gate that fails closed, a route formally closed by sample
+size with its power at the realised n printed, and a paper that published a check finding twenty defects in its own
+numbers.
 
 | id | idea | hypothesis, expected observation, test | result | one numerical line |
 |---|---|---|---|---|
@@ -55,8 +59,9 @@ the rule that near-copies and repeated units be merged before a count is treated
 pairing null's attainable minimum p at the realised k (0.083 at k ≤ 4 with one shared unit); a key having to be
 worse on a generator's output than on the real text; a list-dependent p called a fragility when the effect size
 holds; and a count gate's removals stated as "the association was never computed". The fifth sitting adds four
-more method notes worth keeping beside those: a score that is unchanged under a permutation of word order cannot be
-called syntax (a programme's own audit says so of its headline metric); "not evaluable" is a third outcome beside
+more method notes worth keeping beside those: a null should be checked for uniformity on its true negatives before
+its p-values are quoted, and a saturated neighbourhood needs its own verdict rather than a significant-looking tail;
+a score that is unchanged under a permutation of word order cannot be called syntax (a programme's own audit says so of its headline metric); "not evaluable" is a third outcome beside
 passed and failed, and a registry should say so before the data arrive; a maker-unit grouping must be blind to the
 text it is testing, or the test partly measures the grouper; and a claim cannot be repaired on the data that
 produced it — the published wording is "no re-run with fixes, because that would be a second look".
