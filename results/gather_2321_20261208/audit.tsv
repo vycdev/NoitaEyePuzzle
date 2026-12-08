@@ -29,3 +29,9 @@ session 5: no menu, no digit, no count	grep for tables, permutation rows and num
 session 5: Korean repo script tree	GitHub trees API for Neontree0720/lumencrypt-research (held source S2248-2) plus alt1.py, perm.py, tri.py, all small text files	PASS	alt1.py (774 B) is the script RESEARCH.md cites; it enumerates 120 labellings x 36 orders and prints only its top hits; perm.py prints the top eight of the 36; tri.py prints triangle membership; none prints a menu
 session 5: no menu printed by the new scripts	grep for print statements and file writes in the three scripts	PASS	alt1.py prints a hit count and ten hit tuples; perm.py prints eight tuples; tri.py writes the triangle table only; no order or chart list
 session 5: control (d) after receipt edits	git grep -E '4,?320' on *.tsv now also hits this step's audit prose	PASS	the new hits are prose in results/gather_2321_20261208/audit.tsv and status.tsv; no data file enumerates 36 orders or 4,320 charts
+session 6: tree metadata finished	grep of generated/gather2321/ktree.json for committed paths; no URL fetched
+session 6: published T3 input located	noita/data/tri.json is a committed path in the held Korean repository (S2248-2); content not opened
+session 6: two transcript rows added	alt1.py lines 2 and 14 quoted against the cached body; no value computed
+session 6: no menu, digit, count, range or gap	note, receipts and verifier only; nothing derived from digits_base5
+session 6: held-row count reconciled	held_rows.tsv is 29 data rows at HEAD (17, then +8, then +4); note prose corrected from 25
+session 6: pending file restored	notes/pending/step2321_IDEAS_ROWS.md written with 0 Tier 1 rows and the two-sentence summary

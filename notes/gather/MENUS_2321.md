@@ -9,10 +9,11 @@ at **17:39**, and closed at **17:48**; a third session opened **17:50:31** and
 closed at **18:02** without fetching any body; a fourth session verified at
 **18:03–18:12**, also without fetching; a fifth session ran **18:12:53 →
 18:32** and did fetch the three references the record itself left unread (the
-Progress document and the two repositories already held by id). Step wall
-clock **88 minutes**, inside the two-hour limit. Reading stopped when those
-three were read whole and none prints either menu; the lane's next delta sweep
-is not due until 2026-12-11 06:58 UTC.
+Progress document and the two repositories already held by id); a sixth session
+opened **18:31:39** and closed at **18:40**, fetching nothing (the reason is in
+its section below). Step wall clock **96 minutes**, inside the two-hour limit.
+Reading stopped when those three were read whole and none prints either menu;
+the lane's next delta sweep is not due until 2026-12-11 06:58 UTC.
 
 ## Answer (five lines)
 
@@ -29,17 +30,18 @@ is not due until 2026-12-11 06:58 UTC.
    "120 × 36 = 4,320"; the Korean §4 table prints six named alternatives,
    which are not the 36-order menu.
 4. **Twenty-nine accepted rows were collected verbatim and all 29 grep on their
-   own source line; seventeen transcript rows verify verbatim** after one
+   own source line; nineteen transcript rows verify verbatim** after one
    correction (the Korean △ bullet had lost a "+2"). The step added **zero** new
-   sources, **four** information items and **zero** ideas.
+   sources, **seven** information items and **zero** ideas.
 5. **Both statuses remain quote-only but are buildable at a stated, still
    unevaluated cost**; the "read later" branch of sitting 7 is closed for every
    body named in the task and for the two wiki pages the record holds.
 
 ## Stage 1 — what the record holds
 
-`results/gather_2321_20261208/held_rows.tsv` holds **25 rows**, one per accepted
-line, from the five gather notes and the synthesis:
+`results/gather_2321_20261208/held_rows.tsv` holds **29 rows**, one per accepted
+line, from the five gather notes and the synthesis (17 in the first pass, eight
+added by the second session's re-scan, four more by the fifth):
 
 - `GATHER_2205.md`: F2205-22 (the 36-orders sentence and ~86,000), F2205-37
   (the 0–4 numbering, 36 schemes, six fit, one chosen).
@@ -66,7 +68,7 @@ line, from the five gather notes and the synthesis:
   isomorphs are relative to).
 
 Each phrase was checked against the line that carries its own id, not merely the
-file: **25/25 pass**, all links present (`verify_2321.tsv`). The second session
+file: **29/29 pass**, all links present (`verify_2321.tsv`). The second session
 found eight accepted rows the first pass had missed — F2219-25, -28, -35, -43,
 F2226-8, F2245-42, M34 and F2291-22 — by re-scanning the same six notes for the nouns
 "reading order", "chart", "census" and the number 4,320; nothing outside those
@@ -360,8 +362,9 @@ No idea: none of this forces a prediction about the published glyphs.
 **What it changes.** T3's build recipe can now name a **published enumerator**:
 `alt1.py` is exactly the 120 × 6 × 6 loop the recipe described, so the "write
 the ~20-line enumerator" line is now "reuse `alt1.py`". What remains unevaluated
-is the triangle table it reads (`data/tri.json`, which `tri.py` builds from the
-nine messages): that is a digit-derived build and is not made here. T4 is
+is the triangle table it reads: it is published in the same tree at
+`noita/data/tri.json` (session 6), and `tri.py` builds it from the nine messages,
+so its content is digit-derived and is not opened here. T4 is
 unchanged: its 36 orders are the `pd × pu` half of the same loop, and `perm.py`
 already ranks them — still no printed definitions.
 
@@ -372,11 +375,38 @@ sheet `S2211-50`), `api.github.com` and `raw.githubusercontent.com` (the two
 held repositories `S2219-19` and `S2248-2`). No archive paging, no account, no
 login, no post, no image.
 
+## The sixth session: the published input, found in file metadata
+
+The instruction was to keep reading new sources to the 110-minute mark. There
+was nothing left to read: stage 3's four named bodies are read, the two
+record-held wiki pages are re-read, `~/eyeloop/RESEARCH_STATE.md` (18:11 UTC)
+still records every territory read out with lane 3's sweep not before
+2026-12-11 06:58, and the one body the record still points at — the wiki's
+accepted-order image — is an **image**, which the standing rules forbid reading.
+So no URL was fetched in this session; the step's whole network log stays at
+nine URLs (six from the early sessions, three held-by-id references in
+session 5).
+
+What the session did instead was finish reading the tree **metadata** session 5
+had already downloaded for the Korean repository (`ktree.json`). It lists
+`noita/data/tri.json` as a committed path. That sharpens T3's cost line by
+exactly one step: the input `alt1.py` reads is **not missing from the public
+record** — it is published at `noita/data/tri.json` — but its own source comment
+describes it as a table of **raw eye values**, so opening it here would be a
+digit read and is barred. The recipe therefore never needs to rebuild the table
+from the nine messages: it needs only a permitted read of an already-published
+file, and nothing of it was opened.
+
+Two transcript rows were added verbatim from that cached script (line 2, the
+raw-value comment; line 14, the per-triangle formula `25*a+5*b+c`); both are
+quotations and no value was computed. The session also corrected the note's own
+stale row count (Stage 1 said 25; the file has held 29 since session 5).
+
 ## Receipts
 
 Paths under `results/gather_2321_20261208/`: `held_rows.tsv` (29 rows),
-`verdicts.tsv` (2), `transcripts.tsv` (17), `status.tsv` (5), `audit.tsv` (31),
-`verify_2321.tsv` (46 check rows), `charts4320_spec.md`; SHA-256 in
+`verdicts.tsv` (2), `transcripts.tsv` (19), `status.tsv` (6), `audit.tsv` (36),
+`verify_2321.tsv` (48 check rows), `charts4320_spec.md`; SHA-256 in
 `RECEIPTS.sha256` at close. Checker: `scripts/gather_2321_verify.py`.
 
 The fetched bodies are **kept** under `generated/gather2321/`, 16 files about
@@ -387,7 +417,7 @@ ignored when session 5 checked; a `.gitignore` line for it is added in this
 commit.
 `wiki.wikitext` 70d19286…, `toboter.py` 6bb634ca…, `korean.md` c9c29a34…,
 `cw0.txt` 8ba36129…, `lymm_orders.md` d202f3a7…, `lymm_trigrams.md` 5a1835e4….
-Re-running `python3 scripts/gather_2321_verify.py` reproduces **46 rows, 0
+Re-running `python3 scripts/gather_2321_verify.py` reproduces **48 rows, 0
 failures**; with the cache deleted it would still verify 29/29 held rows and
 would report every transcript row as `NO-BODY-CACHE`.
 
@@ -395,7 +425,9 @@ The mandated `notes/pending/step2321_IDEAS_ROWS.md` was written by the first
 session (no Tier 1 rows; two-sentence summary) and cleared upstream by step
 2320's fold while this continuation ran; its fold receipt is
 `results/gather_2320_20261208/continuation5/pending_2321.tsv`, which records
-"0 rows, nothing folded". Session 3 re-checked that nothing had changed and
-left the file cleared; session 5 adds four information items but **no Tier 1
-rows and no ideas**, which is what the pending file carries, so it stays
-cleared rather than re-created as noise. No other pending file was touched.
+"0 rows, nothing folded". Sessions 3 and 5 left it absent rather than re-create
+a zero-row file, but this task's housekeeping instruction asks for one in every
+run, so session 6 **rewrote** `notes/pending/step2321_IDEAS_ROWS.md` with no
+Tier 1 rows and the required two-sentence summary, so lane 1's next fold sees an
+explicit zero rather than a missing file. Its content is unchanged in meaning
+from the first session's. No other pending file was touched.

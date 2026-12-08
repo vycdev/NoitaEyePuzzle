@@ -80,7 +80,9 @@ grouping; (ii) Toboter's script, which embeds the nine messages inline and can
 be run without any external data file; (iii) the Korean log's `alt1.py`, read
 whole on 2026-12-08, which is the same 120 × 6 × 6 nest in three nested loops but takes
 its triangle table from `data/tri.json` (built by `tri.py` from the nine
-messages, i.e. a digit-derived input not made here).
+messages, i.e. a digit-derived input not made here; session 6 confirmed the file
+itself is published at `noita/data/tri.json`, so it can be read without being
+rebuilt, but reading it is a digit read and was not done).
 
 **Toboter's Progress document** (S2205-3 / S2208-29; whole txt export read
 2026-12-08, 21,059 bytes, 322 lines, dated 28.12.2025) states the same result in
