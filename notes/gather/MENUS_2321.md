@@ -396,5 +396,6 @@ session (no Tier 1 rows; two-sentence summary) and cleared upstream by step
 2320's fold while this continuation ran; its fold receipt is
 `results/gather_2320_20261208/continuation5/pending_2321.tsv`, which records
 "0 rows, nothing folded". Session 3 re-checked that nothing had changed and
-left the file cleared: it adds no rows, no items and no ideas, so re-creating a
-pending file would be noise. No other pending file was touched.
+left the file cleared; session 5 adds four information items but **no Tier 1
+rows and no ideas**, which is what the pending file carries, so it stays
+cleared rather than re-created as noise. No other pending file was touched.
