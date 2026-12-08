@@ -399,3 +399,16 @@ task's own reason — this is a record step counting **0 sources, 0 information 
 its early close is correct once the edit, receipts and audit are committed. Nothing was run, computed
 or fetched; the numbers touched are row counts and hashes. Files touched: this note only. Nothing
 readable appeared.
+
+**Continuation 13 (18:22–18:23 UTC, `date -u`).** Resumed at a clean tree with `main` level with
+`origin/main`; the fold was already committed and pushed by the first session, so this session
+verified rather than redid, reading only this note, the four receipts, the docket note's row and
+sitting tables and `git log -3`. `shasum -a 256` reproduces all four hashes in `hashes.tsv`
+(`docket.tsv` `256e25b3…`, `protocols.tsv` `79c88b2b…`, `inputs.tsv` `436a3c69…`, `docket_after.tsv`
+`e1e5a915…`); `docket_after.tsv` ends at row 43 with 12 columns and `docket.tsv` still has 40 data
+rows ending at 40; the docket note shows rows 41–43 with T3's cost reading "the real cost is unknown"
+and T4's "through the same barred build", the seventh sitting row at 245 printed / 95-minute first
+slice with its flag, both corrected counts live and the changelog present; `audit.tsv` holds 58 rows,
+57 `PASS` and the one `PARTIAL` (control (b)); `notes/pending/` is absent, as lane 1 requires, and
+nothing recreated it. No source opened, nothing run, computed or fetched. Counts stand at **0
+sources, 0 information items, 0 ideas**. Files touched: this note only. Nothing readable appeared.
