@@ -1,0 +1,103 @@
+id	step	source	claim_one_line	verdict
+fact6	751/1065	notes/EYE_FACTS.md	Core751 detector reports 18 nonliteral windows, length at least 24, at least three repeated-label ties; 1 of 8 no-copy packets gave a false window	window
+fact7	1225	SKELETON1225 (quoted in EYE_FACTS)	S3 contract pins 18 windows and 378 independent equalities = 109 opening + 17 mask + 252 copy	window
+fact8	1242	SKELETON_DIFF1242 (quoted in EYE_FACTS)	A separate 25-window, 404-tie hypothesis (109+32+263) retains 14 S3 windows and adds eleven; 20 selected null windows in total	window
+fact9	767-770	FLOOR_MULTIPLICITY	Same-offset merging reduces 18 windows to 12 and 69 closures to seven (four triangles, three four-cycles)	window
+fact16	1224	RELABELJOIN	All 18 literal S3 assertions conflict with the right-action family: clauses 10/11 demand both 38->8 and 62->8 in one map	window
+fact17	1231/1234	TKNEAR2/TCKEY	A weaker 16-window proposal drops clauses 10/11 and releases incoming ties at (7,97) and (8,95); satisfiable but unproved as the Eye source	window
+fact29	1246	EXTRATIES	Whole windows 8 and 9 cannot both be literal copies: (6,67)/(7,70) length 34 and (6,81)/(7,84) length 26 force a union of length 40	window
+fact33	1251	OVERLAP	Edit-detection pilot is powered, but sixteen matched parents and shuffles reject with identical Eye counts, so no Eye-versus-control contrast follows	window
+fact67	1740	DIGITMAP	The 18 S3 windows fit 0/18 for digit translations, digit permutations, affine F5^3 and affine mod 125; 2,000 shuffles and 2,000 matched nulls had zero fits	window
+fact165	2011	WINDOWLEGAL	Full windows 12 and 13 are incompatible as simultaneous literal copies (shared relabelling sends 56->5 and 23->5 at the outer endpoints)	window
+fact166	2013	WINDOWIMPLY	The repaired panel is 246 unique pairs across 18 windows, after the four-glyph trim and 23 endpoint drops, with injective unions and no composed-chart contradiction	window
+fact169	2027	SCHEDPRICE	The last-window cut leaves 483 cells, 384 classes, 315 under the 246 ties; 131 pairs touch a cut cell and 69 touch two; 218.90 log2 schedules	window
+fact170	2029	SPACECLASS	The 246 repaired pairs force 78 glyphs to share one role; a fixed space-glyph class at 10-25% density is then impossible (at most 33 of 1,027 cells against 103 required)	window
+fact171	2030	SPACETRIM	A fixed space class would need at least 31 pair drops or 11 of 18 whole-window drops; dropping any one window leaves the test infeasible	window
+fact172	2034	TIESIZE	The repaired tie graph gives no move-size bracket and no family preference in the tested range (best endpoint AUC 0.6797; Separator16 versus FREE16 0.7031 against a 0.85 gate)	window
+fact176	2041	FIXSIZE	The fact-166 spans give 281 pair occurrences and 246 unique alignments across 18 windows, ten signed offsets, and zero equal-clock or equal-phase pairs	window
+fact186	2094	TIEREPAIR	Ciphertext-only window discovery and 2013 trims recover 892/937 true same-letter pairs; supplying all 246 preset pairs reached Spearman .50 on 1/6 sheets	window
+fact187	2116	READORDER3	The published traversal led by 336 aligned pairs, with direct evidence at 281 additional positions; 20 matched shuffles abstained	window
+F2229-12	2229	community diagonal scan	A community diagonal scan over every pair and offset found 28 isomorph windows, 16 of them new	window
+F2251-32	2251	Isomorphs (Gap-Patterns) page	The community's first-noticed isomorph has published coordinates: five sequences (one twice) with gap pattern A.B.CB.AC	window
+F2239-2	2239	WINDOWJOIN/WINDOWCRIB	The 246 ties are used as exact equalities while the parent detector measures 90.97% plaintext precision and 86.30% recall on practice	window
+F2239-10	2239	EYE_FACTS/CLEANROOM/WINDOWLEGAL/WINDOWIMPLY	378 (109+17+252), 404 (109+32+263), 365, 269 and 246 are all called copy or window ties with no recorded crosswalk	window
+F2242-14	2242	WINDOWIMPLY/WINDOWJOIN	The 246 were trimmed for injectivity, never for precision: 269 after the four-glyph trim, 23 dropped on chart contradictions, ~22.2 false ties expected among 246	window
+F2291-1	2291	lab gak-small-key-capacity/windows.json	The lab's aligned windows are thirteen fixed windows with named coordinates and 239 interior equalities (lengths include 6 and 9 as well as 21, 25 and 30)	window
+F2291-5	2291	lab	Each 28-window contains a five-glyph return (E3 58 9 70 1 58 and three others); no affine numbering explains two of the three returns	window
+F2291-6	2291	lab	The 30-glyph late match has a forced left edge and a forced right split: at offset 30 East 4 and West 4 must agree and East 5 differ	window
+F2291-7	2291	lab	The 13 windows plus the raw glyphs force exactly one further input identity: East 4 input 98 = West 4 input 101	window
+F2291-12	2291	lab	The three late 30-glyph windows need exactly four common relative-shift changes under one injective rank map; two cut sets are proved feasible	window
+F2291-13	2291	lab	Of 595,213,609 candidate pairs, 342 matched the 28-glyph equality pattern and none of the 16 with the Eyes' sparsity had 28 identical plaintext characters	window
+F2291-25	2291	lab	Reading limits of the 13 windows: all 570 question marks admit more than one letter and only East 3 raw 69-75 is forced	window
+F2294-1	2294	lab finding-the-28-glyph-pattern	Two walls suffice for the 28-triangle passage (325 windows, 58 legal, 47 shapes); 756 of 614,656 circular shifts register	window
+F2297-2	2297	eye-vibe adjacent-geometry	No single hidden 83-cycle preserves the isomorphs' chord geometry at two or more lags; adjacent-only geometry is 18 SAT / 0 UNSAT / 3 UNKNOWN	window
+F2300-9	2300	eye-vibe sixty-ninth to seventy-second	The three unresolved adjacent-window pairs are an injection artifact: with coordinate injection off, all three solve SAT in under three seconds	window
+F2300-3	2300	lab (quoted)	The shared 30-symbol plaintext needs a 22-letter minimum under the stated 83-rank key and word policy; the earlier 25-symbol construction was not optimal	window
+F2301-2	2301	eyes bank page	The bank's CONFIRMED line requires the isomorphs and no-doubles to be reproduced as consequences of one algorithm and key over all nine	window
+F2301-4	2301	Rongorongo publication	Nearest published aligned-repeat criterion: at least 10 aligned positions with at most 2 mismatches, p<0.001 against glyph shuffles and against a local-repetition-preserving shuffle	window
+F2301-20	2301	eyes bank page	The bank requires a held-out ninth-message prediction beyond the already-documented isomorphs and alignments	window
+I2228-1	2228	classical chance table	Eighteen windows of 25-34 glyphs cannot be chance repeats, so they are causal and may be treated as alignments	window
+I2234-3	2234	scan-statistic literature	The 18 windows' nominal significance is inflated by a trial factor of order the number of candidate alignments; Gross-Vitells correction is proposed	window
+I2234-7	2234	Kulldorff/K4 practice	Treat the panel as one scan statistic (maximum over the alignment field) rather than 18 separate p-values; the observed maximum will sit inside the shuffle null	window
+I2234-14	2234	winner's-curse literature	The windows' match counts are winner's-curse-inflated, so 219 of 338 aligned equalities is an upward-biased estimate	window
+I2240-1	2240	Baker parameterized matching	Enumerate all maximal relabelled repeats of length >= 20 on the nine bodies and compare the list with the recorded 18 windows and 246 pairs	window
+I2240-3	2240	Bell-number null	The correct chance null for relabelled repeats is the Bell-number sum at q=83 and L=25..34, multiplied by the alignment count; it is strongly length-dependent	window
+I2240-12	2240	published duplicate-code density	At 0.28 and 0.0034 pairs per symbol for duplicated code at thresholds 150 and 30, the eyes' density (about 0.24 per cell) is ordinary at 25-34 glyphs	window
+I2242-7	2242	WINDOWIMPLY/WINDOWJOIN	Cross the 23 injectivity drops against the 22.2 expected false ties: if they coincide the retained 246 carry about one false tie, if disjoint about 22	window
+I2239-2	2239	WINDOWCRIB	Measure how many reader sites the 246 ties force with chart propagation only; either <=3 beyond the space-zero gauge or >=8	window
+I2244-7	2244	Friedman Polish-sheet practice	Treat the 18 windows as messages with known repeated text and test whether the surviving relative shifts compose into one cycle	window
+I2244-12	2244	Uhr clocked-step practice	Halo test: extend each window's aligned comparison three to five glyphs and see whether the fitted constant relabelling still holds	window
+I2257-2	2257	MCA section 64	If the windows are latent repetitions at a cyclical offset they should fall into two or three sets whose internal gap patterns coincide after an integer offset	window
+I2257-10	2257	MCA III section 55a	If the progression is cyclic with L steps, the window offsets must be multiples of L; failure if they are scattered without a common divisor	window
+I2298-2	2298	Phaistos/Rongorongo transfer study	Test the 18 windows as a boundary claim rather than an equality claim, with an ablation that masks the windows themselves	window
+I2298-4	2298	K4 ledger analogy	The 246 pairs generate a phase system: either satisfiable (windows are one repeated passage) or falsified by a single pair, with no plaintext and no score	window
+I2295-5	2295	maker-side copy account	The length of a matched passage separates a self-copying maker from repeated text, and the eyes' windows are long enough to say which	window
+I2301-10	2301	seal-impression practice	The trial count is the number of window families, not of aligned pairs; merging by shared window predicts a much smaller effective n	window
+I2230-5	2230	cut-and-choose practice	If the 18 windows were a cut-and-choose certificate, the same window should recur at the same offset in more than one body	window
+I2217-2	2217	confirmer practice	Require any candidate rule to reproduce the same output from two independent routes: the 18 relabelled windows and the 246 aligned pairs	window
+I2291-1	2291	lab idea	The seven labels shared by the 20- and 18-glyph openings are alternate spellings; score 13-window interiors for per-family label preference with a permuted-pairing null	window
+I2291-3	2291	lab idea	If the late trio is one text with ten edits, the ten edit columns are fixed and include the two coincident returns	window
+I2291-5	2291	lab idea	Any 26-letter reading must break at least one of the three late 30-glyph alignments	window
+F2251-19	2251	cell-east-west-divergence	Only two of 297 full-coverage cells are disjoint between East and West: (7,1) East {2,3} vs West {1} and (7,17) East {0,1} vs West {2,3}	East-West
+F2251-20	2251	cell-east-west-divergence	The East/West payload ladder on the row-pair-8 band: raw Jaccard 0.069, global bins 0.478, side-conditional bins 0.544 and 0.567	East-West
+F2251-38	2251	community thread 2025-05-07	The community's standing rule is to treat East and West as two discrete sets because imparity breaks shared sections and isomorphs; the reflection family was named and never tested	East-West
+F2208-116	2208	community thread	"east/west imparity breaks a lot of the really interesting patterns we've found, like shared sections and isomorphs"	East-West
+F2205-19	2205	community derivation	The canonical ordering was derived from the East/West pairing and the per-message index 0-8	East-West
+F2288-25	2288	lab where-east-three-changes	East 3 is the only mural whose repeat pattern changes partners mid-body; the 46-triangle join is unique and predicts glyph 6 at raw 109 where East 3 prints 79	East-West
+F2288-30	2288	lab sparse-offset census	An offset depending only on East/West, or only on three triplet categories, is excluded over all 20,112,961 vectors with at most three distinct values	East-West
+F2291-18	2291	lab	The East/West pairing has exactly one unresolved swap: only West 4 with East 4 (E5 unpaired) or West 4 with East 5 (E4 unpaired) survive, geometry favouring the first	East-West
+F2291-19	2291	lab	Two 20-action keys agree on all 1,028 other inputs and differ only in the letters that spell west and east; the game supplies none of the deciding positions	East-West
+F2291-23	2291	lab	The nine first symbols obey a digit chain in the canonical order (8 of 9, p=0.0014) and the third digit is equal within five across East/West pairs	East-West
+F2291-46	2251	community thread	The east/west reading's Kalevala citation is corrected inside the thread: the four-direction gaze is Runo 43, not Runo 1	East-West
+I2300-4	2300	own reasoning from S2291-64	The copied opening outruns every related pair the game supplies: East1/West1 agree on 24 body glyphs and East4/East5 on 20, while the paired red inscriptions share at most 17	East-West
+I2251-2	2251	null for the ladder	Re-split the nine messages into a random 5/4 East/West partition 1,000 times and recompute the binned Jaccard; prediction: most of 0.478 is binning	East-West
+I2251-4	2251	E5 has no West partner	Read East 5 at the two disjoint cells (7,1) and (7,17); prediction: it matches East at both, which supports a genuine two-class split	East-West
+I2267-3	2267	exemplar-switch practice	Ask whether each East/West block boundary falls at a structural boundary already in the record or inside otherwise continuous text	East-West
+I2267-12	2267	historical network method	Run split decomposition over the nine messages with no group labels and count supported splits instead of imposing the East-West partition	East-West
+I2298-5	2298	margin/entropy direction test	With an East and a West panel per body, the margin alignment and initial-to-terminal entropy drop give a four-way direction test using the text as its own control	East-West
+I2228-3	2228	worked isolog	If the state alphabet is reciprocal or bipartite, the 83 labels split into two classes and every aligned window map sends one class to the other; test all 2-colourings against the 246 pairs	both
+A82	IDEAS A82	native reflection screen	East/west sheets mirror physical position and gaze: minimum pair agreement 49/291 = .168385, 119/199 pA=.600	East-West
+A28	IDEAS A28	overlay raster screen	East/west messages as image overlays: 57/199 exceedances, p=.290, visual UNCLEAR	East-West
+A49	IDEAS A49	complementary halves screen	Matching east/west streams as complementary halves of text: 40 cases/380 paired labels, 192/199 exceedances, p=.965	East-West
+G08	IDEAS G08	mirrored-overlay idea	Dropped duplicate: physical reflection plus gaze swap, NOTHING at p=.600	East-West
+F2233-29	2233	native renderer census	The native reader splits the digit stream on 5 and pairs east/west rows before a zigzag triangle read with an identity glyph map	East-West
+F2297-stage4	2297	eye-vibe corpus	The corpus holds nothing new on band order, direction, orientation or the East/West sets	East-West
+fact108	1845	ENDFIELD2	E1, E3 and E4 share compatible stretches of 19 and 18 glyphs with zero internal equalities; W4-E5 alone has an equality at lengths 11 and 10; none is inside an aligned 1246/1267 window	both
+F2291-11	2291	lab	Ten edits reproduce the late trio's four summary features and 243 equally close templates survive even with all three plaintexts known	window
+F2291-10	2291	lab	At minimum edit distance 71 pairings are compulsory (E1/W1 26, E4/W4 14, E4/E5 31); one key attains 8 and 9 simultaneously	window
+F2291-4	2291	lab	The 24/20 openings need 31 original slots; of 91,881 shuffle triples only two agree on 20 slots and five on 18	window
+F2291-2	2291	lab	The two copied openings agree for 24 and 20 glyphs after the first, with difference runs at 25-28/33-36 and 21-24/28/32-34/36-37/41	window
+fact106	1842	EDITNEIGH2	The 36 first-fork pairs give 18 hits, all from labels 48 and 49 at body position 2; the 246-pair panel all follows these forks	window
+F2291-26	2291	lab fork census	Every copied-passage branch sits in the two familiar pairs: nine three-glyph endings fork, five later ones all inside E1/W1 and E4/E5, none in a third family; copying the next glyph succeeds 161/184	window
+F2291-14	2291	lab	The third and fourth bands must run left to right on East 3, East 4, West 4 and East 5: only 32 of 8,192 per-band direction assignments work	window
+F2291-15	2291	lab	Of 1,658,880 four-wall band orders, 5,184 retain the quartet and all read band 3 before band 4; three rules survive, disagreeing only on East 3's fifth band	window
+F2175-4	2175	DeckLab README and audit	The community tool's own caveat: "a remaining equal-plaintext tie is a model hypothesis"; the original full-window fixed-bijection premise failed in its audit	window
+F2202-12	2202	Lymm Isomorphs page, 2025-11-18	The community page explicitly allows the same gap pattern to arise from different text by chance, and says additional repeated symbols reduce that possibility	window
+F2211-35	2211	community alignment document	A community alignment document carries the correction "This assumption is incorrect. Disregard the following conclusions" after its equal-index assumption	window
+F2215-83	2215	wiki.gg revision 70360	The wiki's Cypher section lists exactly four items, one of them "Isomorphism identification within the eye messages"	window
+F2219-25	2219	tool census	No dated tool reads the nine panels in a configurable panel order; every tool embeds the fixed East 1, West 1 ... East 5 order	East-West
+I2291-7	2291	lab idea	A third-family junction should fork about one time in eight against the recorded 23 forks in 184 same-position opportunities	window
+I2228-4	2228	own reasoning	Differencing an aligned pair should expose latent equalities beyond the eighteen accepted windows, at offsets consistent with existing ones	window
+I2228-5	2228	own reasoning	Closure counting on the correspondence graph of the eighteen windows: many short loops but few long ones would mean shallow state	window
+I2244-3	2244	Turing menu practice	Build the correspondence graph of the 246 aligned pairs and count closed loops of length 3-6, then how many 83-label hypotheses each loop rejects	window
+F2273-5	2273	composition practice	No single join-length rule will fit all 18 windows; a candidate rule should be expected to break in a stated fraction of them	window
