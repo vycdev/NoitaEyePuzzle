@@ -461,6 +461,16 @@ a fork role predict different distributions at the same cells. `I2277-4` joins t
 `I2277-1`, `I2277-7` and `I2284-3` join M16 and M35; `I2266-1` joins M13; `I2275-5` is the admissibility gate the
 count tests must satisfy, and it is the reason the count form is ranked below the positional tests.
 
+**Coverage check.** Every id in `source_rows.tsv` was then matched against the claim table. It found 27 rows
+listed but never merged (mostly the pass-5 additions, which the prose folded into claims without editing their
+row lists). They are now merged: `M7` takes `I2267-10`, `I2267-12`, `I2276-11`, `I2301-3`; `M8` takes `I2230-4`;
+`M12` takes `I2277-4` and `F2280-46`; `M13` takes `I2266-1`, `I2266-20`; `M14` takes `F2274-1`; `M15` takes
+`F2277-1`, `F2283-43` and names `I2275-5` as its admissibility gate; `M16` takes `I2277-1`, `I2284-2`,
+`I2284-3`; `M22` takes `I2256-15`; `M26` takes `F2274-2`; `M30` takes `I2277-7`, `I2277-11`, `I2277-14`; `M35`
+takes `F2285-9`, `F2285-12`. Four rows stay unmerged by design: the two method rows (`I2244-9`, `I2252-14`) make
+no claim about the property, `I2272-3` is a ranked crib test rather than a claim, and `I2295-3` belongs to
+2304's no-repeat property and survives here only because the screen met it.
+
 **What the diff does not fix.** The 3,000-odd F-rows were not compared, and the I-rows of `GATHER_2161`–`2200`
 were compared only by keyword, not as rows. The statement "the table is a sample" therefore stands, with a
 measured rate: five screens found 36, 38, 9, 3 and 23 live rows, and the second triage added eight more, so the
