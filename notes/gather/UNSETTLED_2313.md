@@ -166,7 +166,11 @@ count and should run in that pass; T1 shares the histogram-as-null with docket 4
 its statistic; and T6's question was already answered inside a seven-order menu by accepted fact 187
 (READORDER3), which ranks traversals by opening and copy evidence but says nothing about the
 four-way arrangement. Three adjacent docket rows were checked and are not duplicates: 30 (label 66's
-successors), 24 (head genre) and 38 (reciprocal pairs).
+successors), 24 (head genre) and 38 (reciprocal pairs). A later session widened the noun screen and
+added two more adjacencies to `docket_overlap.tsv` (rows 26 and 27): docket 15 (`I2274-20`, the
+image-blocked maker-seam reading) is the same object as T5's cuts but a different method, and docket 13
+(`I2237-10`, pooled versus per-body counting) is a different unit from L18's window panel. Neither is
+a duplicate and neither changes a category.
 
 ## Stage 4 — rank and bound
 
@@ -295,6 +299,42 @@ Re-ran the sheet's own checks on the committed receipts: the entry/kind/source-r
 one-hit phrases still grep exactly once each in that file; the category tally is 6 (a), 2 (b),
 5 (c), 4 (d); both `L6` keys are present and distinct (`2303-L6-M15`, `2305-L6`); and every file
 named above as an input or pointer exists.
+
+### Continuation log (same step, fifth session)
+
+Clock at resumption: 2026-12-08 14:03 UTC. The earlier sessions had already named and used every
+source the task lists, and `~/eyeloop/RESEARCH_STATE.md` (13:52 UTC) still shows this lane's
+not-yet-visited list empty and its next delta sweep not due before 11 December, so the continuation's
+order-2 and order-3 lists held nothing unread. Rather than pad the clock, this session re-checked the
+receipts and widened two screens.
+
+- **Receipt integrity.** `results/gather_2313_20261208/unsettled_audit.tsv` has one header plus
+  seventeen data rows with seventeen distinct `key` values and both `L6` spellings (`2303-L6-M15`,
+  `2305-L6`); `proposed_tests.tsv` has one header plus six tests, one per testable entry (C5 and C11
+  share one table but keep separate rows); `docket_overlap.tsv` had one header plus 25 rows before
+  this session and 27 after. Entry, kind, source-row and why cells still `diff` clean against
+  `results/gather_2307_20261208/unsettled.tsv`.
+- **Widened noun screen.** Beyond the nouns named in Stage 3, this session grepped `docket.tsv` and
+  `dedupe_map.tsv` for provenance, registry, unit, drop, phase, parity, colour/color, inventory,
+  flat, chart, the value 82, the value 432, order, head, population, direction, traversal, seam,
+  endpoint, split, cut, histogram, cover, gap, range, digit, triangle and multiset. Two live rows had
+  not been screened: docket 15 (`I2274-20`, the image-blocked seam question) and docket 13
+  (`I2237-10`, pooled versus per-body counting). Both are recorded as adjacencies, rows 26 and 27,
+  and neither is a duplicate: docket 15 reads one seam from images where T5 counts five cuts by
+  position, and docket 13 counts per body where L18 chooses a window-panel unit. No other hit named a
+  question any proposed test asks; the rest are the rows already listed.
+- **Status check after 2307.** The journal now carries result entries for 2308 and 2310, both
+  ledger-only (seven strikes and one merge on idea rows; six status-cell repairs); neither touches an
+  entry here. 2311's journal entry was read as a result entry only — its note is excluded from this
+  step by rule and is not cited — and it counts docket readiness, holding the seventeen as a separate
+  class without naming any of them individually. So no entry has changed status since 2307 except
+  M15/L6, which 2309 covered: one status change, as the sheet says.
+- **Information.** None new about the glyphs; every add is bookkeeping about the docket's own rows.
+  **Ideas.** None admitted; the counts stay 0/0/0.
+
+Re-ran the sheet's own checks after the edits: seventeen rows and both `L6` keys, the category tally
+(6 a, 2 b, 5 c, 4 d), and the seventeen one-hit phrases in `unsettled.tsv`. No category, test, cost or
+count changed.
 
 ## Limits
 
