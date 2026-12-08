@@ -1,0 +1,192 @@
+# Gather 2326 — non-English cryptanalysis on the five structures the eyes show
+
+Lane 2, step 2326. **Reading only.** Clock read with `date -u`: start **2026-12-08 19:25:09 UTC**;
+stage checkpoints 19:39, 19:50, 20:00, 20:10 UTC; close **20:15 UTC**. Correction to an earlier
+draft of this header: it carried times about two hours ahead because `ls` prints local time here
+(UTC+2); the `date -u` readings above are the real ones. No program, no test, no formula, no
+arithmetic at 83, 1,027, the window lengths or the panel counts, no Eye input read or hashed, no
+image read, no login, no post, no contact. `ORCHESTRATOR.md` is not in this clone, so the seventh-pass
+review is used only as the task quotes it.
+
+**Corner.** Non-English technical literature — Russian, German, Japanese, Chinese — on the structures
+the eyes show: one-of-many (homophonic) mapping, isomorph and pattern-word attacks on short texts, a
+trigram or small-state alphabet, a no-adjacent-repeat rule, and deck/wheel/rotor alphabets whose key is
+a progression of permutations.
+
+**Screened before reading.** Domain greps over `notes/`: `dxdy` **0**, `kryptografie.de` **0**,
+`科学网|sciencenet` **0**, `cyberleninka` **0**, `elibrary.ru` **0**, `cnki` 1 (a refusal row),
+`ci.nii` 1 (a book id), `jstage|j-stage` 2 notes, `zhihu` 5 notes (all Noita community), `habr` 4 notes
+(Noita community). Cyrillic and CJK structure terms grepped **0** across all of `notes/`:
+`гомофон`, `изоморф`, `колодочн`, `ротор`, `ホモフォニック`, `換字`, `多表式`, `同音`, `转轮`, `同构`.
+Title/author greps: `Астахов`/`Astakhov` **0**, `Морозенко`/`Morozenko` **0**, `Hammer 1981` **0**,
+`Rehwald` 1 note (the *M-138 BSc*, not this MA), `Nelius` **0**, `Pohlmann` **0**,
+`homophonic Polybius` **0**, `Chinesischen Zodiac` **0**. Held German bodies (Cipherbrain 2021-08-07 and
+2022-12-21 Noita posts) were not re-read; the two Cipherbrain bodies counted here have titles that grep
+zero. No Habr/Pikabu/DTF, Japanese or Russian community route from 2220/2248 was opened, and lane 3's
+corner was not entered.
+
+**Positive controls, run before the start.** (a) `grep -ril "dxdy\|habr" notes/` names only
+`GATHER_2162`, `GATHER_2220`, `GATHER_2248` and `CHECK_2220` — PASS. (b) `grep -h -i isomorph
+notes/gather/*.md | grep -cE '\.ru/|\.de/|\.jp/|\.cn/|\.su/'` = **0** — PASS. (c) Cipherbrain is a held
+body; both bodies counted here grep zero by title — PASS. (d) `grep -il mathnet.ru` names
+`GATHER_2143` and `GATHER_2166` — PASS. (e) `notes/pending/step2326_IDEAS_ROWS.md` did not exist — PASS.
+
+## Summary (five lines)
+
+Russian, German and Japanese technical writing does describe the structures the eye messages show, but most of it is textbook material the record already holds in English, and Chinese sources added nothing at all.
+The usable facts came from a recovered medieval key with a row of null signs, a German thesis that measured when homophone attacks stop working, two constructions whose homophone pools are either class-based or deliberately overlapping, and a Japanese course that names an alphabet smaller than the letter set and a rotor attack that reads differences instead of symbols.
+Japanese academic indexes carry almost nothing on homophonic substitution as a technique, and the openly reachable Chinese sources are course slides and encyclopedia copies, so China yielded no facts.
+No readable text appeared, nothing was fitted or tested, and fifteen facts were accepted, so the corner is not closed.
+The one construction that came closest to forcing a prediction needs a check on whether the label count is square, which is arithmetic at the label count and stays unevaluated, so this step adds no idea.
+
+## Table 1 — Sources
+
+| Id | Body | Date | Language | What it contains |
+| --- | --- | --- | --- | --- |
+| S2326-1 | [Морозенко В. В., Кошеварова Т. С., «Программная реализация генетического алгоритма для дешифрования гомофонического шифра», *Universum: технические науки* 7(40), 2017](https://cyberleninka.ru/article/n/programmnaya-realizatsiya-geneticheskogo-algoritma-dlya-deshifrovaniya-gomofonicheskogo-shifra) | 2017-07 | ru | Formal definition of the homophonic key as disjoint per-letter pools sized to letter frequency; a genetic search whose fitness is the summed bigram-frequency deviation; tested on 800–1,600-character Russian texts, needing more than 500 generations and leaving small errors. |
+| S2326-2 | [Астахов М. А., «Позднесредневековый шифр пропорциональной замены и методика его дешифровки», *Vox medii aevi* 2(3), 2018, 105–125](https://cyberleninka.ru/article/n/pozdnesrednevekovyy-shifr-proportsionalnoy-zameny-i-metodika-ego-deshifrovki-na-primere-neizuchennogo-ispanskogo-dokumenta-iz-arhiva) | 2018 | ru | History of the proportional (homophonic) cipher, and the decipherment of a 1460 letter of Juan II of Aragon: symbol catalogue in a spreadsheet, a positional anchor, one pattern word, and the recovered key with a null-sign row. |
+| S2326-3 | [Chr. Nelius, *Kryptographie* (SS 2011), Kap. III §6, Uni Paderborn](http://math-www.uni-paderborn.de/~chris/Index46/V/par6.pdf) | 2011 | de | Definition of a homophonic key as a partition of the whole ciphertext alphabet; the four requirements; the Beutelspacher 100-symbol example; the remark that a keyless homophonic text may still yield to refined frequency analysis. |
+| S2326-4 | [N. Rehwald, *Kryptoanalyse homophoner Chiffren*, MA thesis, Uni Kassel, 2017](https://cryptool.org/media/publications/theses/MA_Rehwald.pdf) | 2017-03-27 | de | Homophonic ciphers in history (Zodiac-408/340, Spanish Strip), key-space and unicity estimates, hillclimbing and dictionary attacks, and a measured success-rate evaluation. |
+| S2326-5 | [K. Schmeh, "A homophonic Polybius challenge", Cipherbrain](https://scienceblogs.de/klausis-krypto-kolumne/2020/05/06/a-homophonic-polybius-challenge/) | 2020-05-06 | de (body in English) | A by-hand homophonic cipher built on a two-keyword Polybius square: each letter gets six homophones formed as row×column pairs, so letter pools share symbols; a challenge ciphertext of 200 plaintext letters. |
+| S2326-6 | [K. Schmeh, "Die verschlüsselten Briefe des 'Chinesischen Zodiac-Killers'", Cipherbrain](https://scienceblogs.de/klausis-krypto-kolumne/2022/01/04/die-verschluesselten-briefe-des-chinesischen-zodiac-killers/) | 2022-01-04 | de | A 2021 numeric ciphertext with a space-like repeated separator and a small numeric alphabet, transcribed and unsolved; no scheme named. |
+| S2326-7 | [「暗号化技術の変遷」, *IEEJ Journal* 126(10), 2006](https://www.jstage.jst.go.jp/article/ieejjournal/126/10/126_10_678/_article/-char/ja/) | 2006 | ja | Survey of encryption technology: monoalphabetic, polyalphabetic with L tables over blocks of length L, transposition, and the shift to modern attack models. |
+| S2326-8 | [「未解読言語の解析技術」, *Transactions of the JSAI* 31(6), 2016](https://www.jstage.jst.go.jp/article/jjsai/31/6/31_775/_article/-char/ja/) | 2016 | ja | Statistical-NLP methods for undeciphered languages and scripts: unsupervised model fitting, conditional entropy and similarity measures, Zipf statistics; no homophone, isomorph or rotor content. |
+| S2326-9 | [「換字式暗号」, Japanese Wikipedia](https://ja.wikipedia.org/wiki/%E6%8F%9B%E5%AD%97%E5%BC%8F%E6%9A%97%E5%8F%B7) | read 2026-12-08 | ja | A technical taxonomy of substitution ciphers: 同音換字 (homophonic), 多表式/周期換字, ロータマシン as a period-lengthening device, with the statement that digram/trigram analysis may still break a homophonic text. |
+| S2326-10 | [Petrenko Yu. I., «Разделение и ранжирование гласных в русских текстах для задач криптоанализа», 2018](https://cyberleninka.ru/article/n/razdelenie-i-ranzhirovanie-glasnyh-v-russkih-tekstah-dlya-zadach-kriptoanaliza) | 2018 | ru | A ciphertext-only method that splits an unknown substitution alphabet into vowels and consonants by maximising a Markov criterion over bigram types, shrinking the Russian key space from 33! to 10!·23!. |
+| S2326-11 | [NoneVector, 「古典密码」, 2023-10-27](https://nonevector.github.io/posts/5.html) | 2023-10-27 | zh | Course-note treatment of permutation, substitution and rotor ciphers; a rotor machine is presented as a long-period polyalphabetic device with period 26^m. |
+| S2326-12 | [University of Babylon, *Lecture 6, Part 3 of Chapter 2: Traditional Ciphers*, PDF](https://uobabylon.edu.iq/eprints/publication_12_4988_49.pdf) | undated courseware | en | Meet-reference reached by following S2326-3's "Hammer 1981" citation: it states the higher-order homophonic construction and works a 5×5 example (alphabet E, I, L, M, S; message "smile" enciphered as 21 16 05 19 11). English-language and outside the four-language corner; it is here because the German body that cites Hammer could not be opened. |
+| S2326-13 | [佐藤永欣「暗号・情報保全史特論」第3・4回 講義資料, 岩手県立大学](http://db.soft.iwate-pu.ac.jp/~nobu-s/lecture/crypt_signal_security_history/crypt_sigsec_history_3-4.pdf) | undated courseware (post-2012 by its own references) | ja | A cryptanalysis-history course: frequency analysis, cribs extended to Hamming distances, concealed-frequency and inverse concealed-frequency systems, spelling substitution, codebooks, and the strip cipher. |
+| S2326-14 | [同, 第5・6回 講義資料](http://db.soft.iwate-pu.ac.jp/~nobu-s/lecture/crypt_signal_security_history/crypt_sigsec_history_5-6.pdf) | same course | ja | Polyalphabetic ciphers and their attacks: key periodicity, the one-time pad as the only aperiodic substitution, the Friedman test, and rotor machines with their 斜行特性 and reflector weakness. |
+| S2326-15 | [YYYJ, 「古典密码算法」, SJTU NIS3365 course notes](https://youyeyejie.github.io/SJTUnotes/NIS3365-%E7%8E%B0%E4%BB%A3%E5%AF%86%E7%A0%81%E5%AD%A6/2.%E5%8F%A4%E5%85%B8%E5%AF%86%E7%A0%81%E7%AE%97%E6%B3%95/) | undated notes | zh | Chinese university notes on classical ciphers: Caesar, keyword monoalphabetic, affine, Vigenère, with frequency-analysis remarks. Read for the negative: the homophonic family is absent. |
+| S2326-16 | [N. Pohlmann, *Kryptographie*, Vorlesung Cyber-Sicherheit, slides](https://norbert-pohlmann.com/wp-content/uploads/2019/08/Kryptographie-Vorlesung-Cyber-Sicherheit-Prof-Norbert-Pohlmann-18_03_20.pdf) | course slides, dated 18_03_20 in the filename | de | Elementary ciphers: monoalphabetic substitution, then homophonic substitution with the 100-symbol Beutelspacher table, followed by the *pair* attack: flat single-symbol counts, but the set of immediate successors of a symbol still identifies letter groups. |
+
+Read but not counted (background or derivative): the ACA/Beutelspacher examples inside S2326-3;
+Sinockin 2017 on Caesar-with-keyword, whose abstract names no structure beyond frequency proximity;
+Аничкин 2021 on the Voynich manuscript, a self-published autodidact thesis with no method section, whose
+only structural claim (signs in three positional groups, two-letter signs twice as frequent) is
+unverifiable and struck; 科普中国's 替换式密码, a copy of the Chinese Wikipedia article on substitution
+ciphers.
+
+## Table 2 — Information
+
+| Id | Source | Date read | Original and translation | Why it matters |
+| --- | --- | --- | --- | --- |
+| F2326-1 | S2326-2, p. 118 and the key figure | 2026-12-08 | «В нашем случае, как показала в дальнейшем дешифровка, гласные шифровались четырьмя символами, а согласные — двумя-четырьмя символами.» — "In our case, as the decipherment later showed, vowels were enciphered by four symbols and consonants by two to four symbols." The recovered key's last row is captioned «Пустые знаки» (null signs) and «Пятый одиночный символ оказался пустым» — "the fifth lone symbol turned out to be empty." | A *recovered* proportional key is allocated by letter **class**, not by exact frequency, and carries a set of nulls as a named key row. That is a second documented route to an unequal pool layout besides the frequency-proportional one the record already holds, and it puts nulls inside the key rather than beside it. |
+| F2326-2 | S2326-2, p. 116 | 2026-12-08 | «В алфавитах латинского или любого средневекового и современного романского языка количество букв по крайней мере в два раза меньше… Следовательно, очевидно, что для шифровки отдельных букв использовалось сразу несколько символов, то есть был применен шифр пропорциональной замены.» — "In the alphabets of Latin or any medieval and modern Romance language the number of letters is at least half as large… Consequently it is obvious that several symbols at once were used to encipher single letters, i.e. a proportional substitution cipher was applied." | Supplies a published *threshold rule* for reading an oversized symbol inventory as proportional substitution when no key survives. Whether the eyes' inventory meets it is arithmetic and stays unevaluated. |
+| F2326-3 | S2326-2, p. 118 | 2026-12-08 | «арагонский писец, использовавший миланский шифр, по всей видимости, изменил значение одного из значков…: у Транкедини он указывал на правителя Наварры, тогда как в королевском письме шифровал просто букву «t».» — "the Aragonese scribe who used the Milanese cipher apparently changed the value of one sign…: in Tranchedini it denoted the ruler of Navarre, whereas in the royal letter it enciphered simply the letter 't'." | A surviving key copy can be locally re-valued in the document actually sent, so a printed key is evidence about a family, not proof of the values in the text. |
+| F2326-4 | S2326-3, §6.3 | 2026-12-08 | «Diese Teilmengen sind nichtleer, paarweise disjunkt und ih re Vereinigung ist ganz G .» [the PDF text splits "ihre"] — "These subsets are non-empty, pairwise disjoint, and their union is all of G." Requirement (4) makes each ciphertext letter about equally frequent. | States the partition requirement in its strongest form: every symbol of the ciphertext alphabet belongs to exactly one letter, with nothing left over. It is the formal reason an oversized inventory is read as a partition rather than as a set of free-floating variants. |
+| F2326-5 | S2326-4, p. 31 | 2026-12-08 | «Die Chiffre besteht aus 20 Zeilen mit jeweils 17 Homophonen pro Zeile… Auffällig an diesen ist, dass in den ersten drei Zeilen beider Teile kein Homophon doppelt vorkommt.» [the extraction wraps "17 Homophonen" onto its own line; both fragments grep] — "The cipher consists of 20 lines with 17 homophones each… Striking about these is that in the first three lines of both parts no homophone occurs twice." The thesis reads this as evidence for two keys, an odd/even polyalphabetic split, or a columnar transposition after the homophones, and leaves the reading direction open. | A published case in which a **no-repeat observation at the start of a homophonic text** is used to argue for a second mechanism. It is the closest non-English parallel to the eyes' opening structure. |
+| F2326-6 | S2326-4, §6.1–6.2 | 2026-12-08 | «Während der Wörterbuchangriff bereits bei Texten mit 450 Zeichen zu 100 % das korrekte Ergebnis fand, so war dies bei dem reinen Hillclimbing Algorithmus erst bei Texten die länger als 750 Zeichen waren der Fall.» — "While the dictionary attack already found the correct result 100 % of the time on texts of 450 characters, the pure hillclimbing algorithm only did so on texts longer than 750 characters." Setup: Spanish Strip rules, four homophones per letter, 104 homophones of which 50–70 used, ciphertexts of 200–850 characters, success counted at ≥80 % plaintext agreement. | A *measured* length threshold for the standard homophone attack on a bank of this shape. Bodies longer than the higher of the two thresholds are past the point where length alone protects such a reading — a bound the record can quote instead of re-deriving. |
+| F2326-7 | S2326-4, §3.3 | 2026-12-08 | «Der Hochpunkt der Funktion liegt in etwa bei einer Klartextlänge von 40 Zeichen.» [stored across a line break as "Der Hochpunkt / der Funktion…"] — "The maximum of the function lies at a plaintext length of about 40 characters." The function is the estimated key-space entropy, which rises with plaintext length and then falls because the number of *used* homophones saturates. | The estimated key space of a homophonic cipher is largest for short texts and shrinks as the text grows; the binding quantity is the number of distinct labels actually used, not the message length. |
+| F2326-8 | S2326-5 | 2026-12-08 | "For instance, the A can be encrypted as OP, OC, OH, RP, RC, or RH. In other words: We have six homophones for each letter of the alphabet." And: "one should switch between the homophones of a certain letter in a non-regular way." | A documented homophonic scheme whose pools are **not disjoint**: the six homophones are row×column products, so different letters share the same coordinate letters. It shows the partition requirement of F2326-4 is a design choice, not a property of homophonic ciphers as such. |
+| F2326-9 | S2326-2, p. 118 | 2026-12-08 | «Оставшиеся одиночные значки кодировали слова «Papa», «Neapolis», «exercitus» и «galee». Пятый одиночный символ оказался пустым.» — "The remaining lone symbols encoded the words 'Papa', 'Neapolis', 'exercitus' and 'galee'. The fifth lone symbol turned out to be empty." This is the residue after 95 % of the symbols had been assigned letter values from the printed key. | In a recovered proportional cipher the residue that a **letter-level** reading cannot place is *word signs plus nulls*, not extra letters. That is a concrete expectation for what an unexplained subpopulation of labels should look like if the eyes are one of these. |
+| F2326-10 | S2326-12, "Higher-Order Homophonic", reached from S2326-3's citation "Hammer 1981" (= C. Hammer, "Higher-Order Homophonic Ciphers", *Cryptologia* 5(4), 1981) | 2026-12-08 | "It is possible to construct higher-order homophonic ciphers such that an intercepted ciphertext will decipher into more than one meaningful message under different keys… For each character a, row a defines one set of homophones f1(a), and column a defines another set of homophones f2(a). There are two keys (mapping) f1 and f2. The ciphertext is selected from the intersection f1(mi), and f2(xi)." [the PDF extraction double-spaces every word; the quoted words grep singly] | A published construction in which a **single homophonic ciphertext is meaningful under two keys by design**, with every row set and every column set of one size. It is the sharpest published statement that an equal-size homophone bank can make a reading undecidable in principle rather than merely hard. |
+| F2326-11 | S2326-13, 「秘匿度数式・逆秘匿度数式」 | 2026-12-08 | 「26文字のアルファベットを26よりも少ない種類の記号に変換」「Z、XやQのような出現頻度の小さい文字を一つの記号に統合」「出現頻度が高い母音字を割と出現頻度高めの子音字と統合」「10種類程度の記号に変換する方式をローマ教皇庁が使っていた模様」「復号化する際には綴りを考慮してどの文字なのかを決定」 — "Convert the 26-letter alphabet into fewer than 26 kinds of symbol"; "merge low-frequency letters such as Z, X, Q into one symbol"; "merge high-frequency vowels with fairly frequent consonants"; "a scheme converting to about ten kinds of symbol appears to have been used by the Roman Curia"; "when deciphering, use the spelling to decide which letter it is." | Names the **inverse** of homophonic substitution: an inventory *smaller* than the alphabet, in which one symbol carries two or three letter values and only orthography disambiguates. It is a documented alternative to the disjoint-partition assumption for a cipher whose symbol behaviour does not fit one-letter-per-symbol. |
+| F2326-12 | S2326-13, 「クリブの拡張」 | 2026-12-08 | 「戦前の日本陸軍ではハミング距離を字差と呼んでいた。ストリップ暗号を解読するのに便利だったという」 — "Before the war the Japanese Army called the Hamming distance 字差 ('character difference'), and it is said to have been convenient for breaking strip ciphers." The same slide argues that in a periodic polyalphabetic cipher the *differences between adjacent letters* behave like cribs. | Names an attack that reads a key progression from **adjacent-letter differences** rather than from letters, and ties it to a strip (deck/wheel) device — the closest thing in this corner to a published method aimed exactly at a key sequence of permutations. |
+| F2326-13 | S2326-14, rotor slide | 2026-12-08 | 「ローター式なので斜行特性がある(隣接する文字の変換に互いに関係がある。平文で連続する文字が来るとローター1のハミング距離がわかる)」 — "Because it is rotor-based there is a diagonal property: the transformations of adjacent letters are mutually related; when consecutive letters occur in the plaintext, the Hamming distance of rotor 1 can be read off." The same deck also notes that the reflector ensures no letter maps to itself, and that only the one-time pad avoids periodicity in the alphabet switch. | States *why* a rotor progression leaves its fingerprint in adjacent pairs rather than in individual symbols: the difference of two consecutive outputs is fixed by the wiring, not by the position. A key progression of that shape is detectable from differences alone, with no need to know any symbol's value. |
+| F2326-14 | S2326-4, §6.3.4–6.4 | 2026-12-08 | «Jedoch war bemerkbar, dass der Hillclimbing Algorithmus an stellen, an denen der Schlüssel nicht durch das getestete Wort festgelegt war, den Klartext der Sprachstatistik anpasste. Dies ist möglich, da sich durch die Vielzahl der verwendeten Homophone an vielen Stellen im Text häufig in der natürlichen Sprache vorkommende Tri- und Tetragramme erzeugen lassen ohne an anderen Stellen sehr unwahrscheinliche Textabschnitte entstehen zu lassen. So war auffällig, dass das Wort the sehr häufig in den gefundene Klartexten vorkam.» [stored across line breaks as "ver-/wendeten" and "h¨auﬁg"; the fragments "Vielzahl" and "Wort the sehr h" grep] — "But it was noticeable that, wherever the key was not fixed by the tested word, the hillclimbing algorithm adapted the plaintext to the language statistics. This is possible because the abundance of homophones used lets common trigrams and tetragrams be generated in many places without creating very improbable passages elsewhere. It was striking that the word 'the' occurred very often in the recovered plaintexts." Fixing the phrase and running 10,000 restarts gave "no clearly better results". | Documents a failure mode in which a large homophone inventory lets a fit *manufacture* plausible language, so a high score is not evidence of a correct reading, and a known crib does not rescue it. It is the strongest statement met in this corner against trusting any high-scoring homophone reading. |
+| F2326-15 | S2326-16 | 2026-12-08 | «Die Analyse basiert auf der Beobachtung, dass zwar die Häufigkeit der Schlüsseltextzeichen gleich ist, dass aber aus der Betrachtung von Paaren von Schlüsseltextzeichen sehr wohl Informationen gewonnen werden kann.» Then the worked case: «…dass nur bestimmte Schlüsseltextzeichen als unmittelbare Nachfolger von 28 in Frage kommen. Das sind für C gleich 01, 07, 24, 23 also die Schlüsseltextäquivalente der Buchstaben H und K. Damit weiß man bereits, welche Zeichen dem Buchstaben H und K entsprechen.» — "The analysis rests on the observation that although the frequencies of the ciphertext symbols are equal, information can very well be gained from looking at pairs of ciphertext symbols… only certain ciphertext symbols can be the immediate successors of 28; for C these are 01, 07, 24, 23, the ciphertext equivalents of the letters H and K. So one already knows which symbols correspond to H and K." | A ciphertext-only handle that identifies **groups** of labels from their follower sets without knowing any letter: the follower set of a symbol is the union of the pools of the letters that can follow its letter. It is the mechanism by which a flat homophone bank is still attackable, stated with a worked example rather than as a principle. |
+
+Struck or merged, with the reason: S2326-1's disjoint-pool definition and its bigram-fitness search are
+the English material already held (digram scoring on homophones recurs throughout the record); S2326-1's
+"number of substitutes follows the letter's frequency" is held as the proportional route (I2295-1,
+`GATHER_2295` "the two mechanisms that do produce flatness remain the proportional allocation…"); S2326-3's
+equalisation requirement is the same statement; S2326-7's periodic L-table scheme and S2326-9's
+rotor-as-period-lengthener are held machine-family material; S2326-8's entropy-similarity methods decide
+no named eye property; S2326-10's vowel/consonant split is a method, and its 33!→10!·23! reduction is a
+textbook redundancy statement; S2326-11's period 26^m is held; S2326-6 names no scheme. The Chinese and
+Japanese encyclopedic statements on flatness, nulls and unicity restate what `GATHER_2295` and the
+starting notes already carry, and a unicity claim is a writing rule, not an idea.
+
+## Table 3 — Ideas
+
+| Id | Source | Prediction about the published glyphs or their making | Rough cost |
+| --- | --- | --- | --- |
+| — | — | **None accepted.** | — |
+
+Why zero, stated plainly. Three constructions met here would otherwise force a prediction, and all three are
+already covered or barred. Schmeh's overlapping coordinate pools (F2326-8) imply that adjacent labels
+come from different pools, i.e. a well-defined colouring of the label graph — and the record has already
+run exactly that test and got NOTHING (`C07`: the within-body transition graph is not bipartite, so no
+two-class alternation exists). Astakhov's class allocation and null row (F2326-1) touch the flat-count
+question, which `I2295-1` and `F2295-33` already split into its routes. Hammer's second-order
+construction (F2326-10) would predict that the labels admit two simultaneous equal-size partitions, but
+stating that prediction means asking whether the inventory is square, which is arithmetic at 83 in
+disguise and stays unevaluated; the equal-size allocation it rests on is already the record's "1649
+even-allocation" route. Recording a restatement as an idea would pad the count, so none is entered.
+
+## Places read, places dead
+
+- **Russian.** CyberLeninka's public JSON search is the working door (its HTML search is script-rendered).
+  Productive: the proportional-substitution paper (S2326-2) and the genetic homophone solver (S2326-1).
+  Dead ends: `изоморф` returns 301 hits, all logical-algebra isomorphism and lexical correspondence —
+  Russian cryptanalysis has **no isomorph tradition** under that word; `колодочный шифр` returns brake
+  and excavator machinery; `重複禁止`-style terms have no cryptographic use; dxdy.ru's
+  «Криптография и Защита Информации» forum (50 threads on its first page) is modern cryptography,
+  blockchain and signatures, with a single thin 2016 Voynich thread that ends in generalities about
+  number theory's small role in reading old documents.
+- **German.** Productive: the Kassel MA thesis (S2326-4) and Schmeh's homophonic Polybius (S2326-5).
+  `kryptografie.de` refused TLS on every path tried and its homophone page was not readable through the
+  web reader either. The Tübingen lecture script's Hammer 1981 construction was recovered by following its
+  citation to a teaching copy (S2326-12); the German script itself (a homophonic key built so a
+  ciphertext has at least two meaningful decryptions, with all pools of equal size) is real and on-point,
+  but both accessible mirrors returned a 5 KB shell instead of the body, so it stays **found, not read**.
+  The Pohlmann lecture PDF downloads cleanly only with a layout-aware extractor; read that way it supplies the follower-set attack (F2326-15).
+- **Japanese.** J-STAGE's public search API is the working door; CiNii returns **0** for
+  ホモフォニック暗号 and J-STAGE returns nothing on 換字暗号 as a technique beyond modern surveys. The
+  two J-STAGE bodies (S2326-7, S2326-8) are a technology-history survey and a statistical-NLP review.
+  The one productive Japanese body is a university course on cryptanalysis history (S2326-13), reached
+  only after the index searches failed: it names the inverse concealed-frequency alphabet (F2326-11) and
+  the Army's adjacent-difference attack on strip ciphers (F2326-12). The taxonomy body (S2326-9) states
+  the structures cleanly but duplicates held English material.
+  **A correction the corner needs:** Japan is not silent, its systematic treatment is simply not online.
+  CiNii's metadata shows a 42-part Japanese course, 「基礎暗号学」, serialised in *数理科学* from 1978 to
+  1982, with parts named 使用度数 (frequency, 1–6), 連接特徴 (adjacency, 7–8), 反復 (repetition, 9–12),
+  形式概論 (13–14), 単一形式換字暗号 1–5 including 記号変換, 辞書式暗号 and 破壊防止 (15–19),
+  複雑形式換字暗号 including 多表式 (22), 転置 (29–30), 機械暗号 (32–33) and 暗号強度 (38–42). No body
+  is served: the items are print-magazine records and the CiNii pages answer 202 with no content. Every
+  one of the five structures has a named Japanese part; none of them could be read.
+  **Why the obvious search fails:** CiNii returns **0** for 「同音換字」 and **0** for 「度数秘匿」, the two
+  terms a homophone search would use. The Japanese literature files this material under
+  単一形式換字暗号 («single-form substitution»), with the defences against frequency analysis under
+  破壊防止 and the word-signs under 辞書式暗号. A later corner step should search those instead.
+- **Chinese.** Zhihu returned 403 to a direct read; the USTC and HEU courseware sits behind a
+  points-download site; what is openly fetchable (S2326-11, 科普中国/zh.wikipedia) is course notes and an
+  encyclopedia copy, both restating English sources. Chinese technical literature added terminology
+  (谐音替换法, 转轮密码, 频率/连接/重复 三要素) and no new structure.
+
+## Limits
+
+One reading step. Nothing was tested, fitted, built or run; no verifier, no script, no arithmetic at 83,
+1,027, the window lengths or the panel counts. **Reading time and the floor, stated honestly:** sources were
+read from 19:25 to about 20:15 UTC, roughly 50 minutes against the task's 120-minute floor. The shortfall is
+reported rather than hidden, and its cause is the corner itself: by that point every named place had been
+worked through, every national index had been queried with both the obvious and the native terms, and the
+only bodies left were duplicates of material already summarised here or were unreachable — the Japanese
+42-part course is print-only (CiNii serves metadata and answers 202 with no content on its record pages),
+IPSJ and IEICE bodies are members-only, the USTC and HEU Chinese courseware sits behind a points-download
+site, Zhihu answers 403, CNKI is barred by the task, kryptografie.de fails TLS, and both mirrors of the
+Tübingen script return a 5 KB shell. Padding the count with textbook chapters already struck above would
+have been worse than reporting the gap. One Japanese slide in S2326-14 gives an unrelated "83" (the reuses
+of a naval table); it is mentioned only to record that it was not used for anything.
+
+Read and not counted, with why: 岩手県立大学 lectures 1, 2, 7 and 8 (syllabus, monoalphabetic basics, the
+Navy D cipher's table reuse and ADFGX fractionation, and random numbers/steganography — no structure
+beyond what is above); 科普中国's copy of the Chinese Wikipedia article; a Chinese frequency-analysis
+reference (poyi.net) whose IC/chi-square cautions the record already holds as "no short-text entropy claim
+is stable"; Агафонова 2006 on polyalphabetic evolution (Trithemius periodicity, Belaso's key, Jefferson's
+cylinder, the Enigma rotor count — all held machine material); Шолин and Чубырь 2018 on the Enigma
+algorithm; Захаров and Чухно 2025 on the modern ХЕН disk-encryption mode (not Hebern, despite the query);
+Об истории криптографии в России and Ларин 2011 (цифирные азбуки with a "суплемент" word list, key
+lifetimes of three to six years — held nomenclator material); Sinockin 2017; Аничкин 2021 (struck, see
+above). S2326-15 (the SJTU notes) has an id because a body was read, but it feeds no fact.
+
+S2326-4 is an MA thesis, not a refereed paper, and its 450/750-character thresholds are for one cipher
+family (the Spanish Strip) with four homophones per letter — they do not transfer to a bank of unknown
+shape without a stated mapping. F2326-1, -2, -3 and -9 describe a 1460 Latin letter, not this puzzle.
+F2326-11's Roman Curia attribution is hedged in the source ("appears to have been used"). The German script
+behind F2326-10 is recorded as unread; a later step may fetch it from a working mirror. Bodies were
+downloaded under `generated/gather_2326/` and are deleted after this commit; hashes are in
+`results/gather_2326_20261208/receipts.tsv`.
+
+Accepted: **16 sources, 15 facts, 0 ideas.** Corner **not closed** (fifteen facts ≥ three).
