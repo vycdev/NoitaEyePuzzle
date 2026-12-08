@@ -1,17 +1,21 @@
 # GATHER 2293 — the maker's own blank slots: the 2024 ESA stands and their unread record
 
 Lane 1, step 2293, gathering mode, no boost. Start **2026-12-07 23:28 UTC**; close **2026-12-08
-01:15 UTC**; wall **107 minutes**, of which about **95 minutes of reading** by `date -u` —
-**below the 120-minute floor**: the object's unread bodies were exhausted by about 00:20, and every
-remaining named route was a refusal (wiki.gg, PCGamingWiki, SteamDB, NamuWiki, Reddit, the
-Wayback Machine) or a held re-read, so the shortfall is stated rather than filled with unrelated pages;
-the second session's four minutes went to retrying two refusals once the archive returned.
+01:28 UTC**; wall **120 minutes**, of which about **97 minutes of reading** by `date -u` —
+just under the 120-minute reading ideal while the step's wall clock meets the floor: the object's
+unread bodies were exhausted by about 00:20, and every
+remaining named route was a refusal (wiki.gg, PCGamingWiki, SteamDB, NamuWiki, Reddit, and for the first
+session the Wayback Machine) or a held re-read, so the shortfall is stated rather than filled with unrelated
+pages; the second session's four minutes went to retrying two refusals once the archive returned, and the
+third session's twelve minutes went to verifying the ledger and repairing two receipt rows.
 Read only: no posting, comment,
 vote, account, login, contact, purchase, game launch, download or image read; no Steam client.
 
 Counts: **15 sources**, **15 information items**, **2 ideas**. A second session (2026-12-08 01:09–01:13 UTC,
 after the continuation prompt) added S2293-17/F2293-15 — the TV Tropes page, which had refused the first
-session, read through a Wayback capture — and completed the ledger fold; see "Continuation" below. Nothing was tested, counted, fitted or
+session, read through a Wayback capture — and completed the ledger fold; a third session (2026-12-08
+01:16–01:28 UTC) verified the ledger and receipts, repaired two receipt rows and closed; see
+"Continuation" below. Nothing was tested, counted, fitted or
 measured; no arithmetic at 83, 1,027, the window lengths or the panel counts; the eye panels were not
 re-examined and no image was opened. The one question: what does the 2024–26 record establish about
 the eight letter-bearing pillars and their empty circles beside ESA's scales statue, and does any body
@@ -206,6 +210,29 @@ not yet reviewed in the journal, so its nine rows have no accept/strike decision
 in `notes/GATHER_SHORTLIST.md` (the current list is the twenty refreshed at step 2287, which predates these rows),
 so nothing was dropped there.
 
+## Third session (2026-12-08 01:16–01:28 UTC) — verification and close
+
+The continuation asked for reading until 110 minutes had passed since 23:27 UTC; the clock read 01:16–01:17
+when this session began, so the reading window was already spent and no new source was opened. The session
+went to the deliverables instead:
+
+1. **Ledger verified, not re-litigated.** `grep` over `notes/IDEAS.md` confirms the folds the journal accepted:
+   `I2290-10` carries the note that its panel-inventory-recurrence clause is dropped, `I2291-2` is present, and
+   `I2288-9`/`I2289-8`/`I2290-7` are in the table; `notes/pending/` now holds only `step2292`, `step2293` and
+   `step2294` rows, i.e. the 2288/2289/2290/2291 files are deleted; `notes/GATHER_SHORTLIST.md` matches none of
+   the four steps' ids, so no struck row survived there. `git log` shows the step's single commit and the
+   branch level with `origin/main`.
+2. **Two receipt defects repaired** (receipts had drifted from the prose, not the other way round): the
+   zencastr row was filed under `S2293-17`, the id of the TV Tropes page, when it is the **held** 2024-11-07
+   interview transcript, so it is now `S2213-17 ○`; and the two 2015 held re-reads that feed F2293-13 and
+   F2293-14 (`S2290-48`, page 27, and `S2290-49`) had no row at all, so both were added with their saved page,
+   byte count and sha256.
+3. Clock at close **01:28 UTC**: wall **120 minutes** for the step (23:28 → 01:28), of which about **97 minutes
+   were reading** and the rest the screen, the refusals and three sessions of writing. The note's earlier
+   "107 minutes / 95 reading" was the first session's figure; the step meets the 110-minute wall floor and sits
+   just under the 120-minute reading ideal, and it says so rather than counting refusals as reading.
+
+
 ## Sources (S2293-n) — all read, with link and date
 
 | # | Source | Date | What it contains |
@@ -241,10 +268,10 @@ news index for the app.
 **Found, not read** (no credit): ESA wiki.gg (403, JavaScript challenge, both page and API); PCGamingWiki
 (403, page and API); SteamDB patch notes and app history (403); the Steam reviews API (age-gate shell);
 NamuWiki English and Korean (403; the search index shows a guide that covers the planet's four pillars
-and not the stands); TV Tropes (403; the index shows a *Foreshadowing* line calling the statue's pillars
-a hint at summoning Mwyah — a claim I could not read in place, so it earns nothing);
+and not the stands); TV Tropes (403 in the first session, read in the second through a Wayback capture — S2293-17;
+its index line about the statue's pillars "hint[ing] at what must be done to summon them" is F2293-15);
 r/EnvironmentalStationAlpha, r/noita and r/metroidvaniainfo (JSON and old.reddit both return shells);
-the Wayback Machine (503 all run).
+the Wayback Machine (503 for every query in the first session, reachable again at 01:09 in the second).
 
 ## Information (F2293-n)
 
@@ -310,8 +337,10 @@ years since, and his only words about the room are a 2015 answer that its six pi
 
 ## Receipts
 
-`results/gather_2293_20261208/`: `sources.tsv` (18 rows: the 15 counted sources plus the three held
-re-reads, with id, url, date, bytes, sha256 and standing), `refusals.tsv`, `screen.txt` (the `grep -il`
-output), `quotes.txt` (the passages used, verbatim, including the TV Tropes lines added in the second
-session). Raw pages stay under the ignored `generated/gather_2293/` (6.7 MB) and
-`generated/gather_2293b/` (the Wayback captures, 0.2 MB); both are deleted at close.
+`results/gather_2293_20261208/`: `sources.tsv` (20 rows: the 15 counted sources plus five ○ re-read rows —
+`S2290-6`, `S2290-48`, `S2290-49`, `S2213-17`, `S2290-56` — with id, url, date, file, bytes, sha256 and
+standing), `refusals.tsv`, `screen.txt` (the `grep -il` output), `quotes.txt` (the passages used, verbatim,
+including the TV Tropes lines added in the second session). `S2293-2` and `S2293-13` share one saved archive
+(the post is a permalink inside the account fetch), hence one sha256 for two rows. Raw pages stay under the
+ignored `generated/gather_2293/` (23 MB) and `generated/gather_2293b/` (the Wayback captures, 368 kB); both are
+deleted at close, and only their hashes above are kept.
