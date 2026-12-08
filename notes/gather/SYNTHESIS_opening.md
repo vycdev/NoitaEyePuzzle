@@ -733,6 +733,13 @@ an order, W2 before E2), so the head's content demonstrably constrains the arran
 candidate order, not a test we can run. The range is now closed, and with it the note's oldest caveat — "the early
 F-rows were compared only by keyword" — is narrowed to the 2161–2302 span the pass-6 screen covered.
 
+**A coverage defect found and repaired.** Matching every id in `source_rows.tsv` against `merged_claims.tsv` found
+seven rows listed but never merged — `F2229-15`, `F2274-66`, `F2275-17`, `F2291-2`, `F2291-26`, `F2296-24` and
+`I2266-14` — each cited in this note's prose and in no claim row. They are now merged into M6, M14, M15, M11 and
+M13, and three pass-8 rows merged in prose only (`I2259-19`, `F2259-1`, `F2259-2`) were added the same way. Eight
+rows stay unmerged by design: two method rows, one ranked crib test, one row belonging to 2304's property, one
+limit row and three planner rows (`coverage_check_pass8.tsv`).
+
 ## Stage 9 — limits of this synthesis
 
 This is a merge of our own record, not new evidence: it inherits every conditional in the rows it merges. The
