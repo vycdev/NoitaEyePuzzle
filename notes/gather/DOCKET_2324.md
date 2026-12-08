@@ -300,6 +300,27 @@ UTC, so the lane's not-yet-visited backlog is not due here. Counts stay **0 sour
 items / 0 ideas**; the two-row idea test still fails. `python scripts/check_artifact_budget.py` passes on
 this commit's staged files.
 
+## Continuation check 7, 19:18 UTC
+
+`date -u` 19:18:07; local `HEAD` `7bc252e23`, `origin/main` `bc3dde92d` (other lanes ahead, so this
+continuation rebases before pushing). Working tree clean apart from this entry. Re-confirmed at the tip
+by one pass each, not by reading any receipt back into itself: the four action classes of 2320's
+receipt still split **11 update / 23 keep / 2 unresolved / 2 not a ledger idea / 2 strike** over 40
+data rows (`awk` over its `action` column, first word); `docket_final.tsv` is **43 rows, 12 columns**;
+the applied docket is byte-identical to the edit (sha256 `dd387a3b…`); the three primary receipts still
+hash `0b401f45…` / `adbdf205…` / `2616b311…`. Nothing was re-run, re-edited, fitted or fetched.
+
+The continuation again asks for new sources read to the 110-minute mark. That does not apply here and
+is declined on three grounds recorded rather than assumed: the step fixes its own output at **0
+sources, 0 information items, 0 ideas** and says an early close is correct once the edit, receipts and
+audit are committed; the two named unread places are the two the task forbids (`notes/gather/
+MENUS_2321.md`, `notes/IDEAS.md`); and `~/eyeloop/RESEARCH_STATE.md:54` (19:05 UTC, seventh pass)
+records "record steps are over", with the docket frozen as 2324 leaves it and lane 2's next delta sweep
+"not before 2026-12-11 05:30 UTC" (line 60). The lane's not-yet-visited backlog is therefore not due,
+and reading it now would contradict both the step's scope and the orchestration record. Counts stand at
+**0 / 0 / 0**; the two-row idea test still fails, because a struck pooling audit and a struck
+no-double filter read together predict nothing about the published glyphs.
+
 ## Files
 
 - `notes/gather/TEST_DOCKET_20261208.md` — 17 table cells, 4 count sentences, 2 clauses, 1 sitting
