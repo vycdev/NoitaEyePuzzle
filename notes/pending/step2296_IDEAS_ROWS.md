@@ -31,3 +31,6 @@ material exists, not to open a new field.
   shared head a formula.* Read in the 2026 "Below the Surface" posts ("lore text scattered about", terminals carried
   into ESA 2), but it is the fixed-table-entry prediction of I2292-1 with a delivery habit attached, and it adds no
   test of its own. Restatement, not an idea.
+- *A hidden layer built to his written doctrine (ESA's post-release ARG essay) has a deliberately discoverable entry,
+  so the panels' entry is a reachable in-game object.* Predicts a maker's placement, not a glyph property; the
+  placement record is the console trace line (2211). Route note, not an idea.

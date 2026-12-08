@@ -17,10 +17,11 @@ bug, and in the port's lead-up threads the maker answers technical questions whi
 secrets and more endgame content" goes unanswered. I also swept the game's whole official record, 28 release-note
 entries and 58 maker announcements, and read the makers' whole posting archives rather than their newest pages —
 1,288 posts on four Mastodon accounts back to 2022, 788 items on five Bluesky feeds back to 2023, the 677
-descriptions the makers wrote for their own pictures, and the two 2026 posts about the older games that fed the
-stations game and its sequel — and none of it writes "eye", "glyph", "cipher" or "alphabet": the official vocabulary
-for hidden content is secret, hidden area and puzzle room, the only text fix concerns tablets and books, and the only
-cipher any maker mentions is his own diary. So the record gains no maker-side statement about the first glyph (label
+descriptions the makers wrote for their own pictures, the two 2026 posts about the older games that fed the stations
+game and its sequel, and a hundred and three of the maker's own development posts about that game — and none of it
+writes "eye", "glyph", "cipher" or "alphabet": the official vocabulary for hidden content is secret, hidden area and
+puzzle room, the only text fix concerns tablets and books, the only cipher any maker mentions is his own diary, and
+the maker who shipped an invented script never wrote about it in three years of weekly posts. So the record gains no maker-side statement about the first glyph (label
 66), its splits, the 83-label set or the East/West sets, nothing readable appeared, and the next useful step in this
 lane is to run this same short delta again once new material exists rather than open a new field here.
 

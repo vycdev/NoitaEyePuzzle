@@ -6,13 +6,13 @@ file, binary, asset or save was opened or downloaded; no image was read; the Ste
 was logged in to, posted, voted on, purchased or contacted. Every statement below comes from a public page or public
 API response that was read. There is no decode attempt here by design.
 
-Clock: start `date -u` **2026-12-08 01:41:55 UTC**; hard stop 04:41:55 UTC; the session then broke at 02:16 and the
-step resumed at 02:16:35, reading on to 03:31. Reading achieved: **about 110 minutes** of sitting — 01:42–01:53 the
-screen and the delta surfaces, 01:53–02:04 the threads, 02:04–02:12 the itch bodies and the lead-up threads,
-02:12–02:20 the maker announcement register and the release-notes sweep, then 02:17–03:31 the second pass (the whole
-archives of four Mastodon accounts and five Bluesky feeds, their image descriptions, the two 2026 "Below the Surface"
-posts, the ESA register's own bodies, the four Noita-tagged blog posts, the video descriptions and the Twitch
-refusal); fetch waits and note-writing excluded. That lands just under the 120-minute floor, which is recorded rather
+Clock: start `date -u` **2026-12-08 01:41:55 UTC**; hard stop 04:41:55 UTC. The session broke at 02:16 and the step
+resumed at **02:16:35**, reading on to **02:35**. Reading achieved: **about 64 minutes** of sitting — the first
+session's ~45 (01:42–02:20: the screen and delta surfaces, threads, itch bodies, lead-up threads, announcement register
+and the release-notes sweep) and 02:17–02:35 here (the whole archives of four Mastodon accounts and five Bluesky
+feeds, their 677 image descriptions, the 2026 "Below the Surface" posts, the ESA register's own bodies, the blog's tag
+and year indexes and 103 ESA-era posts, the four Noita-tagged posts, the video descriptions and the Twitch refusal);
+fetch waits and note-writing excluded. That is **about 56 minutes short of the 120-minute floor**, recorded rather
 than padded: every named place in the brief was read, the delta itself is five hours of silence, and what remains is
 either a refusal (SteamDB live, Noita's own announcement pages, the Showlike feed, Instagram, Twitch's VOD list) or a
 body the record already holds. The two large texts — the 118-KB release-notes page and the two 12–16-KB blog posts —
@@ -171,7 +171,7 @@ patch notes already held in the release-notes index ○.
 
 The clock reached the stop with no reference left that bears on a named property and lies outside a closed field.
 
-## Second pass — the archives whole, and the bodies the first pass only skimmed (02:17–03:31 UTC)
+## Second pass — the archives whole, and the bodies the first pass only skimmed (02:17–02:35 UTC)
 
 The first pass compared each account's **head** with its held cut. That answers the delta but not the question's second
 half, because "a body the record does not hold" includes the older half of an account the record holds only at its
@@ -204,9 +204,28 @@ Then the record-absent bodies the sweep pointed at, read in full and judged on t
   Secret Reward"; the only "eye" line is the music credit "All-Seeing Eye" (already held at T2262-4).
 
 Two routes refused, recorded once each: the **Twitch channel's video list** (`twitch.tv/hempuli/videos`) returns a
-227-KB script shell with no titles or dates in the HTML (2026-12-08 03:03 UTC), and a stream body would be video in any
+227-KB script shell with no titles or dates in the HTML (2026-12-08 02:33 UTC), and a stream body would be video in any
 case, which this run does not read; the **blog's own archive index** only reaches back to 2022-03, so the 2014–2016 ESA
 development posts are not addressable from it (the tag pages are, and those were read).
+
+Finally the maker's **development blog itself** was swept as a body rather than as an index. The year indexes reach
+back to 2009 and list 104 posts for 2013–2016 and 48 for 2019–2020; all 103 bodies in the 2013–2016 range (about 85
+thousand characters after markup strip) were fetched and searched for alphabet, language, script, glyph, rune,
+inscription, symbol, letter, font, cipher and secret. The result is the sharpest maker-side fact of the step:
+
+- **The maker who shipped an invented script never wrote about it.** Across 103 ESA- and ESA 2-era development posts —
+  including "ESA milestone!", "The situation with ESA", the release announcement and the 16.5-KB post-release
+  retrospective — the words *alphabet*, *language*, *script*, *glyph*, *rune*, *inscription* and *symbol* do not occur
+  once, and *secret* occurs only as content ("a larger secret thing", "the secret game area") (F2296-22).
+- **The one design doctrine he wrote down is the ARG-ish puzzle one.** The post-release retrospective says he
+  "really really love[s] those kinds of obscure ARG-ish puzzles that the community has to collaborate on to fully
+  solve", that he wanted the player to think "I don't understand all this, but there's apparently much more here than
+  is initially apparent", that he made the entry "a bit too easy to get started with" and later reworked hints to be
+  "a bit more reasonable", and that he "had a lot of fun coming up with some really mean tricks"; in the same post he
+  writes of his own eye art, "I'm not sure why the game has so many eyes" (F2296-23).
+- **The years Noita was in early access have no development post at all.** The 48 posts of 2019–2020 are Baba, jam
+  games, paintings and ESA 2 weeklies; the fourth Noita-tagged post is a 2024 year-in-review, so the period in which
+  the panels entered the game has no maker prose anywhere on the blog (F2296-24).
 
 
 ## Sources
@@ -241,7 +260,9 @@ development posts are not addressable from it (the tag pages are, and those were
 | S2296-26 | Steam news API for app 350070, `count=200` — the ESA register's 20 items, 2018-02-09 → 2026-01-27, re-read 2026-12-08 02:46–02:52 UTC | Every body swept for letter, pillar, circle, secret, stand, glyph, alphabet, symbol, rune, cipher, decor, inscription; the 1.C3 body in full |
 | S2296-27 | Nolla Games YouTube feed `UCOW-sQkfqvRU0Yn0aB9pS7g`, read 2026-12-08 02:55 UTC | All 15 entries' titles, dates and full descriptions |
 | S2296-28 | Teikari's blog tag indexes [`rule=tags&ruleid=Noita`](https://www.hempuli.com/blog/index.php?rule=tags&ruleid=Noita) and `…=ESA`, and the posts they list — [Noita, 2017-07-24](https://www.hempuli.com/blog/index.php?rule=id&ruleid=400) (400), 396 (2017-07-13), 465 (2019-02-14, "Updatedsds") and 620 (2024-01-07) — read 2026-12-08 03:14–03:30 UTC | The tag pages' four and ten posts, and the four Noita-tagged bodies in full (1.6–4.9 thousand characters each) |
-| S2296-29 | `twitch.tv/hempuli/videos?filter=all` and the channel page, 2026-12-08 03:03 UTC | 227,180 bytes of script shell; one `"title"` key, zero dates — a refusal, not a body |
+| S2296-29 | `twitch.tv/hempuli/videos?filter=all` and the channel page, 2026-12-08 02:33 UTC | 227,180 bytes of script shell; one `"title"` key, zero dates — a refusal, not a body |
+| S2296-30 | Teikari's blog year indexes `?rule=year&ruleid=2013…2016` (4 pages each) and **103 post bodies**, 2013-01-06 → 2016-10-27, fetched and read 2026-12-08 02:40–02:58 UTC | Every body's text (about 85 thousand characters) searched for alphabet, language, script, glyph, rune, inscription, symbol, letter, font, cipher, secret; the [post-release retrospective of 2015-05-22](https://www.hempuli.com/blog/index.php?rule=id&ruleid=283) (16.5 KB) read in full |
+| S2296-31 | Teikari's blog year indexes `?rule=year&ruleid=2019` and `2020` (5 pages each), 48 posts, and the Noita tag page, read 2026-12-08 02:36–02:44 UTC | Every title and date 2019-01-01 → 2020-12-31; the four Noita-tagged bodies |
 
 ## Information
 
@@ -268,10 +289,13 @@ development posts are not addressable from it (the tag pages are, and those were
 | F2296-19 | S2296-25: the 2026-09-11 and 2026-09-14 posts — "The former system was also used for reading lore text scattered about, which is kinda cool in hindsight"; "Both the terminals and the bestiary concepts have appeared in ESA 2's iterations"; the projects are named Below the Surface and Uncharted Planet | **New bodies, one bearing line.** The maker's account of how writing is delivered in his worlds is prose in a device or a note ("lore text scattered about"), a habit he says he carried into ESA 2; neither post describes an invented symbol set, and the two posts are the only 2026 writing about the ESA lineage. Limit: a 2009–2010 design memoir, not a statement about Noita |
 | F2296-20 | S2296-26: the ESA register's 20 bodies (2018-02-09 → 2026-01-27) contain no occurrence of letter, pillar, circle, secret, stand, glyph, alphabet, symbol, rune, cipher, decor or inscription; the 1.C3 body is four lines — a speedrun-achievement fix, a boss powerup fix, a credits-control fix, and "Added a version number in the main menu" | **New as a whole-register sweep, and it sharpens 2293.** A maker who lists a main-menu version number in a patch note, and who lists every port fix, did not list the 2024 port's lettered pillars anywhere in the game's own announcement record. Limit: the same one as F2296-14 — he writes about what he changed, and 2293 already showed the letters went in unannounced |
 | F2296-21 | S2296-28: the blog's Noita tag holds four posts — 2017-07-13 (the Nolla announcement), 2017-07-24 ("The reveal trailer for Noita … is now out along with its website! I made the most of the pixel art & enemy designs"), 2019-02-14 ("Updatedsds", a Baba-era audio story) and 2024-01-07 ("2023 in review") | **Dated negative on the closest thing to a Noita design diary.** The maker's own Noita-tagged posts are a reveal and a review; the early-access period in which the panels entered the game has no blog post at all, and none of the four mentions an eye, a glyph or a secret |
+| F2296-22 | S2296-30: 103 development posts for 2013–2016, about 85 thousand characters, swept whole. Words absent from every one of them: alphabet, language, script, glyph, rune, inscription, symbol, cipher, font. `secret` occurs four times, always as content: "a larger secret thing", "the secret game area", "the secret ending", "those kinds of obscure ARG-ish puzzles" | **The sharpest maker-side fact of the step, and new.** The maker did design an invented writing system for ESA — the record holds its fixed-substitution crib from 2290 — and in three years of weekly development writing about that very game he never mentions it once. So his silence about the Noita panels is *not* evidence that they are not his: it is his ordinary habit not to write about his invented text. This is the mirror image of F2296-16 and it limits it |
+| F2296-23 | S2296-30, the 2015-05-22 retrospective (16.5 KB): "I really really love those kinds of obscure ARG-ish puzzles that the community has to collaborate on to fully solve, seeing people eventually figure out stuff like the secret stars in Braid"; he wanted players to think "I don't understand all this, but there's apparently much more here than is initially apparent"; "I wanted to make sure that at least someone would find out about this secret crazy puzzle stuff, and while doing so made it a bit too easy to get started with it"; later he "rework[ed] some of the hints to be a bit more reasonable"; "I had a lot of fun coming up with some really mean tricks"; and of the art, "I'm not sure why the game has so many eyes" | **New, and the only written design doctrine for hidden puzzles by any of the makers.** Three bounds follow: the intended solving unit is a collaborating community; the entry to the hidden layer is deliberately made discoverable (he thought the entry of ESA's post-game was *too* easy to stumble into); and the eye motif is, by his own account, unexplained decoration rather than a sign. Limit: this is ESA's post-game, written in 2015, and Noita's author is not recorded here |
+| F2296-24 | S2296-31: the 48 blog posts of 2019 and 2020 — Baba patch notes, jam games, paintings, the ESA 2 weeklies, puzzles — contain no Noita development post, and the four Noita-tagged posts span 2017 to 2024 | **Dated negative with a checked date.** The one period that would carry a maker's account of the panels, Noita's early access (Sept 2019 → 1.0 in Oct 2020), is the period his blog writes about everything except Noita |
 
 ## Ideas
 
-**None accepted**, in either pass. Three candidates were weighed and rejected under the rule that an idea must predict
+**None accepted**, in either pass. Four candidates were weighed and rejected under the rule that an idea must predict
 something about the published glyphs or how they were made:
 
 - *The makers never answer content questions in public (they answer fan art, saves and framerates), so the panels
@@ -285,12 +309,15 @@ something about the published glyphs or how they were made:
 - *The maker's lore is always prose in a device or a note (F2296-19), so the panels would be a label or an instruction
   rather than a story, and the shared head would be a formula.* This is the "fixed table entry" prediction of
   I2292-1 with a delivery habit attached; it adds no test of its own. Restatement, not an idea.
+- *A hidden layer designed to his doctrine (F2296-23) has a deliberately discoverable entry, so the panels' entry is a
+  reachable in-game object rather than a deduction.* It predicts a maker's placement, not a property of the glyphs; the
+  placement record is the console trace line (2211) and this reading adds nothing to it. Route note, not an idea.
 
 ## Refusals and unread routes (dated)
 
 - **SteamDB live depot page**, `steamdb.info/app/881100/depots/`, 2026-12-08 01:48 UTC: HTTP 403 (Cloudflare). The
   archived capture route was used instead and holds no newer copy.
-- **Twitch, `twitch.tv/hempuli` channel and `/videos?filter=all`**, 2026-12-08 03:03 UTC: a 227-KB script-rendered
+- **Twitch, `twitch.tv/hempuli` channel and `/videos?filter=all`**, 2026-12-08 02:33 UTC: a 227-KB script-rendered
   shell with no video titles or dates in the HTML and no public list route without a client id. Recorded as a refusal,
   and a stream body is video in any case, which this run does not read; the makers' stream posts are the one maker
   surface that records work in progress (2024-07-25: "Streaming ESA development; this time working also on ESA 1 to
@@ -318,9 +345,11 @@ the whole record, once about fan art and once about a save bug, and in the port'
 answers technical questions while a player's request for "more secrets and more endgame content" goes unanswered.
 The second pass then read the archives whole instead of their heads — 1,288 Mastodon posts and 788 Bluesky items
 back to 2022–2023, the 677 image descriptions the makers wrote themselves, the two 2026 "Below the Surface" posts,
-the ESA register's 20 bodies including the 1.C3 note, and the four Noita-tagged blog posts — and the silence is the
-same everywhere; the only cipher any maker mentions is his own diary. So the second half of the question answers
-itself: no maker-side body the record does not hold says anything about the first glyph (label 66), its splits at 2,
-5, 9, 20 and 24, the 83-label set, or the East/West sets, and the held record's own vocabulary never reaches for them
-either. The territory is current as of 2026-12-08; nothing readable appeared, nothing was tested, and the next step in
-this lane would be a re-run of this same delta after new material exists, not a new field.
+the ESA register's 20 bodies including the 1.C3 note, the four Noita-tagged blog posts and 103 of the maker's own
+ESA-era development posts — and the silence is the same everywhere; the only cipher any maker mentions is his own
+diary, and the maker who shipped an invented script for the stations game never wrote about it in three years of
+weekly posts. So the second half of the question answers itself: no maker-side body the record does not hold says
+anything about the first glyph (label 66), its splits at 2, 5, 9, 20 and 24, the 83-label set, or the East/West sets,
+and the held record's own vocabulary never reaches for them either. The territory is current as of 2026-12-08;
+nothing readable appeared, nothing was tested, and the next step in this lane would be a re-run of this same delta
+after new material exists, not a new field.

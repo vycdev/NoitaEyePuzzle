@@ -12,16 +12,15 @@ Compact receipts for `notes/gather/GATHER_2296.md`. Bulk downloads stay in the i
 | Stage 3 threads (port thread 7 pages, 1.C3, blog post, itch) | 2026-12-08 01:47–02:04 |
 | Stage 3/4 extension (38 itch devlog posts, Noita itch page, two lead-up Steam threads) | 2026-12-08 01:51–02:06 |
 | Stage 5 references and full-text thread pass | 2026-12-08 02:06–02:20 |
-| Session break / resume | 02:16 — the step's first session ended; the continuation resumed at 02:16:35 |
-| Second pass, Mastodon archives (four accounts, 1,288 statuses) | 02:17–02:26 |
-| Second pass, Bluesky archives (five feeds, 788 items) | 02:27–02:34 |
-| Second pass, the 2026 "Below the Surface" posts and the ESA register bodies | 02:40–02:57 |
-| Second pass, Nolla YouTube descriptions | 02:55 |
-| Second pass, Twitch refusal | 03:03 |
-| Second pass, image-description sweep (311 + 366) | 03:06–03:09 |
-| Second pass, blog tag indexes and the four Noita-tagged posts | 03:14–03:30 |
-| Reading stop (110 minutes by `date -u`) | 2026-12-08 03:31 |
-| Note, ledger, checks, commit | 2026-12-08 03:31– |
+| Session break / resume | 02:16 — first session ended; continuation resumed at 02:16:35 |
+| Second pass, Mastodon archives (four accounts, 1,288 statuses) | 02:17–02:20 |
+| Second pass, Bluesky archives (five feeds, 788 items) | 02:20–02:22 |
+| Second pass, the two 2026 "Below the Surface" posts, the tag pages and the four Noita-tagged posts | 02:22–02:25 |
+| Second pass, the ESA register bodies; image-description sweep (311 + 366) | 02:25–02:27 |
+| Second pass, 103 ESA-era blog bodies (2013–2016) and the 2015 post-release retrospective | 02:27–02:34 |
+| Second pass, Nolla YouTube descriptions; Twitch refused | 02:34–02:35 |
+| Reading stop (`date -u` 02:35; about 64 minutes total, ~56 short of the floor) | 2026-12-08 02:35 |
+| Note, ledger, checks, commit | 2026-12-08 02:35– |
 
 Reading sits are in the note's header; the note-writing sits are excluded from the reading figure.
 
@@ -104,6 +103,11 @@ parsers `parse_steam_thread.py`/`parse_itch.py` with their text outputs. Total w
 Bodies read in the second pass: blog 684, 685 (2026-09-11/14); blog 400, 465, 620 and the Noita tag's fourth post
 (2017-07-13); the ESA register's 20 bodies (1.C3 = four fixes incl. "Added a version number in the main menu"); Nolla
 YouTube 15 descriptions. Refusal: Twitch channel/VOD list (script shell, 227,180 bytes, one `"title"` key, zero dates).
+
+The blog sweep: 104 posts listed for 2013–2016 via `?rule=year&ruleid=<year>&page=<n>`; 103 bodies fetched and
+stripped (`post_<id>.txt`), about 85 thousand characters; searches for alphabet, language, script, glyph, rune,
+inscription, symbol, letter, font, cipher, secret, code, reading — only `secret` (content), `code` (MMF2 / Lua) and
+`reading` occur. 48 posts listed for 2019–2020; the Noita tag lists four.
 
 Downloads: `generated/gather_2296/` gained `hempuli_statuses.jsonl`, `olli_harjola_statuses.jsonl`,
 `petripurho_statuses.jsonl`, `mp2games_statuses.jsonl`, `bsky_*.jsonl`, `blog_400/465/620/684/685.html`,
