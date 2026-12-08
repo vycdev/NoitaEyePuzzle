@@ -361,6 +361,50 @@ step's own rule ("stop when the sheet and its receipts are committed"), having r
 
 No category, test, cost or count changed in this session.
 
+### Continuation log (same step, seventh session)
+
+Clock at resumption: 2026-12-08 14:28 UTC. One source existed that the fifth and sixth sessions
+could not have read, because it was posted after them: the journal's `## Iteration 2312 result`
+entry, written at 14:12 UTC. It was read (that entry only; the 2312 note and receipts stay excluded by
+this step's rule, and step 2315 is named by number, since it has no result entry). It changes no
+category, test or cost, and it corroborates two lines this sheet already carries:
+
+- **L6 / M15 (row 7).** 2312 lists the sixteen strike verdicts it repaired, one of them `I2230-2` —
+  the second of the two rows the 2306 audit struck and the row this sheet names as the entry's
+  supporting row. `I2230-2`'s cell in the ledger still reads "**Struck** (`## Iteration 2230
+  result`): is struck as already covered; UNTESTED (gathering)", while `notes/gather/SPEC_2309_twoclass.md`
+  finds that strike's reason void for the companion row `I2228-3` (C07 ran on the adjacency graph,
+  not the aligned pairs) and gives the pair its test. That tension between a repaired ledger cell
+  and the 2309 specification is the debt the journal assigns to the 2315 fold, which carries the two
+  2309 rulings; it is a pointer, not a status change, and M15/L6 stays **(d)** at
+  `notes/gather/SPEC_2309_twoclass.md`.
+- **L4 (row 14).** 2312 names `I2278-3` as the case where a row "certified live while its section
+  struck it", and its fold gate now files that row struck. This sheet's L4 line already reads both
+  of the entry's cheap tests as struck, so the repair agrees with it. `notes/IDEAS.md` line 612 still
+  prints the 2281-fold strike verbatim ("the type-diversity test is **void at a two-glyph head**"),
+  which is the section 2312 is describing.
+
+- **State and the reading list.** `~/eyeloop/RESEARCH_STATE.md` (14:15 UTC) still shows this lane's
+  "Not yet visited" list empty, the next delta sweep not due before 2026-12-11 06:58 UTC, and 2313
+  itself as in flight with no result entry. So order 2 and order 3 of the continuation's list hold
+  nothing unread, and the only new source was the 2312 entry above.
+- **Information.** (i) 2312 re-derived its own counts from the committed receipts (121 blind-spot
+  rows splitting 82/16/5/18) and repaired 46 cells cell-only, with no row added or deleted; none of
+  the seventeen entries is a blind-spot row, so no entry's evidence moved. (ii) The fourteen
+  `I2239-*` Result cells still `gathering; unrun` are named; none is a source row here. (iii)
+  `I2309-1` and `I2309-2` remain unfolded in `notes/pending/step2309_IDEAS_ROWS.md`, which is 2315's
+  work and does not touch M15/L6's pointer.
+- **Ideas.** None admitted; the counts stay **0 sources, 0 information items, 0 idea rows**. 2312 is
+  ledger bookkeeping, not a statement about the glyphs, and no two accepted rows read through it force
+  a new prediction about them.
+
+Re-ran the sheet's own checks after the edit: `unsettled_audit.tsv` 17 data rows with 17 distinct
+`key` values and both `L6` spellings (`2303-L6-M15`, `2305-L6`); `proposed_tests.tsv` 6 data rows;
+`docket_overlap.tsv` 27 data rows; the entry, kind, source-row and why cells `diff` clean against
+`results/gather_2307_20261208/unsettled.tsv`; the category tally 6 (a), 2 (b), 5 (c), 4 (d); the
+seventeen one-hit phrases still one hit each. Closed early under the step's own rule, having added the
+one source that was new.
+
 ## Limits
 
 This is a docket of designs. No test was run, no null was drawn, no count was taken and no cell was
