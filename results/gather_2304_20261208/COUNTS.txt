@@ -1,22 +1,32 @@
 step 2304, lane 2, synthesis of the no-adjacent-repeat rule and the 83 trigram labels
 clock: start 2026-12-08 07:57:55 UTC (first session); continuation 08:12 UTC (second session);
-continuation 08:31 UTC (third session), note closed 08:57 UTC
-sessions: three (the first two ended early after committing the note and seven receipts)
+continuation 08:31 UTC (third session); fourth sitting 08:50 UTC, note closed 09:47 UTC
+sessions: four (the first two ended early after committing the note and seven receipts; the fourth
+  re-derived the earlier sessions' own bookkeeping claims instead of screening again)
 gather notes screened: 142 (GATHER_2161 .. GATHER_2302), Information and Ideas tables only, twice
 EYE_FACTS: all 189 numbered facts grepped directly in the third session (the earlier passes had taken
   the file at second hand through gather quotations); 10 facts matching the property were not yet rows
 source rows: 149 (70 no-repeat, 61 labels, 13 both, 5 neither)
   the third session added FACT45, FACT46, FACT66, FACT79, FACT80, FACT98, FACT132, FACT164, FACT168,
   FACT169 - 4 no-repeat, 3 labels, 3 both - marked "Third session"
-merged claims: 30 (M1-M30); contradictions: 16 (C1-C16); limits: 17 (L1-L17); tests ranked: 32
-new ideas: 7 (I2304-1 .. I2304-7, the last two from the third session)
-the third session's rows name no new property test, only practice-panel conventions (FACT80,
-  FACT164), so the ranking stays at 32; it lowered rank 6's plausibility on FACT98 (C14)
+merged claims: 33 (M1-M33; M31-M33 from the fourth sitting); contradictions: 17 (C1-C17);
+  limits: 18 (L1-L18); tests ranked: 32
+new ideas: 8 (I2304-1 .. I2304-8); I2304-2 corrected in the fourth sitting (a repeated trigram is
+  three simultaneous equalities, not a lag-three marginal)
+the fourth sitting's rows name no new property test, only practice-panel conventions (FACT80,
+  FACT164), so the ranking stays at 32; it lowered rank 6's plausibility on FACT98 (C14) and fixed the
+  note's rank 11, which printed I2237-15 where the receipt has I2237-18
 contradictions_to_tests.tsv maps each contradiction to a ranked test or to "none" (C5, C6, C9, C11,
-  C12, C16 have no named test)
-spot check: 48/48 rows matched id, note, line and claim (10 + 10 + 10 in the first two sessions,
-  10 on the new EYE_FACTS rows, 5 on M28 and 3 on M3's new rows)
+  C12, C16 have no named test; C17 maps to the anchor test, ranks 6 and 29)
+spot check: 58/58 rows matched id, note, line and claim (10 + 10 + 10 in the first two sessions,
+  10 on the new EYE_FACTS rows, 5 on M28 rows, 3 on M3's new rows, and 10 on the top-ranked tests in
+  the fourth sitting - the last batch being the rows the ranking itself depends on)
+bookkeeping: 149 rows audited against 33 claims/17 contradictions/18 limits/32 tests; found 1 row cited
+  nowhere (I2240-2) and fixed it as L18 (bookkeeping_check.tsv, completeness check)
+cross-synthesis: the record's two sibling syntheses re-read for this property (cross_synthesis.tsv);
+  M31-M33, C17
 no network fetch, no test, no formula, no arithmetic at 83/1,027/window lengths/panel counts,
-no code run, no Eye input read or hashed
+no test code written or run (the only computation is grep/sort/comm over our own receipt tables),
+no Eye input read or hashed
 sources credited: 0; information items credited: 0
 scratch: none created; nothing kept, so nothing deleted
