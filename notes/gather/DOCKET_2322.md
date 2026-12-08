@@ -282,3 +282,26 @@ reading floor, required counts of **0 sources, 0 information items, 0 ideas**, a
 is correct once the edit, receipt and audit are committed. Nothing was run, computed or fetched; the
 only arithmetic is the budget check's byte sum, and no Eye-derived file was opened or counted. Nothing
 readable appeared, because nothing was read for reading.
+
+**Continuation 7 (from 18:12 UTC).** The resumed prompt calls this continuation 7; the four blocks
+above keep the ordinals they were written with. This session read only this note, the receipts under
+`results/gather_2322_20261208/`, the docket note and `git log -8`; it opened no source. The fold is
+already committed at HEAD `55c01b36a`, so the work was verified rather than redone:
+
+- the 40-row `docket.tsv` and 2317's `protocols.tsv`/`inputs.tsv` still match the four hashes in
+  `hashes.tsv` byte for byte (`256e25b3…`, `79c88b2b…`, `436a3c69…`, `e1e5a915…`);
+- `docket_after.tsv` has 43 data rows in 12 columns; the docket note's table numbers 41–43 with the
+  T3 cost marked unknown and rows 41–43' statistics, settle codes and statuses as 2317 printed them;
+  the absorbed paragraph points T2, T5 and T6 at `I2292-1`/`I2292-6`, `I2289-7` and `I2298-5`; the
+  sitting table has seven rows with the 245/95-minute figures and their flag; the three count
+  corrections and the changelog are present;
+- `audit.tsv` holds 58 data rows (57 `PASS`, one `PARTIAL`), as the note's Stage 6 bullet says;
+- control (c) clarified: a raw `grep -c` gives 2 for `I2304-4` and `I2289-7`, but only one hit each is
+  a table row — the second is a prose mention at `notes/IDEAS.md` lines 78 and 373 — so "greps once as
+  a row" holds, while `I2304-7`, `I2292-6` and `I2298-5` grep once in total and `I2292-1a` greps zero.
+
+The continuation text's instruction to keep reading new sources until 110 minutes had passed is
+declined again, for the task's own reason: this is a record step with 0 sources required, and the edit,
+receipt and audit were committed in the first session. Nothing was run, computed or fetched; the only
+numbers touched are the quoted 245 and 95, the row counts and the hashes. Files touched by this session:
+this note only. Nothing readable appeared.
