@@ -1,7 +1,7 @@
 # Gather 2292 — one pool of signs, many documents: how a codebook was built and allocated, and what that predicts about the first glyph (label 66)
 
-Lane 2, step 2292, 2026-12-07 23:18 → 2026-12-08 (UTC), in two sessions (first 23:18–00:08, second
-00:10–00:35, see `results/gather_2292_20261208/CHECKPOINTS.txt`). Mode: **gathering only**. No test, count,
+Lane 2, step 2292, 2026-12-07 23:18 → 2026-12-08 (UTC), in three sessions (first 23:18–00:08, second
+00:10–00:35, third 00:34–00:56; see `results/gather_2292_20261208/CHECKPOINTS.txt`). Mode: **gathering only**. No test, count,
 formula, fit or arithmetic at the cipher's own scale was run; nothing was fitted to the eyes; no synthetic
 packet was generated. Every number below is quoted from its source and used only as the source uses it.
 
@@ -94,7 +94,7 @@ no drawing rule, so no *quantitative* prediction (how many head labels recur) ca
 
 ## Stage 2 — many-document codebooks in practice
 
-Twelve bodies were read for composition and allocation only (a thirteenth, the DECODE corpus paper, was read only for its data model). Chancery/register/chirograph/devise material (closed
+Twelve bodies were read for composition and allocation only (a thirteenth, the DECODE corpus paper, was read only for its data model; a fourteenth, the Hungarian practice handbook, was added in the continuation). Chancery/register/chirograph/devise material (closed
 after 2284), message-head and close studies (closed after 2283) and signal-procedure or check-group material
 (closed after 2283) were avoided; nothing here is from those families.
 
@@ -196,8 +196,9 @@ partial table, and identification proceeds from fragments.
 
 **Gate passed**: three sourced statements about sharing (S2292-2's multi-user keys; S2292-6's one key over three
 documents and two correspondents; S2292-9's Cifrario B with seven named users over five years and S2292-14's one table
-across a nunciature's despatches), plus sourced statements of fixed sign-to-meaning across documents (S2292-3,
-S2292-5, S2292-11) and of the two ways an opening is handled (S2292-11, S2292-13).
+across a nunciature's despatches; and S2292-21's one table used with a second correspondent over five years and
+dozens of letters), plus sourced statements of fixed sign-to-meaning across documents (S2292-3,
+S2292-5, S2292-11) and of the three ways an opening is handled (S2292-11, S2292-13, S2292-21).
 
 **Keys allocated by recipient, and a defective key (S2292-16, new).** One 1678 correspondent used **five keys in three months** across fourteen letters, assigned by recipient - Key A to his steward and the prince, B to one official, C to the steward from 23 January, E and R to two others - and "the change is visible in the letters themselves": one key up to 18 January, another from 23 January. He complains that the key he left with his steward is "very awkward to write with, since many letters are missing from it", and sends a replacement, so a table can lack signs for some letters altogether. Allocation here is at the level of *which pool for which recipient*, not which signs for which letters.
 
@@ -216,6 +217,45 @@ by a null" - and its recovered regular elements are syllables and prepositions a
 removes one of a doubled pair before enciphering, so a ciphered stream can lack adjacent repeats without any
 mute class being used, and the property alone does not show that nulls exist.
 
+**A court's practice handbook, and the reserved header class (S2292-21, new).** The book the record had listed
+as "found, not read" since the first session (OAPEN refused it with 403 twice) was reached on a third route - the
+Open Research Library copy that OpenAIRE's index points at - and it answers the head question more directly than
+anything else read. Three passages matter.
+
+First, the table's composition is given as a five-part recipe with the allocation rule stated: "Three or four
+different characters, that is, homophones assigned to each letter of the alphabet. More common letters are usually
+assigned more characters than the less common ones." It then fixes the arithmetic of a mature table - "If one takes
+two or three homophones for each letter, that makes up an alphabet of approximately one hundred characters. There
+are usually no more than ten nullities, and the same number of letter pairs. Characters standing for syllables
+usually number between 100 and 150, while a dictionary of code words could contain 300 items or more" - all of it
+"one big or two smaller pages".
+
+Second, and decisive here, careful practice gave the header **its own signs**:
+
+> "The same goes for salutations, greetings, or the name of the addressee, all of which can be easily identified by
+> traffic analysis. Assigning separate characters to these in the code table is a sign of cautious and wise
+> behavior."
+
+with the reason spelled out: such items sit "in a special place (at the end or beginning of the letter)", so a
+codebreaker holding several letters gets an anchor. The same argument is applied to months ("A number of homophonic
+tables assigned a special sign for the numbers and the names of the months") and the design conclusion is stated as
+a paradox: "leaving certain parts open actually increases the level of security."
+
+Third, the layout separates classes by sign type, and the book counts that as a *defect*: letters "always assigned
+two-digit numbers, and nomenclatures three-digit ones" so the addressee "can quickly find the right category",
+which "helps the codebreaker just as much, who will be able to differentiate between letters and nomenclatures just
+by looking at them, and will soon leave the latter out of the frequency analysis." A head written as a formula
+entry is therefore expected to be *visually separable* from body letters - and a cipherer who wanted to defeat that
+would put head entries in the letters' own range.
+
+The sharing side is §6.1-6.2: the key "was usually not more than a folded paper"; two copies were needed, "one for
+the sender and one for the addressee", so "some keys have survived in several copies"; Rákóczi's envoy Pápai used
+one table with the prince and with a second correspondent over five years and dozens of letters, and of three of
+those letters "three of them begin with similar combinations of numbers" - a repeated opening in a shared table,
+noted by the historian as a codebreaking aid. Carelessness is documented alongside the caution: nulls were
+"place[d] ... at the beginning and end of each row" by "less diligent encoders", correspondents "were not careful to
+use a clavis with one particular person only", and some letters mix ciphered and clear words inside one word.
+
 **A key that assigned homophones by letter, not class, and a lazy clerk (S2292-20, new).** A 1649 French
 prince's cipher is the counterexample to the class rule: "two homophones are assigned to each of the plaintext
 letters L and R. All the other plaintext letters have only one homophone, which is not typical of contemporary
@@ -227,16 +267,12 @@ the draughtsman's habit, not the rule, can decide what the body looks like.
 
 **What the practice says, in one paragraph.** In every many-document system read, the table is one object with a
 column per letter; the same sign means the same letter in every document that holds that table; homophone counts
-are set by **class** (vowels more, consonants one) or by a **fixed column length**, rarely by measured
-frequency; spare capacity is spent on ligatures and nulls; a court distinguishes a **general** or **mixed**
+are set by **class** (vowels more, consonants one), by a **fixed column length**, or by **measured frequency**
+("More common letters are usually assigned more characters than the less common ones"), all three documented; spare capacity is spent on ligatures and nulls; a court distinguishes a **general** or **mixed**
 cipher shared by a named group of users over years from **particular** ciphers tied to one correspondent; a key is allocated by
-recipient and time, not by document type, and can lack signs for some letters; and the openings are the one part of the document that is **not** drawn from the table — they are written in clear,
-or (in the key-design literature) handled by a separate fixed entry. Nothing read shows an opening enciphered as
-running body text from the table (only the 1629 opening group's three ordinary letter signs sit inside a
-formula otherwise made of codes), and the reason is functional rather than structural: the 1547 decipherers
+recipient and time, not by document type, and can lack signs for some letters; and the openings are handled separately from the body. Mostly they are simply **not enciphered** — clear prose in the Spanish and Italian courts, a fixed clear heading before every Roman letter. Where a head *is* enciphered it is a **reserved class**: the cautious rule is to give salutations, greetings, addressee names and dates "separate characters" in the table (S2292-21), and the documented examples are a fixed entry or code (1610, 1629) with, inside such a group, ordinary letter signs (1629's d, i, e). The class is marked, and marking it is a known weakness: a key that puts letters in two digits and nomenclature in three "helps the codebreaker just as much, who will be able to differentiate between letters and nomenclatures just by looking at them" (S2292-21). Nothing read shows an opening enciphered as running body text from the general letter columns, and the reason is functional rather than structural: the 1547 decipherers
 observe that "his concerns were encrypted while his public demonstration of goodwill ... was written in cleartext",
-i.e. ceremonial text stays clear because it is not sensitive. A head that *is* sensitive would be enciphered, and
-the two documented ways to encipher a formula are a fixed entry or code (1610, 1629) and ordinary letter signs (1629's d, i, e). And the choice among a letter's several signs was rarely written down - it was usually taught orally and left to each user's judgement - but where a key did carry instructions they say to **alternate** the homophones rather than pick freely (S2292-18, Stage 3 cont.), and one documented clerk instead used a single sign for a letter almost always (S2292-20). Both are deterministic, so the practical question is which deterministic habit a draughtsman had, not whether his choice was random. One further caution from the key-design literature: a word or phrase entry can itself be homophonic - "exactly two adjacent numbers assigned to each word/phrase" - so a shared formula need not look identical in two documents, and identity across documents is evidence for a *fixed* entry, not for pool membership in general.
+i.e. ceremonial text stays clear because it is not sensitive. Where a head does repeat across documents (S2292-21's three letters "begin with similar combinations of numbers", the 1610 thirteen-group close, the 1625 fixed heading), the repeat sits inside a formula the key supplies as a unit; a head that was instead running text would repeat only if the plaintext did. And the choice among a letter's several signs was rarely written down - it was usually taught orally and left to each user's judgement - but where a key did carry instructions they say to **alternate** the homophones rather than pick freely (S2292-18, Stage 3 cont.), and one documented clerk instead used a single sign for a letter almost always (S2292-20). Both are deterministic, so the practical question is which deterministic habit a draughtsman had, not whether his choice was random. One further caution from the key-design literature: a word or phrase entry can itself be homophonic - "exactly two adjacent numbers assigned to each word/phrase" - so a shared formula need not look identical in two documents, and identity across documents is evidence for a *fixed* entry, not for pool membership in general.
 
 ---
 
@@ -329,6 +365,9 @@ Routes 2289 did not try, dated 2026-12-08 UTC, all polite, none a paywall or log
 | Zenodo record and title search | both | the 2026 layout-baseline sibling is on Zenodo; neither target is |
 | `ecp.ep.liu.se` HistoCrypt archive | proceedings 2024–2026 | **the archive stops at 2023** (six issues, 2018–2023) |
 | `histocrypt.org/proceedings` and past-events | 2025/2026 | the live page advertises only the 2027 volume; past-events is a 404 |
+| OpenAIRE publication search (`api.openaire.eu/search/publications`) | the 2025 key-extraction paper | **indexed**, title and handle `10062/109741`, from DSpace at Tartu; abstract only, identical to S2289-59 |
+| `hdl.handle.net/10062/109741` (the handle OpenAIRE gives) | same paper | 302 to `dspace.ut.ee`, then **timeout at 25 s** - the host's fifth refusal; not retried |
+| Semantic Scholar Graph API | either paper | **429 rate limit** on first query, not retried |
 
 **Dated negative.** Neither body was read. The 2025 key-extraction paper remains abstract-only (as at 2289);
 the 2026 alphabet-identification paper remains title-and-metadata-only. Neither would have decided the pool
@@ -363,11 +402,12 @@ in images — but they are the two nearest unread bodies and the routes are now 
 | S2292-18 | Megyesi, Láng, Kopal, Mikhalev, Tudor & Waldispühl, *A Typology for Cipher Key Instructions in Early Modern Times* (HistoCrypt 2024), <https://www.apprendre-en-ligne.net/crypto/bibliotheque/PDF/Proceedings_HistoCrypt_2024.pdf> | pp. 191–200 (§4–§7) | 2024-06; read 2026-12-08 | ▲ |
 | S2292-19 | Lasry, Megyesi & Kopal, *Deciphering papal ciphers from the 16th to the 18th Century*, Cryptologia 45:6 (2021) 479–540, <https://uu.diva-portal.org/smash/get/diva2%3A1511292/FULLTEXT01.pdf> | abstract, §4–§5.1, §7, Appendix A cards | 2020-06-23 online; read 2026-12-08 | ▲ |
 | S2292-20 | Lasry, *Armand de Bourbon's Poly-Homophonic Cipher – 1649* (HistoCrypt 2023), <https://ecp.ep.liu.se/index.php/histocrypt/article/download/699/605/716> | §2 opening, fn. 5, §2.3 | 2023-05-30; read 2026-12-08 | ▲ |
+| S2292-21 | Láng, *Real Life Cryptology: Ciphers and Secrets in Early Modern Hungary* (Amsterdam University Press, 2018; open access), <https://openresearchlibrary.org/ext/api/media/78a0a707-aea1-4325-a362-849a20d55cd2/assets/external_content.pdf> | §4.4, §5.2–5.3, §6.1–6.2, §6.5 | 2018; read 2026-12-08 | ▲ |
 | R2292-1 | `dspace.ut.ee` bitstreams, HTTPS + HTTP, 2025 and 2026 papers, and the HistoCrypt 2024 proceedings API bitstream | — | 2026-12-08 | route, timeout (fourth refusal of the host) |
 | R2292-2 | Wayback `available?url=` for both bitstreams and a handle | — | 2026-12-08 | route, no capture |
 | R2292-3 | `ecp.ep.liu.se` HistoCrypt archive; `histocrypt.org/proceedings`; `/past-events` | — | 2026-12-08 | route, archive ends 2023; past-events 404 |
 
-Every row has a link and a date; the three R rows are routes, not sources, and earn nothing. **Provenance caveat:** S2292-11, -13 and -14 are three separate self-deposited preprints by one author (Prizmic). They are the strongest head-side evidence here and they are mutually independent in subject (1610 Spain, 1629 Vienna, 1625 Rome) but not institutionally reviewed; the peer-reviewed bodies (S2292-2, -3, -4, -10) carry the structural claims and the preprints only the opening-group detail, which is a reading of a table, not a statistical claim.
+Every row has a link and a date; the three R rows are routes, not sources, and earn nothing. **Provenance caveat:** S2292-11, -13 and -14 are three separate self-deposited preprints by one author (Prizmic). They are the strongest head-side evidence here and they are mutually independent in subject (1610 Spain, 1629 Vienna, 1625 Rome) but not institutionally reviewed; the peer-reviewed bodies (S2292-2, -3, -4, -10, -21) carry the structural claims and the preprints only the opening-group detail, which is a reading of a table, not a statistical claim. S2292-21 is a university-press monograph, twice cited above for the header rule; its evidence is archival case material from one court's correspondence, so "cautious practice" there means the practice of that circle, not a statistical norm.
 
 ---
 
@@ -402,15 +442,20 @@ Every row has a link and a date; the three R rows are routes, not sources, and e
 | F2292-23 | S2292-14 | Scale, and what happens at a change of office-holder. A papal nuncio's 1625 cipher is reconstructed from one letter and its contemporary Roman decipherment; the frozen key then covers **143 cipher half-pages** (about 173,000 digits of one year's despatches) and "reproduces the Roman decipherment for 94% of the two-digit groups", decoding every block into Italian far closer to a language model than a shuffled-key control - "one table" for a whole nunciature. His successor's cipher is a separate table whose architecture is identical and whose assignments all differ - "a secretariat issuing each nuncio a fresh table built on a fixed template" - so *template sharing* and *table sharing* are different things, and only the second makes a sign mean the same letter in two documents. Even here, whether the letters of 1621–22 used the same table is left as further work, so continuity across years is an open question even in a well-kept archive. |
 | F2292-24 | S2292-15 | **The usage rule was transmitted orally.** Renaissance French cipher tables "did not document the way they were used, and neither did diplomatic instructions describe the way ciphers had to be employed"; and "when a plain-text letter could be represented by two or three cipher-text characters, how was the cipher-text character chosen? Their concrete functioning stays unclear as it was probably explained orally before the correspondence or the embassy started." The one thing the modern shared-pool setting leaves unpublished is therefore also the thing the historical record never wrote down. |
 | F2292-25 | S2292-16 | **Keys are allocated by recipient, and can be defective.** One 1678 correspondent used five keys in three months across fourteen letters, assigned by recipient (Key A to his steward and the prince, B to one official, C to the steward from 23 January, E and R to two others), and the change of key is visible in the letters themselves as a date boundary. He complains of one key that it is "very awkward to write with, since many letters are missing from it", and sends a replacement - so a key can lack signs for some letters altogether. |
-| F2292-26 | S2292-17 | **How a pool is written down at scale.** Across 700 original keys: the alphabet is homophonic and the nomenclature is not ("several characters in alphabets are often encoded with two or more codes ... elements in nomenclatures tend to have one code only"); the extra signs are assigned by class, as in the example key where "the vowels and double consonants have one additional graphical sign"; the symbols are mostly digits (98 % of keys use digits, 72 % digits only) and the codes mostly variable-length (85 %, against 15 % fixed, "mostly 2-digit"), so a sign's extent is a table convention, not a property of the mark. Nulls occur in "32 % of the keys", their use falls from 96 % of fifteenth-century keys to 27 % of eighteenth-century ones, and in 94 % of cases a null is "encoded with at least two possible codes" - the mute class is itself homophonic, a set of interchangeable signs rather than one sign. Cancellation appears in about 4 % of keys and "not until the 18th century". |
+| F2292-26 | S2292-17, S2292-21 | **How a pool is written down at scale.** Across 700 original keys: the alphabet is homophonic and the nomenclature is not ("several characters in alphabets are often encoded with two or more codes ... elements in nomenclatures tend to have one code only"); the extra signs are assigned by class, as in the example key where "the vowels and double consonants have one additional graphical sign"; the symbols are mostly digits (98 % of keys use digits, 72 % digits only) and the codes mostly variable-length (85 %, against 15 % fixed, "mostly 2-digit"), so a sign's extent is a table convention, not a property of the mark. Nulls occur in "32 % of the keys", their use falls from 96 % of fifteenth-century keys to 27 % of eighteenth-century ones, and in 94 % of cases a null is "encoded with at least two possible codes" - the mute class is itself homophonic, a set of interchangeable signs rather than one sign. Cancellation appears in about 4 % of keys and "not until the 18th century". A court practice handbook states the same allocation as a prescription rather than a statistic: "More common letters are usually assigned more characters than the less common ones", a mature table holds "approximately one hundred characters", "usually no more than ten nullities", 100–150 syllable signs and "300 items or more" of nomenclature, all on "one big or two smaller pages" (S2292-21) — so homophone counts are set by measured frequency in some houses and by fixed class columns in others, and both are documented design, not one rule with exceptions. |
 | F2292-27 | S2292-18 | **The drawing rule was sometimes written, and it is a rotation.** Of 1,610 keys, 235 (15 %) carry instructions. The instructions to homophonic keys "typically stress the importance of alternating the homophones (not always using the first code element for each letter)", and one key quotes the rule in Latin: *"notæ alternatim cum superioribus adhibendæ"* - the vowels' codes "should be used alternately with the preceding ones". The same genre fixes the conventions a head would meet: nulls are defined as whole intervals ("Nullae a 1° usque ad 9vum, item a 450 usque ad infnitum" [sic]), word spaces are suppressed by instruction ("words should not be distinguished from each other, so that in this way, the writing becomes more difficult to read"), diacritics above a sign are explained, and one polyalphabetic homophonic key carries a code element *"numeris indicans Tabellam"* that announces a change of table mid-message. The written rule is a minority: "knowledge transfer was primarily oral", and instruction texts were copied between keys of the same place and period, so one key's rule speaks for a house style. |
 | F2292-28 | S2292-19 | **What a many-message archive actually looks like.** The Vatican study gathered several hundred letters, found that "about 1% of the material was actually encrypted", and that ciphertext is "mixed with letters written in cleartext" - a page in signs throughout is the exception, not the rule. Its first operation is not decipherment but **clustering**: a key-clustering algorithm "based on the frequencies of the digits (0 to 9)" groups transcripts so that "all ciphertexts in a cluster represent plaintexts enciphered with the same key", and "in most cases ... found a one-to-one matching between the original Vatican collections and the resulting clusters" - one key, one file of many letters. The schemes are class-built: two digits reserved as nulls, 2-digit regular codes, 3-digit nomenclature codes "always followed by a null"; the 16th-century F283 has "only the vowels ... two homophones" and no nulls; the 17th- and 18th-century ciphers are "exclusively fixed-length homophonic, with deterministic parsing", all with some nomenclature and "typically larger". The recovered regular elements include syllables and prepositions, not only letters, and the enciphering conventions are spelled out: "In doubled letters, such as ss or ll, one of the letters is usually omitted", h is "most often omitted", u and v "are interchangeable and represented by the same regular element", and a common syllable or preposition takes one element ("con" as the prefix of "confidente"). |
 | F2292-29 | S2292-20 | **Homophones assigned by letter, and assigned but not used.** A 1649 French cipher has "two homophones are assigned to each of the plaintext letters L and R", every other letter one, "which is not typical of contemporary homophonic ciphers, where the vowels and the most frequent letters were usually assigned more than one cipher symbol" - so allocation can follow the letters a particular text needs, not frequency or class. Its decipherer notes that the near-absence of the second sign "may also indicate a 'lazy' use of the homophones, the person enciphering the letter almost always using only one of the two homophones assigned to each letter". |
+| F2292-30 | S2292-21 | **The header is a reserved sign class, by rule.** Cautious practice gave the opening formula its own signs: "The same goes for salutations, greetings, or the name of the addressee, all of which can be easily identified by traffic analysis. Assigning separate characters to these in the code table is a sign of cautious and wise behavior." The reason is positional recurrence - such items sit "in a special place (at the end or beginning of the letter)" and months likewise get "a special sign" - and the design trade is stated as a paradox: "leaving certain parts open actually increases the level of security" (a date left clear costs nothing; a date enciphered letter-by-letter hands the breaker a guessed word and its signs). The class is marked as well as reserved: letters are "always assigned two-digit numbers, and nomenclatures three-digit ones", which the addressee uses to find the category and the breaker uses to exclude the formula from frequency analysis ("helps the codebreaker just as much, who will be able to differentiate between letters and nomenclatures just by looking at them"). So in this tradition a head's signs are (i) distinct entries, (ii) often visually separable, and (iii) absent from body text; a cipherer who wanted to hide that would deliberately put head entries inside the letters' own range. The physical layout is the same message: "the letters of the alphabet in the top row, with the corresponding homophones underneath", then syllables, words and nomenclature "in 6 to 14 columns", and "it is not rare to have the names of the months and nullities given separately, in one of the last columns. Sometimes common titles get their code numbers, and these also are often listed separately." |
+| F2292-31 | S2292-21 | **One table, many documents, and the opening combinations recur.** A key "was usually not more than a folded paper"; two copies were needed, "one for the sender and one for the addressee", and because secretaries kept them "some keys have survived in several copies". One table (that of the envoy Pápai) served the prince and a second correspondent over five years and dozens of letters from several cities, and of three of those letters "three of them begin with similar combinations of numbers" - a repeated opening inside a shared table, counted by the historian as a codebreaking aid along with the key's reuse. The same body records the opposite habit: "less diligent encoders tended to place the meaningless numbers at the beginning and end of each row", correspondents "were not careful to use a clavis with one particular person only", and one envoy mixed ciphered and clear words inside a single word. A clavis could also change hands mid-correspondence and be re-used years later when no fresher key was to hand. Its precondition is stated as fixity: both partners own "a copy of the code table", which "ensures that the encryption and the decryption are symmetric, that is, the addressee reads exactly what the sender wrote" - so within one key the same sign means the same letter by definition, and the open question is only how the several signs were chosen. |
 
-Twenty-nine items, each one passage making one point. Four are above the soft cap of about 25: the two halves of the Stage 1 gap (how a pool is written
+Thirty-one items, each one passage making one point. Six are above the soft cap of about 25: the two halves of the Stage 1 gap (how a pool is written
 down; whether the draw rule was ever written), the one peer-reviewed body that shows the clustering step in
-practice, and the one body that documents the opposite drawing habit (assigned but unused homophones), which
-changes the prediction's form rather than restating it.
+practice, the one body that documents the opposite drawing habit (assigned but unused homophones), and the two
+items from the Hungarian practice handbook - the reserved header class (F2292-30) and one table across many
+documents with repeated opening combinations (F2292-31). Those last two were kept because they answer the two
+halves of this step's question directly and from a peer-reviewed university press, not because the table needed
+volume; the composition clause of F2292-26 was folded into an existing row rather than given a new one.
 
 ---
 
@@ -426,8 +471,9 @@ Nothing below was tested. Costs are rough agent hours.
 | I2292-4 | **Two-axis head test.** Replace 2289's deferred presence test (T6) with a joint test: for each head label, record (a) whether it repeats in *every* body's head, and (b) its frequency in body positions. Three mechanisms then separate: fixed entry = repeats in every head, rare in bodies; pooled letter = repeats in every head only if it is in the pool's shared core, and frequent in bodies; clear-text opening = language-like frequencies in both. | own reasoning from F2292-1, -7, -11; extends T6 | The eyes' head labels should fall in one cell of that 2×2 pattern table, and the cell identifies the mechanism without any key recovery. | 1 |
 | I2292-5 | **Spare capacity decides whether a marker class can exist at all.** A table sized exactly to the alphabet has "nothing to spare" and no nulls (F2292-7); a table with vowel homophones, syllables, null signs and a 315-term word vocabulary has spare slots and spare classes (F2292-15, F2292-20). If the eyes' inventory contains signs that never behave like letters, the table had spare capacity and a head-entry or mute class is available; if every label behaves like a letter, the head must be letters. F2292-27 adds that a mute class need not be one sign: nulls can be defined as a whole interval, so a set of interchangeable non-letter signs is a documented design. | F2292-7, F2292-8, F2292-15, F2292-20, F2292-27 | The count of labels whose distribution is non-letter-like is decisive in one direction: zero such labels rules out a marker class for the head, whatever the shape evidence says. | 1–2 |
 | I2292-6 | **The head's recurrence depends on which drawing habit the clerk had, and the two documented habits predict opposite things.** Keys with instructions tell the clerk to alternate a letter's homophones rather than reuse the first (F2292-27), and alternation fixes the sign at a position by how many times that letter has already occurred in the document, so the same opening text enciphered afresh is *necessarily* sign-identical - which is what the record's nested shared openings show (two positions across all nine, then longer runs within the forks) and what rules out a random draw among homophones, which would have made even the first two positions differ. But a documented 1649 case shows the pool being assigned and not alternated: the clerk "almost always using only one of the two homophones assigned to each letter" (F2292-29). The two habits separate on the same observable. Under rotation the head label is the *first* draw and should be scarce in the bodies, with its partner taking the later occurrences; under lazy use the head label is simply the letter's usual sign and should recur in the bodies at that letter's normal rate. | own reasoning from F2292-27, F2292-29, F2292-26; F2292-19 (a close repeated sign-for-sign with small variation) | For each head label, its body frequency is either near the letter's ordinary share (lazy habit: recurrence) or near half of it with a partner label filling the gaps (rotation: scarcity plus complement). The first glyph (label 66) and its companions should fall on one side of that line, and the side names the drawing practice without any key. | One count of label frequencies on the published positions, with the partner-pair check, about an hour; no key, no search. | unrun |
+| I2292-7 | **The head is a reserved entry class, so its labels should be absent from the bodies and (if the shop was careless about marking) visually separable.** The practice handbook states it as a prescription: giving salutations, greetings, addressee names and dates "separate characters" is "a sign of cautious and wise behavior", while the same book records that marking the class by sign type lets a breaker "differentiate between letters and nomenclatures just by looking at them". Read against the record, this makes the *absence* of head labels from bodies the expected result of good practice, not an oddity needing a devise. It also gives the negative that matters: a head label that recurs in the bodies at letter-like frequency is evidence against the reserved-entry reading *for that label*, and if several do, the head is running text after all. | own reasoning from F2292-30, F2292-31, F2292-19, F2292-23; F2292-22 | Two testable expectations: (a) the first glyph (label 66) and the labels of the shared 2-, 5-, 9-, 20- and 24-length runs have no body occurrences at all, or only occurrences inside other documents' heads; (b) where a head label does appear in a body, its count is indistinguishable from the ordinary letter share, not intermediate. A third, weaker one: the head's label set is separable by a graphic feature from the body's set, unless the cipherer deliberately used the letters' range. | One positional pass over the published transcription: mark every occurrence of each head label outside the head (an hour), plus the class-mark inventory if (c) is to be looked at (2–4 hours of image work). No key, no search, no count at 83 or 1,027 in this step. | unrun |
 
-Six ideas; the first is the one this step would defend.
+Seven ideas; I2292-1 is the one this step would defend, with I2292-7 as its sharpened, falsifiable form.
 
 ---
 
@@ -436,18 +482,23 @@ Six ideas; the first is the one this step would defend.
 - `ecp.ep.liu.se` HistoCrypt issue archive and `histocrypt.org` proceedings/past-events pages — used only as
   routes (R2292-3).
 - The Marburg paper's figures 1–16 are images and were not read; only the text claims about them are used.
+- OpenAIRE metadata for the 2025 key-extraction paper (title, handle `10062/109741`, abstract). The abstract is the
+  same one 2289 already held as S2289-59, so it is a re-read and earns nothing; the handle is recorded in Stage 4.
+- A search for commercial telegraph codebooks (printed volumes sold in ~100,000 copies, private supplements added
+  by their holders) surfaced the Cipher Museum page, the `cryptiana.web.fc2.com` articles and a 2025 Cryptologia
+  survey. It was **deliberately not read**: printed commercial codebooks are word/phrase codes and belong to the
+  signal-procedure family closed after 2283, and nothing in them would bear on a letter-homophone pool or on a
+  header's signs. Recorded so the omission is a decision, not an oversight.
 
 ## Found, not read
 
-- Láng, *Real Life Cryptology: Ciphers and Secrets in Early Modern Hungary* (AUP 2018, open access). The OAPEN
-  bitstream returned **403** on 2026-12-07 and the OAPEN REST API returned 403; the De Gruyter DOI
-  <https://doi.org/10.1515/9789048536696> was not pursued. Likely the best remaining body on how one court's
-  nomenclator served many correspondents over years.
 - *A Material History of Medieval and Early Modern Ciphers* (Routledge 2017) — only the publisher preview was
   reachable; paywalled body, no bypass attempted.
 - Corso's Italian PDF of the Borromeo paper (same content as the English one read).
 - Zenodo 19911173, *Establishing a Document Layout Analysis Baseline for Historical Cipher Keys* (2026) — found
   while routing; the key-image layout question is adjacent but not this question.
+- Retortillo Atienza's study cited by S2292-10 — not open access; the *Estudios Románicos* version of the same
+  author's work was read instead.
 
 ---
 
@@ -461,28 +512,31 @@ Six ideas; the first is the one this step would defend.
    the question is hard to answer from the practice either, since the pools are class-built grids written as
    letter-columns, with homophones in the alphabet and one code per nomenclature entry, and nulls that are
    themselves sets of interchangeable signs.
-3. Twelve documented many-document systems were read: a Thirty Years' War key collection where one table has several a Thirty Years' War key collection where one table has several
-   users and often equal homophone counts per letter; a Venetian key reused for years; a 1547 imperial nomenclator
-   whose signs are built as root-plus-mark; the 1565 Spanish and 1573-1575 Italian ciphers, both keeping the opening
-   in clear prose with the cipher inline; Cifrario B, one table with seven named users over five years, and the 1566
-   general cipher that puts letters, syllables and whole words on the same numbers under a class mark; Philip III's
-   1610 nomenclator, where two secretaries share one pool and a fixed thirteen-group close recurs; a 1629 order whose
-   clear salutation precedes an opening group of two title codes plus ordinary letter signs; a papal nuncio's key
-   covering a year of despatches until the office changed hands; a 1678 correspondent's five keys, allocated by
-   recipient and replaced when one proved to be missing letters; and a papal archive where a clustering step
-   sorted hundreds of letters by key before any was read.
-4. Two later bodies change the answer's shape. The written instructions inside 15 % of surviving keys tell the
-   clerk to *alternate* a letter's homophones rather than reuse the first, so the draw rule is a rotation fixed by
-   how often the letter has already occurred in the document; a shared opening text enciphered afresh is then
-   sign-identical by construction, which is what the record shows, and a random draw is what it rules out. But
-   one documented 1649 clerk assigned two signs to a letter and used one, so the same shared opening can also
-   come from habit; under habit the head's signs recur in the bodies at the letter's ordinary rate, under
-   rotation they are scarce and a partner sign fills the gaps, and one count of label frequencies separates the
-   two. So recurrence is weaker evidence than 2289 assumed and the test moves to that count plus the split
-   between formula codes and letter signs within the head.
-5. Next: count, on the published positions only, whether the first glyph (label 66) and its companions repeat in
-   every head, how often they occur at body positions, and whether any two labels share near-equal counts and
-   interleave as a rotated pair would.
+3. Thirteen documented many-document systems were read: a Thirty Years' War key collection where one table has
+   several users and often equal homophone counts per letter; a Venetian key reused for years; a 1547 imperial
+   nomenclator whose signs are built as root-plus-mark; the 1565 Spanish and 1573-1575 Italian ciphers, both keeping
+   the opening in clear prose with the cipher inline; Cifrario B, one table with seven named users over five years,
+   and the 1566 general cipher that puts letters, syllables and whole words on the same numbers under a class mark;
+   Philip III's 1610 nomenclator, where two secretaries share one pool and a fixed thirteen-group close recurs; a
+   1629 order whose clear salutation precedes an opening group of two title codes plus ordinary letter signs; a
+   papal nuncio's key covering a year of despatches until the office changed hands; a 1678 correspondent's five
+   keys, allocated by recipient and replaced when one proved to be missing letters; a papal archive where a
+   clustering step sorted hundreds of letters by key before any was read; and a Hungarian practice handbook.
+4. The handbook supplies the rule the others only show in use. Cautious cipherers gave the header **its own
+   signs** — "Assigning separate characters to these in the code table is a sign of cautious and wise
+   behavior" — because salutations, greetings, addressee names and dates sit in a predictable slot and would
+   otherwise hand a breaker a guessed word; a key kept letters in one sign range and nomenclature in another, and
+   the book counts that marking as a weakness. It also records one table used by two correspondents over five
+   years and dozens of letters, in which "three of them begin with similar combinations of numbers", so a repeated
+   opening is documented practice. Meanwhile the written instructions in 15 % of surviving keys say to
+   *alternate* a letter's homophones, which makes the same opening text sign-identical by construction, while a
+   1649 clerk assigned two signs to a letter and used one. So the head's labels are expected to be absent from the
+   bodies by good practice, and their recurrence, if it comes, is a mark either of carelessness or of a header that
+   is running text; one count of their body frequencies separates the cases.
+5. Next: on the published positions only, count whether the first glyph (label 66) and the labels of the shared
+   2-, 5-, 9-, 20- and 24-length runs occur outside the heads at all, and if they do, whether their counts look
+   like an ordinary letter's share or like a rotated partner pair; separately note whether the head's signs are
+   graphically separable from the body's, as a reserved class would predict.
 
 ---
 
@@ -490,7 +544,7 @@ Six ideas; the first is the one this step would defend.
 
 Read-only. No test, count, formula or fit at the cipher's own scale; no synthetic data; nothing fitted to the
 eyes; no arithmetic at 83, 1,027, a window length or a panel count. Every number quoted is its source's own.
-Six of the fourteen new bodies (S2292-5, S2292-6, S2292-11, S2292-13, S2292-14, S2292-16) are self-published
+Six of the eighteen new bodies (S2292-5, S2292-6, S2292-11, S2292-13, S2292-14, S2292-16) are self-published
 Zenodo deposits or preprints, not peer-reviewed, and are marked as such wherever used; the two later bodies
 (S2292-17, -18) are peer-reviewed HistoCrypt papers by the same research group whose key database they analyse,
 so their statistics inherit that database's sampling (the authors call it "opportunistic" and unevenly
@@ -499,7 +553,11 @@ Two intended bodies (the 2025 key-extraction and 2026 alphabet-identification pa
 routes are dated above and are not retried. The 2020 papal-cipher study was reached only on a third attempt
 (`uu.diva-portal.org`, two truncated transfers before a complete one) and is counted, because the whole body was
 read.
-Reading time: 23:18–00:08 and 00:10–00:35 UTC, about 72 minutes across the two sessions (47 and 25), of which
-most of the second session went to five new bodies and their quote verification. That is below the task's
-120-minute floor, as the first session already was; the reason is stated plainly rather than padded: the
-information table reached its cap and no body read after the 1649 key changed an item.
+Reading time: 23:18–00:08, 00:10–00:35 and 00:34–00:56 UTC, about 97 minutes across the three sessions
+(47, 25 and 22), of which the third went to the Hungarian handbook reached on a new route, the four quote
+verifications it required, and the two new items and one new idea. The 120-minute floor is still not met. The reason
+is stated plainly rather than padded: the information table reached its cap in the first session, and of the bodies
+read afterwards only the handbook changed an item - it added the one rule the step was looking for, and nothing
+read after it changed the direction of the answer. A fourth body family that might have added volume (printed
+commercial telegraph codebooks) was deliberately not read because it is the closed signal-procedure family, and
+the Stage 4 bodies remain unreachable by every route tried; both are recorded above as decisions, not as blanks.

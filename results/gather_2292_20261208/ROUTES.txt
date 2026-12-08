@@ -59,3 +59,20 @@ NOTES
 - The 81.6 MB proceedings, the 13.5 MB papal PDF, the 3.8 MB key-design PDF, the 1 MB Bourbon PDF and the
   HTML shell (96 MB total) were scratch under generated/; all deleted at close, with the text extracts too, so
   no scratch is kept. Nothing at 83, 1,027, a window length or a panel count was counted or computed.
+
+THIRD SESSION (2026-12-08 00:34Z .. 00:44Z), client "eyeloop-gather/1.0"
+200             https://api.openaire.eu/search/publications?title=Real%20Life%20Cryptology   index hit, 3 fulltext links
+200  1899802    https://openresearchlibrary.org/ext/api/media/78a0a707-.../external_content.pdf
+                                                                       S2292-21 Lang, Real Life Cryptology (225 pp)
+403  (html)     https://library.oapen.org/bitstream/20.500.12657/28452/1/1001507.pdf       still refused
+429             https://api.semanticscholar.org/graph/v1/paper/search?...                   rate limit on first query
+200             https://api.openaire.eu/search/publications?keywords=homophonic+cipher+key+extraction
+                                                                       2025 key-extraction paper indexed;
+                                                                       title + handle 10062/109741 + abstract (same
+                                                                       abstract as S2289-59, so not counted)
+302 -> timeout  https://hdl.handle.net/10062/109741                    resolves to dspace.ut.ee, 25 s timeout
+                                                                       (host's fifth refusal; not retried)
+NOTES
+- No paywall or login bypassed. The Open Research Library copy is the publisher's own open-access deposit.
+- The 1.9 MB PDF and its text extract are scratch under generated/; deleted at close with all other downloads.
+- Nothing at 83, 1,027, a window length or a panel count was counted, computed or fitted.
