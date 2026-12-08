@@ -135,9 +135,10 @@ struck at 2302 and is listed here only as the excluded row it was screened to be
 M14 is the claim the widened screen changed most: its seven additions are all *tests* or *unverified
 external strings*, not measurements, so they extend the finding without strengthening it.
 
-Of the 173 screened rows, 114 feed a merged claim; the other 58 are named tests or limits, mapped in
-`ranking.tsv` and `limits.tsv` rather than restated as claims (both figures are the 2303 counts and are
-not re-derived here; the audited total is 157, see the corrections). M19 and M20 are the sixth pass's addition. Both are families of *tests*, not measurements: they were
+Of the 173 screened rows, 114 feed a merged claim; 58 are named tests or limits, mapped in
+`ranking.tsv` and `limits.tsv` rather than restated as claims; the one remaining row is I2302-1, the
+excluded row stage 1 screened out (denominator completed at step 2306; the audited total is 157, see the
+corrections). M19 and M20 are the sixth pass's addition. Both are families of *tests*, not measurements: they were
 missed because every one of them speaks about copies or placement rather than about windows, and the
 first five passes had screened on window vocabulary. They do not change any measured claim; they enlarge
 the runnable list and they expose C13. The 2306 audit moves five more claims: M7, M14, M17 and M18 lose a
@@ -438,3 +439,10 @@ here. Receipts: `results/gather_2306_20261208/` (`acceptance.tsv`, `counts_units
    mentions that column had omitted are recorded there: `I2302-1` in the stage-1 exclusion sentence and
    `I2237-1` in the stage-2 gap-census sentence. They are not support sites, so they are marked `prose=`
    and the tally stays 29 + 1.
+11. **The stage-2 row partition has a missing denominator, corrected in stage 2's own sentence.** "Of the
+   173 screened rows, 114 feed a merged claim; the other 58 are named tests or limits" covers 172 rows.
+   The register (`acceptance.tsv`, `where_cited` contains `claims=M`) names 121 rows cited by a merged
+   claim, seven of them struck or merged, which leaves the printed 114 accepted claim rows; the non-claim
+   source rows number 59, so the 58 tests/limits omit the one screened row that is neither — `I2302-1`,
+   listed in stage 1 only as the excluded row it was screened to be. The sentence now says so. No claim,
+   no test and no measured number changes.

@@ -1,8 +1,8 @@
 # Audit: which window-synthesis rows are still accepted, and what each count counts
 
-Lane 3, step 2306, three sittings. Clock: `date -u` start **2026-12-08 09:05:12 UTC**, first close **09:44 UTC**;
-continuation sitting **09:47–10:02 UTC**; third sitting **10:02–10:16 UTC**, final close **10:16 UTC**
-(71 minutes of the two-hour limit). Audit
+Lane 3, step 2306, four sittings. Clock: `date -u` start **2026-12-08 09:05:12 UTC**, first close **09:44 UTC**;
+continuation sitting **09:47–10:02 UTC**; third sitting **10:02–10:16 UTC**; fourth sitting **10:20–10:31 UTC**,
+final close **10:31 UTC** (86 minutes of the two-hour limit). Audit
 and record repair only: no network fetch, no test, no formula evaluated, no arithmetic
 at 83, 1,027, the window lengths or the panel counts, no research code written or run, no Eye input read
 or hashed. Receipts: `results/gather_2306_20261208/`.
@@ -13,8 +13,10 @@ not-yet-visited list is empty and its sweep frozen to 2026-12-11, so no source w
 continuation was used instead to finish the id audit: nine further cited ids were found without a verdict
 and the conversion flags were regularized so the summary's number matches the register. The third sitting
 used the same time on the one thing a repair cannot skip, re-checking the verdicts and quotes against the
-journal (below). No scratch exists above 1 GiB; the two untracked `generated/` folders are earlier steps'
-work and were left untouched.
+journal (below). The fourth sitting, after re-reading the task and `~/eyeloop/RESEARCH_STATE.md`, confirmed
+that the lane has no unvisited source and spent its time on a register-versus-prose check, which found one
+further record defect (corrections item 11). No scratch exists above 1 GiB; the two untracked `generated/`
+folders are earlier steps' work and were left untouched.
 
 ## Answer
 
@@ -138,6 +140,25 @@ journal, which is the one thing a record repair must survive.
   `notes/IDEAS.md` with a pointer to the 2303 result entry *and* to this step's 09:46 record check
   (`results/gather_2305_20261208/ledger_diff.md`, eighth sitting). The file no longer exists because it
   was folded, not lost; the row is struck either way and I2303-1…-4 are left untouched.
+
+## What the fourth sitting found
+
+`~/eyeloop/RESEARCH_STATE.md` lists lane 3's not-yet-visited territory as empty and freezes its next delta
+sweep to 2026-12-11 06:58 UTC, so the continuation's reading order has nothing new to offer; the sitting
+did not pad with re-reads. It checked the registers against the synthesis's own prose instead:
+
+- **Receipt shape.** `acceptance.tsv` has 184 data rows (173 source rows plus 11 non-row ids, each with a
+  verdict), `counts_units.tsv` 19 count rows plus the C1/C3/C8/C9/C10/pair checks, `ranking_delta.tsv` 72
+  unique rank ids, `registries.tsv` four registry blocks plus the thirteen contradiction verdicts. Nothing
+  cited in the synthesis is missing from the register and no register row is orphaned.
+- **One further defect, a denominator, not a stale count.** Stage 2 says "of the 173 screened rows, 114
+  feed a merged claim; the other 58 are named tests or limits". Those two printed figures cover only 172
+  rows. The register explains both numbers: `where_cited` names **121** rows cited by a merged claim, of
+  which seven are struck or merged (I2228-3, I2230-2, I2234-3, I2240-3, I2255-6, I2300-4, I2301-10),
+  leaving the printed 114 accepted claim rows; the non-claim source rows number 59, and the sentence's 58
+  tests/limits omit the one screened row that is neither, I2302-1, which stage 1 lists only as the
+  excluded row it was screened to be. The sentence therefore needs the excluded row named, not a new
+  count. Marked in the corrections; no claim and no measured number changes.
 
 ## Contradiction verdicts
 
