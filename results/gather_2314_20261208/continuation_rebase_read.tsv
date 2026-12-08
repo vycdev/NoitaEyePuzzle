@@ -1,0 +1,9 @@
+field	value	note
+checked_at_utc	2026-12-08T14:31:00Z	continuation session; clock read with date -u
+pre_rebase_sheet_read	029a0f06b	the sheet read first written down before the stage-5 edit
+current_sheet_read	00eb5d9f9	the pack commit; its tree is the pre-edit sheet
+pre_rebase_stage5	9f235acc4	the stage-5 wording fix as first committed
+current_stage5	eba7e82b4	the same change recreated by pull --rebase, ancestor of main
+stage6	4648e4a92	the stage-6 audit commit, unchanged and ancestor of main
+reason	pull --rebase	another lane had pushed; the three step-2314 commits were replayed and received new ids
+content_changed	none	only the four hash citations were corrected; no count, status or sitting cell changed

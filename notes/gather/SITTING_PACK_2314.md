@@ -261,11 +261,14 @@ input, which this step does not do.
 "short" cell although 2311's own `quote_sufficiency.tsv` says those quotes carry the figure. The
 header now reads **`one_input_short_quoted`** — one clarifying word, so a sitter does not read "short"
 as "blocked". No count, no status and no sitting cell changed; the six data rows are byte-identical.
-**Commit read**: `590cb5d84` is the commit 2311's statuses were taken at; the sheet was re-read at this
-step's HEAD `029a0f06b` before the edit, and the edited file lands in the stage-5 checkpoint commit
-recorded in `stage5_wording_fix.tsv`. One knock-on is recorded there and not repaired: 2311's
-`verify_2311.py` reads the old key, so if that historical verifier is ever re-run it needs the one-key
-rename; the 2311 receipt itself is untouched.
+**Commit read**: `590cb5d84` is the commit 2311's statuses were taken at; the sheet was re-read at the
+pack commit `00eb5d9f9` before the edit, and the edit itself is `eba7e82b4`. The lane's `pull --rebase`
+recreated the three step-2314 commits when another lane pushed, so the pre-rebase ids first written
+into these receipts (`029a0f06b` for the sheet read and `9f235acc4` for the stage-5 checkpoint) are
+superseded here by `00eb5d9f9` and `eba7e82b4`; the continuation receipt records the mapping and the
+content is unchanged. One knock-on is recorded and not repaired: 2311's `verify_2311.py` reads the old
+key, so if that historical verifier is ever re-run it needs the one-key rename; the 2311 receipt itself
+is untouched.
 
 ## Stage 6 — audit
 
