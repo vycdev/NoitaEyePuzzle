@@ -659,7 +659,7 @@ missing; the eighth, added in the fourth pass, turns the split points into an ed
 | Crossref *Cryptologia* 2027 filter: 0 items; `voynich-collective` search → Linear A collective; its README and metadata; the Voynich sibling 404s (R2298-8) | 05:14:59 |
 | note amended, pending rows updated, budget check | 05:15 |
 | Zenodo PDF for S2298-43: files path redirects to `/login/` (R2298-9, not attempted) | 05:16 |
-| commit amended and pushed | 05:17 |
+| commit amended and pushed | 05:16:26 |
 | commit and push | 05:15:27 |
 
 **Reading span, measured by the clock: 03:35:40 → 04:16 in the first session (41 min), 04:15:37 → 04:52 in the
