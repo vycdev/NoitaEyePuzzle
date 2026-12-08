@@ -1154,3 +1154,52 @@ no public source, no Eye file, no network, no image.
   standing duty is to fold rows and delete the file, and a no-row declaration adds nothing.
 - The clock audit says nothing about whether the work claimed in each session was done; that is what
   the stage receipts are for.
+
+## Eleventh session of the same step (same 2-hour limit)
+
+**Clock.** `date -u` at the first command: **18:01:01 UTC**. The step began at **16:17:01 UTC**, so this
+session opened **104 minutes** in, with about 16 minutes of the 120-minute cap left. The continuation
+arrived after the artifact had already been committed, so this session adds no repair: no ledger row, no
+cost cell, no status, no docket cell and no shortlist line is edited. **Counts for the whole step remain
+0 sources, 0 information items, 0 ideas.**
+
+**What was read.** This note; `git log -3` (the tenth session's commit `7b9b571a7` is the top 2320
+commit; the two below it belong to 2322); the output set in `results/gather_2320_20261208/`; and the
+close controls. Nothing else in the file tree was opened for computation. No public source was opened:
+`RESEARCH_STATE` closes lane 1's next sweep until **2026-12-11 03:30 UTC** and lists a docket repair
+among the steps with no reading floor, so a reading order cannot be followed past that rule in this
+session either.
+
+**Spot checks taken fresh this session (three, none a re-run of a numbered check).**
+
+- The one folded id, `I2242-7`, now has exactly **one** occurrence in `notes/IDEAS.md` (`:46163`), and its
+  hypothesis phrase `23 injectivity drops` occurs **1×** in `GATHER_2242.md` and in the folded row there,
+  so the "verbatim in its gather note" rule holds by direct grep as well as by `new_rows.tsv`'s 3/3.
+- `docket_align.tsv` holds **40** data rows and **40** distinct ids (no duplicate, no missing id), and the
+  two spot-read rows quote a ledger cell that matches the file's own cost cell after the receipt pointer.
+- The shortlist's live ranking block carries the corrected `I2295-4` line at rank 9 (`:24`) while the
+  older refresh block at `:83` still reads `30 min`; that older block is below the twenty and stage 5
+  forbids touching it ("the older refresh blocks below are untouched"), so the two readings are the
+  intended state, not a defect. The twenty's order is unchanged.
+
+**Close controls, five of five, checked once at 18:02 UTC.**
+
+- (a) `results/gather_2307_20261208/docket.tsv` = **40** data rows (41 lines). **Pass.**
+- (b) `docket_costs.tsv` verdict column = **3 agree / 25 differ / 12 no ledger row**. **Pass.**
+- (c) `grep -cE '^\| *I[0-9]' notes/IDEAS.md` = **605** (604 before the step's one fold). **Pass.**
+- (d) `notes/pending/` absent (`test -d` fails). **Pass**; no fold owed, none opened, and none must exist
+  at close.
+- (e) `I2298-8`'s cost cell begins `1 h`; `I2298-4`'s begins `2 h`. **Pass.**
+
+**Counts for the whole step: 0 sources, 0 information items, 0 ideas.**
+
+**Close.** `date -u` at close: **18:05 UTC**; the step ran 16:17:01–18:05 UTC, about **108 minutes** of
+its 120-minute cap, across eleven sessions. The deliverable (`notes/gather/DOCKET_2320.md` plus the seven
+receipts named in the header, with `continuation8/` carrying the clock and control audits) was committed
+before this session began; this session's commit adds this section and `COUNTS.txt` only. No test was
+run, no statistic computed, no Eye-derived file opened, no network and no image. `notes/pending/` absent.
+
+**Limits (eleventh session).** The task's 110-minute reading mark (18:06 UTC) falls after the cap-free
+point of this record: the artifact was complete and committed at 17:59, so continuing to read would be
+reading without a place to record it in the step's own count, which the gathering rules do not allow for
+a repair step.
