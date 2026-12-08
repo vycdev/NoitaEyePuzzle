@@ -1,6 +1,6 @@
 # Synthesis: the eighteen aligned windows and the East/West sets, beside the lab's thirteen-window registry
 
-Lane 3, step 2303, five sittings. **Synthesis only.** First session start `date -u` 2026-12-08 07:08:13 UTC,
+Lane 3, step 2303, six sittings. **Synthesis only.** First session start `date -u` 2026-12-08 07:08:13 UTC,
 screening to 07:26, note to 07:50. Second session about 07:56–08:05: screened the two gather notes
 that landed after the first pass (`GATHER_2301`, `GATHER_2302`), widened the synonym set over `IDEAS.md`,
 merged and re-ranked. Third session 08:08–08:55: screened the duplicate/copy vocabulary that the window
@@ -341,6 +341,25 @@ rows and the verdict census resolves as recorded; all six receipt files are pres
 sizes. Final counts unchanged: **173 rows, 20 merged claims, 13 contradictions, 18 limits, 72 tests
 ranked, 75 spot-checks, 4 new ideas**. No scratch over 1 GiB exists (`generated/gather2303_add*` deleted
 in the third session; `du` confirms none remains), so nothing further was deleted.
+
+## Sixth sitting (continuation 5, 08:56–08:58 UTC)
+
+The prompt again named `notes/gather/GATHER_2303.md`; that file does not exist, and this note is the
+step's own record, committed through the fifth sitting. Read first, as instructed: this note and the six
+receipts under `results/gather_2303_20261208/`, plus `git log -3`. Nothing was re-read from source.
+The lane's line in `~/eyeloop/RESEARCH_STATE.md` was checked before reading anything else: it repeats
+that all three territories are read out, that lane 3's sweep is frozen until 2026-12-11 06:58 UTC, and
+that this synthesis is lane 3's only due step — so the not-yet-visited list is still empty, and there is
+no new place in the named order to open. The reading floor (07:08 + 110 min = 08:58 UTC) expired as this
+sitting closed, which the clock confirmed.
+
+With the floor gone and no new place in the order, nothing further was screened and no source was opened;
+the synthesis rules forbid new material for this step anyway. The receipts were recounted mechanically
+as a last consistency check rather than by eye: 173 source rows, 20 merged claims, 13 contradictions,
+18 limits, 72 ranked tests, 75 spot-checks, and four new-idea rows in `notes/pending/step2303_IDEAS_ROWS.md`.
+All match what the note and the earlier sittings report; no scratch over 1 GiB exists in this clone.
+Final counts for the whole step stand: **173 rows, 20 merged claims, 13 contradictions, 18 limits,
+72 tests ranked, 75 spot-checks, 4 new ideas**. Nothing readable appeared and nothing was run.
 
 ## Post-script
 
