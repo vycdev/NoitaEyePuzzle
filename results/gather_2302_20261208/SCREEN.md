@@ -70,3 +70,14 @@ across `notes/gather/*.md`:
 | 4Gamer "Access Accepted" IGF round-ups (2019-01-21, 2019-03-18) | IGF-nominee round-ups, not indexed by the news feeds | Screened by title; no maker interview |
 | GCORES / indienova `Nolla` searches | Zero records; 1,167-byte shell | No body |
 | Interview-term queries (ja/zh/ru + English controls) | Third-party dev interviews citing Noita as inspiration; held English bodies only | No non-English maker interview |
+
+## Third-sitting additions (2026-12-08, 07:31–07:53 UTC)
+
+| Body | Status | Detail |
+| --- | --- | --- |
+| Gamereactor 中国, 《Noita》- Arvi Teikari 訪談 (2019-04-25) | **Read; counts nothing** | Localised duplicate of the held English Gamereactor GDC 2019 interview (S2164-15): two-sentence Chinese blurb plus clip catalogue, no transcript, no 眼/秘密/謎/密碼 |
+| GamePro (`gamepro.de`) | **No body (archive-verified)** | Wayback availability API: no snapshot for `gamepro.de/*noita*` or `gamepro.de/spiele/noita*`; domain CDX filter on `noita`: no rows |
+| GAME Watch, Inside, gamebiz, Dengeki Online | **No body** | Site searches return 404 shells / one 308 redirect; none serves a Noita item |
+| Google News es/pt/de/pl interview-term sets | **No Noita item** | `Noita entrevista` 53 (es) and 76 (pt) results, all the homograph *noite* or unrelated; German 0; Polish 1 (an unrelated *Devil's Hunt* interview) |
+
+The held/unread list is unchanged by this sitting: no new held item and no new counted source.

@@ -30,3 +30,15 @@
 - **Gry-Online's game URL** returns a 404 page (1,245 bytes); **3DJuegos' news tab** returns a 301 shell (293 bytes);
   **Vandal's game page** serves a hub with no preview or article list; **Kanobu's catalogue page** was reachable and
   read (no eye term).
+
+## Third-sitting refusals and dated negatives (2026-12-08)
+
+- **GamePro (`gamepro.de`)**: the Wayback availability API returns no snapshot for `gamepro.de/*noita*` or
+  `gamepro.de/spiele/noita*`, and a domain-wide CDX filter on `noita` returns no rows. The outlet has no archived
+  Noita body, so the earlier "no body" verdict now rests on archive evidence as well as a broken site search.
+- **GAME Watch, Inside, gamebiz, Dengeki Online**: `/search/?q=Noita` returns 404 shells (651, 25,070, 32,119 bytes)
+  and one 308 redirect; no Noita body is served.
+- **Google News, `Noita entrevista` (es, pt), `Noita Interview`/`Noita Intervall` (de), `Noita wywiad` (pl)**: 53, 76,
+  0 and 1 results; none is a Noita item. The Spanish and Portuguese sets are dominated by the homograph *noite*.
+- **Gamereactor 中国 (`gamereactor.cn/video/439393`)**: reachable (200, 78,672 bytes) but carries only the held
+  English interview's two-sentence Chinese blurb and clip catalogue — a localised duplicate, not a second source.

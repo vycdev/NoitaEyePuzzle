@@ -12,8 +12,10 @@ UTC** (110 minutes since 06:03). Reading sessions by `date -u`: the Stage 1 scre
 Spark/Famitsu screen, the additional bodies and the source tables 07:12–07:30; the fold and the first receipt
 write-up 07:20–07:31; the **continuation session from 07:19** (Stage 8: the CEDEC item, targeted interview-term
 queries in four languages, the second-source check on the GDC demo, the GCORES/indienova `Nolla` queries, the route
-refreshes, the Automaton round-ups and the doope set). Reading figure: **about 90 minutes of source reading** across
-the two sessions. The named outlets published a small, finite set of Noita bodies and every reachable one is now
+refreshes, the Automaton round-ups and the doope set); the **third sitting 07:31–07:53** (Stage 9: the Chinese
+Gamereactor edition of the held GDC interview, the GamePro archive probe, the four Japanese site-search endpoints,
+the Spanish/Portuguese/German/Polish interview-term screens, and the cross-check that narrowed F2302-1). Reading
+figure: **about 105 minutes of source reading** across the three sittings. The named outlets published a small, finite set of Noita bodies and every reachable one is now
 read; what is left behind the maker-interview question is reviews, sale notes, store copy and news relays that carry
 no maker speech, and the last unreached bodies are behind external blocks (below). Re-reading held works or counting
 title-only items would earn nothing, and the brief forbids padding. Checkpoints
@@ -31,7 +33,12 @@ was still undecided, because an NPC killed by magic could break a quest, and tha
 books and diaries around the map (F2302-1). That is a statement about how the game's **writing** was to be delivered
 — diegetic, optional, plural — and it is absent from `notes/DEV_STATEMENTS.md` and from 2296's maker facts, whose
 nearest entries are Harjola's "a bit of a mystery thing" and Teikari's "hand-crafted bits that are almost like
-puzzles". Nothing readable appeared; nothing was tested. A **second** first-party statement survives only in Chinese
+puzzles". The third sitting **narrowed this claim**: the English Gamereactor interview with Teikari, recorded at the
+same GDC 2019 and held since GATHER_2164 (S2164-15), already records why the team had deferred its lore — a
+one-line reading summary in that step's note, not a verbatim quotation, and its local English draft is itself a
+translation of the clip. So the
+deferral clause is corroborated in English; what stays new is the **delivery plan** — books and diaries scattered
+around the map — which no held body carries. Nothing readable appeared; nothing was tested. A **second** first-party statement survives only in Chinese
 and is about gameplay rather than writing: the makers removed the polymorph function from random wands because
 players kept accidentally turning themselves into sheep (F2302-2).
 
@@ -282,6 +289,48 @@ conflict with the record's community-side findings, and those community bodies a
 **Result of the continuation:** the slice is read out. No new source passes the maker-speech filter, no named
 property appears, and the step's two Information rows and one Idea stand unchanged.
 
+## Stage 9 — third sitting (07:31–07:53 UTC)
+
+This sitting added no held body and no source that passes the maker-speech filter. It finished three screens the
+earlier sittings left open as shells, and it narrowed the step's one substantive find.
+
+**The Chinese Gamereactor edition of the held GDC interview.** The record's English Gamereactor piece
+(`video/439393`, S2164-15) has a localised sibling at `gamereactor.cn` dated 2019-04-25. Its body was pulled and
+examined: 170 text lines, of which the Noita portion is the **two-sentence translated blurb** ("來自 Nolla Games 的
+Arvi Teikari 非常好心地和我們在GDC 大會上聊了一會兒…") plus the clip catalogue. It contains no transcript, no maker
+sentence beyond that blurb, and none of 眼, 秘密, 隱, 謎 or 密碼. Under the "a machine-translated page is one source,
+not two" rule it is the held English interview in another language, so it counts nothing (S2302-66).
+
+**GamePro, probed by archive instead of by search.** The earlier screen dropped `gamepro.de` because its search is a
+client shell. The Wayback availability API returns **no snapshot** for `gamepro.de/*noita*` or
+`gamepro.de/spiele/noita*`, and a domain-wide CDX filter on `noita` in the URL returns no rows. GamePro therefore has
+no archived Noita body, and the earlier "no body" verdict stands on archive evidence, not on a broken search only
+(S2302-67).
+
+**Four Japanese site-search endpoints.** GAME Watch (`game.watch.impress.co.jp/search/?q=Noita`), Inside
+(`inside-games.jp/search?q=Noita`), gamebiz (`gamebiz.jp/search?q=Noita`) and Dengeki Online
+(`dengekionline.com/search/?q=Noita`) return 404 shells (651, 25,070, 32,119 and a 308 redirect respectively); none
+offers a Noita body. These four were not on the named outlet list; they were checked because each runs its own
+maker interviews in Japanese. No interview surfaced (S2302-67).
+
+**Interview-term screens in the four missing languages.** Google News editions with the local interview word —
+Spanish `Noita entrevista`, Portuguese `Noita entrevista`, German `Noita Interview` and Polish `Noita wywiad` —
+return 53, 76, 0 and 1 items, and **none is a Noita item**: the Spanish and Portuguese result sets are dominated by
+the homograph *noite* ("night") in entertainment headlines, the German set is empty and the single Polish hit is an
+unrelated 2019 *Devil's Hunt* interview. Together with the earlier Japanese, Chinese and Russian sets this closes
+the interview-term screen across all seven languages (S2302-67).
+
+**Cross-check that narrowed F2302-1.** The GDC 2019 floor report and the Gamereactor GDC 2019 interview are two
+reports of the same maker at the same event, and the held English one (S2164-15, read at GATHER_2164) records "why
+the team had deferred fleshing out its lore". The deferral clause of F2302-1 is therefore **already covered in the
+English record**; the part that remains new is the delivery plan — that the intended form was books and diaries
+scattered around the map. F2302-1's coverage cell below is amended to say so, and the step's claim is reduced from
+"a statement absent from the English record" to "a delivery plan absent from the English record".
+
+**Result of the third sitting:** the slice stays read out. The count is unchanged at two Information rows and one
+Idea, the reading figure rises to about 105 minutes, and no named property, no script, no first glyph and no split
+appears in any non-English body read.
+
 ## Sources
 
 | ID | Body | Date | What was read |
@@ -351,12 +400,14 @@ property appears, and the step's two Information rows and one Idea stand unchang
 | S2302-63 | AUTOMATON round-ups: [Weekly Indie Pick](https://automaton-media.com/articles/iotw/20170729-51604/), [IGF nominees](https://automaton-media.com/articles/newsjp/20190104-82662/), [Steam 2020 best-of](https://automaton-media.com/articles/newsjp/20201228-147735/), [writers' GOTY 2020](https://automaton-media.com/articles/columnjp/20201231-147753/) | 2017-07-29 / 2019-01-04 / 2020-12-28 / 2020-12-31 | Full bodies (WordPress API content), no maker quotation about writing |
 | S2302-64 | doope Noita body set: [2019 IGF awards](https://doope.jp/2019/0387508.html), [2020 GDC nominations](https://doope.jp/2020/0198999.html), [2020 GDC awards](https://doope.jp/2020/03101226.html), [2020 release date](https://doope.jp/2020/0995854.html), [1.0 release](https://doope.jp/2020/10108574.html), [2020 Steam Awards finalists](https://doope.jp/2020/12111853.html), [annual best-of](https://doope.jp/2020/12112023.html), [2020 Steam Awards winners](https://doope.jp/2021/01112134.html), [DICE nominations](https://doope.jp/2021/01112774.html), [DICE winners](https://doope.jp/2021/04115532.html), [Epilogue 2](https://doope.jp/2024/04109515.html), [Magicraft](https://doope.jp/2024/11150430.html), [Sandustry](https://doope.jp/2025/06157110.html) | 2019-03 → 2025-06 | Full bodies; award/product/store-copy news, no maker speech |
 | S2302-65 | Steam `appdetails` app 881100, locales `tchinese` and `koreana`; [Kanobu, Noita catalogue page](https://kanobu.ru/games/noita/) | 2026-12-08 / undated | Store copy (1,824 and 1,022 characters) and catalogue text (4,919); no eye or writing statement |
+| S2302-66 | [Gamereactor 中国, 《Noita》- Arvi Teikari 訪談](https://www.gamereactor.cn/video/439393/Noita-+Arvi+Teikari/) | 2019-04-25 | Full page text (170 lines): the held English interview's two-sentence Chinese blurb and clip catalogue; no transcript, no reported sentence, no 眼/秘密/謎/密碼. A localised duplicate of S2164-15, so one source, not two |
+| S2302-67 | Route screens: Wayback availability and domain CDX for `gamepro.de` (`*noita*`, `spiele/noita*`, URL filter `noita`); Japanese site searches at GAME Watch, Inside, gamebiz and Dengeki Online; Google News editions with `Noita entrevista` (es, pt), `Noita Intervall`/`Noita Interview` (de) and `Noita wywiad` (pl) | 2026-12-08 | Zero archived GamePro body, four 404 skill shells, and 53/76/0/1 results of which none is a Noita item (the Spanish and Portuguese sets are the homograph *noite*) |
 
 ## Information
 
 | ID | Statement | Source | Date | Already covered? |
 | --- | --- | --- | --- | --- |
-| F2302-1 | **A first-party statement about how the game's writing was to be delivered, preserved only in the Japanese press.** At GDC 2019, 4Gamer reports Arvi Teikari saying: "テイカリ氏は，2019年内にはアーリーアクセス版をリリースしたいと話していたが，現時点ではストーリーをどのように上乗せしていくのか，まだ決定していないという。これは魔法に巻き込まれてNPCが死ぬことで，クエストが進行できなくなるといった状況が起き得るからだそうで，今のところはマップに書物や日記を点在させるような形を想定しているとのことだった。" — "Teikari said he wanted to release the Early Access version within 2019, but at present they had not decided how to layer a story on top. This is because an NPC caught up in magic could die and make a quest impossible to progress; for now, he said, they were envisaging a form in which books and diaries are scattered around the map." The rationale is mechanical (destructible NPCs make quest chains fragile), and the chosen delivery is diegetic and plural. | S2302-10 | 2019-03-22 | **No.** `DEV_STATEMENTS.md` holds Harjola's "a bit of a mystery thing" (2019-09-21) and Teikari's "hand-crafted bits that are almost like puzzles" (same AMA), but neither the undecided-story statement nor the books-and-diaries plan; 2296's maker delta holds no such sentence. The held GDC 2019 body (S2232-63) is Purho's Independent Games Summit talk, a different GDC event from this floor demo with Teikari; its caption track was swept for secrecy words, not story words. |
+| F2302-1 | **A first-party statement about how the game's writing was to be delivered, whose subject survives in the Japanese press and whose delivery clause is new.** At GDC 2019, 4Gamer reports Arvi Teikari saying: "テイカリ氏は，2019年内にはアーリーアクセス版をリリースしたいと話していたが，現時点ではストーリーをどのように上乗せしていくのか，まだ決定していないという。これは魔法に巻き込まれてNPCが死ぬことで，クエストが進行できなくなるといった状況が起き得るからだそうで，今のところはマップに書物や日記を点在させるような形を想定しているとのことだった。" — "Teikari said he wanted to release the Early Access version within 2019, but at present they had not decided how to layer a story on top. This is because an NPC caught up in magic could die and make a quest impossible to progress; for now, he said, they were envisaging a form in which books and diaries are scattered around the map." The rationale is mechanical (destructible NPCs make quest chains fragile), and the chosen delivery is diegetic and plural. | S2302-10 | 2019-03-22 | **Partly.** The deferral clause is already in the English record: the English Gamereactor interview at the same GDC, held since GATHER_2164 as S2164-15, records "why the team had deferred fleshing out its lore" (read 2026-11-30; that note is a one-line reading summary, not a transcript). `DEV_STATEMENTS.md` also holds Harjola's "a bit of a mystery thing" (2019-09-21) and Teikari's "hand-crafted bits that are almost like puzzles" (same AMA), but neither the books-and-diaries plan nor the mechanical reason (a magic-killed NPC breaking a quest) appears in any held body, English or Finnish; 2296's maker delta holds no such sentence either. Counted only for the delivery plan and the stated reason. |
 | F2302-2 | **A second first-party design statement survives only in Chinese, and it is about gameplay, not writing.** Sina's 2018-06-15 preview (a GamerSky reprint) reports the makers' reason for removing the polymorph function from random wands: "据他们的话说：'因为我们发现玩家总是意外地把自己变成羊。'" — "according to them: 'because we found players always accidentally turned themselves into sheep'." The statement is a design rationale for a balance change: a random wand could ruin a run by transforming the player. It names no eye, glyph, script or writing decision. | S2302-33, S2302-50 | 2018-06-15 | **No** in `DEV_STATEMENTS.md`, 2296's maker facts or the 101-item Steam news register (the record holds the polymorph *design note* image at GATHER_2218 and player talk at GATHER_2238, not this removal rationale). It answers the second clause only. |
 
 ## Ideas
@@ -427,25 +478,30 @@ property appears, and the step's two Information rows and one Idea stand unchang
    interview with a maker; the German, Russian, Polish, Spanish and Portuguese outlets published reviews and product
    news only, and a second reading session's ten interview-term queries in Japanese, Chinese and Russian found no
    further maker interview.
-3. Two real first-party design statements survive in this slice: at GDC 2019, 4Gamer reports Arvi Teikari saying
-   the story was undecided because a magic-killed NPC could break a quest, and that the plan was to scatter books
-   and diaries around the map; and a 2018 Chinese preview reports the makers removing polymorph from random wands
-   because players kept accidentally turning themselves into sheep.
+3. Two first-party design statements survive: at GDC 2019, 4Gamer reports Arvi Teikari saying the story was
+   undecided because a magic-killed NPC could break a quest, and that the plan was to scatter books and diaries
+   around the map; and a 2018 Chinese preview reports the makers removing polymorph from random wands because
+   players kept accidentally turning themselves into sheep. A third sitting found that the English Gamereactor
+   interview at the same GDC already records the deferred lore, so only the books-and-diaries plan is new.
 4. The first is about how the game's writing was to be delivered, the second about gameplay, and neither is about
-   the eye wall; both are absent from the English and Finnish record, and the Japanese press's lack of a maker
-   interview is the dated shape fact that surrounds the first.
-5. The slice is read out; nothing readable appeared, nothing was tested, and the only new idea is a position test
-   for whether the wall ends like a monument rather than a diary.
+   the eye wall; the Japanese press's lack of a maker interview is the dated shape fact that surrounds the first.
+5. The slice is read out after about 105 minutes across three sittings; nothing readable appeared, nothing was
+   tested, and the only new idea is a position test for whether the wall ends like a monument rather than a diary.
 
 ## Limits
 
-- **Reading time** is about 90 minutes across two sessions, short of the brief's 120-minute floor, and the remaining
+- **Reading time** is about 105 minutes across three sittings, under the brief's 120-minute floor, and the remaining
   shortfall is an external-block limitation rather than an early stop. Every reachable Noita body in the named
   outlets is read; the bodies not read are title-only behind Cloudflare 403 (GameStar's 2024 and 2022 pages, 33bits),
   a bot block (VK Play), a 404 or 301 (Gry-Online's game page, 3DJuegos' news tab), an empty hub (Vandal's game
   page) or the archive's "Temporarily Offline" page (Wayback CDX on the 4Gamer game-page prefix and on the Polish,
   Russian and Spanish prefixes tried earlier). Re-reading held works or counting title-only items would add nothing,
   and the brief forbids padding.
+- **The step's one Japanese find is reported narrower than it first read.** The deferral-of-lore clause is
+  corroborated in English by the held Gamereactor GDC interview (S2164-15), so F2302-1 is counted for the
+  books-and-diaries delivery plan and the mechanical reason only. The two reports are independent renderings of the
+  same maker at the same event, which supports the deferral; neither is a transcript of the plan, so the plan stays
+  single-source.
 - **Title-only bodies:** Famitsu's 2024-12-20 sale round-up (a sale list), GameStar's 2024 sale note and 2022 physics-list page 2 (Cloudflare 403), VK Play's
   review (bot block) and 33bits' review (Cloudflare). None is a candidate design source by title, and none is
   counted.

@@ -10,11 +10,12 @@ those languages names the eye wall, the first glyph, the splits, the 83 labels, 
 sets, because the non-English outlets never interviewed the makers about the eye wall at all. The Japanese slice is
 the largest — eleven AUTOMATON Noita-tagged items, eight 4Gamer game-page items, four Game Spark items and five Famitsu items — and it is
 all news, trailers, previews and sale notes, with no maker interview; the German, Russian, Polish, Spanish and
-Portuguese slices are reviews and product news only. The additions are two first-party design statements that survive only outside the English and Finnish record: at GDC
+Portuguese slices are reviews and product news only. The additions are one first-party design statement that survives only outside the English and Finnish record: at GDC
 2019, 4Gamer reports Arvi Teikari saying the story was still undecided because a magic-killed NPC could break a
 quest, and that the plan was to scatter books and diaries around the map, a statement about how the game's writing
-was to be delivered; and a Chinese 2018 preview reports the makers removing polymorph from random wands because
-players kept accidentally turning themselves into sheep, a gameplay rationale. I
+was to be delivered; a later sitting found that the English Gamereactor interview at the same GDC already records
+the deferred lore, so only the delivery plan is new, and a Chinese 2018 preview reports the makers removing
+polymorph from random wands because players kept accidentally turning themselves into sheep, a gameplay rationale. I
 also folded the 2297 and 2298 rows into this ledger (thirteen rows, none run) and refreshed the shortlist with one
 line on each; the 2299 fold receipt was deleted and 2300 was left alone. What comes next is the one new idea, a
 position test for whether the wall ends like a monument rather than a diary, not another pass over a press corner

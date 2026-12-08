@@ -3,7 +3,8 @@
 **One row offered, none tested.** The step read the non-English press for Noita, Nolla Games and the three makers
 and found no body naming the eye wall or any of its properties; the two first-party design statements it recovered
 are Arvi Teikari's GDC 2019 remark that the story was undecided and the plan was to scatter books and diaries around
-the map (writing delivery), and a Chinese 2018 preview's maker rationale for removing polymorph from random wands
+the map (writing delivery; the deferral clause is corroborated in English by the held Gamereactor GDC interview, so
+only the delivery plan counts as new), and a Chinese 2018 preview's maker rationale for removing polymorph from random wands
 because players kept turning themselves into sheep (gameplay). The row below turns the writing statement into a
 position test on the published panels; it is not a reading and predicts no plaintext.
 

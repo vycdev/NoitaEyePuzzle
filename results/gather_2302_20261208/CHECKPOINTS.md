@@ -30,3 +30,17 @@ per-minute logs. Hard stop 09:03:53 UTC.
 
 Reading figure after both sessions: **about 90 minutes**; the remaining shortfall is the external blocks listed in
 `REFUSALS.md` and the finite size of the slice. Hard stop 09:03:53 UTC.
+
+## Third sitting (same step, same lane, 2026-12-08)
+
+| Clock (`date -u`) | Stage |
+| --- | --- |
+| 07:31:34 | sitting start; prior note, receipts, `git log -3`, pending files and `~/eyeloop/RESEARCH_STATE.md` read |
+| 07:35–07:36 | Gamereactor 中国 body pulled and examined; GamePro Wayback probes; 4 Japanese site searches |
+| 07:44–07:45 | Spanish/Portuguese/German/Polish interview-term screens (Google News editions) |
+| 07:48–07:53 | cross-check of F2302-1 against S2164-15; note, receipts and ledger amendments; checks |
+
+Reading figure after three sittings: **about 105 minutes**. The brief's reading mark (110 minutes since 06:03, i.e.
+07:53 UTC) was reached; the brief's 120-minute floor was not, and the shortfall is the finite size of the slice plus
+the external blocks in `REFUSALS.md`, not an early stop. No held body was re-read for credit; every new read this
+sitting returned a dated negative. Hard stop 09:03:53 UTC.
