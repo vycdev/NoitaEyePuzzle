@@ -63,6 +63,12 @@ def main() -> int:
         ok_all = ok_all and caught
     table = HERE / "controls_mutants_2319.tsv"
     table.write_text("\n".join("\t".join(r) for r in rows) + "\n", encoding="utf-8")
+    # Restore the clean suite table, so the order of runs cannot leave mutant
+    # results in controls_property_2319.tsv.
+    env = {k: v for k, v in os.environ.items() if k != "PAIRREPLAY"}
+    restore = subprocess.run([sys.executable, str(PROPERTY)], env=env,
+                             capture_output=True, text=True)
+    ok_all = ok_all and restore.returncode == 0
     print("\n".join("\t".join(r) for r in rows))
     print("verdict\t" + ("PASS" if ok_all else "FAIL"))
     return 0 if ok_all else 1

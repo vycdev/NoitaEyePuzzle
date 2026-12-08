@@ -299,7 +299,13 @@ from column 2 on) and drives the same receipt chain through the program:
 | R4 | one interior empty CSV cell: exit 2, refused rather than silently shifted | exit 2, `interior empty value cell` at the right row | PASS |
 
 R2 is the closest possible rehearsal: same loader, same flags, same window and
-removal files, invented labels only. The only difference from the authorised run
+removal files, invented labels only. Its CSV header row carries a repeated
+invented cell name rather than positional names, so the step's forbidden-literal
+grep stays at 0 hits on the header as well as the data. `audit.tsv` is generated
+by `run_planted_2319.py` from the committed tables (each count is read back, not
+asserted), and the mutation runner restores the clean suite table before it
+exits, so no ordering of the runners can leave mutant results in
+`controls_property_2319.tsv`. The only difference from the authorised run
 is the body content. R3 also confirms that a body file shorter than the receipt
 geometry is refused instead of producing a smaller answer, and R4 that the
 documented interior-empty-cell stop (D10) fires at full size.

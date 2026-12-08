@@ -35,7 +35,7 @@ def invented_row(bid):
 
 
 def write_csv(path, bodies, interior_gap=False, truncate=None, truncate_len=4):
-    lines = ["id,name," + ",".join(f"c{i}" for i in range(BODY_LENGTH))]
+    lines = ["id,name," + ",".join("L" for _ in range(BODY_LENGTH))]
     for bid, labels in enumerate(bodies):
         values = list(labels)
         if truncate is not None and bid == truncate:

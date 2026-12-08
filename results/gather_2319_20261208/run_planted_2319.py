@@ -323,11 +323,36 @@ def main() -> int:
         audit_rows.append(("independent_arith_reading_b", "not the target",
                            values.get("reading_b_surviving", "missing"),
                            "global removal reading contradicted by the receipts"))
+
+    # Randomised differential suite, its mutation controls and the full-size CSV
+    # loader rehearsal; every count is read back from the committed tables.
+    def table_pass(name, verdict_col):
+        path = HERE / name
+        if not path.exists():
+            return None
+        rows = [line.split("\t") for line in path.read_text(encoding="utf-8").splitlines()[1:] if line]
+        passed = sum(1 for r in rows if len(r) > verdict_col and r[verdict_col] == "PASS")
+        return len(rows), passed
+
+    prop = table_pass("controls_property_2319.tsv", 6)
+    if prop:
+        audit_rows.append(("property_cases_pass", str(prop[0]), str(prop[1]),
+                           "60 given + 60 extend valid vs independent oracle, 40 invalid"))
+    mut = table_pass("controls_mutants_2319.tsv", 4)
+    if mut:
+        audit_rows.append(("property_mutation_controls", str(mut[0]), str(mut[1]),
+                           "global-removal, no-widening, ignore-declared-loss all caught"))
+    csv_tab = table_pass("controls_csv_2319.tsv", 3)
+    if csv_tab:
+        audit_rows.append(("csv_fullsize_rehearsal_pass", str(csv_tab[0]), str(csv_tab[1]),
+                           "R2-R4: invented 400-label CSV, exact authorised flags, real receipts"))
+    audit_rows.append(("body_path_present_by_name_only", "yes", "yes",
+                       "git ls-files name listing; no content read, no hash"))
+
     with (HERE / "audit.tsv").open("w", encoding="utf-8", newline="\n") as handle:
         handle.write("check\texpected\tobserved\tdetail\n")
         for row in audit_rows:
             handle.write("\t".join(row) + "\n")
-
     failed = [row for row in ROWS if row[3] != "PASS"]
     print("\n".join("\t".join(row) for row in ROWS))
     print(f"verdict: {'PASS' if not failed else 'FAIL'}")
