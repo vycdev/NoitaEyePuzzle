@@ -57,3 +57,15 @@ New "Step 2305 refresh" section at the top; the 2302 refresh is marked supersede
 - No pending file was folded or deleted in this sitting. `notes/pending/step2305_IDEAS_ROWS.md` now holds four
   rows: its own step's file is the one the task's stage 6 requires, and this note is its journal entry, so the
   next lane-1 step folds it before new work.
+
+## Sitting 7 (pass 7): no fold, one duty verified
+- No pending file folded this sitting. notes/pending/step2303_IDEAS_ROWS.md and step2304_IDEAS_ROWS.md remain:
+  both notes now exist in this clone, but RESEARCH_STATE.md at 09:05 UTC still lists 2304 as in flight and no
+  review line credits either, so folding them would pre-empt the review. The task's "no journal entry yet"
+  premise is stale and this is recorded in the note.
+- notes/pending/step2305_IDEAS_ROWS.md remains by design; this note is the step's journal entry and the next
+  lane-1 step folds it.
+- The journal's lane-1 duty for the 2026-12-07 19:10 correction was verified already executed in notes/IDEAS.md
+  (I2271-1 reworded, four rows struck with the pointer) and in notes/GATHER_SHORTLIST.md (only the notice line).
+- No line of notes/IDEAS.md was otherwise edited this sitting except the daily-summary count and the header
+  comment's stale-premise clause.

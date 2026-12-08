@@ -1,6 +1,6 @@
 # Synthesis: the first glyph (label 66), the five splits, and the makers' hiding habits
 
-Lane 1, step 2305. **Synthesis of our own accepted record.** Five sittings. The first began `date -u`
+Lane 1, step 2305. **Synthesis of our own accepted record.** Seven sittings. The first began `date -u`
 **2026-12-08 08:15:45 UTC** and committed pass 1 at 08:25 (72 rows, 12 claims, 11 contradictions, 29 tests); the
 second began 08:26 and ran a second pass, stopping once the widened terms stopped yielding new live rows (the
 runner's 110-minute reading floor was not padded, per the task's no-padding rule): pass 2 re-screened with a wider
@@ -23,7 +23,7 @@ every I-row in `GATHER_2260`–`GATHER_2302` was compared with `source_rows.tsv`
 name the head, the splits or a maker habit were read. It found **31 live rows** the earlier screens had missed (the whole second half of the 2274 index family,
 plus 2266, 2267, 2275, 2276, 2277, 2284, 2288 rows), of which two came from a sweep of `GATHER_2140`–`GATHER_2255`
 (`I2140-2`, `I2256-15`). Three claims (M35, M36, M37), three contradictions (C23–C25) and 29 ranked tests follow.
-The table is now **200 rows** and the ranked list **128 tests** after six sittings; a sixth sitting screened the one place the task names that the earlier screens had not used as a list, `notes/GATHER_SHORTLIST.md`, and added twenty rows (six idea rows and fourteen fact rows), five claims, four contradictions, two limits and seven tests. `~/eyeloop/RESEARCH_STATE.md` records that every territory is read out and no outside corner remains,
+The table is now **210 rows** and the ranked list **128 tests** after seven sittings; a sixth sitting screened the one place the task names that the earlier screens had not used as a list, `notes/GATHER_SHORTLIST.md`, and added twenty rows (six idea rows and fourteen fact rows), five claims, four contradictions, two limits and seven tests. `~/eyeloop/RESEARCH_STATE.md` records that every territory is read out and no outside corner remains,
 so the continuation's "sources not yet in the note" cannot exist; no new source was opened. No network fetch, no test, no
 formula evaluated, no arithmetic at 83, 1,027, the window lengths or the panel counts, no Eye input read or
 hashed, no image read. No research code was written or run: two no-op `print` statements earlier in the step and a
@@ -31,7 +31,7 @@ handful of plain text substitutions and text-matching commands (one `perl -pi`, 
 to list and dedupe ids and row lines) were issued, none of which computed a statistic or read an input. `ORCHESTRATOR.md` is not in this clone, so the sixth-pass
 review is used only as the brief quotes it; the album-ring rows and the maker records are used as already quoted
 in `GATHER_2262`, `GATHER_2265`, `GATHER_2268`, `GATHER_2287`, `GATHER_2296`, `GATHER_2299` and `GATHER_2302`,
-not re-read at source. Receipts: `results/gather_2305_20261208/` (twenty files). No scratch was created.
+not re-read at source. Receipts: `results/gather_2305_20261208/` (twenty-six files). No scratch was created.
 Runner counts: **0 sources, 0 information items, 0 tests**; five ideas, each new reasoning from named rows
 (I2305-1…-5 in `notes/pending/step2305_IDEAS_ROWS.md`).
 
@@ -39,7 +39,7 @@ Runner counts: **0 sources, 0 information items, 0 tests**; five ideas, each new
 
 The record says the nine bodies share **exactly one glyph, label 66**, and then fork at body positions **2, 5, 9,
 20 and 24** — though one published raw table prints **66 at raw 1 and 5 at raw 2 in all nine**, so even the number of shared cells is contested (C27, M41); it does **not** say what the glyph or the splits mean, and the two things it says most often about
-them are incompatible. Two hundred live accepted rows bear on one of the three parts (two
+them are incompatible. Two hundred and ten live accepted rows bear on one of the three parts (two
 of them method rows) and merge into forty-two claims (pass 1 found 72; pass 2 widened the terms and added 36, which is a correction: pass 1's claim
 to have listed every such row was wrong, because whole analogy families — chancery frames, incipits, signal and
 file heads — had only been sampled; pass 3 added 38 more from the rhetoric, codicology, annotation and
@@ -52,7 +52,8 @@ what a split is an edge *between* is not — maker unit, window boundary, header
 composition join or
 no-repeat segment mark are all live. The makers add a documented habit and a documented silence: where they publish
 invented writing it is keyed, read 1:1 and says a short thing, and their public record never once names the
-panels, label 66 or the splits. The cheapest live question with an answer behind it is whether positions 2–3 are
+panels, label 66 or the splits; the habit's prediction has also already failed once, since players read the
+album ring within days while the eyes have gone six years unread (C29). The cheapest live question with an answer behind it is whether positions 2–3 are
 a header field (I2294-2, four cells, ten minutes); the next two are whether the cell after the head is a
 relation slot (I2278-5, 25 minutes) and whether type diversity jumps at the first split (I2278-3, 30 minutes);
 the most decisive is whether label 66 has any successor dependence (I2301-9, one hour). The fifth pass added the
@@ -63,12 +64,14 @@ appeared and nothing was run.
 ## Five-line summary
 
 1. **What was done:** screened the Information and Ideas tables of `GATHER_2161`–`GATHER_2302`, plus `EYE_FACTS`,
-   `IDEAS` and `DEV_STATEMENTS`, for every row that names the head, label 66, the splits at 2, 5, 9, 20 and 24, or
-   a maker's hiding habit; 200 live rows survive, merge into 42 claims and yield 28 contradictions, and 36 struck
+   `IDEAS`, `DEV_STATEMENTS`, the ranked shortlist, the orchestrator's journal and the research-state file, for
+   every row that names the head, label 66, the splits at 2, 5, 9, 20 and 24, or
+   a maker's hiding habit; 210 live rows survive, merge into 42 claims and yield 29 contradictions, and 36 struck
    or answered rows met by the same terms are listed separately.
 2. **What the record says:** one shared glyph, label 66, then forks at 2, 5, 9, 20, 24; the head is either a fixed
    entry or pooled text; the splits are either maker edges or furniture; and no row measures either.
-3. **Where it disagrees with itself:** the fixed-entry and pooled readings are both live, a published table puts two identical cells where the correction puts one, I2301-9 sharpens rather
+3. **Where it disagrees with itself:** the fixed-entry and pooled readings are both live (the state file tilts
+   to the fixed entry without measuring it), a published table puts two identical cells where the correction puts one, I2301-9 sharpens rather
    than repeats I2292-1, a layout label (I2274-20) competes with both, the 2–3 pair competes with the fork at 2,
    and the 2271 "66-glyph run" reading was struck on 2026-12-07 and must not return.
 4. **What the makers add:** a keyed, 1:1, short-text habit (album rings, altar runes, ESA stands) that predicts a
@@ -572,8 +575,65 @@ therefore enters it at 16/h, fourth overall and first among pass-6 rows.
 
 **What this pass changes.** The table is a ledger-derived sample too, not a census, and this sitting's yield
 (six rows in one id diff) again shows it: the honest count is 200 live rows, 42 claims, 28 contradictions,
-23 limits and 124 tests. The top three are unchanged, because nothing here asks a cheaper question than four
+23 limits and 124 tests at the close of this pass; the journal and state-file screen (Pass 7) brings the final
+tally to 210 rows, 42 claims, 29 contradictions, 24 distinct limits and 128 tests. The top three are unchanged, because nothing here asks a cheaper question than four
 cells at positions 2–3.
+
+## Pass 7 — the journal and the state file, the two named ledgers not yet screened (seventh sitting, 09:40–10:05 UTC)
+
+The task names "this journal", and the continuation names `~/eyeloop/RESEARCH_STATE.md`. Neither had been
+screened as a list: the sixth sitting only quoted RESEARCH_STATE's stop line, and the note said ORCHESTRATOR.md
+was not in this clone. Both are in `~/eyeloop/`, and both were read for this property and nothing else. They are
+reported as ledger rows (id prefixes J and R) rather than as gathering sources, because they are the loop's own
+direction and summary, not evidence — and the ten rows they yield are kept apart from the 200 accepted rows for
+that reason. Ten rows, no new claim, one new contradiction, one new limit, no new test.
+
+**What the journal adds.** Three things, and only the third is new. First, provenance: `J2305-1` is the
+authoritative statement of the correction this note had been quoting at second hand, and `J2305-2` records that
+I2271-1 must lose "after 66" and that the four 2271 rows are struck. That ledger duty is the one the journal lays
+on lane 1 at its next fold, and it is verified done: IDEAS.md's folded row reads "after the shared opening"
+(the source row still says "and after 66", which is why the fold edited it), the four rows carry the
+2026-12-07 19:10 pointer, and the shortlist's only mention of them is the correction notice itself, not an entry.
+`J2305-3` adds the naming rule ("the first glyph (label 66)", never "the shared 66"). Second, the maker side gains
+a fact: `J2305-4` records that the ring is the game's rune font used as a one-to-one substitution of an English
+sentence **and that a player read it within days** — stronger than "1:1 English", because the ring was legible to
+an outsider. `J2305-5` and `J2305-7` bound the maker set to exactly three artefacts (ESA's substitution and crib,
+the diary cipher, the album rings), so no fourth habit can enter the analogy without a new source. Third, the
+caution: `J2305-6` says every lane is mining one analogy past the point of return and gives the falling yields
+(11, 3, 2, 1 and 9, 7, 1, 4 and 11, 6, 3, 7 accepted ideas per step) while closing those lines at 2283–2285.
+It strikes nothing, and this note keeps the analogy rows, but it is the planner's own statement that they weigh
+less than their row count suggests — which is the same thing the note's Stage-9 limit says.
+
+**What the state file adds.** `R2305-1` restates M1 and M6 in one line, which is corroboration only. `R2305-2` is
+the one place in the whole record that ranks the two head readings: "the head is likelier a fixed entry than
+pooled letters." It is a planner's summary of the same rows, not a measurement, so it is recorded as a weighting
+under M2 and **not** as a resolution of C1; that limitation is `L24`. `R2305-3` records that every territory is
+read out, which is why the continuation's "new sources" cannot exist — the only named places still unscreened
+were these two ledgers themselves.
+
+**One contradiction, C29, not smoothed.** The ring was read within days; the eyes have not been read in six
+years. Side A is `J2305-4` with `I2262-3` (M9); side B is M11 and the record's standing no-readable-text result
+(EYE_FACTS hand-off, `R2305-1`). The natural reconciliation — the ring's plaintext is a short English sentence
+guessable from the artwork's context, while the eyes have no external crib — is a hypothesis, not a row, and is
+not counted. The contradiction matters because it is the sharpest bound on the maker analogy: the habit predicts
+that a maker-made substitution is legible to an outsider, and for the eyes that prediction has failed for six
+years, so either the eyes are not that kind of text or the missing piece is a crib the analogy cannot supply.
+
+**Two receipt defects found while checking the counts.** `limits.tsv` held two clashing pairs (two L22s and two
+L23s); the note's L22 (successor power) and L23 (numbering convention) are the later pair, so the earlier pair is
+renumbered L25/L26 in place and now sorts out of order. `merged_claims.tsv` carried the non-id "M2 (additions)"
+twice; its clause and its five F-rows are folded into M2 and the stray lines removed. The category counts in the
+pass-6 paragraph (108 head, 57 splits, 24 maker, 3 neither) were never true of the file: its own tally before this
+sitting was 115 head, 58 splits, 24 maker and 3 neither (one maker row spells the verdict "maker habit"), and
+after the ten J/R rows it is 119 head, 58 splits, 27 maker and 6 neither. The file is the authority and the prose
+counts were stale.
+
+**Spot check.** Ten rows re-read against their source notes (`correctness_check_pass7.tsv`): `I2271-1` (kept, its
+journal edit verified), `I2271-2` and `I2271-12` (struck), `I2262-3` and `I2268-10` (maker), and `F2288-26`,
+`I2294-2`, `I2292-1`, `I2301-9`, `I2300-3`. All ten match id, step and claim; sixty-six in all.
+
+**Ranking: unchanged at 128.** The journal names no test on the property; its one property instruction is the
+ledger fix, which is verified rather than ranked (`ranking_pass7.tsv` records the null result).
 
 ## Stage 9 — limits of this synthesis
 
