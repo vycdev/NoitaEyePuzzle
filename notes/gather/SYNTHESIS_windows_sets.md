@@ -15,8 +15,8 @@ No scratch was created; the temporary additions files under `generated/gather230
 
 The record holds this property more densely than any other single one: 142 accepted rows name it and they
 merge into eighteen claims. But it has named the property four different ways — a community 28-window
-diagonal scan, the eye-vibe corpus's seven adjacent contexts plus a four-wall 28-triangle passage, the
-research lab's thirteen fixed windows, and our eighteen windows with 246 repaired pairs — and has carried
+diagonal scan, a seven-context chord system, the research lab's thirteen fixed windows plus its separate
+four-wall 28-triangle passage, and our eighteen windows with 246 repaired pairs — and has carried
 five different "copy equality" counts (378, 404, 365, 269, 246) with no crosswalk, so most apparent
 disagreements are naming problems rather than disagreements about the glyphs. Two disagreements are real:
 the panel's statistical status (M7/C2) and what the eighteen are a count of (M17/C12, windows or
@@ -91,7 +91,7 @@ or a community/lab claim quoted in a gather note. And the non-English press row 
 | M7 | Its statistical status is contested four ways | I2228-1, I2240-3, I2240-12, I2234-3/-7/-14, fact33, F2301-4 |
 | M8 | The adjacent-geometry status moved from 18/0/3 to "injection artifact" | F2297-2, F2300-9 |
 | M9 | The lab's thirteen windows are a different object with their own coordinates and findings | F2291-1/-2/-4…-13/-25, F2294-1, F2300-3, F2300-9 |
-| M10 | Four registries are in play (28, seven contexts, 13, 18) | F2229-12, F2297-2, F2291-1, F2251-32, fact6/7 |
+| M10 | Four registries are in play (28, seven contexts, 13 plus the 28-triangle passage, 18) | F2229-12, F2297-2, F2291-1, F2294-1, F2251-32, fact6/7 |
 | M11 | East and West pair, with one unresolved swap, and the pairing is corroborated by the first-symbol digit chain | F2205-19, F2291-18, F2291-19, F2291-23 |
 | M12 | At cell level the sides barely differ: two disjoint cells, and a ladder from 0.069 to 0.478 to 0.544/0.567 | F2251-19, F2251-20, I2251-2, I2251-4 |
 | M13 | The community closed East/West parity by argument, not by count; our reflection, overlay and half-text screens all returned NOTHING | F2251-38, F2208-116, A82, A28, A49, G08 |
@@ -205,12 +205,12 @@ own 46-triangle join already supplies a candidate container for every pair insid
 
 ## Stage 7 — the check
 
-Thirty-six cited rows re-read against their sources (eighteen in the first session, eighteen in these
+Thirty-eight cited rows re-read against their sources (eighteen in the first session, twenty in these
 continuations): `F2242-14`, `F2291-1`, `F2291-7`, `F2291-13`, `F2291-18`, `F2291-19`,
 `F2251-19`, `F2251-20`, `F2300-3`, `F2300-9`, `F2288-25`, `F2239-2`, `I2300-4`, `F2175-4`, `fact165`,
 `fact166`, `fact170`, `fact176`, `I2301-14`, `I2301-7`, `I2132-5`, `I2267-2`, `I2140-1`, `I2237-4`,
 `I2248-1`, `I2288-6`, `I2288-7`, `I2288-9`, `I2294-5`, `I2291-6`, `I2240-10`, `I2237-1`, `I2251-11`,
-`F2228-10`, `F2240-29`, `F2240-28`.
+`F2228-10`, `F2240-29`, `F2240-28`, `F2294-1`, `F2251-32`.
 All match on id, step and claim
 (`spotcheck.tsv`). Defects found and corrected: `F2300-3` sits at line 363 of its note, not 367 (that
 line is `F2300-7`); `F2251-20` also prints bin-width values 0.533/0.456/0.511, which the merge row had
@@ -218,7 +218,8 @@ reduced to the single 0.478; `I2248-1`'s "is East 1" is a prediction, not a resu
 `I2288-7` says the cell after raw 129, not raw 130; `I2140-1` says "designed stereo pair", not "two
 views of one image"; the density calibration had the two published thresholds in the wrong order (0.28
 belongs to t=30, 0.0034 to t=150) and now states them that way; and thirteen ranked tests had no
-source row, now all present.
+source row, now all present; and M10 had placed the lab's four-wall 28-triangle passage in the wrong
+registry and cited the community's first-noticed isomorph for it, now split into F2294-1 and F2251-32.
 
 ## Sources this synthesis used
 

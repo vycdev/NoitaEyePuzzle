@@ -11,7 +11,7 @@ panel and the East/West cell split.
 
 | Idea | Hypothesis | Expected observation | Test | Result | Numbers |
 | --- | --- | --- | --- | --- | --- |
-| I2303-SYN | The eighteen aligned windows and the East/West sets can be settled to a ranked shortlist by synthesis alone, without any new measurement | Every accepted row on the property merges into one of eighteen claims; the four registries and the five equality counts turn out to be naming problems, not disagreements about the glyphs | Screen the Information and Ideas tables since 2161 plus EYE_FACTS, IDEAS and DEV_STATEMENTS; merge; mark contradictions; rank the named tests | SYNTHESIS done, nothing new readable | 142 rows screened (102 window, 34 East-West, 5 both, 1 neither), 18 merged claims, 12 contradictions, 15 limits, 58 tests ranked, 36 rows spot-checked, 0 windows or glyphs counted |
+| I2303-SYN | The eighteen aligned windows and the East/West sets can be settled to a ranked shortlist by synthesis alone, without any new measurement | Every accepted row on the property merges into one of eighteen claims; the four registries and the five equality counts turn out to be naming problems, not disagreements about the glyphs | Screen the Information and Ideas tables since 2161 plus EYE_FACTS, IDEAS and DEV_STATEMENTS; merge; mark contradictions; rank the named tests | SYNTHESIS done, nothing new readable | 142 rows screened (102 window, 34 East-West, 5 both, 1 neither), 18 merged claims, 12 contradictions, 15 limits, 58 tests ranked, 38 rows spot-checked, 0 windows or glyphs counted |
 
 ## New idea rows
 
