@@ -289,6 +289,65 @@ property", the lane's not-yet-visited list is empty, and the next delta sweeps a
 not before 11 December. The step therefore closes early, as its instructions allow,
 rather than opening sources it has been told not to add.
 
+## Continuation 3 — the pins held through every later commit
+
+A fourth session of this step opened at 15:17 UTC (`date -u`), read the note and all
+seven receipts, and ran one new checker, `verify_head_2316.py`, writing
+`verify_head_2316.tsv`. It added no research work and no counts over glyphs; every
+check below is a comparison of file bytes, object ids or the presence of a sentence.
+Clock at close, 15:20 UTC — one hundred minutes inside the 17:00:42 deadline.
+
+**The freeze at HEAD, not only at the start pin.** Stage 1 compared each file at this
+step's start commit `4d8b1e072`. Three of this step's own commits and lane 1's step
+2315 have since landed, so the comparison was run again at HEAD `25775c948`: all 22
+present files still hash to their `sha_start` blob, **0 drifted, 0 missing**. The
+freeze therefore survives the later commits, which is the property a sitter actually
+needs; a pin that held only at the commit it was taken would have been worthless.
+
+**Every pin re-derived from the pack commit object.** `git rev-parse 00eb5d9f9:<path>`
+was re-run for all 23 rows: 22 resolve and equal `sha_pack`, the 23rd is the photograph
+pseudo-file, which the manifest itself declares absent, and there are **0 mismatches**.
+So both ends of the drift column are real object ids, not copied text.
+
+**The pack prose names nothing a protocol needs that is unpinned.** The prose of
+`SITTING_PACK_2314.md` was read this session for the first time (the earlier sessions
+had read only its three tables), because the stage-1 rule is "every file the pack
+names". It contains 14 distinct path-like tokens; 10 are manifest rows. The four that
+are not are a lane-duty sentence saying what the pack did **not** touch
+(`notes/IDEAS.md`, `notes/GATHER_SHORTLIST.md` — mutable files lane 1 owns, which must
+not be pinned to a step's commit), the pending file it deleted in 2314
+(`notes/pending/step2311_IDEAS_ROWS.md`, absent, as the task also states), and the
+directory `results/gather_2314_20261208/`. No protocol opens any of them, so the
+manifest's coverage is complete without them.
+
+**The rule, against the quoted row that records it.** `F2258-9` in `GATHER_2258.md`
+states that the two published conventions differ by one character on some panels and
+names which bodies were already canonical; the note's rule (drop the first symbol of
+each body) plus the per-body length check is what lands the build on the printed
+98/102/117/101/136/123/118/119/113. The row and the rule agree; no value was touched.
+The stream at HEAD still has the header `message|position|label`, 1,027 data rows, and
+a sha256 equal to `stream_manifest.json`.
+
+**The docket sentence and the edits around it.** The sentence appears exactly once in
+`TEST_DOCKET_20261208.md` (lines 140–141) and cites `SITTING_PACK_2314.md`; the commit
+it names, `121b373b8`, and the id-correction `09b9d5e24` are both ancestors of HEAD, so
+the citation survives the rebase that rewrote the earlier id. All five 2316 commits
+were checked file by file: **0 files outside this step's own outputs** other than the
+one docket paragraph (2 insertions, 1 deletion). No pending rows are owed and
+`notes/pending/step2316_IDEAS_ROWS.md` does not exist, as the task requires.
+
+**On further reading, again.** The continuation template asks for new sources until
+110 minutes past 15:00 UTC. This step's bar is `0 sources, 0 information items,
+0 ideas`; it bars a reading floor, bars network requests, and its own note has already
+read the fixed set of pack files and receipts it needs. The lane's "not yet visited"
+list in `~/eyeloop/RESEARCH_STATE.md` is empty in so many words ("every territory is
+read out and no outside corner remains on a named property"), the next lane-2 sweep is
+not due before 2026-12-11 05:30 UTC, and the state file's own plan for the interval
+says no lane has anything to do until 11 December. There is therefore no new source in
+this lane's remit to open, and opening one would break the counts this step must
+report. The step closes early, as its instructions permit, rather than manufacturing
+reading to fill the clock.
+
 ## What the owner's sitting decision now rests on
 
 It rests on frozen bytes rather than a promise: any sitting 1–4 run now begins
@@ -299,4 +358,6 @@ step; sittings 1, 3, 4, 5 and 6 have their inputs on the record, with sitting 3'
 `I2288-7`, sitting 5's `I2274-20` and `I2290-10` strong form still blocked by the
 image rule and four rows running on quotes labelled as such. No test was run, so
 the owner's choice of sitting remains exactly where step 2314 left it, now safer
-to execute.
+to execute. The pins were re-checked a third time at the step's close, after three
+later commits, and still compare equal: the owner is choosing between sittings on
+bytes that are the same bytes today as at the pack commit `00eb5d9f9`.
