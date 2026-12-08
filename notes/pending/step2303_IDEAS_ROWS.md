@@ -2,16 +2,17 @@
 
 Summary in plain English: I merged what the loop's own accepted notes say about the eighteen
 relabelled windows and the East/West question, and found that they name four different window
-registries whose counts (378, 404, 365, 269, 246, 239) have never been joined up, and that about 22
-of the 246 copy pairs may not be copies at all. Nothing readable was produced and no new source was
-read, but the merge gives a ranked list of fifty-eight named tests whose three cheapest audit the copy
-panel and the East/West cell split.
+registries whose counts (378, 404, 365, 269, 246, 239) have never been joined up, that about 22
+of the 246 copy pairs may not be copies at all, and that a whole second vocabulary ("copies",
+"duplicates") hides thirteen rows about where copied passages differ. Nothing readable was produced
+and no new source was read, but the merge gives a ranked list of seventy-two named tests whose three
+cheapest audit the copy panel and the East/West cell split.
 
 ## Tier 1 row for the ledger
 
 | Idea | Hypothesis | Expected observation | Test | Result | Numbers |
 | --- | --- | --- | --- | --- | --- |
-| I2303-SYN | The eighteen aligned windows and the East/West sets can be settled to a ranked shortlist by synthesis alone, without any new measurement | Every accepted row on the property merges into one of eighteen claims; the four registries and the five equality counts turn out to be naming problems, not disagreements about the glyphs | Screen the Information and Ideas tables since 2161 plus EYE_FACTS, IDEAS and DEV_STATEMENTS; merge; mark contradictions; rank the named tests | SYNTHESIS done, nothing new readable | 142 rows screened (102 window, 34 East-West, 5 both, 1 neither), 18 merged claims, 12 contradictions, 15 limits, 58 tests ranked, 38 rows spot-checked, 0 windows or glyphs counted |
+| I2303-SYN | The eighteen aligned windows and the East/West sets can be settled to a ranked shortlist by synthesis alone, without any new measurement | Every accepted row on the property merges into one of twenty claims; the four registries and the five equality counts turn out to be naming problems, not disagreements about the glyphs | Screen the Information and Ideas tables since 2161 plus EYE_FACTS, IDEAS and DEV_STATEMENTS; merge; mark contradictions; rank the named tests | SYNTHESIS done, nothing new readable | 156 rows screened (116 window, 34 East-West, 5 both, 1 neither), 20 merged claims, 13 contradictions, 17 limits, 72 tests ranked, 49 rows spot-checked, 0 windows or glyphs counted |
 
 ## New idea rows
 
