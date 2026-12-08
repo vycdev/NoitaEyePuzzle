@@ -13,3 +13,10 @@ dictionary entry. Because the one thing I learned is only *where the text lives*
 Tier 1 row follows from this step.
 
 No fold is due from this file inside its own step; lane 1 folds it at its next fold window.
+
+**After the fourth sitting (still zero rows).** A fourth pass on 2026-12-08 23:08–23:15 UTC entered the third
+Steam word set, GitLab, three Turkish/Brazilian portal searches, the two remaining dictionary headings, the
+root Portuguese Fandom edition, the code-host layer and the Portuguese fan-translation layer, and read no
+prose body at all: every row was a result page, a front page, a 404, a refusal or a wall. It changed neither
+the fact count (still one) nor the idea count (still zero), so this file stays a zero-row declaration.
+

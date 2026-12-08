@@ -77,3 +77,24 @@ immediately after a `date -u` call.
 The samples at 22:54:40, 22:57:47, 22:59:03, 23:01:30, 23:02:51, 23:04:13 and 23:04:18 are each a separate
 `date -u` call. The third sitting's reading interval is 22:54:40–23:04:13, about ten minutes of wall clock,
 of which about eight were reading and two receipts.
+
+## Fourth sitting, 2026-12-08
+
+| UTC | boundary |
+| --- | --- |
+| 23:08:39 | start; read the note, `git log -3` and the receipts (first clock read of this sitting) |
+| 23:09:14 | after the third Steam word set (four Turkish and four Portuguese queries) |
+| 23:10:14 | after GitLab, Bölüm Sonu Canavarı, NerdBunker and the dead İnci Sözlük host |
+| 23:10:46 | after the root pt Fandom API, the Ekşi alternate host and Arkade |
+| 23:11:15 | after chip.com.tr, clubedohardware and oyunfor |
+| 23:11:23 | after the Uludağ `noita-oyunu` 404 |
+| 23:11:32 | after Codeberg and Bitbucket |
+| 23:11:59 | after the byte/hash table for the FETCHED rows |
+| 23:13:07 | mid-write of Stage 7 |
+| 23:13:44 | after the Donanımhaber search path, BSC forum timeout and `noita olhos` |
+| 23:14:27 | after the Portuguese translation-group layer |
+| 23:15:35 | close of reading; checks and commit follow |
+
+Each row above is a separate `date -u` call. The fourth sitting's reading interval is 23:08:39–23:15:35,
+about seven minutes of wall clock, of which about six were reading and one the receipts. No prose body was
+found in it: the layers it entered hold result pages, front pages, 404s and walls.

@@ -88,3 +88,13 @@ Four method notes for a later lane:
 13. **Brazilian fan-translation publishers answer `/traducao/<game>/` with their index, not a 404.** GameVício
     served its full translation list for a game it never translated, so the census has to grep the index
     rather than trust the status code.
+
+## Fourth sitting (2026-12-08, 23:08:39–23:15:35 UTC)
+
+Ten further rows were appended to `FETCHED.tsv` groups S2330-75 … S2330-86 and twelve to `ROUTES.tsv`.
+**No prose body was found in that sitting**: it entered the third Steam word set, GitLab, three portal
+searches, the two remaining dictionary headings, the root Portuguese Fandom edition, the code-host layer,
+two more forum hosts and the Portuguese fan-translation layer, and every one returned a result page, a front
+page, a 404, a refusal or a wall. One method note belongs to later lanes: Steam's discussion search folds
+accents, so the Turkish `sır` returns 34 English posts matching *sir* — a non-zero hit count in that
+endpoint does not mean in-language content.

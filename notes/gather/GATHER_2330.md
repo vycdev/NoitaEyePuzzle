@@ -49,6 +49,14 @@ secret-word YouTube searches (whose only Turkish hits turned out to be re-reads 
 hub's forum list, and a widened GitHub query. It too **accepted no new
 fact and no idea**; §6 below is its record, and the corner closes on the same single fact.
 
+**Four sittings.** A fourth sitting (from 23:08:39 UTC on 2026-12-08, this one) re-opened the note and the
+receipts, re-read nothing listed, and read twelve more rows (S2330-75 … S2330-86) in layers the brief names
+but the earlier sittings had not entered, plus one host class nothing in this record has opened: a third
+Steam word set (which caught the endpoint folding the Turkish `sır` into English *sir* and showing 34
+English posts), the GitLab project search, three Turkish/Brazilian portal searches, two further forum hosts,
+the two remaining dictionary hosts, the root Portuguese Fandom edition, the code-host layer, and the
+built-in search asked in both languages. **It too accepted no new fact and no idea.** §7 is its record.
+
 **What "read" required here.** Both corners turned out to be *venue* corners more than *text* corners: the
 Turkish and Brazilian discussion forums that would hold a long thread are behind a Cloudflare challenge
 for this reader, and the two dictionary-style long-form venues that are reachable hold the Finnish word
@@ -78,7 +86,8 @@ the walls named at the point they were hit rather than summarised away.
 5. Nothing readable appeared, I accepted one fact about how the game's text is built and no ideas, and the
    corner is closed because the two languages simply do not discuss the panels — a third pass through the
    patch sites, the Turkish encyclopedia's full word footprint, the Brazilian thesis portal and the
-   question-and-answer venues found the same silence.
+   question-and-answer venues, and a fourth through the third Steam word set, GitLab, the two dictionaries'
+   remaining headings and three more portal and forum hosts, all found the same silence.
 
 ## Stage 1 — screen (21:48–22:05 UTC)
 
@@ -647,6 +656,77 @@ separate client request, and the `ajax=1` variant returns the same shell, so onl
 ids are in the HTML. That is why the negative in 2a and 5a rests on the search endpoint, which does return
 text, rather than on a title census.
 
+## Stage 7 — the fourth sitting (from 23:08:39 UTC)
+
+A fourth sitting re-opened the note, `git log -3` and the receipts, re-read nothing listed, and read twelve
+more rows (S2330-75 … S2330-86). Every one is a layer the brief names but the first three sittings had not
+entered, or a host class no note in this record has opened: a third Steam word set in both languages, the
+GitLab project search, two Turkish and one Brazilian portal search, the two remaining dictionary hosts, the
+root Portuguese Fandom edition, the code-host layer, and the built-in search itself asked in-language. **It
+accepted no new fact and no idea**; the corner closes on the same single fact as before.
+
+### 7a. A third Steam word set, and the folding trap
+
+Four more Turkish words and four more Portuguese ones were put to the same discussion-search endpoint
+(23:10 UTC). Turkish `çözüm`, `yazıt` and `harfler` each answer "No results were found for your search
+terms"; Portuguese `solução`, `segredo`, `estranho` and `misterioso` answer the same on all four pages.
+
+The fourth Turkish word, `sır` ("secret"), is the instructive one. It is **not** zero: the page says
+`Results for "sır"` and `Showing 1-10 of 34 entries` — because the search folds the dotless vowel and
+matches the English word *sir*. Every excerpt visible in the first page of hits is English ("Yes",
+"Absolutely epicz my good", "PLZ GIVE ME COOP"). So a Turkish query on this endpoint can look productive
+while returning English posts, and a count of "Turkish threads" taken from a hit total alone would be
+wrong. This is the same trap as the `?l=turkish` chrome in the receipts' method note, one layer down.
+
+### 7b. GitLab, a host no note here has opened
+
+`gitlab.com/api/v4/projects?search=noita` returns **38** projects, listed whole. None is Turkish and none is
+Portuguese: the two in-language-looking entries are `liga_r/noita-ru-community-translation` (Russian) and
+`wuote-public-group/noita-builds-data` (an English data archive), and the one eye-related repository,
+`LaytonGB/noita-eye-message-tool` (created 2023-01-21), is English and its own record is already held on the
+English side, so by this step's rule it was not opened. The Turkish-pair query `noita türkçe` returns an
+empty array (two bytes, `[]`). GitLab adds nothing, but it closes a host class: the Portuguese and Turkish
+Noita repository population is not hiding off GitHub.
+
+### 7c. Three portal searches, one of which ignores its query
+
+Bölüm Sonu Canavarı, a long-running Turkish games portal with its own forum, answers `?s=noita` with its
+**homepage**: the rendered text contains the word `noita` zero times, and the only raw matches are the login
+link echoing the query back in its `returnUrl` (`/login?returnUrl=http://www.bolumsonucanavari.com/?s=noita`),
+so its search is not honoured server-side — no item is returned and no forum thread is offered. NerdBunker, a Brazilian
+games-and-culture site, answers `?s=noita` with a page in which the word does not occur at all. Arkade, a
+Brazilian games site, is **403** to this reader. None of the three yields a body, and none of them is press
+copy that the brief forbids: they are portals and their own search pages.
+
+### 7d. The dictionary hosts and the root Portuguese wiki
+
+Uludağ Sözlük has a 2015-album heading `noita` (S2330-8). It has **no** heading `noita oyunu` —
+`uludagsozluk.com/k/noita-oyunu/` is a 404 — so the album heading really is the site's only Noita entry, and
+the Turkish dictionary layer has nothing about the game to read. `eksisozluk1923.com/noita--4727419`, the
+alternate public host of the walled game heading, is **403** like the main one, so the wall is the venue's,
+not one host's. And `noita.fandom.com/pt/api.php` is **404**: the Portuguese Fandom edition is absent at the
+root as well as at `pt-br` (S2330's §3f), so there is no Portuguese wiki layer at all.
+
+### 7e. Code hosts, two more forum hosts, and the search engine asked in-language
+
+Codeberg's repository search refuses with a rate-limit sentence ("Search and filtering is seeing a high
+influx of requests for this repository…"); Bitbucket's query endpoint answers **404** to the same
+`name~"noita"` query. `chip.com.tr/forum` (Turkish tech forum) and `forum.clubedohardware.com.br` (Brazilian
+hardware forum) are **403**, and `oyunfor.com` (a Turkish games marketplace with a community section) is
+**404**. Finally the built-in search was asked the two languages' own phrasings — Turkish
+`noita oyun "göz" duvarı yazılar semboller forum tartışma` and Portuguese
+`noita "olhos" parede símbolos enigma fórum brasileiro teorias`. Both returned only English bodies (a
+GameMaker forum thread, the English wiki's `Game Lore`, English Steam threads, the English
+`unsolved-puzzles` page, English Reddit threads). That is the reason the venue list above had to be walked
+by hand: for this corner the search engine does not return in-language documents even when it is asked in
+the language.
+
+Two last probes closed the sitting. `www.donanimhaber.com/arama?q=noita` does not search at all: it serves
+the site's "Arama Haberleri" tag page for the Turkish word *arama*, with the query word occurring once, in
+the page title ("noita count 1"), so this portal offers no reachable post search and the sitemap window of
+S2330-59 remains the only census of its forum. `forum.bolumsonucanavari.com` times out (25 s, no reply), so
+the Turkish portal's forum could not be searched either.
+
 ## Table 1 — Sources
 
 Every row was opened on 2026-12-08 UTC. "Walled" means the page returned a challenge page to this reader
@@ -728,6 +808,18 @@ and no body was obtained; such rows are listed for coverage and carry no content
 | S2330-72 | [Steam hub discussion index](https://steamcommunity.com/app/881100/discussions/) | 2026-12-09 | en (chrome) | Four forums only: General Discussions, Modding, Bug reports, Feedback & suggestions; the `Türkçe`/`Português` strings in the source are the interface language menu, not sub-forums |
 | S2330-73 | [Kayıp Rıhtım site search](https://kayiprihtim.com/?s=noita) and [its forum search](https://forum.kayiprihtim.com/search?q=noita) | 2026-12-09 | tr | Both echo the query and list **no item**; the forum is the last reachable Turkish community forum with a working search and it has never mentioned the game |
 | S2330-74 | `search.scielo.org`, `medium.com` (search and tag), [DergiPark search](https://dergipark.org.tr/tr/search?q=noita) | 2026-12-09 | pt/tr | SciELO 403; Medium 403 ×2; DergiPark "2.537 sonuç" fuzzy with no game title; result pages only, no article body opened |
+| S2330-75 | Steam discussion search, third Turkish word set (`çözüm`, `yazıt`, `harfler`, `sır`) | 2026-12-09 (fourth sitting) | tr (query) | Three words **0** results; `sır` folds to English *sir* — `Results for "sır"`, `Showing 1-10 of 34 entries`, all visible excerpts English |
+| S2330-76 | Same endpoint, third Portuguese word set (`solução`, `segredo`, `estranho`, `misterioso`) | 2026-12-09 | pt (query) | **0** on all four: "No results were found for your search terms" |
+| S2330-77 | [GitLab project search](https://gitlab.com/api/v4/projects?search=noita) `noita` (38) and `noita türkçe` (0) | 2026-12-09 | — | 38 projects listed whole: Russian translation, English data archives, one English eye tool; **no Turkish, no Portuguese**; second query returns `[]` |
+| S2330-78 | [Bölüm Sonu Canavarı `?s=noita`](https://www.bolumsonucanavari.com/?s=noita) | 2026-12-09 | tr | Returns the portal homepage; word `noita` absent from the rendered text; no result item, no forum thread |
+| S2330-79 | [NerdBunker `?s=noita`](https://www.nerdbunker.com.br/?s=noita) | 2026-12-09 | pt | Search page with **zero** occurrences of the word |
+| S2330-80 | [Uludağ Sözlük `noita-oyunu`](https://uludagsozluk.com/k/noita-oyunu/) | 2026-12-09 | tr | **404** — no such heading; the 2015-album heading of S2330-8 is the site's only Noita entry |
+| S2330-81 | [`noita.fandom.com/pt/api.php`](https://noita.fandom.com/pt/api.php) | 2026-12-09 | pt | **404** — no Portuguese Fandom edition at the root, as none at `pt-br` (S2330 §3f) |
+| S2330-82 | `eksisozluk1923.com/noita--4727419`, the alternate public host | 2026-12-09 | tr | **403**, same challenge as the main host: the wall is the venue's |
+| S2330-83 | [Arkade `?s=noita`](https://www.arkade.com.br/?s=noita) | 2026-12-09 | pt | **403** — no body |
+| S2330-84 | `chip.com.tr/forum` (tr), `forum.clubedohardware.com.br` (pt), `oyunfor.com` (tr), `www.donanimhaber.com/arama?q=noita`, `forum.bolumsonucanavari.com` | 2026-12-09 | tr/pt | 403, 403, 404 — no readable body; Donanımhaber's `?q=` path ignores the query and serves its "Arama Haberleri" tag page (query word occurs once, in the title); BSC's forum host times out after 25 s |
+| S2330-85 | Codeberg `api/v1/repos/search?q=noita`, Bitbucket `repositories?q=name~"noita"` | 2026-12-09 | — | Codeberg refuses with a rate-limit sentence; Bitbucket **404**; neither yields a result set |
+| S2330-86 | Portuguese fan-translation layer: `centraldetraducoes.com.br/?s=noita` (redirects to globallanguages.com.br), `centraldetraducoes.net`, `tribogamer.com/traducao/?s=noita` | 2026-12-09 | pt | Search page says "Resultados da pesquisa por: noita" over 95 loose agency items, **no game translation**; `.net` host does not resolve; Tribo Gamer **403** |
 
 ## Table 2 — Information
 
@@ -744,6 +836,12 @@ thesis portal with no thesis, a Q&A layer that no longer exists, and four video 
 in-language hits were re-reads — not one of them states anything about the panels, the glyphs or the
 East/West split. The two rows that could have paired with F2330-1 (the Turkish translation's string table and
 the Turkish-images texture swap) are the same architectural point, so they stay merged rather than promoted.
+**The fourth sitting accepted no row either**: its twelve sources are a word-set test that produced an English
+hit set, a host census with no in-language repository, three portal searches that returned their own
+homepages, a 404 heading, a missing wiki edition, one repeated wall on an alternate host and two more walled
+forums. None states anything about the panels, the glyphs, the nine messages or the East/West split; the one
+sentence that *looks* like a statement — 34 search hits for a Turkish "secret" — is 34 English posts about
+sir-ing people in co-op.
 
 | # | Source | Date read | Original + translation | Why it matters |
 |---|--------|-----------|------------------------|----------------|
@@ -757,12 +855,14 @@ or the makers' habits — and the step forbids counting a record check, a route 
 idea. Two rows that could have been read together (F2330-1 and the record's held note that the panels are
 rendered as textures) would only restate F2330-1 with the record's own premise. The continuation's
 material adds no row that could pair with it: "a translation cannot reach image text" plus "a catalogue
-calls the game mysterious" is still the same architectural bound.
+calls the game mysterious" is still the same architectural bound. The fourth sitting's material is more of
+the same: a language census of three code hosts, three portals, a dictionary heading and a wiki edition that
+do not exist are coverage, not statements, and an idea cannot be built out of a zero.
 
 ## Close of the corner
 
 **Fewer than three accepted facts: one fact, no idea, so this corner is closed here and will not be
-reopened.** That holds after three sittings and seventy-four listed sources. The corner's value is a *negative
+reopened.** That holds after four sittings and eighty-six listed sources. The corner's value is a *negative
 map* rather than a claim: in both languages the eye wall is absent from the dictionary layer (Uludağ has
 the album, Ekşi's game heading is walled, the Turkish Wiktionary gives the Finnish word, the Portuguese one
 has no entry), from the forum layer that is reachable (purchase and hardware chatter only), from the
@@ -778,12 +878,22 @@ sitting then took the layers the brief does not name but a reader would try anyw
 patch sites, Brazil's largest translation index and its walkthrough paths, the Turkish encyclopedia's whole
 footprint of the word, the Brazilian thesis portal, the Q&A venues, the wiki host and the hub's own forum
 list — and found the same silence; the hub turns out to have four forums and no language board, so there was
-never a Turkish or Portuguese place to post in.
+never a Turkish or Portuguese place to post in. The fourth sitting then entered the layers the brief names
+but earlier sittings had left, and one host class no note here had opened: the third Steam word set (which
+showed the endpoint's accent folding turning a Turkish "secret" into 34 English posts), GitLab's 38
+projects, three portals whose search returns their own front page or nothing, the missing `noita oyunu`
+heading, the missing root Portuguese wiki, the same wall on Ekşi's alternate host, two more walled forums and
+two code hosts that refuse or answer 404. Same silence, one layer further down: the corner has no in-language
+body left to read that this note has not read. The Portuguese fan-translation layer was the last untried
+body class, and it has no entry either: `centraldetraducoes.com.br` now redirects to a corporate translation
+agency whose own search answers "Resultados da pesquisa por: noita" with 95 loose site items and no game
+translation, `tribogamer.com/traducao` is 403, and the `.net` host does not resolve — the Brazilian mirror of
+the Turkish patch-site result at S2330-63.
 
 ## Limits, audit and clock
 
-**What was read, and what a later step can rely on.** Seventy-four rows are listed in Table 1 (the first
-sitting's thirty-one, the continuation's thirty-one, this sitting's twelve). Of the first thirty-one, **twenty-three pages
+**What was read, and what a later step can rely on.** Eighty-six rows are listed in Table 1 (the first
+sitting's thirty-one, the continuation's thirty-one, the third sitting's twelve, this sitting's twelve). Of the first thirty-one, **twenty-three pages
 across twelve rows were read as bodies**: the Turkish translation mod and its ten comments
 (S2330-3), the Turkish GitHub README and its rights file (S2330-4), the Turkish-images mod (S2330-5), eight
 Technopat threads (S2330-6), the Donanımhaber page (S2330-7), the three Uludağ entries (S2330-8), both
@@ -812,6 +922,14 @@ set with an
 unrelated English hit (GitHub). Nothing was counted from a wall, and two YouTube descriptions that turned
 out to be re-reads were dropped rather than counted.
 
+Of the fourth sitting's twelve rows, **no prose body was read at all** — and that is the finding of the
+sitting rather than a gap in it. Four of them are search result pages (S2330-75, -76, -77, -85, the last two
+refusals) and S2330-86 is a translation agency's result page; two are portal front pages (S2330-78, -79);
+one is a 404 heading (S2330-80), one a missing wiki edition (S2330-81), and three are walls (S2330-82, -83,
+-84). Every one was opened and its outcome recorded; none had text to quote, because in these layers the
+game is not written about. The one body-like artefact is the Turkish `sır` hit set, which was read far
+enough to establish that all its visible excerpts are English.
+
 **Quotes.** Every quotation in the body of this note greps in a file listed in `FETCHED.tsv`, except the
 three index excerpts named in the paragraph above, which cannot (their pages return a challenge). One
 quotation was corrected after the check: the Donanımhaber sentence is "olmasada", not "olmasa da", and the
@@ -837,17 +955,19 @@ and no later pass should reopen Turkish or Brazilian Portuguese on the strength 
 **Clock, and the reading floor.** `date -u` was read at the start (**21:48:33 UTC**) and at fourteen stage
 boundaries of the first sitting (21:56 … **22:27:10** at its close), then again at the continuation's
 start (**22:28:22**) and at fifteen more boundaries (**22:29:04 … 22:47:37**), then at the third sitting's
-start (**22:54:40**) and at six more samples (**22:57:47 … 23:04:18**); the full list is
+start (**22:54:40**) and at six more samples (**22:57:47 … 23:04:18**), then again at the fourth sitting's
+start (**23:08:39**) and at ten more samples (**23:09:14 … 23:14:27**); the full list is
 `results/gather_2330_20261208/CLOCK.md`. The first sitting is **about 39 minutes of wall clock, of which
 about 29 were reading**; the continuation is about 25 minutes to the close of reading (22:28:22–22:53:28),
 of which about 23 were reading; the third sitting is ten minutes (22:54:40–23:04:13), of which about eight
-were reading, the rest screening, fetching and the receipts. The whole step is therefore **about 74 minutes
-of wall clock and about 60 minutes of reading**, which is **short of the step's 120-minute floor**. Both
+were reading; the fourth is seven minutes to its close of reading (23:08:39–23:15:35), of which about six
+were reading. The whole step is therefore **about 87 minutes
+of wall clock and about 66 minutes of reading**, which is **short of the step's 120-minute floor**. All three
 continuation sittings, which the orchestrator asked to run on to a fixed clock mark, closed early because
 the corner's reachable bodies ran out; the third was stopped by the same exhaustion after ten minutes, not
-by its deadline.
+by its deadline, and the fourth after seven.
 
-That is a claim, so it is supported rather than asserted. All three sittings opened every public
+That is a claim, so it is supported rather than asserted. All four sittings opened every public
 in-language layer the brief names; the first read every body that answered whole. The continuation then did three
 things a search failure would not survive: it **enumerated Technopat by sitemap** and found the complete
 Noita corpus is nine threads, all price or hardware; it **swept the Donanımhaber sitemap window** (276
@@ -858,5 +978,7 @@ descriptions — all read, all silent. The third sitting added three more checks
 enumerated the hub's forum list and found four forums and no language board; it read the Turkish
 encyclopedia's complete `insource` footprint of the word and found an album, a single, an engine list and
 two nominee rows; and it found that Brazil's largest translation publisher has no Noita entry while its
-forum is gone. Re-reading a page already read would be padding, which this step forbids, so the pass closes
+forum is gone. The fourth sitting added a check of the same kind: it opened a code host no note here
+had entered (GitLab, 38 projects) and the two remaining dictionary headings, and found no in-language body
+in either. Re-reading a page already read would be padding, which this step forbids, so the pass closes
 with the record it has and records the shortfall instead of hiding it.
