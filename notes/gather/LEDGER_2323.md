@@ -159,3 +159,17 @@ identically at HEAD. The three checks again PASS (`check_artifact_budget.py`; `b
 not followed, as in the two earlier sittings, because the body fixes the output at 0 sources / 0 information /
 0 ideas, forbids opening Eye-derived files, and calls an early close correct once edit, receipts and audit are
 committed. Nothing was fetched, run, fitted or computed; no ledger byte changed in this sitting.
+
+## Continuation 4 — replay at HEAD, 2026-12-08 18:34–18:38 UTC
+
+A fifth sitting re-ran the fixed controls and Stage-5 gates directly at the committed tip (clean tree, no edits):
+count **605 → 613**; each of the eight ids has exactly **one** id-anchored five-cell row; the seven live rows read
+`unrun; transcribed from the pasted Tier1 block of 2026-12-02 at step 2323`; `I2237-10` (`:2403`) reads
+`struck at 2237: a pooling audit of our own record, not a test of the eyes`; `I2237-18` (`:2413`) carries the escaped
+`\|u\| = \|v\| = \|h` clause and `I2258-1` (`:1380`) the appended `unrun`; `I2240-9` (`:2012`), `I2240-14` (`:2041`) and
+`I2240-26` (`:2077`) remain untouched pasted lines. Every cost cell is verbatim equal to the last cell of its own
+gather row (`GATHER_2237.md:949,954,955,956,960,963`; `GATHER_2240.md:1262,1266`). `notes/pending/` is still absent;
+no docket was touched, so lane 2 still owes the `I2237-10` docket strike from `docket_align.tsv`. The three checks
+re-pass. `~/eyeloop/RESEARCH_STATE.md` confirms every territory is read out and lane 1's next delta sweep is not due
+before 2026-12-11 03:30 UTC, so the generic reading-floor appendage again had nothing admissible to read under this
+step's fixed **0 / 0 / 0** counts. Nothing was fetched, run, fitted or computed; no ledger byte changed.
