@@ -225,11 +225,12 @@ are set by **class** (vowels more, consonants one) or by a **fixed column length
 frequency; spare capacity is spent on ligatures and nulls; a court distinguishes a **general** or **mixed**
 cipher shared by a named group of users over years from **particular** ciphers tied to one correspondent; a key is allocated by
 recipient and time, not by document type, and can lack signs for some letters; and the openings are the one part of the document that is **not** drawn from the table — they are written in clear,
-or (in the key-design literature) handled by a separate fixed entry. Nothing read shows an opening whose signs
-are ordinary body signs used as letters, and the reason is functional rather than structural: the 1547 decipherers
+or (in the key-design literature) handled by a separate fixed entry. Nothing read shows an opening enciphered as
+running body text from the table (only the 1629 opening group's three ordinary letter signs sit inside a
+formula otherwise made of codes), and the reason is functional rather than structural: the 1547 decipherers
 observe that "his concerns were encrypted while his public demonstration of goodwill ... was written in cleartext",
 i.e. ceremonial text stays clear because it is not sensitive. A head that *is* sensitive would be enciphered, and
-the two documented ways to encipher a formula are a fixed entry or code (1610, 1629) and ordinary letter signs (1629's d, i, e). And the choice among a letter's several signs was rarely written down - it was usually taught orally and left to each user's judgement - but where a key did carry instructions they say to **alternate** the homophones rather than pick freely (S2292-18, Stage 3 cont.), so both the habit and the written rule point away from a random draw. One further caution from the key-design literature: a word or phrase entry can itself be homophonic - "exactly two adjacent numbers assigned to each word/phrase" - so a shared formula need not look identical in two documents, and identity across documents is evidence for a *fixed* entry, not for pool membership in general.
+the two documented ways to encipher a formula are a fixed entry or code (1610, 1629) and ordinary letter signs (1629's d, i, e). And the choice among a letter's several signs was rarely written down - it was usually taught orally and left to each user's judgement - but where a key did carry instructions they say to **alternate** the homophones rather than pick freely (S2292-18, Stage 3 cont.), and one documented clerk instead used a single sign for a letter almost always (S2292-20). Both are deterministic, so the practical question is which deterministic habit a draughtsman had, not whether his choice was random. One further caution from the key-design literature: a word or phrase entry can itself be homophonic - "exactly two adjacent numbers assigned to each word/phrase" - so a shared formula need not look identical in two documents, and identity across documents is evidence for a *fixed* entry, not for pool membership in general.
 
 ---
 
