@@ -685,3 +685,30 @@ was run, no formula evaluated, no count taken on the eyes. Nothing readable appe
 nothing was run. `notes/pending/step2307_IDEAS_ROWS.md` is still absent (lane duty satisfied);
 `notes/pending/step2311_IDEAS_ROWS.md` still declares zero rows and was left in place. The checker
 script under `generated/` was deleted after the run; nothing over 1 GiB existed to delete.
+
+## Continuation 16 (13:37–13:42 UTC, final closeout and one last row-id check)
+
+Sixteenth session, clock read with `date -u` at 13:37:20 UTC, hard limit 13:54:47 UTC, clean tree at
+`741e101ba` (= `origin/main`, continuation 15). The continuation template again names a
+`notes/gather/GATHER_2311.md`, which does not exist; the committed note for this step is this file.
+The task body fixes the step at **0 sources, 0 information items** and says explicitly that this is a
+record audit with no reading floor, so no page was opened and no network request was made. The
+lane's not-yet-visited list in `~/eyeloop/RESEARCH_STATE.md` (read at 13:38 UTC) is still empty:
+"all three territories are read out", the owed fold is lane 1's, and lane 2's delta sweep is not
+before 2026-12-11 05:30 UTC.
+
+The committed verifier was re-run and prints `ALL CHECKS PASS` again (40/40 docket, inputs, readiness
+and 6 sitting rows; statuses 30 / 7 / 3; 30 + 7 + 1 = 38; 16 path tokens present; 21 in-sitting
+tests; S1/S2/S4/S6 yes). One check not run before: the verifier covers the 17 distinct row ids in
+`held_at`/`row_id`, so this session grepped **all 19** distinct `F…/S…/I…` row tokens in
+`readiness.tsv`, including the two named only in `cheapest_way` (`S2240-19`, `S2251-8`; likewise
+`S2247-14`, `S2288-37` also appear there). Result: 19/19 grep verbatim under `notes/`, and 19/19 also
+appear in their own step-numbered `notes/gather/GATHER_22xx.md` note, not just anywhere in the tree.
+Receipt: `results/gather_2311_20261208/rowids_2311.tsv`.
+
+No status, count, rate or sitting cell changed: **30 held, 7 held as a quote only, 3 needs the eyes
+or an image** (`I2288-7` blocked in S3; `I2274-20`, `I2270-4` image-blocked), so 30 + 7 + 1 = 38
+runnable; S1, S2, S4 and S6 can start today, S3 waits on one cell read, S5 on the no-image rule.
+Nothing readable appeared, because nothing was run. `notes/pending/step2307_IDEAS_ROWS.md` is still
+absent (lane duty satisfied); `notes/pending/step2311_IDEAS_ROWS.md` still declares zero rows and was
+left in place. No scratch existed to delete.
