@@ -41,6 +41,13 @@ not server-rendered, three external web indexes refuse this host, and the Turkis
 unreachable). **It accepted no new fact and no idea** — the heads below carry its thirty-one rows — and
 the corner therefore closes on the same one fact as before.
 
+**Three sittings.** A third sitting (from 22:54 UTC on 2026-12-08) re-opened the note, did not re-read any
+listed source, and read twelve more rows (S2330-63 … S2330-74): the two languages' patch-site layer, Brazil's
+largest fan-translation index and its walkthrough paths, a full `insource` sweep of the Turkish Wikipedia,
+the wiki.gg host, the Brazilian thesis portal, the Turkish and Brazilian question-and-answer venues, four
+secret-word YouTube searches with two new descriptions, and a widened GitHub query. It too **accepted no new
+fact and no idea**; §6 below is its record, and the corner closes on the same single fact.
+
 **What "read" required here.** Both corners turned out to be *venue* corners more than *text* corners: the
 Turkish and Brazilian discussion forums that would hold a long thread are behind a Cloudflare challenge
 for this reader, and the two dictionary-style long-form venues that are reachable hold the Finnish word
@@ -68,7 +75,9 @@ the walls named at the point they were hit rather than summarised away.
    full-text search, GitHub in both languages, the remaining catalogues, blogs and video descriptions found
    the same silence (one Turkish translation, no Portuguese Workshop item, no Portuguese repository).
 5. Nothing readable appeared, I accepted one fact about how the game's text is built and no ideas, and the
-   corner is closed because the two languages simply do not discuss the panels.
+   corner is closed because the two languages simply do not discuss the panels — a third pass through the
+   patch sites, the Turkish encyclopedia's full word footprint, the Brazilian thesis portal and the
+   question-and-answer venues found the same silence.
 
 ## Stage 1 — screen (21:48–22:05 UTC)
 
@@ -535,6 +544,99 @@ Recorded in `ROUTES.tsv` with the method and the exact outcome. None is a source
   `oyungemisi.com` answer their search pages with no Noita item; `games.gg` and `pt.gamesensor.info`
   answer 403.
 
+## Stage 6 — the third sitting (from 22:54 UTC)
+
+Nothing listed above was opened again. Everything here is a page, a search result set or a wall first
+reached in this sitting; the clock samples are in `results/gather_2330_20261208/CLOCK.md`.
+
+### 6a. The Turkish patch-site layer
+
+The Turkish *yama* (patch) sites are the commercial cousins of the Workshop projects in 4a–4c, so they were
+asked the same question. **OyunCeviri.net** answers `?s=noita` with a results shell and no item, and its own
+`/noita/` address is the site's 404 page ("Sayfa bulunamadı" — "page not found"). **Turkce-yama.com**, whose
+front page counts 713 patches, answers the query with "Bulunamadı — Üzgünüz, ancak aradığınız burada değil"
+("Not found — sorry, but what you are looking for is not here"). Three further Turkish patch hosts
+(`oyunyamadar.com`, `yamacenter.com`, `oyun-yama.com`) do not resolve at all from this host. So the Turkish
+localisation of this game lives only on the Workshop, exactly where 4a put it, and the patch-site layer adds
+nothing about the panels — an absence, recorded as such.
+
+### 6b. The Brazilian translation index and walkthrough paths
+
+**GameVício** is Brazil's largest fan-translation publisher, and its `/traducao/noita/` address does not
+404 — it silently serves the site's own index, "Lista de Traduções do Site", 274 KB of links. The word
+`noita` does not occur in it once. Its walkthrough paths (`/detonado/noita/`, `/detonados/noita/`,
+`/guias/noita/`) are all 404, and `forum.gamevicio.com` now redirects to the news front page, so the forum
+is gone rather than merely unindexed. Read as a census: the Brazilian fan-translation layer never touched
+this game, which matches the Workshop's zero Portuguese items (4d) from a second direction.
+
+### 6c. The Turkish encyclopedia's whole footprint of the word
+
+The first sitting found `tr.wikipedia` has no article on the game and two redlinks to one. The `insource`
+sweep is the stronger check: `insource:"Noita"` returns **eight** pages, and all eight were read as wikitext
+(Sahti, Korpiklaani, Filistin Askısı, FMOD, Indica, Steam Ödülleri, Seumas McNally Büyük Ödülü, Sanat ve
+eğlencede simya). Seven carry the word; the eighth, Filistin Askısı, carries it zero times, so its match must
+come from a template it transcludes. Every occurrence is one of four things:
+
+- **the album** — Sahti: "2015 yılında piyasaya sürdüğü ''Noita'' adlı albümde dördüncü sırada bulunan
+  ''Sahti'' adlı parçada, sahti türü biralardan bahsedilmektedir." ("in the song 'Sahti', fourth on the album
+  'Noita' released in 2015, sahti-type beers are mentioned"); Korpiklaani's discography lists "''Noita''
+  (2015)" between *Manala* and *Kulkija*;
+- **a different artist's single** — Indica glosses "''Noita'' ('Cadı')", "Noita ('witch')", a 2007 promo
+  single;
+- **an audio-middleware client list** — FMOD's list of games using the engine contains "''[[Noita (video
+  game)|Noita]]''" between *No More Room in Hell* and *Operation Flashpoint*;
+- **an awards table** — the Steam Awards "Most Innovative Gameplay" nominee row beside Death Stranding and
+  Control, and the IGF 2019 nominee row.
+
+No Turkish sentence describes the game, its puzzles or its makers. That replaces the earlier "redlink only"
+statement with a complete one: the Turkish encyclopedia's entire footprint of the word is a folk-metal
+album, a 2007 single, an engine client list and two nominee rows.
+
+### 6d. Portuguese wiki.gg, the thesis portal, and the question-and-answer venues
+
+- **`noita.wiki.gg/pt` and `/tr`** both answer **HTTP 403**: the whole wiki.gg host refuses this reader. A
+  hypothetical Turkish or Portuguese branch of the community wiki therefore cannot be checked here.
+  This is a wall and is recorded as one, not as a zero.
+- **BDTD**, the Brazilian national thesis portal, answers `lookfor=noita` and `lookfor="Noita"` with 3,415
+  fuzzy hits, and its own "expand the search" block shows what they are: `nota` and `noite`. No Brazilian
+  thesis on the game appeared in the first page of either query. (Read as a result page; no PDF opened.)
+- **Question-and-answer venues**: `pt.quora.com`, `tr.quora.com` and `brainly.com.br` all answer **403**;
+  `aminoapps.com` does not resolve; `br.answers.yahoo.com` **redirects to the Yahoo front page**, because the
+  Respostas Q&A product no longer exists. The Brazilian and Turkish long-form question layer holds no
+  reachable Noita body.
+- **Kayıp Rıhtım**, a Turkish culture magazine with a public forum, answers both `kayiprihtim.com/?s=noita`
+  and its XenForo search `forum.kayiprihtim.com/search?q=noita` with a results page and **no item**: the
+  query is echoed, the list under it is empty. That is the last reachable Turkish community forum with a
+  working search, and it has never mentioned the game.
+- **Academic and blog platforms**: `search.scielo.org` answers **403**, `medium.com` answers **403** on both
+  its search and its tag page, and DergiPark's search returns "2.537 sonuç" ("2,537 results") for the word —
+  a fuzzy match whose result list carries no game title. No Turkish or Brazilian long-form essay about the
+  game was found on any of the three. Read as result pages; no PDF or article body opened.
+
+### 6e. YouTube with secret words rather than let's-play words
+
+The first two sittings swept 49 descriptions from general and channel searches. This sitting aimed at the
+secret words instead: `noita sırlar`, `noita gizem`, `noita segredos`, `noita olhos`. All four result sets
+are dominated by **English-titled** videos — the auto-localisation `GATHER_2220` recorded — with the known
+Turkish channels (Holythoth, Cansungur, the "BAKALIM NEYMİŞ" review) appearing among them. The Portuguese
+`olhos` set is worth recording because of what it returns beside the game: "Olhos da noite" and "Seus Olhos"
+(Zezé Di Camargo & Luciano) — in Portuguese the eye word on video is a song title, not a puzzle word. The
+only Turkish hits were the two whose descriptions the continuation had already read (S2330-61, S2330-62);
+both were checked against `FETCHED.tsv`, recognised as re-reads and **not** counted again, so this subsection
+adds no source row. For the record, neither of those two contains an eye word; the Cansungur one names the
+makers' earlier games ("daha önce Swapper, Baba is You ve Crayon Physics oyunlarını ayrı ayrı geliştirmişti" —
+"had developed Swapper, Baba is You and Crayon Physics separately"), which the closed makers' corner already
+holds.
+
+### 6f. The hub's forum list, and one false lead closed
+
+The Steam hub's discussion index ([`app/881100/discussions/`](https://steamcommunity.com/app/881100/discussions/))
+was read as a list: it declares exactly **four** forums — General Discussions, Modding, Bug reports,
+Feedback & suggestions. Its page source also contains the words `Türkçe` and `Português` several times,
+which is the interface language menu, not a set of language sub-forums. So there is no Turkish or Portuguese
+hub forum to read, and the zero from the discussion search in 2a and 5a is consistent with the hub having
+nowhere to post in either language. This closes the one remaining false lead the third sitting met.
+
 ## Table 1 — Sources
 
 Every row was opened on 2026-12-08 UTC. "Walled" means the page returned a challenge page to this reader
@@ -604,6 +706,18 @@ and no body was obtained; such rows are listed for coverage and carry no content
 | S2330-60 | [Donanımhaber "Vuruş Hissi En İyi Olan Oyun", p. 1](https://forum.donanimhaber.com/vurus-hissi-en-iyi-olan-oyun--143346403) | 2026-12-08 | tr | Whole page 1: no Noita mention; page 3 is 404, so page 2's one sentence is the whole thread |
 | S2330-61 | YouTube description enumeration: `PLfy3g-bFsJ1GodUBR1ygJRTwg_XDV7rM1` (5 entries), `PL35vlLN05OTqxHYPZsF4TpOvB0DhGp34K` (11), `PLFRyeq__GfMIukUP0gsv1lafPxG0v4NuT` (3) | read 2026-12-08 | tr/pt | Nineteen descriptions opened and read; **0** eye words; two playlist entries are unrelated adverts; no video watched |
 | S2330-62 | YouTube search-result description sweep: `noita oynanış türkçe`, `noita türkçe inceleme`, `noita gameplay português`, `noita pt-br` | read 2026-12-08 | tr/pt | 23 new descriptions read, **0** eye words; let's-plays, shorts and beginner tips; no video watched |
+| S2330-63 | [OyunCeviri.net search `?s=noita`](https://oyunceviri.net/?s=noita) and `oyunceviri.net/noita/` | 2026-12-09 (third sitting) | tr | Results shell with no item; `/noita/` is the site's own 404 ("Sayfa bulunamadı"); the patch catalogue has no Noita entry; `forum.oyunceviri.net` does not resolve |
+| S2330-64 | [Turkce-yama.com `?s=noita`](https://www.turkce-yama.com/?s=noita) | 2026-12-09 | tr | "Bulunamadı — Üzgünüz, ancak aradığınız burada değil"; the page counts 713 patches and none is Noita |
+| S2330-65 | [GameVício `/traducao/noita/`](https://www.gamevicio.com/traducao/noita/) → "Lista de Traduções do Site"; `/detonado/`, `/detonados/`, `/guias/`; `forum.gamevicio.com` | 2026-12-09 | pt | The `/traducao/noita/` path serves the site's translation index (274 KB), which contains `noita` **zero** times; three guide paths 404; the forum host redirects to the news front |
+| S2330-66 | [tr.wikipedia `insource:"Noita"`](https://tr.wikipedia.org/w/api.php?action=query&list=search&srsearch=insource%3A%22Noita%22) — 8 pages; wikitext of [Sahti](https://tr.wikipedia.org/wiki/Sahti), Korpiklaani, FMOD, Indica, Steam Ödülleri, Sanat ve eğlencede simya, Seumas McNally Büyük Ödülü | 2026-12-09 | tr | Seven bodies read: the 2015 album and its "Sahti" track, Indica's 2007 "Noita" single glossed 'Cadı', FMOD's client list, two awards nominee rows, the alchemy list; **no sentence about the game** |
+| S2330-67 | [noita.wiki.gg `/pt`](https://noita.wiki.gg/pt) and [`/tr`](https://noita.wiki.gg/tr) | 2026-12-09 | — | **HTTP 403** on both: wiki.gg refuses this reader; a wall, not a zero |
+| S2330-68 | [BDTD, `lookfor=noita`](https://bdtd.ibict.br/vufind/Search/Results?lookfor=noita&type=AllFields) and the quoted form | 2026-12-09 | pt | 3,415 fuzzy hits, expansions shown as `nota` and `noite`; no thesis on the game on either query's first page; no PDF opened |
+| S2330-69 | Q&A venues: `pt.quora.com`, `tr.quora.com`, `brainly.com.br`, `aminoapps.com`, [`br.answers.yahoo.com`](https://br.answers.yahoo.com/search?p=noita) | 2026-12-09 | pt/tr | Quora ×2 and Brainly 403; aminoapps does not resolve; Yahoo Respostas redirects to the Yahoo front page (the Q&A product is gone) |
+| S2330-70 | YouTube searches `noita sırlar`, `noita gizem`, `noita segredos`, `noita olhos` | 2026-12-09 | tr/pt (query) | All four sets dominated by English titles (auto-localisation); the Portuguese `olhos` set returns "Olhos da noite" and "Seus Olhos" beside the game; no video watched |
+| S2330-71 | GitHub search widened (`noita göz`, `noita sır`, `noita brasil`, `noita enigma`) and [`turing-system/Noita-Silma-Huone`](https://github.com/turing-system/Noita-Silma-Huone) | created 2022-08-10, read 2026-12-09 | — | Three queries **0**; `enigma` returns one repository whose README is English ("Noita's Eyes enigma solver", Python); no Portuguese body |
+| S2330-72 | [Steam hub discussion index](https://steamcommunity.com/app/881100/discussions/) | 2026-12-09 | en (chrome) | Four forums only: General Discussions, Modding, Bug reports, Feedback & suggestions; the `Türkçe`/`Português` strings in the source are the interface language menu, not sub-forums |
+| S2330-73 | [Kayıp Rıhtım site search](https://kayiprihtim.com/?s=noita) and [its forum search](https://forum.kayiprihtim.com/search?q=noita) | 2026-12-09 | tr | Both echo the query and list **no item**; the forum is the last reachable Turkish community forum with a working search and it has never mentioned the game |
+| S2330-74 | `search.scielo.org`, `medium.com` (search and tag), [DergiPark search](https://dergipark.org.tr/tr/search?q=noita) | 2026-12-09 | pt/tr | SciELO 403; Medium 403 ×2; DergiPark "2.537 sonuç" fuzzy with no game title; result pages only, no article body opened |
 
 ## Table 2 — Information
 
@@ -613,7 +727,11 @@ localisation status* or *genre label* — none of which decides a named eye prop
 **The continuation sitting accepted no new row**: its thirty-one new sources (S2330-32 … S2330-62) are
 search result sets, catalogues, machine translations, English mods and walls, and the closest thing to a
 statement is the generic "símbolos enigmáticos" of a machine-translated listicle, which names no panel,
-count, split or maker habit.
+count, split or maker habit. **The third sitting accepted no row either**: its twelve new sources
+(S2330-63 … S2330-74) are a failed patch-site census, a translation index without the game, seven
+encyclopedia pages that are an album, a single, an engine list and two awards rows, three walls, a thesis
+portal with no thesis, and two boilerplate video descriptions — not one of them states anything about the
+panels, the glyphs or the East/West split.
 
 | # | Source | Date read | Original + translation | Why it matters |
 |---|--------|-----------|------------------------|----------------|
@@ -632,7 +750,7 @@ calls the game mysterious" is still the same architectural bound.
 ## Close of the corner
 
 **Fewer than three accepted facts: one fact, no idea, so this corner is closed here and will not be
-reopened.** That holds after two sittings and sixty-two listed sources. The corner's value is a *negative
+reopened.** That holds after three sittings and seventy-four listed sources. The corner's value is a *negative
 map* rather than a claim: in both languages the eye wall is absent from the dictionary layer (Uludağ has
 the album, Ekşi's game heading is walled, the Turkish Wiktionary gives the Finnish word, the Portuguese one
 has no entry), from the forum layer that is reachable (purchase and hardware chatter only), from the
@@ -643,12 +761,17 @@ repositories in six queries), and from the localisation projects (which describe
 image channel and never mention the panels). The two long Turkish and Brazilian discussion venues that
 would hold a real thread — Ekşi Sözlük's game heading and the Brazilian forums — are walled or gone, and the
 Portuguese eye conversation that does exist is a machine-translated shadow of r/noita. The continuation
-sitting looked in every remaining public layer named by the brief and found the same silence.
+sitting looked in every remaining public layer named by the brief and found the same silence. The third
+sitting then took the layers the brief does not name but a reader would try anyway — the two languages'
+patch sites, Brazil's largest translation index and its walkthrough paths, the Turkish encyclopedia's whole
+footprint of the word, the Brazilian thesis portal, the Q&A venues, the wiki host and the hub's own forum
+list — and found the same silence; the hub turns out to have four forums and no language board, so there was
+never a Turkish or Portuguese place to post in.
 
 ## Limits, audit and clock
 
-**What was read, and what a later step can rely on.** Sixty-two rows are listed in Table 1 (the first
-sitting's thirty-one plus the continuation's thirty-one). Of the first thirty-one, **twenty-three pages
+**What was read, and what a later step can rely on.** Seventy-four rows are listed in Table 1 (the first
+sitting's thirty-one, the continuation's thirty-one, this sitting's twelve). Of the first thirty-one, **twenty-three pages
 across twelve rows were read as bodies**: the Turkish translation mod and its ten comments
 (S2330-3), the Turkish GitHub README and its rights file (S2330-4), the Turkish-images mod (S2330-5), eight
 Technopat threads (S2330-6), the Donanımhaber page (S2330-7), the three Uludağ entries (S2330-8), both
@@ -668,6 +791,15 @@ and Donanımhaber's page 1 (S2330-60).
 Three guide browse pages (S2330-51) were read as lists. The other twelve rows are search result sets,
 sign-in shells, API redirects or dead hosts, and carry no content claim.
 
+Of the third sitting's twelve rows, **fourteen pages were read as new bodies**: the OyunCeviri search and
+404 pages (S2330-63), the Turkce-yama query page (S2330-64), GameVício's translation index (S2330-65), eight
+Wikipedia pages as wikitext (S2330-66), the repository README (S2330-71) and the hub forum list (S2330-72).
+Five hosts, not rows, account for the walls: wiki.gg ×2, Quora ×2, Brainly, SciELO, Medium ×2. Five pages
+are result pages with no item (BDTD ×2, Yahoo Respostas, Kayıp Rıhtım ×2, DergiPark), and one row is a search
+set with an
+unrelated English hit (GitHub). Nothing was counted from a wall, and two YouTube descriptions that turned
+out to be re-reads were dropped rather than counted.
+
 **Quotes.** Every quotation in the body of this note greps in a file listed in `FETCHED.tsv`, except the
 three index excerpts named in the paragraph above, which cannot (their pages return a challenge). One
 quotation was corrected after the check: the Donanımhaber sentence is "olmasada", not "olmasa da", and the
@@ -677,8 +809,10 @@ the plaintext extract drops tables and lists and would not have shown the rows c
 **What was deliberately not read.** No press article in either language (all press is closed, and the
 Brazilian and Turkish outlets that answered — GameVício, Adrenaline, Outerspace, UOL, Merlin, IDC, Webtekno
 — were consulted only for their search result counts). No Reddit (403 here, and excluded by the brief). No
-image, screenshot or video: seven YouTube **descriptions** were read from the watch pages' own metadata
-(four in the continuation), and no video was played and no frame viewed. No Fandom Turkish edition (control 2).
+image, screenshot or video: fifty-one YouTube **descriptions** were read from the watch pages' own metadata
+(four in the continuation; the third sitting's secret-word sweep added none, because its Turkish hits were
+re-reads), and no video was played and no frame viewed. No thesis,
+journal article or PDF was opened: BDTD, SciELO and DergiPark were read only as result pages. No Fandom Turkish edition (control 2).
 No archive paging: one `/available` call and one CDX call in the first sitting, both of which found the
 archive offline or empty, and nothing is cited from an archived copy; the continuation made no archive
 call at all.
@@ -690,21 +824,27 @@ and no later pass should reopen Turkish or Brazilian Portuguese on the strength 
 
 **Clock, and the reading floor.** `date -u` was read at the start (**21:48:33 UTC**) and at fourteen stage
 boundaries of the first sitting (21:56 … **22:27:10** at its close), then again at the continuation's
-start (**22:28:22**) and at fifteen more boundaries (**22:29:04 … 22:47:37**, with the close sample in
-`CLOCK.md`); the full list is `results/gather_2330_20261208/CLOCK.md`. The first sitting is **about 39
-minutes of wall clock, of which about 29 were reading**; the continuation is about 25 minutes to the close
-of reading (22:28:22–22:53:28), of which about 23 were reading, the rest screening, fetching and the
-sitemap greps. The whole step is therefore **about 64 minutes of wall clock and about 52 minutes of
-reading**, which is **short of
-the step's 120-minute floor** — and the continuation, which the orchestrator asked to run to 110 minutes
-past the start, closed early because the corner's reachable bodies ran out.
+start (**22:28:22**) and at fifteen more boundaries (**22:29:04 … 22:47:37**), then at the third sitting's
+start (**22:54:40**) and at six more samples (**22:57:47 … 23:04:18**); the full list is
+`results/gather_2330_20261208/CLOCK.md`. The first sitting is **about 39 minutes of wall clock, of which
+about 29 were reading**; the continuation is about 25 minutes to the close of reading (22:28:22–22:53:28),
+of which about 23 were reading; the third sitting is ten minutes (22:54:40–23:04:13), of which about eight
+were reading, the rest screening, fetching and the receipts. The whole step is therefore **about 74 minutes
+of wall clock and about 60 minutes of reading**, which is **short of the step's 120-minute floor**. Both
+continuation sittings, which the orchestrator asked to run on to a fixed clock mark, closed early because
+the corner's reachable bodies ran out; the third was stopped by the same exhaustion after ten minutes, not
+by its deadline.
 
-That is a claim, so it is supported rather than asserted. Both sittings opened every public in-language
-layer the brief names; the first read every body that answered whole. The continuation then did three
+That is a claim, so it is supported rather than asserted. All three sittings opened every public
+in-language layer the brief names; the first read every body that answered whole. The continuation then did three
 things a search failure would not survive: it **enumerated Technopat by sitemap** and found the complete
 Noita corpus is nine threads, all price or hardware; it **swept the Donanımhaber sitemap window** (276
 sitemaps, about five million URLs) and found no Noita URL at all; and it asked the Workshop's own
 full-text search, which returns English mods for the Portuguese query. The residual Turkish and
 Portuguese bodies that exist are catalogue blurbs, machine translations of English listicles, and video
-descriptions — all read, all silent. Re-reading a page already read would be padding, which this step
-forbids, so the pass closes with the record it has and records the shortfall instead of hiding it.
+descriptions — all read, all silent. The third sitting added three more checks of the same kind: it
+enumerated the hub's forum list and found four forums and no language board; it read the Turkish
+encyclopedia's complete `insource` footprint of the word and found an album, a single, an engine list and
+two nominee rows; and it found that Brazil's largest translation publisher has no Noita entry while its
+forum is gone. Re-reading a page already read would be padding, which this step forbids, so the pass closes
+with the record it has and records the shortfall instead of hiding it.

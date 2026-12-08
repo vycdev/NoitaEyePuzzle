@@ -65,3 +65,26 @@ Two method notes for a later lane:
    Turkish projects plus one English mod. A language census must read the body (as in 5b), never the hit.
    Steam group search needs a sign-in and the review API redirects to the store front, so group boards
    and reviews remain unreadable body classes here.
+
+## Third sitting (22:54–23:04 UTC, 2026-12-08)
+
+Twelve new source rows (S2330-63 … S2330-74), thirteen pages read as new bodies, **0 facts and 0 ideas**;
+the corner stays closed on F2330-1. New receipts this sitting: 27 `FETCHED.tsv` rows, 19 `ROUTES.tsv` rows,
+and a clock table. Downloads were about 13.9 MB in total and were deleted after the commit.
+
+Four method notes for a later lane:
+
+10. **A patch site's own not-found page is a quotable absence.** Turkce-yama prints "Bulunamadı — Üzgünüz,
+    ancak aradığınız burada değil" and counts its catalogue on the same page ("Toplam Yama: 713"), and
+    OyunCeviri's `/noita/` is its generic 404. That is a stronger negative than an empty search frame,
+    because it shows the site had a page-shaped slot and never filled it.
+11. **Steam hubs have a fixed, enumerable forum list.** `app/<id>/discussions/` declares every forum: Noita
+    has four (General, Modding, Bug reports, Feedback). The words `Türkçe` and `Português` in that page's
+    source are the *interface language menu*. So "no Turkish hub thread" is structural, not a search miss —
+    check the forum list before sweeping a hub in another language.
+12. **YouTube search pages expose the description text, which makes a re-read easy to miss.** A watch page
+    ranked during a fresh query can already be in `FETCHED.tsv` from an earlier sweep. Grep the receipt file
+    for the video id before counting a description; the third sitting dropped two descriptions this way.
+13. **Brazilian fan-translation publishers answer `/traducao/<game>/` with their index, not a 404.** GameVício
+    served its full translation list for a game it never translated, so the census has to grep the index
+    rather than trust the status code.

@@ -62,3 +62,18 @@ the same pages again would be padding, which the step forbids, so the pass close
 The continuation's own reading time is the interval between the first and last row above; the two
 sittings' totals are stated in `GATHER_2330.md`. No time in this table is estimated: each row was written
 immediately after a `date -u` call.
+
+## Third sitting, 2026-12-08/09
+
+| UTC | boundary |
+| --- | --- |
+| 22:54:40 | start; read the note, `git log -3`, and the receipts |
+| 22:57:47 | after the oyunceviri / turkce-yama / gamevicio / medium batch |
+| 22:59:03 | after the hub, wiki.gg, insource and thesis-portal batch |
+| 23:01:30 | after the Q&A venues and the YouTube secret-word searches |
+| 23:02:51 | after the DergiPark, SciELO and Medium probes |
+| 23:04:13 | after the re-read check on the two Turkish descriptions and the receipts |
+
+The samples at 22:54:40, 22:57:47, 22:59:03, 23:01:30, 23:02:51, 23:04:13 and 23:04:18 are each a separate
+`date -u` call. The third sitting's reading interval is 22:54:40–23:04:13, about ten minutes of wall clock,
+of which about eight were reading and two receipts.
